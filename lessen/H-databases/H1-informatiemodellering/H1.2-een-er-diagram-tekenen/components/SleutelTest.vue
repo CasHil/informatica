@@ -66,4 +66,8 @@ const zin = computed(() => {
 .slidev-layout .slt-tabel td.is-getest { font-weight: 700; }
 .slidev-layout .slt-tabel tr.is-dubbel td { background: var(--c-sunflower); }
 .slidev-layout p.slt-zeg { font-size: 24px; font-weight: 700; color: var(--c-forest); margin: 14px 0 0; min-height: 32px; }
+@container dia (max-width: 700px) {
+  .slidev-layout .slt-tabel th, .slidev-layout .slt-tabel td { padding: 6px 10px; }
+  .slt-tabel { font-size: 20px; }
+}
 </style>

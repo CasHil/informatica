@@ -181,4 +181,17 @@ const heeftOpnieuw = computed(() => props.opnieuw)
 .slidev-layout table.wr-tabel .is-nu { background: var(--c-sage); }
 .slidev-layout table.wr-tabel td.is-weg { background: var(--c-sunflower); font-weight: 700; }
 .slidev-layout p.wr-gedachte { font-size: 21px; margin-top: 10px; min-height: 2.6em; max-width: 848px; }
+@container dia (max-width: 700px) {
+  .wr-boven { flex-wrap: wrap; gap: 12px 24px; }
+  .wr-deel { min-width: 100px; }
+  .wr-midden { min-width: 0; flex: 1 1 100%; order: -1; }
+  .wr-label { font-size: 16px; white-space: normal; }
+  .wr-leeg { font-size: 16px; }
+  .slidev-layout table.wr-tabel { font-size: 16px; }
+  .slidev-layout table.wr-tabel th,
+  .slidev-layout table.wr-tabel td { padding: 3px 2px; min-width: 24px; }
+  .slidev-layout table.wr-tabel th:first-child,
+  .slidev-layout table.wr-tabel td:first-child { padding-right: 6px; white-space: normal; }
+  .slidev-layout p.wr-gedachte { max-width: 100%; }
+}
 </style>

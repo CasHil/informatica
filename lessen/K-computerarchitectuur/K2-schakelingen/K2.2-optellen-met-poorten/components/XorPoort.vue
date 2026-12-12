@@ -83,7 +83,7 @@ const tekst = computed(() => {
       <g class="xp-doos"><rect x="560" y="75" width="90" height="60" rx="10" /><text x="605" y="111">AND</text></g>
       <!-- namen en waarden -->
       <text x="30" y="46" class="xp-naam">A</text><text x="30" y="181" class="xp-naam">B</text>
-      <text x="745" y="111" class="xp-naam">XOR</text>
+      <text x="745" y="111" class="xp-naam xp-uitnaam">XOR</text>
       <template v-if="w">
         <text x="72" y="30" class="xp-w">{{ w.a }}</text><text x="72" y="165" class="xp-w">{{ w.b }}</text>
         <text x="305" y="44" class="xp-w">{{ w.of }}</text><text x="305" y="152" class="xp-w">{{ w.en }}</text>
@@ -117,4 +117,16 @@ const tekst = computed(() => {
 .xp-groot { font-size: 26px; }
 .xp-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .xp-tekst { font-size: 17px; } }
+@container dia (max-width: 700px) {
+  .xp-tabellen { gap: 12px 24px; }
+  .xp-tabel { width: auto; }
+  .xp-tabel th, .xp-tabel td { padding: 0 !important; min-width: 40px; }
+  .xp-uitnaam { transform: translateX(-14px); }
+  .xp-tabel th { font-size: 16px; }
+  .xp-doos text { font-size: 30px; }
+  .xp-naam { font-size: 30px; }
+  .xp-w { font-size: 30px; }
+  .xp-groot { font-size: 32px; }
+  .xp-tekst { font-size: 20px; }
+}
 </style>

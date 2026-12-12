@@ -81,4 +81,16 @@ const zinnen = [
 .tb-wie { font-family: var(--f-sans); font-size: 18px; font-weight: 900; color: var(--c-forest); }
 .tb-klaar { font-size: 18px; line-height: 1.2; color: var(--c-ink); }
 .slidev-layout p.tb-zeg { font-size: 24px; line-height: 1.3; margin: 12px 0 0; max-width: none; min-height: 1.4em; }
+
+/* Telefoon: eisentabel krapper, de drie kolommen van het bord onder elkaar. */
+@container dia (max-width: 700px) {
+  .tb-eisen td { padding: 6px 4px; }
+  .tb-code { width: auto; }
+  .tb-ronde { width: auto; }
+  .tb-bord { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 8px; }
+  .tb-kolom { min-height: 0; }
+  .tb-kolom:empty { display: none; }
+  .tb-klaar { font-size: 16px; }
+  .tb-wie { font-size: 16px; }
+}
 </style>

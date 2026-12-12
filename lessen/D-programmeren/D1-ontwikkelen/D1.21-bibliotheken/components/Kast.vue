@@ -218,4 +218,13 @@ const zeg = computed(() => [
   margin: 6px 0 0;
   min-height: 30px;
 }
+@container dia (max-width: 700px) {
+  .ka { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .ka-code { overflow-x: auto; font-size: 18px; }
+  .ka-plank { flex-wrap: wrap; }
+  .ka-meer { white-space: normal; }
+  .ka-scherm { white-space: pre-wrap; overflow-x: auto; }
+  .ka-kop { font-size: 18px; }
+  .slidev-layout p.ka-zeg { font-size: 22px; }
+}
 </style>

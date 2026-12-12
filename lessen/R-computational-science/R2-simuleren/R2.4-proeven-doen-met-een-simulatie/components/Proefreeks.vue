@@ -6,7 +6,7 @@
  * De uitkomsten zijn een echte reeks van `een_run(0)` met `random.seed(3)` (zie het lesplan, Materiaal).
  * Het beeld hangt alleen af van het kliknummer.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
@@ -16,8 +16,11 @@ const stap = computed(() => Math.min(Math.max($clicks.value ?? 0, 0), 1))
 const telling = [19, 0, 0, 0, 0, 0, 0, 0, 10, 71]
 const gemiddelde = 76.3
 
-const B = 780, H = 330, L = 60, R = 20
-const breedte = B - L - R
+const vb = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => vb.value < 700)
+const B = computed(() => (smal.value ? 430 : 780))
+const H = 330, L = 60, R = 20
+const breedte = computed(() => B.value - L - R)
 const hoogste = 71
 </script>
 

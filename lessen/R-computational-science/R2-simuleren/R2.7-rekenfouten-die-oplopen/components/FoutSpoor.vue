@@ -96,4 +96,15 @@ function breedte(f: number) {
 .fs-getal { font-size: 22px; font-weight: 700; color: var(--c-forest); min-width: 110px; opacity: 0; transition: opacity 0.4s ease; font-variant-numeric: tabular-nums; }
 .fs-getal.is-aan { opacity: 1; }
 .fs-getal sup { font-size: 0.65em; }
+@container dia (max-width: 700px) {
+.fs-kop, .fs-rij { grid-template-columns: 110px 1fr; column-gap: 10px; row-gap: 4px; }
+.fs-kop > :nth-child(3), .fs-rij > :nth-child(3) { grid-column: 2; }
+.fs.is-vergelijk .fs-kop, .fs.is-vergelijk .fs-rij { grid-template-columns: 80px 1fr 1fr; }
+.fs.is-vergelijk .fs-kop > :nth-child(3), .fs.is-vergelijk .fs-rij > :nth-child(3) { grid-column: auto; }
+.fs.is-vergelijk .fs-fout { flex-direction: column-reverse; align-items: stretch; gap: 2px; }
+.fs-getal { min-width: 0; }
+.fs-getal sup { font-size: 16px; }
+.fs-som { font-size: 20px; }
+.fs-n { font-size: 22px; }
+}
 </style>

@@ -62,4 +62,11 @@ const regelsR = computed(() => props.rechts.split('\n'))
 .vt-regel.is-aan { background: var(--c-sunflower); }
 .vt-nr { width: 1.2em; text-align: right; color: var(--c-forest); }
 .vt-zin { margin: 18px 0 0; font-size: 26px; font-weight: 700; color: var(--c-forest); min-height: 40px; }
+@container dia (max-width: 700px) {
+  .vt { margin-top: 8px; }
+  .vt-kolommen { flex-direction: column; gap: 12px; align-items: stretch; }
+  .vt-code { font-size: 16px; overflow-x: auto; }
+  .vt-titel { font-size: 20px; }
+  .vt-zin { font-size: 22px; margin-top: 10px; }
+}
 </style>

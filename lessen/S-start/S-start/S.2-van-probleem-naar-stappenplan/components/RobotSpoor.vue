@@ -143,4 +143,11 @@ function zichtbaar(i: number) {
   max-width: 520px;
   min-height: 2.6em;
 }
+@container dia (max-width: 700px) {
+  .rspoor { flex-direction: column; gap: 16px; align-items: stretch; }
+  .rspoor-lijst, .rspoor-lijst.is-breed { width: auto; }
+  .slidev-layout .rspoor-lijst.is-lang ol.rspoor-ol > li { font-size: 18px; }
+  .rspoor-nr { font-size: 16px; }
+  .slidev-layout p.rspoor-melding { max-width: none; }
+}
 </style>

@@ -5,10 +5,13 @@
  * Met + en - stap je door de sleutels; "Probeer alle 25" laat alle uitkomsten zien.
  * Dit onderdeel hangt niet aan het kliknummer: bedien het in het venster van de klas.
  */
-import { computed, ref } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 
 const props = withDefaults(defineProps<{ tekst?: string }>(), { tekst: 'DL LALU WPGGH IPQ ZHT' })
 
+// Narrow stage (phone): the strip of 26 letters is cut into two blocks of 13.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const delen = computed(() => (breedte.value <= 700 ? [[0, 13], [13, 26]] : [[0, 26]]))
 const ALFABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
 const sleutel = ref(0)
 const alles = ref(false)
@@ -33,14 +36,16 @@ function stap(d: number) {
   <div class="cs">
     <p class="cs-bericht">{{ tekst }}</p>
     <div v-if="!alles" class="cs-strip">
-      <div class="cs-regel">
-        <span class="cs-etiket">versleuteld</span>
-        <span v-for="(l, i) in ALFABET" :key="i" class="cs-letter" :class="{ 'is-gebruikt': gebruikt.has(l) }">{{ l }}</span>
-      </div>
-      <div class="cs-regel">
-        <span class="cs-etiket">gewone letter</span>
-        <span v-for="(l, i) in onder" :key="i" class="cs-letter is-onder">{{ l }}</span>
-      </div>
+      <template v-for="(d, k) in delen" :key="k">
+        <div class="cs-regel">
+          <span class="cs-etiket">versleuteld</span>
+          <span v-for="l in [...ALFABET].slice(d[0], d[1])" :key="l" class="cs-letter" :class="{ 'is-gebruikt': gebruikt.has(l) }">{{ l }}</span>
+        </div>
+        <div class="cs-regel">
+          <span class="cs-etiket">gewone letter</span>
+          <span v-for="(l, i) in onder.slice(d[0], d[1])" :key="i" class="cs-letter is-onder">{{ l }}</span>
+        </div>
+      </template>
     </div>
     <div v-else class="cs-lijst">
       <p v-for="r in lijst" :key="r.k"><b>{{ r.k }}</b> {{ r.t }}</p>
@@ -80,4 +85,17 @@ function stap(d: number) {
 .cs-lijst { columns: 2; column-gap: 40px; width: 700px; }
 .slidev-layout .cs-lijst p { font-family: var(--f-mono); font-size: 19px; margin: 0; line-height: 1.5; break-inside: avoid; }
 .cs-lijst b { display: inline-block; width: 36px; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .cs-strip { width: 100%; }
+  .cs-regel { flex-wrap: wrap; }
+  .cs-etiket { width: 100%; font-size: 16px; }
+  .cs-letter { width: 31px; margin-right: 2px; }
+  .cs-regel:nth-of-type(even) { margin-bottom: 14px; }
+  .cs-bericht { font-size: 24px; }
+  .slidev-layout p.cs-uit { font-size: 22px; }
+  .cs-knoppen { flex-wrap: wrap; }
+  .cs-lijst { width: 100%; column-gap: 20px; }
+  .slidev-layout .cs-lijst p { font-size: 16px; }
+  .cs-lijst b { width: 30px; }
+}
 </style>

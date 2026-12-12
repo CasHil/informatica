@@ -110,4 +110,12 @@ const uitslag = computed(() => {
 .vwa-as { font-size: 15px; fill: var(--c-moss); font-family: var(--f-sans); }
 .vwa-lijn { fill: none; stroke: var(--c-forest); stroke-width: 3; stroke-linejoin: round; }
 .vwa-punt { fill: var(--c-forest); }
+@container dia (max-width: 700px) {
+.vwa { grid-template-columns: 1fr; }
+.vwa .les-knop { min-height: 36px; }
+.vwa-as { font-size: 16px; }
+}
+@container dia (max-width: 700px) {
+.vwa-as { font-size: 21px; }
+}
 </style>

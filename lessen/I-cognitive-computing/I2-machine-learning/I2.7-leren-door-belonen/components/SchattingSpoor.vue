@@ -86,4 +86,11 @@ const min = (v: number) => (v < 0 ? '−' : '') + nl(Math.abs(v))
 .sch-regel { display: flex; justify-content: space-between; border-bottom: 1px solid var(--c-sage); padding-bottom: 3px; }
 .sch-regel b { font-variant-numeric: tabular-nums; color: var(--c-forest); }
 .sch-regel.is-nieuw b { background: var(--c-sunflower); color: var(--c-ink); padding: 0 12px; border-radius: var(--r-sm); }
+@container dia (max-width: 700px) {
+  .sch { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .sch-staven { justify-content: center; }
+  .sch-uitleg { font-size: 22px; }
+  .sch-regel { gap: 12px; }
+  .sch-regel b { white-space: nowrap; }
+}
 </style>

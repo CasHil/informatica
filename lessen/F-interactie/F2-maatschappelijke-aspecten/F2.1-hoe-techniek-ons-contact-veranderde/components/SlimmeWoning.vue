@@ -82,4 +82,11 @@ const zin = computed(() => {
 .sw-zin { margin-top: 4px; font-size: 17px; color: var(--c-forest); font-weight: 700; }
 @keyframes sw-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .sw-app, .sw-rij, .sw-beeld, .sw-ont { animation: none; } }
+@container dia (max-width: 700px) {
+  .sw { font-size: 16px; }
+  .sw-boven { grid-template-columns: 1fr; gap: 8px; }
+  .sw-app, .sw-ont, .sw-pijl { font-size: 16px; }
+  .sw-pijl::after { content: ' ↓'; }
+  .sw-zin { font-size: 18px; }
+}
 </style>

@@ -116,4 +116,11 @@ const klik = (f: () => void) => { if (props.live) f() }
 .ps-hulp { font-size: 14px; color: var(--c-moss); }
 .ps-leeg { color: var(--c-moss); }
 .live .ps-knop, .live .ps-link { cursor: pointer; }
+@container dia (max-width: 700px) {
+  .ps-knop { min-height: 36px; }
+  .ps-knop.ps-klein { padding: 4px 10px; font-size: 16px; }
+  .ps-link { padding: 8px 0; }
+  .ps-rij small, .ps-hulp { font-size: 16px; line-height: 1.1; }
+  .ps-actie { font-size: 16px; }
+}
 </style>

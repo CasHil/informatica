@@ -46,4 +46,5 @@ const zeg = computed(() => [
 .hh-groep { background: var(--c-sunflower); border-radius: 4px; padding: 0 4px; margin-left: 6px; }
 .hh-punt { color: var(--c-moss); }
 .slidev-layout p.hh-zeg { font-size: 28px; font-weight: 700; margin: 26px 0 0; min-height: 1.4em; max-width: none; }
+@container dia (max-width: 700px) { .slidev-layout p.hh-getal { font-size: 28px; overflow-wrap: anywhere; } .slidev-layout p.hh-kop { font-size: 22px; } .slidev-layout p.hh-zeg { font-size: 22px; } .hh-kol { min-width: 0; } }
 </style>

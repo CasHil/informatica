@@ -68,4 +68,14 @@ const mb = computed(() => (nu.value && stap.value === 4 ? (nu.value.tot / 1_000_
 .gg-uit b { font-size: 64px; font-weight: 900; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .gg-eenheid { font-size: 30px; }
 .gg-mb { font-size: 36px; font-weight: 900; background: var(--c-sunflower); padding: 0 14px; border-radius: var(--r-sm); }
+@container dia (max-width: 700px) {
+  .gg-rij { flex-direction: column; gap: 4px; }
+  .gg-blok { width: auto; min-height: 0; flex-direction: row; align-items: baseline; gap: 14px; padding: 6px 14px; }
+  .gg-blok b { font-size: 36px; }
+  .gg-blok span { margin-top: 0; }
+  .gg-keer { font-size: 28px; line-height: 1; }
+  .gg-uit { margin-top: 18px; gap: 4px 12px; }
+  .gg-uit b { font-size: 48px; }
+  .gg-mb { font-size: 28px; }
+}
 </style>

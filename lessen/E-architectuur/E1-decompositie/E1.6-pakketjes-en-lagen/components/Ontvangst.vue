@@ -56,4 +56,9 @@ const inSlot = (n: number) => (n === 3 ? stap.value >= 4 : stap.value >= 1)
 .slidev-layout .ov-tekst { font-size: 26px; font-weight: 700; margin: 6px 0; }
 .slidev-layout .ov-vraag { font-size: 22px; margin: 4px 0; }
 .slidev-layout .ov-zin { font-size: 28px; font-weight: 900; color: var(--c-forest); margin: 8px 0; }
+@container dia (max-width: 700px) {
+  .ov-rij { flex-wrap: wrap; }
+  .ov-kop { width: 100%; }
+  .ov-slot { width: calc(50% - 4px); }
+}
 </style>

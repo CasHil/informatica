@@ -20,7 +20,7 @@
  * `van` en `tot` zijn de uiteinden van de lijn. `delen` (1, 2 of 3) bepaalt hoeveel
  * getallen er tussen de haakjes staan; standaard zo weinig als kan.
  */
-import { computed, ref } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -72,7 +72,9 @@ const aantalDelen = computed(() => {
 })
 
 // De lijn.
-const B = 848
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in het dek
+const smal = computed(() => breedte.value < 700)
+const B = computed(() => (breedte.value >= 960 ? 848 : Math.min(848, breedte.value - 40)))
 const RAND = 34
 const AS = 96
 const punten = computed(() => {
@@ -80,8 +82,8 @@ const punten = computed(() => {
   for (let v = props.van; v <= props.tot; v++) uit.push(v)
   return uit
 })
-const afstand = computed(() => (B - 2 * RAND) / Math.max(1, props.tot - props.van))
-const straal = computed(() => Math.min(19, afstand.value * 0.42))
+const afstand = computed(() => (B.value - 2 * RAND) / Math.max(1, props.tot - props.van))
+const straal = computed(() => (smal.value ? Math.min(19, afstand.value * 0.5) : Math.min(19, afstand.value * 0.42)))
 const x = (v: number) => RAND + (v - props.van) * afstand.value
 const opLijn = (v: number) => v >= props.van && v <= props.tot
 
@@ -193,7 +195,7 @@ const min = (n: number) => String(n).replace('-', '−')
             'is-klaar': v === e && klaar,
           }"
         />
-        <text :x="x(v)" :y="AS + 6" class="gl-getal" :class="{ 'is-aan': zichtbaar.includes(v), 'is-stop': v === e }" :style="{ fontSize: `${Math.max(13, straal)}px` }">{{ min(v) }}</text>
+        <text :x="x(v)" :y="AS + 6" class="gl-getal" :class="{ 'is-aan': zichtbaar.includes(v), 'is-stop': v === e }" :style="{ fontSize: `${Math.max(smal ? 16 : 13, straal)}px` }">{{ min(v) }}</text>
       </g>
       <g v-if="opLijn(s)" class="gl-merk">
         <path :d="`M ${x(s)} ${AS + straal + 5} l -7 11 h 14 z`" />
@@ -348,5 +350,15 @@ const min = (n: number) => String(n).replace('-', '−')
   min-height: 2.6em;
   margin: 8px 0 0;
   max-width: none;
+}
+
+/* Telefoon: de lijn krijgt de breedte van het scherm (viewBox uit breedte), getallen minstens 16px,
+   de code met de knoppen mag over twee regels. */
+@container dia (max-width: 700px) {
+  .gl-kop { flex-direction: column; gap: 6px; }
+  .gl-code { flex-wrap: wrap; row-gap: 6px; font-size: 30px; }
+  .gl-pm { width: 36px; height: 36px; font-size: 24px; }
+  .gl-deel i { font-size: 16px; }
+  .gl-uit-kop { font-size: 20px; }
 }
 </style>

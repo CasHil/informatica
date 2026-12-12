@@ -45,4 +45,11 @@ const treden = [
 .tp-k { font-size: 17px; color: var(--c-forest); font-weight: 700; line-height: 1.2; }
 @keyframes tp-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .tp-rij { animation: none; } }
+@container dia (max-width: 700px) {
+  .tp-kop { display: none; }
+  .tp-rij { grid-template-columns: 38px 1fr; gap: 4px 10px; }
+  .tp-w, .tp-k { grid-column: 2; font-size: 18px; }
+  .tp-w::before { content: 'School wint: '; font-weight: 900; }
+  .tp-k::before { content: 'Jij levert in: '; font-weight: 900; }
+}
 </style>

@@ -216,4 +216,9 @@ const delen = [
 .ok-test-kop { font-size: 18px; font-weight: 700; color: var(--c-moss); }
 .ok-test-uit { font-family: var(--f-mono); font-size: 24px; font-weight: 700; color: var(--c-ink); }
 .ok-test-bij { grid-column: 1 / -1; font-size: 18px; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .ok { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .ok-code, .ok.is-kaal .ok-code, .ok.is-kaal .ok-code.is-stand-5 { overflow-x: auto; font-size: 17px; }
+  .ok-nr { font-size: 16px; }
+}
 </style>

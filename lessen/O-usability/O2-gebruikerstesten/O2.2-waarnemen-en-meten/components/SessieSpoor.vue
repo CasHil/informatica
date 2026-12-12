@@ -105,4 +105,9 @@ const toonTwee = computed(() => props.modus === 'ontdek' && stap.value > n.value
 .ss-telblad th, .ss-twee th { font-weight: 700; white-space: nowrap; }
 .ss-telblad td { min-width: 90px; font-weight: 700; color: var(--c-forest); }
 .ss-twee td { font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .ss { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .slidev-layout ol.ss-lijst > li { grid-template-columns: 56px minmax(0, 1fr); }
+  .ss-klok { font-size: 56px; }
+}
 </style>

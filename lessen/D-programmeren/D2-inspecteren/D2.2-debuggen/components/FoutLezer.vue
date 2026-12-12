@@ -106,3 +106,11 @@ const meldRegels = computed(() => props.melding.replace(/\n$/, '').split('\n'))
   max-width: none;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .fl { grid-template-columns: minmax(0, 1fr); }
+  .fl-code, .fl-melding { font-size: 16px; overflow-x: auto; }
+  .fl-regel, .fl-meld { width: max-content; min-width: 100%; box-sizing: border-box; }
+}
+</style>

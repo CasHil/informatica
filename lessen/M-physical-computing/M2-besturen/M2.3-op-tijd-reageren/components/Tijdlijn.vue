@@ -8,7 +8,7 @@
  *
  *   <Tijdlijn />        zet `clicks: 3` op de slide
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { simuleer } from './slagboomSim'
 
@@ -21,9 +21,10 @@ const toon = computed(() => stap.value >= 1)
 const AANKOMST = [1300, 9500]
 const EINDE = 18000
 const DEADLINE = 3500
-const breedte = 840
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
 const x0 = 70
-const px = (ms: number) => x0 + (ms / EINDE) * breedte
+const breedte = computed(() => (stageB.value < 700 ? Math.max(260, stageB.value - 40 - x0 - 10) : 840))
+const px = (ms: number) => x0 + (ms / EINDE) * breedte.value
 const uitslag = computed(() => simuleer(ronde.value, AANKOMST, EINDE))
 const hoekLijn = computed(() =>
   uitslag.value.hoek.map(([t, h]) => `${px(t).toFixed(1)},${(176 - h * 0.55).toFixed(1)}`).join(' '))
@@ -107,4 +108,9 @@ const zeg = computed(() => {
 .tl-rij { fill: var(--c-forest); }
 .tl-wachttekst { font-size: 15px; font-weight: 700; fill: var(--c-ink); }
 .slidev-layout p.tl-zeg { font-size: 21px; margin: 6px 0 0; max-width: none; min-height: 1.4em; }
+@container dia (max-width: 700px) {
+  .tl-code { white-space: normal; font-size: 16px; }
+  .tl-lab, .tl-sec, .tl-wachttekst { font-size: 16px; }
+  .slidev-layout p.tl-zeg { font-size: 20px; }
+}
 </style>

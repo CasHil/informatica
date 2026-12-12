@@ -59,4 +59,12 @@ const zin = computed(() => [
 .tm-rol span { font-size: 26px; font-weight: 900; color: var(--c-forest); }
 .tm-rol.is-weg { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .tm-doos.is-slecht, .tm-rol { transition: none; } }
+@container dia (max-width: 700px) {
+  .tm-rij { flex-direction: column; align-items: stretch; gap: 2px; }
+  .tm-doos { width: auto; height: auto; min-height: 80px; }
+  .tm-lijn { width: auto; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+  .tm-pijl { display: inline-block; transform: rotate(90deg); line-height: 1; }
+  .tm-rol { padding-left: 0; gap: 16px; flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .tm-rol span { font-size: 22px; }
+}
 </style>

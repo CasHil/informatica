@@ -119,6 +119,14 @@ const toonNamen = computed(() => !props.zonderNamen && s.value >= 5)
   font-weight: 700;
   color: var(--c-moss);
 }
+@container dia (max-width: 700px) {
+  .kt-rij { flex-direction: column; gap: 4px; }
+  .kt-blok { flex: 0 0 auto; min-height: 0; gap: 4px; }
+  .kt-pijl { transform: rotate(90deg); line-height: 1; }
+  .kt-terug { margin: 8px 0 0; height: auto; border: 4px solid var(--c-moss); border-radius: 12px; padding: 8px 14px; }
+  .kt-terug::before { display: none; }
+  .slidev-layout p.kt-terugtekst { position: static; transform: none; padding: 0; white-space: normal; font-size: 18px; text-align: center; background: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   .kt-blok, .kt-pijl, .kt-terug, .kt-naam { transition: none; }
 }

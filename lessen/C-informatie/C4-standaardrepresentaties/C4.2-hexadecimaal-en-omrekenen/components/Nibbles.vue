@@ -142,4 +142,14 @@ const zeg = computed(() => {
 }
 .nb-teken.is-aan { opacity: 1; transform: none; }
 .slidev-layout p.nb-zeg { font-size: 26px; font-weight: 700; margin: 22px 0 0; min-height: 2.6em; max-width: none; }
+@container dia (max-width: 700px) {
+  .nb-rij { flex-wrap: wrap; row-gap: 6px; }
+  .nb-groep { gap: 4px; }
+  .nb-groep.is-verdeeld { margin-right: 6px; padding: 6px 6px; }
+  .slidev-layout .nb-bits { font-size: 24px; }
+  .nb-regel { font-size: 18px; min-width: 0; padding: 0; height: 30px; }
+  .nb-dec { font-size: 22px; }
+  .nb-teken { font-size: 30px; height: 44px; min-width: 44px; }
+  .slidev-layout p.nb-zeg { font-size: 22px; }
+}
 </style>

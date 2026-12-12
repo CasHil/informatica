@@ -53,4 +53,8 @@ const tekst = (rij: string[]) => `${rij[0]}(${rij.slice(1).join(', ')})`
 }
 .fk-kaart.is-op { background: var(--c-sunflower); border-left-color: var(--c-forest); font-weight: 700; }
 .fk-kaart.is-uit { color: #625f55; border-left-style: dashed; border-left-color: #625f55; }
+@container dia (max-width: 700px) {
+  .fk { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 8px; }
+  .fk-kaart { font-size: 22px; padding: 10px 12px; overflow-wrap: anywhere; }
+}
 </style>

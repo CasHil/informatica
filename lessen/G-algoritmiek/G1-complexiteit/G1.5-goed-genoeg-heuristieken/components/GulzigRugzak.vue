@@ -69,4 +69,10 @@ const fmt = (x: number) => x.toFixed(2).replace('.', ',').replace(/,?0+$/, '')
 .gr-tabel td, .gr-tabel th { padding: 2px 16px 2px 4px; min-height: 30px; }
 .gr-tabel tr.is-nu td { background: var(--c-sunflower); }
 .slidev-layout p.gr-regel { font-size: 30px; margin: 6px 0; }
+@container dia (max-width: 700px) {
+  .gr { grid-template-columns: 1fr; gap: 8px; }
+  .slidev-layout table.gr-tabel { font-size: 20px; }
+  .gr-tabel td, .gr-tabel th { padding-right: 10px; }
+  .slidev-layout p.gr-regel { font-size: 26px; }
+}
 </style>

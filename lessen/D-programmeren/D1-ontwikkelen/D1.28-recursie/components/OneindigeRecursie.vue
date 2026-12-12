@@ -131,3 +131,14 @@ p.or-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 
 @media (prefers-reduced-motion: reduce) { .or-kader-enter-active, .or-kader-leave-active { transition: none; } }
 @media (max-width: 640px) { .or-boven { grid-template-columns: 1fr; } p.or-tekst { font-size: 17px; } }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .or.or .or-boven { grid-template-columns: minmax(0, 1fr); }
+  .or.or .or-kop { font-size: 16px; }
+  .or.or .or-kader { font-size: 16px; }
+  .or.or .or-kader span, .or.or .or-stip span, .or.or .or-fout, .or.or .or-uit { font-size: 16px; }
+  .or.or .or-regel code { font-size: 16px; }
+  .or.or .or-code { overflow-x: auto; }
+}
+</style>

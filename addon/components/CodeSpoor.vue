@@ -267,4 +267,15 @@ function toon(w: string | number | boolean | null | undefined) {
 
 /* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
 .cs-regel.is-nu .cs-nr, .cs-regel.is-nu .cs-tekst, .cs-regel.is-nu .cs-commentaar { color: var(--c-forest); }
+
+/* Telefoon (smalle stage op /vis/): code boven, variabelen eronder; code minstens 16px, en een
+   lange regel schuift binnen het codepaneel in plaats van de hele dia breder te maken. */
+@container dia (max-width: 700px) {
+  .cs, .cs.is-smal { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .cs-code, .cs.is-smal .cs-code { --paneel: 100cqw; font-size: max(16px, min(19px, calc((var(--paneel) - 28px) / (0.62 * var(--n) + 2.2)))); overflow-x: auto; }
+  .cs-naam { font-size: 16px; }
+  /* een lange waarde (lijst, dictionary) loopt door op de volgende regel */
+  .cs-vak { max-width: 100%; }
+  .cs-waarde { white-space: pre-wrap; overflow-wrap: anywhere; height: auto; min-height: 42px; padding: 4px 12px; }
+}
 </style>

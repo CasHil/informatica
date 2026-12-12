@@ -101,4 +101,12 @@ const woord = (w: boolean) => (w ? 'ja' : 'nee')
   white-space: pre;
 }
 .slidev-layout p.wh-regel { font-size: 24px; line-height: 1.3; margin: 16px 0 0; max-width: none; }
+
+/* Telefoon: tabel boven, het woord en de code eronder; lange code breekt af in plaats van te schuiven. */
+@container dia (max-width: 700px) {
+  .wh { grid-template-columns: minmax(0, 1fr); gap: 8px 0; }
+  .wh-kop { font-size: 18px; }
+  .wh-naam { padding-top: 12px; }
+  .slidev-layout .wh-code { display: block; font-size: 16px; white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 14px; }
+}
 </style>

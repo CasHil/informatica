@@ -92,6 +92,7 @@ let renderer: THREE.WebGLRenderer | undefined
 let controls: OrbitControls | undefined
 let frame = 0
 let io: IntersectionObserver | undefined
+let ro: ResizeObserver | undefined
 let inBeeld = true
 const opruimen: (() => void)[] = []
 
@@ -101,12 +102,15 @@ onMounted(() => {
   const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
   try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-  renderer.setSize(BREED, HOOG)
+  // The canvas follows the size of its box: 520 x 400 in the deck, the width of the stage on a phone.
+  let bw = BREED
+  let bh = HOOG
+  renderer.setSize(bw, bh)
   renderer.outputColorSpace = THREE.SRGBColorSpace
   el.appendChild(renderer.domElement)
 
   const scene = new THREE.Scene()
-  const camera = new THREE.PerspectiveCamera(36, BREED / HOOG, 0.1, 200)
+  const camera = new THREE.PerspectiveCamera(36, bw / bh, 0.1, 200)
   camera.position.set(14.5, 13, 17)
   controls = new OrbitControls(camera, renderer.domElement)
   controls.target.set(0, 3.6, 0)
@@ -176,12 +180,24 @@ onMounted(() => {
       bron = generaties.value
     }
     v.set(-N / 2 - 0.6, 0.1, -N / 2).project(camera)
-    tijdLabels.value[0] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG, t: 'generatie 0' }
+    tijdLabels.value[0] = { x: (v.x * 0.5 + 0.5) * bw, y: (-v.y * 0.5 + 0.5) * bh, t: 'generatie 0' }
     v.set(-N / 2 - 0.6, (doel - 0.5) * L, -N / 2).project(camera)
-    tijdLabels.value[1] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG, t: `generatie ${doel - 1}` }
+    tijdLabels.value[1] = { x: (v.x * 0.5 + 0.5) * bw, y: (-v.y * 0.5 + 0.5) * bh, t: `generatie ${doel - 1}` }
     renderer!.render(scene, camera)
   }
   loop()
+  const pas = () => {
+    const w = el.clientWidth || BREED
+    const h = el.clientHeight || HOOG
+    if (w === bw && h === bh) return
+    bw = w
+    bh = h
+    renderer!.setSize(w, h)
+    camera.aspect = w / h
+    camera.updateProjectionMatrix()
+  }
+  ro = new ResizeObserver(pas)
+  ro.observe(el)
   io = new IntersectionObserver(([e]) => { inBeeld = e.isIntersecting })
   io.observe(el)
   opruimen.push(() => {
@@ -199,6 +215,7 @@ onMounted(() => {
 onBeforeUnmount(() => {
   cancelAnimationFrame(frame)
   io?.disconnect()
+  ro?.disconnect()
   opruimen.forEach((f) => f())
   controls?.dispose()
   renderer?.dispose()
@@ -213,6 +230,7 @@ onBeforeUnmount(() => {
       <p class="lt-hulp">Sleep om te draaien. Omhoog is later.</p>
     </div>
     <div class="lt-paneel">
+      <div class="lt-rooster-vak">
       <div class="lt-rooster" :style="{ gridTemplateColumns: `repeat(${N}, 1fr)` }" role="group" aria-label="De generatie bovenop; klik om de startcellen te veranderen">
         <button
           v-for="i in N * N" :key="i"
@@ -220,6 +238,7 @@ onBeforeUnmount(() => {
           :aria-label="`rij ${Math.floor((i - 1) / N)}, kolom ${(i - 1) % N}`"
           @click.stop="wissel(i - 1)"
         />
+      </div>
       </div>
       <p class="lt-legenda"><span class="lt-stip is-nu" /> leeft nu (bovenop) <span class="lt-stip is-start" /> start</p>
       <p class="lt-meting">generatie <b>{{ Math.max(0, zichtbaar - 1) }}</b> · levende cellen <b>{{ levend }}</b></p>
@@ -259,4 +278,16 @@ onBeforeUnmount(() => {
 .lt-knoppen { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .lt-knoppen select { font: inherit; font-size: 16px; }
 .slidev-layout p.lt-tekst { margin: 0; font-size: 17px; line-height: 1.35; }
+@container dia (max-width: 700px) {
+.lt { grid-template-columns: minmax(0, 1fr); width: 100%; }
+.lt-doek { width: 100%; height: 340px; }
+.lt-tijd { font-size: 16px; }
+.lt-hulp { font-size: 16px; }
+.lt-paneel { min-width: 0; }
+.lt-rooster-vak { overflow-x: auto; }
+.lt-rooster { width: 520px; }
+.slidev-layout p.lt-legenda { font-size: 16px; }
+.lt-knoppen select { min-height: 36px; }
+.lt-knoppen .les-knop { min-height: 36px; }
+}
 </style>

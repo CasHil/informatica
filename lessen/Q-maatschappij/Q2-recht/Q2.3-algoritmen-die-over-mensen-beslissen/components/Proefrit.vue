@@ -111,4 +111,15 @@ const ja = (b: boolean) => (b ? 'ja' : 'nee')
 .pr-tab { font-size: 17px !important; margin-top: 0 !important; }
 .pr-tab th, .pr-tab td { padding: 3px 18px 3px 0 !important; }
 .pr-regel { font-size: 18px; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); padding: 8px 14px; }
+@container dia (max-width: 700px) {
+.pr-bar { flex-wrap: wrap; }
+.pr-bar .les-knop { min-height: 36px; }
+.pr-hoofd { grid-template-columns: 1fr; }
+.pr-rij { flex-wrap: wrap; }
+.pr-rij span { width: 100%; }
+.pr-k { min-height: 36px; min-width: 40px; }
+.pr-go { min-height: 36px; }
+.pr-tab { font-size: 16px !important; }
+.pr-tab th, .pr-tab td { padding: 3px 8px 3px 0 !important; }
+}
 </style>

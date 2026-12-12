@@ -103,4 +103,10 @@ function zetVeel(v: boolean) { veel.value = v; ronde.value++; toon.value = false
 .opv-ring { animation: opv-in 0.3s ease-out both; transform-box: fill-box; transform-origin: center; }
 @keyframes opv-in { from { opacity: 0; transform: scale(1.8); } to { opacity: 1; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .opv-ring { animation: none; } }
+@container dia (max-width: 700px) {
+  .opv-rij { flex-wrap: wrap; }
+  .opv-ruimte { display: none; }
+  .opv-bord { width: 100%; height: auto; }
+  .opv .les-knop { padding: 10px 14px; }
+}
 </style>

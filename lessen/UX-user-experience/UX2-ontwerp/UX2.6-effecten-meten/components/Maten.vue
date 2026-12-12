@@ -55,4 +55,10 @@ const c = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))
 .mt-balk b { font-size: 30px; min-width: 64px; text-align: right; font-variant-numeric: tabular-nums; color: var(--c-forest); }
 @keyframes mt-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .mt-rij { animation: none; } }
+@container dia (max-width: 700px) {
+.mt-kop, .mt-rij { grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+.mt-kop > span { display: none; }
+.mt-naam { grid-column: 1 / -1; }
+.mt-balk b { font-size: 26px; min-width: 48px; }
+}
 </style>

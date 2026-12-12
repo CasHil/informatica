@@ -60,4 +60,9 @@ const vragen = [
 .slidev-layout ol.sc-vragen > li { color: #625F55; margin: 22px 0; padding-left: 0; }
 .slidev-layout ol.sc-vragen > li.is-nu { opacity: 1; font-weight: 700; color: var(--c-forest); }
 .slidev-layout ol.sc-vragen > li.is-klaar::after { content: ' \2713'; }
+@container dia (max-width: 700px) {
+  .sc { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .sc-scherm { width: 100%; box-sizing: border-box; }
+  .sc-vragen { font-size: 22px; }
+}
 </style>

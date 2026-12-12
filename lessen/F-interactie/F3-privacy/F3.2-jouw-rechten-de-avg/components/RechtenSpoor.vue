@@ -44,4 +44,10 @@ const rijen = [
 .rs-r i { font-style: normal; font-size: 14px; line-height: 1; color: var(--c-sage); }
 @keyframes rs-in { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .rs-rij.is-open .rs-r { animation: none; } }
+@container dia (max-width: 700px) {
+  .rs { margin-top: 0; gap: 8px; }
+  .rs-rij { grid-template-columns: 36px 1fr; gap: 8px 10px; }
+  .rs-r { grid-column: 1 / 3; }
+  .rs-r i { font-size: 16px; }
+}
 </style>

@@ -59,4 +59,10 @@ const zinnen = [
 .ud-pijl { font-size: 18px; font-weight: 700; color: var(--c-forest); transition: opacity 0.4s ease; }
 .ud-pijl.is-uit { opacity: 0; }
 .slidev-layout p.ud-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 8px; }
+@container dia (max-width: 700px) {
+  .ud { grid-template-columns: 1fr; width: 100%; }
+  .ud-kaart { min-height: 0; }
+  .ud-midden { flex-direction: row; justify-content: space-around; gap: 12px; padding-top: 0; }
+  .slidev-layout p.ud-zin { max-width: 100%; }
+}
 </style>

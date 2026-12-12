@@ -49,4 +49,5 @@ const nl = new Intl.NumberFormat('nl-NL')
   color: var(--c-ink);
 }
 .vb-trap span.is-nu { background: var(--c-sunflower); }
+@container dia (max-width: 700px) { .vb-trap span { min-width: 0; font-size: 22px; } .slidev-layout p.vb-label { font-size: 32px; } }
 </style>

@@ -91,4 +91,12 @@ const filter = computed(() => {
 .kb-stip.is-goed, .kb-vorm.is-goed { background: #286428; color: #286428; }
 .kb-vorm { background: none !important; font-style: normal; font-size: 26px; }
 .kb-naam { font-size: 22px; font-weight: 700; margin-top: 12px; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .kb-bord { width: 100%; box-sizing: border-box; padding: 12px 14px 8px; font-size: 20px; }
+  .kb-rij { grid-template-columns: 56px minmax(0, 1fr) 52px 128px; height: 44px; }
+  .kb-kop { font-size: 16px; }
+  .kb-vorm { font-size: 20px; }
+  .kb-stip { width: 22px; height: 22px; }
+  .kb-status { gap: 8px; }
+}
 </style>

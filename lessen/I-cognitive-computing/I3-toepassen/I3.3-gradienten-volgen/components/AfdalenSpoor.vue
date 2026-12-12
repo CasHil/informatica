@@ -115,4 +115,10 @@ const binnen = (a: number) => a >= AMIN && a <= AMAX
 .af-regel b { font-variant-numeric: tabular-nums; color: var(--c-forest); }
 .af-regel.is-nieuw b { background: var(--c-sunflower); color: var(--c-ink); padding: 0 12px; border-radius: var(--r-sm); }
 .af-begin { font-size: 26px; }
+@container dia (max-width: 700px) {
+  .af, .af.is-drie { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .af-plot { max-width: 360px; }
+  .af-tik { font-size: 14px; }
+  .af.is-drie .af-stand { flex-direction: row; min-height: 0; font-size: 18px; }
+}
 </style>

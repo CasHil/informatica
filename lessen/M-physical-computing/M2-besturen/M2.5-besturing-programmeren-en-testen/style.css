@@ -1,2 +1,6 @@
 /* Alleen voor slide 7 van M2.5: de code past anders niet naast het geheugen. */
 .cs-code { font-size: 13.5px !important; line-height: 1.45 !important; }
+/* Telefoon (smalle stage op /vis/): code minstens 16px, een lange regel schuift binnen het paneel. */
+@container dia (max-width: 700px) {
+  .cs-code { font-size: 16px !important; }
+}

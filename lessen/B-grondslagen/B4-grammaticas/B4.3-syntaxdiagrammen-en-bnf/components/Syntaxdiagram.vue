@@ -17,7 +17,7 @@
  * gelijk aan het aantal stappen. Zonder `wandeling` is het diagram vast en is geen klik nodig.
  * Het beeld hangt alleen af van het kliknummer.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Item { t: string; k?: 't' | 'nt'; vorm?: 'plus' | 'ster'; via?: string; viaK?: 't' | 'nt' }
@@ -34,6 +34,7 @@ const props = withDefaults(defineProps<{
   schaal?: number
 }>(), { wandeling: () => [], breed: 860, toonWoord: true, schaal: 1.25 })
 
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const { $clicks } = useSlideContext()
 const k = computed(() => Math.min($clicks.value ?? 0, props.wandeling.length))
 const nu = computed(() => (k.value > 0 ? props.wandeling[k.value - 1].id : ''))
@@ -85,7 +86,7 @@ const markerId = `sd-pijl-${Math.floor(Math.random() * 1e6)}`
 </script>
 
 <template>
-  <div class="sd" :style="{ width: `${Math.min(breed, layout.breedte * schaal)}px` }">
+  <div class="sd" :style="{ width: `${Math.min(breed, layout.breedte * schaal, stageBreedte - 40)}px` }">
     <svg :viewBox="`0 0 ${layout.breedte} ${layout.hoogte}`" class="sd-svg">
       <defs>
         <marker :id="markerId" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">

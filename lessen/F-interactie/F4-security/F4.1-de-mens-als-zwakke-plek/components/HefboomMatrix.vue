@@ -73,4 +73,13 @@ function heeft(nr: number, h: string) {
 @media (prefers-reduced-motion: reduce) {
   .hm-stip, .hm-kolom, .hm-les { transition: none; }
 }
+@container dia (max-width: 700px) {
+  .hm-rij { grid-template-columns: 1fr repeat(5, 46px); height: auto; min-height: 54px; }
+  .hm-kop { height: auto; align-items: end; }
+  .hm-kolom { writing-mode: vertical-rl; transform: rotate(180deg); justify-self: center; padding: 4px 0; }
+  .hm-naam { font-size: 18px; line-height: 1.15; padding: 4px 0; }
+  .hm-naam em { font-size: 16px; }
+  .hm-cel { justify-content: center; }
+  .slidev-layout p.hm-les { font-size: 20px; }
+}
 </style>

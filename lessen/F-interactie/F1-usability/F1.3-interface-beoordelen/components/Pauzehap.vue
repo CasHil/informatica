@@ -102,7 +102,7 @@ const naTikBetaald = computed(() => (stap.value >= 2 ? 1 : 0))
         <div class="pz-schaal">
           <PauzehapScherm :s="i - 1" :badge="0" :mand="vastMand" :tijd="tijden[i - 1]" :melding="melds[i - 1]" :betaald="0" :totaal-afgeschreven="0" :hulp="false" />
           <template v-for="(p, j) in probleem" :key="j">
-            <span v-if="p.s === i - 1 && j < zichtbaar" class="pz-merk" :class="{ 'is-nu': j === zichtbaar - 1 }" :style="{ left: p.x + 'px', top: p.y + 'px' }">{{ j + 1 }}</span>
+            <span v-if="p.s === i - 1 && j < zichtbaar" class="pz-merk" :class="{ 'is-nu': j === zichtbaar - 1 }" :data-n="j + 1" :style="{ left: p.x + 'px', top: p.y + 'px' }">{{ j + 1 }}</span>
           </template>
         </div>
       </div>
@@ -163,4 +163,22 @@ const naTikBetaald = computed(() => (stap.value >= 2 ? 1 : 0))
 .pz-drie b { display: block; color: var(--c-forest); }
 @keyframes pz-in { from { transform: scale(0.3); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .pz-merk { animation: none; } }
+@container dia (max-width: 700px) {
+  /* de telefoonschermen worden op ware grootte getoond, onder elkaar: de tekst erin blijft leesbaar */
+  .pz-live { flex-direction: column; gap: 16px; align-items: center; }
+  .pz-zij { max-width: none; }
+  .slidev-layout p.pz-taak { font-size: 24px; }
+  .pz-onthul .pz-rij { flex-direction: column; align-items: center; gap: 10px; }
+  .pz-vak { width: 280px; height: 390px; }
+  .pz-schaal { transform: none; }
+  .pz-beter { flex-direction: column; align-items: center; }
+  .pz-beter .pz-groot { width: 280px; height: 420px; }
+  .pz-beter .pz-schaal { transform: none; height: 390px; width: 280px; }
+  .pz-pijl { align-self: center; }
+  .pz-drie { max-width: none; }
+  .slidev-layout p.pz-leg { font-size: 22px; min-height: 120px; }
+  /* de tekst op de schermen is hier groter: de nummers staan op dezelfde hoogte, maar rechts naast het scherm, zodat ze geen tekst bedekken */
+  .pz-merk { left: calc(100% + 30px) !important; }
+  .pz-merk[data-n="2"] { margin-top: 22px; }
+}
 </style>

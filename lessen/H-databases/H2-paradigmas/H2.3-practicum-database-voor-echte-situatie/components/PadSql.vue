@@ -64,4 +64,15 @@ const toonUit = computed(() => !!props.uit && klik.value > props.regels.length)
 .slidev-layout table.ps-uit th { background: var(--c-sage); font-family: var(--f-mono); padding: 3px 12px 3px 8px; text-align: left; }
 .slidev-layout table.ps-uit td { padding: 3px 12px 3px 8px; border-bottom: 1px solid var(--c-sage); }
 .slidev-layout p.ps-zeg { font-size: 22px; color: var(--c-moss); margin: 14px 0 0; min-height: 30px; }
+@container dia (max-width: 700px) {
+  .ps-pad { flex-wrap: wrap; gap: 8px; }
+  .ps-tab { font-size: 18px; padding: 4px 10px; }
+  .ps-pijl { font-size: 16px; }
+  .ps-onder { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .ps-sql { min-height: 0; padding: 10px 12px; }
+  .ps-sql code { font-size: 16px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .slidev-layout table.ps-uit { font-size: 16px; }
+  .slidev-layout table.ps-uit th, .slidev-layout table.ps-uit td { padding: 3px 8px 3px 6px; }
+  .slidev-layout p.ps-zeg { font-size: 20px; }
+}
 </style>

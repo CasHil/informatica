@@ -51,4 +51,12 @@ const klik = computed(() => $clicks.value ?? 0)
 .lt-c.is-nee { background: var(--c-sunflower); color: var(--c-ink); }
 .lt-rij.is-nieuw .lt-naam { text-decoration: underline; text-decoration-color: var(--c-sunflower); text-decoration-thickness: 4px; }
 @media (prefers-reduced-motion: reduce) { .lt-rij:not(.lt-kop) { transition: none; } }
+@container dia (max-width: 700px) {
+.lt-rij { grid-template-columns: repeat(4, 1fr); }
+.lt-kop > div:first-child { display: none; }
+.lt-kop { text-transform: none; letter-spacing: 0; }
+.lt-naam { grid-column: 1 / -1; }
+.lt-uitleg { font-size: 16px; }
+.lt-c { font-size: 16px; }
+}
 </style>

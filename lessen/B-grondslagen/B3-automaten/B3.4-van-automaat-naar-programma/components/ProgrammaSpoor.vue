@@ -88,7 +88,7 @@ const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
 <template>
   <div class="ps">
     <div class="ps-links">
-      <div class="ps-code">
+      <div class="ps-code" tabindex="0">
         <div v-for="(r, i) in code" :key="i" class="ps-regel" :class="{ 'is-nu': s.regel === i + 1 }">
           <span class="ps-nr">{{ i + 1 }}</span><span class="ps-tekst">{{ r }}</span>
         </div>
@@ -188,5 +188,12 @@ const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
   color: var(--c-forest);
   font-weight: 700;
   min-height: 1.4em;
+}
+@container dia (max-width: 700px) {
+  .ps { grid-template-columns: minmax(0, 1fr); row-gap: 12px; }
+  .slidev-layout p.ps-zeg { grid-column: auto; }
+  .ps-code { overflow-x: auto; }
+  .ps-regel { font-size: 16px; }
+  .ps-vakje span { font-size: 16px; }
 }
 </style>

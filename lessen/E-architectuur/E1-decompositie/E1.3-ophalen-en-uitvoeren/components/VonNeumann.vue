@@ -107,4 +107,23 @@ const celAan = (i: number) => (stap.value === 2 && i === 0) || (stap.value === 3
 .vn-doos.is-aan, .vn-deel.is-aan, .vn-cel.is-aan { box-shadow: 0 0 0 4px #fffdf6, 0 0 0 7px #d62828; }
 .slidev-layout p.vn-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }
 @media (prefers-reduced-motion: reduce) { .vn-doos, .vn-cel, .vn-bus, .vn-steel, .vn-leg { transition: none; } }
+@container dia (max-width: 700px) {
+  .vn { width: 100%; }
+  /* de bus loopt omlaag aan de linkerkant, elk onderdeel hangt er met een stekker aan */
+  .vn-veld { height: auto; display: grid; grid-template-columns: 24px 22px 1fr; row-gap: 14px; }
+  .vn-bus { position: static; grid-column: 1; grid-row: 1 / 5; width: auto; height: auto; border-radius: 12px; writing-mode: vertical-rl; transform: rotate(180deg); }
+  .vn-bus b { font-size: 16px; }
+  .vn-steel { position: static; grid-column: 2; width: auto; height: 10px; align-self: center; }
+  .vn-s-proc { grid-row: 1; } .vn-s-mem { grid-row: 2; } .vn-s-in { grid-row: 3; } .vn-s-uit { grid-row: 4; }
+  .vn-doos { position: static; grid-column: 3; width: auto; height: auto; }
+  .vn-proc { grid-row: 1; padding: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .vn-proc .vn-naam { grid-column: 1 / 3; margin-bottom: 0; }
+  .vn-proc .vn-deel { position: static; width: auto; height: auto; min-height: 84px; }
+  .vn-mem { grid-row: 2; padding: 10px 8px; }
+  .vn-in { grid-row: 3; } .vn-uit { grid-row: 4; }
+  .vn-deel span, .vn-doos > span { font-size: 16px; }
+  .vn-cellen { gap: 3px; }
+  .vn-cel { font-size: 16px; }
+  .vn-leg { font-size: 16px; }
+}
 </style>

@@ -114,4 +114,8 @@ const leeg = computed(() => nu.value > 0 && jaren.value[nu.value] <= 0)
 @media (prefers-reduced-motion: reduce) {
   .vij-balk, .vij-kolom { transition: none; }
 }
+@container dia (max-width: 700px) {
+.vij-balken { gap: 3px; }
+.vij-waarde { font-size: 16px; }
+}
 </style>

@@ -54,7 +54,7 @@ const midden = (i: number) => `${i * 104 + 48}px`
     </div>
     <div v-if="!kaal" class="gr-pijlrij">
       <template v-if="nu.pijl && nu.adres !== null">
-        <span class="gr-pijl" :class="`is-${nu.pijl.richting}`" :style="{ left: midden(nu.adres) }" />
+        <span class="gr-pijl" :class="`is-${nu.pijl.richting}`" :style="{ left: midden(nu.adres), '--i': nu.adres }" />
         <span class="gr-pijltekst" :style="{ left: `calc(${midden(nu.adres)} + 24px)` }">{{ nu.pijl.tekst }}</span>
       </template>
     </div>
@@ -108,4 +108,17 @@ const midden = (i: number) => `${i * 104 + 48}px`
 .gr-vak.is-nu { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
 .gr-vak.is-nieuw { background: var(--c-sunflower); }
 .gr-adres { font-size: 20px; color: var(--c-moss); margin-top: 4px; font-weight: 700; }
+@container dia (max-width: 700px) {
+  .gr { width: 100%; --cw: 50px; --gap: 5px; }
+  .gr-proc { height: auto; flex-wrap: wrap; gap: 6px 12px; padding: 10px 14px; }
+  .gr-titel { width: auto; }
+  .gr-reg span { width: 48px; height: 44px; }
+  .gr-doet { margin-left: 0; flex-basis: 100%; font-size: 20px; }
+  .gr-pijlrij { height: 96px; }
+  .gr-pijl { left: calc(var(--i) * (var(--cw) + var(--gap)) + var(--cw) / 2) !important; }
+  .gr-pijltekst { left: 0 !important; right: 0; top: 54px; text-align: center; }
+  .gr-rij { gap: var(--gap); }
+  .gr-kolom, .gr-vak { width: var(--cw); }
+  .gr-vak { font-size: 24px; }
+}
 </style>

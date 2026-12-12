@@ -63,5 +63,9 @@ const k = computed(() => Math.min(rijen.length, Math.max(0, $clicks.value ?? 0))
 .tv-kop { display: grid; grid-template-columns: 1fr 46px 46px; gap: 8px; padding: 0 10px; font-size: 16px; font-weight: 700; color: var(--c-moss); text-align: center; }
 .tv-merk.is-goed { color: var(--c-forest); }
 .tv-merk.is-fout { color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .tv { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .tv-kaarten { grid-template-columns: minmax(0, 1fr); }
+}
 @media (prefers-reduced-motion: reduce) { .tv-rij { transition: none; } }
 </style>

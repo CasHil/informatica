@@ -69,4 +69,9 @@ const midden = (a: number, b: number) => ({ x: (punten[a].x + punten[b].x) / 2, 
 .slidev-layout p.nk-som { font-size: 34px; font-weight: 900; color: var(--c-forest); margin: 20px 0 0; font-variant-numeric: tabular-nums; }
 .slidev-layout p.nk-n { font-size: 28px; margin: 14px 0 0; }
 .slidev-layout p.nk-vs { font-size: 26px; margin: 14px 0 0; }
+@container dia (max-width: 700px) {
+  .nk { grid-template-columns: 1fr; gap: 8px; }
+  .nk-svg { max-width: 100%; height: auto; }
+  .slidev-layout p.nk-som { margin-top: 4px; }
+}
 </style>

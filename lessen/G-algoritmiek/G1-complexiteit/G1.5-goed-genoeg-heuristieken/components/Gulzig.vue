@@ -63,4 +63,7 @@ const getal = (x: number) => x.toFixed(1).replace('.', ',')
 .slidev-layout ul.gz-lijst > li::before { content: none; display: none; }
 .slidev-layout ul.gz-lijst > li { padding-left: 8px; }
 .gz-lijst li.is-kies { background: var(--c-sunflower); font-weight: 900; }
+@container dia (max-width: 700px) {
+  .gz { grid-template-columns: 1fr; gap: 8px; }
+}
 </style>

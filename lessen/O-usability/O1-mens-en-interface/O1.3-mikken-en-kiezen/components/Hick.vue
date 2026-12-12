@@ -45,4 +45,10 @@ const fmt = (x: number) => x.toFixed(2).replace('.', ',')
 .hick { padding-bottom: 36px; }
 @keyframes hick-in { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 @media (prefers-reduced-motion: reduce) { .hick-balk { animation: none; } }
+@container dia (max-width: 700px) {
+  .hick { width: 100%; }
+  .hick-vlak { gap: 8px; }
+  .hick-tijd { font-size: 17px; }
+  .hick-n { font-size: 22px; }
+}
 </style>

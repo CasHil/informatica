@@ -89,4 +89,11 @@ const tekst = computed(() => {
 .as-betaal { margin-top: 12px; text-align: center; background: var(--c-sunflower, #f2b705); color: #1b1f1c; font-weight: 800; padding: 10px; border-radius: 8px; font-size: 17px; }
 .as-klein { margin: 6px 0 0; font-size: 11px; color: #aaa; }
 .as-tekst { margin: 12px auto 0; max-width: 640px; font-size: 16px; line-height: 1.45; min-height: 6em; }
+@container dia (max-width: 700px) {
+.as-trucs { font-size: 16px; }
+.as-trucs label, .as-verz span { min-height: 34px; }
+.as input[type="checkbox"] { width: 34px; height: 34px; flex: none; }
+.as-aanbod p, .as-ja { font-size: 16px; }
+.as-nee-klein, .as-klein { font-size: 16px; }
+}
 </style>

@@ -76,4 +76,9 @@ const hashOntvanger = computed(() => (klik.value === 5 ? '7f80ba98' : '48719fa9'
 .ot-sleutel { margin-top: 8px; padding: 3px 10px; font-size: 17px; font-weight: 700; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); display: inline-block; }
 .ot-sleutel.is-pub { background: var(--c-sunflower); color: var(--c-ink); }
 .slidev-layout p.ot-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 8px; }
+@container dia (max-width: 700px) {
+  .ot { grid-template-columns: 1fr; width: 100%; }
+  .ot-kaart { min-height: 0; }
+  .slidev-layout p.ot-zin { max-width: 100%; }
+}
 </style>

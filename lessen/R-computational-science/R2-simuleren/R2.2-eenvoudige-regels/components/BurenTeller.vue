@@ -106,4 +106,9 @@ const tekst = computed(() => {
 .bt-vak.is-leeft { fill: var(--c-forest); opacity: 1; }
 .bt-vak.is-buur { stroke: var(--c-sunflower); stroke-width: 6; opacity: 1; }
 .bt-vak.is-focus { stroke: var(--c-ink); stroke-width: 6; opacity: 1; }
+@container dia (max-width: 700px) {
+.bt { grid-template-columns: 1fr; row-gap: 8px; }
+.bt svg { max-width: 100%; height: auto; }
+.bt p.bt-tekst, .slidev-layout p.bt-tekst { max-width: none; }
+}
 </style>

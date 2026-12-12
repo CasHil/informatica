@@ -96,4 +96,5 @@ const delen = computed(() => {
 .slidev-layout p.sk-doel { margin-top: 18px; font-size: 24px; font-weight: 700; color: var(--c-forest); }
 @keyframes sk-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .sk-kaart { animation: none; } }
+@container dia (max-width: 700px) { .sk-kaarten { flex-direction: column; align-items: stretch; min-height: 0; } .sk-kaart { flex: none; } }
 </style>

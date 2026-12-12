@@ -54,8 +54,8 @@ const tekst = computed(() => [
 <template>
   <div class="dh">
     <div class="dh-vakken">
-      <div class="dh-vak">
-        <svg :width="(groot - 1) * stap" :height="(groot - 1) * stap">
+      <div class="dh-vak is-klein">
+        <svg :width="(groot - 1) * stap" :height="(groot - 1) * stap" :viewBox="`0 0 ${(groot - 1) * stap} ${(groot - 1) * stap}`">
           <circle
             v-for="(s, k) in kleineStippen" :key="k"
             :cx="(s.c - 0.5) * stap" :cy="(s.r - 0.5) * stap" r="7"
@@ -65,7 +65,7 @@ const tekst = computed(() => [
         <p class="dh-label">n = 8: <strong>28</strong></p>
       </div>
       <div class="dh-vak" :class="{ 'is-uit': klik < 1 }">
-        <svg :width="(groot - 1) * stap" :height="(groot - 1) * stap">
+        <svg :width="(groot - 1) * stap" :height="(groot - 1) * stap" :viewBox="`0 0 ${(groot - 1) * stap} ${(groot - 1) * stap}`">
           <circle
             v-for="(s, k) in groteStippen" :key="k"
             :cx="(s.c - 0.5) * stap" :cy="(s.r - 0.5) * stap" r="7"
@@ -89,4 +89,10 @@ const tekst = computed(() => [
 .dh-stip.is-vierkant { fill: var(--c-sunflower); }
 .slidev-layout p.dh-label { font-size: var(--t-body); margin: 6px 0 0; }
 .slidev-layout p.dh-tekst { font-size: var(--t-body); margin: 10px 0 0; min-height: 2.7em; max-width: 848px; }
+@container dia (max-width: 700px) {
+  .dh-vakken { gap: 20px; }
+  .dh-vak { min-width: 0; flex: 15 1 0; }
+  .dh-vak.is-klein { flex: 7 1 0; }
+  .dh-vak svg { width: 100%; height: auto; }
+}
 </style>

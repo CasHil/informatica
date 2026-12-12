@@ -8,7 +8,7 @@
  * <DrempelDag />                       alleen de metingen, zonder grens
  * <DrempelDag :met-drempel="true" />   met schuif en telling
  */
-import { computed, ref } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 
 const props = withDefaults(defineProps<{
   dag?: number[]
@@ -22,27 +22,37 @@ const props = withDefaults(defineProps<{
 
 const drempel = ref(props.start)
 const max = 255
-const breed = 840
-const hoog = 240
-const stap = computed(() => breed / props.dag.length)
+// Stage width on /vis/ (960 in the deck). Narrow: the day is cut into rows of 12 hours, so bars and numbers stay readable.
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageBreedte.value < 700)
+const perRij = computed(() => (smal.value ? 12 : props.dag.length))
+const rijen = computed(() => Math.ceil(props.dag.length / perRij.value))
+const breed = computed(() => (smal.value ? Math.max(300, stageBreedte.value - 40) : 840))
+const hoog = computed(() => (smal.value ? 150 : 240))
+const rijHoogte = computed(() => hoog.value + 36)
+const stap = computed(() => breed.value / perRij.value)
+const kol = (i: number) => i % perRij.value
+const rij = (i: number) => Math.floor(i / perRij.value)
 const aan = computed(() => props.dag.map((v) => v < drempel.value))
 const aantalAan = computed(() => aan.value.filter(Boolean).length)
-const yVan = (v: number) => hoog - (v / max) * hoog
+const yVan = (v: number) => hoog.value - (v / max) * hoog.value
 </script>
 
 <template>
   <div class="dd">
-    <svg :viewBox="`0 0 ${breed} ${hoog + 36}`" :width="breed" :height="hoog + 36">
-      <g v-for="(v, i) in dag" :key="i">
+    <svg :viewBox="`0 0 ${breed} ${rijen * rijHoogte}`" :width="breed" :height="rijen * rijHoogte" role="img" aria-label="Lichtmeting per uur">
+      <g v-for="(v, i) in dag" :key="i" :transform="`translate(0 ${rij(i) * rijHoogte})`">
         <rect
-          :x="i * stap + 3" :y="yVan(v)" :width="stap - 6" :height="hoog - yVan(v)"
+          :x="kol(i) * stap + 3" :y="yVan(v)" :width="stap - 6" :height="hoog - yVan(v)"
           :fill="metDrempel && aan[i] ? 'var(--c-sunflower)' : 'var(--c-forest)'"
         />
-        <text v-if="i % 3 === 0" :x="i * stap + stap / 2" :y="hoog + 24" text-anchor="middle" class="dd-as">{{ i }}u</text>
+        <text v-if="kol(i) % 3 === 0" :x="kol(i) * stap + stap / 2" :y="hoog + 24" text-anchor="middle" class="dd-as">{{ i }}u</text>
       </g>
-      <line v-if="metDrempel" x1="0" :x2="breed" :y1="yVan(drempel)" :y2="yVan(drempel)"
-            stroke="var(--c-moss)" stroke-width="3" stroke-dasharray="10 6" />
-      <text v-for="(v, i) in dag" :key="'g' + i" :x="i * stap + stap / 2" :y="yVan(v) - 4" text-anchor="middle" class="dd-getal">{{ v }}</text>
+      <template v-if="metDrempel">
+        <line v-for="r in rijen" :key="'l' + r" x1="0" :x2="breed" :y1="yVan(drempel) + (r - 1) * rijHoogte" :y2="yVan(drempel) + (r - 1) * rijHoogte"
+              stroke="var(--c-moss)" stroke-width="3" stroke-dasharray="10 6" />
+      </template>
+      <text v-for="(v, i) in dag" :key="'g' + i" :x="kol(i) * stap + stap / 2" :y="yVan(v) - 4 + rij(i) * rijHoogte" text-anchor="middle" class="dd-getal">{{ v }}</text>
     </svg>
     <div v-if="metDrempel" class="dd-regel">
       <label class="dd-schuif">
@@ -63,4 +73,11 @@ const yVan = (v: number) => hoog - (v / max) * hoog
 .dd-schuif { display: flex; align-items: center; gap: 14px; font-size: 22px; }
 .dd-schuif input { width: 300px; accent-color: var(--c-forest); }
 .slidev-layout p.dd-aan { margin: 0; font-size: 24px; }
+@container dia (max-width: 700px) {
+  .dd svg { width: 100%; height: auto; }
+  .dd-getal { font-size: 16px; }
+  .dd-regel { flex-wrap: wrap; gap: 8px 24px; }
+  .dd-schuif { flex: 1 1 100%; }
+  .dd-schuif input { flex: 1; width: auto; min-height: 34px; }
+}
 </style>

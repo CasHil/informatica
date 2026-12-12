@@ -52,4 +52,8 @@ const naam = ['Effect', 'Gebruiker', 'Bewijs']
 .wa-naam { display: inline-block; font-size: 15px; font-weight: 700; background: var(--c-sunflower); color: var(--c-ink); border-radius: 4px; padding: 0 6px; margin-right: 8px; opacity: 0; transition: opacity 0.4s; }
 .wa-naam.is-zicht { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .wa-vraag, .wa-antwoord, .wa-naam { transition: none; } }
+@container dia (max-width: 700px) {
+.wa { width: 100%; grid-template-columns: 1fr; gap: 18px; }
+.wa-naam { font-size: 16px; }
+}
 </style>

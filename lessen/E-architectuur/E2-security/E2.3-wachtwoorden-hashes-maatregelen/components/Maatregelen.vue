@@ -4,7 +4,7 @@
  * Stap 1: de kaartjes staan op hun laag. Stap 2: bij elk kaartje staat tegen welke bedreiging het helpt.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 2` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
@@ -19,8 +19,16 @@ const kaarten = [
 ]
 const lagen = ['toepassingslaag', 'logische laag', 'fysieke laag']
 const RIJ = 104
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
+const RIJ_S = 140
 
 function stijl(k: (typeof kaarten)[number], i: number) {
+  if (smal.value) {
+    const b = (breedte.value - 40) / 2 - 4
+    if (stap.value === 0) return { left: `${(i % 2) * (b + 8)}px`, top: `${Math.floor(i / 2) * 76 + 4}px`, height: '66px', width: `${b}px` }
+    return { left: `${k.n * (b + 8)}px`, top: `${k.laag * RIJ_S + 30}px`, height: '106px', width: `${b}px` }
+  }
   if (stap.value === 0) {
     return { left: `${(i % 2) * 350}px`, top: `${Math.floor(i / 2) * 76 + 8}px`, height: '62px' }
   }
@@ -29,8 +37,8 @@ function stijl(k: (typeof kaarten)[number], i: number) {
 </script>
 
 <template>
-  <div class="mt" :style="{ height: `${3 * RIJ}px` }">
-    <div v-for="(l, i) in lagen" :key="l" class="mt-laag" :style="{ top: `${i * RIJ + 6}px`, opacity: stap >= 1 ? 1 : 0 }">{{ l }}</div>
+  <div class="mt" :style="{ height: `${smal ? (stap === 0 ? 160 : 3 * RIJ_S) : 3 * RIJ}px` }">
+    <div v-for="(l, i) in lagen" :key="l" class="mt-laag" :style="{ top: `${smal ? i * RIJ_S : i * RIJ + 6}px`, opacity: stap >= 1 ? 1 : 0 }">{{ l }}</div>
     <div v-for="(k, i) in kaarten" :key="k.naam" class="mt-kaart" :style="stijl(k, i)">
       <b>{{ k.naam }}</b>
       <span class="mt-tegen" :class="{ 'is-aan': stap >= 2 }">tegen {{ k.tegen }}</span>
@@ -52,4 +60,11 @@ function stijl(k: (typeof kaarten)[number], i: number) {
 .mt-kaart b { font-size: 21px; color: var(--c-ink); }
 .mt-tegen { font-size: 17px; color: var(--c-forest); max-height: 0; opacity: 0; overflow: hidden; transition: opacity 0.4s ease, max-height 0.4s ease; }
 .mt-tegen.is-aan { opacity: 1; max-height: 50px; margin-top: 3px; }
+@container dia (max-width: 700px) {
+  .mt { width: 100%; }
+  .mt-laag { height: 26px; width: 100%; font-size: 18px; }
+  .mt-kaart b { font-size: 19px; }
+  .mt-tegen { font-size: 16px; }
+  .mt-tegen.is-aan { max-height: 70px; }
+}
 </style>

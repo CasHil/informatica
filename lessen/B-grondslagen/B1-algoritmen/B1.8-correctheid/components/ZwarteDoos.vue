@@ -119,4 +119,11 @@ function opnieuw() {
 .zd-tabel tr.is-fout td:last-child { border-radius: 0 var(--r-sm) var(--r-sm) 0; }
 .zd-uitslag { font-family: var(--f-sans) !important; }
 .zd-leeg { color: var(--c-moss); font-family: var(--f-sans) !important; }
+@container dia (max-width: 700px) {
+  .zd-invoer { flex-wrap: wrap; }
+  .zd-veld { width: 100%; box-sizing: border-box; }
+  .zd-invoer .les-knop { min-height: 40px; }
+  .slidev-layout table.zd-tabel { font-size: 18px; }
+  .zd-tabel td, .zd-tabel th { padding: 6px 6px 6px 4px; }
+}
 </style>

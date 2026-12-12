@@ -78,4 +78,8 @@ const klaar = (i: number) => !rijen.value[i].tekens.some(isNt)
 .bw-t { font-family: var(--f-mono); font-weight: 700; }
 .bw-tekens .is-weg { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 0 8px; }
 .bw-woord { margin-left: 14px; font-size: 24px; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .bw-rij { grid-template-columns: 1fr; min-height: 0; row-gap: 2px; }
+  .bw-tekens { font-size: 36px; gap: 10px; }
+}
 </style>

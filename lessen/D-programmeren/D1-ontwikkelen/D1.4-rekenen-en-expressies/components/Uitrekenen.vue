@@ -261,4 +261,12 @@ function groepen(regel: Tok[]) {
   margin: 14px 0 0;
   max-width: none;
 }
+
+/* Telefoon: de uitkomst onder de regels, alles minstens 16px. */
+@container dia (max-width: 700px) {
+  .ur { grid-template-columns: minmax(0, 1fr); row-gap: 10px; }
+  .ur-regel { font-size: 26px; }
+  .ur-vak { align-self: start; }
+  .ur-vaknaam { font-size: 18px; }
+}
 </style>

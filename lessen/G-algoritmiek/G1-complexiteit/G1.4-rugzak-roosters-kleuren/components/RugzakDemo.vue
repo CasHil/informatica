@@ -119,4 +119,8 @@ function nieuw() { leeg(); geprobeerd.value = 0; beste.value = 0 }
 .slidev-layout p.rz-regel { font-size: 28px; margin: 10px 0 0; }
 .rz-mark { background: var(--c-sunflower); color: var(--c-ink); border-radius: var(--r-sm); padding: 0 0.25em; font-weight: 700; }
 .rz-knoppen { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+@container dia (max-width: 700px) {
+  .rz { grid-template-columns: 1fr; gap: 16px; }
+  .rz .les-knop { min-height: 36px; }
+}
 </style>

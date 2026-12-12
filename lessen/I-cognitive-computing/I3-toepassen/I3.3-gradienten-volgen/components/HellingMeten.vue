@@ -59,4 +59,10 @@ const nl = (v: number) => v.toFixed(2).replace('.', ',').replace('-', '−')
 .hm-punt { fill: var(--c-sunflower); stroke: var(--c-ink); stroke-width: 2; }
 .hm-t1, .hm-t2 { fill: var(--c-forest); font-size: 18px; font-family: var(--f-sans); font-weight: 700; }
 .hm-klein { fill: var(--c-moss); font-size: 14px; font-family: var(--f-sans); }
+@container dia (max-width: 700px) {
+  .hm { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .hm-plaat { width: 100%; max-width: 400px; }
+  .hm-klein { font-size: 15px; }
+  .hm-regels { font-size: 26px; }
+}
 </style>

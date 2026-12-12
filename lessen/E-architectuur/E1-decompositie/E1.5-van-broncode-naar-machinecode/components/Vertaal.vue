@@ -62,7 +62,7 @@ const label = (b: Blok) => (b.soort === 'fout' ? '✗ 3' : String(b.regel))
     </div>
     <div v-for="(naam, k) in [['tolk', props.namen ? 'Interpreter' : 'Ronde 1: per regel vertalen en uitvoeren'], ['vooraf', props.namen ? 'Compiler' : 'Ronde 2: eerst alles vertalen']]" :key="k" class="vt-baan">
       <div class="vt-naam">{{ naam[1] }}</div>
-      <div class="vt-rij" :style="{ gridTemplateColumns: `repeat(${kolommen}, 66px)` }">
+      <div class="vt-rij" :style="{ gridTemplateColumns: `repeat(${kolommen}, 66px)`, '--kol': kolommen }">
         <span
           v-for="(b, i) in banen[naam[0] as 'tolk' | 'vooraf']"
           :key="i"
@@ -98,4 +98,13 @@ const label = (b: Blok) => (b.soort === 'fout' ? '✗ 3' : String(b.regel))
 .vt-baan .vt-blok:not(.is-aan) { background: var(--c-sage); color: transparent; }
 .slidev-layout p.vt-melding { font-size: 22px; font-weight: 700; color: var(--c-forest); min-height: 1.5em; margin: 6px 0 0; }
 .slidev-layout p.vt-teller { margin-top: 10px; }
+@container dia (max-width: 700px) {
+  .vt { max-width: 100%; }
+  .vt-legenda { flex-wrap: wrap; row-gap: 6px; }
+  .vt-rij { grid-template-columns: repeat(var(--kol), minmax(0, 1fr)) !important; gap: 3px; }
+  .vt-blok { font-size: 16px; }
+  .vt-legenda .vt-blok { margin-left: 0; }
+  .vt-naam { font-size: 20px; }
+  .slidev-layout p.vt-melding { font-size: 20px; }
+}
 </style>

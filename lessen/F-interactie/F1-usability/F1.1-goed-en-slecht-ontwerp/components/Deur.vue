@@ -92,4 +92,10 @@ function wissel() {
 .slidev-layout p.dr-tekst { font-size: 30px; font-weight: 700; min-height: 120px; margin: 0 0 14px; }
 .dr-knoppen { display: flex; gap: 12px; margin-bottom: 14px; }
 @media (prefers-reduced-motion: reduce) { .dr-deur { transition: none; } .dr-deur.is-schud { animation: none; } }
+@container dia (max-width: 700px) {
+  .dr { grid-template-columns: 1fr; gap: 16px; }
+  .dr-deur-wrap { margin: 0 auto; }
+  .slidev-layout p.dr-tekst { font-size: 24px; min-height: 96px; }
+  .dr-knoppen { flex-wrap: wrap; }
+}
 </style>

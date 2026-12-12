@@ -56,4 +56,13 @@ const tekst = computed(() => [
 .kp-methode.is-let { box-shadow: 0 0 0 4px var(--c-sunflower); }
 .kp-methode.is-erft { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); color: var(--c-moss); font-family: var(--f-sans); font-size: 18px; }
 .kp-tekst { margin: 14px 0 0; font-size: 26px; font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .kp { margin-top: 8px; }
+  .kp-rij { gap: 10px; }
+  .kp-klasse { flex: 1 1 0; min-width: 0; width: auto; }
+  .kp-naam { font-size: 20px; }
+  .kp-methode { font-size: 17px; padding: 8px 8px; overflow-wrap: anywhere; }
+  .kp-methode.is-erft { font-size: 16px; }
+  .kp-tekst { font-size: 22px; }
+}
 </style>

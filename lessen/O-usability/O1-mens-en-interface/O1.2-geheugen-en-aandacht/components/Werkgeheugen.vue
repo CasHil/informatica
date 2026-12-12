@@ -50,4 +50,12 @@ const t = computed(() => toestanden[s.value])
 @keyframes wg-in { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
 @keyframes wg-val { from { opacity: 1; transform: none; } to { opacity: 0.55; transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) { .wg-inhoud, .wg-valt { animation: none; } }
+@container dia (max-width: 700px) {
+  .wg { width: 100%; }
+  .wg-scherm { width: auto; min-width: 0; max-width: 100%; box-sizing: border-box; font-size: 24px; }
+  .wg-slots { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .wg-slot { width: auto; height: 80px; }
+  .wg-inhoud { font-size: 30px; }
+  .slidev-layout p.wg-tekst { font-size: 22px; }
+}
 </style>

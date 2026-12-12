@@ -181,4 +181,12 @@ const uitvoer = computed(() => {
 .lk-uit.is-nieuw { font-weight: 700; }
 .lk-uit.is-fout { color: var(--c-sunflower); }
 .slidev-layout p.lk-zeg { font-size: 24px; line-height: 1.3; min-height: 2.6em; margin: 0; max-width: none; }
+@container dia (max-width: 700px) {
+  .lk-code { overflow-x: auto; font-size: 18px; }
+  .lk-kast { grid-template-columns: minmax(0, 1fr); }
+  .lk-var { padding-bottom: 6px; }
+  .lk-laden { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)) !important; }
+  .lk-sleutel { font-size: 18px; }
+  .lk-scherm { font-size: 18px; }
+}
 </style>

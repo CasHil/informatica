@@ -43,8 +43,8 @@ function stappen(x: number): string {
 const BREED = 330
 const L0 = 6
 const L1 = 10.2
-const breed = (x: number) => Math.max(4, ((Math.log10(x) - L0) / (L1 - L0)) * BREED)
-const dag = ((9 - L0) / (L1 - L0)) * BREED
+const breed = (x: number) => Math.max(1.2, ((Math.log10(x) - L0) / (L1 - L0)) * 100)
+const dag = ((9 - L0) / (L1 - L0)) * 100
 
 const rijen = computed(() => proeven.map((p, i) => {
   const s = p.f(p.n)
@@ -58,9 +58,9 @@ const rijen = computed(() => proeven.map((p, i) => {
       <p class="pn-kop"><b>{{ gr.kop }}</b> {{ gr.naam }}</p>
       <div v-for="i in gr.rij" :key="i" class="pn-rij" :class="{ 'is-zicht': rijen[i].zicht, 'is-nu': rijen[i].nu }">
         <span class="pn-n">n = {{ sp(rijen[i].n) }}</span>
-        <span class="pn-as" :style="{ width: BREED + 'px' }">
-          <span class="pn-lijn" :style="{ left: dag + 'px' }" />
-          <span class="pn-balk" :class="{ 'is-over': !rijen[i].past }" :style="{ width: breed(rijen[i].s) + 'px' }" />
+        <span class="pn-as">
+          <span class="pn-lijn" :style="{ left: dag + '%' }" />
+          <span class="pn-balk" :class="{ 'is-over': !rijen[i].past }" :style="{ width: breed(rijen[i].s) + '%' }" />
         </span>
         <span class="pn-st">{{ stappen(rijen[i].s) }}</span>
         <span class="pn-oordeel" :class="{ 'is-over': !rijen[i].past }">{{ rijen[i].past ? 'past' : 'past niet' }}</span>
@@ -78,7 +78,7 @@ const rijen = computed(() => proeven.map((p, i) => {
 .pn-rij { display: grid; grid-template-columns: 250px 340px 140px 120px; align-items: center; height: 36px; opacity: 0; transition: opacity 0.3s ease; }
 .pn-rij.is-zicht { opacity: 1; }
 .pn-n { font-family: var(--f-mono); font-size: 22px; font-weight: 700; }
-.pn-as { position: relative; height: 22px; display: block; border-left: 2px solid var(--c-forest); }
+.pn-as { position: relative; width: 332px; height: 22px; display: block; border-left: 2px solid var(--c-forest); }
 .pn-lijn { position: absolute; top: -6px; bottom: -6px; width: 3px; background: var(--c-sunflower); }
 .pn-balk { position: absolute; left: 0; top: 3px; height: 16px; background: var(--c-moss); border-radius: 0 3px 3px 0; }
 .pn-balk.is-over { background: var(--c-forest-deep); }
@@ -87,4 +87,13 @@ const rijen = computed(() => proeven.map((p, i) => {
 .pn-oordeel.is-over { color: var(--c-ink); }
 .pn-rij.is-nu .pn-oordeel { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 0 8px; width: fit-content; color: var(--c-ink); }
 .slidev-layout p.pn-leg { font-size: var(--t-caption); color: var(--c-moss); margin-top: 6px; }
+@container dia (max-width: 700px) {
+  .pn-rij { grid-template-columns: 1fr auto auto; height: auto; padding: 2px 0 8px; }
+  .pn-n { font-size: 18px; }
+  .pn-st, .pn-oordeel { font-size: 18px; }
+  .pn-st { padding: 0 8px; }
+  .pn-as { grid-row: 2; grid-column: 1 / -1; width: auto; margin-top: 6px; }
+  .slidev-layout p.pn-kop { font-size: 22px; }
+  .slidev-layout p.pn-leg { font-size: 16px; }
+}
 </style>

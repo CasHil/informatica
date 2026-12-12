@@ -84,4 +84,10 @@ const bijschrift = computed(() => {
   margin-top: 22px;
   min-height: 1.4em;
 }
+
+@container dia (max-width: 700px) {
+  .kaarten-rij { flex-wrap: wrap; gap: 10px; }
+  .kaart { width: 84px; height: 100px; }
+  .kaart.is-open { transform: none; }
+}
 </style>

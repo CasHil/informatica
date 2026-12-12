@@ -15,7 +15,7 @@
  * - afwDeel: 'afstellen' | 'toets' | 'alle' (welke punten meetellen, standaard alle)
  * - glas: true gebruikt de metingen van het glas in plaats van de mok
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Stap {
@@ -50,8 +50,12 @@ const stap = computed<Stap>(() => props.stappen[Math.min(Math.max($clicks.value 
 const metingen = computed(() => (stap.value.glas ? glas : mok))
 
 // tekenvlak
-const B = 780, H = 340, L = 56, R = 16, T = 26, O = 52
-const x = (t: number) => L + (t / 60) * (B - L - R)
+const vb = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => vb.value < 700)
+// Narrow stage (/vis/ on a phone): a narrower drawing, so the text keeps its size.
+const B = computed(() => (smal.value ? 430 : 780))
+const H = 340, L = 56, R = 16, T = 26, O = 52
+const x = (t: number) => L + (t / 60) * (B.value - L - R)
 const y = (g: number) => T + ((100 - g) / 80) * (H - T - O)
 const lijn = (k: number) => model(k).map((g, t) => `${x(t).toFixed(1)},${y(g).toFixed(1)}`).join(' ')
 const nl = (g: number, d = 1) => g.toFixed(d).replace('.', ',')
@@ -136,4 +140,8 @@ const xTikken = [0, 10, 20, 30, 40, 50, 60]
 .afk-afw { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; font-size: 22px; }
 .afk-afwrij { display: flex; align-items: center; gap: 14px; }
 .afk-streep { display: inline-block; width: 38px; height: 6px; border-radius: 3px; }
+@container dia (max-width: 700px) {
+.afk-afwrij { flex-wrap: wrap; gap: 4px 14px; }
+.afk-afw { font-size: 18px; }
+}
 </style>

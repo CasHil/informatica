@@ -65,4 +65,10 @@ const geplaatst = (k: number) => {
 }
 @keyframes so-in { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .slidev-layout p.so-klacht { animation: none; } }
+@container dia (max-width: 700px) {
+  .so-kolommen { gap: 12px; }
+  .slidev-layout p.so-vraag { font-size: 20px; }
+  .slidev-layout p.so-klacht { font-size: 19px; }
+  .slidev-layout p.so-nu { width: auto; right: 0; font-size: 26px; padding: 12px 16px; }
+}
 </style>

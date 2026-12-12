@@ -123,4 +123,13 @@ const zin = computed(() => {
 .nm-tekst { margin: 6px 0 0; font-size: 19px; line-height: 1.4; font-weight: 600; padding: 8px 12px; border-radius: 10px; background: rgb(214 40 40 / 0.1); }
 .nm-tekst.is-gelijk { background: rgb(63 106 75 / 0.18); }
 @media (max-width: 560px) { .nm-rij { grid-template-columns: 1fr; gap: 2px; } .nm-bit { font-size: 11px; } .nm-getal { font-size: 13px; } }
+@container dia (max-width: 700px) {
+  .nm-bedien label, .nm-voorbeelden, .nm-naam, .nm-getal, .nm-uit { font-size: 16px; }
+  .nm-bedien input[type=text] { min-height: 36px; }
+  .nm-schuif input { min-height: 36px; }
+  .nm-voorbeelden button { min-height: 36px; }
+  .nm-rij { grid-template-columns: 1fr; gap: 2px; }
+  .nm-bit { font-size: 16px; }
+  .nm-tekst { font-size: 19px; }
+}
 </style>

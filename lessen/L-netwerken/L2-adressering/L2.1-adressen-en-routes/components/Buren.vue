@@ -78,4 +78,10 @@ const eigenG = computed(() => getallen(props.eigen))
 .br-besluit { font-size: 22px; font-weight: 700; color: var(--c-ink); }
 .br-rij.is-zelfde .br-besluit { color: var(--c-forest); }
 .br-rij.is-ander .br-besluit { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 10px; justify-self: start; }
+@container dia (max-width: 700px) {
+  .br-rij { grid-template-columns: 1fr; gap: 2px; }
+  .br-adres, .br-rij .br-adres { font-size: 28px; }
+  .br-lijst { gap: 18px; }
+  .br-besluit { font-size: 20px; }
+}
 </style>

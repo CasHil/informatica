@@ -99,4 +99,7 @@ const kolommen = computed(() => `250px repeat(${props.ontwerpen.length}, 1fr)`)
 .tt-cel-her { font-size: 19px; line-height: 1.25; box-shadow: inset 0 0 0 3px var(--c-forest); border-radius: var(--r-sm); padding: 8px 12px; }
 @keyframes tt-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .tt-rij { animation: none; } }
+@container dia (max-width: 700px) {
+.tt-label span { font-size: 16px; }
+}
 </style>

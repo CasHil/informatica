@@ -87,4 +87,8 @@ const klik = computed(() => Math.max(0, $clicks.value ?? 0))
 @media (prefers-reduced-motion: reduce) {
   .hk-vraag, .hk-waar { transition: none; }
 }
+@container dia (max-width: 700px) {
+.hk { grid-template-columns: 1fr; }
+.hk-pagina { height: auto; min-height: 330px; }
+}
 </style>

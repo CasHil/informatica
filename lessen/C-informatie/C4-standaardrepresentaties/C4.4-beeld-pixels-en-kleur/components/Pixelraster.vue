@@ -27,7 +27,7 @@ const oordeel = computed(() => (stap.value === 2 ? 'klopt' : stap.value >= 3 ? '
   <div class="pr">
     <p v-if="stap === 0" class="pr-strook">{{ bits }}</p>
     <div v-else class="pr-rij">
-      <div class="pr-raster" :style="{ gridTemplateColumns: `repeat(${breedte}, 34px)` }">
+      <div class="pr-raster" :style="{ gridTemplateColumns: `repeat(${breedte}, var(--pr-cel, 34px))` }">
         <span
           v-for="(b, i) in cellen"
           :key="i"
@@ -56,4 +56,12 @@ const oordeel = computed(() => (stap.value === 2 ? 'klopt' : stap.value >= 3 ? '
 .slidev-layout p.pr-groot { font-size: 56px; font-weight: 900; line-height: 1; margin: 0 0 8px; color: var(--c-forest); }
 .slidev-layout p.pr-oordeel { display: inline-block; font-size: 32px; font-weight: 900; margin: 14px 0 0; padding: 2px 14px; border-radius: var(--r-sm); background: var(--c-sunflower); color: var(--c-ink); }
 .slidev-layout p.pr-oordeel.is-fout { background: transparent; text-decoration: underline wavy var(--c-sunflower); text-underline-offset: 8px; }
+@container dia (max-width: 700px) {
+  .pr-rij { flex-direction: column; gap: 14px; }
+  .pr-raster { --pr-cel: minmax(0, 1fr); width: 100%; max-width: 440px; }
+  .pr-cel { width: auto; }
+  .pr-uitleg { min-width: 0; }
+  .slidev-layout p.pr-groot { font-size: 44px; }
+  .slidev-layout p.pr-strook { font-size: 22px; }
+}
 </style>

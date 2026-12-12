@@ -91,4 +91,10 @@ const fmt2 = (x: number) => x.toFixed(2).replace('.', ',')
 .afk-tabel .is-uit { opacity: 0; }
 .afk-tabel td.is-sleutel { font-weight: 800; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .afk-model, .afk-tabel th, .afk-tabel td { transition: none; } }
+@container dia (max-width: 700px) {
+.afk { grid-template-columns: 1fr; }
+.slidev-layout table.afk-tabel { font-size: 17px; }
+.afk-tabel th, .afk-tabel td { padding-right: 8px; }
+.afk-as { font-size: 16px; }
+}
 </style>

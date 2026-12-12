@@ -67,4 +67,10 @@ const antwoord = computed(() => {
 .dns-boek tr { transition: background-color 0.3s ease; }
 .dns-boek tr.is-rij td { background: var(--c-sunflower); font-weight: 700; }
 .dns-boek td { padding-left: 12px; padding-right: 28px; }
+@container dia (max-width: 700px) {
+  .dns { flex-direction: column; gap: 18px; align-items: stretch; }
+  .dns-gesprek { width: auto; gap: 14px; padding-top: 0; }
+  .slidev-layout table.dns-boek { width: 100%; }
+  .dns-boek td { padding-right: 12px; }
+}
 </style>

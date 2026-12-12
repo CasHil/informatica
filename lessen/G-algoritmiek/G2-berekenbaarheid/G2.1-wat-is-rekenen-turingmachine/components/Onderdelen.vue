@@ -67,5 +67,9 @@ const zinnen = [
 .od-regels th { font-size: 15px; font-weight: 700; color: var(--c-moss); padding: 2px 14px 4px 6px; }
 .od-regels td { font-family: var(--f-mono); padding: 3px 14px 3px 6px; border-bottom: 1px solid var(--c-sage); }
 .slidev-layout p.od-zin { font-size: 24px; margin-top: 14px; min-height: 2.6em; max-width: 860px; }
+@container dia (max-width: 700px) {
+  .od-regels th { font-size: 16px; padding-right: 8px; }
+  .od-regels td { padding-right: 8px; }
+}
 @media (prefers-reduced-motion: reduce) { .od-band, .od-kop, .od-toestand, .od-regels { transition: none; } }
 </style>

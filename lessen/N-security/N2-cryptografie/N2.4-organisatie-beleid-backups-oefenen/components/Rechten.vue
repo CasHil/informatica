@@ -49,4 +49,10 @@ const gezien = computed(() => rechten.value[2].reduce((a, b) => a + b, 0))
 .rc-rij.is-gehackt .rc-cel.is-aan { background: var(--c-sunflower); }
 .rc-uitslag, .rc-beleid { font-size: 22px; margin-top: 10px; transition: opacity 0.4s ease; }
 .rc-uitslag.is-uit, .rc-beleid.is-uit { opacity: 0; }
+@container dia (max-width: 700px) {
+  .rc { width: 100%; }
+  .rc-rij { grid-template-columns: 110px repeat(6, 1fr); gap: 3px; }
+  .rc-kop span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; justify-self: center; }
+  .rc-naam { font-size: 18px; }
+}
 </style>

@@ -97,4 +97,13 @@ const delen = computed(() => b.value.tekst.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filt
 p.fw-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 p.fw-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (max-width: 640px) { .fw-kolommen { grid-template-columns: 1fr; } p.fw-tekst { font-size: 17px; } }
+@container dia (max-width: 700px) {
+  .fw-kolommen { grid-template-columns: minmax(0, 1fr); }
+  .fw-paneel h4 { font-size: 20px; }
+  .fw-regel code { font-size: 18px; }
+  .fw-rol { font-size: 16px; }
+  .fw-vak span { font-size: 16px; color: #625f55; }
+  .fw-uit { font-size: 18px; }
+  p.fw-tekst { font-size: 20px; }
+}
 </style>

@@ -92,4 +92,12 @@ const hoogste = computed(() => Math.max(...laatste.value))
 .hl-werelden { font-size: 17px; line-height: 1.35; color: var(--c-moss); }
 .hl-werelden .nu { font-weight: 900; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .hl-kol i { transition: none; } }
+@container dia (max-width: 700px) {
+.hl-knoppen { flex-wrap: wrap; }
+.hl-knoppen .les-knop { min-height: 36px; }
+.hl-grafiek { gap: 4px; padding: 0 2px; }
+.hl-kol { width: 50px; }
+.hl-kol i { width: 40px; }
+.hl-rij { flex-direction: column; gap: 12px; }
+}
 </style>

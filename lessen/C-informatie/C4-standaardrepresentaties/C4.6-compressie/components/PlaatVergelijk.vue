@@ -22,7 +22,7 @@ const items = computed(() => props.platen.map((p, i) => {
 <template>
   <div class="pv">
     <div v-for="p in items" :key="p.letter" class="pv-kolom">
-      <div class="pv-plaat" :style="{ gridTemplateColumns: `repeat(${BREEDTE}, 10px)` }">
+      <div class="pv-plaat" :style="{ gridTemplateColumns: `repeat(${BREEDTE}, var(--pv-px, 10px))` }">
         <template v-for="(rij, r) in p.rijen" :key="r">
           <span v-for="(teken, c) in rij" :key="r + '-' + c" class="pv-pixel" :class="{ 'is-zwart': teken === '#' }" />
         </template>
@@ -46,4 +46,13 @@ const items = computed(() => props.platen.map((p, i) => {
 .pv-na { font-family: var(--f-mono); font-size: 28px; font-weight: 700; transition: opacity 0.3s ease; border-radius: var(--r-sm); width: max-content; padding: 0 8px; }
 .pv-na.is-uit { opacity: 0; }
 .pv-na.is-groter { background: var(--c-sunflower); color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .pv { gap: 10px; }
+  .pv-kolom { width: auto; flex: 1 1 0; min-width: 0; }
+  .pv-plaat { --pv-px: minmax(0, 1fr); width: 100%; }
+  .pv-pixel { width: auto; height: auto; aspect-ratio: 1; }
+  .pv-letter { font-size: 28px; }
+  .pv-bits { font-size: 20px; }
+  .pv-na { font-size: 20px; padding: 0 4px; }
+}
 </style>

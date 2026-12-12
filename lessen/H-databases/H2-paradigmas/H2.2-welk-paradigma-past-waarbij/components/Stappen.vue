@@ -49,4 +49,11 @@ const regels = computed(() => {
 .st-teller b { font-weight: 900; }
 .st-klein { font-size: 15px; line-height: 1.3; min-height: 0; }
 .st-aanroep { margin-top: 8px; min-height: 0; padding: 8px 16px; }
+@container dia (max-width: 700px) {
+  .st { grid-template-columns: 1fr; gap: 16px; }
+  .st-code { font-size: 16px; padding: 10px 12px; min-height: 0; }
+  .st-klein { font-size: 16px; }
+  .st-aanroep { padding: 8px 12px; }
+  .st-teller { font-size: 20px; }
+}
 </style>

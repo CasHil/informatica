@@ -80,4 +80,15 @@ const toonStippen = (w: number) => props.stippen && w <= 16
 .kr.is-klein .kr-kaart { width: 82px; height: 96px; border-radius: 8px; }
 .kr.is-klein .kr-getal { font-size: 34px; }
 .kr.is-klein .kr-bit { font-size: 34px; }
+@container dia (max-width: 700px) {
+  .kr { gap: 6px; }
+  .kr-kaart { width: 74px; height: 120px; }
+  .kr-stippen { gap: 4px; padding: 6px; }
+  .kr-stippen i { width: 12px; height: 12px; }
+  .kr.is-klein { gap: 5px; }
+  .kr.is-klein .kr-kaart { width: 48px; height: 84px; }
+  .kr.is-klein .kr-getal { font-size: 24px; }
+  .kr.is-klein .kr-bit { font-size: 28px; }
+  .kr-onder { font-size: 18px; }
+}
 </style>

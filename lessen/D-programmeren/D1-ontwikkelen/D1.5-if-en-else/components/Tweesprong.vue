@@ -288,4 +288,12 @@ function samen(kant: boolean) {
 .ts-bal { transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease; }
 .ts-bal circle { fill: var(--c-sunflower); }
 .ts-bal text { font-size: 15px; font-weight: 900; fill: var(--c-ink); font-variant-numeric: tabular-nums; }
+
+/* Telefoon: code en scherm boven, diagram eronder over de hele breedte. */
+@container dia (max-width: 700px) {
+  .ts, .ts.is-kaal { grid-template-columns: minmax(0, 1fr); gap: 16px 0; }
+  .ts.is-kaal .ts-links { order: 0; padding-top: 0; }
+  .ts-code { font-size: 17px; overflow-x: auto; }
+  .ts-bal text { font-size: 16px; }
+}
 </style>

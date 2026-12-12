@@ -106,4 +106,13 @@ function cel(i: number) {
 .sp-adres { font-size: 15px; font-weight: 700; color: var(--c-moss); margin: 1px 0 3px; }
 .slidev-layout p.sp-melding { font-size: 22px; min-height: 1.4em; margin-top: 2px; }
 .slidev-layout p.sp-melding.is-fout { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 8px; }
+@container dia (max-width: 700px) {
+  .sp { flex-direction: column; width: 100%; }
+  .sp-links { width: 100%; }
+  .sp-data { min-height: 36px; box-sizing: border-box; }
+  .sp-knoppen .les-knop { min-height: 36px; min-width: 64px; }
+  .sp-proc { flex-wrap: wrap; }
+  .sp-cel small { font-size: 16px; }
+  .sp-adres { font-size: 16px; }
+}
 </style>

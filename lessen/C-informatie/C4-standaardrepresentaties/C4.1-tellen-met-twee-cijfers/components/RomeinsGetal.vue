@@ -157,4 +157,10 @@ const zeg = computed(() => {
 .slidev-layout p.rg-tel { font-size: 16px; font-weight: 700; color: var(--c-moss); margin: 8px 0 0; }
 .slidev-layout p.rg-zeg { font-size: 18px; margin: 6px 0 0; min-height: 3.4em; line-height: 1.3; }
 @media (prefers-reduced-motion: reduce) { .rg-cel { transition: none; } }
+@container dia (max-width: 700px) {
+  .rg-label input { width: 180px; height: 34px; }
+  .rg-knoppen .les-knop { min-height: 34px; min-width: 34px; }
+  .rg-kol h4 span { font-size: 16px; }
+  .rg-cel small, .rg-bits .rg-cel small { font-size: 16px; }
+}
 </style>

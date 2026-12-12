@@ -74,4 +74,11 @@ const woord = computed(() => ['', 'vertrouwelijkheid', 'integriteit', 'integrite
 .br-onder { margin-top: 14px; display: flex; gap: 20px; align-items: center; min-height: 50px; padding-left: 340px; }
 .br-kopie { background: var(--c-sage); padding: 6px 10px; border-radius: 6px; font-size: 18px; }
 .br-woord { font-size: 26px; font-weight: 900; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .br-rij { flex-direction: column; align-items: stretch; gap: 4px; }
+  .br-hand, .br-hand.is-bank { width: auto; min-height: 0; }
+  .br-brief { font-size: 16px; }
+  .br-pijl { margin-top: 0; width: auto; align-self: center; transform: rotate(90deg); line-height: 1; padding: 4px 0; }
+  .br-onder { padding-left: 0; flex-wrap: wrap; }
+}
 </style>

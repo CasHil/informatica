@@ -151,4 +151,13 @@ const teken = { goed: '✓', fout: '✗', open: '' }
 
 /* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
 .vn-regel.is-nu .vn-nr, .vn-regel.is-nu .vn-tekst, .vn-regel.is-nu .vn-commentaar { color: var(--c-forest); }
+
+/* Telefoon (smalle stage op /vis/): code boven, tests eronder (de kolommen staan inline, vandaar
+   !important); code minstens 16px en schuift binnen het paneel; een lange test loopt door. */
+@container dia (max-width: 700px) {
+  .vn { grid-template-columns: minmax(0, 1fr) !important; }
+  .vn-code { font-size: max(16px, var(--vn-maat)); overflow-x: auto; }
+  .vn-wat { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .vn-teken, .vn-kreeg { font-size: 16px; }
+}
 </style>

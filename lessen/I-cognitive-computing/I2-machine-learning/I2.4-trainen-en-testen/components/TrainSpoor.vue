@@ -112,4 +112,10 @@ const klem = (y: number) => Math.min(10, Math.max(0, y))
 .ts-rij b { font-variant-numeric: tabular-nums; color: var(--c-forest); }
 .ts-rij.is-fout b { background: var(--c-sunflower); color: var(--c-ink); padding: 0 10px; border-radius: var(--r-sm); }
 .slidev-layout p.ts-gedachte { grid-column: 1 / -1; font-size: 22px; min-height: 2.6em; margin: 0; }
+@container dia (max-width: 700px) {
+  .ts { grid-template-columns: 1fr; }
+  .ts-plot { width: 100%; }
+  .ts-tik { font-size: 17px; }
+  .ts-rij { max-width: none; }
+}
 </style>

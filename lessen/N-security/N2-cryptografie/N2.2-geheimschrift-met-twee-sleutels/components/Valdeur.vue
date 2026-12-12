@@ -52,4 +52,13 @@ const rijen = [
 .vd-rij.is-deur { border-left: 6px solid var(--c-sunflower); padding-left: 10px; margin-left: -16px; }
 .vd-noot { font-size: 20px; margin-top: 14px; transition: opacity 0.4s ease; }
 .vd-noot.is-uit { opacity: 0; }
+@container dia (max-width: 700px) {
+  .vd { width: 100%; }
+  .vd-rij { grid-template-columns: 1.4fr 1fr 1fr; gap: 8px; }
+  .vd-naam { font-size: 20px; }
+  .vd-naam i { font-size: 16px; }
+  .vd-getal { font-size: 22px; }
+  .vd-kop { font-size: 18px; }
+  .vd-rij.is-deur { margin-left: 0; padding-left: 6px; }
+}
 </style>

@@ -15,7 +15,7 @@
  *
  * Gedeeld met H3.2: dezelfde component staat in beide lessen.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 type Tr = [string, string, string, number?]
@@ -34,6 +34,9 @@ const props = withDefaults(defineProps<{
 
 const { $clicks } = useSlideContext()
 const klik = computed(() => $clicks.value ?? 0)
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageB.value < 700)
+const W = computed(() => (smal.value ? 435 : 848))
 
 const inUri = computed(() => !props.opbouw && props.uri.length > 0 && klik.value >= props.wisselKlik)
 const alle = computed<Tr[]>(() => (inUri.value ? props.uri : props.namen))
@@ -52,7 +55,7 @@ function tekst(x: string): string {
   return inUri.value ? `ex:${x}` : x
 }
 function isWaarde(x: string) { return x.startsWith('"') }
-function breedte(x: string) { return Math.max(64, tekst(x).length * 10.6 + 28) }
+function breedte(x: string) { return smal.value ? Math.max(56, tekst(x).length * 9.8 + 22) : Math.max(64, tekst(x).length * 10.6 + 28) }
 const H = 38
 
 const knopen = computed(() => {
@@ -100,7 +103,7 @@ const kanten = computed(() => getoond.value.map((t, i) => {
       </template>
       <span v-else class="tg-leeg">Nog geen feiten. Klik voor het eerste feit.</span>
     </div>
-    <svg :viewBox="`0 0 848 ${hoogte}`" :width="848" :height="hoogte" class="tg-svg">
+    <svg :viewBox="`0 0 ${W} ${hoogte}`" :width="W" :height="hoogte" class="tg-svg">
       <defs>
         <marker v-for="m in [['tg-pijl-0', 'var(--c-forest)'], ['tg-pijl-1', 'var(--c-moss)'], ['tg-pijl-aan', 'var(--c-sunflower)']]" :id="m[0]" :key="m[0]" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
           <path d="M0,0 L10,5 L0,10 z" :fill="m[1]" />
@@ -164,6 +167,13 @@ const kanten = computed(() => getoond.value.map((t, i) => {
 .tg-tekst { font-size: 18px; font-family: var(--f-mono); fill: var(--c-ink); }
 .tg-in { animation: tg-in 0.35s ease both; }
 .tg-leg { margin-top: 2px; }
+@container dia (max-width: 700px) {
+  .tg-svg { max-width: 100%; height: auto; }
+  .tg-pred, .tg-tekst { font-size: 16px; }
+  .tg-chip { font-size: 20px; padding: 2px 8px; }
+  .tg-strook { gap: 2px 8px; }
+  .tg-leeg { font-size: 18px; }
+}
 @keyframes tg-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .tg-in, .tg-chip { animation: none; } }
 </style>

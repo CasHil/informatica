@@ -134,4 +134,10 @@ const gedachte = computed(() => {
 .rs-licht.is-rood { background: var(--c-forest); color: var(--c-cream); }
 .slidev-layout p.rs-teller { font-size: 28px; margin: 14px 0 0; }
 .slidev-layout p.rs-gedachte { font-size: 24px; color: var(--c-ink); min-height: 2.6em; margin-top: 16px; max-width: 860px; }
+@container dia (max-width: 700px) {
+.rs { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+.rs-code { overflow-x: auto; }
+.rs-regel { padding: 0 12px; }
+.rs-regel pre { min-height: 34px; display: flex; align-items: center; font-size: 16px; }
+}
 </style>

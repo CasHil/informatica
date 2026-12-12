@@ -68,4 +68,10 @@ const tekst = (p: number) => {
 .gg-balk.is-goed { background: var(--c-forest); }
 .gg-getal { position: relative; background: var(--c-cream); padding: 0 6px; font-size: 30px; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 @media (prefers-reduced-motion: reduce) { .gg-rij, .gg-balk { transition: none; } }
+@container dia (max-width: 700px) {
+  .gg-as { left: 0; }
+  .gg-rij { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .gg-getal { font-size: 26px; }
+  .slidev-layout p.gg-naam { position: relative; z-index: 1; width: fit-content; background: var(--c-cream); padding-right: 6px; }
+}
 </style>

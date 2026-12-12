@@ -135,4 +135,7 @@ const rechts = computed(() => Math.min(Math.max(0, klik.value - aanmelden.length
   text-decoration: underline;
   text-align: center;
 }
+@container dia (max-width: 700px) {
+.od { grid-template-columns: 1fr; gap: 22px; }
+}
 </style>

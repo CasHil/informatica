@@ -44,4 +44,10 @@ const rijen = [
 .nv-tabel tr.is-nu td { background: var(--c-sunflower); }
 .nv-mono { font-family: var(--f-mono); }
 .slidev-layout p.nv-zin { font-size: 28px; margin-top: 22px; min-height: 2.4em; }
+@container dia (max-width: 700px) {
+  .slidev-layout table.nv-tabel { font-size: 18px; }
+  .nv-tabel th { font-size: 16px; padding-right: 8px; }
+  .nv-tabel td { padding: 8px 8px 8px 4px; }
+  .slidev-layout p.nv-zin { font-size: 22px; margin-top: 12px; }
+}
 </style>

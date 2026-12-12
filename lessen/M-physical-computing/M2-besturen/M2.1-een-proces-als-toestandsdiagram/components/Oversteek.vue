@@ -87,4 +87,11 @@ function aan(kleur: string, stand: string) { return kleur === stand }
 .ov-rij { border-bottom: 1px solid var(--c-sage); font-variant-numeric: tabular-nums; }
 .ov-rij.is-nu { background: var(--c-sage); font-weight: 700; }
 .ov-rij.is-niets span:last-child { color: var(--c-moss); font-style: italic; }
+@container dia (max-width: 700px) {
+  .ov { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .ov-lichten { flex-direction: row; flex-wrap: wrap; align-items: flex-start; }
+  .ov-toestand { width: auto; align-self: center; }
+  .ov-kop, .ov-rij { grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1fr); font-size: 18px; gap: 8px; padding: 5px 4px; }
+  .ov-kop { font-size: 16px; }
+}
 </style>

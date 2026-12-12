@@ -213,4 +213,7 @@ function plek(i: number | null) {
   margin-top: 0;
   max-width: 848px;
 }
+@container dia (max-width: 700px) {
+  .spoor-index { font-size: 16px; }
+}
 </style>

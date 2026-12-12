@@ -112,4 +112,14 @@ const naam = computed(() => klik.value >= 2 && klik.value % 2 === 0)
 .slidev-layout p.tn-nr { font-size: 90px; font-weight: 900; line-height: 0.9; color: var(--c-forest); margin: 0; }
 .slidev-layout p.tn-naam { font-size: 34px; font-weight: 900; margin: 4px 0 8px; background: var(--c-sunflower); display: inline-block; border-radius: var(--r-sm); padding: 0 8px; }
 .slidev-layout p.tn-regel { font-size: 24px; line-height: 1.3; margin: 0; }
+@container dia (max-width: 700px) {
+  .tn-rij { grid-template-columns: 1fr; gap: 16px; }
+  .tn-sticker { font-size: 16px; }
+  .tn-veld span { width: 110px; }
+  .slidev-layout p.tn-probleem { font-size: 24px; }
+  .slidev-layout p.tn-nr { font-size: 64px; }
+  .slidev-layout p.tn-naam { font-size: 28px; }
+  .slidev-layout p.tn-regel { font-size: 22px; }
+  .slidev-layout p.tn-vraag, .slidev-layout p.tn-leeg { font-size: 22px; }
+}
 </style>

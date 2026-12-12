@@ -187,4 +187,12 @@ svg.ng-svg text.ng-dur { font-size: 10px; font-family: inherit; }
 .slidev-layout .ng-kaart p { font-size: 14px; margin: 3px 0 0; line-height: 1.25; }
 .slidev-layout .ng-kaart p.ng-grootte { color: var(--c-moss); font-variant-numeric: tabular-nums; }
 .slidev-layout p.ng-zeg { font-size: 16px; margin: 6px 0 0; line-height: 1.3; min-height: 3.6em; }
+@container dia (max-width: 700px) {
+  .ng-svg { max-width: 100%; }
+  svg.ng-svg text.ng-nm { font-size: 23px; }
+  svg.ng-svg text.ng-dur { font-size: 23px; transform: translateY(10px); }
+  .ng-knoppen .les-knop { min-height: 34px; padding: 4px 20px; }
+  .ng-kaart h4 span { font-size: 16px; }
+  .slidev-layout .ng-kaart p { font-size: 16px; }
+}
 </style>

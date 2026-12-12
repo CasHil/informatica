@@ -104,4 +104,13 @@ const namen = ['Rooster', 'Plekken', 'Aankopen']
 .dl-afrij { background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; font-size: 17px; border-radius: 4px; padding: 2px 8px; margin-top: 3px; animation: dl-in 0.3s ease both; }
 @keyframes dl-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .dl-chip, .dl-rij, .dl-afrij { animation: none; } }
+@container dia (max-width: 700px) {
+  .dl { grid-template-columns: 1fr; gap: 16px; }
+  .dl-tabel { grid-template-columns: 30px repeat(4, 1fr); gap: 2px; }
+  .dl-kop { font-size: 16px; }
+  .dl-dag { font-size: 16px; }
+  .dl-chip { font-size: 16px; padding: 0 4px; }
+  .slidev-layout p.dl-leg { flex-wrap: wrap; }
+  .dl-rij { font-size: 18px; }
+}
 </style>

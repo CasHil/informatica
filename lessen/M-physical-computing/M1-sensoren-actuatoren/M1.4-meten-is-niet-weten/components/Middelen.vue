@@ -7,7 +7,7 @@
  *
  * Zet `clicks: 3` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const rijen = [
@@ -22,11 +22,12 @@ const TOT = 211
 const { $clicks } = useSlideContext()
 const klikken = computed(() => $clicks.value ?? 0)
 
-const B = 700
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const B = computed(() => (stageBreedte.value < 700 ? Math.max(300, stageBreedte.value - 40) : 700))
 const L = 20
-const R = B - 20
+const R = computed(() => B.value - 20)
 function x(w: number) {
-  return L + ((w - VAN) / (TOT - VAN)) * (R - L)
+  return L + ((w - VAN) / (TOT - VAN)) * (R.value - L)
 }
 function spreiding(w: number[]) {
   return Math.round((Math.max(...w) - Math.min(...w)) * 10) / 10
@@ -82,4 +83,12 @@ const ticks = Array.from({ length: TOT - VAN + 1 }, (_, i) => VAN + i)
 .md-spreiding b { font-size: 32px; font-variant-numeric: tabular-nums; }
 .md-schaal { margin-left: 212px; width: calc(100% - 342px); }
 .md-tik { font-size: 15px; text-anchor: middle; fill: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .md-rij { grid-template-columns: 1fr auto; row-gap: 0; }
+  .md-naam { grid-column: 1; grid-row: 1; }
+  .md-spreiding { grid-column: 2; grid-row: 1; text-align: right; }
+  .md-svg { grid-column: 1 / -1; grid-row: 2; }
+  .md-schaal { margin-left: 0; width: 100%; }
+  .md-tik { font-size: 16px; }
+}
 </style>

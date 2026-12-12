@@ -177,4 +177,14 @@ const html = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 .bb-tak { position: absolute; transform: translate(-50%, 0); font-size: 13px; font-weight: 800; background: var(--c-cream, #f5efe0); padding: 0 4px; border-radius: 4px; }
 .bb-tekst { margin: 14px 0 0; font-size: 17px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .bb-knoop { transition: none; } }
+@container dia (max-width: 700px) {
+  .bb-boven { flex-direction: column; gap: 12px; }
+  .bb-tabel { font-size: 16px; }
+  .bb-tabel th { font-size: 16px; }
+  .bb-boom { flex: none; width: 100%; min-width: 0; }
+  .bb-knoop { width: 32%; min-width: 0; font-size: 16px; padding: 4px 4px; }
+  .bb-knoop b, .bb-knoop span { font-size: 16px; }
+  .bb-tak { font-size: 16px; }
+  .bb-tekst { font-size: 20px; }
+}
 </style>

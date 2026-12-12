@@ -10,7 +10,7 @@
  *   <FotoNet />                       begint met de ster
  *   <FotoNet modus="gelijk" :uit="[0]" />
  */
-import { computed, ref } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 
 const props = withDefaults(defineProps<{
   modus?: 'ster' | 'gelijk'
@@ -26,18 +26,25 @@ const houdt = {
   gelijk: ['AD', 'B', 'C', 'A', 'B', 'CD'],
 }
 
+// Breedte van het podium: 960 in de dia's. Op een smalle telefoon krijgt de tekening de breedte van het podium.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const W = computed(() => (smal.value ? breedte.value - 40 : 880))
+const CX = computed(() => W.value / 2)
+const RX = computed(() => (smal.value ? (W.value - 135) / 2 : 320))
+
 const plek = computed(() => {
   const p: { x: number; y: number }[] = []
   for (let i = 0; i < 6; i++) {
     if (modus.value === 'ster') {
-      if (i === 0) p.push({ x: 440, y: 150 })
+      if (i === 0) p.push({ x: CX.value, y: 150 })
       else {
         const hoek = ((-90 + 72 * (i - 1)) * Math.PI) / 180
-        p.push({ x: 440 + 320 * Math.cos(hoek), y: 150 + 105 * Math.sin(hoek) })
+        p.push({ x: CX.value + RX.value * Math.cos(hoek), y: 150 + 105 * Math.sin(hoek) })
       }
     } else {
       const hoek = ((-90 + 60 * i) * Math.PI) / 180
-      p.push({ x: 440 + 320 * Math.cos(hoek), y: 150 + 105 * Math.sin(hoek) })
+      p.push({ x: CX.value + RX.value * Math.cos(hoek), y: 150 + 105 * Math.sin(hoek) })
     }
   }
   return p
@@ -93,7 +100,7 @@ function kies(m: 'ster' | 'gelijk') {
       <button class="les-knop" :class="{ 'is-stil': modus !== 'gelijk' }" @click.stop="kies('gelijk')">Elk een stuk, elke foto twee keer</button>
       <button class="les-knop is-stil" :disabled="uit.length === 0" @click.stop="uit = []">Alles weer aan</button>
     </div>
-    <svg class="fn-svg" viewBox="0 0 880 300" role="img" aria-label="Zes computers en vier foto's">
+    <svg class="fn-svg" :viewBox="`0 0 ${W} 300`" role="img" aria-label="Zes computers en vier foto's">
       <line
         v-for="([a, b], k) in lijnen" :key="k"
         :x1="plek[a].x" :y1="plek[a].y" :x2="plek[b].x" :y2="plek[b].y"
@@ -141,4 +148,10 @@ function kies(m: 'ster' | 'gelijk') {
 .slidev-layout p.fn-uitslag { font-size: 22px; margin: 4px 0 0; }
 .fn-groot { font-weight: 900; font-size: 30px; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .fn-node { transition: none; } }
+@container dia (max-width: 700px) {
+  .fn-knoppen { flex-wrap: wrap; }
+  .fn-knoppen .les-knop { min-height: 36px; }
+  .fn-svg { height: auto; }
+  .fn-naam { font-size: 16px; }
+}
 </style>

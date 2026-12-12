@@ -59,4 +59,9 @@ const regel = [
 .pt-prog span { font-family: var(--f-mono); font-size: 20px; font-weight: 700; }
 .pt-prog.is-aan { background: var(--c-sunflower); }
 .slidev-layout .pt-regel { margin-top: 18px; font-size: 26px; font-weight: 700; min-height: 36px; }
+@container dia (max-width: 700px) {
+  .pt-kolommen { flex-direction: column; gap: 16px; align-items: stretch; }
+  .pt-doos { flex: none; }
+  .slidev-layout .pt-regel { font-size: 24px; }
+}
 </style>

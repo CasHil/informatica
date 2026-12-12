@@ -123,7 +123,7 @@ const wijzerPlek = computed(() => {
         class="kb-kaart"
         :class="{ 'is-gepakt': nu.kaart === i, 'is-nieuw': nu.nieuw && nu.kaart === i && nu.sleutel === undefined }"
       >
-        <span v-if="!kaal" class="kb-plek">{{ i }}</span>
+        <span v-if="!kaal" class="kb-plek">{{ i }}<span v-if="nu.wijzer !== undefined && nu.kaart === i" class="kb-plek-wijzer"> ← {{ nu.wijzer }}</span></span>
         <div class="kb-blad">
           <div
             v-for="(w, s) in k"
@@ -234,4 +234,17 @@ const wijzerPlek = computed(() => {
 .kb.is-kaal { margin: 18px 0 22px; }
 .kb.is-kaal .kb-paar { font-size: 22px; padding: 6px 8px; }
 .slidev-layout p.kb-zeg { font-size: 24px; line-height: 1.3; min-height: 2.6em; margin: 14px 0 0; max-width: none; }
+.kb-plek-wijzer { display: none; }
+@container dia (max-width: 700px) {
+  .kb-boven { grid-template-columns: minmax(0, 1fr); }
+  .kb-code { overflow-x: auto; font-size: 18px; }
+  .kb-wijzers { display: none; }
+  .kb-plek-wijzer { display: inline; color: var(--c-forest); }
+  .kb-rij { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)) !important; }
+  .kb-plek, .kb-wijzer { font-size: 18px; }
+  .kb-rij { gap: 10px; }
+  .kb-blad { padding: 8px 6px; box-sizing: border-box; }
+  .kb-paar, .kb.is-vol .kb-paar { font-size: 16.5px; padding: 3px 2px; }
+  .kb.is-kaal .kb-paar { font-size: 20px; }
+}
 </style>

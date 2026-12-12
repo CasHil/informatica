@@ -98,4 +98,12 @@ function delen(i: number): { groot: string; klein: string } {
 .km-cel.is-teller:not(.is-van) { box-shadow: 0 0 0 3px var(--c-moss); }
 .km-adres { font-size: 16px; font-weight: 700; color: var(--c-moss); margin-top: 2px; margin-bottom: 6px; }
 .slidev-layout p.km-tekst { font-size: 24px; margin-top: 2px; min-height: 1.5em; }
+@container dia (max-width: 700px) {
+  .km { width: 100%; }
+  .km-proc { flex-wrap: wrap; gap: 8px 14px; }
+  .km-breed { flex: 1 1 100%; }
+  .km-breed span.km-ir { flex: 1; min-width: 0; }
+  .km-rij { grid-template-columns: repeat(5, 1fr); gap: 4px; }
+  .km-cel small { font-size: 16px; }
+}
 </style>

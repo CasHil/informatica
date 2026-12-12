@@ -119,4 +119,11 @@ const regels = computed<string[]>(() => {
 .slidev-layout ol.hr-regels > li::marker { content: ''; }
 .slidev-layout ol.hr-regels > li.is-aan { opacity: 1; color: #625F55; }
 .slidev-layout ol.hr-regels > li.is-nu { opacity: 1; color: var(--c-ink); font-weight: 700; }
+@container dia (max-width: 700px) {
+  .hr-rij { gap: 10px; flex-wrap: wrap; }
+  .hr-teken { font-size: 52px; min-width: 76px; height: 80px; padding: 0 8px; }
+  .hr-antwoord { font-size: 52px; margin-left: 4px; min-width: 100px; height: 80px; padding: 0 10px; }
+  .hr-plek { font-size: 20px; }
+  .slidev-layout ol.hr-regels > li { font-size: 24px; }
+}
 </style>

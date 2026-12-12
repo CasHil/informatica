@@ -169,4 +169,11 @@ const gedachte = computed(() => {
 .mb-tel strong { color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .mb-ander { opacity: 0; transition: opacity 0.35s ease; }
 .mb-ander.is-aan { opacity: 1; }
+@container dia (max-width: 700px) {
+  .mb { grid-template-columns: 1fr; gap: 12px; }
+  .mb-groepen { gap: 10px !important; }
+  .mb-vak { width: 40px; height: 40px; font-size: 22px; }
+  .mb-rij { height: 40px; margin-bottom: 6px; }
+  .slidev-layout p.mb-gedachte { min-height: 5em; }
+}
 </style>

@@ -9,9 +9,12 @@
  * `begin` is het stadium bij klik 0; de slide krijgt `clicks:` gelijk aan het aantal
  * stadia dat nog volgt. Slide A: begin 0, clicks 2. Slide B: begin 2, clicks 3.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
+// Narrow stage (phone): the three groups become rows, the three layers columns.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
 const props = withDefaults(defineProps<{ begin?: number }>(), { begin: 0 })
 
 type Eig = 0 | 1 | 2 // 0 vertrouwelijkheid, 1 integriteit, 2 beschikbaarheid
@@ -52,7 +55,34 @@ function binnenVak(k: Kaart, vak: (x: Kaart) => string) {
   return kaarten.filter(x => !x.leeg && vak(x) === vak(k) && kaarten.indexOf(x) < kaarten.indexOf(k)).length
 }
 
+const KS = 96 // card height in the grid on a phone
+const BAND_KOP = 36
+/** Phone: per group the number of cards stacked in one cell (at least 1). */
+const stapel = (e: number) => Math.max(1, ...[0, 1, 2].map((l) => kaarten.filter((x) => !x.leeg && x.eig === e && x.laag === l).length))
+const bandHoogte = (e: number) => (stadium.value >= 3 ? stapel(e) * (KS + 4) : 84)
+const bandTop = (e: number) => {
+  let t = stadium.value >= 3 ? 32 : 4
+  for (let i = 0; i < e; i++) t += BAND_KOP + bandHoogte(i) + 10
+  return t
+}
+const hoogteSmal = computed(() => bandTop(3))
+function stijlSmal(k: Kaart) {
+  const s = stadium.value
+  const W = breedte.value - 40
+  if (s === 0 && !k.leeg) {
+    const i = k.volg
+    return { left: `${(i % 2) * (W / 2 + 3)}px`, top: `${4 + Math.floor(i / 2) * 92}px`, width: `${W / 2 - 3}px`, height: '84px', opacity: 1 }
+  }
+  if (s <= 2 && !k.leeg) {
+    const n = binnenVak(k, (x) => String(x.eig))
+    return { left: `${n * (W / 2 + 3)}px`, top: `${bandTop(k.eig) + BAND_KOP}px`, width: `${W / 2 - 3}px`, height: '84px', opacity: 1 }
+  }
+  const n = k.leeg ? 0 : binnenVak(k, (x) => `${x.eig}-${x.laag}`)
+  const bw = (W - 10) / 3
+  return { left: `${k.laag * (bw + 5)}px`, top: `${bandTop(k.eig) + BAND_KOP + n * (KS + 4)}px`, width: `${bw}px`, height: `${KS}px`, opacity: k.leeg ? (s >= 4 ? 1 : 0) : 1 }
+}
 function stijl(k: Kaart) {
+  if (smal.value) return stijlSmal(k)
   const s = stadium.value
   if (k.leeg) {
     const zichtbaar = s >= 4
@@ -72,15 +102,24 @@ function stijl(k: Kaart) {
   return { left: `${160 + k.eig * 240}px`, top: `${KOP_H + k.laag * RIJ_H + n * (KAART_H + 4)}px`, width: '230px', height: `${KAART_H}px`, opacity: 1 }
 }
 
+function laagStijl(i: number) {
+  const opacity = stadium.value >= 3 ? 1 : 0
+  if (smal.value) {
+    const bw = (breedte.value - 50) / 3
+    return { top: '0px', left: `${i * (bw + 5)}px`, width: `${bw}px`, height: '28px', opacity }
+  }
+  return { top: `${KOP_H + i * RIJ_H}px`, opacity }
+}
 function kopStijl(i: number) {
   const s = stadium.value
+  if (smal.value) return { left: '0px', top: `${bandTop(i)}px`, width: `${breedte.value - 40}px`, height: `${BAND_KOP - 4}px`, opacity: s >= 2 ? 1 : 0 }
   const x = s >= 3 ? 160 + i * 240 : i * 300
   return { left: `${x}px`, width: s >= 3 ? '230px' : '280px', opacity: s >= 2 ? 1 : 0 }
 }
 </script>
 
 <template>
-  <div class="gv" :style="{ height: `${KOP_H + 3 * RIJ_H}px` }">
+  <div class="gv" :style="{ height: `${smal ? hoogteSmal : KOP_H + 3 * RIJ_H}px` }">
     <div v-for="(kop, i) in koppen" :key="kop.naam" class="gv-kop" :style="kopStijl(i)">
       <b>{{ kop.naam }}</b>
       <span>{{ kop.sub }}</span>
@@ -89,7 +128,7 @@ function kopStijl(i: number) {
       v-for="(l, i) in lagen"
       :key="l"
       class="gv-laag"
-      :style="{ top: `${KOP_H + i * RIJ_H}px`, opacity: stadium >= 3 ? 1 : 0 }"
+      :style="laagStijl(i)"
     >
       {{ l }}
     </div>
@@ -150,4 +189,13 @@ function kopStijl(i: number) {
 }
 .gv-kaart.is-vraag { justify-content: center; }
 .gv-vraagteken { font-size: 30px; font-weight: 900; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .gv { width: 100%; }
+  .gv-kop { flex-direction: row; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .gv-kop b { font-size: 20px; }
+  .gv-kop span { font-size: 16px; }
+  .gv-laag { font-size: 16px; line-height: 1.1; }
+  .gv-kaart { font-size: 16px; padding: 4px 8px; }
+  .gv-vraagteken { font-size: 30px; }
+}
 </style>

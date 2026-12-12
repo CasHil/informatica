@@ -36,4 +36,7 @@ const nu = computed(() => (n.value > 0 ? props.stappen[n.value - 1] : null))
 
 <style>
 .slidev-layout p.ks-zeg { font-size: 24px; color: var(--c-ink); min-height: 34px; margin-top: 6px; }
+@container dia (max-width: 700px) {
+  .slidev-layout p.ks-zeg { font-size: 20px; }
+}
 </style>

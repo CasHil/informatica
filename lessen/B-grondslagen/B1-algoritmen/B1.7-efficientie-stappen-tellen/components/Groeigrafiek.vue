@@ -6,7 +6,7 @@
  * Klik 4: de waarden bij n = 1000. Het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 4` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -16,6 +16,12 @@ const klik = computed(() => Math.min(4, Math.max(0, ($clicks.value ?? 0) - props
 const B = 520
 const H = 280
 const max = 1000
+// Smal scherm: de grafiek krimpt mee met het scherm en de letters groeien mee, zodat ze leesbaar blijven (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const links = computed(() => (stageBreedte.value < 700 ? 80 : 60))
+const totB = computed(() => B + links.value + 24)
+const wPx = computed(() => Math.min(totB.value, stageBreedte.value - 40))
+const tekstPx = computed(() => Math.max(18, Math.ceil(16.5 / (wPx.value / totB.value))))
 const x = (n: number) => (n / max) * B
 const y = (v: number) => H - (Math.min(v, max) / max) * H
 
@@ -34,8 +40,8 @@ const assen = [0, 250, 500, 750, 1000]
 
 <template>
   <div class="gg">
-    <svg :width="B + 84" :height="H + 80" class="gg-svg">
-      <g transform="translate(60, 30)">
+    <svg :width="wPx" :height="wPx * (H + 80) / totB" :viewBox="`0 0 ${totB} ${H + 80}`" class="gg-svg" :style="{ '--gg-as': tekstPx + 'px' }">
+      <g :transform="`translate(${links}, 30)`">
         <text :x="-10" :y="-14" class="gg-as" text-anchor="start">vergelijkingen</text>
         <line v-for="v in assen" :key="`h${v}`" :x1="0" :x2="B" :y1="y(v)" :y2="y(v)" class="gg-raster" />
         <text v-for="v in assen" :key="`ty${v}`" :x="-10" :y="y(v) + 6" class="gg-as" text-anchor="end">{{ v }}</text>
@@ -58,7 +64,7 @@ const assen = [0, 250, 500, 750, 1000]
 <style>
 .gg { display: grid; grid-template-columns: 604px 1fr; gap: 16px; align-items: start; margin-top: 4px; }
 .gg-raster { stroke: var(--c-sage); stroke-width: 1; }
-.gg-as { font-size: 18px; fill: var(--c-moss); font-family: var(--f-sans); }
+.gg-as { font-size: var(--gg-as, 18px); fill: var(--c-moss); font-family: var(--f-sans); }
 .gg-lijn {
   fill: none;
   stroke-width: 4;
@@ -85,4 +91,7 @@ const assen = [0, 250, 500, 750, 1000]
 .gg-streep.is-kwadratisch { background: var(--c-sunflower); }
 .gg-klein { display: block; font-size: 18px; color: var(--c-moss); padding-left: 34px; }
 .gg-legenda p.gg-1000 { margin-top: 26px; }
+@container dia (max-width: 700px) {
+  .gg { grid-template-columns: 1fr; }
+}
 </style>

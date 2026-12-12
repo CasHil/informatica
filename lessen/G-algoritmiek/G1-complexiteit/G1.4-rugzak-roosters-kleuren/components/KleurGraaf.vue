@@ -134,6 +134,13 @@ const R = 24
 .kg-knoop.kleur-1 .kg-naam, .kg-knoop.kleur-4 .kg-naam { fill: var(--c-cream); }
 .kg-nr { font-family: var(--f-sans); font-size: 18px; font-weight: 900; fill: var(--c-ink); }
 .kg-voet { display: flex; gap: 24px; align-items: center; font-size: 22px; margin-top: 4px; }
+@container dia (max-width: 700px) {
+  .kg svg { max-width: 100%; height: auto; }
+  .kg-naam { font-size: 24px; }
+  .kg-nr { font-size: 22px; }
+  .kg-voet { font-size: 20px; flex-wrap: wrap; gap: 8px 24px; }
+  .kg-voet .les-knop { min-height: 36px; }
+}
 @media (prefers-reduced-motion: reduce) {
   .kg-knoop circle { transition: none; }
 }

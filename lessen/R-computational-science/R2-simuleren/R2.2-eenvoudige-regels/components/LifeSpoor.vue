@@ -95,4 +95,7 @@ const cellen = computed(() => {
 .ls-leeft { fill: var(--c-forest); }
 .ls-spoor { fill: none; stroke: var(--c-moss); stroke-width: 2.5; stroke-dasharray: 5 4; }
 .slidev-layout p.ls-tekst { font-size: 26px; margin: 10px 0 0; }
+@container dia (max-width: 700px) {
+.ls svg { max-width: 100%; height: auto; }
+}
 </style>

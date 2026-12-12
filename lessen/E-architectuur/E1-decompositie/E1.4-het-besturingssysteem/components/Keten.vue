@@ -73,4 +73,11 @@ const pijl = [
 .kt-zegt { font-size: 22px; font-weight: 700; }
 .kt-pijl { height: 28px; text-align: center; font-size: 26px; line-height: 28px; font-weight: 900; color: var(--c-forest); }
 .slidev-layout p.kt-gedachte { font-size: var(--t-body); min-height: 2.6em; margin-top: 12px; }
+@container dia (max-width: 700px) {
+  .kt { max-width: 100%; }
+  .kt-laag { grid-template-columns: 1fr; gap: 2px; height: 116px; padding: 8px 14px; align-content: center; }
+  .kt-laagnaam { font-size: 16px; }
+  .kt-wie b { font-size: 22px; }
+  .kt-zegt { font-size: 20px; line-height: 1.2; min-height: 2.4em; }
+}
 </style>

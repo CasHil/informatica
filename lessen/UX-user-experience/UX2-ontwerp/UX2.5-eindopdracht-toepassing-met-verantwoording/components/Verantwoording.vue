@@ -28,4 +28,8 @@ const klik = computed(() => Math.max(0, $clicks.value ?? 0))
 .vw-deel.is-zicht { opacity: 1; transform: none; }
 .vw-deel b { color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .vw-deel { transition: none; } }
+@container dia (max-width: 700px) {
+.vw { width: 100%; }
+.vw-deel { grid-template-columns: 1fr; gap: 2px; }
+}
 </style>

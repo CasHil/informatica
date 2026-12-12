@@ -67,4 +67,7 @@ const zin = computed(() => {
 .vb { display: grid; grid-template-columns: 540px 1fr; gap: 28px; align-items: start; margin-top: 4px; }
 .slidev-layout p.vb-getal { font-size: 72px; font-weight: 900; line-height: 1; margin: 12px 0 0; color: var(--c-forest); }
 .slidev-layout p.vb-zin { font-size: 24px; margin-top: 16px; min-height: 3.2em; }
+@container dia (max-width: 700px) {
+  .vb { grid-template-columns: 1fr; gap: 8px; }
+}
 </style>

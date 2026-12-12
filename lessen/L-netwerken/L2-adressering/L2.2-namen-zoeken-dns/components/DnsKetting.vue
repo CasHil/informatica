@@ -8,7 +8,7 @@
  *   <DnsKetting scenario="antwoord" />      dezelfde naam nog eens: antwoord uit het geheugen, 2 berichten
  *   <DnsKetting scenario="verwijzing" />    andere naam, zelfde domein: 4 berichten
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -16,14 +16,33 @@ const props = withDefaults(defineProps<{
   at?: number
 }>(), { scenario: 'vol', at: 1 })
 
-const kolommen = [
-  { id: 'jij', naam: 'Jij', x: 75 },
-  { id: 'res', naam: 'resolver', x: 255 },
-  { id: 'wortel', naam: 'wortelserver', x: 435 },
-  { id: 'tld', naam: '.example', x: 615 },
-  { id: 'dom', naam: 'domeinserver', x: 775 },
-]
-const kolom = (id: string) => kolommen.find(k => k.id === id)!
+// Breedte van het podium: 960 in de dia's. Op een smalle telefoon krijgt de tekening de breedte van het podium,
+// blijven de letters op ware grootte en staan de kopjes om en om op twee regels.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const W = computed(() => (smal.value ? breedte.value - 40 : 848))
+const kolommen = computed(() => {
+  const x = smal.value ? [35, 120, 205, 290, 368].map(v => (v * W.value) / 435) : [75, 255, 435, 615, 775]
+  return [
+    { id: 'jij', naam: 'Jij', x: x[0] },
+    { id: 'res', naam: 'resolver', x: x[1] },
+    { id: 'wortel', naam: 'wortelserver', x: x[2] },
+    { id: 'tld', naam: '.example', x: x[3] },
+    { id: 'dom', naam: 'domeinserver', x: x[4] },
+  ]
+})
+const kolom = (id: string) => kolommen.value.find(k => k.id === id)!
+const kop = (k: { id: string; naam: string }) => (k.id === 'jij' ? vrager.value : k.naam)
+const koptop = (i: number) => (smal.value && i % 2 === 1 ? 40 : 4)
+const kopbreed = (k: { id: string; naam: string }) => (smal.value ? kop(k).length * 9 + 18 : 116)
+// Tekst bij een pijl: midden tussen de kolommen, maar binnen de tekening.
+const tekstbreed = (t: string) => t.length * 8.7 + 16
+const tekstx = (b: { van: string; naar: string; tekst: string }) => {
+  const mid = (kolom(b.van).x + kolom(b.naar).x) / 2
+  if (!smal.value) return mid
+  const half = tekstbreed(b.tekst) / 2
+  return Math.min(W.value - half - 2, Math.max(half + 2, mid))
+}
 
 interface Bericht { van: string; naar: string; tekst: string; zeg: string; antwoord?: boolean; adres?: boolean }
 
@@ -52,9 +71,9 @@ const alle = computed<Bericht[]>(() => {
 
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), alle.value.length))
-const rij = 28
-const top = 62
-const hoogte = computed(() => top + alle.value.length * rij + 10)
+const rij = computed(() => (smal.value ? 34 : 28))
+const top = computed(() => (smal.value ? 104 : 62))
+const hoogte = computed(() => top.value + alle.value.length * rij.value + 10)
 const vrager = computed(() => (props.scenario === 'vol' ? 'Jij' : 'Noor'))
 const zin = computed(() => (stap.value === 0
   ? 'Een resolver zoekt de naam voor je op. Welke server vraagt hij als eerste?'
@@ -69,20 +88,20 @@ const pijl = (b: Bericht) => {
 
 <template>
   <div class="dk">
-    <svg :viewBox="`0 0 848 ${hoogte}`" width="848" :height="hoogte" role="img" aria-label="Berichten van een DNS-opzoeking tussen vrager, resolver en servers">
-      <g v-for="k in kolommen" :key="k.id">
-        <line :x1="k.x" :x2="k.x" y1="40" :y2="hoogte" stroke="var(--c-sage)" stroke-width="3" />
-        <rect :x="k.x - 58" y="4" width="116" height="34" rx="6" fill="var(--c-forest)" />
-        <text :x="k.x" y="27" text-anchor="middle" class="dk-kop">{{ k.id === 'jij' ? vrager : k.naam }}</text>
+    <svg :viewBox="`0 0 ${W} ${hoogte}`" :width="W" :height="hoogte" role="img" aria-label="Berichten van een DNS-opzoeking tussen vrager, resolver en servers">
+      <g v-for="(k, i) in kolommen" :key="k.id">
+        <line :x1="k.x" :x2="k.x" :y1="smal ? koptop(i) + 34 : 40" :y2="hoogte" stroke="var(--c-sage)" stroke-width="3" />
+        <rect :x="k.x - kopbreed(k) / 2" :y="koptop(i)" :width="kopbreed(k)" height="34" rx="6" fill="var(--c-forest)" />
+        <text :x="k.x" :y="koptop(i) + 23" text-anchor="middle" class="dk-kop">{{ kop(k) }}</text>
       </g>
       <g v-for="(b, i) in alle.slice(0, stap)" :key="i" :transform="`translate(0, ${top + i * rij})`">
         <line :x1="kolom(b.van).x" :x2="kolom(b.naar).x" y1="0" y2="0" :stroke="b.antwoord ? 'var(--c-moss)' : 'var(--c-forest)'" stroke-width="3" :stroke-dasharray="b.antwoord ? '7 4' : ''" />
         <polygon :points="pijl(b)" :fill="b.antwoord ? 'var(--c-moss)' : 'var(--c-forest)'" />
         <rect
           v-if="b.adres"
-          :x="(kolom(b.van).x + kolom(b.naar).x) / 2 - b.tekst.length * 4.6 - 8" y="-22" :width="b.tekst.length * 9.2 + 16" height="20" rx="4" fill="var(--c-sunflower)"
+          :x="tekstx(b) - (smal ? tekstbreed(b.tekst) / 2 : b.tekst.length * 4.6 + 8)" :y="smal ? -25 : -22" :width="smal ? tekstbreed(b.tekst) : b.tekst.length * 9.2 + 16" :height="smal ? 24 : 20" rx="4" fill="var(--c-sunflower)"
         />
-        <text :x="(kolom(b.van).x + kolom(b.naar).x) / 2" y="-7" text-anchor="middle" class="dk-t">{{ b.tekst }}</text>
+        <text :x="tekstx(b)" y="-7" text-anchor="middle" class="dk-t">{{ b.tekst }}</text>
       </g>
     </svg>
     <p class="dk-zin">{{ zin }}</p>
@@ -94,4 +113,8 @@ const pijl = (b: Bericht) => {
 .dk-kop { font-size: 16px; font-weight: 700; fill: var(--c-cream); font-family: var(--f-sans); }
 .dk-t { font-size: 15px; font-weight: 700; fill: var(--c-ink); font-family: var(--f-sans); }
 .slidev-layout p.dk-zin { font-size: 22px; min-height: 2.6em; margin-top: 10px; max-width: 848px; }
+@container dia (max-width: 700px) {
+  .dk-kop, .dk-t { font-size: 16px; }
+  .slidev-layout p.dk-zin { max-width: 100%; }
+}
 </style>

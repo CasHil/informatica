@@ -111,4 +111,14 @@ function opnieuw() {
 .slidev-layout p.pg-uit { font-size: 26px; font-weight: 700; min-height: 110px; margin: 0; }
 .pg-docent { display: flex; gap: 10px; margin-top: 10px; }
 .pg-docent .les-knop { font-size: 18px; padding: 4px 10px; }
+@container dia (max-width: 700px) {
+  .pg { grid-template-columns: 1fr; gap: 16px; }
+  .pg-scherm { height: auto; min-height: 300px; }
+  .pg-knoppen { flex-wrap: wrap; }
+  .pg-naam { font-size: 16px; }
+  .pg-tekst { font-size: 22px; }
+  .slidev-layout p.pg-uit { font-size: 22px; min-height: 90px; }
+  .pg-docent { flex-wrap: wrap; }
+  .pg-docent .les-knop { min-height: 36px; }
+}
 </style>

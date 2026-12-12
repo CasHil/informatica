@@ -90,4 +90,8 @@ const stand = (i: number) => (zienB(i) && zienC(i) ? 'beide' : zienB(i) ? 'beric
 .dk-beide { width: 18px; height: 18px; background: var(--c-forest); box-shadow: 0 0 0 3px var(--c-sunflower); }
 .dk-regel { font-size: 24px; line-height: 1.25; color: var(--c-ink); margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .dk-punt { transition: none; } }
+@container dia (max-width: 700px) {
+.dk { grid-template-columns: 1fr; gap: 14px; }
+.dk-kaart { width: min(360px, 100%); height: auto; justify-self: center; }
+}
 </style>

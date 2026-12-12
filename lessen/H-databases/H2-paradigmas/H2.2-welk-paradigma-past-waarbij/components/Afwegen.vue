@@ -121,4 +121,12 @@ const rechts = computed(() => (wijzig.value ? '2 plekken' : '1 document'))
 .af-teller { margin-top: 8px; font-size: 34px; color: var(--c-forest); opacity: 0; transition: opacity 0.3s ease; min-height: 1.3em; }
 .af-teller.is-zichtbaar { opacity: 1; }
 .af-teller b { font-weight: 900; }
+@container dia (max-width: 700px) {
+  .af { grid-template-columns: 1fr; gap: 14px; }
+  .af-titel { font-size: 20px; }
+  .af-tabellen { grid-template-columns: 1fr; }
+  .af-tabel caption { font-size: 16px; }
+  .af-tabel th, .af-tabel td, .af-tabellen.is-een .af-tabel th, .af-tabellen.is-een .af-tabel td { font-size: 16px; padding: 2px 8px 2px 4px; }
+  .af-doc { font-size: 16px; }
+}
 </style>

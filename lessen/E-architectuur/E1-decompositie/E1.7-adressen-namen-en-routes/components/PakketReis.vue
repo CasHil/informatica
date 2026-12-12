@@ -9,7 +9,7 @@
  *
  *   <PakketReis />   <PakketReis modus="storing" />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ modus?: 'normaal' | 'storing'; at?: number }>(), {
@@ -18,7 +18,19 @@ const props = withDefaults(defineProps<{ modus?: 'normaal' | 'storing'; at?: num
 })
 
 type Knoop = 'sam' | 'dns' | 'r1' | 'r2' | 'r3' | 'r4' | 'srv'
-const knopen: Record<Knoop, { x: number; y: number; w: number; naam: string; sub: string }> = {
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
+type Plek = { x: number; y: number; w: number; naam: string; sub: string }
+const knopenSmal: Record<Knoop, Plek> = {
+  dns: { x: 330, y: 70, w: 150, naam: 'DNS', sub: 'telefoonboek' },
+  sam: { x: 110, y: 70, w: 150, naam: 'Sam', sub: '192.0.2.10' },
+  r1: { x: 218, y: 180, w: 90, naam: 'R1', sub: '' },
+  r2: { x: 110, y: 290, w: 124, naam: 'R2', sub: '' },
+  r4: { x: 326, y: 290, w: 90, naam: 'R4', sub: '' },
+  r3: { x: 218, y: 400, w: 90, naam: 'R3', sub: '' },
+  srv: { x: 218, y: 510, w: 170, naam: 'example.com', sub: '203.0.113.80' },
+}
+const knopenBreed: Record<Knoop, Plek> = {
   sam: { x: 70, y: 150, w: 120, naam: 'Sam', sub: '192.0.2.10' },
   dns: { x: 70, y: 38, w: 120, naam: 'DNS', sub: 'telefoonboek' },
   r1: { x: 250, y: 150, w: 90, naam: 'R1', sub: '' },
@@ -27,6 +39,7 @@ const knopen: Record<Knoop, { x: number; y: number; w: number; naam: string; sub
   r3: { x: 630, y: 150, w: 90, naam: 'R3', sub: '' },
   srv: { x: 770, y: 150, w: 132, naam: 'example.com', sub: '203.0.113.80' },
 }
+const knopen = computed(() => (smal.value ? knopenSmal : knopenBreed))
 const lijnen: [Knoop, Knoop][] = [
   ['sam', 'dns'], ['sam', 'r1'], ['r1', 'r2'], ['r1', 'r4'], ['r2', 'r3'], ['r4', 'r3'], ['r3', 'srv'],
 ]
@@ -84,8 +97,8 @@ function dnsLijn(a: Knoop, k: Knoop) {
 }
 const pakketPlek = computed(() => {
   const k = b.value.pakket
-  if (!k) return { x: knopen.sam.x, y: knopen.sam.y - 50 }
-  return { x: knopen[k].x, y: knopen[k].y - 46 }
+  if (!k) return { x: knopen.value.sam.x, y: knopen.value.sam.y - 50 }
+  return { x: knopen.value[k].x, y: knopen.value[k].y - 46 }
 })
 const tabel = computed(() => (b.value.tabel ? tabellen[b.value.tabel] : null))
 function uit(k: Knoop) { return b.value.kruis && k === 'r2' }
@@ -93,7 +106,7 @@ function uit(k: Knoop) { return b.value.kruis && k === 'r2' }
 
 <template>
   <div class="pr">
-    <svg viewBox="0 0 848 262" width="848" height="262" class="pr-svg">
+    <svg :viewBox="smal ? '0 0 436 560' : '0 0 848 262'" :width="smal ? undefined : 848" :height="smal ? undefined : 262" class="pr-svg">
       <line
         v-for="(l, i) in lijnen" :key="i"
         :x1="knopen[l[0]].x" :y1="knopen[l[0]].y" :x2="knopen[l[1]].x" :y2="knopen[l[1]].y"
@@ -172,4 +185,12 @@ function uit(k: Knoop) { return b.value.kruis && k === 'r2' }
 .pr-tabel tr.is-rij td { background: var(--c-sunflower); font-weight: 700; }
 .pr-tabel tr.is-stuk td { text-decoration: line-through; background: transparent; font-weight: 300; }
 .slidev-layout p.pr-zin { flex: 1; margin: 0; font-size: 22px; line-height: 1.3; }
+@container dia (max-width: 700px) {
+  .pr-svg { width: 100%; height: auto; }
+  .pr-onder { flex-direction: column; gap: 12px; min-height: 0; }
+  .pr-kaart { width: auto; align-self: stretch; box-sizing: border-box; }
+  .slidev-layout table.pr-tabel { align-self: stretch; }
+  .pr-uit .pr-sub { font-size: 16px; }
+  .slidev-layout p.pr-zin { font-size: 20px; }
+}
 </style>

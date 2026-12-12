@@ -37,4 +37,7 @@ const treden = [
 .ld-kost i { display: block; height: 12px; background: var(--c-sunflower); border-radius: 3px; }
 .ld-kost em { font-style: normal; font-size: 18px; font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .ld-rij { transition: none; } }
+@container dia (max-width: 700px) {
+  .ld-rij { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}
 </style>

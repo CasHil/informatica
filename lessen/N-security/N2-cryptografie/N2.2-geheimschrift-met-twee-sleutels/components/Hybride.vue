@@ -47,4 +47,10 @@ const tekst = (x: number) => (x >= 10000 ? x.toLocaleString('nl-NL').replace(/\.
 .hy-getal { font-size: 28px; font-weight: 900; color: var(--c-forest); }
 .hy-som { font-size: 20px; color: var(--c-moss); white-space: nowrap; }
 .hy-noot { font-size: 20px; }
+@container dia (max-width: 700px) {
+  .hy { width: 100%; }
+  .hy-baan { flex-wrap: wrap; height: auto; gap: 4px 12px; }
+  .hy-balk { flex: none; }
+  .hy-som { white-space: normal; }
+}
 </style>

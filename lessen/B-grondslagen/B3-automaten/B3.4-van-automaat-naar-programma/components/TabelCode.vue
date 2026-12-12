@@ -49,7 +49,7 @@ const regel = (n: string) => Object.entries(props.tabel[n] ?? {})
       :breed="automaat.breed ?? 430"
       :hoog="automaat.hoog ?? 235"
     />
-    <div class="tc-code">
+    <div class="tc-code" tabindex="0">
       <div class="tc-regel">tabel = &#123;</div>
       <div v-for="(n, i) in namen" :key="n" class="tc-regel tc-rij" :class="{ 'is-aan': k > i, 'is-nu': k === i + 1 }">
         &nbsp;&nbsp;"{{ n }}": &#123;{{ regel(n) }}&#125;,
@@ -76,4 +76,9 @@ const regel = (n: string) => Object.entries(props.tabel[n] ?? {})
 .tc-rij { color: #625F55; transition: color 0.3s ease, background-color 0.3s ease; }
 .tc-rij.is-aan { color: inherit; }
 .tc-rij.is-nu { background: var(--c-sunflower); }
+@container dia (max-width: 700px) {
+  .tc { grid-template-columns: minmax(0, 1fr); row-gap: 12px; }
+  .tc-code { overflow-x: auto; }
+  .tc-regel { font-size: 16px; line-height: 28px; }
+}
 </style>

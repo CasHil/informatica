@@ -66,4 +66,5 @@ const aan = computed(() => (stap.value > 0 ? mensen[stap.value - 1].rijen : []))
 .kd-doel { color: var(--c-forest); }
 @keyframes kd-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .kd-antw { animation: none; } }
+@container dia (max-width: 700px) { .kd { grid-template-columns: 1fr; gap: 16px; } .kd-mensen { min-width: 0; } }
 </style>

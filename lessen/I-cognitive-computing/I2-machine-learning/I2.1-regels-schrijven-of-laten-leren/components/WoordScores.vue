@@ -6,7 +6,7 @@
  * Het beeld is een zuivere functie van het kliknummer: de scores worden steeds
  * opnieuw uitgerekend uit de eerste k voorbeelden. Zet `clicks:` op het aantal voorbeelden.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -39,7 +39,9 @@ const scores = computed(() => {
 })
 const nu = computed(() => (k.value > 0 ? props.voorbeelden[k.value - 1] : null))
 const nuWoorden = computed(() => new Set(nu.value ? nu.value.tekst.split(' ') : []))
-const schaal = 56
+// Smal scherm: de balken worden korter, zodat ze in het spoor blijven (bij 960 blijft het 56 per punt).
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const schaal = computed(() => 56 * Math.min(1, (breedte.value - 24 - 140 - 40 - 28) / 2 / 240))
 </script>
 
 <template>
@@ -82,4 +84,7 @@ const schaal = 56
 .ws-balk { position: absolute; top: 0; height: 22px; background: var(--c-forest); border-radius: 3px; transition: width 0.4s ease; }
 .ws-balk.is-neg { background: var(--c-moss); opacity: 0.55; }
 .ws-getal { font-size: 22px; font-variant-numeric: tabular-nums; }
+@container dia (max-width: 700px) {
+  .ws-rij { grid-template-columns: 100px minmax(0, 1fr) 40px; column-gap: 10px; }
+}
 </style>

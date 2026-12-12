@@ -58,4 +58,12 @@ const stap = computed(() => $clicks.value ?? 0)
 .ns-rij.is-open .ns-vraag { opacity: 0; }
 .ns-rij.is-open .ns-tekst { opacity: 1; }
 .ns-rij.is-nu .ns-tekst { background: var(--c-sunflower); }
+@container dia (max-width: 700px) {
+  .ns-rij { grid-template-columns: 1fr 24px 1fr; column-gap: 8px; row-gap: 6px; align-items: stretch; padding-bottom: 8px; }
+  .ns-systeem { grid-column: 1 / -1; }
+  .ns-doet { height: auto; min-height: 100px; }
+  .ns-nieuw { display: flex; align-items: center; }
+  .ns-pijl { display: flex; align-items: center; }
+  .ns-tekst { padding: 0 8px; }
+}
 </style>

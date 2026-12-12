@@ -171,4 +171,13 @@ const gebied = computed(() => {
 .nk-hoek.is-een { fill: var(--c-sunflower); }
 .nk-hoektekst { font-size: 15px; font-weight: 900; fill: var(--c-ink); font-family: var(--f-sans); }
 .nk-as { font-size: 15px; fill: var(--c-forest); font-family: var(--f-sans); }
+@container dia (max-width: 700px) {
+  .nk { flex-direction: column; gap: 12px; align-items: stretch; }
+  .nk-doel .les-knop, .nk-knop .les-knop { font-size: 18px; min-height: 38px; min-width: 44px; }
+  .nk-nul { font-size: 16px !important; min-height: 38px; }
+  .nk-tabel th, .nk-tabel td { padding-right: 10px; }
+  .nk-vink2 { display: flex; align-items: center; gap: 10px; font-size: 18px; }
+  .nk-vink2 input { width: 34px; height: 34px; margin: 0; }
+  .nk-vierkant { width: min(100%, 340px); }
+}
 </style>

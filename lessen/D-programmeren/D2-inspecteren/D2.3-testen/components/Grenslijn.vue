@@ -67,6 +67,7 @@ const fouten = computed(() => getest.value.filter(c => !klopt(c)).length)
         <strong>{{ fouten }}</strong> {{ fouten === 1 ? 'fout' : 'fouten' }} gevonden
       </span>
     </div>
+    <div class="gl-schuif">
     <div class="gl-lijn" :class="{ 'met-grenzen': grenzen }">
       <button
         v-for="c in waarden"
@@ -90,6 +91,7 @@ const fouten = computed(() => getest.value.filter(c => !klopt(c)).length)
       <span style="flex: 9">onvoldoende</span>
       <span style="flex: 10">voldoende</span>
       <span style="flex: 2">ongeldig</span>
+    </div>
     </div>
     <div class="gl-uitslag">
       <template v-if="laatste !== null">
@@ -173,4 +175,19 @@ const fouten = computed(() => getest.value.filter(c => !klopt(c)).length)
 .gl-oordeel { font-weight: 900; color: var(--c-forest); }
 .gl-leeg { color: var(--c-moss); }
 .gl-knoppen { display: flex; gap: 10px; margin-top: 12px; }
+</style>
+
+<style>
+/* Telefoon: de lijn met 23 punten schuift binnen zichzelf; elk punt is minstens 36px breed. */
+@container dia (max-width: 700px) {
+  .gl-schuif { overflow-x: auto; padding-bottom: 4px; }
+  .gl-lijn, .gl-zones { min-width: 828px; }
+  .gl-punt { min-width: 36px; }
+  .gl-getal { font-size: 16px; }
+  .gl .les-knop { min-width: 44px; min-height: 44px; font-size: 18px; padding: 6px 12px; }
+  .gl-kop { flex-wrap: wrap; gap: 8px 16px; font-size: 20px; }
+  .gl-uitslag { flex-wrap: wrap; gap: 4px 18px; font-size: 20px; }
+  .slidev-layout .gl-uitslag code { font-size: 20px; }
+  .gl-knoppen { flex-wrap: wrap; }
+}
 </style>

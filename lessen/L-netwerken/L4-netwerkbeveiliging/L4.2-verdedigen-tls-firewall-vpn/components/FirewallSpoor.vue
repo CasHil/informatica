@@ -72,4 +72,8 @@ const klaar = computed(() => pakketten.slice(0, n.value).map(p => ({ ...p, actie
 .slidev-layout ol.fw-lijst { list-style: none; padding: 0; margin: 0; columns: 1; font-size: 19px; }
 .slidev-layout ol.fw-lijst > li { margin: 0 0 3px; padding: 0; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .slidev-layout ol.fw-lijst > li.is-nee { color: var(--c-ink); font-weight: 700; }
+@container dia (max-width: 700px) {
+  .fw { grid-template-columns: 1fr; gap: 12px; }
+  .fw-regels { width: 100%; font-size: 20px; }
+}
 </style>

@@ -180,4 +180,9 @@ const toon = (d: number) => (d > 0 ? '+' : d < 0 ? '−' : '') + Math.abs(d)
 .sch-as { position: absolute; bottom: -28px; font-size: 16px; color: var(--c-moss); white-space: nowrap; }
 .sch-rechts .sch-uitleg { margin-top: 44px; color: var(--c-ink); font-size: 20px; }
 @media (prefers-reduced-motion: reduce) { .sch-balk { transition: none; } }
+@container dia (max-width: 700px) {
+  .sch { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .sch-hist { height: 200px; }
+  .slidev-layout p.sch-groot { font-size: 100px; }
+}
 </style>

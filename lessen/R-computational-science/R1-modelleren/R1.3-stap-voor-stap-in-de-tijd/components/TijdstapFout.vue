@@ -111,4 +111,16 @@ const tekst = computed(() => {
 .tf-regel em b { display: block; height: 100%; border-radius: 4px; }
 .tf-tekst { margin: 10px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.3em; }
 @media (max-width: 700px) { .tf-rij { flex-direction: column; } }
+@container dia (max-width: 700px) {
+.tf-svg { width: 100%; }
+.tf-as text { font-size: 18px; }
+.tf-label { font-size: 18px; }
+.tf-kop { font-size: 16px; }
+}
+@container dia (max-width: 700px) {
+.tf-label { font-size: 21px; }
+}
+@container dia (max-width: 700px) {
+.tf-as text { font-size: 19px; }
+}
 </style>

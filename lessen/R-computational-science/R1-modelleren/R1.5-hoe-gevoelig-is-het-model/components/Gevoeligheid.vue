@@ -180,4 +180,11 @@ const stijlen = ['gev-alt-a', 'gev-alt-b', 'gev-alt-c']
   min-height: 1.4em;
   max-width: 848px;
 }
+@container dia (max-width: 700px) {
+.gev { grid-template-columns: 1fr; row-gap: 10px; }
+.gev-svg { width: 100%; height: auto; }
+.gev-tik { font-size: 19px; }
+.gev-label { font-size: 21px; }
+.gev-rij { grid-template-columns: 26px auto 1fr 64px; }
+}
 </style>

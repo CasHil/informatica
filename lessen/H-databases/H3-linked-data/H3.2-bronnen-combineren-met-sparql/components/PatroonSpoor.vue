@@ -86,6 +86,17 @@ const soort = (x: string) => (x.startsWith('?') ? 'v' : x.startsWith('"') || /^\
 .ps-leeg { font-size: 18px; color: var(--c-moss); margin: 4px 0; }
 .ps-feit { font-family: var(--f-mono); font-size: 18px; padding: 1px 6px; margin-bottom: 3px; background: var(--c-sage); border-radius: 6px; display: flex; gap: 10px; animation: ps-in .3s ease both; }
 .ps-bron { color: var(--c-forest); min-width: 70px; font-family: var(--f-sans); }
+@container dia (max-width: 700px) {
+  .ps { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .ps-kop, .ps-leeg { font-size: 16px; }
+  .ps-patroon { flex-wrap: wrap; }
+  .ps-chip, .ps-tabel, .ps-feit { font-size: 16px; }
+  .ps-chip { padding: 1px 6px; }
+  .ps-tabel { width: 100%; }
+  .ps-tabel th, .ps-tabel td { padding: 0 6px 0 4px; overflow-wrap: anywhere; }
+  .ps-feit { flex-wrap: wrap; gap: 2px 8px; overflow-wrap: anywhere; }
+  .ps-bron { min-width: 0; }
+}
 @keyframes ps-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .ps-feit { animation: none; } }
 </style>

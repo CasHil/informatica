@@ -69,7 +69,7 @@ const spatie = (g: number) => g.toLocaleString('nl-NL').replace(/\./g, ' ')
         <span class="pj-lijst">[{{ uitkomst.join(', ') }}]</span>
       </div>
     </div>
-    <div class="pj-rijen">
+    <div class="pj-rijen" tabindex="0">
       <div class="pj-rij">
         <span class="pj-kop">uit range</span>
         <span v-for="r in zicht" :key="r.n" class="pj-cel" :class="{ 'is-door': r.groter, 'is-nu': nu && r.n === nu.n }">{{ r.n }}</span>
@@ -111,5 +111,14 @@ const spatie = (g: number) => g.toLocaleString('nl-NL').replace(/\./g, ' ')
 .pj-cel.is-nu { box-shadow: 0 0 0 3px var(--c-sunflower); }
 .pj-cel.pj-next { background: none; font-family: var(--f-sans); font-size: 16px; font-weight: 700; color: var(--c-forest); padding: 0; }
 .pj-vergelijk { font-size: 22px; font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .pj-tellers { flex-wrap: wrap; gap: 8px 28px; }
+  .pj-lijst { font-size: 22px; overflow-wrap: anywhere; }
+  .pj-rijen { overflow-x: auto; }
+  .pj-rij { width: max-content; }
+  .pj-kop { width: 96px; font-size: 16px; }
+  .pj-cel { width: 54px; font-size: 18px; }
+  .pj-vergelijk { font-size: 20px; }
+}
 @keyframes pj-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 </style>

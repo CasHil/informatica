@@ -11,9 +11,12 @@
  *   <Ontleedkaart :begin="2" />   (clicks: 4)
  *   <Ontleedkaart leeg />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
+// Narrow stage (phone): telefoon, netwerk and server become blocks under each other.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
 const props = withDefaults(defineProps<{ at?: number; begin?: number; leeg?: boolean }>(), { at: 1, begin: 0 })
 const { $clicks } = useSlideContext()
 const stap = computed(() =>
@@ -32,11 +35,30 @@ const dozen: Doos[] = [
   { naam: 'Schijf', taak: 'bewaart gegevens', kol: 4, rij: 4, helft: 1, vanaf: 2 },
 ]
 function stijl(d: Doos) {
-  const o: Record<string, string | number> = { gridColumn: d.kol, gridRow: d.rij }
+  if (smal.value) {
+    return { gridColumn: d.helft === undefined ? '1 / 3' : d.helft + 1, gridRow: (d.kol === 2 ? 3 : 16) + (d.rij - 2) * 3 }
+  }
+  const o: Record<string, string | number> = { gridColumn: d.kol, gridRow: (d.rij - 1) * 2 }
   if (d.helft !== undefined) { o.width = 'calc(50% - 4px)'; o.justifySelf = d.helft === 0 ? 'start' : 'end' }
   return o
 }
 const rijen = ['toepassingslaag', 'logische laag', 'fysieke laag']
+// Rows on a narrow stage: Telefoon 1 to 9, Netwerk 10 to 13, Server 14 to 22.
+const heel = (r: number) => ({ gridColumn: '1 / 3', gridRow: r })
+const kopStijl = (k: number) => (smal.value ? heel([1, 10, 14][k]) : { gridColumn: k + 2 })
+const labels = computed(() => (smal.value
+  ? [...rijen.map((t, i) => ({ t, st: heel(2 + i * 3) })), ...rijen.map((t, i) => ({ t, st: heel(15 + i * 3) }))]
+  : rijen.map((t, i) => ({ t, st: { gridRow: i * 2 + 2 } }))))
+const leeg = computed(() => (smal.value
+  ? [0, 1, 2].flatMap((i) => [{ k: 't', st: heel(3 + i * 3) }, { k: 's', st: heel(16 + i * 3) }])
+  : [1, 2, 3].flatMap((i) => [{ k: 't', st: { gridRow: i * 2, gridColumn: 2 } }, { k: 's', st: { gridRow: i * 2, gridColumn: 4 } }])))
+/** Pijlen (vraag omlaag, antwoord omhoog): kolom 2 is de telefoon, kolom 4 de server. */
+const pijlen = computed(() => [
+  { kol: 2, rij: 3, vanaf: 3 }, { kol: 2, rij: 5, vanaf: 3 }, { kol: 4, rij: 3, vanaf: 4 }, { kol: 4, rij: 5, vanaf: 4 },
+].map((p) => ({ ...p, st: smal.value ? heel((p.kol === 2 ? 4 : 17) + (p.rij - 3) * 1.5) : { gridColumn: p.kol, gridRow: p.rij } })))
+const netStijl = computed(() => (smal.value ? heel(13) : { gridColumn: 3, gridRow: 6 }))
+const httpStijl = computed(() => (smal.value ? heel(11) : { gridColumn: 3, gridRow: 2 }))
+const ipStijl = computed(() => (smal.value ? heel(12) : { gridColumn: 3, gridRow: 4 }))
 const zinnen = [
   'Drie lagen op de telefoon, drie lagen op de server, en het netwerk ertussen.',
   'De telefoon: elk onderdeel heeft één taak in één laag.',
@@ -51,27 +73,23 @@ const zinnen = [
 <template>
   <div class="ok">
     <div class="ok-grid">
-      <div class="ok-kop" style="grid-column: 2">Telefoon</div>
-      <div class="ok-kop" style="grid-column: 3">Netwerk</div>
-      <div class="ok-kop" style="grid-column: 4">Server</div>
-      <div v-for="(r, i) in rijen" :key="r" class="ok-rij" :style="{ gridRow: i * 2 + 2 }">{{ r }}</div>
-      <div v-for="i in 3" :key="'v' + i" class="ok-leeg ok-leeg-t" :style="{ gridRow: i * 2, gridColumn: 2 }" />
-      <div v-for="i in 3" :key="'w' + i" class="ok-leeg ok-leeg-s" :style="{ gridRow: i * 2, gridColumn: 4 }" />
+      <div class="ok-kop" :style="kopStijl(0)">Telefoon</div>
+      <div class="ok-kop" :style="kopStijl(1)">Netwerk</div>
+      <div class="ok-kop" :style="kopStijl(2)">Server</div>
+      <div v-for="(r, i) in labels" :key="i" class="ok-rij" :style="r.st">{{ r.t }}</div>
+      <div v-for="(l, i) in leeg" :key="'l' + i" class="ok-leeg" :class="`ok-leeg-${l.k}`" :style="l.st" />
       <div
         v-for="d in dozen" :key="d.kol + d.naam + d.rij + (d.helft ?? '')"
         class="ok-doos" :class="{ 'is-aan': stap >= d.vanaf, 'is-nu': stap === d.vanaf }"
-        :style="{ ...stijl(d), gridRow: (d.rij - 1) * 2 }"
+        :style="stijl(d)"
       ><b>{{ d.naam }}</b><span>{{ d.taak }}</span></div>
 
       <!-- verticale vragen en antwoorden, rij 3 en 5 zijn de smalle tussenrijen -->
-      <div class="ok-pijl" :class="{ 'is-aan': stap >= 3, 'is-nu': stap === 3 }" style="grid-column: 2; grid-row: 3">↓ vraag &nbsp; ↑ antwoord</div>
-      <div class="ok-pijl" :class="{ 'is-aan': stap >= 3, 'is-nu': stap === 3 }" style="grid-column: 2; grid-row: 5">↓ vraag &nbsp; ↑ antwoord</div>
-      <div class="ok-pijl" :class="{ 'is-aan': stap >= 4, 'is-nu': stap === 4 }" style="grid-column: 4; grid-row: 3">↓ vraag &nbsp; ↑ antwoord</div>
-      <div class="ok-pijl" :class="{ 'is-aan': stap >= 4, 'is-nu': stap === 4 }" style="grid-column: 4; grid-row: 5">↓ vraag &nbsp; ↑ antwoord</div>
+      <div v-for="(p, i) in pijlen" :key="'p' + i" class="ok-pijl" :class="{ 'is-aan': stap >= p.vanaf, 'is-nu': stap === p.vanaf }" :style="p.st">↓ vraag &nbsp; ↑ antwoord</div>
 
-      <div class="ok-net" :class="{ 'is-aan': stap >= 5, 'is-nu': stap === 5 }" style="grid-column: 3; grid-row: 6"><b>Internet</b><span>routers</span></div>
-      <div class="ok-afspraak" :class="{ 'is-aan': stap >= 6, 'is-nu': stap === 6 }" style="grid-column: 3; grid-row: 2"><b>HTTP</b><span>verzoek en antwoord</span></div>
-      <div class="ok-afspraak" :class="{ 'is-aan': stap >= 6, 'is-nu': stap === 6 }" style="grid-column: 3; grid-row: 4"><b>IP</b><span>adressen, pakketjes</span></div>
+      <div class="ok-net" :class="{ 'is-aan': stap >= 5, 'is-nu': stap === 5 }" :style="netStijl"><b>Internet</b><span>routers</span></div>
+      <div class="ok-afspraak" :class="{ 'is-aan': stap >= 6, 'is-nu': stap === 6 }" :style="httpStijl"><b>HTTP</b><span>verzoek en antwoord</span></div>
+      <div class="ok-afspraak" :class="{ 'is-aan': stap >= 6, 'is-nu': stap === 6 }" :style="ipStijl"><b>IP</b><span>adressen, pakketjes</span></div>
     </div>
     <p class="ok-zin">{{ zinnen[stap] }}</p>
   </div>
@@ -119,4 +137,17 @@ const zinnen = [
 .ok-net.is-aan, .ok-afspraak.is-aan { opacity: 1; }
 .ok-net.is-nu, .ok-afspraak.is-nu { background: var(--c-sunflower); }
 .slidev-layout p.ok-zin { margin: 12px 0 0; font-size: 22px; line-height: 1.3; min-height: 2.6em; max-width: 840px; }
+@container dia (max-width: 700px) {
+  .ok-grid { grid-template-columns: 1fr 1fr; grid-template-rows: none; column-gap: 8px; row-gap: 4px; }
+  .ok-kop { text-align: left; font-size: 20px; margin-top: 10px; align-self: end; }
+  .ok-rij { align-self: end; }
+  .ok-doos, .ok-net { min-height: 60px; width: auto !important; }
+  .ok-doos b, .ok-net b, .ok-afspraak b { font-size: 18px; }
+  .ok-doos span, .ok-net span, .ok-afspraak span { font-size: 16px; }
+  .ok-pijl { font-size: 16px; min-height: 26px; }
+  .ok-net { margin: 0; }
+  .ok-afspraak { margin: 0; min-height: 56px; }
+  .ok-leeg { min-height: 60px; }
+  p.ok-zin { margin-top: 22px; }
+}
 </style>

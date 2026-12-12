@@ -142,4 +142,16 @@ const html = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 .vt-cijfers dd { margin: 0; font-weight: 800; font-size: 16px; }
 .vt-tekst { margin: 14px 0 0; font-size: 17px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .vt-mail, .vt-vak { transition: none; } }
+@container dia (max-width: 700px) {
+  .vt-rij { flex-direction: column; gap: 12px; }
+  .vt-mails, .vt-tabelkolom { flex: none; width: 100%; }
+  .vt-mail { font-size: 16px; }
+  .vt-chip { font-size: 16px; }
+  .vt-tabel { font-size: 16px; }
+  .vt-tabel th, .vt-kop { font-size: 16px; }
+  .vt-vak span { font-size: 16px; }
+  .vt-cijfers dt { font-size: 16px; }
+  .vt-cijfers dd { font-size: 18px; }
+  .vt-tekst { font-size: 18px; }
+}
 </style>

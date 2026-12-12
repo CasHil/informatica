@@ -49,4 +49,11 @@ const vorm = computed(() => ({ width: '300px', height: `${Math.round(300 * props
 .slidev-layout p.bg-regel.is-aan { opacity: 1; }
 .bg-regel b { color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .slidev-layout p.bg-regel.is-groot { font-size: 52px; font-weight: 900; margin-top: 34px; }
+@container dia (max-width: 700px) {
+  .bg { flex-direction: column; gap: 14px; }
+  .bg-links { width: 300px; max-width: 100%; }
+  .bg-sommen { width: 100%; }
+  .slidev-layout p.bg-regel { font-size: 26px; margin-bottom: 12px; overflow-wrap: anywhere; }
+  .slidev-layout p.bg-regel.is-groot { font-size: 40px; margin-top: 18px; }
+}
 </style>

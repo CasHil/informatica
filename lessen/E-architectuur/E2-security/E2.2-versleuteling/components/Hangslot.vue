@@ -4,7 +4,7 @@
  * alleen Sams sleutel opent het. Eén klik per stap; het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 4` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
@@ -20,7 +20,12 @@ const teksten = [
 const ziet = ['niets', 'een open slot', 'niets nieuws', 'een kistje op slot, dat hij niet open krijgt', 'niets nieuws']
 
 /** Waar het slot of kistje staat: links bij Noor, in het midden onderweg, rechts bij Sam. */
-const plek = computed(() => [700, 20, 20, 360, 700][stap.value])
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
+const DING = computed(() => (smal.value ? 140 : 170))
+const rechts = computed(() => (smal.value ? breedte.value - 40 - DING.value : 700))
+const midden = computed(() => (smal.value ? (breedte.value - 40 - DING.value) / 2 : 360))
+const plek = computed(() => [rechts.value, smal.value ? 4 : 20, smal.value ? 4 : 20, midden.value, rechts.value][stap.value])
 const kistje = computed(() => stap.value >= 2)
 const dicht = computed(() => stap.value >= 2 && stap.value <= 3)
 const kopie = computed(() => stap.value === 1)
@@ -29,17 +34,17 @@ const kopie = computed(() => stap.value === 1)
 <template>
   <div class="hs">
     <div class="hs-naam" style="left: 0">Noor</div>
-    <div class="hs-naam" style="left: 700px">Sam</div>
+    <div class="hs-naam is-sam" style="left: 700px">Sam</div>
     <div class="hs-naam is-mee">meeluisteraar</div>
     <div class="hs-lijn" />
 
     <div class="hs-sleutel">sleutel van Sam</div>
 
-    <div class="hs-ding" :style="{ left: `${plek}px` }">
+    <div class="hs-ding" :style="{ left: `${plek}px`, width: smal ? `${DING}px` : undefined }">
       <div v-if="kistje" class="hs-kist">bericht</div>
       <div class="hs-slot" :class="{ 'is-dicht': dicht }">{{ dicht ? 'slot dicht' : 'slot open' }}</div>
     </div>
-    <div class="hs-ding is-kopie" :class="{ 'is-aan': kopie }" style="left: 360px">
+    <div class="hs-ding is-kopie" :class="{ 'is-aan': kopie }" :style="{ left: `${midden}px`, width: smal ? `${DING}px` : undefined }">
       <div class="hs-slot">kopie van het slot</div>
     </div>
 
@@ -71,4 +76,14 @@ const kopie = computed(() => stap.value === 1)
 .hs-ding.is-kopie.is-aan { opacity: 1; }
 .hs-ziet { position: absolute; top: 225px; left: 0; width: 880px; font-size: 22px; }
 .slidev-layout p.hs-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 4px; }
+@container dia (max-width: 700px) {
+  .hs { width: 100%; height: 340px; }
+  .hs-naam.is-sam { left: auto !important; right: 0; text-align: right; }
+  .hs-naam.is-mee { left: 0; width: 100%; }
+  .hs-lijn { left: 60px; width: calc(100% - 120px); }
+  .hs-sleutel { left: auto; right: 0; font-size: 16px; }
+  .hs-slot { font-size: 16px; }
+  .hs-kist { font-size: 18px; }
+  .hs-ziet { width: 100%; top: 232px; font-size: 20px; }
+}
 </style>

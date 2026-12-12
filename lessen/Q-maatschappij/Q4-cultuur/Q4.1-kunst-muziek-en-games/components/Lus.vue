@@ -48,4 +48,9 @@ const onder = ['Een nummer krijgt weinig luisteraars', 'Het zakt in de lijst', '
 .lu-onder .lu-blok { opacity: 1; transform: none; background: var(--c-sage); color: var(--c-ink); }
 .lu-onder .lu-pijl { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .lu-blok, .lu-pijl, .lu-terug, .lu-onder { transition: none; } }
+@container dia (max-width: 700px) {
+.lu-rij { flex-direction: column; align-items: stretch; gap: 4px; }
+.lu-blok { flex: none; min-height: 60px; }
+.lu-pijl { align-self: center; font-size: 28px; line-height: 1; transform: rotate(90deg); }
+}
 </style>

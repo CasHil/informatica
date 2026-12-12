@@ -137,4 +137,17 @@ const homoRij = (l: Lid) => props.modus === 'homogeen' && klik.value >= 1 && l.j
 .ll-uitleg { font-size: 22px; line-height: 1.25; padding: 10px 14px; border-radius: var(--r-sm); background: var(--c-sunflower); color: var(--c-ink); opacity: 0; transition: opacity 0.3s; }
 .ll-uitleg.is-aan { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .ll-tabel td, .ll-uitleg { transition: none; } }
+@container dia (max-width: 700px) {
+.ll { grid-template-columns: 1fr; gap: 16px; }
+.ll-tabel { width: 100%; font-size: 16px; }
+.ll-tabel th { font-size: 16px; padding-right: 6px !important; }
+.ll-tabel td { padding-right: 6px !important; }
+.ll-tabel td:first-child { width: auto; padding-left: 2px !important; }
+}
+@container dia (max-width: 700px) {
+.ll-tabel { letter-spacing: -0.02em; }
+.ll-tabel th { font-weight: 700; padding-right: 3px !important; }
+.ll-tabel td { padding-right: 3px !important; }
+.ll-tabel td:first-child { padding-left: 0 !important; }
+}
 </style>

@@ -64,4 +64,8 @@ function terug() { if (!toon.value && !klaar.value) route.value = route.value.sl
 .rt2 { display: grid; grid-template-columns: 540px 1fr; gap: 28px; align-items: start; margin-top: 4px; }
 .slidev-layout p.rt2-regel { font-size: 30px; margin: 8px 0 0; }
 .rt2-knoppen { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+@container dia (max-width: 700px) {
+  .rt2 { grid-template-columns: 1fr; gap: 8px; }
+  .rt2 .les-knop { min-height: 36px; }
+}
 </style>

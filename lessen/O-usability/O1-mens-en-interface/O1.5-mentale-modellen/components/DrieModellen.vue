@@ -78,4 +78,10 @@ const mentaalTekst = computed(() => (stap.value >= 4 ? props.mentaal2 : props.me
 .slidev-layout p.dm-fout.is-goed { background: var(--c-sage); }
 .slidev-layout p.dm-fout.is-aan { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .dm-doos, .dm-pijl { transition: none; } }
+@container dia (max-width: 700px) {
+  .dm-rij { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .dm-doos { min-height: 0; }
+  .dm-pijl { transform: rotate(90deg); line-height: 1; font-size: 30px; }
+  .slidev-layout p.dm-fout { font-size: 22px; }
+}
 </style>

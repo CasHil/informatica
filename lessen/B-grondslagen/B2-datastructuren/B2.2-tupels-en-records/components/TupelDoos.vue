@@ -106,4 +106,11 @@ const zegStukken = computed(() => zeg.value.split('`').map((t, i) => ({ t, code:
 }
 .slidev-layout p.td-zeg { grid-column: 1 / -1; font-size: 21px; line-height: 1.3; min-height: 3.9em; margin: 8px 0 0; max-width: none; }
 .td-zeg code { font-family: var(--f-mono); font-size: 0.9em; }
+@container dia (max-width: 700px) {
+  .td { grid-template-columns: minmax(0, 1fr); }
+  .td-naam { font-size: 16px; }
+  .td-fout { font-size: 16px; overflow-x: auto; }
+  .td-cel { min-width: 52px; }
+  .td-waarde { font-size: 22px; padding: 10px 4px; }
+}
 </style>

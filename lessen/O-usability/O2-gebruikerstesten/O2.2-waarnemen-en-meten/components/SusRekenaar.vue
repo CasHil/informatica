@@ -61,4 +61,10 @@ const nl = (x: number) => String(x).replace('.', ',')
 .su-uit span { opacity: 0; transition: opacity 0.3s; }
 .su-uit span.is-open { opacity: 1; }
 .su-uit b { font-size: 36px; }
+@container dia (max-width: 700px) {
+  .su { width: 100%; }
+  .su-rij { grid-template-columns: 28px minmax(0, 1fr) 70px 60px; gap: 6px; font-size: 18px; }
+  .su-uit { gap: 16px; flex-wrap: wrap; font-size: 24px; }
+  .su-uit b { font-size: 30px; }
+}
 </style>

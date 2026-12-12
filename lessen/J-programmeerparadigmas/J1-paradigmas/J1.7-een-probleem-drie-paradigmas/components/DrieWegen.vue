@@ -109,6 +109,11 @@ const som = [0, 3, 9, 10, 18]
 .dw-onder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; opacity: 0; transition: opacity 0.35s ease; font-size: 18px; line-height: 1.2; }
 .dw-onder.is-aan { opacity: 1; }
 .dw-onder > div { padding: 6px 10px; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); }
+@container dia (max-width: 700px) {
+  .dw-mand { flex-wrap: wrap; }
+  .dw-kolommen, .dw-onder { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .dw-kol { min-height: 0; }
+}
 @media (prefers-reduced-motion: reduce) {
   .dw-inhoud, .dw-onder { transition: none; }
 }

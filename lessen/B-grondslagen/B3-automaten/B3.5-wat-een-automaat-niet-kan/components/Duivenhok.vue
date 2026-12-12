@@ -11,7 +11,7 @@
  * `toewijzing[i]` is de toestand (vanaf 0) waarin a^i eindigt; lengte k + 1, en minstens
  * twee gelijke getallen. Zet `clicks:` op k + 2.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -35,6 +35,15 @@ const paar = computed(() => {
   return null
 })
 
+// Smal scherm: de tekening is zo breed als het scherm (schaal 1), met smallere chips en ring dichterbij (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageBreedte.value < 700)
+const W = computed(() => (smal.value ? stageBreedte.value - 40 : 848))
+const chipX = computed(() => (smal.value ? 0 : 40))
+const chipB = computed(() => (smal.value ? 130 : 186))
+const ringX = computed(() => (smal.value ? 215 : 580))
+const ringR = computed(() => (smal.value ? 28 : 32))
+const tekstX = computed(() => (smal.value ? 262 : 640))
 const rijY = (i: number) => 40 + i * 64
 const toestandY = (s: number) => 40 + s * (((props.k) * 64) / Math.max(props.k - 1, 1))
 const naam = (i: number) => (i === 0 ? 'leeg woord' : 'a'.repeat(i))
@@ -51,31 +60,31 @@ const hoog = computed(() => 40 + props.k * 64 + 50)
 
 <template>
   <div class="dh">
-    <svg :viewBox="`0 0 848 ${hoog}`" width="848" class="dh-svg">
+    <svg :viewBox="`0 0 ${W} ${hoog}`" :width="W" class="dh-svg">
       <g v-for="(s, i) in k + 1" :key="`l${i}`">
         <line
           v-if="i < geplaatst"
-          :x1="226" :y1="rijY(i)" :x2="548" :y2="toestandY(toewijzing[i])"
+          :x1="chipX + chipB" :y1="rijY(i)" :x2="ringX - ringR" :y2="toestandY(toewijzing[i])"
           class="dh-lijn"
           :class="{ 'is-paar': paar && (i === paar[0] || i === paar[1]) }"
         />
       </g>
       <g v-for="(s, i) in k + 1" :key="`c${i}`">
-        <rect x="40" :y="rijY(i) - 22" width="186" height="44" rx="6" class="dh-chip"
+        <rect :x="chipX" :y="rijY(i) - 22" :width="chipB" height="44" rx="6" class="dh-chip"
           :class="{ 'is-aan': i < geplaatst, 'is-paar': paar && (i === paar[0] || i === paar[1]) }" />
-        <text x="133" :y="rijY(i)" text-anchor="middle" dominant-baseline="central" class="dh-chiptekst">{{ naam(i) }}</text>
+        <text :x="chipX + chipB / 2" :y="rijY(i)" text-anchor="middle" dominant-baseline="central" class="dh-chiptekst">{{ naam(i) }}</text>
       </g>
       <g v-for="(s, t) in k" :key="`s${t}`">
-        <circle :cx="580" :cy="toestandY(t)" r="32"
+        <circle :cx="ringX" :cy="toestandY(t)" :r="ringR"
           class="dh-ring"
           :class="{ 'is-paar': paar && toewijzing[paar[0]] === t }" />
-        <text :x="580" :y="toestandY(t)" text-anchor="middle" dominant-baseline="central" class="dh-naam">q{{ t }}</text>
+        <text :x="ringX" :y="toestandY(t)" text-anchor="middle" dominant-baseline="central" class="dh-naam">q{{ t }}</text>
       </g>
       <g v-if="onthul && paar">
-        <text x="640" :y="toestandY(toewijzing[paar[0]]) - 22" class="dh-woord">{{ w1 }}</text>
-        <text x="640" :y="toestandY(toewijzing[paar[0]]) + 2" class="dh-klein">hoort erbij</text>
-        <text x="640" :y="toestandY(toewijzing[paar[0]]) + 34" class="dh-woord">{{ w2 }}</text>
-        <text x="640" :y="toestandY(toewijzing[paar[0]]) + 58" class="dh-klein">hoort er niet bij</text>
+        <text :x="tekstX" :y="toestandY(toewijzing[paar[0]]) - 22" class="dh-woord">{{ w1 }}</text>
+        <text :x="tekstX" :y="toestandY(toewijzing[paar[0]]) + 2" class="dh-klein">hoort erbij</text>
+        <text :x="tekstX" :y="toestandY(toewijzing[paar[0]]) + 34" class="dh-woord">{{ w2 }}</text>
+        <text :x="tekstX" :y="toestandY(toewijzing[paar[0]]) + 58" class="dh-klein">hoort er niet bij</text>
       </g>
     </svg>
     <p class="dh-tekst">{{ tekst }}</p>
@@ -96,4 +105,8 @@ const hoog = computed(() => 40 + props.k * 64 + 50)
 .dh-woord { font-family: var(--f-mono); font-size: 26px; font-weight: 700; fill: var(--c-forest); }
 .dh-klein { font-family: var(--f-sans); font-size: 20px; fill: var(--c-moss); }
 .slidev-layout p.dh-tekst { font-size: 22px; margin: 6px 0 0; color: var(--c-forest); font-weight: 700; min-height: 1.4em; }
+@container dia (max-width: 700px) {
+  .dh-chiptekst, .dh-klein { font-size: 16px; }
+  .dh-woord, .dh-naam { font-size: 20px; }
+}
 </style>

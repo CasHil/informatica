@@ -52,4 +52,7 @@ const totaal = taken.reduce((s, t) => s + t.uur, 0)
 .tw-som b { color: var(--c-forest); }
 @keyframes tw-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .tw-blok { transition: none; } .tw-weg { animation: none; } }
+@container dia (max-width: 700px) {
+.tw-rij { grid-template-columns: 1fr; gap: 2px; }
+}
 </style>

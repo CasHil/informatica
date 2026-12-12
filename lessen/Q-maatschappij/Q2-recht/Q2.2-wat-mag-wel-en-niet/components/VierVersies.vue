@@ -54,4 +54,10 @@ const klik = computed(() => $clicks.value ?? 0)
 .vv-waarde.is-nee { background: var(--c-forest); color: var(--c-cream); }
 .vv-gevolg { margin-top: auto; font-size: 19px; font-weight: 800; line-height: 1.15; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); padding: 8px 10px; }
 @media (prefers-reduced-motion: reduce) { .vv-kaart, .vv-rij, .vv-gevolg { transition: none; } }
+@container dia (max-width: 700px) {
+.vv { grid-template-columns: repeat(2, 1fr); }
+.vv-kaart { min-height: 0; }
+.vv-nr { font-size: 16px; }
+.vv-rij { font-size: 16px; }
+}
 </style>

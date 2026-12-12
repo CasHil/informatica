@@ -100,4 +100,5 @@ const zin = computed(() => {
 .gr-zin { margin: 0; font-size: 18px; line-height: 1.4; min-height: 4.2em; color: var(--c-ink); }
 @media (max-width: 640px) { .gr-groepen { grid-template-columns: 1fr; } .gr-chips { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .gr-chip { transition: none; } }
+@container dia (max-width: 700px) { .gr-groepen { grid-template-columns: minmax(0, 1fr); } .gr-chips { min-height: 0; } .gr-chip, .gr-fn { font-size: 16px; } }
 </style>

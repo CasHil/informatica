@@ -55,4 +55,10 @@ const beeld = computed(() => beelden[stap.value])
 .ov-cel.is-in.is-noor { background: var(--c-moss); box-shadow: none; }
 .ov-cel.is-in.is-gedeeld { background: var(--c-sunflower); }
 .ov-zeg { font-size: 24px; font-weight: 700; color: var(--c-forest); margin: 14px 0 0; min-height: 80px; line-height: 1.25; }
+@container dia (max-width: 700px) {
+  .ov-rij { grid-template-columns: 64px repeat(5, 1fr); gap: 4px; }
+  .ov-label { font-size: 22px; }
+  .ov-nr { font-size: 16px; }
+  .ov-zeg { min-height: 0; }
+}
 </style>

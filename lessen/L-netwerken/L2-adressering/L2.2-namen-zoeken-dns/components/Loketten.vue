@@ -68,4 +68,8 @@ const laatste = (id: string, i: number) => stap.value === stappen.length && id =
 .lk-regel.is-adres { background: var(--c-sunflower); color: var(--c-ink); }
 .lk-pijl { color: inherit; }
 .slidev-layout p.lk-zin { font-size: 22px; min-height: 2.6em; margin-top: 16px; max-width: 848px; }
+@container dia (max-width: 700px) {
+  .lk-rij { grid-template-columns: 1fr; gap: 10px; }
+  .slidev-layout p.lk-zin { max-width: 100%; }
+}
 </style>

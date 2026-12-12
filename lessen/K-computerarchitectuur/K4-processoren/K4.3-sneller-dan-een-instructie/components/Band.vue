@@ -8,7 +8,7 @@
  *  - 'band'   4 instructies met ophalen, decoderen, uitvoeren: 6 klokslagen (clicks: 6)
  *  - 'sprong' LAAD 13, SPRING 4, daarna twee instructies die wegvallen, TEL 15, BEWAAR 12, STOP: 9 klokslagen (clicks: 9)
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ scenario?: 'was' | 'band' | 'sprong'; at?: number }>(), { scenario: 'band', at: 1 })
@@ -67,6 +67,8 @@ const SCENARIOS: Record<string, { rijen: Rij[]; klokken: number; fasen: string[]
   },
 }
 
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const naamBreed = computed(() => (breedte.value < 700 ? 160 : 210))
 const { $clicks } = useSlideContext()
 const sc = computed(() => SCENARIOS[props.scenario])
 const klok = computed(() => Math.min(sc.value.klokken, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
@@ -93,7 +95,7 @@ const letter = (r: Rij, k: number) => {
 
 <template>
   <div class="bd">
-    <div class="bd-raster" :style="{ gridTemplateColumns: `210px repeat(${sc.klokken}, 1fr)` }">
+    <div class="bd-raster" :style="{ gridTemplateColumns: `${naamBreed}px repeat(${sc.klokken}, 1fr)` }">
       <div class="bd-kop" />
       <div v-for="k in kolommen" :key="k" class="bd-kop" :class="{ 'is-nu': k === klok }">{{ k }}</div>
       <template v-for="r in sc.rijen" :key="r.naam">
@@ -125,4 +127,11 @@ const letter = (r: Rij, k: number) => {
 .bd-legenda i { display: inline-block; width: 22px; height: 22px; border-radius: 4px; vertical-align: middle; margin-right: 6px; }
 .bd-eenheid { margin-left: auto; }
 .slidev-layout p.bd-tekst { font-size: var(--t-body); margin-top: 8px; min-height: 2.8em; }
+@container dia (max-width: 700px) {
+  .bd { width: 100%; }
+  .bd-naam { font-size: 16px; }
+  .bd-raster { gap: 3px; }
+  .bd-legenda { flex-wrap: wrap; gap: 6px 16px; }
+  .bd-eenheid { margin-left: 0; }
+}
 </style>

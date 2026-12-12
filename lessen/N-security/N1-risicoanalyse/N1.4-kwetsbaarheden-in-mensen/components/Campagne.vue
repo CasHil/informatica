@@ -67,4 +67,8 @@ const telKlein = computed(() => KLEIN.slice(0, k.value).filter((g) => g.length >
 .slidev-layout p.cp-uit { font-size: var(--t-body); margin: 4px 0 0; }
 .cp-uit b { color: var(--c-forest); font-size: 1.2em; }
 @media (prefers-reduced-motion: reduce) { .cp-stip { transition: none; } }
+@container dia (max-width: 700px) {
+  .cp { flex-direction: column; gap: 24px; }
+  .cp-rij { width: 100%; }
+}
 </style>

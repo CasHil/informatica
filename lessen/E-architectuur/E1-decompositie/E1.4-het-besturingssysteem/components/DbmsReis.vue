@@ -80,4 +80,21 @@ const pijl2 = computed(() => stap.value === 5)
 .db-pijl2.is-zichtbaar { opacity: 1; }
 .slidev-layout p.db-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }
 @media (prefers-reduced-motion: reduce) { .db-doos, .db-pijl { transition: none; } }
+@container dia (max-width: 700px) {
+  .db { width: 100%; }
+  .db-veld { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; }
+  .db-kop, .db-doos, .db-pijl { position: static; }
+  .db-kop { grid-column: 1 / 3; width: auto; height: auto; margin-top: 8px; }
+  .db-doos { width: auto !important; height: auto; min-height: 72px; }
+  .db-app2 { width: auto; }
+  .db-doos span { font-size: 16px; }
+  .db-doos .db-sql { font-size: 16px; overflow-wrap: anywhere; }
+  .db-dbms, .db-bestand { grid-column: 1 / 3; }
+  .db-pijl { width: auto; }
+  .db-veld > :nth-child(1) { grid-row: 1; margin-top: 0; } .db-veld > :nth-child(4) { grid-row: 2; grid-column: 1; } .db-veld > :nth-child(5) { grid-row: 2; grid-column: 2; }
+  .db-veld > :nth-child(8) { grid-row: 3; grid-column: 1; } .db-veld > :nth-child(10) { grid-row: 3; grid-column: 2; }
+  .db-veld > :nth-child(2) { grid-row: 4; } .db-veld > :nth-child(6) { grid-row: 5; }
+  .db-veld > :nth-child(9) { grid-row: 6; grid-column: 1 / 3; }
+  .db-veld > :nth-child(3) { grid-row: 7; } .db-veld > :nth-child(7) { grid-row: 8; }
+}
 </style>

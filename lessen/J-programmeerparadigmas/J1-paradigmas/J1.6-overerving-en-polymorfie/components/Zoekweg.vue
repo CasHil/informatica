@@ -94,4 +94,10 @@ const zin = computed(() => {
 .slidev-layout .zw p { margin: 0; padding-top: 0; padding-bottom: 0; }
 .slidev-layout .zw .zw-methode { line-height: 1.3; }
 .slidev-layout .zw .zw-zin { margin-top: 8px; }
+@container dia (max-width: 700px) {
+  .zw-rij { flex-direction: column; gap: 8px; align-items: stretch; }
+  .zw-aanroep { font-size: 20px; }
+  .zw-van, .zw-nee, .zw-object, .zw-methode.zw-leeg { font-size: 16px; }
+  .zw-zin { font-size: 18px; }
+}
 </style>

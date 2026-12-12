@@ -70,6 +70,13 @@ const inKolom = (n: number) => kaarten.slice(0, k.value).filter(c => c.kolom ===
   background: var(--c-forest); color: var(--c-cream);
 }
 .slidev-layout p.sr-waarom.is-aan { opacity: 1; }
+@container dia (max-width: 700px) {
+  .sr-stapel { grid-template-columns: repeat(2, 1fr); min-height: 0; }
+  .sr-kolommen { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .sr-kol { min-height: 0; }
+  .sr-kaart small { font-size: 16px; }
+  .slidev-layout p.sr-waarom { font-size: 18px; }
+}
 @keyframes sr-in { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .sr-kaart { animation: none; } .sr-waarom { transition: none; } }
 </style>

@@ -36,7 +36,7 @@
  *   ]"
  *   invoer="munt duw duw" :lees="1" />
  */
-import { computed, ref } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Toestand {
@@ -89,6 +89,10 @@ const props = withDefaults(defineProps<{
 })
 
 const R = 40
+// Op de telefoon staat de tekening kleiner dan op de slide; de letters groeien mee zodat ze leesbaar blijven (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const schaal = computed(() => Math.min(1, (stageBreedte.value - 40) / props.breedte))
+const tekstPx = (basis: number) => Math.max(basis, Math.ceil(16.5 / schaal.value))
 const { $clicks } = useSlideContext()
 const klik = computed(() => $clicks.value ?? 0)
 
@@ -203,7 +207,7 @@ function opnieuw() { eigen.value = [] }
 
 <template>
   <div class="aut">
-    <svg class="aut-svg" :class="{ 'is-weg': !plaatje }" :viewBox="`0 0 ${breedte} ${hoogte}`" :style="{ aspectRatio: `${breedte} / ${hoogte}` }">
+    <svg class="aut-svg" :class="{ 'is-weg': !plaatje }" :viewBox="`0 0 ${breedte} ${hoogte}`" :style="{ aspectRatio: `${breedte} / ${hoogte}`, '--aut-naam': tekstPx(22) + 'px', '--aut-lang': tekstPx(18) + 'px', '--aut-label': tekstPx(22) + 'px' }">
       <defs>
         <marker id="aut-kop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M 0 0 L 10 5 L 0 10 z" class="aut-kop" />
@@ -259,7 +263,7 @@ function opnieuw() { eigen.value = [] }
 .aut-groep { transition: opacity 0.35s ease; }
 .aut-groep.is-weg, .aut-pijl.is-weg, .aut-svg.is-weg { opacity: 0; }
 .aut-svg { transition: opacity 0.35s ease; }
-.aut-naam.is-lang { font-size: 18px; }
+.aut-naam.is-lang { font-size: var(--aut-lang, 18px); }
 .aut-label { transition: opacity 0.35s ease; }
 .aut-label.is-weg { opacity: 0; }
 .aut-cirkel {
@@ -270,8 +274,8 @@ function opnieuw() { eigen.value = [] }
 }
 .aut-cirkel.is-aan { fill: var(--c-sunflower); }
 .aut-binnen { fill: none; stroke: var(--c-forest); stroke-width: 3; }
-.aut-naam { font-size: 22px; font-weight: 800; fill: var(--c-ink); font-family: var(--f-sans); }
-.aut-label { font-size: 22px; font-weight: 700; fill: var(--c-moss); font-family: var(--f-sans); }
+.aut-naam { font-size: var(--aut-naam, 22px); font-weight: 800; fill: var(--c-ink); font-family: var(--f-sans); }
+.aut-label { font-size: var(--aut-label, 22px); font-weight: 700; fill: var(--c-moss); font-family: var(--f-sans); }
 .aut-pijl { fill: none; stroke: var(--c-forest); stroke-width: 3; transition: opacity 0.35s ease; }
 .aut-pijl.is-aan { stroke-width: 4.5; }
 .aut-gloed { fill: none; stroke: var(--c-sunflower); stroke-width: 12; stroke-linecap: round; opacity: 0.85; }

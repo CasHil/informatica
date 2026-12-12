@@ -206,4 +206,16 @@ const klaar = computed(() => stap.value.r === rondes.value.length - 1
 .vq-leeg { font-family: var(--f-sans); font-size: 20px; color: var(--c-moss); }
 .vq-klaar { font-family: var(--f-sans); font-size: 20px; font-weight: 700; color: var(--c-forest); margin-top: 4px; }
 @keyframes vq-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@container dia (max-width: 700px) {
+  .vq { margin-top: 6px; }
+  .vq-vraag { font-size: 22px; }
+  .vq-nu { font-size: 20px; }
+  .vq-kolommen { flex-direction: column; gap: 14px; align-items: stretch; }
+  .vq-feiten { min-width: 0; }
+  .vq-feit { flex-wrap: wrap; gap: 4px 12px; font-size: 18px; line-height: 1.2; }
+  .vq-uitslag { font-size: 16px; }
+  .vq-antwoord { white-space: normal; overflow-wrap: anywhere; font-size: 18px; }
+  .vq-kop { font-size: 16px; }
+  .vq-leeg, .vq-klaar { font-size: 18px; }
+}
 </style>

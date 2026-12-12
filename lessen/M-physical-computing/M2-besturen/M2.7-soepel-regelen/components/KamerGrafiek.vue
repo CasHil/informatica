@@ -11,7 +11,7 @@
  * - `tot`: tot welke minuut de lijn getekend is bij klik 0, 1, 2, ...
  * - `cijfersVanaf`: vanaf deze klik staan de getallen (hoogste, laagste, eind) rechts.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { aanUit, proportioneel, simuleer, cijfers, komma, DOEL, type Punt } from './kamer'
 
@@ -32,7 +32,9 @@ const zichtbaar = computed(() => reeks.value.filter((p) => p.minuut <= minuten.v
 const stats = computed(() => cijfers(reeks.value))
 
 // Tekenvlak
-const B = 640, H = 266, L = 50, T0 = 28
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const B = 640, H = 266, T0 = 28
+const L = stageBreedte.value < 700 ? 74 : 50
 const X = (m: number) => L + (m / 60) * (B - L - 10)
 const Y = (t: number) => T0 + ((24 - t) / 10) * (H - T0 - 8)   // 14 graden onder, 24 boven
 const lijn = computed(() => zichtbaar.value.map((p, i) => `${i ? 'L' : 'M'}${X(p.minuut).toFixed(1)},${Y(p.temperatuur).toFixed(1)}`).join(' '))
@@ -95,4 +97,10 @@ const BALK0 = H + 18, BALKH = 58
 .kg-cijfers div { display: flex; flex-direction: column; }
 .kg-cijfers b { font-size: 40px; line-height: 1; color: var(--c-forest); }
 .kg-cijfers span { font-size: 17px; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .kg { flex-direction: column; align-items: stretch; gap: 12px; }
+  .kg-svg { width: 100%; }
+  .kg-as text, .kg-eenheid, .kg-doeltekst { font-size: 24px; }
+  .kg-cijfers { flex-direction: row; flex-wrap: wrap; gap: 8px 24px; }
+}
 </style>

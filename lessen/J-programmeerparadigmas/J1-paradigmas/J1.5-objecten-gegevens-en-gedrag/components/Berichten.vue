@@ -100,4 +100,15 @@ const geweigerd = computed(() => (stand.value.log.length > 0 && !stand.value.log
 .bs-regel.is-nieuw { box-shadow: 0 0 0 3px var(--c-sunflower); }
 .bs-regel code { font-family: var(--f-mono); background: transparent; font-size: 20px; }
 .bs-leeg { margin: 0; font-size: 20px; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .bs { flex-direction: column; gap: 14px; margin-top: 10px; }
+  .bs-kaarten { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; width: 100%; }
+  .bs-kaart { width: auto; padding: 10px 6px; }
+  .bs-naam { font-size: 20px; }
+  .bs-saldo { font-size: 40px; }
+  .bs-label { font-size: 16px; }
+  .bs-log { width: 100%; }
+  .bs-regel { flex-wrap: wrap; gap: 2px 12px; font-size: 18px; }
+  .bs-regel code { font-size: 18px; }
+}
 </style>

@@ -146,4 +146,10 @@ const breed = 54
   font-variant-numeric: tabular-nums;
 }
 .wed-tel strong { display: inline-block; min-width: 1.6em; text-align: right; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .wed-baan { grid-template-columns: 1fr auto; grid-template-areas: 'naam tel' 'rij rij'; row-gap: 6px; margin-bottom: 14px; align-items: center; }
+  .wed-naam { grid-area: naam; }
+  .wed-rij { grid-area: rij; }
+  .wed-tel { grid-area: tel; font-size: 18px; }
+}
 </style>

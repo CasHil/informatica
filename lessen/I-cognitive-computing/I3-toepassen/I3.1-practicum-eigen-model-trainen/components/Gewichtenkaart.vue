@@ -53,4 +53,7 @@ const kleur = (w: number) => {
 .slidev-layout p.gk-label { font-size: 26px; font-weight: 700; margin: 4px 0 24px; }
 .slidev-layout p.gk-regel { font-size: 24px; margin: 6px 0; }
 .slidev-layout p.gk-uitleg { font-size: 22px; color: var(--c-moss); margin-top: 20px; }
+@container dia (max-width: 700px) {
+  .gk { flex-direction: column; gap: 16px; }
+}
 </style>

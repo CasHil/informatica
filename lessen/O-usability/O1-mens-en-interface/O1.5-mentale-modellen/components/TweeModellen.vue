@@ -44,4 +44,11 @@ const n = computed(() => Math.min(rijen.length, Math.max(0, $clicks.value ?? 0) 
 .tm-teken.is-nee { background: var(--c-sunflower); color: var(--c-ink); }
 .tm-rij.is-let .tm-tekst { font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .tm-rij { transition: none; } }
+@container dia (max-width: 700px) {
+  .tm-kop, .tm-rij { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 12px; }
+  .tm-kop > span { display: none; }
+  .tm-tekst { grid-column: 1 / -1; font-size: 22px; }
+  .tm-teken { font-size: 22px; }
+  .tm-kop b { font-size: 22px; }
+}
 </style>

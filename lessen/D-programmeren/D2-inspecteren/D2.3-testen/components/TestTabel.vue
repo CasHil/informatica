@@ -109,3 +109,13 @@ const klaar = computed(() => !!huidig.value?.uitgevoerd)
   max-width: none;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .tt { grid-template-columns: minmax(0, 1fr); }
+  .slidev-layout table.tt-tabel { font-size: 16px; }
+  .slidev-layout .tt-tabel th { font-size: 16px; }
+  .slidev-layout .tt-tabel th, .slidev-layout .tt-tabel td { padding: 3px 6px 3px 2px; height: auto; }
+  .slidev-layout .tt-tabel code { font-size: 16px; overflow-wrap: anywhere; }
+}
+</style>

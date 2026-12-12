@@ -69,8 +69,10 @@ const tekst = computed(() => eigen.value
   ? (goed.value === 4 ? 'Alle vier goed: jouw vlak scheidt XOR.' : `${goed.value} van de 4 goed. ${metH.value ? 'Draai aan de gewichten tot het vlak de gele punten afscheidt.' : 'Zonder h lukt 4 van de 4 niet. Zet h aan.'}`)
   : VERHAAL[stap.value])
 
-const BREED = 520
-const HOOG = 400
+// Op een smal scherm (alleen op /vis/) krijgt het 3D-beeld de breedte van de kolom; in de les blijft het 520 x 400.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const BREED = computed(() => (breedte.value < 700 ? Math.min(520, Math.max(260, breedte.value - 24)) : 520))
+const HOOG = computed(() => (breedte.value < 700 ? Math.round(BREED.value * 0.78) : 400))
 const doek = ref<HTMLDivElement>()
 const S = 2.6
 const wereld = (x1: number, h: number, x2: number, v = new THREE.Vector3()) => v.set((x1 - 0.5) * S, (h - 0.5) * S, -(x2 - 0.5) * S)
@@ -95,14 +97,19 @@ onMounted(() => {
   const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
   try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-  renderer.setSize(BREED, HOOG)
+  renderer.setSize(BREED.value, HOOG.value)
   renderer.outputColorSpace = THREE.SRGBColorSpace
   renderer.localClippingEnabled = true
   el.appendChild(renderer.domElement)
 
   const scene = new THREE.Scene()
-  const camera = new THREE.PerspectiveCamera(34, BREED / HOOG, 0.1, 100)
+  const camera = new THREE.PerspectiveCamera(34, BREED.value / HOOG.value, 0.1, 100)
   camera.position.set(3.6, 3.9, 7.6)
+  watch([BREED, HOOG], () => {
+    renderer?.setSize(BREED.value, HOOG.value)
+    camera.aspect = BREED.value / HOOG.value
+    camera.updateProjectionMatrix()
+  })
   controls = new OrbitControls(camera, renderer.domElement)
   controls.target.set(0.15, -0.25, 0)
   controls.enableDamping = !stil
@@ -212,12 +219,12 @@ onMounted(() => {
       b.stok.computeLineDistances()
       b.stok.visible = b.h > 0.02
       v.copy(b.m.position).project(camera)
-      puntLabels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG }
+      puntLabels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
     })
     hAs.visible = metH.value
     ASSEN.forEach((a, i) => {
       wereld(a.p[0], a.p[1], a.p[2], v).project(camera)
-      asLabels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG }
+      asLabels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
     })
     renderer!.render(scene, camera)
   }
@@ -247,7 +254,7 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="x3">
-    <div ref="doek" class="x3-doek">
+    <div ref="doek" class="x3-doek" :style="{ width: `${BREED}px`, height: `${HOOG}px` }">
       <span v-for="(p, i) in PUNTEN" :key="i" class="x3-punt" :style="{ left: `${puntLabels[i].x}px`, top: `${puntLabels[i].y}px` }">({{ p[0] }}, {{ p[1] }})</span>
       <span v-for="(a, i) in ASSEN" v-show="i < 2 || metH" :key="a.t" class="x3-as" :style="{ left: `${asLabels[i].x}px`, top: `${asLabels[i].y}px` }">{{ a.t }}</span>
       <p class="x3-hulp">Sleep om te draaien.</p>
@@ -298,4 +305,13 @@ onBeforeUnmount(() => {
 .x3-schuiven output { font-family: var(--f-mono); text-align: right; }
 .x3-schuiven .x3-vink { display: flex; gap: 6px; font-size: 15px; }
 .slidev-layout p.x3-tekst { margin: 0; font-size: 17px; line-height: 1.35; }
+@container dia (max-width: 700px) {
+  .x3 { grid-template-columns: 1fr; width: 100%; gap: 12px; }
+  .x3-punt { font-size: 16px; }
+  .x3-hulp { font-size: 16px; }
+  .x3-schuiven input[type=range] { height: 34px; margin: 0; }
+  .x3-schuiven .x3-vink { font-size: 16px; align-items: center; gap: 10px; }
+  .x3-schuiven .x3-vink input { width: 34px; height: 34px; margin: 0; }
+  .slidev-layout p.x3-tekst { font-size: 20px; }
+}
 </style>

@@ -100,4 +100,11 @@ const notitie = [
 .tp-kaart.tp-uit { border-left-color: var(--c-sunflower); }
 .tp-kaart.is-zicht { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .tp-regel, .tp-kaart, .tp-scherm { transition: none; } }
+@container dia (max-width: 700px) {
+.tp { width: 100%; }
+.tp-rij { flex-direction: column; align-items: stretch; gap: 0; }
+.tp-kolom { width: auto; }
+.tp-pijl { padding: 4px 0; width: auto; font-size: 28px; line-height: 1; transform: rotate(90deg); }
+.tp-regel { grid-template-columns: 1fr; gap: 2px; }
+}
 </style>

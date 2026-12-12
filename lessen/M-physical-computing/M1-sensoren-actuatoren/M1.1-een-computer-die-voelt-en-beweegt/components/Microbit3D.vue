@@ -7,7 +7,7 @@
  * "Kantel zelf": sleep het bord scheef en lees af wat de bewegingssensor meet, net als
  * accelerometer.get_x(), get_y() en get_z() in Python (in milli-g; plat op tafel is z = -1024).
  */
-import { computed, onBeforeUnmount, onMounted, ref, inject, type Ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, inject, watch, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import * as THREE from 'three'
 // Speed of the explorer on /vis/ pages (always 1 in the deck); `klok()` is time in ms at that speed.
@@ -41,8 +41,12 @@ const tekst = computed(() => kantel.value
   ? 'Sleep het bord scheef. De bewegingssensor meet waar de zwaartekracht naartoe trekt.'
   : groepNu.value ? GROEP_NAAM[groepNu.value] : 'De micro:bit: een kleine computer met sensoren en actuatoren aan boord.')
 
-const BREED = 880
-const HOOG = 380
+// Stage width on /vis/ (960 in the deck): the canvas is 880 wide there, and shrinks with a narrow stage.
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const maatBreed = () => Math.min(880, Math.max(280, stageBreedte.value - 40))
+const maatHoog = () => (maatBreed() >= 880 ? 380 : Math.round(Math.min(380, Math.max(300, maatBreed() * 0.85))))
+const BREED = ref(maatBreed())
+const HOOG = ref(maatHoog())
 const doek = ref<HTMLDivElement>()
 const labels = ref(ONDERDELEN.map(() => ({ x: 0, y: 0, zicht: 0 })))
 
@@ -68,12 +72,12 @@ onMounted(() => {
   const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
   try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-  renderer.setSize(BREED, HOOG)
+  renderer.setSize(BREED.value, HOOG.value)
   renderer.outputColorSpace = THREE.SRGBColorSpace
   el.appendChild(renderer.domElement)
 
   const scene = new THREE.Scene()
-  const camera = new THREE.PerspectiveCamera(30, BREED / HOOG, 0.1, 100)
+  const camera = new THREE.PerspectiveCamera(30, BREED.value / HOOG.value, 0.1, 100)
   camera.position.set(0, 0.6, 11)
   camera.lookAt(0, 0, 0)
   scene.add(new THREE.HemisphereLight(0xffffff, 0x3f6a4b, 1.3))
@@ -173,29 +177,67 @@ onMounted(() => {
   pijl.visible = false
   scene.add(pijl)
 
-  // ---------- tilt by dragging ----------
+  // ---------- tilt by dragging, pinch to zoom ----------
+  const pasMaatAan = () => {
+    BREED.value = maatBreed(); HOOG.value = maatHoog()
+    renderer!.setSize(BREED.value, HOOG.value)
+    camera.aspect = BREED.value / HOOG.value
+    camera.updateProjectionMatrix()
+  }
+  const stopMaat = watch(stageBreedte, pasMaatAan)
+  opruimen.push(stopMaat)
+  const vingers = new Map<number, { x: number; y: number }>()
+  let pinchAfstand = 0
+  let zoom = 1
   let sleept = false
   let vorige = { x: 0, y: 0 }
   const kantelDoel = new THREE.Euler(-Math.PI / 2, 0, 0) // starts lying flat on the table, face up
   const camKantel = new THREE.Vector3(0, 7.5, 7.5)
+  const camKantelZoom = new THREE.Vector3()
   const camVerhaal = new THREE.Vector3(0, 0.6, 11)
-  const onDown = (e: PointerEvent) => { if (!kantel.value) return; sleept = true; vorige = { x: e.clientX, y: e.clientY }; renderer!.domElement.setPointerCapture(e.pointerId) }
+  const afstand = () => { const [a, b] = [...vingers.values()]; return Math.hypot(a.x - b.x, a.y - b.y) }
+  const onDown = (e: PointerEvent) => {
+    if (!kantel.value) return
+    vingers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    renderer!.domElement.setPointerCapture(e.pointerId)
+    if (vingers.size === 1) { sleept = true; vorige = { x: e.clientX, y: e.clientY } }
+    else if (vingers.size === 2) { sleept = false; pinchAfstand = afstand() }
+  }
   const onMove = (e: PointerEvent) => {
+    if (!vingers.has(e.pointerId)) return
+    vingers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    if (vingers.size >= 2) {
+      const d = afstand()
+      if (pinchAfstand > 0 && d > 0) zoom = Math.max(0.6, Math.min(1.5, zoom * (pinchAfstand / d)))
+      pinchAfstand = d
+      return
+    }
     if (!sleept) return
     const r = renderer!.domElement.getBoundingClientRect()
-    const f = BREED / r.width
+    const f = BREED.value / r.width
     kantelDoel.x = Math.max(-Math.PI, Math.min(0, kantelDoel.x + (e.clientY - vorige.y) * f * 0.01))
     kantelDoel.y = Math.max(-1.2, Math.min(1.2, kantelDoel.y + (e.clientX - vorige.x) * f * 0.01))
     vorige = { x: e.clientX, y: e.clientY }
   }
-  const onUp = () => { sleept = false }
-  renderer.domElement.addEventListener('pointerdown', onDown)
-  renderer.domElement.addEventListener('pointermove', onMove)
-  renderer.domElement.addEventListener('pointerup', onUp)
+  const onUp = (e: PointerEvent) => {
+    vingers.delete(e.pointerId)
+    if (vingers.size === 1) { const [rest] = [...vingers.values()]; vorige = { ...rest }; sleept = true }
+    else sleept = false
+    pinchAfstand = 0
+  }
+  const onWiel = (e: WheelEvent) => { if (!kantel.value) return; e.preventDefault(); zoom = Math.max(0.6, Math.min(1.5, zoom * (1 + Math.sign(e.deltaY) * 0.08))) }
+  const el3 = renderer.domElement
+  el3.addEventListener('pointerdown', onDown)
+  el3.addEventListener('pointermove', onMove)
+  el3.addEventListener('pointerup', onUp)
+  el3.addEventListener('pointercancel', onUp)
+  el3.addEventListener('wheel', onWiel, { passive: false })
   opruimen.push(() => {
-    renderer?.domElement.removeEventListener('pointerdown', onDown)
-    renderer?.domElement.removeEventListener('pointermove', onMove)
-    renderer?.domElement.removeEventListener('pointerup', onUp)
+    el3.removeEventListener('pointerdown', onDown)
+    el3.removeEventListener('pointermove', onMove)
+    el3.removeEventListener('pointerup', onUp)
+    el3.removeEventListener('pointercancel', onUp)
+    el3.removeEventListener('wheel', onWiel)
   })
 
   const q = new THREE.Quaternion()
@@ -224,7 +266,7 @@ onMounted(() => {
     // in milli-g. That matches the micro:bit: flat face up z = -1024, logo up y = -1024.
     g.set(0, -1, 0).applyQuaternion(q.clone().invert())
     meet.value = { x: Math.round(g.x * 1024), y: Math.round(g.y * 1024), z: Math.round(g.z * 1024) }
-    camera.position.lerp(kantel.value ? camKantel : camVerhaal, stil ? 1 : 0.08)
+    camera.position.lerp(kantel.value ? camKantelZoom.copy(camKantel).multiplyScalar(zoom) : camVerhaal, stil ? 1 : 0.08)
     camera.lookAt(0, 0, 0)
     // Highlights.
     const gloei = (aan: boolean) => (aan ? 0.6 + 0.25 * Math.sin(t * 4) : 0)
@@ -243,7 +285,7 @@ onMounted(() => {
     ONDERDELEN.forEach((o, i) => {
       v.set(...o.plek).applyQuaternion(q).project(camera)
       const zicht = !kantel.value && o.groep === groep && (o.achter ? !voorZichtbaar : voorZichtbaar)
-      labels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG, zicht: zicht ? 1 : 0 }
+      labels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value, zicht: zicht ? 1 : 0 }
     })
     renderer!.render(scene, camera)
   }
@@ -271,7 +313,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="mb3">
+  <div class="mb3" :style="{ '--mb3-b': BREED + 'px', '--mb3-h': HOOG + 'px' }">
     <div ref="doek" class="mb3-doek" :class="{ 'is-kantel': kantel }">
       <span v-for="(o, i) in ONDERDELEN" :key="o.naam" class="mb3-label" :style="{ left: `${labels[i].x}px`, top: `${labels[i].y}px`, opacity: labels[i].zicht }">{{ o.naam }}</span>
       <div v-if="kantel" class="mb3-meting" aria-live="polite">
@@ -291,10 +333,10 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-.mb3 { width: 880px; margin-top: 4px; }
-.mb3-doek { position: relative; width: 880px; height: 380px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #fffdf6 0%, var(--c-cream) 65%, #ebe3cf 100%); }
-.mb3-doek canvas { display: block; touch-action: none; }
-.mb3-doek.is-kantel canvas { cursor: grab; }
+.mb3 { width: var(--mb3-b, 880px); margin-top: 4px; }
+.mb3-doek { position: relative; width: var(--mb3-b, 880px); height: var(--mb3-h, 380px); border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #fffdf6 0%, var(--c-cream) 65%, #ebe3cf 100%); }
+.mb3-doek canvas { display: block; touch-action: pan-y; }
+.mb3-doek.is-kantel canvas { cursor: grab; touch-action: none; }
 .mb3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--c-moss); }
 .mb3-label { position: absolute; transform: translate(-50%, -140%); background: var(--c-forest); color: var(--c-cream); font-size: 16px; font-weight: 700; padding: 2px 10px; border-radius: 999px; pointer-events: none; transition: opacity 0.25s ease; white-space: nowrap; }
 .mb3-meting { position: absolute; left: 18px; top: 18px; background: rgb(245 239 224 / 0.92); border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 230px; box-shadow: 0 0 0 2px var(--c-sage); }
@@ -306,4 +348,12 @@ onBeforeUnmount(() => {
 .mb3-meting p { margin: 0; font-size: 15px; color: var(--c-moss); }
 .mb3-onder { display: flex; gap: 18px; align-items: center; margin-top: 12px; }
 .slidev-layout p.mb3-tekst { margin: 0; font-size: 21px; line-height: 1.35; }
+@container dia (max-width: 700px) {
+  .mb3-onder { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .slidev-layout p.mb3-tekst { font-size: 20px; }
+  .mb3-meting { left: 8px; top: 8px; padding: 8px 10px; min-width: 0; }
+  .mb3-as { grid-template-columns: 76px 52px 1fr; gap: 6px; }
+  .mb3-meting p { font-size: 16px; }
+  .mb3-label { font-size: 16px; padding: 2px 8px; }
+}
 </style>

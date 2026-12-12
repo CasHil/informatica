@@ -195,4 +195,12 @@ const toon = computed(() => kanten.value.map((k) => {
 .pp-teken.is-fout { background: var(--c-sunflower); color: var(--c-ink); box-shadow: inset 0 0 0 3px var(--c-ink); }
 .pp-uitkomst { font-family: var(--f-mono); font-size: 20px; font-weight: 700; }
 .slidev-layout p.pp-zeg { font-size: 18px; line-height: 1.3; min-height: 3.9em; margin: 6px 0 0; max-width: none; }
+@container dia (max-width: 700px) {
+  .pp { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .pp-kant { margin-bottom: 10px; }
+  .pp-index { font-size: 16px; }
+  .pp-merk { font-size: 16px; white-space: normal; line-height: 1.1; }
+  .pp-label { min-width: 0; flex: 1; }
+  .slidev-layout p.pp-zeg { min-height: 2.6em; }
+}
 </style>

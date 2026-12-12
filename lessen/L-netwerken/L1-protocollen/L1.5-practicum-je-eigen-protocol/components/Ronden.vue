@@ -155,4 +155,7 @@ const compleet = computed(() => beeld.value.binnen.length === woorden.length)
 .rd-chip.is-kwijt { background: var(--c-sunflower); color: var(--c-ink); text-decoration: line-through; }
 .rd-kwijt-uitleg { font-size: 16px; color: var(--c-moss); margin: 0; }
 .rd-zeg { font-size: 22px; font-weight: 700; color: var(--c-forest); margin: 8px 0 0; min-height: 60px; line-height: 1.25; }
+@container dia (max-width: 700px) {
+  .rd-label { width: 46px; font-size: 16px; }
+}
 </style>

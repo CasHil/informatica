@@ -47,4 +47,10 @@ const c = computed(() => Math.min(4, Math.max(0, $clicks.value ?? 0)))
 .bs-besluit { font-size: 24px; font-weight: 700; color: var(--c-forest-deep); background: var(--c-sunflower); border-radius: var(--r-sm); padding: 10px 16px; animation: bs-in 0.35s ease both; }
 @keyframes bs-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .bs-data, .bs-besluit { animation: none; } }
+@container dia (max-width: 700px) {
+.bs-rij { grid-template-columns: 60px 60px 110px 1fr; gap: 6px 10px; }
+.bs-kop span:first-child { display: none; }
+.bs-data .bs-naam { grid-column: 1 / -1; }
+.bs-naam small { font-size: 16px; }
+}
 </style>

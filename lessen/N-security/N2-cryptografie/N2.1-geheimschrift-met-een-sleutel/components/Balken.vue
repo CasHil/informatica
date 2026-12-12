@@ -54,4 +54,10 @@ const top = computed(() => reeks.value.indexOf(Math.max(...reeks.value)))
 .bk-staaf.is-top { background: var(--c-sunflower); }
 .bk-letter { font-family: var(--f-mono); font-size: 18px; margin-top: 2px; }
 @media (prefers-reduced-motion: reduce) { .bk-staaf { transition: none; } }
+@container dia (max-width: 700px) {
+  .bk-rij { gap: 1px; }
+  .bk-kolom { width: auto; flex: 1; min-width: 0; }
+  .bk-staaf { width: 100%; }
+  .bk-letter { font-size: 16px; }
+}
 </style>

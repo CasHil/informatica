@@ -73,4 +73,9 @@ const naam: Record<string, string> = { V: 'gezond', B: 'besmet', H: 'hersteld' }
 .ds-mens.is-doel { box-shadow: inset 0 0 0 5px var(--c-ink); border-radius: 30px; }
 .ds-mens.is-nieuw { transform: translateY(-4px); box-shadow: 0 6px 0 var(--c-forest); }
 .slidev-layout p.ds-zeg { font-size: 24px; margin-top: 14px; min-height: 2.7em; max-width: 840px; }
+@container dia (max-width: 700px) {
+.ds { width: 100%; }
+.ds-rij { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.ds-mens { height: 72px; }
+}
 </style>

@@ -121,4 +121,11 @@ const py = (y: number) => H - B - (y / 10) * (H - T - B)
 .fs-som { font-size: 26px; color: var(--c-forest); margin-top: 8px; }
 .fs-som.is-klaar { background: var(--c-sunflower); display: inline-block; padding: 2px 12px; border-radius: var(--r-sm); color: var(--c-ink); }
 .slidev-layout p.fs-gedachte { grid-column: 1 / -1; font-size: 22px; min-height: 2.6em; margin: 0; }
+@container dia (max-width: 700px) {
+  .fs { grid-template-columns: 1fr; }
+  .fs-plot { width: 100%; }
+  .fs-tik { font-size: 17px; }
+  .fs-rechts { min-height: 0; }
+  .fs-tabel th, .fs-tabel td { padding-right: 8px; }
+}
 </style>

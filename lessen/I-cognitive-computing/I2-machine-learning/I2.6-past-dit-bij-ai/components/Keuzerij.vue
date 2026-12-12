@@ -34,4 +34,11 @@ const stap = computed(() => Math.max(0, $clicks.value ?? 0))
 .kr-uit b { display: inline-block; background: var(--c-sage); color: var(--c-forest); border-radius: var(--r-sm); padding: 2px 12px; }
 .kr-rij.is-nu .kr-uit b { background: var(--c-sunflower); color: var(--c-ink); }
 .kr-bij { font-size: 20px; color: var(--c-moss); line-height: 1.15; }
+@container dia (max-width: 700px) {
+  .kr-rij { flex-wrap: wrap; gap: 4px 14px; padding-bottom: 6px; }
+  .kr-vraag { width: auto !important; flex: 0 0 calc(100% - 44px); }
+  .kr-uit { flex: 0 0 auto; margin-left: 42px; }
+  .kr-uit:empty, .kr-bij:empty { display: none; }
+  .kr-bij { flex: 1 1 180px; }
+}
 </style>

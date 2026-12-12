@@ -118,4 +118,19 @@ const kolommen = (t: number) => {
 .vp-n-l { left: 2px; top: 0; }
 .vp-n-r { right: 2px; top: 0; }
 .vp-vraagteken { position: absolute; left: 50%; top: 12px; transform: translateX(-50%); width: 36px; height: 36px; line-height: 36px; text-align: center; border-radius: 50%; background: var(--c-sunflower); color: var(--c-ink); font-weight: 900; font-size: 24px; }
+@container dia (max-width: 700px) {
+  .slidev-layout p.vp-vraag { font-size: 24px; min-height: 0; margin-bottom: 12px; }
+  .vp-rij { flex-direction: column; align-items: center; }
+  .vp-tab { width: 100%; max-width: 320px; }
+  .vp-kop { font-size: 20px; padding: 4px 12px; }
+  .vp-kol { font-size: 18px; padding: 4px 12px; }
+  .vp-gat { width: 100%; max-width: 320px; height: 52px; }
+  .vp-lijn { left: 50%; right: auto; top: 0; bottom: 0; height: auto; width: 0; border-top: 0; border-left: 4px solid var(--c-sage); }
+  .vp-lijn.is-pad { border-left-color: var(--c-sunflower); }
+  .vp-lijn.is-leeg { border-top: 0; border-left: 4px dashed var(--c-sage); }
+  .vp-n { font-size: 18px; left: calc(50% + 10px); right: auto; }
+  .vp-n-l { top: 0; }
+  .vp-n-r { top: auto; bottom: 0; }
+  .vp-vraagteken { top: 8px; }
+}
 </style>

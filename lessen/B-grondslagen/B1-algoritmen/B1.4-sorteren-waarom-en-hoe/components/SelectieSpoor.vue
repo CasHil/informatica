@@ -15,7 +15,7 @@
  * Aantal stappen = 1 + per gedetailleerde ronde (n - r + 1) + per andere ronde 2, met
  * r het rondenummer vanaf 0 en n het aantal kaarten. Voor 6 kaarten en detail 1: 16.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -96,15 +96,18 @@ const stap = computed(() => props.stil
   : Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
 const beeld = computed(() => beelden.value[stap.value])
 
-const G = 14
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+// Smal scherm: de kaarten krimpen zodat de hele rij past (op 960 breed: de oude maten).
+const G = computed(() => (stageBreedte.value < 700 ? 6 : 14))
+const vakE = computed(() => Math.min(props.vak, Math.floor((stageBreedte.value - 40 - (props.lijst.length - 1) * G.value) / props.lijst.length)))
 /** Plek van elke kaart in het huidige beeld. */
 function plekVan(kaart: number) {
   return beeld.value.volgorde.indexOf(kaart)
 }
 function x(plek: number) {
-  return `${plek * (props.vak + G)}px`
+  return `${plek * (vakE.value + G.value)}px`
 }
-const breedte = computed(() => props.lijst.length * (props.vak + G) - G)
+const breedte = computed(() => props.lijst.length * (vakE.value + G.value) - G.value)
 const kleinsteWaarde = computed(() =>
   beeld.value.kleinste === null ? null : props.lijst[beeld.value.volgorde[beeld.value.kleinste]])
 </script>
@@ -122,18 +125,18 @@ const kleinsteWaarde = computed(() =>
           'is-kijk': beeld.kijk === plekVan(kaart),
           'is-wissel': beeld.wissel?.includes(plekVan(kaart)),
         }"
-        :style="{ left: x(plekVan(kaart)), width: `${vak}px` }"
+        :style="{ left: x(plekVan(kaart)), width: `${vakE}px` }"
       >
         {{ g }}
       </div>
       <div
         v-if="!stil && beeld.grens > 0 && beeld.grens < lijst.length"
         class="sel-grens"
-        :style="{ left: `${beeld.grens * (vak + 14) - 7}px` }"
+        :style="{ left: `${beeld.grens * (vakE + G) - G / 2}px` }"
       />
     </div>
     <div class="sel-plekken" :style="{ width: `${breedte}px` }">
-      <span v-for="(_, i) in lijst" :key="i" :style="{ left: x(i), width: `${vak}px` }">{{ i }}</span>
+      <span v-for="(_, i) in lijst" :key="i" :style="{ left: x(i), width: `${vakE}px` }">{{ i }}</span>
     </div>
     <div v-if="!stil" class="sel-onder">
       <p class="sel-gedachte">{{ beeld.gedachte }}</p>
@@ -205,4 +208,11 @@ const kleinsteWaarde = computed(() =>
 .sel-bord-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); }
 .sel-bord-waarde { font-size: 38px; font-weight: 900; color: var(--c-forest); min-height: 1.1em; line-height: 1.1; }
 .sel-bord-plek { font-size: 16px; color: var(--c-moss); min-height: 1.2em; }
+@container dia (max-width: 700px) {
+  .sel-kaart { height: 56px; font-size: 28px; }
+  .sel-veld { height: 76px; }
+  .sel-grens { height: 76px; }
+  .sel-onder { grid-template-columns: 1fr; gap: 10px; }
+  .sel-bord-kop { font-size: 16px; }
+}
 </style>

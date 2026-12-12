@@ -126,4 +126,15 @@ function soort(w: string | number) {
   transition: opacity 0.3s ease;
 }
 .pp-rij.is-open .pp-regel { opacity: 1; }
+
+/* Telefoon: de regel komt onder de som; typenamen en alle tekst minstens 16px. */
+@container dia (max-width: 700px) {
+  .pp { gap: 52px; }
+  .pp-rij { grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr) 24px minmax(0, 1.2fr); column-gap: 6px; row-gap: 30px; }
+  .pp-waarde { font-size: 28px; }
+  .pp-waarde.is-fout { font-size: 20px; }
+  .pp-waarde small { font-size: 16px; }
+  .pp-teken { font-size: 26px; }
+  .pp-regel { grid-column: 1 / -1; padding-left: 0; font-size: 22px; margin-top: -14px; }
+}
 </style>

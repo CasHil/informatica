@@ -91,4 +91,9 @@ const ty = [0, 10, 20, 30, 40, 50]
 .ij-nieuw line { stroke: var(--c-sunflower); stroke-width: 4; stroke-dasharray: 8 5; }
 .ij-nieuw circle { fill: var(--c-sunflower); stroke: var(--c-forest); stroke-width: 2; }
 .ij-uitleg p { font-size: var(--t-body); line-height: 1.3; margin: 0; }
+@container dia (max-width: 700px) {
+  .ij { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .ij-tik, .ij-as-naam { font-size: 21px; }
+  .ij-tekst { font-size: 22px; }
+}
 </style>

@@ -101,4 +101,15 @@ function invoer(e: Event) {
 .kc-naam { font-size: 22px; color: var(--c-moss); }
 .slidev-layout .kc-bits { font-family: var(--f-mono); font-size: 22px; background: none; padding: 0; color: var(--c-moss); }
 .kc-knoppen { display: flex; gap: 10px; margin-top: 22px; flex-wrap: wrap; }
+@container dia (max-width: 700px) {
+  .kc-boven { flex-wrap: wrap; gap: 12px 20px; }
+  .kc-hekje, .kc-invoer { font-size: 44px; }
+  .kc-invoer { width: 200px; }
+  .kc-vlak { width: 120px; height: 64px; }
+  .kc-delen { flex-direction: column; gap: 6px; }
+  .kc-deel { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; min-width: 0; }
+  .slidev-layout .kc-hex { font-size: 36px; }
+  .kc-dec { font-size: 36px; }
+  .kc-knoppen .les-knop { min-height: 34px; }
+}
 </style>

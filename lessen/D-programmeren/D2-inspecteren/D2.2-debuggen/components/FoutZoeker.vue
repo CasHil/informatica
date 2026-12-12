@@ -216,3 +216,17 @@ const goed = computed(() => huidig.value?.gekregen !== undefined && huidig.value
   max-width: none;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .fz { grid-template-columns: minmax(0, 1fr); }
+  .slidev-layout ol.fz-fasen { flex-wrap: wrap; }
+  .slidev-layout ol.fz-fasen > li { font-size: 16px; }
+  .fz-code { font-size: 16px; overflow-x: auto; min-height: 0; }
+  .fz-regel { width: max-content; min-width: 100%; box-sizing: border-box; }
+  .fz-vink { font-size: 16px; padding-left: 12px; }
+  .fz-rij, .fz-sonde { font-size: 16px; }
+  .fz-rij { grid-template-columns: 84px minmax(0, 1fr); }
+  .slidev-layout .fz code { font-size: 16px; overflow-wrap: anywhere; }
+}
+</style>

@@ -128,4 +128,7 @@ function plek(i: number) {
   margin-bottom: 2px;
 }
 .slidev-layout p.lin-gedachte { font-size: var(--t-body); min-height: 2.7em; margin-top: 4px; max-width: 848px; }
+@container dia (max-width: 700px) {
+  .lin-index { font-size: 16px; }
+}
 </style>

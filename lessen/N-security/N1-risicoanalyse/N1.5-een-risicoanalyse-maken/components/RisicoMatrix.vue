@@ -9,7 +9,7 @@
  * Het beeld hangt alleen van het kliknummer af (of van `vast`, voor een slide zonder klikken).
  * Zet `clicks: 4` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Zorg { letter: string; tekst: string; kans: number; gevolg: number }
@@ -32,10 +32,13 @@ const props = withDefaults(defineProps<{
 const { $clicks } = useSlideContext()
 const fase = computed(() => props.vast ?? Math.min(4, Math.max(0, $clicks.value ?? 0)))
 
-const MX = 410
-const MY = 14
-const CW = 140
-const CH = 90
+// Breedte van het podium: 960 in de dia's. Op een smalle telefoon staat de lijst boven en de matrix eronder.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const MX = computed(() => (smal.value ? 40 : 410))
+const MY = computed(() => (smal.value ? 360 : 14))
+const CW = computed(() => (smal.value ? 120 : 140))
+const CH = computed(() => (smal.value ? 76 : 90))
 const RIJ = 54
 
 const volgorde = computed(() =>
@@ -58,11 +61,11 @@ const tokens = computed(() =>
       y = 11 + props.zorgen.indexOf(z) * RIJ
     } else if (fase.value === 1) {
       const kolom = props.zorgen.filter((o) => o.kans === z.kans)
-      x = MX + (z.kans - 1) * CW + CW / 2 - 20
-      y = MY + 8 + kolom.indexOf(z) * 46
+      x = MX.value + (z.kans - 1) * CW.value + CW.value / 2 - 20
+      y = MY.value + 8 + kolom.indexOf(z) * 46
     } else {
-      x = MX + (z.kans - 1) * CW + CW / 2 - 20
-      y = MY + (3 - z.gevolg) * CH + CH / 2 - 20
+      x = MX.value + (z.kans - 1) * CW.value + CW.value / 2 - 20
+      y = MY.value + (3 - z.gevolg) * CH.value + CH.value / 2 - 20
     }
     return { z, x, y }
   }),
@@ -72,7 +75,7 @@ const cellen = computed(() => {
   const uit = []
   for (let g = 3; g >= 1; g--) {
     for (let k = 1; k <= 3; k++) {
-      uit.push({ k, g, score: k * g, x: MX + (k - 1) * CW, y: MY + (3 - g) * CH })
+      uit.push({ k, g, score: k * g, x: MX.value + (k - 1) * CW.value, y: MY.value + (3 - g) * CH.value })
     }
   }
   return uit
@@ -142,4 +145,8 @@ const cellen = computed(() => {
   transition: left 0.6s cubic-bezier(0.33, 1, 0.68, 1), top 0.6s cubic-bezier(0.33, 1, 0.68, 1);
 }
 @media (prefers-reduced-motion: reduce) { .rm-bol, .rm-rij, .rm-matrix, .rm-cel { transition: none; } }
+@container dia (max-width: 700px) {
+  .rm { width: 100%; height: 690px; }
+  .rm-rij { width: 100%; }
+}
 </style>

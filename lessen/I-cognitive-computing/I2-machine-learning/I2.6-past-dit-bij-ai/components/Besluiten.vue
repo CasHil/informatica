@@ -61,4 +61,9 @@ const aantal = (rijen: Rij[]) => rijen.filter(r => r.toe).length
   border-radius: var(--r-sm); background: var(--c-sage); color: var(--c-forest);
 }
 .bs-blok.is-toe { background: var(--c-sunflower); color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .bs { gap: 16px; }
+  .bs-groep, .bs-3 .bs-groep { flex: 1 1 100%; width: auto; min-width: 0; }
+  .bs-blokken, .bs-groep:only-child .bs-blokken { max-width: 100%; }
+}
 </style>

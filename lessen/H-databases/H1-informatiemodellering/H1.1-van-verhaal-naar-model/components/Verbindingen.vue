@@ -13,7 +13,7 @@
  * - stap.lijnen: toon alle lijnen. stap.licht: licht één kaartje op (en zijn lijnen) en zeg hoeveel lijnen eraan zitten.
  * - stap.zeg: eigen tekst onder de kaartjes (anders komt de telling automatisch).
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Kant { titel: string; items: string[] }
@@ -34,8 +34,10 @@ const stap = computed<Stap>(() => {
 
 const H = 30
 const GAP = 5
-const BREEDTE = 220
-const TUSSEN = 300
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageB.value < 700)
+const BREEDTE = computed(() => (smal.value ? 150 : 220))
+const TUSSEN = computed(() => (smal.value ? 120 : 300))
 const KOP = 34
 const hoogte = computed(() => Math.max(props.links.items.length, props.rechts.items.length) * (H + GAP) - GAP)
 const offset = (n: number) => (hoogte.value - (n * (H + GAP) - GAP)) / 2
@@ -63,7 +65,7 @@ const lijnAan = (p: [number, number]) => {
   const l = stap.value.licht
   return !!l && (l.kant === 'links' ? p[0] : p[1]) === l.index
 }
-const totaal = computed(() => BREEDTE * 2 + TUSSEN)
+const totaal = computed(() => BREEDTE.value * 2 + TUSSEN.value)
 </script>
 
 <template>

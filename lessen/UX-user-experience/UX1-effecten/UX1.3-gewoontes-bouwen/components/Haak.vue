@@ -72,4 +72,9 @@ const zichtbaar = computed(() => props.vooraf + Math.max(0, ($clicks.value ?? 0)
 }
 .hk-terug.is-open { opacity: 1; }
 .hk-lijn { font-size: 30px; color: var(--c-moss); margin-right: 8px; }
+@container dia (max-width: 700px) {
+.hk-rij { flex-direction: column; gap: 2px; }
+.hk-doos { flex: none; min-height: 0; }
+.hk-pijl { font-size: 26px; line-height: 1; transform: rotate(90deg); }
+}
 </style>

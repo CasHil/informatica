@@ -14,11 +14,14 @@
  *   <Opdeelboom />              clicks: 3   (stand 0 tot en met 3)
  *   <Opdeelboom :start="3" />   clicks: 2   (stand 3, 4, 5)
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ start?: number }>(), { start: 0 })
 const { $clicks } = useSlideContext()
+// Stage width on /vis/ (960 in the deck). Narrow: a vertical tree instead of three columns.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
 const stand = computed(() => Math.min(5, Math.max(0, props.start + ($clicks.value ?? 0))))
 
 interface Knoop {
@@ -46,13 +49,46 @@ const knopen: Knoop[] = [
     functie: 'stel_vraag(vraag)', erin: 'één vraag', eruit: 'True of False' },
 ]
 const zichtbaar = computed(() => knopen.filter(k => stand.value >= k.vanaf))
+// Smal: de knopen onder elkaar, deeltaken ingesprongen; het kaartje staat onder zijn knoop.
+const BREED = computed(() => Math.max(300, breedte.value - 90))
+const IN = 36
+const VOLGORDE = ['quiz', 'alle', 'een', 'oordeel', 'toon']
+const smalPlek = computed(() => {
+  const m: Record<string, { l: number; t: number; w: number; kaart: number }> = {}
+  let y = 0
+  for (const id of VOLGORDE) {
+    const k = knopen.find(n => n.id === id)!
+    if (stand.value < k.vanaf) continue
+    const l = id === 'quiz' ? 0 : id === 'een' ? 2 * IN : IN
+    const kaart = k.functie === undefined || stand.value < 4 ? 0 : !k.functie ? 30 : stand.value >= 5 ? 84 : 32
+    m[id] = { l, t: y, w: BREED.value - l, kaart }
+    y += H + kaart + 16
+  }
+  return m
+})
+const veldHoogte = computed(() => {
+  if (!smal.value) return 346
+  const v = Object.values(smalPlek.value)
+  return Math.max(...v.map(p => p.t + H + p.kaart))
+})
+const pos = (k: Knoop) => smal.value
+  ? { left: `${smalPlek.value[k.id].l}px`, top: `${smalPlek.value[k.id].t}px`, width: `${smalPlek.value[k.id].w}px`, height: `${H}px` }
+  : { left: `${k.x - B / 2}px`, top: `${k.y}px`, width: `${B}px`, height: `${H}px` }
+const kaartPos = (k: Knoop) => smal.value
+  ? { left: `${smalPlek.value[k.id].l}px`, top: `${smalPlek.value[k.id].t + H}px`, width: `${smalPlek.value[k.id].w}px` }
+  : { left: `${k.x - 145}px`, top: `${k.y + H}px` }
 const lijnen = computed(() =>
   zichtbaar.value
     .filter(k => k.ouder)
     .map((k) => {
       const o = knopen.find(n => n.id === k.ouder)!
+      if (smal.value) {
+        const po = smalPlek.value[o.id]; const pk = smalPlek.value[k.id]
+        const x = po.l + 14, y = pk.t + H / 2
+        return { id: k.id, d: `M${x} ${po.t + H} V${y} H${pk.l}` }
+      }
       // Het kaartje onder een knoop ligt boven op de lijn.
-      return { id: k.id, x1: o.x, y1: o.y + H, x2: k.x, y2: k.y }
+      return { id: k.id, d: `M${o.x} ${o.y + H} L${k.x} ${k.y}` }
     }))
 
 const bijschrift = computed(() => [
@@ -67,16 +103,16 @@ const bijschrift = computed(() => [
 
 <template>
   <div class="ob">
-    <div class="ob-veld">
-      <svg class="ob-lijnen" viewBox="0 0 880 346" aria-hidden="true">
-        <line v-for="l in lijnen" :key="l.id" :x1="l.x1" :y1="l.y1" :x2="l.x2" :y2="l.y2" />
+    <div class="ob-veld" :style="smal ? { width: `${BREED}px`, height: `${veldHoogte}px` } : undefined">
+      <svg class="ob-lijnen" :viewBox="smal ? `0 0 ${BREED} ${veldHoogte}` : '0 0 880 346'" :style="smal ? { width: `${BREED}px`, height: `${veldHoogte}px` } : undefined" aria-hidden="true">
+        <path v-for="l in lijnen" :key="l.id" :d="l.d" />
       </svg>
       <div
         v-for="k in zichtbaar"
         :key="k.id"
         class="ob-knoop"
         :class="{ 'is-wortel': k.id === 'quiz', 'is-groot': k.id === 'alle' && stand === 2 }"
-        :style="{ left: `${k.x - B / 2}px`, top: `${k.y}px`, width: `${B}px`, height: `${H}px` }"
+        :style="pos(k)"
       >
         {{ k.tekst }}
       </div>
@@ -84,7 +120,7 @@ const bijschrift = computed(() => [
         <div
           v-if="k.functie !== undefined && stand >= 4"
           class="ob-kaart"
-          :style="{ left: `${k.x - 145}px`, top: `${k.y + H}px` }"
+          :style="kaartPos(k)"
         >
           <code v-if="k.functie">{{ k.functie }}</code>
           <span v-else class="ob-hoofd">in het hoofdprogramma</span>
@@ -101,7 +137,7 @@ const bijschrift = computed(() => [
 .ob { margin-top: 6px; }
 .ob-veld { position: relative; width: 880px; height: 346px; }
 .ob-lijnen { position: absolute; inset: 0; width: 880px; height: 346px; }
-.ob-lijnen line { stroke: var(--c-moss); stroke-width: 3; stroke-linecap: round; }
+.ob-lijnen path { stroke: var(--c-moss); stroke-width: 3; stroke-linecap: round; fill: none; }
 .ob-knoop {
   position: absolute;
   display: flex;

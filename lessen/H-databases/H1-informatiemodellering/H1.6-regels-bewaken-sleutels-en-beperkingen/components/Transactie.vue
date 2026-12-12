@@ -96,5 +96,9 @@ const mislukkingNu = computed(() => props.mislukt && stap.value === 3)
 .tr-regel.is-fout { background: #f6d6cd; color: #a8341f; }
 .tr-zin { margin: 0; font-size: 18px; line-height: 1.4; min-height: 4.2em; color: var(--c-ink); }
 @media (max-width: 640px) { .tr-rek { grid-template-columns: 1fr 1fr; } .tr-saldo { font-size: 28px; } }
+@container dia (max-width: 700px) {
+  .tr-tag { font-size: 16px; }
+  .tr-sql { font-size: 16px; }
+}
 @media (prefers-reduced-motion: reduce) { .tr-kaart, .tr-totaal { transition: none; } }
 </style>

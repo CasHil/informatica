@@ -15,7 +15,7 @@
  * We tellen: een vakje of knoop bekijken is 1 stap, een element naar een ander vakje zetten
  * is 1 stap, een nieuwe knoop maken of een wijzer aanpassen is 1 stap.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 type Kl = 'nieuw' | 'kijk' | 'bezocht' | undefined
@@ -43,11 +43,16 @@ const props = withDefaults(defineProps<{
 /** Elk onderdeel krijgt een eigen pijlpunt-id, zodat slides elkaars pijlpunten niet verbergen. */
 const punt = 'rk-punt-' + Math.random().toString(36).slice(2, 8)
 
-const BREEDTE = 848
+// Smal scherm: de hele tekening krimpt mee (6 vakjes in de breedte van het scherm); op 960 breed zijn dit de oude maten.
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageBreedte.value < 700)
+const BREEDTE = computed(() => (smal.value ? stageBreedte.value - 40 : 848))
 const SLOTS = 6
-const SW = BREEDTE / SLOTS // breedte van één vakje met tussenruimte
-const BW = 124 // breedte van een vakje in de rij
-const NW = 100 // breedte van een knoop
+const SW = computed(() => BREEDTE.value / SLOTS) // breedte van één vakje met tussenruimte
+const BW = computed(() => (smal.value ? SW.value - 6 : 124)) // breedte van een vakje in de rij
+const NW = computed(() => (smal.value ? 66 : 100)) // breedte van een knoop
+const PX = computed(() => (smal.value ? 12 : 16)) // afstand van de wijzer tot de rechterrand van de knoop
+const MX = computed(() => (smal.value ? SW.value / 2 : 70)) // halve vakbreedte, voor een knoop onder de keten
 const NH = 44
 const NAMEN = ['Sam', 'Noor', 'Daan', 'Eva', 'Lars']
 const YS = [8, 42, 4, 46, 8]
@@ -57,7 +62,7 @@ const kopie = <T,>(x: T): T => JSON.parse(JSON.stringify(x))
 function basis(gedachte: string): Beeld {
   return {
     rij: NAMEN.map((w, i) => ({ id: w, w, slot: i })),
-    knopen: NAMEN.map((w, i) => ({ id: w, w, x: (i + 1) * SW + 8, y: YS[i], naar: NAMEN[i + 1] ?? null })),
+    knopen: NAMEN.map((w, i) => ({ id: w, w, x: (i + 1) * SW.value + 8, y: YS[i], naar: NAMEN[i + 1] ?? null })),
     kop: 'Sam',
     rijStappen: 0,
     ketenStappen: 0,
@@ -138,7 +143,7 @@ const beelden = computed<Beeld[]>(() => {
       x.ketenStappen = 2
     }, 'Noor. Hier moet Mila achter. Stap 2.')
     volgende((x) => {
-      x.knopen.push({ id: 'Mila', w: 'Mila', x: 2 * SW + 8 + 70, y: 96, naar: 'Daan', kl: 'nieuw' })
+      x.knopen.push({ id: 'Mila', w: 'Mila', x: 2 * SW.value + 8 + MX.value, y: 96, naar: 'Daan', kl: 'nieuw' })
       x.ketenStappen = 3
     }, 'Eerst een nieuwe knoop voor Mila. Haar wijzer wijst naar Daan. Stap 3.')
     volgende((x) => {
@@ -151,12 +156,12 @@ const beelden = computed<Beeld[]>(() => {
     uit.push(b)
     volgende((x) => {
       x.knopen.find(n => n.id === 'Noor')!.kl = 'kijk'
-      x.etiket = { x: 2 * SW + 8, y: 96, tekst: 'een knoop: een naam en een wijzer' }
+      x.etiket = { x: 2 * SW.value + 8, y: 96, tekst: 'een knoop: een naam en een wijzer' }
     }, 'Elk blokje is een knoop.')
     volgende((x) => {
       x.knopen.find(n => n.id === 'Noor')!.kl = undefined
       x.wijzerMark = 'Noor'
-      x.etiket = { x: 2 * SW + 8, y: 96, tekst: 'een wijzer: wijst naar de volgende knoop' }
+      x.etiket = { x: 2 * SW.value + 8, y: 96, tekst: 'een wijzer: wijst naar de volgende knoop' }
     }, 'In elke knoop zit een wijzer.')
     volgende((x) => {
       x.wijzerMark = undefined
@@ -166,7 +171,7 @@ const beelden = computed<Beeld[]>(() => {
     volgende((x) => {
       x.kopMark = false
       x.wijzerMark = 'Lars'
-      x.etiket = { x: 4 * SW - 100, y: 96, tekst: 'een kruis: er is geen volgende knoop' }
+      x.etiket = { x: 4 * SW.value - 100, y: 96, tekst: 'een kruis: er is geen volgende knoop' }
     }, 'De laatste knoop wijst nergens heen.')
   }
   return uit
@@ -189,20 +194,20 @@ const pijlen = computed(() => {
   const uit: { sleutel: string; x1: number; y1: number; x2: number; y2: number }[] = []
   const eind = (sx: number, sy: number, t: Knoop) => {
     if (t.x >= sx + 8) return { x2: t.x, y2: t.y + NH / 2 }
-    if (t.y + NH / 2 > sy) return { x2: t.x + NW / 2, y2: t.y }
-    return { x2: t.x + NW / 2, y2: t.y + NH }
+    if (t.y + NH / 2 > sy) return { x2: t.x + NW.value / 2, y2: t.y }
+    return { x2: t.x + NW.value / 2, y2: t.y + NH }
   }
   for (const n of beeld.value.knopen) {
     const t = knoop(n.naar)
     if (!t) continue
-    const sx = n.x + NW - 16
+    const sx = n.x + NW.value - PX.value
     const sy = n.y + NH / 2
     uit.push({ sleutel: `${n.id}-${n.naar}`, x1: sx, y1: sy, ...eind(sx, sy, t) })
   }
   const k = knoop(beeld.value.kop)
   if (k) {
-    if (k.x <= 70) uit.push({ sleutel: `kop-${k.id}`, x1: 38, y1: 30, x2: k.x + NW / 2, y2: k.y })
-    else uit.push({ sleutel: `kop-${k.id}`, x1: 68, y1: 15, x2: k.x, y2: k.y + NH / 2 })
+    if (k.x <= 70) uit.push({ sleutel: `kop-${k.id}`, x1: smal.value ? 32 : 38, y1: 30, x2: k.x + NW.value / 2, y2: k.y })
+    else uit.push({ sleutel: `kop-${k.id}`, x1: smal.value ? 56 : 68, y1: 15, x2: k.x, y2: k.y + NH / 2 })
   }
   return uit
 })
@@ -211,7 +216,7 @@ const pijlen = computed(() => {
 <template>
   <div class="rk">
     <div v-if="toonRij" class="rk-blok">
-      <div class="rk-kop">
+      <div class="rk-kop" :style="{ width: BREEDTE + 'px' }">
         <span>Rij</span>
         <span>stappen: <strong>{{ beeld.rijStappen }}</strong></span>
       </div>
@@ -229,7 +234,7 @@ const pijlen = computed(() => {
     </div>
 
     <div v-if="toonKeten" class="rk-blok">
-      <div class="rk-kop">
+      <div class="rk-kop" :style="{ width: BREEDTE + 'px' }">
         <span>Keten</span>
         <span v-if="props.taak !== 'namen'">stappen: <strong>{{ beeld.ketenStappen }}</strong></span>
       </div>
@@ -267,7 +272,7 @@ const pijlen = computed(() => {
             <template v-else>●</template>
           </span>
         </div>
-        <div v-if="beeld.etiket" class="rk-etiket" :style="{ left: beeld.etiket.x + 'px', top: beeld.etiket.y + 'px' }">
+        <div v-if="beeld.etiket" class="rk-etiket" :style="{ left: beeld.etiket.x + 'px', top: beeld.etiket.y + 'px', maxWidth: BREEDTE - beeld.etiket.x + 'px' }">
           {{ beeld.etiket.tekst }}
         </div>
       </div>
@@ -283,7 +288,6 @@ const pijlen = computed(() => {
 .rk-kop {
   display: flex;
   justify-content: space-between;
-  width: 848px;
   font-size: 18px;
   font-weight: 700;
   color: var(--c-moss);
@@ -382,5 +386,13 @@ const pijlen = computed(() => {
   min-height: 2.7em;
   margin-top: 4px;
   max-width: 848px;
+}
+@container dia (max-width: 700px) {
+  .rk-knoop { font-size: 16px; }
+  .rk-vak { font-size: 16px; }
+  .rk-wijzer { width: 20px; font-size: 16px; margin: 2px; }
+  .rk-index, .rk-label-kop, .rk-kop { font-size: 16px; }
+  .rk-label-kop { width: 48px; }
+  .rk-etiket { font-size: 16px; white-space: normal; line-height: 1.15; }
 }
 </style>

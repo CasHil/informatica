@@ -37,7 +37,7 @@ const klik = computed(() => $clicks.value ?? 0)
     </div>
     <div v-for="(r, i) in rijen" :key="r.sleutel" class="so-rij" :class="{ 'is-open': klik > i }">
       <span class="so-label">{{ r.label }}</span>
-      <span v-for="s in soorten" :key="s.naam" class="so-cel">{{ s[r.sleutel] }}</span>
+      <span v-for="s in soorten" :key="s.naam" class="so-cel"><b class="so-snaam">{{ s.naam }}</b>{{ s[r.sleutel] }}</span>
     </div>
   </div>
 </template>
@@ -52,4 +52,12 @@ const klik = computed(() => $clicks.value ?? 0)
 .so-label { font-size: var(--t-caption); font-weight: 700; color: var(--c-moss); padding-top: 6px; }
 .so-cel { font-size: 22px; line-height: 1.25; box-shadow: inset 0 0 0 2px var(--c-sage); border-radius: var(--r-sm); padding: 10px 14px; }
 @media (prefers-reduced-motion: reduce) { .so-rij { transition: none; } }
+.so-snaam { display: none; }
+@container dia (max-width: 700px) {
+  .so-kop { display: none; }
+  .so-rij { grid-template-columns: 1fr; gap: 8px; }
+  .so-label { padding-top: 0; }
+  .so-cel { font-size: 20px; padding: 8px 12px; }
+  .so-snaam { display: block; font-size: 16px; color: var(--c-forest); }
+}
 </style>

@@ -43,4 +43,9 @@ const opvattingen = [
 .pp-getal { font-family: var(--f-mono); font-size: 20px; color: var(--c-moss); }
 .slidev-layout ol.pp-top > li.is-eerste .pp-titel { font-weight: 900; background: var(--c-sunflower); border-radius: 4px; padding: 0 6px; margin-left: -6px; }
 .slidev-layout ol.pp-top > li.is-eerste .pp-getal { font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .pp { grid-template-columns: minmax(0, 1fr); gap: 14px 0; margin-top: 14px; }
+  .pp-vraag { min-height: 0; font-size: 24px; }
+  .slidev-layout ol.pp-top { margin-top: 6px; }
+}
 </style>

@@ -81,4 +81,10 @@ const LAGEN = ['toepassingslaag', 'logische laag', 'fysieke laag']
 .lr-pijl.is-uit { opacity: 0; border-top: 20px solid var(--c-moss); }
 .lr-pijl.is-omlaag { opacity: 1; border-top: 20px solid var(--c-moss); }
 .lr-pijl.is-omhoog { opacity: 1; border-bottom: 20px solid var(--c-moss); }
+@container dia (max-width: 700px) {
+  .lr { width: 100%; }
+  .lr-laag { grid-template-columns: 1fr; height: 96px; row-gap: 2px; align-content: center; padding: 6px 14px; }
+  .lr-laag b, .lr-tekst { font-size: 20px; }
+  .lr-tekst { line-height: 1.15; }
+}
 </style>

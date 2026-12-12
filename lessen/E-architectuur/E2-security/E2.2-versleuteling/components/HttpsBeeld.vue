@@ -30,7 +30,7 @@ const sleutelServer = computed(() => stap.value >= 3)
       browser
       <span v-if="sleutelBrowser" class="hb-sl">sessiesleutel</span>
     </div>
-    <div class="hb-doos" style="left: 720px">
+    <div class="hb-doos is-server" style="left: 720px">
       server
       <span v-if="sleutelServer" class="hb-sl">sessiesleutel</span>
     </div>
@@ -61,4 +61,16 @@ const sleutelServer = computed(() => stap.value >= 3)
 .hb-pak.is-dicht { background: var(--c-sunflower); }
 .hb-mee { position: absolute; top: 215px; left: 0; width: 880px; font-size: 24px; }
 .slidev-layout p.hb-titel { position: absolute; top: 275px; left: 0; font-size: 22px; font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .hb { width: 100%; height: 410px; }
+  .hb-doos { width: 120px; font-size: 24px; }
+  .hb-doos.is-server { left: auto !important; right: 0; }
+  .hb-sl { font-size: 16px; }
+  .hb-lijn { left: 120px; width: calc(100% - 240px); }
+  .hb-laag { left: 0; width: 100%; }
+  .hb-laag.is-top { width: 200px; }
+  .hb-pak { left: 0; width: 100%; box-sizing: border-box; font-size: 18px; }
+  .hb-mee { width: 100%; top: 225px; font-size: 22px; }
+  .slidev-layout p.hb-titel { top: 340px; font-size: 20px; width: 100%; margin: 0; }
+}
 </style>

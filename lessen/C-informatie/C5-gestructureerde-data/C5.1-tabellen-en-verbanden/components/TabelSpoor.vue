@@ -220,4 +220,14 @@ function pyWaarde(v: Cel) {
 @media (prefers-reduced-motion: reduce) {
   .ts-schuif-move { transition: none; }
 }
+@container dia (max-width: 700px) {
+  .ts-boven, .ts-code .ts-boven { flex-direction: column; gap: 12px; max-width: 100%; }
+  .ts-blokken { flex-direction: column; gap: 12px; max-width: 100%; overflow-x: auto; }
+  .slidev-layout table.ts-tabel { font-size: 16px; }
+  .slidev-layout table.ts-tabel th, .slidev-layout table.ts-tabel td { padding: 3px 8px 3px 6px; font-size: 16px; }
+  .slidev-layout pre.ts-py { font-size: 16px !important; max-width: 100%; overflow-x: auto; box-sizing: border-box; }
+  .ts-onder { flex-direction: column; gap: 12px; margin-top: 12px; max-width: 100%; }
+  .ts-sql { font-size: 18px; max-width: 100%; overflow-x: auto; }
+  .ts-uit { max-width: 100%; overflow-x: auto; }
+}
 </style>

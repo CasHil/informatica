@@ -53,4 +53,12 @@ const lijnen = [
 .bl-regel.is-open { animation: bl-in 0.3s ease both; }
 @keyframes bl-in { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .bl-rij.is-open .bl-oordeel, .bl-regel.is-open { animation: none; } }
+@container dia (max-width: 700px) {
+.bl-kop, .bl-rij { grid-template-columns: 30px 1fr 2fr 1fr; gap: 8px; }
+.bl-kop { font-size: 16px; }
+.bl-kop span:last-child { grid-column: 2 / -1; text-align: left; }
+.bl-rij .bl-oordeel { grid-column: 2 / -1; }
+.bl-doos { font-size: 16px; padding: 4px; }
+.bl-oordeel i { font-size: 16px; }
+}
 </style>

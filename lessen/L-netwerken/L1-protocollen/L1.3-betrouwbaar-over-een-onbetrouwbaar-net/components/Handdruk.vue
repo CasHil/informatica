@@ -10,7 +10,7 @@
  *
  *   <Handdruk />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number; clientStart?: number; serverStart?: number; stukken?: string[] }>(), {
@@ -52,26 +52,37 @@ const tekst = computed(() => stap.value === 0
   ? 'Twee computers willen gegevens uitwisselen. Eerst controleren ze of de ander er is. Dat gebeurt met een handdruk van drie korte berichten. Links de client, dit is jouw computer, rechts de server.'
   : regels.value[stap.value - 1].zin)
 
-const LX = 130
-const RX = 750
-const Y0 = 78
-const RIJ = 46
-const y = (i: number) => Y0 + i * RIJ
-const H = Y0 + 9 * RIJ + 6
+// Breedte van het podium: 960 in de dia's. Op een smalle telefoon krijgt de tekening de breedte van het podium,
+// blijven de letters op ware grootte en staat elk label op meer regels (gesplitst bij de middenpunt).
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const W = computed(() => (smal.value ? breedte.value - 40 : 880))
+const LX = computed(() => (smal.value ? 62 : 130))
+const RX = computed(() => (smal.value ? W.value - 62 : 750))
+const Y0 = computed(() => (smal.value ? 112 : 78))
+const RIJ = computed(() => (smal.value ? 84 : 46))
+const OP = computed(() => (smal.value ? 64 : 24))
+const y = (i: number) => Y0.value + i * RIJ.value
+const H = computed(() => Y0.value + 9 * RIJ.value + 6)
+const regelsVan = (r: Regel) => {
+  const d = r.label.split(' · ')
+  if (r.soort === 'wacht') d[d.length - 1] += ': de client wacht'
+  return d
+}
 const verloren = (r: Regel) => !!r.verloren
-const eindX = (r: Regel) => (verloren(r) ? LX + (RX - LX) * 0.62 : r.soort === 'heen' ? RX : LX)
-const beginX = (r: Regel) => (r.soort === 'heen' ? LX : RX)
+const eindX = (r: Regel) => (verloren(r) ? LX.value + (RX.value - LX.value) * 0.62 : r.soort === 'heen' ? RX.value : LX.value)
+const beginX = (r: Regel) => (r.soort === 'heen' ? LX.value : RX.value)
 const bandHandAan = computed(() => stap.value >= 1)
 const bandGegAan = computed(() => stap.value >= 4)
 </script>
 
 <template>
   <div class="hd">
-    <svg :viewBox="`0 0 880 ${H}`" class="hd-svg" role="img" aria-label="Tijdlijn van de berichten tussen client en server">
-      <rect v-if="bandHandAan" x="6" :y="y(0) - 24" width="868" :height="3 * RIJ" rx="10" class="hd-band is-hand" />
-      <rect v-if="bandGegAan" x="6" :y="y(3) - 24" width="868" :height="6 * RIJ" rx="10" class="hd-band is-geg" />
-      <text v-if="bandHandAan" x="16" :y="y(0) - 4" class="hd-fase">Handdruk</text>
-      <text v-if="bandGegAan" x="16" :y="y(3) - 4" class="hd-fase">Gegevens</text>
+    <svg :viewBox="`0 0 ${W} ${H}`" class="hd-svg" role="img" aria-label="Tijdlijn van de berichten tussen client en server">
+      <rect v-if="bandHandAan" x="6" :y="y(0) - OP" :width="W - 12" :height="3 * RIJ" rx="10" class="hd-band is-hand" />
+      <rect v-if="bandGegAan" x="6" :y="y(3) - OP" :width="W - 12" :height="6 * RIJ" rx="10" class="hd-band is-geg" />
+      <text v-if="bandHandAan" x="16" :y="smal ? y(0) - OP + 18 : y(0) - 4" class="hd-fase">Handdruk</text>
+      <text v-if="bandGegAan" x="16" :y="smal ? y(3) - OP + 18 : y(3) - 4" class="hd-fase">Gegevens</text>
       <text :x="LX" y="22" text-anchor="middle" class="hd-naam">Client</text>
       <text :x="RX" y="22" text-anchor="middle" class="hd-naam">Server</text>
       <line :x1="LX" y1="30" :x2="LX" :y2="H" class="hd-lijn" />
@@ -84,11 +95,17 @@ const bandGegAan = computed(() => stap.value >= 4)
             <line :x1="eindX(r) - 7" :y1="y(i) + 1" :x2="eindX(r) + 7" :y2="y(i) + 15" class="hd-kruis" />
             <line :x1="eindX(r) + 7" :y1="y(i) + 1" :x2="eindX(r) - 7" :y2="y(i) + 15" class="hd-kruis" />
           </g>
-          <text :x="(LX + RX) / 2" :y="y(i) - 11" text-anchor="middle" class="hd-label" :class="{ 'is-weg': verloren(r) }">{{ r.label }}</text>
+          <text v-if="!smal" :x="(LX + RX) / 2" :y="y(i) - 11" text-anchor="middle" class="hd-label" :class="{ 'is-weg': verloren(r) }">{{ r.label }}</text>
+          <text v-else :x="(LX + RX) / 2" :y="y(i) - 11 - (regelsVan(r).length - 1) * 19" text-anchor="middle" class="hd-label" :class="{ 'is-weg': verloren(r) }">
+            <tspan v-for="(l, k) in regelsVan(r)" :key="k" :x="(LX + RX) / 2" :dy="k === 0 ? 0 : 19">{{ l }}</tspan>
+          </text>
         </template>
         <template v-else>
-          <rect :x="LX - 8" :y="y(i) - 20" width="16" height="34" rx="6" class="hd-wacht" />
-          <text :x="LX + 20" :y="y(i) + 4" class="hd-label is-wacht">{{ r.label }}: de client wacht</text>
+          <rect :x="LX - 8" :y="y(i) - 20" width="16" :height="smal ? 44 : 34" rx="6" class="hd-wacht" />
+          <text v-if="!smal" :x="LX + 20" :y="y(i) + 4" class="hd-label is-wacht">{{ r.label }}: de client wacht</text>
+          <text v-else :x="LX + 20" :y="y(i) - 6" class="hd-label is-wacht">
+            <tspan v-for="(l, k) in regelsVan(r)" :key="k" :x="LX + 20" :dy="k === 0 ? 0 : 19">{{ l }}</tspan>
+          </text>
         </template>
       </g>
     </svg>
@@ -117,4 +134,7 @@ const bandGegAan = computed(() => stap.value >= 4)
 .is-nu .hd-pijl, .is-nu .hd-label { stroke-width: 4.5; }
 .is-nu .hd-label { font-size: 16px; }
 .hd-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }
+@container dia (max-width: 700px) {
+  .hd-fase, .hd-naam, .hd-label, .is-nu .hd-label { font-size: 16px; }
+}
 </style>

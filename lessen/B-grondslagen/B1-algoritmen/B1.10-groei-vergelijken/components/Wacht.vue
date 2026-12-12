@@ -64,4 +64,9 @@ const rijen = [
 .wt-naam { font-weight: 900; color: var(--c-forest); }
 .wt-winst { font-weight: 900; }
 .wt-rij.is-exp.is-aan .wt-winst { background: var(--c-sunflower); border-radius: var(--r-sm); padding-left: 10px; }
+@container dia (max-width: 700px) {
+  .slidev-layout table.wt-tabel { font-size: 24px; }
+  .wt-tabel th { font-size: 18px; padding-right: 14px; }
+  .wt-tabel td { padding-right: 14px; }
+}
 </style>

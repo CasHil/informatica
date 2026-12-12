@@ -39,8 +39,8 @@ const naam = computed(() => HOEKEN.find((h) => h.rgb[0] === kleur.r && h.rgb[1] 
   ?? (kleur.r === kleur.g && kleur.g === kleur.b ? 'grijs' : null))
 const tekst = computed(() => STAPPEN[stap.value].tekst)
 
-const BREED = 520
-const HOOG = 400
+let BREED = 520
+let HOOG = 400
 const doek = ref<HTMLDivElement>()
 const labels = ref(HOEKEN.map(() => ({ x: 0, y: 0, z: 0 })))
 const assen = ref([{ x: 0, y: 0 }, { x: 0, y: 0 }, { x: 0, y: 0 }])
@@ -62,12 +62,28 @@ onMounted(() => {
   const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
   try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+  // On /vis/ the canvas can be narrower than 520px; in the deck this stays 520 x 400.
+  BREED = el.clientWidth || BREED
+  HOOG = el.clientHeight || HOOG
   renderer.setSize(BREED, HOOG)
   renderer.outputColorSpace = THREE.SRGBColorSpace
   el.appendChild(renderer.domElement)
 
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(32, BREED / HOOG, 0.1, 100)
+  const pasaan = () => {
+    const b = el.clientWidth
+    const h = el.clientHeight
+    if (!b || !h || (b === BREED && h === HOOG)) return
+    BREED = b
+    HOOG = h
+    renderer!.setSize(BREED, HOOG)
+    camera.aspect = BREED / HOOG
+    camera.updateProjectionMatrix()
+  }
+  const ro = new ResizeObserver(pasaan)
+  ro.observe(el)
+  opruimen.push(() => ro.disconnect())
   camera.position.set(7.4, 3.6, 4.6)
   controls = new OrbitControls(camera, renderer.domElement)
   controls.enableDamping = !stil
@@ -219,4 +235,11 @@ onBeforeUnmount(() => {
 .kk-naam { font-weight: 700; }
 .slidev-layout p.kk-bytes { margin: 0; font-size: 18px; }
 .slidev-layout p.kk-tekst { margin: 0; font-size: 19px; line-height: 1.35; }
+@container dia (max-width: 700px) {
+  .kk { grid-template-columns: minmax(0, 1fr); width: 100%; gap: 14px; }
+  .kk-doek { width: 100%; height: auto; aspect-ratio: 520 / 400; }
+  .kk-hoek { font-size: 16px; }
+  .kk-hulp { font-size: 16px; top: 6px; bottom: auto; }
+  .kk-schuif input { height: 34px; }
+}
 </style>

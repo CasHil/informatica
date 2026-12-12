@@ -67,4 +67,9 @@ const lijn = computed(() => metingen.value.map(m => `${x(m.t).toFixed(1)},${y(m.
 .slidev-layout p.bm-groot { font-size: 96px; font-weight: 900; line-height: 0.9; margin: 0; color: var(--c-forest); }
 .bm-rechts .les-bijschrift { font-size: 24px; color: var(--c-ink); margin: 6px 0 4px; }
 .slidev-layout p.bm-sub { font-size: 24px; color: var(--c-moss); margin: 0; }
+@container dia (max-width: 700px) {
+  .bm { flex-direction: column; align-items: stretch; gap: 10px; }
+  .bm-svg { width: 100%; height: auto; aspect-ratio: 640 / 320; }
+  .slidev-layout p.bm-groot { font-size: 64px; }
+}
 </style>

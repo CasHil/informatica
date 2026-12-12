@@ -295,4 +295,12 @@ const uitvoer = computed(() => {
   margin: 0;
   max-width: none;
 }
+@container dia (max-width: 700px) {
+  .bs-code { overflow-x: auto; font-size: 18px; }
+  .bs-onder { flex-direction: column; align-items: stretch; gap: 14px; min-height: 0; }
+  .bs-blok.is-uitvoer, .bs-blok.is-schijf, .bs-blok.is-geheugen { flex: none; min-width: 0; }
+  .bs-blad { overflow-x: auto; }
+  .bs-bladregel, .bs-scherm { font-size: 18px; }
+  .bs-tab, .bs-naam, .bs-uit.is-streep { font-size: 16px; }
+}
 </style>

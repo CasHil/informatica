@@ -64,4 +64,9 @@ const bereikt = (s: string) => s === 'start' || knoppen.value.some(k => k.naar =
 .pc-chip { display: inline-block; margin: 6px 8px 0 0; padding: 1px 8px; border-radius: 4px; font-weight: 700; }
 .pc-chip.ja { box-shadow: inset 0 0 0 2px var(--c-moss); }
 @media (prefers-reduced-motion: reduce) { .pc-uit { transition: none; } }
+@container dia (max-width: 700px) {
+.pc { flex-direction: column; gap: 14px; }
+.pc-tabel { width: 100%; }
+.pc-tabel th, .pc-tabel td { padding: 5px 8px 5px 0 !important; }
+}
 </style>

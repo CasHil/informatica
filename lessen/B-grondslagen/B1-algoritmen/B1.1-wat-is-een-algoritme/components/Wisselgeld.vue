@@ -209,4 +209,10 @@ function eenheid(m: number) {
   margin: 4px 0 0;
   max-width: none;
 }
+@container dia (max-width: 700px) {
+  .wg { grid-template-columns: 1fr; }
+  .wg-munten, .wg-gegeven { flex-wrap: wrap; }
+  .wg-munt small { font-size: 16px; }
+  .wg-munt { width: 64px; height: 64px; }
+}
 </style>

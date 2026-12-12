@@ -127,4 +127,9 @@ const py = (y: number) => H - B - (y / 10) * (H - T - B)
 .mv-rij.is-noor span { color: var(--c-forest); font-weight: 700; }
 .mv-rij.is-daan span { color: var(--c-moss); font-weight: 700; }
 .slidev-layout p.mv-uitleg { font-size: 22px; margin-top: 12px; min-height: 3em; }
+@container dia (max-width: 700px) {
+  .mv { grid-template-columns: 1fr; }
+  .mv-plot { width: 100%; }
+  .mv-tik { font-size: 17px; }
+}
 </style>

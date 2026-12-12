@@ -76,4 +76,11 @@ function pct(b: number) { return `${Math.round(Math.min(b, 1) * 100)}%` }
 .slidev-layout p.cs-onder { font-size: var(--t-caption); color: var(--c-moss); margin: 4px 0 0; }
 @keyframes cs-in { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .cs-server { animation: none; } .cs-balk { transition: none; } }
+@container dia (max-width: 700px) {
+  .cs-rij { grid-template-columns: 1fr auto; gap: 8px 12px; }
+  .cs-kop { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 12px; }
+  .cs-servers { gap: 8px; flex-wrap: wrap; height: auto; }
+  .cs-server { width: 52px; height: 80px; }
+  .cs-oordeel { font-size: 24px; }
+}
 </style>

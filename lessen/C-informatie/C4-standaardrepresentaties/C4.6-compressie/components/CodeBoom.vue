@@ -8,7 +8,7 @@
  *   <CodeBoom bits="1001101110" />
  *   <CodeBoom bits="..." :codes="{ zon: '0', wolk: '10', regen: '110', storm: '111' }" />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -25,7 +25,9 @@ const { $clicks } = useSlideContext()
 const gelezen = computed(() => Math.min(Math.max($clicks.value ?? 0, 0), props.bits.length))
 
 const RIJ = 78
-const BREED = 560
+// Stage width: 960 in the deck; on /vis/ the tree gets as wide as the stage allows.
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const BREED = Math.min(560, Math.max(340, stageBreedte.value - 40))
 const knopen = computed<Knoop[]>(() => {
   const paden = Object.values(props.codes).sort()
   const alle = new Set<string>([''])
@@ -110,4 +112,10 @@ const gebruikt = (pad: string) => stand.value.pad !== '' && stand.value.pad.star
 .cb-bits .is-nu { background: var(--c-sunflower); color: var(--c-ink); border-radius: 4px; }
 .cb-uit { font-size: 28px; font-weight: 700; margin: 0; display: flex; gap: 12px; flex-wrap: wrap; }
 .cb-uit .is-leeg { color: #625F55; font-weight: 400; }
+@container dia (max-width: 700px) {
+  .cb { flex-direction: column; gap: 14px; align-items: stretch; }
+  .cb-boom { max-width: 100%; height: auto; }
+  .cb-bits { font-size: 30px; }
+  .cb-kop { font-size: 18px; }
+}
 </style>

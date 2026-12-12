@@ -64,4 +64,11 @@ const stap = computed(() => $clicks.value ?? 0)
 .kl-terug.is-open { opacity: 1; }
 .kl-lijn { display: block; height: 14px; border: 3px solid var(--c-moss); border-top: 0; border-radius: 0 0 var(--r-sm) var(--r-sm); margin: 0 12.5%; }
 .kl-terugtekst { display: block; text-align: center; font-size: 22px; font-weight: 700; color: var(--c-forest); margin-top: 8px; }
+@container dia (max-width: 700px) {
+  .kl { width: 100%; }
+  .kl-rij { grid-template-columns: 1fr; gap: 30px; }
+  .kl-vak { min-height: 0; }
+  .kl-pijl { right: auto; left: 50%; top: auto; bottom: -34px; transform: translateX(-50%) rotate(90deg); }
+  .kl-lijn { margin: 0 20%; }
+}
 </style>

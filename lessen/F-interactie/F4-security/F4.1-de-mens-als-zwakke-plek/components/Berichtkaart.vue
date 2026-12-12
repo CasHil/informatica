@@ -188,4 +188,9 @@ const soortNaam = { email: 'E-mail', chat: 'Chat', telefoon: 'Telefoongesprek' }
   padding: 0 6px;
   margin-right: 4px;
 }
+@container dia (max-width: 700px) {
+  .bk { grid-template-columns: 1fr; gap: 14px; }
+  .bk-regel.heeft-label { grid-template-columns: 84px 1fr; }
+  .bk-uitleg { margin-top: 8px; }
+}
 </style>

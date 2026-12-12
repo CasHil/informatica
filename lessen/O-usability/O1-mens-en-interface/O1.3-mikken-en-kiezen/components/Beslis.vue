@@ -32,7 +32,7 @@ const schaal = 2.8
       <div class="bes-baan">
         <span class="bes-start" />
         <template v-if="k >= 1">
-          <span class="bes-doel" :style="{ left: 45 + o.d * schaal - (o.w * schaal) / 2 + 'px', width: o.w * schaal + 'px' }" />
+          <span class="bes-doel" :style="{ left: (45 + o.d * schaal - (o.w * schaal) / 2) / 5.2 + '%', width: (o.w * schaal) / 5.2 + '%' }" />
         </template>
       </div>
       <div class="bes-cijfers">
@@ -58,4 +58,11 @@ const schaal = 2.8
 .slidev-layout p.bes-slot { font-size: var(--t-body); font-weight: 700; margin: 6px 0 0; min-height: 34px; }
 @keyframes bes-in { from { opacity: 0; transform: scaleX(0.5); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .bes-doel { animation: none; } }
+@container dia (max-width: 700px) {
+  .bes { width: 100%; }
+  .bes-rij { grid-template-columns: 36px minmax(0, 1fr); row-gap: 6px; }
+  .bes-cijfers { grid-column: 2; min-height: 0; }
+  .bes-cijfers p { min-height: 0; }
+  .slidev-layout p.bes-slot { font-size: 22px; }
+}
 </style>

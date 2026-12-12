@@ -104,3 +104,22 @@ const zinnen = [
   min-height: 1.4em;
 }
 </style>
+
+<style>
+/* Telefoon: elke test wordt een kaartje met de kolomnamen ervoor. */
+@container dia (max-width: 700px) {
+  .tb-rij.is-kop { display: none; }
+  .tb-rij { grid-template-columns: 34px minmax(0, 1fr); gap: 2px 8px; font-size: 18px; padding: 8px 10px; }
+  .tb-rij > span:not(.tb-nr) { grid-column: 2; overflow-wrap: anywhere; }
+  .tb-nr { grid-row: 1 / span 4; align-self: start; }
+  .tb-rij > span:nth-child(2)::before { content: 'typ: '; }
+  .tb-rij > span:nth-child(3)::before { content: 'verwacht: '; }
+  .tb-rij > span:nth-child(4)::before { content: 'uitkomst: '; }
+  .tb-rij > span:nth-child(2)::before, .tb-rij > span:nth-child(3)::before, .tb-rij > span:nth-child(4)::before { font-family: var(--f-sans, inherit); font-size: 16px; font-weight: 700; color: var(--c-moss); }
+  .tb-rij.is-mis > span::before { color: var(--c-sunflower) !important; }
+  .tb-mono, .tb-uit { font-size: 16px; }
+  .tb-code { flex-wrap: wrap; }
+  .tb-regel, .tb-uitleg { white-space: normal; overflow-wrap: anywhere; font-size: 16px; }
+  .slidev-layout .tb-bij code { font-size: 16px; }
+}
+</style>

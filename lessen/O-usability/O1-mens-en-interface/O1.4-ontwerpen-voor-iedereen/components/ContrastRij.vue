@@ -68,4 +68,10 @@ const rijenMetUitkomst = computed(() =>
 .cr-uit.is-open { opacity: 1; }
 .cr-grens { font-size: 26px; font-weight: 700; color: var(--c-forest); margin: 8px 0 0; opacity: 0; transition: opacity 0.3s; }
 .cr-grens.is-open { opacity: 1; }
+@container dia (max-width: 700px) {
+  .cr-rij { grid-template-columns: 36px minmax(0, 1fr); row-gap: 4px; gap: 6px 12px; }
+  .cr-proef { font-size: 22px; padding: 8px 14px; }
+  .cr-uit { grid-column: 2; flex-direction: row; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .cr-grens { font-size: 22px; }
+}
 </style>

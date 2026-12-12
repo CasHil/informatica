@@ -6,7 +6,7 @@
  *
  *   <GroeiKlassen />        zet `clicks: 7` op de slide
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -27,11 +27,14 @@ const KWADRAAT = (n: number) => n * n
 
 const B = 520
 const H = 250
-const L = 44
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+// Smal scherm: de grafiek is smaller dan de tekening, dus de letters groeien mee (op 960 breed: de oude maten).
+const L = computed(() => (stageBreedte.value < 700 ? 66 : 44))
+const asPx = computed(() => Math.max(12, Math.ceil(16.5 / Math.min(1, (stageBreedte.value - 40) / B))))
 const T = 10
 const nMax = computed(() => (stap.value >= 6 ? 40 : 12))
 const yMax = computed(() => (stap.value >= 6 ? 7000 : 64))
-const x = (n: number) => L + (n / nMax.value) * (B - L - 10)
+const x = (n: number) => L.value + (n / nMax.value) * (B - L.value - 10)
 const y = (w: number) => T + (1 - Math.min(w, yMax.value * 1.5) / yMax.value) * (H - T - 22)
 function pad(f: (n: number) => number): string {
   const delen = 160
@@ -68,7 +71,7 @@ const tekst = computed(() => {
 <template>
   <div class="gk">
     <div class="gk-boven">
-      <svg :viewBox="`0 0 ${B} ${H}`" class="gk-svg" role="img" aria-label="Grafiek van het aantal stappen tegen n">
+      <svg :viewBox="`0 0 ${B} ${H}`" class="gk-svg" :style="{ '--gk-as': asPx + 'px', '--gk-n': Math.max(14, asPx) + 'px' }" role="img" aria-label="Grafiek van het aantal stappen tegen n">
         <defs><clipPath id="gk-clip"><rect :x="L" :y="T" :width="B - L - 4" :height="H - T - 22" /></clipPath></defs>
         <g class="gk-as">
           <line :x1="L" :y1="H - 22" :x2="B - 4" :y2="H - 22" />
@@ -112,8 +115,8 @@ const tekst = computed(() => {
 .gk-svg { width: 100%; height: auto; max-height: 260px; }
 .gk-as line { stroke: rgb(27 31 28 / 0.5); stroke-width: 1.5; }
 .gk-as .gk-raster { stroke: rgb(27 31 28 / 0.1); }
-.gk-as text { font-size: 12px; fill: rgb(27 31 28 / 0.7); }
-.gk-as .gk-n { font-weight: 800; font-size: 14px; }
+.gk-as text { font-size: var(--gk-as, 12px); fill: rgb(27 31 28 / 0.7); }
+.gk-as .gk-n { font-weight: 800; font-size: var(--gk-n, 14px); }
 .gk-legenda { display: grid; gap: 6px; font-size: 18px; font-weight: 700; }
 .gk-item { display: flex; align-items: center; gap: 8px; transition: opacity 300ms ease; }
 .gk-item.is-uit { color: #625F55; text-decoration: line-through; }
@@ -122,6 +125,7 @@ const tekst = computed(() => {
 .gk-tabel { border-collapse: collapse; margin: 6px 0 0; font-size: 16px; font-variant-numeric: tabular-nums; }
 .gk-tabel th, .gk-tabel td { padding: 3px 14px; text-align: right; border-bottom: 1px solid rgb(27 31 28 / 0.12); }
 .gk-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }
+@container dia (max-width: 700px) { .gk-boven { grid-template-columns: 1fr; } .gk-svg { max-height: none; } .gk-legenda { grid-template-columns: repeat(2, auto); justify-content: start; gap: 6px 24px; } }
 @media (prefers-reduced-motion: reduce) { .gk-item { transition: none; } }
 @media (max-width: 640px) { .gk-boven { grid-template-columns: 1fr; } .gk-tekst { font-size: 17px; } }
 </style>

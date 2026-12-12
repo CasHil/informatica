@@ -113,4 +113,11 @@ const toonWoord = (w: string) => (w === '' ? '(leeg)' : w)
   color: var(--c-forest);
   margin: 6px 0 0;
 }
+@container dia (max-width: 700px) {
+  .ps2-balk { flex-wrap: wrap; }
+  .ps2-invoer { width: 100%; box-sizing: border-box; min-height: 44px; }
+  .ps2-balk .les-knop { min-height: 40px; }
+  .ps2-kolommen { gap: 16px; }
+  .slidev-layout p.ps2-geheim { font-size: 30px; overflow-wrap: anywhere; }
+}
 </style>

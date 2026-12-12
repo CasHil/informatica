@@ -131,4 +131,11 @@ const controle20 = computed(() => props.spoor === 'rugzak' && k.value >= 3)
 .mv-meting { font-weight: 900; color: var(--c-ink); background: var(--c-sunflower); border-radius: 4px; padding: 0 6px; margin-left: 4px; }
 .mv-tabel tr.is-grens td { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
 .slidev-layout p.mv-zin { font-size: 22px; color: var(--c-ink); margin-top: 4px; }
+@container dia (max-width: 700px) {
+  .slidev-layout table.mv-tabel { font-size: 18px; }
+  .mv-tabel td, .mv-tabel th { white-space: normal; padding-right: 10px; }
+  .mv-vraag td:nth-child(3) { font-size: 22px; }
+  .mv-meting { padding: 0 3px; margin-left: 0; }
+  .slidev-layout p.mv-zin { font-size: 20px; }
+}
 </style>

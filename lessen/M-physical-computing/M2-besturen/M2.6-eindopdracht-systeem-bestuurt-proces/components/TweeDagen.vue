@@ -68,4 +68,8 @@ const zeg = computed(() => [
 .td-balk.is-laat { background: var(--c-sunflower); }
 .td-streep { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 3px dashed var(--c-forest); }
 .slidev-layout p.td-zeg { font-size: 21px; margin: 14px 0 0; max-width: none; min-height: 2.8em; }
+@container dia (max-width: 700px) {
+  .td-rij { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .slidev-layout p.td-zeg { font-size: 20px; }
+}
 </style>

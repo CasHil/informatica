@@ -7,9 +7,12 @@
  *
  *   <Sorteer />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
+const ROW = computed(() => (smal.value ? 116 : 62))
 const BUDGET = 25
 const lijst = [
   { id: 'A', tekst: 'Hele woord typen geeft "Onbekende keuze."', testers: 2, ernst: 2, min: 5 },
@@ -32,14 +35,14 @@ const past = (id: string) => cumul[id] <= BUDGET
 <template>
   <div class="so">
     <div class="so-kop"><span>Probleem</span><span>Testers</span><span>Ernst</span><span>Minuten</span><span>Besluit</span></div>
-    <div class="so-lijst">
-      <div v-for="r in lijst" :key="r.id" class="so-rij" :style="{ top: plek(r.id) * 62 + 'px' }"
+    <div class="so-lijst" :style="{ height: lijst.length * ROW + (smal ? 0 : 10) + 'px' }">
+      <div v-for="r in lijst" :key="r.id" class="so-rij" :style="{ top: plek(r.id) * ROW + 'px' }"
         :class="{ 'is-ja': k >= 2 && past(r.id), 'is-nee': k >= 2 && !past(r.id) }">
         <span class="so-tekst"><b>{{ r.id }}</b> {{ r.tekst }}</span>
-        <span>{{ r.testers }} van 3</span>
-        <span>{{ r.ernst }}</span>
-        <span>{{ r.min }}</span>
-        <span class="so-besluit">
+        <span data-k="Testers: ">{{ r.testers }} van 3</span>
+        <span data-k="Ernst: ">{{ r.ernst }}</span>
+        <span data-k="Minuten: ">{{ r.min }}</span>
+        <span class="so-besluit" data-k="Besluit: ">
           <template v-if="k >= 2">{{ past(r.id) ? 'Oplossen' : 'Bekend gebrek' }}</template>
         </span>
       </div>
@@ -61,4 +64,17 @@ const past = (id: string) => cumul[id] <= BUDGET
 .so-besluit { font-weight: 900; color: var(--c-forest); }
 .so-voet { margin-top: 6px; color: var(--c-moss); opacity: 0; transition: opacity 0.4s; }
 .so-voet.is-zichtbaar { opacity: 1; }
+
+/* Telefoon: elke rij is een kaart; probleem bovenaan, de cijfers in twee kolommen eronder. */
+@container dia (max-width: 700px) {
+  .so { font-size: 18px; }
+  .so-kop { display: none; }
+  .so-rij { grid-template-columns: 1fr 1fr; height: 108px; row-gap: 4px; padding: 6px 12px; align-content: center; }
+  .so-tekst { grid-column: 1 / -1; }
+  .so-rij > span[data-k]::before { content: attr(data-k); color: var(--c-muted-text, #625F55); font-weight: 400; }
+  .so-rij.is-ja > span[data-k]::before { color: var(--c-ink); }
+  .so-rij.is-nee > span[data-k]::before { color: #625F55; }
+  .so-besluit::before { content: '' !important; }
+  .so-besluit { grid-column: 2; }
+}
 </style>

@@ -46,4 +46,11 @@ const kolommen = computed(() => [
 .tn-doos.is-leeg { color: #625F55; box-shadow: none; outline: 3px dashed #625F55; outline-offset: -3px; }
 .tn-buis { width: 46px; writing-mode: vertical-rl; text-align: center; background: var(--c-moss); color: var(--c-cream); border-radius: 8px; font-size: 17px; font-weight: 700; }
 .slidev-layout p.tn-zin { font-size: var(--t-heading); font-weight: 700; margin: 22px 0 0; }
+@container dia (max-width: 700px) {
+  .tn-rij { gap: 6px; }
+  .tn-doos { width: auto; flex: 1 1 0; min-width: 0; padding: 8px; overflow-wrap: anywhere; }
+  .tn-doos.is-ik { flex: none; width: 70px; }
+  .tn-doos span { font-size: 16px; }
+  .tn-buis { width: 36px; font-size: 16px; }
+}
 </style>

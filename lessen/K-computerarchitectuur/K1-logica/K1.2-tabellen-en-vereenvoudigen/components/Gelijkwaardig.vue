@@ -124,4 +124,14 @@ const tekst = computed(() => {
 .gw-tabel code { font-size: 17px; font-weight: 700; }
 .gw-tekst { margin: 10px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .gw-tabel td.gw-u { min-width: 90px; } .gw-tabel td { font-size: 18px; padding: 0 6px; } .gw-tabel code { font-size: 13px; } .gw-tekst { font-size: 17px; } }
+@container dia (max-width: 700px) {
+  .gw { width: 100%; }
+  .gw-keuze button { min-height: 36px; }
+  .gw-tabel { border-spacing: 3px; }
+  .gw-tabel td { font-size: 20px; padding: 0 6px; min-width: 40px; }
+  .gw-tabel td.gw-u { min-width: 56px; }
+  .gw-tabel th { padding: 4px 6px; }
+  .gw-tabel code { font-size: 16px; white-space: normal; }
+  .gw-tekst { font-size: 18px; }
+}
 </style>

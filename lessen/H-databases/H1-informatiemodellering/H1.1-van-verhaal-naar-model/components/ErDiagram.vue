@@ -21,7 +21,7 @@
  * - `notatie`: 'getal' (1 en N bij de lijn, standaard) of 'kraaienpoot' (poot bij N, streepje bij 1).
  * - `zeg`: een zin onder het diagram per klik (de laatste blijft staan).
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Entiteit {
@@ -49,12 +49,29 @@ const klik = computed(() => Math.max(0, $clicks.value ?? 0))
 const KOP = 38
 const RIJ = 28
 
+// Op een smalle telefoon staan de kaders onder elkaar (in de volgorde van het vlak), in het midden.
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageB.value < 700)
+const vlakB = computed(() => (smal.value ? stageB.value - 40 : props.breedte))
+const SPATIE = 92
+const stapel = computed(() => {
+  const m: Record<string, { x: number; y: number }> = {}
+  let y = 4
+  const volgorde = [...props.entiteiten].sort((a, b) => a.y - b.y || a.x - b.x)
+  for (const e of volgorde) {
+    m[e.id] = { x: Math.max(0, (vlakB.value - props.kaderBreedte) / 2), y }
+    y += KOP + (e.attributen?.length ? e.attributen.length * RIJ + 10 : 0) + SPATIE
+  }
+  return { m, hoogte: y - SPATIE + 4 }
+})
+const vlakH = computed(() => (smal.value ? stapel.value.hoogte : props.hoogte))
+
 const kaders = computed(() => props.entiteiten
   .filter(e => (e.vanaf ?? 0) <= klik.value)
   .map((e) => {
     const toonAttr = (e.attrVanaf ?? 0) <= klik.value && !!e.attributen?.length
     const n = toonAttr ? e.attributen!.length : 0
-    return { ...e, toonAttr, w: props.kaderBreedte, h: KOP + (n ? n * RIJ + 10 : 0), aan: e.licht !== undefined && klik.value <= e.licht }
+    return { ...e, ...(smal.value ? stapel.value.m[e.id] : {}), toonAttr, w: props.kaderBreedte, h: KOP + (n ? n * RIJ + 10 : 0), aan: e.licht !== undefined && klik.value <= e.licht }
   }))
 
 const kaderBij = (id: string) => kaders.value.find(k => k.id === id)
@@ -106,8 +123,8 @@ const zin = computed(() => props.zeg.length ? props.zeg[Math.min(klik.value, pro
 
 <template>
   <div class="er">
-    <div class="er-vlak" :style="{ width: breedte + 'px', height: hoogte + 'px' }">
-      <svg class="er-svg" :width="breedte" :height="hoogte">
+    <div class="er-vlak" :style="{ width: vlakB + 'px', height: vlakH + 'px' }">
+      <svg class="er-svg" :width="vlakB" :height="vlakH">
         <g v-for="(l, i) in lijnen" :key="i">
           <line :x1="l.p1.x" :y1="l.p1.y" :x2="l.p2.x" :y2="l.p2.y" class="er-lijn" />
           <path v-if="l.pad.trim()" :d="l.pad" class="er-poot" />

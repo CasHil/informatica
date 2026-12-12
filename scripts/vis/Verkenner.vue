@@ -116,46 +116,135 @@ function toets(e: KeyboardEvent) {
 }
 
 // ---------- stage scale ----------
+// Wide screens: the stage is a 960px slide, scaled to the column (as in the deck).
+// Narrow screens: the stage gets narrower instead, so the slide text stays readable (about 70% of
+// its deck size at least). A component that can't get that narrow makes the stage as wide as it
+// needs (measured), and then the whole stage scales down to fit: the page never scrolls sideways.
+// Components adapt to the narrow stage with container queries on `dia` (see verkenner.css).
 const podium = ref<HTMLElement>()
 const dia = ref<HTMLElement>()
 const schaal = ref(1)
+const breed = ref(BREED)
 const smal = ref(false)
-const MIN = 0.6
+const meten = ref(false) // switches transitions off while measuring (class vk-meten)
+const LEESBAAR = 0.72 // the scale at which 24px slide text is about 17px on a phone
+const MINBREED = 400
 const hoogte = ref(400)
+// Components whose geometry is computed in script (SVG coordinates, absolute positions) read the
+// stage width with inject(Symbol.for('vis-breedte'), ref(960)); in the deck they get the default 960.
+provide(Symbol.for('vis-breedte'), breed)
 let ro: ResizeObserver | undefined
-function meet() {
+let vorigeA = 0
+let ondergrens = 0 // the widest the content needed so far at this screen width: the stage doesn't jump back between steps
+// How wide the content really is: overflowing children show up in scrollWidth (layout px, unscaled).
+const nodig = (el: HTMLElement) => el.scrollWidth
+// Measure the content's width. `stil`: on load and when the screen width changes, transitions are
+// switched off while measuring (otherwise elements are measured halfway, at their wide desktop
+// positions). After a step the measurement waits until the animations are done instead, so a
+// step still animates.
+async function meet(stil = false) {
   if (!podium.value || !dia.value) return
-  const past = podium.value.clientWidth / BREED
-  schaal.value = Math.max(MIN, Math.min(1.25, past))
-  smal.value = past < MIN
-  hoogte.value = dia.value.offsetHeight
+  const A = podium.value.clientWidth
+  if (!A) return
+  if (A !== vorigeA) { vorigeA = A; ondergrens = 0; stil = true }
+  if (A >= BREED * LEESBAAR) {
+    smal.value = false
+    breed.value = BREED
+    schaal.value = Math.min(1.25, A / BREED)
+  } else {
+    smal.value = true
+    const doel = Math.max(MINBREED, Math.min(BREED, Math.round(A / LEESBAAR)))
+    if (stil) { meten.value = true; await nextTick() }
+    // components that compute their layout from the stage width (vis-breedte) see the narrow width first
+    const proef = Math.max(doel, ondergrens)
+    if (breed.value !== proef) { breed.value = proef; await nextTick() }
+    if (!dia.value) return
+    ondergrens = Math.min(BREED, Math.max(ondergrens, doel, nodig(dia.value)))
+    breed.value = ondergrens
+    schaal.value = A / ondergrens
+    if (stil) { await nextTick(); requestAnimationFrame(() => { meten.value = false }) }
+  }
+  hoogte.value = dia.value?.offsetHeight ?? hoogte.value
+  if (dia.value) bereikbaar(dia.value)
 }
+// A panel that scrolls sideways (code, a wide table on a phone) must be reachable by keyboard too
+// (WCAG 2.1.1): give it a tab stop when it really overflows and has nothing focusable inside.
+function bereikbaar(root: HTMLElement) {
+  for (const el of root.querySelectorAll<HTMLElement>('*')) {
+    const ox = getComputedStyle(el).overflowX
+    if (ox !== 'auto' && ox !== 'scroll') continue
+    const schuift = el.scrollWidth > el.clientWidth + 1
+    if (schuift && !el.hasAttribute('tabindex') && !el.querySelector('a[href], button, input, select, textarea, [tabindex]')) {
+      el.setAttribute('tabindex', '0'); el.dataset.vkSchuif = ''
+    } else if (!schuift && 'vkSchuif' in el.dataset) { el.removeAttribute('tabindex'); delete el.dataset.vkSchuif }
+  }
+}
+let gepland = 0
+const plan = () => { cancelAnimationFrame(gepland); gepland = requestAnimationFrame(() => meet(true)) }
+// after a step or a change inside the stage: wait for the animations (at most 3 s), then measure
+let wacht = 0
+async function naRust() {
+  const mijn = ++wacht
+  const lopend = (dia.value as any)?.getAnimations?.({ subtree: true }) ?? []
+  await Promise.race([Promise.allSettled(lopend.map((a: Animation) => a.finished)), new Promise((r) => setTimeout(r, 3000))])
+  if (mijn === wacht) { await meet(false); volgNu() }
+}
+// After a step: a panel that scrolls sideways shows the current item (.is-nu or aria-current),
+// so on a phone a step never happens out of sight.
+function volgNu() {
+  const root = dia.value; if (!root || !smal.value) return
+  const zacht = !matchMedia('(prefers-reduced-motion: reduce)').matches
+  for (const el of root.querySelectorAll<HTMLElement>('*')) {
+    const ox = getComputedStyle(el).overflowX
+    if ((ox !== 'auto' && ox !== 'scroll') || el.scrollWidth <= el.clientWidth + 1) continue
+    const nu = [...el.querySelectorAll<HTMLElement>('.is-nu, [aria-current]:not([aria-current="false"])')].pop()
+    if (!nu) continue
+    const a = el.getBoundingClientRect(), b = nu.getBoundingClientRect(), k = schaal.value || 1
+    const links = el.scrollLeft + (b.left - a.left) / k
+    const doel = links - (el.clientWidth - b.width / k) / 2
+    el.scrollTo({ left: Math.max(0, doel), behavior: zacht ? 'smooth' : 'auto' })
+  }
+}
+
+// Full screen: an overlay over the page (works on every phone, also where the Fullscreen API
+// doesn't), plus the real Fullscreen API where there is one. Turn the phone and the stage grows.
 const vol = ref(false)
 async function volledig() {
-  const el = podium.value?.parentElement
-  if (!el) return
-  if (document.fullscreenElement) await document.exitFullscreen()
-  else await el.requestFullscreen?.()
+  vol.value = !vol.value
+  document.documentElement.classList.toggle('vk-op-slot', vol.value)
+  try {
+    if (vol.value && kanVol) await (podium.value?.closest('.vk') as HTMLElement | null)?.requestFullscreen?.({ navigationUI: 'hide' })
+    else if (!vol.value && document.fullscreenElement) await document.exitFullscreen()
+  } catch { /* the overlay alone is fine */ }
+  nextTick(plan)
 }
-const opVol = () => { vol.value = !!document.fullscreenElement; nextTick(meet) }
+const opVol = () => { if (!document.fullscreenElement && vol.value) volledig() }
+const sluitMetEscape = (e: KeyboardEvent) => { if (e.key === 'Escape' && vol.value && !document.fullscreenElement) volledig() }
 onMounted(() => {
-  ro = new ResizeObserver(meet)
+  ro = new ResizeObserver((items) => {
+    for (const i of items) {
+      if (i.target === podium.value) plan()
+      else { hoogte.value = dia.value?.offsetHeight ?? hoogte.value; if (smal.value) naRust() }
+    }
+  })
   if (podium.value) ro.observe(podium.value)
   if (dia.value) ro.observe(dia.value)
-  meet()
+  meet(true)
   window.addEventListener('keydown', toets)
+  window.addEventListener('keydown', sluitMetEscape)
   document.addEventListener('fullscreenchange', opVol)
 })
-onBeforeUnmount(() => { ro?.disconnect(); stop(); window.removeEventListener('keydown', toets); document.removeEventListener('fullscreenchange', opVol) })
-watch(klik, () => nextTick(meet))
+onBeforeUnmount(() => { ro?.disconnect(); stop(); cancelAnimationFrame(gepland); window.removeEventListener('keydown', toets); window.removeEventListener('keydown', sluitMetEscape); document.removeEventListener('fullscreenchange', opVol); document.documentElement.classList.remove('vk-op-slot') })
+watch(klik, () => nextTick(naRust))
+watch(sleutel, () => nextTick(naRust))
 const kanVol = typeof document !== 'undefined' && !!document.documentElement.requestFullscreen
 </script>
 
 <template>
   <div class="vk" :class="{ 'vk-vol': vol }">
-    <div ref="podium" class="vk-podium" :class="{ 'vk-schuift': smal }">
-      <div class="vk-maat" :style="{ width: `${BREED * schaal}px`, height: `${hoogte * schaal}px` }">
-        <div ref="dia" class="vk-dia slidev-layout" :style="{ transform: `scale(${schaal})` }" @transitionrun.capture="opAnimatie" @animationstart.capture="opAnimatie">
+    <div ref="podium" class="vk-podium">
+      <div class="vk-maat" :style="{ width: `${breed * schaal}px`, height: `${hoogte * schaal}px` }">
+        <div ref="dia" class="vk-dia slidev-layout" :class="{ 'is-smal': smal, 'vk-meten': meten }" :style="{ width: `${breed}px`, transform: `scale(${schaal})` }" :data-schaal="schaal.toFixed(3)" :data-breed="breed" @transitionrun.capture="opAnimatie" @animationstart.capture="opAnimatie">
           <div v-if="klasse" :class="klasse"><component :is="comp" v-bind="compProps" :key="sleutel" /></div>
           <component :is="comp" v-else v-bind="compProps" :key="sleutel" />
         </div>
@@ -167,21 +256,20 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
         <span>Snelheid</span>
         <button v-for="s in SNELHEDEN" :key="s" type="button" :aria-pressed="snelheid === s" :class="{ 'is-aan': snelheid === s }" @click="snelheid = s">{{ tekstSnelheid(s) }}</button>
       </div>
-      <button v-if="kanVol" type="button" class="vk-scherm" @click="volledig">{{ vol ? 'Sluit volledig scherm' : 'Volledig scherm' }}</button>
+      <button type="button" class="vk-scherm" :aria-pressed="vol" @click="volledig">{{ vol ? 'Sluit volledig scherm' : 'Volledig scherm' }}</button>
     </div>
-    <p v-if="smal" class="vk-draai">Schuif opzij om alles te zien, of draai je telefoon voor een groter beeld.</p>
 
     <div v-if="stappen" class="vk-stappen" role="group" aria-label="Stappen">
-      <button type="button" class="vk-knop" :disabled="klik <= 0" @click="stop(); naar(klik - 1)" aria-label="Vorige stap">← Vorige</button>
+      <button type="button" class="vk-knop vk-vorige" :disabled="klik <= 0" @click="stop(); naar(klik - 1)" aria-label="Vorige stap">← Vorige</button>
       <div class="vk-schuif">
         <div class="vk-reeks">
           <button v-for="i in stappen" :key="i" type="button" class="vk-blok" :class="{ 'is-gedaan': i <= klik, 'is-nu': i === klik }" :aria-label="`Ga naar stap ${i}`" :aria-current="i === klik ? 'step' : undefined" @click="stop(); naar(i)" />
         </div>
         <span class="vk-teller" aria-live="polite">{{ klik === 0 ? 'Begin' : `Stap ${klik} van ${stappen}` }}</span>
       </div>
-      <button type="button" class="vk-knop vk-vol-knop" :disabled="klik >= stappen" @click="stop(); naar(klik + 1)" aria-label="Volgende stap">Volgende →</button>
-      <button type="button" class="vk-knop vk-licht" @click="speel">{{ speelt ? 'Pauze' : 'Speel af' }}</button>
-      <button type="button" class="vk-knop vk-licht" :disabled="klik === 0" @click="stop(); naar(0)">Opnieuw</button>
+      <button type="button" class="vk-knop vk-vol-knop vk-volgende" :disabled="klik >= stappen" @click="stop(); naar(klik + 1)" aria-label="Volgende stap">Volgende →</button>
+      <button type="button" class="vk-knop vk-licht vk-speel" @click="speel">{{ speelt ? 'Pauze' : 'Speel af' }}</button>
+      <button type="button" class="vk-knop vk-licht vk-opnieuw" :disabled="klik === 0" @click="stop(); naar(0)">Opnieuw</button>
     </div>
     <p v-if="stappen" class="vk-hint">Tip: met de pijltjestoetsen ga je ook een stap verder of terug.</p>
 

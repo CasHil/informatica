@@ -54,4 +54,8 @@ const namen = [
 .slidev-layout .ml-lijst li b { color: inherit; }
 .slidev-layout .ml-lijst li::before { display: none; content: none; }
 .slidev-layout .ml-lijst li.is-aan { color: var(--c-ink); border-left: 4px solid var(--c-forest); }
+@container dia (max-width: 700px) {
+  .ml { flex-direction: column; gap: 14px; }
+  .slidev-layout .ml-lijst li { font-size: 24px; margin-bottom: 10px; }
+}
 </style>

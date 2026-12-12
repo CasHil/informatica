@@ -62,4 +62,12 @@ const nu = (t: string) => (k.value >= 3 && keten.includes(t) ? 'is-keten' : '')
 .kn-vak.is-leeg { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }
 .kn-vak.is-keten { background: var(--c-sunflower); color: var(--c-ink); }
 .slidev-layout p.kn-tekst { font-size: var(--t-body); margin-top: 14px; min-height: 1.6em; }
+@container dia (max-width: 700px) {
+  .kn { width: 100%; }
+  .kn-taken { grid-template-columns: repeat(3, 1fr); }
+  .kn-taak i { font-size: 16px; }
+  .kn-lane { grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .kn-naam, .kn-tijd { grid-column: 1 / -1; }
+  .kn-naam:empty, .kn-tijd:empty { display: none; }
+}
 </style>

@@ -103,4 +103,10 @@ const melding = computed(() => {
   max-width: 330px;
   min-height: 2.6em;
 }
+@container dia (max-width: 700px) {
+  .rdemo { flex-direction: column; gap: 16px; align-items: stretch; }
+  .rdemo-links { width: auto; }
+  .rdemo-knoppen { flex-wrap: wrap; }
+  .slidev-layout p.rdemo-melding { max-width: none; }
+}
 </style>

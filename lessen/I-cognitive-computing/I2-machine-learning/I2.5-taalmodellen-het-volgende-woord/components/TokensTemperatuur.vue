@@ -148,4 +148,12 @@ const tekst = computed(() => {
 .tk-getrokken em { opacity: 0.7; font-style: normal; }
 .tk-tekst { margin: 12px 0 0; font-size: 17px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .tk-balk i { transition: none; } }
+@container dia (max-width: 700px) {
+  .tk-token i { font-size: 16px; }
+  .tk-pijl, .tk-getrokken { font-size: 16px; }
+  .tk-schaal { font-size: 16px; }
+  .tk-schuif input { height: 36px; margin: 6px 0; }
+  .tk-trek button { font-size: 18px; min-height: 40px; min-width: 48px; }
+  .tk-tekst { font-size: 18px; }
+}
 </style>

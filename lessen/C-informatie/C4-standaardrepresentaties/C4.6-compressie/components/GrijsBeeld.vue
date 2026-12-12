@@ -38,7 +38,7 @@ const kleur = (v: number) => `rgb(${v}, ${v}, ${v})`
   <div class="gb">
     <div class="gb-beelden">
       <div>
-        <div class="gb-plaat" :style="{ gridTemplateColumns: `repeat(${B}, 16px)` }">
+        <div class="gb-plaat" :style="{ gridTemplateColumns: `repeat(${B}, var(--gb-px, 16px))` }">
           <template v-for="(rij, r) in origineel" :key="r">
             <span v-for="(v, c) in rij" :key="c" class="gb-pixel" :style="{ background: kleur(v) }" />
           </template>
@@ -46,7 +46,7 @@ const kleur = (v: number) => `rgb(${v}, ${v}, ${v})`
         <p class="les-bijschrift">origineel</p>
       </div>
       <div>
-        <div class="gb-plaat" :style="{ gridTemplateColumns: `repeat(${B}, 16px)` }">
+        <div class="gb-plaat" :style="{ gridTemplateColumns: `repeat(${B}, var(--gb-px, 16px))` }">
           <template v-for="(rij, r) in afgerond" :key="r">
             <span v-for="(v, c) in rij" :key="c" class="gb-pixel" :style="{ background: kleur(v) }" />
           </template>
@@ -75,4 +75,13 @@ const kleur = (v: number) => `rgb(${v}, ${v}, ${v})`
 .gb-tel { display: flex; gap: 32px; align-items: center; font-family: var(--f-mono); font-size: 22px; margin: 14px 0 0; }
 .gb-pct { font-weight: 900; font-size: 30px; background: var(--c-sage); border-radius: var(--r-sm); padding: 0 12px; }
 .gb-pct.is-groter { background: var(--c-sunflower); color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .gb-beelden { gap: 12px; }
+  .gb-beelden > div { flex: 1 1 0; min-width: 0; }
+  .gb-plaat { --gb-px: minmax(0, 1fr); width: 100%; }
+  .gb-pixel { width: auto; height: auto; aspect-ratio: 1; }
+  .gb-knoppen { flex-wrap: wrap; gap: 8px; }
+  .gb-knoppen .les-knop { min-height: 34px; min-width: 34px; }
+  .gb-tel { flex-wrap: wrap; gap: 4px 20px; font-size: 20px; }
+}
 </style>

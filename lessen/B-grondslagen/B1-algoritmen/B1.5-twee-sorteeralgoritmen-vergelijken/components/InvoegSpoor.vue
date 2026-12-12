@@ -149,6 +149,9 @@ function plekVan(id: number) {
   transition: background-color 0.3s ease, transform 0.3s ease;
 }
 .inv-index { font-size: 15px; color: var(--c-moss); margin-top: 4px; }
+@container dia (max-width: 700px) {
+  .inv-index { font-size: 16px; }
+}
 .inv-kaart.is-gesorteerd .inv-staaf { background: var(--c-forest); color: var(--c-cream); }
 .inv-kaart.is-hand .inv-staaf { background: var(--c-sunflower); color: var(--c-ink); transform: translateY(-14px); }
 .inv-kaart.is-buur .inv-staaf { box-shadow: inset 0 0 0 4px var(--c-sunflower); }

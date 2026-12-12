@@ -50,4 +50,9 @@ const verwacht = (jaar: number) => 2300 * 2 ** ((jaar - 1971) / 2)
 .mo-rij.is-nu .mo-vul { background: var(--c-sunflower); }
 .mo-verwacht { position: absolute; left: 0; top: 0; height: 100%; box-shadow: inset -4px 0 0 0 var(--c-moss); z-index: 1; border-radius: var(--r-sm); }
 .mo-tekst { font-size: 20px; line-height: 1.1; }
+@container dia (max-width: 700px) {
+  .mo { width: 100%; }
+  .mo-rij { grid-template-columns: 62px 1fr; height: auto; gap: 2px 10px; padding-bottom: 4px; }
+  .mo-tekst { grid-column: 1 / -1; }
+}
 </style>

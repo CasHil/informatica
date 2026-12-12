@@ -63,4 +63,10 @@ watch(n, teken)
 .rs-doek { width: 320px; height: 320px; box-shadow: 0 0 0 3px var(--c-forest); border-radius: 4px; }
 .slidev-layout p.rs-groot { font-size: 80px; font-weight: 900; line-height: 1; margin: 0 0 8px; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .rs-rechts .les-bijschrift { font-size: 30px; color: var(--c-ink); margin: 0; }
+@container dia (max-width: 700px) {
+  .rs { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .rs-doek { max-width: 100%; height: auto; aspect-ratio: 1; }
+  .slidev-layout p.rs-groot { font-size: 56px; }
+  .rs-rechts .les-bijschrift { font-size: 24px; }
+}
 </style>

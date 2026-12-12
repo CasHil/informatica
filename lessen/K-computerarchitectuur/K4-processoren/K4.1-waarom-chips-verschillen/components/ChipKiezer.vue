@@ -100,4 +100,11 @@ const breedteW = computed(() => `${Math.min(100, (nu.value.w / apparaat.value.wa
 .slidev-layout p.ck-uitslag.is-heet { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 8px; }
 .ck-tabel { font-size: 20px !important; margin-top: 4px !important; }
 .ck-tabel td { padding: 3px 14px 3px 0 !important; }
+@container dia (max-width: 700px) {
+  .ck { flex-direction: column; width: 100%; gap: 14px; }
+  .ck-links { width: 100%; }
+  .ck-groep .les-knop { min-height: 36px; }
+  .ck-rechts .les-knop { min-height: 36px; align-self: flex-start; }
+  .ck-balk { grid-template-columns: 1fr 90px; }
+}
 </style>

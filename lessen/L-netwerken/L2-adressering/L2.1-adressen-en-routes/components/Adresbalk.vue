@@ -75,4 +75,14 @@ const tekst = (x: number) => x.toLocaleString('en-US').replace(/,/g, ' ')
 .ab-n.is-aan { color: var(--c-forest); }
 .ab-tekst { font-size: 24px; line-height: 1.5; }
 .ab-aantal { background: var(--c-sunflower); padding: 0 10px; border-radius: var(--r-sm); }
+@container dia (max-width: 700px) {
+  .ab-getallen, .ab-rij { gap: 8px; }
+  .ab-getal, .ab-groep { width: auto; flex: 1; min-width: 0; }
+  .ab-getal { font-size: 24px; }
+  .ab-groep { gap: 2px; }
+  .ab-bit { font-size: 16px; }
+  .ab-uit { gap: 12px; flex-wrap: wrap; }
+  .ab-n { font-size: 60px; min-width: 100px; }
+  .ab-tekst { font-size: 20px; flex: 1 1 200px; }
+}
 </style>

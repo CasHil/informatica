@@ -105,4 +105,9 @@ const tekst = computed(() => {
 .fb-tekst { margin: 12px 0 0; font-size: 17px; line-height: 1.45; min-height: 6em; }
 @media (max-width: 520px) { .fb-feed { grid-template-columns: repeat(2, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .fb-deel { transition: none; } }
+@container dia (max-width: 700px) {
+  .fb-bericht span { font-size: 16px; }
+  .fb-mix { flex-wrap: wrap; }
+  .fb-deel { font-size: 16px; flex-basis: auto !important; }
+}
 </style>

@@ -106,4 +106,15 @@ const isGetal = (v: Cel) => typeof v === 'number'
 .slidev-layout table.ss-uit { margin-top: 10px; }
 .slidev-layout table.ss-uit th { background: var(--c-sage); }
 .slidev-layout p.ss-zeg { grid-column: 1 / -1; font-size: var(--t-caption); color: var(--c-moss); margin: 4px 0 0; }
+@container dia (max-width: 700px) {
+  .ss { grid-template-columns: 1fr; gap: 10px; }
+  .ss-code code, .ss.is-een .ss-code code { font-size: 16px; }
+  .slidev-layout table.ss-tab { font-size: 16px; }
+  .slidev-layout table.ss-tab caption { font-size: 17px; }
+  .slidev-layout table.ss-tab th, .slidev-layout table.ss-tab td { padding: 2px 6px 2px 4px; white-space: normal; overflow-wrap: anywhere; }
+  .slidev-layout table.ss-tab tr.ss-type th { font-size: 16px; }
+  .slidev-layout .ss.is-een table.ss-uit { font-size: 16px; }
+  .slidev-layout p.ss-fout { font-size: 16px; }
+  .ss-res { font-size: 16px; }
+}
 </style>

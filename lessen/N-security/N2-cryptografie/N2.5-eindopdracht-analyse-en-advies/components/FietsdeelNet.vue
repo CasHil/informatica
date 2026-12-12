@@ -74,4 +74,11 @@ const klasse = (s: number) => (s >= 6 ? 'hoog' : s >= 3 ? 'midden' : 'laag')
 .fd-soort { font-size: 15px; color: var(--c-moss); font-weight: 700; }
 .fd-score { font-size: 16px; text-align: right; white-space: nowrap; }
 .fd-score b { font-size: 22px; }
+@container dia (max-width: 700px) {
+  .fd { grid-template-columns: 1fr; width: 100%; }
+  .fd-plaat { width: 100%; max-width: 440px; }
+  .fd-plaat > .fd-doos:nth-child(3) { left: 295px !important; }
+  .fd-soort { font-size: 16px; }
+  .fd-rij { grid-template-columns: 26px 1fr 96px 90px; }
+}
 </style>

@@ -130,4 +130,13 @@ const celK = (i: number) => 8 - i
 .bo-bytetekst { font-size: 13px; color: #625F55; text-align: center; border-top: 2px solid #625F55; padding-top: 3px; }
 .bo-tekst { margin: 10px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .bo-rij { grid-template-columns: 62px repeat(9, 1fr); } .bo-noot { grid-template-columns: 62px 1fr 8fr; } .bo-label { font-size: 15px; } .bo-cel { font-size: 18px; height: 38px; } .bo-tekst { font-size: 17px; } }
+@container dia (max-width: 700px) {
+  .bo-wegtekst { grid-column: 2 / 7; grid-row: 1; font-size: 16px; text-align: left; white-space: nowrap; }
+  .bo-bytetekst { grid-column: 3 / -1; grid-row: 2; font-size: 16px; }
+  .bo-noot { grid-template-columns: 62px repeat(9, 1fr); row-gap: 2px; }
+}
+@container dia (max-width: 700px) {
+  .bo-rij, .bo-noot { grid-template-columns: 84px repeat(9, 1fr); }
+  .bo-label { font-size: 16px; padding-right: 4px; }
+}
 </style>

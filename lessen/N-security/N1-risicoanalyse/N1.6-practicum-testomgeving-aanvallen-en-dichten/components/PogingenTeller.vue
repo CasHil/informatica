@@ -63,4 +63,9 @@ const r = computed(() => rechts[nu.value])
 .pt-tekst { font-size: 22px; }
 .pt-teller { font-size: 24px; color: var(--c-ink); }
 .pt-teller b { font-size: 32px; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .pt { grid-template-columns: 1fr; gap: 20px; width: 100%; margin-top: 8px; }
+  .pt.is-een { width: 100%; max-width: 420px; }
+  .pt-scherm { height: auto; min-height: 110px; }
+}
 </style>

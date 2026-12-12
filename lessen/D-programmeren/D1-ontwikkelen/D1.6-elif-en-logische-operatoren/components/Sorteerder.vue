@@ -265,4 +265,11 @@ function rij(i: number) {
 .so-munt.is-achter { opacity: 0; transition: opacity 0.3s ease 0.2s; }
 .so-munt.is-achter.is-aan { opacity: 1; }
 .slidev-layout p.so-zeg { font-size: 21px; line-height: 1.3; min-height: 2.6em; margin: 10px 0 0; max-width: none; }
+
+/* Telefoon: code en scherm boven, de munt-baan eronder; tekst in de baan minstens 16px. */
+@container dia (max-width: 700px) {
+  .so { grid-template-columns: minmax(0, 1fr); gap: 16px 0; }
+  .so-code { overflow-x: auto; }
+  .so-label, .so-vraagtekst, .so-oordeel, .so-munt text { font-size: 16px; }
+}
 </style>

@@ -149,6 +149,12 @@ const metBord = computed(() => toont('display') || heeft('a') || heeft('b'))
 .mb-zoemer { margin: 16px 0 0; }
 .mb-zoemer.is-aan b { color: var(--c-moss); }
 .slidev-layout p.mb-tekst { font-size: 24px; font-weight: 700; margin-top: 16px; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .mb-sim, .mb-sim.is-zonder-bord { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .mb-bord { width: 280px; max-width: 100%; margin: 0 auto; }
+  .mb-kop { font-size: 18px; }
+  .mb-schuif input { min-height: 34px; }
+}
 @media (prefers-reduced-motion: reduce) {
   .mb-led, .mb-balk-vul { transition: none; }
 }

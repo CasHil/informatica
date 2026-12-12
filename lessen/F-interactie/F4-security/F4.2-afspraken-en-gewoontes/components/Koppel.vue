@@ -70,4 +70,9 @@ const paren = computed(() => stappen[props.stap - 1])
 @media (prefers-reduced-motion: reduce) {
   .kp-techniek { transition: none; }
 }
+@container dia (max-width: 700px) {
+  .kp-paar { grid-template-columns: 1fr; gap: 4px; }
+  .kp-pijl { transform: rotate(90deg); height: 34px; }
+  .kp-kaart { min-height: 70px; }
+}
 </style>

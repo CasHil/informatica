@@ -83,11 +83,11 @@ const zegStukken = computed(() => zeg.value.split('`').map((t, i) => ({ t, code:
     </div>
 
     <div class="rk-codes">
-      <div v-if="stap < 3 || stap === 4" class="rk-code">
+      <div v-if="stap < 3 || stap === 4" class="rk-code" tabindex="0">
         <code>{{ tupelRegel }}</code>
         <code v-if="stap === 4" class="rk-uit is-fout">leerling[1]  →  {{ opIndex }}</code>
       </div>
-      <div v-if="stap >= 3" class="rk-code">
+      <div v-if="stap >= 3" class="rk-code" tabindex="0">
         <code class="rk-blok">{{ dictTekst }}</code>
         <code class="rk-uit">leerling["klas"]  →  {{ opNaam }}</code>
       </div>
@@ -126,4 +126,11 @@ const zegStukken = computed(() => zeg.value.split('`').map((t, i) => ({ t, code:
 .rk-uit.is-fout { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 8px; align-self: flex-start; }
 .slidev-layout p.rk-zeg { font-size: 20px; line-height: 1.3; min-height: 3.9em; margin: 4px 0 0; max-width: none; }
 .rk-zeg code { font-family: var(--f-mono); font-size: 0.9em; }
+@container dia (max-width: 700px) {
+  .rk-rij { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 10px; }
+  .rk-naam, .rk-type, .rk-index { font-size: 16px; }
+  .slidev-layout .rk-code code { font-size: 16px !important; }
+  .rk-codes { grid-template-columns: minmax(0, 1fr); }
+  .rk-code { min-width: 0; overflow-x: auto; min-height: 36px; justify-content: center; }
+}
 </style>

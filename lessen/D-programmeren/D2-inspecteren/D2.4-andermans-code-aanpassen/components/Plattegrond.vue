@@ -123,3 +123,14 @@ const regels = computed(() => (huidig.value?.paneel?.regels ?? []).map((ruw) => 
   max-width: none;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .slidev-layout table.pg-tabel { font-size: 16px; }
+  .slidev-layout .pg-tabel th, .slidev-layout .pg-tabel td { padding: 2px 6px 2px 2px; height: auto; }
+  .slidev-layout .pg-tabel code { font-size: 16px; overflow-wrap: anywhere; }
+  .pg-paneel { font-size: 16px; overflow-x: auto; }
+  .pg-kop { font-size: 16px; }
+  .pg-regel { width: max-content; min-width: 100%; box-sizing: border-box; }
+}
+</style>

@@ -85,4 +85,8 @@ const soorten = [
 .kg-balkrij em { font-style: normal; font-weight: 700; }
 .kg-zin { font-size: 24px; font-weight: 700; color: var(--c-forest); min-height: 64px; margin: 8px 0 0; opacity: 0; transition: opacity 0.3s; }
 .kg-zin.is-zichtbaar { opacity: 1; }
+@container dia (max-width: 700px) {
+  .kg { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .kg-zin { min-height: 0; font-size: 22px; }
+}
 </style>

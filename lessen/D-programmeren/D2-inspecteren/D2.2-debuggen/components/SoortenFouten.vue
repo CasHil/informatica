@@ -94,3 +94,14 @@ p.sf-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 
 @media (prefers-reduced-motion: reduce) { .sf-kaart, .sf-pin { transition: none; } }
 @media (max-width: 640px) { .sf-kaarten { grid-template-columns: 1fr; } .sf-fase { font-size: 12px; } p.sf-tekst { font-size: 17px; } }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .sf.sf .sf-kaarten { grid-template-columns: minmax(0, 1fr); }
+  .sf.sf .sf-pin, .sf.sf .sf-naam, .sf.sf .sf-wie, .sf.sf .sf-wanneer { font-size: 16px; }
+  .sf.sf .sf-fase { font-size: 16px; }
+  .sf.sf .sf-code code, .sf.sf .sf-uit { font-size: 16px; }
+  .sf.sf .sf-code, .sf.sf .sf-uit { min-height: 0; }
+  .sf.sf p.sf-tekst { font-size: 18px; }
+}
+</style>

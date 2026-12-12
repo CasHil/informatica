@@ -204,4 +204,11 @@ onBeforeUnmount(stop)
   cursor: pointer;
 }
 .zoek-hulp input { width: 18px; height: 18px; accent-color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .zoek-rij { grid-auto-flow: row; grid-template-columns: repeat(11, 1fr); grid-auto-columns: auto; gap: 6px; }
+  .zoek-vak { height: 52px; font-size: 16px; }
+  .zoek-knoppen { flex-wrap: wrap; margin-top: 18px; }
+  .zoek-hulp { margin-left: 0; min-height: 34px; }
+  .zoek-hulp input { width: 34px; height: 34px; }
+}
 </style>

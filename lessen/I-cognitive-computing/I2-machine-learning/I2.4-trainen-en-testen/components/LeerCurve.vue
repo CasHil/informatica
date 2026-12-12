@@ -84,4 +84,9 @@ const laatste = computed(() => (stap.value ? props.data[stap.value - 1] : null))
 .lc-getal { font-size: 22px; margin-top: 10px; }
 .lc-getal b { font-size: 26px; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .slidev-layout p.lc-kloof { font-size: 26px; font-weight: 700; margin: 0; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .lc { grid-template-columns: 1fr; }
+  .lc-plot { width: 100%; }
+  .lc-tik, .lc-label { font-size: 20px; }
+}
 </style>

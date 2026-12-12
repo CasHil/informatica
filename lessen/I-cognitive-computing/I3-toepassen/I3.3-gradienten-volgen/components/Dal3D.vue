@@ -109,8 +109,10 @@ const wy = (f: number) => (Math.min(f, FMAX) / FMAX) * H
 const ax = (x: number) => (x / W + 0.5) * (A1 - A0) + A0
 const bz = (z: number) => (-z / D + 0.5) * (B1 - B0) + B0
 
-const BREED = 560
-const HOOG = 400
+// Op een smal scherm (alleen op /vis/) krijgt het 3D-beeld de breedte van de kolom; in de les blijft het 560 x 400.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const BREED = computed(() => (breedte.value < 700 ? Math.min(560, Math.max(260, breedte.value - 24)) : 560))
+const HOOG = computed(() => (breedte.value < 700 ? Math.round(BREED.value * 0.714) : 400))
 const doek = ref<HTMLDivElement>()
 const ASLABELS = [
   ...[0, 0.5, 1, 1.5].map((a) => ({ t: nl(a, a % 1 ? 1 : 0), p: [wx(a), 0, D / 2 + 0.35] as const })),
@@ -135,13 +137,18 @@ onMounted(() => {
   const stil = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
   try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }) } catch { el.dataset.geenWebgl = '1'; return }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-  renderer.setSize(BREED, HOOG)
+  renderer.setSize(BREED.value, HOOG.value)
   renderer.outputColorSpace = THREE.SRGBColorSpace
   el.appendChild(renderer.domElement)
 
   const scene = new THREE.Scene()
-  const camera = new THREE.PerspectiveCamera(34, BREED / HOOG, 0.1, 100)
+  const camera = new THREE.PerspectiveCamera(34, BREED.value / HOOG.value, 0.1, 100)
   camera.position.set(6.6, 9.4, 12.2)
+  watch([BREED, HOOG], () => {
+    renderer?.setSize(BREED.value, HOOG.value)
+    camera.aspect = BREED.value / HOOG.value
+    camera.updateProjectionMatrix()
+  })
   controls = new OrbitControls(camera, renderer.domElement)
   controls.target.set(0, 0.4, 0.3)
   controls.enableDamping = !stil
@@ -288,10 +295,10 @@ onMounted(() => {
     vlag.visible = toonMin.value
     ASLABELS.forEach((l, n) => {
       v.set(l.p[0], l.p[1], l.p[2]).project(camera)
-      labels.value[n] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG }
+      labels.value[n] = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
     })
     v.copy(minPlek).project(camera)
-    minLabel.value = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG }
+    minLabel.value = { x: (v.x * 0.5 + 0.5) * BREED.value, y: (-v.y * 0.5 + 0.5) * HOOG.value }
     renderer!.render(scene, camera)
   }
   loop()
@@ -320,7 +327,7 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="dl">
-    <div ref="doek" class="dl-doek">
+    <div ref="doek" class="dl-doek" :style="{ width: `${BREED}px`, height: `${HOOG}px` }">
       <span v-for="(l, i) in ASLABELS" :key="i" class="dl-as" :class="{ 'is-kop': l.kop }" :style="{ left: `${labels[i].x}px`, top: `${labels[i].y}px` }">{{ l.t }}</span>
       <span v-if="toonMin" class="dl-min" :style="{ left: `${minLabel.x}px`, top: `${minLabel.y}px` }">laagste punt</span>
       <p v-if="buiten" class="dl-buiten">buiten beeld</p>
@@ -382,4 +389,18 @@ onBeforeUnmount(() => {
 .dl-zelf select { font: inherit; font-size: 16px; margin-left: 4px; }
 .dl-vink { display: flex; align-items: center; gap: 4px; }
 .slidev-layout p.dl-tekst { margin: 0; font-size: 18px; line-height: 1.35; }
+@container dia (max-width: 700px) {
+  .dl { grid-template-columns: 1fr; width: 100%; gap: 12px; }
+  .dl-as, .dl-min, .dl-hulp { font-size: 16px; }
+  .dl-as.is-kop { font-size: 19px; }
+  .dl-plot { width: 100%; max-width: 400px; height: auto; }
+  .dl-tik { font-size: 16px; }
+  .dl-meting { font-size: 20px; }
+  .dl-zelf { font-size: 18px; gap: 10px 14px; }
+  .dl-zelf select { font-size: 18px; min-height: 38px; }
+  .dl-vink { gap: 10px; }
+  .dl-vink input { width: 34px; height: 34px; margin: 0; }
+  .dl-zelf .les-knop { min-height: 38px; }
+  .slidev-layout p.dl-tekst { font-size: 20px; }
+}
 </style>

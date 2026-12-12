@@ -98,4 +98,11 @@ function term(i: number, j: number): string {
 }
 .dl-totaal.is-zichtbaar { opacity: 1; }
 .dl-kolom.is-uit .dl-totaal { font-size: 24px; font-weight: 400; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .dl-kolommen { grid-template-columns: 1fr; gap: 10px; }
+  .dl-kolom { min-height: 0; padding: 10px 14px 12px; }
+  .dl-naam { margin-bottom: 4px; }
+  .dl-totaal { margin-top: 6px; }
+  .dl-titel { font-size: 24px; }
+}
 </style>

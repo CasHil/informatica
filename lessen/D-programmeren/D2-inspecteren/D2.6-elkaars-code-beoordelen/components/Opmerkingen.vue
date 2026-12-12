@@ -143,3 +143,12 @@ const naam = { waar: 'waar', merk: 'wat ik merkte', voorstel: 'voorstel' }
   max-width: none;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .om { grid-template-columns: minmax(0, 1fr) !important; }
+  .om-code { font-size: max(16px, var(--om-maat)); overflow-x: auto; }
+  .om-regel { width: max-content; min-width: 100%; box-sizing: border-box; }
+  .om-naam { font-size: 16px; }
+}
+</style>

@@ -7,7 +7,7 @@
  *   <ToestandKaart />            de kaart groeit vanaf het begin (voordoen): clicks: 5
  *   <ToestandKaart volledig />   de hele kaart, daarna de twee kortste routes: clicks: 3
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ volledig?: boolean; at?: number }>(), { volledig: false, at: 1 })
@@ -75,14 +75,19 @@ const beelden = computed(() => (props.volledig ? lezen : opbouw))
 const beeld = computed(() =>
   beelden.value[Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1)])
 
-const B = 96
-const H = 50
+// Smal scherm: de kaart staat rechtop (de kolommen worden rijen, drie banen naast elkaar), op 960 breed zoals altijd.
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageBreedte.value < 700)
+const W = computed(() => (smal.value ? stageBreedte.value - 40 : 848))
+const B = computed(() => (smal.value ? 124 : 96))
+const H = computed(() => (smal.value ? 42 : 50))
 const pasX = 107
 const pasY = 76
+const pasR = 56
 const boven = 1
-const hoogte = 3 * pasY
-function x(k: Knoop) { return k.kolom * pasX + B / 2 + 2 }
-function y(k: Knoop) { return (k.rij + boven) * pasY + pasY / 2 }
+const hoogte = computed(() => (smal.value ? 8 * pasR : 3 * pasY))
+function x(k: Knoop) { return smal.value ? W.value / 2 + k.rij * (W.value / 3) : k.kolom * pasX + 96 / 2 + 2 }
+function y(k: Knoop) { return smal.value ? k.kolom * pasR + pasR / 2 : (k.rij + boven) * pasY + pasY / 2 }
 const perId = Object.fromEntries(knopen.map(k => [k.id, k]))
 function aan(id: string) { return beeld.value.zichtbaar.includes(id) }
 function opRoute(a: string, b?: string) {
@@ -95,7 +100,7 @@ function opRoute(a: string, b?: string) {
 
 <template>
   <div class="kaart">
-    <svg :viewBox="`0 0 848 ${hoogte}`" class="kaart-svg" :style="{ height: `${hoogte}px` }">
+    <svg :viewBox="`0 0 ${W} ${hoogte}`" class="kaart-svg" :style="{ width: `${W}px`, height: `${hoogte}px` }">
       <line
         v-for="[a, b] in lijnen"
         :key="a + b"

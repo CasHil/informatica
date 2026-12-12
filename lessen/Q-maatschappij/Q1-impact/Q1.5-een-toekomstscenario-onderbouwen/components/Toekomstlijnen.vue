@@ -6,15 +6,19 @@
  * klik 3: verzadiging (er is een grens van 400), klik 4: de aannames onder de grafiek.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
 const c = computed(() => $clicks.value ?? 0)
 
 const data = [6, 12, 25, 48, 90, 160] // 2021 tot en met 2026 (verzonnen)
-const X0 = 70, X1 = 840, Y0 = 330, Y1 = 20
-const x = (j: number) => X0 + ((j - 2021) / 15) * (X1 - X0)
+// Narrow stage (/vis/ on a phone): a narrower drawing, so its text keeps its size.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const B = computed(() => (breedte.value < 700 ? 430 : 880))
+const X0 = 70, Y0 = 330, Y1 = 20
+const X1 = computed(() => B.value - 40)
+const x = (j: number) => X0 + ((j - 2021) / 15) * (X1.value - X0)
 const y = (v: number) => Y0 - (Math.min(v, 1000) / 1000) * (Y0 - Y1)
 
 const stap = data[5] - data[4]
@@ -41,7 +45,7 @@ const assen = [2021, 2026, 2031, 2036]
 
 <template>
   <div class="tl">
-    <svg viewBox="0 0 880 370" class="tl-svg" role="img" aria-label="Drie lijnen door dezelfde gegevens">
+    <svg :viewBox="`0 0 ${B} 370`" class="tl-svg" role="img" aria-label="Drie lijnen door dezelfde gegevens">
       <line :x1="X0" :y1="Y0" :x2="X1" :y2="Y0" class="tl-as" />
       <line :x1="X0" :y1="Y0" :x2="X0" :y2="Y1" class="tl-as" />
       <text v-for="j in assen" :key="j" :x="x(j)" :y="Y0 + 26" class="tl-tik" text-anchor="middle">{{ j }}</text>

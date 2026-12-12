@@ -4,9 +4,11 @@
  * één stap van het programma; het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 4` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const smal = computed(() => stageB.value < 700)
 const { $clicks } = useSlideContext()
 const klik = computed(() => Math.min($clicks.value ?? 0, 4))
 // klik 0: rust; klik 1: pijl rust naar bezig licht op; klik 2: bezig; klik 3: pijl bezig naar rust licht op; klik 4: rust, meting binnen
@@ -22,7 +24,22 @@ const stap = computed(() => ([
 
 <template>
   <div class="mt">
-    <svg viewBox="0 0 760 250" class="mt-svg" role="img" aria-label="Toestandsdiagram van de meting">
+    <svg v-if="smal" viewBox="0 0 435 280" class="mt-svg" role="img" aria-label="Toestandsdiagram van de meting">
+      <defs>
+        <marker id="mt-pijl-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" class="mt-kop" />
+        </marker>
+      </defs>
+      <circle cx="62" cy="140" r="52" class="mt-toestand" :class="{ 'is-nu': toestand === 'rust' }" />
+      <text x="62" y="150" text-anchor="middle" class="mt-naam">rust</text>
+      <circle cx="373" cy="140" r="52" class="mt-toestand" :class="{ 'is-nu': toestand === 'bezig' }" />
+      <text x="373" y="150" text-anchor="middle" class="mt-naam">bezig</text>
+      <path d="M95,100 C150,45 285,45 340,100" class="mt-pijl" :class="{ 'is-nu': klik === 1 }" marker-end="url(#mt-pijl-s)" />
+      <text x="217" y="34" text-anchor="middle" class="mt-label" :class="{ 'is-nu': klik === 1 }">2000 ms sinds de vorige start</text>
+      <path d="M340,180 C285,235 150,235 95,180" class="mt-pijl" :class="{ 'is-nu': klik === 3 || klik === 4 }" marker-end="url(#mt-pijl-s)" />
+      <text x="217" y="268" text-anchor="middle" class="mt-label" :class="{ 'is-nu': klik === 3 || klik === 4 }">750 ms sinds de start</text>
+    </svg>
+    <svg v-else viewBox="0 0 760 250" class="mt-svg" role="img" aria-label="Toestandsdiagram van de meting">
       <defs>
         <marker id="mt-pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
           <path d="M0,0 L10,5 L0,10 z" class="mt-kop" />
@@ -52,4 +69,9 @@ const stap = computed(() => ([
 .mt-label { font-size: 20px; fill: var(--c-moss); font-family: var(--f-sans); }
 .mt-label.is-nu { fill: var(--c-forest); font-weight: 700; }
 .mt-zin { font-size: 24px; margin-top: 4px; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .mt-svg { width: 100%; }
+  .mt-naam { font-size: 26px; }
+  .mt-label { font-size: 18px; }
+}
 </style>

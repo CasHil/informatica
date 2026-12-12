@@ -58,4 +58,9 @@ const oordeel = computed(() => (stap.value === 1 ? 'klopt' : stap.value === 2 ? 
 .slidev-layout p.al-golven { font-size: 28px; margin: 0; }
 .slidev-layout p.al-oordeel { display: inline-block; font-size: 28px; font-weight: 900; margin: 12px 0 0; padding: 2px 14px; border-radius: var(--r-sm); background: var(--c-sunflower); color: var(--c-ink); }
 .slidev-layout p.al-oordeel.is-fout { background: transparent; text-decoration: underline wavy var(--c-sunflower); text-underline-offset: 8px; }
+@container dia (max-width: 700px) {
+  .al { flex-direction: column; align-items: stretch; gap: 10px; }
+  .al-svg { width: 100%; height: auto; aspect-ratio: 640 / 260; }
+  .slidev-layout p.al-groot { font-size: 60px; }
+}
 </style>

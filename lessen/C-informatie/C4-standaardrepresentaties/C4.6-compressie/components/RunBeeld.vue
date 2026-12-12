@@ -29,7 +29,7 @@ const pixels = BREEDTE * HOOGTE
 <template>
   <div class="rb">
     <div class="rb-hoofd">
-      <div class="rb-plaat" :style="{ gridTemplateColumns: `repeat(${BREEDTE}, 22px)` }">
+      <div class="rb-plaat" :style="{ gridTemplateColumns: `repeat(${BREEDTE}, var(--rb-px, 22px))` }">
         <template v-for="(rij, r) in rijen" :key="r">
           <span
             v-for="(teken, c) in rij"
@@ -73,4 +73,10 @@ const pixels = BREEDTE * HOOGTE
 .rb-tel { display: flex; gap: 40px; font-size: 24px; margin: 12px 0 0; max-width: 860px; white-space: nowrap; }
 .rb-tel b { font-family: var(--f-mono); }
 .rb-tel .is-nu { background: var(--c-sunflower); color: var(--c-ink); border-radius: var(--r-sm); padding: 0 10px; }
+@container dia (max-width: 700px) {
+  .rb-hoofd { flex-direction: column; gap: 12px; }
+  .rb-plaat { --rb-px: minmax(0, 1fr); width: 100%; max-width: 440px; }
+  .rb-pixel { width: auto; height: auto; aspect-ratio: 1; }
+  .rb-tel { flex-direction: column; gap: 6px; white-space: normal; font-size: 22px; }
+}
 </style>

@@ -76,4 +76,10 @@ const eindT = START + TEMPO * 4.5
 .th-sw20 { background: var(--c-forest); }
 .th-sw30 { background: var(--c-sunflower); }
 .slidev-layout p.th-uit { font-size: 24px; margin: 14px 0 0; }
+@container dia (max-width: 700px) {
+  .th { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .th-svg { width: 100%; height: auto; }
+  .th-tekst, .th-tekst-s { font-size: 24px; }
+  .slidev-layout p.th-uit { font-size: 22px; }
+}
 </style>

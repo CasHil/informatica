@@ -151,4 +151,14 @@ const beste = computed(() =>
 .slidev-layout ol.lp-lijst { font-size: 16px; margin: 0; padding-left: 1.2em; }
 .slidev-layout ol.lp-lijst > li { margin: 0.1em 0; }
 .slidev-layout ol.lp-lijst > li.is-beste { font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .lp { flex-direction: column; gap: 10px; align-items: stretch; }
+  .lp-plot, .lp.is-vast .lp-plot { width: 100%; }
+  .lp-tik, .lp-label { font-size: 20px; }
+  .lp-formule { white-space: normal; }
+  .lp-rij .les-knop { font-size: 18px; min-height: 38px; min-width: 44px; }
+  .lp-vink { display: flex; align-items: center; gap: 10px; font-size: 20px; }
+  .lp-vink input { width: 34px; height: 34px; margin: 0; }
+  .slidev-layout ol.lp-lijst { font-size: 18px; }
+}
 </style>

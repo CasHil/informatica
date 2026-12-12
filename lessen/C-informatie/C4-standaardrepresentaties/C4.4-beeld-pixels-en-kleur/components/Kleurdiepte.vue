@@ -70,4 +70,13 @@ const swatches = computed(() => (n.value && n.value <= 4 ? Array.from({ length: 
 .kd-tinten { display: flex; flex-wrap: wrap; gap: 4px; width: 330px; }
 .kd-tinten i { display: block; width: 36px; height: 36px; border-radius: 4px; box-shadow: inset 0 0 0 2px var(--c-forest); }
 .kd-verloop { width: 330px; height: 36px; border-radius: 4px; background: linear-gradient(to right, rgb(30,58,43), rgb(245,239,224)); box-shadow: inset 0 0 0 2px var(--c-forest); }
+@container dia (max-width: 700px) {
+  .kd { flex-direction: column; gap: 14px; }
+  .kd-bol { width: 100%; max-width: 330px; height: auto; aspect-ratio: 1; grid-template-columns: repeat(30, 1fr) !important; }
+  .kd-bol i { width: auto; height: auto; aspect-ratio: 1; }
+  .kd-rechts { min-width: 0; width: 100%; }
+  .kd-tinten, .kd-verloop { width: 100%; max-width: 330px; }
+  .slidev-layout p.kd-groot { font-size: 56px; }
+  .kd-rechts .les-bijschrift { font-size: 22px; }
+}
 </style>

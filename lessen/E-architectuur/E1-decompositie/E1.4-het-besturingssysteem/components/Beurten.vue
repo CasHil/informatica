@@ -87,4 +87,11 @@ function toestand(i: number) {
 .bt-status.is-bezig { color: var(--c-ink); font-weight: 900; }
 .bt-status.is-klaar { color: var(--c-forest); font-weight: 700; }
 .slidev-layout p.bt-tekst { font-size: var(--t-body); color: var(--c-ink); min-height: 1.6em; margin-top: 22px; }
+@container dia (max-width: 700px) {
+  .bt { max-width: 100%; }
+  .bt-kop, .bt-lijn { grid-template-columns: 92px 1fr; gap: 2px 10px; }
+  .bt-naam { font-size: 20px; }
+  .bt-status { grid-column: 2; font-size: 16px; }
+  .bt-kop .bt-status { display: none; }
+}
 </style>

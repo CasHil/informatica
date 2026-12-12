@@ -121,4 +121,8 @@ const status = computed(() => {
 .zk-plek { font-size: 15px; color: var(--c-moss); margin-top: 4px; font-variant-numeric: tabular-nums; }
 .slidev-layout p.zk-status { font-size: var(--t-body); margin: 16px 0 12px; min-height: 1.4em; }
 .zk-knoppen { display: flex; gap: 10px; flex-wrap: wrap; }
+@container dia (max-width: 700px) {
+  .zk-rij { grid-template-columns: repeat(8, 1fr); row-gap: 10px; }
+  .zk-plek { font-size: 16px; }
+}
 </style>

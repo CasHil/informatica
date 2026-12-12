@@ -65,4 +65,8 @@ const zinnen = [
 .kt-uitkomst.is-goed { background: var(--c-sage); }
 .kt-uitkomst.is-fout { background: var(--c-sunflower); }
 .slidev-layout p.kt-zin { font-size: 20px; line-height: 1.3; min-height: 2.6em; max-width: 848px; margin-top: 4px; }
+@container dia (max-width: 700px) {
+  .kt { grid-template-columns: 1fr; width: 100%; gap: 8px; }
+  .slidev-layout p.kt-zin { max-width: 100%; }
+}
 </style>

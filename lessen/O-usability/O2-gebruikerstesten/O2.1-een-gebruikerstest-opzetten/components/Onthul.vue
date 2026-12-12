@@ -37,4 +37,7 @@ const kolommen = computed(() => (props.breed ?? props.kop.map(() => 1)).map((b) 
 .oh-rij.is-open { opacity: 1; }
 .oh-kop { font-weight: 700; color: var(--c-forest); border-bottom: 2px solid var(--c-forest); }
 .oh-rij .is-eerste { font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .oh-rij { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; font-size: 20px; }
+}
 </style>

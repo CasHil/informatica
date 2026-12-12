@@ -5,7 +5,7 @@
  * "in gevaar" zijn. Klik 4: het gemiddelde deel van de uren. Het beeld hangt alleen af van het
  * kliknummer. Zet `clicks: 4` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
@@ -25,7 +25,10 @@ const drempels = [0, 30, 50, 70, 0]
 const drempel = computed(() => (c.value >= 1 && c.value <= 3 ? drempels[c.value] : 0))
 const aantal = computed(() => banen.filter((b) => b.p >= drempel.value).length)
 const gemiddeld = banen.reduce((s, b) => s + b.p, 0) / banen.length
-const px = 4.2
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const px = computed(() => (smal.value ? 3.2 : 4.2))
+const kol = computed(() => (smal.value ? 196 : 290))
 </script>
 
 <template>
@@ -37,8 +40,8 @@ const px = 4.2
           <span class="tl-blok" :class="{ 'is-in': drempel > 0 && b.p >= drempel }" :style="{ width: b.p * px + 'px' }">{{ b.p }}%</span>
         </span>
       </div>
-      <div v-if="drempel > 0" class="tl-lijn" :style="{ left: 'calc(290px + ' + drempel * px + 'px)' }"><span>{{ drempel }}%</span></div>
-      <div v-if="c === 4" class="tl-lijn tl-gem" :style="{ left: 'calc(290px + ' + gemiddeld * px + 'px)' }"><span>gemiddeld {{ gemiddeld.toFixed(0) }}%</span></div>
+      <div v-if="drempel > 0" class="tl-lijn" :style="{ left: 'calc(' + kol + 'px + ' + drempel * px + 'px)' }"><span>{{ drempel }}%</span></div>
+      <div v-if="c === 4" class="tl-lijn tl-gem" :style="{ left: 'calc(' + kol + 'px + ' + gemiddeld * px + 'px)' }"><span>gemiddeld {{ gemiddeld.toFixed(0) }}%</span></div>
     </div>
     <div class="tl-uit">
       <template v-if="c === 0">Hoeveel van de acht zijn "in gevaar"?</template>
@@ -63,4 +66,8 @@ const px = 4.2
 .tl-uit { margin-top: 14px; font-size: 28px; color: var(--c-ink); }
 .tl-uit b { color: var(--c-forest); font-size: 34px; }
 @media (prefers-reduced-motion: reduce) { .tl-blok { transition: none; } }
+@container dia (max-width: 700px) {
+.tl-rij { grid-template-columns: 190px 1fr; gap: 6px; }
+.tl-naam { font-size: 18px; }
+}
 </style>

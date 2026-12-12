@@ -159,4 +159,9 @@ const gedachte = computed(() => props.gedachten[Math.min(klik.value, props.gedac
   font-weight: 700;
   margin-top: 14px;
 }
+@container dia (max-width: 700px) {
+  .kr-balken { gap: 10px; }
+  .kr-kolom { width: 46px; }
+  .kr-staaf { width: 34px; }
+}
 </style>

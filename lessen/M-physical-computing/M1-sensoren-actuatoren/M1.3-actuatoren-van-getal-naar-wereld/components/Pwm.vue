@@ -85,4 +85,12 @@ const pad = computed(() => {
   box-shadow: 0 0 0 8px var(--c-forest);
 }
 .slidev-layout p.pw-uitleg { margin: 18px 0 0; font-size: 22px; font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .pw { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .pw-signaal { width: 100%; height: auto; }
+  .pw-lamp { width: 140px; height: 140px; }
+  .pw-schuif input { min-height: 34px; }
+  .pw-knoppen { flex-wrap: wrap; }
+  .pw-knoppen .les-knop { padding: 10px 16px; }
+}
 </style>

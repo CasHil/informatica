@@ -108,4 +108,10 @@ tr.is-leeg td.jv-tag { color: var(--c-ink); }
 .jv-zin { margin: 0; font-size: 18px; line-height: 1.4; color: var(--c-ink); min-height: 4.2em; }
 @media (max-width: 640px) { .jv-tabellen { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .jv-tabel { transition: none; } }
+@container dia (max-width: 700px) {
+  .jv-tabellen { grid-template-columns: minmax(0, 1fr); }
+  .jv-tag { font-size: 16px; }
+  .jv-sql { font-size: 16px; }
+}
+@container dia (max-width: 700px) { .jv-sql code { font-size: 16px; } }
 </style>

@@ -69,7 +69,7 @@ const tekst = computed(() => {
       <div
         v-for="(t, i) in TREDEN" :key="t.naam"
         class="gt-tree" :class="{ 'is-actief': actief === i, 'is-uit': i >= zichtbaar && stap > 0 }"
-        :style="{ marginLeft: `${i * 28}px` }"
+        :style="{ marginLeft: `${i * 28}px`, '--i': i }"
       >
         <b class="gt-naam">{{ t.naam }}</b>
         <template v-if="stap >= 6">
@@ -108,4 +108,12 @@ const tekst = computed(() => {
 .gt-pijl { font-size: 20px; }
 .gt-tekst { margin: 10px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (prefers-reduced-motion: reduce) { .gt-tree, .gt-balk i { transition: none; } }
+@container dia (max-width: 700px) {
+  .gt-tree { grid-template-columns: 1fr auto; margin-left: calc(var(--i) * 10px) !important; row-gap: 2px; }
+  .gt-naam { grid-column: 1; }
+  .gt-getal { grid-column: 2; grid-row: 1; }
+  .gt-groot, .gt-balk, .gt-waar { grid-column: 1 / 3; grid-row: 2; }
+  .gt-waar:empty { display: none; }
+  .gt-as { flex-wrap: wrap; }
+}
 </style>

@@ -44,4 +44,9 @@ const rijen = computed(() => NS.map((n, i) => {
 .kr-rij:not(.kr-kop) span.is-wint { font-weight: 900; background: var(--c-sage); border-radius: var(--r-sm); padding: 2px 10px; width: fit-content; }
 .kr-rij.is-nu .kr-wie { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 10px; width: fit-content; font-weight: 900; }
 .kr-wie { font-weight: 900; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .kr-rij { grid-template-columns: auto auto auto 1fr; column-gap: 10px; font-size: 18px; height: 44px; }
+  .kr-kop { font-size: 16px; height: 48px; }
+  .kr-rij:not(.kr-kop) span.is-wint, .kr-rij.is-nu .kr-wie { padding: 2px 4px; }
+}
 </style>

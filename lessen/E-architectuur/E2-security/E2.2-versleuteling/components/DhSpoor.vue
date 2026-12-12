@@ -66,4 +66,10 @@ const zin = computed(() => [
 .dh-vak.is-sleutel { background: var(--c-sunflower); }
 .dh-vak.is-leeg { background: transparent; box-shadow: inset 0 0 0 2px var(--c-moss); }
 .slidev-layout p.dh-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 14px; }
+@container dia (max-width: 700px) {
+  .dh { width: 100%; gap: 6px; }
+  .dh-kol > b { font-size: 22px; }
+  .dh-vak { font-size: 16px; padding: 0 6px; height: 56px; }
+  .slidev-layout p.dh-zin { font-size: 22px; min-height: 5em; }
+}
 </style>

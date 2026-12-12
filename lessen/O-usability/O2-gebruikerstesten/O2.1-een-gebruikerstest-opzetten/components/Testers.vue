@@ -54,4 +54,11 @@ const uitleg = [
 .te-leg p { display: flex; align-items: center; gap: 12px; font-size: 24px; margin: 0 0 14px; }
 .te-leg .te-stip { width: 26px; height: 26px; flex: none; }
 .te-zin { grid-column: 1 / 3; font-size: 28px; font-weight: 700; color: var(--c-forest); margin-top: 24px; }
+@container dia (max-width: 700px) {
+  .te { grid-template-columns: minmax(0, 1fr); gap: 16px 0; }
+  .te-raster { grid-template-columns: repeat(5, 56px); gap: 12px; }
+  .te-stip { width: 56px; height: 56px; }
+  .te-leg p { font-size: 22px; }
+  .te-zin { grid-column: 1; font-size: 24px; margin-top: 8px; }
+}
 </style>

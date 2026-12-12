@@ -112,3 +112,11 @@ const regels = computed(() => {
 .tr-regel.is-nieuw { box-shadow: 0 0 0 3px var(--c-sunflower); }
 .tr-wacht { font-family: var(--f-sans); font-size: 15px; font-weight: 700; color: var(--c-moss); }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .tr { gap: 20px; }
+  .tr-regel { font-size: 20px; gap: 8px; padding: 7px 8px; }
+  .tr-wacht { font-size: 16px; }
+}
+</style>

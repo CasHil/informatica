@@ -136,4 +136,16 @@ const zin = computed(() => {
 .lw-tel small { font-size: 13px; opacity: 0.75; }
 .lw-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .lw-hashes { grid-template-columns: 1fr; } .lw-hex { font-size: 12.5px; } .lw-tekst { font-size: 17px; } }
+@container dia (max-width: 700px) {
+  .lw-invoer label { font-size: 16px; min-width: 0; }
+  .lw-invoer input { font-size: 18px; min-height: 36px; }
+  .lw-voorbeelden { font-size: 16px; }
+  .lw-voorbeelden button { min-height: 36px; padding: 3px 14px; font-size: 16px; }
+  .lw-hashes { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .lw-kopje { font-size: 16px; }
+  .lw-hex { font-size: 16px; padding: 8px 6px; }
+  .lw-tel { font-size: 18px; }
+  .lw-tel small { font-size: 16px; }
+  .lw-tekst { font-size: 19px; }
+}
 </style>

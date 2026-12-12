@@ -38,4 +38,8 @@ const n = computed(() => Math.min(props.regels.length, 1 + Math.max(0, ($clicks.
 .rg-rij.is-nu { border-left-color: var(--c-sunflower); color: var(--c-ink); background: rgba(184, 207, 176, 0.35); }
 .rg-tekst { font-family: var(--f-mono); font-size: 30px; font-weight: 700; min-width: 480px; }
 .rg-zeg { font-size: 22px; }
+@container dia (max-width: 700px) {
+  .rg-rij { flex-wrap: wrap; gap: 2px 28px; }
+  .rg-tekst { min-width: 0; font-size: 26px; }
+}
 </style>

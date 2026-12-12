@@ -389,4 +389,13 @@ function toon(w: Waarde | undefined) {
 
 /* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
 .ls-regel.is-nu .ls-nr, .ls-regel.is-nu .ls-tekst, .ls-regel.is-nu .ls-commentaar { color: var(--c-forest); }
+
+/* Telefoon (smalle stage op /vis/): code boven, geheugen eronder; een lange lijst loopt door op de
+   volgende regel (elk vakje houdt zijn index); geen tekst onder 16px. */
+@container dia (max-width: 700px) {
+  .ls { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .ls-code { overflow-x: auto; }
+  .ls-vakken { flex-wrap: wrap; row-gap: 8px; }
+  .ls-naam, .ls-index { font-size: 16px; }
+}
 </style>

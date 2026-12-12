@@ -104,4 +104,16 @@ const zegSchrijven = computed(() => [
 .tc-regel.is-nu .tc-naam { font-weight: 700; }
 .slidev-layout .tc-bits { font-family: var(--f-mono); font-size: 48px; font-weight: 900; background: none; padding: 0; letter-spacing: 0.08em; }
 .tc-bits span.is-veranderd { background: var(--c-sunflower); border-radius: 4px; }
+@container dia (max-width: 700px) {
+  .tc-rij { gap: 4px; }
+  .tc-cel { width: 50px; flex: none; }
+  .tc-plek, .tc-bij { font-size: 16px; }
+  .slidev-layout .tc-bit { font-size: 36px; }
+  .slidev-layout p.tc-zeg { font-size: 22px; }
+  .slidev-layout .tc-som code { font-size: 22px; overflow-wrap: anywhere; }
+  .tc-uit { font-size: 28px; padding: 0 8px; margin-left: 8px; }
+  .tc-regel { grid-template-columns: 1fr; height: auto; padding: 4px 0; }
+  .tc-naam { font-size: 22px; }
+  .slidev-layout .tc-bits { font-size: 38px; }
+}
 </style>

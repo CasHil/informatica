@@ -10,7 +10,7 @@
  * Zet `clicks:` op de slide op het aantal vergelijkingen plus één (de rest).
  * Voor de standaardrijen zijn dat er 8.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -72,11 +72,13 @@ const stap = computed(() =>
   Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), beelden.value.length - 1))
 const beeld = computed(() => beelden.value[stap.value])
 const totaal = computed(() => props.links.length + props.rechts.length)
-const vak = 60
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+// Smal scherm: smallere cellen, zodat acht vakjes in een rij passen (op 960 breed: 60).
+const vak = computed(() => (stageBreedte.value < 700 ? 50 : 60))
 </script>
 
 <template>
-  <div class="sv">
+  <div class="sv" :style="{ '--sv-cel': `${vak}px` }">
     <div class="sv-rij">
       <span class="sv-naam">links</span>
       <div class="sv-vakken">
@@ -129,9 +131,9 @@ const vak = 60
 .sv-naam { font-size: var(--t-heading); font-weight: 700; padding-top: 10px; font-family: var(--f-mono); }
 .sv-vakken { position: relative; display: flex; padding-bottom: 26px; }
 .sv-rij.is-uitkomst .sv-vakken { padding-bottom: 0; }
-.sv-cel { width: 60px; display: flex; flex-direction: column; align-items: center; }
+.sv-cel { width: var(--sv-cel, 60px); display: flex; flex-direction: column; align-items: center; }
 .sv-vak {
-  width: 52px;
+  width: calc(var(--sv-cel, 60px) - 8px);
   height: 48px;
   display: flex;
   align-items: center;
@@ -163,4 +165,10 @@ const vak = 60
 .slidev-layout p.sv-gedachte { font-size: var(--t-body); min-height: 1.4em; margin: 10px 0 0; max-width: 848px; }
 .slidev-layout p.sv-tel { margin-top: 2px; font-size: 24px; color: var(--c-ink); }
 .sv-tel strong { color: var(--c-forest); font-variant-numeric: tabular-nums; }
+@container dia (max-width: 700px) {
+  .sv-rij { grid-template-columns: 1fr; }
+  .sv-naam { padding-top: 0; font-size: 22px; }
+  .sv-index { font-size: 16px; }
+  .sv-wijzer { top: 70px; }
+}
 </style>

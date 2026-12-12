@@ -110,4 +110,7 @@ const tekst = computed(() => {
 .tl-vak.is-hier .tl-sym { background: var(--c-sunflower); }
 .tl-pijl { height: 18px; font-size: 15px; color: #8c1c22; }
 .tl-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.3em; }
+@container dia (max-width: 700px) {
+  .tl-pijl { font-size: 16px; }
+}
 </style>

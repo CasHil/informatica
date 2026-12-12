@@ -135,4 +135,12 @@ const tekst = computed(() => {
 .tt-fout.is-test i { background: #b07f00; }
 .tt-tekst { margin: 12px auto 0; max-width: 640px; font-size: 16px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .tt-fout i { transition: none; } }
+@container dia (max-width: 700px) {
+  .tt-plot { max-width: none; }
+  .tt-tik, .tt-label { font-size: 20px; }
+  .tt-schuif label { font-size: 18px; }
+  .tt-schuif input { height: 36px; margin: 0; }
+  .tt-fout span { font-size: 16px; }
+  .tt-tekst { font-size: 18px; }
+}
 </style>

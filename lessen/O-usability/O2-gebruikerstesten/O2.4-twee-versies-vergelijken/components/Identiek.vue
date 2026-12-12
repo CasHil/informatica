@@ -112,4 +112,9 @@ const verschil = computed(() => laatste.value.b - laatste.value.a)
 .idn-as { position: absolute; bottom: -30px; font-size: 18px; color: var(--c-moss); }
 .idn-rechts .les-bijschrift { margin-top: 42px; color: var(--c-ink); font-size: 20px; }
 @media (prefers-reduced-motion: reduce) { .idn-balk { transition: none; } }
+@container dia (max-width: 700px) {
+  .idn { grid-template-columns: minmax(0, 1fr); }
+  .idn-hist { height: 200px; gap: 3px; }
+  .idn-rechts { margin-bottom: 8px; }
+}
 </style>

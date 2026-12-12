@@ -47,4 +47,11 @@ const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
 .vl-rij.is-open .vl-doel { opacity: 1; }
 .vl-rij.is-open .vl-pijl { color: var(--c-forest); }
 .vl-rij.is-nu .vl-doel code { background: var(--c-sunflower); color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .vl { max-width: 100%; }
+  .vl-kop, .vl-rij { grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr); gap: 4px; }
+  .vl-pijl { font-size: 24px; }
+  .slidev-layout .vl-bron { font-size: 20px; padding: 6px 8px; }
+  .slidev-layout .vl-doel code { font-size: 20px; padding: 2px 8px; }
+}
 </style>

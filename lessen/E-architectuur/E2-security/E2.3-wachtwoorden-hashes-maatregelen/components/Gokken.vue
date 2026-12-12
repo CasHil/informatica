@@ -117,4 +117,17 @@ const zin = computed(() => {
 .gk-tabel tr.is-nu td { font-weight: 800; box-shadow: inset 0 2px 0 #1b1f1c, inset 0 -2px 0 #1b1f1c; }
 .gk-noot { margin: 6px 0 0; font-size: 13px; opacity: 0.7; }
 @media (max-width: 640px) { .gk-uit { grid-template-columns: 1fr; } .gk-tekst { font-size: 16px; } }
+@container dia (max-width: 700px) {
+  .gk-schuif { font-size: 18px; }
+  .gk-schuif input { height: 36px; }
+  .gk-kopje { font-size: 16px; }
+  .gk-keuze button { min-height: 36px; font-size: 16px; padding: 4px 14px; }
+  .gk-uitleg, .gk-keuze button small { font-size: 16px; }
+  .gk-uit small { font-size: 16px; }
+  .gk-uit { grid-template-columns: 1fr; }
+  .gk-tekst { font-size: 18px; }
+  .gk-tabel { font-size: 16px; }
+  .gk-tabel th { font-size: 16px; }
+  .gk-noot { font-size: 16px; }
+}
 </style>

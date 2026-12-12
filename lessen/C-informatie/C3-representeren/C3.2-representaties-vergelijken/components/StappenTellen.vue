@@ -48,4 +48,5 @@ const dictBreedte = computed(() => `max(8px, ${(100 / g.value.n).toFixed(4)}%)`)
 .st-dict { background: var(--c-sunflower); }
 .st-getal { font-size: 36px; font-weight: 900; color: var(--c-forest); font-variant-numeric: tabular-nums; text-align: right; }
 @media (prefers-reduced-motion: reduce) { .st-balk { transition: none; } }
+@container dia (max-width: 700px) { .st-rij { grid-template-columns: 1fr auto; gap: 6px 16px; } .st-naam { grid-column: 1; } .st-getal { grid-column: 2; grid-row: 1; font-size: 30px; } .st-balkvak { grid-column: 1 / -1; } .st-naam span { font-size: 16px; } }
 </style>

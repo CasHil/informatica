@@ -145,4 +145,8 @@ const strook = computed(() => {
 .kg-a-tekst { border-left: 6px solid var(--c-moss); padding-left: 10px; }
 .kg-b-tekst { border-left: 6px solid var(--c-sage); padding-left: 10px; }
 .kg-c-tekst { border-left: 6px solid var(--c-forest); padding-left: 10px; }
+@container dia (max-width: 700px) {
+  .kg { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .kg-doeltekst, .kg-tik, .kg-naam, .kg-tekst { font-size: 22px; }
+}
 </style>

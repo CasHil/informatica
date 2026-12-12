@@ -41,4 +41,10 @@ const rijen = [
 .kt-rij.is-nieuw { background: var(--c-sunflower); }
 .slidev-layout .kt-rij code { font-size: 22px; font-weight: 700; background: transparent; padding: 0 8px; }
 .slidev-layout .kt-rij .kt-code { color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .kt { width: 100%; }
+  .kt-kop { display: none; }
+  .kt-rij { grid-template-columns: 90px 1fr; height: auto; padding: 2px 0; gap: 0 8px; }
+  .kt-rij > span { grid-column: 1 / -1; padding: 0 8px; }
+}
 </style>

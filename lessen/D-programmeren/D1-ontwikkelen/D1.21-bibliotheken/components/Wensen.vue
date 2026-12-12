@@ -68,4 +68,12 @@ const wensen = [
   transition: opacity 0.3s ease;
 }
 .slidev-layout p.we-bij.is-aan { opacity: 1; }
+@container dia (max-width: 700px) {
+  .we { gap: 14px; }
+  .we-rij { grid-template-columns: minmax(0, 1fr); row-gap: 6px; }
+  .we-wens { font-size: 22px; }
+  .we-code > * { padding: 0 10px; overflow-x: auto; }
+  .slidev-layout .we-code code { font-size: 19px; }
+  .slidev-layout p.we-bij { font-size: 20px; }
+}
 </style>

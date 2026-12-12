@@ -94,5 +94,13 @@ const uitslag = computed(() => (nu.value ? nu.value.x > machines[nu.value.m].gre
 .fb-is { color: var(--c-moss); font-size: 22px; }
 .fb-uit { font-family: var(--f-mono); font-size: 30px; color: var(--c-moss); }
 .fb-uit.is-ja { color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .fb { grid-template-columns: minmax(0, 1fr); row-gap: 8px; margin-top: 8px; }
+  .fb-pijl { transform: rotate(90deg); padding-top: 0; height: 36px; }
+  .fb-machines { flex-wrap: wrap; gap: 10px; min-height: 0; }
+  .fb-machine { min-width: 150px; padding: 10px 14px; }
+  .fb-aanroep { grid-column: 1; flex-wrap: wrap; gap: 4px 14px; }
+  .fb-aanroep code, .fb-uit { font-size: 26px; }
+}
 @keyframes fb-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 </style>

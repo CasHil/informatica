@@ -112,3 +112,16 @@ const zinnen = [
   min-height: 2.7em;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .eb { grid-template-columns: minmax(0, 1fr); }
+  .eb-rij.is-kop { display: none; }
+  .eb-rij { grid-template-columns: 34px minmax(0, 1fr) auto; gap: 2px 8px; }
+  .eb-rij > span:nth-child(2) { grid-column: 2 / -1; }
+  .eb-rij > .eb-nr { grid-row: 1 / span 2; align-self: start; }
+  .eb-bewijs { grid-column: 2; font-size: 16px; }
+  .eb-stand { grid-column: 3; text-align: right; }
+  .eb-kop, .eb-scherm { font-size: 16px; }
+}
+</style>

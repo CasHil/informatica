@@ -55,4 +55,8 @@ const regel = [
 .ws-vlag { font-size: 18px; font-weight: 900; text-align: center; color: var(--c-cream); background: var(--c-forest); border-radius: var(--r-sm); padding: 2px 0; }
 .ws-laag.is-nieuw .ws-vlag { opacity: 1; background: var(--c-ink); }
 .slidev-layout .ws-regel { margin-top: 12px; font-size: 26px; font-weight: 700; min-height: 36px; }
+@container dia (max-width: 700px) {
+  .ws-laag { grid-template-columns: 150px 1fr 90px; padding: 0 10px; font-size: 24px; }
+  .ws-vlag { font-size: 16px; }
+}
 </style>

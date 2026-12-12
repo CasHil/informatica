@@ -116,4 +116,11 @@ function regels(code: string[]) {
 .gs-commit.is-kijk { background: var(--c-sunflower); box-shadow: none; }
 .gs-id { font-family: var(--f-mono); font-size: 17px; font-weight: 700; color: var(--c-moss); flex: none; }
 .slidev-layout p.gs-zeg { grid-column: 1 / -1; font-size: 22px; line-height: 1.3; margin: 4px 0 0; max-width: none; min-height: 1.4em; }
+
+/* Telefoon: bestand boven geschiedenis; de code schuift binnen zijn paneel. */
+@container dia (max-width: 700px) {
+  .gs { grid-template-columns: minmax(0, 1fr); }
+  .gs-code, .gs-uit { overflow-x: auto; }
+  .gs-commit { flex-wrap: wrap; }
+}
 </style>

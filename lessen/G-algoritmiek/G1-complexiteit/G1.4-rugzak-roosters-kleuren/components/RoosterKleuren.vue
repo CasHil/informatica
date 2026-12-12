@@ -41,4 +41,9 @@ const tekst = ['Wie maakt welke toetsen?', 'Elke toets wordt een knoop.', 'Twee 
 .rk { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: start; }
 .slidev-layout table.rk-tabel { font-size: 24px; margin-top: 6px; }
 .slidev-layout p.ks-zeg { font-size: 24px; color: var(--c-ink); margin-top: 6px; }
+@container dia (max-width: 700px) {
+  .rk { grid-template-columns: 1fr; gap: 8px; }
+  .slidev-layout table.rk-tabel { font-size: 20px; }
+  .slidev-layout p.ks-zeg { font-size: 20px; }
+}
 </style>

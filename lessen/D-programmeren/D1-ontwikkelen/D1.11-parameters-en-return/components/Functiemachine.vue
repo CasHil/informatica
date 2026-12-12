@@ -292,4 +292,14 @@ const kop = computed(() => `def ${props.naam}(${props.params.join(', ')}):`)
   margin: 0;
   max-width: none;
 }
+
+/* Telefoon: programma, de twee pijlen naast elkaar, en daaronder de machine. */
+@container dia (max-width: 700px) {
+  .fm { grid-template-columns: minmax(0, 1fr); gap: 14px 0; }
+  .fm-pijlen { flex-direction: row; justify-content: center; gap: 28px; padding-top: 0; }
+  .fm-pijlnaam, .fm-vaknaam { font-size: 16px; }
+  .fm-machine { min-height: 0; padding: 10px 12px 12px; }
+  .fm-code, .fm-rekenregel { font-size: 18px; }
+  .fm-vakjes { margin-left: 1.2em; }
+}
 </style>

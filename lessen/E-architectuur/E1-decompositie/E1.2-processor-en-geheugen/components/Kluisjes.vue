@@ -78,4 +78,12 @@ const laatste = computed(() => logboek.value.slice(-4))
 .kl-getal input { width: 80px; font-size: 22px; font-family: var(--f-sans); padding: 4px 8px; border: 2px solid var(--c-forest); border-radius: var(--r-sm); background: var(--c-cream); color: var(--c-ink); }
 .slidev-layout p.kl-telling { font-size: 22px; margin: 10px 0 0; }
 .slidev-layout p.kl-log { margin-top: 4px; min-height: 5.2em; }
+@container dia (max-width: 700px) {
+  .kl { width: 100%; }
+  .kl-rij { gap: 4px; }
+  .kl-kolom, .kl-vak { width: 38px; }
+  .kl-vak { height: 56px; font-size: 20px; }
+  .kl-adres { font-size: 20px; }
+  .kl-bediening { flex-wrap: wrap; row-gap: 8px; }
+}
 </style>

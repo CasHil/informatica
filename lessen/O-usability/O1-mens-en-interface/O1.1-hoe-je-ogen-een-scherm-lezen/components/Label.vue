@@ -28,4 +28,7 @@ const beter = computed(() => ($clicks.value ?? 0) >= 1)
 .lab.is-beter .lab-label { margin: 34px 0 6px; }
 .lab.is-beter .lab-label:first-child { margin-top: 0; }
 .lab-label:first-child { margin-top: 0; }
+@container dia (max-width: 700px) {
+  .lab { width: 100%; box-sizing: border-box; }
+}
 </style>

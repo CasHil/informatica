@@ -177,6 +177,12 @@ const keuzes: { soort: Soort; label: string; uitleg: string }[] = [
 .ks-knop.is-goed { background: var(--c-forest); border-color: var(--c-forest); color: var(--c-cream); }
 .ks-knop.is-goed small { color: var(--c-sage); }
 .ks-knop.is-fout { background: var(--c-sunflower); border-color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .ks-knop small { font-size: 16px; }
+  .ks-knop b { font-size: 20px; }
+  .ks-uitslag { flex-wrap: wrap; }
+  .ks-volgende { min-height: 40px; }
+}
 .ks-uitslag { min-height: 6.5em; display: flex; align-items: flex-start; gap: 16px; }
 .slidev-layout .ks-uitslag p, .slidev-layout p.ks-uitleg { font-size: 20px; line-height: 1.3; margin: 0; max-width: none; }
 .ks-uitslag.is-leeg p { color: var(--c-moss); }

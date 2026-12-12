@@ -77,4 +77,15 @@ const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
 .vs-rij.is-nu .vs-uit b { background: var(--c-sunflower); }
 .vs-bij { font-size: 24px; padding-left: 14px; opacity: 0; transition: opacity 0.3s ease; }
 .vs-rij.is-open .vs-bij { opacity: 1; }
+
+/* Telefoon (smalle stage op /vis/): code, pijl en uitkomst lopen door als ze niet naast elkaar
+   passen; de uitleg staat eronder. */
+@container dia (max-width: 700px) {
+  .vs { gap: 14px; }
+  .vs-rij { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .slidev-layout .vs-code { font-size: 28px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .vs-pijl { width: 28px; }
+  .vs-uit { width: 110px; flex: none; }
+  .vs-bij { flex-basis: 100%; padding-left: 0; font-size: 20px; }
+}
 </style>

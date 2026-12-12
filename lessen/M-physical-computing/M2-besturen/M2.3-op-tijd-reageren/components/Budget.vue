@@ -8,15 +8,16 @@
  *
  *   <Budget />        zet `clicks: 4` op de slide
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), 4))
 const DEADLINE = 3500
 const BOOM = 2000
-const breedte = 800
-const px = (ms: number) => (ms / 4500) * breedte
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const breedte = computed(() => (stageB.value < 700 ? Math.max(300, stageB.value - 40) : 800))
+const px = (ms: number) => (ms / 4500) * breedte.value
 const sleep = computed(() => (stap.value === 3 ? 1000 : stap.value === 4 ? 2000 : 0))
 const zeg = computed(() => [
   'Een auto mag hoogstens 3500 ms wachten. Dat is alle tijd die er is.',
@@ -74,4 +75,9 @@ const bar = computed(() => {
 .bg-deel.is-laat { background: var(--c-sunflower); }
 .bg-over { position: absolute; top: -8px; bottom: -8px; width: 0; border-left: 3px dashed var(--c-moss); }
 .slidev-layout p.bg-zeg { font-size: 22px; margin: 22px 0 0; max-width: none; min-height: 2.8em; }
+@container dia (max-width: 700px) {
+  .bg-rij { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
+  .bg-spoor { height: 64px; }
+  .bg-deadline, .bg-deel { font-size: 16px; padding: 0 8px; white-space: normal; line-height: 1.1; }
+}
 </style>

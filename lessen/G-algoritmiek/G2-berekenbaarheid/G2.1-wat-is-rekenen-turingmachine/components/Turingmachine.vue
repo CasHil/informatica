@@ -419,4 +419,7 @@ const opbouwZin = computed(() =>
 .tm-veld { font-family: var(--f-mono); font-size: 20px; width: 220px; padding: 3px 8px; border: 2px solid var(--c-sage); border-radius: var(--r-sm); background: var(--c-cream); color: var(--c-ink); }
 .tm-veld.tm-kort { width: 90px; }
 .tm-regels { width: 100%; font-family: var(--f-mono); font-size: 18px; padding: 6px 10px; border: 2px solid var(--c-sage); border-radius: var(--r-sm); background: var(--c-cream); color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .slidev-layout table.tm-tabel th { font-size: 16px; }
+}
 </style>

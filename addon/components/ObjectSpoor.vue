@@ -385,4 +385,11 @@ function kleur(regel: string) {
 
 /* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
 .os-regel.is-nu .os-nr, .os-regel.is-nu .os-tekst, .os-regel.is-nu .os-commentaar { color: var(--c-forest); }
+
+/* Telefoon (smalle stage op /vis/): code boven, objecten eronder; geen tekst onder 16px. */
+@container dia (max-width: 700px) {
+  .os { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .os-code { overflow-x: auto; }
+  .os-kop, .os-kaartje, .os-klasse, .os-nummer, .os-attr, .os-attr.is-leeg, .os-vaknaam { font-size: 16px; }
+}
 </style>

@@ -90,4 +90,13 @@ const documenten = [
   border-left: 6px solid var(--c-forest);
 }
 .bv-doc div:first-child { font-weight: 700; }
+@container dia (max-width: 700px) {
+  .bv { margin-top: 8px; }
+  .bv table { font-size: 17px; }
+  .bv th, .bv td { padding: 6px 8px 6px 0; }
+  .bv-teller { margin-top: 12px; }
+  .bv-teller b { font-size: 48px; }
+  .bv-docs { grid-template-columns: 1fr; gap: 10px; }
+  .bv-doc { font-size: 16px; line-height: 1.4; padding: 10px 14px; }
+}
 </style>

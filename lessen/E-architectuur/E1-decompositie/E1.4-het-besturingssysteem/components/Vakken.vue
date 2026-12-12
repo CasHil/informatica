@@ -71,4 +71,10 @@ const tekst = computed(() => [
 .vk-pijl.is-aan { opacity: 1; }
 .vk-pijl-tekst { font-size: 20px; font-weight: 700; color: var(--c-forest); }
 .slidev-layout p.vk-uitleg { font-size: var(--t-body); min-height: 2.6em; margin-top: 8px; }
+@container dia (max-width: 700px) {
+  .vk { max-width: 100%; }
+  .vk-rij { grid-template-columns: repeat(6, 1fr); gap: 8px 5px; }
+  .vk-naam, .vk-nr { font-size: 16px; }
+  .vk-pijl-tekst { font-size: 18px; }
+}
 </style>

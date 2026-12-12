@@ -6,16 +6,43 @@
  *   klik 2  P erbinnen: alles wat je ook snel kunt vinden
  *   klik 3  de vraag: is er iets in NP dat niet in P zit?
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
 const k = computed(() => Math.min(3, $clicks.value ?? 0))
 </script>
 
 <template>
   <div class="pnp">
-    <svg viewBox="0 0 880 350" class="pnp-svg" role="img" aria-label="P ligt binnen NP">
+    <svg v-if="smal" viewBox="0 0 435 520" class="pnp-svg" role="img" aria-label="P ligt binnen NP">
+      <rect x="2" y="2" width="431" height="516" rx="10" class="pnp-kader" />
+      <text x="14" y="32" class="pnp-kop">Vragen met ja of nee als antwoord</text>
+      <g class="pnp-laag" :class="{ 'is-aan': k >= 1 }">
+        <ellipse cx="217" cy="280" rx="205" ry="215" class="pnp-np" />
+        <text x="217" y="120" class="pnp-naam" text-anchor="middle">NP: een voorstel is</text>
+        <text x="217" y="146" class="pnp-naam" text-anchor="middle">snel te controleren</text>
+      </g>
+      <g class="pnp-laag" :class="{ 'is-aan': k >= 2 }">
+        <ellipse cx="140" cy="235" rx="120" ry="75" class="pnp-p" />
+        <text x="140" y="205" class="pnp-naam is-p" text-anchor="middle">P: ook snel te vinden</text>
+        <text x="140" y="240" class="pnp-chip" text-anchor="middle">sorteren</text>
+        <text x="140" y="268" class="pnp-chip" text-anchor="middle">kortste route</text>
+      </g>
+      <g class="pnp-laag" :class="{ 'is-aan': k >= 1 }">
+        <text x="217" y="376" class="pnp-chip" text-anchor="middle">handelsreiziger</text>
+        <text x="217" y="406" class="pnp-chip" text-anchor="middle">rugzak</text>
+        <text x="217" y="436" class="pnp-chip" text-anchor="middle">kleuren</text>
+      </g>
+      <g class="pnp-laag" :class="{ 'is-aan': k >= 3 }">
+        <ellipse cx="217" cy="400" rx="150" ry="80" class="pnp-vraag" />
+        <text x="335" y="268" class="pnp-vraagtekst" text-anchor="middle">Staat hier iets in?</text>
+        <text x="335" y="290" class="pnp-vraagtekst" text-anchor="middle">Niemand weet het.</text>
+      </g>
+    </svg>
+    <svg v-else viewBox="0 0 880 350" class="pnp-svg" role="img" aria-label="P ligt binnen NP">
       <rect x="2" y="2" width="876" height="346" rx="10" class="pnp-kader" />
       <text x="20" y="34" class="pnp-kop">Vragen met ja of nee als antwoord</text>
       <g class="pnp-laag" :class="{ 'is-aan': k >= 1 }">
@@ -52,4 +79,11 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
 .pnp-chip { font-size: 22px; font-weight: 700; fill: var(--c-ink); font-family: var(--f-sans); }
 .pnp-vraag { fill: none; stroke: var(--c-sunflower); stroke-width: 5; stroke-dasharray: 10 8; }
 .pnp-vraagtekst { font-size: 20px; font-weight: 700; fill: var(--c-ink); font-family: var(--f-sans); }
+@container dia (max-width: 700px) {
+  .pnp-kop { font-size: 17px; }
+  .pnp-naam { font-size: 20px; }
+  .pnp-naam.is-p { font-size: 18px; }
+  .pnp-chip { font-size: 19px; }
+  .pnp-vraagtekst { font-size: 18px; }
+}
 </style>

@@ -82,5 +82,10 @@ const lijnen = computed(() => {
 .kt-stad.is-huidig circle { fill: var(--c-forest); }
 .kt-stad.is-huidig text { fill: var(--c-cream); }
 .kt-stad.is-klik { cursor: pointer; }
+@container dia (max-width: 700px) {
+  .kt { max-width: 100%; height: auto; }
+  .kt-stad circle { r: 24px; }
+  .kt-stad text { font-size: 24px; }
+}
 @media (prefers-reduced-motion: reduce) { .kt-lijn, .kt-stad circle { transition: none; } }
 </style>

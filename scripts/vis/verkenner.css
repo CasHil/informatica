@@ -2,20 +2,30 @@
    inside uses the deck theme, with the free Nunito instead of Museo Sans Rounded. */
 :root { --f-sans: 'Nunito', system-ui, sans-serif; }
 
-.vk { position: relative; }
+.vk { position: relative; touch-action: manipulation; }
 .vk-podium { position: relative; width: 100%; overflow: hidden; overscroll-behavior-x: contain; border-radius: 24px; background: var(--c-cream); box-shadow: 0 0 0 1px #e6dec9; }
-.vk-dia.slidev-layout { position: absolute; top: 0; left: 0; width: 960px; height: auto; min-height: 120px; padding: 28px 40px 32px; transform-origin: top left; box-sizing: border-box; }
-.vk-vol { background: var(--c-cream); padding: 24px; display: flex; flex-direction: column; justify-content: center; }
-.vk-vol .vk-podium { max-width: min(100%, calc((100vh - 160px) * 16 / 9)); margin: 0 auto; }
+.vk-dia.slidev-layout { position: absolute; top: 0; left: 0; width: 960px; height: auto; min-height: 120px; padding: 28px 40px 32px; transform-origin: top left; box-sizing: border-box; container: dia / inline-size; }
+/* On a phone the stage is narrower than a slide (see Verkenner.vue); components can adapt with
+   @container dia (max-width: 700px) { … }. In the deck the slide is always wide, so those rules never apply there. */
+.vk-dia.slidev-layout.is-smal { padding: 20px 20px 24px; }
+/* while the stage measures its width (on load, on resize) nothing animates */
+.vk-meten, .vk-meten *, .vk-meten *::before, .vk-meten *::after { transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+/* Full screen: a fixed overlay (also on iPhone, which has no Fullscreen API for pages). */
+.vk-vol { position: fixed; inset: 0; z-index: 100; overflow: auto; overscroll-behavior: contain; background: var(--c-cream); padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); display: flex; flex-direction: column; justify-content: center; }
+.vk-vol .vk-podium { max-width: min(100%, calc((100dvh - 150px) * 16 / 9)); margin: 0 auto; }
+.vk-vol .vk-zelf, .vk-vol .vk-hint { display: none; }
+:root.vk-op-slot { overflow: hidden; }
 
 .vk-stappen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 16px; }
 .vk-schuif { flex: 1 1 220px; display: flex; flex-direction: column; gap: 2px; min-width: 180px; }
-.vk-reeks { display: flex; gap: 3px; padding: 6px 0; }
-.vk-blok { flex: 1 1 0; min-width: 4px; height: 14px; padding: 0; border: 1.5px solid #1f1d52; border-radius: 4px; background: transparent; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
-.vk-blok.is-gedaan { background: #1f1d52; }
-.vk-blok.is-nu { background: #f2b705; border-color: #1f1d52; }
-.vk-blok:hover:not(.is-nu) { background: #8e8cb3; }
-.vk-blok:focus-visible { outline: 3px solid #1f1d52; outline-offset: 2px; }
+/* Each step is a button 32px tall (a comfortable touch target, WCAG 2.5.8); the bar is drawn inside it. */
+.vk-reeks { display: flex; gap: 3px; }
+.vk-blok { position: relative; flex: 1 1 0; min-width: 4px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; }
+.vk-blok::before { content: ''; position: absolute; inset: 9px 0; border: 1.5px solid #1f1d52; border-radius: 4px; background: transparent; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
+.vk-blok.is-gedaan::before { background: #1f1d52; }
+.vk-blok.is-nu::before { background: #f2b705; }
+@media (hover: hover) { .vk-blok:hover:not(.is-nu)::before { background: #8e8cb3; } }
+.vk-blok:focus-visible { outline: 3px solid #1f1d52; outline-offset: 0; border-radius: 6px; }
 .vk-teller { font-size: 15px; color: #5f5d84; font-variant-numeric: tabular-nums; }
 .vk-hint { margin: 6px 0 0; font-size: 14px; color: #5f5d84; }
 @media (hover: none) { .vk-hint { display: none; } }
@@ -37,7 +47,6 @@
 .vk-onderschrift code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
 .vk-scherm { min-height: 36px; padding: 8px 14px; font-size: 14px; }
 .vk-vol .vk-balk { margin-top: 12px; }
-@media (max-width: 640px) { .vk-scherm { display: none; } }
 
 .vk-zelf { margin-top: 28px; padding: 20px 24px 24px; border-radius: 24px; background: #f3eddd; }
 .vk-zelf h2 { margin: 0 0 4px; font-size: 24px; }
@@ -55,5 +64,21 @@
 @media (prefers-reduced-motion: reduce) { .vk-knop, .vk-scherm { transition: none; } }
 
 .vk-maat { position: relative; }
-.vk-podium.vk-schuift { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.vk-draai { margin: 8px 0 0; font-size: 14px; color: #5f5d84; }
+
+/* Phones: the step bar over the full width, then Vorige and Volgende side by side under the thumb,
+   then Speel af and Opnieuw. Touch targets 44px or more. */
+@media (max-width: 600px) {
+  .vk-stappen { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "schuif schuif" "vorige volgende" "speel opnieuw"; gap: 10px; }
+  .vk-schuif { grid-area: schuif; min-width: 0; }
+  .vk-vorige { grid-area: vorige; } .vk-volgende { grid-area: volgende; } .vk-speel { grid-area: speel; } .vk-opnieuw { grid-area: opnieuw; }
+  .vk-knop { width: 100%; min-height: 48px; }
+  .vk-balk { gap: 8px 12px; }
+  .vk-tempo button, .vk-scherm { min-height: 44px; }
+  .vk-onderschrift { font-size: 17px; padding: 12px 14px; }
+  .vk-zelf { padding: 18px 16px 20px; }
+}
+@media (pointer: coarse) { .vk-tempo button { min-height: 44px; } }
+
+[data-vk-schuif]:focus-visible { outline: 3px solid #1f1d52; outline-offset: 2px; }
+/* Buttons inside a visualisation are big enough to tap on a phone (WCAG 2.5.8: 24px on the screen is about 34px on the narrow stage). */
+.vk-dia.is-smal :where(button, select, input:not([type=range]):not([type=checkbox]):not([type=radio])) { min-height: 36px; }

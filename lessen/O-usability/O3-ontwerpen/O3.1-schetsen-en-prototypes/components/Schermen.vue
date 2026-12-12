@@ -108,4 +108,15 @@ const toest = computed(() => [
 .slidev-layout p.sm-regel { font-size: 22px; margin: 18px 0 0; opacity: 0; transition: opacity 0.4s; max-width: 760px; }
 .slidev-layout p.sm-regel.is-aan { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .sm-kolom, .sm-pijl, .sm-regel { transition: none; } }
+@container dia (max-width: 700px) {
+  .sm-rij { flex-direction: column; align-items: center; }
+  .sm-pijl { width: auto; padding: 6px 0; display: flex; align-items: center; gap: 10px; }
+  .sm-pijl span { font-size: 16px; }
+  .sm-pijl i { transform: rotate(90deg); font-size: 30px; }
+  .sm-rij.sm-vier { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 14px 22px; }
+  .sm-vier .sm-kolom { margin-right: 0; }
+  .sm-naam { font-size: 18px; }
+  .sm-item.k-rij small { font-size: 16px; }
+  .slidev-layout p.sm-regel { font-size: 20px; }
+}
 </style>

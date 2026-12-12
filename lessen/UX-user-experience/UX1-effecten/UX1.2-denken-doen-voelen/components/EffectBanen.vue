@@ -75,4 +75,9 @@ const VOLLEDIG: Record<string, string> = { Denken: 'cognitief', Doen: 'gedragsma
   transition: opacity 0.35s ease;
 }
 .eb-pijl.is-open { opacity: 1; }
+@container dia (max-width: 700px) {
+.eb-rij { flex-direction: column; gap: 2px; margin-top: 14px; }
+.eb-doos { flex: none; }
+.eb-pijl { font-size: 26px; line-height: 1; transform: rotate(90deg); }
+}
 </style>

@@ -57,4 +57,14 @@ const fmt = (n: number) => n.toLocaleString('nl-NL').replace(/\./g, ' ')
 .slidev-layout p.pb-totaal { font-size: 32px; font-weight: 700; margin: 22px 0 0; opacity: 0; transition: opacity 0.3s ease; }
 .slidev-layout p.pb-totaal.is-aan { opacity: 1; }
 .slidev-layout p.pb-kleuren { margin-top: 8px; }
+@container dia (max-width: 700px) {
+  .pb-boven { flex-wrap: wrap; gap: 8px 20px; }
+  .slidev-layout p.pb-naam { font-size: 32px; }
+  .pb-delen { flex-direction: column; gap: 8px; }
+  .pb-deel { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; min-width: 0; }
+  .pb-getal { font-size: 48px; }
+  .pb-label { font-size: 18px; min-width: 72px; }
+  .slidev-layout .pb-bits { font-size: 22px; }
+  .slidev-layout p.pb-totaal { font-size: 24px; margin-top: 14px; }
+}
 </style>

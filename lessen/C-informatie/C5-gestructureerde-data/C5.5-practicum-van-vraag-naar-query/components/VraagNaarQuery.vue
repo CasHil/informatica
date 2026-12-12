@@ -67,4 +67,9 @@ const klaar = (s?: number[]) => !!s && k.value > Math.max(...s)
 .vq-code .vq-weg { visibility: hidden; }
 .vq-code .vq-weg::after { content: ' '; }
 .vq-zeg { margin-top: 16px; font-size: 22px; color: var(--c-forest); min-height: 60px; }
+@container dia (max-width: 700px) {
+  .vq-vraag { font-size: 24px; }
+  .slidev-layout pre.vq-code { font-size: 18px; padding: 12px 14px; overflow-x: auto; max-width: 100%; box-sizing: border-box; }
+  .vq-zeg { font-size: 20px; }
+}
 </style>

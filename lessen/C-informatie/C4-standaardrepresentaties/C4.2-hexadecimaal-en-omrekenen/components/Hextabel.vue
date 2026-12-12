@@ -73,4 +73,13 @@ const aan = (n: number) => (n < 10 ? stap.value >= 1 : stap.value >= 2)
 }
 .ht-teken.is-letter { background: var(--c-sunflower); color: var(--c-ink); }
 .ht-teken.is-aan { opacity: 1; transform: none; }
+@container dia (max-width: 700px) {
+  .ht-grid { gap: 10px 8px; }
+  .ht-cel { grid-template-columns: 1fr; grid-template-rows: auto auto auto; justify-items: center; height: auto; row-gap: 2px; }
+  .ht-cel > .ht-bits, .ht-cel > .ht-dec { grid-column: 1; }
+  .ht-cel > .ht-bits { grid-row: 1; }
+  .ht-cel > .ht-dec { grid-row: 2; font-size: 20px; }
+  .ht-cel > .ht-teken { grid-column: 1; grid-row: 3; }
+  .slidev-layout .ht-bits { font-size: 24px; }
+}
 </style>

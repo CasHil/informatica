@@ -17,7 +17,7 @@
  * `volledig` het aantal zoekopdrachten, bij `markeer` het aantal markeringen.
  * Telregel (B2.1): een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Markering { knopen: number[]; tekst: string }
@@ -159,14 +159,16 @@ const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), beelden.value.length - 1))
 const beeld = computed(() => beelden.value[stap.value])
 
-const BREEDTE = 848
-const NW = 56
+// Smal scherm: de boom krijgt de breedte van het scherm en de knopen worden smaller (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const BREEDTE = computed(() => Math.min(848, stageBreedte.value - 40))
+const NW = computed(() => Math.min(56, Math.floor(BREEDTE.value / n.value) - 4))
 const NH = 38
 const niveau = computed(() => Math.max(32, Math.min(70, Math.floor(280 / niveaus.value))))
 const hoogte = computed(() => (niveaus.value - 1) * niveau.value + NH + 4)
 const posities = computed(() => boom.value.alle.map(k => ({
   k,
-  x: (k.idx + 0.5) * (BREEDTE / n.value),
+  x: (k.idx + 0.5) * (BREEDTE.value / n.value),
   y: k.diepte * niveau.value + 2,
 })))
 const pos = (w: number) => posities.value.find(p => p.k.w === w)!
@@ -209,7 +211,7 @@ function vertraging(w: number) {
         :key="p.k.w"
         class="zb-knoop"
         :class="klasse(p.k.w)"
-        :style="{ left: p.x - NW / 2 + 'px', top: p.y + 'px', width: NW + 'px', height: NH + 'px', transitionDelay: vertraging(p.k.w) }"
+        :style="{ left: p.x - NW / 2 + 'px', top: p.y + 'px', width: NW + 'px', height: NH + 'px', fontSize: NW < 48 ? '18px' : undefined, transitionDelay: vertraging(p.k.w) }"
       >{{ p.k.w }}</div>
     </div>
     <p v-if="beeld.tekst" class="zb-gedachte">{{ beeld.tekst }}</p>

@@ -11,7 +11,7 @@
  * - lijnen: [id, id]
  * - punten: { bij: id of [id, id], tekst, soort? } ; het nummer staat bij het onderdeel of midden op de lijn
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Knoop { id: string; naam: string; x: number; y: number; mens?: boolean }
@@ -29,15 +29,21 @@ const props = withDefaults(defineProps<{
 const { $clicks } = useSlideContext()
 const n = computed(() => Math.min(props.punten.length, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 
-const B = 150
-const H = 50
-const knoop = (id: string) => props.knopen.find((k) => k.id === id)!
+// Op een smalle telefoon (podium minder dan 700px) krijgt de tekening de breedte van het podium en blijven
+// de letters op ware grootte; de onderdelen schuiven dichter naar elkaar. In de dia's is breedte 960: de oude tekening.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const W = computed(() => (smal.value ? breedte.value - 40 : 840))
+const B = computed(() => (smal.value ? 98 : 150))
+const H = computed(() => (smal.value ? 40 : 50))
+const kn = computed(() => props.knopen.map((k) => ({ ...k, x: smal.value ? Math.max(B.value / 2 + 2, (k.x * W.value) / 840) : k.x })))
+const knoop = (id: string) => kn.value.find((k) => k.id === id)!
 
 const plaatsen = computed(() =>
   props.punten.map((p) => {
     if (typeof p.bij === 'string') {
       const k = knoop(p.bij)
-      return { x: k.x + B / 2 - 6, y: k.y - H / 2 }
+      return { x: k.x + B.value / 2 - 6, y: k.y - H.value / 2 }
     }
     const a = knoop(p.bij[0])
     const b = knoop(p.bij[1])
@@ -49,7 +55,7 @@ const nu = computed(() => (n.value > 0 ? props.punten[n.value - 1] : null))
 
 <template>
   <div class="sk">
-    <svg viewBox="0 0 840 300" class="sk-svg" role="img" aria-label="Kaart van het systeem met onderdelen en verbindingen">
+    <svg :viewBox="`0 0 ${W} 300`" class="sk-svg" role="img" aria-label="Kaart van het systeem met onderdelen en verbindingen">
       <line
         v-for="(l, i) in lijnen"
         :key="'l' + i"
@@ -57,7 +63,7 @@ const nu = computed(() => (n.value > 0 ? props.punten[n.value - 1] : null))
         :x2="knoop(l[1]).x" :y2="knoop(l[1]).y"
         class="sk-lijn"
       />
-      <g v-for="k in knopen" :key="k.id">
+      <g v-for="k in kn" :key="k.id">
         <rect
           :x="k.x - B / 2" :y="k.y - H / 2" :width="B" :height="H" rx="6"
           class="sk-knoop" :class="{ 'is-mens': k.mens }"
@@ -99,5 +105,9 @@ const nu = computed(() => (n.value > 0 ? props.punten[n.value - 1] : null))
 .sk-tekst b {
   display: inline-block; min-width: 1.5em; text-align: center; margin-right: 8px;
   background: var(--c-sunflower); border-radius: 50%; color: var(--c-ink);
+}
+@container dia (max-width: 700px) {
+  .sk-naam { font-size: 16px; }
+  .sk-punt text { font-size: 16px; }
 }
 </style>

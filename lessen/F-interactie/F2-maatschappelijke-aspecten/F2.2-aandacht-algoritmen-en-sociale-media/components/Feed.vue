@@ -129,4 +129,13 @@ function lijn(waarde: (i: number) => number, max: number) {
 .fd-lijn { width: 100%; height: 44px; overflow: visible; }
 .fd-lijn polyline { fill: none; stroke: var(--c-forest); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 @media (prefers-reduced-motion: reduce) { .fd-balk { transition: none; } }
+@container dia (max-width: 700px) {
+  .fd-bedien { flex-direction: column; }
+  .fd-kolommen { grid-template-columns: 1fr; gap: 14px; }
+  .fd-rij { grid-template-columns: 96px 1fr 52px; }
+  .fd-naam { min-height: 36px; font-size: 18px; }
+  .fd-pct { font-size: 18px; }
+  .slidev-layout p.fd-getal { font-size: 56px; }
+  .fd .les-bijschrift { font-size: 16px; }
+}
 </style>

@@ -86,4 +86,12 @@ const dec = (s: string) => parseInt(s, 2)
   background: var(--c-cream); box-shadow: inset 0 0 0 3px var(--c-forest); transition: background-color 0.3s ease;
 }
 .re-vlag.is-aan { background: var(--c-sunflower); }
+@container dia (max-width: 700px) {
+  .re-kop, .re-rij, .re-voet { flex-wrap: wrap; gap: 6px 10px; }
+  .re-let.re-b { margin-left: 0; }
+  .re-bits { gap: 4px; }
+  .re-bits b { width: 36px; height: 40px; }
+  .re-naam { width: 100px; font-size: 22px; }
+  .re-voet { font-size: 22px; gap: 8px 24px; }
+}
 </style>

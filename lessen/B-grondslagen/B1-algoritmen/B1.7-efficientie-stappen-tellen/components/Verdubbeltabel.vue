@@ -66,4 +66,12 @@ const klik = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
 .vt-doet { font-weight: 900; color: var(--c-forest); }
 .vt-doet.is-aan, .vt-naam.is-aan { opacity: 1; }
 .slidev-layout table.vt .vt-smal { white-space: nowrap; }
+@container dia (max-width: 700px) {
+  .slidev-layout table.vt { font-size: 18px; margin-top: 12px; }
+  .slidev-layout table.vt th,
+  .slidev-layout table.vt td { padding: 8px 8px 8px 0; }
+  .slidev-layout table.vt th.is-nieuw,
+  .slidev-layout table.vt td.is-nieuw { min-width: 0; }
+  .slidev-layout table.vt .vt-smal { white-space: normal; }
+}
 </style>

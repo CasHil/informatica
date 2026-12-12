@@ -21,7 +21,7 @@
  * - `beginBoven`: de pijl naar de begintoestand komt van boven in plaats van van links.
  * Het beeld hangt alleen af van de props, dus het werkt bij vooruit, terug en springen.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 
 interface Toestand { naam: string; x: number; y: number; eind?: boolean }
 interface Overgang { van: string; naar: string; symbolen: string; buig?: number; lus?: 'boven' | 'onder' }
@@ -48,6 +48,10 @@ const props = withDefaults(defineProps<{
 })
 
 const R = 32
+// Op de telefoon staat de tekening kleiner dan op de slide; de letters groeien mee zodat ze leesbaar blijven (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const schaal = computed(() => Math.min(1, (stageBreedte.value - 40) / props.breed))
+const tekstPx = (basis: number) => Math.max(basis, Math.ceil(16.5 / schaal.value))
 const uid = `at${Math.random().toString(36).slice(2, 8)}`
 
 const plek = computed(() => {
@@ -118,7 +122,7 @@ function klasse(t: Toestand) {
 </script>
 
 <template>
-  <svg class="at" :viewBox="`0 0 ${breed} ${hoog}`" :width="breed" role="img" aria-label="Eindige automaat">
+  <svg class="at" :viewBox="`0 0 ${breed} ${hoog}`" :width="breed" role="img" aria-label="Eindige automaat" :style="{ '--at-naam': tekstPx(22) + 'px', '--at-symbool': tekstPx(24) + 'px' }">
     <defs>
       <marker :id="`${uid}-n`" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse">
         <path d="M0,0 L10,5 L0,10 z" class="at-kop" />
@@ -150,7 +154,7 @@ function klasse(t: Toestand) {
 .at-kop.is-actief { fill: var(--c-forest); }
 .at-symbool {
   font-family: var(--f-mono);
-  font-size: 24px;
+  font-size: var(--at-symbool, 24px);
   font-weight: 700;
   fill: var(--c-forest);
   paint-order: stroke;
@@ -160,7 +164,7 @@ function klasse(t: Toestand) {
 }
 .at-ring { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; transition: fill 0.3s ease; }
 .at-binnen { fill: none; stroke: var(--c-forest); stroke-width: 2.5; }
-.at-naam { font-family: var(--f-sans); font-size: 22px; font-weight: 700; fill: var(--c-ink); }
+.at-naam { font-family: var(--f-sans); font-size: var(--at-naam, 22px); font-weight: 700; fill: var(--c-ink); }
 .at-toestand.is-markeer .at-ring { fill: var(--c-sunflower); }
 .at-toestand.is-nu .at-ring { fill: var(--c-forest); }
 .at-toestand.is-nu .at-binnen { stroke: var(--c-cream); }

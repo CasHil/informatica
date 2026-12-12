@@ -74,3 +74,11 @@ const kanten = computed(() => [
   max-width: none;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .vt { grid-template-columns: minmax(0, 1fr); }
+  .vt-code { font-size: 16px; overflow-x: auto; }
+  .vt-regel { width: max-content; min-width: 100%; box-sizing: border-box; }
+}
+</style>

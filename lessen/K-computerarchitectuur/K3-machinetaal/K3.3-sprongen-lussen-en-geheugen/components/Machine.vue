@@ -151,4 +151,13 @@ const zone = (i: number) => (i < lengte.value ? 'is-programma' : i >= 12 && i <=
 .km-chip.is-vrij { box-shadow: inset 0 0 0 2px var(--c-sage); }
 .km-chip.is-gegevens { background: var(--c-sage); }
 .km-legenda { margin-top: 2px; }
+@container dia (max-width: 700px) {
+  .km { width: 100%; }
+  .km-proc { flex-wrap: wrap; gap: 8px 14px; }
+  .km-breed { flex: 1 1 100%; }
+  .km-breed span.km-ir { flex: 1; min-width: 0; }
+  .km-rij { grid-template-columns: repeat(5, 1fr); gap: 4px; }
+  .km-cel small { font-size: 16px; }
+  .km-naam { font-size: 16px; }
+}
 </style>

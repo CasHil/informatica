@@ -193,6 +193,21 @@ const stapels = computed(() => {
 .sp-pijl { font-weight: 700; }
 .slidev-layout p.sp-zeg { font-size: var(--t-caption); color: var(--c-moss); margin: 10px 0 0; }
 
+@container dia (max-width: 700px) {
+  .sp-stapels, .slidev-layout .sp.is-groot .sp-stapels { flex-direction: column; gap: 14px; }
+  .sp-stapel { flex-direction: row; flex-wrap: wrap; gap: 10px 14px; }
+  .slidev-layout .sp.is-groot table.sp-tabel,
+  .slidev-layout .sp.is-groot table.sp-tabel th,
+  .slidev-layout .sp.is-groot table.sp-tabel td,
+  .slidev-layout .sp.is-groot .sp-stapels table.sp-tabel,
+  .slidev-layout .sp.is-groot .sp-stapels table.sp-tabel th,
+  .slidev-layout .sp.is-groot .sp-stapels table.sp-tabel td,
+  .sp-stapels table.sp-tabel, .sp-stapels table.sp-tabel th, .sp-stapels table.sp-tabel td { font-size: 16px; }
+  .slidev-layout .sp.is-groot table.sp-tabel caption { font-size: 18px; }
+  .slidev-layout table.sp-tabel th, .slidev-layout table.sp-tabel td,
+  .slidev-layout .sp.is-groot .sp-stapels table.sp-tabel th, .slidev-layout .sp.is-groot .sp-stapels table.sp-tabel td { padding: 3px 6px 3px 5px; white-space: normal; overflow-wrap: anywhere; }
+  .slidev-layout .sp.is-groot p.sp-zeg { font-size: 18px; }
+}
 .sp-fade-enter-active, .sp-fade-leave-active { transition: opacity 0.25s; }
 .sp-fade-enter-from, .sp-fade-leave-to { opacity: 0; }
 @media (prefers-reduced-motion: reduce) {

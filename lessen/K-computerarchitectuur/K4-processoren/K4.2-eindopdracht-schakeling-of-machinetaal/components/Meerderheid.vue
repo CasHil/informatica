@@ -84,4 +84,9 @@ const tabel = Array.from({ length: 8 }, (_, i) => {
 .mh-tabel tr { transition: opacity 0.3s ease, background-color 0.3s ease; }
 .mh-tabel tr.is-nu { background: var(--c-sunflower); }
 .mh-tabel tr.is-weg { color: #625F55; text-decoration: line-through; }
+@container dia (max-width: 700px) {
+  .mh { flex-direction: column; gap: 8px; }
+  .mh-svg { width: 100%; height: auto; }
+  .mh-svg text { font-size: 22px !important; }
+}
 </style>

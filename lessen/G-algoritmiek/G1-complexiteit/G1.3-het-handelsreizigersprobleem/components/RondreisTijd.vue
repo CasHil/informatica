@@ -73,4 +73,11 @@ const rijen = computed(() => NS.map((n, i) => {
 .rt-rij.is-lang .rt-tijd { color: var(--c-ink); background: var(--c-forest-deep); color: var(--c-cream); border-radius: var(--r-sm); padding: 2px 10px; width: fit-content; }
 .rt-rij.is-nu .rt-n { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 0 12px; width: fit-content; }
 .slidev-layout p.rt-leg { font-size: var(--t-caption); color: var(--c-moss); margin-top: 8px; }
+@container dia (max-width: 700px) {
+  .rt-rij { grid-template-columns: auto auto 1fr; column-gap: 14px; font-size: 18px; height: auto; min-height: 44px; padding: 4px 0; }
+  .rt-kop { font-size: 16px; min-height: 38px; }
+  .rt-rij.is-lang .rt-tijd { padding: 2px 6px; }
+  .rt-rij.is-nu .rt-n { padding: 0 6px; }
+  .slidev-layout p.rt-leg { font-size: 16px; }
+}
 </style>

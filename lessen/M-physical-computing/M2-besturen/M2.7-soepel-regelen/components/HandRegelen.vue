@@ -105,4 +105,11 @@ const lijn = computed(() => reeks.value.map((p, i) => `${i ? 'L' : 'M'}${X(p.m).
 .hr-vraag { font-size: 20px; margin: 0; }
 .hr-knoppen { display: flex; flex-wrap: wrap; gap: 8px; }
 .hr-score { font-size: 20px; font-weight: 700; margin: 0; background: var(--c-sunflower); padding: 4px 10px; border-radius: var(--r-sm); color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .hr { flex-direction: column; align-items: stretch; gap: 12px; }
+  .hr-links { width: auto; }
+  .hr-svg { width: 100%; }
+  .hr-as { font-size: 22px; }
+  .hr-knoppen .les-knop { min-height: 40px; }
+}
 </style>

@@ -171,4 +171,14 @@ function veranderd(id: string, i: number) {
   min-height: 40px;
 }
 .slidev-layout p.dl-zeg { grid-column: 1 / 3; font-size: var(--t-body); min-height: 2.6em; margin: 0; }
+@container dia (max-width: 700px) {
+  .dl { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .dl-code { font-size: 16px; overflow-x: auto; }
+  .slidev-layout p.dl-zeg { grid-column: 1; }
+  .dl-tags { flex-wrap: wrap; }
+  .dl-rij { flex-wrap: wrap; }
+  .dl-vars { flex-wrap: wrap; }
+  .dl-var small { font-size: 16px; }
+  .dl-uit { font-size: 16px; }
+}
 </style>

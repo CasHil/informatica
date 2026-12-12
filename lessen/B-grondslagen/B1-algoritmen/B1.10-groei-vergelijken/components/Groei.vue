@@ -5,7 +5,7 @@
  * inhaalt. 2ⁿ schiet bij n = 13,3 uit de grafiek. Het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 5` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -16,6 +16,12 @@ const B = 520
 const H = 270
 const XMAX = 20
 const YMAX = 10000
+// Smal scherm: de grafiek krimpt mee met het scherm en de letters groeien mee, zodat ze leesbaar blijven (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const links = computed(() => (stageBreedte.value < 700 ? 80 : 64))
+const totB = computed(() => B + links.value + 20)
+const wPx = computed(() => Math.min(totB.value, stageBreedte.value - 40))
+const tekstPx = computed(() => Math.max(18, Math.ceil(16.5 / (wPx.value / totB.value))))
 const x = (n: number) => (n / XMAX) * B
 const y = (v: number) => H - (Math.min(v, YMAX) / YMAX) * H
 
@@ -36,8 +42,8 @@ const ys = [0, 2500, 5000, 7500, 10000]
 
 <template>
   <div class="gr">
-    <svg :width="B + 84" :height="H + 78" class="gr-svg">
-      <g transform="translate(64, 20)">
+    <svg :width="wPx" :height="wPx * (H + 78) / totB" :viewBox="`0 0 ${totB} ${H + 78}`" class="gr-svg" :style="{ '--gr-as': tekstPx + 'px' }">
+      <g :transform="`translate(${links}, 20)`">
         <text x="-10" y="-8" class="gr-as" text-anchor="start">stappen</text>
         <line v-for="v in ys" :key="`h${v}`" :x1="0" :x2="B" :y1="y(v)" :y2="y(v)" class="gr-raster" />
         <text v-for="v in ys" :key="`ty${v}`" :x="-10" :y="y(v) + 6" class="gr-as" text-anchor="end">{{ v }}</text>
@@ -66,7 +72,7 @@ const ys = [0, 2500, 5000, 7500, 10000]
 <style>
 .gr { display: grid; grid-template-columns: 604px 1fr; gap: 16px; align-items: start; margin-top: 2px; }
 .gr-raster { stroke: var(--c-sage); stroke-width: 1; }
-.gr-as { font-size: 18px; fill: var(--c-moss); font-family: var(--f-sans); }
+.gr-as { font-size: var(--gr-as, 18px); fill: var(--c-moss); font-family: var(--f-sans); }
 .gr-lijn {
   fill: none;
   stroke-width: 4;
@@ -92,4 +98,7 @@ const ys = [0, 2500, 5000, 7500, 10000]
 .gr-kleur.is-derde { background: var(--c-forest); }
 .gr-kleur.is-exp { background: var(--c-sunflower); }
 .gr-legenda p.gr-noot { font-size: 20px; margin-top: 22px; }
+@container dia (max-width: 700px) {
+  .gr { grid-template-columns: 1fr; }
+}
 </style>

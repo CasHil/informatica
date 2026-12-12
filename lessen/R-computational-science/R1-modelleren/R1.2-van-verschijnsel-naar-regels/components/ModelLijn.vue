@@ -71,4 +71,12 @@ const fmt = (x: number) => x.toString().replace('.', ',')
 .ml-as { font-size: 15px; fill: var(--c-moss); font-family: var(--f-sans); }
 .ml-lijn { fill: none; stroke: var(--c-sunflower); stroke-width: 5; stroke-linejoin: round; }
 .ml-punt { fill: var(--c-forest); }
+@container dia (max-width: 700px) {
+.ml { grid-template-columns: 1fr; }
+.ml .les-knop { min-height: 36px; }
+.ml-as { font-size: 16px; }
+}
+@container dia (max-width: 700px) {
+.ml-as { font-size: 21px; }
+}
 </style>

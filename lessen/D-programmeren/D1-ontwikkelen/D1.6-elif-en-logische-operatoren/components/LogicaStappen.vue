@@ -176,4 +176,10 @@ const delen = computed(() => uitleg.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filte
 p.lg-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 p.lg-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (max-width: 600px) { .lg-nr { flex-basis: 56px; } .lg-code { font-size: 18px; } p.lg-tekst { font-size: 17px; } }
+
+@container dia (max-width: 700px) {
+  .lg-nr { flex-basis: 84px; font-size: 16px; }
+  .lg-code { font-size: 22px; }
+  p.lg-tekst { font-size: 20px; }
+}
 </style>

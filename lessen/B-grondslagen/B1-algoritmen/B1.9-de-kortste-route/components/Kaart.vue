@@ -16,7 +16,7 @@
  * Kaart 1: de kaart van de ontdekking. Kaart 2: voordoen. Kaart 3: begeleide inoefening.
  * Kaart 4: zelfstandig werken (7 knopen). Kaart 5: exit-ticket (4 knopen, van A naar D).
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 type Kant = [string, string, number]
@@ -55,6 +55,7 @@ const KAARTEN: Record<number, Kaart> = {
   },
 }
 
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const props = withDefaults(defineProps<{
   kaart?: number
   modus?: 'leeg' | 'gulzig' | 'dijkstra'
@@ -202,7 +203,7 @@ const breedte = computed(() => props.breed ?? (props.tabel ? 500 : 640))
 <template>
   <div class="kk" :class="{ 'heeft-tabel': tabel }">
     <div>
-      <svg :viewBox="`0 0 540 300`" class="kk-svg" :style="{ width: `${breedte}px` }">
+      <svg :viewBox="`0 0 540 300`" class="kk-svg" :style="{ width: `${Math.min(breedte, stageBreedte - 40)}px` }">
         <g v-for="([a, b, w], i) in kaart.kanten" :key="`k${i}`">
           <line
             :x1="kaart.knopen[a][0]" :y1="kaart.knopen[a][1]" :x2="kaart.knopen[b][0]" :y2="kaart.knopen[b][1]"
@@ -263,4 +264,11 @@ const breedte = computed(() => props.breed ?? (props.tabel ? 500 : 640))
 .kk-tabel td, .kk-tabel th { padding: 4px 22px 4px 0; font-variant-numeric: tabular-nums; }
 .kk-tabel tr.is-vast td { color: var(--c-forest); font-weight: 700; }
 .kk-tabel tr.is-huidig td { background: var(--c-sunflower); }
+@container dia (max-width: 700px) {
+  .kk.heeft-tabel { grid-template-columns: 1fr; }
+  .kk-gewicht, .kk-badgetekst { font-size: 21px; }
+  .kk-naam { font-size: 23px; }
+  .slidev-layout p.kk-zeg { font-size: 20px; }
+  .slidev-layout table.kk-tabel { font-size: 20px; }
+}
 </style>

@@ -118,4 +118,11 @@ onBeforeUnmount(() => { if (id) clearTimeout(id) })
 .vf-docent { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .vf-docent .les-knop { font-size: 18px; padding: 4px 10px; }
 .vf-docent .les-bijschrift { margin: 0; }
+@container dia (max-width: 700px) {
+  .vf-scherm { width: auto; padding: 14px 14px 8px; }
+  .vf-scherm label { grid-template-columns: 1fr; gap: 4px; }
+  .vf-scherm input { min-height: 38px; box-sizing: border-box; }
+  .vf-knop { min-height: 38px; }
+  .vf-docent .les-knop { min-height: 36px; font-size: 18px; }
+}
 </style>

@@ -202,4 +202,13 @@ onBeforeUnmount(() => clearTimeout(klok))
 }
 .galgje-stand { font-size: 20px; color: var(--c-ink); transition: opacity 0.3s ease; }
 .galgje-stand.is-uit { opacity: 0; }
+
+@container dia (max-width: 700px) {
+  .galgje-rij { gap: 5px; }
+  .galgje-vak { flex: 1 1 0; min-width: 0; max-width: 76px; width: auto; }
+  .galgje-teken { height: 64px; font-size: 36px; }
+  .galgje-letters { grid-template-columns: repeat(9, 1fr); max-width: 100%; }
+  .galgje-letter { height: 44px; min-width: 0; }
+  .galgje-onder { flex-wrap: wrap; gap: 10px 18px; }
+}
 </style>

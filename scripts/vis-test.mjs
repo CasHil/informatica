@@ -6,6 +6,9 @@
 //   node scripts/vis-test.mjs B1.3,D1.5
 //   node scripts/vis-test.mjs E1.2 --los Computer3D:4   one component of that lesson, without
 //                                                       verkennen.json (name:steps), for building one
+// Every page is also opened on a phone (375px wide, touch): the page must not scroll sideways,
+// the stage must stay at 70% scale or more (so the slide needs to fit in about 475px), and no text
+// may render smaller than 11px. --geen-telefoon skips this.
 // Several runs can go at once: each uses its own folder.
 import { createServer } from 'node:http'
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
@@ -53,7 +56,7 @@ for (const v of paginas) {
   const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen, onderschriften: v.onderschriften?.map(esc) }
   const p = join(site, 'vis', v.code, v.slug)
   mkdirSync(p, { recursive: true })
-  writeFileSync(join(p, 'index.html'), `<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${bundel.css.map((c) => `<link rel="stylesheet" href="${c}">`).join('')}<script type="module" src="${bundel.js}"></script><style>body{margin:0;padding:24px;background:#fbf7ec;font-family:system-ui}main{max-width:1000px;margin:0 auto}</style></head><body><main><h1>${v.titel}</h1><div id="verkenner"></div><script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script></main></body></html>`)
+  writeFileSync(join(p, 'index.html'), `<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${bundel.css.map((c) => `<link rel="stylesheet" href="${c}">`).join('')}<script type="module" src="${bundel.js}"></script><style>body{margin:0;padding:16px;background:#fbf7ec;font-family:system-ui}main{max-width:1000px;margin:0 auto}</style></head><body><main><h1>${v.titel}</h1><div id="verkenner"></div><script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script></main></body></html>`)
 }
 
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff' }
@@ -70,6 +73,67 @@ const browser = await chromium.launch()
 const CONTRAST = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'contrast.js'), 'utf8')
 const contrastFouten = async (pg, waar) => (await pg.evaluate(CONTRAST)).map((c) => `contrast ${c.ratio}:1, nodig ${c.nodig}:1 (${waar}): "${c.tekst}" ${c.fg} op ${c.bg}, ${c.px}px, in ${c.doel}`)
 let problemen = 0
+// On a phone: what sticks out of a narrow stage, the scale, and the smallest text.
+const TELEFOON = { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }
+const MIN_SCHAAL = 0.7, MIN_PX = 11
+const telefoonMeet = () => pg2.evaluate(([MIN_PX]) => {
+  const d = document.querySelector('.vk-dia'); if (!d) return null
+  const schaal = Number(d.dataset.schaal), breed = Number(d.dataset.breed)
+  const pagina = document.documentElement.scrollWidth - innerWidth
+  // smallest rendered text
+  let klein = null
+  for (const el of d.querySelectorAll('*')) {
+    if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue
+    if (el.closest('[data-bewust-slecht]')) continue // a bad design shown on purpose
+    const r = el.getBoundingClientRect(); if (!r.width || !r.height) continue
+    const st = getComputedStyle(el); if (st.visibility === 'hidden' || st.display === 'none' || Number(st.opacity) === 0) continue
+    let px = parseFloat(st.fontSize) * schaal
+    if (el instanceof SVGElement && el.getScreenCTM) { const m = el.getScreenCTM(); px = parseFloat(st.fontSize) * Math.hypot(m.a, m.b) }
+    if (px < MIN_PX && (!klein || px < klein.px)) klein = { px: +px.toFixed(1), tekst: el.textContent.trim().slice(0, 30), cls: `${el.tagName.toLowerCase()}.${String(el.className.baseVal ?? el.className).split(' ')[0]}` }
+  }
+  // what makes the stage wide: set it to 475px and list the outermost elements that stick out
+  const nu = d.style.width; d.style.width = '475px'
+  const dr = d.getBoundingClientRect(), grens = dr.left + (475 - 20) * schaal
+  const uit = []
+  const inSchuif = (el) => { for (let e = el.parentElement; e && e !== d; e = e.parentElement) if (/auto|scroll|hidden/.test(getComputedStyle(e).overflowX)) return true; return false }
+  for (const el of d.querySelectorAll('*')) {
+    const r = el.getBoundingClientRect()
+    if (r.width && r.right > grens + 1 && !inSchuif(el) && !(el.parentElement && el.parentElement !== d && el.parentElement.getBoundingClientRect().right > grens + 1)) uit.push(`${el.tagName.toLowerCase()}.${String(el.className.baseVal ?? el.className).split(' ')[0]} (${Math.round((r.right - dr.left) / schaal)}px)`)
+  }
+  d.style.width = nu
+  // touch targets: what you can click or tap must be 24 by 24px or more on the screen (WCAG 2.5.8)
+  const tik = []
+  for (const el of d.querySelectorAll('button, a[href], input, select, textarea, summary, [role=button], [role=slider], [tabindex]:not([tabindex="-1"])')) {
+    const r = el.getBoundingClientRect(); if (!r.width || !r.height || el.disabled || el.closest('[data-bewust-slecht]')) continue
+    // a tab stop that only makes a scroll panel reachable by keyboard is not something you tap
+    if (el.matches('[tabindex]:not(button, a, input, select, textarea, summary, [role])') && getComputedStyle(el).cursor !== 'pointer') continue
+    if (r.width < 24 || r.height < 24) tik.push(`${el.tagName.toLowerCase()}.${String(el.className.baseVal ?? el.className).split(' ')[0]} ${Math.round(r.width)}×${Math.round(r.height)}`)
+  }
+  return { schaal, breed, pagina, klein, uit: [...new Set(uit)].slice(0, 4), tik: [...new Set(tik)].slice(0, 4) }
+}, [MIN_PX])
+let pg2
+async function telefoon(v, naam) {
+  const ctx = await browser.newContext(TELEFOON)
+  pg2 = await ctx.newPage()
+  const uit = []
+  try {
+    await pg2.goto(`http://localhost:${port}/vis/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
+    await pg2.waitForTimeout(400)
+    // step 0, the --kiek steps, and the last step
+    const stappen = v.stappen ? [...new Set([0, ...kiek.filter((k) => k < v.stappen), v.stappen])].sort((x, y) => x - y) : [0]
+    let nu = 0
+    for (const s of stappen) {
+      if (s > nu) { for (let i = nu; i < s; i++) await pg2.keyboard.press('ArrowRight'); nu = s; await pg2.waitForTimeout(500) }
+      const m = await telefoonMeet(); if (!m) continue
+      if (m.pagina > 1) uit.push(`telefoon (stap ${s}): de pagina schuift ${m.pagina}px opzij`)
+      if (m.schaal < MIN_SCHAAL) uit.push(`telefoon (stap ${s}): dia moet ${m.breed}px breed, schaal ${m.schaal.toFixed(2)} (nodig ${MIN_SCHAAL}, dus hoogstens ~475px). Steekt uit bij 475px: ${m.uit.join(', ') || '?'}`)
+      if (m.tik.length) uit.push(`telefoon (stap ${s}): tikdoel kleiner dan 24×24px: ${m.tik.join(', ')}`)
+      if (m.klein) uit.push(`telefoon (stap ${s}): tekst ${m.klein.px}px (minstens ${MIN_PX}px): "${m.klein.tekst}" in ${m.klein.cls}`)
+      await pg2.screenshot({ path: join(shots, `${naam}_telefoon_${s}.png`), fullPage: true })
+    }
+  } finally { await ctx.close() }
+  return [...new Set(uit)]
+}
 for (const v of paginas) {
   // --stil: prefers-reduced-motion, so animations jump to their end state (handy for 3D screenshots).
   const pg = await browser.newPage({ viewport: { width: 1100, height: 900 }, reducedMotion: process.argv.includes('--stil') ? 'reduce' : 'no-preference' })
@@ -119,6 +183,9 @@ for (const v of paginas) {
     }
   } catch (e) {
     opmerkingen.push(`kon niet laden: ${e.message}`)
+  }
+  if (!process.argv.includes('--geen-telefoon')) {
+    try { opmerkingen.push(...await telefoon(v, naam)) } catch (e) { opmerkingen.push(`telefoon: kon niet laden: ${e.message}`) }
   }
   const alles = [...opmerkingen, ...fouten.filter((f) => !/favicon|Download the Vue Devtools|GL Driver Message|GPU stall/.test(f))]
   if (alles.length) problemen += 1

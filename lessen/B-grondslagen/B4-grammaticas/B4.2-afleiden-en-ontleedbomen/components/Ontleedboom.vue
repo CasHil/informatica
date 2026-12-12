@@ -13,7 +13,7 @@
  * - `afleiding`: toon de rijen met strings links van de boom (standaard ja).
  * - `alles`: toon altijd het eindresultaat (dan is geen `clicks:` nodig).
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Knoop { id: number; sym: string; nt: boolean; kids: Knoop[]; geboren: number; diepte: number; x: number; y: number; open: number }
@@ -66,13 +66,17 @@ const model = computed(() => {
   return { rijen, alle, lijnen, bladeren: blad, diepte }
 })
 
-const DX = 104
+// Smal scherm: smallere kolommen en een boom die precies op het scherm past; de letters groeien mee als hij toch krimpt (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageBreedte.value < 700)
+const DX = computed(() => (smal.value ? 56 : 104))
 const DY = 66
-const breedte = computed(() => Math.max(1, model.value.bladeren) * DX + 30)
+const breedte = computed(() => Math.max(1, model.value.bladeren) * DX.value + 30)
+const fs = computed(() => (smal.value ? Math.max(16, Math.ceil(16.5 / Math.min(1, (stageBreedte.value - 40) / breedte.value))) : 22))
 const hoogte = computed(() => (model.value.diepte + 1) * DY - 10)
-const px = (n: Knoop) => n.x * DX + DX / 2 + 15
+const px = (n: Knoop) => n.x * DX.value + DX.value / 2 + 15
 const py = (n: Knoop) => n.diepte * DY + 28
-const bw = (n: Knoop) => Math.max(34, n.sym.length * 15 + 18)
+const bw = (n: Knoop) => Math.max(34, n.sym.length * 15 * fs.value / 22 + 18)
 </script>
 
 <template>
@@ -97,7 +101,7 @@ const bw = (n: Knoop) => Math.max(34, n.sym.length * 15 + 18)
       v-if="boom"
       class="ob-boom"
       :viewBox="`0 0 ${breedte} ${hoogte}`"
-      :style="{ maxWidth: `${breedte}px` }"
+      :style="{ maxWidth: `${breedte}px`, '--ob-fs': `${fs}px` }"
     >
       <line
         v-for="(l, i) in model.lijnen"
@@ -151,6 +155,11 @@ const bw = (n: Knoop) => Math.max(34, n.sym.length * 15 + 18)
 .ob-knoop rect { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 2.5; }
 .ob-knoop.is-blad rect { fill: var(--c-sage); stroke: var(--c-sage); }
 .ob-knoop.is-open rect { fill: var(--c-sunflower); stroke: var(--c-sunflower); }
-.ob-knoop text { font-size: 22px; font-weight: 900; fill: var(--c-ink); font-family: var(--f-sans); }
+.ob-knoop text { font-size: var(--ob-fs, 22px); font-weight: 900; fill: var(--c-ink); font-family: var(--f-sans); }
 .ob-knoop.is-blad text { font-family: var(--f-mono); font-weight: 700; }
+@container dia (max-width: 700px) {
+  .ob { flex-direction: column; gap: 12px; align-items: stretch; }
+  .ob-rijen { min-width: 0; }
+  .ob-boom { overflow: visible; }
+}
 </style>

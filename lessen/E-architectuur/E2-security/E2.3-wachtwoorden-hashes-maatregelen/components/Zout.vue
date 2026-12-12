@@ -57,4 +57,14 @@ const zin = computed(() => [
 .slidev-layout p.zt-som { font-family: var(--f-mono); font-size: 22px; color: var(--c-moss); margin: 6px 0 0; opacity: 0; transition: opacity 0.4s ease; }
 .slidev-layout p.zt-som.is-aan { opacity: 1; }
 .slidev-layout p.zt-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 12px; }
+@container dia (max-width: 700px) {
+  .zt { width: 100%; }
+  .zt-kop { font-size: 18px; gap: 8px; }
+  .zt-rij { gap: 8px; }
+  .zt-kn, .zt-kz { width: 84px; }
+  .zt-n { width: 84px; font-size: 22px; }
+  .zt-z { width: 84px; font-size: 20px; }
+  .zt-h { font-size: 20px; }
+  .slidev-layout p.zt-som { font-size: 18px; }
+}
 </style>

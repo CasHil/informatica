@@ -138,4 +138,13 @@ const hotTekst = computed(() => '')  // de klas zegt waar de docent tikt: geen h
 .pt-pijl.is-zicht { opacity: 1; }
 .pt-rest { flex: 1; min-width: 0; }
 @media (prefers-reduced-motion: reduce) { .pt-tel, .pt-pijl, .pt-zin, .pt-niets { transition: none; } }
+@container dia (max-width: 700px) {
+.pt { flex-direction: column; gap: 14px; }
+.pt-blok pre { font-size: 16px; white-space: pre-wrap; overflow-wrap: anywhere; padding: 10px 12px; }
+.pt-groot pre { font-size: 16px; }
+.pt-knop { flex-direction: row; flex-wrap: wrap; gap: 10px; }
+.pt-tel.pt-klein { width: 160px; height: 330px; }
+.pt-pijl { font-size: 34px; }
+.pt-rest { flex: 1 1 100%; }
+}
 </style>

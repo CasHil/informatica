@@ -62,5 +62,9 @@ const kort = computed(() => waarden.value.length <= 20)
 .hg-punt { fill: var(--c-forest); }
 .hg-piek { fill: var(--c-sunflower); stroke: var(--c-forest); stroke-width: 2; }
 .slidev-layout p.hg-getallen { font-family: var(--f-mono); font-size: 20px; color: var(--c-moss); margin: 4px 0 0; min-height: 2.6em; max-width: 860px; }
+@container dia (max-width: 700px) {
+  .hg-svg { max-width: 100%; height: auto; }
+  .slidev-layout p.hg-getallen { font-size: 18px; max-width: 100%; }
+}
 @keyframes hg-teken { to { stroke-dashoffset: 0; } }
 </style>

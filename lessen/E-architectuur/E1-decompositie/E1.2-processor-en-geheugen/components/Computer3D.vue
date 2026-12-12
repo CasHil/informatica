@@ -62,6 +62,9 @@ const kies = (d: Deel) => { gekozen.value = gekozen.value === d ? null : d }
 
 const BREED = 880
 const HOOG = 400
+// Actual size of the canvas: 880 x 400 in the deck, the width of the stage on a phone.
+let W = BREED
+let H = HOOG
 const doek = ref<HTMLDivElement>()
 const labels = ref<Record<Deel, { x: number; y: number; zicht: boolean }>>({
   processor: { x: 0, y: 0, zicht: false },
@@ -92,14 +95,16 @@ onMounted(() => {
     return
   }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
-  renderer.setSize(BREED, HOOG)
+  const meet0 = () => { const w = Math.round(el.clientWidth) || BREED; const h = Math.round(el.clientHeight) || HOOG; return [w, h] }
+  ;[W, H] = meet0()
+  renderer.setSize(W, H)
   renderer.shadowMap.enabled = true
   renderer.shadowMap.type = THREE.PCFShadowMap
   renderer.outputColorSpace = THREE.SRGBColorSpace
   el.appendChild(renderer.domElement)
 
   const scene = new THREE.Scene()
-  const camera = new THREE.PerspectiveCamera(34, BREED / HOOG, 0.1, 100)
+  const camera = new THREE.PerspectiveCamera(34, W / H, 0.1, 100)
   camera.position.set(7.9, 10.6, 12.4)
   controls = new OrbitControls(camera, renderer.domElement)
   controls.target.set(0.2, 0, 0.6)
@@ -110,6 +115,23 @@ onMounted(() => {
   controls.maxPolarAngle = Math.PI * 0.47
   controls.enablePan = false
   controls.update()
+  // Keep the same horizontal view on a narrow canvas: widen the vertical field of view.
+  const pasAan = () => {
+    camera.aspect = W / H
+    const breed = Math.max(1, (BREED / HOOG) / camera.aspect)
+    camera.fov = (2 * Math.atan(Math.tan((34 * Math.PI) / 360) * breed) * 180) / Math.PI
+    camera.updateProjectionMatrix()
+  }
+  pasAan()
+  const ro = new ResizeObserver(() => {
+    const [w, h] = meet0()
+    if (w === W && h === H) return
+    W = w; H = h
+    renderer!.setSize(W, H)
+    pasAan()
+  })
+  ro.observe(el)
+  opruimen.push(() => ro.disconnect())
 
   // ---------- light ----------
   const hemi = new THREE.HemisphereLight(0xfff8e8, 0x1e3a2b, 1.1)
@@ -354,7 +376,7 @@ onMounted(() => {
     })
     for (const d of Object.keys(ankers) as Deel[]) {
       v.copy(ankers[d]).project(camera)
-      labels.value[d] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG, zicht: v.z < 1 }
+      labels.value[d] = { x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H, zicht: v.z < 1 }
     }
     renderer!.render(scene, camera)
   }
@@ -432,4 +454,15 @@ onBeforeUnmount(() => {
 .c3-knoppen .les-knop { min-width: 170px; }
 .slidev-layout p.c3-tekst, .slidev-layout p.c3-uitleg { margin: 0; font-size: 22px; line-height: 1.35; max-width: none; }
 .c3-uitleg em { font-style: normal; font-weight: 700; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .c3 { width: 100%; }
+  .c3-doek { width: 100%; height: 340px; }
+  .c3-doek canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; }
+  .c3-label b { font-size: 16px; padding: 2px 8px; }
+  .c3-ding, .c3-leeg { font-size: 16px; padding: 0 6px; }
+  .c3-hulp { font-size: 16px; left: 10px; right: 10px; bottom: 6px; line-height: 1.2; }
+  .c3-onder { flex-direction: column; gap: 12px; }
+  .c3-knoppen { flex-direction: row; flex-wrap: wrap; }
+  .c3-knoppen .les-knop { min-width: 0; padding: 10px 14px; }
+}
 </style>

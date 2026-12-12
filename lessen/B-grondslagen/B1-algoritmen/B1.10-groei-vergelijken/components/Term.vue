@@ -65,4 +65,9 @@ const rijen = ns.map((n) => {
 .tm-rij.is-nu .tm-v { background: var(--c-sunflower); border-radius: var(--r-sm); font-weight: 900; padding-left: 8px; }
 .tm .les-bijschrift { font-size: 22px; opacity: 0; transition: opacity 0.4s ease; }
 .tm .les-bijschrift.is-aan { opacity: 1; }
+@container dia (max-width: 700px) {
+  .slidev-layout table.tm-tabel { font-size: 18px; }
+  .tm-tabel th { font-size: 16px; padding-right: 8px; vertical-align: bottom; }
+  .tm-tabel td { padding-right: 8px; }
+}
 </style>

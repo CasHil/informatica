@@ -119,4 +119,17 @@ const codeRegels = computed(() => (props.code ?? '').split('\n'))
 .rm-tabel td { font-family: var(--f-mono); font-weight: 700; min-width: 70px; height: 34px; }
 .rm-tabel tbody tr td { color: transparent; transition: color 0.3s ease; }
 .rm-tabel tbody tr.is-aan td { color: var(--c-ink); }
+
+/* Telefoon: machine boven, tabel eronder; de doos wordt smaller. */
+@container dia (max-width: 700px) {
+  .rm { grid-template-columns: minmax(0, 1fr); gap: 24px; justify-items: center; }
+  .rm-machine { gap: 6px; }
+  .rm-label { font-size: 16px; }
+  .rm-getal { font-size: 28px; min-width: 60px; height: 56px; }
+  .rm-pijl { font-size: 28px; }
+  .rm-doos { width: 200px; height: 170px; }
+  .rm-doos.is-open { padding: 0 12px; }
+  .rm-vraag { font-size: 90px; }
+  .rm-code { font-size: 16px; }
+}
 </style>

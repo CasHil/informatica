@@ -57,4 +57,8 @@ const klasse = (d: number) => (d === 0 || d > k.value ? '' : `is-d${d}`) + (d ==
 .ld-rij.is-d3 .ld-adres, .ld-rij.is-d4 .ld-adres { color: var(--c-sage); }
 .ld-rij.is-nu { box-shadow: 0 0 0 4px var(--c-sunflower); }
 .slidev-layout p.ld-naam { font-size: var(--t-heading); font-weight: 700; color: var(--c-forest); margin-top: 14px; min-height: 1.4em; }
+@container dia (max-width: 700px) {
+  .ld { flex-direction: column; gap: 16px; width: 100%; }
+  .ld-kol, .ld-py { width: 100%; box-sizing: border-box; }
+}
 </style>

@@ -98,4 +98,9 @@ const zin = computed(() => {
 .band-rand-label { opacity: 0; transition: opacity 0.4s ease; fill: var(--c-moss); }
 .band-rand-label.is-aan { opacity: 1; }
 .slidev-layout p.band-zin { margin-top: 6px; font-size: var(--t-body); min-height: 1.4em; }
+@container dia (max-width: 700px) {
+.band-svg { width: 100%; height: auto; }
+.band-tik { font-size: 21px; }
+.band-label { font-size: 22px; }
+}
 </style>

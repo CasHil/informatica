@@ -68,4 +68,10 @@ const toonLabels = computed(() => !!props.labels && stap.value > props.vragen.le
 .gs-labels.is-open { opacity: 1; }
 .gs-label { font-size: 26px; font-weight: 900; color: var(--c-forest); }
 .gs-label.is-prog { background: var(--c-sunflower); color: var(--c-ink); border-radius: var(--r-sm); padding: 2px 12px; width: fit-content; }
+@container dia (max-width: 700px) {
+  .gs-kop, .gs-rij, .gs-labels { grid-template-columns: 1fr 1fr; column-gap: 10px; row-gap: 6px; }
+  .gs-jij { grid-column: 1 / -1; }
+  .gs-kop > span:first-child, .gs-labels > span:first-child { display: none; }
+  .gs-ant { padding: 8px 10px; }
+}
 </style>

@@ -79,4 +79,14 @@ const zinnen = [
 .ov-pijl { font-size: 18px; font-weight: 700; color: var(--c-moss); text-align: center; line-height: 1.2; }
 .ov-bestand { padding: 12px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 3px var(--c-forest); }
 .slidev-layout p.ov-zeg { grid-column: 1 / -1; font-size: 26px; line-height: 1.3; margin: 28px 0 0; max-width: none; min-height: 1.4em; }
+
+/* Telefoon: de drie kopieen boven het gedeelde bestand, pijl ertussen. */
+@container dia (max-width: 700px) {
+  .ov { grid-template-columns: minmax(0, 1fr); }
+  .ov-mensen { gap: 6px; }
+  .ov-rij { padding: 12px 4px; font-size: 16px; overflow-wrap: anywhere; }
+  .ov-pijl { white-space: normal; }
+  .ov-pijl::after { content: ''; }
+  .slidev-layout p.ov-zeg { margin-top: 12px; font-size: 22px; }
+}
 </style>

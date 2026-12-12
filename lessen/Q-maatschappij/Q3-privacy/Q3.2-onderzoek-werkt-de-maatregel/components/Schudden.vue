@@ -133,4 +133,15 @@ const meer = (n: number) => { gedeeld.aantal = Math.min(500, gedeeld.aantal + n)
 .sh-tekst { font-size: 22px; margin-top: 4px; line-height: 1.25; }
 .sh-tekst b { font-size: 28px; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .sh-balk i { transition: none; } }
+@container dia (max-width: 700px) {
+.sh { grid-template-columns: 1fr; gap: 18px; }
+.sh-knoppen { flex-wrap: wrap; }
+.sh-knoppen .les-knop { min-height: 36px; }
+.sh-rij input { min-height: 36px; }
+.sh-hist { gap: 3px; }
+.sh-kol { width: 37px; }
+.sh-kol i { width: 31px; }
+.sh-kol span { font-size: 16px; }
+.sh-as { font-size: 16px; }
+}
 </style>

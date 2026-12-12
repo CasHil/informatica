@@ -89,4 +89,9 @@ const nu = computed(() => stappen[klik.value])
 .st-kaart.is-goed { background: var(--c-sage); box-shadow: none; }
 .st-kaart.is-fout { background: var(--c-sunflower); box-shadow: none; }
 .slidev-layout p.st-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 10px; }
+@container dia (max-width: 700px) {
+  .st { grid-template-columns: 1fr; width: 100%; }
+  .st-kaart { min-height: 0; }
+  .slidev-layout p.st-zin { max-width: 100%; }
+}
 </style>

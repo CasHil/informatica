@@ -172,4 +172,13 @@ const tekst = computed(() => {
 .tg-toets { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; max-width: 520px; margin: 10px auto 0; font-size: 14px; }
 .tg-toets button { background: var(--c-forest, #1e3a2b); color: var(--c-cream, #f5efe0); }
 .tg-tekst { margin: 12px auto 0; max-width: 640px; font-size: 16px; line-height: 1.45; min-height: 5.8em; }
+@container dia (max-width: 700px) {
+  .tg-keuze span { font-size: 16px; width: 100%; }
+  .tg-keuze button, .tg-toets button { font-size: 16px; min-height: 36px; padding: 4px 14px; }
+  .tg-klein { font-size: 16px; }
+  .tg-status { font-size: 16px; }
+  .tg-toets { font-size: 16px; }
+  .tg-rij { flex-wrap: wrap; }
+  .tg-tekst { font-size: 17px; }
+}
 </style>

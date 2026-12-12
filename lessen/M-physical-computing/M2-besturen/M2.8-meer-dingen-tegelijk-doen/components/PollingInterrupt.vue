@@ -9,9 +9,11 @@
  *   <PollingInterrupt />      zet `clicks: 4` op de slide
  *   Props: pauze (seconden tussen twee keer kijken bij polling)
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const smal = computed(() => stageB.value < 700)
 const props = withDefaults(defineProps<{ pauze?: number; at?: number }>(), { pauze: 1, at: 1 })
 const { $clicks } = useSlideContext()
 const STAPPEN = 4
@@ -37,9 +39,19 @@ const polling = computed(() => DRUKKEN.map((d) => {
 const gemist = computed(() => polling.value.filter((p) => p.gezien === null).length)
 const fmt = (x: number) => new Intl.NumberFormat('nl-NL', { maximumFractionDigits: 2 }).format(x)
 
-const B = 860, L = 150, R = 14
-const X = (t: number) => L + (t / EIND) * (B - L - R)
-const RIJEN = { knop: 28, polling: 112, interrupt: 196 }
+// Narrow: the row labels go above their rows and the time axis fills the width.
+const B = computed(() => (smal.value ? Math.max(300, stageB.value - 40) : 860))
+const L = computed(() => (smal.value ? 8 : 150))
+const R = 14
+const X = (t: number) => L.value + (t / EIND) * (B.value - L.value - R)
+const RIJEN = computed(() => (smal.value ? { knop: 50, polling: 150, interrupt: 250 } : { knop: 28, polling: 112, interrupt: 196 }))
+const labelY = (rij: number) => (smal.value ? rij - 26 : rij + 28)
+const rasterTot = computed(() => (smal.value ? 300 : 232))
+const hoog = computed(() => (smal.value ? 356 : 280))
+const assenY = computed(() => (smal.value ? 326 : 256))
+const naamY = computed(() => (smal.value ? 350 : 276))
+const kant = (x: number) => (smal.value && x > B.value - 150 ? 'end' : 'start')
+const kantX = (x: number) => (kant(x) === 'end' ? x - 10 : x + 10)
 
 const tekst = computed(() => {
   const s = stap.value
@@ -57,17 +69,17 @@ const tekst = computed(() => {
 
 <template>
   <div class="pi">
-    <svg :viewBox="`0 0 ${B} 280`" class="pi-svg" role="img" aria-label="Tijdlijn: drukken op een knop, polling en interrupt">
+    <svg :viewBox="`0 0 ${B} ${hoog}`" class="pi-svg" role="img" aria-label="Tijdlijn: drukken op een knop, polling en interrupt">
       <g class="pi-as">
         <template v-for="s in EIND + 1" :key="s">
-          <line :x1="X(s - 1)" :x2="X(s - 1)" y1="8" y2="232" class="pi-raster" />
-          <text :x="X(s - 1)" y="256" text-anchor="middle">{{ s - 1 }}</text>
+          <line :x1="X(s - 1)" :x2="X(s - 1)" y1="8" :y2="rasterTot" class="pi-raster" />
+          <text :x="X(s - 1)" :y="assenY" text-anchor="middle">{{ s - 1 }}</text>
         </template>
-        <text :x="(L + B - R) / 2" y="276" text-anchor="middle">tijd in seconden</text>
+        <text :x="(L + B - R) / 2" :y="naamY" text-anchor="middle">tijd in seconden</text>
       </g>
-      <text x="8" :y="RIJEN.knop + 28" class="pi-rij">Knop</text>
-      <text x="8" :y="RIJEN.polling + 28" class="pi-rij">Polling</text>
-      <text x="8" :y="RIJEN.interrupt + 28" class="pi-rij">Interrupt</text>
+      <text x="8" :y="labelY(RIJEN.knop)" class="pi-rij">Knop</text>
+      <text x="8" :y="labelY(RIJEN.polling)" class="pi-rij">Polling</text>
+      <text x="8" :y="labelY(RIJEN.interrupt)" class="pi-rij">Interrupt</text>
       <line :x1="L" :x2="B - R" :y1="RIJEN.polling + 24" :y2="RIJEN.polling + 24" class="pi-lijn" />
       <line :x1="L" :x2="B - R" :y1="RIJEN.interrupt + 24" :y2="RIJEN.interrupt + 24" class="pi-lijn" />
       <rect v-for="(d, i) in DRUKKEN" :key="`d${i}`" :x="X(d.van)" :y="RIJEN.knop" :width="Math.max(5, X(d.tot) - X(d.van))" height="28" class="pi-druk" rx="3" />
@@ -83,7 +95,7 @@ const tekst = computed(() => {
           <template v-else>
             <line :x1="X(p.van)" :x2="X(p.gezien)" :y1="RIJEN.polling + 24" :y2="RIJEN.polling + 24" class="pi-laat" />
             <circle :cx="X(p.gezien)" :cy="RIJEN.polling + 24" r="7" class="pi-ok" />
-            <text :x="X(p.gezien) + 10" :y="RIJEN.polling - 2" class="pi-ok-tekst">gezien na {{ p.laat }} ms</text>
+            <text :x="kantX(X(p.gezien))" :y="RIJEN.polling - (smal ? 24 : 2)" :text-anchor="kant(X(p.gezien))" class="pi-ok-tekst">gezien na {{ p.laat }} ms</text>
           </template>
         </g>
       </template>
@@ -113,4 +125,8 @@ const tekst = computed(() => {
 .pi-ok-tekst { font-size: 15px; font-weight: 700; fill: #3f6a4b; }
 .pi-mis { font-size: 17px; font-weight: 800; fill: #a4262c; }
 .pi-tekst { margin: 6px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.3em; }
+@container dia (max-width: 700px) {
+  .pi-as text, .pi-nr, .pi-ok-tekst { font-size: 16px; }
+  .pi-tekst { font-size: 18px; min-height: 0; }
+}
 </style>

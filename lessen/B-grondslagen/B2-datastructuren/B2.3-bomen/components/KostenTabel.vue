@@ -30,7 +30,7 @@ function nu(r: number, c: number) { return stap.value === r * k.value + c + 1 }
 </script>
 
 <template>
-  <div class="kt" :style="{ gridTemplateColumns: `minmax(0, 1fr) repeat(${k}, ${breed}px)` }">
+  <div class="kt" :style="{ gridTemplateColumns: `minmax(0, 1fr) repeat(${k}, minmax(0, ${breed}px))` }">
     <div class="kt-kop" />
     <div v-for="c in kolommen" :key="c" class="kt-kop">{{ c }}</div>
     <template v-for="(r, i) in rijen" :key="i">
@@ -67,4 +67,10 @@ function nu(r: number, c: number) { return stap.value === r * k.value + c + 1 }
 .kt-cel.is-open .kt-vraag { opacity: 0; }
 .kt-cel.is-open b { opacity: 1; }
 .kt-cel.is-nu b { background: var(--c-sunflower); }
+@container dia (max-width: 700px) {
+  .kt { column-gap: 10px; row-gap: 10px; margin-top: 12px; }
+  .kt-kop { font-size: 18px; }
+  .kt-taak { font-size: 20px; }
+  .kt-cel b { font-size: 22px; }
+}
 </style>

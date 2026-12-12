@@ -10,7 +10,7 @@
  * `xor` en `gelijk`. Eigen netwerk: geef `lagen` (per laag een lijst neuronen met
  * gewichten `w` en bias `b`).
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Neuron { w: number[]; b: number }
@@ -69,9 +69,12 @@ const gedachte = computed(() => {
 
 // Tekenvlak.
 const kolommen = computed(() => net.value.length + 1)
-const W = computed(() => 150 + (kolommen.value - 1) * 230)
+// Smal scherm: de kolommen komen dichter bij elkaar, zodat de tekening niet kleiner hoeft.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const D = computed(() => (breedte.value < 700 ? Math.max(120, Math.min(230, (breedte.value - 24 - 150) / Math.max(1, kolommen.value - 1))) : 230))
+const W = computed(() => 150 + (kolommen.value - 1) * D.value)
 const H = 270
-const px = (kol: number) => 70 + kol * 230
+const px = (kol: number) => 70 + kol * D.value
 const aantalIn = computed(() => props.invoer.length)
 function py(kol: number, nr: number) {
   const n = kol === 0 ? aantalIn.value : net.value[kol - 1].length
@@ -142,4 +145,8 @@ const lijnen = computed(() => {
 .ns-naam { font-size: 18px; font-weight: 700; fill: var(--c-forest); font-family: var(--f-sans); }
 .ns-bias { font-size: 17px; fill: var(--c-moss); font-family: var(--f-sans); }
 .slidev-layout p.ns-gedachte { font-size: 23px; min-height: 2.6em; margin: 4px 0 0; max-width: 848px; }
+@container dia (max-width: 700px) {
+  .ns-bias { font-size: 18px; }
+  .slidev-layout p.ns-gedachte { font-size: 22px; }
+}
 </style>

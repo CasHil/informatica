@@ -101,6 +101,7 @@ const wis = () => { toon.value = alle(); crit.value = Object.fromEntries(kolomme
 <template>
   <div class="qbe">
     <div class="qbe-boven">
+      <div class="qbe-schuif">
       <table class="qbe-tabel">
         <thead>
           <tr>
@@ -127,6 +128,7 @@ const wis = () => { toon.value = alle(); crit.value = Object.fromEntries(kolomme
           </tr>
         </tbody>
       </table>
+      </div>
 
       <div class="qbe-rechts">
         <p class="qbe-label">De SQL die erbij hoort</p>
@@ -164,4 +166,15 @@ const wis = () => { toon.value = alle(); crit.value = Object.fromEntries(kolomme
 .qbe-regel { white-space: pre; overflow-wrap: anywhere; }
 .slidev-layout p.qbe-aantal { font-size: 16px; margin: 8px 0 6px; color: var(--c-forest); }
 .slidev-layout p.qbe-zeg { font-size: 16px; margin: 10px 0 0; line-height: 1.3; min-height: 3.6em; }
+@container dia (max-width: 700px) {
+  .qbe-boven { flex-direction: column; gap: 12px; }
+  .qbe-schuif { max-width: 100%; overflow-x: auto; }
+  .slidev-layout table.qbe-tabel thead th { font-size: 16px; }
+  .slidev-layout table.qbe-tabel th.qbe-kop { font-size: 16px; }
+  .qbe-vak { font-size: 16px; height: 34px; box-sizing: border-box; }
+  .qbe-tabel input[type="checkbox"] { width: 34px; height: 34px; }
+  .slidev-layout p.qbe-label { font-size: 16px; }
+  .qbe-rechts { flex: none; width: 100%; }
+  .qbe-rechts .les-knop { min-height: 34px; }
+}
 </style>

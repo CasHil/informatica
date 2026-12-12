@@ -110,4 +110,9 @@ const rijen = ['00', '01', '10', '11']
 .kr-log table { font-size: 22px; }
 .kr-log th, .kr-log td { text-align: center !important; padding: 2px 14px !important; }
 .kr-uit { font-weight: 700; color: var(--c-forest); }
+@container dia (max-width: 700px) {
+  .kr { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .kr svg { width: 100%; height: auto; }
+  .kr-log .les-knop { min-height: 36px; }
+}
 </style>

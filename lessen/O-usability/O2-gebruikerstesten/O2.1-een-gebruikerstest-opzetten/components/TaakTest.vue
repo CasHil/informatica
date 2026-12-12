@@ -73,4 +73,9 @@ const telling = computed(() => (stap.value ? uitkomst[stap.value - 1].filter((u)
 .tt-tester em { font-style: normal; color: #444; }
 .tt-tester.is-ok { background: var(--c-sage); }
 .tt-uit { font-size: 34px; font-weight: 900; color: var(--c-forest); margin: 16px 0 0; }
+@container dia (max-width: 700px) {
+  .tt { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .tt-taak { font-size: 22px; }
+  .tt-uit { font-size: 30px; }
+}
 </style>

@@ -86,4 +86,10 @@ const zijAutos = computed(() => Array.from({ length: zij.value }, (_, i) => i))
 .sv-verlies i, .sv-verlies b { color: var(--c-ink); }
 @keyframes sv-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .sv-balans { animation: none; } }
+@container dia (max-width: 700px) {
+.sv-uitleg { flex-wrap: wrap; gap: 8px 22px; }
+.sv-regel { flex: 1 1 100%; }
+.sv-rij { grid-template-columns: 1fr auto; row-gap: 2px; }
+.sv-rij b { grid-column: 1 / -1; }
+}
 </style>

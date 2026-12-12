@@ -10,7 +10,7 @@
  *   <AnaloogNaarDigitaal />      zet `clicks: 5` op de slide
  *   Props: bits (10 is standaard), monsters (aantal metingen), zoom (welke meting in de uitvergroting)
  */
-import { computed, ref } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ bits?: number; monsters?: number; zoom?: number; at?: number }>(),
@@ -29,10 +29,15 @@ const signaal = (t: number) => 2.5 + 1.7 * Math.sin(2 * Math.PI * (t * 1.15 + 0.
 const code = (v: number) => Math.round((v / VMAX) * MAXC.value)
 const spanning = (c: number) => (c / MAXC.value) * VMAX
 
-const B = 540, H = 300, L = 46, T = 14, R = 12, ONDER = 28
-const X = (t: number) => L + t * (B - L - R)
+// Stage width on /vis/ (960 in the deck). Narrow: the chart fills the width and the zoom box goes under it.
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageBreedte.value < 700)
+const B = computed(() => (smal.value ? Math.max(300, stageBreedte.value - 40) : 540))
+const H = 300, L = 46, T = 14, R = 12, ONDER = 28
+const ZH = computed(() => (smal.value ? 230 : H))
+const X = (t: number) => L + t * (B.value - L - R)
 const Y = (v: number) => T + (1 - v / VMAX) * (H - T - ONDER)
-const lijn = Array.from({ length: 121 }, (_, i) => `${i ? 'L' : 'M'}${X(i / 120).toFixed(1)},${Y(signaal(i / 120)).toFixed(1)}`).join(' ')
+const lijn = computed(() => Array.from({ length: 121 }, (_, i) => `${i ? 'L' : 'M'}${X(i / 120).toFixed(1)},${Y(signaal(i / 120)).toFixed(1)}`).join(' '))
 
 const monsters = computed(() => Array.from({ length: props.monsters }, (_, i) => {
   const t = (i + 0.5) / props.monsters
@@ -52,12 +57,16 @@ const stapMV = computed(() => (VMAX / MAXC.value) * 1000)
 const zm = computed(() => monsters.value[Math.min(props.zoom, props.monsters - 1)])
 
 // De uitvergroting rechts: drie niveaus rond de gemeten waarde.
-const ZB = 250
+const ZB = computed(() => (smal.value ? B.value : 250))
+const vbB = computed(() => (smal.value ? B.value : B.value + 20 + ZB.value))
+const vbH = computed(() => (smal.value && stap.value === 3 ? H + 10 + ZH.value : H))
+const zoomXY = computed(() => (smal.value ? `translate(0 ${H + 10})` : `translate(${B.value + 20} 0)`))
 const zoomRij = computed(() => {
   const c = zm.value.c
   const lijst = [c + 1, c, c - 1]
   const lo = spanning(c - 1.4), hi = spanning(c + 1.4)
-  const y = (v: number) => 24 + (1 - (v - lo) / (hi - lo)) * (H - 24 - 40)
+  const top = smal.value ? 54 : 24
+  const y = (v: number) => top + (1 - (v - lo) / (hi - lo)) * (ZH.value - top - 40)
   return { lijst, y, lo, hi }
 })
 
@@ -79,7 +88,7 @@ const tekst = computed(() => {
       <span>Omzetter met</span>
       <button v-for="b in [3, 10]" :key="b" :class="{ 'is-gekozen': bits === b }" @click="gekozen = b">{{ b }} bits ({{ 2 ** b }} niveaus)</button>
     </div>
-    <svg :viewBox="`0 0 ${B + 20 + ZB} ${H}`" class="ad-svg" role="img" aria-label="Sensorsignaal en de afgeronde metingen">
+    <svg :viewBox="`0 0 ${vbB} ${vbH}`" class="ad-svg" role="img" aria-label="Sensorsignaal en de afgeronde metingen">
       <!-- assen -->
       <g class="ad-as">
         <template v-for="v in [0, 1, 2, 3, 4, 5]" :key="v">
@@ -103,8 +112,8 @@ const tekst = computed(() => {
         <circle v-for="m in monsters" :key="`r${m.i}`" :cx="X(m.t)" :cy="Y(m.vr)" r="5.5" class="ad-rond" :class="{ 'is-zoom': stap === 3 && m.i === zm.i }" />
       </template>
       <!-- uitvergroting -->
-      <g v-if="stap === 3" :transform="`translate(${B + 20} 0)`">
-        <rect x="0" y="6" :width="ZB" :height="H - 12" class="ad-zoomkader" rx="8" />
+      <g v-if="stap === 3" :transform="zoomXY">
+        <rect x="0" y="6" :width="ZB" :height="ZH - 12" class="ad-zoomkader" rx="8" />
         <text x="12" y="28" class="ad-zoomtitel">uitvergroot: meting {{ zm.i + 1 }}</text>
         <g v-for="c in zoomRij.lijst" :key="c">
           <line x1="12" :x2="ZB - 12" :y1="zoomRij.y(spanning(c))" :y2="zoomRij.y(spanning(c))" class="ad-zoomniveau" :class="{ 'is-gekozen': c === zm.c }" />
@@ -150,4 +159,10 @@ const tekst = computed(() => {
 .ad-rij { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .ad-rij span { font-family: var(--f-mono); font-size: 18px; font-weight: 700; background: var(--c-forest); color: var(--c-cream); border-radius: 6px; padding: 3px 9px; }
 .ad-tekst { margin: 10px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.3em; }
+@container dia (max-width: 700px) {
+  .ad-keuze { flex-wrap: wrap; }
+  .ad-keuze button { padding: 8px 14px; min-height: 34px; }
+  .ad-as text, .ad-zoomtitel, .ad-zoomtekst { font-size: 16px; }
+  .ad-tekst { font-size: 18px; min-height: 0; }
+}
 </style>

@@ -201,4 +201,11 @@ onBeforeUnmount(() => clearTimeout(timer))
   gap: 10px;
   margin-top: 18px;
 }
+@container dia (max-width: 700px) {
+  .rivier-beeld { grid-template-columns: 100px 1fr 100px; }
+  .rivier-boot { left: 8px; gap: 8px; padding: 10px; }
+  .rivier-boot.is-rechts { left: calc(100% - 8px - 188px); }
+  .rivier-ding, .rivier-plek { width: 80px; }
+  .rivier-knoppen { flex-wrap: wrap; }
+}
 </style>

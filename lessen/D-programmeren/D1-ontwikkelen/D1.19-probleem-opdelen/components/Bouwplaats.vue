@@ -142,4 +142,10 @@ const scherm = computed<Scherm>(() => [
 .bp-lijf { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-top: 8px; }
 .bp-mono { font-family: var(--f-mono); font-size: 16px; }
 .bp-label { font-size: 17px; font-weight: 700; margin-left: auto; }
+@container dia (max-width: 700px) {
+  .bp { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .bp-code { overflow-x: auto; }
+  .bp-scherm { overflow-x: auto; }
+  .bp-titel { font-size: 18px; }
+}
 </style>

@@ -131,4 +131,9 @@ const tekst = computed(() => {
 .tb-ongelijk { color: #d62828; }
 .tb-tekst { margin: 10px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .tb-bits { font-size: 15px; letter-spacing: 0; } .tb-lab { min-width: 0; } .tb-tekst { font-size: 17px; } .tb-tabel td { min-width: 60px; } }
+@container dia (max-width: 700px) {
+.tb-bits { font-size: 16px; }
+.tb-tabel th { font-size: 16px; }
+.tb-tekst { font-size: 18px; }
+}
 </style>

@@ -27,7 +27,7 @@ defineProps<{ beter?: boolean }>()
     <div class="ww-levering">Levering in 3 tot 5 dagen</div>
     <div class="ww-knop">In winkelmand</div>
     <div class="ww-link">Meer foto's</div>
-    <div class="ww-klein">Retour binnen 30 dagen</div>
+    <div class="ww-klein" data-bewust-slecht>Retour binnen 30 dagen</div><!-- klein met opzet: de les laat zien dat niemand dit leest -->
   </div>
 </template>
 
@@ -54,4 +54,24 @@ defineProps<{ beter?: boolean }>()
 .ww.is-beter .ww-knop { top: 214px; width: 270px; height: 54px; padding: 0; line-height: 54px; text-align: center; text-decoration: none; font-size: 24px; font-weight: 800; background: var(--c-sunflower); color: var(--c-ink); }
 .ww.is-beter .ww-link { top: 286px; font-size: 15px; }
 .ww.is-beter .ww-klein { top: 312px; font-size: 12px; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .ww { width: 100%; height: 345px; }
+  .ww-balk { width: 100%; }
+  .ww-balk .ww-nav { top: 8px; font-size: 16px; }
+  .ww-foto { left: 12px; top: 92px; width: 160px; height: 121px; }
+  .ww-foto svg { width: 100%; height: 100%; }
+  .ww-titel, .ww-prijs, .ww-levering, .ww-knop, .ww-link, .ww-klein { left: 184px; font-size: 18px; }
+  .ww-titel { top: 92px; }
+  .ww-prijs { top: 128px; }
+  .ww-levering { top: 164px; }
+  .ww-knop { top: 200px; }
+  .ww-link { top: 242px; }
+  .ww-klein { top: 278px; }
+  .ww.is-beter .ww-titel { left: 12px; top: 44px; font-size: 32px; }
+  .ww.is-beter .ww-prijs { left: 184px; top: 100px; font-size: 30px; }
+  .ww.is-beter .ww-levering { left: 184px; top: 150px; font-size: 18px; }
+  .ww.is-beter .ww-knop { left: 12px; top: 224px; width: 411px; height: 54px; font-size: 24px; }
+  .ww.is-beter .ww-link { left: 12px; top: 288px; font-size: 16px; }
+  .ww.is-beter .ww-klein { left: 12px; top: 316px; font-size: 12px; }
+}
 </style>

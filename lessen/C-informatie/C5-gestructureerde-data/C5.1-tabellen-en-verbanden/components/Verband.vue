@@ -95,4 +95,11 @@ const isGetal = (v: Cel) => typeof v === 'number' || /^-?\d+(\.\d+)?$/.test(Stri
 .slidev-layout .vb tr td.is-sleutel { background: var(--c-forest); color: var(--c-cream); }
 .slidev-layout .vb th.is-sleutel { background: var(--c-sage); }
 .slidev-layout p.vb-zeg { font-size: 22px; font-weight: 700; color: var(--c-forest); margin: 16px 0 0; min-height: 30px; }
+@container dia (max-width: 700px) {
+  .vb-rij { flex-direction: column; gap: 12px; max-width: 100%; }
+  .vb-tabel { max-width: 100%; overflow-x: auto; }
+  .slidev-layout .vb th { font-size: 16px; }
+  .slidev-layout p.vb-naam span { font-size: 16px; }
+  .slidev-layout p.vb-zeg { font-size: 20px; }
+}
 </style>

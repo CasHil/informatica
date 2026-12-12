@@ -109,4 +109,12 @@ const volgende = computed(() => props.berichten[zichtbaar.value]?.van ?? null)
 }
 .gs-rij.is-nu .gs-tekst { background: var(--c-sunflower); }
 .gs-rij.is-fout .gs-tekst { background: var(--c-sunflower); box-shadow: inset 0 0 0 2px var(--c-ink); }
+@container dia (max-width: 700px) {
+  .gs { width: 100%; }
+  .gs-kop { margin-left: 24px; margin-right: 24px; }
+  .gs-rij { height: auto; min-height: 46px; }
+  .gs-nr { width: 24px; font-size: 16px; }
+  .gs-pijl { margin-left: calc(25% - 24px); height: auto; min-height: 40px; }
+  .gs-tekst { font-size: 16px; white-space: normal; overflow-wrap: anywhere; line-height: 1.15; text-align: center; }
+}
 </style>

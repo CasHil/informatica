@@ -59,4 +59,10 @@ const rij = (i: number) => (props.modus === 'voordoen' ? stap.value >= i : stap.
 .er-vak b { font-size: 34px; font-weight: 900; }
 .er-vak.is-kies { background: var(--c-sunflower); border-color: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .er-rij, .er-vak { transition: none; } }
+@container dia (max-width: 700px) {
+  .slidev-layout p.er-tekst { font-size: 24px; min-height: 120px; }
+  .er-rij { grid-template-columns: 150px 1fr; font-size: 22px; }
+  .er-schaal { flex-wrap: wrap; }
+  .er-vak { width: calc(50% - 6px); box-sizing: border-box; }
+}
 </style>

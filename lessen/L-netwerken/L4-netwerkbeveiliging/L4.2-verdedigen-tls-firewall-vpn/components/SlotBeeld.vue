@@ -43,4 +43,8 @@ const regels = [
 .slidev-layout ol.sb-lijst > li.is-nu { background: var(--c-sage); }
 .slidev-layout ol.sb-lijst > li.is-niet.is-nu { background: var(--c-sunflower); }
 @media (prefers-reduced-motion: reduce) { .slidev-layout ol.sb-lijst > li { transition: none; } }
+@container dia (max-width: 700px) {
+  .sb-balk { width: 100%; box-sizing: border-box; padding: 10px 14px; }
+  .sb-adres { overflow-wrap: anywhere; }
+}
 </style>

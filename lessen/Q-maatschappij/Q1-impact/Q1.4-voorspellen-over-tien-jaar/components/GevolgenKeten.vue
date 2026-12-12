@@ -138,4 +138,13 @@ const nieuw = (i: number) => (props.modus === 'bouw' ? klik.value === i : klik.v
 @media (prefers-reduced-motion: reduce) {
   .gk-knoop { transition: none; }
 }
+@container dia (max-width: 700px) {
+.gk { column-gap: 30px; height: auto; min-height: 360px; }
+.gk-kop { text-transform: none; letter-spacing: 0; }
+.gk-knoop { padding: 8px; }
+.gk-knoop.gk-k1::before, .gk-knoop.gk-k2::before { left: -24px; font-size: 22px; }
+.gk-tekst { font-size: 17px; }
+.gk-aanname { font-size: 16px; }
+.gk-chip { font-size: 16px; padding: 1px 6px; }
+}
 </style>

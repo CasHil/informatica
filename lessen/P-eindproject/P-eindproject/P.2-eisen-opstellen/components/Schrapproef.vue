@@ -103,4 +103,11 @@ const zin = computed(() =>
   color: var(--c-forest);
   font-weight: 700;
 }
+
+/* Telefoon: wens op een eigen regel, daaronder uitkomst en naam. */
+@container dia (max-width: 700px) {
+  .sp-rij { grid-template-columns: minmax(0, 1fr) auto; height: auto; row-gap: 2px; margin-bottom: 8px; }
+  .sp-wens { grid-column: 1 / -1; white-space: normal; }
+  .sp-uit { white-space: normal; justify-self: start; }
+}
 </style>

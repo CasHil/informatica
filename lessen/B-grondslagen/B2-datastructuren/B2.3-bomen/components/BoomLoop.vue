@@ -7,7 +7,7 @@
  *
  *   <BoomLoop />        zet `clicks: 15` op de slide (met de standaardboom van acht getallen)
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ invoeg?: number[]; at?: number }>(), {
@@ -78,9 +78,12 @@ const aantal = computed(() => stappen.value.length - 1)
 const stap = computed(() => Math.min(aantal.value, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 const s = computed(() => stappen.value[stap.value])
 
-const BREED = 880
+// Smal scherm: de tekening is zo breed als het scherm (schaal 1) en de knopen worden smaller (op 960 breed: de oude maten).
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const BREED = computed(() => Math.min(880, stageBreedte.value - 40))
 const HOOG = 230
-const dx = computed(() => BREED / boom.value.alle.length)
+const dx = computed(() => BREED.value / boom.value.alle.length)
+const straal = computed(() => Math.min(22, Math.floor(dx.value / 2) - 2))
 const px = (k: Knoop) => (k.pos + 0.5) * dx.value
 const py = (k: Knoop) => 28 + k.diep * 52
 const kanten = computed(() => boom.value.alle.flatMap(k => [k.l, k.r].filter(Boolean).map(c => ({ van: k, naar: c as Knoop }))))
@@ -89,10 +92,10 @@ const toestand = (k: Knoop) => (k.w === s.value.knoop ? 'is-nu' : s.value.bezoch
 
 <template>
   <div class="bl">
-    <svg :viewBox="`0 0 ${BREED} ${HOOG}`" class="bl-svg" role="img" aria-label="Zoekboom die in volgorde wordt doorlopen">
+    <svg :viewBox="`0 0 ${BREED} ${HOOG}`" class="bl-svg" :style="{ '--bl-fs': BREED < 880 ? '16px' : '19px' }" role="img" aria-label="Zoekboom die in volgorde wordt doorlopen">
       <line v-for="(e, i) in kanten" :key="i" :x1="px(e.van)" :y1="py(e.van)" :x2="px(e.naar)" :y2="py(e.naar)" class="bl-kant" />
       <g v-for="k in boom.alle" :key="k.w" :class="['bl-knoop', toestand(k)]">
-        <circle :cx="px(k)" :cy="py(k)" r="22" />
+        <circle :cx="px(k)" :cy="py(k)" :r="straal" />
         <text :x="px(k)" :y="py(k) + 6" text-anchor="middle">{{ k.w }}</text>
       </g>
       <g class="bl-wijzer" :style="{ transform: `translate(${px(boom.alle.find(k => k.w === s.knoop)!)}px, ${py(boom.alle.find(k => k.w === s.knoop)!) - 40}px)` }">
@@ -113,7 +116,7 @@ const toestand = (k: Knoop) => (k.w === s.value.knoop ? 'is-nu' : s.value.bezoch
 .bl-svg { width: 100%; height: auto; display: block; }
 .bl-kant { stroke: rgb(27 31 28 / 0.35); stroke-width: 2.5; }
 .bl-knoop circle { fill: #f5efe0; stroke: #1e3a2b; stroke-width: 2.5; transition: fill 300ms ease; }
-.bl-knoop text { font-size: 19px; font-weight: 800; fill: #1b1f1c; }
+.bl-knoop text { font-size: var(--bl-fs, 19px); font-weight: 800; fill: #1b1f1c; }
 .bl-knoop.is-wacht circle { fill: #b8cfb0; stroke-dasharray: 5 4; }
 .bl-knoop.is-klaar circle { fill: #3f6a4b; }
 .bl-knoop.is-klaar text { fill: #f5efe0; }

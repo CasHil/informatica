@@ -271,4 +271,10 @@ const zegStukken = computed(() => beeld.value.zeg.split('`').map((t, i) => ({ t,
 @media (max-width: 720px) {
   .dv { grid-template-columns: 1fr; }
 }
+@container dia (max-width: 700px) {
+  .dv { grid-template-columns: 1fr; }
+  .dv-flow { max-height: none; }
+  .dv-knoop text, .dv-ja { font-size: 12px; }
+  .dv-pseudo { font-size: 16px; overflow-x: auto; }
+}
 </style>

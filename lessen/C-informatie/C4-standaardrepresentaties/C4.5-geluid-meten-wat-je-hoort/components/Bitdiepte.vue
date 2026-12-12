@@ -68,4 +68,9 @@ const punten = computed(() => (n.value ? Array.from({ length: 33 }, (_, t) => ({
 .bd-punt { fill: var(--c-sunflower); stroke: var(--c-forest); stroke-width: 2; }
 .slidev-layout p.bd-groot { font-size: 72px; font-weight: 900; line-height: 1; margin: 0 0 8px; color: var(--c-forest); }
 .bd-rechts .les-bijschrift { font-size: 26px; color: var(--c-ink); margin: 0; }
+@container dia (max-width: 700px) {
+  .bd { flex-direction: column; align-items: stretch; gap: 10px; }
+  .bd-svg { width: 100%; height: auto; aspect-ratio: 640 / 320; }
+  .slidev-layout p.bd-groot { font-size: 56px; }
+}
 </style>

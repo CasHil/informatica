@@ -16,7 +16,7 @@
  *
  * Zet `clicks:` op de slide gelijk aan het hoogste kliknummer dat iets verandert.
  */
-import { computed, ref, watch } from 'vue'
+import { computed, inject, ref, watch, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 interface Poort {
@@ -55,6 +55,16 @@ const props = withDefaults(defineProps<{
   iy?: number[]
 }>(), { eigen: false, vanaf: 0, breed: 840, hoog: 300 })
 
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+// Smal scherm: de poorten schuiven horizontaal naar elkaar toe (ze houden hun grootte), zodat de tekst leesbaar blijft.
+const maxX = computed(() => Math.max(1, ...props.poorten.map(p => p.x)))
+const rechts = computed(() => 84 + 60 + 26 + Math.max(0, ...props.uitgangen.map(u => u.naam.length)) * 11 + 10)
+const fx = computed(() => (smal.value ? Math.min(1, Math.max(0.35, (breedte.value - 20 - rechts.value) / maxX.value)) : 1))
+const vb = computed(() => (smal.value ? Math.min(props.breed, Math.ceil(maxX.value * fx.value + rechts.value)) : props.breed))
+const px = (p: Poort) => p.x * fx.value
+const naamRegels = (n: string) => { const i = n.indexOf(' '); return i < 0 ? [n, ''] : [n.slice(0, i), n.slice(i + 1)] }
+const kb = (k: Kader) => (smal.value ? (k.b - 84) * fx.value + 84 : k.b)
 const { $clicks } = useSlideContext()
 const klik = computed(() => $clicks.value ?? 0)
 const lengte = computed(() => (props.gebeurtenissen ?? props.reeks ?? []).length)
@@ -125,13 +135,13 @@ function uitPunt(naam: string): [number, number] {
   if (i >= 0) return [48, inY.value[i]]
   const p = poortVan.value[naam]
   const m = maat(p)
-  return [p.x + m.w, p.y + m.h / 2]
+  return [px(p) + m.w, p.y + m.h / 2]
 }
 /** Waar de draad de poort raakt: bij OR, XOR en NOR ligt de gebogen rug een paar punten naar rechts. */
 const rugX = (p: Poort) => (p.type === 'AND' || p.type === 'NOT' ? 0 : p.type === 'XOR' ? 5 : 7)
 function inPunt(p: Poort, i: number): [number, number] {
   const m = maat(p)
-  return [p.x + rugX(p), p.y + (m.h * (i + 1)) / (p.in.length + 1)]
+  return [px(p) + rugX(p), p.y + (m.h * (i + 1)) / (p.in.length + 1)]
 }
 
 /** De vorm van de poort zoals in K2.1: rechte rug voor AND, gebogen rug voor OR, rondje voor NOR en NOT. De naam staat erin. */
@@ -191,25 +201,29 @@ const onderschrift = computed(() => props.tekst?.[Math.min(klik.value, (props.te
 
 <template>
   <div class="schk">
-    <svg :viewBox="`0 0 ${breed} ${hoog}`" :width="breed" :height="hoog" role="img" :aria-label="`Schakeling van poorten. ${onderschrift}`">
+    <svg :viewBox="`0 0 ${vb} ${hoog}`" :width="vb" :height="hoog" role="img" :aria-label="`Schakeling van poorten. ${onderschrift}`">
       <g v-for="(k, i) in kaders ?? []" :key="'k' + i" v-show="toonbaar(k.toon)">
-        <rect :x="k.x" :y="k.y" :width="k.b" :height="k.h" rx="10" class="schk-kader" />
-        <text :x="k.x + 10" :y="k.y + 20" class="schk-kadernaam">{{ k.naam }}</text>
+        <rect :x="k.x * fx" :y="k.y" :width="kb(k)" :height="k.h" rx="10" class="schk-kader" />
+        <text v-if="!smal" :x="k.x * fx + 10" :y="k.y + 20" class="schk-kadernaam">{{ k.naam }}</text>
+        <text v-else :x="k.x * fx + 4" :y="k.y - 22" class="schk-kadernaam">
+          <tspan :x="k.x * fx + 4">{{ naamRegels(k.naam)[0] }}</tspan><tspan :x="k.x * fx + 4" dy="18">{{ naamRegels(k.naam)[1] }}</tspan>
+        </text>
       </g>
       <path v-for="dr in draden" :key="dr.sleutel" :d="dr.d" class="schk-draad" :class="{ 'is-aan': dr.waarde === 1 }" />
       <g v-for="(n, i) in ingangen" :key="n" :class="{ 'schk-wissel': eigen }" @click="zetIngang(i)">
         <text x="4" :y="inY[i] - 24" class="schk-naam">{{ n }}</text>
+        <rect v-if="smal && eigen" x="0" :y="inY[i] - 21" width="52" height="42" fill="transparent" />
         <rect :x="4" :y="inY[i] - 17" width="44" height="34" rx="6" class="schk-ingang" :class="{ 'is-aan': waarden[n] === 1 }" />
         <text :x="26" :y="inY[i] + 8" text-anchor="middle" class="schk-cijfer" :class="{ 'is-aan': waarden[n] === 1 }">{{ waarden[n] }}</text>
       </g>
       <g v-for="p in poorten" v-show="toonbaar(p.toon)" :key="p.id">
-        <g :transform="`translate(${p.x},${p.y})`">
+        <g :transform="`translate(${px(p)},${p.y})`">
           <path v-if="p.type === 'XOR'" :d="rugBoog(p)" class="schk-rug" />
           <path :d="vorm(p)" class="schk-poort" :class="{ 'is-aan': waarden[p.id] === 1 }" />
           <circle v-if="heeftRondje(p)" :cx="maat(p).w - 5" :cy="maat(p).h / 2" r="5" class="schk-poort" :class="{ 'is-aan': waarden[p.id] === 1 }" />
         </g>
-        <text :x="p.x + (p.type === 'AND' ? 34 : p.type === 'NOT' ? 18 : 42)" :y="p.y + maat(p).h / 2 + 6" text-anchor="middle" class="schk-type" :class="{ 'is-aan': waarden[p.id] === 1 }">{{ p.type }}</text>
-        <text :x="p.x + maat(p).w + 6" :y="p.y + maat(p).h / 2 - 7" class="schk-waarde">{{ waarden[p.id] }}</text>
+        <text :x="px(p) + (p.type === 'AND' ? 34 : p.type === 'NOT' ? 18 : 42)" :y="p.y + maat(p).h / 2 + 6" text-anchor="middle" class="schk-type" :class="{ 'is-aan': waarden[p.id] === 1 }">{{ p.type }}</text>
+        <text :x="px(p) + maat(p).w + 6" :y="p.y + maat(p).h / 2 - 7" class="schk-waarde">{{ waarden[p.id] }}</text>
       </g>
       <g v-for="u in uitgangen" v-show="toonbaar(u.toon)" :key="u.naam">
         <path :d="`M${uitPunt(u.van)[0]},${uitPunt(u.van)[1]} H${lampPlek(u)[0] - 16}`" class="schk-draad" :class="{ 'is-aan': waarden[u.van] === 1 }" />

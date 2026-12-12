@@ -7,15 +7,16 @@
  *
  *   <Blind />        zet `clicks: 3` op de slide
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(Math.max(0, $clicks.value ?? 0), 3))
 const x0 = 70
-const breedte = 820
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const breedte = computed(() => (stageB.value < 700 ? Math.max(260, stageB.value - 40 - x0 - 10) : 820))
 const EINDE = 12000
-const px = (ms: number) => x0 + (ms / EINDE) * breedte
+const px = (ms: number) => x0 + (ms / EINDE) * breedte.value
 const auto = 1300
 const boven = [0, 5000, 10000]                     // de blikken van sleep(5000)
 const onder = Array.from({ length: 121 }, (_, i) => i * 100)
@@ -79,4 +80,8 @@ const zeg = computed(() => [
 .bl-meld { fill: var(--c-forest); }
 .bl-goed { fill: var(--c-forest); }
 .slidev-layout p.bl-zeg { font-size: 21px; margin: 8px 0 0; max-width: none; min-height: 1.4em; }
+@container dia (max-width: 700px) {
+  .bl-lab, .bl-sec { font-size: 16px; }
+  .slidev-layout p.bl-zeg { font-size: 20px; }
+}
 </style>

@@ -58,4 +58,10 @@ const zinnen = [
 .url-rol { font-size: 20px; font-weight: 700; color: var(--c-moss); }
 .url-deel.is-aan .url-naam, .url-deel.is-aan .url-rol { opacity: 1; }
 .slidev-layout p.url-zin { margin-top: 40px; font-size: 24px; min-height: 2.7em; max-width: 820px; }
+@container dia (max-width: 700px) {
+  .url { margin-top: 12px; }
+  .url-rij { flex-wrap: wrap; row-gap: 10px; }
+  .url-tekst { font-size: 22px; }
+  .slidev-layout p.url-zin { margin-top: 20px; font-size: 22px; min-height: 4.2em; }
+}
 </style>

@@ -98,4 +98,13 @@ const stoelKlaar = computed(() => k.value >= n.value + 1)
 .rs-naam { margin: 10px 0 0; font-size: 22px; font-weight: 700; color: var(--c-forest); }
 .rs-tekst { margin: 6px 0 0; font-size: 19px; line-height: 1.25; text-align: center; color: var(--c-moss); min-height: 48px; }
 .rs-tekst.is-klaar { font-family: var(--f-mono); font-size: 24px; font-weight: 700; color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .rs { flex-wrap: wrap; gap: 14px 12px; margin-top: 12px; }
+  .rs-plek { width: 130px; }
+  .rs-kaart { width: 100px; height: 100px; }
+  .rs-getal { font-size: 48px; }
+  .rs-naam { font-size: 18px; margin-top: 6px; }
+  .rs-tekst { font-size: 16px; min-height: 40px; }
+  .rs-tekst.is-klaar { font-size: 18px; }
+}
 </style>

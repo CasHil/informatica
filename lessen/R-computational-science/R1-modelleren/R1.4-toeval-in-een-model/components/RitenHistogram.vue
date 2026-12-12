@@ -69,4 +69,9 @@ const fmt = (x: number) => x.toFixed(2).replace('.', ',')
 .rh-x { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; text-align: center; font-size: 22px; font-weight: 700; margin-top: 22px; }
 .slidev-layout p.rh-onder { font-size: 18px; color: var(--c-moss); text-align: center; margin: 0; }
 .slidev-layout p.rh-cijfers { font-size: 26px; margin: 10px 0 0; }
+@container dia (max-width: 700px) {
+.rh { width: 100%; box-sizing: border-box; padding-left: 56px; }
+.rh-as { width: 48px; }
+.rh-vlak, .rh-x { gap: 6px; }
+}
 </style>

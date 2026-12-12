@@ -321,4 +321,11 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
 
 /* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
 .gs-regel.is-nu .gs-nr, .gs-regel.is-nu .gs-tekst, .gs-regel.is-nu .gs-commentaar { color: var(--c-forest); }
+
+/* Telefoon (smalle stage op /vis/): code boven, geheugen eronder; geen tekst onder 16px. */
+@container dia (max-width: 700px) {
+  .gs, .gs.is-smal { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .gs-code { overflow-x: auto; }
+  .gs-kop, .gs-naam { font-size: 16px; }
+}
 </style>

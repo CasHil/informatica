@@ -75,24 +75,25 @@ const mist = (v: { soorten: string[] }) => !!stap.value.soort && !v.soorten.incl
 </script>
 
 <template>
-  <div class="vk">
-    <div v-for="(v, i) in vormen" :key="i" class="vk-paneel" :class="'vk-p' + (i + 1)">
-      <div class="vk-kop">
-        <span class="vk-titel">{{ i + 1 }}. {{ v.titel }}</span>
-        <span v-if="mist(v)" class="vk-mist">{{ soortNaam[stap.soort!] }}: niet bewaard</span>
+  <div class="vf">
+    <div v-for="(v, i) in vormen" :key="i" class="vf-paneel" :class="'vf-p' + (i + 1)">
+      <div class="vf-kop">
+        <span class="vf-titel">{{ i + 1 }}. {{ v.titel }}</span>
+        <span v-if="mist(v)" class="vf-mist">{{ soortNaam[stap.soort!] }}: niet bewaard</span>
       </div>
-      <pre class="vk-code"><template v-for="(r, j) in v.regels" :key="j"><template v-for="(d, k) in delen(r)" :key="k"><span v-if="d.soort" :class="{ 'vk-aan': aan(d) }">{{ d.t }}</span><template v-else>{{ d.t }}</template></template>{{ '\n' }}</template></pre>
+      <pre class="vf-code"><template v-for="(r, j) in v.regels" :key="j"><template v-for="(d, k) in delen(r)" :key="k"><span v-if="d.soort" :class="{ 'vf-aan': aan(d) }">{{ d.t }}</span><template v-else>{{ d.t }}</template></template>{{ '\n' }}</template></pre>
     </div>
   </div>
 </template>
 
 <style>
-.vk { display: grid; grid-template-columns: 1.45fr 1fr; gap: 14px 16px; margin-top: 6px; }
-.vk-p3, .vk-p4 { grid-row: 2; }
-.vk-paneel { background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 14px; min-width: 0; }
-.vk-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; min-height: 26px; }
-.vk-titel { font-weight: 900; font-size: 18px; color: var(--c-forest); }
-.vk-mist { font-size: 18px; color: var(--c-forest); border: 2px dashed var(--c-forest); border-radius: 4px; padding: 0 8px; }
-.slidev-layout pre.vk-code { margin: 4px 0 0; padding: 0; background: transparent; font-family: var(--f-mono); font-size: 16px; line-height: 1.4; white-space: pre; overflow: hidden; }
-.vk-aan { background: var(--c-sunflower); border-radius: 3px; padding: 0 2px; margin: 0 -2px; }
+.vf { display: grid; grid-template-columns: 1.45fr 1fr; gap: 14px 16px; margin-top: 6px; }
+.vf-p3, .vf-p4 { grid-row: 2; }
+.vf-paneel { background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 14px; min-width: 0; }
+.vf-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; min-height: 26px; }
+.vf-titel { font-weight: 900; font-size: 18px; color: var(--c-forest); }
+.vf-mist { font-size: 18px; color: var(--c-forest); border: 2px dashed var(--c-forest); border-radius: 4px; padding: 0 8px; }
+.slidev-layout pre.vf-code { margin: 4px 0 0; padding: 0; background: transparent; font-family: var(--f-mono); font-size: 16px; line-height: 1.4; white-space: pre; overflow: hidden; }
+.vf-aan { background: var(--c-sunflower); border-radius: 3px; padding: 0 2px; margin: 0 -2px; }
+@container dia (max-width: 700px) { .vf-paneel { grid-column: 1; } .vf-p3, .vf-p4 { grid-row: auto; } .slidev-layout pre.vf-code { white-space: pre-wrap; overflow-wrap: anywhere; } .vf-kop { flex-wrap: wrap; } }
 </style>

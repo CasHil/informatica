@@ -69,4 +69,10 @@ const rijen = (s: Soort) => (s === 'NOT' ? [[0], [1]] : [[0, 0], [0, 1], [1, 0],
 .pb-tabel td.pb-uit.is-een { background: var(--c-sage, #b8cfb0); border-color: transparent; }
 .pb-tekst { margin: 10px 0 0; font-size: 20px; line-height: 1.4; min-height: 3em; }
 @media (max-width: 640px) { .pb-rij { grid-template-columns: repeat(2, 1fr); } .pb-tekst { font-size: 17px; } }
+@container dia (max-width: 700px) {
+  .pb-rij { grid-template-columns: repeat(2, 1fr); }
+  .pb-uitleg { font-size: 16px; }
+  .pb-tabel th { font-size: 16px; }
+  .pb-tekst { font-size: 20px; }
+}
 </style>

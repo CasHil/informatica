@@ -93,4 +93,8 @@ const resultaat = computed(() => cijfers.slice(0, k.value).map(c => ({
 .slidev-layout .js tr.js-klaar td { color: var(--c-moss); }
 .slidev-layout .js tr.js-nieuw td { font-weight: 700; }
 .slidev-layout .js tr.js-leeg td { color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .js { grid-template-columns: minmax(0, 1fr); gap: 12px 0; }
+  .js-tabel { max-width: 100%; overflow-x: auto; }
+}
 </style>

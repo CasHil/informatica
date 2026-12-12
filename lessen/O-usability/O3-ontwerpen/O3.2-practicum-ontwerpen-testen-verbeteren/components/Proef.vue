@@ -26,8 +26,8 @@ const menu = ['Home', 'Plekken', 'Kaart', 'Uren', 'Regels', 'Help', 'Over', 'Mai
 <template>
   <div class="pf">
     <div class="pf-tel">
-      <div class="pf-kop"><span>Studieplek</span><b class="pf-boek">Boek</b><i class="pf-tag" style="top: 8px; right: 52px;">A</i></div>
-      <div class="pf-menu"><span v-for="m in menu" :key="m">{{ m }}</span><i class="pf-tag" style="top: -12px; right: -6px;">B</i></div>
+      <div class="pf-kop"><span>Studieplek</span><b class="pf-boek" data-bewust-slecht>Boek</b><i class="pf-tag" style="top: 8px; right: 52px;">A</i></div>
+      <div class="pf-menu" data-bewust-slecht><span v-for="m in menu" :key="m">{{ m }}</span><i class="pf-tag" style="top: -12px; right: -6px;">B</i></div>
       <div class="pf-datum">Donderdag 12 dec, 10 uur<i class="pf-tag" style="top: 0; right: -6px;">C</i></div>
     </div>
     <div class="pf-uit">
@@ -63,4 +63,15 @@ const menu = ['Home', 'Plekken', 'Kaart', 'Uren', 'Regels', 'Help', 'Over', 'Mai
 .slidev-layout p.pf-bijschrift { font-size: 16px; color: var(--c-moss); margin: 0; opacity: 0; transition: opacity 0.4s; }
 .slidev-layout p.pf-les.is-aan, .slidev-layout p.pf-bijschrift.is-aan { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .pf-rij, .pf-les, .pf-bijschrift { transition: none; } }
+@container dia (max-width: 700px) {
+  .pf-tag { width: 26px; height: 26px; font-size: 16px; }
+  .pf { flex-direction: column; align-items: stretch; gap: 20px; }
+  .pf-tel { align-self: center; }
+  .pf-rij { grid-template-columns: 30px minmax(0, 1fr) 30px; row-gap: 2px; }
+  .pf-l { grid-row: 1 / 3; }
+  .pf-k { grid-column: 2; grid-row: 1; }
+  .pf-u { grid-column: 2; grid-row: 2; }
+  .pf-e { grid-column: 3; grid-row: 1 / 3; }
+  .slidev-layout p.pf-les { max-width: none; font-size: 22px; }
+}
 </style>

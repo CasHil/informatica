@@ -82,4 +82,12 @@ const tekst = (x: number) => (x >= 10000 ? x.toLocaleString('nl-NL').replace(/\.
 .sn-getal.is-veel { color: var(--c-moss); }
 .sn-noot { font-size: 20px; margin-top: 10px; transition: opacity 0.4s ease; }
 .sn-noot.is-uit { opacity: 0; }
+@container dia (max-width: 700px) {
+  .sn { grid-template-columns: 1fr; width: 100%; gap: 8px; justify-items: center; }
+  .sn-plaat { width: min(100%, 300px); height: auto; }
+  .sn-rechts { width: 100%; }
+  .sn-slot { font-size: 16px; }
+  .sn-label { font-size: 20px; }
+  .sn-getal { font-size: 32px; }
+}
 </style>

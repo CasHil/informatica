@@ -7,7 +7,7 @@
  *
  *   <Zeef />        zet `clicks: 4` op de slide
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -33,14 +33,19 @@ const zinnen = [
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 4))
 
-const KOLOM = 289
-const RIJ = 43
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+// 960 geeft de oude maten; op een smalle stage delen drie kolommen de beschikbare breedte
+const KOLOM = computed(() => (smal.value ? Math.floor((breedte.value - 40) / 3) : 289))
+const RIJ = computed(() => (smal.value ? 70 : 43))
+const BREED = computed(() => (smal.value ? KOLOM.value - 8 : 272))
+const HOOG = computed(() => (smal.value ? 64 : 36))
 function plek(i: number) {
   const w = wensen[i]
   const verhuisd = (w.bak === 'eerst' && stap.value >= 1) || (w.bak === 'later' && stap.value >= 2)
-  if (!verhuisd) return { x: 0, y: i * RIJ }
+  if (!verhuisd) return { x: 0, y: i * RIJ.value }
   const rang = wensen.slice(0, i).filter(v => v.bak === w.bak).length
-  return { x: (w.bak === 'eerst' ? 1 : 2) * KOLOM, y: rang * RIJ }
+  return { x: (w.bak === 'eerst' ? 1 : 2) * KOLOM.value, y: rang * RIJ.value }
 }
 const koppen = computed(() => [
   { tekst: 'Wensen', aan: true },
@@ -51,10 +56,10 @@ const koppen = computed(() => [
 
 <template>
   <div class="zf">
-    <div class="zf-koppen">
+    <div class="zf-koppen" :style="{ gridTemplateColumns: `repeat(3, ${KOLOM}px)` }">
       <div v-for="(k, i) in koppen" :key="i" class="zf-kop" :class="{ 'is-aan': k.aan, 'is-naam': k.naam }">{{ k.tekst }}</div>
     </div>
-    <div class="zf-veld">
+    <div class="zf-veld" :style="smal ? { height: `${wensen.length * RIJ}px` } : undefined">
       <div
         v-for="(w, i) in wensen" :key="w.letter" class="zf-wens"
         :class="{
@@ -62,7 +67,7 @@ const koppen = computed(() => [
           'is-later': w.bak === 'later' && stap >= 2,
           'is-weg': w.bak === 'niet' && stap >= 3,
         }"
-        :style="{ transform: `translate(${plek(i).x}px, ${plek(i).y}px)` }"
+        :style="{ transform: `translate(${plek(i).x}px, ${plek(i).y}px)`, width: `${BREED}px`, height: `${HOOG}px` }"
       >
         <b>{{ w.letter }}</b><span>{{ w.tekst }}</span>
       </div>
@@ -121,5 +126,11 @@ const koppen = computed(() => [
   margin: 0;
   max-width: none;
   min-height: 1.4em;
+}
+</style>
+<style>
+@container dia (max-width: 700px) {
+  .zf-kop { font-size: 16px; }
+  .zf-wens { box-sizing: border-box; font-size: 16px; line-height: 1.15; white-space: normal; gap: 6px; padding: 0 8px; }
 }
 </style>

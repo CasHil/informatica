@@ -90,6 +90,7 @@ The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev
 - `dist/`, `node_modules/` and `.slidev/` are ignored by the root `.gitignore`.
 - Scope: the SLO *Handreiking schoolexamen informatica havo/vwo* is the source of truth (Casper, 12 December 2026). No topics beyond it; see `briefs/slo-aansluiting.md`.
 - WCAG 2.1 AA for every slide, page and visualisation: text contrast 4.5:1 (3:1 for large text), no dimming text with `opacity`, names for SVGs, inputs and icon buttons. `kiek.mjs` and `vis-test.mjs` report contrast failures (via `scripts/contrast.js`); colours that pass are in `briefs/toegankelijkheid.md`.
+- Every visualisation works on a 375px phone. On /vis/ a narrow screen gets a narrower stage (container `dia`), not a smaller one: put phone layouts in `@container dia (max-width: 700px)` blocks (they never apply in decks), or read the stage width with `inject(Symbol.for('vis-breedte'), ref(960))`. Targets: text at least 16px in slide pixels, tap targets at least 24px, no sideways page scroll. Decks must look exactly as before. `vis-test.mjs` runs the phone check too; details in `briefs/telefoon.md`.
 - No meta text on the site: nothing that talks about the site, the visualisations or the slides themselves ("deze visualisaties laten zien…", "legt zichzelf uit"). Students and teachers only see the subject.
 
 ## Who made a lesson

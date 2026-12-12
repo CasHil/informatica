@@ -133,4 +133,9 @@ const klaar = computed(() => ontwerpen.slice(0, nr.value + (onthuld.value ? 1 : 
 .hd-chip.is-nee { background: var(--c-sunflower); color: var(--c-forest-deep); }
 @keyframes hd-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .hd-scherm, .hd-zegt, .hd-uitslag, .hd-chip { animation: none !important; } }
+@container dia (max-width: 700px) {
+.hd-boven { grid-template-columns: 1fr; gap: 20px; min-height: 0; }
+.hd-knop.is-klein { font-size: 16px; }
+.hd-rij { flex-wrap: wrap; }
+}
 </style>

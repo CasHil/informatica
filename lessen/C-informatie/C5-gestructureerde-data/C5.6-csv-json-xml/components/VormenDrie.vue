@@ -116,4 +116,9 @@ const kop = computed(() => [
 .vd-aan { background: var(--c-sunflower); border-radius: 3px; font-weight: 700; }
 .vd-noot { margin-top: 8px; font-size: 22px; font-weight: 700; color: var(--c-moss); opacity: 0; min-height: 30px; }
 .vd-noot.is-zichtbaar { opacity: 1; }
+@container dia (max-width: 700px) {
+  .vd-rij { grid-template-columns: minmax(0, 1fr); gap: 12px 0; }
+  .slidev-layout pre.vd-code { font-size: 16px; min-height: 0; overflow-x: auto; max-width: 100%; box-sizing: border-box; }
+  .vd-vraag { font-size: 22px; }
+}
 </style>

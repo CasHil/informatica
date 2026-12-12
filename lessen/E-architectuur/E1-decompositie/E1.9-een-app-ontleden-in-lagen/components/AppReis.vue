@@ -7,9 +7,12 @@
  *
  *   <AppReis />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
+// Narrow stage (phone): the three columns become three blocks under each other.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(10, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
@@ -63,6 +66,10 @@ function gehad(id: string) {
 // Een rij met twee dozen deelt de kolom: de eerste links, de tweede rechts.
 const tweeInRij = new Set(['t-touch', 't-wifi', 's-app', 's-db', 's-net', 's-schijf'])
 function plekStijl(d: Doos) {
+  if (smal.value) {
+    const rij = d.kol === 'm' ? 9 : (d.kol === 't' ? 3 : 12) + d.rij * 2
+    return { gridRow: rij, gridColumn: tweeInRij.has(d.id) ? d.plek + 1 : '1 / 3' }
+  }
   const kolom = d.kol === 't' ? 2 : d.kol === 'm' ? 3 : 4
   const basis: Record<string, string | number> = { gridRow: d.rij + 2, gridColumn: kolom }
   if (tweeInRij.has(d.id)) {
@@ -72,15 +79,19 @@ function plekStijl(d: Doos) {
   return basis
 }
 const rijen = ['toepassingslaag', 'logische laag', 'fysieke laag']
+const kopStijl = (k: number) => (smal.value ? { gridColumn: '1 / 3', gridRow: [1, 8, 10][k] } : { gridColumn: k + 2 })
+const rijLabels = computed(() => (smal.value
+  ? [...rijen.map((t, i) => ({ t, gridRow: 2 + i * 2 })), ...rijen.map((t, i) => ({ t, gridRow: 11 + i * 2 }))].map((r) => ({ ...r, gridColumn: '1 / 3' }))
+  : rijen.map((t, i) => ({ t, gridRow: i + 2, gridColumn: 1 }))))
 </script>
 
 <template>
   <div class="ar">
     <div class="ar-grid">
-      <div class="ar-kop" style="grid-column: 2">Telefoon</div>
-      <div class="ar-kop" style="grid-column: 3">Netwerk</div>
-      <div class="ar-kop" style="grid-column: 4">Server</div>
-      <div v-for="(r, i) in rijen" :key="r" class="ar-rij" :style="{ gridRow: i + 2 }">{{ r }}</div>
+      <div class="ar-kop" :style="kopStijl(0)">Telefoon</div>
+      <div class="ar-kop" :style="kopStijl(1)">Netwerk</div>
+      <div class="ar-kop" :style="kopStijl(2)">Server</div>
+      <div v-for="(r, i) in rijLabels" :key="i" class="ar-rij" :style="{ gridRow: r.gridRow, gridColumn: r.gridColumn }">{{ r.t }}</div>
       <div
         v-for="d in dozen" :key="d.id"
         class="ar-doos"
@@ -115,4 +126,12 @@ const rijen = ['toepassingslaag', 'logische laag', 'fysieke laag']
 .ar-doos.is-gehad { background: var(--c-sage); }
 .ar-doos.is-nu { background: var(--c-sunflower); border-color: var(--c-sunflower); }
 .ar-zin { margin: 14px 0 0; font-size: 22px; line-height: 1.3; min-height: 2.6em; max-width: 840px; }
+@container dia (max-width: 700px) {
+  .ar-grid { grid-template-columns: 1fr 1fr; grid-template-rows: none; column-gap: 8px; row-gap: 4px; }
+  .ar-kop { text-align: left; font-size: 20px; margin-top: 10px; }
+  .ar-rij { align-self: end; }
+  .ar-doos { min-height: 56px; font-size: 18px; padding: 2px 4px; }
+  .ar-doos { width: auto !important; }
+  .ar-zin { margin-top: 22px; }
+}
 </style>

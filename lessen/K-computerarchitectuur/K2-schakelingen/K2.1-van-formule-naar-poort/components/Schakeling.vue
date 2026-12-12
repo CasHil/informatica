@@ -16,7 +16,7 @@
  * - `stappen`: per klik de id's die erbij komen (klik 0 = stappen[0]). Zet `clicks:` op stappen.length - 1.
  * - `zeg`: optionele tekst per klik onder de tekening.
  */
-import { computed, reactive } from 'vue'
+import { computed, inject, reactive, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { BREED, HOOG, ingangY, rondje, uitX, vorm, waarde, type Soort } from './poort'
 
@@ -30,6 +30,8 @@ const props = withDefaults(defineProps<{
   zeg?: string[]
 }>(), {})
 
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
 const { $clicks } = useSlideContext()
 const k = computed(() => $clicks.value ?? 0)
 const stand = reactive<Record<string, number>>({ ...props.invoer })
@@ -79,10 +81,10 @@ const yPos = computed(() => {
   return y
 })
 const X0 = 70
-const STAP = 150
-const gx = (id: string) => X0 + laag.value[id] * STAP
-const W = computed(() => X0 + maxLaag.value * STAP + 62 + 130)
-const lampX = computed(() => X0 + maxLaag.value * STAP + 62 + 70)
+const STAP = computed(() => (smal.value ? Math.max(80, Math.min(150, (breedte.value - 40 - X0 - 62 - 80) / maxLaag.value)) : 150))
+const gx = (id: string) => X0 + laag.value[id] * STAP.value
+const W = computed(() => X0 + maxLaag.value * STAP.value + 62 + (smal.value ? 80 : 130))
+const lampX = computed(() => X0 + maxLaag.value * STAP.value + 62 + (smal.value ? 40 : 70))
 
 /** Uitgangspunt van een onderdeel (waar de draad begint). */
 function uitPunt(id: string): [number, number] {
@@ -132,6 +134,7 @@ const grootte = computed(() => ({ w: W.value, h: H.value }))
       <!-- schakelaars -->
       <g v-for="i in ids" v-show="zichtbaar(i)" :key="i" :transform="`translate(${X0 - 56},${yPos[i] - 18})`"
          :class="{ 'is-klik': modus === 'speel' }" @click="wissel(i)">
+        <rect v-if="smal && modus === 'speel'" x="-4" y="-4" width="44" height="44" fill="transparent" />
         <rect width="36" height="36" rx="6" class="sk-schak" :class="{ 'is-1': stand[i] === 1 }" />
         <text x="18" y="25" class="sk-letter">{{ i }}</text>
         <line x1="36" y1="18" x2="56" y2="18" class="sk-draad" :class="{ 'is-1': stand[i] === 1, 'is-0': stand[i] === 0 }" />
@@ -172,4 +175,11 @@ const grootte = computed(() => ({ w: W.value, h: H.value }))
 .sk-lampwaarde { font-size: 22px; font-weight: 700; text-anchor: middle; fill: var(--c-sage); font-family: var(--f-sans); }
 .sk-lamp.is-aan + .sk-lampwaarde { fill: var(--c-ink); }
 .sk-zeg { font-size: 24px; color: var(--c-ink); margin-top: 6px; min-height: 36px; }
+@container dia (max-width: 700px) {
+  .sk svg { width: 100% !important; height: auto; }
+  .sk-naam { font-size: 18px; }
+  .sk-naam.klein { font-size: 16px; }
+  .sk-waarde { font-size: 20px; }
+  .sk-zeg { font-size: 22px; }
+}
 </style>

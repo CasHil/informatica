@@ -121,4 +121,11 @@ function nieuweSet() {
 .aut-kans { background: var(--c-sunflower); color: var(--c-ink); border-radius: var(--r-sm); padding: 0 0.4em; margin-left: 0.4em; }
 .aut-knoppen { display: flex; gap: 14px; align-items: center; margin-top: 14px; }
 .aut-hulp { font-size: 20px; color: var(--c-forest); cursor: pointer; }
+@container dia (max-width: 700px) {
+  .aut-rij { gap: 12px; }
+  .aut-knoppen { flex-wrap: wrap; gap: 10px 14px; }
+  .aut-knoppen .les-knop { min-height: 38px; }
+  .aut-hulp { display: flex; align-items: center; gap: 10px; }
+  .aut-hulp input { width: 34px; height: 34px; margin: 0; }
+}
 </style>

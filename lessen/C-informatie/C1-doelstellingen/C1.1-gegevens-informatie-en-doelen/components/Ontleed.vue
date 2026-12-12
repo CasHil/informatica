@@ -37,4 +37,5 @@ const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - (props.at ?? 1) +
 .on-rij.is-nu .on-antw { animation: on-in 0.3s ease both; }
 @keyframes on-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .on-rij.is-nu .on-antw { animation: none; } }
+@container dia (max-width: 700px) { .on-rij { grid-template-columns: 1fr; gap: 4px; } .on-antw { min-width: 0; } }
 </style>

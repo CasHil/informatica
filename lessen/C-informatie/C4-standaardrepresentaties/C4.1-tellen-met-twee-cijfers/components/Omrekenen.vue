@@ -124,4 +124,5 @@ const reeks = computed(() => rijen.value.map(r => r.bit ?? '').join(''))
   transition: opacity 0.3s ease;
 }
 .om-is.is-aan { opacity: 1; }
+@container dia (max-width: 700px) { .om-uit { flex-wrap: wrap; gap: 8px 16px; } .slidev-layout .om-som { font-size: 24px; overflow-wrap: anywhere; } .om-is { font-size: 28px; } }
 </style>

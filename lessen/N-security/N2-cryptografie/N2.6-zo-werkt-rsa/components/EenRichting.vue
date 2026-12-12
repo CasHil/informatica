@@ -69,4 +69,10 @@ const tekst = (x: number) => x.toLocaleString('nl-NL')
 .er-rij.is-nu .er-baan:last-child .er-getal { background: var(--c-sunflower); padding: 0 6px; border-radius: var(--r-sm); }
 .slidev-layout p.er-noot { font-size: 20px; margin-top: 12px; color: var(--c-forest); font-weight: 700; transition: opacity 0.4s ease; }
 .er-noot.is-uit { opacity: 0; }
+@container dia (max-width: 700px) {
+  .er { width: 100%; }
+  .er-sleutel { flex-wrap: wrap; gap: 4px 20px; }
+  .er-rij { grid-template-columns: 1fr; gap: 2px; margin-bottom: 14px; }
+  .er-naam { flex-direction: row; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+}
 </style>

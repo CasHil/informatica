@@ -161,4 +161,7 @@ function kies(k: [Naam, Naam]) {
 .ws-knoppen { display: flex; gap: 12px; }
 .ws-keuzes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .les-knop.ws-keuze { font-family: var(--f-mono); font-size: 18px; padding: 7px 14px; }
+@container dia (max-width: 700px) {
+  .ws-naam { font-size: 16px; }
+}
 </style>

@@ -40,10 +40,9 @@ const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹'
 const sup = (k: number) => String(k).split('').map((c) => SUP[Number(c)]).join('')
 
 const MAX = 16
-const BREED = 560
 const rijen = computed(() => klassen.map((k) => {
   const l = Math.max(0.3, k.log10(n.value))
-  return { naam: k.naam, tekst: k.tekst(n.value), breed: Math.min(1, l / MAX) * BREED, uit: l > MAX }
+  return { naam: k.naam, tekst: k.tekst(n.value), breed: Math.min(1, l / MAX) * 100, uit: l > MAX }
 }))
 </script>
 
@@ -52,8 +51,8 @@ const rijen = computed(() => klassen.map((k) => {
     <p class="ld-n">n = {{ n }}</p>
     <div v-for="r in rijen" :key="r.naam" class="ld-rij">
       <span class="ld-naam">{{ r.naam }}</span>
-      <span class="ld-as" :style="{ width: BREED + 'px' }">
-        <span class="ld-balk" :class="{ 'is-uit': r.uit }" :style="{ width: r.breed + 'px' }" />
+      <span class="ld-as">
+        <span class="ld-balk" :class="{ 'is-uit': r.uit }" :style="{ width: r.breed + '%' }" />
       </span>
       <span class="ld-tekst">{{ r.tekst }}</span>
     </div>
@@ -66,10 +65,17 @@ const rijen = computed(() => klassen.map((k) => {
 .slidev-layout p.ld-n { font-size: 48px; font-weight: 900; line-height: 1; margin: 0 0 8px; color: var(--c-forest); }
 .ld-rij { display: grid; grid-template-columns: 150px 580px 1fr; align-items: center; height: 46px; }
 .ld-naam { font-size: 28px; font-weight: 900; color: var(--c-forest); }
-.ld-as { position: relative; display: block; height: 26px; border-left: 2px solid var(--c-forest); }
+.ld-as { position: relative; display: block; width: 562px; height: 26px; border-left: 2px solid var(--c-forest); }
 .ld-balk { position: absolute; left: 0; top: 3px; height: 20px; background: var(--c-moss); border-radius: 0 3px 3px 0; transition: width 0.5s ease; }
 .ld-balk.is-uit { background: var(--c-forest-deep); }
 .ld-tekst { font-size: 24px; font-weight: 700; padding-left: 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .slidev-layout p.ld-leg { font-size: var(--t-caption); color: var(--c-moss); margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) { .ld-balk { transition: none; } }
+@container dia (max-width: 700px) {
+  .ld-rij { grid-template-columns: 96px 1fr; height: auto; row-gap: 0; margin-bottom: 6px; }
+  .ld-as { width: auto; }
+  .ld-naam { font-size: 24px; }
+  .ld-tekst { grid-column: 2; font-size: 20px; padding-left: 0; }
+  .slidev-layout p.ld-leg { font-size: 16px; }
+}
 </style>

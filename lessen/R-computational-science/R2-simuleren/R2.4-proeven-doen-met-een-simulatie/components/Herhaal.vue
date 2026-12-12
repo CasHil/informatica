@@ -5,7 +5,7 @@
  * Klik 2: 100 runs. Klik 3: 500 runs. De getallen komen uit `proef(40, n, seed=z)` met z van 1 tot en met 6.
  * Het beeld hangt alleen af van het kliknummer.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
@@ -16,8 +16,12 @@ const rijen = [
   { naam: '100 runs', waarden: [19.3, 15.0, 17.4, 19.8, 19.3, 21.7] },
   { naam: '500 runs', waarden: [20.3, 20.2, 20.6, 20.3, 20.3, 20.0] },
 ]
-const B = 780, L = 130, R = 30
-const x = (g: number) => L + (g / 40) * (B - L - R - 70)
+const vb = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => vb.value < 700)
+const B = computed(() => (smal.value ? 430 : 780))
+const L = computed(() => (smal.value ? 100 : 130))
+const R = 30
+const x = (g: number) => L.value + (g / 40) * (smal.value ? 250 : B.value - L.value - R - 70)
 const nl = (g: number) => g.toFixed(1).replace('.', ',')
 const bereik = (w: number[]) => `${nl(Math.min(...w))} tot ${nl(Math.max(...w))}`
 </script>

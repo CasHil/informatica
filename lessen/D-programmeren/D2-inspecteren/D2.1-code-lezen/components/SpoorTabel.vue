@@ -198,3 +198,16 @@ function kleur(regel: string) {
   max-width: none;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .st { grid-template-columns: minmax(0, 1fr); }
+  .st-code { font-size: 16px; overflow-x: auto; }
+  .st-regel { width: max-content; min-width: 100%; box-sizing: border-box; }
+  .slidev-layout table.st-tabel { font-size: 18px; }
+  .slidev-layout .st-tabel th, .slidev-layout .st-tabel td { padding-right: 4px; }
+  .slidev-layout .st-tabel th { font-size: 16px; }
+  .st-cel { min-width: 1.8em; padding: 1px 3px; }
+  .st-rechts { overflow-x: auto; }
+}
+</style>

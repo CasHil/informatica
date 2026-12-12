@@ -61,4 +61,11 @@ const zin = computed(() => [
 .ig-uit.is-aan { opacity: 1; }
 .ig-uit.is-nee { background: transparent; box-shadow: inset 0 0 0 2px var(--c-moss); }
 .slidev-layout p.ig-zin { font-size: var(--t-body); min-height: 2.6em; max-width: 848px; margin-top: 18px; }
+@container dia (max-width: 700px) {
+  .ig { grid-template-columns: 1fr; width: 100%; gap: 14px; }
+  .ig-kol { display: grid; grid-template-columns: 112px 1fr; align-items: center; gap: 6px 10px; }
+  .ig-kol > b { font-size: 22px; }
+  .ig-vak { font-size: 20px; height: 52px; padding: 0 10px; }
+  .ig-uit { grid-column: 2; font-size: 20px; }
+}
 </style>

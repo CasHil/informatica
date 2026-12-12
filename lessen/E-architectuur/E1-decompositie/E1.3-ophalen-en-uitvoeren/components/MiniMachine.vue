@@ -161,4 +161,14 @@ const kaart = [
 .mm-kaart { width: 848px; margin-top: 8px; display: grid; gap: 10px; }
 .mm-kaartrij { display: grid; grid-template-columns: 200px 1fr; align-items: center; gap: 16px; font-size: 26px; }
 .slidev-layout .mm-kaartrij code { font-size: 26px; font-weight: 700; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); padding: 4px 12px; text-align: center; }
+@container dia (max-width: 700px) {
+  .mm, .mm-kaart { width: 100%; }
+  .mm-proc { flex-wrap: wrap; row-gap: 8px; padding-bottom: 44px; }
+  .mm-breed span.mm-ir { min-width: 0; }
+  .mm-breed { flex: 1 1 150px; }
+  .mm-fases { left: 14px; right: 14px; justify-content: flex-start; flex-wrap: wrap; }
+  .mm-rij { grid-template-columns: repeat(4, 1fr); margin-top: 48px; }
+  .mm-kaartrij { grid-template-columns: 130px 1fr; gap: 10px; font-size: 22px; }
+  .slidev-layout .mm-kaartrij code { font-size: 22px; padding: 4px 6px; }
+}
 </style>

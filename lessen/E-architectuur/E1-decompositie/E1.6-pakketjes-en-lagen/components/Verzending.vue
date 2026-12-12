@@ -5,16 +5,19 @@
  * Yara vraagt het opnieuw en het gaat via een andere weg. Het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 9` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const { $clicks } = useSlideContext()
 const t = computed(() => Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), 9))
 
-const punten: Record<string, [number, number]> = {
-  Z: [60, 140], A: [230, 50], B: [230, 230], C: [410, 140], D: [590, 50], E: [590, 230], O: [760, 140],
-}
+// On a narrow stage (phone) the map stands upright, so that the labels keep their size.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
+const punten = computed<Record<string, [number, number]>>(() => smal.value
+  ? { Z: [218, 62], A: [100, 160], B: [336, 160], C: [218, 258], D: [100, 356], E: [336, 356], O: [218, 454] }
+  : { Z: [60, 140], A: [230, 50], B: [230, 230], C: [410, 140], D: [590, 50], E: [590, 230], O: [760, 140] })
 const schakels = ['ZA', 'ZB', 'AC', 'BC', 'AD', 'BE', 'CD', 'CE', 'DO', 'EO']
 
 type Pak = { nr: number; weg: string[]; start: number; verlorenNa?: number; kleur: string }
@@ -30,7 +33,7 @@ function stand(p: Pak) {
   let h = Math.min(t.value - p.start, p.weg.length - 1)
   const verloren = p.verlorenNa !== undefined && t.value - p.start >= p.verlorenNa
   if (verloren) h = p.verlorenNa as number
-  const [x, y] = punten[p.weg[h]]
+  const [x, y] = punten.value[p.weg[h]]
   return { x, y, aangekomen: h === p.weg.length - 1 && !verloren, verloren, h }
 }
 const pakken = computed(() => {
@@ -74,7 +77,7 @@ const kleurVar = (k: string) => `var(--c-${k})`
 
 <template>
   <div class="vz">
-    <svg viewBox="0 0 820 280" class="vz-kaart">
+    <svg :viewBox="smal ? '0 0 436 500' : '0 0 820 280'" class="vz-kaart">
       <line v-for="s in schakels" :key="s" :x1="punten[s[0]][0]" :y1="punten[s[0]][1]" :x2="punten[s[1]][0]" :y2="punten[s[1]][1]" class="vz-lijn" />
       <g v-for="(xy, naam) in punten" :key="naam">
         <circle :cx="xy[0]" :cy="xy[1]" r="24" class="vz-knoop" :class="{ 'is-eind': naam === 'Z' || naam === 'O' }" />

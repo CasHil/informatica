@@ -75,4 +75,19 @@ const zichtbaar = (nr: number) => n.value >= nr
 .slidev-layout ol.bn-lijst > li strong { display: inline-block; width: 26px; color: var(--c-forest); }
 .slidev-layout ol.bn-lijst > li span { display: block; font-size: 16px; color: var(--c-forest); margin-left: 26px; }
 @media (prefers-reduced-motion: reduce) { .bn-merk { transition: none; } }
+@container dia (max-width: 700px) {
+  .bn { grid-template-columns: 1fr; gap: 12px; }
+  .bn-kaart { height: 310px; }
+  .bn-doos span { font-size: 16px; }
+  .bn-internet { left: 0; top: 40px; width: 92px; height: 70px; }
+  .bn-router { left: 110px; top: 40px; width: 92px; height: 70px; }
+  .bn-server { left: 222px; top: 0; width: 213px; height: 170px; }
+  .bn-wifi { left: 0; top: 200px; width: 213px; height: 100px; }
+  .bn-beheer { left: 222px; top: 200px; width: 213px; height: 100px; }
+  .bn-kaart > .bn-merk:nth-of-type(1) { left: 185px !important; top: 185px !important; }
+  .bn-kaart > .bn-merk:nth-of-type(2) { left: 405px !important; top: 0 !important; }
+  .bn-kaart > .bn-merk:nth-of-type(3) { left: 405px !important; top: 185px !important; }
+  .bn-kaart > .bn-merk:nth-of-type(4) { left: 405px !important; top: 60px !important; }
+  .bn-kaart > .bn-merk:nth-of-type(5) { left: 405px !important; top: 120px !important; }
+}
 </style>

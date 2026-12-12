@@ -52,4 +52,8 @@ const regel = computed(() => props.tekst?.[Math.min(klik.value, (props.tekst?.le
 .reg-naam { font-size: 15px; color: var(--c-moss); }
 .slidev-layout p.reg-getal { font-size: 56px; font-weight: 700; color: var(--c-forest); margin-top: 18px; font-variant-numeric: tabular-nums; }
 .slidev-layout p.reg-tekst { font-size: var(--t-body); color: var(--c-ink); min-height: 1.6em; }
+@container dia (max-width: 700px) {
+  .reg-rij { grid-template-columns: repeat(4, 1fr); gap: 10px 8px; }
+  .reg-naam { font-size: 16px; }
+}
 </style>

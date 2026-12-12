@@ -9,7 +9,7 @@
  * <Optelketen a="0110" b="0111" />
  * <Optelketen a="0110" b="0011" aftrekken />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -47,7 +47,17 @@ const bInvoer = computed(() => !props.aftrekken || stap.value >= 1)
 const gedaan = computed(() => stap.value >= basis.value + 4)
 const waarde = (bits: number[]) => bits.reduce((s, b, i) => s + b * 2 ** i, 0)
 const uitkomst = computed(() => waarde(kol.value.map(c => c.som)))
-const cx = [700, 520, 340, 160]
+// Op een smal scherm krijgen de kolommen een smallere maat (kleinere vakken), zodat de tekst even groot blijft.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const VW = computed(() => (smal.value ? Math.max(380, breedte.value - 24) : 840))
+const L = computed(() => (props.aftrekken ? 104 : 56))
+const P = computed(() => (smal.value ? (VW.value - 20 - L.value) / 4 : 180))
+const HB = computed(() => (smal.value ? 19 : 28))
+const HO = computed(() => (smal.value ? 19 : 54))
+const cx = computed(() => (smal.value ? [0, 1, 2, 3].map(k => L.value + P.value / 2 + (3 - k) * P.value) : [700, 520, 340, 160]))
+const inX = computed(() => (smal.value ? cx.value[0] + P.value / 2 : 800))
+const uitX = computed(() => (smal.value ? cx.value[3] - P.value / 2 : 34))
 const regel = computed(() => {
   const s = stap.value
   const A = waarde(bitsA.value)
@@ -67,45 +77,45 @@ const regel = computed(() => {
 
 <template>
   <div class="ok">
-    <svg viewBox="0 0 840 318" width="840" height="318" role="img" aria-label="Optelketen: vier opgetelde bits van rechts naar links, met de overdracht van kolom naar kolom">
+    <svg :viewBox="`0 0 ${VW} 318`" :width="VW" height="318" role="img" aria-label="Optelketen: vier opgetelde bits van rechts naar links, met de overdracht van kolom naar kolom">
       <text x="4" y="24" class="ok-rij">A</text>
       <text x="4" y="68" class="ok-rij">B</text>
       <text v-if="aftrekken" x="4" y="112" class="ok-rij ok-klein" :class="{ 'is-uit': !bInvoer }">B omgedraaid</text>
       <text v-if="aftrekken" x="4" y="132" class="ok-rij ok-klein ok-dun" :class="{ 'is-uit': !bInvoer }">(XOR met 1)</text>
       <text x="4" y="296" class="ok-rij">som</text>
       <g v-for="(x, k) in cx" :key="k">
-        <rect :x="x - 28" y="4" width="56" height="34" rx="6" class="ok-bit" :class="{ 'is-aan': bitsA[k] === 1 }" />
+        <rect :x="x - HB" y="4" :width="2 * HB" height="34" rx="6" class="ok-bit" :class="{ 'is-aan': bitsA[k] === 1 }" />
         <text :x="x" y="30" text-anchor="middle" class="ok-cijfer" :class="{ 'is-aan': bitsA[k] === 1 }">{{ bitsA[k] }}</text>
-        <rect :x="x - 28" y="48" width="56" height="34" rx="6" class="ok-bit" :class="{ 'is-aan': bitsB[k] === 1 }" />
+        <rect :x="x - HB" y="48" :width="2 * HB" height="34" rx="6" class="ok-bit" :class="{ 'is-aan': bitsB[k] === 1 }" />
         <text :x="x" y="74" text-anchor="middle" class="ok-cijfer" :class="{ 'is-aan': bitsB[k] === 1 }">{{ bitsB[k] }}</text>
         <g v-if="aftrekken" :class="{ 'is-uit': !bInvoer }" class="ok-draai">
           <path :d="`M${x},82 V96`" class="ok-draad" />
-          <rect :x="x - 28" y="96" width="56" height="34" rx="6" class="ok-bit" :class="{ 'is-aan': bitsB2[k] === 1 }" />
+          <rect :x="x - HB" y="96" :width="2 * HB" height="34" rx="6" class="ok-bit" :class="{ 'is-aan': bitsB2[k] === 1 }" />
           <text :x="x" y="122" text-anchor="middle" class="ok-cijfer" :class="{ 'is-aan': bitsB2[k] === 1 }">{{ bitsB2[k] }}</text>
         </g>
         <path :d="`M${x - 14},${aftrekken ? 130 : 82} V158`" class="ok-draad" />
-        <rect :x="x - 54" y="158" width="108" height="64" rx="8" class="ok-opt" :class="{ 'is-klaar': klaar(k) }" />
+        <rect :x="x - HO" y="158" :width="2 * HO" height="64" rx="8" class="ok-opt" :class="{ 'is-klaar': klaar(k) }" />
         <text :x="x" y="196" text-anchor="middle" class="ok-type" :class="{ 'is-klaar': klaar(k) }">+</text>
         <path v-if="klaar(k)" :d="`M${x},222 V250`" class="ok-draad is-aan" />
         <g v-if="klaar(k)">
-          <rect :x="x - 28" y="250" width="56" height="34" rx="6" class="ok-bit ok-uit" :class="{ 'is-aan': kol[k].som === 1 }" />
+          <rect :x="x - HB" y="250" :width="2 * HB" height="34" rx="6" class="ok-bit ok-uit" :class="{ 'is-aan': kol[k].som === 1 }" />
           <text :x="x" y="276" text-anchor="middle" class="ok-cijfer" :class="{ 'is-aan': kol[k].som === 1 }">{{ kol[k].som }}</text>
         </g>
         <!-- overdracht naar links -->
         <g v-if="klaar(k)">
-          <path :d="`M${x - 54},190 H${x - 126}`" class="ok-draad is-aan" />
-          <circle :cx="x - 90" cy="190" r="15" class="ok-lamp" :class="{ 'is-aan': kol[k].cout === 1 }" />
-          <text :x="x - 90" y="196" text-anchor="middle" class="ok-lampcijfer">{{ kol[k].cout }}</text>
+          <path :d="`M${x - HO},190 H${x - P + HO}`" class="ok-draad is-aan" />
+          <circle :cx="x - P / 2" cy="190" r="15" class="ok-lamp" :class="{ 'is-aan': kol[k].cout === 1 }" />
+          <text :x="x - P / 2" y="196" text-anchor="middle" class="ok-lampcijfer">{{ kol[k].cout }}</text>
         </g>
       </g>
       <!-- overdracht erin, rechts -->
       <g v-if="bInvoer">
-        <path d="M790,190 H754" class="ok-draad" :class="{ 'is-aan': oin0 === 1 }" />
-        <circle cx="800" cy="190" r="15" class="ok-lamp" :class="{ 'is-aan': oin0 === 1 }" />
-        <text x="800" y="196" text-anchor="middle" class="ok-lampcijfer">{{ oin0 }}</text>
+        <path :d="`M${inX - 10},190 H${cx[0] + HO}`" class="ok-draad" :class="{ 'is-aan': oin0 === 1 }" />
+        <circle :cx="inX" cy="190" r="15" class="ok-lamp" :class="{ 'is-aan': oin0 === 1 }" />
+        <text :x="inX" y="196" text-anchor="middle" class="ok-lampcijfer">{{ oin0 }}</text>
       </g>
-      <text x="800" y="164" text-anchor="middle" class="ok-klein ok-rij">in</text>
-      <text x="34" y="164" text-anchor="middle" class="ok-klein ok-rij" v-if="klaar(3)">uit</text>
+      <text :x="inX" y="164" text-anchor="middle" class="ok-klein ok-rij">in</text>
+      <text :x="uitX" y="164" text-anchor="middle" class="ok-klein ok-rij" v-if="klaar(3)">uit</text>
     </svg>
     <p class="ok-tekst">{{ regel }}</p>
   </div>
@@ -131,4 +141,7 @@ const regel = computed(() => {
 .ok-lampcijfer { font-size: 18px; font-weight: 700; fill: var(--c-ink); }
 .ok-draai.is-uit, .ok-rij.is-uit { opacity: 0; }
 .slidev-layout p.ok-tekst { font-size: var(--t-body); min-height: 1.6em; margin-top: 4px; }
+@container dia (max-width: 700px) {
+  .ok svg { width: 100%; }
+}
 </style>

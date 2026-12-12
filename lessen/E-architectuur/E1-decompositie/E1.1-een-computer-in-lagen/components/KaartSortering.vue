@@ -62,6 +62,8 @@ const plekken = computed(() => {
     const sorteer = gesorteerd(k.laag)
     return {
       ...k,
+      slot,
+      nr: i,
       sorteer,
       left: sorteer ? 214 + slot * 154 : (i % 5) * 160,
       top: sorteer ? bandRij(k.laag) * 76 + 8 : Math.floor(i / 5) * 66 + 8,
@@ -72,8 +74,8 @@ const alleenHoop = computed(() => !props.klaar && stap.value === 0)
 </script>
 
 <template>
-  <div class="ks">
-    <div v-for="l in [2, 1, 0]" :key="l" class="ks-band" :class="{ 'is-aan': gesorteerd(l) }" :style="{ top: `${bandRij(l) * 76}px` }">
+  <div class="ks" :class="{ 'ks-namen': namen }">
+    <div v-for="l in [2, 1, 0]" :key="l" class="ks-band" :class="{ 'is-aan': gesorteerd(l) }" :style="{ top: `${bandRij(l) * 76}px`, '--bi': bandRij(l) }">
       <div v-if="namen" class="ks-naam">
         <b>{{ LAGEN[l].naam }}</b>
         <span>{{ LAGEN[l].uitleg }}</span>
@@ -84,7 +86,7 @@ const alleenHoop = computed(() => !props.klaar && stap.value === 0)
       :key="k.tekst"
       class="ks-kaart"
       :class="{ 'is-gelegd': k.sorteer }"
-      :style="{ left: `${k.left}px`, top: `${k.top}px` }"
+      :style="{ left: `${k.left}px`, top: `${k.top}px`, '--pc': k.nr % 3, '--pr': Math.floor(k.nr / 3), '--sc': k.slot % 2, '--sr': Math.floor(k.slot / 2), '--bi': bandRij(k.laag) }"
     >
       {{ k.tekst }}
     </div>
@@ -135,4 +137,15 @@ const alleenHoop = computed(() => !props.klaar && stap.value === 0)
 }
 .ks-kaart.is-gelegd { background: var(--c-forest); color: var(--c-cream); }
 .ks-hint { position: absolute; left: 0; top: 214px; margin: 0; }
+/* Telefoon: de stapel in drie kolommen, elke laag met twee kaarten naast elkaar (maten in cqw, de breedte van .ks). */
+@container dia (max-width: 700px) {
+  .ks { --B: 112px; --K: 6px; width: 100%; height: 3 * 112px; height: 336px; container-type: inline-size; }
+  .ks.ks-namen { --B: 144px; --K: 38px; height: 432px; }
+  .ks-band { width: 100%; height: calc(var(--B) - 8px); top: calc(var(--bi) * var(--B)) !important; }
+  .ks-naam { width: auto; right: 12px; display: flex; gap: 12px; align-items: baseline; }
+  .ks-naam span { margin-top: 0; }
+  .ks-kaart { height: 46px; left: calc(var(--pc) * 33.333cqw) !important; top: calc(var(--pr) * 56px + 8px) !important; width: calc(33.333cqw - 4px); }
+  .ks-kaart.is-gelegd { left: calc(var(--sc) * 50cqw + 2px) !important; top: calc(var(--bi) * var(--B) + var(--K) + var(--sr) * 52px) !important; width: calc(50cqw - 6px); }
+  .ks-hint { top: 236px; }
+}
 </style>

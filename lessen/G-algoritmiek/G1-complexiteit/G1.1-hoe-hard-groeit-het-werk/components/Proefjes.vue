@@ -27,7 +27,7 @@ const rijen = [
 </script>
 
 <template>
-  <div class="pj">
+  <div class="pj" tabindex="0">
     <table class="pj-tabel">
       <thead>
         <tr>
@@ -64,4 +64,13 @@ const rijen = [
 .pj-factor { font-weight: 900; color: var(--c-moss); font-size: 22px; }
 .pj-soort { font-weight: 700; color: var(--c-forest); }
 .pj-soort.is-exp { background: var(--c-sunflower); border-radius: var(--r-sm); padding-left: 8px; color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .slidev-layout table.pj-tabel { font-size: 17px; }
+  .pj-tabel th { font-size: 16px; padding-right: 8px; }
+  .pj-tabel td { padding: 6px 6px 6px 0; }
+  .pj-naam { font-size: 22px; }
+  .pj-factor { font-size: 16px; }
+  .pj-soort.is-exp { padding-left: 4px; }
+  .pj { overflow-x: auto; }
+}
 </style>

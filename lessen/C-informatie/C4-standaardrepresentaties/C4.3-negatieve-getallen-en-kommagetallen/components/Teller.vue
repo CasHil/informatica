@@ -60,4 +60,11 @@ const toonTeken = computed(() => stap.value >= props.labelAt)
 .tl-gewoon { font-family: var(--f-mono); font-size: 32px; color: var(--c-moss); }
 .tl-teken { font-family: var(--f-mono); font-size: 36px; font-weight: 900; opacity: 0; transition: opacity 0.3s ease; justify-self: start; padding: 0 12px; border-radius: var(--r-sm); }
 .tl-teken.is-aan { opacity: 1; background: var(--c-sunflower); color: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .tl-kop, .tl-rij { grid-template-columns: 190px 90px 1fr; column-gap: 8px; }
+  .tl-kop { font-size: 18px; }
+  .slidev-layout .tl-bits { font-size: 28px; }
+  .tl-gewoon { font-size: 26px; }
+  .tl-teken { font-size: 26px; padding: 0 8px; }
+}
 </style>

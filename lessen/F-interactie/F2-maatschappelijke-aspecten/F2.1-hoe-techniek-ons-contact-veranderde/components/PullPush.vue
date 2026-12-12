@@ -125,4 +125,11 @@ const zin = computed(() => {
 .pp-zin { margin-top: 8px; font-size: 18px; color: var(--c-forest); font-weight: 700; }
 @keyframes pp-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .pp-rij { animation: none; } }
+@container dia (max-width: 700px) {
+  .pp-begrippen { flex-direction: column; gap: 6px; }
+  .pp-kop { min-width: 0; flex: 1 1 100%; }
+  .pp-knoppen button { min-height: 36px; padding: 2px 14px; font-size: 16px; }
+  .pp-kort { margin-left: 0; font-size: 16px; }
+  .pp-zin { font-size: 18px; }
+}
 </style>

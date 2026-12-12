@@ -78,4 +78,14 @@ const regels = computed(() => (toon.value
 .tr-teller.is-zichtbaar { opacity: 1; }
 .tr-teller b { font-size: 64px; font-weight: 900; color: var(--c-forest); line-height: 1; }
 @keyframes tr-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* Telefoon: het scherm boven de bel; regels breken af. */
+@container dia (max-width: 700px) {
+  .tr { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .tr-regel { font-size: 16px; }
+  .tr-regels { height: 300px; }
+  .tr-bel { font-size: 22px; min-height: 0; }
+  .tr-stip { font-size: 16px; }
+  .tr-zij { gap: 12px; }
+}
 </style>

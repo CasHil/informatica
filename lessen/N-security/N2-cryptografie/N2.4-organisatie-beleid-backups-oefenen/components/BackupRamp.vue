@@ -47,7 +47,10 @@ const totaal = (o: number) => overleeft[o].slice(0, klik.value).filter(Boolean).
       <span
         v-for="(r, j) in rampen" :key="j" class="br-cel"
         :class="{ 'is-uit': klik <= j, 'is-goed': overleeft[i][j], 'is-fout': !overleeft[i][j] }"
-      >{{ overleeft[i][j] ? 'blijft' : 'weg' }}</span>
+      >
+        <span class="br-rnaam">{{ r }}</span>
+        <span class="br-uitslag">{{ overleeft[i][j] ? 'blijft' : 'weg' }}</span>
+      </span>
     </div>
     <div class="br-som" :class="{ 'is-uit': klik < 5 }">
       <span>Overleeft</span>
@@ -70,4 +73,13 @@ const totaal = (o: number) => overleeft[o].slice(0, klik.value).filter(Boolean).
 .br-cel.is-fout { background: var(--c-sunflower); color: var(--c-ink); }
 .br-som { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; font-size: 18px; font-weight: 700; margin-top: 8px; transition: opacity 0.4s ease; }
 .br-som.is-uit { opacity: 0; }
+.br-rnaam { display: none; }
+@container dia (max-width: 700px) {
+  .br { width: 100%; }
+  .br-kop { display: none; }
+  .br-rij { grid-template-columns: 1fr; margin-bottom: 14px; }
+  .br-cel { justify-content: space-between; gap: 12px; padding: 2px 10px; min-height: 34px; text-align: left; }
+  .br-rnaam { display: block; font-size: 16px; font-weight: 400; line-height: 1.15; }
+  .br-som { grid-template-columns: 1fr; font-size: 18px; }
+}
 </style>

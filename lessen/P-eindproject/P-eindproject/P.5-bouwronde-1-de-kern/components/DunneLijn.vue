@@ -86,4 +86,14 @@ const plannen = [
 .dl-wat { margin-top: 12px; font-size: 20px; line-height: 1.25; min-height: 2.6em; color: var(--c-ink); }
 .dl-wat.is-belangrijk { font-weight: 700; }
 .slidev-layout p.dl-zeg { grid-column: 1 / -1; font-size: 24px; line-height: 1.3; margin: 10px 0 0; max-width: none; min-height: 1.4em; }
+
+/* Telefoon: de twee plannen onder elkaar, rasterkoppen minstens 16px. */
+@container dia (max-width: 700px) {
+  .dl { grid-template-columns: minmax(0, 1fr); }
+  .dl-raster, .dl-vraag .dl-raster { grid-template-columns: 74px repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .dl-kop, .dl-vraag .dl-kop { font-size: 16px; }
+  .dl-laag, .dl-vraag .dl-laag { font-size: 16px; }
+  .dl-vraag .dl-vak { height: 56px; }
+  .dl-wat { min-height: 0; margin-bottom: 8px; }
+}
 </style>

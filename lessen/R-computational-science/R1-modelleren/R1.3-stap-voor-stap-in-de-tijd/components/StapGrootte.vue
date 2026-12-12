@@ -93,4 +93,11 @@ const stapTekst = computed(() => (n.value ? fmt(dt.value) : '?'))
 .sg-echt { fill: none; stroke: var(--c-sunflower); stroke-width: 6; stroke-linecap: round; }
 .sg-lijn { fill: none; stroke: var(--c-forest); stroke-width: 3; stroke-linejoin: round; }
 .sg-punt { fill: var(--c-forest); }
+@container dia (max-width: 700px) {
+.sg { grid-template-columns: 1fr; }
+.sg .les-knop { min-height: 36px; }
+}
+@container dia (max-width: 700px) {
+.sg-as { font-size: 20px; }
+}
 </style>

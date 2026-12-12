@@ -7,7 +7,7 @@
  * Zet `clicks:` op de slide gelijk aan het aantal klikken (standaard 6: vijf keer twee
  * metingen, dan de streep).
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -37,11 +37,12 @@ const klein = computed(() => Math.min(...props.waarden))
 const groot = computed(() => Math.max(...props.waarden))
 const gemiddelde = computed(() => props.waarden.reduce((a, b) => a + b, 0) / props.waarden.length)
 
-const B = 848
+const stageBreedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const B = computed(() => (stageBreedte.value < 700 ? Math.max(300, stageBreedte.value - 40) : 848))
 const L = 30
-const R = B - 30
+const R = computed(() => B.value - 30)
 function x(w: number) {
-  return L + ((w - props.van) / (props.tot - props.van)) * (R - L)
+  return L + ((w - props.van) / (props.tot - props.van)) * (R.value - L)
 }
 const ticks = computed(() => {
   const uit: number[] = []
@@ -131,4 +132,7 @@ const D = 34
 .rm-streep line { stroke: var(--c-sunflower); stroke-width: 5; stroke-dasharray: 10 6; }
 .rm-haak line { stroke: var(--c-sunflower); stroke-width: 5; }
 .rm-tekst { font-size: 22px; font-weight: 700; fill: var(--c-ink); }
+@container dia (max-width: 700px) {
+  .rm-tekst { font-size: 20px; }
+}
 </style>

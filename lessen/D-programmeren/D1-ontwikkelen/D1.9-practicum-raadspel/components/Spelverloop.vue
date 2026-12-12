@@ -234,4 +234,13 @@ const nu = (b: Blok) => beeld.value.blok === b
   margin: 0;
   max-width: none;
 }
+
+/* Telefoon: schema boven, voorbeeldspel eronder. Het schema wordt ~0,8 verkleind, dus de tekst
+   erin is in viewBox-eenheden groter (21 wordt ruim 16px op het scherm). */
+@container dia (max-width: 700px) {
+  .sv { grid-template-columns: minmax(0, 1fr); gap: 12px 0; }
+  .sv-schema { width: 100%; height: auto; }
+  .sv-blok text { font-size: 21px; }
+  .sv-tak, .sv-bij, .sv-einde { font-size: 21px; }
+}
 </style>

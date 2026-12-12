@@ -59,4 +59,7 @@ const zin = computed(() => [
 .ob-groot { font-weight: 900; font-size: 32px; color: var(--c-forest); }
 @keyframes ob-in { from { transform: scale(0); } to { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .ob-stip { animation: none; } }
+@container dia (max-width: 700px) {
+  .ob-stippen { width: 100%; }
+}
 </style>

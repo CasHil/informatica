@@ -92,4 +92,8 @@ function status(i: number) {
 .slidev-layout p.pk-pers-tekst { font-size: 24px; line-height: 1.25; }
 @keyframes pk-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .pk-tegel { transition: none; } .slidev-layout p.pk-pers-naam { animation: none; } }
+@container dia (max-width: 700px) {
+.pk, .pk-alleen { grid-template-columns: 1fr; gap: 20px; }
+.slidev-layout p.pk-pers-naam { font-size: 36px; }
+}
 </style>

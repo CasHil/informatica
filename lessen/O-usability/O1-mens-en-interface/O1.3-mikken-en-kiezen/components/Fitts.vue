@@ -29,7 +29,7 @@ const doelLinks = computed(() => 40 + d.value * schaal - (rand.value ? 0 : w.val
   <div class="fit">
     <div class="fit-baan">
       <span class="fit-start" />
-      <span class="fit-doel" :class="{ 'is-rand': rand }" :style="rand ? { right: '0px', width: '60px' } : { left: doelLinks + 'px', width: doelBreedte + 'px' }" />
+      <span class="fit-doel" :class="{ 'is-rand': rand }" :style="rand ? { right: '0px', width: '7.5%' } : { left: doelLinks / 8 + '%', width: doelBreedte / 8 + '%' }" />
     </div>
     <div class="fit-regels">
       <label>Afstand D <b>{{ d }} mm</b>
@@ -62,4 +62,12 @@ const doelLinks = computed(() => 40 + d.value * schaal - (rand.value ? 0 : w.val
 .slidev-layout .fit-uit p { margin: 0; display: flex; flex-direction: column; font-size: 20px; }
 .fit-uit b { font-size: 40px; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 @media (prefers-reduced-motion: reduce) { .fit-doel { transition: none; } }
+@container dia (max-width: 700px) {
+  .fit { width: 100%; }
+  .fit-baan { width: 100%; }
+  .fit-regels { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .fit-regels input[type=range] { height: 34px; }
+  .fit-uit { flex-wrap: wrap; gap: 8px 24px; }
+  .fit .les-knop { padding: 10px 14px; }
+}
 </style>

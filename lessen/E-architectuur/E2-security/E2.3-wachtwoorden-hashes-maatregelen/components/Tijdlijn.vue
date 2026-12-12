@@ -7,7 +7,7 @@
  *
  *   <Tijdlijn />            zet `clicks: 4` op de slide
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -15,18 +15,23 @@ const { $clicks } = useSlideContext()
 const STAPPEN = 4
 const stap = computed(() => Math.min(STAPPEN, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 
-const X = { prev: 100, inc: 215, det: 330, rep: 560, cor: 770, eind: 860 }
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value <= 700)
+const X = computed(() => (smal.value
+  ? { prev: 40, inc: 110, det: 170, rep: 270, cor: 350, eind: 420 }
+  : { prev: 100, inc: 215, det: 330, rep: 560, cor: 770, eind: 860 }))
+const BR = computed(() => (smal.value ? 436 : 880))
 const BASIS = 150
 const HOOG = 90
 const y = (n: number) => BASIS - (n / 100) * HOOG
 
 interface Maat { naam: string; moment: string; voorbeeld: string; doel: string; x: number; klasse: string; vanaf: number }
-const MATEN: Maat[] = [
-  { naam: 'Preventie', moment: 'vooraf', voorbeeld: 'Updates installeren en geen onbekende usb-sticks gebruiken.', doel: 'Voorkomen dat het gebeurt.', x: X.prev, klasse: 'is-prev', vanaf: 1 },
-  { naam: 'Detectie', moment: 'bij het opmerken', voorbeeld: 'De virusscanner geeft alarm.', doel: 'Merken dat het gebeurt.', x: X.det, klasse: 'is-det', vanaf: 2 },
-  { naam: 'Repressie', moment: 'bij het stoppen', voorbeeld: 'De computer van het netwerk halen.', doel: 'De schade stoppen en beperken.', x: X.rep, klasse: 'is-rep', vanaf: 3 },
-  { naam: 'Correctie', moment: 'achteraf', voorbeeld: 'Een back-up terugzetten.', doel: 'De schade herstellen.', x: X.cor, klasse: 'is-cor', vanaf: 4 },
-]
+const MATEN = computed<Maat[]>(() => [
+  { naam: 'Preventie', moment: 'vooraf', voorbeeld: 'Updates installeren en geen onbekende usb-sticks gebruiken.', doel: 'Voorkomen dat het gebeurt.', x: X.value.prev, klasse: 'is-prev', vanaf: 1 },
+  { naam: 'Detectie', moment: 'bij het opmerken', voorbeeld: 'De virusscanner geeft alarm.', doel: 'Merken dat het gebeurt.', x: X.value.det, klasse: 'is-det', vanaf: 2 },
+  { naam: 'Repressie', moment: 'bij het stoppen', voorbeeld: 'De computer van het netwerk halen.', doel: 'De schade stoppen en beperken.', x: X.value.rep, klasse: 'is-rep', vanaf: 3 },
+  { naam: 'Correctie', moment: 'achteraf', voorbeeld: 'Een back-up terugzetten.', doel: 'De schade herstellen.', x: X.value.cor, klasse: 'is-cor', vanaf: 4 },
+])
 
 const TEKSTEN = [
   'Deze tijdlijn volgt een virus op een schoolcomputer. Het komt binnen via een onbekende usb-stick. Een maatregel kan op vier momenten werken.',
@@ -37,21 +42,21 @@ const TEKSTEN = [
 ]
 const tekst = computed(() => TEKSTEN[stap.value])
 
-const sporen = [
-  { van: 2, punten: `${X.inc},${y(0)} ${X.det},${y(45)} ${X.rep},${y(80)}` },
-  { van: 3, punten: `${X.rep},${y(80)} ${X.cor},${y(80)}` },
-  { van: 4, punten: `${X.cor},${y(80)} ${X.eind},${y(0)}` },
-]
+const sporen = computed(() => [
+  { van: 2, punten: `${X.value.inc},${y(0)} ${X.value.det},${y(45)} ${X.value.rep},${y(80)}` },
+  { van: 3, punten: `${X.value.rep},${y(80)} ${X.value.cor},${y(80)}` },
+  { van: 4, punten: `${X.value.cor},${y(80)} ${X.value.eind},${y(0)}` },
+])
 const kaartX = (m: Maat) => Math.max(0, Math.min(880 - 205, m.x - 102))
 </script>
 
 <template>
   <div class="tl">
     <div class="tl-veld">
-      <svg class="tl-svg" viewBox="0 0 880 200" width="880" height="200" aria-hidden="true">
-        <line :x1="0" :y1="BASIS" :x2="880" :y2="BASIS" class="tl-as" />
+      <svg class="tl-svg" :viewBox="`0 0 ${BR} 200`" :width="smal ? undefined : 880" :height="smal ? undefined : 200" aria-hidden="true">
+        <line :x1="0" :y1="BASIS" :x2="BR" :y2="BASIS" class="tl-as" />
         <text x="4" y="20" class="tl-label">schade</text>
-        <text x="876" y="170" text-anchor="end" class="tl-label">tijd</text>
+        <text :x="BR - 4" y="170" text-anchor="end" class="tl-label">tijd</text>
         <polyline v-for="s in sporen" :key="s.van" :points="s.punten" class="tl-schade" :class="{ 'is-aan': stap >= s.van }" />
         <line :x1="X.inc" :y1="BASIS - 100" :x2="X.inc" :y2="BASIS + 14" class="tl-inc" />
         <text :x="X.inc + 6" :y="BASIS - 90" class="tl-inctekst">virus komt binnen</text>
@@ -102,4 +107,13 @@ const kaartX = (m: Maat) => Math.max(0, Math.min(880 - 205, m.x - 102))
 .tl-kaart em { font-size: 14px; font-style: normal; font-weight: 700; margin-top: 3px; }
 .slidev-layout p.tl-tekst { margin: 6px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }
 @media (prefers-reduced-motion: reduce) { .tl-schade, .tl-kaart, .tl-punt circle { transition: none; } }
+@container dia (max-width: 700px) {
+  .tl { width: 100%; }
+  .tl-veld { height: auto; }
+  .tl-svg { position: static; width: 100%; height: auto; display: block; }
+  .tl-label, .tl-inctekst { font-size: 16px; }
+  .tl-kaart { position: static; width: 100%; margin-top: 8px; left: auto !important; }
+  .tl-kaart b { font-size: 20px; }
+  .tl-kaart i, .tl-kaart span, .tl-kaart em { font-size: 16px; }
+}
 </style>

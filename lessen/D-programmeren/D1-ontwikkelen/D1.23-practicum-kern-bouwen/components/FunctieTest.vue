@@ -124,3 +124,16 @@ const zinnen = [
   min-height: 2.7em;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .ft { grid-template-columns: minmax(0, 1fr); }
+  .ft-code { font-size: 16px; overflow-x: auto; }
+  .ft-nr { font-size: 16px; padding-top: 0; }
+  .ft-kop, .slidev-layout .ft-kop code, .ft-proef span, .ft-rij.is-kop, .ft-rij i, .slidev-layout .ft-rij code { font-size: 16px; }
+  .ft-rij { grid-template-columns: minmax(0, 1fr) 58px 64px; font-size: 16px; }
+  .slidev-layout .ft-rij code { white-space: pre-wrap; overflow-wrap: anywhere; display: block; }
+  .ft-w, .ft-u { font-size: 16px; }
+  .ft-proef span { white-space: normal; }
+}
+</style>

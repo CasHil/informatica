@@ -4,7 +4,7 @@
  * per klik komt er een stap bij. De waarden komen uit dezelfde dubbele precisie
  * als in Python. Zet `clicks: 11` op de slide.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
@@ -25,10 +25,12 @@ const t = computed(() => waarden.value[k.value])
 const doorgaan = computed(() => t.value < 1.0)
 const klaar = computed(() => !doorgaan.value)
 
-const B = 840
+// On a narrow stage (/vis/ on a phone) the timeline is drawn narrower so its text stays readable.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const B = computed(() => (breedte.value < 700 ? 420 : 840))
 const L = 30
 const R = 40
-function x(w: number) { return L + (w / 1.1) * (B - L - R) }
+function x(w: number) { return L + (w / 1.1) * (B.value - L - R) }
 function tekst(w: number) { return String(w).replace('.', ',') }
 const bijna = computed(() => k.value === 10)
 const opmerking = computed(() => {
@@ -95,4 +97,8 @@ const opmerking = computed(() => {
 .tl-etiket { font-size: 18px; font-style: italic; }
 .tl-mono { font-family: var(--f-mono); font-size: 22px; }
 .slidev-layout p.tl-zin { margin-top: 10px; min-height: 1.4em; }
+@container dia (max-width: 700px) {
+.tl-svg { width: 100%; height: auto; }
+.tl-paneel { flex-wrap: wrap; gap: 6px 24px; }
+}
 </style>

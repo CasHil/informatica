@@ -50,4 +50,10 @@ const rijen = [
 .slidev-layout .kt-rij .kt-code { color: var(--c-moss); }
 .slidev-layout p.kt-voorbeeld { font-size: 22px; margin-top: 4px; transition: opacity 0.4s ease; }
 .slidev-layout p.kt-voorbeeld code { font-size: 22px; font-weight: 700; }
+@container dia (max-width: 700px) {
+  .kt { width: 100%; }
+  .kt-kop { display: none; }
+  .kt-rij { grid-template-columns: 90px 1fr; height: auto; padding: 2px 0; gap: 0 8px; }
+  .kt-rij > span { grid-column: 1 / -1; padding: 0 8px; }
+}
 </style>

@@ -108,4 +108,13 @@ const kromme = computed(() => {
 .mist-in { width: 80px; font-family: var(--f-sans); font-size: 22px; padding: 2px 8px; border: 2px solid var(--c-forest); border-radius: var(--r-sm); background: var(--c-cream); color: var(--c-ink); }
 .mist-hulp { font-size: 18px; color: var(--c-forest); cursor: pointer; }
 .mist-melding { margin-top: 8px; font-size: 18px; color: var(--c-forest); font-weight: 700; }
+@container dia (max-width: 700px) {
+  .mist { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .mist-plot { width: 100%; }
+  .mist-tik { font-size: 16px; }
+  .mist-in { padding: 6px 8px; width: 90px; }
+  .mist-knoppen .les-knop { min-height: 38px; min-width: 44px; }
+  .mist-hulp { display: flex; align-items: center; gap: 10px; }
+  .mist-hulp input { width: 34px; height: 34px; margin: 0; }
+}
 </style>

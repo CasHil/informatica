@@ -101,4 +101,9 @@ function opnieuw() {
 .slidev-layout p.rm-melding { font-size: 24px; margin: 12px 0 0; min-height: 34px; }
 .rm-knoppen { display: flex; gap: 12px; align-items: center; margin-top: 10px; }
 .rm-stappen { margin: 0 0 0 10px; }
+@container dia (max-width: 700px) {
+  .rm .les-knop { min-height: 40px; }
+  .rm-knoppen { flex-wrap: wrap; }
+  .rm-nu { font-size: 38px; flex-wrap: wrap; }
+}
 </style>

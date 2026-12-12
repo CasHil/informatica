@@ -7,7 +7,7 @@
  *
  *   <Zaagtand />   <Zaagtand :start="[2, 8]" :capaciteit="12" :rondes="13" />
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const props = withDefaults(defineProps<{
@@ -36,9 +36,13 @@ const { $clicks } = useSlideContext()
 const getoond = computed(() =>
   Math.min(Math.max(0, ($clicks.value ?? 0) - props.at + 1), props.rondes))
 
-const B = 848, H = 250, L = 8, onder = 28
+// Breedte van het podium: 960 in de dia's. Op een smalle telefoon krijgt de tekening de breedte van het podium.
+const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => breedte.value < 700)
+const B = computed(() => (smal.value ? breedte.value - 40 : 848))
+const H = 250, L = 8, onder = 28
 const ymax = 18
-const slot = computed(() => (B - L) / props.rondes)
+const slot = computed(() => (B.value - L) / props.rondes)
 const eenheid = (H - onder) / ymax
 const y = (v: number) => H - onder - v * eenheid
 
@@ -53,7 +57,7 @@ const zin = computed(() => {
 
 <template>
   <div class="zt">
-    <svg :viewBox="`0 0 ${B} ${H}`" width="848" :height="H" role="img" aria-label="Lijndiagram: pakketjes per ronde van twee afzenders ten opzichte van de capaciteit">
+    <svg :viewBox="`0 0 ${B} ${H}`" :width="B" :height="H" role="img" aria-label="Lijndiagram: pakketjes per ronde van twee afzenders ten opzichte van de capaciteit">
       <line :x1="L" :x2="B" :y1="y(capaciteit)" :y2="y(capaciteit)" stroke="var(--c-ink)" stroke-width="2" stroke-dasharray="8 6" />
       <text :x="L + 2" :y="y(capaciteit) - 6" class="zt-t">capaciteit {{ capaciteit }}</text>
       <g v-for="(r, i) in alle.slice(0, getoond)" :key="i">
@@ -62,8 +66,8 @@ const zin = computed(() => {
         <text :x="L + i * slot + slot / 2" :y="y(r.sam) + 17" text-anchor="middle" class="zt-t is-licht">{{ r.sam }}</text>
         <text :x="L + i * slot + slot / 2" :y="y(r.sam + r.noor) + 17" text-anchor="middle" class="zt-t">{{ r.noor }}</text>
         <g v-if="r.verlies">
-          <rect :x="L + i * slot + slot * 0.1" :y="y(r.totaal) - 26" :width="slot * 0.8" height="22" rx="4" fill="var(--c-sunflower)" />
-          <text :x="L + i * slot + slot / 2" :y="y(r.totaal) - 10" text-anchor="middle" class="zt-t">weg</text>
+          <rect :x="L + i * slot + slot / 2 - Math.max(slot * 0.8, smal ? 40 : 0) / 2" :y="y(r.totaal) - (smal ? 28 : 26)" :width="Math.max(slot * 0.8, smal ? 40 : 0)" :height="smal ? 24 : 22" rx="4" fill="var(--c-sunflower)" />
+          <text :x="L + i * slot + slot / 2" :y="y(r.totaal) - (smal ? 10 : 10)" text-anchor="middle" class="zt-t">weg</text>
         </g>
         <text :x="L + i * slot + slot / 2" :y="H - 8" text-anchor="middle" class="zt-t is-klein">{{ i + 1 }}</text>
       </g>
@@ -84,4 +88,8 @@ const zin = computed(() => {
 .zt-noor { background: var(--c-sage); }
 .zt-legenda .zt-as { width: auto; height: auto; margin-left: auto; }
 .slidev-layout p.zt-zin { font-size: 22px; min-height: 2.6em; margin-top: 6px; max-width: 848px; }
+@container dia (max-width: 700px) {
+  .zt-t, .zt-t.is-klein { font-size: 16px; }
+  .slidev-layout p.zt-zin { max-width: 100%; }
+}
 </style>

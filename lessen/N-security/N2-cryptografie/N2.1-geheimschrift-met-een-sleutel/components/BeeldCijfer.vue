@@ -54,4 +54,10 @@ const beelden = [
 .bc-blok { width: 26px; height: 26px; border-radius: 3px; }
 .slidev-layout p.bc-naam { font-size: var(--t-heading); font-weight: 700; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { .bc-deel { transition: none; } }
+@container dia (max-width: 700px) {
+  .bc { flex-direction: column; gap: 16px; }
+  .bc-deel { display: flex; align-items: center; gap: 20px; }
+  .bc-blok { width: 20px; height: 20px; }
+  .slidev-layout p.bc-naam { margin-top: 0; }
+}
 </style>

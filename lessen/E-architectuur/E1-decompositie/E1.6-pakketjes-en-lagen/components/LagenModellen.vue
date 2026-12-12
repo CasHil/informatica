@@ -79,12 +79,12 @@ function plekken(m: Model) {
 <template>
   <div class="lm">
     <div class="lm-veld">
-      <div v-for="(m, i) in MODELLEN" :key="m.titel" class="lm-kol" :class="{ 'is-zichtbaar': zichtbaar(m) }" :style="{ left: `${XS[i]}px` }">
+      <div v-for="(m, i) in MODELLEN" :key="m.titel" class="lm-kol" :class="{ 'is-zichtbaar': zichtbaar(m) }" :style="{ left: `${XS[i]}px`, '--k': i }">
         <div class="lm-kop"><b>{{ m.titel }}</b> <span>{{ m.sub }}</span></div>
         <div
           v-for="l in plekken(m)" :key="l.naam"
           class="lm-laag" :class="[`is-${l.familie}`, { 'is-nieuw': opvallend(m, l) }]"
-          :style="{ top: `${l.top + 36}px`, height: `${l.hoog - 4}px`, width: `${BREED}px` }"
+          :style="{ top: `${l.top + 36}px`, height: `${l.hoog - 4}px`, width: `${BREED}px`, '--t': l.top }"
         >{{ l.naam }}</div>
       </div>
     </div>
@@ -107,4 +107,13 @@ function plekken(m: Model) {
 .lm-laag.is-nieuw { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 6px #d62828; }
 .slidev-layout p.lm-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }
 @media (prefers-reduced-motion: reduce) { .lm-kol, .lm-laag { transition: none; } }
+@container dia (max-width: 700px) {
+  .lm { width: 100%; }
+  .lm-veld { height: 318px; }
+  .lm-kol { left: calc(var(--k) * 33.333%) !important; width: calc(33.333% - 6px); }
+  .lm-kop { height: 48px; font-size: 16px; line-height: 1.1; }
+  .lm-kop b { display: block; font-size: 20px; }
+  .lm-kop span { display: block; }
+  .lm-laag { top: calc(var(--t) * 1px + 52px) !important; width: 100% !important; font-size: 16px; }
+}
 </style>

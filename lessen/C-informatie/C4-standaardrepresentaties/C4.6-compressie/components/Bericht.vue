@@ -56,4 +56,10 @@ const totaal = computed(() => uren.value.reduce((s, u) => s + u.code.length, 0))
 .be-legenda { font-size: 18px; color: var(--c-moss); margin: 8px 0 0; }
 .be-totaal { font-size: 30px; margin: 10px 0 0; transition: opacity 0.3s ease; }
 .be-totaal b { font-family: var(--f-mono); background: var(--c-sunflower); color: var(--c-ink); border-radius: var(--r-sm); padding: 0 10px; }
+@container dia (max-width: 700px) {
+  .be-rij { flex-wrap: wrap; gap: 10px 2px; max-width: 440px; }
+  .be-uur { width: 54px; }
+  .be-vak { width: 44px; }
+  .be-totaal { font-size: 26px; }
+}
 </style>

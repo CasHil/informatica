@@ -150,4 +150,11 @@ lijn ({{ lijn.x1 }}, {{ lijn.y1 }}) naar ({{ lijn.x2 }}, {{ lijn.y2 }}) dikte {{
 .slidev-layout p.vb2-getal { font-size: 16px; margin: 4px 0 0; color: var(--c-moss); font-variant-numeric: tabular-nums; }
 .slidev-layout p.vb2-zeg { font-size: 17px; margin: 8px 0 0; line-height: 1.3; min-height: 3.2em; }
 .slidev-layout p.vb2-kies { font-size: 16px; font-weight: 700; margin: 6px 0 0; color: var(--c-forest); line-height: 1.3; }
+@container dia (max-width: 700px) {
+  .vb2-zoom input { height: 34px; }
+  .vb2-kol h4 span { font-size: 16px; }
+  .slidev-layout pre.vb2-code { font-size: 16px !important; }
+  .slidev-layout p.vb2-pix { font-size: 16px; }
+  .slidev-layout p.vb2-zeg { font-size: 18px; }
+}
 </style>

@@ -50,4 +50,13 @@ const uren = [0, 4, 8, 12, 16, 20, 24]
 .tl-uurtekst { position: absolute; top: 156px; font-size: 20px; font-weight: 700; white-space: nowrap; transition: opacity 0.4s ease; }
 .tl-uurtekst.is-uit { opacity: 0; }
 .tl-noot { position: absolute; top: 190px; font-size: 22px; transition: opacity 0.4s ease; }
+@container dia (max-width: 700px) {
+  .tl { width: 100%; height: 340px; }
+  .tl-tik { font-size: 16px; }
+  .tl-tik:nth-of-type(7) { transform: translateX(-100%); }
+  .tl-label { font-size: 16px; }
+  .tl-balk { font-size: 16px; padding: 4px 6px; white-space: normal; line-height: 1.15; overflow: visible; }
+  .tl-uurtekst { font-size: 16px; }
+  .tl-noot { font-size: 18px; top: 200px; }
+}
 </style>

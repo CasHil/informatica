@@ -108,4 +108,9 @@ const tekstStatus: Record<Status, string> = { nog: '', wacht: 'wacht', ok: 'beve
 .hs-pijl.is-kwijt { background: var(--c-ink); color: var(--c-cream); }
 .slidev-layout .hs-tekst { margin: 10px 0 0; font-size: 24px; font-weight: 700; min-height: 36px; }
 .slidev-layout .hs-teller { margin: 4px 0 0; font-size: 20px; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .hs-rij { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .hs-kop { grid-column: 1 / -1; }
+  .hs-doos small { font-size: 16px; }
+}
 </style>

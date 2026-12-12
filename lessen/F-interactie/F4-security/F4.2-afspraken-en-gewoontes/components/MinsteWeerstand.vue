@@ -76,4 +76,8 @@ const zinnen = computed(() => {
 @media (prefers-reduced-motion: reduce) {
   .mw-weg, .mw-zin { transition: none; }
 }
+@container dia (max-width: 700px) {
+  .mw-rij { flex-wrap: wrap; }
+  .mw-blok { width: calc(33.333% - 4px); box-sizing: border-box; min-height: 72px; }
+}
 </style>

@@ -5,25 +5,24 @@
  * alleen af van het kliknummer, dus terug en direct springen geeft hetzelfde beeld.
  * Klik 0: de hele graaf. 1: Sam. 2: zijn vrienden. 3: hun boeken. 4: wat Sam al las valt af.
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
 const klik = computed(() => $clicks.value ?? 0)
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
+const smal = computed(() => stageB.value < 700)
+const BREED = computed(() => (smal.value ? 435 : 710))
+const RM = computed(() => (smal.value ? 28 : 34))
+const BW = computed(() => (smal.value ? 132 : 160))
 
-const mensen: Record<string, { x: number; y: number }> = {
-  Lotte: { x: 70, y: 120 },
-  Milan: { x: 180, y: 120 },
-  Yara: { x: 290, y: 120 },
-  Noor: { x: 400, y: 120 },
-  Sam: { x: 510, y: 120 },
-  Daan: { x: 620, y: 120 },
-}
-const boeken: Record<string, { x: number; y: number }> = {
-  'Code en koffie': { x: 250, y: 270 },
-  Sterrenkijken: { x: 440, y: 270 },
-  'Het stille meer': { x: 640, y: 270 },
-}
+const NAMEN = ['Lotte', 'Milan', 'Yara', 'Noor', 'Sam', 'Daan']
+const BOEKNAMEN = ['Code en koffie', 'Sterrenkijken', 'Het stille meer']
+const mensen = computed(() => Object.fromEntries(NAMEN.map((n, i) => [n, { x: smal.value ? 35 + i * 73 : 70 + i * 110, y: 120 }])) as Record<string, { x: number; y: number }>)
+const boeken = computed(() => {
+  const xs = smal.value ? [68, 217, 367] : [250, 440, 640]
+  return Object.fromEntries(BOEKNAMEN.map((n, i) => [n, { x: xs[i], y: 270 }])) as Record<string, { x: number; y: number }>
+})
 const vriendLijnen: [string, string][] = [
   ['Sam', 'Noor'], ['Sam', 'Daan'], ['Noor', 'Yara'],
   ['Daan', 'Milan'], ['Yara', 'Milan'], ['Milan', 'Lotte'],
@@ -65,9 +64,9 @@ function boekStijl(naam: string) {
   return ''
 }
 function boog(a: string, b: string) {
-  const p = mensen[a]
-  const q = mensen[b]
-  if (Math.abs(p.x - q.x) > 150) {
+  const p = mensen.value[a]
+  const q = mensen.value[b]
+  if (Math.abs(p.x - q.x) > (smal.value ? 100 : 150)) {
     const mx = (p.x + q.x) / 2
     return `M${p.x} ${p.y} Q${mx} -10 ${q.x} ${q.y}`
   }
@@ -77,7 +76,7 @@ function boog(a: string, b: string) {
 
 <template>
   <div class="vp">
-    <svg viewBox="0 0 710 330" class="vp-svg" role="img" aria-label="Graaf van lezers en boeken">
+    <svg :viewBox="`0 0 ${BREED} 330`" class="vp-svg" role="img" aria-label="Graaf van lezers en boeken">
       <path
         v-for="[a, b] in vriendLijnen"
         :key="a + b"
@@ -88,17 +87,17 @@ function boog(a: string, b: string) {
       <line
         v-for="[a, b] in leesLijnen"
         :key="a + b"
-        :x1="mensen[a].x" :y1="mensen[a].y + 28"
+        :x1="mensen[a].x" :y1="mensen[a].y + RM - 6"
         :x2="boeken[b].x" :y2="boeken[b].y - 22"
         class="vp-lees"
         :class="{ 'is-actief': leesActief(a, b) }"
       />
       <g v-for="(p, naam) in mensen" :key="naam" :class="mensStijl(naam)">
-        <circle :cx="p.x" :cy="p.y" r="34" class="vp-mens" />
+        <circle :cx="p.x" :cy="p.y" :r="RM" class="vp-mens" />
         <text :x="p.x" :y="p.y + 6" class="vp-naam">{{ naam }}</text>
       </g>
       <g v-for="(p, naam) in boeken" :key="naam" :class="boekStijl(naam)">
-        <rect :x="p.x - 80" :y="p.y - 22" width="160" height="44" rx="8" class="vp-boek" />
+        <rect :x="p.x - BW / 2" :y="p.y - 22" :width="BW" height="44" rx="8" class="vp-boek" />
         <text :x="p.x" :y="p.y + 6" class="vp-naam">{{ naam }}</text>
       </g>
     </svg>
@@ -128,5 +127,8 @@ function boog(a: string, b: string) {
   font-weight: 700;
   color: var(--c-forest);
   min-height: 1.4em;
+}
+@container dia (max-width: 700px) {
+  .vp-naam { font-size: 16px; }
 }
 </style>

@@ -115,3 +115,13 @@ const zinnen = [
   min-height: 1.4em;
 }
 </style>
+
+<style>
+@container dia (max-width: 700px) {
+  .zg { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .zg-wie { font-size: 18px; }
+  .zg-naam, .zg-tag, .zg-scherm, .zg-verwacht, .zg-kop { font-size: 16px; }
+  .zg-kop { margin-top: 12px; }
+  .zg-rij { grid-template-columns: 216px minmax(0, 1fr); }
+}
+</style>

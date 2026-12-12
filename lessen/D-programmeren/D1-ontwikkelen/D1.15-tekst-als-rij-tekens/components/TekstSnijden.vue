@@ -89,4 +89,7 @@ p.ts-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.
 p.ts-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (prefers-reduced-motion: reduce) { .ts-vak, .ts-resultaat { transition: none; } }
 @media (max-width: 640px) { .ts-vak b { font-size: 18px; } p.ts-tekst { font-size: 17px; } }
+@container dia (max-width: 700px) {
+  .ts-nr, .ts-label { font-size: 16px; }
+}
 </style>

@@ -74,4 +74,9 @@ const zeg = computed(() => [
 .ei-punt.is-goed { background: var(--c-sage); color: var(--c-forest-deep, var(--c-forest)); }
 .ei-punt.is-fout { background: var(--c-sunflower); color: var(--c-ink); }
 .slidev-layout p.ei-zeg { font-size: 21px; margin: 10px 0 0; max-width: none; min-height: 2.6em; }
+@container dia (max-width: 700px) {
+  .ei-rij { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .ei-lab { font-size: 16px; }
+  .slidev-layout p.ei-zeg { font-size: 20px; }
+}
 </style>

@@ -99,6 +99,12 @@ const tekst = computed(() => {
 .gv-gem { margin: 10px 0 0; font-size: 20px; font-weight: 800; color: #d62828; opacity: 0; transition: opacity 300ms ease; }
 .gv-gem.is-aan { opacity: 1; }
 .gv-tekst { margin: 6px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
+@container dia (max-width: 700px) {
+  .gv-rijen { grid-template-columns: 1fr; }
+  .gv-staaf { font-size: 16px; }
+  .gv-tel small, .gv-geval { font-size: 16px; }
+  .gv-tekst { font-size: 18px; }
+}
 @media (prefers-reduced-motion: reduce) { .gv-balk span, .gv-kol, .gv-gem { transition: none; } }
 @media (max-width: 640px) { .gv-rijen { grid-template-columns: 1fr; } .gv-tekst { font-size: 17px; } }
 </style>

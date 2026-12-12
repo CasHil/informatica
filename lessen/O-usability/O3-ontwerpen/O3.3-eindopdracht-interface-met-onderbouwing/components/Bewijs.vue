@@ -6,7 +6,7 @@
  * Klik 2: wat de sterke uitspraken gemeen hebben.
  * Het beeld hangt alleen af van het kliknummer (zet `clicks:` op 2).
  */
-import { computed } from 'vue'
+import { computed, inject, ref, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const { $clicks } = useSlideContext()
@@ -18,7 +18,9 @@ const zinnen = [
   { l: 'C', sterkte: 1, naam: 'Mening', tekst: 'Ik vind de knop mooi.' },
   { l: 'D', sterkte: 3, naam: 'Model en test', tekst: 'De knop is groot (Fitts). 2 van 2 testers tikten hem de eerste keer goed.' },
 ]
-const RIJ = 80
+const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
+const smal = computed(() => stageB.value < 700)
+const RIJ = computed(() => (smal.value ? 160 : 80)) // narrow: every row is a card of two lines
 const volgorde = [...zinnen].sort((a, b) => b.sterkte - a.sterkte).map((z) => z.l)
 const plek = (l: string) => (klik.value >= 1 ? volgorde.indexOf(l) : zinnen.findIndex((z) => z.l === l))
 </script>
@@ -46,4 +48,12 @@ const plek = (l: string) => (klik.value >= 1 ? volgorde.indexOf(l) : zinnen.find
 .slidev-layout p.bw-regel { font-size: 22px; font-weight: 700; margin: 14px 0 0; opacity: 0; transition: opacity 0.4s; }
 .slidev-layout p.bw-regel.is-aan { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .bw-rij, .bw-s, .bw-regel { transition: none; } }
+@container dia (max-width: 700px) {
+  .bw { width: 100%; }
+  .bw-rij { grid-template-columns: 30px minmax(0, 1fr); grid-template-rows: 1fr auto; row-gap: 6px; padding: 8px 10px 8px 6px; }
+  .bw-l { grid-row: 1 / 3; align-self: start; }
+  .bw-t { font-size: 18px; align-self: start; }
+  .bw-s { grid-column: 2; }
+  .slidev-layout p.bw-regel { font-size: 20px; }
+}
 </style>

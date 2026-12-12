@@ -65,4 +65,9 @@ const pad = (y: number[]) => y.map((v, i) => `${px(i)},${py(v)}`).join(' ')
 .vk-naam { font-weight: 700; color: var(--c-forest); }
 .vk-regel b { grid-column: 2; font-size: 28px; font-variant-numeric: tabular-nums; }
 .vk-gem { grid-column: 2; color: var(--c-moss); font-size: 18px; margin-top: -4px; }
+@container dia (max-width: 700px) {
+  .vk { grid-template-columns: 1fr; gap: 12px; }
+  .vk-plot { width: 100%; }
+  .vk-tik { font-size: 19px; }
+}
 </style>

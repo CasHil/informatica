@@ -60,4 +60,12 @@ const lijn = computed(() => reeks.value.map((p, i) => `${i ? 'L' : 'M'}${X(p.min
 .kd-cijfers div { display: flex; flex-direction: column; }
 .kd-cijfers b { font-size: 40px; line-height: 1; color: var(--c-forest); }
 .kd-cijfers span { font-size: 17px; color: var(--c-moss); }
+@container dia (max-width: 700px) {
+  .kd { flex-direction: column; align-items: stretch; gap: 12px; }
+  .kd-links { width: auto; }
+  .kd-svg { width: 100%; }
+  .kd-as { font-size: 23px; }
+  .kd-knoppen .les-knop { min-height: 40px; }
+  .kd-cijfers { flex-direction: row; flex-wrap: wrap; gap: 8px 24px; }
+}
 </style>
