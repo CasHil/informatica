@@ -678,12 +678,15 @@ ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.ker
     }))
   })
 
+  const drieD = visAlle.filter((v) => /3D$/.test(v.component))
   const groepen = domeinen.map((d) => ({ d, lessen: d.rijen.map((r) => r.code).filter((c) => info.get(c).domein === d && (visPerLes.get(c) ?? []).length) })).filter((g) => g.lessen.length)
   const inhoud = `<section class="paneel">
 <p class="pad"><a href="/">Alle lessen</a></p>
 <h1>Zelf proberen</h1>
 <p class="lead">${visAlle.length} interactieve visualisaties uit de lessen. Speel ermee, verander de invoer en kijk wat er gebeurt. Bij elke visualisatie staan opdrachten die je op weg helpen.</p>
 </section>
+<nav class="vis-sprong" aria-label="Spring naar een domein">${groepen.map(({ d }) => `<a href="#domein-${d.slug}"><b>${esc(d.letter)}</b> ${esc(d.naam)}</a>`).join('')}</nav>
+${drieD.length ? `<section class="blok vis-3d" id="in-3d"><h2>In 3D</h2><p>Draai, zoom en klik: deze visualisaties laten iets zien wat plat niet lukt.</p><ul class="lijst">${drieD.map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)} <span class="code">${esc(v.code)}</span></span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul></section>` : ''}
 ${groepen.map(({ d, lessen: cs }) => `<section class="blok" id="domein-${d.slug}"><h2>${esc(d.letter)} ${esc(d.naam)}</h2>${cs.map((c) => `<h3 id="les-${c}"><a href="/les/${c}/"><span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}</a></h3><ul class="lijst">${visPerLes.get(c).map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}</span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul>`).join('')}</section>`).join('\n')}`
   schrijf('/vis/', pagina({ titel: `Zelf proberen | ${config.titel}`, beschrijving: `${visAlle.length} interactieve visualisaties uit de lessen informatica voor havo en vwo.`, klasse: 'vis-index', inhoud }))
 }
