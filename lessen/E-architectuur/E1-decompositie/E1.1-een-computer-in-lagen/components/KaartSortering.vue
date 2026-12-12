@@ -57,9 +57,12 @@ const gesorteerd = (laag: number) => props.klaar || stap.value >= klik(laag)
 
 const plekken = computed(() => {
   const teller = [0, 0, 0]
-  return props.kaarten.map((k, i) => {
+  // The cards still on the pile close up, so the pile never covers a layer that is already sorted.
+  let hoop = 0
+  return props.kaarten.map((k) => {
     const slot = teller[k.laag]++
     const sorteer = gesorteerd(k.laag)
+    const i = sorteer ? 0 : hoop++
     return {
       ...k,
       slot,

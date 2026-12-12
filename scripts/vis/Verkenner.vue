@@ -188,10 +188,20 @@ let piek = 0
 let gemetenBreed = -1
 let gemetenSleutel = -1
 let meetRonde = 0
+// offsetHeight misses absolutely placed parts that hang below the content; scrollHeight counts them
+const hoogteVan = (el?: HTMLElement) => (el ? Math.max(el.offsetHeight, el.scrollHeight) : 0)
 function zetHoogte() {
-  const h = dia.value?.offsetHeight ?? 0
-  piek = Math.max(piek, h)
-  hoogte.value = Math.max(h, maxHoogte.value, piek) || hoogte.value
+  const h = hoogteVan(dia.value)
+  if (!maxHoogte.value) piek = Math.max(piek, h)
+  else if (h > Math.max(maxHoogte.value, piek)) {
+    // Taller than measured: only believe it if it lasts. While rows move, the leaving and the
+    // arriving rows take up room for a frame or two; that height is not real.
+    setTimeout(() => {
+      const nu = hoogteVan(dia.value)
+      if (nu > Math.max(maxHoogte.value, piek)) { piek = nu; hoogte.value = Math.max(maxHoogte.value, piek) }
+    }, 400)
+  }
+  hoogte.value = Math.max(maxHoogte.value, piek) || h || hoogte.value
 }
 const beeld = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
 async function meetStappen() {
@@ -207,7 +217,7 @@ async function meetStappen() {
     if (ronde !== meetRonde) return
     meetKlik.value = k
     await nextTick(); await beeld()
-    max = Math.max(max, meetDia.value?.offsetHeight ?? 0)
+    max = Math.max(max, hoogteVan(meetDia.value))
   }
   if (ronde !== meetRonde) return
   meetAan.value = false
@@ -272,7 +282,7 @@ onMounted(() => {
   ro = new ResizeObserver((items) => {
     for (const i of items) {
       if (i.target === podium.value) plan()
-      else { zetHoogte(); if (smal.value) naRust() }
+      else naRust() // after animations settle: a row that is leaving still takes up room until then
     }
   })
   if (podium.value) ro.observe(podium.value)

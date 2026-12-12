@@ -93,6 +93,8 @@ const LAYOUT = () => {
   for (let i = 0; i < vakken.length; i++) for (let j = i + 1; j < vakken.length; j++) {
     const a = vakken[i], c = vakken[j]
     if (a.el === c.el) continue
+    // the same text on the same spot is a deliberate copy (a blurred layer, a ghost of a moving value)
+    if (a.t === c.t && Math.abs(a.b.left - c.b.left) < 3 && Math.abs(a.b.top - c.b.top) < 3) continue
     const ox = Math.min(a.b.right, c.b.right) - Math.max(a.b.left, c.b.left)
     const oy = Math.min(a.b.bottom, c.b.bottom) - Math.max(a.b.top, c.b.top)
     if (ox <= 0 || oy <= 0) continue
@@ -202,7 +204,10 @@ for (const v of paginas) {
       const sprongen = []
       for (let i = 1; i <= v.stappen; i++) {
         await pg.keyboard.press('ArrowRight')
-        await pg.waitForTimeout(450)
+        await pg.waitForTimeout(100)
+        // let the step's animations finish first: cards flying past each other are not a bug
+        await pg.evaluate(() => Promise.race([Promise.allSettled(document.getAnimations().filter((a) => a.effect?.getTiming?.().iterations !== Infinity).map((a) => a.finished)), new Promise((r) => setTimeout(r, 3000))]))
+        await pg.waitForTimeout(150)
         const m = await pg.evaluate(LAYOUT)
         if (Math.abs(m.y - y0) > 2) sprongen.push(`${i}: ${m.y - y0 > 0 ? '+' : ''}${m.y - y0}px`)
         opmerkingen.push(...layoutFouten(m, `stap ${i}`))

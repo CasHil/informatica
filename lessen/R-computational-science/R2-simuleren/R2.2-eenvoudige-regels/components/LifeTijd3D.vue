@@ -226,7 +226,8 @@ onBeforeUnmount(() => {
 <template>
   <div class="lt">
     <div ref="doek" class="lt-doek">
-      <span v-for="(l, i) in tijdLabels" :key="i" class="lt-tijd" :class="{ 'is-nu': i === 1 }" :style="{ left: `${l.x}px`, top: `${l.y}px` }">{{ l.t }}</span>
+      <!-- 'generatie 0' steps aside while the stack is too low for both labels to fit -->
+      <span v-for="(l, i) in tijdLabels" v-show="i === 1 || Math.abs(tijdLabels[0].y - tijdLabels[1].y) > 26" :key="i" class="lt-tijd" :class="{ 'is-nu': i === 1 }" :style="{ left: `${l.x}px`, top: `${l.y}px` }">{{ l.t }}</span>
       <p class="lt-hulp">Sleep om te draaien. Omhoog is later.</p>
     </div>
     <div class="lt-paneel">

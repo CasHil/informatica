@@ -50,6 +50,8 @@ const props = withDefaults(defineProps<{
   maat?: number
   kolommen?: string
 }>(), { at: 1, maat: 15, kolommen: 'minmax(0, 1fr) minmax(0, 1.15fr)' })
+// the code column is never narrower than its longest line (otherwise the end of a line is cut off)
+const codeKolom = computed(() => props.kolommen.replace(/^minmax\(0,/, 'minmax(min-content,'))
 
 const { $clicks } = useSlideContext()
 const nr = computed(() => props.vast !== undefined
@@ -65,7 +67,7 @@ const naam = { waar: 'waar', merk: 'wat ik merkte', voorstel: 'voorstel' }
 </script>
 
 <template>
-  <div class="om" :style="{ 'grid-template-columns': kolommen, '--om-maat': `${maat}px` }">
+  <div class="om" :style="{ 'grid-template-columns': codeKolom, '--om-maat': `${maat}px` }">
     <div class="om-code">
       <div v-for="(r, i) in regels" :key="i" class="om-regel" :class="{ 'is-geel': geel.has(i + 1) }">
         <span class="om-nr">{{ i + 1 }}</span><span>{{ r }}&nbsp;</span>
@@ -103,7 +105,7 @@ const naam = { waar: 'waar', merk: 'wat ik merkte', voorstel: 'voorstel' }
   line-height: 1.32;
   background: #EDE5D0;
   border-radius: var(--r-sm);
-  padding: 10px 0;
+  padding: 10px 12px 10px 0;
   overflow: hidden;
 }
 .om-regel { display: flex; white-space: pre; transition: background-color 0.3s ease; }

@@ -34,6 +34,8 @@ const props = withDefaults(defineProps<{
   /** Zet op false om de regelnummers te verbergen. */
   nummers?: boolean
 }>(), { nummers: true, at: 1, maat: 17, kolommen: 'minmax(0, 1.5fr) minmax(0, 1fr)', kop: 'De tests' })
+// the code column is never narrower than its longest line (otherwise the end of a line is cut off)
+const codeKolom = computed(() => props.kolommen.replace(/^minmax\(0,/, 'minmax(min-content,'))
 
 const { $clicks } = useSlideContext()
 const nr = computed(() =>
@@ -61,7 +63,7 @@ const teken = { goed: '✓', fout: '✗', open: '' }
 </script>
 
 <template>
-  <div class="vn" :style="{ '--vn-maat': `${maat}px`, 'grid-template-columns': kolommen }">
+  <div class="vn" :style="{ '--vn-maat': `${maat}px`, 'grid-template-columns': codeKolom }">
     <div class="vn-code">
       <div v-for="(r, i) in regels" :key="`${nr}-${i}`" class="vn-regel">
         <span v-if="nummers" class="vn-nr">{{ r.nummer }}</span><span v-else class="vn-pad" />

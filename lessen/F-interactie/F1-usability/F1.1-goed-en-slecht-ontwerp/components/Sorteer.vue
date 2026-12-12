@@ -59,7 +59,7 @@ const geplaatst = (k: number) => {
 .slidev-layout p.so-klacht { font-size: 22px; line-height: 1.25; margin: 0 0 10px; animation: so-in 0.4s ease both; }
 .slidev-layout p.so-klacht.is-nieuw { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 6px; }
 .slidev-layout p.so-nu {
-  position: absolute; left: 0; top: 170px; width: 640px;
+  margin: 20px 0 0; max-width: 640px;
   font-size: 34px; font-weight: 900; background: var(--c-sunflower); color: var(--c-ink);
   border-radius: var(--r-sm); padding: 14px 20px;
 }
@@ -69,6 +69,6 @@ const geplaatst = (k: number) => {
   .so-kolommen { gap: 12px; }
   .slidev-layout p.so-vraag { font-size: 20px; }
   .slidev-layout p.so-klacht { font-size: 19px; }
-  .slidev-layout p.so-nu { width: auto; right: 0; font-size: 26px; padding: 12px 16px; }
+  .slidev-layout p.so-nu { font-size: 26px; padding: 12px 16px; }
 }
 </style>

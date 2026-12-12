@@ -30,7 +30,9 @@ function generator(zaad: number) {
   }
 }
 const LICHTEN = 5
-const ritten = computed(() => props.zaden.map((zaad, i) => {
+// always three rides: fewer seeds repeat the last one, more are ignored
+const drieZaden = computed(() => [0, 1, 2].map((i) => props.zaden[Math.min(i, props.zaden.length - 1)] ?? 7))
+const ritten = computed(() => drieZaden.value.map((zaad, i) => {
   const r = generator(zaad)
   const getallen = Array.from({ length: LICHTEN }, () => r())
   const rood = getallen.map((g) => g < 1 / 3)
