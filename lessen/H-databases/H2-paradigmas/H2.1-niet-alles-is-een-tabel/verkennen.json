@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Boekenvormen",
+    "slug": "dezelfde-boeken-als-tabel-en-als-document",
+    "titel": "Dezelfde boeken: een tabel of documenten?",
+    "intro": "Drie verschillende boeken staan in één tabel. Een roman heeft een aantal pagina's, een e-boek heeft megabytes, en sommige boeken hebben twee auteurs. Klik op **Volgende**: eerst tel je de lege vakjes, dan zie je dezelfde boeken als drie documenten.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel lege vakjes heeft deze tabel? Klik daarna.", "antwoord": "Vijf lege vakjes: twee keer ontbreekt de tweede auteur, twee keer ontbreken de megabytes en één keer ontbreken de pagina's." },
+      { "vraag": "Waarom zijn er zoveel lege vakjes?", "antwoord": "Niet elk boek heeft dezelfde gegevens. Een roman heeft pagina's, een e-boek heeft megabytes. Elk soort boek past niet in dezelfde kolommen." },
+      { "vraag": "Klik naar de documenten. Hoeveel lege vakjes zijn er nu, en hoe staan de auteurs erin?", "antwoord": "Nul. Elk boek heeft alleen de gegevens die erbij horen. De auteurs staan als lijstje in één vakje, bijvoorbeeld [Tim Aarts, Lisa Mol]." },
+      { "vraag": "Wat is het nadeel als je later meer boeken met andere gegevens krijgt, in een tabel?", "antwoord": "Je moet steeds een nieuwe kolom toevoegen, en de meeste vakjes blijven leeg. Een document heeft alleen de gegevens die het nodig heeft." }
+    ],
+    "kern": "In een tabel hebben alle rijen dezelfde vakjes. Een document heeft eigen vakjes en kan alles bevatten wat bij één ding hoort."
+  },
+  {
+    "component": "Vriendenpad",
+    "slug": "vrienden-van-vrienden-in-een-graaf",
+    "titel": "Boektips via vrienden in een graaf",
+    "intro": "Bovenaan staan zes lezers met lijnen tussen vrienden. Onderaan staan drie boeken, met lijnen naar wie ze las. Welke boeken lazen de vrienden van Sam die Sam zelf nog niet las? Klik op **Volgende** en volg de lijnen.",
+    "opdrachten": [
+      { "vraag": "Wie zijn de vrienden van Sam? Klik door naar die stap.", "antwoord": "Noor en Daan: de twee lijnen die van Sam uitgaan." },
+      { "vraag": "Welke boeken lazen Noor en Daan?", "antwoord": "Noor las Code en koffie en Sterrenkijken. Daan las Het stille meer en Sterrenkijken." },
+      { "vraag": "Welke boeken blijven over als Sam ze nog niet las? Klik naar de laatste stap.", "antwoord": "Code en koffie en Sterrenkijken. Het stille meer valt af, want Sam las dat al." },
+      { "vraag": "Waarom is deze vraag makkelijk in een graaf?", "antwoord": "Je volgt gewoon de lijnen: eerst naar de vrienden, dan naar hun boeken. In een tabel moet je daarvoor tabellen aan elkaar koppelen." }
+    ],
+    "kern": "In een graaf volg je lijnen van de ene naar de andere. Vragen als \"wie kent wie via via?\" zijn daarmee heel gewoon."
+  }
+]

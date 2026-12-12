@@ -1,0 +1,20 @@
+[
+  {
+    "component": "Wisselgeld",
+    "dia": 10,
+    "slug": "wisselgeld-stap-voor-stap",
+    "titel": "Wisselgeld teruggeven, stap voor stap",
+    "intro": "Een kassa moet wisselgeld teruggeven met zo weinig mogelijk munten. Links staat het stappenplan, rechts zie je het bedrag dat nog terug moet, de munten in de la en de munten die al gegeven zijn. De gekleurde regel is de stap die nu wordt uitgevoerd. Ga met **Volgende** door het plan.",
+    "stappenMax": 13,
+    "instellingen": {
+      "bedrag": { "label": "Het bedrag dat terug moet (in cent)", "uitleg": "Vul een getal tussen 1 en 295 in. Een veelvoud van 5 loopt mooi uit.", "min": 1, "max": 295, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop het voorbeeld van 140 cent door. Welke munten krijg je, en welke munten worden bekeken maar niet gegeven?", "antwoord": "Je krijgt 1 euro, 20 cent en nog eens 20 cent. De munten van 2 euro, 50 cent en een tweede keer 1 euro worden bekeken maar passen niet. Het kost 8 stappen." },
+      { "vraag": "Voorspel eerst met welke munten je **85** cent terugkrijgt. Zet het bedrag daarna op 85 en klik het na.", "antwoord": "50, 20, 10 en 5 cent: vier munten. Het plan kijkt steeds opnieuw naar dezelfde munt zolang die past, en gaat pas naar de volgende munt als hij niet meer past." },
+      { "vraag": "Zet het bedrag op **200**. Hoeveel stappen kost het, en waarom zo weinig?", "antwoord": "Maar 3 stappen. De eerste munt, 2 euro, past meteen en daarna hoeft er niets meer terug. Het plan stopt dus zodra het bedrag 0 is." },
+      { "vraag": "Zet het bedrag op **7**. Wat gebeurt er aan het eind?", "antwoord": "Er wordt één munt van 5 cent gegeven en daarna staat er: er moet nog 2 terug, maar er is geen munt meer over. Het plan stopt wel (de eis \"het stopt altijd\" klopt), maar het geeft niet het goede bedrag terug. Met alleen munten van 5 cent en meer kan 7 cent niet." }
+    ],
+    "kern": "Een algoritme is een stappenplan met precieze stappen dat voor elk bedrag werkt en altijd stopt. Je kunt het uitvoeren zonder na te denken: kijk naar de munt in je hand, geef hem als hij past, en ga anders naar de volgende."
+  }
+]

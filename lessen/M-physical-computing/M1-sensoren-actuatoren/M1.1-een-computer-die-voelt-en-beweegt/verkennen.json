@@ -1,0 +1,100 @@
+[
+  {
+    "component": "Keten",
+    "dia": 8,
+    "slug": "voelen-beslissen-doen",
+    "titel": "Van voelen tot doen: de keten van een thermostaat",
+    "intro": "Je ziet een thermostaat als een rij blokken: de wereld, een sensor, een programma en een actuator. Klik op **Volgende** en kijk welk blok erbij komt. Aan het eind staan de namen onder de blokken.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst wat in het tweede blok komt te staan. Klik daarna op **Volgende** tot het blok er staat.",
+        "antwoord": "\"Temperatuur is 17 graden\". De thermostaat merkt de wereld op en maakt er een getal van."
+      },
+      {
+        "vraag": "Wat gebeurt er in het derde blok? Waarom staat daar een vraag met \"Dan\"?",
+        "antwoord": "Daar valt het besluit: onder 19 graden gaat de verwarming aan. Het besluit zit in de computer, tussen merken en doen in."
+      },
+      {
+        "vraag": "Ga door tot de laatste stap. Waar wijst de pijl onderaan naartoe, en waarom?",
+        "antwoord": "Terug naar het begin: \"en meten we weer opnieuw\". Een thermostaat kijkt niet één keer maar blijft kijken. Dat is dezelfde lus als `while True` in een programma."
+      },
+      {
+        "vraag": "Kijk bij de laatste stap naar de namen onder de blokken. Welk blok is de sensor, en welk de actuator?",
+        "antwoord": "De temperatuurmeting is de sensor (die merkt iets). De verwarming is de actuator (die doet iets). De microcontroller beslist ertussenin."
+      }
+    ],
+    "kern": "Een apparaat dat voelt en beweegt werkt in een kring: een sensor merkt, de microcontroller beslist, een actuator doet, en dan begint het opnieuw."
+  },
+  {
+    "component": "MicrobitBord",
+    "slug": "de-microbit-heeft-alles-aan-boord",
+    "titel": "Wat zit er op een micro:bit?",
+    "intro": "Dit is een micro:bit, een heel klein computertje. Klik op **Volgende** om per stap een groep onderdelen te laten oplichten: eerst de sensoren, dan de actuatoren, en dan de pinnen.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst welke onderdelen sensoren zijn. Klik daarna op **Volgende** en vergelijk.",
+        "antwoord": "De knoppen A en B, en het chipje onderaan met temperatuur, licht en beweging en kompas. Ook een knop is een sensor: hij merkt dat jij drukt."
+      },
+      {
+        "vraag": "Klik nog een keer. Welke onderdelen lichten nu op, en wat hebben ze gemeen?",
+        "antwoord": "De 25 lampjes en (op de v2) de luidspreker. Ze doen iets in de wereld: licht en geluid. Dat zijn actuatoren."
+      },
+      {
+        "vraag": "Klik nog een keer. Waarvoor dienen de pinnen onderaan?",
+        "antwoord": "Voor wat je er zelf op aansluit, zoals een ventilator of een extra sensor. Daar komen de volgende lessen op terug."
+      }
+    ],
+    "kern": "Een micro:bit heeft sensoren (knoppen, temperatuur, licht, bewegen) en actuatoren (lampjes, luidspreker) aan boord, en pinnen om zelf meer aan te sluiten."
+  },
+  {
+    "component": "Microbit3D",
+    "slug": "de-microbit-in-3d",
+    "stappen": 3,
+    "titel": "De micro:bit in 3D: voor- en achterkant",
+    "intro": "Een micro:bit heeft aan twee kanten onderdelen. Ga met **Volgende** langs de **sensoren**, de **actuatoren** en de **pinnen**: het bordje draait zelf om als iets aan de achterkant zit. Klik daarna op **Kantel zelf** en sleep om de micro:bit te kantelen. Rechtsboven zie je wat de bewegingssensor meet, net als `accelerometer.get_x()`, `get_y()` en `get_z()` in Python.",
+    "opdrachten": [
+      {
+        "vraag": "Welke sensoren zitten aan de achterkant, en welke actuator?",
+        "antwoord": "De bewegingssensor (met het kompas) en de temperatuursensor in de processor zitten achter. De luidspreker is de actuator aan de achterkant."
+      },
+      {
+        "vraag": "De 25 lampjes zijn een actuator. Toch staan ze ook bij de sensoren. Hoe kan dat?",
+        "antwoord": "De micro:bit kan met dezelfde lampjes ook meten hoeveel licht er is. Eén onderdeel kan dus allebei zijn."
+      },
+      {
+        "vraag": "Klik op **Kantel zelf**. Wat meet `get_z()` als de micro:bit plat op tafel ligt, met de lampjes naar boven?",
+        "antwoord": "Ongeveer -1024: de zwaartekracht trekt de hele 1 g langs de z-as. get_x() en get_y() zijn dan ongeveer 0."
+      },
+      {
+        "vraag": "Kantel de micro:bit tot hij rechtop staat. Wat gebeurt er met z, en welke waarde neemt het over?",
+        "antwoord": "z gaat naar 0 en y wordt ongeveer 1024 (positief of negatief, afhankelijk van welke kant boven is). De zwaartekracht verdeelt zich altijd over x, y en z."
+      },
+      {
+        "vraag": "Je wilt een lamp aansluiten op de micro:bit. Welke pinnen gebruik je?",
+        "antwoord": "Een van de pinnen 0, 1 of 2 voor het signaal, en GND om de stroomkring te sluiten. 3V geeft een vaste spanning."
+      }
+    ],
+    "kern": "Een computer voelt met sensoren en doet iets met actuatoren. Op de micro:bit zitten ze aan beide kanten, en via de pinnen sluit je er meer op aan. De bewegingssensor meet de zwaartekracht in drie richtingen."
+  },
+  {
+    "component": "MicrobitSim",
+    "slug": "druk-op-a-met-de-simulatie",
+    "titel": "Druk op A: een micro:bit in je browser",
+    "intro": "Dit is een nagebootste micro:bit. Links zet je de invoer: de knop **A**. Midden zie je het display, rechts wat het programma doet. Klik op **A** en kijk wat er met de lampjes gebeurt.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: wat zie je op het display als je op **A** klikt? Probeer het daarna.",
+        "antwoord": "Een blij gezicht met lampjes. Het programma ziet dat A is ingedrukt en toont het gezicht."
+      },
+      {
+        "vraag": "Klik nog een keer op **A** zodat de knop weer uit staat. Wat doet het display, en welk deel van het programma is daarvoor verantwoordelijk?",
+        "antwoord": "Het display wordt leeg. Dat komt door het `else`-deel: als A niet is ingedrukt, wordt het display leeggemaakt."
+      },
+      {
+        "vraag": "Zet de simulatie in je hoofd om in de keten uit de eerste les. Wat is de sensor, het besluit en de actuator?",
+        "antwoord": "Sensor: knop A. Besluit: is A ingedrukt? Actuator: de lampjes. Het programma beslist steeds opnieuw, dus het display volgt de knop."
+      }
+    ],
+    "kern": "Een programma leest de invoer (de knop), beslist met `if` en zet de uitvoer (de lampjes). Zodra de invoer verandert, volgt de uitvoer."
+  }
+]

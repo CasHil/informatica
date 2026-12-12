@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Populair",
+    "slug": "welke-film-is-het-populairst",
+    "titel": "Welke film is het populairst?",
+    "intro": "Drie mensen stellen dezelfde vraag over een filmhuis: welke film is het populairst? Klik op **Volgende**: bij elke opvatting van de vraag zie je de top drie.",
+    "opdrachten": [
+      { "vraag": "Voorspel: is de film met de meeste verkochte kaartjes ook de film met de meeste opbrengst? Klik door en kijk.", "antwoord": "Nee. Pixelpret verkoopt de meeste kaartjes (447), maar Zilveren Maan levert het meeste geld op (4004 euro, tegen 3352,50 euro)." },
+      { "vraag": "Klik naar de derde opvatting, het hoogste gemiddelde aantal sterren. Welke film wint nu?", "antwoord": "Stofjes, met 4,45 sterren. Die film staat bij kaartjes en opbrengst niet eens in de top drie." },
+      { "vraag": "Welke film staat in alle drie de lijsten in de top drie?", "antwoord": "Zilveren Maan: tweede bij kaartjes, eerste bij opbrengst, tweede bij sterren." },
+      { "vraag": "Wat betekent dit voor een vraag als 'welke film is het populairst'?", "antwoord": "Je moet eerst vastleggen wat je meet. Dezelfde gegevens geven drie verschillende winnaars." }
+    ],
+    "kern": "Een vraag als 'het populairst' kan op meer dan één manier worden gemeten, en elke manier geeft een andere winnaar. Leg eerst vast wat je telt, voordat je de query schrijft."
+  },
+  {
+    "component": "VraagNaarQuery",
+    "slug": "van-vraag-naar-query",
+    "titel": "Zo bouw je een query uit een vraag",
+    "intro": "Bovenaan staat de vraag in gewone woorden, daaronder de query die er stap voor stap bij komt. Klik op **Volgende**: bij elke stap licht een stuk van de vraag op en komen de bijbehorende regels van de query erbij.",
+    "opdrachten": [
+      { "vraag": "Klik één keer. Welk stuk van de vraag licht op, en welke regels komen er?", "antwoord": "'Hoeveel kaartjes': je telt kaartjes. Er komen `SELECT ... COUNT(*) AS aantal` en `FROM kaartjes` bij." },
+      { "vraag": "Klik nog een keer. Wat doet 'per film' met de query?", "antwoord": "Het geeft één rij per film: `GROUP BY films.titel`, met de titel in SELECT." },
+      { "vraag": "Klik nog een keer. Waarom komen er twee JOINs bij?", "antwoord": "De titel staat niet in kaartjes. De route is kaartjes naar voorstellingen naar films: twee tabellen erbij, dus twee keer JOIN." },
+      { "vraag": "Klik naar het einde. Wat is de laatste stap, en hoe controleer je of het klopt?", "antwoord": "`ORDER BY aantal DESC`: de meeste kaartjes bovenaan. Controle: alle aantallen samen moeten 1814 zijn, zoveel kaartjes zijn er." }
+    ],
+    "kern": "Bouw een query in stukjes uit de vraag: wat tel of kies je (SELECT, FROM), per wat (GROUP BY), welke tabellen heb je nodig (JOIN) en in welke volgorde (ORDER BY). Controleer het resultaat daarna."
+  }
+]

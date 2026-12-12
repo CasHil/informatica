@@ -1,0 +1,17 @@
+[
+  {
+    "component": "Gevallen",
+    "slug": "wat-gaat-er-telkens-mis",
+    "titel": "Wat gaat er telkens mis? Zes gevallen ordenen",
+    "intro": "Je ziet zes gevallen waarin iets misging met een computer of gegevens. Ga met **Volgende** door de stappen: eerst vallen ze uiteen in drie groepen, dan krijgen de groepen een naam en daarna zie je op welke laag het misging. Probeer elke keer eerst zelf te bedenken wat er gaat gebeuren.",
+    "props": { "begin": 0 },
+    "stappen": 5,
+    "opdrachten": [
+      { "vraag": "Kijk naar de zes gevallen bij het begin. Wat gaat er bij elk geval mis? Bedenk drie groepen en klik dan op **Volgende**.", "antwoord": "Drie soorten: iemand ziet iets wat geheim hoort te zijn, iets is veranderd (en klopt niet meer), of iets werkt niet meer. Elke groep heeft twee gevallen." },
+      { "vraag": "Klik naar stap 2. Wat betekenen de namen vertrouwelijkheid, integriteit en beschikbaarheid?", "antwoord": "Vertrouwelijkheid: geheim blijven. Integriteit: juist en onveranderd blijven. Beschikbaarheid: erbij kunnen als je ze nodig hebt." },
+      { "vraag": "Een 4 wordt een 8 in het cijferprogramma. Bij welke groep hoort dat, en bij welke laag?", "antwoord": "Integriteit (de gegevens kloppen niet meer) en de toepassingslaag, want het gaat mis in het programma zelf. Hetzelfde geldt voor de trui van 1 euro in plaats van 49." },
+      { "vraag": "Klik naar stap 3. In welke vakken zitten nog geen gevallen? Bedenk eerst voorbeelden en klik dan naar stap 5.", "antwoord": "Er zijn vier lege vakken: integriteit op de fysieke laag (een vreemde steekt een eigen stick in de kassa), integriteit op de logische laag (een pakketje wordt onderweg veranderd), vertrouwelijkheid op de toepassingslaag (door een fout ziet Sam andermans gegevens) en beschikbaarheid op de toepassingslaag (een fout laat de app steeds vastlopen)." }
+    ],
+    "kern": "Wat er mis kan gaan met gegevens is in drie soorten te verdelen: vertrouwelijkheid, integriteit en beschikbaarheid. Elke soort kan op elke laag misgaan, van de toepassing tot de fysieke hardware."
+  }
+]

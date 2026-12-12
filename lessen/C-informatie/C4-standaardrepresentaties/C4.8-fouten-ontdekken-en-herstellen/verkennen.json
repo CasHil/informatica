@@ -1,0 +1,127 @@
+[
+  {
+    "component": "KaartTruc",
+    "dia": 4,
+    "slug": "kaarten-omdraaien",
+    "titel": "Welke kaart is omgedraaid?",
+    "intro": "Een rooster van 5 bij 5 kaarten: zwart is 1, wit is 0. De extra rij en kolom met P zijn pariteitskaarten: ze liggen zo dat elke rij en elke kolom een even aantal zwarte kaarten heeft. Draai een kaart om en klik op **Toon de controle**. Dan zie je hoe je weet welke kaart het was.",
+    "opdrachten": [
+      {
+        "vraag": "Klik op **Toon de controle**, zonder een kaart om te draaien. Wat zie je aan de getallen rechts en onder het rooster?",
+        "antwoord": "Ze zijn allemaal even. Dat is de afspraak: elke rij en elke kolom heeft een even aantal zwarte kaarten."
+      },
+      {
+        "vraag": "Draai nu één kaart om en klik op **Toon de controle**. Wat verandert er?",
+        "antwoord": "Precies één rij en één kolom krijgen een oneven getal. De kaart op het kruispunt van die rij en kolom is de omgedraaide. De kaart is geel gemarkeerd."
+      },
+      {
+        "vraag": "Draai twee kaarten om, op verschillende rijen en kolommen. Kun je ze nog vinden?",
+        "antwoord": "Nee. Er zijn dan twee oneven rijen en twee oneven kolommen: je ziet dat er iets mis is, maar niet welke kaarten het zijn. Meer dan één fout herstel je met deze methode niet."
+      },
+      {
+        "vraag": "Draai een kaart in de P-rij of P-kolom om. Kun je de fout nog vinden?",
+        "antwoord": "Ja. De pariteitskaarten tellen ook mee, dus ook een fout daar vind je op het kruispunt."
+      }
+    ],
+    "kern": "Een extra rij en kolom bits (pariteit) laten je een fout niet alleen ontdekken, maar ook vinden: de fout zit op het kruispunt van de oneven rij en de oneven kolom."
+  },
+  {
+    "component": "Pariteit",
+    "slug": "een-pariteitsbit",
+    "titel": "Eén extra bit helpt fouten te ontdekken",
+    "intro": "Zeven databits worden verstuurd met één extra bit erbij: de pariteitsbit. Die zorgt dat het aantal enen even is. Klik op **Volgende**: de ontvanger telt de enen en ziet of er onderweg iets mis is gegaan.",
+    "instellingen": {
+      "bits": {
+        "label": "De zeven databits",
+        "uitleg": "Kies een reeks met een oneven aantal enen.",
+        "opties": [
+          "1101011",
+          "1111111",
+          "1000000",
+          "0010110",
+          "0000111"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel enen zijn er in 1101011, en welk pariteitsbit komt erbij?",
+        "antwoord": "5 enen, oneven. Het pariteitsbit is 1: dan zijn het er 6, even."
+      },
+      {
+        "vraag": "Klik naar stap 4. Eén bit kantelt onderweg. Wat telt de ontvanger?",
+        "antwoord": "7 enen: oneven. De ontvanger ziet dat er een fout is, maar niet welk bit het is."
+      },
+      {
+        "vraag": "Klik naar het einde: twee bits kantelen. Wat merkt de ontvanger?",
+        "antwoord": "Niets: het aantal enen is weer even (6). Twee fouten vallen niet op met één pariteitsbit."
+      },
+      {
+        "vraag": "Kies **1000000**. Welk pariteitsbit komt erbij?",
+        "antwoord": "1: er is 1 één, oneven, dus het pariteitsbit moet ook een 1 zijn om het even te maken."
+      }
+    ],
+    "kern": "Een pariteitsbit maakt het aantal enen even. Is het aantal bij de ontvanger oneven, dan is er een fout, maar je weet niet waar. Twee fouten merk je niet."
+  },
+  {
+    "component": "KaartTruc",
+    "dia": 11,
+    "slug": "zo-vind-je-de-omgedraaide-kaart",
+    "titel": "Zo vind je de omgedraaide kaart",
+    "intro": "Een rooster met pariteitskaarten, waarvan één kaart omdraait. Klik op **Volgende**: eerst draait de kaart om, daarna tel je de rijen, dan de kolommen, en ten slotte vind je het kruispunt.",
+    "opdrachten": [
+      {
+        "vraag": "Klik eenmaal. Wat zie je aan het rooster, en wat weet je nog niet?",
+        "antwoord": "Eén kaart is omgedraaid, maar je ziet niet welke."
+      },
+      {
+        "vraag": "Klik naar stap 2 en 3. In welke rij en welke kolom staat een oneven getal?",
+        "antwoord": "In rij 3 en in kolom 4. De andere rijen en kolommen zijn even."
+      },
+      {
+        "vraag": "Klik naar stap 4. Waarom is dit het kruispunt van de oneven rij en de oneven kolom de omgedraaide kaart?",
+        "antwoord": "Alleen die ene kaart telt mee in precies die rij én die kolom. Draai je haar terug, dan zijn alle getallen weer even."
+      }
+    ],
+    "kern": "Tel de rijen en de kolommen. De omgedraaide kaart staat op het kruispunt van de enige oneven rij en de enige oneven kolom."
+  },
+  {
+    "component": "Controlegetal",
+    "slug": "controlegetal-uitrekenen",
+    "titel": "Het laatste cijfer controleert de rest",
+    "intro": "Een streepjescode (EAN-13) heeft dertien cijfers. Het laatste is een controlegetal, uitgerekend uit de eerste twaalf. Klik op **Volgende**: elk cijfer krijgt een gewicht (1 of 3), je telt alles op en vult aan tot het volgende tiental.",
+    "instellingen": {
+      "getal": {
+        "label": "De eerste twaalf cijfers",
+        "uitleg": "Kies een nummer.",
+        "opties": [
+          "200581374692",
+          "200581374693",
+          "200581374962",
+          "871234567890",
+          "111111111111",
+          "000000000000"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Reken 200581374692 door. Wat is de som, en wat is het controlegetal?",
+        "antwoord": "De som is 89. Het volgende tiental is 90, dus het controlegetal is 1."
+      },
+      {
+        "vraag": "Kies **200581374693**: het laatste cijfer is één hoger. Wat is nu het controlegetal?",
+        "antwoord": "8. Een kleine verandering geeft een ander controlegetal, dus de scanner merkt de fout."
+      },
+      {
+        "vraag": "Kies **200581374962**: de twee cijfers 6 en 9 zijn gewisseld. Wat is nu het controlegetal?",
+        "antwoord": "5, niet 1. Door de gewichten 1 en 3 valt ook het omwisselen van twee cijfers op."
+      },
+      {
+        "vraag": "Kies **000000000000**. Wat is het controlegetal?",
+        "antwoord": "0: de som is al 0, een tiental."
+      }
+    ],
+    "kern": "Het controlegetal maakt de som van alle cijfers (met gewichten 1 en 3) een veelvoud van 10. Klopt dat bij het scannen niet, dan is er een cijfer verkeerd gelezen."
+  }
+]

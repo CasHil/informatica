@@ -1,0 +1,135 @@
+[
+  {
+    "component": "ZwarteDoos",
+    "slug": "de-zwarte-doos-testen",
+    "titel": "Zoek de fout in de zwarte doos",
+    "intro": "Dit is een sorteerprogramma met een verstopte fout. Jij ziet de code niet, alleen wat er in en uit gaat. Typ een lijst getallen (bijvoorbeeld `5 2 8 1`) en klik op **Test deze lijst**. De tabel laat zien wat eruit hoort te komen (verwacht) en wat eruit kwam (gekregen).",
+    "opdrachten": [
+      {
+        "vraag": "Test eerst een paar lijsten zonder dubbele getallen, bijvoorbeeld `5 2 8 1` en `3 2 1`. Klopt de doos?",
+        "antwoord": "Ja, bij allebei. Het programma lijkt goed te werken. Dat betekent nog niet dat het klopt voor alle lijsten."
+      },
+      {
+        "vraag": "Test `3 1 3`. Wat komt er uit, en wat valt je op?",
+        "antwoord": "Er komt `[1, 3, 0]` uit in plaats van `[1, 3, 3]`. Er ontbreekt een 3 en er staat een 0 bij."
+      },
+      {
+        "vraag": "Test `4 4 7`, `5 5 5` en `2 2 1`. Wat hebben de lijsten gemeen die falen?",
+        "antwoord": "Ze hebben allemaal een getal dat meer dan één keer voorkomt. Uit `4 4 7` komt `[4, 0, 7]`, uit `5 5 5` komt `[5, 0, 0]`, uit `2 2 1` komt `[1, 2, 0]`."
+      },
+      {
+        "vraag": "Hoeveel lijsten had je nodig om de fout te vinden? Wat leert dat je over het kiezen van testlijsten?",
+        "antwoord": "Alleen lijsten met dubbele getallen laten de fout zien. Zes lijsten zonder dubbele getallen hadden hem nooit gevonden. Kies je tests dus slim, met bijzondere gevallen zoals dubbele getallen."
+      }
+    ],
+    "kern": "Een programma dat bij een paar tests slaagt, kan nog steeds fout zijn. Een enkele test die faalt, bewijst dat het programma niet klopt. Kies daarom bijzondere gevallen om te testen."
+  },
+  {
+    "component": "AlleLijsten",
+    "slug": "kun-je-alle-lijsten-testen",
+    "titel": "Kun je alle lijsten testen?",
+    "intro": "Neem lijsten met getallen van 1 tot en met 10. Voor elke lengte zie je hoeveel verschillende lijsten er bestaan, en hoe lang het duurt om ze allemaal te testen. Ga met **Volgende** door de rijen.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel lijsten zijn er van 5 getallen, en hoeveel van 10 getallen?",
+        "antwoord": "100 000 lijsten van 5 getallen en 10 miljard van 10 getallen. Elk getal erbij maakt het aantal lijsten 10 keer zo groot."
+      },
+      {
+        "vraag": "Je test 1 lijst per seconde. Hoe lang ben je bezig met alle lijsten van 5 getallen? En een computer die 1 miljoen lijsten per seconde test?",
+        "antwoord": "Zelf 28 uur, een computer 0,1 seconde. Bij lijsten van 5 getallen kan de computer nog alles testen."
+      },
+      {
+        "vraag": "Hoe lang duurt het voor de computer bij lijsten van 20 getallen?",
+        "antwoord": "Ongeveer 3 miljoen jaar. Alle lijsten testen kan dus niet, en daarom heb je slimme tests nodig en een manier om te laten zien dat een algoritme klopt."
+      }
+    ],
+    "kern": "Het aantal mogelijke lijsten groeit razendsnel. Alles testen kan al bij 20 getallen niet meer, hoe snel de computer ook is. Je kiest dus je tests slim."
+  },
+  {
+    "component": "LijstSpoor",
+    "dia": 7,
+    "slug": "waarom-ging-3-1-3-mis",
+    "titel": "Waarom ging [3, 1, 3] mis?",
+    "intro": "Hier loopt het programma uit de zwarte doos stap voor stap met de lijst `[3, 1, 3]`. Links de code met de regel die nu wordt uitgevoerd, rechts de geheugenvakjes. Ga met **Volgende** door het programma en let op de lijst `uitkomst`.",
+    "opdrachten": [
+      {
+        "vraag": "Hoe bepaalt het programma de plek van een getal, en wat is die plek voor de eerste 3?",
+        "antwoord": "Het telt hoeveel getallen kleiner zijn. Bij de eerste 3 alleen de 1, dus de plek is 1."
+      },
+      {
+        "vraag": "Op welke plek komt de tweede 3 terecht, en wat gebeurt er dan?",
+        "antwoord": "Ook op plek 1, want er is weer alleen de 1 kleiner. Daar staat al de eerste 3, en die wordt overschreven."
+      },
+      {
+        "vraag": "Welke plek in `uitkomst` blijft leeg, en waarom?",
+        "antwoord": "Plek 2. Er is geen getal met precies twee kleinere getallen, want beide 3's hebben er maar één kleiner. De 0 waarmee `uitkomst` begon, wordt dus nooit overschreven."
+      },
+      {
+        "vraag": "Hoe kun je dit ook zonder dit spoor vinden?",
+        "antwoord": "Door een test met een dubbel getal te kiezen, zoals `[3, 1, 3]`. Dit foutje zit alleen in lijsten met gelijke getallen."
+      }
+    ],
+    "kern": "Het programma zet elk getal op de plek \"hoeveel getallen zijn kleiner\". Bij twee gelijke getallen is die plek hetzelfde: het ene getal overschrijft het andere, en er blijft een plek leeg."
+  },
+  {
+    "component": "RondeSpoor",
+    "slug": "wat-blijft-waar-na-elke-ronde",
+    "titel": "Wat blijft waar na elke ronde?",
+    "intro": "Selection sort, ronde voor ronde. In elke ronde zoek je eerst de kleinste van de rest (die licht op), en wissel je hem daarna naar voren. Onder de rij staat de zin die na elke ronde waar blijft. Ga met **Volgende** door de stappen.",
+    "stappenMax": 15,
+    "instellingen": {
+      "lijst": {
+        "label": "De lijst",
+        "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 8).",
+        "max": 8
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Welke getallen staan er vooraan na ronde 2, en moest er in die ronde gewisseld worden?",
+        "antwoord": "De 1 en de 2, op volgorde. Er hoefde niets gewisseld te worden: de 2 stond al op plek 1."
+      },
+      {
+        "vraag": "Welke zin blijft na elke ronde waar? Zeg hem in je eigen woorden.",
+        "antwoord": "Na ronde k staan de k kleinste getallen vooraan, op volgorde. Daarom hoef je bij de volgende ronde alleen nog naar de rest te kijken."
+      },
+      {
+        "vraag": "Zet de lijst op 1, 2, 3, 4, 5, die al gesorteerd is. Blijft de zin waar?",
+        "antwoord": "Ja. Er wordt nergens gewisseld, maar na elke ronde staan de k kleinste getallen vooraan."
+      },
+      {
+        "vraag": "Zet de lijst op 3, 1, 3, met een dubbel getal. Werkt selection sort nog wel?",
+        "antwoord": "Ja. Na ronde 1 staat de 1 vooraan, na ronde 2 staan de 1 en de 3 vooraan, en de lijst is gesorteerd. Dit algoritme heeft geen last van dubbele getallen."
+      }
+    ],
+    "kern": "Een zin die na elke ronde waar blijft, heet een invariant. Bij selection sort is dat: na ronde k staan de k kleinste getallen vooraan, op volgorde. Als dat na elke ronde waar blijft, is de lijst aan het eind gesorteerd."
+  },
+  {
+    "component": "Vangnet",
+    "slug": "ontmasker-drie-versies",
+    "titel": "Ontmasker drie foute versies",
+    "intro": "Er zijn vier versies van het programma `is_gesorteerd`. Drie bevatten een fout, één klopt. Rechts staan zes tests. Kijk bij elke versie eerst welke test de fout zou vangen, en klik dan op **Volgende** om de uitslag te zien.",
+    "opdrachten": [
+      {
+        "vraag": "Versie A loopt over `range(len(lijst) - 2)`. Welke test vangt hem?",
+        "antwoord": "`is_gesorteerd([1, 3, 2]) == False`. A kijkt niet naar het laatste paar, dus hij geeft True terwijl het False moet zijn."
+      },
+      {
+        "vraag": "Versie C gebruikt `>=` in plaats van `>`. Welke test vangt hem, en wat is er mis?",
+        "antwoord": "`is_gesorteerd([4, 4, 7]) == True`. C keurt gelijke buren af, terwijl twee gelijke getallen naast elkaar wel gesorteerd zijn."
+      },
+      {
+        "vraag": "Versie D start met `lijst[0]`. Welke test vangt hem, en welke melding krijg je?",
+        "antwoord": "`is_gesorteerd([]) == True`. Een lege lijst heeft geen plek 0, dus je krijgt een IndexError."
+      },
+      {
+        "vraag": "Versie B slaagt voor alle zes tests. Is hij daarmee bewezen goed?",
+        "antwoord": "Nee. De tests geven vertrouwen, maar ze bewijzen niet dat B voor elke lijst klopt. Een slimme keuze van tests (leeg, één getal, dubbele getallen, het laatste paar) vangt wel de gebruikelijke fouten."
+      }
+    ],
+    "kern": "Een goede testverzameling bevat bijzondere gevallen: een lege lijst, één getal, gelijke getallen en een fout in het laatste paar. Slaag je voor alle tests, dan heb je vertrouwen, maar nog geen bewijs.",
+    "props": {
+      "kop": "De zes tests"
+    }
+  }
+]

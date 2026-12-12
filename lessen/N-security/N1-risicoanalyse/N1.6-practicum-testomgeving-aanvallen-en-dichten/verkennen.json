@@ -1,0 +1,16 @@
+[
+  {
+    "component": "PogingenTeller",
+    "dia": 14,
+    "slug": "pogingen-tellen-met-en-zonder-grens",
+    "titel": "Een pin raden: met en zonder grens",
+    "intro": "Dit is een zelfgebouwde kluis in een testprogramma op je eigen computer. Alles is verzonnen. Links een kluis zonder grens, rechts een kluis die na drie pogingen dichtgaat. Een probeerprogramma raadt de pin van `sam`. Onder elk scherm staat het aantal pogingen. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel pogingen heeft het probeerprogramma nodig om de pin van sam te vinden? Klik naar de laatste stap.", "antwoord": "4822 pogingen, met pin 4821. Een pin van vier cijfers heeft 10.000 mogelijkheden, dus hoogstens 10.000 pogingen. Het programma probeert ze één voor één." },
+      { "vraag": "Hoe snel loopt de teller aan de linkerkant? Kijk bij stap 2 (duizend pogingen).", "antwoord": "Heel snel: binnen een fractie van een seconde zijn er duizend pogingen. Een programma raadt sneller dan een mens kan typen." },
+      { "vraag": "Kijk naar de rechterkant bij stap 2 en 3. Wat gebeurt er na drie pogingen?", "antwoord": "Er staat 'Geblokkeerd' en de teller blijft op 3 staan. Het probeerprogramma kan niet verder, ook niet bij stap 3." },
+      { "vraag": "Kon een van de eerdere tests dit gat vinden?", "antwoord": "Nee. De tests bewijzen wat je bedacht hebt, niet wat je vergat. Hier ontbrak een eis: dat het aantal pogingen beperkt is." }
+    ],
+    "kern": "Een kwetsbaarheid is vaak een eis die er niet was. Een grens op het aantal pogingen maakt raden onmogelijk."
+  }
+]

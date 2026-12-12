@@ -1,0 +1,29 @@
+[
+  {
+    "component": "KaartSortering",
+    "dia": 5,
+    "slug": "welke-laag-hoort-waar",
+    "titel": "Wat heeft wat nodig om te werken?",
+    "intro": "Je ziet twaalf kaartjes door elkaar: onderdelen en programma's van een computer of telefoon. Vraag je bij elk kaartje af wat het nodig heeft om te werken. Klik daarna op **Volgende**: elke stap legt één laag van onder naar boven neer.",
+    "opdrachten": [
+      { "vraag": "Bedenk eerst voor jezelf: waarom ligt Windows onder WhatsApp en niet erboven? Klik daarna door tot het einde.", "antwoord": "WhatsApp heeft een besturingssysteem nodig om te draaien. Windows heeft WhatsApp niet nodig. Wat iets anders nodig heeft, ligt erboven." },
+      { "vraag": "Klik één keer op **Volgende**. Welke kaartjes liggen nu onderaan? Wat hebben ze gemeen?", "antwoord": "Processor, scherm, accu en werkgeheugen. Het zijn onderdelen die je kunt aanraken. Ze hebben alleen stroom nodig, geen ander programma." },
+      { "vraag": "Op de onderste rij liggen vier kaartjes, op de middelste ook vier en op de bovenste ook vier. Welke vier horen bij de bovenste rij?", "antwoord": "WhatsApp, Minecraft, de camera-app en Thonny: de programma's waar jij zelf mee werkt." },
+      { "vraag": "Windows, Android en iOS liggen samen met het stuurprogramma van de printer in één rij. Wat doen ze voor de rij erboven?", "antwoord": "Ze sturen de onderdelen onderaan aan en regelen wat de programma's erboven mogen gebruiken." }
+    ],
+    "kern": "Je kunt de onderdelen van een computer in lagen leggen: wat iets nodig heeft om te werken, ligt eronder. Zo krijg je een fysieke laag onderaan, een logische laag in het midden en een toepassingslaag bovenaan."
+  },
+  {
+    "component": "Lagenreis",
+    "slug": "een-vraag-door-de-lagen",
+    "titel": "Wat gebeurt er als je op Opslaan klikt?",
+    "intro": "Je typt een werkstuk in Word en klikt op Opslaan. Onder elkaar zie je de drie lagen. De laag waar het nu gebeurt, kleurt donker. Ga met **Volgende** door de stappen en let op de pijl: die laat zien welke kant de vraag of het antwoord op gaat.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: praat Word rechtstreeks met de opslagchip? Klik daarna op **Volgende** tot de opslagchip aan de beurt is.", "antwoord": "Nee. Word geeft de vraag eerst aan het besturingssysteem (logische laag). Pas dat stuurt de opslagchip aan." },
+      { "vraag": "Bij welke stap krijgt de opslagchip de bits, en bij welke schrijft hij ze?", "antwoord": "Stap 3: de opslagchip krijgt de bits. Stap 4: de opslagchip schrijft de bits." },
+      { "vraag": "Klik door tot het einde. In welke richting gaat de vraag, en in welke richting het antwoord?", "antwoord": "De vraag gaat omlaag: van toepassing naar logische laag naar fysieke laag. Het antwoord ('gelukt') komt omhoog, laag voor laag, tot Word laat zien: opgeslagen." },
+      { "vraag": "Springt het antwoord ooit een laag over?", "antwoord": "Nee. Elke laag praat alleen met de laag direct erboven en direct eronder." }
+    ],
+    "kern": "Een vraag gaat laag voor laag omlaag, het antwoord komt laag voor laag omhoog. Een programma als Word praat nooit zelf met de hardware: het vraagt het aan het besturingssysteem."
+  }
+]

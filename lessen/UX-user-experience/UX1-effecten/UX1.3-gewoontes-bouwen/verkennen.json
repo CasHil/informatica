@@ -1,0 +1,40 @@
+[
+  {
+    "component": "Tikken",
+    "slug": "wanneer-weet-je-dat-het-voorbij-is",
+    "titel": "Wanneer weet je dat het voorbij is?",
+    "intro": "Twee verzonnen apps, A (Dagster) en B (Verras), geven allebei 4 sterren in de eerste 12 tikken. Elk bolletje is een tik, geel is een ster. Klik op **Volgende** voor een volgende tik. Na tik 12 geeft geen van beide nog een ster, maar dat weet jij niet. Onder elke rij zie je hoeveel tikken achter elkaar zonder ster.",
+    "opdrachten": [
+      { "vraag": "Ga tot en met tik 12. Welke app geeft op een vast ritme sterren, en welke niet? Hoe lang is de langste stilte (tikken zonder ster achter elkaar) in elke app?", "antwoord": "A geeft een ster bij tik 3, 6, 9 en 12: het ritme is vast, de langste stilte is 2. B geeft sterren bij tik 2, 3, 9 en 11: je weet nooit wanneer, de langste stilte is 5." },
+      { "vraag": "Voorspel nu: na welke tik weet je zeker dat de sterren gestopt zijn bij A? En bij B? Ga dan verder tot tik 20.", "antwoord": "Bij A na tik 15: er zijn 3 tikken zonder ster, en dat was nog nooit zo lang. Bij B pas na tik 17, met 6 tikken zonder ster, want stiltes van 5 waren al normaal." },
+      { "vraag": "Waarom duurt het bij B langer voordat je merkt dat het voorbij is?", "antwoord": "In B hoort een lange stilte erbij. Je kunt niet zien of de volgende ster nog komt. Dat is wat onvoorspelbare beloningen doen: je blijft tikken." }
+    ],
+    "kern": "Als beloningen onvoorspelbaar zijn, hoort een lange stilte erbij en weet je niet wanneer het is afgelopen. Daardoor blijf je langer tikken."
+  },
+  {
+    "component": "Haak",
+    "dia": 7,
+    "slug": "de-haak-drinkie",
+    "titel": "De haak: hoe een gewoonte ontstaat",
+    "intro": "Drinkie (verzonnen) helpt je genoeg water drinken. Een gewoonte bouwt een app met een lus van vier delen: prikkel, actie, beloning en investering. Ga met **Volgende** door de vier delen. Bij de laatste stap zie je hoe de lus terugwijst naar het begin.",
+    "opdrachten": [
+      { "vraag": "Voorspel bij elk deel wat het is: wat zet je aan, wat doe je, wat krijg je, wat stop je erin? Controleer met **Volgende**.", "antwoord": "Prikkel: een melding, tijd voor een glas water. Actie: je tikt op Gedronken. Beloning: een druppel vult het glas, soms met een waterfeitje. Investering: je bewaart je reeks en zet je dagdoel hoger." },
+      { "vraag": "Waarom is de actie zo klein, bijna niets?", "antwoord": "Hoe kleiner de actie, hoe makkelijker je hem doet. Een tik op een knop kost bijna geen moeite." },
+      { "vraag": "Ga naar de laatste stap. Hoe maakt de investering de lus sterker?", "antwoord": "De reeks maakt de volgende melding belangrijker: je wilt hem niet kwijt. Zo wordt de volgende prikkel sterker en begint de lus opnieuw." }
+    ],
+    "kern": "Een haak is een lus van prikkel, actie, beloning en investering. De investering maakt de volgende prikkel sterker, zodat je gewoonte groeit."
+  },
+  {
+    "component": "Haak",
+    "dia": 11,
+    "slug": "de-haak-fotoplek",
+    "titel": "De haak in een app om foto's te delen",
+    "intro": "Fotoplek (verzonnen) is een app om foto's te delen. Dezelfde lus met vier delen, een ander voorbeeld. Ga met **Volgende** door de delen en let op wat variabel is: wat je niet vooraf weet.",
+    "opdrachten": [
+      { "vraag": "Welk deel van de lus is niet voorspelbaar? Waarom werkt dat zo goed?", "antwoord": "De beloning: soms veel likes, soms drie, soms een reactie. Je weet vooraf niet wat je krijgt, en dat maakt dat je blijft kijken." },
+      { "vraag": "Wat bewaar je in de app (investering), en wat betekent dat voor weggaan?", "antwoord": "Je foto's, vrienden en volgers. Weggaan betekent dat je dit achterlaat, en dat houdt je in de app." },
+      { "vraag": "Vergelijk met Drinkie. Wat is het verschil in de beloning?", "antwoord": "Bij Drinkie is de beloning voorspelbaar: een druppel vult het glas. Bij Fotoplek is de beloning variabel. Dat maakt het moeilijker om te stoppen." }
+    ],
+    "kern": "Een variabele beloning en een investering die je niet wilt kwijtraken maken een haak sterk. Dat kan nuttig zijn, maar ook moeilijk om te stoppen."
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "component": "RijSom",
+    "slug": "de-som-van-de-rest",
+    "titel": "De som van een rij, zonder iets door te krassen",
+    "intro": "Vier leerlingen staan in een rij, elk met een getal. Niemand mag iets opschrijven of doorkrassen, en niemand kijkt verder dan zijn buur. Achter de rij staat een lege stoel. Iedereen kent alleen zijn eigen getal en vraagt zijn buur: wat is de som van de rest? Klik op **Volgende** om de vragen naar rechts te sturen en de antwoorden terug te zien komen.",
+    "stappenMax": 9,
+    "instellingen": {
+      "getallen": { "label": "De getallen in de rij", "uitleg": "Een tot vier getallen, gescheiden door komma's.", "max": 4 }
+    },
+    "opdrachten": [
+      { "vraag": "Wat is de som van de rest bij de lege stoel? En waarom niet 1?", "antwoord": "0: de som van niemand is 0. Was het 1, dan zou elk antwoord één te groot zijn, want ze rekenen allemaal door met wat de lege stoel zegt." },
+      { "vraag": "Voorspel eerst het antwoord van elke leerling, van rechts naar links, voor 3, 1, 4, 2. Klik dan door.", "antwoord": "Yara 2 + 0 = 2, Daan 4 + 2 = 6, Noor 1 + 6 = 7 en Sam 3 + 7 = 10. Sam heeft het eindantwoord: 10." },
+      { "vraag": "Welke leerling kan als eerste antwoord geven, en waarom?", "antwoord": "Yara, de laatste in de rij. Haar buur is de lege stoel, en die kent zijn antwoord al zonder te vragen: 0." },
+      { "vraag": "Zet een andere lijst in, bijvoorbeeld 5, 5. Wat is het antwoord van de eerste leerling?", "antwoord": "10. De tweede leerling antwoordt 5 + 0 = 5 en de eerste 5 + 5 = 10." }
+    ],
+    "kern": "Een rij optellen kan zonder iets door te krassen: elke leerling telt zijn eigen getal op bij de som van de rest. De lege stoel levert 0, daar begint het antwoord."
+  },
+  {
+    "component": "GeheugenSpoor",
+    "dia": 8,
+    "slug": "elke-aanroep-krijgt-een-kader",
+    "titel": "Recursie: elke aanroep krijgt een eigen kader",
+    "intro": "De functie `som` roept zichzelf aan. Bij elke aanroep komt er een nieuw **kader** bij, met een eigen vakje **lijst**. Links staat de code met de regel die nu draait, rechts het geheugen. Klik op **Volgende** en let op de stapel kaders.",
+    "opdrachten": [
+      { "vraag": "Klik tot de stap waar de functie voor de tweede keer wordt aangeroepen. Wat is er veranderd in het geheugen?", "antwoord": "Er is een tweede kader bijgekomen met lijst = [1]. Het eerste kader met [3, 1] ligt eronder en blijft bewaard." },
+      { "vraag": "Hoeveel kaders liggen er tegelijk op het hoogst, en met welke waarden van lijst?", "antwoord": "Drie: [3, 1], [1] en []. Dat zijn Sam, Noor en de lege stoel uit de rij." },
+      { "vraag": "Wat geeft het kader met de lege lijst terug, en wat gebeurt er daarna?", "antwoord": "0. Dat kader verdwijnt, en het kader eronder rekent 1 + 0 = 1. Daarna rekent het onderste kader 3 + 1 = 4." },
+      { "vraag": "Verandert er in een kader ooit een vakje?", "antwoord": "Nee. Elk kader krijgt zijn lijst één keer en geeft één keer iets terug. Er verandert niets nadat het is gemaakt." }
+    ],
+    "kern": "Een recursieve functie roept zichzelf aan met een kleinere lijst. Elke aanroep heeft een eigen kader. Bij de lege lijst eindigt het en de antwoorden gaan een voor een terug."
+  },
+  {
+    "component": "Vertaal",
+    "slug": "van-lus-naar-recursie",
+    "titel": "Van een lus naar recursie",
+    "intro": "Links een functie met een lus, rechts dezelfde functie met recursie. Klik op **Volgende** om te zien welke regels bij elkaar horen. Een geel gemarkeerde regel links hoort bij de gele regels rechts.",
+    "opdrachten": [
+      { "vraag": "Welke regel in de lus hoort bij het basisgeval van de recursie (regel 2 en 3 rechts)?", "antwoord": "Regel 2 links: `totaal = 0`. De beginwaarde van de lus is het antwoord bij de lege lijst." },
+      { "vraag": "Wat gebeurt er in de lus bij elke ronde, en wat doet de recursie daarvoor in de plaats?", "antwoord": "In de lus komt er bij elke ronde een getal bij `totaal` (regel 3 en 4). In de recursie hoort dat bij één stap: `lijst[0] + som(lijst[1:])`." },
+      { "vraag": "In welke functie verandert een vakje steeds van waarde?", "antwoord": "In de lus: `totaal` krijgt vier keer een nieuwe waarde (regel 2 en 4). In de recursie verandert niets: elk kader krijgt zijn lijst één keer." }
+    ],
+    "kern": "Een lus met een totaal en een recursieve functie doen hetzelfde. De beginwaarde van de lus wordt het basisgeval, en elke ronde van de lus wordt een stap met de rest van de lijst."
+  }
+]

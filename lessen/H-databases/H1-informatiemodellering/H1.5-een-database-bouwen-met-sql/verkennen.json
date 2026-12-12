@@ -1,0 +1,54 @@
+[
+  {
+    "component": "SqlSpoor",
+    "dia": 4,
+    "slug": "een-tabel-maken-en-vullen",
+    "titel": "Een tabel maken en vullen met SQL",
+    "intro": "Links staan de SQL-opdrachten die zijn getypt, de laatste is geel. Rechts zie je de database na die opdracht. Klik op **Volgende**: eerst bestaat er nog niets, dan maak je een tabel en dan zet je er rijen in.",
+    "opdrachten": [
+      { "vraag": "Na de eerste opdracht, `CREATE TABLE`: wat staat er in de database, en wat nog niet?", "antwoord": "De tabel klassen bestaat, met de kolommen klas en mentor, maar er staat nog geen rij in. De sleutel (klas) is onderstreept." },
+      { "vraag": "Wat doet `INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen')`? Welke waarde hoort bij welke kolom?", "antwoord": "Het zet één nieuwe rij in de tabel: 4H komt in klas en Jansen in mentor. De volgorde van de waarden is de volgorde van de kolommen tussen de haakjes." },
+      { "vraag": "Hoeveel rijen heeft de tabel na de laatste opdracht, en hoeveel opdrachten waren daarvoor nodig?", "antwoord": "Twee rijen (4H en 4V), na drie opdrachten: één CREATE TABLE en twee INSERT's. Elke rij is een eigen opdracht." }
+    ],
+    "kern": "Met CREATE TABLE maak je een lege tabel met kolommen. Met INSERT INTO zet je er per opdracht één rij in."
+  },
+  {
+    "component": "SqlSpoor",
+    "dia": 11,
+    "slug": "sql-foutmeldingen-lezen",
+    "titel": "Foutmeldingen in SQL lezen",
+    "intro": "Hier gaat een opdracht twee keer mis voordat het lukt. De foutmelding staat onder de code. Klik op **Volgende** en lees steeds wat de database zegt.",
+    "opdrachten": [
+      { "vraag": "Een INSERT in de tabel leden geeft 'no such table: leden'. Wat is er aan de hand?", "antwoord": "De tabel leden bestaat nog niet. Eerst moet je hem maken met CREATE TABLE." },
+      { "vraag": "Je maakt de tabel en doet een INSERT met twee waarden voor drie kolommen. Welke fout krijg je, en wat doe je?", "antwoord": "'2 values for 3 columns'. Je moet voor elke kolom een waarde geven: er hoort ook een klas bij." },
+      { "vraag": "Wat staat er in de tabel leden na de laatste (goede) opdracht?", "antwoord": "Eén rij: 1, Sam, 4H. De opdrachten die een fout gaven, hebben niets in de tabel veranderd." }
+    ],
+    "kern": "Een foutmelding vertelt wat er mis is. Een opdracht die fout gaat, verandert niets in de database."
+  },
+  {
+    "component": "SqlSpoor",
+    "dia": 13,
+    "slug": "sql-tabel-vullen-en-lezen",
+    "titel": "Een tabel maken, vullen en teruglezen",
+    "intro": "Een complete reeks: een tabel maken, twee boeken toevoegen en alles terugzien met `SELECT`. Klik op **Volgende** per opdracht.",
+    "opdrachten": [
+      { "vraag": "Hoeveel kolommen heeft de tabel boeken, en welke is de sleutel?", "antwoord": "Drie: boek_id (de sleutel, onderstreept), titel en schrijver." },
+      { "vraag": "Voorspel eerst wat `SELECT * FROM boeken;` laat zien. Klik naar de laatste stap.", "antwoord": "Alle kolommen (het sterretje betekent alles) en alle rijen: twee boeken, De Gouden Kaart van Mila Vos en Nachtvlucht van Joris Kok." },
+      { "vraag": "Verandert `SELECT` iets in de tabel?", "antwoord": "Nee. SELECT leest alleen. De tabel is voor en na de SELECT hetzelfde." }
+    ],
+    "kern": "CREATE TABLE maakt, INSERT vult, SELECT leest. SELECT verandert niets."
+  },
+  {
+    "component": "SqlSpoor",
+    "dia": 14,
+    "slug": "sql-controleren-met-join",
+    "titel": "Tabellen samenvoegen met JOIN",
+    "intro": "De database heeft vier tabellen: uitleningen, leden, klassen en boeken. Eén `SELECT` met drie `JOIN`'s plakt ze weer aan elkaar tot de oorspronkelijke lijst. Klik op **Volgende** om de uitkomst te zien.",
+    "opdrachten": [
+      { "vraag": "Hoeveel rijen heeft de uitkomst, en komt dat overeen met de lijst waarmee de les begon?", "antwoord": "Tien rijen, een voor elke uitlening. Het is dezelfde lijst als de lange uitleenlijst, nu samengesteld uit vier tabellen." },
+      { "vraag": "Waar komt de mentor Jansen vandaan, als die alleen in de tabel klassen staat?", "antwoord": "De JOIN volgt de verwijzingen: uitleningen naar leden via lid_id, en leden naar klassen via klas. Zo komt de mentor bij de uitlening." },
+      { "vraag": "Hoe vaak staat de mentor Jansen in de database, en hoe vaak in de uitkomst?", "antwoord": "Eén keer in de database (in klassen) en zes keer in de uitkomst. Dubbele gegevens in de uitkomst zijn geen probleem, want de database zelf is niet dubbel." }
+    ],
+    "kern": "Met JOIN voeg je tabellen via hun verwijzingen weer samen. De gegevens staan één keer opgeslagen en je kunt toch de hele lijst opvragen."
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "component": "CodeSpoor",
+    "dia": 4,
+    "slug": "rekent-map-meteen-of-pas-later",
+    "titel": "Rekent map meteen of pas later?",
+    "intro": "Links staat de code, met de regel die nu draait. Rechts zie je de vakjes en wat het programma afdrukt. `kwadraat` drukt \"reken\" af, zodat je ziet wanneer hij echt draait. Klik op **Volgende** en let op het moment waarop \"reken\" op het scherm komt.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: staat \"reken\" al op het scherm nadat `map(...)` is uitgevoerd? Klik daarna tot regel 6.", "antwoord": "Nee. Er staat alleen \"klaar met map\". `map` maakt een recept en rekent nog niets uit." },
+      { "vraag": "Wanneer draait `kwadraat` voor het eerst, en voor welk getal?", "antwoord": "Bij de eerste `next(m)`: dan komt \"reken 1\" op het scherm, en daarna de uitkomst 1. Pas als je erom vraagt wordt er gerekend." },
+      { "vraag": "Waarom is de uitvoer van `list(m)` alleen [9], en niet [1, 4, 9]?", "antwoord": "De eerste twee elementen heb je al met `next` opgehaald. `list` haalt wat er nog over is, en dat is alleen 3, dus 9." },
+      { "vraag": "Hoe vaak draait `kwadraat` in totaal?", "antwoord": "Drie keer, voor 1, 2 en 3, en elke keer pas op het moment dat het resultaat nodig is." }
+    ],
+    "kern": "`map` rekent niet meteen maar pas als je het volgende element opvraagt. Dat heet lui rekenen: elk element wordt hoogstens één keer berekend, en alleen als het nodig is."
+  },
+  {
+    "component": "PijplijnSpoor",
+    "slug": "hoe-vaak-rekent-kwadraat",
+    "titel": "Hoe vaak rekent kwadraat voor drie uitkomsten?",
+    "intro": "Een keten van `map`, `filter` en `neem`: je wilt de eerste kwadraten die groter zijn dan 50, uit alle getallen van 1 tot een miljoen. Elk getal gaat één voor één door `kwadraat` en `groter_dan_50`. Bovenaan staan de tellers. Klik op **Volgende** om het volgende getal door de keten te sturen.",
+    "stappenMax": 11,
+    "instellingen": {
+      "neem": { "label": "Hoeveel uitkomsten wil je?", "uitleg": "Een getal van 1 tot 4.", "min": 1, "max": 4, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel: bij welk getal heb je de eerste uitkomst die groter is dan 50? Klik dan door.", "antwoord": "Bij 8: het kwadraat is 64. De kwadraten van 1 tot en met 7 (1, 4, 9, 16, 25, 36, 49) zijn niet groter dan 50." },
+      { "vraag": "Hoe vaak heeft `kwadraat` in totaal gerekend om drie uitkomsten te vinden?", "antwoord": "10 keer, voor de getallen 1 tot en met 10. De uitkomsten zijn 64, 81 en 100. De teller staat op 10." },
+      { "vraag": "Hoe vaak had `kwadraat` gerekend als je eerst alle getallen had uitgerekend?", "antwoord": "Bijna een miljoen keer: onderaan staat 999 999. Lui rekenen scheelt dus bijna alles." },
+      { "vraag": "Zet het aantal uitkomsten op 1. Hoe vaak rekent `kwadraat` nu?", "antwoord": "8 keer: het stopt bij 8, de eerste uitkomst. Elke uitkomst die je erbij wilt, kost een paar berekeningen extra." }
+    ],
+    "kern": "Een luie keten rekent alleen wat nodig is: elk getal gaat één voor één door de keten, en zodra er genoeg uitkomsten zijn, stopt hij. Zo werk je met een miljoen getallen zonder een miljoen berekeningen."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 9,
+    "slug": "yield-geef-iets-terug-en-pauzeer",
+    "titel": "yield: een functie die pauzeert",
+    "intro": "Een functie met `yield` is een eigen luie reeks. Links staat `telwerk`, een functie die voor altijd door kan tellen. Klik op **Volgende** en let op wat er met het vakje **n** gebeurt als de functie pauzeert en weer verder gaat.",
+    "opdrachten": [
+      { "vraag": "Draait `telwerk` al bij `t = telwerk()`?", "antwoord": "Nee. `t` is alleen een luie reeks. De functie begint pas bij de eerste `next(t)`." },
+      { "vraag": "Wat gebeurt er met **n** als de functie bij `yield` pauzeert?", "antwoord": "Het vakje n blijft staan, met zijn waarde. Bij een gewone functie verdwijnt alles na `return`." },
+      { "vraag": "Waar begint de functie bij de tweede `next(t)`, en wat wordt n?", "antwoord": "Niet bovenaan, maar verder na de `yield`. n was 1 en wordt 2, en de uitvoer is 2." },
+      { "vraag": "Wat staat er in de uitvoer na de derde `next`?", "antwoord": "1, 2 en 3. Elke `next` geeft het volgende getal, en de functie telt door waar hij gebleven was." }
+    ],
+    "kern": "`return` stopt een functie voorgoed, `yield` pauzeert hem. Bij de volgende `next` gaat hij verder waar hij was, met zijn vakjes nog intact."
+  },
+  {
+    "component": "FabriekSpoor",
+    "slug": "de-machine-onthoudt-de-grens",
+    "titel": "Een functie die een functie maakt",
+    "intro": "De functie `groter_dan(grens)` is een fabriek: hij maakt een machine die test of een getal groter is dan de grens. Klik op **Volgende** om twee machines te maken en daarna te gebruiken. Let op de grens in elke machine.",
+    "opdrachten": [
+      { "vraag": "Wat is het verschil tussen `boven_50` en `boven_10`?", "antwoord": "De grens waarmee ze gemaakt zijn: 50 en 10. Dezelfde fabriek maakt twee machines die verschillend testen." },
+      { "vraag": "Voorspel eerst: wat geven `boven_50(64)` en `boven_50(30)`? Klik dan door.", "antwoord": "True en False: 64 is groter dan 50, 30 niet." },
+      { "vraag": "En wat geeft `boven_10(30)`? Waarom is dat anders dan `boven_50(30)`?", "antwoord": "True: 30 is groter dan 10. Elke machine onthoudt zijn eigen grens, ook als de fabriek al klaar is." }
+    ],
+    "kern": "Een functie kan een nieuwe functie maken. De nieuwe functie onthoudt de waarde waarmee hij gemaakt is, hier de grens."
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "component": "NeuronKnoppen",
+    "dia": 9,
+    "slug": "een-neuron-een-lijn",
+    "titel": "Eén neuron: welke puzzels lukken?",
+    "intro": "Een neuron heeft drie knoppen: **w1**, **w2** en **b**. De som is w1 · x1 + w2 · x2 + b. Is de som groter dan 0, dan is de uitvoer 1, anders 0. Je moet de knoppen zo zetten dat de uitvoer bij alle vier de invoeren klopt met de kolom \"moet\". Rechts zie je de vier invoeren als hoeken van een vierkant, met de lijn van het neuron.",
+    "instellingen": {
+      "doel": { "label": "De puzzel die je wilt oplossen", "uitleg": "Kies EN, OF of XOR.", "opties": ["EN", "OF", "XOR"] }
+    },
+    "opdrachten": [
+      { "vraag": "Kies **EN** (alleen 1 als x1 en x2 allebei 1 zijn). Zet w1 = 1, w2 = 1 en b = −1. Wat zie je bij de vier rijen en in het vierkant?", "antwoord": "Alle vier de rijen kloppen (\"Gelukt: 4 van 4\"). De lijn knipt precies één hoek af: alleen (1, 1) ligt aan de kant waar de uitvoer 1 is." },
+      { "vraag": "Kies **OF** (1 als minstens één van de twee 1 is). Zoek een stand die lukt. Welke hoek ligt nu apart?", "antwoord": "Bijvoorbeeld w1 = 1, w2 = 1 en b = 0. Alleen de hoek (0, 0) valt aan de kant van de 0, de andere drie liggen aan de kant van de 1." },
+      { "vraag": "Kies **XOR** (1 als precies één van de twee 1 is). Probeer minstens vijf standen. Hoeveel rijen krijg je goed?", "antwoord": "Hooguit 3 van 4, nooit 4 van 4. Als je alle 343 standen met knoppen van −3 tot en met 3 probeert: EN lukt bij 10 standen, OF bij 14 en XOR bij 0." },
+      { "vraag": "Waarom lukt XOR nooit? Kijk naar de gele hoeken in het vierkant.", "antwoord": "De gele hoeken, (0, 1) en (1, 0), liggen schuin tegenover elkaar, met de witte hoeken ertussen. Een neuron trekt één rechte lijn, en geen enkele rechte lijn scheidt die twee van de andere twee." }
+    ],
+    "kern": "Eén neuron trekt één rechte lijn door het vierkant van de invoeren. Wat met één lijn te scheiden is (EN, OF) lukt, wat dat niet is (XOR) lukt niet."
+  },
+  {
+    "component": "NetwerkSpoor",
+    "dia": 7,
+    "slug": "zo-rekent-een-neuron",
+    "titel": "Zo rekent één neuron",
+    "intro": "Dit neuron heeft gewichten 1 en 1 en bias −1. Onder het plaatje staat de rekensom. Bedenk eerst zelf wat de uitvoer wordt en klik dan op **Volgende**. Daarna kun je andere invoeren proberen.",
+    "stappenMax": 1,
+    "instellingen": {
+      "invoer": { "label": "De invoer (x1 en x2)", "uitleg": "Precies twee getallen, bijvoorbeeld 1, 0. Gebruik 0 of 1.", "max": 2 }
+    },
+    "opdrachten": [
+      { "vraag": "Invoer 1 en 0. Reken zelf: maal de gewichten, tel op, doe de bias erbij. Wat is de som en wat de uitvoer?", "antwoord": "1 · 1 + 1 · 0 + (−1) = 0. De som is 0 en de uitvoer is 0, want 0 is niet groter dan 0." },
+      { "vraag": "Probeer alle vier de invoeren: 0, 0 en 0, 1 en 1, 0 en 1, 1. Voor welke invoer is de uitvoer 1?", "antwoord": "Alleen voor 1, 1: de som is dan 1 + 1 − 1 = 1, en dat is groter dan 0. Dit neuron geeft dus 1 als beide invoeren 1 zijn." },
+      { "vraag": "Wat is het verschil tussen de som en de uitvoer?", "antwoord": "De som kan elk getal zijn, de uitvoer is altijd 0 of 1. De uitvoer is alleen 1 als de som echt groter is dan 0." }
+    ],
+    "kern": "Een neuron maakt drie dingen: invoer maal gewicht, optellen met de bias erbij, en kijken of de som groter is dan 0."
+  },
+  {
+    "component": "NetwerkSpoor",
+    "dia": 11,
+    "slug": "twee-lagen-xor",
+    "titel": "Twee lagen: hoe een netwerk XOR oplost",
+    "intro": "Dit netwerk heeft drie neuronen. De neuronen **h1** en **h2** zitten in een verborgen laag, het neuron **uit** combineert ze. Ga met **Volgende** door de rekensom. De uitvoer van h1 en h2 is de invoer van uit.",
+    "stappenMax": 3,
+    "instellingen": {
+      "invoer": { "label": "De invoer (x1 en x2)", "uitleg": "Precies twee getallen, bijvoorbeeld 1, 0. Gebruik 0 of 1.", "max": 2 }
+    },
+    "opdrachten": [
+      { "vraag": "Invoer 1 en 0. Wat zijn h1, h2 en de uitvoer?", "antwoord": "h1 = 1 (som 1), h2 = 0 (som 0, niet groter dan 0) en uit = 1 (som 1 · 1 + (−1) · 0 = 1). Dat is het goede XOR-antwoord." },
+      { "vraag": "Probeer alle vier de invoeren en schrijf de uitvoer op. Welke tabel krijg je?", "antwoord": "0, 0 geeft 0 en 0, 1 geeft 1 en 1, 0 geeft 1 en 1, 1 geeft 0. Dit is XOR, de puzzel die één neuron niet kon." },
+      { "vraag": "Kijk bij 1 en 1 naar h1 en h2. Wat doen die twee, en wat doet uit met hun antwoord?", "antwoord": "h1 is een OF-neuron (1) en h2 een EN-neuron (ook 1). Het laatste neuron trekt h2 van h1 af: 1 − 1 = 0. Twee lijnen waren nodig, en uit combineert ze." }
+    ],
+    "kern": "Eén lijn lukt niet, twee lijnen wel. In een netwerk met een verborgen laag is de uitvoer van een neuron de invoer van het volgende."
+  },
+  {
+    "component": "NetwerkSpoor",
+    "dia": 13,
+    "slug": "wat-doet-dit-netwerk",
+    "titel": "Wat doet dit netwerk?",
+    "intro": "Een nieuw netwerk met andere gewichten. Ga met **Volgende** door h1, h2 en de uitvoer. Probeer daarna alle vier de invoeren en bedenk wat het netwerk doet.",
+    "stappenMax": 3,
+    "instellingen": {
+      "invoer": { "label": "De invoer (x1 en x2)", "uitleg": "Precies twee getallen, bijvoorbeeld 0, 0. Gebruik 0 of 1.", "max": 2 }
+    },
+    "opdrachten": [
+      { "vraag": "Invoer 0 en 0. Reken h1, h2 en de uitvoer uit.", "antwoord": "h1: 1 · 0 + 1 · 0 + (−1) = −1, dus 0. h2: (−1) · 0 + (−1) · 0 + 1 = 1, dus 1. uit: 1 · 0 + 1 · 1 + 0 = 1, dus 1." },
+      { "vraag": "Vul de tabel in voor de andere drie invoeren. Wat krijg je?", "antwoord": "0, 1 geeft 0 en 1, 0 geeft 0 en 1, 1 geeft 1. De uitvoer is 1 als de twee invoeren gelijk zijn en 0 als ze verschillen." },
+      { "vraag": "Welke twee dingen controleren h1 en h2, en hoe zet uit ze om?", "antwoord": "h1 controleert of beide invoeren 1 zijn, h2 of beide 0 zijn. Uit telt h1 en h2 op, en geeft 1 als een van de twee 1 is." }
+    ],
+    "kern": "Wat een netwerk doet, zie je door voor alle invoeren de uitvoer uit te rekenen. Elk neuron heeft een eenvoudige taak, samen doen ze meer."
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "component": "Mist",
+    "slug": "vind-de-laagste-fout-in-de-mist",
+    "titel": "Vind de laagste fout in de mist",
+    "intro": "De fout hangt af van één knop, a. Je ziet de kromme van de fout niet: het is mistig. Bij elke meting vul je een a in en krijg je de fout bij a en bij a + 0,01, en daaruit de helling. Zoek met zo weinig mogelijk metingen de a met de laagste fout. Met **Toon het landschap** haal je de mist weg.",
+    "opdrachten": [
+      { "vraag": "Meet bij a = 0. Hoe groot is de fout, en wat zegt de helling over welke kant je op moet?", "antwoord": "De fout is 103,52 en de helling −286. Een negatieve helling betekent dat de fout daalt als a groter wordt: ga naar rechts." },
+      { "vraag": "Meet bij a = 1. Wat zie je aan de helling, en wat zegt dat over de a met de laagste fout?", "antwoord": "De helling is +122: de fout stijgt als a groter wordt. Bij a = 0 ging het omlaag naar rechts en bij a = 1 omhoog, dus het laagste punt ligt ertussen." },
+      { "vraag": "Probeer met zo weinig mogelijk metingen de laagste fout te vinden. Bij welke a is de helling ongeveer 0?", "antwoord": "Bij a = 0,7 (helling 0, fout 2,16). Daar is het dal. Wie de helling gebruikt, hoeft niet alle a's te proberen." },
+      { "vraag": "Waarom is een grote helling nuttig, ook als je het dal nog niet ziet?", "antwoord": "Een grote helling betekent dat je nog ver van het dal bent, een helling rond 0 dat je er bent. Zo weet je ook hoe ver je ongeveer moet." }
+    ],
+    "kern": "De helling van de fout vertelt welke kant je op moet en hoe ver je ongeveer van het laagste punt bent. Dat is genoeg om te zoeken zonder de hele kromme te zien."
+  },
+  {
+    "component": "HellingMeten",
+    "slug": "de-helling-meet-je-met-twee-fouten",
+    "titel": "De helling meten met twee fouten",
+    "intro": "Je meet de helling door de fout twee keer uit te rekenen: bij a en een klein stukje verder, bij a + 0,01. Klik op **Volgende**: eerst de ene fout, dan de andere, dan het verschil, en dan de helling. Rechts zie je de driehoek die erbij hoort.",
+    "opdrachten": [
+      { "vraag": "De fout bij a = 0 is 103,52 en bij a = 0,01 is 100,66. Wat is het verschil?", "antwoord": "−2,86. De fout daalt met 2,86 als a 0,01 groter wordt." },
+      { "vraag": "Hoe reken je van het verschil naar de helling, en wat is de helling hier?", "antwoord": "Deel het verschil door de stap, 0,01: −2,86 : 0,01 = −286. Zo veel daalt de fout als a met 1 groter wordt." },
+      { "vraag": "De helling is negatief. In welke richting moet a veranderen om de fout kleiner te maken?", "antwoord": "Omhoog. Een negatieve helling betekent dat de fout daalt als a groter wordt, dus a moet groter." }
+    ],
+    "kern": "De helling is het verschil tussen twee fouten gedeeld door de afstand tussen de twee a's. Is hij negatief, maak a dan groter, is hij positief, maak a dan kleiner."
+  },
+  {
+    "component": "AfdalenSpoor",
+    "dia": 8,
+    "slug": "dalen-stap-voor-stap",
+    "titel": "Dalen: elke stap gaat tegen de helling in",
+    "intro": "De bol staat op de kromme van de fout bij a = 0. Bij elke stap meet je de helling, bereken je een stap tegen de helling in en stel je a bij. Rechts staat de berekening. Klik op **Volgende** en kijk wat er met a en met de fout gebeurt. Met de instellingen kun je een andere stapgrootte en een ander beginpunt proberen.",
+    "stappenMax": 8,
+    "instellingen": {
+      "stapgroottes": { "label": "Stapgrootte", "uitleg": "Een getal tussen 0,0001 en 0,01, bijvoorbeeld 0,002.", "max": 1 },
+      "begin": { "label": "Begin-a", "uitleg": "Het getal waar je mee begint, tussen −0,5 en 2,5.", "min": -0.5, "max": 2.5, "stap": 0.1 }
+    },
+    "opdrachten": [
+      { "vraag": "Reken stap 1 na. De helling bij a = 0 is −286 en de stapgrootte is 0,002. Wat wordt de nieuwe a?", "antwoord": "Stap = −0,002 · −286 = +0,572, dus a wordt 0,57. De fout daalt van 103,52 naar 5,87." },
+      { "vraag": "Kijk naar de helling en de stap in de stappen daarna. Wat gebeurt er met de stappen terwijl je dichter bij het dal komt?", "antwoord": "Ze worden kleiner: helling −286, −53 en −8, bij stap 3 is a 0,70 en de fout 2,16. Een kleinere helling geeft automatisch een kleinere stap." },
+      { "vraag": "Wat gebeurt er als je verder klikt dan stap 3?", "antwoord": "Niets meer: de helling is 0 en a blijft 0,70. Je staat op de bodem van het dal." },
+      { "vraag": "Zet de stapgrootte op 0,006. Wat gebeurt er met de fout?", "antwoord": "De fout wordt steeds groter in plaats van kleiner: na stap 1 staat a op 1,72 (fout 212,36), na stap 2 op −0,78 (fout 451,96). De stap is zo groot dat je over het dal heen springt." }
+    ],
+    "kern": "Dalen gaat in stappen: meet de helling, stap tegen de helling in, herhaal. Een steile helling geeft een grote stap, bij een vlakke helling stop je vanzelf."
+  },
+  {
+    "component": "AfdalenSpoor",
+    "dia": 12,
+    "slug": "welke-stapgrootte-komt-het-snelst-beneden",
+    "titel": "Welke stapgrootte komt het snelst beneden?",
+    "intro": "Hier zie je drie keer hetzelfde dal, met drie verschillende stapgroottes. Alle drie beginnen bij a = 0. Klik op **Volgende** en kijk welke bol het best naar beneden komt. Bij de ene is de stap te klein, bij de andere te groot.",
+    "stappenMax": 8,
+    "instellingen": {
+      "stapgroottes": { "label": "Stapgroottes", "uitleg": "Een tot drie getallen tussen 0,0001 en 0,01, gescheiden door komma's.", "max": 3 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst welke stapgrootte het best werkt, en klik dan naar stap 8. Wat zie je bij 0,0005?", "antwoord": "Het gaat de goede kant op maar langzaam: na 8 stappen is a 0,59 en de fout 4,85. Hij is er nog niet." },
+      { "vraag": "Wat zie je bij 0,002 na 8 stappen?", "antwoord": "a = 0,70 en de fout 2,16: de bodem van het dal, al na 3 stappen. Dit is de beste stapgrootte van de drie." },
+      { "vraag": "Wat gebeurt er bij 0,006, en waarom?", "antwoord": "De bol springt van links naar rechts over het dal en de fout wordt steeds groter, na 8 stappen is a −12,92 en staat de fout als \"enorm\" aangegeven. De stap is te groot." },
+      { "vraag": "Probeer zelf met de instellingen 0,0001. Hoeveel stappen heb je nodig?", "antwoord": "Veel meer dan 8: na 8 stappen is a nog maar 0,19 en de fout 56,24. Een te kleine stap kost veel rondes." }
+    ],
+    "kern": "De stapgrootte moet goed gekozen zijn: te klein duurt eindeloos, te groot laat je over het dal heen springen en de fout groeit."
+  }
+]

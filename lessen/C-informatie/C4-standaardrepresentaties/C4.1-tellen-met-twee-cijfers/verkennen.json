@@ -1,0 +1,68 @@
+[
+  {
+    "component": "Kaarten",
+    "dia": 6,
+    "slug": "binaire-kaarten",
+    "titel": "Binaire kaarten: welke getallen kun je maken?",
+    "intro": "Elke kaart heeft twee keer zoveel stippen als de kaart rechts ervan. Klik op een kaart om hem open of dicht te leggen. Het grote getal is de som van de stippen op de open kaarten. Met **Kaart erbij** voeg je links een kaart toe.",
+    "instellingen": {
+      "aantal": { "label": "Aantal kaarten om mee te beginnen", "uitleg": "Kies een getal van 1 tot en met 8.", "min": 1, "max": 8, "stap": 1 },
+      "bits": { "label": "Toon de bits", "uitleg": "Zet aan om onder elke kaart een 1 (open) of 0 (dicht) te zien." }
+    },
+    "opdrachten": [
+      { "vraag": "Leg met 4 kaarten het getal 11 neer. Welke kaarten zijn open?", "antwoord": "De kaarten 8, 2 en 1. Want 8 + 2 + 1 = 11. De kaart met 4 stippen blijft dicht." },
+      { "vraag": "Hoeveel verschillende getallen kun je met 4 kaarten maken? Wat is het grootste? Controleer het met alle kaarten open en alle kaarten dicht.", "antwoord": "16 getallen, van 0 (alles dicht) tot en met 15 (alles open). Want 8 + 4 + 2 + 1 = 15." },
+      { "vraag": "Klik op **Kaart erbij**. Wat gebeurt er met het aantal getallen dat je kunt maken?", "antwoord": "Het aantal verdubbelt: van 16 naar 32 getallen, van 0 tot en met 31. Elke nieuwe kaart is groter dan alle andere samen, plus 1." },
+      { "vraag": "Zet **Toon de bits** aan en leg 6 neer. Welke bitreeks staat er onder de kaarten?", "antwoord": "0110: de kaarten 4 en 2 zijn open (een 1), de kaarten 8 en 1 zijn dicht (een 0). Zo schrijf je 6 binair op." },
+      { "vraag": "Kun je een getal op twee manieren maken? Probeer 9 of 10 met 4 kaarten.", "antwoord": "Nee. Elk getal kan op precies één manier. 9 is altijd 8 + 1 en 10 is altijd 8 + 2." }
+    ],
+    "kern": "Met kaarten van 1, 2, 4, 8 en zo verder kun je elk getal op precies één manier maken: elke kaart ligt open (1) of dicht (0). Dat is binair tellen."
+  },
+  {
+    "component": "Omrekenen",
+    "dia": 9,
+    "slug": "binair-lezen",
+    "titel": "Een bitreeks lezen als getal",
+    "intro": "Je ziet een rij kaarten met een 1 of 0 erboven. Bij een 1 ligt de kaart open. Klik op **Volgende**: bij elke stap telt een kaart mee, van links naar rechts. Onderaan staat de som.",
+    "stappenMax": 8,
+    "instellingen": {
+      "bits": { "label": "De bitreeks", "uitleg": "Kies een reeks van 0 en 1.", "opties": ["1011", "0110", "1111", "0001", "10000001", "11111111"] }
+    },
+    "opdrachten": [
+      { "vraag": "Loop 1011 stap voor stap door. Welke kaarten tellen mee, en wat is de som?", "antwoord": "De kaarten 8, 2 en 1: 8 + 0 + 2 + 1 = 11. De kaart met 4 is dicht en telt niet mee." },
+      { "vraag": "Kies **0110**. Welk getal staat er? Voorspel het eerst.", "antwoord": "6. De open kaarten zijn 4 en 2, en 4 + 2 = 6. De nul voorop doet niets." },
+      { "vraag": "Kies **1111** en daarna **0001**. Wat zijn het grootste en het kleinste getal met 4 bits?", "antwoord": "1111 is 15 en 0001 is 1 (en 0000 is 0). Met 4 bits kom je dus niet verder dan 15." },
+      { "vraag": "Kies **10000001**. Waarom is dat getal zoveel groter dan 1000?", "antwoord": "Het is 129: 128 + 1. Een 1 helemaal links telt veel zwaarder dan een 1 rechts, want elke kaart naar links is twee keer zoveel waard." }
+    ],
+    "kern": "Een bitreeks lees je van links naar rechts: tel de waarde van elke kaart op waar een 1 staat. De plek van een bit bepaalt wat hij waard is."
+  },
+  {
+    "component": "Omrekenen",
+    "dia": 11,
+    "slug": "getal-naar-binair",
+    "titel": "Een getal omzetten naar binair",
+    "intro": "Het getal 13 staat klaar en alle kaarten liggen dicht. Bij elke stap kijk je naar één kaart: past hij nog in wat er over is? Past hij, dan gaat hij open (1) en trek je zijn waarde af. Klik op **Volgende**.",
+    "instellingen": {
+      "getal": { "label": "Het getal dat je omzet", "uitleg": "Kies een getal van 0 tot en met 15.", "min": 0, "max": 15, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop 13 door. Welke kaarten gaan open, en wat staat er na de vier stappen onder 'Nog erbij'?", "antwoord": "De kaarten 8, 4 en 1 gaan open, de kaart met 2 blijft dicht. Er blijft 0 over: 13 = 1101." },
+      { "vraag": "Kies het getal **8**. Voorspel eerst de bitreeks. Klik daarna door.", "antwoord": "1000. De kaart van 8 past, daarna is er niets meer over, dus de rest van de kaarten blijft dicht." },
+      { "vraag": "Kies **15**. Wat valt op aan de bitreeks?", "antwoord": "1111. Elke kaart past: 8, 4, 2 en 1 samen zijn precies 15." },
+      { "vraag": "Kies **0**. Wat zet je dan in de bitreeks?", "antwoord": "0000. Geen enkele kaart past in 0, dus alle kaarten blijven dicht." }
+    ],
+    "kern": "Om een getal binair te maken ga je van links naar rechts: past de kaart in wat er over is, dan gaat hij open en trek je zijn waarde af. Anders blijft hij dicht."
+  },
+  {
+    "component": "Verdubbelen",
+    "slug": "elke-bit-verdubbelt",
+    "titel": "Elke extra bit verdubbelt het aantal getallen",
+    "intro": "Je begint met één kaart. Bij elke **Volgende** komt er links een kaart bij met dubbel zoveel stippen. Onder de kaarten staat het aantal getallen dat je dan kunt maken, en de rij onderaan laat zien hoe dat aantal groeit.",
+    "opdrachten": [
+      { "vraag": "Klik tot er 4 kaarten liggen. Hoeveel getallen kun je met 4 bits maken? Tot en met welk getal?", "antwoord": "16 getallen, van 0 tot en met 15." },
+      { "vraag": "Voorspel: hoeveel getallen kun je met 8 bits maken? Klik daarna naar het einde.", "antwoord": "256 getallen, van 0 tot en met 255. 8 bits heet ook wel 1 byte." },
+      { "vraag": "Je gaat van 4 naar 5 bits. Hoeveel getallen komen erbij?", "antwoord": "16: van 16 naar 32 getallen. Elke extra bit geeft er net zoveel getallen bij als je al had." }
+    ],
+    "kern": "Met n bits kun je 2 tot de macht n getallen maken, van 0 tot en met 2ⁿ − 1. Elke extra bit verdubbelt dat aantal."
+  }
+]

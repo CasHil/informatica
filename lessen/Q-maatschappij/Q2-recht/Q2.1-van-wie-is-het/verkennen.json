@@ -1,0 +1,27 @@
+[
+  {
+    "component": "LicentieTabel",
+    "slug": "creative-commons-licenties",
+    "titel": "Wat mag je met welke licentie?",
+    "intro": "In de tabel staat per licentie wat je met het werk van een ander mag doen. Met **Volgende** komt er steeds een licentie bij, van \"geen licentie\" tot CC0. Voorspel eerst de rij en klik dan.",
+    "opdrachten": [
+      {
+        "vraag": "Je vindt een foto zonder licentie. Mag je hem delen, aanpassen of verkopen?",
+        "antwoord": "Nee, geen van de drie. Zonder licentie zijn alle rechten voorbehouden: je moet toestemming vragen."
+      },
+      {
+        "vraag": "Voorspel de rij van **CC BY** en klik dan. Wat moet je altijd doen?",
+        "antwoord": "Delen, aanpassen en verkopen mag, maar je moet de maker noemen (BY)."
+      },
+      {
+        "vraag": "Wat is het verschil tussen CC BY-NC en CC BY-NC-ND?",
+        "antwoord": "Bij CC BY-NC mag je delen en aanpassen, maar niet verkopen. Bij CC BY-NC-ND mag je alleen delen: aanpassen mag niet (ND) en verkopen ook niet (NC)."
+      },
+      {
+        "vraag": "Bij welke licentie hoef je de maker niet te noemen?",
+        "antwoord": "Bij CC0: de maker laat alles los. Dan mag alles en hoef je geen naam te noemen."
+      }
+    ],
+    "kern": "De letters in de licentie vertellen wat mag: BY noem de maker, SA zelfde licentie, NC niet voor geld, ND niet aanpassen. Zonder licentie mag niets zonder toestemming."
+  }
+]

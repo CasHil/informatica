@@ -1,0 +1,56 @@
+[
+  {
+    "component": "LagenTabel",
+    "dia": 8,
+    "slug": "de-vier-lagen",
+    "titel": "De vier lagen van een pakketje",
+    "intro": "Een pakketje op het internet heeft vier lagen, van buiten naar binnen. Elke laag heeft een eigen protocol en een eigen kop met informatie. Klik op **Volgende** om de lagen een voor een te zien.",
+    "opdrachten": [
+      { "vraag": "In welke laag staat het adres van de afzender en de ontvanger?", "antwoord": "In de laag **Internet** (protocol IP). De kop bevat 'van en aan: het adres'." },
+      { "vraag": "Welke laag bevat de poorten en het stuknummer?", "antwoord": "De laag **Transport** (protocol TCP)." },
+      { "vraag": "Welke laag verandert als je van wifi naar een kabel gaat?", "antwoord": "De laag **Verbinding**, de buitenste. De kop daarvan zegt van en naar welke buur het pakketje gaat." },
+      { "vraag": "Welke laag is het bericht zelf?", "antwoord": "**Toepassing** (bijvoorbeeld HTTP), de binnenste laag." }
+    ],
+    "kern": "Een pakketje heeft vier lagen: verbinding, internet, transport en toepassing. Elke laag heeft zijn eigen protocol en kop."
+  },
+  {
+    "component": "Reis",
+    "dia": 10,
+    "slug": "de-reis-van-een-pakketje",
+    "titel": "De reis van een pakketje door het net",
+    "intro": "Het pakketje van Sam reist van zijn laptop via twee routers naar de server. Het heeft vier koppen. Een geel gemarkeerde kop wordt op dat moment gelezen. Klik op **Volgende** en volg de reis. Let op wat er verandert en wat gelijk blijft.",
+    "opdrachten": [
+      { "vraag": "Klik tot het pakketje bij de eerste router is. Welke koppen leest de router, en welke kop is nieuw?", "antwoord": "De router leest alleen de kop verbinding en de kop internet. De kop verbinding is nieuw: hij zegt van en naar welke buur het pakketje nu gaat." },
+      { "vraag": "Kijk naar de kop internet bij de eerste, de tweede router en de server. Verandert het adres?", "antwoord": "Nee. Het adres blijft hetzelfde: van 192.0.2.10 aan 198.51.100.7. Alleen de kop verbinding wordt bij elke stap nieuw." },
+      { "vraag": "Leest een router het bericht (`GET /over.html`)?", "antwoord": "Nee. De router leest alleen de buitenste twee lagen. Het bericht zelf lees je pas aan het eind." },
+      { "vraag": "Bij de server worden de koppen uitgepakt. In welke volgorde, en welke kop kiest het programma?", "antwoord": "Van buiten naar binnen: verbinding, internet, transport. De kop transport heeft poort 80, en dat is het webprogramma. Alleen het bericht blijft over." }
+    ],
+    "kern": "Een router leest alleen de koppen verbinding en internet. Bij elke stap komt er een nieuwe kop verbinding; de rest blijft gelijk tot de server het uitpakt."
+  },
+  {
+    "component": "Poorten",
+    "dia": 12,
+    "slug": "poorten-kiezen-een-programma",
+    "titel": "Poorten: welk programma krijgt het stuk?",
+    "intro": "De server heeft één adres maar meerdere programma's, elk achter een eigen poort. Een poort is een nummer in de kop transport. Klik op **Volgende** en kijk welk programma elk pakketje krijgt.",
+    "opdrachten": [
+      { "vraag": "Een pakketje komt aan voor poort 80. Welk programma krijgt het, en bij poort 25?", "antwoord": "Poort 80 is het webprogramma, poort 25 het mailprogramma." },
+      { "vraag": "Het antwoord gaat terug naar poort 50312. Wie krijgt dat?", "antwoord": "De browser van Sam. Ook op de laptop heeft elk programma een eigen poort (de muziekapp heeft er een andere)." },
+      { "vraag": "Waarom zijn poorten nodig als het adres al zegt naar welke computer het pakketje gaat?", "antwoord": "Eén computer heeft veel programma's tegelijk. Het adres kiest de computer, de poort kiest het programma." }
+    ],
+    "kern": "Het adres kiest de computer en de poort kiest het programma op die computer."
+  },
+  {
+    "component": "Wissel",
+    "dia": 14,
+    "slug": "lagen-wisselen",
+    "titel": "Een laag vervangen: wat verandert er?",
+    "intro": "Sam surft via wifi. Klik op **Volgende**: eerst wisselt hij naar een kabel, daarna naar een andere browser. Kijk welke lagen als 'nieuw' of 'gelijk' worden aangegeven.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: Sam pakt een kabel. Welke lagen veranderen? Klik daarna op Volgende.", "antwoord": "Alleen de laag **Verbinding** (wifi wordt kabel). Transport, Internet en Toepassing blijven gelijk." },
+      { "vraag": "Sam gebruikt een andere browser. Welke laag verandert nu?", "antwoord": "Alleen de laag **Toepassing**. De rest blijft staan." },
+      { "vraag": "Waarom hoeft een app niet te weten of je wifi of een kabel gebruikt?", "antwoord": "Elke laag praat alleen met de laag erboven en eronder. De laag verbinding verbergt de kabel of wifi voor de rest." }
+    ],
+    "kern": "Lagen zijn los van elkaar te vervangen: je verandert één laag en de rest blijft werken."
+  }
+]

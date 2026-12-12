@@ -1,0 +1,75 @@
+[
+  {
+    "component": "Automaat",
+    "dia": 3,
+    "slug": "raad-de-geheime-automaat",
+    "titel": "Raad de geheime automaat",
+    "intro": "Er zit een automaat verstopt achter dit scherm. Je ziet alleen de knoppen **a** en **b**. Druk op knoppen om een woord in te voeren. Na elke knop zegt de automaat **Ja** of **Nee** over het woord dat je tot nu toe hebt ingevoerd. Zoek uit welke woorden hij accepteert.",
+    "opdrachten": [
+      { "vraag": "Probeer eerst alleen b's: b, b, b. Wat zegt de automaat?", "antwoord": "Ja, na elke b. Een woord met alleen b's wordt geaccepteerd." },
+      { "vraag": "Klik op **Opnieuw** en voer a in. Voer daarna nog een a in. Wat zegt hij na de eerste a en wat na de tweede?", "antwoord": "Na de eerste a: Nee. Na de tweede a: Ja. Het aantal a's lijkt te tellen." },
+      { "vraag": "Voer a, b, a, b in en kijk na elk symbool naar het antwoord. Wat is de regel?", "antwoord": "Ja bij een even aantal a's, Nee bij een oneven aantal. De b's tellen niet mee: ze veranderen het antwoord niet." },
+      { "vraag": "Bedenk een woord van 7 letters dat hij accepteert. Hoe weet je het zeker?", "antwoord": "Een woord met een even aantal a's, bijvoorbeeld `abbabbb` (2 a's) of `bbbbbbb` (geen a's). Je hoeft niet te tellen hoeveel a's het precies zijn, alleen of het even is." }
+    ],
+    "kern": "Een automaat onthoudt maar heel weinig: hier alleen of het aantal a's even of oneven is. Genoeg om te zeggen of een woord geaccepteerd wordt."
+  },
+  {
+    "component": "Automaat",
+    "dia": 5,
+    "slug": "de-eindtoestand-de-dubbele-cirkel",
+    "titel": "De dubbele cirkel: wanneer zegt hij ja?",
+    "intro": "Hier zie je de geheime automaat van de vorige pagina. Twee toestanden: **even** en **oneven**, alleen de a's veranderen de toestand. Een woord krijgt ja als de automaat na het laatste symbool in een toestand met een dubbele cirkel staat. Klik op **Volgende** om te zien welke dat is.",
+    "opdrachten": [
+      { "vraag": "Voorspel welke toestand de dubbele cirkel krijgt, voordat je klikt. Waarom die?", "antwoord": "Even. De automaat zegt ja bij een even aantal a's, en dat is precies de toestand even." },
+      { "vraag": "Wat doet een a in toestand even? En een b?", "antwoord": "Een a brengt je naar oneven. Een b laat je in even: de pijl loopt terug naar dezelfde toestand." },
+      { "vraag": "Hoe heet de toestand met de dubbele cirkel, en waarom begint de automaat daar?", "antwoord": "Dat is de eindtoestand. De automaat begint in even, omdat er nog geen a's zijn: nul is een even aantal." }
+    ],
+    "kern": "Een woord wordt geaccepteerd als je na het laatste symbool in een eindtoestand, de dubbele cirkel, staat."
+  },
+  {
+    "component": "Automaat",
+    "dia": 7,
+    "slug": "volg-een-woord-door-de-automaat",
+    "titel": "Volg een woord en kijk of het wordt geaccepteerd",
+    "intro": "Je ziet de automaat met de toestanden **even** en **oneven**, en onderaan het woord **baab**. Bij elk symbool volg je de pijl. Na het laatste symbool zegt de automaat of het woord geaccepteerd of afgewezen wordt. Ga met **Volgende** door het woord.",
+    "stappenMax": 10,
+    "instellingen": {
+      "invoer": { "label": "Het woord", "uitleg": "Gebruik alleen a en b, gescheiden door komma's (hoogstens 10 letters).", "max": 10 }
+    },
+    "opdrachten": [
+      { "vraag": "Volg baab. In welke toestand sta je na elke letter, en wordt het woord geaccepteerd?", "antwoord": "Even, oneven, even, even. Het woord eindigt in even, dus het wordt geaccepteerd: er zijn 2 a's." },
+      { "vraag": "Zet het woord op b, a, a, b, a (baaba). Wat gebeurt er, en waarom?", "antwoord": "Het woord wordt afgewezen. Na de laatste a sta je in oneven, want er zijn 3 a's. Het woord eindigt dus niet in een eindtoestand." },
+      { "vraag": "Zet het woord op a, b, b, a, a, b (abbaab). Wordt het geaccepteerd?", "antwoord": "Nee, het wordt afgewezen. Er zijn 3 a's, dus je eindigt in oneven." },
+      { "vraag": "Maak een woord van 5 letters dat de automaat accepteert.", "antwoord": "Bijvoorbeeld `bbbbb` of `abbba` of `aabbb`: elk woord met een even aantal a's wordt geaccepteerd." }
+    ],
+    "kern": "Je volgt een woord door bij elke letter de pijl te nemen. Eindig je na de laatste letter in een eindtoestand, dan wordt het woord geaccepteerd. Anders wordt het afgewezen."
+  },
+  {
+    "component": "Automaat",
+    "dia": 10,
+    "slug": "dezelfde-tekening-een-andere-ring",
+    "titel": "Dezelfde tekening, een andere ring",
+    "intro": "Het woord **baab** is helemaal gelezen. Je ziet in welke toestand het eindigt en of het woord wordt geaccepteerd. Klik op **Volgende** om de dubbele cirkel naar de andere toestand te verplaatsen. De pijlen blijven precies hetzelfde.",
+    "opdrachten": [
+      { "vraag": "Wordt baab geaccepteerd voordat je klikt, en waarom?", "antwoord": "Ja. Het woord eindigt in even, en even heeft de dubbele cirkel." },
+      { "vraag": "Klik nu op **Volgende**. Wat verandert er, en wat niet?", "antwoord": "De dubbele cirkel verhuist naar oneven en het woord wordt afgewezen. De pijlen en de eindtoestand van het woord (even) zijn hetzelfde." },
+      { "vraag": "Welke woorden worden geaccepteerd als de dubbele cirkel om oneven zit?", "antwoord": "Woorden met een oneven aantal a's, bijvoorbeeld `a`, `abb` en `aaab`." },
+      { "vraag": "Wat betekent dit voor wat een automaat doet?", "antwoord": "De pijlen bepalen waar je uitkomt. De dubbele cirkel bepaalt welke woorden ja krijgen. Met dezelfde tekening en een andere ring herkent de automaat andere woorden." }
+    ],
+    "kern": "De pijlen bepalen in welke toestand een woord eindigt. De eindtoestanden bepalen welke woorden worden geaccepteerd: dezelfde tekening met een andere ring herkent andere woorden."
+  },
+  {
+    "component": "Automaat",
+    "dia": 12,
+    "slug": "zet-de-ring-waar-hij-hoort",
+    "titel": "Zet de ring waar hij hoort",
+    "intro": "Deze automaat onthoudt maar één ding: was het laatste symbool een b? De toestanden zijn **niet b** en **b**. Het woord **aab** is al helemaal gelezen. Klik op **Volgende** om de dubbele cirkel eerst om **b** te zetten en dan om **niet b**, en kijk of het woord geaccepteerd wordt.",
+    "opdrachten": [
+      { "vraag": "In welke toestand eindigt aab?", "antwoord": "In b: de laatste letter is een b." },
+      { "vraag": "Klik op Volgende: de ring zit om b. Welke woorden accepteert de automaat nu, en wordt aab geaccepteerd?", "antwoord": "Woorden die op een b eindigen. Aab wordt geaccepteerd." },
+      { "vraag": "Klik nog een keer op Volgende: de ring zit nu om niet b. Wat doet aab, en welke woorden worden nu geaccepteerd?", "antwoord": "Aab wordt afgewezen. Nu worden woorden geaccepteerd die niet op een b eindigen, zoals `a` en `bba`." },
+      { "vraag": "De automaat begint in niet b. Wordt het lege woord, zonder letters, geaccepteerd als de ring om niet b zit?", "antwoord": "Ja: het lege woord staat in de begintoestand, en die heeft dan de ring. Dat is vreemd als je \"woorden die op a eindigen\" wilt, want het lege woord eindigt nergens op. De regel klopt dan niet precies." }
+    ],
+    "kern": "Je kiest de eindtoestand bij de regel die je wilt herkennen. Let ook op het lege woord: dat blijft in de begintoestand en wordt dus geaccepteerd als die een ring heeft."
+  }
+]

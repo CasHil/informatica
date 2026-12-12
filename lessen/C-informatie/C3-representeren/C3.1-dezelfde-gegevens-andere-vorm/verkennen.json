@@ -1,0 +1,49 @@
+[
+  {
+    "component": "VormenKaart",
+    "slug": "vier-vormen-zelfde-gegevens",
+    "titel": "Vier vormen voor dezelfde gegevens",
+    "intro": "Je ziet vier leerlingen (Sam, Noor, Daan en Yara) in vier vormen: twee lijsten, een dictionary, een lijst van dictionaries en een tekstbestand. Klik op **Volgende**. In alle vier de vormen licht tegelijk hetzelfde gegeven op. Een vorm die dat gegeven niet bewaart, krijgt een label met een stippellijn.",
+    "opdrachten": [
+      {
+        "vraag": "Klik één keer op **Volgende**. De klassen lichten op. In welke vormen is dat niet gelukt, en wat staat er in het label?",
+        "antwoord": "In de eerste twee vormen, de twee lijsten en de dictionary. Daar staat **klas: niet bewaard**. Alleen de lijst van dictionaries en het tekstbestand hebben de klassen bewaard."
+      },
+      {
+        "vraag": "Klik nog een keer: alles van Noor licht op. Welke vorm heeft de meeste gegevens over haar?",
+        "antwoord": "De lijst van dictionaries en het tekstbestand: naam Noor, klas 4A en cijfer 6.0. De twee lijsten en de dictionary kennen alleen haar naam en cijfer."
+      },
+      {
+        "vraag": "Je wilt weten wie er in 4A zit. In welke vormen kan dat, en in welke niet?",
+        "antwoord": "Alleen in de lijst van dictionaries en het tekstbestand (Noor en Yara). In de andere twee vormen staat de klas niet, dus het antwoord staat er niet in."
+      },
+      {
+        "vraag": "Klik nog een keer: de cijfers lichten op. Wat valt op?",
+        "antwoord": "Alle vier de vormen bewaren de cijfers: er is geen label. Welke vorm je kiest, hangt dus af van wat je later wilt weten."
+      }
+    ],
+    "kern": "Dezelfde gegevens kun je in verschillende vormen opschrijven, maar niet elke vorm bewaart alles. Wat een vorm weglaat, krijg je er nooit meer uit."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 11,
+    "slug": "kaarten-omzetten-in-dictionary",
+    "titel": "Een lus zet kaarten om in een dictionary",
+    "intro": "Links staat een programma van vijf regels, rechts zie je het geheugen en de uitvoer. De lijst `leerlingen` bevat twee kaarten, van Sam en Noor. Klik op **Volgende** en kijk wat de lus bewaart en wat niet.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk bij de eerste ronde van de lus (tot en met stap 4). Welke twee gegevens van Sam komen in de dictionary?",
+        "antwoord": "Zijn naam (als sleutel) en zijn cijfer 7.5 (als waarde): `{\"Sam\": 7.5}`."
+      },
+      {
+        "vraag": "Sam staat ook in klas 4B. Waar zie je die klas terug in de dictionary?",
+        "antwoord": "Nergens. De lus pakt alleen `kaart[\"naam\"]` en `kaart[\"cijfer\"]`. De klas gaat verloren bij het omzetten."
+      },
+      {
+        "vraag": "Welke regel zorgt na stap 4 voor een tweede laatje? Hoeveel laatjes heeft de dictionary aan het eind?",
+        "antwoord": "Regel 4, in de tweede ronde van de lus. Aan het eind zijn het er 2: `{'Sam': 7.5, 'Noor': 6.0}`. Er is voor elke kaart in de lijst één laatje gekomen."
+      }
+    ],
+    "kern": "Een lus kan een vorm omzetten in een andere, maar hij maakt geen gegevens bij. Wat je niet meeneemt, ben je kwijt."
+  }
+]

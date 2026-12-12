@@ -1,0 +1,18 @@
+[
+  {
+    "component": "Tijdlijn",
+    "dia": 5,
+    "slug": "zes-manieren-om-contact-te-hebben",
+    "titel": "Zes manieren van contact: snelheid, bereik en blijvendheid",
+    "intro": "Je ziet zes manieren om met iemand contact te hebben, eerst door elkaar. De eerste stap zet ze in de echte volgorde van opkomst. Daarna komt er per stap een rij bij: snelheid, bereik en blijvendheid. Hoe hoger de balk, hoe meer. Ga met **Volgende** door de stappen.",
+    "props": { "vanaf": 0 },
+    "stappen": 4,
+    "opdrachten": [
+      { "vraag": "Zet de zes in gedachten eerst op volgorde van opkomst, van oud naar nieuw. Klik dan op **Volgende**. Hoeveel had je goed?", "antwoord": "De echte volgorde is: brief (eeuwen), telegram (rond 1840), telefoon (rond 1880), sms (1992), chat (rond 1996) en videobellen (rond 2003)." },
+      { "vraag": "Klik naar stap 2. Welke zijn seconden snel, en welke is ook na de telefoon niet sneller geworden?", "antwoord": "Telefoon, sms, chat en videobellen zijn allemaal seconden snel. Na de telefoon werd het dus niet sneller." },
+      { "vraag": "Klik naar stap 3. Bij welke middelen kun je een groep bereiken, en waar maar één persoon?", "antwoord": "Een groep: chat en videobellen. Eén persoon: sms. Eén huis: brief, telegram en telefoon." },
+      { "vraag": "Klik naar stap 4. Wat blijft er over van een telefoongesprek, en wat van een chat?", "antwoord": "Van een telefoongesprek niets. Een chat blijft bewaard, bij jullie en ook bij het bedrijf. Videobellen is net als bellen: niets blijft over." }
+    ],
+    "kern": "Contact verandert op drie dingen: hoe snel de ander het heeft, wie je bereikt en wat er achteraf van overblijft. Chat is als enige hoog op alle drie."
+  }
+]

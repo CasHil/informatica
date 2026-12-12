@@ -1,0 +1,68 @@
+[
+  {
+    "component": "SqlSpoor",
+    "dia": 3,
+    "slug": "welke-rijen-accepteert-de-database",
+    "titel": "Welke rijen accepteert de database?",
+    "intro": "Je probeert vijf rijen toe te voegen aan een database zonder extra regels. Voorspel bij elke opdracht: gaat het goed of krijg je een fout? Klik op **Volgende** en kijk. Onder elke opdracht staat of hij gelukt is.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: lid 3 bestaat al en je voegt weer een lid met lid_id 3 toe. Gaat dat goed?", "antwoord": "Nee: UNIQUE constraint failed. Een primaire sleutel moet uniek zijn, en dat dwingt de database zelf af." },
+      { "vraag": "Je voegt een lid toe zonder naam (NULL). Lukt dat?", "antwoord": "Ja, het gaat goed. Een lid zonder naam is wel een probleem, maar de database vindt het goed." },
+      { "vraag": "Je voegt een uitlening toe van lid 9, dat niet bestaat. En een lid in klas 5X, die niet bestaat. Wat zegt de database?", "antwoord": "Beide gaan goed. De database controleert niet of een verwijzing naar iets bestaat. Zo ontstaan rijen die naar niets wijzen." },
+      { "vraag": "Van de vijf opdrachten: hoeveel worden geweigerd, en welke zijn eigenlijk fout?", "antwoord": "Maar één wordt geweigerd (het dubbele lid_id). Drie die wel gelukt zijn, zijn eigenlijk niet goed: het lid zonder naam, de uitlening van lid 9 en het lid in klas 5X. Alleen het nieuwe boek is terecht goed." }
+    ],
+    "kern": "Een database zonder regels accepteert bijna alles, ook rijen die niet kloppen. Alleen een dubbele primaire sleutel wordt geweigerd."
+  },
+  {
+    "component": "SqlSpoor",
+    "dia": 7,
+    "slug": "een-kolom-mag-niet-leeg-zijn",
+    "titel": "NOT NULL: een kolom mag niet leeg zijn",
+    "intro": "Je maakt de tabel leden opnieuw, nu met een regel erbij. Klik op **Volgende** en kijk wat er gebeurt als je een lid zonder naam toevoegt.",
+    "opdrachten": [
+      { "vraag": "Welk woord staat er nu bij de kolom naam, wat er eerst niet stond?", "antwoord": "`NOT NULL`. Dat betekent: deze kolom mag niet leeg zijn." },
+      { "vraag": "Wat zegt de database als je een lid met `NULL` als naam toevoegt?", "antwoord": "NOT NULL constraint failed: leden.naam. De rij wordt geweigerd, en de tabel blijft leeg." },
+      { "vraag": "Je voegt daarna Sam toe met een naam. Lukt dat?", "antwoord": "Ja. Er staat nu één rij in de tabel." }
+    ],
+    "kern": "Met NOT NULL kun je afdwingen dat een kolom altijd een waarde heeft."
+  },
+  {
+    "component": "SqlSpoor",
+    "dia": 9,
+    "slug": "een-verwijzing-bewaken",
+    "titel": "REFERENCES: een verwijzing moet kloppen",
+    "intro": "De kolom klas in leden verwijst nu officieel naar de tabel klassen. Klik op **Volgende** en kijk wat de database doet als een lid naar een klas verwijst die niet bestaat.",
+    "opdrachten": [
+      { "vraag": "Wat staat er achter de kolom klas in de CREATE TABLE-opdracht?", "antwoord": "`REFERENCES klassen(klas)`. Dat zegt: elke waarde in klas moet in de kolom klas van de tabel klassen staan." },
+      { "vraag": "Je voegt een lid toe in klas 5X, die niet bestaat. Wat gebeurt er?", "antwoord": "FOREIGN KEY constraint failed. De rij wordt geweigerd, en de tabel leden blijft leeg." },
+      { "vraag": "Daarna voeg je Sam toe in klas 4H. Lukt dat?", "antwoord": "Ja, want 4H staat in klassen. Er staat nu één rij in leden." }
+    ],
+    "kern": "Met REFERENCES laat je de database controleren dat een verwijzing naar iets wijst dat bestaat."
+  },
+  {
+    "component": "SqlSpoor",
+    "dia": 11,
+    "slug": "de-volgorde-bij-verwijzingen",
+    "titel": "De volgorde: eerst de klas, dan het lid",
+    "intro": "De regel REFERENCES heeft gevolgen voor de volgorde waarin je dingen doet. Klik op **Volgende** en bekijk drie opdrachten.",
+    "opdrachten": [
+      { "vraag": "De tabel klassen is leeg. Je voegt lid Sam toe in klas 4H. Gaat dat goed?", "antwoord": "Nee. FOREIGN KEY constraint failed: klas 4H bestaat nog niet." },
+      { "vraag": "Wat moet je dus eerst doen? Klik door naar de volgende opdrachten.", "antwoord": "Eerst de klas toevoegen (4H, Jansen). Daarna lukt het lid wel." },
+      { "vraag": "Je probeert daarna klas 4H te verwijderen terwijl Sam er nog in zit. Wat zegt de database?", "antwoord": "FOREIGN KEY constraint failed. Je kunt een klas niet wissen als er nog een rij naar wijst. Anders zou Sam naar niets wijzen." }
+    ],
+    "kern": "Eerst de rij waarnaar je verwijst, dan de rij die verwijst. Bij het wissen is het omgekeerd: eerst de rijen die verwijzen, dan de rij waarnaar ze verwijzen."
+  },
+  {
+    "component": "SqlSpoor",
+    "dia": 13,
+    "slug": "alle-regels-samen",
+    "titel": "Alle regels samen: een goede tabel leden",
+    "intro": "Hier staat de tabel leden met alle regels tegelijk: een sleutel, NOT NULL voor de naam en een verwijzing naar klassen. Klik op **Volgende** en kijk welke opdrachten wel en niet lukken.",
+    "opdrachten": [
+      { "vraag": "Welke regels heeft de kolom klas nu in de CREATE TABLE-opdracht?", "antwoord": "`NOT NULL` en `REFERENCES klassen(klas)`: een klas is verplicht, en moet bestaan." },
+      { "vraag": "Voorspel eerst: lukt een lid zonder naam? En een lid in klas 5X? Klik daarna.", "antwoord": "Geen van beide. Zonder naam: NOT NULL constraint failed. In klas 5X: FOREIGN KEY constraint failed." },
+      { "vraag": "Wat staat er in de tabel leden na alle opdrachten, en wat betekent dat?", "antwoord": "Alleen Sam in 4H. De twee foute rijen zijn geweigerd: de database bewaakt de regels zelf." }
+    ],
+    "kern": "Sleutels en beperkingen laten de database de regels bewaken. Zo komen er geen rijen in die niet kunnen kloppen."
+  }
+]

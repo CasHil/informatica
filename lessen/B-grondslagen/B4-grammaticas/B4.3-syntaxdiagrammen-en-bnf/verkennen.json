@@ -1,0 +1,31 @@
+[
+  {
+    "component": "Syntaxdiagram",
+    "dia": 4,
+    "slug": "een-woord-door-het-syntaxdiagram",
+    "titel": "Elke ronde door de lus maakt het woord langer",
+    "intro": "Een syntaxdiagram laat zien hoe woorden van een taal eruit kunnen zien. Een rechthoek is een nonterminal: die moet je nog uitwerken. Een ovaal is een terminal: die blijft staan. Je loopt van links naar rechts, en de lus eronder mag je herhalen. Ga met **Volgende** door de wandeling en kijk hoe het woord groeit.",
+    "opdrachten": [
+      { "vraag": "Welk woord staat er na alle stappen, en hoe vaak liep je door de lus?", "antwoord": "3+4+5. Je liep twee keer door de lus: elke keer langs het plusteken en daarna naar een nieuw cijfer." },
+      { "vraag": "Op welk moment kies je of het woord langer wordt?", "antwoord": "Na elk cijfer. Dan mag je ofwel naar rechts en stoppen, ofwel de lus nemen met een plus en nog een cijfer." },
+      { "vraag": "Kun je met dit diagram het woord **7** maken, het woord **7+8**, en het woord **7+**?", "antwoord": "7 en 7+8 kunnen. 7+ kan niet: na een plusteken moet je weer door de rechthoek `cijfer`, dus er moet een cijfer volgen." },
+      { "vraag": "Kun je **+7** of **34** maken?", "antwoord": "Nee, allebei niet. Je begint altijd bij een cijfer, en twee cijfers naast elkaar kan niet: het diagram gaat na een cijfer langs een plus of is klaar." }
+    ],
+    "kern": "Een lus in een syntaxdiagram laat zien dat een deel zich mag herhalen. Elke ronde door de lus maakt het woord langer."
+  },
+  {
+    "component": "Syntaxdiagram",
+    "dia": 13,
+    "slug": "de-weg-voor-700",
+    "titel": "Het diagram van een geheel getal: de weg voor 700",
+    "intro": "Dit diagram beschrijft hoe een geheel getal in Python eruit mag zien. Er zijn twee wegen: een getal begint met een cijfer van 1 tot en met 9 en heeft daarna nul of meer cijfers, of het bestaat alleen uit nullen. De ster betekent: nul of meer keer. Ga met **Volgende** door de wandeling voor het getal 700.",
+    "opdrachten": [
+      { "vraag": "Welke weg neem je voor 700, de bovenste of de onderste?", "antwoord": "De bovenste: eerst het cijfer 7 (een cijfer van 1 tot en met 9), daarna twee keer door de lus met een 0." },
+      { "vraag": "Kun je het getal **7** maken, zonder iets achter de 7?", "antwoord": "Ja. De lus achter `digit` mag nul keer worden doorlopen: een ster betekent nul of meer keer." },
+      { "vraag": "Waarom kun je **007** niet maken?", "antwoord": "Bij een 0 aan het begin kun je alleen de onderste weg nemen. Die kent alleen nullen, dus daarna kan er geen 7 komen." },
+      { "vraag": "Kun je **0** maken, en kun je **000** maken?", "antwoord": "Allebei ja, via de onderste weg: het ovaal 0 mag een of meer keer worden doorlopen." },
+      { "vraag": "Is het lege woord, zonder tekens, een getal volgens dit diagram?", "antwoord": "Nee. Beide wegen beginnen met een rechthoek of ovaal die je minstens één keer moet doorlopen." }
+    ],
+    "kern": "Twee wegen onder elkaar betekenen \"of\". Een ster betekent nul of meer keer, een plus een of meer keer. Zo beschrijf je regels zoals \"geen 0 vooraan\" in een plaatje."
+  }
+]

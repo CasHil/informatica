@@ -1,0 +1,69 @@
+[
+  {
+    "component": "Machines",
+    "dia": 3,
+    "slug": "raad-de-regel-van-de-machines",
+    "titel": "Raad de regel van twee machines",
+    "intro": "Twee machines, A en B, zitten in gesloten dozen. Ze krijgen dezelfde opdrachten: **erin** legt een getal in de machine, **eruit** haalt er een getal uit. Je ziet alleen wat eruit komt. Klik op **Volgende** om opdracht voor opdracht te volgen en raad de regel van elke machine.",
+    "opdrachten": [
+      { "vraag": "Kijk bij de eerste **eruit**. In beide machines zijn eerst 1, 2 en 3 gestopt. Wat komt er uit A en wat uit B?", "antwoord": "Uit A komt 3, uit B komt 1. Ze krijgen dezelfde opdrachten en geven toch iets anders terug." },
+      { "vraag": "Klik naar het eind. In welke volgorde komen de getallen uit A, en in welke uit B?", "antwoord": "A: 3, 4, 2, 1. B: 1, 2, 3, 4." },
+      { "vraag": "Wat is de regel van A en wat is de regel van B?", "antwoord": "A geeft steeds het getal terug dat het laatst is erin gelegd (laatste erin, eerste eruit). B geeft steeds het getal dat het eerst is erin gelegd (eerste erin, eerste eruit)." },
+      { "vraag": "Bij welke dagelijkse dingen werkt het zoals A, en bij welke zoals B?", "antwoord": "A werkt als een stapel borden: je pakt het bovenste, dat als laatste is neergelegd. B werkt als een rij bij de kassa: wie het eerst komt, wordt het eerst geholpen." }
+    ],
+    "kern": "Een stapel geeft steeds het laatst toegevoegde element terug. Een wachtrij geeft steeds het eerst toegevoegde element terug."
+  },
+  {
+    "component": "Machines",
+    "dia": 5,
+    "props": { "vanaf": 0 },
+    "stappen": 8,
+    "slug": "stapel-en-wachtrij-naast-elkaar",
+    "titel": "Stapel en wachtrij naast elkaar",
+    "intro": "Nu zie je in de machines. A is een **stapel**, B is een **wachtrij**. Allebei krijgen dezelfde opdrachten. Onderaan staat wat er al uit is gekomen. Ga met **Volgende** door de opdrachten en let op wat er bij **eruit** gebeurt.",
+    "opdrachten": [
+      { "vraag": "Klik tot en met de vierde opdracht (de eerste **eruit**). Welk getal komt eruit bij de stapel, en welk bij de wachtrij?", "antwoord": "Stapel: 3, het bovenste. Wachtrij: 1, het voorste. Beide hadden 1, 2 en 3 erin." },
+      { "vraag": "Bij de stapel gaat 4 erop en weer eraf. Wat is de volgende die er daarna uit gaat?", "antwoord": "2. Na 3 en 4 ligt 2 boven op de stapel, daaronder 1." },
+      { "vraag": "In welke volgorde komen alle getallen eruit, bij de stapel en bij de wachtrij?", "antwoord": "Stapel: 3, 4, 2, 1. Wachtrij: 1, 2, 3, 4. De wachtrij houdt de volgorde van binnenkomen, de stapel draait die om." }
+    ],
+    "kern": "Een stapel werkt volgens laatste erin, eerste eruit. Een wachtrij werkt volgens eerste erin, eerste eruit."
+  },
+  {
+    "component": "LijstSpoor",
+    "dia": 7,
+    "slug": "een-stapel-met-append-en-pop",
+    "titel": "Een stapel bouwen met append en pop()",
+    "intro": "Een stapel kun je in Python bouwen met een lijst. Links staat de code, rechts de lijst `stapel` als vakjes. Ga met **Volgende** door het programma en kijk wat `append` en `pop()` met de lijst doen.",
+    "opdrachten": [
+      { "vraag": "Na de eerste twee `append`s is de lijst `[7, 2]`. Waar zit de bovenkant van de stapel?", "antwoord": "Achteraan in de lijst, bij de 2. append zet een nieuw element altijd achteraan." },
+      { "vraag": "Voorspel wat `x = stapel.pop()` oplevert. Klik daarna.", "antwoord": "x wordt 2: pop() haalt het laatste element eruit en geeft het terug. De lijst is daarna `[7]`." },
+      { "vraag": "Aan het eind: wat wordt y, en waarom niet 7?", "antwoord": "y wordt 9. 7 lag er als eerste op en komt dus als laatste eraf. pop() pakt steeds het laatst toegevoegde element." }
+    ],
+    "kern": "Een stapel is een lijst waar je alleen achteraan iets bij doet (`append`) en achteraan iets afhaalt (`pop()`). Het laatste dat erop kwam, gaat er als eerste af."
+  },
+  {
+    "component": "LijstSpoor",
+    "dia": 9,
+    "slug": "een-wachtrij-met-append-en-pop-0",
+    "titel": "Een wachtrij bouwen met append en pop(0)",
+    "intro": "Een wachtrij kun je ook met een lijst bouwen. Nu haal je het element op index 0 eruit, met `pop(0)`. Links staat de code, rechts de lijst `wachtrij` als vakjes. Ga met **Volgende** door het programma.",
+    "opdrachten": [
+      { "vraag": "Voorspel wat `x = wachtrij.pop(0)` oplevert, en hoe de lijst er daarna uitziet. Klik daarna.", "antwoord": "x wordt 7. De lijst wordt `[2]`: de 2 schuift op naar index 0." },
+      { "vraag": "Wat gebeurt er met de overige elementen als je `pop(0)` doet?", "antwoord": "Ze schuiven allemaal één plek naar voren, want index 0 moet gevuld blijven. Dat is werk als de lijst lang is." },
+      { "vraag": "Wat wordt y aan het eind, en in welke volgorde komen de getallen eruit?", "antwoord": "y wordt 2. De volgorde van eruit komen is 7, 2, dus dezelfde volgorde als van erin gaan: eerste erin, eerste eruit." }
+    ],
+    "kern": "Een wachtrij met een lijst voeg je achteraan toe (`append`) en haal je vooraan af (`pop(0)`). Het eerste dat erin kwam, komt er als eerste uit."
+  },
+  {
+    "component": "UitDeRij",
+    "slug": "een-element-eruit-halen-hoeveel-stappen",
+    "titel": "Eén element eruit halen: hoeveel stappen?",
+    "intro": "Drie keer hetzelfde probleem: één element uit de rij halen. Eerst uit een stapel op een lijst, dan uit een wachtrij op een lijst, dan uit een wachtrij die een keten is met een kop en een staart. Rechts van elke rij staat de teller met het aantal stappen. Voorspel en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Hoeveel stappen kost een element eruit halen bij de stapel? Waarom?", "antwoord": "1 stap. Je haalt het laatste element weg en er hoeft niets op te schuiven." },
+      { "vraag": "Hoeveel stappen kost het bij de wachtrij op een lijst, bij 5 namen? En bij 1000 namen?", "antwoord": "5 stappen: 1 voor het eruit halen en 4 voor het opschuiven van de rest. Bij 1000 namen zijn dat er 1000, want 999 namen moeten opschuiven." },
+      { "vraag": "Hoeveel stappen kost het bij de wachtrij als keten, en hangt dat af van het aantal namen?", "antwoord": "2 stappen: de eerste knoop eruit halen en de kop naar de volgende knoop laten wijzen. Het hangt niet af van het aantal namen." }
+    ],
+    "kern": "Een stapel op een lijst is snel. Een wachtrij op een lijst wordt langzaam omdat alles opschuift. Een wachtrij als keten is snel, want alleen de kop gaat naar de volgende knoop."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "component": "Systeemkaart",
+    "dia": 5,
+    "slug": "waar-kan-het-misgaan",
+    "titel": "Waar kan het misgaan bij een slimme fietsenstalling?",
+    "intro": "Je ziet een slimme stalling als tekening: de gebruiker, de app, de server, de database, het slot, de camera en de beheerder. Met elke stap komt er een genummerde plek bij waar iets mis kan gaan. Ga met **Volgende** door alle plekken.",
+    "opdrachten": [
+      { "vraag": "Kijk eerst naar de tekening en bedenk zelf hoeveel plekken je kunt vinden. Ga daarna met **Volgende** door de kaart. Hoeveel plekken zijn het, en welke had je niet bedacht?", "antwoord": "Er zijn 9 plekken. Veel mensen missen de mens (de gebruiker, de beheerder) en de database. Elke plek is een plek waar iemand iets kan proberen." },
+      { "vraag": "Welke plekken gaan over mensen? Welke over code, het netwerk en de hardware?", "antwoord": "Mensen: de gebruiker (1) en de beheerder (9). Code: de app (3). Netwerk: de verbinding tussen app en server (4). Hardware: het slot (6)." },
+      { "vraag": "Plek 5 gaat over de qr-code. Waarom staat het nummer op de lijn tussen gebruiker en slot?", "antwoord": "De qr-code zit niet in een onderdeel, maar in de verbinding tussen de gebruiker en het slot. Ook een verbinding is een plek waar het mis kan gaan." },
+      { "vraag": "Waarom is het slim om eerst alle plekken te zoeken voor je iets gaat beveiligen?", "antwoord": "Je beveiligt alleen wat je ziet. Een plek die je niet had bedacht, blijft onbeschermd." }
+    ],
+    "kern": "Een systeem bestaat uit onderdelen en verbindingen, en bij elk ervan kan iets misgaan, ook bij de mensen. Zoek eerst alle plekken, dan pas kun je kiezen wat je beschermt."
+  },
+  {
+    "component": "Systeemkaart",
+    "dia": 17,
+    "slug": "de-aanvallersblik-op-een-schoolportaal",
+    "titel": "De aanvallersblik: het schoolportaal met cijfers",
+    "intro": "Hier zie je een verzonnen schoolportaal: een leerling, een docent, het portaal en de cijferlijst. Met elke stap komt er een vraag bij die een aanvaller zich stelt. Ga met **Volgende** door de vijf stappen.",
+    "opdrachten": [
+      { "vraag": "Stap 1 en 2: wat is hier waardevol, en wie wil dat hebben?", "antwoord": "De cijfers zijn het activum: ze moeten kloppen en privé blijven. De aanvaller is een leerling, met als motief een hoger cijfer." },
+      { "vraag": "Stap 3: waar zit de zwakke plek, en waarom is het niet het portaal zelf?", "antwoord": "Docenten gebruiken overal hetzelfde wachtwoord. Als dat uitlekt, kan iemand inloggen, ook al is het portaal zelf prima. Dat is de kwetsbaarheid." },
+      { "vraag": "Stap 4: wat kan de leerling doen met die zwakke plek, en welke eigenschap raakt dat?", "antwoord": "Inloggen als docent en een cijfer veranderen. Dat is de bedreiging. Het raakt of de cijfers kloppen: de integriteit." },
+      { "vraag": "Stap 5: wat is het oppervlak, en wat zou je dichtdoen?", "antwoord": "Alle plekken waar iemand iets kan proberen, zoals de inlog van de docent en van de leerling. Zijn ze allemaal nodig? Wat niet nodig is, doe je dicht." }
+    ],
+    "kern": "Een aanvaller zoekt eerst de buit, dan wie hem wil en waarom, dan de zwakste plek en wat hij daar kan doen. Als verdediger doe je dezelfde stappen om te zien wat je moet beschermen."
+  }
+]

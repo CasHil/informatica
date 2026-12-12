@@ -1,0 +1,29 @@
+[
+  {
+    "component": "DrieWegen",
+    "slug": "een-winkelmand-drie-programmas",
+    "titel": "Eén winkelmand, drie programma's",
+    "intro": "De mand heeft vier producten met de prijzen 3, 7, 1 en 9. Producten van 5 of meer krijgen 1 euro korting. Sam, Noor en Daan rekenen de totaalprijs elk op hun eigen manier uit. Klik op **Volgende** en kijk wat er in elk programma verandert en waar de regel voor de korting staat.",
+    "opdrachten": [
+      { "vraag": "Hoeveel is de totaalprijs na korting? Welke prijzen krijgen korting?", "antwoord": "18. De prijzen 7 en 9 worden 6 en 8, de prijzen 3 en 1 blijven gelijk: 3 + 6 + 1 + 8 = 18." },
+      { "vraag": "Sam: hoe vaak krijgt het vakje **som** een nieuwe waarde, en wat gebeurt er met de oude waarden?", "antwoord": "Vier keer: 3, 9, 10 en 18 (na de beginwaarde 0). De oude waarden zijn weg: er staat steeds maar één waarde in het vakje." },
+      { "vraag": "Noor: verandert er iets? Wat maakt elke stap?", "antwoord": "Nee, niets verandert. Elke stap maakt een nieuwe lijst: de prijzen met korting, en daarna de som." },
+      { "vraag": "Daan: waar woont de regel voor de korting?", "antwoord": "Bij het product. Elk product weet zelf wat het moet betalen (`te_betalen`). De lus telt alleen op." },
+      { "vraag": "Bij welk programma pas je de kortingsregel aan als de grens van 5 naar 10 gaat, en op welke plek?", "antwoord": "Bij alle drie, maar op een andere plek: in de lus bij Sam, in de functie `met_korting` bij Noor en in de methode `te_betalen` bij Daan." }
+    ],
+    "kern": "Hetzelfde probleem kun je op drie manieren oplossen. Je herkent een paradigma aan wat er verandert en waar de regel woont."
+  },
+  {
+    "component": "Vangnet",
+    "slug": "van-lus-naar-filter-met-tests",
+    "titel": "Van lus naar filter, met de tests als vangnet",
+    "intro": "Een functie telt hoeveel cijfers voldoende zijn (5,5 of hoger). Je schrijft hem om van een lus naar `filter`. Links staat de code, met het nieuwe stuk in het geel. Rechts staan de tests, met een vinkje of een kruisje. Klik op **Volgende** na elke verandering en kijk wat de tests zeggen.",
+    "opdrachten": [
+      { "vraag": "In de tweede stap haalt de code de voorwaarde uit de functie. Veranderen de tests?", "antwoord": "Nee, alle drie blijven goed. Het gedrag is hetzelfde gebleven, alleen de vorm is veranderd." },
+      { "vraag": "In de derde stap staat `>` in plaats van `>=` en wordt `filter` gebruikt. Welke test faalt, en wat kreeg de functie?", "antwoord": "De test `[4, 5.5, 8] geeft 2`: de functie kreeg 1. Het cijfer 5,5 telt niet meer mee, want 5,5 > 5,5 is niet waar." },
+      { "vraag": "Hoe maakt de laatste stap de test weer goed?", "antwoord": "Door `>` weer `>=` te maken. Alle drie de tests zijn weer goed." },
+      { "vraag": "Waarom is het slim om de tests te laten draaien na elke verandering?", "antwoord": "Je ziet meteen welke verandering iets stuk maakte. Zo durf je een programma om te bouwen zonder dat het gedrag verandert." }
+    ],
+    "kern": "Met tests als vangnet bouw je een programma om zonder het gedrag te veranderen. Een rode test laat zien dat je iets hebt stukgemaakt."
+  }
+]

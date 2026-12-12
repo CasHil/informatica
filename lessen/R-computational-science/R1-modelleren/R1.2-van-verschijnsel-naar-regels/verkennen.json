@@ -1,0 +1,60 @@
+[
+  {
+    "component": "Afkoeling",
+    "slug": "van-metingen-naar-een-regel",
+    "titel": "Van metingen naar een regel",
+    "intro": "Links staan metingen van een kopje thee, elke 5 minuten, en de temperatuur van de kamer. Met **Volgende** komt er rechts steeds een kolom bij in de tabel, tot er een regel uit komt. De laatste stap laat zien wat die regel voorspelt (holle cirkels in de grafiek).",
+    "instellingen": {
+      "factor": {
+        "label": "De factor in de regel",
+        "uitleg": "Het deel van het verschil dat in één stap verdwijnt.",
+        "opties": [
+          0.05,
+          0.1,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de kolom \"daling\" en de kolom \"verschil\". Wordt de daling steeds hetzelfde?",
+        "antwoord": "Nee: de daling wordt kleiner (6, 5, 5, 5, 4). Het verschil met de kamer wordt ook kleiner (60, 54, 49, 44, 39)."
+      },
+      {
+        "vraag": "Voorspel: wat krijg je als je de daling deelt door het verschil? Klik door naar die kolom.",
+        "antwoord": "Steeds ongeveer 0,10 (0,10, 0,09, 0,10, 0,11 en 0,10). Elke stap verdwijnt dus ongeveer 10% van het verschil met de kamer."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Hoe goed passen de holle cirkels bij de metingen?",
+        "antwoord": "Heel goed: het model geeft 80, 74, 68,6, 63,7, 59,4 en 55,4 tegen gemeten 80, 74, 69, 64, 59 en 55. Het verschil is steeds kleiner dan een halve graad."
+      },
+      {
+        "vraag": "Zet de factor op 0,2 en ga naar de laatste stap. Past de regel nog?",
+        "antwoord": "Nee: de cirkels dalen veel te snel en liggen ver onder de metingen. Bij een andere factor hoort een andere afkoeling."
+      }
+    ],
+    "kern": "De regel is: per stap verdwijnt een vast deel (hier 10%) van het verschil met de kamer. Die factor vind je door daling te delen door verschil."
+  },
+  {
+    "component": "ModelLijn",
+    "slug": "welke-factor-past-bij-de-metingen",
+    "titel": "Welke factor past bij de metingen?",
+    "intro": "De punten zijn metingen van een kopje thee, de lijn is wat de modelregel geeft. Kies een factor en kijk of de lijn bij de punten past.",
+    "opdrachten": [
+      {
+        "vraag": "Kies factor 0,1. Past de lijn bij de punten?",
+        "antwoord": "Ja, de lijn loopt door de punten heen en eindigt na 60 minuten op 37 graden. De laatste meting is ook 37."
+      },
+      {
+        "vraag": "Kies 0,05 en daarna 0,2. Wat gebeurt er met de lijn?",
+        "antwoord": "Bij 0,05 koelt het te langzaam af (na 60 minuten 52 graden). Bij 0,2 koelt het te snel af (24 graden). Allebei zitten ze ver naast de punten."
+      },
+      {
+        "vraag": "Waarom kun je de goede factor niet gewoon raden?",
+        "antwoord": "Het verschil tussen 0,05, 0,1 en 0,2 is groot. Je moet de factor afstellen aan de hand van de metingen."
+      }
+    ],
+    "kern": "Alleen een goed gekozen factor laat het model bij de metingen passen. Een andere factor geeft een heel andere afkoeling."
+  }
+]

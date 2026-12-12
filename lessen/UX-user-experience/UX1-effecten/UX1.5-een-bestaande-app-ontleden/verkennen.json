@@ -1,0 +1,40 @@
+[
+  {
+    "component": "Ontleedscherm",
+    "dia": 4,
+    "slug": "tel-de-ontwerpkeuzes",
+    "titel": "Tel de ontwerpkeuzes op één scherm",
+    "intro": "Dit is het beginscherm van Flitsfilm, een verzonnen app met korte filmpjes. Een ontwerpkeuze is iets wat de ontwerper heeft besloten. Tel eerst zelf hoeveel keuzes je ziet. Klik daarna op **Volgende**: bij elke stap komt er een nummer bij een keuze, en rechts staat welke.",
+    "opdrachten": [
+      { "vraag": "Kijk een minuut naar het scherm en schrijf op hoeveel ontwerpkeuzes je telt. Klik dan door tot het eind. Hoeveel zijn het er echt?", "antwoord": "Acht. De meeste mensen vinden de zes die je ziet, maar missen de twee die niet op het scherm staan." },
+      { "vraag": "Welke twee keuzes zie je niet, en hoe kun je ze toch vinden?", "antwoord": "Er staat nergens een klok (7), en er is geen einde: vegen geeft altijd een nieuw filmpje (8). Een keuze kan ook zijn: iets weglaten. Vraag je af: hoe weet ik hoe lang ik kijk, en wanneer houdt dit op?" },
+      { "vraag": "Bij stap 6 is Delen groot en Minder hiervan klein en grijs. Waarom is dat een keuze?", "antwoord": "De ontwerper had ze even groot kunnen maken. Nu is de ene knop makkelijk te vinden en de andere niet. Alles op een scherm is een keuze." }
+    ],
+    "kern": "Alles op een scherm is een ontwerpkeuze, ook wat er niet staat. Een app ontleden begint met het tellen van die keuzes."
+  },
+  {
+    "component": "Keten",
+    "dia": 9,
+    "slug": "keuze-effect-voor-wie",
+    "titel": "Keuze, effect, voor wie",
+    "intro": "Je ontleedt één ontwerpkeuze van Flitsfilm in drie delen: de keuze, het effect en voor wie het goed is. Voorspel elk deel voordat je op **Volgende** klikt.",
+    "opdrachten": [
+      { "vraag": "De keuze: de volgende video start vanzelf. Wat is het effect? Gaat het over denken, doen of voelen?", "antwoord": "Doen. Doorkijken kost niets, stoppen kost een handeling." },
+      { "vraag": "Voor wie is deze keuze goed?", "antwoord": "Voor allebei, maar vooral voor de app: meer kijktijd betekent meer advertenties. Jij hebt gemak, tot het uur om is." },
+      { "vraag": "Waarom schrijf je de keuze in je eigen woorden op en niet als autoplay?", "antwoord": "Zo beschrijf je wat je ziet. Je beschrijft de keuze zoals je hem ziet en niet met een vaktermijn." }
+    ],
+    "kern": "Ontleed een keuze in drie delen: wat is de keuze, wat is het effect, en voor wie is het goed. Het effect is vaak dat iets doen makkelijk is en stoppen niet."
+  },
+  {
+    "component": "Keten",
+    "dia": 12,
+    "slug": "van-verwacht-effect-naar-meetteken",
+    "titel": "Van verwacht effect naar meetteken",
+    "intro": "Je ontleedt het hartje met een teller van Flitsfilm. Na de keuze, het effect en voor wie, komt er een vierde rij: het meetteken, waarmee je kunt controleren of je verwachting klopt. Klik op **Volgende** voor de volgende rij.",
+    "opdrachten": [
+      { "vraag": "Het effect staat als ik verwacht. Waarom niet als feit?", "antwoord": "Je hebt het niet gemeten. Een verwacht effect is een gemiddelde gok: bij jou kan het anders zijn dan bij je buur." },
+      { "vraag": "Wat is het meetteken hier en hoe zou je het controleren?", "antwoord": "Kijktijd met en zonder zichtbare teller. Je laat twee groepen kijken en vergelijkt de tijd. Een meetteken is iets wat je kunt zien of tellen." }
+    ],
+    "kern": "Een verwacht effect is nog geen bewijs. Bedenk een meetteken: iets wat je kunt tellen of meten, zodat je je verwachting kunt toetsen."
+  }
+]

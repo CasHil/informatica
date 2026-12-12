@@ -1,0 +1,32 @@
+[
+  {
+    "component": "TweeManieren",
+    "slug": "hetzelfde-antwoord-twee-manieren",
+    "titel": "Hetzelfde antwoord, twee manieren",
+    "intro": "Je zoekt de laagste prijs in een rij prijzen. Links zeg je **hoe**: stap voor stap, met een vakje waarin je onthoudt wat tot nu toe de laagste is. Rechts zeg je **wat** je wilt, in één zin. Klik op **Volgende** om links stap voor stap mee te kijken. Bij de laatste stap komt rechts het antwoord.",
+    "stappenMax": 7,
+    "instellingen": {
+      "prijzen": { "label": "De prijzen", "uitleg": "Hoogstens zes getallen, gescheiden door komma's.", "max": 6 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop het voorbeeld door met **Volgende**. Hoe vaak komt er een nieuw getal in het vakje \"onthouden\"?", "antwoord": "Drie keer: 14 (de eerste), 9 en 6. Alle andere prijzen zijn niet lager dan het getal in het vakje, dus het vakje blijft staan. Het antwoord is 6." },
+      { "vraag": "Zet de laagste prijs vooraan, bijvoorbeeld 3, 9, 21, 6, 17, 11. Hoe vaak komt er nu een nieuw getal in het vakje?", "antwoord": "Eén keer: alleen bij de eerste prijs. Daarna is er geen lagere meer. Het antwoord is 3." },
+      { "vraag": "Zet de prijzen van hoog naar laag, bijvoorbeeld 9, 7, 5, 3. Wat gebeurt er met het vakje?", "antwoord": "Bij elke prijs komt er een nieuw getal in het vakje, want elke prijs is lager dan de vorige. Het vakje eindigt op 3." },
+      { "vraag": "Kijk naar de rechterkant. Hoeveel stappen moet je daar bedenken?", "antwoord": "Geen: je zegt alleen wat je wilt, \"geef de laagste prijs\". Hoe het gebeurt, is aan de computer." }
+    ],
+    "kern": "Je kunt dezelfde vraag op twee manieren stellen: zeggen hoe (stappen die een vakje veranderen) of zeggen wat je wilt. Het antwoord is hetzelfde."
+  },
+  {
+    "component": "LijstSpoor",
+    "dia": 9,
+    "slug": "een-programma-met-een-lus-uitvoeren",
+    "titel": "Een lus uitvoeren, stap voor stap",
+    "intro": "Hier zie je een Python-programma dat de laagste prijs zoekt. Links de code, met de regel die nu draait. Rechts het geheugen: de lijst met prijzen en de vakjes **laagste** en **prijs**. Klik op **Volgende** en kijk welk vakje verandert.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: welke vakjes veranderen als de lus 9 bekijkt? Klik daarna.", "antwoord": "9 is lager dan 14, dus het vakje **laagste** wordt 9. Het vakje **prijs** is 9, want dat is de prijs die de lus nu bekijkt." },
+      { "vraag": "Hoe vaak krijgt **laagste** een nieuwe waarde in de lus, en bij welke prijzen?", "antwoord": "Twee keer: bij 9 (14 wordt 9) en bij 6 (9 wordt 6). Bij 14, 21, 17 en 11 gebeurt er niets met laagste." },
+      { "vraag": "Wat staat er aan het eind in het vakje **laagste**, en wat in de uitvoer?", "antwoord": "6, en dat wordt ook afgedrukt. Alle vakjes samen heten de toestand van het programma." }
+    ],
+    "kern": "Een imperatief programma is een reeks opdrachten die de toestand (alle vakjes samen) steeds veranderen. Je zegt hoe het gaat."
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Hagelsteen",
+    "slug": "hagelsteen-hoeveel-stappen",
+    "titel": "Hoeveel stappen kost dit programma?",
+    "intro": "Dit programma neemt een getal. Is het even, dan deelt het door 2. Is het oneven, dan doet het keer 3 plus 1. Het gaat door tot het getal 1 wordt. De lijn laat alle getallen zien die onderweg langskomen, en de gele stip is het hoogste. Klik op **Volgende** voor een nieuw startgetal.",
+    "props": { "starts": [6, 7, 27, 97, 871] },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: kost startgetal 7 meer of minder stappen dan startgetal 6? Klik daarna.", "antwoord": "Meer: 6 kost 8 stappen en 7 kost 16 stappen, en dat terwijl 7 maar 1 groter is." },
+      { "vraag": "Klik naar 27. Hoeveel stappen kost het, en hoe hoog komt het getal?", "antwoord": "111 stappen, en het getal gaat omhoog tot 9232 voordat het zakt naar 1. Van tevoren was dat niet te zien." },
+      { "vraag": "Klik naar 97 en 871. Zie je een patroon: hoe groter het startgetal, hoe meer stappen?", "antwoord": "Nee. 97 kost 118 stappen en 871 kost 178 stappen, maar 27 is veel kleiner en heeft al 111 stappen. Er is geen simpele regel voor het aantal stappen." },
+      { "vraag": "Zal dit programma voor elk startgetal stoppen? Wat zegt de les hierover?", "antwoord": "Niemand heeft bewezen dat het altijd stopt. Voor alle getallen die men probeerde, stopt het. Toch weet niemand het zeker." }
+    ],
+    "kern": "Zelfs een kort programma kan zich onvoorspelbaar gedragen. Je kunt het aantal stappen en zelfs of het stopt niet zomaar van tevoren zien."
+  },
+  {
+    "component": "Tegenspreker",
+    "slug": "waarom-stopt-niet-kan-bestaan",
+    "titel": "Waarom kan een programma `stopt` niet bestaan?",
+    "intro": "Stel dat iemand een programma `stopt` maakt dat van elk programma kan zeggen of het stopt. Daarmee bouw je het programma `dwars`. Je vraagt wat `stopt(dwars, dwars)` zegt. Klik op **Volgende** en volg beide mogelijke antwoorden.",
+    "opdrachten": [
+      { "vraag": "Klik naar het eerste antwoord (ja). Wat volgt er uit, en waarom is dat een probleem?", "antwoord": "Dan voert `dwars` de lus uit en gaat eeuwig door. Maar `stopt` zei dat hij stopt: een tegenspraak." },
+      { "vraag": "Klik naar het tweede antwoord (nee). Wat volgt er nu uit?", "antwoord": "Dan slaat `dwars` de lus over en stopt meteen. Maar `stopt` zei dat hij eeuwig doorgaat: weer een tegenspraak." },
+      { "vraag": "Er zijn maar twee antwoorden, ja en nee, en allebei lopen ze fout. Wat betekent dat voor `stopt`?", "antwoord": "Zo'n programma `stopt` kan niet bestaan. Het is niet dat niemand het nog heeft gevonden: het kan niet." }
+    ],
+    "kern": "Als `stopt` zou bestaan, kun je een programma bouwen dat het tegenspreekt, wat je ook antwoordt. Daarom bestaat er geen programma dat van elk programma kan zeggen of het stopt."
+  }
+]

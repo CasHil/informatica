@@ -1,0 +1,14 @@
+[
+  {
+    "component": "Waarom",
+    "slug": "de-waarom-ladder",
+    "titel": "De waarom-ladder",
+    "intro": "Dezelfde ontwerpkeuze, twee keer drie keer gevraagd: waarom? Links staat een zwak antwoord, rechts een sterk antwoord. De keuze: Andere tijd kiezen is een klein tekstlinkje. Voorspel eerst waar de keten bij A stopt. Klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Ga door tot de derde waarom. Wat gebeurt er bij antwoord A, en wat bij B?", "antwoord": "Bij A houdt de keten op: Dat ziet er netter uit, Het is gewoon mooier, en dan niets meer. Bij B blijft hij staan, tot en met het bewijs uit de test (versie 1: 6 tikken, versie 2: 4)." },
+      { "vraag": "Welk antwoord kan een lezer nakijken?", "antwoord": "B. Het noemt een effect, een gebruiker en een bewijs. Bij A kan niemand iets controleren." },
+      { "vraag": "Ga naar de laatste stap. Hoe heten de drie schakels van antwoord B?", "antwoord": "Effect (dan tikt niemand het per ongeluk), Gebruiker (Noor haast zich en wil één ding) en Bewijs (de aantallen tikken uit de test)." }
+    ],
+    "kern": "Een goede verantwoording houdt stand als je drie keer waarom vraagt. Het antwoord heeft drie schakels: effect, gebruiker en bewijs."
+  }
+]

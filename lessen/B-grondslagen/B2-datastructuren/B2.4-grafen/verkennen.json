@@ -1,0 +1,65 @@
+[
+  {
+    "component": "GraafOpslag",
+    "dia": 7,
+    "slug": "een-graaf-opslaan-als-dictionary",
+    "titel": "Een graaf opslaan als dictionary van lijsten",
+    "intro": "Links zie je een groep vrienden als **graaf**: elke persoon is een knoop en elke vriendschap is een kant. Rechts zie je dezelfde graaf in Python, als een dictionary. Bij elke naam hoort een lijst met zijn vrienden. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de regel van Sam. Welke namen staan in zijn lijst, en wie lichten er in de tekening op?", "antwoord": "Noor en Daan. In de tekening lichten dezelfde twee knopen op: dat zijn de vrienden van Sam." },
+      { "vraag": "Hoeveel vrienden heeft Noor, en hoe zie je dat in de dictionary?", "antwoord": "3: Sam, Yara en Mees. Het aantal namen in de lijst bij Noor is het aantal buren." },
+      { "vraag": "Sam staat in de lijst van Noor, en Noor staat in de lijst van Sam. Is dat toeval?", "antwoord": "Nee. Een vriendschap werkt twee kanten op, dus een kant staat bij beide knopen in de lijst." },
+      { "vraag": "Tel de namen in alle lijsten samen. Hoeveel zijn het, en hoe hangt dat samen met het aantal kanten (8)?", "antwoord": "16, twee keer het aantal kanten. Elke kant staat twee keer in de dictionary." }
+    ],
+    "kern": "In een dictionary van lijsten staat bij elke knoop de lijst met zijn buren. Je bewaart alleen de kanten die er zijn, en elke kant komt bij allebei de knopen voor."
+  },
+  {
+    "component": "GraafOpslag",
+    "dia": 9,
+    "slug": "een-graaf-opslaan-als-matrix",
+    "titel": "Een graaf opslaan als matrix",
+    "intro": "Dezelfde graaf, nu als **matrix**: een tabel met een rij en een kolom voor elke persoon. Een 1 betekent dat die twee mensen vrienden zijn, een 0 dat ze dat niet zijn. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de rij van Sam. Waar staan de 1'en, en bij welke kolommen horen ze?", "antwoord": "Bij Noor en Daan. Dat zijn de vrienden van Sam, net als in de lijst en in de tekening." },
+      { "vraag": "Hoeveel vakjes heeft de hele matrix, en hoeveel daarvan zijn een 1?", "antwoord": "7 × 7 = 49 vakjes. Er zijn 16 enen: elke kant (8) staat twee keer in de matrix." },
+      { "vraag": "Klik naar het laatste beeld. Wat zie je aan Sam en Noor?", "antwoord": "Het vakje (Sam, Noor) en het vakje (Noor, Sam) zijn allebei 1. De matrix is symmetrisch: een kant staat twee keer in de tabel." },
+      { "vraag": "Stel dat 10 000 mensen elk ongeveer 20 vrienden hebben. Hoeveel vakjes heeft de matrix, en hoeveel namen zijn er in een dictionary van lijsten?", "antwoord": "De matrix 10 000 × 10 000 = 100 miljoen vakjes, bijna allemaal 0. De dictionary 10 000 × 20 = 200 000 namen. Bij weinig kanten is de lijst veel zuiniger." }
+    ],
+    "kern": "Een matrix heeft een vakje voor elk mogelijk paar, ook als er geen kant is. Een dictionary van lijsten bewaart alleen de kanten die er zijn, en dat scheelt veel bij een graaf met weinig kanten."
+  },
+  {
+    "component": "GeheimRonden",
+    "slug": "het-geheim-gaat-door-de-groep",
+    "titel": "In welke ronde hoort iedereen het geheim?",
+    "intro": "Een geheim gaat ronde na ronde door de vriendengroep. In elke ronde vertelt iedereen die het weet het aan al zijn vrienden. Het cijfer bij een knoop is de ronde waarin die persoon het hoort. Ga met **Volgende** door de rondes.",
+    "stappenMax": 4,
+    "instellingen": {
+      "start": { "label": "Wie begint", "uitleg": "De persoon die het geheim als eerste weet.", "opties": ["Sam", "Noor", "Daan", "Yara", "Mees", "Lieke", "Tim"] }
+    },
+    "opdrachten": [
+      { "vraag": "Het geheim begint bij Sam. Wie horen het in ronde 1 en wie in ronde 2?", "antwoord": "Ronde 1: Noor en Daan, de vrienden van Sam. Ronde 2: Yara en Mees, de vrienden van Noor en Daan." },
+      { "vraag": "In welke ronde hoort Tim het, en welke kanten loopt het geheim dan langs?", "antwoord": "In ronde 4, via bijvoorbeeld Sam, Noor, Yara, Lieke naar Tim. Het cijfer bij een knoop is het kleinste aantal kanten van Sam naar die knoop." },
+      { "vraag": "Laat Tim beginnen. In welke ronde hoort Sam het, en wat valt je op?", "antwoord": "In ronde 4: even ver als andersom. Een kortste route in een graaf kun je in beide richtingen lopen." },
+      { "vraag": "Probeer alle zeven personen als begin. Met wie hoort iedereen het geheim het snelst?", "antwoord": "Met Mees: na 2 rondes weet iedereen het. Mees ligt het midden in de groep." }
+    ],
+    "kern": "Het aantal rondes dat een geheim nodig heeft, is het aantal kanten op de kortste route. Zo kun je ronde voor ronde op afstand van de beginknoop lopen."
+  },
+  {
+    "component": "GraafSpoor",
+    "slug": "breedte-eerst-met-een-wachtrij",
+    "titel": "Een graaf doorlopen met een wachtrij",
+    "intro": "Hier loop je breedte eerst door de graaf met een **wachtrij** en een lijst **bezocht**. In elke stap pak je de knoop vooraan uit de wachtrij. Zijn buren die nog niet bezocht zijn, gaan achteraan in de wachtrij. Onder de rij staat de gedachte bij elke stap. Ga met **Volgende** door de stappen.",
+    "stappenMax": 7,
+    "instellingen": {
+      "start": { "label": "Waar begin je", "uitleg": "De knoop waar het doorlopen begint.", "opties": ["Sam", "Noor", "Daan", "Yara", "Mees", "Lieke", "Tim"] }
+    },
+    "opdrachten": [
+      { "vraag": "Hoe ziet de wachtrij eruit na de eerste stap, als je bij Sam begint?", "antwoord": "Noor en Daan, in die volgorde. Sam is eruit gehaald en zijn twee buren zijn achteraan gezet." },
+      { "vraag": "In welke volgorde komen de knopen uit de wachtrij, vanaf Sam?", "antwoord": "Sam, Noor, Daan, Yara, Mees, Lieke, Tim. Eerst alles op afstand 1, dan op afstand 2, enzovoort." },
+      { "vraag": "Kijk naar de stap waarin Daan uit de wachtrij komt. Waarom gaat er niets nieuws achteraan?", "antwoord": "Sam en Mees staan al bij bezocht. Zonder die lijst zou je knopen steeds opnieuw in de wachtrij zetten, en je zou nooit stoppen." },
+      { "vraag": "Kies Tim als beginpunt. Welke volgorde krijg je?", "antwoord": "Tim, Lieke, Yara, Mees, Noor, Daan, Sam." },
+      { "vraag": "Waarom is een wachtrij hier handig, en niet een stapel?", "antwoord": "Een wachtrij haalt eerst de knopen eruit die het eerst zijn toegevoegd, dus eerst alle knopen op afstand 1, dan op afstand 2. Zo loop je de graaf in cirkels rond de beginknoop." }
+    ],
+    "kern": "Breedte eerst doorloop je een graaf met een wachtrij en een lijst bezocht. Je pakt steeds de voorste knoop en zet zijn nieuwe buren achteraan, zodat je eerst dichtbij en dan verder weg komt."
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "component": "Berichten",
+    "slug": "rekeningkaarten-beslissen-zelf",
+    "titel": "Rekeningen die zelf beslissen",
+    "intro": "Je ziet drie rekeningkaarten, elk met een eigen saldo. Elke keer krijgt één kaart een bericht, zoals storten of opnemen. De kaart beslist zelf wat hij doet: hij verandert zijn saldo, of hij weigert. Klik op **Volgende** en voorspel eerst wat de kaart doet.",
+    "opdrachten": [
+      { "vraag": "Sam heeft saldo 100 en krijgt `sam.storten(30)`. Wat wordt het saldo?", "antwoord": "130." },
+      { "vraag": "Noor heeft saldo 20 en krijgt `noor.opnemen(50)`. Wat gebeurt er en waarom?", "antwoord": "Geweigerd: 50 is meer dan 20. Het saldo blijft 20. De kaart beschermt zijn eigen gegevens." },
+      { "vraag": "Daarna krijgt Noor `opnemen(15)`. En Sam krijgt `opnemen(130)`, precies zijn saldo. Wat worden de saldo's?", "antwoord": "Noor wordt 5, Sam wordt 0. Opnemen van precies het saldo mag, want 130 is niet meer dan 130." },
+      { "vraag": "Welke kaart verandert nooit? Wat zegt dat over de berichten?", "antwoord": "Daan, saldo 0: er gaat geen bericht naartoe. Een bericht gaat naar één kaart, en alleen die kaart verandert." }
+    ],
+    "kern": "Een object heeft zijn eigen gegevens en beslist zelf, via zijn methoden, wat er met die gegevens gebeurt. Je stuurt een bericht, het object doet het werk."
+  },
+  {
+    "component": "ObjectSpoor",
+    "dia": 7,
+    "slug": "een-lege-kaart-init-vult-hem",
+    "titel": "Een object maken: `__init__` vult de kaart",
+    "intro": "Links de code, rechts de objecten als kaarten met hun attributen. Een klasse is de mal, een object is een kaart die met de mal is gemaakt. Klik op **Volgende** om te zien hoe `Rekening(\"Sam\", 100)` een kaart maakt en vult.",
+    "opdrachten": [
+      { "vraag": "Klik tot de eerste kaart er is. Welke attributen heeft hij op dat moment, en welke komen er daarna bij?", "antwoord": "Eerst is de kaart leeg. Daarna zet `__init__` er eigenaar (\"Sam\") en saldo (100) op." },
+      { "vraag": "Er staan twee waarden tussen de haakjes (\"Sam\", 100), maar `__init__` heeft drie parameters. Waar komt de derde vandaan?", "antwoord": "Het eerste, self, vult Python zelf in: het is de nieuwe kaart. Daarna volgen eigenaar en saldo." },
+      { "vraag": "Hoeveel kaarten zijn er aan het eind, en wat zijn hun saldo's?", "antwoord": "Twee: sam met 100 en noor met 20. Eén mal, twee kaarten met elk eigen waarden." },
+      { "vraag": "Wat print `print(noor.saldo)`?", "antwoord": "20: eerst het object, dan een punt, dan de naam van het attribuut." }
+    ],
+    "kern": "Een klasse is een mal. Met `Rekening(...)` maakt Python een lege kaart en roept `__init__` aan om hem te vullen. Elk object heeft zijn eigen waarden."
+  },
+  {
+    "component": "ObjectSpoor",
+    "dia": 9,
+    "slug": "het-object-voor-de-punt-wordt-self",
+    "titel": "Het object voor de punt wordt `self`",
+    "intro": "Nu heeft de klasse ook een methode: `storten`. Klik op **Volgende** en let op het gele kaartje **self**: aan welke kaart hangt het als `sam.storten(30)` wordt aangeroepen?",
+    "opdrachten": [
+      { "vraag": "Bij `sam.storten(30)` staat er één getal tussen de haakjes, terwijl `storten` twee parameters heeft. Welke kaart krijgt self?", "antwoord": "De kaart van sam: wat voor de punt staat, wordt self. Python vult self zelf in." },
+      { "vraag": "Wat gebeurt er met het saldo van sam en van noor?", "antwoord": "Het saldo van sam wordt 100 + 30 = 130. Het saldo van noor blijft 20." },
+      { "vraag": "Wat verdwijnt als de methode klaar is, en wat blijft?", "antwoord": "Het kaartje self verdwijnt, de nieuwe waarde 130 blijft op de kaart staan." },
+      { "vraag": "Wat zou `noor.storten(5)` doen?", "antwoord": "Dan hangt self aan de kaart van noor, en het saldo van noor wordt 25. De methode werkt altijd op het object voor de punt." }
+    ],
+    "kern": "Bij `object.methode(...)` wordt het object voor de punt `self` in de methode. Zo werkt dezelfde methode voor elk object op zijn eigen gegevens."
+  },
+  {
+    "component": "ObjectSpoor",
+    "dia": 11,
+    "slug": "het-object-beslist-zelf",
+    "titel": "Het object beslist zelf",
+    "intro": "De methode `opnemen` kijkt naar het saldo van het object en beslist: lukt het of niet? Klik op **Volgende** en let op wat er op de kaart gebeurt bij elke aanroep, en wat de methode teruggeeft.",
+    "opdrachten": [
+      { "vraag": "Noor heeft saldo 20. Wat geeft `noor.opnemen(50)` terug, en wat verandert er op de kaart?", "antwoord": "False, en er verandert niets: 50 is meer dan 20. Het saldo blijft 20." },
+      { "vraag": "Wat doet `noor.opnemen(15)`?", "antwoord": "15 is niet meer dan 20, dus het saldo wordt 20 − 15 = 5 en de methode geeft True terug." },
+      { "vraag": "Wat staat er in de uitvoer aan het eind?", "antwoord": "False, True en 5." },
+      { "vraag": "Hoeft het programma buiten de klasse de regel \"niet meer opnemen dan je saldo\" te kennen?", "antwoord": "Nee. De regel zit in de methode van het object. Het programma stuurt alleen het bericht." }
+    ],
+    "kern": "Een methode kijkt naar de gegevens van `self` en beslist wat er gebeurt. Zo bewaakt het object zijn eigen gegevens."
+  }
+]

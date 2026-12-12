@@ -1,0 +1,42 @@
+[
+  {
+    "component": "Vertaling",
+    "dia": 7,
+    "slug": "broncode-wordt-machinecode",
+    "titel": "Van Python-regel naar machinecode",
+    "intro": "Links staan drie regels Python (broncode). Rechts zie je wat de vertaling ervan is: opdrachten voor de kleine machine. Elke klik op **Volgende** onthult de vertaling van één regel.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: uit hoeveel machine-opdrachten bestaat `a = 3 + 4`? Klik daarna op **Volgende**.", "antwoord": "Uit drie: LAAD #3, TEL #4 en BEWAAR 0. Eén regel Python wordt meerdere kleine stappen voor de processor." },
+      { "vraag": "Klik door tot het einde. Hoeveel machine-opdrachten zijn het samen, en welke regel is het kortst?", "antwoord": "Samen 7 (3 + 3 + 1). `print(b)` is het kortst: één opdracht, TOON 1." },
+      { "vraag": "Kijk naar de tweede regel, `b = a + 1`. Welk cijfer staat er bij BEWAAR, en waarom verschilt dat van de eerste regel?", "antwoord": "BEWAAR 1. De variabele a staat op plek 0 in het geheugen en b op plek 1, dus elke variabele heeft zijn eigen plek." },
+      { "vraag": "Kan een processor `a = 3 + 4` direct uitvoeren zoals jij het leest?", "antwoord": "Nee. De processor kent alleen heel kleine opdrachten. Een vertaler moet de regel eerst omzetten." }
+    ],
+    "kern": "Een processor kan alleen machinecode uitvoeren. Eén regel broncode wordt door de vertaler omgezet in meerdere kleine machine-opdrachten."
+  },
+  {
+    "component": "Vertaal",
+    "dia": 9,
+    "slug": "wie-ziet-de-fout-eerder",
+    "titel": "Wie ziet de fout in regel 3 eerder?",
+    "intro": "Een programma van drie regels heeft in regel 3 een vergeten haakje. Je ziet twee manieren om te vertalen. Ronde 1 vertaalt en voert elke regel meteen uit. Ronde 2 vertaalt eerst alle regels. Elk blok is één tijdstap. Ga met **Volgende** door de tijd.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: bij welke manier is de fout het eerst gevonden? Klik door tot beide klaar zijn.", "antwoord": "Bij ronde 2 (eerst alles vertalen): na 3 stappen. Ronde 1 komt pas na 5 stappen bij regel 3." },
+      { "vraag": "Hoeveel regels zijn er bij ronde 1 al uitgevoerd op het moment dat de fout verschijnt? En bij ronde 2?", "antwoord": "Ronde 1: 2 regels (regel 1 en 2). Ronde 2: nog niets, want het programma begint pas als alles vertaald is." },
+      { "vraag": "Stel dat regel 1 een bestand zou verwijderen. Welke manier is dan veiliger bij een fout in regel 3?", "antwoord": "Ronde 2. Daar wordt niets uitgevoerd zolang de vertaling niet klopt. Bij ronde 1 is regel 1 dan al gebeurd." }
+    ],
+    "kern": "Wie eerst alles vertaalt (een compiler) vindt vertaalfouten voordat er iets draait. Wie per regel vertaalt en uitvoert (een interpreter) kan al een stuk uitvoeren voordat de fout komt."
+  },
+  {
+    "component": "Vertaal",
+    "dia": 10,
+    "slug": "wie-vertaalt-meer",
+    "titel": "Het programma draait twee keer: wie vertaalt meer?",
+    "intro": "Een programma van drie regels draait twee keer achter elkaar. Boven vertaalt en voert ronde 1 elke regel steeds opnieuw uit. Onder vertaalt ronde 2 één keer alles en draait dan twee keer. Ga met **Volgende** door de tijdstappen en let op de tellers onderaan.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel regels vertaalt ronde 1 in totaal, en hoeveel ronde 2? Klik daarna door tot het einde.", "antwoord": "Ronde 1: 6 keer vertalen. Ronde 2: 3 keer. Beide voeren 6 regels uit." },
+      { "vraag": "Welke manier is klaar na de meeste tijdstappen, en hoeveel?", "antwoord": "Ronde 1 is klaar na 12 stappen, ronde 2 na 9. Ronde 2 hoeft de vertaling niet te herhalen." },
+      { "vraag": "Wat gebeurt er met het aantal vertalingen als het programma 100 keer draait?", "antwoord": "Ronde 1 vertaalt 300 keer (3 per keer), ronde 2 nog steeds 3. Eén keer vertalen en vaak draaien scheelt dus veel werk." }
+    ],
+    "kern": "Een compiler vertaalt één keer en voert daarna zo vaak uit als je wilt. Een interpreter vertaalt elke keer opnieuw, maar kan meteen beginnen."
+  }
+]

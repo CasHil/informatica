@@ -1,0 +1,138 @@
+[
+  {
+    "component": "Tweesprong",
+    "dia": 4,
+    "slug": "welke-weg-neemt-de-bezoeker",
+    "titel": "Welke weg neemt elke bezoeker?",
+    "intro": "Bij de ingang van een attractie staat een poortje: je moet 140 cm of langer zijn. Rechts zie je het stroomdiagram met één vraag en twee wegen, en een balletje voor elke bezoeker. Klik op **Volgende** en kijk welke weg het balletje neemt. Voorspel het eerst.",
+    "stappenMax": 12,
+    "instellingen": {
+      "waarden": {
+        "label": "De lengtes van de bezoekers",
+        "uitleg": "Getallen in cm, gescheiden door komma's (hoogstens 4).",
+        "max": 4
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Er komen drie bezoekers: 150, 120 en 140 cm. Voorspel van elke bezoeker welke weg hij neemt. Klik daarna door.",
+        "antwoord": "150 gaat naar links (ja, mag in). 120 gaat naar rechts (nee, te klein). 140 gaat ook naar links: precies 140 is lang genoeg."
+      },
+      {
+        "vraag": "Probeer lengtes vlak bij de grens: 139, 140 en 141. Welke wegen zie je?",
+        "antwoord": "139 gaat naar rechts, 140 en 141 gaan naar links. De grens zelf hoort bij ‘140 of langer’."
+      },
+      {
+        "vraag": "Kan een bezoeker allebei de wegen nemen?",
+        "antwoord": "Nee. De vraag heeft precies één antwoord, ja of nee, dus er is precies één weg."
+      }
+    ],
+    "kern": "Een programma kan een vraag stellen met twee antwoorden, ja of nee, en kiest daarna precies één van de twee wegen."
+  },
+  {
+    "component": "Voorspel",
+    "dia": 7,
+    "slug": "true-of-false",
+    "titel": "Een vergelijking geeft True of False",
+    "intro": "Vier vergelijkingen met een vraagteken erachter. Bedenk bij elke of Python `True` of `False` teruggeeft en klik dan op **Volgende** om het te controleren.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel `150 >= 140` en `120 >= 140`. Wat komt eruit?",
+        "antwoord": "`True` en `False`. Het uitkomstje van een vergelijking is geen getal, maar waar of niet waar."
+      },
+      {
+        "vraag": "Voorspel `140 > 140`. Waarom is dat anders dan `140 >= 140`?",
+        "antwoord": "`False`. Het teken `>` betekent strikt groter dan: gelijk telt niet mee. Bij `>=` telt gelijk wél mee."
+      },
+      {
+        "vraag": "Wat betekent `7 != 5`?",
+        "antwoord": "`True`: lees het als ‘7 is niet gelijk aan 5’, en dat klopt."
+      }
+    ],
+    "kern": "Een vergelijking is een expressie waar `True` of `False` uitkomt. Let op het verschil tussen `>` (gelijk telt niet) en `>=` (gelijk telt wel).",
+    "props": {
+      "rijen": [
+        {
+          "code": "150 >= 140",
+          "uit": "True",
+          "bij": "groter dan of gelijk aan"
+        },
+        {
+          "code": "120 >= 140",
+          "uit": "False",
+          "bij": "kleiner, dus niet waar"
+        },
+        {
+          "code": "140 > 140",
+          "uit": "False",
+          "bij": "groter dan: gelijk telt niet"
+        },
+        {
+          "code": "7 != 5",
+          "uit": "True",
+          "bij": "is niet gelijk aan"
+        }
+      ]
+    }
+  },
+  {
+    "component": "Tweesprong",
+    "dia": 10,
+    "slug": "if-zonder-else",
+    "titel": "Het blok onder if draait alleen bij True",
+    "intro": "Links staat het programma en wat het op het scherm zet, rechts het stroomdiagram. Per bezoeker doorloopt het programma drie stappen: invoer, de vraag en het blok. Klik op **Volgende** en kijk welke regels lichten en welke vervagen.",
+    "stappenMax": 16,
+    "instellingen": {
+      "waarden": {
+        "label": "De lengtes van de bezoekers",
+        "uitleg": "Getallen in cm, gescheiden door komma's (hoogstens 4).",
+        "max": 4
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Loop bezoeker 150 door. Welke regels draaien, en wat staat er op het scherm?",
+        "antwoord": "Alle zes de regels: de vraag is `True`, dus het ingesprongen blok draait. Op het scherm: `Stap maar in!`, `Veel plezier.` en `Volgende bezoeker.`"
+      },
+      {
+        "vraag": "Loop bezoeker 120 door. Wat gebeurt er met de twee regels in het blok?",
+        "antwoord": "Ze worden overgeslagen. Alleen `Volgende bezoeker.` komt op het scherm: die regel staat niet ingesprongen en draait dus altijd."
+      },
+      {
+        "vraag": "Waarom draait `print(\"Volgende bezoeker.\")` voor iedereen?",
+        "antwoord": "Hij staat niet ingesprongen, dus hij hoort niet bij de `if`. Alleen wat ingesprongen onder `if` staat, hangt af van de vraag."
+      }
+    ],
+    "kern": "Het ingesprongen blok onder een `if` draait alleen als de vraag `True` geeft. Regels die niet ingesprongen zijn, draaien altijd."
+  },
+  {
+    "component": "Tweesprong",
+    "dia": 12,
+    "slug": "if-met-else",
+    "titel": "Bij False draait het blok onder else",
+    "intro": "Nu heeft het programma een `else`: een tweede weg voor als de vraag `False` geeft. Klik op **Volgende** en kijk bij elke bezoeker welke regels draaien.",
+    "stappenMax": 16,
+    "instellingen": {
+      "waarden": {
+        "label": "De lengtes van de bezoekers",
+        "uitleg": "Getallen in cm, gescheiden door komma's (hoogstens 4).",
+        "max": 4
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Loop bezoeker 120 door. Welk blok draait, en wat staat er op het scherm?",
+        "antwoord": "Het blok onder `else`. Op het scherm: `Helaas, te klein.` en daarna `Volgende bezoeker.`"
+      },
+      {
+        "vraag": "Loop bezoeker 140 door. Welk blok draait, en waarom?",
+        "antwoord": "Het blok onder `if`: `140 >= 140` is `True`. Op het scherm: `Stap maar in!` en daarna `Volgende bezoeker.`"
+      },
+      {
+        "vraag": "Kunnen het `if`-blok en het `else`-blok allebei draaien voor dezelfde bezoeker?",
+        "antwoord": "Nee, nooit. Er draait er precies één, daarna komen de wegen weer samen en draait de regel eronder."
+      }
+    ],
+    "kern": "Met `if` en `else` draait er precies één van de twee blokken: `if` bij `True`, `else` bij `False`."
+  }
+]

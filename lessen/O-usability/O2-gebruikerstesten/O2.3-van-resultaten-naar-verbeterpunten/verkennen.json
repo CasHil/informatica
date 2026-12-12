@@ -1,0 +1,17 @@
+[
+  {
+    "component": "Prioriteit",
+    "dia": 7,
+    "slug": "van-notities-naar-een-volgorde",
+    "titel": "Van twaalf notities naar een volgorde",
+    "intro": "Vijf testers hebben de app Leenbox getest (verzonnen). Eerst zie je twaalf losse notities. Met **Volgende** maak je er stap voor stap een lijst met problemen van, met een score en een volgorde. Aan het eind zie je wat je als eerste aanpakt.",
+    "stappen": 5,
+    "opdrachten": [
+      { "vraag": "Stap 1: de notities zijn samengevoegd tot zes problemen, A tot en met F. Welk probleem kwam bij de meeste testers voor?", "antwoord": "F, het tabblad Mijn leningen valt niet op: alle 5 testers. Daarna A, de reserveerknop onder in beeld: 4 van 5." },
+      { "vraag": "Stap 2 en 3: bij elk probleem staat ook de ernst, van 1 tot 4. Welk probleem is het ernstigst, en hoeveel testers kwamen het tegen?", "antwoord": "E: afzeggen zonder vraag vooraf, ernst 4 (een ramp). Maar het overkwam maar één tester." },
+      { "vraag": "Stap 4: de score is de ernst maal het aantal testers. Zet de scores van hoog naar laag. Welk probleem staat bovenaan, en waar staat F?", "antwoord": "A staat bovenaan (3 maal 4 is 12), dan B (3 maal 3 is 9) en dan F (1 maal 5 is 5). F is een klein probleem, maar iedereen had het." },
+      { "vraag": "Stap 5: welke problemen pak je aan? Welk probleem staat laag, maar gaat toch mee?", "antwoord": "De bovenste drie (A, B en F), plus E. E heeft maar score 4, maar ernst 4 is een ramp, dus die laat je nooit liggen. C en D worden grijs: ze komen later." }
+    ],
+    "kern": "Je kiest welk probleem je eerst aanpakt met een score: ernst maal het aantal testers dat het tegenkwam. Een ramp (ernst 4) pak je altijd aan, ook als het maar één tester overkwam."
+  }
+]

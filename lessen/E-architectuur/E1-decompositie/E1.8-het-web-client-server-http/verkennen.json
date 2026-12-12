@@ -1,0 +1,40 @@
+[
+  {
+    "component": "HttpGesprek",
+    "slug": "verzoek-en-antwoord",
+    "titel": "Verzoek en antwoord: twee stukjes tekst",
+    "intro": "Links staat wat de browser (de client) naar de server stuurt, rechts wat de server terugstuurt. Allebei zijn gewone tekst. Ga met **Volgende** door de stappen: bij elke stap licht een stukje op.",
+    "opdrachten": [
+      { "vraag": "Klik naar stap 2. Welke drie dingen staan er in de eerste regel en de regel eronder van het verzoek?", "antwoord": "De methode (GET), het pad (/over.html) en de host (example.com)." },
+      { "vraag": "Klik naar stap 4. Wat staat er in de eerste regel van het antwoord, en wat betekent dat?", "antwoord": "HTTP/1.1 200 OK: de statusregel. 200 betekent dat het gelukt is." },
+      { "vraag": "Klik naar het einde. Waaruit bestaat het antwoord, van boven naar beneden?", "antwoord": "De statusregel, daaronder kopregels (zoals Content-Type en Content-Length), een lege regel en dan de inhoud: de pagina als HTML." },
+      { "vraag": "Wie begint het gesprek, de browser of de server? Kan een server zomaar een pagina sturen?", "antwoord": "De browser begint met een verzoek. De server antwoordt alleen: eerst het verzoek, dan het antwoord." }
+    ],
+    "kern": "Het web werkt met verzoek en antwoord, allebei gewone tekst. De client vraagt met een methode, een pad en een host, de server antwoordt met een statusregel, kopregels en de inhoud."
+  },
+  {
+    "component": "UrlDelen",
+    "slug": "de-delen-van-een-url",
+    "titel": "Een URL heeft drie delen",
+    "intro": "Een URL is het adres van één pagina op het web. Hij bestaat uit drie delen. Elke klik op **Volgende** laat één deel zien met zijn taak.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst welke drie delen er in `https://www.example.nl/nieuws/sport.html` zitten. Klik daarna door tot het einde.", "antwoord": "Het schema (`https://`), de host (`www.example.nl`) en het pad (`/nieuws/sport.html`)." },
+      { "vraag": "Welk deel gebruikt de browser om bij DNS een adres op te vragen?", "antwoord": "De host: de computer met de website. Het adres daarvan zoekt DNS op." },
+      { "vraag": "Waar komt het pad terecht als de browser een verzoek stuurt?", "antwoord": "In de eerste regel van het verzoek, achter GET. Zo weet de server welke pagina je wilt." }
+    ],
+    "kern": "Een URL bestaat uit een schema (welke afspraak), een host (welke computer) en een pad (welke pagina op die computer)."
+  },
+  {
+    "component": "Waterval",
+    "slug": "een-pagina-meerdere-verzoeken",
+    "titel": "Eén pagina is meer dan één verzoek",
+    "intro": "Zo ziet het tabblad Netwerk van een browser eruit. Elke rij is één verzoek, elke balk laat zien hoe lang dat duurt, van links naar rechts in de tijd. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel verzoeken kost het openen van één pagina? Klik door tot het einde.", "antwoord": "Vier HTTP-verzoeken: de HTML, een stijlblad en twee afbeeldingen. Daarvoor komt nog één DNS-opzoeking." },
+      { "vraag": "Waarom starten de drie bestanden pas na de HTML?", "antwoord": "De browser weet pas welke bestanden hij nodig heeft als hij de HTML gelezen heeft. Die noemt ze." },
+      { "vraag": "Welk bestand laadt het langst, en wanneer verschijnt de pagina?", "antwoord": "foto.jpg, de langste balk. De pagina wordt pas getoond als alles binnen is, dus op het einde van die balk." },
+      { "vraag": "De drie bestanden starten tegelijk. Waarom is dat sneller dan achter elkaar?", "antwoord": "De totale wachttijd is dan de duur van het langste bestand (3 vakjes) in plaats van de som (1 + 2 + 3 = 6 vakjes)." }
+    ],
+    "kern": "Een webpagina is meer dan één verzoek. Eerst DNS en de HTML, daarna volgen de bestanden die in de HTML staan, vaak tegelijk."
+  }
+]

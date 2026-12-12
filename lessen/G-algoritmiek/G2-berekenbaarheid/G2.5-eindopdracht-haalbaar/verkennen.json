@@ -1,0 +1,15 @@
+[
+  {
+    "component": "Drievakken",
+    "slug": "kan-dat-drie-soorten-antwoord",
+    "titel": "Kan dat? Drie soorten antwoord",
+    "intro": "Bij elke situatie bovenaan kun je kiezen uit drie antwoorden: A (ja, in een paar seconden), B (ja, maar het duurt jaren) of C (nee, nooit voor elk geval). Kies eerst zelf. Klik daarna op **Volgende**: de situatie komt in het goede vak.",
+    "opdrachten": [
+      { "vraag": "Situatie 1: het hoogste getal zoeken in een lijst van 1 miljoen getallen. Kies A, B of C en klik daarna.", "antwoord": "A. Je kijkt elk getal één keer langs: 1 miljoen stappen, in een fractie van een seconde." },
+      { "vraag": "Situatie 2 en 5: de beste rondreis langs 25 steden en de beste rugzak met 60 voorwerpen. Kies en klik.", "antwoord": "Beide B. Het kan, door alles te proberen, maar het aantal mogelijkheden is zo groot dat het jaren duurt." },
+      { "vraag": "Situatie 3: van elk programma zeggen of het ooit stopt. Wat is het antwoord en hoe weet je dat?", "antwoord": "C. Dat is het stopprobleem: er bestaat bewezen geen programma dat dit voor elk programma kan." },
+      { "vraag": "Situatie 4: twee gelijke scores zoeken in 100 000 scores door alle paren te vergelijken. Past dit bij A of B?", "antwoord": "A. Het aantal paren is ongeveer 5 miljard, en dat is in een paar seconden te doen. Dit groeit kwadratisch: polynomiaal." }
+    ],
+    "kern": "Een probleem kan snel op te lossen zijn (A), in principe op te lossen maar te traag (B), of voor elk geval onoplosbaar (C)."
+  }
+]

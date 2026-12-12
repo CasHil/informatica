@@ -1,0 +1,43 @@
+[
+  {
+    "component": "TriplesTekening",
+    "dia": 5,
+    "slug": "is-sam-van-de-school-de-trainer",
+    "titel": "Is de Sam van de school de trainer?",
+    "intro": "Twee bronnen vertellen iets over een Sam: de school en een sportclub. Hier zijn ze samengevoegd, omdat de naam hetzelfde is. De doorgetrokken pijlen komen van de school, de gestippelde van de club. Klik op **Volgende** om de twee pijlen bij Sam te laten oplichten.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: mag je uit deze tekening afleiden dat de trainer in Utrecht woont? Klik daarna.", "antwoord": "Nee. Dat dezelfde naam voorkomt, is geen bewijs dat het dezelfde persoon is. Het kunnen twee verschillende Sams zijn." },
+      { "vraag": "Welke twee pijlen lichten op bij Sam, en uit welke bronnen komen ze?", "antwoord": "Sam woont in Utrecht (de school) en Sam is trainer van Rijnoord (de club). Twee bronnen, twee pijlen, en één knoop door de gelijke naam." },
+      { "vraag": "Hoe hielp een nummer in een tabel om twee Sams uit elkaar te houden (een leerling_id)?", "antwoord": "Het nummer is voor elke rij anders. Twee mensen met dezelfde naam hebben een ander nummer, en dat gebruik je om ze te onderscheiden." }
+    ],
+    "kern": "Een naam is niet genoeg om te weten dat twee dingen hetzelfde zijn. Twee bronnen kunnen een andere Sam bedoelen."
+  },
+  {
+    "component": "TriplesTekening",
+    "dia": 8,
+    "slug": "elk-feit-is-een-pijl",
+    "titel": "Elk feit is een pijl tussen twee dingen",
+    "intro": "Een feit heeft drie delen: een onderwerp, een predicaat (het verband) en een object. In de tekening is elk feit een pijl van het onderwerp naar het object, met het predicaat op de pijl. Klik op **Volgende** voor het volgende feit.",
+    "opdrachten": [
+      { "vraag": "Klik naar het eerste feit: Sam woont in Utrecht. Wat is het onderwerp, het predicaat en het object?", "antwoord": "Onderwerp: Sam. Predicaat: woont in. Object: Utrecht." },
+      { "vraag": "Klik door naar het derde feit: Sam is trainer van Rijnoord. Hoeveel pijlen vertrekken er nu vanuit Sam?", "antwoord": "Twee: woont in Utrecht en is trainer van Rijnoord. Een knoop kan meer pijlen hebben." },
+      { "vraag": "Klik naar het vierde feit: Rijnoord ligt in Utrecht. Wat valt je op aan Rijnoord?", "antwoord": "Rijnoord is object van het derde feit en onderwerp van het vierde. Een knoop kan allebei zijn. Zo hangen de feiten aan elkaar." },
+      { "vraag": "Hoeveel pijlen komen er bij Utrecht aan, en uit welke bronnen?", "antwoord": "Twee: van Sam en van Rijnoord. De ene pijl komt van de school, de andere van de club." }
+    ],
+    "kern": "Een triple is een feit met drie delen: onderwerp, predicaat, object. Alle triples samen vormen een graaf."
+  },
+  {
+    "component": "TriplesTekening",
+    "dia": 10,
+    "slug": "geef-elk-ding-een-eigen-adres",
+    "titel": "Elk ding krijgt een eigen adres (URI)",
+    "intro": "Eerst staan er namen in de tekening, en daarmee weten we niet welke Sam welke is. Klik op **Volgende**: elk ding krijgt een eigen adres, een URI. Bij de volgende klik licht het gedeelde adres op.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat gebeurt er met de twee Sams als elk ding een eigen adres krijgt? Klik daarna.", "antwoord": "Ze vallen uit elkaar: de leerling heet leerling12 en de trainer heet trainer3. Twee adressen, dus twee knopen." },
+      { "vraag": "Wat zijn de teksten tussen aanhalingstekens, zoals \"Sam\", in de tekening?", "antwoord": "Waarden: een tekst of een getal. Dat zijn geen adressen. Een waarde is geen ding dat je kunt aanwijzen." },
+      { "vraag": "Klik naar de laatste stap. Welk adres delen de school en de club?", "antwoord": "utrecht. De school zegt: leerling12 woont in utrecht. De club zegt: rijnoord ligt in utrecht. Het is hetzelfde adres, dus dezelfde stad." },
+      { "vraag": "Waarom is het delen van een adres handig?", "antwoord": "Zo hangen gegevens uit twee bronnen vanzelf aan elkaar, zonder dat je namen hoeft te raden." }
+    ],
+    "kern": "Een URI is een uniek adres voor een ding. Gebruiken twee bronnen hetzelfde adres, dan gaat het over hetzelfde ding, en hangen hun gegevens aan elkaar."
+  }
+]

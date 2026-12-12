@@ -1,0 +1,48 @@
+[
+  {
+    "component": "Takenweek",
+    "slug": "wat-blijft-er-over-van-een-baan",
+    "titel": "Wat blijft er over van een werkweek?",
+    "intro": "Noor werkt in een supermarkt (verzonnen). Haar baan is een bundel taken, elk met een aantal uren per week. Ga met **Volgende** en kijk wat er gebeurt als een zelfscankassa een taak overneemt.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel uur is Noors week, en welke taak kost de meeste uren?",
+        "antwoord": "36 uur. Producten scannen kost 12 uur, dat is een derde van haar week."
+      },
+      {
+        "vraag": "De zelfscankassa neemt 10 van de 12 uur scannen over. Verdwijnt Noors baan?",
+        "antwoord": "Nee. Haar baan wordt kleiner, maar er blijft 26 van de 36 uur over: ruim 70% van de week. Een baan is een bundel taken, niet één taak."
+      },
+      {
+        "vraag": "Welke taken blijven er over? Hoe zou Noors week er dan uit kunnen zien?",
+        "antwoord": "Vullen, klanten helpen, bestellen, schoonmaken, klachten en 2 uur scannen. Er zijn minder uren nodig, of de taken verschuiven naar andere dingen."
+      }
+    ],
+    "kern": "Een programma neemt meestal taken over, geen hele banen. Kijk daarom naar de taken in een baan en niet naar de titel."
+  },
+  {
+    "component": "Telwijze",
+    "slug": "hoeveel-beroepen-in-gevaar",
+    "titel": "Hoeveel beroepen zijn in gevaar?",
+    "intro": "Bij acht beroepen (verzonnen) zie je welk deel van de uren een programma kan overnemen. Met **Volgende** kies je steeds een andere grens voor \"in gevaar\" en tel je de gele balken.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar stap 1, met grens 30%. Hoeveel van de acht beroepen zijn in gevaar?",
+        "antwoord": "Vier: kassamedewerker, magazijnmedewerker, administratief medewerker en bezorger. Dat is de helft."
+      },
+      {
+        "vraag": "Verhoog de grens naar 50% (stap 2) en 70% (stap 3). Hoeveel beroepen blijven dan over?",
+        "antwoord": "Bij 50% drie van de acht, bij 70% één van de acht (de kassamedewerker)."
+      },
+      {
+        "vraag": "Ga naar stap 4. Wat zegt het gemiddelde deel van de uren?",
+        "antwoord": "Gemiddeld kan 34% van de uren worden overgenomen (33,75% om precies te zijn). Dat is weer een ander antwoord op dezelfde vraag."
+      },
+      {
+        "vraag": "Dezelfde gegevens geven dus een andere uitkomst, afhankelijk van hoe je telt. Wat moet je dus altijd erbij vragen als je een cijfer over \"banen in gevaar\" leest?",
+        "antwoord": "Hoe er geteld is: welke grens, en of het gaat om beroepen of om uren."
+      }
+    ],
+    "kern": "Dezelfde gegevens geven verschillende percentages als je anders telt. Vraag bij een cijfer altijd hoe het geteld is."
+  }
+]

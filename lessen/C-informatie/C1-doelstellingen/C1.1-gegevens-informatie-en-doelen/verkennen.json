@@ -1,0 +1,18 @@
+[
+  {
+    "component": "KantineDoelen",
+    "slug": "een-tabel-vier-doelen",
+    "titel": "Dezelfde rijen, vier mensen, vier doelen",
+    "intro": "Links staan acht rijen uit de kantine: tijd, product en prijs. Rechts staan vier mensen met elk een eigen vraag aan diezelfde rijen. Klik op **Volgende**. Dan verschijnt het antwoord van één persoon, en de rijen die daarvoor nodig zijn kleuren geel.",
+    "instellingen": {
+      "toonDoel": { "label": "Toon het doel achter elk antwoord", "uitleg": "Zet aan om te zien welk doel bij de persoon hoort." }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: welke rijen heeft Noor nodig, en welke de beheerder? Klik daarna op **Volgende** tot beide antwoorden er staan.", "antwoord": "Noor heeft maar één rij nodig: 10:15, thee, 1,20. De beheerder heeft alle acht de rijen nodig, want hij telt wat er het vaakst voorkomt. Kaas komt 3 keer voor." },
+      { "vraag": "Bekijk de boekhouder en de kassa. Welke rijen kleuren bij allebei, en waarom is dat verschil logisch?", "antwoord": "De boekhouder heeft alle 8 de rijen nodig, want alles moet bewaard blijven. De kassa let alleen op de 3 rijen met kaas (10:05, 10:12 en 10:24): na de derde is het kaasbroodje op." },
+      { "vraag": "Zet **Toon het doel achter elk antwoord** aan en ga weer door de stappen. Welk werkwoord hoort bij welke persoon?", "antwoord": "Noor: terugvinden. De beheerder: samenvatten. De boekhouder: bewaren. De kassa: besturen." },
+      { "vraag": "Er zijn maar 8 rijen, maar 4 doelen. Wat zegt dat over de rijen zelf?", "antwoord": "De rijen zijn in alle vier de gevallen hetzelfde. Wat je met de gegevens wilt doen, verschilt per persoon. Het doel bepaalt dus welke rijen je gebruikt en wat het antwoord is." }
+    ],
+    "kern": "Dezelfde gegevens kunnen voor verschillende mensen een ander doel dienen: bewaren, terugvinden, samenvatten of besturen. Het doel bepaalt welke gegevens je gebruikt en wat het resultaat is."
+  }
+]

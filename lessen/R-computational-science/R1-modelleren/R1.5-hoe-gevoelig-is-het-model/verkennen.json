@@ -1,0 +1,82 @@
+[
+  {
+    "component": "Gevoeligheid",
+    "slug": "welke-instelling-telt-het-zwaarst",
+    "titel": "Welke instelling telt het zwaarst?",
+    "intro": "Een vijver vol algen: het aantal algen groeit elke dag. Je ziet het model drie keer, steeds met één instelling 10% hoger. Met **Volgende** zie je wat dat met de uitkomst doet. Je kunt zelf de instellingen veranderen.",
+    "stappenMax": 4,
+    "instellingen": {
+      "start": {
+        "label": "Algen aan het begin",
+        "uitleg": "Kies tussen 1 en 100.",
+        "min": 1,
+        "max": 100,
+        "stap": 1
+      },
+      "groei": {
+        "label": "Groei per dag",
+        "uitleg": "0,5 betekent 50%.",
+        "opties": [
+          0.25,
+          0.5,
+          0.75,
+          1
+        ]
+      },
+      "maximum": {
+        "label": "Maximum van de vijver",
+        "uitleg": "Het grootste aantal algen dat in de vijver past (200 tot 2000).",
+        "min": 200,
+        "max": 2000,
+        "stap": 100
+      },
+      "stappen": {
+        "label": "Aantal dagen",
+        "uitleg": "Na hoeveel dagen kijk je? Kies tussen 3 en 40.",
+        "min": 3,
+        "max": 40,
+        "stap": 1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: welke van de drie instellingen heeft het grootste effect op het aantal algen na 12 dagen? Klik daarna door.",
+        "antwoord": "De groei: 10% hoger geeft 18,2% meer algen. Het maximum geeft 5,1% meer en het begin 4,3% meer."
+      },
+      {
+        "vraag": "Zet het aantal dagen op 5. Welke instelling telt nu het zwaarst?",
+        "antwoord": "Nog steeds de groei (+17,0%), maar nu telt het begin (+9,5%) meer dan het maximum (+0,4%). Vroeg in het proces is het maximum nog niet belangrijk."
+      },
+      {
+        "vraag": "Zet het aantal dagen op 30. Wat verandert er?",
+        "antwoord": "Nu telt alleen het maximum nog: +10,0%. Begin en groei geven +0,0%. De vijver zit dan vol en meer groei of een groter begin maakt niets uit."
+      },
+      {
+        "vraag": "Wat betekent dat voor welk getal je nauwkeurig moet meten?",
+        "antwoord": "Dat hangt af van wanneer je wilt weten hoeveel algen er zijn. Voor de eerste dagen is de groei het belangrijkst. Voor de lange termijn het maximum."
+      }
+    ],
+    "kern": "Gevoeligheid zegt hoeveel de uitkomst verandert als je één instelling een beetje verandert. Welke instelling het zwaarst telt, hangt af van het moment waarop je kijkt."
+  },
+  {
+    "component": "Band",
+    "slug": "een-band-van-uitkomsten",
+    "titel": "Een band van uitkomsten",
+    "intro": "Je weet de groei niet precies, alleen dat hij tussen 0,45 en 0,55 ligt. Met **Volgende** zie je het model voor de beste schatting (0,5), de laagste en de hoogste groei, en daarna de band ertussen.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel algen zijn er na 12 dagen met groei 0,5? En met 0,45 en 0,55?",
+        "antwoord": "656 met 0,5, 525 met 0,45 en 775 met 0,55."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Wat is het antwoord als je de groei niet precies weet?",
+        "antwoord": "Tussen 525 en 775 algen. Een band, geen getal."
+      },
+      {
+        "vraag": "De groei ligt tussen 0,45 en 0,55: dat is maar een klein stukje onzeker. Hoe breed is de band van uitkomsten?",
+        "antwoord": "250 algen breed (van 525 tot 775), bijna 40% van de beste schatting van 656. Een kleine onzekerheid in de groei geeft een flinke onzekerheid in de uitkomst."
+      }
+    ],
+    "kern": "Weet je een instelling niet precies, draai het model dan met de laagste en de hoogste waarde. Het antwoord is een bereik."
+  }
+]

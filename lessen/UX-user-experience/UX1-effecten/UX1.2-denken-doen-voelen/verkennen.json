@@ -1,0 +1,27 @@
+[
+  {
+    "component": "EffectKaarten",
+    "slug": "negen-reacties-op-een-melding",
+    "titel": "Negen reacties op één melding",
+    "intro": "De app Taaltik (verzonnen) stuurt Noor: je reeks van 12 dagen is bijna weg, nog 2 uur. Bovenaan staat steeds één reactie van Noor. Bedenk in welke van de drie groepen hij hoort, en klik dan op **Volgende**. Dan staat de kaart in zijn groep en komt de volgende.",
+    "opdrachten": [
+      { "vraag": "De eerste kaart is: Ik schrik even. In welke groep hoort hij? Waar kijk je naar?", "antwoord": "In de groep met gevoelens (groep 3). Het gaat om wat Noor voelt, niet om wat hij doet of denkt." },
+      { "vraag": "Kijk bij elke kaart naar het werkwoord in de zin (schrik, open, zie, snap, zet). Bij welke groep hoort welk soort werkwoord?", "antwoord": "Voelen: ik schrik, ik word gestrest, ik heb zin. Doen: ik open de app, ik doe een oefening, ik zet een wekker. Denken: ik zie dat er 2 uur bij staat, ik snap, ik onthoud." },
+      { "vraag": "Ga naar de laatste stap. Hoe heten de drie groepen, en hoeveel kaarten staan er in elke groep?", "antwoord": "Denken, Doen en Voelen, elk met 3 kaarten. Eén melding heeft dus effect op wat je denkt, wat je doet en wat je voelt." }
+    ],
+    "kern": "Een ontwerpkeuze heeft effect op drie dingen: wat je denkt, wat je doet en wat je voelt. Je kunt elke reactie in één van die drie groepen zetten."
+  },
+  {
+    "component": "EffectBanen",
+    "dia": 10,
+    "slug": "van-ontwerpkeuze-naar-denken-doen-voelen",
+    "titel": "Van ontwerpkeuze naar denken, doen en voelen",
+    "intro": "Bovenaan staat een ontwerpkeuze: een melding van Taaltik. Daaronder komen met **Volgende** de effecten, een voor een, elk met een soort: denken, doen of voelen. Elk effect volgt uit het vorige.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat denkt iemand bij de melding je reeks van 12 dagen is bijna weg? Klik dan op **Volgende**.", "antwoord": "Ik snap: speel ik niet, dan ben ik mijn reeks kwijt. Dat is een gedachte, het zit in je hoofd (denken)." },
+      { "vraag": "Ga door tot het eind. In welke volgorde komen denken, voelen en doen?", "antwoord": "Eerst denken, dan voelen (ik schrik en word gestrest), dan doen (ik open de app en doe één oefening) en dan weer voelen (opgelucht, de reeks is gered). Eén keuze zet een hele keten van effecten in gang." },
+      { "vraag": "Een camera kan alleen één van de drie soorten filmen. Welke, en waarom?", "antwoord": "Doen: je ziet iemand de app openen. Denken en voelen zitten in het hoofd en zie je niet." }
+    ],
+    "kern": "Een ontwerpkeuze zet een keten van effecten in gang: eerst denken, dan voelen, dan doen. Alleen wat je doet, kun je zien."
+  }
+]

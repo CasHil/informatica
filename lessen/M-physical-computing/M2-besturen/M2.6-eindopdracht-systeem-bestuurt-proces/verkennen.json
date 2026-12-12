@@ -1,0 +1,15 @@
+[
+  {
+    "component": "TweeDagen",
+    "slug": "dezelfde-besturing-twee-dagen",
+    "titel": "Dezelfde besturing, twee dagen",
+    "intro": "Een slagboom-besturing die steeds 2000 ms slaapt tussen twee blikken. Links zie je een oefendag met drie auto's, rechts een andere dag met vijf. Elke balk is de tijd die een auto wacht. De streep is de deadline van 3,5 seconde. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: haalt de besturing de deadline op dag 1? En op dag 2? Klik daarna op stap 1 en stap 2.", "antwoord": "Dag 1: ja, alle auto's wachten 3,0 s, 2,0 s en 2,5 s. Dag 2: nee. De laatste auto wacht 3,9 s, dat is te lang. Het is dezelfde besturing, maar een andere dag." },
+      { "vraag": "Waarom ging dag 1 wel goed?", "antwoord": "De auto's kwamen toevallig niet vlak na een blik. Een toets op één dag laat dus niet zien of de besturing altijd werkt." },
+      { "vraag": "Stap 3: nu is de sleep 1500 ms. Wat gebeurt er op beide dagen?", "antwoord": "Beide dagen halen de deadline. De langste wachttijd is nu 3,0 s op dag 1 en 2,4 s op dag 2." },
+      { "vraag": "Waarom is dat niet toevallig? Reken het na.", "antwoord": "De boom heeft 2000 ms nodig. Met een sleep van 1500 wacht een auto in het slechtste geval 1500 plus 2000 is 3500 ms, en dat past precies. Met een sleep van 2000 is het slechtste geval 4000, en dat past niet." }
+    ],
+    "kern": "Een besturing is robuust als hij de eis op elke dag haalt, niet alleen op de dag dat je hem test. Reken daarom met het slechtste geval."
+  }
+]

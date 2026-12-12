@@ -1,0 +1,41 @@
+[
+  {
+    "component": "TelDuo",
+    "slug": "handdrukken-en-teams",
+    "titel": "Handdrukken en teams tellen",
+    "intro": "Links schudt in een groep van n spelers iedereen elkaar de hand. Elke lijn is één handdruk. Rechts maak je teams van 0 tot en met n spelers. Elk vierkantje is één team. Klik op **Volgende** om er een speler bij te zetten.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: er komt een speler bij, van n = 4 naar n = 5. Hoeveel handdrukken en hoeveel teams zijn het dan? Klik daarna.", "antwoord": "10 handdrukken (van 6) en 32 teams (van 16). Het aantal teams is precies twee keer zo groot geworden." },
+      { "vraag": "Kijk naar het aantal teams bij n = 2, 3, 4, 5, 6 en 7. Wat gebeurt er bij elke speler erbij?", "antwoord": "4, 8, 16, 32, 64, 128: telkens twee keer zoveel. Dat is 2 tot de macht n, dus 2ⁿ." },
+      { "vraag": "Kijk nu naar de handdrukken. Hoeveel komen er erbij als je van n = 6 naar n = 7 gaat? En van n = 2 naar n = 3?", "antwoord": "Van 15 naar 21, dus 6 erbij. Van 1 naar 3, dus 2 erbij. Er komen steeds iets meer bij, maar het aantal groeit veel rustiger dan het aantal teams." },
+      { "vraag": "Bij n = 7 zijn het 21 handdrukken en 128 teams. Wie loopt straks het verst uit, denk je? Leg uit waarom.", "antwoord": "De teams. Elke nieuwe speler verdubbelt het aantal teams, want hij is er wel of niet bij. Het aantal handdrukken groeit maar met een paar erbij." }
+    ],
+    "kern": "Bij handdrukken groeit het werk rustig. Bij teams verdubbelt het bij elke speler erbij, en dat heet exponentiële groei."
+  },
+  {
+    "component": "Proefjes",
+    "slug": "twee-proefjes-op-vier-algoritmen",
+    "titel": "Twee proefjes: verdubbelen en één erbij",
+    "intro": "Vier algoritmen, A tot en met D, doen elk een ander aantal stappen bij n = 10. Je doet twee proefjes: n wordt twee keer zo groot, en n wordt maar één groter. Klik op **Volgende** en kijk met welke factor het werk groeit.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: bij welk algoritme gaat het aantal stappen het hardst omhoog als n verdubbelt van 10 naar 20? Klik daarna.", "antwoord": "Bij D. A wordt 2 keer zo groot, B 4 keer, C 8 keer, maar D wordt 1024 keer zo groot." },
+      { "vraag": "Verdubbel n nog een keer, van 20 naar 40. Welke factor krijg je bij A, B, C en D? Wat valt op?", "antwoord": "A × 2, B × 4, C × 8, D × 1 048 576. Bij A, B en C is de factor elke keer hetzelfde. Bij D wordt de factor zelf steeds groter." },
+      { "vraag": "Maak nu het andere proefje: n gaat van 10 naar 11. Wat is de factor bij A, B, C en D?", "antwoord": "A × 1,1, B × 1,21, C × 1,331 en D × 2. Bij D is één extra n genoeg om het werk te verdubbelen." },
+      { "vraag": "Klik op de laatste stap. Welke algoritmen heten polynomiaal en welke exponentieel? Waaraan zie je dat in de factoren?", "antwoord": "A, B en C zijn polynomiaal: bij verdubbelen komt er steeds dezelfde vaste factor uit (2, 4 of 8). D is exponentieel: één n erbij geeft al × 2 en verdubbelen geeft een gigantische factor." }
+    ],
+    "kern": "Bij polynomiale groei geeft verdubbelen van n een vaste factor. Bij exponentiële groei geeft al één n erbij een vaste factor, en dan loopt het werk snel uit de hand."
+  },
+  {
+    "component": "Tijdmuur",
+    "slug": "de-tijdmuur",
+    "titel": "Wanneer duurt het te lang?",
+    "intro": "Een computer doet 1 miljard stappen per seconde. De balken laten zien hoe lang n², n³ en 2ⁿ dan duren. Elk streepje op de tijdlijn is tien keer zoveel tijd. De gele lijn is één dag: alles wat korter duurt, is **haalbaar**. Klik op **Volgende** voor een grotere n.",
+    "opdrachten": [
+      { "vraag": "Bij n = 10 zie je drie hele korte balken. Klik door tot n = 30. Welke balk is nu opeens veel langer dan de rest?", "antwoord": "Die van 2ⁿ: ongeveer 1,1 seconde. n² en n³ blijven onder een milliseconde." },
+      { "vraag": "Klik door naar n = 50. Duurt 2ⁿ nu nog korter dan een dag? Hoe lang duurt het bij n = 40?", "antwoord": "Bij n = 50 duurt het ongeveer 13 dagen: te lang voor een dag. Bij n = 40 was het ongeveer 18 minuten. Ergens tussen n = 40 en n = 50 gaat 2ⁿ door de dag-grens." },
+      { "vraag": "Ga door naar n = 100. Hoe lang duurt n³, en hoe lang 2ⁿ?", "antwoord": "n³ duurt ongeveer 1 milliseconde. 2ⁿ duurt ongeveer 2900 keer de leeftijd van het heelal." },
+      { "vraag": "Stel dat je een computer koopt die 1000 keer zo snel is. Redt 2ⁿ het dan wel bij n = 100? Waarom (niet)?", "antwoord": "Nee. Je deelt de tijd maar door 1000, en dan duurt het nog steeds ongeveer 3 keer de leeftijd van het heelal. Bij exponentiële groei helpt een snellere computer weinig." }
+    ],
+    "kern": "Een algoritme is haalbaar als het binnen een dag klaar is. Polynomiale algoritmen blijven haalbaar bij grote n. Exponentiële algoritmen vallen na een paar tientallen n door de grens."
+  }
+]

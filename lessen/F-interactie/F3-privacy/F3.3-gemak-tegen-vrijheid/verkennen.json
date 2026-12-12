@@ -1,0 +1,16 @@
+[
+  {
+    "component": "Trap",
+    "slug": "de-slimme-deur-trede-voor-trede",
+    "titel": "De slimme deur: wat win je en wat lever je in?",
+    "intro": "Een verzonnen school, het Lindehof, voert een slimme deur in, in vijf treden. Bij elke stap met **Volgende** komt er een trede bij: wat de school wint en wat jij als leerling inlevert. Bedenk bij elke trede of jij nog meedoet.",
+    "opdrachten": [
+      { "vraag": "Begin bij trede 1. Wat wint de school, en wat lever jij in?", "antwoord": "De school wint bewijs bij een incident. Jij levert in dat je wordt gefilmd. De beelden zijn na 24 uur gewist." },
+      { "vraag": "Klik door naar trede 2. Wat is gemakkelijker geworden, en wat staat er nu bij jou in een bestand?", "antwoord": "Je hebt geen pasje meer nodig, want de deur gaat vanzelf open. Maar je gezicht staat nu in een bestand." },
+      { "vraag": "Bij welke trede stop jij, en waarom? Klik door tot trede 5 en kijk naar wat je inlevert.", "antwoord": "Dat is jouw keuze, er is geen goed of fout. Let erop dat elke trede iets inlevert dat de vorige nog niet vroeg: eerst filmen, dan herkennen, dan je minuten tellen, dan volgen en dan je gevoel beoordelen." },
+      { "vraag": "Trede 5 leest je gezicht: gestrest of verveeld? Wat wint de school, en wat levert de leerling in?", "antwoord": "De school wint hulp voor wie het zwaar heeft. De leerling levert in dat anderen oordelen over zijn gevoel." },
+      { "vraag": "Kleine stappen lijken onschuldig. Wat valt je op aan de reeks als geheel?", "antwoord": "Elke trede lijkt klein, maar samen worden ze veel. Wie bij trede 1 meedoet, staat een stap dichter bij trede 5." }
+    ],
+    "kern": "Gemak en veiligheid kosten vrijheid, stap voor stap. Elke trede lijkt klein, maar wie ze achter elkaar neemt, levert veel in."
+  }
+]

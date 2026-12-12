@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Ronden",
+    "dia": 7,
+    "slug": "een-keer-sturen-zonder-bevestiging",
+    "titel": "Eén keer sturen, nooit bevestigen",
+    "intro": "Een bericht van zes woorden gaat over een slecht kanaal. Links de zender, rechts de ontvanger, in het midden het kanaal. Klik op **Volgende**: de zender stuurt één keer. Wat kwijtraakt, is geel en doorgestreept.",
+    "opdrachten": [
+      { "vraag": "Welke woorden zijn kwijt, en weet de zender dat?", "antwoord": "Woord 1 en 4. De zender weet het niet: er komt geen enkel bericht terug." },
+      { "vraag": "Wat gebeurt er in ronde 2 en daarna?", "antwoord": "Niets. Het bericht blijft onvolledig, ook na honderd rondes. Zonder bevestiging weet niemand dat er iets mist." },
+      { "vraag": "Wat zou de ontvanger nodig hebben om te laten merken dat hij iets mist?", "antwoord": "Een bevestiging per woord, zodat de zender ziet welke woorden zijn aangekomen en welke niet." }
+    ],
+    "kern": "Eén keer sturen zonder bevestiging is niet betrouwbaar: wat kwijtraakt, komt nooit meer aan."
+  },
+  {
+    "component": "Ronden",
+    "dia": 10,
+    "slug": "bevestigen-en-opnieuw-sturen",
+    "titel": "Bevestigen en alleen opnieuw sturen wat mist",
+    "intro": "Dezelfde zes woorden, maar nu bevestigt de ontvanger elk woord dat aankomt en stuurt de zender alleen opnieuw wat nog niet bevestigd is. Klik op **Volgende**: elke klik is een halve ronde (eerst stuurt de zender, dan antwoordt de ontvanger).",
+    "opdrachten": [
+      { "vraag": "Na ronde 1: welke woorden zijn bevestigd, en welke gaan opnieuw?", "antwoord": "Bevestigd zijn 0, 2 en 5. Opnieuw gaan 1, 3 en 4. Woord 3 was wel aangekomen, maar de bevestiging ervan raakte kwijt." },
+      { "vraag": "Ontvanger en zender zijn het eens zodra de ontvanger alle zes woorden heeft. In welke ronde is dat, en is de zender dan al klaar?", "antwoord": "In ronde 3 heeft de ontvanger alle woorden (het woord 'Ontvanger: compleet' verschijnt). Maar de zender merkt het nog niet: de bevestiging van woord 4 raakte kwijt, dus hij stuurt in ronde 4 woord 4 nog eens." },
+      { "vraag": "Tel alle pijltjes heen en terug over alle halve rondes. Hoeveel berichten zijn er in totaal verstuurd, en hoeveel raakten er kwijt?", "antwoord": "In totaal 19 berichten (11 heen en 8 terug), waarvan er 5 kwijtraakten. Voor een tekst van 6 woorden is dat veel: betrouwbaarheid kost extra berichten." }
+    ],
+    "kern": "Met bevestigingen en alleen opnieuw sturen wat mist, komt het bericht uiteindelijk compleet aan. Het kost wel extra berichten."
+  }
+]

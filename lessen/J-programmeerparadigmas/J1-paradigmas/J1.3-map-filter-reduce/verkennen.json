@@ -1,0 +1,54 @@
+[
+  {
+    "component": "BandSpoor",
+    "dia": 10,
+    "slug": "map-een-lopende-band",
+    "titel": "map: elk element door dezelfde functie",
+    "intro": "Bovenaan staan de elementen van een lijst. Elk element gaat één voor één door de functie `dubbel` in het midden. Onderaan komt de uitkomst. Klik op **Volgende** om het volgende element door de band te sturen. Je kunt ook je eigen lijst invullen.",
+    "stappenMax": 8,
+    "instellingen": {
+      "items": { "label": "De lijst", "uitleg": "Hoogstens acht getallen, gescheiden door komma's.", "max": 8 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst de uitvoer voor 3, 5, 2, 7 en klik daarna tot het eind. Wat is de uitvoer?", "antwoord": "6, 10, 4, 14. Elk element wordt verdubbeld, in dezelfde volgorde." },
+      { "vraag": "Hoeveel elementen komen erin en hoeveel komen eruit?", "antwoord": "Vier erin, vier eruit. Map geeft altijd een lijst even lang als de invoer." },
+      { "vraag": "Probeer een eigen lijst, bijvoorbeeld 1, 2, 3. Wat komt eruit, en wat doet de functie met elk element?", "antwoord": "2, 4, 6. De functie doet met elk element hetzelfde: maal 2. Alleen de elementen verschillen." }
+    ],
+    "kern": "map stuurt elk element door dezelfde functie en geeft de uitkomsten in een nieuwe lijst. De lijst is even lang als de invoer."
+  },
+  {
+    "component": "BandSpoor",
+    "dia": 11,
+    "slug": "filter-wat-blijft-over",
+    "titel": "filter: wat blijft over?",
+    "intro": "De functie `even` geeft **True** of **False** terug. Een element met True gaat door naar de uitvoer, een element met False valt af. Klik op **Volgende** en kijk welke elementen afvallen. Je kunt ook je eigen lijst invullen.",
+    "stappenMax": 8,
+    "instellingen": {
+      "items": { "label": "De lijst", "uitleg": "Hoogstens acht getallen, gescheiden door komma's.", "max": 8 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst de uitvoer voor 4, 7, 10, 3, 6. Klik dan tot het eind.", "antwoord": "4, 10, 6. De getallen 7 en 3 zijn oneven en vallen af." },
+      { "vraag": "Is de uitvoer even lang als de invoer? Waarom (niet)?", "antwoord": "Nee: 5 erin, 3 eruit. Filter houdt alleen de elementen waarvoor de functie True geeft." },
+      { "vraag": "Vul een lijst met alleen oneven getallen in, bijvoorbeeld 1, 3, 5. Wat komt eruit?", "antwoord": "Niets: een lege lijst. Elk element geeft False en valt af." }
+    ],
+    "kern": "filter houdt alleen de elementen over waarvoor de functie True geeft. De uitvoer is even lang of korter dan de invoer, en de volgorde blijft hetzelfde."
+  },
+  {
+    "component": "BandSpoor",
+    "dia": 13,
+    "slug": "reduce-alles-tot-een-waarde",
+    "titel": "reduce: een lijst tot één waarde",
+    "intro": "Nu loopt er geen uitvoerrij, maar een **stand**. Elk element gaat samen met de stand door de functie `plus`, en de uitkomst is de nieuwe stand. De stand begint bij een startwaarde. Klik op **Volgende** en kijk hoe de stand groeit.",
+    "stappenMax": 8,
+    "instellingen": {
+      "items": { "label": "De lijst", "uitleg": "Hoogstens acht getallen, gescheiden door komma's.", "max": 8 },
+      "start": { "label": "Startwaarde", "uitleg": "De stand voordat het eerste element erbij komt.", "min": -100, "max": 100, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel de stand na elk element voor 3, 5, 2, 4 met start 0. Klik dan door.", "antwoord": "3, 8, 10, 14. Elke keer komt het volgende getal erbij, de eindstand is 14." },
+      { "vraag": "Zet de startwaarde op 10. Wat wordt de eindstand?", "antwoord": "24. Alles verschuift met 10, want de stand begint bij 10 in plaats van bij 0." },
+      { "vraag": "Waarom is 0 een slimme startwaarde voor optellen?", "antwoord": "0 plus een getal verandert dat getal niet. Met 0 telt reduce precies de elementen bij elkaar op." }
+    ],
+    "kern": "reduce neemt de elementen één voor één en combineert ze met de stand tot één waarde. De startwaarde bepaalt waar de stand begint."
+  }
+]

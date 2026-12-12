@@ -1,0 +1,16 @@
+[
+  {
+    "component": "Meerderheid",
+    "dia": 10,
+    "slug": "meerderheid-van-drie",
+    "titel": "De meerderheid van drie, rij voor rij",
+    "intro": "Deze schakeling geeft 1 als minstens twee van de drie ingangen **A**, **B** en **C** 1 zijn. Klik op **Volgende**: elke klik zet de ingangen op de volgende rij van de tabel. Geel is 1, groen is 0. Kijk welke poorten geel worden.",
+    "opdrachten": [
+      { "vraag": "Kijk bij A = 0, B = 1 en C = 1 (klik 4). Welke AND-poort geeft 1, en waarom is de uitgang 1?", "antwoord": "De AND met B en C. Zo komt er een 1 de OR's in en de uitgang wordt 1. Twee van de drie ingangen zijn 1." },
+      { "vraag": "Klik door alle rijen. In welke rijen is de uitgang 1, en wat hebben die rijen gemeen?", "antwoord": "In 011, 101, 110 en 111: allemaal rijen met minstens twee enen. In rij 000, 001, 010 en 100 is hooguit één ingang 1." },
+      { "vraag": "Hoeveel AND-poorten geven 1 bij 1 1 1? En bij 1 1 0?", "antwoord": "Bij 111 alle drie. Bij 110 alleen de AND met A en B." },
+      { "vraag": "Hoeveel poorten telt de schakeling, en hoeveel poorten komen er achter elkaar langs op de langste route?", "antwoord": "Vijf poorten: drie AND en twee OR. Op de langste route zijn het er drie: een AND en daarna twee OR's." }
+    ],
+    "kern": "Een schakeling test je met alle rijen van de tabel. De meerderheid van drie geeft 1 zodra minstens één AND een 1 geeft."
+  }
+]

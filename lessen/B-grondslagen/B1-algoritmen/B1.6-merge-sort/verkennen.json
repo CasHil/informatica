@@ -1,0 +1,32 @@
+[
+  {
+    "component": "Samenvoegen",
+    "slug": "twee-gesorteerde-rijen-samenvoegen",
+    "titel": "Twee gesorteerde rijen samenvoegen",
+    "intro": "Je ziet twee rijen die allebei al gesorteerd zijn, en een lege **uitkomst**. De wijzers **i** en **j** wijzen naar het eerste getal dat nog niet is gebruikt. Elke stap vergelijkt die twee getallen en zet de kleinste achter in de uitkomst. Ga met **Volgende** door de stappen en kijk naar de teller onderaan.",
+    "stappenMax": 12,
+    "instellingen": {
+      "links": { "label": "De linkerrij", "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 6).", "max": 6 },
+      "rechts": { "label": "De rechterrij", "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 6).", "max": 6 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop het voorbeeld door. Hoeveel vergelijkingen heb je nodig voor 8 getallen, en wat gebeurt er in de laatste stap?", "antwoord": "7 vergelijkingen. In de laatste stap is de rechterrij op: het getal 20 dat in de linkerrij overblijft, gaat zonder vergelijken achter in de uitkomst." },
+      { "vraag": "Zet links op 1, 2, 3, 4 en rechts op 5, 6, 7, 8. Voorspel eerst het aantal vergelijkingen. Klik het daarna na.", "antwoord": "Maar 4. Elk getal links is kleiner dan 5 en wordt één keer vergeleken. Dan is links op, en de hele rechterrij gaat er zonder vergelijken achter." },
+      { "vraag": "Zet links op 1, 3, 5, 7 en rechts op 2, 4, 6, 8. Hoeveel vergelijkingen nu, en waarom is dit het meeste?", "antwoord": "7. De getallen wisselen elkaar af, dus beide rijen blijven tot het laatste moment in het spel. Bij 8 getallen kan het nooit meer dan 7 zijn: na elke vergelijking staat er één getal in de uitkomst, en het laatste getal gaat vanzelf." },
+      { "vraag": "Zet links op 5, 1 en rechts op 2, 3. Dat is een linkerrij die niet gesorteerd is. Wat komt er uit?", "antwoord": "2, 3, 5, 1: niet gesorteerd. Samenvoegen werkt alleen als allebei de rijen al van klein naar groot staan." }
+    ],
+    "kern": "Twee gesorteerde rijen voeg je samen door steeds de twee voorste getallen te vergelijken en de kleinste achter te zetten. Dat kost hoogstens één vergelijking minder dan het aantal getallen."
+  },
+  {
+    "component": "MergeBoom",
+    "slug": "merge-sort-splitsen-en-samenvoegen",
+    "titel": "Merge sort: eerst knippen, dan samenvoegen",
+    "intro": "Bovenaan staat een rij van acht getallen door elkaar. Eerst knip je de rij steeds in tweeën tot er losse kaarten zijn. Daarna voeg je ze samen tot gesorteerde rijtjes, steeds twee tegelijk. Rechts zie je de gedachte bij elke stap en hoeveel vergelijkingen je al hebt gedaan. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Hoe vaak moet je knippen voordat er alleen losse kaarten zijn, en waarom hoef je daarna niet meer te sorteren?", "antwoord": "Drie keer: van 8 naar 4, naar 2, naar 1. Een rijtje van één kaart is altijd gesorteerd." },
+      { "vraag": "Kijk naar het samenvoegen van de acht losse kaarten tot vier paren. Hoeveel vergelijkingen kost dat, en hoeveel in de laatste samenvoeging?", "antwoord": "Eerst 4 vergelijkingen: één per paar. De laatste samenvoeging van twee rijtjes van vier kost er 7. Samen heb je er na alle samenvoegingen 17." },
+      { "vraag": "Selection sort had voor dezelfde 8 getallen 28 vergelijkingen nodig. Wat levert merge sort op, en waar komt dat vandaan?", "antwoord": "17 in plaats van 28. Samenvoegen van twee gesorteerde rijen is goedkoop: je kijkt alleen naar de twee voorste getallen. Bij selection sort moet elke ronde de hele rest bekeken worden." }
+    ],
+    "kern": "Merge sort knipt de rij in stukken tot er losse kaarten zijn en voegt ze dan samen tot steeds langere gesorteerde rijen. Samenvoegen is goedkoop, dus het totaal is veel minder dan bij selection sort."
+  }
+]

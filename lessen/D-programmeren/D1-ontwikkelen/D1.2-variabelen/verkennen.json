@@ -1,0 +1,53 @@
+[
+  {
+    "component": "CodeSpoor",
+    "dia": 8,
+    "slug": "een-vakje-met-een-naam",
+    "titel": "Een variabele is een vakje met een naam",
+    "intro": "Links staat het programma, rechts het geheugen: elke variabele is een vakje met een naam erop. Met **Volgende** voert de computer één regel uit. Kijk bij elke stap wat er in het vakje gebeurt.",
+    "opdrachten": [
+      { "vraag": "Wat zit er na regel 3 in het vakje `score`? En waar is de 10 gebleven?", "antwoord": "Er zit 25 in. De 10 is weg: een vakje bewaart maar één waarde, een nieuwe waarde overschrijft de oude." },
+      { "vraag": "Regel 2 en regel 4 zijn allebei `print(score)`. Waarom komt er toch twee keer iets anders op het scherm?", "antwoord": "`print(score)` kijkt in het vakje op het moment dat de regel draait. Eerst zit er 10 in, later 25. De uitvoer is dus 10 en daarna 25." },
+      { "vraag": "Waarom staan er in `print(score)` geen aanhalingstekens?", "antwoord": "`score` is de naam van een vakje. Met aanhalingstekens zou je het woord score zelf laten zien, zonder in het vakje te kijken." }
+    ],
+    "kern": "Een variabele is een vakje met een naam. Er past één waarde in: stop je er een nieuwe in, dan is de oude weg."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 9,
+    "slug": "b-is-a-kopieert",
+    "titel": "Wat doet b = a?",
+    "intro": "Hier staan twee variabelen, `a` en `b`. Met **Volgende** voert de computer één regel uit. Let op wat er met `b` gebeurt als `a` later verandert.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst wat `print(a, b)` laat zien. Loop daarna alle stappen door.", "antwoord": "`7 5`. Regel 2 kopieert de 5 uit `a` naar het nieuwe vakje `b`. Daarna verandert alleen `a` naar 7." },
+      { "vraag": "Is `b` na regel 2 een andere naam voor hetzelfde vakje als `a`, of een eigen vakje? Hoe zie je dat?", "antwoord": "Een eigen vakje. Na regel 3 zit er 7 in `a` en nog steeds 5 in `b`." },
+      { "vraag": "In welke volgorde voert de computer regel 2 uit: eerst links of eerst rechts van het `=`?", "antwoord": "Eerst rechts: kijk wat er in `a` zit (5). Daarna links: stop die waarde in het vakje `b`." }
+    ],
+    "kern": "Bij `b = a` kijkt de computer eerst rechts en kopieert de waarde naar `b`. Verandert `a` daarna, dan blijft `b` zoals het was."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 11,
+    "slug": "punten-wordt-punten-plus-1",
+    "titel": "Wat betekent punten = punten + 1?",
+    "intro": "Een regel als `punten = punten + 1` ziet er raar uit, want links en rechts staat dezelfde naam. Loop het programma met **Volgende** regel voor regel door en kijk wat er in het vakje gebeurt.",
+    "opdrachten": [
+      { "vraag": "Wat staat er in het vakje `punten` vóór regel 2, en wat erna?", "antwoord": "Vóór: 10. Erna: 11. Eerst rekent de computer rechts uit (10 + 1 = 11), dan stopt hij die 11 in het vakje links." },
+      { "vraag": "Is `punten = punten + 1` een klopt-nooit-vergelijking zoals in de wiskunde? Leg uit.", "antwoord": "Nee. In Python is `=` een opdracht en betekent het ‘wordt’: neem wat er rechts uitkomt en bewaar het in het vakje links. Het is geen bewering dat links en rechts gelijk zijn." },
+      { "vraag": "Wat laat `print(punten)` zien?", "antwoord": "`11`." }
+    ],
+    "kern": "Het teken `=` betekent ‘wordt’. De computer rekent eerst de rechterkant uit en bewaart de uitkomst in het vakje links."
+  },
+  {
+    "component": "Wissel",
+    "slug": "a-en-b-omwisselen",
+    "titel": "Kun je a en b omwisselen?",
+    "intro": "Er staan twee variabelen: `a` is 3 en `b` is 8. Jij wilt dat `a` 8 wordt en `b` 3. Je mag alleen regels van de vorm `naam = naam` toevoegen, met hoogstens vier regels. Rechts zie je na elke regel wat er in het geheugen zit.",
+    "opdrachten": [
+      { "vraag": "Probeer eerst `a = b`. Wat zit er daarna in `a` en in `b`? Waar is de 3 gebleven?", "antwoord": "Allebei 8. De 3 staat in geen enkel vakje meer: ze is overschreven en niet terug te halen." },
+      { "vraag": "Klik op **Stap terug** of **Opnieuw** en zoek een volgorde die wel lukt. Hoeveel regels heb je nodig?", "antwoord": "Drie regels, met het extra vakje `hulp`: `hulp = a`, dan `a = b`, dan `b = hulp`. Eerst de 3 veiligstellen, dan pas overschrijven." },
+      { "vraag": "Kan het met twee regels, zonder `hulp`?", "antwoord": "Nee. Een vakje bewaart één waarde, dus zodra je `a` of `b` overschrijft, ben je een waarde kwijt. Er is een derde vakje nodig." }
+    ],
+    "kern": "Een nieuwe waarde overschrijft de oude. Wil je twee variabelen omwisselen, dan moet je eerst één waarde in een extra vakje veiligstellen."
+  }
+]

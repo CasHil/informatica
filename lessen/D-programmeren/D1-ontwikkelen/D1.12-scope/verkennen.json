@@ -1,0 +1,41 @@
+[
+  {
+    "component": "GeheugenSpoor",
+    "dia": 8,
+    "slug": "elke-aanroep-een-eigen-kader",
+    "titel": "Bij elke aanroep komt er een tijdelijk kader",
+    "intro": "Er zijn nu twee soorten geheugen: de vakjes van het hoofdprogramma en, bij elke aanroep, een tijdelijk kader met eigen vakjes. Klik op **Volgende** en kijk wanneer het kader verschijnt en wanneer het weer weg is.",
+    "opdrachten": [
+      { "vraag": "In het hoofdprogramma staat `leeftijd = 15` en in de functie `leeftijd = 16`. Is dat hetzelfde vakje? Hoe zie je dat?", "antwoord": "Nee, het zijn twee vakjes met dezelfde naam. In het kader van de functie zit 16, in het hoofdprogramma blijft 15." },
+      { "vraag": "Wat laten de twee `print`-regels zien?", "antwoord": "`Binnen: 16` en `Buiten: 15`. De functie kijkt in zijn eigen kader, het hoofdprogramma in zijn eigen vakjes." },
+      { "vraag": "Wat gebeurt er met het vakje `leeftijd` uit de functie als de functie klaar is?", "antwoord": "Het kader verdwijnt met alles wat erin zat. Een variabele die je in een functie maakt, bestaat daarbuiten niet." }
+    ],
+    "kern": "Een variabele die je in een functie maakt, bestaat alleen zolang de functie draait. Het kader verdwijnt daarna, en het hoofdprogramma merkt er niets van."
+  },
+  {
+    "component": "GeheugenSpoor",
+    "dia": 10,
+    "slug": "erin-met-parameter-eruit-met-return",
+    "titel": "Erin via de parameter, eruit via return",
+    "intro": "De functie `verhoog` krijgt `score` mee en geeft een nieuwe waarde terug. Klik op **Volgende** en kijk wat er in `score` en wat er in `x` zit, en wanneer.",
+    "opdrachten": [
+      { "vraag": "De functie doet `x = x + 1`. Wat zit er daarna in `score`, nog vóórdat de functie klaar is?", "antwoord": "Nog steeds 10. In de parameter `x` komt een kopie van de waarde, niet het vakje `score` zelf. Alleen `x` in het kader verandert naar 11." },
+      { "vraag": "Hoe komt de 11 dan toch in `score`?", "antwoord": "Via `return`. De 11 komt terug op de plek van de aanroep, en pas dan, links van het `=`, gaat hij in het vakje `score`." },
+      { "vraag": "Wat gebeurt er met `score` als je `score = verhoog(score)` vervangt door alleen `verhoog(score)`?", "antwoord": "`score` blijft 10. De functie geeft 11 terug, maar die waarde wordt nergens in een vakje bewaard." }
+    ],
+    "kern": "Een functie krijgt alleen een kopie van de waarde mee en kan een vakje buiten zichzelf niet aanpassen. Wat eruit moet, geef je terug met `return` en bewaar je zelf."
+  },
+  {
+    "component": "GeheugenSpoor",
+    "dia": 17,
+    "slug": "een-functie-roept-een-functie-aan",
+    "titel": "Een functie die een andere functie aanroept",
+    "intro": "Dit is een verdiepende visualisatie. Hier roept de ene functie de andere aan, dus er liggen twee kaders op elkaar. Klik op **Volgende** en kijk welke `x` bij welk kader hoort.",
+    "opdrachten": [
+      { "vraag": "Er zijn twee functies met allebei een parameter `x`. Is dat dezelfde `x`? Kijk naar stap 7 en 8.", "antwoord": "Nee, het zijn twee vakjes in twee kaders. De bovenste `x` wordt 11, de `x` eronder blijft 10." },
+      { "vraag": "In welke volgorde verdwijnen de kaders?", "antwoord": "Eerst het bovenste (van `plus_een`), dan het onderste (van `dubbel_plus_een`). Het laatst aangeroepen kader verdwijnt als eerste." },
+      { "vraag": "Wat laat het programma zien, en hoe komt de 11 daar?", "antwoord": "`11`. Eerst wordt 5 verdubbeld tot 10, dan telt `plus_een` er 1 bij op. Beide functies geven de 11 door met `return`." }
+    ],
+    "kern": "Elke aanroep krijgt een eigen kader, ook als de ene functie in de andere wordt aangeroepen. Kaders gaan in omgekeerde volgorde weer weg: het laatste kader eerst."
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "component": "Oversteek",
+    "slug": "het-voetgangerslicht-en-de-knop",
+    "titel": "Waarom doet de knop soms niets?",
+    "intro": "Een voetgangerslicht met één knop. Links zie je de lichten voor de auto en de voetganger, rechts een lijst van wat er gebeurd is. Elke stap is één gebeurtenis: een druk op de knop of tijd die voorbij is. Ga met **Volgende** door de stappen en kijk wat de lichten doen.",
+    "instellingen": {
+      "toonToestand": { "label": "Laat de naam van de toestand zien", "uitleg": "Zet aan om onder de lichten te zien in welke toestand het systeem zit." }
+    },
+    "opdrachten": [
+      { "vraag": "Ga naar stap 3 (de knop wordt ingedrukt op 7 seconden). Voorspel eerst wat er gebeurt, klik daarna.", "antwoord": "Er gebeurt niets: de lichten blijven zoals ze zijn. De voetganger heeft al groen, dus de knop heeft geen werk meer." },
+      { "vraag": "Vergelijk de lichten bij stap 5 (11 seconden) en stap 7 (15 seconden). Wat valt je op, en wat doet de knop?", "antwoord": "De lichten zijn bij allebei hetzelfde: auto groen, voetganger rood. Bij 11 seconden doet de knop niets, bij 15 seconden wordt het oranje. Het systeem moet dus iets onthouden wat je niet ziet." },
+      { "vraag": "Zet **Laat de naam van de toestand zien** aan en loop de stappen opnieuw door. Wat is het verschil tussen stap 5 en stap 7?", "antwoord": "Bij stap 5 zit het systeem in de toestand \"herstel\" en bij stap 7 in \"groen\". Allebei zijn de lichten groen voor de auto, maar het systeem weet dat het net herstelt. Daarom doet de knop in \"herstel\" niets." },
+      { "vraag": "Wat gebeurt er in stap 6, na 4 seconden zonder knop?", "antwoord": "Er is niets te zien aan de lichten, maar het systeem gaat van \"herstel\" terug naar \"groen\". Dat is een verandering die je alleen ziet als je de toestand kent." }
+    ],
+    "kern": "Hetzelfde beeld kan bij verschillende toestanden horen. Wat een knop doet hangt niet alleen af van wat je ziet, maar ook van de toestand waarin het systeem zit."
+  },
+  {
+    "component": "Diagram",
+    "slug": "toestanden-acties-en-gebeurtenissen",
+    "titel": "Het toestandsdiagram van het voetgangerslicht",
+    "intro": "Hier zie je het voetgangerslicht als diagram. Ga met **Volgende** door de stappen: eerst komen de toestanden (cirkels), dan wat het systeem er doet, dan de pijlen met de gebeurtenissen, en het beginpijltje.",
+    "opdrachten": [
+      { "vraag": "Wat zijn de vier toestanden? Welke twee hebben dezelfde actie?", "antwoord": "Groen, oranje, oversteken en herstel. \"Groen\" en \"herstel\" doen allebei hetzelfde: auto groen. Toch zijn het twee toestanden, want in herstel doet de knop niets." },
+      { "vraag": "Kijk naar de pijlen. Welke gebeurtenis hoort bij elke pijl?", "antwoord": "Groen naar oranje: de knop. Oranje naar oversteken: na 2 seconden. Oversteken naar herstel: na 5 seconden. Herstel naar groen: na 4 seconden. Alleen in groen is er een pijl voor de knop." },
+      { "vraag": "Ga naar de laatste stap. Wat betekent het dat er bij \"oversteken\" geen pijl voor de knop staat?", "antwoord": "Dan doet de knop in die toestand niets: het systeem blijft waar het is." },
+      { "vraag": "Waar begint het systeem, en hoe zie je dat?", "antwoord": "In \"groen\". Het beginpijltje komt van buiten het diagram en wijst naar die cirkel." }
+    ],
+    "kern": "In een toestandsdiagram staan toestanden (wat het systeem doet), pijlen (wat er moet gebeuren om te veranderen) en een beginpijltje. Staat er voor een gebeurtenis geen pijl, dan doet die gebeurtenis niets."
+  }
+]

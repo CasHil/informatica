@@ -1,0 +1,27 @@
+[
+  {
+    "component": "Proefrit",
+    "slug": "wat-telt-mee-in-het-systeem",
+    "titel": "Wat telt mee in een verborgen regel?",
+    "intro": "Een gemeente (verzonnen) gebruikt een systeem om aanvragen voor kamerhuursubsidie te controleren. Je vult een aanvraag in met de knoppen en klikt op **Beoordeel deze aanvraag**. Als **Burger** zie je alleen de uitkomst. Als **Onderzoeker** zie je ook de score.",
+    "opdrachten": [
+      {
+        "vraag": "Speel eerst als **Burger**. Probeer een aantal aanvragen en raad welke kenmerken meetellen. Zet daarna **Onderzoeker** aan en kijk of je gelijk had.",
+        "antwoord": "Alle vier tellen mee: elke verhuizing 10 punten, wisselend inkomen 20, wijk Zuid 25 en eerder een fout verbeterd 15. Vanaf 50 punten volgt een extra controle."
+      },
+      {
+        "vraag": "Kies als **Onderzoeker** wijk Zuid en wisselend inkomen, met 0 verhuizingen. Wat is de score? Voeg daarna één verhuizing toe.",
+        "antwoord": "45 punten: geen controle. Met één verhuizing erbij 55 punten: wel een extra controle. Eén klein verschil beslist."
+      },
+      {
+        "vraag": "Twee mensen hebben dezelfde aanvraag, maar de één woont in Zuid en de ander in Noord. Hoeveel punten verschilt dat?",
+        "antwoord": "25 punten. Dat kan beslissen of iemand extra gecontroleerd wordt, alleen door de wijk. Dat is oneerlijk als de wijk niets zegt over wat iemand doet."
+      },
+      {
+        "vraag": "Waarom is het als burger moeilijk te weten wat meetelt?",
+        "antwoord": "Je ziet alleen of je gecontroleerd wordt, niet waarom. Zonder uitleg weet je niet wat je kunt aanvechten."
+      }
+    ],
+    "kern": "Een systeem kan beslissen op kenmerken die voor jou onzichtbaar zijn. Daarom heb je recht op uitleg over wat er meetelde en hoe zwaar."
+  }
+]

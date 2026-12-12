@@ -1,0 +1,45 @@
+[
+  {
+    "component": "Machine",
+    "dia": 5,
+    "slug": "programma-als-getallen",
+    "titel": "Een programma is een rij getallen",
+    "intro": "Dit is het geheugen van de oefenmachine: twintig cellen met een nummer eronder. De donkere cellen 0 tot en met 5 zijn het programma, de lichte cellen bevatten getallen. Met de instelling hieronder kies je hoe je de instructies ziet: als woorden, als getal of allebei.",
+    "instellingen": {
+      "toon": { "label": "Hoe zie je de instructies?", "uitleg": "Kies tekst, code (het getal) of beide.", "opties": ["tekst", "code", "beide"] }
+    },
+    "opdrachten": [
+      { "vraag": "Kies **beide**. Welk getal hoort bij `LAAD 8`, en welk bij `TOON 11`?", "antwoord": "`LAAD 8` is 108 en `TOON 11` is 911. De eerste cijfers zijn de opcode (1 is LAAD, 9 is TOON), de laatste twee cijfers het celnummer. `STOP` is 0." },
+      { "vraag": "Welke cellen bevatten het programma en welke bevatten gegevens? Zie je aan een cel zelf of het een instructie of een getal is?", "antwoord": "Programma: cel 0 tot en met 5. Gegevens: cel 8, 9 en 10 (de getallen 7, 5 en 3). Aan het getal zelf zie je het niet: ook een instructie is gewoon een getal. De machine behandelt een getal als instructie als de teller erop staat." },
+      { "vraag": "Kijk naar de gegevens in cel 8, 9 en 10. Wat zou dit programma uitrekenen?", "antwoord": "`LAAD 8` zet 7 in A, `TEL 9` maakt er 12 van, `AFTREK 10` maakt er 9 van. Dat getal gaat met `BEWAAR 11` naar cel 11 en `TOON 11` laat het zien: 7 + 5 − 3 = 9." }
+    ],
+    "kern": "In het geheugen staat alles als getal: ook een instructie is een getal. De eerste cijfers zeggen welke instructie het is, de laatste twee cijfers welke cel of welk getal erbij hoort."
+  },
+  {
+    "component": "Machine",
+    "dia": 15,
+    "slug": "machine-stap-voor-stap",
+    "titel": "De machine voert een programma uit",
+    "intro": "Bovenaan zie je de **teller** (welke cel is aan de beurt), de **instructie** die wordt uitgevoerd, het register **A** en het **scherm**. Daaronder staat het geheugen. Klik op **Volgende**: elke klik is één instructie. Een cel met een gele rand is net gelezen of beschreven.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst de waarde van A na elke instructie. Controleer het daarna met Volgende.", "antwoord": "`LAAD 10` zet A op 4. De twee `TEL 10`'s maken er 8 en 12 van. Daarna gaat 12 met `BEWAAR 11` naar cel 11 en `TOON 11` zet 12 op het scherm." },
+      { "vraag": "Wat doet de teller na elke instructie, en waarom?", "antwoord": "Hij gaat met 1 omhoog. De machine haalt de instructie op in de cel waar de teller staat en gaat daarna naar de volgende cel." },
+      { "vraag": "Wat zegt dit programma in gewone taal? Welke berekening doet het met de 4?", "antwoord": "Het telt 4 + 4 + 4 op, dus 3 keer de 4: 12." },
+      { "vraag": "Waar staat het eindresultaat, behalve op het scherm?", "antwoord": "In cel 11: `BEWAAR 11` schrijft de waarde van A daarheen. A zelf verdwijnt pas als er iets nieuws in komt." }
+    ],
+    "kern": "De machine haalt de instructie op waar de teller staat, voert hem uit en zet de teller één verder. A houdt het tussenresultaat vast."
+  },
+  {
+    "component": "Machine",
+    "dia": 13,
+    "slug": "programma-lezen-als-getallen",
+    "titel": "Wat doet dit rijtje getallen?",
+    "intro": "Hier staat een programma als getallen: 609, 804, 701, 410, 910 en 0. Onder elk getal staat de instructie die erbij hoort. Klik op **Volgende** en volg wat de machine doet. De getallen beginnen met 6, 7 en 8 als er een hekje (#) in de instructie staat: dan is het getal erachter een gewoon getal, geen celnummer.",
+    "opdrachten": [
+      { "vraag": "Wat staat er na elke instructie in A?", "antwoord": "`LAAD #9` geeft 9. `AFTREK #4` geeft 5. `TEL #1` geeft 6." },
+      { "vraag": "Waar komt het antwoord terecht, en wat zie je op het scherm?", "antwoord": "`BEWAAR 10` zet 6 in cel 10 en `TOON 10` laat 6 op het scherm zien." },
+      { "vraag": "Waarom staat bij 609 een hekje bij het 9 (`LAAD #9`), terwijl bij 108 (`LAAD 8`) geen hekje staat?", "antwoord": "`LAAD #9` zet het getal 9 zelf in A. `LAAD 8` zou de inhoud van cel 8 in A zetten. De opcode (6 of 1) bepaalt dat verschil." }
+    ],
+    "kern": "Een programma in getallen leest de machine hetzelfde als een programma in woorden: de eerste cijfers zijn de instructie, de laatste twee de cel of het getal."
+  }
+]

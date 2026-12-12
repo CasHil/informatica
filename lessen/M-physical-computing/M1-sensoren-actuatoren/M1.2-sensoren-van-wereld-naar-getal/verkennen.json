@@ -1,0 +1,29 @@
+[
+  {
+    "component": "DrempelDag",
+    "dia": 4,
+    "slug": "waar-leg-je-de-grens",
+    "titel": "Waar leg je de grens voor de nachtlamp?",
+    "intro": "Een lichtsensor geeft elk uur een getal: 0 is donker, 255 is fel. Je ziet één hele dag als staafjes. Met de schuif leg je een **grens**. Staafjes onder die grens worden geel: dan zou de lamp aanstaan. Onder de grafiek staat hoeveel uur dat is.",
+    "opdrachten": [
+      { "vraag": "Zet de grens op **20**. Op welke uren is de lamp aan? Is dat wat je van een nachtlamp verwacht?", "antwoord": "10 van de 24 uur: van 0 tot en met 5 uur en van 20 tot en met 23 uur. Dat is nacht en late avond, dus dit past goed bij een nachtlamp." },
+      { "vraag": "Zet de grens op **100**. Kijk naar 13 uur. Wat zie je, en waarom?", "antwoord": "De lamp is aan in 15 uur en ook om 13 uur, midden op de dag. Op dat uur trok een wolk voorbij: de sensor gaf maar 95. Dat getal klopt, maar het zit onder de grens." },
+      { "vraag": "Zet de grens op **150**. Wat is er veranderd in de ochtend en de avond?", "antwoord": "De lamp is aan in 17 uur: hij brandt al om 8 uur en nog om 17 uur. Met een hogere grens gaat de lamp eerder aan en later uit." },
+      { "vraag": "Welke grens is de goede?", "antwoord": "Er is niet één goede grens. Het hangt af van wat je wilt: een nachtlamp heeft een lage grens, een leeslamp een hogere." }
+    ],
+    "kern": "Een sensor geeft een getal. Een drempel (grens) bepaalt wat het programma daarmee doet, en welke drempel goed is hangt af van je doel."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 12,
+    "slug": "van-sensorwaarde-naar-procent",
+    "titel": "Van 0 tot 1023 naar procent",
+    "intro": "Een draaiknop geeft een getal van 0 tot 1023. Dat zegt je niet veel. Hier reken je het om naar procent. Links staat het programma met de regel die nu draait, rechts zie je de vakjes met waarden. Ga met **Volgende** door de regels.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: de knop geeft 512. Hoeveel procent is dat? Klik daarna op **Volgende** tot het antwoord er staat.", "antwoord": "50 procent. 512 keer 100 is 51200, gedeeld door 1023 is bijna 50,05, en afgerond is dat 50. Je hebt een halve draai." },
+      { "vraag": "Waarom deel je door 1023?", "antwoord": "1023 is het grootste getal dat de sensor kan geven. Waarde gedeeld door het maximum is het deel van het geheel. Keer 100 maakt er procent van." },
+      { "vraag": "Wat komt er uit als de sensor 0 geeft? En als hij 1023 geeft?", "antwoord": "0 geeft 0 procent. 1023 geeft 1023 keer 100 gedeeld door 1023 is precies 100 procent. De uiterste standen komen dus uit op 0 en 100." }
+    ],
+    "kern": "Om een sensorwaarde te begrijpen deel je hem door het maximum en vermenigvuldig je met 100. Dan wordt 0 tot 1023 een getal van 0 tot 100 procent."
+  }
+]

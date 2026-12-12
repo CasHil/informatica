@@ -1,0 +1,98 @@
+[
+  {
+    "component": "LijnPassen",
+    "dia": 4,
+    "slug": "welke-lijn-past-het-best",
+    "titel": "Welke lijn past het best?",
+    "intro": "Acht leerlingen: de uren die ze oefenden en het cijfer dat ze haalden. De lijn wordt vastgelegd door twee knoppen, **a** en **b**. Draai eraan met de **+** en **−** knoppen en kijk hoe de lijn beweegt. Vink daarna **Toon afstanden** en **Toon totale fout** aan.",
+    "opdrachten": [
+      {
+        "vraag": "Zet de lijn zo dat hij volgens jou zo goed mogelijk door de punten loopt. Welke waarden van a en b heb je?",
+        "antwoord": "Rond a = 0,7 en b = 2,7. De lijn gaat dan schuin omhoog: meer uren oefenen geeft een hoger cijfer."
+      },
+      {
+        "vraag": "Vink **Toon totale fout** aan en klik **Bewaar** bij verschillende standen. Welke stand heeft de kleinste fout?",
+        "antwoord": "a = 0,7 en b = 2,7 geeft de kleinste fout die je met deze knoppen kunt halen: 2,16. Een lijn is beter naarmate de fout kleiner is."
+      },
+      {
+        "vraag": "Zet a op 0 (een vlakke lijn) en zoek de beste b. Hoe klein wordt de fout dan, vergeleken met je beste lijn?",
+        "antwoord": "Een vlakke lijn haalt ongeveer b = 5,9 en een fout van 22,88. Dat is ruim tien keer zo groot als 2,16: een schuine lijn past veel beter."
+      },
+      {
+        "vraag": "Is er een lijn die precies door alle acht punten gaat?",
+        "antwoord": "Nee. De punten liggen niet op één lijn, dus de fout wordt nooit 0. Je zoekt de lijn met de kleinste fout."
+      }
+    ],
+    "kern": "Een lijn past beter als de totale fout kleiner is. Leren betekent hier: de knoppen a en b zo draaien dat de fout zo klein mogelijk wordt."
+  },
+  {
+    "component": "FoutSpoor",
+    "slug": "de-fout-van-een-lijn-uitrekenen",
+    "titel": "De fout van een lijn uitrekenen",
+    "intro": "Je ziet acht punten en een lijn. Per punt reken je uit hoe ver de lijn ernaast zit: het verschil tussen wat de lijn voorspelt en het echte cijfer. Dat verschil kwadrateer je, en dan tel je alles op. Ga met **Volgende** punt voor punt door de tabel.",
+    "stappenMax": 10,
+    "instellingen": {
+      "a": {
+        "label": "a: hoe steil de lijn loopt",
+        "uitleg": "Kies een waarde.",
+        "opties": [
+          0.3,
+          0.5,
+          0.7,
+          1
+        ]
+      },
+      "b": {
+        "label": "b: waar de lijn begint",
+        "uitleg": "Een getal van 0 tot 5.",
+        "min": 0,
+        "max": 5,
+        "stap": 0.1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Klik tot en met het punt van 4 uur. Wat is het verschil en het kwadraat, en zit de lijn te hoog of te laag?",
+        "antwoord": "De lijn voorspelt 5,0 en het echte cijfer is 6,0. Het verschil is -1,0 en het kwadraat 1,00. De lijn zit te laag."
+      },
+      {
+        "vraag": "Klik door naar het eind. Wat is de fout van deze lijn (a = 0,5 en b = 3)?",
+        "antwoord": "7. Het is de som van de kwadraten: 0 + 0,25 + 0,25 + 1 + 1 + 0 + 2,25 + 2,25."
+      },
+      {
+        "vraag": "Tel de verschillen zonder kwadraat bij elkaar op. Wat komt eruit, en waarom kwadrateren we?",
+        "antwoord": "-5. Verschillen die te hoog en te laag zitten heffen elkaar dan deels op. Een kwadraat is nooit negatief, dus alle fouten tellen mee, en grote fouten tellen extra zwaar."
+      },
+      {
+        "vraag": "Zet a op 0,7 en b op 2,7 en klik naar het eind. Wat gebeurt er met de fout?",
+        "antwoord": "De fout wordt 2,16 in plaats van 7. Een lijn met een kleinere fout past beter."
+      }
+    ],
+    "kern": "De fout van een lijn is de som van de kwadraten van de verschillen tussen wat de lijn voorspelt en wat echt is. Hoe kleiner, hoe beter de lijn past."
+  },
+  {
+    "component": "ZoekSpoor",
+    "slug": "de-computer-probeert-alle-lijnen",
+    "titel": "De computer probeert alle lijnen",
+    "intro": "Een computer weet niet welke lijn goed is, maar kan heel snel proberen. Hij probeert voor elke waarde van a alle waarden van b en onthoudt de lijn met de kleinste fout. Ga met **Volgende** door de stappen. De grijze lijnen zijn de beste lijnen van eerdere stappen.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de teller \"geprobeerd\" bij de laatste stap. Hoeveel lijnen heeft de computer geprobeerd?",
+        "antwoord": "1.281 lijnen: 21 waarden van a (0 tot en met 2,0) keer 61 waarden van b (0 tot en met 6,0)."
+      },
+      {
+        "vraag": "Welke a en b vindt de computer, en wat is de kleinste fout? Klopt dat met wat jij met de knoppen vond?",
+        "antwoord": "a = 0,7, b = 2,7 en een fout van 2,16. Dat is dezelfde stand als je met de hand kon vinden, maar de computer vond hem door alles te proberen."
+      },
+      {
+        "vraag": "Bij welke stap wordt de beste lijn voor het laatst beter? Wat zegt dat over de stappen met een grotere a?",
+        "antwoord": "Bij a = 0,7 (stap 8). Daarna levert geen grotere a een kleinere fout op, en blijft de beste lijn staan."
+      },
+      {
+        "vraag": "Stel dat een model niet twee maar negen knoppen heeft. Waarom is alles proberen dan geen goed idee?",
+        "antwoord": "Het aantal combinaties explodeert: elke knop erbij vermenigvuldigt het aantal lijnen om te proberen. Dat leidt tot de vraag hoe je slimmer zoekt."
+      }
+    ],
+    "kern": "Leren is zoeken naar de stand van de knoppen met de kleinste fout. Door alles te proberen lukt dat bij twee knoppen, maar niet bij miljoenen."
+  }
+]

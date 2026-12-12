@@ -1,0 +1,48 @@
+[
+  {
+    "component": "StapGrootte",
+    "slug": "hoe-groot-is-de-tijdstap",
+    "titel": "Hoe groot is de tijdstap?",
+    "intro": "Een bal valt 1 seconde. De simulatie rekent in stappen. Kies hoeveel stappen je in 1 seconde zet. De punten laten zien waar de bal na elke stap is, de lichte lijn is het echte antwoord: 4,9 meter.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: hoe ver is de bal gevallen als je maar 1 stap neemt? Klik daarna op 1.",
+        "antwoord": "0 meter. De bal begint met snelheid 0, en met één stap wordt de plaats berekend met die beginsnelheid."
+      },
+      {
+        "vraag": "Klik op 2, 4, 10 en 100. Welke uitkomsten krijg je?",
+        "antwoord": "2,45 meter, 3,68 meter, 4,41 meter en 4,85 meter. Echt is het 4,9 meter."
+      },
+      {
+        "vraag": "Wat gebeurt er met de uitkomst als de stap kleiner wordt?",
+        "antwoord": "De uitkomst komt dichter bij het echte antwoord. Bij 100 stappen zit je er maar 0,05 meter vanaf."
+      },
+      {
+        "vraag": "Waarom is de uitkomst bij 2 stappen zo veel te klein?",
+        "antwoord": "Per stap gebruikt de berekening de snelheid van het begin van de stap. De bal wordt tijdens de stap sneller, en dat telt pas in de volgende stap mee."
+      }
+    ],
+    "kern": "Een kleinere tijdstap geeft een nauwkeuriger antwoord, maar kost meer rekenwerk."
+  },
+  {
+    "component": "CodeSpoor",
+    "slug": "een-stap-in-python",
+    "titel": "Eén stap van de bal in Python",
+    "intro": "Het programma laat een bal 1 seconde vallen in 2 stappen. Rechts zie je de twee getallen die veranderen: de plaats en de snelheid. Ga met **Volgende** door het programma.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar regel 7 en 8 in de eerste ronde. Welke snelheid gebruikt de plaats, de oude of de nieuwe?",
+        "antwoord": "De oude, die van het begin van de stap. Daarom blijft de plaats in de eerste ronde 0, ook al wordt de snelheid 4,9."
+      },
+      {
+        "vraag": "Wat zijn de plaats en de snelheid na de tweede ronde?",
+        "antwoord": "De plaats is 2,45 meter en de snelheid is 9,8 meter per seconde."
+      },
+      {
+        "vraag": "Hoe verandert het eindantwoord als je meer stappen neemt?",
+        "antwoord": "Het gaat naar 4,9 meter. Bij 10 stappen is het 4,41 en bij 100 stappen 4,85."
+      }
+    ],
+    "kern": "In elke stap reken je met de waarden van het begin van de stap: eerst de plaats, daarna de snelheid."
+  }
+]

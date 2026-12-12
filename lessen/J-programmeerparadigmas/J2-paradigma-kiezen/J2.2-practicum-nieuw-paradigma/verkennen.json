@@ -1,0 +1,15 @@
+[
+  {
+    "component": "Vangnet",
+    "slug": "omzetten-met-een-vangnet",
+    "titel": "Omzetten naar objecten, met de tests als vangnet",
+    "intro": "Een functie die met een dictionary werkt, wordt een methode van een klasse `Leerling`. Je doet het in kleine stappen. Links staat de code, met het nieuwe stuk in het geel. Rechts staat het vangnet: de tests met een vinkje of een kruisje. Klik op **Volgende** na elke stap en kijk wat het vangnet zegt.",
+    "opdrachten": [
+      { "vraag": "In stap 1 krijgt `Leerling` een `__init__`, maar de oude functie staat er nog. Veranderen de tests?", "antwoord": "Nee, alle drie blijven goed. Het gedrag is hetzelfde gebleven. Dit is de kleinste stap die je kunt zetten." },
+      { "vraag": "In stap 2 wordt de functie een methode, maar `self` is vergeten. Wat zegt het vangnet?", "antwoord": "Alle drie de tests zijn fout, met een `NameError`: `cijfers` bestaat hier niet. Je ziet meteen dat de laatste verandering het stuk maakte." },
+      { "vraag": "Hoe maakt stap 3 het weer goed?", "antwoord": "Door `self.cijfers` te schrijven in plaats van `cijfers`. Alle tests zijn weer goed." },
+      { "vraag": "Waarom is een kleine stap slim, en wat doe je als de tests fout zijn?", "antwoord": "Met een kleine stap is het zoekgebied klein: je weet dat de fout in die ene verandering zit. Ga terug naar de laatste groene stand en probeer het opnieuw." }
+    ],
+    "kern": "Zet een programma in kleine stappen om naar een ander paradigma en draai na elke stap de tests. Een rode test wijst naar de stap die je net deed."
+  }
+]

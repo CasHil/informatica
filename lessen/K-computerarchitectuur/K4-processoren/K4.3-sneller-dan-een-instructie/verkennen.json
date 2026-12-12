@@ -1,0 +1,55 @@
+[
+  {
+    "component": "Band",
+    "dia": 5,
+    "slug": "wasserette-lopende-band",
+    "titel": "Een wasserette als lopende band",
+    "intro": "Je hebt vier ladingen was. Elke lading moet wassen, drogen en opvouwen: drie stappen van een uur. Elke rij is een lading, elke kolom een uur. Klik op **Volgende** om een uur verder te gaan en te kijken wat er tegelijk gebeurt.",
+    "opdrachten": [
+      { "vraag": "Hoeveel ladingen zijn er in uur 3 tegelijk bezig, en wat doet elke lading?", "antwoord": "Drie: lading 1 wordt opgevouwen, lading 2 gedroogd en lading 3 gewassen." },
+      { "vraag": "Hoe lang duurt het totaal? Hoe lang zou het duren als je elke lading helemaal afmaakt voor je aan de volgende begint?", "antwoord": "6 uur met overlap, 12 uur zonder (vier ladingen van drie uur)." },
+      { "vraag": "Duurt één lading nu korter? En in uur 5: wat doet de wasmachine?", "antwoord": "Nee, één lading duurt nog steeds drie uur. In uur 5 staat de wasmachine stil, want er is geen lading meer om te wassen. Alles samen gaat sneller omdat er elk uur een lading klaar komt." }
+    ],
+    "kern": "Met overlap duurt één klus niet korter, maar het geheel gaat sneller: bij elk uur komt er een lading klaar. Het begin en het einde zijn nog niet vol bezet."
+  },
+  {
+    "component": "Band",
+    "dia": 7,
+    "slug": "pijplijn-van-instructies",
+    "titel": "Instructies op een lopende band",
+    "intro": "Nu zijn de ladingen instructies. Elke instructie heeft drie stappen: **ophalen**, **decoderen** en **uitvoeren**. Elke kolom is één klokslag. Klik op **Volgende** om een klokslag verder te gaan.",
+    "stappen": 6,
+    "opdrachten": [
+      { "vraag": "Hoeveel instructies zijn er in klokslag 3 tegelijk bezig, en in welke stap zit elk?", "antwoord": "Drie: `LAAD 13` wordt uitgevoerd, `TEL 15` wordt gedecodeerd en `BEWAAR 12` wordt opgehaald." },
+      { "vraag": "In hoeveel klokslagen zijn de vier instructies klaar? En zonder overlap?", "antwoord": "In 6 klokslagen met overlap. Zonder overlap waren het er 12 (4 keer 3)." },
+      { "vraag": "Hoeveel klokslagen zou het kosten bij 10 instructies met overlap? Zoek de regel.", "antwoord": "12 klokslagen. De regel is: aantal instructies + 2. De eerste instructie doet er 3 klokslagen over, daarna komt er elke klokslag één klaar." }
+    ],
+    "kern": "In een pijplijn werken ophalen, decoderen en uitvoeren tegelijk aan verschillende instructies. Per klokslag komt er één instructie klaar, na een korte aanloop."
+  },
+  {
+    "component": "Band",
+    "dia": 9,
+    "slug": "pijplijn-en-sprong",
+    "titel": "Wat doet een sprong met de lopende band?",
+    "intro": "Hetzelfde idee, maar nu staat er een sprong in het programma: `SPRING 4`. De machine springt van cel 1 naar cel 4 en slaat cel 2 en 3 over. Klik op **Volgende** en kijk wat er met die twee instructies gebeurt. De gele omlijning betekent: weg, werk voor niets.",
+    "opdrachten": [
+      { "vraag": "Wanneer is de teller bekend, en wat zijn de machine intussen al aan het ophalen?", "antwoord": "Pas bij het uitvoeren van `SPRING 4` (klokslag 4). Intussen heeft hij al cel 2 en 3 opgehaald. Die zitten verkeerd in de band." },
+      { "vraag": "Hoeveel instructies voert het programma echt uit, en hoeveel klokslagen duurt het?", "antwoord": "Vijf instructies (cel 0, 1, 4, 5 en 6) in 9 klokslagen. Zonder sprong waren dat 5 + 2 = 7 klokslagen: de sprong kost twee klokslagen." },
+      { "vraag": "Wat zou er gebeuren als de sprong niet genomen werd, bijvoorbeeld omdat A niet nul is bij `SPRING0`?", "antwoord": "Dan was het gewoon doorgegaan met cel 2 en 3, en was er niets weggegooid. Een sprong die niet wordt genomen kost niets." }
+    ],
+    "kern": "Een sprong verstoort de lopende band: de machine heeft al instructies opgehaald die hij niet nodig heeft. Die werk je weg, en dat kost klokslagen."
+  },
+  {
+    "component": "Kernen",
+    "dia": 11,
+    "slug": "een-kern-of-twee-kernen",
+    "titel": "Rekentaken verdelen over kernen",
+    "intro": "Vijf kleine rekentaken, A tot en met E. Sommige taken wachten op andere: C heeft A en B nodig, E heeft C en D nodig. Klik op **Volgende**: eerst doet één kern alles achter elkaar, dan verdelen twee kernen het werk. Elk vakje is één tijdvak.",
+    "opdrachten": [
+      { "vraag": "Hoeveel tijdvakken kost het met één kern, en hoeveel met twee kernen?", "antwoord": "5 tijdvakken met één kern, 3 met twee kernen." },
+      { "vraag": "Waarom is het met twee kernen niet 5 gedeeld door 2 tijdvakken?", "antwoord": "Taak C kan pas beginnen als A en B klaar zijn, en E pas als C en D klaar zijn. Sommige taken moeten op elkaar wachten." },
+      { "vraag": "Klik op het laatste stapje: de keten A, C, E licht op. Hoeveel tijdvakken kost de keten minstens, hoeveel kernen je ook hebt?", "antwoord": "3. A, C en E moeten na elkaar. Met 100 kernen is het dus nog steeds 3 tijdvakken." }
+    ],
+    "kern": "Meer kernen helpen alleen voor taken die tegelijk kunnen. De langste reeks taken die op elkaar wachten bepaalt hoe snel het minstens kan."
+  }
+]

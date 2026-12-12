@@ -63,13 +63,18 @@ export function splitDia(bron) {
 const kamel = (s) => s.replace(/-([a-z])/g, (_, c) => c.toUpperCase())
 
 // Attributes of a component tag as { naam: { expr } | { tekst } }.
+const ENTITEITEN = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: '\u00a0' }
+const ontsnap = (t) => t === undefined ? t : t.replace(/&(#x[0-9a-f]+|#\d+|\w+);/gi, (h, e) =>
+  e[0] === '#' ? String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : Number(e.slice(1))) : (ENTITEITEN[e] ?? h))
+
 export function leesAttributen(attrs) {
   const uit = {}
   const re = /(:|v-bind:)?([\w-]+)(?:\s*=\s*("([^"]*)"|'([^']*)'))?/g
   let m
   while ((m = re.exec(attrs))) {
     const naam = kamel(m[2])
-    const waarde = m[4] ?? m[5]
+    // Vue decodes HTML entities in attribute values; so do we (Vue templates write &gt; and &quot; there).
+    const waarde = ontsnap(m[4] ?? m[5])
     if (m[1]) uit[naam] = { expr: waarde ?? 'true' }
     else uit[naam] = waarde === undefined ? { expr: 'true' } : { tekst: waarde }
   }

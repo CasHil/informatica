@@ -1,0 +1,67 @@
+[
+  {
+    "component": "Ledenlijst",
+    "slug": "wie-is-noor-in-de-lijst",
+    "titel": "Wie is Noor in de ledenlijst?",
+    "intro": "Zwemclub De Brasem heeft een lijst met 12 leden gelekt, zonder namen (verzonnen). Je weet drie dingen over Noor. Met **Volgende** voeg je een feit toe en zie je welke rijen nog kunnen kloppen.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel leden passen bij \"geboren in 2011\"? En na het tweede feit (postcode 7412)? En na het derde (een meisje)?",
+        "antwoord": "Eerst 4 leden, dan 2, dan 1. Met drie gewone feiten is Noor te vinden."
+      },
+      {
+        "vraag": "Welk gevoelig gegeven staat er nu over Noor in haar rij?",
+        "antwoord": "Dat zij astma heeft. Een lijst zonder namen is dus niet anoniem."
+      },
+      {
+        "vraag": "Waarom helpt het niet om alleen de namen weg te laten?",
+        "antwoord": "De combinatie van geboortejaar, postcode en geslacht past maar bij één lid. Zo'n combinatie werkt als een naam."
+      }
+    ],
+    "kern": "Een lijst zonder namen is niet anoniem: een paar gewone feiten samen kunnen precies één persoon aanwijzen."
+  },
+  {
+    "component": "Ledenlijst",
+    "dia": 10,
+    "slug": "gegevens-grover-maken",
+    "titel": "Gegevens grover maken",
+    "intro": "Dezelfde ledenlijst, maar nu maak je de gegevens grover. Met **Volgende** wordt eerst de postcode grover, dan het geboortejaar, en daarna verdwijnt het geslacht. Rechts zie je hoe groot de kleinste groep is (k) en welke vragen de club nog kan beantwoorden.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel leden hebben er na elke stap nog een eigen rij?",
+        "antwoord": "Aan het begin 12 (iedereen is uniek). Na stap 1 nog 4, na stap 2 en 3 niemand meer."
+      },
+      {
+        "vraag": "Hoe groot is de kleinste groep (k) na stap 3?",
+        "antwoord": "k = 3. Bij elk lid in de lijst zijn er minstens twee anderen met dezelfde gegevens."
+      },
+      {
+        "vraag": "Welke vragen kan de club na stap 3 niet meer beantwoorden, en welke nog wel?",
+        "antwoord": "De vragen over postcode 7411, het jaar 2013 en het aantal meisjes kan de club niet meer beantwoorden. \"Hoeveel leden hebben diabetes?\" kan nog steeds."
+      },
+      {
+        "vraag": "Wat kost het om de gegevens grover te maken?",
+        "antwoord": "Je verliest detail. De lijst is veiliger, maar minder precies."
+      }
+    ],
+    "kern": "Door gegevens grover te maken, kom je in groepen terecht van minstens k personen. Dat beschermt de privacy, maar je verliest detail."
+  },
+  {
+    "component": "Ledenlijst",
+    "dia": 13,
+    "slug": "groep-met-dezelfde-bijzonderheid",
+    "titel": "Als iedereen in de groep hetzelfde heeft",
+    "intro": "Na het grover maken zit iedereen in een groep van minstens 3. Met **Volgende** markeer je een groep van drie leden. Kijk goed naar wat zij gemeen hebben.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de gemarkeerde groep. Wat hebben de drie leden gemeen?",
+        "antwoord": "Alle drie hebben diabetes. Wie weet dat iemand tot deze groep hoort (postcode 742, geboren in 2010 of 2011), weet daarom ook dat die persoon diabetes heeft."
+      },
+      {
+        "vraag": "De groep is groot genoeg (3). Waarom helpt dat hier niet?",
+        "antwoord": "Het gaat niet alleen om de grootte van de groep, maar ook om wat er in de groep staat. Als iedereen hetzelfde heeft, vertelt de groep alles."
+      }
+    ],
+    "kern": "Een groep van minstens k personen beschermt niet als iedereen in de groep dezelfde gevoelige eigenschap heeft."
+  }
+]

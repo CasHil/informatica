@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Eisen",
+    "slug": "welke-thermostaat-is-beter",
+    "titel": "Welke thermostaat is beter?",
+    "intro": "Twee thermostaten houden dezelfde kamer op 20 graden, vijf minuten lang. Je ziet de temperatuur van elk. Het grijsgroene vlak is het gebied van 19 tot 21 graden. Eerst is er alleen een wens: lekker warm. Ga met **Volgende** door de stappen en kijk wat een meetbare eis laat zien.",
+    "opdrachten": [
+      { "vraag": "Kijk eerst naar de twee grafieken zonder eisen. Welke thermostaat is beter?", "antwoord": "Dat is moeilijk te zeggen. Beide houden de kamer rond 20 graden. De wens \"lekker warm\" ziet het verschil niet." },
+      { "vraag": "Stap 1: eis 1 zegt: na 60 seconden hoogstens 2 seconden buiten 19 tot 21 graden. Wat is de uitslag?", "antwoord": "Beide zijn goed: allebei 0 seconden buiten dat gebied. Deze eis maakt het verschil niet duidelijk." },
+      { "vraag": "Stap 2: eis 2 zegt dat de verwarming hoogstens 40 keer mag schakelen in 300 seconden. Wat zie je?", "antwoord": "Thermostaat A schakelt 21 keer: goed. Thermostaat B schakelt 115 keer: fout. B houdt de temperatuur even goed vast, maar schakelt veel te vaak." },
+      { "vraag": "Waarom is een eis als \"hoogstens 40 keer schakelen\" nuttiger dan \"lekker warm\"?", "antwoord": "Een eis heeft een getal, een grens en een moment, dus je kunt hem meten en een uitslag geven. Een wens kun je niet meten." }
+    ],
+    "kern": "Een goede eis is meetbaar: een getal, een grens en een moment. Met meerdere eisen zie je wat een wens verbergt."
+  },
+  {
+    "component": "Modelblad",
+    "slug": "het-model-van-een-koelkastdeur",
+    "titel": "Het model: toestanden en een regelkring",
+    "intro": "Een model op één blad: links een toestandsdiagram, rechts een regelkring. Het voorbeeld is een koelkastdeur die alarm moet geven als hij te lang openstaat. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Welke drie toestanden heeft het systeem?", "antwoord": "Dicht, open en alarm." },
+      { "vraag": "Stap 2: bij elke pijl staat een voorwaarde. Welke hoort bij de pijl van \"open\" naar \"alarm\", en waarom kan het programma die controleren?", "antwoord": "\"60 s open\". Het programma kan dat meten met de klok. Elke pijl heeft een voorwaarde die de sensor of de klok kan zien." },
+      { "vraag": "Stap 3: wat is de sensor, het programma, de actuator en het proces in de regelkring?", "antwoord": "Sensor: de sensor die ziet of de deur open is. Programma: de regelaar. Actuator: de zoemer. Proces: de deur." },
+      { "vraag": "Stap 4: wat is de verstoring, en waar hoort de deadline?", "antwoord": "De verstoring is dat iemand de deur open laat staan: dat komt van buiten. De deadline (alarm binnen 60 s) hoort bij de overgang naar de toestand alarm." }
+    ],
+    "kern": "Een model beschrijft eerst de toestanden en overgangen, dan de regelkring. Elke pijl heeft een voorwaarde die je kunt meten, en een verstoring komt van buiten."
+  }
+]

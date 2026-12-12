@@ -1,0 +1,41 @@
+[
+  {
+    "component": "Kaartenbak",
+    "dia": 7,
+    "slug": "eerst-de-kaart-dan-de-sleutel",
+    "titel": "Eerst de kaart, dan de sleutel",
+    "intro": "Vier leerlingen staan op kaarten in een lijst. Boven elke kaart staat de index in de lijst. Op de kaart staan de paren van één dictionary: naam, klas en cijfer. Klik op **Volgende** en kijk in welke volgorde Python de haken leest.",
+    "opdrachten": [
+      { "vraag": "Wat doet Python bij `leerlingen[1][\"cijfer\"]` eerst, en wat daarna?", "antwoord": "Eerst `leerlingen[1]`: de kaart op index 1, een hele dictionary. Dan `[\"cijfer\"]`: de sleutel `cijfer` op die kaart. Het antwoord is `8.0`." },
+      { "vraag": "Voorspel `print(leerlingen[3][\"naam\"])`. Welke kaart, welke sleutel, wat komt eruit?", "antwoord": "Kaart met index 3, sleutel `naam`: `Yara`." },
+      { "vraag": "Welke van de twee haken bevat een getal en welke een tekst, en waarom?", "antwoord": "De eerste haak bevat een getal: een index in de lijst. De tweede een sleutel, in aanhalingstekens. Een lijst zoek je op met een index, een dictionary met een sleutel." }
+    ],
+    "kern": "Bij een lijst van dictionaries lees je van links naar rechts: eerst pak je de kaart met een index, dan zoek je op die kaart de sleutel."
+  },
+  {
+    "component": "Kaartenbak",
+    "dia": 9,
+    "slug": "de-lus-pakt-een-hele-kaart",
+    "titel": "De lus pakt elke ronde één hele kaart",
+    "intro": "Dit programma loopt langs alle kaarten en print de namen van de leerlingen uit klas 4B. De lusvariabele `leerling` wijst naar de kaart van dit moment. Klik op **Volgende** en volg de wijzer.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst welke namen er op het scherm komen. Klik daarna door het hele programma.", "antwoord": "`Noor` en `Yara`: dat zijn de twee kaarten met klas `4B`." },
+      { "vraag": "Wat is `leerling` in elke ronde: een tekst, een getal of iets anders?", "antwoord": "Een hele kaart, dus een dictionary. Daarom kun je op `leerling` de sleutels `klas` en `naam` opzoeken." },
+      { "vraag": "Wat gebeurt er bij de kaarten van Sam en Daan?", "antwoord": "De vraag `leerling[\"klas\"] == \"4B\"` is `False` (ze zitten in 4A), dus het blok met `print` wordt overgeslagen." }
+    ],
+    "kern": "Een `for`-lus over een lijst van dictionaries pakt elke ronde één hele dictionary. Daarop zoek je met sleutels op wat je nodig hebt."
+  },
+  {
+    "component": "Kaartenbak",
+    "dia": 11,
+    "slug": "een-kaart-veranderen-en-toevoegen",
+    "titel": "Een kaart veranderen, een kaart erbij",
+    "intro": "Je kunt één waarde op één kaart veranderen, en je kunt een nieuwe kaart achteraan de lijst zetten. Klik op **Volgende** en kijk wat er met de kaarten gebeurt.",
+    "opdrachten": [
+      { "vraag": "Wat verandert er met `leerlingen[2][\"cijfer\"] = 6.0`, en wat blijft hetzelfde?", "antwoord": "Alleen het cijfer op de kaart met index 2 (Daan) wordt 6.0. De andere kaarten en de andere sleutels op die kaart blijven zoals ze waren." },
+      { "vraag": "Hoe krijgt Tess een kaart in de lijst, en welke index krijgt ze?", "antwoord": "Eerst maak je een losse dictionary `nieuw`. Dan zet `leerlingen.append(nieuw)` hem achteraan. Tess krijgt index 4." },
+      { "vraag": "Wat laat `print(len(leerlingen))` zien, en wat telt `len` hier?", "antwoord": "`5`. Het telt de kaarten in de lijst, niet de paren op een kaart." }
+    ],
+    "kern": "Een waarde veranderen doe je met kaart en sleutel: `lijst[index][sleutel] = waarde`. Een nieuwe kaart voeg je toe met `append`."
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Lied",
+    "slug": "waarom-een-functie",
+    "titel": "Waarom een functie? Het lied met refrein",
+    "intro": "Dit programma laat een lied zien met drie keer hetzelfde refrein. Klik op **Volgende** en kijk wat er gebeurt als je het refrein wilt veranderen. Op de laatste stappen zie je hetzelfde lied met een functie.",
+    "stappen": 4,
+    "opdrachten": [
+      { "vraag": "Het programma zonder functie heeft 12 regels. Je wilt de laatste regel van het refrein veranderen. Op hoeveel plekken moet je dat doen?", "antwoord": "Op 3 plekken: het refrein staat drie keer helemaal uitgeschreven. Vergeet je er één, dan verschilt een refrein van de rest." },
+      { "vraag": "Bekijk de versie met `def refrein():`. Hoe vaak staat het blok er nu nog, en hoe vaak moet je de regel aanpassen?", "antwoord": "Eén keer. Het blok staat onder de naam `refrein`, en elk couplet roept alleen `refrein()` aan. Je past de regel op één plek aan." },
+      { "vraag": "Heeft het lied met functie meer of minder regels dan het lied zonder?", "antwoord": "Minder: 11 in plaats van 12. Met meer coupletten wordt het verschil steeds groter, want elke aanroep kost maar één regel." }
+    ],
+    "kern": "Met een functie geef je een stukje code een naam en schrijf je het één keer. Daarna roep je het zo vaak aan als je wilt, en verander je het op één plek."
+  },
+  {
+    "component": "GeheugenSpoor",
+    "dia": 9,
+    "slug": "een-aanroep-springt-en-komt-terug",
+    "titel": "Een aanroep springt naar de functie en komt terug",
+    "intro": "Links staat het programma, rechts de naam die Python kent en wat er op het scherm komt. Klik op **Volgende** en volg de bladwijzer: bij een aanroep onthoudt de computer waar hij was, springt naar de functie en komt daarna terug.",
+    "opdrachten": [
+      { "vraag": "Er staat `def refrein():` in regel 1. Wat gebeurt er op het scherm als de computer regel 1 uitvoert?", "antwoord": "Niets. `def` laat de computer alleen onthouden dat de naam `refrein` bij dit blok hoort. Het blok wordt niet uitgevoerd." },
+      { "vraag": "Volg de eerste aanroep, `refrein()` in regel 5. Naar welke regels springt de computer, en waar komt hij daarna terug?", "antwoord": "Naar regel 2 en 3, het blok van de functie. Daarna terug naar regel 5, en dan door naar regel 6, `Couplet 2`." },
+      { "vraag": "Wat staat er uiteindelijk op het scherm, in welke volgorde?", "antwoord": "`Couplet 1`, `La la la`, `Wij gaan door`, `Couplet 2`, `La la la`, `Wij gaan door`. Het blok van de functie draait twee keer." }
+    ],
+    "kern": "`def` maakt de functie alleen bekend. Pas een aanroep voert het blok uit: de computer springt erheen en gaat daarna terug naar de regel waar hij vandaan kwam."
+  }
+]

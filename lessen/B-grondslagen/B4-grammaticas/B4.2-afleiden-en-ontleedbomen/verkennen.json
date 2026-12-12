@@ -1,0 +1,17 @@
+[
+  {
+    "component": "Ontleedboom",
+    "dia": 10,
+    "slug": "de-boom-groeit-mee-met-de-afleiding",
+    "titel": "De boom groeit mee met de afleiding",
+    "intro": "Links staat een **afleiding**: elke regel laat zien wat er na een stap nog staat. Rechts groeit de **ontleedboom**: bij elke stap komen er takken bij. Ga met **Volgende** door de acht stappen en kijk waar de boom bij elke stap bijkomt.",
+    "opdrachten": [
+      { "vraag": "Welk woord staat er na de laatste stap onderaan de afleiding?", "antwoord": "2 + 3 * 4. In de boom lees je dit woord van links naar rechts aan de bladeren onderaan." },
+      { "vraag": "Kijk bij de eerste stap. Welke drie kinderen krijgt SOM, en wat betekent dat voor het woord?", "antwoord": "TERM, + en SOM. Het woord heeft dus de vorm: een term, een plus, en nog een som." },
+      { "vraag": "Welke getallen horen in de boom bij elkaar onder één TERM, en wat betekent dat voor de uitkomst?", "antwoord": "De 3 en de 4, met het keerteken ertussen: samen een TERM. Dat laat zien dat je 3 * 4 uitrekent voordat je 2 erbij optelt: 2 + 12 = 14, en niet (2 + 3) * 4 = 20." },
+      { "vraag": "Hoeveel bladeren heeft de boom, en welke knopen zijn het?", "antwoord": "5 bladeren: 2, +, 3, * en 4. Dat zijn de terminals, en samen vormen ze het woord." },
+      { "vraag": "Wat is het verschil tussen de afleiding links en de boom rechts?", "antwoord": "De afleiding schrijft elke stap op, in de volgorde waarin je de regels toepast. De boom laat de structuur zien: welk deel bij welk deel hoort." }
+    ],
+    "kern": "Een ontleedboom laat zien hoe een woord uit de regels is opgebouwd. De afleiding schrijft elke stap op, de boom toont welke delen bij elkaar horen."
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "component": "TabelSpoor",
+    "dia": 7,
+    "slug": "order-by",
+    "titel": "ORDER BY zet de rijen in volgorde",
+    "intro": "Je ziet de tabel leerlingen. Klik op **Volgende**: bij elke stap staat er een andere ORDER BY in de zoekopdracht en schuiven de rijen naar hun nieuwe plek.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: wie staat bovenaan bij `ORDER BY voornaam`, en wie onderaan? Klik daarna op **Volgende**.",
+        "antwoord": "Daan bovenaan, Yara onderaan: van A naar Z."
+      },
+      {
+        "vraag": "Klik nog een keer: `DESC`. Wat verandert er?",
+        "antwoord": "De volgorde is omgekeerd: Yara bovenaan, Daan onderaan. DESC betekent aflopend."
+      },
+      {
+        "vraag": "Klik naar `ORDER BY klas`. Wat valt op aan leerlingen met dezelfde klas?",
+        "antwoord": "Eerst staan de vier leerlingen van 4H, dan die van 4V. Binnen een klas kiest de database zelf de volgorde."
+      }
+    ],
+    "kern": "ORDER BY zet de rijen in volgorde, standaard oplopend (A naar Z, klein naar groot). Met DESC draai je dat om."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 9,
+    "slug": "count-telt-de-rijen",
+    "titel": "COUNT(*) telt de rijen",
+    "intro": "Je ziet de tabel cijfers (24 rijen). Klik op **Volgende**: de zoekopdracht telt de rijen in plaats van ze te laten zien.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: hoeveel rijen geeft `SELECT COUNT(*) FROM cijfers`? Klik daarna op **Volgende**.",
+        "antwoord": "Eén rij met het getal 24. Het resultaat is het aantal, niet de rijen zelf."
+      },
+      {
+        "vraag": "Klik nog een keer: er komt `WHERE cijfer < 5.5` bij. Welke uitkomst krijg je?",
+        "antwoord": "4. WHERE kiest eerst de rijen (de vier onvoldoendes) en COUNT(*) telt er daarna 4."
+      },
+      {
+        "vraag": "Klik naar het einde. Wat doet `AS onvoldoendes`?",
+        "antwoord": "Het geeft de kolom van het resultaat een eigen naam: onvoldoendes in plaats van COUNT(*)."
+      }
+    ],
+    "kern": "COUNT(*) telt de rijen die WHERE overlaat. Het resultaat is één rij met één getal."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 11,
+    "slug": "group-by",
+    "titel": "GROUP BY maakt één groep per waarde",
+    "intro": "Je ziet de tabel cijfers. Klik op **Volgende**: de rijen met dezelfde vak_id krijgen dezelfde kleur, komen bij elkaar te staan, en worden één regel per groep.",
+    "opdrachten": [
+      {
+        "vraag": "Klik twee keer. Hoeveel groepen zie je? Hoeveel rijen zitten in elke groep?",
+        "antwoord": "Drie groepen: vak 1 met 10 rijen, vak 2 met 6 rijen en vak 3 met 8 rijen."
+      },
+      {
+        "vraag": "Klik naar het einde. Hoeveel rijen heeft het resultaat, en hoeveel de tabel?",
+        "antwoord": "3 rijen in het resultaat, 24 in de tabel. Elke groep wordt één resultaatrij, met het aantal erbij."
+      },
+      {
+        "vraag": "Vak 4 (Biologie) staat in de tabel vakken. Komt het voor in het resultaat?",
+        "antwoord": "Nee. Er zijn geen cijfers voor vak 4, dus er is geen groep en dus ook geen resultaatrij."
+      }
+    ],
+    "kern": "GROUP BY maakt van alle rijen met dezelfde waarde één groep. Het resultaat heeft één rij per groep."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 13,
+    "slug": "hoeveel-cijfers-per-vak",
+    "titel": "Hoeveel cijfers heeft elk vak?",
+    "intro": "De vraag: hoeveel cijfers heeft elk vak, met het vak met de meeste cijfers bovenaan? Klik op **Volgende**: je bouwt de zoekopdracht stap voor stap, en aan het eind zie je een variant.",
+    "opdrachten": [
+      {
+        "vraag": "Klik naar stap 3. Hoeveel cijfers heeft elk vak?",
+        "antwoord": "Vak 1: 10, vak 2: 6 en vak 3: 8."
+      },
+      {
+        "vraag": "Klik naar stap 4. Wat doet `ORDER BY aantal DESC`?",
+        "antwoord": "Het vak met de meeste cijfers komt bovenaan: vak 1 (10), vak 3 (8), vak 2 (6)."
+      },
+      {
+        "vraag": "Klik naar het einde: er is `WHERE datum > '2026-10-31'` bij gekomen. Wat is het resultaat, en waarom?",
+        "antwoord": "Vak 1 met 4 cijfers en vak 3 met 2. WHERE kiest eerst de rijen na 31 oktober, en daarna maakt GROUP BY er groepen van."
+      },
+      {
+        "vraag": "In welke volgorde komen de onderdelen in de zoekopdracht?",
+        "antwoord": "SELECT, FROM, WHERE, GROUP BY, ORDER BY."
+      }
+    ],
+    "kern": "Een zoekopdracht kiest eerst de rijen (WHERE), maakt dan groepen (GROUP BY) en zet het resultaat ten slotte in volgorde (ORDER BY)."
+  }
+]

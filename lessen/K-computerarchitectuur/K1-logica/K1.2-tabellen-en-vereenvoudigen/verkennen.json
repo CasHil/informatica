@@ -1,0 +1,53 @@
+[
+  {
+    "component": "FormuleTabel",
+    "dia": 4,
+    "slug": "zes-formules-welke-zijn-gelijk",
+    "titel": "Zes formules: welke doen hetzelfde?",
+    "intro": "Bovenaan staan zes formules, **a** tot en met **f**. Hieronder bouw je een tabel met een kolom per formule. Klik op **Volgende** om de kolommen een voor een te zien. Zoek welke kolommen precies hetzelfde zijn.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de zes kolommen als ze er allemaal staan. Welke paren formules hebben dezelfde kolom?", "antwoord": "Drie paren: a en d (1, 1, 1, 0), b en f (1, 0, 0, 0) en c en e (0, 0, 1, 1). Zulke formules heten gelijk." },
+      { "vraag": "Formule a is `NOT (A AND B)` en formule b is `NOT A AND NOT B`. Ze lijken op elkaar. Zijn ze gelijk? Zoek een rij waar ze verschillen.", "antwoord": "Nee. In de rij A = 0, B = 1 geeft a een 1 en b een 0. Eén rij die verschilt is genoeg om niet gelijk te zijn." },
+      { "vraag": "Formule c is `A AND (A OR B)` en formule e is gewoon `A`. Wat zegt dat over de B in formule c?", "antwoord": "De B doet niets: de kolom van c is precies de kolom van A. Je kunt de formule dus vereenvoudigen tot `A`." }
+    ],
+    "kern": "Twee formules zijn gelijk als hun laatste kolom in elke rij hetzelfde is. Hoe ze er uitzien, zegt niets: de tabel beslist."
+  },
+  {
+    "component": "FormuleTabel",
+    "dia": 8,
+    "slug": "tabel-met-drie-ingangen",
+    "titel": "Een tabel met drie ingangen",
+    "intro": "Met drie ingangen (A, B en C) heeft de tabel meer rijen. Klik op **Volgende**: eerst verschijnen de rijen, daarna een kolom voor `A AND B`, een voor `NOT C` en als laatste de uitkomst van `(A AND B) OR NOT C`.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel rijen krijgt de tabel met drie ingangen? Klik daarna op Volgende.", "antwoord": "8 rijen. Elke extra ingang verdubbelt het aantal rijen: 2 ingangen geven 4 rijen, 3 ingangen geven 8." },
+      { "vraag": "In welke rijen is `A AND B` gelijk aan 1?", "antwoord": "Alleen in de laatste twee rijen (110 en 111): daar zijn A en B allebei 1. Wat C doet, maakt voor deze kolom niet uit." },
+      { "vraag": "In hoeveel van de 8 rijen is de uitkomst `(A AND B) OR NOT C` gelijk aan 1?", "antwoord": "In 5 rijen. De uitkomst is 1, 0, 1, 0, 1, 0, 1, 1 van boven naar beneden: 1 als C = 0 is (vier rijen), of als A en B allebei 1 zijn. Dat laatste telt maar één nieuwe rij mee (111), want rij 110 had al C = 0." }
+    ],
+    "kern": "Elke extra ingang verdubbelt het aantal rijen. Met een kolom per tussenstap houd je ook grote tabellen overzichtelijk."
+  },
+  {
+    "component": "Regels",
+    "dia": 11,
+    "slug": "de-morgan-stap-voor-stap",
+    "titel": "De Morgan: NOT naar binnen halen",
+    "intro": "Hier schrijf je `NOT (A AND NOT B)` om naar een kortere formule. Elke regel is een stap, met rechts de reden. Klik op **Volgende** voor de volgende stap.",
+    "opdrachten": [
+      { "vraag": "Wat gebeurt er met de AND als het NOT naar binnen gaat? Kijk bij regel 2.", "antwoord": "De AND wordt een OR, en elk deel krijgt zijn eigen NOT: `NOT A OR NOT NOT B`. Dat is de regel van De Morgan." },
+      { "vraag": "Waarom wordt `NOT NOT B` in regel 3 gewoon `B`?", "antwoord": "Twee keer omdraaien brengt je terug bij het begin: NOT NOT B is hetzelfde als B." },
+      { "vraag": "De laatste regel zegt dat beide formules dezelfde tabelkolom geven: 1, 1, 0, 1. Reken het voor de rij A = 1, B = 0 na met de begin- en de eindformule.", "antwoord": "Begin: `NOT (1 AND NOT 0)` is `NOT (1 AND 1)`, dus 0. Eind: `NOT 1 OR 0` is `0 OR 0`, dus 0. Allebei 0, net als in de kolom." }
+    ],
+    "kern": "Bij De Morgan gaat een NOT voor een haakje naar binnen en wisselen AND en OR van plaats. Dubbele NOT's heffen elkaar op."
+  },
+  {
+    "component": "FormuleTabel",
+    "dia": 13,
+    "slug": "bewijs-met-een-tabel",
+    "titel": "Bewijzen met een tabel: A AND (A OR B)",
+    "intro": "Je wilt laten zien dat `A AND (A OR B)` hetzelfde doet als `A`. Klik op **Volgende** om de kolommen `A OR B`, `A AND (A OR B)` en `A` te zien en vergelijk de laatste twee.",
+    "opdrachten": [
+      { "vraag": "Vergelijk de kolom `A AND (A OR B)` met de kolom `A`. Wat zie je?", "antwoord": "Ze zijn in alle vier de rijen hetzelfde (0, 0, 1, 1). Dus `A AND (A OR B)` is gelijk aan `A`." },
+      { "vraag": "Neem `NOT (A AND B)` en `NOT A AND NOT B` (uit de vorige pagina). In de rij A = 0, B = 0 geven ze allebei 1. Zijn ze dan gelijk?", "antwoord": "Nee. In de rij A = 0, B = 1 verschillen ze. Eén rij die klopt bewijst niets: je moet alle rijen vergelijken." }
+    ],
+    "kern": "Een tabel met alle rijen is een bewijs dat twee formules gelijk zijn. Een paar rijen is dat niet."
+  }
+]

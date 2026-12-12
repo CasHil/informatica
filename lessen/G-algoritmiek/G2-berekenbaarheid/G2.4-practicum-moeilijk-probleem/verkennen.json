@@ -1,0 +1,31 @@
+[
+  {
+    "component": "MeetVoorspel",
+    "dia": 3,
+    "slug": "rondreizen-meten-en-voorspellen",
+    "titel": "Rondreizen: meten en voorspellen",
+    "intro": "Een programma probeert alle rondreizen langs een aantal steden. In de tabel staat hoe lang het duurde bij 8, 9 en 10 steden (gemeten op een laptop). Kun je uit die tijden voorspellen hoe lang 11 steden duurt, zonder het te draaien? Klik op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de tijden voor 8, 9 en 10 steden. Met welke factor wordt het aantal routes groter bij elke stad erbij?", "antwoord": "Bij 9 steden 8 keer zoveel routes, bij 10 steden 9 keer zoveel. De factor stijgt elke keer met 1, en de tijd groeit ongeveer met dezelfde factor mee." },
+      { "vraag": "Voorspel eerst de tijd voor 11 steden, en klik dan. Wat voorspelt de tabel, en wat is er gemeten?", "antwoord": "Voorspeld: ongeveer 17 seconden (10 keer zoveel als 1,7 s). Gemeten: 21 seconden. Iets langer, maar dezelfde orde van grootte." },
+      { "vraag": "Klik naar het eind. Hoe lang duurt het bij 15 steden, volgens de voorspelling?", "antwoord": "Ongeveer 4,7 dagen. Het is te lang om af te wachten, dus je rekent het uit zonder het te draaien." },
+      { "vraag": "Waarom wordt de tijd bij elke stad erbij steeds sneller langer?", "antwoord": "De factor wordt steeds groter: × 8, × 9, × 10, × 11, enzovoort. Bij 2ⁿ blijft de factor steeds 2. Hier groeit de factor zelf ook." }
+    ],
+    "kern": "Je hoeft een langzaam programma niet te laten draaien om te weten hoe lang het duurt. Meet een paar kleine gevallen, kijk naar de factor en reken door."
+  },
+  {
+    "component": "MeetVoorspel",
+    "dia": 6,
+    "slug": "rugzak-meten-en-voorspellen",
+    "titel": "De rugzak: meten, voorspellen en de grens van een minuut",
+    "intro": "Hetzelfde idee voor de rugzak: het programma probeert alle rugzakken. In de tabel staan gemeten tijden bij 14, 16 en 18 voorwerpen. Klik op **Volgende**: eerst de factor, dan de voorspellingen, dan de controle en de grens van een minuut.",
+    "stappen": 3,
+    "opdrachten": [
+      { "vraag": "Er komen telkens twee voorwerpen bij. Met welke factor wordt de tijd groter?", "antwoord": "Ongeveer 4 keer zoveel (3,9 en 4,4). Eén voorwerp erbij geeft dus ongeveer twee keer zoveel tijd: 2 · 2 = 4." },
+      { "vraag": "Voorspel eerst: hoe lang duurt 20 voorwerpen? Klik naar de voorspelling en daarna naar de controle.", "antwoord": "Voorspeld: ongeveer 2,7 seconden. Gemeten: 2,9 seconden. Het klopt goed." },
+      { "vraag": "Je wilt dat het programma binnen een minuut klaar is. Hoeveel voorwerpen kun je hoogstens aan?", "antwoord": "Hoogstens 24 voorwerpen: 24 duurt ongeveer 52 seconden, 26 voorwerpen ongeveer 3,8 minuten." },
+      { "vraag": "Je koopt een computer die 4 keer zo snel is. Hoeveel voorwerpen kun je er dan extra mee?", "antwoord": "Maar 2 extra: 4 keer zo snel is één keer 4,4 minder, en elke twee voorwerpen kosten juist 4,4 keer zoveel tijd. De grens verschuift dus met 2." }
+    ],
+    "kern": "De grens van haalbaar is een getal: de grootste n waarvoor alles proberen binnen de tijd klaar is. Bij exponentiële groei schuift die grens maar een paar stappen op als de computer sneller wordt."
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "component": "Hardop",
+    "dia": 4,
+    "slug": "de-hardoptoets",
+    "titel": "De hardoptoets: werkt het nog als je het zegt?",
+    "intro": "Vijf verzonnen ontwerpen. Bij elk ontwerp stel je één vraag: werkt het nog als de maker hardop zegt wat hij doet? Beslis eerst zelf, klik dan op **Volgende**. Dan zie je wat de maker zegt en of het nog werkt. Onderaan komt een rij met de uitkomsten.",
+    "opdrachten": [
+      {
+        "vraag": "Beslis bij elk ontwerp eerst: ja of nee. Klik dan door. Hoeveel werken nog en hoeveel niet?",
+        "antwoord": "Twee werken nog (Leerlijn met de reeks en de herinnering van Dommel om 21:00) en drie niet (de kleine Nee van Dommel, de melding van Kletsnet en het voor-aangevinkte vakje van Klikkoop)."
+      },
+      {
+        "vraag": "Kijk naar het ontwerp van Dommel met een kleine Nee. Waarom werkt het niet meer als de maker zegt: Ik maak Nee klein, zodat je hem over het hoofd ziet?",
+        "antwoord": "Zodra je weet dat Nee met opzet klein is, zoek je hem juist. Het ontwerp werkt alleen als je het niet merkt."
+      },
+      {
+        "vraag": "Wat hebben de drie ontwerpen die niet werken met elkaar gemeen?",
+        "antwoord": "Ze rekenen erop dat de gebruiker het niet merkt of niet doorheeft. Ontwerpen die wel werken, kunnen ook als de gebruiker weet hoe ze werken."
+      }
+    ],
+    "kern": "Een eerlijk ontwerp werkt ook als de maker hardop zegt wat hij doet. Werkt het alleen als je het niet merkt, dan is het manipuleren."
+  },
+  {
+    "component": "Toetsen",
+    "dia": 13,
+    "slug": "drie-toetsen-en-een-herontwerp",
+    "titel": "Drie toetsen en een herontwerp",
+    "intro": "Fitrun (verzonnen) geeft een gratis proefweek en rekent daarna automatisch. Je legt drie toetsen aan: hardop, mijn doel en uitweg. Klik op **Volgende** voor elke toets, dan het oordeel en dan het herontwerp.",
+    "opdrachten": [
+      {
+        "vraag": "Bij toets 1 (hardop): wat zou de maker hardop zeggen en werkt het dan nog?",
+        "antwoord": "We rekenen erop dat je vergeet op te zeggen. Dan werkt het niet meer: je zet een herinnering. Toets 1 zakt."
+      },
+      {
+        "vraag": "Hoeveel toetsen zakken en welke? Wat is het oordeel?",
+        "antwoord": "Twee zakken: hardop en uitweg (opzeggen kan alleen in de winkel). Alleen toets 2 slaagt, want gratis proberen wil de gebruiker zelf. Het oordeel: manipuleren."
+      },
+      {
+        "vraag": "Ga naar het herontwerp. Wat verandert er, en wat blijft hetzelfde?",
+        "antwoord": "Het doel van de maker blijft: abonnees krijgen. De methode verandert: op dag 6 een melding met de prijs, en opzeggen kost één tik. De maker krijgt waarschijnlijk minder abonnees, maar de toetsen slagen."
+      }
+    ],
+    "kern": "Een ontwerp is manipulerend als het zakt voor de toets hardop of uitweg. Het doel van de maker mag blijven. Verander de methode.",
+    "props": {
+      "kort": false
+    }
+  }
+]

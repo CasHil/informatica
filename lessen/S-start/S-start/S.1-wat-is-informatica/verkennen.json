@@ -1,0 +1,71 @@
+[
+  {
+    "component": "Rivier",
+    "slug": "wolf-geit-en-kool",
+    "titel": "Hoe krijg je alles naar de overkant?",
+    "intro": "Een boer moet een wolf, een geit en een kool over de rivier brengen. Hij kan in zijn boot maar één ding tegelijk meenemen. Tik op de wolf, de geit of de kool aan de kant van de boot en klik op **Vaar over**. Laat je wolf en geit alleen, of geit en kool alleen, dan wordt er iets opgegeten.",
+    "opdrachten": [
+      {
+        "vraag": "Zet eerst de wolf in de boot en vaar over. Wat gebeurt er, en hoe ga je daarna verder?",
+        "antwoord": "De geit blijft alleen met de kool achter en eet die op. Klik op **Stap terug** en probeer iets anders."
+      },
+      {
+        "vraag": "Vind een oplossing. Wie neem je als eerste mee?",
+        "antwoord": "De geit: dan blijven wolf en kool achter, en die doen elkaar niets. Zo kom je niet in de problemen."
+      },
+      {
+        "vraag": "Probeer het zo kort mogelijk. Hoeveel overtochten heeft de kortste oplossing, en hoe gaat hij?",
+        "antwoord": "7 overtochten: geit heen, boer alleen terug, wolf heen, geit terug, kool heen, boer alleen terug, geit heen."
+      },
+      {
+        "vraag": "Er zijn twee verschillende oplossingen van 7 overtochten. Wat is het verschil?",
+        "antwoord": "De 3e en de 5e overtocht (wolf en kool) mogen van plek wisselen: je kunt eerst de wolf en dan de kool brengen, of eerst de kool en dan de wolf."
+      }
+    ],
+    "kern": "Een probleem als dit los je op met stappen, en na elke stap controleer je of de regels nog kloppen. Loop je vast, dan ga je een stap terug en probeer je iets anders."
+  },
+  {
+    "component": "ToestandKaart",
+    "dia": 10,
+    "slug": "kaart-van-toestanden-bouwen",
+    "titel": "Een kaart van alle toestanden maken",
+    "intro": "Een toestand schrijf je als wie links staat | wie rechts staat. B is de boer, W de wolf, G de geit en K de kool. Dus BWGK | - is het begin: iedereen links. Klik op **Volgende**: de kaart groeit stap voor stap.",
+    "opdrachten": [
+      {
+        "vraag": "Klik één keer. De boer kan vier dingen doen vanaf het begin. Welke vier toestanden ontstaan?",
+        "antwoord": "Alleen varen, of met de wolf, de geit of de kool meenemen. Dat geeft vier nieuwe toestanden."
+      },
+      {
+        "vraag": "Klik nog een keer. Hoeveel van die vier zijn veilig, en welke?",
+        "antwoord": "Maar één: de geit meenemen (WK | BG). Bij de andere drie blijft er links iets achter dat wordt opgegeten. Die zijn doorgestreept."
+      },
+      {
+        "vraag": "Klik naar stap 4. Waarom splitst de kaart daar?",
+        "antwoord": "Vanaf BWK | G kan de boer de wolf meenemen (K | BWG) of de kool (W | BGK). Beide zijn veilig, dus je krijgt twee nieuwe toestanden."
+      }
+    ],
+    "kern": "Een kaart van toestanden laat alle veilige situaties zien en welke overtochten ze verbinden. Zo kun je een probleem tekenen in plaats van steeds opnieuw uitproberen."
+  },
+  {
+    "component": "ToestandKaart",
+    "dia": 13,
+    "slug": "kaart-lezen-routes",
+    "titel": "Elke route van begin naar eind is een oplossing",
+    "intro": "Dit is de hele kaart: 10 toestanden en de overtochten ertussen. Klik op **Volgende**: je ziet de routes die van het begin (BWGK | -) naar het eind (- | BWGK) lopen.",
+    "opdrachten": [
+      {
+        "vraag": "Klik één keer. Hoeveel overtochten heeft de route die oplicht?",
+        "antwoord": "7 overtochten: het aantal lijnen tussen begin en eind. In deze route neem je eerst de wolf mee, daarna de kool."
+      },
+      {
+        "vraag": "Klik nog een keer. Wat is er anders aan de tweede route?",
+        "antwoord": "Hij loopt via de andere tak: je neemt eerst de kool mee en daarna de wolf. Ook 7 overtochten."
+      },
+      {
+        "vraag": "Klik nog een keer. Kan het in minder dan 7 overtochten? Hoe zie je dat op de kaart?",
+        "antwoord": "Nee. Elke route van begin naar eind gaat over minstens 7 lijnen."
+      }
+    ],
+    "kern": "Op de kaart is elke route van begin naar eind een oplossing. De kortste route is de kortste oplossing."
+  }
+]

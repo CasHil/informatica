@@ -1,0 +1,16 @@
+[
+  {
+    "component": "DataLagen",
+    "slug": "wat-weet-je-over-daan",
+    "titel": "Wat kun je afleiden uit losse gegevens over Daan?",
+    "intro": "Daan is een verzonnen leerling. Links zie je zijn week, verdeeld in dagen en dagdelen. Rechts staat een kaart met wat je over hem weet. Het begint met alleen zijn rooster. Bij elke stap met **Volgende** komt er een soort gegevens bij. Kijk wat je steeds meer over Daan kunt zeggen.",
+    "opdrachten": [
+      { "vraag": "Kijk eerst alleen naar het rooster. Wat weet je over Daan, en wat niet?", "antwoord": "Hij zit op het Lindehof in 4 havo, en op woensdag is zijn les uit om 12:30. Verder weet je niets: niet waar hij woont of wat hij doet buiten school." },
+      { "vraag": "Klik naar stap 1, de plekken. Wat kun je er nu bij zeggen?", "antwoord": "Hij slaapt in Oostwijk, zit woensdagavond in de sporthal en vrijdagavond ver weg. Nu weet je ook waar hij woont en waar hij 's avonds is." },
+      { "vraag": "Klik naar stap 2, de aankopen. Welke dingen kun je er nu bij verbinden, bijvoorbeeld op woensdag en donderdag?", "antwoord": "Woensdag koopt hij sportdrank (sporthal), donderdag zalf (praktijk): hij sport, en misschien heeft hij een blessure. Vrijdag koopt hij een concertkaartje." },
+      { "vraag": "Klik naar stap 3. Welke drie dingen leidt het systeem af, en kreeg Daan ooit te horen dat dit gebeurt?", "antwoord": "Hij woont in Oostwijk, sport (met een blessure) en is vrijdagavond waarschijnlijk weg. Geen van die gegevens was opgeschreven: ze zijn afgeleid uit losse stukjes." },
+      { "vraag": "Is één soort gegevens al voldoende om dit te weten? Waarom werkt het samen veel sterker?", "antwoord": "Nee. Alleen het rooster of alleen de aankopen zegt weinig. Pas door de lagen te combineren (rooster, plekken en aankopen) krijg je een profiel." }
+    ],
+    "kern": "Losse gegevens lijken onschuldig, maar samen geven ze een profiel. Wie rooster, plekken en aankopen combineert, kan dingen afleiden die niemand je vertelde."
+  }
+]

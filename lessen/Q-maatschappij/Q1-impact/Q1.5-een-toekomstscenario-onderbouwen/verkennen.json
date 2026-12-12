@@ -1,0 +1,48 @@
+[
+  {
+    "component": "Toekomstlijnen",
+    "slug": "drie-lijnen-door-dezelfde-punten",
+    "titel": "Drie lijnen door dezelfde punten",
+    "intro": "De punten zijn het aantal scholen (verzonnen) dat een leerhulp-app gebruikt, van de 1000 scholen in de regio. Met **Volgende** komen er drie lijnen bij die allemaal door de punten gaan, maar daarna anders doorlopen.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: hoeveel scholen gebruiken de app in 2036? Kijk daarna naar de lineaire lijn.",
+        "antwoord": "Lineair (elk jaar evenveel erbij, nu 70 per jaar) geeft in 2036 ongeveer 860 scholen."
+      },
+      {
+        "vraag": "Klik op **Volgende** voor de exponentiële lijn. Waar loopt hij uit het beeld?",
+        "antwoord": "Rond 2029. Elk jaar komt er ongeveer 1,9 keer zoveel bij, dus de lijn passeert al na drie jaar de 1000 scholen. Meer scholen dan er zijn kan niet."
+      },
+      {
+        "vraag": "De derde lijn (verzadiging) stopt bij 400. Wat is de aanname?",
+        "antwoord": "Dat er een grens is: ongeveer 400 scholen willen of kunnen de app gebruiken. Daarna groeit het niet meer."
+      },
+      {
+        "vraag": "Alle drie de lijnen passen bij de gegevens tot nu toe. Hoe kies je dan?",
+        "antwoord": "Je kunt dat niet uit de punten alleen halen. Je kiest met een aanname over de toekomst, en schrijft die erbij."
+      }
+    ],
+    "kern": "Dezelfde gegevens passen bij verschillende lijnen. Wat er daarna gebeurt, hangt af van de aanname die je kiest."
+  },
+  {
+    "component": "Ketenkans",
+    "slug": "kans-op-een-lang-verhaal",
+    "titel": "Hoe kansrijk is een lang verhaal?",
+    "intro": "Een toekomstverhaal bestaat uit schakels. Elke schakel heeft 80% kans, als de vorige gebeurt. Met **Volgende** voeg je een schakel toe en zie je onder de keten wat de kans op het hele verhaal is.",
+    "opdrachten": [
+      {
+        "vraag": "Hoe groot is de kans op het hele verhaal met één schakel? Met twee?",
+        "antwoord": "Met één schakel 80%. Met twee 64%: 0,8 keer 0,8."
+      },
+      {
+        "vraag": "Voorspel: bij hoeveel schakels zakt de kans onder de 50%? Klik daarna door.",
+        "antwoord": "Bij vier schakels: 41%. Bij drie is het nog 51%."
+      },
+      {
+        "vraag": "Elke schakel is op zich waarschijnlijk (80%). Waarom is een verhaal met vijf schakels dan toch onwaarschijnlijk?",
+        "antwoord": "Je vermenigvuldigt de kansen: 0,8 vijf keer met zichzelf is 33%. Elke schakel erbij maakt het hele verhaal minder waarschijnlijk."
+      }
+    ],
+    "kern": "Een verhaal met meer schakels is minder waarschijnlijk, ook als elke schakel op zich waarschijnlijk is. Houd een onderbouwd scenario daarom kort."
+  }
+]

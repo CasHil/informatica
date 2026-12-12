@@ -1,0 +1,48 @@
+[
+  {
+    "component": "Getallenlijn",
+    "dia": 7,
+    "slug": "range-op-een-getallenlijn",
+    "titel": "range op een getallenlijn",
+    "intro": "Hier zie je welke getallen `range` oplevert. De start is een dichte stip, de stop is een open rondje dat niet meedoet. Klik op **Volgende** om de getallen één voor één te zien verschijnen. Bij 'Probeer zelf' vul je zelf een start, een stop en een stap in.",
+    "stappenMax": 13,
+    "instellingen": {
+      "start": { "label": "Start", "uitleg": "Het eerste getal, van 0 tot 12.", "min": 0, "max": 12, "stap": 1 },
+      "stop": { "label": "Stop", "uitleg": "Het getal waar je voor stopt, van 0 tot 12. Dat getal zelf doet niet mee.", "min": 0, "max": 12, "stap": 1 },
+      "stap": { "label": "Stap", "uitleg": "Hoeveel erbij bij elk getal, van 1 tot 5.", "min": 1, "max": 5, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel welke getallen `range(5)` oplevert. Loop daarna de stappen door.", "antwoord": "0, 1, 2, 3 en 4: vijf getallen. Het telt vanaf 0 en stopt vóór 5. De 5 doet niet mee." },
+      { "vraag": "Zet de start op 2 en de stop op 7. Hoeveel getallen krijg je, en welke?", "antwoord": "Vijf getallen: 2, 3, 4, 5 en 6. Het aantal is stop min start: 7 − 2 = 5." },
+      { "vraag": "Zet de start op 1, de stop op 10 en de stap op 3. Welke getallen krijg je, en waarom is 10 er niet bij?", "antwoord": "1, 4 en 7. Het volgende getal zou 10 zijn, maar dat is de stop en die doet niet mee." },
+      { "vraag": "Zet de start op 5 en de stop op 2. Wat levert dat op?", "antwoord": "Geen enkel getal. De start is niet kleiner dan de stop, dus de lus draait nul keer." }
+    ],
+    "kern": "`range(start, stop, stap)` geeft de getallen vanaf `start`, steeds `stap` erbij, zolang ze kleiner zijn dan `stop`. De stop zelf doet nooit mee."
+  },
+  {
+    "component": "Getallenlijn",
+    "dia": 12,
+    "slug": "wat-levert-deze-range",
+    "titel": "Probeer het uit: wat levert deze range?",
+    "intro": "Je stelt zelf een start, een stop en een stap in met de knoppen. Na elke verandering zijn de getallen weer verborgen: voorspel eerst en klik dan op **Volgende** of op alle getallen tegelijk.",
+    "opdrachten": [
+      { "vraag": "Begin met start 2, stop 8 en stap 2. Voorspel de getallen en controleer het.", "antwoord": "2, 4 en 6. Het volgende getal, 8, is de stop en doet niet mee." },
+      { "vraag": "Kun je zo instellen dat de stop er wél in zit? Probeer een stop die niet precies op een getal van je rij valt, bijvoorbeeld start 2, stop 7 en stap 2.", "antwoord": "Dan komen 2, 4 en 6 eruit. De 7 is geen getal van de rij, en wat je stopt-getal ook is, het doet nooit mee." },
+      { "vraag": "Zoek een instelling waarbij er geen enkel getal uitkomt.", "antwoord": "Zet de start gelijk aan of boven de stop, bijvoorbeeld start 8 en stop 8. Dan is er niets dat kleiner is dan de stop." }
+    ],
+    "kern": "Voorspel een `range` altijd zo: begin bij de start, tel steeds de stap erbij op en stop vóór de stop."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 13,
+    "slug": "een-totaal-laten-groeien",
+    "titel": "Een totaal groeit elke ronde een stukje",
+    "intro": "Dit programma telt de getallen van 1 tot en met 4 bij elkaar op. Klik op **Volgende** en kijk naar de vakjes `i` en `totaal` in het geheugen.",
+    "opdrachten": [
+      { "vraag": "Wat zit er in `totaal` na elke ronde van de lus?", "antwoord": "Na ronde 1: 1. Daarna 3, dan 6 en na de vierde ronde 10. Elke ronde komt er `i` bij." },
+      { "vraag": "Welke waarden krijgt `i`, en waarom komt de 5 er niet bij?", "antwoord": "1, 2, 3 en 4. `range(1, 5)` stopt vóór 5." },
+      { "vraag": "Waarom staat `print(totaal)` niet ingesprongen, en wat gebeurt er als hij wel ingesprongen was?", "antwoord": "Zonder inspringing draait hij één keer, na de lus: `10`. Ingesprongen zou hij elke ronde draaien en zie je 1, 3, 6 en 10." }
+    ],
+    "kern": "Begin met een totaal van 0 en tel er in de lus elke ronde iets bij op. Na de lus staat de som in het vakje."
+  }
+]

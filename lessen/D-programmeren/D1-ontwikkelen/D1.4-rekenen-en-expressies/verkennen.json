@@ -1,0 +1,66 @@
+[
+  {
+    "component": "Verdeel",
+    "slug": "hoe-vaak-past-het",
+    "titel": "Hoe vaak past 60 in 200?",
+    "intro": "De balk is 200 minuten lang. Bij elke stap gaat er een heel uur van 60 minuten af, tot er geen heel uur meer past. Klik op **Volgende**. Aan het eind krijgen de twee uitkomsten hun Python-teken. Daaronder kun je zelf andere getallen invullen.",
+    "stappenMax": 15,
+    "instellingen": {
+      "totaal": { "label": "Totaal aantal minuten", "uitleg": "Een getal van 20 tot 240.", "min": 20, "max": 240, "stap": 1 },
+      "per": { "label": "Minuten per uur", "uitleg": "Een getal van 20 tot 120.", "min": 20, "max": 120, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Klik door het voorbeeld. Hoeveel hele uren passen er in 200 minuten, en hoeveel minuten blijven er over?", "antwoord": "3 hele uren en 20 minuten over. In Python: `200 // 60` is 3 en `200 % 60` is 20." },
+      { "vraag": "Zet het totaal op 180. Wat is de rest nu, en hoe zie je dat aan de balk?", "antwoord": "De rest is 0: 180 is precies 3 keer 60. Er blijft geen stukje over, en `180 % 60` is 0." },
+      { "vraag": "Zet het totaal op 50 met 60 minuten per uur. Hoeveel hele uren passen er, en wat is de rest?", "antwoord": "Geen enkel uur past: `50 // 60` is 0. De hele 50 minuten blijft over: `50 % 60` is 50." }
+    ],
+    "kern": "`//` geeft hoe vaak iets er helemaal in past, `%` geeft wat er overblijft. Samen verdelen ze een totaal in hele groepen en een rest."
+  },
+  {
+    "component": "Voorspel",
+    "dia": 8,
+    "slug": "delen-in-python",
+    "titel": "Wat komt eruit bij /, // en %?",
+    "intro": "Vier rekenopdrachten met delen. Bij elke staat een vraagteken. Bedenk eerst zelf wat Python teruggeeft en klik dan op **Volgende** om het antwoord te zien.",
+    "opdrachten": [
+      { "vraag": "Voorspel `7 / 2` en `6 / 2`. Wat valt je op aan het type van het tweede antwoord?", "antwoord": "`7 / 2` is `3.5` en `6 / 2` is `3.0`. Delen met één schuine streep geeft altijd een kommagetal (`float`), ook als het precies uitkomt." },
+      { "vraag": "Wat doet `7 // 2`, met twee schuine strepen?", "antwoord": "`3`: hoe vaak 2 er helemaal in 7 past, als heel getal." },
+      { "vraag": "En `7 % 2`? Hoe hangt dat samen met `7 // 2`?", "antwoord": "`1`, de rest. Twee keer 3 is 6, en dan blijft er 1 van de 7 over." }
+    ],
+    "kern": "`/` geeft altijd een kommagetal. `//` geeft het aantal hele keren, `%` geeft de rest."
+  },
+  {
+    "component": "Uitrekenen",
+    "dia": 10,
+    "slug": "volgorde-van-rekenen",
+    "titel": "In welke volgorde rekent Python?",
+    "intro": "Hier zie je hoe Python een som uitrekent, stap voor stap. Bij elke klik op **Volgende** licht het stuk op dat nu aan de beurt is, en daarna komt er een regel bij waarin dat stuk door zijn uitkomst is vervangen. Kies zelf een andere som bij 'Probeer zelf'.",
+    "stappenMax": 8,
+    "instellingen": {
+      "expressie": {
+        "label": "De som",
+        "uitleg": "Kies een som en kijk in welke volgorde Python hem uitrekent.",
+        "opties": ["2 + 3 * 4", "(2 + 3) * 4", "7 + 8 + 6 / 3", "(7 + 8 + 6) / 3", "10 - 4 / 2", "10 - 2 - 3", "2 ** 3 ** 2", "17 // 5 + 17 % 5"]
+      }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel de uitkomst van `2 + 3 * 4`: 20 of 14? Loop daarna de stappen door.", "antwoord": "14. Keer gaat voor plus: eerst `3 * 4 = 12`, dan `2 + 12 = 14`." },
+      { "vraag": "Kies nu `(2 + 3) * 4`. Zelfde getallen en tekens, welke uitkomst krijg je?", "antwoord": "20. De haakjes gaan voor: eerst `2 + 3 = 5`, dan `5 * 4 = 20`. Met haakjes bepaal jij de volgorde." },
+      { "vraag": "Kies `7 + 8 + 6 / 3`, bedoeld als gemiddelde van 7, 8 en 6. Klopt de uitkomst, en waarom niet?", "antwoord": "Nee, het wordt 17.0. Eerst `6 / 3 = 2.0`, dan `7 + 8 = 15` en `15 + 2.0 = 17.0`. Het gemiddelde is 7.0: dat kan alleen met haakjes, dus `(7 + 8 + 6) / 3`." },
+      { "vraag": "Kies `10 - 2 - 3`. Wat gebeurt er als twee tekens even sterk zijn?", "antwoord": "Python rekent van links naar rechts: `10 - 2 = 8`, dan `8 - 3 = 5`." }
+    ],
+    "kern": "Python rekent eerst wat tussen haakjes staat, dan machten, dan keer en delen, dan plus en min. Even sterke tekens gaan van links naar rechts."
+  },
+  {
+    "component": "Uitrekenen",
+    "dia": 15,
+    "slug": "een-expressie-wordt-een-waarde",
+    "titel": "Een expressie wordt eerst één waarde",
+    "intro": "Hier staat een som met een variabele erin: `minuten // 60`. Het doel is het vakje `uren`. Klik op **Volgende** en kijk wat er eerst gebeurt, en wanneer het vakje pas verandert.",
+    "opdrachten": [
+      { "vraag": "Wat doet Python als eerste met de naam `minuten`?", "antwoord": "Hij kijkt in het vakje `minuten` en zet de waarde 200 op die plek in de som." },
+      { "vraag": "Wat wordt de som `200 // 60`, en op welk moment gaat de uitkomst het vakje `uren` in?", "antwoord": "`200 // 60` is 3. Pas als de hele som is uitgerekend gaat die 3 in het vakje `uren`: bij de laatste stap." }
+    ],
+    "kern": "Een expressie wordt eerst helemaal uitgerekend tot één waarde. Pas daarna wordt die waarde in het vakje links van het `=` gezet."
+  }
+]

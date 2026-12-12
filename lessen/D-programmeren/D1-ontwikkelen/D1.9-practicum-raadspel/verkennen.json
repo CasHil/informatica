@@ -1,0 +1,20 @@
+[
+  {
+    "component": "Spelverloop",
+    "slug": "het-raadspel-als-stroomschema",
+    "titel": "Het raadspel als stroomschema",
+    "intro": "Links staat het plan van het raadspel als stroomschema, rechts een voorbeeldspel. Het geheime getal is 37 en de speler gokt 50, 25 en 37. Klik op **Volgende**: het blokje dat nu aan de beurt is licht op, en de pijl terug licht op als er een nieuwe ronde begint. Bij 'Probeer zelf' kies je zelf een geheim getal en gokken.",
+    "stappenMax": 19,
+    "instellingen": {
+      "geheim": { "label": "Het geheime getal", "uitleg": "Een getal van 1 tot 100.", "min": 1, "max": 100, "stap": 1 },
+      "gokken": { "label": "De gokken van de speler", "uitleg": "Getallen, gescheiden door komma's (hoogstens 6). Eindig met het geheime getal, dan is het spel klaar.", "max": 6 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop het voorbeeldspel door. Hoe vaak wordt het geheime getal gekozen, en hoe vaak wordt er om een gok gevraagd?", "antwoord": "Het geheime getal één keer, vóór de lus. Er wordt 3 keer om een gok gevraagd: één keer per ronde van de lus." },
+      { "vraag": "Wat antwoordt de computer op 50 en op 25, en waarom?", "antwoord": "Op 50 zegt hij `Lager`: 50 is groter dan 37. Op 25 zegt hij `Hoger`: 25 is kleiner dan 37. Op 37 zegt hij `Goed geraden!` en stopt het spel." },
+      { "vraag": "Zet het geheime getal op 60 en de gokken op 50, 75, 60. Hoeveel ronden duurt het spel nu?", "antwoord": "3 ronden: 50 geeft `Hoger`, 75 geeft `Lager` en 60 is goed." },
+      { "vraag": "Zet het geheime getal op 40 en geef maar één gok: 40. Hoe lang duurt het spel?", "antwoord": "Eén ronde: de eerste gok is meteen goed. De pijl terug naar het begin van de lus wordt dan nooit genomen." }
+    ],
+    "kern": "Het raadspel is een lus: kies één keer een geheim getal, en herhaal dan 'vraag een gok, vergelijk, geef een antwoord' tot de gok goed is."
+  }
+]

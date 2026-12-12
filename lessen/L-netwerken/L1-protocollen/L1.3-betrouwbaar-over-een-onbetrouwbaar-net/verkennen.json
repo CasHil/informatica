@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Herstel",
+    "dia": 8,
+    "slug": "een-stuk-raakt-zoek",
+    "titel": "Een stuk raakt zoek: hoe herstelt de zender?",
+    "intro": "De zender stuurt het woord KANAAL in zes genummerde stukken over een kanaal dat dingen kwijtraakt. Bovenaan staat de zender, onderaan de ontvanger. Klik op **Volgende** om het verhaal stap voor stap te volgen. Onderaan staat hoeveel stukken er verstuurd zijn.",
+    "opdrachten": [
+      { "vraag": "Stuk 2 raakt zoek. Wat ziet de zender daarvan?", "antwoord": "Niets: alleen dat er geen bevestiging komt voor stuk 2. Hij weet niet of het stuk kwijt is of de bevestiging." },
+      { "vraag": "Wat doet de zender na de time-out, en hoeveel stukken zijn er dan in totaal verstuurd?", "antwoord": "Hij stuurt stuk 2 opnieuw. Er zijn dan 7 stukken verstuurd (6 en 1 opnieuw)." },
+      { "vraag": "Waarom wacht de zender eerst een tijd (de time-out) voor hij opnieuw stuurt?", "antwoord": "Een bevestiging kan gewoon wat later komen. Wacht de zender niet, dan stuurt hij onnodig stukken dubbel." }
+    ],
+    "kern": "De zender merkt een verloren stuk alleen doordat de bevestiging uitblijft. Na een time-out stuurt hij dat stuk opnieuw."
+  },
+  {
+    "component": "Herstel",
+    "dia": 10,
+    "slug": "een-bevestiging-raakt-zoek",
+    "titel": "Ook een bevestiging kan zoekraken",
+    "intro": "Nu raakt niet alleen stuk 2 zoek, maar ook de bevestiging van stuk 5. Klik op **Volgende** en let op wat de zender weet en wat de ontvanger heeft.",
+    "opdrachten": [
+      { "vraag": "De zender mist twee bevestigingen: van stuk 2 en van stuk 5. Weet hij welke stukken niet aangekomen zijn?", "antwoord": "Nee. Hij ziet twee keer stilte. Bij stuk 2 is het stuk kwijt, bij stuk 5 alleen de bevestiging. Aan de stilte zie je het verschil niet." },
+      { "vraag": "Stuk 5 wordt opnieuw gestuurd. Heeft de ontvanger het stuk al? Wat doet hij ermee?", "antwoord": "Ja, hij had het al. Hij gooit het dubbele stuk weg, maar stuurt wel weer een bevestiging. Zo weet de zender eindelijk dat het goed is." },
+      { "vraag": "Hoeveel stukken zijn er in totaal verstuurd, en hoeveel waren er echt kwijt?", "antwoord": "8 verstuurd (6 en 2 opnieuw). Er was maar 1 stuk echt kwijt (stuk 2); stuk 5 werd voor niets opnieuw gestuurd." }
+    ],
+    "kern": "De zender weet niet waarom een bevestiging uitblijft. Daarom stuurt hij soms iets dubbel, en de ontvanger moet dubbele stukken kunnen weggooien."
+  }
+]

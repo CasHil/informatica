@@ -1,0 +1,33 @@
+[
+  {
+    "component": "ZoekKaarten",
+    "slug": "zoek-het-getal-op-de-kaarten",
+    "titel": "Zoek het getal tussen de dichte kaarten",
+    "intro": "Alle kaarten liggen dicht en de getallen liggen door elkaar. Je zoekt het getal bovenaan. Klik een kaart om hem om te draaien en kijk of je het getal hebt. Probeer met zo weinig mogelijk kaarten het getal te vinden.",
+    "opdrachten": [
+      { "vraag": "Speel **Ronde 1** (je zoekt 58). Je hebt geen aanwijzing waar het getal ligt. Hoeveel kaarten moet je in het slechtste geval omdraaien?", "antwoord": "Alle 16. Omdat de rij door elkaar ligt, vertelt een kaart je niets over de andere kaarten. Je kunt alleen één voor één kijken." },
+      { "vraag": "Klik bij Ronde 1 op **Van voor naar achter**. Na hoeveel kaarten vind je 58?", "antwoord": "Na 12 kaarten: 58 ligt op plek 11, en je telt plek 0 mee." },
+      { "vraag": "Speel **Ronde 2** (je zoekt 44) en klik op **Van voor naar achter**. Wanneer weet je zeker dat 44 er niet in zit?", "antwoord": "Pas als alle 16 kaarten om zijn. Een getal dat er niet in zit is het ergste geval: je moet de hele rij bekijken." },
+      { "vraag": "Speel **Ronde 3** (je zoekt 8). Hoeveel kaarten kost dat van voor naar achter, en hoe komt dat?", "antwoord": "4 kaarten, want 8 ligt op plek 3. Hoe vaker je gelukkig vooraan raakt, hoe sneller het gaat, maar je weet dat van tevoren niet." }
+    ],
+    "kern": "Ligt de rij door elkaar, dan kun je niets slimmers doen dan van voor naar achter kijken. Het ergste geval is dat het getal helemaal achteraan ligt of er niet in zit: dan bekijk je alle kaarten."
+  },
+  {
+    "component": "LineairSpoor",
+    "slug": "lineair-zoeken-stap-voor-stap",
+    "titel": "Lineair zoeken, stap voor stap",
+    "intro": "Hier zie je lineair zoeken. Eén wijzer, **i**, loopt van voor naar achter. Elk vakje dat is bekeken, wordt grijs. Onder de rij staat bij elke stap de gedachte erbij, en het aantal vergelijkingen tot nu toe. Ga met **Volgende** door de stappen.",
+    "stappenMax": 13,
+    "instellingen": {
+      "doel": { "label": "Het getal dat je zoekt", "uitleg": "Kies een getal uit de rij, of juist een getal dat er niet in staat.", "min": 0, "max": 99, "stap": 1 },
+      "lijst": { "label": "De rij", "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 12).", "max": 12 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop het voorbeeld door (je zoekt 36). Op welke plek staat 36, en hoeveel vergelijkingen heb je nodig?", "antwoord": "Op plek 6. Dat kost 7 vergelijkingen, want je begint bij plek 0." },
+      { "vraag": "Zet het getal dat je zoekt op **27**, het eerste getal van de rij. En daarna op **70**, het laatste. Hoeveel vergelijkingen kost elk?", "antwoord": "27 kost 1 vergelijking en 70 kost er 10. Bij lineair zoeken hangt het aantal vergelijkingen af van de plek waar het getal staat." },
+      { "vraag": "Zoek een getal dat er niet in zit, bijvoorbeeld **50**. Hoeveel vergelijkingen kost het, en wat is de uitvoer?", "antwoord": "10 vergelijkingen: alle getallen in de rij. De uitvoer is -1, dat betekent: er niet in. Dit is het ergste geval." },
+      { "vraag": "Zet in de rij hetzelfde getal twee keer, bijvoorbeeld 36, 5, 36, en zoek 36. Op welke plek stopt het zoeken?", "antwoord": "Op plek 0, bij het eerste 36. Lineair zoeken stopt bij de eerste vondst, dus het tweede 36 wordt niet meer bekeken." }
+    ],
+    "kern": "Lineair zoeken bekijkt de getallen van voor naar achter tot het doel gevonden is. In het ergste geval, het getal staat achteraan of er niet in, moet je alle n getallen bekijken."
+  }
+]

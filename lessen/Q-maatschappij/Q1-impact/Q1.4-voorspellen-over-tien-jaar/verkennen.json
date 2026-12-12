@@ -1,0 +1,56 @@
+[
+  {
+    "component": "GevolgenKeten",
+    "slug": "keten-van-gevolgen",
+    "titel": "Een keten van gevolgen",
+    "stappenMax": 5,
+    "intro": "Links staat een techniek, in het midden de eerste gevolgen en rechts de vervolggevolgen. Met **Volgende** komt er steeds één gevolg bij. Je ziet hoe één verandering een keten van gevolgen geeft.",
+    "instellingen": {
+      "set": {
+        "label": "Welke techniek",
+        "uitleg": "Kies de auto of de buschauffeurloze bus.",
+        "opties": [
+          "auto",
+          "bus"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Loop de keten van de auto door. Welk gevolg komt direct uit \"De auto wordt betaalbaar voor gezinnen\" en welk komt pas daarna?",
+        "antwoord": "Direct: mensen kunnen verder van hun werk wonen, en winkels hoeven niet meer in het centrum. Pas daarna komen nieuwe woonwijken, files en grote winkels langs de snelweg."
+      },
+      {
+        "vraag": "Kies bij **Welke techniek** de bus. Welk gevolg van de eerste kolom komt uit \"Bussen rijden zonder chauffeur\"?",
+        "antwoord": "Een buskilometer wordt goedkoper en er zijn minder buschauffeurs nodig. Dat zijn de eerste gevolgen; daarna volgen dorpen met vaker een bus en nieuw werk."
+      },
+      {
+        "vraag": "Kun je met alleen het eerste gevolg voorspellen wat er in tien jaar gebeurt?",
+        "antwoord": "Nee. De vervolggevolgen, zoals files of nieuw werk, zijn vaak het belangrijkst. Denk dus steeds een stap verder."
+      }
+    ],
+    "kern": "Een gevolg heeft weer gevolgen. Wie voorspelt, bouwt een keten en kijkt verder dan het eerste gevolg."
+  },
+  {
+    "component": "GevolgenKeten",
+    "dia": 10,
+    "slug": "hoe-zeker-is-elk-gevolg",
+    "titel": "Hoe zeker is elk gevolg?",
+    "intro": "Hier staan alle gevolgen van bussen zonder chauffeur al in beeld. Met **Volgende** zie je bij elk gevolg hoe zeker het is, en welke aanname daarbij hoort.",
+    "opdrachten": [
+      {
+        "vraag": "Welk gevolg is zeker, en welke aanname hoort daarbij?",
+        "antwoord": "\"Een buskilometer wordt goedkoper\" is zeker, als er echt niemand achter het stuur zit."
+      },
+      {
+        "vraag": "Welk gevolg is alleen mogelijk, en wat moet er dan waar zijn?",
+        "antwoord": "\"Dorpen krijgen vaker een bus\" is mogelijk, als de gemeente het geld aan meer ritten uitgeeft. \"Nieuw werk: meekijken op afstand\" is mogelijk, als de regels eisen dat iemand meekijkt."
+      },
+      {
+        "vraag": "Wat gebeurt er met een voorspelling als een aanname niet waar blijkt?",
+        "antwoord": "Het gevolg blijft uit. Daarom schrijf je bij elke voorspelling de aanname op."
+      }
+    ],
+    "kern": "Een voorspelling heeft een zekerheid (zeker, waarschijnlijk, mogelijk) en een aanname. Klopt de aanname niet, dan klopt het gevolg niet."
+  }
+]

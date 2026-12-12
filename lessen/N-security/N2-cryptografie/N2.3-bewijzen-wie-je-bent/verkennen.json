@@ -1,0 +1,54 @@
+[
+  {
+    "component": "Stempel",
+    "slug": "een-stempel-dat-van-het-bericht-afhangt",
+    "titel": "Een stempel dat van het bericht afhangt",
+    "intro": "Sam stuurt de bank een bericht met een stempel. Het stempel is een korte code die uit het bericht en Sams geheim wordt berekend (een hash). De bank rekent het stempel zelf ook uit en vergelijkt. Links Sam, in het midden wat er onderweg is, rechts de bank. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Stap 1: de bank rekent zelf het stempel uit. Wat gebeurt er, en wat betekent het?", "antwoord": "De bank komt op hetzelfde stempel uit (aa129398). Gelijk betekent: het bericht komt van Sam en is niet veranderd." },
+      { "vraag": "Voorspel eerst: Eve verandert het bericht naar 'Betaal Eve 500 euro' en houdt Sams stempel. Wat rekent de bank uit? Klik daarna naar stap 2.", "antwoord": "Een heel ander stempel (9cfebdf8). Het is niet gelijk aan het stempel van Sam: ongeldig. Eén verandering aan het bericht en het stempel klopt niet meer." },
+      { "vraag": "Stap 3 en 4: kan Eve zelf een nieuw stempel maken? En Noor, die het geheim ook kent?", "antwoord": "Eve niet, zij kent het geheim niet. Noor wel, want zij moet kunnen controleren. Zij maakt een geldig stempel voor 'Betaal Noor 500 euro'." },
+      { "vraag": "Wat is dan het probleem met dit stempel?", "antwoord": "Wie kan controleren, kan ook maken. We willen dat iedereen kan controleren, maar alleen Sam kan maken." }
+    ],
+    "kern": "Een stempel dat uit het bericht en een geheim wordt berekend, laat zien of het bericht veranderd is. Maar wie het geheim kent om te controleren, kan ook zelf stempels maken."
+  },
+  {
+    "component": "Ondertekenen",
+    "slug": "een-digitale-handtekening",
+    "titel": "Een digitale handtekening",
+    "intro": "Sam heeft een sleutelpaar: een private sleutel die alleen hij heeft en een publieke sleutel voor iedereen. Hij maakt een vingerafdruk van het bericht (de hash) en sluit die af met zijn private sleutel: dat is de handtekening. Ga met **Volgende** door de stappen. Hoe het afsluiten precies werkt, zie je in de les over RSA.",
+    "opdrachten": [
+      { "vraag": "Stap 1 en 2: wat doet Sam met het bericht en zijn private sleutel?", "antwoord": "Hij maakt de hash van het bericht (een vingerafdruk) en sluit die af met zijn private sleutel. Dat is de handtekening." },
+      { "vraag": "Stap 4: wat doet Noor, en wat is de uitkomst?", "antwoord": "Noor maakt zelf de hash van het bericht (48719fa9) en opent de handtekening met Sams publieke sleutel (ook 48719fa9). Gelijk: geldig." },
+      { "vraag": "Stap 5: Eve verandert het bericht. Wat is er anders voor Noor?", "antwoord": "De hash van Noor is nu 7f80ba98, maar de handtekening geeft nog 48719fa9. Niet gelijk: ongeldig. Eve kan de handtekening niet aanpassen omdat ze Sams private sleutel niet heeft." },
+      { "vraag": "Wat is het verschil met het stempel van de vorige opdracht?", "antwoord": "Nu mag iedereen controleren (met de publieke sleutel), maar alleen Sam kan maken (met de private sleutel)." }
+    ],
+    "kern": "Met een handtekening sluit je de hash af met je private sleutel. Iedereen kan hem controleren met je publieke sleutel, maar alleen jij kan hem maken."
+  },
+  {
+    "component": "Keten",
+    "slug": "een-certificaat-en-de-keten-van-vertrouwen",
+    "titel": "Hoe weet je dat een slot echt van Sam is?",
+    "intro": "Eve stuurt Noor een open slot met Sams naam erbij. Hoe weet Noor dat het echt van Sam is? Ga met **Volgende** door de stappen en kijk hoe een certificaat en een keten van vertrouwen dat oplossen.",
+    "opdrachten": [
+      { "vraag": "Stap 0: waarom kan Noor niet zien dat het slot niet van Sam is?", "antwoord": "Een open slot heeft geen handtekening, en een naam is zo getypt. Iedereen kan een slot sturen en er de naam van Sam bij zetten." },
+      { "vraag": "Stap 1: wat is een certificaat?", "antwoord": "Een handtekening van een partij die Noor vertrouwt, onder de naam en het open slot." },
+      { "vraag": "Stap 2: hoe eindigt de keten van certificaten, en wanneer vertrouwt Noor het?", "antwoord": "Bij een partij (Root R) die al in Noors apparaat staat. Dan staat er 'Vertrouwd'." },
+      { "vraag": "Stap 3: Eve maakt haar eigen certificaat. Waarom wordt dat niet vertrouwd?", "antwoord": "Het is door Eve zelf ondertekend. Er zit geen vertrouwde partij in de keten, dus Noor krijgt een waarschuwing." }
+    ],
+    "kern": "Een certificaat is een handtekening van een vertrouwde partij onder een naam en een open slot. De keten moet eindigen bij een partij die je apparaat al vertrouwt."
+  },
+  {
+    "component": "Uitdaging",
+    "slug": "inloggen-met-een-uitdaging",
+    "titel": "Inloggen met een uitdaging, zonder wachtwoord",
+    "intro": "Noor logt in zoals met een passkey. Haar apparaat houdt een private sleutel, de server kent alleen haar open slot. Ga met **Volgende** door de stappen en kijk wat er heen en weer gaat.",
+    "opdrachten": [
+      { "vraag": "Stap 1: wat stuurt de server, en waarom is dat elke keer anders?", "antwoord": "Een willekeurige uitdaging (8d3f21). Elke keer een andere, zodat een oud antwoord niet meer werkt." },
+      { "vraag": "Stap 2 en 3: wat doet het apparaat met de uitdaging, en hoe controleert de server dat?", "antwoord": "Het ondertekent de uitdaging en de naam van de site met de private sleutel. De server controleert met het open slot. Klopt het, dan is Noor ingelogd." },
+      { "vraag": "Is er een geheim over de lijn gegaan?", "antwoord": "Nee. Alleen een uitdaging en een handtekening gingen heen en weer. De private sleutel blijft op het apparaat." },
+      { "vraag": "Stap 4: een nepsite krijgt Noors antwoord. Wat kan de nepsite ermee?", "antwoord": "Niets. In het antwoord staat de naam van de nepsite, en dat is voor de echte site niets waard." }
+    ],
+    "kern": "Bij inloggen met een uitdaging bewijs je dat je de private sleutel hebt, zonder hem te laten zien. Het antwoord bevat de naam van de site, dus een nepsite kan er niets mee."
+  }
+]

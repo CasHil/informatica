@@ -1,0 +1,41 @@
+[
+  {
+    "component": "VormenDrie",
+    "slug": "csv-json-xml-naast-elkaar",
+    "titel": "Wat valt je op in CSV, JSON en XML?",
+    "intro": "Je ziet dezelfde twee leerlingen in drie bestandsvormen naast elkaar: CSV, JSON en XML. Klik op **Volgende**: er licht steeds iets op in alle drie.",
+    "opdrachten": [
+      { "vraag": "Klik één keer. Waar staat de woonplaats van Noor in elke vorm?", "antwoord": "CSV: op de derde plek van haar regel, achter twee komma's. JSON: achter `\"woonplaats\":`. XML: tussen `<woonplaats>` en `</woonplaats>`." },
+      { "vraag": "Klik nog een keer. Hoe vaak staat het woord woonplaats in elke vorm?", "antwoord": "CSV: 1 keer (alleen in de kopregel). JSON: 2 keer (bij elke leerling). XML: 4 keer (elke keer een begin en een eind)." },
+      { "vraag": "Wat betekent dat voor de grootte van de bestanden, als er veel leerlingen zijn?", "antwoord": "CSV is het kleinst, want de namen van de kolommen staan maar één keer. XML is het grootst: de namen staan bij elke leerling twee keer." },
+      { "vraag": "Klik nog een keer: Sam heeft meer dan één cijfer. Hoe gaat elke vorm daarmee om?", "antwoord": "CSV herhaalt Sam op elke regel. JSON en XML zetten een lijst met cijfers in Sam. Alle cijfers van Sam staan dan op één plek." }
+    ],
+    "kern": "CSV, JSON en XML bewaren dezelfde gegevens op een andere manier. CSV is klein maar plat, JSON en XML kunnen lijsten in een ding zetten, en XML is het uitgebreidst."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 7,
+    "slug": "csv-lezen-in-python",
+    "titel": "Een CSV-bestand lezen in Python",
+    "intro": "Een programma leest leerlingen.csv in een lijst van dictionaries. Klik op **Volgende** en kijk wat elke regel doet.",
+    "opdrachten": [
+      { "vraag": "Waar komen de sleutels van elke dictionary vandaan?", "antwoord": "Uit de kopregel van het bestand: leerling_id, voornaam, klas en woonplaats. `csv.DictReader` maakt van elke regel daarna een dictionary." },
+      { "vraag": "Klik naar stap 6. Welke waarde heeft `\"leerling_id\"` van de laatste dictionary, en welk type is dat?", "antwoord": "\"8\", tussen aanhalingstekens. Uit een CSV-bestand komt alles als tekst, ook getallen." },
+      { "vraag": "Klik naar het einde. Waarom print `leerlingen[1][\"woonplaats\"]` het woord Utrecht?", "antwoord": "Index 1 is de tweede leerling, Noor. Haar woonplaats is Utrecht." }
+    ],
+    "kern": "`csv.DictReader` maakt van elke regel van een CSV-bestand een dictionary, met de kopregel als sleutels. Alle waarden zijn tekst."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 9,
+    "slug": "json-lezen-in-python",
+    "titel": "Een JSON-bestand lezen in Python",
+    "intro": "Een programma leest cijfers.json met `json.load`. Klik op **Volgende** en kijk wat er uit het bestand komt.",
+    "opdrachten": [
+      { "vraag": "Klik naar stap 3. Hoeveel regels code heb je nodig om het bestand om te zetten naar lijsten en dictionaries?", "antwoord": "Eén: `json.load`. Er is geen lege lijst, geen lus en geen append nodig." },
+      { "vraag": "Klik naar het einde. Welk pad volgt `leerlingen[1][\"cijfers\"][0][\"cijfer\"]`?", "antwoord": "Tweede leerling (Noor), haar lijst met cijfers, het eerste cijfer, het getal zelf: 8.5." },
+      { "vraag": "Is 8.5 hier tekst of een getal, en wat is het verschil met CSV?", "antwoord": "Een getal. JSON bewaart getallen als getallen, CSV maakt er tekst van." }
+    ],
+    "kern": "`json.load` leest een JSON-bestand in één keer en maakt er lijsten, dictionaries en getallen van. Zo kun je met een pad door dingen in dingen lopen."
+  }
+]

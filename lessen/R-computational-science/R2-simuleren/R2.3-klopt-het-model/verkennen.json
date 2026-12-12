@@ -1,0 +1,111 @@
+[
+  {
+    "component": "Afkoeling",
+    "dia": 4,
+    "slug": "afwijking-per-meting",
+    "titel": "Hoe ver zit het model ernaast?",
+    "intro": "De punten zijn metingen van een kop thee (verzonnen). Er zijn twee modellen, A (donker) en B (geel). Met **Volgende** zie je bij elke meting hoe ver het model ernaast zit (model min meting). Aan het eind staat één getal per model.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de afwijkingen van model A. Zijn ze positief of negatief, en wat betekent dat?",
+        "antwoord": "Positief (bijna steeds 3 tot 8 graden): het model is te warm. Model A koelt te langzaam af."
+      },
+      {
+        "vraag": "Kijk naar de afwijkingen van model B. Wat valt je op?",
+        "antwoord": "Negatief (tot ongeveer −7 graden): het model is te koud. Model B koelt te snel af."
+      },
+      {
+        "vraag": "Welk model past beter? Ga naar de laatste stap.",
+        "antwoord": "B, met een gemiddelde afwijking van 5,1 tegen 6,1 bij A. Met het oog was dat niet te zien."
+      }
+    ],
+    "kern": "Met één getal, de gemiddelde afwijking, kun je kiezen welk model beter past. Dat is nauwkeuriger dan kijken."
+  },
+  {
+    "component": "Afkoeling",
+    "dia": 11,
+    "slug": "welke-factor-past-het-best",
+    "titel": "Welke factor past het best?",
+    "intro": "Je probeert steeds een andere factor voor het afkoelen. Onder de grafiek staat de gemiddelde afwijking. Met **Volgende** probeer je de volgende factor.",
+    "opdrachten": [
+      {
+        "vraag": "Welke gemiddelde afwijking hoort bij de factor 0,02, 0,025, 0,03 en 0,035?",
+        "antwoord": "6,1 bij 0,02, daarna 1,7, 2,0 en 5,1. De afwijking daalt eerst en stijgt daarna weer."
+      },
+      {
+        "vraag": "Waar zit de beste factor?",
+        "antwoord": "Tussen 0,025 en 0,03. De laatste stap probeert 0,027: gemiddelde afwijking 0,6, de laagste van allemaal."
+      },
+      {
+        "vraag": "Waarom daalt de afwijking eerst en stijgt hij daarna weer?",
+        "antwoord": "Is de factor te klein, dan koelt het model te langzaam af. Is hij te groot, dan koelt het te snel af. Ertussen past hij het best."
+      }
+    ],
+    "kern": "Afstellen is de factor zoeken waarbij de gemiddelde afwijking het kleinst is."
+  },
+  {
+    "component": "Afkoeling",
+    "dia": 13,
+    "slug": "afstellen-en-toetsen",
+    "titel": "Afstellen op de eerste metingen, toetsen op de rest",
+    "intro": "Je stelt het model af op de eerste metingen (donker) en toetst het daarna op de rest (de lichte punten worden donker). Met **Volgende** zie je beide stappen.",
+    "opdrachten": [
+      {
+        "vraag": "Hoe goed past factor 0,028 op de metingen waarop je hem hebt afgesteld?",
+        "antwoord": "Heel goed: gemiddelde afwijking 0,5 graden."
+      },
+      {
+        "vraag": "Hoe goed past dezelfde factor op de metingen die je niet gebruikt hebt?",
+        "antwoord": "Iets minder: 1,3 graden. Dat is nog steeds klein, dus het model is te vertrouwen."
+      },
+      {
+        "vraag": "Waarom moet je een model toetsen op metingen die je niet hebt gebruikt om het af te stellen?",
+        "antwoord": "Een model past altijd goed op de metingen waarop het is afgesteld. Of het ook klopt voor nieuwe situaties zie je pas met nieuwe metingen."
+      }
+    ],
+    "kern": "Stel een model af op een deel van de metingen en toets het op de rest. Dan weet je of je het mag vertrouwen."
+  },
+  {
+    "component": "Afkoeling",
+    "dia": 15,
+    "slug": "dezelfde-factor-een-ander-glas",
+    "titel": "Dezelfde factor, een ander glas",
+    "intro": "Nu koelt de thee af in een glas (nieuwe verzonnen metingen). Met **Volgende** zie je wat dezelfde factor als bij de mok doet, en daarna een tweede factor.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: past factor 0,028 ook bij het glas? Klik daarna.",
+        "antwoord": "Nee: de gemiddelde afwijking is 6,9 graden. Het glas koelt sneller af, dus het model blijft te warm."
+      },
+      {
+        "vraag": "Welke factor past wel bij het glas, en hoe goed?",
+        "antwoord": "0,039, met een gemiddelde afwijking van 0,3 graden."
+      },
+      {
+        "vraag": "Wat zegt dit over een factor die je hebt afgesteld voor één situatie?",
+        "antwoord": "Hij geldt alleen voor die situatie (een mok). Voor een ander glas heb je een andere factor nodig."
+      }
+    ],
+    "kern": "Een afgestelde factor geldt alleen voor de situatie waarmee je hem hebt afgesteld. Verandert de situatie, dan moet je opnieuw afstellen."
+  },
+  {
+    "component": "CodeSpoor",
+    "slug": "zo-rekent-de-computer-de-afwijking",
+    "titel": "Hoe rekent de computer de gemiddelde afwijking uit?",
+    "intro": "Vier metingen en wat het model zegt (afgerond). Het programma loopt er met een lus langs en telt de afwijkingen op. Ga met **Volgende** stap voor stap door het programma.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk bij elke ronde naar `verschil` en `totaal`. Wat doet `abs` met het verschil?",
+        "antwoord": "Het maakt het verschil positief: −2 wordt 2, −3 wordt 3 en −2,5 wordt 2,5. Anders vallen plus en min tegen elkaar weg."
+      },
+      {
+        "vraag": "Wat is `totaal` na de laatste ronde en wat print het programma?",
+        "antwoord": "`totaal` is 7,5. Het programma print 7,5 gedeeld door 4: 1,875."
+      },
+      {
+        "vraag": "Wat betekent die 1,875 voor het model?",
+        "antwoord": "Gemiddeld zit het model 1,9 graden naast de metingen."
+      }
+    ],
+    "kern": "De computer telt in een lus per meting de afwijking op (zonder min) en deelt het totaal door het aantal metingen."
+  }
+]

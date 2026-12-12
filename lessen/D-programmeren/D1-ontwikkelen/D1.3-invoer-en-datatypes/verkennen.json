@@ -1,0 +1,53 @@
+[
+  {
+    "component": "CodeSpoor",
+    "dia": 4,
+    "slug": "input-geeft-tekst",
+    "titel": "Waarom is 15 + 15 hier 1515?",
+    "intro": "Dit programma vraagt een leeftijd en verdubbelt hem met een plus. Met **Volgende** voert de computer één regel uit. Kijk goed naar wat er in het vakje `leeftijd` komt te staan, vooral naar de aanhalingstekens.",
+    "opdrachten": [
+      { "vraag": "Wat zit er in het vakje `leeftijd` na regel 1? Waaraan zie je dat?", "antwoord": "De tekst `\"15\"`, met aanhalingstekens. `input()` geeft altijd tekst terug, ook als je cijfers typt." },
+      { "vraag": "Voorspel wat `dubbel` wordt voordat je klikt. Klopt het?", "antwoord": "`\"1515\"`. Een plus tussen twee teksten plakt ze aan elkaar. Het programma telt niet op." },
+      { "vraag": "Wat staat er op het scherm na regel 3?", "antwoord": "`Dubbel: 1515` en niet 30." }
+    ],
+    "kern": "`input()` geeft altijd tekst. Een `+` tussen twee teksten plakt ze aan elkaar, ook als er cijfers in staan."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 8,
+    "slug": "type-opvragen",
+    "titel": "Met type() vraag je het type op",
+    "intro": "Met `type()` vraag je aan Python wat voor soort waarde iets is. Met **Volgende** voert de computer de drie regels uit en zie je rechts wat hij antwoordt.",
+    "opdrachten": [
+      { "vraag": "Er staat `\"15\"` en `15`. Dat lijkt hetzelfde. Wat antwoordt Python bij allebei?", "antwoord": "`\"15\"` is `str` (tekst), `15` is `int` (een heel getal). Aanhalingstekens maken het een tekst." },
+      { "vraag": "Wat is het verschil tussen `15` en `1.5` voor Python?", "antwoord": "`15` is een `int`, `1.5` een `float`: een getal met een punt, een kommagetal." },
+      { "vraag": "Aan welk teken zie je in de code meteen of iets tekst is?", "antwoord": "Aan de aanhalingstekens. Staan ze eromheen, dan is het een `str`." }
+    ],
+    "kern": "Elke waarde heeft een type: `str` voor tekst, `int` voor een heel getal en `float` voor een kommagetal. Met `type()` vraag je het op."
+  },
+  {
+    "component": "PlusProef",
+    "slug": "wat-doet-plus",
+    "titel": "Wat doet + met twee waarden?",
+    "intro": "Hier zie je drie sommen met een plus, steeds met een ander soort waarden. Onder elk getal of elke tekst staat het type. Klik op **Volgende** om een som te beantwoorden. Voorspel eerst wat eruit komt.",
+    "opdrachten": [
+      { "vraag": "Voorspel de uitkomst van `5 + 3` met twee getallen. Klik daarna.", "antwoord": "`8`: bij twee getallen (`int`) telt de plus op." },
+      { "vraag": "Nu `\"5\" + \"3\"`, met aanhalingstekens. Wat komt eruit?", "antwoord": "`\"53\"`: bij twee teksten plakt de plus ze aan elkaar. Het resultaat is weer een tekst." },
+      { "vraag": "Wat gebeurt er bij `\"5\" + 3`, een tekst en een getal?", "antwoord": "Een `TypeError`. Python weet niet of hij moet plakken of optellen en zegt dat het niet kan." }
+    ],
+    "kern": "Wat `+` doet, hangt af van het type. Twee getallen worden opgeteld, twee teksten aan elkaar geplakt, en een tekst met een getal mag niet."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 13,
+    "slug": "tekst-omzetten-met-int",
+    "titel": "Maak van de tekst eerst een getal",
+    "intro": "Dit is de oplossing voor het probleem dat `input()` tekst geeft. Met **Volgende** voert de computer één regel uit. Let op het verschil tussen de vakjes `tekst` en `leeftijd`.",
+    "opdrachten": [
+      { "vraag": "Wat doet regel 2, `leeftijd = int(tekst)`? Kijk naar de twee vakjes in het geheugen.", "antwoord": "`int()` maakt van de tekst `\"15\"` het getal `15`. Het vakje `tekst` blijft `\"15\"`, het nieuwe vakje `leeftijd` bevat 15." },
+      { "vraag": "Wat zou regel 3 doen als `leeftijd` nog tekst was gebleven?", "antwoord": "`\"15\" + 1` is een tekst plus een getal, dus een `TypeError`. Door de omzetting kan de plus nu optellen." },
+      { "vraag": "Wat staat er op het scherm?", "antwoord": "`Volgend jaar: 16`." }
+    ],
+    "kern": "Wil je met een invoer rekenen, zet hem dan met `int()` om naar een getal. Daarna werkt de plus als optellen."
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "component": "JoinSpoor",
+    "slug": "join-stap-voor-stap",
+    "titel": "Zo combineer je tabellen: bij elke rij zoek je de partner",
+    "intro": "Links staan de onvoldoendes uit cijfers, rechts de tabellen leerlingen en vakken. Klik op **Volgende**: je pakt een rij uit cijfers, zoekt daarbij de rij in leerlingen en de rij in vakken met hetzelfde nummer, en zet de gecombineerde rij in het resultaat.",
+    "opdrachten": [
+      { "vraag": "Klik één keer. Welke rij pak je uit cijfers, en welke partners worden geel?", "antwoord": "Cijfer 7 met leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken. De eerste rij van het resultaat is Daan, Wiskunde, 4,5." },
+      { "vraag": "Klik door tot het einde. Hoeveel rijen heeft het resultaat, en welke zijn het?", "antwoord": "4 rijen: Daan, Wiskunde, 4,5. Milan, Wiskunde, 5,0. Ravi, Engels, 4,0. Ravi, Informatica, 5,0." },
+      { "vraag": "Ravi komt twee keer voor in het resultaat. Waarom?", "antwoord": "Ravi heeft twee onvoldoendes in cijfers (cijfer 17 en 24). Voor elke rij uit cijfers zoek je opnieuw de partner, dus Ravi wordt twee keer geel." },
+      { "vraag": "Welk getal in cijfers zorgt ervoor dat je de juiste partner vindt?", "antwoord": "leerling_id en vak_id: het nummer dat in de andere tabel de primaire sleutel is." }
+    ],
+    "kern": "Bij een JOIN zoek je bij elke rij van de ene tabel de rij met dezelfde sleutel in de andere tabel, en zet je ze samen in één resultaatrij."
+  }
+]

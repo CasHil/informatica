@@ -1,0 +1,41 @@
+[
+  {
+    "component": "BackupRamp",
+    "slug": "vier-back-upopzetten-tegen-vijf-rampen",
+    "titel": "Welke back-upopzet overleeft welke ramp?",
+    "intro": "Studio Lente heeft foto's en vier manieren om er een back-up van te maken. Rechts staan vijf rampen. Ga met **Volgende** een ramp tegelijk door en kijk bij elke opzet of de foto's blijven of weg zijn. Onderaan komt het totaal.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: overleeft opzet 3 (een cloudmap die alles automatisch bijwerkt) alle rampen? Klik door tot het einde.", "antwoord": "Nee, 3 van de 5. Als een map gewist wordt of ransomware alles versleutelt, werkt de cloud dat netjes bij: de foto's zijn ook daar weg of versleuteld." },
+      { "vraag": "Opzet 2 heeft elke vrijdag een kopie erbij op een schijf in de laptoptas. Welke rampen overleeft die, en welke niet?", "antwoord": "Hij overleeft het uitvallen van de opslag en een map die je pas na een week mist (er staat nog een oudere kopie). Maar de tas met laptop wordt samen met de schijf gestolen, ransomware raakt de aangesloten schijf en bij brand is alles weg. Totaal 2 van de 5." },
+      { "vraag": "Opzet 4 overleeft alles. Wat is er anders dan bij opzet 2?", "antwoord": "De kopie ligt op een andere plek (thuis, en een schijf bij familie), is alleen tijdens het kopiëren aangesloten en er blijven oudere kopieën. Dan raakt een enkele ramp niet alle kopieën." },
+      { "vraag": "Wat is opzet 1 waard?", "antwoord": "Niets: 0 van de 5. Alleen op de laptop betekent bij elke ramp dat de foto's weg zijn." }
+    ],
+    "kern": "Een goede back-up staat op een andere plek en kan niet door dezelfde ramp worden geraakt. Een kopie die altijd meebeweegt of aangesloten blijft, beschermt maar tegen een deel van de rampen."
+  },
+  {
+    "component": "Tijdlijn",
+    "slug": "hoeveel-werk-verlies-je-bij-een-storing",
+    "titel": "Hoeveel werk verlies je bij een storing?",
+    "intro": "Een dag van 00:00 tot 24:00. Elke nacht om 02:00 is er een back-up. Om 16:00 is er een storing. Ga met **Volgende** door de stappen en kijk hoeveel werk je kwijt bent en hoe lang alles stilligt.",
+    "opdrachten": [
+      { "vraag": "Stap 2: hoeveel werk ben je kwijt, en hoe kom je aan dat getal?", "antwoord": "14 uur werk. De laatste back-up was om 02:00, de storing is om 16:00, en alles daartussen is weg." },
+      { "vraag": "Stap 3: hoe lang ligt alles stil?", "antwoord": "4 uur: van 16:00 tot 20:00. Dat is de hersteltijd, de tijd tot alles weer werkt." },
+      { "vraag": "Stap 4: wat verandert er als je elk uur een back-up maakt, en wat kost dat?", "antwoord": "Je verliest hoogstens 1 uur werk. Maar het kost meer opslag en rekentijd. Je kiest zelf hoeveel verlies je kunt hebben." },
+      { "vraag": "Wat zijn de twee getallen waar je over kunt praten bij een back-up?", "antwoord": "Hoeveel werk je hoogstens kwijt kunt zijn (dataverlies) en hoe lang het duurt voor alles weer werkt (hersteltijd)." }
+    ],
+    "kern": "Bij een storing verlies je alles sinds de laatste back-up, en daarna ligt alles stil tot het hersteld is. Vaker een back-up maken verkleint het verlies, maar kost iets."
+  },
+  {
+    "component": "Rechten",
+    "slug": "minste-rechten",
+    "titel": "Wie mag welke map zien? Minste rechten",
+    "intro": "Een studio met drie accounts en zes mappen. Een 'ja' betekent dat de persoon bij die map mag. Eerst mag iedereen alles. Ga met **Volgende** door de stappen: een account wordt gehackt, de rechten worden aangepast en er komt een beleid.",
+    "opdrachten": [
+      { "vraag": "Stap 1: het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?", "antwoord": "6 van 6. Omdat iedereen alles mag, mag ook de stagiair alles, dus de aanvaller ook." },
+      { "vraag": "Stap 3: dezelfde hack, nu met minste rechten. Wat ziet de aanvaller?", "antwoord": "1 van 6: alleen de map Planning. De stagiair kreeg alleen wat nodig is voor zijn werk." },
+      { "vraag": "Kijk naar stap 2. Welke rechten hebben de eigenaar, de assistent en de stagiair?", "antwoord": "De eigenaar blijft alles zien. De assistent ziet Klantfoto's, Planning en Website. De stagiair ziet alleen Planning." },
+      { "vraag": "Stap 4: wat staat er in het beleid?", "antwoord": "Een nieuw account krijgt alleen de map Planning. De eigenaar geeft na akkoord meer rechten. Elk kwartaal kijkt de eigenaar wie nog rechten heeft." }
+    ],
+    "kern": "Geef iedereen alleen de rechten die nodig zijn. Dan is de schade bij een gehackt account klein: 1 map in plaats van alle zes."
+  }
+]

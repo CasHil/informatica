@@ -1,0 +1,29 @@
+[
+  {
+    "component": "Regelmachine",
+    "slug": "bouw-woorden-met-twee-regels",
+    "titel": "Bouw woorden met twee regels",
+    "intro": "Een taal met regels heeft twee soorten symbolen. **SOM** en **CIJFER** zijn nonterminals: ze moeten nog worden vervangen. De cijfers en het plusteken zijn terminals: die blijven staan. Je begint met SOM. Klik op een knop om een regel toe te passen op het eerste symbool dat erbij hoort. Als er geen nonterminal meer over is, heb je een woord van de taal.",
+    "opdrachten": [
+      { "vraag": "Maak het woord **7**. Welke regels gebruik je, en hoeveel stappen kost dat?", "antwoord": "Eerst SOM → CIJFER, dan CIJFER → 7: twee stappen." },
+      { "vraag": "Maak het woord **3 + 4 + 5**. Hoeveel regels zijn er nodig?", "antwoord": "Zes: drie keer een cijfer kiezen en twee keer SOM → CIJFER + SOM, en één keer SOM → CIJFER aan het eind. De regel met een plusteken gebruik je steeds als je nog een cijfer wilt toevoegen." },
+      { "vraag": "Kun je met deze regels het woord **12** maken, een getal van twee cijfers? Probeer het.", "antwoord": "Nee. Elke SOM wordt één cijfer en daarna kan er alleen een plusteken en een nieuwe SOM komen. Twee cijfers naast elkaar kunnen niet." },
+      { "vraag": "Kun je een woord maken dat eindigt op een plusteken, zoals 3 +?", "antwoord": "Nee. Zolang er een SOM over is, ben je niet klaar, en SOM wordt altijd een cijfer. Een woord eindigt dus altijd op een cijfer." },
+      { "vraag": "Zijn er hele lange woorden? Hoeveel woorden zijn er in totaal?", "antwoord": "Ja: je kunt de regel SOM → CIJFER + SOM zo vaak gebruiken als je wilt. Er zijn dus oneindig veel woorden, uit maar twee regels." }
+    ],
+    "kern": "Een taal met regels begint bij een startsymbool en past regels toe tot er alleen terminals over zijn. Met een paar regels kun je oneindig veel woorden maken."
+  },
+  {
+    "component": "Bouwen",
+    "slug": "een-woord-bouwen-stap-voor-stap",
+    "titel": "Begin bij SOM en stop bij alleen terminals",
+    "intro": "Hier wordt een woord stap voor stap gebouwd met regels. Elke rij is een tussenstand. Links staat wat er nu staat, rechts de regel die is toegepast. Nonterminals zijn de symbolen die nog vervangen moeten worden. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Welk woord komt er na vier stappen uit?", "antwoord": "3 + 4. Het begint bij SOM en wordt stap voor stap vervangen tot er alleen terminals over zijn." },
+      { "vraag": "Op welk symbool wordt de regel in elke stap toegepast?", "antwoord": "Op het eerste (meest linkse) symbool dat nog vervangen kan worden: eerst SOM, dan CIJFER, dan SOM, dan CIJFER." },
+      { "vraag": "Hoeveel nonterminals zijn er na de eerste stap, en hoeveel na de laatste?", "antwoord": "Na de eerste stap twee: CIJFER en SOM. Na de laatste stap geen enkele meer. Dan is het woord klaar." },
+      { "vraag": "Bedenk zelf waar je de regels voor 3 + 4 + 5 zou toepassen, en wat er na de eerste stap staat.", "antwoord": "Hetzelfde begin: SOM → CIJFER + SOM geeft CIJFER + SOM. Daarna CIJFER → 3, en dan weer SOM → CIJFER + SOM om een tweede plusteken te krijgen." }
+    ],
+    "kern": "Een woord van de taal bouw je stap voor stap vanaf het startsymbool. Je bent klaar zodra er alleen terminals staan."
+  }
+]

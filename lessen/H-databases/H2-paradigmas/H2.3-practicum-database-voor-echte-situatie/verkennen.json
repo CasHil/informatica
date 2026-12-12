@@ -1,0 +1,28 @@
+[
+  {
+    "component": "VraagPad",
+    "slug": "kan-het-model-deze-vraag-beantwoorden",
+    "titel": "Kan het model deze vraag beantwoorden?",
+    "intro": "Het model van een schoolkantine: drie tabellen naast elkaar, met een lijn waar een verwijzing is. Bij elke vraag volg je het pad van tabel naar tabel. Ontbreekt een lijn, dan stopt het pad en komt er een geel vraagteken. Klik op **Volgende**: eerst de vraag, dan het pad.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: kan het model beantwoorden hoeveel bestellingen elke leerling deed? Klik daarna.", "antwoord": "Ja. Het pad loopt van leerlingen naar bestellingen, en daar is een lijn (1 op N)." },
+      { "vraag": "Dezelfde proef met: hoe vaak is broodje kaas besteld? Waar stopt het pad?", "antwoord": "Tussen bestellingen en broodjes. Er is geen lijn: een bestelling weet niet welk broodje erbij hoort. Het gele vraagteken staat in de kloof." },
+      { "vraag": "En de vraag welke leerlingen hummus bestelden?", "antwoord": "Het pad loopt van leerlingen via bestellingen naar broodjes, en stopt op dezelfde plek: bij bestellingen en broodjes." },
+      { "vraag": "Klik naar de laatste stap. Wat is er aan het model toegevoegd?", "antwoord": "Een kolom broodje_id in bestellingen, met een lijn naar broodjes (N op 1). Dan kan het pad doorlopen en kan het model alle drie de vragen beantwoorden." }
+    ],
+    "kern": "Controleer een model met je vragen: loop elke vraag als pad door de tabellen. Waar een lijn ontbreekt, ontbreekt een verwijzing."
+  },
+  {
+    "component": "PadSql",
+    "slug": "van-pad-naar-select",
+    "titel": "Van pad naar SQL-opdracht",
+    "intro": "Je hebt het pad van een vraag: leerlingen, bestellingen en broodjes. Hoe wordt dat een SELECT? Klik op **Volgende**: bij elke klik komt er een regel SQL bij, en de tabellen waarover die regel gaat lichten op.",
+    "opdrachten": [
+      { "vraag": "Met welke regel begint de SQL, en met welke tabel?", "antwoord": "`FROM bestellingen`: de tabel in het midden, want die heeft de verwijzingen naar de andere twee." },
+      { "vraag": "Wat doet elke `JOIN` en welke verwijzing volgt hij?", "antwoord": "Elke JOIN volgt één verwijzing naar een andere tabel: eerst bestellingen naar leerlingen (leerling_id), dan bestellingen naar broodjes (broodje_id)." },
+      { "vraag": "Waar komt `SELECT` in de volgorde van het denken, en waar in de opdracht?", "antwoord": "Bij het denken als laatste: pas als het pad klaar is, kies je de kolommen (naam en broodje). In de opdracht staat SELECT bovenaan." },
+      { "vraag": "Klik naar de uitkomst. Hoeveel rijen zijn het, en wie bestelde hummus?", "antwoord": "Vijf rijen. Noor bestelde twee keer hummus; Sam bestelde kaas en ham, Daan bestelde kaas." }
+    ],
+    "kern": "Een SELECT volgt het pad van je vraag: begin bij de tabel met de verwijzingen, volg elke verwijzing met een JOIN en kies als laatste de kolommen."
+  }
+]

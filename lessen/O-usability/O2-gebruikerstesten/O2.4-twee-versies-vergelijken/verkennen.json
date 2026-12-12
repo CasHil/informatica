@@ -1,0 +1,88 @@
+[
+  {
+    "component": "Identiek",
+    "slug": "dezelfde-knop-toch-een-verschil",
+    "titel": "Dezelfde knop, toch een verschil",
+    "intro": "A en B zijn precies dezelfde knop. Bij elke test doen 10 gebruikers mee per versie. Het aantal stippen is het aantal dat de taak haalt. Daarna wordt de test steeds opnieuw gedaan. Voorspel steeds: is B beter? Ga met **Volgende** naar meer rondes. Geel: B minstens 2 hoger. Donker: A minstens 2 hoger.",
+    "opdrachten": [
+      {
+        "vraag": "Ronde 1: A haalt 6 van 10, B haalt 8 van 10. Zou je zeggen dat B beter is?",
+        "antwoord": "Het lijkt zo, maar de knoppen zijn hetzelfde. Dit verschil is puur toeval."
+      },
+      {
+        "vraag": "Ga naar ronde 2 en 3. Wat gebeurt er met het verschil?",
+        "antwoord": "Ronde 2: 6 tegen 6, geen verschil. Ronde 3: A haalt 7 en B 5: nu lijkt A beter. Het verschil springt heen en weer."
+      },
+      {
+        "vraag": "Ga naar 1000 rondes. Hoe vaak is B minstens 2 hoger dan A, en hoe vaak A minstens 2 hoger dan B?",
+        "antwoord": "B in 235 van de 1000 rondes, A in 240. Samen ongeveer 48%: bijna de helft van de tests laat een verschil van 2 of meer zien, bij precies dezelfde knop."
+      }
+    ],
+    "kern": "Met weinig gebruikers geeft toeval vaak een verschil, ook als er geen echt verschil is. Een enkele test bewijst dus niets."
+  },
+  {
+    "component": "Schudden",
+    "dia": 9,
+    "slug": "de-schudtest",
+    "titel": "De schudtest",
+    "intro": "Je hebt twee versies getest met 20 gebruikers per versie: A haalt 12, B haalt 16. Het verschil B min A is +4. Maar kan dat toeval zijn? Je schudt alle gebruikers door elkaar alsof er geen verschil is, en kijkt hoe vaak toeval zo'n verschil geeft. Ga met **Volgende** door de stappen.",
+    "stappenMax": 6,
+    "instellingen": {
+      "gelukt_a": {
+        "label": "Aantal gelukt bij A",
+        "uitleg": "Hoeveel van de 20 gebruikers haalde de taak met versie A?",
+        "min": 0,
+        "max": 20,
+        "stap": 1
+      },
+      "gelukt_b": {
+        "label": "Aantal gelukt bij B",
+        "uitleg": "Hoeveel van de 20 gebruikers haalde de taak met versie B?",
+        "min": 0,
+        "max": 20,
+        "stap": 1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Stap 1: alle gebruikers gaan in één pot. Wat zegt die pot?",
+        "antwoord": "28 gelukt en 12 mislukt (bij 12 en 16). Dit is de wereld waarin A en B niet verschillen, want iedereen zit in dezelfde groep."
+      },
+      {
+        "vraag": "Stap 2 tot 4: de pot wordt door elkaar geschud en in twee groepen van 20 gedeeld. Wat is B min A in de eerste schudronde?",
+        "antwoord": "+4, precies wat je vond, zonder dat er een verschil is. Dat laat zien dat toeval alleen dit kan geven."
+      },
+      {
+        "vraag": "Ga naar de laatste stap (1000 rondes). In hoeveel rondes geeft toeval een verschil van +4 of meer? Wat betekent dat?",
+        "antwoord": "In 142 van de 1000, ongeveer 14%. Zo'n verschil komt dus regelmatig door toeval alleen: 12 tegen 16 met 20 gebruikers is nog geen bewijs."
+      },
+      {
+        "vraag": "Zet het aantal gelukt bij B op 18 (bij A blijft het 12). Hoe vaak haalt toeval nu dat verschil?",
+        "antwoord": "In 37 van de 1000 rondes, ongeveer 4%. Hoe groter het verschil, hoe zeldzamer het door toeval komt."
+      }
+    ],
+    "kern": "De schudtest laat zien hoe vaak toeval alleen een even groot verschil geeft. Gebeurt dat vaak, dan bewijst je verschil niets. Gebeurt dat zelden, dan is het waarschijnlijk echt.",
+    "stappen": 6
+  },
+  {
+    "component": "Groepsgrootte",
+    "slug": "meer-gebruikers-meer-zekerheid",
+    "titel": "Meer gebruikers, meer zekerheid",
+    "intro": "Steeds hetzelfde verschil: versie A haalt 60% en versie B haalt 80%. Alleen het aantal gebruikers per versie verandert. De balk met het getal is de kans dat toeval alleen zo'n verschil geeft. De gele lijn is 5%. Voorspel het getal bij de volgende rij en klik dan op **Volgende**.",
+    "opdrachten": [
+      {
+        "vraag": "Begin met 10 gebruikers per versie (6 tegen 8). Hoe groot is de kans dat toeval dit verschil geeft?",
+        "antwoord": "31,4%. Dat is bijna één op de drie: met 10 gebruikers per versie kun je geen conclusie trekken."
+      },
+      {
+        "vraag": "Voorspel eerst: wat gebeurt er met die kans bij 50 per versie? En bij 100? Controleer het.",
+        "antwoord": "Bij 20 per versie 15,0%, bij 50 per versie 2,4% en bij 100 per versie 0,16%. De kans zakt steeds verder, terwijl het verschil (20 procentpunt) hetzelfde blijft."
+      },
+      {
+        "vraag": "Bij welke aantallen valt de kans onder de gele lijn van 5%?",
+        "antwoord": "Bij 50 en bij 100 per versie. Pas dan is het verschil waarschijnlijk niet alleen toeval."
+      }
+    ],
+    "kern": "Meer gebruikers maakt het verschil niet groter, maar maakt je zekerder dat het niet door toeval komt. Met weinig gebruikers kun je een echt verschil niet van toeval onderscheiden."
+  }
+]

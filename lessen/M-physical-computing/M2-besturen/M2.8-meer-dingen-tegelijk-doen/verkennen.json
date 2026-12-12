@@ -1,0 +1,87 @@
+[
+  {
+    "component": "TaakTijdlijn",
+    "dia": 5,
+    "slug": "wanneer-ziet-het-programma-de-knop",
+    "titel": "Wanneer ziet het programma de knop?",
+    "intro": "Een programma laat een lamp knipperen en let op een noodstopknop. Bovenaan zie je de drie momenten waarop de knop wordt ingedrukt, in het midden de lamp en onderaan wat het programma doet. Ga met **Volgende** door de tijd. Je begint met programma 1, dat veel slaapt. Onder **Probeer zelf** kies je een van de vier programma's.",
+    "instellingen": {
+      "variant": {
+        "label": "Welk programma",
+        "uitleg": "1 slaapt steeds, 2 kijkt steeds rond, 3 wacht lang op de sensor, 4 laat de sensor meten terwijl het rondkijkt.",
+        "opties": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Programma 1 slaapt tussen het knipperen. Voorspel eerst welke knopdrukken het ziet. Ga daarna naar de laatste stap.",
+        "antwoord": "De eerste druk wordt pas na 797 ms gezien, de tweede (een korte druk) wordt helemaal gemist, de derde na 793 ms. De lamp knippert perfect, maar de knop is bijna blind."
+      },
+      {
+        "vraag": "Kies programma **2**. Hoe snel ziet het nu elke knopdruk?",
+        "antwoord": "Na 7, 5 en 3 ms. Dit programma slaapt nooit lang: het kijkt elke 10 ms rond. Elke druk wordt gezien, ook de korte."
+      },
+      {
+        "vraag": "Kies programma **3**. Wat gaat er mis, en wanneer?",
+        "antwoord": "Dit programma wacht 750 ms op de sensor en slaapt dan. De eerste druk wordt pas na 567 ms gezien en de tweede wordt gemist. Tijdens het wachten is het blind. De derde druk valt buiten het wachten en wordt na 3 ms gezien."
+      },
+      {
+        "vraag": "Kies programma **4**. Het meet ook, maar ziet toch alles. Hoe kan dat?",
+        "antwoord": "Het wacht niet op de sensor maar onthoudt dat de meting loopt en kijkt intussen verder rond. Alle drie de drukken worden gezien, na 7, 5 en 3 ms."
+      }
+    ],
+    "kern": "Een programma dat lang slaapt of wacht, is blind. Laat het steeds kort rondkijken en wacht niet op een trage taak: dan zie je elke gebeurtenis op tijd."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 8,
+    "slug": "elke-taak-heeft-een-eigen-klok",
+    "titel": "Elke taak heeft een eigen klok",
+    "intro": "Hier zie je een lus met twee taken: een lamp die om de 500 ms wisselt en een noodstopknop. Links staat de code met de regel die nu draait, rechts de vakjes en de uitvoer. Ga met **Volgende** door de rondes.",
+    "opdrachten": [
+      {
+        "vraag": "De klok geeft `nu` = 490. Waarom wisselt de lamp nog niet?",
+        "antwoord": "490 min `laatste_knipper` (0) is 490, en dat is kleiner dan 500. De lamp is nog niet aan de beurt."
+      },
+      {
+        "vraag": "Wat gebeurt er als `nu` 500 is, en wat onthoudt het programma daarna?",
+        "antwoord": "500 min 0 is 500: dat is niet kleiner dan 500, dus de lamp wisselt. Daarna wordt `laatste_knipper` gelijk aan 500, zodat de volgende wissel weer 500 ms later komt."
+      },
+      {
+        "vraag": "Wanneer kijkt het programma naar de knop?",
+        "antwoord": "In elke ronde, na de klok-controle. De knop heeft geen periode: hij wordt steeds bekeken. In dezelfde ronde dat de knop wordt ingedrukt, volgt de noodstop."
+      },
+      {
+        "vraag": "Waarom is de `sleep(10)` onderaan geen probleem?",
+        "antwoord": "10 ms is korter dan een knopdruk duurt. Een korte sleep is niet erg, een lange sleep wel."
+      }
+    ],
+    "kern": "Geef elke taak zijn eigen `laatste` en kijk elke ronde op de klok. Dan kun je meerdere dingen tegelijk doen zonder te slapen."
+  },
+  {
+    "component": "MetingToestand",
+    "slug": "een-meting-als-toestand",
+    "titel": "Een meting die tijd kost, als toestandsdiagram",
+    "intro": "Een sensor heeft 750 ms nodig om te meten. Het programma wacht daar niet op, maar onthoudt in welke toestand het zit: rust of bezig. De gele cirkel is de toestand nu. Ga met **Volgende** door de stappen en lees steeds de zin eronder.",
+    "opdrachten": [
+      {
+        "vraag": "Wanneer gaat het programma van rust naar bezig?",
+        "antwoord": "Als er 2000 ms voorbij zijn sinds de vorige start. Dan start de meting en het programma onthoudt dat moment."
+      },
+      {
+        "vraag": "Wat doet het programma in de toestand bezig?",
+        "antwoord": "Het kijkt intussen verder naar de lamp en de knop. Het wacht niet op de sensor."
+      },
+      {
+        "vraag": "Wanneer gaat het programma terug naar rust?",
+        "antwoord": "Zodra er 750 ms voorbij zijn sinds de start. Dan is de sensor klaar: het programma leest de meting en gaat terug naar rust."
+      }
+    ],
+    "kern": "Een trage taak maak je met een toestand: start hem, ga door met andere dingen, en kom terug als de tijd voorbij is. Zo wacht je nergens op."
+  }
+]

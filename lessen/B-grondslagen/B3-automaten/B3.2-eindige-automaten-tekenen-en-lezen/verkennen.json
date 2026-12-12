@@ -1,0 +1,68 @@
+[
+  {
+    "component": "Automaat",
+    "dia": 4,
+    "slug": "cirkel-pijl-woord",
+    "titel": "Cirkel, pijl, woord: een automaat tekenen",
+    "intro": "Een automaat teken je met drie soorten onderdelen. Je ziet ze een voor een verschijnen bij het draaihek: eerst de toestanden, dan de pijlen, dan de woorden bij de pijlen. Ga met **Volgende** door de stappen en kijk wat er bij elke stap bijkomt.",
+    "opdrachten": [
+      { "vraag": "Wat staat er na de eerste stap op het scherm, en wat betekent dat?", "antwoord": "Twee cirkels, **dicht** en **open**. Een cirkel is een toestand: een situatie waarin het hek kan zitten." },
+      { "vraag": "Wat komt er in de tweede stap bij, en wat betekent dat?", "antwoord": "Pijlen tussen de cirkels. Een pijl is een overgang: hij laat zien naar welke toestand je gaat. Een pijl die in dezelfde cirkel terugkomt, betekent dat de toestand niet verandert." },
+      { "vraag": "En in de derde stap? Waarom is een pijl zonder woord niet genoeg?", "antwoord": "Er komen woorden bij de pijlen: **munt** en **duw**. Het woord zegt bij welke invoer je die pijl neemt. Zonder woord weet je niet wanneer de overgang gebeurt." },
+      { "vraag": "Hoeveel pijlen komen er uit elke toestand, en waarom?", "antwoord": "Twee: één voor munt en één voor duw. In elke toestand moet duidelijk zijn wat elke invoer doet, ook als er niets verandert." }
+    ],
+    "kern": "Een automaat bestaat uit cirkels (toestanden), pijlen (overgangen) en woorden bij de pijlen (de invoer die bij die overgang hoort)."
+  },
+  {
+    "component": "Automaat",
+    "dia": 7,
+    "slug": "van-tabel-naar-pijlen",
+    "titel": "Elke rij van de tabel wordt pijlen",
+    "intro": "Een automaat kun je ook als tabel opschrijven. Hier is de tabel van een slot: in toestand **leeg** geeft A de toestand half en B de toestand leeg. In toestand **half** geeft A de toestand half en B de toestand open. In toestand **open** geven A en B allebei de toestand open. Ga met **Volgende** door de stappen: bij elke klik zie je welke pijlen bij een rij van de tabel horen.",
+    "opdrachten": [
+      { "vraag": "Welke pijlen horen bij de rij van **leeg**? Klik naar stap 2.", "antwoord": "Twee: van leeg naar half met A, en een lus op leeg met B. De toestand leeg blijft leeg bij B." },
+      { "vraag": "En bij de rij van **half**?", "antwoord": "Een lus op half met A, en een pijl van half naar open met B." },
+      { "vraag": "De tabel heeft zes vakjes met een uitkomst, maar het plaatje heeft maar vijf pijlen. Waarom?", "antwoord": "In toestand open gaan A en B allebei naar open. Dat is één lus met het label \"A, B\", in plaats van twee losse lussen." },
+      { "vraag": "Hoe lees je uit het plaatje af wat er gebeurt als je in half B invoert?", "antwoord": "Je zoekt in toestand half de pijl met B en volgt hem naar de pijlpunt. Hij wijst naar open." }
+    ],
+    "kern": "Elke rij van de tabel is één toestand, en elke kolom is een symbool. Elk vakje wordt een pijl: van de toestand van de rij naar de toestand in het vakje, met het symbool van de kolom."
+  },
+  {
+    "component": "Automaat",
+    "dia": 9,
+    "props": { "invoer": ["B", "A", "A", "B"] },
+    "slug": "volg-de-pijlen-met-een-invoer",
+    "titel": "Volg de pijlen met je vinger",
+    "intro": "Dit is het slot met drie toestanden: **leeg**, **half** en **open**. Je begint in leeg. Onderaan staat een invoer, symbool voor symbool. Bij elk symbool volg je de pijl die erbij hoort. De gele cirkel is de toestand waar je nu bent. Ga met **Volgende** door de invoer.",
+    "stappenMax": 8,
+    "instellingen": {
+      "invoer": { "label": "De invoer", "uitleg": "Gebruik alleen A en B, gescheiden door komma's (hoogstens 8).", "max": 8 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop B, A, A, B door. In welke toestand eindig je, en wat zijn de toestanden tussendoor?", "antwoord": "Leeg, half, half en open. Je begint in leeg (B laat je daar), A brengt je naar half, de tweede A houdt je in half, en B brengt je naar open." },
+      { "vraag": "Zet de invoer op A, B. Welke toestand krijg je?", "antwoord": "Open. A, B is de kortste invoer die het slot opent." },
+      { "vraag": "Zet de invoer op B, B, B, B. Waar eindig je?", "antwoord": "In leeg. B doet niets in toestand leeg, dus het slot blijft leeg." },
+      { "vraag": "Zet de invoer op A, B, A, B, A. Wat gebeurt er na open?", "antwoord": "Het slot blijft open: in toestand open gaan A en B allebei terug naar open." }
+    ],
+    "kern": "Je leest een automaat door bij elk symbool de pijl te volgen die bij de toestand waar je nu bent hoort. De toestand waar je na het laatste symbool staat, is de uitkomst."
+  },
+  {
+    "component": "Automaat",
+    "dia": 11,
+    "props": { "invoer": ["A", "B"] },
+    "slug": "wat-als-een-pijl-ontbreekt",
+    "titel": "Wat als er een pijl ontbreekt?",
+    "intro": "Dit slot lijkt op het vorige slot, maar er is iets mis met de tekening. Onderaan staat de invoer A, B. Ga met **Volgende** door de invoer en kijk wat er gebeurt.",
+    "stappenMax": 6,
+    "instellingen": {
+      "invoer": { "label": "De invoer", "uitleg": "Gebruik alleen A en B, gescheiden door komma's (hoogstens 6).", "max": 6 }
+    },
+    "opdrachten": [
+      { "vraag": "Wat gebeurt er bij het tweede symbool, B?", "antwoord": "De automaat zit vast: in half is er geen pijl voor B. Hij weet niet wat hij moet doen." },
+      { "vraag": "Welke pijl ontbreekt, en wat zou hij moeten doen?", "antwoord": "De pijl van half naar open, met het label B. In het vorige slot opent B het slot als het half is." },
+      { "vraag": "Zet de invoer op B, B, A. Gaat het dan wel goed, en waarom?", "antwoord": "Ja. Leeg heeft een pijl voor B en een voor A. De ontbrekende pijl zit alleen bij half, en daar kom je niet bij B." },
+      { "vraag": "Waarom moet elke toestand voor elk symbool een pijl hebben?", "antwoord": "Anders zit de automaat vast bij een invoer waar hij niets mee kan. Een goede tekening zegt in elke toestand wat elk symbool doet." }
+    ],
+    "kern": "In een goede automaat heeft elke toestand voor elk symbool precies één pijl. Ontbreekt er een, dan zit de automaat vast als dat symbool in die toestand komt."
+  }
+]

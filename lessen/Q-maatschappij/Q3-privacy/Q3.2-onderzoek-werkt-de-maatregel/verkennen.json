@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Schudden",
+    "dia": 8,
+    "slug": "schudtest-toeval-of-effect",
+    "titel": "Is het verschil toeval of een effect?",
+    "intro": "Twee groepen (A en B) hebben verschillende uitkomsten. Bovenaan staan de aantallen: A heeft 12 van de 14 ja, B 5 van de 14. Met **Schud 1 keer**, **10 keer** en **100 keer** verdeel je alle kaartjes opnieuw willekeurig over A en B en kijk je hoe vaak er zo'n groot verschil ontstaat. Je kunt de getallen ook zelf aanpassen.",
+    "opdrachten": [
+      {
+        "vraag": "Hoe groot is het verschil tussen A en B in procentpunten?",
+        "antwoord": "50 procentpunten (86% tegen 36%)."
+      },
+      {
+        "vraag": "Klik op **100 keer** (eerst op **Opnieuw** als je al geschud hebt). Hoe vaak is het verschil bij het schudden minstens zo groot als in het echt?",
+        "antwoord": "Ongeveer 1 keer van de 100. Was het alleen toeval, dan ontstaat zo'n groot verschil dus bijna nooit."
+      },
+      {
+        "vraag": "Pas de getallen aan: A 7 van 14, B 6 van 14. Schud daarna een paar keer. Wat valt er op?",
+        "antwoord": "Het verschil is maar 7 procentpunten, en bij elke keer schudden is het verschil even groot of groter. Dat kan dus gewoon toeval zijn: er is geen aanwijzing voor een effect."
+      },
+      {
+        "vraag": "Hoe besluit je met de schudtest of een verschil waarschijnlijk toeval is?",
+        "antwoord": "Je kijkt hoe vaak schudden een even groot verschil geeft. Gebeurt het zelden, dan is het waarschijnlijk geen toeval. Gebeurt het vaak, dan kan het gewoon toeval zijn."
+      }
+    ],
+    "kern": "Door de kaartjes steeds willekeurig te verdelen zie je wat toeval kan doen. Is het gevonden verschil veel groter dan wat schudden meestal geeft, dan is het waarschijnlijk geen toeval."
+  }
+]

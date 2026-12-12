@@ -1,0 +1,199 @@
+[
+  {
+    "component": "Nibbles",
+    "dia": 5,
+    "slug": "waarom-hexadecimaal",
+    "titel": "Waarom groepjes van vier bits?",
+    "intro": "Bovenaan staat een lange rij bits. Klik op **Volgende**: de bits worden in groepjes van vier verdeeld, elk groepje krijgt een waarde, en tot slot een eigen teken. Kijk wat er misgaat bij de getallen van 10 of meer.",
+    "instellingen": {
+      "bits": {
+        "label": "De rij bits",
+        "uitleg": "Kies een rij.",
+        "opties": [
+          "000111100011101000101011",
+          "111111110000000010101010",
+          "010100001111001001011001"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Klik naar stap 2. Welk getal staat er bij elk groepje van de standaardrij?",
+        "antwoord": "1, 14, 3, 10, 2 en 11. Elk groepje van vier bits is een getal van 0 tot en met 15."
+      },
+      {
+        "vraag": "Klik naar stap 3. Welke getallen worden geel, en wat is het probleem?",
+        "antwoord": "14, 10 en 11. Ze bestaan uit twee cijfers, terwijl ze maar één groepje zijn. Dan weet je niet of '1 14 3' drie groepjes zijn of een ander getal."
+      },
+      {
+        "vraag": "Klik naar stap 4. Welk teken krijgt elk groepje, en welke tekens zijn nieuw?",
+        "antwoord": "1, E, 3, A, 2 en B. De cijfers 0 tot en met 9 blijven hetzelfde. Voor 10 tot en met 15 gebruik je de letters A tot en met F."
+      },
+      {
+        "vraag": "Kies een andere rij en zeg eerst wat de tekens worden. Klik daarna naar het einde.",
+        "antwoord": "Bij 111111110000000010101010 krijg je F, F, 0, 0, A en A: 1111 is 15 (F), 0000 is 0 en 1010 is 10 (A). Bij 010100001111001001011001 krijg je 5, 0, F, 2, 5 en 9."
+      }
+    ],
+    "kern": "Eén groepje van vier bits is een getal van 0 tot en met 15. Met één teken per groepje (0 tot en met 9 en A tot en met F) wordt een lange bitreeks veel korter. Dat heet hexadecimaal."
+  },
+  {
+    "component": "Hextabel",
+    "slug": "hextabel",
+    "titel": "De zestien tekens van hexadecimaal",
+    "intro": "Je ziet alle zestien groepjes van vier bits, met hun waarde. Klik op **Volgende**: eerst krijgen de groepjes 0 tot en met 9 hun hexteken, daarna de groepjes 10 tot en met 15.",
+    "opdrachten": [
+      {
+        "vraag": "Welke tekens horen bij de getallen 0 tot en met 9? Wat valt op?",
+        "antwoord": "Hetzelfde teken als het getal zelf: 0 is 0, 7 is 7, 9 is 9."
+      },
+      {
+        "vraag": "Welke letter hoort bij 1010, bij 1100 en bij 1111?",
+        "antwoord": "1010 is 10 en dat is A. 1100 is 12 en dat is C. 1111 is 15 en dat is F."
+      },
+      {
+        "vraag": "Wat is het grootste teken, en welke bitreeks hoort erbij? Wat betekent dat voor één byte (acht bits)?",
+        "antwoord": "F, dat is 15 en dus 1111. Eén byte is twee groepjes van vier bits, dus twee tekens. Het grootste is FF (255)."
+      }
+    ],
+    "kern": "Hexadecimaal heeft zestien tekens: 0 tot en met 9 en A tot en met F. Elk teken staat voor precies vier bits."
+  },
+  {
+    "component": "Nibbles",
+    "dia": 10,
+    "slug": "bits-naar-hexadecimaal",
+    "titel": "Bits omzetten naar hexadecimaal",
+    "intro": "Een byte is acht bits. Klik op **Volgende**: eerst deel je in twee groepjes van vier, daarna rekent elk groepje zijn waarde uit en krijgt het zijn hexteken.",
+    "instellingen": {
+      "bits": {
+        "label": "De bitreeks",
+        "uitleg": "Kies een byte van acht bits.",
+        "opties": [
+          "10111100",
+          "11110000",
+          "00001010",
+          "01111111",
+          "11111111"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Zet 10111100 om. Wat is het eerste groepje waard, en wat het tweede?",
+        "antwoord": "1011 = 8+2+1 = 11 en dat is B. 1100 = 8+4 = 12 en dat is C. Het antwoord is BC."
+      },
+      {
+        "vraag": "Kies **11110000**. Voorspel eerst de hexcode.",
+        "antwoord": "F0: 1111 is 15 (F) en 0000 is 0."
+      },
+      {
+        "vraag": "Kies **00001010**. Wat doet het groepje 0000 voorop?",
+        "antwoord": "Het wordt het teken 0, dus de code is 0A. Je schrijft het nulletje er gewoon bij, zodat een byte altijd twee tekens heeft."
+      },
+      {
+        "vraag": "Kies **11111111**. Wat is het grootste getal dat in één byte past, in hexadecimaal?",
+        "antwoord": "FF: beide groepjes zijn 1111, dus 15, dus F. Een byte heeft altijd precies twee hextekens."
+      }
+    ],
+    "kern": "Om bits naar hexadecimaal om te zetten, deel je ze in groepjes van vier, reken je elk groepje om en schrijf je het bijbehorende teken op."
+  },
+  {
+    "component": "Hexrekenen",
+    "dia": 12,
+    "slug": "hexadecimaal-naar-decimaal",
+    "titel": "Hexadecimaal omzetten naar decimaal",
+    "intro": "Een hexcode van twee tekens, zoals 3F. Het linkerteken telt zestien keer, het rechterteken één keer. Klik op **Volgende** en kijk hoe het getal wordt uitgerekend.",
+    "instellingen": {
+      "hex": {
+        "label": "De hexcode",
+        "uitleg": "Kies een code van twee tekens.",
+        "opties": [
+          "3F",
+          "A7",
+          "FF",
+          "10",
+          "0B",
+          "7E"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Reken 3F door. Wat is 3 keer 16, en welk getal is F?",
+        "antwoord": "3 × 16 = 48 en F is 15. Samen 48 + 15 = 63."
+      },
+      {
+        "vraag": "Kies **FF**. Voorspel eerst het getal.",
+        "antwoord": "255. F is 15: 15 × 16 = 240 en 240 + 15 = 255. Dat is het grootste getal dat in één byte past."
+      },
+      {
+        "vraag": "Kies **10**. Waarom is dit geen tien?",
+        "antwoord": "Het is 16. Het linkerteken 1 telt zestien keer en het rechterteken 0 telt nul keer: 1 × 16 + 0 = 16."
+      },
+      {
+        "vraag": "Kies **A7**. Voorspel eerst het getal.",
+        "antwoord": "167. A is 10: 10 × 16 = 160, en 160 + 7 = 167."
+      }
+    ],
+    "kern": "Bij een hexcode van twee tekens telt het linkerteken zestien keer en het rechterteken één keer. Reken de letters eerst om: A is 10 en F is 15."
+  },
+  {
+    "component": "Hexrekenen",
+    "dia": 13,
+    "slug": "decimaal-naar-hexadecimaal",
+    "titel": "Een getal omzetten naar hexadecimaal",
+    "intro": "Je zet een getal tussen 0 en 255 om naar hexadecimaal. Je deelt door 16: de uitkomst wordt het linkerteken en wat er overblijft het rechterteken. Klik op **Volgende**.",
+    "instellingen": {
+      "getal": {
+        "label": "Het getal",
+        "uitleg": "Kies een getal van 0 tot en met 255.",
+        "min": 0,
+        "max": 255,
+        "stap": 1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Zet 200 om. Wat is 200 // 16 en wat is 200 % 16?",
+        "antwoord": "200 // 16 = 12 en 200 % 16 = 8. 12 is het teken C, dus 200 is C8."
+      },
+      {
+        "vraag": "Kies **255**. Wat krijg je en waarom?",
+        "antwoord": "FF. 255 // 16 = 15 (F) en 255 % 16 = 15 (F)."
+      },
+      {
+        "vraag": "Kies **16**. Voorspel eerst de hexcode.",
+        "antwoord": "10. 16 // 16 = 1 en 16 % 16 = 0."
+      },
+      {
+        "vraag": "Kies **10**. Wat is het linkerteken, en waarom?",
+        "antwoord": "0, dus de code is 0A. 10 // 16 = 0: er past geen zestien in, en wat overblijft (10) is het teken A."
+      }
+    ],
+    "kern": "Een getal tussen 0 en 255 zet je om naar hexadecimaal met `// 16` voor het linkerteken en `% 16` voor het rechterteken."
+  },
+  {
+    "component": "Kleurcode",
+    "slug": "kleurcode-lezen",
+    "titel": "Een kleurcode lezen",
+    "intro": "Een kleurcode begint met een # en heeft zes hextekens: drie bytes. De eerste is rood, de tweede groen en de derde blauw. Typ een code of klik op een kleur en kijk naar de getallen eronder.",
+    "opdrachten": [
+      {
+        "vraag": "Klik op **donkergroen** (1E3A2B). Hoeveel rood, groen en blauw zit erin?",
+        "antwoord": "Rood 30 (1E), groen 58 (3A) en blauw 43 (2B). Groen is het grootst, dus de kleur is groenig."
+      },
+      {
+        "vraag": "Klik op **zwart** en daarna op **wit**. Welke getallen horen erbij?",
+        "antwoord": "Zwart is 000000: van alle drie 0, geen licht. Wit is FFFFFF: alle drie 255, het meeste licht."
+      },
+      {
+        "vraag": "Typ de code **FF0000**. Welke kleur krijg je, en waarom?",
+        "antwoord": "Felrood. Rood is FF (255), groen en blauw zijn 00 (0)."
+      },
+      {
+        "vraag": "Typ **00FF00** en **0000FF**. Wat gebeurt er met de kleuren?",
+        "antwoord": "00FF00 is felgroen en 0000FF is felblauw. Welke byte op de eerste, tweede of derde plek staat, bepaalt welke kleur het is."
+      }
+    ],
+    "kern": "Een kleurcode is drie bytes achter elkaar, als zes hextekens: rood, groen en blauw. Elke byte is een getal van 0 tot en met 255."
+  }
+]

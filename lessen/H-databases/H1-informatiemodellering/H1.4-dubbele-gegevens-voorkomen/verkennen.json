@@ -1,0 +1,44 @@
+[
+  {
+    "component": "SplitsSpoor",
+    "dia": 4,
+    "slug": "wat-gaat-er-mis-met-een-lijst",
+    "titel": "Wat gaat er mis met één grote lijst?",
+    "intro": "De schoolbieb houdt alle uitleningen bij in één lange lijst. Klik op **Volgende** en bekijk drie situaties: een nieuwe mentor, een nieuw boek en een gewist boek. De gele plekken zijn waar het misgaat.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: mevrouw Bakker wordt de nieuwe mentor van 4H. Op hoeveel plekken moet je dat aanpassen? Klik daarna.", "antwoord": "Op zes plekken (de zes rijen van klas 4H). Vergeet je er één, dan spreekt de lijst zichzelf tegen: twee mentoren voor één klas." },
+      { "vraag": "De bieb koopt een nieuw boek dat nog niemand geleend heeft. Welke regel schrijf je op?", "antwoord": "Je moet een lid en een datum verzinnen, of je laat cellen leeg. Een boek kan niet in de lijst staan zonder dat iemand het leent." },
+      { "vraag": "Rij 4 wordt gewist omdat het boek is teruggebracht. Wat ben je daarna kwijt?", "antwoord": "Het boek De Stille Stad en de schrijver Tim Ouwens. Dat boek stond nergens anders in de lijst." },
+      { "vraag": "Alle drie de problemen komen door hetzelfde. Waardoor?", "antwoord": "Verschillende dingen (lid, klas, boek) staan in één lijst, en dezelfde gegevens staan er meerdere keren in." }
+    ],
+    "kern": "Als je verschillende dingen in één lijst zet, moet je gegevens op veel plekken aanpassen, zijn er gegevens die je niet kwijt kunt en verlies je gegevens bij het wissen."
+  },
+  {
+    "component": "SplitsSpoor",
+    "dia": 5,
+    "slug": "een-lijst-knippen-in-tabellen",
+    "titel": "Een lijst knippen in tabellen",
+    "intro": "Je knipt de lijst van de uitleningen in kleine tabellen, zodat er niets dubbel in staat. Klik op **Volgende**: eerst kleur je de kolommen die bij hetzelfde ding horen, dan zie je de tabellen, en dan hoe de tabellen naar elkaar wijzen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst welke kolommen bij elkaar horen. Klik naar de eerste stap met kleuren: klopt het?", "antwoord": "Vier groepen: nr en datum (de uitlening zelf), lid, klas met mentor, en boek met schrijver." },
+      { "vraag": "Klik naar de tabellen. Waarom krijgen klas en mentor samen een eigen tabel?", "antwoord": "De mentor hoort bij de klas, niet bij het lid. Zo staat elke mentor één keer in de tabel klassen." },
+      { "vraag": "Hoe vaak staat Sam in de tabel leden, en hoe vaak in de tabel uitleningen?", "antwoord": "Eén keer in leden, met zijn klas. In uitleningen staat hij drie keer, omdat hij drie boeken leende, maar dan alleen als nummer. De klas van Sam staat dus maar één keer." },
+      { "vraag": "Klik naar de laatste stap. Hoe weet je nu welk lid bij een uitlening hoort?", "antwoord": "Met een nummer: lid_id in uitleningen wijst naar de rij met dat nummer in leden. De streep onder een kop laat zien naar welke tabel." }
+    ],
+    "kern": "Knip een lijst zo dat elk ding één eigen tabel heeft, en laat de tabellen met nummers naar elkaar wijzen. Dan staat elk gegeven maar één keer."
+  },
+  {
+    "component": "SplitsSpoor",
+    "dia": 14,
+    "slug": "bestellingen-splitsen-met-de-test",
+    "titel": "Welke kolom hoort in deze tabel?",
+    "intro": "Een pizzeria houdt alle bestellingen bij in één tabel. Een rij gaat over één bestelling. Bij elke kolom test je: is dit de ... van de bestelling? Klik op **Volgende** en volg de test.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: is het adres van de bestelling? Klik naar de stap met het adres.", "antwoord": "Nee: het is het adres van de klant. Noor staat er drie keer met hetzelfde adres." },
+      { "vraag": "En de prijs? Welke gegevens staan er dubbel?", "antwoord": "De prijs is van de pizza, niet van de bestelling. Margherita staat drie keer met prijs 9." },
+      { "vraag": "Welke drie tabellen krijg je? Klik naar het eind van de test.", "antwoord": "Bestellingen (met klant en pizza), klanten (met adres) en pizza's (met prijs). Elk ding staat in een eigen tabel." },
+      { "vraag": "Kijk naar de controle. Kun je bestelling 3 nog volledig teruglezen?", "antwoord": "Ja: Noor, pizza Salami, adres Kerkstraat 4 uit klanten en prijs 11 uit pizza's. Niets is verloren en niets staat dubbel." }
+    ],
+    "kern": "Test elke kolom met: dit is de ... van de rij. Past het niet bij het ding waar de rij over gaat, dan hoort de kolom in een eigen tabel."
+  }
+]

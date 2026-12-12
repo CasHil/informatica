@@ -1,0 +1,157 @@
+[
+  {
+    "component": "HandRegelen",
+    "slug": "regel-de-kamer-met-de-hand",
+    "titel": "Houd zelf de kamer op 20 graden",
+    "intro": "Jij bent de regelaar. De kamer begint op 15 graden en het doel is 20 (de streeplijn). Kies steeds een vermogen voor de verwarming: dat geldt dan drie minuten. Na tien keuzes zijn er 30 minuten voorbij en krijg je een score: hoeveel je gemiddeld van het doel af zat.",
+    "opdrachten": [
+      {
+        "vraag": "Kies tien keer **100%**. Waar eindigt de lijn, en wat zegt dat over de verwarming?",
+        "antwoord": "Op ongeveer 27 graden, ver boven het doel. De verwarming reageert traag en stoot door. De gemiddelde afwijking in de laatste 15 minuten is bijna 4 graden."
+      },
+      {
+        "vraag": "Probeer het nog eens: begin met 100% en ga lager zodra je dichtbij 20 komt. Lukt het je om dichter bij het doel te blijven?",
+        "antwoord": "Ja. Bijvoorbeeld 100%, 100%, 75% en dan zeven keer 50% geeft 21,7 graden na 30 minuten en een gemiddelde afwijking van ongeveer 0,8. Dichter bij het doel kies je minder vermogen."
+      },
+      {
+        "vraag": "Kies tien keer **50%**. Wat gebeurt er, en welke regel volg je dan eigenlijk?",
+        "antwoord": "De kamer komt in 30 minuten op bijna 20 graden en de afwijking is ongeveer 1,8. Je geeft steeds hetzelfde vermogen, ook als je al dichtbij bent. Een regel met een 'meer afwijking, meer vermogen' is beter."
+      },
+      {
+        "vraag": "Schrijf op welke regel je zelf volgde toen je dicht bij 20 kwam. Wat deed je met het vermogen?",
+        "antwoord": "Je gaf minder vermogen naarmate de kamer dichter bij 20 kwam. Dat is precies wat een proportionele regelaar doet."
+      }
+    ],
+    "kern": "Hoe dichter bij het doel, hoe minder vermogen je nodig hebt. Dat is de gedachte achter een proportionele regelaar: het vermogen hangt af van de afwijking."
+  },
+  {
+    "component": "KamerGrafiek",
+    "dia": 7,
+    "slug": "aan-uit-schiet-door-het-doel",
+    "titel": "Aan/uit schiet steeds door het doel",
+    "intro": "De bovenste lijn is de temperatuur van de kamer met een aan/uit-regelaar. De streeplijn is het doel van 20 graden. Onder de grafiek staan staafjes: hoeveel vermogen de regelaar vraagt. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: waar eindigt de lijn na een uur? Klik daarna op stap 1.",
+        "antwoord": "De lijn stijgt, schiet door het doel en zakt weer terug. Eerst in 30 minuten schiet hij op tot boven de 21 graden. Hij blijft dus niet netjes op 20."
+      },
+      {
+        "vraag": "Stap 2: hoe hoog komt de temperatuur, en hoe laag zakt hij na minuut 20?",
+        "antwoord": "De hoogste temperatuur is 21,9 graden. Na minuut 20 zakt hij tot 19,7. De kamer schommelt dus ruim twee graden rond het doel."
+      },
+      {
+        "vraag": "Kijk naar de staafjes onder de grafiek. Wat valt je op aan het gevraagde vermogen?",
+        "antwoord": "Het is steeds 100% of 0: alles of niets. De regelaar kent geen tussenstanden, en dat is wat het doorschieten veroorzaakt."
+      }
+    ],
+    "kern": "Een aan/uit-regelaar geeft alles of niets en schiet daardoor steeds door het doel. Een zachtere regeling vraagt minder vermogen als je dicht bij het doel zit."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 8,
+    "slug": "vermogen-is-afwijking-maal-kp",
+    "titel": "Het vermogen is de afwijking maal KP",
+    "intro": "Een proportionele regelaar vraagt meer vermogen als de kamer verder van het doel zit. Hier zie je de berekening in code. De sensor meldt 17 graden, het doel is 20. Ga met **Volgende** regel voor regel door het programma.",
+    "opdrachten": [
+      {
+        "vraag": "Wat is de afwijking als de sensor 17 graden meldt, en hoe komt het programma aan het vermogen?",
+        "antwoord": "De afwijking is 20 min 17 is 3 graden. Het vermogen is `KP * afwijking`: 3 keer 40 is 120 procent."
+      },
+      {
+        "vraag": "Een verwarming kan niet 120 procent geven. Wat doet het programma daaraan?",
+        "antwoord": "Het stelt het vermogen op 100 met `if vermogen > 100`. Een tweede `if` zorgt dat het niet onder 0 komt."
+      },
+      {
+        "vraag": "Bedenk wat er uitkomt bij een meting van 19,5 graden. Reken het zelf uit.",
+        "antwoord": "De afwijking is 0,5 en het vermogen is 40 keer 0,5 is 20 procent. Dichter bij het doel vraagt de regelaar dus veel minder."
+      },
+      {
+        "vraag": "Wat gebeurt er als de kamer al warmer is dan 20, bijvoorbeeld 22 graden?",
+        "antwoord": "De afwijking is min 2, dus het vermogen is min 80. Dat kan niet. De tweede `if` maakt er 0 van: de verwarming gaat uit."
+      }
+    ],
+    "kern": "Het gevraagde vermogen is KP keer de afwijking, daarna begrensd tussen 0 en 100. KP zegt hoeveel procent vermogen je per graad afwijking vraagt."
+  },
+  {
+    "component": "KamerGrafiek",
+    "dia": 12,
+    "slug": "een-proportionele-regelaar-op-de-kamer",
+    "titel": "Waarom komt de kamer niet op 20?",
+    "intro": "Nu bestuurt een proportionele regelaar (KP 40) de kamer. De lijn is de temperatuur, de streeplijn het doel van 20 graden, de staafjes onderin zijn het gevraagde vermogen. Ga met **Volgende** door de eerste 15, 30 en 60 minuten.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de eerste 15 minuten en naar de staafjes. Wat doet het vermogen terwijl de kamer warmer wordt?",
+        "antwoord": "Eerst is het volle kracht (100%), daarna wordt het steeds minder. Hoe dichter bij 20, hoe zachter de regelaar."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Waar eindigt de temperatuur na 60 minuten, en is dat het doel?",
+        "antwoord": "Op 19,4 graden, dus niet op 20. De laatste 0,6 graden gaat niet meer weg. Dat heet de blijvende afwijking."
+      },
+      {
+        "vraag": "Vergelijk de hoogste temperatuur met aan/uit. Wat is het voordeel?",
+        "antwoord": "De hoogste temperatuur is hier ongeveer 20,5 en bij aan/uit 21,9. De proportionele regelaar schiet veel minder door en schakelt niet heen en weer."
+      }
+    ],
+    "kern": "Een proportionele regelaar schiet weinig door, maar blijft net onder het doel hangen. De temperatuur komt niet precies op 20."
+  },
+  {
+    "component": "Evenwicht",
+    "slug": "waarom-de-kamer-onder-het-doel-blijft",
+    "titel": "Op 20 vraagt de regelaar niets",
+    "intro": "Elke rij is een temperatuur van de kamer. De linkerbalk is wat de regelaar vraagt, de rechterbalk is wat de verwarming minstens nodig heeft om die temperatuur vast te houden, want de kamer verliest steeds warmte. Rechts staat wat de temperatuur gaat doen. Ga met **Volgende** rij voor rij door de temperaturen.",
+    "instellingen": {
+      "kp": {
+        "label": "KP van de regelaar",
+        "uitleg": "Hoeveel procent vermogen per graad afwijking (1 tot 400).",
+        "min": 1,
+        "max": 400,
+        "stap": 1
+      }
+    },
+    "stappenMax": 4,
+    "opdrachten": [
+      {
+        "vraag": "Bij 18 graden: wat vraagt de regelaar, wat is er nodig, en wat gebeurt er met de temperatuur?",
+        "antwoord": "De regelaar vraagt 80, er is maar 24 nodig. Er komt meer warmte bij dan er wegloopt, dus de temperatuur stijgt."
+      },
+      {
+        "vraag": "Bij 19,3 graden: wat zie je?",
+        "antwoord": "De regelaar vraagt 28 en er is ongeveer 28 nodig (27,9). Dat is evenveel, dus de temperatuur blijft gelijk: hier komt de kamer tot rust. Dat is onder het doel van 20."
+      },
+      {
+        "vraag": "Bij 20 graden (het doel): wat vraagt de regelaar, en wat is er nodig?",
+        "antwoord": "De regelaar vraagt 0 want er is geen afwijking, maar er is 30 nodig om de warmte te vervangen die wegloopt. De temperatuur daalt dus weer. De kamer kan niet op 20 blijven."
+      },
+      {
+        "vraag": "Zet **KP** op 400 en kijk opnieuw bij 19,3 graden. Wat verandert er?",
+        "antwoord": "De regelaar vraagt nu het maximum, 100, en er is nog steeds ongeveer 28 nodig. De temperatuur stijgt dus. Met een grotere KP ligt het rustpunt dichter bij 20: ongeveer 19,9."
+      }
+    ],
+    "kern": "Een proportionele regelaar heeft een afwijking nodig om iets te doen. Op het doel vraagt hij niets, terwijl de kamer wel warmte verliest. Daarom blijft de kamer net onder het doel."
+  },
+  {
+    "component": "KpDemo",
+    "slug": "wat-doet-kp",
+    "titel": "Wat doet KP? Kies zelf",
+    "intro": "Kies een waarde voor KP, of aan/uit, en kijk wat de kamer doet. De lijn is de temperatuur over een uur, de streeplijn het doel van 20 graden. Rechts staan drie getallen: de hoogste temperatuur, de laagste na minuut 20 en hoeveel je na 60 minuten van het doel afzit.",
+    "opdrachten": [
+      {
+        "vraag": "Klik op KP **10**, dan **40**, dan **400**. Hoe verandert de afwijking na 60 minuten?",
+        "antwoord": "Bij KP 10 is de afwijking 2,3 graden, bij 40 is het 0,6 en bij 400 is het 0,1. Een grotere KP komt dichter bij het doel."
+      },
+      {
+        "vraag": "Kijk bij dezelfde drie keuzes naar de hoogste temperatuur. Wat is de prijs van een grote KP?",
+        "antwoord": "KP 10 komt niet hoger dan 18,0. KP 40 komt tot ongeveer 20,5 en KP 400 tot 21,6. Een grote KP schiet meer door."
+      },
+      {
+        "vraag": "Vergelijk KP **400** met **aan/uit**. Wat valt je op?",
+        "antwoord": "De lijnen lijken veel op elkaar: aan/uit is een oneindig grote KP. Bij aan/uit is de hoogste temperatuur 21,9."
+      },
+      {
+        "vraag": "Welke KP kies je? Leg uit.",
+        "antwoord": "Een kleine KP is soepel maar slordig (blijft ver van het doel). Een grote KP is nauwkeurig maar nerveus (schiet door). Een goede keuze ligt ertussen, zoals KP 40 of 100."
+      }
+    ],
+    "kern": "KP is een afweging: een kleine KP is soepel maar blijft ver van het doel, een grote KP komt dichtbij maar schiet door en lijkt op aan/uit."
+  }
+]

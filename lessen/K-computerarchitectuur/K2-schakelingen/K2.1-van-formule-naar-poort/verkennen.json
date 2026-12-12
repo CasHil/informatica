@@ -1,0 +1,68 @@
+[
+  {
+    "component": "Kring",
+    "dia": 4,
+    "slug": "stroomkring-in-serie",
+    "titel": "Twee schakelaars achter elkaar",
+    "intro": "Een batterij, twee schakelaars en een lamp, in één lus. Klik op een schakelaar om hem dicht of open te zetten. De lamp laat 1 zien als hij brandt. De tabel rechts onthoudt elke stand die je hebt geprobeerd.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wanneer brandt de lamp? Probeer daarna alle vier de standen van A en B.", "antwoord": "Alleen als A = 1 en B = 1. Staat één schakelaar open, dan is de lus onderbroken en gaat de stroom nergens heen." },
+      { "vraag": "Welke formule met AND, OR of NOT hoort bij deze kring?", "antwoord": "`A AND B`. De stroom moet door allebei de schakelaars, dus allebei moeten ze dicht zijn." },
+      { "vraag": "Klik op **Wis**. Wat zie je in de tabel, en wat moet je doen om hem weer helemaal te vullen?", "antwoord": "Na Wis is alleen de rij 0 0 gevuld. De andere rijen krijgen een vraagteken tot je die stand zelf hebt gezet." }
+    ],
+    "kern": "Twee schakelaars in serie werken als AND: de stroom moet door allebei, dus de lamp brandt alleen als beide dicht zijn."
+  },
+  {
+    "component": "Kring",
+    "dia": 5,
+    "slug": "stroomkring-parallel",
+    "titel": "Twee schakelaars naast elkaar",
+    "intro": "Nu zitten de twee schakelaars niet achter elkaar maar naast elkaar, elk op een eigen route naar de lamp. Klik op een schakelaar om hem dicht of open te zetten en kijk wanneer de lamp brandt.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wanneer brandt de lamp nu? Probeer daarna alle vier de standen.", "antwoord": "Zodra minstens één schakelaar dicht is: in de standen 01, 10 en 11. Alleen bij 00 blijft de lamp uit." },
+      { "vraag": "Wat gebeurt er als allebei de schakelaars dicht staan?", "antwoord": "De lamp brandt gewoon. De stroom heeft twee routes, en één route is al genoeg." },
+      { "vraag": "Welke formule hoort hierbij, en hoe verschilt de tabel van die van twee schakelaars achter elkaar?", "antwoord": "`A OR B`. Bij serie (AND) is er één rij met een 1, bij parallel (OR) is er één rij met een 0." }
+    ],
+    "kern": "Twee schakelaars naast elkaar werken als OR: de stroom heeft twee routes, dus één dichte schakelaar is genoeg."
+  },
+  {
+    "component": "Schakeling",
+    "dia": 10,
+    "slug": "schakeling-doorrekenen",
+    "titel": "Een schakeling doorrekenen",
+    "intro": "Drie schakelaars (A, B en C), drie poorten en een lamp. De schakelaars staan op A = 0, B = 1 en C = 1. Met **Volgende** zie je de waarde op de draden van links naar rechts verschijnen: geel is 1, grijs-groen is 0. Onder de tekening staat wat er gebeurt.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst de uitgang van de OR-poort (met A en B) en klik dan op Volgende.", "antwoord": "1. Een OR geeft 1 zodra één ingang 1 is, en B is 1." },
+      { "vraag": "Waarom kun je de AND-poort pas uitrekenen als de OR en de NOT klaar zijn?", "antwoord": "Een poort heeft al zijn ingangen nodig. De AND krijgt zijn waarden van de OR (1) en de NOT (0). Die moeten dus eerst bekend zijn." },
+      { "vraag": "Wat is de waarde op de draad vanuit de NOT-poort, en waarom?", "antwoord": "0. C is 1, en NOT draait dat om." },
+      { "vraag": "Brandt de lamp aan het eind? Welke formule rekende de schakeling uit?", "antwoord": "Nee, de AND krijgt 1 en 0 en geeft 0. De formule is `(A OR B) AND NOT C`." }
+    ],
+    "kern": "Reken een schakeling door van links naar rechts. Elke poort geeft pas een uitkomst als al zijn ingangen bekend zijn."
+  },
+  {
+    "component": "Schakeling",
+    "dia": 12,
+    "slug": "van-formule-naar-schakeling",
+    "titel": "Een formule omzetten in een schakeling",
+    "intro": "Deze schakeling hoort bij de formule `(A AND B) OR NOT C`. Je ziet hem opgebouwd worden. Klik op **Volgende**: bij elke stap komt er een poort bij, met onderaan een uitleg.",
+    "opdrachten": [
+      { "vraag": "Hoeveel poorten heeft de schakeling, en hoeveel operatoren staan er in de formule?", "antwoord": "Drie poorten (AND, NOT en OR) en drie operatoren. Eén operator, één poort. De letters A, B en C zijn de schakelaars." },
+      { "vraag": "Welke operator wordt als laatste een poort? Hoe zie je dat in de tekening?", "antwoord": "De OR. Hij zit het verst rechts en gebruikt de uitgang van de AND en van de NOT als ingangen. De laatste operator in de formule voegt de rest samen." },
+      { "vraag": "Teken met de hand dezelfde formule maar zonder haakjes: `A AND B OR NOT C`. Wat valt je op?", "antwoord": "Je krijgt dezelfde schakeling. AND gaat voor OR, dus de haakjes om A AND B veranderen niets." }
+    ],
+    "kern": "Bij een formule hoort een schakeling: elke operator wordt één poort, elke letter een schakelaar, en de laatste operator voegt de rest samen vóór de lamp."
+  },
+  {
+    "component": "Schakeling",
+    "dia": 14,
+    "slug": "speel-met-een-schakeling",
+    "titel": "Zet de schakelaars zelf om",
+    "intro": "Hier staat een schakeling met drie schakelaars. Klik op de vakjes **A**, **B** en **C** om ze op 0 of 1 te zetten. De draden kleuren geel bij 1. Kijk wanneer de lamp brandt.",
+    "opdrachten": [
+      { "vraag": "Zet alleen A op 1 (A = 1, B = 0, C = 0). Brandt de lamp? Probeer daarna A = 1, B = 0, C = 1.", "antwoord": "Bij 100 brandt de lamp, bij 101 niet. Bij 101 geeft de NOT van C een 0, en B is ook 0, dus de OR geeft 0 en de AND geeft 0." },
+      { "vraag": "Zet A op 0. Wat ook B en C doen, wat doet de lamp?", "antwoord": "De lamp blijft uit. A zit direct in de AND, en een AND met een 0 geeft altijd 0." },
+      { "vraag": "In hoeveel van de 8 standen brandt de lamp? Zoek ze op. Welke formule hoort bij de schakeling?", "antwoord": "In 3 standen: A B C = 100, 110 en 111. De formule is `A AND (B OR NOT C)`." }
+    ],
+    "kern": "Je kunt een schakeling uitproberen door de schakelaars om te zetten. Zo bouw je zijn waarheidstabel op, rij voor rij."
+  }
+]

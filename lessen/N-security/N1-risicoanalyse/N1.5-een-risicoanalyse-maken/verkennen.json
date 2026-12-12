@@ -1,0 +1,28 @@
+[
+  {
+    "component": "RisicoMatrix",
+    "dia": 5,
+    "slug": "zes-zorgen-in-een-risicomatrix",
+    "titel": "Zes zorgen in een risicomatrix",
+    "intro": "Een verzonnen zwemclub heeft zes zorgen, A tot en met F. Links staat de lijst. Rechts komt een raster: horizontaal hoe vaak het gebeurt (kans, 1 tot 3), verticaal hoe erg het is (gevolg, 1 tot 3). Ga met **Volgende** door de stappen en kijk waar elke zorg terechtkomt.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst voor zorg A (één wachtwoord overal): welke kans en welk gevolg krijgt hij? Klik daarna tot stap 2.", "antwoord": "Kans 3 (vaak) en gevolg 3 (groot): A staat rechtsboven." },
+      { "vraag": "Stap 3: de vakjes krijgen een getal en een kleur. Hoe komt zo'n getal tot stand, en wat is het getal van A?", "antwoord": "Het getal is kans maal gevolg. Bij A is dat 3 maal 3 is 9, het hoogste." },
+      { "vraag": "Ga naar de laatste stap. In welke volgorde staan de zorgen nu, en welke twee zou je als eerste oplossen?", "antwoord": "A (9), B (6), E (6), C (3), F (3), D (2). A en B staan bovenaan, dus die los je eerst op." },
+      { "vraag": "Zorg C (geen back-up, pc in natte kelder) heeft een kleine kans (1) maar een groot gevolg (3). Waarom staat hij toch op 3 en niet het laagst?", "antwoord": "Een kleine kans met een enorm gevolg is nog steeds een zorg. Kans maal gevolg is 3, hoger dan D (2). Eén vraag alleen, hoe vaak of hoe erg, is niet genoeg." }
+    ],
+    "kern": "Risico is kans maal gevolg: hoe vaak het kan gebeuren, en hoe erg het dan is. Zet zorgen in een raster en kijk wat bovenaan staat."
+  },
+  {
+    "component": "Denkstappen",
+    "slug": "een-risico-een-score-en-een-reden",
+    "titel": "Zo geef je een risico een score en een reden",
+    "intro": "Zorg E van de zwemclub: een nepbericht 'van de bond' vraagt de penningmeester om de inloggegevens van de trainersapp. Bij elke stap hoort een vraag met een antwoord. Bedenk eerst zelf een antwoord en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Hoe zeg je het risico in één zin?", "antwoord": "Als iemand de penningmeester misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen. Zo weet je waar je over praat." },
+      { "vraag": "Welke kans en welk gevolg krijgt zorg E, en wat is dus het risico?", "antwoord": "Kans 3 (zulke berichten komen meerdere keren per jaar) en gevolg 2 (rooster en nummers weg of veranderd, dagen werk). 3 maal 2 is 6: hoog." },
+      { "vraag": "Je buur geeft de kans een 2 in plaats van een 3. Wat nu?", "antwoord": "Eén stap verschil is prima: je vraagt naar de reden en bespreekt hem. Twee stappen verschil betekent dat jullie van iets anders uitgaan. Dat gesprek is het eigenlijke werk." }
+    ],
+    "kern": "Een score is een onderbouwde schatting, geen meting. Zeg het risico in een zin, geef kans en gevolg met een reden, en praat over verschillen."
+  }
+]

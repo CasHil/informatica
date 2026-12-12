@@ -1,0 +1,128 @@
+[
+  {
+    "component": "Pakketje",
+    "slug": "wat-zet-de-buitenkant-erop",
+    "titel": "Wat staat er op de buitenkant van een pakketje?",
+    "intro": "Sam stuurt Yara een bericht. Dat gaat niet in één keer, maar in stukjes: pakketjes. Eén zo'n pakketje zie je als kaart. Elke klik op **Volgende** voegt één regel toe. Vraag je bij elke regel af: waarom is dit nodig?",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst welke gegevens er op de buitenkant moeten staan, behalve de inhoud. Klik daarna door tot het einde.",
+        "antwoord": "Aan (voor wie), Van (van wie) en Stuk (welk stuk van hoeveel). In dit voorbeeld: Aan Yara, Van Sam, stuk 2 van 4."
+      },
+      {
+        "vraag": "Wat gaat er mis als de regel **Aan** ontbreekt?",
+        "antwoord": "Dan weet geen tussenstation waarheen het pakketje moet. Het komt nooit aan."
+      },
+      {
+        "vraag": "Waarom staat er een regel **Van** op, terwijl Yara toch weet dat het van Sam komt?",
+        "antwoord": "Zo kan Yara antwoorden: het pakketje bevat zelf het adres van de afzender."
+      },
+      {
+        "vraag": "Wat doet Yara met de regel **Stuk**?",
+        "antwoord": "Ze legt de stukken op volgorde, ook als ze door elkaar aankomen, en ziet welk stuk ontbreekt."
+      }
+    ],
+    "kern": "Een pakketje heeft een inhoud en een buitenkant. Op de buitenkant staat voor wie het is, van wie het komt en welk stuk het is van het hele bericht."
+  },
+  {
+    "component": "Verzending",
+    "slug": "vier-pakketjes-vier-wegen",
+    "titel": "Vier pakketjes, vier wegen",
+    "intro": "Sam (links) stuurt vier pakketjes naar Yara (rechts) via een netwerk van tussenstations (R). Elke stap met **Volgende** schuift elk pakketje één verbinding op. Onderaan zie je wat Yara ontvangt, in de volgorde van aankomst.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: komen de pakketjes in de volgorde 1, 2, 3, 4 aan? Klik door tot stap 5.",
+        "antwoord": "Nee. De volgorde van aankomst is 4, 2, 1. Elk pakketje kiest zijn eigen weg, en de wegen zijn niet even lang."
+      },
+      {
+        "vraag": "Wat gebeurt er met pakketje 3, en bij welke stap zie je dat?",
+        "antwoord": "Het raakt onderweg kwijt (het x-teken) bij stap 3. Yara krijgt het niet."
+      },
+      {
+        "vraag": "Klik verder naar stap 9. Wat doet Yara met het ontbrekende stuk, en welke weg neemt het nu?",
+        "antwoord": "Yara vraagt bij stap 6 om stuk 3 opnieuw, en het gaat via een andere weg. Bij stap 9 is het er. Yara heeft dan alle vier de stukken."
+      },
+      {
+        "vraag": "In welke volgorde heeft Yara de stukken uiteindelijk ontvangen?",
+        "antwoord": "4, 2, 1 en als laatste 3. Dat is niet de volgorde van de zin, dus zij moet de stukken op nummer leggen."
+      }
+    ],
+    "kern": "Pakketjes kiezen elk hun eigen weg. Ze komen door elkaar aan, soms gaat er een verloren. Daarom moet de ontvanger de stukken kunnen ordenen en een ontbrekend stuk opnieuw kunnen vragen."
+  },
+  {
+    "component": "Ontvangst",
+    "slug": "yara-zet-de-zin-weer-in-elkaar",
+    "titel": "Zo zet Yara de zin weer in elkaar",
+    "intro": "Er zijn drie van de vier stukken aangekomen, in de volgorde 4, 2, 1. Stuk 3 ontbreekt nog. Boven staat wat er is aangekomen, daaronder de vier plekken op nummer. Ga met **Volgende** door de stappen die Yara neemt.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: wat doet Yara als eerste met de stukken? Klik op **Volgende**.",
+        "antwoord": "Ze legt de stukken op nummer. Daarmee zie je meteen wat er ontbreekt."
+      },
+      {
+        "vraag": "Hoe ziet Yara dat er een stuk mist?",
+        "antwoord": "Bij nummer 3 blijft een leeg, geel vak over. De stukken 1, 2 en 4 liggen er wel."
+      },
+      {
+        "vraag": "Mag Yara de zin alvast lezen als stuk 3 mist? Waarom niet?",
+        "antwoord": "Nee. Dan mist er een stuk midden in de zin. Ze vraagt stuk 3 opnieuw en leest pas als alle vier er zijn."
+      },
+      {
+        "vraag": "Wat is de hele zin aan het eind?",
+        "antwoord": "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta."
+      }
+    ],
+    "kern": "De ontvanger legt de stukken op nummer, ziet welk stuk ontbreekt en vraagt dat opnieuw. Pas als alles er is, leest hij het bericht."
+  },
+  {
+    "component": "Inpakken",
+    "slug": "elke-laag-een-klus",
+    "titel": "Vier lagen, elk met één klus",
+    "intro": "Links staan de vier lagen van het netwerk. Rechts zie je het bericht van Sam steeds verder ingepakt, als dozen in dozen. Elke klik op **Volgende** voegt één laag toe.",
+    "opdrachten": [
+      {
+        "vraag": "Welke laag maakt het bericht, en welke laag knipt het in stukken?",
+        "antwoord": "De toepassing (je chat-app) maakt het bericht. De transportlaag knipt het in genummerde stukken, en vraagt een ontbrekend stuk opnieuw."
+      },
+      {
+        "vraag": "Welke laag zet Aan en Van erop, en wat staat er in dit voorbeeld?",
+        "antwoord": "De internetlaag: Aan Yara, Van Sam. Deze laag kiest ook de weg."
+      },
+      {
+        "vraag": "In welke volgorde worden de dozen om elkaar gedaan, en wat zit er dus helemaal buiten?",
+        "antwoord": "Van binnen naar buiten: toepassing, transport, internet, verbinding. De verbindingslaag zit buiten: die brengt het pakketje naar de volgende buur."
+      },
+      {
+        "vraag": "Welke laag vraagt een ontbrekend stuk opnieuw, en welke laag brengt het pakketje naar de volgende buur?",
+        "antwoord": "De transportlaag vraagt een ontbrekend stuk opnieuw. De verbindingslaag brengt het pakketje over wifi of kabel naar de volgende buur."
+      }
+    ],
+    "kern": "Elke laag van het netwerk doet één klus en pakt het bericht van de laag erboven in: toepassing, transport, internet, verbinding. Bij de ontvanger gaat de verpakking er in omgekeerde volgorde weer af."
+  },
+  {
+    "component": "Inpakken3D",
+    "slug": "inpakken-in-3d",
+    "stappen": 4,
+    "titel": "Doosjes in doosjes: de vier lagen in 3D",
+    "intro": "Het bericht 'om zeven uur' gaat op reis. Elke laag stopt het in een eigen doos met een eigen etiket. Ga met **Volgende** door de vier lagen. Sleep om de dozen te draaien en klik op **Uit elkaar** om ze naast elkaar te zien.",
+    "opdrachten": [
+      {
+        "vraag": "Welke laag maakt de buitenste doos, en welk etiket staat erop?",
+        "antwoord": "De verbindingslaag. Op het etiket staat waar het pakketje nu heen moet: naar de volgende buur."
+      },
+      {
+        "vraag": "Welke laag schrijft Aan en Van op de doos?",
+        "antwoord": "De internetlaag: Aan: Yara, Van: Sam."
+      },
+      {
+        "vraag": "Klik op **Uit elkaar**. Bij de ontvanger gaan de dozen weer open. In welke volgorde?",
+        "antwoord": "Van buiten naar binnen: eerst Verbinding, dan Internet, dan Transport. Als laatste ligt het bericht van de Toepassing er weer."
+      },
+      {
+        "vraag": "Een router onderweg kijkt alleen naar Aan en Van. Hoeveel dozen moet hij daarvoor openmaken?",
+        "antwoord": "Eén: de doos van de verbindingslaag. Daarna ziet hij het etiket van de internetlaag. Het bericht zelf hoeft hij niet te zien."
+      }
+    ],
+    "kern": "Elke laag pakt het bericht in met haar eigen etiket en kijkt alleen naar dat etiket. De ontvanger pakt in omgekeerde volgorde uit."
+  }
+]

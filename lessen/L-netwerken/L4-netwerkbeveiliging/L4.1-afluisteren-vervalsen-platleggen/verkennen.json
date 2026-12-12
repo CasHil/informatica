@@ -1,0 +1,43 @@
+[
+  {
+    "component": "BriefReis",
+    "dia": 5,
+    "slug": "briefje-met-een-slecht-tussenstation",
+    "titel": "Een briefje reist langs een slecht tussenstation",
+    "intro": "Sam stuurt een briefje naar de bank. Het reist langs drie tussenstations: wifi, een router en nog een router. Eén tussenstation (het middelste) is slecht. Klik op **Volgende** om te zien wat het slechte station kan doen.",
+    "opdrachten": [
+      { "vraag": "Het slechte station schrijft het briefje over en geeft het door. Merken Sam of de bank daar iets van?", "antwoord": "Nee. Het briefje komt gewoon aan. Daarom heet dit afluisteren: het raakt de vertrouwelijkheid, en niemand ziet het." },
+      { "vraag": "Wat doet het slechte station in de volgende stap, en wat komt er bij de bank binnen?", "antwoord": "Het verandert het briefje: er staat nu 'Maak 100 euro over aan Daan' in plaats van '10 euro aan Noor'. Dat raakt de integriteit: de inhoud klopt niet meer." },
+      { "vraag": "In de derde stap stuurt het station een eigen briefje met 'Van: Sam'. Waarom is dat een probleem voor de bank?", "antwoord": "De bank ziet twee briefjes die allebei van Sam lijken te komen. Het 'Van' kan iedereen invullen; het bewijst niet wie het stuurde." },
+      { "vraag": "In de laatste stap komt er niets aan bij de bank. Welke eigenschap is geraakt?", "antwoord": "De beschikbaarheid: het briefje is niet beschikbaar voor de bank." }
+    ],
+    "kern": "Een slecht tussenstation kan lezen (vertrouwelijkheid), veranderen of vervalsen (integriteit) en tegenhouden (beschikbaarheid). Alleen bij lezen merkt niemand er iets van."
+  },
+  {
+    "component": "Tussenman",
+    "dia": 11,
+    "slug": "de-tussenman",
+    "titel": "De tussenman: wie praat met wie?",
+    "intro": "Sam praat met de bank. Maar zit er iemand tussen? Klik op **Volgende** en kijk wie denkt met wie te praten, en wie met wie echt praat.",
+    "opdrachten": [
+      { "vraag": "Na klik 1: met wie praat Sam echt, en met wie denkt hij te praten?", "antwoord": "Hij praat met de tussenman, maar denkt dat hij met de bank praat. De bank denkt dat ze met Sam praat." },
+      { "vraag": "Hoe merken Sam en de bank iets van de tussenman?", "antwoord": "Ze merken niets. Hij stuurt alles door naar de andere kant, dus voor beiden lijkt alles gewoon." },
+      { "vraag": "Wat kan de tussenman allemaal doen met de berichten?", "antwoord": "Lezen, veranderen en weggooien. Hij ziet alles dat langskomt." }
+    ],
+    "kern": "Een tussenman speelt bij elke kant de ander. Daardoor kan hij alles lezen en veranderen, zonder dat een van beiden het merkt."
+  },
+  {
+    "component": "Overbelasting",
+    "dia": 13,
+    "slug": "server-overbelasten",
+    "titel": "Een server platleggen met nepverzoeken",
+    "intro": "Een server kan 10 verzoeken tegelijk aan. Elk stipje is één verzoek: donker is een echte klant, geel een nepverzoek, doorzichtig valt weg. Klik op **Volgende** en kijk hoeveel echte klanten er nog doorkomen.",
+    "opdrachten": [
+      { "vraag": "Eén afzender stuurt 30 nepverzoeken. Hoeveel echte klanten (van de 6) komen er nog door?", "antwoord": "Maar 2 van de 6. De server is vol met 10 verzoeken, en de echte klanten staan er door elkaar tussen." },
+      { "vraag": "Dat ene adres wordt geblokkeerd. Wat gebeurt er?", "antwoord": "Het is weer goed: alle 6 echte klanten komen door." },
+      { "vraag": "Nu komen de 30 nepverzoeken van 30 verschillende afzenders. Helpt blokkeren van één adres nog?", "antwoord": "Nee. Je moet dan 30 adressen blokkeren, en de aanvaller kan er steeds nieuwe bij zetten. Daarvoor heb je veel meer nodig dan één blokkade." },
+      { "vraag": "Hoe weet je dat het een aanval is en niet gewoon een drukke dag?", "antwoord": "Aan de pakketjes zie je het niet: ze zien er hetzelfde uit. Het verschil zit in de bedoeling, niet in de vorm." }
+    ],
+    "kern": "Met genoeg nepverzoeken raakt een server zo vol dat echte klanten er niet meer door komen. Is het één afzender, dan kun je hem blokkeren; zijn het er veel, dan werkt dat niet meer."
+  }
+]

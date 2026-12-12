@@ -1,0 +1,49 @@
+[
+  {
+    "component": "Thermostaat",
+    "slug": "thermostaat-20-of-30",
+    "titel": "Thermostaat op 20 of op 30?",
+    "intro": "Een kamer is 12 graden en je wilt 20. Je zet de thermostaat op 20 of op 30. Welke instelling maakt de kamer het snelst warm? Voorspel eerst, ga dan met **Volgende** door de grafiek. De ketel zet in dit voorbeeld steeds 4 graden per uur erbij.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: warmt de kamer sneller op bij 30 dan bij 20? Kijk dan naar de stippellijn bij stap 1.", "antwoord": "De stippellijn laat zien wat veel mensen verwachten: bij 30 gaat het sneller, net als een kraan die verder open staat." },
+      { "vraag": "Ga naar stap 3. Hoe snel stijgt de temperatuur bij 20 en bij 30?", "antwoord": "Precies even snel: 4 graden per uur. De ketel doet bij beide instellingen hetzelfde, namelijk volle kracht tot het doel gehaald is." },
+      { "vraag": "Ga naar stap 4. Wanneer is de kamer bij allebei 20 graden, en wat gebeurt er daarna?", "antwoord": "Na 2 uur. Bij instelling 20 stopt de ketel dan. Bij instelling 30 gaat hij door: na 4,5 uur is het 30 graden." }
+    ],
+    "kern": "Een thermostaat is geen kraan maar een aan-uit-schakelaar: hoger zetten maakt het niet sneller warm, alleen warmer. Wie het als kraan ziet, heeft een verkeerd mentaal model."
+  },
+  {
+    "component": "TweeModellen",
+    "slug": "twee-modellen-kraan-of-schakelaar",
+    "titel": "Twee modellen, één waarneming",
+    "intro": "Twee mensen denken anders over een thermostaat. De ene ziet hem als een **kraan** (hoger is meer warmte), de andere als een **aan-uit-schakelaar**. Per stap komt er een waarneming bij. Kijk of elk model blijft kloppen.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de eerste twee regels. Welk model klopt?", "antwoord": "Allebei. Hoger zetten, de ketel gaat aan en de kamer wordt warmer: dat past bij het kraanmodel en bij het aan-uit-model." },
+      { "vraag": "Ga naar de laatste stap. Welke waarneming laat zien welk model niet klopt?", "antwoord": "Meten hoe snel de kamer opwarmt bij 30 en bij 20. Bij het kraanmodel zou 30 sneller gaan, maar het gaat even snel. Alleen het aan-uit-model klopt." }
+    ],
+    "kern": "Twee verschillende modellen kunnen alles verklaren wat je al zag, en toch iets anders voorspellen. Pas als je iets nieuws test, merk je welk model fout is."
+  },
+  {
+    "component": "DrieModellen",
+    "dia": 11,
+    "slug": "drie-modellen-de-thermostaat",
+    "titel": "Ontwerp, scherm en wat de gebruiker denkt",
+    "intro": "Drie dingen bepalen of een gebruiker iets begrijpt: hoe het echt werkt (het **ontwerpmodel**), wat het scherm laat zien (**de interface**) en wat de gebruiker denkt (het **mentale model**). Dit voorbeeld gaat over een thermostaat. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Ga naar de stap waar een van de drie vakken oplicht in geel. Waar zit het probleem?", "antwoord": "Tussen interface en mentaal model: de draaiknop lijkt een kraan (hoger is meer), maar werkt als een schakelaar. De gebruiker denkt dus iets dat niet klopt." },
+      { "vraag": "Ga naar het eind. Wat is er in de interface veranderd en wat is er dan in het hoofd van de gebruiker veranderd?", "antwoord": "De interface heeft een lampje voor aan of uit en laat de temperatuur en het doel zien. Daardoor krijgt de gebruiker een schakelaar als mentaal model, en dat past bij het ontwerpmodel." }
+    ],
+    "kern": "Een interface kan een verkeerd mentaal model uitlokken. De oplossing is niet uitleg, maar een interface die laat zien hoe het echt werkt."
+  },
+  {
+    "component": "DrieModellen",
+    "dia": 14,
+    "slug": "drie-modellen-slepen",
+    "titel": "Slepen: verplaatsen of kopiëren?",
+    "intro": "Hetzelfde idee met een ander voorbeeld: een bestand slepen naar een usb-stick. Bij elke stap zie je wat het ontwerp doet, wat het scherm laat zien en wat de gebruiker denkt. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Bij welke stap botsen mentaal model en werkelijkheid? Wat denkt de gebruiker en wat gebeurt er echt?", "antwoord": "De gebruiker denkt dat slepen verplaatsen is: het bestand is weg van de laptop. Maar slepen naar een andere schijf kopieert, dus het bestand staat nog op de laptop." },
+      { "vraag": "Wat doet de verbeterde interface aan het eind?", "antwoord": "Tijdens het slepen staat er Kopiëren naar stick, en daarna blijft het origineel zichtbaar. De gebruiker weet nu dat het een kopie is." }
+    ],
+    "kern": "Als wat je ziet niet past bij hoe het werkt, bouwt de gebruiker zelf een model, en dat is vaak fout. Laat zien wat er gebeurt."
+  }
+]

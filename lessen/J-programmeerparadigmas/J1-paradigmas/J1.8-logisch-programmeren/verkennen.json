@@ -1,0 +1,30 @@
+[
+  {
+    "component": "VraagSpoor",
+    "dia": 6,
+    "slug": "een-vraag-aan-de-feiten",
+    "titel": "Een vraag stellen aan een lijst met feiten",
+    "intro": "Links staan acht feiten over een familie: wie ouder van wie is, en wie een vrouw is. Boven staat de vraag `ouder(sam, X)`: wie is een kind van Sam? Een woord met een hoofdletter, zoals **X**, is een variabele: het mag elk woord zijn. Klik op **Volgende** om de vraag aan het volgende feit voor te leggen.",
+    "opdrachten": [
+      { "vraag": "Bij welke feiten past de vraag `ouder(sam, X)`, en wat wordt X?", "antwoord": "Bij `ouder(sam, noor)` (X = noor) en `ouder(sam, yara)` (X = yara). Die twee zijn de antwoorden." },
+      { "vraag": "Waarom past de vraag niet bij `ouder(noor, daan)`?", "antwoord": "Het eerste woord moet **sam** zijn, en dat is het niet: het staat er noor. Een woord met een kleine letter is een vaste naam, die moet precies gelijk zijn." },
+      { "vraag": "Waarom past de vraag niet bij `vrouw(noor)`?", "antwoord": "Het feit heeft maar twee woorden (vrouw en noor) en de vraag heeft er drie. De vorm moet kloppen." },
+      { "vraag": "Hoeveel antwoorden zijn er aan het eind?", "antwoord": "Twee: X = noor en X = yara." }
+    ],
+    "kern": "Je stelt een vraag door hem aan alle feiten voor te leggen. Een feit past als de vaste woorden gelijk zijn. Een variabele neemt dan het woord van het feit over."
+  },
+  {
+    "component": "VraagSpoor",
+    "dia": 8,
+    "slug": "twee-vragen-een-gedeelde-variabele",
+    "titel": "Twee vragen met een gedeelde variabele",
+    "intro": "Nu staan er twee vragen: `ouder(X, Y)` en `ouder(Y, Z)`. De variabele **Y** komt in beide voor. Zo vraag je naar grootouders: X is ouder van Y, en Y is ouder van Z. Klik op **Volgende** en kijk hoe de eerste vraag een antwoord vult, en hoe de tweede dat antwoord gebruikt.",
+    "opdrachten": [
+      { "vraag": "Hoeveel feiten passen op de eerste vraag `ouder(X, Y)`?", "antwoord": "Vijf: alle `ouder`-feiten. De feiten met vrouw hebben maar twee woorden en passen niet." },
+      { "vraag": "Kijk bij `ouder(sam, noor)` naar de tweede ronde. Wat zoekt Python nu, en wat vindt hij?", "antwoord": "Nu is Y = noor en zoekt Python `ouder(noor, Z)`. Dat past bij `ouder(noor, daan)` en `ouder(noor, fenna)`, dus Z = daan en Z = fenna." },
+      { "vraag": "Hoeveel antwoorden komen er in totaal en wat zijn ze?", "antwoord": "Drie: sam, noor, daan en sam, noor, fenna en sam, yara, mees. Sam is grootouder van daan, fenna en mees." },
+      { "vraag": "Voor welke Y vindt de tweede vraag niets?", "antwoord": "Voor daan, fenna en mees. Ze hebben geen kinderen in de feiten, dus er past geen `ouder(Y, Z)`." }
+    ],
+    "kern": "Een gedeelde variabele koppelt twee vragen aan elkaar. Het antwoord op de eerste vraag wordt ingevuld in de tweede. Zo vind je een grootouder zonder dat het ooit is opgeschreven."
+  }
+]

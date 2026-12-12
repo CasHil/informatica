@@ -1,0 +1,27 @@
+[
+  {
+    "component": "CodeSpoor",
+    "dia": 4,
+    "slug": "waar-is-de-eerste-sam-gebleven",
+    "titel": "Waar is de eerste Sam gebleven?",
+    "intro": "Een dictionary met cijfers per naam. Klik op **Volgende** en kijk na elke regel hoe de dictionary eruitziet. Let op wat er gebeurt als dezelfde naam twee keer voorkomt.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat print de laatste regel, 2 of 3? Klik daarna door tot het einde.", "antwoord": "2. Er staan maar twee laatjes in de dictionary: Sam en Noor." },
+      { "vraag": "Kijk naar stap 4 (regel 4). Wat is er met het cijfer 7.5 van Sam gebeurd?", "antwoord": "Het is overschreven door 4.0. Het laatje Sam bestond al, dus de nieuwe waarde komt op de plek van de oude." },
+      { "vraag": "Stel dat twee leerlingen allebei Sam heten. Waarom is de naam dan geen goede sleutel?", "antwoord": "Een sleutel kan maar één keer voorkomen. De tweede Sam overschrijft de eerste, en dan ben je een leerling kwijt. Een sleutel moet voor elk ding anders zijn." }
+    ],
+    "kern": "In een dictionary hoort elke sleutel bij precies één laatje. Komt een sleutel twee keer voor, dan verdwijnt de eerste waarde. Kies daarom een sleutel die voor elk ding anders is."
+  },
+  {
+    "component": "StappenTellen",
+    "slug": "hoeveel-kaarten-bekijkt-de-computer",
+    "titel": "Hoeveel kaarten bekijkt de computer?",
+    "intro": "Je zoekt de laatste leerling van een groep. De bovenste balk is een lus langs alle kaarten van een lijst van dictionaries. De onderste balk is het opzoeken van een sleutel in een dictionary. Klik op **Volgende** voor een grotere groep.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel kaarten bekijkt de lus bij een groepje van 4, en hoeveel de dictionary? Kijk daarna naar het scherm.", "antwoord": "De lus bekijkt 4 kaarten, de dictionary 1. Bij zo'n klein groepje maakt het weinig uit." },
+      { "vraag": "Klik naar **een school** (1.000 leerlingen). Hoeveel bekijkt de lus nu? En de dictionary?", "antwoord": "De lus 1.000, de dictionary nog steeds 1. De lus groeit mee met de groep, de dictionary niet." },
+      { "vraag": "Ga naar **een land** (1.000.000 leerlingen). Waarom is de onderste balk zo klein?", "antwoord": "De dictionary bekijkt nog steeds 1 laatje, de lus een miljoen kaarten. De onderste balk is een miljoenste deel van de bovenste, en daarom nauwelijks te zien." }
+    ],
+    "kern": "Een lus langs alle kaarten wordt langzamer als er meer kaarten zijn. Een dictionary vindt een sleutel in één stap, ook als er een miljoen laatjes zijn."
+  }
+]

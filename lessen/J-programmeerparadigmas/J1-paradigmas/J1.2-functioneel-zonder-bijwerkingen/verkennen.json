@@ -1,0 +1,29 @@
+[
+  {
+    "component": "DeelLijst",
+    "dia": 4,
+    "slug": "twee-namen-een-lijst",
+    "titel": "Twee namen voor dezelfde lijst",
+    "intro": "Links zie je de code, rechts het geheugen. Een lijst is een rij vakjes. Een naam is een kaartje dat aan een rij hangt, en er kunnen twee kaartjes aan dezelfde rij hangen. Een geel kaartje is een naam die alleen binnen de functie bestaat. Klik op **Volgende** en kijk welke kaartjes aan welke rij hangen.",
+    "opdrachten": [
+      { "vraag": "Klik tot de functie wordt aangeroepen (stap 2). Aan welke rij hangen **punten** en **lijst**?", "antwoord": "Aan dezelfde rij, met 3 en 5. De functie krijgt de lijst zelf, niet een kopie. Er zijn dus twee kaartjes aan één rij." },
+      { "vraag": "Klik door tot stap 4. Wat verandert er in de rij, en welk kaartje zie je dat niet doen?", "antwoord": "De rij wordt eerst [6, 5] en dan [6, 10]. Er is maar één rij, dus de verandering ziet ook het kaartje punten, ook al staat punten buiten de functie." },
+      { "vraag": "Wat print `print(punten)` aan het eind, en waarom is dat opvallend?", "antwoord": "[6, 10], hoewel je punten nooit zelf veranderde. De functie veranderde de rij, en dat noemen we een bijwerking." },
+      { "vraag": "Wat gebeurt er met het kaartje **lijst** na `return`?", "antwoord": "Het verdwijnt. Het kaartje nieuw hangt nu aan dezelfde rij. De rij zelf blijft bestaan en is veranderd." }
+    ],
+    "kern": "Een lijst die je aan een functie geeft, is dezelfde lijst, niet een kopie. Verandert de functie hem, dan verandert hij ook buiten de functie. Dat heet een bijwerking."
+  },
+  {
+    "component": "DeelLijst",
+    "dia": 12,
+    "slug": "een-nieuwe-lijst-maken",
+    "titel": "Een nieuwe lijst maken in plaats van veranderen",
+    "intro": "Weer dezelfde kaartjes en rijen, maar nu maakt de functie een nieuwe lijst. Klik op **Volgende** en vergelijk met het vorige voorbeeld. Let op hoeveel rijen er in het geheugen staan.",
+    "opdrachten": [
+      { "vraag": "Hoeveel rijen staan er na stap 3 in het geheugen, en wat staat erin?", "antwoord": "Twee: de oude rij met 1 en 2, en een nieuwe rij met 1, 2 en 3. Plus maakt een nieuwe rij en laat de oude met rust." },
+      { "vraag": "Aan welke rij hangen **a** en **b** aan het eind?", "antwoord": "a aan de oude rij [1, 2] en b aan de nieuwe rij [1, 2, 3]. De kaartjes lijst en nieuwe zijn na return weg." },
+      { "vraag": "Wat printen `print(a)` en `print(b)`, en wat zegt dat over a?", "antwoord": "[1, 2] en [1, 2, 3]. a is niet veranderd. Zo'n functie heet zuiver: dezelfde invoer, dezelfde uitkomst en geen bijwerking." }
+    ],
+    "kern": "Een zuivere functie maakt een nieuwe waarde en verandert niets van wat hij kreeg. De lijst buiten de functie blijft zoals hij was."
+  }
+]

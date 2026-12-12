@@ -1,0 +1,56 @@
+[
+  {
+    "component": "Adresbalk",
+    "dia": 5,
+    "slug": "waar-zet-je-de-streep",
+    "titel": "Waar zet je de streep in een IP-adres?",
+    "intro": "Een IP-adres bestaat uit 32 bits (vier groepen van acht). Een streep verdeelt ze in het **netwerkdeel** (donker) en het **apparaatdeel**. Het getal achter de slash, bijvoorbeeld /24, is het aantal bits van het netwerkdeel. Klik op **Volgende** om de streep te verschuiven en kijk hoeveel adressen er in het netwerk zitten.",
+    "stappenMax": 8,
+    "instellingen": {
+      "adres": { "label": "Het adres", "uitleg": "Kies een IP-adres.", "opties": ["10.4.8.77", "192.168.5.20", "172.16.40.9", "203.0.113.80", "198.51.100.7"] },
+      "stappen": { "label": "De prefixlengtes (/n)", "uitleg": "Getallen van 1 tot 32, gescheiden door komma's (hoogstens 8).", "max": 8 }
+    },
+    "opdrachten": [
+      { "vraag": "Kijk naar de streep bij /24 en /16. Hoeveel bits blijven er over voor het apparaat, en hoeveel adressen zijn dat?", "antwoord": "Bij /24: 8 bits, dus 2^8 = 256 adressen. Bij /16: 16 bits, dus 2^16 = 65 536 adressen. Een kleiner getal na de slash geeft een groter netwerk." },
+      { "vraag": "Voorspel eerst: hoeveel adressen zitten er in een /22? Klik daarna op Volgende tot /22.", "antwoord": "1 024 adressen. Het apparaatdeel is 32 − 22 = 10 bits, en 2^10 = 1 024." },
+      { "vraag": "Is de streep altijd tussen twee punten (tussen twee getallen)?", "antwoord": "Nee. Bij /23, /22 en /21 valt de streep midden in het derde getal. Het begin van het adres hoeft dus niet uit hele getallen te bestaan." },
+      { "vraag": "Vul bij 'De prefixlengtes' `28, 29, 30` in. Hoeveel adressen zitten er in elk netwerk?", "antwoord": "16, 8 en 4 adressen: 2^4, 2^3 en 2^2. Een /30 is dus een heel klein netwerk." }
+    ],
+    "kern": "Het getal achter de slash is het aantal bits van het netwerkdeel. De bits die overblijven zijn voor de apparaten: bij /n zijn dat 2^(32 − n) adressen."
+  },
+  {
+    "component": "Buren",
+    "dia": 10,
+    "slug": "zelfde-netwerk-of-niet",
+    "titel": "Zit de bestemming in je eigen netwerk?",
+    "intro": "Links staat jouw adres met de lengte van het netwerkdeel. Het deel dat tot het netwerk hoort, is gemarkeerd. Klik op **Volgende** om een bestemming te zien: zit die in hetzelfde netwerk, dan bezorg je direct. Zo niet, dan gaat het pakketje naar de router.",
+    "instellingen": {
+      "lengte": { "label": "Lengte van het netwerkdeel (/n)", "uitleg": "Kies 8, 16 of 24.", "opties": [8, 16, 24] }
+    },
+    "opdrachten": [
+      { "vraag": "Bij /24: welke bestemmingen zitten in je eigen netwerk, en welke gaan via de router?", "antwoord": "De printer (192.168.5.77) is direct bereikbaar. De server (203.0.113.80) en de laptop van Daan (192.168.6.20) gaan via de router. Bij /24 moeten alle drie de eerste getallen kloppen, en bij Daan is het derde getal 6 in plaats van 5." },
+      { "vraag": "Zet de lengte op /16. Wat gebeurt er met de laptop van Daan?", "antwoord": "Die zit nu in hetzelfde netwerk. Bij /16 tellen alleen de eerste twee getallen (192.168), en die kloppen." },
+      { "vraag": "Zet de lengte op /8. Welke bestemmingen zitten nu in jouw netwerk?", "antwoord": "De printer en de laptop van Daan, want alleen het eerste getal (192) telt. De server (203) blijft altijd via de router." },
+      { "vraag": "Waarom is 192.168.6.20 bij /24 géén buur, hoewel het adres er bijna hetzelfde uitziet?", "antwoord": "Bijna gelijk is niet gelijk: het hele netwerkdeel moet kloppen, en één getal dat afwijkt is genoeg." }
+    ],
+    "kern": "Een bestemming is een buur als het hele netwerkdeel van zijn adres gelijk is aan het jouwe. Anders gaat het pakketje naar de router."
+  },
+  {
+    "component": "Routekiezer",
+    "dia": 12,
+    "slug": "routetabel-langste-regel-wint",
+    "titel": "Welke regel gebruikt de router?",
+    "intro": "Een router heeft een tabel met regels, elk met een begin en een lengte. Voor elk pakketje kijkt hij welke regels passen en kiest de regel met de **langste** lengte. Klik op **Volgende**: eerst verschijnt het adres, dan lichten de passende regels op, dan wint de langste. Je kunt zelf adressen invullen.",
+    "stappenMax": 12,
+    "instellingen": {
+      "doelen": { "label": "Adressen van de pakketjes", "uitleg": "IP-adressen zoals 10.4.8.200, gescheiden door komma's (hoogstens 4).", "max": 4 }
+    },
+    "opdrachten": [
+      { "vraag": "Het eerste pakketje is voor 10.4.8.77. Welke regels passen, en welke wint?", "antwoord": "Vier regels passen: /0, /8, /16 en /24. De langste, /24, wint: het pakketje gaat naar R4." },
+      { "vraag": "Het tweede pakketje (10.4.200.9): welke regel wint?", "antwoord": "/16, dus R3. De regel 10.4.8.0/24 past niet: het derde getal is 200 en niet 8." },
+      { "vraag": "Het derde pakketje (198.51.100.7): welke regel past, en welke gebruikt de router?", "antwoord": "Alleen /0 past (0.0.0.0/0, de standaardroute, naar R5). Die past op elk adres. Zonder passende regel zou het pakketje nergens heen kunnen." },
+      { "vraag": "Vul `10.4.9.1, 10.9.9.9, 172.16.0.1` in. Voorspel per adres de regel en controleer.", "antwoord": "10.4.9.1: /16, naar R3 (het derde getal is niet 8). 10.9.9.9: /8, naar R2. 172.16.0.1: /0, naar R5." }
+    ],
+    "kern": "De router kiest, van alle regels die passen, de regel met de langste lengte. De standaardroute (/0) past op alles en is dus altijd de laatste keus."
+  }
+]

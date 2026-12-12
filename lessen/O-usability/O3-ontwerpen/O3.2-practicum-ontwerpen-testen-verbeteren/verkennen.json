@@ -1,0 +1,14 @@
+[
+  {
+    "component": "Proef",
+    "slug": "welke-ontwerpkeuze-gaat-het-eerst-mis",
+    "titel": "Welke ontwerpkeuze gaat het eerst mis?",
+    "intro": "Dit is het scherm van een verzonnen app, Studieplek. Het heeft drie ontwerpkeuzes: **A** een kleine knop in de hoek, **B** een menu met negen gelijke links en **C** een lichtgrijze datum. Schrijf eerst op welke het meeste problemen geeft, en waarom. Klik dan op **Volgende** voor de uitslag van een test met vier testers.",
+    "opdrachten": [
+      { "vraag": "Schrijf op welke keuze (A, B of C) het eerst mis gaat, met een reden. Ga dan stap voor stap door de uitslagen.", "antwoord": "A: 3 van 4 testers tikten er eerst naast (ernst 2). B: alle 4 slaagden, maar zochten lang (ernst 1). C: 3 van 4 boekten de verkeerde dag (ernst 3)." },
+      { "vraag": "Welke keuze is het ernstigst en welk idee uit de lessen hoort erbij?", "antwoord": "C, de lichtgrijze datum: ernst 3. Het gaat over contrast: wie de datum niet goed leest, boekt een verkeerde dag." },
+      { "vraag": "Klopte jouw verwachting? Wat lukte er niet aan het controleren, als je niets had opgeschreven?", "antwoord": "Zonder opgeschreven verwachting kan iedereen achteraf zeggen dat hij het wist. De verwachting moet vóór de test op papier staan." }
+    ],
+    "kern": "Schrijf je verwachting op voordat je test. Dan kan de test hem ook echt weerleggen, en weet je wie er gelijk had."
+  }
+]

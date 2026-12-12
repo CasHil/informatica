@@ -1,0 +1,20 @@
+[
+  {
+    "component": "MiniMachine",
+    "dia": 10,
+    "slug": "de-kleine-machine-stap-voor-stap",
+    "titel": "De kleine machine: ophalen, decoderen, uitvoeren",
+    "intro": "Dit is een verzonnen processor met één rekenvakje, **A**, en een **teller** die zegt welke cel als volgende komt. Onderaan staat het geheugen: de opdrachten (donker) en de getallen (licht) staan samen. Elke opdracht kost drie stappen: ophalen, decoderen, uitvoeren. Ga met **Volgende** door het programma.",
+    "instellingen": {
+      "programma": { "label": "Welk programma?", "uitleg": "'som' rekent 7 + 5 - 3 uit, 'sprong' heeft een SPRING die een opdracht overslaat.", "opties": ["som", "sprong"] }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat is de waarde van A na de eerste opdracht (LAAD 8)? Klik drie keer op **Volgende**.", "antwoord": "A wordt 7: de inhoud van cel 8. Let op dat de teller al na het ophalen op 1 staat, nog voor de opdracht is uitgevoerd." },
+      { "vraag": "Klik door tot het einde. Welke getallen komen achter elkaar in A te staan, en wat staat er daarna in cel 11?", "antwoord": "A wordt 7, dan 12, dan 9. Daarna bewaart BEWAAR 11 die 9 in cel 11. Het programma rekent dus 7 + 5 - 3 uit." },
+      { "vraag": "Kies bij 'Welk programma?' het programma **sprong**. Welke cel wordt nooit uitgevoerd, en waarom niet?", "antwoord": "Cel 3 (LAAD 8). SPRING 4 zet de teller op 4, dus de machine gaat daar verder. Die LAAD had A op 50 gezet." },
+      { "vraag": "Wat staat er bij het programma **sprong** aan het eind in cel 9, en waarom is dat niet 50?", "antwoord": "12: 6 + 6. De opdracht die 50 in A zou zetten is overgeslagen." },
+      { "vraag": "Hoe weet de machine welke opdracht hij moet ophalen?", "antwoord": "De teller wijst de cel aan. Bij elk ophalen gaat de teller één omhoog, en alleen SPRING zet hem op een ander getal." }
+    ],
+    "kern": "De processor herhaalt steeds: ophalen (de opdracht uit de cel van de teller), decoderen (begrijpen wat hij moet doen) en uitvoeren. Opdrachten en gegevens staan in hetzelfde geheugen."
+  }
+]

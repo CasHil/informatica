@@ -1,0 +1,191 @@
+[
+  {
+    "component": "Pixelraster",
+    "slug": "bits-worden-een-plaatje",
+    "titel": "Dezelfde bits, andere breedte",
+    "intro": "Bovenaan staat een rij van 64 bits, zonder breedte. Klik op **Volgende**: de bits komen in rijen van 8, een 1 wordt donker en een 0 licht, en daarna probeer je andere breedtes. Het plaatje klopt alleen bij de goede breedte.",
+    "opdrachten": [
+      {
+        "vraag": "Klik naar het plaatje met breedte 8. Wat zie je?",
+        "antwoord": "Een gezichtje. 64 bits in 8 rijen van 8: een 1 is donker, een 0 is licht."
+      },
+      {
+        "vraag": "Klik verder naar breedte 7 en daarna naar breedte 9. Wat gebeurt er met het plaatje?",
+        "antwoord": "Het wordt een rommelig patroon. Het zijn nog steeds dezelfde 64 bits, maar bij breedte 7 zijn er 10 rijen en bij breedte 9 zijn er 8 rijen. De bits staan op de verkeerde plek."
+      },
+      {
+        "vraag": "Waarom is alleen de rij bits niet genoeg om het plaatje te kunnen tekenen?",
+        "antwoord": "Je weet dan niet na hoeveel bits een nieuwe rij begint. De breedte moet je erbij weten."
+      }
+    ],
+    "kern": "Een plaatje is een rij bits plus de breedte. Met de verkeerde breedte staan de pixels op de verkeerde plek."
+  },
+  {
+    "component": "Kleurdiepte",
+    "slug": "meer-bits-per-pixel",
+    "titel": "Wat gebeurt er met meer bits per pixel?",
+    "intro": "Je ziet een bol die van linksboven wordt belicht. Klik op **Volgende**: de bol wordt steeds met meer bits per pixel opgeslagen. Rechts zie je hoeveel tinten dat zijn.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: hoeveel tinten geven 2 bits? En 3 bits? Controleer het met de stappen.",
+        "antwoord": "2 bits geven 4 tinten (2 tot de macht 2), 3 bits geven 8 tinten (2 tot de macht 3)."
+      },
+      {
+        "vraag": "Kijk naar de bol bij 1 bit en bij 4 bits. Wat is het verschil?",
+        "antwoord": "Bij 1 bit zijn er maar 2 tinten, dus je ziet een scherpe grens. Bij 4 bits zijn het er 16 en gaat de bol zachter over in de schaduw."
+      },
+      {
+        "vraag": "Hoeveel tinten geeft 8 bits, en hoe ziet de bol er dan uit?",
+        "antwoord": "256 tinten, een vloeiend verloop. Je ziet geen ringen meer."
+      },
+      {
+        "vraag": "Je gaat van 3 naar 4 bits. Hoeveel tinten komen erbij?",
+        "antwoord": "8: van 8 naar 16 tinten. Elke extra bit verdubbelt het aantal tinten."
+      }
+    ],
+    "kern": "Met n bits per pixel kun je 2 tot de macht n tinten maken. Meer bits geeft een vloeiender plaatje, maar ook meer data."
+  },
+  {
+    "component": "Menglicht",
+    "slug": "licht-mengen",
+    "titel": "Wat geeft rood plus groen licht?",
+    "intro": "Je ziet drie lampen die licht op een donkere ondergrond werpen. Klik op **Volgende**: er komt steeds een lamp bij. Kijk wat er gebeurt waar het licht overlapt.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: welke kleur krijg je waar rood en groen licht overlappen? Klik daarna op **Volgende**.",
+        "antwoord": "Geel. Bij licht tel je kleuren op, het is dus niet hetzelfde als verf mengen."
+      },
+      {
+        "vraag": "Klik verder: de derde lamp (blauw) gaat aan. Welke kleur krijg je waar alle drie overlappen?",
+        "antwoord": "Wit. Rood, groen en blauw licht samen geven wit."
+      },
+      {
+        "vraag": "Wat zie je waar geen enkele lamp schijnt?",
+        "antwoord": "Zwart: geen licht."
+      },
+      {
+        "vraag": "Een scherm maakt alle kleuren van rood, groen en blauw. Hoeveel lampjes per pixel zijn dat?",
+        "antwoord": "Drie: een rood, een groen en een blauw. Hoe fel elk brandt, bepaalt de kleur van de pixel."
+      }
+    ],
+    "kern": "Een scherm maakt elke kleur door rood, groen en blauw licht te mengen. Alle drie aan is wit, alle drie uit is zwart."
+  },
+  {
+    "component": "KleurKubus3D",
+    "slug": "de-kleurenkubus",
+    "stappen": 4,
+    "titel": "Alle kleuren in één kubus",
+    "intro": "Elke kleur op een scherm is drie getallen: hoeveel **rood**, **groen** en **blauw**, elk van 0 tot en met 255. Zet die drie op drie assen en je krijgt een kubus: elke kleur is een punt erin. Schuif aan de drie schuifjes en kijk waar je punt komt. Sleep om de kubus te draaien. Met **Volgende** loop je langs een paar hoeken.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel bytes kost één kleur, en hoeveel verschillende kleuren passen er in de kubus?",
+        "antwoord": "Drie bytes, één per kleur. Elke byte heeft 256 waarden, dus 256 × 256 × 256 = 16.777.216 kleuren."
+      },
+      {
+        "vraag": "Zet rood en blauw op 255 en groen op 0. Welke hoek is dat, en wat is de hexcode?",
+        "antwoord": "Magenta, #FF00FF."
+      },
+      {
+        "vraag": "Zet alle drie de schuifjes op hetzelfde getal, bijvoorbeeld 128. Waar ligt je punt, en welke kleur krijg je?",
+        "antwoord": "Op de diagonaal van zwart naar wit. Als rood, groen en blauw gelijk zijn, krijg je altijd een grijstint."
+      },
+      {
+        "vraag": "Geel is 255, 255, 0. Wat moet je veranderen om naar wit te gaan, en waar zie je dat in de kubus?",
+        "antwoord": "Blauw van 0 naar 255. Het punt schuift langs de blauwe as omhoog, van de gele hoek naar de witte hoek."
+      }
+    ],
+    "kern": "Een kleur is drie bytes: rood, groen en blauw. Samen vormen ze een kubus met 16,7 miljoen punten. Zwart is 0, 0, 0, wit is 255, 255, 255, en gelijke waarden geven grijs."
+  },
+  {
+    "component": "Pixelbytes",
+    "slug": "een-pixel-is-drie-bytes",
+    "titel": "Eén pixel is drie bytes",
+    "intro": "Elke kleurpixel bestaat uit drie bytes: de hoeveelheid rood, groen en blauw, elk een getal van 0 tot en met 255. Klik op **Volgende** om vier kleuren te zien, en daarna hoeveel kleuren dat samen zijn.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar rood en geel. Welke getallen horen erbij?",
+        "antwoord": "Rood is (255, 0, 0). Geel is (255, 255, 0): rood en groen volop, blauw uit."
+      },
+      {
+        "vraag": "Kijk naar grijs (128, 128, 128). Wat zie je aan de drie bytes?",
+        "antwoord": "Ze zijn alle drie gelijk. Als rood, groen en blauw even sterk zijn, krijg je grijs."
+      },
+      {
+        "vraag": "Hoeveel bits is één pixel? En hoeveel kleuren zijn er in totaal?",
+        "antwoord": "3 bytes is 24 bits. Het aantal kleuren is 256 × 256 × 256 = 16 777 216."
+      },
+      {
+        "vraag": "Waarom 256 en niet 255?",
+        "antwoord": "Een byte heeft 256 mogelijke waarden: 0 tot en met 255. De 0 telt ook mee."
+      }
+    ],
+    "kern": "Een kleurpixel is drie bytes: rood, groen en blauw. Samen geven die ruim 16 miljoen kleuren."
+  },
+  {
+    "component": "Resolutie",
+    "slug": "meer-pixels-scherper-plaatje",
+    "titel": "Meer pixels geven een scherper plaatje",
+    "intro": "Hetzelfde gezichtje, steeds met meer pixels. Klik op **Volgende**: het aantal pixels per rij en per kolom gaat omhoog. Kijk wat er scherper wordt.",
+    "opdrachten": [
+      {
+        "vraag": "Begin bij 4 × 4. Hoeveel pixels zijn dat? Herken je het gezichtje?",
+        "antwoord": "16 pixels: een paar grote blokken. Je ziet nauwelijks dat het een gezicht moet voorstellen."
+      },
+      {
+        "vraag": "Klik naar 8 × 8, daarna naar 16 × 16. Hoeveel pixels zijn dat, en wat verandert?",
+        "antwoord": "64 en 256 pixels. Het gezichtje wordt steeds duidelijker."
+      },
+      {
+        "vraag": "Je gaat van 32 × 32 naar 64 × 64. Hoeveel keer zoveel pixels krijg je?",
+        "antwoord": "4 keer zoveel: van 1024 naar 4096 pixels. Twee keer zoveel pixels per rij én per kolom is vier keer zoveel pixels."
+      }
+    ],
+    "kern": "Meer pixels geven meer detail, maar ook veel meer data: twee keer zoveel pixels per rij en per kolom is vier keer zoveel pixels."
+  },
+  {
+    "component": "Beeldgrootte",
+    "dia": 14,
+    "slug": "hoe-groot-is-een-plaatje",
+    "titel": "Hoeveel bytes is een plaatje?",
+    "intro": "De grootte van een plaatje zonder compressie is breedte × hoogte × bytes per pixel. Klik op **Volgende** en volg de som voor een volledig scherm. Daarna kun je het getal veranderen.",
+    "instellingen": {
+      "breedte": {
+        "label": "Breedte in pixels",
+        "uitleg": "Kies een getal van 1000 tot en met 4096.",
+        "min": 1000,
+        "max": 4096,
+        "stap": 1
+      },
+      "hoogte": {
+        "label": "Hoogte in pixels",
+        "uitleg": "Kies een getal van 480 tot en met 2160.",
+        "min": 480,
+        "max": 2160,
+        "stap": 1
+      },
+      "bytes": {
+        "label": "Bytes per pixel",
+        "uitleg": "1 voor grijs, 3 voor kleur.",
+        "opties": [
+          1,
+          3
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Reken het standaardvoorbeeld door. Hoeveel pixels heeft 1920 × 1080, en hoeveel bytes is het plaatje?",
+        "antwoord": "2 073 600 pixels, maal 3 bytes is 6 220 800 bytes: ongeveer 6,2 MB."
+      },
+      {
+        "vraag": "Zet de breedte op **3840** en de hoogte op **2160** (4K). Hoeveel keer zo groot als 1920 × 1080?",
+        "antwoord": "Ongeveer 24,9 MB: 4 keer zoveel pixels, dus 4 keer zoveel bytes."
+      },
+      {
+        "vraag": "Zet de bytes per pixel op **1**, met 1920 × 1080. Wat verandert er?",
+        "antwoord": "Het plaatje is 3 keer zo klein: 2 073 600 bytes, ongeveer 2,1 MB."
+      }
+    ],
+    "kern": "Een plaatje zonder compressie is zo groot als het aantal pixels maal het aantal bytes per pixel. Daarom zijn foto's en video's zonder compressie enorm."
+  }
+]

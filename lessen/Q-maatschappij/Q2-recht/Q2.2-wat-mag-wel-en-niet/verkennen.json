@@ -1,0 +1,27 @@
+[
+  {
+    "component": "VierVersies",
+    "slug": "wanneer-is-het-computervredebreuk",
+    "titel": "Wanneer is het computervredebreuk?",
+    "intro": "Vier keer dezelfde situatie met een kleine verandering: Sam en Daans laptop. Met **Volgende** zie je eerst de vier versies en daarna per versie of er is binnengedrongen, of er schade is en wat het gevolg is.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de eerste versie (Sam kijkt mee over de schouder). Is dat binnendringen?",
+        "antwoord": "Nee. De laptop staat open en Sam doet niets op de computer, dus er is niet binnengedrongen."
+      },
+      {
+        "vraag": "In de derde versie ziet Sam een gat in de beveiliging en vertelt het Daan meteen. Is dat niet goed bedoeld, dus toegestaan?",
+        "antwoord": "Het blijft binnendringen. Sam raadde het wachtwoord zonder toestemming, ook al deed hij niets slechts. Goede bedoelingen veranderen dat niet."
+      },
+      {
+        "vraag": "Wat verandert er tussen de tweede en vierde versie?",
+        "antwoord": "In versie 2 leest Sam alleen mee en is er geen schade. In versie 4 wist hij Daans huiswerk: er is schade, en Sam moet die betalen."
+      },
+      {
+        "vraag": "Welke twee vragen stel je om te bepalen of iets computervredebreuk is?",
+        "antwoord": "Eerst: is er zonder toestemming binnengedrongen? Daarna: is er schade? Binnendringen is al strafbaar, schade komt erbij."
+      }
+    ],
+    "kern": "Zonder toestemming binnendringen in andermans computer is al strafbaar, ook zonder schade en ook met goede bedoelingen. Schade maakt het erger."
+  }
+]

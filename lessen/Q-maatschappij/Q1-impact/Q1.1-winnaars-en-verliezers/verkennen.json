@@ -1,0 +1,27 @@
+[
+  {
+    "component": "Sluipverkeer",
+    "slug": "routeapp-in-de-woonwijk",
+    "titel": "Wie wint bij een routeapp?",
+    "intro": "Je ziet de Lindewijk (verzonnen): tien auto's, een hoofdweg en een woonstraat. Bij elke stap krijgen meer bestuurders de routeapp. Wie de app heeft, rijdt door de woonstraat zolang dat sneller is. Onder elke weg staat de reistijd in minuten. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: wat gebeurt er met de reistijd als meer mensen de app krijgen? Klik daarna door tot stap 3.",
+        "antwoord": "De hoofdweg wordt sneller: van 30 naar 28, 24 en 18 minuten. De woonstraat gaat van leeg (\"stil\") naar 13, 15 en 18 minuten."
+      },
+      {
+        "vraag": "Kijk naar stap 3, met zes bestuurders met de app. Hoeveel auto's rijden er nu door de woonstraat en wat is de reistijd daar? En op de hoofdweg?",
+        "antwoord": "Zes auto's in de woonstraat, 18 minuten. Op de hoofdweg rijden vier auto's, ook 18 minuten. De app maakt de routes even snel."
+      },
+      {
+        "vraag": "Wie wint er, en wie verliest er zonder de app te gebruiken?",
+        "antwoord": "Iedereen die rijdt wint tijd: 30 minuten wordt 18. De bewoners van de woonstraat verliezen: hun straat was stil en heeft nu zes auto's, terwijl zij de app niet eens gebruiken."
+      },
+      {
+        "vraag": "Waarom stoppen er bij stap 3 geen extra bestuurders meer in de woonstraat, terwijl de app ze zou kunnen sturen?",
+        "antwoord": "In de woonstraat is het dan 18 minuten, net zo lang als op de hoofdweg. Omrijden is dan niet meer sneller, dus er is geen reden meer om te wisselen."
+      }
+    ],
+    "kern": "Een techniek die voor de gebruikers goed werkt, kan verliezers maken onder mensen die hem niet gebruiken. Elke techniek heeft winnaars en verliezers."
+  }
+]

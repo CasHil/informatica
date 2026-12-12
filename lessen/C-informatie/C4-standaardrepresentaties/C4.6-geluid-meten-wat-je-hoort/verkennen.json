@@ -1,0 +1,60 @@
+[
+  {
+    "component": "Bemonster",
+    "slug": "geluid-meten-met-samples",
+    "titel": "Meer metingen geven een betere golf",
+    "intro": "De lichte lijn is de echte geluidsgolf. Een computer kan hem niet in één keer bewaren, dus meet hij de hoogte op losse momenten. Klik op **Volgende**: er komen steeds meer metingen (punten), en de computer verbindt ze met een lijn.",
+    "opdrachten": [
+      { "vraag": "Klik één keer. Hoeveel metingen zijn het, en lijkt de lijn op de golf?", "antwoord": "5 metingen. De lijn lijkt maar weinig op de golf: de toppen en dalen ontbreken." },
+      { "vraag": "Klik nog twee keer. Hoeveel metingen zijn het bij de laatste stap, en hoe groot is de stapgrootte?", "antwoord": "17 metingen, bij elke stap één meting. De lijn volgt de golf nu bijna precies." },
+      { "vraag": "Wat gebeurt er met het aantal metingen als je twee keer zo vaak meet?", "antwoord": "Het aantal metingen verdubbelt ongeveer: van 5 naar 9 naar 17. Je weet dan meer van de golf, maar je bewaart ook meer getallen." }
+    ],
+    "kern": "Een computer meet een golf op losse momenten (samples). Hoe vaker je meet, hoe beter de lijn de echte golf volgt, maar hoe meer getallen je bewaart."
+  },
+  {
+    "component": "Bitdiepte",
+    "slug": "bitdiepte-van-een-meting",
+    "titel": "Wat verandert er met meer bits per meting?",
+    "intro": "Elke meting wordt afgerond op een van een aantal vaste niveaus (de horizontale lijnen). Klik op **Volgende**: elke stap krijgt een meting een bit extra. De lichte lijn is de echte golf, de trap is wat de computer bewaart.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel niveaus zijn er bij 1, 2, 3 en 4 bits? Controleer het met de stappen.", "antwoord": "2, 4, 8 en 16 niveaus: 2 tot de macht het aantal bits." },
+      { "vraag": "Kijk naar 1 bit. Hoe ziet de trap eruit, vergeleken met de golf?", "antwoord": "Met maar 2 niveaus springt de lijn alleen heen en weer tussen boven en onder. De vorm van de golf is bijna weg." },
+      { "vraag": "Kijk naar 4 bits. Wat is er veranderd?", "antwoord": "Met 16 niveaus volgt de trap de golf veel beter. Elke meting is nauwkeuriger afgerond." },
+      { "vraag": "Is bitdiepte hetzelfde als vaker meten?", "antwoord": "Nee. Vaker meten gaat over de tijd (horizontaal). Meer bits per meting gaat over de hoogte (verticaal): hoe fijn je afrondt." }
+    ],
+    "kern": "Met n bits per meting kun je een meting afronden op 2 tot de macht n niveaus. Meer bits geven een nauwkeurigere golf, maar ook meer data."
+  },
+  {
+    "component": "Geluidgrootte",
+    "dia": 11,
+    "slug": "hoe-groot-is-geluid",
+    "titel": "Hoeveel bytes is een minuut geluid?",
+    "intro": "De grootte van ongecomprimeerd geluid is een product van vier getallen: samples per seconde, bytes per sample, kanalen en seconden. Klik op **Volgende**: elke stap zet een factor erbij en laat het tussenresultaat zien.",
+    "instellingen": {
+      "frequentie": { "label": "Samples per seconde", "uitleg": "Kies een waarde.", "opties": [8000, 22050, 44100, 48000] },
+      "bytes": { "label": "Bytes per sample", "uitleg": "Een getal van 1 tot en met 3.", "min": 1, "max": 3, "stap": 1 },
+      "kanalen": { "label": "Aantal kanalen", "uitleg": "1 is mono, 2 is stereo.", "opties": [1, 2] },
+      "seconden": { "label": "Duur in seconden", "uitleg": "Een getal van 1 tot en met 300.", "min": 1, "max": 300, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop de vier stappen door met de standaardwaarden. Hoeveel bytes is één seconde, en hoeveel een hele minuut?", "antwoord": "Eén seconde: 44 100 × 2 × 2 = 176 400 bytes. Een minuut (× 60): 10 584 000 bytes, ongeveer 10,6 MB." },
+      { "vraag": "Zet het aantal kanalen op **1** (mono). Wat verandert er?", "antwoord": "Het bestand is de helft zo groot: 5 292 000 bytes, ongeveer 5,3 MB." },
+      { "vraag": "Zet de duur op **180** seconden (3 minuten) met stereo. Voorspel eerst het aantal MB.", "antwoord": "Ongeveer 31,8 MB: 176 400 × 180 = 31 752 000 bytes." },
+      { "vraag": "Zet de samples per seconde op **8000**, 1 byte per sample en 1 kanaal (1 minuut). Waarom is dit zo klein?", "antwoord": "Dat is 480 000 bytes, ongeveer 0,5 MB. Elke factor is klein, en de factoren vermenigvuldig je." }
+    ],
+    "kern": "De grootte van ongecomprimeerd geluid is samples per seconde × bytes per sample × kanalen × seconden. Een minuut cd-geluid is al ruim 10 MB."
+  },
+  {
+    "component": "Alias",
+    "slug": "te-weinig-samples",
+    "titel": "Wat gebeurt er bij te weinig samples?",
+    "intro": "Je ziet een toon van 8 trillingen per seconde: 8 golven in beeld. Klik op **Volgende**: de toon wordt steeds minder vaak gemeten. Telt de lijn dan nog 8 golven?",
+    "opdrachten": [
+      { "vraag": "Klik naar 32 samples per seconde. Hoeveel golven zie je, en klopt het?", "antwoord": "8 golven, en het klopt: je meet ruim vier keer per golf." },
+      { "vraag": "Klik naar 20 samples per seconde. Wat is er veranderd?", "antwoord": "Je ziet nog steeds 8 golven, maar de vorm is ruw. Er zijn maar 2,5 metingen per golf." },
+      { "vraag": "Klik naar 12 en daarna naar 10 samples per seconde. Hoeveel golven zie je nu?", "antwoord": "Bij 12 zie je 4 golven, bij 10 zie je 2 golven. Dat is een tragere toon die er niet was." },
+      { "vraag": "Wat is de regel voor hoe vaak je minstens moet meten?", "antwoord": "Meer dan twee keer de hoogste frequentie. Hier is dat meer dan 2 × 8 = 16 samples per seconde. Bij 12 en 10 meet je te weinig." }
+    ],
+    "kern": "Meet je te weinig, dan verzin je een geluid dat er niet was. Je moet meer dan twee keer zo vaak meten als de hoogste frequentie in het geluid."
+  }
+]

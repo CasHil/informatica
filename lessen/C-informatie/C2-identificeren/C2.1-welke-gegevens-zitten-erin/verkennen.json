@@ -1,0 +1,15 @@
+[
+  {
+    "component": "SituatieKaarten",
+    "dia": 5,
+    "slug": "welk-gegeven-bij-welk-ding",
+    "titel": "Bij welk ding hoort elk gegeven?",
+    "intro": "Bovenaan staat een kort verhaal. Elk gegeven daarin is dik gedrukt en heeft een stippellijn. Klik op **Volgende**. Dan komen er kaarten bij, één per ding, en gegevens die een plek krijgen kleuren geel.",
+    "opdrachten": [
+      { "vraag": "Klik één keer op **Volgende**. Welke twee gegevens hebben nog geen plek?", "antwoord": "8:15 en 16:40. Ze horen niet bij Noor en ook niet bij de fiets. De kaarten Leerling en Fiets hebben er geen plek voor." },
+      { "vraag": "Klik nog een keer. Op welke kaart komen 8:15 en 16:40 terecht? Wat is dat voor ding?", "antwoord": "Op de kaart Uitlening. De uitlening is zelf een ding: een gebeurtenis. Ze wijst naar Noor en naar fiets 14, en heeft zelf de tijden **mee om 8:15** en **terug om 16:40**." },
+      { "vraag": "Klik nog een keer. Het doel staat nu in beeld: welke fietsen zijn nu uit? Welke regels worden grijs, en waarom?", "antwoord": "De naam Noor (twee keer) en de band die lek is worden grijs. Voor de vraag welke fietsen uit zijn, heb je alleen het fietsnummer en de tijden van de uitlening nodig." }
+    ],
+    "kern": "Een gebeurtenis, zoals een uitlening, is ook een ding met eigen gegevens. Het doel bepaalt welke gegevens je nodig hebt en welke je kunt laten liggen."
+  }
+]

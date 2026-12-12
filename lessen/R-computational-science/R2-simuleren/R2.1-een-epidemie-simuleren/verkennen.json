@@ -1,0 +1,52 @@
+[
+  {
+    "component": "DagSpoor",
+    "slug": "een-dag-in-de-epidemie",
+    "titel": "Eén dag in de epidemie, mens voor mens",
+    "intro": "Acht mensen: V is vatbaar (gezond), B is besmet en H is hersteld. De bovenste rij is gisteren, de onderste rij wordt de nieuwe toestand van vandaag. Elke besmette ontmoet twee mensen. Ga met **Volgende** door de gebeurtenissen van één dag.",
+    "opdrachten": [
+      {
+        "vraag": "Besmette 2 ontmoet de gezonde 3. De worp is 0,08 en de kans op besmetting is 0,50. Wat gebeurt er?",
+        "antwoord": "0,08 is kleiner dan 0,50, dus 3 wordt besmet. Dat zie je in de onderste rij."
+      },
+      {
+        "vraag": "Besmette 2 ontmoet ook 7, die al hersteld is. Waarom wordt er niet gegooid?",
+        "antwoord": "Een hersteld iemand kan niet opnieuw besmet worden in dit model. Er gebeurt niets."
+      },
+      {
+        "vraag": "Besmette 5 ontmoet 4 en 0 (worpen 0,71 en 0,93). Wat gebeurt er, en wat zegt dat over de kans?",
+        "antwoord": "Allebei de worpen zijn niet kleiner dan 0,50, dus niemand wordt besmet. Met kans 0,5 gebeurt het soms wel en soms niet."
+      },
+      {
+        "vraag": "3 was gisteren nog gezond en is nu besmet. Besmet 3 vandaag ook al iemand?",
+        "antwoord": "Nee. De computer leest steeds de bovenste rij (gisteren) en schrijft in de onderste rij. Zo telt een nieuwe besmetting pas morgen mee."
+      }
+    ],
+    "kern": "Elke dag wordt de nieuwe toestand uit de toestand van gisteren berekend, mens voor mens, met worpen voor de kans op besmetting en herstel."
+  },
+  {
+    "component": "EpidemieCurves",
+    "slug": "de-epidemie-als-grafiek",
+    "titel": "De epidemie als grafiek",
+    "intro": "Honderd mensen, één besmet. Elke besmette ontmoet elke dag vier mensen, met 15% kans op besmetting en 20% kans op herstel. Met **Volgende** zie je eerst één run, daarna meer runs met dezelfde regels.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst hoe de grafiek van besmette mensen eruit gaat zien. Klik daarna op **Volgende**.",
+        "antwoord": "Het aantal besmetten stijgt eerst, bereikt een top en daalt dan weer. In de eerste run zijn dat er maximaal 33, rond dag 17."
+      },
+      {
+        "vraag": "Hoeveel mensen zijn er in de eerste run uiteindelijk besmet geweest, en hoeveel zijn er nooit ziek geworden?",
+        "antwoord": "95 zijn hersteld, dus ziek geweest. 5 zijn nooit besmet geraakt."
+      },
+      {
+        "vraag": "Ga door naar 3 en 8 runs. Verlopen ze allemaal hetzelfde?",
+        "antwoord": "Nee. De pieken liggen op andere dagen en zijn verschillend hoog. Het toeval maakt elke run anders."
+      },
+      {
+        "vraag": "Ga naar de laatste stap, met alle 20 runs. Wat valt er op aan de gele lijnen?",
+        "antwoord": "Vier van de twintig runs zijn mislukt: er komt geen epidemie van. Met dezelfde regels krijg je soms toch geen epidemie."
+      }
+    ],
+    "kern": "Een model met toeval geeft bij dezelfde regels steeds een andere uitkomst, en soms komt de epidemie niet op gang. Je moet het model dus vaak draaien."
+  }
+]

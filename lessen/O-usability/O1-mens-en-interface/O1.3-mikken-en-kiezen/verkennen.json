@@ -1,0 +1,70 @@
+[
+  {
+    "component": "Fitts",
+    "dia": 9,
+    "slug": "hoe-snel-raak-je-een-knop",
+    "titel": "Hoe snel raak je een knop?",
+    "intro": "Het bolletje links is je muis. De gele balk is het doel. Met de twee schuifjes verander je de afstand **D** en de breedte **W** van het doel. Eronder zie je hoe moeilijk het doel is en hoe lang het ongeveer duurt. Dat zijn voorbeeldwaarden: echte tijden hangen van het apparaat en de persoon af.",
+    "opdrachten": [
+      {
+        "vraag": "Begin met D = 120 en W = 20. Voorspel: wat gebeurt er met de tijd als je de breedte verdubbelt naar 40? Probeer het dan.",
+        "antwoord": "De tijd wordt korter, van 0,44 s naar 0,34 s. D : W wordt 3 in plaats van 6."
+      },
+      {
+        "vraag": "Zet W weer op 20 en maak de afstand de helft: D = 60. Wat valt op aan de getallen?",
+        "antwoord": "Je krijgt weer D : W = 3 en weer 0,34 s. De afstand halveren is hetzelfde als het doel twee keer zo breed maken: alleen de verhouding telt."
+      },
+      {
+        "vraag": "Zet D = 220 en W = 4. Wat is er aan de hand met de tijd? En kleine doelen die ver weg staan, wat betekent dat voor een knop?",
+        "antwoord": "D : W is 55 en de tijd is ongeveer 0,80 s: de langste die je met de schuifjes kunt maken. Kleine knoppen die ver weg staan, kosten tijd."
+      },
+      {
+        "vraag": "Klik op **Doel aan de rand: uit** zodat het aan staat. Zet D = 120. Hoe snel is het nu, ook als je W verandert?",
+        "antwoord": "De tijd wordt 0,18 s. De cursor stopt aan de rand van het scherm, dus je kunt niet te ver schieten. Het doel telt dan als heel breed (200 mm). Daarom zijn knoppen in een hoek en aan de rand zo snel te raken."
+      }
+    ],
+    "kern": "Hoe groter het doel en hoe dichterbij, hoe sneller je het raakt. Het gaat om de verhouding afstand gedeeld door breedte (D : W). Een doel aan de rand van het scherm is bijna oneindig breed."
+  },
+  {
+    "component": "Beslis",
+    "slug": "twee-ontwerpen-voor-opslaan",
+    "titel": "Twee ontwerpen voor Opslaan",
+    "intro": "Hier staan twee ontwerpen voor een knop **Opslaan**, A en B, op schaal. De muis staat links. Ga met **Volgende** door de stappen en zie hoe je met de wet van Fitts uitrekent welke knop sneller is. Voorspel eerst welke het wordt.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel op stap 1: welke knop raakt de muis het snelst, A of B? Waarom denk je dat?",
+        "antwoord": "A. Die staat dichterbij (60 mm tegen 150 mm) en is veel breder (40 mm tegen 15 mm)."
+      },
+      {
+        "vraag": "Reken mee: wat is D : W voor A en voor B?",
+        "antwoord": "A: 60 gedeeld door 40 is 1,5. B: 150 gedeeld door 15 is 10. B is dus veel moeilijker te raken."
+      },
+      {
+        "vraag": "Ga naar het eind. Hoeveel langer duurt B?",
+        "antwoord": "A kost 0,26 s en B 0,52 s: twee keer zoveel. Bij elke klik, voor elke gebruiker."
+      }
+    ],
+    "kern": "Je kunt voor je het bouwt voorspellen welk ontwerp sneller werkt: reken D : W uit. Een groter getal is een moeilijker doel."
+  },
+  {
+    "component": "Hick",
+    "slug": "meer-keuzes-meer-tijd",
+    "titel": "Meer keuzes, meer tijd",
+    "intro": "Elke balk is de tijd die je ongeveer nodig hebt om te kiezen uit een aantal opties. Onder de balk staat het aantal opties. Met **Volgende** komt er steeds een balk bij: elke keer twee keer zoveel opties. Voorspel eerst hoe hoog de volgende balk wordt. De tijden zijn voorbeeldwaarden.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de eerste vier balken (2, 4, 8, 16 opties). Hoeveel tijd komt er bij elke verdubbeling bij?",
+        "antwoord": "Steeds 0,15 s: 0,35 s, 0,50 s, 0,65 s, 0,80 s. De tijd groeit dus niet twee keer zo snel, maar met een vast stukje."
+      },
+      {
+        "vraag": "Ga naar het eind. Hoeveel opties heb je bij de laatste balk, en hoeveel keer zo lang duurt het kiezen vergeleken met 2 opties?",
+        "antwoord": "64 opties: 1,10 s. Dat is ongeveer drie keer zo lang als bij 2 opties (0,35 s), terwijl er 32 keer zo veel opties zijn."
+      },
+      {
+        "vraag": "Een menu heeft 16 opties. Je haalt de helft weg, dus 8 over. Hoeveel tijd win je ongeveer?",
+        "antwoord": "0,15 s: van 0,80 s naar 0,65 s. Halveer je het aantal opties, dan win je steeds één vast stukje tijd, en dat is niet veel."
+      }
+    ],
+    "kern": "Elke verdubbeling van het aantal opties kost er een vast stukje tijd bij. De keuzetijd groeit dus langzaam: veel opties zijn niet zo erg als je denkt, maar opties kosten wel altijd tijd."
+  }
+]

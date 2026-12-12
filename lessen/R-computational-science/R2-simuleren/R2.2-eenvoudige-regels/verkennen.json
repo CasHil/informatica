@@ -1,0 +1,71 @@
+[
+  {
+    "component": "LifeSpoor",
+    "dia": 7,
+    "slug": "een-glider-in-het-spel-van-het-leven",
+    "titel": "Een glider op het rooster",
+    "intro": "Op het rooster leven de donkere cellen. Een cel met een rand leefde in de vorige generatie. Met **Volgende** ga je een generatie verder. De regels: een levende cel met 2 of 3 buren blijft leven, een dode cel met precies 3 buren wordt levend. Anders is een cel dood.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel cellen leven er in elke generatie? Klik door tot generatie 4.",
+        "antwoord": "Steeds 5 cellen. Er komen er niet bij en er verdwijnen er niet."
+      },
+      {
+        "vraag": "Vergelijk generatie 0 met generatie 4. Wat is er veranderd?",
+        "antwoord": "Het patroon is hetzelfde, maar één vakje naar rechts en één vakje omlaag opgeschoven."
+      },
+      {
+        "vraag": "In de regels staat nergens \"beweeg\". Hoe kan het patroon dan toch bewegen?",
+        "antwoord": "Elke generatie sterven er cellen en worden er nieuwe levend op een andere plek. Dat ziet eruit als een patroon dat beweegt."
+      }
+    ],
+    "kern": "In de regels staat niets over bewegen, maar het patroon beweegt toch. Dat komt door wat er bij elke generatie sterft en wordt geboren."
+  },
+  {
+    "component": "LifeSpoor",
+    "dia": 8,
+    "slug": "een-klein-patroon-wordt-groot",
+    "titel": "Een klein patroon dat groot wordt",
+    "intro": "Op een groot rooster beginnen vijf levende cellen. Met **Volgende** zie je het rooster na 10, 30, 60 en 100 generaties.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: hoeveel levende cellen zijn er na 100 generaties? Klik door tot het einde.",
+        "antwoord": "Meer dan 100, veel meer dan de 5 waarmee je begon. Het precieze aantal is 121."
+      },
+      {
+        "vraag": "Verandert het patroon langzaam en netjes, of lijkt het rommelig?",
+        "antwoord": "Rommelig: er ontstaan nieuwe vormen die weer verdwijnen. Met dezelfde regels als bij de glider."
+      },
+      {
+        "vraag": "Wat zegt dit over het voorspellen van een uitkomst uit alleen de regels?",
+        "antwoord": "Je kunt de uitkomst niet zomaar uit de regels zien. Je moet het simuleren: generatie voor generatie uitrekenen."
+      }
+    ],
+    "kern": "Eenvoudige regels kunnen een complexe uitkomst geven. Wat er na 100 generaties gebeurt, zie je pas als je de simulatie draait."
+  },
+  {
+    "component": "BurenTeller",
+    "slug": "buren-tellen",
+    "titel": "Buren tellen en de nieuwe generatie",
+    "intro": "Een rooster van 5 bij 5 met vijf levende cellen. De cel waar je naar kijkt heeft een dikke rand, de acht buren hebben een gele rand. Met **Volgende** kijk je naar de volgende cel. Bij de laatste stap zie je het hele rooster na één generatie.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de eerste cel (rij 1, kolom 2). Levend, en hoeveel levende buren?",
+        "antwoord": "Levend met 1 buur. Een levende cel met minder dan 2 buren gaat dood."
+      },
+      {
+        "vraag": "Kijk naar de cel links daaronder (rij 2, kolom 1). Wat wordt hij?",
+        "antwoord": "Die is dood en heeft precies 3 levende buren: hij wordt levend."
+      },
+      {
+        "vraag": "De cel in het midden (rij 2, kolom 2) is dood en heeft 5 levende buren. Wat wordt hij?",
+        "antwoord": "Hij blijft dood. Een dode cel wordt alleen levend met precies 3 buren, niet met meer."
+      },
+      {
+        "vraag": "Waarom wordt de nieuwe generatie voor alle cellen tegelijk berekend uit de oude?",
+        "antwoord": "Als je een cel al aanpast, tellen de buren er meteen verkeerd mee. Je telt dus steeds in de oude generatie."
+      }
+    ],
+    "kern": "Voor elke cel tel je de levende buren in de oude generatie. Daarmee bepaal je of hij in de nieuwe generatie leeft."
+  }
+]

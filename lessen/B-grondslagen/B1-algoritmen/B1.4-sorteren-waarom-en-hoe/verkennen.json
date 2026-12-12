@@ -1,0 +1,21 @@
+[
+  {
+    "component": "SelectieSpoor",
+    "dia": 6,
+    "slug": "sorteren-door-de-kleinste-te-zoeken",
+    "titel": "Sorteren door steeds de kleinste te zoeken",
+    "intro": "Zes kaarten liggen door elkaar. Links groeit het donkere deel: dat deel is klaar. Elke ronde zoekt de kleinste kaart in het deel dat nog niet klaar is, en wisselt die naar voren. Het geel gekleurde kaartje is de kleinste tot nu toe. Ga met **Volgende** door de stappen.",
+    "stappenMax": 43,
+    "instellingen": {
+      "lijst": { "label": "De kaarten", "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 8).", "max": 8 },
+      "detail": { "label": "Rondes met elke vergelijking", "uitleg": "Hoeveel rondes vanaf het begin je stap voor stap wilt zien. Kies 7 om alles te zien.", "min": 0, "max": 7, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Kijk naar de eerste ronde. Welke kaart komt op plek 0 te liggen, en waar gaat de kaart heen die daar lag?", "antwoord": "De 7 gaat naar plek 0. Hij lag op plek 4. De 35 die op plek 0 lag, gaat naar plek 4: de twee kaarten wisselen van plaats." },
+      { "vraag": "Hoeveel vergelijkingen doet de eerste ronde, en hoeveel de tweede? Voorspel het totaal voor alle rondes samen, en tel het daarna na: zet **Rondes met elke vergelijking** op 5 en tel hoe vaak een kaart met een rand wordt vergeleken.", "antwoord": "De eerste ronde doet 5 vergelijkingen, de tweede 4, dan 3, 2 en 1. Samen 15. Elke ronde hoeft één kaart minder te bekijken, want het donkere deel hoeft niet meer." },
+      { "vraag": "Zet de kaarten op een rij die al gesorteerd is, bijvoorbeeld 1, 2, 3, 4, 5, 6, en zet het aantal rondes met elke vergelijking op 5. Tel de vergelijkingen (kaarten met een rand) en de wissels (kaarten die van plek ruilen).", "antwoord": "Nog steeds 15 vergelijkingen, maar geen enkele wissel: elke kaart ligt al op zijn plek. Het algoritme zoekt elke ronde opnieuw de kleinste, ook als dat zinloos is." },
+      { "vraag": "Hoeveel kaarten zijn na elke ronde definitief klaar, en waarom is de laatste kaart vanzelf goed?", "antwoord": "Na elke ronde precies één. Als alle andere kaarten op hun plek liggen, blijft voor de laatste kaart alleen de laatste plek over. Daarom heb je maar 5 rondes nodig voor 6 kaarten." }
+    ],
+    "kern": "Sorteren door selectie zoekt elke ronde de kleinste kaart van wat nog niet klaar is en zet hem vooraan. Het gesorteerde deel groeit zo elke ronde met één kaart."
+  }
+]

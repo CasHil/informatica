@@ -1,0 +1,183 @@
+[
+  {
+    "component": "RunBeeld",
+    "dia": 4,
+    "slug": "plaatje-in-stukken",
+    "titel": "Hoeveel getallen heb je echt nodig?",
+    "intro": "Een zwart-wit plaatje van 24 bij 12 pixels, dus 288 bits. Rechts worden de rijen omgezet in stukken (run-length): hoeveel pixels wit, dan hoeveel zwart, enzovoort. Elke rij begint met wit. Klik op **Volgende**.",
+    "instellingen": {
+      "plaat": {
+        "label": "Het plaatje",
+        "uitleg": "Kies een plaatje.",
+        "opties": [
+          "huis",
+          "vlak"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de tweede rij van het huis. Welke stukken zie je?",
+        "antwoord": "11, 2 en 11: elf wit, twee zwart, elf wit. In plaats van 24 pixels zijn dat 3 getallen."
+      },
+      {
+        "vraag": "Klik naar het einde. Hoeveel getallen zijn het in totaal, en hoeveel bits is dat?",
+        "antwoord": "39 getallen. Elk getal kost 5 bits, dus 195 bits. Het originele plaatje is 288 bits."
+      },
+      {
+        "vraag": "Kies **vlak**. Hoeveel bits kost dit plaatje na run-length, en waarom zoveel minder dan het huis?",
+        "antwoord": "28 getallen, dus 140 bits (tegen 195 bij het huis). Het plaatje heeft grote vlakken, en dan zijn er weinig stukken."
+      }
+    ],
+    "kern": "Run-length bewaart stukken van dezelfde kleur als één getal. Dat werkt goed bij plaatjes met grote vlakken en slecht bij plaatjes waar de kleur steeds wisselt."
+  },
+  {
+    "component": "PlaatVergelijk",
+    "slug": "welk-plaatje-wordt-kleiner",
+    "titel": "Welk plaatje wordt kleiner met run-length?",
+    "intro": "Drie plaatjes (A, B en C) van 24 bij 12 pixels. Elk heeft 288 bits. Klik op **Volgende** om te zien hoeveel bits ze na run-length kosten. Voorspel eerst welk plaatje het meest wint.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel welk plaatje het meest wint en welk het minst. Klik daarna op **Volgende**.",
+        "antwoord": "A (het vlak) wint het meest: 140 bits. C (het huis) kost 195 bits. B (het dambord) kost 1470 bits en wordt groter."
+      },
+      {
+        "vraag": "Waarom wordt het dambord zoveel groter?",
+        "antwoord": "De kleur wisselt bij elke pixel, dus elk stuk is maar 1 lang. Elke pixel kost zo een getal van 5 bits in plaats van 1 bit."
+      },
+      {
+        "vraag": "Kun je aan een plaatje zien of run-length helpt, zonder te rekenen?",
+        "antwoord": "Ja: veel grote vlakken van dezelfde kleur geven weinig stukken, en dan helpt het."
+      }
+    ],
+    "kern": "Run-length helpt als er lange stukken van dezelfde kleur zijn. Wisselt de kleur steeds, dan wordt het bestand juist groter."
+  },
+  {
+    "component": "Bericht",
+    "dia": 10,
+    "slug": "weerbericht-met-vaste-codes",
+    "titel": "Een weerbericht met 2 bits per uur",
+    "intro": "Een weerbericht van 24 uur. Elk uur is zon (Z), wolk (W), regen (R) of storm (S). Klik op **Volgende**: elk uur krijgt een code van 2 bits, en onderaan staat het totaal.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel bits is het hele bericht met 2 bits per uur?",
+        "antwoord": "24 × 2 = 48 bits."
+      },
+      {
+        "vraag": "Hoeveel verschillende codes kun je met 2 bits maken? Waarom is dat precies genoeg?",
+        "antwoord": "4 codes (00, 01, 10 en 11), net genoeg voor de vier soorten weer."
+      },
+      {
+        "vraag": "Er is op elk uur veel zon. Verspil je dan bits?",
+        "antwoord": "Ja. Zon komt veel voor, maar krijgt dezelfde 2 bits als storm. Dat kan korter: zie het weerbericht met korte codes."
+      }
+    ],
+    "kern": "Met een vaste code krijgt elk teken evenveel bits, ook als sommige tekens veel vaker voorkomen dan andere."
+  },
+  {
+    "component": "CodeBoom",
+    "slug": "bits-lezen-met-een-codeboom",
+    "titel": "Bits lezen met een codeboom",
+    "intro": "Een codeboom laat zien welke korte code bij welk weer hoort. Links is 0, rechts is 1. Klik op **Volgende**: elke stap leest één bit en volgt de boom. Komt het bij een blad, dan komt het weer in de uitvoer en begin je weer bovenaan.",
+    "stappenMax": 12,
+    "instellingen": {
+      "bits": {
+        "label": "De bits",
+        "uitleg": "Kies een bitreeks.",
+        "opties": [
+          "1001101110",
+          "000000",
+          "101010",
+          "1101110010",
+          "111110"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Lees 1001101110. Welke uitvoer krijg je?",
+        "antwoord": "W, Z, R, S, Z: de bits splitsen in 10, 0, 110, 111 en 0. Na elk blad begin je weer bovenaan."
+      },
+      {
+        "vraag": "Kijk naar de codes van de vier soorten weer. Welke code is het kortst, en waarom?",
+        "antwoord": "Zon heeft maar 1 bit (0). Zon krijgt de kortste code omdat het weer vaak zon is. Regen en storm hebben 3 bits."
+      },
+      {
+        "vraag": "Kies **000000**. Wat is de uitvoer?",
+        "antwoord": "Zes keer Z. Elke 0 is al een blad: de code voor zon."
+      },
+      {
+        "vraag": "Kies **101010**. Hoeveel letters krijg je, en hoeveel bits heb je daarvoor gelezen?",
+        "antwoord": "Drie letters, W W W. Elke W kost 2 bits (10)."
+      },
+      {
+        "vraag": "Waarom weet je bij het lezen altijd waar een code stopt?",
+        "antwoord": "Alleen bij een blad stopt een code. Geen enkele code is het begin van een andere code, dus het kan nooit twijfelachtig zijn."
+      }
+    ],
+    "kern": "Een codeboom geeft veelvoorkomende tekens een korte code. Omdat de codes alleen aan de bladeren hangen, weet je altijd waar een code ophoudt."
+  },
+  {
+    "component": "Bericht",
+    "dia": 14,
+    "slug": "weerbericht-met-korte-codes",
+    "titel": "Hoeveel bits kost het weerbericht nu?",
+    "intro": "Hetzelfde weerbericht, maar nu krijgt zon een code van 1 bit (0), wolk 2 bits (10), regen 3 bits (110) en storm 3 bits (111). Klik twee keer op **Volgende** en kijk naar het totaal.",
+    "instellingen": {
+      "bericht": {
+        "label": "Het weerbericht",
+        "uitleg": "Kies een bericht van 24 uur.",
+        "opties": [
+          "ZZZZZWWZZZWZZWRWZZRZWZRS",
+          "ZZZZZZZZZZZZZZZZZZZZZZZZ",
+          "SSSSSSSSSSSSSSSSSSSSSSSS",
+          "ZWRSZWRSZWRSZWRSZWRSZWRS"
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel bits kost het weerbericht nu? Vergelijk met de 48 bits van de vaste codes.",
+        "antwoord": "38 bits. Dat scheelt 10 bits."
+      },
+      {
+        "vraag": "Kies het bericht met alleen zon (24 keer Z). Hoeveel bits kost het?",
+        "antwoord": "24 bits: 1 bit per uur, de helft van 48."
+      },
+      {
+        "vraag": "Kies het bericht met alleen storm. Wat gebeurt er?",
+        "antwoord": "72 bits: 3 per uur. Dat is meer dan de 48 van de vaste codes. Korte codes helpen alleen als het vaak de korte tekens zijn."
+      },
+      {
+        "vraag": "Kies het bericht ZWRSZWRS... Is het korter of langer dan 48 bits?",
+        "antwoord": "54 bits: langer. Alle vier de soorten komen even vaak voor, en dan is een vaste code beter."
+      }
+    ],
+    "kern": "Variabele codes maken een bericht korter als sommige tekens veel vaker voorkomen dan andere. Komen alle tekens even vaak voor, of juist de lange codes, dan helpt het niet."
+  },
+  {
+    "component": "GrijsBeeld",
+    "slug": "afronden-maakt-kleiner",
+    "titel": "Rond af en het plaatje wordt kleiner",
+    "intro": "Links een grijs plaatje van 24 bij 12 pixels (elke pixel 8 bits, samen 2304 bits). Rechts hetzelfde plaatje, maar met afgeronde grijswaarden. Klik op een knop om af te ronden op grotere stappen. Onderaan staat het aantal stukken en de bits na run-length.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar het plaatje zonder afronden. Hoeveel bits kost het na run-length, vergeleken met de 2304 van het origineel?",
+        "antwoord": "3744 bits: 163% van het origineel. Door de kleine ruis in elke pixel is bijna elke pixel een eigen stuk, en dat is duurder."
+      },
+      {
+        "vraag": "Klik op **16**. Hoeveel stukken zijn er, en wat zie je aan het plaatje?",
+        "antwoord": "110 stukken, 1430 bits (62%). Het plaatje ziet er nog bijna hetzelfde uit."
+      },
+      {
+        "vraag": "Klik op **128**. Wat is er gebeurd met het plaatje en met de grootte?",
+        "antwoord": "Nog maar 18 stukken, 234 bits (10%). Het plaatje bestaat uit nog maar twee grijstinten, en de details zijn weg."
+      },
+      {
+        "vraag": "Waarom wordt het plaatje kleiner als je afrondt?",
+        "antwoord": "Buurpixels die bijna gelijk waren worden gelijk. Dan zijn er langere stukken en dus minder stukken. Je verliest iets van het plaatje."
+      }
+    ],
+    "kern": "Door waarden af te ronden worden meer buurpixels gelijk, en kan run-length ze samenvoegen. Dat maakt het bestand kleiner, maar je verliest een deel van het plaatje."
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "component": "SleutelTest",
+    "slug": "welke-combinatie-is-uniek",
+    "titel": "Welke kolom maakt elke rij uniek?",
+    "intro": "In de tabel staan zes leden van een club. Je zoekt een sleutel: iets wat elke rij uniek maakt. Rijen die je niet uit elkaar kunt houden, worden geel. Klik op **Volgende** om te testen of de naam, de naam met meer gegevens of een nummer genoeg is.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: is alleen de naam uniek? Klik daarna.", "antwoord": "Nee. Er staan drie leden met de naam Sam, dus 3 rijen zijn niet te onderscheiden." },
+      { "vraag": "Je voegt het geboortejaar toe. Zijn alle rijen nu uniek?", "antwoord": "Nee. Twee Sams zijn allebei in 2009 geboren: 2 rijen zijn nog steeds gelijk." },
+      { "vraag": "Je voegt ook de woonplaats toe. Werkt dat dan?", "antwoord": "Nee. Er zijn twee leden Sam, 2009, Zeist. Ze lijken precies op elkaar, maar het zijn twee mensen. Hoeveel gegevens je ook toevoegt, het blijft kunnen gebeuren." },
+      { "vraag": "Klik naar de laatste stap, lid_id. Waarom werkt dat wel?", "antwoord": "Elk lid krijgt een eigen nummer, dus geen twee rijen zijn gelijk. Het nummer is verzonnen, en daarom altijd uniek en blijft het hetzelfde." }
+    ],
+    "kern": "Een naam, een jaar en een plaats kunnen bij twee mensen hetzelfde zijn. Daarom verzin je een nummer als sleutel: dat is voor elke rij anders."
+  },
+  {
+    "component": "ErDiagram",
+    "dia": 9,
+    "slug": "een-lijn-in-een-er-diagram",
+    "titel": "Een lijn in een ER-diagram lezen",
+    "intro": "Twee kaders, Lid en Team, met hun attributen. De onderstreepte attributen zijn de sleutels. Klik op **Volgende**: de lijn krijgt een werkwoord, en dan komt bij elk kader een 1 of een N.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: waar komt de 1 te staan en waar de N? Klik daarna.", "antwoord": "De 1 staat bij Team en de N staat bij Lid." },
+      { "vraag": "Waarom staat de 1 bij Team? Welke vraag stel je?", "antwoord": "Je vraagt: bij één lid, hoeveel teams? Eén. Dat getal zet je bij het kader waar je naartoe kijkt: Team." },
+      { "vraag": "Stel de andere vraag: bij één team, hoeveel leden? Waar komt het antwoord te staan?", "antwoord": "Veel, dus N. Het staat bij Lid, het kader waar je dan naartoe kijkt." },
+      { "vraag": "Lees de lijn in twee zinnen, van links naar rechts.", "antwoord": "Een lid speelt in één team. Een team heeft veel leden." }
+    ],
+    "kern": "Het getal bij een kader zegt hoeveel van dat kader bij één exemplaar van het andere kader horen. Je leest elke lijn in twee zinnen."
+  },
+  {
+    "component": "ErDiagram",
+    "dia": 14,
+    "slug": "twee-manieren-om-een-lijn-te-tekenen",
+    "titel": "1 en N, of de kraaienpoot",
+    "intro": "Dezelfde lijn tussen Lid en Team kun je op twee manieren tekenen: met getallen (1 en N) of met een kraaienpoot. Een poot betekent veel, een streepje betekent één. Wissel bij **Probeer zelf** tussen de twee tekenwijzen.",
+    "instellingen": {
+      "notatie": { "label": "Tekenwijze", "uitleg": "getal is 1 en N, kraaienpoot is een poot of een streepje.", "opties": ["kraaienpoot", "getal"] }
+    },
+    "opdrachten": [
+      { "vraag": "Kijk naar het diagram met de kraaienpoot. Waar staat de poot, en waar het streepje?", "antwoord": "De poot staat bij Lid (veel), het streepje bij Team (één). Dat is hetzelfde als N bij Lid en 1 bij Team." },
+      { "vraag": "Schakel over naar **getal**. Welk teken hoort bij welk?", "antwoord": "De poot wordt een N en het streepje een 1." },
+      { "vraag": "Zeggen de twee tekeningen hetzelfde? Lees ze in twee zinnen.", "antwoord": "Ja: een lid speelt in één team, en een team heeft veel leden. Het zijn twee schrijfwijzen voor dezelfde lijn." }
+    ],
+    "kern": "De kraaienpoot is een andere tekening voor 1 en N. Een poot is veel en een streepje is één."
+  }
+]

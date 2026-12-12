@@ -1,0 +1,57 @@
+[
+  {
+    "component": "CijferSchijf",
+    "slug": "caesar-code-kraken",
+    "titel": "Kraak de Caesar-code",
+    "intro": "Bovenaan staat een geheim bericht. In een Caesar-code is elke letter een vast aantal plaatsen in het alfabet opgeschoven. Dat aantal is de sleutel. Met **Sleutel plus 1** en **Sleutel min 1** probeer je sleutels uit. Onder de strook zie je wat het bericht met die sleutel wordt. Zoek de sleutel waarbij je leesbare tekst krijgt.",
+    "instellingen": {
+      "tekst": { "label": "Welk bericht?", "uitleg": "Kies een versleuteld bericht.", "opties": ["DL LALU WPGGH IPQ ZHT", "PQ WXME SMMF ZMMD TQF YGEQGY"] }
+    },
+    "opdrachten": [
+      { "vraag": "Zoek bij het eerste bericht (DL LALU WPGGH IPQ ZHT) de sleutel waarbij je leesbare tekst krijgt. Wat staat er?", "antwoord": "Bij sleutel 7: WE ETEN PIZZA BIJ SAM. Bij de andere sleutels komt er onzin uit." },
+      { "vraag": "Klik op **Probeer alle 25**. Hoeveel sleutels zijn er, en hoeveel gelden er als leesbaar?", "antwoord": "Er zijn 25 mogelijke sleutels (1 tot en met 25) en maar één geeft leesbare tekst. Je hoeft er dus maar 25 te proberen om elk Caesar-bericht te kraken." },
+      { "vraag": "Kies het tweede bericht. Welke sleutel hoort erbij, en wat staat er?", "antwoord": "Sleutel 12: DE KLAS GAAT NAAR HET MUSEUM." },
+      { "vraag": "Is de Caesar-code veilig als iemand je bericht onderschept? Waarom wel of niet?", "antwoord": "Nee. Er zijn maar 25 sleutels, en je kunt ze allemaal in een paar minuten met de hand proberen, of in een fractie van een seconde met een computer." }
+    ],
+    "kern": "Een Caesar-code heeft maar 25 sleutels. Wie ze allemaal probeert, vindt de enige die leesbare tekst geeft. Een goede code heeft zoveel sleutels dat dat niet meer kan."
+  },
+  {
+    "component": "Hangslot",
+    "slug": "het-hangslot-idee",
+    "titel": "Het hangslot-idee: versleutelen zonder geheim af te spreken",
+    "intro": "Noor wil Sam een geheim bericht sturen, terwijl een meeluisteraar alles ziet wat onderweg is. Toch lukt het zonder dat ze eerst een geheim afspreken. Ga met **Volgende** door de stappen en let onderaan op wat de meeluisteraar ziet.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat stuurt Sam naar Noor, het slot, de sleutel of allebei? Klik op **Volgende**.", "antwoord": "Alleen het open slot. De sleutel blijft bij Sam." },
+      { "vraag": "De meeluisteraar ziet het open slot. Waarom is dat niet erg?", "antwoord": "Een open slot kun je alleen dichtdoen, niet openmaken. Wie het slot heeft, kan er wel een kistje mee afsluiten, maar niet opendoen." },
+      { "vraag": "Wat ziet de meeluisteraar als het kistje onderweg is, en kan hij erbij?", "antwoord": "Een kistje op slot. Hij krijgt het niet open, want alleen Sams sleutel past." },
+      { "vraag": "Wie kan het kistje uiteindelijk openmaken, en waarom is dat veilig?", "antwoord": "Alleen Sam, met zijn sleutel. Die heeft nooit onderweg gezeten en niemand heeft hem gezien." }
+    ],
+    "kern": "Je kunt een slot openbaar maken zonder de sleutel weg te geven. Iedereen kan er een kistje mee sluiten, maar alleen de eigenaar van de sleutel kan het openen."
+  },
+  {
+    "component": "HttpsBeeld",
+    "slug": "http-en-https-vergeleken",
+    "titel": "HTTP en HTTPS: wat ziet de meeluisteraar?",
+    "intro": "Een browser stuurt een wachtwoord naar een server. Onderweg zit een meeluisteraar. In het begin gaat alles in gewone tekst (HTTP). Ga met **Volgende** door de stappen en kijk hoe HTTPS dat oplost.",
+    "opdrachten": [
+      { "vraag": "Wat ziet de meeluisteraar bij het begin, en wat is daar het probleem mee?", "antwoord": "Alles, ook het wachtwoord (zomer). Iedereen onderweg kan gewone tekst gewoon lezen." },
+      { "vraag": "Klik naar stap 2. Wat stuurt de browser naar de server, en wat ziet de meeluisteraar daarvan?", "antwoord": "Een sessiesleutel in een kistje op slot (het slot van de server). De meeluisteraar ziet alleen het kistje, niet de sleutel erin." },
+      { "vraag": "Klik naar stap 3. Wat hebben de browser en de server nu allebei?", "antwoord": "Dezelfde sessiesleutel. Alleen zij weten die, en de meeluisteraar niet." },
+      { "vraag": "Klik naar het einde. Wat ziet de meeluisteraar nu van het wachtwoord?", "antwoord": "Onleesbare tekens (x9f#Qk2 Lp0 ...). Alles is versleuteld met de sessiesleutel." }
+    ],
+    "kern": "HTTPS is HTTP met het hangslot-idee erbij. De browser en de server spreken eerst een sessiesleutel af, en daarna gaat alles versleuteld, zodat een meeluisteraar alleen onleesbare tekens ziet."
+  },
+  {
+    "component": "DhSpoor",
+    "slug": "twee-getallen-afspreken-met-een-meeluisteraar",
+    "titel": "Een geheim getal afspreken terwijl iemand meeluistert (vwo)",
+    "intro": "Noor en Sam willen samen een geheime sleutel hebben, maar alles wat ze naar elkaar sturen, is openbaar. Ze gebruiken getallen en rekenen met 'mod' (de rest bij delen). Ga met **Volgende** door de stappen. In het midden staat wat iedereen kan zien.",
+    "opdrachten": [
+      { "vraag": "Klik naar stap 3. Wat sturen Noor en Sam naar elkaar, en wat ziet de meeluisteraar?", "antwoord": "Noor stuurt 10, Sam stuurt 17. Die getallen zijn openbaar, dus de meeluisteraar ziet ze ook." },
+      { "vraag": "Klik naar stap 4. Welk getal hebben Noor en Sam nu allebei, en hoe komen ze er?", "antwoord": "14. Noor rekent 17^3 mod 23 = 14, Sam rekent 10^7 mod 23 = 14. Allebei gebruiken ze het getal van de ander en hun eigen geheim." },
+      { "vraag": "Welke getallen kent de meeluisteraar, en welke twee ontbreken?", "antwoord": "Hij kent 23, 5, 10 en 17. Hij kent de geheimen 3 en 7 niet, dus hij kan 14 niet uitrekenen." },
+      { "vraag": "Hier zijn de getallen klein, dus je zou de geheimen kunnen raden. Waarom lukt dat in het echt niet?", "antwoord": "In het echt zijn de getallen enorm groot. Dan duurt het uitproberen van alle mogelijkheden veel te lang." }
+    ],
+    "kern": "Twee mensen kunnen met openbare getallen en eigen geheimen toch dezelfde geheime sleutel uitrekenen. Een meeluisteraar ziet alleen de openbare getallen en kan de sleutel niet vinden."
+  }
+]

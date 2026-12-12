@@ -1,0 +1,53 @@
+[
+  {
+    "component": "Reis",
+    "dia": 4,
+    "slug": "waar-zakt-het-gevoel",
+    "titel": "Waar zakt het gevoel?",
+    "intro": "Noor wil een afspraak bij een fietsenmaker via Fietsklaar (verzonnen). Er zijn vijf stappen. De lijnen laten zien hoe vier leerlingen denken dat ze zich voelt: boven is blij, onderin is boos. Voorspel eerst waar de lijnen het laagst zakken en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de vier lijnen. Waar liggen ze het dichtst bij elkaar, en waar verschillen ze?", "antwoord": "De lijnen verschillen niet overal, maar bijna alle lijnen zakken op dezelfde plek: bij stap 3." },
+      { "vraag": "Ga naar de laatste stap. Hoeveel van de vier zakken het diepst bij stap 3, en wat is stap 3?", "antwoord": "Drie van de vier. Stap 3 is Afspraak maken: het formulier met een account en een framenummer." },
+      { "vraag": "Waarom zakken ze bijna allemaal op dezelfde plek, ook al verschillen de lijnen?", "antwoord": "Er zit iets in die stap dat bijna iedereen lastig vindt, het formulier. Dat noemen we een dalpunt." }
+    ],
+    "kern": "De gevoelslijn van mensen verschilt, maar zakt vaak op dezelfde plek. Dat dalpunt is waar je moet gaan verbeteren."
+  },
+  {
+    "component": "Reis",
+    "dia": 7,
+    "slug": "doet-denkt-voelt",
+    "titel": "Per stap: doet, denkt, voelt",
+    "intro": "De reis van Noor in vijf stappen. Per stap noteer je drie dingen: wat ze doet, wat ze denkt en wat ze voelt. Voorspel de rij en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Wat doet Noor bij stap 3, Afspraak maken? Waarom staat daar geen gevoel?", "antwoord": "Ze vult het formulier in. Bij Doet schrijf je op wat een camera kan zien, zonder oordeel." },
+      { "vraag": "Ga naar de rij Denkt. Welke gedachte van Noor bij stap 3 valt op?", "antwoord": "Waarom een account? Wat is een framenummer? Ze snapt niet waarom het formulier dit vraagt." },
+      { "vraag": "Wat voelt Noor bij stap 3?", "antwoord": "Gefrustreerd: één woord, gekozen uit wat je net las bij Denkt." }
+    ],
+    "kern": "Een reis is een scenario in stappen. Bij elke stap schrijf je op wat de gebruiker doet (wat je ziet), denkt (in eigen woorden) en voelt (één woord)."
+  },
+  {
+    "component": "Reis",
+    "dia": 9,
+    "slug": "het-dalpunt-en-zijn-oorzaak",
+    "titel": "Het dalpunt en zijn oorzaak",
+    "intro": "De reis van Noor met alle drie de rijen. Met **Volgende** komt eerst de gevoelslijn (een cijfer van 1 tot 5 per stap), dan het dalpunt en dan de oorzaak.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: welke stap krijgt het laagste cijfer? Ga dan door tot de lijn er staat.", "antwoord": "Stap 3, Afspraak maken: cijfer 1 (gefrustreerd). De hoogste is stap 5: opgelucht, 5." },
+      { "vraag": "Waar zoek je de oorzaak van het dalpunt: in Doet, Denkt of Voelt? Ga naar de laatste stap.", "antwoord": "In Denkt. Ze snapt niet waarom het formulier een account en een framenummer vraagt. Dat is de oorzaak, niet het formulier zelf." }
+    ],
+    "kern": "Het dalpunt is de stap met het laagste gevoel. De oorzaak vind je in wat de gebruiker denkt."
+  },
+  {
+    "component": "Reis",
+    "dia": 11,
+    "slug": "van-dalpunt-naar-ontwerpidee",
+    "titel": "Van dalpunt naar ontwerpidee",
+    "intro": "Het dalpunt en zijn oorzaak staan al in de reis van Noor. Nu bedenk je wat je verandert. Voorspel eerst wat jij zou doen. Met **Volgende** zie je het ontwerpidee, het effect en het meetteken.",
+    "opdrachten": [
+      { "vraag": "Wat is het ontwerpidee, en waarom past het bij de oorzaak?", "antwoord": "Afspraak zonder account, en het framenummer is niet verplicht. De oorzaak was dat Noor niet snapte waarom het formulier dit vraagt." },
+      { "vraag": "Wat is het verwachte effect, in denken, doen of voelen?", "antwoord": "Op doen: minder stappen. Op voelen: minder ergernis." },
+      { "vraag": "Wat is het meetteken, en waarom is het nodig?", "antwoord": "Het aantal tikken tot de bevestiging, en of de tester afhaakt. Zonder meetteken is het idee alleen een wens." }
+    ],
+    "kern": "Een goed ontwerpidee heeft een effect en een meetteken: iets wat je in een test kunt tellen of zien."
+  }
+]

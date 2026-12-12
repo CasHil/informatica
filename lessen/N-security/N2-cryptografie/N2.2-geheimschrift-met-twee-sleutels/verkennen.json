@@ -1,0 +1,40 @@
+[
+  {
+    "component": "SleutelNet",
+    "slug": "hoeveel-sleutels-hebben-mensen-nodig",
+    "titel": "Hoeveel sleutels hebben deze mensen nodig?",
+    "intro": "Mensen staan in een cirkel. Als elk tweetal een eigen gedeelde sleutel afspreekt, komt er een lijn tussen elk tweetal. Rechts staat hoeveel sleutels dat zijn. Ga met **Volgende** naar steeds meer mensen. Aan het eind zie je de andere aanpak: één sleutelpaar per persoon.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: bij 4 mensen, zijn dat 6 of 7 sleutels? Klik daarna naar 4 mensen.", "antwoord": "6. Elke twee mensen hebben één sleutel nodig: bij 3 mensen zijn dat 3 sleutels, bij 4 mensen 6, bij 5 mensen 10 en bij 6 mensen 15." },
+      { "vraag": "Hoeveel gedeelde sleutels zijn er bij 10 mensen? En wat zegt de som n maal (n min 1) gedeeld door 2?", "antwoord": "45. De som is 10 maal 9 gedeeld door 2. Elke persoon heeft een sleutel met alle anderen, en elk paar telt maar één keer." },
+      { "vraag": "Klik naar de stap met sleutelparen (10 mensen). Wat verandert er in het plaatje en in de getallen?", "antwoord": "De lijnen zijn weg. Iedereen heeft één sleutelpaar (met P erop): 10 paren in plaats van 45 gedeelde sleutels. Het open slot staat in een openbaar boek." },
+      { "vraag": "Ga naar de laatste stap, 1000 mensen. Hoe groot is het verschil?", "antwoord": "499.500 gedeelde sleutels tegen 1000 sleutelparen. De lijnen groeien veel sneller dan het aantal mensen. Elke gedeelde sleutel moest ook nog eerst veilig worden afgesproken." }
+    ],
+    "kern": "Gedeelde sleutels groeien veel sneller dan het aantal mensen: n maal (n min 1) gedeeld door 2. Een sleutelpaar per persoon groeit gewoon mee."
+  },
+  {
+    "component": "Valdeur",
+    "slug": "heen-is-makkelijk-terug-is-veel-werk",
+    "titel": "Heen is makkelijk, terug is veel werk",
+    "intro": "Een lijst met namen en kluisnummers, gesorteerd op naam. Rechts staat hoeveel stappen je hoogstens nodig hebt, bij 40 namen en bij een miljoen. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel stappen heb je hoogstens nodig om bij een naam het nummer te vinden, bij 40 namen en bij een miljoen?", "antwoord": "Hoogstens 6 bij 40 namen en hoogstens 20 bij een miljoen. De lijst staat op naam, dus je kunt steeds halveren (binair zoeken)." },
+      { "vraag": "Hoeveel stappen kost het omgekeerde: bij een nummer de naam zoeken?", "antwoord": "Hoogstens 40 bij 40 namen, maar 1 000 000 bij een miljoen. De lijst staat niet op nummer, dus je moet alles doorlopen." },
+      { "vraag": "Wat verandert als je ook een tweede lijst hebt, gesorteerd op nummer?", "antwoord": "Dan kun je ook van nummer naar naam in hoogstens 6 of 20 stappen. Dat is de valdeur: een geheim waarmee je terug kunt." },
+      { "vraag": "Waarom kan een slot dan openbaar zijn?", "antwoord": "Heen is makkelijk, terug is heel moeilijk, behalve met het geheim. Iedereen kan met het open slot versleutelen, maar alleen de eigenaar met het geheim kan terug." }
+    ],
+    "kern": "Een openbaar slot werkt omdat heen makkelijk is en terug heel veel werk, behalve voor wie een geheim heeft: de valdeur."
+  },
+  {
+    "component": "Hybride",
+    "slug": "een-sleutelpaar-is-traag",
+    "titel": "Waarom gebruik je een sleutelpaar zuinig?",
+    "intro": "Een bestand van 1000 stukjes moet versleuteld worden. Een sleutelpaar rekent per stukje 100 keer zoveel als een gedeelde sleutel. Je ziet het rekenwerk in eenheden als balk. Ga met **Volgende** door de drie aanpakken.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat kies je, alles met het sleutelpaar of alles met een gedeelde sleutel? Klik daarna.", "antwoord": "Alles met het sleutelpaar: 1000 maal 100 is 100.000 eenheden. Veilig, maar veel te traag. Alles met een gedeelde sleutel: 1000 eenheden, snel." },
+      { "vraag": "Wat is het probleem van alles met een gedeelde sleutel?", "antwoord": "Hoe spreek je die sleutel af met iemand die je niet kent? Dat kan niet veilig zonder iets extra." },
+      { "vraag": "Ga naar de laatste rij: hybride. Hoeveel rekenwerk is dat, en waarom?", "antwoord": "1100 eenheden: 100 voor één sleutelpaar-stap en 1000 maal 1 voor de rest. Je spreekt de sleutel af met het sleutelpaar en versleutelt de rest met de gedeelde sleutel." }
+    ],
+    "kern": "Hybride is: een sleutelpaar om een gedeelde sleutel af te spreken, en die gedeelde sleutel voor de rest. Zo ben je veilig én snel."
+  }
+]

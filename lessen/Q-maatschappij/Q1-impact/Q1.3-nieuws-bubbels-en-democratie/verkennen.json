@@ -1,0 +1,27 @@
+[
+  {
+    "component": "Deelketen",
+    "slug": "nepbericht-en-correctie",
+    "titel": "Wie ziet het nepbericht, en wanneer de correctie?",
+    "intro": "Je ziet 36 mensen in een cirkel (verzonnen speelgoedmodel). Een nepbericht begint bij één persoon. Wie het ziet, deelt het vaak door aan vier anderen. Na drie rondes begint ook een correctie. Elke klik op **Volgende** is één ronde.",
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel mensen zien het bericht na ronde 1, 2 en 3?",
+        "antwoord": "Na ronde 1: 5, na ronde 2: 13, na ronde 3: 25. Het bericht groeit steeds sneller."
+      },
+      {
+        "vraag": "In welke ronde heeft iedereen het bericht gezien? En hoeveel mensen hebben op dat moment de correctie gezien?",
+        "antwoord": "Na ronde 5 zien alle 36 mensen het bericht. De correctie heeft dan pas 11 mensen bereikt."
+      },
+      {
+        "vraag": "Hoe lang duurt het voordat iedereen ook de correctie ziet?",
+        "antwoord": "Na ronde 8 hebben 28 van de 36 de correctie gezien. Dat zijn nog niet alle mensen, terwijl het bericht al sinds ronde 5 bij iedereen is."
+      },
+      {
+        "vraag": "Waarom haalt de correctie het bericht niet in, terwijl ze op dezelfde manier wordt gedeeld?",
+        "antwoord": "De correctie begint drie rondes later en wordt door minder mensen doorgestuurd: 4 van de 10 tegen 8 van de 10 bij het bericht."
+      }
+    ],
+    "kern": "Een nepbericht verspreidt zich sneller dan de correctie: de correctie komt later en minder mensen delen haar door. Dan is het bericht al lang overal geweest."
+  }
+]

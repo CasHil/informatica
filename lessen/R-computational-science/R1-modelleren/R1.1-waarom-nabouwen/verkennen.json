@@ -1,0 +1,102 @@
+[
+  {
+    "component": "VijverSpoor",
+    "slug": "de-vijver-jaar-voor-jaar",
+    "titel": "De vijver, jaar voor jaar",
+    "stappenMax": 29,
+    "intro": "Een vijver begint met 150 vissen. Elk jaar groeit het aantal met 20% en worden er 40 gevangen. Elke balk is het aantal vissen. Boven de balken staat de som van het jaar dat net is gedaan. Ga met **Volgende** jaar voor jaar verder.",
+    "instellingen": {
+      "start": {
+        "label": "Vissen aan het begin",
+        "uitleg": "Kies een aantal.",
+        "opties": [
+          50,
+          100,
+          150
+        ]
+      },
+      "groei": {
+        "label": "Groei per jaar",
+        "uitleg": "0,2 betekent 20%.",
+        "opties": [
+          0.1,
+          0.15,
+          0.2
+        ]
+      },
+      "vangst": {
+        "label": "Vangst per jaar",
+        "uitleg": "Kies tussen 30 en 60.",
+        "min": 30,
+        "max": 60,
+        "stap": 1
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: na hoeveel jaar is de vijver leeg? Klik daarna door tot het einde.",
+        "antwoord": "Na 8 jaar. In jaar 8 is de som 20,8 + 4,2 − 40 = −15: er zijn geen vissen meer (een negatief aantal kan niet)."
+      },
+      {
+        "vraag": "Kijk naar het aantal vissen dat er elk jaar af gaat. Wordt dat steeds hetzelfde?",
+        "antwoord": "Nee, het wordt steeds groter: eerst 10 vissen minder (150 naar 140), later bijna 36. De vangst blijft 40, maar de groei wordt kleiner omdat er minder vissen zijn."
+      },
+      {
+        "vraag": "Zet de vangst op 30 en kijk wat er met de vijver gebeurt.",
+        "antwoord": "Het aantal blijft precies 150. De groei van 20% van 150 is 30, en dat is precies wat er gevangen wordt: een evenwicht."
+      },
+      {
+        "vraag": "Houd de vangst op 30, maar begin met 100 vissen. Wat gebeurt er nu?",
+        "antwoord": "De vijver loopt toch leeg, in 7 jaar. Bij minder vissen is 20% groei minder dan 30, dus de vangst is te groot. Het evenwicht hangt af van het aantal vissen."
+      }
+    ],
+    "kern": "Een model rekent jaar voor jaar met dezelfde som: nieuw = oud + groei − vangst. De uitkomst hangt af van de instellingen en van het begin."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 10,
+    "slug": "de-vijver-in-python",
+    "titel": "De vijver in een programma",
+    "intro": "Links staat het Python-programma voor de vijver, rechts het geheugen met de getallen die erin staan en daaronder de uitvoer. Met **Volgende** voert de computer één stap uit. Bij elke stap staat er ook een zin die uitlegt wat er gebeurt.",
+    "opdrachten": [
+      {
+        "vraag": "Welke regel is de som van één jaar? Kijk wat er in het geheugen verandert als die regel draait.",
+        "antwoord": "Regel 6: `vissen = vissen + groei * vissen - vangst`. Bij die regel verandert alleen het vakje `vissen`: eerst 140, dan 128."
+      },
+      {
+        "vraag": "Welk getal verandert in elke ronde, en welke regel blijft precies hetzelfde?",
+        "antwoord": "Het aantal vissen verandert, de regel (regel 6) blijft hetzelfde. De computer herhaalt dezelfde som met het nieuwe aantal."
+      },
+      {
+        "vraag": "Ga naar het einde. Hoeveel rondes zijn er gedraaid en waarom stopt de lus?",
+        "antwoord": "Acht rondes. Daarna is `vissen` negatief (−15) en de voorwaarde `vissen > 0` klopt niet meer."
+      }
+    ],
+    "kern": "Een lus voert steeds dezelfde regel uit met de nieuwe waarde. Zo rekent de computer alle jaren in één keer uit, tot de voorwaarde niet meer klopt."
+  },
+  {
+    "component": "VijverWatAls",
+    "slug": "hoeveel-vangst-houdt-de-vijver-vol",
+    "titel": "Hoeveel vangst houdt de vijver vol?",
+    "intro": "De lijn laat 20 jaar zien van het aantal vissen. Kies bij **Vangst per jaar** hoeveel er gevangen wordt en bij **Begin** met hoeveel vissen je start. De groei is steeds 20%.",
+    "opdrachten": [
+      {
+        "vraag": "Begin met 150 vissen en kies vangst 40. Wanneer is de vijver leeg?",
+        "antwoord": "Na 8 jaar."
+      },
+      {
+        "vraag": "Kies vangst 30 met begin 150. En vangst 29 en vangst 31?",
+        "antwoord": "Bij 30 blijft het aantal vissen 150. Bij 29 groeit het langzaam (na 20 jaar 337, boven het beeld). Bij 31 is de vijver na 19 jaar leeg. De grens ligt precies bij 30."
+      },
+      {
+        "vraag": "Kies vangst 30 en begin 100. En begin 200? Waarom is dat anders dan bij 150?",
+        "antwoord": "Bij begin 100 is de vijver na 7 jaar leeg, bij begin 200 groeit het aantal naar meer dan 2000. De groei is 20% van het aantal, dus bij meer vissen is de groei groter dan de vangst."
+      },
+      {
+        "vraag": "Kies vangst 20 en begin 100. Wat valt je op?",
+        "antwoord": "Het aantal blijft precies 100, want 20% van 100 is 20. Elk begin heeft zijn eigen vangst waarbij het in evenwicht blijft."
+      }
+    ],
+    "kern": "Of een vijver het volhoudt, hangt af van de vangst én van het aantal vissen waarmee je begint. Een model laat je zulke vragen uitproberen zonder echte vissen."
+  }
+]

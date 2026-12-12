@@ -1,0 +1,71 @@
+[
+  {
+    "component": "RijKeten",
+    "dia": 4,
+    "props": { "toon": "beide" },
+    "stappen": 4,
+    "slug": "voorin-invoegen-rij-of-keten",
+    "titel": "Voorin invoegen: rij of keten?",
+    "intro": "Yara dringt voor en moet vooraan komen. Boven zie je een **rij** met genummerde vakjes, daaronder een **keten** van knopen met wijzers. Bij elke stap telt de teller de stappen: een vakje of knoop bekijken, een element verplaatsen, een knoop maken of een wijzer aanpassen telt als één stap. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst hoeveel stappen het kost om Yara voorin te zetten, bij de rij en bij de keten. Klik daarna naar het eind.", "antwoord": "Rij: 6 stappen, want eerst schuiven vijf namen een vakje op en dan gaat Yara in vakje 0. Keten: 2 stappen, een nieuwe knoop maken en de kop laten wijzen naar Yara." },
+      { "vraag": "Waarom moet in de rij iedereen opschuiven?", "antwoord": "Een rij heeft vaste vakjes naast elkaar. Voorin is geen plek vrij, dus elke naam moet één vakje op om ruimte te maken." },
+      { "vraag": "Wat gebeurt er in de keten met Sam, Noor, Daan, Eva en Lars?", "antwoord": "Niets: ze blijven staan. Alleen Yara krijgt een wijzer naar Sam en de kop gaat naar Yara." },
+      { "vraag": "Hoeveel stappen zijn het bij 1000 namen, voor de rij en voor de keten?", "antwoord": "Rij: 1001 stappen (1000 keer opschuiven en 1 keer plaatsen). Keten: nog steeds 2. De keten merkt niets van hoeveel namen er zijn." }
+    ],
+    "kern": "In een rij kost voorin invoegen veel werk, want alles moet opschuiven. In een keten pas je alleen de kop en één wijzer aan, hoe lang de keten ook is."
+  },
+  {
+    "component": "RijKeten",
+    "dia": 7,
+    "slug": "het-vijfde-element-opvragen",
+    "titel": "Het vijfde element opvragen: rij of keten?",
+    "intro": "Je zoekt het vijfde element, op index 4. Bij de rij kun je meteen naar een vakje springen. Bij de keten ken je alleen de **kop**, de eerste knoop, en moet je de wijzers volgen. Ga met **Volgende** door de stappen en kijk naar de tellers.",
+    "opdrachten": [
+      { "vraag": "Hoeveel stappen kost het bij de rij, en hoeveel bij de keten?", "antwoord": "Rij: 1 stap, je springt naar vakje 4. Keten: 5 stappen: Sam, Noor, Daan, Eva en dan Lars." },
+      { "vraag": "Waarom kan de rij springen en de keten niet?", "antwoord": "In een rij heeft elk vakje een nummer en weet de computer waar vakje 4 ligt. In een keten kent elke knoop alleen zijn opvolger, dus je moet vanaf de kop knoop voor knoop volgen." },
+      { "vraag": "Hoeveel stappen kost het bij 1000 namen om index 500 op te vragen, in een rij en in een keten?", "antwoord": "Rij: nog steeds 1. Keten: 501 stappen, want je bezoekt de knopen van index 0 tot en met 500." }
+    ],
+    "kern": "In een rij vraag je een element op index in één stap op. In een keten moet je vanaf de kop alle knopen ervoor langs, dus hoe verder het element zit, hoe meer stappen."
+  },
+  {
+    "component": "RijKeten",
+    "dia": 12,
+    "slug": "in-het-midden-invoegen",
+    "titel": "Mila invoegen na Noor: eerst zoeken, dan wijzers",
+    "intro": "Mila moet na Noor komen, dus midden in de rij. Bij de rij moeten de namen erachter opschuiven. Bij de keten moet je eerst de plek zoeken en dan twee wijzers aanpassen. Ga met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Hoeveel stappen kost het bij de rij, en waar zit het werk?", "antwoord": "4 stappen. Drie namen (Daan, Eva en Lars) schuiven één vakje op, en dan gaat Mila in vakje 2." },
+      { "vraag": "Hoeveel stappen kost het bij de keten? Splits het op in zoeken en wijzers aanpassen.", "antwoord": "4 stappen: 2 om bij Noor te komen (Sam en Noor), en 2 om te knopen: een nieuwe knoop voor Mila maken en de wijzer van Noor naar Mila laten wijzen." },
+      { "vraag": "Hier zijn rij en keten even snel. Als de plek nu aan het begin van een lange lijst was, wie wint dan? En als hij aan het eind was?", "antwoord": "Aan het begin wint de keten: je hoeft niet te zoeken en er hoeft niets op te schuiven, terwijl de rij alles moet opschuiven. Aan het eind wint de rij: er hoeft bijna niets op te schuiven, terwijl de keten de hele keten door moet om de plek te vinden." },
+      { "vraag": "Wat gebeurt er met de wijzer van Mila, en wat met de wijzer van Noor?", "antwoord": "Mila wijst naar Daan, en Noor wijst naar Mila. Zo staat Mila tussen Noor en Daan, zonder dat iemand verschuift." }
+    ],
+    "kern": "In een keten bestaat invoegen uit zoeken en twee wijzers aanpassen. Het aanpassen kost altijd even weinig. Het zoeken kost meer naarmate de plek verder in de keten ligt."
+  },
+  {
+    "component": "RijKeten",
+    "dia": 10,
+    "slug": "een-keten-knopen-en-wijzers",
+    "titel": "Een keten bestaat uit knopen en wijzers",
+    "intro": "Een keten is een lijst van namen zonder vaste vakjes. Elke naam zit in een eigen blokje dat een **knoop** heet. Ga met **Volgende** door de stappen: bij elke stap licht een onderdeel op met zijn naam.",
+    "opdrachten": [
+      { "vraag": "Wat zit er in een knoop?", "antwoord": "Een naam en een wijzer. De wijzer wijst naar de volgende knoop." },
+      { "vraag": "Welk onderdeel is de enige plek die je kent, en waarom is dat belangrijk?", "antwoord": "De kop. Hij wijst naar de eerste knoop. Vanaf daar volg je de wijzers. Raak je de kop kwijt, dan ben je de hele keten kwijt." },
+      { "vraag": "Hoe zie je dat de keten ophoudt?", "antwoord": "De laatste knoop (Lars) heeft een kruis in plaats van een pijl: er is geen volgende knoop." }
+    ],
+    "kern": "Een keten bestaat uit knopen met een naam en een wijzer naar de volgende knoop. De kop wijst naar de eerste knoop, en een kruis betekent dat er geen volgende is."
+  },
+  {
+    "component": "KostenTabel",
+    "slug": "wat-kost-het-bij-1000-namen",
+    "titel": "Wat kost het bij 1000 namen?",
+    "intro": "Bij drie taken staat hoeveel stappen een rij en een keten nodig hebben, bij 1000 namen. Voorspel steeds het getal in het vakje met het vraagteken en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Index 500 opvragen: voorspel de stappen bij de rij en de keten.", "antwoord": "Rij 1, keten 501. De rij springt, de keten loopt langs 501 knopen." },
+      { "vraag": "Voorin invoegen: voorspel de stappen.", "antwoord": "Rij 1001, keten 2. Voor de rij schuiven er 1000 namen op en daarna komt de nieuwe naam. Voor de keten: nieuwe knoop maken en de kop aanpassen." },
+      { "vraag": "Achteraan toevoegen: voorspel de stappen. Waarom is dit bij de keten zo veel?", "antwoord": "Rij 1, keten 1002. De rij zet de naam in het eerste lege vakje. De keten kent alleen de kop en moet 1000 knopen langs, plus een nieuwe knoop maken en een wijzer aanpassen." },
+      { "vraag": "Welke structuur kies je als je vooral voorin toevoegt? En als je vooral op index opvraagt?", "antwoord": "Voorin toevoegen: een keten. Op index opvragen: een rij. Er is geen structuur die overal het beste is." }
+    ],
+    "kern": "Een rij is snel bij opvragen op index en achteraan toevoegen. Een keten is snel bij voorin toevoegen. Welke je kiest, hangt af van wat je het vaakst doet."
+  }
+]

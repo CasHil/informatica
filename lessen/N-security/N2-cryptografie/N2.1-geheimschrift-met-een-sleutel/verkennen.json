@@ -1,0 +1,60 @@
+[
+  {
+    "component": "Kraken",
+    "slug": "tel-de-letters-en-kraak-het-briefje",
+    "titel": "Kraak een geheimschrift door letters te tellen",
+    "intro": "Je ziet een onderschept briefje in geheimschrift. Elke letter staat voor steeds dezelfde andere letter. Bovenin staan de letters die het vaakst voorkomen, daaronder het briefje. Ga met **Volgende** door de stappen: bij elke stap worden er een paar letters ontcijferd en lees je de gedachte eronder.",
+    "opdrachten": [
+      { "vraag": "Klik één keer op **Volgende**. Welke letter komt het vaakst voor, en hoe vaak?", "antwoord": "De W, 25 keer, op een briefje van 111 letters. Daarna komt de A (16 keer) en de X (12 keer)." },
+      { "vraag": "Waarom denkt de kraker dat W een E is?", "antwoord": "In het Nederlands is de E de vaakste letter. De vaakste letter in het briefje is dus waarschijnlijk de E. De kraker weet de sleutel niet, hij gebruikt alleen de telling." },
+      { "vraag": "Klik door naar stap 5. Hoe komt de kraker aan het woord HET?", "antwoord": "Het woord ZWO staat twee keer, met een E (W) in het midden. Dat past bij HET. Zo worden Z = H en O = T." },
+      { "vraag": "Er zijn ongeveer 4 keer 10 tot de macht 26 sleutels. Hoeveel sleutels moest de kraker uitproberen?", "antwoord": "Niet één. Hij had alleen een telling nodig en wat gokwerk met woorden. Heel veel sleutels maken een vaste vervanging dus niet veilig." }
+    ],
+    "kern": "Bij een vaste vervanging blijft de hoeveelheid van elke letter zichtbaar. Wie de letters telt, kraakt het geheimschrift, ook als er heel veel sleutels zijn."
+  },
+  {
+    "component": "Balken",
+    "dia": 9,
+    "slug": "de-pieken-van-een-tekst",
+    "titel": "Waarom een sleutelwoord de pieken weghaalt",
+    "intro": "Hoe vaak komt elke letter voor in 417 letters Nederlandse tekst? De gele balk is de hoogste. Ga met **Volgende** van de tekst zelf, naar dezelfde tekst met een gehusseld alfabet, en dan naar dezelfde tekst met sleutelwoord HERFST.",
+    "props": { "fases": ["plain", "hussel", "sleutelwoord"] },
+    "stappen": 2,
+    "opdrachten": [
+      { "vraag": "Kijk bij de tekst zelf: welke letter is het vaakst, en hoe vaak komt hij voor?", "antwoord": "De E, 90 keer. Dat is veel meer dan elke andere letter." },
+      { "vraag": "Klik op **Volgende**: gehusseld alfabet. Wat is er veranderd, en wat niet?", "antwoord": "De letters zijn anders, maar de hoogtes zijn dezelfde. De hoogste balk (90) staat nu bij de W. De vorm van de balken verraadt dus nog steeds welke letter de E is." },
+      { "vraag": "Klik nog een keer: sleutelwoord HERFST. Wat is er met de hoogste balk gebeurd?", "antwoord": "Die is weg. De balken zijn bijna even hoog, hoogstens 32. Dezelfde letter krijgt op elke plek een andere uitkomst, dus tellen helpt niet meer." }
+    ],
+    "kern": "Een vaste vervanging laat de pieken van de taal zien. Als de uitkomst van de plek afhangt, zoals bij een sleutelwoord, verdwijnen de pieken."
+  },
+  {
+    "component": "SleutelwoordSpoor",
+    "slug": "versleutelen-met-een-sleutelwoord",
+    "titel": "Versleutelen met een sleutelwoord",
+    "intro": "Een sleutelwoord is een rij schuiven die zich herhaalt. A schuift 0 plekken, B schuift 1, D schuift 3, E schuift 4. Onder elke letter van de tekst staat een letter van het sleutelwoord en daaronder de schuif. Ga met **Volgende** letter voor letter door het versleutelen.",
+    "stappenMax": 8,
+    "instellingen": {
+      "tekst": { "label": "De tekst", "uitleg": "Kies een tekst om te versleutelen.", "opties": ["GEEN", "HEEL", "EENEEN"] },
+      "sleutelwoord": { "label": "Het sleutelwoord", "uitleg": "Kies een sleutelwoord. D schuift elke letter drie plekken.", "opties": ["BED", "D", "A", "AB", "HERFST"] }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat wordt GEEN met sleutelwoord BED? Klik daarna door tot het einde.", "antwoord": "HIHO. G schuift 1 (H), E schuift 4 (I), E schuift 3 (H), N schuift 1 (O). De twee E's worden I en H: dezelfde letter, andere uitkomst." },
+      { "vraag": "Kies sleutelwoord **D** (één letter) en tekst GEEN. Wat zie je bij de twee E's, en wat betekent dat?", "antwoord": "Beide E's worden H: JHHQ. Met één sleutelletter krijgt elke E dezelfde uitkomst, dus tellen werkt nog. Daarom heeft een sleutelwoord meerdere letters nodig." },
+      { "vraag": "Kies sleutelwoord **A** en tekst GEEN. Wat komt eruit?", "antwoord": "GEEN, onveranderd. A schuift 0 plekken, dus er gebeurt niets. Een goede sleutel is niet maar één A." },
+      { "vraag": "Kies tekst **EENEEN** met sleutelwoord **BED**. Wat valt je op aan de uitkomst FIQFIQ?", "antwoord": "Het eerste stuk komt terug: FIQ en FIQ. De tekst EEN herhaalt, het sleutelwoord is 3 lang, dus de uitkomst herhaalt ook. Een sleutelwoord van 6 letters (HERFST) geeft LIEJWG: geen herhaling meer." }
+    ],
+    "kern": "Met een sleutelwoord hangt de uitkomst af van de plek. Dezelfde letter wordt zo op verschillende plekken een andere letter, en tellen helpt niet meer."
+  },
+  {
+    "component": "BeeldCijfer",
+    "slug": "een-vaste-vervanging-in-een-plaatje",
+    "titel": "Een vaste vervanging in een plaatje",
+    "intro": "Een plaatje van 8 bij 8 blokjes met vier kleuren, op drie manieren. Eerst het plaatje zelf, dan elke kleur vervangen door steeds dezelfde andere kleur, dan elke kleur verschoven met een getal dat per plek verschilt. Ga met **Volgende** door de drie plaatjes.",
+    "opdrachten": [
+      { "vraag": "Kijk naar het plaatje met vaste vervanging. Wat zie je nog?", "antwoord": "Het huis. Alleen de kleuren zijn anders. De vorm blijft, net als de pieken bij letters." },
+      { "vraag": "Kijk naar het plaatje met de verschuiving per plek. Wat is er met het huis gebeurd?", "antwoord": "Het is weg: je ziet een willekeurig patroon. Elke kleur schuift met een getal dat per plek anders is, net als een sleutelwoord bij letters." },
+      { "vraag": "Welk idee uit de les is het plaatje met de verschuiving per plek?", "antwoord": "Het sleutelwoord: de uitkomst hangt af van de plek. Bij een vaste vervanging blijft het patroon zichtbaar." }
+    ],
+    "kern": "Een vaste vervanging laat de vorm van een plaatje zien, net als de pieken van een tekst. Als de uitkomst van de plek afhangt, verdwijnt het patroon."
+  }
+]

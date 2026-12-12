@@ -1,0 +1,69 @@
+[
+  {
+    "component": "Verbindingen",
+    "dia": 6,
+    "slug": "leden-en-teams-tel-de-lijnen",
+    "titel": "Leden en teams: tel de lijnen",
+    "intro": "Links staan de leden van een volleybalclub en rechts de teams. Elke lijn zegt: dit lid speelt in dit team. Klik op **Volgende**: eerst alle lijnen, dan lichten we één lid en één team op en tellen we hun lijnen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel lijnen heeft Sam? Hoeveel lijnen heeft team Dames 1? Klik daarna.", "antwoord": "Sam heeft 1 lijn en Dames 1 heeft 3 lijnen." },
+      { "vraag": "Kijk naar alle leden links. Hoeveel lijnen heeft elk lid?", "antwoord": "Elk lid heeft precies 1 lijn: een lid speelt in één team." },
+      { "vraag": "Kijk naar de teams rechts. Hoeveel lijnen hebben ze?", "antwoord": "Het ene team heeft 3 lijnen, het andere 3 en het derde 2: dat zijn er meer dan één. Een team heeft meerdere leden." },
+      { "vraag": "Zeg het in twee zinnen: één voor elke kant.", "antwoord": "Een lid speelt in één team. Een team heeft veel leden. Dat heet een één-op-veel-verband." }
+    ],
+    "kern": "Tel de lijnen aan allebei de kanten. Hier is dat aan de ene kant steeds één en aan de andere kant soms meer, dus een één-op-veel-verband."
+  },
+  {
+    "component": "Verbindingen",
+    "dia": 7,
+    "slug": "leden-en-toernooien-tel-de-lijnen",
+    "titel": "Leden en toernooien: tel de lijnen",
+    "intro": "Nu horen leden bij toernooien. Een lijn betekent: dit lid doet mee aan dit toernooi. Klik op **Volgende** en tel bij een paar leden en toernooien hoeveel lijnen ze hebben.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel lijnen heeft Yara? Klik door en kijk.", "antwoord": "3: Yara doet mee aan alle drie de toernooien." },
+      { "vraag": "Hoeveel lijnen heeft de Voorjaarscup?", "antwoord": "4: vier leden doen mee aan de Voorjaarscup." },
+      { "vraag": "Fenna heeft geen lijn. Telt ze nog mee als lid? En is dit een probleem voor het verband?", "antwoord": "Fenna is nog steeds een lid. Nul lijnen kan, ze doet nergens aan mee. Het gaat erom dat het er ook meer dan één kunnen zijn." },
+      { "vraag": "Wat is het verschil met leden en teams? Kijk aan allebei de kanten.", "antwoord": "Bij leden en teams was één kant steeds 1. Hier kan een lid meerdere toernooien hebben, en een toernooi meerdere leden: veel aan beide kanten. Dat heet veel-op-veel." }
+    ],
+    "kern": "Zijn er aan allebei de kanten meer lijnen mogelijk, dan is het verband veel-op-veel."
+  },
+  {
+    "component": "ErDiagram",
+    "dia": 10,
+    "slug": "entiteiten-en-attributen",
+    "titel": "Entiteiten en hun attributen",
+    "intro": "Een model van de volleybalclub: elk kader is een soort ding dat de club bijhoudt (een entiteit). Onder de naam staan de gegevens die je van dat soort bewaart (attributen). Klik op **Volgende** om de attributen te zien.",
+    "opdrachten": [
+      { "vraag": "Welke attributen heeft een Lid?", "antwoord": "naam, geboortejaar en woonplaats." },
+      { "vraag": "Een club wil ook bijhouden op welke dag een team traint. Bij welke entiteit hoort dat attribuut?", "antwoord": "Bij Team: trainingsdag is een gegeven over een team, niet over een lid." },
+      { "vraag": "Kijk naar de vier entiteiten. Komt een attribuut in meer dan één entiteit voor?", "antwoord": "Ja, naam komt in alle vier voor. Het is wel steeds een eigen gegeven: de naam van een lid is niet de naam van een team." }
+    ],
+    "kern": "Een entiteit is een soort ding waar je gegevens van bewaart. Elk gegeven is een attribuut van één entiteit."
+  },
+  {
+    "component": "ErDiagram",
+    "dia": 12,
+    "slug": "een-op-veel-lid-en-team",
+    "titel": "Eén-op-veel: lid en team",
+    "intro": "Een lijn tussen twee kaders is een verband. Het verband heeft een naam en bij elk kader een 1 of een N (veel). Klik op **Volgende** en lees het verband van beide kanten.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel teams heeft één lid? En hoeveel leden heeft één team? Klik daarna.", "antwoord": "Eén lid speelt in één team (1). Eén team heeft veel leden (N)." },
+      { "vraag": "Bij welk kader staat de 1, en bij welk kader de N? Let op welke kant je vanuit bekijkt.", "antwoord": "De 1 staat bij Team, want per lid is er één team. De N staat bij Lid, want per team zijn er veel leden." },
+      { "vraag": "Maak van het verband twee zinnen, een voor elke kant.", "antwoord": "Een lid speelt in één team. Een team heeft veel leden." }
+    ],
+    "kern": "Je leest een verband van twee kanten: per lid hoeveel teams, per team hoeveel leden. Het getal staat bij het kader waar je naartoe kijkt."
+  },
+  {
+    "component": "ErDiagram",
+    "dia": 14,
+    "slug": "veel-op-veel-lid-en-toernooi",
+    "titel": "Veel-op-veel: lid en toernooi",
+    "intro": "Hetzelfde diagram, maar nu tussen Lid en Toernooi. Stel steeds dezelfde twee vragen. Klik op **Volgende** voor de antwoorden.",
+    "opdrachten": [
+      { "vraag": "Bij één lid: hoeveel toernooien? En bij één toernooi: hoeveel leden?", "antwoord": "Veel toernooien (Yara doet er drie) en veel leden (de Voorjaarscup heeft er vier)." },
+      { "vraag": "Hoe zie je aan het diagram dat dit veel-op-veel is?", "antwoord": "Aan beide kanten staat een N." },
+      { "vraag": "Vergelijk met het diagram van lid en team. Welk verschil zie je meteen?", "antwoord": "Bij lid en team stond aan één kant een 1. Hier staat aan allebei de kanten een N." }
+    ],
+    "kern": "Een N aan allebei de kanten betekent veel-op-veel."
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "component": "Afweging",
+    "dia": 4,
+    "slug": "een-keuze-verantwoorden-in-vier-delen",
+    "titel": "Een keuze verantwoorden in vier delen",
+    "intro": "Een goede verantwoording van een keuze (tabellen, documenten of een graaf) heeft vier delen. Hier staat een voorbeeld voor een repaircafé. Klik op **Volgende**: bij elke klik krijgt één deel een naam en een kleur.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: welke zin zegt wat het café nodig heeft? Klik op **Volgende** om te kijken.", "antwoord": "De eerste zin, de **eis**: het café legt zes gegevens per reparatie vast en telt per vrijwilliger en per ruimte." },
+      { "vraag": "Welke zin legt uit waarom tabellen hier goed passen, en welke zegt wat het kost?", "antwoord": "De tweede zin is het **voordeel**: vaste kolommen en JOINs, en de database dwingt af dat een reparatie bij een bestaande vrijwilliger hoort. De derde zin is de **prijs**: het kost flexibiliteit voor foto's of vrije opmerkingen." },
+      { "vraag": "Wat staat er in de laatste zin, en waarom is die nodig?", "antwoord": "De **keuze**: tabellen, en opmerkingen later als losse documenten. Zonder deze zin weet de lezer niet wat je besluit, ook al staat alles ervoor." },
+      { "vraag": "Waarom is een deel \"prijs\" nodig, als je al een voordeel hebt genoemd?", "antwoord": "Elke keuze heeft een nadeel. Als je alleen voordelen noemt, lijkt het alsof je niet hebt afgewogen." }
+    ],
+    "kern": "Verantwoord je keuze in vier stappen: wat is de eis, wat is het voordeel, wat kost het, en wat kies je daarom."
+  }
+]

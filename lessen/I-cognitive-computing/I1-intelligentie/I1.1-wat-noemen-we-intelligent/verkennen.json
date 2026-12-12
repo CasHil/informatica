@@ -1,0 +1,39 @@
+[
+  {
+    "component": "Gesprek",
+    "dia": 5,
+    "slug": "wie-is-het-programma",
+    "titel": "Wie van de twee is het programma?",
+    "intro": "Je typt dezelfde zinnen naar twee onbekenden, P en Q. Een van de twee is een programma, de ander een mens. Klik op **Volgende** en lees bij elke vraag wat P en Q antwoorden. Bedenk na elke vraag wie jij denkt dat het programma is.",
+    "opdrachten": [
+      { "vraag": "Kijk alleen naar de eerste vraag (olifant of muis). Wie lijkt jou het programma? Waarom?", "antwoord": "Dat is lastig. Q geeft een natuurlijk antwoord, P antwoordt met een wedervraag. Je kunt allebei goed verdedigen, want een goed gemaakt programma kan zo'n antwoord ook geven." },
+      { "vraag": "Voorspel eerst na de tweede vraag (17 keer 23): wie is het programma? Klik daarna nog een keer op **Volgende**.", "antwoord": "P is het programma. Beide keren zegt P \"Wat denk jij zelf?\" en dat is een vaste reactie. Q rekent echt: 17 keer 23 is 391. Q zegt \"Even rekenen: 391\" en geeft het goede antwoord." },
+      { "vraag": "Wat deed je oordeel omslaan? Wat had P nodig gehad om je te overtuigen?", "antwoord": "P had geen antwoord op een vraag die niemand had voorzien. Je ontdekt een programma dus door iets te vragen wat de maker niet bedacht had." }
+    ],
+    "kern": "Een systeem laat zich het best beoordelen met een vraag die niemand voorzag. Een programma met vaste regels heeft daar geen antwoord op."
+  },
+  {
+    "component": "NieuweSituatie",
+    "slug": "wat-doet-het-bij-iets-nieuws",
+    "titel": "Wat doet het systeem bij iets nieuws?",
+    "intro": "Je ziet vier systemen. Naast elk systeem staat een situatie die het nog nooit meemaakte. Een vraagteken verbergt wat het systeem dan doet. Bedenk eerst wat je verwacht en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Voorspel bij elk systeem wat het doet. Klik dan door. Bij welke twee systemen is de situatie eigenlijk niet echt nieuw?", "antwoord": "Bij de rekenmachine en de thermostaat. Daar dekt één regel alle gevallen, dus een nieuwe som of een nieuwe temperatuur vraagt niets nieuws." },
+      { "vraag": "Waarom is een stand die nog nooit is gespeeld wél echt nieuw voor het schaakprogramma?", "antwoord": "Er zijn zo veel standen dat niemand voor elke stand een regel kan schrijven. Het programma moet dus zelf een goede zet vinden." },
+      { "vraag": "Het schaakprogramma gaat goed om met iets nieuws. Betekent dat dat het geleerd heeft?", "antwoord": "Niet per se. Het zoekt vooruit met een slimme regel die een mens schreef. Intelligent gedrag is iets anders dan leren: hoe het werkt is een aparte vraag." }
+    ],
+    "kern": "Je test intelligent gedrag met de vraag: wat doet het systeem in een situatie die niemand specifiek heeft uitgeschreven?"
+  },
+  {
+    "component": "Onderzoek",
+    "slug": "is-dit-ai-drie-vragen",
+    "titel": "Is dit AI? Drie vragen",
+    "intro": "Je ziet een app die foto's met een hond zoekt. Je stelt drie vragen over het systeem, en onder elke vraag komt een antwoord. Aan het eind staat het oordeel. Beantwoord elke vraag eerst zelf en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Bij de tweede vraag: wat is nieuw voor de app? Bedenk een voorbeeld voordat je klikt.", "antwoord": "Een hondenras of een houding die de app nog nooit zag. Zo'n foto komt niet in een lijst met voorbeelden voor." },
+      { "vraag": "Kon een programmeur regels schrijven voor elke hond? Waarom wel of niet?", "antwoord": "Nee. Er zijn te veel rassen, kleuren en houdingen. Niemand schreef regels over oren en staarten, en daarom komt het gedrag niet uit vaste regels." },
+      { "vraag": "Bedenk zelf een systeem (een rekenmachine, een lift, een spamfilter) en loop de drie vragen langs. Wat is jouw oordeel?", "antwoord": "Bij de rekenmachine of lift volgt alles uit vaste regels: geen AI. Bij een spamfilter dat nieuwe soorten spam herkent is het antwoord waarschijnlijk wel AI." }
+    ],
+    "kern": "Een systeem is AI als het goed omgaat met iets nieuws dat niemand in regels kon uitschrijven. Stel de drie vragen: wat is het doel, wat is nieuw, wie voorzag dat?"
+  }
+]

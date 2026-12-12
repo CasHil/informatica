@@ -1,0 +1,52 @@
+[
+  {
+    "component": "Prototype",
+    "dia": 3,
+    "slug": "de-knop-die-niets-doet",
+    "titel": "Het prototype en de knop die niets doet",
+    "intro": "Dit is een klikbaar prototype van Fietsklaar (verzonnen). Links zie je het scherm, rechts de tikken tot nu toe. Ga met **Volgende** een scherm verder: bij elke stap wordt er getikt op een knop. Let goed op wat er bij de laatste tik gebeurt.",
+    "opdrachten": [
+      { "vraag": "Welke knop tik je op elk scherm om verder te komen?", "antwoord": "Eerst Afspraak maken, dan Woensdag 16:00, en dan Bevestig." },
+      { "vraag": "Ga naar de laatste stap. Wat gebeurt er als je op Bevestig tikt?", "antwoord": "Niets. De knop is stuk. Een tester denkt dan dat de app niet werkt." },
+      { "vraag": "Hoe vind je zo'n fout in je prototype voordat een tester het merkt?", "antwoord": "Door zelf het hele pad te tikken, van het begin tot het eind. Elke knop moet ergens heen leiden." }
+    ],
+    "kern": "Een prototype met een knop die niets doet is een mislukte test. Tik zelf het hele pad voordat een tester dat doet."
+  },
+  {
+    "component": "Prototype",
+    "dia": 4,
+    "slug": "waarom-de-knop-niets-doet",
+    "titel": "Waarom doet de knop niets?",
+    "intro": "Hierboven zie je de code van de knop Bevestig en van het scherm waar hij heen moet. Voorspel eerst wat er stuk is. Ga dan met **Volgende** door de stappen.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de twee stukken code. Welke twee woorden lichten op bij stap 1, en wat is er mis?", "antwoord": "bevestigd (achter het hekje bij de knop) en klaar (de naam van het scherm). De namen zijn niet gelijk, dus de knop wijst naar niets." },
+      { "vraag": "Hoe repareer je het, bij de laatste stap?", "antwoord": "Zet achter het hekje dezelfde naam als de naam van het scherm: klaar. Dan werkt de knop." }
+    ],
+    "kern": "Een knop wijst met de naam achter het hekje naar een scherm. De naam bij de knop moet precies gelijk zijn aan de naam van het scherm."
+  },
+  {
+    "component": "Prototype",
+    "dia": 9,
+    "slug": "de-pijl-tussen-twee-schermen",
+    "titel": "De pijl tussen twee schermen",
+    "intro": "In een prototype is elke pijl tussen twee schermen een knop met een naam. Links zie je het scherm Kies een tijd. Ga met **Volgende** door de stappen om te zien waar de knop Woensdag 16:00 heen gaat.",
+    "opdrachten": [
+      { "vraag": "Welke naam staat achter het hekje bij de knop Woensdag 16:00?", "antwoord": "gegevens: de naam van het scherm waar je je gegevens invult." },
+      { "vraag": "Waar staat dezelfde naam nog meer, en wat betekent dat?", "antwoord": "Het scherm daarachter heet ook gegevens. De twee namen zijn gelijk, dus de knop werkt." },
+      { "vraag": "Hoeveel pijlen in je tekening heb je en hoeveel hrefs in het bestand?", "antwoord": "Evenveel. Elke pijl is één href." }
+    ],
+    "kern": "Elke pijl tussen twee schermen is één knop met de naam van het scherm waar hij heen gaat. Heb je drie pijlen, dan heb je drie hrefs."
+  },
+  {
+    "component": "Padcontrole",
+    "slug": "controleer-het-pad",
+    "titel": "Het pad controleren met een lijst",
+    "intro": "Een schermenlijst van Fietsklaar: elke rij is een knop, met het scherm waar hij vandaan komt en waar hij heen gaat. Er zit een fout in. Zoek hem eerst zelf. Met **Volgende** doe je twee controles.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de kolom Leidt naar. Welke knop wijst naar een scherm dat niet bestaat?", "antwoord": "Bevestig leidt naar bevestigd, maar zo heet geen scherm. Dat is een doodlopende knop." },
+      { "vraag": "Ga naar stap 2: welke schermen kun je nooit bereiken?", "antwoord": "Klaar en mislukt. Er is geen knop die ernaartoe wijst. Een scherm waar niemand heen kan, kan een tester nooit zien." },
+      { "vraag": "Ga naar de laatste stap. Wat is er veranderd om alles te repareren?", "antwoord": "Bevestig leidt nu naar klaar, en Donderdag 10:00 leidt naar mislukt. Nu bestaan alle schermen en zijn ze allemaal bereikbaar." }
+    ],
+    "kern": "Controleer je prototype met de schermenlijst en twee vragen: leidt elke knop naar een scherm dat bestaat, en wijst er een knop naar elk scherm behalve start?"
+  }
+]

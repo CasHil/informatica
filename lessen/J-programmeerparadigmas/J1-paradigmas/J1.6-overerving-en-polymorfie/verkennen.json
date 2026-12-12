@@ -1,0 +1,53 @@
+[
+  {
+    "component": "Kopieen",
+    "slug": "drie-keer-bijna-dezelfde-code",
+    "titel": "Drie keer bijna dezelfde code",
+    "intro": "Een bank heeft drie soorten rekening: een gewone, een betaalrekening en een spaarrekening. Elke soort is een eigen klasse met drie methoden. Klik op **Volgende** en kijk wat er gelijk is en wat anders. Voorspel steeds eerst wat er gebeurt.",
+    "opdrachten": [
+      { "vraag": "Welke methode verschilt tussen de drie klassen, en welke zijn gelijk?", "antwoord": "Alleen `opnemen` is anders (geel bij de betaalrekening en de spaarrekening). `__init__` en `storten` zijn in alle drie gelijk." },
+      { "vraag": "De bank verandert `storten`. Op hoeveel plekken moet je dat aanpassen, en wat gaat er mis als je er één vergeet?", "antwoord": "Op drie plekken. Vergeet je er één, dan werken de rekeningen niet meer hetzelfde." },
+      { "vraag": "Klik naar het laatste beeld. Wat staat er nu bij de betaalrekening en de spaarrekening onder `__init__` en `storten`?", "antwoord": "\"geërfd\". De twee soorten schrijven alleen op wat anders is, en erven de rest van Rekening." }
+    ],
+    "kern": "Zonder overerving kopieer je code, en moet je elke verbetering op meerdere plekken doen. Een subklasse erft alles van de bovenklasse en schrijft alleen op wat anders is."
+  },
+  {
+    "component": "Zoekweg",
+    "dia": 7,
+    "slug": "een-subklasse-erft-alles",
+    "titel": "Een subklasse erft alles",
+    "intro": "De klasse `Betaalrekening` heeft zelf geen methoden, maar erft van `Rekening`. Klik op **Volgende** en kijk waar Python een methode zoekt: eerst in de klasse van het object, daarna naar boven.",
+    "opdrachten": [
+      { "vraag": "Waar zoekt Python `__init__` als je `Betaalrekening(\"Noor\", 20)` maakt, en waar vindt Python hem?", "antwoord": "Eerst in Betaalrekening (daar niet), dan in Rekening, daar staat hij. Noor krijgt een saldo van 20." },
+      { "vraag": "En bij `noor.storten(10)`?", "antwoord": "Dezelfde zoekweg: eerst Betaalrekening, dan Rekening, die heeft storten. Het saldo wordt 30." },
+      { "vraag": "Betaalrekening heeft geen enkele eigen methode. Waarom werkt het dan toch?", "antwoord": "Tussen haakjes achter de naam staat de bovenklasse. Een subklasse kan alles wat de bovenklasse kan." }
+    ],
+    "kern": "Python zoekt een methode eerst in de klasse van het object en gaat dan omhoog naar de bovenklasse. Een subklasse erft dus alles van zijn bovenklasse."
+  },
+  {
+    "component": "Zoekweg",
+    "dia": 9,
+    "slug": "een-eigen-methode-wint",
+    "titel": "Een eigen methode wint",
+    "intro": "Nu heeft `Betaalrekening` wel een eigen methode `opnemen`. Klik op **Volgende** en kijk welke klasse de methode uitvoert. Het gele kader is de klasse waar Python de methode vindt.",
+    "opdrachten": [
+      { "vraag": "Bij `noor.opnemen(100)` heeft Python twee klassen waar `opnemen` staat. Welke wint?", "antwoord": "Betaalrekening: Python zoekt daar eerst en vindt hem direct. Een methode die zo dezelfde naam heeft, overschrijft die van de bovenklasse. Het saldo wordt −80 en het antwoord is True." },
+      { "vraag": "Wat gebeurt er bij `sam.opnemen(100)`, waar sam een gewone Rekening is?", "antwoord": "De opnemen van Rekening beslist: 100 is meer dan 20, dus False. De methode van de bovenklasse blijft bestaan voor de andere soorten." },
+      { "vraag": "Betaalrekening heeft geen eigen `storten`. Wat doet `noor.storten(5)` met saldo −80?", "antwoord": "Python gaat omhoog naar Rekening en voert die storten uit: −80 + 5 = −75." }
+    ],
+    "kern": "Een methode met dezelfde naam in de subklasse overschrijft die van de bovenklasse, omdat Python daar eerst zoekt. De andere methoden worden gewoon geërfd."
+  },
+  {
+    "component": "Zoekweg",
+    "dia": 11,
+    "slug": "dezelfde-aanroep-ander-gedrag",
+    "titel": "Dezelfde aanroep, ander gedrag",
+    "intro": "In één lus roept de code bij drie rekeningen dezelfde regel aan: `r.opnemen(120)`. Sam heeft een gewone rekening, Noor een betaalrekening en Daan een spaarrekening. Klik op **Volgende** en kijk welke methode elk object uitvoert.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat geeft `opnemen(120)` bij elk van de drie? Alle drie hebben saldo 80. Klik dan door.", "antwoord": "Sam: False, Noor: True (saldo −40) en Daan: False. Alleen de betaalrekening mag onder nul." },
+      { "vraag": "Is de regel in de lus voor de drie rekeningen hetzelfde?", "antwoord": "Ja: precies dezelfde regel. Wat er gebeurt, hangt af van de soort rekening die in `r` zit." },
+      { "vraag": "Wat moet je in de lus veranderen als er een vierde soort rekening bijkomt?", "antwoord": "Niets. Je schrijft een nieuwe klasse met zijn eigen `opnemen`. De lus werkt zonder aanpassing." }
+    ],
+    "kern": "Polymorfie: één aanroep in een lus, en elk object doet wat bij zijn eigen soort hoort. De lus hoeft niet te weten welke soort het is."
+  }
+]

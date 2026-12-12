@@ -1,0 +1,53 @@
+[
+  {
+    "component": "InvoegSpoor",
+    "slug": "sorteren-door-kaarten-in-te-voegen",
+    "titel": "Sorteren door elke kaart op zijn plek te zetten",
+    "intro": "Elke staaf is een kaart: hoe groter het getal, hoe hoger de staaf. Links is het donkere deel gesorteerd. Elke ronde pakt het algoritme de volgende kaart (geel) en laat hem naar links zakken tot de buur links kleiner is. Onder de rij tellen de vergelijkingen en de wissels mee. Ga met **Volgende** door de stappen.",
+    "stappenMax": 45,
+    "instellingen": {
+      "rij": { "label": "De rij", "uitleg": "Positieve getallen door elkaar, gescheiden door komma's (hoogstens 9).", "max": 9 }
+    },
+    "opdrachten": [
+      { "vraag": "Loop het voorbeeld door. Hoeveel wissels kost de kaart **1**, en waarom stopt hij pas helemaal vooraan?", "antwoord": "Drie wissels: hij gaat voorbij de 8, de 5 en de 3. Alle drie zijn groter dan 1, dus er is geen buur links die kleiner is, tot hij vooraan staat." },
+      { "vraag": "Hoeveel vergelijkingen en wissels zijn het eind van het voorbeeld?", "antwoord": "7 vergelijkingen en 5 wissels." },
+      { "vraag": "Maak de rij al gesorteerd: 1, 2, 3, 4, 5. Voorspel eerst de tellers. Klik het daarna na.", "antwoord": "4 vergelijkingen en 0 wissels. Elke kaart vergelijkt zich één keer met zijn buur links, die kleiner is, en blijft dus liggen." },
+      { "vraag": "Maak de rij precies omgekeerd: 5, 4, 3, 2, 1. Wat zijn nu de tellers?", "antwoord": "10 vergelijkingen en 10 wissels. Elke kaart moet helemaal naar voren zakken. Dit is het ergste geval." }
+    ],
+    "kern": "Insertion sort pakt steeds de volgende kaart en laat hem zakken tot hij goed ligt. Hoe meer de rij al op volgorde staat, hoe minder werk dat is."
+  },
+  {
+    "component": "Wedstrijd",
+    "dia": 8,
+    "slug": "wedstrijd-op-een-gesorteerde-rij",
+    "titel": "Wie is eerder klaar bij een gesorteerde rij?",
+    "intro": "Twee sorteeralgoritmen krijgen dezelfde rij, die al op volgorde staat. Eén klik is één ronde voor allebei. Naast elke rij staan de vergelijkingen en de wissels. Klik op **Volgende** en kijk wie het meeste werk doet.",
+    "stappenMax": 8,
+    "instellingen": {
+      "rij": { "label": "De rij", "uitleg": "Positieve getallen, gescheiden door komma's (hoogstens 9).", "max": 9 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst wie meer vergelijkingen nodig heeft. Klik daarna naar het eind.", "antwoord": "Selection sort: 28 vergelijkingen. Insertion sort: 7. Wissels doen ze allebei niet." },
+      { "vraag": "Waarom blijft selection sort 28 vergelijkingen doen, terwijl er niets te sorteren valt?", "antwoord": "Selection sort zoekt elke ronde de kleinste in het hele deel dat nog niet klaar is. Dat moet het doen, want het weet niet dat de rij al goed staat." },
+      { "vraag": "Verander één ding: zet de rij op 2, 1, 3, 4, 5, 6, 7, 8. Wat verandert er?", "antwoord": "Er komt bij allebei één wissel bij. Insertion sort blijft op 7 vergelijkingen, selection sort op 28. Een bijna gesorteerde rij is voor insertion sort bijna gratis." }
+    ],
+    "kern": "Selection sort doet altijd evenveel vergelijkingen, hoe de rij er ook uitziet. Insertion sort is snel als de rij al bijna op volgorde staat."
+  },
+  {
+    "component": "Wedstrijd",
+    "dia": 9,
+    "slug": "wedstrijd-op-een-omgekeerde-rij",
+    "titel": "Wie is eerder klaar bij een omgekeerde rij?",
+    "intro": "Nu staat de rij precies verkeerd om: van groot naar klein. Eén klik is één ronde voor selection sort en insertion sort. Naast elke rij staan de vergelijkingen en de wissels. Klik op **Volgende**.",
+    "stappenMax": 8,
+    "instellingen": {
+      "rij": { "label": "De rij", "uitleg": "Positieve getallen, gescheiden door komma's (hoogstens 9).", "max": 9 }
+    },
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel vergelijkingen en hoeveel wissels hebben ze aan het eind? Klik daarna naar het eind.", "antwoord": "Allebei 28 vergelijkingen. Selection sort heeft 4 wissels, insertion sort 28." },
+      { "vraag": "Waarom heeft selection sort maar 4 wissels?", "antwoord": "Elke wissel zet meteen een kaart op zijn definitieve plek: 8 met 1, 7 met 2, 6 met 3 en 5 met 4. Daarna is de rij gesorteerd." },
+      { "vraag": "Insertion sort had in de vorige wedstrijd 7 vergelijkingen en nu 28. Waar komt dat verschil vandaan?", "antwoord": "Bij een gesorteerde rij blijft elke kaart na één vergelijking liggen. Bij een omgekeerde rij moet elke kaart helemaal naar voren zakken, en elke stap daarbij is een vergelijking en een wissel." }
+    ],
+    "kern": "Bij een omgekeerde rij doen de twee algoritmen evenveel vergelijkingen, maar insertion sort wisselt veel vaker. Het ergste geval van insertion sort is een omgekeerde rij."
+  }
+]

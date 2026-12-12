@@ -1,0 +1,32 @@
+[
+  {
+    "component": "AppReis",
+    "slug": "de-reis-van-een-tik",
+    "titel": "De reis van één tik op je telefoon",
+    "intro": "Je tikt op **Morgen** in een rooster-app. Je ziet drie kolommen: de telefoon, het netwerk en de server, elk met drie lagen. De onderdelen die nu aan de beurt zijn, kleuren geel. Ga met **Volgende** door de stappen en volg de tik.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: welk onderdeel merkt je tik als eerste op, en wat doet dan het besturingssysteem? Klik daarna twee keer op **Volgende**.", "antwoord": "Het scherm met touch merkt de tik op (stap 1). Het besturingssysteem geeft de tik door aan de app (stap 2)." },
+      { "vraag": "Klik door tot stap 5. Welk onderdeel stuurt de pakketjes het huis uit, en in welke laag zit het?", "antwoord": "De wifi-chip, in de fysieke laag. De app zelf heeft geen wifi-chip nodig: het besturingssysteem bedient hem." },
+      { "vraag": "Klik naar stap 8. Welke onderdelen van de server werken mee om het rooster op te zoeken?", "antwoord": "Het server-programma, de database en de schijf. Het programma vraagt het rooster aan de database, en die leest de schijf." },
+      { "vraag": "Klik naar het einde. Via welke onderdelen gaat het antwoord terug, en waar eindigt het?", "antwoord": "Het antwoord reist dezelfde weg terug (stap 9) en eindigt bij de app en het scherm, waar je het rooster ziet (stap 10)." },
+      { "vraag": "Hoe vaak komt de laag 'besturingssysteem' op de telefoon aan de beurt?", "antwoord": "Drie keer: de tik doorgeven (stap 2), pakketjes maken (stap 4) en het antwoord terugsturen (stap 9)." }
+    ],
+    "kern": "Eén tik loopt langs veel onderdelen: omlaag door de lagen van de telefoon, over het netwerk, omhoog en weer omlaag op de server, en dezelfde weg terug."
+  },
+  {
+    "component": "Ontleedkaart",
+    "dia": 7,
+    "slug": "een-app-ontleed-in-lagen",
+    "titel": "Een app ontleden: onderdelen en lagen",
+    "intro": "Dit is de ontleedkaart van de rooster-app: drie lagen op de telefoon, drie lagen op de server en het netwerk ertussen. Ga met **Volgende** door de stappen. Eerst komen de onderdelen, daarna hoe ze met elkaar praten.",
+    "props": { "begin": 0 },
+    "stappen": 6,
+    "opdrachten": [
+      { "vraag": "Klik naar stap 2. Waarin verschilt de server van de telefoon, en waarin niet?", "antwoord": "Allebei hebben drie lagen en een besturingssysteem. In de toepassingslaag heeft de server een server-programma en een database, in de fysieke laag een netwerkkaart en een schijf." },
+      { "vraag": "Voorspel eerst: praat de rooster-app rechtstreeks met de wifi-chip? Klik daarna naar stap 3.", "antwoord": "Nee. De app vraagt het aan het besturingssysteem, dat de wifi-chip bedient. Elke laag praat alleen met de laag direct eronder en erboven." },
+      { "vraag": "Klik naar stap 6. Welke twee afspraken verschijnen tussen telefoon en server, en op welke laag horen ze?", "antwoord": "HTTP (verzoek en antwoord) tussen de toepassingslagen, en IP (adressen en pakketjes) tussen de logische lagen." },
+      { "vraag": "Hoeveel onderdelen zijn er in totaal op de telefoon en op de server?", "antwoord": "4 op de telefoon (app, besturingssysteem, touchscreen, wifi-chip) en 5 op de server (server-programma, database, besturingssysteem, netwerkkaart, schijf)." }
+    ],
+    "kern": "Elk onderdeel heeft één taak in één laag. Lagen praten alleen met hun buren, maar tussen telefoon en server praat elke laag in gedachten met dezelfde laag aan de overkant."
+  }
+]

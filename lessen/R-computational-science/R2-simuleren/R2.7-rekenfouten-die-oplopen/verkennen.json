@@ -1,0 +1,50 @@
+[
+  {
+    "component": "FoutSpoor",
+    "slug": "0-1-optellen-en-de-fout",
+    "titel": "0,1 steeds opnieuw optellen",
+    "intro": "De computer telt 0,1 steeds opnieuw bij zichzelf op: 10 keer, 100 keer en zo door tot 1 miljoen keer. Je zou de uitkomst 1, 10, 100 enzovoort verwachten. Met **Volgende** zie je de uitkomst van de volgende rij en hoe ver hij ernaast zit.",
+    "instellingen": {
+      "vergelijk": {
+        "label": "Vergelijk met \"aantal keer 0,1\"",
+        "uitleg": "Aan: er komt een kolom bij met de uitkomst van het aantal keer 0,1."
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: is 0,1 tien keer optellen precies 1? Klik op **Volgende**.",
+        "antwoord": "Nee: de uitkomst is 0,9999999999999999. De afwijking is heel klein (ongeveer 1,1 · 10⁻¹⁶), maar niet nul."
+      },
+      {
+        "vraag": "Ga door tot 1 miljoen. Wat gebeurt er met de afwijking?",
+        "antwoord": "Ze wordt steeds groter, ongeveer 100 keer zo groot bij tien keer zoveel optellingen. Bij 1 miljoen is ze ongeveer 1,3 · 10⁻⁶."
+      },
+      {
+        "vraag": "Zet **Vergelijk** aan. Wat is de afwijking als je niet optelt, maar het aantal keer 0,1 rekent?",
+        "antwoord": "0 in alle rijen. Eén vermenigvuldiging geeft de goede uitkomst, de fout loopt alleen op bij herhaald optellen."
+      }
+    ],
+    "kern": "Elke optelling met 0,1 maakt een heel kleine fout. Bij veel optellingen loopt die op. Rekenen met een formule in plaats van herhaald optellen voorkomt dat."
+  },
+  {
+    "component": "TijdLus",
+    "slug": "een-lus-die-een-ronde-te-veel-draait",
+    "titel": "Een lus die een ronde extra draait",
+    "intro": "De lus `while t < 1.0: t = t + 0.1` moet 10 keer draaien. Je ziet de tijdlijn van 0 tot 1,1. Met **Volgende** komt er een stap bij.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel: hoe vaak draait de lus? Klik door tot het einde.",
+        "antwoord": "11 keer, niet 10."
+      },
+      {
+        "vraag": "Kijk naar stap 10. Welk getal staat er, en wat doet de lus dan?",
+        "antwoord": "0,9999999999999999: bijna 1, maar nog net kleiner dan 1,0. Dus draait de lus nog een keer."
+      },
+      {
+        "vraag": "Wat zou je doen om de lus precies 10 keer te laten draaien?",
+        "antwoord": "Tel het aantal stappen in een gewone teller (een geheel getal) in plaats van met 0,1 op te tellen. Gehele getallen zijn exact."
+      }
+    ],
+    "kern": "Door kleine afrondfouten bij optellen kan een vergelijking als `t < 1.0` net niet kloppen. Een lus met een tijd die je optelt kan zo een stap extra draaien."
+  }
+]

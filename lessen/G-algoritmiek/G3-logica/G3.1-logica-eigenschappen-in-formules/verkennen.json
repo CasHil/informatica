@@ -1,0 +1,42 @@
+[
+  {
+    "component": "FormuleTabel",
+    "dia": 5,
+    "slug": "twee-manieren-om-een-zin-te-lezen",
+    "titel": "Twee manieren om dezelfde zin te lezen",
+    "intro": "De regel is: \"De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat.\" Dat kun je op twee manieren lezen, afhankelijk van waar je de haakjes zet. De tabel toont alle combinaties van p (pas geldig), q (lesuur) en r (alarm). W is waar en O is onwaar. Klik op **Volgende** om eerst lezing A en dan lezing B in te vullen. De laatste klik kleurt de rijen waar ze verschillen.",
+    "opdrachten": [
+      { "vraag": "Lees lezing A: (p én q) of r. Wanneer is die waar? Klik tot de kolom A er staat en kijk naar de rijen.", "antwoord": "A is waar als pas geldig en lesuur allebei waar zijn, of als het alarm gaat. Een alarm is genoeg." },
+      { "vraag": "Klik door naar lezing B: p én (q of r). Wat is het verschil met A?", "antwoord": "B vraagt altijd dat de pas geldig is. Daarna moet het lesuur zijn of het alarm gaan. Met een alarm en zonder geldige pas is B onwaar." },
+      { "vraag": "Klik naar de laatste stap. In hoeveel rijen verschillen A en B, en wat is daar waar?", "antwoord": "In 2 van de 8 rijen. Daar is p onwaar (pas niet geldig) en r waar (alarm): A is dan waar en B onwaar." },
+      { "vraag": "Wat leer je hiervan voor een zin zonder haakjes?", "antwoord": "Dezelfde zin kan twee betekenissen hebben. In een formule zet je haakjes, zodat er maar één betekenis is." }
+    ],
+    "kern": "Haakjes bepalen wat een formule betekent. (p ∧ q) ∨ r en p ∧ (q ∨ r) lijken op elkaar, maar zijn niet hetzelfde."
+  },
+  {
+    "component": "FormuleTabel",
+    "dia": 12,
+    "slug": "als-dan-is-niet-p-of-q",
+    "titel": "Als p, dan q: wanneer breek je de belofte?",
+    "intro": "Je belooft: \"als het regent, dan heb ik een paraplu\". De tabel toont alle combinaties van p (het regent) en q (ik heb een paraplu). Klik op **Volgende**: eerst de kolom p → q, dan de kolom ¬p ∨ q. De laatste klik kleurt de rij waarin de belofte gebroken is.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: in hoeveel van de vier rijen breek je je belofte? Klik daarna.", "antwoord": "In maar één rij: het regent (p waar) en je hebt geen paraplu (q onwaar). In de andere drie rijen is p → q waar." },
+      { "vraag": "Kijk naar de rij \"het regent niet, ik heb geen paraplu\". Is de belofte dan gebroken?", "antwoord": "Nee. Het regent niet, dus je beloofde niets. p → q is waar." },
+      { "vraag": "Vergelijk de kolommen p → q en ¬p ∨ q. Wat valt op?", "antwoord": "Ze hebben in elke rij dezelfde waarde. \"Als p, dan q\" betekent hetzelfde als \"niet p, of q\". In Python schrijf je dat als `not p or q`." }
+    ],
+    "kern": "p → q is alleen onwaar als p waar is en q onwaar. En p → q is hetzelfde als ¬p ∨ q."
+  },
+  {
+    "component": "FormuleTabel",
+    "dia": 15,
+    "slug": "een-eis-als-formule",
+    "titel": "Een eis als formule: welke invoer breekt hem?",
+    "intro": "Een pas die geblokkeerd is (g), mag geen geld opnemen: de functie moet dan False geven. Met m bedoelen we: de functie geeft True. De eis is \"als g, dan niet m\", dus g → ¬m. De tabel toont alle combinaties. Klik op **Volgende**: eerst ¬m, dan de eis, dan de rij die de eis schendt.",
+    "opdrachten": [
+      { "vraag": "Klik tot de kolom g → ¬m verschijnt. In hoeveel rijen is de eis onwaar?", "antwoord": "In één rij: g waar en m waar. Een geblokkeerde pas, en toch geeft de functie True." },
+      { "vraag": "Welke invoer van de functie hoort bij die gele rij?", "antwoord": "Een geblokkeerde pas (g waar) waarbij `mag_opnemen` toch True geeft, bijvoorbeeld saldo 50, bedrag 20 en geblokkeerd. Dat is een fout in het programma." },
+      { "vraag": "Is het erg als de pas niet geblokkeerd is en de functie False geeft (g onwaar, m onwaar)?", "antwoord": "Voor deze eis niet: als g onwaar is, zegt de eis niets. De eis geldt alleen voor geblokkeerde passen." }
+    ],
+    "kern": "Een eis voor een programma is een formule. Zoek je een rij waarin de eis onwaar is, dan heb je een invoer die het programma fout laat gaan."
+  }
+]

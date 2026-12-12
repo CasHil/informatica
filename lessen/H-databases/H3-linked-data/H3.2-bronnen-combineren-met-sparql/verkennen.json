@@ -1,0 +1,42 @@
+[
+  {
+    "component": "PatroonSpoor",
+    "dia": 7,
+    "slug": "een-patroon-zoekt-feiten",
+    "titel": "Een patroon dat feiten zoekt",
+    "intro": "Een SPARQL-vraag bestaat uit patronen. Een patroon heeft drie delen, net als een feit, maar met een vraagteken-woord als stuk dat je zoekt: een variabele (geel). Klik op **Volgende**: rechts zie je de feiten uit de bronnen die bij het patroon passen, links de rijen van de uitkomst.",
+    "opdrachten": [
+      { "vraag": "Het patroon is `?club ligtIn utrecht`. Wat voor feiten passen erbij?", "antwoord": "Alle feiten met `ligtIn` en `utrecht` als object. De variabele ?club mag alles zijn." },
+      { "vraag": "Voorspel eerst hoeveel clubs er in Utrecht liggen. Klik daarna.", "antwoord": "Twee: rijnoord en domtoren. Dat zijn de twee rijen in de tabel." },
+      { "vraag": "Uit welke bron komen de feiten?", "antwoord": "Uit de bron club. Een patroon kijkt naar alle bronnen tegelijk, maar alleen de feiten die passen worden gebruikt." }
+    ],
+    "kern": "Een patroon is een feit met gaten: de variabelen. De uitkomst is een tabel met elke manier waarop de gaten zijn te vullen met feiten die echt bestaan."
+  },
+  {
+    "component": "PatroonSpoor",
+    "dia": 10,
+    "slug": "twee-patronen-met-een-gedeelde-variabele",
+    "titel": "Twee patronen, één gedeelde variabele",
+    "intro": "Nu zijn er twee patronen: clubs in Utrecht en leerlingen die bij een club spelen. De variabele ?club staat in beide. Klik op **Volgende**: elk patroon filtert de rijen van het vorige. Bij de laatste klik krijgt ?club een rand.",
+    "opdrachten": [
+      { "vraag": "Hoeveel rijen heb je na het eerste patroon, en wat staat erin?", "antwoord": "Twee rijen: rijnoord en domtoren, de twee clubs in Utrecht." },
+      { "vraag": "Hoeveel rijen heb je na het tweede patroon? Welke club valt weg, en waarom?", "antwoord": "Twee rijen: leerling7 en leerling9, allebei bij rijnoord. Domtoren valt weg, want geen enkele leerling speelt bij de schaakclub Domtoren." },
+      { "vraag": "Waarom is het belangrijk dat ?club in beide patronen dezelfde naam heeft?", "antwoord": "Dezelfde naam betekent: dezelfde waarde. Zo zeg je dat de club waar de leerling speelt, een club in Utrecht is. De twee bronnen (school en club) hangen hierdoor aan elkaar." }
+    ],
+    "kern": "Een variabele die in twee patronen staat, moet in beide dezelfde waarde hebben. Zo combineer je feiten uit meer bronnen in één vraag."
+  },
+  {
+    "component": "PatroonSpoor",
+    "dia": 13,
+    "slug": "een-vraag-over-drie-bronnen",
+    "titel": "Een vraag over drie bronnen",
+    "intro": "Deze vraag combineert de school, de club en de gemeente: welke leerlingen spelen bij een club in een plaats in de provincie Utrecht? Klik op **Volgende** en zie bij elk patroon hoeveel rijen er overblijven.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel rijen heb je na het eerste patroon (wie speelt waar)? Klik daarna.", "antwoord": "Vier rijen: vier leerlingen die bij een club spelen." },
+      { "vraag": "Na het derde patroon (de plaats ligt in provincie Utrecht): hoeveel rijen blijven er over, en welke plaats valt weg?", "antwoord": "Drie rijen. Zwolle valt weg, want dat ligt in Overijssel. Daarmee valt ook de leerling die bij de atletiekclub in Zwolle speelt af." },
+      { "vraag": "Na het laatste patroon (de naam van de leerling): wie blijven er over?", "antwoord": "Drie leerlingen: Daan, Yara en Noor. Hun namen komen uit de school, hun clubs uit de club, de plaatsen en provincies uit de gemeente." },
+      { "vraag": "Uit hoeveel bronnen komen de feiten die je gebruikt hebt?", "antwoord": "Uit alle drie: school (namen), club (waar ze spelen en waar de club ligt) en gemeente (de provincie)." }
+    ],
+    "kern": "Met patronen die variabelen delen, volg je een pad door meer bronnen. Elk patroon laat alleen de rijen over die nog kloppen."
+  }
+]

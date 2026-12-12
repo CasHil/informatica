@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Tikpad",
+    "dia": 3,
+    "slug": "hoeveel-tikken-heeft-een-tester-nodig",
+    "titel": "Hoeveel tikken heeft een tester nodig?",
+    "intro": "Je ziet de vier schermen van het prototype van Fietsklaar (verzonnen). Als maker heb je 3 tikken nodig om een afspraak te maken. Een nieuwe tester die het nooit zag, tikt anders. Voorspel hoeveel tikken hij nodig heeft en klik dan op **Volgende**. Donker is een nodige tik, geel is een extra tik.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel tikken heeft een tester nodig die het nooit zag? Klik dan door tot het eind.", "antwoord": "Zes tikken, van wie drie nodig zijn. De drie extra tikken zijn gele cirkels." },
+      { "vraag": "Op welke schermen zitten de extra tikken, en wat zijn ze?", "antwoord": "Op Kies een tijd (een tik op de titel, en een tweede tik op Woensdag 16:00) en op Wat is er stuk? (Andere tijd kiezen). De tester zoekt, tikt iets wat niets doet en komt terug." },
+      { "vraag": "Waarom is het verschil tussen 6 en 3 belangrijk voor de maker?", "antwoord": "Het verschil is het meetteken. Het laat zien waar het ontwerp onduidelijk is, zonder dat de tester dat zegt." }
+    ],
+    "kern": "Tel de tikken van een nieuwe tester en vergelijk met het aantal dat nodig is. De extra tikken wijzen aan waar het prototype lastig is."
+  },
+  {
+    "component": "Tikpad",
+    "dia": 8,
+    "slug": "twee-versies-een-wijziging",
+    "titel": "Twee versies, één wijziging",
+    "intro": "Versie 1 van het prototype had 6 tikken. Je verandert één ding en test versie 2. Schrijf je verwachting van tevoren op. Ga met **Volgende** door de stappen en kijk of je verwachting klopt.",
+    "opdrachten": [
+      { "vraag": "Wat is de ene wijziging, en waarom één wijziging tegelijk?", "antwoord": "Andere tijd kiezen wordt een klein tekstlinkje. Bij twee veranderingen weet je niet welke hielp." },
+      { "vraag": "Wat was de verwachting en wat was de uitslag?", "antwoord": "Verwacht: 3 tikken. Uitslag: 4 tikken. De verwachting klopte niet." },
+      { "vraag": "Is dat een mislukking?", "antwoord": "Nee. Het eerste probleem is weg (6 naar 4 tikken) en je hebt een nieuw probleem gevonden: de tik op de titel bleef. Dat is je volgende wijziging." }
+    ],
+    "kern": "Verander per versie één ding en schrijf je verwachting op. Klopt die niet, dan heb je iets geleerd: het volgende probleem."
+  }
+]

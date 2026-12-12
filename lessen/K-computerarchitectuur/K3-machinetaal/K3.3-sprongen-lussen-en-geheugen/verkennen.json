@@ -1,0 +1,74 @@
+[
+  {
+    "component": "Machine",
+    "dia": 5,
+    "slug": "lus-die-niet-stopt",
+    "titel": "Een lus die nooit stopt",
+    "intro": "Dit programma moet 2 keer 4 uitrekenen met een lus: steeds 4 erbij tellen en het aantal met 1 verlagen. Maar er zit een gat in: cel 1 doet niets. Klik op **Volgende**: elke klik is één ronde. Bovenin zie je de **teller**, onderin staan **aantal** (cel 13) en **uitkomst** (cel 12).",
+    "opdrachten": [
+      { "vraag": "Loop de eerste twee rondes door. Wat is het aantal (cel 13) en de uitkomst (cel 12) na ronde 2?", "antwoord": "Het aantal is 0 en de uitkomst is 8. Dat zou het einde moeten zijn: 2 keer 4 is 8." },
+      { "vraag": "Klik verder. Wat doet de machine na ronde 2, en waarom stopt hij niet?", "antwoord": "Hij begint aan ronde 3: het aantal wordt −1, de uitkomst 12, en zo door (−2 en 16, −3 en 20). Cel 1 (`TEL #0`) telt alleen 0 op en springt nergens heen, dus nooit naar `STOP`." },
+      { "vraag": "Wat moet de instructie in cel 1 doen om de lus te laten stoppen?", "antwoord": "Springen naar `STOP` als A nul is, en niets doen als A niet nul is. Dat is wat `SPRING0` doet." }
+    ],
+    "stappenMax": 5,
+    "kern": "Een lus stopt niet vanzelf. Je hebt een test nodig die bij nul uit de lus springt."
+  },
+  {
+    "component": "Machine",
+    "dia": 9,
+    "slug": "lus-product-stap-voor-stap",
+    "titel": "2 keer 4 met een lus, instructie voor instructie",
+    "intro": "Nu staat er in cel 1 wel de instructie `SPRING0 8`: als A nul is, springt de teller naar cel 8 (`STOP`). Klik op **Volgende** en volg de teller, A en de cellen 12 tot en met 15: **uitkomst**, **aantal**, **een** en **getal**.",
+    "instellingen": {
+      "toon": { "label": "Hoe zie je de instructies?", "uitleg": "Kies tekst, code (het getal) of beide.", "opties": ["beide", "tekst", "code"] }
+    },
+    "opdrachten": [
+      { "vraag": "Kijk naar `SPRING0 8` (cel 1) in de eerste ronde. A is dan 2. Springt de teller naar 8?", "antwoord": "Nee. A is niet 0, dus de teller gaat gewoon naar cel 2. `SPRING0` springt alleen bij nul." },
+      { "vraag": "Hoeveel rondes loopt de machine, en wat staat er in cel 12 aan het eind?", "antwoord": "Twee rondes, en daarna een derde keer testen waarbij A nul is. In cel 12 staat 8 (2 keer 4). In totaal zijn het 19 instructies." },
+      { "vraag": "Bij welke klik springt de teller naar 8? Wat is dan A?", "antwoord": "Bij klik 18. A is dan 0 (het aantal is op), dus `SPRING0 8` zet de teller op 8, en `STOP` volgt." },
+      { "vraag": "Welke instructie stuurt de teller terug naar het begin van de lus?", "antwoord": "`SPRING 0` in cel 7. Die springt altijd, zonder te kijken naar A." }
+    ],
+    "kern": "Een lus is een sprong terug naar het begin en een test die op tijd uit de lus springt: `SPRING0` springt alleen als A nul is."
+  },
+  {
+    "component": "LusDelen",
+    "dia": 10,
+    "slug": "de-vier-delen-van-een-lus",
+    "titel": "De vier delen van een lus",
+    "intro": "Links staat de lus in machinetaal, rechts dezelfde lus in Python. Klik op **Volgende**: bij elke klik kleurt een deel van de lus, in beide talen tegelijk. Welke instructies horen bij welke Python-regel?",
+    "opdrachten": [
+      { "vraag": "Welke twee instructies horen bij het deel **test**, en welke Python-regel is dat?", "antwoord": "`LAAD 13` en `SPRING0 8`: kijk of het aantal nul is en spring zo ja uit de lus. In Python is dat `while aantal != 0:`." },
+      { "vraag": "Welk deel is in Python niet te zien? Waarom?", "antwoord": "Het deel **terug** (`SPRING 0`). Python springt vanzelf terug naar het begin van de while. In machinetaal moet je dat zelf opschrijven." },
+      { "vraag": "Hoeveel instructies hoort bij het deel **werk**?", "antwoord": "Drie: `LAAD 12`, `TEL 15` en `BEWAAR 12` (de uitkomst plus het getal). In Python is het één regel: `uitkomst = uitkomst + getal`." }
+    ],
+    "kern": "Elke lus heeft vier delen: test, aftellen, werk en terug. Python verbergt ze in een while; in machinetaal schrijf je ze zelf uit."
+  },
+  {
+    "component": "Machine",
+    "dia": 13,
+    "slug": "programma-overschrijft-zichzelf",
+    "titel": "Wat gaat hier mis?",
+    "intro": "Dit is hetzelfde productprogramma, maar met één fout: een `BEWAAR` schrijft naar de verkeerde cel. Klik op **Volgende** en volg het programma tot het misgaat. Let op de cellen van het programma zelf.",
+    "opdrachten": [
+      { "vraag": "Bij welke instructie gaat het mis, en welke cel verandert?", "antwoord": "Bij `BEWAAR 7` (cel 6). Die schrijft de 4 in cel 7, en daar stond de instructie `SPRING 0` (500)." },
+      { "vraag": "Wat doet de machine in de laatste klik, en waarom?", "antwoord": "Hij geeft een foutmelding: cel 7 bevat 4 en dat is geen instructie. De machine haalt op wat in cel 7 staat, en dat is nu een getal dat bij geen enkele instructie hoort." },
+      { "vraag": "Programma en gegevens staan in hetzelfde geheugen. Wat is het gevaar daarvan?", "antwoord": "Een `BEWAAR` met een verkeerd celnummer kan een instructie van je eigen programma overschrijven. De machine ziet geen verschil tussen programma en gegevens." }
+    ],
+    "kern": "Programma en gegevens staan in hetzelfde geheugen. Schrijf je per ongeluk in een programmacel, dan verandert je programma."
+  },
+  {
+    "component": "Machine",
+    "dia": 15,
+    "slug": "som-met-een-lus",
+    "titel": "3 + 2 + 1 optellen met een lus",
+    "intro": "Een lus die de som van 3 + 2 + 1 uitrekent: in cel 13 staat het getal waar de som mee begint (3), steeds een kleiner, tot het 0 is. Cel 12 bewaart de som. Klik op **Volgende**: elke klik is één instructie.",
+    "props": { "modus": "spoor", "verberg": [], "groepen": [] },
+    "stappen": 27,
+    "opdrachten": [
+      { "vraag": "Hoe vaak loopt de lus, en welk getal telt hij steeds bij de som?", "antwoord": "Drie keer. Hij telt steeds het huidige getal in cel 13 erbij: eerst 3, dan 2, dan 1." },
+      { "vraag": "Wat staat er in cel 12 na elke ronde?", "antwoord": "Na ronde 1: 3. Na ronde 2: 5. Na ronde 3: 6." },
+      { "vraag": "Wat is A bij de laatste `SPRING0 8`, en wat doet de machine dan?", "antwoord": "A is 0, dus de teller wordt 8 en de machine bereikt `STOP`. Het getal in cel 13 is dan ook 0, en de som 6 staat in cel 12." }
+    ],
+    "kern": "Met een lus tel je een rij getallen op met maar een paar instructies: de test, het werk, het aftellen en de sprong terug."
+  }
+]

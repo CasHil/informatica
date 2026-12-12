@@ -1,0 +1,58 @@
+[
+  {
+    "component": "RegelDemo",
+    "dia": 4,
+    "slug": "welke-regel-laat-de-minste-namen-botsen",
+    "titel": "Welke regel laat de minste namen botsen?",
+    "intro": "Tien namen moeten elk naar een van de tien vakjes (0 tot en met 9). Een regel bepaalt welk vakje bij welke naam hoort. Je ziet drie regels, een per klik. Onder elk vakje staan de namen die erin vallen. Rechts onderaan staat het drukste vakje en het gemiddeld aantal vergelijkingen om een naam te vinden. Ga met **Volgende** door de regels.",
+    "opdrachten": [
+      { "vraag": "Regel 1 is het aantal letters. Hoeveel namen komen er in het drukste vakje, en wat is het gemiddeld aantal vergelijkingen?", "antwoord": "5 namen in vakje 4 (Iris, Finn, Roos, Luuk en Daan). Gemiddeld 2,4 vergelijkingen. De namen zijn bijna allemaal even lang, dus ze hopen op in dezelfde vakjes." },
+      { "vraag": "Regel 2 gebruikt de eerste letter. Wat is er beter dan bij regel 1, en wat is er nog niet goed?", "antwoord": "Het drukste vakje heeft nu 3 namen en gemiddeld zijn het 1,4 vergelijkingen. Maar vakje 9 heeft nog steeds drie namen: Iris, Sam en Sem." },
+      { "vraag": "Regel 3 telt alle lettercodes op en neemt het laatste cijfer. Wat zijn nu het drukste vakje en het gemiddelde?", "antwoord": "Hoogstens 2 namen in een vakje en gemiddeld 1,2 vergelijkingen. Alle letters tellen mee, dus de namen verspreiden zich beter." },
+      { "vraag": "Waarom is regel 3 de beste, en waarom lukt het nooit om alle botsingen te voorkomen?", "antwoord": "Een goede regel verdeelt de namen zo gelijk mogelijk over de vakjes. Zijn er meer namen dan vakjes, of liggen de uitkomsten toevallig gelijk, dan komen er altijd twee namen in hetzelfde vakje." }
+    ],
+    "kern": "Een goede regel stuurt de namen zo gelijk mogelijk over de vakjes. Hoe minder namen in hetzelfde vakje, hoe minder je hoeft te vergelijken."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 7,
+    "slug": "zo-rekent-de-computer-de-emmer-uit",
+    "titel": "Zo rekent de computer de emmer uit",
+    "intro": "Dit is de regel die de computer gebruikt: tel de codes van alle letters op en neem de rest na delen door 10. Links staat het programma met de regel die nu draait, rechts het geheugen en de uitvoer. Ga met **Volgende** door de stappen voor de naam Sem.",
+    "opdrachten": [
+      { "vraag": "Wat doet `ord(letter)`, en wat is de code van de S?", "antwoord": "`ord` geeft het nummer (de code) van een letter. S is 83." },
+      { "vraag": "Hoe groot is `totaal` na de drie letters, en welke emmer krijgt Sem?", "antwoord": "83 + 101 + 109 = 293. 293 gedeeld door 10 geeft rest 3, dus Sem gaat naar emmer 3." },
+      { "vraag": "Reken zelf uit in welke emmer Sam komt (S = 83, a = 97, m = 109).", "antwoord": "83 + 97 + 109 = 289 en 289 % 10 = 9. Sam gaat naar emmer 9." },
+      { "vraag": "Wat gebeurt er als je het programma twee keer met dezelfde naam laat lopen?", "antwoord": "Je krijgt twee keer dezelfde emmer. Daarom kun je een naam altijd terugvinden: je rekent opnieuw uit waar hij hoort." }
+    ],
+    "kern": "De computer rekent van een naam een getal uit en neemt daarvan de rest bij delen door het aantal emmers. Dezelfde naam geeft altijd dezelfde emmer."
+  },
+  {
+    "component": "Hashtabel",
+    "dia": 9,
+    "slug": "een-hashtabel-vullen-en-botsingen",
+    "titel": "Een hashtabel vullen: wat is een botsing?",
+    "intro": "Een hashtabel heeft tien emmers, genummerd 0 tot en met 9. Vijf namen staan er al in. Elke nieuwe naam rekent met de regel uit welke emmer bij hem hoort en gaat daar in. Onder de tabel zie je de som van de lettercodes en de emmer. Ga met **Volgende** door de volgende vijf namen.",
+    "opdrachten": [
+      { "vraag": "Welke naam komt als eerste erbij en in welke emmer? Hoe heeft de computer dat uitgerekend?", "antwoord": "Lieke, in emmer 0: de som van haar lettercodes is 490 en 490 % 10 = 0. De emmer was leeg, dus Lieke gaat er gewoon in." },
+      { "vraag": "Bij welke namen krijg je een botsing, en met wie botsen ze?", "antwoord": "Roos botst met Sam in emmer 9, en Luuk botst met Iris in emmer 7. Twee namen in dezelfde emmer noem je een botsing." },
+      { "vraag": "Wat gebeurt er met de namen in een emmer als er een botsing is?", "antwoord": "Ze staan allebei in die emmer, achter elkaar. Er gaat niets verloren: de emmer bevat nu een kort lijstje." },
+      { "vraag": "Hoeveel emmers zijn er aan het eind nog leeg?", "antwoord": "2: emmer 1 en emmer 8. Er zitten 10 namen in 8 emmers." }
+    ],
+    "kern": "Een hashtabel zet elke naam in de emmer die de regel uitrekent. Komen twee namen in dezelfde emmer, dan heet dat een botsing, en staan ze samen in die emmer."
+  },
+  {
+    "component": "Hashtabel",
+    "dia": 10,
+    "slug": "zoeken-in-een-hashtabel",
+    "titel": "Zoeken in een hashtabel",
+    "intro": "De tabel is vol. Om een naam te vinden reken je eerst uit in welke emmer hij hoort, en dan kijk je alleen in die ene emmer. Onder de tabel zie je de som, de emmer en het aantal vergelijkingen. Ga met **Volgende** door de drie zoekopdrachten.",
+    "opdrachten": [
+      { "vraag": "Zoek Luuk. In welke emmer kijk je en hoeveel namen vergelijk je?", "antwoord": "Emmer 7. Je vergelijkt Iris (niet Luuk) en daarna Luuk (gevonden): 2 vergelijkingen." },
+      { "vraag": "Zoek Nina, die er niet in zit. Hoe weet je dat zo snel?", "antwoord": "Nina hoort in emmer 0. Daar staat alleen Lieke. Dat is 1 vergelijking, en dan weet je dat Nina er niet in zit." },
+      { "vraag": "Zoek Jip. Hoeveel vergelijkingen kost dat?", "antwoord": "0. Jip hoort in emmer 1, en die is leeg. Je weet het al na het rekenen." },
+      { "vraag": "Je hebt 10 namen in de tabel. Hoeveel namen vergelijk je nooit als je zoekt?", "antwoord": "Alle namen die in andere emmers staan. Je kijkt maar in één emmer, dus meestal in 0, 1 of 2 namen, niet in alle 10." }
+    ],
+    "kern": "Zoeken in een hashtabel is eerst rekenen en dan één emmer bekijken. Zolang de emmers klein blijven, kost dat maar een paar stappen, hoeveel namen er ook in de tabel zitten."
+  }
+]

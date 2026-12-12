@@ -1,0 +1,40 @@
+[
+  {
+    "component": "Schermen",
+    "dia": 9,
+    "slug": "schermen-en-pijlen",
+    "titel": "Een prototype heeft schermen en pijlen",
+    "intro": "Een prototype van de app Leenbox (verzonnen): je verlengt de lening van een oplader. Eerst zie je scherm 1, met geel de knop die je moet tikken. Met **Volgende** komen de volgende schermen en de pijlen ertussen.",
+    "opdrachten": [
+      { "vraag": "Kijk naar scherm 1. Wat moet de gebruiker tikken? Wat denk je dat er daarna moet gebeuren?", "antwoord": "Verleng (geel omrand). Daarna moet er een scherm komen waar je de nieuwe datum ziet en bevestigt." },
+      { "vraag": "Klik op **Volgende** tot scherm 3. Welke tik brengt je van scherm 2 naar scherm 3?", "antwoord": "Tik Bevestig. Elke pijl is één tik van de gebruiker." },
+      { "vraag": "Ga naar de laatste stap. Wat is er nog meer nodig dan de pijlen die je ziet?", "antwoord": "Elke knop heeft een pijl nodig, ook Annuleer. Die gaat terug naar scherm 1. Anders weet een tester niet wat er gebeurt als hij een knop tikt." }
+    ],
+    "kern": "Een prototype is een reeks schermen met pijlen. Elke knop die je kunt tikken moet naar een volgend scherm leiden."
+  },
+  {
+    "component": "Ladder",
+    "slug": "kies-het-goedkoopste-prototype",
+    "titel": "Kies het goedkoopste prototype",
+    "intro": "Er zijn vier soorten prototypes, van een schets tot een echt gebouwde app. Bij elke soort zie je welke vraag je ermee kunt beantwoorden en hoeveel het kost. Ga met **Volgende** door de vier treden. De kosten zijn richtgetallen.",
+    "opdrachten": [
+      { "vraag": "Welk soort prototype kost het minst, en welke vraag beantwoord je ermee?", "antwoord": "De schets op papier: 1 minuut. Je ziet of iemand snapt wat het is." },
+      { "vraag": "Je wilt weten hoe lang een taak duurt en hoeveel misklikken er zijn. Welk soort heb je minstens nodig?", "antwoord": "Klikbaar op een scherm (ongeveer 1 uur). Met papier kun je geen tijd meten." },
+      { "vraag": "Waarom bouw je niet meteen de echte app?", "antwoord": "Die kost dagen of weken. Veel vragen kun je al met een schets of papier beantwoorden. Alleen voor vragen over echte gegevens en een trage verbinding heb je een echt gebouwde app nodig." }
+    ],
+    "kern": "Kies het goedkoopste prototype dat antwoord geeft op je vraag. Een duurder prototype heb je pas nodig als een goedkoper de vraag niet kan beantwoorden."
+  },
+  {
+    "component": "Schermen",
+    "dia": 13,
+    "slug": "een-knop-vier-toestanden",
+    "titel": "Elke knop kent meer dan één uitkomst",
+    "intro": "Dezelfde knop **Verleng** in vier toestanden: normaal, bezig, gelukt en mislukt. Ga met **Volgende** door de vier schermen. Bedenk eerst zelf: wat kan er nog meer gebeuren dan dat het lukt?",
+    "opdrachten": [
+      { "vraag": "Wat kan er bij Verleng nog meer gebeuren dan dat het lukt? Schrijf er twee op en klik dan door.", "antwoord": "De app is bezig (dan moet je even wachten) en het kan mislukken, bijvoorbeeld als iemand anders het product heeft gereserveerd." },
+      { "vraag": "Welk scherm voorkomt dat een gebruiker twee keer tikt, en waarom?", "antwoord": "Bezig. Zonder dat scherm weet je niet dat de app bezig is en tik je nog een keer." },
+      { "vraag": "Kijk naar het scherm Mislukt. Wat staat er, en wat mag de gebruiker doen?", "antwoord": "Er staat waarom het niet kan (iemand anders heeft de oplader gereserveerd) en wat je moet doen (breng hem terug voor 14 dec). Daarna tik je Oké." }
+    ],
+    "kern": "Een scherm heeft toestanden: normaal, bezig, gelukt en mislukt. Een goed prototype ontwerpt ze alle vier."
+  }
+]

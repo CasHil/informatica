@@ -1,0 +1,15 @@
+[
+  {
+    "component": "Besluiten",
+    "slug": "besluiten-uit-het-verleden",
+    "titel": "Wat leert een model uit besluiten van vroeger?",
+    "intro": "Je ziet 24 leerlingen die vroeger wel of niet mee mochten doen aan een talentprogramma. Elk blokje toont de wijk (A of B) en het gemiddelde cijfer. Geel betekent: toegelaten. Een model leert van deze besluiten. Klik op **Volgende** om ze steeds anders te groeperen.",
+    "opdrachten": [
+      { "vraag": "Groepeer per wijk. Hoeveel van de 12 leerlingen uit wijk A en uit wijk B werden toegelaten?", "antwoord": "Wijk A: 9 van 12. Wijk B: 3 van 12. Je hebt in wijk A dus drie keer zo veel kans." },
+      { "vraag": "Groepeer per cijfer (7 of hoger tegenover lager dan 7). Welke groep is het vaakst toegelaten?", "antwoord": "Cijfer 7 of hoger: 7 van 12. Lager dan 7: 5 van 12. Het cijfer maakt maar een klein verschil." },
+      { "vraag": "Groepeer per wijk en cijfer samen. Vergelijk leerlingen met een cijfer van 7 of hoger in A en in B.", "antwoord": "Wijk A, 7 of hoger: 5 van 6. Wijk B, 7 of hoger: 2 van 6. Met hetzelfde cijfer is de wijk toch bepalend." },
+      { "vraag": "Een model leert van deze besluiten. Wat gaat het doen bij een nieuwe leerling uit wijk B met een 9?", "antwoord": "Het neemt het patroon over en geeft een kleinere kans op toelating, ook al is het cijfer hoog. Het model kopieert het vooroordeel dat in de data zat." }
+    ],
+    "kern": "Een model leert van besluiten uit het verleden, ook als daar een vooroordeel in zat. Kijk dus altijd naar welke kolommen in de gegevens echt een verschil maken."
+  }
+]

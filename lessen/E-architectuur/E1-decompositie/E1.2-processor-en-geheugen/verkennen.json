@@ -1,0 +1,111 @@
+[
+  {
+    "component": "Kluisjes",
+    "slug": "praten-met-het-geheugen",
+    "titel": "Praten met het geheugen: kluisjes",
+    "intro": "Het geheugen is een rij dichte kluisjes met een adres eronder. Jij bent de processor. Je kunt het geheugen maar één ding tegelijk vragen. Bij **LEES** klik je een kluisje open, bij **SCHRIJF** zet je er een getal in. Onder de rij staat hoeveel vragen je al gesteld hebt.",
+    "instellingen": {
+      "start": {
+        "label": "Getallen in de kluisjes",
+        "uitleg": "Getallen van 0 tot en met 255, gescheiden door komma's (hoogstens 10).",
+        "max": 10
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Zoek het grootste getal in de tien kluisjes. Hoeveel vragen aan het geheugen heb je minstens nodig?",
+        "antwoord": "10. Je ziet nooit meer dan één kluisje tegelijk open, dus je moet ze allemaal openmaken. Het grootste getal is 41, in kluisje 4."
+      },
+      {
+        "vraag": "Wat is de som van de getallen in kluisje 0 tot en met 3? Hoeveel vragen kost dat?",
+        "antwoord": "14 + 9 + 23 + 6 = 52. Dat kost 4 vragen: je leest elk kluisje één keer."
+      },
+      {
+        "vraag": "Kies **SCHRIJF**, vul 99 in en klik op kluisje 3. Kies daarna **LEES** en lees kluisje 3. Wat is er met de 6 gebeurd?",
+        "antwoord": "De 6 is weg: kluisje 3 bevat nu 99. Schrijven overschrijft de oude inhoud. Het schrijven telde ook als vraag."
+      },
+      {
+        "vraag": "Je klikt achter elkaar op kluisje 2 en kluisje 5. Is kluisje 2 dan nog open?",
+        "antwoord": "Nee. Het geheugen antwoordt één vraag tegelijk: het vorige kluisje gaat dicht zodra je een ander opent."
+      }
+    ],
+    "kern": "Een geheugen kent alleen adressen en inhoud. Je kunt één vakje tegelijk lezen of overschrijven, en schrijven wist wat er stond."
+  },
+  {
+    "component": "Geheugenreis",
+    "dia": 8,
+    "slug": "processor-en-geheugen-aan-het-werk",
+    "titel": "7 + 5 uitrekenen met processor en geheugen",
+    "intro": "Bovenaan staat de processor met twee vakjes, A en B. Onderaan staat het geheugen met adressen. De opdracht: bereken 7 + 5 en bewaar de uitkomst op adres 6. Ga met **Volgende** door de stappen en let op de pijl: die laat zien wat er heen en terug gaat.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: wat komt er terug als de processor LEES 3 vraagt? Klik daarna twee keer op **Volgende**.",
+        "antwoord": "Inhoud 7. De processor stuurt het adres (3), het geheugen stuurt de inhoud terug. Die komt in A."
+      },
+      {
+        "vraag": "Hoe vaak praat de processor met het geheugen in dit hele voorbeeld, en welke stap gebruikt het geheugen niet?",
+        "antwoord": "Drie keer: twee keer lezen (adres 3 en 4) en één keer schrijven (adres 6). Het optellen A = A + B gebeurt binnen de processor, zonder geheugen."
+      },
+      {
+        "vraag": "Kijk bij de laatste stap naar adres 6. Wat stond daar eerst, en wat staat er nu?",
+        "antwoord": "Eerst 9, nu 12. De oude inhoud is overschreven."
+      },
+      {
+        "vraag": "Wat is het verschil tussen een adres en een inhoud?",
+        "antwoord": "Het adres is het nummer van het vakje (onder het vakje). De inhoud is het getal dat erin staat. De processor stuurt adressen heen en krijgt inhoud terug."
+      }
+    ],
+    "kern": "De processor rekent alleen met A en B. Alles wat hij moet weten haalt hij uit het geheugen met een adres (LEES) en wat hij wil bewaren zet hij er met een adres terug (SCHRIJF)."
+  },
+  {
+    "component": "StroomUit",
+    "slug": "wat-blijft-er-bij-stroomuitval",
+    "titel": "Wat blijft er als de stroom uitvalt?",
+    "intro": "Links staat de opslag, rechts het werkgeheugen. Je start Word, opent een verslag en typt een nieuwe alinea. Ga met **Volgende** door de stappen. Zeg bij elke stap wat er in de opslag en wat er in het werkgeheugen staat.",
+    "opdrachten": [
+      {
+        "vraag": "Als je Word start, wordt Word dan verplaatst naar het werkgeheugen?",
+        "antwoord": "Nee, er gaat een kopie naartoe. Het origineel blijft in de opslag staan."
+      },
+      {
+        "vraag": "Bij stap 3 typ je een nieuwe alinea. Waar staat die alinea nu, en staat hij ook al in de opslag?",
+        "antwoord": "Alleen in het werkgeheugen. In de opslag staat nog de oude versie van het verslag."
+      },
+      {
+        "vraag": "Voorspel: wat is er na de stroomuitval nog van de nieuwe alinea? Klik daarna op **Volgende**.",
+        "antwoord": "Niets. Het werkgeheugen is leeg. Wel staat in de opslag nog het verslag zonder de nieuwe alinea, en Word."
+      },
+      {
+        "vraag": "Wat had je moeten doen om de alinea te bewaren?",
+        "antwoord": "Opslaan voor de stroom uitvalt: dan wordt het verslag in de opslag overschreven met de nieuwe versie."
+      }
+    ],
+    "kern": "Het werkgeheugen is snel maar vergeet alles bij stroomuitval. De opslag is trager maar bewaart alles. Niet opgeslagen werk bestaat alleen in het werkgeheugen."
+  },
+  {
+    "component": "Computer3D",
+    "slug": "de-computer-van-binnen",
+    "stappen": 4,
+    "titel": "De computer van binnen, in 3D",
+    "intro": "Dit is het moederbord van een echte computer: de **processor** (CPU) in het midden, twee latjes **werkgeheugen** (RAM) ernaast en de **SSD** voor de opslag. Sleep om de computer te draaien en scroll om in te zoomen. Klik op een onderdeel voor uitleg. Ga met **Volgende** door hetzelfde verhaal als hiervoor: Word starten, je verslag openen, typen en dan valt de stroom uit.",
+    "opdrachten": [
+      {
+        "vraag": "Klik op de drie onderdelen. Welk onderdeel is het grootst in wat het kan bewaren, en welk onderdeel is het snelst?",
+        "antwoord": "De SSD (opslag) kan het meest bewaren. Het werkgeheugen is sneller, maar kleiner. De processor bewaart zelf bijna niets: hij rekent."
+      },
+      {
+        "vraag": "Ga naar stap 1 en kijk naar de lichtjes die over het moederbord lopen. Van welk onderdeel naar welk onderdeel gaat Word?",
+        "antwoord": "Van de SSD naar het werkgeheugen. Er gaat een kopie: Word blijft ook op de SSD staan."
+      },
+      {
+        "vraag": "Bij stap 3 typ je. Tussen welke twee onderdelen gaat het meeste verkeer, en waarom niet naar de SSD?",
+        "antwoord": "Tussen de processor en het werkgeheugen. De nieuwe alinea staat alleen in het werkgeheugen zolang je niet opslaat; de SSD heeft nog de oude versie."
+      },
+      {
+        "vraag": "Voorspel bij stap 4: welke onderdelen gaan uit, en wat staat er daarna nog op de SSD?",
+        "antwoord": "Het werkgeheugen gaat leeg en uit. Op de SSD staan nog Word en het verslag zonder de nieuwe alinea."
+      }
+    ],
+    "kern": "Werkgeheugen en opslag zijn echte, losse onderdelen op het moederbord. Programma's en bestanden gaan als kopie van de opslag naar het werkgeheugen; alleen de opslag houdt ze vast als de stroom uitvalt."
+  }
+]

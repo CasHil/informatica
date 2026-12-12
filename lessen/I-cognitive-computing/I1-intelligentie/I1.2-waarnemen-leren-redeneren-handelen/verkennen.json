@@ -1,0 +1,28 @@
+[
+  {
+    "component": "Kringloop",
+    "dia": 4,
+    "slug": "vier-soorten-werk-zelfrijdende-auto",
+    "titel": "De vier soorten werk van een zelfrijdende auto",
+    "intro": "Een intelligent systeem doet vier soorten werk: waarnemen, leren, redeneren en handelen. Hier zie je ze bij een auto die een fietser tegenkomt. Klik op **Volgende** om vak voor vak te zien wat de auto doet. Aan het eind loopt er een pijl terug naar het begin.",
+    "opdrachten": [
+      { "vraag": "Welk vak hoort bij \"een patroon herkennen als fietser\"? Waarom is dat geen waarnemen?", "antwoord": "Leren. Waarnemen levert alleen ruwe meetwaarden van camera en radar. Dat die waarden een fietser zijn, weet de auto uit duizenden voorbeelden." },
+      { "vraag": "Klik naar het eind. Waarom loopt er een pijl terug naar waarnemen?", "antwoord": "Na het handelen is de situatie veranderd. De auto kijkt meteen opnieuw of de weg vrij is, en begint dus weer bij waarnemen: het is een lus." },
+      { "vraag": "Stel dat de camera in het eerste vak een fietser niet ziet. Wat gebeurt er met de andere drie vakken?", "antwoord": "Alles erna bouwt op het waarnemen. Zonder fietser in de meetwaarden kan de auto hem niet herkennen, er niet over redeneren en dus ook niet remmen." }
+    ],
+    "kern": "Een intelligent systeem neemt waar, heeft geleerd wat het waargenomen heeft te betekenen, redeneert wat het moet doen en handelt, en begint dan opnieuw. Een fout bij waarnemen werkt door in alles erna."
+  },
+  {
+    "component": "Kringloop",
+    "dia": 13,
+    "slug": "een-ronde-van-de-thermostaat",
+    "titel": "Een ronde van een slimme thermostaat",
+    "intro": "Dezelfde vier vakken, nu met een thermostaat die leert wanneer jij thuiskomt. Er staan getallen in. Klik op **Volgende** en reken in elk vak zelf mee voordat je het volgende opent.",
+    "opdrachten": [
+      { "vraag": "De sensor geeft 1850. Hoeveel graden is dat?", "antwoord": "18,5 graden: 1850 gedeeld door 100. Het ruwe getal zegt niets voordat je het omrekent." },
+      { "vraag": "In het tweede vak leert de thermostaat dat je gemiddeld 42 minuten na 17:00 thuiskomt. De laatste vijf dagen waren 30, 45, 60, 30 en 45 minuten. Reken het na.", "antwoord": "30 + 45 + 60 + 30 + 45 = 210, en 210 gedeeld door 5 is 42. Het gemiddelde van eerdere dagen is wat de thermostaat geleerd heeft." },
+      { "vraag": "Het is 17:15 en opwarmen duurt 30 minuten. Waarom gaat de ketel nu aan?", "antwoord": "Je komt om 17:42 thuis en opwarmen duurt 30 minuten, dus de ketel moest om 17:12 aan. Het is 17:15, dat is later, dus hij moet nu aan." }
+    ],
+    "kern": "Waarnemen levert getallen, leren haalt een patroon uit eerdere ronden, redeneren combineert die twee tot een besluit en handelen voert het uit. Daarna begint de volgende ronde."
+  }
+]

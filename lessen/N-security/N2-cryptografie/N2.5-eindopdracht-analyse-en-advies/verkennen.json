@@ -1,0 +1,15 @@
+[
+  {
+    "component": "FietsdeelNet",
+    "slug": "zes-zwakke-plekken-in-fietsdeel",
+    "titel": "Zes zwakke plekken in een deelfietsapp",
+    "intro": "Fietsdeel is een verzonnen app voor deelfietsen: een telefoon, een server, een beheerportaal en een back-up. Ga met **Volgende** en bij elke stap komt er een zwakke plek bij, met soort (mens, techniek of organisatie), kans, gevolg en de score kans maal gevolg. Bij de laatste stap staat de lijst van hoog naar laag.",
+    "opdrachten": [
+      { "vraag": "Voorspel bij elke plek eerst de soort en de score. Klik dan en vergelijk. Welke plek krijgt de hoogste score?", "antwoord": "De beheerder die overal hetzelfde wachtwoord gebruikt (mens): 3 maal 3 is 9. De nepmail aan gebruikers (mens) en de fout in de app krijgen 6." },
+      { "vraag": "Hoe hoog scoort de plek 'De versleuteling zelf wordt gekraakt', en waarom?", "antwoord": "3: kans 1 en gevolg 3. Een goede versleuteling kraak je zelden, dus de kans is klein. Het gevolg is wel groot." },
+      { "vraag": "Ga naar de laatste stap. Welke soorten staan bovenaan en welke onderaan?", "antwoord": "Bovenaan staat de beheerder (mens, 9), daarna een fout in de app, een nepmail en een uitvallende server (allemaal 6). Onderaan staat de versleuteling (3). De mensen staan bovenaan, de versleuteling onderaan." },
+      { "vraag": "Wat betekent dat voor een advies aan Fietsdeel?", "antwoord": "Begin niet bij de techniek maar bij de hoogste score, en kies dan de maatregel die daar past. Het grootste risico is zelden de versleuteling zelf." }
+    ],
+    "kern": "Sorteer zwakke plekken op score: het grootste risico is zelden de versleuteling zelf, maar vaak een mens of een gat in de organisatie."
+  }
+]

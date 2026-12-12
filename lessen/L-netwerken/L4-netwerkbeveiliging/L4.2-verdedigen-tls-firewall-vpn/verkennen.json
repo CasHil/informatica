@@ -1,0 +1,42 @@
+[
+  {
+    "component": "FirewallSpoor",
+    "dia": 7,
+    "slug": "firewall-regels-in-volgorde",
+    "titel": "Een firewall beoordeelt pakketjes",
+    "intro": "Een firewall heeft drie regels, van boven naar beneden. Elk pakketje heeft een afzender (**Van**) en een **poort**. De firewall zoekt de eerste regel die past. Klik op **Volgende**: dan zie je het volgende pakketje. Voorspel steeds eerst of het wordt toegelaten.",
+    "opdrachten": [
+      { "vraag": "Pakketje 1 (203.0.113.7, poort 443) en pakketje 2 (203.0.113.7, poort 22): wat gebeurt er met allebei?", "antwoord": "Nummer 1 wordt toegelaten (regel 1: elke afzender, poort 443). Nummer 2 wordt geblokkeerd: geen van de eerste twee regels past, dus regel 3 (blokkeer alles)." },
+      { "vraag": "Pakketje 3 komt van 10.0.0.5 naar poort 22. Het past op regel 2 én op regel 3 (blokkeren). Wat gebeurt er, en waarom?", "antwoord": "Het wordt toegelaten. De firewall gebruikt de eerste regel die past, dus regel 2. Regel 3 komt nooit aan bod. De volgorde is dus belangrijk." },
+      { "vraag": "Pakketje 7 komt van 10.0.0.5 naar poort 443. Welke regel past als eerste?", "antwoord": "Regel 1 (elke afzender, poort 443). Het pakketje wordt toegelaten, ook al is regel 2 voor 10.0.0.5 bedoeld." },
+      { "vraag": "Hoeveel van de acht pakketjes worden toegelaten?", "antwoord": "Vier: nummer 1, 3, 5 en 7. De andere vier worden geblokkeerd door regel 3." }
+    ],
+    "kern": "Een firewall gebruikt de eerste regel die past. De volgorde van de regels is dus even belangrijk als de regels zelf, en de laatste regel 'blokkeer alles' vangt de rest op."
+  },
+  {
+    "component": "SlotBeeld",
+    "dia": 9,
+    "slug": "wat-zegt-het-slotje",
+    "titel": "Wat zegt het slotje in de adresbalk?",
+    "intro": "Het slotje betekent dat je met HTTPS verbonden bent. Maar wat garandeert het precies? Klik op **Volgende**: bij elke stap zie je één eigenschap, met erachter welk probleem uit de vorige les ze oplost.",
+    "opdrachten": [
+      { "vraag": "Welke drie dingen garandeert het slotje, en welke aanval hoort bij elk?", "antwoord": "Versleuteld (tegen lezen), niet veranderd (tegen veranderen) en de naam klopt (tegen vervalsen, met een certificaat)." },
+      { "vraag": "Kijk naar de laatste stap: een adres als 'inlog-bank-sam.example' met een slotje. Is die site te vertrouwen?", "antwoord": "Dat zegt het slotje niet. Ook een nepsite kan een slotje hebben. Het slotje zegt dat de verbinding met die site veilig is, niet dat de site zelf te vertrouwen is." },
+      { "vraag": "Waarom is het belangrijk dat het certificaat bij de naam hoort?", "antwoord": "Zo kan een tussenman zich niet voordoen als de bank: hij krijgt geen geldig certificaat voor de naam van de bank." }
+    ],
+    "kern": "Het slotje zegt dat de verbinding versleuteld is, niet veranderd en dat de naam klopt. Het zegt niet of de site te vertrouwen is."
+  },
+  {
+    "component": "Tunnel",
+    "dia": 11,
+    "slug": "vpn-wie-ziet-wat",
+    "titel": "Met en zonder VPN: wie ziet wat?",
+    "intro": "Je zit in een café en surft naar een site. Wie ziet welke sites je bezoekt? Klik op **Volgende**: eerst zonder VPN, dan met VPN, dan met de vraag wie je nu moet vertrouwen.",
+    "opdrachten": [
+      { "vraag": "Zonder VPN: wie ziet met welke sites je verbinding maakt?", "antwoord": "De café-wifi en je provider." },
+      { "vraag": "Met VPN: wat ziet de café-wifi nu, en wie ziet nu met welke sites je verbinding maakt?", "antwoord": "De wifi en de provider zien alleen onleesbaar verkeer naar de VPN-server. De VPN-aanbieder ziet nu met welke sites je verbinding maakt." },
+      { "vraag": "Maakt een VPN je dan onzichtbaar?", "antwoord": "Nee. Het vertrouwen verschuift: je vertrouwt de VPN-aanbieder in plaats van de wifi. De site ziet het adres van de VPN-server in plaats van het jouwe." }
+    ],
+    "kern": "Een VPN stuurt je verkeer door een versleutelde tunnel. Het verbergt je verkeer voor de wifi en provider, maar de VPN-aanbieder ziet het wel."
+  }
+]

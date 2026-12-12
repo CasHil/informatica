@@ -1,0 +1,49 @@
+[
+  {
+    "component": "SessieSpoor",
+    "dia": 3,
+    "slug": "twee-waarnemers-een-testsessie",
+    "titel": "Twee waarnemers, één testsessie",
+    "intro": "Yara test een bibliotheek-app. Links komt bij elke stap een gebeurtenis bij, rechts loopt de klok mee. De taak was: het boek volgende week ophalen, gelukt binnen 2 minuten. Noteer zelf wanneer jij de klok zou starten en stoppen en hoeveel fouten je telt. Ga met **Volgende** door de stappen. Bij de laatste stap zie je twee waarnemers met elk hun eigen regel.",
+    "stappenMax": 13,
+    "instellingen": {
+      "grens": { "label": "Grens voor gelukt, in seconden", "uitleg": "Binnen hoeveel seconden moet de taak gelukt zijn?", "min": 60, "max": 180, "stap": 5 }
+    },
+    "opdrachten": [
+      { "vraag": "Kijk naar de gebeurtenissen. Schrijf op wanneer jij de klok zou starten en hoeveel fouten Yara maakt. Ga dan naar de laatste stap.", "antwoord": "Waarnemer A start bij het uitreiken van de kaart (0:00) en telt ook Terug als fout: 125 seconden, niet gelukt, 4 fouten. Waarnemer B start bij het neerleggen van de kaart (0:10) en telt alleen foute keuzes: 115 seconden, gelukt, 2 fouten." },
+      { "vraag": "Wie heeft gelijk, A of B?", "antwoord": "Allebei, volgens hun eigen regel. Het probleem is dat er vooraf geen regel was afgesproken voor begin, einde en fout." },
+      { "vraag": "Zet de grens op 125 seconden. Wat verandert er in de laatste stap? Waarom?", "antwoord": "Nu is het voor A ook gelukt, want 125 seconden is niet langer dan 125. Een grens die net op de uitkomst ligt, laat zien hoe gevoelig de uitslag is voor wat je telt." }
+    ],
+    "kern": "Een meting is een getal dat iedere waarnemer vindt. Dat lukt alleen als je vooraf afspreekt wanneer de klok start en stopt en wat een fout is."
+  },
+  {
+    "component": "SessieSpoor",
+    "dia": 12,
+    "slug": "een-telblad-invullen",
+    "titel": "Een telblad invullen volgens de regels",
+    "intro": "Daan doet een taak: een nieuwe pas aanvragen, gelukt binnen 90 seconden. Rechts staat het telblad. Bij elke stap vul je het in volgens de afgesproken regels: start bij het neerleggen van de kaart, stop wanneer het scherm toont dat het gelukt is, en een fout is een foute keuze. Ga met **Volgende** door de stappen.",
+    "stappenMax": 9,
+    "instellingen": {
+      "grens": { "label": "Grens voor gelukt, in seconden", "uitleg": "Binnen hoeveel seconden moet de taak gelukt zijn?", "min": 30, "max": 120, "stap": 5 }
+    },
+    "opdrachten": [
+      { "vraag": "Bij welke twee gebeurtenissen start en stopt de klok?", "antwoord": "Start bij 0:08, als Daan de kaart neerlegt. Stop bij 1:03, als het scherm Pas aangevraagd toont. Niet bij het tikken op Bevestigen, want dan is het scherm er nog niet." },
+      { "vraag": "Hoeveel fouten telt het telblad? Daan tikt ook één keer op Terug. Telt dat mee?", "antwoord": "1 fout: de tik op Instellingen, want dat leidt niet naar het doel. Terug is herstel en telt niet als fout." },
+      { "vraag": "Hoe lang deed Daan erover en is het gelukt?", "antwoord": "63 min 8 seconden is 55 seconden. Dat is binnen 90, dus gelukt. Zet de grens op 50: dan is het niet gelukt." }
+    ],
+    "kern": "Met een telblad en vaste regels voor start, stop en fout krijgt iedere waarnemer dezelfde tijd en hetzelfde aantal fouten."
+  },
+  {
+    "component": "SusRekenaar",
+    "slug": "van-tien-antwoorden-naar-een-score",
+    "titel": "De SUS-score uitrekenen",
+    "intro": "Een tester heeft tien stellingen over een app beantwoord met een cijfer van 1 (helemaal oneens) tot 5 (helemaal eens). Schat eerst wat deze tester van de app vindt. Met **Volgende** reken je de score uit. Let op de stellingen in cursief: die draaien om.",
+    "opdrachten": [
+      { "vraag": "Kijk naar de antwoorden voordat je gaat rekenen. Is deze tester tevreden over de app, denk je?", "antwoord": "Eerder wel dan niet: hoge cijfers bij de positieve stellingen en lage bij de negatieve. Je kunt het pas met een getal vergelijken als je het uitrekent." },
+      { "vraag": "Stap 1 en 2: hoe bepaal je de punten voor een stelling?", "antwoord": "Bij een positieve stelling (oneven, 1, 3, 5, 7 en 9) is het punt het antwoord min 1. Bij een negatieve stelling (even, in cursief) is het punt 5 min het antwoord." },
+      { "vraag": "Waarom draai je de negatieve stellingen om?", "antwoord": "Zo krijgt een tester die overal 5 invult geen hoge score. Voor een negatieve stelling is een laag cijfer juist goed." },
+      { "vraag": "Stap 3 en 4: wat is het totaal en wat wordt de score?", "antwoord": "De punten van de positieve stellingen zijn samen 15, die van de negatieve 14. Totaal 29. Maal 2,5 geeft 72,5, een score van 0 tot 100." }
+    ],
+    "kern": "De SUS-score maakt van tien antwoorden één getal van 0 tot 100: tel de punten (bij negatieve stellingen omgedraaid) en vermenigvuldig met 2,5. Rond 68 geldt als gemiddeld."
+  }
+]

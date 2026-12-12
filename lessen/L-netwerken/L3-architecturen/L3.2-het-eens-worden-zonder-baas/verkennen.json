@@ -1,0 +1,48 @@
+[
+  {
+    "component": "Kaartverkoop",
+    "dia": 4,
+    "slug": "dezelfde-kaart-twee-keer-verkocht",
+    "titel": "Dezelfde kaart, twee kopers",
+    "intro": "Sam en Noor willen allebei de laatste concertkaart. Vijf knopen bewaren elk een kopie van de lijst en zeggen ja tegen de eerste die vraagt. De regel is hoeveel ja's je nodig hebt om de kaart te krijgen. Klik op **Volgende** en volg het verhaal.",
+    "opdrachten": [
+      { "vraag": "Wie vraagt welke knopen, en welke knoop hoort nog niets?", "antwoord": "Sam vraagt knoop 1 en 2, Noor vraagt knoop 4 en 5. Knoop 3 is traag en hoort nog niets." },
+      { "vraag": "De regel is: één ja is genoeg. Wie krijgt de kaart?", "antwoord": "Allebei. Sam heeft 2 ja's en Noor ook. De kaart is dubbel verkocht." },
+      { "vraag": "Bij de regel 'twee ja's zijn genoeg': wat verandert er?", "antwoord": "Niets. Sam heeft 2 ja's, Noor ook. Weer dubbel verkocht." },
+      { "vraag": "En bij de regel 'drie ja's'? Wat is het nadeel?", "antwoord": "Niemand heeft er genoeg, dus de kaart blijft vrij. Dat is veilig, maar niemand is blij." },
+      { "vraag": "In de laatste stap antwoordt knoop 3 ook. Wie krijgt de kaart nu?", "antwoord": "Sam: knoop 3 antwoordt degene die hij als eerste hoorde. Sam heeft 3 ja's en Noor maar 2." }
+    ],
+    "kern": "Met een te lage drempel kunnen twee kopers tegelijk 'ja' krijgen. Pas als de drempel een meerderheid is, is er maar één winnaar mogelijk, ook als dat soms wachten betekent."
+  },
+  {
+    "component": "Overlap",
+    "dia": 9,
+    "slug": "waarom-een-meerderheid-werkt",
+    "titel": "Waarom een meerderheid altijd overlapt",
+    "intro": "Twee groepen knopen willen allebei een meerderheid, en je zet ze zo ver mogelijk uit elkaar. Klik op **Volgende** en kijk of ze naast elkaar passen.",
+    "opdrachten": [
+      { "vraag": "Bij een drempel van 2 (van 5): passen de groepen van Sam en Noor naast elkaar?", "antwoord": "Ja: Sam heeft knoop 1 en 2, Noor knoop 4 en 5. Ze delen geen knoop, dus beiden halen de drempel: dubbel verkocht." },
+      { "vraag": "Bij een drempel van 3 hebben Sam en Noor elk 3 knopen nodig. Hoeveel knopen zijn dat samen, en hoeveel zijn er?", "antwoord": "Samen 6, maar er zijn er maar 5. Ze moeten dus minstens één knoop delen." },
+      { "vraag": "Wat doet de gedeelde knoop 3, en wat betekent dat voor de uitslag?", "antwoord": "Hij zegt maar één keer ja. Dus haalt maar één van de twee de drempel." }
+    ],
+    "kern": "Twee meerderheden van dezelfde groep hebben altijd minstens één knoop gemeen. Die knoop kan maar één keer ja zeggen, dus er is maar één winnaar."
+  },
+  {
+    "component": "Uitval",
+    "dia": 11,
+    "slug": "hoeveel-knopen-mogen-uitvallen",
+    "titel": "Hoeveel knopen mogen uitvallen?",
+    "intro": "Een groep knopen waarvan er één voor één uitvallen. Een meerderheid is meer dan de helft van **alle** knopen, ook de knopen die uitgevallen zijn. Klik op **Volgende** om knopen uit te zetten en kijk wanneer de groep niet meer kan besluiten. Je kunt ook het aantal knopen veranderen.",
+    "stappenMax": 5,
+    "instellingen": {
+      "n": { "label": "Aantal knopen", "uitleg": "Kies een getal van 3 tot 9.", "min": 3, "max": 9, "stap": 1 }
+    },
+    "opdrachten": [
+      { "vraag": "Bij 5 knopen: hoeveel ja's heb je nodig, en hoeveel knopen mogen uitvallen?", "antwoord": "3 ja's (meer dan 2,5). Twee knopen mogen uitvallen: dan werken er nog 3. Bij de derde uitvaller kan niemand nog besluiten." },
+      { "vraag": "Voorspel eerst en probeer dan: hoeveel ja's zijn nodig bij 4 knopen, en hoeveel mogen er uitvallen?", "antwoord": "3 ja's (meer dan 2), dus maar één knoop mag uitvallen. Evenveel als bij 3 knopen." },
+      { "vraag": "Vergelijk 6 en 7 knopen. Hoeveel uitvallers verdragen ze?", "antwoord": "6 knopen: 4 ja's nodig, dus 2 uitvallers. 7 knopen: ook 4 nodig, dus 3 uitvallers. Een extra knoop helpt dus niet altijd." },
+      { "vraag": "Een knoop valt uit. Verandert het aantal ja's dat je nodig hebt?", "antwoord": "Nee. 'Nodig' blijft hetzelfde: een meerderheid van alle knopen telt, ook van de uitgevallen." }
+    ],
+    "kern": "Een meerderheid is meer dan de helft van alle knopen, niet van de knopen die nog werken. Bij n knopen heb je de helft (naar beneden afgerond) plus 1 nodig. De rest mag uitvallen."
+  }
+]

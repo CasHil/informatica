@@ -1,0 +1,53 @@
+[
+  {
+    "component": "Overschrijven",
+    "slug": "drie-keer-opslaan-in-een-bestand",
+    "titel": "Wat blijft er over na drie keer opslaan?",
+    "intro": "Sam, Lotte en Daan beginnen met dezelfde versie van één bestand. Elk past één functie aan op de eigen computer. Daarna slaan ze na elkaar op in dezelfde map. Ga met **Volgende** door de drie momenten van opslaan en kijk steeds naar het bestand rechts.",
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: wat staat er in het bestand nadat Sam heeft opgeslagen? Klik daarna op **Volgende**.",
+        "antwoord": "Het bestand heeft Sams wijziging: alleen `voeg_toe` is nieuw. Er is nog niets mis."
+      },
+      {
+        "vraag": "Lotte slaat op. Welke functies heeft het bestand nu nieuw? Kijk goed naar `voeg_toe`.",
+        "antwoord": "Alleen `registreer` van Lotte is nieuw. `voeg_toe` is weer de oude versie: Lotte begon bij de oude versie en sloeg het hele bestand op. Sams werk is weg."
+      },
+      {
+        "vraag": "Daan slaat op. Hoeveel van het werk van Sam en Lotte staat er daarna nog in het bestand? Kreeg iemand een melding?",
+        "antwoord": "Niets: alleen `percentage` van Daan is nieuw. Er komt geen melding, dus niemand merkt het."
+      },
+      {
+        "vraag": "Wat kun je afspreken zodat dit niet gebeurt?",
+        "antwoord": "Bijvoorbeeld om de beurt werken, of ieder een eigen bestand. Op de volgende pagina zie je wat versiebeheer hiermee doet."
+      }
+    ],
+    "kern": "Een gedeeld bestand is steeds de kopie van wie het laatst opsloeg. Het werk van de anderen verdwijnt zonder dat iemand het merkt."
+  },
+  {
+    "component": "Geschiedenis",
+    "slug": "versies-vastleggen-en-terugdraaien",
+    "titel": "Versies vastleggen en terugdraaien",
+    "stappen": 6,
+    "intro": "Links staat het bestand `punten.py` met wat het programma uitvoert. Rechts staat de **Geschiedenis**: elke versie die je vastlegt, met een boodschap. Een vastgelegde versie heet een commit. Ga met **Volgende** door de zes stappen.",
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar stap 1 en stap 3. Waarom staat er na het vastleggen een boodschap bij de versie?",
+        "antwoord": "De boodschap zegt wat er in die versie werkt, bijvoorbeeld \"Gemiddelde toegevoegd\". Over een week weet je dan nog welke versie je zoekt."
+      },
+      {
+        "vraag": "In stap 4 is er een versie vastgelegd waarvan de uitvoer niet meer klopt. Wat zie je onder de code?",
+        "antwoord": "De uitvoer is 13 in plaats van 10 (en 4,33 in plaats van 3,33). De regel `som = som + p + 1` telt bij elk cijfer een punt extra op."
+      },
+      {
+        "vraag": "Ga naar stap 5. Hoe vind je terug wat er in die versie veranderde?",
+        "antwoord": "Je klikt de laatste versie aan en ziet alleen de verschillen: de regel `som = som + p` is vervangen door `som = som + p + 1`."
+      },
+      {
+        "vraag": "Ga naar stap 6. Is de foute versie nu uit de geschiedenis verdwenen?",
+        "antwoord": "Nee. Terugdraaien is zelf een nieuwe versie (d4c6). De geschiedenis blijft bestaan en krijgt er een versie bij, en de uitvoer is weer 10."
+      }
+    ],
+    "kern": "Met versiebeheer leg je elke werkende versie vast met een boodschap. Gaat er iets mis, dan zie je wat er veranderde en draai je terug zonder iets kwijt te raken."
+  }
+]

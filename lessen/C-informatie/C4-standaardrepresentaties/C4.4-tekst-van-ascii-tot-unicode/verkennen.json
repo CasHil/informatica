@@ -1,0 +1,87 @@
+[
+  {
+    "component": "Tekenbalk",
+    "slug": "hoeveel-bits-voor-een-toetsenbord",
+    "titel": "Hoeveel bits heb je nodig voor alle tekens?",
+    "intro": "Elk vakje is één teken van een toetsenbord. Klik op **Volgende**: er komt steeds een groep tekens bij. Rechts staat hoeveel tekens het er nu zijn en hoeveel bits je dan nodig hebt om ze allemaal een eigen code te geven. De lijnen links laten zien waar 32, 64 en 128 vakjes zijn.",
+    "opdrachten": [
+      { "vraag": "Klik na de kleine letters. Hoeveel tekens zijn het, en hoeveel bits heb je nodig?", "antwoord": "26 tekens en 5 bits. Met 4 bits maak je maar 16 codes, met 5 bits 32. Dat is genoeg." },
+      { "vraag": "Klik door tot de hoofdletters en de cijfers erbij zijn. Wat gebeurt er met het aantal bits?", "antwoord": "Na de hoofdletters zijn er 52 tekens: 6 bits. Na de cijfers zijn het er 62 en blijft het 6 bits, want 6 bits geeft 64 codes." },
+      { "vraag": "Klik naar het einde. Hoeveel tekens zijn het, en hoeveel bits?", "antwoord": "128 tekens, 7 bits. Dat is precies 2 tot de macht 7. Dit zijn de tekens van ASCII." },
+      { "vraag": "Na de leestekens zijn het 95 tekens, en met de stuurcodes erbij 128. Hoeveel bits heb je steeds nodig?", "antwoord": "Beide keren 7. 95 is meer dan 64, dus 6 bits is te weinig." }
+    ],
+    "kern": "Hoe meer tekens je een eigen code wilt geven, hoe meer bits je nodig hebt. Voor alle 128 tekens van een toetsenbord (ASCII) heb je 7 bits nodig."
+  },
+  {
+    "component": "Tekstbytes",
+    "slug": "tekst-omzetten-naar-bytes",
+    "titel": "Tekst omzetten naar bytes",
+    "intro": "Elk teken heeft een nummer in de ASCII-tabel. Klik op **Volgende**: bij elke stap wordt één teken omgezet naar zijn nummer, naar dat nummer in acht bits en naar hexadecimaal. Aan het eind staat de hele tekst als rij bytes.",
+    "stappenMax": 6,
+    "instellingen": {
+      "tekst": { "label": "De tekst", "uitleg": "Kies een tekst.", "opties": ["Hoi", "Ja!", "ABC", "abc", "12", "Hallo"] }
+    },
+    "opdrachten": [
+      { "vraag": "Zet Hoi om. Welke nummers krijgen de drie letters, en wat is de hele tekst in hex?", "antwoord": "H is 72, o is 111 en i is 105. In hex: 48 6F 69, samen 3 bytes voor 3 tekens." },
+      { "vraag": "Vergelijk **ABC** en **abc**. Welk verschil zie je in de bits?", "antwoord": "A is 65 (01000001) en a is 97 (01100001). Alleen één bit verschilt: het nummer van een kleine letter is steeds 32 hoger dan dat van de hoofdletter." },
+      { "vraag": "Kies **12**. Zijn de nummers van de tekens 1 en 2 gelijk aan 1 en 2?", "antwoord": "Nee. Het teken 1 heeft nummer 49 en het teken 2 nummer 50. Het teken 1 is niet hetzelfde als het getal 1." },
+      { "vraag": "Hoeveel bytes heeft de tekst Hallo?", "antwoord": "5 bytes: elk ASCII-teken is precies 1 byte." }
+    ],
+    "kern": "Een tekst is een rij nummers, één per teken, en elk nummer past in één byte. De computer bewaart dus bytes, geen letters."
+  },
+  {
+    "component": "Codetabellen",
+    "slug": "dezelfde-byte-drie-tabellen",
+    "titel": "Dezelfde byte, drie tabellen",
+    "intro": "Je ziet één byte: 11101001, oftewel E9 of 233. Klik op **Volgende**: dezelfde byte wordt gelezen met drie oude codetabellen, een westerse, een Cyrillische en een Griekse.",
+    "opdrachten": [
+      { "vraag": "Klik door. Welk teken krijg je bij elke tabel?", "antwoord": "Westers: é. Cyrillisch: щ. Grieks: ι. Dezelfde byte, drie verschillende tekens." },
+      { "vraag": "Je krijgt een bestand met alleen de byte E9. Kun je zeggen welk teken het is?", "antwoord": "Nee. Je moet weten welke tabel de schrijver gebruikte. Zonder afspraak weet je het niet." },
+      { "vraag": "Waarom is het handig dat er één tabel (Unicode) is voor alle tekens van alle talen?", "antwoord": "Dan is er geen afspraak meer nodig over welke tabel je gebruikt: elk teken heeft één eigen nummer, in elke taal." }
+    ],
+    "kern": "Een byte is maar een nummer. Welk teken erbij hoort, hangt af van de afspraak (de tabel) tussen schrijver en lezer."
+  },
+  {
+    "component": "Utf8Bytes",
+    "slug": "utf8-een-tot-vier-bytes",
+    "titel": "UTF-8: 1 tot 4 bytes per teken",
+    "intro": "In Unicode heeft elk teken een nummer, het code point. UTF-8 zet dat nummer om in 1 tot en met 4 bytes. Klik op **Volgende** om een teken toe te voegen. De onderstreepte bits aan het begin van elke byte zijn vaste bits. De rest zijn de bits van het nummer zelf.",
+    "stappenMax": 5,
+    "instellingen": {
+      "tekens": { "label": "De tekens", "uitleg": "Typ losse tekens, gescheiden door komma's (hoogstens 5), zoals ß, ñ of 中.", "max": 5 }
+    },
+    "opdrachten": [
+      { "vraag": "Kijk naar de vier standaardtekens. Hoeveel bytes heeft elk?", "antwoord": "A heeft 1 byte, é heeft 2 bytes, € heeft 3 bytes en 😀 heeft 4 bytes." },
+      { "vraag": "Kijk naar het begin van de eerste byte van A en van é. Waaraan zie je hoeveel bytes er bij één teken horen?", "antwoord": "A begint met 0: een teken van één byte. é begint met 110: een teken van twee bytes. De volgende bytes beginnen met 10. Zo weet de lezer hoever het teken loopt." },
+      { "vraag": "Vergelijk de code points van A en é. Wat zie je aan de bytes van A, en wat betekent dat voor oude ASCII-bestanden?", "antwoord": "A is U+0041 en heeft precies dezelfde byte als in ASCII: 01000001. Een ASCII-bestand is dus ook een geldig UTF-8-bestand." },
+      { "vraag": "Probeer de tekens **ß, 中**. Voorspel eerst het aantal bytes per teken.", "antwoord": "ß heeft 2 bytes (U+00DF), 中 heeft 3 bytes (U+4E2D). Hoe groter het code point, hoe meer bytes." }
+    ],
+    "kern": "UTF-8 bewaart veelgebruikte tekens in weinig bytes en zeldzame tekens in meer. De vaste beginbits van elke byte laten zien waar een teken begint en eindigt."
+  },
+  {
+    "component": "CodeSpoor",
+    "dia": 15,
+    "slug": "tekens-tellen-bytes-tellen",
+    "titel": "Tekens tellen is niet bytes tellen",
+    "intro": "Een kort programma zet de tekst Zoë om in bytes met UTF-8 en telt daarna op twee manieren. Klik op **Volgende** en kijk wat elke regel doet en waar de getallen verschillen.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: geeft `len(tekst)` hetzelfde getal als `len(opslag)`? Klik daarna door.", "antwoord": "Nee. `len(tekst)` is 3 (drie tekens) en `len(opslag)` is 4 (vier bytes)." },
+      { "vraag": "Waar zit het extra byte in `opslag`?", "antwoord": "In de ë: die is in UTF-8 twee bytes, C3 en AB. Z en o zijn elk 1 byte." },
+      { "vraag": "Een bestand wordt in bytes opgeslagen. Hoeveel bytes neemt de tekst Zoë dus in beslag?", "antwoord": "4 bytes, niet 3." }
+    ],
+    "kern": "Het aantal tekens van een tekst is niet het aantal bytes. Tekens buiten ASCII, zoals ë, hebben in UTF-8 meer dan één byte."
+  },
+  {
+    "component": "VerkeerdLezen",
+    "slug": "verkeerd-lezen-van-een-bestand",
+    "titel": "Wat gaat er mis bij de verkeerde afspraak?",
+    "intro": "Het bestand gasten.txt bevat vier bytes, geschreven met UTF-8. Klik op **Volgende**: het bestand wordt drie keer gelezen, met drie verschillende afspraken (`encoding`). Kijk wat er op het scherm komt.",
+    "opdrachten": [
+      { "vraag": "Wat staat er als je leest met `encoding=\"utf-8\"`?", "antwoord": "Zoë. Lezer en schrijver gebruiken dezelfde afspraak, dus het klopt." },
+      { "vraag": "Wat staat er met `encoding=\"latin-1\"`, en wat is er misgegaan?", "antwoord": "ZoÃ«. De twee bytes van de ë (C3 en AB) worden gelezen als twee losse tekens." },
+      { "vraag": "En met `encoding=\"ascii\"`?", "antwoord": "Een foutmelding (UnicodeDecodeError). De byte C3 bestaat niet in ASCII, want ASCII gebruikt maar 7 bits." },
+      { "vraag": "Waarom schrijf je bij het openen van een bestand `encoding=\"utf-8\"`?", "antwoord": "Zodat de lezer dezelfde afspraak gebruikt als de schrijver. Anders krijg je rommel of een fout." }
+    ],
+    "kern": "Een bestand bevat alleen bytes. Je leest het goed als je dezelfde afspraak (encoding) gebruikt als degene die het schreef."
+  }
+]

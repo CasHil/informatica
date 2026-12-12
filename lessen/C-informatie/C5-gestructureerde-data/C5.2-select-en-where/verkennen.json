@@ -1,0 +1,70 @@
+[
+  {
+    "component": "TabelSpoor",
+    "dia": 6,
+    "slug": "select-en-from",
+    "titel": "SELECT kiest de kolommen, FROM de tabel",
+    "intro": "Onder de tabel staat een zoekopdracht van twee regels. Klik op **Volgende**: bij elke stap licht een regel op en zie je wat die regel in de tabel kiest.",
+    "opdrachten": [
+      { "vraag": "Klik één keer. Wat doet `FROM leerlingen`?", "antwoord": "Het kiest de tabel waaruit de gegevens komen. Alle rijen doen mee." },
+      { "vraag": "Klik nog een keer. Welke kolommen kiest `SELECT voornaam, klas`?", "antwoord": "De kolommen voornaam en klas. De andere kolommen worden grijs." },
+      { "vraag": "Klik nog een keer: `SELECT *`. Wat betekent de ster?", "antwoord": "Alle kolommen. Je ziet dan alle vier de kolommen van de tabel." }
+    ],
+    "kern": "FROM zegt uit welke tabel je gegevens haalt en SELECT zegt welke kolommen je wilt zien."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 8,
+    "slug": "where-kiest-de-rijen",
+    "titel": "WHERE kiest de rijen",
+    "intro": "Dezelfde tabel, nu met een voorwaarde. Klik op **Volgende**: de database controleert elke rij, houdt de rijen over die aan de voorwaarde voldoen en laat het resultaat zien.",
+    "opdrachten": [
+      { "vraag": "Klik twee keer. Welke rijen blijven over bij `WHERE woonplaats = 'Zeist'`?", "antwoord": "De rijen van Sam, Milan en Fenna: zij wonen in Zeist." },
+      { "vraag": "Klik naar het einde. Hoeveel rijen en kolommen heeft het resultaat?", "antwoord": "3 rijen en 2 kolommen: voornaam en klas." },
+      { "vraag": "WHERE kijkt naar woonplaats. Staat woonplaats in het resultaat?", "antwoord": "Nee. Je mag in WHERE een kolom gebruiken die je niet met SELECT laat zien." },
+      { "vraag": "Waarom staat 'Zeist' tussen enkele aanhalingstekens?", "antwoord": "Het is tekst. Tekst zet je tussen enkele aanhalingstekens, getallen niet." }
+    ],
+    "kern": "WHERE kiest de rijen: alleen de rijen waarvoor de voorwaarde klopt blijven over. SELECT kiest daarna welke kolommen je ziet."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 10,
+    "slug": "voorwaarden-vergelijken",
+    "titel": "Een voorwaarde vergelijkt met een waarde",
+    "intro": "Je ziet de tabel cijfers (drie kolommen, in drie blokken). Elke stap heeft een andere voorwaarde. De gele rijen voldoen eraan. Klik op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Bij `WHERE cijfer < 5.5`: hoeveel rijen en welke cijfer_id's lichten op?", "antwoord": "4 rijen: cijfer_id 7, 12, 17 en 24, met de cijfers 4.5, 5.0, 4.0 en 5.0." },
+      { "vraag": "Klik naar `WHERE cijfer >= 8`. Hoeveel rijen zijn dat?", "antwoord": "8 rijen. Het gaat om 8 of hoger, dus een 8.0 telt mee." },
+      { "vraag": "Klik naar `WHERE vak_id <> 1`. Wat betekent `<>`, en hoeveel rijen blijven over?", "antwoord": "Het betekent: is niet gelijk aan. 14 rijen: alle rijen die niet bij vak 1 horen." },
+      { "vraag": "Waarom staat 5.5 zonder en 'Zeist' met aanhalingstekens?", "antwoord": "Een getal heeft geen aanhalingstekens, tekst wel. En een decimaalteken is een punt, geen komma." }
+    ],
+    "kern": "In een voorwaarde vergelijk je een kolom met een waarde: `=`, `<`, `<=`, `>`, `>=` of `<>`. Tekst zet je tussen enkele aanhalingstekens en getallen niet."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 11,
+    "slug": "and-twee-voorwaarden",
+    "titel": "AND eist dat beide voorwaarden kloppen",
+    "intro": "Je zoekt de voornamen van leerlingen met meer dan één eis. Klik op **Volgende**: eerst één voorwaarde, dan AND met een tweede voorwaarde.",
+    "opdrachten": [
+      { "vraag": "Klik één keer. Wie wonen er in Zeist?", "antwoord": "Sam, Milan en Fenna." },
+      { "vraag": "Klik naar het einde. Welke voornamen blijven over met `AND klas = '4H'`? Wie valt af, en waarom?", "antwoord": "Sam en Milan. Fenna valt af: zij zit in 4V, en AND eist dat allebei de voorwaarden kloppen." },
+      { "vraag": "Wat gebeurt er met het aantal rijen als je een voorwaarde met AND toevoegt?", "antwoord": "Het wordt kleiner of blijft gelijk, nooit groter. Elke rij moet aan meer eisen voldoen." }
+    ],
+    "kern": "Met AND moet een rij aan beide voorwaarden voldoen. Hoe meer voorwaarden met AND, hoe minder rijen overblijven."
+  },
+  {
+    "component": "TabelSpoor",
+    "dia": 13,
+    "slug": "van-vraag-naar-zoekopdracht",
+    "titel": "Van vraag naar zoekopdracht",
+    "intro": "De vraag: geef cijfer_id en cijfer van Informatica (vak_id 3), 8 of hoger. Klik op **Volgende**: je bouwt de zoekopdracht stap voor stap, in een andere volgorde dan je hem schrijft.",
+    "opdrachten": [
+      { "vraag": "Klik twee keer. Hoeveel rijen blijven over bij `WHERE vak_id = 3`?", "antwoord": "8 rijen: alle cijfers voor Informatica." },
+      { "vraag": "Klik nog een keer. Hoeveel rijen blijven over na `AND cijfer >= 8`?", "antwoord": "3 rijen: cijfer_id 3 (8.0), 11 (9.5) en 23 (8.5)." },
+      { "vraag": "In welke volgorde bedenk je de zoekopdracht, en in welke volgorde schrijf je hem?", "antwoord": "Je denkt: eerst FROM (welke tabel), dan WHERE (welke rijen), dan SELECT (welke kolommen). Je schrijft SELECT als eerste." },
+      { "vraag": "Waarom staat er `vak_id = 3` en niet het woord Informatica?", "antwoord": "In cijfers staat alleen het nummer. De naam staat in de tabel vakken." }
+    ],
+    "kern": "Denk bij een vraag eerst aan de tabel (FROM), dan aan de rijen (WHERE) en dan aan de kolommen (SELECT). Schrijf het daarna op in de vaste volgorde SELECT, FROM, WHERE."
+  }
+]
