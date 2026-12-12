@@ -64,7 +64,8 @@ const { chromium } = require('playwright-chromium')
 const browser = await chromium.launch()
 let problemen = 0
 for (const v of paginas) {
-  const pg = await browser.newPage({ viewport: { width: 1100, height: 900 } })
+  // --stil: prefers-reduced-motion, so animations jump to their end state (handy for 3D screenshots).
+  const pg = await browser.newPage({ viewport: { width: 1100, height: 900 }, reducedMotion: process.argv.includes('--stil') ? 'reduce' : 'no-preference' })
   const fouten = []
   pg.on('console', (m) => { if (['error', 'warning'].includes(m.type())) fouten.push(m.text().slice(0, 300)) })
   pg.on('pageerror', (e) => fouten.push(`pageerror: ${e.message.slice(0, 300)}`))

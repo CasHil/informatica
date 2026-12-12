@@ -44,6 +44,36 @@
     "kern": "Eenvoudige regels kunnen een complexe uitkomst geven. Wat er na 100 generaties gebeurt, zie je pas als je de simulatie draait."
   },
   {
+    "component": "LifeTijd3D",
+    "slug": "game-of-life-door-de-tijd",
+    "stappen": 3,
+    "titel": "Game of Life met de tijd als hoogte",
+    "intro": "Hier staat elke generatie als een laagje blokjes op de vorige: de oudste onderop, de nieuwste bovenop in het geel. Zo wordt een patroon een vorm in de ruimte. Ga met **Volgende** langs een knipperlicht, een zweefvliegtuig, een blok en de R-pentomino. Sleep om de stapel te draaien. In het kleine rooster klik je zelf cellen aan of uit, en de stapel groeit opnieuw.",
+    "opdrachten": [
+      {
+        "vraag": "Bekijk de stapel van het knipperlicht van opzij. Na hoeveel generaties is een laag weer hetzelfde als een eerdere laag?",
+        "antwoord": "Na 2 generaties: liggend, staand, liggend, staand. De zuil herhaalt zich om de laag."
+      },
+      {
+        "vraag": "Waarom helt de stapel van het zweefvliegtuig, en hoe schuin?",
+        "antwoord": "Na 4 generaties heeft het zweefvliegtuig weer dezelfde vorm, maar één hokje schuin verder (één rij omlaag en één kolom opzij). Elke 4 lagen schuift de vorm dus één hokje: een schuine trap."
+      },
+      {
+        "vraag": "Wat gebeurt er met het zweefvliegtuig als hij de rand haalt?",
+        "antwoord": "Hij loopt vast: buiten de rand zijn alle cellen dood, dus hij kan niet verder schuiven. Hij verandert in een blok dat blijft staan; de trap gaat over in een rechte zuil."
+      },
+      {
+        "vraag": "Klik op **Leeg** en zet drie cellen schuin naast elkaar (zoals een diagonaal). Voorspel eerst: hoe ziet de stapel eruit?",
+        "antwoord": "De twee buitenste cellen hebben maar één buur en sterven. De middelste heeft er twee en blijft leven. Daarna heeft die nog maar 0 buren, dus de stapel is na twee lagen weg."
+      },
+      {
+        "vraag": "Bij de R-pentomino groeit de stapel alle kanten op. Kun je zonder te rekenen voorspellen hoe generatie 20 eruitziet?",
+        "antwoord": "Nee. De regels zijn simpel, maar het gedrag niet. De enige manier om het te weten is generatie voor generatie uitrekenen: daarom simuleren we."
+      }
+    ],
+    "kern": "Met de tijd als derde richting zie je gedrag in één oogopslag: een zuil herhaalt, een rechte zuil staat stil, een schuine trap beweegt. Simpele regels kunnen toch gedrag geven dat je alleen door uitrekenen kunt kennen."
+  },
+  {
     "component": "BurenTeller",
     "slug": "buren-tellen",
     "titel": "Buren tellen en de nieuwe generatie",
