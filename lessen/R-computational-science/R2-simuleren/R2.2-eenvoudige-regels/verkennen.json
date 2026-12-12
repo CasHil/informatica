@@ -59,8 +59,8 @@
         "antwoord": "Na 4 generaties heeft het zweefvliegtuig weer dezelfde vorm, maar één hokje schuin verder (één rij omlaag en één kolom opzij). Elke 4 lagen schuift de vorm dus één hokje: een schuine trap."
       },
       {
-        "vraag": "Wat gebeurt er met het zweefvliegtuig als hij de rand haalt?",
-        "antwoord": "Hij loopt vast: buiten de rand zijn alle cellen dood, dus hij kan niet verder schuiven. Hij verandert in een blok dat blijft staan; de trap gaat over in een rechte zuil."
+        "vraag": "Wat gebeurt er met het zweefvliegtuig als hij de hoek haalt?",
+        "antwoord": "Hij loopt vast: buiten de rand zijn alle cellen dood, dus hij kan niet verder schuiven. Rond generatie 23 wordt hij een blok van 2 bij 2 dat blijft staan; de schuine trap gaat over in een rechte zuil."
       },
       {
         "vraag": "Klik op **Leeg** en zet drie cellen schuin naast elkaar (zoals een diagonaal). Voorspel eerst: hoe ziet de stapel eruit?",

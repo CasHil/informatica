@@ -18,11 +18,11 @@ const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(3, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 
 const N = 14
-const G = 24
+const G = 30
 interface Patroon { naam: string; cellen: [number, number][]; tekst: string }
 const PATRONEN: Patroon[] = [
   { naam: 'knipperlicht', cellen: [[6, 5], [6, 6], [6, 7]], tekst: 'Een knipperlicht wisselt tussen liggend en staand. Elke laag is een generatie, de oudste onderop. De stapel wordt een zuil die steeds hetzelfde herhaalt.' },
-  { naam: 'zweefvliegtuig', cellen: [[1, 2], [2, 3], [3, 1], [3, 2], [3, 3]], tekst: 'Het zweefvliegtuig heeft na 4 generaties weer dezelfde vorm, één hokje schuin verder. Daarom helt de stapel: een schuine trap. Bij de rand loopt hij vast.' },
+  { naam: 'zweefvliegtuig', cellen: [[6, 7], [7, 8], [8, 6], [8, 7], [8, 8]], tekst: 'Het zweefvliegtuig heeft na 4 generaties weer dezelfde vorm, één hokje schuin verder. Daarom helt de stapel: een schuine trap. In de hoek loopt hij vast en wordt hij een blok.' },
   { naam: 'blok', cellen: [[6, 6], [6, 7], [7, 6], [7, 7]], tekst: 'Een blok verandert nooit: elke levende cel heeft precies 3 buren en geen dode cel heeft er 3. De stapel is een rechte zuil.' },
   { naam: 'R-pentomino', cellen: [[5, 7], [5, 8], [6, 6], [6, 7], [7, 7]], tekst: 'Vijf cellen, en toch groeit er een chaos die alle kanten op gaat. Wat er gebeurt, weet je pas als je het uitrekent.' },
 ]
@@ -80,7 +80,7 @@ const opnieuw = () => { groeiStart = performance.now(); zichtbaar.value = 1 }
 const BREED = 520
 const HOOG = 400
 const doek = ref<HTMLDivElement>()
-const L = 0.34 // layer height
+const L = 0.28 // layer height
 const tijdLabels = ref([{ x: 0, y: 0, t: 'generatie 0' }, { x: 0, y: 0, t: 'nu' }])
 
 let renderer: THREE.WebGLRenderer | undefined
