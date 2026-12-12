@@ -119,7 +119,7 @@ const koppen = computed(() => [
 .zf-wens b { font-weight: 900; }
 .zf-wens.is-eerst { background: var(--c-forest); color: var(--c-cream); }
 .zf-wens.is-later { background: transparent; box-shadow: inset 0 0 0 2px var(--c-moss); }
-.zf-wens.is-weg { background: transparent; color: #625f55; box-shadow: inset 0 0 0 2px #625f55; text-decoration: line-through; }
+.zf-wens.is-weg { background: transparent; color: #5f5d84; box-shadow: inset 0 0 0 2px #5f5d84; text-decoration: line-through; }
 .slidev-layout p.zf-zeg {
   font-size: 22px;
   line-height: 1.3;

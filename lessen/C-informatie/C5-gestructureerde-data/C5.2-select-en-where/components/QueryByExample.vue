@@ -152,17 +152,17 @@ const wis = () => { toon.value = alle(); crit.value = Object.fromEntries(kolomme
 .slidev-layout table.qbe-tabel thead th { background: var(--c-cream); font-size: 15px; }
 .slidev-layout table.qbe-tabel th.qbe-kop { font-size: 13px; font-weight: 700; color: var(--c-moss); text-align: left; padding-left: 0; }
 .slidev-layout table.qbe-tabel td.qbe-kop { padding: 0 4px 0 0; border: 0; }
-.slidev-layout table.qbe-tabel tr.qbe-vorm td { background: #EDE5D0; text-align: center; }
+.slidev-layout table.qbe-tabel tr.qbe-vorm td { background: #F3EDDD; text-align: center; }
 .slidev-layout table.qbe-tabel td.is-getal { text-align: right; }
 .slidev-layout table.qbe-tabel th.is-uit,
-.slidev-layout table.qbe-tabel td.is-uit { color: #625F55; font-weight: 400; border-bottom: 1px dashed #625F55; }
+.slidev-layout table.qbe-tabel td.is-uit { color: #5F5D84; font-weight: 400; border-bottom: 1px dashed #5F5D84; }
 .slidev-layout table.qbe-tabel tbody tr:not(.is-weg) td:not(.qbe-kop):not(.is-uit) { background: var(--c-sunflower); font-weight: 700; }
-.slidev-layout table.qbe-tabel tbody tr.is-weg td { color: #625F55; text-decoration: line-through; border-bottom: 1px dashed #625F55; }
+.slidev-layout table.qbe-tabel tbody tr.is-weg td { color: #5F5D84; text-decoration: line-through; border-bottom: 1px dashed #5F5D84; }
 .qbe-vak { width: 6.2em; font-family: var(--f-mono); font-size: 15px; padding: 2px 6px; border: 1.5px solid var(--c-forest); border-radius: 4px; background: var(--c-cream); color: var(--c-ink); }
 .qbe-tabel input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--c-forest); }
 .qbe-rechts { flex: 1 1 230px; min-width: 0; }
 .slidev-layout p.qbe-label { font-size: 14px; font-weight: 700; color: var(--c-moss); margin: 0 0 4px; }
-.qbe-sql { font-family: var(--f-mono); font-size: 17px; line-height: 1.45; background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 10px; }
+.qbe-sql { font-family: var(--f-mono); font-size: 17px; line-height: 1.45; background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 10px; }
 .qbe-regel { white-space: pre; overflow-wrap: anywhere; }
 .slidev-layout p.qbe-aantal { font-size: 16px; margin: 8px 0 6px; color: var(--c-forest); }
 .slidev-layout p.qbe-zeg { font-size: 16px; margin: 10px 0 0; line-height: 1.3; min-height: 3.6em; }

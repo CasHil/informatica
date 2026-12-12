@@ -2,7 +2,7 @@
 /**
  * De schakeling "meerderheid van drie": de uitgang is 1 als minstens twee van de drie ingangen 1 zijn.
  * Elke klik zet de ingangen op de volgende combinatie van de waarheidstabel (000 tot en met 111) en
- * kleurt elke draad met zijn waarde (geel is 1, lichtgroen is 0). Klik 0 toont de schakeling met alles 0
+ * kleurt elke draad met zijn waarde (geel is 1, lichtpaars is 0). Klik 0 toont de schakeling met alles 0
  * en een lege tabel. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 8` op de slide.
  * Poorten: drie AND, twee OR (vijf poorten, drie lagen).
  */
@@ -83,7 +83,7 @@ const tabel = Array.from({ length: 8 }, (_, i) => {
 .mh-tabel th, .mh-tabel td { padding: 3px 18px 3px 0 !important; }
 .mh-tabel tr { transition: opacity 0.3s ease, background-color 0.3s ease; }
 .mh-tabel tr.is-nu { background: var(--c-sunflower); }
-.mh-tabel tr.is-weg { color: #625F55; text-decoration: line-through; }
+.mh-tabel tr.is-weg { color: #5F5D84; text-decoration: line-through; }
 @container dia (max-width: 700px) {
   .mh { flex-direction: column; gap: 8px; }
   .mh-svg { width: 100%; height: auto; }

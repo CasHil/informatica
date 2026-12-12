@@ -62,7 +62,7 @@ Klik 2: Daans onthouder, de trapjes. Hij zit er op alle acht precies op: fout 0,
 Ik stop voor klik 3 en vraag op het wisbordje: "Wie voorspelt de vier NIEUWE leerlingen straks het best: N of D?" Iedereen schrijft een letter op en houdt het bordje omhoog. Ik turf op het bord.
 De klas let op de lengte van de streepjes per model. Een leerling legt straks uit waarom Daan verliest.
 Klik 3: vier nieuwe leerlingen (open cirkels), nooit eerder gezien.
-Klik 4: wat zeggen de modellen? De groene streepjes zijn de fout van Noor, de grijze gestippelde die van Daan.
+Klik 4: wat zeggen de modellen? De doorgetrokken streepjes zijn de fout van Noor, de gestippelde die van Daan.
 Klik 5: Noor 0,6, Daan 1,6. Daan wint op de leerlingen die hij kende, verliest op nieuwe leerlingen. Ik laat het even bezinken en vraag: "Waarom?" Twee leerlingen antwoorden: Daan heeft alles onthouden, ook het toeval in elk cijfer.
 -->
 
@@ -108,7 +108,7 @@ Waarom dit ertoe doet: elk systeem dat leert kan zo misgaan, van een foto-herken
   <div v-for="i in 2" :key="'x' + i" style="width: 60px; height: 60px; background: var(--c-sunflower); border-radius: 6px"></div>
 </div>
 
-Groen: trainen, het model leert hiervan.
+Donkerblauw: trainen, het model leert hiervan.
 
 Geel: testen, het model ziet dit nooit tijdens het leren.
 

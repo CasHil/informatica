@@ -107,7 +107,7 @@ const regels = computed(() => {
   animation: tr-in 0.3s ease;
 }
 @keyframes tr-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
-.tr-regel.is-wacht { border-left-color: var(--c-sunflower); background: #EDE5D0; }
+.tr-regel.is-wacht { border-left-color: var(--c-sunflower); background: #F3EDDD; }
 .tr-regel.is-klaar { border-left-color: var(--c-forest); background: var(--c-sage); font-weight: 700; }
 .tr-regel.is-nieuw { box-shadow: 0 0 0 3px var(--c-sunflower); }
 .tr-wacht { font-family: var(--f-sans); font-size: 15px; font-weight: 700; color: var(--c-moss); }

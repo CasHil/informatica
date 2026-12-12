@@ -26,7 +26,7 @@ const klik = computed(() => Math.max(0, $clicks.value ?? 0))
 
 <style>
 .kr { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
-.kr-deel { display: grid; grid-template-columns: 200px 1fr; gap: 10px; font-size: 24px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #EDE5D0; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.kr-deel { display: grid; grid-template-columns: 200px 1fr; gap: 10px; font-size: 24px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .kr-deel.is-zicht { opacity: 1; transform: none; }
 .kr-deel b { color: var(--c-forest); }
 .slidev-layout p.kr-slecht { font-size: 22px; margin: 10px 0 0; opacity: 0; transition: opacity 0.4s; max-width: 760px; }

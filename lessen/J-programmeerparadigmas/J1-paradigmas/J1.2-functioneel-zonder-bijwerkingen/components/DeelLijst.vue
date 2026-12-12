@@ -120,7 +120,7 @@ function veranderd(id: string, i: number) {
   margin-top: 4px;
 }
 .dl-code {
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 14px 8px;
   font-family: var(--f-mono);

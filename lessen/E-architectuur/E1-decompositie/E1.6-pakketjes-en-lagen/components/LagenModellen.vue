@@ -100,10 +100,10 @@ function plekken(m: Model) {
 .lm-kop { height: 32px; font-size: 18px; color: var(--c-ink); }
 .lm-kop b { font-size: 22px; font-weight: 800; color: var(--c-forest); }
 .lm-laag { position: absolute; left: 0; box-sizing: border-box; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 800; transition: box-shadow 300ms ease; }
-.lm-laag.is-toe { background: #f2b705; color: #1b1f1c; }
-.lm-laag.is-tra { background: #b8cfb0; color: #1b1f1c; }
-.lm-laag.is-int { background: #3f6a4b; color: #f5efe0; }
-.lm-laag.is-ver { background: #1e3a2b; color: #f5efe0; }
+.lm-laag.is-toe { background: #f2b705; color: #1f1d52; }
+.lm-laag.is-tra { background: #d6d3e8; color: #1f1d52; }
+.lm-laag.is-int { background: #4a4880; color: #fbf7ec; }
+.lm-laag.is-ver { background: #1f1d52; color: #fbf7ec; }
 .lm-laag.is-nieuw { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 6px #d62828; }
 .slidev-layout p.lm-tekst { margin: 8px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }
 @media (prefers-reduced-motion: reduce) { .lm-kol, .lm-laag { transition: none; } }

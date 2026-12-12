@@ -84,7 +84,7 @@ const tekst = computed(() => {
 .zt-licht { display: flex; align-items: center; gap: 6px; background: var(--c-cream); border-radius: 8px; padding: 4px 8px; }
 .zt-bol { width: 16px; height: 16px; border-radius: 50%; }
 .zt-licht.is-rood .zt-bol { background: #d62828; }
-.zt-licht.is-groen .zt-bol { background: #3f6a4b; }
+.zt-licht.is-groen .zt-bol { background: #1F7A3A; }
 .zt-g { font-family: var(--f-mono); font-size: 18px; font-weight: 700; }
 .zt-uit { font-size: 18px; font-weight: 700; text-align: right; }
 .zt-leeg { font-size: 18px; color: var(--c-moss); }

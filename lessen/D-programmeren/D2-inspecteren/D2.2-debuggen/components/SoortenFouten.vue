@@ -71,26 +71,26 @@ const pin = (fase: number) => KAARTEN.filter((k, i) => k.fase === fase && (stap.
 .sf { width: 100%; max-width: 880px; }
 .sf-tijdlijn { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-bottom: 14px; }
 .sf-fase { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 30px; text-align: center; }
-.sf-fase::before { content: ''; position: absolute; top: 22px; left: 0; right: 0; height: 4px; background: #625f55; }
-.sf-fase.is-nu::before { background: #1e3a2b; }
+.sf-fase::before { content: ''; position: absolute; top: 22px; left: 0; right: 0; height: 4px; background: #5f5d84; }
+.sf-fase.is-nu::before { background: #1f1d52; }
 .sf-pin { position: absolute; top: 0; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 1px 10px; background: #d62828; color: #fffdf6; opacity: 0; white-space: nowrap; transition: opacity 250ms ease; }
 .sf-pin.is-aan { opacity: 1; }
 .sf-naam { font-size: 14px; font-weight: 700; }
 .sf-kaarten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.sf-kaart { min-width: 0; border-radius: 14px; border: 2px solid rgb(27 31 28 / 0.15); padding: 10px 12px; background: transparent; border-style: dashed; border-color: #625f55; color: #625f55; transition: background-color 300ms ease; }
-.sf-kaart:not(.is-aan) .sf-uit { background: #ede5d0; color: #625f55; }
-.sf-kaart:not(.is-aan) .sf-uit .is-melding { color: #625f55; }
-.sf-kaart.is-aan { background: #fffdf6; border-style: solid; border-color: #1e3a2b; }
+.sf-kaart { min-width: 0; border-radius: 14px; border: 2px solid rgb(31 29 82 / 0.15); padding: 10px 12px; background: transparent; border-style: dashed; border-color: #5f5d84; color: #5f5d84; transition: background-color 300ms ease; }
+.sf-kaart:not(.is-aan) .sf-uit { background: #f3eddd; color: #5f5d84; }
+.sf-kaart:not(.is-aan) .sf-uit .is-melding { color: #5f5d84; }
+.sf-kaart.is-aan { background: #fffdf6; border-style: solid; border-color: #1f1d52; }
 .sf-kaart.is-actief { box-shadow: 0 0 0 3px #f2b705; }
 .sf-kaart h4 { margin: 0 0 6px; font-size: 18px; font-weight: 800; }
-.sf-code { display: flex; flex-direction: column; background: rgb(27 31 28 / 0.06); border-radius: 8px; padding: 6px 8px; min-height: 88px; }
+.sf-code { display: flex; flex-direction: column; background: rgb(31 29 82 / 0.06); border-radius: 8px; padding: 6px 8px; min-height: 88px; }
 .sf-code code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; background: none; padding: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
-.sf-uit { margin-top: 6px; background: #1b1f1c; color: #f5efe0; border-radius: 8px; padding: 6px 8px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; display: flex; flex-direction: column; min-height: 72px; overflow-wrap: anywhere; }
+.sf-uit { margin-top: 6px; background: #1f1d52; color: #fbf7ec; border-radius: 8px; padding: 6px 8px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; display: flex; flex-direction: column; min-height: 72px; overflow-wrap: anywhere; }
 .sf-uit .is-melding { color: #ff9d94; }
 .sf-wanneer { margin: 8px 0 2px; font-size: 15px; }
 .sf-wie { margin: 0; font-size: 14px; line-height: 1.3; }
 p.sf-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 5.6em; }
-p.sf-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
+p.sf-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(31 29 82 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (prefers-reduced-motion: reduce) { .sf-kaart, .sf-pin { transition: none; } }
 @media (max-width: 640px) { .sf-kaarten { grid-template-columns: 1fr; } .sf-fase { font-size: 12px; } p.sf-tekst { font-size: 17px; } }
 </style>

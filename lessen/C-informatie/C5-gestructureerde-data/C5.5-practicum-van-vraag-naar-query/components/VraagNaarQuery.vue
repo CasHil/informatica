@@ -62,7 +62,7 @@ const klaar = (s?: number[]) => !!s && k.value > Math.max(...s)
 .vq-vraag { font-size: 28px; font-weight: 700; line-height: 1.25; margin-top: 4px; min-height: 36px; }
 .vq-vraag .vq-klaar { color: var(--c-moss); }
 .vq-aan { background: var(--c-sunflower); border-radius: 4px; padding: 0 4px; margin: 0 -4px; }
-.slidev-layout pre.vq-code { margin: 20px 0 0; font-family: var(--f-mono); font-size: 20px; line-height: 1.45; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; white-space: pre; overflow: hidden; color: var(--c-ink); }
+.slidev-layout pre.vq-code { margin: 20px 0 0; font-family: var(--f-mono); font-size: 20px; line-height: 1.45; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; white-space: pre; overflow: hidden; color: var(--c-ink); }
 .vq-code .vq-klaar { color: var(--c-moss); }
 .vq-code .vq-weg { visibility: hidden; }
 .vq-code .vq-weg::after { content: ' '; }

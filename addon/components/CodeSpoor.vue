@@ -176,7 +176,7 @@ function toon(w: string | number | boolean | null | undefined) {
   font-family: var(--f-mono);
   font-size: min(19px, max(14px, calc((var(--paneel) - 28px) / (0.62 * var(--n) + 2.2))));
   line-height: 1.5;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 12px 0;
 }

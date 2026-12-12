@@ -31,7 +31,7 @@ const alleen = [['Verantwoording van keuzes', 20], ['Effecten verklaren', 15], [
 .bo-kolom:nth-child(2) { opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .bo-kolom.is-zicht { opacity: 1 !important; transform: none !important; }
 .bo-kop { display: block; font-size: 22px; color: var(--c-forest); margin-bottom: 8px; }
-.bo-rij { display: flex; justify-content: space-between; font-size: 22px; padding: 9px 14px; margin-bottom: 8px; background: #EDE5D0; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.bo-rij { display: flex; justify-content: space-between; font-size: 22px; padding: 9px 14px; margin-bottom: 8px; background: #F3EDDD; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
 .bo-rij i { font-style: normal; font-weight: 900; }
 @media (prefers-reduced-motion: reduce) { .bo-kolom:nth-child(2) { transition: none; } }
 </style>

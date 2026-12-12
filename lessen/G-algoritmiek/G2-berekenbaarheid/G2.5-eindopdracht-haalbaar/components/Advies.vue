@@ -38,7 +38,7 @@ const regels = [
   min-height: 68px; padding: 6px 14px; margin-top: 6px;
   border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); opacity: 0.55;
 }
-.ad-regel.is-zichtbaar { opacity: 1; background: #EDE5D0; box-shadow: none; }
+.ad-regel.is-zichtbaar { opacity: 1; background: #F3EDDD; box-shadow: none; }
 .ad-regel.is-nieuw { background: var(--c-sunflower); }
 .ad-nr { font-size: 28px; font-weight: 900; color: var(--c-forest); }
 .ad-naam { font-size: 22px; font-weight: 900; color: var(--c-forest); }

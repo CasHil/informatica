@@ -80,7 +80,7 @@ onMounted(() => {
   const camera = new THREE.PerspectiveCamera(30, BREED.value / HOOG.value, 0.1, 100)
   camera.position.set(0, 0.6, 11)
   camera.lookAt(0, 0, 0)
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x3f6a4b, 1.3))
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x4a4880, 1.3))
   const zon = new THREE.DirectionalLight(0xffffff, 1.8)
   zon.position.set(3, 5, 8)
   scene.add(zon)
@@ -104,7 +104,7 @@ onMounted(() => {
   }
   const pcbGeo = new THREE.ExtrudeGeometry(vorm, { depth: 0.12, bevelEnabled: false })
   pcbGeo.translate(0, 0, -0.06)
-  bord.add(new THREE.Mesh(pcbGeo, mat(0x1b1f1c, { roughness: 0.6 })))
+  bord.add(new THREE.Mesh(pcbGeo, mat(0x1f1d52, { roughness: 0.6 })))
 
   // Gold edge connector: three big pads (0, 1, 2), 3V and GND, plus the fine strips between.
   const goud = mat(0xf2b705, { metalness: 0.85, roughness: 0.3 })
@@ -118,7 +118,7 @@ onMounted(() => {
       if (kant < 0) ring.rotation.y = Math.PI
       bord.add(ring)
     }
-    const label = new THREE.Mesh(new THREE.PlaneGeometry(0.56, 0.24), new THREE.MeshBasicMaterial({ map: textuur((g, b, h) => { g.fillStyle = '#F5EFE0'; g.font = '800 150px Nunito, system-ui'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(naam, b / 2, h / 2) }, 256, 128), transparent: true }))
+    const label = new THREE.Mesh(new THREE.PlaneGeometry(0.56, 0.24), new THREE.MeshBasicMaterial({ map: textuur((g, b, h) => { g.fillStyle = '#FBF7EC'; g.font = '800 150px Figtree, system-ui'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(naam, b / 2, h / 2) }, 256, 128), transparent: true }))
     label.position.set(x, -1.12, 0.065)
     bord.add(label)
   }
@@ -148,7 +148,7 @@ onMounted(() => {
     kap.rotation.x = Math.PI / 2
     kap.position.set(x, 0.35, 0.22)
     bord.add(kap)
-    const l = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 0.35), new THREE.MeshBasicMaterial({ map: textuur((g, b, h) => { g.fillStyle = '#F5EFE0'; g.font = '900 200px Nunito, system-ui'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(letter, b / 2, h / 2) }), transparent: true }))
+    const l = new THREE.Mesh(new THREE.PlaneGeometry(0.35, 0.35), new THREE.MeshBasicMaterial({ map: textuur((g, b, h) => { g.fillStyle = '#FBF7EC'; g.font = '900 200px Figtree, system-ui'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(letter, b / 2, h / 2) }), transparent: true }))
     l.position.set(x, 0.9, 0.065)
     bord.add(l)
   }
@@ -169,11 +169,11 @@ onMounted(() => {
   speaker.position.set(1.75, 0.95, -0.12)
   bord.add(speaker)
   bord.add(plaats(chip(0.6, 0.3, 0xc9d3c4), 0, 1.85, -0.1))
-  bord.add(plaats(chip(0.5, 0.3, 0xf5efe0), -1.6, 1.5, -0.1))
-  for (let i = 0; i < 6; i++) bord.add(plaats(chip(0.14, 0.08, 0x3f6a4b), -0.4 + i * 0.22, -0.65, -0.1))
+  bord.add(plaats(chip(0.5, 0.3, 0xfbf7ec), -1.6, 1.5, -0.1))
+  for (let i = 0; i < 6; i++) bord.add(plaats(chip(0.14, 0.08, 0x4a4880), -0.4 + i * 0.22, -0.65, -0.1))
 
   // Gravity arrow in tilt mode (world space, always straight down).
-  const pijl = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(3.6, 1.2, 0), 1.6, 0x3f6a4b, 0.35, 0.22)
+  const pijl = new THREE.ArrowHelper(new THREE.Vector3(0, -1, 0), new THREE.Vector3(3.6, 1.2, 0), 1.6, 0x4a4880, 0.35, 0.22)
   pijl.visible = false
   scene.add(pijl)
 
@@ -339,7 +339,7 @@ onBeforeUnmount(() => {
 .mb3-doek.is-kantel canvas { cursor: grab; touch-action: none; }
 .mb3-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; color: var(--c-moss); }
 .mb3-label { position: absolute; transform: translate(-50%, -140%); background: var(--c-forest); color: var(--c-cream); font-size: 16px; font-weight: 700; padding: 2px 10px; border-radius: 999px; pointer-events: none; transition: opacity 0.25s ease; white-space: nowrap; }
-.mb3-meting { position: absolute; left: 18px; top: 18px; background: rgb(245 239 224 / 0.92); border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 230px; box-shadow: 0 0 0 2px var(--c-sage); }
+.mb3-meting { position: absolute; left: 18px; top: 18px; background: rgb(251 247 236 / 0.92); border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 230px; box-shadow: 0 0 0 2px var(--c-sage); }
 .mb3-as { display: grid; grid-template-columns: 82px 60px 1fr; align-items: center; gap: 8px; }
 .mb3-as code { font-family: var(--f-mono); font-size: 16px; }
 .mb3-as b { font-family: var(--f-mono); font-size: 18px; text-align: right; }

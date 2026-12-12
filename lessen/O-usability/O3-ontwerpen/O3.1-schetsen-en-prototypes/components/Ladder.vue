@@ -29,7 +29,7 @@ const treden = [
 
 <style>
 .ld { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.ld-rij { display: grid; grid-template-columns: 250px 1fr 210px; gap: 18px; align-items: center; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #EDE5D0; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; min-height: 62px; }
+.ld-rij { display: grid; grid-template-columns: 250px 1fr 210px; gap: 18px; align-items: center; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; min-height: 62px; }
 .ld-rij.is-aan { opacity: 1; transform: none; }
 .ld-naam { font-size: 22px; color: var(--c-forest); }
 .ld-vraag { font-size: 20px; line-height: 1.2; }

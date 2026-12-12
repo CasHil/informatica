@@ -67,7 +67,7 @@ const zijAutos = computed(() => Array.from({ length: zij.value }, (_, i) => i))
 .sv { display: flex; flex-direction: column; gap: 14px; }
 .sv-weg { display: grid; grid-template-columns: 170px 1fr 110px; align-items: center; gap: 14px; }
 .sv-naam { font-size: 22px; font-weight: 900; color: var(--c-forest); }
-.sv-baan { min-height: 58px; background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.sv-baan { min-height: 58px; background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .sv-smal { background: var(--c-sage); }
 .sv-auto { display: inline-block; width: 40px; height: 28px; border-radius: 8px; }
 .sv-gewoon { background: var(--c-forest); }
@@ -79,7 +79,7 @@ const zijAutos = computed(() => Array.from({ length: zij.value }, (_, i) => i))
 .sv-leg { font-size: 18px; color: var(--c-moss); font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
 .sv-regel { font-size: 24px; line-height: 1.25; color: var(--c-ink); flex: 1; }
 .sv-balans { display: flex; flex-direction: column; gap: 8px; animation: sv-in 0.35s ease both; }
-.sv-rij { display: grid; grid-template-columns: 300px 1fr 130px; gap: 14px; align-items: center; background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 16px; font-size: 22px; }
+.sv-rij { display: grid; grid-template-columns: 300px 1fr 130px; gap: 14px; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 16px; font-size: 22px; }
 .sv-rij b { color: var(--c-forest); }
 .sv-rij i { font-style: normal; font-weight: 900; color: var(--c-moss); text-align: right; }
 .sv-verlies { background: var(--c-sunflower); }

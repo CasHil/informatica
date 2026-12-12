@@ -1,6 +1,6 @@
 # Brief: the course follows the SLO handreiking, nothing more and nothing missing
 
-Casper's decision (12 December 2026): the SLO *Handreiking schoolexamen informatica havo/vwo* (<https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>) is the source of truth for the course and its visualisations. Content beyond it is removed. Concepts the handreiking names for the kernprogramma get lesson material and, where a picture helps, a page on `/vis/`.
+Casper's decision (12 December 2026): the SLO *Handreiking schoolexamen informatica havo/vwo* (<https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>) is the source of truth for the course and its visualisations. Content beyond it is removed. Concepts the handreiking names for the kernprogramma get lesson material and, where a picture helps, a page on `/visualisaties/`.
 
 Read first: `AGENTS.md` (this project: "Read first", "Building a lesson" and "Rules"), `lesmodel.md`, `briefs/verkennen.md` and `briefs/nieuwe-vis.md` (visualisation pages and new components), `briefs/natuurlijk-nederlands.md` and `briefs/taal.md` (Dutch).
 
@@ -28,7 +28,7 @@ The keuzedomeinen (G–R) only have broad eindtermen; leave their scope as it is
 ## How to add a concept
 
 - Prefer extending the closest existing lesson: a slide or two, a step in the lesson plan, a task on the worksheet with its answer. Keep the lesson within its time (see `lesmodel.md`); trim something less central if needed.
-- Add a `/vis/` page when a picture or interaction makes the concept click, following `briefs/nieuwe-vis.md`. A new component should also be used on the slide that teaches the concept.
+- Add a `/visualisaties/` page when a picture or interaction makes the concept click, following `briefs/nieuwe-vis.md`. A new component should also be used on the slide that teaches the concept.
 - A new lesson only when your task says so. Follow "Building a lesson" in `AGENTS.md` and add it to `curriculum.md`.
 - Keep lesson codes as they are now, even when your task mentions a later renumbering: Casper's coordinator renumbers at the end.
 

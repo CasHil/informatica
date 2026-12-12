@@ -8,7 +8,7 @@ Naam: ............................................  Klas: ..............
 
 Dit zijn 24 bits:
 
-`000111100011101000101011`
+`000111110001110101010010`
 
 **a.** Schrijf ze korter op, in een schrift dat je zelf verzint. Je tafelgenoot moet het kunnen terugzetten naar de 24 bits.
 
@@ -71,11 +71,11 @@ Havo maakt van elk onderdeel twee tot drie nummers (a: 1 tot en met 3, b: 1 en 2
 | --- | --- | --- | --- |
 | #FF8000 | | | |
 | #0A141E | | | |
-| #F5EFE0 | | | |
+| #FBF7EC | | | |
 
 **b.** Wat is de code als er van alle drie 0 is? En als er van alle drie 255 is?
 
-**c.** Je wilt een kleur met rood 30, groen 58 en blauw 43 opslaan. Wat is de kleurcode? (Kijk eens naar opdracht 1.)
+**c.** Je wilt een kleur met rood 31, groen 29 en blauw 82 opslaan. Wat is de kleurcode? (Kijk eens naar opdracht 1.)
 
 **d.** Een kleurcode is altijd zes tekens lang. Leg uit waarom, met het woord byte.
 
@@ -94,7 +94,7 @@ print(hex(255))
 
 **b.** (schrijven) Controleer je antwoorden van opdracht 3c en 3d met `int("1A", 16)` en `hex(45)`. Let op: Python schrijft de letters klein en zet `0x` ervoor.
 
-**c.** (vwo, schrijven) Vul de functie aan zodat `kleurcode(30, 58, 43)` de tekst `"#1E3A2B"` teruggeeft. De functie `hexbyte` gebruik je voor elk van de drie delen.
+**c.** (vwo, schrijven) Vul de functie aan zodat `kleurcode(31, 29, 82)` de tekst `"#1F1D52"` teruggeeft. De functie `hexbyte` gebruik je voor elk van de drie delen.
 
 ```python
 CIJFERS = "0123456789ABCDEF"
@@ -107,7 +107,7 @@ def hexbyte(getal):
 def kleurcode(rood, groen, blauw):
     return "#" + hexbyte(rood) + ........ + ........
 
-print(kleurcode(30, 58, 43))
+print(kleurcode(31, 29, 82))
 ```
 
 ## Opdracht 6: waarom zestien? (vwo)

@@ -12,7 +12,7 @@
     "onderschriften": [
       "Een lied met drie coupletten. Na elk couplet staat hetzelfde refrein van drie regels. Het programma heeft 12 regels, en veel daarvan is gekopieerd.",
       "Stel dat de laatste regel van het refrein anders moet. Die regel staat op drie plekken (geel). Je moet hem dus drie keer aanpassen.",
-      "Het hele refrein staat drie keer precies hetzelfde in het programma (groen). Dat kopieerwerk kan korter.",
+      "Het hele refrein staat drie keer precies hetzelfde in het programma (lichtpaars). Dat kopieerwerk kan korter.",
       "Hetzelfde lied met een functie. Het refrein staat nu één keer onder `def refrein():`, met een naam erop. Elk couplet roept het aan met één regel: `refrein()`.",
       "Nu staat de regel die moet veranderen op één plek (geel). Pas je hem daar aan, dan klopt elk couplet."
     ],

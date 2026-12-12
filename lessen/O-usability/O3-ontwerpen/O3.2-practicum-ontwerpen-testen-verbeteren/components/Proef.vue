@@ -49,11 +49,11 @@ const menu = ['Home', 'Plekken', 'Kaart', 'Uren', 'Regels', 'Help', 'Over', 'Mai
 .pf-kop { position: relative; display: flex; justify-content: space-between; align-items: center; background: var(--c-forest); color: var(--c-cream); font-weight: 700; font-size: 18px; padding: 8px 10px; border-radius: 10px 10px 0 0; }
 .pf-boek { font-size: 11px; padding: 2px 5px; border: 1px solid var(--c-cream); border-radius: 3px; }
 .pf-menu { position: relative; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; margin: 12px 10px; font-size: 12px; text-align: center; }
-.pf-menu span { background: #EDE5D0; border-radius: 3px; padding: 5px 0; }
+.pf-menu span { background: #F3EDDD; border-radius: 3px; padding: 5px 0; }
 .pf-datum { position: relative; margin: 20px 10px; font-size: 16px; color: var(--c-moss); }
 .pf-tag { position: absolute; font-style: normal; width: 24px; height: 24px; border-radius: 50%; background: var(--c-sunflower); color: var(--c-ink); font-weight: 900; font-size: 14px; display: flex; align-items: center; justify-content: center; }
 .pf-uit { flex: 1; display: flex; flex-direction: column; gap: 14px; }
-.pf-rij { display: grid; grid-template-columns: 30px 230px 1fr 30px; gap: 10px; align-items: center; padding: 10px 12px; background: #EDE5D0; border-radius: var(--r-sm); opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; font-size: 19px; line-height: 1.2; min-height: 64px; }
+.pf-rij { display: grid; grid-template-columns: 30px 230px 1fr 30px; gap: 10px; align-items: center; padding: 10px 12px; background: #F3EDDD; border-radius: var(--r-sm); opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; font-size: 19px; line-height: 1.2; min-height: 64px; }
 .pf-rij.is-aan { opacity: 1; transform: none; }
 .pf-l { color: var(--c-forest); font-size: 24px; }
 .pf-k { display: flex; flex-direction: column; font-weight: 700; }

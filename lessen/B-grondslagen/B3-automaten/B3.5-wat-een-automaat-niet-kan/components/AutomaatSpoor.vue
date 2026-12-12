@@ -128,7 +128,7 @@ const symbolen = computed(() => props.woord.split(''))
   border-radius: var(--r-sm);
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
-.as-vak.is-gelezen { background: transparent; color: #625F55; text-decoration: line-through; box-shadow: inset 0 0 0 2px #625F55; }
+.as-vak.is-gelezen { background: transparent; color: #5F5D84; text-decoration: line-through; box-shadow: inset 0 0 0 2px #5F5D84; }
 .as-vak.is-nu { background: var(--c-sunflower); box-shadow: inset 0 0 0 2px var(--c-forest); }
 .as-vak.is-vast { background: var(--c-ink); color: var(--c-cream); }
 .as-vak.is-nu::before {

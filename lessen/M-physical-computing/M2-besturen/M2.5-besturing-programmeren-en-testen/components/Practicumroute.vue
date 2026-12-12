@@ -35,7 +35,7 @@ const lessen = [
 .pr-les { display: flex; flex-direction: column; padding-right: 18px; }
 .pr-kop { display: flex; flex-direction: column; margin-bottom: 14px; }
 .pr-nr { font-size: 18px; font-weight: 700; color: var(--c-moss); }
-.pr-titel { font-size: 24px; font-weight: 900; color: #625F55; line-height: 1.15; font-style: italic; }
+.pr-titel { font-size: 24px; font-weight: 900; color: #5F5D84; line-height: 1.15; font-style: italic; }
 .pr-les.is-nu .pr-titel { color: var(--c-forest); }
 .pr-les.is-geweest .pr-titel { color: var(--c-moss); }
 .pr-lijn { position: relative; height: 3px; background: var(--c-sage); margin-bottom: 16px; }

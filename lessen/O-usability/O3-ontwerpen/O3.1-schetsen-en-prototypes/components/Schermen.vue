@@ -96,7 +96,7 @@ const toest = computed(() => [
 .sm-kolom.is-mark .sm-tel { border-color: var(--c-sunflower); box-shadow: 0 0 0 4px var(--c-sunflower); }
 .sm-kop { background: var(--c-forest); color: var(--c-cream); font-size: 17px; font-weight: 700; padding: 8px 10px; }
 .sm-item { margin: 8px 10px 0; font-size: 16px; line-height: 1.2; }
-.sm-item.k-rij { background: #EDE5D0; border-radius: 4px; padding: 6px 8px; display: flex; flex-direction: column; }
+.sm-item.k-rij { background: #F3EDDD; border-radius: 4px; padding: 6px 8px; display: flex; flex-direction: column; }
 .sm-item.k-rij small { color: var(--c-moss); font-size: 14px; }
 .sm-item.k-knop { background: var(--c-forest); color: var(--c-cream); border-radius: 6px; padding: 7px 8px; text-align: center; font-weight: 700; }
 .sm-item.k-stil { border: 2px solid var(--c-forest); color: var(--c-forest); border-radius: 6px; padding: 5px 8px; text-align: center; font-weight: 700; }

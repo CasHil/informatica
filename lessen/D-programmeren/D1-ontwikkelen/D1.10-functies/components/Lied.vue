@@ -90,7 +90,7 @@ function kleur(regel: string) {
   font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.5;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 10px 0;
   min-height: 344px;

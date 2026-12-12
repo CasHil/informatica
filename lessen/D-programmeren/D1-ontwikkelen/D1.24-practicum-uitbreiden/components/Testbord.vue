@@ -73,7 +73,7 @@ const zinnen = [
   transition: background-color 0.3s ease;
 }
 .tb-rij.is-kop { font-size: 15px; font-weight: 900; color: var(--c-moss); padding-top: 0; }
-.tb-rij.is-nieuw { background: #EDE5D0; }
+.tb-rij.is-nieuw { background: #F3EDDD; }
 .tb-rij.is-mis { background: var(--c-forest); color: var(--c-cream); }
 .tb-nr { font-weight: 900; }
 .tb-mono { font-family: var(--f-mono); font-size: 16px; }

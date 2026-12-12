@@ -123,7 +123,7 @@ function kleur(regel: string) {
   font-family: var(--f-mono);
   font-size: 18px;
   line-height: 1.5;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 10px 0;
 }
@@ -165,7 +165,7 @@ function kleur(regel: string) {
 }
 .slidev-layout .st-tabel th:first-child { font-family: var(--f-sans); }
 .slidev-layout .st-tabel td.st-ronde { color: var(--c-moss); font-weight: 700; }
-.slidev-layout .st-tabel tr.is-leeg td.st-ronde { color: #625f55; font-weight: 400; }
+.slidev-layout .st-tabel tr.is-leeg td.st-ronde { color: #5f5d84; font-weight: 400; }
 .st-cel {
   display: inline-block;
   min-width: 2.4em;

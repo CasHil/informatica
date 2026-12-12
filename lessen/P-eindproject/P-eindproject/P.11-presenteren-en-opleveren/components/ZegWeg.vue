@@ -33,7 +33,7 @@ const feiten = [
 
 <style>
 .zw { display: flex; flex-direction: column; gap: 6px; margin-top: 0; }
-.zw-rij { display: grid; grid-template-columns: 1fr 140px 330px; gap: 14px; align-items: center; background: #EDE5D0; border-radius: 6px; padding: 6px 16px; font-size: 20px; line-height: 1.1; }
+.zw-rij { display: grid; grid-template-columns: 1fr 140px 330px; gap: 14px; align-items: center; background: #F3EDDD; border-radius: 6px; padding: 6px 16px; font-size: 20px; line-height: 1.1; }
 .zw-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .zw-besluit { font-size: 22px; text-align: center; border-radius: 6px; padding: 2px 0; background: var(--c-sage); color: var(--c-moss); }
 .zw-rij.is-open .zw-besluit.is-zeg { background: var(--c-forest); color: var(--c-cream); }

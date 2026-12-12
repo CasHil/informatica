@@ -87,7 +87,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
 
 Ik zeg tot slide 7 de woorden "ontwerpkeuze" en "effect" niet. Vragen die helpen: "Wat heeft de maker hier gekozen?", "Wat voel je als je dit leest?".
 
-De vier ontwerpkeuzes in de twee apps zijn: de aanhef (A: "Hoi Noor! Waar fiets je naartoe?", B: "Fiets reserveren"), kleur en vorm (A: zacht, rond en groen; B: strak, hoekig, donker), de foutmelding (A: "Pech, om 8:00 is er geen fiets meer. Kies een andere tijd."; B: "Niet beschikbaar om 8:00. Kies een andere tijd.") en de bevestiging (A: een vinkje en "Gelukt! Je fiets staat klaar."; B: "Reservering opgeslagen."). De boodschap van de foutmelding is in beide apps gelijk.
+De vier ontwerpkeuzes in de twee apps zijn: de aanhef (A: "Hoi Noor! Waar fiets je naartoe?", B: "Fiets reserveren"), kleur en vorm (A: zacht, rond en lichtpaars; B: strak, hoekig, donker), de foutmelding (A: "Pech, om 8:00 is er geen fiets meer. Kies een andere tijd."; B: "Niet beschikbaar om 8:00. Kies een andere tijd.") en de bevestiging (A: een vinkje en "Gelukt! Je fiets staat klaar."; B: "Reservering opgeslagen."). De boodschap van de foutmelding is in beide apps gelijk.
 
 ## Voordoen (hardop denken)
 

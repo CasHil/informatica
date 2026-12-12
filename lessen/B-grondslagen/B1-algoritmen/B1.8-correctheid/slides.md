@@ -237,7 +237,7 @@ clicks: 9
 <!--
 UITLEG stap 3 (0:18 tot 0:22). Eén nieuw idee: een zin die na elke ronde waar blijft. Vóór klik 1 zeg ik: "Dit is selection sort uit B1.4."
 Voor elke wissel laat ik de klas voorspellen: "Welke getallen staan er na ronde 2 vooraan?" Ik laat ze het hardop zeggen en klik dan. De klas let op welke getallen vooraan staan; een leerling verklaart wat er na elke ronde waar is.
-Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkergroen.
+Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkerblauw.
 Na klik 2: "Wat is er nu waar?" Een leerling zegt het. Na klik 4 en 6 weer. Richting klik 8: "Wat verandert er in de zin?" Het getal.
 Klik 4: de 2 staat al op plek 1, dus er is niets te wisselen. De zin blijft toch waar.
 Klik 9: er is geen ronde 5, want het laatste getal is vanzelf het grootste. Dan de naam: invariant.

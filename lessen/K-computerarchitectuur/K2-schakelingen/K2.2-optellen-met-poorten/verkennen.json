@@ -43,7 +43,7 @@
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtgroene draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
+        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtpaarse draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
       }
     ],
     "props": {
@@ -111,7 +111,7 @@
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtgroene draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
+        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtpaarse draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
       }
     ]
   },
@@ -260,7 +260,7 @@
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtgroene draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
+        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtpaarse draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
       }
     ]
   },

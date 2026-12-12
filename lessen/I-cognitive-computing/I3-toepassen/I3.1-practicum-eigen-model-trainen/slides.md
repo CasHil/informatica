@@ -79,8 +79,8 @@ clicks: 4
 <Gewichtenkaart />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Een echt model, getraind op zes tekeningen (drie T, drie L). Elk vakje heeft een getal, het gewicht. Groen trekt naar T, geel naar L.
-Voor elke klik vraag ik: "Wat verwacht je nu?" Klik 1: na één ronde zijn de getallen klein, de bovenste rij en het midden worden groen. Klik 2: sterker. Klik 3: na tien rondes bijna klaar. Klik 4: na 200 rondes zijn alle zes goed, gemiddelde fout 0,00.
+ONTDEKKEN (0:05 tot 0:09). Een echt model, getraind op zes tekeningen (drie T, drie L). Elk vakje heeft een getal, het gewicht. Blauw trekt naar T, geel naar L.
+Voor elke klik vraag ik: "Wat verwacht je nu?" Klik 1: na één ronde zijn de getallen klein, de bovenste rij en het midden worden blauw. Klik 2: sterker. Klik 3: na tien rondes bijna klaar. Klik 4: na 200 rondes zijn alle zes goed, gemiddelde fout 0,00.
 Ik vraag: "Komt dit overeen met jouw blaadje? Waar zat je ernaast?" Het model heeft het niet geleerd van een regel, maar van voorbeelden.
 Ik wijs erop dat de linkerkolom en de onderste rij geel zijn: die pleiten voor L. De vakjes rechts in het midden zijn bijna nul: die doen er niet toe.
 De klas let op de kleur van de bovenste rij en van de linkerkolom, en op de gemiddelde fout naast het raster. Na klik 4 legt een leerling (naamstokje) waarom de vakjes rechts in het midden bijna nul zijn.
@@ -158,7 +158,7 @@ Twee verschillen met eerder. Het neuron geeft nu geen 0 of 1 (I2.3), maar een za
 Klik 1: "Het model geeft een getal tussen 0 en 1: hoe zeker het is dat het een T is. Nu zegt het 0,1. Maar het is een T."
 Klik 2: "De fout is 0,1 min 1, dus min 0,9. Een grote fout, en negatief: het model zat te laag."
 Klik 3: "Elke knop (elk gewicht) schuif ik op: min 0,1 keer min 0,9 keer het vakje. Is het vakje wit, dan is het 0 en doe ik niets. Is het zwart, dan is het 1: min 0,1 keer min 0,9 is plus 0,09. Het gewicht gaat omhoog."
-Klik 4: "De bias doet hetzelfde voor een vakje dat altijd 1 is." Ik loop de code regel voor regel na en noem de waarden hardop. Haakt de klas af, dan zet ik één vakje op het bord en rekenen we dat ene gewicht samen uit. Bij klik 3 verwijs ik terug naar de gewichtenkaart van slide 5: het vakje dat omhoog gaat, wordt groener. Slotzin: "Kijk, vergelijk, schuif een stukje op. Duizend keer."
+Klik 4: "De bias doet hetzelfde voor een vakje dat altijd 1 is." Ik loop de code regel voor regel na en noem de waarden hardop. Haakt de klas af, dan zet ik één vakje op het bord en rekenen we dat ene gewicht samen uit. Bij klik 3 verwijs ik terug naar de gewichtenkaart van slide 5: het vakje dat omhoog gaat, wordt blauwer. Slotzin: "Kijk, vergelijk, schuif een stukje op. Duizend keer."
 -->
 
 ---

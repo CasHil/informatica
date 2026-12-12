@@ -26,10 +26,10 @@ const N = computed(() => Math.max(4, Math.round(props.pixels)))
 const ps = computed(() => 100 / N.value)
 
 // De tekening, in een vlak van 0 tot 100. Eerst de cirkel, dan de rechthoek, dan de lijn.
-const GEEL = '#F2B705', GROEN = '#3F6A4B', DONKER = '#1E3A2B', ACHTER = '#F5EFE0'
+const GEEL = '#F2B705', GROEN = '#4A4880', DONKER = '#1F1D52', ACHTER = '#FBF7EC'
 const cirkel = { cx: 50, cy: 50, r: 34, kleur: GEEL, naam: 'geel' }
-const rechthoek = { x: 52, y: 56, b: 34, h: 28, kleur: GROEN, naam: 'groen' }
-const lijn = { x1: 10, y1: 90, x2: 90, y2: 10, dikte: 4, kleur: DONKER, naam: 'donkergroen' }
+const rechthoek = { x: 52, y: 56, b: 34, h: 28, kleur: GROEN, naam: 'blauw' }
+const lijn = { x1: 10, y1: 90, x2: 90, y2: 10, dikte: 4, kleur: DONKER, naam: 'donkerblauw' }
 
 function afstandTotLijn(x: number, y: number) {
   const dx = lijn.x2 - lijn.x1, dy = lijn.y2 - lijn.y1
@@ -138,7 +138,7 @@ lijn ({{ lijn.x1 }}, {{ lijn.y1 }}) naar ({{ lijn.x2 }}, {{ lijn.y2 }}) dikte {{
 .vb2-zoom input { width: 220px; }
 .vb2-zoom b { font-size: 26px; color: var(--c-forest); min-width: 3.2em; }
 .vb2-paneel { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; align-items: start; }
-.vb2-kol { background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 12px 10px; min-width: 0; }
+.vb2-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 12px 10px; min-width: 0; }
 .slidev-layout .vb2-kol h4 { margin: 0 0 6px; font-size: 19px; font-weight: 800; color: var(--c-forest); }
 .vb2-kol h4 span { font-weight: 500; font-size: 14px; color: var(--c-moss); }
 .vb2-rij { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; }

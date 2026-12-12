@@ -126,10 +126,10 @@ for (const d of domeinen) {
 const zonderDomein = lessen.filter((l) => !info.has(l.code)).map((l) => l.code)
 if (zonderDomein.length) console.warn(`lessen die niet in curriculum.md staan (niet op de site): ${zonderDomein.join(', ')}`)
 const opSite = lessen.filter((l) => info.has(l.code))
-// Visualisations with their own page (/vis/<code>/<slug>/), from each lesson's verkennen.json.
+// Visualisations with their own page (/visualisaties/<code>/<slug>/), from each lesson's verkennen.json.
 const visPerLes = new Map(opSite.map((l) => [l.code, visVan(l, join(root, 'addon', 'components')).paginas]))
 const visAlle = volgorde.flatMap((c) => visPerLes.get(c) ?? [])
-const visPad = (v) => `/vis/${v.code}/${v.slug}/`
+const visPad = (v) => `/visualisaties/${v.code}/${v.slug}/`
 const niveauTekst = (n) => ({ hv: 'havo en vwo', h: 'havo', v: 'vwo' })[n] ?? n
 const telNiveau = (rijen, letter) => rijen.filter((r) => r.niveau.split(' ')[0].includes(letter)).length
 
@@ -251,6 +251,10 @@ if(a.getAttribute('aria-current')==='page'){e.preventDefault();return}
 if(kies(a.closest('.tabs'),a.dataset.deel,a.href,true))e.preventDefault()})
 addEventListener('popstate',()=>{const nav=document.querySelector('.tabs');if(!nav)return
 const a=[...nav.querySelectorAll('a[data-deel]')].find((x)=>new URL(x.href).pathname===location.pathname);if(a)kies(nav,a.dataset.deel,a.href,false)})
+const inh=document.querySelector('.inhoud');if(inh&&'IntersectionObserver' in window){const links=new Map([...inh.querySelectorAll('a')].map((a)=>[a.hash.slice(1),a]))
+const zicht=new Set();const io=new IntersectionObserver((es)=>{es.forEach((e)=>e.isIntersecting?zicht.add(e.target.id):zicht.delete(e.target.id))
+const eerste=[...links.keys()].find((id)=>zicht.has(id));if(eerste)links.forEach((a,id)=>{if(id===eerste)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})},{rootMargin:'0px 0px -55% 0px'})
+document.querySelectorAll('.lp-deel').forEach((d)=>io.observe(d))}
 })()`
 
 // Casper's portfolio, in Dutch (cashil.dev reads ?lang=nl).
@@ -295,6 +299,71 @@ function aantallen(rijen) {
 }
 const lesRij = (r) => `<li><a href="/les/${r.code}/"><span class="code">${esc(r.code)}</span><span class="naam">${esc(r.titel)}</span>${r.niveau.startsWith('hv') ? '' : `<span class="niveau">${esc(niveauTekst(r.niveau.split(' ')[0]))}</span>`}</a></li>`
 
+// ---------- lesson plan and worksheet layout ----------
+
+// A lesson plan is read by a teacher in a hurry, a worksheet by a student. Both are plain
+// Markdown in the repo; here they get the structure that makes them scannable:
+// - lesplan: the header table becomes a facts card (Code and Gemaakt door left out: the panel
+//   and the repo already say them), every ## part becomes a section with a contents list,
+//   the "Lesverloop" table becomes a timeline, and a lead-in "**Slide 8, 6 minuten.**" becomes
+//   two chips.
+// - werkblad: every ## Opdracht becomes a card, and "**a.**" at the start of a paragraph a
+//   letter badge.
+const cellen = (rij) => [...rij.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g)].map((m) => m[1].trim())
+const rijen = (tabel) => [...tabel.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((m) => cellen(m[1]))
+const zonderTags = (h) => h.replace(/<[^>]+>/g, '')
+
+function feitenKaart(html) {
+  return html.replace(/<div class="tabel"[^>]*><table>\s*<thead>\s*<tr>\s*<th><\/th>\s*<th><\/th>\s*<\/tr>\s*<\/thead>([\s\S]*?)<\/table><\/div>/, (_, body) => {
+    const weg = new Set(['Code', 'Gemaakt door', 'Domein', 'Duur'])
+    const items = rijen(body).filter(([k]) => k && !weg.has(zonderTags(k)))
+      .map(([k, v]) => `<div><dt>${zonderTags(k)}</dt><dd>${v}</dd></div>`).join('')
+    return `<dl class="feitenkaart">${items}</dl>`
+  })
+}
+
+function tijdlijn(html) {
+  return html.replace(/<div class="tabel"[^>]*><table>\s*<thead>\s*<tr>\s*<th>Tijd<\/th>([\s\S]*?)<\/table><\/div>/, (heel) => {
+    const [kop, ...rest] = rijen(heel)
+    const kol = (naam) => kop.findIndex((k) => new RegExp(naam, 'i').test(zonderTags(k)))
+    const [fase, slide, docent, leerling] = [kol('^fase'), kol('^slide'), kol('docent'), kol('leerling')]
+    if (fase < 0 || docent < 0) return heel
+    const items = rest.map((r) => `<li><span class="tijd">${r[0]}</span><div class="stap"><p class="fase">${r[fase]}${slide >= 0 && r[slide] ? ` <span class="chip">${/[,–-]|en/.test(r[slide]) ? 'slides' : 'slide'} ${r[slide]}</span>` : ''}</p><p><span class="wie">Docent</span> ${r[docent]}</p>${leerling >= 0 ? `<p><span class="wie">Leerling</span> ${r[leerling]}</p>` : ''}</div></li>`).join('')
+    return `<ol class="tijdlijn">${items}</ol>`
+  })
+}
+
+const chipsMoment = (html) => html.replace(/<p><strong>(Slides? [^<,]+?)(?:, (\d+(?:[,.]\d+)?) minuten?)?\.<\/strong>\s*/g,
+  (_, slide, min) => `<p class="moment"><span class="chip">${slide}</span>${min ? `<span class="chip zacht">${min} min</span>` : ''} `)
+
+function secties(html, klasse) {
+  const delen = html.split(/(?=<h2>)/)
+  const voor = delen[0].startsWith('<h2>') ? '' : delen.shift()
+  const gebruikt = new Set()
+  const lijst = []
+  const body = delen.map((d) => {
+    const titel = zonderTags(d.match(/<h2>([\s\S]*?)<\/h2>/)[1])
+    let id = anker(titel) || 'deel'
+    while (gebruikt.has(id)) id += '-2'
+    gebruikt.add(id)
+    lijst.push([id, titel])
+    return `<section class="${klasse}" id="${id}" aria-labelledby="${id}-kop">${d.replace('<h2>', `<h2 id="${id}-kop">`)}</section>`
+  }).join('\n')
+  return { voor, body, lijst }
+}
+
+function lesplanHtml(html) {
+  const { voor, body, lijst } = secties(chipsMoment(tijdlijn(feitenKaart(html))), 'lp-deel')
+  const inhoud = `<nav class="inhoud" aria-label="Inhoud van het lesplan"><p>In dit lesplan</p><ol>${lijst.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>`
+  return `<div class="lesplan-raam">${inhoud}<div class="lp-kolom">${voor}${body}</div></div>`
+}
+
+function werkbladHtml(html) {
+  const letters = html.replace(/<p><strong>([a-h])\.<\/strong>\s*/g, '<p class="deelvraag"><span class="letterbol" aria-label="Vraag $1">$1</span> ')
+  const { voor, body } = secties(letters, 'wb-opdracht')
+  return voor + body
+}
+
 // ---------- lesson pages ----------
 
 const werkbladPdf = (code) => `/les/${code}/werkblad-${code}.pdf`
@@ -319,6 +388,7 @@ function lesPaginas(les) {
   const titelVan = (label) => `${code} ${i.titel}: ${label.toLowerCase()} | ${config.titel}`
   // Every page of a lesson holds all its parts; the tab bar switches between them in place, so
   // the pill can slide as on cashil.dev. Without JavaScript the tabs are plain links.
+  const opmaak = { lesplan: lesplanHtml, werkblad: werkbladHtml }
   const delenHtml = delen.map(([sleutel, , bestand]) => {
     const tekst = readFileSync(join(map, bestand), 'utf8')
     const n = telNakijken(tekst, code)
@@ -327,8 +397,8 @@ function lesPaginas(les) {
     const bestanden = sleutel === 'lesplan' && extra.length
       ? `<section class="bestanden"><h2>Bestanden bij deze les</h2><ul class="lijst">${extra.map((f) => `<li><a href="/les/${code}/${encodeURI(f)}" download><span class="naam">${esc(f)}</span></a></li>`).join('')}</ul></section>` : ''
     return [sleutel, `${melding}
-<article class="tekst">
-${render(tekst, join(map, bestand), code)}
+<article class="tekst ${sleutel}-tekst">
+${opmaak[sleutel] ? opmaak[sleutel](render(tekst, join(map, bestand), code)) : render(tekst, join(map, bestand), code)}
 </article>
 ${bestanden}`]
   })
@@ -374,7 +444,7 @@ function voorpagina() {
   const g2 = groep('keuze2')
   const inhoud = `<section class="paneel held">
 <h1>Informatica voor havo en vwo</h1>
-<div class="acties"><a class="knop vol" href="#domeinen">Naar de lessen</a>${visAlle.length ? `<a class="knop rand" href="/vis/">Zelf proberen</a>` : ''}<a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
+<div class="acties"><a class="knop vol" href="#domeinen">Naar de lessen</a>${visAlle.length ? `<a class="knop rand" href="/visualisaties/">Zelf proberen</a>` : ''}<a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
 </section>
 <section id="domeinen" class="blok">
 <h2>Kernprogramma</h2>
@@ -425,8 +495,9 @@ ${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>
 // ---------- fonts, CSS and headers ----------
 
 // The site uses cashil.dev's type (Bricolage Grotesque for headings, Figtree for text).
-// Decks keep their own theme, except the font: Museo Sans Rounded may not be shared, so every
-// deck gets the free Nunito (OFL) instead, and the build fails if a Museo file slips through.
+// Decks and visualisations use the same type through addon/styles/merk.css. The slidev-brand
+// theme still bundles Museo Sans Rounded, which may not be shared: its files are swapped for the
+// free Nunito (OFL, unused by the lessons), and the build fails if a Museo file slips through.
 const SITE_FONTS = [
   ['Bricolage Grotesque', 800, '@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2'],
   ['Figtree', 400, '@fontsource/figtree/files/figtree-latin-400-normal.woff2'],
@@ -444,9 +515,11 @@ function stijl() {
   })
   for (const g of [300, 700, 900]) copyFileSync(diaFont.bestand(g), join(uit, 'fonts', `${anker(diaFont.familie)}-${g}.woff2`))
   writeFileSync(join(uit, 'site.css'), `${faces.join('\n')}\n${readFileSync(join(root, 'scripts', 'site.css'), 'utf8')}`)
+  // The visualisations lived at /vis/ until 12 December 2026; old links keep working.
+  writeFileSync(join(uit, '_redirects'), '/vis /visualisaties/ 301\n/vis/* /visualisaties/:splat 301\n')
   writeFileSync(join(uit, '_headers'), `/dia/*/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`)
   writeFileSync(join(uit, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.domein}/sitemap.xml\n`)
-  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/vis/', ...visAlle.map(visPad)] : [])]
+  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/visualisaties/', ...visAlle.map(visPad)] : [])]
   writeFileSync(join(uit, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${config.domein}${u}</loc></url>`).join('\n')}\n</urlset>\n`)
 }
 
@@ -549,9 +622,10 @@ async function bouwDias(selectie) {
 
 // ---------- worksheet PDFs ----------
 
-// Print every worksheet page to /les/<code>/werkblad-<code>.pdf with Chromium, through a
-// small local server so the page's absolute links and fonts load. PDFs are cached in
-// dist/site-pdf/ by a hash of the page's HTML.
+// Print every worksheet page to /les/<code>/werkblad-<code>.pdf with Chromium. The page is
+// opened at its real address (site.json "domein") and every request to that address is
+// answered from dist/site, so links in the PDF point to the live site and fonts load
+// offline. PDFs are cached in dist/site-pdf/ by a hash of the page's HTML.
 async function maakPdfs() {
   const map = join(root, 'dist', 'site-pdf')
   mkdirSync(map, { recursive: true })
@@ -560,23 +634,21 @@ async function maakPdfs() {
   const werk = []
   for (const code of pdfs) {
     const html = readFileSync(join(uit, 'les', code, 'werkblad', 'index.html'))
-    const h = createHash('sha256').update(html).update(readFileSync(join(uit, 'site.css'))).digest('hex')
+    const h = createHash('sha256').update(html).update(readFileSync(join(uit, 'site.css'))).update(config.domein).digest('hex')
     const bestand = join(map, `${code}.pdf`)
     if (!opnieuw && cache.pdf[code] === h && existsSync(bestand)) continue
     werk.push({ code, h, bestand })
   }
   console.log(`pdf's: ${werk.length} te maken, ${pdfs.length - werk.length} ongewijzigd`)
   if (werk.length) {
-    const { createServer } = await import('node:http')
     const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png' }
-    const server = createServer((req, res) => {
-      let pad = join(uit, ...decodeURI(req.url.split('?')[0]).split('/').filter(Boolean))
+    const basis = config.domein.replace(/\/$/, '')
+    const lokaal = async (route) => {
+      let pad = join(uit, ...decodeURI(new URL(route.request().url()).pathname).split('/').filter(Boolean))
       if (existsSync(pad) && statSync(pad).isDirectory()) pad = join(pad, 'index.html')
-      if (!pad.startsWith(uit) || !existsSync(pad)) { res.writeHead(404).end(); return }
-      res.writeHead(200, { 'content-type': types[extname(pad)] ?? 'application/octet-stream' }).end(readFileSync(pad))
-    })
-    await new Promise((r) => server.listen(0, '127.0.0.1', r))
-    const basis = `http://127.0.0.1:${server.address().port}`
+      if (!pad.startsWith(uit) || !existsSync(pad)) return route.fulfill({ status: 404, body: '' })
+      return route.fulfill({ status: 200, contentType: types[extname(pad)] ?? 'application/octet-stream', body: readFileSync(pad) })
+    }
     let chromium
     try {
       ({ chromium } = require('playwright-chromium'))
@@ -590,6 +662,8 @@ async function maakPdfs() {
     let klaar = 0
     async function werker() {
       const page = await browser.newPage()
+      // Only the site itself is served; anything else (there should be nothing) is blocked.
+      await page.route('**/*', (route) => (route.request().url().startsWith(`${basis}/`) ? lokaal(route) : route.abort()))
       while (werk.length) {
         const { code, h, bestand } = werk.shift()
         await page.goto(`${basis}/les/${code}/werkblad/`, { waitUntil: 'networkidle' })
@@ -608,7 +682,6 @@ async function maakPdfs() {
     await Promise.all(Array.from({ length: taken }, werker))
     if (process.stdout.isTTY) process.stdout.write('\n')
     await browser.close()
-    server.close()
     const nu = existsSync(cachePad) ? JSON.parse(readFileSync(cachePad, 'utf8')) : {}
     writeFileSync(cachePad, JSON.stringify({ ...nu, pdf: cache.pdf }, null, 1))
   }
@@ -647,7 +720,7 @@ async function visPaginas() {
       else copyFileSync(p, join(naar, n))
     }
   }
-  kopieerMap(cacheMap, join(uit, 'vis'))
+  kopieerMap(cacheMap, join(uit, 'visualisaties'))
   const kopExtra = `${bundel.css.map((c) => `<link rel="stylesheet" href="${c}">`).join('\n')}\n<script type="module" src="${bundel.js}"></script>\n`
   const mdVan = (v) => ({ bestand: join(perCode.get(v.code).map, 'verkennen.json'), stapel: [] })
   const blok = (t, v) => md.render(zonderOpen(t ?? ''), mdVan(v))
@@ -662,7 +735,7 @@ async function visPaginas() {
     const opdrachten = (v.opdrachten ?? []).map((o) => `<li><div class="vraag">${regel(o.vraag, v)}</div>${o.antwoord ? `<details><summary>Wat zie je?</summary><div>${regel(o.antwoord, v)}</div></details>` : ''}</li>`).join('')
     const buur = (w, pijl) => (w ? `<a href="${visPad(w)}">${pijl === '←' ? '← ' : ''}${esc(w.titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
     const inhoud = `<section class="paneel vis-kop">
-<p class="pad"><a href="/vis/">Zelf proberen</a> <span aria-hidden="true">/</span> <a href="/les/${v.code}/">${esc(v.code)} ${esc(i.titel)}</a></p>
+<p class="pad"><a href="/visualisaties/">Zelf proberen</a> <span aria-hidden="true">/</span> <a href="/les/${v.code}/">${esc(v.code)} ${esc(i.titel)}</a></p>
 <h1>${esc(v.titel)}</h1>
 ${v.intro ? `<div class="lead">${blok(v.intro, v)}</div>` : ''}
 </section>
@@ -722,7 +795,7 @@ ${drieD.length ? `<section class="blok vis-3d" id="in-3d"><h2>In 3D</h2><ul clas
 <section class="blok"><h2>Kernprogramma</h2>${groep('kern').map(domeinBlok).join('')}</section>
 <section class="blok"><h2>Keuzethema's</h2><h3>Groep 1</h3>${groep('keuze1').map(domeinBlok).join('')}<h3>Groep 2</h3>${groep('keuze2').map(domeinBlok).join('')}</section>
 <script>${ZOEK}</script>`
-  schrijf('/vis/', pagina({ titel: `Zelf proberen | ${config.titel}`, beschrijving: `${visAlle.length} interactieve visualisaties uit de lessen informatica voor havo en vwo.`, klasse: 'vis-index', inhoud }))
+  schrijf('/visualisaties/', pagina({ titel: `Zelf proberen | ${config.titel}`, beschrijving: `${visAlle.length} interactieve visualisaties uit de lessen informatica voor havo en vwo.`, klasse: 'vis-index', inhoud }))
 }
 
 // ---------- checks ----------

@@ -118,7 +118,7 @@ const homoRij = (l: Lid) => props.modus === 'homogeen' && klik.value >= 1 && l.j
 .ll-tabel th { font-size: 15px; font-weight: 900; color: var(--c-moss); padding: 2px 10px 4px 0 !important; white-space: nowrap; }
 .ll-tabel td { padding: 2px 10px 2px 0 !important; line-height: 1.15; border-bottom: 1px solid var(--c-sage); white-space: nowrap; }
 .ll-tabel tr.is-uniek td { background: var(--c-sunflower); }
-.ll-tabel tr.is-vaag td, .ll-tabel tr.is-vaag td:first-child { color: #625F55; font-style: italic; }
+.ll-tabel tr.is-vaag td, .ll-tabel tr.is-vaag td:first-child { color: #5F5D84; font-style: italic; }
 .ll-tabel tr.is-uniek td, .ll-tabel tr.is-raak td, .ll-tabel tr.is-homo td, .ll-tabel tr.is-uniek td:first-child, .ll-tabel tr.is-raak td:first-child, .ll-tabel tr.is-homo td:first-child { color: var(--c-ink); }
 .ll-tabel tr.is-raak td { background: var(--c-sunflower); font-weight: 900; }
 .ll-tabel tr.is-homo td { background: var(--c-sunflower); }
@@ -133,7 +133,7 @@ const homoRij = (l: Lid) => props.modus === 'homogeen' && klik.value >= 1 && l.j
 .ll-feit { font-size: 21px; padding: 6px 12px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); color: var(--c-moss); }
 .ll-feit.is-aan { background: var(--c-forest); color: var(--c-cream); box-shadow: none; }
 .ll-vraag { font-size: 19px; line-height: 1.2; }
-.ll-vraag.is-weg { text-decoration: line-through; color: #625F55; }
+.ll-vraag.is-weg { text-decoration: line-through; color: #5F5D84; }
 .ll-uitleg { font-size: 22px; line-height: 1.25; padding: 10px 14px; border-radius: var(--r-sm); background: var(--c-sunflower); color: var(--c-ink); opacity: 0; transition: opacity 0.3s; }
 .ll-uitleg.is-aan { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .ll-tabel td, .ll-uitleg { transition: none; } }

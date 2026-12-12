@@ -70,7 +70,7 @@ const regels = computed(() => (toon.value
 .tr-regel.is-moment { background: var(--c-sunflower); color: var(--c-ink); }
 .tr-stip { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--c-ink); color: var(--c-cream); font-family: var(--f-sans); font-size: 15px; font-weight: 900; display: grid; place-items: center; }
 .tr-zij { display: flex; flex-direction: column; gap: 22px; }
-.tr-bel { background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 20px; min-height: 140px; font-size: 26px; line-height: 1.25; display: flex; flex-direction: column; gap: 6px; animation: tr-in 0.3s; }
+.tr-bel { background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 20px; min-height: 140px; font-size: 26px; line-height: 1.25; display: flex; flex-direction: column; gap: 6px; animation: tr-in 0.3s; }
 .tr-bel b { font-size: 18px; color: var(--c-forest); }
 .tr-bel.is-maker { background: var(--c-sage); }
 .tr-bel.is-leeg { color: var(--c-moss); }

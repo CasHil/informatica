@@ -46,7 +46,7 @@ const naam = ['Effect', 'Gebruiker', 'Bewijs']
 .wa-kop { font-size: 20px; color: var(--c-moss); }
 .wa-keuze { font-size: 20px; font-weight: 700; padding: 8px 12px; background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm); }
 .wa-vraag { font-size: 18px; font-weight: 700; color: var(--c-moss); opacity: 0; transition: opacity 0.4s; }
-.wa-antwoord { font-size: 20px; line-height: 1.25; padding: 8px 12px; background: #EDE5D0; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; min-height: 34px; }
+.wa-antwoord { font-size: 20px; line-height: 1.25; padding: 8px 12px; background: #F3EDDD; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; min-height: 34px; }
 .wa-antwoord.is-leeg { border-left-color: var(--c-sunflower); }
 .wa-vraag.is-zicht, .wa-antwoord.is-zicht { opacity: 1; transform: none; }
 .wa-naam { display: inline-block; font-size: 15px; font-weight: 700; background: var(--c-sunflower); color: var(--c-ink); border-radius: 4px; padding: 0 6px; margin-right: 8px; opacity: 0; transition: opacity 0.4s; }

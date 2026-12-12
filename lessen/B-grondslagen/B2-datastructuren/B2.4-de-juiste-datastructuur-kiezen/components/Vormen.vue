@@ -72,7 +72,7 @@ const tegels = [
 
 <style>
 .vm { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 22px; margin-top: 8px; }
-.vm-tegel { background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 14px 12px; }
+.vm-tegel { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 14px 12px; }
 .vm-plaatje { width: 100%; height: 78px; display: block; }
 .vm-vak { fill: var(--c-sage); }
 .vm-vak.is-donker { fill: var(--c-moss); }

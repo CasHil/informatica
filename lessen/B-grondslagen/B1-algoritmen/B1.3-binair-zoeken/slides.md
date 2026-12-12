@@ -225,7 +225,7 @@ Hoeveel vergelijkingen had je nodig? Schrijf het getal op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ronde 1 vul ik op het bord in en de klas zegt wat ik moet invullen. Ronde 2 in tweetallen, ronde 3 alleen.
 Na ronde 3 op het wisbordje: laag, hoog en midden van die ronde (4, 6, 5). Daarna klik ik: het aantal vergelijkingen (3).
 Wie 4 schrijft, zoekt door na de vondst. Wie 2 schrijft, telt de ronde waarin het getal gevonden wordt niet mee.
-Heeft minder dan 80% het goed, dan doen we opdracht 1b samen.
+Heeft minder dan 80% het goed, dan zoek ik met de klas nog één getal op het bord: 90 (ronde 1: laag 0, hoog 14, midden 7, daar staat 45, te klein).
 -->
 
 ---
@@ -259,14 +259,14 @@ Wie B kiest, ziet dat het weinig is, maar koppelt verdubbelen nog niet aan één
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2, 3, 4a, 4b
-- Vwo: 3, 4b, 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 3, 4 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Opdracht 7. Opdracht 5 maak je thuis.
 
 </div>
 
@@ -274,9 +274,8 @@ Lastig? Begin met 1b. Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 4c is huiswerk (computer nodig).
+Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 5 is huiswerk, want daar is een computer voor nodig.
+Wie bij controle 4 of 5 fout had, zoekt eerst met mij 90 op. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---

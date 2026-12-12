@@ -103,7 +103,7 @@ const naam = { waar: 'waar', merk: 'wat ik merkte', voorstel: 'voorstel' }
   font-family: var(--f-mono);
   font-size: var(--om-maat);
   line-height: 1.32;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 10px 12px 10px 0;
   overflow: hidden;

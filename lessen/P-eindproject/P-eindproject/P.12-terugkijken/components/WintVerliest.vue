@@ -60,7 +60,7 @@ const metIndex = computed(() => lijst.value.map((p, i) => ({ ...p, i })))
 <style>
 .wv { display: flex; flex-direction: column; gap: 12px; }
 .wv-bord { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-.wv-kol { min-height: 290px; border-radius: var(--r-sm); padding: 8px 10px; background: #EDE5D0; display: flex; flex-direction: column; gap: 8px; }
+.wv-kol { min-height: 290px; border-radius: var(--r-sm); padding: 8px 10px; background: #F3EDDD; display: flex; flex-direction: column; gap: 8px; }
 .wv-kol > b { font-size: 16px; color: var(--c-moss); font-weight: 900; }
 .wv-kol.is-wint > b { color: var(--c-forest); }
 .wv-kaart { background: var(--c-cream); border-radius: 6px; padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; font-size: 18px; line-height: 1.15; opacity: 0; transform: translateY(-6px); transition: opacity 0.3s, transform 0.3s; }

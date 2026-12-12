@@ -38,7 +38,7 @@ const delen = [
 
 <style>
 .sp { display: grid; grid-template-columns: 230px 1fr; gap: 20px; align-items: start; margin-top: 4px; }
-.sp-a, .sp-b { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 16px; }
+.sp-a, .sp-b { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 16px; }
 .sp b { font-size: 22px; color: var(--c-forest); line-height: 1; }
 .sp p { font-size: 19px; line-height: 1.2; margin: 2px 0 0; }
 .sp-b { display: flex; flex-direction: column; gap: 5px; padding: 8px 16px; }

@@ -200,10 +200,10 @@ const kleinsteWaarde = computed(() =>
   border: 2px solid var(--c-sage);
   border-radius: var(--r-sm);
   border-style: dashed;
-  border-color: #625F55;
+  border-color: #5F5D84;
   transition: border-color 0.3s ease;
 }
-.sel-bord:not(.is-aan) > * { color: #625F55; }
+.sel-bord:not(.is-aan) > * { color: #5F5D84; }
 .sel-bord.is-aan { border-style: solid; border-color: var(--c-sage); }
 .sel-bord-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); }
 .sel-bord-waarde { font-size: 38px; font-weight: 900; color: var(--c-forest); min-height: 1.1em; line-height: 1.1; }

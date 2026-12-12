@@ -3,7 +3,7 @@
     "component": "Eisen",
     "slug": "meetbare-eisen",
     "titel": "Meetbare eisen",
-    "intro": "Een wens als „deze kamer moet lekker warm zijn” laat niet zien of een systeem goed werkt. Een eis die je kunt meten, wel. Hier houden twee thermostaten, A en B, dezelfde kamer vijf minuten (300 seconden) op 20 graden. Je ziet de temperatuur van elk. Het grijsgroene vlak is het gebied van 19 tot 21 graden. Eerst is er alleen de wens. Ga met **Volgende** door de stappen en kijk wat elke eis laat zien.",
+    "intro": "Een wens als „deze kamer moet lekker warm zijn” laat niet zien of een systeem goed werkt. Een eis die je kunt meten, wel. Hier houden twee thermostaten, A en B, dezelfde kamer vijf minuten (300 seconden) op 20 graden. Je ziet de temperatuur van elk. Het lichtpaarse vlak is het gebied van 19 tot 21 graden. Eerst is er alleen de wens. Ga met **Volgende** door de stappen en kijk wat elke eis laat zien.",
     "begrippen": [
       {
         "term": "Eis",

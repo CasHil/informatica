@@ -171,7 +171,7 @@ const delen = [
   font-size: 17px;
   line-height: 1.42;
   overflow: hidden;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 10px 0;
 }

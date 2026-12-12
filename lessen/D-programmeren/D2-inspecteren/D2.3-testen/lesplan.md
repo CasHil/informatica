@@ -214,7 +214,7 @@ Is minder dan 80% goed bij vraag 1, dan begin ik D2.4 met één eis op het bord 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Als het één keer werkt, werkt het | Schrijft ja bij slide 3; test één waarde | Op slide 3 de klas laten stemmen voor ik iets zeg | De getallenlijn: drie groene vinkjes en toch een fout | Hypothese |
+| Als het één keer werkt, werkt het | Schrijft ja bij slide 3; test één waarde | Op slide 3 de klas laten stemmen voor ik iets zeg | De getallenlijn: drie vinkjes en toch een fout | Hypothese |
 | Meer tests is beter, welke maakt niet uit | Kiest tien waarden in het midden | Op slide 4 eerst vragen "Wat verwacht je?" en laten kiezen | Versie A: 8, 2, 6, 7, 3 vinden niets, 5,5 wel | Hypothese |
 | Een randgeval is een rare of grote waarde (zo kwam het in D1.23 binnen: "de gekste invoer") | Noemt 1000 of −3 bij moment 1 | Op slide 7 de rand beschrijven als de plek waar de uitkomst omslaat | Een rand is waar de uitkomst omslaat. Vraag: "Bij welke waarde verandert het antwoord?" | Hypothese |
 | Eén waarde op de grens is genoeg | Antwoord 9 en 10 bij moment 4 | Op slide 7 bij elke grens het paar laten aanwijzen | Het paar: aan elke kant één. Versie B is goed bij 9,5 en fout bij 10 | Hypothese |

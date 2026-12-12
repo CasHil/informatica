@@ -103,7 +103,7 @@ const zin = computed(() => {
 <style scoped>
 .pp { font-size: 17px; }
 .pp-begrippen { display: flex; gap: 12px; margin-bottom: 6px; }
-.pp-b { flex: 1; background: #EDE5D0; border-radius: var(--r-sm); padding: 3px 12px; display: flex; flex-direction: row; gap: 10px; align-items: baseline; }
+.pp-b { flex: 1; background: #F3EDDD; border-radius: var(--r-sm); padding: 3px 12px; display: flex; flex-direction: row; gap: 10px; align-items: baseline; }
 .pp-b b { color: var(--c-forest); font-size: 18px; }
 .pp-b span { color: var(--c-moss); }
 .pp-lijst { display: flex; flex-direction: column; gap: 5px; }

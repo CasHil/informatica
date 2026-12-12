@@ -18,8 +18,8 @@ const PUNT_PER_KLIK = 1.5
 const ronde = computed(() => Math.min(RONDES, Math.max(0, $clicks.value ?? 0)))
 
 const ONDERWERPEN = ['Games', 'Muziek', 'Voetbal', 'Koken', 'Nieuws', 'Dieren']
-const KLEUREN = ['#d62828', '#f2b705', '#3f6a4b', '#8a5a2b', '#1e3a2b', '#6a8f6f']
-const TEKSTKLEUR = ['#fff', '#1b1f1c', '#fff', '#fff', '#fff', '#1b1f1c']
+const KLEUREN = ['#d62828', '#f2b705', '#4a4880', '#8a5a2b', '#1f1d52', '#9fb4e6']
+const TEKSTKLEUR = ['#fff', '#1f1d52', '#fff', '#fff', '#fff', '#1f1d52']
 
 function plaatsen(punten: number[]): number[] {
   const som = punten.reduce((a, b) => a + b, 0)
@@ -94,12 +94,12 @@ const tekst = computed(() => {
 </template>
 
 <style scoped>
-.fb { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1b1f1c); }
+.fb { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1f1d52); }
 .fb-kop { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; font-size: 16px; margin-bottom: 10px; }
 .fb-feed { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .fb-bericht { border-radius: 10px; padding: 14px 10px; min-height: 70px; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; font-size: 16px; box-sizing: border-box; }
-.fb-bericht span { font-size: 12px; font-weight: 800; align-self: flex-start; background: rgb(255 255 255 / 0.9); color: #1b1f1c; border-radius: 6px; padding: 0 6px; }
-.fb-bericht.is-geklikt { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 5px #1b1f1c; }
+.fb-bericht span { font-size: 12px; font-weight: 800; align-self: flex-start; background: rgb(255 255 255 / 0.9); color: #1f1d52; border-radius: 6px; padding: 0 6px; }
+.fb-bericht.is-geklikt { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 5px #1f1d52; }
 .fb-mix { display: flex; gap: 3px; margin-top: 12px; border-radius: 8px; overflow: hidden; }
 .fb-deel { padding: 4px 6px; font-size: 13px; font-weight: 700; white-space: nowrap; overflow: hidden; transition: flex-grow 0.4s ease; }
 .fb-tekst { margin: 12px 0 0; font-size: 17px; line-height: 1.45; min-height: 6em; }

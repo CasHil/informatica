@@ -3,7 +3,7 @@
     "component": "Opvallen",
     "slug": "opvallen-op-een-scherm",
     "titel": "Opvallen op een scherm",
-    "intro": "Sommige dingen op een scherm springen er direct uit, andere moet je zoeken. Dat hangt af van hoe het ding verschilt van de rest. Hier zie je een bord met groene rondjes en vierkantjes. Bovenaan staat wat je moet zoeken. Zoek eerst zelf, klik dan op **Toon** en kijk waar het zat. Met **Nieuwe ronde** krijg je een nieuw bord.",
+    "intro": "Sommige dingen op een scherm springen er direct uit, andere moet je zoeken. Dat hangt af van hoe het ding verschilt van de rest. Hier zie je een bord met donkerblauwe rondjes en vierkantjes. Bovenaan staat wat je moet zoeken. Zoek eerst zelf, klik dan op **Toon** en kijk waar het zat. Met **Nieuwe ronde** krijg je een nieuw bord.",
     "begrippen": [
       {
         "term": "Kenmerk",
@@ -17,7 +17,7 @@
     "opdrachten": [
       {
         "vraag": "Kies **Kleur** en **Weinig**. Zoek het gele rondje. Klik daarna op **Veel** en zoek opnieuw.",
-        "antwoord": "In beide borden zie je het gele rondje meteen, ook tussen 72 groene rondjes. Alleen het doel is geel, en dat kenmerk verschilt van de rest."
+        "antwoord": "In beide borden zie je het gele rondje meteen, ook tussen 72 donkerblauwe rondjes. Alleen het doel is geel, en dat kenmerk verschilt van de rest."
       },
       {
         "vraag": "Kies **Vorm**. Is het vierkant net zo snel te vinden als het gele rondje?",
@@ -25,7 +25,7 @@
       },
       {
         "vraag": "Kies **Kleur en vorm** en **Veel**. Zoek het gele rondje. Wat is nu anders?",
-        "antwoord": "Nu moet je zoeken. Er zijn ook gele vierkanten en groene rondjes, dus geel alleen is niet genoeg en rond ook niet. Het doel heeft een combinatie van kenmerken en valt daardoor niet op."
+        "antwoord": "Nu moet je zoeken. Er zijn ook gele vierkanten en donkerblauwe rondjes, dus geel alleen is niet genoeg en rond ook niet. Het doel heeft een combinatie van kenmerken en valt daardoor niet op."
       },
       {
         "vraag": "Blijf bij **Kleur en vorm** en kies **Weinig**. Gaat zoeken nu sneller?",

@@ -88,7 +88,7 @@ const zeg = computed(() => {
   font-family: var(--f-mono);
   font-size: 17px;
   line-height: 1.4;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 8px 14px;
   margin: 0 0 8px;

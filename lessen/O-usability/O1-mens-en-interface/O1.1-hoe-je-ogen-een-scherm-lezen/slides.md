@@ -103,7 +103,7 @@ clicks: 1
 
 # Welke zoektaak blijft snel, ook met honderd elementen?
 
-<Keuze :opties="['Geel rondje tussen gele vierkanten en groene rondjes', 'De letter p tussen veel letters q', 'Eén geel rondje tussen groene rondjes', 'Rood vierkant tussen rode rondjes en blauwe vierkanten']" :goed="2" />
+<Keuze :opties="['Geel rondje tussen gele vierkanten en donkerblauwe rondjes', 'De letter p tussen veel letters q', 'Eén geel rondje tussen donkerblauwe rondjes', 'Rood vierkant tussen rode rondjes en blauwe vierkanten']" :goed="2" />
 
 <!--
 UITLEG stap 1 (0:13 tot 0:17). CONTROLE 2 (doel 2). Eén nieuw idee: één kenmerk valt op, een combinatie niet.

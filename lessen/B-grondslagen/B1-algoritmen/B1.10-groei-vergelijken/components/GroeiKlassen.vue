@@ -17,8 +17,8 @@ const stap = computed(() => Math.min(STAPPEN, Math.max(0, ($clicks.value ?? 0) -
 interface Kromme { naam: string; kleur: string; f: (n: number) => number }
 const klassen: Kromme[] = [
   { naam: 'O(1)', kleur: '#8a8f87', f: () => 1 },
-  { naam: 'O(log n)', kleur: '#3f6a4b', f: n => Math.log2(n) },
-  { naam: 'O(n)', kleur: '#1e3a2b', f: n => n },
+  { naam: 'O(log n)', kleur: '#4a4880', f: n => Math.log2(n) },
+  { naam: 'O(n)', kleur: '#1f1d52', f: n => n },
   { naam: 'O(n²)', kleur: '#f2b705', f: n => n * n },
   { naam: 'O(2ⁿ)', kleur: '#d62828', f: n => 2 ** n },
 ]
@@ -113,17 +113,17 @@ const tekst = computed(() => {
 .gk { width: 100%; max-width: 880px; }
 .gk-boven { display: grid; grid-template-columns: 1fr 150px; gap: 12px; align-items: center; }
 .gk-svg { width: 100%; height: auto; max-height: 260px; }
-.gk-as line { stroke: rgb(27 31 28 / 0.5); stroke-width: 1.5; }
-.gk-as .gk-raster { stroke: rgb(27 31 28 / 0.1); }
-.gk-as text { font-size: var(--gk-as, 12px); fill: rgb(27 31 28 / 0.7); }
+.gk-as line { stroke: rgb(31 29 82 / 0.5); stroke-width: 1.5; }
+.gk-as .gk-raster { stroke: rgb(31 29 82 / 0.1); }
+.gk-as text { font-size: var(--gk-as, 12px); fill: rgb(31 29 82 / 0.7); }
 .gk-as .gk-n { font-weight: 800; font-size: var(--gk-n, 14px); }
 .gk-legenda { display: grid; gap: 6px; font-size: 18px; font-weight: 700; }
 .gk-item { display: flex; align-items: center; gap: 8px; transition: opacity 300ms ease; }
-.gk-item.is-uit { color: #625F55; text-decoration: line-through; }
+.gk-item.is-uit { color: #5F5D84; text-decoration: line-through; }
 .gk-item.is-uit i { opacity: 0.35; }
 .gk-legenda i { width: 22px; height: 6px; border-radius: 3px; display: inline-block; }
 .gk-tabel { border-collapse: collapse; margin: 6px 0 0; font-size: 16px; font-variant-numeric: tabular-nums; }
-.gk-tabel th, .gk-tabel td { padding: 3px 14px; text-align: right; border-bottom: 1px solid rgb(27 31 28 / 0.12); }
+.gk-tabel th, .gk-tabel td { padding: 3px 14px; text-align: right; border-bottom: 1px solid rgb(31 29 82 / 0.12); }
 .gk-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }
 @container dia (max-width: 700px) { .gk-boven { grid-template-columns: 1fr; } .gk-svg { max-height: none; } .gk-legenda { grid-template-columns: repeat(2, auto); justify-content: start; gap: 6px 24px; } }
 @media (prefers-reduced-motion: reduce) { .gk-item { transition: none; } }

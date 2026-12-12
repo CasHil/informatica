@@ -50,7 +50,7 @@ const schaal = 2.8
 .bes { display: flex; flex-direction: column; gap: 14px; width: 860px; }
 .bes-rij { display: grid; grid-template-columns: 36px 520px 1fr; gap: 14px; align-items: center; }
 .bes-naam { font-size: 30px; font-weight: 800; color: var(--c-forest); }
-.bes-baan { position: relative; height: 56px; background: #EDE5D0; border-radius: var(--r-sm); }
+.bes-baan { position: relative; height: 56px; background: #F3EDDD; border-radius: var(--r-sm); }
 .bes-start { position: absolute; left: 33px; top: 16px; width: 24px; height: 24px; border-radius: 50%; background: var(--c-moss); }
 .bes-doel { position: absolute; top: 0; height: 56px; background: var(--c-sunflower); animation: bes-in 0.35s ease-out both; }
 .bes-cijfers { min-height: 110px; }

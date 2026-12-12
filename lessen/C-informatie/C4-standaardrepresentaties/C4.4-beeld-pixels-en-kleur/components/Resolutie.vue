@@ -33,9 +33,9 @@ function teken() {
   const g = c.getContext('2d')!
   const k = n.value
   g.clearRect(0, 0, S, S)
-  g.fillStyle = '#F5EFE0'
+  g.fillStyle = '#FBF7EC'
   g.fillRect(0, 0, S, S)
-  g.fillStyle = '#1E3A2B'
+  g.fillStyle = '#1F1D52'
   const p = S / k
   for (let j = 0; j < k; j++) {
     for (let i = 0; i < k; i++) {

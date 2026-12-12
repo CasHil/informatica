@@ -38,7 +38,7 @@ const plek = (l: string) => (klik.value >= 1 ? volgorde.indexOf(l) : zinnen.find
 
 <style>
 .bw { position: relative; width: 846px; margin-top: 6px; }
-.bw-rij { position: absolute; left: 0; right: 0; display: grid; grid-template-columns: 34px 1fr 230px; gap: 14px; align-items: center; background: #EDE5D0; border-radius: var(--r-sm); padding: 0 12px 0 8px; transition: top 0.7s ease; }
+.bw-rij { position: absolute; left: 0; right: 0; display: grid; grid-template-columns: 34px 1fr 230px; gap: 14px; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 0 12px 0 8px; transition: top 0.7s ease; }
 .bw-l { color: var(--c-forest); font-size: 26px; text-align: center; }
 .bw-t { font-size: 19px; line-height: 1.2; }
 .bw-s { display: flex; flex-direction: column; gap: 4px; opacity: 0; transition: opacity 0.4s; }

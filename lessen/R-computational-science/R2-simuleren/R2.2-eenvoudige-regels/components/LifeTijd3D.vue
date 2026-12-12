@@ -131,7 +131,7 @@ onMounted(() => {
   scene.add(vloer)
   const raster = new THREE.GridHelper(N, N, 0xb8ae94, 0xd3cab2)
   scene.add(raster)
-  const tijdAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-N / 2, 0, -N / 2), G * L + 1, 0x1b1f1c, 0.3, 0.18)
+  const tijdAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-N / 2, 0, -N / 2), G * L + 1, 0x1f1d52, 0.3, 0.18)
   scene.add(tijdAs)
 
   const MAX = N * N * G
@@ -139,7 +139,7 @@ onMounted(() => {
   blok.instanceMatrix.setUsage(THREE.DynamicDrawUsage)
   scene.add(blok)
   const oud = new THREE.Color(0xd9e4d3)
-  const jong = new THREE.Color(0x1e3a2b)
+  const jong = new THREE.Color(0x1f1d52)
   const nu = new THREE.Color(0xf2b705)
   const c = new THREE.Color()
   const m4 = new THREE.Matrix4()

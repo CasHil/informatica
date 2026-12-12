@@ -118,7 +118,7 @@ clicks: 4
 .wi { display: flex; flex-direction: column; gap: 10px; }
 .wi-kop, .wi-rij { display: grid; grid-template-columns: 200px 1fr 200px; gap: 14px; align-items: center; }
 .wi-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.wi-rij { background: #EDE5D0; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.2; }
+.wi-rij { background: #F3EDDD; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.2; }
 .wi-rij b { color: var(--c-forest); font-size: 26px; }
 </style>
 
@@ -163,7 +163,7 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 14px; }
-.vd-rij { background: #EDE5D0; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.3; }
+.vd-rij { background: #F3EDDD; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.3; }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 </style>
 

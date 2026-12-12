@@ -46,8 +46,8 @@ const lagen = [
 .ip { margin-top: 10px; display: flex; gap: 28px; align-items: flex-start; }
 .ip-links { width: 380px; display: flex; flex-direction: column; gap: 10px; }
 .ip-laag { padding: 8px 14px; border-radius: var(--r-sm); background: var(--c-sage); transition: background-color 0.3s ease; }
-.ip-laag:not(.is-open) { background: transparent; outline: 2px dashed #625F55; outline-offset: -2px; }
-.ip-laag:not(.is-open) .ip-naam, .ip-laag:not(.is-open) .ip-klus { color: #625F55; }
+.ip-laag:not(.is-open) { background: transparent; outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.ip-laag:not(.is-open) .ip-naam, .ip-laag:not(.is-open) .ip-klus { color: #5F5D84; }
 .ip-laag.is-nu { background: var(--c-sunflower); }
 .ip-naam { display: block; font-size: 22px; font-weight: 900; color: var(--c-forest); }
 .ip-klus { display: block; font-size: 18px; color: var(--c-ink); }

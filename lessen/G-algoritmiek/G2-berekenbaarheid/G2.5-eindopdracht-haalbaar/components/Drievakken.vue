@@ -61,5 +61,5 @@ const geplaatst = (v: number) => situaties.filter((s, i) => i < k.value && s.vak
 .dv-vakken { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
 .dv-kop { display: flex; gap: 10px; align-items: baseline; font-size: 21px; font-weight: 900; color: var(--c-forest); padding-bottom: 8px; border-bottom: 3px solid var(--c-sage); min-height: 62px; }
 .dv-letter { font-size: 30px; color: var(--c-moss); }
-.dv-kaart { margin-top: 10px; padding: 8px 12px; font-size: 20px; font-weight: 700; color: var(--c-ink); background: #EDE5D0; border-radius: var(--r-sm); }
+.dv-kaart { margin-top: 10px; padding: 8px 12px; font-size: 20px; font-weight: 700; color: var(--c-ink); background: #F3EDDD; border-radius: var(--r-sm); }
 </style>

@@ -111,17 +111,17 @@ const tekst = computed(() => {
 <style scoped>
 .gf { width: 100%; max-width: 880px; }
 .gf-kolommen { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.gf-kol { background: rgb(27 31 28 / 0.05); border-radius: 12px; padding: 12px 16px; transition: opacity 300ms ease; }
-.gf-kol.is-uit { color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
-.gf-kol.is-uit h4, .gf-kol.is-uit .gf-rest, .gf-kol.is-uit .gf-rest b { color: #625F55; }
+.gf-kol { background: rgb(31 29 82 / 0.05); border-radius: 12px; padding: 12px 16px; transition: opacity 300ms ease; }
+.gf-kol.is-uit { color: #5F5D84; outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.gf-kol.is-uit h4, .gf-kol.is-uit .gf-rest, .gf-kol.is-uit .gf-rest b { color: #5F5D84; }
 .gf-kol h4 { margin: 0 0 4px; font-size: 20px; font-weight: 800; }
 .gf-rest { margin: 0 0 8px; font-size: 18px; }
 .gf-bak { display: flex; flex-wrap: wrap; gap: 8px; min-height: 60px; align-items: center; }
-.gf-munt { width: 54px; height: 54px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; background: #b8cfb0; color: #1b1f1c; box-shadow: inset 0 0 0 3px rgb(27 31 28 / 0.2); animation: gf-in 300ms ease; }
-.gf-munt.is-4 { background: #3f6a4b; color: #f5efe0; }
+.gf-munt { width: 54px; height: 54px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; background: #d6d3e8; color: #1f1d52; box-shadow: inset 0 0 0 3px rgb(31 29 82 / 0.2); animation: gf-in 300ms ease; }
+.gf-munt.is-4 { background: #4a4880; color: #fbf7ec; }
 .gf-munt.is-3 { background: #f2b705; }
-.gf-munt.is-beste { background: #f2b705; box-shadow: 0 0 0 3px #1e3a2b; }
-.gf-leeg { font-size: 16px; color: #4f4d45; font-style: italic; }
+.gf-munt.is-beste { background: #f2b705; box-shadow: 0 0 0 3px #1f1d52; }
+.gf-leeg { font-size: 16px; color: #383664; font-style: italic; }
 .gf-tel { margin: 6px 0 0; font-size: 18px; font-weight: 700; min-height: 1.3em; }
 .gf-oordeel { margin: 10px 0 0; font-size: 20px; font-weight: 800; color: #d62828; opacity: 0; transition: opacity 300ms ease; }
 .gf-oordeel.is-aan { opacity: 1; }

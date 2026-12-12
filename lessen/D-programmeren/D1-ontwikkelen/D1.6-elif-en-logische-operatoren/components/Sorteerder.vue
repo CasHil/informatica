@@ -213,7 +213,7 @@ function rij(i: number) {
   font-family: var(--f-mono);
   font-size: 17px;
   line-height: 1.55;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 10px 0;
 }
@@ -225,7 +225,7 @@ function rij(i: number) {
   transition: background-color 0.25s ease, border-color 0.25s ease, opacity 0.3s ease;
 }
 .so-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
-.so-regel.is-over, .so-regel.is-over * { color: #625f55; }
+.so-regel.is-over, .so-regel.is-over * { color: #5f5d84; }
 .so-nr { width: 1.9em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
 .so-bron b { font-weight: 700; color: var(--c-forest); }
 .so-tekst { color: var(--c-moss); }
@@ -244,21 +244,21 @@ function rij(i: number) {
 .so-goot { fill: none; stroke: var(--c-sage); stroke-width: 4; }
 .so-label { font-family: var(--f-mono); font-size: 15px; fill: var(--c-moss); }
 .so-rij { transition: opacity 0.3s ease; }
-.so-rij.is-over .so-vraagtekst, .so-rij.is-over .so-oordeel { fill: #625f55; }
+.so-rij.is-over .so-vraagtekst, .so-rij.is-over .so-oordeel { fill: #5f5d84; }
 .so-vraag { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 2.5; transition: fill 0.3s ease; }
 .so-rij.is-nu .so-vraag { fill: var(--c-sage); }
 .so-vraagtekst { font-family: var(--f-mono); font-size: 15px; font-weight: 700; fill: var(--c-ink); }
 .so-pijl { fill: none; stroke: var(--c-sage); stroke-width: 4; transition: stroke 0.3s ease, stroke-width 0.3s ease, opacity 0.3s ease; }
 .so-rij.is-waar .so-pijl { stroke: var(--c-forest); stroke-width: 6; }
-.so-rij.is-onwaar .so-pijl { stroke: #625f55; stroke-dasharray: 6 6; stroke-width: 3; }
+.so-rij.is-onwaar .so-pijl { stroke: #5f5d84; stroke-dasharray: 6 6; stroke-width: 3; }
 .so-oordeel { font-size: 14px; font-weight: 700; fill: var(--c-moss); }
 .so-rij.is-waar .so-oordeel { fill: var(--c-forest); }
 .so-bak { fill: var(--c-sage); transition: fill 0.3s ease, opacity 0.3s ease; }
 .so-baktekst { font-size: 17px; font-weight: 700; fill: var(--c-ink); transition: fill 0.3s ease, opacity 0.3s ease; }
 .so-rij.is-waar .so-bak { fill: var(--c-forest); }
 .so-rij.is-waar .so-baktekst { fill: var(--c-cream); }
-.so-rij.is-onwaar .so-bak { fill: none; stroke: #625f55; stroke-width: 2; stroke-dasharray: 5 4; }
-.so-rij.is-onwaar .so-baktekst { fill: #625f55; font-weight: 400; }
+.so-rij.is-onwaar .so-bak { fill: none; stroke: #5f5d84; stroke-width: 2; stroke-dasharray: 5 4; }
+.so-rij.is-onwaar .so-baktekst { fill: #5f5d84; font-weight: 400; }
 .so-munt circle { fill: var(--c-sunflower); }
 .so-munt text { font-size: 15px; font-weight: 900; fill: var(--c-ink); font-variant-numeric: tabular-nums; }
 .so-munt.is-los { transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease; }

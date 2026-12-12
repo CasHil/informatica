@@ -21,7 +21,7 @@ Schrijf per ontwerp **J** (het werkt nog) of **N** (het werkt niet meer), voorda
 | app | ontwerp | J of N |
 | --- | --- | --- |
 | Leerlijn | Een teller: "Reeks: 12 dagen" | |
-| Dommel | Bij "Ja, graag" staat een klein, lichtgroen "nee" | |
+| Dommel | Bij "Ja, graag" staat een klein, dun "nee" | |
 | Kletsnet | Melding "3 nieuwe berichten", maar het is alleen reclame | |
 | Dommel | Om 21:00: "Tijd om te slapen, zoals je zelf instelde" | |
 | Klikkoop | Een vakje "Stuur mij aanbiedingen" staat al aangevinkt | |

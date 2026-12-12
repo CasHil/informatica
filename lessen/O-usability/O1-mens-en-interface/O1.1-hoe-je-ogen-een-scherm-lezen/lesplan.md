@@ -118,7 +118,7 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een knop lijkt niet op een knop: welke van de drie vragen? | A (Wat kan ik hier doen?) | voorkennis F1.1 | Voorbeeld uit F1.1 opnieuw bespreken |
-| 2 | 7 | Welke zoektaak blijft snel, ook met honderd elementen? | C (één geel rondje tussen groene rondjes) | 2 | Terug naar het spel, ronde 5; vraag "Hoeveel kenmerken moest je combineren?" |
+| 2 | 7 | Welke zoektaak blijft snel, ook met honderd elementen? | C (één geel rondje tussen donkerblauwe rondjes) | 2 | Terug naar het spel, ronde 5; vraag "Hoeveel kenmerken moest je combineren?" |
 | 3 | 10 | Wat doet je oog bij een regel tekst? | B (springt, staat stil, springt) | 1 | Terug naar "Speel blik af"; duimtest herhalen |
 | 4 | 13 | Een label staat even ver van twee velden. Wat doe je? | D (dichter bij zijn eigen veld) | 3 | Terug naar de stippen, klik 1 en 2 |
 | 5 | 16 | Schrijf drie veranderingen voor de pagina (wisbordje, show) | Minstens één verandering van kleur of grootte én één van afstand | 2 en 3 | Een tweede pagina op het bord, klassikaal |
@@ -189,7 +189,7 @@ Slide 19 is de afsluiting in één zin: je oog ziet maar een klein stuk scherp e
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Opvallen | opvallen | Je ziet een kenmerk zonder te zoeken, omdat het als enige anders is | Eén geel rondje tussen groene rondjes | Een geel rondje tussen gele vierkanten en groene rondjes |
+| Opvallen | opvallen | Je ziet een kenmerk zonder te zoeken, omdat het als enige anders is | Eén geel rondje tussen donkerblauwe rondjes | Een geel rondje tussen gele vierkanten en donkerblauwe rondjes |
 | Groeperen | groeperen | Je brein ziet wat dichtbij of gelijk is als één groep | Een label dicht bij zijn eigen veld | Een label even ver van twee velden |
 | Model | model | Een vereenvoudigd plaatje van hoe iets werkt, waarmee je voorspelt | Het oog als biologisch model, opvallen als cognitief model | De werkelijkheid zelf |
 

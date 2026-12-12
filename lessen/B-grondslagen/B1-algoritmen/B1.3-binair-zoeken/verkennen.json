@@ -3,14 +3,26 @@
     "component": "ZoekDemo",
     "slug": "zoeken-in-een-gesorteerde-rij",
     "titel": "Zoeken in een gesorteerde rij",
-    "intro": "Staan getallen van klein naar groot, dan vertelt één vakje je meer dan alleen of het goed is: het zegt ook aan welke kant je moet zoeken. Hier liggen 31 vakjes dicht, met achter elk een getal, op volgorde van klein naar groot. Je zoekt het getal bovenaan. Klik een vakje open en kijk wat het je vertelt. Hoe weinig vakjes heb je nodig?",
+    "intro": "Hier liggen 31 dichte vakjes. Achter elk vakje staat een getal, van klein naar groot. Zoek het getal bovenaan door vakjes open te klikken. Hoe weinig vakjes heb je nodig?",
     "begrippen": [
-      { "term": "Gesorteerd", "uitleg": "Op volgorde van klein naar groot. Het getal links van een vakje is altijd kleiner, het getal rechts altijd groter." }
+      {
+        "term": "Gesorteerd",
+        "uitleg": "Op volgorde van klein naar groot. Het getal links van een vakje is altijd kleiner, het getal rechts altijd groter."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Speel een ronde zonder hulp. Hoeveel vakjes had je nodig? Klik op **Nieuwe ronde** en probeer het met minder.", "antwoord": "Wie slim kiest, heeft er bij 31 vakjes nooit meer dan 5 nodig. Het geheim zit in welk vakje je als eerste opent." },
-      { "vraag": "Je opent een vakje en het getal is kleiner dan wat je zoekt. Welke vakjes hoef je dan nooit meer te openen? Zet **Toon wat wegvalt** aan om het te zien.", "antwoord": "Alle vakjes links ervan, en dat vakje zelf. Omdat de rij gesorteerd is, zijn die allemaal nog kleiner." },
-      { "vraag": "Klik op **Speel lineair af** en daarna op **Speel binair af**. Tel bij allebei de vakjes die opengaan. Waar komt het verschil vandaan?", "antwoord": "Lineair opent de vakjes één voor één van links naar rechts. Binair opent steeds het middelste vakje van wat er nog over is, zodat bij elke stap de helft afvalt." }
+      {
+        "vraag": "Speel een ronde zonder hulp. Hoeveel vakjes had je nodig? Klik op **Nieuwe ronde** en probeer het met minder.",
+        "antwoord": "Wie slim kiest, heeft er bij 31 vakjes nooit meer dan 5 nodig. Het geheim zit in welk vakje je als eerste opent."
+      },
+      {
+        "vraag": "Je opent een vakje en het getal is kleiner dan wat je zoekt. Welke vakjes hoef je dan nooit meer te openen? Zet **Toon wat wegvalt** aan om het te zien.",
+        "antwoord": "Alle vakjes links ervan, en dat vakje zelf. Omdat de rij gesorteerd is, zijn die allemaal nog kleiner."
+      },
+      {
+        "vraag": "Klik op **Speel lineair af** en daarna op **Speel binair af**. Tel bij allebei de vakjes die opengaan. Waar komt het verschil vandaan?",
+        "antwoord": "Lineair opent de vakjes één voor één van links naar rechts. Binair opent steeds het middelste vakje van wat er nog over is, zodat bij elke stap de helft afvalt."
+      }
     ],
     "kern": "In een gesorteerde rij vertelt één vakje je niet alleen of je het getal gevonden hebt, maar ook aan welke kant het staat. Open je steeds het midden, dan valt bij elke stap de helft af."
   },
@@ -18,22 +30,53 @@
     "component": "BinairSpoor",
     "slug": "binair-zoeken",
     "titel": "Binair zoeken",
-    "intro": "Binair zoeken is de snelle manier om een getal in een gesorteerde rij te vinden: je kijkt steeds in het midden en gooit de helft weg waar het getal niet kan staan. De wijzers **laag** en **hoog** laten zien welk stuk van de rij nog over is. Alles buiten dat stuk is afgevallen en wordt grijs. Onder de rij staat bij elke stap wat er gebeurt. Ga met **Volgende** door de stappen.",
+    "intro": "Binair zoeken vindt een getal in een gesorteerde rij door steeds in het midden te kijken. De wijzers **laag** en **hoog** laten zien welk stuk nog over is; de rest wordt grijs. Ga met **Volgende** door de stappen.",
     "begrippen": [
-      { "term": "Index", "uitleg": "Het nummer van een plek in de rij. De eerste plek heeft index 0." },
-      { "term": "Gesorteerd", "uitleg": "Op volgorde van klein naar groot. Alleen dan weet je aan welke kant een getal moet staan." },
-      { "term": "//", "uitleg": "Delen en naar beneden afronden op een heel getal. Dus 14 // 2 = 7 en 15 // 2 = 7. Zo vind je het midden." }
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in de rij. De eerste plek heeft index 0."
+      },
+      {
+        "term": "Gesorteerd",
+        "uitleg": "Op volgorde van klein naar groot. Alleen dan weet je aan welke kant een getal moet staan."
+      },
+      {
+        "term": "//",
+        "uitleg": "Delen en naar beneden afronden op een heel getal. Dus 14 // 2 = 7 en 15 // 2 = 7. Zo vind je het midden."
+      }
     ],
     "stappenMax": 12,
     "instellingen": {
-      "doel": { "label": "Het getal dat je zoekt", "uitleg": "Kies een getal uit de rij, of juist een getal dat er niet in staat.", "min": 0, "max": 99, "stap": 1 },
-      "lijst": { "label": "De gesorteerde rij", "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 20).", "max": 20 }
+      "doel": {
+        "label": "Het getal dat je zoekt",
+        "uitleg": "Kies een getal uit de rij, of juist een getal dat er niet in staat.",
+        "min": 0,
+        "max": 99,
+        "stap": 1
+      },
+      "lijst": {
+        "label": "De gesorteerde rij",
+        "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 20).",
+        "max": 20
+      }
     },
     "opdrachten": [
-      { "vraag": "Loop het voorbeeld door. Bij welke stap weet je zeker dat 37 rechts van het midden staat?", "antwoord": "Bij de eerste vergelijking: op het midden (index 7) staat 31. Dat is kleiner dan 37, dus laag springt naar 8." },
-      { "vraag": "Zet het getal dat je zoekt op **3**, het kleinste getal. Hoeveel vergelijkingen kost het nu? En met **70**, het grootste?", "antwoord": "Allebei 4. Bij binair zoeken staat het getal aan de rand niet achteraan in de rij: je vindt het even snel als een getal in het midden." },
-      { "vraag": "Zoek een getal dat **niet** in de rij staat, bijvoorbeeld 30. Wat gebeurt er met laag en hoog aan het eind?", "antwoord": "Laag wordt groter dan hoog. Dan is er niets meer over om te bekijken, en weet je zeker dat het getal er niet in staat." },
-      { "vraag": "Maak de rij ongesorteerd: 19, 3, 28, 14, 7, 23, 11, en zoek 19. Wat gaat er mis?", "antwoord": "Het programma zegt dat 19 er niet in zit, terwijl het op index 0 staat. Binair zoeken gooit een helft weg waarin het getal wél kan staan. Het werkt alleen als de rij gesorteerd is." }
+      {
+        "vraag": "Loop het voorbeeld door. Bij welke stap weet je zeker dat 37 rechts van het midden staat?",
+        "antwoord": "Bij de eerste vergelijking: op het midden (index 7) staat 31. Dat is kleiner dan 37, dus laag springt naar 8."
+      },
+      {
+        "vraag": "Zet het getal dat je zoekt op **3**, het kleinste getal. Hoeveel vergelijkingen kost het nu? En met **70**, het grootste?",
+        "antwoord": "Allebei 4. Bij binair zoeken staat het getal aan de rand niet achteraan in de rij: je vindt het even snel als een getal in het midden."
+      },
+      {
+        "vraag": "Zoek een getal dat **niet** in de rij staat, bijvoorbeeld 30. Wat gebeurt er met laag en hoog aan het eind?",
+        "antwoord": "Laag wordt groter dan hoog. Dan is er niets meer over om te bekijken, en weet je zeker dat het getal er niet in staat."
+      },
+      {
+        "vraag": "Maak de rij ongesorteerd: 19, 3, 28, 14, 7, 23, 11, en zoek 19. Wat gaat er mis?",
+        "antwoord": "Het programma zegt dat 19 er niet in zit, terwijl het op index 0 staat. Binair zoeken gooit een helft weg waarin het getal wél kan staan. Het werkt alleen als de rij gesorteerd is."
+      }
     ],
     "kern": "Binair zoeken houdt twee grenzen bij, laag en hoog. Elke vergelijking met het midden schuift één grens op, zodat de helft afvalt. Zijn laag en hoog elkaar voorbij, dan staat het getal er niet in."
   },
@@ -41,15 +84,27 @@
     "component": "Halveren",
     "slug": "halveren-tot-er-een-over-is",
     "titel": "Halveren tot er één over is",
-    "intro": "Bij binair zoeken valt na elke vergelijking de helft van de rij af. Hoe vaak kun je een rij halveren voordat er nog maar één getal over is? Dat is het aantal vergelijkingen dat je in het ergste geval nodig hebt. Elke balk is wat er nog over is als je in het midden kijkt. Kies een lengte van de rij en tel de balken.",
+    "intro": "Bij binair zoeken valt na elke vergelijking de helft af. Elke balk is wat er dan nog over is. Het aantal balken is het aantal vergelijkingen in het ergste geval. Kies een lengte en tel de balken.",
     "begrippen": [
-      { "term": "Het ergste geval", "uitleg": "De situatie waarin je het meeste werk hebt. Hier: het getal wordt pas bij de laatste vergelijking gevonden." }
+      {
+        "term": "Het ergste geval",
+        "uitleg": "De situatie waarin je het meeste werk hebt. Hier: het getal wordt pas bij de laatste vergelijking gevonden."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel vergelijkingen heb je in het ergste geval nodig bij een rij van 1000? Klik daarna op 1000.", "antwoord": "10. Na 10 keer halveren blijft er van 1000 nog maar één over." },
-      { "vraag": "Van 1000 naar 1 miljoen is 1000 keer zo veel. Hoeveel vergelijkingen komen erbij?", "antwoord": "Maar 10: van 10 naar 20. Bij lineair zoeken worden het er 1000 keer zo veel." },
-      { "vraag": "Klik op 8 miljard, ongeveer alle mensen op aarde. Waarom zijn het er zo weinig?", "antwoord": "33. Elke vergelijking halveert wat er over is. Je telt dus hoe vaak je kunt halveren tot er één over is, en niet hoeveel elementen er zijn." }
+      {
+        "vraag": "Voorspel eerst: hoeveel vergelijkingen heb je in het ergste geval nodig bij een rij van 1000? Klik daarna op 1000.",
+        "antwoord": "10. Na 10 keer halveren blijft er van 1000 nog maar één over."
+      },
+      {
+        "vraag": "Van 1000 naar 1 miljoen is 1000 keer zo veel. Hoeveel vergelijkingen komen erbij?",
+        "antwoord": "Maar 10: van 10 naar 20. Bij lineair zoeken worden het er 1000 keer zo veel."
+      },
+      {
+        "vraag": "Klik op 8 miljard, ongeveer alle mensen op aarde. Waarom zijn het er zo weinig?",
+        "antwoord": "33. Elke vergelijking halveert wat er over is. Je telt dus hoe vaak je kunt halveren tot er één over is, en niet hoeveel elementen er zijn."
+      }
     ],
-    "kern": "Een twee keer zo lange rij kost binair zoeken maar één vergelijking extra. Daarom blijft het snel, ook bij gigantische rijen. Wie logaritmen kent: dat aantal is ⌊log₂ n⌋ + 1."
+    "kern": "Een twee keer zo lange rij kost binair zoeken maar één vergelijking extra. Daarom blijft het snel, ook bij enorme rijen. Vwo: dat aantal is ⌊log₂ n⌋ + 1."
   }
 ]

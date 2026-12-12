@@ -27,13 +27,13 @@
       { "term": "Regel", "uitleg": "Een pijl met links een nonterminal en rechts waar je die door vervangt. `SOM → CIJFER` betekent: je mag SOM vervangen door CIJFER." }
     ],
     "onderschriften": [
-      "Je begint met het startsymbool **SOM**. Dat is een nonterminal (vet, groen): hij moet nog worden vervangen. Rechts van elke volgende rij staat de regel die je net gebruikte.",
+      "Je begint met het startsymbool **SOM**. Dat is een nonterminal (vet): hij moet nog worden vervangen. Rechts van elke volgende rij staat de regel die je net gebruikte.",
       "De regel `SOM → CIJFER + SOM` vervangt SOM door drie symbolen: CIJFER, het plusteken en weer SOM. Er staan nu twee nonterminals, CIJFER en SOM. Het plusteken is een terminal en blijft staan.",
       "De regel `CIJFER → 3` vervangt het eerste CIJFER door een 3. Dat is een terminal, dus de 3 blijft staan. Er is nog één nonterminal over: SOM.",
       "De regel `SOM → CIJFER` vervangt de SOM door een CIJFER. Zo stopt de som: er komt geen plusteken meer bij. Er staat nog één nonterminal.",
       "De regel `CIJFER → 4` maakt van het laatste CIJFER een 4. Nu staan er alleen terminals: `3 + 4` is een woord van de taal."
     ],
-    "intro": "Een grammatica maakt een woord in stappen. Je begint met één symbool en vervangt in elke stap een symbool door wat de regel zegt, tot er niets meer te vervangen is. Dit voorbeeld bouwt de som `3 + 4`. Elke rij is een tussenstand en rechts ervan staat de regel die je gebruikte. Symbolen die nog vervangen moeten worden (**nonterminals**) staan in vet groen, de symbolen die blijven staan (**terminals**) in letters met vaste breedte. Klik op **Volgende**.",
+    "intro": "Een grammatica maakt een woord in stappen. Je begint met één symbool en vervangt in elke stap een symbool door wat de regel zegt, tot er niets meer te vervangen is. Dit voorbeeld bouwt de som `3 + 4`. Elke rij is een tussenstand en rechts ervan staat de regel die je gebruikte. Symbolen die nog vervangen moeten worden (**nonterminals**) staan vet, de symbolen die blijven staan (**terminals**) in letters met vaste breedte. Klik op **Volgende**.",
     "opdrachten": [
       { "vraag": "Welk woord komt er na vier stappen uit?", "antwoord": "`3 + 4`. Het begint bij SOM en wordt stap voor stap vervangen tot er alleen terminals staan." },
       { "vraag": "Op welk symbool wordt de regel in elke stap toegepast?", "antwoord": "Op het eerste symbool van links dat bij de regel hoort: eerst SOM, dan het eerste CIJFER, dan SOM, dan het laatste CIJFER." },

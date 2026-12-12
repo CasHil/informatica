@@ -117,13 +117,13 @@ Practicumlessen en projectlessen wijken hiervan af; het lesplan zegt dan waarom.
 1. wat: welke opdrachten, per route;
 2. hoe: alleen of in een tweetal, en de eerste twee minuten zonder hulp;
 3. hoe lang: de timer;
-4. hulp: eerst de hulpkaart, dan je buur, dan de docent;
+4. hulp: eerst je buur, dan de docent;
 5. wat er met het werk gebeurt;
 6. wat je doet als je klaar bent.
 
 Op de slide staan hoogstens vier korte punten (zeven woorden per punt, dertig woorden samen); de rest zeg ik.
 
-**Hulp in drie stappen.** Eerst een hint in de vorm van een vraag, dan de eerste stap samen, pas daarna de uitleg. Op het werkblad staat de **hulpkaart** met vier vragen: Wat moet ik doen? (plannen) Klopt mijn aanpak tot nu toe? (bewaken) Heb ik mijn antwoord gecontroleerd? (controleren) Wat doe ik de volgende keer anders? (terugblikken).
+**Hulp in drie stappen.** Eerst een hint in de vorm van een vraag ("Wat moet je doen?", "Hoe controleer je dat?"), dan de eerste stap samen, pas daarna de uitleg. Die vragen stelt de docent; het werkblad heeft geen hulpkaart (helderheidsronde, december 2026). Hulp die de leerling echt nodig heeft, zoals een regel of een formule, staat als kader bij de opdracht.
 
 **Differentiatie.** Elke opdracht in de tabel van "Zelfstandig werken" heeft een soort: `demo` (voordoen), `vastzetting` (oefenen met hetzelfde type), `verdieping` (nieuwe situatie) of `synthese` (zelf iets bouwen of beredeneren). Een les met meerdere routes mag de leerling de route laten kiezen na een zelfcheck met sterren.
 
@@ -132,7 +132,7 @@ Op de slide staan hoogstens vier korte punten (zeven woorden per punt, dertig wo
 Dit onderdeel geldt voor programmeerlessen: alle lessen in domein D en elke les waarvan het werkblad code laat lezen of schrijven. Bij een andere les gelden de regels voor de opdrachten die code bevatten. Beginnende programmeurs leren eerst code nalopen (traceren), dan in woorden uitleggen wat die doet, en pas dan zelf schrijven. Bij een nieuwe constructie, zoals de eerste lus of functie, vallen leerlingen een stap terug.
 
 1. **Opener.** Een traceervraag ("welke waarde heeft `x` hierna?") of een uitlegvraag ("wat doet dit stukje code, in gewone woorden?"). Wie fout naloopt, is nog niet klaar om te schrijven.
-2. **Volgorde per nieuwe constructie.** Werkblad en lesplan gaan van traceren via uitleggen naar schrijven. Een opdracht zegt tussen haakjes welke van de drie het is.
+2. **Volgorde per nieuwe constructie.** Werkblad en lesplan gaan van traceren via uitleggen naar schrijven. Het lesplan en `antwoorden.md` zeggen welke van de drie een opdracht is; het werkblad niet, want de leerling heeft aan dat label niets.
 3. **Afbouwen.** Eerst een uitgewerkt voorbeeld, dan een aanvulopdracht (code met gaten of een deels ingevulde tabel), dan een lege opdracht.
 4. **Tweetallen.** Bij programmeren werken leerlingen in een tweetal met twee rollen: de bestuurder typt en zegt wat hij doet, de navigator denkt mee en let op fouten. Ze wisselen ongeveer elke 5 minuten. Ik stel de tweetallen samen en leg uit waarom.
 
@@ -150,7 +150,7 @@ Casper vond veel zinnen stroef (december 2026). Een taalronde over domein B, met
 
 - **Geen kommaschakels.** Twee hoofdzinnen krijgen een punt, puntkomma, dubbele punt of "en", "want", "dus" ertussen. Fout: "De kleinste gaat erachter, die wijzer schuift door."
 - **Een bijzin vooraan krijgt een komma voor de hoofdzin** ("Wat overblijft, is een terminal"). Geen komma tussen onderwerp en werkwoord in een gewone zin.
-- **Docentnotities zijn hele zinnen met "ik".** Niet "Klas zegt voor", "Alleen starten als …", "Minder dan 80% goed: slide 4" of een kale infinitief. Wel "De klas zegt het mee", "Begin pas als …", "Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien."
+- **Docentteksten zijn hele zinnen.** Het lesplan spreekt de docent aan met "je" of in de gebiedende wijs ("Begin pas als …"); de sprekersnotities in `slides.md` zijn in de ik-vorm, want dat is de tekst van de docent zelf. Niet "Klas zegt voor", "Alleen starten als …", "Minder dan 80% goed: slide 4" of een kale infinitief. Wel "De klas zegt het mee", "Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien."
 - **Citaten van de docent klinken als gesproken Nederlands** tegen vijftienjarigen, niet als een vertaling.
 - **Koppen en lijstpunten blijven kort, maar zijn natuurlijke zinsdelen** met lidwoord: "Het ergste geval", niet "Ergste geval"; "Dat kan, maar …", niet "Kan, maar …".
 - **"Dezelfde" of "hetzelfde"**, nooit een kaal "zelfde". De/het-woorden en "die/dat" kloppen.
@@ -191,7 +191,7 @@ Een les is klaar als alle punten kloppen.
 - [ ] `antwoorden.md` zet een RTTI-label (R, T1, T2 of I) bij elke vraag van het exit-ticket en elke opdracht van het werkblad.
 - [ ] De misconceptietabel heeft de kolommen Misconceptie, Herkennen, Voorkomen, Herstellen en Bron. De tabel `Begrippen` noemt één vaste term per kernbegrip, en de slides en het werkblad gebruiken die term.
 - [ ] In een programmeerles gaan de opdrachten per nieuwe constructie van traceren via uitleggen naar schrijven, bouwt de steun af (voorbeeld, aanvullen, leeg) en zijn tweetallen met bestuurder en navigator door de docent samengesteld.
-- [ ] Het werkblad heeft de hulpkaart met vier vragen.
+- [ ] Het werkblad volgt "Helderheid": één handeling per vraag, geen labels voor de docent, geen hulpkaart, alles wat de leerling nodig heeft staat erop.
 - [ ] Een spel of hulpmiddel in de les noemt het doel dat het dient. Is er geen doel, dan vervalt het.
 - [ ] Motivatie: de les zegt waarom de stof ertoe doet (relevantie), heeft een uitdaging op het niveau van de route (uitdaging), laat de leerling ergens kiezen, zoals de route of een extra opdracht (keuze), en geeft binnen de les terugkoppeling (feedback).
 
@@ -232,7 +232,7 @@ Zo breng je een bestaande les op één lijn met dit model. Voorbeeld: [B1.3](les
 7. **[L] Begeleide inoefening.** Zeg in één zin dat iedereen antwoordt, dat ik minstens drie seconden wacht en de beurt willekeurig geef, en dat "zijn er vragen?" niet het controlemoment is. Zorg dat elk controlemoment onder de 80% een vervolgactie heeft.
 8. **[L, S] Zelfstandig werken.** Schrijf de zes punten van de instructie (wat, hoe, hoe lang, hulp, wat gebeurt met het werk, wat als je klaar bent) in het lesplan, met twee minuten zonder hulp. Zet ze ook op de "Nu jij"-slide: hoogstens vier punten van zeven woorden en dertig woorden samen, met de bestaande timer. Laat de bestaande routes en minuten staan.
 9. **[L] Opdrachtentabel.** Voeg de kolom `Soort` toe (demo, vastzetting, verdieping, synthese). Voeg één feedbackvraag op het niveau van de aanpak toe, en zeg wat leerlingen onder de 80% doen: eerst met mij aan de makkelijkste opdracht.
-10. **[W] Werkblad.** Zet de hulpkaart met vier vragen bovenaan. In een programmeerles zet je achter de opdrachtletters tussen haakjes traceren, uitleggen of schrijven. Zet de opdrachten per constructie in die volgorde als dat zonder herschrijven kan, en maak anders alleen de labels. Wijzig geen vraag, getal of code.
+10. **[W] Werkblad.** Vervangen door de helderheidsronde hieronder: geen hulpkaart en geen labels op het werkblad. Zet de opdrachten per constructie van traceren via uitleggen naar schrijven als dat zonder herschrijven kan.
 11. **[L, A] Exit-ticket.** Zet bij elke vraag het doel. Voeg in het lesplan een regel toe waarin ik na de les het percentage per antwoord noteer ("Goed … %, fout … %") en wat ik dan aan het begin van de volgende les doe. Beloof niets over de inhoud van de volgende les dat daar niet staat. Zet in `antwoorden.md` de veelgemaakte foute antwoorden bij de vraag.
 12. **[A] RTTI.** Zet achter elke opdrachtletter en elke exit-ticketvraag in `antwoorden.md` een label: (R), (T1), (T2) of (I). Een vraag als "Wat snap je nog niet?" krijgt geen label.
 13. **[L] Misconcepties.** Maak van de tabel `Misconceptie | Herkennen | Voorkomen | Herstellen | Bron`. De oude kolom "Wat helpt" wordt Herstellen. Verzin Voorkomen en Bron niet: een bron is een echte verwijzing of "hypothese". Voeg boven de tabel een tabel `Begrippen` toe voor de twee of drie kernbegrippen, met één vaste term per begrip. Controleer dat de slides en het werkblad die term gebruiken.
@@ -240,5 +240,16 @@ Zo breng je een bestaande les op één lijn met dit model. Voorbeeld: [B1.3](les
 15. **[L, S] Eerste les van een unit:** voeg een overzichtsslide toe (de voorstructurering: wat de unit oplevert en hoe de lessen samenhangen, hoogstens vier punten) direct na de opener, met een regel in het lesplan. **Niet toevoegen** tenzij Casper erom vraagt: `### Klassenmanagement`, `### Evaluatie na de les` en keuze-routes met sterren.
 16. **Mag niet veranderen:** de inhoud van de les, code, antwoorden en getallen, het aantal klikken en de `clicks:`-waarden, de indices van `<Keuze>`, de tijden (behalve nodig voor punt 6) en de totale duur van 50 minuten. De rij "Gemaakt door" blijft gelijk.
 17. **Controleer.** Draai `python3 scripts/check_lessen.py`. Heb je slides gewijzigd, draai dan `node scripts/kiek.mjs <code>` en kijk naar de gewijzigde slides (overloop, woordgrenzen).
+
+## Helderheid (december 2026)
+
+Casper (12 december 2026): leerlingen en docenten mogen op geen enkel moment twijfelen wat er van ze gevraagd wordt. Duidelijkheid gaat boven alles, en teksten en opdrachten gaan terug naar het minimum. Waar deze regels botsen met iets hierboven, gelden deze.
+
+- **Werkblad.** Eén handeling per vraag, met het werkwoord vooraan. De kop zegt wat je doet; `(vwo)`, `(havo)` of `(extra)` staat in de kop als een opdracht niet voor iedereen is. Geen labels voor de docent (traceren, vastzetting, RTTI, huiswerk) en geen hulpkaart. Een regel, formule of voorbeeld die de leerling nodig heeft, staat als kader bij de opdracht. Alles om in te vullen staat op het blad. Hoogstens zeven opdrachten.
+- **Lesplan.** De elf koppen blijven. Spreek de docent aan met "je". Elk deel bij een slide begint met `**Slide 8, 6 minuten.**`. Hoogstens drie zinnen per alinea; stappen als genummerde lijst. Niets dubbel, geen verantwoording die de docent niet nodig heeft. Wat vervalt bij tijdgebrek staat als kader `> **Loopt de les uit?** …` onder het lesverloop.
+- **Geen "verzonnen".** Een app, persoon of dataset in een voorbeeld hoeft dat label niet.
+- **Kleuren.** Decks en visualisaties gebruiken het merk van de site (indigo, crème, zonnebloem; `addon/styles/merk.css`). Noem in tekst geen kleur die op het scherm anders is.
+
+De brief voor een ronde over bestaande lessen is [`briefs/helderheid.md`](briefs/helderheid.md); het voorbeeld is B1.3.
 
 Bronnen: learning/teaching-didactics.md in deze repository (TU Delft lerarenopleiding: SL4210, SL4310, SL4315, SL4202, SL4200, SL3462, CS4225).

@@ -78,31 +78,31 @@ const delen = computed(() => b.value.tekst.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filt
 <style scoped>
 .fw { width: 100%; max-width: 880px; }
 .fw-kolommen { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.fw-paneel { min-width: 0; background: rgb(27 31 28 / 0.04); border-radius: 14px; padding: 10px 12px 12px; }
+.fw-paneel { min-width: 0; background: rgb(31 29 82 / 0.04); border-radius: 14px; padding: 10px 12px 12px; }
 .fw-paneel h4 { margin: 0 0 8px; font-size: 18px; font-weight: 800; }
 .fw-code { display: flex; flex-direction: column; gap: 3px; min-height: 160px; }
 .fw-regel { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 3px 8px; border-radius: 8px; border: 2px solid transparent; transition: background 250ms ease; }
 .fw-regel code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 16px; white-space: pre; background: none; padding: 0; }
-.fw-rol { font-size: 12px; font-weight: 800; border-radius: 999px; padding: 1px 8px; white-space: nowrap; background: #1b1f1c; color: #f5efe0; }
-.fw-regel.is-begin { background: #b8cfb0; border-color: #3f6a4b; }
+.fw-rol { font-size: 12px; font-weight: 800; border-radius: 999px; padding: 1px 8px; white-space: nowrap; background: #1f1d52; color: #fbf7ec; }
+.fw-regel.is-begin { background: #d6d3e8; border-color: #4a4880; }
 .fw-regel.is-stop { background: #f6c9c4; border-color: #d62828; }
 .fw-regel.is-vernieuw { background: #f9e08b; border-color: #c99700; }
-.fw-regel.is-werk, .fw-regel.is-klaar { background: #fffdf6; border-color: #1e3a2b; }
+.fw-regel.is-werk, .fw-regel.is-klaar { background: #fffdf6; border-color: #1f1d52; }
 .fw-onder { display: flex; gap: 12px; align-items: stretch; margin-top: 10px; }
 .fw-vak { display: flex; flex-direction: column; align-items: center; min-width: 64px; }
-.fw-vak span { font-size: 12px; color: #625f55; }
-.fw-vak b { display: flex; align-items: center; justify-content: center; width: 54px; height: 40px; border: 3px solid #1e3a2b; border-radius: 8px; font-size: 22px; background: #fffdf6; }
-.fw-uit { flex: 1; min-width: 0; min-height: 56px; background: #1b1f1c; color: #f5efe0; border-radius: 8px; padding: 6px 10px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; display: flex; flex-direction: column; }
-.fw-leeg { color: #b8cfb0; }
+.fw-vak span { font-size: 12px; color: #5f5d84; }
+.fw-vak b { display: flex; align-items: center; justify-content: center; width: 54px; height: 40px; border: 3px solid #1f1d52; border-radius: 8px; font-size: 22px; background: #fffdf6; }
+.fw-uit { flex: 1; min-width: 0; min-height: 56px; background: #1f1d52; color: #fbf7ec; border-radius: 8px; padding: 6px 10px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; display: flex; flex-direction: column; }
+.fw-leeg { color: #d6d3e8; }
 p.fw-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
-p.fw-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
+p.fw-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(31 29 82 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (max-width: 640px) { .fw-kolommen { grid-template-columns: 1fr; } p.fw-tekst { font-size: 17px; } }
 @container dia (max-width: 700px) {
   .fw-kolommen { grid-template-columns: minmax(0, 1fr); }
   .fw-paneel h4 { font-size: 20px; }
   .fw-regel code { font-size: 18px; }
   .fw-rol { font-size: 16px; }
-  .fw-vak span { font-size: 16px; color: #625f55; }
+  .fw-vak span { font-size: 16px; color: #5f5d84; }
   .fw-uit { font-size: 18px; }
   p.fw-tekst { font-size: 20px; }
 }

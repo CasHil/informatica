@@ -10,11 +10,11 @@
       { "term": "Hexadecimaal", "uitleg": "Een manier om bits kort op te schrijven, met één teken per groepje van vier bits. Je gebruikt de cijfers 0 tot en met 9 en de letters A tot en met F." }
     ],
     "instellingen": {
-      "bits": { "label": "De rij bits", "uitleg": "Kies een rij.", "opties": ["000111100011101000101011", "111111110000000010101010", "010100001111001001011001"] }
+      "bits": { "label": "De rij bits", "uitleg": "Kies een rij.", "opties": ["000111110001110101010010", "111111110000000010101010", "010100001111001001011001"] }
     },
     "intro": "Een computer slaat alles op als bits, en een lange rij nullen en enen is moeilijk te lezen en over te schrijven. Daarom verdelen we de bits in groepjes van vier en geven we elk groepje één teken. Dat heet hexadecimaal. Hier zie je een rij van 24 bits. Klik op **Volgende**: eerst komen de groepjes, dan de waarde van elk groepje, dan het probleem met getallen van twee cijfers, en tot slot het teken van elk groepje. Onder de bits staat steeds wat er gebeurt.",
     "opdrachten": [
-      { "vraag": "Klik naar stap 2. Welk getal staat er bij elk groepje van de standaardrij?", "antwoord": "1, 14, 3, 10, 2 en 11. Elk groepje van vier bits is een getal van 0 tot en met 15." },
+      { "vraag": "Klik naar stap 2. Welk getal staat er bij elk groepje van de standaardrij?", "antwoord": "1, 15, 1, 13, 5 en 2. Elk groepje van vier bits is een getal van 0 tot en met 15." },
       { "vraag": "Klik naar stap 3. Welke getallen worden geel, en wat is het probleem?", "antwoord": "14, 10 en 11. Ze hebben twee cijfers voor één groepje. Dan weet je niet of `1 14 3` drie groepjes zijn of een ander getal." },
       { "vraag": "Klik naar stap 4. Welk teken krijgt elk groepje, en welke tekens zijn nieuw?", "antwoord": "1, E, 3, A, 2 en B. De cijfers 0 tot en met 9 blijven hetzelfde. Voor 10 tot en met 15 gebruik je de letters A tot en met F." },
       { "vraag": "Kies een andere rij en zeg eerst wat de tekens worden. Klik daarna naar het einde.", "antwoord": "Bij `111111110000000010101010` krijg je F, F, 0, 0, A en A: `1111` is 15 (F), `0000` is 0 en `1010` is 10 (A). Bij `010100001111001001011001` krijg je 5, 0, F, 2, 5 en 9." }
@@ -115,9 +115,9 @@
       { "term": "Byte", "uitleg": "Acht bits. Een byte is een getal van 0 tot en met 255 en past in precies twee hextekens." },
       { "term": "Hexadecimaal", "uitleg": "Een getalsysteem met zestien tekens: 0 tot en met 9 en A tot en met F, waarbij A is 10 en F is 15." }
     ],
-    "intro": "Websites en ontwerpprogramma's beschrijven een kleur met een kleurcode, zoals `#1E3A2B`. Die code bestaat uit drie bytes achter elkaar, als zes hextekens: de eerste twee staan voor rood, de volgende twee voor groen en de laatste twee voor blauw. Typ zelf een code van zes tekens, of klik op een kleur. Je ziet de kleur zelf, het getal van 0 tot en met 255 voor rood, groen en blauw, en daaronder de bits van elke byte.",
+    "intro": "Websites en ontwerpprogramma's beschrijven een kleur met een kleurcode, zoals `#1F1D52`. Die code bestaat uit drie bytes achter elkaar, als zes hextekens: de eerste twee staan voor rood, de volgende twee voor groen en de laatste twee voor blauw. Typ zelf een code van zes tekens, of klik op een kleur. Je ziet de kleur zelf, het getal van 0 tot en met 255 voor rood, groen en blauw, en daaronder de bits van elke byte.",
     "opdrachten": [
-      { "vraag": "Klik op **donkergroen** (`1E3A2B`). Hoeveel rood, groen en blauw zit erin?", "antwoord": "Rood 30 (`1E`), groen 58 (`3A`) en blauw 43 (`2B`). Groen is het grootst, dus de kleur is groenig." },
+      { "vraag": "Klik op **donkerblauw** (`1F1D52`). Hoeveel rood, groen en blauw zit erin?", "antwoord": "Rood 31 (`1F`), groen 29 (`1D`) en blauw 82 (`52`). Blauw is het grootst en alle drie zijn laag, dus de kleur is donkerblauw." },
       { "vraag": "Klik op **zwart** en daarna op **wit**. Welke getallen horen erbij?", "antwoord": "Zwart is `000000`: van alle drie 0, geen licht. Wit is `FFFFFF`: alle drie 255, het meeste licht." },
       { "vraag": "Typ de code `FF0000`. Welke kleur krijg je, en waarom?", "antwoord": "Felrood. Rood is `FF` (255), groen en blauw zijn `00` (0)." },
       { "vraag": "Typ `00FF00` en `0000FF`. Wat gebeurt er met de kleuren?", "antwoord": "`00FF00` is felgroen en `0000FF` is felblauw. Op welke plek de `FF` staat, bepaalt welke kleur het is." }

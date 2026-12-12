@@ -1,6 +1,6 @@
 # Brief: WCAG 2.1 AA in the lesson components
 
-Casper's requirement (12 December 2026): every slide and every `/vis/` page meets WCAG 2.1 level AA. The main failure is contrast: components dim things with `opacity` (0.2 to 0.4) or use light colours, so text drops to 1.3:1 where 4.5:1 is needed.
+Casper's requirement (12 December 2026): every slide and every `/visualisaties/` page meets WCAG 2.1 level AA. The main failure is contrast: components dim things with `opacity` (0.2 to 0.4) or use light colours, so text drops to 1.3:1 where 4.5:1 is needed.
 
 Read first: `AGENTS.md` (this project) and the component you change. Change only styling and accessibility attributes; never what a component shows or teaches, and keep its look as close as you can.
 
@@ -14,17 +14,18 @@ Read first: `AGENTS.md` (this project) and the component you change. Change only
 
 ## Colours that pass (contrast ratios)
 
-| text \ background | cream #F5EFE0 | code #EDE5D0 | sage #B8CFB0 | white | sunflower #F2B705 | forest #1E3A2B |
-| --- | --- | --- | --- | --- | --- | --- |
-| ink #1B1F1C | 14.5 | 13.3 | 10.0 | 16.7 | 9.2 | 1.4 |
-| forest #1E3A2B | 10.8 | 9.9 | 7.4 | 12.4 | 6.8 | 1.0 |
-| moss #3F6A4B | 5.4 | 5.0 | **3.7** | 6.2 | **3.4** | 2.0 |
-| muted #625F55 | 5.6 | 5.1 | **3.8** | 6.4 | **3.5** | 1.9 |
-| red #A4262C | 6.3 | 5.8 | **4.4** | 7.3 | **4.0** | 1.7 |
-| cream #F5EFE0 | 1.0 | 1.1 | 1.5 | 1.2 | 1.6 | 10.8 |
-| sunflower #F2B705 | 1.6 | 1.5 | 1.1 | 1.8 | 1.0 | 6.8 |
+Since 12 December 2026 decks and visualisations use the site's palette (`addon/styles/merk.css`). The theme variables keep their old names: `--c-forest` and `--c-ink` are indigo, `--c-moss` is muted indigo, `--c-sage` is lavender.
 
-Bold numbers fail for normal text. So: moss, muted and red are fine on cream, code and white, not on sage or sunflower (use forest or ink there). Sunflower is a background or a marker, never text on a light background. For muted ("done") text use `#625F55`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
+| text \ background | cream #FBF7EC | code #F3EDDD | lavender (sage) #D6D3E8 | white | sunflower #F2B705 | indigo #1F1D52 |
+| --- | --- | --- | --- | --- | --- | --- |
+| indigo (forest, ink) #1F1D52 | 14.5 | 13.3 | 10.6 | 15.5 | 8.5 | 1.0 |
+| muted indigo (moss) #4A4880 | 7.8 | 7.1 | 5.7 | 8.3 | 4.6 | **1.9** |
+| muted #5F5D84 | 5.8 | 5.3 | **4.2** | 6.2 | **3.4** | **2.5** |
+| red #A4262C | 6.8 | 6.2 | 5.0 | 7.3 | **4.0** | **2.1** |
+| cream #FBF7EC | 1.0 | **1.1** | **1.4** | **1.1** | **1.7** | 14.5 |
+| sunflower #F2B705 | **1.7** | **1.6** | **1.2** | **1.8** | 1.0 | 8.5 |
+
+Bold numbers fail for normal text. So: moss and red are fine on every light background except sunflower; muted `#5F5D84` only on cream, code and white. On sunflower use indigo. Sunflower is a background or a marker, never text on a light background. For muted ("done") text use `#5F5D84`. Other background colours a component uses: compute the ratio (the formula is in `scripts/contrast.js`).
 
 ## How to check
 

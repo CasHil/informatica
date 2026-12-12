@@ -65,28 +65,28 @@ const binnen = (i: number) => stap.value >= 3 && i >= van.value && i < tot.value
 
 <style scoped>
 .ts { width: 100%; max-width: 880px; }
-.ts-code { display: inline-block; font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 24px; background: #fffdf6; border: 2px solid #1e3a2b; border-radius: 10px; padding: 4px 14px; }
+.ts-code { display: inline-block; font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 24px; background: #fffdf6; border: 2px solid #1f1d52; border-radius: 10px; padding: 4px 14px; }
 .ts-band { position: relative; display: flex; margin: 50px 0 60px; }
-.ts-vak { flex: 1 1 0; min-width: 0; aspect-ratio: 1 / 1.1; border: 3px solid #1e3a2b; margin-left: -3px; background: #fffdf6; display: flex; align-items: center; justify-content: center; transition: background 250ms ease, opacity 250ms ease; }
+.ts-vak { flex: 1 1 0; min-width: 0; aspect-ratio: 1 / 1.1; border: 3px solid #1f1d52; margin-left: -3px; background: #fffdf6; display: flex; align-items: center; justify-content: center; transition: background 250ms ease, opacity 250ms ease; }
 .ts-vak:first-child { margin-left: 0; }
 .ts-vak b { font-size: 26px; font-family: ui-monospace, Menlo, Consolas, monospace; }
 .ts-vak.is-binnen { background: #f2b705; }
-.ts-vak.is-buiten { border-style: dashed; border-color: #625f55; color: #625f55; }
+.ts-vak.is-buiten { border-style: dashed; border-color: #5f5d84; color: #5f5d84; }
 .ts-streepjes { position: absolute; left: 0; right: 0; top: 0; bottom: 0; pointer-events: none; }
 .ts-streep { position: absolute; top: -8px; bottom: -26px; width: 0; border-left: 2px dashed transparent; }
-.ts-nr { position: absolute; bottom: -22px; left: 0; transform: translateX(-50%); font-size: 14px; color: #625f55; }
+.ts-nr { position: absolute; bottom: -22px; left: 0; transform: translateX(-50%); font-size: 14px; color: #5f5d84; }
 .ts-streep.is-start, .ts-streep.is-stop { border-left: 4px solid #d62828; }
-.ts-streep.is-stop { border-left-color: #1e3a2b; }
-.ts-streep.is-start .ts-nr, .ts-streep.is-stop .ts-nr { font-weight: 800; color: #1b1f1c; }
-.ts-label { position: absolute; top: -34px; left: 0; transform: translateX(-50%); font-size: 14px; font-weight: 800; border-radius: 999px; padding: 1px 10px; color: #f5efe0; background: #a4262c; }
-.ts-label.is-stop { background: #1e3a2b; }
+.ts-streep.is-stop { border-left-color: #1f1d52; }
+.ts-streep.is-start .ts-nr, .ts-streep.is-stop .ts-nr { font-weight: 800; color: #1f1d52; }
+.ts-label { position: absolute; top: -34px; left: 0; transform: translateX(-50%); font-size: 14px; font-weight: 800; border-radius: 999px; padding: 1px 10px; color: #fbf7ec; background: #a4262c; }
+.ts-label.is-stop { background: #1f1d52; }
 .ts-uit { display: flex; align-items: center; gap: 14px; }
-.ts-pijl { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 18px; color: #625f55; }
+.ts-pijl { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 18px; color: #5f5d84; }
 .ts-pijl::after { content: ' ="'; }
 .ts-resultaat { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 24px; min-width: 40px; opacity: 0; transition: opacity 300ms ease; }
 .ts-resultaat.is-aan { opacity: 1; }
 p.ts-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
-p.ts-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
+p.ts-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(31 29 82 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (prefers-reduced-motion: reduce) { .ts-vak, .ts-resultaat { transition: none; } }
 @media (max-width: 640px) { .ts-vak b { font-size: 18px; } p.ts-tekst { font-size: 17px; } }
 @container dia (max-width: 700px) {

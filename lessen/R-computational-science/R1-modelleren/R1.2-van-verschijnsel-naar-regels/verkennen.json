@@ -15,7 +15,7 @@
       }
     ],
     "onderschriften": [
-      "Zes metingen van de thee (groene punten), de gestippelde lijn is de kamer van 20 graden. We zoeken wat de metingen met elkaar te maken hebben.",
+      "Zes metingen van de thee (donkerblauwe punten), de gestippelde lijn is de kamer van 20 graden. We zoeken wat de metingen met elkaar te maken hebben.",
       "Kolom daling: hoeveel graden de thee in elke stap van 5 minuten zakt. Dat is 6, 5, 5, 5 en 4. De daling wordt kleiner.",
       "Kolom verschil: hoeveel warmer de thee is dan de kamer aan het begin van de stap. Dat is 60, 54, 49, 44 en 39. Dit wordt ook kleiner.",
       "Kolom daling : verschil: de daling gedeeld door het verschil. Steeds komt er ongeveer 0,10 uit. Per stap verdwijnt dus ongeveer 10% van het verschil met de kamer.",
@@ -57,7 +57,7 @@
     "component": "ModelLijn",
     "slug": "de-juiste-factor-kiezen",
     "titel": "De juiste factor kiezen",
-    "intro": "Een model van afkoeling gebruikt een **factor**: het deel van het verschil met de kamer dat in elke stap van 5 minuten verdwijnt. De groene punten zijn metingen aan een kopje thee in een kamer van 20 graden. De gele lijn is wat het model uitrekent met de factor die je kiest. Probeer de drie knoppen en kijk wanneer de lijn door de punten loopt.",
+    "intro": "Een model van afkoeling gebruikt een **factor**: het deel van het verschil met de kamer dat in elke stap van 5 minuten verdwijnt. De donkerblauwe punten zijn metingen aan een kopje thee in een kamer van 20 graden. De gele lijn is wat het model uitrekent met de factor die je kiest. Probeer de drie knoppen en kijk wanneer de lijn door de punten loopt.",
     "begrippen": [
       {
         "term": "Factor",

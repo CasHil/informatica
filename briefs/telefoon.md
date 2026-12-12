@@ -1,6 +1,6 @@
 # Brief: visualisations that work on a phone
 
-Every visualisation on /vis/ must be readable and fully usable on a phone (375px wide, touch). The deck must look exactly as before.
+Every visualisation on /visualisaties/ must be readable and fully usable on a phone (375px wide, touch). The deck must look exactly as before.
 
 ## How the stage works now
 
@@ -10,7 +10,7 @@ Every visualisation on /vis/ must be readable and fully usable on a phone (375px
 - **Narrow screen:** the stage gets narrower instead of smaller. On a 375px phone it is about 475px wide, at 70% scale, so 24px slide text is about 17px on the screen.
 - **Content that can't get that narrow:** the stage widens to what the content needs, then scales down. The text gets small, and `vis-test` reports that.
 
-The stage is a CSS container named `dia`. In the deck, slides are always about 980px wide and there is no `dia` container, so rules inside `@container dia (…)` only ever apply on /vis/.
+The stage is a CSS container named `dia`. In the deck, slides are always about 980px wide and there is no `dia` container, so rules inside `@container dia (…)` only ever apply on /visualisaties/.
 
 Components that compute geometry in script (SVG coordinates, absolute positions) can read the stage width:
 

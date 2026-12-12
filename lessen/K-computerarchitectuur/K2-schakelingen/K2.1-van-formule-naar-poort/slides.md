@@ -165,7 +165,7 @@ clicks: 3
 
 <!--
 VOORDOEN (0:15 tot 0:19). Doel 2. Eén klik per denkstap. Ik zeg hardop:
-Klik 0: "Dit is een schakeling met drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een groene is 0."
+Klik 0: "Dit is een schakeling met drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een blauwe is 0."
 Klik 1: "Welke poort kan ik nu uitrekenen? De OR: zijn beide ingangen bekend? Ja, A en B. B is 1, dus OR is 1."
 Klik 2: "De NOT heeft maar C nodig. C is 1, NOT draait om: 0."
 Klik 3: "De AND moet wachten tot de OR en de NOT klaar zijn. Nu zijn ze allebei bekend: 1 en 0. AND geeft 0. De lamp blijft uit."

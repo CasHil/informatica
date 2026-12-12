@@ -53,7 +53,7 @@ const kanten = computed(() => [
   font-family: var(--f-mono);
   font-size: 15px;
   line-height: 1.5;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 8px 0;
 }
@@ -64,7 +64,7 @@ const kanten = computed(() => [
   transition: background-color 0.25s ease, opacity 0.25s ease;
 }
 .vt-regel.is-aan { background: var(--c-sunflower); border-left-color: var(--c-forest); font-weight: 700; }
-.vt-regel.is-dof, .vt-regel.is-dof * { color: #625f55; }
+.vt-regel.is-dof, .vt-regel.is-dof * { color: #5f5d84; }
 .slidev-layout p.vt-zeg {
   grid-column: 1 / -1;
   font-size: 21px;

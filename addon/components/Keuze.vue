@@ -64,13 +64,16 @@ const letters = 'ABCDEF'
 .keuze-tekst { position: relative; }
 /* Na het onthullen: de foute antwoorden worden rustiger, maar blijven leesbaar (WCAG AA). */
 .keuze.is-onthuld > li:not(.is-goed) .keuze-letter,
-.keuze.is-onthuld > li:not(.is-goed) .keuze-tekst { color: #625F55; font-weight: 300; }
+.keuze.is-onthuld > li:not(.is-goed) .keuze-tekst { color: #5F5D84; font-weight: 300; }
 .keuze.is-onthuld > li:not(.is-goed) .keuze-tekst { text-decoration: line-through; text-decoration-thickness: 1.5px; }
+/* Het goede antwoord krijgt de markering van de site (zie styles/merk.css). */
 .keuze.is-onthuld > li.is-goed .keuze-tekst {
-  background: var(--c-sunflower);
+  background: var(--c-mark, rgb(242 183 5 / 0.5));
   color: var(--c-ink);
-  border-radius: var(--r-sm);
-  padding: 0 0.2em;
+  border-radius: 3px;
+  padding: 0.05em 0.15em;
   font-weight: 700;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 </style>

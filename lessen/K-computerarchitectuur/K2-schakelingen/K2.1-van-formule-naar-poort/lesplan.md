@@ -88,7 +88,7 @@ De tijden tellen op tot 50 minuten: 3 + 7 + 1 + 4 + 6 + 6 + 6 + 12 + 4 + 1 = 50 
 
 | Klik | Wat ik zeg |
 | --- | --- |
-| 0 | "Drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een groene 0." |
+| 0 | "Drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een blauwe 0." |
 | 1 | "Welke poort kan ik nu uitrekenen? De OR: beide ingangen zijn bekend. B is 1, dus OR is 1." |
 | 2 | "De NOT heeft maar C nodig. C is 1, NOT draait om: 0." |
 | 3 | "De AND moet wachten tot de OR en de NOT klaar zijn. Nu zijn ze allebei bekend: 1 en 0. AND geeft 0. De lamp blijft uit." |
@@ -191,7 +191,7 @@ Slide 18 is de vooruitblik: met poorten kun je rekenen. Hoe tel je twee bits op?
 | Een poort kan zijn uitgang bepalen zonder alle ingangen | Rekent de AND uit voor de OR klaar is (slide 10) | Bij het voordoen steeds vragen: "Zijn alle ingangen bekend?" | "Pas uitrekenen als al zijn ingangen bekend zijn" | Hypothese |
 | Eén letter, één poort | Tekent voor elke letter een poort (controle 4, antwoord A of D) | Zeggen dat de letters schakelaars zijn en de operatoren poorten | Eén operator, één poort; de letters zijn schakelaars | Hypothese |
 | Parallel is AND en serie is OR (omgedraaid) | Antwoord bij opdracht 1 omgedraaid | Eerst voorspellen, dan de kring testen (slide 4 en 5) | De kring: in serie moet de stroom door allebei | Hypothese |
-| Een draad kan 1 en 0 tegelijk zijn | Zet twee waarden op één draad (opdracht 3) | De draden kleuren: geel is 1, groen is 0 | Elke draad heeft één waarde per schakelaarstand | Hypothese |
+| Een draad kan 1 en 0 tegelijk zijn | Zet twee waarden op één draad (opdracht 3) | De draden kleuren: geel is 1, blauw is 0 | Elke draad heeft één waarde per schakelaarstand | Hypothese |
 
 ## Materiaal
 

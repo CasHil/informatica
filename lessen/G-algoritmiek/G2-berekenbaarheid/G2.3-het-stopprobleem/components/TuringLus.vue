@@ -101,7 +101,7 @@ const tekst = computed(() => {
 .tl-regel span { grid-column: 2 / 4; }
 .tl-regel.is-nu code { background: var(--c-sunflower); color: var(--c-ink); }
 .tl-machine { background: var(--c-sage); color: var(--c-ink); border-radius: var(--r-sm); padding: 8px 12px; margin-bottom: 8px; }
-.tl-machine.is-klaar { box-shadow: inset 0 0 0 3px #3f6a4b; }
+.tl-machine.is-klaar { box-shadow: inset 0 0 0 3px #4a4880; }
 .tl-kop { display: flex; gap: 14px; align-items: baseline; font-size: 18px; }
 .tl-status { margin-left: auto; font-weight: 700; }
 .tl-lint { display: flex; gap: 6px; margin-top: 6px; }

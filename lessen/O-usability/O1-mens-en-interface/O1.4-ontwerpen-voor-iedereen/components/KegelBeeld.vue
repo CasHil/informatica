@@ -66,8 +66,8 @@ const soorten = [
   background: var(--c-forest); color: var(--c-cream);
   display: grid; place-items: center; font-size: 28px;
 }
-.kg-soort.is-weg { color: #625F55; text-decoration: line-through; }
-.kg-soort.is-weg small { color: #625F55; }
+.kg-soort.is-weg { color: #5F5D84; text-decoration: line-through; }
+.kg-soort.is-weg small { color: #5F5D84; }
 .kg-soort.is-weg .kg-letter { background: var(--c-sage); color: var(--c-forest); text-decoration: none; }
 .kg-lamp { margin-bottom: 18px; }
 .kg-naam { display: flex; align-items: center; gap: 12px; font-size: 24px; font-weight: 700; }
@@ -75,10 +75,10 @@ const soorten = [
 .kg-balken { opacity: 0; transition: opacity 0.3s; margin-top: 6px; }
 .kg-balken.is-zichtbaar { opacity: 1; }
 .kg-balkrij { display: grid; grid-template-columns: 30px 1fr 50px; align-items: center; gap: 10px; font-size: 22px; margin: 4px 0; transition: opacity 0.3s; }
-.kg-balkrij.is-weg { color: #625F55; }
+.kg-balkrij.is-weg { color: #5F5D84; }
 .kg-balkrij.is-weg span, .kg-balkrij.is-weg em { text-decoration: line-through; }
-.kg-balkrij.is-weg .kg-vak { outline: 2px dashed #625F55; outline-offset: -2px; }
-.kg-balkrij.is-weg .kg-vul { background: repeating-linear-gradient(45deg, #625F55 0 4px, transparent 4px 8px); }
+.kg-balkrij.is-weg .kg-vak { outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.kg-balkrij.is-weg .kg-vul { background: repeating-linear-gradient(45deg, #5F5D84 0 4px, transparent 4px 8px); }
 .kg-vak { height: 22px; background: #E7E0CC; border-radius: 4px; overflow: hidden; }
 .kg-vul { height: 100%; background: var(--c-forest); transition: width 0.3s; }
 .kg-vul.is-m { background: var(--c-moss); }

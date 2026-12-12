@@ -258,7 +258,7 @@
     "titel": "Een boom in volgorde doorlopen",
     "stappen": 15,
     "stappenMax": 17,
-    "intro": "In een zoekboom staat links van elke knoop alles wat kleiner is en rechts alles wat groter is. Dat levert een handige truc op: als je de boom doorloopt met de regel 'eerst alles links, dan de knoop zelf, dan alles rechts', krijg je alle getallen op volgorde van klein naar groot. Je ziet een boom met acht getallen. De rode pijl is de wijzer, bezochte knopen kleuren groen en onderaan staat de lijst die ontstaat. Ga met **Volgende** door de boom.",
+    "intro": "In een zoekboom staat links van elke knoop alles wat kleiner is en rechts alles wat groter is. Dat levert een handige truc op: als je de boom doorloopt met de regel 'eerst alles links, dan de knoop zelf, dan alles rechts', krijg je alle getallen op volgorde van klein naar groot. Je ziet een boom met acht getallen. De rode pijl is de wijzer, bezochte knopen worden donker en onderaan staat de lijst die ontstaat. Ga met **Volgende** door de boom.",
     "begrippen": [
       {
         "term": "Zoekboom",

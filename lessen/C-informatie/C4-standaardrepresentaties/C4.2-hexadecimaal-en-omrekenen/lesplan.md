@@ -80,11 +80,11 @@ Bewust niet in deze les: rekenen in hex (optellen, vermenigvuldigen), octaal, en
 **Ontdekken (slide 3 tot en met 6, 9 minuten).**
 
 1. Slide 3 (2 minuten). De klas schrijft de 24 bits van het scherm over op het wisbordje, in 30 seconden. Daarna wisselen ze met hun tafelgenoot en controleren elkaar: hoeveel fouten? Waar gingen ze mis?
-2. Slide 4 (3 minuten). Opdracht 1 op het werkblad, in tweetallen: schrijf dezelfde bits korter op, in een schrift dat je zelf verzint. De tafelgenoot moet het kunnen terugzetten. Ik luister naar de ideeën. Verwacht: groepjes met een eigen teken, of de bytes als gewoon getal (30 58 43). Dat tweede is een goed kortschrift, maar terugzetten kost rekenwerk uit C4.1.
-3. Slide 5 (3 minuten). Ik laat de klas eerst zeggen wat ze verzonnen, dan klik ik: groepjes van vier, elk groepje als getal (1, 14, 3, 10, 2, 11), de getallen van 10 en meer zijn lastig (twee cijfers voor één groepje), dan één teken per groepje met de letters.
+2. Slide 4 (3 minuten). Opdracht 1 op het werkblad, in tweetallen: schrijf dezelfde bits korter op, in een schrift dat je zelf verzint. De tafelgenoot moet het kunnen terugzetten. Ik luister naar de ideeën. Verwacht: groepjes met een eigen teken, of de bytes als gewoon getal (31 29 82). Dat tweede is een goed kortschrift, maar terugzetten kost rekenwerk uit C4.1.
+3. Slide 5 (3 minuten). Ik laat de klas eerst zeggen wat ze verzonnen, dan klik ik: groepjes van vier, elk groepje als getal (1, 15, 1, 13, 5, 2), de getallen van 10 en meer zijn lastig (twee cijfers voor één groepje), dan één teken per groepje met de letters.
 4. Slide 6 (1 minuut). Pas nu de naam: hexadecimaal.
 
-Ik zeg tot slide 5, klik 4 niets over hex of letters. Vragen die helpen: "Waarom vier bits?" (er zijn dan 16 groepjes, precies zoveel tekens als je nodig hebt), "Wat gaat er mis bij 114310211?"
+Ik zeg tot slide 5, klik 4 niets over hex of letters. Vragen die helpen: "Waarom vier bits?" (er zijn dan 16 groepjes, precies zoveel tekens als je nodig hebt), "Wat gaat er mis bij 11511352?"
 
 ## Voordoen (hardop denken)
 

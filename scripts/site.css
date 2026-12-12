@@ -2,7 +2,7 @@
    It follows cashil.dev's DESIGN.md: cream page, indigo text and panels, one sunflower for
    the filled button, the current tab, markers and bullets; Bricolage Grotesque 800 for
    headings and Figtree for text; full pills, 32/40px panel corners, hairline lists.
-   The decks keep their own slidev-brand theme. */
+   Decks and visualisations wear the same brand through addon/styles/merk.css. */
 :root {
   --cream: #fbf7ec; --indigo: #1f1d52; --sunflower: #f2b705; --body: #383664;
   --muted: #5f5d84; --rule: #e6dec9; --track: #f3eddd; --wit: #ffffff;
@@ -164,7 +164,7 @@ main { padding-bottom: 48px; }
   a { text-decoration: none; }
 }
 
-/* Visualisation pages (/vis/). The explorer itself is styled in scripts/vis/verkenner.css. */
+/* Visualisation pages (/visualisaties/). The explorer itself is styled in scripts/vis/verkenner.css. */
 .vis-kop .lead p { margin: 0; }
 .vis-kop .lead { max-width: 40em; }
 .verkenner { margin: 0 0 48px; min-height: 200px; }
@@ -182,7 +182,7 @@ main { padding-bottom: 48px; }
 @media print { .verkenner { display: none; } }
 .paneel strong, .paneel b { color: var(--sunflower); }
 
-/* /vis/ index: search, then each domain folds open. */
+/* /visualisaties/ index: search, then each domain folds open. */
 .vis-zoek { margin: 28px 0 40px; display: flex; flex-direction: column; gap: 6px; }
 .vis-zoek label { font-weight: 700; color: var(--indigo); }
 .vis-zoek input { font: 400 18px/1.3 var(--sans); padding: 12px 16px; min-height: 48px; border: 1px solid var(--rule); border-radius: 14px; background: var(--wit); color: var(--body); max-width: 560px; }
@@ -224,3 +224,88 @@ main { padding-bottom: 48px; }
 .vis-begrippen dt { display: inline; font-weight: 700; color: var(--indigo); }
 .vis-begrippen dt::after { content: ': '; }
 .vis-begrippen dd { display: inline; margin: 0; }
+
+/* ---------- Lesson plan: facts card, contents, timeline, sections (lesplanHtml in site.mjs) ---------- */
+.chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 10px; border-radius: 999px; background: var(--track); color: var(--indigo); font: 700 14px/1.6 var(--sans); white-space: nowrap; vertical-align: 0.1em; font-variant-numeric: tabular-nums; }
+.chip.zacht { background: rgb(242 183 5 / 0.35); }
+.lesplan-tekst { max-width: none; }
+.lesplan-tekst > .lesplan-raam > .lp-kolom > h1, .lesplan-tekst h1:first-child { display: none; }
+.lesplan-raam { display: grid; gap: 32px; }
+.lp-kolom { min-width: 0; max-width: 760px; }
+.inhoud { background: var(--track); border-radius: 20px; padding: 16px 20px; font-size: 16px; }
+.inhoud p { margin: 0 0 6px; font-weight: 700; color: var(--indigo); }
+.inhoud ol { margin: 0; padding: 0; list-style: none; columns: 2 12em; column-gap: 24px; counter-reset: inh; }
+.inhoud li { counter-increment: inh; break-inside: avoid; }
+.inhoud a { display: flex; gap: 8px; padding: 4px 0; color: var(--body); text-decoration: none; line-height: 1.35; }
+.inhoud a::before { content: counter(inh); flex: none; width: 1.4em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.inhoud a:hover { color: var(--indigo); text-decoration: underline; text-decoration-color: var(--sunflower); }
+@media (min-width: 1100px) {
+  .lesplan-raam { grid-template-columns: 220px minmax(0, 1fr); gap: 48px; align-items: start; }
+  .inhoud { position: sticky; top: 24px; background: none; padding: 4px 0 0; max-height: calc(100vh - 48px); overflow: auto; }
+  .inhoud ol { columns: auto; }
+  .inhoud a { padding: 5px 0; }
+}
+
+.feitenkaart { margin: 0 0 8px; padding: 20px 24px; border-radius: 24px; background: var(--wit); box-shadow: inset 0 0 0 1px var(--rule); display: grid; gap: 14px 32px; }
+.feitenkaart div { min-width: 0; }
+.feitenkaart dt { font-size: 14px; font-weight: 700; color: var(--muted); }
+.feitenkaart dd { margin: 2px 0 0; font-size: 17px; line-height: 1.45; color: var(--body); }
+@media (min-width: 720px) { .feitenkaart { grid-template-columns: 1fr 1fr; } .feitenkaart div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
+.lesplan-tekst { counter-reset: deel; }
+.lp-deel { counter-increment: deel; margin-top: 56px; scroll-margin-top: 24px; }
+.lp-deel > h2 { display: flex; align-items: baseline; gap: 12px; margin-top: 0 !important; }
+.lp-deel > h2::before { content: counter(deel); flex: none; display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: var(--indigo); color: var(--cream); font: 800 18px/1 var(--display); transform: translateY(-3px); }
+.lp-deel h3 { font-size: 20px; }
+.moment { margin-top: 20px; }
+.moment .chip { margin-right: 4px; }
+.lp-deel blockquote { background: var(--track); border-left: 0; border-radius: 16px; padding: 12px 18px; }
+.lp-deel blockquote p { margin: 0; }
+
+.tijdlijn { list-style: none; margin: 16px 0 0; padding: 0; position: relative; }
+.tijdlijn::before { content: ''; position: absolute; left: 31px; top: 12px; bottom: 12px; width: 2px; background: var(--rule); }
+.tijdlijn li { position: relative; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 10px 0; }
+.tijdlijn .tijd { justify-self: center; align-self: start; position: relative; z-index: 1; padding: 3px 0; width: 56px; text-align: center; border-radius: 999px; background: var(--indigo); color: var(--cream); font: 700 15px/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.tijdlijn .stap { background: var(--wit); border-radius: 16px; box-shadow: inset 0 0 0 1px var(--rule); padding: 12px 16px; }
+.tijdlijn .stap p { margin: 0; font-size: 16px; line-height: 1.45; }
+.tijdlijn .stap p + p { margin-top: 4px; }
+.tijdlijn .fase { font-weight: 700; color: var(--indigo); font-size: 17px !important; margin-bottom: 4px !important; }
+.tijdlijn .fase .chip { margin-left: 6px; font-weight: 600; }
+.tijdlijn .wie { display: inline-block; min-width: 4.6em; color: var(--muted); font-weight: 600; font-size: 14px; }
+
+/* Tables in lesson plans and worksheets: a quiet card, header on the track colour. */
+.lesplan-tekst .tabel, .werkblad-tekst .tabel { border-radius: 16px; box-shadow: inset 0 0 0 1px var(--rule); background: var(--wit); }
+.lesplan-tekst .tabel table, .werkblad-tekst .tabel table { width: 100%; }
+.lesplan-tekst .tabel thead th, .werkblad-tekst .tabel thead th { background: var(--track); border-bottom: 0; font-size: 15px; }
+.lesplan-tekst .tabel tr:first-child th, .lesplan-tekst .tabel tr:first-child td, .werkblad-tekst .tabel tr:first-child th, .werkblad-tekst .tabel tr:first-child td { border-top: 0; }
+.lesplan-tekst .tabel tbody tr:last-child td, .werkblad-tekst .tabel tbody tr:last-child td { border-bottom: 0; }
+.lesplan-tekst .tabel th:first-child, .lesplan-tekst .tabel td:first-child, .werkblad-tekst .tabel th:first-child, .werkblad-tekst .tabel td:first-child { padding-left: 16px; }
+
+/* ---------- Worksheet: one card per opdracht, letter badges (werkbladHtml in site.mjs) ---------- */
+.wb-opdracht { margin: 24px 0; padding: 24px 28px 12px; border-radius: 28px; background: var(--wit); box-shadow: inset 0 0 0 1px var(--rule); }
+.wb-opdracht > h2 { margin-top: 0 !important; font-size: 24px !important; }
+.wb-opdracht .tabel { box-shadow: inset 0 0 0 1px var(--rule); }
+.deelvraag { position: relative; padding-left: 40px; margin-top: 18px; }
+.letterbol { position: absolute; left: 0; top: 0; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--sunflower); color: var(--indigo); font: 800 15px/1 var(--sans); }
+@media (max-width: 520px) { .wb-opdracht { padding: 18px 18px 8px; border-radius: 20px; } }
+
+@media print {
+  .inhoud { display: none; }
+  .lesplan-tekst h1:first-child { display: block; }
+  .lesplan-raam { display: block; }
+  .lp-deel { margin-top: 18pt; }
+  .lp-deel > h2::before { width: 20pt; height: 20pt; border-radius: 6pt; font-size: 11pt; }
+  .tijdlijn .stap, .feitenkaart, .lesplan-tekst .tabel, .werkblad-tekst .tabel { box-shadow: none; border: 1px solid #c9c0a8; }
+  .tijdlijn li { break-inside: avoid; }
+  .wb-opdracht { margin: 0 0 14pt; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+  .wb-opdracht > h2 { font-size: 14pt !important; }
+  .werkblad-tekst .tabel { border: 0; border-radius: 0; }
+  .letterbol { width: 16pt; height: 16pt; font-size: 9pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .deelvraag { padding-left: 24pt; }
+}
+.inhoud a[aria-current] { color: var(--indigo); font-weight: 700; }
+.inhoud a[aria-current]::before { color: var(--indigo); }
+@media (min-width: 1100px) { .inhoud a { border-left: 2px solid transparent; margin-left: -12px; padding-left: 10px; transition: color 150ms var(--zacht), border-color 150ms var(--zacht); } .inhoud a[aria-current] { border-left-color: var(--sunflower); } }
+.werkblad-tekst blockquote { margin: 16px 0; padding: 12px 18px; border-left: 0; border-radius: 16px; background: rgb(242 183 5 / 0.16); }
+.werkblad-tekst blockquote p { margin: 0; }
+@media print { .werkblad-tekst blockquote { background: none; border: 1px solid #c9c0a8; border-radius: 6pt; padding: 6pt 10pt; } }

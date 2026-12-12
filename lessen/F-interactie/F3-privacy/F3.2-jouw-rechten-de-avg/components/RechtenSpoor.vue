@@ -34,7 +34,7 @@ const rijen = [
 
 <style>
 .rs { display: flex; flex-direction: column; gap: 4px; margin-top: -8px; }
-.rs-rij { display: grid; grid-template-columns: 40px 1fr 290px; gap: 14px; align-items: center; background: #EDE5D0; border-radius: var(--r-sm); padding: 5px 14px; }
+.rs-rij { display: grid; grid-template-columns: 40px 1fr 290px; gap: 14px; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 5px 14px; }
 .rs-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .rs-nr { font-weight: 900; font-size: 26px; color: var(--c-forest); }
 .rs-s { font-size: 20px; line-height: 1.2; }

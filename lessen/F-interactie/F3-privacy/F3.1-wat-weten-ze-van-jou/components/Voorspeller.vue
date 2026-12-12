@@ -66,7 +66,7 @@ const zin = computed(() => {
 <style scoped>
 .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 18px; }
 .vs-titel { font-weight: 900; color: var(--c-forest); font-size: 20px; margin-bottom: 4px; }
-.vs-links, .vs-rechts { background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 14px; min-height: 190px; }
+.vs-links, .vs-rechts { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 14px; min-height: 190px; }
 .vs-rij { display: flex; justify-content: space-between; border-top: 1px solid var(--c-sage); padding: 3px 0; animation: vs-in 0.3s ease both; }
 .vs-kop { color: var(--c-moss); font-weight: 700; border-top: 0; animation: none; }
 .vs-alleen { font-weight: 700; color: var(--c-moss); }

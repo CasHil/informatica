@@ -360,7 +360,7 @@ const opbouwZin = computed(() =>
   border-radius: var(--r-sm);
   transition: background-color 0.3s ease;
 }
-.tm-vak.is-leeg { background: transparent; color: #625f55; box-shadow: inset 0 0 0 2px #625f55; }
+.tm-vak.is-leeg { background: transparent; color: #5f5d84; box-shadow: inset 0 0 0 2px #5f5d84; }
 .tm-vak.is-kop { box-shadow: inset 0 0 0 4px var(--c-forest); }
 .tm-vak.is-geschreven:not(.is-kop) { background: var(--c-sunflower); }
 .tm-kop {

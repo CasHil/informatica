@@ -169,10 +169,10 @@ onMounted(() => {
   geo.rotateX(-Math.PI / 2)
   const pos = geo.getAttribute('position') as THREE.BufferAttribute
   const kleuren = new Float32Array(pos.count * 3)
-  const laag = new THREE.Color(0x1e3a2b)
+  const laag = new THREE.Color(0x1f1d52)
   const mid = new THREE.Color(0x6f9a6a)
   const hoog = new THREE.Color(0xf2b705)
-  const top = new THREE.Color(0xf5efe0)
+  const top = new THREE.Color(0xfbf7ec)
   const c = new THREE.Color()
   for (let i = 0; i < pos.count; i++) {
     const f = fout(ax(pos.getX(i)), bz(pos.getZ(i)))
@@ -190,7 +190,7 @@ onMounted(() => {
   scene.add(land)
 
   // Grid lines that follow the surface, so you can read a and b off it.
-  const rasterMat = new THREE.LineBasicMaterial({ color: 0x1b1f1c, transparent: true, opacity: 0.22 })
+  const rasterMat = new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.22 })
   const lijnOver = (punten: [number, number][], mat: THREE.Material, extra = 0.012) => {
     const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(punten.map(([a, b]) => new THREE.Vector3(wx(a), wy(fout(a, b)) + extra, wz(b)))), mat)
     scene.add(l)
@@ -199,9 +199,9 @@ onMounted(() => {
   for (let a = 0; a <= 1.5 + 1e-9; a += 0.25) lijnOver(Array.from({ length: 81 }, (_, i) => [a, B0 + (i / 80) * (B1 - B0)]), rasterMat)
   for (let b = -1; b <= 6 + 1e-9; b += 1) lijnOver(Array.from({ length: 81 }, (_, i) => [A0 + (i / 80) * (A1 - A0), b]), rasterMat)
   // Floor frame and the vertical axis.
-  const vloer = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, 0.001, D)), new THREE.LineBasicMaterial({ color: 0x1b1f1c, transparent: true, opacity: 0.35 }))
+  const vloer = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W, 0.001, D)), new THREE.LineBasicMaterial({ color: 0x1f1d52, transparent: true, opacity: 0.35 }))
   scene.add(vloer)
-  const foutAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-W / 2, 0, -D / 2), H + 0.3, 0x1b1f1c, 0.2, 0.12)
+  const foutAs = new THREE.ArrowHelper(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-W / 2, 0, -D / 2), H + 0.3, 0x1f1d52, 0.2, 0.12)
   scene.add(foutAs)
 
   // The slice b = 2,7: the curve from the lesson.
@@ -229,9 +229,9 @@ onMounted(() => {
   const MAXP = 2100
   const spoorGeo = new THREE.BufferGeometry()
   spoorGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(MAXP * 3), 3))
-  const spoor = new THREE.Line(spoorGeo, new THREE.LineBasicMaterial({ color: 0x1b1f1c }))
+  const spoor = new THREE.Line(spoorGeo, new THREE.LineBasicMaterial({ color: 0x1f1d52 }))
   scene.add(spoor)
-  const stippen = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), new THREE.MeshBasicMaterial({ color: 0x1b1f1c }), 60)
+  const stippen = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 10, 8), new THREE.MeshBasicMaterial({ color: 0x1f1d52 }), 60)
   scene.add(stippen)
   let getekend: [number, number][] | null = null
   const zetSpoor = (p: [number, number][]) => {
@@ -375,7 +375,7 @@ onBeforeUnmount(() => {
 .dl-as.is-kop { font-size: 19px; font-weight: 900; font-style: italic; }
 .dl-min { position: absolute; transform: translate(-50%, -190%); font-size: 14px; font-weight: 700; color: var(--c-ink); background: rgb(255 255 255 / 0.85); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
 .dl-buiten { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); margin: 0; font-size: 18px; font-weight: 700; color: #d62828; background: rgb(255 255 255 / 0.85); padding: 2px 10px; border-radius: 8px; }
-.dl-hulp { position: absolute; left: 8px; bottom: 6px; margin: 0; background: rgb(245 239 224 / 0.85); padding: 0 6px; border-radius: 6px; font-size: 14px; color: var(--c-moss); pointer-events: none; }
+.dl-hulp { position: absolute; left: 8px; bottom: 6px; margin: 0; background: rgb(251 247 236 / 0.85); padding: 0 6px; border-radius: 6px; font-size: 14px; color: var(--c-moss); pointer-events: none; }
 .dl-paneel { display: flex; flex-direction: column; gap: 10px; }
 .dl-plot { width: 300px; height: 190px; background: #fffdf6; border-radius: var(--r-sm); }
 .dl-as-lijn { stroke: var(--c-ink); stroke-width: 1.5; }

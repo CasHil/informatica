@@ -121,28 +121,28 @@ const tekst = computed(() => {
 </template>
 
 <style scoped>
-.tk { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1b1f1c); }
+.tk { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1f1d52); }
 .tk-zin { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-end; min-height: 76px; font-size: 26px; }
 .tk-gewoon { font-weight: 800; font-size: 30px; }
 .tk-vraag { font-weight: 800; font-size: 30px; color: #d62828; align-self: center; margin-left: 4px; }
 .tk-token { display: inline-flex; flex-direction: column; align-items: center; }
 .tk-token b { background: var(--c-sunflower, #f2b705); border-radius: 8px; padding: 4px 10px; font-size: 22px; font-weight: 800; white-space: pre; }
-.tk-token i { font-style: normal; font-size: 13px; margin-top: 3px; font-variant-numeric: tabular-nums; background: var(--c-forest, #1e3a2b); color: var(--c-cream, #f5efe0); border-radius: 6px; padding: 0 6px; }
+.tk-token i { font-style: normal; font-size: 13px; margin-top: 3px; font-variant-numeric: tabular-nums; background: var(--c-forest, #1f1d52); color: var(--c-cream, #fbf7ec); border-radius: 6px; padding: 0 6px; }
 .tk-lang { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; }
 .tk-lang-woord { font-weight: 800; font-size: 22px; }
 .tk-pijl { font-size: 15px; opacity: 0.7; }
 .tk-kansen { margin-top: 8px; }
 .tk-schuif label { font-size: 16px; }
-.tk-schuif input { width: 100%; accent-color: var(--c-forest, #1e3a2b); }
+.tk-schuif input { width: 100%; accent-color: var(--c-forest, #1f1d52); }
 .tk-schaal { display: flex; justify-content: space-between; font-size: 12px; opacity: 0.7; }
 .tk-lijst { margin: 8px 0; display: grid; gap: 4px; }
 .tk-rij { display: grid; grid-template-columns: 64px 1fr 52px; gap: 8px; align-items: center; font-size: 16px; }
-.tk-balk { background: rgb(27 31 28 / 0.08); border-radius: 6px; height: 20px; overflow: hidden; }
-.tk-balk i { display: block; height: 100%; background: var(--c-moss, #3f6a4b); transition: width 0.25s ease; }
+.tk-balk { background: rgb(31 29 82 / 0.08); border-radius: 6px; height: 20px; overflow: hidden; }
+.tk-balk i { display: block; height: 100%; background: var(--c-moss, #4a4880); transition: width 0.25s ease; }
 .tk-pct { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 .tk-trek { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.tk-trek button { font: inherit; font-size: 15px; font-weight: 700; padding: 5px 14px; border-radius: 8px; border: 0; background: var(--c-forest, #1e3a2b); color: var(--c-cream, #f5efe0); cursor: pointer; }
-.tk-trek button.is-stil { background: transparent; color: var(--c-ink, #1b1f1c); border: 1px solid rgb(27 31 28 / 0.3); }
+.tk-trek button { font: inherit; font-size: 15px; font-weight: 700; padding: 5px 14px; border-radius: 8px; border: 0; background: var(--c-forest, #1f1d52); color: var(--c-cream, #fbf7ec); cursor: pointer; }
+.tk-trek button.is-stil { background: transparent; color: var(--c-ink, #1f1d52); border: 1px solid rgb(31 29 82 / 0.3); }
 .tk-trek button:disabled { opacity: 0.4; cursor: default; }
 .tk-getrokken { font-size: 15px; }
 .tk-getrokken em { opacity: 0.7; font-style: normal; }

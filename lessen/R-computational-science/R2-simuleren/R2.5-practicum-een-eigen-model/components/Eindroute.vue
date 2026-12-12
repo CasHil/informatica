@@ -38,15 +38,15 @@ const blokken = [
   gap: 0;
   margin-top: 28px;
 }
-.er-blok { padding-right: 18px; color: #625F55; }
+.er-blok { padding-right: 18px; color: #5F5D84; }
 .er-blok.is-nu, .er-blok.is-geweest { color: var(--c-ink); }
-.er-blok .er-nr { color: #625F55; }
+.er-blok .er-nr { color: #5F5D84; }
 .er-blok.is-nu .er-nr, .er-blok.is-geweest .er-nr { color: var(--c-moss); }
 .er-kop { display: flex; flex-direction: column; gap: 2px; min-height: 84px; }
 .er-nr { font-size: 20px; font-weight: 800; color: var(--c-moss); }
 .er-titel { font-size: 23px; font-weight: 800; line-height: 1.15; }
-.er-lijn { position: relative; height: 3px; background: repeating-linear-gradient(90deg, #625F55 0 10px, transparent 10px 16px); margin: 14px 0 16px; }
-.er-punt { position: absolute; left: 0; top: -8px; width: 19px; height: 19px; border-radius: 50%; background: var(--c-cream); border: 3px solid #625F55; box-sizing: border-box; }
+.er-lijn { position: relative; height: 3px; background: repeating-linear-gradient(90deg, #5F5D84 0 10px, transparent 10px 16px); margin: 14px 0 16px; }
+.er-punt { position: absolute; left: 0; top: -8px; width: 19px; height: 19px; border-radius: 50%; background: var(--c-cream); border: 3px solid #5F5D84; box-sizing: border-box; }
 .er-blok.is-geweest .er-lijn { background: var(--c-moss); }
 .er-blok.is-geweest .er-punt { background: var(--c-moss); border-color: var(--c-moss); }
 .er-blok.is-nu .er-lijn { background: var(--c-forest); }

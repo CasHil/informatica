@@ -64,7 +64,7 @@ const klasse = (s: number) => (s >= 6 ? 'hoog' : s >= 3 ? 'midden' : 'laag')
 .fd-lijn { position: absolute; height: 3px; background: var(--c-moss); transform-origin: 0 0; }
 .fd-nr { position: absolute; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--c-forest); color: var(--c-cream); font-weight: 900; font-size: 20px; transition: opacity 0.4s ease; }
 .fd-nr.is-nu { background: var(--c-sunflower); color: var(--c-ink); box-shadow: 0 0 0 3px var(--c-ink); }
-.fd-nr.is-uit { background: var(--c-cream); color: #625F55; box-shadow: none; border: 2px dashed #625F55; box-sizing: border-box; }
+.fd-nr.is-uit { background: var(--c-cream); color: #5F5D84; box-shadow: none; border: 2px dashed #5F5D84; box-sizing: border-box; }
 .fd-lijst { display: flex; flex-direction: column; gap: 5px; }
 .fd-rij { display: grid; grid-template-columns: 26px 1fr 78px 90px; gap: 6px; align-items: center; padding: 5px 8px; border-left: 6px solid var(--c-sage); font-size: 16px; line-height: 1.15; transition: opacity 0.4s ease; }
 .fd-rij.is-uit { opacity: 0; }

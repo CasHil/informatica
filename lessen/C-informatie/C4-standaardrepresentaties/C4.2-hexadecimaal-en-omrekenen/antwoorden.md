@@ -2,11 +2,11 @@
 
 ## Opdracht 1
 
-**a.** (T2) Er is geen enkel goed antwoord. Een goed schrift heeft groepjes van een vaste lengte en voor elk groepje één teken. Het schrift uit de les verdeelt in groepjes van vier: `0001 1110 0011 1010 0010 1011` wordt `1 E 3 A 2 B`, dus `1E3A2B`. Ook een schrift met groepjes van drie of van twee werkt, maar de reeks wordt langer. Een schrift met de bytes als gewoon getal (30 58 43) is korter, maar je kunt niet zonder rekenen terugzetten naar bits.
+**a.** (T2) Er is geen enkel goed antwoord. Een goed schrift heeft groepjes van een vaste lengte en voor elk groepje één teken. Het schrift uit de les verdeelt in groepjes van vier: `0001 1111 0001 1101 0101 0010` wordt `1 F 1 D 5 2`, dus `1F1D52`. Ook een schrift met groepjes van drie of van twee werkt, maar de reeks wordt langer. Een schrift met de bytes als gewoon getal (31 29 82) is korter, maar je kunt niet zonder rekenen terugzetten naar bits.
 
 **b.** (R) 16, want 2 ** 4 = 16.
 
-**c.** (I) Je ziet niet meer waar het ene groepje ophoudt en het volgende begint. Voor de waarden 1, 14, 3, 10, 2 en 11 staat er `114310211`. Dat kan ook 11, 4, 3, ... zijn. Daarom heeft elk groepje één teken nodig, ook voor de getallen vanaf 10.
+**c.** (I) Je ziet niet meer waar het ene groepje ophoudt en het volgende begint. Voor de waarden 1, 15, 1, 13, 5 en 2 staat er `11511352`. Dat kan ook 11, 5, 1, ... zijn. Daarom heeft elk groepje één teken nodig, ook voor de getallen vanaf 10.
 
 ## Opdracht 2
 
@@ -68,13 +68,13 @@ Veelgemaakte fouten: bij 3b de nullen vooraan weglaten (7C is 01111100, niet 111
 | --- | --- | --- | --- |
 | #FF8000 | 255 | 128 | 0 |
 | #0A141E | 10 | 20 | 30 |
-| #F5EFE0 | 245 | 239 | 224 |
+| #FBF7EC | 251 | 247 | 236 |
 
-Berekening: FF is 15 × 16 + 15 = 255; 80 is 8 × 16 = 128; 0A is 10; 14 is 16 + 4 = 20; 1E is 16 + 14 = 30; F5 is 240 + 5 = 245; EF is 224 + 15 = 239; E0 is 14 × 16 = 224.
+Berekening: FF is 15 × 16 + 15 = 255; 80 is 8 × 16 = 128; 0A is 10; 14 is 16 + 4 = 20; 1E is 16 + 14 = 30; FB is 240 + 11 = 251; F7 is 240 + 7 = 247; EC is 14 × 16 + 12 = 236.
 
 **b.** (T1) Van alles 0: `#000000`. Van alles 255: `#FFFFFF`.
 
-**c.** (T2) 30 is 1E (1 × 16 + 14), 58 is 3A (3 × 16 + 10), 43 is 2B (2 × 16 + 11). Dus `#1E3A2B`, de bits uit opdracht 1.
+**c.** (T2) 31 is 1F (1 × 16 + 15), 29 is 1D (1 × 16 + 13), 82 is 52 (5 × 16 + 2). Dus `#1F1D52`, de bits uit opdracht 1.
 
 **d.** (I) Een kleurcode is drie bytes. Elke byte is 8 bits en dus altijd twee hextekens, ook als de waarde klein is (0A in plaats van A). Drie keer twee is zes.
 
@@ -106,10 +106,10 @@ def hexbyte(getal):
 def kleurcode(rood, groen, blauw):
     return "#" + hexbyte(rood) + hexbyte(groen) + hexbyte(blauw)
 
-print(kleurcode(30, 58, 43))
+print(kleurcode(31, 29, 82))
 ```
 
-Dit geeft `#1E3A2B`. `getal // 16` is het linkse teken, `getal % 16` het rechtse. `CIJFERS[...]` zoekt het teken bij de waarde: de index is gelijk aan de waarde.
+Dit geeft `#1F1D52`. `getal // 16` is het linkse teken, `getal % 16` het rechtse. `CIJFERS[...]` zoekt het teken bij de waarde: de index is gelijk aan de waarde.
 
 ## Opdracht 6 (vwo)
 

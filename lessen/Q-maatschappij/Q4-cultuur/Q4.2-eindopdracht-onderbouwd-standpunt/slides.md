@@ -100,7 +100,7 @@ clicks: 5
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
-.vd-rij { display: grid; grid-template-columns: 230px 1fr; gap: 20px; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 20px; align-items: baseline; }
+.vd-rij { display: grid; grid-template-columns: 230px 1fr; gap: 20px; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 20px; align-items: baseline; }
 .vd-rij b { font-size: 26px; color: var(--c-forest); }
 .vd-rij span { font-size: 23px; line-height: 1.2; }
 </style>
@@ -125,7 +125,7 @@ clicks: 3
 
 <style>
 .ar { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.ar-rij { display: grid; grid-template-columns: 190px 1fr; gap: 20px; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
+.ar-rij { display: grid; grid-template-columns: 190px 1fr; gap: 20px; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
 .ar-rij b { font-size: 28px; color: var(--c-forest); }
 .ar-rij span { font-size: 24px; line-height: 1.25; }
 .ar-nu { background: var(--c-sunflower); color: var(--c-ink); }

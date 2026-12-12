@@ -1,8 +1,8 @@
-/* The explorer on /vis/ pages. The page around it uses site.css (cashil.dev style); the stage
-   inside uses the deck theme, with the free Nunito instead of Museo Sans Rounded.
+/* The explorer on /visualisaties/ pages. The page around it uses site.css (cashil.dev style); the
+   stage inside uses the deck theme with the site's brand on top (addon/styles/merk.css).
    Layout: one card (the "player") holds the stage, the caption and the controls, so what belongs
    together sits together. Nothing in it changes height between steps (see Verkenner.vue). */
-:root { --f-sans: 'Nunito', system-ui, sans-serif; --vk-ease: cubic-bezier(0.32, 0.72, 0, 1); }
+:root { --vk-ease: cubic-bezier(0.32, 0.72, 0, 1); }
 
 .vk { position: relative; touch-action: manipulation; }
 .vk-speler { position: relative; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px #e6dec9, 0 18px 48px -24px rgb(31 29 82 / 0.35); overflow: hidden; }

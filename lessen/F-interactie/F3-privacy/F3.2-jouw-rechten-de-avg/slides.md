@@ -266,7 +266,7 @@ clicks: 5
 
 <style>
 .brief { display: flex; flex-direction: column; gap: 10px; }
-.brief-r { background: #EDE5D0; border-radius: 6px; padding: 10px 16px; font-size: 22px; line-height: 1.3; }
+.brief-r { background: #F3EDDD; border-radius: 6px; padding: 10px 16px; font-size: 22px; line-height: 1.3; }
 </style>
 
 <!--

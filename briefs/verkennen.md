@@ -1,6 +1,6 @@
 # Brief: visualisation pages that explain themselves (verkennen.json)
 
-Every visualisation in the lessons has its own page on informatica.cashil.dev (`/vis/<code>/<slug>/`), built from one file per lesson: `verkennen.json`. The first round wrote those pages. Casper looked at them as a student would and found them unclear (12 December 2026). This round makes every page a **self-contained explanation of one concept**:
+Every visualisation in the lessons has its own page on informatica.cashil.dev (`/visualisaties/<code>/<slug>/`), built from one file per lesson: `verkennen.json`. The first round wrote those pages. Casper looked at them as a student would and found them unclear (12 December 2026). This round makes every page a **self-contained explanation of one concept**:
 
 - A student who never had the lesson, and never had the lessons before it, understands the page. Teachers mix the domains in any order, so a page may assume nothing beyond general knowledge of a 15-year-old. Every term the page needs is explained on the page.
 - The animation tells its own story: at every step the student can read what just happened and why.
@@ -9,7 +9,7 @@ Every visualisation in the lessons has its own page on informatica.cashil.dev (`
 
 ## Read first
 
-1. `AGENTS.md` in this project (language rule, layout, the `/vis/` section).
+1. `AGENTS.md` in this project (language rule, layout, the `/visualisaties/` section).
 2. The format: the header comment of `scripts/vis-data.mjs`. New fields: `begrippen` and `onderschriften`.
 3. `briefs/natuurlijk-nederlands.md`: the checklist for natural Dutch. It applies to every word you write.
 4. The example: `lessen/E-architectuur/E1-decompositie/E1.6-pakketjes-en-lagen/verkennen.json`, entry `LagenReis` (title, begrippen, intro). Its component tells the steps itself, so it needs no `onderschriften`.

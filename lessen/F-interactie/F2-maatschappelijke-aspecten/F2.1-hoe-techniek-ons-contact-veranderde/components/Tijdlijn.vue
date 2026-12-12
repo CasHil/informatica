@@ -135,7 +135,7 @@ const geordend = computed(() => middelen.map((m, i) => ({ m, p: plek(i) })).sort
   .tl2-naam span.is-zichtbaar { opacity: 1; }
   .tl2-cel { opacity: 0; transition: opacity 0.4s ease; }
   .tl2-cel.is-zichtbaar { opacity: 1; }
-  .tl2-vak { height: 14px; background: #EDE5D0; border-radius: 3px; overflow: hidden; }
+  .tl2-vak { height: 14px; background: #F3EDDD; border-radius: 3px; overflow: hidden; }
   .tl2-balk { height: 100%; background: var(--c-forest); }
   .tl2-cel span { display: block; font-size: 16px; line-height: 1.1; margin-top: 3px; }
 }

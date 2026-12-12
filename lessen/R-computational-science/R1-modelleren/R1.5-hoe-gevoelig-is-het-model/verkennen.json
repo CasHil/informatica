@@ -3,7 +3,7 @@
     "component": "Gevoeligheid",
     "slug": "gevoeligheid-van-een-model",
     "titel": "Gevoeligheid van een model",
-    "intro": "Een model heeft instellingen, zoals een begingetal en een groeisnelheid. De **gevoeligheid** zegt hoeveel de uitkomst verandert als je één instelling een beetje verandert. Hier groeien algen in een vijver: elke dag komt er een deel bij, tot de vijver vol zit. De groene lijn is het model met 10 algen aan het begin, groei 0,5 per dag en plaats voor 1000 algen. Klik op **Volgende**: dan wordt steeds één instelling 10% hoger, en zie je hoeveel de uitkomst na 12 dagen verandert. Onder de grafiek staat steeds wat er gebeurt.",
+    "intro": "Een model heeft instellingen, zoals een begingetal en een groeisnelheid. De **gevoeligheid** zegt hoeveel de uitkomst verandert als je één instelling een beetje verandert. Hier groeien algen in een vijver: elke dag komt er een deel bij, tot de vijver vol zit. De donkerblauwe lijn is het model met 10 algen aan het begin, groei 0,5 per dag en plaats voor 1000 algen. Klik op **Volgende**: dan wordt steeds één instelling 10% hoger, en zie je hoeveel de uitkomst na 12 dagen verandert. Onder de grafiek staat steeds wat er gebeurt.",
     "begrippen": [
       {
         "term": "Groei van 0,5 per dag",

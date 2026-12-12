@@ -139,8 +139,8 @@ const tekst = computed(() => {
         <span v-if="ontwerp === 'goed'" class="tg-status">▲ 12 minuten vertraagd</span>
       </div>
       <div class="tg-knoppen">
-        <span class="tg-knop" :class="{ 'is-focus': focusId === 'boek' }" :style="ontwerp === 'goed' ? { background: '#1e3a2b', color: '#fff' } : { background: GROEN, color: WIT }">Boek reis</span>
-        <span class="tg-knop" :class="{ 'is-focus': focusId === 'annuleer' }" :style="ontwerp === 'goed' ? { background: '#fff', color: '#1e3a2b', border: '2px solid #1e3a2b' } : { background: ROOD, color: WIT }">Annuleer</span>
+        <span class="tg-knop" :class="{ 'is-focus': focusId === 'boek' }" :style="ontwerp === 'goed' ? { background: '#1f1d52', color: '#fff' } : { background: GROEN, color: WIT }">Boek reis</span>
+        <span class="tg-knop" :class="{ 'is-focus': focusId === 'annuleer' }" :style="ontwerp === 'goed' ? { background: '#fff', color: '#1f1d52', border: '2px solid #1f1d52' } : { background: ROOD, color: WIT }">Annuleer</span>
       </div>
       <p class="tg-klein" :style="{ color: KLEIN }">Reistijden onder voorbehoud.</p>
     </div>
@@ -154,12 +154,12 @@ const tekst = computed(() => {
 </template>
 
 <style scoped>
-.tg { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1b1f1c); }
+.tg { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1f1d52); }
 .tg-keuze { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
 .tg-keuze span { font-size: 13px; font-weight: 700; width: 80px; }
-.tg-keuze button, .tg-toets button { font: inherit; font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; border: 1px solid rgb(27 31 28 / 0.3); background: transparent; color: inherit; cursor: pointer; }
-.tg-keuze button.is-aan { background: var(--c-forest, #1e3a2b); color: var(--c-cream, #f5efe0); border-color: var(--c-forest, #1e3a2b); }
-.tg-scherm { background: #fff; color: #1b1f1c; border: 1px solid rgb(27 31 28 / 0.25); border-radius: 12px; padding: 14px 18px; max-width: 520px; margin: 12px auto 0; }
+.tg-keuze button, .tg-toets button { font: inherit; font-size: 14px; font-weight: 700; padding: 4px 12px; border-radius: 999px; border: 1px solid rgb(31 29 82 / 0.3); background: transparent; color: inherit; cursor: pointer; }
+.tg-keuze button.is-aan { background: var(--c-forest, #1f1d52); color: var(--c-cream, #fbf7ec); border-color: var(--c-forest, #1f1d52); }
+.tg-scherm { background: #fff; color: #1f1d52; border: 1px solid rgb(31 29 82 / 0.25); border-radius: 12px; padding: 14px 18px; max-width: 520px; margin: 12px auto 0; }
 .tg-scherm h4 { margin: 0 0 8px; font-size: 18px; }
 .tg-rij { display: flex; align-items: center; gap: 10px; padding: 8px 6px; border-bottom: 1px solid #eee; font-size: 16px; border-radius: 6px; }
 .tg-punt { width: 16px; height: 16px; border-radius: 50%; flex: none; }
@@ -170,7 +170,7 @@ const tekst = computed(() => {
 .tg-klein { margin: 12px 0 0; font-size: 13px; }
 .is-goed .tg-rij.is-focus, .is-goed .tg-knop.is-focus { outline: 4px solid #d62828; outline-offset: 2px; }
 .tg-toets { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; max-width: 520px; margin: 10px auto 0; font-size: 14px; }
-.tg-toets button { background: var(--c-forest, #1e3a2b); color: var(--c-cream, #f5efe0); }
+.tg-toets button { background: var(--c-forest, #1f1d52); color: var(--c-cream, #fbf7ec); }
 .tg-tekst { margin: 12px auto 0; max-width: 640px; font-size: 16px; line-height: 1.45; min-height: 5.8em; }
 @container dia (max-width: 700px) {
   .tg-keuze span { font-size: 16px; width: 100%; }

@@ -86,17 +86,17 @@ const namen = ['Rooster', 'Plekken', 'Aankopen']
 .dl-tabel { display: grid; grid-template-columns: 38px repeat(4, 1fr); gap: 3px; }
 .dl-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); text-align: center; }
 .dl-dag { font-size: 17px; font-weight: 900; color: var(--c-forest); display: flex; align-items: center; }
-.dl-cel { background: #EDE5D0; border-radius: 4px; min-height: 38px; padding: 2px; display: flex; flex-wrap: wrap; gap: 2px; align-content: center; justify-content: center; }
+.dl-cel { background: #F3EDDD; border-radius: 4px; min-height: 38px; padding: 2px; display: flex; flex-wrap: wrap; gap: 2px; align-content: center; justify-content: center; }
 .dl-chip { font-size: 14px; line-height: 1.2; padding: 1px 6px; border-radius: 4px; animation: dl-in 0.3s ease both; white-space: nowrap; }
 .dl-chip.l1 { background: var(--c-forest); color: var(--c-cream); }
 .dl-chip.l2 { background: var(--c-moss); color: var(--c-cream); }
 .dl-chip.l3 { background: var(--c-sunflower); color: var(--c-ink); }
-.dl-chip.is-uit { background: transparent; color: #625F55; outline: 1px dashed #625F55; text-decoration: line-through; }
+.dl-chip.is-uit { background: transparent; color: #5F5D84; outline: 1px dashed #5F5D84; text-decoration: line-through; }
 .slidev-layout p.dl-leg { margin-top: 8px; display: flex; gap: 8px; font-size: 16px; }
-.dl-kaart { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 16px; }
+.dl-kaart { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 16px; }
 .dl-titel { font-weight: 900; font-size: 22px; color: var(--c-forest); margin-bottom: 4px; }
 .dl-rij { display: flex; justify-content: space-between; gap: 10px; font-size: 18px; padding: 2px 0; border-top: 1px solid var(--c-sage); animation: dl-in 0.3s ease both; }
-.dl-rij.is-gedimd, .dl-rij.is-gedimd .dl-k { color: #625F55; text-decoration: line-through; }
+.dl-rij.is-gedimd, .dl-rij.is-gedimd .dl-k { color: #5F5D84; text-decoration: line-through; }
 .dl-k { color: var(--c-moss); }
 .dl-w { font-weight: 700; text-align: right; }
 .dl-af { margin-top: 8px; }

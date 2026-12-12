@@ -48,7 +48,7 @@ Het ergste probleem uit opdracht 2 is nummer: ........
 
 Teken hieronder het scherm na je verbetering. Zet bij de onderdelen die veranderen een label.
 
-<div style="border: 2px solid #1B1F1C; border-radius: 12px; width: 220px; height: 300px; margin: 8px 0;"></div>
+<div style="border: 2px solid #1F1D52; border-radius: 12px; width: 220px; height: 300px; margin: 8px 0;"></div>
 
 Je verbetering in drie delen:
 

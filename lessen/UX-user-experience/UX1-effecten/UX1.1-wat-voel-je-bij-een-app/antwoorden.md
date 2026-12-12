@@ -7,7 +7,7 @@ De vier verschillen en een voorbeeldgevoel (leerlingen mogen andere woorden gebr
 | Verschil | A (Zadel) | B (Rit) |
 | --- | --- | --- |
 | Aanhef | "Hoi Noor!": persoonlijk, uitgenodigd | "Fiets reserveren": zakelijk, neutraal |
-| Kleur en vorm | zacht, rond, groen: vriendelijk | strak, hoekig, donker: serieus |
+| Kleur en vorm | zacht, rond, lichtpaars: vriendelijk | strak, hoekig, donker: serieus |
 | Foutmelding | "Pech, ...": meegeleefd, minder streng | "Niet beschikbaar ...": kil, helder |
 | Bevestiging | vinkje en "Gelukt!": beloond, blij | "Reservering opgeslagen.": rustig, afgerond |
 

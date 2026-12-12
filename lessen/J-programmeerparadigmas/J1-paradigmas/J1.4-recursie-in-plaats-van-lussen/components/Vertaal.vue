@@ -57,7 +57,7 @@ const regelsR = computed(() => props.rechts.split('\n'))
 .vt-kolommen { display: flex; gap: 24px; align-items: flex-start; }
 .vt-kolom { flex: 1; min-width: 0; }
 .vt-titel { margin: 0 0 8px; font-size: 22px; font-weight: 700; color: var(--c-forest); }
-.vt-code { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 8px; font-family: var(--f-mono); font-size: 17px; line-height: 1.55; }
+.vt-code { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 8px; font-family: var(--f-mono); font-size: 17px; line-height: 1.55; }
 .vt-regel { display: flex; gap: 10px; padding: 0 8px; border-radius: 4px; white-space: pre; color: var(--c-ink); transition: background-color 0.3s ease; }
 .vt-regel.is-aan { background: var(--c-sunflower); }
 .vt-nr { width: 1.2em; text-align: right; color: var(--c-forest); }

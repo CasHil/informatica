@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 900 270" width="720" height="216" font-family="Helvetica, Arial, sans-serif">
-<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E3A2B"/></marker></defs>
-<rect x="-20" y="0" width="900" height="270" fill="#F5EFE0"/>
-<path d="M 28 150 L 86 150" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<path d="M 170.0 150.0 Q 230.0 150.0 286.0 150.0" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="229.0" y="128.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">10</text>
-<path d="M 370.0 150.0 Q 430.0 150.0 486.0 150.0" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="429.0" y="128.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">10</text>
-<path d="M 570.0 150.0 Q 630.0 150.0 686.0 150.0" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="629.0" y="128.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">10, 20</text>
-<path d="M 165.0486363470659 130.72325000911377 Q 330.0 40.0 491.44650001822754 128.79557501002515" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="329.1237840913234" y="62.879706254784736" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">20</text>
-<path d="M 365.0486363470659 169.27674999088623 Q 530.0 260.0 691.4465000182275 171.20442498997485" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="529.1237840913234" y="237.12029374521526" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">20</text>
-<path d="M 706.7585935785078 117.44486173349864 C 691.0581657691349 57.893900599711486, 768.9418342308651 57.893900599711486, 755.5655470636415 114.18934790684851" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="730.0" y="54.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">10, 20</text>
-<circle cx="130" cy="150" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="130" y="150" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">0</text>
-<circle cx="330" cy="150" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="330" y="150" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">10</text>
-<circle cx="530" cy="150" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="530" y="150" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">20</text>
-<circle cx="730" cy="150" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="730" y="150" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">klaar</text>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F1D52"/></marker></defs>
+<rect x="-20" y="0" width="900" height="270" fill="#FBF7EC"/>
+<path d="M 28 150 L 86 150" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<path d="M 170.0 150.0 Q 230.0 150.0 286.0 150.0" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="229.0" y="128.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">10</text>
+<path d="M 370.0 150.0 Q 430.0 150.0 486.0 150.0" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="429.0" y="128.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">10</text>
+<path d="M 570.0 150.0 Q 630.0 150.0 686.0 150.0" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="629.0" y="128.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">10, 20</text>
+<path d="M 165.0486363470659 130.72325000911377 Q 330.0 40.0 491.44650001822754 128.79557501002515" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="329.1237840913234" y="62.879706254784736" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">20</text>
+<path d="M 365.0486363470659 169.27674999088623 Q 530.0 260.0 691.4465000182275 171.20442498997485" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="529.1237840913234" y="237.12029374521526" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">20</text>
+<path d="M 706.7585935785078 117.44486173349864 C 691.0581657691349 57.893900599711486, 768.9418342308651 57.893900599711486, 755.5655470636415 114.18934790684851" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="730.0" y="54.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">10, 20</text>
+<circle cx="130" cy="150" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="130" y="150" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">0</text>
+<circle cx="330" cy="150" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="330" y="150" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">10</text>
+<circle cx="530" cy="150" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="530" y="150" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">20</text>
+<circle cx="730" cy="150" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="730" y="150" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">klaar</text>
 </svg>

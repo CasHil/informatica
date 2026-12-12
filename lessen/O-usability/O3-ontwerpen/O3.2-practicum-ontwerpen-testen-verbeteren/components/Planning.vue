@@ -38,7 +38,7 @@ const mijlpalen = [
 <style>
 .pl { margin-top: 10px; }
 .pl-balk { display: flex; gap: 4px; width: 846px; }
-.pl-blok { position: relative; flex-basis: 0; min-width: 0; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 8px 22px; font-size: 15px; line-height: 1.2; display: flex; flex-direction: column; gap: 4px; }
+.pl-blok { position: relative; flex-basis: 0; min-width: 0; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 8px 22px; font-size: 15px; line-height: 1.2; display: flex; flex-direction: column; gap: 4px; }
 .pl-blok b { color: var(--c-forest); font-size: 17px; }
 .pl-blok.is-nu { background: var(--c-sunflower); }
 .pl-punt { position: absolute; bottom: -16px; z-index: 2; width: 28px; height: 28px; border-radius: 50%; background: var(--c-forest); color: var(--c-cream); font-style: normal; font-weight: 900; font-size: 16px; display: flex; align-items: center; justify-content: center; border: 3px solid var(--c-cream); }

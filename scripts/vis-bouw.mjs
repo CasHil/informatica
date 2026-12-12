@@ -1,4 +1,4 @@
-// Build the JavaScript for the /vis/ pages: one shared explorer (scripts/vis/) plus one small
+// Build the JavaScript for the /visualisaties/ pages: one shared explorer (scripts/vis/) plus one small
 // chunk per visualisation, loaded on demand. Called by scripts/site.mjs.
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
@@ -31,15 +31,15 @@ export async function bouwVis(paginas, uit, werk = join(root, 'dist', 'vis-bron'
   await build({
     configFile: false,
     root: join(root, 'scripts', 'vis'),
-    base: '/vis/',
+    base: '/visualisaties/',
     logLevel: 'warn',
     plugins: [
       vue(),
       {
-        // Museo Sans Rounded may not be shared: the pages use the free Nunito instead.
+        // Museo Sans Rounded may not be shared: a component that names it gets Figtree, the site font.
         name: 'vis-font',
         enforce: 'pre',
-        transform: (code) => (code.includes('Museo Sans Rounded') ? code.replace(/'Museo Sans Rounded'|"Museo Sans Rounded"|Museo Sans Rounded/g, "'Nunito'") : null),
+        transform: (code) => (code.includes('Museo Sans Rounded') ? code.replace(/'Museo Sans Rounded'|"Museo Sans Rounded"|Museo Sans Rounded/g, "'Figtree'") : null),
       },
       {
         name: 'vis-register',
@@ -63,5 +63,5 @@ export async function bouwVis(paginas, uit, werk = join(root, 'dist', 'vis-bron'
   const manifest = JSON.parse(readFileSync(join(uit, '.vite', 'manifest.json'), 'utf8'))
   const ingang = Object.values(manifest).find((m) => m.isEntry)
   rmSync(join(uit, '.vite'), { recursive: true, force: true })
-  return { js: `/vis/${ingang.file}`, css: (ingang.css ?? []).map((c) => `/vis/${c}`) }
+  return { js: `/visualisaties/${ingang.file}`, css: (ingang.css ?? []).map((c) => `/visualisaties/${c}`) }
 }

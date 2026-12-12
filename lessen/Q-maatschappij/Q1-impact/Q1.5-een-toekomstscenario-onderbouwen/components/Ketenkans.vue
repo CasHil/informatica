@@ -35,11 +35,11 @@ const procent = computed(() => Math.round(kans.value * 100))
 <style>
 .kk { display: flex; flex-direction: column; gap: 22px; margin-top: 18px; }
 .kk-keten { display: flex; align-items: center; gap: 8px; }
-.kk-schakel { width: 120px; height: 90px; border: 3px dashed #625F55; border-radius: var(--r-sm); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #625F55; }
+.kk-schakel { width: 120px; height: 90px; border: 3px dashed #5F5D84; border-radius: var(--r-sm); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #5F5D84; }
 .kk-schakel b { font-size: 30px; font-weight: 900; }
 .kk-schakel i { font-style: normal; font-size: 22px; font-weight: 700; }
 .kk-schakel.is-aan { background: var(--c-forest); border: 3px solid var(--c-forest); color: var(--c-cream); }
-.kk-pijl { font-size: 28px; color: #625F55; }
+.kk-pijl { font-size: 28px; color: #5F5D84; }
 .kk-pijl.is-aan { color: var(--c-forest); }
 .kk-balk { height: 36px; border: 3px solid var(--c-forest); border-radius: var(--r-sm); overflow: hidden; }
 .kk-vul { height: 100%; background: var(--c-sunflower); transition: width 0.4s ease; }

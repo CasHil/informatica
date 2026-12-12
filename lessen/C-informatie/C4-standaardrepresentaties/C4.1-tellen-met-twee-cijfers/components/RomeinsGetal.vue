@@ -134,7 +134,7 @@ const zeg = computed(() => {
 .rg-knoppen .les-knop { padding: 4px 12px; font-size: 16px; min-width: 0; }
 .rg-knoppen .les-knop.is-gekozen { background: var(--c-sunflower); color: var(--c-ink); }
 .rg-kolommen { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; align-items: start; }
-.rg-kol { background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 14px 12px; min-width: 0; }
+.rg-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 14px 12px; min-width: 0; }
 .slidev-layout .rg-kol h4 { margin: 0; font-size: 20px; font-weight: 800; color: var(--c-forest); }
 .rg-kol h4 span { font-weight: 500; font-size: 15px; color: var(--c-moss); }
 .slidev-layout p.rg-groot { font-size: 46px; font-weight: 900; line-height: 1.1; margin: 4px 0 8px; color: var(--c-ink); overflow-wrap: anywhere; }
@@ -143,13 +143,13 @@ const zeg = computed(() => {
 .rg-cel {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-width: 34px; padding: 3px 6px; border-radius: 6px;
-  background: var(--c-cream); color: #625F55; border: 1px solid transparent;
+  background: var(--c-cream); color: #5F5D84; border: 1px solid transparent;
   transition: background-color 0.3s, color 0.3s;
 }
 .rg-cel b { font-size: 24px; line-height: 1.1; }
 .rg-cel small { font-size: 13px; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .rg-cel.is-aan { background: var(--c-sunflower); color: var(--c-ink); }
-.rg-cel.is-voor { border: 1px dashed #625F55; }
+.rg-cel.is-voor { border: 1px dashed #5F5D84; }
 .rg-bits { flex-wrap: nowrap; gap: 3px; }
 .rg-bits .rg-cel { flex: 1 1 0; min-width: 0; padding: 3px 0; }
 .rg-bits .rg-cel small { font-size: 11px; }

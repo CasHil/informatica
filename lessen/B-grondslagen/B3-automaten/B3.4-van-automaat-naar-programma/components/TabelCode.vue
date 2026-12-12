@@ -65,7 +65,7 @@ const regel = (n: string) => Object.entries(props.tabel[n] ?? {})
 
 <style>
 .tc { display: grid; grid-template-columns: 430px 1fr; column-gap: 28px; align-items: center; margin-top: 10px; }
-.tc-code { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 14px; }
+.tc-code { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 14px; }
 .tc-regel {
   font-family: var(--f-mono);
   font-size: 19px;
@@ -73,7 +73,7 @@ const regel = (n: string) => Object.entries(props.tabel[n] ?? {})
   white-space: pre;
   border-radius: 4px;
 }
-.tc-rij { color: #625F55; transition: color 0.3s ease, background-color 0.3s ease; }
+.tc-rij { color: #5F5D84; transition: color 0.3s ease, background-color 0.3s ease; }
 .tc-rij.is-aan { color: inherit; }
 .tc-rij.is-nu { background: var(--c-sunflower); }
 @container dia (max-width: 700px) {

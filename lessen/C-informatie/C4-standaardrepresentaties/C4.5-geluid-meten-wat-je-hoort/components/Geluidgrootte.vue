@@ -53,14 +53,14 @@ const mb = computed(() => (nu.value && stap.value === 4 ? (nu.value.tot / 1_000_
 <style>
 .gg { margin-top: 14px; }
 .gg-rij { display: flex; align-items: stretch; gap: 14px; }
-.gg-blok { display: flex; flex-direction: column; justify-content: center; width: 190px; min-height: 130px; padding: 10px 14px; border-radius: var(--r-sm); box-shadow: none; outline: 2px dashed #625F55; outline-offset: -2px; transition: background-color 0.3s ease; }
+.gg-blok { display: flex; flex-direction: column; justify-content: center; width: 190px; min-height: 130px; padding: 10px 14px; border-radius: var(--r-sm); box-shadow: none; outline: 2px dashed #5F5D84; outline-offset: -2px; transition: background-color 0.3s ease; }
 .gg-blok.is-aan { box-shadow: inset 0 0 0 3px var(--c-sage); outline: none; }
 .gg-blok.is-nu { background: var(--c-sage); box-shadow: inset 0 0 0 3px var(--c-forest); }
-.gg-blok b { font-size: 48px; font-weight: 900; line-height: 1; color: #625F55; font-variant-numeric: tabular-nums; }
-.gg-blok span { font-size: 20px; color: #625F55; margin-top: 6px; }
+.gg-blok b { font-size: 48px; font-weight: 900; line-height: 1; color: #5F5D84; font-variant-numeric: tabular-nums; }
+.gg-blok span { font-size: 20px; color: #5F5D84; margin-top: 6px; }
 .gg-blok.is-aan b { color: var(--c-forest); }
 .gg-blok.is-aan span { color: var(--c-ink); }
-.gg-keer { align-self: center; font-size: 40px; font-weight: 900; color: #625F55; transition: color 0.3s ease; }
+.gg-keer { align-self: center; font-size: 40px; font-weight: 900; color: #5F5D84; transition: color 0.3s ease; }
 .gg-keer.is-aan { color: var(--c-moss); }
 .gg-uit { display: flex; align-items: baseline; flex-wrap: wrap; gap: 16px; margin-top: 34px; opacity: 0; transition: opacity 0.3s ease; }
 .gg-uit.is-aan { opacity: 1; }

@@ -99,8 +99,8 @@ const zin = computed(() => {
 .gk-schuif input { width: 100%; }
 .gk-keuze { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .gk-kopje { font-weight: 800; font-size: 14px; width: 100%; }
-.gk-keuze button { font: inherit; font-weight: 700; font-size: 14px; padding: 4px 12px; border-radius: 999px; border: 2px solid #1e3a2b; background: #fffdf6; color: #1e3a2b; cursor: pointer; }
-.gk-keuze button.is-aan { background: #1e3a2b; color: #f5efe0; }
+.gk-keuze button { font: inherit; font-weight: 700; font-size: 14px; padding: 4px 12px; border-radius: 999px; border: 2px solid #1f1d52; background: #fffdf6; color: #1f1d52; cursor: pointer; }
+.gk-keuze button.is-aan { background: #1f1d52; color: #fbf7ec; }
 .gk-keuze button small { opacity: 0.7; }
 .gk-uitleg { margin: 2px 0 0; font-size: 14px; opacity: 0.85; width: 100%; }
 .gk-uit { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0 6px; padding: 10px 12px; border-radius: 12px; }
@@ -109,12 +109,12 @@ const zin = computed(() => {
 .gk-uit b { font-size: 21px; line-height: 1.2; overflow-wrap: anywhere; }
 .is-zwak { background: rgb(214 40 40 / 0.15); }
 .is-matig { background: rgb(242 183 5 / 0.3); }
-.is-sterk { background: rgb(63 106 75 / 0.22); }
+.is-sterk { background: rgb(74 72 128 / 0.22); }
 .gk-tekst { margin: 6px 0 8px; font-size: 18px; line-height: 1.4; }
 .gk-tabel { width: 100%; border-collapse: collapse; font-size: 15px; }
-.gk-tabel th { text-align: left; padding: 4px 8px; border-bottom: 2px solid #1e3a2b; font-size: 13px; }
-.gk-tabel td { padding: 4px 8px; border-bottom: 1px solid rgb(27 31 28 / 0.12); }
-.gk-tabel tr.is-nu td { font-weight: 800; box-shadow: inset 0 2px 0 #1b1f1c, inset 0 -2px 0 #1b1f1c; }
+.gk-tabel th { text-align: left; padding: 4px 8px; border-bottom: 2px solid #1f1d52; font-size: 13px; }
+.gk-tabel td { padding: 4px 8px; border-bottom: 1px solid rgb(31 29 82 / 0.12); }
+.gk-tabel tr.is-nu td { font-weight: 800; box-shadow: inset 0 2px 0 #1f1d52, inset 0 -2px 0 #1f1d52; }
 .gk-noot { margin: 6px 0 0; font-size: 13px; opacity: 0.7; }
 @media (max-width: 640px) { .gk-uit { grid-template-columns: 1fr; } .gk-tekst { font-size: 16px; } }
 @container dia (max-width: 700px) {

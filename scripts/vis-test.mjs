@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Check the /vis/ pages of some lessons without building the site: builds their explorer into
+// Check the /visualisaties/ pages of some lessons without building the site: builds their explorer into
 // a temporary folder, opens each visualisation in Chromium at the first and the last step
 // (and with every "Probeer zelf" setting changed once), and reports browser errors, Vue
 // warnings and empty renders. Screenshots go to dist/vis-test/<run>/shots/.
@@ -50,11 +50,11 @@ if (!process.env.HOUD) rmSync(run, { recursive: true, force: true })
 const site = join(run, 'site')
 const shots = join(root, 'dist', 'vis-test', 'shots')
 mkdirSync(shots, { recursive: true })
-const bundel = await bouwVis(paginas, join(site, 'vis'), join(run, 'bron'))
+const bundel = await bouwVis(paginas, join(site, 'visualisaties'), join(run, 'bron'))
 for (const v of paginas) {
   const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>')
   const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen, onderschriften: v.onderschriften?.map(esc) }
-  const p = join(site, 'vis', v.code, v.slug)
+  const p = join(site, 'visualisaties', v.code, v.slug)
   mkdirSync(p, { recursive: true })
   writeFileSync(join(p, 'index.html'), `<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${bundel.css.map((c) => `<link rel="stylesheet" href="${c}">`).join('')}<script type="module" src="${bundel.js}"></script><style>body{margin:0;padding:16px;background:#fbf7ec;font-family:system-ui}main{max-width:1000px;margin:0 auto}</style></head><body><main><h1>${v.titel}</h1><div id="verkenner"></div><script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script></main></body></html>`)
 }
@@ -163,7 +163,7 @@ async function telefoon(v, naam) {
   pg2 = await ctx.newPage()
   const uit = []
   try {
-    await pg2.goto(`http://localhost:${port}/vis/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
+    await pg2.goto(`http://localhost:${port}/visualisaties/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
     await pg2.waitForTimeout(400)
     // step 0, the --kiek steps, and the last step
     const stappen = v.stappen ? [...new Set([0, ...kiek.filter((k) => k < v.stappen), v.stappen])].sort((x, y) => x - y) : [0]
@@ -190,7 +190,7 @@ for (const v of paginas) {
   const opmerkingen = []
   if (v.onderschriften && v.onderschriften.length !== (v.stappen ?? 0) + 1) opmerkingen.push(`onderschriften: ${v.onderschriften.length} teksten, maar er zijn ${(v.stappen ?? 0) + 1} stappen (stap 0 telt mee)`)
   try {
-    await pg.goto(`http://localhost:${port}/vis/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
+    await pg.goto(`http://localhost:${port}/visualisaties/${v.code}/${v.slug}/`, { waitUntil: 'networkidle' })
     await pg.waitForTimeout(400)
     const meet = () => pg.evaluate(() => { const d = document.querySelector('.vk-dia'); const r = d?.getBoundingClientRect(); const tekst = (d?.innerText ?? '').trim(); const svg = d?.querySelectorAll('svg, canvas, img').length ?? 0; const brede = [...(d?.querySelectorAll('*') ?? [])].some((e) => e.scrollWidth > 980 && getComputedStyle(e).overflowX === 'visible'); return { h: r ? d.offsetHeight : 0, tekst: tekst.length, svg, brede } })
     const begin = await meet()

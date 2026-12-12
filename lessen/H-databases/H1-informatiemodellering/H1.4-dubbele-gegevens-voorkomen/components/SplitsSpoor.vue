@@ -173,8 +173,8 @@ const stapels = computed(() => {
 .slidev-layout table.sp-tabel td.is-getal { text-align: right; }
 .slidev-layout table.sp-tabel td.is-aan { background: var(--c-sunflower) !important; color: var(--c-ink) !important; font-weight: 700; }
 .slidev-layout table.sp-tabel tr.is-extra td { background: var(--c-sunflower); font-weight: 700; }
-.slidev-layout table.sp-tabel .is-dim { color: #625f55; font-weight: 400; background: var(--c-cream); }
-.slidev-layout table.sp-tabel tr.is-weg td { text-decoration: line-through; color: #625f55; }
+.slidev-layout table.sp-tabel .is-dim { color: #5f5d84; font-weight: 400; background: var(--c-cream); }
+.slidev-layout table.sp-tabel tr.is-weg td { text-decoration: line-through; color: #5f5d84; }
 
 .slidev-layout table.sp-tabel .sp-k0 { background: var(--c-sage); }
 .slidev-layout table.sp-tabel .sp-k1 { background: var(--c-sunflower); }

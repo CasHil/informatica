@@ -129,7 +129,7 @@ clicks: 3
 
 <style>
 .pl { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.pl-rij { display: grid; grid-template-columns: 190px 1fr; gap: 4px 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
+.pl-rij { display: grid; grid-template-columns: 190px 1fr; gap: 4px 22px; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
 .pl-rij b { font-size: 30px; color: var(--c-forest); grid-row: span 2; }
 .pl-rij span { font-size: 22px; color: var(--c-moss); font-weight: 700; }
 .pl-rij i { font-size: 24px; font-style: normal; line-height: 1.2; }
@@ -208,7 +208,7 @@ clicks: 3
 
 <style>
 .af { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.af-rij { display: grid; grid-template-columns: 300px 1fr; gap: 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
+.af-rij { display: grid; grid-template-columns: 300px 1fr; gap: 22px; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
 .af-rij b { font-size: 28px; color: var(--c-forest); }
 .af-rij span { font-size: 24px; line-height: 1.2; }
 .af-nu { background: var(--c-sunflower); color: var(--c-ink); }
@@ -254,7 +254,7 @@ Een beeldgenerator maakt in seconden een beeld. Drie vragen, drie klikken.
 
 <style>
 .bg { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
-.bg-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
+.bg-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
 .bg-rij b { font-size: 26px; color: var(--c-forest); }
 .bg-nu { background: var(--c-sunflower); color: var(--c-ink); }
 </style>

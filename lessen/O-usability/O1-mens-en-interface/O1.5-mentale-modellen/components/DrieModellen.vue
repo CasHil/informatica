@@ -58,13 +58,13 @@ const mentaalTekst = computed(() => (stap.value >= 4 ? props.mentaal2 : props.me
 .dm { margin-top: 6px; }
 .dm-rij { display: grid; grid-template-columns: 1fr 34px 1fr 34px 1fr; gap: 6px; align-items: stretch; }
 .dm-doos {
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 14px 16px;
   min-height: 250px;
   transition: opacity 0.3s, box-shadow 0.3s;
 }
-.dm-doos.is-uit { background: transparent; outline: 2px dashed #625F55; outline-offset: -2px; }
+.dm-doos.is-uit { background: transparent; outline: 2px dashed #5F5D84; outline-offset: -2px; }
 .dm-doos > * { transition: opacity 0.3s; }
 .dm-doos.is-uit > * { opacity: 0; }
 .dm-doos.is-fout { box-shadow: inset 0 0 0 4px var(--c-sunflower); }

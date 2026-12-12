@@ -86,12 +86,12 @@ const delen = computed(() => {
 .sk-geg { border-bottom: 3px dashed var(--c-moss); padding: 0 2px; font-weight: 700; transition: background 0.3s; }
 .sk-geg.is-geplaatst { border-bottom-color: transparent; background: var(--c-sunflower); border-radius: 4px; }
 .sk-kaarten { display: flex; gap: 20px; align-items: flex-start; min-height: 190px; }
-.sk-kaart { flex: 1 1 0; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 16px; animation: sk-in 0.35s ease both; }
+.sk-kaart { flex: 1 1 0; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 16px; animation: sk-in 0.35s ease both; }
 .sk-titel { font-weight: 900; font-size: 22px; color: var(--c-forest); margin-bottom: 6px; }
 .sk-rij { display: flex; justify-content: space-between; gap: 12px; font-size: 21px; padding: 2px 0; border-top: 1px solid var(--c-sage); }
 .sk-k { color: var(--c-moss); }
 .sk-w { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
-.sk-rij.is-gedimd .sk-k, .sk-rij.is-gedimd .sk-w { color: #625F55; font-weight: 400; text-decoration: line-through; }
+.sk-rij.is-gedimd .sk-k, .sk-rij.is-gedimd .sk-w { color: #5F5D84; font-weight: 400; text-decoration: line-through; }
 .sk-rij.is-mist .sk-w { color: var(--c-forest); border: 2px dashed var(--c-forest); border-radius: 4px; padding: 0 10px; }
 .slidev-layout p.sk-doel { margin-top: 18px; font-size: 24px; font-weight: 700; color: var(--c-forest); }
 @keyframes sk-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

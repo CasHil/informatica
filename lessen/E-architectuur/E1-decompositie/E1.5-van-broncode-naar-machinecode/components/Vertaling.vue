@@ -41,7 +41,7 @@ const stap = computed(() => Math.max(0, ($clicks.value ?? 0) - props.at + 1))
 .vl-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); margin-bottom: 8px; }
 .vl-rij { margin-bottom: 8px; min-height: 92px; }
 .slidev-layout .vl-bron { font-size: 26px; background: var(--c-sage); padding: 8px 14px; border-radius: var(--r-sm); width: fit-content; }
-.vl-pijl { font-size: 30px; font-weight: 900; color: #625F55; text-align: center; transition: color 0.3s ease; }
+.vl-pijl { font-size: 30px; font-weight: 900; color: #5F5D84; text-align: center; transition: color 0.3s ease; }
 .vl-doel { display: flex; flex-direction: column; gap: 3px; opacity: 0; transition: opacity 0.3s ease; }
 .slidev-layout .vl-doel code { font-size: 24px; background: var(--c-forest); color: var(--c-cream); padding: 2px 12px; border-radius: var(--r-sm); width: fit-content; }
 .vl-rij.is-open .vl-doel { opacity: 1; }

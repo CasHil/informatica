@@ -6,7 +6,7 @@
  *   klik 0  de lijst, met één knop die naar "bevestigd" wijst en één scherm dat niemand noemt
  *   klik 1  controle 1: leidt elke knop naar een bestaand scherm? De doodlopende knop licht op
  *   klik 2  controle 2: wijst een knop naar elk scherm behalve start? Twee schermen zijn onbereikbaar
- *   klik 3  gerepareerd: Bevestig leidt naar klaar, Donderdag leidt naar mislukt; alles groen
+ *   klik 3  gerepareerd: Bevestig leidt naar klaar, Donderdag leidt naar mislukt; alles klopt
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
@@ -55,7 +55,7 @@ const bereikt = (s: string) => s === 'start' || knoppen.value.some(k => k.naar =
 .pc-tabel .is-fout { background: var(--c-sunflower); font-weight: 700; }
 .pc-tabel .is-goed { background: var(--c-sage); font-weight: 700; }
 .pc-zij { display: flex; flex-direction: column; gap: 12px; font-size: 19px; line-height: 1.3; }
-.pc-uit { padding: 10px 14px; background: #EDE5D0; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transition: opacity 0.4s; }
+.pc-uit { padding: 10px 14px; background: #F3EDDD; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transition: opacity 0.4s; }
 .pc-uit.is-zicht { opacity: 1; }
 .pc-uit b { display: block; color: var(--c-forest); }
 .pc-uit i { display: block; font-style: normal; font-weight: 700; margin-top: 4px; }

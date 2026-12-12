@@ -3,7 +3,7 @@
     "component": "Gewichtenkaart",
     "slug": "gewichten-leren-op-een-raster",
     "titel": "Gewichten leren op een raster",
-    "intro": "Een model leert welke delen van een tekening tellen door getallen bij te stellen: de gewichten. Hier moet een model een T van een L onderscheiden op een raster van 5 bij 5 vakjes, elk zwart of wit. Het leert van zes tekeningen: drie keer T (een balk bovenaan, een stam in het midden) en drie keer L (een stam links, een balk onderaan). In elk vakje staat het gewicht van dat vakje. Een groen vakje trekt naar T, een geel vakje naar L, en een wit vakje maakt niets uit. Klik op **Volgende** om te zien hoe de gewichten veranderen na steeds meer rondes.",
+    "intro": "Een model leert welke delen van een tekening tellen door getallen bij te stellen: de gewichten. Hier moet een model een T van een L onderscheiden op een raster van 5 bij 5 vakjes, elk zwart of wit. Het leert van zes tekeningen: drie keer T (een balk bovenaan, een stam in het midden) en drie keer L (een stam links, een balk onderaan). In elk vakje staat het gewicht van dat vakje. Een blauw vakje trekt naar T, een geel vakje naar L, en een wit vakje maakt niets uit. Klik op **Volgende** om te zien hoe de gewichten veranderen na steeds meer rondes.",
     "begrippen": [
       {
         "term": "Gewicht",
@@ -20,10 +20,10 @@
     ],
     "onderschriften": [
       "Het begin: alle 25 gewichten zijn 0, de vakjes zijn leeg. Het model heeft 3 van de 6 tekeningen goed, dat is gokken. De gemiddelde fout is 0,50.",
-      "Na 1 ronde zijn alle zes tekeningen goed, maar de gewichten zijn nog klein (rond 0,1). De bovenste rij en de stam worden groen, de linkerkolom en onderste rij geel. De fout is 0,29: het model kiest goed, maar niet zeker.",
+      "Na 1 ronde zijn alle zes tekeningen goed, maar de gewichten zijn nog klein (rond 0,1). De bovenste rij en de stam worden blauw, de linkerkolom en onderste rij geel. De fout is 0,29: het model kiest goed, maar niet zeker.",
       "Na 3 rondes is de fout 0,14. De gewichten zijn ongeveer twee keer zo groot als na 1 ronde en de kleuren worden sterker.",
-      "Na 10 rondes is de fout 0,05. Het patroon is al goed te zien: de bovenste rij en de stam groen, de linkerkolom en onderste rij geel.",
-      "Na 200 rondes is de fout 0,00. De bovenste rij en de stam hebben gewicht rond 0,8 (groen), de linkerkolom en onderste rij rond −0,9 (geel). De vakjes rechts in het midden blijven 0: die zijn in beide letters leeg, dus ze helpen niet."
+      "Na 10 rondes is de fout 0,05. Het patroon is al goed te zien: de bovenste rij en de stam blauw, de linkerkolom en onderste rij geel.",
+      "Na 200 rondes is de fout 0,00. De bovenste rij en de stam hebben gewicht rond 0,8 (blauw), de linkerkolom en onderste rij rond −0,9 (geel). De vakjes rechts in het midden blijven 0: die zijn in beide letters leeg, dus ze helpen niet."
     ],
     "opdrachten": [
       {
@@ -35,8 +35,8 @@
         "antwoord": "De gemiddelde fout is na 1 ronde nog 0,29. Het model kiest wel goed, maar niet zeker. Na 200 rondes is de fout 0,00: het model is overal zeker van."
       },
       {
-        "vraag": "Klik naar het eind (200 rondes). Welke vakjes zijn sterk groen en welke sterk geel?",
-        "antwoord": "De bovenste rij en de stam van de T zijn groen (rond 0,8), de linkerkolom en de onderste rij zijn geel (rond −0,9). Dat klopt met de letters: een T heeft een balk bovenaan, een L een balk onderaan en een stam links."
+        "vraag": "Klik naar het eind (200 rondes). Welke vakjes zijn sterk blauw en welke sterk geel?",
+        "antwoord": "De bovenste rij en de stam van de T zijn blauw (rond 0,8), de linkerkolom en de onderste rij zijn geel (rond −0,9). Dat klopt met de letters: een T heeft een balk bovenaan, een L een balk onderaan en een stam links."
       },
       {
         "vraag": "De vakjes rechts in het midden zijn bijna 0 (wit). Waarom?",

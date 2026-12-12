@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 740 240" width="592" height="192" font-family="Helvetica, Arial, sans-serif">
-<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E3A2B"/></marker></defs>
-<rect x="-20" y="0" width="740" height="240" fill="#F5EFE0"/>
-<path d="M 48 120 L 106 120" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<path d="M 188.98220746459597 128.9659077168571 Q 350.0 166.0 507.1195717889444 129.86249848854277" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="349.0254448133851" y="169.70710155134998" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">knop</text>
-<path d="M 511.017792535404 111.03409228314293 Q 350.0 74.0 192.88042821105557 110.13750151145722" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="350.9745551866149" y="70.29289844865004" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">knop</text>
-<path d="M 126.7585935785078 87.44486173349864 C 111.05816576913497 27.893900599711486, 188.94183423086506 27.893900599711486, 175.56554706364142 84.18934790684851" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="150.0" y="24.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">tik</text>
-<path d="M 526.7585935785078 87.44486173349864 C 511.058165769135 27.893900599711486, 588.9418342308651 27.893900599711486, 575.5655470636415 84.18934790684851" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="550.0" y="24.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">tik</text>
-<circle cx="150" cy="120" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="150" y="120" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">uit</text>
-<circle cx="550" cy="120" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="550" y="120" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">aan</text>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F1D52"/></marker></defs>
+<rect x="-20" y="0" width="740" height="240" fill="#FBF7EC"/>
+<path d="M 48 120 L 106 120" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<path d="M 188.98220746459597 128.9659077168571 Q 350.0 166.0 507.1195717889444 129.86249848854277" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="349.0254448133851" y="169.70710155134998" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">knop</text>
+<path d="M 511.017792535404 111.03409228314293 Q 350.0 74.0 192.88042821105557 110.13750151145722" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="350.9745551866149" y="70.29289844865004" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">knop</text>
+<path d="M 126.7585935785078 87.44486173349864 C 111.05816576913497 27.893900599711486, 188.94183423086506 27.893900599711486, 175.56554706364142 84.18934790684851" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="150.0" y="24.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">tik</text>
+<path d="M 526.7585935785078 87.44486173349864 C 511.058165769135 27.893900599711486, 588.9418342308651 27.893900599711486, 575.5655470636415 84.18934790684851" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="550.0" y="24.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">tik</text>
+<circle cx="150" cy="120" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="150" y="120" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">uit</text>
+<circle cx="550" cy="120" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="550" y="120" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">aan</text>
 </svg>

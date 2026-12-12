@@ -82,25 +82,25 @@ const kaartX = (m: Maat) => Math.max(0, Math.min(880 - 205, m.x - 102))
 .tl { width: 880px; margin-top: 2px; }
 .tl-veld { position: relative; height: 304px; }
 .tl-svg { position: absolute; left: 0; top: 0; overflow: visible; }
-.tl-as { stroke: rgb(27 31 28 / 0.5); stroke-width: 3; }
-.tl-label { font-size: 15px; fill: #625F55; }
+.tl-as { stroke: rgb(31 29 82 / 0.5); stroke-width: 3; }
+.tl-label { font-size: 15px; fill: #5F5D84; }
 .tl-schade { fill: none; stroke: #d62828; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity 500ms ease; }
 .tl-schade.is-aan { opacity: 1; }
 .tl-inc { stroke: #d62828; stroke-width: 3; stroke-dasharray: 6 5; }
 .tl-inctekst { font-size: 15px; font-weight: 700; fill: #a4262c; }
-.tl-punt circle { fill: rgb(27 31 28 / 0.15); transition: fill 400ms ease; }
+.tl-punt circle { fill: rgb(31 29 82 / 0.15); transition: fill 400ms ease; }
 .tl-punt.is-prev.is-aan circle { fill: #f2b705; }
-.tl-punt.is-det.is-aan circle { fill: #b8cfb0; }
-.tl-punt.is-rep.is-aan circle { fill: #3f6a4b; }
-.tl-punt.is-cor.is-aan circle { fill: #1e3a2b; }
+.tl-punt.is-det.is-aan circle { fill: #d6d3e8; }
+.tl-punt.is-rep.is-aan circle { fill: #4a4880; }
+.tl-punt.is-cor.is-aan circle { fill: #1f1d52; }
 .tl-punt.is-nu circle { stroke: #d62828; stroke-width: 3; }
 .tl-kaart { position: absolute; top: 176px; width: 205px; box-sizing: border-box; border-radius: var(--r-sm); padding: 7px 10px; display: flex; flex-direction: column; line-height: 1.2; opacity: 0; transition: opacity 400ms ease, box-shadow 300ms ease; }
 .tl-kaart.is-aan { opacity: 1; }
 .tl-kaart.is-nu { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 6px #d62828; }
-.tl-kaart.is-prev { background: #f2b705; color: #1b1f1c; }
-.tl-kaart.is-det { background: #b8cfb0; color: #1b1f1c; }
-.tl-kaart.is-rep { background: #3f6a4b; color: #f5efe0; }
-.tl-kaart.is-cor { background: #1e3a2b; color: #f5efe0; }
+.tl-kaart.is-prev { background: #f2b705; color: #1f1d52; }
+.tl-kaart.is-det { background: #d6d3e8; color: #1f1d52; }
+.tl-kaart.is-rep { background: #4a4880; color: #fbf7ec; }
+.tl-kaart.is-cor { background: #1f1d52; color: #fbf7ec; }
 .tl-kaart b { font-size: 19px; font-weight: 800; }
 .tl-kaart i { font-size: 14px; font-style: normal; margin-bottom: 3px; }
 .tl-kaart span { font-size: 15px; }

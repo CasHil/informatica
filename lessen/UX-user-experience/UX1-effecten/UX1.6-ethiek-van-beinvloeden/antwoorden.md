@@ -7,7 +7,7 @@ De toetsen en het oordeel zijn een hulpmiddel om te redeneren, geen rekenregel. 
 | app | ontwerp | J of N |
 | --- | --- | --- |
 | Leerlijn | Een teller: "Reeks: 12 dagen" | J (T2) |
-| Dommel | Klein, lichtgroen "nee" | N (T2) |
+| Dommel | Klein, dun "nee" | N (T2) |
 | Kletsnet | "3 nieuwe berichten", maar reclame | N (T2) |
 | Dommel | Om 21:00 "zoals je zelf instelde" | J (T2) |
 | Klikkoop | Vooraf aangevinkt vakje | N (T2, zie hieronder) |

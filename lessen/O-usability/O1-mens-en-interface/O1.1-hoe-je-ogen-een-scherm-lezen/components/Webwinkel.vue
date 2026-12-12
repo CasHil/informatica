@@ -41,7 +41,7 @@ defineProps<{ beter?: boolean }>()
 .ww-balk { left: 0; top: 0; width: 800px; height: 34px; background: var(--c-sage); }
 .ww-balk .ww-logo { position: absolute; left: 14px; top: 6px; font-weight: 700; font-size: 18px; }
 .ww-balk .ww-nav { position: absolute; right: 14px; top: 8px; font-size: 16px; }
-.ww-foto { left: 24px; top: 56px; width: 330px; height: 250px; background: #EDE5D0; border-radius: var(--r-sm); }
+.ww-foto { left: 24px; top: 56px; width: 330px; height: 250px; background: #F3EDDD; border-radius: var(--r-sm); }
 .ww-titel { left: 390px; top: 100px; font-size: 20px; font-weight: 400; }
 .ww-prijs { left: 390px; top: 140px; font-size: 20px; font-weight: 400; }
 .ww-levering { left: 390px; top: 180px; font-size: 20px; }

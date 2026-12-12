@@ -102,7 +102,7 @@ const tekst = computed(() => {
 .gt-groot { font-size: 18px; }
 .gt-waar { font-size: 16px; opacity: 0.8; grid-column: 2 / 4; }
 .gt-getal { font-size: 20px; font-weight: 700; text-align: right; }
-.gt-balk { display: block; height: 18px; background: rgb(27 31 28 / 0.12); border-radius: 9px; overflow: hidden; }
+.gt-balk { display: block; height: 18px; background: rgb(31 29 82 / 0.12); border-radius: 9px; overflow: hidden; }
 .gt-balk i { display: block; height: 100%; background: var(--c-forest); border-radius: 9px; transition: width 0.7s ease; }
 .gt-as { display: flex; gap: 10px; align-items: center; margin-top: 6px; font-size: 16px; color: var(--c-moss); }
 .gt-pijl { font-size: 20px; }

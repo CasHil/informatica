@@ -122,7 +122,7 @@ const streep = ['none', 'none', 'none', '8 6']
 .slidev-layout p.rs-zin { font-size: 22px; margin: 6px 0 0; opacity: 0; transition: opacity 0.4s; }
 .slidev-layout p.rs-zin.is-zicht { opacity: 1; }
 .rs-idee { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 8px; }
-.rs-kaart { font-size: 19px; line-height: 1.25; padding: 10px 14px; background: #EDE5D0; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.rs-kaart { font-size: 19px; line-height: 1.25; padding: 10px 14px; background: #F3EDDD; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .rs-kaart b { display: block; color: var(--c-forest); font-size: 17px; margin-bottom: 2px; }
 .rs-kaart.is-zicht { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .rs-rij, .rs-lijn, .rs-punt, .rs-band, .rs-kaart, .rs-kop b, .slidev-layout p.rs-zin { transition: none; } }

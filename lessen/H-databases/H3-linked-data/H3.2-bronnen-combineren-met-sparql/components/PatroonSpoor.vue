@@ -72,7 +72,7 @@ const soort = (x: string) => (x.startsWith('?') ? 'v' : x.startsWith('"') || /^\
 .ps-kop2 { margin-top: 8px; }
 .ps-patroon { display: flex; gap: 6px; margin-bottom: 3px; padding: 2px 4px; border-left: 5px solid transparent; transition: opacity .2s; }
 .ps-patroon.is-nu { border-left-color: var(--c-forest); }
-.ps-patroon.is-later { color: #625f55; border-left-style: dashed; border-left-color: #625f55; }
+.ps-patroon.is-later { color: #5f5d84; border-left-style: dashed; border-left-color: #5f5d84; }
 .ps-chip { font-family: var(--f-mono); font-size: 18px; padding: 1px 9px; border-radius: 6px; white-space: nowrap; }
 .ps-v { background: var(--c-sunflower); color: var(--c-ink); }
 .ps-a { background: var(--c-sage); color: var(--c-ink); }

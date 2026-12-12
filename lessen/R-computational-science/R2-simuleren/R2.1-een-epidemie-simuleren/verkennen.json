@@ -55,7 +55,7 @@
     ],
     "onderschriften": [
       "Nog niets te zien. Voorspel: hoe ziet de lijn van het aantal besmette mensen eruit, van dag 0 tot dag 50?",
-      "Eén run. Geel zijn de besmette mensen, donker de herstelde mensen, lichtgroen de mensen die nog gezond zijn. Het geel stijgt tot ongeveer 33 mensen op dag 17 en daalt daarna weer.",
+      "Eén run. Geel zijn de besmette mensen, donker de herstelde mensen, lichtpaars de mensen die nog gezond zijn. Het geel stijgt tot ongeveer 33 mensen op dag 17 en daalt daarna weer.",
       "Alleen het aantal besmette mensen, nu van drie runs met dezelfde regels. De lijnen lopen niet gelijk: de pieken komen op andere dagen en zijn verschillend hoog.",
       "Acht runs. De vijfde run blijft bijna vlak: de eerste besmette herstelde voordat hij iemand besmette. De andere runs hebben wel een top.",
       "Twintig runs met dezelfde regels. De vier gele lijnen zijn runs waarin er geen epidemie komt. De anderen stijgen, bereiken een top en dalen weer."

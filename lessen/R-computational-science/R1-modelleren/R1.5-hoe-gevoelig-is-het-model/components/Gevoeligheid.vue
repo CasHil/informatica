@@ -165,7 +165,7 @@ const stijlen = ['gev-alt-a', 'gev-alt-b', 'gev-alt-c']
   align-items: center;
   column-gap: 8px;
 }
-.gev-rij .gev-naam { color: #625F55; }
+.gev-rij .gev-naam { color: #5F5D84; }
 .gev-rij.is-aan .gev-naam { color: var(--c-forest); }
 .gev-rang { font-size: 22px; font-weight: 900; color: var(--c-forest); }
 .gev-naam { font-size: 22px; font-weight: 700; color: var(--c-forest); }

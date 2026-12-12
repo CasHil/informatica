@@ -35,7 +35,7 @@ const n = computed(() => Math.min(props.regels.length, 1 + Math.max(0, ($clicks.
 <style>
 .rg { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
 .rg-rij { display: flex; align-items: baseline; gap: 28px; padding: 8px 16px; border-left: 6px solid var(--c-sage); color: var(--c-moss); }
-.rg-rij.is-nu { border-left-color: var(--c-sunflower); color: var(--c-ink); background: rgba(184, 207, 176, 0.35); }
+.rg-rij.is-nu { border-left-color: var(--c-sunflower); color: var(--c-ink); background: rgba(214, 211, 232, 0.35); }
 .rg-tekst { font-family: var(--f-mono); font-size: 30px; font-weight: 700; min-width: 480px; }
 .rg-zeg { font-size: 22px; }
 @container dia (max-width: 700px) {

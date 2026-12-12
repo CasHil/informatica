@@ -61,7 +61,7 @@ const markeer = computed(() => (nu.value && nu.value.eind ? [nu.value.eind] : []
 
 <style>
 .ga { display: grid; grid-template-columns: 300px 1fr; column-gap: 36px; align-items: center; margin-top: 8px; }
-.ga-regels { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; }
+.ga-regels { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; }
 .ga-regel {
   font-family: var(--f-mono);
   font-size: 28px;
@@ -71,7 +71,7 @@ const markeer = computed(() => (nu.value && nu.value.eind ? [nu.value.eind] : []
   transition: opacity 0.3s ease, background-color 0.3s ease;
 }
 .ga-regel.is-nu { background: var(--c-sunflower); }
-.ga-regel.is-weg { color: #625F55; }
+.ga-regel.is-weg { color: #5F5D84; }
 @container dia (max-width: 700px) {
   .ga { grid-template-columns: 1fr; row-gap: 12px; }
 }

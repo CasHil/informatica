@@ -55,7 +55,7 @@ const nuGebruiker = computed(() => Math.min(Math.max(0, stap.value - 1), gebruik
 .dl-kop { font-size: 24px; font-weight: 700; color: var(--c-forest); margin-bottom: 10px; }
 .dl-stap {
   font-size: 21px; line-height: 1.25; padding: 7px 12px; margin-bottom: 8px;
-  border-radius: var(--r-sm); background: #EDE5D0;
+  border-radius: var(--r-sm); background: #F3EDDD;
   opacity: 0; transform: translateY(6px);
   transition: opacity 0.35s ease, transform 0.35s ease;
 }

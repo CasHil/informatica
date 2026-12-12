@@ -261,8 +261,8 @@ clicks: 2
 <TaakTijdlijn :variant="3" :tot="[0, 3500, 7000]" />
 
 <!--
-UITLEG stap 3 (0:27 tot 0:29). Klik 1 en 2. Ik wijs de blokken aan: tijdens de lichtgroene stukken (750 ms wachten) kijkt het programma niet.
-Ik zeg waarop de klas let: de lichtgroene blokken. Een leerling verklaart het antwoord van de vorige slide.
+UITLEG stap 3 (0:27 tot 0:29). Klik 1 en 2. Ik wijs de blokken aan: tijdens de lichtpaarse stukken (750 ms wachten) kijkt het programma niet.
+Ik zeg waarop de klas let: de lichtpaarse blokken. Een leerling verklaart het antwoord van de vorige slide.
 Eerste druk: 567 ms te laat. Tweede druk: helemaal gemist. Derde: net niet in een wachtblok, dus op tijd.
 Ik wijs ook op de lamp: bij elke meting blijft hij een seconde in dezelfde stand in plaats van een halve. Het rapport zegt: tijd ertussen 500 tot 1000 ms.
 Ik zeg: "Niet de sensor is het probleem, maar dat wij op de sensor WACHTEN. De sensor doet zijn werk zelf. Wij kunnen intussen iets anders doen."

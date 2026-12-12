@@ -42,7 +42,7 @@ const dictBreedte = computed(() => `max(8px, ${(100 / g.value.n).toFixed(4)}%)`)
 .st-rij { display: grid; grid-template-columns: 250px 1fr 150px; gap: 20px; align-items: center; margin-bottom: 26px; }
 .st-naam { font-size: 22px; font-weight: 700; color: var(--c-forest); line-height: 1.2; }
 .st-naam span { font-weight: 300; font-size: 18px; color: var(--c-moss); }
-.st-balkvak { height: 44px; background: #EDE5D0; border-radius: var(--r-sm); }
+.st-balkvak { height: 44px; background: #F3EDDD; border-radius: var(--r-sm); }
 .st-balk { height: 100%; border-radius: var(--r-sm); transition: width 0.5s cubic-bezier(0.33, 1, 0.68, 1); }
 .st-lus { width: 100%; background: var(--c-forest); }
 .st-dict { background: var(--c-sunflower); }

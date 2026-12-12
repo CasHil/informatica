@@ -73,7 +73,7 @@ const zinnen = [
 .tb-soort.s-kan { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }
 .tb-ronde { font-weight: 900; color: var(--c-forest); width: 110px; }
 .tb-bord { display: grid; grid-template-columns: 1.7fr 1fr 1fr; gap: 14px; min-height: 270px; }
-.tb-kolom { background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 10px; }
+.tb-kolom { background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 10px; }
 .tb-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); margin-bottom: 8px; }
 .tb-kaart { background: var(--c-cream); border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-forest); padding: 5px 10px; margin-bottom: 7px; }
 .tb-kaart.is-klaar { background: var(--c-sage); }

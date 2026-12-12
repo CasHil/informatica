@@ -52,7 +52,7 @@ const doelLinks = computed(() => 40 + d.value * schaal - (rand.value ? 0 : w.val
 
 <style>
 .fit { display: flex; flex-direction: column; gap: 14px; width: 800px; }
-.fit-baan { position: relative; width: 800px; height: 64px; background: #EDE5D0; border-radius: var(--r-sm); overflow: hidden; }
+.fit-baan { position: relative; width: 800px; height: 64px; background: #F3EDDD; border-radius: var(--r-sm); overflow: hidden; }
 .fit-start { position: absolute; left: 28px; top: 20px; width: 24px; height: 24px; border-radius: 50%; background: var(--c-moss); }
 .fit-doel { position: absolute; top: 0; height: 64px; background: var(--c-sunflower); transition: all 0.25s ease; }
 .fit-regels { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; font-size: 22px; }

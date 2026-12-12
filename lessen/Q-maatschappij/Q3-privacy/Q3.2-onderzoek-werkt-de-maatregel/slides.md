@@ -99,7 +99,7 @@ clicks: 3
 
 <style>
 .dr { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.dr-rij { display: grid; grid-template-columns: 190px 1fr; gap: 6px 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
+.dr-rij { display: grid; grid-template-columns: 190px 1fr; gap: 6px 22px; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; align-items: baseline; }
 .dr-rij b { font-size: 30px; color: var(--c-forest); grid-row: span 2; }
 .dr-rij span { font-size: 21px; color: var(--c-moss); font-weight: 700; }
 .dr-rij i { font-size: 26px; font-style: normal; line-height: 1.2; }
@@ -228,7 +228,7 @@ clicks: 3
 
 <style>
 .kg-lijst { display: flex; gap: 10px; margin-top: 4px; }
-.kg-lijst span { display: flex; flex-direction: column; align-items: center; background: #EDE5D0; border-radius: var(--r-sm); padding: 6px 16px; font-size: 24px; line-height: 1.2; }
+.kg-lijst span { display: flex; flex-direction: column; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 16px; font-size: 24px; line-height: 1.2; }
 .kg-lijst b { color: var(--c-forest); }
 .kg :deep(.vs-code) { font-size: 26px; }
 .kg :deep(.vs) { margin-top: 14px; gap: 10px; }
@@ -257,7 +257,7 @@ clicks: 3
 
 <style>
 .co { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.co-rij { display: grid; grid-template-columns: 200px 1fr; gap: 22px; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
+.co-rij { display: grid; grid-template-columns: 200px 1fr; gap: 22px; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
 .co-rij b { font-size: 30px; color: var(--c-forest); }
 .co-rij span { font-size: 26px; line-height: 1.2; }
 </style>
@@ -302,7 +302,7 @@ Een school zet de tweede stap bij het inloggen standaard aan voor alle leerlinge
 
 <style>
 .bi { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
-.bi-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
+.bi-rij { display: grid; grid-template-columns: 190px 1fr; gap: 18px; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 20px; font-size: 24px; align-items: baseline; }
 .bi-rij b { font-size: 26px; color: var(--c-forest); }
 .bi-nu { background: var(--c-sunflower); color: var(--c-ink); }
 </style>

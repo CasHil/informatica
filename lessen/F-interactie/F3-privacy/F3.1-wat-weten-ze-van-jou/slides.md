@@ -159,7 +159,7 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 14px; }
-.vd-rij { background: #EDE5D0; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.3; }
+.vd-rij { background: #F3EDDD; border-radius: 6px; padding: 12px 18px; font-size: 24px; line-height: 1.3; }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 </style>
 

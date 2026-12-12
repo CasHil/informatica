@@ -2,7 +2,7 @@
 /**
  * Het model leert welke vakjes tellen. Een raster van 5 bij 5 toont het gewicht van elk
  * vakje op vijf momenten van het trainen (gemeten met leer.py op de zes voorbeelden
- * uit voorbeelden.txt: drie keer T, drie keer L). Groen trekt naar T, geel naar L.
+ * uit voorbeelden.txt: drie keer T, drie keer L). Blauw trekt naar T, geel naar L.
  * Eén klik per moment; het beeld hangt alleen af van het kliknummer. Zet `clicks: 4`.
  */
 import { computed } from 'vue'
@@ -14,7 +14,7 @@ const nr = computed(() => Math.min(momenten.length - 1, Math.max(0, $clicks.valu
 const nu = computed(() => momenten[nr.value])
 const kleur = (w: number) => {
   const a = Math.min(1, Math.abs(w) / 0.9)
-  return w >= 0 ? `rgba(30, 58, 43, ${a})` : `rgba(242, 183, 5, ${a})`
+  return w >= 0 ? `rgba(31, 29, 82, ${a})` : `rgba(242, 183, 5, ${a})`
 }
 </script>
 
@@ -33,7 +33,7 @@ const kleur = (w: number) => {
       <p class="gk-label">{{ nu.ronde === 1 ? 'ronde getraind' : 'rondes getraind' }}</p>
       <p class="gk-regel">Gemiddelde fout: <b>{{ nu.fout.toFixed(2).replace(".", ",") }}</b></p>
       <p class="gk-regel">Goed: <b>{{ nu.goed }} van 6</b></p>
-      <p class="gk-regel gk-uitleg">Groen trekt naar T. Geel trekt naar L.</p>
+      <p class="gk-regel gk-uitleg">Blauw trekt naar T. Geel trekt naar L.</p>
     </div>
   </div>
 </template>

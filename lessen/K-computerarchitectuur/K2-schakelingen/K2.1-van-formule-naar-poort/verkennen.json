@@ -84,7 +84,7 @@
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een gele, dikke draad voert een 1. Een donkergroene, dunne draad voert een 0. Een lichtgroene draad is nog niet uitgerekend."
+        "uitleg": "Een gele, dikke draad voert een 1. Een blauwe, dunne draad voert een 0. Een lichtpaarse draad is nog niet uitgerekend."
       }
     ],
     "opdrachten": [
@@ -144,7 +144,7 @@
     "dia": 14,
     "slug": "schakeling-uitproberen",
     "titel": "Een schakeling uitproberen",
-    "intro": "Hier staat de schakeling van de formule `A AND (B OR NOT C)`: een NOT-poort, een OR-poort en een AND-poort achter elkaar, met drie schakelaars en een lamp. Klik op een schakelaar (A, B of C) om hem tussen 0 en 1 om te zetten. De draden worden geel bij een 1 en donkergroen bij een 0. Kijk hoe de lamp reageert.",
+    "intro": "Hier staat de schakeling van de formule `A AND (B OR NOT C)`: een NOT-poort, een OR-poort en een AND-poort achter elkaar, met drie schakelaars en een lamp. Klik op een schakelaar (A, B of C) om hem tussen 0 en 1 om te zetten. De draden worden geel bij een 1 en blauw bij een 0. Kijk hoe de lamp reageert.",
     "begrippen": [
       {
         "term": "Poort",
@@ -156,7 +156,7 @@
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een gele, dikke draad voert een 1. Een donkergroene, dunne draad voert een 0. Een lichtgroene draad is nog niet uitgerekend."
+        "uitleg": "Een gele, dikke draad voert een 1. Een blauwe, dunne draad voert een 0. Een lichtpaarse draad is nog niet uitgerekend."
       }
     ],
     "opdrachten": [

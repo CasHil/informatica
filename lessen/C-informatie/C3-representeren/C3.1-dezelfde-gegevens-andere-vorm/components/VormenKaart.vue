@@ -89,7 +89,7 @@ const mist = (v: { soorten: string[] }) => !!stap.value.soort && !v.soorten.incl
 <style>
 .vf { display: grid; grid-template-columns: 1.45fr 1fr; gap: 14px 16px; margin-top: 6px; }
 .vf-p3, .vf-p4 { grid-row: 2; }
-.vf-paneel { background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 14px; min-width: 0; }
+.vf-paneel { background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 14px; min-width: 0; }
 .vf-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; min-height: 26px; }
 .vf-titel { font-weight: 900; font-size: 18px; color: var(--c-forest); }
 .vf-mist { font-size: 18px; color: var(--c-forest); border: 2px dashed var(--c-forest); border-radius: 4px; padding: 0 8px; }

@@ -83,8 +83,8 @@ const nu = computed(() => stappen[klik.value])
 .st-kaart { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; min-height: 190px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); }
 .st-kaart b { font-size: 24px; margin-bottom: 8px; word-break: break-word; }
 .st-vak { font-size: 16px; color: var(--c-forest); }
-.st-kaart.is-leeg { box-shadow: none; outline: 2px dashed #625F55; outline-offset: -2px; }
-.st-kaart.is-leeg, .st-kaart.is-leeg * { color: #625F55; }
+.st-kaart.is-leeg { box-shadow: none; outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.st-kaart.is-leeg, .st-kaart.is-leeg * { color: #5F5D84; }
 .st-kaart.is-veranderd { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .st-kaart.is-goed { background: var(--c-sage); box-shadow: none; }
 .st-kaart.is-fout { background: var(--c-sunflower); box-shadow: none; }

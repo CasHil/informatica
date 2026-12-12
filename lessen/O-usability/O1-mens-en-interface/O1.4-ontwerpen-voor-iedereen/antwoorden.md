@@ -27,7 +27,7 @@ Veelgemaakte fout: bij geval 3 "horen" of "denken". De grafiek is een visuele bo
 | e | ja | ja |
 | f | nee | nee |
 
-**Verraderlijkst:** (T2) c (4,48 : 1). Het ziet er bijna hetzelfde uit als b (4,54 : 1), maar het haalt de grens voor gewone tekst net niet. Ook b is lastig: op de crèmeachtergrond van het deck (#F5EFE0) haalt #767676 maar 3,96 : 1.
+**Verraderlijkst:** (T2) c (4,48 : 1). Het ziet er bijna hetzelfde uit als b (4,54 : 1), maar het haalt de grens voor gewone tekst net niet. Ook b is lastig: op de crèmeachtergrond van het deck (#FBF7EC) haalt #767676 maar 4,24 : 1.
 
 **Rij f:** (T2) de tekst donkerder maken, of de achtergrond veranderen. Geel op donkergroen heeft 6,81 : 1 en haalt het ruim.
 

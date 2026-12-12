@@ -138,7 +138,7 @@ clicks: 2
 
 <style>
 .rd { display: flex; flex-direction: column; gap: 14px; margin-top: 14px; }
-.rd-rij { display: grid; grid-template-columns: 300px 1fr; gap: 18px; align-items: center; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 20px; font-size: 24px; line-height: 1.25; }
+.rd-rij { display: grid; grid-template-columns: 300px 1fr; gap: 18px; align-items: center; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 20px; font-size: 24px; line-height: 1.25; }
 .rd-rij b { color: var(--c-forest); font-size: 28px; }
 </style>
 
@@ -185,7 +185,7 @@ clicks: 3
 .sk { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .sk-kop, .sk-rij { display: grid; grid-template-columns: 190px 1fr 1fr; gap: 14px; align-items: center; }
 .sk-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.sk-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
+.sk-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
 .sk-rij b { color: var(--c-forest); font-size: 26px; }
 </style>
 
@@ -231,7 +231,7 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
-.vd-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 18px; font-size: 23px; line-height: 1.25; }
+.vd-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 18px; font-size: 23px; line-height: 1.25; }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 </style>
 
@@ -263,7 +263,7 @@ clicks: 3
 .mt { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .mt-kop, .mt-rij { display: grid; grid-template-columns: 290px 1fr 1fr; gap: 14px; align-items: center; }
 .mt-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.mt-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
+.mt-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 22px; line-height: 1.2; }
 .mt-rij b { color: var(--c-forest); }
 </style>
 

@@ -92,7 +92,7 @@ clicks: 4
 
 <style>
 .wk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 12px; }
-.wk-kol { background: #EDE5D0; border-radius: var(--r-sm); padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; min-height: 170px; }
+.wk-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; min-height: 170px; }
 .wk-kol b { font-size: 34px; color: var(--c-forest); }
 .wk-kol span { font-size: 24px; line-height: 1.25; }
 .wk-naam { margin-top: 26px; font-size: 30px; font-weight: 900; color: var(--c-forest); }
@@ -143,7 +143,7 @@ clicks: 3
 .so { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
 .so-kop, .so-rij { display: grid; grid-template-columns: 220px 1fr 1fr; gap: 18px; align-items: center; }
 .so-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.so-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 20px; font-size: 24px; line-height: 1.2; }
+.so-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 20px; font-size: 24px; line-height: 1.2; }
 .so-rij b { font-size: 28px; color: var(--c-forest); }
 </style>
 
@@ -270,7 +270,7 @@ clicks: 3
 .ga { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
 .ga-kop, .ga-rij { display: grid; grid-template-columns: 170px 1fr 1fr; gap: 18px; align-items: center; }
 .ga-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.ga-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 20px; font-size: 23px; line-height: 1.2; }
+.ga-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 20px; font-size: 23px; line-height: 1.2; }
 .ga-rij b { font-size: 28px; color: var(--c-forest); }
 .ga-rij span:last-child { font-weight: 700; color: var(--c-forest); }
 </style>

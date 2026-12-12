@@ -145,7 +145,7 @@ clicks: 3
 .wl { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .wl-kop, .wl-rij { display: grid; grid-template-columns: 330px 220px 1fr; gap: 14px; align-items: center; }
 .wl-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.wl-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
+.wl-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
 .wl-rij b { color: var(--c-forest); }
 .wl-hoog { background: var(--c-sunflower); }
 .wl-hoog b { color: var(--c-ink); }
@@ -199,7 +199,7 @@ clicks: 3
 .bn-kol h3 { font-size: 28px; color: var(--c-forest); margin: 0 0 4px; }
 .bn-kol p { font-size: 22px; margin: 0; color: var(--c-moss); }
 .bn-vb { display: flex; flex-direction: column; gap: 10px; }
-.bn-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 18px; font-size: 24px; }
+.bn-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 18px; font-size: 24px; }
 .bn-rij b { color: var(--c-forest); }
 .bn-slecht { background: var(--c-sunflower); }
 .bn-slecht b { color: var(--c-ink); }
@@ -245,7 +245,7 @@ clicks: 3
 
 <style>
 .kt { display: flex; flex-direction: column; gap: 34px; margin-top: 22px; }
-.kt-s { position: relative; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; width: 640px; }
+.kt-s { position: relative; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; width: 640px; }
 .kt-s + .kt-s { margin-left: 0; }
 .kt-s:not(:last-child)::after { content: 'dus ↓'; position: absolute; left: 24px; bottom: -30px; font-size: 22px; font-weight: 900; color: var(--c-moss); }
 .kt-hoog { background: var(--c-sunflower); }
@@ -294,7 +294,7 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.vd-rij { display: grid; grid-template-columns: 430px 1fr; gap: 14px; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; line-height: 1.3; }
+.vd-rij { display: grid; grid-template-columns: 430px 1fr; gap: 14px; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; line-height: 1.3; }
 .vd-rij b { color: var(--c-forest); }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 .vd-zeker b { color: var(--c-ink); }

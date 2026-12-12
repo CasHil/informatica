@@ -134,7 +134,7 @@ function kies(m: 'ster' | 'gelijk') {
 .fn-knoppen .les-knop { padding: 6px 12px; font-size: 18px; }
 .fn-svg { width: 100%; height: 285px; display: block; }
 .fn-lijn { stroke: var(--c-moss); stroke-width: 2; }
-.fn-lijn.is-dood { stroke-dasharray: 4 6; stroke: #625F55; }
+.fn-lijn.is-dood { stroke-dasharray: 4 6; stroke: #5F5D84; }
 .fn-node { cursor: pointer; transition: transform 0.5s cubic-bezier(0.33, 1, 0.68, 1); }
 .fn-kader { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; }
 .fn-node.is-leeg .fn-kader { fill: var(--c-sunflower); }

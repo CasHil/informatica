@@ -105,7 +105,7 @@ const spatie = (g: number) => g.toLocaleString('nl-NL').replace(/\./g, ' ')
 .pj-kop { width: 110px; flex: none; font-size: 17px; font-weight: 700; color: var(--c-moss); }
 .pj-cel {
   width: 66px; flex: none; text-align: center; font-family: var(--f-mono); font-size: 20px; line-height: 1;
-  padding: 5px 0; border-radius: var(--r-sm); background: #EDE5D0; animation: pj-in 0.25s ease;
+  padding: 5px 0; border-radius: var(--r-sm); background: #F3EDDD; animation: pj-in 0.25s ease;
 }
 .pj-cel.is-door { background: var(--c-sage); font-weight: 700; }
 .pj-cel.is-nu { box-shadow: 0 0 0 3px var(--c-sunflower); }

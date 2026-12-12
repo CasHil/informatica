@@ -81,7 +81,7 @@ const stand = (i: number) => (zienB(i) && zienC(i) ? 'beide' : zienB(i) ? 'beric
 .dk-punt.is-beide { fill: var(--c-forest); stroke: var(--c-sunflower); stroke-width: 5; }
 .dk-tel { display: flex; flex-direction: column; gap: 12px; }
 .dk-ronde { font-size: 20px; font-weight: 900; color: var(--c-moss); }
-.dk-kaartje { display: flex; align-items: center; gap: 12px; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 16px; font-size: 24px; }
+.dk-kaartje { display: flex; align-items: center; gap: 12px; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 16px; font-size: 24px; }
 .dk-kaartje b { font-size: 40px; color: var(--c-forest); min-width: 56px; text-align: right; }
 .dk-leg { display: inline-block; width: 22px; height: 22px; border-radius: 50%; flex: none; }
 .dk-b .dk-leg { background: var(--c-sunflower); box-shadow: inset 0 0 0 2px var(--c-ink); }

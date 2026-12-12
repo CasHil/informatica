@@ -46,9 +46,9 @@ const gedeeld = computed(() => klik.value === props.n)
 <style>
 .kz { margin-top: 12px; }
 .kz-rij { display: flex; gap: 12px; }
-.kz-plek { width: 100px; height: 110px; border-radius: var(--r-sm); border: 2px dashed #625f55; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: background-color 0.3s ease; }
+.kz-plek { width: 100px; height: 110px; border-radius: var(--r-sm); border: 2px dashed #5f5d84; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: background-color 0.3s ease; }
 .kz-plek b { font-size: 52px; font-weight: 900; line-height: 1; color: var(--c-forest); }
-.kz-plek span { font-size: 20px; color: #625f55; }
+.kz-plek span { font-size: 20px; color: #5f5d84; }
 .kz-plek:not(.is-zicht) b { opacity: 0; }
 .kz-start { border-style: solid; background: var(--c-forest); border-color: var(--c-forest); }
 .kz-start b, .kz-start span { color: var(--c-cream); }
