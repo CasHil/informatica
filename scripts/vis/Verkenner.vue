@@ -52,7 +52,8 @@ function zet(v: (typeof velden)[number]) {
     if (v.i.min !== undefined && (w as number) < v.i.min) { fouten[v.naam] = `Kies minstens ${v.i.min}.`; return }
     if (v.i.max !== undefined && (w as number) > v.i.max) { fouten[v.naam] = `Kies hoogstens ${v.i.max}.`; return }
   } else if (v.soort === 'lijst') {
-    const delen = String(ruw).split(/[,;]\s*|\s+(?=\S)/).map((s) => s.trim()).filter(Boolean)
+    // Numbers may be separated by spaces too; words only by commas, so 'draai rechts' stays one item.
+    const delen = String(ruw).split(v.getallen ? /[,;]\s*|\s+(?=\S)/ : /\s*[,;\n]\s*/).map((s) => s.trim()).filter(Boolean)
     if (v.getallen) {
       w = delen.map((s) => Number(s.replace(',', '.')))
       if ((w as number[]).some((x) => !Number.isFinite(x))) { fouten[v.naam] = 'Gebruik alleen getallen, gescheiden door komma\'s.'; return }
