@@ -83,7 +83,7 @@ const LAYOUT = () => {
     const el = n.parentElement; if (!el || el.closest('[data-bewust-slecht], .vk-meetplek')) continue
     const st = getComputedStyle(el); if (st.visibility === 'hidden' || st.display === 'none' || Number(st.opacity) < 0.15) continue
     let zicht = true
-    for (let e = el; e && e !== d; e = e.parentElement) { const s2 = getComputedStyle(e); if (Number(s2.opacity) < 0.15 || s2.visibility === 'hidden') { zicht = false; break } }
+    for (let e = el; e && e !== d; e = e.parentElement) { const s2 = getComputedStyle(e); if (Number(s2.opacity) < 0.15 || s2.visibility === 'hidden' || s2.display === 'none') { zicht = false; break } }
     if (!zicht) continue
     const r = document.createRange(); r.selectNodeContents(n)
     // the glyphs, not the line box: big digits have tall line boxes that overlap without the ink touching
