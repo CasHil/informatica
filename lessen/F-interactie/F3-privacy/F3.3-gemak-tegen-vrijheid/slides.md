@@ -79,21 +79,22 @@ Ik zeg: "Vandaag leer je er netjes over redeneren. Zo'n keuze maken jullie strak
 -->
 
 ---
-clicks: 3
+clicks: 4
 ---
 
-# Na deze les kun je drie dingen
+# Na deze les kun je vier dingen
 
 <Stagger :at="1">
 
 - Noemen: belanghebbenden met hun waarde
 - Formuleren: argument voor en tegen, met reden
 - Onderbouwen: keuze, argument, tegenargument
+- Toetsen: een ICT-keuze aan een beroepscode
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug. Doel 1: belanghebbenden en waarden. Doel 2: argument voor en tegen, plus een voorwaarde. Doel 3: eigen keuze met het sterkste tegenargument (vwo: ook langs drie lenzen).
+DOELEN (0:12 tot 0:13). Ze komen na de ontdekking. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug. Doel 1: belanghebbenden en waarden. Doel 2: argument voor en tegen, plus een voorwaarde. Doel 3: eigen keuze met het sterkste tegenargument (vwo: ook langs drie lenzen). Doel 4: een keuze van een ICT-er toetsen aan een beroepscode.
 Waarom dit ertoe doet: de wet zegt wat mag, niet wat goed is. Wie later een systeem bouwt of kiest, moet kunnen uitleggen wie wint, wie inlevert en waarom dat te verantwoorden is.
 -->
 
@@ -248,7 +249,7 @@ clicks: 3
 </Stagger>
 
 <!--
-UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: dezelfde keuze kun je met drie vragen bekijken. Dit is de ethische analyse (A4). Havo ziet de lenzen en benoemt ze bij controle 4; vwo past ze toe bij opdracht 5.
+UITLEG stap 4 (0:26 tot 0:27). Eén nieuw idee: dezelfde keuze kun je met drie vragen bekijken. Dit is de ethische analyse (A4). Havo ziet de lenzen en benoemt ze bij controle 4; vwo past ze toe bij opdracht 5.
 Klik 1: gevolgen. "Tel wat er gebeurt: wie wint, wie verliest, hoeveel." Voorbeeld: de deur bespaart pasjes, maar iedereen laat zijn gezicht achter.
 Klik 2: plichten en rechten. "Er is een regel of recht, ook als het niet handig is." Voorbeeld: je hebt recht op je privéleven; de school heeft een zorgplicht.
 Klik 3: deugden. "Wat zou een eerlijk, zorgzaam, verstandig mens doen?" Voorbeeld: een school die je vertrouwt, filmt je niet in elke gang.
@@ -267,11 +268,51 @@ Welke lens is dit? Schrijf de letter op je wisbordje.
 <Keuze :opties="['Gevolgen', 'Plichten en rechten', 'Deugden', 'Geen van de drie']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:30), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 4 (0:27 tot 0:28), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Er wordt een recht genoemd, geen uitkomst of eigenschap.
 Wie A kiest, kijkt naar uitkomsten; die worden hier niet genoemd. Wie C kiest, denkt dat een recht een eigenschap van een mens is. Wie D kiest, begrijpt de zin niet: ik lees hem voor.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 13: ik lees bij elke lens één voorbeeldzin voor en de klas raadt welke het is.
-Havo mag hier stoppen met de lenzen; vwo gebruikt ze zo meteen.
+Havo mag hier stoppen met de lenzen; vwo gebruikt ze zo meteen. Eerst nog één professionele toets: de beroepscode.
+-->
+
+---
+clicks: 3
+---
+
+# Wie ICT-werk doet, heeft ook een beroepscode
+
+<Stagger :at="1">
+
+- Vertrouwelijk: gegevens gebruik je alleen waarvoor je ze kreeg
+- Niet meewerken aan systemen die mensen schaden
+- Eerlijk zijn over de gevolgen voor de samenleving
+
+</Stagger>
+
+<!--
+UITLEG stap 5 (0:28 tot 0:29). Eén nieuw idee: wie beroepsmatig met ICT werkt, kan zich aan een beroepscode houden, een gedeelde afspraak over wat een goede professional wel en niet doet. Dit is A4 (beroepscodes, vertrouwelijk omgaan met gegevens, ethische dilemma's).
+Voorbeeld: de Gedragscode van de Vereniging Register Informatici (VRI), versie 2021. Een Register Informaticus onderschrijft vijf algemene uitgangspunten (deskundigheid, betrouwbaarheid, zorgvuldigheid, professionele onafhankelijkheid en collegialiteit) en tien gedragsregels. Een klacht kan bij de tuchtrechtinstantie van de VRI komen.
+Klik 1: gedragsregel 5 ("De RI dient de gegevens die in het kader van de opdracht verkregen zijn vertrouwelijk te behandelen en deze alleen te gebruiken voor het doel waarvoor ze verstrekt zijn"). Klik 2: gedragsregel 8 (niet meewerken aan informatiesystemen waarvan de toepassing volgens een vooropgezette bedoeling personen, instellingen of het algemeen belang schaadt of strijdig is met het recht). Klik 3: gedragsregel 2 (zich bewust zijn van de gevolgen voor de samenleving).
+Ik koppel aan de gezichtsdeur: de leverancier ziet de gezichten; "alleen voor het doel waarvoor ze verstrekt zijn" lijkt op wat de AVG over doelbinding zegt (F3.2). Een code is geen wet: ze bindt wie haar onderschrijft, en laat ruimte voor een eigen afweging (de code zegt zelf dat bij een conflict een zorgvuldige afweging nodig is).
+Bron: Gedragscode VRI, Vereniging Register voor Informatici, versie 2021 (vri.nl, pdf van 21 april 2021), geraadpleegd op 12 december 2026. De citaten zijn letterlijk; de rest is eigen samenvatting.
+Wat er niet bij komt: alle tien de regels.
+-->
+
+---
+clicks: 1
+---
+
+# Klantgegevens gebruiken voor eigen reclame?
+
+Je bouwt een webshop en ziet de klantgegevens. Mag je er reclame mee sturen voor je eigen bedrijf? Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Ja, ze liggen toch voor het grijpen', 'Nee: je gebruikt ze alleen voor het doel waarvoor ze zijn gegeven', 'Ja, als de reclame gratis is', 'Alleen als niemand het merkt']" :goed="1" />
+
+<!--
+CONTROLE 4b (0:29 tot 0:30), doel 4. De klas houdt de wisbordjes tegelijk omhoog.
+Goed: B. Gedragsregel 5 van de VRI-code: gegevens uit de opdracht alleen gebruiken voor het doel waarvoor ze zijn verstrekt.
+Wie A of C kiest, ziet geen verschil tussen kunnen en mogen. Wie D kiest, hoort bij "niemand merkt het": de code zegt dat je handelen toetsbaar moet zijn (regel 6). Ik vraag: "Zou je het ook doen als de klant meekeek?"
+Heeft minder dan 80% het goed, dan lees ik regel 5 voor en doen we de vraag nog een keer met een andere situatie (een ziekenhuisadministratie).
 -->
 
 ---

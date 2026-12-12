@@ -106,6 +106,12 @@ for woord in woorden:
 
 **c.** (I) Een wachtwoord dat een gewoon woord is, vindt iemand snel door een lijst af te lopen, zonder alle mogelijkheden te proberen. Daarom helpt lengte en willekeur, niet het hebben van een bekend woord. De volgende stap (hoe je zulke wachtwoorden verstandig kiest en onthoudt) is een gewoonte, geen techniek.
 
+## Opdracht 7
+
+**a.** (T1) Virusscanner geeft alarm: detectie. Back-up terugzetten: correctie. Computer van het netwerk halen: repressie. Geen onbekende usb-sticks meer gebruiken: preventie. Veelgemaakte fout: de back-up als preventie noemen; hij werkt pas nadat het misging.
+
+**b.** (I) Een risicoanalyse kijkt naar kans en schade. Verlies van alle gegevens (bijvoorbeeld door een schijfcrash) komt vaak voor en doet veel pijn, dus een back-up levert veel op voor weinig geld. Een dure beveiliging tegen een kleine kans levert minder op.
+
 ## Exit-ticket
 
 1. (R, doel 1) Een hash is niet terug te rekenen, dus bij een lek ligt er geen wachtwoord op straat. De site maakt een hash van wat je typt en vergelijkt die met de hash in de database. Veelgemaakte fout: "de site versleutelt het wachtwoord" (versleutelen kan terug, een hash niet).
@@ -122,4 +128,4 @@ for woord in woorden:
 | 3 | 12 | B, twee verschillende hashes |
 | 4 | 14 | D, 12 kleine letters |
 | 5 | 16 | C, een update |
-| 6 | 17 | back-up op een andere plek, fysieke laag |
+| 6 | 19 | back-up op een andere plek, fysieke laag |

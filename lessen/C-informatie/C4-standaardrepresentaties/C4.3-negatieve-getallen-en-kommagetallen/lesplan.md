@@ -9,10 +9,10 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.2 Hexadecimaal en omrekenen |
-| **Volgende les** | C4.4 Tekst: van ASCII tot Unicode |
+| **Volgende les** | C4.4 Beeld: pixels en kleur |
 | **Voorkennis** | binair, bit, byte en `2 ** n` getallen in n bits (C4.1), `float` (D1.3), het afrondverschil in `3.3333333333333335` (D1.4), de test van `gemiddelde(0.1, 0.2)` (D2.3), `//` en `%` (D1.4) |
 
-Aanname over de buren: ik neem aan dat C4.4 tot en met C4.6 laten zien dat tekst, beeld en geluid ook rijen bytes zijn en dat ze geen negatieve getallen of floats nodig hebben. Ik doe in deze les dus alleen gehele getallen met min-teken in 8 bits en kommagetallen als idee. De opbouw van een echte `float` (teken, exponent, mantisse volgens IEEE 754) laat ik bewust weg: dat is niet nodig voor het examenprogramma op havo-niveau en past niet in de les. C4.7 en C4.8 kunnen op de byte uit deze les bouwen. D1.3 liet bewust een afrondverschil achterwege ("probeer 0.1 en 0.2"), D1.4 zei bij `3.3333333333333335` dat de computer een kommagetal met een beperkt aantal cijfers bewaart, en D2.3 (opdracht 6, extra) verwees voor de test van `gemiddelde(0.1, 0.2)` naar C4.3. Deze les maakt die drie beloftes waar. `round()` kwam in D2.3 alleen in die extra-opdracht voor: ik leg het hier in één zin uit. `abs()` is nergens geleerd en komt alleen in de vwo-route (met uitleg op het werkblad).
+Aanname over de buren: ik neem aan dat C4.4 en C4.5 laten zien dat beeld en geluid ook rijen bytes zijn en dat ze geen negatieve getallen of floats nodig hebben. Ik doe in deze les dus alleen gehele getallen met min-teken in 8 bits en kommagetallen als idee. De opbouw van een echte `float` (teken, exponent, mantisse volgens IEEE 754) laat ik bewust weg: dat is niet nodig voor het examenprogramma op havo-niveau en past niet in de les. C4.6 kan op de byte uit deze les bouwen. D1.3 liet bewust een afrondverschil achterwege ("probeer 0.1 en 0.2"), D1.4 zei bij `3.3333333333333335` dat de computer een kommagetal met een beperkt aantal cijfers bewaart, en D2.3 (opdracht 6, extra) verwees voor de test van `gemiddelde(0.1, 0.2)` naar C4.3. Deze les maakt die drie beloftes waar. `round()` kwam in D2.3 alleen in die extra-opdracht voor: ik leg het hier in één zin uit. `abs()` is nergens geleerd en komt alleen in de vwo-route (met uitleg op het werkblad).
 
 ## Leerdoelen
 
@@ -194,7 +194,7 @@ Wie bij moment 3, 4 of 5 onder de balk bleef, werkt de eerste minuten met mij aa
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed (-10) … %, fout … %. Vraag 2: goed (11110111) … %, 11110110 … %, anders … %. Vraag 3: goed … %, "Python heeft een bug" … %, anders … %. Vraag 4: `round()` … %, `==` … %, anders … %. Is minder dan 80% goed bij vraag 3, dan ga ik in C4.4 tijdens de tweetallen van de eerste opdracht eerst naar die leerlingen en teken ik een minuut 1/3 in decimalen naast 0,1 in bits.
 
-Slide 21 is de vooruitblik (1 minuut): we hebben getallen in bits gezet, maar een tekst is ook een rij getallen. Hoeveel bits heeft een letter minstens nodig? Dat is de volgende les, C4.4.
+Slide 21 is de vooruitblik (1 minuut): we hebben getallen in bits gezet, maar een plaatje is ook een rij getallen. Hoeveel bits heeft één puntje minstens nodig? Dat is de volgende les, C4.4.
 
 ## Differentiatie havo/vwo
 

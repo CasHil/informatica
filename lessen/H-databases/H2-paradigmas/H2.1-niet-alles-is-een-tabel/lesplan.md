@@ -4,13 +4,13 @@
 | --- | --- |
 | **Code** | H2.1 |
 | **Domein** | H Databases, subdomein H2 Databaseparadigma's (keuzethema) |
-| **Eindtermen** | H2 (naast het relationele paradigma minstens één ander paradigma beschrijven en afwegen; deze les: het document en de graaf leren kennen en gegevens erin opschrijven en lezen), met C5.6, D1.16, D1.17 en B2.4 als voorkennis |
+| **Eindtermen** | H2 (naast het relationele paradigma minstens één ander paradigma beschrijven en afwegen; deze les: het document en de graaf leren kennen en gegevens erin opschrijven en lezen), met C5.6, D1.16, D1.17 en B1.9 als voorkennis |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | H1.6 Regels bewaken: sleutels en beperkingen |
 | **Volgende les** | H2.2 Welk paradigma past bij welke toepassing? |
-| **Voorkennis** | een dictionary met een lijst of dictionary erin lezen (D1.16, D1.17, C5.6); een graaf als dictionary van lijsten en het woord knoop en kant (B2.4); `in` bij een dictionary (D1.16); de tabellen en JOIN uit C5 en het lege vakje NULL (H1.6, bij `NOT NULL`). De les is op papier; alleen opdracht 5 (huiswerk) heeft een computer nodig |
+| **Voorkennis** | een dictionary met een lijst of dictionary erin lezen (D1.16, D1.17, C5.6); het woord graaf met knoop en kant (B1.9); de graaf als dictionary van lijsten is nieuw en wordt op slide 13 uitgelegd; `in` bij een dictionary (D1.16); de tabellen en JOIN uit C5 en het lege vakje NULL (H1.6, bij `NOT NULL`). De les is op papier; alleen opdracht 5 (huiswerk) heeft een computer nodig |
 
 ## Leerdoelen
 
@@ -24,9 +24,9 @@ Waarom dit ertoe doet: bijna elke grote app bewaart gegevens op meer dan één m
 
 De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de klas schrijft eerst zelf drie boeken op kaartjes en in één tabel, en ziet dat de tabel lege vakjes krijgt waar het kaartje er geen heeft. De slide toont per doel het werkwoord en het criterium.
 
-**Aanname:** H1.6 is de vorige les en rondt het relationele pad af (model, tabellen, normaliseren, bouwen, bewaken); de klas kent daaruit tabel, rij, kolom, sleutel, verwijzing, JOIN (C5.4) en het lege vakje NULL (H1.6, `NOT NULL`). H2.2 begint met de vraag die ik op slide 20 stel (Eva Lind verandert haar naam) en met de briefjes van het exit-ticket van deze les. Over H2.3 en H2.4 (practicum en eindopdracht) zegt deze les niets, behalve dat H2.2 de afweging geeft die daar nodig is. Van C5.6 neem ik aan dat de klas JSON kent als tekstbestand met lijsten, dictionaries, getallen en tekst, en `json.load` heeft gebruikt. Van D1.16 en D1.17 neem ik aan dat de klas `boek["titel"]`, `boek["reviews"][0]["lezer"]` en `if sleutel in dictionary` kent. Van B2.4 neem ik de graaf als dictionary van lijsten over, met breedte eerst als zoekmethode. Ik doe geen echte documentdatabase of graafdatabase (geen installatie): alles blijft Python en papier. Merken noem ik niet.
+**Aanname:** H1.6 is de vorige les en rondt het relationele pad af (model, tabellen, normaliseren, bouwen, bewaken); de klas kent daaruit tabel, rij, kolom, sleutel, verwijzing, JOIN (C5.4) en het lege vakje NULL (H1.6, `NOT NULL`). H2.2 begint met de vraag die ik op slide 20 stel (Eva Lind verandert haar naam) en met de briefjes van het exit-ticket van deze les. Over H2.3 en H2.4 (practicum en eindopdracht) zegt deze les niets, behalve dat H2.2 de afweging geeft die daar nodig is. Van C5.6 neem ik aan dat de klas JSON kent als tekstbestand met lijsten, dictionaries, getallen en tekst, en `json.load` heeft gebruikt. Van D1.16 en D1.17 neem ik aan dat de klas `boek["titel"]`, `boek["reviews"][0]["lezer"]` en `if sleutel in dictionary` kent. Van B1.9 neem ik de woorden graaf, knoop en kant over; de graaf als dictionary van lijsten leg ik zelf uit, met een zoektocht in rondes als zoekmethode. Ik doe geen echte documentdatabase of graafdatabase (geen installatie): alles blijft Python en papier. Merken noem ik niet.
 
-Woorden in deze les: **document** (één ding met al zijn gegevens erin, als dictionary met lijsten en dictionaries erin, zoals een JSON-bestand), **vakje** (een sleutel met zijn waarde in een document, naast "kolom" in een tabel), **documentdatabase** (een database die documenten bewaart), **graaf** met **knoop** en **lijn** (uit B2.4 bekend als kant; hier zeg ik "lijn" omdat de lijn zelf een gegeven is: "is bevriend met", "las"). Het woord **paradigma** bewaar ik voor H2.2; in deze les zeg ik "vorm". Een tabel is "de vorm van C5 en H1".
+Woorden in deze les: **document** (één ding met al zijn gegevens erin, als dictionary met lijsten en dictionaries erin, zoals een JSON-bestand), **vakje** (een sleutel met zijn waarde in een document, naast "kolom" in een tabel), **documentdatabase** (een database die documenten bewaart), **graaf** met **knoop** en **lijn** (uit B1.9 bekend als kant; hier zeg ik "lijn" omdat de lijn zelf een gegeven is: "is bevriend met", "las"). Het woord **paradigma** bewaar ik voor H2.2; in deze les zeg ik "vorm". Een tabel is "de vorm van C5 en H1".
 
 ## Lesverloop in één oogopslag
 
@@ -59,7 +59,7 @@ Loopt de les uit: laat slide 15 vallen (de vergelijking met JOIN komt in H2.2 te
 - Wie B (Engels) of D (Wiskunde) pakt het vakje `vak` in plaats van `cijfer`.
 
 - Heeft minder dan 80% het goed, dan loop ik `leerling["cijfers"][1]["cijfer"]` op het bord in stukken na: eerst `leerling["cijfers"]`, dan `[1]`, dan `["cijfer"]`. Wie hier faalt, kan de documenten van vandaag nog niet lezen.
-- Tweede vraag, mondeling, uit B2.4: "Hoe schrijf je een graaf op als dictionary van lijsten? Wat staat er achter de sleutel van een knoop?" De buren van die knoop, als lijst. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij slide 13.
+- Tweede vraag, mondeling, uit B1.9: "Wat is in een graaf een knoop en wat is een kant?" Een knoop is een punt, een kant is een lijn tussen twee knopen. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij slide 13.
 
 Daarna zeg ik: "Dit is een ding met dingen erin. In een tabel past dat niet netjes: één waarde per cel. Daar gaan we nu mee spelen."
 
@@ -193,7 +193,7 @@ Slide 20 is de vooruitblik. Ik geef H2.2 één vraag mee: "Eva Lind verandert ha
 | Een document is een tabel met één rij | Zegt dit bij opdracht 4d | De klas telt eerst de lege vakjes op slide 5 | Een cel mag maar één waarde hebben; `auteurs` is een lijst | Hypothese |
 | Een lijst met één element hoeft geen lijst te zijn | `"auteurs": "Mira Vos"` bij controle 5 | Slide 8 laat eerst een boek met twee auteurs zien | Een boek kan een tweede auteur krijgen; de lijst past bij allebei | Hypothese |
 | Een ontbrekend vakje is 0 of leeg | Antwoord C bij controle 2 | Slide 10 laat eerst `in` zien en dan pas de lus | Het vakje bestaat niet; vraag eerst met `in` | Hypothese |
-| Een graaf is een tekening | Weet niet hoe je hem in Python zet (de B2.4-vraag op slide 2) | Slide 13 zet tekening en dictionaries naast elkaar | Slide 13: een dictionary van lijsten, één per soort lijn | Hypothese |
+| Een graaf is een tekening | Weet niet hoe je hem in Python zet (de vraag naar de opslag in Python komt op slide 13) | Slide 13 zet tekening en dictionaries naast elkaar | Slide 13: een dictionary van lijsten, één per soort lijn | Hypothese |
 | Een lijn gaat maar één kant op | Schrijft Sam en Noor maar één keer (exit-ticket vraag 2) | De klas leest op slide 12 de lijnen in beide richtingen af | Opdracht 3a: "Kun je van Sam zijn vrienden vinden?" | Hypothese |
 | Documenten en grafen zijn beter dan tabellen | Zegt dit bij de afsluiting, of kiest D bij controle 4 "omdat het kan" | Slide 15 zet tabel en graaf naast elkaar | Slide 15 en controle 4: ze zijn beter in andere dingen; wegen doen we in H2.2 | Hypothese |
 

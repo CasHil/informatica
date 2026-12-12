@@ -31,7 +31,7 @@ Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:04). Ophaalvraag uit E1.7. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Eerst een adres, dan pas een pakketje. Wie A of D kiest, slaat de opzoekstap over: een router kan niets met een naam (rollenspel van vorige les).
 Wie C kiest, ziet alleen het eindresultaat.
-Tweede vraag mondeling, uit C4.4: "Een HTTP-bericht is gewone tekst. Hoe bewaart een computer de letter A?" (als een nummer, 65, in een byte). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Tweede vraag mondeling, uit E1.6: "Een pakketje heeft een kop en een inhoud. Wat staat er in de kop?" (Aan en Van, en het stuknummer). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Was bij vraag 3 van het exit-ticket van E1.7 minder dan 80% goed, dan vraag ik mondeling: "Welk deel van het adres leest een router?" (het begin).
 Ik koppel door: "Het pakketje is er. Maar wat staat erin? Dat gaan we nu zien."
 -->

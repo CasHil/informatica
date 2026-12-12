@@ -91,16 +91,17 @@ ONTDEKKEN (0:12). De ontdekking in één zin, liefst net door een leerling gezeg
 -->
 
 ---
-clicks: 3
+clicks: 4
 ---
 
-# Na deze les kun je drie dingen
+# Na deze les kun je vier dingen
 
 <Stagger :at="1">
 
 - Afleiden en zeggen hoe zeker je bent
 - Benoemen: wie het ziet en welk gevolg
 - Uitleggen: waarom een nummer herleidbaar is
+- Onderscheiden: tabel of tekst, en big data
 
 </Stagger>
 
@@ -243,6 +244,49 @@ Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: ieman
 -->
 
 ---
+clicks: 2
+---
+
+# Dezelfde feiten: tabel of tekst
+
+<DataSoorten />
+
+<!--
+UITLEG stap 4 (0:30 tot 0:32). Eén nieuw idee: gestructureerde en ongestructureerde gegevens. Klik 0: de tabel (vaste kolommen, een computer telt in een oogwenk). Klik 1: dezelfde feiten als berichten: zoeken op "tent" mist Daan en vindt Lotte alleen via het woord. Klik 2: een programma moet de feiten uit tekst, foto's en spraak eerst halen.
+Ik vraag voor elke klik: "Hoeveel kopers van een tent vindt de computer?" Het gaat om het verschil in vorm, niet om welke vorm beter is. De meeste gegevens in de wereld zijn ongestructureerd: berichten, foto's, spraak.
+Begrippen: gestructureerd (vaste kolommen), ongestructureerd (vrije tekst, beeld, geluid). Alle personen zijn verzonnen.
+-->
+
+---
+clicks: 4
+---
+
+# Samen voorspellen ze meer dan apart
+
+<Voorspeller />
+
+<!--
+UITLEG stap 4, vervolg (0:32 tot 0:34). Big data: heel veel gegevens van beide soorten bij elkaar, van heel veel mensen, met genoeg rekenkracht om er verbanden in te vinden. Een bedrijf voorspelt zo (koop)gedrag.
+Klik 1 tot 4: een gegeven over Mila erbij. Elk gegeven alleen geeft een lage kans (10 tot 24%), samen 88%. De getallen zijn verzonnen en worden in het onderdeel berekend: begin bij 5% en vermenigvuldig de odds met de factor van elk gegeven (4, 6, 2 en 3).
+Ik koppel aan de DataLagen van Daan: zelfde idee als profiel, nu automatisch, voor miljoenen klanten tegelijk, en gericht op wat je gaat kopen of doen. Voorspelling is geen zekerheid: 88% is ook 12% fout.
+-->
+
+---
+clicks: 1
+---
+
+# Welk gegeven is ongestructureerd?
+
+Schrijf de letter op je wisbordje.
+
+<Keuze :opties="['Een kolom leeftijd in een tabel', 'Een foto die je deelt', 'Het aantal bezoekers per dag', 'Een postcode in een formulier']" :goed="1" />
+
+<!--
+CONTROLE 4 (0:34 tot 0:35), doel 4. De klas houdt de wisbordjes tegelijk omhoog. Goed: B. Een foto heeft geen vaste kolommen. De andere drie staan in een vaste vorm.
+Wie A of D kiest, denkt dat alles wat op een computer staat gestructureerd is. Heeft minder dan 80% het goed, dan zet ik nog twee voorbeelden op het bord: een spraakbericht en een tabel met adressen.
+-->
+
+---
 clicks: 1
 ---
 
@@ -261,9 +305,9 @@ Welke conclusie is het minst zeker? Schrijf op: 1, 2 of 3.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36), doel 1. Ik doe de eerste regel voor op het bord met de drie zinnen (zien, dus, hoe zeker). Daarna doen we de tweede in tweetallen en maakt iedereen de derde alleen.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:35 tot 0:39), doel 1. Ik doe de eerste regel voor op het bord met de drie zinnen (zien, dus, hoe zeker). Daarna doen we de tweede in tweetallen en maakt iedereen de derde alleen.
 Verwacht bij 1: elke werkdag op station Noord, dus onderweg naar school of werk, vrij zeker. Bij 2: leert of werkt daar, minder zeker (kan ook een vriendin zijn). Bij 3: iemand in huis eet glutenvrij, een gok; het hoeft Yara zelf niet te zijn. Ook gevoelig: gezondheid.
-Controle 4: na ronde 3, op het wisbordje 1, 2 of 3 (de minst zekere). Daarna klik ik voor de vraag. Goed: 3.
+Controle 5: na ronde 3, op het wisbordje 1, 2 of 3 (de minst zekere). Daarna klik ik voor de vraag. Goed: 3.
 Wie 1 of 2 kiest, noemt iets onzeker omdat hij het niet kan controleren, niet omdat het weinig bewijs heeft: een vaste tijd op een werkdag is juist veel bewijs. Bij 2: een bezoek is niet hetzelfde als wonen of werken, goed gezien; ik vraag door naar wat er dan wel zeker is.
 Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, met de drie zinnen.
 -->
@@ -272,17 +316,17 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, me
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3 en 5. Vwo: 4 en 5.
+- Havo: 3a. Vwo: 4a tot en met 4c
 - Alleen; twee minuten zonder hulp
 - Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Havo opdracht 4, vwo opdracht 5
+- Klaar? Opdracht 6 of 5
 
-<Timer :minuten="9" />
+<Timer :minuten="6" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
+ZELFSTANDIG WERKEN (0:39 tot 0:45). Begin pas als controle 5 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 5 is huiswerk) en klaar (havo opdracht 4, vwo alvast opdracht 5).
-Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 3 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---

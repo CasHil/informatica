@@ -121,6 +121,8 @@ clicks: 3
 <div class="cols-2">
 <div>
 
+Een tekening van punten met lijnen ertussen heet een graaf.
+
 <Stagger :at="1">
 
 - Knoop: een kruising of plaats
@@ -141,7 +143,7 @@ clicks: 3
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: de woorden voor wat jullie al deden. Bij klik 1 wijs ik een knoop aan, bij klik 2 een kant en bij klik 3 een gewicht (hier minuten).
 Een tekening van knopen, kanten en gewichten heet een graaf. Gewichten kunnen ook kilometers of euro's zijn. Twee knopen met een kant ertussen heten buren.
 Het woord afstand betekent in deze les altijd hoe ver een knoop van het begin ligt, nooit het getal bij één kant.
-Hoe een programma zo'n graaf opslaat (lijsten, een dictionary of iets anders), komt in B2.4 aan bod. Hier tekenen we de graaf en rekenen we met de hand; meer is niet nodig.
+Hoe een programma zo'n graaf opslaat, is hier niet nodig. Hier tekenen we de graaf en rekenen we met de hand; meer is niet nodig.
 -->
 
 ---
@@ -380,5 +382,5 @@ layout: end
 Hierna: datastructuren. Vwo eerst: groei vergelijken
 
 <!--
-AFSLUITING (0:49). Vooruitblik. Dit is de laatste gezamenlijke les van B1. Voor vwo volgt B1.10, waar ze uitrekenen hoe snel het aantal routes groeit als je alle routes zou proberen (opdracht 5 is de aanloop). Daarna gaat de reeks voor iedereen verder met B2; grafen komen terug in B2.4, daar leren ze hoe een programma zo'n graaf opslaat. Volgens de voorgestelde volgorde is dat allemaal in leerjaar 5.
+AFSLUITING (0:49). Vooruitblik. Dit is de laatste gezamenlijke les van B1. Voor vwo volgt B1.10, waar ze uitrekenen hoe snel het aantal routes groeit als je alle routes zou proberen (opdracht 5 is de aanloop). Daarna gaat de reeks voor iedereen verder met B2, datastructuren. Volgens de voorgestelde volgorde is dat allemaal in leerjaar 5.
 -->

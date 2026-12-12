@@ -44,7 +44,7 @@ Tweede vraag mondeling, uit D1.4: "Wat geeft 2 ** 3 in Python?" (8). Ik heb dat 
 - Aan het eind: korter opslaan, fouten vinden
 
 <!--
-OVERZICHT (0:02 tot 0:03). Dit is de eerste les van de unit. Ik zeg in één adem wat de acht lessen opleveren: C4.1 een getal op een nieuwe manier, C4.2 en C4.3 meer over getallen, C4.4 tot en met C4.6 tekst, beeld en geluid, C4.7 en C4.8 korter opslaan en fouten vinden.
+OVERZICHT (0:02 tot 0:03). Dit is de eerste les van de unit. Ik zeg in één adem wat de zes lessen opleveren: C4.1 een getal op een nieuwe manier, C4.2 en C4.3 meer over getallen, C4.4 en C4.5 beeld en geluid, C4.6 korter opslaan.
 Ik zeg niet welke manier het is: dat ontdekken ze zo. Wat de lessen verbindt: wat je vandaag leert, komt in alle volgende lessen terug.
 -->
 
@@ -265,6 +265,22 @@ Minder dan 80% goed: korte extra som op het bord (21) en het zelfstandig werken 
 -->
 
 ---
+clicks: 3
+---
+
+# Romeins telt anders dan binair
+
+<RomeinsGetal :getal="14" />
+
+<!--
+VERBREDING (0:37 tot 0:38). Eerst voorspellen: "Is XIV een binair getal? Wat is het verschil met 1110?" Dan klikken.
+Klik 1: bij decimaal en binair bepaalt de plek wat een teken waard is. Dat is het idee van vandaag, ook bij 14. Klik 2: Romeins telt tekens op en trekt soms af (IV is 5 min 1). Daar maakt de plek bijna niets uit: X is altijd 10. Klik 3: waarom een computer binair kiest: twee standen per plek, een nul, en vaste regels om te rekenen.
+Een leerling verklaart: wat is de X in XIV waard, en wat is de 1 in 14 waard? Neem het getal 99 of 255 met de schuifbalk als er tijd is.
+Bewust niet: rekenregels van Romeinse getallen, getallen boven 255 (zie ook de pagina op de website).
+Loopt de les uit: sla deze slide over.
+-->
+
+---
 
 # Nu jij: werk alleen verder op het werkblad
 
@@ -279,13 +295,13 @@ Klaar? Opdracht 7, of 5 op de computer. Ik kijk mee.
 
 </div>
 
-<Timer :minuten="9" />
+<Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, of 5 op de computer).
 Wie bij controle 4 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze negen minuten.
+Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->
 
 ---

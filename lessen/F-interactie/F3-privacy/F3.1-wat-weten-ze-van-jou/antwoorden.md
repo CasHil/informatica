@@ -52,6 +52,14 @@
 
 (T2) Geen vaste antwoorden. Voorbeelden van sporen: de OV-chipkaart, een bezorgde maaltijd, een zoekopdracht, de schoolpas, een camera bij de supermarkt, een foto met locatie. Een goede vwo-conclusie combineert twee sporen (bijvoorbeeld pas bij de deur plus fietskaart: wanneer ben je thuis).
 
+## Opdracht 6
+
+**a.** (T1) Leeftijd in een tabel: G. Spraakbericht: O. Foto: O. Bonnetje met totaalbedrag in een kolom: G. Chatbericht: O. Fout die je vaak ziet: "alles op de computer is gestructureerd". Het gaat om de vorm, niet om waar het staat.
+
+**b.** (T2) De winkel voorspelt dat ze binnenkort gaat kamperen en laat reclame voor slaapzakken of een reisverzekering zien. Een tent kan ook voor in de tuin zijn, het weer opzoeken doet iedereen en muggenspray kun je overal voor kopen: geen van de drie bewijst het. Samen wijzen ze één kant op. Dat is het idee van big data: veel gegevens combineren om gedrag te voorspellen.
+
+**c.** (I) Een voorspelling is een kans, geen feit. Is hij fout, dan krijgt de klant reclame die niet past, of een winkel past de prijs of het aanbod aan op een gok. Voorbeeld: de tent was voor een festival in een hotelkamer, en ze krijgt weken reclame voor het verkeerde.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Een profiel is wat je afleidt uit gegevens die je bij elkaar zet. Voorbeeld: "Daan is vrijdagavond niet thuis". Fout: "een profiel is een los gegeven" (zoals "Daan zit in 4 havo").

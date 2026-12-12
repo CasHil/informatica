@@ -91,16 +91,17 @@ Na ongeveer 5 minuten: "Zet je vinger op de rij die jou verraste." Dan door naar
 -->
 
 ---
-clicks: 3
+clicks: 4
 ---
 
-# Na deze les kun je drie dingen
+# Na deze les kun je vier dingen
 
 <Stagger :at="1">
 
 - Beschrijven: zes middelen met drie vragen
 - Bepalen: de drie cijfers voor een nieuw middel
 - Uitleggen: een gewoonte, kan of vinden
+- Onderscheiden: market pull en technology push
 
 </Stagger>
 
@@ -108,7 +109,7 @@ clicks: 3
 DOELEN (0:13 tot 0:14). Ze hebben net zelf kaarten gelegd, dus de drie vragen zijn al bekend. Nu krijgen ze namen: snelheid, bereik, blijvendheid.
 Waarom dit ertoe doet: elk nieuw middel dat jij gebruikt, verandert iets aan hoe mensen met elkaar omgaan. Wie de drie vragen kan stellen, ziet dat bij het volgende middel ook.
 Per doel een werkwoord en hoe je het laat zien: de drie cijfers per middel opschrijven, drie cijfers met een reden voor een nieuw middel opschrijven, en bij een gewoonte zeggen of het kan of vinden is. Dat zijn de criteria voor het exit-ticket.
-Doel 1 wordt gecontroleerd bij CONTROLE 1 tot 3, doel 3 bij CONTROLE 4, doel 2 bij CONTROLE 5. Alle drie komen terug in het exit-ticket.
+Doel 1 wordt gecontroleerd bij CONTROLE 1 tot 3, doel 3 bij CONTROLE 4, doel 2 bij CONTROLE 5, doel 4 bij CONTROLE 6. Doel 1 tot en met 3 komen terug in het exit-ticket.
 -->
 
 ---
@@ -243,6 +244,73 @@ Heeft minder dan 80% het goed, dan laat ik nog twee zinnen op het bord sorteren:
 -->
 
 ---
+clicks: 2
+---
+
+# Eerst de vraag, of eerst de techniek?
+
+<Stagger :at="1">
+
+- Market pull: mensen vragen erom, de techniek antwoordt
+- Technology push: de techniek is er eerst, het gebruik komt later
+
+</Stagger>
+
+<!--
+UITLEG stap 5, pull en push (0:26 tot 0:27). Eén nieuw idee: een nieuw middel komt op twee manieren in de wereld. Bij market pull is er al een vraag en bedenkt iemand het antwoord (denk aan internetwinkelen). Bij technology push is er eerst techniek en zoekt iemand er een gebruik bij (denk aan de tablet). Dit hoort bij het historisch perspectief van F2: elke uitvinding op de tijdlijn heeft zo een oorsprong.
+Voorbeelden in de les: digitale fotografie, tablet en internetwinkelen (de voorbeelden die de SLO-handreiking noemt, geraadpleegd 12 december 2026), plus sms, deeleconomie en de slimme speaker.
+Ik zeg erbij: de grens is niet scherp. Meestal werken ze samen: de techniek komt, en groeit pas als er een vraag is. De vraag voor de volgende slide: "Wat was er eerst?"
+Wat er niet bij komt: marketingmodellen en cijfers over succes van producten.
+-->
+
+---
+clicks: 6
+---
+
+# Pull of push? Jij kiest
+
+<PullPush />
+
+<!--
+CONTROLE 6 (0:27 tot 0:29), doel 4. Per uitvinding klikken de leerlingen zelf op Market pull of Technology push (bij tweetallen: eerst overleggen, dan klikken); ik klik voor de klas op Volgende. De uitslag met de reden verschijnt direct.
+Verwacht: digitale fotografie (push), sms (push), internetwinkelen (pull), deeleconomie (pull), tablet (push), slimme speaker (push). De reden telt: zoek in de uitslag naar "was er al een vraag?"
+Wie bij sms "pull" kiest, denkt aan het succes achteraf. Vraag: "Vroeg iemand er vooraf om?" Wie bij digitale fotografie "pull" kiest, ziet dat mensen later foto's willen delen; dat is waar, en dat is later. Beide goed als de reden klopt en de kijker "bij de uitvinding" noemt.
+Heeft minder dan 80% het goed, dan zet ik één voorbeeld op het bord (de videobel-boom in 2020: pull, thuisblijven).
+-->
+
+---
+
+# Wat veranderde er voor de omgang?
+
+| Ontwikkeling | Sinds | Omgang | Persoonlijke sfeer |
+| --- | --- | --- | --- |
+| Cyberpesten | rond 2000 | pesten gaat door buiten school | geen veilige plek, het blijft staan |
+| Deeleconomie | 2008 | je vertrouwt vreemden via een platform | je kamer of auto is niet meer alleen van jou |
+| Internet of things | rond 2010 | apparaten praten met elkaar en met bedrijven | je huis geeft gegevens door |
+
+<!--
+UITLEG stap 6, drie ontwikkelingen (0:29 tot 0:30). Eén nieuw idee: de drie vragen en het onderscheid tussen kan en vinden gelden ook voor ontwikkelingen die geen contactmiddel zijn. De F2-eindterm: invloed op sociale interactie en persoonlijke levenssfeer, historisch geplaatst.
+Cyberpesten: pesten via chat en sociale media. Door chat (bereik 3, blijvendheid 3) gaat pesten door buiten schooltijd, voor een groep, en blijft een bericht staan. Dat is wat de techniek kan; dat het gebeurt en wat ervan komt, is wat mensen ermee maken. Ik gebruik geen voorbeeld uit de eigen klas.
+Deeleconomie: platforms als Airbnb (2008) en autodelen laten mensen spullen, kamers en ritten delen met vreemden. Wat verandert: vertrouwen komt van beoordelingen, en een deel van je privéruimte wordt iets wat je deelt.
+Internet of things (IoT): apparaten met internet in huis. Wat verandert: wat vroeger binnen bleef (wanneer je thuis bent, wat je zegt) gaat naar een bedrijf. Dat leidt naar de volgende slide.
+Jaartallen zijn bij benadering; zie lesplan, Materiaal.
+-->
+
+---
+clicks: 7
+---
+
+# Een huis vol apparaten
+
+<SlimmeWoning />
+
+<!--
+UITLEG stap 6, vervolg: het internet of things (0:30 tot 0:32). Klik 1 tot en met 5: een apparaat erbij en wat het doorgeeft. Klik 6: samen een beeld van het huishouden. Klik 7: wie het kan zien.
+Ik vraag voor elke klik: "Wat weet het bedrijf nu over dit huis?" en bij klik 7: "Wie kiest wat er gebeurt met deze gegevens?" Wat het apparaat kan is techniek; of je het aanzet is een keuze.
+Wat er niet bij komt: wat een bedrijf met die gegevens mag (F3.2, de AVG).
+-->
+
+---
 clicks: 4
 ---
 
@@ -261,7 +329,7 @@ Je stem, maar de ander hoeft er niet bij te zijn.
 </div>
 
 <!--
-VOORDOEN, hardop denken (0:26 tot 0:30). Voor elke klik zegt de klas het cijfer, ik denk hardop mee.
+VOORDOEN, hardop denken (0:32 tot 0:35). Voor elke klik zegt de klas het cijfer, ik denk hardop mee.
 Klik 1: "Snelheid. Noor spreekt in, het bericht is binnen seconden bij Sam. Dat is niveau 3, net als chat."
 Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. Stuur ik het naar de groepsapp, dan is het 3."
 Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
@@ -285,7 +353,7 @@ Schrijf drie cijfers op je wisbordje: snelheid, bereik, blijvendheid.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Eerst overleggen de tweetallen een minuut, daarna schrijven ze de cijfers op het wisbordje.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:35 tot 0:39). Eerst overleggen de tweetallen een minuut, daarna schrijven ze de cijfers op het wisbordje.
 Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, bij een groep kan het ook, bewaard bij jou, de ander en de aanbieder).
 Wie 2 bij snelheid schrijft, denkt aan wachten op antwoord: het bericht is er wel in seconden.
 Wie 1 bij bereik schrijft, denkt aan een adres als een huisadres. Een e-mailadres hoort bij een persoon.
@@ -298,18 +366,18 @@ Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewo
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: B1, B2, B3. Vwo: B3, B4.
+- Havo: B1 en B3. Vwo: B3, B4.
 - Alleen; eerste twee minuten geen hulp
 - Vast? Hulpkaart, dan buur, dan ik
 - Klaar? Opdracht C. Ik kijk mee.
 
-<Timer :minuten="11" />
+<Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:39 tot 0:47). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route; begin met B1 als e-mail lastig was), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht C).
 Ik loop eerst langs de tweetallen die bij controle 5 twijfelden. Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan B1. Ik vraag "Hoe controleer je dat je cijfer bij de kaart past?".
-Havo: B1 3 min, B2 3 min, B3 4 min, plus 1 minuut beginnen. Vwo: B3 4 min, B4 6 min, plus 1 minuut beginnen; B2 is huiswerk. Huiswerk: havo wat niet af is (ongeveer 5 minuten), vwo B2 plus wat van B4 niet af is (ongeveer 10 minuten).
+Havo: B1 3 min, B3 4 min, plus 1 minuut beginnen. Vwo: B3 4 min en het begin van B4, plus 1 minuut beginnen; B2 en B5 zijn huiswerk. Huiswerk: havo B2, B5 en wat niet af is (ongeveer 10 minuten), vwo B2, B5 en wat van B4 niet af is (ongeveer 15 minuten).
 Klaar? Opdracht C op het werkblad.
 -->
 
@@ -322,7 +390,7 @@ Klaar? Opdracht C op het werkblad.
 3. Een nieuwe gewoonte: kan of vinden?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 Vraag 1 (doel 1): bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft.
 Vraag 2 (doel 2): snelheid 3, bereik 2 of 3 (eis: reden), blijvendheid 1 mits niemand een schermafbeelding maakt, anders 3. Goed is: een cijfer met een reden.
 Vraag 3 (doel 3): een voorbeeld van een gewoonte, met erbij of het wat de techniek kan is of wat mensen ervan maken.

@@ -39,11 +39,12 @@ De doelen staan op slide 6, na de ontdekking: de klas ziet dan zelf dat er geen 
 | 0:17 | Uitleg stap 2 | 11, 12 | Zout, wisbordvraag (controle 3) | Schrijft, steekt op |
 | 0:21 | Uitleg stap 3 | 13, 14 | Rekenvoorbeeld raadtijden, wisbordvraag (controle 4) | Voorspelt, rekent mee, steekt op |
 | 0:26 | Uitleg stap 4 | 15, 16 | Vier maatregelen op drie lagen, wisbordvraag (controle 5) | Voorspelt de laag, schrijft, steekt op |
-| 0:32 | Begeleide inoefening | 17 | Ik doe, wij doen, jij doet (controle 6) | Werkblad opdracht 1 |
-| 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:32 | Uitleg stap 5 en 6: vier soorten maatregelen, risicoanalyse | 17, 18 | Laat een virus als tijdlijn zien met preventie, detectie, repressie en correctie; noemt risicoanalyse en wachtwoorddiscipline | Zegt per klik welke soort en waarom |
+| 0:35 | Begeleide inoefening | 19 | Ik doe, wij doen, jij doet (controle 6) | Werkblad opdracht 1 |
+| 0:38 | Zelfstandig werken | 20 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:46 | Afsluiting | 21, 22 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Totale tijd: 3 + 7 + 1 + 6 + 4 + 5 + 6 + 4 + 10 + 3 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
+Totale tijd: 3 + 7 + 1 + 6 + 4 + 5 + 6 + 3 + 3 + 8 + 3 + 1 = 50 minuten (de minuten staan in de sprekersnotities per slide).
 
 Het langste stuk uitleg achter elkaar is stap 4 op slide 15: 4 minuten, waarvan één minuut de tweetallen de lagen voorspellen.
 
@@ -102,6 +103,8 @@ De klas voorspelt wat de site bewaart. Ze let erop welke twee hashes naast elkaa
 
 **Slide 13, 3 minuten.** Reken bij elke rij hardop voor: "26 letters, 8 plekken: 26 tot de macht 8. Dat is ongeveer 2,1 maal tien tot de elfde. Gedeeld door tien tot de tiende per seconde: ongeveer 21 seconden." Daarna: "Elke letter erbij maakt het 26 keer zoveel. Lengte wint van ingewikkeld." De klas voorspelt elke rij en let erop met hoeveel keer zoveel de tijd groeit; een leerling verklaart waarom.
 
+**Vier soorten maatregelen, risicoanalyse, wachtwoorddiscipline (slide 17 en 18, 3 minuten).** Aansluiting op het examenprogramma (SLO-handreiking, E2): maatregelen zijn van vier soorten, preventie, detectie, repressie en correctie, en de handreiking noemt ook risicoanalyse, wachtwoorddiscipline, virus en usb-sticks. Slide 17 volgt één incident (een virus via een onbekende usb-stick) over de tijd: preventie vooraf (updates, geen onbekende usb-sticks), detectie bij het opmerken (virusscanner), repressie bij het stoppen (computer van het netwerk halen) en correctie achteraf (back-up terugzetten). Een rode lijn toont de schade die oploopt, stilstaat en verdwijnt. Slide 18 (1 minuut): risicoanalyse (kans en schade wegen, grootste risico eerst) en wachtwoorddiscipline. De drie minuten komen van de begeleide inoefening (wij doen vervalt) en het zelfstandig werken (10 naar 8 minuten). Onderdeel: component `Tijdlijn.vue` (nieuw, met een eigen pagina op /vis/). Wie de fout "een back-up is preventie" maakt, ziet in de tijdlijn dat de back-up pas werkt als het al misging.
+
 ## Begeleide inoefening en controle van begrip
 
 Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Na elke vraag wacht ik minstens drie seconden. Bij een mondelinge vraag kies ik de leerling met een naamstokje, en "zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
@@ -113,7 +116,7 @@ Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt te
 | 3 | 12 | Twee gebruikers kiezen dezelfde tekst, met zout. Wat staat er? | B (twee verschillende hashes) | 1 | Slide 11 opnieuw van klik 0 naar 2 |
 | 4 | 14 | Welk wachtwoord kost de meeste tijd? | D (12 kleine letters) | 2 | Voorbeeld: 9 kleine letters tegen 6 tekens uit 94 |
 | 5 | 16 | Een fout in de app laat iemand andermans cijfers zien. Wat past? | C (een update) | 3 | Slide 15 klik 2: "tegen ..." hardop lezen |
-| 6 | 17 | Water in de serverruimte: maatregel en laag | back-up, fysieke laag | 3 | Nog een geval, bijvoorbeeld een gestolen laptop |
+| 6 | 19 | Water in de serverruimte: maatregel en laag | back-up, fysieke laag | 3 | Nog een geval, bijvoorbeeld een gestolen laptop |
 
 Wat de foute antwoorden betekenen:
 
@@ -123,7 +126,7 @@ Wat de foute antwoorden betekenen:
 - Moment 5, A: de leerling denkt dat een back-up een fout wegneemt. B: de leerling denkt dat de fout van buiten komt als pakketje. D: de leerling ziet in dat de inlog beter kan, maar de fout zit in de app zelf.
 - Moment 6, "updates": updates repareren fouten, ze helpen niet bij water. "Firewall": pakketjes zijn hier niet het probleem.
 
-**Begeleide inoefening (slide 17, 4 minuten), werkblad opdracht 1.** Leerlingen pakken hun huiswerk van E2.1 (opdracht 5) erbij. Wie het niet heeft, werkt mee vanaf het scherm.
+**Begeleide inoefening (slide 19, 3 minuten; wij doen vervalt), werkblad opdracht 1.** Leerlingen pakken hun huiswerk van E2.1 (opdracht 5) erbij. Wie het niet heeft, werkt mee vanaf het scherm.
 
 - Ik doe: "Meekijken op open wifi. Wat is de zwakke plek? De pakketjes onderweg: logische laag. Welke maatregel? Versleutelen, HTTPS." Ik schrijf maatregel en laag op het bord.
 - Wij doen: "Een virus versleutelt alle bestanden." De klas zegt voor, ik schrijf: updates (logische laag, het besturingssysteem; zo deelt E2.1 dit geval in) en een back-up (fysieke laag). Eén bedreiging, twee maatregelen in twee lagen: updates dichten de fout waardoor het virus binnenkwam, een back-up laat je herstellen. Dit zeg ik expliciet.
@@ -133,13 +136,13 @@ Daarna vraag ik: "Welk idee uit je huiswerk past bij een van deze maatregelen?" 
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Begin pas als controle 6 goed ging. Ging die niet goed, doe dan eerst nog een geval op het bord en kort het zelfstandig werken in tot 8 minuten. In de les is geen computer nodig.
+**Slide 20, 8 minuten.** Begin pas als controle 6 goed ging. Ging die niet goed, doe dan eerst nog een geval op het bord en kort het zelfstandig werken in tot 6 minuten. In de les is geen computer nodig.
 
-De instructie telt mee in de tien minuten en staat ook op de slide:
+De instructie telt mee in de acht minuten en staat ook op de slide:
 
-- Wat: havo opdracht 2, 3 en 4; vwo opdracht 3 en 4. Opdracht 5 en 3e zijn huiswerk. Een rekenmachine mag.
+- Wat: havo en vwo opdracht 3 en 4 (vwo alleen 3a tot en met 3c en 4a). Opdracht 2, 5, 3d, 3e en de rest van 4 zijn huiswerk. Een rekenmachine mag.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: tien minuten, met de timer op de slide.
+- Hoe lang: acht minuten, met de timer op de slide.
 - Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
 - Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
 - Klaar: begin aan het huiswerk (3e), of aan opdracht 6 als er een computer is.
@@ -156,13 +159,13 @@ De instructie telt mee in de tien minuten en staat ook op de slide:
 | 5e | verdieping | Hashes per seconde meten | niet | huiswerk | 5 minuten |
 | 6 | verdieping | Waarom een woord niet genoeg is (computer) | extra | extra | 10 minuten |
 
-De eerste minuut gaat op aan opstarten (opdracht opzoeken, rekenmachine pakken). Havo: 1 + 2 + 4 + 3 = 10. Vwo: 1 + 4 + 1 + 4 = 10 (opdracht 4c is dan huiswerk). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 5 of 6 onder de 80% bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht (opdracht 2; vwo: de eerste rijen van 3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
+De eerste minuut gaat op aan opstarten (opdracht opzoeken, rekenmachine pakken). Havo: 1 + 4 + 3 = 8 (opdracht 2 is huiswerk). Vwo: 1 + 4 + 3 = 8 (3d, 4b en 4c zijn huiswerk). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij moment 5 of 6 onder de 80% bleef, werkt de eerste minuten met mij aan de makkelijkste opdracht (opdracht 2; vwo: de eerste rijen van 3a) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 4 vraag ik "Wat is je volgende stap?", bij opdracht 3 "Hoe controleer je dat?".
 
-**Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten) en 3e (1 minuut) voor beide routes. Vwo erbij: 4c (3 minuten) en 5e (5 minuten). Havo totaal ongeveer 16 minuten, vwo ongeveer 24 minuten.
+**Huiswerk:** opdracht 5 (computer, ongeveer 15 minuten), 3e (1 minuut) en opdracht 2 (2 minuten) voor beide routes. Vwo erbij: 4c (3 minuten) en 5e (5 minuten). Havo totaal ongeveer 16 minuten, vwo ongeveer 24 minuten.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 3 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 21, 3 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Waarom bewaart een site een hash en niet het wachtwoord? Hoe controleert hij je login? (doel 1)
 2. Je wachtwoord krijgt één letter erbij. Hoeveel keer meer pogingen? (doel 2; 26 keer)
@@ -171,7 +174,7 @@ De eerste minuut gaat op aan opstarten (opdracht opzoeken, rekenmachine pakken).
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is bij vraag 3 minder dan 80% goed, dan begin ik het volgende blok (F1.1) niet met iets nieuws maar met één minuut lagen en maatregelen.
 
-Slide 20, 1 minuut: vooruitblik. De maatregelen van vandaag zijn techniek. Een slot werkt alleen als mensen het gebruiken; dat komt later in het vak (domein F). Ik beloof hier geen les en geen inhoud.
+Slide 22, 1 minuut: vooruitblik. De maatregelen van vandaag zijn techniek. Een slot werkt alleen als mensen het gebruiken; dat komt later in het vak (domein F). Ik beloof hier geen les en geen inhoud.
 
 ## Differentiatie havo/vwo
 

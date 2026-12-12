@@ -151,5 +151,28 @@
       }
     ],
     "kern": "Binair optellen gaat kolom voor kolom met een overdracht naar links. Past het antwoord niet meer in de acht bits van een byte, dan valt de laatste 1 weg (overloop) en klopt de uitkomst niet meer."
+  },
+  {
+    "component": "RomeinsGetal",
+    "dia": 17,
+    "slug": "romeinse-getallen",
+    "titel": "Romeinse getallen en binair",
+    "begrippen": [
+      { "term": "Plekwaarde", "uitleg": "Wat een cijfer waard is door de plek waar het staat. In 14 staat de 1 op de plek van de tientallen, dus hij is 10 waard. In 41 staat dezelfde 1 op de plek van de eenheden en is hij 1 waard." },
+      { "term": "Grondtal", "uitleg": "Het aantal verschillende cijfers van een talstelsel. Decimaal heeft grondtal 10 (de cijfers 0 tot en met 9), binair grondtal 2 (alleen 0 en 1)." },
+      { "term": "Bit", "uitleg": "Eén cijfer van een binair getal: een 0 of een 1, zoals een schakelaar die uit of aan staat." }
+    ],
+    "stappen": 3,
+    "instellingen": {
+      "getal": { "label": "Het getal", "uitleg": "Kies een getal van 1 tot en met 255.", "min": 1, "max": 255, "stap": 1 }
+    },
+    "intro": "Een getal kun je op verschillende manieren opschrijven. De Romeinen schreven 14 als XIV, wij schrijven 14 en een computer 1110. Hier staat steeds hetzelfde getal in die drie schrijfwijzen naast elkaar. Klik op **Volgende**: eerst zie je hoe je decimaal en binair uitrekent, dan hoe je een Romeins getal leest. Met de schuifbalk of de knoppen kies je een ander getal.",
+    "opdrachten": [
+      { "vraag": "Kies 14 en ga naar de laatste stap. Wat is de X in XIV waard? En de 1 in 14?", "antwoord": "De X is 10 waard. De 1 in 14 is ook 10 waard, want hij staat op de plek van de tientallen. Voor dit getal is dat toeval: zet je de 1 ergens anders, zoals in 41, dan is hij 1 waard. De X blijft altijd 10." },
+      { "vraag": "Kies 19 en kijk bij Romeins. Waarom staat er IX en niet VIIII?", "antwoord": "Een kleiner teken vóór een groter teken trek je af: IX is 10 − 1 = 9. Zo komt 19 uit op XIX, X + IX = 10 + 9. Vier dezelfde tekens achter elkaar schrijf je in Romeins liever niet." },
+      { "vraag": "Kies 255 en vergelijk hoeveel tekens elke schrijfwijze nodig heeft. Wat valt je op?", "antwoord": "Romeins: CCLV, 4 tekens. Decimaal: 255, 3 tekens. Binair: 11111111, 8 tekens. Binair heeft de meeste tekens, maar maar twee soorten, en dat past bij een schakelaar die aan of uit staat." },
+      { "vraag": "Probeer 4, 9 en 44. In welke Romeinse getallen staat een aftrekking en hoe zie je dat?", "antwoord": "In alle drie: IV is 5 − 1, IX is 10 − 1 en XLIV is XL (50 − 10) plus IV (5 − 1). Bij zo'n tweetal staat het kleinere teken vóór het grotere." }
+    ],
+    "kern": "Bij decimaal en binair bepaalt de plek wat een cijfer waard is; bij Romeinse getallen heeft elk teken een vaste waarde. Een computer gebruikt een plekstelsel met maar twee cijfers, omdat een schakelaar twee standen heeft en je ermee kunt rekenen."
   }
 ]

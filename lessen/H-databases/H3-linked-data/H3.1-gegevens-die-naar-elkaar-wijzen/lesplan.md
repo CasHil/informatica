@@ -10,9 +10,9 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | H2.4 Eindopdracht: model, database en verantwoording (vwo-vervolg op het thema) |
 | **Volgende les** | H3.2 Bronnen combineren met SPARQL |
-| **Voorkennis** | tabel, primaire sleutel en verwijzing (C5.1), een graaf met knopen en kanten (B1.9, B2.4); de tabellen van H1 |
+| **Voorkennis** | tabel, primaire sleutel en verwijzing (C5.1), een graaf met knopen en kanten (B1.9); de tabellen van H1 |
 
-**Aanname:** de klas heeft de lessen van H1 gehad en H2.1 (documenten en grafen). Het woord "graaf" kent de klas uit B2.4. Ik neem over H2.2 tot en met H2.4 niets aan; de les begint in C5.1 en B2.4, niet in H2. Python-opdracht 6 gebruikt alleen lijsten, `if` en `for` (D1).
+**Aanname:** de klas heeft de lessen van H1 gehad en H2.1 (documenten en grafen). Het woord "graaf" kent de klas uit B1.9. Ik neem over H2.2 tot en met H2.4 niets aan; de les begint in C5.1 en B1.9, niet in H2. Python-opdracht 6 gebruikt alleen lijsten, `if` en `for` (D1).
 
 ## Leerdoelen
 
@@ -54,7 +54,7 @@ Loopt de les uit: kort het zelfstandig werken in (opdracht 2 en 5 worden dan hui
 - Wie A kiest, kent de sleutel niet: terug naar C5.1, de kolom `leerling_id`.
 - Wie C of D kiest, raadt.
 - Vervolgvraag, mondeling: "En als twee verschillende scholen allebei een leerling 12 hebben?" Ik laat het hangen: daar komen we vandaag op terug.
-- Tweede vraag, mondeling, uit B2.4 (een eerdere unit): "Wat is in een graaf een knoop en wat is een kant?" Een knoop is een punt, een kant is een lijn tussen twee knopen. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie dit niet weet, hoort het op slide 8 bij klik 1 nog eens: "twee knopen en één pijl".
+- Tweede vraag, mondeling, uit B1.9 (een eerdere unit): "Wat is in een graaf een knoop en wat is een kant?" Een knoop is een punt, een kant is een lijn tussen twee knopen. Ik wacht minstens drie seconden, kies de leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie dit niet weet, hoort het op slide 8 bij klik 1 nog eens: "twee knopen en één pijl".
 
 **Slide 3, overzicht van de unit (binnen dezelfde vier minuten).** H3.1 is de eerste les van unit H3, dus ik laat in één minuut zien wat de unit oplevert: gegevens uit meer bronnen combineren met één vraag. Vandaag de eerste stap, feiten als triples met eigen adressen; in H3.2 stel je er een vraag aan met SPARQL. Ik klik niet en verklap de ontdekking niet.
 
@@ -73,7 +73,7 @@ Loopt de les uit: kort het zelfstandig werken in (opdracht 2 en 5 worden dan hui
 2. Slide 5: ik laat de tekening zien die de meeste tweetallen maakten (één Sam, één Utrecht) en vraag of de Sam van de school de trainer is. Klik 1 laat de twee pijlen bij Sam oplichten. De klas let op de twee pijlen bij Sam; een leerling verklaart waarom dezelfde naam geen bewijs is.
 3. Slide 6: "Dezelfde naam is niet hetzelfde ding."
 
-**Verbinding:** op slide 5 koppel ik de twee Sams aan de `leerling_id` uit C5.1 (de sleutel maakt twee gelijke namen toch verschillend), en op slide 8 zeg ik dat een triple-tekening een graaf is zoals in B2.4 (van de ene weergave naar de andere).
+**Verbinding:** op slide 5 koppel ik de twee Sams aan de `leerling_id` uit C5.1 (de sleutel maakt twee gelijke namen toch verschillend), en op slide 8 zeg ik dat een triple-tekening een graaf is zoals in B1.9 (van de ene weergave naar de andere).
 
 Vragen die helpen: "Wat weet je nu wat in één lijst niet stond?", "Hoe zeker ben je daarvan?" Bij Utrecht klopt het gelijkstellen waarschijnlijk, bij Sam is het een gok.
 
@@ -83,7 +83,7 @@ Vragen die helpen: "Wat weet je nu wat in één lijst niet stond?", "Hoe zeker b
 
 | Klik | Wat ik zeg |
 | --- | --- |
-| 1 | "Sam woont in Utrecht. Onderwerp: Sam. Predicaat: woont in. Object: Utrecht. Twee knopen en één pijl. Dit is een graaf, zoals in B2.4, maar nu staat er een tekst op elke pijl." |
+| 1 | "Sam woont in Utrecht. Onderwerp: Sam. Predicaat: woont in. Object: Utrecht. Twee knopen en één pijl. Dit is een graaf, zoals in B1.9, maar nu staat er een tekst op elke pijl." |
 | 2 | "Noor woont in Houten. Zelfde vorm, andere knopen." |
 | 3 | "Sam is trainer van Rijnoord. Sam is weer onderwerp. Sam heeft nu twee pijlen weg." |
 | 4 | "Rijnoord is hier object van klik 3 en onderwerp van dit feit. Een knoop kan beide zijn. Zo hangen de bronnen aan elkaar: bij Utrecht komen twee pijlen aan, uit twee bronnen." |

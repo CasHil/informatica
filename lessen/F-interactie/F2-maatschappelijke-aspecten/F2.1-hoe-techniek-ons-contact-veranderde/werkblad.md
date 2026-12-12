@@ -96,6 +96,23 @@ Iemand zegt: "Door de smartphone praten jongeren minder met elkaar."
 
 ........................................................................................................
 
+### B5: Pull of push, en nieuwe ontwikkelingen (huiswerk)
+
+**a.** Bij een uitvinding was er eerst een vraag (market pull) of eerst de techniek (technology push). Zet **PU** of **PS** bij elk: internetwinkelen, tablet, digitale fotografie, sms. Schrijf bij één uitvinding een reden.
+
+| Uitvinding | PU of PS | Reden (voor één van de vier) |
+| --- | --- | --- |
+| Internetwinkelen | | |
+| Tablet | | |
+| Digitale fotografie | | |
+| Sms | | |
+
+**b.** Kies één: cyberpesten, deeleconomie of internet of things. Schrijf één zin over wat het veranderde in de omgang tussen mensen en één zin over wat het veranderde aan je persoonlijke sfeer (wat vroeger privé was). Zet erbij of dat iets was wat de techniek kan, of iets wat mensen ervan maken.
+
+........................................................................................................
+
+........................................................................................................
+
 ## Deel C: extra
 
 Bedenk een middel dat bij alle drie de vragen niveau 3 heeft, maar waar je toch kritisch naar zou kijken. Welke vraag mist er dan? Schrijf drie zinnen.

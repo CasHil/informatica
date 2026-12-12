@@ -10,6 +10,8 @@ Een **algoritme** is een stappenplan met drie eisen:
 
 De **invoer** is waar het algoritme mee begint. De **uitvoer** is wat eruit komt. Bij een algoritme spreek je af welke invoer mag. "Elke invoer" betekent: elke invoer die mag.
 
+Een algoritme kun je op meer manieren opschrijven: als stappenplan, als **pseudocode** (vaste woorden zoals `ZOLANG` en `ALS`, zonder de regels van een programmeertaal), als **flowchart** (een tekening met vaste vormen) en als programma. Het blijft hetzelfde algoritme.
+
 Het wisselgeld-algoritme uit de les. De invoer is een bedrag in centen (een veelvoud van 5). De munten in de la: 200, 100, 50, 20, 10 en 5 cent.
 
 1. Neem de grootste munt.
@@ -82,6 +84,15 @@ Uitvoer: ........
 
 **d.** (extra) Probeer ook 24 en 9, en 35 en 14. Wat rekent dit algoritme uit?
 
+**e.** (schrijven, huiswerk) Schrijf dit algoritme op als **pseudocode**, zoals het wisselgeld in opdracht 4e, met `ZOLANG`, `ALS`, `ANDERS` en de pijl `←` voor "wordt". Teken er daarna de **flowchart** bij op een los papier. Gebruik de vormen van de tabel hieronder.
+
+| vorm | betekenis |
+| --- | --- |
+| afgeronde balk | begin of einde |
+| parallellogram (scheef) | invoer of uitvoer |
+| rechthoek | een opdracht |
+| ruit | een vraag met ja en nee |
+
 ## Opdracht 4: het algoritme in Python (havo en vwo)
 
 ```python
@@ -120,6 +131,22 @@ print(wisselgeld(245))
 **c.** (traceren; vwo, havo extra) Wat gebeurt er bij `wisselgeld(3)`? Spoor tot het misgaat. Is 3 een gewoon geval, een randgeval of ongeldig?
 
 **d.** (schrijven; huiswerk, computer) Typ de functie over en controleer je antwoorden bij b. Test ook met 0 en met 5. Wat verwacht je, en wat krijg je?
+
+**e.** (uitleggen; huiswerk) Hier staat hetzelfde algoritme als **pseudocode**, met vier gaten. Vul ze in. Pseudocode is niet voor de computer maar voor mensen; er is geen vaste regel voor, als de stappen maar precies zijn.
+
+```text
+invoer: bedrag
+i ← 0
+ZOLANG ................
+    ALS munten[i] ........ bedrag
+        geef munten[i]
+        bedrag ← ................
+    ................
+        i ← i + 1
+uitvoer: de gegeven munten
+```
+
+Welke regel van deze pseudocode hoort bij de ruit "past de munt?" in de flowchart van de les, en welke regel bij het vierkant op de nee-tak?
 
 ## Opdracht 5: redeneren (vwo, huiswerk)
 

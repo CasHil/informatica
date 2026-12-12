@@ -95,3 +95,19 @@ print("Aantal kernen:", os.cpu_count())
 **a.** (uitleggen) Is het procesnummer de tweede keer hetzelfde? Wat zegt dat over hoe het besturingssysteem jouw programma ziet?
 
 **b.** (uitleggen) Het aantal kernen is wat jouw computer meldt. Hoeveel programma's staan er in Taakbeheer (opdracht 4)? Zijn er meer programma's dan kernen?
+
+## Opdracht 7: het DBMS (extra, huiswerk)
+
+Een school bewaart de cijfers van alle leerlingen in een database. De cijferapp vraagt het gemiddelde van een leerling.
+
+**a.** (uitleggen) Wat is een DBMS en wat doet het tussen de cijferapp en de bestanden met de cijfers?
+
+.................................................................................................
+
+**b.** (toepassen) In welke laag zit het DBMS? In welke laag zit de cijferapp? In welke laag staan de bestanden zelf?
+
+.................................................................................................
+
+**c.** (uitleggen) Ook de app voor de absentie wil bij dezelfde leerlinggegevens. Waarom is het handiger dat beide apps het DBMS gebruiken dan dat ze elk zelf in de bestanden zoeken?
+
+.................................................................................................

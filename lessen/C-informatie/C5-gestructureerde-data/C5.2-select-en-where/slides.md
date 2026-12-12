@@ -14,7 +14,7 @@ SELECT en WHERE
 <!--
 Les C5.2. Vorige les: C5.1 (tabellen en hun verbanden). Volgende les: C5.3 (sorteren, tellen en groeperen).
 Klaarleggen: wisbordjes en stiften, werkblad C5.2 (één per leerling, met de drie tabellen erop), exit-tickets.
-Computers: de leerlingen starten ze pas bij het zelfstandig werken (slide 16). Zet `vraag.py` en `schooldb.sql` vooraf in één map die de leerlingen kunnen openen, en test dat op een schoolcomputer.
+Computers: de leerlingen starten ze pas bij het zelfstandig werken (slide 17). Zet `vraag.py` en `schooldb.sql` vooraf in één map die de leerlingen kunnen openen, en test dat op een schoolcomputer.
 Alle namen en cijfers zijn verzonnen.
 -->
 
@@ -349,21 +349,37 @@ Heeft minder dan 80% het goed, doe dan nog één vraag samen met de drie vragen 
 -->
 
 ---
+clicks: 4
+---
+
+# Dezelfde vraag als formulier
+
+<QueryByExample />
+
+<!--
+VERBREDING (0:35 tot 0:37). Query by Example (QBE): de vraag stellen door een formulier in te vullen in plaats van SQL te typen. Eerst voorspellen: "Ik vul Zeist in onder woonplaats. Welke SQL hoort daarbij?" Dan klikken.
+Klik 1: een voorwaarde per kolom wordt een WHERE. Klik 2: twee voorwaarden in twee kolommen worden AND. Klik 3: de vinkjes bepalen de kolommen van SELECT; verborgen kolommen blijven meedoen in de voorwaarde (dat is de misconceptie uit de tabel). Klik 4: een vergelijkingsteken vóór een getal, > 3.
+Een leerling verklaart: welke rij blijft over, en hoe zie je dat in de SQL? Laat daarna twee leerlingen zelf een voorwaarde typen, bijvoorbeeld klas 4V en woonplaats Utrecht, en de SQL voorspellen.
+Bewust niet: OR-rijen in het formulier, meer dan één tabel, kolommen sorteren.
+Loopt de les uit: sla deze slide over en geef opdracht 8 als huiswerk.
+-->
+
+---
 
 # Nu jij: werk alleen verder op het werkblad
 
 - Iedereen: opdracht 3, dan 4 (computer)
-- Havo 5a en 5b, vwo 6a en 6b
+- Klaar: havo 5a en 5b, vwo 6a en 6b
 - Eerst twee minuten zonder hulp
 - Hulp: kaart, buur, docent. Klaar: opdracht 7
 
-<Timer :minuten="11" />
+<Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
-De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
+De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen; wie klaar is, doet havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
-Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
+Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken).
 Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
 Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je zoekopdracht klopt?" Wat niet af is, is huiswerk.
 -->

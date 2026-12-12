@@ -12,7 +12,7 @@
 | **Volgende les** | havo: B2.1 Rij of keten (B1.10 is alleen vwo); vwo: B1.10 Groei vergelijken. Volgens de voorgestelde volgorde in curriculum.md sluit deze les leerjaar 4 af en vallen B1.10 en B2 in leerjaar 5 |
 | **Voorkennis** | een tegenvoorbeeld bewijst dat een algoritme fout is, en de zin die na elke ronde waar blijft (B1.8); een tabel stap voor stap bijhouden, spoortabel (D1.7, D2.1); vergelijken van twee getallen en optellen. Niets uit B2: de leerlingen hebben nog nooit een graaf gezien. Voor opdracht 6 (extra): dictionaries (D1.16) |
 
-**Afstemming met B2.4.** B2.4 Grafen staat in curriculum.md in leerjaar 5 (B2 tot en met B4), deze les in leerjaar 4 (B1). Deze les is dus de eerste kennismaking met een graaf, als tekening en met de hand. De woorden zijn die van B2.4: **knoop**, **kant** en **buren** (knopen met een kant ertussen). B2.4 gebruikt in de uitleg geen getallen bij de kanten en noemt ze in zijn vwo-opdracht 6 ook gewichten. Hier heet het getal bij een kant **gewicht**, en is **afstand** altijd de lengte van de kortste route vanaf het begin; dat zeg ik op slide 8. Hoe een programma een graaf opslaat (dictionary van lijsten, matrix) en hoe het hem doorloopt in rondes (breedte eerst), komt in B2.4 aan bod. In deze les staat alleen in het extra-bestand `kortste_route.py` een graaf als dictionary van dictionaries; dezelfde vorm komt terug in B2.4 (vwo, opdracht 6). De enige belofte aan B2.4 is de zin "hoe een programma een graaf opslaat, leer je in B2.4" (sprekersnotities van slide 8 en 18); B2.4 maakt die waar. Het lesplan van B2.4 gaat hier ook van uit: het noemt B1.9 de eerste kennismaking in leerjaar 4 en haalt de vier woorden op zijn slide 5 op.
+**Graaf, knoop en kant.** Deze les is de eerste kennismaking met een graaf, als tekening en met de hand. Ik leg de woorden zelf uit op slide 8, in gewone taal: een **knoop** is een kruising of plaats, een **kant** is een weg tussen twee knopen, en **buren** zijn knopen met een kant ertussen. Het getal bij een kant heet **gewicht**, en **afstand** is altijd de lengte van de kortste route vanaf het begin; dat zeg ik ook op slide 8. Dit is geen vooropleiding in datastructuren: de leerlingen hoeven niet te weten hoe een programma een graaf opslaat. Alleen in het extra-bestand `kortste_route.py` staat een graaf als dictionary van dictionaries, met uitleg erbij.
 
 **Beloftes uit B1.8.** Slide 18 van B1.8 beloofde dat de leerlingen in B1.9 een tegenvoorbeeld zoeken voor "bij elke kruising de kortste weg nemen". Dat is slide 4 van deze les.
 
@@ -68,13 +68,13 @@ Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling steeds iet
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3, 4, 5, 6 | Steeds de kortste kant nemen is fout (tegenvoorbeeld), en de dichtstbijzijnde nieuwe kruising ligt vast (zelf ontdekt) | Nog geen namen, geen tabel |
-| 1 | 8 | De woorden knoop, kant en gewicht voor wat ze al deden | Geen opslag in een programma (B2.4), geen gerichte grafen |
+| 1 | 8 | De woorden knoop, kant en gewicht voor wat ze al deden | Geen opslag in een programma, geen gerichte grafen |
 | 2 | 10 | De afstandstabel met afstand, via en vast; een afstand verbeteren zolang de knoop niet vastligt | Geen code; geen wachtrij |
 | 3 | 13 | Waarom de dichtstbijzijnde vastligt: een andere weg loopt via een verdere knoop | Geen formeel bewijs; negatieve gewichten alleen vwo (opdracht 3) |
 
 **Verbinding:** op slide 4 en 13 koppel ik deze les aan B1.8 (vorige les): het tegenvoorbeeld voor "steeds de kortste kant" en de zin die na elke ronde waar blijft, nu voor de knopen die vastliggen.
 
-Bewust niet in deze les: hoe een programma de graaf opslaat (B2.4), hoe snel Dijkstra is (vwo telt in opdracht 5c alleen het aantal rondes; groei vergelijken is B1.10), andere routealgoritmen en kanten met een richting.
+Bewust niet in deze les: hoe een programma de graaf opslaat, hoe snel Dijkstra is (vwo telt in opdracht 5c alleen het aantal rondes; groei vergelijken is B1.10), andere routealgoritmen en kanten met een richting.
 
 **Ontdekken (slide 3 tot en met 6, 10 minuten).**
 
@@ -168,13 +168,13 @@ Wie bij moment 2, 3 of 5 onder de 80% zat, werkt de eerste minuten met mij aan d
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: met getallen … %, zonder … %. Vraag 3: 5 via C … %, anders … %. Ik sorteer de briefjes op vraag 2. Wie "het kost meer" schrijft zonder voorbeeld, heeft het tegenvoorbeeld uit B1.8 nog niet begrepen. Is bij een vraag minder dan 80% goed, dan begin ik de volgende les (B1.10 of B2.1) met één wisbordvraag van dat soort, hoogstens twee minuten.
 
-**Slide 18, 1 minuut.** Vooruitblik. Vwo: B1.10 rekent uit hoe snel het werk groeit als je alle mogelijkheden zou proberen (opdracht 5 begint daar al mee; B1.10 pakt het op met 2ⁿ en noemt de ruitenketen in de voorkennis). Iedereen: B2.4 laat zien hoe een programma een graaf opslaat; dat staat in het lesplan van B2.4. Volgens de voorgestelde volgorde zit er een zomervakantie tussen deze les en die twee lessen, dus ik beloof de klas niets voor "volgende week".
+**Slide 18, 1 minuut.** Vooruitblik. Vwo: B1.10 rekent uit hoe snel het werk groeit als je alle mogelijkheden zou proberen (opdracht 5 begint daar al mee; B1.10 pakt het op met 2ⁿ en noemt de ruitenketen in de voorkennis). Iedereen: de reeks gaat verder met datastructuren (B2). Volgens de voorgestelde volgorde zit er een zomervakantie tussen deze les en die lessen, dus ik beloof de klas niets voor "volgende week".
 
 ## Differentiatie havo/vwo
 
 - **Havo:** het algoritme met de hand uitvoeren op een kaart van zeven knopen, het tegenvoorbeeld voor "steeds de kortste kant" (2c) en een graaf in de eigen omgeving herkennen en doorrekenen (opdracht 4).
 - **Vwo:** opdracht 3 (waarom de redenering negatieve gewichten niet toelaat: de zin van slide 13 gaat dan niet meer op) en opdracht 5 (het aantal routes wordt met elke ruit twee keer zo groot, bij Dijkstra gebeurt dat niet; de aanloop naar B1.10).
-- **Sneller klaar (beide):** in de les opdracht 4a op papier; met een computer opdracht 6, het algoritme in Python lezen en draaien. De graaf als dictionary is een voorproefje: de uitleg komt in B2.4.
+- **Sneller klaar (beide):** in de les opdracht 4a op papier; met een computer opdracht 6, het algoritme in Python lezen en draaien. De graaf als dictionary staat in het bestand zelf uitgelegd: bij elke knoop staan zijn buren met het gewicht.
 - **Meer steun nodig:** opdracht 1 met rondes 1 en 2 ingevuld; bij opdracht 2 alleen rondes 1 tot en met 4 en daarna de route.
 
 ## Misconcepties

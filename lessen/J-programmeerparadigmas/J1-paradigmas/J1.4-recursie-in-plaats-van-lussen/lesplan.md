@@ -32,7 +32,7 @@ Vaste woorden in deze les: **recursie** en een **recursieve functie** (een funct
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over de lus met een totaal, wisbordjes, en een mondelinge vraag uit B2.2 | Schrijft een letter, houdt het bordje omhoog, antwoordt |
+| 0:00 | Voorkennis activeren | 2 | Vraag over de lus met een totaal, wisbordjes, en een mondelinge vraag uit het dagelijks leven | Schrijft een letter, houdt het bordje omhoog, antwoordt |
 | 0:04 | Ontdekken | 3, 4, 5 | Laat vier leerlingen de rij spelen met de regel dat niets doorgekrast mag worden, daarna de animatie | Bedenkt in tweetallen wat iedereen zegt, voorspelt de antwoorden |
 | 0:12 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
 | 0:13 | Uitleg stap 1 | 7 | De rest van een lijst, voorspellen met `lijst[0]` en `lijst[1:]` | Schrijft de uitkomst op en kijkt dan |
@@ -71,7 +71,7 @@ Welke waarden staan na elkaar in het vakje `totaal`? Iedereen schrijft een lette
 - Wie B (0, 8) kiest, ziet alleen begin en eind en niet wat er onderweg gebeurt.
 - Wie D (3, 4, 8) kiest, vergeet de beginwaarde 0.
 - Vervolgvraag, mondeling: "Hoe vaak is de inhoud van dat ene vakje veranderd?" Vier keer. Dat veranderen is de toestand uit J1.1, en het is straks het hele punt.
-- Tweede ophaalvraag, mondeling, uit B2.2: "Je legt borden op een stapel. Welk bord pak je als eerste weer weg?" Het laatste dat erop kwam. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de kaders die op elkaar liggen. Wie "het onderste" zegt, denkt aan een rij en niet aan een stapel.
+- Tweede ophaalvraag, mondeling, uit het dagelijks leven: "Je legt borden op een stapel. Welk bord pak je als eerste weer weg?" Het laatste dat erop kwam. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de kaders die op elkaar liggen. Wie "het onderste" zegt, denkt aan een rij en niet aan een stapel.
 
 Valt de ophaalvraag tegen (minder dan 80% goed), dan speel ik de lus op het bord na met een vakje `totaal` dat ik doorkras. Het doorkrassen is ook de aanloop naar het spel.
 

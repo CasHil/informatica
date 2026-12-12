@@ -12,7 +12,7 @@ layout: cover
 Binair zoeken, getekend als een kaart
 
 <!--
-Les B2.3. Vorige les: stapel en wachtrij (B2.2). Volgende les: grafen (B2.4).
+Les B2.3. Vorige les: tupels en records (B2.2). Volgende les: de juiste datastructuur kiezen (B2.4).
 Klaarleggen: wisbordjes en stiften, werkblad B2.3 (één per leerling), exit-tickets, kladpapier om te tekenen.
 -->
 
@@ -31,7 +31,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.3. Iedereen schrijft een letter op. O
 Goed is A: halveren 15, 7, 3, 1 geeft vier keer kijken, ⌊log₂ 15⌋ + 1 = 4.
 Wie B kiest, geeft de index van het midden of het aantal getallen in de helft. Wie C kiest, rondt 15 gedeeld door 2 naar boven af. Wie D kiest, denkt aan lineair zoeken.
 Mondeling, uit D1.16 (een eerdere unit): knoop = {"waarde": 14, "links": None}. "Wat geeft knoop["waarde"]? En knoop["links"]?" Veertien en None. Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het in eigen woorden.
-Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." De vorige les eindigde met: wat als elke knoop twee volgende heeft? Daar komen we vandaag.
+Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." Daar komen we vandaag.
 -->
 
 ---
@@ -78,8 +78,8 @@ Elk getal heeft precies één route van boven naar beneden.
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin, door een leerling in eigen woorden. Nu krijgt het plaatje zijn naam: een boom.
-Een boom staat in de informatica op zijn kop: de wortel bovenaan. Net als een keten (B2.1) bestaat een boom uit knopen. Het verschil: een knoop heeft hier twee wijzers, links en rechts. Dat is het antwoord op de vraag van vorige les.
-Ik zeg erbij: "In een boom kun je nooit een rondje lopen: er zijn geen kringen. Daarom is er naar elk getal maar één route." Dat komt in B2.4 van pas.
+Een boom staat in de informatica op zijn kop: de wortel bovenaan. Net als een keten (B2.1) bestaat een boom uit knopen. Het verschil: een knoop heeft hier twee wijzers, links en rechts. Een keten heeft per knoop één wijzer, een boom twee.
+Ik zeg erbij: "In een boom kun je nooit een rondje lopen: er zijn geen kringen. Daarom is er naar elk getal maar één route." Dat maakt zoeken in een boom snel.
 -->
 
 ---
@@ -364,10 +364,10 @@ Na de les noteer ik per antwoord het percentage. Wie 3 schrijft bij vraag 3, den
 layout: end
 ---
 
-# Wat als er meer routes zijn?
+# Welke structuur kies je wanneer?
 
-Volgende les: grafen
+Volgende les: de juiste datastructuur kiezen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.4. In een boom is er van de wortel naar elke knoop precies één route. Wat als je knopen op meer dan één manier kunt bereiken, zoals vrienden in een vriendengroep? Dat is een graaf.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.4. We kennen nu een rij, een keten, een tupel, een record en een boom. Welke kies je voor welke taak? Dat vergelijken we de volgende les op elegantie en efficiëntie.
 -->

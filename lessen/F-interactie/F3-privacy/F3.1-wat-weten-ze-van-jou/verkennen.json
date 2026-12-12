@@ -43,5 +43,61 @@
       "Er komen aankopen bij. Op woensdag sportdrank (sporthal), op donderdag zalf (praktijk), op vrijdag een concertkaartje en op zaterdag sportschoenen. De gegevens passen bij elkaar.",
       "De losse gegevens zijn nu een profiel: Daan woont in Oostwijk, sport (met een blessure) en is vrijdagavond waarschijnlijk niet thuis. Dat staat nergens, het is afgeleid uit de lagen samen."
     ]
+  },
+  {
+    "component": "DataSoorten",
+    "slug": "tabel-of-tekst",
+    "titel": "Gestructureerde data en tekst",
+    "intro": "Gegevens kunnen in een vaste vorm staan, zoals een tabel met kolommen. Dat heet **gestructureerd**. Ze kunnen ook los staan, als gewone tekst, foto of spraak. Dat heet **ongestructureerd**. Je ziet dezelfde feiten over vier verzonnen klanten, eerst als tabel en daarna als berichten. De vraag is steeds: wie kocht een tent? Klik op **Volgende** om de vorm te wisselen.",
+    "stappen": 2,
+    "opdrachten": [
+      {
+        "vraag": "Bekijk de tabel. Hoe vind je wie een tent kocht, en hoeveel zijn het?",
+        "antwoord": "Kijk in de kolom koopt. Drie klanten kochten een tent: Mila, Lotte en Daan."
+      },
+      {
+        "vraag": "Klik naar stap 1 en zoek in de berichten naar het woord tent. Hoeveel kopers vind je, en wie mis je?",
+        "antwoord": "Twee: Mila en Lotte. Daan kocht ook een tent, maar schreef 'een onderkomen voor het festival'. Het woord tent staat er niet."
+      },
+      {
+        "vraag": "Waarom is het zoeken in tekst lastiger dan in een tabel?",
+        "antwoord": "Een tabel heeft vaste kolommen, dus de computer weet waar hij moet kijken. Tekst heeft geen vaste plek voor een gegeven en mensen schrijven alles anders op."
+      }
+    ],
+    "kern": "Gestructureerde data staat in een vaste vorm en is makkelijk te tellen. Ongestructureerde data (tekst, foto's, spraak) heeft geen vaste vorm en moet eerst worden uitgelezen. Big data is zeer veel van beide soorten bij elkaar.",
+    "begrippen": [
+      {
+        "term": "Big data",
+        "uitleg": "Zeer veel gegevens van veel mensen bij elkaar, van allerlei soorten, met genoeg rekenkracht om er verbanden in te vinden."
+      }
+    ]
+  },
+  {
+    "component": "Voorspeller",
+    "slug": "gedrag-voorspellen",
+    "titel": "Gedrag voorspellen met big data",
+    "intro": "Een webwinkel wil weten wat een klant straks gaat doen. Elk los gegeven zegt daar weinig over. Maar als je veel gegevens over dezelfde persoon combineert, gaat de kans dat de voorspelling klopt stap voor stap omhoog. Dat is **gedrag voorspellen**. Mila is een verzonnen klant. Klik op **Volgende**: er komt steeds een gegeven bij en je ziet hoe de kans op kamperen verandert. De getallen zijn verzonnen, de manier van rekenen is echt.",
+    "stappen": 4,
+    "opdrachten": [
+      {
+        "vraag": "Welk gegeven geeft alleen de hoogste kans op kamperen, en hoe hoog is die?",
+        "antwoord": "Het weer in de Ardennen opzoeken: 24%. Dat is nog ver van zeker."
+      },
+      {
+        "vraag": "Klik naar het einde. Hoe hoog is de kans met alle vier de gegevens samen?",
+        "antwoord": "88%. Geen van de gegevens alleen komt boven de 24%."
+      },
+      {
+        "vraag": "Is 88% een feit? Wat betekent het voor de klanten die het niet zijn?",
+        "antwoord": "Nee, het is een kans: bij 12 van de 100 klanten met dit patroon is de voorspelling fout. Die klanten krijgen reclame die niet bij hen past."
+      }
+    ],
+    "kern": "Een voorspelling uit big data komt uit het combineren van veel kleine gegevens. Geen gegeven alleen zegt het, samen wel, en het blijft een kans en geen zekerheid.",
+    "begrippen": [
+      {
+        "term": "Kans",
+        "uitleg": "Een getal van 0 tot 100% dat zegt hoe waarschijnlijk iets is. 5% betekent: 5 van de 100 keer."
+      }
+    ]
   }
 ]

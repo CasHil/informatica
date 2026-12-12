@@ -72,6 +72,12 @@ Veelgemaakte fouten:
 
 (I) Open antwoord. Mogelijke ideeën, die in E2.2 en E2.3 terugkomen met een vakwoord: usb-stick met een wachtwoord of versleuteling (E2.2); meekijken: geen open wifi gebruiken of versleutelen (E2.2); cijfer veranderen: alleen de docent mag cijfers aanpassen, en een extra bewijs van wie je bent (E2.3); webshop valt om: meer servers, nepverkeer filteren (E2.3, firewall); virus: updates en een reservekopie (E2.3); water of brand: een reservekopie op een andere plek (E2.3).
 
+## Opdracht 6
+
+**a.** (R) Onloochenbaarheid: de klant kan niet ontkennen dat hij de bestelling deed. De winkel kan de bestelling met een digitale handtekening of een inlogregistratie met tijdstip bewaren.
+
+**b.** (T1) Phishing. De vertrouwelijkheid kan geraakt worden (je bankgegevens komen bij een vreemde). Niet op de link klikken, de afzender controleren en de webshop of bank zelf openen.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Vertrouwelijkheid. (Wie het niet mag, ziet de adressen. Er is niets veranderd en de beheerder kan er nog bij.)
@@ -88,4 +94,5 @@ Veelgemaakte fouten: bij 1 "integriteit" omdat de lezer "bij iets komt waar hij 
 | 2 | 8 | B, vertrouwelijkheid |
 | 3 | 10 | C, fysieke laag en beschikbaarheid |
 | 4 | 12 | D, alle drie |
-| 5 | 13 | beschikbaarheid, logische laag |
+| 4b | 13 | B, phishing |
+| 5 | 14 | beschikbaarheid, logische laag |

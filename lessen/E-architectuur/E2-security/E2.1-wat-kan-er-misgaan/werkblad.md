@@ -21,13 +21,14 @@ Zes keer ging er iets mis.
 
 ## Wat je nu weet
 
-Drie eigenschappen en drie lagen:
+Vier eigenschappen en drie lagen:
 
 | Eigenschap | Wat moet kloppen? |
 | --- | --- |
 | vertrouwelijkheid | alleen wie het mag, ziet het |
 | integriteit | gegevens kloppen en blijven heel |
 | beschikbaarheid | erbij kunnen als het nodig is |
+| onloochenbaarheid | niemand kan ontkennen dat hij het deed |
 
 | Laag | Wat zit erin? |
 | --- | --- |
@@ -39,10 +40,12 @@ Vier namen voor bedreigingen (komen in de les):
 
 | Naam | Laag waar de zwakke plek zit |
 | --- | --- |
-| diefstal of verlies | fysieke laag |
-| afluisteren van pakketjes | logische laag |
-| overbelasting | logische laag |
-| misbruik van een fout | toepassingslaag |
+| diefstal, verlies of een schijfcrash | fysieke laag |
+| afluisteren of onderscheppen van pakketjes | logische laag |
+| overbelasting door nepverkeer (DDoS-aanval) | logische laag |
+| misbruik van een fout (bijvoorbeeld SQL-injectie) | toepassingslaag |
+
+Phishing is een nepbericht dat je zelf je wachtwoord laat geven.
 
 ## Opdracht 1: samen
 
@@ -103,6 +106,16 @@ Schrijf bij elk van deze zes bedreigingen één idee op wat je ertegen kunt doen
 | Een webshop valt om bij te veel bezoekers | |
 | Een virus versleutelt alle bestanden | |
 | Water of brand in de serverruimte | |
+
+## Opdracht 6: onloochenbaar en phishing (extra, huiswerk)
+
+**a.** (uitleggen) Je koopt online een telefoon en zegt later: "Ik heb dit niet besteld." Welke eigenschap wil de winkel dan kunnen aantonen? Wat zou de winkel daarvoor kunnen bewaren?
+
+.................................................................................................
+
+**b.** (toepassen) Je krijgt een mail: "Je pakket kan niet bezorgd worden. Betaal 1,99 euro via deze link." Wat is dit? Welke eigenschap kan geraakt worden en wat doe je?
+
+.................................................................................................
 
 ## Wat snap je nog niet?
 

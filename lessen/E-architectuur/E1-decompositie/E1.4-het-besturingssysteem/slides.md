@@ -249,6 +249,21 @@ Wie D kiest, heeft de drie lagen uit E1.1 nog niet paraat. Dan herhaal ik ze kor
 -->
 
 ---
+clicks: 5
+---
+
+# Een app vraagt het DBMS om gegevens
+
+<DbmsReis />
+
+<!--
+UITLEG DBMS (0:29 tot 0:31). Eén nieuw idee: ook in de logische laag zit software tussen een app en zijn gegevens: het DBMS (database management system). Dit is dezelfde gedachte als bij het besturingssysteem: de app praat niet zelf met de opslag.
+Klik 0: "Een webshop bewaart producten in een database." Klik 1: "De app vraagt het DBMS in SQL: geef naam en prijs van product 7." Klik 2: "Het DBMS controleert en zoekt uit waar het staat." Klik 3: "Het DBMS leest het bestand, via het besturingssysteem." Klik 4: "Antwoord terug: Trui, 49 euro." Klik 5: "Een tweede app gebruikt hetzelfde DBMS."
+Controlevraag, mondeling (naamstokje): "In welke laag zit het DBMS?" (logische laag). "Waarom zoekt de app niet zelf in de bestanden?" (dan moet elke app weten hoe de bestanden zijn opgebouwd, en twee apps kunnen elkaar in de weg zitten).
+Ik zeg erbij: de logische laag bevat het besturingssysteem, de vertalers (E1.5), het DBMS en het netwerk (E1.6). Bewust niet: hoe een DBMS intern werkt, SQL leren (dat is domein C).
+-->
+
+---
 
 # Samen: welke taak is dit?
 
@@ -258,7 +273,7 @@ Wie D kiest, heeft de drie lagen uit E1.1 nog niet paraat. Dan herhaal ik ze kor
 - Je steekt een usb-stick in → <v-click>Apparaten</v-click>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:35). Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 1.
 Ik doe regel 1 en denk hardop: "Twee programma's, één processor: dat gaat over beurten. Dus processor."
 Wij doen regel 2 en 3: de klas zegt het antwoord en ik schrijf het op het bord.
 Jij doet regel 4 op het wisbordje. Daarna klik ik: het antwoord (Apparaten).
@@ -281,10 +296,10 @@ Klaar? Begin aan opdracht 4. Ik kijk mee.
 
 </div>
 
-<Timer :minuten="11" />
+<Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 en 6 doe je thuis) en klaar (begin aan opdracht 4).
 Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 1e en 1f. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.

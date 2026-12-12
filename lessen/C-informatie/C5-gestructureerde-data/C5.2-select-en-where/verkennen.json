@@ -622,5 +622,25 @@
       }
     ],
     "kern": "LIKE zoekt een patroon in tekst. De joker % staat voor elke tekst, dus `'M%'` begint met M, `'%a'` eindigt op a en `'%a%'` bevat een a."
+  },
+  {
+    "component": "QueryByExample",
+    "dia": 16,
+    "slug": "query-by-example",
+    "titel": "Query by Example",
+    "begrippen": [
+      { "term": "Query by Example", "uitleg": "Een manier om een zoekvraag aan een database te stellen met een formulier: je zet een voorbeeld of voorwaarde onder de kolom waar het over gaat. De database maakt er zelf SQL van." },
+      { "term": "SQL", "uitleg": "De taal waarmee je een database vragen stelt. `SELECT` kiest de kolommen, `FROM` de tabel en `WHERE` de rijen." },
+      { "term": "Voorwaarde", "uitleg": "Wat een rij moet kloppen om mee te doen, zoals `woonplaats = 'Zeist'`." }
+    ],
+    "stappen": 4,
+    "intro": "Een database kun je vragen stellen met SQL, maar ook met een formulier: Query by Example. Onder elke kolom van de tabel zet je een vinkje (laat deze kolom zien) en eventueel een voorwaarde. De SQL die daarbij hoort staat ernaast, en de rijen die aan alle voorwaarden voldoen lichten geel op. Klik op **Volgende** voor vijf voorbeelden. Daarna kun je zelf in de vakken typen, bijvoorbeeld `4V` onder klas of `< 4` onder leerling_id, en zien wat er verandert.",
+    "opdrachten": [
+      { "vraag": "Ga naar stap 2 (Zeist en 4H). Welke rijen blijven over, en welke SQL hoort erbij?", "antwoord": "Sam (leerling_id 1) en Milan (5): alleen zij zitten in 4H én wonen in Zeist. De SQL is `SELECT * FROM leerlingen WHERE woonplaats = 'Zeist' AND klas = '4H'`." },
+      { "vraag": "Zet bij stap 3 de vinkjes bij klas en woonplaats aan, zonder iets anders te veranderen. Verandert het aantal rijen?", "antwoord": "Nee, er blijven nog steeds 2 rijen over. De voorwaarde onder woonplaats werkt ook voor een kolom die je niet laat zien. De vinkjes veranderen alleen de kolommen na SELECT, niet de rijen." },
+      { "vraag": "Klik op **Wis formulier** en typ onder klas `4V` en onder woonplaats `Utrecht`. Welke leerlingen komen eruit?", "antwoord": "Noor en Lotte. Beide voorwaarden moeten kloppen, dus de SQL gebruikt AND." },
+      { "vraag": "Klik op **Wis formulier** en typ onder leerling_id `< 4`. Welke SQL komt er en welke rijen blijven over?", "antwoord": "`WHERE leerling_id < 4`, zonder aanhalingstekens, want het is een getal. Er blijven 3 rijen over: leerling_id 1, 2 en 3 (Sam, Noor en Daan)." }
+    ],
+    "kern": "Een formulier met een voorwaarde per kolom en een SQL-zoekopdracht zijn twee schrijfwijzen van dezelfde vraag: de vinkjes zijn SELECT, de voorwaarden zijn WHERE en meer voorwaarden samen zijn AND."
   }
 ]

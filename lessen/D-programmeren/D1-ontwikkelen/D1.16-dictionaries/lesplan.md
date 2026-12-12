@@ -89,7 +89,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 **Demo's (slide 3, 9 en 11).** De klas voorspelt eerst op het wisbordje. Op slide 3 let de klas op welk cijfer er na de klik staat en of er een foutmelding komt; op slide 9 op wat er met de laatjes gebeurt; op slide 11 op wat Python doet. Daarna verklaart een leerling het resultaat in eigen woorden: waarom het cijfer van Noor verschijnt, waarom de waarde wordt vervangen, waarom er een `KeyError` komt.
 
-Bewust niet in deze les: met een lus door een dictionary lopen (vwo, opdracht 6; D1.17 heeft het niet nodig, want daar loopt de lus over een lijst), `.keys()`, `.values()` en `.items()`, getallen als sleutel, en hoe een dictionary van binnen zo snel kan zoeken (de hashtabel, B2.6, alleen vwo).
+Bewust niet in deze les: met een lus door een dictionary lopen (vwo, opdracht 6; D1.17 heeft het niet nodig, want daar loopt de lus over een lijst), `.keys()`, `.values()` en `.items()`, getallen als sleutel, en hoe een dictionary van binnen zo snel kan zoeken.
 
 **Ontdekken (slide 3 tot en met 5, 8 minuten).**
 

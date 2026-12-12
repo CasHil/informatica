@@ -20,7 +20,7 @@ Aan het eind van deze les kan de leerling:
 2. met een lus over een tekst tekens tellen en teken voor teken een nieuwe tekst **opbouwen** (toepassen). Je laat het zien door de `for`-lus met de hand uit te voeren in een spoortabel (opdracht 1) en de uitvoer van een opbouwprogramma te noemen (moment 2, exit-ticket vraag 2);
 3. **uitleggen** dat je een tekst wel kunt lezen en niet kunt veranderen, wat de `TypeError` zegt en hoe het wel moet: een nieuwe tekst maken, door hem zelf op te bouwen of met een methode als `.lower()` of `.upper()`, waarvan je de uitkomst bewaart (begrijpen). Je laat het zien door op te schrijven wat `woord[0] = "b"` doet en hoe je van kaas baas maakt (exit-ticket vraag 3).
 
-Waarom dit ertoe doet: bijna alles wat een gebruiker intypt, is tekst. Een naam, een wachtwoord, een zoekopdracht, een bericht. Wil je controleren of een wachtwoord een cijfer bevat, een woord omdraaien of bij galgje streepjes tonen, dan moet je bij de losse tekens kunnen. En wie weet dat een tekst een rij tekens is, snapt later waarom een tekst in het geheugen een rij getallen is (C4.4).
+Waarom dit ertoe doet: bijna alles wat een gebruiker intypt, is tekst. Een naam, een wachtwoord, een zoekopdracht, een bericht. Wil je controleren of een wachtwoord een cijfer bevat, een woord omdraaien of bij galgje streepjes tonen, dan moet je bij de losse tekens kunnen. En wie weet dat een tekst een rij tekens is, snapt later waarom een tekst in het geheugen een rij getallen is.
 
 De doelen komen op slide 5, na het spel. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat een woord een rij vakjes met een nummer is, net als een lijst. Daarna krijgt dat een naam. De slide toont per doel het werkwoord en het criterium.
 
@@ -83,7 +83,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 
 **Verbinding:** op slide 4 en 6 koppel ik de tekst aan de lijst van D1.13 (dezelfde rechte haken, dezelfde index, dezelfde `len`), en op slide 10 koppel ik `beeld = beeld + teken` aan `totaal = totaal + i` uit D1.8.
 
-Bewust niet in deze les: de andere methoden van tekst (`replace`, `strip`, `split`, `count`). Die nemen het werk van vandaag over, en wie eerst het recept kent, snapt later wat ze doen. Ik laat alleen `upper()` en `lower()` zien, na het zelf opbouwen, zodat de leerlingen weten hoe een methode werkt: een punt, en er komt een nieuwe tekst terug. D1.16 gebruikt `.lower()` en D1.18 bouwt hierop verder met `strip()`. Ook niet: hoe een teken in het geheugen staat (C4.4), en het woord `in` om te vragen of een teken in een tekst zit. Dat laatste staat alleen in de extra opdracht 7, met uitleg erbij.
+Bewust niet in deze les: de andere methoden van tekst (`replace`, `strip`, `split`, `count`). Die nemen het werk van vandaag over, en wie eerst het recept kent, snapt later wat ze doen. Ik laat alleen `upper()` en `lower()` zien, na het zelf opbouwen, zodat de leerlingen weten hoe een methode werkt: een punt, en er komt een nieuwe tekst terug. D1.16 gebruikt `.lower()` en D1.18 bouwt hierop verder met `strip()`. Ook niet: hoe een teken in het geheugen staat, en het woord `in` om te vragen of een teken in een tekst zit. Dat laatste staat alleen in de extra opdracht 7, met uitleg erbij.
 
 **Ontdekken (slide 3 en 4, 7 minuten).**
 

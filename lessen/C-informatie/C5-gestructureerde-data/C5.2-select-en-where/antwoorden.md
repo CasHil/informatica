@@ -167,6 +167,25 @@ Uitvoer: `Ravi`.
 
 De `WHERE` is de `if` in de lus. Het verschil: in SQL zeg je wat je wilt hebben, in Python schrijf je hoe de computer het moet zoeken.
 
+## Opdracht 8 (extra)
+
+**a.** (T1)
+
+```sql
+SELECT voornaam, klas
+FROM leerlingen
+WHERE klas = '4V'
+  AND woonplaats = 'Utrecht';
+```
+
+De vinkjes bij voornaam en klas bepalen de kolommen van `SELECT`. De twee voorwaarden in twee kolommen worden samen `AND`. Tekst staat tussen enkele aanhalingstekens.
+
+**b.** (T1) Noor (4V, Utrecht) en Lotte (4V, Utrecht): 2 rijen. De woonplaats staat niet in het resultaat, maar de voorwaarde werkt wel.
+
+**c.** (T2) Vinkjes bij voornaam en klas, voorwaarde `< 4` onder leerling_id. SQL: `SELECT voornaam, klas FROM leerlingen WHERE leerling_id < 4;`. Resultaat: Sam (4H), Noor (4V) en Daan (4H).
+
+**d.** (T3) Voorbeeld: een voordeel is dat je geen regels hoeft te onthouden en geen schrijffout in `SELECT` of `WHERE` kunt maken. Een nadeel is dat een formulier minder kan dan SQL en dat SQL overal werkt waar een database is. Elk redelijk antwoord met één voordeel en één nadeel is goed.
+
 ## Exit-ticket
 
 1. (R) `SELECT` kiest de kolommen, `WHERE` kiest de rijen (doel 1). Ook goed: `FROM` kiest de tabel. Wie ze omdraait, leest `WHERE` als "welke gegevens".

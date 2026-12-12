@@ -12,7 +12,7 @@
 | **Volgende les** | C4.2 Hexadecimaal en omrekenen |
 | **Voorkennis** | de waarde van een plek in een gewoon getal (onderbouw wiskunde), `**` voor machten (D1.4), `int()` en tekst tussen aanhalingstekens (D1.3) |
 
-Aanname over de buren: ik neem aan dat C3.1 en C3.2 laten zien dat dezelfde gegevens in verschillende vormen kunnen staan, en dat een representatie een keuze is. Ik bouw er niet op: de les begint met een gewoon getal en een kaartenspel. Ik neem ook aan dat C4.2 hexadecimaal als afkorting van vier bits behandelt, dat C4.3 negatieve getallen en kommagetallen doet, en dat C4.4 tot en met C4.6 tekst, beeld en geluid als rijen bytes laten zien. Daarom zeg ik in deze les alleen dat tekst, beeld en geluid ook uit bits bestaan, en laat ik het daarbij.
+Aanname over de buren: ik neem aan dat C3.1 en C3.2 laten zien dat dezelfde gegevens in verschillende vormen kunnen staan, en dat een representatie een keuze is. Ik bouw er niet op: de les begint met een gewoon getal en een kaartenspel. Ik neem ook aan dat C4.2 hexadecimaal als afkorting van vier bits behandelt, dat C4.3 negatieve getallen en kommagetallen doet, en dat C4.4 en C4.5 beeld en geluid als rijen bytes laten zien. Daarom zeg ik in deze les alleen dat tekst, beeld en geluid ook uit bits bestaan, en laat ik het daarbij.
 
 ## Leerdoelen
 
@@ -38,14 +38,15 @@ De doelen komen op slide 8, na het kaartenspel. Dat is een bewuste keuze: de lee
 | 0:25 | Uitleg stap 3 | 13, 14 | Voorspelt en laat verdubbelen, wisbordvraag | Voorspelt, schrijft een letter |
 | 0:29 | Hulpmiddel | 15 | Laat Python narekenen | Voorspelt de uitvoer |
 | 0:31 | Begeleide inoefening | 16 | 2a op het bord, daarna loslaten, wisbordje bij 2c | Werkblad opdracht 2 |
-| 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:37 | Verbreding: Romeins en binair | 17 | Laat 14 in drie schrijfwijzen zien, laat voorspellen en verklaren | Voorspelt, verklaart het verschil tussen XIV en 14 |
+| 0:38 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 5 minuten, waarin de klas de zin meezegt.
 
-De tijden tellen op tot 50 minuten: 3 + 9 + 1 + 5 + 7 + 4 + 2 + 6 + 9 + 4 = 50.
+De tijden tellen op tot 50 minuten: 3 + 9 + 1 + 5 + 7 + 4 + 2 + 6 + 1 + 8 + 4 = 50.
 
-Loopt de les uit: sla de Python-slide 15 over (opdracht 5 blijft huiswerk), laat in de begeleide inoefening 2b vervallen en kort het zelfstandig werken in tot opdracht 3a en 3b. Het exit-ticket en controle 4 sla ik nooit over.
+Loopt de les uit: sla slide 17 (Romeins) en de Python-slide 15 over (opdracht 5 blijft huiswerk), laat in de begeleide inoefening 2b vervallen en kort het zelfstandig werken in tot opdracht 3a en 3b. Het exit-ticket en controle 4 sla ik nooit over.
 
 ## Voorkennis activeren
 
@@ -58,7 +59,7 @@ Loopt de les uit: sla de Python-slide 15 over (opdracht 5 blijft huiswerk), laat
 - Vervolgvraag, mondeling: "Waarom is elke plek tien keer zoveel als de plek rechts ervan?" Omdat we tien cijfers hebben. Dat zeg ik hier met opzet: vandaag hebben we er twee.
 - Tweede vraag, mondeling, uit D1.4: "Wat geeft `2 ** 3` in Python?" 8. Dat heb ik straks nodig bij het aantal getallen met n bits. Wie het niet weet, krijgt het antwoord van een buur en ik leg het op slide 13 nog eens uit.
 
-**Slide 3, ongeveer 1 minuut (binnen dezelfde drie minuten).** Dit is de eerste les van de unit, dus ik zeg in één adem wat de acht lessen opleveren: C4.1 een getal op een nieuwe manier, C4.2 en C4.3 meer over getallen, C4.4 tot en met C4.6 tekst, beeld en geluid, C4.7 en C4.8 korter opslaan en fouten vinden. Ik zeg niet welke manier het is: dat ontdekken ze zo.
+**Slide 3, ongeveer 1 minuut (binnen dezelfde drie minuten).** Dit is de eerste les van de unit, dus ik zeg in één adem wat de zes lessen opleveren: C4.1 een getal op een nieuwe manier, C4.2 en C4.3 meer over getallen, C4.4 en C4.5 beeld en geluid, C4.6 korter opslaan. Ik zeg niet welke manier het is: dat ontdekken ze zo.
 
 ## Uitleg in kleine stappen
 
@@ -70,12 +71,13 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 1 | 9 | Een binair getal lees je door de waarden van de enen op te tellen | Nog niet andersom |
 | 2 | 11 | Een getal omzetten: begin bij de grootste kaart, vraag of hij past, trek hem af | Geen delen door 2 (vwo, opdracht 6) |
 | 3 | 13 | n bits geven 2 tot de macht n getallen, van 0 tot en met dat getal min 1; acht bits is een byte | Geen kilobyte en megabyte, geen negatieve getallen of kommagetallen (C4.3) |
+| 4 | 17 | Een talstelsel met plekwaarden (decimaal, binair) verschilt van een stelsel met vaste tekenwaarden (Romeins): een computer kiest een plekstelsel met twee cijfers | Geen rekenregels voor Romeinse getallen, geen getallen boven 255 |
 
-Slide 15 (Python) brengt geen idee maar een controlemiddel: `bin()` en `int(tekst, 2)`.
+Stap 4 is een verbreding van één minuut aan het eind van het begeleide deel: de leerlingen hebben nu gezien dat de plek de waarde bepaalt en zien dat dit geen vanzelfsprekendheid is. Slide 15 (Python) brengt geen idee maar een controlemiddel: `bin()` en `int(tekst, 2)`.
 
-**Verbinding:** op slide 9 zeg ik dat het cijfer links het zwaarst telt, net als bij 3407 op slide 2 (van wat ze kennen naar de nieuwe schrijfwijze). Op slide 11 controleert de klas 13 door terug te lezen als 8 + 4 + 1 (van de ene richting naar de andere).
+**Verbinding:** op slide 17 vergelijk ik 14 met XIV (de nieuwe schrijfwijze met een oude die de leerlingen kennen). Op slide 9 zeg ik dat het cijfer links het zwaarst telt, net als bij 3407 op slide 2 (van wat ze kennen naar de nieuwe schrijfwijze). Op slide 11 controleert de klas 13 door terug te lezen als 8 + 4 + 1 (van de ene richting naar de andere).
 
-**Demo's.** Op slide 6 (kaart erbij) voorspelt de klas eerst hoeveel getallen er komen. Ze letten op het aantal na elke kaart, en een leerling verklaart waarom het verdubbelt. Op slide 13 letten ze op de gele rij en verklaart een leerling waarom elke extra bit het aantal verdubbelt. Op slide 15 voorspelt de klas de uitvoer, letten ze op de `0b` ervoor en verklaart een leerling waarom `int("1101", 2)` 13 geeft.
+**Demo's.** Op slide 6 (kaart erbij) voorspelt de klas eerst hoeveel getallen er komen. Ze letten op het aantal na elke kaart, en een leerling verklaart waarom het verdubbelt. Op slide 13 letten ze op de gele rij en verklaart een leerling waarom elke extra bit het aantal verdubbelt. Op slide 15 voorspelt de klas de uitvoer, letten ze op de `0b` ervoor en verklaart een leerling waarom `int("1101", 2)` 13 geeft. Op slide 17 voorspelt de klas of XIV hetzelfde werkt als 1110, letten ze op wat de X in XIV waard is en wat de 1 in 14 waard is, en verklaart een leerling het verschil.
 
 **Ontdekken (slide 4 tot en met 7, 9 minuten).**
 
@@ -144,13 +146,13 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 9 minuten.** Begin pas als moment 4 goed ging. Ging het niet goed, doe dan eerst 2c klassikaal en laat iedereen alleen opdracht 3a en 3b doen.
+**Slide 18, 8 minuten.** Begin pas als moment 4 goed ging. Ging het niet goed, doe dan eerst 2c klassikaal en laat iedereen alleen opdracht 3a en 3b doen.
 
-De instructie telt mee in de negen minuten en staat ook op de slide:
+De instructie telt mee in de acht minuten en staat ook op de slide:
 
 - Wat: havo opdracht 3 en 4; vwo opdracht 3, 4 en 6.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: negen minuten, met de timer op de slide.
+- Hoe lang: acht minuten, met de timer op de slide.
 - Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
 - Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
 - Klaar: opdracht 7, of opdracht 5 als de computer er al staat.
@@ -166,7 +168,7 @@ De instructie telt mee in de negen minuten en staat ook op de slide:
 | 5 | vastzetting | Python controleert (computer starten kost zelf al twee minuten) | huiswerk | huiswerk |
 | 7 | verdieping | Tellen op je vingers | extra | extra |
 
-Haalbaarheid: havo doet 3a, 3b, 3c en 4a tot en met 4c in ongeveer negen minuten. Vwo doet 3a (1 minuut), 3b (3 minuten), 4 (2 minuten) en 6a en 6b (3 minuten). Opdracht 5 vraagt een computer en is daarom voor beide routes huiswerk.
+Haalbaarheid: havo doet 3a, 3b, 3c en 4a tot en met 4c in ongeveer acht minuten. Vwo doet 3a (1 minuut), 3b (3 minuten), 4 (2 minuten) en 6a en 6b (3 minuten). Opdracht 5 vraagt een computer en is daarom voor beide routes huiswerk.
 
 Huiswerk: havo ongeveer 15 minuten (opdracht 3b afmaken, opdracht 5), vwo ongeveer 20 minuten (opdracht 4d, 5, 6c en 6d).
 
@@ -174,7 +176,7 @@ Wie bij moment 4 onder de balk bleef, werkt de eerste minuten met mij aan de mak
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 3 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 19, 3 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Zet 10110 om naar decimaal. (doel 1; antwoord: 22)
 2. Zet 25 om naar binair. (doel 2; antwoord: 11001)
@@ -183,7 +185,7 @@ Wie bij moment 4 onder de balk bleef, werkt de eerste minuten met mij aan de mak
 
 Na de les noteer ik per antwoord het percentage. Vraag 1: goed (22) … %, fout … %. Vraag 2: goed (11001) … %, fout … %. Vraag 3: 255 … %, 256 … %, anders … %. Is minder dan 80% goed bij vraag 2, dan zet ik aan het begin van C4.2 eerst één getal samen met de klas om, voordat ik de ophaalvraag stel.
 
-Slide 19 is de vooruitblik (1 minuut): acht cijfers voor één byte is veel om over te schrijven, en je schrijft er snel een fout in. Volgende les gaat over korter opschrijven.
+Slide 20 is de vooruitblik (1 minuut): acht cijfers voor één byte is veel om over te schrijven, en je schrijft er snel een fout in. Volgende les gaat over korter opschrijven.
 
 ## Differentiatie havo/vwo
 
@@ -199,6 +201,7 @@ Slide 19 is de vooruitblik (1 minuut): acht cijfers voor één byte is veel om o
 | Bit | bit | Eén 0 of één 1: een kaart die dicht of open ligt | De eerste 1 in 1011 | Het hele getal 1011 |
 | Byte | byte | Acht bits bij elkaar | 10110011 | 1011 (vier bits) |
 | Binair getal | binair getal | Een getal met alleen nullen en enen, waarbij de plek de waarde bepaalt | 1101, dat is 13 | 1101 als gewoon getal van duizend honderd en één |
+| Talstelsel | talstelsel | Een manier om getallen op te schrijven; het grondtal is het aantal cijfers (10 bij decimaal, 2 bij binair) | Decimaal en binair, waar de plek de waarde bepaalt | Romeinse getallen, waar elk teken zijn eigen vaste waarde heeft |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
@@ -206,6 +209,7 @@ Slide 19 is de vooruitblik (1 minuut): acht cijfers voor één byte is veel om o
 | Van rechts naar links lezen | Antwoord B bij moment 1, antwoord D bij moment 2 | Vooraf zeggen dat de kaart van 8 links staat | De kaart van 8 staat links, net als de duizendtallen bij 3407 | Hypothese |
 | De nul mag je weglaten | 10101 voor 37, of een nul tussen de enen weg | Elke dichte kaart hardop benoemen als een 0 | Slide 11 klik 3: een dichte kaart is een 0 en hoort erbij | Hypothese |
 | 256 is het grootste getal in een byte | Exit-ticket vraag 3 | Bij slide 13 steeds zeggen: het grootste getal is één minder dan het aantal | Slide 13: 256 getallen, maar 0 is er een van | Hypothese |
+| Romeinse getallen werken ook met plekken | "Is de X in XIV hetzelfde als de 1 in 14?" | Zeggen dat Romeins de tekens optelt, en dat alleen bij IV de volgorde telt | Slide 17 klik 2: X is altijd 10, ook als het links of rechts staat | Hypothese |
 | Binair is een ander soort getal | "Is 1101 een ander getal dan 13?" | Zeggen "het binaire getal" en "het decimale getal" voor hetzelfde getal | Het is hetzelfde getal in een andere schrijfwijze, zoals 13 en XIII | Hypothese |
 
 ## Materiaal
@@ -215,5 +219,6 @@ Slide 19 is de vooruitblik (1 minuut): acht cijfers voor één byte is veel om o
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Optioneel: vier A4-bladen met 1, 2, 4 en 8 grote stippen (op de achterkant niets) om voor de klas vast te houden of op te hangen. Doel: het ontdekken van doel 1 en 2 zichtbaar maken.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6d, mag thuis. Doel: de omzettingen van doel 1 en 2 controleren.
-- Slide 4 en 6 zijn interactief (de kaarten klik je zelf open en dicht, ze dienen doel 1 en 2) en hangen niet aan het kliknummer. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 9, 11, 13 en 15 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
+- Slide 17 gebruikt `RomeinsGetal` (schuifbalk en knoppen om een ander getal te kiezen); de pagina met dezelfde component staat op de website onder Zelf proberen. Doel: het talstelsel met plekwaarden afzetten tegen een stelsel zonder.
+- Slide 4 en 6 zijn interactief (de kaarten klik je zelf open en dicht, ze dienen doel 1 en 2) en hangen niet aan het kliknummer. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 9, 11, 13, 15 en 17 hangen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
 - `bin()` en `int(tekst, 2)` werken in elke Python 3. Er staan geen foutmeldingen in deze les.

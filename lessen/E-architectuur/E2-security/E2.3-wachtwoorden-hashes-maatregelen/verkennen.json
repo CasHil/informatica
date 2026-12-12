@@ -81,7 +81,7 @@
       },
       {
         "vraag": "Waarom staat de back-up op de fysieke laag, terwijl hij geen zwakke plek dicht?",
-        "antwoord": "Een back-up is een kopie op een andere plek (hardware). Hij helpt je herstellen na verlies, brand of een virus, maar voorkomt niets."
+        "antwoord": "Een back-up is een kopie op een andere plek (hardware). Hij helpt je herstellen na verlies, een schijfcrash of een virus, maar voorkomt niets."
       }
     ],
     "kern": "Bij elk gevaar hoort een maatregel op een laag. Updates en een tweede stap werken in de toepassing, een firewall op de logische laag en een back-up op de fysieke laag.",
@@ -106,7 +106,7 @@
     "onderschriften": [
       "Vier maatregelen liggen door elkaar: een tweede stap bij het inloggen, updates, een firewall en een back-up. Op welke laag werkt elk?",
       "Elke maatregel staat op zijn laag. De tweede stap en de updates werken in de toepassingslaag, de firewall in de logische laag (het netwerk) en de back-up in de fysieke laag (de hardware).",
-      "Bij elke maatregel staat nu waartegen hij helpt: de tweede stap tegen een geraden of gelekt wachtwoord, updates tegen misbruik van een fout in een programma, de firewall tegen ongewenste pakketjes en een back-up tegen verlies, brand of een virus."
+      "Bij elke maatregel staat nu waartegen hij helpt: de tweede stap tegen een geraden of gelekt wachtwoord, updates tegen misbruik van een fout in een programma, de firewall tegen ongewenste pakketjes en een back-up tegen verlies, een schijfcrash of een virus."
     ]
   },
   {
@@ -186,5 +186,45 @@
       }
     ],
     "kern": "Met elk teken extra wordt het aantal mogelijkheden zoveel keer zo groot als er soorten tekens zijn. Lengte maakt een wachtwoord het sterkst, en hoe snel er geprobeerd kan worden, bepaalt wat sterk genoeg is."
+  },
+  {
+    "component": "Tijdlijn",
+    "slug": "vier-soorten-maatregelen",
+    "stappen": 4,
+    "titel": "Vier soorten maatregelen",
+    "intro": "Een maatregel tegen een digitaal gevaar werkt niet altijd op hetzelfde moment. Er zijn vier soorten: **preventie** (voorkomen), **detectie** (opmerken), **repressie** (stoppen en beperken) en **correctie** (herstellen). Je ziet een virus op een schoolcomputer dat binnenkomt via een onbekende usb-stick. De rode lijn is de schade. Klik op **Volgende** en kijk wanneer elke soort maatregel aan het werk gaat.",
+    "begrippen": [
+      {
+        "term": "Virus",
+        "uitleg": "Een schadelijk programma dat zichzelf kopieert en bestanden kan veranderen, versleutelen of verwijderen."
+      },
+      {
+        "term": "Virusscanner",
+        "uitleg": "Een programma dat bestanden controleert en alarm slaat als het een bekend virus herkent."
+      },
+      {
+        "term": "Back-up",
+        "uitleg": "Een kopie van je bestanden op een andere plek, zodat je ze kunt terugzetten als het origineel kwijt of kapot is."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke soort maatregel werkt voordat het virus er is, en welke soort pas nadat de schade er is?",
+        "antwoord": "Preventie werkt vooraf. Correctie werkt pas achteraf, als de schade er al is."
+      },
+      {
+        "vraag": "De virusscanner slaat alarm. Is de schade daarmee weg?",
+        "antwoord": "Nee. Detectie merkt het alleen op. De rode lijn loopt nog door tot repressie het stopt."
+      },
+      {
+        "vraag": "Wat is het verschil tussen repressie en correctie?",
+        "antwoord": "Repressie stopt de schade en beperkt hem (de computer van het netwerk halen). Correctie maakt de schade ongedaan (een back-up terugzetten)."
+      },
+      {
+        "vraag": "Een school installeert elke week updates. Welke soort is dat?",
+        "antwoord": "Preventie: updates dichten fouten waar een virus misbruik van maakt, vóór er iets gebeurt."
+      }
+    ],
+    "kern": "Maatregelen zijn van vier soorten die op een eigen moment werken: preventie voorkomt, detectie merkt op, repressie stopt en correctie herstelt."
   }
 ]

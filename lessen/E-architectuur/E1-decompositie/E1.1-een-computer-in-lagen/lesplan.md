@@ -84,9 +84,9 @@ De kaartjes: Processor, Scherm, Accu, Werkgeheugen (onderste rij); Windows, Andr
 
 **De namen (slide 6, 2 minuten).** Ik lees de stapel van onder naar boven voor en geef de woorden. De omschrijvingen zijn bewust kort:
 
-- **fysieke laag:** alles wat je kunt aanraken: processor, geheugen, opslag, scherm, camera, accu;
-- **logische laag:** de software die de onderdelen aanstuurt en beheert: het besturingssysteem en de stuurprogramma's;
-- **toepassingslaag:** de programma's waar jij zelf mee werkt: apps, spelletjes, jouw eigen Python-programma's.
+- **fysieke laag** (in het examenprogramma: fysiek): alles wat je kunt aanraken: werkgeheugen, processor, achtergrondgeheugen (opslag), rand- en netwerkapparaten zoals scherm en camera, en de verbindingen ertussen;
+- **logische laag** (logisch): de software die de onderdelen aanstuurt en beheert: het besturingssysteem (met de stuurprogramma's), talen en compilers, het DBMS (het programma tussen een app en zijn gegevens) en het netwerk. Ik noem de vier alleen op; E1.4 (besturingssysteem en DBMS), E1.5 (talen en compilers) en E1.6 tot en met E1.9 (netwerk) werken ze uit;
+- **toepassingslaag** (toepassingen): de programma's waar jij zelf mee werkt: toepassingsprogramma's, databases en webdiensten, dus apps, spelletjes, jouw eigen Python-programma's.
 
 Ik zeg erbij dat "stuurprogramma" een klein programma is dat weet hoe één onderdeel bediend wordt (ook wel *driver*). Ik zeg ook één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds." De leerlingen schrijven de drie woorden op, want ze komen in elke les van dit blok terug.
 

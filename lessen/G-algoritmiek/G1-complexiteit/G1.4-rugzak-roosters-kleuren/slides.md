@@ -187,7 +187,7 @@ clicks: 8
 <KleurStappen />
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:18 tot 0:23). Eén nieuw idee: kleuren. Regel: twee knopen met een kant ertussen krijgen een andere kleur. Knopen en kanten kennen ze uit B1.9 en B2.4.
+UITLEG stap 2 en VOORDOEN (0:18 tot 0:23). Eén nieuw idee: kleuren. Regel: twee knopen met een kant ertussen krijgen een andere kleur. Knopen en kanten kennen ze uit B1.9.
 Eerst op papier (werkblad opdracht 1a, figuur 1): tweetallen, twee minuten, drie kleuren, probeer zonder botsingen. Ik houd het kort: wie niet slaagt, probeert het nog een keer tijdens het voordoen.
 Daarna klik ik het voor, met dezelfde zin bij elke knoop: "Welke buren hebben al een kleur? Welke kleuren zijn nog over?"
 Klik 1: D, vier buren, begin bij de lastigste. Klik 2: A mag geen 1. Klik 3 tot 6: er is steeds één kleur over. Klik 7: C mag 1 of 3, ik kies. Klik 8: nul botsingen.

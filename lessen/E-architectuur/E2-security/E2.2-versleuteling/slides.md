@@ -83,10 +83,10 @@ build: words
 
 # Het geheim is de <Marker>sleutel</Marker>, niet de methode
 
-Hier was de sleutel 7. Je ontsleutelt met dezelfde.
+Hier was de sleutel 7. Je ontsleutelt met dezelfde. Dat heet symmetrische versleuteling.
 
 <!--
-UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de sleutel. Versleutelen is met de sleutel van gewoon naar onleesbaar, ontsleutelen is met dezelfde sleutel terug. Beide kanten gebruiken dezelfde sleutel.
+UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de sleutel. Versleutelen is met de sleutel van gewoon naar onleesbaar, ontsleutelen is met dezelfde sleutel terug. Beide kanten gebruiken dezelfde sleutel: dat heet symmetrische versleuteling.
 Iedereen mag weten hoe de methode werkt. Alleen de sleutel moet geheim blijven.
 Bewust nog niet: waarom 25 sleutels te weinig zijn (komt bij slide 9).
 -->
@@ -211,12 +211,13 @@ build: lines
 
 # Open slot: publieke sleutel. Sams sleutel: private sleutel
 
-Het slot mag iedereen hebben. De sleutel blijft van jou.
+Twee sleutels: asymmetrisch. Het slot mag iedereen hebben, de sleutel blijft van jou.
 
 <!--
 UITLEG stap 4 (0:26 tot 0:27). Eén nieuw idee: de twee namen. De publieke sleutel is het open slot: iedereen mag hem hebben, ook de meeluisteraar. De private sleutel is de sleutel van het slot: blijft bij de eigenaar, wordt nooit gestuurd.
 Het hangslot is een beeld. In het echt zijn het twee getallen die bij elkaar horen: wat de een afsluit, opent alleen de ander.
 Ik vraag: "Welke van de twee zou je nooit aan een vreemde geven?" (private).
+Het vakwoord: twee verschillende sleutels heet asymmetrische versleuteling (public key). Dezelfde sleutel aan beide kanten (slide 6) is symmetrisch. Onloochenbaarheid (E2.1): draai het om. Met je private sleutel onderteken je een bericht, en iedereen controleert met je publieke sleutel dat het van jou komt. Dat is een digitale handtekening: je kunt niet ontkennen dat jij het was. Alleen noemen; het uitwerken is vwo-verdieping.
 -->
 
 ---

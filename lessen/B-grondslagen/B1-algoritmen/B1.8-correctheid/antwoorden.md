@@ -120,8 +120,36 @@ Ook goed, en korter: laat de oorspronkelijke functie staan en zet vóór `uitkom
 
 **c.** (I) Uitvoer: `aantal fouten: 0`. (Nagelopen: alle lijsten tot en met lengte 6 met getallen 1 tot en met 5 geven de juiste uitvoer.) Dit is geen bewijs: 10 000 lijsten zijn niet alle lijsten, en de lijsten waren kort. Het is wel een sterke test, omdat dubbele getallen er vaak in zitten. Een bewijs is een redenering: elk getal krijgt een unieke plek van 0 tot n − 1, en de plekken zijn op volgorde van grootte.
 
+## Opdracht 8
+
+**a.** (R)
+
+| zin | preconditie | postconditie |
+| --- | --- | --- |
+| `binair_zoeken`: de lijst is gesorteerd | ✓ | |
+| `binair_zoeken`: de uitkomst is de plek van het doel, of −1 als het doel er niet in staat | | ✓ |
+| `grootste_getal(lijst)`: de lijst heeft minstens één getal | ✓ | |
+| `grootste_getal(lijst)`: de uitkomst staat in de lijst en geen getal in de lijst is groter | | ✓ |
+
+De preconditie gaat over de invoer, vóór het algoritme; de postconditie over de uitkomst, erna.
+
+**b.** (T2) `grootste_getal([])` geeft `IndexError: list index out of range`, want `lijst[0]` bestaat niet. De preconditie "de lijst heeft minstens één getal" is geschonden. De fout zit bij degene die de functie aanroept: de functie belooft alleen iets als de preconditie klopt. Een goede programmeur controleert de preconditie of zegt in een opmerking dat de lijst niet leeg mag zijn. De functie zelf is niet fout.
+
+**c.** (T2) Bijvoorbeeld:
+
+```python
+assert lijst == sorted(lijst)
+uitkomst = binair_zoeken(lijst, doel)
+assert (uitkomst == -1 and doel not in lijst) or (uitkomst != -1 and lijst[uitkomst] == doel)
+```
+
+Met de gegeven lijst en doel 27 slagen beide (de uitkomst is 4). Ook goed: de postconditie in twee `assert`-regels, of met `if`. Veelgemaakte fout: `assert uitkomst == 4`. Dat is een test voor één doel, geen postconditie. Een tweede fout: de preconditie na de aanroep controleren; dan is het te laat.
+
+**d.** (I) De uitkomsten: 35 geeft −1, 9 geeft 1, 21 geeft 2, 42 geeft 3, 4 geeft −1, 27 geeft −1 en 13 geeft −1. Voor 9, 21 en 42 is het antwoord goed (de plek in de lijst), voor 35, 4, 27 en 13 niet: de lijst bevat die getallen wel, maar het programma geeft −1. Een geschonden preconditie leidt dus niet altijd tot een fout: bij 9, 21 en 42 heeft het programma geluk. Een test die slaagt op zo'n lijst zegt niets, want de postconditie is alleen beloofd als de preconditie klopt. Daarom test je binair zoeken met gesorteerde lijsten, en controleer je (of documenteer je) de preconditie apart.
+
 ## Exit-ticket
 
 1. (R, doel 2) Niet zeker. Je weet alleen dat het klopt voor die 50 lijsten. Eén tegenvoorbeeld is genoeg om te zeggen dat het fout is. Veelgemaakte fout: "ja, bijna zeker" of "ja, want 50 is veel" (veel tests tellen als bewijs).
 2. (R, doel 1) Bijvoorbeeld: leeg, één getal, dubbele getallen, al gesorteerd, omgekeerd, allemaal gelijk (drie van de zes). Veelgemaakte fouten: "een hele lange lijst" of "grote getallen" (dat is geen soort van de zes).
 3. (T1, doel 3) 1 en 3. Ronde 1: de 1 wisselt met de 8, de rij wordt 1 3 6 8. Ronde 2: de 3 stond al goed, de rij blijft 1 3 6 8. Vooraan 1 en 3, want na ronde 2 staan de 2 kleinste vooraan. Veelgemaakte fouten: 8 en 3 (de eerste twee van de beginrij), alleen 1 (de stand na ronde 1) en 1, 3 en 6 (een ronde te veel).
+4. (R, doel 1) De lijst is gesorteerd. Zonder die voorwaarde mag het programma een verkeerde uitkomst geven, bijvoorbeeld −1 terwijl het doel er wel in staat. Veelgemaakte fouten: "het doel zit in de lijst" (dat is geen voorwaarde: het programma mag −1 geven), "het programma stopt" (een eis uit B1.1) en "dan is het programma kapot" (de fout zit bij wie hem met een niet-gesorteerde lijst aanroept).

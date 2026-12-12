@@ -10,6 +10,8 @@ Een les waarvan de titel een link is, is gebouwd. Lessen zonder link moeten nog 
 - SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd op 6 december 2026: <https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>
 - Voorbeeldmodules voor de keuzethema's: <https://ieni.github.io/inf2019/>
 
+De cursus volgt sinds 12 december 2026 de handreiking als bron van waarheid. Verwijderde onderwerpen: stapel en wachtrij, grafen, hashtabel, tekencodering (ASCII/Unicode) en foutdetectie (pariteit).
+
 Wat daaruit volgt:
 
 - Informatica heeft **geen centraal examen**. Het hele vak wordt afgesloten met het schoolexamen. Er is daarom geen syllabus van het CvTE; het examenprogramma en de SLO-handreiking zijn de norm.
@@ -23,13 +25,13 @@ Wat daaruit volgt:
 | | Havo | Vwo |
 | --- | --- | --- |
 | Studielast van het vak | 320 SLU | 440 SLU |
-| Kernprogramma in deze kaart | 107 lessen | 114 lessen |
+| Kernprogramma in deze kaart | 104 lessen | 110 lessen |
 | Keuzethema's in deze kaart | 2 × 10 lessen | 4 × 12 lessen |
-| Totaal aantal lessen voor één leerling | 127 | 162 |
+| Totaal aantal lessen voor één leerling | 124 | 158 |
 
-De studielast is contacttijd plus zelfstudie. 127 lessen van 50 minuten is ongeveer 106 klokuren; de rest van de 320 SLU is huiswerk, practicum en het eindproject buiten de les. Voor vwo is 162 lessen ongeveer 135 klokuren van de 440. **[open: aantal contacturen per week en per leerjaar verschilt per school; de kaart gaat uit van 2 à 3 lessen per week]**
+De studielast is contacttijd plus zelfstudie. 124 lessen van 50 minuten is ongeveer 103 klokuren; de rest van de 320 SLU is huiswerk, practicum en het eindproject buiten de les. Voor vwo is 158 lessen ongeveer 132 klokuren van de 440. **[open: aantal contacturen per week en per leerjaar verschilt per school; de kaart gaat uit van 2 à 3 lessen per week]**
 
-Alle twaalf keuzethema's worden uitgewerkt, zodat een school kan kiezen. Samen met de kern zijn dat **258 lessen**.
+Alle twaalf keuzethema's worden uitgewerkt, zodat een school kan kiezen. Samen met de kern zijn dat **254 lessen**.
 
 ## Lescodes
 
@@ -97,7 +99,7 @@ Eindtermen: **D1 Ontwikkelen** (programmacomponenten ontwikkelen in een imperati
 | D2.5 | [Herschrijven: zelfde gedrag, betere code](lessen/D-programmeren/D2-inspecteren/D2.5-herschrijven/lesplan.md) | D2 | hv |
 | D2.6 | [Elkaars code beoordelen](lessen/D-programmeren/D2-inspecteren/D2.6-elkaars-code-beoordelen/lesplan.md) | D2, A3 | hv |
 
-### B: Grondslagen (havo 22 lessen, vwo 26)
+### B: Grondslagen (havo 21 lessen, vwo 24)
 
 Eindtermen: **B1 Algoritmen** (een oplossingsrichting uitwerken tot een algoritme, standaardalgoritmen herkennen en gebruiken, correctheid en efficiëntie onderzoeken), **B2 Datastructuren** (abstracte datastructuren vergelijken op elegantie en efficiëntie), **B3 Automaten** (eindige automaten gebruiken om algoritmen te karakteriseren), **B4 Grammatica's** (grammatica's gebruiken om talen te beschrijven).
 
@@ -114,11 +116,9 @@ Eindtermen: **B1 Algoritmen** (een oplossingsrichting uitwerken tot een algoritm
 | B1.9 | [De kortste route: een algoritme op een graaf](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
 | B1.10 | [Groei vergelijken: van lineair tot exponentieel](lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken/lesplan.md) | B1 | v |
 | B2.1 | [Rij of keten: array en gekoppelde lijst](lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/lesplan.md) | B2 | hv |
-| B2.2 | [Stapel en wachtrij](lessen/B-grondslagen/B2-datastructuren/B2.2-stapel-en-wachtrij/lesplan.md) | B2 | hv |
+| B2.2 | [Tupels en records](lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records/lesplan.md) | B2 | hv |
 | B2.3 | [Bomen](lessen/B-grondslagen/B2-datastructuren/B2.3-bomen/lesplan.md) | B2 | hv |
-| B2.4 | [Grafen](lessen/B-grondslagen/B2-datastructuren/B2.4-grafen/lesplan.md) | B2 | hv |
-| B2.5 | [De juiste datastructuur kiezen](lessen/B-grondslagen/B2-datastructuren/B2.5-de-juiste-datastructuur-kiezen/lesplan.md) | B2, C3 | hv |
-| B2.6 | [De hashtabel: direct op de goede plek](lessen/B-grondslagen/B2-datastructuren/B2.6-de-hashtabel/lesplan.md) | B2 | v |
+| B2.4 | [De juiste datastructuur kiezen](lessen/B-grondslagen/B2-datastructuren/B2.4-de-juiste-datastructuur-kiezen/lesplan.md) | B2, C3 | hv |
 | B3.1 | [Toestanden en overgangen](lessen/B-grondslagen/B3-automaten/B3.1-toestanden-en-overgangen/lesplan.md) | B3 | hv |
 | B3.2 | [Eindige automaten tekenen en lezen](lessen/B-grondslagen/B3-automaten/B3.2-eindige-automaten-tekenen-en-lezen/lesplan.md) | B3 | hv |
 | B3.3 | [Automaten die invoer herkennen](lessen/B-grondslagen/B3-automaten/B3.3-automaten-die-invoer-herkennen/lesplan.md) | B3 | hv |
@@ -130,7 +130,7 @@ Eindtermen: **B1 Algoritmen** (een oplossingsrichting uitwerken tot een algoritm
 | B4.4 | [Reguliere expressies](lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies/lesplan.md) | B4, B3 | hv |
 | B4.5 | [Grammatica en automaat: twee kanten van één taal](lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat/lesplan.md) | B4, B3 | v |
 
-### C: Informatie (18 lessen)
+### C: Informatie (16 lessen)
 
 Eindtermen: **C1 Doelstellingen** (doelen van informatie- en gegevensverwerking onderscheiden), **C2 Identificeren** (informatie en gegevens herkennen in contexten), **C3 Representeren** (gegevens representeren in een geschikte datastructuur en representaties vergelijken), **C4 Standaardrepresentaties** (standaardrepresentaties van getallen en media gebruiken en aan elkaar relateren), **C5 Gestructureerde data** (een informatiebehoefte vertalen in een zoekopdracht).
 
@@ -143,11 +143,9 @@ Eindtermen: **C1 Doelstellingen** (doelen van informatie- en gegevensverwerking 
 | C4.1 | [Tellen met twee cijfers](lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md) | C4 | hv |
 | C4.2 | [Hexadecimaal en omrekenen](lessen/C-informatie/C4-standaardrepresentaties/C4.2-hexadecimaal-en-omrekenen/lesplan.md) | C4 | hv |
 | C4.3 | [Negatieve getallen en kommagetallen](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |
-| C4.4 | [Tekst: van ASCII tot Unicode](lessen/C-informatie/C4-standaardrepresentaties/C4.4-tekst-van-ascii-tot-unicode/lesplan.md) | C4 | hv |
-| C4.5 | [Beeld: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.5-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
-| C4.6 | [Geluid: meten wat je hoort](lessen/C-informatie/C4-standaardrepresentaties/C4.6-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
-| C4.7 | [Compressie: kleiner zonder verlies, en met](lessen/C-informatie/C4-standaardrepresentaties/C4.7-compressie/lesplan.md) | C4 | hv |
-| C4.8 | [Fouten ontdekken en herstellen](lessen/C-informatie/C4-standaardrepresentaties/C4.8-fouten-ontdekken-en-herstellen/lesplan.md) | C4 | hv |
+| C4.4 | [Beeld: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.4-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
+| C4.5 | [Geluid: meten wat je hoort](lessen/C-informatie/C4-standaardrepresentaties/C4.5-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
+| C4.6 | [Compressie: kleiner zonder verlies, en met](lessen/C-informatie/C4-standaardrepresentaties/C4.6-compressie/lesplan.md) | C4 | hv |
 | C5.1 | [Tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
 | C5.2 | [Vragen stellen met SELECT en WHERE](lessen/C-informatie/C5-gestructureerde-data/C5.2-select-en-where/lesplan.md) | C5 | hv |
 | C5.3 | [Sorteren, tellen en groeperen](lessen/C-informatie/C5-gestructureerde-data/C5.3-sorteren-tellen-groeperen/lesplan.md) | C5 | hv |
@@ -457,8 +455,8 @@ De lessen worden per domein gebouwd en per batch samengevoegd. Elke les gaat lan
 | 0 | Kaart, lesmodel en voorbeeldles B1.3 | 1 |
 | 1 | S en D1.1 tot en met D1.12 | 14 |
 | 2 | D1.13 tot en met D1.28 en D2 | 22 |
-| 3 | B1 en B2 | 15 |
-| 4 | B3, B4 en C | 28 |
+| 3 | B1 en B2 | 12 |
+| 4 | B3, B4 en C | 26 |
 | 5 | E en F | 22 |
 | 6 | P | 12 |
 | 7 tot 10 | Keuzethema's G tot en met N, twee per batch | 96 |

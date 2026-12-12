@@ -57,7 +57,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, waa
 - Wie A kiest (alles opnieuw sturen), denkt dat verlies het hele bericht ongeldig maakt. De zender weet niet eens welk stuk kwijt is, dus hij stuurt alleen wat onbevestigd is.
 - Wie C kiest (stoppen), vindt een gat niet erg. Een foto met een gat is kapot, dus het stuk is wel nodig.
 - Wie D kiest (blijven wachten), ziet de time-out niet als het moment om iets te doen.
-- Tweede vraag, mondeling, uit B2.2: "Er staan drie pakketjes in een wachtrij: A, B en C, in die volgorde. Welk pakketje gaat er als eerste uit?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: A, de wachtrij werkt eerste erin, eerste eruit. Wie C zegt, denkt aan een stapel. Dat gebruik ik straks bij de rij in de router.
+- Tweede vraag, mondeling, uit het dagelijks leven: "Er staan drie pakketjes in een wachtrij: A, B en C, in die volgorde. Welk pakketje gaat er als eerste uit?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: A, de wachtrij werkt eerste erin, eerste eruit. Wie C zegt, draait de volgorde om. Dat gebruik ik straks bij de rij in de router.
 - Bij minder dan 80% goed: één minuut terug naar L1.3 slide 8, het herstel van één kwijt stuk.
 - Vervolgzin, mondeling: "Zo'n herstel kost een stuk extra. Aan het eind van de vorige les vroegen we: wat als er heel veel kwijtraken, omdat het druk is? Dat gaan jullie zelf uitzoeken."
 

@@ -1,6 +1,6 @@
 # Het algoritme van Dijkstra in Python (werkblad B1.9, opdracht 6, extra).
 # De graaf is hier een dictionary van dictionaries: per knoop zijn de buren met het gewicht.
-# Hoe je een graaf netjes opslaat, leer je in B2.4; hier gebruik je hem alleen.
+# Je hoeft niet te weten hoe je een graaf opslaat; hier gebruik je hem alleen.
 
 graaf = {
     "A": {"B": 3, "C": 6},

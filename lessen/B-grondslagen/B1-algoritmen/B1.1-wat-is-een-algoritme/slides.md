@@ -80,8 +80,8 @@ We rekenen met munten van 5 cent en hoger: bij de kassa in Nederland wordt conta
 <Timer :minuten="3" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:11). Drie minuten schrijven. Ik zeg NIET "voor elk bedrag": dat moeten ze zelf merken.
-Daarna ben ik de kassa (4 minuten). "Er komt een nieuwe klant. Die krijgt 140 cent terug." Ik voer het plan van een tweetal letterlijk uit op het bord.
+ONTDEKKEN (0:04 tot 0:10). Drie minuten schrijven. Ik zeg NIET "voor elk bedrag": dat moeten ze zelf merken.
+Daarna ben ik de kassa (3 minuten). "Er komt een nieuwe klant. Die krijgt 140 cent terug." Ik voer het plan van een tweetal letterlijk uit op het bord.
 "Geef 50, 20, 10, 5": ik geef 85 cent. "Maar de klant krijgt 140." Werkt alleen voor 85.
 "Pak de grootste munt": ik pak 2 euro. Te veel. Er staat niet bij dat de munt moet passen.
 Een plan zonder einde: na 100, 20, 20 blijf ik bij de la staan. "Er staat nergens wanneer ik moet ophouden."
@@ -97,7 +97,7 @@ build: words
 # Een goed plan werkt voor <Marker>elk</Marker> bedrag en stopt
 
 <!--
-ONTDEKKEN (0:11 tot 0:13). Eerst de wisbordjes: "Wat moet een goed stappenplan kunnen, behalve precies zijn? Een paar woorden."
+ONTDEKKEN (0:10 tot 0:12). Eerst de wisbordjes: "Wat moet een goed stappenplan kunnen, behalve precies zijn? Een paar woorden."
 Ik verzamel op het bord en haal er twee dingen uit, in hun woorden: voor elk bedrag, en ophouden. Dan pas deze zin.
 Nu krijgt het een naam: een algoritme.
 -->
@@ -117,7 +117,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na het wisselgeld: de klas heeft de eisen dan al zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen bewust na het wisselgeld: de klas heeft de eisen dan al zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 Waarom: "het algoritme" van een app hoor je elke dag. Een algoritme is geen geheim apparaat maar een stappenplan dat altijd werkt. Heel B1 gaat over algoritmen: zoeken, sorteren, en bewijzen dat ze kloppen en snel zijn.
 -->
@@ -139,7 +139,7 @@ clicks: 3
 <p class="les-bijschrift">Invoer: 140 cent. Uitvoer: 100, 20, 20.</p>
 
 <!--
-UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: de definitie. Per klik één eis, met wat we zagen.
+UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de definitie. Per klik één eis, met wat we zagen.
 Klik 1: "Dat kenden jullie al van de robot: een stukje naar rechts kon niet."
 Klik 2: "De invoer is waar het algoritme mee begint, hier het bedrag. Het plan voor 85 faalde bij 140."
 Klik 3: "Het plan zonder einde liet de kassa eeuwig bij de la staan."
@@ -157,7 +157,7 @@ Je doet precies wat er op de shampoofles staat.
 <Keuze :opties="['Je wast je haar één keer', 'Je wast je haar twee keer', 'Je houdt nooit op', 'Je kunt niet beginnen']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is C. Vraag: "Welke eis ontbreekt?" Het stopt niet.
 Wie A of B kiest, bedenkt zelf een einde. Dat doet de robot nooit.
 Wie D kiest, zoekt een andere fout ("wat is inwrijven?"). Dat klopt, maar het grootste probleem is dat nergens staat wanneer je stopt.
@@ -173,7 +173,7 @@ clicks: 8
 <Wisselgeld :bedrag="140" />
 
 <!--
-UITLEG stap 2 en VOORDOEN, hardop denken (0:18 tot 0:23). Eén nieuw idee: een algoritme in woorden uitvoeren. Eén klik per denkstap. Bij elke stap dezelfde drie vragen:
+UITLEG stap 2 en VOORDOEN, hardop denken (0:17 tot 0:22). Eén nieuw idee: een algoritme in woorden uitvoeren. Eén klik per denkstap. Bij elke stap dezelfde drie vragen:
 "Hoeveel moet er nog terug?" "Welke munt heb ik in mijn hand?" "Past hij?"
 Vanaf klik 4 zegt de klas de vragen mee en voorspelt het antwoord voor ik klik. Waarop de klas let: de munt in mijn hand en of hij past. Na klik 8 verklaart een leerling waarom 20 twee keer wordt gegeven.
 Klik 7: na een munt die paste, probeer ik dezelfde munt nog een keer. Daarom kan 20 twee keer.
@@ -190,7 +190,7 @@ clicks: 1
 <Keuze :opties="['50, 20, 5', '50, 10, 10, 5', '20, 20, 20, 10, 5', '50, 25']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25). Doel 2. Sporen in het hoofd, wisbordjes tegelijk omhoog.
+CONTROLE 2 (0:22 tot 0:24). Doel 2. Sporen in het hoofd, wisbordjes tegelijk omhoog.
 Goed is A: 2 euro en 1 euro passen niet, 50 past (nog 25), 50 past niet, 20 past (nog 5), 20 en 10 passen niet, 5 past.
 Wie B kiest, pakt na 50 meteen de volgende munt. Wie C kiest, begint niet bij de grootste. Wie D kiest, verzint een munt die er niet is.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 2 tot en met 4, met de drie vragen.
@@ -213,7 +213,7 @@ Schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:25 tot 0:28). De tabel heeft de kolommen van het voordoen: nog terug, munt in de hand, past hij?, gegeven. Regel 1 en 2 vul ik op het bord in, de klas zegt voor. Regel 3 en 4 in tweetallen, de rest alleen.
+BEGELEIDE INOEFENING en CONTROLE 3 (0:24 tot 0:27). De tabel heeft de kolommen van het voordoen: nog terug, munt in de hand, past hij?, gegeven. Regel 1 en 2 vul ik op het bord in, de klas zegt voor. Regel 3 en 4 in tweetallen, de rest alleen.
 Klik: de uitvoer op het wisbordje. Goed: 100, 50, 20, 20.
 Wie 100, 50, 20, 10 schrijft, probeert 20 maar één keer. Wie 200 heeft, vergelijkt niet of de munt past.
 Heeft minder dan 80% het goed, dan maken we de tabel samen af en kort ik het zelfstandig werken in.
@@ -230,11 +230,28 @@ Welke eis ontbreekt? Schrijf een bedrag op waarbij het misgaat.
 <Keuze :opties="['Elke stap is precies', 'Het werkt voor elke invoer', 'Het stopt altijd', 'Er ontbreekt niets']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:30). Doel 1. Letter en bedrag op het wisbordje.
+CONTROLE 4 (0:27 tot 0:29). Doel 1. Letter en bedrag op het wisbordje.
 Goed is B, met elk bedrag dat niet 85 is (bijvoorbeeld 140: het plan geeft 85).
 Wie A kiest, vindt het vaag. Het is juist heel precies, alleen voor één bedrag.
 Wie C kiest: het stopt wel, na vier munten. Wie D kiest, test alleen met 85.
 Heeft minder dan 80% het goed, dan voer ik Sams plan op het bord uit voor 140.
+-->
+
+---
+clicks: 8
+---
+
+# Eén algoritme, drie schrijfwijzen
+
+<DrieVormen :bedrag="60" />
+
+<!--
+UITLEG stap 3a (0:29 tot 0:31). Eén nieuw idee: je kunt hetzelfde algoritme op meer manieren opschrijven, en pseudocode en een flowchart zijn er twee van. Eerst voorspellen: "Dit is het algoritme van het wisselgeld. Wat denk je dat de middelste kolom is?" Een leerling zegt het in eigen woorden.
+Klik 0: ik wijs de drie kolommen aan. Stappenplan: kennen ze. Pseudocode: "bijna Python, maar zonder regels die je moet onthouden. Een mens leest het, geen computer." De pijl ← is "wordt": `i ← 0` is "i wordt 0". ZOLANG, ALS en ANDERS staan in hoofdletters zodat je ze ziet. Flowchart: "een tekening met vaste vormen" (ISO 5807): afgerond is begin of einde, scheef is invoer of uitvoer, een vierkant is een opdracht en een ruit is een vraag met ja en nee.
+Klik 1 tot en met 8: bij elke klik voert het algoritme één stap uit, voor 60 cent, en die stap licht in alle drie de vormen tegelijk op. Ik vraag steeds: "Welke regel in het midden en welke vorm rechts hoort bij de gele stap?" De klas wijst aan voor ik klik.
+Klik 1: stap 1, de grootste munt: `i ← 0` en het eerste vierkant. Klik 2 en 3: 2 euro en 1 euro passen niet (stap 4, `i ← i + 1`). Klik 4: 50 cent past (stap 3): de ruit "munten[i] ≤ bedrag?" gaat naar ja, het vierkant eronder geeft de munt. Klik 8: de ruit "bedrag > 0?" geeft nee, de pijl gaat naar de uitvoer. Dat is stap 2 van het stappenplan.
+Verbinding: de pijl die in de flowchart terug omhoog gaat, is de herhaling. In de pseudocode is dat ZOLANG, in het stappenplan "zolang er nog iets terug moet", in Python `while`.
+Ik zeg erbij dat een flowchart bij een groot programma al snel een kluwen wordt; daarom schrijven programmeurs meestal pseudocode of meteen code.
 -->
 
 ---
@@ -258,11 +275,11 @@ def wisselgeld(bedrag):
 ```
 
 <!--
-UITLEG stap 3 (0:30 tot 0:34). Eén nieuw idee: een programma is een algoritme in een programmeertaal. Bij elke klik vraag ik: "Welke stap in woorden is dit?"
+UITLEG stap 3b (0:31 tot 0:34). Eén nieuw idee: een programma is een algoritme in een programmeertaal. Bij elke klik vraag ik: "Welke stap in woorden is dit?"
 Klik 1, regel 2 en 4: stap 1. "De munten staan in een lijst, van groot naar klein. Index 0 is de grootste."
 Klik 2, regel 5: stap 2, de stopvoorwaarde. Klik 3, regel 6 tot en met 8: stap 3. Klik 4, regel 9 en 10: stap 4. "De volgende munt is de volgende index."
 Klik 5, regel 11: de uitvoer.
-"Het algoritme is het idee. Het programma is één manier om het op te schrijven."
+"Het algoritme is het idee. Het programma is één manier om het op te schrijven." Ik laat de pseudocode van de vorige slide naast deze code denken: `ZOLANG` wordt `while`, `ALS` wordt `if`, `ANDERS` wordt `else` en de pijl ← wordt `=`. Vooral de woorden veranderen; het algoritme blijft hetzelfde.
 -->
 
 ---
@@ -303,7 +320,7 @@ def wisselgeld(bedrag):
 </style>
 
 <!--
-CONTROLE 5 (0:34 tot 0:36). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:34 tot 0:36). Doel 3. Wisbordjes, tegelijk omhoog. Daarna dezelfde vraag voor de pseudocode en de flowchart, mondeling: "En welke regel van de pseudocode? En welke vorm in de flowchart?" Goed: `i ← i + 1` en het vierkant naast de ruit, op de nee-tak. Een leerling wijst het aan op de vorige slide (klik 0).
 Goed is D: i = i + 1, de volgende index in de lijst.
 Wie A kiest, wijst stap 1 aan (i = 0, de grootste munt). Wie B kiest, de vraag of hij past. Wie C kiest, het aftrekken.
 Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien en zegt de klas bij elke groep regels de stap.

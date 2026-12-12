@@ -36,7 +36,7 @@ print(leerling["cijfers"][1]["cijfer"])
 VOORKENNIS (0:00 tot 0:02). Ophalen uit C5.6 (JSON: dingen in dingen) en D1.17 (lijst van dictionaries).
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: index 1 is het tweede cijfer, en daarvan pak je de sleutel "cijfer". Wie D kiest, pakt de sleutel "vak" in plaats van "cijfer". Wie A kiest, telt vanaf 1 in plaats van vanaf 0.
-Tweede vraag mondeling, uit B2.4: "Hoe schrijf je een graaf op als dictionary van lijsten? Wat staat er achter de sleutel van een knoop?" De buren van die knoop. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij de graaf.
+Tweede vraag mondeling, uit B1.9: "Wat is in een graaf een knoop en wat is een kant?" Een knoop is een punt, een kant is een lijn tussen twee knopen. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij de graaf.
 Heeft minder dan 80% het goed, dan loop ik de uitdrukking op het bord in stukken na: eerst cijfers, dan [1], dan cijfer.
 Ik zeg: "Dit soort gegevens, een ding met dingen erin, past niet netjes in een tabel. Daar gaan we mee spelen."
 -->
@@ -218,7 +218,7 @@ clicks: 4
 
 <!--
 UITLEG stap 3 (0:21 tot 0:26). De klas voorspelt eerst, vóór de eerste klik: "Welke boeken lazen de vrienden van Sam, die Sam zelf niet las? Hoeveel stappen langs lijnen heb je nodig?" Ze schrijven een getal op het wisbordje.
-Dit is de graaf uit B1.9 en B2.4, met twee soorten knopen: lezers en boeken. Een lijn is hier ook een gegeven: "is bevriend met" en "las".
+Dit is een graaf zoals in B1.9, met twee soorten knopen: lezers en boeken. Een lijn is hier ook een gegeven: "is bevriend met" en "las".
 Klik 1: "Ik begin bij Sam."
 Klik 2: "Eerste stap: langs de vriendenlijnen. Noor en Daan."
 Klik 3: "Tweede stap: langs de leeslijnen. Wat lazen Noor en Daan? Code en koffie, Sterrenkijken, Het stille meer."
@@ -242,7 +242,7 @@ for vriend in vrienden["Sam"]:
 ```
 
 <!--
-UITLEG stap 3, vervolg (0:26 tot 0:29). Een graaf als dictionary van lijsten kennen ze uit B2.4. Nu zijn het er twee: één voor de vriendenlijnen, één voor de leeslijnen.
+UITLEG stap 3, vervolg (0:26 tot 0:29). Een graaf als dictionary van lijsten is nieuw: bij elke knoop staat de lijst met zijn buren. Zo ziet Python de tekening. Hier zijn het er twee: één voor de vriendenlijnen, één voor de leeslijnen.
 Klik 1: "Per persoon de lijst met buren. Voor boeken hebben we een tweede dictionary: per persoon de boeken die hij las."
 Klik 2: "Eerste stap, langs de vriendenlijnen: een lus over de vrienden van Sam."
 Klik 3: "Tweede stap, langs de leeslijnen: een lus over de boeken van die vriend."
@@ -287,14 +287,14 @@ Drie stappen: drie keer koppelen.
 
 Volg lijnen zo lang als nodig.
 
-Zoek tot je er bent, zoals breedte eerst in B2.4.
+Zoek ronde voor ronde tot je er bent.
 
 </div>
 </div>
 
 <!--
 UITLEG stap 4 (0:30 tot 0:32). Eén idee: bij een graaf draait het om de verbindingen, en het aantal stappen hoeft niet vooraf vast te liggen.
-In gewone SQL uit C5 schrijf je elke stap als een JOIN erbij. "Hoeveel stappen is Sam van Lotte?" kun je zo niet opschrijven, want je weet het aantal JOINs vooraf niet. Een graaf met een wachtrij (breedte eerst, B2.4) loopt gewoon door tot hij er is.
+In gewone SQL uit C5 schrijf je elke stap als een JOIN erbij. "Hoeveel stappen is Sam van Lotte?" kun je zo niet opschrijven, want je weet het aantal JOINs vooraf niet. Een graaf waarin je ronde voor ronde de buren bekijkt, loopt gewoon door tot hij er is.
 SQL heeft ook een recursieve vorm (WITH RECURSIVE). Dat is hier te veel. Ik zeg alleen dat het kan, maar dat het veel omslachtiger is. Tabellen zijn niet slecht: ze zijn goed in andere dingen. Dat is H2.2.
 Verbinding: ik zet de lijnen van de graaf tegenover de JOINs uit C5.4.
 Alle leerlingen hebben nu drie vormen gezien. Ik zeg nog niet welke de beste is.

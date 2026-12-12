@@ -12,7 +12,7 @@ layout: cover
 Twee manieren om namen te bewaren
 
 <!--
-Les B2.1. Vorige les: efficiëntie, stappen tellen (B1.7) en de lijst uit D1.13. Volgende les: stapel en wachtrij (B2.2).
+Les B2.1. Vorige les: efficiëntie, stappen tellen (B1.7) en de lijst uit D1.13. Volgende les: tupels en records (B2.2).
 Klaarleggen: wisbordjes en stiften, werkblad B2.1 (één per leerling), exit-tickets.
 -->
 
@@ -44,11 +44,11 @@ Tweede ophaalvraag, mondeling, uit B1.7 (een eerdere unit): "Lineair zoeken kost
 - Gegevens bewaren kan op veel manieren
 - Elke manier past bij andere taken
 - Je vergelijkt ze door stappen te tellen
-- Eerst rij en keten, dan stapel, boom, graaf
+- Eerst rij en keten, dan tupel, record, boom
 
 <!--
 OVERZICHT van de unit (0:02 tot 0:03, binnen de drie minuten van de opening). B2.1 is de eerste les van de unit, dus ik zeg in één minuut wat de unit oplevert en hoe de lessen samenhangen.
-Ik zeg: "In deze unit bewaren we gegevens op verschillende manieren. Elke manier past bij andere taken. Dat vergelijken we door stappen te tellen, zoals in B1.7. Vandaag rij en keten; daarna stapel en wachtrij, bomen en grafen."
+Ik zeg: "In deze unit bewaren we gegevens op verschillende manieren. Elke manier past bij andere taken. Dat vergelijken we door stappen te tellen, zoals in B1.7. Vandaag rij en keten; daarna tupels en records, en bomen."
 Ik verklap de ontdekking van vandaag niet: welke taak snel is bij welke manier, vinden ze zo zelf.
 -->
 
@@ -372,10 +372,10 @@ Na de les noteer ik per antwoord het percentage. Wie 2 bij de rij schrijft, past
 layout: end
 ---
 
-# Wie pakt het bovenste bord?
+# Hoe bewaar je één ding met eigenschappen?
 
-Volgende les: stapel en wachtrij
+Volgende les: tupels en records
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.2. Bij een rij en een keten kom je overal bij. Soms is dat te veel: een stapel borden pak je alleen van boven. Wat levert die beperking op?
+AFSLUITING (0:49 tot 0:50). Vooruitblik op B2.2. Een rij en een keten bewaren veel gelijke dingen achter elkaar. Maar hoe bewaar je één ding met meerdere eigenschappen, zoals een leerling met naam, klas en cijfer?
 -->

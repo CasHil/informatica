@@ -32,7 +32,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.1: de drie lagen. Iedereen schrijft e
 Goed is C: de chat-app is een programma dat jij zelf gebruikt.
 Wie B kiest, verwart de app met het besturingssysteem (E1.4): het besturingssysteem beheert, de app is een programma waar jij zelf mee werkt.
 Wie A kiest, denkt dat alles wat je ziet hardware is.
-Tweede vraag mondeling, uit C4.8: "Eén bit valt onderweg om. Hoe merkt de ontvanger dat met één extra bit?" Goed: hij telt de enen en komt op een oneven aantal (de pariteitsbit klopt niet). Wie zegt dat hij het zo ziet, heeft C4.8 vergeten: ik geef het antwoord en ga door. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Tweede vraag mondeling: "Je krijgt van een brief van vier bladzijden alleen de bladzijden 1, 2 en 4. Hoe merk je dat er één mist?" Goed: aan de nummers, bladzijde 3 ontbreekt. Dat idee komt vandaag terug. Zegt een leerling "dat zie je zo", dan vraag ik waaraan. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 Na de klik zeg ik: "Die app zit in de toepassingslaag. Maar de foto moet naar een telefoon aan de andere kant van de stad. Hoe komt die daar? Dat gaan jullie zelf uitzoeken."
 -->
 
@@ -224,7 +224,7 @@ Klik 1: toepassing. De app maakt het bericht. Klik 2: transport. Knipt in stukke
 De klas let op de klus per laag. Een leerling verklaart waarom de app de zin niet zelf knipt.
 Aan de ontvangstkant gaat het omgekeerd: van verbinding terug naar toepassing. Elke laag pakt zijn eigen buitenkant uit.
 Ik koppel dit aan E1.1: dit zijn de lagen van het netwerk, een andere indeling dan fysiek, logisch en toepassing. De app is de toepassingslaag van E1.1. Wifi en kabel zijn fysieke laag. Transport en internet zijn software in de logische laag.
-Ik laat het woord protocol en andere modellen met meer lagen nog weg.
+Ik laat het woord protocol nog weg. Andere modellen met meer lagen komen op de volgende slide.
 -->
 
 ---
@@ -242,6 +242,20 @@ Wie A kiest, denkt dat de app dat doet. De app maakt het bericht, meer niet.
 Wie C kiest, verwart nummers met adressen: internet zet Aan en Van erop, transport het stuknummer.
 Wie D kiest, denkt aan de kabel of wifi: verbinding brengt het naar de volgende buur, meer niet.
 Heeft minder dan 80% het goed, dan speel ik slide 13, klik 2, nog een keer af en vraag ik: "Wat staat er op de buitenkant van deze laag?"
+-->
+
+---
+clicks: 2
+---
+
+# Vier, vijf en zeven lagen
+
+<LagenModellen />
+
+<!--
+UITLEG stap 4 (0:29 tot 0:31). Eén nieuw idee: ons model met vier lagen is een vereenvoudiging. Het TCP/IP-model van het internet heeft vijf lagen en het OSI-model zeven. Het zijn dezelfde taken, anders verdeeld.
+Klik 0: "Dit zijn onze vier lagen." Klik 1: "TCP/IP heeft vijf lagen: de laag verbinding is in tweeën gesplitst. Datalink regelt de afspraken tussen twee buren, fysiek is de kabel of het radiosignaal zelf." Klik 2: "OSI heeft zeven lagen: de toepassing is in drieën gesplitst, en internet heet netwerk." Presentatie en sessie hoeven ze alleen te herkennen als namen.
+Vraag aan de klas (naamstokje): "In welke laag van TCP/IP zit het wifi-signaal?" (fysiek). Bewust niet: wat elke OSI-laag precies doet, protocollen per laag. Ik zeg erbij dat in dit blok vooral het idee telt: elke laag één klus.
 -->
 
 ---
@@ -295,7 +309,7 @@ Klaar? Havo opdracht 4, vwo 5.
 
 </div>
 
-<Timer :minuten="12" />
+<Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging.

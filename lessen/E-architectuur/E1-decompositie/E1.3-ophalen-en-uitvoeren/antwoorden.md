@@ -64,6 +64,14 @@ Veelgemaakte fouten: bij stap 3 teller 3 invullen onder "na uitvoeren" (de spron
 
 Python 3.11 of nieuwer is voor dit programma niet nodig; elke Python 3 werkt.
 
+## Opdracht 7
+
+**a.** (R) De besturing (haalt de opdracht op en bepaalt wat er gebeurt) en de rekeneenheid (rekent, bijvoorbeeld tellen en aftrekken).
+
+**b.** (R) Allebei in het werkgeheugen, in dezelfde rij cellen. Handig: een ander programma laden is alleen andere inhoud in het geheugen zetten, de machine zelf blijft hetzelfde. Dit is de Von Neumann-architectuur.
+
+**c.** (I) Opdrachten en gegevens reizen over dezelfde weg. De processor kan niet tegelijk een opdracht ophalen en een getal lezen, dus hij wacht soms op het geheugen. Dat knelpunt heet de Von Neumann-bottleneck.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Ophalen, decoderen, uitvoeren. De teller wijst naar de cel met de volgende opdracht en gaat bij het ophalen één verder. Veelgemaakte fouten: de stappen in een andere volgorde, of "de teller telt de uitkomst".

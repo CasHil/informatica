@@ -8,13 +8,13 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B2.2 Stapel en wachtrij |
-| **Volgende les** | B2.4 Grafen |
+| **Vorige les** | B2.2 Tupels en records |
+| **Volgende les** | B2.4 De juiste datastructuur kiezen |
 | **Voorkennis** | binair zoeken met laag, hoog en midden, en dat het hoogstens ⌊log₂ n⌋ + 1 vergelijkingen kost (havo: door te halveren en te tellen; B1.3); de keten met knopen, wijzers en kop, `None` als einde, en de telregels van B2.1: een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap, een element opschuiven is 1 stap; een dictionary met drie sleutels en opzoeken met `["sleutel"]` (D1.16, D1.17); een `while`-lus met een voorwaarde (D1.7); `None` als "niets" (D1.11). Nieuw en in één zin uitgelegd op slide 11: de schrijfwijze `is not None`. Vwo, opdracht 6c: `not` (D1.6) en twee namen voor dezelfde dictionary (D1.13, vwo-opdracht 5). Vwo, opdracht 7: recursie (D1.28) |
 
-**Aansluiting op B2.1 en B2.2.** B2.1 gaf de woorden knoop, wijzer en kop, en liet zien dat een rij bij invoegen opschuift (n opschuiven en één neerzetten). B2.2 eindigde met de vraag "wat als elke knoop twee volgende heeft?"; de ontdekking van deze les begint bij binair zoeken, en de brug op slide 2 en slide 5 pakt die vraag op.
+**Aansluiting op B2.1.** B2.1 gaf de woorden knoop, wijzer en kop, en liet zien dat een rij bij invoegen opschuift (n opschuiven en één neerzetten). De ontdekking van deze les begint bij binair zoeken: wat als een keten twee wijzers per knoop had? De brug op slide 2 en slide 5 pakt die vraag op. B2.2 (tupels en records) is niet nodig om deze les te volgen.
 
-**Aansluiting op B2.4.** B2.4 (grafen) neemt aan dat deze les de woorden knoop en kant voor een boom gebruikte. Dat gebeurt op slide 7. De vooruitblik op slide 20 belooft alleen dat een boom precies één route per knoop heeft en dat een graaf er meer kan hebben; B2.4 heeft zelf zijn ontdekking.
+**Aansluiting op B2.4.** B2.4 vergelijkt rij, lijst, tupel, record en boom. De vooruitblik op slide 20 belooft alleen dat dat vergelijken de volgende les gebeurt; B2.4 heeft zelf zijn ontdekking.
 
 **Wat deze les niet doet.** Geen verwijderen uit een boom, geen boom in balans houden (AVL- of rood-zwartbomen), geen doorlopen van een boom (voororde, inorde), geen bomen met meer dan twee kinderen (mappen op een computer worden in één zin genoemd), geen O-notatie. Invoegen in code is alleen voor vwo (opdracht 6c). Geen klassen: een knoop is een dictionary, zodat havo de code kan lezen. Recursie (`diepte`) is alleen een extra voor vwo (opdracht 7).
 
@@ -72,7 +72,7 @@ Loopt de les uit: sla slide 11 (de code) over; de leerlingen lezen `zoek` dan in
 - Wie C (8) kiest, rondt 15 gedeeld door 2 naar boven af.
 - Wie D (15) kiest, denkt aan lineair zoeken.
 - Mondeling, uit D1.16 (een eerdere unit): `knoop = {"waarde": 14, "links": None}`. "Wat geeft `knoop["waarde"]`? En `knoop["links"]`?" Veertien en `None`. Ik kies een leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Wie dit niet weet, haakt straks af bij slide 11; ik loop die code dan extra langzaam na.
-- Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." De vorige les eindigde met "wat als elke knoop twee volgende heeft?". Dat plaatje maken we vandaag.
+- Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." Dat plaatje maken we vandaag.
 
 ## Uitleg in kleine stappen
 
@@ -196,9 +196,9 @@ Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij mome
 2. Voeg daarna 4 in. Waar komt 4, en hoeveel stappen kost dat? (doel 2; antwoord: rechts van 3; 3 stappen: 5 en 3 bekijken, één knoop maken)
 3. 1 tot 6 op volgorde ingevoegd: hoeveel knopen voor 6? (doel 3; antwoord: 6; de boom is scheef, een keten)
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: rechts van 3 en 3 stappen … %, anders … %. Vraag 3: 6 … %, 3 … % (de leerling denkt dat een boom altijd snel is), anders … %. Is minder dan 80% goed bij vraag 3, dan toon ik aan het begin van B2.4 slide 14 van deze les (1 tot 5 op volgorde) en laat ik de klas het aantal knopen voor 5 nog een keer zeggen, voordat B2.4 begint.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: rechts van 3 en 3 stappen … %, anders … %. Vraag 3: 6 … %, 3 … % (de leerling denkt dat een boom altijd snel is), anders … %. Is minder dan 80% goed bij vraag 3, dan toon ik aan het begin van de volgende les slide 14 van deze les (1 tot 5 op volgorde) en laat ik de klas het aantal knopen voor 5 nog een keer zeggen.
 
-Slide 20 is de vooruitblik: in een boom is er van de wortel naar elke knoop precies één route. Wat als je knopen op meer dan één manier kunt bereiken, zoals vrienden in een vriendengroep? Dat is een graaf (B2.4).
+Slide 20 is de vooruitblik: in een boom is er van de wortel naar elke knoop precies één route. We kennen nu een rij, een keten, een tupel, een record en een boom. Welke kies je voor welke taak? Dat is B2.4.
 
 ## Differentiatie havo/vwo
 
@@ -231,7 +231,7 @@ Slide 20 is de vooruitblik: in een boom is er van de wortel naar elke knoop prec
 - Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket. Doel: wisbordjes bij elk controlemoment (doel 1, 2 en 3); kladpapier om op slide 3 zelf de routes te tekenen (doel 1).
 - Computers met Python zijn in de les niet nodig; thuis voor het testen van 6c en voor opdracht 7 (dient doel 2: invoegen in code controleren). Er komt geen foutmelding in de les voor.
 - De code op slide 11 past zonder verkleinen op de slide (11 regels).
-- Het woord kring valt één keer, bij slide 5: een boom heeft geen kringen. B2.4 bouwt daarop.
+- Het woord kring valt één keer, bij slide 5: een boom heeft geen kringen.
 - Slide 4, 7, 9, 12 en 14 zijn animaties waarvan de stand alleen van het kliknummer afhangt: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. Het pad dat oplicht (met een kleine vertraging per knoop) is alleen versiering van die ene stand.
 - De getallen op slide 16 zijn nageteld met code die de stappen telt: een boom in balans met 1023 knopen heeft tien niveaus (1 + 2 + 4 + … + 512 = 1023), en binair zoeken in 1023 getallen kost hoogstens ⌊log₂ 1023⌋ + 1 = 10 vergelijkingen (B1.3). Invoegen in de gesorteerde lijst is in het ergste geval 10 (plek zoeken) + 1023 (opschuiven) + 1 (neerzetten) = 1034. Wie het zoeken vergeet, komt op 1024; het beeld verandert daar niet door.
 - "Willekeurige volgorde" (opdracht 5b): een zoekboom van 1000 getallen in willekeurige volgorde wordt in de praktijk ruim 20 niveaus diep (uitgeprobeerd met 200 bomen: 18 tot 29, gemiddeld 22), dus ongeveer twee keer zo diep als een boom in balans, en lang niet 1000.

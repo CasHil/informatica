@@ -46,7 +46,7 @@ Opmerking voor de docent: de rij en de keten zijn elkaars spiegelbeeld. Wat de e
 
 **b.** (I) De keten. Een nieuwe regel voorin kost 2 stappen, in een rij 100 001 stappen (100 000 verplaatsen en één neerzetten), elke seconde opnieuw. De tien bovenste regels lezen kost bij een keten 10 stappen, bij een rij ook 10 (10 keer 1).
 
-Een goed antwoord mag ook zijn: "een rij met de nieuwste regel achteraan". Dan kost invoegen 1 stap en lees je de laatste tien. Dat is geen keten, maar een slimme manier om de rij te gebruiken. Complimenteer de leerling hiermee en zeg dat dit in B2.2 terugkomt: de stapel op een lijst zet het nieuwste ook achteraan. Een antwoord "rij" zonder die slimmigheid is fout: dan kost elke regel 100 001 stappen.
+Een goed antwoord mag ook zijn: "een rij met de nieuwste regel achteraan". Dan kost invoegen 1 stap en lees je de laatste tien. Dat is geen keten, maar een slimme manier om de rij te gebruiken. Complimenteer de leerling hiermee. Een antwoord "rij" zonder die slimmigheid is fout: dan kost elke regel 100 001 stappen.
 
 **c.** (I) Geen groot verschil, dus kies de rij. Midden invoegen in een rij van 8 kost hoogstens 8 stappen. In een keten moet je eerst zoeken (maximaal 8 knopen) en daarna twee wijzers aanpassen: hoogstens 10. Omdat niemand ooit op nummer opvraagt, heeft de keten ook geen voordeel. De rij is eenvoudiger (elegant): minder om fout te doen, geen volgorde van wijzers om te onthouden.
 

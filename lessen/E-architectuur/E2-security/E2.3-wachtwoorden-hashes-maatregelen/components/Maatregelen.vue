@@ -15,7 +15,7 @@ const kaarten = [
   { naam: 'Tweede stap bij het inloggen', tegen: 'een geraden of gelekt wachtwoord', laag: 0, n: 0 },
   { naam: 'Updates', tegen: 'misbruik van een fout in een programma', laag: 0, n: 1 },
   { naam: 'Firewall', tegen: 'ongewenste pakketjes en nepverkeer', laag: 1, n: 0 },
-  { naam: 'Back-up', tegen: 'verlies, brand of een virus', laag: 2, n: 0 },
+  { naam: 'Back-up', tegen: 'verlies, een schijfcrash of een virus', laag: 2, n: 0 },
 ]
 const lagen = ['toepassingslaag', 'logische laag', 'fysieke laag']
 const RIJ = 104

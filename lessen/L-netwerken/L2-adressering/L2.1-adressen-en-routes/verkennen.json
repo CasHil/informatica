@@ -195,49 +195,5 @@
       }
     ],
     "kern": "Het netmasker bepaalt welk deel van een adres het netwerk is: een adres EN het masker geeft het netwerkadres. Hebben twee adressen hetzelfde netwerkadres, dan zitten ze in hetzelfde netwerk."
-  },
-  {
-    "component": "NatTabel",
-    "slug": "nat",
-    "titel": "NAT, één adres voor het hele huis",
-    "intro": "Thuis hebben je telefoon, laptop en tv elk een eigen adres dat met 192.168 begint. Zulke adressen zijn alleen voor binnen het huis: miljoenen huizen gebruiken dezelfde. Naar buiten heeft het hele huis maar één openbaar adres, dat van de router. **NAT** (netwerkadresvertaling) is de truc waarmee de router toch weet voor welk apparaat een antwoord is: hij schrijft de afzender van elke vraag om en onthoudt dat in een tabel. Klik op **Volgende** en volg de vragen naar buiten en de antwoorden terug.",
-    "begrippen": [
-      {
-        "term": "Thuisadres (privé-adres)",
-        "uitleg": "Een adres dat begint met 192.168 (of 10, of 172.16 tot 172.31). Iedereen mag ze binnen zijn eigen netwerk gebruiken, dus op het internet zijn ze niet uniek en worden ze niet doorgestuurd."
-      },
-      {
-        "term": "Openbaar adres",
-        "uitleg": "Het adres waaronder je netwerk op het internet bekend is. Dat is er één per aansluiting, en het hoort bij je router."
-      },
-      {
-        "term": "Poort",
-        "uitleg": "Een nummer achter een adres, bijvoorbeeld :443. Een adres wijst een apparaat aan, de poort een gesprek of programma op dat apparaat."
-      },
-      {
-        "term": "Router",
-        "uitleg": "Het apparaat dat je thuisnetwerk met het internet verbindt en pakketjes doorstuurt."
-      }
-    ],
-    "stappen": 10,
-    "opdrachten": [
-      {
-        "vraag": "Telefoon en laptop vragen allebei iets aan dezelfde server. Welk afzenderadres ziet de server, en waarin verschillen de twee vragen?",
-        "antwoord": "Allebei 203.0.113.7. Ze verschillen alleen in de poort: 40001 voor de telefoon en 40002 voor de laptop."
-      },
-      {
-        "vraag": "Een antwoord komt aan bij 203.0.113.7, poort 40003. Voor welk apparaat is het?",
-        "antwoord": "Voor de tv. De tabel zegt bij 40003: Tv, thuisadres 192.168.1.22 poort 53000. De router zet dat als bestemming en stuurt het door."
-      },
-      {
-        "vraag": "Wat gebeurt er met een pakketje van buiten voor poort 40009, en waarom?",
-        "antwoord": "De router vindt poort 40009 niet in zijn tabel, want niemand binnen heeft erom gevraagd, en gooit het pakketje weg."
-      },
-      {
-        "vraag": "Waarom kan niemand van buiten zomaar de laptop bereiken, terwijl de laptop wel zelf websites kan openen?",
-        "antwoord": "Een regel in de tabel ontstaat alleen als een apparaat binnen zelf een vraag naar buiten stuurt. Van buiten komt dus alleen binnen wat een antwoord is op een vraag van binnen."
-      }
-    ],
-    "kern": "Met NAT delen alle apparaten in huis één openbaar adres. De router houdt in een tabel bij welke openbare poort bij welk apparaat hoort, en zet bij een antwoord het thuisadres terug."
   }
 ]

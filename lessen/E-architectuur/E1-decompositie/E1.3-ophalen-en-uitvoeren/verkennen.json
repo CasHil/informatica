@@ -48,5 +48,45 @@
         "uitleg": "Eén vakje van het geheugen. Het nummer onder het vakje is het adres van de cel."
       }
     ]
+  },
+  {
+    "component": "VonNeumann",
+    "slug": "von-neumann-architectuur",
+    "stappen": 5,
+    "titel": "Von Neumann-architectuur",
+    "intro": "Bijna elke computer, van een telefoon tot een supercomputer, is op dezelfde manier gebouwd. Er is een **processor** die rekent en bepaalt wat er gebeurt, een **werkgeheugen**, **invoer** (zoals een toetsenbord) en **uitvoer** (zoals een scherm). Een **bus** verbindt alles. Het bijzondere is dat het programma en de gegevens in hetzelfde geheugen staan. Klik op **Volgende** en lees onder het plaatje wat er per stap gebeurt.",
+    "begrippen": [
+      {
+        "term": "Bus",
+        "uitleg": "De verbinding waar gegevens overheen gaan tussen de onderdelen van de computer. Er gaat steeds één bericht tegelijk over."
+      },
+      {
+        "term": "Besturing",
+        "uitleg": "Het deel van de processor dat de volgende opdracht ophaalt en bepaalt wat er daarna gebeurt."
+      },
+      {
+        "term": "Rekeneenheid",
+        "uitleg": "Het deel van de processor dat rekent, bijvoorbeeld getallen optellen of vergelijken."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Kijk bij stap 1 naar het geheugen. Welke cellen zijn opdrachten en welke gegevens? Hoe kan de computer dat zien?",
+        "antwoord": "De eerste drie cellen (LAAD 4, TEL 5, STOP) zijn opdrachten, de rest gegevens. In het geheugen zelf is er geen verschil: alles is een rij bits. De processor behandelt een cel als opdracht omdat hij die ophaalt, en als gegeven als hij er mee rekent."
+      },
+      {
+        "vraag": "Klik naar stap 2 en 3. Via welk onderdeel gaan de opdracht en het getal naar de processor?",
+        "antwoord": "Allebei via dezelfde bus. De opdracht gaat naar de besturing, het getal naar de rekeneenheid."
+      },
+      {
+        "vraag": "Het programma doet LAAD 4 en TEL 5. Welk getal komt er uit, met de cellen die je ziet?",
+        "antwoord": "7 + 5 = 12. LAAD 4 zet de 7 uit cel 4 in het rekenvak, TEL 5 telt de 5 uit cel 5 erbij."
+      },
+      {
+        "vraag": "Klik naar de laatste stap. Waarom moet de processor soms wachten?",
+        "antwoord": "Opdrachten en gegevens gaan over één bus, en er past maar één bericht tegelijk op. Dat knelpunt heet de Von Neumann-bottleneck."
+      }
+    ],
+    "kern": "In de Von Neumann-architectuur staan programma en gegevens in hetzelfde werkgeheugen en gaat alles over één bus. Dat maakt de computer flexibel, maar de bus kan een knelpunt worden."
   }
 ]

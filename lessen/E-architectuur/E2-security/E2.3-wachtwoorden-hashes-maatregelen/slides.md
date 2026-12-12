@@ -310,6 +310,42 @@ Heeft minder dan 80% het goed, dan doe ik slide 15, klik 2, nog eens en lees ik 
 -->
 
 ---
+clicks: 4
+---
+
+# Vier soorten maatregelen
+
+<Tijdlijn />
+
+<!--
+UITLEG stap 5 (0:32 tot 0:34). Eén nieuw idee: maatregelen zijn van vier soorten, naar het moment waarop ze werken. Ik laat het zien met één incident: een virus op een schoolcomputer, via een onbekende usb-stick.
+Klik 0: "Het virus komt binnen. De rode lijn is de schade." Klik 1: preventie, vooraf: updates installeren, geen onbekende usb-sticks gebruiken. Het doel is dat het niet gebeurt. Klik 2: detectie: de virusscanner slaat alarm. Detectie merkt het op, maar repareert niets. Klik 3: repressie: de computer van het netwerk halen. De schade loopt niet verder op. Klik 4: correctie: een back-up terugzetten. Nu is de schade weg.
+Vraag per klik (naamstokje): "Welke soort is dit, en waarom nu?" Koppel terug: updates en de tweede stap van de vorige slide zijn preventie; de back-up is correctie (de uitzondering van daarnet: hij dicht geen zwakke plek maar laat je herstellen); een firewall is meestal preventie, maar een firewall die alarm slaat is detectie.
+Bewust niet: inbraakdetectiesystemen, incidentenplannen, wie het wanneer doet.
+-->
+
+---
+clicks: 4
+---
+
+# Welke maatregel? Eerst de risico's wegen
+
+<Stagger :at="1">
+
+- Risicoanalyse: hoe groot is de kans, hoe groot de schade?
+- Pak eerst de grootste risico's aan
+- Wachtwoorddiscipline: elk account een eigen wachtwoord
+- Klik niet zomaar op links of usb-sticks
+
+</Stagger>
+
+<!--
+UITLEG stap 6 (0:34 tot 0:35). Eén minuut. Twee vakwoorden. Klik 1: een risicoanalyse zet bij elke bedreiging twee getallen of woorden: hoe groot is de kans en hoe groot is de schade. Een hoge kans met kleine schade (een spamfilter dat soms faalt) is minder erg dan een kleine kans met grote schade (water in de serverruimte). Zo kies je welke maatregel het eerst nodig is.
+Klik 2: pak eerst wat het grootste risico geeft. Klik 3: wachtwoorddiscipline: de afspraak dat iedereen zijn wachtwoorden goed beheert: een eigen en lang wachtwoord per account, dat je niet deelt en niet opschrijft waar iemand het ziet. Dat is preventie door gedrag. Klik 4: ook de mens is een zwakke plek: een phishingmail (E2.1) of een onbekende usb-stick werkt alleen als iemand erop klikt of hem insteekt.
+Vraag: "Welke is erger: kans 10% op een kapotte printer, of kans 1% op het verlies van alle cijfers?" Laat het ze beredeneren; er is geen goed antwoord, het gaat om afwegen.
+-->
+
+---
 layout: default
 class: cols-2-slide
 ---
@@ -338,7 +374,7 @@ Water in de serverruimte.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:32 tot 0:36). Werkblad opdracht 1. Vooraf: "Pak je ideeën van het huiswerk. Wie had het al?" Wie het huiswerk niet heeft, werkt mee vanaf dit scherm.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:35 tot 0:38). Werkblad opdracht 1. Vooraf: "Pak je ideeën van het huiswerk. Wie had het al?" Wie het huiswerk niet heeft, werkt mee vanaf dit scherm.
 Ik doe: "Meekijken op open wifi. Wat is de zwakke plek? De pakketjes onderweg: logische laag. Welke maatregel? Versleutelen, HTTPS (E2.2)." Ik schrijf maatregel en laag op het bord.
 Wij doen: "Een virus versleutelt alle bestanden." De klas zegt het antwoord en ik schrijf het op. Antwoord: updates (de fout in het besturingssysteem dichten die het virus gebruikte: logische laag, zoals in E2.1) en een back-up (een kopie op een andere plek: fysieke laag). Eén bedreiging, twee maatregelen in twee lagen. Dat zeg ik expliciet.
 Jij doet (CONTROLE 6): "Water in de serverruimte." De leerlingen schrijven twee woorden op het wisbordje, maatregel en laag, en houden het tegelijk omhoog. Antwoord: back-up op een andere plek, fysieke laag.
@@ -350,15 +386,15 @@ Heeft minder dan 80% het goed, dan doe ik nog een geval op het bord, bijvoorbeel
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 2, 3 en 4. Vwo: 3 en 4
+- Havo en vwo: 3 en 4
 - Alleen. Eerste twee minuten: geen hulp
 - Vast? Hulpkaart, je buur, dan ik
 - Klaar? Begin aan het huiswerk
 
-<Timer :minuten="10" />
+<Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 6 goed ging.
 Ik zeg de zes punten: wat (de route; een rekenmachine mag), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis, ook opdracht 5 met de computer) en klaar (begin aan het huiswerk 3e).
 Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2 (2 minuten), 3a tot en met 3c (4 minuten), 4 (3 minuten). Vwo: opdracht 3a tot en met 3d (5 minuten), 4 (4 minuten). Rekenmachine mag.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?". Geen computer nodig in de les.

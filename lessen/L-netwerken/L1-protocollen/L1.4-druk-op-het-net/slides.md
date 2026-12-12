@@ -33,7 +33,7 @@ Goed: B. De zender weet niet welk stuk kwijt is, dus hij stuurt alleen wat onbev
 Wie A kiest, denkt dat verlies het hele bericht ongeldig maakt.
 Wie C kiest, vindt een gat niet erg: een foto met een gat is kapot, het stuk is wel nodig.
 Wie D kiest, ziet de time-out niet als het moment om iets te doen.
-Tweede ophaalvraag, mondeling, uit B2.2: "Er staan drie pakketjes in een wachtrij: A, B en C, in die volgorde. Welk pakketje gaat er als eerste uit?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: A, de wachtrij werkt eerste erin, eerste eruit. Wie C zegt, denkt aan een stapel. Ik gebruik dit straks bij de rij in de router.
+Tweede ophaalvraag, mondeling, uit het dagelijks leven: "Er staan drie pakketjes in een wachtrij: A, B en C, in die volgorde. Welk pakketje gaat er als eerste uit?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: A, de wachtrij werkt eerste erin, eerste eruit. Wie C zegt, draait de volgorde om. Ik gebruik dit straks bij de rij in de router.
 Ik koppel door: "Zo'n herstel kost een stuk extra. Aan het eind van de vorige les vroegen we: wat als er heel veel kwijtraken, omdat het druk is? Dat gaan jullie zelf uitzoeken."
 Heeft minder dan 80% het goed, dan ga ik één minuut terug naar L1.3 slide 8, het herstel van één kwijt stuk.
 -->

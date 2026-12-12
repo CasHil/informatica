@@ -126,6 +126,14 @@ De uitvoer is `100101` en `True`. De rest komt steeds voor de bits die er al sta
 
 **b.** (T2) Met twee handen tot 1023 (10 bits).
 
+## Opdracht 8 (extra)
+
+**a.** (T2) 19 = 10 + 9 = X + IX = XIX. Je telt X (10) op en IX is 10 − 1 = 9: het kleinere teken I staat vóór het grotere X en wordt afgetrokken.
+
+**b.** (T3) Nee, een X is altijd 10, ook links of rechts. Alleen bij een kleiner teken vóór een groter teken (IX tegenover XI) telt de volgorde, en dan trek je af in plaats van op. In 14 en 41 verandert de waarde van de 1 wel met de plek: dat is het verschil tussen een stelsel met plekwaarden en een stelsel met vaste tekenwaarden.
+
+**c.** (T3) Bijvoorbeeld: met een plekstelsel heb je maar een paar soorten tekens nodig, bij binair twee, en dat past bij een schakelaar die aan of uit staat. Rekenen gaat met vaste regels per plek. Een Romeins stelsel heeft zeven soorten tekens, geen 0 en moeilijke rekenregels. Elk redelijk antwoord met twee van deze redenen is goed.
+
 ## Exit-ticket
 
 **1.** (T1) Doel 1. 10110 = 16 + 4 + 2 = 22. Veelgemaakte fouten: 3 (het aantal enen geteld) en 13 (van rechts naar links gelezen, 01101).

@@ -1,0 +1,128 @@
+[
+  {
+    "component": "Bemonster",
+    "slug": "samplen-van-geluid",
+    "titel": "Samplen van geluid",
+    "begrippen": [
+      { "term": "Geluidsgolf", "uitleg": "Geluid is lucht die heen en weer trilt. Als lijn getekend is dat een golf: de hoogte laat zien hoe sterk de trilling op dat moment is." },
+      { "term": "Sample", "uitleg": "Eén meting van de hoogte van de golf op één moment. Een computer bewaart geluid als een rij van zulke metingen." },
+      { "term": "Tijdstap", "uitleg": "Een vast stukje tijd op de horizontale as. Hier zijn er 16 tijdstappen, en je meet na elke 4, 2 of 1 stap." }
+    ],
+    "onderschriften": [
+      "De lichte lijn is de echte geluidsgolf, over 16 tijdstappen. De hoogte loopt van -4 tot 4. Een computer kan de hele golf niet bewaren. Hij meet daarom de hoogte op losse momenten. Er zijn nog geen metingen.",
+      "Elke 4 tijdstappen één meting: 5 metingen, afgerond op hele getallen (2, -2, 2, -2 en 2). De lijn door de punten is een zigzag die weinig op de golf lijkt.",
+      "Elke 2 tijdstappen één meting: 9 metingen. Nu zie je al een golf, maar met hoeken.",
+      "Elke tijdstap één meting: 17 metingen. De lijn volgt de echte golf bijna precies."
+    ],
+    "intro": "Een computer kan geen golf bewaren, alleen getallen. Daarom meet hij de hoogte van de geluidsgolf op losse momenten en bewaart hij die metingen, de samples. Je ziet een geluidsgolf als lichte lijn. Klik op **Volgende**: er komen steeds meer metingen (punten) en de computer verbindt ze met een lijn. Kijk hoe goed die lijn de golf volgt.",
+    "opdrachten": [
+      { "vraag": "Klik één keer. Hoeveel metingen zijn het, en lijkt de lijn op de golf?", "antwoord": "5 metingen. De lijn lijkt maar weinig op de golf: de toppen en dalen ontbreken." },
+      { "vraag": "Klik nog twee keer. Hoeveel metingen zijn het bij de laatste stap, en hoe vaak meet je dan?", "antwoord": "17 metingen, bij elke tijdstap één. De lijn volgt de golf nu bijna precies." },
+      { "vraag": "Wat gebeurt er met het aantal metingen als je twee keer zo vaak meet?", "antwoord": "Het aantal metingen verdubbelt ongeveer: van 5 naar 9 naar 17. Je weet dan meer van de golf, maar je bewaart ook meer getallen." }
+    ],
+    "kern": "Een computer meet een golf op losse momenten (samples). Hoe vaker je meet, hoe beter de lijn de echte golf volgt, maar hoe meer getallen je bewaart."
+  },
+  {
+    "component": "Bitdiepte",
+    "slug": "bitdiepte-van-geluid",
+    "titel": "Bitdiepte van geluid",
+    "begrippen": [
+      { "term": "Sample", "uitleg": "Eén meting van de hoogte van de geluidsgolf op één moment." },
+      { "term": "Bitdiepte", "uitleg": "Het aantal bits dat je voor elke meting gebruikt. Met n bits kun je een hoogte afronden op 2 tot de macht n niveaus." },
+      { "term": "Niveau", "uitleg": "Een van de vaste hoogtes (de horizontale lijnen) waarop een meting wordt afgerond. Er zijn geen waarden tussen twee niveaus." }
+    ],
+    "onderschriften": [
+      "De lichte lijn is de echte geluidsgolf, met hoogtes van -4 tot 4. Elke meting wordt afgerond op een vast aantal niveaus (horizontale lijnen). Hoeveel niveaus, hangt af van het aantal bits per meting. Nu is er nog niets afgerond.",
+      "1 bit per meting: 2 tot de macht 1 is 2 niveaus. Een meting is alleen hoog of laag, dus de trap springt tussen boven en onder.",
+      "2 bits per meting: 2 tot de macht 2 is 4 niveaus. De trap is grof, maar je ziet de golf al terug.",
+      "3 bits per meting: 2 tot de macht 3 is 8 niveaus. De treden worden kleiner.",
+      "4 bits per meting: 2 tot de macht 4 is 16 niveaus. De trap volgt de golf bijna."
+    ],
+    "intro": "Elke meting van een geluidsgolf is een getal, en dat getal moet in een aantal bits passen. Dat aantal bits heet de bitdiepte. Meer bits geven meer niveaus om de hoogte op af te ronden. De lichte lijn is de echte golf, de trap is wat de computer bewaart. Klik op **Volgende**: bij elke stap krijgt elke meting een bit extra.",
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel niveaus zijn er bij 1, 2, 3 en 4 bits? Controleer het met de stappen.", "antwoord": "2, 4, 8 en 16 niveaus: 2 tot de macht het aantal bits." },
+      { "vraag": "Kijk naar 1 bit. Hoe ziet de trap eruit, vergeleken met de golf?", "antwoord": "Met maar 2 niveaus springt de lijn alleen heen en weer tussen boven en onder. De vorm van de golf is bijna weg." },
+      { "vraag": "Kijk naar 4 bits. Wat is er veranderd?", "antwoord": "Met 16 niveaus volgt de trap de golf veel beter. Elke meting is nauwkeuriger afgerond." },
+      { "vraag": "Is bitdiepte hetzelfde als vaker meten?", "antwoord": "Nee. Vaker meten gaat over de tijd (horizontaal). Meer bits per meting gaat over de hoogte (verticaal): hoe fijn je afrondt." }
+    ],
+    "kern": "Met n bits per meting kun je een meting afronden op 2 tot de macht n niveaus. Meer bits geven een nauwkeurigere golf, maar ook meer data."
+  },
+  {
+    "component": "Geluidgrootte",
+    "dia": 11,
+    "slug": "grootte-van-geluid",
+    "titel": "Grootte van geluid",
+    "begrippen": [
+      { "term": "Sample", "uitleg": "Eén meting van de hoogte van een geluidsgolf op één moment. Geluid wordt bewaard als een lange rij samples." },
+      { "term": "Samples per seconde", "uitleg": "Hoe vaak je per seconde meet. Een cd gebruikt 44 100 samples per seconde." },
+      { "term": "Kanaal", "uitleg": "Een aparte rij samples. Mono heeft 1 kanaal. Stereo heeft er 2: één voor links en één voor rechts." },
+      { "term": "Bytes per sample", "uitleg": "Hoeveel bytes elke meting kost. Eén byte is acht bits, dus 2 bytes is 16 bits per sample." }
+    ],
+    "onderschriften": [
+      "Je rekent uit hoeveel bytes een minuut geluid van een cd is, zonder compressie. Je vermenigvuldigt vier getallen. Bij elke klik komt er een getal bij.",
+      "Eerst het aantal metingen per seconde: 44 100 samples per seconde.",
+      "Elke sample is 2 bytes (16 bits): 44 100 × 2 = 88 200 bytes per seconde.",
+      "Stereo heeft 2 kanalen: 88 200 × 2 = 176 400 bytes per seconde.",
+      "Een minuut is 60 seconden: 176 400 × 60 = 10 584 000 bytes, ongeveer 10,6 MB."
+    ],
+    "instellingen": {
+      "frequentie": { "label": "Samples per seconde", "uitleg": "Kies een waarde.", "opties": [8000, 22050, 44100, 48000] },
+      "bytes": { "label": "Bytes per sample", "uitleg": "Een getal van 1 tot en met 3.", "min": 1, "max": 3, "stap": 1 },
+      "kanalen": { "label": "Aantal kanalen", "uitleg": "1 is mono, 2 is stereo.", "opties": [1, 2] },
+      "seconden": { "label": "Duur in seconden", "uitleg": "Een getal van 1 tot en met 300.", "min": 1, "max": 300, "stap": 1 }
+    },
+    "intro": "Hoe groot is een geluidsbestand zonder compressie? Dat is samples per seconde, maal bytes per sample, maal het aantal kanalen, maal het aantal seconden. Hier reken je dat uit voor een minuut cd-geluid. Klik op **Volgende**: elke stap zet een getal erbij en laat het tussenresultaat zien. Daarna kun je de getallen zelf veranderen.",
+    "opdrachten": [
+      { "vraag": "Loop de vier stappen door met de standaardwaarden. Hoeveel bytes is één seconde, en hoeveel een hele minuut?", "antwoord": "Eén seconde: 44 100 × 2 × 2 = 176 400 bytes. Een minuut (× 60): 10 584 000 bytes, ongeveer 10,6 MB." },
+      { "vraag": "Zet het aantal kanalen op **1** (mono). Wat verandert er?", "antwoord": "Het bestand is de helft zo groot: 5 292 000 bytes, ongeveer 5,3 MB." },
+      { "vraag": "Zet de duur op **180** seconden (3 minuten) met stereo. Voorspel eerst het aantal MB.", "antwoord": "Ongeveer 31,8 MB: 176 400 × 180 = 31 752 000 bytes." },
+      { "vraag": "Zet de samples per seconde op **8000**, 1 byte per sample en 1 kanaal (60 seconden). Waarom is dit zo klein?", "antwoord": "Dat is 480 000 bytes, ongeveer 0,5 MB. Elke factor is klein, en je vermenigvuldigt ze." }
+    ],
+    "kern": "De grootte van ongecomprimeerd geluid is samples per seconde × bytes per sample × kanalen × seconden. Een minuut cd-geluid is al ruim 10 MB."
+  },
+  {
+    "component": "Alias",
+    "slug": "te-weinig-samples",
+    "titel": "Te weinig samples",
+    "begrippen": [
+      { "term": "Sample", "uitleg": "Eén meting van de hoogte van een geluidsgolf op één moment." },
+      { "term": "Frequentie", "uitleg": "Het aantal trillingen per seconde van een toon. Een toon van 8 trillingen per seconde heeft 8 golven in één seconde." },
+      { "term": "Samples per seconde", "uitleg": "Hoe vaak je per seconde meet. De lijn die de computer maakt, verbindt alleen die metingen." }
+    ],
+    "onderschriften": [
+      "De lichte lijn is een toon van 8 trillingen per seconde: 8 golven in één seconde. We gaan de toon met steeds minder metingen opslaan en kijken of de lijn nog 8 golven heeft.",
+      "32 samples per seconde: 4 metingen per golf. De lijn heeft 8 golven en klopt.",
+      "20 samples per seconde: 2,5 metingen per golf. De lijn heeft nog 8 golven, maar de vorm is ruw en onregelmatig.",
+      "12 samples per seconde: minder dan twee metingen per golf. De lijn lijkt maar 4 golven te hebben. Dat is een tragere toon die er niet was.",
+      "10 samples per seconde: de lijn lijkt maar 2 golven te hebben. Weer een trager geluid dat er niet was."
+    ],
+    "intro": "Een computer meet geluid op losse momenten. Meet hij te weinig, dan verzint hij een geluid dat er niet was. Je ziet een toon van 8 trillingen per seconde, met 8 golven in beeld. Klik op **Volgende**: de toon wordt steeds minder vaak gemeten, en de lijn door de metingen laat zien wat de computer bewaart. Telt de lijn dan nog 8 golven?",
+    "opdrachten": [
+      { "vraag": "Klik naar 32 samples per seconde. Hoeveel golven zie je, en klopt het?", "antwoord": "8 golven, en het klopt: je meet vier keer per golf." },
+      { "vraag": "Klik naar 20 samples per seconde. Wat is er veranderd?", "antwoord": "Je ziet nog steeds 8 golven, maar de vorm is ruw. Er zijn maar 2,5 metingen per golf." },
+      { "vraag": "Klik naar 12 en daarna naar 10 samples per seconde. Hoeveel golven zie je nu?", "antwoord": "Bij 12 zie je 4 golven, bij 10 zie je 2 golven. Dat is een tragere toon die er niet was." },
+      { "vraag": "Wat is de regel voor hoe vaak je minstens moet meten?", "antwoord": "Meer dan twee keer de hoogste frequentie. Hier is dat meer dan 2 × 8 = 16 samples per seconde. Bij 12 en 10 meet je te weinig." }
+    ],
+    "kern": "Meet je te weinig, dan verzin je een geluid dat er niet was. Je moet meer dan twee keer zo vaak meten als de hoogste frequentie in het geluid."
+  },
+  {
+    "component": "NotenGolf",
+    "dia": 16,
+    "slug": "notenschrift-en-opname",
+    "titel": "Notenschrift en opname",
+    "begrippen": [
+      { "term": "Notenschrift", "uitleg": "Een manier om muziek op te schrijven: noten op een balk. Per noot staat hoe hoog hij klinkt en hoe lang hij duurt. Het geluid zelf staat er niet in." },
+      { "term": "Sample", "uitleg": "Eén meting van de hoogte van een geluidsgolf op één moment. Een opname is een lange rij samples." },
+      { "term": "Golf", "uitleg": "Geluid is lucht die heen en weer trilt. Getekend als een lijn gaat die op en neer. Hoe sneller de trilling, hoe hoger de toon." }
+    ],
+    "stappen": 4,
+    "intro": "Je kunt muziek op twee manieren bewaren. Als notenschrift: een beschrijving van wat je moet spelen. Of als opname: een rij metingen van het geluid zelf. Hier staan dezelfde vier noten op beide manieren. Klik op **Volgende** om te zien welke golf de noten maken, hoe een opname die golf meet en wat elke manier bewaart en kwijtraakt. Met **Luister** hoor je de noten.",
+    "opdrachten": [
+      { "vraag": "Klik op **Luister** en kijk naar de noten. Wat staat er over elke noot in het notenschrift, en wat niet?", "antwoord": "Er staat hoe hoog de noot klinkt (de plek op de balk) en hoe lang hij duurt (rond of zwart). Er staat niet hoe het klinkt: welk instrument, hoe zacht of hard, door wie." },
+      { "vraag": "Ga naar stap 1. Welke noot trilt het snelst, en hoe zie je dat?", "antwoord": "De laatste noot, de hoogste. Zijn golf gaat het vaakst op en neer in dezelfde tijd. Hij is een octaaf hoger dan de eerste noot en trilt precies twee keer zo snel." },
+      { "vraag": "Ga naar de laatste stap. Hoeveel groter is de opname dan het notenschrift?", "antwoord": "Het notenschrift is 8 gegevens (4 noten × 2), de opname is 220 500 bytes (2,5 seconden × 44 100 samples × 2 bytes). De opname is dus duizenden keren groter, maar kan wel elk geluid bewaren." },
+      { "vraag": "Je wilt het geluid van een blaffende hond bewaren. Notenschrift of opname? Waarom?", "antwoord": "Een opname. Blaffen is geen reeks noten met een toonhoogte en een lengte, dus notenschrift kan het niet beschrijven. Een opname meet de golf, welk geluid het ook is." }
+    ],
+    "kern": "Notenschrift beschrijft wat je moet spelen en is heel klein, maar bewaart het geluid zelf niet. Een opname bewaart het geluid zelf als samples en is veel groter. Zo is een vector tegenover een bitmap voor plaatjes."
+  }
+]

@@ -10,7 +10,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | G1.3 Het handelsreizigersprobleem |
 | **Volgende les** | G1.5 Goed genoeg: heuristieken |
-| **Voorkennis** | 2ⁿ en "één erbij is twee keer zoveel" (G1.1); stappen tellen en lineair (B1.7); knopen en kanten van een graaf (B1.9, B2.4); lijsten en `for` met index (D1.13, D1.14); een functie met `return` (D1.10, D1.11). Voor het huiswerk: `time.perf_counter()` (D1.21, B1.7) |
+| **Voorkennis** | 2ⁿ en "één erbij is twee keer zoveel" (G1.1); stappen tellen en lineair (B1.7); knopen en kanten van een graaf (B1.9); lijsten en `for` met index (D1.13, D1.14); een functie met `return` (D1.10, D1.11). Voor het huiswerk: `time.perf_counter()` (D1.21, B1.7) |
 
 **Aanname over G1.2 en G1.3.** Van G1.2 en G1.3 neem ik alleen de titels aan uit curriculum.md. Ik neem aan dat G1.3 het handelsreizigersprobleem heeft laten zien als "alle routes proberen", met een aantal routes dat explosief groeit, en dat de leerlingen daar hebben gemerkt dat een route nakijken (de lengte optellen) weinig werk is. Als dat niet zo is, past de ophaalvraag (slide 2) nog steeds: hij gaat alleen over 2ⁿ uit G1.1. De les noemt het handelsreizigersprobleem op slide 15 niet met naam; ik zeg erbij dat het "ook zo'n probleem" is. G1.5 (volgende les) gaat over een goede, niet per se beste oplossing: ik sluit af met die vraag (slide 19) en beloof er verder niets over. De woorden **P** en **NP** gebruik ik niet; G1.6 (alleen vwo) komt in de slidenotities één keer voor als vervolg voor de leerlingen die vragen.
 

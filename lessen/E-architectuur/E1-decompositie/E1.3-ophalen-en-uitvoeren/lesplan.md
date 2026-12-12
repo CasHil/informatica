@@ -12,7 +12,7 @@
 | **Volgende les** | E1.4 Het besturingssysteem |
 | **Voorkennis** | de fysieke laag (E1.1); adres, inhoud, LEES, SCHRIJF, registers A en B, werkgeheugen en opslag (E1.2, [lesplan](../E1.2-processor-en-geheugen/lesplan.md)); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); `if`, `elif` en `while` (D1.5 tot en met D1.7) en lijsten met index (D1.13) voor het huiswerk (opdracht 6; daar staat een lijst in een lijst, uitgelegd op het werkblad) en vwo-opdracht 5 |
 
-**Aanname over de buren.** E1.2 (ook door mij gebouwd) belooft: "een echte processor krijgt zijn opdrachten uit het geheugen". Dat slot wordt hier ingelost. De oefenmachine is verzonnen en heeft maar één rekenvakje (de accumulator), terwijl E1.2 twee vakjes A en B gebruikte; ik zeg dat hardop bij slide 4. De opdrachten heten LAAD, TEL, AFTREK, BEWAAR, SPRING en STOP en lijken op de opdrachten van E1.2 (LAAD is "LEES naar A", BEWAAR is "SCHRIJF A naar"). Ik neem aan dat E1.4 begint met "wat doet het besturingssysteem met de processor", dat E1.5 beschrijft hoe een programma in Python vertaald wordt naar zulke opdrachten, en dat het keuzethema K3 (machinetaal) hierop voortbouwt. Ik beloof niets aan E1.4 behalve de vooruitblik op slide 17 (veel programma's tegelijk). In deze les zeg ik over echte processors alleen dat ze dit principe volgen; ik noem geen merken, geen instructiesets en geen klokfrequentie.
+**Aanname over de buren.** E1.2 (ook door mij gebouwd) belooft: "een echte processor krijgt zijn opdrachten uit het geheugen". Dat slot wordt hier ingelost. De oefenmachine is verzonnen en heeft maar één rekenvakje (de accumulator), terwijl E1.2 twee vakjes A en B gebruikte; ik zeg dat hardop bij slide 4. De opdrachten heten LAAD, TEL, AFTREK, BEWAAR, SPRING en STOP en lijken op de opdrachten van E1.2 (LAAD is "LEES naar A", BEWAAR is "SCHRIJF A naar"). Ik neem aan dat E1.4 begint met "wat doet het besturingssysteem met de processor", dat E1.5 beschrijft hoe een programma in Python vertaald wordt naar zulke opdrachten, en dat het keuzethema K3 (machinetaal) hierop voortbouwt. Ik beloof niets aan E1.4 behalve de vooruitblik op slide 18 (veel programma's tegelijk). In deze les zeg ik over echte processors alleen dat ze dit principe volgen; ik noem geen merken, geen instructiesets en geen klokfrequentie.
 
 ## Leerdoelen
 
@@ -44,12 +44,13 @@ De doelen komen op slide 8, na het spel: de leerlingen hebben de drie stappen da
 | 0:30 | Controle 3 | 13 | Wisbordvraag na de sprong | Schrijft, houdt het bordje omhoog |
 | 0:31 | Begeleide inoefening: wij doen, jij doet | 12 (terug) | Doet cel 4 samen, laat STOP alleen doen | Maakt opdracht 2 af |
 | 0:34 | Controle 4 | 14 | Wisbordvraag uitkomst | Schrijft, houdt het bordje omhoog |
-| 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:45 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:35 | Uitleg: Von Neumann-architectuur | 15 | Laat de onderdelen en de bus zien, noemt de naam | Zegt waar programma en getallen staan |
+| 0:37 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, waarin de klas bij elke opdracht voorspelt waar de teller staat.
 
-De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 1 + 3 + 1 + 10 + 4 + 1 = 50.
+De tijden tellen op tot 50 minuten: 3 + 1 + 2 + 7 + 2 + 2 + 1 + 2 + 5 + 2 + 3 + 1 + 3 + 1 + 2 + 8 + 4 + 1 = 50.
 
 **Loopt de les uit:** laat eerst ronde 2 van het spel vallen (alleen ronde 1, 3 minuten winst) en vraag voor slide 6 niet langer dan één minuut door. Daarna korter ik het zelfstandig werken in tot opdracht 3 (havo) of opdracht 4 (vwo). Sla controle 2, controle 4 en het exit-ticket nooit over.
 
@@ -136,15 +137,19 @@ Wat de foute antwoorden betekenen:
 
 Antwoord op opdracht 2: stap 1 teller 1/1, A 6; stap 2 teller 2/2, A 12; stap 3 teller 3/4, A 12; stap 4 teller 5/5, A 12, cel 9 wordt 12; stap 5 teller 6/6, A 12. Cel 9 eindigt op 12; LAAD 8 wordt nooit uitgevoerd.
 
+## Von Neumann-architectuur (slide 15, 2 minuten)
+
+Aansluiting op het examenprogramma (SLO-handreiking, E1): de fysieke laag kent de Von Neumann-architectuur. De leerlingen hebben die vorm net zelf gespeeld: één geheugenblad met opdrachten én getallen, één processor met een teller. Op slide 15 krijgt dat beeld zijn naam: een processor (besturing en rekeneenheid), één werkgeheugen met programma en gegevens, invoer en uitvoer, en een bus die alles verbindt. Eén idee per klik (zie de sprekersnotities). De Von Neumann-bottleneck (de bus is maar één weg, dus opdrachten en gegevens wachten op elkaar) komt alleen in gewone woorden aan bod, op de laatste klik. Controle: "Waar staat het programma, en waar staan de getallen?" (allebei in het werkgeheugen). De tijd gaat van het zelfstandig werken af (10 naar 8 minuten); loopt de les uit, dan blijft deze slide staan en vervalt opdracht 5 voor vwo (opdracht 7 van het werkblad is huiswerk). Onderdeel: component `VonNeumann.vue`, met een eigen pagina op /vis/.
+
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de tijd inkorten. De opdrachten zijn op papier; er is geen computer nodig in de les.
+**Slide 16, 8 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en de tijd inkorten. De opdrachten zijn op papier; er is geen computer nodig in de les.
 
-De instructie telt mee in de tien minuten en staat ook op de slide:
+De instructie telt mee in de acht minuten en staat ook op de slide:
 
 - Wat: havo opdracht 3 en 4; vwo opdracht 4 en 5.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: tien minuten, met de timer op de slide.
+- Hoe lang: acht minuten, met de timer op de slide.
 - Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
 - Het werk: ik kijk tijdens het rondlopen mee. Opdracht 6 is huiswerk.
 - Klaar: opdracht 6, onderdeel a en c op papier.
@@ -164,14 +169,14 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij cont
 
 ## Afsluiting (exit-ticket)
 
-**Slide 16, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 17, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Noem de drie stappen en zeg wat de teller doet. (doel 1; ophalen, decoderen, uitvoeren; de teller wijst naar de volgende opdracht en gaat bij het ophalen één verder)
 2. Voer uit: cel 0 LAAD 5, cel 1 TEL 5, cel 2 BEWAAR 6, cel 3 STOP, cel 5 bevat 4. Wat komt er in cel 6? (doel 2; 8)
 3. Wat doet SPRING 7 met de teller? (doel 3; de teller wordt 7, de volgende opdracht komt uit cel 7)
 4. Wat snap je nog niet helemaal?
 
-Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage. Vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Vraag 1 en 3: goed … %, fout … %. Wie 4 schrijft, vergeet de TEL; wie 9 schrijft, telt 4 en 5 (het adres als getal). Is bij vraag 2 minder dan 80% goed, dan leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit en laat ik de klas één opdracht uitvoeren (zie E1.4, Voorkennis activeren). Slide 17 is de vooruitblik: op een telefoon draaien tientallen programma's tegelijk en ze delen de processor en het geheugen. Wie regelt dat? Dat is de logische laag (E1.4).
+Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage. Vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Vraag 1 en 3: goed … %, fout … %. Wie 4 schrijft, vergeet de TEL; wie 9 schrijft, telt 4 en 5 (het adres als getal). Is bij vraag 2 minder dan 80% goed, dan leg ik aan het begin van E1.4 de drie stappen in één minuut opnieuw uit en laat ik de klas één opdracht uitvoeren (zie E1.4, Voorkennis activeren). Slide 18 is de vooruitblik: op een telefoon draaien tientallen programma's tegelijk en ze delen de processor en het geheugen. Wie regelt dat? Dat is de logische laag (E1.4).
 
 ## Differentiatie havo/vwo
 

@@ -12,7 +12,7 @@ layout: cover
 Negatieve getallen en kommagetallen
 
 <!--
-Les C4.3. Vorige les: hexadecimaal (C4.2). Volgende les: tekst, van ASCII tot Unicode (C4.4).
+Les C4.3. Vorige les: hexadecimaal (C4.2). Volgende les: beeld, pixels en kleur (C4.4).
 Klaarleggen: wisbordjes en stiften, werkblad C4.3 (één per leerling), exit-tickets. Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 7, dat is huiswerk.
 Dit is een volle les met twee delen: negatieve getallen (tot 0:23) en kommagetallen (daarna). Ik houd de tijd in de gaten. Loop ik achter, dan staat in het lesplan (Lesverloop) wat vervalt.
 -->
@@ -398,10 +398,10 @@ Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraa
 layout: end
 ---
 
-# Hoe zit een letter in een byte?
+# Hoe zit een plaatje in bits?
 
-Volgende les: tekst, van ASCII tot Unicode
+Volgende les: beeld, pixels en kleur
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op C4.4. We hebben getallen in bits gezet. Een tekst is ook een rij getallen: elke letter heeft een nummer. Vraag: "Hoeveel bits heeft een letter minstens nodig?"
+AFSLUITING (0:49 tot 0:50). Vooruitblik op C4.4. We hebben getallen in bits gezet. Een plaatje is ook een rij getallen: elk puntje heeft een waarde. Vraag: "Hoeveel bits heeft één puntje minstens nodig?"
 -->

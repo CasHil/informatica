@@ -1,0 +1,211 @@
+[
+  {
+    "component": "Vormen",
+    "slug": "de-vorm-van-de-gegevens",
+    "titel": "De vorm van de gegevens",
+    "begrippen": [
+      {
+        "term": "Datastructuur",
+        "uitleg": "Een manier om gegevens in een programma te bewaren, bijvoorbeeld als rij of als record."
+      },
+      {
+        "term": "Tupel en record",
+        "uitleg": "Een tupel is een vast aantal gegevens op een vaste plek, zoals een punt (3, 4). Een record is één ding waarvan elk gegeven een eigen naam heeft, zoals een leerling met naam, klas en cijfer."
+      },
+      {
+        "term": "Zoekboom",
+        "uitleg": "Een boom waarin je snel een waarde vindt, omdat bij elke stap de helft van de gegevens afvalt."
+      }
+    ],
+    "intro": "Bij elke datastructuur hoort een soort gegevens waar ze goed voor is. Hier zie je zes vormen van gegevens, elk met een plaatje en een zin. Bedenk bij elke vorm eerst welke datastructuur erbij past: tupel, record, rij, keten, boom of zoekboom. Klik daarna op **Volgende** om de namen te zien.",
+    "onderschriften": [
+      "Zes vormen van gegevens, elk met een zin. Bedenk bij elk plaatje welke datastructuur past.",
+      "De namen: een tupel voor een vast aantal gegevens op een vaste plek, een record voor één ding met benoemde gegevens, een rij voor veel dingen op volgorde, een keten voor veel dingen waar je vaak voorin iets bijzet, een boom voor mappen met mappen erin en een zoekboom voor veel gegevens waarin je snel zoekt."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke structuur past bij een punt op een kaart, met een breedtegraad en een lengtegraad? En welke bij een leerling met naam, klas en cijfer?",
+        "antwoord": "Het punt is een tupel: altijd twee gegevens, op een vaste plek. De leerling is een record: elk gegeven heeft een eigen naam."
+      },
+      {
+        "vraag": "Welke structuur past bij de mappen op je computer?",
+        "antwoord": "Een boom: elke map staat in een andere map, en een map kan veel mappen bevatten."
+      },
+      {
+        "vraag": "Je bewaart de top 10 van een hitlijst. Rij of keten? Waaraan zie je dat?",
+        "antwoord": "Een rij. Het zijn weinig gegevens op een vaste volgorde, en je vraagt ze op met een nummer. Voorin iets bijzetten doe je niet."
+      },
+      {
+        "vraag": "Waarom bewaar je met een tupel of record geen lijst van 10 000 namen?",
+        "antwoord": "Een tupel en een record hebben een vast aantal gegevens. Toevoegen kan niet. Voor veel gegevens neem je een rij, een keten of een boom."
+      }
+    ],
+    "kern": "Kijk eerst naar de vorm van je gegevens: die geeft een eerste keuze voor de datastructuur. Hoort er meer dan één structuur bij, dan beslist wat je het vaakst doet."
+  },
+  {
+    "component": "Kostentabel",
+    "slug": "bewerkingen-en-hun-kosten",
+    "titel": "Bewerkingen en hun kosten",
+    "begrippen": [
+      {
+        "term": "Rij",
+        "uitleg": "Gegevens in vakjes naast elkaar, elk met een nummer (index). De eerste plek is index 0. Een Python-lijst is zo opgebouwd."
+      },
+      {
+        "term": "Keten",
+        "uitleg": "Gegevens in blokjes (knopen) die elk naar het volgende blokje wijzen. Je kent alleen de eerste, de kop, en volgt dan de wijzers. Ook wel een gekoppelde lijst genoemd."
+      },
+      {
+        "term": "Boom",
+        "uitleg": "Een zoekboom in balans: bij 10 000 gegevens heeft hij 14 niveaus. Zoeken kost hoogstens 14 stappen."
+      },
+      {
+        "term": "Stap",
+        "uitleg": "De eenheid waarin we werk tellen: een vakje of knoop bekijken, een element verplaatsen, een knoop maken of een wijzer aanpassen is elk één stap."
+      }
+    ],
+    "intro": "Een computer kan gegevens op verschillende manieren bewaren, en elke manier is goed in andere dingen. Hier zie je hoeveel stappen vier bewerkingen kosten bij 10 000 elementen, in een rij, een keten en een boom. We tellen het ergste geval, behalve bij de boom: die is hier steeds in balans. Elke klik op **Volgende** vult één rij in. Voorspel eerst de drie getallen. \"Kan niet\" betekent dat de structuur die bewerking niet heeft.",
+    "onderschriften": [
+      "Vier bewerkingen, drie structuren, overal een vraagteken. Voorspel per rij de getallen.",
+      "Zoeken op waarde: rij en keten moeten in het ergste geval alle 10 000 elementen langs. De boom vindt een waarde in hoogstens 14 stappen.",
+      "Opvragen op index: de rij springt direct naar het vakje (1 stap). In de keten volg je de wijzers, hoogstens 10 000 stappen. Een boom heeft geen index: kan niet.",
+      "Toevoegen als de plek niet uitmaakt: rij 1 stap (achteraan), keten 2 (nieuwe knoop en de kop aanpassen), boom 15 (14 knopen bekijken en 1 maken).",
+      "Voorin invoegen: de rij moet 10 000 elementen opschuiven en 1 neerzetten, dus 10 001 stappen. De keten heeft er 2. Een boom heeft geen voorkant: kan niet."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Zoeken op waarde: welke structuur is het snelst, en hoeveel scheelt dat?",
+        "antwoord": "De boom: 14 stappen. Rij en keten moeten in het ergste geval alle 10 000 elementen langs. Dat scheelt een factor 700."
+      },
+      {
+        "vraag": "Opvragen op index: voorspel de drie getallen. Waarom is de boom hier \"kan niet\"?",
+        "antwoord": "Rij 1, keten 10 000, boom kan niet. Een boom heeft geen volgorde met nummers, alleen een plek onder een andere knoop."
+      },
+      {
+        "vraag": "Voorin invoegen: waarom kost dat bij de rij 10 001 stappen en bij de keten maar 2?",
+        "antwoord": "In de rij schuiven 10 000 elementen één plek op, en dan zet je het nieuwe element neer. In de keten maak je een nieuwe knoop en pas je de kop aan."
+      },
+      {
+        "vraag": "Is er één structuur die bij alle vier de bewerkingen wint?",
+        "antwoord": "Nee. De boom wint bij zoeken, de rij bij opvragen op index, en de keten bij voorin invoegen. Je kiest dus de structuur die bij jouw klus past."
+      }
+    ],
+    "kern": "Elke datastructuur is goed in andere bewerkingen. Je kiest de structuur door te kijken welke bewerkingen je het vaakst doet."
+  },
+  {
+    "component": "Duel",
+    "dia": 4,
+    "stappenMax": 1,
+    "slug": "de-beste-structuur-per-klus",
+    "titel": "De beste structuur per klus",
+    "begrippen": [
+      {
+        "term": "Rij",
+        "uitleg": "Gegevens in vakjes naast elkaar, elk met een nummer (index). De eerste plek is index 0. Een Python-lijst is zo opgebouwd."
+      },
+      {
+        "term": "Keten",
+        "uitleg": "Gegevens in blokjes (knopen) die elk naar het volgende blokje wijzen. Je kent alleen de eerste, de kop, en volgt dan de wijzers. Ook wel een gekoppelde lijst genoemd."
+      },
+      {
+        "term": "Zoekboom",
+        "uitleg": "Gegevens in knopen met een wortel bovenaan. Elke knoop heeft hoogstens twee kinderen: links wat kleiner is, rechts wat groter is. Zo valt bij elke stap de helft van de gegevens af. Hier is de boom steeds in balans, dus niet scheef gegroeid."
+      },
+      {
+        "term": "Stap",
+        "uitleg": "De eenheid waarin we werk tellen: een vakje of knoop bekijken, een element verplaatsen, een knoop maken of een wijzer aanpassen is elk één stap."
+      }
+    ],
+    "intro": "Een programma doet meestal een mix van bewerkingen: bijvoorbeeld 1000 keer zoeken en 10 keer toevoegen. Bij elke klus tellen alle bewerkingen mee, en de structuur met de minste stappen in totaal wint. Bovenin staat de klus. Daaronder staan de rij, de keten en de boom. Bedenk eerst welke wint, klik dan op **Volgende** voor de totalen. Onder **Probeer zelf** kies je een andere klus.",
+    "onderschriften": [
+      "De klus staat bovenin, met hoeveel keer elke bewerking voorkomt. Eerst voorspellen welke structuur het minst werk heeft.",
+      "Het totaal aantal stappen per structuur. De winnaar is gekleurd. \"Kan niet\" betekent dat de structuur een bewerking uit de klus niet heeft."
+    ],
+    "instellingen": {
+      "scenario": {
+        "label": "Welke klus",
+        "uitleg": "0 is het telefoonboek, 1 een afspeellijst, 2 laatst geopende bestanden, 3 een nieuwsfeed.",
+        "opties": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Klus 0, het telefoonboek: 1000 keer zoeken en 10 keer toevoegen. Welke structuur wint, en met hoeveel stappen?",
+        "antwoord": "De boom met 14 150 stappen: 1000 × 14 plus 10 × 15. De rij en de keten komen op ruim 10 miljoen: elke zoekopdracht kost er 10 000."
+      },
+      {
+        "vraag": "Zet de klus op 1, de afspeellijst: 5000 keer opvragen op index en 10 keer toevoegen. Wie wint, en wie valt af?",
+        "antwoord": "De rij met 5 010 stappen. De boom valt af, want die kan niet opvragen op index. De keten kost 50 miljoen stappen."
+      },
+      {
+        "vraag": "Zet de klus op 2: 10 000 keer voorin invoegen. Wie wint?",
+        "antwoord": "De keten met 20 000 stappen. De rij heeft er ruim 100 miljoen nodig, want elke keer schuift alles op. De boom kan het niet."
+      },
+      {
+        "vraag": "Bij de drie klussen won steeds een andere structuur. Wat bepaalt wie wint?",
+        "antwoord": "De bewerking die het vaakst voorkomt. Zoeken op waarde in een boom, opvragen op index in een rij, voorin invoegen in een keten."
+      }
+    ],
+    "kern": "De beste structuur hangt af van de klus. Kijk naar welke bewerking het vaakst voorkomt en kies de structuur die daar goed in is."
+  },
+  {
+    "component": "Duel",
+    "dia": 11,
+    "slug": "stappen-van-een-mix-tellen",
+    "titel": "Stappen van een mix tellen",
+    "begrippen": [
+      {
+        "term": "Rij",
+        "uitleg": "Gegevens in vakjes naast elkaar, elk met een nummer (index). De eerste plek is index 0. Een Python-lijst is zo opgebouwd."
+      },
+      {
+        "term": "Keten",
+        "uitleg": "Gegevens in blokjes (knopen) die elk naar het volgende blokje wijzen. Je kent alleen de eerste, de kop, en volgt dan de wijzers. Ook wel een gekoppelde lijst genoemd."
+      },
+      {
+        "term": "Boom",
+        "uitleg": "Een zoekboom in balans. Hij heeft geen index en geen voorkant, dus hij kan niet opvragen op index en niet voorin invoegen."
+      },
+      {
+        "term": "Stap",
+        "uitleg": "De eenheid waarin we werk tellen: een vakje of knoop bekijken, een element verplaatsen, een knoop maken of een wijzer aanpassen is elk één stap."
+      },
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in een rij. Opvragen op index betekent: geef me het element op plek 5."
+      }
+    ],
+    "intro": "Wil je weten welke structuur het best past bij een klus, dan tel je de stappen van de hele klus: per bewerking het aantal keer maal de stappen per keer, en dan alles bij elkaar. Hier is de klus een nieuwsfeed: de nieuwste berichten komen steeds vooraan, en soms zoek je een bericht op index. Bij elke klik komt een deel van de som erbij, daarna de totalen en de winnaar. Reken zelf mee en klik dan op **Volgende**.",
+    "onderschriften": [
+      "De klus: 1000 keer voorin invoegen en 200 keer opvragen op index. Ga per structuur de stappen uitrekenen.",
+      "Voorin invoegen, 1000 keer. Rij: 1000 × 10 001 = 10 001 000. Keten: 1000 × 2 = 2000. Een boom heeft geen voorkant: kan niet.",
+      "Opvragen op index, 200 keer. Rij: 200 × 1 = 200. Keten: 200 × 10 000 = 2 000 000.",
+      "De totalen. Rij: 10 001 000 + 200 = 10 001 200. Keten: 2000 + 2 000 000 = 2 002 000. De boom kan de klus niet.",
+      "De keten wint met 2 002 000 stappen, ook al is hij slecht in opvragen: voorin invoegen komt zo vaak voor."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: heeft de rij of de keten minder stappen nodig voor 1000 keer voorin invoegen? Klik daarna.",
+        "antwoord": "De keten: 1000 × 2 = 2 000 stappen. De rij heeft er 1000 × 10 001 = ruim 10 miljoen."
+      },
+      {
+        "vraag": "En voor 200 keer opvragen op index?",
+        "antwoord": "De rij: 200 × 1 = 200 stappen. De keten: 200 × 10 000 = 2 miljoen."
+      },
+      {
+        "vraag": "Klik naar het eind. Wat zijn de totalen, en wie wint?",
+        "antwoord": "Rij 10 001 200, keten 2 002 000, boom kan niet. De keten wint, ook al is hij slecht in opvragen: voorin invoegen komt zo vaak voor."
+      },
+      {
+        "vraag": "Stel: 1000 keer voorin invoegen en 1000 keer opvragen op index. Reken uit wat de rij en de keten dan kosten.",
+        "antwoord": "Rij: 1000 × 10 001 + 1000 × 1 = 10 002 000. Keten: 1000 × 2 + 1000 × 10 000 = 10 002 000. Precies gelijk. De winnaar hangt dus af van hoe vaak je elke bewerking doet."
+      }
+    ],
+    "kern": "Je kiest een structuur door de stappen van je eigen mix van bewerkingen te tellen: aantal keer maal stappen per keer, bij elkaar opgeteld."
+  }
+]

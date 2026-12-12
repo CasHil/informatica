@@ -143,7 +143,7 @@
         "uitleg": "Een computer die op vragen wacht en antwoorden terugstuurt, bijvoorbeeld de computer met de website van school."
       }
     ],
-    "intro": "Als je een website opent, gaat je vraag niet in één keer naar de server. Het werk is verdeeld over **vier lagen**, en elke laag heeft één klus. Bij de verzender zet elke laag een eigen **kop** voor het bericht, bij de ontvanger haalt elke laag zijn eigen kop er weer af. Klik op **Volgende** en volg één pakketje van de laptop van Sam, via een router, naar de server van school. Het rode kader laat zien welke laag nu aan het werk is.",
+    "intro": "Als je een website opent, gaat je vraag niet in één keer naar de server. Het werk is verdeeld over **vier lagen** (toepassing, transport, internet en verbinding), en elke laag heeft één klus. Het TCP/IP-model van het internet telt er vijf: daar is de verbinding gesplitst in datalink en fysiek. Het OSI-model heeft er zeven. Bij de verzender zet elke laag een eigen **kop** voor het bericht, bij de ontvanger haalt elke laag zijn eigen kop er weer af. Klik op **Volgende** en volg één pakketje van de laptop van Sam, via een router, naar de server van school. Het rode kader laat zien welke laag nu aan het werk is.",
     "opdrachten": [
       {
         "vraag": "Kijk bij stap 1 tot 4. In welke volgorde komen de koppen erbij, en welke kop zit aan de buitenkant?",
@@ -166,6 +166,46 @@
         "antwoord": "Alleen de laag Verbinding. Transport, Internet en Toepassing werken precies hetzelfde. Dat is het voordeel van lagen: je kunt er één vervangen zonder de rest te veranderen."
       }
     ],
-    "kern": "Elke laag heeft één klus en een eigen kop. Bij de verzender gaan de koppen er van boven naar beneden op, bij de ontvanger van onder naar boven af, en elke laag leest alleen zijn eigen kop. Een router kijkt alleen naar de onderste twee lagen."
+    "kern": "Elke laag heeft één klus en een eigen kop. Bij de verzender gaan de koppen er van boven naar beneden op, bij de ontvanger van onder naar boven af, en elke laag leest alleen zijn eigen kop. Een router kijkt alleen naar de onderste twee lagen. Dit model met vier lagen is een vereenvoudiging van het TCP/IP-model met vijf lagen en het OSI-model met zeven lagen."
+  },
+  {
+    "component": "LagenModellen",
+    "slug": "vier-vijf-en-zeven-lagen",
+    "stappen": 2,
+    "titel": "Vier, vijf en zeven lagen",
+    "intro": "Een netwerk verdeel je in **lagen**: elke laag heeft één klus en praat alleen met de laag erboven en eronder. Er bestaan meerdere indelingen. Een vereenvoudigde indeling heeft vier lagen, het **TCP/IP-model** van het internet heeft er vijf en het **OSI-model** zeven. Ze beschrijven hetzelfde, alleen met een grovere of fijnere verdeling. Klik op **Volgende**: de modellen komen naast elkaar te staan, op een raster waar je kunt zien welke laag in welke overgaat.",
+    "begrippen": [
+      {
+        "term": "Datalink",
+        "uitleg": "De laag die de afspraken regelt tussen twee apparaten die direct aan elkaar verbonden zijn, bijvoorbeeld via wifi of een kabel."
+      },
+      {
+        "term": "Fysiek",
+        "uitleg": "De laag van de kabel, het radiosignaal en de manier waarop de bits daar als stroom of licht overheen gaan."
+      },
+      {
+        "term": "Sessie en presentatie",
+        "uitleg": "Twee lagen van het OSI-model. Sessie opent, houdt bij en sluit een gesprek tussen twee programma's. Presentatie zorgt dat beide kanten de gegevens op dezelfde manier lezen."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welke laag van het vierlagenmodel is in het TCP/IP-model in tweeën gesplitst, en in welke twee?",
+        "antwoord": "De laag verbinding: die wordt datalink en fysiek."
+      },
+      {
+        "vraag": "Welke laag is in het OSI-model in drieën gesplitst?",
+        "antwoord": "De toepassing: die wordt toepassing, presentatie en sessie. Transport, netwerk (internet), datalink en fysiek blijven los staan."
+      },
+      {
+        "vraag": "Waar vind je in alle drie de modellen de laag die het adres van de ontvanger bijhoudt?",
+        "antwoord": "In de laag internet (in het OSI-model heet die netwerk). Die staat in alle drie de modellen op dezelfde hoogte."
+      },
+      {
+        "vraag": "Een wifi-signaal heeft een bepaalde sterkte en frequentie. In welke laag van het TCP/IP-model hoort dat?",
+        "antwoord": "Fysiek. De datalink-laag regelt alleen de afspraken, zoals wie wanneer mag zenden."
+      }
+    ],
+    "kern": "Het vierlagenmodel, TCP/IP (vijf lagen) en OSI (zeven lagen) beschrijven hetzelfde netwerk. Ze verschillen in hoe fijn de lagen verdeeld zijn."
   }
 ]

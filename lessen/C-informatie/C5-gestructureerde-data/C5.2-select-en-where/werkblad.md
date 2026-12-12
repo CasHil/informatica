@@ -178,3 +178,20 @@ cijfers = lees_tabel("cijfers")
 | `AND` | |
 | `FROM leerlingen` | |
 | `SELECT voornaam` | |
+
+## Opdracht 8: extra, een formulier invullen
+
+Bij Query by Example vraag je iets door een formulier in te vullen. Elke kolom van de tabel `leerlingen` (leerling_id, voornaam, klas, woonplaats) heeft een vinkje (laat zien) en een vak voor een voorwaarde. Dit formulier staat ingevuld:
+
+| | leerling_id | voornaam | klas | woonplaats |
+| --- | --- | --- | --- | --- |
+| Laat zien | nee | ja | ja | nee |
+| Voorwaarde | | | 4V | Utrecht |
+
+**a.** Schrijf de zoekopdracht in SQL die bij dit formulier hoort.
+
+**b.** Welke rijen geeft hij? Gebruik de tabel `leerlingen`.
+
+**c.** Vul een leeg formulier in voor: voornaam en klas van de leerlingen met een leerling_id kleiner dan 4. Schrijf ook de SQL.
+
+**d.** Noem één voordeel en één nadeel van een formulier ten opzichte van SQL typen.

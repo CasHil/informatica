@@ -10,7 +10,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O1.3 Mikken en kiezen: de wetten van Fitts en Hick |
 | **Volgende les** | O2.1 Een gebruikerstest opzetten |
-| **Voorkennis** | de tien vuistregels, vooral regel 6 en 9 (F1.2); een kleur als drie getallen rood, groen en blauw (C4.5); een functie met `return` (D1.10 en D1.11, alleen voor opdracht 4) |
+| **Voorkennis** | de tien vuistregels, vooral regel 6 en 9 (F1.2); een kleur als drie getallen rood, groen en blauw (C4.4); een functie met `return` (D1.10 en D1.11, alleen voor opdracht 4) |
 
 Overdracht uit de vorige lessen (gelezen in de lesplannen van O1.1 tot en met O1.3):
 
@@ -70,7 +70,7 @@ Het langste stuk uitleg achter elkaar is stap 3 (slide 10 en 11): 4 minuten, met
 - Wie B of D kiest, kent de kaart nog niet goed. Pak hem erbij.
 - Vervolgvraag, mondeling, nog zonder antwoord: "Wie ziet dat rode randje niet?" Ik laat de vraag hangen. Op slide 3 komt hij terug.
 
-Tweede vraag, mondeling, uit C4.5 (eerdere unit): "Een kleur op een scherm is een mengsel van drie getallen. Welke drie?" Goed: rood, groen en blauw (elk van 0 tot 255). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het herhalen. Dat heb ik straks nodig bij de kegeltjes en bij het contrast.
+Tweede vraag, mondeling, uit C4.4 (eerdere unit): "Een kleur op een scherm is een mengsel van drie getallen. Welke drie?" Goed: rood, groen en blauw (elk van 0 tot 255). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het herhalen. Dat heb ik straks nodig bij de kegeltjes en bij het contrast.
 
 Brug naar de ontdekking: "Een rood randje werkt alleen als je rood ziet. Dat testen we."
 
@@ -85,7 +85,7 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 2 | 8 | Contrast is een getal, de grens voor gewone tekst is 4,5 : 1 | De formule (vwo, werkblad), contrast van knoppen en pictogrammen |
 | 3 | 10, 11 | Een beperking hoort bij een moment, niet alleen bij een persoon; voor elke groep is er een aanpassing | Een volledige lijst van aanpassingen, aandoeningen met namen |
 
-**Verbinding:** op slide 6 koppel ik de drie soorten kegeltjes aan de drie kanalen rood, groen en blauw van een scherm uit C4.5 (van weergave naar weergave), en op slide 4 het rode randje van slide 2 aan wat de klas net zag (van de vorige vraag naar de ontdekking).
+**Verbinding:** op slide 6 koppel ik de drie soorten kegeltjes aan de drie kanalen rood, groen en blauw van een scherm uit C4.4 (van weergave naar weergave), en op slide 4 het rode randje van slide 2 aan wat de klas net zag (van de vorige vraag naar de ontdekking).
 
 **Ontdekken (slide 3 en 4, 6 minuten).**
 

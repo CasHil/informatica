@@ -8,7 +8,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B2.5 De juiste datastructuur kiezen (vwo: B2.6 De hashtabel) |
+| **Vorige les** | B2.4 De juiste datastructuur kiezen |
 | **Volgende les** | B3.2 Eindige automaten tekenen en lezen |
 | **Voorkennis** | variabelen en `x = x + 1` (D1.2); invoer in een programma (D1.3) |
 
@@ -28,7 +28,7 @@ De doelen komen op slide 7, na de ontdekking. Dat is een bewuste keuze: de leerl
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2, 3 | Ophaalvraag over `x = x + 3` met wisbordjes, een mondelinge vraag over de stapel, dan het overzicht van de unit | Schrijft een letter, houdt hem omhoog |
+| 0:00 | Voorkennis activeren | 2, 3 | Ophaalvraag over `x = x + 3` met wisbordjes, een mondelinge vraag over de index van een lijst, dan het overzicht van de unit | Schrijft een letter, houdt hem omhoog |
 | 0:03 | Ontdekken | 4, 5 | Leest twee rijen invoer voor bij het draaihek | Houdt bij wat hij nodig heeft, schrijft open of dicht |
 | 0:10 | Naam geven | 6 | Speelt ronde 2 af, noemt het woord toestand | Zegt de toestand voor de klik |
 | 0:12 | Leerdoelen | 7 | Benoemt de drie doelen en het waarom | Luistert |
@@ -59,7 +59,7 @@ Loopt de les uit: kort slide 15 in tot twee minuten (één paar rijen), maak opd
 - Wie C (7) kiest, telt er 2 bij op in plaats van keer 2 te doen.
 - Wie niet kan nalopen wat `x` na elke regel is, is nog niet klaar voor een tabel met toestanden: loop de drie regels dan samen na.
 - Ik zeg erbij: "Na elke regel is x iets anders. Het programma onthoudt iets, en elke regel verandert dat." Het woord toestand zeg ik nog niet; dat komt uit de leerlingen.
-- Tweede vraag, mondeling, uit B2.2: "Je zet 4, 7 en 2 op een stapel en haalt er één af. Welk getal komt eraf?" Twee: de laatste die erop ging. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie een ander getal zegt, verwart stapel en wachtrij: haal B2.2 kort terug met een stapel borden. Ik zeg erbij: ook een stapel onthoudt iets.
+- Tweede vraag, mondeling, uit B2.1: "Een lijst heeft vier elementen. Welke index heeft het laatste?" Drie, want de index begint bij nul. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie vier zegt, telt vanaf één: laat de lijst met de indexen eronder zien. Ik zeg erbij: ook een lijst onthoudt iets, namelijk wat erin staat.
 
 **Slide 3, een halve minuut.** Het overzicht van de unit, direct na de opener: vijf lessen over één idee. Ik zeg wat de unit oplevert (een model waarmee je machines en programma's beschrijft) en hoe de lessen aansluiten: vandaag de toestand, dan tekenen en lezen, dan invoer herkennen en programmeren, en als laatste wat een automaat niet kan.
 

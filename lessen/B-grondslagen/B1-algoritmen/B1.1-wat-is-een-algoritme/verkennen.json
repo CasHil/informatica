@@ -90,5 +90,52 @@
       }
     ],
     "kern": "Een gulzig algoritme kiest steeds wat nu het beste lijkt. Dat is snel, maar het geeft niet altijd de beste oplossing."
+  },
+  {
+    "component": "DrieVormen",
+    "dia": 14,
+    "slug": "pseudocode-en-flowchart",
+    "titel": "Pseudocode en flowchart",
+    "begrippen": [
+      {
+        "term": "Pseudocode",
+        "uitleg": "Een algoritme opgeschreven in vaste woorden zoals ZOLANG, ALS en ANDERS, zonder de regels van een programmeertaal. Mensen lezen het; een computer kan het niet uitvoeren. De pijl ← betekent \"wordt\": `i ← 0` is \"i wordt 0\"."
+      },
+      {
+        "term": "Flowchart",
+        "uitleg": "Een algoritme getekend met vaste vormen en pijlen. Een afgeronde balk is begin of einde, een scheef vierkant is invoer of uitvoer, een rechthoek is een opdracht en een ruit is een vraag met ja of nee. Een pijl die terugloopt, is een herhaling."
+      }
+    ],
+    "intro": "Een algoritme kun je op meer manieren opschrijven: als stappenplan in gewone woorden, als pseudocode en als flowchart. Het algoritme blijft hetzelfde; alleen de schrijfwijze verschilt. Hier staat het wisselgeld-algoritme van een kassa in alle drie de vormen naast elkaar. Elke keer dat het algoritme een stap uitvoert, licht die stap in alle drie de vormen tegelijk op. Ga met **Volgende** door de stappen en zoek steeds dezelfde stap in de andere twee kolommen.",
+    "stappen": 8,
+    "stappenMax": 12,
+    "instellingen": {
+      "bedrag": {
+        "label": "Het bedrag dat terug moet (in cent)",
+        "uitleg": "Kies een veelvoud van 5 tussen 5 en 295.",
+        "min": 5,
+        "max": 295,
+        "stap": 5
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Ga bij 60 cent naar de vierde stap. Welke regels van de pseudocode lichten op, welke vormen van de flowchart, en wat gebeurt er?",
+        "antwoord": "In de pseudocode `ALS munten[i] ≤ bedrag`, `geef munten[i]` en `bedrag ← bedrag − munten[i]`. In de flowchart de ruit \"munten[i] ≤ bedrag ?\" en de rechthoek eronder. De munt van 50 cent past: hij wordt gegeven en er moet nog 10 terug."
+      },
+      {
+        "vraag": "Welke regel en welke vorm horen bij \"neem de volgende munt\"? Hoe vaak komt dat voor bij 60 cent?",
+        "antwoord": "De regel `i ← i + 1` onder ANDERS, en de rechthoek op de nee-tak van de ruit \"munten[i] ≤ bedrag ?\". Het komt vier keer voor: de munten van 2 euro, 1 euro, 50 cent (de tweede keer, als er nog 10 terug moet) en 20 cent passen niet."
+      },
+      {
+        "vraag": "Zet het bedrag op 200. Hoeveel stappen duurt het tot het algoritme stopt? Leg uit waarom het zo weinig zijn.",
+        "antwoord": "Drie stappen. Eerst de grootste munt nemen, dan past 2 euro meteen en is er niets meer terug, en dan stopt het. De munten die niet passen worden niet bekeken."
+      },
+      {
+        "vraag": "Waar zie je in de flowchart dat het algoritme herhaalt, en waar in de pseudocode?",
+        "antwoord": "In de flowchart loopt een pijl terug naar de ruit \"bedrag > 0 ?\". In de pseudocode staat ZOLANG bovenaan, en de regels eronder zijn ingesprongen: die worden herhaald."
+      }
+    ],
+    "kern": "Een algoritme kun je opschrijven als stappenplan, als pseudocode en als flowchart. Elke stap staat in alle drie de vormen op een eigen plek, en een herhaling is ZOLANG of een pijl die terugloopt."
   }
 ]

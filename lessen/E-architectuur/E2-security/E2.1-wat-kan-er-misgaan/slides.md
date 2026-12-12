@@ -101,21 +101,23 @@ Waarom dit ertoe doet: je kunt niets beveiligen als je niet weet wat er mis kan 
 -->
 
 ---
-clicks: 3
+clicks: 4
 ---
 
-# Drie dingen moeten kloppen
+# Vier dingen moeten kloppen
 
 <Stagger :at="1">
 
 - Vertrouwelijkheid: alleen wie het mag, ziet het
 - Integriteit: gegevens kloppen en blijven heel
 - Beschikbaarheid: erbij kunnen als het nodig is
+- Onloochenbaarheid: niemand kan ontkennen dat hij het deed
 
 </Stagger>
 
 <!--
-UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de drie eigenschappen. Bij elke klik hoort één eigenschap, met het kaartje van net erbij: "Welk kaartje was dit?"
+UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de eigenschappen. Bij de eerste drie klikken hoort één eigenschap, met het kaartje van net erbij: "Welk kaartje was dit?"
+Klik 4, onloochenbaarheid: "Je kunt niet ontkennen dat je iets hebt gedaan of verstuurd." Voorbeeld: een bestelling of betaling met een digitale handtekening: later kan niemand zeggen dat hij het niet was. Een gewone handtekening onder een contract werkt hetzelfde. Hoe zo'n digitale handtekening werkt, komt in E2.2 bij de private sleutel. De gevallen en wisbordvragen van deze les gaan over de eerste drie; onloochenbaarheid is er één keer bij (opdracht 6 op het werkblad).
 Ik noem de afkorting BIV (Beschikbaarheid, Integriteit, Vertrouwelijkheid) alleen als ezelsbruggetje; ze hoeven hem niet te kennen.
 Bewust nog niet: hoe je ze beschermt. Dat komt in E2.2 en E2.3.
 -->
@@ -182,16 +184,16 @@ clicks: 4
 
 <Stagger :at="1">
 
-- Diefstal of verlies: fysieke laag
-- Afluisteren van pakketjes: logische laag
-- Overbelasting door nepverkeer: logische laag
-- Misbruik van een fout: toepassingslaag
+- Diefstal, verlies of een schijfcrash: fysieke laag
+- Afluisteren of onderscheppen van pakketjes: logische laag
+- Overbelasting door nepverkeer, een DDoS-aanval: logische laag
+- Misbruik van een fout, zoals SQL-injectie: toepassingslaag
 
 </Stagger>
 
 <!--
 UITLEG stap 3 (0:23 tot 0:24). Eén nieuw idee: de bedreigingen hebben namen. Bij elke klik wijs ik het kaartje van slide 9 aan.
-Overbelasting kan door nepverkeer komen, maar ook door drukte die niemand bedoeld heeft. Alleen de naam, geen techniek.
+Klik 1: een schijfcrash is een kapotte harde schijf of SSD: de gegevens zijn weg (beschikbaarheid). Klik 2: afluisteren is meelezen met pakketjes onderweg; het vakwoord is onderscheppen. Klik 3: bij een DDoS-aanval (distributed denial of service) sturen heel veel computers tegelijk nepverkeer, zodat de site niet meer bereikbaar is. Overbelasting kan ook door drukte die niemand bedoeld heeft. Klik 4: bij SQL-injectie typt een aanvaller in een invulvak geen naam maar een stukje SQL-code, en de database voert dat uit: de fout zit in de app die invoer niet controleert. Alleen de naam, geen techniek; SQL zelf is domein C.
 Malware komt nog niet aan bod. Dat is de volgende slide, omdat malware in meer dan één vakje past.
 -->
 
@@ -209,6 +211,23 @@ Wat is geraakt?
 CONTROLE 4 (0:24 tot 0:25). Eén bedreiging kan meer dan één eigenschap raken. Dat is het enige nieuwe: schadelijke programma's heten samen malware.
 Goed: D. Kopiëren raakt vertrouwelijkheid, wijzigen raakt integriteit, buitensluiten raakt beschikbaarheid.
 Wie A, B of C kiest, kijkt naar één woord in de zin. Ik laat per werkwoord (kopieert, verandert, sluit buiten) de eigenschap noemen.
+-->
+
+---
+clicks: 1
+---
+
+# Een nepmail vraagt je wachtwoord
+
+"Je account wordt geblokkeerd. Log snel in via deze link." Wat is dit?
+
+<Keuze :opties="['Een DDoS-aanval', 'Phishing', 'Een SQL-injectie', 'Een schijfcrash']" :goed="1" />
+
+<!--
+UITLEG phishing en CONTROLE (0:25 tot 0:26). Eén nieuw woord: phishing is een nepbericht dat je laat denken dat het echt is, zodat je zelf je wachtwoord of gegevens geeft, vaak op een nepsite die op de echte lijkt. Er is niets stuk aan de computer: de aanvaller misbruikt de mens.
+Goed: B. Eigenschap: vertrouwelijkheid (het wachtwoord komt bij een vreemde). Laag: toepassingslaag, want het gaat mis in wat jij met de app doet.
+Wie A kiest, denkt aan overbelasting: er is geen nepverkeer, één persoon wordt misleid. Wie C kiest, denkt dat elke aanval met code werkt. Wie D kiest, kijkt naar hardware.
+Ik vraag erbij: "Waaraan zie je een phishingmail?" (afzender klopt niet, haast, link naar een vreemd adres). Maatregelen komen in E2.3.
 -->
 
 ---
@@ -240,7 +259,7 @@ Een schadelijk programma versleutelt alle bestanden van de bibliotheek.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:25 tot 0:31). Ik doe het eerste geval voor op het bord en zeg hardop: "Wat is er mis? Kan niemand erbij: beschikbaarheid. Waar zit de zwakke plek? De stroom is hardware: fysieke laag."
+BEGELEIDE INOEFENING en CONTROLE 5 (0:26 tot 0:32). Ik doe het eerste geval voor op het bord en zeg hardop: "Wat is er mis? Kan niemand erbij: beschikbaarheid. Waar zit de zwakke plek? De stroom is hardware: fysieke laag."
 Tweede geval doen we samen: de klas zegt het antwoord en ik schrijf het op. Antwoord: integriteit, toepassingslaag.
 Het derde geval doen de leerlingen alleen (jij doet): ze schrijven twee woorden op het wisbordje, eigenschap en laag, en houden het tegelijk omhoog. Antwoord: beschikbaarheid, logische laag (malware in het besturingssysteem).
 Wie fysieke laag schrijft, vergeet dat de computers zelf heel zijn: het programma is het probleem. Wie vertrouwelijkheid schrijft, vergeet dat de daders niet meelezen maar buitensluiten.
@@ -256,10 +275,10 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1 nog een keer met een ander 
 - Vast? Hulpkaart, je buur, dan ik
 - Klaar? Begin aan het huiswerk
 
-<Timer :minuten="13" />
+<Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:44). Begin pas als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (begin aan het huiswerk).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan geval G tot en met I. Daarna vraag ik bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je dat?". Een computer is niet nodig.
 Huiswerk: opdracht 5 (alle leerlingen, ongeveer 10 minuten); vwo ook opdracht 4c (ongeveer 4 minuten).

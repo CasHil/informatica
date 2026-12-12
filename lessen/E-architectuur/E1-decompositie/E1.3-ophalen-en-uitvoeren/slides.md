@@ -261,6 +261,23 @@ Heeft minder dan 80% het goed, dan maken we de tabel samen af, regel voor regel,
 -->
 
 ---
+clicks: 5
+---
+
+# Zo is bijna elke computer gebouwd
+
+<VonNeumann />
+
+<!--
+UITLEG Von Neumann (0:35 tot 0:37). Eén nieuw idee: de machine van vandaag is een kleine versie van hoe bijna elke computer in elkaar zit. De naam is Von Neumann-architectuur; de leerlingen hoeven de persoon niet te kennen.
+Klik 0: "Dit is de hele computer. Je kent de processor en het geheugen. Erbij komen invoer (toetsenbord, muis) en uitvoer (scherm). Een bus verbindt ze: één gemeenschappelijke weg."
+Klik 1: "Kijk naar het geheugen: de opdrachten (donker) en de getallen (licht) staan in dezelfde rij cellen. Net als op jullie geheugenblad. Dat noemen we de Von Neumann-architectuur."
+Klik 2: "De besturing van de processor haalt de opdracht op." Dit is de ophaalstap van straks, nu met de naam van het onderdeel. Klik 3: "De rekeneenheid rekent met een getal uit hetzelfde geheugen." Klik 4: invoer en uitvoer lopen ook via de bus en het geheugen.
+Klik 5: de bus is er maar één: opdrachten en gegevens gaan om beurten. Dat heet de Von Neumann-bottleneck (knelpunt). Ik zeg alleen: "Dat is een reden dat processors een snel tussengeheugen hebben." Meer niet.
+Controlevraag, mondeling (naamstokje): "Waar staat het programma, en waar staan de getallen?" Goed: allebei in het werkgeheugen. Bewust niet: cache, meerdere bussen, Harvard-architectuur.
+-->
+
+---
 clicks: 0
 ---
 
@@ -277,10 +294,10 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 </div>
 
-<Timer :minuten="10" />
+<Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen (ongeveer 80%).
+ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 3 en 4 goed gingen (ongeveer 80%).
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6, a en c op papier).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6.

@@ -107,5 +107,41 @@
         "uitleg": "Het onderdeel dat je bestanden bewaart, ook als de computer uitstaat."
       }
     ]
+  },
+  {
+    "component": "DbmsReis",
+    "slug": "dbms-tussen-app-en-gegevens",
+    "stappen": 5,
+    "titel": "Het DBMS tussen app en gegevens",
+    "intro": "Veel apps bewaren hun gegevens in een **database**, zoals de producten en bestellingen van een webshop. De app haalt die gegevens niet zelf uit de bestanden: daar zit een programma tussen, het **DBMS** (database management system). Het DBMS neemt de vragen van de app aan, zoekt de gegevens op in de bestanden en geeft het antwoord terug. Klik op **Volgende** en volg de vraag van de app omlaag naar de bestanden en het antwoord weer omhoog.",
+    "begrippen": [
+      {
+        "term": "Database",
+        "uitleg": "Een verzameling gegevens die zo bewaard is dat je er snel in kunt zoeken, bijvoorbeeld alle producten van een webshop."
+      },
+      {
+        "term": "SQL",
+        "uitleg": "De taal waarin je een database om gegevens vraagt, bijvoorbeeld SELECT naam FROM product."
+      },
+      {
+        "term": "Logische laag",
+        "uitleg": "De software die de onderdelen van de computer beheert en aanstuurt, zoals het besturingssysteem en het DBMS."
+      }
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Klik naar stap 1. In welke taal stelt de app zijn vraag, en wat vraagt hij precies?",
+        "antwoord": "In SQL. Hij vraagt de naam en de prijs van het product met id 7."
+      },
+      {
+        "vraag": "Praat de app op enig moment zelf met de gegevensbestanden?",
+        "antwoord": "Nee. Alleen het DBMS leest en schrijft in de bestanden. De app krijgt alleen het antwoord."
+      },
+      {
+        "vraag": "Klik door naar het einde. Wat is het voordeel als twee apps hetzelfde DBMS gebruiken?",
+        "antwoord": "Beide apps werken met dezelfde gegevens, tegelijk, en het DBMS zorgt dat ze elkaar niet in de weg zitten. Een app hoeft ook niet te weten hoe de bestanden zijn opgebouwd."
+      }
+    ],
+    "kern": "Het DBMS zit in de logische laag, tussen de apps en de gegevensbestanden. Apps stellen hun vraag aan het DBMS en krijgen een antwoord, zonder zelf in de bestanden te zoeken."
   }
 ]

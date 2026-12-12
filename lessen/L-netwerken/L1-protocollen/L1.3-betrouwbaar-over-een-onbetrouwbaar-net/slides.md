@@ -30,7 +30,7 @@ Uit L1.2. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:04). Ophalen uit L1.2: de reis van het pakketje. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A (verbinding). Wie B kiest, denkt dat het adres onderweg verandert: de kop internet blijft gelijk tot de server. Wie C of D kiest, ziet niet welke kop over de volgende buur gaat.
 L1.2 beloofde: wie op het exit-ticket "internet" schreef, krijgt nu één minuut herhaling. Dan laat ik L1.2 slide 10 zien (klik 1 en 2) en zeg ik: "De router vervangt alleen de kop verbinding."
-Tweede ophaalvraag, mondeling, uit C4.8: "Bij 1000101 hoort even pariteit. Welk bit komt erbij?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: 1 (er zijn drie enen, met dit bit vier). Zegt de leerling 0, dan telde hij de enen niet; ik laat het op het bord zien. Ik gebruik dit straks: ook een ontvanger moet kunnen merken dat er iets mis is.
+Tweede ophaalvraag, mondeling, uit E1.6: "Een pakketje heeft een stuknummer. Waarvoor is dat nuttig?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: de ontvanger ziet aan het nummer welk stuk ontbreekt en kan dat stuk opnieuw vragen. Zegt de leerling "voor de volgorde", dan klopt dat deels; ik vul het ontbrekende stuk aan. Ik gebruik dit straks: ook een ontvanger moet kunnen merken dat er iets mis is.
 Na de klik zeg ik: "Die reis ging goed. Vandaag gaat het mis: wat als een pakketje onderweg zoekraakt? Dat gaan jullie zelf uitzoeken."
 -->
 

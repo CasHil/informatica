@@ -90,12 +90,19 @@ Nog geen namen. Een leerling zegt in eigen woorden wat de drie rijen zijn.
 
 <KaartSortering namen klaar />
 
+<div class="les-bijschrift">
+
+In het examenprogramma: fysiek, logisch, toepassingen. Logisch: besturingssysteem, compilers, DBMS, netwerk.
+
+</div>
+
 <!--
 ONTDEKKEN, NAMEN (0:12 tot 0:14). Nu krijgt de stapel zijn naam. Ik lees de drie lagen van onder naar boven voor:
 Fysieke laag: wat je kunt aanraken. Logische laag: de software die de onderdelen aanstuurt. Toepassingslaag: de programma's waar jij zelf mee werkt.
 Dit zijn de woorden die we de rest van het domein gebruiken. Schrijf ze op.
 Jouw eigen Python-programma uit D1 hoort in de toepassingslaag. Thonny ook.
 Stuurprogramma: een klein programma dat weet hoe één onderdeel bediend wordt (ook wel driver).
+In het examenprogramma staan dezelfde drie lagen als fysiek, logisch en toepassingen. Wat erbij hoort: fysiek is werkgeheugen, processor, achtergrondgeheugen (opslag), rand- en netwerkapparaten en de verbindingen ertussen. Logisch is het besturingssysteem, de talen en compilers (E1.5), het DBMS en het netwerk (E1.4, E1.6). Toepassingen zijn toepassingsprogramma's, databases en webdiensten. Alleen noemen, uitleggen komt later.
 Ik zeg één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds."
 Bewust niet: wat een besturingssysteem precies doet (E1.4).
 -->

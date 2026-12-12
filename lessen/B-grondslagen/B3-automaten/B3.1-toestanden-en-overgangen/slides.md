@@ -37,7 +37,7 @@ Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Wie 5 kiest, laat de laatste regel weg. Wie 7 kiest, telt er 2 bij op in plaats van keer 2 te doen.
 Ik zeg erbij: "Na elke regel is x iets anders. Het programma onthoudt iets, en elke regel verandert dat." Ik zeg het woord toestand nog niet.
 Wie niet kan nalopen wat x na elke regel is, is nog niet klaar voor een tabel met toestanden: dan loop ik de drie regels samen na.
-Tweede vraag, mondeling, uit B2.2: "Je zet 4, 7 en 2 op een stapel en haalt er één af. Welk getal komt eraf?" Twee, de laatste die erop ging. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
+Tweede vraag, mondeling, uit B2.1: "Een lijst heeft vier elementen. Welke index heeft het laatste?" Drie, want de index begint bij nul. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---

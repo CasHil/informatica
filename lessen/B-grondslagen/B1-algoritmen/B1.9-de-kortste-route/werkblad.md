@@ -78,7 +78,7 @@ Een kaart bestaat uit n ruiten achter elkaar. In elke ruit kun je bovenlangs of 
 
 ## Opdracht 6: Dijkstra in Python (extra)
 
-Open het bestand `kortste_route.py`. Het is het algoritme van de les, met de eerste kaart van de les (van A naar F) als dictionary: bij elke knoop staan zijn buren met het gewicht. Hoe je een graaf in een programma opslaat, leer je later (B2.4). Nu hoef je het alleen te lezen en uit te voeren.
+Open het bestand `kortste_route.py`. Het is het algoritme van de les, met de eerste kaart van de les (van A naar F) als dictionary: bij elke knoop staan zijn buren met het gewicht. Een dictionary is hier een lijstje met per knoop zijn buren. Je hoeft het alleen te lezen en uit te voeren.
 
 **a.** (traceren) Voorspel de uitvoer. Draai het programma en controleer.
 

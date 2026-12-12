@@ -82,3 +82,15 @@ Een bedrijf bewaart de plekken van zes gebruikers. Er staan geen namen bij, alle
 Denk aan gisteren. Schrijf in je schrift vijf sporen op die je hebt achtergelaten zonder iets te typen (bijvoorbeeld een pas, een app, een camera). Zet erbij wie het kan bewaren. Je hoeft niets in te leveren: het gaat over jezelf.
 
 Vwo, ook: kies twee van je sporen en schrijf op welke conclusie iemand eruit kan afleiden als hij ze bij elkaar legt.
+
+## Opdracht 6: Tabel of tekst, en een voorspelling (huiswerk, ongeveer 5 minuten, niet inleveren)
+
+**a.** Zet bij elk gegeven **G** (gestructureerd: vaste vorm, zoals een kolom) of **O** (ongestructureerd: vrije tekst, beeld of geluid): de leeftijd in een tabel met klanten, een spraakbericht, een foto, een bonnetje van de supermarkt met alleen een totaalbedrag in een kolom, een chatbericht.
+
+**b.** Een webwinkel weet van een klant: ze kocht een tent, ze zocht het weer in de Ardennen en ze kocht muggenspray. Wat voorspelt de winkel, en waarom zegt geen van de drie gegevens dat alleen?
+
+........................................................................................................
+
+**c.** Wat gaat er mis als de winkel deze voorspelling als zeker behandelt? Noem een voorbeeld.
+
+........................................................................................................

@@ -8,6 +8,8 @@ Een **tegenvoorbeeld** is één invoer waarbij een programma een verkeerde uitvo
 
 De zes soorten **randlijsten**: leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk.
 
+De **preconditie** is wat waar moet zijn voordat een algoritme begint (de voorwaarde vooraf). De **postconditie** is wat het algoritme daarna belooft, als de preconditie klopte (de garantie achteraf). Je controleert een postconditie met een test.
+
 De **zin** bij selection sort (een invariant): *na ronde k staan de k kleinste getallen vooraan, op volgorde*.
 
 ## Opdracht 1: samen een testtabel maken
@@ -171,3 +173,37 @@ print("aantal fouten:", fouten)
 Het programma maakt 10 000 korte lijsten (0 tot en met 6 getallen, elk van 1 tot en met 5) en vergelijkt jouw uitkomst met die van `sorted`.
 
 Is dit een bewijs dat je reparatie klopt? Waarom wel of niet?
+
+## Opdracht 8: voorwaarde vooraf, garantie achteraf (huiswerk)
+
+Dit is binair zoeken uit B1.3:
+
+```python
+def binair_zoeken(lijst, doel):
+    laag = 0
+    hoog = len(lijst) - 1
+    while laag <= hoog:
+        midden = (laag + hoog) // 2
+        if lijst[midden] == doel:
+            return midden
+        elif lijst[midden] < doel:
+            laag = midden + 1
+        else:
+            hoog = midden - 1
+    return -1
+```
+
+**a.** (uitleggen) Is elke zin een preconditie of een postconditie? Zet een kruis.
+
+| zin | preconditie | postconditie |
+| --- | --- | --- |
+| `binair_zoeken`: de lijst is gesorteerd | | |
+| `binair_zoeken`: de uitkomst is de plek van het doel, of −1 als het doel er niet in staat | | |
+| `grootste_getal(lijst)`: de lijst heeft minstens één getal | | |
+| `grootste_getal(lijst)`: de uitkomst staat in de lijst en geen getal in de lijst is groter | | |
+
+**b.** (traceren) Dit is een goede versie van `grootste_getal`, met `grootste = lijst[0]` als startwaarde. Wat gebeurt er bij `grootste_getal([])`? Welke preconditie wordt dan geschonden, en wie heeft de fout gemaakt: de functie of degene die hem aanroept?
+
+**c.** (schrijven) Je roept `binair_zoeken(lijst, doel)` aan met `lijst = [4, 9, 13, 21, 27, 35, 42]` en `doel = 27`. Schrijf twee `assert`-regels (D2.3): één die de preconditie controleert vóór de aanroep, en één die de postconditie controleert na de aanroep. Zet het getal 4 er niet in: de regels moeten voor elk doel werken. Tip: `sorted(lijst)` geeft een gesorteerde kopie.
+
+**d.** (uitleggen, vwo) Neem nu `lijst = [35, 9, 21, 42, 4, 27, 13]`, die niet gesorteerd is. Zoek elk van de zeven getallen op met `binair_zoeken`. Bij welke getallen geeft het programma toch het goede antwoord? Wat zegt dat over een test op een lijst die de preconditie schendt?

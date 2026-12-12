@@ -9,14 +9,14 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.9 De kortste route: een algoritme op een graaf (voor vwo B1.10). Deze les leunt alleen op B1.7 |
-| **Volgende les** | B2.2 Stapel en wachtrij |
+| **Volgende les** | B2.2 Tupels en records |
 | **Voorkennis** | een lijst maken, een element opvragen met een index (vanaf 0) en `len` (D1.13); een dictionary in een lijst en `["sleutel"]` (D1.16, D1.17); `None` als "niets" (D1.11); `for` met `range()` (D1.8); stappen tellen en de verdubbelproef: twee keer zoveel getallen, hoeveel keer zoveel werk (B1.7). Vwo, opdracht 5: een functie die een lijst verandert via zijn parameter (vwo-opdrachten D1.13 en D1.14), voor 5b `while` (D1.7), en voor 5c de klassen uit D1.26. Nieuw in 5b is de schrijfwijze `is not None` ("is niet niets"); het werkblad legt hem in één zin uit |
 
 **Aanname over B1.7 en de rest van B1.** De leerlingen kennen de gewoonte om stappen te tellen, het ergste geval, en de verdubbelproef (+1, × 2, × 4). Ik gebruik het woord "lineair" voor "twee keer zoveel". Voor "blijft gelijk" zeg ik alleen die woorden; het woord "constant" laat ik weg, want B1.7 heeft het niet.
 
-**Aansluiting op B2.2 en verder.** Deze les belooft twee dingen over B2.2. Slide 21: een stapel heeft een beperking die iets oplevert. En bij controle 4 en opdracht 3b: "de nieuwste achteraan in de rij zetten" komt terug. B2.2 doet beide: de stapel op een lijst zet het nieuwste achteraan met `append` (B2.2, slide 7). B2.2 gebruikt de telregels van deze les en opent met een ophaalvraag over voorin invoegen in een keten. B2.3 gebruikt de woorden knoop en wijzer en `None` als einde. De vergelijking "welke structuur voor welke taak" begint hier en wordt in B2.5 samengevat; daar beloof ik de leerlingen niets over.
+**Aansluiting op B2.2 en verder.** Deze les belooft de klas niets over latere lessen, behalve dat het vergelijken van structuren doorgaat. B2.2 (tupels en records) gaat over een ander soort vraag: hoe bewaar je één ding met meerdere eigenschappen, naast de rij van gelijke dingen van vandaag. B2.3 gebruikt de woorden knoop en wijzer en `None` als einde. De vergelijking "welke structuur voor welke taak" begint hier en wordt in B2.4 samengevat; daar beloof ik de leerlingen niets over.
 
-**Wat deze les niet doet.** Geen verwijderen uit een keten, geen keten met een staartwijzer of dubbele wijzers (bewust: de telregel "achteraan toevoegen kost n" is het punt), geen formele O-notatie, en geen klassen voor havo. Hoe dictionaries van binnen zo snel zoeken, hoort bij de hashtabel (B2.6, alleen vwo).
+**Wat deze les niet doet.** Geen verwijderen uit een keten, geen keten met een staartwijzer of dubbele wijzers (bewust: de telregel "achteraan toevoegen kost n" is het punt), geen formele O-notatie, en geen klassen voor havo.
 
 Woorden in deze les: **rij** (alle elementen naast elkaar in vakjes met een index; vakterm **array**: dit is wat een Python-lijst van binnen is), **keten** (elk element in een eigen knoop, aan elkaar vast met wijzers; vakterm **gekoppelde lijst**), **knoop** (een element met een wijzer), **wijzer** (zegt waar de volgende knoop is), **kop** (de wijzer naar de eerste knoop). Het woord **index** blijft voor een plek in een rij. De nummers van de vakjes van het geheugen in de Python-code (slide 14) noem ik "vakjesnummer", zodat ze niet verward worden met de plaats in de keten.
 
@@ -71,7 +71,7 @@ Loopt de les uit: sla slide 14 (de code) over en doe `pak` op het bord op een ka
 - Mondeling erbij: "Python springt hier in één keer naar vakje 4." Ik zeg niet waarom dat kan. Dat komt aan het eind van de ontdekking terug.
 - Tweede ophaalvraag, mondeling, uit B1.7 (een eerdere unit): "Lineair zoeken kost bij 1000 namen 1000 vergelijkingen. Hoeveel keer zoveel stappen kost het bij 2000 namen?" Twee keer zoveel. Ik kies een leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Zegt iemand "één erbij", dan haalt hij binair zoeken (B1.3) door elkaar met lineair zoeken; dat komt terug bij controle 3.
 
-**Slide 3, overzicht van de unit (binnen dezelfde drie minuten).** B2.1 is de eerste les van unit B2, dus ik laat in één minuut zien wat de unit oplevert: elke manier om gegevens te bewaren past bij andere taken, en we vergelijken ze door stappen te tellen. Vandaag rij en keten; daarna stapel en wachtrij, bomen en grafen. De ontdekking van de les verklap ik niet.
+**Slide 3, overzicht van de unit (binnen dezelfde drie minuten).** B2.1 is de eerste les van unit B2, dus ik laat in één minuut zien wat de unit oplevert: elke manier om gegevens te bewaren past bij andere taken, en we vergelijken ze door stappen te tellen. Vandaag rij en keten; daarna tupels en records, en bomen. De ontdekking van de les verklap ik niet.
 
 ## Uitleg in kleine stappen
 
@@ -182,9 +182,9 @@ Ik loop eerst langs de leerlingen die bij moment 2 of 3 twijfelden. Wie bij mome
 2. Bij 500 namen: hoeveel stappen kost een nieuwe naam voorin, in de rij en in de keten? (doel 2; rij 501, keten 2)
 3. Index 300 opvragen: rij of keten, en waarom? Ik zeg erbij dat er nooit wordt ingevoegd. (doel 3; de rij: één stap tegen 301)
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: rij 501 en keten 2 … %, omgedraaid (rij 2 en keten 501) … %, anders … %. Vraag 3: rij … %, keten … %. Is minder dan 80% goed bij vraag 2, dan toon ik aan het begin van B2.2 slide 6 van deze les (voorin invoegen, zes stappen tegen twee) en laat ik de klas de stappen nog een keer tellen, voordat de ophaalvraag van B2.2 begint.
+Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: rij 501 en keten 2 … %, omgedraaid (rij 2 en keten 501) … %, anders … %. Vraag 3: rij … %, keten … %. Is minder dan 80% goed bij vraag 2, dan toon ik aan het begin van de volgende les slide 6 van deze les (voorin invoegen, zes stappen tegen twee) en laat ik de klas de stappen nog een keer tellen.
 
-Slide 21 is de vooruitblik: bij een rij en een keten kom je overal bij. Soms is dat te veel. Een stapel borden pak je alleen van boven. Wat levert die beperking op? Dat is B2.2.
+Slide 21 is de vooruitblik: een rij en een keten bewaren veel gelijke dingen achter elkaar. Maar hoe bewaar je één ding met meerdere eigenschappen, zoals een leerling met naam, klas en cijfer? Dat is B2.2.
 
 ## Differentiatie havo/vwo
 

@@ -28,7 +28,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1: de primaire sleutel. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Wie A kiest, kent de sleutel niet. Dan ga ik terug naar C5.1, de kolom leerling_id. Wie C of D kiest, raadt.
 Vervolgvraag, mondeling: "En als twee verschillende scholen allebei een leerling 12 hebben?" Ik laat het even hangen: daar komen we vandaag op terug.
-Tweede vraag mondeling, uit B2.4: "Wat is in een graaf een knoop en wat is een kant?" Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
+Tweede vraag mondeling, uit B1.9: "Wat is in een graaf een knoop en wat is een kant?" Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het in eigen woorden herhalen.
 -->
 
 ---
@@ -134,7 +134,7 @@ clicks: 4
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:15 tot 0:20). Eén nieuw idee: de triple. Bij elke klik hoort één feit. Ik zeg bij elke klik dezelfde drie zinnen: "Wie of wat is het onderwerp?" "Wat is het predicaat, dus wat is het verband?" "Wat is het object?"
-Klik 1: "Sam woont in Utrecht. Onderwerp: Sam. Predicaat: woont in. Object: Utrecht. Twee knopen en één pijl. Dit is een graaf, zoals in B2.4: knopen en kanten, maar nu staat er een tekst op elke pijl."
+Klik 1: "Sam woont in Utrecht. Onderwerp: Sam. Predicaat: woont in. Object: Utrecht. Twee knopen en één pijl. Dit is een graaf, zoals in B1.9: knopen en kanten, maar nu staat er een tekst op elke pijl."
 Klik 2: "Noor woont in Houten. Dezelfde vorm, andere knopen."
 Klik 3: "Sam is trainer van Rijnoord. Sam is weer onderwerp. Sam heeft nu twee pijlen weg."
 Klik 4: "Rijnoord is hier object van klik 3 en onderwerp van dit feit. Een knoop kan beide zijn. Zo hangen de bronnen aan elkaar: bij Utrecht komen twee pijlen aan, uit twee bronnen."

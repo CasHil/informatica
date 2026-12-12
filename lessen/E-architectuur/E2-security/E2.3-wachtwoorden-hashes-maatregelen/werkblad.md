@@ -141,6 +141,21 @@ woorden = ["zomer", "welkom", "voetbal", "pizza", "wachtwoord"]
 
 **c.** (uitleggen) Wat leer je hieruit over een wachtwoord dat een gewoon woord is?
 
+## Opdracht 7: vier soorten maatregelen (extra, huiswerk)
+
+Een virus komt binnen via een onbekende usb-stick op een schoolcomputer. Welke soort maatregel is elk van deze vier: preventie, detectie, repressie of correctie?
+
+| Maatregel | Soort |
+| --- | --- |
+| De virusscanner geeft alarm | |
+| Een back-up terugzetten | |
+| De computer van het netwerk halen | |
+| Geen onbekende usb-sticks meer gebruiken | |
+
+**b.** (uitleggen) Een risicoanalyse weegt kans en schade. Waarom doet een school eerst een back-upsysteem voordat ze een dure beveiliging tegen een kleine kans neemt?
+
+.................................................................................................
+
 ## Wat snap je nog niet?
 
 Schrijf één vraag op voor het begin van de volgende les.

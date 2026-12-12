@@ -63,6 +63,20 @@ Uitvoer: **3**.
 
 **d.** (I) 24 en 9 geeft 3; 35 en 14 geeft 7. Het algoritme geeft het grootste getal waardoor `a` en `b` allebei deelbaar zijn (de grootste gemene deler). Het is een van de oudste algoritmen die we kennen: het staat al bij Euclides, ruim 2000 jaar geleden.
 
+**e.** (T2) Pseudocode:
+
+```text
+invoer: a, b
+ZOLANG a ≠ b
+    ALS a > b
+        a ← a − b
+    ANDERS
+        b ← b − a
+uitvoer: a
+```
+
+Eigen woorden zijn goed ("a wordt a min b", "zolang a en b niet gelijk zijn"), als elke stap precies is en de herhaling een stopvoorwaarde heeft. Flowchart: begin, parallellogram "invoer: a, b", ruit "a ≠ b ?". Ja: ruit "a > b ?"; ja: rechthoek "a ← a − b"; nee: rechthoek "b ← b − a"; beide pijlen gaan terug naar de eerste ruit. Nee (dus a = b): parallellogram "uitvoer: a", einde. Let op bij het nakijken: een ruit heeft twee uitgaande pijlen met "ja" en "nee" erbij; de herhaling is een pijl die terugloopt naar de ruit, geen aparte vorm. Veelgemaakte fouten: een rechthoek in plaats van een ruit voor de vraag, en een flowchart zonder pijl terug (dan is er geen herhaling).
+
 ## Opdracht 4
 
 **a.** (T1)
@@ -93,6 +107,8 @@ IndexError: list index out of range
 3 is ongeldige invoer: het algoritme belooft alleen iets voor veelvouden van 5. In woorden staat er bij stap 4 "neem de volgende munt", maar er is geen volgende munt.
 
 **d.** (T1) `wisselgeld(0)` geeft `[]`: de lus begint niet eens, er hoeft niets terug. Dat is een randgeval dat goed gaat. `wisselgeld(5)` geeft `[5]`, na vijf munten die niet passen.
+
+**e.** (T1) De gaten, in volgorde: `bedrag > 0`, `≤`, `bedrag − munten[i]` en `ANDERS`. De ruit "past de munt?" hoort bij de regel `ALS munten[i] ≤ bedrag`. Het vierkant op de nee-tak hoort bij `ANDERS` met `i ← i + 1`: "neem de volgende munt". Veelgemaakte fout: `<` in plaats van `≤` (dan past een munt van precies het bedrag niet) of het aftrekken vergeten.
 
 ## Opdracht 5
 

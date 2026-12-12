@@ -49,6 +49,8 @@ Het langste stuk uitleg achter elkaar is het hangslot op slide 12: 5 minuten, na
 
 **Loopt de les uit:** slide 9 (hoeveel sleutels zijn genoeg) vervalt; de rekenopdracht staat op het werkblad (opdracht 6, dan huiswerk voor iedereen). Daarna kort ik het zelfstandig werken in tot opdracht 3a tot en met 3c. De vwo-slide en het exit-ticket gaan nooit weg.
 
+**Aansluiting op het examenprogramma (SLO-handreiking, E2).** De handreiking noemt symmetrische en asymmetrische (public key) encryptie en onloochenbaarheid. Op slide 6 krijgt "dezelfde sleutel aan beide kanten" de naam symmetrische versleuteling, op slide 13 krijgt het open slot met de private sleutel de naam asymmetrische versleuteling. In de sprekersnotities van slide 13 staat ook de digitale handtekening (onderteken met de private sleutel, controleer met de publieke): dat is onloochenbaarheid uit E2.1. Geen extra slides of tijd; leerlingen hoeven de twee woorden alleen te kennen.
+
 ## Voorkennis activeren
 
 **Slide 2, 3 minuten (controle 1).** Een vreemde leest mee op open wifi: welke eigenschap? Iedereen schrijft een letter en steekt op mijn teken tegelijk op.

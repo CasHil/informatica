@@ -20,7 +20,8 @@ Aan het eind van deze les kan de leerling:
 
 1. in een dilemma de belanghebbenden **noemen** en bij elk de waarde die hij belangrijk vindt (begrijpen). Je laat het zien door bij het dilemma twee belanghebbenden met hun waarde op te schrijven;
 2. bij een maatregel een argument voor en een argument tegen **formuleren**, en een voorwaarde bedenken die het dilemma kleiner maakt (toepassen). Je laat het zien door elk argument met een reden ("want") op te schrijven, plus een voorwaarde;
-3. een eigen keuze **onderbouwen** met een argument en het sterkste tegenargument (evalueren; vwo: ook de keuze langs drie ethische lenzen bekijken). Je laat het zien door keuze, argument en tegenargument op te schrijven.
+3. een eigen keuze **onderbouwen** met een argument en het sterkste tegenargument (evalueren; vwo: ook de keuze langs drie ethische lenzen bekijken). Je laat het zien door keuze, argument en tegenargument op te schrijven;
+4. een keuze van een ICT-professional **toetsen** aan een beroepscode, met de regel erbij (toepassen). Je laat het zien door bij een situatie de regel van de VRI-gedragscode te noemen die erop past en te zeggen wat die vraagt.
 
 Waarom dit ertoe doet: de wet zegt wat mag, niet wat goed is. Wie later een systeem bouwt of kiest, moet kunnen uitleggen wie er wint, wie er inlevert en waarom dat te verantwoorden is.
 
@@ -37,15 +38,16 @@ De doelen komen op slide 6, na het trapspel. Dat is bewust: de leerlingen merken
 | 0:17 | Voordoen, stap 2 en controle 2 | 9, 10 | Denkt hardop: voor en tegen | Kijkt, kiest het argument |
 | 0:22 | Uitleg stap 3 en controle 3 | 11, 12 | Drie vragen die het dilemma kleiner maken | Kiest de vraag |
 | 0:26 | Uitleg stap 4 en controle 4 | 13, 14 | Drie ethische lenzen | Kiest de lens |
-| 0:30 | Begeleide inoefening, controle 5 | 15 | Ik doe, wij doen, jij doet met de schoolapp | Werkblad opdracht 3 |
-| 0:36 | Zelfstandig werken | 16 | Loopt rond | Werkblad, eigen route |
-| 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:28 | Uitleg stap 5 en controle 4b | 15, 16 | De beroepscode (VRI) | Kiest de regel |
+| 0:30 | Begeleide inoefening, controle 5 | 17 | Ik doe, wij doen, jij doet met de schoolapp | Werkblad opdracht 3 |
+| 0:36 | Zelfstandig werken | 18 | Loopt rond | Werkblad, eigen route |
+| 0:45 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
 
-Tijd: 3 + 9 + 1 + 4 + 5 + 4 + 4 + 6 + 9 + 4 + 1 = 50 minuten.
+Tijd: 3 + 9 + 1 + 4 + 5 + 4 + 2 + 2 + 6 + 9 + 4 + 1 = 50 minuten (stap 4 is korter: lenzen en controle 4 samen 2 minuten, stap 5 de beroepscode 2 minuten).
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 4 minuten, waarin de klas vanaf klik 3 de drie zinnen meezegt.
 
-Loopt de les uit: sla stap 4 (slide 13 en 14, de lenzen) over en geef ze alleen aan vwo bij opdracht 5 op papier uit; havo merkt er niets van. Controle 4 vervalt dan ook. Sla het exit-ticket nooit over.
+Loopt de les uit: sla stap 5 (slide 15 en 16, de beroepscode) over en geef opdracht 7 als huiswerk met de regels op papier, of sla stap 4 (slide 13 en 14, de lenzen) over en geef ze alleen aan vwo bij opdracht 5 op papier uit; havo merkt er niets van. Controle 4 vervalt dan ook. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -69,6 +71,7 @@ Tweede vraag, mondeling, uit F2.2 (een eerdere unit): "In F2.2 noemde je het ste
 | 2 | 9, 10 | Een argument is een bewering met een reden, en hoort bij iemand | Weerleggen en tegenargumenten ordenen |
 | 3 | 11, 12 | Drie vragen maken een dilemma kleiner: nodig, minder ingrijpend, nee kunnen zeggen | Een volledige juridische toets |
 | 4 | 13, 14 | Drie lenzen: gevolgen, plichten en rechten, deugden | De namen van de stromingen |
+| 5 | 15, 16 | Een beroepscode: afspraken voor wie ICT-werk doet, met vertrouwelijk omgaan met gegevens als eerste regel | Alle tien de gedragsregels; tuchtrecht in detail |
 
 **Ontdekken (slide 3 tot en met 5, 9 minuten).**
 
@@ -104,9 +107,10 @@ Vijf controlemomenten. Elk moment: iedereen antwoordt tegelijk op een wisbordje,
 | 2 | 10 | Welke zin is een argument tegen de gezichtsdeur? | D (een gelekt gezicht kun je niet vervangen) | 2 | Slide 9, klik 4: bewering plus reden. Vraag bij A tot C: "Waarom?" |
 | 3 | 12 | Een pasje kan ook. Welke vraag hoort daarbij? | A (kan het minder ingrijpend?) | 2 | Slide 11 opnieuw, met het pasje als voorbeeld |
 | 4 | 14 | "Het mag niet, want je hebt recht op je gezicht." Welke lens? | B (plichten en rechten) | 3 | Slide 13: bij elke lens één voorbeeldzin voorlezen en laten raden |
+| 4b | 16 | Je ziet als webbouwer klantgegevens. Mag je er reclame voor je eigen bedrijf mee sturen? | B (nee, alleen voor het doel waarvoor ze zijn gegeven) | 4 | Gedragsregel 5 voorlezen en het voorbeeld herhalen met een ziekenhuisadministratie |
 | 5 | 15 | Eén voorwaarde voor de locatie-app op het wisbordje | zie hieronder | 2 | Opdracht 3c klassikaal |
 
-**Begeleide inoefening (slide 15, 6 minuten), werkblad opdracht 3.** De schoolapp deelt je locatie met mentor en ouders, van 7:30 tot 17:00 (verzonnen).
+**Begeleide inoefening (slide 17, 6 minuten), werkblad opdracht 3.** De schoolapp deelt je locatie met mentor en ouders, van 7:30 tot 17:00 (verzonnen).
 
 - Ik doe: de belanghebbenden en de waarden (3a), met de drie zinnen.
 - Wij doen: één argument voor en één tegen (3b), in tweetallen, daarna klassikaal.
@@ -126,7 +130,7 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Alleen starten als moment 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en het zelfstandig werken inkorten. Werkblad en pen volstaan; geen computer.
+**Slide 18, 9 minuten.** Alleen starten als moment 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en het zelfstandig werken inkorten. Werkblad en pen volstaan; geen computer.
 
 De instructie telt mee in de negen minuten en staat ook op de slide:
 
@@ -145,12 +149,13 @@ De instructie telt mee in de negen minuten en staat ook op de slide:
 | 5a, 5b | verdieping | Ethische analyse van trede 4: drie lenzen en eigen keuze | extra | in de les | 8 |
 | 5c, 5d | synthese | De wet tegenover goed, en jij als bouwer | extra | huiswerk | 8 |
 | 6 | verdieping | De kantine betaalt met gezichten | huiswerk | huiswerk | 10 |
+| 7 | toepassing | Een ICT-dilemma toetsen aan de VRI-gedragscode | huiswerk | huiswerk | 5 |
 
-Per route: havo 1 + 3 + 5 = 9 minuten, vwo 1 + 8 = 9 minuten. Wie bij moment 3 of 5 onder de 80% bleef, werkt de eerste minuten met mij aan opdracht 3c, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat je argument een reden heeft?". Huiswerk: opdracht 6 voor iedereen, ongeveer 10 minuten, niet inleveren. Vwo ook 5c en 5d (ongeveer 8 minuten) en het extra deel van opdracht 6 (ongeveer 5 minuten). Havo maakt opdracht 4e af als dat niet lukte: ongeveer 2 minuten extra.
+Per route: havo 1 + 3 + 5 = 9 minuten, vwo 1 + 8 = 9 minuten. Wie bij moment 3 of 5 onder de 80% bleef, werkt de eerste minuten met mij aan opdracht 3c, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 en 3 vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat je argument een reden heeft?". Huiswerk: opdracht 6 en 7 voor iedereen, ongeveer 15 minuten, niet inleveren. Vwo ook 5c en 5d (ongeveer 8 minuten) en het extra deel van opdracht 6 (ongeveer 5 minuten). Havo maakt opdracht 4e af als dat niet lukte: ongeveer 2 minuten extra.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Briefje met naam, inleveren bij de deur.
+**Slide 19, 4 minuten.** Briefje met naam, inleveren bij de deur.
 
 1. Noem twee belanghebbenden bij de gezichtsdeur en bij elk de waarde. (doel 1)
 2. Geef één argument voor en één tegen de gezichtsdeur. (doel 2)
@@ -159,7 +164,7 @@ Per route: havo 1 + 3 + 5 = 9 minuten, vwo 1 + 8 = 9 minuten. Wie bij moment 3 o
 
 Na de les noteer ik per vraag het percentage: goed … %, fout … %. Bij vraag 2 let ik op de reden bij het argument. Is minder dan 80% goed bij vraag 2, dan oefen ik "bewering, want reden" in de eerste minuut van de volgende les, met de zin "Een gelekt gezicht kun je niet vervangen"; F4.1 heeft daar geen vast slot voor.
 
-Slide 18 is de vooruitblik: wat als niet de school maar iemand anders je gegevens wil hebben? Dat is F4.1.
+Slide 20 is de vooruitblik: wat als niet de school maar iemand anders je gegevens wil hebben? Dat is F4.1.
 
 ## Differentiatie havo/vwo
 
@@ -197,4 +202,5 @@ Slide 18 is de vooruitblik: wat als niet de school maar iemand anders je gegeven
   - dat de AI-verordening het afleiden van emoties van mensen op school verbiedt, behalve om medische of veiligheidsredenen (artikel 5 lid 1 onder f), sinds 2 februari 2025;
   - dat dataminimalisatie (AVG art. 5 lid 1 onder c) de basis is voor de vraag "kan het minder ingrijpend?".
 - De drie ethische lenzen zijn standaard begrippen uit de ethiek (gevolgen, plichten en rechten, deugden). De namen van de stromingen (gevolgenethiek of utilisme, plichtethiek, deugdethiek) staan alleen in de sprekersnotities. Tip: gebruik de termen van je eigen methode als die afwijken.
+- **Beroepscode (A4, doel 4).** Bron: Gedragscode VRI, Vereniging Register voor Informatici, versie 2021 (https://www.vri.nl/wp-content/uploads/2021/08/GedragscodeVRI-2021.pdf, pdf van 21 april 2021), geraadpleegd op 12 december 2026. De SLO-handreiking schoolexamen informatica havo/vwo noemt de VRI gedragscode als voorbeeld van een beroepscode (geraadpleegd 12 december 2026). Uit de code: een Register Informaticus (RI) onderschrijft **vijf algemene uitgangspunten** (deskundigheid, betrouwbaarheid, zorgvuldigheid, professionele onafhankelijkheid, collegialiteit) en **tien gedragsregels**; de code zegt dat bij een conflict tussen uitgangspunten een zorgvuldige afweging nodig is. Een klacht kan naar de tuchtrechtinstantie van de VRI, die kan variëren van een berisping tot royement. Gebruikt in de les: gedragsregel 2 (bewust zijn van de gevolgen voor de samenleving), 5 (vertrouwelijk behandelen en alleen gebruiken voor het doel waarvoor ze verstrekt zijn), 6 (handelen toetsbaar) en 8 (niet meewerken aan systemen die personen of het algemeen belang schaden of strijdig zijn met het recht). De volledige tekst staat in de pdf; zeg nooit uit het hoofd "de code verbiedt …".
 - Alle gegevens, scholen en personen in de les zijn verzonnen. Er staat geen echt incident in.

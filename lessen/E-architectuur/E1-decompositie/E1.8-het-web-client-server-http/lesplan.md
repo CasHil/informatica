@@ -10,7 +10,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.7 Het internet: adressen, namen en routes |
 | **Volgende les** | E1.9 Een app ontleden in lagen |
-| **Voorkennis** | DNS zet een naam om in een adres en routers geven pakketjes door (E1.7); een pakketje heeft een ontvanger en een afzender (E1.6); de drie lagen fysiek, logisch en toepassing (E1.1); tekst is bij de computer een rij nummers, zoals A is 65 (C4.4) |
+| **Voorkennis** | DNS zet een naam om in een adres en routers geven pakketjes door (E1.7); een pakketje heeft een ontvanger en een afzender (E1.6); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
 **Aansluiting op E1.6 en E1.7.** E1.7 eindigt waar het pakketje bij de server aankomt; deze les kijkt wat er in dat pakketje zit. HTTP is de afspraak van de toepassingslaag (de bovenste van de vier netwerklagen uit E1.6): ik zeg dat één keer bij slide 5. Transport, internet en verbinding komen hier niet terug; E1.9 brengt alles samen. Het woord "methode" gebruik ik alleen voor GET in een verzoek; in D1.15 is een methode iets anders (een functie van een object). Ik zeg dat in een zin als een leerling erover struikelt.
 
@@ -55,7 +55,7 @@ Tijdsom: 4 (voorkennis) + 8 (ontdekken) + 1 (doelen) + 5 (stap 1 en controle 1) 
 - Wie A of D kiest, slaat het opzoeken over: een router kan niets met een naam (het rollenspel van vorige les).
 - Wie C kiest, ziet alleen het eindresultaat.
 - Vervolgvraag, mondeling: "Het pakketje komt aan bij de server. Wat zit erin?" Dat is de opmaat naar het ontdekken.
-- Tweede vraag, mondeling, uit C4.4: "Een HTTP-bericht is gewone tekst. Hoe bewaart een computer de letter A?" Goed: als een nummer (65), in een byte. Dat heb ik straks nodig: een verzoek is tekst, dus nummers. Zegt een leerling "als een plaatje van de letter", dan zeg ik het antwoord en ga ik door.
+- Tweede vraag, mondeling, uit E1.6: "Een pakketje heeft een kop en een inhoud. Wat staat er in de kop?" Goed: Aan en Van, en het stuknummer. Dat heb ik straks nodig: een HTTP-bericht heeft ook een kop met afspraken. Zegt een leerling "de inhoud", dan zeg ik het antwoord en ga ik door.
 - Uitkomst van het exit-ticket van E1.7: was minder dan 80% goed bij vraag 3, dan vraag ik mondeling: "Welk deel van het adres leest een router?" en zeg ik: "Elke router kent alleen de volgende stap voor het begin van het adres." Dat kost een halve minuut, niet meer.
 - Ik wacht na elke mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 

@@ -65,6 +65,14 @@ Andere goede uitkomsten tellen mee als ze een reden noemen. Een leerling kan bij
 
 (T2) Geen vaste antwoorden. Een goed antwoord noemt twee belanghebbenden met waarde (bijvoorbeeld de kantine: gemak en snelheid; de leerling: privacy), een argument voor en een tegen met "want" (tegen: je gezicht is geen wachtwoord), een keuze en minstens één voorwaarde (bijvoorbeeld: ook met een pas kunnen betalen, gegevens niet langer bewaren dan nodig). Vwo: bij twee lenzen noemt de leerling of ze hetzelfde antwoord geven.
 
+## Opdracht 7
+
+**a.** (T1) Regel 1: gegevens alleen gebruiken voor het doel waarvoor ze zijn gegeven (gedragsregel 5 van de VRI-gedragscode, versie 2021). De andere twee staan niet in de code.
+
+**b.** (I) Voor: de baas beslist, de klant merkt niets en het scheelt tijd. Tegen: de school gaf de gezichten voor de deur, niet voor een test; de gegevens zijn gevoelig; en de code zegt dat je handelen toetsbaar moet zijn. Een argument heeft een reden.
+
+**c.** (I) Eigen keuze met een reden. Goed: weigeren en een alternatief voorstellen (testgegevens verzinnen, toestemming vragen), uitleggen waarom, en zo nodig een collega of leidinggevende erbij halen. Het gaat om het eigen handelen, niet om "dat is mijn baan niet". Bij vwo kan de leerling een lens noemen.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Bijvoorbeeld school (veiligheid) en leerling (privacy); ook ouders (zorg) of leverancier (winst). Fout: alleen de leerling en de school noemen zonder waarde, of een waarde bij de verkeerde persoon.

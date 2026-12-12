@@ -31,7 +31,7 @@ Welke vuistregel wordt het meest overtreden?
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F1.2: de vuistregelkaart mag erbij. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: C. Een rood randje zegt niet wat er mis is en wat je kunt doen.
 Wie A kiest: het scherm laat wel iets zien, maar niet wat er mis is.
-Tweede vraag, mondeling, uit C4.5: "Een kleur op een scherm is een mengsel van drie getallen. Welke drie?" (rood, groen en blauw). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks bij de kegeltjes.
+Tweede vraag, mondeling, uit C4.4: "Een kleur op een scherm is een mengsel van drie getallen. Welke drie?" (rood, groen en blauw). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks bij de kegeltjes.
 Vervolgvraag, nog zonder antwoord: "Wie ziet dat rode randje niet?" Ik laat de vraag even hangen en kom er op slide 3 op terug.
 -->
 
@@ -95,7 +95,7 @@ clicks: 2
 
 <!--
 UITLEG stap 1 (0:10 tot 0:13). Eén nieuw idee: je ziet kleur doordat drie soorten kegeltjes samen een verschil meten.
-Verbinding: je weet uit C4.5 dat een scherm kleuren mengt uit rood, groen en blauw. Je oog doet iets vergelijkbaars: L (lang), M (middel) en S (kort).
+Verbinding: je weet uit C4.4 dat een scherm kleuren mengt uit rood, groen en blauw. Je oog doet iets vergelijkbaars: L (lang), M (middel) en S (kort).
 Klik 0: twee lampjes. De klas let op welk lampje bij L of bij M het grootst is; na klik 2 verklaart een leerling waarom het verschil weg is. De klas voorspelt: "Wat gebeurt er als de M-kegeltjes niet werken?" Wisbordje: dezelfde kleur of een andere?
 Klik 1: de hersenen vergelijken L en M. Bij rood is L groter, bij groen is M groter. Dat verschil is "rood" tegenover "groen".
 Klik 2: zonder M blijft alleen L over. Beide lampjes geven hier 70. Het verschil is weg.

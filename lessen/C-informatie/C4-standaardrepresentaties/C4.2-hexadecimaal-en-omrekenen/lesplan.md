@@ -12,7 +12,7 @@
 | **Volgende les** | C4.3 Negatieve getallen en kommagetallen |
 | **Voorkennis** | binair, bit, byte en de kaarten 8, 4, 2, 1 (C4.1), `//` en `%` (D1.4), een tekst als rij tekens met een index (D1.15, alleen opdracht 5c) |
 
-Aanname over de buren: ik neem aan dat C4.5 (Beeld: pixels en kleur) uitlegt hoe een scherm kleuren mengt, wat een pixel is en wat 24 bits per pixel betekent. Daarom gebruik ik kleuren hier alleen als context om hex te oefenen: een kleurcode is drie bytes, elk als twee hextekens, en ik laat in de les niets zien over mengen of over pixels. Ik neem ook aan dat C4.3 de volgende les is en dat daar negatieve getallen en kommagetallen komen: de afsluiting van deze les kondigt dat aan.
+Aanname over de buren: ik neem aan dat C4.4 (Beeld: pixels en kleur) uitlegt hoe een scherm kleuren mengt, wat een pixel is en wat 24 bits per pixel betekent. Daarom gebruik ik kleuren hier alleen als context om hex te oefenen: een kleurcode is drie bytes, elk als twee hextekens, en ik laat in de les niets zien over mengen of over pixels. Ik neem ook aan dat C4.3 de volgende les is en dat daar negatieve getallen en kommagetallen komen: de afsluiting van deze les kondigt dat aan.
 
 ## Leerdoelen
 

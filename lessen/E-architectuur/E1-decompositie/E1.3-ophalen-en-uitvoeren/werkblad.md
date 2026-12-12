@@ -131,6 +131,22 @@ print(geheugen[11])
 
 **d.** (uitleggen) Wat gebeurt er als je de regel `teller = teller + 1` weglaat? Reken eerst na wat de machine doet. Probeer het daarna uit (stop met de rode knop in Thonny).
 
+## Opdracht 7: de onderdelen van de computer (extra, huiswerk)
+
+De computer van de les heeft een processor, een werkgeheugen, invoer en uitvoer, verbonden door een bus.
+
+**a.** (onthouden) Welke twee delen heeft de processor? Wat doet elk deel?
+
+.................................................................................................
+
+**b.** (uitleggen) Waar staan het programma en de getallen waarmee het rekent? Waarom is het handig dat ze in hetzelfde geheugen staan?
+
+.................................................................................................
+
+**c.** (uitleggen) Er is maar één bus voor opdrachten én getallen. Waarom kan de processor daardoor soms moeten wachten?
+
+.................................................................................................
+
 ## Bijlage: geheugenbladen (voor het geheugen, niet laten zien)
 
 **Geheugenblad 1**

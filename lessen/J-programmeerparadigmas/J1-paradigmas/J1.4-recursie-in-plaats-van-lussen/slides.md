@@ -35,7 +35,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit D1.8 en D1.14: een lus met een totaal.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is C: het vakje begint met 0 en krijgt daarna drie keer een nieuwe waarde. Wie A kiest, kijkt naar de lijst en niet naar het vakje. Wie B kiest, ziet alleen begin en eind. Wie D kiest, vergeet de beginwaarde 0.
 Vervolgvraag mondeling: "Hoe vaak is de inhoud van dat ene vakje veranderd?" Vier keer. Dat veranderen is straks het hele idee.
-Tweede ophaalvraag mondeling, uit B2.2: "Je legt borden op een stapel. Welk bord pak je als eerste weer weg?" Het laatste dat erop kwam. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de kaders die op elkaar liggen.
+Tweede ophaalvraag mondeling, uit het dagelijks leven: "Je legt borden op een stapel. Welk bord pak je als eerste weer weg?" Het laatste dat erop kwam. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de kaders die op elkaar liggen.
 -->
 
 ---

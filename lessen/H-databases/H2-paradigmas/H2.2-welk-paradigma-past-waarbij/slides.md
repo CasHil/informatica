@@ -214,7 +214,7 @@ clicks: 3
 
 <!--
 UITLEG stap 4 (0:19 tot 0:22). De klas voorspelt eerst, vóór de eerste klik: "Je wilt weten wie je bereikt in 1, 2, 3, 4 stappen via vrienden. Wat verandert er in de tabelvorm als het aantal stappen groeit?" Ze schrijven één woord op het wisbordje.
-Klik 0: één stap. Links een korte zoekopdracht (vriendschap is de tabel met paren die elkaar kennen, in beide richtingen). Rechts de lus op de graaf, in rondes (breedte eerst, B2.4), plus één aanroep.
+Klik 0: één stap. Links een korte zoekopdracht (vriendschap is de tabel met paren die elkaar kennen, in beide richtingen). Rechts de lus op de graaf, in rondes, plus één aanroep.
 Klik 1, 2, 3: bij elke extra stap komt er links een regel JOIN bij: je koppelt dezelfde tabel opnieuw. Je moet het aantal stappen vooraf weten. Rechts verandert alleen het getal in de aanroep.
 Ik zeg: "In de tabel is elke stap een extra koppeling in de tekst van de zoekopdracht. In de graaf is een stap gewoon een ronde van dezelfde lus."
 Ik zeg er eerlijk bij dat SQL het ook kan met een recursieve zoekopdracht (WITH RECURSIVE). Dat is veel ingewikkelder om te schrijven en hoort niet bij de kern.

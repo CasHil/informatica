@@ -29,7 +29,7 @@ n = ........  phi = ........  d = ........
 
 ## Opdracht 2: het programma
 
-Typ of kopieer dit programma in je editor (Thonny of een andere).
+Typ of kopieer dit programma in je editor (Thonny of een andere). Twee hulpfuncties zijn nieuw: `ord("A")` geeft het nummer van een letter in Python (65 voor de A) en `chr(65)` geeft bij dat nummer de letter terug. Met `ord(letter) - 64` wordt A dus 1, B wordt 2 en zo verder.
 
 ```python
 n = 55

@@ -91,3 +91,19 @@ Yara stuurt voor elk pakketje dat aankomt een korte bevestiging terug: "stuk 2 o
 **b.** Een bevestiging van stuk 2 raakt verloren. Wat doet Sam? Wat heeft Yara dan twee keer?
 
 **c.** Hoe herkent Yara dat dubbele stuk? Waar kijkt ze naar?
+
+## Opdracht 7: vier, vijf en zeven lagen (extra, huiswerk)
+
+**a.** (onthouden) Hoeveel lagen heeft het TCP/IP-model, en hoeveel het OSI-model?
+
+.................................................................................................
+
+**b.** (uitleggen) Welke laag van ons model met vier lagen is bij TCP/IP in tweeën gesplitst? Hoe heten de twee delen en wat doet elk?
+
+.................................................................................................
+
+.................................................................................................
+
+**c.** (toepassen) Een pakketje gaat over een netwerkkabel. Noem de laag in het model met vier lagen en in het model met vijf lagen die bij de kabel zelf hoort.
+
+.................................................................................................

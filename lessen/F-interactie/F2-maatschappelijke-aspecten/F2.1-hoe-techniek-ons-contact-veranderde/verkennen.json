@@ -49,5 +49,61 @@
       "Bereik: brief, telegram en telefoon bereiken één huis. Sms bereikt één persoon. Chat en videobellen bereiken een groep tegelijk.",
       "Blijvendheid: van een telefoongesprek of videobellen blijft niets over. Brief, telegram en sms bewaar je zelf. Een chat blijft ook bij het bedrijf achter. Chat is als enige hoog op alle drie."
     ]
+  },
+  {
+    "component": "PullPush",
+    "slug": "market-pull-en-technology-push",
+    "titel": "Market pull en technology push",
+    "stappen": 6,
+    "intro": "Een nieuwe uitvinding komt op twee manieren in de wereld. Bij **market pull** vragen mensen er al om en bedenkt iemand het antwoord. Bij **technology push** is er eerst de techniek en zoekt iemand er daarna een gebruik bij. Je ziet zes uitvindingen op volgorde van opkomst. Klik op **Volgende** voor de volgende uitvinding en kies zelf: pull of push. Daarna zie je het antwoord met de reden.",
+    "opdrachten": [
+      {
+        "vraag": "Kies bij alle zes de uitvindingen. Hoeveel had je goed?",
+        "antwoord": "Het goede antwoord is: digitale fotografie push, sms push, internetwinkelen pull, deeleconomie pull, tablet push en slimme speaker push. Het gaat om de reden: was er vooraf een vraag?"
+      },
+      {
+        "vraag": "Waarom is de sms een voorbeeld van technology push, terwijl bijna iedereen hem later gebruikte?",
+        "antwoord": "Bij de uitvinding vroeg niemand om een tekstbericht op de telefoon: het was bedoeld voor berichten van het telefoonbedrijf zelf. De vraag groeide pas toen mensen het zelf gingen gebruiken."
+      },
+      {
+        "vraag": "Bedenk een uitvinding die jij gebruikt. Was er eerst een vraag of eerst de techniek?",
+        "antwoord": "Eigen antwoord. Een goed antwoord noemt een reden: vroeg iemand er voor de uitvinding al om? Vaak is het allebei: de techniek komt eerst en groeit pas als er een vraag is."
+      }
+    ],
+    "kern": "Market pull: de vraag is er eerst en de techniek antwoordt. Technology push: de techniek is er eerst en het gebruik volgt. In het echt werken ze vaak samen.",
+    "begrippen": [
+      {
+        "term": "Deeleconomie",
+        "uitleg": "Mensen delen spullen, kamers of ritten met elkaar via een website of app, zoals een kamer verhuren aan een reiziger."
+      }
+    ]
+  },
+  {
+    "component": "SlimmeWoning",
+    "slug": "internet-of-things",
+    "titel": "Internet of things",
+    "stappen": 7,
+    "intro": "Het **internet of things** zijn dingen met een internetverbinding die zelf gegevens versturen, zoals een thermostaat of een deurbel met camera. Ze maken het leven makkelijker, maar wat in huis gebeurt, gaat daardoor ook naar buiten. Je ziet een huis met vier kamers. Klik op **Volgende**: er komt steeds een apparaat bij en rechts zie je wat het doorgeeft. Aan het eind zie je wie de gegevens kan zien.",
+    "opdrachten": [
+      {
+        "vraag": "Wat weet het bedrijf achter de thermostaat, en wat de slimme speaker? Klik naar stap 3.",
+        "antwoord": "De thermostaat geeft door wanneer er iemand thuis is en hoe warm je het wilt. De speaker geeft door wat je zegt en vraagt."
+      },
+      {
+        "vraag": "Klik naar stap 6. Waarom zeggen de gegevens samen meer dan elk apart?",
+        "antwoord": "Samen laten ze zien wanneer je thuis bent, hoe je huis eruitziet, wat je zegt en hoe je slaapt. Dat zegt iets over je hele leven thuis."
+      },
+      {
+        "vraag": "Klik naar stap 7. Welke vier groepen kunnen de gegevens zien, en wie bepaalt dat?",
+        "antwoord": "Jij zelf, je gezin, het bedrijf achter het apparaat en anderen bij een lek of inbraak. Jij kiest wat je aanzet, maar wat het bedrijf ermee doet en hoe goed het beveiligd is, heb je niet in de hand."
+      }
+    ],
+    "kern": "Apparaten in huis die met internet verbonden zijn, geven gegevens door aan bedrijven. Samen laten ze veel zien van je persoonlijke leven, en wie ze kan zien hangt van meer af dan van jou.",
+    "begrippen": [
+      {
+        "term": "Persoonlijke sfeer",
+        "uitleg": "Wat privé is: je huis, je gedachten, je gewoontes. Daar kijkt niet zomaar iemand in."
+      }
+    ]
   }
 ]

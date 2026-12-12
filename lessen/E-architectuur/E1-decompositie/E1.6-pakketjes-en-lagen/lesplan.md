@@ -10,7 +10,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.5 Van broncode naar machinecode |
 | **Volgende les** | E1.7 Het internet: adressen, namen en routes |
-| **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), het besturingssysteem als software in de logische laag (E1.4), een bit dat omvalt en de pariteitsbit die dat verraadt (C4.8) |
+| **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), het besturingssysteem als software in de logische laag (E1.4), een lijst met genummerde onderdelen waarin je ziet dat er één mist (algemene kennis, geen les) |
 
 **Aansluiting op de buren.** E1.1 heeft de drie lagen ingevoerd met precies deze woorden en op slide 5 gezegd dat er "andere indelingen in lagen" bestaan. Ik gebruik vandaag de vier netwerklagen toepassing, transport, internet en verbinding en leg ze naast de drie lagen van E1.1 zonder ze te vermengen. E1.5 eindigt met de vooruitblik "een bericht van jouw computer naar een andere computer, met papieren pakketjes". E1.7 neemt van deze les over: het pakketje met buitenkant (Aan, Van, stuknummer), "router" als woord voor een tussenstation, en de ophaalvraag "wat moest buiten op elk pakketje staan?" (goed: voor wie het is en van wie, plus het stuknummer); E1.8 gebruikt de vier netwerklagen. Ik leer hier geen echte adressen, namen of routes: tussenstations kiezen in het spel zelf een buur. De woorden protocol, DNS, IP en HTTP komen niet voor.
 
@@ -40,13 +40,14 @@ De doelen komen op slide 7, na het spel. Dat is een bewuste keuze: de leerlingen
 | 0:19 | Uitleg stap 2: eigen weg, verlies | 10, 11 | Laat vier pakketjes door het netwerk reizen, wisbordvraag | Voorspelt, antwoordt op controle 2 |
 | 0:23 | Voordoen | 12 | Denkt hardop bij het in elkaar zetten van de zin | Kijkt, zegt de volgende stap mee |
 | 0:26 | Uitleg stap 3: vier lagen | 13, 14 | Laat de lagen als dozen in dozen zien, wisbordvraag | Voorspelt, antwoordt op controle 3 |
-| 0:29 | Begeleide inoefening | 15, 16 | Ik doe, wij doen, jij doet met situaties | Werkblad opdracht 1, controle 4 |
-| 0:34 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:29 | Uitleg stap 4: vijf en zeven lagen | 15 | Laat vier, vijf en zeven lagen naast elkaar zien | Zegt welke laag gesplitst wordt |
+| 0:31 | Begeleide inoefening | 16, 17 | Ik doe, wij doen, jij doet met situaties | Werkblad opdracht 1, controle 4 |
+| 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
 
 Het langste stuk uitleg achter elkaar is stap 1 (slide 8) of stap 2 (slide 10): ongeveer 3 minuten, daarna doet de klas steeds iets (een wisbordvraag).
 
-Tijden bij elkaar: 4 (voorkennis) + 3 (ronde 1) + 5 (ronde 2) + 1 (nabespreking) + 1 (naam) + 1 (doelen) + 4 (stap 1) + 4 (stap 2) + 3 (voordoen) + 3 (stap 3) + 5 (begeleid) + 12 (zelfstandig) + 4 (afsluiting) = 50 minuten.
+Tijden bij elkaar: 4 (voorkennis) + 3 (ronde 1) + 5 (ronde 2) + 1 (nabespreking) + 1 (naam) + 1 (doelen) + 4 (stap 1) + 4 (stap 2) + 3 (voordoen) + 3 (stap 3) + 2 (stap 4) + 5 (begeleid) + 10 (zelfstandig) + 4 (afsluiting) = 50 minuten.
 
 Loopt de les uit: sla controle 2 (slide 11) over en kort het zelfstandig werken in tot 9 minuten; opdracht 3 wordt dan huiswerk. Sla het exit-ticket nooit over. Loopt het spel uit, stop ronde 1 na twee minuten: het gaat om de chaos, niet om het einde.
 
@@ -60,7 +61,7 @@ Loopt de les uit: sla controle 2 (slide 11) over en kort het zelfstandig werken 
 - Wie D kiest, weet de lagen niet meer; laat slide 6 van E1.1 (de drie lagen) nog eens zien.
 - Bij minder dan 80% goed herhaal ik in één minuut de drie lagen van E1.1 voor ik het spel start.
 - E1.5 beloofde: bij veel foute antwoorden op vraag 1 van het exit-ticket ("Python is een andere taal" in plaats van "de processor kent alleen machinecode") ga ik nu één minuut terug naar de kleine machine van E1.3 en E1.5 voor ik het spel start.
-- Tweede vraag, mondeling, uit C4.8: "Eén bit valt onderweg om. Hoe merkt de ontvanger dat met één extra bit?" Goed: hij telt de enen en komt op een oneven aantal (de pariteitsbit klopt niet). Dat is het idee dat vandaag terugkomt: de ontvanger moet zelf merken dat er iets niet klopt. Zegt een leerling "dat ziet hij zo", dan is C4.8 niet blijven hangen; ik zeg het antwoord en ga door.
+- Tweede vraag, mondeling: "Je krijgt van een brief van vier bladzijden alleen de bladzijden 1, 2 en 4. Hoe merk je dat er één mist?" Goed: aan de nummers, bladzijde 3 ontbreekt. Dat is het idee dat vandaag terugkomt: de ontvanger moet zelf merken dat er iets niet klopt. Zegt een leerling "dat zie je zo", dan vraag ik waaraan; de nummers zijn het antwoord.
 - Na de klik: "Die app zit in de toepassingslaag. Maar de foto moet naar een telefoon aan de andere kant van de stad. Hoe komt die daar?" Ik laat de vraag hangen; het spel is het antwoord.
 
 ## Uitleg in kleine stappen
@@ -72,7 +73,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 | 0 | 3 tot 6 | Een stukje bericht heeft een buitenkant nodig; een gemist stuk vraag je opnieuw (zelf ontdekt, daarna de naam) | Geen echte adressen, geen woord protocol |
 | 1 | 8 | De buitenkant heeft drie dingen: Aan, Van en het stuknummer | Hoe een adres er echt uitziet (E1.7) |
 | 2 | 10 | Elk pakketje neemt zijn eigen weg, dus de volgorde klopt niet vanzelf en een pakketje kan verloren gaan | Hoe de routers de weg kiezen (E1.7), hoe het verlies precies ontdekt wordt |
-| 3 | 13 | Het netwerk heeft vier lagen met elk één klus | Het woord protocol, andere modellen met zeven lagen |
+| 3 | 13 | Het netwerk heeft vier lagen met elk één klus | Het woord protocol |
+| 4 | 15 | Ons model is een vereenvoudiging: TCP/IP heeft vijf lagen (verbinding wordt datalink en fysiek), OSI zeven | Wat elke OSI-laag precies doet, protocollen per laag |
 
 **Ontdekken (slide 3 tot en met 6, 10 minuten).** Het pakketjesspel met papier, in groepjes van zeven.
 
@@ -83,6 +85,8 @@ Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leer
 5. **Nabespreking (slide 5, 1 minuut).** "Wat stond er op de buitenkant?" Op het bord: Aan, Van, stuknummer (en "van 4"). Vragen: "Waarom Van?", "Kwamen de strookjes in dezelfde volgorde aan?", "Wat deed een tussenstation?" (lezen en doorgeven). Dan slide 6: zo'n stukje met buitenkant heet een pakketje, en een tussenstation heet in het echt een router.
 
 **Verbinding:** op slide 13 leg ik de vier netwerklagen naast de drie lagen van E1.1 (de app is de toepassingslaag, wifi en kabel zijn de fysieke laag), en het voordoen van slide 12 koppel ik aan de laag transport (van vorige stap naar nieuwe stap).
+
+**Vijf en zeven lagen (slide 15, 2 minuten).** Aansluiting op het examenprogramma (SLO-handreiking, E1): "de TCP/IP-architectuur kent vijf lagen en de OSI-architectuur zelfs zeven". Ons model met vier lagen blijft het werkmodel; slide 15 zet het naast de twee officiële modellen op één raster. Klik 1: bij TCP/IP is de laag verbinding gesplitst in datalink (afspraken tussen twee buren) en fysiek (kabel of radiosignaal). Klik 2: bij OSI is de toepassing gesplitst in toepassing, presentatie en sessie, en heet internet daar netwerk. De leerlingen hoeven presentatie en sessie niet uit te leggen, alleen de drie modellen naast elkaar te kunnen zetten. Controle: "In welke laag van TCP/IP zit het wifi-signaal?" (fysiek). De twee minuten gaan van het zelfstandig werken af (12 naar 10 minuten). Onderdeel: component `LagenModellen.vue` (nieuw, met een eigen pagina op /vis/); `LagenReis.vue` is niet veranderd.
 
 **Demo's (slide 8, 10 en 13).** De klas voorspelt eerst: op slide 8 welke drie dingen op de buitenkant staan, op slide 10 welk pakketje het eerst aankomt, op slide 13 wie het bericht in stukken knipt. Ik zeg waarop ze letten: op slide 8 op elke regel die erbij komt, op slide 10 op de weg per pakketje en op slide 13 op de klus per laag. Daarna verklaart een leerling het verschil met zijn voorspelling.
 
@@ -111,9 +115,9 @@ Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | 1 | 9 | Een pakketje heeft alleen Aan en Van. Wat kan Yara niet? | A (de stukjes op volgorde zetten) | 1 | Slide 8 nog een keer, klik 4 apart: wat gaat er mis zonder dit regeltje? |
 | 2 | 11 | Aangekomen: 4, 2, 1. Wat doet Yara? | D (stuk 3 opnieuw vragen) | 2 | Slide 10, klik 5 tot 9 nog een keer; vraag wat Sam de tweede keer stuurde |
 | 3 | 14 | Welke laag knipt een bericht in genummerde stukjes? | B (transport) | 3 | Slide 13, klik 2 nog een keer: wat staat er op de buitenkant van deze laag? |
-| 4 | 16 | Een pakketje gaat over wifi. Welke laag? | D (verbinding) | 3 | Opdracht 1e en 1f eerst klassikaal; zelfstandig werken met twee minuten inkorten |
+| 4 | 17 | Een pakketje gaat over wifi. Welke laag? | D (verbinding) | 3 | Opdracht 1e en 1f eerst klassikaal; zelfstandig werken met twee minuten inkorten |
 
-**Begeleide inoefening (slide 15 en 16, 5 minuten), werkblad opdracht 1.**
+**Begeleide inoefening (slide 16 en 17, 5 minuten), werkblad opdracht 1.**
 
 - Ik doe situatie a: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
 - Wij doen b en c: de klas zegt voor, ik schrijf. Bij c: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
@@ -136,9 +140,9 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 1e en 1f klassikaal doen en het zelfstandig werken inkorten tot 9 minuten. Er is geen computer nodig. De eerste minuut gaat naar uitdelen en opstarten.
+**Slide 18, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 1e en 1f klassikaal doen en het zelfstandig werken inkorten tot 7 minuten. Er is geen computer nodig. De eerste minuut gaat naar uitdelen en opstarten.
 
-De instructie telt mee in de twaalf minuten en staat ook op de slide:
+De instructie telt mee in de tien minuten en staat ook op de slide:
 
 - Wat: havo opdracht 1e, 1f, 2 en 3; vwo opdracht 2, 3 en 4.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
@@ -164,7 +168,7 @@ Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1e 
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 3 minuten, slide 19 de vooruitblik.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 19, 3 minuten, slide 20 de vooruitblik.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Waarom heeft een pakketje een buitenkant? (doel 1)
 2. Pakketje 2 van 5 mist. Wat doet de ontvanger? (doel 2)
@@ -173,7 +177,7 @@ Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1e 
 
 Na de les noteer ik per antwoord het percentage. Vraag 2: alleen stuk 2 opnieuw vragen … % goed, alles opnieuw … %, raden of doorlezen … %, anders … %. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.7 bij de ophaalvraag één extra mondelinge vraag: "Een stuk mist. Wat vraagt de ontvanger opnieuw?" Is vraag 3 onder de 80%, dan vraag ik er in E1.7 één keer om de vier lagen te noemen.
 
-Slide 19 is de vooruitblik: in het spel kozen tussenstations zelf een buur. Hoe doet een echte router dat, en hoe ziet een adres er echt uit? E1.7 gaat daar over.
+Slide 20 is de vooruitblik: in het spel kozen tussenstations zelf een buur. Hoe doet een echte router dat, en hoe ziet een adres er echt uit? E1.7 gaat daar over.
 
 ## Differentiatie havo/vwo
 

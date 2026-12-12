@@ -107,3 +107,17 @@ Stap 4 van de slimme deur: camera's in de gangen volgen waar je loopt.
 De kantine van het Lindehof wil dat leerlingen met hun gezicht betalen, zonder pas of telefoon. Schrijf in je schrift: twee belanghebbenden met hun waarde, een argument voor, een argument tegen, en wat jij kiest met minstens één voorwaarde.
 
 Vwo, ook (ongeveer 5 minuten): bekijk je keuze met twee lenzen. Geven ze hetzelfde antwoord?
+
+## Opdracht 7: een beroepscode (huiswerk, ongeveer 5 minuten, niet inleveren)
+
+Je werkt als ICT-er bij het bedrijf dat de gezichtsdeur van het Lindehof bouwt (verzonnen). Je ziet dat de gezichtsbestanden van de school ook worden gebruikt om een nieuw product te testen voor een andere klant. Je baas zegt: "Dat merkt niemand."
+
+**a.** Welke regel van de VRI-gedragscode past hierbij? Kies uit: (1) gegevens alleen gebruiken voor het doel waarvoor ze zijn gegeven, (2) altijd de goedkoopste oplossing kiezen, (3) nooit nee zeggen tegen een klant.
+
+**b.** Wat doe je? Schrijf een argument voor en een argument tegen doen wat je baas zegt.
+
+...........................................................................................
+
+**c.** Wat kies je, en wie kun je erover aanspreken?
+
+...........................................................................................

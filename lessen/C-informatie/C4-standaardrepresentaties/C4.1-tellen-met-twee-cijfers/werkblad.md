@@ -107,3 +107,13 @@ Met je vingers kun je normaal tot 10 tellen. Als elke vinger een bit is (omhoog 
 **a.** Tot welk getal kun je met één hand tellen? Welke vingers staan omhoog bij 19?
 
 **b.** Tot welk getal kun je met twee handen tellen?
+
+## Opdracht 8: extra, Romeins of binair
+
+De Romeinen schreven 14 als XIV. In binair is het 1110.
+
+**a.** Schrijf 19 als Romeins getal. Welke tekens tel je op en welke trek je af?
+
+**b.** In 14 staat een 1 voor tien. In 41 staat dezelfde 1 voor één. Leg uit: verandert de waarde van een X in een Romeins getal ook als je hem op een andere plek zet? Let op IX en XI.
+
+**c.** Waarom is een stelsel waarin de plek de waarde bepaalt handiger voor een computer dan Romeinse getallen? Noem twee redenen.

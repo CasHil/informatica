@@ -31,7 +31,7 @@ Je browser stuurt `GET /over.html HTTP/1.1`. Schrijf de letter op je wisbordje.
 VOORKENNIS (0:00 tot 0:04). Ophalen uit E1.8: HTTP als afspraak tussen browser en server, en uit E1.6/E1.7: wat een router doet.
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C. Wie A kiest, denkt dat een computer wel kan raden: vandaag blijkt dat dat niet kan. Wie B kiest, denkt dat het merk ertoe doet: dat ontkrachten we straks met de standaard. Wie D kiest, geeft de router een taak die hij niet heeft (hij geeft pakketjes door, E1.7).
-Tweede ophaalvraag, mondeling, uit C4.4: "Een telefoon stuurt de letter A als het getal 65. Waarom leest een andere computer dat weer als A?" Wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: allebei gebruiken ze dezelfde tabel (ASCII of Unicode). Zegt de leerling "dat raadt hij", dan zeg ik dat dit vandaag nog terugkomt.
+Tweede ophaalvraag, mondeling, uit E1.8: "Wat staat er in de eerste regel van een HTTP-antwoord?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: de statuscode, zoals 200 OK. Zegt de leerling "dat weet ik niet", dan zeg ik dat de afspraken van vandaag daar ook over gaan.
 Na de klik zeg ik: "Een afspraak. Maar wat spreek je dan precies af? Dat gaan jullie zelf uitzoeken, met een briefje."
 -->
 

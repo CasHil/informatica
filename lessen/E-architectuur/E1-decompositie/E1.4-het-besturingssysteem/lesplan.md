@@ -39,13 +39,14 @@ De doelen komen op slide 7, na het rollenspel. Dat is een bewuste keuze: de leer
 | 0:18 | Uitleg stap 2: eigen geheugen | 10, 11 | Laat zien wat het besturingssysteem doet bij een overtreding | Voorspelt, antwoordt op controle 2 |
 | 0:21 | Voordoen en stap 3: vraag het besturingssysteem | 12 | Denkt hardop bij "Opslaan", benoemt de lagen | Kijkt, voorspelt, zegt de laag |
 | 0:26 | Samenvatting en controle | 13, 14, 15 | Zet de vier taken op een rij, twee wisbordvragen | Antwoordt op controle 3 en 4 |
-| 0:29 | Begeleide inoefening | 16 | Ik doe, wij doen, jij doet met situaties | Werkblad opdracht 1, controle 5 |
-| 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:29 | Uitleg: het DBMS in de logische laag | 16 | Laat een vraag van een app via het DBMS naar de bestanden gaan | Zegt in welke laag het DBMS zit |
+| 0:31 | Begeleide inoefening | 17 | Ik doe, wij doen, jij doet met situaties | Werkblad opdracht 1, controle 5 |
+| 0:37 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
+| 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 5 minuten, waarin de klas voorspelt en per klik de laag noemt.
 
-Tijden bij elkaar: 4 + 9 + 1 + 4 + 3 + 8 + 6 + 11 + 4 = 50 minuten.
+Tijden bij elkaar: 4 + 9 + 1 + 4 + 3 + 8 + 2 + 6 + 9 + 4 = 50 minuten.
 
 Loopt de les uit: kort het zelfstandig werken in tot 8 minuten en maak opdracht 3 huiswerk (extra huiswerk: ongeveer 4 minuten). Laat slide 13 staan: controle 3 en doel 2 steunen erop. Sla het exit-ticket nooit over. Is de klas groot en duurt het rollenspel te lang, laat ronde 1 dan na twee minuten stoppen: het gaat om de chaos, niet om het einde.
 
@@ -110,9 +111,9 @@ Vijf controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt t
 | 2 | 11 | Spel schrijft in vakjes van Chat. Wat doet het besturingssysteem? | C (weigert en stopt Spel) | 2 | Ronde 2 met drie zinnen navertellen |
 | 3 | 14 | Je sluit een beamer aan en er komt beeld. Welke taak? | D (apparaten aansturen) | 2 | Slide 13: bij elke taak één eigen voorbeeld laten bedenken |
 | 4 | 15 | In welke laag werkt het besturingssysteem? | B (logische laag) | 3 | Slide 12 nog een keer, alleen de lagen benoemen |
-| 5 | 16 | Situatie 4 (usb-stick): welke taak? | Apparaten | 2 | Situatie 4 hardop met de klas doen en één extra situatie bedenken |
+| 5 | 17 | Situatie 4 (usb-stick): welke taak? | Apparaten | 2 | Situatie 4 hardop met de klas doen en één extra situatie bedenken |
 
-**Begeleide inoefening (slide 16, 6 minuten), werkblad opdracht 1.**
+**Begeleide inoefening (slide 17, 6 minuten), werkblad opdracht 1.**
 
 - Ik doe situatie a: "Twee programma's, één processor: dat gaat over beurten. Dus processor."
 - Wij doen b en c: de klas zegt voor, ik schrijf.
@@ -130,15 +131,17 @@ Wat de foute antwoorden betekenen:
 - Moment 4, antwoord A: denkt dat het besturingssysteem hardware is. Het is software die hardware beheert.
 - Moment 4, antwoord C: verwart het met de apps die de leerling zelf gebruikt.
 
+**Het DBMS (slide 16, 2 minuten).** Aansluiting op het examenprogramma (SLO-handreiking, E1): de logische laag bevat het besturingssysteem, talen en compilers, het DBMS en het netwerk. Dit besturingssysteem is het eerste, de vertalers komen in E1.5, het netwerk in E1.6 tot en met E1.9. Slide 16 laat het DBMS (database management system) zien als het programma tussen een app en de gegevensbestanden: de app stelt zijn vraag in SQL, het DBMS controleert, zoekt in de bestanden (met hulp van het besturingssysteem) en geeft het antwoord. Een tweede app gebruikt hetzelfde DBMS. Controle, mondeling: "In welke laag zit het DBMS?" (logische laag). De tijd gaat van het zelfstandig werken af (11 naar 9 minuten). Onderdeel: component `DbmsReis.vue` (nieuw, met een eigen pagina op /vis/). SQL zelf leren valt buiten deze les (domein C).
+
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders eerst opdracht 1e en 1f klassikaal doen en het zelfstandig werken inkorten tot 8 minuten. Er is geen computer nodig; wie klaar is, begint aan de huiswerkopdrachten.
+**Slide 18, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders eerst opdracht 1e en 1f klassikaal doen en het zelfstandig werken inkorten tot 8 minuten. Er is geen computer nodig; wie klaar is, begint aan de huiswerkopdrachten.
 
-De instructie telt mee in de elf minuten en staat ook op de slide:
+De instructie telt mee in de negen minuten en staat ook op de slide:
 
 - Wat: havo opdracht 1e, 1f, 2 en 3; vwo opdracht 2, 3 en 5.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: elf minuten, met de timer op de slide.
+- Hoe lang: negen minuten, met de timer op de slide.
 - Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
 - Het werk: ik kijk tijdens het rondlopen mee. Opdracht 4 en 6 doe je thuis.
 - Klaar: begin aan opdracht 4.
@@ -160,7 +163,7 @@ Wie bij moment 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdr
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 3 minuten, slide 19 de vooruitblik.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 19, 3 minuten, slide 20 de vooruitblik.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
 
 1. Je typt terwijl muziek speelt, op één processor. Hoe kan dat? (doel 1)
 2. Noem drie taken van het besturingssysteem. (doel 2)
@@ -169,7 +172,7 @@ Wie bij moment 4 of 5 onder de 80% zat, werkt de eerste minuten met mij aan opdr
 
 Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage. Vraag 1: goed (de processor wisselt van beurt) … %, "twee dingen tegelijk" … %, anders … %. Vraag 2 en 3: goed … %, fout … %. Is bij vraag 1 minder dan 80% goed, dan begin ik E1.5 met één minuut extra over de beurten (zie E1.5, Voorkennis activeren).
 
-Slide 19 is de vooruitblik: de processor begrijpt alleen machinecode, jouw Python-programma is dat niet. Wie vertaalt? E1.5 gaat daar over.
+Slide 20 is de vooruitblik: de processor begrijpt alleen machinecode, jouw Python-programma is dat niet. Wie vertaalt? E1.5 gaat daar over.
 
 ## Differentiatie havo/vwo
 

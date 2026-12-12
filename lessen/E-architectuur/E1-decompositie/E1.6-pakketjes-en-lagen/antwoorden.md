@@ -57,6 +57,14 @@ Open vraag. Wat telt: de buitenkant heeft Aan, Van en stuk "n van 5". **a.** (T1
 
 **c.** (I) Aan het stuknummer: twee pakketjes met "stuk 2 van 5". Yara gooit er één weg en stuurt opnieuw een bevestiging.
 
+## Opdracht 7
+
+**a.** (R) TCP/IP: vijf lagen. OSI: zeven lagen.
+
+**b.** (T1) De laag verbinding. Die splitst in datalink (de afspraken tussen twee buren: wie mag zenden, voor wie is het) en fysiek (de kabel of het radiosignaal zelf, dus hoe de bits als stroom, licht of radiogolf verstuurd worden).
+
+**c.** (T2) In het model met vier lagen is dat verbinding, in het model met vijf lagen fysiek (de kabel zelf).
+
 ## Exit-ticket
 
 1. (R) Aan zodat tussenstations weten waarheen, Van zodat de ontvanger kan antwoorden, het stuknummer zodat de volgorde en een ontbrekend stuk te zien zijn (doel 1). Veelgemaakte antwoorden: "voor de veiligheid" of "zodat het sneller gaat" (de buitenkant gaat over bezorgen en ordenen, niet over geheimhouding of snelheid); alleen Aan noemen (dan weet de ontvanger niet van wie, en niet in welke volgorde).

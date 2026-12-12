@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, me
 - Wie B kiest (internet), denkt dat het adres onderweg verandert. De kop internet blijft gelijk tot de server.
 - Wie C of D kiest, ziet niet welke kop over de volgende buur gaat.
 - L1.2 beloofde: wie op het exit-ticket "internet" schreef, krijgt nu één minuut herhaling. Dat doe ik zo: L1.2 slide 10 (klik 1 en 2) en de zin "De router vervangt alleen de kop verbinding."
-- Tweede vraag, mondeling, uit C4.8: "Bij 1000101 hoort even pariteit. Welk bit komt erbij?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: 1 (er zijn drie enen, met dit bit vier). Wie 0 zegt, telde de enen niet; ik laat het op het bord zien. Dat gebruik ik straks: ook een ontvanger moet kunnen merken dat er iets mis is.
+- Tweede vraag, mondeling, uit E1.6: "Een pakketje heeft een stuknummer. Waarvoor is dat nuttig?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: de ontvanger ziet aan het nummer welk stuk ontbreekt en kan dat stuk opnieuw vragen. Zegt de leerling "voor de volgorde", dan klopt dat deels; ik vul het ontbrekende stuk aan. Dat gebruik ik straks: ook een ontvanger moet kunnen merken dat er iets mis is.
 - Bij minder dan 80% goed neem ik één minuut: de reis van het pakketje, kort.
 - Na de klik: "Die reis ging goed. Vandaag gaat het mis: wat als een pakketje onderweg zoekraakt? Dat gaan jullie zelf uitzoeken."
 

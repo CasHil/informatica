@@ -107,48 +107,5 @@
         "uitleg": "Het telefoonboek van het internet: het zet de naam van een website om in het IP-adres van de server."
       }
     ]
-  },
-  {
-    "component": "HttpStatus",
-    "slug": "http-statuscodes",
-    "titel": "HTTP-statuscodes",
-    "intro": "Als je een website opent, stuurt je browser een **verzoek** in gewone tekst en antwoordt de server met een **antwoord**, ook in gewone tekst. In de eerste regel van het antwoord staat een **statuscode**: een getal dat zegt of het gelukt is. Aan dat getal weet de browser wat hij moet doen, en aan het eerste cijfer weet jij wie er iets fout deed. Kies hieronder een code en lees het verzoek, het antwoord en wat de browser ermee doet.",
-    "begrippen": [
-      {
-        "term": "Browser en server",
-        "uitleg": "De browser is het programma waarmee je websites opent. De server is de computer die de website bewaart en je pagina's terugstuurt."
-      },
-      {
-        "term": "Kopregel",
-        "uitleg": "Een regel met extra informatie over het bericht, in de vorm Naam: waarde. Bijvoorbeeld Content-Length, de lengte van de inhoud in bytes."
-      },
-      {
-        "term": "Statuscode",
-        "uitleg": "Een getal van drie cijfers aan het begin van het antwoord. 2xx betekent gelukt, 3xx doorverwezen, 4xx een fout in het verzoek, 5xx een fout bij de server."
-      }
-    ],
-    "opdrachten": [
-      {
-        "vraag": "Kies 404. Aan wie ligt de fout, en wat zegt het eerste cijfer daarover?",
-        "antwoord": "De server werkt, maar kent de pagina niet: het verzoek was fout (een verkeerd of verouderd adres). Een 4 vooraan betekent: fout in het verzoek."
-      },
-      {
-        "vraag": "Kies 500. Waarom helpt het niet om je adres te controleren?",
-        "antwoord": "Een 5 vooraan betekent een fout bij de server. Het verzoek was in orde, de server liep zelf vast. De beheerder moet het herstellen."
-      },
-      {
-        "vraag": "Kies 301. Hoeveel verzoeken doet de browser, en welk adres staat in Location?",
-        "antwoord": "Twee. Het eerste krijgt een 301 met Location https://www.voorbeeld.nl/rooster.html. De browser vraagt dat adres zelf op en krijgt daarop een 200."
-      },
-      {
-        "vraag": "Kies 200. Hoe lang is de inhoud van het antwoord, en waar lees je dat?",
-        "antwoord": "42 bytes. Dat staat in de kopregel Content-Length. De tekst <html><body><h1>Rooster</h1></body></html> bestaat uit 42 tekens."
-      },
-      {
-        "vraag": "Wat is het verschil in wat de browser doet bij een 200 en bij een 404, terwijl er in allebei een pagina wordt teruggestuurd?",
-        "antwoord": "Bij 200 is het de pagina die je wilde. Bij 404 is het een mededeling dat die pagina er niet is. De code vertelt de browser (en een zoekmachine) welke van de twee het is."
-      }
-    ],
-    "kern": "Een HTTP-antwoord begint met een statuscode. 2xx betekent gelukt, 3xx doorverwezen (de browser gaat zelf naar het nieuwe adres), 4xx een fout in het verzoek en 5xx een fout bij de server."
   }
 ]

@@ -8,7 +8,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.8 Fouten ontdekken en herstellen (andere lessenreeks); in dit domein bouwt de les voort op C3.2 Representaties vergelijken |
+| **Vorige les** | C4.6 Compressie (andere lessenreeks); in dit domein bouwt de les voort op C3.2 Representaties vergelijken |
 | **Volgende les** | C5.2 Vragen stellen met SELECT en WHERE |
 | **Voorkennis** | lijst van dictionaries, index en sleutel, `for` over een lijst (D1.13, D1.14, D1.16, D1.17); gegevens in meer vormen, en een sleutel die voor elk ding anders is (C3.1, C3.2) |
 

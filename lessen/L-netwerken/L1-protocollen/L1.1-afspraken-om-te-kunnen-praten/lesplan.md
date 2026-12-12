@@ -59,7 +59,7 @@ Het langste stuk uitleg achter elkaar is stap 3 met het voordoen op slide 12 en 
 - Wie B kiest (zelfde merk), denkt dat het merk ertoe doet. Dat ontkrachten we bij controle 4.
 - Wie D kiest (de router vertaalt), geeft de router een taak die hij niet heeft. Herhaal in één zin uit E1.7: een router geeft pakketjes door aan de volgende.
 - Bij minder dan 80% goed neem ik één minuut: HTTP is een afspraak, de browser stuurt zo'n regel, de server antwoordt met een statuscode (E1.8).
-- Tweede vraag, mondeling, uit C4.4: "Een telefoon stuurt de letter A als het getal 65. Waarom leest een andere computer dat weer als A?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: allebei gebruiken ze dezelfde tabel (ASCII of Unicode). Een leerling die zegt "dat raadt hij", zie ik straks terug bij controle 4.
+- Tweede vraag, mondeling, uit E1.8: "Wat staat er in de eerste regel van een HTTP-antwoord?" Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Goed: de statuscode, zoals 200 OK. Een leerling die zegt "dat weet ik niet", zie ik straks terug bij controle 4.
 - Slide 3, een halve minuut binnen de vier minuten. De eerste les van de unit krijgt een overzicht: nu wat een protocol is (L1.1), daarna lagen (L1.2), dan verlies en drukte (L1.3 en L1.4), tot slot een eigen protocol bouwen (L1.5). Ik ga er niet op in; het eerste punt is vandaag.
 - Na de klik: "Een afspraak. Maar wat spreek je dan precies af? Dat gaan jullie zelf uitzoeken, met een briefje."
 

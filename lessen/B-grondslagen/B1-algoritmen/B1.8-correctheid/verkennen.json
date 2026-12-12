@@ -394,5 +394,61 @@
       }
     ],
     "kern": "Een goede testverzameling bevat bijzondere gevallen: een lege lijst, één getal, gelijke getallen en een fout in het laatste paar. Slaag je voor alle tests, dan heb je vertrouwen, maar nog geen bewijs."
+  },
+  {
+    "component": "PreEnPost",
+    "dia": 15,
+    "slug": "preconditie-en-postconditie",
+    "titel": "Preconditie en postconditie",
+    "begrippen": [
+      {
+        "term": "Binair zoeken",
+        "uitleg": "Een manier om een getal in een lijst te vinden: kijk naar het getal in het midden, en gooi de helft weg waar het gezochte getal niet kan staan. Dat werkt alleen als de lijst van klein naar groot staat."
+      },
+      {
+        "term": "Laag, midden en hoog",
+        "uitleg": "Het stuk van de lijst waarin het gezochte getal nog kan staan loopt van plek `laag` tot plek `hoog`. `midden` is de plek in het midden daarvan. De plekken zijn genummerd vanaf 0."
+      }
+    ],
+    "intro": "Een algoritme belooft alleen iets als de invoer klopt. Wat vooraf waar moet zijn, heet de **preconditie**: de voorwaarde vooraf. Wat het algoritme daarna belooft, heet de **postconditie**: de garantie achteraf. Hier zoekt binair zoeken hetzelfde getal in dezelfde zeven getallen. Links staan ze op volgorde en klopt de voorwaarde, rechts staan ze door elkaar. Eerst wordt de voorwaarde gecontroleerd, dan loopt het zoeken ronde voor ronde, en aan het eind wordt de garantie gecontroleerd met een test. Ga met **Volgende** door de stappen en vergelijk de twee kanten.",
+    "stappen": 6,
+    "stappenMax": 7,
+    "instellingen": {
+      "doel": {
+        "label": "Het getal dat je zoekt",
+        "uitleg": "Kies een getal tussen 0 en 99. Probeer ook een getal dat niet in de lijst staat.",
+        "min": 0,
+        "max": 99,
+        "stap": 1
+      },
+      "lijst": {
+        "label": "De getallen",
+        "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 8). Links worden ze gesorteerd, rechts blijven ze zoals je ze typt.",
+        "max": 8
+      }
+    },
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst wat binair zoeken rechts teruggeeft, waar de lijst niet gesorteerd is. Klik daarna naar het einde.",
+        "antwoord": "Het geeft −1 terug, terwijl 27 wel in de lijst staat, op plek 5. In ronde 1 kijkt het naar plek 3 (42), denkt dat 27 links moet staan en gooit de rechterhelft weg, juist waar 27 staat. De garantie klopt dus niet."
+      },
+      {
+        "vraag": "Is de fout rechts de schuld van binair zoeken?",
+        "antwoord": "Nee. De garantie geldt alleen als de voorwaarde klopt, en die klopt rechts niet: de lijst is niet gesorteerd. De fout zit bij wie het programma met zo'n lijst aanroept."
+      },
+      {
+        "vraag": "Zet het getal dat je zoekt op 9. Wat gebeurt er rechts, en wat zegt dat?",
+        "antwoord": "Rechts wordt 9 toch gevonden, op plek 1. Dat is geluk: het programma kijkt toevallig naar de goede plekken. Een geschonden voorwaarde geeft dus niet altijd een fout, maar je hebt er geen garantie op."
+      },
+      {
+        "vraag": "Zoek een getal dat niet in de lijst staat, bijvoorbeeld 5. Klopt de garantie aan beide kanten?",
+        "antwoord": "Ja: beide kanten geven −1 en 5 staat er niet in. Toch klopt de voorwaarde rechts nog steeds niet, en je weet dus alleen toevallig dat het goed ging."
+      },
+      {
+        "vraag": "Typ een eigen lijst die al op volgorde staat, bijvoorbeeld 2, 5, 8, 11, 14. Wat zie je rechts?",
+        "antwoord": "Links en rechts zijn gelijk: de voorwaarde klopt aan beide kanten, en dan klopt ook de garantie."
+      }
+    ],
+    "kern": "De garantie achteraf (postconditie) geldt alleen als de voorwaarde vooraf (preconditie) klopt. Bij binair zoeken is die voorwaarde: de lijst is gesorteerd. De garantie controleer je met een test."
   }
 ]

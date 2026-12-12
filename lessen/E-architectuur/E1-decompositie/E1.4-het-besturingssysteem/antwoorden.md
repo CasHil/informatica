@@ -82,6 +82,14 @@ Aantal kernen: 4
 
 **b.** (T2) Er zijn bijna altijd veel meer processen dan kernen (tientallen tot honderden tegenover een paar kernen). Daarom moet het besturingssysteem beurten blijven verdelen.
 
+## Opdracht 7
+
+**a.** (R) Een DBMS (database management system) is het programma dat tussen een app en de gegevensbestanden zit. Het neemt de vraag van de app aan, controleert hem, zoekt de gegevens in de bestanden en geeft het antwoord terug.
+
+**b.** (T1) Het DBMS: logische laag. De cijferapp: toepassingslaag. De bestanden staan op de opslag: fysieke laag.
+
+**c.** (I) Beide apps hoeven niet te weten hoe de bestanden zijn opgebouwd en kunnen tegelijk bij dezelfde gegevens zonder elkaar in de weg te zitten. Het DBMS bewaakt ook wie waarbij mag. Veelgemaakte fout: "de app is sneller": snelheid is hier niet het punt.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. De processor wisselt razendsnel van beurt tussen de programma's. Daardoor lijkt het of alles tegelijk gebeurt. Veelgemaakte fouten: "twee processors" of "ze draaien echt tegelijk", zonder het wisselen.

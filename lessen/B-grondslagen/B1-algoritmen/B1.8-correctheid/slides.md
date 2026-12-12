@@ -59,7 +59,7 @@ Regel: jullie zeggen eerst wat eruit moet komen, dan voer ik uit.
 <ZwarteDoos />
 
 <!--
-ONTDEKKEN (0:04 tot 0:09). Bedien deze slide in het venster dat de klas ziet. Ik typ de lijst die de klas roept.
+ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Ik typ de lijst die de klas roept.
 Bij elke test vraag ik: "Wat verwacht je?" Dan pas op Enter. Ik zet bij elke lijst die klopt een groen streepje op het bord.
 De klas let op welke lijsten wel en niet slagen. Bijna iedereen kiest lijsten met allemaal verschillende getallen. Die slagen allemaal. Laat de klas vijf of zes lijsten proberen.
 Stokt het na zes slagende lijsten: "Welk soort lijst hebben we nog niet geprobeerd?" Niet meer verklappen.
@@ -76,7 +76,7 @@ clicks: 3
 <AlleLijsten />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Eerst voorspellen: "Hoeveel verschillende lijsten zijn er van 5 getallen, elk van 1 tot 10?" Ik laat ze gokken. De klas let op hoeveel nullen er per klik bij komen.
+ONTDEKKEN (0:08 tot 0:09). Eerst voorspellen: "Hoeveel verschillende lijsten zijn er van 5 getallen, elk van 1 tot 10?" Ik laat ze gokken. De klas let op hoeveel nullen er per klik bij komen.
 Klik 1: 100 000. Met één test per seconde ben jij 28 uur bezig. Een computer met een miljoen tests per seconde: een tiende seconde.
 Klik 2: 10 getallen: 10 miljard lijsten. Computer: bijna 3 uur. Klik 3: 20 getallen: een 1 met 20 nullen. Computer: 3 miljoen jaar.
 "Eén getal erbij is tien keer zoveel lijsten." Conclusie: alle lijsten testen kan niet. Maar je moet toch zeker weten dat het klopt?
@@ -92,16 +92,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Vinden: een tegenvoorbeeld bij een foute functie
+- Vinden en noemen: tegenvoorbeeld, pre- en postconditie
 - Uitleggen: wat geslaagde tests niet bewijzen
 - Bepalen: wat na ronde k vooraan staat
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na het spel: de leerlingen hebben net zelf gemerkt dat testen niet genoeg is.
+DOELEN (0:09 tot 0:10). Bewust na het spel: de leerlingen hebben net zelf gemerkt dat testen niet genoeg is.
 Waarom dit ertoe doet: een algoritme dat in een pinautomaat, een vliegtuig of een medische app draait, moet voor elke invoer kloppen. Je kunt niet alles testen.
-Doel 1 controleer ik bij controle 2 en 5, doel 2 bij controle 1, doel 3 bij controle 3 en 4 en in het exit-ticket.
+Doel 1 controleer ik bij controle 2, 5 en 6, doel 2 bij controle 1, doel 3 bij controle 3 en 4 en in het exit-ticket.
 -->
 
 ---
@@ -138,7 +138,7 @@ const stappen = [
 <LijstSpoor :code="code" :stappen="stappen" :vak="62" />
 
 <!--
-VOORDOEN, hardop denken (0:12 tot 0:15). Ik loop de code regel voor regel na en noem de waarden van getal, plek en uitkomst hardop. Haakt een leerling af, dan klik ik een stap terug.
+VOORDOEN, hardop denken (0:10 tot 0:13). Ik loop de code regel voor regel na en noem de waarden van getal, plek en uitkomst hardop. Haakt een leerling af, dan klik ik een stap terug.
 Eerst de uitleg van het programma in één zin: elk getal gaat naar de plek "hoeveel getallen zijn kleiner dan ik".
 Nieuw: [0] * len(lijst) maakt een lijst met evenveel nullen (zeg het één keer). Verder is alles bekend.
 Ik denk hardop, in drie vragen die ik elke keer stel: "Waar gaat dit getal heen?" "Is die plek al bezet?" "Wat gebeurt er dan?"
@@ -160,7 +160,7 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Het klopt voor elke lijst', 'Er zit geen fout meer in', 'Het klopt voor deze 1000 lijsten', 'Het is bewezen']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 (0:13 tot 0:14), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: je weet alleen iets over de lijsten die je hebt getest.
 Wie A of D kiest, denkt dat veel tests samen een bewijs vormen. Terug naar slide 5: bij 20 getallen test je maar een heel klein deel.
 Wie B kiest, denkt dat geslaagde tests alle fouten opruimen. Jullie eerste zes lijsten slaagden ook en toch zat er een fout in.
@@ -193,7 +193,7 @@ Wat geeft `plaats_sorteer` terug? Zeg het voordat je klikt.
 </style>
 
 <!--
-UITLEG stap 2 (0:16 tot 0:18). Eén nieuw idee: lijsten hebben vaste randsoorten, zoals getallen in D2.3 een grens hadden. `plaats_sorteer` is de naam van het programma uit de zwarte doos (de code van slide 7, nu als functie).
+UITLEG stap 2 (0:14 tot 0:16). Eén nieuw idee: lijsten hebben vaste randsoorten, zoals getallen in D2.3 een grens hadden. `plaats_sorteer` is de naam van het programma uit de zwarte doos (de code van slide 7, nu als functie).
 Per rij zegt of schrijft de klas de uitvoer, dan klik ik. Vraag: "Welke soort ving de fout?" Dubbele getallen, en allemaal gelijk.
 "Waren jullie eerste zes lijsten ook al van deze soorten?" Nee: allemaal door elkaar en verschillend.
 De lege lijst: wat is de uitkomst volgens de eis? Een lege lijst is al gesorteerd. Ik zeg dat met zoveel woorden: het is een keuze van de eis.
@@ -219,7 +219,7 @@ def grootste_getal(lijst):
 <Keuze :opties="['[3, 8, 5]', '[-4, -2, -9]', '[1, 2, 3]', '[0, 0, 0]']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog. Eis: geef het grootste getal van een lijst.
+CONTROLE 2 (0:16 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog. Eis: geef het grootste getal van een lijst.
 Goed is B: bij alleen negatieve getallen blijft grootste op 0 staan. De functie geeft 0, de eis wil -2.
 Wie A of C kiest, kiest een gewone lijst. Wie D kiest, ziet dat 0 de startwaarde is, maar bij [0, 0, 0] is 0 ook het goede antwoord: de fout blijft dan onzichtbaar.
 Hier bedenk ik de lijst vanuit de code (waar kan het misgaan?). Het verwachte antwoord haal ik nog steeds uit de eis, niet uit de code.
@@ -235,7 +235,7 @@ clicks: 9
 <RondeSpoor />
 
 <!--
-UITLEG stap 3 (0:20 tot 0:24). Eén nieuw idee: een zin die na elke ronde waar blijft. Vóór klik 1 zeg ik: "Dit is selection sort uit B1.4."
+UITLEG stap 3 (0:18 tot 0:22). Eén nieuw idee: een zin die na elke ronde waar blijft. Vóór klik 1 zeg ik: "Dit is selection sort uit B1.4."
 Voor elke wissel laat ik de klas voorspellen: "Welke getallen staan er na ronde 2 vooraan?" Ik laat ze het hardop zeggen en klik dan. De klas let op welke getallen vooraan staan; een leerling verklaart wat er na elke ronde waar is.
 Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkergroen.
 Na klik 2: "Wat is er nu waar?" Een leerling zegt het. Na klik 4 en 6 weer. Richting klik 8: "Wat verandert er in de zin?" Het getal.
@@ -260,7 +260,7 @@ clicks: 3
 </Stagger>
 
 <!--
-VOORDOEN, hardop denken (0:24 tot 0:26). Ik redeneer in drie stappen, elke keer met dezelfde vraag: "Klopt de zin nog?"
+VOORDOEN, hardop denken (0:22 tot 0:24). Ik redeneer in drie stappen, elke keer met dezelfde vraag: "Klopt de zin nog?"
 Klik 1: "Vóór ronde 1 staat er niets vooraan. Nul kleinste vooraan: dat klopt, want niets is niets."
 Klik 2: "Stel dat de zin klopt na ronde k. In ronde k + 1 zoek ik de kleinste van de rest. Alles vooraan is kleiner of gelijk aan alles in de rest, dus de kleinste van de rest is de volgende in de rij. Ik zet hem erachter. Nu staan er k + 1 kleinste vooraan."
 Klik 3: "Na ronde n - 1 staan n - 1 kleinste vooraan, op volgorde. Het ene getal dat overblijft, is dan het grootste en staat achteraan. Gesorteerd. En het stopt, want er zijn maar n - 1 rondes."
@@ -278,7 +278,7 @@ Selection sort op `9 4 7 1 6 3`. Schrijf de letter op je wisbordje.
 <Keuze :opties="['9 4 7', '1 4 7', '1 3 7', '1 3 4']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:24 tot 0:25), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: de drie kleinste zijn 1, 3 en 4, op volgorde. (Na ronde 3 staat de rij als 1 3 4 9 6 7.)
 Wie A kiest, neemt de eerste drie getallen van de beginrij en gebruikt de zin nog niet. Wie B kiest, geeft de stand na ronde 1 (1 4 7).
 Wie C kiest, geeft de stand na ronde 2 (1 3 7) en is dus een ronde te vroeg gestopt.
@@ -304,13 +304,32 @@ ronde 3   3 4 1 5 2
 <Keuze :opties="['in geen enkele ronde', 'ronde 1', 'ronde 2', 'ronde 3']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:29), doel 3. Wisbordjes, tegelijk omhoog. De zin: na ronde k staan de k kleinste vooraan.
+CONTROLE 4 (0:25 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog. De zin: na ronde k staan de k kleinste vooraan.
 Goed is C: na ronde 1 staat de 1 vooraan (klopt). Na ronde 2 moeten 1 en 2 vooraan staan, maar daar staan 3 en 1.
 Wie B kiest, kijkt of de rij gesorteerd is in plaats van de zin te controleren (na ronde 1 klopt de zin wel).
 Wie D kiest, ziet dat het erg fout is, maar niet dat de fout al in ronde 2 ontstond.
 Wie A kiest, snapt de zin nog niet: ga terug naar slide 11, klik 6.
 Dit is de fout uit werkblad opdracht 4: de kleinste wordt in de hele lijst gezocht in plaats van alleen in de rest. De zin laat zien wanneer het misgaat.
 Heeft minder dan 80% het goed, vul dan samen ronde voor ronde de zin in.
+-->
+
+---
+clicks: 6
+---
+
+# Een voorwaarde vooraf, een garantie achteraf
+
+<PreEnPost :lijst="[35, 9, 21, 42, 4, 27, 13]" :doel="27" />
+
+<!--
+UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: een algoritme belooft alleen iets als de invoer aan een voorwaarde voldoet. Eerst voorspellen: "Binair zoeken uit B1.3 zoekt 27 in dezelfde zeven getallen. Links op volgorde, rechts door elkaar. Wat geeft elke kant terug?" De klas schrijft twee uitkomsten op, ik klik pas daarna.
+Klik 0: de twee lijsten. Ik zeg: "Binair zoeken werkt alleen als de lijst gesorteerd is. Dat is een preconditie: wat vooraf waar moet zijn. Wie het programma aanroept, moet dat zorgen."
+Klik 1: de voorwaarde wordt gecontroleerd. Links een vinkje, rechts een kruis: 35 staat vóór 9, dus niet gesorteerd.
+Klik 2 tot en met 5: de rondes. Links vindt het programma 27 in drie rondes op plek 4. Rechts kijkt het in ronde 1 naar plek 3 (42), concludeert dat 27 links moet staan en gooit daarmee de rechterhelft weg, juist waar 27 staat (plek 5). Na vier rondes blijft er niets over en geeft het −1 terug. Ik laat de klas voor elke ronde voorspellen of het programma naar links of naar rechts gaat.
+Klik 6: de postconditie: wat het programma achteraf belooft. Voor binair zoeken: de uitkomst is de plek van het doel, of −1 als het doel er niet in staat. Ik laat het controleren als test: links staat op plek 4 echt 27 (klopt), rechts geeft het programma −1 terwijl 27 er wel in staat (klopt niet). Die controle is gewoon een test, zoals in de les: de verwachte uitkomst komt uit de eis.
+Wat de klas moet zien: de postconditie geldt alleen als de preconditie klopt. Rechts is de fout niet van binair zoeken maar van wie het aanroept met een lijst die niet gesorteerd is. Een kapotte voorwaarde vooraf is dus iets anders dan een tegenvoorbeeld: een tegenvoorbeeld mag alleen een invoer zijn die de voorwaarde wel haalt.
+Ik zeg erbij dat een programma bij een geschonden voorwaarde soms toch het goede antwoord geeft (zoek 9 rechts: gevonden op plek 1). Dat is geluk, geen garantie. Bewijzen dat het altijd klopt (vwo) valt buiten deze les.
+CONTROLE 5, doel 1. Wisbordjes, tegelijk omhoog: "Schrijf de preconditie van binair zoeken op, in een paar woorden." Goed: de lijst is gesorteerd. Wie "het doel zit in de lijst" schrijft, noemt een wens, geen voorwaarde: het programma mag ook −1 geven. Wie "de uitkomst is de plek" schrijft, noemt de postconditie. Daarna kiest een naamstokje een leerling voor de postconditie, en een tweede leerling herhaalt hem in eigen woorden. Heeft minder dan 80% het goed, laat dan klik 1 nog eens zien en vraag: "Wat moet waar zijn voordat het programma begint?" De vraag over wat er kapot gaat, staat ook in het exit-ticket.
 -->
 
 ---
@@ -351,7 +370,7 @@ const standen = [
 <Vangnet :standen="standen" kop="Jullie zes rijen" :maat="17" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34), doel 1. Werkblad opdracht 1: de eis is "geen getal is kleiner dan het getal ervoor".
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:34), doel 1. Werkblad opdracht 1: de eis is "geen getal is kleiner dan het getal ervoor".
 Rij 1 vul ik op het bord in en de klas zegt mee (ik doe). Rij 2 en 3 in tweetallen (wij doen). Rij 4 tot en met 6 alleen (jij doet).
 Dan stel ik bij elke versie dezelfde vraag, voordat ik klik: "Welke rij van jouw tabel vangt deze versie? Schrijf het rijnummer op je wisbordje en steek op." Dan klik ik.
 Goed: versie A rij 6 (laatste paar verkeerd), versie C rij 5 (dubbele getallen), versie D rij 3 (leeg). Elke versie wordt door precies één rij gevangen.
@@ -378,9 +397,9 @@ Klaar? Opdracht 7a en 7b. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4 en 5 goed gingen. Alles gaat op papier; opdracht 7 voeren de leerlingen thuis op de computer uit.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4, 5 en 6 goed gingen. Alles gaat op papier; opdracht 7 voeren de leerlingen thuis op de computer uit.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7a en 7b op papier).
-Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 3, 4, 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a, 4b, 5c, 6 en 7 (ongeveer 40 minuten); 5d is extra.
 -->
 
@@ -391,11 +410,12 @@ Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a,
 1. Een functie slaagt voor 50 tests. Is hij goed?
 2. Noem drie soorten lijsten die je altijd test
 3. Selection sort op 8 3 6 1. Wat staat na ronde 2 vooraan?
+4. Binair zoeken: wat is de preconditie, en wat als hij niet klopt?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden. 1: niet zeker (doel 2): je weet alleen iets over die 50 lijsten; één tegenvoorbeeld is genoeg om te zeggen dat het fout is.
-2: bijvoorbeeld leeg, één getal, dubbele getallen, al gesorteerd, omgekeerd, allemaal gelijk (doel 1). 3: 1 en 3, en de zin: na ronde 2 staan de 2 kleinste vooraan (doel 3).
+2: bijvoorbeeld leeg, één getal, dubbele getallen, al gesorteerd, omgekeerd, allemaal gelijk (doel 1). 3: 1 en 3, en de zin: na ronde 2 staan de 2 kleinste vooraan (doel 3). 4: de lijst is gesorteerd; als dat niet zo is, mag het programma een verkeerde uitkomst geven, bijvoorbeeld −1 terwijl het doel er wel in staat (doel 1).
 Ik noteer per antwoord het percentage. Ik sorteer de briefjes na de les op vraag 1: wie "ja" schrijft, denkt nog dat tests bewijzen. Is bij een vraag minder dan 80% goed, dan begin ik B1.9 met één wisbordvraag van dat soort.
 -->
 
