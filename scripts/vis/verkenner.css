@@ -22,8 +22,10 @@
 .vk-knop:active:not(:disabled) { opacity: 0.75; }
 .vk-knop:disabled { opacity: 0.4; cursor: default; }
 .vk-knop:focus-visible, .vk-scherm:focus-visible, .vk-veld input:focus-visible, .vk-veld select:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
-.vk-scherm { position: absolute; top: 10px; right: 10px; min-height: 36px; padding: 8px 14px; font-size: 14px; opacity: 0.9; }
-@media (max-width: 640px) { .vk-scherm { display: none; } }
+.vk-balk { display: flex; justify-content: flex-end; margin-top: 8px; }
+.vk-scherm { min-height: 36px; padding: 8px 14px; font-size: 14px; }
+.vk-vol .vk-balk { margin-top: 12px; }
+@media (max-width: 640px) { .vk-balk { display: none; } }
 
 .vk-zelf { margin-top: 28px; padding: 20px 24px 24px; border-radius: 24px; background: #f3eddd; }
 .vk-zelf h2 { margin: 0 0 4px; font-size: 24px; }

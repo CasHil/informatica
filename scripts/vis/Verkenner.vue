@@ -136,6 +136,7 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
         </div>
       </div>
     </div>
+    <div v-if="kanVol" class="vk-balk"><button type="button" class="vk-scherm" @click="volledig">{{ vol ? 'Sluit volledig scherm' : 'Volledig scherm' }}</button></div>
     <p v-if="smal" class="vk-draai">Schuif opzij om alles te zien, of draai je telefoon voor een groter beeld.</p>
 
     <div v-if="stappen" class="vk-stappen" role="group" aria-label="Stappen">
@@ -168,6 +169,5 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
       <button v-if="veranderd" type="button" class="vk-knop vk-licht" @click="terug">Terug naar het voorbeeld</button>
     </section>
 
-    <button v-if="kanVol" type="button" class="vk-scherm" @click="volledig">{{ vol ? 'Sluit volledig scherm' : 'Volledig scherm' }}</button>
   </div>
 </template>
