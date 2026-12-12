@@ -1,14 +1,52 @@
 [
   {
     "component": "Proef",
-    "slug": "welke-ontwerpkeuze-gaat-het-eerst-mis",
-    "titel": "Welke ontwerpkeuze gaat het eerst mis?",
-    "intro": "Dit is het scherm van een verzonnen app, Studieplek. Het heeft drie ontwerpkeuzes: **A** een kleine knop in de hoek, **B** een menu met negen gelijke links en **C** een lichtgrijze datum. Schrijf eerst op welke het meeste problemen geeft, en waarom. Klik dan op **Volgende** voor de uitslag van een test met vier testers.",
-    "opdrachten": [
-      { "vraag": "Schrijf op welke keuze (A, B of C) het eerst mis gaat, met een reden. Ga dan stap voor stap door de uitslagen.", "antwoord": "A: 3 van 4 testers tikten er eerst naast (ernst 2). B: alle 4 slaagden, maar zochten lang (ernst 1). C: 3 van 4 boekten de verkeerde dag (ernst 3)." },
-      { "vraag": "Welke keuze is het ernstigst en welk idee uit de lessen hoort erbij?", "antwoord": "C, de lichtgrijze datum: ernst 3. Het gaat over contrast: wie de datum niet goed leest, boekt een verkeerde dag." },
-      { "vraag": "Klopte jouw verwachting? Wat lukte er niet aan het controleren, als je niets had opgeschreven?", "antwoord": "Zonder opgeschreven verwachting kan iedereen achteraf zeggen dat hij het wist. De verwachting moet vóór de test op papier staan." }
+    "slug": "een-ontwerpkeuze-testen",
+    "titel": "Een ontwerpkeuze testen",
+    "intro": "Een ontwerper maakt keuzes: een kleine knop, een lang menu, een lichte kleur. Of een keuze goed is, merk je pas als je test. Het helpt om vooraf op te schrijven wat je verwacht, zodat de test je ook echt kan tegenspreken. Dit is het scherm van een verzonnen app, Studieplek, voor het reserveren van een studieplek. Het heeft drie ontwerpkeuzes: **A** een kleine knop in de hoek, **B** een menu met negen gelijke links en **C** een lichtgrijze datum. Schrijf eerst op welke het meeste problemen geeft en waarom. Klik dan op **Volgende** voor de uitslag van een test met vier testers.",
+    "begrippen": [
+      {
+        "term": "Ontwerpkeuze",
+        "uitleg": "Iets wat de ontwerper bewust op een bepaalde manier maakt, zoals de grootte van een knop of de kleur van een tekst."
+      },
+      {
+        "term": "Wet van Fitts",
+        "uitleg": "Hoe kleiner een knop en hoe verder weg, hoe langer je nodig hebt om hem te raken."
+      },
+      {
+        "term": "Wet van Hick",
+        "uitleg": "Hoe meer opties je moet overzien, hoe langer het duurt voordat je kiest."
+      },
+      {
+        "term": "Contrast",
+        "uitleg": "Het verschil in helderheid tussen tekst en achtergrond. Is het klein, dan lees je de tekst moeilijk."
+      },
+      {
+        "term": "Ernst",
+        "uitleg": "Hoe erg een probleem is voor de gebruiker, van 1 (kleine ergernis) tot 4 (ramp)."
+      }
     ],
-    "kern": "Schrijf je verwachting op voordat je test. Dan kan de test hem ook echt weerleggen, en weet je wie er gelijk had."
+    "onderschriften": [
+      "Het scherm van de app Studieplek met drie ontwerpkeuzes: A een kleine knop Boek in de hoek, B een menu met negen gelijke links en C een lichtgrijze datum. Welke gaat het eerst mis?",
+      "Uitslag A, de kleine knop (Fitts): 3 van de 4 testers tikten er eerst naast. De ernst is 2.",
+      "Uitslag B, negen links (Hick): alle 4 testers slaagden, maar ze zochten lang. De ernst is 1.",
+      "Uitslag C, de lichtgrijze datum (contrast): 3 van de 4 testers boekten de verkeerde dag. De ernst is 3: dit is het ergste probleem.",
+      "De les: de verwachting stond vooraf niet op papier. Daarom kon niemand achteraf zien wie gelijk had."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Schrijf op welke keuze (A, B of C) het eerst mis gaat, met een reden. Ga dan stap voor stap door de uitslagen.",
+        "antwoord": "A: 3 van 4 testers tikten er eerst naast (ernst 2). B: alle 4 slaagden, maar zochten lang (ernst 1). C: 3 van 4 boekten de verkeerde dag (ernst 3)."
+      },
+      {
+        "vraag": "Welke keuze is het ernstigst en bij welk idee hoort die?",
+        "antwoord": "C, de lichtgrijze datum: ernst 3. Het gaat over contrast: wie de datum niet goed leest, boekt een verkeerde dag."
+      },
+      {
+        "vraag": "Waarom moet je je verwachting opschrijven vóór de test?",
+        "antwoord": "Zonder opgeschreven verwachting kan iedereen achteraf zeggen dat hij het wist. De verwachting moet vóór de test op papier staan, zodat de test hem kan weerleggen."
+      }
+    ],
+    "kern": "Schrijf je verwachting op voordat je test. Dan kan de test hem ook echt weerleggen en weet je wie er gelijk had."
   }
 ]

@@ -2,38 +2,106 @@
   {
     "component": "Schermen",
     "dia": 9,
-    "slug": "schermen-en-pijlen",
-    "titel": "Een prototype heeft schermen en pijlen",
-    "intro": "Een prototype van de app Leenbox (verzonnen): je verlengt de lening van een oplader. Eerst zie je scherm 1, met geel de knop die je moet tikken. Met **Volgende** komen de volgende schermen en de pijlen ertussen.",
+    "slug": "een-prototype-met-schermen",
+    "titel": "Een prototype met schermen",
+    "intro": "Een prototype is een snelle versie van een app waarmee je ideeën kunt testen voordat je de echte app bouwt. Zo'n prototype bestaat uit schermen, met pijlen ertussen: wat gebeurt er als je op een knop tikt? Dit is een prototype van de app Leenbox (verzonnen), waarin je de lening van een oplader verlengt. Eerst zie je scherm 1, met geel de knop die je moet tikken. Met **Volgende** komen de volgende schermen en de pijlen ertussen.",
+    "begrippen": [
+      {
+        "term": "Prototype",
+        "uitleg": "Een voorbeeld van een app dat je maakt voordat de echte app er is, om iets te testen. Het kan van papier zijn of een plaatje waarop je kunt tikken."
+      },
+      {
+        "term": "Pijl",
+        "uitleg": "Wat er gebeurt als de gebruiker op een knop tikt: de pijl wijst naar het scherm dat dan verschijnt."
+      }
+    ],
+    "onderschriften": [
+      "Scherm 1 is Mijn leningen, met een lijst en bij elk ding een knop Verleng. De gele knop is die van de oplader. Wat moet de gebruiker tikken, en wat gebeurt er dan?",
+      "Scherm 2: de gebruiker tikte Verleng en ziet de nieuwe datum, met de knoppen Bevestig en Annuleer. De pijl tussen de schermen laat zien welke tik hierheen leidt.",
+      "Scherm 3: de gebruiker tikte Bevestig en ziet dat het gelukt is. Elke pijl is één tik van de gebruiker.",
+      "Elke knop heeft een pijl nodig, ook Annuleer: die gaat terug naar scherm 1. Anders weet een tester niet wat er gebeurt als hij die knop tikt."
+    ],
     "opdrachten": [
-      { "vraag": "Kijk naar scherm 1. Wat moet de gebruiker tikken? Wat denk je dat er daarna moet gebeuren?", "antwoord": "Verleng (geel omrand). Daarna moet er een scherm komen waar je de nieuwe datum ziet en bevestigt." },
-      { "vraag": "Klik op **Volgende** tot scherm 3. Welke tik brengt je van scherm 2 naar scherm 3?", "antwoord": "Tik Bevestig. Elke pijl is één tik van de gebruiker." },
-      { "vraag": "Ga naar de laatste stap. Wat is er nog meer nodig dan de pijlen die je ziet?", "antwoord": "Elke knop heeft een pijl nodig, ook Annuleer. Die gaat terug naar scherm 1. Anders weet een tester niet wat er gebeurt als hij een knop tikt." }
+      {
+        "vraag": "Kijk naar scherm 1. Wat moet de gebruiker tikken? Wat denk je dat er daarna moet gebeuren?",
+        "antwoord": "Verleng (geel omrand). Daarna moet er een scherm komen waar je de nieuwe datum ziet en bevestigt."
+      },
+      {
+        "vraag": "Klik op **Volgende** tot scherm 3. Welke tik brengt je van scherm 2 naar scherm 3?",
+        "antwoord": "Tik Bevestig. Elke pijl is één tik van de gebruiker."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Wat is er nog meer nodig dan de pijlen die je ziet?",
+        "antwoord": "Elke knop heeft een pijl nodig, ook Annuleer. Die gaat terug naar scherm 1. Anders weet een tester niet wat er gebeurt als hij een knop tikt."
+      }
     ],
     "kern": "Een prototype is een reeks schermen met pijlen. Elke knop die je kunt tikken moet naar een volgend scherm leiden."
   },
   {
     "component": "Ladder",
-    "slug": "kies-het-goedkoopste-prototype",
-    "titel": "Kies het goedkoopste prototype",
-    "intro": "Er zijn vier soorten prototypes, van een schets tot een echt gebouwde app. Bij elke soort zie je welke vraag je ermee kunt beantwoorden en hoeveel het kost. Ga met **Volgende** door de vier treden. De kosten zijn richtgetallen.",
+    "slug": "soorten-prototypes",
+    "titel": "Soorten prototypes",
+    "intro": "Een prototype kun je op veel manieren maken, van een schetsje tot een echt gebouwde app. Hoe verder je gaat, hoe duurder het wordt. Je kiest daarom het goedkoopste prototype waarmee je je vraag nog kunt beantwoorden. Hier zie je vier soorten, van schets tot echt gebouwd. Bij elke soort staat welke vraag je ermee beantwoordt en hoeveel het ongeveer kost. Ga met **Volgende** door de vier treden. De kosten zijn richtgetallen.",
+    "begrippen": [
+      {
+        "term": "Prototype",
+        "uitleg": "Een voorbeeld van een app dat je maakt voordat de echte app er is, om iets te testen. Het kan van papier zijn of een plaatje waarop je kunt tikken."
+      }
+    ],
+    "onderschriften": [
+      "Er zijn vier soorten prototypes. Straks komt er bij elke stap een bij, van goedkoop naar duur.",
+      "Een schets op papier: je beantwoordt de vraag Snapt iemand wat dit is? Het kost ongeveer 1 minuut.",
+      "Een papieren prototype, met losse schermen die je laat zien en verschuift: Weet iemand wat hij moet tikken en wat daarna komt? Ongeveer 15 minuten.",
+      "Klikbaar op een scherm: Hoe lang duurt de taak en hoeveel keer klikt iemand mis? Ongeveer 1 uur. Alleen hiermee kun je tijd meten.",
+      "Echt gebouwd: werkt het met echte gegevens en een trage verbinding? Dat kost dagen of weken."
+    ],
     "opdrachten": [
-      { "vraag": "Welk soort prototype kost het minst, en welke vraag beantwoord je ermee?", "antwoord": "De schets op papier: 1 minuut. Je ziet of iemand snapt wat het is." },
-      { "vraag": "Je wilt weten hoe lang een taak duurt en hoeveel misklikken er zijn. Welk soort heb je minstens nodig?", "antwoord": "Klikbaar op een scherm (ongeveer 1 uur). Met papier kun je geen tijd meten." },
-      { "vraag": "Waarom bouw je niet meteen de echte app?", "antwoord": "Die kost dagen of weken. Veel vragen kun je al met een schets of papier beantwoorden. Alleen voor vragen over echte gegevens en een trage verbinding heb je een echt gebouwde app nodig." }
+      {
+        "vraag": "Welk soort prototype kost het minst, en welke vraag beantwoord je ermee?",
+        "antwoord": "De schets op papier: 1 minuut. Je ziet of iemand snapt wat het is."
+      },
+      {
+        "vraag": "Je wilt weten hoe lang een taak duurt en hoeveel misklikken er zijn. Welk soort heb je minstens nodig?",
+        "antwoord": "Klikbaar op een scherm (ongeveer 1 uur). Met papier kun je geen tijd meten."
+      },
+      {
+        "vraag": "Waarom bouw je niet meteen de echte app?",
+        "antwoord": "Die kost dagen of weken. Veel vragen kun je al met een schets of papier beantwoorden. Alleen voor vragen over echte gegevens en een trage verbinding heb je een echt gebouwde app nodig."
+      }
     ],
     "kern": "Kies het goedkoopste prototype dat antwoord geeft op je vraag. Een duurder prototype heb je pas nodig als een goedkoper de vraag niet kan beantwoorden."
   },
   {
     "component": "Schermen",
     "dia": 13,
-    "slug": "een-knop-vier-toestanden",
-    "titel": "Elke knop kent meer dan één uitkomst",
-    "intro": "Dezelfde knop **Verleng** in vier toestanden: normaal, bezig, gelukt en mislukt. Ga met **Volgende** door de vier schermen. Bedenk eerst zelf: wat kan er nog meer gebeuren dan dat het lukt?",
+    "slug": "toestanden-van-een-knop",
+    "titel": "Toestanden van een knop",
+    "intro": "Een knop in een app doet niet altijd hetzelfde. Hij kan klaar staan, bezig zijn, gelukt zijn of mislukken. Dat noem je de toestanden. Een goed prototype ontwerpt ze alle vier, want de gebruiker ziet ze in het echt ook. Hier zie je de knop **Verleng** van de app Leenbox (verzonnen) in vier toestanden. Bedenk eerst zelf: wat kan er bij verlengen nog meer gebeuren dan dat het lukt? Ga dan met **Volgende** door de vier schermen.",
+    "begrippen": [
+      {
+        "term": "Toestand",
+        "uitleg": "Hoe een scherm of knop er op een bepaald moment uitziet en wat hij doet, bijvoorbeeld klaar, bezig, gelukt of mislukt."
+      }
+    ],
+    "onderschriften": [
+      "Toestand 1, Normaal: het scherm Mijn leningen. De knop Verleng staat klaar. Dit is het scherm dat je meestal ontwerpt.",
+      "Toestand 2, Bezig: de gebruiker tikte Verleng en ziet Even wachten. Dit scherm laat zien dat de app bezig is, zodat de gebruiker niet nog een keer tikt.",
+      "Toestand 3, Gelukt: er staat Verlengd tot 21 dec, met een knop om terug te gaan.",
+      "Toestand 4, Mislukt: er staat waarom het niet kan (iemand anders heeft de oplader gereserveerd) en wat je moet doen (breng hem terug voor 14 dec). Daarna tik je Oké."
+    ],
     "opdrachten": [
-      { "vraag": "Wat kan er bij Verleng nog meer gebeuren dan dat het lukt? Schrijf er twee op en klik dan door.", "antwoord": "De app is bezig (dan moet je even wachten) en het kan mislukken, bijvoorbeeld als iemand anders het product heeft gereserveerd." },
-      { "vraag": "Welk scherm voorkomt dat een gebruiker twee keer tikt, en waarom?", "antwoord": "Bezig. Zonder dat scherm weet je niet dat de app bezig is en tik je nog een keer." },
-      { "vraag": "Kijk naar het scherm Mislukt. Wat staat er, en wat mag de gebruiker doen?", "antwoord": "Er staat waarom het niet kan (iemand anders heeft de oplader gereserveerd) en wat je moet doen (breng hem terug voor 14 dec). Daarna tik je Oké." }
+      {
+        "vraag": "Wat kan er bij Verleng nog meer gebeuren dan dat het lukt? Schrijf er twee op en klik dan door.",
+        "antwoord": "De app is bezig (dan moet je even wachten) en het kan mislukken, bijvoorbeeld als iemand anders het product heeft gereserveerd."
+      },
+      {
+        "vraag": "Welk scherm voorkomt dat een gebruiker twee keer tikt, en waarom?",
+        "antwoord": "Bezig. Zonder dat scherm weet je niet dat de app bezig is en tik je nog een keer."
+      },
+      {
+        "vraag": "Kijk naar het scherm Mislukt. Wat staat er, en wat mag de gebruiker doen?",
+        "antwoord": "Er staat waarom het niet kan (iemand anders heeft de oplader gereserveerd) en wat je moet doen (breng hem terug voor 14 dec). Daarna tik je Oké."
+      }
     ],
     "kern": "Een scherm heeft toestanden: normaal, bezig, gelukt en mislukt. Een goed prototype ontwerpt ze alle vier."
   }

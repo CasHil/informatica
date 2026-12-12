@@ -2,42 +2,136 @@
   {
     "component": "Opmerkingen",
     "dia": 4,
-    "slug": "welke-opmerking-helpt",
-    "titel": "Welke opmerking helpt de maker verder?",
-    "intro": "Links staat de code van Sem, rechts drie opmerkingen van klasgenoten. Jij bent Sem. Bij elke opmerking staat wat Sem ermee kan. Ga met **Volgende** door de stappen en vraag je bij elke opmerking af: wat ga ik nu veranderen?",
+    "slug": "een-opmerking-die-helpt",
+    "titel": "Een opmerking die helpt",
+    "intro": "Als je andermans code beoordeelt, helpt niet elke opmerking de maker verder. Hier heeft Sem een programma geschreven dat uitrekent hoeveel weken het duurt om een bedrag te sparen. Drie klasgenoten geven een opmerking: A, B en C. Links staat de code van Sem, rechts de opmerkingen. Klik op **Volgende** en kijk bij elke opmerking wat Sem er mee kan.",
+    "begrippen": [
+      {
+        "term": "Een goede opmerking",
+        "uitleg": "Een opmerking die zegt waar je keek, wat je merkte en wat zou helpen. Hij gaat over de code en nooit over de maker."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Opmerking A zegt 'Ziet er goed uit!'. Wat kan Sem hiermee? Ga naar stap 1.", "antwoord": "Niets: hij weet niet wat goed is, dus niet wat hij moet houden." },
-      { "vraag": "Opmerking B zegt 'Je bent echt slordig met namen.' Ga naar stap 2. Waarom helpt dit niet?", "antwoord": "Welke namen? En het gaat over Sem, niet over de code. Daardoor gaat Sem zich verdedigen." },
-      { "vraag": "Ga naar stap 3. Wat kan Sem met opmerking C, en welke regels licht hij op in de code?", "antwoord": "Hij weet precies waar hij moet kijken: regel 4 en 5, de variabelen `w` en `s`, en wat hij kan doen: ze een betere naam geven. Hij verandert meteen die regels." },
-      { "vraag": "Ga naar stap 4. Welke drie delen heeft opmerking C die A en B niet hebben?", "antwoord": "Waar (regel 4 en 5), wat ik merkte (ik moest de hele lus lezen om te snappen dat `s` het gespaarde geld is) en een voorstel (misschien `gespaard`?)." }
+      {
+        "vraag": "Opmerking A zegt 'Ziet er goed uit!'. Wat kan Sem hiermee? Ga naar stap 1.",
+        "antwoord": "Niets: hij weet niet wat goed is, dus niet wat hij moet houden."
+      },
+      {
+        "vraag": "Opmerking B zegt 'Je bent echt slordig met namen.' Ga naar stap 2. Waarom helpt dit niet?",
+        "antwoord": "Welke namen? En het gaat over Sem, niet over de code. Daardoor gaat Sem zich verdedigen."
+      },
+      {
+        "vraag": "Ga naar stap 3. Wat kan Sem met opmerking C, en welke regels licht hij op in de code?",
+        "antwoord": "Hij weet precies waar hij moet kijken: regel 4 en 5, de variabelen `w` en `s`, en wat hij kan doen: ze een betere naam geven. Hij verandert meteen die regels."
+      },
+      {
+        "vraag": "Ga naar stap 4. Welke drie delen heeft opmerking C die A en B niet hebben?",
+        "antwoord": "Waar (regel 4 en 5), wat ik merkte (ik moest de hele lus lezen om te snappen dat `s` het gespaarde geld is) en een voorstel (misschien `gespaard`?)."
+      }
     ],
     "kern": "Een opmerking helpt als de maker er iets mee kan: ze zegt waar, wat je merkte en wat je voorstelt, en ze gaat over de code, niet over de maker."
   },
   {
     "component": "Opmerkingen",
     "dia": 9,
-    "slug": "ik-beoordeel-sem",
-    "titel": "Een code beoordelen op drie criteria",
-    "intro": "Je beoordeelt het spaarprogramma van Sem op drie criteria: werkt, leesbaar en getest. Rechts komt bij elke stap een opmerking bij, en de regel in de code waar hij over gaat licht op. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar stap 1. De opmerking is een top. Waarom staat er niet gewoon 'goed gedaan'?", "antwoord": "Een top is ook precies: hij zegt welke regels (6 tot 8) en wat goed is (de lus stopt precies als het doel gehaald is). Dan weet Sem wat hij moet houden." },
-      { "vraag": "Ga naar stap 2. Voorspel eerst wat er gebeurt bij `weken(50, 0)`. Welke opmerking hoort erbij, en bij welk criterium?", "antwoord": "`s` blijft 0 en de lus stopt nooit: het programma blijft hangen. Het is een opmerking bij 'werkt', met een voorstel: eerst kijken of `per_week` groter is dan 0." },
-      { "vraag": "Ga naar stap 3. Welke vraag stelt de beoordelaar bij regel 12, en welk criterium is dit?", "antwoord": "Waarom 10? Het is leesbaar: een getal met een betekenis. Het voorstel is een constante `MAX_WEKEN`." },
-      { "vraag": "Ga naar stap 4. Welk randgeval stelt de beoordelaar voor bij het criterium getest? Wat verwacht je bij 10 euro per week?", "antwoord": "100 en 101 euro: 100 is precies 10 weken (True), 101 is 11 weken (False). De test in het programma kijkt alleen naar een gewoon geval." }
+    "slug": "een-code-beoordelen",
+    "titel": "Een code beoordelen",
+    "intro": "Een goede beoordeling bekijkt de code op drie punten: werkt hij, is hij leesbaar en is hij getest. Bij elk punt geef je een opmerking met waar je keek, wat je merkte en wat je voorstelt. Hier beoordeelt iemand het spaarprogramma van Sem, hardop. Klik op **Volgende** en kijk hoe elke opmerking is opgebouwd.",
+    "begrippen": [
+      {
+        "term": "Beoordelen op drie criteria",
+        "uitleg": "Je kijkt naar andermans code op drie punten: werkt hij (doet hij wat hij moet), is hij leesbaar (snap je hem zonder uitleg) en is hij getest (zijn er tests, ook voor randgevallen)."
+      },
+      {
+        "term": "Een goede opmerking",
+        "uitleg": "Een opmerking die zegt waar je keek, wat je merkte en wat zou helpen. Hij gaat over de code en nooit over de maker."
+      }
     ],
-    "kern": "Je beoordeelt op werkt, leesbaar en getest. Elke opmerking zegt waar je keek, wat je merkte en wat zou helpen, en gaat over de code en nooit over de maker."
+    "opdrachten": [
+      {
+        "vraag": "Ga naar stap 1. De opmerking is een top. Waarom staat er niet gewoon 'goed gedaan'?",
+        "antwoord": "Een top is ook precies: hij zegt welke regels (6 tot 8) en wat goed is (de lus stopt precies als het doel gehaald is). Dan weet Sem wat hij moet houden."
+      },
+      {
+        "vraag": "Ga naar stap 2. Voorspel eerst wat er gebeurt bij `weken(50, 0)`. Welke opmerking hoort erbij, en bij welk criterium?",
+        "antwoord": "`s` blijft 0 en de lus stopt nooit: het programma blijft hangen. Het is een opmerking bij 'werkt', met een voorstel: eerst kijken of `per_week` groter is dan 0."
+      },
+      {
+        "vraag": "Ga naar stap 3. Welke vraag stelt de beoordelaar bij regel 12, en welk criterium is dit?",
+        "antwoord": "Waarom 10? Het is leesbaar: een getal met een betekenis. Het voorstel is een constante `MAX_WEKEN`."
+      },
+      {
+        "vraag": "Ga naar stap 4. Welk randgeval stelt de beoordelaar voor bij het criterium getest? Wat verwacht je bij 10 euro per week?",
+        "antwoord": "100 en 101 euro: 100 is precies 10 weken (True), 101 is 11 weken (False). De test in het programma kijkt alleen naar een gewoon geval."
+      }
+    ],
+    "kern": "Je beoordeelt op werkt, leesbaar en getest. Elke opmerking zegt waar je keek, wat je merkte en wat zou helpen, en gaat over de code en nooit over de maker.",
+    "props": {
+      "stappen": [
+        {
+          "toon": 1,
+          "licht": 0,
+          "ontleed": [
+            0
+          ],
+          "zeg": "Werkt: ik gebruik het. Een top maak ik ook precies."
+        },
+        {
+          "toon": 2,
+          "licht": 1,
+          "ontleed": [
+            1
+          ],
+          "zeg": "Iets ongeldigs: 0 euro per week. Wat ik deed, verwachtte, wat er gebeurde."
+        },
+        {
+          "toon": 3,
+          "licht": 2,
+          "ontleed": [
+            2
+          ],
+          "zeg": "Leesbaar: snap ik de code zonder uitleg? Hier is 10 een getal zonder naam."
+        },
+        {
+          "toon": 4,
+          "licht": 3,
+          "ontleed": [
+            3
+          ],
+          "zeg": "Getest: welke soorten? Alleen een gewoon geval."
+        }
+      ]
+    }
   },
   {
     "component": "Opmerkingen",
     "dia": 11,
-    "slug": "sem-beslist-zelf",
-    "titel": "Tips verwerken: je beslist zelf",
-    "intro": "Sem heeft drie tips teruggekregen. Rechts staat bij elke tip wat Sem besluit. Ga met **Volgende** door de stappen en kijk naar de besluiten.",
+    "slug": "tips-verwerken",
+    "titel": "Tips verwerken",
+    "intro": "Krijg je tips op je code, dan beslis je zelf wat je ermee doet. Je kunt een tip overnemen, niet overnemen (met een reden die de ander kan lezen) of navragen als je hem niet snapt. Sem heeft drie tips gekregen op zijn spaarprogramma. Klik op **Volgende** en kijk wat hij per tip besluit.",
+    "begrippen": [
+      {
+        "term": "Overnemen, niet overnemen of navragen",
+        "uitleg": "Overnemen: je past je code aan. Niet overnemen: je laat de code zoals hij is en schrijft een reden op. Navragen: je snapt de tip niet en vraagt wat de ander bedoelt."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 1. Tip 1 gaat over regel 12. Wat besluit Sem?", "antwoord": "Overnemen: hij moest zelf ook raden wat 10 betekende." },
-      { "vraag": "Ga naar stap 2. Tip 2 zegt: gebruik een `for`-lus in plaats van `while`. Sem neemt hem niet over. Wat moet hij erbij schrijven?", "antwoord": "Een reden die de beoordelaar kan lezen: hij weet vooraf niet hoeveel weken het worden, dus is `while` hier de goede keuze." },
-      { "vraag": "Ga naar stap 3. Tip 3 zegt dat een naam verwarrend is. Wat doet Sem?", "antwoord": "Navragen: welke naam wordt bedoeld? Snap je een tip niet, dan vraag je het na." },
-      { "vraag": "Je vindt een tip onnodig. Leg je uit waarom het zo moet, laat je hem liggen, of schrijf je een reden op?", "antwoord": "Je schrijft een reden op. Uitleggen is jezelf verdedigen, en liggen laten betekent dat de beoordelaar niet weet of je hem gelezen hebt." }
+      {
+        "vraag": "Ga naar stap 1. Tip 1 gaat over regel 12. Wat besluit Sem?",
+        "antwoord": "Overnemen: hij moest zelf ook raden wat 10 betekende."
+      },
+      {
+        "vraag": "Ga naar stap 2. Tip 2 zegt: gebruik een `for`-lus in plaats van `while`. Sem neemt hem niet over. Wat moet hij erbij schrijven?",
+        "antwoord": "Een reden die de beoordelaar kan lezen: hij weet vooraf niet hoeveel weken het worden, dus is `while` hier de goede keuze."
+      },
+      {
+        "vraag": "Ga naar stap 3. Tip 3 zegt dat een naam verwarrend is. Wat doet Sem?",
+        "antwoord": "Navragen: welke naam wordt bedoeld? Snap je een tip niet, dan vraag je het na."
+      },
+      {
+        "vraag": "Je vindt een tip onnodig. Leg je uit waarom het zo moet, laat je hem liggen, of schrijf je een reden op?",
+        "antwoord": "Je schrijft een reden op. Uitleggen is jezelf verdedigen, en liggen laten betekent dat de beoordelaar niet weet of je hem gelezen hebt."
+      }
     ],
     "kern": "Bij elke tip kies je zelf: overnemen, niet overnemen met een reden, of navragen. Wat je overneemt, verwerk je met tests, één stap, tests."
   }

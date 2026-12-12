@@ -2,42 +2,105 @@
   {
     "component": "Tien",
     "dia": 7,
-    "slug": "vuistregels-bij-de-deur",
-    "titel": "Welke vuistregel hoort bij het probleem met de deur?",
-    "intro": "Bij elk probleem hoort een vuistregel van goed ontwerp. Je krijgt per regel twee stappen: eerst het probleem, daarna de regel die erbij hoort. Bedenk bij elk probleem eerst zelf welke regel het is. Klik daarna op **Volgende** om te controleren.",
+    "slug": "vuistregels-bij-een-deur",
+    "titel": "Vuistregels bij een deur",
+    "intro": "Slecht ontwerp is meestal niet toevallig: elk probleem hoort bij een vuistregel voor goed ontwerp die is overtreden. Hier zie je een deur waar je naar buiten wilt, met twee problemen. Je krijgt per probleem twee stappen. Eerst staat er het probleem, en dan de vuistregel die erbij hoort. Bedenk eerst zelf welke regel het is en klik dan op **Volgende** om te controleren.",
     "opdrachten": [
-      { "vraag": "Het handvat zegt trekken, maar je moet duwen. Welke vuistregel wordt hier overtreden? Controleer met **Volgende**.", "antwoord": "Nummer 2: Spreek de taal van de gebruiker. Een staaf als handvat zegt 'trek', dus dat is wat mensen doen." },
-      { "vraag": "Er zitten vier stickers op de deur en je ziet 'duwen' niet. Welke regel is dit?", "antwoord": "Nummer 8: Houd het eenvoudig. Elk extra bord of sticker leidt af van wat belangrijk is." },
-      { "vraag": "Zou je beide problemen met dezelfde verbetering oplossen?", "antwoord": "Nee, het zijn twee verschillende regels. Je kunt bij één deur op twee manieren fouten maken, en je lost ze op een verschillende manier op." }
+      {
+        "vraag": "Het handvat zegt trekken, maar je moet duwen. Welke vuistregel wordt hier overtreden? Controleer met **Volgende**.",
+        "antwoord": "Nummer 2: Spreek de taal van de gebruiker. Een staaf als handvat zegt 'trek', dus dat is wat mensen doen."
+      },
+      {
+        "vraag": "Er zitten vier stickers op de deur en je ziet 'duwen' niet. Welke regel is dit?",
+        "antwoord": "Nummer 8: Houd het eenvoudig. Elk extra bord of sticker leidt af van wat belangrijk is."
+      },
+      {
+        "vraag": "Zou je beide problemen met dezelfde verbetering oplossen?",
+        "antwoord": "Nee, het zijn twee verschillende regels. Je kunt bij één deur op twee manieren fouten maken, en je lost ze op een verschillende manier op."
+      }
     ],
-    "kern": "Bij de deur worden twee vuistregels overtreden: het handvat spreekt de verkeerde taal (2) en er staat te veel op, zodat je wat belangrijk is niet ziet (8)."
+    "kern": "Bij de deur worden twee vuistregels overtreden: het handvat spreekt de verkeerde taal (2) en er staat te veel op, zodat je wat belangrijk is niet ziet (8).",
+    "begrippen": [
+      {
+        "term": "Vuistregel",
+        "uitleg": "Een algemene regel die in de meeste gevallen klopt. De tien vuistregels voor goed ontwerp komen van onderzoeker Jakob Nielsen. Elke regel heeft een naam en een nummer van 1 tot en met 10."
+      }
+    ]
   },
   {
     "component": "Tien",
     "dia": 9,
-    "slug": "vuistregels-bij-het-formulier",
-    "titel": "Welke vuistregel hoort bij het probleem met het formulier?",
-    "intro": "Vier problemen van het formulier uit de vorige les. Bij elk probleem hoort één vuistregel. Je krijgt per regel twee stappen: eerst het probleem, daarna de regel. Bedenk eerst zelf welke regel erbij hoort en klik dan op **Volgende**.",
+    "slug": "vuistregels-bij-een-formulier",
+    "titel": "Vuistregels bij een formulier",
+    "intro": "Slecht ontwerp is meestal niet toevallig: elk probleem hoort bij een vuistregel voor goed ontwerp die is overtreden. Hier zie je vier problemen van een formulier om je aan te melden voor een excursie. Je krijgt per probleem twee stappen. Eerst staat er het probleem, en dan de vuistregel die erbij hoort. Bedenk eerst zelf welke regel het is en klik dan op **Volgende** om te controleren.",
     "opdrachten": [
-      { "vraag": "Je tikt op Verzenden en er gebeurt drie seconden niets. Welke regel?", "antwoord": "Nummer 1: Laat zien wat er gebeurt. Binnen een paar seconden moet je zien dat er iets gebeurt." },
-      { "vraag": "Wissen wist alles en terug kan niet. Welke regel, en wat zou een betere knop doen?", "antwoord": "Nummer 3: Laat de gebruiker de baas zijn. Een betere knop vraagt om bevestiging, of laat je het ongedaan maken." },
-      { "vraag": "Het formulier laat elke datum toe, maar alleen dd/mm/jjjj werkt. Welke regel is dat?", "antwoord": "Nummer 5: Voorkom fouten. Maak een foute invoer onmogelijk, bijvoorbeeld met een datumkiezer." },
-      { "vraag": "De melding is 'Fout 17'. Welke regel, en hoe moet de melding eruit zien?", "antwoord": "Nummer 9: Help bij fouten. Een goede melding zegt in gewone taal wat er misging en wat je kunt doen, bijvoorbeeld: 'Typ de datum als 03/05/2010'." }
+      {
+        "vraag": "Je tikt op Verzenden en er gebeurt drie seconden niets. Welke regel?",
+        "antwoord": "Nummer 1: Laat zien wat er gebeurt. Binnen een paar seconden moet je zien dat er iets gebeurt."
+      },
+      {
+        "vraag": "Wissen wist alles en terug kan niet. Welke regel, en wat zou een betere knop doen?",
+        "antwoord": "Nummer 3: Laat de gebruiker de baas zijn. Een betere knop vraagt om bevestiging, of laat je het ongedaan maken."
+      },
+      {
+        "vraag": "Het formulier laat elke datum toe, maar alleen dd/mm/jjjj werkt. Welke regel is dat?",
+        "antwoord": "Nummer 5: Voorkom fouten. Maak een foute invoer onmogelijk, bijvoorbeeld met een datumkiezer."
+      },
+      {
+        "vraag": "De melding is 'Fout 17'. Welke regel, en hoe moet de melding eruit zien?",
+        "antwoord": "Nummer 9: Help bij fouten. Een goede melding zegt in gewone taal wat er misging en wat je kunt doen, bijvoorbeeld: 'Typ de datum als 03/05/2010'."
+      }
     ],
-    "kern": "Eén formulier kan vier regels tegelijk overtreden: geen feedback (1), geen ongedaan maken (3), fouten niet voorkomen (5) en een onbruikbare foutmelding (9)."
+    "kern": "Eén formulier kan vier regels tegelijk overtreden: geen feedback (1), geen ongedaan maken (3), fouten niet voorkomen (5) en een onbruikbare foutmelding (9).",
+    "begrippen": [
+      {
+        "term": "Vuistregel",
+        "uitleg": "Een algemene regel die in de meeste gevallen klopt. De tien vuistregels voor goed ontwerp komen van onderzoeker Jakob Nielsen. Elke regel heeft een naam en een nummer van 1 tot en met 10."
+      },
+      {
+        "term": "Foutmelding",
+        "uitleg": "Een bericht van een programma dat zegt dat er iets misging."
+      }
+    ]
   },
   {
     "component": "Tien",
     "dia": 11,
-    "slug": "vuistregels-bij-de-pictogrammen",
-    "titel": "Welke vuistregel hoort bij het probleem met de pictogrammen?",
-    "intro": "Vier problemen van de notitie-app met de pictogrammen. Bij elk probleem hoort één vuistregel. Je krijgt per regel twee stappen: eerst het probleem, daarna de regel. Bedenk eerst zelf welke regel erbij hoort en klik dan op **Volgende**.",
+    "slug": "vuistregels-bij-pictogrammen",
+    "titel": "Vuistregels bij pictogrammen",
+    "intro": "Slecht ontwerp is meestal niet toevallig: elk probleem hoort bij een vuistregel voor goed ontwerp die is overtreden. Hier zie je vier problemen van een notitie-app met pictogrammen: kleine plaatjes op knoppen. Je krijgt per probleem twee stappen. Eerst staat er het probleem, en dan de vuistregel die erbij hoort. Bedenk eerst zelf welke regel het is en klik dan op **Volgende** om te controleren.",
     "opdrachten": [
-      { "vraag": "Twee gelijke kruisjes doen iets anders. Welke regel is dat?", "antwoord": "Nummer 4: Doe overal hetzelfde. Wat er hetzelfde uitziet, moet hetzelfde doen." },
-      { "vraag": "Je moet onthouden welk van de zes pictogrammen 'delen' is. Welke regel, en wat is de oplossing?", "antwoord": "Nummer 6: Laat herkennen, niet onthouden. De oplossing: zet er een naam bij, dan zie je wat het doet." },
-      { "vraag": "Een kopie maken kost elke keer vier tikken. Welke regel, en wat zou een expert willen?", "antwoord": "Nummer 7: Wees snel voor experts. Een expert wil een snelle weg, zoals een sneltoets." },
-      { "vraag": "De hulp is een pdf van 212 pagina's. Welke regel is dat?", "antwoord": "Nummer 10: Geef hulp waar het nodig is. Hulp moet kort, doorzoekbaar en bij de taak zijn." }
+      {
+        "vraag": "Twee gelijke kruisjes doen iets anders. Welke regel is dat?",
+        "antwoord": "Nummer 4: Doe overal hetzelfde. Wat er hetzelfde uitziet, moet hetzelfde doen."
+      },
+      {
+        "vraag": "Je moet onthouden welk van de zes pictogrammen 'delen' is. Welke regel, en wat is de oplossing?",
+        "antwoord": "Nummer 6: Laat herkennen, niet onthouden. De oplossing: zet er een naam bij, dan zie je wat het doet."
+      },
+      {
+        "vraag": "Een kopie maken kost elke keer vier tikken. Welke regel, en wat zou een expert willen?",
+        "antwoord": "Nummer 7: Wees snel voor experts. Een expert wil een snelle weg, zoals een sneltoets."
+      },
+      {
+        "vraag": "De hulp is een pdf van 212 pagina's. Welke regel is dat?",
+        "antwoord": "Nummer 10: Geef hulp waar het nodig is. Hulp moet kort, doorzoekbaar en bij de taak zijn."
+      }
     ],
-    "kern": "Bij de pictogrammen zijn de regels 4, 6, 7 en 10 overtreden: gelijk uitzien maar iets anders doen, onthouden in plaats van herkennen, geen snelle weg voor experts en onbruikbare hulp."
+    "kern": "Bij de pictogrammen zijn de regels 4, 6, 7 en 10 overtreden: gelijk uitzien maar iets anders doen, onthouden in plaats van herkennen, geen snelle weg voor experts en onbruikbare hulp.",
+    "begrippen": [
+      {
+        "term": "Vuistregel",
+        "uitleg": "Een algemene regel die in de meeste gevallen klopt. De tien vuistregels voor goed ontwerp komen van onderzoeker Jakob Nielsen. Elke regel heeft een naam en een nummer van 1 tot en met 10."
+      },
+      {
+        "term": "Pictogram",
+        "uitleg": "Een klein plaatje op een knop, zoals een prullenbak of een kruisje, dat laat zien wat de knop doet."
+      },
+      {
+        "term": "Sneltoets",
+        "uitleg": "Een toetscombinatie waarmee je een handeling snel doet, zoals Ctrl+C om te kopiëren."
+      }
+    ]
   }
 ]

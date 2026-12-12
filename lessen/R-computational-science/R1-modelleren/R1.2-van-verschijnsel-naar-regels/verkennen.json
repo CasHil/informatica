@@ -1,9 +1,26 @@
 [
   {
     "component": "Afkoeling",
-    "slug": "van-metingen-naar-een-regel",
-    "titel": "Van metingen naar een regel",
-    "intro": "Links staan metingen van een kopje thee, elke 5 minuten, en de temperatuur van de kamer. Met **Volgende** komt er rechts steeds een kolom bij in de tabel, tot er een regel uit komt. De laatste stap laat zien wat die regel voorspelt (holle cirkels in de grafiek).",
+    "slug": "afkoeling-van-thee",
+    "titel": "Afkoeling van thee",
+    "intro": "Een kopje hete thee koelt af, en hoe sneller dat gaat hangt af van hoe warm de thee nog is. In de grafiek staan metingen van de thee, elke 5 minuten, en de temperatuur van de kamer (20 graden). We zoeken een regel waarmee je de afkoeling kunt uitrekenen. Met **Volgende** komt er rechts steeds een kolom bij in de tabel. De laatste stap laat zien wat de regel voorspelt, als gele cirkels in de grafiek.",
+    "begrippen": [
+      {
+        "term": "Verschil met de kamer",
+        "uitleg": "Hoeveel graden de thee warmer is dan de kamer. Bij 80 graden thee in een kamer van 20 graden is het verschil 60."
+      },
+      {
+        "term": "Factor",
+        "uitleg": "Een vast getal waarmee je vermenigvuldigt. Hier is de factor het deel van het verschil dat per stap verdwijnt, bijvoorbeeld 0,1 voor 10%."
+      }
+    ],
+    "onderschriften": [
+      "Zes metingen van de thee (groene punten), de gestippelde lijn is de kamer van 20 graden. We zoeken wat de metingen met elkaar te maken hebben.",
+      "Kolom daling: hoeveel graden de thee in elke stap van 5 minuten zakt. Dat is 6, 5, 5, 5 en 4. De daling wordt kleiner.",
+      "Kolom verschil: hoeveel warmer de thee is dan de kamer aan het begin van de stap. Dat is 60, 54, 49, 44 en 39. Dit wordt ook kleiner.",
+      "Kolom daling : verschil: de daling gedeeld door het verschil. Steeds komt er ongeveer 0,10 uit. Per stap verdwijnt dus ongeveer 10% van het verschil met de kamer.",
+      "De gele cirkels laten zien wat je krijgt als je vanaf 80 graden steeds 10% van het verschil laat verdwijnen: 80, 74, 68,6, 63,7, 59,4 en 55,4. Ze liggen bijna op de metingen."
+    ],
     "instellingen": {
       "factor": {
         "label": "De factor in de regel",
@@ -38,9 +55,15 @@
   },
   {
     "component": "ModelLijn",
-    "slug": "welke-factor-past-bij-de-metingen",
-    "titel": "Welke factor past bij de metingen?",
-    "intro": "De punten zijn metingen van een kopje thee, de lijn is wat de modelregel geeft. Kies een factor en kijk of de lijn bij de punten past.",
+    "slug": "de-juiste-factor-kiezen",
+    "titel": "De juiste factor kiezen",
+    "intro": "Een model van afkoeling gebruikt een **factor**: het deel van het verschil met de kamer dat in elke stap van 5 minuten verdwijnt. De groene punten zijn metingen aan een kopje thee in een kamer van 20 graden. De gele lijn is wat het model uitrekent met de factor die je kiest. Probeer de drie knoppen en kijk wanneer de lijn door de punten loopt.",
+    "begrippen": [
+      {
+        "term": "Factor",
+        "uitleg": "Het deel van het verschil met de kamer dat in één stap verdwijnt. Bij 0,1 is dat 10%."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Kies factor 0,1. Past de lijn bij de punten?",

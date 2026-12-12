@@ -3,13 +3,39 @@
     "component": "Testbord",
     "dia": 3,
     "slug": "oude-tests-opnieuw-uitvoeren",
-    "titel": "De uitbreiding werkt. Is er niets stuk?",
-    "intro": "De uitleenlijst heeft een uitbreiding gekregen: hoofdletters maken niet meer uit. Test 5 is nieuw en goed. In de tabel staan alle vijf de tests, onderaan de ene regel die is veranderd. Ga met **Volgende** door de stappen.",
+    "titel": "Oude tests opnieuw uitvoeren",
+    "intro": "Als je een programma uitbreidt, kun je per ongeluk iets stukmaken dat eerst werkte. Daarom voer je na elke verandering alle tests opnieuw uit, ook de oude. Je ziet hier de tests van een programma dat bijhoudt welke spullen je aan wie hebt uitgeleend, na een uitbreiding: hoofdletters maken niet meer uit (`Noor` en `noor` zijn dezelfde persoon). Klik op **Volgende** en kijk wat er gebeurt met de tests.",
+    "begrippen": [
+      {
+        "term": "Test",
+        "uitleg": "Een invoer waarvan je al weet wat het programma moet doen. Je typt de invoer, en vergelijkt wat eruit komt met wat je verwachtte."
+      },
+      {
+        "term": "Menu van het programma",
+        "uitleg": "Het programma vraagt om een letter: `l` toont de lijst met spullen, `t` voegt een spul toe en `p` telt hoeveel spullen één persoon van je heeft."
+      },
+      {
+        "term": "Uitbreiding",
+        "uitleg": "Een nieuwe mogelijkheid die je aan een werkend programma toevoegt."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 0 en lees de vraag onderaan. Welke tests voer je nu uit: alleen de nieuwe, of ook de oude? Voorspel, en ga dan naar stap 1.", "antwoord": "Alle vijf. In stap 1 zie je waarom: een oude test is nu fout." },
-      { "vraag": "Ga naar stap 1. Welke test is fout? Wat verwachtte hij, en wat kreeg hij?", "antwoord": "Test 2 (`p, Noor`). Verwacht 2, gekregen 0. In les 2 was die test goed. De uitbreiding heeft iets stukgemaakt dat eerst werkte." },
-      { "vraag": "Ga naar stap 2. Waarom geeft `p, Noor` nu 0?", "antwoord": "De regel maakt alleen `spul[\"wie\"]` klein, niet `wie`. Links staat dus altijd een kleine letter (`noor`), rechts wat de gebruiker typte (`Noor`), en `\"noor\" == \"Noor\"` is False." },
-      { "vraag": "Ga naar stap 3. Hoe is de fout hersteld, en wat zie je in de tabel?", "antwoord": "Beide kanten krijgen `.lower()`. Alle vijf de tests zijn weer goed." }
+      {
+        "vraag": "Ga naar stap 0 en lees de vraag onderaan. Welke tests voer je nu uit: alleen de nieuwe, of ook de oude? Voorspel, en ga dan naar stap 1.",
+        "antwoord": "Alle vijf. In stap 1 zie je waarom: een oude test is nu fout."
+      },
+      {
+        "vraag": "Ga naar stap 1. Welke test is fout? Wat verwachtte hij, en wat kreeg hij?",
+        "antwoord": "Test 2 (`p, Noor`). Verwacht 2, gekregen 0. In les 2 was die test goed. De uitbreiding heeft iets stukgemaakt dat eerst werkte."
+      },
+      {
+        "vraag": "Ga naar stap 2. Waarom geeft `p, Noor` nu 0?",
+        "antwoord": "De regel maakt alleen `spul[\"wie\"]` klein, niet `wie`. Links staat dus altijd een kleine letter (`noor`), rechts wat de gebruiker typte (`Noor`), en `\"noor\" == \"Noor\"` is False."
+      },
+      {
+        "vraag": "Ga naar stap 3. Hoe is de fout hersteld, en wat zie je in de tabel?",
+        "antwoord": "Beide kanten krijgen `.lower()`. Alle vijf de tests zijn weer goed."
+      }
     ],
     "kern": "Een uitbreiding die zelf werkt, kan iets anders stukmaken. Voer daarom na elke verandering alle tests opnieuw uit, ook de oude."
   }

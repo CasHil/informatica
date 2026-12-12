@@ -2,41 +2,131 @@
   {
     "component": "Gesprek",
     "dia": 9,
-    "slug": "gesprek-met-afgesproken-volgorde",
-    "titel": "Een gesprek met afgesproken volgorde",
-    "intro": "Een klant bestelt iets bij een server, als berichten tussen twee lijnen. Boven de lijnen licht de naam op van wie nu aan de beurt is. Klik op **Volgende** om het volgende bericht te zien. Probeer steeds eerst te bedenken wie er aan de beurt is en wat die zegt.",
+    "slug": "protocol-en-beurtvolgorde",
+    "titel": "Protocol en beurtvolgorde",
+    "intro": "Een **protocol** is een afspraak over hoe computers met elkaar praten: hoe een bericht eruitziet en wie wanneer iets mag zeggen. Zonder die afspraak begrijpt de ander je niet. Hier bestelt een klant jam bij een server. Elk bericht is een pijl tussen twee lijnen, en boven de lijnen licht op wie nu aan de beurt is. Klik op **Volgende** voor het volgende bericht en bedenk eerst zelf wat er nu gezegd wordt.",
+    "begrippen": [
+      {
+        "term": "Klant en server",
+        "uitleg": "Een klant is het programma dat iets vraagt of bestelt. De server is de computer die wacht op vragen en antwoordt."
+      },
+      {
+        "term": "Bericht",
+        "uitleg": "Een stukje tekst dat de ene computer naar de andere stuurt, zoals `HOI Sam` of `BESTEL 2 jam`."
+      }
+    ],
+    "onderschriften": [
+      "Een klant en een server gaan met elkaar praten. Boven de lijnen licht de naam op van wie nu aan de beurt is: de klant begint.",
+      "Bericht 1: de klant zegt `HOI` en zijn naam. Zo begint dit gesprek altijd. Nu is de server aan de beurt.",
+      "Bericht 2: de server antwoordt `OK`. Pas nu mag de klant iets bestellen.",
+      "Bericht 3: de klant bestelt: `BESTEL 2 jam`, dus de opdracht, het aantal en de soort.",
+      "Bericht 4: de server antwoordt `OK 6`. Na `OK` volgt de prijs van de bestelling.",
+      "Bericht 5: de klant sluit het gesprek af met `DAG`.",
+      "Bericht 6: de server zegt ook `DAG`. Het gesprek is klaar."
+    ],
     "opdrachten": [
-      { "vraag": "Klik tot bericht 2 en stop. Wie is nu aan de beurt, en wat zegt die?", "antwoord": "De klant. Hij stuurt een bestelling: `BESTEL 2 jam`." },
-      { "vraag": "Waarom kan de klant niet meteen met `BESTEL 2 jam` beginnen?", "antwoord": "Volgens de afspraak begint het gesprek met `HOI` en een naam. Pas als de server `OK` zegt, mag de klant bestellen. Ook de volgorde van de berichten is afgesproken." },
-      { "vraag": "In welk bericht noemt de server de prijs, en waar kan dat vandaan komen?", "antwoord": "In bericht 4: `OK 6`. Dat past bij 2 potten jam met een prijs van 3 per stuk. De klant en de server hebben afgesproken dat na `OK` de prijs komt." },
-      { "vraag": "Wat gebeurt er als de klant na `OK 6` meteen weer `HOI Sam` stuurt? Wat zegt de afspraak?", "antwoord": "Dat staat niet in de afspraak: HOI hoort aan het begin. De server weet dan niet wat hij moet doen. Een protocol zegt dus ook welk bericht wanneer mag." }
+      {
+        "vraag": "Klik twee keer op **Volgende**. Wie is nu aan de beurt, en wat zegt die volgens het gesprek?",
+        "antwoord": "De klant. Hij bestelt: `BESTEL 2 jam`."
+      },
+      {
+        "vraag": "Waarom kan de klant niet meteen met `BESTEL 2 jam` beginnen?",
+        "antwoord": "Volgens de afspraak begint het gesprek met `HOI` en een naam. Pas als de server `OK` zegt, mag de klant bestellen. Ook de volgorde van de berichten is afgesproken."
+      },
+      {
+        "vraag": "In welk bericht noemt de server de prijs, en welk getal is dat?",
+        "antwoord": "In bericht 4: `OK 6`. De 6 hoort bij de bestelling van 2 potten jam. De afspraak is dat na `OK` de prijs komt."
+      },
+      {
+        "vraag": "Wat gebeurt er als de klant na `OK 6` meteen weer `HOI Sam` stuurt? Wat zegt de afspraak?",
+        "antwoord": "Dat staat niet in de afspraak: `HOI` hoort aan het begin. De server weet dan niet wat hij moet doen. Een protocol zegt dus ook welk bericht wanneer mag."
+      }
     ],
     "kern": "Een protocol is een afspraak over de vorm van de berichten én over wie wanneer wat mag zeggen. Zonder die afspraak begrijpt de ander het niet."
   },
   {
     "component": "Controleren",
     "dia": 13,
-    "slug": "bericht-controleren",
-    "titel": "Hoe controleert de server een bericht?",
-    "intro": "De klant stuurt het bericht `BESTEL drie spek`. Bovenaan zie je de drie woorden. De server controleert het bericht regel voor regel: elke regel is een vraag met ja of nee. Klik op **Volgende** om de volgende controle te zien. De woorden waar het om gaat lichten op.",
+    "slug": "een-bericht-controleren",
+    "titel": "Een bericht controleren",
+    "intro": "Een server moet precies weten wat een bericht betekent. Daarom controleert hij elk bericht regel voor regel tegen de afspraken van het protocol: elke regel is een vraag met ja of nee. Hier stuurt een klant het bericht `BESTEL drie spek` naar de server. Bovenaan staan de drie woorden. Klik op **Volgende** voor de volgende controle; de woorden waar het om gaat lichten op.",
+    "begrippen": [
+      {
+        "term": "Protocol",
+        "uitleg": "Een afspraak tussen computers over hoe berichten eruitzien en in welke volgorde ze gaan."
+      },
+      {
+        "term": "Opdracht",
+        "uitleg": "Het eerste woord van een bericht dat zegt wat de server moet doen, zoals `BESTEL`. In dit protocol schrijf je het in hoofdletters."
+      }
+    ],
+    "onderschriften": [
+      "Het bericht `BESTEL drie spek` bestaat uit drie woorden. De server gaat het controleren, regel voor regel.",
+      "Controle 1: is het eerste woord een bekende opdracht in hoofdletters? `BESTEL` is er een. Dat klopt.",
+      "Controle 2: heeft het bericht drie delen, namelijk opdracht, aantal en soort? `BESTEL`, `drie` en `spek`: dat klopt ook.",
+      "Controle 3: is het aantal een cijfer van 1 tot 9? `drie` is een woord, geen cijfer. Hier gaat het mis.",
+      "De server stopt bij de eerste fout en antwoordt `FOUT aantal`."
+    ],
     "opdrachten": [
-      { "vraag": "Welke controle gaat mis, en welk woord is de oorzaak?", "antwoord": "De derde controle: 'Aantal is een cijfer van 1 tot 9?'. Het woord `drie` is geen cijfer. Daarom antwoordt de server `FOUT aantal`." },
-      { "vraag": "Welke controles gaan goed, en wat controleren ze?", "antwoord": "De eerste (een bekende opdracht in hoofdletters: `BESTEL`) en de tweede (drie delen: opdracht, aantal en soort)." },
-      { "vraag": "Hoe moet de klant het bericht aanpassen zodat de server het wel goed vindt?", "antwoord": "`BESTEL 3 spek`: een cijfer in plaats van het woord `drie`. Het protocol vraagt een cijfer, ook al snapt een mens `drie` ook." }
+      {
+        "vraag": "Welke controle gaat mis, en welk woord is de oorzaak?",
+        "antwoord": "De derde controle: 'Aantal is een cijfer van 1 tot 9?'. Het woord `drie` is geen cijfer. Daarom antwoordt de server `FOUT aantal`."
+      },
+      {
+        "vraag": "Welke controles gaan goed, en wat controleren ze?",
+        "antwoord": "De eerste (een bekende opdracht in hoofdletters: `BESTEL`) en de tweede (drie delen: opdracht, aantal en soort)."
+      },
+      {
+        "vraag": "Hoe moet de klant het bericht aanpassen zodat de server het wel goed vindt?",
+        "antwoord": "`BESTEL 3 spek`: een cijfer in plaats van het woord `drie`. Het protocol vraagt een cijfer, ook al snapt een mens `drie` ook."
+      }
     ],
     "kern": "De server doet precies de controles van het protocol, en meer niet. Past het bericht er niet in, dan komt er een foutmelding: de computer raadt niet wat je bedoelde."
   },
   {
     "component": "Gesprek",
     "dia": 16,
-    "slug": "een-echt-protocol-smtp",
-    "titel": "Een echt protocol: het begin van een mailgesprek",
-    "intro": "Dit is het begin van een gesprek tussen een mailprogramma en een mailserver. Het protocol heet SMTP. De adressen zijn verzonnen. Klik op **Volgende** om bericht voor bericht te volgen.",
-    "opdrachten": [
-      { "vraag": "Wie begint hier het gesprek? Vergelijk dat met het BESTEL-gesprek.", "antwoord": "De server: `220 mail.example.org klaar`. Bij BESTEL begon de klant. Elk protocol heeft zijn eigen afspraak over wie begint." },
-      { "vraag": "Wat valt je op aan de berichten van de server?", "antwoord": "Ze beginnen allemaal met een getal van drie cijfers (220, 250). Dat is een vaste afspraak in dit protocol." },
-      { "vraag": "Hoe beginnen de berichten van de klant?", "antwoord": "Met een opdracht in hoofdletters: `HELO`, `MAIL FROM` en `RCPT TO`. Net als `BESTEL` en `HOI` in het eerdere gesprek." }
+    "slug": "het-protocol-smtp",
+    "titel": "Het protocol SMTP",
+    "intro": "Mailprogramma's sturen e-mail naar een mailserver met een protocol dat **SMTP** heet. Ook dat is een afspraak: welke berichten, in welke volgorde en wie begint. Je ziet het begin van zo'n gesprek tussen een mailprogramma (de klant) en een mailserver. De adressen zijn verzonnen. Klik op **Volgende** om bericht voor bericht te volgen en kijk waar de berichten van de server en van de klant op lijken.",
+    "begrippen": [
+      {
+        "term": "Mailserver",
+        "uitleg": "Een computer die e-mail aanneemt en doorstuurt naar de plek waar de ontvanger hem kan lezen."
+      },
+      {
+        "term": "Statuscode",
+        "uitleg": "Een getal van drie cijfers aan het begin van een bericht van de server dat zegt hoe het ging. `250` betekent dat het goed ging."
+      }
     ],
-    "kern": "Echte protocollen werken net als het BESTEL-gesprek: afgesproken berichten in een afgesproken volgorde."
+    "onderschriften": [
+      "Een mailprogramma (de klant) gaat contact maken met een mailserver. Klik op **Volgende** om het gesprek op te bouwen.",
+      "De server begint: `220` en zijn naam. Hij zegt daarmee dat hij klaar is om te luisteren.",
+      "De klant stelt zich voor met `HELO` en de naam van zijn computer.",
+      "De server antwoordt `250` en begroet de klant. Het getal `250` betekent dat het goed ging.",
+      "De klant zegt van wie de mail komt: `MAIL FROM` met het adres van de afzender.",
+      "De server antwoordt `250 OK`. Hij accepteert de afzender.",
+      "De klant zegt voor wie de mail is: `RCPT TO` met het adres van de ontvanger.",
+      "De server antwoordt weer `250 OK`. Daarna gaat het gesprek verder met de tekst van de mail zelf."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Wie begint hier het gesprek, de klant of de server?",
+        "antwoord": "De server: `220 mail.example.org klaar`. Elk protocol spreekt zelf af wie begint. Hier is dat de server."
+      },
+      {
+        "vraag": "Wat valt je op aan de berichten van de server?",
+        "antwoord": "Ze beginnen allemaal met een getal van drie cijfers (220, 250). Dat is een vaste afspraak in dit protocol."
+      },
+      {
+        "vraag": "Hoe beginnen de berichten van de klant?",
+        "antwoord": "Met een opdracht in hoofdletters: `HELO`, `MAIL FROM` en `RCPT TO`. Daarna volgt wat bij die opdracht hoort, zoals een adres."
+      },
+      {
+        "vraag": "Wat denk je dat de klant als volgende stuurt, na `RCPT TO` en het antwoord `250 OK`?",
+        "antwoord": "De tekst van de mail zelf. De afzender en de ontvanger zijn bekend, dus nu kan de inhoud komen."
+      }
+    ],
+    "kern": "Echte protocollen zijn ook afspraken: berichten in een vast formaat, in een afgesproken volgorde, met een getalcode als antwoord."
   }
 ]

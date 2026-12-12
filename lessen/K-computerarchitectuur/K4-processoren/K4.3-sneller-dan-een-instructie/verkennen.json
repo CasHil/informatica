@@ -2,54 +2,150 @@
   {
     "component": "Band",
     "dia": 5,
-    "slug": "wasserette-lopende-band",
-    "titel": "Een wasserette als lopende band",
-    "intro": "Je hebt vier ladingen was. Elke lading moet wassen, drogen en opvouwen: drie stappen van een uur. Elke rij is een lading, elke kolom een uur. Klik op **Volgende** om een uur verder te gaan en te kijken wat er tegelijk gebeurt.",
+    "slug": "lopende-band",
+    "titel": "Een lopende band",
+    "intro": "Als een klus uit stappen bestaat die elk een eigen apparaat gebruiken, kun je ze laten overlappen: terwijl de ene lading in de droger zit, kan de volgende al in de wasmachine. Dat is een lopende band. Hier moeten vier ladingen wasgoed gewassen, gedroogd en opgevouwen worden. Elke stap duurt een uur, en elk apparaat doet één lading tegelijk. In het schema is elke rij een lading en elke kolom een uur. Klik op **Volgende** om een uur verder te gaan. Onder het schema staat wat er gebeurt.",
     "opdrachten": [
-      { "vraag": "Hoeveel ladingen zijn er in uur 3 tegelijk bezig, en wat doet elke lading?", "antwoord": "Drie: lading 1 wordt opgevouwen, lading 2 gedroogd en lading 3 gewassen." },
-      { "vraag": "Hoe lang duurt het totaal? Hoe lang zou het duren als je elke lading helemaal afmaakt voor je aan de volgende begint?", "antwoord": "6 uur met overlap, 12 uur zonder (vier ladingen van drie uur)." },
-      { "vraag": "Duurt één lading nu korter? En in uur 5: wat doet de wasmachine?", "antwoord": "Nee, één lading duurt nog steeds drie uur. In uur 5 staat de wasmachine stil, want er is geen lading meer om te wassen. Alles samen gaat sneller omdat er elk uur een lading klaar komt." }
+      {
+        "vraag": "Hoe lang duurt het als je elke lading helemaal afwerkt voordat je met de volgende begint?",
+        "antwoord": "12 uur: vier ladingen van elk 3 uur."
+      },
+      {
+        "vraag": "Voorspel hoe lang het duurt met overlap. Klik daarna door tot uur 6.",
+        "antwoord": "6 uur. Lading 1 begint in uur 1 en lading 4 is in uur 6 klaar."
+      },
+      {
+        "vraag": "Hoeveel ladingen zijn tegelijk bezig in uur 3?",
+        "antwoord": "Drie: lading 1 wordt opgevouwen, lading 2 gedroogd en lading 3 gewassen. Elk apparaat heeft een eigen lading."
+      },
+      {
+        "vraag": "Hoe lang duurt het voor 10 ladingen met overlap?",
+        "antwoord": "12 uur: de eerste lading doet er 3 uur over en daarna komt er elk uur één klaar. Dat is 3 + 9. Zonder overlap waren het 30 uur."
+      }
     ],
-    "kern": "Met overlap duurt één klus niet korter, maar het geheel gaat sneller: bij elk uur komt er een lading klaar. Het begin en het einde zijn nog niet vol bezet."
+    "kern": "Met een lopende band overlap je stappen van verschillende klussen. Eén klus gaat er niet sneller van, maar er komen per uur meer klussen klaar.",
+    "begrippen": [
+      {
+        "term": "Overlappen",
+        "uitleg": "Dingen tegelijk doen die niet van elkaar afhangen. Een lading mag pas drogen als hij gewassen is, maar een andere lading mag wel al in de wasmachine."
+      },
+      {
+        "term": "Lopende band",
+        "uitleg": "Een rij stappen waarbij elke stap steeds een nieuw ding krijgt, terwijl de vorige stap het volgende al doet. Alle stappen werken dan tegelijk."
+      }
+    ]
   },
   {
     "component": "Band",
     "dia": 7,
     "slug": "pijplijn-van-instructies",
-    "titel": "Instructies op een lopende band",
-    "intro": "Nu zijn de ladingen instructies. Elke instructie heeft drie stappen: **ophalen**, **decoderen** en **uitvoeren**. Elke kolom is één klokslag. Klik op **Volgende** om een klokslag verder te gaan.",
+    "titel": "De pijplijn van instructies",
+    "intro": "Een processor voert een instructie uit in drie stappen: ophalen uit het geheugen, decoderen (uitzoeken wat de instructie betekent) en uitvoeren. Elke stap kost één klokslag. De processor kan stappen van verschillende instructies overlappen, net als een lopende band. Dat heet een pijplijn. In het schema is elke rij een instructie en elke kolom een klokslag. Klik op **Volgende** om een klokslag verder te gaan. Onder het schema staat wat er gebeurt.",
     "stappen": 6,
     "opdrachten": [
-      { "vraag": "Hoeveel instructies zijn er in klokslag 3 tegelijk bezig, en in welke stap zit elk?", "antwoord": "Drie: `LAAD 13` wordt uitgevoerd, `TEL 15` wordt gedecodeerd en `BEWAAR 12` wordt opgehaald." },
-      { "vraag": "In hoeveel klokslagen zijn de vier instructies klaar? En zonder overlap?", "antwoord": "In 6 klokslagen met overlap. Zonder overlap waren het er 12 (4 keer 3)." },
-      { "vraag": "Hoeveel klokslagen zou het kosten bij 10 instructies met overlap? Zoek de regel.", "antwoord": "12 klokslagen. De regel is: aantal instructies + 2. De eerste instructie doet er 3 klokslagen over, daarna komt er elke klokslag één klaar." }
+      {
+        "vraag": "Hoeveel klokslagen duren vier instructies als je ze achter elkaar uitvoert? En met de pijplijn?",
+        "antwoord": "12 achter elkaar (4 keer 3) en 6 met de pijplijn. Klik tot het einde om het te zien."
+      },
+      {
+        "vraag": "Welke stappen zijn er in klokslag 3 tegelijk bezig?",
+        "antwoord": "Drie: instructie 1 wordt uitgevoerd, instructie 2 wordt gedecodeerd en instructie 3 wordt opgehaald."
+      },
+      {
+        "vraag": "Hoeveel klokslagen kosten 10 instructies met de pijplijn?",
+        "antwoord": "12 klokslagen. Het eerste duurt 3 klokslagen en daarna komt er elke klokslag één bij: n + 2 = 12."
+      },
+      {
+        "vraag": "Wordt één instructie sneller door de pijplijn?",
+        "antwoord": "Nee. Instructie 1 doet er nog steeds drie klokslagen over. Maar als de pijplijn vol is, komt er elke klokslag één klaar."
+      }
     ],
-    "kern": "In een pijplijn werken ophalen, decoderen en uitvoeren tegelijk aan verschillende instructies. Per klokslag komt er één instructie klaar, na een korte aanloop."
+    "kern": "In een pijplijn overlappen de stappen van instructies. n instructies kosten n + 2 klokslagen in plaats van 3n.",
+    "begrippen": [
+      {
+        "term": "Klokslag",
+        "uitleg": "Een stap van de klok in de processor. Elke stap in de pijplijn duurt één klokslag."
+      },
+      {
+        "term": "Ophalen, decoderen, uitvoeren",
+        "uitleg": "De drie stappen van een instructie. Ophalen: lezen uit het geheugen. Decoderen: uitzoeken wat de instructie betekent. Uitvoeren: de instructie doen."
+      },
+      {
+        "term": "Pijplijn",
+        "uitleg": "Een processor die de stappen van meerdere instructies tegelijk uitvoert, elke instructie in een andere stap."
+      }
+    ]
   },
   {
     "component": "Band",
     "dia": 9,
-    "slug": "pijplijn-en-sprong",
-    "titel": "Wat doet een sprong met de lopende band?",
-    "intro": "Hetzelfde idee, maar nu staat er een sprong in het programma: `SPRING 4`. De machine springt van cel 1 naar cel 4 en slaat cel 2 en 3 over. Klik op **Volgende** en kijk wat er met die twee instructies gebeurt. De gele omlijning betekent: weg, werk voor niets.",
+    "slug": "sprong-in-de-pijplijn",
+    "titel": "Een sprong in de pijplijn",
+    "intro": "Een pijplijn haalt al de volgende instructie op voordat de vorige klaar is. Bij een sprong gaat dat mis: de machine weet pas laat dat hij ergens anders verdergaat. Het schema laat een programma zien met een `SPRING 4` in cel 1. In elke rij staat een cel van het geheugen. Klik op **Volgende** om een klokslag verder te gaan. Onder het schema staat wat er gebeurt. Een gele rand betekent dat een instructie weg moet.",
     "opdrachten": [
-      { "vraag": "Wanneer is de teller bekend, en wat zijn de machine intussen al aan het ophalen?", "antwoord": "Pas bij het uitvoeren van `SPRING 4` (klokslag 4). Intussen heeft hij al cel 2 en 3 opgehaald. Die zitten verkeerd in de band." },
-      { "vraag": "Hoeveel instructies voert het programma echt uit, en hoeveel klokslagen duurt het?", "antwoord": "Vijf instructies (cel 0, 1, 4, 5 en 6) in 9 klokslagen. Zonder sprong waren dat 5 + 2 = 7 klokslagen: de sprong kost twee klokslagen." },
-      { "vraag": "Wat zou er gebeuren als de sprong niet genomen werd, bijvoorbeeld omdat A niet nul is bij `SPRING0`?", "antwoord": "Dan was het gewoon doorgegaan met cel 2 en 3, en was er niets weggegooid. Een sprong die niet wordt genomen kost niets." }
+      {
+        "vraag": "Voorspel: welke cellen worden door de sprong overgeslagen? Klik tot klokslag 4.",
+        "antwoord": "Cel 2 en cel 3. De machine had ze al opgehaald, maar de sprong gaat naar cel 4. Daarom zijn ze fout en worden ze weggegooid."
+      },
+      {
+        "vraag": "Hoeveel klokslagen kost de sprong extra?",
+        "antwoord": "2. Zonder sprong zouden de vijf instructies die echt worden uitgevoerd 7 klokslagen kosten. Met de sprong zijn het er 9."
+      },
+      {
+        "vraag": "Wat gebeurt er als de sprong niet wordt genomen, zoals `SPRING0` met A niet nul?",
+        "antwoord": "Dan wordt er niets weggegooid en kost de sprong niets extra. Alleen een sprong die echt wordt genomen verstoort de pijplijn."
+      }
     ],
-    "kern": "Een sprong verstoort de lopende band: de machine heeft al instructies opgehaald die hij niet nodig heeft. Die werk je weg, en dat kost klokslagen."
+    "kern": "Een sprong die genomen wordt kost twee klokslagen: de instructies die al in de pijplijn zaten zijn fout en worden weggegooid.",
+    "begrippen": [
+      {
+        "term": "Sprong",
+        "uitleg": "Een instructie die de teller een andere waarde geeft, zodat de machine verdergaat bij een andere cel in plaats van bij de volgende. `SPRING 4` betekent: ga verder bij cel 4."
+      },
+      {
+        "term": "Ophalen, decoderen, uitvoeren",
+        "uitleg": "De drie stappen van een instructie. Ophalen: lezen uit het geheugen. Decoderen: uitzoeken wat de instructie betekent. Uitvoeren: de instructie doen."
+      },
+      {
+        "term": "Pijplijn",
+        "uitleg": "Een processor die de stappen van meerdere instructies tegelijk uitvoert, elke instructie in een andere stap."
+      }
+    ]
   },
   {
     "component": "Kernen",
     "dia": 11,
-    "slug": "een-kern-of-twee-kernen",
-    "titel": "Rekentaken verdelen over kernen",
-    "intro": "Vijf kleine rekentaken, A tot en met E. Sommige taken wachten op andere: C heeft A en B nodig, E heeft C en D nodig. Klik op **Volgende**: eerst doet één kern alles achter elkaar, dan verdelen twee kernen het werk. Elk vakje is één tijdvak.",
+    "slug": "meerdere-kernen",
+    "titel": "Meerdere kernen",
+    "intro": "Een kern is een complete processor. Een chip kan er meerdere hebben, die tegelijk taken uitvoeren. Hier zijn vijf rekentaken, A tot en met E. Sommige taken hebben de uitkomst van een andere nodig, bijvoorbeeld C = A + B. Zo'n taak moet wachten. Klik op **Volgende**: eerst doet één kern alle taken achter elkaar, daarna twee kernen, en tot slot zie je welke taken niet tegelijk kunnen. Een vak is een tijdvak waarin een taak wordt gedaan.",
     "opdrachten": [
-      { "vraag": "Hoeveel tijdvakken kost het met één kern, en hoeveel met twee kernen?", "antwoord": "5 tijdvakken met één kern, 3 met twee kernen." },
-      { "vraag": "Waarom is het met twee kernen niet 5 gedeeld door 2 tijdvakken?", "antwoord": "Taak C kan pas beginnen als A en B klaar zijn, en E pas als C en D klaar zijn. Sommige taken moeten op elkaar wachten." },
-      { "vraag": "Klik op het laatste stapje: de keten A, C, E licht op. Hoeveel tijdvakken kost de keten minstens, hoeveel kernen je ook hebt?", "antwoord": "3. A, C en E moeten na elkaar. Met 100 kernen is het dus nog steeds 3 tijdvakken." }
+      {
+        "vraag": "Voorspel: hoeveel tijdvakken kosten de vijf taken op twee kernen? Klik daarna door.",
+        "antwoord": "3 tijdvakken. A en B tegelijk, dan C en D, en tot slot E."
+      },
+      {
+        "vraag": "Waarom staat C pas in vak 2, terwijl er in vak 1 een kern vrij is?",
+        "antwoord": "C = A + B en heeft dus de uitkomsten van A en B nodig. Die zijn pas na vak 1 klaar."
+      },
+      {
+        "vraag": "Hoeveel tijdvakken zijn het minst mogelijk, ook met honderd kernen?",
+        "antwoord": "3. De taken A, C en E volgen op elkaar: C wacht op A en E wacht op C. Ze kunnen nooit tegelijk."
+      },
+      {
+        "vraag": "Wat leer je hieruit over een chip met veel kernen?",
+        "antwoord": "Meer kernen helpen alleen als er taken zijn die tegelijk kunnen. Een lange keten van taken die op elkaar wachten kun je niet versnellen."
+      }
     ],
-    "kern": "Meer kernen helpen alleen voor taken die tegelijk kunnen. De langste reeks taken die op elkaar wachten bepaalt hoe snel het minstens kan."
+    "kern": "Kernen kunnen taken tegelijk doen, maar alleen als ze niet van elkaar afhangen. De langste keten van afhankelijke taken bepaalt de minimale tijd.",
+    "begrippen": [
+      {
+        "term": "Kern",
+        "uitleg": "Een complete processor op de chip. Een chip met vier kernen kan vier taken tegelijk uitvoeren."
+      },
+      {
+        "term": "Afhankelijke taak",
+        "uitleg": "Een taak die de uitkomst van een andere taak nodig heeft. Die kan pas beginnen als de andere klaar is, ook al is er een lege kern."
+      }
+    ]
   }
 ]

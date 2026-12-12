@@ -2,17 +2,52 @@
   {
     "component": "Tijdlijn",
     "dia": 5,
-    "slug": "zes-manieren-om-contact-te-hebben",
-    "titel": "Zes manieren van contact: snelheid, bereik en blijvendheid",
-    "intro": "Je ziet zes manieren om met iemand contact te hebben, eerst door elkaar. De eerste stap zet ze in de echte volgorde van opkomst. Daarna komt er per stap een rij bij: snelheid, bereik en blijvendheid. Hoe hoger de balk, hoe meer. Ga met **Volgende** door de stappen.",
-    "props": { "vanaf": 0 },
+    "slug": "contact-door-de-tijd",
+    "titel": "Contact door de tijd",
+    "intro": "Door nieuwe techniek veranderde de manier waarop mensen contact hebben steeds opnieuw. Je kunt die veranderingen vergelijken op drie dingen: hoe snel de ander je bericht heeft, wie je kunt bereiken en wat er achteraf van overblijft. Je ziet zes manieren om contact te hebben, eerst door elkaar. Klik op **Volgende**: eerst komen ze op volgorde van opkomst, daarna komt per klik een rij bij. Hoe hoger de balk, hoe meer.",
+    "props": {
+      "vanaf": 0
+    },
     "stappen": 4,
     "opdrachten": [
-      { "vraag": "Zet de zes in gedachten eerst op volgorde van opkomst, van oud naar nieuw. Klik dan op **Volgende**. Hoeveel had je goed?", "antwoord": "De echte volgorde is: brief (eeuwen), telegram (rond 1840), telefoon (rond 1880), sms (1992), chat (rond 1996) en videobellen (rond 2003)." },
-      { "vraag": "Klik naar stap 2. Welke zijn seconden snel, en welke is ook na de telefoon niet sneller geworden?", "antwoord": "Telefoon, sms, chat en videobellen zijn allemaal seconden snel. Na de telefoon werd het dus niet sneller." },
-      { "vraag": "Klik naar stap 3. Bij welke middelen kun je een groep bereiken, en waar maar één persoon?", "antwoord": "Een groep: chat en videobellen. Eén persoon: sms. Eén huis: brief, telegram en telefoon." },
-      { "vraag": "Klik naar stap 4. Wat blijft er over van een telefoongesprek, en wat van een chat?", "antwoord": "Van een telefoongesprek niets. Een chat blijft bewaard, bij jullie en ook bij het bedrijf. Videobellen is net als bellen: niets blijft over." }
+      {
+        "vraag": "Zet de zes in gedachten eerst op volgorde van opkomst, van oud naar nieuw. Klik dan op **Volgende**. Hoeveel had je goed?",
+        "antwoord": "De echte volgorde is: brief (eeuwen), telegram (rond 1840), telefoon (rond 1880), sms (1992), chat (rond 1996) en videobellen (rond 2003)."
+      },
+      {
+        "vraag": "Klik naar stap 2. Welke zijn seconden snel, en welke is ook na de telefoon niet sneller geworden?",
+        "antwoord": "Telefoon, sms, chat en videobellen zijn allemaal seconden snel. Na de telefoon werd het dus niet sneller."
+      },
+      {
+        "vraag": "Klik naar stap 3. Bij welke middelen kun je een groep bereiken, en waar maar één persoon?",
+        "antwoord": "Een groep: chat en videobellen. Eén persoon: sms. Eén huis: brief, telegram en telefoon."
+      },
+      {
+        "vraag": "Klik naar stap 4. Wat blijft er over van een telefoongesprek, en wat van een chat?",
+        "antwoord": "Van een telefoongesprek niets. Een chat blijft bewaard, bij jullie en ook bij het bedrijf. Videobellen is net als bellen: niets blijft over."
+      }
     ],
-    "kern": "Contact verandert op drie dingen: hoe snel de ander het heeft, wie je bereikt en wat er achteraf van overblijft. Chat is als enige hoog op alle drie."
+    "kern": "Contact verandert op drie dingen: hoe snel de ander het heeft, wie je bereikt en wat er achteraf van overblijft. Chat is als enige hoog op alle drie.",
+    "begrippen": [
+      {
+        "term": "Snelheid, bereik en blijvendheid",
+        "uitleg": "Snelheid is hoe snel het bericht bij de ander is. Bereik is wie je tegelijk kunt bereiken: één huis, één persoon of een groep. Blijvendheid is wat er achteraf van het contact overblijft."
+      },
+      {
+        "term": "Telegram",
+        "uitleg": "Een bericht dat als signalen over een draad werd verstuurd en bij de ontvanger werd opgeschreven. Het was veel sneller dan een brief."
+      },
+      {
+        "term": "Sms",
+        "uitleg": "Een kort tekstbericht dat je met je mobiele telefoon naar één andere telefoon stuurt."
+      }
+    ],
+    "onderschriften": [
+      "Zes manieren om contact te hebben, door elkaar: brief, telegram, telefoon, sms, chat en videobellen. Welke is het oudst?",
+      "Nu staan ze op volgorde van opkomst: de brief al eeuwen, het telegram rond 1840, de telefoon rond 1880, sms in 1992, chat rond 1996 en videobellen rond 2003.",
+      "Snelheid: een brief doet er dagen over en een telegram uren. Vanaf de telefoon gaat het in seconden. Daarna werd het niet sneller meer.",
+      "Bereik: brief, telegram en telefoon bereiken één huis. Sms bereikt één persoon. Chat en videobellen bereiken een groep tegelijk.",
+      "Blijvendheid: van een telefoongesprek of videobellen blijft niets over. Brief, telegram en sms bewaar je zelf. Een chat blijft ook bij het bedrijf achter. Chat is als enige hoog op alle drie."
+    ]
   }
 ]

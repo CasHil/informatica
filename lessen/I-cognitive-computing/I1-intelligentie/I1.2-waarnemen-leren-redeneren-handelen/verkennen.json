@@ -2,27 +2,85 @@
   {
     "component": "Kringloop",
     "dia": 4,
-    "slug": "vier-soorten-werk-zelfrijdende-auto",
-    "titel": "De vier soorten werk van een zelfrijdende auto",
-    "intro": "Een intelligent systeem doet vier soorten werk: waarnemen, leren, redeneren en handelen. Hier zie je ze bij een auto die een fietser tegenkomt. Klik op **Volgende** om vak voor vak te zien wat de auto doet. Aan het eind loopt er een pijl terug naar het begin.",
-    "opdrachten": [
-      { "vraag": "Welk vak hoort bij \"een patroon herkennen als fietser\"? Waarom is dat geen waarnemen?", "antwoord": "Leren. Waarnemen levert alleen ruwe meetwaarden van camera en radar. Dat die waarden een fietser zijn, weet de auto uit duizenden voorbeelden." },
-      { "vraag": "Klik naar het eind. Waarom loopt er een pijl terug naar waarnemen?", "antwoord": "Na het handelen is de situatie veranderd. De auto kijkt meteen opnieuw of de weg vrij is, en begint dus weer bij waarnemen: het is een lus." },
-      { "vraag": "Stel dat de camera in het eerste vak een fietser niet ziet. Wat gebeurt er met de andere drie vakken?", "antwoord": "Alles erna bouwt op het waarnemen. Zonder fietser in de meetwaarden kan de auto hem niet herkennen, er niet over redeneren en dus ook niet remmen." }
+    "slug": "waarnemen-leren-redeneren-handelen",
+    "titel": "Waarnemen, leren, redeneren, handelen",
+    "intro": "Een systeem dat zich intelligent gedraagt, doet vier soorten werk: het neemt iets waar, het herkent wat dat betekent, het bedenkt wat het gaat doen en het voert dat uit. Hier zie je ze bij een zelfrijdende auto die een fietser tegenkomt. Klik op **Volgende** om vak voor vak te zien wat de auto doet. Aan het eind loopt een pijl terug naar het begin.",
+    "begrippen": [
+      {
+        "term": "Sensor",
+        "uitleg": "Een onderdeel dat iets meet, zoals een camera of een radar. Het levert getallen aan de computer."
+      },
+      {
+        "term": "Leren",
+        "uitleg": "Uit veel voorbeelden zelf een patroon halen, zodat het systeem iets herkent wat het eerder zag. De auto leert zo wat een fietser is."
+      }
     ],
-    "kern": "Een intelligent systeem neemt waar, heeft geleerd wat het waargenomen heeft te betekenen, redeneert wat het moet doen en handelt, en begint dan opnieuw. Een fout bij waarnemen werkt door in alles erna."
+    "onderschriften": [
+      "Vier lege vakken: waarnemen, leren, redeneren en handelen. Een zelfrijdende auto komt een fietser tegen. Er is nog niets gebeurd.",
+      "Waarnemen: camera en radar leveren ruwe meetwaarden. De auto heeft alleen getallen, hij weet nog niet wat hij ziet.",
+      "Leren: uit duizenden voorbeelden weet de auto dat dit patroon van getallen een fietser is.",
+      "Redeneren: een fietser kan oversteken, en remmen is dan veiliger. De auto kiest wat hij gaat doen.",
+      "Handelen: de rem gaat aan. De auto voert het besluit uit.",
+      "De pijl terug: na het remmen is de situatie anders. De auto kijkt opnieuw of de weg vrij is en begint weer bij waarnemen."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Welk vak hoort bij „een patroon herkennen als fietser”? Waarom is dat geen waarnemen?",
+        "antwoord": "Leren. Waarnemen levert alleen ruwe meetwaarden van camera en radar. Dat die waarden een fietser zijn, weet de auto uit duizenden voorbeelden."
+      },
+      {
+        "vraag": "Klik naar het eind. Waarom loopt er een pijl terug naar waarnemen?",
+        "antwoord": "Na het handelen is de situatie veranderd. De auto kijkt meteen opnieuw of de weg vrij is, en begint dus weer bij waarnemen: het is een lus."
+      },
+      {
+        "vraag": "Stel dat de camera in het eerste vak een fietser niet ziet. Wat gebeurt er met de andere drie vakken?",
+        "antwoord": "Alles erna bouwt op het waarnemen. Zonder fietser in de meetwaarden kan de auto hem niet herkennen, er niet over redeneren en dus ook niet remmen."
+      }
+    ],
+    "kern": "Een intelligent systeem neemt waar, herkent wat het waarnam, redeneert wat het moet doen en handelt, en begint dan opnieuw. Een fout bij het waarnemen werkt door in alles erna."
   },
   {
     "component": "Kringloop",
     "dia": 13,
-    "slug": "een-ronde-van-de-thermostaat",
-    "titel": "Een ronde van een slimme thermostaat",
-    "intro": "Dezelfde vier vakken, nu met een thermostaat die leert wanneer jij thuiskomt. Er staan getallen in. Klik op **Volgende** en reken in elk vak zelf mee voordat je het volgende opent.",
-    "opdrachten": [
-      { "vraag": "De sensor geeft 1850. Hoeveel graden is dat?", "antwoord": "18,5 graden: 1850 gedeeld door 100. Het ruwe getal zegt niets voordat je het omrekent." },
-      { "vraag": "In het tweede vak leert de thermostaat dat je gemiddeld 42 minuten na 17:00 thuiskomt. De laatste vijf dagen waren 30, 45, 60, 30 en 45 minuten. Reken het na.", "antwoord": "30 + 45 + 60 + 30 + 45 = 210, en 210 gedeeld door 5 is 42. Het gemiddelde van eerdere dagen is wat de thermostaat geleerd heeft." },
-      { "vraag": "Het is 17:15 en opwarmen duurt 30 minuten. Waarom gaat de ketel nu aan?", "antwoord": "Je komt om 17:42 thuis en opwarmen duurt 30 minuten, dus de ketel moest om 17:12 aan. Het is 17:15, dat is later, dus hij moet nu aan." }
+    "slug": "slimme-thermostaat",
+    "titel": "Een slimme thermostaat",
+    "intro": "Een slimme thermostaat zet de ketel aan op het moment dat je thuis wilt zijn in een warme kamer, en leert zelf wanneer dat is. Hij doet dat in vier soorten werk: waarnemen, leren, redeneren en handelen. Hier zie je één ronde, met echte getallen. Klik op **Volgende** en reken in elk vak zelf mee voordat je het volgende opent.",
+    "begrippen": [
+      {
+        "term": "Gemiddelde",
+        "uitleg": "Alle getallen bij elkaar opgeteld, gedeeld door hoeveel het er zijn. Het gemiddelde van 2, 4 en 6 is 12 gedeeld door 3, dus 4."
+      },
+      {
+        "term": "Sensor",
+        "uitleg": "Een onderdeel dat iets meet, hier de temperatuur. Het geeft een ruw getal door dat je nog moet omrekenen."
+      }
     ],
-    "kern": "Waarnemen levert getallen, leren haalt een patroon uit eerdere ronden, redeneren combineert die twee tot een besluit en handelen voert het uit. Daarna begint de volgende ronde."
+    "onderschriften": [
+      "Vier vakken voor één ronde van de thermostaat. De kamer moet 20 graden worden voordat jij thuiskomt. Er is nog niets gebeurd.",
+      "Waarnemen: de sensor geeft 1850. Dat getal zegt nog niets. Gedeeld door 100 is het 18,5 graden, dus de kamer is kouder dan 20.",
+      "Leren: de laatste vijf dagen kwam je 30, 45, 60, 30 en 45 minuten na 17:00 thuis. Samen is dat 210 minuten, gedeeld door 5 is gemiddeld 42 minuten na 17:00.",
+      "Redeneren: je komt om 17:42 thuis en opwarmen duurt 30 minuten, dus de ketel moest om 17:12 aan. Het is 17:15, dat is later, dus nu moet hij aan.",
+      "Handelen: de ketel gaat aan.",
+      "Morgen begint een nieuwe ronde met één dag erbij. Dan is het gemiddelde anders, en dus ook het moment waarop de ketel aangaat."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "De sensor geeft 1850. Hoeveel graden is dat?",
+        "antwoord": "18,5 graden: 1850 gedeeld door 100. Het ruwe getal zegt niets voordat je het omrekent."
+      },
+      {
+        "vraag": "In het tweede vak leert de thermostaat dat je gemiddeld 42 minuten na 17:00 thuiskomt. De laatste vijf dagen waren 30, 45, 60, 30 en 45 minuten. Reken het na.",
+        "antwoord": "30 + 45 + 60 + 30 + 45 = 210, en 210 gedeeld door 5 is 42. Het gemiddelde van eerdere dagen is wat de thermostaat geleerd heeft."
+      },
+      {
+        "vraag": "Het is 17:15 en opwarmen duurt 30 minuten. Waarom gaat de ketel nu aan?",
+        "antwoord": "Je komt om 17:42 thuis en opwarmen duurt 30 minuten, dus de ketel moest om 17:12 aan. Het is 17:15, dat is later, dus hij moet nu aan."
+      },
+      {
+        "vraag": "Morgen komt er een dag van 90 minuten bij. Wat wordt het nieuwe gemiddelde van de laatste zes dagen, en gaat de ketel dan om 17:15 al aan?",
+        "antwoord": "Het gemiddelde over zes dagen wordt (210 + 90) / 6 = 50. Je komt dan om 17:50 thuis en de ketel moet om 17:20 aan. Om 17:15 gaat hij dus nog niet aan."
+      }
+    ],
+    "kern": "Waarnemen levert getallen, leren haalt een patroon uit eerdere dagen, redeneren combineert die twee tot een besluit en handelen voert het uit. Daarna begint de volgende ronde met nieuwe gegevens."
   }
 ]

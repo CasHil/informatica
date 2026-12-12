@@ -1,28 +1,55 @@
 [
   {
     "component": "VraagPad",
-    "slug": "kan-het-model-deze-vraag-beantwoorden",
-    "titel": "Kan het model deze vraag beantwoorden?",
-    "intro": "Het model van een schoolkantine: drie tabellen naast elkaar, met een lijn waar een verwijzing is. Bij elke vraag volg je het pad van tabel naar tabel. Ontbreekt een lijn, dan stopt het pad en komt er een geel vraagteken. Klik op **Volgende**: eerst de vraag, dan het pad.",
+    "slug": "het-model-testen-met-vragen",
+    "titel": "Het model testen met vragen",
+    "begrippen": [
+      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Zo weet een bestelling bij welke leerling ze hoort." },
+      { "term": "1 en N", "uitleg": "De 1 en de N bij een lijn zeggen hoeveel er aan die kant bij één ding horen: 1 is één, N is veel." }
+    ],
+    "intro": "Voordat je een database bouwt, test je of het model je vragen kan beantwoorden. Je volgt voor elke vraag een pad van tabel naar tabel, langs de lijnen. Een lijn betekent dat de ene tabel naar de andere verwijst. Hier staat het model van een schoolkantine met drie tabellen. Ontbreekt een lijn op het pad, dan stopt het pad en staat er een geel vraagteken. Klik op **Volgende**: eerst komt een vraag, dan het pad.",
+    "onderschriften": [
+      "Het model van een schoolkantine: leerlingen, bestellingen en broodjes. Een lijn betekent dat de ene tabel naar de andere verwijst. Tussen leerlingen en bestellingen staat een lijn: één leerling heeft veel bestellingen.",
+      "Vraag 1: Hoeveel bestellingen deed elke leerling? Voorspel eerst: kan het model dit beantwoorden? Het pad moet van leerlingen naar bestellingen lopen.",
+      "Het pad (geel) loopt van leerlingen naar bestellingen, en daartussen staat een lijn. Ja, het model kan deze vraag beantwoorden.",
+      "Vraag 2: Hoe vaak is broodje kaas besteld? Het pad loopt van bestellingen naar broodjes. Voorspel eerst: is er een lijn?",
+      "Het pad stopt. Tussen bestellingen en broodjes staat geen lijn: een bestelling weet niet welk broodje erbij hoort. Het gele vraagteken staat in de kloof. Het model kan deze vraag niet beantwoorden.",
+      "Vraag 3: Welke leerlingen bestelden hummus? Het pad loopt van leerlingen via bestellingen naar broodjes.",
+      "Het pad komt tot bestellingen en stopt op dezelfde plek. Eén ontbrekende verwijzing breekt dus twee vragen.",
+      "Het herstel: bestellingen heeft er een kolom broodje_id bij, met een lijn naar broodjes. Nu kan elk pad doorlopen, en het model kan alle drie de vragen beantwoorden."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: kan het model beantwoorden hoeveel bestellingen elke leerling deed? Klik daarna.", "antwoord": "Ja. Het pad loopt van leerlingen naar bestellingen, en daar is een lijn (1 op N)." },
-      { "vraag": "Dezelfde proef met: hoe vaak is broodje kaas besteld? Waar stopt het pad?", "antwoord": "Tussen bestellingen en broodjes. Er is geen lijn: een bestelling weet niet welk broodje erbij hoort. Het gele vraagteken staat in de kloof." },
-      { "vraag": "En de vraag welke leerlingen hummus bestelden?", "antwoord": "Het pad loopt van leerlingen via bestellingen naar broodjes, en stopt op dezelfde plek: bij bestellingen en broodjes." },
+      { "vraag": "Voorspel eerst: kan het model beantwoorden hoeveel bestellingen elke leerling deed? Klik daarna.", "antwoord": "Ja. Het pad loopt van leerlingen naar bestellingen, en daartussen staat een lijn (1 op N)." },
+      { "vraag": "Vraag 2 is: hoe vaak is broodje kaas besteld? Waar stopt het pad?", "antwoord": "Tussen bestellingen en broodjes. Er is geen lijn: een bestelling weet niet welk broodje erbij hoort." },
+      { "vraag": "En de vraag welke leerlingen hummus bestelden?", "antwoord": "Het pad loopt van leerlingen via bestellingen naar broodjes en stopt op dezelfde plek: tussen bestellingen en broodjes." },
       { "vraag": "Klik naar de laatste stap. Wat is er aan het model toegevoegd?", "antwoord": "Een kolom broodje_id in bestellingen, met een lijn naar broodjes (N op 1). Dan kan het pad doorlopen en kan het model alle drie de vragen beantwoorden." }
     ],
-    "kern": "Controleer een model met je vragen: loop elke vraag als pad door de tabellen. Waar een lijn ontbreekt, ontbreekt een verwijzing."
+    "kern": "Test je model met je vragen voordat je bouwt. Loop elke vraag als een pad langs de lijnen. Stopt het pad, dan mist er een verwijzing."
   },
   {
     "component": "PadSql",
     "slug": "van-pad-naar-select",
-    "titel": "Van pad naar SQL-opdracht",
-    "intro": "Je hebt het pad van een vraag: leerlingen, bestellingen en broodjes. Hoe wordt dat een SELECT? Klik op **Volgende**: bij elke klik komt er een regel SQL bij, en de tabellen waarover die regel gaat lichten op.",
-    "opdrachten": [
-      { "vraag": "Met welke regel begint de SQL, en met welke tabel?", "antwoord": "`FROM bestellingen`: de tabel in het midden, want die heeft de verwijzingen naar de andere twee." },
-      { "vraag": "Wat doet elke `JOIN` en welke verwijzing volgt hij?", "antwoord": "Elke JOIN volgt één verwijzing naar een andere tabel: eerst bestellingen naar leerlingen (leerling_id), dan bestellingen naar broodjes (broodje_id)." },
-      { "vraag": "Waar komt `SELECT` in de volgorde van het denken, en waar in de opdracht?", "antwoord": "Bij het denken als laatste: pas als het pad klaar is, kies je de kolommen (naam en broodje). In de opdracht staat SELECT bovenaan." },
-      { "vraag": "Klik naar de uitkomst. Hoeveel rijen zijn het, en wie bestelde hummus?", "antwoord": "Vijf rijen. Noor bestelde twee keer hummus; Sam bestelde kaas en ham, Daan bestelde kaas." }
+    "titel": "Van pad naar SELECT",
+    "begrippen": [
+      { "term": "Pad", "uitleg": "De route langs de tabellen die je moet volgen om een vraag te beantwoorden, bijvoorbeeld van leerlingen via bestellingen naar broodjes." },
+      { "term": "JOIN", "uitleg": "Een SQL-regel die twee tabellen aan elkaar koppelt. Na ON staat welke kolommen gelijk moeten zijn." },
+      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer van een rij in een andere tabel. In bestellingen wijst leerling_id naar een rij in leerlingen." }
     ],
-    "kern": "Een SELECT volgt het pad van je vraag: begin bij de tabel met de verwijzingen, volg elke verwijzing met een JOIN en kies als laatste de kolommen."
+    "intro": "Een vraag over gegevens in meerdere tabellen schrijf je in SQL met een SELECT. Daarvoor volg je het pad van de vraag: elke stap van het pad is een JOIN. Je ziet bovenaan het pad van de kantine: leerlingen, bestellingen en broodjes. Klik op **Volgende**: bij elke klik komt er een regel SQL bij, en de tabellen waar de regel over gaat lichten op.",
+    "onderschriften": [
+      "De vraag is: welke leerling bestelde welk broodje? Het pad loopt van leerlingen via bestellingen naar broodjes. Hoe wordt dat SQL?",
+      "Je begint bij FROM bestellingen: de tabel in het midden, want die heeft de verwijzingen (leerling_id en broodje_id) naar de andere twee.",
+      "Eerste stap van het pad: JOIN leerlingen. Achter ON staat welke kolommen bij elkaar horen: links de kolom die wijst (bestellingen.leerling_id), rechts de sleutel waar die naartoe wijst (leerlingen.leerling_id).",
+      "Tweede stap: JOIN broodjes, op dezelfde manier met broodje_id. Twee stappen in het pad, dus twee JOIN's.",
+      "Nu pas SELECT, met de kolommen die je wilt zien: de naam van de leerling en het broodje. In de opdracht staat SELECT bovenaan, maar je bedenkt het als laatste.",
+      "De uitkomst: vijf rijen, één per bestelling. Noor bestelde twee keer hummus."
+    ],
+    "opdrachten": [
+      { "vraag": "Met welke regel begint de SQL, en met welke tabel?", "antwoord": "FROM bestellingen: de tabel in het midden, want die heeft de verwijzingen naar de andere twee." },
+      { "vraag": "Wat doet elke JOIN, en welke verwijzing volgt hij?", "antwoord": "Elke JOIN volgt één verwijzing naar een andere tabel: eerst van bestellingen naar leerlingen (leerling_id), dan van bestellingen naar broodjes (broodje_id)." },
+      { "vraag": "Wanneer bedenk je SELECT, en waar staat die regel in de opdracht?", "antwoord": "Je bedenkt SELECT als laatste, als het pad klaar is: dan kies je de kolommen (naam en broodje). In de opdracht staat SELECT bovenaan." },
+      { "vraag": "Klik naar de uitkomst. Hoeveel rijen zijn het, en wie bestelde hummus?", "antwoord": "Vijf rijen. Noor bestelde twee keer hummus. Sam bestelde kaas en ham, Daan bestelde kaas." }
+    ],
+    "kern": "Elke stap van het pad is een JOIN. Je bedenkt eerst het pad en kiest daarna met SELECT welke kolommen je wilt zien."
   }
 ]

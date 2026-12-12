@@ -1,28 +1,62 @@
 [
   {
     "component": "Punten",
-    "slug": "wat-is-hier-het-belangrijkst",
-    "titel": "Wat is bij dit systeem het belangrijkst?",
-    "intro": "Bij vier systemen verdeel je 10 punten over drie eigenschappen: **geheim** (alleen de juiste mensen mogen het zien), **kloppend** (de gegevens zijn juist) en **bereikbaar** (je kunt er op tijd bij). Met **+** en **-** kies je de verdeling. Meer dan 10 punten per systeem past niet.",
+    "slug": "geheim-kloppend-bereikbaar",
+    "titel": "Geheim, kloppend, bereikbaar",
+    "intro": "Bij informatie die je moet beschermen, gaat het om drie eigenschappen. **Geheim**: alleen de juiste mensen mogen het zien. **Kloppend**: de gegevens zijn juist en niemand heeft ze stiekem veranderd. **Bereikbaar**: wie erbij mag, kan er op tijd bij. Hieronder staan vier systemen, elk met 10 punten die je over deze drie verdeelt. Met **+** en **-** kies je hoeveel punten elke eigenschap krijgt. Er zijn nooit meer dan 10 punten per systeem, dus je moet kiezen.",
     "opdrachten": [
-      { "vraag": "Verdeel de punten voor het dossier op de spoedeisende hulp. Lukt het om alles hoog te maken?", "antwoord": "Nee: je hebt maar 10 punten. Een dossier moet geheim zijn én een arts moet er snel bij kunnen. Je kunt niet beide maximaal maken, dus je moet kiezen en een reden hebben." },
-      { "vraag": "Verdeel de punten voor een weer-app. Wat valt je op bij **Geheim**?", "antwoord": "Er hoeft vrijwel niets geheim te zijn: iedereen mag het weer zien. De punten gaan naar bereikbaar en kloppend." },
-      { "vraag": "Verdeel de punten voor het saldo in een bank-app. Welke eigenschap krijgt de meeste punten volgens jou, en waarom?", "antwoord": "Vaak kloppend: een verkeerd saldo is erger dan even niet kunnen kijken. Een ander antwoord kan ook goed zijn, als je er een reden bij geeft." },
-      { "vraag": "Vergelijk de vier systemen. Is er één verdeling die bij elk systeem past?", "antwoord": "Nee. Wat het zwaarst weegt, hangt af van het systeem. Er is geen goed antwoord, de reden telt." }
+      {
+        "vraag": "Verdeel de punten voor het dossier op de spoedeisende hulp. Lukt het om alles hoog te maken?",
+        "antwoord": "Nee: je hebt maar 10 punten. Een dossier moet geheim zijn én een arts moet er snel bij kunnen. Je kunt niet beide maximaal maken, dus je moet kiezen en een reden hebben."
+      },
+      {
+        "vraag": "Verdeel de punten voor een weer-app. Wat valt je op bij **Geheim**?",
+        "antwoord": "Er hoeft vrijwel niets geheim te zijn: iedereen mag het weer zien. De punten gaan naar bereikbaar en kloppend."
+      },
+      {
+        "vraag": "Verdeel de punten voor het saldo in een bank-app. Welke eigenschap krijgt de meeste punten volgens jou, en waarom?",
+        "antwoord": "Vaak kloppend: een verkeerd saldo is erger dan even niet kunnen kijken. Een ander antwoord kan ook goed zijn, als je er een reden bij geeft."
+      },
+      {
+        "vraag": "Vergelijk de vier systemen. Is er één verdeling die bij elk systeem past?",
+        "antwoord": "Nee. Wat het zwaarst weegt, hangt af van het systeem. Er is geen goed antwoord, de reden telt."
+      }
     ],
     "kern": "Geheim, kloppend en bereikbaar kun je niet allemaal tegelijk maximaal maken. Wat het zwaarst weegt, hangt af van het systeem."
   },
   {
     "component": "Afweging",
-    "slug": "elke-maatregel-kost-iets",
+    "slug": "afweging-bij-beveiligen",
     "titel": "Elke maatregel kost iets",
-    "intro": "Het dossier op de spoedeisende hulp, met drie balken: geheim, kloppend en bereikbaar. Met elke stap komt er een maatregel bij. De balk die verandert kleurt geel en rechts staat of hij omhoog of omlaag ging. De niveaus zijn een schatting om de afweging te laten zien, geen meting. Ga met **Volgende** door de maatregelen.",
+    "intro": "Een maatregel die een systeem veiliger maakt, maakt het meestal ook lastiger in gebruik. Hier zie je het dossier van patiënten op een spoedeisende hulp, met drie balken: geheim, kloppend en bereikbaar. Boven de balken staat de huidige situatie. Met elke klik op **Volgende** komt er een maatregel bij. De balk die verandert kleurt geel, en rechts staat of hij omhoog of omlaag ging. De niveaus zijn een schatting om de afweging te laten zien, geen meting.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat gaat omhoog en wat gaat omlaag als je inlogt met pas én sms-code? Klik daarna.", "antwoord": "Geheim gaat omhoog, bereikbaar gaat omlaag. Een arts bij een bewusteloze patiënt heeft misschien zijn telefoon niet bij de hand of geen bereik." },
-      { "vraag": "Stap 2: alleen de eigen arts mag erbij. Wat gebeurt er met bereikbaar?", "antwoord": "Het zakt bijna naar de bodem (van 3 naar 1). De dienstdoende arts mag er niet bij als de eigen arts er niet is. Veilig is niet hetzelfde als goed." },
-      { "vraag": "Stap 3: bij nood mag iedereen erbij, maar alles wordt vastgelegd. Welke balken zijn nu hoog?", "antwoord": "Bereikbaar is weer hoog (4) en kloppend is zelfs hoger (4), omdat je achteraf kunt zien wie iets deed. Geheim is iets lager dan bij de strengste stand (4 in plaats van 5)." },
-      { "vraag": "Is er een stand waarbij alle drie de balken tegelijk vol zijn?", "antwoord": "Nee. Elke maatregel maakt één ding beter en kost iets anders. Soms voeg je een tweede maatregel toe om dat op te vangen, zoals het logboek." }
+      {
+        "vraag": "Voorspel eerst: wat gaat omhoog en wat gaat omlaag als je inlogt met pas én sms-code? Klik daarna.",
+        "antwoord": "Geheim gaat omhoog, bereikbaar gaat omlaag. Een arts bij een bewusteloze patiënt heeft misschien zijn telefoon niet bij de hand of geen bereik."
+      },
+      {
+        "vraag": "Stap 2: alleen de eigen arts mag erbij. Wat gebeurt er met bereikbaar?",
+        "antwoord": "Het zakt bijna naar de bodem (van 3 naar 1). De dienstdoende arts mag er niet bij als de eigen arts er niet is. Veilig is niet hetzelfde als goed."
+      },
+      {
+        "vraag": "Stap 3: bij nood mag iedereen erbij, maar alles wordt vastgelegd. Welke balken zijn nu hoog?",
+        "antwoord": "Bereikbaar is weer hoog (4) en kloppend is zelfs hoger (4), omdat je achteraf kunt zien wie iets deed. Geheim is iets lager dan bij de strengste stand (4 in plaats van 5)."
+      },
+      {
+        "vraag": "Is er een stand waarbij alle drie de balken tegelijk vol zijn?",
+        "antwoord": "Nee. Elke maatregel maakt één ding beter en kost iets anders. Soms voeg je een tweede maatregel toe om dat op te vangen, zoals het logboek."
+      }
     ],
-    "kern": "Elke maatregel kost iets. Je kiest welke prijs je wilt betalen, en soms vang je die op met een tweede maatregel."
+    "kern": "Elke maatregel kost iets. Je kiest welke prijs je wilt betalen, en soms vang je die op met een tweede maatregel.",
+    "begrippen": [
+      {
+        "term": "Maatregel",
+        "uitleg": "Iets wat je instelt of afspreekt om een systeem veiliger te maken, zoals een extra code bij het inloggen."
+      },
+      {
+        "term": "Geheim, kloppend, bereikbaar",
+        "uitleg": "Geheim: alleen de juiste mensen zien het. Kloppend: de gegevens zijn juist. Bereikbaar: je kunt er op tijd bij."
+      }
+    ]
   }
 ]

@@ -1,16 +1,28 @@
 [
   {
     "component": "VormenKaart",
-    "slug": "vier-vormen-zelfde-gegevens",
-    "titel": "Vier vormen voor dezelfde gegevens",
-    "intro": "Je ziet vier leerlingen (Sam, Noor, Daan en Yara) in vier vormen: twee lijsten, een dictionary, een lijst van dictionaries en een tekstbestand. Klik op **Volgende**. In alle vier de vormen licht tegelijk hetzelfde gegeven op. Een vorm die dat gegeven niet bewaart, krijgt een label met een stippellijn.",
+    "slug": "gegevens-in-verschillende-vormen",
+    "titel": "Gegevens in verschillende vormen",
+    "intro": "Dezelfde gegevens kun je op verschillende manieren opschrijven, en elke manier heet een representatie. Je ziet hier vier leerlingen (Sam, Noor, Daan en Yara) met hun klas en cijfer, in vier vormen. Sommige vormen bewaren maar een deel van de gegevens. Klik op **Volgende**: in alle vier de vormen licht tegelijk hetzelfde gegeven op, en een vorm die dat gegeven niet bewaart krijgt een label met een stippellijn.",
+    "begrippen": [
+      { "term": "Lijst", "uitleg": "Waarden achter elkaar tussen vierkante haken, in een vaste volgorde. Twee lijsten naast elkaar horen bij elkaar omdat ze op dezelfde plek staan." },
+      { "term": "Dictionary", "uitleg": "Een verzameling laatjes, elk met een sleutel (het label) en een waarde. Hier is de naam de sleutel en het cijfer de waarde." },
+      { "term": "Lijst van dictionaries", "uitleg": "Een lijst waarin elk onderdeel een dictionary is: één kaart per leerling, met daarop naam, klas en cijfer." },
+      { "term": "Tekstbestand", "uitleg": "Gewone tekst, hier met één regel per leerling en puntkomma's tussen de gegevens." }
+    ],
+    "onderschriften": [
+      "Vier vormen voor dezelfde vier leerlingen. Twee lijsten en de dictionary hebben namen en cijfers. De lijst van dictionaries en het tekstbestand hebben ook de klassen. Nog niets is gemarkeerd.",
+      "De klassen lichten op. Alleen de lijst van dictionaries en het tekstbestand hebben ze. De twee lijsten en de dictionary tonen **klas: niet bewaard**: dat gegeven past niet in die vorm.",
+      "Alles van Noor licht op. In de twee lijsten en de dictionary zijn dat haar naam en haar cijfer 6.0. In de lijst van dictionaries en het tekstbestand komt haar klas 4A erbij.",
+      "De cijfers lichten op. Alle vier de vormen bewaren ze, dus er is geen label met een stippellijn."
+    ],
     "opdrachten": [
       {
         "vraag": "Klik één keer op **Volgende**. De klassen lichten op. In welke vormen is dat niet gelukt, en wat staat er in het label?",
         "antwoord": "In de eerste twee vormen, de twee lijsten en de dictionary. Daar staat **klas: niet bewaard**. Alleen de lijst van dictionaries en het tekstbestand hebben de klassen bewaard."
       },
       {
-        "vraag": "Klik nog een keer: alles van Noor licht op. Welke vorm heeft de meeste gegevens over haar?",
+        "vraag": "Klik nog een keer: alles van Noor licht op. Welke vormen hebben de meeste gegevens over haar?",
         "antwoord": "De lijst van dictionaries en het tekstbestand: naam Noor, klas 4A en cijfer 6.0. De twee lijsten en de dictionary kennen alleen haar naam en cijfer."
       },
       {
@@ -27,21 +39,25 @@
   {
     "component": "CodeSpoor",
     "dia": 11,
-    "slug": "kaarten-omzetten-in-dictionary",
-    "titel": "Een lus zet kaarten om in een dictionary",
-    "intro": "Links staat een programma van vijf regels, rechts zie je het geheugen en de uitvoer. De lijst `leerlingen` bevat twee kaarten, van Sam en Noor. Klik op **Volgende** en kijk wat de lus bewaart en wat niet.",
+    "slug": "een-lijst-omzetten-in-een-dictionary",
+    "titel": "Een lijst omzetten in een dictionary",
+    "intro": "Met een kort Python-programma kun je gegevens van de ene vorm naar de andere omzetten. Hier staat een lijst `leerlingen` met twee kaarten: elke kaart is een dictionary met een naam, een klas en een cijfer. Het programma maakt er een nieuwe dictionary van met alleen naam en cijfer. Links zie je de code, rechts het geheugen en de uitvoer. Klik op **Volgende**: elke klik voert één regel uit en de tekst eronder zegt wat er gebeurt.",
+    "begrippen": [
+      { "term": "Dictionary", "uitleg": "Een verzameling laatjes, elk met een sleutel (het label) en een waarde. Met `cijfers[\"Sam\"]` pak je de waarde van het laatje Sam." },
+      { "term": "Lus", "uitleg": "Met `for kaart in leerlingen:` voert Python de regels eronder één keer uit voor elke kaart in de lijst. Bij elke ronde is `kaart` de volgende kaart." }
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk bij de eerste ronde van de lus (tot en met stap 4). Welke twee gegevens van Sam komen in de dictionary?",
         "antwoord": "Zijn naam (als sleutel) en zijn cijfer 7.5 (als waarde): `{\"Sam\": 7.5}`."
       },
       {
-        "vraag": "Sam staat ook in klas 4B. Waar zie je die klas terug in de dictionary?",
+        "vraag": "Sam zit ook in klas 4B. Waar zie je die klas terug in de dictionary?",
         "antwoord": "Nergens. De lus pakt alleen `kaart[\"naam\"]` en `kaart[\"cijfer\"]`. De klas gaat verloren bij het omzetten."
       },
       {
-        "vraag": "Welke regel zorgt na stap 4 voor een tweede laatje? Hoeveel laatjes heeft de dictionary aan het eind?",
-        "antwoord": "Regel 4, in de tweede ronde van de lus. Aan het eind zijn het er 2: `{'Sam': 7.5, 'Noor': 6.0}`. Er is voor elke kaart in de lijst één laatje gekomen."
+        "vraag": "Welke stap zorgt na stap 4 voor een tweede laatje? Hoeveel laatjes heeft de dictionary aan het eind?",
+        "antwoord": "Stap 7, regel 4 in de tweede ronde van de lus. Aan het eind zijn het er 2: `{'Sam': 7.5, 'Noor': 6.0}`. Er is voor elke kaart in de lijst één laatje gekomen."
       }
     ],
     "kern": "Een lus kan een vorm omzetten in een andere, maar hij maakt geen gegevens bij. Wat je niet meeneemt, ben je kwijt."

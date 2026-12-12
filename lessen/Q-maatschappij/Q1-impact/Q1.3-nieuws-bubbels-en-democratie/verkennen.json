@@ -2,8 +2,34 @@
   {
     "component": "Deelketen",
     "slug": "nepbericht-en-correctie",
-    "titel": "Wie ziet het nepbericht, en wanneer de correctie?",
-    "intro": "Je ziet 36 mensen in een cirkel (verzonnen speelgoedmodel). Een nepbericht begint bij één persoon. Wie het ziet, deelt het vaak door aan vier anderen. Na drie rondes begint ook een correctie. Elke klik op **Volgende** is één ronde.",
+    "titel": "Nepbericht en correctie",
+    "begrippen": [
+      {
+        "term": "Nepbericht",
+        "uitleg": "Een bericht dat niet klopt, maar dat wel wordt doorgestuurd alsof het waar is."
+      },
+      {
+        "term": "Correctie",
+        "uitleg": "Een bericht dat zegt dat het nepbericht niet klopt en wat wel waar is."
+      },
+      {
+        "term": "Ronde",
+        "uitleg": "Eén keer doorsturen: iedereen die het bericht net zag, stuurt het (misschien) door naar zijn vier contacten."
+      }
+    ],
+    "intro": "Als iemand een bericht deelt, ziet een groep mensen het. Zij delen het weer, en zo gaat een bericht door een netwerk. Dat geldt ook voor een nepbericht en voor de correctie ervan. Je ziet 36 mensen in een cirkel (een verzonnen speelgoedmodel). Een nepbericht begint bij één persoon, en na drie rondes begint ook een correctie. Elke persoon kent vier anderen; van elke tien mensen sturen er acht het nepbericht door, maar slechts vier de correctie. Elke klik op **Volgende** is één ronde.",
+    "stappen": 8,
+    "onderschriften": [
+      "36 mensen in een cirkel. Eén persoon plaatst een nepbericht (geel). De correctie bestaat nog niet.",
+      "Ronde 1: de eerste persoon stuurt het bericht naar vier contacten. Nu zien 5 mensen het (geel).",
+      "Ronde 2: ook zij sturen het door. Nu zien 13 mensen het nepbericht. Het groeit steeds sneller.",
+      "Ronde 3: 25 mensen zien het nepbericht. Nu begint de correctie bij één persoon (donkergroen met gele rand: hij zag ook het nepbericht).",
+      "Ronde 4: 32 mensen zien het nepbericht en 5 de correctie. Bijna iedereen is het bericht al tegengekomen.",
+      "Ronde 5: alle 36 mensen hebben het nepbericht gezien. De correctie heeft pas 11 mensen bereikt.",
+      "Ronde 6: het nepbericht kan niet meer groeien. De correctie bereikt nu 17 mensen.",
+      "Ronde 7: de correctie bereikt 25 mensen.",
+      "Ronde 8: 28 van de 36 mensen hebben de correctie gezien. Drie rondes later begonnen en door minder mensen doorgestuurd, haalt hij het nepbericht niet in."
+    ],
     "opdrachten": [
       {
         "vraag": "Hoeveel mensen zien het bericht na ronde 1, 2 en 3?",

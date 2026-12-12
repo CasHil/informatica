@@ -1,51 +1,112 @@
 [
   {
-    "component": "Lek",
-    "slug": "de-gelekte-database",
-    "titel": "Wat staat er in een gelekte database?",
-    "intro": "Een webshop is gehackt en dit is wat er uit de database is gelekt: vier gebruikers en de code die bij hun wachtwoord is opgeslagen. Kijk eerst goed. Wat kun je lezen, en wat niet? Klik daarna op **Volgende**.",
-    "opdrachten": [
-      { "vraag": "Kun je uit deze lijst aflezen wat het wachtwoord van Noor is? Wat valt je op aan de codes?", "antwoord": "Nee. Er staat geen wachtwoord, alleen een code van 12 tekens. Alle codes zijn even lang." },
-      { "vraag": "Klik op **Volgende**. Welke twee gebruikers lichten op, en wat zegt dat over hun wachtwoord?", "antwoord": "Sam en Daan hebben dezelfde code (9ed1515819de). Dus hebben ze waarschijnlijk hetzelfde wachtwoord." },
-      { "vraag": "Klik nog een keer. Hoe kan de site controleren of je het juiste wachtwoord intypt, als het wachtwoord er niet staat?", "antwoord": "Dat is de vraag van de rest van de les: de site bewaart een code van het wachtwoord en vergelijkt die. De volgende pagina laat zien hoe." }
-    ],
-    "kern": "Een goede site bewaart niet je wachtwoord zelf, maar een code ervan. Gelijke wachtwoorden geven dezelfde code, en dat is zichtbaar in een gelekte database."
-  },
-  {
     "component": "Inloggen",
-    "slug": "inloggen-met-een-hash",
-    "titel": "Zo controleert een site je wachtwoord",
-    "intro": "Sam logt in op een site. Je ziet drie dingen: de browser, de server en de database. In de database staat niet Sams wachtwoord, maar een hash ervan: een vingerafdruk van het wachtwoord. Ga met **Volgende** door de stappen.",
+    "slug": "wachtwoorden-en-hashes",
+    "titel": "Wachtwoorden en hashes",
+    "intro": "Een goede site bewaart je wachtwoord niet zelf, maar een **hash** ervan: een soort vingerafdruk van het wachtwoord. Zo ligt er geen wachtwoord op straat als de database lekt. Hier logt Sam in. Je ziet de browser, de server en de database waarin de hash van Sams wachtwoord staat. Klik op **Volgende** en kijk hoe de server toch kan controleren of Sam het juiste wachtwoord typt.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat bewaart de site, als hij het wachtwoord niet bewaart? Kijk bij stap 0 naar de database.", "antwoord": "De hash van het wachtwoord: 9ed1515819de. Het wachtwoord zelf staat er niet." },
-      { "vraag": "Klik naar stap 2. Wat doet de server met wat Sam typt?", "antwoord": "Hij maakt er een hash van, met dezelfde machine als toen Sam zijn wachtwoord koos: 9ed1515819de." },
-      { "vraag": "Klik naar stap 3. Waarom mag Sam naar binnen?", "antwoord": "De hash die de server uitrekent is gelijk aan de hash in de database. De server hoefde het wachtwoord nergens te lezen." },
-      { "vraag": "Klik naar stap 4. Sam typt nu Pizza met een hoofdletter. Wat gebeurt er, en wat zegt dat over een hash?", "antwoord": "Een andere hash (f12958816a49), dus geweigerd. Een kleine verandering in de invoer geeft een compleet andere hash." }
+      {
+        "vraag": "Voorspel eerst: wat bewaart de site, als hij het wachtwoord niet bewaart? Kijk bij stap 0 naar de database.",
+        "antwoord": "De hash van het wachtwoord: 9ed1515819de. Het wachtwoord zelf staat er niet."
+      },
+      {
+        "vraag": "Klik naar stap 2. Wat doet de server met wat Sam typt?",
+        "antwoord": "Hij maakt er een hash van, met dezelfde machine als toen Sam zijn wachtwoord koos: 9ed1515819de."
+      },
+      {
+        "vraag": "Klik naar stap 3. Waarom mag Sam naar binnen?",
+        "antwoord": "De hash die de server uitrekent is gelijk aan de hash in de database. De server hoefde het wachtwoord nergens te lezen."
+      },
+      {
+        "vraag": "Klik naar stap 4. Sam typt nu Pizza met een hoofdletter. Wat gebeurt er, en wat zegt dat over een hash?",
+        "antwoord": "Een andere hash (f12958816a49), dus geweigerd. Een kleine verandering in de invoer geeft een compleet andere hash."
+      }
     ],
-    "kern": "De site bewaart de hash van je wachtwoord, niet het wachtwoord. Bij het inloggen maakt de server een hash van wat je typt en vergelijkt die met de opgeslagen hash. Lekt de database, dan ligt er geen wachtwoord op straat."
+    "kern": "De site bewaart de hash van je wachtwoord, niet het wachtwoord. Bij het inloggen maakt de server een hash van wat je typt en vergelijkt die met de opgeslagen hash. Lekt de database, dan ligt er geen wachtwoord op straat.",
+    "begrippen": [
+      {
+        "term": "Hash",
+        "uitleg": "Een korte code die een programma uit een tekst uitrekent. Dezelfde tekst geeft altijd dezelfde hash, een andere tekst een heel andere. Je kunt van een hash niet terugrekenen naar de tekst."
+      },
+      {
+        "term": "Database",
+        "uitleg": "Het geheugen van een site waarin alle gegevens staan, zoals de gebruikers en hun gegevens."
+      }
+    ]
   },
   {
     "component": "Zout",
-    "slug": "zout-bij-een-wachtwoord",
-    "titel": "Zout: dezelfde wachtwoorden, andere hashes",
-    "intro": "Sam en Daan kozen allebei hetzelfde wachtwoord, en dus hebben ze dezelfde hash. Dat verraadt iets. Ga met **Volgende** door de stappen en kijk wat het zout daaraan verandert.",
+    "slug": "zout-bij-wachtwoorden",
+    "titel": "Zout bij wachtwoorden",
+    "intro": "Dezelfde tekst geeft altijd dezelfde hash. Daardoor hebben twee gebruikers met hetzelfde wachtwoord ook dezelfde hash, en dat verraadt iets. Een oplossing is **zout**: willekeurige tekens die per gebruiker worden toegevoegd voordat de hash wordt uitgerekend. Hier kozen Sam en Daan allebei hetzelfde wachtwoord. Klik op **Volgende** en kijk wat het zout verandert.",
     "opdrachten": [
-      { "vraag": "Wat verraadt de gelijke hash bij stap 0, en waarom is dat een probleem?", "antwoord": "Dat Sam en Daan hetzelfde wachtwoord hebben. Wie het ene wachtwoord vindt, kent ook het andere." },
-      { "vraag": "Klik naar stap 2. Hebben Sam en Daan nog hetzelfde wachtwoord, en hoe zien hun hashes eruit?", "antwoord": "Ja, nog steeds hetzelfde wachtwoord, maar de hashes zijn verschillend: 4f7a0d73d948 en 32b4b96fca7a. Dat komt door het zout dat in de hash meedoet." },
-      { "vraag": "Klik naar stap 3. Staat het zout geheim of open in de database? Waarom is dat niet erg?", "antwoord": "Open. Het zout hoeft niet geheim te zijn: het zorgt er alleen voor dat elke hash er anders uitziet." }
+      {
+        "vraag": "Wat verraadt de gelijke hash bij stap 0, en waarom is dat een probleem?",
+        "antwoord": "Dat Sam en Daan hetzelfde wachtwoord hebben. Wie het ene wachtwoord vindt, kent ook het andere."
+      },
+      {
+        "vraag": "Klik naar stap 2. Hebben Sam en Daan nog hetzelfde wachtwoord, en hoe zien hun hashes eruit?",
+        "antwoord": "Ja, nog steeds hetzelfde wachtwoord, maar de hashes zijn verschillend: 4f7a0d73d948 en 32b4b96fca7a. Dat komt door het zout dat in de hash meedoet."
+      },
+      {
+        "vraag": "Klik naar stap 3. Staat het zout geheim of open in de database? Waarom is dat niet erg?",
+        "antwoord": "Open. Het zout hoeft niet geheim te zijn: het zorgt er alleen voor dat elke hash er anders uitziet."
+      }
     ],
-    "kern": "Zout is een willekeurig stukje tekst per gebruiker. De hash wordt van zout plus wachtwoord gemaakt, zodat gelijke wachtwoorden toch verschillende hashes krijgen."
+    "kern": "Zout is een willekeurig stukje tekst per gebruiker. De hash wordt van zout plus wachtwoord gemaakt, zodat gelijke wachtwoorden toch verschillende hashes krijgen.",
+    "begrippen": [
+      {
+        "term": "Hash",
+        "uitleg": "Een korte code die een programma uit een tekst uitrekent. Dezelfde tekst geeft altijd dezelfde hash, een andere tekst een heel andere. Je kunt van een hash niet terugrekenen naar de tekst."
+      },
+      {
+        "term": "Zout",
+        "uitleg": "Een willekeurig stukje tekst dat voor elke gebruiker wordt gekozen en bij het wachtwoord wordt gevoegd voor de hash wordt uitgerekend."
+      }
+    ]
   },
   {
     "component": "Maatregelen",
-    "slug": "vier-maatregelen-en-hun-laag",
-    "titel": "Vier maatregelen en hun laag",
-    "intro": "Je ziet vier maatregelen die helpen tegen de gevallen van E2.1. Probeer eerst te bedenken op welke laag elk werkt. Klik daarna op **Volgende**: de maatregelen gaan naar hun laag, en bij de volgende klik zie je waartegen ze helpen.",
+    "slug": "beveiligingsmaatregelen-per-laag",
+    "titel": "Beveiligingsmaatregelen per laag",
+    "intro": "Tegen de gevaren voor gegevens en computers bestaan maatregelen, en elke maatregel werkt op één laag van de computer. Je ziet vier maatregelen. Probeer eerst te bedenken op welke laag elk werkt. Klik daarna op **Volgende**: de maatregelen gaan naar hun laag, en bij de volgende klik zie je waartegen ze helpen.",
     "opdrachten": [
-      { "vraag": "Zet in gedachten elk kaartje op een van de drie lagen. Klik dan op **Volgende** om te kijken.", "antwoord": "Toepassingslaag: tweede stap bij het inloggen en updates. Logische laag: firewall. Fysieke laag: back-up." },
-      { "vraag": "Klik nog een keer. Tegen welk gevaar helpt een tweede stap bij het inloggen?", "antwoord": "Een geraden of gelekt wachtwoord. Heeft iemand je wachtwoord, dan is er nog een tweede bewijs nodig." },
-      { "vraag": "Waarom staat de back-up op de fysieke laag, terwijl hij geen zwakke plek dicht?", "antwoord": "Een back-up is een kopie op een andere plek (hardware). Hij helpt je herstellen na verlies, brand of een virus, maar voorkomt niets." }
+      {
+        "vraag": "Zet in gedachten elk kaartje op een van de drie lagen. Klik dan op **Volgende** om te kijken.",
+        "antwoord": "Toepassingslaag: tweede stap bij het inloggen en updates. Logische laag: firewall. Fysieke laag: back-up."
+      },
+      {
+        "vraag": "Klik nog een keer. Tegen welk gevaar helpt een tweede stap bij het inloggen?",
+        "antwoord": "Een geraden of gelekt wachtwoord. Heeft iemand je wachtwoord, dan is er nog een tweede bewijs nodig."
+      },
+      {
+        "vraag": "Waarom staat de back-up op de fysieke laag, terwijl hij geen zwakke plek dicht?",
+        "antwoord": "Een back-up is een kopie op een andere plek (hardware). Hij helpt je herstellen na verlies, brand of een virus, maar voorkomt niets."
+      }
     ],
-    "kern": "Bij elk gevaar hoort een maatregel op een laag. Updates en een tweede stap werken in de toepassing, een firewall op de logische laag en een back-up op de fysieke laag."
+    "kern": "Bij elk gevaar hoort een maatregel op een laag. Updates en een tweede stap werken in de toepassing, een firewall op de logische laag en een back-up op de fysieke laag.",
+    "begrippen": [
+      {
+        "term": "De drie lagen",
+        "uitleg": "Onderaan de onderdelen die je kunt aanraken (fysieke laag), in het midden het besturingssysteem en netwerk (logische laag) en bovenaan de programma's (toepassingslaag)."
+      },
+      {
+        "term": "Firewall",
+        "uitleg": "Een controle op het netwerkverkeer. Hij laat alleen pakketjes door die mogen en houdt de rest tegen."
+      },
+      {
+        "term": "Update",
+        "uitleg": "Een nieuwe versie van een programma die onder andere fouten repareert waar aanvallers misbruik van kunnen maken."
+      },
+      {
+        "term": "Back-up",
+        "uitleg": "Een kopie van je gegevens op een andere plek, zodat je ze kunt terugzetten als het origineel weg is."
+      }
+    ],
+    "onderschriften": [
+      "Vier maatregelen liggen door elkaar: een tweede stap bij het inloggen, updates, een firewall en een back-up. Op welke laag werkt elk?",
+      "Elke maatregel staat op zijn laag. De tweede stap en de updates werken in de toepassingslaag, de firewall in de logische laag (het netwerk) en de back-up in de fysieke laag (de hardware).",
+      "Bij elke maatregel staat nu waartegen hij helpt: de tweede stap tegen een geraden of gelekt wachtwoord, updates tegen misbruik van een fout in een programma, de firewall tegen ongewenste pakketjes en een back-up tegen verlies, brand of een virus."
+    ]
   }
 ]

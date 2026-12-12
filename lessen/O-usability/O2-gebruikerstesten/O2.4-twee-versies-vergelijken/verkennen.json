@@ -1,9 +1,27 @@
 [
   {
     "component": "Identiek",
-    "slug": "dezelfde-knop-toch-een-verschil",
-    "titel": "Dezelfde knop, toch een verschil",
-    "intro": "A en B zijn precies dezelfde knop. Bij elke test doen 10 gebruikers mee per versie. Het aantal stippen is het aantal dat de taak haalt. Daarna wordt de test steeds opnieuw gedaan. Voorspel steeds: is B beter? Ga met **Volgende** naar meer rondes. Geel: B minstens 2 hoger. Donker: A minstens 2 hoger.",
+    "slug": "toeval-in-testresultaten",
+    "titel": "Toeval in testresultaten",
+    "intro": "Je test twee versies van een knop, A en B, en kijkt welke vaker lukt. Maar een verschil in de uitkomst hoeft niet te betekenen dat de ene versie beter is. Hier zijn A en B **precies dezelfde knop**. Bij elke test doen 10 gebruikers per versie mee, en het aantal gevulde stippen is het aantal dat de taak haalt. Daarna wordt de hele test steeds opnieuw gedaan. Voorspel steeds: is B beter? Ga met **Volgende** naar meer rondes. In het staafdiagram is geel: B minstens 2 hoger. Donker: A minstens 2 hoger.",
+    "begrippen": [
+      {
+        "term": "Twee versies vergelijken",
+        "uitleg": "Je laat een groep gebruikers versie A uitproberen en een andere groep versie B, en kijkt welke versie beter werkt. Vaak telt het aantal gebruikers dat de taak haalt."
+      },
+      {
+        "term": "Toeval",
+        "uitleg": "Een uitkomst die door geluk of pech komt en niet doordat er echt iets verschilt. Ook twee precies gelijke groepen halen nooit precies hetzelfde aantal."
+      }
+    ],
+    "onderschriften": [
+      "Ronde 1: A haalt 6 van de 10 gebruikers en B haalt er 8. B min A is +2. Het lijkt of B beter is, maar het is dezelfde knop.",
+      "Ronde 2: nu halen A en B allebei 6. Het verschil is 0, met precies dezelfde knoppen.",
+      "Ronde 3: A haalt 7 en B haalt 5. Nu lijkt A beter. In 3 rondes was B één keer minstens 2 hoger en A één keer.",
+      "Tien rondes: B was 1 keer minstens 2 hoger en A 3 keer. Het verschil springt heen en weer, zonder echt verschil.",
+      "Honderd rondes: B was 22 keer minstens 2 hoger en A 27 keer. Het staafdiagram krijgt een vaste vorm: meestal een klein verschil, soms een groot.",
+      "Duizend rondes: B was 235 keer minstens 2 hoger en A 240 keer. Samen ongeveer 48%: bijna de helft van de tests geeft een verschil van 2 of meer, terwijl de knoppen gelijk zijn."
+    ],
     "opdrachten": [
       {
         "vraag": "Ronde 1: A haalt 6 van 10, B haalt 8 van 10. Zou je zeggen dat B beter is?",
@@ -11,7 +29,7 @@
       },
       {
         "vraag": "Ga naar ronde 2 en 3. Wat gebeurt er met het verschil?",
-        "antwoord": "Ronde 2: 6 tegen 6, geen verschil. Ronde 3: A haalt 7 en B 5: nu lijkt A beter. Het verschil springt heen en weer."
+        "antwoord": "Ronde 2: 6 tegen 6, geen verschil. Ronde 3: A haalt 7 en B 5, nu lijkt A beter. Het verschil springt heen en weer."
       },
       {
         "vraag": "Ga naar 1000 rondes. Hoe vaak is B minstens 2 hoger dan A, en hoe vaak A minstens 2 hoger dan B?",
@@ -25,7 +43,27 @@
     "dia": 9,
     "slug": "de-schudtest",
     "titel": "De schudtest",
-    "intro": "Je hebt twee versies getest met 20 gebruikers per versie: A haalt 12, B haalt 16. Het verschil B min A is +4. Maar kan dat toeval zijn? Je schudt alle gebruikers door elkaar alsof er geen verschil is, en kijkt hoe vaak toeval zo'n verschil geeft. Ga met **Volgende** door de stappen.",
+    "intro": "Je hebt twee versies van een app getest met 20 gebruikers per versie: A haalt 12, B haalt 16. Het verschil B min A is +4. Maar kan dat toeval zijn? Dat controleer je met een schudtest: je gooit alle gebruikers op één hoop, alsof er geen verschil is tussen A en B, en deelt ze opnieuw in tweeën. Dat herhaal je heel vaak en je kijkt hoe vaak toeval alleen zo'n verschil geeft. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      {
+        "term": "Twee versies vergelijken",
+        "uitleg": "Je laat een groep gebruikers versie A uitproberen en een andere groep versie B, en kijkt welke versie beter werkt. Vaak telt het aantal gebruikers dat de taak haalt."
+      },
+      {
+        "term": "Toeval",
+        "uitleg": "Een uitkomst die door geluk of pech komt en niet doordat er echt iets verschilt. Ook twee precies gelijke groepen halen nooit precies hetzelfde aantal."
+      }
+    ],
+    "onderschriften": [
+      "Wat we vonden: A haalt 12 van de 20, B haalt 16 van de 20. B min A is +4. Is dat een echt verschil of toeval?",
+      "Alle 40 gebruikers gaan in één pot: 28 gelukt en 12 mislukt (12 plus 16 gelukt). Dit is de wereld waarin A en B niet verschillen, want het maakt niet uit bij welke versie je zat.",
+      "Schudronde 1: de pot is door elkaar geschud en in twee groepen van 20 gedeeld. A heeft nu 12 gelukt en B heeft 16. B min A is +4, precies wat we vonden, terwijl er geen verschil is.",
+      "Schudronde 2: A heeft 15 en B heeft 13. B min A is −2. Het verschil verandert elke ronde.",
+      "Schudronde 3: A heeft 13 en B heeft 15. B min A is +2.",
+      "Tien schudrondes. In 2 van de 10 was B min A gelijk aan +4 of meer, zoals wat we vonden. Rechts zie je de verdeling van de verschillen.",
+      "Duizend schudrondes. In 142 van de 1000 (14,2%) was het verschil +4 of meer. Zo'n verschil komt dus vaak door toeval: 12 tegen 16 met 20 gebruikers bewijst nog niets."
+    ],
+    "stappen": 6,
     "stappenMax": 6,
     "instellingen": {
       "gelukt_a": {
@@ -61,14 +99,29 @@
         "antwoord": "In 37 van de 1000 rondes, ongeveer 4%. Hoe groter het verschil, hoe zeldzamer het door toeval komt."
       }
     ],
-    "kern": "De schudtest laat zien hoe vaak toeval alleen een even groot verschil geeft. Gebeurt dat vaak, dan bewijst je verschil niets. Gebeurt dat zelden, dan is het waarschijnlijk echt.",
-    "stappen": 6
+    "kern": "De schudtest laat zien hoe vaak toeval alleen een even groot verschil geeft. Gebeurt dat vaak, dan bewijst je verschil niets. Gebeurt dat zelden, dan is het waarschijnlijk echt."
   },
   {
     "component": "Groepsgrootte",
-    "slug": "meer-gebruikers-meer-zekerheid",
-    "titel": "Meer gebruikers, meer zekerheid",
-    "intro": "Steeds hetzelfde verschil: versie A haalt 60% en versie B haalt 80%. Alleen het aantal gebruikers per versie verandert. De balk met het getal is de kans dat toeval alleen zo'n verschil geeft. De gele lijn is 5%. Voorspel het getal bij de volgende rij en klik dan op **Volgende**.",
+    "slug": "hoeveel-gebruikers-heb-je-nodig",
+    "titel": "Hoeveel gebruikers heb je nodig",
+    "intro": "Je vergelijkt twee versies van een app, A en B. Hoe zeker ben je dat een verschil geen toeval is? Dat hangt af van het aantal gebruikers. Hier is het verschil steeds hetzelfde: versie A haalt 60% en versie B haalt 80%. Alleen het aantal gebruikers per versie verandert. De balk met het getal is de kans dat toeval alleen zo'n verschil geeft. De gele lijn is 5%. Voorspel het getal bij de volgende rij en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Twee versies vergelijken",
+        "uitleg": "Je laat een groep gebruikers versie A uitproberen en een andere groep versie B, en kijkt welke versie beter werkt. Vaak telt het aantal gebruikers dat de taak haalt."
+      },
+      {
+        "term": "Kans door toeval",
+        "uitleg": "Hoe groot de kans is dat je zo'n verschil (of een groter verschil) ziet terwijl A en B eigenlijk even goed zijn. Is die kans klein, onder 5%, dan is het verschil waarschijnlijk echt."
+      }
+    ],
+    "onderschriften": [
+      "10 gebruikers per versie: A haalt 6 en B haalt 8. De kans dat toeval alleen dit verschil geeft is 31,4%, bijna één op de drie. Dat is ver boven de gele lijn van 5%.",
+      "20 gebruikers per versie: A haalt 12 en B haalt 16. Dat is nog steeds 60% tegen 80%, maar de kans door toeval is nu 15,0%.",
+      "50 gebruikers per versie: A haalt 30 en B haalt 40. De kans door toeval is 2,4% en komt onder de gele lijn van 5%. Het verschil is waarschijnlijk echt.",
+      "100 gebruikers per versie: A haalt 60 en B haalt 80. De kans door toeval is nog maar 0,16%. Het verschil is gelijk gebleven, we zijn alleen zekerder."
+    ],
     "opdrachten": [
       {
         "vraag": "Begin met 10 gebruikers per versie (6 tegen 8). Hoe groot is de kans dat toeval dit verschil geeft?",

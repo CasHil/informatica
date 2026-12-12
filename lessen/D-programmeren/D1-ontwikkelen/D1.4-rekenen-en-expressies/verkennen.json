@@ -1,9 +1,12 @@
 [
   {
     "component": "Verdeel",
-    "slug": "hoe-vaak-past-het",
-    "titel": "Hoe vaak past 60 in 200?",
-    "intro": "De balk is 200 minuten lang. Bij elke stap gaat er een heel uur van 60 minuten af, tot er geen heel uur meer past. Klik op **Volgende**. Aan het eind krijgen de twee uitkomsten hun Python-teken. Daaronder kun je zelf andere getallen invullen.",
+    "slug": "hele-keren-en-rest",
+    "titel": "Hele keren en rest",
+    "intro": "Soms wil je weten hoe vaak iets er helemaal in past, en wat er dan overblijft. Zo zijn 200 minuten 3 hele uren en 20 minuten. Python rekent dat uit met twee tekens: `//` en `%`. De balk is 200 minuten lang. Klik op **Volgende**: bij elke stap gaat er een heel uur van 60 minuten af, tot er geen heel uur meer past. Aan het eind krijgen de twee uitkomsten hun Python-teken. Bij 'Probeer zelf' vul je andere getallen in.",
+    "begrippen": [
+      { "term": "Rest", "uitleg": "Wat er overblijft als je iets in hele stukken verdeelt. In 200 minuten passen 3 uren van 60 minuten, en dan blijven 20 minuten over." }
+    ],
     "stappenMax": 15,
     "instellingen": {
       "totaal": { "label": "Totaal aantal minuten", "uitleg": "Een getal van 20 tot 240.", "min": 20, "max": 240, "stap": 1 },
@@ -20,12 +23,23 @@
     "component": "Voorspel",
     "dia": 8,
     "slug": "delen-in-python",
-    "titel": "Wat komt eruit bij /, // en %?",
-    "intro": "Vier rekenopdrachten met delen. Bij elke staat een vraagteken. Bedenk eerst zelf wat Python teruggeeft en klik dan op **Volgende** om het antwoord te zien.",
+    "titel": "Delen in Python",
+    "intro": "Python kent drie manieren om te delen: `/`, `//` en `%`. Ze geven alle drie een ander soort antwoord. Hier staan vier delingen, elk met een vraagteken. Bedenk eerst zelf wat Python teruggeeft en klik dan op **Volgende** om de uitkomst te zien.",
+    "begrippen": [
+      { "term": "Kommagetal", "uitleg": "Een getal met cijfers achter de komma, zoals `3.5`. Python schrijft hiervoor een punt. In Python heet dit een `float`." },
+      { "term": "Rest", "uitleg": "Wat er overblijft als je iets in hele stukken verdeelt. In 7 passen drie keer 2, en dan blijft 1 over." }
+    ],
+    "onderschriften": [
+      "Vier delingen, nog zonder uitkomst. Bedenk bij elke wat Python teruggeeft.",
+      "`7 / 2` geeft `3.5`: gewoon delen, met cijfers achter de komma.",
+      "`6 / 2` geeft `3.0` en niet `3`. Delen met één schuine streep geeft altijd een kommagetal, ook als het precies uitkomt.",
+      "`7 // 2` geeft `3`: hoe vaak 2 er helemaal in 7 past, als heel getal. Wat overblijft, telt niet mee.",
+      "`7 % 2` geeft `1`: de rest. Drie keer 2 is 6, en 7 min 6 is 1."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel `7 / 2` en `6 / 2`. Wat valt je op aan het type van het tweede antwoord?", "antwoord": "`7 / 2` is `3.5` en `6 / 2` is `3.0`. Delen met één schuine streep geeft altijd een kommagetal (`float`), ook als het precies uitkomt." },
       { "vraag": "Wat doet `7 // 2`, met twee schuine strepen?", "antwoord": "`3`: hoe vaak 2 er helemaal in 7 past, als heel getal." },
-      { "vraag": "En `7 % 2`? Hoe hangt dat samen met `7 // 2`?", "antwoord": "`1`, de rest. Twee keer 3 is 6, en dan blijft er 1 van de 7 over." }
+      { "vraag": "En `7 % 2`? Hoe hangt dat samen met `7 // 2`?", "antwoord": "`1`, de rest. Drie keer 2 is 6, en dan blijft er 1 van de 7 over." }
     ],
     "kern": "`/` geeft altijd een kommagetal. `//` geeft het aantal hele keren, `%` geeft de rest."
   },
@@ -33,8 +47,12 @@
     "component": "Uitrekenen",
     "dia": 10,
     "slug": "volgorde-van-rekenen",
-    "titel": "In welke volgorde rekent Python?",
-    "intro": "Hier zie je hoe Python een som uitrekent, stap voor stap. Bij elke klik op **Volgende** licht het stuk op dat nu aan de beurt is, en daarna komt er een regel bij waarin dat stuk door zijn uitkomst is vervangen. Kies zelf een andere som bij 'Probeer zelf'.",
+    "titel": "Volgorde van rekenen",
+    "intro": "Bij een som met meer dan één rekenteken kijkt Python eerst welk stuk als eerste aan de beurt is. Net als in de wiskunde gaat keer voor plus. Hier zie je een som die stap voor stap wordt uitgerekend. Klik op **Volgende**: het stuk dat nu aan de beurt is licht op, en bij de volgende stap komt er een regel bij waarin dat stuk door zijn uitkomst is vervangen. Bij 'Probeer zelf' kies je een andere som.",
+    "begrippen": [
+      { "term": "Expressie", "uitleg": "Een som of ander stuk Python dat een waarde oplevert, zoals `2 + 3 * 4`." },
+      { "term": "Rekentekens", "uitleg": "`+` plus, `-` min, `*` keer, `/` delen, `//` hele keren (zonder rest), `%` de rest en `**` de macht. `2 ** 3` is 2 keer 2 keer 2, dus 8." }
+    ],
     "stappenMax": 8,
     "instellingen": {
       "expressie": {
@@ -54,13 +72,17 @@
   {
     "component": "Uitrekenen",
     "dia": 15,
-    "slug": "een-expressie-wordt-een-waarde",
-    "titel": "Een expressie wordt eerst één waarde",
-    "intro": "Hier staat een som met een variabele erin: `minuten // 60`. Het doel is het vakje `uren`. Klik op **Volgende** en kijk wat er eerst gebeurt, en wanneer het vakje pas verandert.",
+    "slug": "een-som-in-een-variabele",
+    "titel": "Een som in een variabele",
+    "intro": "Een som kan een variabele bevatten. Python rekent dan eerst de hele som uit tot één waarde. Pas daarna bewaart hij die waarde in de variabele links van het `=`. Hier staat `uren = minuten // 60`, en in het vakje `minuten` zit 200. Klik op **Volgende** en kijk wat er eerst gebeurt, en wanneer het vakje `uren` pas verandert.",
+    "begrippen": [
+      { "term": "Variabele", "uitleg": "Een vakje in het geheugen met een naam erop, waarin je één waarde bewaart." },
+      { "term": "//", "uitleg": "Deelt en geeft alleen het aantal hele keren, zonder rest. `200 // 60` is 3." }
+    ],
     "opdrachten": [
       { "vraag": "Wat doet Python als eerste met de naam `minuten`?", "antwoord": "Hij kijkt in het vakje `minuten` en zet de waarde 200 op die plek in de som." },
       { "vraag": "Wat wordt de som `200 // 60`, en op welk moment gaat de uitkomst het vakje `uren` in?", "antwoord": "`200 // 60` is 3. Pas als de hele som is uitgerekend gaat die 3 in het vakje `uren`: bij de laatste stap." }
     ],
-    "kern": "Een expressie wordt eerst helemaal uitgerekend tot één waarde. Pas daarna wordt die waarde in het vakje links van het `=` gezet."
+    "kern": "Een expressie wordt eerst helemaal uitgerekend tot één waarde. Pas daarna komt die waarde in het vakje links van het `=`."
   }
 ]

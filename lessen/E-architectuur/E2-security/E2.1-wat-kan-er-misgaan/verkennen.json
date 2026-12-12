@@ -1,17 +1,57 @@
 [
   {
     "component": "Gevallen",
-    "slug": "wat-gaat-er-telkens-mis",
-    "titel": "Wat gaat er telkens mis? Zes gevallen ordenen",
-    "intro": "Je ziet zes gevallen waarin iets misging met een computer of gegevens. Ga met **Volgende** door de stappen: eerst vallen ze uiteen in drie groepen, dan krijgen de groepen een naam en daarna zie je op welke laag het misging. Probeer elke keer eerst zelf te bedenken wat er gaat gebeuren.",
-    "props": { "begin": 0 },
+    "slug": "drie-beveiligingsdoelen",
+    "titel": "Drie beveiligingsdoelen",
+    "intro": "Wat er met gegevens en computers mis kan gaan, lijkt eindeloos, maar valt in drie soorten uiteen. Je ziet zes gevallen waarin iets misging. Bedenk bij elk geval eerst zelf wat er misging. Klik daarna op **Volgende**: eerst vallen de gevallen uiteen in drie groepen, dan krijgen de groepen een naam en daarna zie je op welke laag van de computer het misging.",
+    "props": {
+      "begin": 0
+    },
     "stappen": 5,
     "opdrachten": [
-      { "vraag": "Kijk naar de zes gevallen bij het begin. Wat gaat er bij elk geval mis? Bedenk drie groepen en klik dan op **Volgende**.", "antwoord": "Drie soorten: iemand ziet iets wat geheim hoort te zijn, iets is veranderd (en klopt niet meer), of iets werkt niet meer. Elke groep heeft twee gevallen." },
-      { "vraag": "Klik naar stap 2. Wat betekenen de namen vertrouwelijkheid, integriteit en beschikbaarheid?", "antwoord": "Vertrouwelijkheid: geheim blijven. Integriteit: juist en onveranderd blijven. Beschikbaarheid: erbij kunnen als je ze nodig hebt." },
-      { "vraag": "Een 4 wordt een 8 in het cijferprogramma. Bij welke groep hoort dat, en bij welke laag?", "antwoord": "Integriteit (de gegevens kloppen niet meer) en de toepassingslaag, want het gaat mis in het programma zelf. Hetzelfde geldt voor de trui van 1 euro in plaats van 49." },
-      { "vraag": "Klik naar stap 3. In welke vakken zitten nog geen gevallen? Bedenk eerst voorbeelden en klik dan naar stap 5.", "antwoord": "Er zijn vier lege vakken: integriteit op de fysieke laag (een vreemde steekt een eigen stick in de kassa), integriteit op de logische laag (een pakketje wordt onderweg veranderd), vertrouwelijkheid op de toepassingslaag (door een fout ziet Sam andermans gegevens) en beschikbaarheid op de toepassingslaag (een fout laat de app steeds vastlopen)." }
+      {
+        "vraag": "Kijk naar de zes gevallen bij het begin. Wat gaat er bij elk geval mis? Bedenk drie groepen en klik dan op **Volgende**.",
+        "antwoord": "Drie soorten: iemand ziet iets wat geheim hoort te zijn, iets is veranderd en klopt niet meer, of iets werkt niet meer. Elke groep heeft twee gevallen."
+      },
+      {
+        "vraag": "Een 4 wordt een 8 in het cijferprogramma. Bij welke groep hoort dat, en bij welke laag?",
+        "antwoord": "Integriteit (de gegevens kloppen niet meer) en de toepassingslaag, want het gaat mis in het programma zelf. Hetzelfde geldt voor de trui van 1 euro in plaats van 49."
+      },
+      {
+        "vraag": "Klik naar stap 3. Welke vakken zijn nog leeg? Bedenk eerst zelf voorbeelden en klik dan naar stap 5.",
+        "antwoord": "Vier vakken zijn leeg: integriteit op de fysieke laag (een vreemde steekt een eigen stick in de kassa), integriteit op de logische laag (een pakketje wordt onderweg veranderd), vertrouwelijkheid op de toepassingslaag (door een fout ziet Sam andermans gegevens) en beschikbaarheid op de toepassingslaag (een fout laat de app steeds vastlopen)."
+      },
+      {
+        "vraag": "Een kat trekt de stekker uit de server van een webwinkel. Welk doel is geraakt, en op welke laag?",
+        "antwoord": "Beschikbaarheid, op de fysieke laag. De klanten kunnen niet meer bij de winkel, en de oorzaak zit in de hardware."
+      }
     ],
-    "kern": "Wat er mis kan gaan met gegevens is in drie soorten te verdelen: vertrouwelijkheid, integriteit en beschikbaarheid. Elke soort kan op elke laag misgaan, van de toepassing tot de fysieke hardware."
+    "kern": "Wat er mis kan gaan met gegevens is in drie soorten te verdelen: vertrouwelijkheid, integriteit en beschikbaarheid. Elke soort kan op elke laag misgaan, van de toepassing tot de hardware.",
+    "begrippen": [
+      {
+        "term": "Vertrouwelijkheid",
+        "uitleg": "Gegevens blijven geheim: alleen wie ze mag zien, ziet ze."
+      },
+      {
+        "term": "Integriteit",
+        "uitleg": "Gegevens zijn juist en onveranderd: niemand kan ze ongemerkt aanpassen."
+      },
+      {
+        "term": "Beschikbaarheid",
+        "uitleg": "Je kunt erbij als je ze nodig hebt: de computer of de dienst werkt."
+      },
+      {
+        "term": "De drie lagen",
+        "uitleg": "Een computer is in te delen in drie lagen. Onderaan de onderdelen die je kunt aanraken (fysieke laag), in het midden het besturingssysteem en netwerk (logische laag) en bovenaan de apps (toepassingslaag)."
+      }
+    ],
+    "onderschriften": [
+      "Je ziet zes gevallen waarin iets misging, door elkaar. Bedenk bij elk geval: wat gaat hier mis? Zie je groepen?",
+      "De gevallen vallen in drie groepen van twee. Links: iemand ziet iets wat geheim hoort te zijn. In het midden: iets is veranderd en klopt niet meer. Rechts: iets werkt niet meer.",
+      "De groepen hebben een naam gekregen: vertrouwelijkheid (geheim blijven), integriteit (juist en onveranderd) en beschikbaarheid (erbij kunnen).",
+      "Nu staat elk geval ook in een rij voor de laag waar het misging. De usb-stick en de lekkage zijn hardware (fysieke laag), open wifi en een overbelaste ticketsite zitten in de logische laag, en de twee fouten in een programma (een 4 die een 8 wordt, een trui van 1 euro) in de toepassingslaag. Vier vakken zijn nog leeg.",
+      "In de lege vakken staat een vraagteken. Bedenk welk geval er past. Wat kan er bijvoorbeeld in de fysieke laag met de juistheid van gegevens misgaan?",
+      "In elk leeg vak staat nu een voorbeeld: een vreemde stick in de kassa (integriteit, fysiek), een pakketje dat onderweg verandert (integriteit, logisch), een fout waardoor Sam andermans gegevens ziet (vertrouwelijkheid, toepassing) en een app die steeds vastloopt (beschikbaarheid, toepassing). Elke soort kan op elke laag misgaan."
+    ]
   }
 ]

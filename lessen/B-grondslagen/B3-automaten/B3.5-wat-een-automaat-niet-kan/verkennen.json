@@ -2,33 +2,105 @@
   {
     "component": "Telmachine",
     "dia": 4,
-    "slug": "een-automaat-die-tot-k-kan-tellen",
-    "titel": "Een automaat die tot k kan tellen",
-    "intro": "Deze automaat moet woorden herkennen met evenveel a's als b's, zoals **aabb** en **aaabbb**. Daarvoor telt hij de a's en telt hij daarna evenveel b's terug. Toestand **q1** betekent: ik heb 1 a gezien, **r1**: ik moet nog 1 b zien. Hij heeft maar een beperkt aantal toestanden, dus hij kan tot een grens **k** tellen. Ga met **Volgende** door het woord.",
     "stappenMax": 13,
+    "slug": "tellen-met-een-automaat",
+    "titel": "Tellen met een automaat",
+    "begrippen": [
+      {
+        "term": "Toestand",
+        "uitleg": "Wat de automaat op dit moment onthoudt. In de tekening is dat een cirkel."
+      },
+      {
+        "term": "Eindtoestand",
+        "uitleg": "Een toestand met een dubbele cirkel. Staat de automaat daar na de laatste letter, dan wordt het woord geaccepteerd."
+      },
+      {
+        "term": "Vast",
+        "uitleg": "De automaat zit vast als er bij de volgende letter geen pijl is. Het woord wordt dan afgewezen."
+      }
+    ],
+    "intro": "Kan een automaat tellen? Een automaat heeft maar een beperkt aantal toestanden, dus hij kan maar een beperkt aantal dingen onthouden. Deze automaat moet woorden herkennen met evenveel a's als b's, eerst alle a's en dan alle b's, zoals **aabb** en **aaabbb**. Daarvoor telt hij de a's en telt hij daarna evenveel b's terug. Toestand **q1** betekent: ik heb 1 a gezien, **r1**: ik moet nog 1 b zien. Hij kan tot een grens **k** tellen, hier 2. Het woord is **aaabbb**, met 3 a's. Ga met **Volgende** door het woord en kijk wat er gebeurt.",
     "instellingen": {
-      "k": { "label": "Tot hoeveel kan hij tellen (k)", "uitleg": "Het aantal a's dat hij kan onthouden. Kies een getal van 1 tot en met 6.", "min": 1, "max": 6, "stap": 1 },
-      "n": { "label": "Hoeveel a's en b's heeft het woord (n)", "uitleg": "Het woord heeft n a's gevolgd door n b's. Kies een getal van 1 tot en met 8.", "min": 1, "max": 8, "stap": 1 }
+      "k": {
+        "label": "Tot hoeveel kan hij tellen (k)",
+        "uitleg": "Het aantal a's dat hij kan onthouden. Kies een getal van 1 tot en met 6.",
+        "min": 1,
+        "max": 6,
+        "stap": 1
+      },
+      "n": {
+        "label": "Hoeveel a's en b's heeft het woord (n)",
+        "uitleg": "Het woord heeft n a's gevolgd door n b's. Kies een getal van 1 tot en met 8.",
+        "min": 1,
+        "max": 8,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Loop het voorbeeld door (k = 2, het woord aaabbb). Wat gebeurt er bij de derde a?", "antwoord": "De automaat zit vast. In q2 is er geen pijl voor a, want hij kan niet verder tellen dan 2. Het woord wordt afgewezen, terwijl het wel evenveel a's als b's heeft." },
-      { "vraag": "Zet n op 2, zodat het woord aabb is. Wat gebeurt er?", "antwoord": "Het woord wordt geaccepteerd. De automaat telt q1 en q2 op en gaat met de b's via r1 terug naar r0, de eindtoestand." },
-      { "vraag": "Zet k op 3 en n op 4 (aaaabbbb). Past het woord nu wel?", "antwoord": "Nee. Nu kan hij tot 3 tellen, maar het woord heeft 4 a's. Weer zit hij vast bij de a die er te veel is." },
-      { "vraag": "Je maakt de automaat steeds groter, met meer toestanden. Hoe groot moet k zijn als n tot 1000 kan gaan?", "antwoord": "Minstens 1000. Voor elk getal dat je kunt bedenken is er een woord met meer a's, dus een automaat met eindig veel toestanden komt altijd tekort." }
+      {
+        "vraag": "Loop het voorbeeld door (k = 2, het woord aaabbb). Wat gebeurt er bij de derde a?",
+        "antwoord": "De automaat zit vast. In q2 is er geen pijl voor a, want hij kan niet verder tellen dan 2. Het woord wordt afgewezen, terwijl het wel evenveel a's als b's heeft."
+      },
+      {
+        "vraag": "Zet n op 2, zodat het woord aabb is. Wat gebeurt er?",
+        "antwoord": "Het woord wordt geaccepteerd. De automaat telt q1 en q2 op en gaat met de b's via r1 terug naar r0, de eindtoestand."
+      },
+      {
+        "vraag": "Zet k op 3 en n op 4 (aaaabbbb). Past het woord nu wel?",
+        "antwoord": "Nee. Nu kan hij tot 3 tellen, maar het woord heeft 4 a's. Weer zit hij vast bij de a die er te veel is."
+      },
+      {
+        "vraag": "Je maakt de automaat steeds groter, met meer toestanden. Hoe groot moet k zijn als n tot 1000 kan gaan?",
+        "antwoord": "Minstens 1000. Voor elk getal dat je kunt bedenken is er een woord met meer a's, dus een automaat met eindig veel toestanden komt altijd tekort."
+      }
     ],
     "kern": "Een automaat met k toestanden kan hooguit tot k tellen. Een woord met meer a's dan hij kan onthouden, komt hij niet door."
   },
   {
     "component": "Duivenhok",
     "slug": "waarom-een-automaat-niet-kan-tellen",
-    "titel": "Vier voorvoegsels, drie toestanden",
-    "intro": "Stel dat een automaat met **3 toestanden** alle woorden met evenveel a's als b's zou herkennen. Dan lees je de beginstukken **leeg woord**, **a**, **aa** en **aaa**: vier stukken, maar maar drie toestanden. Ga met **Volgende** door de stukken en kijk in welke toestand elk stuk eindigt.",
-    "opdrachten": [
-      { "vraag": "Hoeveel beginstukken zijn er, en hoeveel toestanden? Wat is daar altijd van het gevolg?", "antwoord": "Vier beginstukken en drie toestanden. Er is dus altijd een toestand waarin minstens twee beginstukken eindigen." },
-      { "vraag": "Welke twee beginstukken eindigen in dezelfde toestand?", "antwoord": "a en aaa. Beide eindigen in q1." },
-      { "vraag": "Klik op de laatste stap. Welk woord zou de automaat moeten accepteren, en welk afwijzen?", "antwoord": "ab hoort erbij (1 a en 1 b) en aaab hoort er niet bij (3 a's en 1 b)." },
-      { "vraag": "Waarom is dat een probleem voor de automaat?", "antwoord": "Na a en na aaa staat hij in dezelfde toestand. Het volgende symbool, b, doet dus hetzelfde en geeft hetzelfde antwoord. Een van beide woorden is dan fout. Zo'n automaat bestaat niet, en dat geldt voor elke k." }
+    "titel": "Waarom een automaat niet kan tellen",
+    "begrippen": [
+      {
+        "term": "Toestand",
+        "uitleg": "Wat de automaat op dit moment onthoudt. In de tekening is dat een cirkel."
+      },
+      {
+        "term": "Voorvoegsel",
+        "uitleg": "Het begin van een woord. De voorvoegsels van aaab zijn: het lege woord, a, aa, aaa en aaab."
+      },
+      {
+        "term": "Hok en duiven",
+        "uitleg": "Stop je 4 duiven in 3 hokken, dan zitten er in minstens één hok twee duiven. Hier zijn de voorvoegsels de duiven en de toestanden de hokken."
+      }
     ],
-    "kern": "Een automaat met k toestanden kan maar k verschillende situaties onthouden. Bij k + 1 beginstukken eindigen er twee in dezelfde toestand, en die kan hij niet meer uit elkaar houden. Daarom kan een eindige automaat niet tellen."
+    "intro": "Je kunt bewijzen dat geen enkele eindige automaat kan tellen. Stel dat een automaat met **3 toestanden** alle woorden met evenveel a's als b's herkent. Dan lees je alleen de a's: de voorvoegsels **leeg woord**, **a**, **aa** en **aaa**. Dat zijn vier voorvoegsels, maar maar drie toestanden. Ga met **Volgende** door de voorvoegsels en kijk in welke toestand elk stuk eindigt.",
+    "onderschriften": [
+      "Een automaat met 3 toestanden (q0, q1, q2) zou alle woorden met evenveel a's als b's moeten herkennen. We geven hem alleen a's: vier voorvoegsels, die elk ergens eindigen.",
+      "Het lege woord eindigt in de begintoestand, q0.",
+      "Eén a: de automaat staat in q1.",
+      "Twee a's: de automaat staat in q2. Tot nu toe eindigt elk voorvoegsel in een andere toestand.",
+      "Drie a's: er zijn vier voorvoegsels en maar drie toestanden, dus twee voorvoegsels delen een toestand. Hier zijn dat a en aaa, die allebei in q1 eindigen (geel).",
+      "Nu zetten we b's achter a en aaa. ab hoort erbij (1 a, 1 b). aaab hoort er niet bij (3 a's, 1 b). Maar de automaat staat na a en na aaa in dezelfde toestand, dus dezelfde b geeft hetzelfde antwoord. Dat kan niet kloppen."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel voorvoegsels zijn er, en hoeveel toestanden? Wat is daar altijd van het gevolg?",
+        "antwoord": "Vier voorvoegsels en drie toestanden. Er is dus altijd een toestand waarin minstens twee voorvoegsels eindigen."
+      },
+      {
+        "vraag": "Welke twee voorvoegsels eindigen in dezelfde toestand?",
+        "antwoord": "a en aaa. Beide eindigen in q1."
+      },
+      {
+        "vraag": "Klik op de laatste stap. Welk woord zou de automaat moeten accepteren, en welk afwijzen?",
+        "antwoord": "ab hoort erbij (1 a en 1 b) en aaab hoort er niet bij (3 a's en 1 b)."
+      },
+      {
+        "vraag": "Waarom is dat een probleem voor de automaat?",
+        "antwoord": "Na a en na aaa staat hij in dezelfde toestand. Het volgende symbool, b, doet dus hetzelfde en geeft hetzelfde antwoord. Een van beide woorden is dan fout. Zo'n automaat bestaat niet, en dat geldt voor elke k."
+      }
+    ],
+    "kern": "Een automaat met k toestanden kan maar k verschillende situaties onthouden. Bij k + 1 voorvoegsels eindigen er twee in dezelfde toestand, en die kan hij niet meer uit elkaar houden. Daarom kan een eindige automaat niet tellen."
   }
 ]

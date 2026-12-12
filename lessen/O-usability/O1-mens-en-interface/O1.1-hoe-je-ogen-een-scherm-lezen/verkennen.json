@@ -1,97 +1,133 @@
 [
   {
     "component": "Opvallen",
-    "slug": "wat-valt-het-eerst-op",
-    "titel": "Wat valt het eerst op?",
-    "intro": "Je ziet een bord met rondjes en vierkantjes. Bovenaan staat wat je moet zoeken. Zoek het doel, klik daarna op **Toon** en kijk waar het zat. Met **Nieuwe ronde** krijg je een nieuw bord. Wissel tussen **Kleur**, **Vorm** en **Kleur en vorm**, en tussen **Weinig** en **Veel**.",
+    "slug": "opvallen-op-een-scherm",
+    "titel": "Opvallen op een scherm",
+    "intro": "Sommige dingen op een scherm springen er direct uit, andere moet je zoeken. Dat hangt af van hoe het ding verschilt van de rest. Hier zie je een bord met groene rondjes en vierkantjes. Bovenaan staat wat je moet zoeken. Zoek eerst zelf, klik dan op **Toon** en kijk waar het zat. Met **Nieuwe ronde** krijg je een nieuw bord.",
+    "begrippen": [
+      {
+        "term": "Kenmerk",
+        "uitleg": "Een eigenschap waarin dingen kunnen verschillen, zoals kleur, vorm of grootte."
+      },
+      {
+        "term": "Opvallen",
+        "uitleg": "Je ziet iets meteen, zonder te zoeken, omdat het in een kenmerk verschilt van alles eromheen."
+      }
+    ],
     "opdrachten": [
       {
-        "vraag": "Kies **Kleur** en **Weinig**. Hoe lang moet je zoeken naar het gele rondje? Klik daarna op **Veel**.",
-        "antwoord": "Je hoeft niet te zoeken: het gele rondje springt eruit, ook tussen heel veel groene rondjes. Dat is opvallen: één kenmerk dat de rest niet heeft."
+        "vraag": "Kies **Kleur** en **Weinig**. Zoek het gele rondje. Klik daarna op **Veel** en zoek opnieuw.",
+        "antwoord": "In beide borden zie je het gele rondje meteen, ook tussen 72 groene rondjes. Alleen het doel is geel, en dat kenmerk verschilt van de rest."
       },
       {
         "vraag": "Kies **Vorm**. Is het vierkant net zo snel te vinden als het gele rondje?",
-        "antwoord": "Ja, ook een afwijkende vorm valt op. Hier verschilt ook maar één kenmerk van de rest."
+        "antwoord": "Ja. Het vierkant is het enige vierkant tussen de rondjes, dus ook een afwijkende vorm valt op."
       },
       {
         "vraag": "Kies **Kleur en vorm** en **Veel**. Zoek het gele rondje. Wat is nu anders?",
-        "antwoord": "Nu moet je zoeken. Er zijn ook gele vierkanten en groene rondjes, dus geel alleen is niet genoeg en rond alleen ook niet. Het doel heeft een combinatie van kenmerken en valt daarom niet op."
+        "antwoord": "Nu moet je zoeken. Er zijn ook gele vierkanten en groene rondjes, dus geel alleen is niet genoeg en rond ook niet. Het doel heeft een combinatie van kenmerken en valt daardoor niet op."
       },
       {
-        "vraag": "Maak het bord in **Kleur en vorm** kleiner met **Weinig**. Gaat het zoeken nu sneller?",
-        "antwoord": "Ja, want er zijn minder plekken om te bekijken. Bij een combinatie van kenmerken kijk je ze één voor één af. Hoe meer elementen, hoe langer het duurt."
+        "vraag": "Blijf bij **Kleur en vorm** en kies **Weinig**. Gaat zoeken nu sneller?",
+        "antwoord": "Ja, want er zijn maar 15 figuren in plaats van 72. Bij een combinatie van kenmerken kijk je ze één voor één af, dus meer figuren kosten meer tijd."
       }
     ],
-    "kern": "Een element valt op als het in één kenmerk (kleur, vorm) afwijkt van de rest. Moet je een combinatie van kenmerken zoeken, dan valt het niet op en moet je zoeken."
+    "kern": "Een element valt op als het in één kenmerk afwijkt van de rest. Moet je een combinatie van kenmerken zoeken, dan valt het doel niet op en moet je zoeken."
   },
   {
     "component": "Blikvenster",
-    "slug": "waar-zie-je-scherp",
-    "titel": "Waar zie je scherp?",
-    "intro": "Je ziet een productpagina van een fietswinkel. Beweeg je muis over de pagina: alleen binnen de cirkel is de pagina scherp. De cirkel is je scherpe plekje, op schaal. Klik op **Speel blik af** om te zien hoe een blik echt beweegt. Op een telefoon of tablet werkt alleen **Speel blik af**, want daar heb je geen muis.",
+    "slug": "het-scherpe-plekje-van-je-oog",
+    "titel": "Het scherpe plekje van je oog",
+    "intro": "Je oog ziet maar op één klein plekje scherp. Alles daaromheen is vaag. Toch lijkt het alsof je het hele scherm scherp ziet. Dit is een productpagina van een fietswinkel zoals jouw oog hem ziet: alleen binnen de cirkel is hij scherp, en de cirkel heeft de echte grootte van je scherpe plekje. Beweeg je muis over de pagina. Klik op **Speel blik af** om te zien hoe een blik echt beweegt. Op een telefoon of tablet werkt alleen **Speel blik af**, want daar heb je geen muis.",
+    "begrippen": [
+      {
+        "term": "Fixatie",
+        "uitleg": "Een moment waarop je oog stilstaat en er informatie binnenkomt. Tussen twee fixaties springt je oog naar een nieuwe plek."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Zet de cirkel op de knop **In winkelmand**. Kun je de prijs lezen?",
         "antwoord": "Nee, de prijs is wazig. Je ziet maar op één klein plekje scherp."
       },
       {
-        "vraag": "Klik op **Speel blik af**. Hoeveel keer springt de blik, en wat doet hij tussen de sprongen?",
-        "antwoord": "De blik begint bij de knop en maakt dan 5 sprongen. Tussen de sprongen staat hij even stil: dat heet een fixatie. Hij glijdt dus niet."
+        "vraag": "Klik op **Speel blik af**. Hoeveel sprongen maakt de blik, en wat doet hij tussen de sprongen?",
+        "antwoord": "De blik begint bij de knop en maakt dan 5 sprongen. Tussen de sprongen staat hij even stil: dat is een fixatie. Hij glijdt dus niet over de pagina."
       },
       {
         "vraag": "Klik op **Alles scherp**. Waarom lijkt het in het echt toch alsof je alles scherp ziet?",
-        "antwoord": "Je ogen springen steeds en je brein plakt die plaatjes tot één beeld. Daardoor merk je niet dat het meeste wazig is."
+        "antwoord": "Je ogen springen steeds, en je brein plakt die plaatjes tot één beeld. Daardoor merk je niet dat het meeste vaag is."
       }
     ],
     "kern": "Je ziet maar op een klein plekje scherp. Je blik bestaat uit sprongen met stilstanden ertussen, en je brein maakt er één beeld van."
   },
   {
     "component": "Scanpad",
-    "slug": "waar-kijkt-iemand-eerst",
-    "titel": "Waar kijkt iemand eerst?",
-    "intro": "Op de productpagina komen één voor één stippen met een nummer: de volgorde waarin een blik waarschijnlijk over de pagina gaat. Onder de pagina staat steeds de reden. Ga met **Volgende** door de stappen. Dit is een voorspelling uit het model, geen meting met een oogvolger.",
+    "slug": "waar-je-eerst-kijkt",
+    "titel": "Waar je eerst kijkt",
+    "intro": "Je kunt voorspellen waar iemand eerst kijkt op een pagina. Zo weet een ontwerper of de belangrijkste dingen wel gezien worden. Je ziet een productpagina. Bij elke stap komt er een genummerde stip bij: de volgorde waarin een blik waarschijnlijk over de pagina gaat. Onder de pagina staat steeds de reden. Kijk eerst zelf en klik dan op **Volgende**. Dit is een voorspelling, geen meting met een oogvolger.",
+    "begrippen": [
+      {
+        "term": "Oogvolger",
+        "uitleg": "Een apparaat met een camera dat meet waar iemand naar kijkt. Hier gebruiken we er geen: de stippen zijn een voorspelling."
+      }
+    ],
     "opdrachten": [
       {
-        "vraag": "Kijk eerst naar de pagina en voorspel waar je het eerst kijkt. Klik daarna op **Volgende**.",
-        "antwoord": "Stip 1 staat op de knop. Geel is hier de enige kleur van dit soort, dus de knop valt op."
+        "vraag": "Voorspel eerst waar je het eerst kijkt. Klik daarna op **Volgende**.",
+        "antwoord": "Stip 1 staat op de knop. Geel is de enige kleur van dit soort op de pagina, dus de knop valt op."
       },
       {
         "vraag": "Stip 2 is de titel en stip 3 de prijs. Wat bepaalt deze volgorde?",
-        "antwoord": "De titel is het grootste woord op de pagina. De prijs staat er vlak onder, en wat dichtbij staat, lees je mee."
+        "antwoord": "De titel is het grootste woord op de pagina. De prijs staat er vlak onder, en wat dicht bij elkaar staat, lees je samen."
       },
       {
-        "vraag": "Ga naar het laatste stap. Welke twee stukken van de pagina krijgen geen stip, en waarom?",
+        "vraag": "Ga naar de laatste stap. Welke twee stukken van de pagina krijgen geen stip, en waarom?",
         "antwoord": "Het menu rechtsboven en het lettertje met de retourregel onderaan. Ze zijn klein en grijs, dus niemand kijkt ernaar."
       }
     ],
-    "kern": "Je kunt voorspellen waar iemand kijkt: eerst wat afwijkt (kleur), dan wat groot is, en wat dicht bij elkaar staat lees je samen."
+    "kern": "Je kunt voorspellen waar iemand kijkt: eerst naar wat afwijkt (kleur), dan naar wat groot is, en wat dicht bij elkaar staat lees je samen."
   },
   {
     "component": "Groeperen",
-    "slug": "groepen-door-afstand-en-kleur",
-    "titel": "Hoe maak je groepen?",
-    "intro": "Je ziet 24 stippen. Bij elke stap verandert er iets aan de afstand of aan de kleur, maar de stippen zelf blijven hetzelfde. Voorspel steeds wat je gaat zien en klik dan op **Volgende**.",
+    "slug": "nabijheid-en-gelijkheid",
+    "titel": "Nabijheid en gelijkheid",
+    "intro": "Je brein deelt wat je ziet automatisch in groepen. Dingen die dicht bij elkaar staan, horen bij elkaar. Dingen die op elkaar lijken ook. Een ontwerper gebruikt dat om een scherm te ordenen zonder lijnen of kaders. Hier zie je 24 stippen. Bij elke stap verandert alleen de afstand of de kleur, de stippen zelf blijven op hun plek in het raster. Voorspel wat je gaat zien en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Nabijheid",
+        "uitleg": "Wat dicht bij elkaar staat, ziet je brein als een groep."
+      },
+      {
+        "term": "Gelijkheid",
+        "uitleg": "Wat op elkaar lijkt, bijvoorbeeld in kleur, ziet je brein als een groep."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "In het begin staan alle stippen even ver uit elkaar. Zie je groepen? Klik op **Volgende**.",
-        "antwoord": "Zonder verschil in afstand zie je geen groepen. Bij stap 1 staan de stippen in een rij dicht bij elkaar en is er veel ruimte tussen de rijen: je ziet 4 rijen."
+        "antwoord": "Zonder verschil in afstand zie je geen groepen. Bij stap 1 staan de stippen in een rij dicht bij elkaar en is er veel ruimte tussen de rijen, dus je ziet 4 rijen."
       },
       {
-        "vraag": "Ga naar stap 2. Er zijn geen stippen verplaatst naar een andere plek in het raster. Waarom zie je nu kolommen?",
-        "antwoord": "Alleen de afstanden zijn veranderd: nu staan de stippen boven elkaar dicht bij elkaar en is er ruimte tussen de kolommen. Je ziet 6 kolommen. Wat dichtbij staat, hoort bij elkaar. Dat heet nabijheid."
+        "vraag": "Ga naar stap 2. Er is geen stip van plek in het raster gewisseld. Waarom zie je nu kolommen?",
+        "antwoord": "Alleen de afstanden zijn veranderd: nu staan de stippen boven elkaar dicht bij elkaar en is er ruimte tussen de kolommen. Je ziet 6 kolommen. Dat is nabijheid."
       },
       {
         "vraag": "Stap 3: de afstanden zijn weer gelijk. Wat maakt nu toch de groepen?",
-        "antwoord": "De kleur: om en om een kolom geel. Wat gelijk is, hoort bij elkaar. Dat heet gelijkheid."
+        "antwoord": "De kleur: om en om is een kolom geel. Dat is gelijkheid."
       }
     ],
-    "kern": "Je brein groepeert wat dichtbij elkaar staat (nabijheid) en wat op elkaar lijkt (gelijkheid). Een ontwerper stuurt dat met afstand en kleur."
+    "kern": "Je brein groepeert wat dicht bij elkaar staat (nabijheid) en wat op elkaar lijkt (gelijkheid). Een ontwerper stuurt dat met afstand en kleur."
   },
   {
     "component": "Label",
-    "slug": "bij-welk-veld-hoort-dit-label",
-    "titel": "Bij welk veld hoort dit label?",
-    "intro": "Een formulier met twee velden, **Straat** en **Huisnummer**. Kijk eerst goed: bij welk veld hoort het label **Huisnummer**? Klik daarna op **Volgende**.",
+    "slug": "labels-bij-velden",
+    "titel": "Labels bij velden",
+    "intro": "Bij een invulveld staat een label: de tekst die zegt wat je moet invullen. Staat dat label op een slechte plek, dan weet je niet bij welk veld het hoort. Hier zie je een formulier met twee velden, **Straat** en **Huisnummer**. Kijk eerst goed: bij welk veld hoort het label **Huisnummer**? Klik daarna op **Volgende**.",
+    "onderschriften": [
+      "De velden staan op gelijke afstanden onder elkaar. Het label Huisnummer staat even ver van het veld erboven als van het veld eronder.",
+      "Alleen de afstanden zijn veranderd: elk label staat nu vlak boven zijn eigen veld, en tussen de twee paren is meer ruimte. De tekst en de velden zijn hetzelfde gebleven."
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar het begin. Bij welk veld hoort Huisnummer? Hoe weet je dat?",
@@ -106,19 +142,29 @@
   },
   {
     "component": "Webwinkel",
-    "slug": "een-pagina-verbeteren",
-    "titel": "Een pagina verbeteren met drie veranderingen",
-    "intro": "Dit is dezelfde productpagina twee keer: eerst met alles even groot, even grijs en even ver uit elkaar, dan verbeterd. Bedenk eerst zelf drie veranderingen. Klik dan op **Volgende** en kijk wat er veranderd is.",
+    "slug": "visuele-hierarchie",
+    "titel": "Visuele hiërarchie",
+    "intro": "Op een pagina is niet alles even belangrijk. Een goede ontwerper laat dat zien: wat belangrijk is, is groot en valt op, en wat bij elkaar hoort, staat dicht bij elkaar. Dat heet visuele hiërarchie. Dit is een productpagina van een fietswinkel. Eerst staat alles even groot, even grijs en even ver uit elkaar. Bedenk zelf drie veranderingen die de pagina beter maken. Klik dan op **Volgende** en kijk wat er veranderd is.",
+    "begrippen": [
+      {
+        "term": "Visuele hiërarchie",
+        "uitleg": "De rangorde van wat je ziet: wat het belangrijkst is, valt het eerst op door grootte, kleur of plek."
+      }
+    ],
+    "onderschriften": [
+      "Alles is even groot, even grijs en even ver uit elkaar. Je weet niet wat je eerst moet lezen en waar je moet klikken.",
+      "De titel is groot en dik. De prijs staat er vlak onder. De knop is groot en geel. Het kleine lettertje onderaan is klein en grijs, omdat het minder belangrijk is. Er zijn geen elementen bijgekomen, alleen kleur, grootte en afstand zijn anders."
+    ],
     "opdrachten": [
       {
-        "vraag": "Schrijf op wat je zou veranderen. Klik daarna op **Volgende**. Welke veranderingen zie je in de verbeterde pagina?",
-        "antwoord": "De knop is groot en geel geworden, de titel is groter en dikgedrukt, en de prijs staat dicht bij de titel. Het lettertje onderaan is klein en grijs: dat is minder belangrijk. Er zit dus verschil in kleur, in grootte en in afstand."
+        "vraag": "Schrijf op wat je zou veranderen. Klik daarna op **Volgende**. Welke veranderingen zie je?",
+        "antwoord": "De knop is groot en geel geworden, de titel groter en dikgedrukt, en de prijs staat dicht bij de titel. Het lettertje onderaan is klein en grijs, want het is minder belangrijk. Er is dus verschil in kleur, in grootte en in afstand."
       },
       {
         "vraag": "Zijn er elementen bijgekomen of weggegaan in de verbeterde pagina?",
-        "antwoord": "Nee. Dezelfde elementen staan op dezelfde plek in de volgorde. Alleen kleur, grootte en afstand zijn anders."
+        "antwoord": "Nee. Dezelfde elementen staan er nog, alleen kleur, grootte en afstand zijn anders."
       }
     ],
-    "kern": "Je verbetert een pagina niet met meer kleur overal, maar met verschil: wat belangrijk is groot en opvallend, en wat bij elkaar hoort dicht bij elkaar."
+    "kern": "Je verbetert een pagina niet met meer kleur overal, maar met verschil: wat belangrijk is, is groot en opvallend, en wat bij elkaar hoort, staat dicht bij elkaar."
   }
 ]

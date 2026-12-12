@@ -1,69 +1,248 @@
 [
   {
     "component": "Galgje",
-    "slug": "galgje-zo-zoekt-de-computer",
-    "titel": "Galgje: hoe zoekt de computer een letter?",
-    "intro": "Een woord is een rij tekens, elk in een eigen vakje met een index eronder. Kies een letter. Zet de knop **Toon hoe de computer zoekt** aan, dan loopt er een wijzer langs alle vakjes. Zo doet de computer het ook: vakje voor vakje. Bij 'Probeer zelf' kun je het aantal fouten aanpassen.",
+    "slug": "letters-zoeken-in-een-woord",
+    "titel": "Letters zoeken in een woord",
+    "intro": "Een tekst is een rij tekens, en elk teken zit in een eigen vakje met een nummer eronder: de index. Om te weten of een letter in een woord zit, moet de computer de vakjes één voor één bekijken. Je ziet hier een galgjespel. Kies een letter. Zet de knop **Toon hoe de computer zoekt** aan, dan loopt er een wijzer langs de vakjes. Bij 'Probeer zelf' kun je het aantal fouten aanpassen.",
     "instellingen": {
-      "maxFout": { "label": "Hoeveel fouten mag je maken?", "uitleg": "Een getal van 1 tot 10.", "min": 1, "max": 10, "stap": 1 }
+      "maxFout": {
+        "label": "Hoeveel fouten mag je maken?",
+        "uitleg": "Een getal van 1 tot 10.",
+        "min": 1,
+        "max": 10,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Zet het zoeken aan en kies de letter `a` in het eerste woord, `banaan`. Welke vakjes gaan open?", "antwoord": "Vakje 1, 3 en 4: de index telt vanaf 0, dus b is vakje 0 en de a's staan op 1, 3 en 4." },
-      { "vraag": "Kijk bij **Vakjes bekeken**. Hoeveel vakjes bekijkt de computer voor die ene letter, en stopt hij als hij de eerste `a` heeft gevonden?", "antwoord": "Hij bekijkt alle 6 vakjes, en stopt niet bij de eerste `a`. Er kunnen er meer zijn, dus hij moet elk vakje vergelijken." },
-      { "vraag": "Kies een letter die niet in het woord zit, bijvoorbeeld `z`. Hoeveel vakjes worden bekeken, en wat gebeurt er met de teller Fout?", "antwoord": "Weer alle 6. De teller Fout gaat met 1 omhoog." },
-      { "vraag": "Raad het hele woord. Hoeveel vakjes heeft de computer in totaal bekeken?", "antwoord": "Zes vakjes per gekozen letter: het aantal gekozen letters keer 6. Daaraan zie je dat een computer elke letter opnieuw door het hele woord zoekt." }
+      {
+        "vraag": "Zet het zoeken aan en kies de letter `a` in het eerste woord, `banaan`. Welke vakjes gaan open?",
+        "antwoord": "Vakje 1, 3 en 4: de index telt vanaf 0, dus b is vakje 0 en de a's staan op 1, 3 en 4."
+      },
+      {
+        "vraag": "Kijk bij **Vakjes bekeken**. Hoeveel vakjes bekijkt de computer voor die ene letter, en stopt hij als hij de eerste `a` heeft gevonden?",
+        "antwoord": "Hij bekijkt alle 6 vakjes, en stopt niet bij de eerste `a`. Er kunnen er meer zijn, dus hij moet elk vakje vergelijken."
+      },
+      {
+        "vraag": "Kies een letter die niet in het woord zit, bijvoorbeeld `z`. Hoeveel vakjes worden bekeken, en wat gebeurt er met de teller Fout?",
+        "antwoord": "Weer alle 6. De teller Fout gaat met 1 omhoog."
+      },
+      {
+        "vraag": "Raad het hele woord. Hoeveel vakjes heeft de computer in totaal bekeken?",
+        "antwoord": "Zes vakjes per gekozen letter: het aantal gekozen letters keer 6. Daaraan zie je dat een computer elke letter opnieuw door het hele woord zoekt."
+      }
     ],
-    "kern": "Een tekst is een rij tekens met indexen vanaf 0. Om te zoeken of een letter erin zit, loopt de computer vakje voor vakje door de hele rij."
+    "kern": "Een tekst is een rij tekens met indexen vanaf 0. Om te zoeken of een letter erin zit, loopt de computer vakje voor vakje door de hele rij.",
+    "begrippen": [
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in een rij tekens. Python begint bij 0, dus het eerste teken heeft index 0."
+      },
+      {
+        "term": "Galgje",
+        "uitleg": "Een woordspel: je raadt een geheim woord letter voor letter. Zit de letter erin, dan komt hij op de juiste plekken te staan. Zit hij er niet in, dan is dat een fout."
+      }
+    ]
   },
   {
     "component": "Voorspel",
     "dia": 6,
-    "slug": "werkt-een-tekst-zoals-een-lijst",
-    "titel": "Werkt een tekst zoals een lijst?",
-    "intro": "Hier staat `woord = \"banaan\"`. Vier opdrachten met een vraagteken. Bedenk eerst wat Python teruggeeft en klik dan op **Volgende** om het te zien.",
+    "slug": "een-tekst-is-een-rij-tekens",
+    "titel": "Een tekst is een rij tekens",
+    "intro": "Een tekst werkt in Python bijna net zo als een lijst: elk teken zit in een eigen vakje met een index, die bij 0 begint. Hier staat `woord = \"banaan\"`. Je ziet vier opdrachten met een vraagteken. Bedenk eerst wat Python teruggeeft en klik dan op **Volgende** om het antwoord te zien.",
     "opdrachten": [
-      { "vraag": "Voorspel `woord[0]` en `woord[3]`. Wat is het eerste en wat is het vierde teken?", "antwoord": "`b` en `a`. De index telt vanaf 0: `woord[3]` is drie stappen opzij vanaf het begin." },
-      { "vraag": "Wat is `len(woord)`, en wat is dus de index van het laatste teken?", "antwoord": "`len(woord)` is 6. Het laatste teken heeft index 5, dus `woord[len(woord) - 1]` geeft `n`." },
-      { "vraag": "Werkt een tekst dus net zoals een lijst?", "antwoord": "Ja: dezelfde indexen vanaf 0, dezelfde `len` en dezelfde laatste index. Elk teken is een eigen vakje." }
+      {
+        "vraag": "Voorspel `woord[0]` en `woord[3]`. Wat is het eerste en wat is het vierde teken?",
+        "antwoord": "`b` en `a`. De index telt vanaf 0: `woord[3]` is drie stappen opzij vanaf het begin."
+      },
+      {
+        "vraag": "Wat is `len(woord)`, en wat is dus de index van het laatste teken?",
+        "antwoord": "`len(woord)` is 6. Het laatste teken heeft index 5, dus `woord[len(woord) - 1]` geeft `n`."
+      },
+      {
+        "vraag": "Werkt een tekst dus net zoals een lijst?",
+        "antwoord": "Ja: dezelfde indexen vanaf 0, dezelfde `len` en dezelfde laatste index. Elk teken is een eigen vakje."
+      }
     ],
-    "kern": "Een tekst werkt als een lijst van tekens: je pakt een teken met een index tussen rechte haken, en `len` geeft het aantal tekens."
+    "kern": "Een tekst werkt als een lijst van tekens: je pakt een teken met een index tussen rechte haken, en `len` geeft het aantal tekens.",
+    "begrippen": [
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek, tussen rechte haken: `woord[0]` is het eerste teken. Python begint bij 0."
+      },
+      {
+        "term": "len",
+        "uitleg": "`len(woord)` geeft het aantal tekens van de tekst."
+      }
+    ]
   },
   {
     "component": "LijstSpoor",
     "dia": 8,
-    "slug": "een-for-lus-door-een-tekst",
-    "titel": "Een for-lus loopt ook door een tekst",
-    "intro": "Met `for teken in woord` krijgt het vakje `teken` steeds het volgende teken van de tekst. Klik op **Volgende** en kijk hoe het programma de letters `a` telt.",
+    "slug": "door-een-tekst-lopen",
+    "titel": "Door een tekst lopen",
+    "intro": "Met een `for`-lus kun je door een tekst lopen, teken voor teken, net zoals door een lijst. Hier telt een programma hoeveel keer de letter a in `banaan` zit. Links zie je de code, rechts de tekst als rij vakjes met de index eronder, en de variabelen. Klik op **Volgende** en kijk wat `teken` en `aantal` doen.",
     "opdrachten": [
-      { "vraag": "Welke tekens krijgt `teken`, en in welke volgorde?", "antwoord": "b, a, n, a, a, n: de tekens van `banaan`, van voor naar achter." },
-      { "vraag": "Hoeveel a's zitten er in `banaan`, en hoe komt dat in `aantal`?", "antwoord": "Drie. `aantal` begint op 0 en gaat 1, 2, 3, steeds als `teken` een `a` is." },
-      { "vraag": "Wat gebeurt er bij de tekens `b` en `n`?", "antwoord": "Niets: `teken == \"a\"` is `False`, dus de `if` slaat de regel over." }
+      {
+        "vraag": "Welke tekens krijgt `teken`, en in welke volgorde?",
+        "antwoord": "b, a, n, a, a, n: de tekens van `banaan`, van voor naar achter."
+      },
+      {
+        "vraag": "Hoeveel a's zitten er in `banaan`, en hoe komt dat in `aantal`?",
+        "antwoord": "Drie. `aantal` begint op 0 en gaat 1, 2, 3, steeds als `teken` een `a` is."
+      },
+      {
+        "vraag": "Wat gebeurt er bij de tekens `b` en `n`?",
+        "antwoord": "Niets: `teken == \"a\"` is `False`, dus de `if` slaat de regel over."
+      }
     ],
-    "kern": "Je kunt met `for` door een tekst lopen, teken voor teken, net als door een lijst. Zo kun je letters tellen."
+    "kern": "Je kunt met `for` door een tekst lopen, teken voor teken, net als door een lijst. Zo kun je letters tellen.",
+    "begrippen": [
+      {
+        "term": "Variabele",
+        "uitleg": "Een vakje met een naam waarin Python een waarde bewaart. Hier zijn dat `aantal` (de teller) en `teken` (het teken waar de lus nu is)."
+      }
+    ],
+    "props": {
+      "stappen": [
+        {
+          "regel": 1,
+          "rijen": {
+            "woord": "banaan"
+          },
+          "zeg": "Een tekst van zes tekens. Ik teken hem als een rij vakjes, met de index eronder."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "aantal": 0
+          },
+          "zeg": "Het vakje aantal begint op 0, want je hebt nog niets geteld."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "teken": "\"b\""
+          },
+          "wijs": {
+            "woord": 0
+          },
+          "zeg": "Het eerste teken: b. Is dat een a? Nee."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "teken": "\"a\"",
+            "aantal": 1
+          },
+          "wijs": {
+            "woord": 1
+          },
+          "zeg": "Het volgende teken: a. Is dat een a? Ja. aantal wordt 1."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "teken": "\"n\""
+          },
+          "wijs": {
+            "woord": 2
+          },
+          "zeg": "n. Is dat een a? Nee."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "teken": "\"a\"",
+            "aantal": 2
+          },
+          "wijs": {
+            "woord": 3
+          },
+          "zeg": "a. Ja. aantal wordt 2."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "teken": "\"a\"",
+            "aantal": 3
+          },
+          "wijs": {
+            "woord": 4
+          },
+          "zeg": "a. Ja. aantal wordt 3."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "teken": "\"n\""
+          },
+          "wijs": {
+            "woord": 5
+          },
+          "zeg": "n. Nee. Dit was het laatste teken."
+        },
+        {
+          "regel": 6,
+          "uit": "3",
+          "zeg": "De tekens zijn op. Er zitten drie a's in banaan."
+        }
+      ]
+    }
   },
   {
     "component": "LijstSpoor",
     "dia": 10,
     "slug": "een-tekst-opbouwen",
-    "titel": "Een nieuwe tekst bouw je teken voor teken op",
-    "intro": "Dit programma maakt het beeld van galgje: de geraden letters zijn te zien en de rest is een streepje. Klik op **Volgende** en kijk hoe de tekst `beeld` steeds langer wordt.",
+    "titel": "Een nieuwe tekst opbouwen",
+    "intro": "Een tekst kun je niet aanpassen. Wil je een andere tekst, dan bouw je een nieuwe op door er teken voor teken iets aan vast te plakken met `+`. Dit programma maakt het beeld van galgje: geraden letters blijven staan, de rest wordt een streepje. Klik op **Volgende** en kijk hoe de tekst `beeld` steeds langer wordt.",
     "opdrachten": [
-      { "vraag": "Waarmee begint `beeld`, en wat gebeurt er in elke ronde?", "antwoord": "Met een lege tekst `\"\"`. In elke ronde plak je er één teken aan vast: het teken zelf bij een geraden letter, anders een `_`." },
-      { "vraag": "Welk beeld komt er voor het woord `kaas` en de geraden letter `a`?", "antwoord": "`_aa_`: k wordt `_`, de twee a's blijven staan, s wordt `_`." },
-      { "vraag": "Is het woord zelf, `kaas`, na afloop veranderd?", "antwoord": "Nee. `beeld` is een nieuwe tekst. Het woord blijft zoals het was." }
+      {
+        "vraag": "Waarmee begint `beeld`, en wat gebeurt er in elke ronde?",
+        "antwoord": "Met een lege tekst `\"\"`. In elke ronde plak je er één teken aan vast: het teken zelf bij een geraden letter, anders een `_`."
+      },
+      {
+        "vraag": "Welk beeld komt er voor het woord `kaas` en de geraden letter `a`?",
+        "antwoord": "`_aa_`: k wordt `_`, de twee a's blijven staan, s wordt `_`."
+      },
+      {
+        "vraag": "Is het woord zelf, `kaas`, na afloop veranderd?",
+        "antwoord": "Nee. `beeld` is een nieuwe tekst. Het woord blijft zoals het was."
+      }
     ],
-    "kern": "Een tekst verander je niet: je bouwt een nieuwe tekst op door er teken voor teken iets aan vast te plakken."
+    "kern": "Een tekst verander je niet: je bouwt een nieuwe tekst op door er teken voor teken iets aan vast te plakken.",
+    "begrippen": [
+      {
+        "term": "Lege tekst",
+        "uitleg": "Twee aanhalingstekens zonder iets ertussen, `\"\"`. Je begint ermee als je een tekst wilt opbouwen."
+      },
+      {
+        "term": "Galgje",
+        "uitleg": "Een woordspel: je raadt een geheim woord letter voor letter. Geraden letters zie je, de rest staat als streepje."
+      }
+    ]
   },
   {
     "component": "Voorspel",
     "dia": 12,
-    "slug": "wat-doet-de-punt-achter-een-tekst",
-    "titel": "Wat doet de punt achter een tekst?",
-    "intro": "Hier staat `naam = \"Sam\"`. Drie opdrachten met een vraagteken. Bedenk eerst wat eruit komt en klik dan op **Volgende** om het te zien.",
+    "slug": "tekstmethodes-upper-en-lower",
+    "titel": "Tekstmethodes upper en lower",
+    "intro": "Een tekst heeft ingebouwde opdrachten die je met een punt erachter aanroept, zoals `.upper()`. Zo'n opdracht heet een methode. Hier staat `naam = \"Sam\"`. Je ziet drie opdrachten met een vraagteken. Bedenk eerst wat eruit komt en klik dan op **Volgende** om het te zien.",
     "opdrachten": [
-      { "vraag": "Voorspel `naam.upper()` en `naam.lower()`. Wat komt eruit?", "antwoord": "`SAM` en `sam`: een nieuwe tekst in hoofdletters en een nieuwe tekst in kleine letters." },
-      { "vraag": "Wat is `naam` zelf na deze twee opdrachten?", "antwoord": "Nog steeds `Sam`. De opdrachten maken een nieuwe tekst en laten de oude ongemoeid." }
+      {
+        "vraag": "Voorspel `naam.upper()` en `naam.lower()`. Wat komt eruit?",
+        "antwoord": "`SAM` en `sam`: een nieuwe tekst in hoofdletters en een nieuwe tekst in kleine letters."
+      },
+      {
+        "vraag": "Wat is `naam` zelf na deze twee opdrachten?",
+        "antwoord": "Nog steeds `Sam`. De opdrachten maken een nieuwe tekst en laten de oude ongemoeid."
+      }
     ],
-    "kern": "Een tekstmethode zoals `.upper()` geeft een nieuwe tekst terug. De oorspronkelijke tekst verandert niet."
+    "kern": "Een tekstmethode zoals `.upper()` geeft een nieuwe tekst terug. De oorspronkelijke tekst verandert niet.",
+    "begrippen": [
+      {
+        "term": "Methode",
+        "uitleg": "Een opdracht die bij een waarde hoort en die je met een punt aanroept, zoals `naam.upper()`. Een tekstmethode geeft een nieuwe tekst terug."
+      }
+    ]
   }
 ]

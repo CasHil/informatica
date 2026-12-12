@@ -3,14 +3,47 @@
     "component": "Meerderheid",
     "dia": 10,
     "slug": "meerderheid-van-drie",
-    "titel": "De meerderheid van drie, rij voor rij",
-    "intro": "Deze schakeling geeft 1 als minstens twee van de drie ingangen **A**, **B** en **C** 1 zijn. Klik op **Volgende**: elke klik zet de ingangen op de volgende rij van de tabel. Geel is 1, groen is 0. Kijk welke poorten geel worden.",
+    "titel": "Meerderheid van drie",
+    "intro": "Een schakeling test je door voor elke mogelijke invoer te kijken of de uitgang klopt met wat je wilt. Hier is de wens: de uitgang is 1 als minstens twee van de drie ingangen **A**, **B** en **C** 1 zijn (de meerderheid). De schakeling heeft drie AND-poorten en twee OR-poorten. Rechts staat de waarheidstabel met wat er uit moet komen. Klik op **Volgende**: elke klik zet de ingangen op de volgende rij. Een gele draad voert een 1 en een lichtgroene een 0.",
     "opdrachten": [
-      { "vraag": "Kijk bij A = 0, B = 1 en C = 1 (klik 4). Welke AND-poort geeft 1, en waarom is de uitgang 1?", "antwoord": "De AND met B en C. Zo komt er een 1 de OR's in en de uitgang wordt 1. Twee van de drie ingangen zijn 1." },
-      { "vraag": "Klik door alle rijen. In welke rijen is de uitgang 1, en wat hebben die rijen gemeen?", "antwoord": "In 011, 101, 110 en 111: allemaal rijen met minstens twee enen. In rij 000, 001, 010 en 100 is hooguit één ingang 1." },
-      { "vraag": "Hoeveel AND-poorten geven 1 bij 1 1 1? En bij 1 1 0?", "antwoord": "Bij 111 alle drie. Bij 110 alleen de AND met A en B." },
-      { "vraag": "Hoeveel poorten telt de schakeling, en hoeveel poorten komen er achter elkaar langs op de langste route?", "antwoord": "Vijf poorten: drie AND en twee OR. Op de langste route zijn het er drie: een AND en daarna twee OR's." }
+      {
+        "vraag": "Voorspel de uitgang voor 101 voordat je klikt. Welke AND-poort geeft dan 1?",
+        "antwoord": "De uitgang is 1. De AND van A en C geeft 1, want allebei zijn ze 1."
+      },
+      {
+        "vraag": "Welke rijen hebben als uitgang 1, en wat hebben ze gemeen?",
+        "antwoord": "011, 101, 110 en 111. In al die rijen zijn minstens twee ingangen 1."
+      },
+      {
+        "vraag": "Waarom is het testen van alle acht de rijen genoeg om te weten dat de schakeling klopt?",
+        "antwoord": "Met drie ingangen zijn er maar acht standen. Als alle acht kloppen, is er geen stand meer die je kunt missen."
+      },
+      {
+        "vraag": "Hoeveel rijen zou je moeten testen bij vier ingangen?",
+        "antwoord": "16 rijen. Elke extra ingang verdubbelt het aantal rijen."
+      }
     ],
-    "kern": "Een schakeling test je met alle rijen van de tabel. De meerderheid van drie geeft 1 zodra minstens één AND een 1 geeft."
+    "kern": "Een schakeling test je door elke rij van de waarheidstabel te proberen en de uitgang te vergelijken met wat hij moet zijn. Bij weinig ingangen is dat een volledige test.",
+    "begrippen": [
+      {
+        "term": "AND en OR",
+        "uitleg": "Een AND-poort geeft 1 als beide ingangen 1 zijn. Een OR-poort geeft 1 als minstens één ingang 1 is."
+      },
+      {
+        "term": "Waarheidstabel",
+        "uitleg": "Een tabel met alle mogelijke standen van de ingangen en de uitkomst die erbij hoort. Drie ingangen geven 8 rijen: 000 tot en met 111."
+      }
+    ],
+    "onderschriften": [
+      "De schakeling met alle ingangen op 0. In de tabel rechts staat bij elke rij wat de uitgang moet zijn. De rijen lichten één voor één op terwijl je ze test.",
+      "Rij 000: geen enkele ingang is 1. Alle AND-poorten geven 0 en dus ook de OR-poorten. De uitgang is 0, zoals de tabel zegt.",
+      "Rij 001: alleen C is 1. Geen enkele AND heeft twee enen, dus de uitgang is 0. Klopt.",
+      "Rij 010: alleen B is 1. Weer geen AND met twee enen, dus de uitgang is 0. Klopt.",
+      "Rij 011: B en C zijn 1. De AND van B en C geeft 1 en de OR-poorten geven die door: de uitgang is 1. Klopt.",
+      "Rij 100: alleen A is 1. Geen AND geeft 1, dus de uitgang is 0. Klopt.",
+      "Rij 101: A en C zijn 1. De AND van A en C geeft 1, de laatste OR geeft die door. De uitgang is 1. Klopt.",
+      "Rij 110: A en B zijn 1. De AND van A en B geeft 1 en de OR-poorten geven die door. De uitgang is 1. Klopt.",
+      "Rij 111: alle drie zijn 1, dus alle AND-poorten geven 1 en de uitgang is 1. Alle acht de rijen kloppen, dus de schakeling doet wat hij moet doen."
+    ]
   }
 ]

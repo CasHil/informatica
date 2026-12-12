@@ -2,9 +2,13 @@
   {
     "component": "CodeSpoor",
     "dia": 4,
-    "slug": "waar-is-de-eerste-sam-gebleven",
-    "titel": "Waar is de eerste Sam gebleven?",
-    "intro": "Een dictionary met cijfers per naam. Klik op **Volgende** en kijk na elke regel hoe de dictionary eruitziet. Let op wat er gebeurt als dezelfde naam twee keer voorkomt.",
+    "slug": "dictionary-en-dubbele-sleutels",
+    "titel": "Dictionary en dubbele sleutels",
+    "intro": "Een dictionary is een verzameling laatjes. Elk laatje heeft een sleutel (het label) en een waarde, zoals de naam Sam met het cijfer 7.5. Wat gebeurt er als je twee keer hetzelfde label gebruikt? Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende**: elke klik voert één regel uit en de tekst eronder zegt wat er gebeurt.",
+    "begrippen": [
+      { "term": "Sleutel en waarde", "uitleg": "De sleutel is het label van een laatje, de waarde is wat erin ligt. Met `cijfers[\"Sam\"]` pak je de waarde bij de sleutel Sam." },
+      { "term": "len()", "uitleg": "De opdracht die telt hoeveel laatjes een dictionary of hoeveel onderdelen een lijst heeft." }
+    ],
     "opdrachten": [
       { "vraag": "Voorspel eerst: wat print de laatste regel, 2 of 3? Klik daarna door tot het einde.", "antwoord": "2. Er staan maar twee laatjes in de dictionary: Sam en Noor." },
       { "vraag": "Kijk naar stap 4 (regel 4). Wat is er met het cijfer 7.5 van Sam gebeurd?", "antwoord": "Het is overschreven door 4.0. Het laatje Sam bestond al, dus de nieuwe waarde komt op de plek van de oude." },
@@ -14,9 +18,19 @@
   },
   {
     "component": "StappenTellen",
-    "slug": "hoeveel-kaarten-bekijkt-de-computer",
-    "titel": "Hoeveel kaarten bekijkt de computer?",
-    "intro": "Je zoekt de laatste leerling van een groep. De bovenste balk is een lus langs alle kaarten van een lijst van dictionaries. De onderste balk is het opzoeken van een sleutel in een dictionary. Klik op **Volgende** voor een grotere groep.",
+    "slug": "zoeken-in-lijst-of-dictionary",
+    "titel": "Zoeken in een lijst of dictionary",
+    "intro": "Hoe lang een computer over een zoekopdracht doet, hangt af van de vorm waarin de gegevens staan. Bij een lijst van kaarten loopt de computer met een lus de kaarten een voor een langs. Bij een dictionary zoekt hij de sleutel direct op. Hier zoek je de laatste leerling van een groep. Elke balk laat zien hoeveel kaarten de computer bekijkt, en de bovenste balk is steeds even lang getekend. Klik op **Volgende** voor een grotere groep.",
+    "begrippen": [
+      { "term": "Lus langs de kaarten", "uitleg": "De computer kijkt naar de eerste kaart, dan naar de tweede, enzovoort, tot hij de juiste heeft. In het slechtste geval is dat de laatste kaart." },
+      { "term": "Sleutel opzoeken", "uitleg": "Een dictionary vindt een laatje via de sleutel in één stap, zonder de andere laatjes te bekijken." }
+    ],
+    "onderschriften": [
+      "Een groepje van 4 leerlingen. De lus bekijkt in het slechtste geval 4 kaarten, de dictionary 1 laatje. De onderste balk is een kwart van de bovenste.",
+      "Een school van 1.000 leerlingen. De lus bekijkt nu 1.000 kaarten, de dictionary nog steeds 1. De onderste balk is nog maar een streepje.",
+      "Een stad van 100.000 leerlingen. De lus bekijkt 100.000 kaarten, de dictionary nog steeds 1.",
+      "Een land van 1.000.000 leerlingen. De lus bekijkt een miljoen kaarten, de dictionary nog steeds 1 laatje."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel eerst: hoeveel kaarten bekijkt de lus bij een groepje van 4, en hoeveel de dictionary? Kijk daarna naar het scherm.", "antwoord": "De lus bekijkt 4 kaarten, de dictionary 1. Bij zo'n klein groepje maakt het weinig uit." },
       { "vraag": "Klik naar **een school** (1.000 leerlingen). Hoeveel bekijkt de lus nu? En de dictionary?", "antwoord": "De lus 1.000, de dictionary nog steeds 1. De lus groeit mee met de groep, de dictionary niet." },

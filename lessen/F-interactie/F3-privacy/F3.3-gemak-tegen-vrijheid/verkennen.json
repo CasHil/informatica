@@ -1,16 +1,48 @@
 [
   {
     "component": "Trap",
-    "slug": "de-slimme-deur-trede-voor-trede",
-    "titel": "De slimme deur: wat win je en wat lever je in?",
-    "intro": "Een verzonnen school, het Lindehof, voert een slimme deur in, in vijf treden. Bij elke stap met **Volgende** komt er een trede bij: wat de school wint en wat jij als leerling inlevert. Bedenk bij elke trede of jij nog meedoet.",
+    "slug": "gemak-tegen-vrijheid",
+    "titel": "Gemak tegen vrijheid",
+    "intro": "Techniek maakt dingen makkelijker of veiliger, maar kost vaak ook een stukje vrijheid of privacy. Soms botsen die twee goede dingen en moet je kiezen. Dat heet een **dilemma**. Een verzonnen school, het Lindehof, voert een slimme deur in, in vijf treden. Klik op **Volgende**: bij elke klik komt er een trede bij met wat de school wint en wat jij als leerling inlevert. Bedenk bij elke trede of jij nog meedoet.",
     "opdrachten": [
-      { "vraag": "Begin bij trede 1. Wat wint de school, en wat lever jij in?", "antwoord": "De school wint bewijs bij een incident. Jij levert in dat je wordt gefilmd. De beelden zijn na 24 uur gewist." },
-      { "vraag": "Klik door naar trede 2. Wat is gemakkelijker geworden, en wat staat er nu bij jou in een bestand?", "antwoord": "Je hebt geen pasje meer nodig, want de deur gaat vanzelf open. Maar je gezicht staat nu in een bestand." },
-      { "vraag": "Bij welke trede stop jij, en waarom? Klik door tot trede 5 en kijk naar wat je inlevert.", "antwoord": "Dat is jouw keuze, er is geen goed of fout. Let erop dat elke trede iets inlevert dat de vorige nog niet vroeg: eerst filmen, dan herkennen, dan je minuten tellen, dan volgen en dan je gevoel beoordelen." },
-      { "vraag": "Trede 5 leest je gezicht: gestrest of verveeld? Wat wint de school, en wat levert de leerling in?", "antwoord": "De school wint hulp voor wie het zwaar heeft. De leerling levert in dat anderen oordelen over zijn gevoel." },
-      { "vraag": "Kleine stappen lijken onschuldig. Wat valt je op aan de reeks als geheel?", "antwoord": "Elke trede lijkt klein, maar samen worden ze veel. Wie bij trede 1 meedoet, staat een stap dichter bij trede 5." }
+      {
+        "vraag": "Begin bij trede 1. Wat wint de school, en wat lever jij in?",
+        "antwoord": "De school wint bewijs bij een incident. Jij levert in dat je wordt gefilmd. De beelden zijn na 24 uur gewist."
+      },
+      {
+        "vraag": "Klik door naar trede 2. Wat is gemakkelijker geworden, en wat staat er nu bij jou in een bestand?",
+        "antwoord": "Je hebt geen pasje meer nodig, want de deur gaat vanzelf open. Maar je gezicht staat nu in een bestand."
+      },
+      {
+        "vraag": "Bij welke trede stop jij, en waarom? Klik door tot trede 5 en kijk naar wat je inlevert.",
+        "antwoord": "Dat is jouw keuze, er is geen goed of fout. Let erop dat elke trede iets inlevert dat de vorige nog niet vroeg: eerst filmen, dan herkennen, dan je minuten tellen, dan volgen en dan je gevoel beoordelen."
+      },
+      {
+        "vraag": "Trede 5 leest je gezicht: gestrest of verveeld? Wat wint de school, en wat levert de leerling in?",
+        "antwoord": "De school wint hulp voor wie het zwaar heeft. De leerling levert in dat anderen oordelen over zijn gevoel."
+      },
+      {
+        "vraag": "Kleine stappen lijken onschuldig. Wat valt je op aan de reeks als geheel?",
+        "antwoord": "Elke trede lijkt klein, maar samen worden ze veel. Wie bij trede 1 meedoet, staat een stap dichter bij trede 5."
+      }
     ],
-    "kern": "Gemak en veiligheid kosten vrijheid, stap voor stap. Elke trede lijkt klein, maar wie ze achter elkaar neemt, levert veel in."
+    "kern": "Gemak en veiligheid kosten vrijheid, stap voor stap. Elke trede lijkt klein, maar wie ze achter elkaar neemt, levert veel in.",
+    "begrippen": [
+      {
+        "term": "Dilemma",
+        "uitleg": "Een keuze tussen twee dingen die allebei goed zijn, maar die niet samen kunnen."
+      },
+      {
+        "term": "Gezichtsherkenning",
+        "uitleg": "Een systeem dat met een camera je gezicht herkent en je daarmee kan identificeren, bijvoorbeeld om een deur te openen."
+      }
+    ],
+    "onderschriften": [
+      "Trede 1: een camera bij de ingang. De school wint bewijs bij een incident, jij levert in dat je wordt gefilmd. De beelden worden na 24 uur gewist.",
+      "Trede 2: de camera herkent je gezicht en de deur gaat vanzelf open. Je hebt geen pasje meer nodig, maar je gezicht staat nu in een bestand.",
+      "Trede 3: het systeem noteert wanneer je aankomt en ouders krijgen een bericht bij te laat. De school wint minder spijbelen, jij levert in dat elke minuut telt.",
+      "Trede 4: camera's in de gangen volgen waar je loopt. De school heeft overzicht bij een ontruiming, maar ze zien ook met wie je loopt.",
+      "Trede 5: het systeem leest ook je gezicht: gestrest of verveeld? De school wint hulp voor wie het zwaar heeft, maar anderen oordelen over je gevoel. Elke trede vroeg iets wat de vorige nog niet vroeg."
+    ]
   }
 ]

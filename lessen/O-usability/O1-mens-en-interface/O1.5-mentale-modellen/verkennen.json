@@ -1,49 +1,134 @@
 [
   {
     "component": "Thermostaat",
-    "slug": "thermostaat-20-of-30",
-    "titel": "Thermostaat op 20 of op 30?",
-    "intro": "Een kamer is 12 graden en je wilt 20. Je zet de thermostaat op 20 of op 30. Welke instelling maakt de kamer het snelst warm? Voorspel eerst, ga dan met **Volgende** door de grafiek. De ketel zet in dit voorbeeld steeds 4 graden per uur erbij.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst: warmt de kamer sneller op bij 30 dan bij 20? Kijk dan naar de stippellijn bij stap 1.", "antwoord": "De stippellijn laat zien wat veel mensen verwachten: bij 30 gaat het sneller, net als een kraan die verder open staat." },
-      { "vraag": "Ga naar stap 3. Hoe snel stijgt de temperatuur bij 20 en bij 30?", "antwoord": "Precies even snel: 4 graden per uur. De ketel doet bij beide instellingen hetzelfde, namelijk volle kracht tot het doel gehaald is." },
-      { "vraag": "Ga naar stap 4. Wanneer is de kamer bij allebei 20 graden, en wat gebeurt er daarna?", "antwoord": "Na 2 uur. Bij instelling 20 stopt de ketel dan. Bij instelling 30 gaat hij door: na 4,5 uur is het 30 graden." }
+    "slug": "kraan-of-schakelaar",
+    "titel": "Kraan of schakelaar",
+    "intro": "Veel mensen denken dat een thermostaat werkt als een kraan: zet je hem hoger, dan komt er meer warmte en is de kamer sneller warm. Is dat zo? Een kamer is 12 graden en je wilt 20. Je zet de thermostaat op 20 of op 30. Welke instelling maakt de kamer het snelst warm? Voorspel eerst en klik dan op **Volgende** om de grafiek stap voor stap op te bouwen. De ketel zet in dit voorbeeld steeds 4 graden per uur erbij.",
+    "begrippen": [
+      {
+        "term": "Thermostaat",
+        "uitleg": "De knop of het apparaat waarmee je instelt hoe warm de kamer moet worden. De ketel (de verwarming) gaat aan of uit, tot het zo warm is als ingesteld."
+      },
+      {
+        "term": "Mentaal model",
+        "uitleg": "Het beeld in je hoofd van hoe iets werkt. Het hoeft niet te kloppen: je bouwt het zelf uit wat je ziet en uit andere dingen die je kent."
+      }
     ],
-    "kern": "Een thermostaat is geen kraan maar een aan-uit-schakelaar: hoger zetten maakt het niet sneller warm, alleen warmer. Wie het als kraan ziet, heeft een verkeerd mentaal model."
+    "onderschriften": [
+      "De lege grafiek: links de temperatuur in graden, onderaan de tijd in uren. De kamer is 12 graden en je wilt 20. De stippellijn bij 20 is het doel.",
+      "De gele stippellijn laat zien wat veel mensen verwachten bij instelling 30: de kamer warmt twee keer zo snel op, net als een kraan die verder openstaat.",
+      "Wat er echt gebeurt bij instelling 20: de ketel zet 4 graden per uur erbij. Na 2 uur is het 20 graden en dan stopt de ketel.",
+      "Wat er echt gebeurt bij instelling 30: de ketel zet ook 4 graden per uur erbij. De lijn loopt precies even steil als bij 20, niet steiler.",
+      "Na 2 uur is de kamer bij allebei 20 graden: even snel. Bij instelling 20 stopt de ketel, bij instelling 30 gaat hij door tot het 30 graden is, na 4,5 uur."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: warmt de kamer sneller op bij 30 dan bij 20? Kijk dan naar de stippellijn bij stap 1.",
+        "antwoord": "De stippellijn laat zien wat veel mensen verwachten: bij 30 gaat het sneller, net als een kraan die verder openstaat."
+      },
+      {
+        "vraag": "Ga naar stap 3. Hoe snel stijgt de temperatuur bij 20 en bij 30?",
+        "antwoord": "Precies even snel: 4 graden per uur. De ketel doet bij beide instellingen hetzelfde, namelijk op volle kracht verwarmen tot het doel gehaald is."
+      },
+      {
+        "vraag": "Ga naar stap 4. Wanneer is de kamer bij allebei 20 graden, en wat gebeurt er daarna?",
+        "antwoord": "Na 2 uur. Bij instelling 20 stopt de ketel dan. Bij instelling 30 gaat hij door: na 4,5 uur is het 30 graden."
+      }
+    ],
+    "kern": "Een thermostaat is geen kraan maar een aan-uit-schakelaar: hoger zetten maakt de kamer niet sneller warm, alleen warmer. Wie hem als kraan ziet, heeft een verkeerd mentaal model."
   },
   {
     "component": "TweeModellen",
-    "slug": "twee-modellen-kraan-of-schakelaar",
-    "titel": "Twee modellen, één waarneming",
-    "intro": "Twee mensen denken anders over een thermostaat. De ene ziet hem als een **kraan** (hoger is meer warmte), de andere als een **aan-uit-schakelaar**. Per stap komt er een waarneming bij. Kijk of elk model blijft kloppen.",
-    "opdrachten": [
-      { "vraag": "Kijk naar de eerste twee regels. Welk model klopt?", "antwoord": "Allebei. Hoger zetten, de ketel gaat aan en de kamer wordt warmer: dat past bij het kraanmodel en bij het aan-uit-model." },
-      { "vraag": "Ga naar de laatste stap. Welke waarneming laat zien welk model niet klopt?", "antwoord": "Meten hoe snel de kamer opwarmt bij 30 en bij 20. Bij het kraanmodel zou 30 sneller gaan, maar het gaat even snel. Alleen het aan-uit-model klopt." }
+    "slug": "twee-mentale-modellen",
+    "titel": "Twee mentale modellen",
+    "intro": "Twee mensen denken verschillend over een thermostaat, dat is de knop waarmee je instelt hoe warm de kamer wordt. De een ziet hem als een **kraan** (hoger is meer warmte), de ander als een **aan-uit-schakelaar** (de ketel loopt tot de kamer zo warm is als ingesteld). Beide mensen hebben een mentaal model: een beeld in hun hoofd van hoe het werkt. Bij elke stap komt er een waarneming bij. Kijk of elk model blijft kloppen.",
+    "begrippen": [
+      {
+        "term": "Mentaal model",
+        "uitleg": "Het beeld in je hoofd van hoe iets werkt. Het hoeft niet te kloppen: je bouwt het zelf uit wat je ziet en uit andere dingen die je kent."
+      }
     ],
-    "kern": "Twee verschillende modellen kunnen alles verklaren wat je al zag, en toch iets anders voorspellen. Pas als je iets nieuws test, merk je welk model fout is."
+    "onderschriften": [
+      "Eerste waarneming: je zet de thermostaat hoger en de ketel gaat aan. Dat klopt bij allebei de modellen.",
+      "Tweede waarneming: de kamer wordt warmer. Ook dat klopt bij allebei de modellen. Tot nu toe is er geen verschil.",
+      "Derde waarneming: je meet hoe snel de kamer opwarmt bij instelling 30 en bij 20. Het kraanmodel voorspelt dat 30 sneller gaat, maar in het echt gaat het even snel. Alleen het aan-uit-model klopt."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Kijk naar de eerste twee regels. Welk model klopt?",
+        "antwoord": "Allebei. Hoger zetten, de ketel gaat aan en de kamer wordt warmer: dat past bij het kraanmodel en bij het aan-uit-model."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Welke waarneming laat zien welk model niet klopt?",
+        "antwoord": "Meten hoe snel de kamer opwarmt bij 30 en bij 20. Bij het kraanmodel zou 30 sneller gaan, maar het gaat even snel. Alleen het aan-uit-model klopt."
+      }
+    ],
+    "kern": "Twee verschillende modellen kunnen alles verklaren wat je al zag en toch iets anders voorspellen. Pas als je iets nieuws test, merk je welk model fout is."
   },
   {
     "component": "DrieModellen",
     "dia": 11,
-    "slug": "drie-modellen-de-thermostaat",
-    "titel": "Ontwerp, scherm en wat de gebruiker denkt",
-    "intro": "Drie dingen bepalen of een gebruiker iets begrijpt: hoe het echt werkt (het **ontwerpmodel**), wat het scherm laat zien (**de interface**) en wat de gebruiker denkt (het **mentale model**). Dit voorbeeld gaat over een thermostaat. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar de stap waar een van de drie vakken oplicht in geel. Waar zit het probleem?", "antwoord": "Tussen interface en mentaal model: de draaiknop lijkt een kraan (hoger is meer), maar werkt als een schakelaar. De gebruiker denkt dus iets dat niet klopt." },
-      { "vraag": "Ga naar het eind. Wat is er in de interface veranderd en wat is er dan in het hoofd van de gebruiker veranderd?", "antwoord": "De interface heeft een lampje voor aan of uit en laat de temperatuur en het doel zien. Daardoor krijgt de gebruiker een schakelaar als mentaal model, en dat past bij het ontwerpmodel." }
+    "slug": "ontwerp-interface-en-mentaal-model",
+    "titel": "Ontwerpmodel en mentaal model",
+    "intro": "Of iemand een apparaat begrijpt, hangt af van drie dingen: hoe het echt werkt (het **ontwerpmodel**), wat het scherm of de knop laat zien (**de interface**) en wat de gebruiker denkt dat er gebeurt (het **mentale model**). Gaat het mis, dan zit de fout vaak tussen die drie. Dit voorbeeld gaat over een thermostaat, de knop waarmee je instelt hoe warm de kamer wordt. Klik op **Volgende** om de drie vakken één voor één te zien.",
+    "begrippen": [
+      {
+        "term": "Mentaal model",
+        "uitleg": "Het beeld in je hoofd van hoe iets werkt. Het hoeft niet te kloppen: je bouwt het zelf uit wat je ziet en uit andere dingen die je kent."
+      }
     ],
-    "kern": "Een interface kan een verkeerd mentaal model uitlokken. De oplossing is niet uitleg, maar een interface die laat zien hoe het echt werkt."
+    "onderschriften": [
+      "Het ontwerpmodel: hoe het echt werkt. De thermostaat is een aan-uit-schakelaar: de ketel loopt op volle kracht tot de kamer zo warm is als ingesteld. Dat weet de ontwerper.",
+      "De interface: wat de gebruiker ziet en kan doen. Hier is dat een draaiknop met getallen. Hoger is meer, en er staat niets over aan of uit.",
+      "Het mentale model: wat de gebruiker denkt. Hij ziet een draaiknop en denkt aan een kraan: hoger zetten geeft meer warmte, dus sneller warm.",
+      "Het probleem (geel): het mentale model klopt niet met het ontwerpmodel. De knop lijkt een kraan, maar werkt als een schakelaar. De gebruiker is niet dom, de knop wekt dit beeld op.",
+      "De verbeterde interface heeft een lampje voor aan of uit en laat de temperatuur en het doel zien. De gebruiker denkt nu aan een schakelaar, en dat past bij het ontwerpmodel."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Ga naar de stap waar een van de drie vakken geel omrand wordt. Waar zit het probleem?",
+        "antwoord": "Tussen interface en mentaal model: de draaiknop lijkt een kraan (hoger is meer), maar werkt als een schakelaar. De gebruiker denkt dus iets wat niet klopt."
+      },
+      {
+        "vraag": "Ga naar het eind. Wat is er in de interface veranderd en wat is er dan in het hoofd van de gebruiker veranderd?",
+        "antwoord": "De interface heeft een lampje voor aan of uit en laat de temperatuur en het doel zien. Daardoor krijgt de gebruiker een schakelaar als mentaal model, en dat past bij het ontwerpmodel."
+      }
+    ],
+    "kern": "Een interface kan een verkeerd mentaal model uitlokken. De oplossing is geen uitleg erbij, maar een interface die laat zien hoe het echt werkt."
   },
   {
     "component": "DrieModellen",
     "dia": 14,
-    "slug": "drie-modellen-slepen",
-    "titel": "Slepen: verplaatsen of kopiëren?",
-    "intro": "Hetzelfde idee met een ander voorbeeld: een bestand slepen naar een usb-stick. Bij elke stap zie je wat het ontwerp doet, wat het scherm laat zien en wat de gebruiker denkt. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Bij welke stap botsen mentaal model en werkelijkheid? Wat denkt de gebruiker en wat gebeurt er echt?", "antwoord": "De gebruiker denkt dat slepen verplaatsen is: het bestand is weg van de laptop. Maar slepen naar een andere schijf kopieert, dus het bestand staat nog op de laptop." },
-      { "vraag": "Wat doet de verbeterde interface aan het eind?", "antwoord": "Tijdens het slepen staat er Kopiëren naar stick, en daarna blijft het origineel zichtbaar. De gebruiker weet nu dat het een kopie is." }
+    "slug": "slepen-naar-een-usb-stick",
+    "titel": "Slepen naar een usb-stick",
+    "intro": "Hetzelfde idee als bij de thermostaat, met een ander voorbeeld. Sam sleept een bestand op de laptop naar een usb-stick. Wat het systeem echt doet (het ontwerpmodel), wat Sam ziet (de interface) en wat Sam denkt (het mentale model) kunnen van elkaar verschillen. Klik op **Volgende** om de drie vakken één voor één te zien.",
+    "begrippen": [
+      {
+        "term": "Mentaal model",
+        "uitleg": "Het beeld in je hoofd van hoe iets werkt. Het hoeft niet te kloppen: je bouwt het zelf uit wat je ziet en uit andere dingen die je kent."
+      },
+      {
+        "term": "Schijf",
+        "uitleg": "Een plek waar een computer bestanden bewaart, zoals de eigen opslag van de laptop of een usb-stick."
+      }
     ],
-    "kern": "Als wat je ziet niet past bij hoe het werkt, bouwt de gebruiker zelf een model, en dat is vaak fout. Laat zien wat er gebeurt."
+    "onderschriften": [
+      "Het ontwerpmodel: slepen binnen één schijf verplaatst het bestand. Slepen naar een andere schijf, zoals een usb-stick, kopieert het.",
+      "De interface: het icoon van het bestand gaat mee met de muis en er verschijnt klein het woord Kopiëren.",
+      "Het mentale model van Sam: slepen is verplaatsen. Het bestand gaat naar de stick en is op de laptop weg. Dat klopt meestal, bijvoorbeeld bij slepen naar een andere map.",
+      "Het probleem (geel): Sam sleept het bestand naar de stick, maar het staat nog op de laptop. Sam denkt dat er iets misging.",
+      "De verbeterde interface zegt tijdens het slepen Kopiëren naar stick, en daarna staat er dat het origineel nog op de laptop staat. Sams model past nu bij het ontwerpmodel: slepen naar een stick maakt een kopie."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Bij welke stap botsen het mentale model en de werkelijkheid? Wat denkt Sam en wat gebeurt er echt?",
+        "antwoord": "Sam denkt dat slepen verplaatsen is: het bestand is weg van de laptop. Maar slepen naar een andere schijf kopieert, dus het bestand staat nog op de laptop."
+      },
+      {
+        "vraag": "Wat doet de verbeterde interface aan het eind?",
+        "antwoord": "Tijdens het slepen staat er Kopiëren naar stick en daarna blijft het origineel zichtbaar. Sam weet nu dat het een kopie is."
+      }
+    ],
+    "kern": "Past wat je ziet niet bij hoe het werkt, dan bouwt de gebruiker zelf een model, en dat is vaak fout. Laat zien wat er gebeurt."
   }
 ]

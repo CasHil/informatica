@@ -1,9 +1,19 @@
 [
   {
     "component": "Gevoeligheid",
-    "slug": "welke-instelling-telt-het-zwaarst",
-    "titel": "Welke instelling telt het zwaarst?",
-    "intro": "Een vijver vol algen: het aantal algen groeit elke dag. Je ziet het model drie keer, steeds met één instelling 10% hoger. Met **Volgende** zie je wat dat met de uitkomst doet. Je kunt zelf de instellingen veranderen.",
+    "slug": "gevoeligheid-van-een-model",
+    "titel": "Gevoeligheid van een model",
+    "intro": "Een model heeft instellingen, zoals een begingetal en een groeisnelheid. De **gevoeligheid** zegt hoeveel de uitkomst verandert als je één instelling een beetje verandert. Hier groeien algen in een vijver: elke dag komt er een deel bij, tot de vijver vol zit. De groene lijn is het model met 10 algen aan het begin, groei 0,5 per dag en plaats voor 1000 algen. Klik op **Volgende**: dan wordt steeds één instelling 10% hoger, en zie je hoeveel de uitkomst na 12 dagen verandert. Onder de grafiek staat steeds wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "Groei van 0,5 per dag",
+        "uitleg": "Elke dag komt er de helft van het aantal algen bij, maar steeds minder naarmate de vijver voller raakt."
+      },
+      {
+        "term": "Maximum",
+        "uitleg": "Het grootste aantal algen dat in de vijver past. Dichtbij het maximum groeit het aantal bijna niet meer."
+      }
+    ],
     "stappenMax": 4,
     "instellingen": {
       "start": {
@@ -60,9 +70,15 @@
   },
   {
     "component": "Band",
-    "slug": "een-band-van-uitkomsten",
-    "titel": "Een band van uitkomsten",
-    "intro": "Je weet de groei niet precies, alleen dat hij tussen 0,45 en 0,55 ligt. Met **Volgende** zie je het model voor de beste schatting (0,5), de laagste en de hoogste groei, en daarna de band ertussen.",
+    "slug": "onzekerheid-als-band",
+    "titel": "Onzekerheid als band",
+    "intro": "Soms weet je een instelling van een model niet precies. Dan draai je het model met de laagste en de hoogste waarde die kan, en het antwoord wordt een bereik. Hier groeien algen in een vijver (begin 10, plaats voor 1000). De groei is vermoedelijk 0,5 per dag, maar kan ook 0,45 of 0,55 zijn. Klik op **Volgende**: eerst komt de lijn voor de laagste groei, dan voor de hoogste, en daarna de band ertussen. Onder de grafiek staat het aantal algen na 12 dagen.",
+    "begrippen": [
+      {
+        "term": "Bereik",
+        "uitleg": "Een antwoord met een onder- en een bovengrens, zoals 'tussen 525 en 775'."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Hoeveel algen zijn er na 12 dagen met groei 0,5? En met 0,45 en 0,55?",

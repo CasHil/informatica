@@ -2,8 +2,31 @@
   {
     "component": "LicentieTabel",
     "slug": "creative-commons-licenties",
-    "titel": "Wat mag je met welke licentie?",
-    "intro": "In de tabel staat per licentie wat je met het werk van een ander mag doen. Met **Volgende** komt er steeds een licentie bij, van \"geen licentie\" tot CC0. Voorspel eerst de rij en klik dan.",
+    "titel": "Creative Commons-licenties",
+    "begrippen": [
+      {
+        "term": "Auteursrecht",
+        "uitleg": "Het recht van een maker op zijn eigen werk, zoals een foto, tekst of lied. Standaard mag een ander het werk niet zomaar gebruiken."
+      },
+      {
+        "term": "Licentie",
+        "uitleg": "Een toestemming die de maker vooraf geeft: wat anderen met het werk mogen doen en onder welke voorwaarden."
+      },
+      {
+        "term": "Creative Commons (CC)",
+        "uitleg": "Een stel standaardlicenties, met afkortingen die zeggen wat mag: BY (noem de maker), SA (zelfde licentie), NC (niet voor geld) en ND (niet aanpassen)."
+      }
+    ],
+    "intro": "Wat mag je met een foto, tekst of lied die iemand anders heeft gemaakt? Dat hangt af van de licentie die erbij hoort. Zonder licentie heeft de maker alle rechten. Met een Creative Commons-licentie geeft de maker op voorhand toestemming, met voorwaarden. In de tabel staat per licentie wat je mag doen. Met **Volgende** komt er steeds een licentie bij, van geen licentie tot CC0. Voorspel eerst de rij en klik dan.",
+    "stappen": 5,
+    "onderschriften": [
+      "Geen licentie: alle rechten blijven bij de maker. Je mag het werk niet delen, niet aanpassen en niet verkopen zonder toestemming.",
+      "CC BY: je mag delen, aanpassen en zelfs verkopen, maar je moet de maker noemen (BY).",
+      "CC BY-SA: hetzelfde als CC BY, maar jouw aangepaste versie moet je onder dezelfde licentie delen (SA).",
+      "CC BY-NC: delen en aanpassen mag, verkopen niet (NC: niet voor geld). De maker noemen moet nog steeds.",
+      "CC BY-NC-ND: je mag het werk alleen delen. Aanpassen mag niet (ND) en verkopen ook niet (NC). De maker noemen moet.",
+      "CC0: de maker laat alle rechten los. Alles mag, en je hoeft de maker niet eens te noemen."
+    ],
     "opdrachten": [
       {
         "vraag": "Je vindt een foto zonder licentie. Mag je hem delen, aanpassen of verkopen?",

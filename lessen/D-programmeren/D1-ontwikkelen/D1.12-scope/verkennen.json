@@ -2,9 +2,14 @@
   {
     "component": "GeheugenSpoor",
     "dia": 8,
-    "slug": "elke-aanroep-een-eigen-kader",
-    "titel": "Bij elke aanroep komt er een tijdelijk kader",
-    "intro": "Er zijn nu twee soorten geheugen: de vakjes van het hoofdprogramma en, bij elke aanroep, een tijdelijk kader met eigen vakjes. Klik op **Volgende** en kijk wanneer het kader verschijnt en wanneer het weer weg is.",
+    "slug": "variabelen-in-een-functie",
+    "titel": "Variabelen in een functie",
+    "intro": "Een variabele die je in een functie maakt, hoort bij die functie. Hij bestaat alleen zolang de functie draait en is buiten de functie niet te zien. Daarom heeft het geheugen twee soorten vakjes: die van het hoofdprogramma en, bij elke aanroep, een tijdelijk kader met eigen vakjes. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wanneer het kader verschijnt en wanneer het weer weg is.",
+    "begrippen": [
+      { "term": "Hoofdprogramma", "uitleg": "De regels van het programma die niet in een functie staan. Ze beginnen tegen de kantlijn." },
+      { "term": "Aanroep", "uitleg": "De naam van een functie met haakjes erachter, zoals `feest()`. Dan springt de computer naar het blok van de functie en komt daarna terug." },
+      { "term": "Kader", "uitleg": "Het tijdelijke geheugen van één aanroep. Het krijgt eigen vakjes en verdwijnt met alles erin als de functie klaar is." }
+    ],
     "opdrachten": [
       { "vraag": "In het hoofdprogramma staat `leeftijd = 15` en in de functie `leeftijd = 16`. Is dat hetzelfde vakje? Hoe zie je dat?", "antwoord": "Nee, het zijn twee vakjes met dezelfde naam. In het kader van de functie zit 16, in het hoofdprogramma blijft 15." },
       { "vraag": "Wat laten de twee `print`-regels zien?", "antwoord": "`Binnen: 16` en `Buiten: 15`. De functie kijkt in zijn eigen kader, het hoofdprogramma in zijn eigen vakjes." },
@@ -15,9 +20,14 @@
   {
     "component": "GeheugenSpoor",
     "dia": 10,
-    "slug": "erin-met-parameter-eruit-met-return",
-    "titel": "Erin via de parameter, eruit via return",
-    "intro": "De functie `verhoog` krijgt `score` mee en geeft een nieuwe waarde terug. Klik op **Volgende** en kijk wat er in `score` en wat er in `x` zit, en wanneer.",
+    "slug": "waarden-in-en-uit-een-functie",
+    "titel": "Waarden in en uit een functie",
+    "intro": "Een functie werkt met zijn eigen vakjes en kan een vakje buiten zichzelf niet veranderen. Een waarde komt erin via een parameter, en eruit via `return`. De functie `verhoog` krijgt `score` mee en geeft een nieuwe waarde terug. Links staat het programma, rechts het geheugen met het kader van de functie en de uitvoer. Klik op **Volgende** en kijk wat er in `score` en wat er in `x` zit, en wanneer.",
+    "begrippen": [
+      { "term": "Parameter", "uitleg": "Een vakje tussen de haakjes achter `def`, hier `x`. Bij een aanroep krijgt het een kopie van de waarde die je meegeeft." },
+      { "term": "return", "uitleg": "Het woord waarmee een functie een waarde teruggeeft aan de plek waar hij werd aangeroepen." },
+      { "term": "Kader", "uitleg": "Het tijdelijke geheugen van één aanroep. Het verdwijnt met alles erin als de functie klaar is." }
+    ],
     "opdrachten": [
       { "vraag": "De functie doet `x = x + 1`. Wat zit er daarna in `score`, nog vóórdat de functie klaar is?", "antwoord": "Nog steeds 10. In de parameter `x` komt een kopie van de waarde, niet het vakje `score` zelf. Alleen `x` in het kader verandert naar 11." },
       { "vraag": "Hoe komt de 11 dan toch in `score`?", "antwoord": "Via `return`. De 11 komt terug op de plek van de aanroep, en pas dan, links van het `=`, gaat hij in het vakje `score`." },
@@ -28,9 +38,13 @@
   {
     "component": "GeheugenSpoor",
     "dia": 17,
-    "slug": "een-functie-roept-een-functie-aan",
-    "titel": "Een functie die een andere functie aanroept",
-    "intro": "Dit is een verdiepende visualisatie. Hier roept de ene functie de andere aan, dus er liggen twee kaders op elkaar. Klik op **Volgende** en kijk welke `x` bij welk kader hoort.",
+    "slug": "een-functie-in-een-functie",
+    "titel": "Een functie in een functie",
+    "intro": "Een functie kan zelf een andere functie aanroepen. Elke aanroep krijgt dan een eigen kader, en de kaders liggen op elkaar. Het laatst aangeroepen kader ligt bovenop en verdwijnt als eerste. Dit is een verdiepende visualisatie. Links staat het programma, rechts de kaders en de uitvoer. Klik op **Volgende** en kijk welke `x` bij welk kader hoort.",
+    "begrippen": [
+      { "term": "Kader", "uitleg": "Het tijdelijke geheugen van één aanroep, met eigen vakjes. Het verdwijnt met alles erin als de functie klaar is." },
+      { "term": "Bladwijzer", "uitleg": "Een merkteken bij de regel waar een aanroep stond. Zo weet de computer waar hij terug moet als de functie klaar is." }
+    ],
     "opdrachten": [
       { "vraag": "Er zijn twee functies met allebei een parameter `x`. Is dat dezelfde `x`? Kijk naar stap 7 en 8.", "antwoord": "Nee, het zijn twee vakjes in twee kaders. De bovenste `x` wordt 11, de `x` eronder blijft 10." },
       { "vraag": "In welke volgorde verdwijnen de kaders?", "antwoord": "Eerst het bovenste (van `plus_een`), dan het onderste (van `dubbel_plus_een`). Het laatst aangeroepen kader verdwijnt als eerste." },

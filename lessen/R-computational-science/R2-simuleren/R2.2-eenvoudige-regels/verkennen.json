@@ -2,9 +2,26 @@
   {
     "component": "LifeSpoor",
     "dia": 7,
-    "slug": "een-glider-in-het-spel-van-het-leven",
-    "titel": "Een glider op het rooster",
-    "intro": "Op het rooster leven de donkere cellen. Een cel met een rand leefde in de vorige generatie. Met **Volgende** ga je een generatie verder. De regels: een levende cel met 2 of 3 buren blijft leven, een dode cel met precies 3 buren wordt levend. Anders is een cel dood.",
+    "slug": "de-glider",
+    "titel": "De glider in Game of Life",
+    "intro": "Game of Life is een spel zonder spelers: een rooster van cellen dat zich generatie voor generatie verandert volgens een paar eenvoudige regels. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, en alle andere cellen zijn in de volgende generatie dood. Hier begint een patroon van vijf levende cellen, de **glider**. Klik op **Volgende** om een generatie verder te gaan. Een cel met een stippelrand leefde in de vorige generatie en is nu dood.",
+    "begrippen": [
+      {
+        "term": "Buren",
+        "uitleg": "De acht vakjes direct om een cel heen: boven, onder, links, rechts en de vier schuine."
+      },
+      {
+        "term": "Generatie",
+        "uitleg": "Eén stap in de tijd. Bij elke generatie worden alle cellen tegelijk opnieuw bepaald, uitgaande van de vorige generatie."
+      }
+    ],
+    "onderschriften": [
+      "Generatie 0: vijf levende cellen. Boven een cel, daaronder een cel schuin rechts, en onderaan drie cellen naast elkaar.",
+      "Generatie 1: er sterven cellen en er worden nieuwe geboren, maar het zijn er weer vijf. De vorm is anders.",
+      "Generatie 2: weer vijf cellen, in weer een andere vorm. De stippelranden laten zien welke cellen een generatie eerder nog leefden.",
+      "Generatie 3: weer vijf cellen. Nog één generatie, dan komt de beginvorm terug.",
+      "Generatie 4: dezelfde vorm als bij generatie 0, maar één vakje naar rechts en één vakje omlaag. De glider is dus verplaatst."
+    ],
     "opdrachten": [
       {
         "vraag": "Hoeveel cellen leven er in elke generatie? Klik door tot generatie 4.",
@@ -24,9 +41,22 @@
   {
     "component": "LifeSpoor",
     "dia": 8,
-    "slug": "een-klein-patroon-wordt-groot",
-    "titel": "Een klein patroon dat groot wordt",
-    "intro": "Op een groot rooster beginnen vijf levende cellen. Met **Volgende** zie je het rooster na 10, 30, 60 en 100 generaties.",
+    "slug": "de-r-pentomino",
+    "titel": "De R-pentomino",
+    "intro": "In Game of Life leeft een cel verder of niet, afhankelijk van hoeveel levende buren hij heeft. Die regels zijn heel eenvoudig, maar wat er uit komt niet. Hier begint een groot rooster met vijf levende cellen: de **R-pentomino**. Klik op **Volgende** om te springen naar generatie 10, 30, 60 en 100. Onder het rooster staat het aantal levende cellen.",
+    "begrippen": [
+      {
+        "term": "Game of Life",
+        "uitleg": "Een rooster met levende en dode cellen. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, alle andere cellen zijn dood. Alle cellen veranderen tegelijk."
+      }
+    ],
+    "onderschriften": [
+      "Generatie 0: vijf levende cellen bij elkaar in het midden van een groot rooster.",
+      "Generatie 10: er leven 11 cellen. Het patroon is al groter en onregelmatig.",
+      "Generatie 30: 27 levende cellen. Er zijn nieuwe vormen ontstaan.",
+      "Generatie 60: 79 levende cellen. Het patroon breidt zich naar alle kanten uit.",
+      "Generatie 100: 121 levende cellen, veel meer dan de vijf waarmee je begon."
+    ],
     "opdrachten": [
       {
         "vraag": "Voorspel: hoeveel levende cellen zijn er na 100 generaties? Klik door tot het einde.",
@@ -46,9 +76,15 @@
   {
     "component": "LifeTijd3D",
     "slug": "game-of-life-door-de-tijd",
+    "titel": "Game of Life door de tijd",
+    "intro": "Game of Life is een rooster van cellen dat zich generatie voor generatie verandert. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, en alle andere cellen zijn dood. Hier staat elke generatie als een laagje blokjes bovenop de vorige: de oudste onderaan, de nieuwste bovenop in het geel. Zo wordt een patroon een vorm in de ruimte. Klik op **Volgende** om vier patronen te bekijken en sleep om de stapel te draaien. In het kleine rooster zet je zelf cellen aan of uit.",
+    "begrippen": [
+      {
+        "term": "Generatie",
+        "uitleg": "Eén stap in de tijd. Alle cellen worden tegelijk opnieuw bepaald, uitgaande van de vorige generatie."
+      }
+    ],
     "stappen": 3,
-    "titel": "Game of Life met de tijd als hoogte",
-    "intro": "Hier staat elke generatie als een laagje blokjes op de vorige: de oudste onderop, de nieuwste bovenop in het geel. Zo wordt een patroon een vorm in de ruimte. Ga met **Volgende** langs een knipperlicht, een zweefvliegtuig, een blok en de R-pentomino. Sleep om de stapel te draaien. In het kleine rooster klik je zelf cellen aan of uit, en de stapel groeit opnieuw.",
     "opdrachten": [
       {
         "vraag": "Bekijk de stapel van het knipperlicht van opzij. Na hoeveel generaties is een laag weer hetzelfde als een eerdere laag?",
@@ -76,8 +112,8 @@
   {
     "component": "BurenTeller",
     "slug": "buren-tellen",
-    "titel": "Buren tellen en de nieuwe generatie",
-    "intro": "Een rooster van 5 bij 5 met vijf levende cellen. De cel waar je naar kijkt heeft een dikke rand, de acht buren hebben een gele rand. Met **Volgende** kijk je naar de volgende cel. Bij de laatste stap zie je het hele rooster na één generatie.",
+    "titel": "Buren tellen",
+    "intro": "Om de volgende generatie van Game of Life uit te rekenen, tel je voor elke cel hoeveel van zijn acht buren leven. De buren zijn de vakjes eromheen, ook schuin. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, en de rest is dood. Hier zie je een rooster van 5 bij 5 met vijf levende cellen. De cel waar je naar kijkt heeft een zwarte rand, zijn buren een gele rand. Klik op **Volgende**. Onder het rooster staat wat er met de cel gebeurt.",
     "opdrachten": [
       {
         "vraag": "Kijk naar de eerste cel (rij 1, kolom 2). Levend, en hoeveel levende buren?",

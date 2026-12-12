@@ -41,7 +41,7 @@ function antwoord(gok: number) {
 
 const beelden = computed<Beeld[]>(() => {
   const uit: Beeld[] = [{ blok: null, terug: false, gokken: 0, antwoorden: 0, geheimBekend: false,
-    zeg: 'Ik speel de computer. Wat doe ik als eerste?' }]
+    zeg: 'Het spel begint. Wat doet de computer als eerste?' }]
   uit.push({ blok: 'kies', terug: false, gokken: 0, antwoorden: 0, geheimBekend: true,
     zeg: `Ik kies een geheim getal: ${props.geheim}. Dat doe ik één keer.` })
   props.gokken.forEach((gok, i) => {

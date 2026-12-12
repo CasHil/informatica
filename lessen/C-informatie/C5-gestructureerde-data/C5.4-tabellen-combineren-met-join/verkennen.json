@@ -1,9 +1,27 @@
 [
   {
     "component": "JoinSpoor",
-    "slug": "join-stap-voor-stap",
-    "titel": "Zo combineer je tabellen: bij elke rij zoek je de partner",
-    "intro": "Links staan de onvoldoendes uit cijfers, rechts de tabellen leerlingen en vakken. Klik op **Volgende**: je pakt een rij uit cijfers, zoekt daarbij de rij in leerlingen en de rij in vakken met hetzelfde nummer, en zet de gecombineerde rij in het resultaat.",
+    "slug": "join",
+    "titel": "JOIN",
+    "begrippen": [
+      {
+        "term": "Tabel",
+        "uitleg": "Een rooster van gegevens met rijen (één ding per rij) en kolommen (één eigenschap per kolom). Een database bestaat uit meerdere tabellen."
+      },
+      {
+        "term": "Primaire sleutel en verwijzing",
+        "uitleg": "In leerlingen heeft elke rij een eigen nummer (leerling_id): de primaire sleutel. In cijfers staat zo'n nummer bij elk cijfer als verwijzing naar die leerling. Voor vakken werkt het hetzelfde met vak_id."
+      }
+    ],
+    "intro": "In een database staan gegevens verdeeld over tabellen. In de tabel cijfers staan alleen nummers, geen namen. Wil je weten wie een cijfer haalde en voor welk vak, dan moet je de tabellen combineren. Dat heet een **JOIN**: bij elke rij zoek je in de andere tabel de rij met hetzelfde nummer en zet je ze samen in één rij. Links staan de vier onvoldoendes uit cijfers met daaronder het resultaat, rechts de tabellen leerlingen en vakken. Klik op **Volgende** om cijfer voor cijfer de partners te zoeken.",
+    "stappen": 4,
+    "onderschriften": [
+      "Links de vier onvoldoendes uit cijfers, rechts de tabellen leerlingen en vakken. Het resultaat is nog leeg: daarin komen straks voornaam, vak en cijfer.",
+      "Cijfer 7 heeft leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken (geel). De eerste resultaatrij is Daan, Wiskunde, 4,5.",
+      "Cijfer 12 heeft leerling_id 5 en vak_id 1. De partners zijn Milan en Wiskunde. Resultaatrij 2: Milan, Wiskunde, 5,0.",
+      "Cijfer 17 heeft leerling_id 7 en vak_id 2. De partners zijn Ravi en Engels. Resultaatrij 3: Ravi, Engels, 4,0.",
+      "Cijfer 24 heeft weer leerling_id 7, dus Ravi wordt opnieuw gezocht, nu met vak_id 3 (Informatica). Resultaatrij 4: Ravi, Informatica, 5,0. Het resultaat heeft evenveel rijen als cijfers."
+    ],
     "opdrachten": [
       { "vraag": "Klik één keer. Welke rij pak je uit cijfers, en welke partners worden geel?", "antwoord": "Cijfer 7 met leerling_id 3 en vak_id 1. De partners zijn Daan in leerlingen en Wiskunde in vakken. De eerste rij van het resultaat is Daan, Wiskunde, 4,5." },
       { "vraag": "Klik door tot het einde. Hoeveel rijen heeft het resultaat, en welke zijn het?", "antwoord": "4 rijen: Daan, Wiskunde, 4,5. Milan, Wiskunde, 5,0. Ravi, Engels, 4,0. Ravi, Informatica, 5,0." },

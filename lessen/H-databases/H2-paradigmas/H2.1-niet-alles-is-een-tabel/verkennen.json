@@ -1,28 +1,40 @@
 [
   {
     "component": "Boekenvormen",
-    "slug": "dezelfde-boeken-als-tabel-en-als-document",
-    "titel": "Dezelfde boeken: een tabel of documenten?",
-    "intro": "Drie verschillende boeken staan in één tabel. Een roman heeft een aantal pagina's, een e-boek heeft megabytes, en sommige boeken hebben twee auteurs. Klik op **Volgende**: eerst tel je de lege vakjes, dan zie je dezelfde boeken als drie documenten.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel lege vakjes heeft deze tabel? Klik daarna.", "antwoord": "Vijf lege vakjes: twee keer ontbreekt de tweede auteur, twee keer ontbreken de megabytes en één keer ontbreken de pagina's." },
-      { "vraag": "Waarom zijn er zoveel lege vakjes?", "antwoord": "Niet elk boek heeft dezelfde gegevens. Een roman heeft pagina's, een e-boek heeft megabytes. Elk soort boek past niet in dezelfde kolommen." },
-      { "vraag": "Klik naar de documenten. Hoeveel lege vakjes zijn er nu, en hoe staan de auteurs erin?", "antwoord": "Nul. Elk boek heeft alleen de gegevens die erbij horen. De auteurs staan als lijstje in één vakje, bijvoorbeeld [Tim Aarts, Lisa Mol]." },
-      { "vraag": "Wat is het nadeel als je later meer boeken met andere gegevens krijgt, in een tabel?", "antwoord": "Je moet steeds een nieuwe kolom toevoegen, en de meeste vakjes blijven leeg. Een document heeft alleen de gegevens die het nodig heeft." }
+    "slug": "tabel-of-document",
+    "titel": "Tabel of document",
+    "begrippen": [
+      { "term": "Tabel", "uitleg": "Gegevens in rijen en kolommen. Elke rij is één ding, hier één boek, en elke kolom is één soort gegeven. Elke rij heeft dezelfde kolommen." },
+      { "term": "Document", "uitleg": "Alle gegevens van één ding bij elkaar, als een lijstje van naam en waarde, zoals pagina's: 312. Elk document mag andere gegevens hebben." }
     ],
-    "kern": "In een tabel hebben alle rijen dezelfde vakjes. Een document heeft eigen vakjes en kan alles bevatten wat bij één ding hoort."
+    "intro": "Niet alle gegevens passen even netjes in een tabel. Een roman heeft pagina's, een e-boek heeft megabytes, en sommige boeken hebben twee auteurs. Je ziet dezelfde drie boeken eerst in een tabel en daarna als documenten. Klik op **Volgende**: eerst tel je de lege vakjes in de tabel, daarna zie je de documenten.",
+    "onderschriften": [
+      "Drie boeken in één tabel. Elk boek is een rij, en elke kolom is één soort gegeven. Let op de vakjes die leeg zijn.",
+      "De lege vakjes zijn geel: 5 in totaal. Twee boeken hebben maar één auteur, twee boeken hebben geen megabytes (het zijn geen e-boeken) en het e-boek heeft geen pagina's.",
+      "Dezelfde boeken als drie documenten. Elk document heeft alleen de gegevens die bij dat boek horen, dus er zijn 0 lege vakjes. De auteurs staan als lijstje in één vakje, bijvoorbeeld [Tim Aarts, Lisa Mol]."
+    ],
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: hoeveel lege vakjes heeft deze tabel? Klik daarna op **Volgende**.", "antwoord": "Vijf: twee keer ontbreekt de tweede auteur, drie keer ontbreken de megabytes of de pagina's (twee keer MB, één keer pagina's)." },
+      { "vraag": "Waarom zijn er zoveel lege vakjes?", "antwoord": "Niet elk boek heeft dezelfde gegevens. Een roman heeft pagina's, een e-boek heeft megabytes. Elk soort boek past niet in dezelfde kolommen." },
+      { "vraag": "Klik naar de documenten. Hoeveel lege vakjes zijn er nu, en hoe staan de auteurs erin?", "antwoord": "Nul. Elk boek heeft alleen de gegevens die erbij horen. De auteurs staan als lijstje, bijvoorbeeld [Tim Aarts, Lisa Mol]." },
+      { "vraag": "Er komt een kookboek bij met het gegeven aantal recepten. Wat moet je in de tabel doen, en wat in de documenten?", "antwoord": "In de tabel moet je een nieuwe kolom toevoegen, en voor alle andere boeken blijft die leeg. In de documenten zet je het gegeven alleen in het document van het kookboek." }
+    ],
+    "kern": "In een tabel heeft elke rij dezelfde kolommen, dus ontbrekende gegevens worden lege vakjes. In een document staan alleen de gegevens die bij dat ding horen."
   },
   {
     "component": "Vriendenpad",
-    "slug": "vrienden-van-vrienden-in-een-graaf",
-    "titel": "Boektips via vrienden in een graaf",
-    "intro": "Bovenaan staan zes lezers met lijnen tussen vrienden. Onderaan staan drie boeken, met lijnen naar wie ze las. Welke boeken lazen de vrienden van Sam die Sam zelf nog niet las? Klik op **Volgende** en volg de lijnen.",
+    "slug": "graaf-van-vrienden",
+    "titel": "Graaf van vrienden",
+    "begrippen": [
+      { "term": "Graaf", "uitleg": "Een tekening van cirkels (de dingen) en lijnen (hoe ze met elkaar verbonden zijn). Je vindt een antwoord door de lijnen te volgen." }
+    ],
+    "intro": "Sommige gegevens gaan vooral over verbindingen: wie is bevriend met wie, en wie las welk boek? Dan is een graaf handig. Bovenaan staan zes lezers met doorlopende lijnen tussen vrienden. Onderaan staan drie boeken, met gestippelde lijnen naar de lezers die ze lazen. De vraag is: welke boeken lazen de vrienden van Sam, die Sam zelf nog niet las? Klik op **Volgende** en volg de lijnen.",
     "opdrachten": [
-      { "vraag": "Wie zijn de vrienden van Sam? Klik door naar die stap.", "antwoord": "Noor en Daan: de twee lijnen die van Sam uitgaan." },
+      { "vraag": "Wie zijn de vrienden van Sam? Klik door naar die stap.", "antwoord": "Noor en Daan: de twee doorlopende lijnen die van Sam uitgaan." },
       { "vraag": "Welke boeken lazen Noor en Daan?", "antwoord": "Noor las Code en koffie en Sterrenkijken. Daan las Het stille meer en Sterrenkijken." },
       { "vraag": "Welke boeken blijven over als Sam ze nog niet las? Klik naar de laatste stap.", "antwoord": "Code en koffie en Sterrenkijken. Het stille meer valt af, want Sam las dat al." },
-      { "vraag": "Waarom is deze vraag makkelijk in een graaf?", "antwoord": "Je volgt gewoon de lijnen: eerst naar de vrienden, dan naar hun boeken. In een tabel moet je daarvoor tabellen aan elkaar koppelen." }
+      { "vraag": "Wie staat twee stappen van Sam af langs de vriendenlijnen, dus een vriend van een vriend?", "antwoord": "Yara (via Noor) en Milan (via Daan)." }
     ],
-    "kern": "In een graaf volg je lijnen van de ene naar de andere. Vragen als \"wie kent wie via via?\" zijn daarmee heel gewoon."
+    "kern": "In een graaf beantwoord je een vraag door de lijnen te volgen: eerst naar de vrienden, dan naar hun boeken. Dat past bij gegevens die vooral uit verbindingen bestaan."
   }
 ]

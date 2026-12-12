@@ -2,15 +2,45 @@
   {
     "component": "Prioriteit",
     "dia": 7,
-    "slug": "van-notities-naar-een-volgorde",
-    "titel": "Van twaalf notities naar een volgorde",
-    "intro": "Vijf testers hebben de app Leenbox getest (verzonnen). Eerst zie je twaalf losse notities. Met **Volgende** maak je er stap voor stap een lijst met problemen van, met een score en een volgorde. Aan het eind zie je wat je als eerste aanpakt.",
+    "slug": "problemen-op-volgorde-zetten",
+    "titel": "Problemen op volgorde zetten",
+    "intro": "Na een gebruikerstest heb je veel losse notities en weinig tijd. Je moet kiezen welk probleem je eerst oplost. Dat kan met een score: hoe erg is het probleem, en hoeveel testers hadden het? Vijf testers hebben de app Leenbox getest, een verzonnen app waarmee je spullen leent. Je ziet eerst twaalf losse notities. Met **Volgende** maak je er stap voor stap een lijst problemen van, met een score en een volgorde. Aan het eind zie je wat je als eerste aanpakt.",
+    "begrippen": [
+      {
+        "term": "Ernst",
+        "uitleg": "Hoe erg een probleem is voor de gebruiker, van 1 tot 4. Bij 1 is het een kleine ergernis, bij 4 een ramp: de gebruiker verliest iets en krijgt het niet terug."
+      },
+      {
+        "term": "Score",
+        "uitleg": "De ernst van een probleem maal het aantal testers dat het tegenkwam. Hoe hoger de score, hoe eerder je het oplost."
+      }
+    ],
+    "onderschriften": [
+      "Twaalf losse notities van vijf testers (Sam, Noor, Daan, Yara en Mo). Er staan problemen in, maar ze staan door elkaar en sommige notities gaan over hetzelfde.",
+      "Je legt notities bij elkaar die dezelfde oorzaak hebben. Zo worden het zes problemen, A tot en met F. Een stip betekent: deze tester kwam dit probleem tegen.",
+      "Per probleem tel je hoeveel van de vijf testers het tegenkwamen. F, het tabblad Mijn leningen, kwam bij alle 5 voor. A, de reserveerknop onder in beeld, bij 4 van 5, en de klok bij 3 van 5.",
+      "Bij elk probleem komt de ernst, van 1 tot 4. Afzeggen zonder vraag vooraf (E) heeft ernst 4: de reservering is weg en komt niet terug. Het tabblad en de kleur zijn ernst 1.",
+      "De score is de ernst maal het aantal testers: A is 3 × 4 = 12, B is 3 × 3 = 9, F is 1 × 5 = 5, E is 4 × 1 = 4, C is 2 × 2 = 4 en D is 1 × 1 = 1. De rijen staan nu op volgorde van de score. Bij gelijke score gaat de ernst voor, dus E staat boven C.",
+      "Wat je aanpakt: de bovenste drie (A, B en F) en ook E, want ernst 4 is een ramp en die laat je nooit liggen. C en D worden grijs: die komen later."
+    ],
     "stappen": 5,
     "opdrachten": [
-      { "vraag": "Stap 1: de notities zijn samengevoegd tot zes problemen, A tot en met F. Welk probleem kwam bij de meeste testers voor?", "antwoord": "F, het tabblad Mijn leningen valt niet op: alle 5 testers. Daarna A, de reserveerknop onder in beeld: 4 van 5." },
-      { "vraag": "Stap 2 en 3: bij elk probleem staat ook de ernst, van 1 tot 4. Welk probleem is het ernstigst, en hoeveel testers kwamen het tegen?", "antwoord": "E: afzeggen zonder vraag vooraf, ernst 4 (een ramp). Maar het overkwam maar één tester." },
-      { "vraag": "Stap 4: de score is de ernst maal het aantal testers. Zet de scores van hoog naar laag. Welk probleem staat bovenaan, en waar staat F?", "antwoord": "A staat bovenaan (3 maal 4 is 12), dan B (3 maal 3 is 9) en dan F (1 maal 5 is 5). F is een klein probleem, maar iedereen had het." },
-      { "vraag": "Stap 5: welke problemen pak je aan? Welk probleem staat laag, maar gaat toch mee?", "antwoord": "De bovenste drie (A, B en F), plus E. E heeft maar score 4, maar ernst 4 is een ramp, dus die laat je nooit liggen. C en D worden grijs: ze komen later." }
+      {
+        "vraag": "Stap 1: de notities zijn samengevoegd tot zes problemen, A tot en met F. Welk probleem kwam bij de meeste testers voor?",
+        "antwoord": "F, het tabblad Mijn leningen valt niet op: alle 5 testers. Daarna A, de reserveerknop onder in beeld: 4 van 5."
+      },
+      {
+        "vraag": "Stap 2 en 3: bij elk probleem staat ook de ernst, van 1 tot 4. Welk probleem is het ernstigst, en hoeveel testers kwamen het tegen?",
+        "antwoord": "E: afzeggen zonder vraag vooraf, ernst 4 (een ramp). Maar het overkwam maar één tester."
+      },
+      {
+        "vraag": "Stap 4: de score is de ernst maal het aantal testers. Zet de scores van hoog naar laag. Welk probleem staat bovenaan, en waar staat F?",
+        "antwoord": "A staat bovenaan (3 maal 4 is 12), dan B (3 maal 3 is 9) en dan F (1 maal 5 is 5). F is een klein probleem, maar iedereen had het."
+      },
+      {
+        "vraag": "Stap 5: welke problemen pak je aan? Welk probleem staat laag, maar gaat toch mee?",
+        "antwoord": "De bovenste drie (A, B en F), plus E. E heeft maar score 4, maar ernst 4 is een ramp, dus die laat je nooit liggen. C en D worden grijs: ze komen later."
+      }
     ],
     "kern": "Je kiest welk probleem je eerst aanpakt met een score: ernst maal het aantal testers dat het tegenkwam. Een ramp (ernst 4) pak je altijd aan, ook als het maar één tester overkwam."
   }

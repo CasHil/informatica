@@ -1,38 +1,98 @@
 [
   {
     "component": "Opzegdemo",
-    "slug": "aanmelden-en-opzeggen",
-    "titel": "Aanmelden en opzeggen: tel de schermen",
-    "intro": "Sportvos (verzonnen) is een app voor trainingen. Links zie je hoe je je aanmeldt, rechts hoe je opzegt. Boven elk scherm staat het aantal schermen tot nu toe. Klik op **Volgende**: eerst loopt het aanmelden, daarna het opzeggen. Let op wat elk scherm met je gevoel doet.",
+    "slug": "opzeggen-moeilijk-maken",
+    "titel": "Opzeggen moeilijk maken",
+    "intro": "Je meldt je in een paar tikken aan voor een abonnement. Opzeggen zou ook makkelijk moeten zijn. Maar sommige apps maken het opzeggen met opzet lang en lastig, zodat je blijft. Sportvos (verzonnen) is een app voor trainingen. Links zie je hoe je je aanmeldt, rechts hoe je opzegt. Boven elk scherm staat het aantal schermen tot nu toe. Klik op **Volgende**: eerst loopt het aanmelden, daarna het opzeggen. Let op wat elk scherm met je doet.",
+    "begrippen": [
+      {
+        "term": "Abonnement",
+        "uitleg": "Een afspraak waarbij je elke maand betaalt voor een dienst, tot je opzegt."
+      },
+      {
+        "term": "Reeks",
+        "uitleg": "Het aantal dagen achter elkaar dat je iets hebt gedaan. Raak je de reeks kwijt, dan begin je weer bij nul."
+      }
+    ],
+    "onderschriften": [
+      "Links zie je het aanmelden, rechts het opzeggen. De tellers staan op 0 schermen. Je gaat per scherm tellen.",
+      "Aanmelden, scherm 1: Sportvos, Train waar je wilt, met een knop Probeer 7 dagen gratis. De teller staat op 1.",
+      "Aanmelden, scherm 2: je vult je e-mailadres in en tikt Doorgaan. De teller staat op 2.",
+      "Aanmelden, scherm 3: Welkom, je bent lid. Drie schermen en je bent aangemeld.",
+      "Opzeggen, scherm 1: je profiel. Opzeggen zit in Instellingen, dus je moet daar eerst heen.",
+      "Opzeggen, scherm 2: Instellingen, met onder andere de knop Abonnement. Opzeggen zit nog steeds niet op dit scherm.",
+      "Opzeggen, scherm 3: Abonnement. De knop is Terug en opzeggen staat achter de kleine link Beheer lidmaatschap.",
+      "Opzeggen, scherm 4: Liever pauzeren? De grote knop is Pauzeer een maand, en Toch opzeggen is een kleine tekstlink. De app duwt je naar blijven.",
+      "Opzeggen, scherm 5: Je reeks van 42 dagen gaat weg. Je krijgt het gevoel dat je iets kwijtraakt. De grote knop is Blijven.",
+      "Opzeggen, scherm 6: Waarom ga je weg? Kiezen is verplicht, dus je moet iets invullen voor je verder mag.",
+      "Opzeggen, scherm 7: 50% korting, nu. De grote knop is Pak de korting, en Nee, opzeggen is klein.",
+      "Opzeggen, scherm 8: Bijna klaar. Je moet nog op een link in je e-mail klikken. Aanmelden kostte 3 schermen, opzeggen 8."
+    ],
     "opdrachten": [
-      { "vraag": "Hoeveel schermen kost aanmelden, en hoeveel opzeggen? Ga tot het eind.", "antwoord": "Aanmelden kost 3 schermen en opzeggen 8. Het ene is makkelijk, het andere is moeilijk gemaakt." },
-      { "vraag": "Kijk naar het scherm Liever pauzeren? (stap 7). Welke knop valt op en welke niet? Wat voelt de gebruiker?", "antwoord": "De grote knop is Pauzeer een maand. Toch opzeggen is een kleine tekstlink. De app duwt je naar blijven." },
-      { "vraag": "Stap 8: de app zegt dat je reeks van 42 dagen weggaat. Wat probeert het scherm met je gevoel te doen? Waar komt dit uit eerdere lessen?", "antwoord": "Je krijgt het gevoel dat je iets kwijtraakt. De reeks was de investering die je erin stopte, en die wordt nu tegen je gebruikt." },
-      { "vraag": "Welke twee schermen kosten je tijd zonder dat ze iets te maken hebben met opzeggen?", "antwoord": "Waarom ga je weg? (kiezen is verplicht) en 50% korting, nu. En aan het eind moet je nog op een link in je e-mail klikken." }
+      {
+        "vraag": "Hoeveel schermen kost aanmelden, en hoeveel opzeggen? Ga tot het eind.",
+        "antwoord": "Aanmelden kost 3 schermen en opzeggen 8. Het ene is makkelijk, het andere is moeilijk gemaakt."
+      },
+      {
+        "vraag": "Kijk naar het scherm Liever pauzeren? (stap 7). Welke knop valt op en welke niet? Wat voelt de gebruiker?",
+        "antwoord": "De grote knop is Pauzeer een maand. Toch opzeggen is een kleine tekstlink. De app duwt je naar blijven."
+      },
+      {
+        "vraag": "Stap 8: de app zegt dat je reeks van 42 dagen weggaat. Wat probeert het scherm met je gevoel te doen?",
+        "antwoord": "Je krijgt het gevoel dat je iets kwijtraakt. De reeks was iets wat je erin stopte, en dat wordt nu tegen je gebruikt."
+      },
+      {
+        "vraag": "Welke twee schermen kosten je tijd zonder dat ze iets te maken hebben met opzeggen?",
+        "antwoord": "Waarom ga je weg? (kiezen is verplicht) en 50% korting, nu. En aan het eind moet je nog op een link in je e-mail klikken."
+      }
     ],
     "kern": "Opzeggen mag niet veel moeilijker zijn dan aanmelden. Een app die het opzeggen moeilijk maakt, kiest de kant van de app en niet van jou."
   },
   {
     "component": "Hotelkaart",
-    "slug": "klopt-de-haast",
-    "titel": "Klopt de haast op deze pagina?",
-    "intro": "Een boekpagina van een verzonnen hotel op de site Reisbeer. Links zie je de pagina met Nog maar 1 kamer! en een klok. Rechts staan drie vragen die je jezelf kunt stellen. Ga met **Volgende** door de vragen. De vierde stap controleert of de haast echt is.",
+    "slug": "valse-haast",
+    "titel": "Valse haast",
+    "intro": "Op sommige sites staat een klok of de tekst Nog maar 1 kamer. Dat moet je haast geven. Soms klopt dat, soms is het verzonnen. Dit is de boekpagina van een verzonnen hotel op de site Reisbeer. Links zie je de pagina met Nog maar 1 kamer! en een klok. Rechts staan drie vragen die je jezelf kunt stellen. Ga met **Volgende** door de vragen. De vierde stap controleert of de haast echt is.",
     "opdrachten": [
-      { "vraag": "Kijk eerst naar de pagina. Wat voel je? Beantwoord dan de drie vragen met **Volgende**.", "antwoord": "Haast. De site wil dat je nu boekt, jij wilt rustig vergelijken, en het ontwerp werkt je tegen met de klok, de kamer die bijna op is en de 14 mensen die meekijken." },
-      { "vraag": "Stap 4: hoe weet je of de haast klopt?", "antwoord": "Laad de pagina opnieuw. Staat de klok weer op 04:59, dan is de haast verzonnen. Het is dan geen aanbieding maar misleiding." },
-      { "vraag": "Waarom is stap 4 een extra controle die de eerste drie vragen niet geven?", "antwoord": "De drie vragen laten zien dat het ontwerp je een kant op duwt. Alleen de controle laat zien of dat duwen eerlijk is, of dat de druk niet klopt." }
+      {
+        "vraag": "Kijk eerst naar de pagina. Wat voel je? Beantwoord dan de drie vragen met **Volgende**.",
+        "antwoord": "Haast. De site wil dat je nu boekt, jij wilt rustig vergelijken, en het ontwerp werkt je tegen met de klok, de kamer die bijna op is en de 14 mensen die meekijken."
+      },
+      {
+        "vraag": "Stap 4: hoe weet je of de haast klopt?",
+        "antwoord": "Laad de pagina opnieuw. Staat de klok weer op 04:59, dan is de haast verzonnen. Het is dan geen aanbieding maar misleiding."
+      },
+      {
+        "vraag": "Waarom is stap 4 een extra controle die de eerste drie vragen niet geven?",
+        "antwoord": "De drie vragen laten zien dat het ontwerp je een kant op duwt. Alleen de controle laat zien of die druk eerlijk is of niet klopt."
+      }
     ],
     "kern": "Stel drie vragen: wat wil de site, wat wil ik, werkt het ontwerp mij tegen? Controleer dan of de druk echt klopt."
   },
   {
     "component": "Patronen",
-    "slug": "drie-soorten-misleidend-ontwerp",
-    "titel": "Drie soorten misleidend ontwerp",
-    "intro": "Misleidend ontwerp zie je in drie soorten: moeite, druk en verstopt. Bij elke soort hoort één voorbeeld uit een verzonnen app en het effect (doen, voelen of denken). Voorspel steeds het effect voordat je op **Volgende** klikt.",
+    "slug": "misleidend-ontwerp",
+    "titel": "Misleidend ontwerp",
+    "intro": "Misleidend ontwerp is ontwerp dat je een kant op duwt die goed is voor het bedrijf en niet voor jou. Je ziet het in drie soorten: moeite, druk en verstopt. Bij elke soort hoort één voorbeeld uit een verzonnen app en het effect op de gebruiker: wat die doet, voelt of denkt. Voorspel steeds het effect voordat je op **Volgende** klikt.",
+    "begrippen": [
+      {
+        "term": "Effect (doen, voelen, denken)",
+        "uitleg": "Wat een ontwerp met de gebruiker doet: wat hij doet, wat hij voelt of wat hij denkt."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Aanmelden kost 1 tik, opzeggen 8 schermen. Welk effect heeft dat op wat je doet?", "antwoord": "Moeite: je geeft op. Het hoofdeffect gaat over wat je doet." },
-      { "vraag": "Nog 1 kamer! Boek binnen 04:59. Wat doet dit met je, en bij welke soort hoort het?", "antwoord": "Druk: je voelt haast of schaamte. Het hoofdeffect gaat over wat je voelt." },
-      { "vraag": "Een vakje met Ja, stuur mij reclame staat al aangevinkt. Wat is het effect?", "antwoord": "Verstopt: je ziet het niet, dus het gaat om wat je denkt. Het staat er wel, maar je let er niet op." }
+      {
+        "vraag": "Aanmelden kost 1 tik, opzeggen 8 schermen. Welk effect heeft dat op wat je doet?",
+        "antwoord": "Moeite: je geeft op. Het hoofdeffect gaat over wat je doet."
+      },
+      {
+        "vraag": "Nog 1 kamer! Boek binnen 04:59. Wat doet dit met je, en bij welke soort hoort het?",
+        "antwoord": "Druk: je voelt haast of schaamte. Het hoofdeffect gaat over wat je voelt."
+      },
+      {
+        "vraag": "Een vakje met Ja, stuur mij reclame staat al aangevinkt. Wat is het effect?",
+        "antwoord": "Verstopt: je ziet het niet, dus het gaat om wat je denkt. Het staat er wel, maar je let er niet op."
+      }
     ],
     "kern": "Misleidend ontwerp werkt door moeite (doen), druk (voelen) of iets verstoppen (denken). Het is dezelfde indeling als denken, doen en voelen."
   }

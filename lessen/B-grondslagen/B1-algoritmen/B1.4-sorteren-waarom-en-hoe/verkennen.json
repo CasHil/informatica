@@ -2,9 +2,14 @@
   {
     "component": "SelectieSpoor",
     "dia": 6,
-    "slug": "sorteren-door-de-kleinste-te-zoeken",
-    "titel": "Sorteren door steeds de kleinste te zoeken",
-    "intro": "Zes kaarten liggen door elkaar. Links groeit het donkere deel: dat deel is klaar. Elke ronde zoekt de kleinste kaart in het deel dat nog niet klaar is, en wisselt die naar voren. Het geel gekleurde kaartje is de kleinste tot nu toe. Ga met **Volgende** door de stappen.",
+    "slug": "sorteren-door-selectie",
+    "titel": "Sorteren door selectie",
+    "intro": "Sorteren is dingen op volgorde zetten, hier van klein naar groot. Bij sorteren door selectie zoek je steeds de kleinste kaart van het deel dat nog niet klaar is en zet je die vooraan. Zes kaarten liggen door elkaar. Links groeit het donkere deel: dat is klaar. De gele kaart is de kleinste tot nu toe. Ga met **Volgende** door de stappen en lees onder de kaarten wat er gebeurt.",
+    "begrippen": [
+      { "term": "Plek", "uitleg": "Het nummer onder een kaart. De eerste plek is 0." },
+      { "term": "Wissel", "uitleg": "Twee kaarten ruilen van plek. Zo komt de kleinste kaart vooraan." },
+      { "term": "Vergelijking", "uitleg": "Kijken of de ene kaart kleiner is dan de andere. Hoe meer vergelijkingen, hoe meer werk." }
+    ],
     "stappenMax": 43,
     "instellingen": {
       "lijst": { "label": "De kaarten", "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 8).", "max": 8 },

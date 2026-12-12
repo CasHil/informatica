@@ -1,15 +1,50 @@
 [
   {
     "component": "Drievakken",
-    "slug": "kan-dat-drie-soorten-antwoord",
-    "titel": "Kan dat? Drie soorten antwoord",
-    "intro": "Bij elke situatie bovenaan kun je kiezen uit drie antwoorden: A (ja, in een paar seconden), B (ja, maar het duurt jaren) of C (nee, nooit voor elk geval). Kies eerst zelf. Klik daarna op **Volgende**: de situatie komt in het goede vak.",
+    "slug": "haalbaar-te-traag-of-onmogelijk",
+    "titel": "Haalbaar, te traag of onmogelijk",
+    "intro": "Bij een probleem vraag je: kan een computer dat oplossen? Er zijn drie soorten antwoord: A (ja, in een paar seconden), B (ja, in principe, maar het duurt jaren) of C (nee, voor sommige gevallen nooit). Bovenaan staat een situatie. Bedenk eerst zelf in welk vak ze hoort en klik dan op **Volgende**: de situatie komt in het goede vak en de volgende verschijnt.",
     "opdrachten": [
-      { "vraag": "Situatie 1: het hoogste getal zoeken in een lijst van 1 miljoen getallen. Kies A, B of C en klik daarna.", "antwoord": "A. Je kijkt elk getal één keer langs: 1 miljoen stappen, in een fractie van een seconde." },
-      { "vraag": "Situatie 2 en 5: de beste rondreis langs 25 steden en de beste rugzak met 60 voorwerpen. Kies en klik.", "antwoord": "Beide B. Het kan, door alles te proberen, maar het aantal mogelijkheden is zo groot dat het jaren duurt." },
-      { "vraag": "Situatie 3: van elk programma zeggen of het ooit stopt. Wat is het antwoord en hoe weet je dat?", "antwoord": "C. Dat is het stopprobleem: er bestaat bewezen geen programma dat dit voor elk programma kan." },
-      { "vraag": "Situatie 4: twee gelijke scores zoeken in 100 000 scores door alle paren te vergelijken. Past dit bij A of B?", "antwoord": "A. Het aantal paren is ongeveer 5 miljard, en dat is in een paar seconden te doen. Dit groeit kwadratisch: polynomiaal." }
+      {
+        "vraag": "Situatie 1: het hoogste getal zoeken in een lijst van 1 miljoen getallen. Kies A, B of C en klik daarna.",
+        "antwoord": "A. Je kijkt elk getal één keer langs: 1 miljoen stappen, in een fractie van een seconde."
+      },
+      {
+        "vraag": "Situatie 2 en 5: de beste rondreis langs 25 steden en de beste rugzak met 60 voorwerpen. Kies en klik.",
+        "antwoord": "Beide B. Het kan, door alles te proberen, maar het aantal mogelijkheden is zo groot dat het jaren duurt."
+      },
+      {
+        "vraag": "Situatie 3: van elk programma zeggen of het ooit stopt. Wat is het antwoord en hoe weet je dat?",
+        "antwoord": "C. Dat is het stopprobleem: er bestaat bewezen geen programma dat dit voor elk programma kan."
+      },
+      {
+        "vraag": "Situatie 4: twee gelijke scores zoeken in 100 000 scores door alle paren te vergelijken. Past dit bij A of B?",
+        "antwoord": "A. Het aantal paren is ongeveer 5 miljard, en dat is in een paar seconden te doen. Dit groeit kwadratisch: polynomiaal."
+      }
     ],
-    "kern": "Een probleem kan snel op te lossen zijn (A), in principe op te lossen maar te traag (B), of voor elk geval onoplosbaar (C)."
+    "kern": "Een probleem kan snel op te lossen zijn (A), in principe op te lossen maar te traag (B), of voor elk geval onoplosbaar (C).",
+    "begrippen": [
+      {
+        "term": "Rondreisprobleem",
+        "uitleg": "De kortste route zoeken langs een aantal steden en weer terug. De enige zekere methode is alle routes proberen."
+      },
+      {
+        "term": "Rugzakprobleem",
+        "uitleg": "Kiezen welke voorwerpen je meeneemt, zodat de rugzak zoveel mogelijk oplevert zonder te zwaar te worden. De enige zekere methode is alle combinaties proberen."
+      },
+      {
+        "term": "Stopprobleem",
+        "uitleg": "Van een programma zeggen of het ooit stopt of eeuwig doorgaat. Bewezen: er bestaat geen programma dat dit voor elk programma kan."
+      }
+    ],
+    "onderschriften": [
+      "Situatie 1 staat bovenaan: het hoogste getal zoeken in een lijst van 1 miljoen getallen. In welk vak hoort dit? Kies eerst zelf.",
+      "Situatie 1 staat in A: je kijkt elk getal één keer langs, dus 1 miljoen stappen, en dat is in een fractie van een seconde klaar. Nu situatie 2: de beste rondreis langs 25 steden.",
+      "Situatie 2 staat in B: alle rondreizen proberen kan wel, maar het aantal routes is zo groot dat het jaren duurt. Nu situatie 3: van elk programma zeggen of het ooit stopt.",
+      "Situatie 3 staat in C: dat is het stopprobleem, en er is bewezen dat geen programma dit voor elk geval kan. Nu situatie 4: twee gelijke scores zoeken door alle paren te vergelijken.",
+      "Situatie 4 staat in A: bij 100 000 scores zijn er ongeveer 5 miljard paren, en dat doet een computer snel. Nu situatie 5: de beste rugzak met 60 voorwerpen.",
+      "Situatie 5 staat in B: het kan door alle combinaties te proberen, maar er zijn er 2 tot de macht 60, dat is ruim een triljoen (een 1 met 18 nullen), dus het duurt jaren. Alle vijf zijn ingedeeld."
+    ],
+    "stappen": 5
   }
 ]

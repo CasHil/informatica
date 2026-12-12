@@ -2,13 +2,28 @@
   {
     "component": "GevolgenKeten",
     "slug": "keten-van-gevolgen",
-    "titel": "Een keten van gevolgen",
+    "titel": "Keten van gevolgen",
     "stappenMax": 5,
-    "intro": "Links staat een techniek, in het midden de eerste gevolgen en rechts de vervolggevolgen. Met **Volgende** komt er steeds één gevolg bij. Je ziet hoe één verandering een keten van gevolgen geeft.",
+    "begrippen": [
+      {
+        "term": "Gevolg",
+        "uitleg": "Wat er verandert door een techniek. Het eerste gevolg heeft vaak zelf weer gevolgen: de vervolggevolgen."
+      }
+    ],
+    "intro": "Een nieuwe techniek verandert meer dan je in eerste instantie denkt, want elk gevolg heeft zelf weer gevolgen. Wie iets wil voorspellen, tekent daarom een keten. Links staat een techniek (hier de auto die betaalbaar wordt voor gezinnen), in het midden de eerste gevolgen en rechts de vervolggevolgen. Met **Volgende** komt er steeds één gevolg bij.",
+    "stappen": 5,
+    "onderschriften": [
+      "Links staat de techniek: de auto wordt betaalbaar voor gezinnen. De gevolgen komen met elke klik.",
+      "Eerste gevolg: mensen kunnen verder van hun werk wonen, want met een auto kom je er ook van verder weg.",
+      "Een tweede eerste gevolg: winkels hoeven niet meer in het centrum te staan, want klanten komen met de auto.",
+      "Vervolggevolg: nieuwe woonwijken buiten de stad. Dat komt doordat mensen verder van hun werk willen wonen.",
+      "Ook een vervolggevolg: elke ochtend en avond files, want veel mensen rijden tegelijk dezelfde kant op.",
+      "Vervolggevolg van de winkels: grote winkels langs de snelweg, want daar komen de klanten met de auto langs."
+    ],
     "instellingen": {
       "set": {
         "label": "Welke techniek",
-        "uitleg": "Kies de auto of de buschauffeurloze bus.",
+        "uitleg": "Kies de auto of de bus zonder chauffeur.",
         "opties": [
           "auto",
           "bus"
@@ -34,9 +49,27 @@
   {
     "component": "GevolgenKeten",
     "dia": 10,
-    "slug": "hoe-zeker-is-elk-gevolg",
-    "titel": "Hoe zeker is elk gevolg?",
-    "intro": "Hier staan alle gevolgen van bussen zonder chauffeur al in beeld. Met **Volgende** zie je bij elk gevolg hoe zeker het is, en welke aanname daarbij hoort.",
+    "slug": "zekerheid-van-een-voorspelling",
+    "titel": "Zekerheid van een voorspelling",
+    "begrippen": [
+      {
+        "term": "Aanname",
+        "uitleg": "Iets wat je veronderstelt dat waar is, zodat je voorspelling klopt. Is de aanname onwaar, dan komt het gevolg niet uit."
+      },
+      {
+        "term": "Zeker, waarschijnlijk, mogelijk",
+        "uitleg": "Hoe groot de kans is dat een gevolg uitkomt: zeker is bijna niet anders, waarschijnlijk betekent dat het meestal zo gaat, mogelijk betekent dat het kan maar ook niet hoeft."
+      }
+    ],
+    "intro": "Een voorspelling is nooit helemaal zeker. Bij elk gevolg hoort hoe zeker het is, en welke aanname daarvoor waar moet zijn. Hier staan de gevolgen van bussen die zonder chauffeur rijden. Met **Volgende** zie je bij elk gevolg hoe zeker het is, en welke aanname daarbij hoort.",
+    "stappen": 4,
+    "onderschriften": [
+      "Bussen die zonder chauffeur rijden en vier gevolgen. Nog is niet te zien hoe zeker elk gevolg is.",
+      "Een buskilometer wordt goedkoper: zeker, als er echt niemand achter het stuur zit.",
+      "Er zijn minder buschauffeurs nodig: waarschijnlijk, als bussen zonder chauffeur gewoon worden.",
+      "Dorpen krijgen vaker een bus: mogelijk, als de gemeente het geld aan meer ritten uitgeeft.",
+      "Nieuw werk, meekijken op afstand: mogelijk, als de regels eisen dat iemand meekijkt."
+    ],
     "opdrachten": [
       {
         "vraag": "Welk gevolg is zeker, en welke aanname hoort daarbij?",

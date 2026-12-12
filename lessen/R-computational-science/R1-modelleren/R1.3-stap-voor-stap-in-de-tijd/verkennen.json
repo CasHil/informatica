@@ -1,9 +1,19 @@
 [
   {
     "component": "StapGrootte",
-    "slug": "hoe-groot-is-de-tijdstap",
-    "titel": "Hoe groot is de tijdstap?",
-    "intro": "Een bal valt 1 seconde. De simulatie rekent in stappen. Kies hoeveel stappen je in 1 seconde zet. De punten laten zien waar de bal na elke stap is, de lichte lijn is het echte antwoord: 4,9 meter.",
+    "slug": "de-tijdstap",
+    "titel": "De tijdstap",
+    "intro": "Een computer kan een bewegende bal niet in één keer volgen. Hij rekent in kleine stukjes tijd, **tijdstappen**, en bepaalt bij elke stap waar de bal nu is. Hier valt een bal 1 seconde lang. In het echt valt hij dan 4,9 meter (de gele lijn). Kies met de knoppen in hoeveel stappen de computer die seconde rekent, en kijk hoe dicht het antwoord bij 4,9 komt.",
+    "begrippen": [
+      {
+        "term": "Tijdstap",
+        "uitleg": "Een klein stukje tijd waarin de computer één keer rekent. Bij 2 stappen in 1 seconde is de tijdstap een halve seconde."
+      },
+      {
+        "term": "Snelheid van een vallende bal",
+        "uitleg": "Een bal begint met snelheid 0 en valt elke seconde 9,8 meter per seconde sneller. In een stap rekent de computer met de snelheid van het begin van die stap."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoe ver is de bal gevallen als je maar 1 stap neemt? Klik daarna op 1.",
@@ -27,8 +37,18 @@
   {
     "component": "CodeSpoor",
     "slug": "een-stap-in-python",
-    "titel": "Eén stap van de bal in Python",
-    "intro": "Het programma laat een bal 1 seconde vallen in 2 stappen. Rechts zie je de twee getallen die veranderen: de plaats en de snelheid. Ga met **Volgende** door het programma.",
+    "titel": "Een tijdstap in Python",
+    "intro": "Dit programma laat een bal 1 seconde vallen, in 2 tijdstappen van een halve seconde. Rechts staan de getallen die de computer onthoudt, vooral de **plaats** (hoeveel meter de bal is gevallen) en de **snelheid** (in meter per seconde). De regels in de lus worden twee keer uitgevoerd, één keer per stap. Klik op **Volgende**: de computer voert één regel uit, en een zin vertelt wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "Lus (`for`)",
+        "uitleg": "Een stukje programma dat een vast aantal keer opnieuw wordt uitgevoerd. Hier is dat één keer per tijdstap."
+      },
+      {
+        "term": "Snelheid",
+        "uitleg": "Het aantal meter dat de bal per seconde aflegt. Een vallende bal wordt elke seconde 9,8 meter per seconde sneller."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar regel 7 en 8 in de eerste ronde. Welke snelheid gebruikt de plaats, de oude of de nieuwe?",

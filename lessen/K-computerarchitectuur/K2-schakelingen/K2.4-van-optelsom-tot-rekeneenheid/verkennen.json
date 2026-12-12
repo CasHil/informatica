@@ -2,50 +2,219 @@
   {
     "component": "Optelketen",
     "dia": 7,
-    "slug": "optelketen-met-overdracht",
-    "titel": "Vier bits optellen: de overdracht loopt mee",
-    "intro": "Vier volledige optellers achter elkaar tellen twee getallen van vier bits op, A en B. Je begint rechts. Met **Volgende** maak je steeds één kolom af: de som komt onderaan en de overdracht gaat als lampje naar de kolom links ervan. Je kunt zelf andere getallen kiezen.",
+    "slug": "vier-bits-optellen",
+    "titel": "Vier bits optellen",
+    "intro": "Getallen van meerdere bits tel je op kolom voor kolom, van rechts naar links, net als op papier. De overdracht van elke kolom gaat naar de kolom links ernaast. Een chip doet dat met een rij optellers achter elkaar. Hier zie je er vier, voor twee getallen van vier bits, **A** en **B**. Klik op **Volgende**: elke klik maakt één kolom af, te beginnen rechts. Onder het plaatje staat wat er in die kolom gebeurt. Met **Probeer zelf** kies je andere getallen.",
     "stappenMax": 5,
     "instellingen": {
-      "a": { "label": "Getal A (vier bits)", "uitleg": "Kies een getal van vier bits.", "opties": ["0000", "0001", "0010", "0011", "0100", "0101", "0110", "0111", "1000", "1001", "1010", "1011", "1100", "1101", "1110", "1111"] },
-      "b": { "label": "Getal B (vier bits)", "uitleg": "Kies een getal van vier bits.", "opties": ["0000", "0001", "0010", "0011", "0100", "0101", "0110", "0111", "1000", "1001", "1010", "1011", "1100", "1101", "1110", "1111"] }
+      "a": {
+        "label": "Getal A (vier bits)",
+        "uitleg": "Kies een getal van vier bits.",
+        "opties": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "b": {
+        "label": "Getal B (vier bits)",
+        "uitleg": "Kies een getal van vier bits.",
+        "opties": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      }
     },
     "opdrachten": [
-      { "vraag": "Loop het voorbeeld door (0110 + 0111, dus 6 + 7). Waarom moet de rechterkolom als eerste klaar zijn?", "antwoord": "De overdracht van de rechterkolom is een ingang van de kolom ernaast. Kolom 1 (rechts) geeft som 1 en overdracht 0. Kolom 2 geeft som 0 met overdracht 1, en kolom 3 krijgt die overdracht erbij. De uitkomst is `1101` (13)." },
-      { "vraag": "Kies A = 0001 en B = 1111. Wat is de uitkomst, en wat gebeurt er met de overdracht uit de laatste kolom?", "antwoord": "De uitkomst is `0000`, want 1 + 15 = 16 past niet in vier bits. De overdracht uit de laatste kolom is 1 en de tekst meldt overloop." },
-      { "vraag": "Kies twee getallen waarbij geen enkele overdracht 1 wordt, bijvoorbeeld 0001 en 0010. Wat valt je op?", "antwoord": "Alle overdrachtslampjes blijven 0, en de som is gewoon kolom voor kolom A + B: `0011`. Een overdracht ontstaat alleen als in een kolom minstens twee enen samenkomen." }
+      {
+        "vraag": "Voorspel de som van 0110 (6) en 0111 (7). Klik daarna door tot de uitkomst.",
+        "antwoord": "1101, dat is 13. De overdracht loopt mee: kolom 2 geeft overdracht 1 aan kolom 3 en kolom 3 geeft overdracht 1 aan kolom 4."
+      },
+      {
+        "vraag": "Kies bij **Probeer zelf** A = 1111 en B = 0001. Wat is de uitkomst en wat valt je op?",
+        "antwoord": "0000: elke kolom geeft overdracht 1 aan de volgende. Uit de laatste kolom komt een overdracht die niet meer past: overloop. Het goede antwoord is 16, dat past niet in vier bits."
+      },
+      {
+        "vraag": "Kies A = 0101 en B = 0000. Welke overdrachten zie je?",
+        "antwoord": "Geen enkele: alle overdrachten zijn 0 en de uitkomst is 0101. Optellen met 0 laat het getal gelijk."
+      },
+      {
+        "vraag": "Hoeveel volledige optellers heb je nodig voor getallen van 8 bits?",
+        "antwoord": "Acht, één per kolom."
+      }
     ],
-    "kern": "Een optelling van vier bits is vier volledige optellers achter elkaar. De overdracht loopt van kolom naar kolom, en past de uitkomst niet in vier bits, dan is er overloop."
+    "kern": "Bij het optellen van getallen met meer bits loopt de overdracht van kolom naar kolom mee. Dat maakt een rij volledige optellers.",
+    "begrippen": [
+      {
+        "term": "Overdracht",
+        "uitleg": "Optellen in binair gaat kolom voor kolom, net als op papier. Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op en gaat de 1 als overdracht naar de kolom links ernaast."
+      },
+      {
+        "term": "Volledige opteller",
+        "uitleg": "Een schakeling die twee bits en een overdracht van rechts optelt. Je krijgt een som en een overdracht naar links. Hier is er per kolom één, in het plaatje de blokken met een +."
+      },
+      {
+        "term": "Overloop",
+        "uitleg": "Een uitkomst die niet meer in vier bits past, omdat de overdracht links uit de laatste kolom komt. Je houdt dan een fout antwoord over."
+      }
+    ]
   },
   {
     "component": "Optelketen",
     "dia": 11,
     "slug": "aftrekken-met-optellers",
-    "titel": "Aftrekken met dezelfde optellers",
-    "intro": "Je trekt B van A af met precies dezelfde vier optellers. Eerst draait de schakeling elk bit van B om en zet de overdracht van de eerste kolom op 1. Daarna wordt er gewoon opgeteld. Klik op **Volgende** om het te zien, en kies zelf andere getallen.",
+    "titel": "Aftrekken met optellers",
+    "intro": "Een chip heeft geen aparte schakeling om af te trekken: hij gebruikt dezelfde optellers. Een aftrekking A min B doe je zo: draai alle bits van B om (van 0 wordt 1 en van 1 wordt 0) en tel dat op bij A, met 1 als overdracht in de eerste kolom. De vijfde bit die links uit komt valt weg. Klik op **Volgende**: eerst wordt B omgedraaid, daarna maakt elke klik één kolom af. Onder het plaatje staat wat er gebeurt. Met **Probeer zelf** kies je andere getallen.",
     "stappenMax": 5,
     "instellingen": {
-      "a": { "label": "Getal A (het getal waar je van aftrekt)", "uitleg": "Kies een getal van vier bits.", "opties": ["0000", "0001", "0010", "0011", "0100", "0101", "0110", "0111", "1000", "1001", "1010", "1011", "1100", "1101", "1110", "1111"] },
-      "b": { "label": "Getal B (wat je aftrekt)", "uitleg": "Kies een getal van vier bits.", "opties": ["0000", "0001", "0010", "0011", "0100", "0101", "0110", "0111", "1000", "1001", "1010", "1011", "1100", "1101", "1110", "1111"] }
+      "a": {
+        "label": "Getal A (het getal waar je van aftrekt)",
+        "uitleg": "Kies een getal van vier bits.",
+        "opties": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      "b": {
+        "label": "Getal B (wat je aftrekt)",
+        "uitleg": "Kies een getal van vier bits.",
+        "opties": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      }
     },
     "opdrachten": [
-      { "vraag": "Het voorbeeld is 0110 min 0011 (6 min 3). Wat is B omgedraaid, en wat is de uitkomst?", "antwoord": "B omgedraaid is `1100`. Met de overdracht 1 in de eerste kolom komt er `0011` uit, en dat is 3. De overdracht uit de laatste kolom valt weg." },
-      { "vraag": "Kies A = 0101 en B = 0101 (5 min 5). Wat komt er uit?", "antwoord": "`0000`. B omgedraaid is `1010`. Met de extra 1 krijg je een uitkomst van nul, met een overdracht die wegvalt." },
-      { "vraag": "Kies A = 0011 en B = 0110 (3 min 6). Er komt `1101` uit. Hoe past dat bij wat je weet over -3?", "antwoord": "Dat klopt: 3 − 6 = −3, en `1101` is hoe deze schakeling −3 opschrijft (hetzelfde als bij 5 − 3 op de slide: omdraaien en 1 erbij). Nu valt er geen overdracht weg." }
+      {
+        "vraag": "Voorspel 6 min 3 (0110 min 0011). Wat wordt B na het omdraaien?",
+        "antwoord": "1100. Elk bit is omgekeerd. De overdracht in de eerste kolom is 1."
+      },
+      {
+        "vraag": "Wat is het eindresultaat, en wat gebeurt er met de overdracht uit de laatste kolom?",
+        "antwoord": "0011, dat is 3. De overdracht uit de laatste kolom is 1 en valt weg, want de vijfde bit past niet in vier bits."
+      },
+      {
+        "vraag": "Kies bij **Probeer zelf** A = 0101 en B = 0101. Wat komt eruit?",
+        "antwoord": "0000. Een getal min zichzelf is 0."
+      },
+      {
+        "vraag": "Waarom werkt omdraaien plus 1? Probeer het met vier bits: B omgedraaid is 15 - B.",
+        "antwoord": "A + (15 - B) + 1 = A - B + 16. Het getal 16 is de vijfde bit en die valt weg. Wat overblijft is A - B."
+      }
     ],
-    "kern": "Aftrekken is optellen: draai de bits van B om en tel er 1 bij op, via de overdracht in de eerste kolom. Zo heb je geen aparte schakeling voor aftrekken nodig."
+    "kern": "Aftrekken is optellen met een omgedraaide B en een extra 1. Zo kan één schakeling optellen én aftrekken.",
+    "begrippen": [
+      {
+        "term": "Overdracht",
+        "uitleg": "Optellen in binair gaat kolom voor kolom, net als op papier. Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op en gaat de 1 als overdracht naar de kolom links ernaast."
+      },
+      {
+        "term": "Omdraaien",
+        "uitleg": "Van elk bit van een getal het omgekeerde nemen: 0 wordt 1 en 1 wordt 0. Dat doet een XOR-poort met 1. Een XOR met 0 laat het bit zoals het is."
+      },
+      {
+        "term": "Overloop",
+        "uitleg": "De overdracht links uit de laatste kolom. Bij optellen betekent dat een fout antwoord. Bij aftrekken laat je hem gewoon vallen."
+      }
+    ]
   },
   {
     "component": "Rekeneenheid",
     "dia": 13,
-    "slug": "rekeneenheid-vier-uitkomsten",
-    "titel": "De rekeneenheid kiest een uitkomst",
-    "intro": "De rekeneenheid rekent altijd alle vier de uitkomsten uit: **TEL**, **AFTREK**, **AND** en **OR**. De opdrachtcode (twee bits) kiest welke naar buiten gaat. De gekozen rij is omlijnd. Daaronder staat de **nul-vlag**. Klik op **Volgende** om A, B en de code te veranderen.",
+    "slug": "rekeneenheid",
+    "titel": "De rekeneenheid",
+    "intro": "De rekeneenheid van een processor kan meerdere dingen: optellen, aftrekken, en bewerkingen op de afzonderlijke bits. Hij rekent alle uitkomsten tegelijk uit. Een **opdrachtcode** van twee bits kiest daarna welke uitkomst naar buiten gaat. Hier zie je getallen **A** en **B** van vier bits, de vier uitkomsten en onderaan de gekozen opdracht. Klik op **Volgende** en kijk welke rij wordt gekozen. Onder het plaatje staat wat er gebeurt.",
     "opdrachten": [
-      { "vraag": "Met A = 0101 en B = 0011 loop je de vier opdrachtcodes langs (00, 01, 10 en 11). Wat verandert er in de vier rijen?", "antwoord": "Er verandert niets aan de uitkomsten (1000, 0010, 0001 en 0111): alle vier staan er steeds. Alleen de omlijnde rij, de uitvoer, wisselt." },
-      { "vraag": "Voorspel eerst: bij A = 0110, B = 0110 en AFTREK, wat is de uitkomst en de nul-vlag? Klik tot daar.", "antwoord": "Uitkomst `0000` en de nul-vlag is 1. De nul-vlag is 1 als de gekozen uitkomst 0000 is." },
-      { "vraag": "Bij de laatste stap is A nog steeds 0110 en B 0110, maar de code is TEL. Wat zijn de uitkomst en de nul-vlag?", "antwoord": "`1100` (12) en nul-vlag 0. Dezelfde invoer, andere opdrachtcode, andere uitvoer: de code kiest, de eenheid rekent altijd alles uit." }
+      {
+        "vraag": "Voorspel bij A = 0101 en B = 0011: welke opdrachtcode geeft de uitkomst 0111? Klik daarna door.",
+        "antwoord": "Code 11 (OR). De andere codes geven 1000, 0010 en 0001."
+      },
+      {
+        "vraag": "Waarom rekent de rekeneenheid alle vier de uitkomsten uit, terwijl er maar één naar buiten gaat?",
+        "antwoord": "De schakelingen voor optellen, aftrekken, AND en OR zitten er alle vier in en werken altijd. De opdrachtcode kiest alleen welke uitkomst de rekeneenheid verlaat."
+      },
+      {
+        "vraag": "Wanneer gaat de nul-vlag aan? Wat kun je daarmee doen?",
+        "antwoord": "Als de gekozen uitkomst 0000 is. Trek je twee getallen van elkaar af en gaat de vlag aan, dan zijn ze gelijk. Zo kan een processor getallen vergelijken."
+      }
     ],
-    "kern": "Een rekeneenheid rekent steeds alle uitkomsten uit. De opdrachtcode kiest welke naar buiten gaat, en de nul-vlag meldt of die uitkomst nul is."
+    "kern": "De rekeneenheid rekent alles tegelijk uit en de opdrachtcode kiest één uitkomst. De nul-vlag laat zien of die uitkomst nul is.",
+    "begrippen": [
+      {
+        "term": "Rekeneenheid",
+        "uitleg": "Het deel van de processor dat rekent. Het krijgt twee getallen (A en B) en een opdrachtcode, en geeft één uitkomst."
+      },
+      {
+        "term": "TEL, AFTREK, AND en OR",
+        "uitleg": "TEL telt A en B op. AFTREK trekt B van A af. AND en OR nemen elke plek apart: een plek is 1 als beide bits 1 zijn (AND) of als minstens één bit 1 is (OR)."
+      },
+      {
+        "term": "Nul-vlag",
+        "uitleg": "Een lampje dat aangaat (1) als de gekozen uitkomst 0000 is. Zo ziet een processor of een uitkomst nul was, bijvoorbeeld om twee getallen te vergelijken."
+      }
+    ],
+    "onderschriften": [
+      "A is 0101 (5) en B is 0011 (3). De rekeneenheid heeft alle vier de uitkomsten al uitgerekend. Opdrachtcode 00 kiest TEL: 5 + 3 = 1000 (8).",
+      "Opdrachtcode 01 kiest AFTREK: 5 - 3 = 0010 (2). De andere drie uitkomsten staan er nog, maar gaan niet naar buiten.",
+      "Code 10 kiest AND: elke plek apart. Alleen helemaal rechts hebben A en B allebei een 1, dus de uitkomst is 0001.",
+      "Code 11 kiest OR: een plek is 1 als minstens één van de twee 1 is. 0101 OR 0011 is 0111 (7).",
+      "Nu zijn A en B allebei 0110 (6), met code 01 (AFTREK). 6 - 6 = 0000. De uitkomst is nul, dus de nul-vlag gaat aan.",
+      "Dezelfde getallen, nu met code 00 (TEL): 6 + 6 = 1100 (12). Dat is niet nul, dus de nul-vlag gaat weer uit."
+    ]
   }
 ]

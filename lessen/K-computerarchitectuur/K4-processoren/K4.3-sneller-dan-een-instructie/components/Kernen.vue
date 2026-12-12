@@ -41,7 +41,7 @@ const nu = (t: string) => (k.value >= 3 && keten.includes(t) ? 'is-keten' : '')
         </div>
       </template>
     </div>
-    <p class="kn-tekst">{{ k >= 3 ? 'A, C, E volgen op elkaar: minder dan 3 vakken kan nooit.' : k >= 2 ? 'A en B tegelijk, daarna C en D tegelijk.' : k >= 1 ? 'Eén kern doet ze achter elkaar.' : '' }}</p>
+    <p class="kn-tekst">{{ k >= 3 ? 'A, C en E hangen aan elkaar: C heeft A nodig en E heeft C nodig. Minder dan 3 vakken kan nooit, ook niet met honderd kernen.' : k >= 2 ? 'Twee kernen: A en B tegelijk, daarna C en D tegelijk, daarna E. Samen 3 vakken.' : k >= 1 ? 'Eén kern doet de taken achter elkaar: A, B, C, D en E. Dat zijn 5 vakken.' : 'Vijf taken. C heeft de uitkomsten van A en B nodig, E heeft die van C en D nodig.' }}</p>
   </div>
 </template>
 

@@ -1,9 +1,15 @@
 [
   {
     "component": "Overschrijven",
-    "slug": "drie-keer-opslaan-in-een-bestand",
-    "titel": "Wat blijft er over na drie keer opslaan?",
-    "intro": "Sam, Lotte en Daan beginnen met dezelfde versie van één bestand. Elk past één functie aan op de eigen computer. Daarna slaan ze na elkaar op in dezelfde map. Ga met **Volgende** door de drie momenten van opslaan en kijk steeds naar het bestand rechts.",
+    "slug": "samen-een-bestand-bewerken",
+    "titel": "Samen een bestand bewerken",
+    "begrippen": [
+      {
+        "term": "Functie",
+        "uitleg": "Een los stukje programma met een eigen naam, zoals `voeg_toe`. Een bestand met code kan meerdere functies bevatten."
+      }
+    ],
+    "intro": "Wat gebeurt er als drie mensen tegelijk aan hetzelfde programmabestand werken? Hier beginnen Sam, Lotte en Daan alle drie met dezelfde versie van een bestand met drie functies. Elk past één functie aan op de eigen computer. Daarna slaan ze na elkaar op in dezelfde map. Links zie je de kopieën van de drie, rechts het gedeelde bestand. Ga met **Volgende** door de drie momenten van opslaan en kijk steeds naar het bestand rechts.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat staat er in het bestand nadat Sam heeft opgeslagen? Klik daarna op **Volgende**.",
@@ -19,17 +25,27 @@
       },
       {
         "vraag": "Wat kun je afspreken zodat dit niet gebeurt?",
-        "antwoord": "Bijvoorbeeld om de beurt werken, of ieder een eigen bestand. Op de volgende pagina zie je wat versiebeheer hiermee doet."
+        "antwoord": "Bijvoorbeeld om de beurt werken, of ieder een eigen bestand. Een betere oplossing is versiebeheer: het houdt elke versie bij en voegt wijzigingen samen."
       }
     ],
     "kern": "Een gedeeld bestand is steeds de kopie van wie het laatst opsloeg. Het werk van de anderen verdwijnt zonder dat iemand het merkt."
   },
   {
     "component": "Geschiedenis",
-    "slug": "versies-vastleggen-en-terugdraaien",
-    "titel": "Versies vastleggen en terugdraaien",
+    "slug": "versiebeheer",
+    "titel": "Versiebeheer",
     "stappen": 6,
-    "intro": "Links staat het bestand `punten.py` met wat het programma uitvoert. Rechts staat de **Geschiedenis**: elke versie die je vastlegt, met een boodschap. Een vastgelegde versie heet een commit. Ga met **Volgende** door de zes stappen.",
+    "begrippen": [
+      {
+        "term": "Commit",
+        "uitleg": "Een versie van je bestanden die je vastlegt, met een korte boodschap die zegt wat er in die versie anders of nieuw is."
+      },
+      {
+        "term": "Uitvoer",
+        "uitleg": "Wat het programma op het scherm laat zien als je het draait. In het zwarte vak onder de code."
+      }
+    ],
+    "intro": "Bij programmeren verander je je code voortdurend, en soms maak je iets kapot. Met **versiebeheer** leg je elke werkende versie vast, zodat je kunt terugkijken en terugdraaien. Links staat het bestand `punten.py` met de uitvoer van het programma. Rechts staat de **Geschiedenis**: elke vastgelegde versie (commit) met een boodschap. Ga met **Volgende** door de zes stappen en lees onderaan wat er gebeurt.",
     "opdrachten": [
       {
         "vraag": "Kijk naar stap 1 en stap 3. Waarom staat er na het vastleggen een boodschap bij de versie?",

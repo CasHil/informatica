@@ -1,41 +1,137 @@
 [
   {
     "component": "BackupRamp",
-    "slug": "vier-back-upopzetten-tegen-vijf-rampen",
-    "titel": "Welke back-upopzet overleeft welke ramp?",
-    "intro": "Studio Lente heeft foto's en vier manieren om er een back-up van te maken. Rechts staan vijf rampen. Ga met **Volgende** een ramp tegelijk door en kijk bij elke opzet of de foto's blijven of weg zijn. Onderaan komt het totaal.",
+    "slug": "back-up-tegen-rampen",
+    "titel": "Back-ups en rampen",
+    "intro": "Een goede back-up staat op een andere plek en kan niet door dezelfde ramp worden geraakt. Hier zie je vier opzetten (manieren) waarop een verzonnen fotostudio de foto's bewaart. Rechts komen vijf rampen. Met elke klik op **Volgende** komt er een ramp bij, en per opzet zie je of de foto's blijven of weg zijn. Onderaan staat het totaal. Voorspel eerst, klik dan.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: overleeft opzet 3 (een cloudmap die alles automatisch bijwerkt) alle rampen? Klik door tot het einde.", "antwoord": "Nee, 3 van de 5. Als een map gewist wordt of ransomware alles versleutelt, werkt de cloud dat netjes bij: de foto's zijn ook daar weg of versleuteld." },
-      { "vraag": "Opzet 2 heeft elke vrijdag een kopie erbij op een schijf in de laptoptas. Welke rampen overleeft die, en welke niet?", "antwoord": "Hij overleeft het uitvallen van de opslag en een map die je pas na een week mist (er staat nog een oudere kopie). Maar de tas met laptop wordt samen met de schijf gestolen, ransomware raakt de aangesloten schijf en bij brand is alles weg. Totaal 2 van de 5." },
-      { "vraag": "Opzet 4 overleeft alles. Wat is er anders dan bij opzet 2?", "antwoord": "De kopie ligt op een andere plek (thuis, en een schijf bij familie), is alleen tijdens het kopiëren aangesloten en er blijven oudere kopieën. Dan raakt een enkele ramp niet alle kopieën." },
-      { "vraag": "Wat is opzet 1 waard?", "antwoord": "Niets: 0 van de 5. Alleen op de laptop betekent bij elke ramp dat de foto's weg zijn." }
+      {
+        "vraag": "Voorspel eerst: overleeft opzet 3 (een cloudmap die alles automatisch bijwerkt) alle rampen? Klik door tot het einde.",
+        "antwoord": "Nee, 3 van de 5. Als een map gewist wordt of ransomware alles versleutelt, werkt de cloud dat netjes bij: de foto's zijn ook daar weg of versleuteld."
+      },
+      {
+        "vraag": "Opzet 2 heeft elke vrijdag een kopie erbij op een schijf in de laptoptas. Welke rampen overleeft die, en welke niet?",
+        "antwoord": "Hij overleeft het uitvallen van de opslag en een map die je pas na een week mist (er staat nog een oudere kopie). Maar de tas met laptop wordt samen met de schijf gestolen, ransomware raakt de aangesloten schijf en bij brand is alles weg. Totaal 2 van de 5."
+      },
+      {
+        "vraag": "Opzet 4 overleeft alles. Wat is er anders dan bij opzet 2?",
+        "antwoord": "De kopie ligt op een andere plek (thuis, en een schijf bij familie), is alleen tijdens het kopiëren aangesloten en er blijven oudere kopieën. Dan raakt een enkele ramp niet alle kopieën."
+      },
+      {
+        "vraag": "Wat is opzet 1 waard?",
+        "antwoord": "Niets: 0 van de 5. Alleen op de laptop betekent bij elke ramp dat de foto's weg zijn."
+      }
     ],
-    "kern": "Een goede back-up staat op een andere plek en kan niet door dezelfde ramp worden geraakt. Een kopie die altijd meebeweegt of aangesloten blijft, beschermt maar tegen een deel van de rampen."
+    "kern": "Een goede back-up staat op een andere plek en kan niet door dezelfde ramp worden geraakt. Een kopie die altijd meebeweegt of aangesloten blijft, beschermt maar tegen een deel van de rampen.",
+    "begrippen": [
+      {
+        "term": "Back-up",
+        "uitleg": "Een kopie van je bestanden op een andere plek, om ze terug te kunnen zetten als het origineel weg of kapot is."
+      },
+      {
+        "term": "Cloudmap",
+        "uitleg": "Een map die automatisch op internet wordt bijgewerkt. Verandert of verdwijnt er iets in de map, dan gebeurt dat ook in de kopie online."
+      },
+      {
+        "term": "Ransomware",
+        "uitleg": "Schadelijke software die je bestanden versleutelt en geld vraagt om ze weer te ontsleutelen. Alles wat aangesloten is, kan geraakt worden."
+      }
+    ],
+    "onderschriften": [
+      "De vier opzetten om de foto's te bewaren. Welke overleeft de meeste rampen?",
+      "Ramp 1: de tas met laptop wordt gestolen. Opzet 1 en 2 zijn weg, want de schijf van opzet 2 zat in dezelfde tas. Opzet 3 (cloud) en 4 (schijf thuis) blijven.",
+      "Ramp 2: de opslag in de laptop valt uit. Alleen opzet 1 is weg. De andere hebben een kopie op een andere plek.",
+      "Ramp 3: een map is gewist en je merkt het pas na een week. Opzet 3 is weg: de cloudmap heeft het wissen meegenomen. Opzet 2 en 4 hebben nog de kopie van vorige vrijdag.",
+      "Ramp 4: ransomware versleutelt alles. Alleen opzet 4 blijft. De schijf in opzet 2 zit aangesloten en wordt ook versleuteld, en de cloudmap neemt de versleutelde bestanden over.",
+      "Ramp 5: brand in het kantoor. Opzet 1 en 2 zijn weg, opzet 3 en 4 blijven. Eindstand: opzet 1 overleeft 0 van de 5, opzet 2 twee, opzet 3 drie en opzet 4 alle vijf."
+    ]
   },
   {
     "component": "Tijdlijn",
-    "slug": "hoeveel-werk-verlies-je-bij-een-storing",
-    "titel": "Hoeveel werk verlies je bij een storing?",
-    "intro": "Een dag van 00:00 tot 24:00. Elke nacht om 02:00 is er een back-up. Om 16:00 is er een storing. Ga met **Volgende** door de stappen en kijk hoeveel werk je kwijt bent en hoe lang alles stilligt.",
+    "slug": "dataverlies-en-hersteltijd",
+    "titel": "Dataverlies en hersteltijd",
+    "intro": "Als er iets mis gaat, verlies je alles sinds de laatste back-up en daarna ligt alles stil tot het hersteld is. Hier zie je een dag van 00:00 tot 24:00. Elke nacht om 02:00 wordt er een back-up gemaakt. Om 16:00 valt het systeem uit. Klik op **Volgende** en kijk hoeveel werk je kwijt bent en hoe lang alles stilligt.",
     "opdrachten": [
-      { "vraag": "Stap 2: hoeveel werk ben je kwijt, en hoe kom je aan dat getal?", "antwoord": "14 uur werk. De laatste back-up was om 02:00, de storing is om 16:00, en alles daartussen is weg." },
-      { "vraag": "Stap 3: hoe lang ligt alles stil?", "antwoord": "4 uur: van 16:00 tot 20:00. Dat is de hersteltijd, de tijd tot alles weer werkt." },
-      { "vraag": "Stap 4: wat verandert er als je elk uur een back-up maakt, en wat kost dat?", "antwoord": "Je verliest hoogstens 1 uur werk. Maar het kost meer opslag en rekentijd. Je kiest zelf hoeveel verlies je kunt hebben." },
-      { "vraag": "Wat zijn de twee getallen waar je over kunt praten bij een back-up?", "antwoord": "Hoeveel werk je hoogstens kwijt kunt zijn (dataverlies) en hoe lang het duurt voor alles weer werkt (hersteltijd)." }
+      {
+        "vraag": "Stap 2: hoeveel werk ben je kwijt, en hoe kom je aan dat getal?",
+        "antwoord": "14 uur werk. De laatste back-up was om 02:00, de storing is om 16:00, en alles daartussen is weg."
+      },
+      {
+        "vraag": "Stap 3: hoe lang ligt alles stil?",
+        "antwoord": "4 uur: van 16:00 tot 20:00. Dat is de hersteltijd, de tijd tot alles weer werkt."
+      },
+      {
+        "vraag": "Stap 4: wat verandert er als je elk uur een back-up maakt, en wat kost dat?",
+        "antwoord": "Je verliest hoogstens 1 uur werk. Maar het kost meer opslag en rekentijd. Je kiest zelf hoeveel verlies je kunt hebben."
+      },
+      {
+        "vraag": "Wat zijn de twee getallen waar je over kunt praten bij een back-up?",
+        "antwoord": "Hoeveel werk je hoogstens kwijt kunt zijn (dataverlies) en hoe lang het duurt voor alles weer werkt (hersteltijd)."
+      }
     ],
-    "kern": "Bij een storing verlies je alles sinds de laatste back-up, en daarna ligt alles stil tot het hersteld is. Vaker een back-up maken verkleint het verlies, maar kost iets."
+    "kern": "Bij een storing verlies je alles sinds de laatste back-up, en daarna ligt alles stil tot het hersteld is. Vaker een back-up maken verkleint het verlies, maar kost iets.",
+    "begrippen": [
+      {
+        "term": "Dataverlies",
+        "uitleg": "Al het werk dat je kwijt bent sinds de laatste back-up."
+      },
+      {
+        "term": "Hersteltijd",
+        "uitleg": "Hoe lang alles stilligt, tot de back-up is teruggezet en iedereen weer kan werken."
+      },
+      {
+        "term": "Storing",
+        "uitleg": "Het moment dat een computer of systeem uitvalt of stuk gaat."
+      }
+    ],
+    "onderschriften": [
+      "Een dag. Elke nacht om 02:00 is er een back-up, dat is het bolletje op de lijn.",
+      "Om 16:00 valt het systeem uit. Alles wat je daarna typt, kan niet meer opgeslagen worden.",
+      "Het dataverlies: van 02:00 tot 16:00 is 14 uur werk weg, want de laatste back-up is van 02:00.",
+      "De hersteltijd: het terugzetten kost 4 uur. Van 16:00 tot 20:00 ligt alles stil.",
+      "Met elk uur een back-up verlies je hoogstens 1 uur werk. Dat kost meer opslag en rekentijd."
+    ]
   },
   {
     "component": "Rechten",
     "slug": "minste-rechten",
-    "titel": "Wie mag welke map zien? Minste rechten",
-    "intro": "Een studio met drie accounts en zes mappen. Een 'ja' betekent dat de persoon bij die map mag. Eerst mag iedereen alles. Ga met **Volgende** door de stappen: een account wordt gehackt, de rechten worden aangepast en er komt een beleid.",
+    "titel": "Minste rechten",
+    "intro": "Als iemand je account hackt, kan de aanvaller alles wat jij mag. Daarom geef je iedereen alleen de rechten die nodig zijn voor het werk: de minste rechten. Hier zie je een studio met drie accounts en zes mappen. Een 'ja' betekent dat die persoon bij die map mag. Klik op **Volgende**: eerst mag iedereen alles, dan wordt het account van de stagiair gehackt. Daarna worden de rechten aangepast en volgt er een beleid.",
     "opdrachten": [
-      { "vraag": "Stap 1: het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?", "antwoord": "6 van 6. Omdat iedereen alles mag, mag ook de stagiair alles, dus de aanvaller ook." },
-      { "vraag": "Stap 3: dezelfde hack, nu met minste rechten. Wat ziet de aanvaller?", "antwoord": "1 van 6: alleen de map Planning. De stagiair kreeg alleen wat nodig is voor zijn werk." },
-      { "vraag": "Kijk naar stap 2. Welke rechten hebben de eigenaar, de assistent en de stagiair?", "antwoord": "De eigenaar blijft alles zien. De assistent ziet Klantfoto's, Planning en Website. De stagiair ziet alleen Planning." },
-      { "vraag": "Stap 4: wat staat er in het beleid?", "antwoord": "Een nieuw account krijgt alleen de map Planning. De eigenaar geeft na akkoord meer rechten. Elk kwartaal kijkt de eigenaar wie nog rechten heeft." }
+      {
+        "vraag": "Stap 1: het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?",
+        "antwoord": "6 van 6. Omdat iedereen alles mag, mag ook de stagiair alles, dus de aanvaller ook."
+      },
+      {
+        "vraag": "Stap 3: dezelfde hack, nu met minste rechten. Wat ziet de aanvaller?",
+        "antwoord": "1 van 6: alleen de map Planning. De stagiair kreeg alleen wat nodig is voor zijn werk."
+      },
+      {
+        "vraag": "Kijk naar stap 2. Welke rechten hebben de eigenaar, de assistent en de stagiair?",
+        "antwoord": "De eigenaar blijft alles zien. De assistent ziet Klantfoto's, Planning en Website. De stagiair ziet alleen Planning."
+      },
+      {
+        "vraag": "Stap 4: wat staat er in het beleid?",
+        "antwoord": "Een nieuw account krijgt alleen de map Planning. De eigenaar geeft na akkoord meer rechten. Elk kwartaal kijkt de eigenaar wie nog rechten heeft."
+      }
     ],
-    "kern": "Geef iedereen alleen de rechten die nodig zijn. Dan is de schade bij een gehackt account klein: 1 map in plaats van alle zes."
+    "kern": "Geef iedereen alleen de rechten die nodig zijn. Dan is de schade bij een gehackt account klein: 1 map in plaats van alle zes.",
+    "begrippen": [
+      {
+        "term": "Account",
+        "uitleg": "Je inlog bij een systeem, met de rechten die je krijgt. Een gehackt account betekent dat een aanvaller binnen is met jouw rechten."
+      },
+      {
+        "term": "Beleid",
+        "uitleg": "Een regel die een organisatie opschrijft: wie mag wat, en wanneer kijken we of het nog klopt."
+      }
+    ],
+    "onderschriften": [
+      "Iedereen mag alles: de eigenaar, de assistent en de stagiair kunnen bij alle zes de mappen.",
+      "Het account van de stagiair wordt gehackt. De aanvaller ziet 6 van 6 mappen, want de stagiair mocht alles.",
+      "Minste rechten: de eigenaar blijft alles zien. De assistent ziet Klantfoto's, Planning en Website. De stagiair ziet alleen Planning.",
+      "Dezelfde hack, nu met minste rechten. De aanvaller ziet 1 van 6 mappen: alleen Planning.",
+      "Het beleid zegt wat er in het vervolg gebeurt: een nieuw account krijgt alleen de map Planning, de eigenaar geeft na akkoord meer rechten en kijkt elk kwartaal wie nog rechten heeft."
+    ]
   }
 ]

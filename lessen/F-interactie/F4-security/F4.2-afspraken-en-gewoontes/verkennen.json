@@ -1,33 +1,104 @@
 [
   {
     "component": "MinsteWeerstand",
-    "slug": "welke-weg-kiest-een-lid",
-    "titel": "Welke weg kiest een lid met haast?",
-    "intro": "Een club heeft een zware regel voor wachtwoorden. Elke weg naar 'ingelogd' is een rij blokken: elk blok is één stap. Ga met **Volgende** door de stappen en kijk welke weg mensen kiezen als ze haast hebben.",
+    "slug": "de-weg-van-de-minste-weerstand",
+    "titel": "De weg van de minste weerstand",
+    "intro": "Mensen nemen de weg met de minste moeite, ook als die onveilig is. Een veiligheidsregel werkt dus alleen als de veilige weg ook de makkelijkste is. Hier heeft een fotoclub een zware regel voor wachtwoorden. Elke weg naar 'ingelogd' is een rij blokken, en elk blok is één stap. Klik op **Volgende** en kijk welke weg mensen kiezen als ze haast hebben.",
     "opdrachten": [
-      { "vraag": "Klik op **Volgende**. Hoeveel stappen kost de weg volgens de regel?", "antwoord": "6 stappen, onder andere een wachtwoord van 16 tekens verzinnen en onthouden." },
-      { "vraag": "Voorspel eerst: welke weg nemen de meeste leden na een week? Klik daarna naar stap 3.", "antwoord": "De omweg met het geeltje onder het toetsenbord: 3 stappen in plaats van 6. De regel bestaat nog, maar niemand volgt hem." },
-      { "vraag": "Klik naar stap 4. Wat verandert er door de wachtwoordmanager van de club?", "antwoord": "Er komt een nieuwe weg: 2 stappen, met één klik ingevuld. Die is korter dan het geeltje en veiliger." },
-      { "vraag": "Wat leert dit over regels die veilig maar lastig zijn?", "antwoord": "Mensen nemen de weg met de minste moeite. Een regel werkt alleen als de veilige weg ook de makkelijkste is." }
+      {
+        "vraag": "Klik op **Volgende**. Hoeveel stappen kost de weg volgens de regel?",
+        "antwoord": "6 stappen, onder andere een wachtwoord van 16 tekens verzinnen en onthouden."
+      },
+      {
+        "vraag": "Voorspel eerst: welke weg nemen de meeste leden na een week? Klik daarna naar stap 3.",
+        "antwoord": "De omweg met het geeltje onder het toetsenbord: 3 stappen in plaats van 6. De regel bestaat nog, maar niemand volgt hem."
+      },
+      {
+        "vraag": "Klik naar stap 4. Wat verandert er door de wachtwoordmanager van de club?",
+        "antwoord": "Er komt een nieuwe weg: 2 stappen, met één klik ingevuld. Die is korter dan het geeltje en veiliger."
+      },
+      {
+        "vraag": "Wat leert dit over regels die veilig maar lastig zijn?",
+        "antwoord": "Mensen nemen de weg met de minste moeite. Een regel werkt alleen als de veilige weg ook de makkelijkste is."
+      }
     ],
-    "kern": "Mensen kiezen de weg met de minste moeite, ook als die onveilig is. Maak daarom de veilige weg ook de makkelijkste weg."
+    "kern": "Mensen kiezen de weg met de minste moeite, ook als die onveilig is. Maak daarom de veilige weg ook de makkelijkste weg.",
+    "begrippen": [
+      {
+        "term": "Wachtwoordmanager",
+        "uitleg": "Een programma dat al je wachtwoorden bewaart en ze met één klik invult. Je hoeft er maar één te onthouden."
+      }
+    ],
+    "onderschriften": [
+      "Een club heeft een zware regel voor wachtwoorden. Straks zie je elke weg naar 'ingelogd' als een rij blokken. Elk blok is één stap.",
+      "De weg volgens de regel kost 6 stappen: de site openen, een nieuw wachtwoord verzinnen, 16 tekens onthouden, foutloos typen, bij vergeten een mail vragen en opnieuw verzinnen.",
+      "Een lid vindt een omweg: een geeltje onder het toetsenbord. Dat kost maar 3 stappen: de site openen, het geeltje lezen en typen.",
+      "Mensen kiezen de kortste weg. De omweg met het geeltje wint van de weg volgens de regel. De regel bestaat nog, maar niemand volgt hem en het wachtwoord ligt open en bloot.",
+      "De club geeft leden een wachtwoordmanager. Dat is een nieuwe weg van 2 stappen: de site openen en met één klik is alles ingevuld. Die is korter dan het geeltje.",
+      "Nu is de veilige weg ook de kortste. Niemand heeft nog reden om de omweg te nemen."
+    ]
   },
   {
     "component": "Koppel",
     "dia": 7,
-    "slug": "afspraak-en-techniek",
-    "titel": "Elke afspraak heeft een techniek als partner",
-    "intro": "Links staat een afspraak, rechts een leeg vak: welke techniek hoort erbij? Bedenk dat eerst zelf. Klik dan op **Volgende**: dan zie je de techniek en wat er misgaat als de afspraak ontbreekt. Bij 'Probeer zelf' kies je een van de drie rondes met twee afspraken.",
+    "slug": "afspraken-en-maatregelen",
+    "titel": "Afspraken en maatregelen",
+    "intro": "Techniek alleen beschermt niemand: mensen moeten hem ook gebruiken. Daarom horen bij technische maatregelen afspraken, en andersom. Links staat een afspraak van een club, rechts een leeg vak. Bedenk eerst zelf welke techniek erbij hoort. Klik dan op **Volgende**: dan zie je de techniek en wat er misgaat als de afspraak ontbreekt. Bij 'Probeer zelf' kies je een van de drie rondes met twee afspraken.",
     "stappenMax": 2,
     "instellingen": {
-      "stap": { "label": "Welke ronde?", "uitleg": "Kies 1, 2 of 3.", "min": 1, "max": 3, "stap": 1 }
+      "stap": {
+        "label": "Welke ronde?",
+        "uitleg": "Kies 1, 2 of 3.",
+        "min": 1,
+        "max": 3,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Ronde 1: een afspraak dat iedereen een wachtwoordmanager en tweestapsverificatie gebruikt. Wat gaat er mis zonder de afspraak?", "antwoord": "De tweede stap staat uit, want het is gedoe. Eén gestolen wachtwoord is dan genoeg." },
-      { "vraag": "Ronde 2: het vierogenprincipe en minste rechten. Wat beperken ze?", "antwoord": "Wat één mens kan misdoen. Het vierogenprincipe: een betaling gaat pas door met een tweede persoon. Minste rechten: iedereen heeft alleen de rechten die hij nodig heeft." },
-      { "vraag": "Ronde 3: meldcultuur en een incidentplan. Welke techniek hoort bij de meldcultuur, en wat gebeurt er zonder?", "antwoord": "Logbestanden: wie deed wat en wanneer. Zonder meldcultuur zegt niemand uit schaamte iets, en groeit het lek een week door." },
-      { "vraag": "Waarom helpt een techniek niet zonder afspraak, of een afspraak zonder techniek?", "antwoord": "Ze steunen elkaar: een techniek die niemand gebruikt, beschermt niemand. Een afspraak die niemand kan nagaan, wordt niet nagekomen." }
+      {
+        "vraag": "Ronde 1: een afspraak dat iedereen een wachtwoordmanager en tweestapsverificatie gebruikt. Wat gaat er mis zonder de afspraak?",
+        "antwoord": "De tweede stap staat uit, want het is gedoe. Eén gestolen wachtwoord is dan genoeg."
+      },
+      {
+        "vraag": "Ronde 2: het vierogenprincipe en minste rechten. Wat beperken ze?",
+        "antwoord": "Wat één mens kan misdoen. Het vierogenprincipe: een betaling gaat pas door met een tweede persoon. Minste rechten: iedereen heeft alleen de rechten die hij nodig heeft."
+      },
+      {
+        "vraag": "Ronde 3: meldcultuur en een incidentplan. Welke techniek hoort bij de meldcultuur, en wat gebeurt er zonder?",
+        "antwoord": "Logbestanden: wie deed wat en wanneer. Zonder meldcultuur zegt niemand uit schaamte iets, en groeit het lek een week door."
+      },
+      {
+        "vraag": "Waarom helpt een techniek niet zonder afspraak, of een afspraak zonder techniek?",
+        "antwoord": "Ze steunen elkaar: een techniek die niemand gebruikt, beschermt niemand. Een afspraak die niemand kan nagaan, wordt niet nagekomen."
+      }
     ],
-    "kern": "Een afspraak en een techniek horen bij elkaar: de techniek beschermt, de afspraak zorgt dat mensen hem gebruiken en dat een fout of nepbericht niet alles kan stukmaken."
+    "kern": "Een afspraak en een techniek horen bij elkaar: de techniek beschermt, de afspraak zorgt dat mensen hem gebruiken en dat een fout of nepbericht niet alles kan stukmaken.",
+    "begrippen": [
+      {
+        "term": "Tweestapsverificatie",
+        "uitleg": "Inloggen met twee bewijzen: iets wat je weet (een wachtwoord) en iets wat je hebt (bijvoorbeeld een code op je telefoon)."
+      },
+      {
+        "term": "Wachtwoordmanager",
+        "uitleg": "Een programma dat al je wachtwoorden bewaart en ze met één klik invult. Je hoeft er maar één te onthouden."
+      },
+      {
+        "term": "Update",
+        "uitleg": "Een nieuwe versie van een programma die bekende gaten in de beveiliging dicht."
+      },
+      {
+        "term": "Logbestand",
+        "uitleg": "Een lijst waarin een systeem bijhoudt wie wat deed, en wanneer."
+      },
+      {
+        "term": "Meldcultuur",
+        "uitleg": "Een manier van omgaan met fouten waarbij mensen zonder angst voor straf zeggen als ze iets raars zien of een fout maken."
+      }
+    ],
+    "onderschriften": [
+      "Ronde 1: twee afspraken van een club. Links staan de afspraken, rechts staan vragen: welke maatregel hoort erbij?",
+      "De afspraak: iedereen gebruikt een wachtwoordmanager en tweestapsverificatie, voor elk account. De maatregel is de tweede stap bij het inloggen. Zonder de afspraak staat de tweede stap uit, want het is gedoe, en dan is één gestolen wachtwoord genoeg.",
+      "De afspraak: elke eerste maandag werken we alles bij. De maatregel is updates, die bekende gaten in software dichten. Zonder de afspraak blijven updates op 'later' staan en blijven de gaten open."
+    ]
   }
 ]

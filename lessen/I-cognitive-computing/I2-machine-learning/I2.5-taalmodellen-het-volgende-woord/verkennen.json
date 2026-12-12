@@ -2,19 +2,57 @@
   {
     "component": "Volgwoord",
     "dia": 9,
-    "slug": "bouw-een-zin-woord-voor-woord",
-    "titel": "Bouw een zin, woord voor woord",
-    "intro": "Een taalmodel kiest steeds het volgende woord. Hier is geteld welk woord in negen korte zinnen op welk woord volgde. Boven zie je de zin die wordt gebouwd, daaronder de telling voor het laatste woord. Klik op **Volgende** om het volgende woord te kiezen. Je kunt ook je eigen zin bouwen met de instelling hieronder.",
+    "slug": "het-volgende-woord-kiezen",
+    "titel": "Het volgende woord kiezen",
+    "intro": "Een taalmodel, de techniek achter chatbots, maakt een zin door steeds het volgende woord te kiezen. Het kijkt hoe vaak elk woord in een tekst op het laatste woord volgde. Hier is dat geteld in negen korte zinnen. Boven zie je de zin die wordt gebouwd, daaronder de telling voor het laatste woord. Klik op **Volgende** om het volgende woord te kiezen. Je kunt ook je eigen zin bouwen met de instelling hieronder.",
+    "begrippen": [
+      {
+        "term": "Taalmodel",
+        "uitleg": "Een programma dat een zin woord voor woord opbouwt. Het kiest elk volgend woord op basis van wat er in de teksten waarvan het leerde op dat woord volgde."
+      },
+      {
+        "term": "De negen zinnen",
+        "uitleg": "De tekst waarvan geteld is: de kat zit op de mat, de hond zit op de bank, de kat eet de vis, de hond eet het brood, de kat slaapt op de bank, de hond slaapt op de mat, het kind eet het brood, het kind zit op de bank, de kat zit op de mat."
+      }
+    ],
+    "onderschriften": [
+      "De zin begint met **de**. Eronder staat wat er in de negen zinnen op **de** volgde: kat 4 keer, mat 3, hond 3, bank 3 en vis 1. In totaal 14 keer.",
+      "Gekozen: **kat**. Dat is het vaakst, maar het mag ook een ander woord zijn. Het model kijkt nu alleen nog naar het laatste woord. Na **kat** volgde zit 2 keer, eet 1 keer en slaapt 1 keer.",
+      "Gekozen: **slaapt**, ook al kwam het maar 1 keer voor van de 4. Na **slaapt** volgde altijd **op**: 2 van 2.",
+      "Gekozen: **op**. Na **op** volgde altijd **de**: 6 van 6. Het model heeft hier geen keuze.",
+      "Gekozen: **de**. De telling is weer dezelfde als bij het begin. Het model weet niet meer dat er al „de kat slaapt op” vooraf ging.",
+      "Gekozen: **mat**, 3 van de 14 keer. Na **mat** volgde altijd het einde van de zin: 3 van 3.",
+      "Het einde. „De kat slaapt op de mat” staat nergens in de negen zinnen, dus het model heeft een nieuwe zin gebouwd. De kans daarop was 3 van 196, ongeveer 1,5 procent."
+    ],
     "stappenMax": 11,
     "instellingen": {
-      "pad": { "label": "De zin die wordt gebouwd", "uitleg": "Woorden gescheiden door komma's, eindig met een punt. Kies elk volgend woord uit de tabel, bijvoorbeeld: de, hond, zit, op, de, bank, .", "max": 12 }
+      "pad": {
+        "label": "De zin die wordt gebouwd",
+        "uitleg": "Woorden gescheiden door komma's, eindig met een punt. Kies elk volgend woord uit de tabel, bijvoorbeeld: de, hond, zit, op, de, bank, .",
+        "max": 12
+      }
     },
     "opdrachten": [
-      { "vraag": "Begin bij het woord **de**. Welke woorden volgden daarop, en hoe vaak? Wat is de kans op **kat**?", "antwoord": "In totaal 14 keer: kat 4, mat 3, hond 3, bank 3 en vis 1. De kans op kat is 4 van 14." },
-      { "vraag": "Bouw met de instelling een zin die niet in de negen zinnen staat, bijvoorbeeld: de, hond, slaapt, op, de, bank, . Waarom kan dat?", "antwoord": "De telling kijkt alleen naar het vorige woord, niet naar de hele zin. Elke stap is een woord dat ooit op dat woord volgde, en samen vormen ze een nieuwe zin." },
-      { "vraag": "Kies steeds het woord dat het vaakst volgt, beginnend bij **de**: kat, zit, op, de, … Wat gebeurt er met de zin?", "antwoord": "De zin gaat in kringetjes: de kat zit op de kat zit op de kat zit op. Na op volgt altijd de (6 van 6), en na de volgt kat het vaakst, dus je komt steeds terug." },
-      { "vraag": "Kijk naar de telling na **op**. Hoeveel keuzes heeft het model daar?", "antwoord": "Maar één: de, 6 van 6. De kans is dus 1, het model heeft geen keuze." },
-      { "vraag": "Het model kiest woorden die vaak op elkaar volgden. Hoe kan het dan een mooie zin maken die niet waar is?", "antwoord": "Het kijkt alleen naar wat waarschijnlijk volgt, niet naar wat waar is. Elke zin die klinkt als de tekst waar het van leerde, kan het bouwen." }
+      {
+        "vraag": "Begin bij het woord **de**. Welke woorden volgden daarop, en hoe vaak? Wat is de kans op **kat**?",
+        "antwoord": "In totaal 14 keer: kat 4, mat 3, hond 3, bank 3 en vis 1. De kans op kat is 4 van 14."
+      },
+      {
+        "vraag": "Bouw met de instelling een zin die niet in de negen zinnen staat, bijvoorbeeld: de, hond, slaapt, op, de, bank, . Waarom kan dat?",
+        "antwoord": "De telling kijkt alleen naar het vorige woord, niet naar de hele zin. Elke stap is een woord dat ooit op dat woord volgde, en samen vormen ze een nieuwe zin."
+      },
+      {
+        "vraag": "Kies steeds het woord dat het vaakst volgt, beginnend bij **de**: kat, zit, op, de, … Wat gebeurt er met de zin?",
+        "antwoord": "De zin gaat in kringetjes: de kat zit op de kat zit op de kat zit op. Na op volgt altijd de (6 van 6), en na de volgt kat het vaakst, dus je komt steeds terug."
+      },
+      {
+        "vraag": "Kijk naar de telling na **op**. Hoeveel keuzes heeft het model daar?",
+        "antwoord": "Maar één: de, 6 van 6. De kans is dus 1, het model heeft geen keuze."
+      },
+      {
+        "vraag": "Het model kiest woorden die vaak op elkaar volgden. Hoe kan het dan een mooie zin maken die niet waar is?",
+        "antwoord": "Het kijkt alleen naar wat waarschijnlijk volgt, niet naar wat waar is. Elke zin die klinkt als de tekst waar het van leerde, kan het bouwen."
+      }
     ],
     "kern": "Een taalmodel kiest het volgende woord uit een telling van wat er in de tekst op het laatste woord volgde. Zo komen er soepele zinnen uit, ook als ze niet waar zijn."
   }

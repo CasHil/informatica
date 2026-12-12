@@ -2,27 +2,112 @@
   {
     "component": "RisicoMatrix",
     "dia": 5,
-    "slug": "zes-zorgen-in-een-risicomatrix",
-    "titel": "Zes zorgen in een risicomatrix",
-    "intro": "Een verzonnen zwemclub heeft zes zorgen, A tot en met F. Links staat de lijst. Rechts komt een raster: horizontaal hoe vaak het gebeurt (kans, 1 tot 3), verticaal hoe erg het is (gevolg, 1 tot 3). Ga met **Volgende** door de stappen en kijk waar elke zorg terechtkomt.",
+    "slug": "risicomatrix",
+    "titel": "Risicomatrix",
+    "intro": "Een risicomatrix helpt je kiezen welk probleem je het eerst oplost, door elk probleem te beoordelen op hoe vaak het gebeurt (kans) en hoe erg het dan is (gevolg). Hier heeft een verzonnen zwemclub zes zorgen, A tot en met F, die links in een lijst staan. Rechts komt een raster waarin elke zorg een plek krijgt. Klik op **Volgende** en kijk waar elke zorg terechtkomt.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst voor zorg A (één wachtwoord overal): welke kans en welk gevolg krijgt hij? Klik daarna tot stap 2.", "antwoord": "Kans 3 (vaak) en gevolg 3 (groot): A staat rechtsboven." },
-      { "vraag": "Stap 3: de vakjes krijgen een getal en een kleur. Hoe komt zo'n getal tot stand, en wat is het getal van A?", "antwoord": "Het getal is kans maal gevolg. Bij A is dat 3 maal 3 is 9, het hoogste." },
-      { "vraag": "Ga naar de laatste stap. In welke volgorde staan de zorgen nu, en welke twee zou je als eerste oplossen?", "antwoord": "A (9), B (6), E (6), C (3), F (3), D (2). A en B staan bovenaan, dus die los je eerst op." },
-      { "vraag": "Zorg C (geen back-up, pc in natte kelder) heeft een kleine kans (1) maar een groot gevolg (3). Waarom staat hij toch op 3 en niet het laagst?", "antwoord": "Een kleine kans met een enorm gevolg is nog steeds een zorg. Kans maal gevolg is 3, hoger dan D (2). Eén vraag alleen, hoe vaak of hoe erg, is niet genoeg." }
+      {
+        "vraag": "Voorspel eerst voor zorg A (één wachtwoord overal): welke kans en welk gevolg krijgt hij? Klik daarna tot stap 2.",
+        "antwoord": "Kans 3 (vaak) en gevolg 3 (groot): A staat rechtsboven."
+      },
+      {
+        "vraag": "Stap 3: de vakjes krijgen een getal en een kleur. Hoe komt zo'n getal tot stand, en wat is het getal van A?",
+        "antwoord": "Het getal is kans maal gevolg. Bij A is dat 3 maal 3 is 9, het hoogste."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. In welke volgorde staan de zorgen nu, en welke twee zou je als eerste oplossen?",
+        "antwoord": "A (9), B (6), E (6), C (3), F (3), D (2). A en B staan bovenaan, dus die los je eerst op."
+      },
+      {
+        "vraag": "Zorg C (geen back-up, pc in natte kelder) heeft een kleine kans (1) maar een groot gevolg (3). Waarom staat hij toch op 3 en niet het laagst?",
+        "antwoord": "Een kleine kans met een enorm gevolg is nog steeds een zorg. Kans maal gevolg is 3, hoger dan D (2). Eén vraag alleen, hoe vaak of hoe erg, is niet genoeg."
+      }
     ],
-    "kern": "Risico is kans maal gevolg: hoe vaak het kan gebeuren, en hoe erg het dan is. Zet zorgen in een raster en kijk wat bovenaan staat."
+    "kern": "Risico is kans maal gevolg: hoe vaak het kan gebeuren, en hoe erg het dan is. Zet zorgen in een raster en kijk wat bovenaan staat.",
+    "begrippen": [
+      {
+        "term": "Risico",
+        "uitleg": "Hoe erg iets is dat mis kan gaan, rekening houdend met hoe vaak het gebeurt. Hier: kans maal gevolg."
+      },
+      {
+        "term": "Kans",
+        "uitleg": "Hoe vaak iets gebeurt. 1 is zelden (minder dan eens per jaar), 2 soms (ongeveer eens per jaar), 3 vaak (meer dan eens per jaar)."
+      },
+      {
+        "term": "Gevolg",
+        "uitleg": "Hoe erg het is als het gebeurt. 1 is klein (vervelend, snel hersteld), 2 middel (dagen werk of wat geld), 3 groot (gegevens van kinderen of veel geld)."
+      }
+    ],
+    "onderschriften": [
+      "De zes zorgen van de zwemclub als lijst. Welke twee zou jij het eerst oplossen?",
+      "Eerst alleen de kans. Elke zorg gaat naar de kolom van zijn kans: C staat bij 1, B en D bij 2, A, E en F bij 3.",
+      "Nu ook het gevolg. Elke zorg staat op de plek van zijn kans (horizontaal) en zijn gevolg (verticaal). A staat rechtsboven: vaak en groot.",
+      "Elk vakje krijgt een getal: kans maal gevolg. Rechtsboven is dat 3 maal 3 is 9. Donker is hoog (6 of meer), geel is midden (3 tot 5), licht is laag (1 of 2).",
+      "De lijst staat op volgorde van risico: A (9), B (6), E (6), C (3), F (3), D (2). Bovenaan los je het eerst op."
+    ]
   },
   {
     "component": "Denkstappen",
-    "slug": "een-risico-een-score-en-een-reden",
-    "titel": "Zo geef je een risico een score en een reden",
-    "intro": "Zorg E van de zwemclub: een nepbericht 'van de bond' vraagt de penningmeester om de inloggegevens van de trainersapp. Bij elke stap hoort een vraag met een antwoord. Bedenk eerst zelf een antwoord en klik dan op **Volgende**.",
+    "slug": "risico-score-en-reden",
+    "titel": "Een risico beoordelen",
+    "intro": "Een score voor een risico is een onderbouwde schatting, geen meting. Daarom noteer je er altijd een reden bij. Hier zie je het voorbeeld van een verzonnen zwemclub. Een nepbericht 'van de bond' vraagt de penningmeester om de inloggegevens van de trainersapp. Bij elke klik op **Volgende** komt er een vraag met een antwoord bij. Bedenk eerst zelf een antwoord.",
     "opdrachten": [
-      { "vraag": "Hoe zeg je het risico in één zin?", "antwoord": "Als iemand de penningmeester misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen. Zo weet je waar je over praat." },
-      { "vraag": "Welke kans en welk gevolg krijgt zorg E, en wat is dus het risico?", "antwoord": "Kans 3 (zulke berichten komen meerdere keren per jaar) en gevolg 2 (rooster en nummers weg of veranderd, dagen werk). 3 maal 2 is 6: hoog." },
-      { "vraag": "Je buur geeft de kans een 2 in plaats van een 3. Wat nu?", "antwoord": "Eén stap verschil is prima: je vraagt naar de reden en bespreekt hem. Twee stappen verschil betekent dat jullie van iets anders uitgaan. Dat gesprek is het eigenlijke werk." }
+      {
+        "vraag": "Hoe zeg je het risico in één zin?",
+        "antwoord": "Als iemand de penningmeester misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen. Zo weet je waar je over praat."
+      },
+      {
+        "vraag": "Welke kans en welk gevolg krijgt zorg E, en wat is dus het risico?",
+        "antwoord": "Kans 3 (zulke berichten komen meerdere keren per jaar) en gevolg 2 (rooster en nummers weg of veranderd, dagen werk). 3 maal 2 is 6: hoog."
+      },
+      {
+        "vraag": "Je buur geeft de kans een 2 in plaats van een 3. Wat nu?",
+        "antwoord": "Eén stap verschil is prima: je vraagt naar de reden en bespreekt hem. Twee stappen verschil betekent dat jullie van iets anders uitgaan. Dat gesprek is het eigenlijke werk."
+      }
     ],
-    "kern": "Een score is een onderbouwde schatting, geen meting. Zeg het risico in een zin, geef kans en gevolg met een reden, en praat over verschillen."
+    "kern": "Een score is een onderbouwde schatting, geen meting. Zeg het risico in een zin, geef kans en gevolg met een reden, en praat over verschillen.",
+    "begrippen": [
+      {
+        "term": "Kans en gevolg",
+        "uitleg": "Kans: hoe vaak iets gebeurt, van 1 (zelden, minder dan eens per jaar) tot 3 (vaak, meer dan eens per jaar). Gevolg: hoe erg het is, van 1 (klein) tot 3 (groot). Kans maal gevolg is het risico."
+      },
+      {
+        "term": "Misleiden",
+        "uitleg": "Iemand met opzet iets wijsmaken, zodat die iets doet wat niet mag."
+      }
+    ],
+    "dia": 11
+  },
+  {
+    "component": "Vier",
+    "dia": 13,
+    "slug": "vier-keuzes-bij-een-risico",
+    "titel": "Vier keuzes bij een risico",
+    "begrippen": [
+      {
+        "term": "Maatregel",
+        "uitleg": "Iets wat je doet of instelt om een risico kleiner te maken."
+      }
+    ],
+    "intro": "Als je een risico kent, kun je er op vier manieren mee omgaan: verkleinen, vermijden, overdragen of accepteren. Hier zie je ze als vier vakken, met een uitleg en een voorbeeld uit een verzonnen zwemclub. Met elke klik op **Volgende** komt er een vak bij. Bedenk bij elk vak eerst wat het zou kunnen zijn.",
+    "opdrachten": [
+      {
+        "vraag": "De club heeft geen back-up en de pc staat in een natte kelder. Welke keuze is een back-up in de cloud?",
+        "antwoord": "Verkleinen: een maatregel maakt het gevolg kleiner. De pc kan nog steeds nat worden, maar de gegevens zijn niet weg."
+      },
+      {
+        "vraag": "De club bewaart de ledenlijst niet meer op losse laptops. Welke keuze is dat?",
+        "antwoord": "Vermijden. Wat het risico veroorzaakt, doe je niet meer, dus de laptop kan ook niet meer gestolen worden met die lijst erop."
+      },
+      {
+        "vraag": "Het wedstrijdschema op de site kan veranderd worden, maar de schade is klein. De club doet niets. Is dat vergeten?",
+        "antwoord": "Nee, het is accepteren: een bewuste keuze met een reden (de maatregel zou meer kosten dan de schade). Je schrijft hem op."
+      },
+      {
+        "vraag": "Welke keuze is een verzekering afsluiten?",
+        "antwoord": "Overdragen. Een ander draagt het risico mee, maar het risico is er nog wel."
+      }
+    ],
+    "kern": "Bij een risico kun je het verkleinen, vermijden, overdragen of bewust accepteren. Alleen niets doen en er niet over nadenken is geen keuze."
   }
 ]

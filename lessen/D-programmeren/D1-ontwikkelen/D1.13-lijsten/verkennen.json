@@ -2,13 +2,17 @@
   {
     "component": "LijstSpoor",
     "dia": 7,
-    "slug": "de-index-telt-stappen",
-    "titel": "De index telt de stappen vanaf het begin",
-    "intro": "Een lijst is één naam met een rij vakjes. Onder elk vakje staat de index. Klik op **Volgende**: bij elke stap voert de computer één regel uit en zie je in welk vakje hij kijkt.",
+    "slug": "de-index-van-een-lijst",
+    "titel": "De index van een lijst",
+    "intro": "Een lijst is één variabele met een rij vakjes, de elementen. Onder elk vakje staat de index: het nummer van die plek in de lijst. Je pakt een element met de naam van de lijst en de index tussen rechte haken, zoals `cijfers[3]`. De index begint bij 0. Klik op **Volgende**: bij elke stap voert de computer één regel uit en zie je in welk vakje hij kijkt.",
+    "begrippen": [
+      { "term": "Element", "uitleg": "Eén waarde in een lijst, in één vakje." },
+      { "term": "Index", "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0: de index telt het aantal stappen vanaf het begin." }
+    ],
     "opdrachten": [
       { "vraag": "Wat zit er in `cijfers[0]` en in `cijfers[3]`? Voorspel eerst, klik dan.", "antwoord": "`cijfers[0]` is 7 en `cijfers[3]` is 6. De index telt het aantal stappen vanaf het begin: index 0 is nul stappen, het eerste vakje." },
       { "vraag": "In de laatste regel staat `cijfers[plek + 1]`, met `plek = 1`. Wat komt er uit, en in welke volgorde rekent de computer?", "antwoord": "`8`. Eerst rekent hij uit wat tussen de haken staat: 1 + 1 = 2. Dan kijkt hij in vakje 2." },
-      { "vraag": "Hoe heet het eerste vakje van de lijst, 1 of 0?", "antwoord": "0. Een lijst van vijf vakjes heeft index 0, 1, 2, 3 en 4." }
+      { "vraag": "Welke index heeft het eerste vakje van de lijst, 1 of 0?", "antwoord": "0. Een lijst van vijf vakjes heeft index 0, 1, 2, 3 en 4." }
     ],
     "kern": "De index van een lijst begint bij 0: het is het aantal stappen vanaf het begin. Tussen de haken mag ook een berekening staan."
   },
@@ -16,8 +20,12 @@
     "component": "LijstSpoor",
     "dia": 9,
     "slug": "het-laatste-element",
-    "titel": "Het laatste element heeft index len min 1",
-    "intro": "Dezelfde lijst van vijf cijfers. Klik op **Volgende** en kijk wat `len` doet, wat de laatste index is, en wat er gebeurt als je een vakje wilt dat er niet is.",
+    "titel": "Het laatste element",
+    "intro": "Met `len` vraag je hoeveel elementen een lijst heeft. Omdat de index bij 0 begint, is de index van het laatste element altijd één minder dan de lengte. Vraag je een index die niet bestaat, dan stopt Python met een foutmelding. Dezelfde lijst van vijf cijfers staat hier links in de code en rechts als rij vakjes. Klik op **Volgende** en kijk wat `len` doet, wat de laatste index is en wat er gebeurt bij een vakje dat er niet is.",
+    "begrippen": [
+      { "term": "Index", "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0." },
+      { "term": "IndexError", "uitleg": "De foutmelding van Python als je een index vraagt die niet in de lijst bestaat." }
+    ],
     "opdrachten": [
       { "vraag": "De lijst heeft 5 vakjes. Wat is de index van het laatste vakje, en waarom niet 5?", "antwoord": "4. De index begint bij 0, dus het laatste vakje is `len(cijfers) - 1`: 5 - 1 = 4." },
       { "vraag": "Wat gebeurt er bij `print(cijfers[5])`?", "antwoord": "Er is geen vakje 5, dus Python stopt met `IndexError: list index out of range`." },
@@ -28,9 +36,13 @@
   {
     "component": "LijstSpoor",
     "dia": 11,
-    "slug": "een-vakje-overschrijven",
-    "titel": "Een vakje in een lijst overschrijven",
-    "intro": "Je kunt een vakje van een lijst een nieuwe waarde geven. Klik op **Volgende** en kijk welke vakjes oplichten.",
+    "slug": "een-lijstvakje-overschrijven",
+    "titel": "Een lijstvakje overschrijven",
+    "intro": "Je kunt één element van een lijst een nieuwe waarde geven. Je schrijft links van het `=` de lijst met de index, en rechts de nieuwe waarde. De oude waarde in dat vakje is dan weg, de andere vakjes blijven staan. Links staat de code, rechts de lijst als rij vakjes. Klik op **Volgende** en kijk welke vakjes oplichten.",
+    "begrippen": [
+      { "term": "Element", "uitleg": "Eén waarde in een lijst, in één vakje." },
+      { "term": "Index", "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0." }
+    ],
     "opdrachten": [
       { "vraag": "Wat is de lijst na regel 2, `cijfers[1] = 6`?", "antwoord": "`[7, 6, 8]`. Het vakje met index 1 had 5. De 5 is overschreven en weg." },
       { "vraag": "Regel 3 is `cijfers[0] = cijfers[0] + 1`. Wat staat er daarna in de lijst, en in welke volgorde rekent de computer?", "antwoord": "`[8, 6, 8]`. Eerst rechts: in vakje 0 zit 7, plus 1 is 8. Dan links: de 8 gaat in vakje 0." },
@@ -41,9 +53,13 @@
   {
     "component": "LijstSpoor",
     "dia": 12,
-    "slug": "append-voegt-een-vakje-toe",
-    "titel": "Met append komt er achteraan een vakje bij",
-    "intro": "Je begint met een lege lijst. Met `append` zet je er steeds een waarde achteraan bij. Klik op **Volgende** en kijk hoe de lijst groeit.",
+    "slug": "elementen-toevoegen",
+    "titel": "Elementen toevoegen met append",
+    "intro": "Een lijst mag klein beginnen en groeien. Je begint met een lege lijst, `[]`, en zet er met `append` steeds een waarde achteraan bij. Het nieuwe vakje krijgt de volgende index. Links staat de code, rechts de lijst als rij vakjes. Klik op **Volgende** en kijk hoe de lijst groeit.",
+    "begrippen": [
+      { "term": "Lege lijst", "uitleg": "Een lijst zonder elementen, geschreven als `[]`. De naam bestaat, maar er zijn nog geen vakjes." },
+      { "term": "Index", "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0." }
+    ],
     "opdrachten": [
       { "vraag": "Hoeveel vakjes heeft `scores` direct na regel 1, `scores = []`?", "antwoord": "Nul. Een lege lijst heeft de naam, maar nog geen vakjes. `len(scores)` zou 0 zijn." },
       { "vraag": "Welke index krijgt het vakje dat `append(30)` toevoegt?", "antwoord": "Index 1. Het komt achteraan, na het vakje met 12 (index 0)." },

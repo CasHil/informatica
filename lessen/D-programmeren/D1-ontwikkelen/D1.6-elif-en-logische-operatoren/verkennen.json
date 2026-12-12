@@ -3,8 +3,12 @@
     "component": "Sorteerder",
     "dia": 4,
     "slug": "losse-ifs",
-    "titel": "Drie losse ifs: langs hoeveel vragen komt een leeftijd?",
-    "intro": "Drie `if`-vragen onder elkaar bepalen de prijs van een kaartje. Een munt met de leeftijd valt langs de vragen en laat een bakje met een prijs achter als de vraag `True` is. Klik op **Volgende**. Voorspel eerst wat er op het scherm komt. Bij 'Probeer zelf' kun je andere leeftijden kiezen.",
+    "titel": "Losse if-vragen",
+    "intro": "Als je meerdere `if`-vragen onder elkaar zet, stelt Python ze allemaal, ook als een eerdere vraag al `True` was. In dit programma bepalen drie `if`-vragen de prijs van een kaartje, afhankelijk van de leeftijd. Links staat de code, rechts valt een munt met de leeftijd langs de vragen. Is een vraag `True`, dan laat de munt een bakje met een prijs achter. Voorspel eerst wat er op het scherm komt en klik dan op **Volgende**. Bij 'Probeer zelf' kies je andere leeftijden.",
+    "begrippen": [
+      { "term": "if", "uitleg": "Een vraag in een programma. Alleen als het antwoord `True` is, draait het ingesprongen blok eronder." },
+      { "term": "Uitvoer", "uitleg": "Alles wat het programma op het scherm zet." }
+    ],
     "stappenMax": 15,
     "instellingen": {
       "waarden": { "label": "De leeftijden", "uitleg": "Getallen, gescheiden door komma's (hoogstens 3).", "max": 3 }
@@ -14,14 +18,18 @@
       { "vraag": "Wat komt er op het scherm bij de leeftijd 8? Is dat wat het programma bedoelt?", "antwoord": "Twee regels: `5 euro` en `8 euro`. Dat is fout: een kind van 8 moet één prijs betalen. `8 < 12` en `8 < 18` zijn allebei `True`." },
       { "vraag": "Zet de leeftijd op 12. Wat komt er op het scherm?", "antwoord": "Alleen `8 euro`: `12 < 12` is `False`, `12 < 18` is `True` en `12 >= 18` is `False`." }
     ],
-    "kern": "Bij losse `if`s stelt Python elke vraag opnieuw, ook als een eerdere al `True` was. Passen er meer vragen, dan krijg je meer regels uitvoer."
+    "kern": "Bij losse `if`s stelt Python elke vraag opnieuw, ook als een eerdere al `True` was. Zijn er meer vragen `True`, dan krijg je meer regels uitvoer."
   },
   {
     "component": "Sorteerder",
     "dia": 7,
-    "slug": "elif-stopt-bij-true",
-    "titel": "Met elif stopt de munt bij de eerste True",
-    "intro": "Dezelfde prijzen, maar nu met `elif` en `else`. De munt valt langs de vragen en stopt in het eerste bakje waar de vraag `True` is. De rest van de keten wordt overgeslagen. Klik op **Volgende**. Bij 'Probeer zelf' kun je andere leeftijden kiezen.",
+    "slug": "if-elif-else",
+    "titel": "if, elif en else",
+    "intro": "Met `elif` (kort voor ‘anders als’) en `else` (‘anders’) maak je van losse vragen één keten. Python stelt de vragen van boven naar beneden en stopt bij de eerste vraag die `True` is. Daardoor draait er precies één blok. Links staat de code, rechts valt een munt met de leeftijd langs de vragen en stopt in het eerste bakje waar de vraag `True` is. Klik op **Volgende**. Bij 'Probeer zelf' kies je andere leeftijden.",
+    "begrippen": [
+      { "term": "Blok", "uitleg": "De ingesprongen regels onder een `if`, `elif` of `else`. Ze horen samen bij die vraag." },
+      { "term": "Uitvoer", "uitleg": "Alles wat het programma op het scherm zet." }
+    ],
     "stappenMax": 12,
     "instellingen": {
       "waarden": { "label": "De leeftijden", "uitleg": "Getallen, gescheiden door komma's (hoogstens 3).", "max": 3 }
@@ -36,15 +44,18 @@
   {
     "component": "Sorteerder",
     "dia": 9,
-    "slug": "de-volgorde-telt",
-    "titel": "Waarom telt de volgorde van de vragen?",
-    "intro": "Dit programma heeft dezelfde vragen als net, maar in een andere volgorde: eerst `< 18`, dan `< 12`. Een kind van 8 zou 5 euro moeten betalen. Klik op **Volgende** en kijk wat het programma doet.",
+    "slug": "volgorde-van-elif",
+    "titel": "De volgorde van elif",
+    "intro": "In een keten met `elif` wint de eerste vraag die `True` is. Daarom maakt het uit in welke volgorde je de vragen zet. Dit programma heeft dezelfde vragen en prijzen als bij de vorige keten, maar de vragen staan in een andere volgorde: eerst `< 18`, dan `< 12`. Een kind van 8 hoort 5 euro te betalen. Klik op **Volgende** en kijk wat het programma doet.",
+    "begrippen": [
+      { "term": "elif", "uitleg": "Kort voor ‘anders als’. Een extra vraag die alleen wordt gesteld als alle vragen ervoor `False` waren." }
+    ],
     "stappenMax": 12,
     "instellingen": {
       "waarden": { "label": "De leeftijden", "uitleg": "Getallen, gescheiden door komma's (hoogstens 3).", "max": 3 }
     },
     "opdrachten": [
-      { "vraag": "Wat betaalt een kind van 8 in dit programma? Klopt dat met wat we willen?", "antwoord": "`8 euro`. Nee: een kind van 8 hoort 5 euro te betalen. De eerste vraag `8 < 18` is al `True`, dus de keten stopt daar." },
+      { "vraag": "Wat betaalt een kind van 8 in dit programma? Is dat de bedoeling?", "antwoord": "`8 euro`. Nee: een kind van 8 hoort 5 euro te betalen. De eerste vraag `8 < 18` is al `True`, dus de keten stopt daar." },
       { "vraag": "Probeer de leeftijd 5. Wat komt eruit, en kan dit programma ooit `5 euro` laten zien?", "antwoord": "Ook `8 euro`. De vraag `< 12` wordt nooit bereikt: wie jonger is dan 12, is ook jonger dan 18 en stopt al bij de eerste vraag." },
       { "vraag": "Hoe repareer je het programma?", "antwoord": "Zet de vragen in de goede volgorde: eerst de strengste, `< 12`, dan `< 18`. Bij een `elif`-keten telt de volgorde." }
     ],
@@ -53,9 +64,20 @@
   {
     "component": "Waarheid",
     "dia": 10,
-    "slug": "and-allebei-true",
-    "titel": "and: allebei moeten True zijn",
-    "intro": "Om naar binnen te mogen moet je 16 of ouder zijn én een kaartje hebben. Elke rij is een mogelijk geval. Voorspel bij elke rij of je naar binnen mag en klik dan op **Volgende**. De laatste klik toont het woord dat Python hiervoor heeft.",
+    "slug": "and",
+    "titel": "De voorwaarde and",
+    "intro": "Soms hangt een besluit van twee dingen tegelijk af. Met `and` verbind je twee vergelijkingen: het geheel is alleen `True` als allebei `True` zijn. Neem de regel ‘je mag naar binnen als je 16 of ouder bent en een kaartje hebt’. In de tabel staan alle vier de mogelijke gevallen, elk met een vraagteken bij de uitkomst. Bedenk bij elke rij of je naar binnen mag en klik dan op **Volgende**. De laatste klik toont de regel in Python.",
+    "begrippen": [
+      { "term": "True en False", "uitleg": "De twee uitkomsten van een vergelijking: waar of niet waar. In de tabel staan ze als ja en nee." }
+    ],
+    "onderschriften": [
+      "De vier mogelijke gevallen staan in de tabel. Bedenk bij elke rij zelf of je naar binnen mag.",
+      "Je bent 16 of ouder én hebt een kaartje: ja, je mag naar binnen. Beide voorwaarden kloppen.",
+      "Je bent 16 of ouder, maar hebt geen kaartje: nee. Eén voorwaarde klopt niet, dus je mag niet naar binnen.",
+      "Je bent jonger dan 16, maar hebt wel een kaartje: nee. Weer klopt één voorwaarde niet.",
+      "Je bent jonger dan 16 en hebt geen kaartje: nee. Ook hier klopt geen van beide.",
+      "Dit heet in Python `and`. Alleen als beide kanten `True` zijn, is het geheel `True`."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel alle vier de rijen. In hoeveel van de vier mag je naar binnen?", "antwoord": "In één: alleen als je 16 of ouder bent en een kaartje hebt (ja, ja)." },
       { "vraag": "Je hebt een kaartje maar bent jonger dan 16. Mag je naar binnen?", "antwoord": "Nee. Bij `and` is één `False` genoeg om de hele uitkomst `False` te maken." },
@@ -66,13 +88,24 @@
   {
     "component": "Waarheid",
     "dia": 11,
-    "slug": "or-een-true-is-genoeg",
-    "titel": "or: één True is genoeg",
-    "intro": "Je krijgt korting met een schoolpas of met een kortingsbon. Elke rij is een mogelijk geval. Voorspel bij elke rij of je korting krijgt en klik dan op **Volgende**. De laatste klik toont het woord dat Python hiervoor heeft.",
+    "slug": "or",
+    "titel": "De voorwaarde or",
+    "intro": "Met `or` verbind je twee vergelijkingen op een andere manier dan met `and`: het geheel is `True` als minstens één van de twee `True` is. Neem de regel ‘je krijgt korting met een schoolpas of met een kortingsbon’. In de tabel staan alle vier de mogelijke gevallen, elk met een vraagteken bij de uitkomst. Bedenk bij elke rij of je korting krijgt en klik dan op **Volgende**. De laatste klik toont de regel in Python.",
+    "begrippen": [
+      { "term": "True en False", "uitleg": "De twee uitkomsten van een vergelijking: waar of niet waar. In de tabel staan ze als ja en nee." }
+    ],
+    "onderschriften": [
+      "De vier mogelijke gevallen staan in de tabel. Bedenk bij elke rij zelf of je korting krijgt.",
+      "Je hebt een schoolpas én een kortingsbon: ja, je krijgt korting. Allebei mag ook.",
+      "Je hebt een schoolpas, maar geen kortingsbon: ja. Eén van de twee is genoeg.",
+      "Je hebt geen schoolpas, maar wel een kortingsbon: ja. Ook nu is één genoeg.",
+      "Je hebt geen schoolpas en geen kortingsbon: nee. Alleen hier klopt geen van beide.",
+      "Dit heet in Python `or`. Het geheel is `True` als minstens één kant `True` is."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel alle vier de rijen. In hoeveel van de vier krijg je korting?", "antwoord": "In drie: alleen als je geen van beide hebt (nee, nee), krijg je geen korting." },
       { "vraag": "Je hebt allebei, een schoolpas én een bon. Krijg je dan korting?", "antwoord": "Ja. Bij `or` is het genoeg dat minstens één kant `True` is, en allebei mag ook." },
-      { "vraag": "Hoe verschilt dit van `and` uit de vorige visualisatie?", "antwoord": "Bij `and` moet alles `True` zijn en is er één geval dat slaagt. Bij `or` is één `True` genoeg en faalt alleen het geval waarin allebei `False` zijn." }
+      { "vraag": "Hoe verschilt dit van `and`?", "antwoord": "Bij `and` moet alles `True` zijn, dus slaagt maar één van de vier gevallen. Bij `or` is één `True` genoeg, en mislukt alleen het geval waarin allebei `False` zijn." }
     ],
     "kern": "`a or b` is `True` als minstens één van de twee `True` is."
   }

@@ -2,39 +2,109 @@
   {
     "component": "PersonaKeuze",
     "dia": 5,
-    "slug": "welk-startscherm-past-bij-wie",
-    "titel": "Welk startscherm past bij wie?",
-    "intro": "Leenhoek is een verzonnen bibliotheek-app met vier mogelijke startschermen, A tot en met D. Per stap komt er één persoon bij. Kies eerst zelf welk scherm bij die persoon past en klik dan op **Volgende**. Het scherm dat past wordt gemarkeerd.",
+    "slug": "ontwerpen-voor-een-persoon",
+    "titel": "Ontwerpen voor een persoon",
+    "intro": "Er bestaat geen beste scherm voor iedereen. Welk scherm het best werkt, hangt af van wie de gebruiker is, wat hij wil en waar hij is. Leenhoek is een verzonnen bibliotheek-app met vier mogelijke startschermen, A tot en met D. Per stap komt er één persoon bij. Kies eerst zelf welk scherm bij die persoon past en klik dan op **Volgende**. Het scherm dat past wordt gemarkeerd.",
+    "begrippen": [
+      {
+        "term": "Startscherm",
+        "uitleg": "Het eerste scherm dat je ziet als je een app opent."
+      }
+    ],
+    "onderschriften": [
+      "Vier mogelijke startschermen voor Leenhoek: A een zoekbalk met resultaten, B drie grote knoppen, C Mijn boeken met datum en D aanbevelingen met omslagen. Straks komt er steeds één persoon bij.",
+      "Bep, 74, wil een boek verlengen voor de boete begint. Ze zit op de tablet en haar bril ligt in de andere kamer. Scherm B past: drie grote knoppen, voor één ding en zonder kleine tekst.",
+      "Sam, 16, zoekt voor vrijdag een boek voor een boekverslag. Hij zit in de bus met één hand. Scherm A past: een zoekbalk met direct resultaat.",
+      "Yusuf, 35, leent drie kinderboeken en vergeet elke week de datum. Scherm C past: Mijn boeken, met de datum erbij.",
+      "Scherm D, aanbevelingen met omslagen, past bij niemand van de drie. Het ziet er mooi uit, maar voor wie is het gemaakt?"
+    ],
     "opdrachten": [
-      { "vraag": "Bep (74) wil een boek verlengen voor de boete begint. Ze zit op de tablet en haar bril ligt in de andere kamer. Welk scherm kies je?", "antwoord": "B, drie grote knoppen. Ze wil één ding en kan kleine tekst niet goed lezen." },
-      { "vraag": "Sam (16) zoekt vrijdag een boek voor een boekverslag, in de bus met één hand. En Yusuf (35) leent drie kinderboeken en vergeet elke week de datum. Welke schermen horen erbij?", "antwoord": "Sam: A, een zoekbalk met direct resultaat. Yusuf: C, Mijn boeken met de datum erbij." },
-      { "vraag": "Ga naar de laatste stap. Bij wie past scherm D (aanbevelingen met omslagen)? Wat zegt dat?", "antwoord": "Bij niemand van de drie. Het ziet er mooi uit, maar het is gemaakt voor wie het ontwerpt. Het beste scherm hangt af van voor wie je ontwerpt." }
+      {
+        "vraag": "Bep (74) wil een boek verlengen voor de boete begint. Ze zit op de tablet en haar bril ligt in de andere kamer. Welk scherm kies je?",
+        "antwoord": "B, drie grote knoppen. Ze wil één ding en kan kleine tekst niet goed lezen."
+      },
+      {
+        "vraag": "Sam (16) zoekt vrijdag een boek voor een boekverslag, in de bus met één hand. En Yusuf (35) leent drie kinderboeken en vergeet elke week de datum. Welke schermen horen erbij?",
+        "antwoord": "Sam: A, een zoekbalk met direct resultaat. Yusuf: C, Mijn boeken met de datum erbij."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Bij wie past scherm D (aanbevelingen met omslagen)? Wat zegt dat?",
+        "antwoord": "Bij niemand van de drie. Het ziet er mooi uit, maar het is gemaakt voor wie het ontwerpt. Het beste scherm hangt af van voor wie je ontwerpt."
+      }
     ],
     "kern": "Er is geen beste scherm voor iedereen. Wat het beste is, hangt af van wie de gebruiker is, wat hij wil en waar hij is."
   },
   {
     "component": "PersonaKaart",
     "dia": 9,
-    "slug": "de-persona-lars",
-    "titel": "Een persona: wie is Lars?",
-    "intro": "Zaalklaar (verzonnen) is een app waarmee je laat weten of je komt trainen. Een persona is één verzonnen persoon voor wie je ontwerpt. Bedenk wat er bij elke regel zou moeten staan en klik dan op **Volgende**.",
+    "slug": "de-persona",
+    "titel": "De persona",
+    "intro": "Een persona is één verzonnen persoon voor wie je ontwerpt. Hij heeft een naam, een doel in de app en een frustratie. Zo denk je bij het ontwerpen aan één mens en niet aan een hele groep. Zaalklaar (verzonnen) is een app waarmee je laat weten of je komt trainen. Bedenk wat er bij elke regel zou moeten staan en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Persona",
+        "uitleg": "Een verzonnen persoon voor wie je ontwerpt, met een naam, een doel en een frustratie. Zo ontwerp je voor één mens in plaats van voor een groep."
+      },
+      {
+        "term": "Frustratie",
+        "uitleg": "Wat de persona dwarszit of ergert bij het gebruiken van de app."
+      }
+    ],
+    "onderschriften": [
+      "Een lege persona voor de app Zaalklaar. We vullen drie regels in: naam en leeftijd, doel en frustratie.",
+      "Naam en leeftijd: Lars, 15. Een naam en leeftijd helpen je om aan één mens te denken, in plaats van aan jongeren in het algemeen.",
+      "Doel: voor 18:00 laten weten of hij komt trainen. Niet sporten: dat is te vaag. Dit doel in de app kun je meten, het lukt of het lukt niet.",
+      "Frustratie: elke keer inloggen en zijn team zoeken tussen veertien teams. Hier zie je wat je kunt verbeteren."
+    ],
     "opdrachten": [
-      { "vraag": "Waarom begin je met een naam en leeftijd, bijvoorbeeld Lars, 15, en niet met jongeren?", "antwoord": "Zo ontwerp je voor één mens in plaats van voor een groep. Je kunt je Lars voorstellen en niet jongeren." },
-      { "vraag": "Het doel van Lars is niet sporten. Wat is het wel, en waarom?", "antwoord": "Voor 18:00 laten weten of hij komt trainen. Sporten is te vaag. Dit doel kun je meten: lukt het wel of niet." },
-      { "vraag": "Wat vertelt de frustratie je?", "antwoord": "Wat je kunt verbeteren: elke keer inloggen en zijn team zoeken tussen veertien teams." }
+      {
+        "vraag": "Waarom begin je met een naam en leeftijd, bijvoorbeeld Lars, 15, en niet met jongeren?",
+        "antwoord": "Zo ontwerp je voor één mens in plaats van voor een groep. Je kunt je Lars voorstellen en niet jongeren."
+      },
+      {
+        "vraag": "Het doel van Lars is niet sporten. Wat is het wel, en waarom?",
+        "antwoord": "Voor 18:00 laten weten of hij komt trainen. Sporten is te vaag. Dit doel kun je meten: het lukt wel of niet."
+      },
+      {
+        "vraag": "Wat vertelt de frustratie je?",
+        "antwoord": "Wat je kunt verbeteren: elke keer inloggen en zijn team zoeken tussen veertien teams."
+      }
     ],
     "kern": "Een persona is één verzonnen persoon met een naam, een doel in de app en een frustratie. Drie vragen: wie is het, wat wil hij, wat gaat er mis?"
   },
   {
     "component": "PersonaKaart",
     "dia": 12,
-    "slug": "een-scenario-in-vijf-zinnen",
-    "titel": "Een scenario in vijf zinnen",
-    "intro": "Een scenario is het verhaal van één taak van de persona. Lars van Zaalklaar staat bovenaan. Met **Volgende** komen de vijf zinnen van het scenario, met wat elke zin doet.",
+    "slug": "het-scenario",
+    "titel": "Het scenario",
+    "intro": "Een scenario is het korte verhaal van één taak van een persona: wat wil hij en wat gebeurt er? Zo zie je in een situatie waar het misgaat. Een persona is één verzonnen persoon voor wie je ontwerpt. Hier is dat Lars van Zaalklaar (een verzonnen app waarmee je laat weten of je komt trainen). Hij staat klein bovenaan. Met **Volgende** komen de vijf zinnen van het scenario, met wat elke zin doet.",
+    "begrippen": [
+      {
+        "term": "Persona",
+        "uitleg": "Een verzonnen persoon voor wie je ontwerpt, met een naam, een doel en een frustratie. Zo ontwerp je voor één mens in plaats van voor een groep."
+      }
+    ],
+    "onderschriften": [
+      "Lars, 15, wil voor 18:00 laten weten of hij komt trainen. Dat is zijn persona. Straks komt zijn scenario: vijf zinnen over één taak.",
+      "Aanleiding: waarom nu? Lars fietst naar huis en bedenkt dat hij morgen een toets heeft.",
+      "Wens: wat hij wil. Hij wil zijn trainer laten weten dat hij niet komt. Dit is het doel van de persona, nu in een situatie.",
+      "Eerste stap: wat hij doet. Hij opent Zaalklaar en moet eerst weer inloggen. Je schrijft op wat hij doet en niet de naam van het scherm.",
+      "Hindernis: daarna zoekt hij zijn team tussen veertien teams. Dit is de frustratie van de persona, in een situatie.",
+      "Afloop: het lukt pas thuis, te laat voor de trainer. De oplossing staat er niet in: die bedenk je later bij het ontwerpen."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst wat de eerste zin is. Welk soort zin is dat?", "antwoord": "De aanleiding: waarom nu? Lars fietst naar huis en bedenkt dat hij morgen een toets heeft." },
-      { "vraag": "Zoek de zin met de moeite. Wat is het verschil met de frustratie van de persona?", "antwoord": "De hindernis: hij zoekt zijn team tussen veertien teams. Dit is de frustratie van de persona, maar nu in een situatie." },
-      { "vraag": "Hoeveel zinnen zijn het, en staat de oplossing erin?", "antwoord": "Vijf zinnen over één taak, en geen oplossing. De oplossing bedenk je later bij het ontwerpen." }
+      {
+        "vraag": "Voorspel eerst wat de eerste zin is. Welk soort zin is dat?",
+        "antwoord": "De aanleiding: waarom nu? Lars fietst naar huis en bedenkt dat hij morgen een toets heeft."
+      },
+      {
+        "vraag": "Zoek de zin met de moeite. Wat is het verschil met de frustratie van de persona?",
+        "antwoord": "De hindernis: hij zoekt zijn team tussen veertien teams. Dit is de frustratie van de persona, maar nu in een situatie."
+      },
+      {
+        "vraag": "Hoeveel zinnen zijn het, en staat de oplossing erin?",
+        "antwoord": "Vijf zinnen over één taak, en geen oplossing. De oplossing bedenk je later bij het ontwerpen."
+      }
     ],
     "kern": "Een scenario is een korte reeks zinnen over één persona en één taak: aanleiding, wens, eerste stap, hindernis en afloop."
   }

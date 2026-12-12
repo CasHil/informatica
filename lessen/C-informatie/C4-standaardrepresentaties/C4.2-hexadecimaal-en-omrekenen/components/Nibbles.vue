@@ -47,7 +47,7 @@ const zeg = computed(() => {
       `${props.bits.length} bits achter elkaar. Veel te lang om foutloos over te schrijven.`,
       'Verdeel de bits in groepjes van vier.',
       'Elk groepje is een getal van 0 tot en met 15.',
-      'Zoals 10, 11 en 14: twee cijfers voor één groepje. Dat geeft verwarring.',
+      'Een groepje van 10 tot en met 15 is een getal van twee cijfers, in geel. Dan weet je niet meer waar het ene groepje ophoudt en het volgende begint.',
       'Geef elk getal van 0 tot en met 15 één eigen teken. Na de 9 komen de letters A tot en met F.',
     ][s]
   }

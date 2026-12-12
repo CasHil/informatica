@@ -1,9 +1,26 @@
 [
   {
     "component": "Ledenlijst",
-    "slug": "wie-is-noor-in-de-lijst",
-    "titel": "Wie is Noor in de ledenlijst?",
-    "intro": "Zwemclub De Brasem heeft een lijst met 12 leden gelekt, zonder namen (verzonnen). Je weet drie dingen over Noor. Met **Volgende** voeg je een feit toe en zie je welke rijen nog kunnen kloppen.",
+    "slug": "een-lijst-zonder-namen",
+    "titel": "Een lijst zonder namen",
+    "begrippen": [
+      {
+        "term": "Anoniem",
+        "uitleg": "Gegevens zijn anoniem als je er niet uit kunt afleiden over wie ze gaan. Alleen de namen weglaten is daarvoor meestal niet genoeg."
+      },
+      {
+        "term": "Bijzonderheid",
+        "uitleg": "In deze lijst een medische eigenschap van een lid, zoals astma of diabetes. Zulke gegevens zijn gevoelig: je wilt niet dat ze bij een bekende naam terechtkomen."
+      }
+    ],
+    "intro": "Een lijst met gegevens over mensen lijkt veilig als de namen eruit zijn. Maar is hij dan ook echt anoniem? Zwemclub De Brasem heeft een lijst met 12 leden gelekt, zonder namen (verzonnen). Per lid staan er een geboortejaar, een postcode, het geslacht en een bijzonderheid in. Je weet drie gewone dingen over Noor, een lid van de club. Met **Volgende** voeg je een feit toe en zie je welke rijen nog kunnen kloppen: de andere rijen worden vaag.",
+    "stappen": 3,
+    "onderschriften": [
+      "De gelekte lijst met 12 leden, zonder namen. Onderaan komen straks drie feiten over Noor. Nu passen alle 12 rijen.",
+      "Feit 1: Noor is geboren in 2011. Nog 4 rijen passen (rij 3, 7, 10 en 12), de andere 8 worden vaag.",
+      "Feit 2: Noor woont in postcode 7412. Nog 2 rijen passen: rij 3 en rij 10.",
+      "Feit 3: Noor is een meisje. Nog maar 1 rij past: rij 3. Dat is Noor, en in haar rij staat dat zij astma heeft."
+    ],
     "opdrachten": [
       {
         "vraag": "Hoeveel leden passen bij \"geboren in 2011\"? En na het tweede feit (postcode 7412)? En na het derde (een meisje)?",
@@ -25,7 +42,24 @@
     "dia": 10,
     "slug": "gegevens-grover-maken",
     "titel": "Gegevens grover maken",
-    "intro": "Dezelfde ledenlijst, maar nu maak je de gegevens grover. Met **Volgende** wordt eerst de postcode grover, dan het geboortejaar, en daarna verdwijnt het geslacht. Rechts zie je hoe groot de kleinste groep is (k) en welke vragen de club nog kan beantwoorden.",
+    "begrippen": [
+      {
+        "term": "Grover maken",
+        "uitleg": "Een gegeven minder precies maken: een postcode van 4 cijfers wordt een postcode van 3 cijfers met een ster (741*), en een geboortejaar wordt een periode (2010 of 2011)."
+      },
+      {
+        "term": "k (kleinste groep)",
+        "uitleg": "Het aantal leden in de kleinste groep van leden met precies dezelfde gegevens (geboortejaar, postcode en geslacht). Bij k = 3 valt elk lid samen met minstens twee anderen, dus je kunt hem er niet uitpikken."
+      }
+    ],
+    "intro": "Als gewone gegevens samen een persoon verraden, kun je de gegevens grover maken. Dan lijken meer mensen op elkaar. Hier zie je dezelfde ledenlijst van zwemclub De Brasem. Rechts staat hoe groot de kleinste groep is (k) en hoeveel leden nog een eigen rij hebben (geel). Daaronder staat welke vragen de club nog kan beantwoorden. Met **Volgende** wordt eerst de postcode grover, dan het geboortejaar, en daarna verdwijnt het geslacht.",
+    "stappen": 3,
+    "onderschriften": [
+      "De lijst zoals hij was. Elk van de 12 leden heeft een unieke combinatie (rijen geel), dus de kleinste groep is 1. De kolom Groep laat per lid zien hoeveel leden dezelfde gegevens hebben.",
+      "De postcode is grover: 7412 wordt 741*. Nu hebben nog maar 4 leden een eigen rij. De kleinste groep is nog 1. De vraag naar postcode 7411 kan de club niet meer beantwoorden.",
+      "Ook het geboortejaar is grover (2010 of 2011, 2012 of 2013). Niemand heeft nog een eigen rij en de kleinste groep is 2. De vraag naar leden geboren in 2013 vervalt.",
+      "Het geslacht is weggelaten. Nu is de kleinste groep 3: elk lid valt samen met minstens twee anderen. De vraag naar het aantal meisjes vervalt, maar de vraag naar diabetes kan nog."
+    ],
     "opdrachten": [
       {
         "vraag": "Hoeveel leden hebben er na elke stap nog een eigen rij?",
@@ -49,9 +83,24 @@
   {
     "component": "Ledenlijst",
     "dia": 13,
-    "slug": "groep-met-dezelfde-bijzonderheid",
-    "titel": "Als iedereen in de groep hetzelfde heeft",
-    "intro": "Na het grover maken zit iedereen in een groep van minstens 3. Met **Volgende** markeer je een groep van drie leden. Kijk goed naar wat zij gemeen hebben.",
+    "slug": "gevoelig-gegeven-in-een-groep",
+    "titel": "Gevoelig gegeven in een groep",
+    "begrippen": [
+      {
+        "term": "k (kleinste groep)",
+        "uitleg": "Het aantal leden in de kleinste groep van leden met dezelfde gegroepeerde gegevens. Bij k = 3 valt elk lid samen met minstens twee anderen."
+      },
+      {
+        "term": "Bijzonderheid",
+        "uitleg": "In deze lijst een medische eigenschap van een lid, zoals astma of diabetes. Zulke gegevens zijn gevoelig."
+      }
+    ],
+    "intro": "Je hebt de gegevens zo grof gemaakt dat elk lid in een groep van minstens 3 zit (k = 3). Dat lijkt veilig. Maar wat staat er in de groep? Hier zie je de grove lijst van zwemclub De Brasem, met de bijzonderheid per lid. Klik op **Volgende**: een groep van drie leden wordt gemarkeerd. Kijk goed naar wat zij gemeen hebben.",
+    "stappen": 1,
+    "onderschriften": [
+      "De ledenlijst na het grover maken. De kleinste groep is 3. Voor elk lid kun je dus niet zien welke rij van hem is, maar misschien wel iets anders.",
+      "Een groep van drie leden is gemarkeerd: postcode 742*, geboren in 2010 of 2011. Alle drie hebben diabetes. Wie weet dat iemand tot deze groep hoort, weet dus ook dat hij diabetes heeft."
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar de gemarkeerde groep. Wat hebben de drie leden gemeen?",

@@ -1,9 +1,24 @@
 [
   {
     "component": "FoutSpoor",
-    "slug": "0-1-optellen-en-de-fout",
-    "titel": "0,1 steeds opnieuw optellen",
-    "intro": "De computer telt 0,1 steeds opnieuw bij zichzelf op: 10 keer, 100 keer en zo door tot 1 miljoen keer. Je zou de uitkomst 1, 10, 100 enzovoort verwachten. Met **Volgende** zie je de uitkomst van de volgende rij en hoe ver hij ernaast zit.",
+    "slug": "afrondfouten-bij-optellen",
+    "titel": "Afrondfouten bij optellen",
+    "intro": "Een computer kan het getal 0,1 niet precies opslaan, zoals je 1/3 niet precies als kommagetal kunt schrijven. Er zit een piepkleine afrondfout in. Tel je 0,1 steeds opnieuw bij zichzelf op, dan loopt die fout op. De tabel laat zien wat Python uitrekent als je 0,1 tien keer, honderd keer en zo door tot een miljoen keer optelt. Rechts staat hoe ver dat van het juiste getal zit. Klik op **Volgende** voor de volgende rij.",
+    "begrippen": [
+      {
+        "term": "Afwijking",
+        "uitleg": "Het verschil tussen wat de computer uitrekent en het juiste getal. Een heel klein getal schrijven we als `1,1 · 10⁻¹⁶`, dat is 0,00000000000000011."
+      }
+    ],
+    "onderschriften": [
+      "Zes rijen, van 10 tot 1 miljoen keer 0,1 optellen. Voorspel: komt Python precies uit op 1, 10, 100, enzovoort?",
+      "10 keer 0,1 optellen: Python komt uit op 0,9999999999999999 in plaats van 1. De afwijking is 1,1 · 10⁻¹⁶: heel klein, maar niet nul.",
+      "100 keer optellen: 9,99999999999998 in plaats van 10. De afwijking is 2,0 · 10⁻¹⁴, ongeveer 100 keer zo groot.",
+      "1000 keer optellen: 99,9999999999986 in plaats van 100. De afwijking is 1,4 · 10⁻¹².",
+      "10 000 keer optellen: 1000,0000000001588 in plaats van 1000. De afwijking is 1,6 · 10⁻¹⁰.",
+      "100 000 keer optellen: 10000,000000018848 in plaats van 10000. De afwijking is 1,9 · 10⁻⁸.",
+      "1 miljoen keer optellen: 100000,00000133288 in plaats van 100000. De afwijking is 1,3 · 10⁻⁶. Bij elke keer tien keer zoveel optellingen werd de fout ongeveer 100 keer zo groot."
+    ],
     "instellingen": {
       "vergelijk": {
         "label": "Vergelijk met \"aantal keer 0,1\"",
@@ -28,9 +43,19 @@
   },
   {
     "component": "TijdLus",
-    "slug": "een-lus-die-een-ronde-te-veel-draait",
-    "titel": "Een lus die een ronde extra draait",
-    "intro": "De lus `while t < 1.0: t = t + 0.1` moet 10 keer draaien. Je ziet de tijdlijn van 0 tot 1,1. Met **Volgende** komt er een stap bij.",
+    "slug": "een-lus-met-kommagetallen",
+    "titel": "Een lus met kommagetallen",
+    "intro": "Een `while`-lus draait zolang een voorwaarde klopt. Deze lus telt de tijd `t` steeds met 0,1 op, zolang `t < 1.0`. Je zou verwachten dat dat precies 10 keer gebeurt, want 10 keer 0,1 is 1. Maar de computer rekent met afgeronde kommagetallen. De tijdlijn loopt van 0 tot 1,1. Klik op **Volgende** voor een stap erbij. Onder de tijdlijn staat telkens wat de computer doet.",
+    "begrippen": [
+      {
+        "term": "Lus (`while`)",
+        "uitleg": "Een stukje programma dat opnieuw wordt uitgevoerd zolang de voorwaarde klopt. Hier: `t < 1.0` betekent dat `t` kleiner is dan 1."
+      },
+      {
+        "term": "Afrondfout",
+        "uitleg": "De computer slaat 0,1 niet precies op, maar zo dichtbij dat je het bijna nooit merkt. Bij optellen kan die kleine fout wel net verschil maken."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Voorspel: hoe vaak draait de lus? Klik door tot het einde.",

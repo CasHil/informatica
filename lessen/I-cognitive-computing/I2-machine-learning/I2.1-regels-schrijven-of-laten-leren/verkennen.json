@@ -1,39 +1,128 @@
 [
   {
     "component": "Berichten",
-    "slug": "waar-breekt-jouw-regel",
-    "titel": "Waar breekt jouw spamregel?",
-    "intro": "Je ziet zes berichten. Achter elk bericht staat nog een vraagteken: is het spam of niet? Bedenk eerst een eigen regel, bijvoorbeeld \"staat er **gratis** in, dan is het spam\". Klik daarna op **Volgende** om bericht voor bericht het goede antwoord te zien.",
-    "opdrachten": [
-      { "vraag": "Neem de regel \"staat er **gratis** in, dan is het spam\". Hoeveel van de zes berichten beoordeelt die regel fout?", "antwoord": "Twee. Bericht 3 (gratis kaartjes voor het concert) is geen spam, maar de regel zegt van wel. Bericht 6 (je hebt een pakket gewonnen) is wel spam, maar het woord gratis staat er niet in." },
-      { "vraag": "Pas je regel aan zodat bericht 3 goed gaat. Wat gebeurt er met de rest?", "antwoord": "Elke aanpassing lost één bericht op en breekt meestal weer een ander bericht. Een regel schrijven die voor alle berichten klopt, is bijna niet vol te houden." },
-      { "vraag": "Hoe zou je een programma zelf een regel kunnen laten vinden?", "antwoord": "Geef het veel voorbeelden die al goed beoordeeld zijn, en laat het zelf tellen welke woorden bij spam horen. Dat zie je op de volgende pagina's." }
+    "slug": "spam-herkennen-met-regels",
+    "titel": "Spam herkennen met regels",
+    "intro": "Een spamfilter beslist of een bericht ongewenst is. Je kunt daarvoor zelf een regel schrijven, bijvoorbeeld: staat er **gratis** in, dan is het spam. Hier zie je zes berichten met een vraagteken erachter. Klik op **Volgende** om bericht voor bericht het goede antwoord te zien, en kijk bij elk bericht of de regel **gratis** het goed had.",
+    "begrippen": [
+      {
+        "term": "Spam",
+        "uitleg": "Ongewenste berichten, vaak reclame of oplichting, die je niet wilt lezen."
+      },
+      {
+        "term": "Regel",
+        "uitleg": "Een vaste opdracht aan de computer: als dit in het bericht staat, dan doe je dat. Een mens schrijft de regel van tevoren."
+      }
     ],
-    "kern": "Een regel die je zelf schrijft, breekt bij berichten die je niet voorzag. Daarom laat je een programma liever leren uit voorbeelden."
+    "onderschriften": [
+      "Zes berichten, bij elk een vraagteken. De regel die we testen: staat er **gratis** in, dan is het spam.",
+      "Bericht 1, „klik hier voor gratis muziek”, is spam. De regel zegt ook spam, want er staat gratis in. Goed.",
+      "Bericht 2, „kun je morgen even bellen”, is geen spam. Er staat geen gratis in, dus de regel zegt ook geen spam. Goed.",
+      "Bericht 3, „gratis kaartjes voor het concert”, is geen spam. Maar er staat gratis in, dus de regel zegt spam. Fout.",
+      "Bericht 4, „claim nu je gratis prijs”, is spam. De regel zegt spam. Goed.",
+      "Bericht 5, „ik ben nu thuis”, is geen spam. De regel zegt geen spam. Goed.",
+      "Bericht 6, „je hebt een pakket gewonnen”, is spam. Er staat geen gratis in, dus de regel zegt geen spam. Fout. Totaal: de regel had 4 van de 6 goed."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Neem de regel „staat er **gratis** in, dan is het spam”. Hoeveel van de zes berichten beoordeelt die regel fout?",
+        "antwoord": "Twee. Bericht 3 (gratis kaartjes voor het concert) is geen spam, maar de regel zegt van wel. Bericht 6 (je hebt een pakket gewonnen) is wel spam, maar het woord gratis staat er niet in."
+      },
+      {
+        "vraag": "Pas de regel aan zodat bericht 3 goed gaat, bijvoorbeeld door „concert” uit te zonderen. Wat gebeurt er met de rest?",
+        "antwoord": "Elke aanpassing lost één bericht op en laat het volgende bericht weer fout gaan, bijvoorbeeld een spambericht over een concert. Een regel die voor alle berichten klopt, is bijna niet vol te houden."
+      },
+      {
+        "vraag": "Hoe zou je een programma zelf een regel kunnen laten vinden?",
+        "antwoord": "Geef het veel voorbeelden die al goed beoordeeld zijn, en laat het zelf tellen welke woorden bij spam horen."
+      }
+    ],
+    "kern": "Een regel die je zelf schrijft, gaat fout bij berichten die je niet voorzag. Daarom laat je een programma liever zelf leren uit voorbeelden."
   },
   {
     "component": "WoordScores",
-    "slug": "scores-leren-uit-voorbeelden",
-    "titel": "Woordscores leren uit voorbeelden",
-    "intro": "Een programma krijgt tien voorbeeldberichten, elk met het label spam of geen spam. Elk woord begint op score 0. Een woord in een spambericht gaat 1 omhoog, een woord in een gewoon bericht gaat 1 omlaag. Klik op **Volgende** om voorbeeld voor voorbeeld te zien hoe de balken veranderen.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst: welke woorden gaan omhoog bij het eerste voorbeeld (gratis prijs claim nu)? Klik dan.", "antwoord": "Alle vier de woorden: gratis, prijs, claim en nu gaan van 0 naar 1. Het is een spambericht." },
-      { "vraag": "Kijk naar de score van **gratis**. Die stijgt eerst naar 2 en zakt daarna naar 1. Bij welk voorbeeld zakt hij, en waarom?", "antwoord": "Bij voorbeeld 7, \"is de koffie gratis vandaag\". Dat is een gewoon bericht, dus elk woord erin gaat 1 omlaag, ook gratis." },
-      { "vraag": "Klik naar het eind. Welke woorden hebben de hoogste score?", "antwoord": "Nu, klik en hier, alle drie 3. Het programma kreeg nergens de regel \"klik is verdacht\": het kwam uit de tien voorbeelden." },
-      { "vraag": "Welke score heeft **de** aan het eind? Wat zegt dat?", "antwoord": "-3. Het komt in drie gewone berichten voor en in geen enkel spambericht, dus het wijst op geen spam." }
+    "slug": "woordscores-uit-voorbeelden",
+    "titel": "Woordscores uit voorbeelden",
+    "intro": "Een programma kan zelf leren welke woorden bij spam horen door te tellen in voorbeelden. Elk woord krijgt een score die begint op 0. Een woord in een spambericht gaat 1 omhoog, een woord in een gewoon bericht gaat 1 omlaag. Een woord telt per bericht maar één keer. Klik op **Volgende** om voorbeeld voor voorbeeld te zien hoe de balken veranderen.",
+    "begrippen": [
+      {
+        "term": "Voorbeeld",
+        "uitleg": "Een bericht waarvan al bekend is of het spam is. Het programma leert uit tien van zulke voorbeelden."
+      },
+      {
+        "term": "Score",
+        "uitleg": "Een getal bij een woord. Hoe hoger de score, hoe meer het woord bij spam hoort. Een negatieve score hoort bij gewone berichten."
+      }
     ],
-    "kern": "Een programma kan zelf leren welke woorden bij spam horen door te tellen in voorbeelden: spam telt +1 voor elk woord erin, een gewoon bericht -1."
+    "onderschriften": [
+      "Tien woorden die we volgen, allemaal op score 0. Er is nog geen voorbeeld bekeken.",
+      "Voorbeeld 1, „gratis prijs claim nu”, is spam. Deze vier woorden gaan van 0 naar 1.",
+      "Voorbeeld 2, „win een gratis telefoon nu”, is spam. Gratis en nu gaan naar 2.",
+      "Voorbeeld 3, „claim je prijs nu klik hier”, is spam. Claim en prijs gaan naar 2, nu naar 3 en klik, hier en je naar 1.",
+      "Voorbeeld 4, „goedkope pillen klik hier nu”, is spam. Nu gaat naar 4 en klik en hier naar 2.",
+      "Voorbeeld 5, „je hebt gewonnen klik hier”, is spam. Klik en hier gaan naar 3 en je naar 2. Hiermee zijn de vijf spamberichten klaar.",
+      "Voorbeeld 6, „ben je er morgen op school”, is geen spam. Je gaat van 2 naar 1 en morgen naar -1.",
+      "Voorbeeld 7, „is de koffie gratis vandaag”, is geen spam. Gratis zakt van 2 naar 1, want het staat ook in een gewoon bericht. Is en de gaan naar -1.",
+      "Voorbeeld 8, „kun je nu even bellen”, is geen spam. Nu zakt van 4 naar 3 en je van 1 naar 0.",
+      "Voorbeeld 9, „wat is de opdracht voor morgen”, is geen spam. Morgen en is gaan naar -2 en de naar -2.",
+      "Voorbeeld 10, „het huiswerk staat op de site”, is geen spam. De zakt naar -3. Nu, klik en hier staan op 3, de hoogste scores."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: welke woorden gaan omhoog bij het eerste voorbeeld (gratis prijs claim nu)? Klik dan.",
+        "antwoord": "Alle vier de woorden: gratis, prijs, claim en nu gaan van 0 naar 1. Het is een spambericht."
+      },
+      {
+        "vraag": "Kijk naar de score van **gratis**. Die stijgt eerst naar 2 en zakt daarna naar 1. Bij welk voorbeeld zakt hij, en waarom?",
+        "antwoord": "Bij voorbeeld 7, „is de koffie gratis vandaag”. Dat is een gewoon bericht, dus elk woord erin gaat 1 omlaag, ook gratis."
+      },
+      {
+        "vraag": "Klik naar het eind. Welke woorden hebben de hoogste score?",
+        "antwoord": "Nu, klik en hier, alle drie 3. Het programma kreeg nergens de regel „klik is verdacht”: het kwam uit de tien voorbeelden."
+      },
+      {
+        "vraag": "Welke score heeft **de** aan het eind? Wat zegt dat?",
+        "antwoord": "-3. Het komt in drie gewone berichten voor en in geen enkel spambericht, dus het wijst op geen spam."
+      }
+    ],
+    "kern": "Een programma leert zelf welke woorden bij spam horen door te tellen in voorbeelden: een spambericht telt +1 voor elk woord erin, een gewoon bericht -1."
   },
   {
     "component": "Beoordeel",
     "dia": 13,
-    "slug": "een-bericht-beoordelen",
-    "titel": "Een bericht beoordelen met scores",
-    "intro": "Nu gebruik je de geleerde scores. Per woord komt zijn score erbij, daarna de som. Is de som groter dan 0, dan noemt het programma het bericht spam. Klik op **Volgende** en tel mee. Op de laatste stap zie je wat er gebeurt met scores uit twee voorbeelden meer.",
+    "slug": "spam-beoordelen-met-scores",
+    "titel": "Spam beoordelen met scores",
+    "intro": "Een programma dat woordscores heeft geleerd, beoordeelt een nieuw bericht door de scores van alle woorden op te tellen. Is de som groter dan 0, dan noemt het programma het bericht spam. Een hoge score betekent dat het woord vaak in spam stond, een negatieve score dat het vooral in gewone berichten stond. Klik op **Volgende** en tel mee. Op de laatste stap zie je wat er verandert als het programma van meer voorbeelden leerde.",
+    "begrippen": [
+      {
+        "term": "Som",
+        "uitleg": "Het getal dat je krijgt als je getallen bij elkaar optelt. Hier tel je de scores van de woorden op."
+      }
+    ],
+    "onderschriften": [
+      "Het bericht is „ik ben nu thuis”. Achter elk woord staat nog een vraagteken in plaats van zijn score. Het bericht is in werkelijkheid geen spam.",
+      "Ik heeft score 0. Het woord wijst niet naar spam en niet naar een gewoon bericht.",
+      "Ben heeft score -1. Het stond vaker in gewone berichten dan in spam.",
+      "Nu heeft score +3. In de voorbeelden stond het vooral in spamberichten.",
+      "Thuis heeft score 0, want het programma kent dit woord niet.",
+      "De som: 0 + -1 + 3 + 0 = 2.",
+      "De som is groter dan 0, dus het programma zegt: spam.",
+      "Maar het bericht is geen spam. Het besluit is fout, door de hoge score van nu.",
+      "Nu met twee voorbeelden meer. Ik en ben staan op -1, nu op +1 en thuis op 0. De som is -1 + -1 + 1 + 0 = -1, dus geen spam. Het besluit klopt nu."
+    ],
     "opdrachten": [
-      { "vraag": "Het bericht is \"ik ben nu thuis\". Reken de som uit met de eerste scores en zeg wat het programma besluit. Klopt dat?", "antwoord": "0 + -1 + 3 + 0 = 2. Dat is groter dan 0, dus het programma zegt spam. Het bericht is geen spam, dus het besluit is fout." },
-      { "vraag": "Welk woord veroorzaakt de fout?", "antwoord": "Het woord **nu**, met +3. In de eerste voorbeelden stond het vooral in spamberichten. Met weinig voorbeelden leert het programma dus iets te simpels." },
-      { "vraag": "Klik op de laatste stap, met twee voorbeelden meer. Hoe verandert de som, en klopt het besluit nu?", "antwoord": "Nu staat **nu** op +1, en ik en ben staan op -1. De som is -1 + -1 + 1 + 0 = -1, dus geen spam. Het besluit klopt nu." }
+      {
+        "vraag": "Het bericht is „ik ben nu thuis”. Reken de som uit met de eerste scores en zeg wat het programma besluit. Klopt dat?",
+        "antwoord": "0 + -1 + 3 + 0 = 2. Dat is groter dan 0, dus het programma zegt spam. Het bericht is geen spam, dus het besluit is fout."
+      },
+      {
+        "vraag": "Welk woord veroorzaakt de fout?",
+        "antwoord": "Het woord **nu**, met +3. In de eerste voorbeelden stond het vooral in spamberichten. Met weinig voorbeelden leert het programma dus iets te simpels."
+      },
+      {
+        "vraag": "Klik op de laatste stap, met twee voorbeelden meer. Hoe verandert de som, en klopt het besluit nu?",
+        "antwoord": "Nu staat **nu** op +1, en ik en ben staan op -1. De som is -1 + -1 + 1 + 0 = -1, dus geen spam. Het besluit klopt nu."
+      }
     ],
     "kern": "Een programma beoordeelt een bericht door de scores van zijn woorden op te tellen. Met meer voorbeelden worden de scores beter en maakt het minder fouten."
   }

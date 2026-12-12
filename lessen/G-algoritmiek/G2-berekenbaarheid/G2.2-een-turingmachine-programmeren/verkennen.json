@@ -2,46 +2,137 @@
   {
     "component": "Turingmachine",
     "dia": 7,
-    "slug": "de-regels-opbouwen",
-    "titel": "Een machine die 1 optelt: regel voor regel",
-    "intro": "Deze machine telt 1 op bij een getal in het binaire stelsel, bijvoorbeeld 1011 wordt 1100. Klik op **Volgende** en de regels komen één voor één in beeld. Onder de tabel staat bij elke nieuwe regel wat die doet.",
+    "slug": "een-turingmachine-ontwerpen",
+    "titel": "Een Turingmachine ontwerpen",
+    "intro": "Een Turingmachine voert een taak uit met alleen een tabel met regels: bij elke toestand en elk symbool onder de kop staat één regel. Deze machine telt 1 op bij een getal in het binaire stelsel, bijvoorbeeld 1011 wordt 1100. Hij heeft twee fases: eerst naar rechts lopen tot het einde van het getal, daarna terug naar links terwijl hij optelt. Klik op **Volgende**: de regels komen één voor één in de tabel en onder de band staat wat de nieuwe regel doet.",
     "opdrachten": [
-      { "vraag": "Hoeveel toestanden heeft de machine, en wat doet elke toestand?", "antwoord": "Twee. In q0 loopt de kop naar rechts naar het einde van het getal. In q1 loopt hij naar links en telt hij 1 op, met overdracht." },
-      { "vraag": "Waarom zijn er twee regels in q0 (voor 0 en voor 1) en toch maar één voor een leeg vakje?", "antwoord": "Bij 0 en bij 1 doet de kop hetzelfde: laten staan en doorlopen. Op een leeg vakje draait hij om en begint hij met optellen. Voor elk symbool dat de kop kan tegenkomen, heb je één regel nodig." },
-      { "vraag": "Kijk naar regel `q1 1 0 ← q1`. Wat is dit in gewone binaire optelling?", "antwoord": "1 plus 1 is 0, met 1 onthouden. De machine schrijft 0 en blijft in q1 en gaat naar links om de overdracht verder te geven." },
-      { "vraag": "Wanneer stopt de machine bij `q1 0 1 ← stop`, en wanneer bij `q1 _ 1 ← stop`?", "antwoord": "De eerste: er stond een 0 om de overdracht in op te nemen. De tweede: alle cijfers waren 1, dus er komt een nieuw cijfer links bij." }
+      {
+        "vraag": "Hoeveel toestanden heeft de machine, en wat doet elke toestand?",
+        "antwoord": "Twee, naast `stop`. In `q0` loopt de kop naar rechts naar het einde van het getal. In `q1` loopt hij naar links en telt hij 1 op, met overdracht."
+      },
+      {
+        "vraag": "Waarom heeft `q0` drie regels, voor een 0, een 1 en een leeg vakje?",
+        "antwoord": "De kop kan in `q0` precies drie symbolen tegenkomen, en voor elk daarvan is één regel nodig. Bij 0 en 1 doet de kop hetzelfde: laten staan en doorlopen. Op het lege vakje draait hij om en begint hij met optellen."
+      },
+      {
+        "vraag": "Kijk naar regel `q1 1 0 ← q1`. Wat gebeurt hier in gewone binaire optelling?",
+        "antwoord": "1 plus 1 is 0, met 1 onthouden. De machine schrijft 0, gaat naar links en blijft in `q1` om de overdracht door te geven."
+      },
+      {
+        "vraag": "Wanneer stopt de machine bij `q1 0 1 ← stop`, en wanneer bij `q1 _ 1 ← stop`?",
+        "antwoord": "De eerste: er stond een 0, dus de overdracht past erin en je schrijft 1. De tweede: alle cijfers waren 1 en zijn nu 0, dus er komt een nieuw cijfer links bij."
+      }
     ],
-    "kern": "Een Turingmachine heeft voor elke toestand en elk symbool dat hij kan tegenkomen één regel. Zo ontwerp je hem: ga elke combinatie af."
+    "kern": "Een Turingmachine heeft voor elke toestand en elk symbool dat hij kan tegenkomen één regel. Zo ontwerp je hem: ga elke combinatie af.",
+    "begrippen": [
+      {
+        "term": "Turingmachine",
+        "uitleg": "Een denkbeeldige rekenmachine met een band (een rij vakjes), een kop die één vakje tegelijk leest en beschrijft, en een tabel met regels."
+      },
+      {
+        "term": "Binair",
+        "uitleg": "Getallen opgeschreven met alleen 0 en 1. Van rechts naar links tellen de cijfers voor 1, 2, 4, 8, enzovoort. Dus 1011 is 8 + 2 + 1 = 11."
+      },
+      {
+        "term": "Overdracht",
+        "uitleg": "Bij 1 + 1 schrijf je 0 en onthoud je een 1 voor het cijfer links ervan. Dat doorgeven heet overdracht."
+      },
+      {
+        "term": "Toestand",
+        "uitleg": "De naam van wat de machine nu aan het doen is, zoals `q0` of `q1`. Het is het enige wat de machine onthoudt. `stop` is de toestand waarin hij klaar is."
+      }
+    ]
   },
   {
     "component": "Turingmachine",
     "dia": 9,
-    "slug": "plus-een-uitvoeren",
-    "titel": "De plus-een-machine uitvoeren",
-    "intro": "Hier draait de plus-een-machine op een binair getal. Klik op **Volgende** voor één stap. De gemarkeerde regel onder de band is de regel die net is gebruikt. Kies bij **Probeer zelf** een ander getal.",
+    "slug": "een-binair-getal-ophogen",
+    "titel": "Een binair getal ophogen",
+    "intro": "Hier draait de plus-een-machine op een binair getal: hij telt 1 op bij een getal dat uit nullen en enen bestaat. De kop loopt eerst naar rechts tot het einde en gaat dan terug naar links terwijl hij optelt. Onder de band staat wat er elke stap gebeurt, en de regel die net is gebruikt is gemarkeerd. Klik op **Volgende** voor één stap. Bij **Probeer zelf** kies je een ander getal.",
     "stappenMax": 10,
     "instellingen": {
-      "band": { "label": "Het getal op de band", "uitleg": "Kies een binair getal.", "opties": ["1011", "111", "1001", "110", "0", "1", "1111"] }
+      "band": {
+        "label": "Het getal op de band",
+        "uitleg": "Kies een binair getal.",
+        "opties": [
+          "1011",
+          "111",
+          "1001",
+          "110",
+          "0",
+          "1",
+          "1111"
+        ]
+      }
     },
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat staat er op de band als de machine met `1011` klaar is? Klik door tot het eind.", "antwoord": "`1100`, in 8 stappen. 1011 is 11, en 1100 is 12." },
-      { "vraag": "Kies `111`. Wat gebeurt er met de kop, en wat is de uitkomst?", "antwoord": "Alle cijfers worden 0 en de kop loopt voorbij het begin van het getal. In het lege vakje komt een 1 te staan: `1000`. 7 plus 1 is 8." },
-      { "vraag": "Kies `110`. Hoeveel stappen kost het nu, en waarom veel minder dan bij `111`?", "antwoord": "5 stappen: `111`. De overdracht stopt meteen bij de eerste 0 die de kop tegenkomt." },
-      { "vraag": "Vergelijk `1011` en `1111`. Welke kost het meeste stappen en waarom?", "antwoord": "`1111`: 10 stappen, tegen 8. De kop loopt even ver naar rechts, maar bij 1111 moet de overdracht door alle vier de enen naar links." }
+      {
+        "vraag": "Voorspel eerst: wat staat er op de band als de machine met `1011` klaar is? Klik door tot het eind.",
+        "antwoord": "`1100`, na 8 stappen. 1011 is 11 en 1100 is 12."
+      },
+      {
+        "vraag": "Kies `111`. Wat gebeurt er met de kop, en wat is de uitkomst?",
+        "antwoord": "Alle drie de enen worden 0 en de kop loopt voorbij het begin van het getal. In het lege vakje komt een 1: `1000`, na 8 stappen. 7 plus 1 is 8."
+      },
+      {
+        "vraag": "Kies `110`. Hoeveel stappen kost het, en waarom veel minder dan bij `111`?",
+        "antwoord": "5 stappen, uitkomst `111`. De overdracht stopt meteen bij de eerste 0 die de kop tegenkomt, dus de rest blijft staan."
+      },
+      {
+        "vraag": "Vergelijk `1011` en `1111`. Welke kost de meeste stappen, en waarom?",
+        "antwoord": "`1111`: 10 stappen, tegen 8. De kop loopt even ver naar rechts, maar bij `1111` moet de overdracht door alle vier de enen naar links."
+      }
     ],
-    "kern": "De kop loopt eerst naar het einde van het getal en daarna terug terwijl hij 1 optelt met overdracht. Hoe meer enen, hoe langer de overdracht doorloopt."
+    "kern": "De kop loopt eerst naar het einde van het getal en daarna terug terwijl hij 1 optelt met overdracht. Hoe meer enen, hoe langer de overdracht doorloopt.",
+    "begrippen": [
+      {
+        "term": "Turingmachine",
+        "uitleg": "Een denkbeeldige rekenmachine met een band (een rij vakjes), een kop die één vakje tegelijk leest en beschrijft, en een tabel met regels."
+      },
+      {
+        "term": "Binair",
+        "uitleg": "Getallen opgeschreven met alleen 0 en 1. Van rechts naar links tellen de cijfers voor 1, 2, 4, 8, enzovoort. Dus 1011 is 8 + 2 + 1 = 11."
+      },
+      {
+        "term": "Overdracht",
+        "uitleg": "Bij 1 + 1 schrijf je 0 en onthoud je een 1 voor het cijfer links ervan."
+      }
+    ]
   },
   {
     "component": "Turingmachine",
     "dia": 13,
-    "slug": "bouw-zelf-een-machine",
-    "titel": "Bouw zelf een Turingmachine",
-    "intro": "Hier staat een machine die nog niet af is. Hij moet bepalen of het aantal enen op de band even of oneven is. Er staan twee regels. Je kunt de regels en de band zelf aanpassen. Met **Stap** laat je hem één stap doen, met **Speel af** zie je alles lopen.",
+    "slug": "even-of-oneven-aantal-enen",
+    "titel": "Even of oneven aantal enen",
+    "intro": "Een Turingmachine kan een vraag beantwoorden door iets achter de rij op de band te schrijven. Deze machine moet bepalen of er een even of een oneven aantal enen op de band staat, en dan een `E` (even) of `N` (niet even) achter de rij zetten. De machine is nog niet af: er staan twee regels, de rest bedenk jij. In het veld **Regels** typ je per regel `toestand leest schrijft richting nieuwe-toestand`, bijvoorbeeld `even 0 0 → even`. Met **Stap** doe je één stap en met **Speel af** laat je hem lopen.",
     "opdrachten": [
-      { "vraag": "Druk een paar keer op **Stap** met de begin-regels. Wat gebeurt er als de kop bij het lege vakje komt?", "antwoord": "De machine loopt vast: er is geen regel voor een leeg vakje. De machine moet ook nog `oneven`-regels krijgen." },
-      { "vraag": "Maak de machine af. Voeg de regels voor `oneven` toe en regels voor het lege vakje, zodat hij een E (even) of N (niet even) achter de rij schrijft. Test hem op `1101`.", "antwoord": "Bijvoorbeeld: `even _ E ← stop`, `oneven 0 0 → oneven`, `oneven 1 1 → even` en `oneven _ N ← stop`. Op `1101` (drie enen) stopt hij na 5 stappen met `1101N`." },
-      { "vraag": "Test je machine ook op `1001`, `0` en `111`. Welke uitkomsten verwacht je?", "antwoord": "`1001`: twee enen, dus `1001E`. `0`: nul enen, dus `0E`. `111`: drie enen, dus `111N`." }
+      {
+        "vraag": "Druk een paar keer op **Stap** met de twee regels die er staan. Wat gebeurt er, en welke regel ontbreekt?",
+        "antwoord": "Na één stap loopt de machine vast: hij is in `oneven` beland en leest een 1, en daar is geen regel voor. Er moeten nog regels voor `oneven` bij, en regels voor het lege vakje."
+      },
+      {
+        "vraag": "Maak de machine af en test hem op `1101`. Welke regels voeg je toe?",
+        "antwoord": "`oneven 0 0 → oneven`, `oneven 1 1 → even`, `even _ E ← stop` en `oneven _ N ← stop`. Op `1101` (drie enen) stopt hij na 5 stappen met `1101N`."
+      },
+      {
+        "vraag": "Test je machine ook op `1001`, `0` en `111`. Welke uitkomsten verwacht je?",
+        "antwoord": "`1001`: twee enen, dus `1001E`. `0`: nul enen, dus `0E`. `111`: drie enen, dus `111N`."
+      }
     ],
-    "kern": "Een machine voor een taak maken is: bedenk welke toestanden je nodig hebt en schrijf voor elke toestand en elk symbool één regel."
+    "kern": "Een machine voor een taak maken is: bedenk welke toestanden je nodig hebt en schrijf voor elke toestand en elk symbool één regel.",
+    "begrippen": [
+      {
+        "term": "Turingmachine",
+        "uitleg": "Een denkbeeldige rekenmachine met een band (een rij vakjes), een kop die één vakje tegelijk leest en beschrijft, en een tabel met regels."
+      },
+      {
+        "term": "Toestand",
+        "uitleg": "De naam van wat de machine nu aan het doen is. Hier zijn `even` en `oneven` handige namen: de machine onthoudt of hij tot nu toe een even of oneven aantal enen zag."
+      },
+      {
+        "term": "Vastlopen",
+        "uitleg": "De machine zit in een toestand waarvoor geen regel bestaat bij het symbool onder de kop. Dan stopt hij zonder antwoord."
+      }
+    ]
   }
 ]

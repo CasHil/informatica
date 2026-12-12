@@ -1,39 +1,111 @@
 [
   {
     "component": "ModelVergelijk",
-    "slug": "noor-of-daan",
-    "titel": "Noor of Daan: wie voorspelt het best?",
-    "intro": "Twee modellen leren van dezelfde acht leerlingen (uren geoefend, cijfer). **Noor** trekt een rechte lijn. **Daan** onthoudt elk cijfer en geeft voor een nieuwe leerling het cijfer van de bekende leerling die er het dichtst bij zit. Ga met **Volgende** door de stappen, en bedenk steeds eerst wat je verwacht.",
+    "slug": "overfitten",
+    "titel": "Overfitten",
+    "intro": "Een model dat alles onthoudt, scoort perfect op wat het kent. Maar hoe goed is het op iets nieuws? Twee modellen leren van dezelfde acht leerlingen (uren geoefend, cijfer). **Noor** trekt een rechte lijn. **Daan** onthoudt elk cijfer en geeft voor een nieuwe leerling het cijfer van de bekende leerling die er het dichtst bij zit. Ga met **Volgende** door de stappen en bedenk steeds eerst wie volgens jou wint.",
+    "begrippen": [
+      {
+        "term": "Gemiddelde fout",
+        "uitleg": "Per leerling bereken je hoe ver het model naast het echte cijfer zit, kwadrateer je dat en neem je het gemiddelde. Hoe kleiner, hoe beter het model."
+      },
+      {
+        "term": "Overfitten",
+        "uitleg": "Te precies leren van de voorbeelden, inclusief het toeval daarin. Zo’n model is perfect op wat het kent en slecht op iets nieuws."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Kijk naar de stap met beide modellen en de bekende leerlingen. Wie heeft de kleinste fout, en hoe groot is die?", "antwoord": "Daan: zijn fout is 0,0, want hij zit er op alle acht leerlingen precies op. Noor heeft gemiddeld een fout van 0,3." },
-      { "vraag": "Voorspel eerst: wie voorspelt de vier nieuwe leerlingen (open cirkels) het best? Klik daarna naar het eind.", "antwoord": "Noor, met een gemiddelde fout van 0,6. Daan komt op 1,6, bijna drie keer zo veel." },
-      { "vraag": "Daan was perfect op de leerlingen die hij kende. Waarom verliest hij op nieuwe leerlingen?", "antwoord": "Hij heeft ook het toeval in elk cijfer onthouden, en dat toeval komt bij nieuwe leerlingen anders uit. Noors lijn volgt alleen het grote patroon." },
-      { "vraag": "Welke fout vertelt je of een model goed is: die op bekende of die op nieuwe voorbeelden?", "antwoord": "Die op nieuwe voorbeelden. Zo test je dus: je houdt een deel van de voorbeelden apart en kijkt of het model daar ook goed op scoort." }
+      {
+        "vraag": "Kijk naar de stap met beide modellen en de bekende leerlingen. Wie heeft de kleinste fout, en hoe groot is die?",
+        "antwoord": "Daan: zijn fout is 0,0, want hij zit er op alle acht leerlingen precies op. Noor heeft gemiddeld een fout van 0,3."
+      },
+      {
+        "vraag": "Voorspel eerst: wie voorspelt de vier nieuwe leerlingen (open cirkels) het best? Klik daarna naar het eind.",
+        "antwoord": "Noor, met een gemiddelde fout van 0,6. Daan komt op 1,6, bijna drie keer zo veel."
+      },
+      {
+        "vraag": "Daan was perfect op de leerlingen die hij kende. Waarom verliest hij op nieuwe leerlingen?",
+        "antwoord": "Hij heeft ook het toeval in elk cijfer onthouden, en dat toeval komt bij nieuwe leerlingen anders uit. Noors lijn volgt alleen het grote patroon."
+      },
+      {
+        "vraag": "Welke fout vertelt je of een model goed is: die op bekende of die op nieuwe voorbeelden?",
+        "antwoord": "Die op nieuwe voorbeelden. Zo test je dus: je houdt een deel van de voorbeelden apart en kijkt of het model daar ook goed op scoort."
+      }
     ],
     "kern": "Een model dat alles onthoudt, scoort perfect op wat het kent maar slecht op nieuwe voorbeelden. Dat heet overfitten. Test daarom altijd op voorbeelden die het model nooit zag."
   },
   {
     "component": "LeerCurve",
-    "slug": "meer-voorbeelden-kleinere-kloof",
-    "titel": "Meer voorbeelden, kleinere kloof",
-    "intro": "Een lijn leert van steeds meer voorbeelden. De groene lijn is de fout op de voorbeelden waarvan hij leerde, de gestippelde lijn de fout op nieuwe voorbeelden. Klik op **Volgende** om een groter aantal voorbeelden toe te voegen en let op de afstand tussen de twee lijnen.",
+    "slug": "fout-bij-meer-voorbeelden",
+    "titel": "Fout bij meer voorbeelden",
+    "intro": "Een model leert van voorbeelden en wordt getest op voorbeelden die het nog nooit zag. Hier leert een lijn van steeds meer voorbeelden (uren geoefend en het cijfer dat erbij hoort). De dikke lijn is de fout op de voorbeelden waarvan de lijn leerde, de gestippelde lijn de fout op nieuwe voorbeelden. Klik op **Volgende** om meer voorbeelden toe te voegen en kijk naar de kloof tussen de twee lijnen.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Hoe ver de voorspellingen gemiddeld naast de echte cijfers zitten. Hoe kleiner, hoe beter."
+      },
+      {
+        "term": "Ruis",
+        "uitleg": "Het toeval in de cijfers: twee leerlingen die even lang oefenen, halen toch niet precies hetzelfde cijfer. Geen model kan dat toeval voorspellen."
+      }
+    ],
+    "onderschriften": [
+      "Nog geen voorbeelden. Straks zie je per aantal voorbeelden twee getallen: de fout op de voorbeelden waarvan de lijn leerde, en de fout op nieuwe voorbeelden.",
+      "Met 2 voorbeelden: fout 0,03 op de bekende en 1,41 op nieuwe, een kloof van 1,38. Door twee punten gaat precies één lijn, dus die past er bijna perfect op. Voor nieuwe voorbeelden is zo’n lijn een gok.",
+      "Met 4 voorbeelden: 0,14 tegen 0,59. De kloof is nog maar 0,45.",
+      "Met 8 voorbeelden: 0,25 tegen 0,40. De kloof is 0,15.",
+      "Met 16 voorbeelden: 0,30 tegen 0,35. De kloof is 0,05.",
+      "Met 32 voorbeelden: 0,31 tegen 0,33. De kloof is 0,02.",
+      "Met 64 voorbeelden: 0,33 tegen 0,32. De twee lijnen komen samen bij ongeveer 0,33. Dat is de ruis in de cijfers: lager kan geen model komen."
+    ],
     "opdrachten": [
-      { "vraag": "Kijk bij 2 voorbeelden. Hoe groot is de fout op bekende en op nieuwe voorbeelden? Waarom zo verschillend?", "antwoord": "0,03 tegen 1,41: een kloof van 1,38. Door twee punten gaat precies één lijn, dus de fout op die twee is bijna 0. Voor nieuwe voorbeelden is zo'n lijn een gok." },
-      { "vraag": "Voorspel: wat gebeurt er met de kloof als je meer voorbeelden geeft? Klik door tot 64.", "antwoord": "De kloof krimpt van 1,38 naar 0,01. Bij 64 voorbeelden is de fout op bekende 0,33 en op nieuwe 0,32." },
-      { "vraag": "De twee lijnen komen samen bij 0,33 en dalen daarna niet meer. Hoe komt dat?", "antwoord": "Elk cijfer heeft toeval, ruis, van ongeveer plus of min 1. Niemand kan beter voorspellen dan die ruis, dus 0,33 is de ondergrens." }
+      {
+        "vraag": "Kijk bij 2 voorbeelden. Hoe groot is de fout op bekende en op nieuwe voorbeelden? Waarom zo verschillend?",
+        "antwoord": "0,03 tegen 1,41: een kloof van 1,38. Door twee punten gaat precies één lijn, dus de fout op die twee is bijna 0. Voor nieuwe voorbeelden is zo'n lijn een gok."
+      },
+      {
+        "vraag": "Voorspel: wat gebeurt er met de kloof als je meer voorbeelden geeft? Klik door tot 64.",
+        "antwoord": "De kloof krimpt van 1,38 naar 0,01. Bij 64 voorbeelden is de fout op bekende 0,33 en op nieuwe 0,32."
+      },
+      {
+        "vraag": "De twee lijnen komen samen bij 0,33 en dalen daarna niet meer. Hoe komt dat?",
+        "antwoord": "Elk cijfer heeft toeval, ruis, van ongeveer plus of min 1. Niemand kan beter voorspellen dan die ruis, dus 0,33 is de ondergrens."
+      }
     ],
     "kern": "Met te weinig voorbeelden overfit een model ook: het leert het toeval mee. Met meer voorbeelden worden de fouten op bekend en nieuw even groot."
   },
   {
     "component": "TrainSpoor",
-    "slug": "trainen-stapje-voor-stapje",
-    "titel": "Trainen: een proef, en houden als het beter is",
-    "intro": "Alle lijnen proberen kost te veel tijd. Een computer kan ook anders: in elke ronde probeert hij een toevallig andere stand van a en b (de gestippelde proeflijn). Is de fout kleiner, dan houdt hij de proef. Anders blijft de oude lijn staan. Klik op **Volgende** om de rondes te volgen.",
+    "slug": "trainen-met-stapjes",
+    "titel": "Trainen met stapjes",
+    "intro": "Een model leren betekent: de getallen in het model zo zetten dat de fout klein wordt. Hier is dat model een lijn met twee getallen, **a** en **b**, die bij acht punten moet passen. Alle mogelijke lijnen proberen kost te veel tijd. De computer doet het daarom anders: in elke ronde probeert hij een toevallig andere stand van a en b (de gestippelde proeflijn). Is de fout van de proef kleiner, dan houdt hij de proef, anders blijft de oude lijn staan. Klik op **Volgende** om de rondes te volgen.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Een getal dat zegt hoe slecht de lijn bij de punten past. Hoe kleiner, hoe beter."
+      },
+      {
+        "term": "Trainen",
+        "uitleg": "Een model stap voor stap beter maken, door de getallen in het model (hier a en b) steeds een klein beetje te veranderen."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "In ronde 1 geeft de proef 314,99. De fout is nu 299,0. Wat gebeurt er met de lijn?", "antwoord": "Niets: 314,99 is niet kleiner dan 299,0, dus de proef wordt weggegooid en a en b blijven 0." },
-      { "vraag": "Wat gebeurt er in ronde 2, waar de proef 287,57 geeft?", "antwoord": "287,57 is kleiner dan 299,0, dus de proef wordt gehouden. a en b worden 0,05 en -0,15 en de beste fout wordt 287,57." },
-      { "vraag": "Klik naar ronde 200. Hoe groot is de fout daar, en hoe vergelijkt dat met de beste lijn uit het zoeken van alle lijnen?", "antwoord": "2,16, dezelfde fout als de beste lijn uit de vorige les. Er waren maar 200 rondes nodig in plaats van 1281 lijnen." },
-      { "vraag": "Bij ronde 20 en 50 wordt de proef toch weggegooid, terwijl de fout daar nog groot is. Waarom?", "antwoord": "De proef moet kleiner zijn dan de beste fout tot dan toe. Bij ronde 50 is de proef 5,5 en de beste fout 5,27, dus niet kleiner. Een slechte gok doet dus nooit pijn." }
+      {
+        "vraag": "In ronde 1 geeft de proef 314,99. De fout is nu 299,0. Wat gebeurt er met de lijn?",
+        "antwoord": "Niets: 314,99 is niet kleiner dan 299,0, dus de proef wordt weggegooid en a en b blijven 0."
+      },
+      {
+        "vraag": "Wat gebeurt er in ronde 2, waar de proef 287,57 geeft?",
+        "antwoord": "287,57 is kleiner dan 299,0, dus de proef wordt gehouden. a en b worden 0,05 en -0,15 en de beste fout wordt 287,57."
+      },
+      {
+        "vraag": "Klik naar ronde 200. Hoe groot is de fout daar? De beste lijn die je vindt door alle 1281 lijnen te proberen, heeft fout 2,16.",
+        "antwoord": "2,16: precies zo laag. Er waren maar 200 rondes nodig in plaats van 1281 lijnen."
+      },
+      {
+        "vraag": "Bij ronde 20 en 50 wordt de proef toch weggegooid, terwijl de fout daar nog groot is. Waarom?",
+        "antwoord": "De proef moet kleiner zijn dan de beste fout tot dan toe. Bij ronde 50 is de proef 5,5 en de beste fout 5,27, dus niet kleiner. Een slechte gok doet dus nooit pijn."
+      }
     ],
     "kern": "Trainen is stapjes bijstellen: probeer iets nieuws, houd het alleen als de fout kleiner wordt. Dat werkt ook als er miljoenen knoppen zijn."
   }

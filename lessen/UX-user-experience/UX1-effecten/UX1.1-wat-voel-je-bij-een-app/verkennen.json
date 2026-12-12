@@ -2,27 +2,71 @@
   {
     "component": "TweeApps",
     "dia": 6,
-    "slug": "twee-apps-dezelfde-taak",
-    "titel": "Twee apps die hetzelfde doen",
-    "intro": "Twee verzonnen apps om een fiets te reserveren: A (Zadel) en B (Rit). Ze doen precies hetzelfde, in drie schermen en twee tikken. Ga met **Volgende** door de schermen en kijk wat er anders is. Bij de laatste vier stappen licht steeds één verschil op.",
+    "slug": "hetzelfde-doen-anders-voelen",
+    "titel": "Hetzelfde doen, anders voelen",
+    "intro": "Twee apps kunnen precies hetzelfde doen en toch een heel andere indruk wekken. Dat komt door ontwerpkeuzes: de woorden, de kleur en de vorm. Hier zie je twee verzonnen apps om een fiets te reserveren: A (Zadel) en B (Rit). Ze doen hetzelfde, in drie schermen en twee tikken. Ga met **Volgende** door de schermen en kijk wat er anders is. Bij de laatste vier stappen licht steeds één verschil op.",
+    "begrippen": [
+      {
+        "term": "Ontwerpkeuze",
+        "uitleg": "Iets wat de ontwerper bewust zo maakt, zoals een tekst, een kleur, een melding of een animatie."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 2 (het klaarscherm). Doen A en B hetzelfde? Schrijf op wat er anders is, in je eigen woorden. Klik daarna door.", "antwoord": "Ja: allebei drie schermen en twee tikken, allebei wordt er om 8:00 geen fiets gevonden en kies je een andere tijd. Er zijn vier verschillen: de aanhef, kleur en vorm, de foutmelding en de bevestiging." },
-      { "vraag": "Stap 3 en 4: wat is anders aan de aanhef, en aan kleur en vorm? Wat voel je erbij?", "antwoord": "A praat tegen je (Hoi Noor!) en is zacht en rond. B noemt alleen de taak (Fiets reserveren) en is strak en hoekig. A voelt vriendelijk, B zakelijk." },
-      { "vraag": "Stap 5: dezelfde foutmelding in andere woorden. Wat is het verschil in wat je voelt?", "antwoord": "Pech, om 8:00 is er geen fiets meer voelt als een gewone mislukking. Niet beschikbaar om 8:00 voelt kort en koud. Het bericht is hetzelfde, de woorden maken het gevoel." },
-      { "vraag": "Stap 6: hoe verschilt de bevestiging? Welke app voelt prettiger, en waarom?", "antwoord": "A viert het (Gelukt! met een vinkje), B meldt het (Reservering opgeslagen). Wat je prettiger vindt, hangt van de persoon af: er is geen goed antwoord." }
+      {
+        "vraag": "Ga naar stap 2 (het klaarscherm). Doen A en B hetzelfde? Schrijf op wat er anders is, in je eigen woorden. Klik daarna door.",
+        "antwoord": "Ja: allebei drie schermen en twee tikken, allebei wordt er om 8:00 geen fiets gevonden en kies je een andere tijd. Er zijn vier verschillen: de aanhef, kleur en vorm, de foutmelding en de bevestiging."
+      },
+      {
+        "vraag": "Stap 3 en 4: wat is anders aan de aanhef, en aan kleur en vorm? Wat voel je erbij?",
+        "antwoord": "A praat tegen je (Hoi Noor!) en is zacht en rond. B noemt alleen de taak (Fiets reserveren) en is strak en hoekig. A voelt vriendelijk, B zakelijk."
+      },
+      {
+        "vraag": "Stap 5: dezelfde foutmelding in andere woorden. Wat is het verschil in wat je voelt?",
+        "antwoord": "Pech, om 8:00 is er geen fiets meer voelt als een gewone mislukking. Niet beschikbaar om 8:00 voelt kort en koud. Het bericht is hetzelfde, de woorden maken het gevoel."
+      },
+      {
+        "vraag": "Stap 6: hoe verschilt de bevestiging? Welke app voelt prettiger, en waarom?",
+        "antwoord": "A viert het (Gelukt! met een vinkje), B meldt het (Reservering opgeslagen). Wat je prettiger vindt, hangt van de persoon af: er is geen goed antwoord."
+      }
     ],
     "kern": "Twee apps kunnen precies hetzelfde doen en toch anders voelen. Woorden, kleur en vorm zijn ontwerpkeuzes, en elke keuze heeft een effect."
   },
   {
     "component": "Keten",
     "dia": 13,
-    "slug": "van-ontwerpkeuze-naar-effect",
-    "titel": "Van ontwerpkeuze naar effect",
-    "intro": "Pot is een verzonnen spaarapp. Na elke storting komt er confetti. Wat doet dat met de gebruiker? Met **Volgende** denk je het in vier stappen na: wat koos de ontwerper, wat is het effect, bij wie werkt het, en wat verwacht je.",
+    "slug": "ontwerpkeuze-en-effect",
+    "titel": "Ontwerpkeuze en effect",
+    "intro": "Een ontwerper maakt keuzes, en elke keuze doet iets met de gebruiker. Je kunt dat in vier stappen uitdenken: wat koos de ontwerper, wat is het effect, bij wie werkt het en wat verwacht je dan? Pot is een verzonnen spaarapp. Na elke storting komt er confetti. Wat doet dat met de gebruiker? Klik op **Volgende** om de vier stappen na te denken.",
+    "begrippen": [
+      {
+        "term": "Ontwerpkeuze",
+        "uitleg": "Iets wat de ontwerper bewust zo maakt, zoals een tekst, een kleur, een melding of een animatie."
+      },
+      {
+        "term": "Effect",
+        "uitleg": "Wat een ontwerpkeuze met de gebruiker doet: wat hij erdoor denkt, voelt of doet."
+      }
+    ],
+    "onderschriften": [
+      "Pot is een spaarapp. Na elke storting komt er confetti. Wat doet dat met de gebruiker? We gaan het in vier stappen na.",
+      "Stap 1, de ontwerpkeuze: na elke storting komt confetti en staat er Goed bezig, Daan! Dit is wat de ontwerper koos, zonder oordeel.",
+      "Stap 2, het effect: je voelt je even beloond en een kleine stap voelt als een succes. Een effect beschrijf je als gevoel, zoals beloond, en niet als oordeel, zoals leuk.",
+      "Stap 3, bij wie: het werkt bij wie net begint met sparen. Wie al jaren spaart, vindt het misschien kinderachtig. Een effect hangt af van de persoon.",
+      "Stap 4, het verwachte effect: je zegt het als verwachting, want je hebt het nog niet getoetst. Of het klopt, weet je pas als je het aan gebruikers vraagt."
+    ],
     "opdrachten": [
-      { "vraag": "Stap 1 en 2: wat is de ontwerpkeuze, en wat is het effect? Waarom is een gevoel als beloond een beter antwoord dan leuk?", "antwoord": "De keuze: confetti en Goed bezig, Daan! na elke storting. Het effect: je voelt je even beloond, een kleine stap voelt als een succes. Leuk of stom is een oordeel, beloond is een gevoel." },
-      { "vraag": "Stap 3: werkt het bij iedereen hetzelfde?", "antwoord": "Nee. Het werkt bij wie net begint. Wie al jaren spaart, vindt het misschien kinderachtig. Een effect hangt af van de persoon." },
-      { "vraag": "Stap 4: waarom staat er ik verwacht en niet: het werkt?", "antwoord": "Je hebt het niet getoetst. Een effect blijft een verwachting tot je het aan gebruikers vraagt of meet." }
+      {
+        "vraag": "Stap 1 en 2: wat is de ontwerpkeuze, en wat is het effect? Waarom is een gevoel als beloond een beter antwoord dan leuk?",
+        "antwoord": "De keuze: confetti en Goed bezig, Daan! na elke storting. Het effect: je voelt je even beloond, een kleine stap voelt als een succes. Leuk of stom is een oordeel, beloond is een gevoel."
+      },
+      {
+        "vraag": "Stap 3: werkt het bij iedereen hetzelfde?",
+        "antwoord": "Nee. Het werkt bij wie net begint. Wie al jaren spaart, vindt het misschien kinderachtig. Een effect hangt af van de persoon."
+      },
+      {
+        "vraag": "Stap 4: waarom staat er ik verwacht en niet: het werkt?",
+        "antwoord": "Je hebt het niet getoetst. Een effect blijft een verwachting tot je het aan gebruikers vraagt of meet."
+      }
     ],
     "kern": "Beschrijf eerst wat de ontwerper koos, dan het effect als gevoel, dan bij wie het werkt. Zeg het als verwacht effect, tot je het hebt getoetst."
   }

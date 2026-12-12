@@ -3,7 +3,10 @@
     "component": "Samenvoegen",
     "slug": "twee-gesorteerde-rijen-samenvoegen",
     "titel": "Twee gesorteerde rijen samenvoegen",
-    "intro": "Je ziet twee rijen die allebei al gesorteerd zijn, en een lege **uitkomst**. De wijzers **i** en **j** wijzen naar het eerste getal dat nog niet is gebruikt. Elke stap vergelijkt die twee getallen en zet de kleinste achter in de uitkomst. Ga met **Volgende** door de stappen en kijk naar de teller onderaan.",
+    "intro": "Heb je twee rijen die al van klein naar groot staan, dan maak je er snel één gesorteerde rij van: je kijkt alleen naar de twee voorste getallen en zet de kleinste achter in de nieuwe rij, de **uitkomst**. De wijzers **i** en **j** wijzen naar het eerste getal van de linker- en de rechterrij dat nog niet is gebruikt. Onder de rijen staat bij elke stap wat er gebeurt, en hoeveel vergelijkingen het al zijn. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      { "term": "Vergelijking", "uitleg": "Kijken welk van twee getallen kleiner is. Hoe meer vergelijkingen, hoe meer werk." }
+    ],
     "stappenMax": 12,
     "instellingen": {
       "links": { "label": "De linkerrij", "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 6).", "max": 6 },
@@ -19,13 +22,17 @@
   },
   {
     "component": "MergeBoom",
-    "slug": "merge-sort-splitsen-en-samenvoegen",
-    "titel": "Merge sort: eerst knippen, dan samenvoegen",
-    "intro": "Bovenaan staat een rij van acht getallen door elkaar. Eerst knip je de rij steeds in tweeën tot er losse kaarten zijn. Daarna voeg je ze samen tot gesorteerde rijtjes, steeds twee tegelijk. Rechts zie je de gedachte bij elke stap en hoeveel vergelijkingen je al hebt gedaan. Ga met **Volgende** door de stappen.",
+    "slug": "merge-sort",
+    "titel": "Merge sort",
+    "intro": "Merge sort sorteert een rij door hem eerst steeds in tweeën te knippen tot er losse kaarten zijn, en dan weer samen te voegen tot steeds langere gesorteerde rijtjes. Een rijtje van één kaart is altijd al gesorteerd. Bovenaan staat een rij van acht getallen door elkaar. Rechts zie je bij elke stap wat er gebeurt en hoeveel vergelijkingen je al hebt gedaan. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      { "term": "Samenvoegen", "uitleg": "Twee gesorteerde rijtjes tot één gesorteerd rijtje maken. Je vergelijkt steeds de twee voorste getallen en zet de kleinste achter." },
+      { "term": "Selection sort", "uitleg": "Een ander sorteeralgoritme: het zoekt elke ronde de kleinste kaart van de rest. Voor 8 getallen kost dat altijd 28 vergelijkingen." }
+    ],
     "opdrachten": [
       { "vraag": "Hoe vaak moet je knippen voordat er alleen losse kaarten zijn, en waarom hoef je daarna niet meer te sorteren?", "antwoord": "Drie keer: van 8 naar 4, naar 2, naar 1. Een rijtje van één kaart is altijd gesorteerd." },
       { "vraag": "Kijk naar het samenvoegen van de acht losse kaarten tot vier paren. Hoeveel vergelijkingen kost dat, en hoeveel in de laatste samenvoeging?", "antwoord": "Eerst 4 vergelijkingen: één per paar. De laatste samenvoeging van twee rijtjes van vier kost er 7. Samen heb je er na alle samenvoegingen 17." },
-      { "vraag": "Selection sort had voor dezelfde 8 getallen 28 vergelijkingen nodig. Wat levert merge sort op, en waar komt dat vandaan?", "antwoord": "17 in plaats van 28. Samenvoegen van twee gesorteerde rijen is goedkoop: je kijkt alleen naar de twee voorste getallen. Bij selection sort moet elke ronde de hele rest bekeken worden." }
+      { "vraag": "Rechtsonder staat na de laatste stap dat selection sort voor dezelfde 8 getallen 28 vergelijkingen nodig heeft. Wat levert merge sort op, en waar komt dat vandaan?", "antwoord": "17 in plaats van 28. Samenvoegen van twee gesorteerde rijen is goedkoop: je kijkt alleen naar de twee voorste getallen. Bij selection sort moet elke ronde de hele rest bekeken worden." }
     ],
     "kern": "Merge sort knipt de rij in stukken tot er losse kaarten zijn en voegt ze dan samen tot steeds langere gesorteerde rijen. Samenvoegen is goedkoop, dus het totaal is veel minder dan bij selection sort."
   }

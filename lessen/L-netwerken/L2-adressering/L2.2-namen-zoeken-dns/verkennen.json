@@ -2,63 +2,164 @@
   {
     "component": "Loketten",
     "dia": 4,
-    "slug": "loketten-zoeken-een-adres",
-    "titel": "Het adres zoeken bij vier loketten",
-    "intro": "Vier loketten kennen elk maar een stukje van het telefoonboek. Je zoekt het adres van **www.fietsclub.example**. Je begint bij loket P. Klik op **Volgende**: bij elke stap zie je welke regel je gebruikt en waar die je heen stuurt.",
+    "slug": "een-adres-zoeken-bij-loketten",
+    "titel": "Een adres zoeken bij loketten",
+    "intro": "Een computer heeft een IP-adres nodig, maar mensen onthouden namen. Het adres bij een naam staat in een enorm telefoonboek dat niemand helemaal kent: elk loket kent een stukje en wijst je door naar het volgende. Zo werkt DNS. Hier zoek je het adres van `www.fietsclub.example` bij vier loketten en begin je bij loket P. Klik op **Volgende**: bij elke stap zie je welke regel je gebruikt en waar die je heen stuurt.",
+    "begrippen": [
+      {
+        "term": "DNS",
+        "uitleg": "Het systeem dat een naam zoals `www.fietsclub.example` omzet in een IP-adres. Computers hebben dat adres nodig om het pakketje te kunnen sturen."
+      },
+      {
+        "term": "IP-adres",
+        "uitleg": "Het adres van een computer op het internet, bijvoorbeeld `203.0.113.50`."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Welk stuk van de naam gebruikt loket P, en waarom dat stuk eerst?", "antwoord": "Het eind: `.example`. Loket P kent alleen de laatste delen van namen. Je leest de naam dus van rechts naar links." },
-      { "vraag": "Welk loket kent het adres zelf, en wat staat er bij de andere loketten?", "antwoord": "Loket T geeft het adres 203.0.113.50. De andere loketten (P en R) zeggen alleen waar je verder moet zoeken." },
-      { "vraag": "Hoeveel loketten bezoek je, en wat zou het adres van mail.fietsclub.example zijn?", "antwoord": "Drie loketten: P, R en T. Het adres van `mail` staat ook bij loket T: 203.0.113.51." }
+      {
+        "vraag": "Welk stuk van de naam gebruikt loket P, en waarom dat stuk eerst?",
+        "antwoord": "Het eind: `.example`. Loket P kent alleen de laatste delen van namen. Je leest de naam dus van rechts naar links."
+      },
+      {
+        "vraag": "Welk loket kent het adres zelf, en wat staat er bij de andere loketten?",
+        "antwoord": "Loket T geeft het adres 203.0.113.50. De andere loketten (P en R) zeggen alleen waar je verder moet zoeken."
+      },
+      {
+        "vraag": "Hoeveel loketten bezoek je, en wat zou het adres van mail.fietsclub.example zijn?",
+        "antwoord": "Drie loketten: P, R en T. Het adres van `mail` staat ook bij loket T: 203.0.113.51."
+      }
     ],
     "kern": "Niemand kent alle adressen. Elk loket kent een stuk en wijst je door naar het volgende, van rechts naar links door de naam."
   },
   {
     "component": "DnsKetting",
     "dia": 7,
-    "slug": "dns-zoeken-van-begin-af",
-    "titel": "Een naam opzoeken: alle stappen",
-    "intro": "Je typt een naam in en je telefoon vraagt de **resolver** om het adres. De resolver zoekt het voor je op. Klik op **Volgende** om bericht voor bericht te volgen. Onder de tekening staat wat er gebeurt.",
+    "slug": "een-naam-opzoeken-met-dns",
+    "titel": "Een naam opzoeken met DNS",
+    "intro": "Je typt een naam zoals `www.fietsclub.example`, maar je telefoon heeft een IP-adres nodig. Hij vraagt dat aan een **resolver**, die het zoekwerk voor je doet en daarvoor een rij servers afloopt. Je ziet vijf kolommen: jij, de resolver en drie soorten servers. Elke pijl is een bericht. Klik op **Volgende** om bericht voor bericht te volgen. Onder de tekening staat wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "DNS",
+        "uitleg": "Het systeem dat een naam zoals `www.fietsclub.example` omzet in een IP-adres. Computers hebben dat adres nodig om het pakketje te kunnen sturen."
+      },
+      {
+        "term": "Resolver",
+        "uitleg": "Een server die voor jou namen opzoekt. Je telefoon vraagt hem om het adres, en hij vraagt zo nodig andere servers."
+      },
+      {
+        "term": "Wortelserver, .example-server en domeinserver",
+        "uitleg": "Drie soorten servers die samen het telefoonboek vormen. De wortelserver weet wie `.example` kent, de `.example`-server weet wie `fietsclub.example` kent en de domeinserver kent de adressen zelf."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Welke server vraagt de resolver als eerste, en kent die het adres?", "antwoord": "De wortelserver. Die kent het adres niet, maar wel wie `.example` kent." },
-      { "vraag": "Hoeveel berichten heeft de hele zoektocht nodig, en wie vraagt wat?", "antwoord": "Acht berichten. Jij vraagt alleen de resolver. De resolver vraagt achtereenvolgens de wortelserver, de .example-server en de domeinserver." },
-      { "vraag": "Bij welke berichten is er een echt adres, en bij welke een verwijzing?", "antwoord": "De antwoorden van de wortelserver en van de .example-server zijn verwijzingen ('vraag de .example-server'). Alleen de domeinserver geeft het adres." }
+      {
+        "vraag": "Welke server vraagt de resolver als eerste, en kent die het adres?",
+        "antwoord": "De wortelserver. Die kent het adres niet, maar wel wie `.example` kent."
+      },
+      {
+        "vraag": "Hoeveel berichten heeft de hele zoektocht nodig, en wie vraagt wat?",
+        "antwoord": "Acht berichten. Jij vraagt alleen de resolver. De resolver vraagt achtereenvolgens de wortelserver, de .example-server en de domeinserver."
+      },
+      {
+        "vraag": "Bij welke berichten is er een echt adres, en bij welke een verwijzing?",
+        "antwoord": "De antwoorden van de wortelserver en van de .example-server zijn verwijzingen ('vraag de .example-server'). Alleen de domeinserver geeft het adres."
+      }
     ],
     "kern": "De resolver doet het zoekwerk: hij begint bij de wortelserver en volgt de verwijzingen tot een server het adres kent."
   },
   {
     "component": "DnsKetting",
     "dia": 9,
-    "slug": "dns-antwoord-uit-geheugen",
-    "titel": "Dezelfde naam, een minuut later",
-    "intro": "Een minuut nadat jij de naam opvroeg, vraagt Noor hetzelfde aan dezelfde resolver. Klik op **Volgende** en tel de berichten.",
+    "slug": "een-antwoord-uit-het-geheugen",
+    "titel": "Een antwoord uit het geheugen",
+    "intro": "Een resolver onthoudt de adressen die hij heeft opgezocht, zodat hij ze niet elke keer opnieuw hoeft te vragen. Hier vraagt Noor dezelfde naam, `www.fietsclub.example`, als iemand een minuut eerder bij dezelfde resolver. Zonder geheugen kost zo'n zoektocht acht berichten. Klik op **Volgende** en tel de berichten.",
+    "begrippen": [
+      {
+        "term": "DNS",
+        "uitleg": "Het systeem dat een naam zoals `www.fietsclub.example` omzet in een IP-adres. Computers hebben dat adres nodig om het pakketje te kunnen sturen."
+      },
+      {
+        "term": "Resolver",
+        "uitleg": "Een server die voor jou namen opzoekt. Je telefoon vraagt hem om het adres, en hij vraagt zo nodig andere servers."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Hoeveel berichten zijn er nu nodig, tegenover acht de eerste keer? Waarom?", "antwoord": "Twee. De resolver heeft het adres onthouden en vraagt geen enkele server." },
-      { "vraag": "Wat zijn de nadelen als de resolver een adres onthoudt?", "antwoord": "Als het adres in de tussentijd verandert, geeft hij het oude adres. Daarover gaat de TTL op de laatste pagina van deze les." }
+      {
+        "vraag": "Hoeveel berichten zijn er nu nodig? Zonder geheugen waren het er acht. Waarom is het nu anders?",
+        "antwoord": "Twee. De resolver heeft het adres onthouden en vraagt geen enkele server."
+      },
+      {
+        "vraag": "Wat is het nadeel als de resolver een adres onthoudt?",
+        "antwoord": "Als het adres in de tussentijd verandert, geeft hij het oude adres. Hoe lang een resolver onthoudt, hangt af van de TTL."
+      }
     ],
     "kern": "Een resolver onthoudt wat hij heeft opgezocht. Dezelfde vraag een minuut later kost maar twee berichten."
   },
   {
     "component": "DnsKetting",
     "dia": 11,
-    "slug": "dns-andere-naam-zelfde-domein",
+    "slug": "een-andere-naam-in-hetzelfde-domein",
     "titel": "Een andere naam in hetzelfde domein",
-    "intro": "Nu vraagt Noor een andere naam in hetzelfde domein: mail.fietsclub.example. De resolver kent dat adres nog niet. Klik op **Volgende** en let op welke servers hij overslaat.",
+    "intro": "Een resolver onthoudt niet alleen adressen, maar ook welke server welk deel van een naam kent. Hier vraagt Noor de naam `mail.fietsclub.example`, terwijl de resolver al eerder `www.fietsclub.example` heeft opgezocht. Dat adres van `mail` kent hij nog niet. Klik op **Volgende** en kijk welke servers hij overslaat.",
+    "begrippen": [
+      {
+        "term": "DNS",
+        "uitleg": "Het systeem dat een naam zoals `www.fietsclub.example` omzet in een IP-adres. Computers hebben dat adres nodig om het pakketje te kunnen sturen."
+      },
+      {
+        "term": "Resolver",
+        "uitleg": "Een server die voor jou namen opzoekt. Je telefoon vraagt hem om het adres, en hij vraagt zo nodig andere servers."
+      },
+      {
+        "term": "Domein",
+        "uitleg": "Het deel van een naam dat bij één organisatie hoort, hier `fietsclub.example`. Alle namen die erop eindigen, zoals `www` en `mail`, horen bij dezelfde domeinserver."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Welke servers slaat de resolver over, en waarom kan dat?", "antwoord": "De wortelserver en de .example-server. De resolver onthield wie `fietsclub.example` kent, en vraagt dus meteen de domeinserver." },
-      { "vraag": "Hoeveel berichten zijn het nu? Vergelijk met de eerste keer (acht) en de herhaling (twee).", "antwoord": "Vier. Tussen de twee andere uitkomsten in: de resolver onthoudt ook de verwijzingen, niet alleen de adressen." }
+      {
+        "vraag": "Welke servers slaat de resolver over, en waarom kan dat?",
+        "antwoord": "De wortelserver en de .example-server. De resolver onthield wie `fietsclub.example` kent, en vraagt dus meteen de domeinserver."
+      },
+      {
+        "vraag": "Hoeveel berichten zijn het nu? Een naam zonder iets onthouden kost er acht, een naam die de resolver al kent twee.",
+        "antwoord": "Vier. Tussen de twee andere uitkomsten in: de resolver onthoudt ook de verwijzingen, niet alleen de adressen."
+      }
     ],
     "kern": "Een resolver onthoudt ook wie welk domein kent. Daardoor slaat hij bij een nieuwe naam in een bekend domein de eerste servers over."
   },
   {
     "component": "TtlLijn",
     "dia": 12,
-    "slug": "ttl-en-een-nieuw-adres",
-    "titel": "Hoe lang onthoudt een resolver een adres?",
-    "intro": "Een tijdlijn van 10:00 tot 11:10. De resolver onthoudt een adres één uur: dat is de **TTL**. Klik op **Volgende**: bij elke klik komt er een gebeurtenis bij. Lees onder de tijdlijn wat er gebeurt.",
+    "slug": "hoe-lang-onthoudt-een-resolver",
+    "titel": "Hoe lang onthoudt een resolver",
+    "intro": "Een resolver onthoudt een opgezocht adres een tijd lang, zodat hij niet steeds opnieuw hoeft te zoeken. Die tijd heet de **TTL**. Verandert het adres in de tussentijd, dan krijgt niet iedereen meteen het nieuwe. Hier zie je een tijdlijn van 10:00 tot 11:10 met een TTL van één uur. Klik op **Volgende**: bij elke klik komt er een gebeurtenis bij. Onder de tijdlijn staat wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "DNS",
+        "uitleg": "Het systeem dat een naam zoals `www.fietsclub.example` omzet in een IP-adres. Computers hebben dat adres nodig om het pakketje te kunnen sturen."
+      },
+      {
+        "term": "Resolver",
+        "uitleg": "Een server die voor jou namen opzoekt. Je telefoon vraagt hem om het adres, en hij vraagt zo nodig andere servers."
+      },
+      {
+        "term": "TTL",
+        "uitleg": "Time to live: hoe lang een resolver een antwoord mag onthouden voordat hij het opnieuw moet opvragen."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Het adres verandert om 10:20. Om 10:30 vraagt Noor het adres. Welk adres krijgt zij, het oude (.50) of het nieuwe (.60)?", "antwoord": "Het oude (203.0.113.50). De resolver kijkt in zijn geheugen en weet nog niet dat het veranderd is." },
-      { "vraag": "Wanneer krijgt iemand voor het eerst het nieuwe adres?", "antwoord": "Pas als de resolver het geheugen heeft leeggemaakt, na de TTL. Om 11:05 vraagt Daan het adres en krijgt het nieuwe (.60)." },
-      { "vraag": "De fietsclub verwacht een verhuizing en zet de TTL van tevoren op 1 minuut. Wat is het voordeel, en wat het nadeel?", "antwoord": "Voordeel: een nieuw adres is binnen een minuut overal bekend. Nadeel: de resolvers vragen veel vaker, dus de servers krijgen meer verkeer te verwerken." }
+      {
+        "vraag": "Het adres verandert om 10:20. Om 10:30 vraagt Noor het adres. Welk adres krijgt zij, het oude (.50) of het nieuwe (.60)?",
+        "antwoord": "Het oude (203.0.113.50). De resolver kijkt in zijn geheugen en weet nog niet dat het veranderd is."
+      },
+      {
+        "vraag": "Wanneer krijgt iemand voor het eerst het nieuwe adres?",
+        "antwoord": "Pas als de resolver het geheugen heeft leeggemaakt, na de TTL. Om 11:05 vraagt Daan het adres en krijgt het nieuwe (.60)."
+      },
+      {
+        "vraag": "De fietsclub verwacht een verhuizing en zet de TTL van tevoren op 1 minuut. Wat is het voordeel, en wat het nadeel?",
+        "antwoord": "Voordeel: een nieuw adres is binnen een minuut overal bekend. Nadeel: de resolvers vragen veel vaker, dus de servers krijgen meer verkeer te verwerken."
+      }
     ],
     "kern": "Een resolver geeft een onthouden adres terug tot de TTL om is. Een gewijzigd adres is dus niet meteen overal bekend."
   }

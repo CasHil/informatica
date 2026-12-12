@@ -16,14 +16,14 @@ export const stappen: Koppel[][] = [
     {
       naam: 'Wachtwoordmanager en tweestapsverificatie',
       afspraak: 'Iedereen gebruikt ze, voor elk account.',
-      techniek: 'De tweede stap uit E2.3 (tweestapsverificatie): iets wat je weet en iets wat je hebt',
+      techniek: 'De tweede stap bij het inloggen (tweestapsverificatie): iets wat je weet en iets wat je hebt',
       uitE2: true,
       zonder: 'De tweede stap staat uit, want het is gedoe. Eén gestolen wachtwoord is dan genoeg.',
     },
     {
       naam: 'Updatebeleid',
       afspraak: 'Elke eerste maandag werken we alles bij.',
-      techniek: 'Updates (E2.3) dichten bekende kwetsbaarheden in software',
+      techniek: 'Updates dichten bekende kwetsbaarheden in software',
       uitE2: true,
       zonder: 'Updates blijven op "later" staan. De bekende gaten blijven open.',
     },
@@ -55,7 +55,7 @@ export const stappen: Koppel[][] = [
     {
       naam: 'Incidentplan',
       afspraak: 'Eén A4 met wie wat doet bij een inbraak.',
-      techniek: 'Back-ups (E2.3) en versleuteling (E2.2)',
+      techniek: 'Back-ups en versleuteling',
       uitE2: true,
       zonder: 'In paniek bedenk je het ter plekke. Je vergeet iemand te waarschuwen.',
     },

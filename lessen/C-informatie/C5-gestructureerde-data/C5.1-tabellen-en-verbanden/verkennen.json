@@ -2,9 +2,15 @@
   {
     "component": "TabelSpoor",
     "dia": 5,
-    "slug": "veel-regels-aanpassen",
-    "titel": "Veel regels aanpassen: vergeet je er één?",
-    "intro": "Je ziet één lange lijst van 24 cijfers. Op elke regel staat alles: naam, woonplaats, vak, docent en cijfer. Klik op **Volgende**: eerst verhuist Sam, daarna stopt de docent van wiskunde. De gele cellen moeten allemaal veranderen.",
+    "slug": "dubbele-gegevens",
+    "titel": "Dubbele gegevens in een lijst",
+    "begrippen": [
+      {
+        "term": "Regel",
+        "uitleg": "Eén rij in de lijst. Hier hoort elke regel bij één cijfer dat een leerling voor een vak haalde."
+      }
+    ],
+    "intro": "Een school wil alle cijfers bewaren in één lange lijst. Op elke regel staat dan alles bij elkaar: de naam van de leerling, zijn woonplaats, het vak, de docent en het cijfer. Dat lijkt handig, maar dezelfde gegevens staan steeds opnieuw. Hier zie je zo'n lijst met 24 cijfers (in twee stukken naast elkaar). Klik op **Volgende**: eerst verhuist Sam, daarna stopt de docent van wiskunde. De gele cellen moeten dan allemaal veranderen.",
     "opdrachten": [
       { "vraag": "Voorspel eerst: hoeveel regels moet je aanpassen als Sam naar Bunnik verhuist? Klik daarna op **Volgende**.", "antwoord": "4 regels: Sam heeft vier cijfers, en bij elk staat zijn woonplaats." },
       { "vraag": "Klik nog een keer: de docent van wiskunde wisselt. Hoeveel regels zijn dat? En hoeveel samen?", "antwoord": "10 regels voor de docent. Samen dus 14 aanpassingen in dezelfde lijst." },
@@ -16,9 +22,19 @@
   {
     "component": "TabelSpoor",
     "dia": 9,
-    "slug": "tabel-is-lijst-van-dictionaries",
-    "titel": "Een tabel is een lijst van dictionaries",
-    "intro": "Links staat een tabel met drie leerlingen, rechts dezelfde gegevens als Python-lijst van dictionaries. Klik op **Volgende**: een rij, een kolom en een cel lichten op, in de tabel én in de code.",
+    "slug": "rij-kolom-en-cel",
+    "titel": "Rij, kolom en cel",
+    "begrippen": [
+      {
+        "term": "Dictionary",
+        "uitleg": "Een Python-woordenboek: een ding met een naam per gegeven, zoals `{\"voornaam\": \"Noor\", \"klas\": \"4V\"}`. De naam heet de sleutel, het gegeven de waarde."
+      },
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus `leerlingen[1]` is de tweede dictionary."
+      }
+    ],
+    "intro": "Een tabel is een rooster van gegevens: elke rij is één ding (hier een leerling) en elke kolom is één eigenschap (zoals de voornaam). Voor Python is dat niets nieuws. Links staat de tabel, rechts dezelfde gegevens als Python-lijst van dictionaries. Klik op **Volgende**: een rij, een kolom en een cel lichten op, in de tabel én in de code.",
     "opdrachten": [
       { "vraag": "Klik één keer. Welke rij licht op, en welke dictionary hoort erbij?", "antwoord": "De rij van Noor, de dictionary met index 1. Eén rij is één dictionary: één ding." },
       { "vraag": "Klik nog een keer. Wat is een kolom in de code?", "antwoord": "Eén sleutel, bij elke dictionary: hier `\"voornaam\"`." },
@@ -30,8 +46,14 @@
     "component": "TabelSpoor",
     "dia": 11,
     "slug": "primaire-sleutel",
-    "titel": "Welke kolom maakt elke rij uniek?",
-    "intro": "Een primaire sleutel is een kolom waarvan elke waarde maar één keer voorkomt. Klik op **Volgende**: je bekijkt drie kolommen van de tabel leerlingen en kijkt of ze een primaire sleutel kunnen zijn.",
+    "titel": "Primaire sleutel",
+    "begrippen": [
+      {
+        "term": "Rij en kolom",
+        "uitleg": "Een tabel heeft rijen (waarlangs je één ding leest, zoals een leerling) en kolommen (onder elkaar, één eigenschap voor alle rijen)."
+      }
+    ],
+    "intro": "Om één rij in een tabel aan te wijzen, heb je een kolom nodig waarin elke waarde maar één keer voorkomt. Zo'n kolom heet de **primaire sleutel**. Hier zie je de tabel leerlingen. Klik op **Volgende**: je bekijkt drie kolommen en kijkt of ze elke rij uniek maken.",
     "opdrachten": [
       { "vraag": "Klik één keer. Waarom is leerling_id een goede sleutel?", "antwoord": "Elke waarde komt één keer voor: 1 tot en met 8. Met één nummer wijs je precies één rij aan." },
       { "vraag": "Klik nog een keer. Hoe vaak komt 4H voor in de kolom klas?", "antwoord": "Vier keer: Sam, Daan, Milan en Ravi. Met de klas kun je de rijen niet van elkaar onderscheiden." },
@@ -42,28 +64,26 @@
   {
     "component": "Verband",
     "dia": 13,
-    "slug": "een-nummer-wijst-naar-een-rij",
-    "titel": "Een nummer wijst naar een rij in een andere tabel",
-    "intro": "Je ziet drie tabellen: een stukje van cijfers, leerlingen en vakken. In cijfers staat geen naam, alleen nummers. Klik op **Volgende** en volg het nummer naar de andere tabellen.",
+    "slug": "verwijzen-naar-een-andere-tabel",
+    "titel": "Verwijzen naar een andere tabel",
+    "begrippen": [
+      {
+        "term": "Primaire sleutel",
+        "uitleg": "Een kolom waarin elke waarde maar één keer voorkomt, zodat je er precies één rij mee aanwijst. In leerlingen is dat leerling_id."
+      },
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een nummer in de ene tabel dat hoort bij de primaire sleutel van een rij in een andere tabel. Zo hoef je de gegevens van die rij niet te herhalen."
+      }
+    ],
+    "intro": "In plaats van alles in één lijst te zetten, kun je de gegevens verdelen over drie tabellen: leerlingen, vakken en cijfers. De tabel cijfers bevat geen naam, alleen nummers die verwijzen naar een rij in een andere tabel. Daardoor staat Sam maar één keer in je gegevens. Van de tabel cijfers zie je een stukje (8 van de 24 rijen). Klik op **Volgende** en volg het nummer naar de andere tabellen.",
     "opdrachten": [
       { "vraag": "Klik één keer. Welke twee nummers staan er bij cijfer 1?", "antwoord": "leerling_id 1 en vak_id 1." },
       { "vraag": "Klik nog twee keer. Van wie en voor welk vak is dit cijfer?", "antwoord": "Van Sam (leerling_id 1 in leerlingen), voor Wiskunde (vak_id 1 in vakken). Sam haalde een 6.5 voor Wiskunde." },
+      { "vraag": "Wie haalde cijfer 11, en voor welk vak? Zoek het zelf op in de drie tabellen.", "antwoord": "Cijfer 11 heeft leerling_id 4 en vak_id 3. Leerling 4 is Yara, vak 3 is Informatica: Yara haalde een 9.5 voor Informatica." },
       { "vraag": "Wat doet de kolom leerling_id in de tabel cijfers, vergeleken met leerling_id in de tabel leerlingen?", "antwoord": "In leerlingen is het de primaire sleutel van de rij. In cijfers staat dezelfde waarde als verwijzing naar die rij." },
       { "vraag": "Sam verhuist naar Bunnik. Op hoeveel plekken pas je dat nu aan, en waarom?", "antwoord": "Op één plek: de rij van Sam in leerlingen. De cijfers wijzen met het nummer naar die rij en hoeven niet te veranderen." }
     ],
-    "kern": "Een nummer in de ene tabel (een verwijzing) wijst naar de primaire sleutel van een rij in een andere tabel. Zo staat elk feit maar op één plek."
-  },
-  {
-    "component": "Verband",
-    "dia": 15,
-    "slug": "wie-haalde-cijfer-11-en-24",
-    "titel": "Wie haalde cijfer 11 en cijfer 24?",
-    "intro": "Weer drie tabellen. Je zoekt bij een cijfer op wie het haalde en voor welk vak. Klik op **Volgende**. Probeer eerst zelf te bedenken wat je moet opzoeken, voordat je de volgende stap bekijkt.",
-    "opdrachten": [
-      { "vraag": "Cijfer 11: welk nummer pak je, en wat zoek je daarmee op? Klik daarna door.", "antwoord": "leerling_id 4 en vak_id 3. Leerling 4 is Yara, vak 3 is Informatica: Yara haalde een 9.5 voor Informatica." },
-      { "vraag": "Cijfer 24: voorspel eerst wie het haalde en voor welk vak. Klik dan naar het einde.", "antwoord": "Ravi, voor Informatica, met een 5.0." },
-      { "vraag": "Welke drie stappen doe je elke keer?", "antwoord": "Het nummer uit cijfers pakken, in de andere tabel de rij met dezelfde sleutel zoeken, en de rij lezen." }
-    ],
-    "kern": "Om te weten bij wie een cijfer hoort pak je het nummer, zoek je dat nummer als sleutel in de andere tabel en lees je de rij."
+    "kern": "Een nummer in de ene tabel (een verwijzing) wijst naar de primaire sleutel van een rij in een andere tabel. Zo staat elk gegeven maar op één plek."
   }
 ]

@@ -52,7 +52,7 @@ const opbouw: Beeld[] = [
   { zichtbaar: ['s', 'a', 'x1', 'x2', 'x3'], afgekeurd: true, route: [], vraag: null,
     gedachte: 'Bij drie ervan wordt er links iets opgegeten. Alleen de geit meenemen is veilig.' },
   { zichtbaar: ['s', 'a', 'x1', 'x2', 'x3', 'b'], afgekeurd: true, route: [], vraag: null,
-    gedachte: 'Met de geit terug: dan ben ik weer bij het begin. Alleen terug geeft iets nieuws: BWK | G.' },
+    gedachte: 'Vaar ik met de geit terug, dan ben ik weer bij het begin. Alleen terugvaren geeft iets nieuws: BWK | G.' },
   { zichtbaar: ['s', 'a', 'x1', 'x2', 'x3', 'b', 'c1', 'c2'], afgekeurd: true, route: [], vraag: null,
     gedachte: 'Nu kan de wolf mee of de kool mee. Twee nieuwe toestanden: de kaart splitst.' },
   { zichtbaar: ['s', 'a', 'x1', 'x2', 'x3', 'b', 'c1', 'c2'], afgekeurd: true, route: [], vraag: 'c1',

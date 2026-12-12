@@ -1,16 +1,49 @@
 [
   {
     "component": "RechtenSpoor",
-    "slug": "welk-recht-hoort-bij-welke-situatie",
-    "titel": "Welk recht hoort bij welke situatie?",
-    "intro": "Je ziet vijf situaties waarin een bedrijf gegevens van jou heeft. Rechts staat een vraagteken. Bedenk bij elke situatie eerst zelf wat je zou willen eisen. Klik dan op **Volgende**: dan komt het recht erbij, met het artikel van de AVG, de Europese privacywet.",
+    "slug": "je-rechten-onder-de-avg",
+    "titel": "Je rechten onder de AVG",
+    "intro": "Bedrijven en scholen bewaren gegevens over jou. De **AVG**, de Europese privacywet, geeft jou rechten over die gegevens. Bij elke situatie hoort een eigen recht. Je ziet vijf situaties waarin een bedrijf gegevens van jou heeft. Rechts staat een vraagteken. Bedenk bij elke situatie eerst zelf wat je zou willen eisen. Klik dan op **Volgende**: dan komt het recht erbij, met het artikel van de AVG waarin het staat.",
     "opdrachten": [
-      { "vraag": "Een webshop heeft een account van je. Je wilt weten wat erin staat. Wat eis je?", "antwoord": "Inzage (artikel 15): je mag een kopie van je gegevens opvragen." },
-      { "vraag": "In een systeem staat een verkeerd mailadres bij jou. Wat eis je? En wat als je je account hebt opgezegd maar je gegevens blijven staan?", "antwoord": "Een verkeerd mailadres: rectificatie (artikel 16), laat het verbeteren. Opgezegd maar de gegevens blijven staan: vergetelheid (artikel 17), laat ze wissen." },
-      { "vraag": "Je wilt je afspeellijsten meenemen naar een andere dienst. Welk recht is dat?", "antwoord": "Dataportabiliteit (artikel 20): je krijgt je gegevens in een bruikbare vorm mee." },
-      { "vraag": "Een bedrijf blijft reclame sturen die je niet wilt. Welk recht, en welk artikel?", "antwoord": "Bezwaar (artikel 21): je mag bezwaar maken tegen het gebruik van je gegevens, bijvoorbeeld voor reclame." },
-      { "vraag": "Zijn dit rechten van de bedrijven of van jou?", "antwoord": "Van jou. Het bedrijf moet ze waarmaken als je erom vraagt." }
+      {
+        "vraag": "Een webshop heeft een account van je. Je wilt weten wat erin staat. Wat eis je?",
+        "antwoord": "Inzage (artikel 15): je mag een kopie van je gegevens opvragen."
+      },
+      {
+        "vraag": "In een systeem staat een verkeerd mailadres bij jou. Wat eis je? En wat als je je account hebt opgezegd maar je gegevens blijven staan?",
+        "antwoord": "Een verkeerd mailadres: rectificatie (artikel 16), laat het verbeteren. Opgezegd maar de gegevens blijven staan: vergetelheid (artikel 17), laat ze wissen."
+      },
+      {
+        "vraag": "Je wilt je afspeellijsten meenemen naar een andere dienst. Welk recht is dat?",
+        "antwoord": "Dataportabiliteit (artikel 20): je krijgt je gegevens in een bruikbare vorm mee."
+      },
+      {
+        "vraag": "Een bedrijf blijft reclame sturen die je niet wilt. Welk recht, en welk artikel?",
+        "antwoord": "Bezwaar (artikel 21): je mag bezwaar maken tegen het gebruik van je gegevens, bijvoorbeeld voor reclame."
+      },
+      {
+        "vraag": "Zijn dit rechten van de bedrijven of van jou?",
+        "antwoord": "Van jou. Het bedrijf moet ze waarmaken als je erom vraagt."
+      }
     ],
-    "kern": "De AVG geeft jou rechten over je eigen gegevens: inzage, rectificatie, vergetelheid, dataportabiliteit en bezwaar. Bij elke situatie hoort een eigen recht met een eigen artikel."
+    "kern": "De AVG geeft jou rechten over je eigen gegevens: inzage, rectificatie, vergetelheid, dataportabiliteit en bezwaar. Bij elke situatie hoort een eigen recht met een eigen artikel.",
+    "begrippen": [
+      {
+        "term": "AVG",
+        "uitleg": "De Algemene verordening gegevensbescherming: de Europese wet over wat bedrijven en organisaties met jouw persoonsgegevens mogen doen. Een artikel is een onderdeel van die wet."
+      },
+      {
+        "term": "Persoonsgegeven",
+        "uitleg": "Een gegeven dat iets zegt over een herkenbare persoon, zoals je naam, je mailadres of je telefoonnummer."
+      }
+    ],
+    "onderschriften": [
+      "Vijf situaties, elk met een vraagteken. Welk recht zou je willen gebruiken?",
+      "Een webshop heeft een account van je en je wilt weten wat erin staat. Dat is inzage (artikel 15): je mag een kopie van je gegevens opvragen.",
+      "Er staat een verkeerd mailadres bij jou. Dat is rectificatie (artikel 16): je laat het verbeteren.",
+      "Je hebt je account opgezegd, maar je gegevens blijven staan. Dat is vergetelheid (artikel 17): je laat ze wissen.",
+      "Je wilt je afspeellijsten meenemen naar een andere dienst. Dat is dataportabiliteit (artikel 20): je krijgt je gegevens in een bruikbare vorm mee.",
+      "Een bedrijf blijft reclame sturen die je niet wilt. Dat is bezwaar (artikel 21): je maakt bezwaar tegen het gebruik van je gegevens. Alle vijf situaties hebben nu een eigen recht."
+    ]
   }
 ]

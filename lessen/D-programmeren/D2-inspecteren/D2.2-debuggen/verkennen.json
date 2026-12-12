@@ -2,28 +2,72 @@
   {
     "component": "FoutLezer",
     "dia": 9,
-    "slug": "foutmelding-lezen",
-    "titel": "Een foutmelding van onder naar boven lezen",
-    "intro": "Links staat het programma, rechts de melding die Python geeft. Per stap licht een stuk van de melding op, samen met de regel in de code waar het over gaat. Ga met **Volgende** door de stappen.",
+    "slug": "een-foutmelding-lezen",
+    "titel": "Een foutmelding lezen",
+    "intro": "Als een programma crasht, laat Python een foutmelding zien. Die lijkt lang en ingewikkeld, maar ze is op een vaste manier opgebouwd: onderaan staat wat er misging, en erboven staat welke regels op elkaar volgden tot het misging. Links staat een programma, rechts de foutmelding die het geeft. Klik op **Volgende** en lees de melding van onder naar boven.",
+    "begrippen": [
+      {
+        "term": "Traceback",
+        "uitleg": "De lijst met regels in een foutmelding: wie wie aanriep tot het misging. De onderste regel is de laatste aanroep."
+      },
+      {
+        "term": "ZeroDivisionError",
+        "uitleg": "De foutmelding als je door 0 deelt. Dat kan niet, dus Python stopt."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Bij welke regel van de melding begin je te lezen? Ga naar stap 1.", "antwoord": "Bij de laatste: `ZeroDivisionError: division by zero`. Die zegt wat er misging." },
-      { "vraag": "Ga naar stap 2. In welke regel van het programma ging het stuk? Is die regel fout?", "antwoord": "Regel 5, in `gemiddelde`. Die regel is niet fout: ze kreeg een lege lijst, en delen door `len([])` is delen door 0." },
-      { "vraag": "Ga naar stap 3 en 4. Wie riep `gemiddelde` aan, en wie riep dat weer aan?", "antwoord": "`toon_rapport` op regel 8, en dat werd aangeroepen op regel 11 met een lege lijst: `toon_rapport(\"Noor\", [])`." },
-      { "vraag": "Waar zit de oorzaak: waar het stukging, of waar het begon?", "antwoord": "De plek waar het stukgaat is niet altijd de plek waar de fout zit. De melding geeft je het spoor van aanroepen terug, tot de aanroep met de lege lijst." }
+      {
+        "vraag": "Bij welke regel van de melding begin je te lezen? Ga naar stap 1.",
+        "antwoord": "Bij de laatste: `ZeroDivisionError: division by zero`. Die zegt wat er misging."
+      },
+      {
+        "vraag": "Ga naar stap 2. In welke regel van het programma ging het stuk? Is die regel fout?",
+        "antwoord": "Regel 5, in `gemiddelde`. Die regel is niet fout: ze kreeg een lege lijst, en delen door `len([])` is delen door 0."
+      },
+      {
+        "vraag": "Ga naar stap 3 en 4. Wie riep `gemiddelde` aan, en wie riep dat weer aan?",
+        "antwoord": "`toon_rapport` op regel 8, en dat werd aangeroepen op regel 11 met een lege lijst: `toon_rapport(\"Noor\", [])`."
+      },
+      {
+        "vraag": "Waar zit de oorzaak: waar het stukging, of waar het begon?",
+        "antwoord": "De plek waar het stukgaat is niet altijd de plek waar de fout zit. De melding geeft je het spoor van aanroepen terug, tot de aanroep met de lege lijst."
+      }
     ],
     "kern": "Lees een foutmelding van onder naar boven. Onderaan staat wat er misging, en daarboven staat wie wie aanriep, tot je bij de oorzaak komt."
   },
   {
     "component": "FoutZoeker",
     "dia": 11,
-    "slug": "denkfout-opsporen",
-    "titel": "Een denkfout opsporen in vijf stappen",
-    "intro": "Een functie die het eindcijfer uitrekent, waarbij het laagste cijfer niet meetelt. Hij geeft een verkeerde uitkomst, maar geen foutmelding. Bovenaan staan de vijf stappen van het opsporen. Rechts zie je wat je verwacht en wat je krijgt, en welke prints je er zelf bij zet. Ga met **Volgende** door de stappen.",
+    "slug": "een-denkfout-opsporen",
+    "titel": "Een denkfout opsporen",
+    "intro": "Soms draait een programma zonder foutmelding en geeft het toch een verkeerd antwoord. Dat heet een denkfout: de code doet wat er staat, maar niet wat je bedoelde. Zo'n fout vind je niet door te staren, maar in vijf vaste stappen. Hier moet een functie het eindcijfer berekenen, waarbij het laagste cijfer niet meetelt. Klik op **Volgende** en volg de stappen bovenin.",
+    "begrippen": [
+      {
+        "term": "Denkfout",
+        "uitleg": "Een fout waarbij het programma gewoon draait, maar een verkeerd antwoord geeft. Python geeft geen foutmelding, want de code is zelf in orde."
+      },
+      {
+        "term": "Print als sonde",
+        "uitleg": "Een extra `print` die je halverwege het programma zet om te zien wat er op dat moment in de variabelen zit. Zo weet je of de code tot daar goed is."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 1. Wat verwacht je als eindcijfer voor `[6, 4, 8]`, en wat krijg je?", "antwoord": "Je verwacht 7.0: de 4 valt af, dus (6 + 8) / 2. Je krijgt 4.67." },
-      { "vraag": "Ga naar stap 3. Wat zegt de eerste print na regel 7, en wat weet je daardoor?", "antwoord": "Hij geeft `4 18`, zoals verwacht (laagste 4, totaal 6 + 4 + 8). Alles tot en met regel 7 is goed, de fout zit in regel 8 of 9." },
-      { "vraag": "Ga naar stap 4 en 5. Welke regel blijft over, en wat is het vermoeden?", "antwoord": "Regel 9. Na regel 8 is het totaal 14, en dat is goed. 14 wordt gedeeld door 3 (`len(cijfers)`), maar er tellen er maar 2 mee." },
-      { "vraag": "Ga naar stap 6 en 7. Hoe herstel je het, en hoe weet je dat het klopt?", "antwoord": "Door `len(cijfers) - 1`: dan is het 14 / 2 = 7.0. Daarna voer je opnieuw uit met dezelfde invoer, en met een tweede invoer om zeker te zijn." }
+      {
+        "vraag": "Ga naar stap 1. Wat verwacht je als eindcijfer voor `[6, 4, 8]`, en wat krijg je?",
+        "antwoord": "Je verwacht 7.0: de 4 valt af, dus (6 + 8) / 2. Je krijgt 4.67."
+      },
+      {
+        "vraag": "Ga naar stap 3. Wat zegt de eerste print na regel 7, en wat weet je daardoor?",
+        "antwoord": "Hij geeft `4 18`, zoals verwacht (laagste 4, totaal 6 + 4 + 8). Alles tot en met regel 7 is goed, de fout zit in regel 8 of 9."
+      },
+      {
+        "vraag": "Ga naar stap 4 en 5. Welke regel blijft over, en wat is het vermoeden?",
+        "antwoord": "Regel 9. Na regel 8 is het totaal 14, en dat is goed. 14 wordt gedeeld door 3 (`len(cijfers)`), maar er tellen er maar 2 mee."
+      },
+      {
+        "vraag": "Ga naar stap 6 en 7. Hoe herstel je het, en hoe weet je dat het klopt?",
+        "antwoord": "Door `len(cijfers) - 1`: dan is het 14 / 2 = 7.0. Daarna voer je opnieuw uit met dezelfde invoer, en met een tweede invoer om zeker te zijn."
+      }
     ],
     "kern": "Een denkfout zoek je niet door te staren. Je speelt hem na, perkt in met een print halverwege, doet een vermoeden, herstelt één ding en test opnieuw. Elke print halveert het stuk waar de fout nog kan zitten."
   }

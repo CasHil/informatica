@@ -3,12 +3,31 @@
     "component": "TaakTijdlijn",
     "dia": 5,
     "slug": "wanneer-ziet-het-programma-de-knop",
-    "titel": "Wanneer ziet het programma de knop?",
-    "intro": "Een programma laat een lamp knipperen en let op een noodstopknop. Bovenaan zie je de drie momenten waarop de knop wordt ingedrukt, in het midden de lamp en onderaan wat het programma doet. Ga met **Volgende** door de tijd. Je begint met programma 1, dat veel slaapt. Onder **Probeer zelf** kies je een van de vier programma's.",
+    "titel": "Wanneer ziet het programma de knop",
+    "intro": "Een programma dat een lamp laat knipperen, moet ook op een noodstopknop letten. Als het programma lang slaapt, mist het de knop. Hier zie je de tijd van 0 tot 7 seconden. Bovenaan staat wanneer de knop wordt ingedrukt (drie keer, de middelste kort), daaronder de lamp en onderaan wat het programma doet. Je ziet programma 1: dat zet de lamp een halve seconde aan, slaapt, zet hem een halve seconde uit, slaapt, en kijkt dan pas of de knop is ingedrukt. Druk op **Volgende** en kijk welke drukken het programma ziet.",
+    "begrippen": [
+      {
+        "term": "Slapen",
+        "uitleg": "Het programma wacht een tijd en doet intussen niets, ook niet naar de knop kijken."
+      },
+      {
+        "term": "Blind",
+        "uitleg": "Een programma is blind als het tijdens slapen of wachten een gebeurtenis, zoals een knopdruk, niet kan zien."
+      },
+      {
+        "term": "Reactietijd",
+        "uitleg": "De tijd tussen het indrukken van de knop en het moment dat het programma het ziet."
+      }
+    ],
+    "onderschriften": [
+      "Nog niets loopt. Bovenaan zie je de drie momenten waarop de knop wordt ingedrukt: bij 2,2 seconden, 4,1 seconden en 5,2 seconden. Wat denk jij dat programma 1 ziet?",
+      "Na 3,5 seconden: de lamp knippert en het programma slaapt steeds. De eerste druk begon bij 2,2 seconden en wordt pas bij 3,0 gezien, 797 ms te laat.",
+      "Na 7 seconden: de korte tweede druk valt helemaal in een slaap en wordt gemist. De derde druk wordt pas na 793 ms gezien."
+    ],
     "instellingen": {
       "variant": {
         "label": "Welk programma",
-        "uitleg": "1 slaapt steeds, 2 kijkt steeds rond, 3 wacht lang op de sensor, 4 laat de sensor meten terwijl het rondkijkt.",
+        "uitleg": "Programma 1 slaapt steeds, 2 kijkt steeds rond, 3 wacht lang op de sensor, 4 meet met de sensor terwijl het rondkijkt.",
         "opties": [
           1,
           2,
@@ -40,9 +59,23 @@
   {
     "component": "CodeSpoor",
     "dia": 8,
-    "slug": "elke-taak-heeft-een-eigen-klok",
-    "titel": "Elke taak heeft een eigen klok",
-    "intro": "Hier zie je een lus met twee taken: een lamp die om de 500 ms wisselt en een noodstopknop. Links staat de code met de regel die nu draait, rechts de vakjes en de uitvoer. Ga met **Volgende** door de rondes.",
+    "slug": "elke-taak-met-een-eigen-klok",
+    "titel": "Elke taak met een eigen klok",
+    "intro": "Een programma dat twee dingen tegelijk moet doen, kan niet slapen om de lamp te laten knipperen, want dan mist het de knop. In plaats daarvan kijkt het steeds op de klok en onthoudt het per taak wanneer die voor het laatst aan de beurt was. Hier zie je zo'n lus met een lamp die om de 500 ms wisselt en een noodstopknop. Links staat de code met de regel die nu draait, rechts de waarden en de uitvoer. Druk op **Volgende** om ronde voor ronde mee te lopen.",
+    "begrippen": [
+      {
+        "term": "Klok",
+        "uitleg": "`running_time()` geeft het aantal milliseconden sinds het programma begon. Het programma leest die één keer per ronde en gebruikt hem voor alle taken."
+      },
+      {
+        "term": "Laatste keer",
+        "uitleg": "Een variabele zoals `laatste_knipper` die onthoudt wanneer een taak voor het laatst gedaan werd. Het verschil `nu - laatste_knipper` is de tijd die sindsdien voorbij is."
+      },
+      {
+        "term": "Lus",
+        "uitleg": "Het programma herhaalt steeds dezelfde regels. Elke keer rond heet een ronde."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "De klok geeft `nu` = 490. Waarom wisselt de lamp nog niet?",
@@ -65,9 +98,19 @@
   },
   {
     "component": "MetingToestand",
-    "slug": "een-meting-als-toestand",
-    "titel": "Een meting die tijd kost, als toestandsdiagram",
-    "intro": "Een sensor heeft 750 ms nodig om te meten. Het programma wacht daar niet op, maar onthoudt in welke toestand het zit: rust of bezig. De gele cirkel is de toestand nu. Ga met **Volgende** door de stappen en lees steeds de zin eronder.",
+    "slug": "een-trage-meting-als-toestand",
+    "titel": "Een trage meting als toestand",
+    "intro": "Sommige sensoren zijn traag: deze heeft 750 ms nodig om te meten. Het programma wil daar niet op wachten, want dan is het blind. In plaats daarvan onthoudt het in welke toestand het zit: rust of bezig. Hieronder zie je die twee toestanden als cirkels, met pijlen die zeggen wanneer het programma van de ene naar de andere gaat. De gele cirkel is de toestand op dit moment. Druk op **Volgende** en lees steeds de zin onder het diagram.",
+    "begrippen": [
+      {
+        "term": "Toestand",
+        "uitleg": "Wat het programma onthoudt over wat het nu doet. Hier is dat rust (er loopt geen meting) of bezig (de sensor is aan het meten)."
+      },
+      {
+        "term": "Overgang",
+        "uitleg": "De pijl tussen twee toestanden, met erbij wanneer het programma die neemt."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Wanneer gaat het programma van rust naar bezig?",

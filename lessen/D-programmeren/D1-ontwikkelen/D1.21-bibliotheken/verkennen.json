@@ -2,43 +2,143 @@
   {
     "component": "Wensen",
     "dia": 4,
-    "slug": "drie-wensen-een-patroon",
-    "titel": "Drie wensen, één patroon",
-    "intro": "Links staan drie wensen, rechts de regel code die erbij hoort. De regels komen er per stap bij. Voorspel steeds eerst welke regel je zou schrijven, en klik dan op **Volgende**.",
+    "slug": "een-bibliotheek-gebruiken",
+    "titel": "Een bibliotheek gebruiken",
+    "intro": "Je hoeft niet alles zelf te programmeren: voor veel klussen heeft iemand al een functie geschreven, en die zitten in bibliotheken. Je gebruikt een functie uit een bibliotheek altijd op dezelfde manier. Hier staan drie wensen. Bij elke wens hoort één regel code. Bedenk eerst welke regel dat is en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Bibliotheek",
+        "uitleg": "Een verzameling kant-en-klare functies die iemand anders heeft geschreven, zoals `random` (toeval) en `math` (wiskunde). Je haalt een bibliotheek erbij met `import`."
+      },
+      {
+        "term": "Functie",
+        "uitleg": "Een stukje code met een naam dat één klus doet. Je roept hem aan met die naam en haakjes, en geeft tussen de haakjes mee wat erin gaat."
+      }
+    ],
+    "onderschriften": [
+      "Drie wensen, elk met een vraagteken ervoor. Bedenk bij elke wens welke regel code erbij hoort.",
+      "Wens 1: `winnaar = random.choice(namen)`. De functie `choice` uit `random` pakt één naam uit de lijst en geeft hem terug, dus je bewaart hem in het vakje `winnaar`.",
+      "Wens 2: `print(math.sqrt(50))`. Nu staat er `math` voor de punt, want de wortel zit in de bibliotheek `math`.",
+      "Wens 3: `random.shuffle(namen)`. De functie `shuffle` schudt de lijst zelf en geeft niets terug, daarom staat er geen `=` voor.",
+      "Alle drie de regels hebben dezelfde opbouw: eerst de bibliotheek, dan een punt, dan de functie, en tussen haakjes wat erin gaat."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: welke regel hoort bij 'Reken de wortel van 50 uit'? Ga naar stap 2 om te kijken.", "antwoord": "`print(math.sqrt(50))`. De bibliotheek heet hier `math`, niet `random`: elke bibliotheek heeft zijn eigen import bovenaan." },
-      { "vraag": "Bij wens 1 staat `winnaar =` voor de regel, bij wens 3 niet. Waarom?", "antwoord": "`random.choice` geeft een naam terug, en die vang je op in een vakje. `random.shuffle` geeft niets terug: hij schudt de lijst zelf." },
-      { "vraag": "Ga naar stap 4. Welke drie delen heeft elke regel, en wat staat er tussen de haakjes?", "antwoord": "De naam van de bibliotheek, een punt, de naam van de functie. Tussen de haakjes staat wat erin gaat." },
-      { "vraag": "Hoeveel van de drie regels gebruiken de bibliotheek `random`? Heb je zelf een van die functies geschreven?", "antwoord": "Twee: `choice` en `shuffle`. Nee: iemand heeft ze al voor je geschreven, en je hoeft niet te weten hoe ze vanbinnen werken." }
+      {
+        "vraag": "Voorspel eerst: welke regel hoort bij 'Reken de wortel van 50 uit'? Ga naar stap 2 om te kijken.",
+        "antwoord": "`print(math.sqrt(50))`. De bibliotheek heet hier `math`, niet `random`: elke bibliotheek heeft zijn eigen import bovenaan."
+      },
+      {
+        "vraag": "Bij wens 1 staat `winnaar =` voor de regel, bij wens 3 niet. Waarom?",
+        "antwoord": "`random.choice` geeft een naam terug, en die vang je op in een vakje. `random.shuffle` geeft niets terug: hij schudt de lijst zelf."
+      },
+      {
+        "vraag": "Ga naar stap 4. Welke drie delen heeft elke regel, en wat staat er tussen de haakjes?",
+        "antwoord": "De naam van de bibliotheek, een punt, de naam van de functie. Tussen de haakjes staat wat erin gaat."
+      },
+      {
+        "vraag": "Hoeveel van de drie regels gebruiken de bibliotheek `random`? Heb je zelf een van die functies geschreven?",
+        "antwoord": "Twee: `choice` en `shuffle`. Nee: iemand heeft ze al voor je geschreven, en je hoeft niet te weten hoe ze vanbinnen werken."
+      }
     ],
     "kern": "Een bibliotheek is een verzameling kant-en-klare functies. Je gebruikt er één met: de bibliotheek, een punt, de functie en tussen haakjes wat erin gaat."
   },
   {
     "component": "Kast",
     "dia": 7,
-    "slug": "eerst-importeren-dan-gebruiken",
-    "titel": "Eerst importeren, dan pas gebruiken",
-    "intro": "Links staat een programma dat een dobbelsteen gooit. Rechts zie je wat Python al kent en wat nog in de kast staat. Ga met **Volgende** door de stappen en kijk wat er rechts gebeurt.",
+    "slug": "import-van-een-bibliotheek",
+    "titel": "Import van een bibliotheek",
+    "intro": "Python kent uit zichzelf maar een paar functies, zoals `print` en `input`. Alle andere zitten in bibliotheken, die je eerst met `import` moet ophalen, alsof je ze uit een kast pakt. Links zie je een programma dat een dobbelsteen gooit, rechts wat Python al kent en wat nog in de kast staat. Klik op **Volgende** en kijk wat er gebeurt zonder import en met import.",
+    "begrippen": [
+      {
+        "term": "Bibliotheek",
+        "uitleg": "Een verzameling kant-en-klare functies die iemand anders heeft geschreven, zoals `random` (toeval) en `math` (wiskunde). Je haalt een bibliotheek erbij met `import`."
+      },
+      {
+        "term": "NameError",
+        "uitleg": "De foutmelding als je een naam gebruikt die Python niet kent, bijvoorbeeld een bibliotheek die je niet hebt geïmporteerd."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 1. Er komt een foutmelding. Welke, en waarom?", "antwoord": "`NameError: name 'random' is not defined`. Python kent `print` en `input` altijd, maar `random` staat nog in de kast: er is nog niet geïmporteerd." },
-      { "vraag": "Ga naar stap 2. Wat verandert er door `import random`?", "antwoord": "De bibliotheek `random` ligt open: Python kent nu de functies erin, zoals `randint`, `choice` en `shuffle`." },
-      { "vraag": "Ga naar stap 3. In welke volgorde lees je `random.randint(1, 6)`?", "antwoord": "Eerst de bibliotheek (`random`), dan de punt, dan de functie (`randint`) met wat erin gaat." },
-      { "vraag": "Ga naar stap 4 en 5. Wat doet de functie met het vakje `worp`, en wat komt er op het scherm?", "antwoord": "De functie geeft een getal terug, hier 4, en dat gaat in het vakje `worp`. Op het scherm komt 4. De volgende keer dat je het programma start, kan het een ander getal zijn." }
+      {
+        "vraag": "Ga naar stap 1. Er komt een foutmelding. Welke, en waarom?",
+        "antwoord": "`NameError: name 'random' is not defined`. Python kent `print` en `input` altijd, maar `random` staat nog in de kast: er is nog niet geïmporteerd."
+      },
+      {
+        "vraag": "Ga naar stap 2. Wat verandert er door `import random`?",
+        "antwoord": "De bibliotheek `random` ligt open: Python kent nu de functies erin, zoals `randint`, `choice` en `shuffle`."
+      },
+      {
+        "vraag": "Ga naar stap 3. In welke volgorde lees je `random.randint(1, 6)`?",
+        "antwoord": "Eerst de bibliotheek (`random`), dan de punt, dan de functie (`randint`) met wat erin gaat."
+      },
+      {
+        "vraag": "Ga naar stap 4 en 5. Wat doet de functie met het vakje `worp`, en wat komt er op het scherm?",
+        "antwoord": "De functie geeft een getal terug, hier 4, en dat gaat in het vakje `worp`. Op het scherm komt 4. De volgende keer dat je het programma start, kan het een ander getal zijn."
+      }
     ],
     "kern": "Python kent een bibliotheek pas na `import`. Daarna pak je er een functie uit met de bibliotheek, een punt en de functie."
   },
   {
     "component": "CodeSpoor",
     "dia": 11,
-    "slug": "shuffle-schudt-de-lijst-zelf",
-    "titel": "Soms komt er niets terug",
-    "intro": "Een programma dat een lijst met namen schudt. Rechts zie je het geheugen, daaronder de uitvoer. Let goed op regel 4: daar staat geen `=` voor. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst: er staat geen `=` voor `random.shuffle(namen)`. Verandert het vakje `namen` toch? Ga naar stap 3 om het te zien.", "antwoord": "Ja. De lijst staat in een nieuwe volgorde. `shuffle` schudt de lijst die je hem geeft zelf, en geeft niets terug." },
-      { "vraag": "Welke functie die je al kent, doet iets vergelijkbaars met een lijst?", "antwoord": "`append`: ook zonder `=` verandert de lijst zelf." },
-      { "vraag": "Wat zou `print(random.shuffle(namen))` laten zien?", "antwoord": "`None`. `shuffle` geeft niets terug, dus er is niets om te printen. Wil je de geschudde lijst zien, dan print je `namen`." },
-      { "vraag": "Een tweede keer starten geeft een andere volgorde. Waarom is de uitvoer van deze pagina elke keer hetzelfde?", "antwoord": "Het voorbeeld laat één mogelijke uitkomst zien. In een echt programma kan de volgorde elke keer anders zijn." }
+    "slug": "functies-zonder-uitkomst",
+    "titel": "Functies zonder uitkomst",
+    "intro": "Niet elke functie geeft iets terug dat je in een variabele kunt zetten. Sommige functies veranderen iets, bijvoorbeeld een lijst die je meegeeft. `random.shuffle` is zo'n functie: hij schudt de lijst. Klik op **Volgende** en kijk of het vakje `namen` verandert, ook al staat er geen `=` voor de regel.",
+    "begrippen": [
+      {
+        "term": "Bibliotheek",
+        "uitleg": "Een verzameling kant-en-klare functies die iemand anders heeft geschreven, zoals `random` (toeval) en `math` (wiskunde). Je haalt een bibliotheek erbij met `import`."
+      },
+      {
+        "term": "Lijst",
+        "uitleg": "Een rij waarden onder één naam, zoals `[\"Sam\", \"Noor\", \"Daan\"]`."
+      }
     ],
-    "kern": "Niet elke functie geeft iets terug. Sommige veranderen iets, zoals `shuffle` de lijst die je meegeeft. In de documentatie staat welke van de twee."
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: er staat geen `=` voor `random.shuffle(namen)`. Verandert het vakje `namen` toch? Ga naar stap 3 om het te zien.",
+        "antwoord": "Ja. De lijst staat in een nieuwe volgorde. `shuffle` schudt de lijst die je hem geeft zelf, en geeft niets terug."
+      },
+      {
+        "vraag": "Welke functie die je al kent, doet iets vergelijkbaars met een lijst?",
+        "antwoord": "`append`: ook zonder `=` verandert de lijst zelf."
+      },
+      {
+        "vraag": "Wat zou `print(random.shuffle(namen))` laten zien?",
+        "antwoord": "`None`. `shuffle` geeft niets terug, dus er is niets om te printen. Wil je de geschudde lijst zien, dan print je `namen`."
+      },
+      {
+        "vraag": "Een tweede keer starten geeft een andere volgorde. Waarom is de uitvoer van deze pagina elke keer hetzelfde?",
+        "antwoord": "Het voorbeeld laat één mogelijke uitkomst zien. In een echt programma kan de volgorde elke keer anders zijn."
+      }
+    ],
+    "kern": "Niet elke functie geeft iets terug. Sommige veranderen iets, zoals `shuffle` de lijst die je meegeeft. In de documentatie staat welke van de twee.",
+    "props": {
+      "stappen": [
+        {
+          "regel": 1,
+          "zeg": "Je haalt de bibliotheek random erbij met import."
+        },
+        {
+          "regel": 3,
+          "vars": {
+            "namen": "[\"Sam\", \"Noor\", \"Daan\"]"
+          },
+          "zeg": "Een vakje namen met een lijst van drie namen."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "namen": "[\"Daan\", \"Sam\", \"Noor\"]"
+          },
+          "zeg": "Geen = op deze regel. Toch verandert het vakje: shuffle schudt de lijst zelf."
+        },
+        {
+          "regel": 5,
+          "uit": "['Daan', 'Sam', 'Noor']",
+          "zeg": "De lijst staat in een nieuwe volgorde. Deze keer zo."
+        }
+      ]
+    }
   }
 ]

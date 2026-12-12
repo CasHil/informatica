@@ -2,61 +2,192 @@
   {
     "component": "Pauzehap",
     "dia": 3,
-    "slug": "bestel-een-tosti",
-    "titel": "Pauzehap: bestel een tosti en haal hem om 10:25 op",
-    "intro": "Pauzehap is een verzonnen bestel-app van een schoolkantine. De app is bewust niet af. Jouw taak: bestel een tosti en haal hem om 10:25 op. Doe de taak zelf en let op alles wat je raar, onduidelijk of irritant vindt. Schrijf elk probleem op.",
+    "slug": "een-interface-testen-met-een-taak",
+    "titel": "Een interface testen met een taak",
+    "intro": "Om een interface te beoordelen, voer je er eerst zelf een echte taak mee uit en let je op alles wat raar, onduidelijk of irritant is. Pauzehap is een verzonnen bestel-app van een schoolkantine, bewust met fouten erin. Je taak: bestel een tosti en haal hem om 10:25 op. Doe de taak zelf en schrijf elk probleem op dat je tegenkomt. Er zijn vier schermen: menu, mand, afhalen en betalen.",
     "opdrachten": [
-      { "vraag": "Doe de taak. Tik op **Voeg toe** bij de tosti. Wat zie je gebeuren, en wat verwachtte je?", "antwoord": "Er gebeurt niets zichtbaars: het getal bij Mand blijft 0. Je weet dus niet of je tik gelukt is. (Dat getal wordt pas bijgewerkt als je naar de mand gaat.)" },
-      { "vraag": "Hoeveel verschillende problemen kun je vinden, bij alle schermen? Schrijf ze op en vergelijk daarna met de volgende pagina.", "antwoord": "Het zijn er acht. Je vindt ze op het menu, de mand, het afhalen en het betalen. De volgende pagina laat ze zien." },
-      { "vraag": "Typ bij het afhalen `10.25` met een punt in plaats van een dubbele punt. Wat gebeurt er?", "antwoord": "Er verschijnt 'Fout E-12' en het veld is leeg. De app zegt niet wat je fout deed. Typ je `10:25`, dan komt het goed." },
-      { "vraag": "Bij het betalen tik je twee keer op **Betaal**. Wat zie je?", "antwoord": "De afschrijving verdubbelt: de app schrijft het bedrag twee keer af. Er is geen bescherming tegen dubbel tikken." }
+      {
+        "vraag": "Doe de taak. Tik op **Voeg toe** bij de tosti. Wat zie je gebeuren, en wat verwachtte je?",
+        "antwoord": "Er gebeurt niets zichtbaars: het getal bij Mand blijft 0. Je weet dus niet of je tik gelukt is. (Dat getal wordt pas bijgewerkt als je naar de mand gaat.)"
+      },
+      {
+        "vraag": "Hoeveel verschillende problemen kun je vinden, bij alle schermen? Schrijf ze op en vergelijk daarna met de volgende pagina.",
+        "antwoord": "Het zijn er acht. Je vindt ze op het menu, de mand, het afhalen en het betalen. De volgende pagina laat ze zien."
+      },
+      {
+        "vraag": "Typ bij het afhalen `10.25` met een punt in plaats van een dubbele punt. Wat gebeurt er?",
+        "antwoord": "Er verschijnt 'Fout E-12' en het veld is leeg. De app zegt niet wat je fout deed. Typ je `10:25`, dan komt het goed."
+      },
+      {
+        "vraag": "Bij het betalen tik je twee keer op **Betaal**. Wat zie je?",
+        "antwoord": "De afschrijving verdubbelt: de app schrijft het bedrag twee keer af. Er is geen bescherming tegen dubbel tikken."
+      }
     ],
-    "kern": "Een interface bestaat uit veel kleine problemen. Wie de taak echt uitvoert, merkt ze op. Schrijf ze op: dat is de eerste stap van een beoordeling."
+    "kern": "Een interface bestaat uit veel kleine problemen. Wie de taak echt uitvoert, merkt ze op. Schrijf ze op: dat is de eerste stap van een beoordeling.",
+    "begrippen": [
+      {
+        "term": "Interface",
+        "uitleg": "Het deel van een app of apparaat waarmee je werkt: de schermen, knoppen, velden en meldingen."
+      }
+    ]
   },
   {
     "component": "Pauzehap",
     "dia": 5,
-    "slug": "de-acht-problemen-van-pauzehap",
-    "titel": "De acht problemen van Pauzehap",
-    "intro": "Dit zijn vier schermen van de app Pauzehap naast elkaar: menu, mand, afhalen en betalen. Bij elke stap komt er een nummer bij op de plek van een probleem. Daaronder staat het probleem en de vuistregel die erbij hoort. Probeer eerst te raden voor je op **Volgende** klikt.",
+    "slug": "problemen-en-vuistregels",
+    "titel": "Problemen en vuistregels",
+    "intro": "Elk probleem in een interface is te benoemen met de vuistregel voor goed ontwerp die het overtreedt. Zo beoordeel je een interface systematisch. Pauzehap is een verzonnen bestel-app van een schoolkantine, bewust met fouten erin. Je ziet vier schermen naast elkaar: menu, mand, afhalen en betalen. Bij elke klik op **Volgende** komt er een nummer bij op de plek van een probleem, met eronder het probleem en de regel die erbij hoort. Probeer eerst te raden welke regel het is.",
     "opdrachten": [
-      { "vraag": "Hoeveel problemen denk je dat er zijn? Klik door tot het einde en tel.", "antwoord": "Acht problemen, verdeeld over de vier schermen." },
-      { "vraag": "Probleem 1: je tikt op **Voeg toe** en het getal bij Mand blijft 0. Welke vuistregel is overtreden?", "antwoord": "Regel 1: Laat zien wat er gebeurt." },
-      { "vraag": "Probleem 5 is **Mand legen**. Welke vuistregel hoort daarbij, en wat gaat er mis?", "antwoord": "Regel 3: Laat de gebruiker de baas zijn. De knop wist alles zonder te vragen, hij zit naast Verder en er is geen Ongedaan maken." },
-      { "vraag": "Probleem 8 is **Betaal**. Hoe heet de regel, en wat is het gevolg?", "antwoord": "Regel 5: Voorkom fouten. Tik je twee keer, dan betaal je twee keer." },
-      { "vraag": "Welke twee problemen gaan over wat je moet onthouden of niet snapt?", "antwoord": "Probleem 2 (namen als Tosti M-3 zijn van de keuken, regel 2) en probleem 7 (je ziet niet wat je bestelde en wat het kost, regel 6)." }
+      {
+        "vraag": "Hoeveel problemen denk je dat er zijn? Klik door tot het einde en tel.",
+        "antwoord": "Acht problemen, verdeeld over de vier schermen."
+      },
+      {
+        "vraag": "Probleem 1: je tikt op **Voeg toe** en het getal bij Mand blijft 0. Welke vuistregel is overtreden?",
+        "antwoord": "Regel 1: Laat zien wat er gebeurt."
+      },
+      {
+        "vraag": "Probleem 5 is **Mand legen**. Welke vuistregel hoort daarbij, en wat gaat er mis?",
+        "antwoord": "Regel 3: Laat de gebruiker de baas zijn. De knop wist alles zonder te vragen, hij zit naast Verder en er is geen Ongedaan maken."
+      },
+      {
+        "vraag": "Probleem 8 is **Betaal**. Hoe heet de regel, en wat is het gevolg?",
+        "antwoord": "Regel 5: Voorkom fouten. Tik je twee keer, dan betaal je twee keer."
+      },
+      {
+        "vraag": "Welke twee problemen gaan over wat je moet onthouden of niet snapt?",
+        "antwoord": "Probleem 2 (namen als Tosti M-3 zijn van de keuken, regel 2) en probleem 7 (je ziet niet wat je bestelde en wat het kost, regel 6)."
+      }
     ],
-    "kern": "Bij elk probleem in een interface hoort een vuistregel die overtreden wordt. Zo kun je een interface systematisch beoordelen."
+    "kern": "Bij elk probleem in een interface hoort een vuistregel die overtreden wordt. Zo kun je een interface systematisch beoordelen.",
+    "begrippen": [
+      {
+        "term": "Interface",
+        "uitleg": "Het deel van een app of apparaat waarmee je werkt: de schermen, knoppen, velden en meldingen."
+      },
+      {
+        "term": "Vuistregels voor ontwerp",
+        "uitleg": "Tien regels voor goed ontwerp, met elk een nummer. Hier komen voor: 1 Laat zien wat er gebeurt, 2 Spreek de taal van de gebruiker, 3 Laat de gebruiker de baas zijn, 5 Voorkom fouten, 6 Laat herkennen, niet onthouden, 8 Houd het eenvoudig, 9 Help bij fouten, 10 Geef hulp waar het nodig is."
+      }
+    ]
   },
   {
     "component": "Ernst",
     "dia": 12,
-    "slug": "hoe-erg-is-het-probleem",
-    "titel": "Hoe erg is dit probleem? Bepaal de ernst",
-    "intro": "Niet elk probleem is even erg. Je bepaalt de ernst met drie vragen: hoe vaak komt het voor, hoe erg is het en kun je het omzeilen? Daar komt een cijfer uit van 1 tot 4. Ga met **Volgende** door de stappen en kijk elke keer wat de vraag antwoordt voor je het cijfer ziet.",
-    "props": { "ids": [0, 1, 2, 3, 4] },
+    "slug": "de-ernst-van-een-probleem",
+    "titel": "De ernst van een probleem",
+    "intro": "Niet elk probleem in een interface is even erg. Je bepaalt de ernst met drie vragen: hoe vaak komt het voor, hoe erg zijn de gevolgen en kun je het omzeilen? Daar komt een cijfer uit van 1 tot 4. Je ziet vijf problemen na elkaar. Bedenk bij elk probleem eerst zelf wat je antwoord is. Klik op **Volgende**: bij elke klik komt het antwoord op één vraag, en daarna het cijfer.",
+    "props": {
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
     "stappen": 24,
     "opdrachten": [
-      { "vraag": "Het eerste probleem: de app verwijdert je account bij één tik. Welk cijfer geef je? Klik door tot het cijfer.", "antwoord": "4, een ramp. Het komt zelden voor, maar al je gegevens zijn weg en er valt niets te herstellen." },
-      { "vraag": "Het lettertype van de datum is op elk scherm iets anders. Welk cijfer, en waarom?", "antwoord": "1, cosmetisch. Het komt altijd voor, maar niemand raakt in de war en het hoeft niet omzeild te worden." },
-      { "vraag": "Het schoolrooster laadt acht seconden bij iedereen, elke dag. Welk cijfer?", "antwoord": "2, klein. Het komt heel vaak voor en is vervelend, maar je wacht en dan lukt het." },
-      { "vraag": "Een afspraak-app laat je een dag kiezen waarop de praktijk dicht is. Welk cijfer?", "antwoord": "3, groot. Af en toe, maar je afspraak is mislukt en je moet opnieuw plannen." },
-      { "vraag": "Waarom is het probleem dat 'altijd voorkomt' toch niet het ergst?", "antwoord": "Hoe vaak het gebeurt is maar één van drie vragen. Een lettertype dat altijd anders is, doet niemand pijn. Een verwijderde account maar één keer, en dat is veel erger." }
+      {
+        "vraag": "Het eerste probleem: de app verwijdert je account bij één tik. Welk cijfer geef je? Klik door tot het cijfer.",
+        "antwoord": "4, een ramp. Het komt zelden voor, maar al je gegevens zijn weg en er valt niets te herstellen."
+      },
+      {
+        "vraag": "Het lettertype van de datum is op elk scherm iets anders. Welk cijfer, en waarom?",
+        "antwoord": "1, cosmetisch. Het komt altijd voor, maar niemand raakt in de war en het hoeft niet omzeild te worden."
+      },
+      {
+        "vraag": "Het schoolrooster laadt acht seconden bij iedereen, elke dag. Welk cijfer?",
+        "antwoord": "2, klein. Het komt heel vaak voor en is vervelend, maar je wacht en dan lukt het."
+      },
+      {
+        "vraag": "Een afspraak-app laat je een dag kiezen waarop de praktijk dicht is. Welk cijfer?",
+        "antwoord": "3, groot. Af en toe, maar je afspraak is mislukt en je moet opnieuw plannen."
+      },
+      {
+        "vraag": "Waarom is het probleem dat 'altijd voorkomt' toch niet het ergst?",
+        "antwoord": "Hoe vaak het gebeurt is maar één van drie vragen. Een lettertype dat altijd anders is, doet niemand pijn. Een verwijderde account maar één keer, en dat is veel erger."
+      }
     ],
-    "kern": "De ernst van een probleem hangt af van drie dingen: hoe vaak het voorkomt, hoe erg de gevolgen zijn en of je het kunt omzeilen. Het ergste (4) is zeldzaam maar kan niet worden hersteld."
+    "kern": "De ernst van een probleem hangt af van drie dingen: hoe vaak het voorkomt, hoe erg de gevolgen zijn en of je het kunt omzeilen. Het ergste (4) is zeldzaam maar kan niet worden hersteld.",
+    "begrippen": [
+      {
+        "term": "Interface",
+        "uitleg": "Het deel van een app of apparaat waarmee je werkt: de schermen, knoppen, velden en meldingen."
+      },
+      {
+        "term": "Ernstcijfer",
+        "uitleg": "Een cijfer van 1 tot en met 4 voor hoe erg een probleem is: 1 cosmetisch (niemand heeft er last van), 2 klein, 3 groot en 4 een ramp (de gevolgen zijn niet te herstellen)."
+      },
+      {
+        "term": "Omzeilen",
+        "uitleg": "Ergens omheen werken, zodat je het probleem toch kunt oplossen of ontlopen."
+      }
+    ],
+    "onderschriften": [
+      "Probleem 1. Een app verwijdert je account bij één tik. Er is geen vraag vooraf en je krijgt niets terug. Hoe erg is het? Drie vragen helpen: hoe vaak, hoe erg en te omzeilen? Het eindcijfer loopt van 1 (cosmetisch) tot 4 (ramp).",
+      "Hoe vaak komt het voor? Zelden: alleen bij een verkeerde tik.",
+      "Hoe erg zijn de gevolgen? Al je gegevens zijn weg.",
+      "Kun je het omzeilen? Nee, niets te herstellen.",
+      "Ernst 4, een ramp. Het komt zelden voor, maar de gevolgen zijn niet te herstellen: zeldzaam betekent dus niet minder erg.",
+      "Probleem 2. Op elk scherm staat de datum in een iets ander lettertype.",
+      "Hoe vaak komt het voor? Altijd, bij iedereen.",
+      "Hoe erg zijn de gevolgen? Niemand raakt in de war.",
+      "Kun je het omzeilen? Niet nodig.",
+      "Ernst 1, cosmetisch. Het komt altijd voor, maar het kost niemand iets.",
+      "Probleem 3. De knop Terug heet op het ene scherm Terug en op het andere Vorige. Hij staat op dezelfde plek.",
+      "Hoe vaak komt het voor? Elke keer.",
+      "Hoe erg zijn de gevolgen? Je vindt hem toch.",
+      "Kun je het omzeilen? Niet nodig.",
+      "Ernst 1, cosmetisch. Het komt elke keer voor, maar je vindt de knop toch dus niemand heeft er last van.",
+      "Probleem 4. Het schoolrooster laadt acht seconden. Elke leerling ziet dat elke dag. Daarna werkt alles.",
+      "Hoe vaak komt het voor? Elke dag, bij iedereen.",
+      "Hoe erg zijn de gevolgen? Vervelend en traag.",
+      "Kun je het omzeilen? Je wacht, dan lukt het.",
+      "Ernst 2, klein. Het is vervelend voor iedereen, maar na wachten lukt het altijd.",
+      "Probleem 5. Een afspraak-app laat je een dag kiezen waarop de praktijk dicht is. Je merkt het pas bij de balie.",
+      "Hoe vaak komt het voor? Af en toe.",
+      "Hoe erg zijn de gevolgen? Je afspraak is mislukt.",
+      "Kun je het omzeilen? Je moet opnieuw plannen.",
+      "Ernst 3, groot. Het komt af en toe voor, maar je afspraak is mislukt en je moet opnieuw plannen."
+    ]
   },
   {
     "component": "Pauzehap",
     "dia": 14,
     "slug": "een-goede-verbetering",
-    "titel": "Een goede verbetering van Pauzehap",
-    "intro": "Het ergste probleem van Pauzehap is het betalen: tik je twee keer, dan betaal je twee keer. Links zie je het betaalscherm nu, rechts hoe het beter kan. Ga met **Volgende** door de stappen.",
+    "titel": "Een goede verbetering",
+    "intro": "Na het beoordelen van een interface kies je het ergste probleem en bedenk je een verbetering. Een goede verbetering lost het probleem zelf op. Pauzehap is een verzonnen bestel-app van een schoolkantine, bewust met fouten erin. Het ergste probleem is het betalen: tik je twee keer, dan betaal je twee keer. Links zie je het betaalscherm zoals het nu is. Klik op **Volgende** om te zien hoe het beter kan.",
     "opdrachten": [
-      { "vraag": "Kijk eerst naar het scherm 'Nu'. Wat is het probleem met de knop **Betaal**?", "antwoord": "Er staat geen bedrag op. Je ziet niet wat je bestelde of wat het kost, en een tweede tik betaalt weer." },
-      { "vraag": "Wat is er veranderd op het scherm 'Voor de eerste tik'?", "antwoord": "Je ziet het overzicht van wat je bestelde (Tosti en Broodje) met het totaal van € 5,50, en de knop zegt 'Betaal € 5,50'." },
-      { "vraag": "Klik naar stap 2. Wat gebeurt er met de knop na de eerste tik?", "antwoord": "Hij verandert in 'Betaald' en is uit. Een tweede tik kan niets meer doen, dus je betaalt nooit dubbel." },
-      { "vraag": "Een verbetering heeft drie delen. Welke zijn dat, en wat staat er bij stap 3?", "antwoord": "Het probleem, de verandering en wat de gebruiker ziet. Bij stap 3 staan ze alle drie." }
+      {
+        "vraag": "Kijk eerst naar het scherm 'Nu'. Wat is het probleem met de knop **Betaal**?",
+        "antwoord": "Er staat geen bedrag op. Je ziet niet wat je bestelde of wat het kost, en een tweede tik betaalt weer."
+      },
+      {
+        "vraag": "Wat is er veranderd op het scherm 'Voor de eerste tik'?",
+        "antwoord": "Je ziet het overzicht van wat je bestelde (Tosti en Broodje) met het totaal van € 5,50, en de knop zegt 'Betaal € 5,50'."
+      },
+      {
+        "vraag": "Klik naar stap 2. Wat gebeurt er met de knop na de eerste tik?",
+        "antwoord": "Hij verandert in 'Betaald' en is uit. Een tweede tik kan niets meer doen, dus je betaalt nooit dubbel."
+      },
+      {
+        "vraag": "Een verbetering heeft drie delen. Welke zijn dat, en wat staat er bij stap 3?",
+        "antwoord": "Het probleem, de verandering en wat de gebruiker ziet. Bij stap 3 staan ze alle drie."
+      }
     ],
-    "kern": "Een goede verbetering lost het probleem zelf op, niet een ander probleem. Beschrijf haar met drie delen: het probleem, de verandering en wat de gebruiker ziet."
+    "kern": "Een goede verbetering lost het probleem zelf op, niet een ander probleem. Beschrijf haar met drie delen: het probleem, de verandering en wat de gebruiker ziet.",
+    "begrippen": [
+      {
+        "term": "Interface",
+        "uitleg": "Het deel van een app of apparaat waarmee je werkt: de schermen, knoppen, velden en meldingen."
+      }
+    ],
+    "onderschriften": [
+      "Het betaalscherm van Pauzehap zoals het nu is. De knop Betaal zegt niet wat je betaalt en toont geen overzicht. Het uitroepteken wijst op het probleem: tik je twee keer, dan betaal je twee keer.",
+      "Rechts het verbeterde scherm voor de eerste tik. Je ziet wat je bestelde (tosti en broodje), het totaal van € 5,50 en een knop die zegt wat hij doet: Betaal € 5,50.",
+      "Na de eerste tik staat er Betaald op de knop en is hij uit. Een tweede tik kan niets meer doen, dus je betaalt nooit dubbel.",
+      "Een goede verbetering beschrijf je met drie delen: het probleem (betalen zonder overzicht, dubbel betalen), de verandering (overzicht en totaal erbij, knop uit na de eerste tik) en wat de gebruiker ziet (het bedrag op de knop, daarna Betaald)."
+    ]
   }
 ]

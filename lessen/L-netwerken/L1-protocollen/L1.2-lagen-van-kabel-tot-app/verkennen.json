@@ -48,49 +48,41 @@
     "kern": "Elke laag heeft één klus en een eigen kop. Bij de verzender gaan de koppen er van boven naar beneden op, bij de ontvanger van onder naar boven af, en elke laag leest alleen zijn eigen kop. Een router kijkt alleen naar de onderste twee lagen."
   },
   {
-    "component": "Reis",
-    "dia": 10,
-    "slug": "de-reis-van-een-pakketje",
-    "titel": "De reis van een pakketje door het net",
-    "intro": "Het pakketje van Sam reist van zijn laptop via twee routers naar de server. Het heeft vier koppen. Een geel gemarkeerde kop wordt op dat moment gelezen. Klik op **Volgende** en volg de reis. Let op wat er verandert en wat gelijk blijft.",
-    "opdrachten": [
-      {
-        "vraag": "Klik tot het pakketje bij de eerste router is. Welke koppen leest de router, en welke kop is nieuw?",
-        "antwoord": "De router leest alleen de kop verbinding en de kop internet. De kop verbinding is nieuw: hij zegt van en naar welke buur het pakketje nu gaat."
-      },
-      {
-        "vraag": "Kijk naar de kop internet bij de eerste, de tweede router en de server. Verandert het adres?",
-        "antwoord": "Nee. Het adres blijft hetzelfde: van 192.0.2.10 aan 198.51.100.7. Alleen de kop verbinding wordt bij elke stap nieuw."
-      },
-      {
-        "vraag": "Leest een router het bericht (`GET /over.html`)?",
-        "antwoord": "Nee. De router leest alleen de buitenste twee lagen. Het bericht zelf lees je pas aan het eind."
-      },
-      {
-        "vraag": "Bij de server worden de koppen uitgepakt. In welke volgorde, en welke kop kiest het programma?",
-        "antwoord": "Van buiten naar binnen: verbinding, internet, transport. De kop transport heeft poort 80, en dat is het webprogramma. Alleen het bericht blijft over."
-      }
-    ],
-    "kern": "Een router leest alleen de koppen verbinding en internet. Bij elke stap komt er een nieuwe kop verbinding; de rest blijft gelijk tot de server het uitpakt."
-  },
-  {
     "component": "Poorten",
     "dia": 12,
-    "slug": "poorten-kiezen-een-programma",
-    "titel": "Poorten: welk programma krijgt het stuk?",
-    "intro": "De server heeft één adres maar meerdere programma's, elk achter een eigen poort. Een poort is een nummer in de kop transport. Klik op **Volgende** en kijk welk programma elk pakketje krijgt.",
+    "slug": "poorten",
+    "titel": "Poorten",
+    "intro": "Op één computer draaien tegelijk veel programma's die iets van het internet willen: een browser, een mailprogramma, een muziekapp. Een **poort** is een nummer dat zegt voor welk programma een pakketje bedoeld is. Hier zie je de laptop van Sam en een server, elk met hun programma's en poortnummers. Klik op **Volgende** en kijk welk programma elk pakketje krijgt.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist."
+      },
+      {
+        "term": "IP-adres",
+        "uitleg": "Het adres van een computer op het internet, vier getallen met punten ertussen, zoals `198.51.100.7`."
+      },
+      {
+        "term": "Server",
+        "uitleg": "Een computer die op vragen wacht en antwoordt, bijvoorbeeld met een website."
+      }
+    ],
     "opdrachten": [
       {
-        "vraag": "Een pakketje komt aan voor poort 80. Welk programma krijgt het, en bij poort 25?",
+        "vraag": "Een pakketje komt aan voor poort 80. Welk programma krijgt het, en welk programma krijgt een pakketje voor poort 25?",
         "antwoord": "Poort 80 is het webprogramma, poort 25 het mailprogramma."
       },
       {
-        "vraag": "Het antwoord gaat terug naar poort 50312. Wie krijgt dat?",
-        "antwoord": "De browser van Sam. Ook op de laptop heeft elk programma een eigen poort (de muziekapp heeft er een andere)."
+        "vraag": "Het antwoord van de server gaat naar poort 50312 op de laptop. Wie krijgt dat?",
+        "antwoord": "De browser van Sam. Ook op de laptop heeft elk programma een eigen poort: de muziekapp heeft poort 50400."
       },
       {
         "vraag": "Waarom zijn poorten nodig als het adres al zegt naar welke computer het pakketje gaat?",
         "antwoord": "Eén computer heeft veel programma's tegelijk. Het adres kiest de computer, de poort kiest het programma."
+      },
+      {
+        "vraag": "De server heeft ook een naamprogramma op poort 53. Komt een pakketje voor poort 53 bij het webprogramma terecht?",
+        "antwoord": "Nee. Elke poort hoort bij één programma, dus het pakketje gaat naar het naamprogramma."
       }
     ],
     "kern": "Het adres kiest de computer en de poort kiest het programma op die computer."
@@ -98,9 +90,19 @@
   {
     "component": "Wissel",
     "dia": 14,
-    "slug": "lagen-wisselen",
-    "titel": "Een laag vervangen: wat verandert er?",
-    "intro": "Sam surft via wifi. Klik op **Volgende**: eerst wisselt hij naar een kabel, daarna naar een andere browser. Kijk welke lagen als 'nieuw' of 'gelijk' worden aangegeven.",
+    "slug": "een-laag-vervangen",
+    "titel": "Een laag vervangen",
+    "intro": "Een netwerk is verdeeld in lagen, en elke laag heeft één eigen klus. Het handige daarvan is dat je één laag kunt vervangen zonder dat de andere lagen iets merken. Je ziet de vier lagen met wat Sam gebruikt: wifi en een browser. Klik op **Volgende**: eerst wisselt Sam naar een kabel, daarna naar een andere browser. Een laag die verandert, krijgt het label 'nieuw'; de andere lagen blijven 'gelijk'.",
+    "begrippen": [
+      {
+        "term": "Laag",
+        "uitleg": "Een onderdeel van het netwerk dat één klus doet. Er zijn er vier, van onder naar boven: Verbinding (kabel of wifi), Internet (adressen), Transport (stukjes en poorten) en Toepassing (het programma, zoals je browser)."
+      },
+      {
+        "term": "HTTP, TCP en IP",
+        "uitleg": "Afspraken (protocollen) per laag. HTTP is de afspraak voor het opvragen van webpagina's, TCP zorgt dat alle stukjes aankomen en IP regelt de adressen."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: Sam pakt een kabel. Welke lagen veranderen? Klik daarna op Volgende.",

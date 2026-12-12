@@ -2,41 +2,107 @@
   {
     "component": "FormuleTabel",
     "dia": 5,
-    "slug": "twee-manieren-om-een-zin-te-lezen",
-    "titel": "Twee manieren om dezelfde zin te lezen",
-    "intro": "De regel is: \"De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat.\" Dat kun je op twee manieren lezen, afhankelijk van waar je de haakjes zet. De tabel toont alle combinaties van p (pas geldig), q (lesuur) en r (alarm). W is waar en O is onwaar. Klik op **Volgende** om eerst lezing A en dan lezing B in te vullen. De laatste klik kleurt de rijen waar ze verschillen.",
+    "slug": "haakjes-in-een-formule",
+    "titel": "Haakjes in een formule",
+    "intro": "Een formule schrijft een regel op met letters en logische tekens, zodat er maar één betekenis is. Haakjes zijn daarbij belangrijk. Neem de regel: \"De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat.\" Die zin kun je op twee manieren lezen. Hier is p: de pas is geldig, q: het is lesuur en r: het alarm gaat af. De tabel heeft een rij voor elke combinatie van waar (W) en onwaar (O). Klik op **Volgende** om eerst lezing A en dan lezing B in te vullen.",
     "opdrachten": [
-      { "vraag": "Lees lezing A: (p én q) of r. Wanneer is die waar? Klik tot de kolom A er staat en kijk naar de rijen.", "antwoord": "A is waar als pas geldig en lesuur allebei waar zijn, of als het alarm gaat. Een alarm is genoeg." },
-      { "vraag": "Klik door naar lezing B: p én (q of r). Wat is het verschil met A?", "antwoord": "B vraagt altijd dat de pas geldig is. Daarna moet het lesuur zijn of het alarm gaan. Met een alarm en zonder geldige pas is B onwaar." },
-      { "vraag": "Klik naar de laatste stap. In hoeveel rijen verschillen A en B, en wat is daar waar?", "antwoord": "In 2 van de 8 rijen. Daar is p onwaar (pas niet geldig) en r waar (alarm): A is dan waar en B onwaar." },
-      { "vraag": "Wat leer je hiervan voor een zin zonder haakjes?", "antwoord": "Dezelfde zin kan twee betekenissen hebben. In een formule zet je haakjes, zodat er maar één betekenis is." }
+      {
+        "vraag": "Lees lezing A: (p én q) of r. Wanneer is die waar? Klik tot de kolom A er staat en kijk naar de rijen.",
+        "antwoord": "A is waar als pas geldig en lesuur allebei waar zijn, of als het alarm gaat. Een alarm is genoeg."
+      },
+      {
+        "vraag": "Klik door naar lezing B: p én (q of r). Wat is het verschil met A?",
+        "antwoord": "B vraagt altijd dat de pas geldig is. Daarna moet het lesuur zijn of het alarm gaan. Met een alarm en zonder geldige pas is B onwaar."
+      },
+      {
+        "vraag": "Klik naar de laatste stap. In hoeveel rijen verschillen A en B, en wat is daar waar?",
+        "antwoord": "In 2 van de 8 rijen. Daar is p onwaar (pas niet geldig) en r waar (alarm): A is dan waar en B onwaar."
+      },
+      {
+        "vraag": "Wat leer je hiervan voor een zin zonder haakjes?",
+        "antwoord": "Dezelfde zin kan twee betekenissen hebben. In een formule zet je haakjes, zodat er maar één betekenis is."
+      }
     ],
-    "kern": "Haakjes bepalen wat een formule betekent. (p ∧ q) ∨ r en p ∧ (q ∨ r) lijken op elkaar, maar zijn niet hetzelfde."
+    "kern": "Haakjes bepalen wat een formule betekent. (p ∧ q) ∨ r en p ∧ (q ∨ r) lijken op elkaar, maar zijn niet hetzelfde.",
+    "begrippen": [
+      {
+        "term": "Logische tekens",
+        "uitleg": "`∧` betekent én, `∨` betekent of, `¬` betekent niet en `→` betekent als-dan. Een stelling zoals `p` is waar (W) of onwaar (O)."
+      }
+    ],
+    "onderschriften": [
+      "Links staan alle 8 combinaties van p, q en r, met W voor waar en O voor onwaar. De kolommen voor de twee lezingen zijn nog leeg.",
+      "Lezing A is (p én q) of r: de deur gaat open als pas en lesuur kloppen, of als het alarm afgaat. Dat is waar in 5 van de 8 rijen. Een alarm is altijd genoeg.",
+      "Lezing B is p én (q of r): de pas moet altijd geldig zijn, en daarbij moet het lesuur zijn of het alarm afgaan. Dat is waar in maar 3 van de 8 rijen.",
+      "De gele rijen laten zien waar de lezingen verschillen: 2 van de 8. In allebei is de pas ongeldig (p onwaar) en gaat het alarm af (r waar). A zegt dan open, B zegt dicht."
+    ]
   },
   {
     "component": "FormuleTabel",
     "dia": 12,
-    "slug": "als-dan-is-niet-p-of-q",
-    "titel": "Als p, dan q: wanneer breek je de belofte?",
-    "intro": "Je belooft: \"als het regent, dan heb ik een paraplu\". De tabel toont alle combinaties van p (het regent) en q (ik heb een paraplu). Klik op **Volgende**: eerst de kolom p → q, dan de kolom ¬p ∨ q. De laatste klik kleurt de rij waarin de belofte gebroken is.",
+    "slug": "als-dan-implicatie",
+    "titel": "Als-dan (implicatie)",
+    "intro": "In de logica is \"als p, dan q\" een belofte. Je belooft: \"als het regent, dan heb ik een paraplu\". Het teken daarvoor is `→`. Hier is p: het regent, en q: ik heb een paraplu. De tabel heeft een rij voor elke combinatie van waar (W) en onwaar (O). Klik op **Volgende**: eerst de kolom p → q, dan de kolom ¬p ∨ q (niet p, of q) en tot slot kleurt de rij waarin de belofte gebroken is.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: in hoeveel van de vier rijen breek je je belofte? Klik daarna.", "antwoord": "In maar één rij: het regent (p waar) en je hebt geen paraplu (q onwaar). In de andere drie rijen is p → q waar." },
-      { "vraag": "Kijk naar de rij \"het regent niet, ik heb geen paraplu\". Is de belofte dan gebroken?", "antwoord": "Nee. Het regent niet, dus je beloofde niets. p → q is waar." },
-      { "vraag": "Vergelijk de kolommen p → q en ¬p ∨ q. Wat valt op?", "antwoord": "Ze hebben in elke rij dezelfde waarde. \"Als p, dan q\" betekent hetzelfde als \"niet p, of q\". In Python schrijf je dat als `not p or q`." }
+      {
+        "vraag": "Voorspel eerst: in hoeveel van de vier rijen breek je je belofte? Klik daarna.",
+        "antwoord": "In maar één rij: het regent (p waar) en je hebt geen paraplu (q onwaar). In de andere drie rijen is p → q waar."
+      },
+      {
+        "vraag": "Kijk naar de rij \"het regent niet, ik heb geen paraplu\". Is de belofte dan gebroken?",
+        "antwoord": "Nee. Het regent niet, dus je beloofde niets. p → q is waar."
+      },
+      {
+        "vraag": "Vergelijk de kolommen p → q en ¬p ∨ q. Wat valt op?",
+        "antwoord": "Ze hebben in elke rij dezelfde waarde. \"Als p, dan q\" betekent hetzelfde als \"niet p, of q\". In Python schrijf je dat als `not p or q`."
+      }
     ],
-    "kern": "p → q is alleen onwaar als p waar is en q onwaar. En p → q is hetzelfde als ¬p ∨ q."
+    "kern": "p → q is alleen onwaar als p waar is en q onwaar. En p → q is hetzelfde als ¬p ∨ q.",
+    "begrippen": [
+      {
+        "term": "Logische tekens",
+        "uitleg": "`∧` betekent én, `∨` betekent of, `¬` betekent niet en `→` betekent als-dan. Een stelling zoals `p` is waar (W) of onwaar (O)."
+      }
+    ],
+    "onderschriften": [
+      "Vier rijen: het regent of niet (p), ik heb een paraplu of niet (q). W is waar, O is onwaar. De kolommen zijn nog leeg.",
+      "De kolom p → q: waar in 3 rijen en onwaar in 1. Onwaar betekent: de belofte is gebroken.",
+      "De kolom ¬p ∨ q (niet p, of q) heeft in elke rij dezelfde waarde als p → q. \"Als p, dan q\" betekent dus hetzelfde als \"niet p, of q\".",
+      "De gele rij is de enige waarin de belofte breekt: het regent (p waar) en ik heb geen paraplu (q onwaar). Regent het niet, dan beloofde je niets en is er niets gebroken."
+    ]
   },
   {
     "component": "FormuleTabel",
     "dia": 15,
     "slug": "een-eis-als-formule",
-    "titel": "Een eis als formule: welke invoer breekt hem?",
-    "intro": "Een pas die geblokkeerd is (g), mag geen geld opnemen: de functie moet dan False geven. Met m bedoelen we: de functie geeft True. De eis is \"als g, dan niet m\", dus g → ¬m. De tabel toont alle combinaties. Klik op **Volgende**: eerst ¬m, dan de eis, dan de rij die de eis schendt.",
+    "titel": "Een eis als formule",
+    "intro": "Een eis aan een programma kun je als formule opschrijven. Neem een functie `mag_opnemen` die True geeft als je geld mag opnemen. Een geblokkeerde pas mag nooit geld opnemen. Met g bedoelen we: de pas is geblokkeerd, en met m: de functie geeft True. De eis is dus \"als g, dan niet m\", in tekens g → ¬m. De tabel heeft een rij voor elke combinatie van waar (W) en onwaar (O). Klik op **Volgende**: eerst ¬m, dan de eis en dan de rij die de eis schendt.",
     "opdrachten": [
-      { "vraag": "Klik tot de kolom g → ¬m verschijnt. In hoeveel rijen is de eis onwaar?", "antwoord": "In één rij: g waar en m waar. Een geblokkeerde pas, en toch geeft de functie True." },
-      { "vraag": "Welke invoer van de functie hoort bij die gele rij?", "antwoord": "Een geblokkeerde pas (g waar) waarbij `mag_opnemen` toch True geeft, bijvoorbeeld saldo 50, bedrag 20 en geblokkeerd. Dat is een fout in het programma." },
-      { "vraag": "Is het erg als de pas niet geblokkeerd is en de functie False geeft (g onwaar, m onwaar)?", "antwoord": "Voor deze eis niet: als g onwaar is, zegt de eis niets. De eis geldt alleen voor geblokkeerde passen." }
+      {
+        "vraag": "Klik tot de kolom g → ¬m verschijnt. In hoeveel rijen is de eis onwaar?",
+        "antwoord": "In één rij: g waar en m waar. Een geblokkeerde pas, en toch geeft de functie True."
+      },
+      {
+        "vraag": "Welke invoer van de functie hoort bij die gele rij?",
+        "antwoord": "Een geblokkeerde pas waarbij de functie toch True geeft. Heet de functie `def mag_opnemen(saldo, bedrag, geblokkeerd): return bedrag <= saldo or not geblokkeerd`, dan geeft `mag_opnemen(50, 20, True)` True. Dat is een fout in het programma."
+      },
+      {
+        "vraag": "Is het erg als de pas niet geblokkeerd is en de functie False geeft (g onwaar, m onwaar)?",
+        "antwoord": "Voor deze eis niet: als g onwaar is, zegt de eis niets. De eis geldt alleen voor geblokkeerde passen."
+      }
     ],
-    "kern": "Een eis voor een programma is een formule. Zoek je een rij waarin de eis onwaar is, dan heb je een invoer die het programma fout laat gaan."
+    "kern": "Een eis voor een programma is een formule. Zoek je een rij waarin de eis onwaar is, dan heb je een invoer die het programma fout laat gaan.",
+    "begrippen": [
+      {
+        "term": "Logische tekens",
+        "uitleg": "`∧` betekent én, `∨` betekent of, `¬` betekent niet en `→` betekent als-dan. Een stelling zoals `p` is waar (W) of onwaar (O)."
+      }
+    ],
+    "onderschriften": [
+      "Vier rijen: de pas is geblokkeerd of niet (g), de functie geeft True of niet (m). W is waar, O is onwaar. De kolommen zijn nog leeg.",
+      "De kolom ¬m (niet m) is waar als de functie False geeft. Dat is zo in de rijen waar m onwaar is.",
+      "De kolom g → ¬m is de eis. Hij is waar in 3 rijen en onwaar in 1.",
+      "De gele rij schendt de eis: g waar en m waar, dus een geblokkeerde pas waarbij de functie toch True geeft. Zo'n invoer is een fout in het programma."
+    ]
   }
 ]

@@ -2,43 +2,394 @@
   {
     "component": "Vangnet",
     "dia": 4,
-    "slug": "alle-tests-slagen-is-het-klaar",
-    "titel": "Twee pogingen, en alle tests slagen",
-    "intro": "De grens voor kinderen gaat van 12 naar 13 jaar. In het programma staat die 12 op vier plekken. Noor en Daan passen het allebei aan. Rechts staan de tests. Voorspel steeds eerst: blijven alle tests goed, en klopt het programma dan? Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar stap 1: Noor verandert regel 5 en 35. Alle tests slagen. Is het klaar?", "antwoord": "Nee. In stap 2 zie je waarom: Ben van 12 staat op de bon als kind, maar het aantal kinderen is 0." },
-      { "vraag": "Ga naar stap 2. Welke regel vergat Noor, en waarom zag geen test dat?", "antwoord": "Regel 26, in `tk`. De enige test van `tk` gebruikt de familie, en daar zit niemand van 12 in. Een randtest (`tk(twaalf) == 1`) had het gevonden." },
-      { "vraag": "Ga naar stap 3: Daan verandert alle vier de twaalven. Alle tests slagen. Klopt het nu?", "antwoord": "Nee. De 12 op regel 32 gaat over groepen, niet over kinderen. Een groep van 13 krijgt nu geen melding meer." },
-      { "vraag": "Hoeveel regels horen er bij de wens, en hoe wist je dat regel 32 er niet bij hoort?", "antwoord": "Drie: 5, 26 en 35. Regel 32 gaat over de grootte van een groep, niet over de vraag of iemand een kind is." }
+    "slug": "dezelfde-vraag-op-meerdere-plekken",
+    "titel": "Dezelfde vraag op meerdere plekken",
+    "intro": "Staat dezelfde vraag op meerdere plekken in een programma, dan moet je bij een verandering alle plekken vinden. Groene tests zijn daarbij geen garantie, want een test waarschuwt alleen voor wat hij test. Hier staat een programma voor een zwembad met drie functies die bepalen wie een kind is (jonger dan 12): `prijs`, `tk` (telt kinderen) en `bon`. Het getal 12 staat vier keer in de code, maar regel 32 gaat over de grootte van een groep. De wens: een kind is nu iemand tot en met 12 jaar. Noor en Daan proberen het. Klik op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Test slaagt of is rood",
+        "uitleg": "Een test is een aanroep met een uitkomst die je vooraf weet. Klopt de uitkomst, dan slaagt de test (groen). Klopt hij niet, dan is de test rood."
+      },
+      {
+        "term": "Randtest",
+        "uitleg": "Een test met een waarde precies op de grens, zoals iemand van 12 als de grens bij 12 ligt."
+      }
     ],
-    "kern": "Staat dezelfde vraag op meer plekken in je programma, dan vergeet je er bij een wens één, en niet elke test waarschuwt je. Groene tests bewijzen alleen wat ze testen."
+    "opdrachten": [
+      {
+        "vraag": "Ga naar stap 1: Noor verandert regel 5 en 35. Alle tests slagen. Is het klaar?",
+        "antwoord": "Nee. In stap 2 zie je waarom: Ben van 12 staat op de bon als kind, maar het aantal kinderen is 0."
+      },
+      {
+        "vraag": "Ga naar stap 2. Welke regel vergat Noor, en waarom zag geen test dat?",
+        "antwoord": "Regel 26, in `tk`. De enige test van `tk` gebruikt de familie, en daar zit niemand van 12 in. Een randtest (`tk(twaalf) == 1`) had het gevonden."
+      },
+      {
+        "vraag": "Ga naar stap 3: Daan verandert alle vier de twaalven. Alle tests slagen. Klopt het nu?",
+        "antwoord": "Nee. De 12 op regel 32 gaat over groepen, niet over kinderen. Een groep van 13 krijgt nu geen melding meer."
+      },
+      {
+        "vraag": "Hoeveel regels horen er bij de wens, en hoe wist je dat regel 32 er niet bij hoort?",
+        "antwoord": "Drie: 5, 26 en 35. Regel 32 gaat over de grootte van een groep, niet over de vraag of iemand een kind is."
+      }
+    ],
+    "kern": "Staat dezelfde vraag op meer plekken in je programma, dan vergeet je er bij een wens één, en niet elke test waarschuwt je. Groene tests bewijzen alleen wat ze testen.",
+    "props": {
+      "standen": [
+        {
+          "code": "3|def prijs(leeftijd, heeft_pas):\n5|    if leeftijd < 12:\n~|    ...\n23|def tk(groep):\n26|        if p[\"leeftijd\"] < 12:\n~|    ...\n30|def bon(groep):\n32|    if len(groep) > 12:\n~|    ...\n35|        if persoon[\"leeftijd\"] < 12:",
+          "tests": [
+            {
+              "t": "prijs(12, False) == 4"
+            },
+            {
+              "t": "de andere bestaande tests"
+            }
+          ],
+          "zeg": "Vier keer 12. De test op regel 55 wordt prijs(12, False) == 4: de wens verandert de eis."
+        },
+        {
+          "code": "3|def prijs(leeftijd, heeft_pas):\n5|    if leeftijd < «13»:\n~|    ...\n23|def tk(groep):\n26|        if p[\"leeftijd\"] < 12:\n~|    ...\n30|def bon(groep):\n32|    if len(groep) > 12:\n~|    ...\n35|        if persoon[\"leeftijd\"] < «13»:",
+          "tests": [
+            {
+              "t": "prijs(12, False) == 4",
+              "s": "goed"
+            },
+            {
+              "t": "de andere bestaande tests",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Noor verandert regel 5 en 35. Alle tests slagen. Klaar?"
+        },
+        {
+          "code": "3|def prijs(leeftijd, heeft_pas):\n5|    if leeftijd < «13»:\n~|    ...\n23|def tk(groep):\n26|        if p[\"leeftijd\"] < 12:\n~|    ...\n30|def bon(groep):\n32|    if len(groep) > 12:\n~|    ...\n35|        if persoon[\"leeftijd\"] < «13»:",
+          "tests": [
+            {
+              "t": "prijs(12, False) == 4",
+              "s": "goed"
+            },
+            {
+              "t": "de andere bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 1",
+              "s": "fout",
+              "kreeg": "0"
+            }
+          ],
+          "zeg": "Ben van 12: op de bon staat kind, en eronder Aantal kinderen: 0. Regel 26 is vergeten."
+        },
+        {
+          "code": "3|def prijs(leeftijd, heeft_pas):\n5|    if leeftijd < «13»:\n~|    ...\n23|def tk(groep):\n26|        if p[\"leeftijd\"] < «13»:\n~|    ...\n30|def bon(groep):\n32|    if len(groep) > «13»:\n~|    ...\n35|        if persoon[\"leeftijd\"] < «13»:",
+          "tests": [
+            {
+              "t": "prijs(12, False) == 4",
+              "s": "goed"
+            },
+            {
+              "t": "de andere bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 1",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Daan verandert alle vier. Weer groen. Maar een groep van 13 krijgt nu geen melding meer."
+        }
+      ]
+    }
   },
   {
     "component": "Vangnet",
     "dia": 9,
-    "slug": "dubbele-code-stap-voor-stap-herschrijven",
-    "titel": "Eén stap, alle tests, dan de volgende",
-    "intro": "De vraag 'is dit een kind?' staat op drie plekken in het programma. Je haalt hem weg in kleine stappen, en na elke stap voer je alle tests uit. Rechts staan de tests. Voorspel steeds: groen of rood? Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar stap 1. Waarom komt er eerst een test bij voordat er iets verandert?", "antwoord": "`tk` was nog niet getest bij 12. Eerst zet je een vangnet neer (`tk(twaalf) == 0`), dan pas verander je de code." },
-      { "vraag": "Ga naar stap 2 tot en met 5. In welke volgorde vervang je de drie plekken, en wat zijn de tests na elke stap?", "antwoord": "Eerst de functie `is_kind` (nog niemand roept hem aan), dan `prijs`, dan `tk`, dan de bon. Na elke stap zijn alle tests groen." },
-      { "vraag": "Ga naar stap 6. Is de nieuwe wens (kindergrens 13) herschrijven?", "antwoord": "Nee: het gedrag verandert, dus de tests over 12 veranderen mee. Het is wel één regel geworden, want de vraag staat nu op één plek." },
-      { "vraag": "Hoe veel regels moest je voor de wens aanpassen vóór het herschrijven, en hoeveel erna?", "antwoord": "Eerst drie (regel 5, 26 en 35), erna één: de grens in `is_kind`." }
+    "slug": "herschrijven-in-kleine-stappen",
+    "titel": "Herschrijven in kleine stappen",
+    "intro": "Herschrijven is de code netter maken zonder dat het programma iets anders gaat doen. Dat doe je in kleine stappen en na elke stap voer je alle tests uit. Hier staat in een zwembadprogramma drie keer dezelfde vraag: is deze persoon jonger dan 12? Je zet die vraag in één functie, `is_kind`. Links staat de code (geel is wat er veranderd is), rechts de tests. Klik op **Volgende** en kijk wat er na elke stap gebeurt.",
+    "begrippen": [
+      {
+        "term": "Test slaagt of is rood",
+        "uitleg": "Een test is een aanroep met een uitkomst die je vooraf weet. Klopt de uitkomst, dan slaagt de test (groen). Klopt hij niet, dan is de test rood."
+      },
+      {
+        "term": "Randtest",
+        "uitleg": "Een test met een waarde precies op de grens, zoals iemand van 12 als de grens bij 12 ligt."
+      }
     ],
-    "kern": "Herschrijven verandert de code, niet het gedrag. Je doet het in kleine stappen en voert na elke stap alle tests uit: ze zijn je bewijs."
+    "opdrachten": [
+      {
+        "vraag": "Ga naar stap 1. Waarom komt er eerst een test bij voordat er iets verandert?",
+        "antwoord": "`tk` was nog niet getest bij 12. Eerst zet je een vangnet neer (`tk(twaalf) == 0`), dan pas verander je de code."
+      },
+      {
+        "vraag": "Ga naar stap 2 tot en met 5. In welke volgorde vervang je de drie plekken, en wat zijn de tests na elke stap?",
+        "antwoord": "Eerst de functie `is_kind` (nog niemand roept hem aan), dan `prijs`, dan `tk`, dan de bon. Na elke stap zijn alle tests groen."
+      },
+      {
+        "vraag": "Ga naar stap 6. Is de nieuwe wens (kindergrens 13) herschrijven?",
+        "antwoord": "Nee: het gedrag verandert, dus de tests over 12 veranderen mee. Het is wel één regel geworden, want de vraag staat nu op één plek."
+      },
+      {
+        "vraag": "Hoe veel regels moest je voor de wens aanpassen vóór het herschrijven, en hoeveel erna?",
+        "antwoord": "Eerst drie (regel 5, 26 en 35), erna één: de grens in `is_kind`."
+      }
+    ],
+    "kern": "Herschrijven verandert de code, niet het gedrag. Je doet het in kleine stappen en voert na elke stap alle tests uit: ze zijn je bewijs.",
+    "props": {
+      "standen": [
+        {
+          "code": "3|def prijs(leeftijd, heeft_pas):\n4|    bedrag = 6\n5|    if leeftijd < 12:\n~|    ...\n23|def tk(groep):\n24|    n = 0\n25|    for p in groep:\n26|        if p[\"leeftijd\"] < 12:\n~|    ...\n34|    for persoon in groep:\n35|        if persoon[\"leeftijd\"] < 12:",
+          "tests": [
+            {
+              "t": "de 11 bestaande tests",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Drie keer dezelfde vraag: is dit een kind? Eerst het vangnet: alle tests slagen."
+        },
+        {
+          "code": "3|def prijs(leeftijd, heeft_pas):\n4|    bedrag = 6\n5|    if leeftijd < 12:\n~|    ...\n23|def tk(groep):\n24|    n = 0\n25|    for p in groep:\n26|        if p[\"leeftijd\"] < 12:\n~|    ...\n34|    for persoon in groep:\n35|        if persoon[\"leeftijd\"] < 12:",
+          "tests": [
+            {
+              "t": "de 11 bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Is tk getest bij 12? Nee. Eerst een randtest erbij: Ben van 12 is geen kind."
+        },
+        {
+          "code": "3|«def is_kind(leeftijd):»\n4|«    return leeftijd < 12»\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if leeftijd < 12:\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if p[\"leeftijd\"] < 12:\n~|    ...\n37|    for persoon in groep:\n38|        if persoon[\"leeftijd\"] < 12:",
+          "tests": [
+            {
+              "t": "de 11 bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(11) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(12) == False",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Stap 1: de functie is_kind, met twee tests. Nog niemand roept hem aan."
+        },
+        {
+          "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if «is_kind(leeftijd)»:\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if p[\"leeftijd\"] < 12:\n~|    ...\n37|    for persoon in groep:\n38|        if persoon[\"leeftijd\"] < 12:",
+          "tests": [
+            {
+              "t": "de 11 bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(11) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(12) == False",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Stap 2: alleen prijs. Alle tests: groen."
+        },
+        {
+          "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if is_kind(leeftijd):\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if «is_kind(p[\"leeftijd\"])»:\n~|    ...\n37|    for persoon in groep:\n38|        if persoon[\"leeftijd\"] < 12:",
+          "tests": [
+            {
+              "t": "de 11 bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(11) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(12) == False",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Stap 3: alleen tk. Alle tests: groen."
+        },
+        {
+          "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if is_kind(leeftijd):\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if is_kind(p[\"leeftijd\"]):\n~|    ...\n37|    for persoon in groep:\n38|        if «is_kind(persoon[\"leeftijd\"])»:",
+          "tests": [
+            {
+              "t": "de 11 bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(11) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(12) == False",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Stap 4: de bon. Groen. De vraag staat nu op één plek."
+        },
+        {
+          "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < «13»\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if is_kind(leeftijd):\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if is_kind(p[\"leeftijd\"]):\n~|    ...\n37|    for persoon in groep:\n38|        if is_kind(persoon[\"leeftijd\"]):",
+          "tests": [
+            {
+              "t": "de andere 10 bestaande tests",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(12, False) == 4",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 1",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(11) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(12) == True",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Nu de wens: één regel. Dat is geen herschrijven: de tests over 12 veranderen mee."
+        }
+      ]
+    }
   },
   {
     "component": "Vangnet",
     "dia": 11,
-    "slug": "een-test-is-rood-draai-terug",
-    "titel": "Een test is rood? Draai je laatste stap terug",
-    "intro": "Je zit midden in het herschrijven en voert na elke stap alle tests uit. Deze keer gaat het mis. Rechts staan de tests. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar stap 0. Welke tests zijn rood, wat is de melding, en wat was er vóór deze stap?", "antwoord": "`tk(familie) == 2` en `tk(twaalf) == 0`: allebei een `TypeError`. Vóór deze stap was alles groen, dus de fout zit in de regel die je net veranderde." },
-      { "vraag": "Waarom geeft `is_kind(p)` een `TypeError`?", "antwoord": "`p` is een hele persoon (een dictionary), en `is_kind` wil een leeftijd. De vergelijking `leeftijd < 12` werkt niet met een dictionary." },
-      { "vraag": "Ga naar stap 1. Waarom draai je terug in plaats van de rode regel te repareren?", "antwoord": "Je weet dan weer zeker dat alles werkt, en je staat weer op groen. Repareren in code die rood is, kost meer tijd." },
-      { "vraag": "Ga naar stap 2. Hoe doe je dezelfde stap opnieuw, en hoe zijn de tests nu?", "antwoord": "Met `is_kind(p[\"leeftijd\"])`: de leeftijd uit de persoon. Alle tests zijn groen." }
+    "slug": "een-stap-terugdraaien",
+    "titel": "Een stap terugdraaien",
+    "intro": "Maak je een stap in je code en wordt een test rood, dan weet je dat de fout in die ene stap zit, want daarvoor was alles groen. Het beste is dan om die stap terug te draaien in plaats van de rode code te repareren. Hier vervangt een programmeur de vraag 'is deze persoon een kind?' door een functie `is_kind`. Klik op **Volgende** en kijk wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "Test slaagt of is rood",
+        "uitleg": "Een test is een aanroep met een uitkomst die je vooraf weet. Klopt de uitkomst, dan slaagt de test (groen). Klopt hij niet, dan is de test rood."
+      },
+      {
+        "term": "TypeError",
+        "uitleg": "De foutmelding als je een waarde gebruikt op een manier die niet kan, bijvoorbeeld een hele persoon (een dictionary) vergelijken met een getal."
+      },
+      {
+        "term": "Terugdraaien",
+        "uitleg": "Je laatste verandering ongedaan maken, bijvoorbeeld met Ctrl+Z, zodat je weer bij de laatste werkende versie bent."
+      }
     ],
-    "kern": "Is na een stap een test rood, draai die stap dan terug. Daarvoor was alles groen, dus de fout zit in die ene stap. Kleine stappen zijn niet traag: grote stappen zijn traag."
+    "opdrachten": [
+      {
+        "vraag": "Ga naar stap 0. Welke tests zijn rood, wat is de melding, en wat was er vóór deze stap?",
+        "antwoord": "`tk(familie) == 2` en `tk(twaalf) == 0`: allebei een `TypeError`. Vóór deze stap was alles groen, dus de fout zit in de regel die je net veranderde."
+      },
+      {
+        "vraag": "Waarom geeft `is_kind(p)` een `TypeError`?",
+        "antwoord": "`p` is een hele persoon (een dictionary), en `is_kind` wil een leeftijd. De vergelijking `leeftijd < 12` werkt niet met een dictionary."
+      },
+      {
+        "vraag": "Ga naar stap 1. Waarom draai je terug in plaats van de rode regel te repareren?",
+        "antwoord": "Je weet dan weer zeker dat alles werkt, en je staat weer op groen. Repareren in code die rood is, kost meer tijd."
+      },
+      {
+        "vraag": "Ga naar stap 2. Hoe doe je dezelfde stap opnieuw, en hoe zijn de tests nu?",
+        "antwoord": "Met `is_kind(p[\"leeftijd\"])`: de leeftijd uit de persoon. Alle tests zijn groen."
+      }
+    ],
+    "kern": "Is na een stap een test rood, draai die stap dan terug. Daarvoor was alles groen, dus de fout zit in die ene stap. Kleine stappen zijn niet traag: grote stappen zijn traag.",
+    "props": {
+      "standen": [
+        {
+          "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if «is_kind(p)»:\n30|            n = n + 1\n31|    return n",
+          "tests": [
+            {
+              "t": "de tests van prijs en totaal",
+              "s": "goed"
+            },
+            {
+              "t": "tk(familie) == 2",
+              "s": "fout",
+              "kreeg": "TypeError"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "fout",
+              "kreeg": "TypeError"
+            },
+            {
+              "t": "is_kind(11) en is_kind(12)",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Een stap te snel getypt: is_kind(p) in plaats van is_kind(p[\"leeftijd\"]). Twee tests zijn rood. Vóór deze stap was alles groen."
+        },
+        {
+          "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if p[\"leeftijd\"] < 12:\n30|            n = n + 1\n31|    return n",
+          "tests": [
+            {
+              "t": "de tests van prijs en totaal",
+              "s": "goed"
+            },
+            {
+              "t": "tk(familie) == 2",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(11) en is_kind(12)",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Ik repareer niet in code die rood is. Ctrl+Z: terug naar groen."
+        },
+        {
+          "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if «is_kind(p[\"leeftijd\"])»:\n30|            n = n + 1\n31|    return n",
+          "tests": [
+            {
+              "t": "de tests van prijs en totaal",
+              "s": "goed"
+            },
+            {
+              "t": "tk(familie) == 2",
+              "s": "goed"
+            },
+            {
+              "t": "tk(twaalf) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "is_kind(11) en is_kind(12)",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Dezelfde stap opnieuw. is_kind wil een leeftijd, geen hele persoon. Groen."
+        }
+      ]
+    }
   }
 ]

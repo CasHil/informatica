@@ -1,35 +1,44 @@
 [
   {
     "component": "PatroonSpel",
-    "slug": "raad-het-patroon",
-    "titel": "Raad het verborgen patroon",
-    "intro": "Er zit een patroon verborgen, een reguliere expressie. Typ een woord en klik op **Toets**: het woord komt onder **Past** of onder **Past niet**. Zoek uit welke woorden bij het patroon horen. Met **Toon patroon** zie je het patroon, met **Volgend patroon** begint een nieuwe ronde.",
-    "opdrachten": [
-      { "vraag": "Toets bij het eerste patroon de woorden `ba`, `baa` en `baaa`. Wat valt je op?", "antwoord": "Ze passen allemaal. Een b, gevolgd door een of meer a's." },
-      { "vraag": "Toets daarna `b`, `a`, `baaa!` en `baaa!!`. Welke passen en welke niet?", "antwoord": "`b` en `a` passen niet, `baaa!` past en `baaa!!` past niet. Je mag achteraan één uitroepteken hebben, maar hoeft niet." },
-      { "vraag": "Klik op **Toon patroon**. Hoe lees je `ba+!?`?", "antwoord": "Een b, daarna een of meer a's (de plus), en daarna eventueel één uitroepteken (het vraagteken). Het hele woord moet erbij passen, niet maar een deel." },
-      { "vraag": "Klik op **Volgend patroon** en raad het volgende patroon. Toets `ha`, `haha`, `hah` en het lege woord.", "antwoord": "`ha` en `haha` passen, `hah` en het lege woord niet. Het patroon is `(ha)+`: het blokje ha, een of meer keer herhaald." },
-      { "vraag": "Waarom past `hahaha` wel en `hahah` niet bij `(ha)+`?", "antwoord": "Het hele woord moet uit blokjes ha bestaan. Bij hahah blijft aan het eind een h over die niet bij een compleet blokje hoort." }
+    "slug": "reguliere-expressies",
+    "titel": "Reguliere expressies",
+    "begrippen": [
+      { "term": "Reguliere expressie", "uitleg": "Een kort patroon van tekens dat een heel rijtje woorden beschrijft. Programmeurs gebruiken het om te zoeken in tekst en om invoer te controleren, bijvoorbeeld bij een e-mailadres." },
+      { "term": "Past", "uitleg": "Een woord past bij een patroon als het hele woord eraan voldoet. Een woord waar het patroon alleen in zit, past niet." }
     ],
-    "kern": "Een reguliere expressie is een patroon: tekens, met `+` (een of meer keer), `?` (nul of een keer) en haakjes voor een blokje. Een woord past alleen als het hele woord bij het patroon past."
+    "intro": "Er zit een patroon verborgen, een reguliere expressie. Jouw taak is uitzoeken welke woorden erbij passen. Typ een woord in het vak en klik op **Toets**: het woord komt onder **Past** of onder **Past niet**. Probeer woorden die er bijna op lijken, dan zie je het snelst waar de grens ligt. Met **Leeg woord** toets je een woord zonder tekens. Wil je weten of je het goed hebt, klik dan op **Toon patroon**. Met **Volgend patroon** begin je een nieuwe ronde.",
+    "opdrachten": [
+      { "vraag": "Toets bij het eerste patroon de woorden `ba`, `baa` en `baaa`. Wat valt je op?", "antwoord": "Ze passen alle drie. Het zijn een b, gevolgd door een of meer a's." },
+      { "vraag": "Toets daarna `b`, `a`, `baaa!` en `baaa!!`. Welke passen en welke niet?", "antwoord": "`b` en `a` passen niet, `baaa!` past en `baaa!!` past niet. Aan het eind mag één uitroepteken staan, maar dat hoeft niet." },
+      { "vraag": "Klik op **Toon patroon**. Hoe lees je `ba+!?`?", "antwoord": "Een b, daarna een of meer a's (de `+`), en daarna eventueel één uitroepteken (het `?`). Het hele woord moet erbij passen, niet maar een deel." },
+      { "vraag": "Klik op **Volgend patroon** en raad het volgende patroon. Toets `ha`, `haha`, `hah` en het lege woord.", "antwoord": "`ha` en `haha` passen, `hah` en het lege woord niet. Het patroon is `(ha)+`: het blokje `ha`, een of meer keer herhaald." },
+      { "vraag": "Waarom past `hahaha` wel en `hahah` niet bij `(ha)+`?", "antwoord": "Het hele woord moet uit blokjes `ha` bestaan. Bij `hahah` blijft aan het eind een h over die niet bij een compleet blokje hoort." }
+    ],
+    "kern": "Een reguliere expressie is een patroon met tekens, `+` (een of meer keer), `?` (nul of een keer) en haakjes voor een blokje. Een woord past alleen als het hele woord bij het patroon past."
   },
   {
     "component": "AutomaatSpoor",
     "dia": 14,
-    "slug": "de-automaat-van-ba-plus-uitroepteken",
-    "titel": "De automaat van het patroon ba+!?",
-    "intro": "Elk patroon is ook een automaat. Dit is de automaat van `ba+!?`: een b, daarna een of meer a's, daarna eventueel een uitroepteken. De dubbele cirkels zijn eindtoestanden. Boven de tekening staat het woord op de invoerband. Ga met **Volgende** door het woord.",
+    "slug": "reguliere-expressie-als-automaat",
+    "titel": "Reguliere expressie als automaat",
+    "begrippen": [
+      { "term": "Automaat", "uitleg": "Een tekening met cirkels (toestanden) en pijlen. Je begint bij de pijl zonder beginpunt en volgt bij elk teken van het woord de pijl met dat teken." },
+      { "term": "Eindtoestand", "uitleg": "Een cirkel met een dubbele rand. Eindig je daar als het woord op is, dan hoort het woord erbij. Anders niet." },
+      { "term": "Reguliere expressie", "uitleg": "Een kort patroon van tekens dat een rijtje woorden beschrijft. Hier is dat `ba+!?`: een `b`, een of meer `a`'s (de `+`) en eventueel een `!` (het `?`)." }
+    ],
     "stappenMax": 5,
     "instellingen": {
       "woord": { "label": "Het woord", "uitleg": "Kies een woord om door de automaat te laten lopen.", "opties": ["baa!", "ba", "baaa", "ba!", "b", "baa!!", "ab", "bab"] }
     },
+    "intro": "Een patroon als `ba+!?` kun je ook tekenen als automaat. Dat is een plaatje waarin je een woord teken voor teken laat lopen, en dat laat zien of het woord bij het patroon past. Boven de tekening staat het woord op een strook, met een pijltje bij het teken dat nu wordt gelezen. Onder de tekening staat wat er gebeurt. Klik op **Volgende**. Daarna probeer je met **Het woord** andere woorden.",
     "opdrachten": [
-      { "vraag": "Loop baa! door. Welke toestanden bezoek je, en wat is het oordeel?", "antwoord": "q1, q2, q2 en q3. Het woord eindigt in q3, een eindtoestand: geaccepteerd." },
-      { "vraag": "Waarom heeft q2 een pijl met a naar zichzelf?", "antwoord": "Dat is de plus achter de a: een of meer a's. Zo lang er a's komen, blijf je in q2." },
-      { "vraag": "Waarom zijn zowel q2 als q3 eindtoestanden?", "antwoord": "Het uitroepteken is niet verplicht (het vraagteken). Een woord als `ba` eindigt in q2 en is goed, een woord als `ba!` eindigt in q3 en is ook goed." },
-      { "vraag": "Kies b. Waarom wordt dat woord afgewezen?", "antwoord": "Na b sta je in q1, en dat is geen eindtoestand. Er moet minstens één a volgen." },
-      { "vraag": "Kies baa!!. Wat gebeurt er bij het tweede uitroepteken?", "antwoord": "De automaat zit vast: in q3 is er geen pijl meer. Er mag maar één uitroepteken aan het eind komen." }
+      { "vraag": "Loop `baa!` door. Welke toestanden bezoek je, en wat is het oordeel?", "antwoord": "Je begint in q0 en gaat naar q1, q2, q2 en q3. Het woord eindigt in q3, een eindtoestand: geaccepteerd." },
+      { "vraag": "Waarom heeft q2 een pijl met `a` naar zichzelf?", "antwoord": "Dat is de plus achter de `a`: een of meer a's. Zolang er a's komen, blijf je in q2." },
+      { "vraag": "Waarom zijn zowel q2 als q3 eindtoestanden?", "antwoord": "Het uitroepteken hoeft niet (het vraagteken). Het woord `ba` eindigt in q2 en past, het woord `ba!` eindigt in q3 en past ook." },
+      { "vraag": "Kies `b`. Waarom wordt dat woord afgewezen?", "antwoord": "Na `b` sta je in q1, en dat is geen eindtoestand. Er moet minstens één `a` volgen." },
+      { "vraag": "Kies `baa!!`. Wat gebeurt er bij het tweede uitroepteken?", "antwoord": "De automaat zit vast: in q3 is er geen pijl meer. Er mag maar één uitroepteken aan het eind komen." }
     ],
-    "kern": "Een patroon met plus en vraagteken is een automaat: de plus is een lus, het vraagteken een extra eindtoestand. Een woord past als de automaat erin eindigt."
+    "kern": "Een patroon met plus en vraagteken is een automaat: de plus is een lus, het vraagteken zorgt voor een extra eindtoestand. Een woord past als je na het laatste teken in een eindtoestand staat."
   }
 ]

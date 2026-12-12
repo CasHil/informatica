@@ -2,86 +2,125 @@
   {
     "component": "Schakeling",
     "dia": 8,
-    "slug": "halve-opteller-stap-voor-stap",
-    "titel": "Twee bits optellen met twee poorten",
-    "intro": "Twee ingangen, **A** en **B**, gaan in een XOR-poort en in een AND-poort. De uitgang van de XOR is de **som**, die van de AND is de **overdracht**. Met **Volgende** zie je alle vier de sommen met twee bits.",
+    "slug": "halve-opteller",
+    "titel": "De halve opteller",
+    "intro": "Binair optellen gaat kolom voor kolom. Voor twee bits zijn er vier mogelijke sommen, en elke som geeft een **som**-bit en een **overdracht**-bit. Twee poorten kunnen dat samen uitrekenen. Hier gaan de ingangen **A** en **B** allebei in een XOR-poort en in een AND-poort. Klik op **Volgende** om de vier sommen na elkaar te zien. Onder het plaatje staat wat er gebeurt.",
     "opdrachten": [
       {
         "vraag": "Kijk naar de eerste drie sommen. Wanneer geeft de XOR een 1?",
-        "antwoord": "Bij 0 + 1 en 1 + 0: als de twee bits verschillen. Bij 0 + 0 niet."
+        "antwoord": "Bij 0 + 1 en 1 + 0, dus als de twee bits verschillen. Bij 0 + 0 niet."
       },
       {
-        "vraag": "Voorspel de uitkomst van 1 + 1. Klik op Volgende tot je er bent.",
-        "antwoord": "Som 0 en overdracht 1, samen `10`. Dat is twee, binair. De AND geeft een 1 omdat A en B allebei 1 zijn, en de XOR geeft 0 omdat ze niet verschillen."
+        "vraag": "Voorspel de uitkomst van 1 + 1. Klik op **Volgende** tot je er bent.",
+        "antwoord": "Som 0 en overdracht 1, samen `10`. Dat is twee in binair. De AND geeft een 1 omdat A en B allebei 1 zijn, en de XOR geeft 0 omdat ze niet verschillen."
       },
       {
         "vraag": "Bij welke som is de overdracht 1, en waarom alleen daar?",
-        "antwoord": "Alleen bij 1 + 1. Pas dan past het antwoord niet in één bit en moet er een 1 naar de volgende kolom."
+        "antwoord": "Alleen bij 1 + 1. Alleen dan past het antwoord niet in één bit en moet er een 1 naar de volgende kolom."
+      },
+      {
+        "vraag": "Wat is de grootste som die deze schakeling kan geven?",
+        "antwoord": "1 + 1 = 10, dat is twee. Met één som-bit en één overdracht-bit kun je tot 11 (drie) tellen, maar twee bits samen halen nooit meer dan twee."
       }
     ],
-    "kern": "Een halve opteller is een XOR (de som) naast een AND (de overdracht). Samen tellen ze twee bits op."
-  },
-  {
-    "component": "Schakeling",
-    "dia": 8,
-    "slug": "halve-opteller-zelf-proberen",
-    "titel": "Halve opteller: zet de ingangen zelf om",
-    "intro": "Dezelfde schakeling met XOR en AND, maar nu bepaal jij de ingangen. Klik op het vakje bij **A** of **B** om hem op 0 of 1 te zetten. Kijk wat de lampjes **som** en **overdracht** doen.",
+    "kern": "Een halve opteller is een XOR (de som) naast een AND (de overdracht). Samen tellen ze twee bits op.",
+    "begrippen": [
+      {
+        "term": "1 en 0",
+        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+      },
+      {
+        "term": "Overdracht",
+        "uitleg": "Optellen in binair gaat kolom voor kolom, net als op papier. Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op en gaat de 1 als overdracht naar de kolom links ernaast."
+      },
+      {
+        "term": "XOR",
+        "uitleg": "Een poort die 1 geeft als de twee ingangen verschillen. Bij 0 en 1, of bij 1 en 0, is de uitkomst 1. Bij 0 en 0, of bij 1 en 1, is de uitkomst 0."
+      },
+      {
+        "term": "AND",
+        "uitleg": "Een poort die alleen 1 geeft als beide ingangen 1 zijn."
+      },
+      {
+        "term": "Draadkleur",
+        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtgroene draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
+      }
+    ],
     "props": {
       "tekst": [
-        "Klik op A of B om ze om te zetten."
-      ],
-      "eigen": true
-    },
-    "stappen": 0,
-    "opdrachten": [
-      {
-        "vraag": "Zet A en B zo dat de som 1 is en de overdracht 0. Hoeveel manieren zijn er?",
-        "antwoord": "Twee: A = 1 en B = 0, of A = 0 en B = 1."
-      },
-      {
-        "vraag": "Zoek de stand waarbij beide lampjes 1 zijn. Lukt dat?",
-        "antwoord": "Dat lukt nooit. Som 1 én overdracht 1 zou betekenen: 11, ofwel drie. Met twee bits is de grootste som 1 + 1 = 10 (twee)."
-      },
-      {
-        "vraag": "Welke stand geeft som 0 en overdracht 0?",
-        "antwoord": "A = 0 en B = 0, omdat 0 + 0 = 00."
-      }
-    ],
-    "kern": "Met twee bits kom je nooit hoger dan twee. Dat past precies in één som-bit en één overdracht-bit."
+        "A = 0 en B = 0: 0 + 0 = 00. De XOR geeft som 0 en de AND geeft overdracht 0.",
+        "A = 0 en B = 1: 0 + 1 = 01. De bits verschillen, dus de XOR geeft som 1. De overdracht blijft 0.",
+        "A = 1 en B = 0: 1 + 0 = 01. Ook nu verschillen de bits: som 1, overdracht 0.",
+        "A = 1 en B = 1: 1 + 1 = 10. De bits zijn gelijk, dus de XOR geeft som 0. De AND geeft overdracht 1."
+      ]
+    }
   },
   {
     "component": "Schakeling",
     "dia": 11,
     "slug": "volledige-opteller",
-    "titel": "Drie bits optellen: de volledige opteller",
-    "intro": "Nu komt er een derde ingang bij: **Oin**, de overdracht uit de kolom rechts ernaast. De schakeling bestaat uit twee halve optellers (de gestippelde kaders) en een OR. Klik op **Volgende** en volg de som van links naar rechts.",
+    "titel": "De volledige opteller",
+    "intro": "In een optelsom met meer kolommen komt er in elke kolom (behalve de eerste) een overdracht van rechts binnen. Een kolom telt dus drie bits op: **A**, **B** en de overdracht **Oin**. Daarvoor gebruikt de schakeling twee halve optellers (de gestippelde kaders) en een OR-poort. Klik op **Volgende** en volg de som van links naar rechts. Onder het plaatje staat wat er gebeurt.",
     "opdrachten": [
       {
         "vraag": "Kijk naar 1 + 1 + 0 (de eerste som). Wat doet de eerste halve opteller en wat doet de tweede?",
-        "antwoord": "De eerste telt 1 + 1 op: som 0, overdracht 1. De tweede telt die som (0) op bij Oin (0): som 0, overdracht 0. De OR geeft dan overdracht 1. Samen `10`."
+        "antwoord": "De eerste telt 1 + 1 op: som 0, overdracht 1. De tweede telt die som (0) op bij Oin (0): som 0, overdracht 0. De OR maakt Ouit dan 1. Samen `10`."
       },
       {
-        "vraag": "Voorspel 1 + 1 + 1. Klik daarna op Volgende.",
-        "antwoord": "Som 1 en overdracht uit 1, samen `11` (drie). De eerste halve opteller geeft som 0 en overdracht 1, de tweede telt 0 + 1 en geeft som 1."
+        "vraag": "Voorspel 1 + 1 + 1. Klik daarna op **Volgende**.",
+        "antwoord": "Som 1 en Ouit 1, samen `11` (drie). De eerste halve opteller geeft som 0 en overdracht 1, de tweede telt 0 + 1 en geeft som 1."
       },
       {
         "vraag": "Bij 1 + 0 + 1 komt de overdracht uit de tweede halve opteller. Waarom niet uit de eerste?",
-        "antwoord": "A + B = 1 + 0 geeft som 1 en overdracht 0. Daarna 1 + Oin (1) geeft som 0 en overdracht 1. Daarom is de OR 1 vanwege de tweede."
+        "antwoord": "A + B = 1 + 0 geeft som 1 en overdracht 0. Daarna telt de tweede 1 + Oin (1) op: som 0 en overdracht 1. Dat is de overdracht die de OR doorgeeft."
       },
       {
         "vraag": "Kan het gebeuren dat allebei de halve optellers een overdracht van 1 geven?",
-        "antwoord": "Nee. Geeft de eerste een overdracht (dat kan alleen bij 1 + 1), dan is zijn som 0. De tweede telt dan 0 + Oin op en kan nooit een overdracht geven. Daarom volstaat een OR om de twee overdrachten samen te voegen."
+        "antwoord": "Nee. Geeft de eerste een overdracht (dat kan alleen bij 1 + 1), dan is zijn som 0. De tweede telt dan 0 + Oin op en kan nooit een overdracht geven. Daarom is een OR genoeg om de twee overdrachten samen te voegen."
       }
     ],
-    "kern": "Een volledige opteller telt twee bits plus de overdracht uit de kolom ernaast op. Hij bestaat uit twee halve optellers en een OR."
+    "kern": "Een volledige opteller telt twee bits plus de overdracht van de kolom ernaast op. Hij bestaat uit twee halve optellers en een OR.",
+    "begrippen": [
+      {
+        "term": "1 en 0",
+        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+      },
+      {
+        "term": "Overdracht",
+        "uitleg": "Optellen in binair gaat kolom voor kolom, net als op papier. Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op en gaat de 1 als overdracht naar de kolom links ernaast."
+      },
+      {
+        "term": "Oin en Ouit",
+        "uitleg": "Oin is de overdracht die van rechts binnenkomt. Ouit is de overdracht die naar de kolom links ernaast gaat."
+      },
+      {
+        "term": "Halve opteller",
+        "uitleg": "Een XOR-poort en een AND-poort naast elkaar. Ze tellen twee bits op en geven een som en een overdracht."
+      },
+      {
+        "term": "XOR",
+        "uitleg": "Een poort die 1 geeft als de twee ingangen verschillen. Bij 0 en 1, of bij 1 en 0, is de uitkomst 1. Bij 0 en 0, of bij 1 en 1, is de uitkomst 0."
+      },
+      {
+        "term": "AND",
+        "uitleg": "Een poort die alleen 1 geeft als beide ingangen 1 zijn."
+      },
+      {
+        "term": "OR",
+        "uitleg": "Een poort die 1 geeft als minstens één van de ingangen 1 is."
+      },
+      {
+        "term": "Draadkleur",
+        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtgroene draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
+      }
+    ]
   },
   {
     "component": "Schakeling",
     "dia": 11,
-    "slug": "volledige-opteller-zelf-proberen",
-    "titel": "Volledige opteller: zet de drie ingangen zelf om",
-    "intro": "De volledige opteller met drie ingangen: **A**, **B** en **Oin** (de overdracht van rechts). Klik op een vakje om een ingang op 0 of 1 te zetten. Kijk wat **som** en **Ouit** (de overdracht naar links) doen.",
+    "slug": "volledige-opteller-uitproberen",
+    "titel": "Volledige opteller uitproberen",
+    "intro": "Dezelfde schakeling als de volledige opteller: twee halve optellers (de gestippelde kaders) en een OR-poort. Nu bepaal jij de drie ingangen **A**, **B** en **Oin**. Klik op het vakje van een ingang om hem tussen 0 en 1 om te zetten. De uitgangen zijn **som** en **Ouit**. Probeer alle acht de standen.",
     "props": {
       "reeks": [
         [
@@ -177,18 +216,52 @@
     "stappen": 0,
     "opdrachten": [
       {
-        "vraag": "Zet precies twee ingangen op 1, bijvoorbeeld A en Oin. Wat zijn som en Ouit? Probeer ook de twee andere combinaties.",
-        "antwoord": "Bij elke combinatie van twee enen is de som 0 en Ouit 1, want 1 + 1 = `10`."
+        "vraag": "Voorspel de som en Ouit voor A = 1, B = 0 en Oin = 1. Zet de ingangen daarna zo.",
+        "antwoord": "1 + 0 + 1 = 10: som 0 en Ouit 1."
       },
       {
-        "vraag": "In welke standen is de som 1?",
-        "antwoord": "Als één ingang 1 is (drie standen) en als alle drie 1 zijn: de som is 1 bij een oneven aantal enen."
+        "vraag": "Zoek de stand waarbij som en Ouit allebei 1 zijn.",
+        "antwoord": "A = 1, B = 1 en Oin = 1: 1 + 1 + 1 = 11. Dat is de grootste som, drie."
       },
       {
-        "vraag": "In welke standen is Ouit 1?",
-        "antwoord": "Als minstens twee van de drie ingangen 1 zijn. Dan is het totaal twee of drie, en dat past niet in één bit."
+        "vraag": "Hoeveel van de acht standen geven som 1? Wat valt je op aan die standen?",
+        "antwoord": "Vier: de standen met precies één of precies drie ingangen op 1. De som is 1 als het aantal enen oneven is."
+      },
+      {
+        "vraag": "Als Oin = 0 is, wat doet de schakeling dan?",
+        "antwoord": "Dan werkt hij als een halve opteller: som = A XOR B en Ouit = A AND B."
       }
     ],
-    "kern": "Een volledige opteller telt hoeveel ingangen 1 zijn. De som is het laatste bit van dat aantal, Ouit het bit ervoor."
+    "kern": "De som is 1 als een oneven aantal ingangen 1 is. Ouit is 1 als minstens twee ingangen 1 zijn.",
+    "begrippen": [
+      {
+        "term": "1 en 0",
+        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+      },
+      {
+        "term": "Overdracht",
+        "uitleg": "Optellen in binair gaat kolom voor kolom, net als op papier. Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op en gaat de 1 als overdracht naar de kolom links ernaast."
+      },
+      {
+        "term": "Oin en Ouit",
+        "uitleg": "Oin is de overdracht die van rechts binnenkomt. Ouit is de overdracht die naar de kolom links ernaast gaat."
+      },
+      {
+        "term": "XOR",
+        "uitleg": "Een poort die 1 geeft als de twee ingangen verschillen. Bij 0 en 1, of bij 1 en 0, is de uitkomst 1. Bij 0 en 0, of bij 1 en 1, is de uitkomst 0."
+      },
+      {
+        "term": "AND",
+        "uitleg": "Een poort die alleen 1 geeft als beide ingangen 1 zijn."
+      },
+      {
+        "term": "OR",
+        "uitleg": "Een poort die 1 geeft als minstens één van de ingangen 1 is."
+      },
+      {
+        "term": "Draadkleur",
+        "uitleg": "Een dikke, donkere draad voert een 1. Een dunne, lichtgroene draad voert een 0. Een poort die een 1 uitgeeft kleurt donker."
+      }
+    ]
   }
 ]

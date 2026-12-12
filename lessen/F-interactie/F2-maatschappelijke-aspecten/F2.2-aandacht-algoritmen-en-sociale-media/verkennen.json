@@ -2,16 +2,45 @@
   {
     "component": "Feed",
     "dia": 4,
-    "slug": "een-feed-met-een-doel",
-    "titel": "Wat doet het doel van een feed met jouw berichten?",
-    "intro": "Dit is een verzonnen speelgoedfeed met zes onderwerpen. Rechts zie je hoeveel van je feed bij je interesses past en hoe lang je per bericht kijkt. Elke stap met **Volgende** is een ronde van tien berichten. Boven staan twee doelen: de feed wil zo lang mogelijk laten kijken, of de feed geeft je wat jij koos. Donkere onderwerpen zijn je interesses (Muziek en Koken). Tik op een naam om te wisselen.",
+    "slug": "het-algoritme-van-een-feed",
+    "titel": "Het algoritme van een feed",
+    "intro": "Een feed is de eindeloze rij berichten in een app als TikTok of Instagram. Een **algoritme** kiest welke berichten je ziet, en leert daarbij van wat jij doet. Wat het algoritme probeert te bereiken, het doel, bepaalt wat jij te zien krijgt. Dit is een verzonnen, eenvoudig model met zes onderwerpen. Rechts zie je hoeveel van je feed bij je interesses past en hoe lang je per bericht kijkt. Boven kies je het doel: zo lang mogelijk laten kijken, of geven wat jij koos. Klik op **Volgende**: elke klik is een ronde van tien berichten. De donkere onderwerpen zijn je interesses (Muziek en Koken). Tik op een naam om te wisselen.",
     "opdrachten": [
-      { "vraag": "Begin met het doel **zo lang mogelijk kijken**. Voorspel eerst welk onderwerp na acht rondes het meest voorkomt. Klik dan door tot het einde.", "antwoord": "Ophef: 63% van je feed. Je kijkt gemiddeld 25 seconden per bericht, maar slechts 26% past bij Muziek en Koken, dat jij koos." },
-      { "vraag": "Kies nu het doel **wat jij koos** en klik weer door tot het einde. Wat is er anders?", "antwoord": "98% past bij je keuze, verdeeld over Muziek en Koken (49% elk). De kijktijd is lager: 20 seconden per bericht." },
-      { "vraag": "Je kijkt met het doel kijktijd langer dan met het doel van je keuze. Is dat een winst voor jou?", "antwoord": "Nee. Je kijkt langer (25 seconden tegen 20), maar je krijgt veel minder van wat je zelf koos. Het gaat om de kijktijd, niet om wat jij wilt." },
-      { "vraag": "Maak van Ophef je enige interesse (tik Ophef aan en Muziek en Koken uit) bij het doel kijktijd. Wat gebeurt er met de kijktijd?", "antwoord": "Na acht rondes 98% bij je keuze en 44 seconden kijktijd per bericht. Ophef houdt je het langst vast, ook als je het zelf ook leuk vindt." },
-      { "vraag": "Dit is een verzonnen model. Wat laat het wel en niet zien?", "antwoord": "Het laat zien wat een doel doet: de feed schuift naar waar je langer naar kijkt. Het laat niet zien hoe een echt platform precies werkt." }
+      {
+        "vraag": "Begin met het doel **zo lang mogelijk kijken**. Voorspel eerst welk onderwerp na acht rondes het meest voorkomt. Klik dan door tot het einde.",
+        "antwoord": "Ophef: 63% van je feed. Je kijkt gemiddeld 25 seconden per bericht, maar slechts 26% past bij Muziek en Koken, dat jij koos."
+      },
+      {
+        "vraag": "Kies nu het doel **wat jij koos** en klik weer door tot het einde. Wat is er anders?",
+        "antwoord": "98% past bij je keuze, verdeeld over Muziek en Koken (49% elk). De kijktijd is lager: 20 seconden per bericht."
+      },
+      {
+        "vraag": "Je kijkt met het doel kijktijd langer dan met het doel van je keuze. Is dat een winst voor jou?",
+        "antwoord": "Nee. Je kijkt langer (25 seconden tegen 20), maar je krijgt veel minder van wat je zelf koos. Het gaat om de kijktijd, niet om wat jij wilt."
+      },
+      {
+        "vraag": "Maak van Ophef je enige interesse (tik Ophef aan en Muziek en Koken uit) bij het doel kijktijd. Wat gebeurt er met de kijktijd?",
+        "antwoord": "Na acht rondes 98% bij je keuze en 44 seconden kijktijd per bericht. Ophef houdt je het langst vast, ook als je het zelf ook leuk vindt."
+      },
+      {
+        "vraag": "Dit is een verzonnen model. Wat laat het wel en niet zien?",
+        "antwoord": "Het laat zien wat een doel doet: de feed schuift naar waar je langer naar kijkt. Het laat niet zien hoe een echt platform precies werkt."
+      }
     ],
-    "kern": "Een feed geeft je meer van wat zijn doel beloont. Is dat doel zo lang mogelijk kijken, dan schuift de feed naar wat je het langst vasthoudt, ook al is dat niet wat jij koos."
+    "kern": "Een feed geeft je meer van wat zijn doel beloont. Is dat doel zo lang mogelijk kijken, dan schuift de feed naar wat je het langst vasthoudt, ook al is dat niet wat jij koos.",
+    "begrippen": [
+      {
+        "term": "Algoritme",
+        "uitleg": "Een vaste manier van rekenen of beslissen. Bij een feed beslist het algoritme welke berichten jij te zien krijgt."
+      },
+      {
+        "term": "Doel van een feed",
+        "uitleg": "Wat het algoritme zo hoog mogelijk wil maken. Bij het doel kijktijd leert de feed welke berichten jou het langst laten kijken en laat hij er meer van zien."
+      },
+      {
+        "term": "Kijktijd",
+        "uitleg": "Hoe lang je naar een bericht kijkt voordat je verder scrolt, in seconden."
+      }
+    ]
   }
 ]

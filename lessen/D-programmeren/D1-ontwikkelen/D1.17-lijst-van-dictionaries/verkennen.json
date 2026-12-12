@@ -2,39 +2,206 @@
   {
     "component": "Kaartenbak",
     "dia": 7,
-    "slug": "eerst-de-kaart-dan-de-sleutel",
-    "titel": "Eerst de kaart, dan de sleutel",
-    "intro": "Vier leerlingen staan op kaarten in een lijst. Boven elke kaart staat de index in de lijst. Op de kaart staan de paren van één dictionary: naam, klas en cijfer. Klik op **Volgende** en kijk in welke volgorde Python de haken leest.",
+    "slug": "een-kaart-en-een-sleutel",
+    "titel": "Een kaart en een sleutel",
+    "intro": "Een leerling heeft meer gegevens dan één getal: een naam, een klas en een cijfer. Die zet je bij elkaar in één dictionary, een kaart, en je bewaart alle kaarten in een lijst. Je ziet hier vier kaarten met boven elke kaart de index. Klik op **Volgende** en kijk hoe Python een gegeven opzoekt: eerst de kaart, dan de sleutel.",
+    "begrippen": [
+      {
+        "term": "Lijst van dictionaries",
+        "uitleg": "Een lijst waarvan elk element een dictionary is: één kaart met gegevens, zoals naam, klas en cijfer van een leerling. De lijst houdt de kaarten bij elkaar."
+      },
+      {
+        "term": "Dictionary",
+        "uitleg": "Een verzameling paren van een sleutel en een waarde, tussen accolades: `{\"naam\": \"Sam\"}`. Je zoekt een waarde op met zijn sleutel."
+      },
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus de eerste kaart heeft index 0."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Wat doet Python bij `leerlingen[1][\"cijfer\"]` eerst, en wat daarna?", "antwoord": "Eerst `leerlingen[1]`: de kaart op index 1, een hele dictionary. Dan `[\"cijfer\"]`: de sleutel `cijfer` op die kaart. Het antwoord is `8.0`." },
-      { "vraag": "Voorspel `print(leerlingen[3][\"naam\"])`. Welke kaart, welke sleutel, wat komt eruit?", "antwoord": "Kaart met index 3, sleutel `naam`: `Yara`." },
-      { "vraag": "Welke van de twee haken bevat een getal en welke een tekst, en waarom?", "antwoord": "De eerste haak bevat een getal: een index in de lijst. De tweede een sleutel, in aanhalingstekens. Een lijst zoek je op met een index, een dictionary met een sleutel." }
+      {
+        "vraag": "Wat doet Python bij `leerlingen[1][\"cijfer\"]` eerst, en wat daarna?",
+        "antwoord": "Eerst `leerlingen[1]`: de kaart op index 1, een hele dictionary. Dan `[\"cijfer\"]`: de sleutel `cijfer` op die kaart. Het antwoord is `8.0`."
+      },
+      {
+        "vraag": "Voorspel `print(leerlingen[3][\"naam\"])`. Welke kaart, welke sleutel, wat komt eruit?",
+        "antwoord": "Kaart met index 3, sleutel `naam`: `Yara`."
+      },
+      {
+        "vraag": "Welke van de twee haken bevat een getal en welke een tekst, en waarom?",
+        "antwoord": "De eerste haak bevat een getal: een index in de lijst. De tweede een sleutel, in aanhalingstekens. Een lijst zoek je op met een index, een dictionary met een sleutel."
+      }
     ],
     "kern": "Bij een lijst van dictionaries lees je van links naar rechts: eerst pak je de kaart met een index, dan zoek je op die kaart de sleutel."
   },
   {
     "component": "Kaartenbak",
     "dia": 9,
-    "slug": "de-lus-pakt-een-hele-kaart",
-    "titel": "De lus pakt elke ronde één hele kaart",
-    "intro": "Dit programma loopt langs alle kaarten en print de namen van de leerlingen uit klas 4B. De lusvariabele `leerling` wijst naar de kaart van dit moment. Klik op **Volgende** en volg de wijzer.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst welke namen er op het scherm komen. Klik daarna door het hele programma.", "antwoord": "`Noor` en `Yara`: dat zijn de twee kaarten met klas `4B`." },
-      { "vraag": "Wat is `leerling` in elke ronde: een tekst, een getal of iets anders?", "antwoord": "Een hele kaart, dus een dictionary. Daarom kun je op `leerling` de sleutels `klas` en `naam` opzoeken." },
-      { "vraag": "Wat gebeurt er bij de kaarten van Sam en Daan?", "antwoord": "De vraag `leerling[\"klas\"] == \"4B\"` is `False` (ze zitten in 4A), dus het blok met `print` wordt overgeslagen." }
+    "slug": "een-lus-over-een-lijst-van-dictionaries",
+    "titel": "Een lus over een lijst van dictionaries",
+    "intro": "Met een `for`-lus kun je alle kaarten van een lijst langslopen. In elke ronde is de lusvariabele één hele kaart, en daarop zoek je met een sleutel op wat je nodig hebt. Dit programma print de namen van alle leerlingen uit klas 4B. Klik op **Volgende** en kijk welke kaart in elke ronde aan de beurt is.",
+    "begrippen": [
+      {
+        "term": "Lijst van dictionaries",
+        "uitleg": "Een lijst waarvan elk element een dictionary is: één kaart met gegevens, zoals naam, klas en cijfer van een leerling. De lijst houdt de kaarten bij elkaar."
+      },
+      {
+        "term": "Dictionary",
+        "uitleg": "Een verzameling paren van een sleutel en een waarde, tussen accolades: `{\"naam\": \"Sam\"}`. Je zoekt een waarde op met zijn sleutel."
+      }
     ],
-    "kern": "Een `for`-lus over een lijst van dictionaries pakt elke ronde één hele dictionary. Daarop zoek je met sleutels op wat je nodig hebt."
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst welke namen er op het scherm komen. Klik daarna door het hele programma.",
+        "antwoord": "`Noor` en `Yara`: dat zijn de twee kaarten met klas `4B`."
+      },
+      {
+        "vraag": "Wat is `leerling` in elke ronde: een tekst, een getal of iets anders?",
+        "antwoord": "Een hele kaart, dus een dictionary. Daarom kun je op `leerling` de sleutels `klas` en `naam` opzoeken."
+      },
+      {
+        "vraag": "Wat gebeurt er bij de kaarten van Sam en Daan?",
+        "antwoord": "De vraag `leerling[\"klas\"] == \"4B\"` is `False` (ze zitten in 4A), dus het blok met `print` wordt overgeslagen."
+      }
+    ],
+    "kern": "Een `for`-lus over een lijst van dictionaries pakt elke ronde één hele dictionary. Daarop zoek je met sleutels op wat je nodig hebt.",
+    "props": {
+      "stappen": [
+        {
+          "code": "for leerling in leerlingen:\n    if leerling[\"klas\"] == \"4B\":\n        print(leerling[\"naam\"])",
+          "kaarten": [
+            {
+              "naam": "\"Sam\"",
+              "klas": "\"4A\"",
+              "cijfer": "6.5"
+            },
+            {
+              "naam": "\"Noor\"",
+              "klas": "\"4B\"",
+              "cijfer": "8.0"
+            },
+            {
+              "naam": "\"Daan\"",
+              "klas": "\"4A\"",
+              "cijfer": "5.5"
+            },
+            {
+              "naam": "\"Yara\"",
+              "klas": "\"4B\"",
+              "cijfer": "7.0"
+            }
+          ],
+          "zeg": "Dit programma print de namen van de leerlingen in klas 4B. Voorspel wat de lus print."
+        },
+        {
+          "regel": 1,
+          "kaart": 0,
+          "wijzer": "leerling",
+          "zeg": "De lus pakt het eerste element. Dat is een hele kaart. leerling is nu de kaart van Sam."
+        },
+        {
+          "regel": 2,
+          "kaart": 0,
+          "wijzer": "leerling",
+          "sleutel": "klas",
+          "zeg": "Wat staat er op deze kaart bij klas? 4A. Is dat 4B? Nee. Ik sla het blok over."
+        },
+        {
+          "regel": 1,
+          "kaart": 1,
+          "wijzer": "leerling",
+          "zeg": "Terug naar boven. leerling is nu de volgende kaart: die van Noor."
+        },
+        {
+          "regel": 2,
+          "kaart": 1,
+          "wijzer": "leerling",
+          "sleutel": "klas",
+          "zeg": "Wat staat er op deze kaart bij klas? 4B. Ja."
+        },
+        {
+          "regel": 3,
+          "kaart": 1,
+          "wijzer": "leerling",
+          "sleutel": "naam",
+          "uit": "Noor",
+          "zeg": "Dan print ik van dezelfde kaart de naam: Noor."
+        },
+        {
+          "regel": 1,
+          "kaart": 2,
+          "wijzer": "leerling",
+          "zeg": "De volgende kaart: die van Daan."
+        },
+        {
+          "regel": 2,
+          "kaart": 2,
+          "wijzer": "leerling",
+          "sleutel": "klas",
+          "zeg": "Wat staat er bij klas? 4A. Nee."
+        },
+        {
+          "regel": 1,
+          "kaart": 3,
+          "wijzer": "leerling",
+          "zeg": "De volgende kaart: die van Yara."
+        },
+        {
+          "regel": 2,
+          "kaart": 3,
+          "wijzer": "leerling",
+          "sleutel": "klas",
+          "zeg": "Wat staat er bij klas? 4B. Ja."
+        },
+        {
+          "regel": 3,
+          "kaart": 3,
+          "wijzer": "leerling",
+          "sleutel": "naam",
+          "uit": "Yara",
+          "zeg": "Van dezelfde kaart de naam: Yara."
+        },
+        {
+          "regel": 1,
+          "zeg": "De kaarten zijn op, de lus is klaar. Er zijn twee namen geprint: Noor en Yara, de leerlingen uit 4B."
+        }
+      ]
+    }
   },
   {
     "component": "Kaartenbak",
     "dia": 11,
     "slug": "een-kaart-veranderen-en-toevoegen",
-    "titel": "Een kaart veranderen, een kaart erbij",
-    "intro": "Je kunt één waarde op één kaart veranderen, en je kunt een nieuwe kaart achteraan de lijst zetten. Klik op **Volgende** en kijk wat er met de kaarten gebeurt.",
+    "titel": "Een kaart veranderen of toevoegen",
+    "intro": "In een lijst van dictionaries kun je één gegeven op één kaart veranderen, en je kunt een nieuwe kaart achteraan de lijst zetten. Hier krijgt Daan een ander cijfer en komt Tess erbij. Klik op **Volgende** en kijk wat er met de kaarten gebeurt en wat daarbij hetzelfde blijft.",
+    "begrippen": [
+      {
+        "term": "Lijst van dictionaries",
+        "uitleg": "Een lijst waarvan elk element een dictionary is: één kaart met gegevens, zoals naam, klas en cijfer van een leerling. De lijst houdt de kaarten bij elkaar."
+      },
+      {
+        "term": "append",
+        "uitleg": "Een lijstmethode die een element achteraan de lijst zet: `leerlingen.append(nieuw)`."
+      },
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus de eerste kaart heeft index 0."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Wat verandert er met `leerlingen[2][\"cijfer\"] = 6.0`, en wat blijft hetzelfde?", "antwoord": "Alleen het cijfer op de kaart met index 2 (Daan) wordt 6.0. De andere kaarten en de andere sleutels op die kaart blijven zoals ze waren." },
-      { "vraag": "Hoe krijgt Tess een kaart in de lijst, en welke index krijgt ze?", "antwoord": "Eerst maak je een losse dictionary `nieuw`. Dan zet `leerlingen.append(nieuw)` hem achteraan. Tess krijgt index 4." },
-      { "vraag": "Wat laat `print(len(leerlingen))` zien, en wat telt `len` hier?", "antwoord": "`5`. Het telt de kaarten in de lijst, niet de paren op een kaart." }
+      {
+        "vraag": "Wat verandert er met `leerlingen[2][\"cijfer\"] = 6.0`, en wat blijft hetzelfde?",
+        "antwoord": "Alleen het cijfer op de kaart met index 2 (Daan) wordt 6.0. De andere kaarten en de andere sleutels op die kaart blijven zoals ze waren."
+      },
+      {
+        "vraag": "Hoe krijgt Tess een kaart in de lijst, en welke index krijgt ze?",
+        "antwoord": "Eerst maak je een losse dictionary `nieuw`. Dan zet `leerlingen.append(nieuw)` hem achteraan. Tess krijgt index 4."
+      },
+      {
+        "vraag": "Wat laat `print(len(leerlingen))` zien, en wat telt `len` hier?",
+        "antwoord": "`5`. Het telt de kaarten in de lijst, niet de paren op een kaart."
+      }
     ],
     "kern": "Een waarde veranderen doe je met kaart en sleutel: `lijst[index][sleutel] = waarde`. Een nieuwe kaart voeg je toe met `append`."
   }

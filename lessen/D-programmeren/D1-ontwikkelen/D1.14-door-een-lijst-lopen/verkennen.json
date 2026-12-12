@@ -2,92 +2,434 @@
   {
     "component": "Kaarten",
     "dia": 3,
-    "slug": "wat-is-het-grootste-getal",
-    "titel": "Wat is het grootste getal? Je ziet steeds één kaart",
-    "intro": "Acht kaarten liggen dicht. Bij elke klik op **Volgende** gaat de volgende kaart open en gaat de vorige weer dicht. Je ziet dus steeds maar één getal, zoals een computer die door een lijst loopt. Probeer te onthouden wat je nodig hebt.",
-    "opdrachten": [
-      { "vraag": "Zoek het grootste getal. Wat moet je onthouden terwijl je door de kaarten loopt?", "antwoord": "Alleen het grootste getal tot nu toe. Bij elke nieuwe kaart vergelijk je hem met dat getal en vervang je het als de nieuwe groter is." },
-      { "vraag": "Wat is uiteindelijk het grootste getal, en bij welke kaart zat het?", "antwoord": "12, bij de vijfde kaart (index 4). Na de laatste kaart gaan ze allemaal open en licht die kaart op." },
-      { "vraag": "Kun je het grootste getal weten voordat je de laatste kaart hebt gezien?", "antwoord": "Nee. Zolang er kaarten dicht zijn, kan er nog een groter getal komen. Je moet alle kaarten bekijken." }
+    "slug": "het-grootste-getal-zoeken",
+    "titel": "Het grootste getal zoeken",
+    "intro": "Een programma bekijkt de getallen in een lijst één voor één en kan niet vooruit kijken. Daarom moet het onthouden wat het nodig heeft. Hier liggen acht kaarten dicht. Met **Volgende** gaat de volgende kaart open en de vorige weer dicht, dus je ziet steeds één getal. Zoek zo het grootste getal en bedenk bij elke kaart wat je onthoudt.",
+    "onderschriften": [
+      "Acht kaarten liggen dicht. Je weet nog niets. Straks zie je steeds één kaart.",
+      "Kaart 1 is 4. Dit is het enige getal dat je kent, dus het grootste tot nu toe is 4.",
+      "Kaart 2 is 9. Dat is groter dan 4, dus het grootste tot nu toe wordt 9.",
+      "Kaart 3 is 2. Dat is kleiner dan 9, dus je houdt 9.",
+      "Kaart 4 is 7. Ook kleiner dan 9. Het grootste blijft 9.",
+      "Kaart 5 is 12. Dat is groter dan 9, dus het grootste tot nu toe wordt 12.",
+      "Kaart 6 is 5. Kleiner dan 12, dus je houdt 12.",
+      "Kaart 7 is 11. Bijna, maar kleiner dan 12. Het grootste blijft 12.",
+      "Kaart 8 is 3. Kleiner dan 12. Je hebt alle kaarten gezien.",
+      "Alle kaarten liggen open. Het grootste getal is 12, op de vijfde kaart (die licht op). Dit onthield je al na kaart 5."
     ],
-    "kern": "Om iets over een hele lijst te weten, loop je er één voor één doorheen. Je onthoudt onderweg alleen wat je nodig hebt, hier het grootste getal tot nu toe."
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: welk getal moet je onthouden terwijl je door de kaarten loopt? Klik dan stap voor stap door.",
+        "antwoord": "Alleen het grootste getal tot nu toe. Bij elke nieuwe kaart vergelijk je met dat getal en vervang je het als de nieuwe kaart groter is."
+      },
+      {
+        "vraag": "Bij welke kaarten verandert het getal dat je onthoudt?",
+        "antwoord": "Bij kaart 2 (9) en bij kaart 5 (12). Bij alle andere kaarten is het nieuwe getal niet groter, dus je houdt het oude."
+      },
+      {
+        "vraag": "Kun je het grootste getal al weten voordat je de laatste kaart hebt gezien?",
+        "antwoord": "Nee. Na kaart 5 is 12 het grootste dat je zag, maar er kon nog een groter getal komen. Je weet het pas als je alle kaarten hebt bekeken."
+      }
+    ],
+    "kern": "Om iets over een hele lijst te weten, loop je er één voor één doorheen en onthoud je onderweg alleen wat je nodig hebt. Voor het grootste getal is dat het grootste tot nu toe."
   },
   {
     "component": "Kaarten",
     "dia": 4,
-    "slug": "hoeveel-kaarten-zijn-hoger",
-    "titel": "Hoeveel kaarten zijn hoger dan 5?",
-    "intro": "Weer acht dichte kaarten, die je één voor één opent met **Volgende**. Nu wil je tellen hoeveel kaarten hoger zijn dan 5.",
-    "opdrachten": [
-      { "vraag": "Wat onthoud je nu onderweg, en wat doe je bij elke kaart?", "antwoord": "Een teller die begint bij 0. Is de kaart hoger dan 5, dan tel je er 1 bij. Anders doe je niets." },
-      { "vraag": "Hoeveel kaarten zijn hoger dan 5? Welke zijn het?", "antwoord": "Vier: 8, 6, 9 en 7. De 5 zelf is niet hoger dan 5, dus die telt niet mee." },
-      { "vraag": "Je hoeft het antwoord pas na de laatste kaart te geven. Waarom?", "antwoord": "Elke kaart kan er nog bijkomen. Je weet pas hoeveel het er zijn als je ze allemaal hebt gezien." }
+    "slug": "tellen-wat-aan-een-eis-voldoet",
+    "titel": "Tellen wat aan een eis voldoet",
+    "intro": "Soms wil je niet het grootste getal weten, maar hoeveel getallen aan een eis voldoen. Dat kun je alleen tellen als je alle getallen hebt bekeken. Hier liggen acht kaarten dicht. Met **Volgende** gaat steeds de volgende open en de vorige dicht. Tel hoeveel kaarten hoger zijn dan 5.",
+    "onderschriften": [
+      "Acht kaarten liggen dicht. Je telt hoeveel kaarten hoger zijn dan 5. Je begint met de teller op 0, want je hebt nog niets geteld.",
+      "Kaart 1 is 3. Niet hoger dan 5, dus de teller blijft 0.",
+      "Kaart 2 is 8. Hoger dan 5, dus de teller wordt 1.",
+      "Kaart 3 is 6. Hoger dan 5, dus de teller wordt 2.",
+      "Kaart 4 is 2. Niet hoger dan 5. De teller blijft 2.",
+      "Kaart 5 is 9. Hoger dan 5, dus de teller wordt 3.",
+      "Kaart 6 is 5. Precies 5 is niet hoger dan 5. De teller blijft 3.",
+      "Kaart 7 is 7. Hoger dan 5, dus de teller wordt 4.",
+      "Kaart 8 is 1. Niet hoger dan 5. De teller blijft 4. Je hebt alle kaarten gezien.",
+      "Alle kaarten liggen open. Vier kaarten zijn hoger dan 5: de 8, 6, 9 en 7 (ze lichten op)."
     ],
-    "kern": "Tellen wat aan een eis voldoet: begin met een teller van 0, kijk naar elk element en tel er 1 bij als het meedoet."
+    "opdrachten": [
+      {
+        "vraag": "Wat onthoud je nu onderweg, en wat doe je bij elke kaart?",
+        "antwoord": "Een teller die bij 0 begint. Is de kaart hoger dan 5, dan tel je er 1 bij. Anders doe je niets."
+      },
+      {
+        "vraag": "Hoeveel kaarten zijn hoger dan 5? Welke zijn het?",
+        "antwoord": "Vier: 8, 6, 9 en 7. De 5 zelf is niet hoger dan 5, dus die telt niet mee."
+      },
+      {
+        "vraag": "Waarom kun je het antwoord pas geven na de laatste kaart?",
+        "antwoord": "Elke kaart die nog dicht ligt kan er nog bij komen. Je weet pas hoeveel het er zijn als je ze allemaal hebt gezien."
+      }
+    ],
+    "kern": "Tellen wat aan een eis voldoet: begin met een teller op 0, kijk naar elk element en tel er 1 bij als het meedoet."
   },
   {
     "component": "LijstSpoor",
     "dia": 7,
-    "slug": "de-for-lus-pakt-het-volgende-element",
-    "titel": "De lus pakt steeds het volgende element",
-    "intro": "Met `for cijfer in cijfers` loop je door een lijst. Klik op **Volgende** en kijk hoe het vakje `cijfer` steeds het volgende element krijgt.",
-    "opdrachten": [
-      { "vraag": "Welke waarden krijgt `cijfer`, in welke volgorde?", "antwoord": "7, daarna 4, daarna 9: de elementen van de lijst, van voor naar achter." },
-      { "vraag": "Hoe vaak draait het blok `print(cijfer)`, en wanneer stopt de lus?", "antwoord": "Drie keer, één keer per element. De lus stopt als er geen volgend element is. Daarna draait `print(\"Klaar\")` één keer." },
-      { "vraag": "Welke index bekijkt de lus bij elk element? Kijk naar de oplichtende vakjes.", "antwoord": "Index 0, 1 en 2. Je hoeft zelf geen index op te geven: de lus pakt ze voor je." }
+    "slug": "for-lus-over-een-lijst",
+    "titel": "De for-lus over een lijst",
+    "intro": "Met een `for`-lus voert Python hetzelfde blok code uit voor elk element van een lijst, van voor naar achter. Links zie je het programma, rechts het geheugen: de lijst als rij vakjes met de index eronder, en de variabele `cijfer`. Klik op **Volgende** en kijk wat `cijfer` krijgt bij elke ronde van de lus.",
+    "begrippen": [
+      {
+        "term": "Lijst",
+        "uitleg": "Een rij waarden onder één naam, bijvoorbeeld `[7, 4, 9]`. Elke waarde heet een element."
+      },
+      {
+        "term": "Index",
+        "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0: het eerste element heeft index 0."
+      },
+      {
+        "term": "Variabele",
+        "uitleg": "Een vakje met een naam, waarin Python een waarde bewaart. Je kunt er later een andere waarde in zetten."
+      }
     ],
-    "kern": "Een `for`-lus over een lijst geeft aan de variabele steeds het volgende element, tot er geen meer zijn."
+    "opdrachten": [
+      {
+        "vraag": "Welke waarden krijgt `cijfer`, in welke volgorde?",
+        "antwoord": "7, daarna 4, daarna 9: de elementen van de lijst, van voor naar achter."
+      },
+      {
+        "vraag": "Hoe vaak draait het blok `print(cijfer)`, en wanneer stopt de lus?",
+        "antwoord": "Drie keer, één keer per element. De lus stopt als er geen volgend element is. Daarna draait `print(\"Klaar\")` één keer, want die regel staat niet in het blok."
+      },
+      {
+        "vraag": "Op welke index kijkt de lus bij elk element? Let op de oplichtende vakjes.",
+        "antwoord": "Op index 0, 1 en 2. Je hoeft zelf geen index op te geven: de lus pakt ze voor je."
+      }
+    ],
+    "kern": "Een `for`-lus over een lijst geeft de variabele steeds het volgende element, tot er geen meer zijn."
   },
   {
     "component": "LijstSpoor",
     "dia": 9,
-    "slug": "tellen-met-een-if-in-de-lus",
-    "titel": "Met een if in de lus tel je wat meedoet",
-    "intro": "Dit programma telt hoeveel cijfers een 6 of hoger zijn. Klik op **Volgende** en kijk wat er met het vakje `aantal` gebeurt.",
-    "opdrachten": [
-      { "vraag": "Welke cijfers tellen mee, en wat is `aantal` aan het eind?", "antwoord": "7 en 9 tellen mee, 4 niet. `aantal` is 2." },
-      { "vraag": "Wat gebeurt er bij het cijfer 4 met de regel `aantal = aantal + 1`?", "antwoord": "Hij wordt overgeslagen. De vraag `4 >= 6` is `False`, dus het blok van de `if` draait niet." },
-      { "vraag": "Waarom staat `aantal = 0` vóór de lus en niet erin?", "antwoord": "Stond hij in de lus, dan zou `aantal` elke ronde weer 0 worden en zou je nooit verder tellen dan 1." }
+    "slug": "tellen-met-een-lus",
+    "titel": "Tellen met een lus en een if",
+    "intro": "Een `if` in een lus laat de computer bij elk element opnieuw beslissen of het meedoet. Zo tel je hoeveel elementen aan een eis voldoen. Dit programma telt hoeveel cijfers 6 of hoger zijn. Klik op **Volgende** en kijk wat er met het vakje `aantal` gebeurt.",
+    "begrippen": [
+      {
+        "term": "If",
+        "uitleg": "Een blok code dat alleen draait als de vraag erachter waar (`True`) is. Is hij onwaar (`False`), dan slaat Python het blok over."
+      },
+      {
+        "term": "Teller",
+        "uitleg": "Een variabele waarmee je telt. Hij begint op 0 en wordt 1 hoger (`aantal = aantal + 1`) telkens als er iets meetelt."
+      }
     ],
-    "kern": "Tellen doe je met een teller die vóór de lus op 0 begint. In de lus tel je er 1 bij als het element aan de eis voldoet."
+    "opdrachten": [
+      {
+        "vraag": "Welke cijfers tellen mee, en wat is `aantal` aan het eind?",
+        "antwoord": "7 en 9 tellen mee, 4 niet. `aantal` is 2."
+      },
+      {
+        "vraag": "Wat gebeurt er bij het cijfer 4 met de regel `aantal = aantal + 1`?",
+        "antwoord": "Hij wordt overgeslagen. De vraag `4 >= 6` is `False`, dus het blok van de `if` draait niet."
+      },
+      {
+        "vraag": "Waarom staat `aantal = 0` vóór de lus en niet erin?",
+        "antwoord": "Stond hij in de lus, dan zou `aantal` elke ronde weer 0 worden en zou je nooit verder tellen dan 1."
+      }
+    ],
+    "kern": "Tellen doe je met een teller die vóór de lus op 0 begint. In de lus tel je er 1 bij als het element aan de eis voldoet.",
+    "props": {
+      "stappen": [
+        {
+          "regel": 1,
+          "rijen": {
+            "cijfers": [
+              7,
+              4,
+              9
+            ]
+          },
+          "zeg": "Een lijst met drie cijfers. We willen weten hoeveel daarvan 6 of hoger zijn."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "aantal": 0
+          },
+          "zeg": "Daarvoor maken we een vakje aantal. Je hebt nog niets geteld, dus het begint op 0."
+        },
+        {
+          "regel": 3,
+          "vars": {
+            "cijfer": 7
+          },
+          "wijs": {
+            "cijfers": 0
+          },
+          "zeg": "Het eerste element: cijfer wordt 7."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "aantal": 1
+          },
+          "wijs": {
+            "cijfers": 0
+          },
+          "zeg": "Telt hij mee? 7 is minstens 6: ja. Er komt 1 bij aantal."
+        },
+        {
+          "regel": 3,
+          "vars": {
+            "cijfer": 4
+          },
+          "wijs": {
+            "cijfers": 1
+          },
+          "zeg": "Het volgende element: cijfer wordt 4."
+        },
+        {
+          "regel": 4,
+          "wijs": {
+            "cijfers": 1
+          },
+          "zeg": "Telt hij mee? 4 is minder dan 6: nee. Ik sla het blok van de if over."
+        },
+        {
+          "regel": 3,
+          "vars": {
+            "cijfer": 9
+          },
+          "wijs": {
+            "cijfers": 2
+          },
+          "zeg": "Het volgende element: cijfer wordt 9."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "aantal": 2
+          },
+          "wijs": {
+            "cijfers": 2
+          },
+          "zeg": "Telt hij mee? Ja. aantal wordt 2."
+        },
+        {
+          "regel": 3,
+          "zeg": "De elementen zijn op."
+        },
+        {
+          "regel": 6,
+          "uit": "2",
+          "zeg": "Twee cijfers zijn een 6 of hoger."
+        }
+      ]
+    }
   },
   {
     "component": "LijstSpoor",
     "dia": 11,
     "slug": "het-grootste-element-vinden",
-    "titel": "Onthoud het grootste dat je tot nu toe zag",
-    "intro": "Dit programma zoekt het grootste getal in een lijst, net als bij de kaarten. Klik op **Volgende** en kijk wanneer `grootste` verandert.",
-    "opdrachten": [
-      { "vraag": "Waarmee begint `grootste`, en waarom niet met 0?", "antwoord": "Met het eerste element, 4. Begon je met een getal dat niet in de lijst staat, dan kon dat groter zijn dan alles wat erin staat." },
-      { "vraag": "Bij welke getallen verandert `grootste`, en bij welke niet?", "antwoord": "Bij 9 en bij 12 verandert het. Bij 4 (even groot) en bij 2 (kleiner) blijft het zoals het was." },
-      { "vraag": "Wat staat er op het scherm?", "antwoord": "`12`, het grootste getal." }
+    "titel": "Het grootste element vinden",
+    "intro": "Om het grootste getal van een lijst te vinden, onthoud je het grootste dat je tot nu toe zag, en je vervangt het zodra je een groter getal tegenkomt. Dit programma doet dat met een `for`-lus en een `if`. Klik op **Volgende** en kijk bij welke getallen het vakje `grootste` verandert.",
+    "begrippen": [
+      {
+        "term": "Lijst",
+        "uitleg": "Een rij waarden onder één naam, bijvoorbeeld `[4, 9, 2, 12]`. De index (het nummer van de plek) begint bij 0, dus `getallen[0]` is het eerste element."
+      }
     ],
-    "kern": "Om het grootste element te vinden, onthoud je het grootste dat je tot nu toe zag en vervang je het als je een groter element tegenkomt."
+    "opdrachten": [
+      {
+        "vraag": "Waarmee begint `grootste`, en waarom niet met 0?",
+        "antwoord": "Met het eerste element, 4. Begon je met een getal dat niet in de lijst staat, dan kon dat groter zijn dan alles wat erin staat (bijvoorbeeld bij alleen negatieve getallen)."
+      },
+      {
+        "vraag": "Bij welke getallen verandert `grootste`, en bij welke niet?",
+        "antwoord": "Bij 9 en bij 12 verandert het. Bij 4 (even groot) en bij 2 (kleiner) blijft het zoals het was."
+      },
+      {
+        "vraag": "Wat staat er op het scherm?",
+        "antwoord": "`12`, het grootste getal."
+      }
+    ],
+    "kern": "Om het grootste element te vinden, onthoud je het grootste dat je tot nu toe zag en vervang je het als je een groter element tegenkomt.",
+    "props": {
+      "stappen": [
+        {
+          "regel": 1,
+          "rijen": {
+            "getallen": [
+              4,
+              9,
+              2,
+              12
+            ]
+          },
+          "zeg": "Een lijst met vier getallen. We zoeken het grootste."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "grootste": 4
+          },
+          "wijs": {
+            "getallen": 0
+          },
+          "zeg": "Het vakje grootste onthoudt het grootste getal tot nu toe. Het begint met het eerste element: 4."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "getal": 4
+          },
+          "wijs": {
+            "getallen": 0
+          },
+          "zeg": "getal is 4. Groter dan wat ik heb? 4 is niet groter dan 4. Ik verander niets."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "getal": 9,
+            "grootste": 9
+          },
+          "wijs": {
+            "getallen": 1
+          },
+          "zeg": "getal is 9. Groter dan 4? Ja. Het oude getal wordt overschreven: grootste wordt 9."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "getal": 2
+          },
+          "wijs": {
+            "getallen": 2
+          },
+          "zeg": "getal is 2. Groter dan 9? Nee. Ik verander niets."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "getal": 12,
+            "grootste": 12
+          },
+          "wijs": {
+            "getallen": 3
+          },
+          "zeg": "getal is 12. Groter dan 9? Ja. grootste wordt 12."
+        },
+        {
+          "regel": 6,
+          "uit": "12",
+          "zeg": "De elementen zijn op. In grootste staat het grootste getal: 12."
+        }
+      ]
+    }
   },
   {
     "component": "LijstSpoor",
     "dia": 13,
-    "slug": "verandert-de-lus-de-lijst",
-    "titel": "Verandert deze lus de lijst?",
-    "intro": "Dit programma probeert elk getal in de lijst 1 hoger te maken met een `for`-lus. Klik op **Volgende** en kijk goed naar de lijst en naar het vakje `getal`.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst wat `print(rij)` laat zien. Klopt het?", "antwoord": "`[7, 4]`. De lijst is niet veranderd, ook al hebben we de getallen 'hoger gemaakt'." },
-      { "vraag": "Wat zit er in `getal` en wat is er met de lijst gebeurd na regel 3?", "antwoord": "`getal` is 8 (bij het eerste element), maar de lijst heeft nog steeds 7. `getal` is een kopie van het element, niet het vakje in de lijst zelf." },
-      { "vraag": "Wat gebeurt er met die 8 als de lus naar het volgende element gaat?", "antwoord": "Hij is weg: `getal` krijgt de volgende waarde, 4." }
+    "slug": "lusvariabele-is-een-kopie",
+    "titel": "De lusvariabele is een kopie",
+    "intro": "In `for getal in rij` is `getal` een eigen vakje waar Python bij elke ronde een kopie van het element in zet. Verander je `getal`, dan verandert de lijst niet. Dit programma probeert elk getal in de lijst 1 hoger te maken. Voorspel eerst wat `print(rij)` laat zien en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Kopie",
+        "uitleg": "Een tweede exemplaar van een waarde. Als je de kopie verandert, blijft het origineel zoals het was."
+      }
     ],
-    "kern": "De variabele in een `for`-lus is een kopie van het element. Als je de variabele verandert, verandert de lijst niet."
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst wat `print(rij)` laat zien. Klopt het?",
+        "antwoord": "`[7, 4]`. De lijst is niet veranderd, ook al maakten we de getallen 'hoger'."
+      },
+      {
+        "vraag": "Wat zit er na regel 3 in `getal`, en wat staat er in de lijst?",
+        "antwoord": "`getal` is 8 (bij het eerste element), maar de lijst heeft nog steeds 7. `getal` is een kopie van het element, niet het vakje in de lijst zelf."
+      },
+      {
+        "vraag": "Wat gebeurt er met die 8 als de lus naar het volgende element gaat?",
+        "antwoord": "Hij is weg: `getal` krijgt de volgende waarde, 4."
+      }
+    ],
+    "kern": "De variabele in een `for`-lus is een kopie van het element. Als je die variabele verandert, verandert de lijst niet."
   },
   {
     "component": "LijstSpoor",
     "dia": 14,
-    "slug": "de-lijst-veranderen-via-de-index",
-    "titel": "Wil je de lijst veranderen? Loop over de indexen",
-    "intro": "Dezelfde lijst, maar nu loopt de lus over de indexen met `range(len(rij))`. Klik op **Volgende** en kijk wat er nu met de lijst gebeurt.",
-    "opdrachten": [
-      { "vraag": "Welke waarden krijgt `i`, en wat is dat: een element of een index?", "antwoord": "0 en 1. Het zijn indexen, geen elementen. De lijst heeft twee vakjes, dus `range(len(rij))` geeft 0 en 1." },
-      { "vraag": "Wat laat `print(rij)` nu zien, en waarom verandert de lijst nu wel?", "antwoord": "`[8, 5]`. Met `rij[i] = ...` zet je een nieuwe waarde in het vakje van de lijst zelf, en niet in een kopie." },
-      { "vraag": "Wanneer gebruik je dus welke vorm?", "antwoord": "`for element in lijst` als je alleen wilt kijken (tellen, zoeken). `for i in range(len(lijst))` als je de lijst wilt veranderen." }
+    "slug": "een-lijst-veranderen-met-de-index",
+    "titel": "Een lijst veranderen met de index",
+    "intro": "Wil je de elementen van een lijst echt veranderen, dan moet je bij het vakje in de lijst zelf zijn. Dat lukt met de index: `rij[0]` is het eerste vakje. Met `range(len(rij))` loopt de lus over alle indexen van de lijst. Klik op **Volgende** en kijk wat er nu met de lijst gebeurt.",
+    "begrippen": [
+      {
+        "term": "len en range",
+        "uitleg": "`len(rij)` is het aantal elementen van de lijst. `range(2)` levert de getallen 0 en 1. `range(len(rij))` levert dus precies de indexen van de lijst."
+      }
     ],
-    "kern": "Wil je de elementen van een lijst veranderen, loop dan over de indexen en zet de nieuwe waarde in `lijst[i]`."
+    "opdrachten": [
+      {
+        "vraag": "Welke waarden krijgt `i`, en wat is dat: een element of een index?",
+        "antwoord": "0 en 1. Het zijn indexen, geen elementen. De lijst heeft twee vakjes, dus `range(len(rij))` geeft 0 en 1."
+      },
+      {
+        "vraag": "Wat laat `print(rij)` nu zien, en waarom verandert de lijst nu wel?",
+        "antwoord": "`[8, 5]`. Met `rij[i] = ...` zet je een nieuwe waarde in het vakje van de lijst zelf, niet in een kopie."
+      },
+      {
+        "vraag": "Wanneer gebruik je welke vorm?",
+        "antwoord": "`for element in lijst` als je alleen wilt kijken (tellen, zoeken). `for i in range(len(lijst))` als je de lijst wilt veranderen."
+      }
+    ],
+    "kern": "Wil je de elementen van een lijst veranderen, loop dan over de indexen en zet de nieuwe waarde in `lijst[i]`.",
+    "props": {
+      "stappen": [
+        {
+          "regel": 1,
+          "rijen": {
+            "rij": [
+              7,
+              4
+            ]
+          },
+          "zeg": "Een lijst met twee elementen. De lengte is 2, dus range levert 0 en 1: precies de indexen."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "i": 0
+          },
+          "wijs": {
+            "rij": 0
+          },
+          "zeg": "i wordt 0. Dat is geen element, dat is een index."
+        },
+        {
+          "regel": 3,
+          "rijen": {
+            "rij": [
+              8,
+              4
+            ]
+          },
+          "zeg": "Eerst rechts: in vakje 0 zit 7, plus 1 is 8. Dan links: de 8 gaat in vakje 0 van de lijst."
+        },
+        {
+          "regel": 3,
+          "vars": {
+            "i": 1
+          },
+          "rijen": {
+            "rij": [
+              8,
+              5
+            ]
+          },
+          "zeg": "i wordt 1, en vakje 1 van de lijst wordt 5."
+        },
+        {
+          "regel": 4,
+          "uit": "[8, 5]",
+          "zeg": "Nu is de lijst zelf veranderd."
+        }
+      ]
+    }
   }
 ]

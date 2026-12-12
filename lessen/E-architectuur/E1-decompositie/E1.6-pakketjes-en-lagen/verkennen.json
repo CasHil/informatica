@@ -1,9 +1,9 @@
 [
   {
     "component": "Pakketje",
-    "slug": "wat-zet-de-buitenkant-erop",
-    "titel": "Wat staat er op de buitenkant van een pakketje?",
-    "intro": "Sam stuurt Yara een bericht. Dat gaat niet in één keer, maar in stukjes: pakketjes. Eén zo'n pakketje zie je als kaart. Elke klik op **Volgende** voegt één regel toe. Vraag je bij elke regel af: waarom is dit nodig?",
+    "slug": "het-pakketje-en-zijn-buitenkant",
+    "titel": "Het pakketje en zijn buitenkant",
+    "intro": "Een bericht dat over het internet gaat, wordt in kleine stukjes geknipt: **pakketjes**. Net als bij een pakketje van de post staat er op de buitenkant wat nodig is om het te bezorgen. Hier stuurt Sam een zin naar Yara, en je ziet één pakketje als kaart. Klik op **Volgende**: elke klik voegt één regel toe, eerst de inhoud en daarna de buitenkant. Onder de kaart staat waarom die regel nodig is.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst welke gegevens er op de buitenkant moeten staan, behalve de inhoud. Klik daarna door tot het einde.",
@@ -22,13 +22,19 @@
         "antwoord": "Ze legt de stukken op volgorde, ook als ze door elkaar aankomen, en ziet welk stuk ontbreekt."
       }
     ],
-    "kern": "Een pakketje heeft een inhoud en een buitenkant. Op de buitenkant staat voor wie het is, van wie het komt en welk stuk het is van het hele bericht."
+    "kern": "Een pakketje heeft een inhoud en een buitenkant. Op de buitenkant staat voor wie het is, van wie het komt en welk stuk het is van het hele bericht.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist. Grote berichten worden in veel pakketjes geknipt."
+      }
+    ]
   },
   {
     "component": "Verzending",
-    "slug": "vier-pakketjes-vier-wegen",
-    "titel": "Vier pakketjes, vier wegen",
-    "intro": "Sam (links) stuurt vier pakketjes naar Yara (rechts) via een netwerk van tussenstations (R). Elke stap met **Volgende** schuift elk pakketje één verbinding op. Onderaan zie je wat Yara ontvangt, in de volgorde van aankomst.",
+    "slug": "pakketjes-door-een-netwerk",
+    "titel": "Pakketjes door een netwerk",
+    "intro": "Een bericht gaat niet in één keer over het internet. Het wordt in genummerde **pakketjes** geknipt, en elk pakketje zoekt zelf een weg langs **routers**: apparaten die pakketjes doorsturen. Daardoor komen ze niet altijd in de goede volgorde aan, en soms raakt er een kwijt. Hier stuurt Sam vier pakketjes met een zin naar Yara. Klik op **Volgende**: elke klik schuift elk pakketje één verbinding op. Onderaan zie je wat Yara ontvangt, in de volgorde van aankomst.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: komen de pakketjes in de volgorde 1, 2, 3, 4 aan? Klik door tot stap 5.",
@@ -47,13 +53,35 @@
         "antwoord": "4, 2, 1 en als laatste 3. Dat is niet de volgorde van de zin, dus zij moet de stukken op nummer leggen."
       }
     ],
-    "kern": "Pakketjes kiezen elk hun eigen weg. Ze komen door elkaar aan, soms gaat er een verloren. Daarom moet de ontvanger de stukken kunnen ordenen en een ontbrekend stuk opnieuw kunnen vragen."
+    "kern": "Pakketjes kiezen elk hun eigen weg. Ze komen door elkaar aan, soms gaat er een verloren. Daarom moet de ontvanger de stukken kunnen ordenen en een ontbrekend stuk opnieuw kunnen vragen.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist. Grote berichten worden in veel pakketjes geknipt."
+      },
+      {
+        "term": "Router",
+        "uitleg": "Een apparaat onderweg dat pakketjes doorstuurt naar het volgende apparaat, dichter bij het doel. In het plaatje heten ze R."
+      }
+    ],
+    "onderschriften": [
+      "Sam (links) heeft vier pakketjes klaar, genummerd 1 tot en met 4. Daartussen liggen vijf routers (R). Yara (rechts) moet alle vier de stukken krijgen.",
+      "Elk pakketje schuift één verbinding op. Pakketje 1 en 2 gaan naar de onderste router, pakketje 3 en 4 naar de bovenste.",
+      "Pakketje 1, 2 en 3 komen alle drie bij de middelste router. Pakketje 4 neemt de kortste weg en zit al bij de rechterbovenrouter.",
+      "Pakketje 4 is als eerste bij Yara. Pakketje 3 is verdwenen bij de rechteronderrouter: het kruisje (x) betekent dat het kwijt is. Pakketje 2 en 1 zijn nog onderweg.",
+      "Pakketje 2 komt aan, na vier verbindingen. Pakketje 1 had een langere weg gekozen en is nog onderweg.",
+      "Pakketje 1 komt aan, als derde. Yara heeft nu stuk 4, 2 en 1. Stuk 3 mist nog.",
+      "Yara ziet dat nummer 3 ontbreekt en vraagt om dat stuk opnieuw. Sam stuurt een nieuw pakketje 3 (geel) vanaf het begin.",
+      "Het nieuwe pakketje 3 kiest nu een andere weg: via de onderste router.",
+      "Het nieuwe pakketje 3 komt langs de rechteronderrouter, waar het vorige verloren ging. Nu gaat het goed.",
+      "Pakketje 3 komt aan. Yara heeft alle vier de stukken, maar ze zijn in de volgorde 4, 2, 1, 3 binnengekomen."
+    ]
   },
   {
     "component": "Ontvangst",
-    "slug": "yara-zet-de-zin-weer-in-elkaar",
-    "titel": "Zo zet Yara de zin weer in elkaar",
-    "intro": "Er zijn drie van de vier stukken aangekomen, in de volgorde 4, 2, 1. Stuk 3 ontbreekt nog. Boven staat wat er is aangekomen, daaronder de vier plekken op nummer. Ga met **Volgende** door de stappen die Yara neemt.",
+    "slug": "een-bericht-weer-in-elkaar-zetten",
+    "titel": "Een bericht weer in elkaar zetten",
+    "intro": "Pakketjes komen niet in de goede volgorde aan, en soms mist er een. De ontvanger moet er dus weer één bericht van maken. Hier heeft Yara drie van de vier pakketjes met een zin binnengekregen, in de volgorde 4, 2, 1. Stuk 3 is er nog niet. Boven staat wat er is aangekomen, daaronder de vier plekken op nummer. Klik op **Volgende** en zie wat Yara doet.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat doet Yara als eerste met de stukken? Klik op **Volgende**.",
@@ -72,7 +100,25 @@
         "antwoord": "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta."
       }
     ],
-    "kern": "De ontvanger legt de stukken op nummer, ziet welk stuk ontbreekt en vraagt dat opnieuw. Pas als alles er is, leest hij het bericht."
+    "kern": "De ontvanger legt de stukken op nummer, ziet welk stuk ontbreekt en vraagt dat opnieuw. Pas als alles er is, leest hij het bericht.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist. Grote berichten worden in veel pakketjes geknipt."
+      },
+      {
+        "term": "Stuknummer",
+        "uitleg": "Het nummer op een pakketje dat zegt het hoeveelste stuk van het bericht het is. Zo kan de ontvanger de volgorde herstellen."
+      }
+    ],
+    "onderschriften": [
+      "Yara heeft drie pakketjes binnen, in de volgorde van aankomst: 4, 2, 1. Samen vormen ze nog geen goede zin. Wat doet ze?",
+      "Yara legt de stukken op nummer. Stuk 1 komt op plek 1, stuk 2 op plek 2 en stuk 4 op plek 4. Dat is de volgorde van de zin, niet de volgorde van aankomst.",
+      "Nu ziet ze welk nummer mist: plek 3 is leeg. Als ze nu las, ontbrak er een stuk midden in de zin.",
+      "Yara vraagt aan Sam om stuk 3 opnieuw te sturen.",
+      "Stuk 3 is aangekomen en gaat op plek 3. Nu staan alle vier de stukken op hun plek.",
+      "Pas nu leest Yara de zin: Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta."
+    ]
   },
   {
     "component": "LagenReis",

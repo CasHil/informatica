@@ -1,10 +1,31 @@
 [
   {
     "component": "VijverSpoor",
-    "slug": "de-vijver-jaar-voor-jaar",
-    "titel": "De vijver, jaar voor jaar",
+    "slug": "een-vijvermodel",
+    "titel": "Een vijvermodel",
+    "intro": "Een **model** is een nagebouwd stukje werkelijkheid waarmee je kunt rekenen en proberen, zonder het echt te doen. Hier is het model een vijver met 150 vissen. Elk jaar komt er 20% bij door jonge vissen, en er worden 40 vissen gevangen. Elke balk is het aantal vissen aan het eind van een jaar. Klik op **Volgende** om het volgende jaar uit te rekenen.",
+    "begrippen": [
+      {
+        "term": "Model",
+        "uitleg": "Een vereenvoudigde som of nabootsing van iets uit de echte wereld. Je laat weg wat niet nodig is voor je vraag."
+      },
+      {
+        "term": "Groei van 20%",
+        "uitleg": "Er komt een vijfde van het huidige aantal bij. Bij 150 vissen zijn dat er 30."
+      }
+    ],
+    "onderschriften": [
+      "Begin: 150 vissen. We rekenen elk jaar met dezelfde som: aantal nu, plus de groei, min de vangst.",
+      "Jaar 1: de groei is 20% van 150, dus 30 erbij. Er gaan er 40 af. Dat geeft 140 vissen.",
+      "Jaar 2: de groei is 20% van 140, dus 28. Dat geeft 140 + 28 − 40 = 128 vissen.",
+      "Jaar 3: de groei is 25,6 en de vangst blijft 40. Er blijven 113,6 vissen over.",
+      "Jaar 4: nog maar 22,7 groei tegen 40 vangst. Het aantal zakt naar 96,3.",
+      "Jaar 5: er zijn minder vissen, dus ook minder groei (19,3). Het aantal zakt naar 75,6.",
+      "Jaar 6: de groei is nog 15,1, de vangst nog steeds 40. Er blijven 50,7 vissen over.",
+      "Jaar 7: de groei is maar 10,1. Er blijven 20,8 vissen over.",
+      "Jaar 8: 20,8 + 4,2 − 40 geeft −15. Zoveel vissen zijn er niet, dus de vijver is leeg."
+    ],
     "stappenMax": 29,
-    "intro": "Een vijver begint met 150 vissen. Elk jaar groeit het aantal met 20% en worden er 40 gevangen. Elke balk is het aantal vissen. Boven de balken staat de som van het jaar dat net is gedaan. Ga met **Volgende** jaar voor jaar verder.",
     "instellingen": {
       "start": {
         "label": "Vissen aan het begin",
@@ -55,9 +76,19 @@
   {
     "component": "CodeSpoor",
     "dia": 10,
-    "slug": "de-vijver-in-python",
-    "titel": "De vijver in een programma",
-    "intro": "Links staat het Python-programma voor de vijver, rechts het geheugen met de getallen die erin staan en daaronder de uitvoer. Met **Volgende** voert de computer één stap uit. Bij elke stap staat er ook een zin die uitlegt wat er gebeurt.",
+    "slug": "een-model-in-python",
+    "titel": "Een model in Python",
+    "intro": "Een programma kan een model uitrekenen: je schrijft de som één keer op en laat de computer hem steeds herhalen. Links staat een Python-programma dat een vijver met 150 vissen volgt, jaar na jaar. Rechts staan de getallen die de computer onthoudt en daaronder wat het programma op het scherm zet. Klik op **Volgende**: de computer voert dan één stap uit, en een zin vertelt wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "Variabele",
+        "uitleg": "Een naam voor een vakje in het geheugen waar een getal in staat, zoals `vissen`. Het getal kan veranderen."
+      },
+      {
+        "term": "Lus (`while`)",
+        "uitleg": "Een stukje programma dat steeds opnieuw wordt uitgevoerd zolang een voorwaarde klopt."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Welke regel is de som van één jaar? Kijk wat er in het geheugen verandert als die regel draait.",
@@ -76,9 +107,15 @@
   },
   {
     "component": "VijverWatAls",
-    "slug": "hoeveel-vangst-houdt-de-vijver-vol",
-    "titel": "Hoeveel vangst houdt de vijver vol?",
-    "intro": "De lijn laat 20 jaar zien van het aantal vissen. Kies bij **Vangst per jaar** hoeveel er gevangen wordt en bij **Begin** met hoeveel vissen je start. De groei is steeds 20%.",
+    "slug": "evenwicht-in-een-model",
+    "titel": "Evenwicht in een model",
+    "intro": "In een vijver kan het aantal vissen gelijk blijven als de groei precies zo groot is als de vangst. Dat heet een **evenwicht**. De grafiek laat zien hoeveel vissen er de komende 20 jaar zijn. De groei is steeds 20% van het aantal. Kies met de knoppen de **vangst per jaar** en het aantal vissen waarmee je **begint**, en kijk hoe de lijn verandert.",
+    "begrippen": [
+      {
+        "term": "Evenwicht",
+        "uitleg": "Een toestand die zo blijft: het aantal vissen verandert niet meer omdat wat erbij komt precies gelijk is aan wat eraf gaat."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Begin met 150 vissen en kies vangst 40. Wanneer is de vijver leeg?",

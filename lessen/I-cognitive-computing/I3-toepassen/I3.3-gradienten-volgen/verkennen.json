@@ -1,9 +1,19 @@
 [
   {
     "component": "Mist",
-    "slug": "vind-de-laagste-fout-in-de-mist",
-    "titel": "Vind de laagste fout in de mist",
-    "intro": "De fout hangt af van één knop, a. Je ziet de kromme van de fout niet: het is mistig. Bij elke meting vul je een a in en krijg je de fout bij a en bij a + 0,01, en daaruit de helling. Zoek met zo weinig mogelijk metingen de a met de laagste fout. Met **Toon het landschap** haal je de mist weg.",
+    "slug": "zoeken-in-de-mist",
+    "titel": "Zoeken in de mist",
+    "intro": "Je zoekt de beste lijn cijfer = a · uren + 2,7 voor acht leerlingen. De fout zegt hoe slecht een lijn past en hangt af van één getal, a. De grafiek van de fout zie je niet: het is mistig. Bij elke meting vul je een a in en krijg je de fout bij a en bij a + 0,01, en daaruit de helling. Zoek met zo weinig mogelijk metingen de a met de laagste fout. Typ een a in het vak en klik op **Meet**. Met **Toon het landschap** haal je de mist weg.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Een getal dat zegt hoe slecht een lijn past bij acht punten (uren geoefend en het cijfer dat erbij hoort). Je telt de kwadraten van de afstanden tussen lijn en punten op. Hoe kleiner, hoe beter."
+      },
+      {
+        "term": "Helling",
+        "uitleg": "Hoeveel de fout verandert als a een beetje groter wordt. Is de helling negatief, dan daalt de fout als a groter wordt. Is hij positief, dan stijgt de fout."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Meet bij a = 0. Hoe groot is de fout, en wat zegt de helling over welke kant je op moet?",
@@ -26,9 +36,26 @@
   },
   {
     "component": "HellingMeten",
-    "slug": "de-helling-meet-je-met-twee-fouten",
-    "titel": "De helling meten met twee fouten",
-    "intro": "Je meet de helling door de fout twee keer uit te rekenen: bij a en een klein stukje verder, bij a + 0,01. Klik op **Volgende**: eerst de ene fout, dan de andere, dan het verschil, en dan de helling. Rechts zie je de driehoek die erbij hoort.",
+    "slug": "de-helling-meten",
+    "titel": "De helling meten",
+    "intro": "De helling van de fout vertelt welke kant je op moet om de fout kleiner te maken. Je meet hem door de fout twee keer uit te rekenen: bij a en een klein stukje verder, bij a + 0,01. Hier doe je dat voor de lijn cijfer = a · uren + 2,7 bij acht leerlingen. Klik op **Volgende**: eerst de ene fout, dan de andere, dan het verschil, en dan de helling. Rechts zie je de driehoek die erbij hoort.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Een getal dat zegt hoe slecht een lijn past bij acht punten (uren geoefend en het cijfer dat erbij hoort). Je telt de kwadraten van de afstanden tussen lijn en punten op. Hoe kleiner, hoe beter."
+      },
+      {
+        "term": "Helling",
+        "uitleg": "Hoeveel de fout verandert als a een beetje groter wordt. Is de helling negatief, dan daalt de fout als a groter wordt. Is hij positief, dan stijgt de fout."
+      }
+    ],
+    "onderschriften": [
+      "We willen weten hoe steil de fout bij a = 0 verandert. Daarvoor meten we de fout twee keer: bij a = 0 en een klein stukje verder.",
+      "De fout bij a = 0 is 103,52. Dat is het eerste punt.",
+      "Een stapje verder: de fout bij a = 0,01 is 100,66. Dat is het tweede punt, 0,01 naar rechts.",
+      "Het verschil: 100,66 − 103,52 = −2,86. De fout daalt met 2,86 bij een stapje van 0,01.",
+      "Het verschil heeft alleen betekenis per stapje. Deel het door 0,01: −2,86 : 0,01 = −286. Dat is de helling: zo veel zou de fout dalen als a met 1 groter wordt en de helling gelijk bleef."
+    ],
     "opdrachten": [
       {
         "vraag": "De fout bij a = 0 is 103,52 en bij a = 0,01 is 100,66. Wat is het verschil?",
@@ -48,9 +75,30 @@
   {
     "component": "AfdalenSpoor",
     "dia": 8,
-    "slug": "dalen-stap-voor-stap",
-    "titel": "Dalen: elke stap gaat tegen de helling in",
-    "intro": "De bol staat op de kromme van de fout bij a = 0. Bij elke stap meet je de helling, bereken je een stap tegen de helling in en stel je a bij. Rechts staat de berekening. Klik op **Volgende** en kijk wat er met a en met de fout gebeurt. Met de instellingen kun je een andere stapgrootte en een ander beginpunt proberen.",
+    "slug": "stap-voor-stap-dalen",
+    "titel": "Stap voor stap dalen",
+    "intro": "Om de laagste fout te vinden, meet je steeds de helling en zet je een stap tegen de helling in. Zo daal je als een bol in een dal. Hier is de fout van de lijn cijfer = a · uren + 2,7 voor acht leerlingen: de bol staat op de kromme van de fout bij a = 0. Bij elke stap meet je de helling, bereken je de stap (min de stapgrootte maal de helling) en stel je a bij. Rechts staat de berekening. Klik op **Volgende** en kijk wat er met a en met de fout gebeurt.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Een getal dat zegt hoe slecht een lijn past bij acht punten (uren geoefend en het cijfer dat erbij hoort). Je telt de kwadraten van de afstanden tussen lijn en punten op. Hoe kleiner, hoe beter."
+      },
+      {
+        "term": "Helling",
+        "uitleg": "Hoeveel de fout verandert als a een beetje groter wordt. Is de helling negatief, dan daalt de fout als a groter wordt. Is hij positief, dan stijgt de fout."
+      },
+      {
+        "term": "Stapgrootte",
+        "uitleg": "Een getal dat bepaalt hoe groot elke stap is. De stap is min de stapgrootte maal de helling: een steile helling geeft een grote stap."
+      }
+    ],
+    "onderschriften": [
+      "De bol staat op a = 0, waar de fout 103,52 is. Hoe ver moet a op en welke kant op?",
+      "Stap 1: de helling is −286. De stap is −0,002 · −286 = +0,572, dus a wordt 0,57. De fout daalt van 103,52 naar 5,87.",
+      "Stap 2: de helling is −53, veel vlakker. De stap is +0,106 en a wordt 0,68. De fout is nu 2,28.",
+      "Stap 3: de helling is −8, de stap maar +0,016. a wordt 0,70 en de fout 2,16.",
+      "Stap 4: de helling is 0, dus de stap is 0 en a blijft 0,70. De bol ligt op de bodem van het dal. Verder klikken verandert niets meer."
+    ],
     "stappenMax": 8,
     "instellingen": {
       "stapgroottes": {
@@ -89,14 +137,39 @@
   {
     "component": "AfdalenSpoor",
     "dia": 12,
-    "slug": "welke-stapgrootte-komt-het-snelst-beneden",
-    "titel": "Welke stapgrootte komt het snelst beneden?",
-    "intro": "Hier zie je drie keer hetzelfde dal, met drie verschillende stapgroottes. Alle drie beginnen bij a = 0. Klik op **Volgende** en kijk welke bol het best naar beneden komt. Bij de ene is de stap te klein, bij de andere te groot.",
+    "slug": "de-stapgrootte-kiezen",
+    "titel": "De stapgrootte kiezen",
+    "intro": "Bij het dalen bepaalt de stapgrootte hoe ver je per stap gaat. Is hij te klein, dan duurt het eindeloos. Is hij te groot, dan spring je over het dal heen. Hier zie je drie keer hetzelfde dal (de fout van een lijn bij acht leerlingen) met drie stapgroottes: 0,0005, 0,002 en 0,006. Alle drie bollen beginnen bij a = 0. Klik op **Volgende** en kijk welke bol het best naar beneden komt.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Een getal dat zegt hoe slecht een lijn past bij acht punten (uren geoefend en het cijfer dat erbij hoort). Je telt de kwadraten van de afstanden tussen lijn en punten op. Hoe kleiner, hoe beter."
+      },
+      {
+        "term": "Helling",
+        "uitleg": "Hoeveel de fout verandert als a een beetje groter wordt. Is de helling negatief, dan daalt de fout als a groter wordt. Is hij positief, dan stijgt de fout."
+      },
+      {
+        "term": "Stapgrootte",
+        "uitleg": "Een getal dat bepaalt hoe groot elke stap is. De stap is min de stapgrootte maal de helling."
+      }
+    ],
+    "onderschriften": [
+      "Drie bollen op a = 0, de fout is 103,52. Links stapgrootte 0,0005, midden 0,002, rechts 0,006. Het dal ligt bij a = 0,70.",
+      "Stap 1: links a = 0,14 (fout 67,25), midden a = 0,57 (fout 5,87), rechts springt naar a = 1,72 (fout 212,36). Rechts is al voorbij het dal.",
+      "Stap 2: links a = 0,25, midden a = 0,68 (fout 2,28), rechts springt terug naar a = −0,78, links buiten het beeld, met fout 451,96. De fout rechts is groter dan bij de start.",
+      "Stap 3: links a = 0,34, midden a = 0,70 (fout 2,16, de bodem), rechts naar a = 2,84, nu rechts buiten het beeld, met fout 932,12.",
+      "Stap 4: links a = 0,41, midden blijft op 0,70, rechts springt naar a = −2,4 (buiten beeld). De fout rechts groeit steeds.",
+      "Stap 5: links a = 0,47, midden 0,70, rechts springt naar a = 5,19. De bol rechts springt elke stap verder weg.",
+      "Stap 6: links a = 0,52 (fout 9,13), midden 0,70, rechts naar a = −5,8.",
+      "Stap 7: links a = 0,56 (fout 6,44), midden 0,70, rechts naar a = 10,11.",
+      "Stap 8: links a = 0,59 met fout 4,85, nog niet beneden. Midden staat al sinds stap 3 op de bodem (0,70, fout 2,16). Rechts is bij a = −12,92 en de fout is enorm."
+    ],
     "stappenMax": 8,
     "instellingen": {
       "stapgroottes": {
         "label": "Stapgroottes",
-        "uitleg": "Een tot drie getallen tussen 0,0001 en 0,01, gescheiden door komma's.",
+        "uitleg": "Een tot drie getallen tussen 0,0001 en 0,01, gescheiden door komma’s.",
         "max": 3
       }
     },
@@ -122,18 +195,28 @@
   },
   {
     "component": "Dal3D",
-    "slug": "het-foutlandschap-in-3d",
+    "slug": "dalen-met-twee-knoppen",
+    "titel": "Dalen met twee knoppen",
+    "intro": "Een lijn heeft twee knoppen, a en b: **cijfer = a · uren + b**. Elke plek op de grond is een keuze voor a en b, en de hoogte is de fout van die lijn voor acht leerlingen. Zo is de fout een landschap, en zoek je het laagste punt. Rechts zie je de lijn die bij de bol hoort, met rode stippellijntjes als afstand tot elke leerling. Ga met **Volgende** door het verhaal. Daarna klik je zelf op het landschap om de bol neer te zetten, kies je een stapgrootte en klik je op **Laat rollen**.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Een getal dat zegt hoe slecht een lijn past bij acht punten (uren geoefend en het cijfer dat erbij hoort). Je telt de kwadraten van de afstanden tussen lijn en punten op. Hoe kleiner, hoe beter."
+      },
+      {
+        "term": "Stapgrootte",
+        "uitleg": "Een getal dat bepaalt hoe groot elke stap van de bol is. De bol meet de helling in de richting van a en van b en zet een stap omlaag."
+      }
+    ],
     "stappen": 3,
-    "titel": "Het foutlandschap in 3D: dalen met twee knoppen",
-    "intro": "De lijn **cijfer = a · uren + b** heeft twee knoppen. Elke plek op de grond is een keuze voor a en b; de hoogte is de fout van die lijn voor de acht leerlingen. Rechts zie je de lijn die bij de bol hoort, met de rode stippellijntjes als afstand tot elke leerling. Ga met **Volgende** door het verhaal. Daarna klik je zelf op het landschap om de bol neer te zetten, kies je een stapgrootte en klik je op **Laat rollen**.",
     "opdrachten": [
       {
-        "vraag": "Bij stap 0 staat de bol op a = 0 en b = 2,7. Welke fout zie je, en waar ken je dat getal van?",
-        "antwoord": "103,52. Dat is de fout bij a = 0 uit de les: de vlakke lijn op hoogte 2,7."
+        "vraag": "Bij stap 0 staat de bol op a = 0 en b = 2,7. Welke fout zie je, en waar komt dat getal vandaan?",
+        "antwoord": "103,52. Dat is de fout van de vlakke lijn op hoogte 2,7: bij a = 0 voorspelt de lijn voor alle leerlingen het cijfer 2,7."
       },
       {
         "vraag": "Bij stap 1 rolt de bol langs de gele kromme. Waarom verandert b daar niet?",
-        "antwoord": "Omdat b vast staat op 2,7. De gele kromme is een snee door het landschap: precies de foutkromme uit de les. De bol komt uit op a ≈ 0,70 met fout ≈ 2,16."
+        "antwoord": "Omdat b vast staat op 2,7. De gele kromme is een snee door het landschap: de fout als alleen a verandert. De bol komt uit op a ≈ 0,70 met fout ≈ 2,16."
       },
       {
         "vraag": "Kijk bij stap 2 naar het spoor. De bol gaat eerst snel en daarna heel langzaam. Waarom?",

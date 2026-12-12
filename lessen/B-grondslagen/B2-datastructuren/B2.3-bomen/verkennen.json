@@ -2,100 +2,253 @@
   {
     "component": "ZoekBoom",
     "dia": 4,
-    "slug": "de-kaart-van-binair-zoeken",
-    "titel": "De kaart van binair zoeken als boom",
-    "intro": "Onder de gesorteerde rij `3 7 11 14 19 23 28` ligt een kaart van binair zoeken. Elke klik laat één niveau van de boom zien: bovenaan het getal waar je begint, daaronder de twee getallen waar je daarna kijkt. Daarna zoek je een getal en licht het pad op dat je volgt. Ga met **Volgende** door de stappen.",
     "stappenMax": 5,
+    "slug": "binair-zoeken-als-boom",
+    "titel": "Binair zoeken als boom",
+    "begrippen": [
+      {
+        "term": "Gesorteerd",
+        "uitleg": "Op volgorde, van klein naar groot. Alleen dan kun je binair zoeken."
+      },
+      {
+        "term": "Stap",
+        "uitleg": "Eén getal bekijken en vergelijken met het getal dat je zoekt."
+      }
+    ],
+    "intro": "Bij **binair zoeken** zoek je een getal in een lijst die op volgorde staat, hier `3 7 11 14 19 23 28`. Je kijkt steeds naar het middelste getal: is het getal dat je zoekt kleiner, dan zoek je verder in de linkerhelft, is het groter, dan in de rechterhelft. Als je alle plekken tekent waar je kunt kijken, krijg je een **boom**. Elke klik op **Volgende** laat één laag van die boom zien. Daarna zoek je een getal en lichten de getallen op die je bekijkt.",
     "instellingen": {
-      "zoek": { "label": "Wat je zoekt", "uitleg": "Een of twee getallen, gescheiden door komma's. Kies er een uit de boom, of een dat er niet in zit.", "max": 2 }
+      "zoek": {
+        "label": "Wat je zoekt",
+        "uitleg": "Een of twee getallen, gescheiden door komma's. Kies er een uit de boom, of een dat er niet in zit.",
+        "max": 2
+      }
     },
     "opdrachten": [
-      { "vraag": "Kijk naar de drie niveaus. Welk getal staat bovenaan, en hoe hangt dat samen met de rij?", "antwoord": "14. Dat is het middelste getal van de rij: bij binair zoeken kijk je eerst naar het midden." },
-      { "vraag": "Zoek 19. Welke getallen bekijk je, en in welke volgorde?", "antwoord": "14, 23 en 19: drie stappen. 19 is groter dan 14, dus je gaat rechts naar 23, en 19 is kleiner dan 23, dus je gaat links." },
-      { "vraag": "Zoek 3 (links onderaan). Hoeveel stappen kost het, en vergeleken met 19?", "antwoord": "Ook 3 stappen: 14, 7 en 3. Elk getal in deze boom staat op niveau 0, 1 of 2, dus je bent er altijd in hoogstens 3 stappen." },
-      { "vraag": "Zoek 20, een getal dat er niet in zit. Wat gebeurt er?", "antwoord": "Je loopt 14, 23, 19, en dan is er rechts van 19 niets meer. Na 3 stappen weet je dat 20 er niet in zit." }
+      {
+        "vraag": "Kijk naar de drie niveaus. Welk getal staat bovenaan, en hoe hangt dat samen met de rij?",
+        "antwoord": "14. Dat is het middelste getal van de rij: bij binair zoeken kijk je eerst naar het midden."
+      },
+      {
+        "vraag": "Zoek 19. Welke getallen bekijk je, en in welke volgorde?",
+        "antwoord": "14, 23 en 19: drie stappen. 19 is groter dan 14, dus je gaat rechts naar 23, en 19 is kleiner dan 23, dus je gaat links."
+      },
+      {
+        "vraag": "Zoek 3 (links onderaan). Hoeveel stappen kost het, en vergeleken met 19?",
+        "antwoord": "Ook 3 stappen: 14, 7 en 3. Elk getal in deze boom staat op niveau 0, 1 of 2, dus je bent er altijd in hoogstens 3 stappen."
+      },
+      {
+        "vraag": "Zoek 20, een getal dat er niet in zit. Wat gebeurt er?",
+        "antwoord": "Je loopt 14, 23, 19, en dan is er rechts van 19 niets meer. Na 3 stappen weet je dat 20 er niet in zit."
+      }
     ],
     "kern": "De boom laat zien welke getallen je bij binair zoeken kunt tegenkomen. Bij elke knoop ga je naar links of rechts, en daarmee valt de helft af."
   },
   {
     "component": "ZoekBoom",
     "dia": 7,
-    "slug": "wortel-kinderen-en-bladeren",
-    "titel": "Een boom heeft een wortel, kinderen en bladeren",
-    "intro": "Dit is een boom met zeven knopen. Bij elke klik licht een deel van de boom op met een uitleg erbij. Ga met **Volgende** door de stappen en leer de namen van de onderdelen.",
+    "slug": "delen-van-een-boom",
+    "titel": "Delen van een boom",
+    "begrippen": [
+      {
+        "term": "Knoop",
+        "uitleg": "Een blokje in de boom dat één waarde bewaart, hier een getal."
+      },
+      {
+        "term": "Kant",
+        "uitleg": "De lijn tussen een knoop en een knoop eronder."
+      }
+    ],
+    "intro": "Een **boom** is een manier om gegevens te ordenen: je begint bovenaan bij één knoop en vanaf elke knoop lopen lijnen naar knopen eronder. Deze boom heeft zeven knopen met getallen. Elke klik op **Volgende** markeert een deel van de boom met zijn naam, zodat je de vakwoorden leert: wortel, kind en blad.",
     "opdrachten": [
-      { "vraag": "Welke knoop is de wortel, en wat is er bijzonder aan?", "antwoord": "14, de bovenste knoop. Hier begin je altijd." },
-      { "vraag": "Welke knopen zijn de kinderen van 14? En wie zijn de kinderen van 7?", "antwoord": "De kinderen van 14 zijn 7 en 23. De kinderen van 7 zijn 3 en 11. Een kind staat direct onder een knoop, met een kant ertussen." },
-      { "vraag": "Hoeveel bladeren heeft deze boom, en waar herken je ze aan?", "antwoord": "4: 3, 11, 19 en 28. Een blad heeft geen kinderen." },
-      { "vraag": "Is 7 een blad? En 23?", "antwoord": "Nee, allebei niet: 7 heeft de kinderen 3 en 11, en 23 heeft de kinderen 19 en 28." }
+      {
+        "vraag": "Welke knoop is de wortel, en wat is er bijzonder aan?",
+        "antwoord": "14, de bovenste knoop. Hier begin je altijd."
+      },
+      {
+        "vraag": "Welke knopen zijn de kinderen van 14? En wie zijn de kinderen van 7?",
+        "antwoord": "De kinderen van 14 zijn 7 en 23. De kinderen van 7 zijn 3 en 11. Een kind staat direct onder een knoop, met een kant ertussen."
+      },
+      {
+        "vraag": "Hoeveel bladeren heeft deze boom, en waar herken je ze aan?",
+        "antwoord": "4: 3, 11, 19 en 28. Een blad heeft geen kinderen."
+      },
+      {
+        "vraag": "Is 7 een blad? En 23?",
+        "antwoord": "Nee, allebei niet: 7 heeft de kinderen 3 en 11, en 23 heeft de kinderen 19 en 28."
+      }
     ],
     "kern": "Een boom begint bij één knoop, de wortel. Elke knoop kan kinderen hebben, en een knoop zonder kinderen heet een blad."
   },
   {
     "component": "ZoekBoom",
     "dia": 9,
-    "slug": "links-of-rechts-in-de-zoekboom",
-    "titel": "Bij elke knoop ga je links of rechts",
-    "intro": "In deze boom staan kleinere getallen links en grotere rechts. Je zoekt een getal: bij elke knoop vergelijk je en ga je naar links of rechts. Het pad dat je volgt licht op, en onder de boom staat het aantal stappen. Ga met **Volgende** door de zoekopdrachten.",
     "stappenMax": 3,
+    "slug": "zoeken-in-een-zoekboom",
+    "titel": "Zoeken in een zoekboom",
+    "begrippen": [
+      {
+        "term": "Knoop",
+        "uitleg": "Een blokje in de boom dat één getal bewaart."
+      },
+      {
+        "term": "Stap",
+        "uitleg": "Eén knoop bekijken en vergelijken met het getal dat je zoekt."
+      }
+    ],
+    "intro": "In een **zoekboom** staan getallen die kleiner zijn dan een knoop links daarvan, en grotere getallen rechts. Dat maakt zoeken snel: bij elke knoop vergelijk je en kies je links of rechts, en de andere helft valt meteen af. Je ziet een zoekboom met zeven getallen. Ga met **Volgende** door de zoekopdrachten: het pad dat je loopt licht op en onder de boom staat het aantal stappen.",
     "instellingen": {
-      "zoek": { "label": "Wat je zoekt", "uitleg": "Een tot drie getallen, gescheiden door komma's.", "max": 3 }
+      "zoek": {
+        "label": "Wat je zoekt",
+        "uitleg": "Een tot drie getallen, gescheiden door komma's.",
+        "max": 3
+      }
     },
     "opdrachten": [
-      { "vraag": "Zoek 19. Welk pad volg je en hoeveel stappen kost het?", "antwoord": "14, 23, 19: drie stappen. 19 > 14 dus rechts, 19 < 23 dus links, en dan heb je 19." },
-      { "vraag": "Zoek 20. Waar stop je, en waarom?", "antwoord": "Bij 19: 20 is groter, dus je gaat rechts, maar 19 heeft geen rechterkind. Dan weet je dat 20 er niet in zit, na 3 stappen." },
-      { "vraag": "Zoek eerst 14 en daarna 28. Hoeveel stappen kosten ze?", "antwoord": "14 kost 1 stap, want je staat al in de wortel. 28 kost 3 stappen: 14, 23, 28." },
-      { "vraag": "Wat is het ergste geval in deze boom?", "antwoord": "3 stappen: je loopt nooit langer dan van de wortel tot een blad." }
+      {
+        "vraag": "Zoek 19. Welk pad volg je en hoeveel stappen kost het?",
+        "antwoord": "14, 23, 19: drie stappen. 19 > 14 dus rechts, 19 < 23 dus links, en dan heb je 19."
+      },
+      {
+        "vraag": "Zoek 20. Waar stop je, en waarom?",
+        "antwoord": "Bij 19: 20 is groter, dus je gaat rechts, maar 19 heeft geen rechterkind. Dan weet je dat 20 er niet in zit, na 3 stappen."
+      },
+      {
+        "vraag": "Zoek eerst 14 en daarna 28. Hoeveel stappen kosten ze?",
+        "antwoord": "14 kost 1 stap, want je staat al in de wortel. 28 kost 3 stappen: 14, 23, 28."
+      },
+      {
+        "vraag": "Wat is het ergste geval in deze boom?",
+        "antwoord": "3 stappen: je loopt nooit langer dan van de wortel tot een blad."
+      }
     ],
     "kern": "In een zoekboom staat links wat kleiner is en rechts wat groter is. Zoeken is bij elke knoop kiezen: links of rechts, tot je het getal vindt of er niets meer is."
   },
   {
     "component": "ZoekBoom",
     "dia": 12,
-    "slug": "invoegen-in-een-zoekboom",
-    "titel": "Invoegen is zoeken tot je een leeg plekje vindt",
-    "intro": "Je bouwt een boom op door getallen een voor een in te voegen. Elk nieuw getal begint bij de wortel en zoekt zijn plek, net als bij zoeken: links als hij kleiner is, rechts als hij groter is. Waar niets meer staat, komt de nieuwe knoop. Onder de boom staan de stappen van deze keer en samen. Ga met **Volgende** door de stappen.",
     "stappenMax": 12,
+    "slug": "invoegen-in-een-zoekboom",
+    "titel": "Invoegen in een zoekboom",
+    "begrippen": [
+      {
+        "term": "Wortel",
+        "uitleg": "De bovenste knoop van een boom. Daar begin je altijd."
+      }
+    ],
+    "intro": "Een **zoekboom** bouw je op door getallen een voor een in te voegen. Elk nieuw getal begint bij de wortel, de bovenste knoop, en loopt naar links als hij kleiner is dan de knoop en naar rechts als hij groter is. Waar niets meer staat, komt de nieuwe knoop. Elke klik op **Volgende** voegt een getal in. Het pad dat het getal loopt licht op, en onder de boom staat het aantal stappen: een knoop bekijken of maken is één stap.",
     "instellingen": {
-      "waarden": { "label": "De getallen, in deze volgorde", "uitleg": "Elk getal hoogstens één keer, gescheiden door komma's (hoogstens 12).", "max": 12 }
+      "waarden": {
+        "label": "De getallen, in deze volgorde",
+        "uitleg": "Elk getal hoogstens één keer, gescheiden door komma's (hoogstens 12).",
+        "max": 12
+      }
     },
     "opdrachten": [
-      { "vraag": "Loop het voorbeeld door. Hoeveel stappen kost het invoegen van 3, en waarom meer dan van 7?", "antwoord": "3 stappen: 14 en 7 bekijken, dan een nieuwe knoop maken. 7 kost er maar 2, want hij staat direct onder de wortel." },
-      { "vraag": "Hoeveel stappen kost het invoegen van alle zeven getallen samen?", "antwoord": "17: 1 + 2 + 2 + 3 + 3 + 3 + 3." },
-      { "vraag": "Voeg een achtste getal toe, 15: zet de getallen op 14, 7, 23, 3, 11, 19, 28, 15. Waar komt 15 en hoeveel stappen kost het?", "antwoord": "Links van 19, na het pad 14, 23, 19. Dat is 3 knopen bekijken plus 1 nieuwe knoop maken: 4 stappen." },
-      { "vraag": "Zet de getallen in een andere volgorde, bijvoorbeeld 3, 7, 11, 14, 19, 23, 28. Wat gebeurt er met de boom?", "antwoord": "De boom wordt een lange rij naar rechts. Dezelfde getallen, een andere volgorde, en een heel andere boom. Op de volgende pagina zie je wat dat kost." }
+      {
+        "vraag": "Loop het voorbeeld door. Hoeveel stappen kost het invoegen van 3, en waarom meer dan van 7?",
+        "antwoord": "3 stappen: 14 en 7 bekijken, dan een nieuwe knoop maken. 7 kost er maar 2, want hij staat direct onder de wortel."
+      },
+      {
+        "vraag": "Hoeveel stappen kost het invoegen van alle zeven getallen samen?",
+        "antwoord": "17: 1 + 2 + 2 + 3 + 3 + 3 + 3."
+      },
+      {
+        "vraag": "Voeg een achtste getal toe, 15: zet de getallen op 14, 7, 23, 3, 11, 19, 28, 15. Waar komt 15 en hoeveel stappen kost het?",
+        "antwoord": "Links van 19, na het pad 14, 23, 19. Dat is 3 knopen bekijken plus 1 nieuwe knoop maken: 4 stappen."
+      },
+      {
+        "vraag": "Zet de getallen in een andere volgorde, bijvoorbeeld 3, 7, 11, 14, 19, 23, 28. Wat gebeurt er met de boom?",
+        "antwoord": "De boom wordt een lange rij naar rechts. Dezelfde getallen, een andere volgorde, en een heel andere boom: lang en scheef in plaats van breed en kort."
+      }
     ],
     "kern": "Invoegen in een zoekboom is zoeken tot je een leeg plekje vindt. Daar maak je een nieuwe knoop. Er hoeft niets op te schuiven."
   },
   {
     "component": "ZoekBoom",
     "dia": 14,
-    "slug": "op-volgorde-invoegen-een-scheve-boom",
-    "titel": "Op volgorde invoegen: wat voor boom krijg je?",
-    "intro": "Nu voeg je dezelfde getallen in, maar al op volgorde: van klein naar groot. Elk nieuw getal is groter dan alles wat er al staat. Ga met **Volgende** door de stappen en kijk wat er met de boom gebeurt.",
     "stappenMax": 14,
+    "slug": "scheve-zoekboom",
+    "titel": "Een scheve zoekboom",
+    "begrippen": [
+      {
+        "term": "Zoekboom",
+        "uitleg": "Een boom waarin kleinere getallen links van een knoop staan en grotere rechts. Je voegt een getal in door vanaf de bovenste knoop te vergelijken en links of rechts te gaan."
+      }
+    ],
+    "intro": "Bij een **zoekboom** maakt het uit in welke volgorde je getallen invoegt. Hier komen dezelfde zeven getallen binnen, maar al van klein naar groot. Elk nieuw getal is dan groter dan alles wat er staat, en gaat dus steeds naar rechts. Ga met **Volgende** door de getallen en kijk welke vorm de boom krijgt. Daarna zoek je een getal. Onder de boom staat het aantal stappen: een knoop bekijken of maken is één stap.",
     "instellingen": {
-      "waarden": { "label": "De getallen, in deze volgorde", "uitleg": "Elk getal hoogstens één keer, gescheiden door komma's (hoogstens 12).", "max": 12 },
-      "zoek": { "label": "Wat je zoekt", "uitleg": "Een of twee getallen, gescheiden door komma's.", "max": 2 }
+      "waarden": {
+        "label": "De getallen, in deze volgorde",
+        "uitleg": "Elk getal hoogstens één keer, gescheiden door komma's (hoogstens 12).",
+        "max": 12
+      },
+      "zoek": {
+        "label": "Wat je zoekt",
+        "uitleg": "Een of twee getallen, gescheiden door komma's.",
+        "max": 2
+      }
     },
     "opdrachten": [
-      { "vraag": "Wat voor vorm krijgt de boom, en waarom?", "antwoord": "Een lange rij naar rechts, bijna een keten. Elk nieuw getal is groter dan alles wat er al staat, dus gaat altijd rechts." },
-      { "vraag": "Hoeveel stappen kosten alle zeven getallen samen in deze boom? Vergelijk met 17 uit de vorige boom.", "antwoord": "28: 1 + 2 + 3 + 4 + 5 + 6 + 7. Dat is veel meer dan 17, met dezelfde getallen." },
-      { "vraag": "Zoek 28. Hoeveel stappen kost het?", "antwoord": "7. Je loopt langs alle zeven knopen. In de boom van de vorige pagina waren het er 3." },
-      { "vraag": "Zet de getallen op 14, 7, 23, 3, 11, 19, 28 (de oude volgorde) en zoek weer 28. Wat is het verschil?", "antwoord": "3 stappen in plaats van 7. Het gaat om de volgorde van invoegen: die bepaalt of de boom in balans is of scheef." }
+      {
+        "vraag": "Wat voor vorm krijgt de boom, en waarom?",
+        "antwoord": "Een lange rij naar rechts, bijna een keten. Elk nieuw getal is groter dan alles wat er al staat, dus gaat altijd rechts."
+      },
+      {
+        "vraag": "Hoeveel stappen kosten alle zeven getallen samen in deze boom? Vergelijk met 17 bij de volgorde 14, 7, 23, 3, 11, 19, 28.",
+        "antwoord": "28: 1 + 2 + 3 + 4 + 5 + 6 + 7. Dat is veel meer dan 17, met dezelfde getallen."
+      },
+      {
+        "vraag": "Zoek 28. Hoeveel stappen kost het?",
+        "antwoord": "7. Je loopt langs alle zeven knopen. Bij de volgorde 14, 7, 23, 3, 11, 19, 28 waren het er 3."
+      },
+      {
+        "vraag": "Zet de getallen op 14, 7, 23, 3, 11, 19, 28 (de oude volgorde) en zoek weer 28. Wat is het verschil?",
+        "antwoord": "3 stappen in plaats van 7. Het gaat om de volgorde van invoegen: die bepaalt of de boom in balans is of scheef."
+      }
     ],
     "kern": "Hoe snel een zoekboom is, hangt af van zijn vorm. Voeg je getallen op volgorde in, dan wordt de boom scheef en is zoeken net zo traag als in een keten."
   },
   {
     "component": "KostenTabel",
-    "slug": "wat-kost-het-bij-1023-getallen",
-    "titel": "Het ergste geval bij 1023 getallen",
-    "intro": "De tabel zet drie structuren naast elkaar voor 1023 getallen: een gesorteerde lijst, een boom in balans en een scheve boom. Je ziet steeds het aantal stappen in het ergste geval. Voorspel het getal in het vakje met het vraagteken en klik dan op **Volgende**.",
+    "slug": "boom-en-lijst-vergeleken",
+    "titel": "Boom en lijst vergeleken",
+    "begrippen": [
+      {
+        "term": "Stap",
+        "uitleg": "Eén getal bekijken, één getal opschuiven of één knoop maken."
+      },
+      {
+        "term": "Ergste geval",
+        "uitleg": "De situatie waarin het werk het grootst is, bijvoorbeeld als het getal dat je zoekt helemaal onderaan staat of er niet in zit."
+      }
+    ],
+    "intro": "Hoeveel werk kost zoeken en invoegen bij 1023 getallen? De tabel zet drie manieren naast elkaar: een **gesorteerde lijst** (waarin je binair zoekt), een **zoekboom in balans** (links en rechts ongeveer even diep) en een **scheve zoekboom** (bijna een rij naar één kant). Je ziet steeds het aantal stappen in het ergste geval. Voorspel eerst het getal in het vakje met het vraagteken en klik dan op **Volgende**.",
+    "onderschriften": [
+      "Drie manieren om 1023 getallen te bewaren, twee taken: zoeken en invoegen. De vakjes zijn nog verborgen.",
+      "Zoeken in een gesorteerde lijst: 10 stappen. Met binair zoeken valt de helft af, en 1023 halveren is na tien keer klaar.",
+      "Zoeken in een boom in balans: ook 10 stappen. De boom heeft tien lagen en bij elke knoop valt de helft af.",
+      "Zoeken in een scheve boom: 1023 stappen. De boom is een lange rij en je loopt langs elke knoop.",
+      "Invoegen in een gesorteerde lijst: 1034 stappen. Eerst 10 stappen zoeken, dan 1023 getallen laten opschuiven en 1 neerzetten.",
+      "Invoegen in een boom in balans: 11 stappen. Tien knopen bekijken en een nieuwe knoop maken. Er schuift niets op.",
+      "Invoegen in een scheve boom: 1024 stappen. 1023 knopen bekijken en een nieuwe maken."
+    ],
     "opdrachten": [
-      { "vraag": "Zoeken: voorspel het ergste geval voor de lijst, de boom in balans en de scheve boom.", "antwoord": "Lijst 10 (binair zoeken), boom in balans 10, scheve boom 1023. Een scheve boom is zoeken in een keten." },
-      { "vraag": "Invoegen: voorspel het ergste geval voor de lijst en voor de boom in balans.", "antwoord": "Lijst 1034, boom in balans 11. In de lijst moet je na het zoeken (10) nog tot 1024 getallen laten opschuiven. De boom hoeft alleen te zoeken en dan een knoop te maken." },
-      { "vraag": "Waarom is een boom in balans zo veel beter bij invoegen dan een gesorteerde lijst?", "antwoord": "In een boom komt een nieuwe knoop gewoon aan het eind van een pad, zonder dat iets opschuift. In een gesorteerde lijst moeten alle getallen erachter opschuiven." },
-      { "vraag": "Wat is het nadeel van een boom, als je naar de scheve boom kijkt?", "antwoord": "Een boom is alleen snel als hij in balans is. Een scheve boom is bij zoeken (1023) net zo traag als een lijst die door elkaar staat." }
+      {
+        "vraag": "Zoeken: voorspel het ergste geval voor de lijst, de boom in balans en de scheve boom.",
+        "antwoord": "Lijst 10 (binair zoeken), boom in balans 10, scheve boom 1023. Een scheve boom is zoeken in een keten."
+      },
+      {
+        "vraag": "Invoegen: voorspel het ergste geval voor de lijst en voor de boom in balans.",
+        "antwoord": "Lijst 1034, boom in balans 11. In de lijst moet je na het zoeken (10) nog tot 1024 getallen laten opschuiven. De boom hoeft alleen te zoeken en dan een knoop te maken."
+      },
+      {
+        "vraag": "Waarom is een boom in balans zo veel beter bij invoegen dan een gesorteerde lijst?",
+        "antwoord": "In een boom komt een nieuwe knoop gewoon aan het eind van een pad, zonder dat iets opschuift. In een gesorteerde lijst moeten alle getallen erachter opschuiven."
+      },
+      {
+        "vraag": "Wat is het nadeel van een boom, als je naar de scheve boom kijkt?",
+        "antwoord": "Een boom is alleen snel als hij in balans is. Een scheve boom is bij zoeken (1023) net zo traag als een lijst die door elkaar staat."
+      }
     ],
     "kern": "Een zoekboom in balans is snel bij zoeken en invoegen. Een scheve boom is dat niet, dus het hangt af van de volgorde waarin je de getallen invoegt."
   }

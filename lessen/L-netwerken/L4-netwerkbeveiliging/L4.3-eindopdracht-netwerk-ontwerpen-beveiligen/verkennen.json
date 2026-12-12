@@ -3,13 +3,43 @@
     "component": "BeweegwijsNet",
     "dia": 4,
     "slug": "zwakke-plekken-in-een-netwerk",
-    "titel": "Zwakke plekken in het netwerk van een praktijk",
-    "intro": "Dit is het netwerk van een verzonnen praktijk, Beweegwijs, met vijf zwakke plekken. Klik op **Volgende**: bij elke klik komt er een genummerd merkteken bij met rechts wat er mis kan gaan en welke eigenschap het raakt (vertrouwelijkheid, integriteit of beschikbaarheid).",
+    "titel": "Zwakke plekken in een netwerk",
+    "intro": "Een netwerk heeft vaak meer zwakke plekken dan je denkt. Hier zie je het netwerk van een verzonnen praktijk, Beweegwijs, met vijf zwakke plekken. Klik op **Volgende**: bij elke klik komt er een genummerd merkteken bij op de tekening. Rechts staat wat er mis kan gaan en welke eigenschap (vertrouwelijkheid, integriteit of beschikbaarheid) het raakt.",
+    "begrippen": [
+      {
+        "term": "Vertrouwelijkheid",
+        "uitleg": "Alleen wie het mag zien, kan de gegevens lezen."
+      },
+      {
+        "term": "Integriteit",
+        "uitleg": "De gegevens kloppen en niemand heeft ze ongemerkt veranderd."
+      },
+      {
+        "term": "Beschikbaarheid",
+        "uitleg": "De gegevens en de diensten zijn bereikbaar wanneer je ze nodig hebt."
+      },
+      {
+        "term": "Beheer op afstand",
+        "uitleg": "Inloggen op een server vanaf een andere plek om hem te beheren. Dat gaat via poort 22. Staat die poort open voor elk adres, dan kan iedereen het proberen."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Welke zwakke plekken raken de beschikbaarheid?", "antwoord": "Nummer 2 (alles op één server) en nummer 5 (geen kopie van de dossiers, ook integriteit). Valt de server uit of raken dossiers kwijt, dan is er niets meer." },
-      { "vraag": "Wat is het gevaar van één wifi voor patiënten en medewerkers samen?", "antwoord": "Een patiënt zit op hetzelfde netwerk als de computers met de dossiers. Dat raakt de vertrouwelijkheid." },
-      { "vraag": "Welke twee zwakke plekken hebben met niet-versleuteld verkeer of open toegang te maken?", "antwoord": "Nummer 3 (beheer op afstand dat voor elk adres open staat) en nummer 4 (website zonder slotje). Allebei raken ze vertrouwelijkheid en integriteit." },
-      { "vraag": "Kies een zwakke plek en bedenk een maatregel. Welke zwakke plek houd je dan nog over?", "antwoord": "Bijvoorbeeld: voor nummer 2 een tweede server. Maar dan kost het meer, en nummer 3 en 4 zijn er nog steeds. Eén maatregel lost niet alles op: vraag steeds wat het dekt en wat niet." }
+      {
+        "vraag": "Welke zwakke plekken raken de beschikbaarheid?",
+        "antwoord": "Nummer 2 (alles op één server) en nummer 5 (geen kopie van de dossiers, ook integriteit). Valt de server uit of raken dossiers kwijt, dan is er niets meer."
+      },
+      {
+        "vraag": "Wat is het gevaar van één wifi voor patiënten en medewerkers samen?",
+        "antwoord": "Een patiënt zit op hetzelfde netwerk als de computers met de dossiers. Dat raakt de vertrouwelijkheid."
+      },
+      {
+        "vraag": "Welke twee zwakke plekken hebben met niet-versleuteld verkeer of open toegang te maken?",
+        "antwoord": "Nummer 3 (beheer op afstand dat voor elk adres open staat) en nummer 4 (website zonder slotje). Allebei raken ze vertrouwelijkheid en integriteit."
+      },
+      {
+        "vraag": "Kies een zwakke plek en bedenk een maatregel. Welke zwakke plek houd je dan nog over?",
+        "antwoord": "Bijvoorbeeld: voor nummer 2 een tweede server. Maar dan kost het meer, en nummer 3 en 4 zijn er nog steeds. Eén maatregel lost niet alles op: vraag steeds wat het dekt en wat niet."
+      }
     ],
     "kern": "Een netwerk heeft meestal meerdere zwakke plekken, elk met een eigen eigenschap die geraakt wordt. Eén maatregel dekt zelden alles."
   }

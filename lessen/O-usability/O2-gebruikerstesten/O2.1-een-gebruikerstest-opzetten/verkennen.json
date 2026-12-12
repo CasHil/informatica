@@ -1,50 +1,135 @@
 [
   {
     "component": "TaakTest",
-    "slug": "dezelfde-app-twee-taken",
-    "titel": "Dezelfde app, twee taken",
-    "intro": "Links zie je de app van een bibliotheek. Zes verzonnen testers krijgen dezelfde app, maar op twee manieren een taak. Voorspel steeds hoeveel van de zes slagen, en klik dan op **Volgende**.",
-    "opdrachten": [
-      { "vraag": "Taak A zegt: Tik op de knop Houd vast. Voorspel hoeveel testers slagen. Klik op **Volgende**.", "antwoord": "Alle 6 slagen, in 4 tot 9 seconden. De taak zegt welke knop je moet nemen, dus de test zegt niets over de app." },
-      { "vraag": "Taak B zegt: Je wilt het boek De reis van Noor volgende week ophalen. Regel dat. Voorspel weer en klik op **Volgende**.", "antwoord": "Nog maar 2 van de 6 slagen (Sam en Lotte, na 41 en 57 seconden). De vier anderen gaven na 70 seconden op. Dat is dezelfde app, maar nu moet je zelf bedenken dat je Houd vast nodig hebt." },
-      { "vraag": "Wat stond er in taak A dat taak B niet had?", "antwoord": "De naam van de knop. Wat je aan de tester vraagt, bepaalt wat je vindt. Een goede taak geeft een doel, geen aanwijzing." }
+    "slug": "een-goede-testtaak",
+    "titel": "Een goede testtaak",
+    "intro": "Bij een gebruikerstest laat je iemand een taak doen met een app. Hoe je die taak formuleert, bepaalt wat je ontdekt. Links zie je de app van een bibliotheek, Leesplein, waarmee je boeken kunt reserveren. Zes verzonnen testers doen een taak, op twee manieren gevraagd. Voorspel steeds hoeveel van de zes slagen en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Gebruikerstest",
+        "uitleg": "Je laat een paar echte gebruikers een taak doen met een app of website, terwijl jij kijkt waar het misgaat. Zo ontdek je problemen die je zelf niet ziet."
+      },
+      {
+        "term": "Taak",
+        "uitleg": "Wat je de tester laat doen, bijvoorbeeld een boek reserveren. Een goede taak noemt een doel, niet de knoppen die je daarvoor nodig hebt."
+      }
     ],
-    "kern": "De manier waarop je de taak vraagt, bepaalt de uitkomst. Geef de tester een doel, niet de woorden van het scherm, anders test je of iemand kan lezen en niet of de app werkt."
+    "onderschriften": [
+      "De app van een bibliotheek, Leesplein. Bij een boek staan de knoppen Houd vast en Leen af. Zes testers gaan de app straks gebruiken.",
+      "Taak A zegt precies welke knop je moet nemen: Tik op de knop Houd vast. Alle 6 testers slagen, in 4 tot 9 seconden. Dat zegt niets over de app: ze lazen alleen de naam van de knop.",
+      "Taak B geeft alleen een doel: Je wilt het boek De reis van Noor volgende week ophalen. Regel dat. Nu slagen maar 2 van de 6, na 41 en 57 seconden. De anderen stopten na 70 seconden. Ze moesten zelf bedenken dat ze Houd vast nodig hadden."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Taak A zegt: Tik op de knop Houd vast. Voorspel hoeveel testers slagen. Klik op **Volgende**.",
+        "antwoord": "Alle 6 slagen, in 4 tot 9 seconden. De taak zegt welke knop je moet nemen, dus de test zegt niets over de app."
+      },
+      {
+        "vraag": "Taak B zegt: Je wilt het boek De reis van Noor volgende week ophalen. Regel dat. Voorspel weer en klik op **Volgende**.",
+        "antwoord": "Nog maar 2 van de 6 slagen (Sam en Lotte, na 41 en 57 seconden). De vier anderen gaven na 70 seconden op. Dezelfde app, maar nu moet de tester zelf bedenken dat hij Houd vast nodig heeft."
+      },
+      {
+        "vraag": "Wat stond er in taak A dat taak B niet had?",
+        "antwoord": "De naam van de knop. Wat je aan de tester vraagt, bepaalt wat je vindt. Een goede taak geeft een doel, geen aanwijzing."
+      }
+    ],
+    "kern": "De manier waarop je de taak vraagt, bepaalt de uitkomst. Geef de tester een doel en niet de woorden van het scherm, anders test je of iemand kan lezen en niet of de app werkt."
   },
   {
     "component": "VraagTrap",
-    "slug": "van-is-het-goed-naar-een-testvraag",
-    "titel": "Van \"Is het goed?\" naar een testvraag",
-    "intro": "\"Is de app goed?\" is geen vraag die je met een test kunt beantwoorden. Met **Volgende** maak je er stap voor stap een vraag van waarop je ja of nee kunt zeggen.",
+    "slug": "een-testvraag-stellen",
+    "titel": "Een testvraag stellen",
+    "intro": "Voor je test, bedenk je wat je wilt weten. De vraag \"Is de app goed?\" kun je met een test niet beantwoorden, want niemand weet wat goed is. Een goede testvraag zegt vooraf wanneer het antwoord ja of nee is. Klik op **Volgende** en bouw stap voor stap de vraag om, voor de app van een bibliotheek.",
+    "begrippen": [
+      {
+        "term": "Gebruikerstest",
+        "uitleg": "Je laat een paar echte gebruikers een taak doen met een app of website, terwijl jij kijkt waar het misgaat. Zo ontdek je problemen die je zelf niet ziet."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Kijk naar de eerste vraag. Hoe zie je dat het antwoord ja is?", "antwoord": "Dat zie je niet. Er staat nergens wat goed is." },
-      { "vraag": "Ga door tot het eind. Wat is er aan de zin toegevoegd, in welke volgorde?", "antwoord": "Eerst wie en welke taak (leden vanaf 60 jaar, een boek laten vasthouden zonder hulp), dan wanneer het gelukt is (binnen 2 minuten), dan hoeveel testers het moeten halen (4 van de 5)." },
-      { "vraag": "Bedenk zelf een testvraag voor een app die je kent, met dezelfde vier onderdelen.", "antwoord": "Een goed antwoord noemt wie, welke taak, een grens (zoals een tijd) en een aantal testers. Zo kun je na de test echt ja of nee zeggen." }
+      {
+        "vraag": "Kijk naar de eerste vraag. Hoe zie je dat het antwoord ja is?",
+        "antwoord": "Dat zie je niet. Er staat nergens wat goed is."
+      },
+      {
+        "vraag": "Ga door tot het eind. Wat is er aan de zin toegevoegd, in welke volgorde?",
+        "antwoord": "Eerst wie en welke taak (leden vanaf 60 jaar, een boek laten vasthouden zonder hulp), dan wanneer het gelukt is (binnen 2 minuten), dan hoeveel testers het moeten halen (4 van de 5)."
+      },
+      {
+        "vraag": "Bedenk zelf een testvraag voor een app die je kent, met dezelfde vier onderdelen.",
+        "antwoord": "Een goed antwoord noemt wie, welke taak, een grens (zoals een tijd) en een aantal testers. Zo kun je na de test echt ja of nee zeggen."
+      }
     ],
     "kern": "Een testvraag heeft vooraf een grens waarbij het antwoord ja of nee wordt: wie, welke taak, wanneer gelukt en hoeveel testers."
   },
   {
     "component": "Testers",
-    "slug": "wie-test-je",
-    "titel": "Wie test je?",
-    "intro": "Elke stip is een lid van de bibliotheek, gekleurd op leeftijd. De app is bedoeld voor leden van 60 jaar en ouder. Met **Volgende** kies je testers: eerst vijf klasgenoten, dan vijf mensen uit de doelgroep.",
+    "slug": "testers-kiezen",
+    "titel": "Testers kiezen",
+    "intro": "Een gebruikerstest vertelt je alleen iets als de testers lijken op de mensen voor wie de app is. Elke stip is een lid van een bibliotheek, gekleurd op leeftijd. De app is bedoeld voor leden van 60 jaar en ouder. Klik op **Volgende** om testers te kiezen: eerst vijf klasgenoten, dan vijf mensen uit de doelgroep.",
+    "begrippen": [
+      {
+        "term": "Doelgroep",
+        "uitleg": "De groep mensen voor wie een product bedoeld is, bijvoorbeeld leden van een bibliotheek van 60 jaar en ouder."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Kijk bij het begin: hoeveel van de 20 leden horen bij de doelgroep (60 jaar en ouder)?", "antwoord": "8 van de 20, de donkergroene stippen." },
-      { "vraag": "Bij stap 1 zie je vijf klasgenoten. Tot welke groep horen ze?", "antwoord": "Allemaal onder de 30, de lichtste stippen. Geen enkele klasgenoot zit in de doelgroep." },
-      { "vraag": "Waarom is het een slecht idee om alleen klasgenoten te laten testen, ook al is dat makkelijker?", "antwoord": "Ze zijn jong en kennen apps al. Ze slagen vaker dan de echte leden en ze vinden de problemen niet die de doelgroep wel heeft. Je test dan met de verkeerde mensen." }
+      {
+        "vraag": "Kijk bij het begin: hoeveel van de 20 leden horen bij de doelgroep (60 jaar en ouder)?",
+        "antwoord": "8 van de 20, de donkergroene stippen."
+      },
+      {
+        "vraag": "Bij stap 1 zie je vijf klasgenoten. Tot welke groep horen ze?",
+        "antwoord": "Allemaal onder de 30, de lichtste stippen. Geen enkele klasgenoot zit in de doelgroep."
+      },
+      {
+        "vraag": "Waarom is het een slecht idee om alleen klasgenoten te laten testen, ook al is dat makkelijker?",
+        "antwoord": "Ze zijn jong en kennen apps al. Ze slagen vaker dan de echte leden en ze vinden de problemen niet die de doelgroep wel heeft. Je test dan met de verkeerde mensen."
+      }
     ],
     "kern": "Test met mensen uit de doelgroep. Vijf testers vinden ongeveer vier van de vijf problemen, maar alleen als het de goede vijf zijn."
   },
   {
     "component": "TestplanKaart",
-    "slug": "een-testplan-op-een-blad",
-    "titel": "Een testplan op één blad",
-    "intro": "Een testplan past op één blad met vijf vakken. Met **Volgende** wordt elk vak ingevuld, voor de bibliotheek-app Leesplein. Let op de volgorde: wat komt eerst?",
-    "opdrachten": [
-      { "vraag": "Met welk vak begin je, en waarom?", "antwoord": "Met de vraag. Alles daarna volgt uit wat je wilt weten: wie je laat testen, welke taak je geeft en wat je zegt." },
-      { "vraag": "Kijk naar vak 3, de taak. Welke woorden staan er niet in?", "antwoord": "De woorden van het scherm, zoals de naam van de knop. De taak geeft een doel (het boek volgende week ophalen), geen aanwijzing." },
-      { "vraag": "Wat is vak 5 en waarom komt het als laatste?", "antwoord": "De proefronde: eerst één klasgenoot. Zo ontdek je of de taak klopt en of de zinnen duidelijk zijn voordat je iemand uit de doelgroep uitnodigt." }
+    "slug": "een-testplan",
+    "titel": "Een testplan",
+    "intro": "Een testplan zegt van tevoren hoe je een gebruikerstest doet, zodat je niets vergeet. Het past op één blad met vijf vakken. Hier wordt elk vak ingevuld voor Leesplein, de app van een bibliotheek waarmee je boeken kunt reserveren. Klik op **Volgende** om een vak in te vullen. Let op de volgorde: wat komt eerst?",
+    "begrippen": [
+      {
+        "term": "Gebruikerstest",
+        "uitleg": "Je laat een paar echte gebruikers een taak doen met een app of website, terwijl jij kijkt waar het misgaat. Zo ontdek je problemen die je zelf niet ziet."
+      },
+      {
+        "term": "Draaiboek",
+        "uitleg": "Wat je tegen de tester zegt voor, tijdens en na de test, zodat elke tester hetzelfde hoort."
+      },
+      {
+        "term": "Proefronde",
+        "uitleg": "Een test met één persoon om te kijken of je plan klopt, voordat je de echte testers uitnodigt."
+      }
     ],
-    "kern": "Een testplan gaat van de vraag naar de rest: vraag, testers, taak, draaiboek en een proefronde. Zo heb je geen mislukte test."
+    "onderschriften": [
+      "Een leeg testplan met vijf vakken. We vullen ze in voor de app van een bibliotheek.",
+      "Vak 1, de vraag: wat wil je weten? Kunnen leden vanaf 60 jaar zonder hulp binnen 2 minuten een boek laten vasthouden? Het is gelukt als 4 van de 5 testers het halen.",
+      "Vak 2, de testers: vijf leden van 60 jaar of ouder die de app niet kennen. Dit volgt uit de vraag.",
+      "Vak 3, de taak: Je wilt het boek De reis van Noor volgende week ophalen. Regel dat. Er staat een doel in en niet de naam van een knop.",
+      "Vak 4, het draaiboek: wat je zegt tegen de tester. Je test de app en niet de tester, je denkt hardop, je mag altijd stoppen en je naam komt niet in het verslag.",
+      "Vak 5, de proefronde: eerst één klasgenoot. Klopt de taak, klopt de tijd en begrijpt hij de zinnen? Pas daarna nodig je de echte testers uit."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Met welk vak begin je, en waarom?",
+        "antwoord": "Met de vraag. Alles daarna volgt uit wat je wilt weten: wie je laat testen, welke taak je geeft en wat je zegt."
+      },
+      {
+        "vraag": "Kijk naar vak 3, de taak. Welke woorden staan er niet in?",
+        "antwoord": "De woorden van het scherm, zoals de naam van de knop. De taak geeft een doel (het boek volgende week ophalen) en geen aanwijzing."
+      },
+      {
+        "vraag": "Wat is vak 5 en waarom komt het als laatste?",
+        "antwoord": "De proefronde: eerst één klasgenoot. Zo ontdek je of de taak klopt en of de zinnen duidelijk zijn voordat je iemand uit de doelgroep uitnodigt."
+      }
+    ],
+    "kern": "Een testplan gaat van de vraag naar de rest: vraag, testers, taak, draaiboek en een proefronde. Zo voorkom je een mislukte test."
   }
 ]

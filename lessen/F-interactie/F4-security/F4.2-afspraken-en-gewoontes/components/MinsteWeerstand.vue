@@ -25,7 +25,7 @@ const wegen = [
 const winnaar = computed(() => (k.value >= 4 ? 2 : k.value >= 3 ? 1 : -1))
 const zinnen = computed(() => {
   if (k.value >= 5) return 'Nu is veilig ook het makkelijkst.'
-  if (k.value >= 3) return 'De omweg wint. De regel is er nog wel, maar niemand volgt hem.'
+  if (k.value >= 3) return 'De kortste weg wint.'
   return ''
 })
 </script>

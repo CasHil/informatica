@@ -2,97 +2,80 @@
   {
     "component": "GrammaticaAutomaat",
     "dia": 3,
-    "slug": "elke-regel-hoort-bij-een-pijl",
-    "titel": "Zoek bij elke regel de pijl",
-    "intro": "Links staan de regels van een grammatica, rechts een automaat. Elke regel hoort bij één stukje van de tekening. Elke klik laat een regel oplichten, samen met het stukje van de automaat dat erbij hoort. Voorspel eerst welke pijl of cirkel oplicht, en klik dan op **Volgende**.",
-    "opdrachten": [
-      {
-        "vraag": "Welke pijl hoort bij de regel `S → aA`?",
-        "antwoord": "De pijl van toestand S naar toestand A, met het label a. De nonterminals zijn de toestanden, en de terminal a is het label."
-      },
-      {
-        "vraag": "Welke pijl hoort bij `A → aA`, en waarom is dat een lus?",
-        "antwoord": "De pijl op A zelf, met a: de regel begint en eindigt met A. Zo mag je a's blijven toevoegen."
-      },
-      {
-        "vraag": "Wat betekent `B → ε` in de tekening?",
-        "antwoord": "B is een eindtoestand, een dubbele cirkel. De regel zegt: hier mag het woord ophouden, er komt niets meer."
-      },
-      {
-        "vraag": "Leid het woord aab af met de regels, en volg het in de automaat.",
-        "antwoord": "S ⇒ aA ⇒ aaA ⇒ aabB ⇒ aab. In de automaat loop je S, A, A, B: je eindigt in B, een eindtoestand."
-      },
-      {
-        "vraag": "Hoeveel regels zijn er, en hoeveel pijlen en eindtoestanden heeft de automaat?",
-        "antwoord": "5 regels: 4 pijlen en 1 eindtoestand. Elke regel met een terminal en een nonterminal is een pijl, elke regel met ε is een eindtoestand."
-      }
+    "slug": "van-grammatica-naar-automaat",
+    "titel": "Van grammatica naar automaat",
+    "begrippen": [
+      { "term": "Grammatica", "uitleg": "Een lijstje regels waarmee je alle woorden van een taal kunt maken. Een regel `S → aA` zegt: je mag `S` vervangen door `a` gevolgd door `A`." },
+      { "term": "Automaat", "uitleg": "Een tekening met cirkels (toestanden) en pijlen. Bij elk teken van een woord volg je de pijl met dat teken. Eindig je in een cirkel met dubbele rand (een eindtoestand), dan hoort het woord erbij." },
+      { "term": "ε", "uitleg": "Een Griekse letter (epsilon) voor 'niets'. Een regel `B → ε` zegt: je mag B weglaten, er komt niets meer." }
     ],
-    "kern": "Een regel van de vorm A → aB is een pijl met a van A naar B. Een regel A → ε maakt A een eindtoestand. Zo kun je een grammatica en een automaat in elkaar omzetten."
+    "onderschriften": [
+      "Links staan de vijf regels van een grammatica, rechts een automaat met de toestanden S, A en B. Elke regel hoort bij één stukje van de tekening. Bij elke klik licht een regel op, samen met zijn stukje.",
+      "De regel `S → aA` is de pijl van S naar A met een a. De hoofdletters S en A zijn de toestanden, de kleine letter a staat op de pijl.",
+      "De regel `A → aA` begint en eindigt met A. Het is dus een lus op A met een a: je mag er zoveel a's bijdoen als je wilt.",
+      "De regel `A → bB` is de pijl van A naar B met een b. Zo ga je van de a's naar de b's.",
+      "De regel `B → bB` is een lus op B met een b: er mogen meer b's volgen.",
+      "De regel `B → ε` is geen pijl, maar maakt B tot eindtoestand (de dubbele cirkel). Hier mag het woord ophouden. Samen beschrijven de regels de woorden met een of meer a's en daarna een of meer b's."
+    ],
+    "intro": "Een grammatica en een automaat kunnen precies dezelfde woorden beschrijven. Elke regel van de grammatica hoort dan bij één stukje van de automaat. Links staan de regels, rechts de automaat. Bij elke klik licht een regel op, samen met de pijl of de cirkel die erbij hoort. Voorspel eerst welk stukje oplicht en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Welke pijl hoort bij de regel `S → aA`?", "antwoord": "De pijl van toestand S naar toestand A met de letter a. De nonterminals zijn de toestanden, de terminal a staat op de pijl." },
+      { "vraag": "Welke pijl hoort bij `A → aA`, en waarom is dat een lus?", "antwoord": "De pijl op A zelf, met een a: de regel begint en eindigt met A. Zo mag je a's blijven toevoegen." },
+      { "vraag": "Wat betekent `B → ε` in de tekening?", "antwoord": "B is een eindtoestand, een dubbele cirkel. De regel zegt: hier mag het woord ophouden, er komt niets meer." },
+      { "vraag": "Leid het woord `aab` af met de regels, en volg het in de automaat.", "antwoord": "S ⇒ aA ⇒ aaA ⇒ aabB ⇒ aab. In de automaat loop je S, A, A, B en dan is het woord op in B, een eindtoestand." },
+      { "vraag": "Hoeveel regels zijn er, en hoeveel pijlen en eindtoestanden heeft de automaat?", "antwoord": "Vijf regels: vier pijlen en één eindtoestand. Een regel met een terminal en een nonterminal is een pijl, een regel met ε maakt een eindtoestand." }
+    ],
+    "kern": "Een regel `A → aB` is een pijl met a van A naar B. Een regel `A → ε` maakt A een eindtoestand. Zo kun je een grammatica in een automaat omzetten en andersom."
   },
   {
     "component": "GrammaticaAutomaat",
     "dia": 12,
-    "slug": "de-regels-bij-een-automaat-schrijven",
-    "titel": "De regels bij een automaat schrijven",
-    "intro": "Deze automaat accepteert woorden met een even aantal a's. De tekening staat er helemaal. Elke klik laat de volgende regel van de grammatica zien, met de pijl of eindtoestand die erbij hoort. Probeer eerst zelf de regel te bedenken en klik dan op **Volgende**.",
-    "opdrachten": [
-      {
-        "vraag": "Bedenk de regel bij de pijl met a van S naar T. Klik daarna.",
-        "antwoord": "`S → aT`. De regel begint bij de toestand waar de pijl vertrekt, en eindigt met het label en de toestand waar hij aankomt."
-      },
-      {
-        "vraag": "Hoe ziet de regel eruit voor een lus, zoals de pijl met b op S?",
-        "antwoord": "`S → bS`. Bij een lus is de toestand aan beide kanten hetzelfde."
-      },
-      {
-        "vraag": "Waarom is er een regel `S → ε` en niet `T → ε`?",
-        "antwoord": "S is de eindtoestand, de dubbele cirkel: een even aantal a's. Alleen daar mag het woord ophouden."
-      },
-      {
-        "vraag": "Leid het woord abba af met de regels. Wat voor woord is het?",
-        "antwoord": "S ⇒ aT ⇒ abT ⇒ abbT ⇒ abbaS ⇒ abba. Het heeft 2 a's, een even aantal."
-      }
+    "slug": "van-automaat-naar-grammatica",
+    "titel": "Van automaat naar grammatica",
+    "begrippen": [
+      { "term": "Automaat", "uitleg": "Een tekening met cirkels (toestanden) en pijlen. Bij elk teken van een woord volg je de pijl met dat teken. Eindig je in een cirkel met dubbele rand (een eindtoestand), dan hoort het woord erbij." },
+      { "term": "Regel van een grammatica", "uitleg": "`S → aT` betekent: je mag `S` vervangen door `a` gevolgd door `T`. Bij een automaat past dat op een pijl van S naar T met een a." },
+      { "term": "ε", "uitleg": "Een Griekse letter (epsilon) voor 'niets'. Een regel `S → ε` zegt: S mag verdwijnen, het woord is klaar." }
     ],
-    "kern": "Bij elke pijl hoort een regel, bij elke eindtoestand een regel met ε. Zo schrijf je bij elke automaat de grammatica."
+    "onderschriften": [
+      "De automaat staat er helemaal: twee toestanden, S en T, met pijlen met a en b. S is de begin- en de eindtoestand. De regels van de grammatica staan er nog niet. Probeer de eerste regel te bedenken en klik dan.",
+      "De pijl van S naar T met een a wordt de regel `S → aT`: links de toestand waar de pijl begint, rechts het teken en de toestand waar hij aankomt.",
+      "De pijl van T terug naar S met een a wordt `T → aS`.",
+      "De lus op T met een b wordt `T → bT`: begin en eind zijn dezelfde toestand.",
+      "De lus op S met een b wordt `S → bS`.",
+      "S is een eindtoestand, dus erbij hoort de regel `S → ε`: hier mag het woord ophouden. Alleen in S heb je een even aantal a's gelezen."
+    ],
+    "intro": "Je kunt ook van een automaat een grammatica maken. Elke pijl wordt een regel en elke eindtoestand ook. Deze automaat accepteert woorden met een even aantal a's, zoals `abba`. De tekening staat er al helemaal. Bij elke klik komt de volgende regel erbij, met de pijl of eindtoestand die erbij hoort. Bedenk eerst zelf de regel en klik dan op **Volgende**.",
+    "opdrachten": [
+      { "vraag": "Bedenk de regel bij de pijl met a van S naar T. Klik daarna.", "antwoord": "`S → aT`. De regel begint bij de toestand waar de pijl vertrekt en eindigt met het teken en de toestand waar hij aankomt." },
+      { "vraag": "Hoe ziet de regel eruit voor een lus, zoals de pijl met b op S?", "antwoord": "`S → bS`. Bij een lus is de toestand aan beide kanten hetzelfde." },
+      { "vraag": "Waarom is er een regel `S → ε` en niet `T → ε`?", "antwoord": "S is de eindtoestand, de dubbele cirkel: een even aantal a's. Alleen daar mag het woord ophouden." },
+      { "vraag": "Leid het woord `abba` af met de regels. Hoeveel a's heeft het?", "antwoord": "S ⇒ aT ⇒ abT ⇒ abbT ⇒ abbaS ⇒ abba. Het heeft twee a's, een even aantal." }
+    ],
+    "kern": "Bij elke pijl hoort een regel en bij elke eindtoestand een regel met ε. Zo schrijf je bij elke automaat een grammatica."
   },
   {
     "component": "Nesten",
     "dia": 8,
-    "slug": "evenveel-a-s-en-b-s-met-nesten",
-    "titel": "Evenveel a's als b's afleiden met S → aSb",
-    "intro": "Met de regels `S → aSb` en `S → ε` leid je woorden af met evenveel a's als b's. Elke klik is één stap van de afleiding. De S blijft in het midden staan en de a's en b's komen aan weerszijden erbij. Ga met **Volgende** door de stappen.",
+    "slug": "nesten-in-een-grammatica",
+    "titel": "Nesten in een grammatica",
+    "begrippen": [
+      { "term": "Eindige automaat", "uitleg": "Een automaat met een vast aantal toestanden. Meer dan die toestanden kan hij niet onthouden, dus hij kan niet onbeperkt tellen." },
+      { "term": "Afleiding", "uitleg": "De stappen waarmee je met regels van het startsymbool naar een woord komt. Het teken ⇒ staat voor 'wordt'." },
+      { "term": "ε", "uitleg": "Een Griekse letter (epsilon) voor 'niets'. De regel `S → ε` laat S verdwijnen." }
+    ],
     "stappenMax": 7,
     "instellingen": {
-      "n": {
-        "label": "Hoeveel a's en b's",
-        "uitleg": "Het woord krijgt n a's gevolgd door n b's. Kies een getal van 1 tot en met 6.",
-        "min": 1,
-        "max": 6,
-        "stap": 1
-      }
+      "n": { "label": "Hoeveel a's en b's", "uitleg": "Het woord krijgt n a's gevolgd door n b's. Kies een getal van 1 tot en met 6.", "min": 1, "max": 6, "stap": 1 }
     },
+    "intro": "Een grammatica kan iets wat een eindige automaat niet kan: tellen zonder grens. Met de regels `S → aSb` en `S → ε` maak je woorden met evenveel a's als b's, zoals `aaabbb`. Je begint met S. Elke klik past één regel toe: de S blijft in het midden staan en links komt een a bij, rechts een b. Onder de afleiding staat wat er gebeurt. Klik op **Volgende**. Met **Hoeveel a's en b's** maak je het woord langer of korter.",
     "opdrachten": [
-      {
-        "vraag": "Leid het woord aaabbb af. Hoe vaak gebruik je `S → aSb` en hoe vaak `S → ε`?",
-        "antwoord": "Drie keer `S → aSb` en één keer `S → ε`. Elke keer `S → aSb` komt er links een a en rechts een b bij."
-      },
-      {
-        "vraag": "Waar staat de S in elke stap?",
-        "antwoord": "Steeds in het midden, tussen de a's en de b's. Pas in de laatste stap verdwijnt hij met `S → ε`."
-      },
-      {
-        "vraag": "Zet n op 5. Hoeveel stappen heb je nu nodig, en waarom?",
-        "antwoord": "6 stappen: vijf keer `S → aSb` en één keer `S → ε`. Voor elk getal n zijn er n + 1 stappen."
-      },
-      {
-        "vraag": "Waarom blijven er altijd evenveel a's als b's?",
-        "antwoord": "In elke stap komt er een a en een b tegelijk bij, in één regel. Ze komen in paren."
-      },
-      {
-        "vraag": "Een eindige automaat kon dit niet, zoals je in de vorige les zag. Waarom lukt het deze grammatica wel?",
-        "antwoord": "De S in het midden groeit mee: bij elke stap komt er links een a en rechts een b bij, en dat kan voor elk getal n. De afleiding hoeft het aantal niet te onthouden, want de regel zorgt dat ze in paren komen."
-      }
+      { "vraag": "Leid het woord `aaabbb` af. Hoe vaak gebruik je `S → aSb` en hoe vaak `S → ε`?", "antwoord": "Drie keer `S → aSb` en één keer `S → ε`. Elke keer `S → aSb` komt er links een a en rechts een b bij." },
+      { "vraag": "Waar staat de S in elke stap?", "antwoord": "Steeds in het midden, tussen de a's en de b's. Pas in de laatste stap verdwijnt hij met `S → ε`." },
+      { "vraag": "Zet n op 5. Hoeveel stappen heb je nu nodig, en waarom?", "antwoord": "Zes: vijf keer `S → aSb` en één keer `S → ε`. Voor elk getal n heb je n + 1 stappen nodig." },
+      { "vraag": "Waarom blijven er altijd evenveel a's als b's?", "antwoord": "In elke stap komen er een a en een b tegelijk bij, in één regel. Ze komen altijd in paren." },
+      { "vraag": "Een eindige automaat kan deze woorden niet allemaal herkennen. Waarom lukt het de grammatica wel?", "antwoord": "Een automaat moet het aantal a's onthouden en heeft maar een vast aantal toestanden. De grammatica hoeft niets te onthouden: de regel laat a's en b's samen komen, voor elk getal n." }
     ],
-    "kern": "Met een regel zoals S → aSb kan een grammatica nesten: een stuk in het midden laten groeien. Zo kun je evenveel a's als b's maken, ook wat een eindige automaat niet kan."
+    "kern": "Met een regel als `S → aSb` kan een grammatica nesten: een stuk in het midden laten groeien. Zo maak je evenveel a's als b's, wat een eindige automaat niet kan."
   }
 ]

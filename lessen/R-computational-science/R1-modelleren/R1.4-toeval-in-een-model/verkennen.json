@@ -1,9 +1,19 @@
 [
   {
     "component": "RitSpoor",
-    "slug": "een-rit-langs-vijf-stoplichten",
-    "titel": "Eén rit langs vijf stoplichten",
-    "intro": "Sam fietst langs vijf stoplichten. Bij elk stoplicht trekt de computer een willekeurig getal tussen 0 en 1. Is het kleiner dan 1/3, dan staat het licht op rood en moet Sam wachten. Met **Volgende** trek je het volgende getal.",
+    "slug": "een-rit-met-toeval",
+    "titel": "Een rit met toeval",
+    "intro": "In een model met **toeval** beslist de computer met willekeurige getallen. Sam fietst langs vijf stoplichten. Elk licht is met kans 1/3 rood, en elk rood licht kost één minuut wachten. Bij elk licht trekt de computer een willekeurig getal tussen 0 en 1. Zit het getal in het rode stuk van de balk (kleiner dan 1/3), dan is het licht rood. Klik op **Volgende** om het volgende getal te trekken. Onder de balk staat telkens wat er gebeurde.",
+    "begrippen": [
+      {
+        "term": "Willekeurig getal",
+        "uitleg": "Een getal dat de computer als het ware dobbelt. Je kunt niet voorspellen welk getal als volgende komt."
+      },
+      {
+        "term": "Kans van 1/3",
+        "uitleg": "Op de lange duur is één van elke drie lichten rood. Per licht weet je niet vooraf of het rood wordt."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar het eerste getal (0,134). Is het licht rood of groen, en hoe weet je dat?",
@@ -22,25 +32,39 @@
   },
   {
     "component": "RitenHistogram",
-    "slug": "veel-ritten-geven-een-patroon",
-    "titel": "Veel ritten geven een patroon",
-    "intro": "Elke balk laat zien hoe vaak Sam 0, 1, 2, 3, 4 of 5 keer moest wachten. Met **Volgende** tellen er meer ritten mee: 1, 5, 30, 200 en 1000.",
+    "slug": "veel-ritten-samen",
+    "titel": "Veel ritten samen",
+    "intro": "Eén rit met toeval kun je niet voorspellen, maar veel ritten samen geven wel een vast patroon. Sam fietst langs vijf stoplichten. Elk licht is met kans 1/3 rood, en elk rood licht kost één minuut wachten. Elke balk laat zien bij hoeveel procent van de ritten Sam 0, 1, 2, 3, 4 of 5 minuten moest wachten. Klik op **Volgende**: er tellen steeds meer ritten mee (1, 5, 30, 200 en 1000).",
+    "begrippen": [
+      {
+        "term": "Gemiddelde",
+        "uitleg": "Alle uitkomsten bij elkaar opgeteld en gedeeld door het aantal ritten. In de grafiek staat het als gele driehoek."
+      }
+    ],
+    "onderschriften": [
+      "Er is nog geen rit gereden. De balken laten straks zien hoe vaak Sam 0 tot en met 5 minuten moest wachten.",
+      "Eén rit: Sam wachtte 1 minuut. Eén balk van 100%, want er is maar één uitkomst. Het gemiddelde is dus 1.",
+      "Vijf ritten: 1 keer 0 minuten, 2 keer 1, 1 keer 2 en 1 keer 4. De balken zijn nog grillig en het gemiddelde is 1,60.",
+      "Dertig ritten: de balken van 2 en 1 minuut zijn het hoogst. Het gemiddelde is 1,53.",
+      "Tweehonderd ritten: 0 minuten 17%, 1 minuut 26%, 2 minuten 35%, 3 minuten 16%. Het gemiddelde is 1,69.",
+      "Duizend ritten: 1 en 2 minuten komen het vaakst voor (33% allebei). De balken veranderen nog maar weinig en het gemiddelde is 1,69."
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar 1 rit en naar 5 ritten. Zie je al een patroon?",
-        "antwoord": "Nee. Met 1 rit is het gewoon die ene uitkomst, bij 5 ritten is de verdeling grillig."
+        "antwoord": "Nee. Met 1 rit is er maar één uitkomst, bij 5 ritten zijn de balken grillig."
       },
       {
-        "vraag": "Ga door naar 1000 ritten. Wat is het vaakst voorgekomen?",
-        "antwoord": "1 of 2 keer wachten (327 en 331 van de 1000). 0 keer en 5 keer wachten komt veel minder voor: 127 en 6 van de 1000."
+        "vraag": "Ga door naar 1000 ritten. Welke uitkomsten komen het vaakst voor, en welke het minst?",
+        "antwoord": "1 en 2 minuten wachten komen het vaakst voor (327 en 331 van de 1000 ritten). 0 minuten komt 127 keer voor en 5 minuten maar 6 keer."
       },
       {
-        "vraag": "Het gemiddelde bij 1000 ritten is 1,69. Hoe vaak zou je verwachten dat Sam moet wachten als bij elk licht de kans 1/3 is?",
-        "antwoord": "5 keer 1/3, ongeveer 1,67. Het gemiddelde van veel ritten komt daar dicht bij."
+        "vraag": "Het gemiddelde bij 1000 ritten is 1,69. Hoeveel rode lichten verwacht je bij vijf lichten die elk met kans 1/3 rood zijn?",
+        "antwoord": "5 keer 1/3 is ongeveer 1,67. Het gemiddelde van veel ritten komt daar dicht bij."
       },
       {
-        "vraag": "Waarom zegt een model met toeval iets zinnigs, ook als je één rit niet kunt voorspellen?",
-        "antwoord": "Over veel ritten ontstaat een vast patroon. Daar kun je wel iets over zeggen."
+        "vraag": "Waarom zegt een model met toeval toch iets zinnigs, ook al kun je één rit niet voorspellen?",
+        "antwoord": "Over veel ritten ontstaat een vast patroon: de balken en het gemiddelde veranderen bijna niet meer. Daarover kun je wel iets zeggen."
       }
     ],
     "kern": "Eén rit voorspel je niet, veel ritten wel. Het gemiddelde en de verdeling van veel ritten zijn stabiel."

@@ -1,56 +1,52 @@
-# Brief: a page per visualisation (verkennen.json)
+# Brief: visualisation pages that explain themselves (verkennen.json)
 
-Goal: every visualisation in the lessons also gets its own page on informatica.cashil.dev (`/vis/<code>/<slug>/`), so students can open it without the slides, play with it, and really grasp the idea. The site builds those pages from one file per lesson: `verkennen.json`. Your job is to write that file for each lesson in your group.
+Every visualisation in the lessons has its own page on informatica.cashil.dev (`/vis/<code>/<slug>/`), built from one file per lesson: `verkennen.json`. The first round wrote those pages. Casper looked at them as a student would and found them unclear (12 December 2026). This round makes every page a **self-contained explanation of one concept**:
+
+- A student who never had the lesson, and never had the lessons before it, understands the page. Teachers mix the domains in any order, so a page may assume nothing beyond general knowledge of a 15-year-old. Every term the page needs is explained on the page.
+- The animation tells its own story: at every step the student can read what just happened and why.
+- The Dutch reads naturally, as a good teacher would say it out loud.
+- The title is only the topic.
 
 ## Read first
 
-1. `AGENTS.md` (this project): language rule (everything students see is Dutch), the lesson layout.
-2. The format: the header comment of `scripts/vis-data.mjs`.
-3. The exemplar: `lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/verkennen.json`. Match its depth and tone.
-4. How the page works: `scripts/vis/Verkenner.vue`. The component sits on a 960px wide "slide" stage. If the slide sets `clicks:`, the page shows step controls (Vorige, Volgende, a slider, Speel af) and the component gets `$clicks` exactly as in the deck. `instellingen` adds a "Probeer zelf" form that changes props and remounts the component.
+1. `AGENTS.md` in this project (language rule, layout, the `/vis/` section).
+2. The format: the header comment of `scripts/vis-data.mjs`. New fields: `begrippen` and `onderschriften`.
+3. `briefs/natuurlijk-nederlands.md`: the checklist for natural Dutch. It applies to every word you write.
+4. The example: `lessen/E-architectuur/E1-decompositie/E1.6-pakketjes-en-lagen/verkennen.json`, entry `LagenReis` (title, begrippen, intro). Its component tells the steps itself, so it needs no `onderschriften`.
+5. How the page works: `scripts/vis/Verkenner.vue`. Order on the page: title and intro, "Wat je moet weten" (begrippen), the visualisation with its caption per step, the step controls and a speed control, "Probeer zelf" (settings), "Probeer dit" (opdrachten with a fold-out answer), "Waar het om gaat" (kern).
 
-## Per lesson
+## Per page
 
-1. Read `lesplan.md` (the goal, the one discovery, the misconceptions and what wrong answers mean) and `slides.md` (where each component is used, with which props and `clicks:`).
-2. Read the source of every component the slides use: the lesson's `components/*.vue` and, for addon components (`CodeSpoor`, `GeheugenSpoor`, `LijstSpoor`, `ObjectSpoor`, `Vangnet`, `Voorspel`), the slide's props. Know exactly what it shows at each step and what each prop does.
-3. Decide which ones get a page. **Yes**: anything that shows or lets you explore the lesson's idea: simulations, step-by-step traces (also `CodeSpoor` and friends when the trace teaches something), interactive demos, diagrams that change with input. **No**: planning boards, milestones, rubrics, checklists, `Route`, timers, quiz-only components, decorative pictures, and anything that only makes sense with the teacher talking over it. A lesson with nothing worth a page gets `[]` (write the file anyway, so we know it was looked at).
-4. If one component appears on several slides with different props, pick the slide that teaches most (`"dia": <slide number, 1-based, counting the first slide after the headmatter as 1>`), or make one entry per use when each shows something different (each with its own slug). The page uses that slide's props, its `<script setup>` data and its `clicks:`.
-5. Write the entry.
+Read the lesson's `lesplan.md` (goal, the one discovery, misconceptions), the slide that uses the component, and the component's source. Know exactly what it shows at every step. Then rewrite the entry:
 
-## The text (Dutch, for havo/vwo students of 15 to 17)
+- **`titel`**: the topic, as a student would look it up: "Binair zoeken", "Merge sort", "RGB-kleuren", "Het lagenmodel", "Stapel en wachtrij", "Variabelen overschrijven". At most 40 characters, no `?`, `:` or `!` (`check_lessen.py` enforces this), no "in 3D", no sentence. Two pages in one lesson get two different topics.
+- **`slug`**: the title in kebab case (`binair-zoeken`), unique within the lesson.
+- **`intro`** (3 to 5 sentences): first the idea itself, from scratch, in one or two plain sentences: what it is and why it matters. Then what you see on the screen, then what to do first (name the controls by their label: **Volgende**, the component's own buttons). Never refer to the lesson, a slide, "hiervoor", "zoals je weet" or another page.
+- **`begrippen`** (0 to 5): every term the page uses that a student without the lesson may not know, explained from zero in one or two sentences (`{ "term": "Index", "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0." }`). Leave out terms the intro or the animation already explain, and everyday words.
+- **`onderschriften`**: one caption per step, **exactly `stappen + 1` entries** (step 0 is the start). Write them whenever the visualisation has steps and the component does not itself say in words what happens at each step. Step 0: what you see and what to watch. Every next step: what changed and why, in one or two sentences, with the real values from the component. Check every caption against the component code and the screenshots (see Check). Leave the field out when the component already narrates each step in a sentence (for example `CodeSpoor` with its `zeg` texts, or a component with its own text line).
+- **`opdrachten`** (2 to 5): predict, then check; change a setting and compare; find the case where it breaks; explain why. They need nothing outside the page. Each `antwoord` gives what the student should see or conclude, with the real numbers: **work out every number from the component's code and props; never guess.**
+- **`kern`** (1 or 2 sentences): the one idea, in words a student could repeat in a test.
+- **Drop a page** when it repeats what another page in the same lesson shows better, or when it cannot be understood on its own even with begrippen and captions (it only works with a teacher talking over it). A lesson may end up with `[]`.
+- Keep `component`, `dia`, `props`, `stappen`, `stappenMax` and `instellingen` unless they are wrong. Settings labels and `uitleg` follow the same language rules.
 
-Write for a student alone at home who missed the lesson. Plain spoken Dutch, short sentences, "je". Only use a term the lesson itself introduces. No teacher talk ("de klas", "wisbordje", "ik klik").
+Markdown is allowed in intro, begrippen, captions, opdrachten and kern (`**bold**`, `` `code` ``). No links.
 
-- `titel`: at most about 8 words; what you can explore ("Binair zoeken, stap voor stap"). It may be a question.
-- `intro` (2 to 4 sentences): what you see on the screen and what to do first. Name the controls by their label (**Volgende**, the component's own buttons).
-- `opdrachten` (2 to 5): things to try that lead to the discovery. Good kinds: predict, then check ("Voorspel eerst… klik daarna…"); change a setting and compare; find the edge case where it breaks; explain why. Each `antwoord` says what the student should see or conclude, with the real numbers. **Work out every number from the component's code and props; never guess.** If you can't be sure, change the question.
-- `kern` (1 or 2 sentences): the one idea, in words a student could repeat in a test.
-- Markdown is allowed (`**bold**`, `` `code` ``). No links.
+## Components
 
-## Settings (`instellingen`) and steps
+You may fix the **Dutch text students see** inside a lesson's own components (`lessen/.../components/*.vue`): labels, step sentences, button text. Fix it when it is awkward, uses teacher-only talk ("zoals in de klas", "de docent"), or refers to the lesson or a slide. The same text shows in the deck, so it must still be right there. Change only text between quotes or in the template, never code, numbers, layout or behaviour. Never touch `addon/` or `scripts/`. Report every component you changed.
 
-- Only add a setting when changing that prop teaches something, and the component handles every value you allow. Check the code: sorted input, lengths that fit 960px, ranges, division by zero, values the component assumes (e.g. a prop it indexes into). Set `min`/`max`/`stap` to keep it safe; lists take `max` as their maximum length. For a fixed set of values use `"opties": [...]`.
-- Allowed prop types: number, string, boolean, a list of numbers or strings. Never expose an object or a list of objects.
-- `label` in Dutch for students; `uitleg` one short line (what to fill in).
-- When the number of steps depends on the settings, set `stappenMax` to the largest number of steps any allowed value can need (extra steps simply show the end state).
-- Only set `stappen` when the slide's `clicks:` is missing or wrong for this component on its own (watch the `at` prop: some components start counting at click `at`).
-- Use `props` only to fix or improve the example (e.g. a slide that passes `$clicks`-based props you'd rather freeze). Props from the slide are used automatically.
+## Check
 
-## Check your work
-
-- `node scripts/vis-test.mjs <codes, comma separated>` builds your lessons' pages in a private folder and opens each one in Chromium at step 0, at the last step, and once with every setting changed. Fix every `FOUT`. Several agents run it at once; that's fine.
-- Look at the screenshots it writes to `dist/vis-test/shots/<code>_<slug>_0.png`, `_eind.png` and `_zelf.png`, at least one per lesson and every one with settings. Is the picture what your text says? Does something overflow or overlap?
-- `python3 scripts/check_lessen.py` must pass.
+- `node scripts/vis-test.mjs <codes, comma separated> --stil --kiek 1,2,3` builds your lessons' pages and opens each in Chromium. `--stil` shows the end state of animations, `--kiek` adds screenshots of those steps (`dist/vis-test/shots/<code>_<slug>_s<n>.png`, next to `_0`, `_eind` and `_zelf`). It reports a page as `FOUT` when the number of captions is wrong. Fix every `FOUT`. Look at the screenshots of every page with captions and check that each caption matches its picture.
+- `python3 scripts/check_lessen.py` must report no problem in your lessons (other agents' lessons may still fail while they work).
 
 ## Rules
 
-- Write only `verkennen.json` files in your own lessons. Don't change components, slides or scripts: if a component breaks on its own page or needs a change to be explorable, leave it out and report it.
-- Don't commit, don't build the site, don't deploy.
-- No real student names or data.
+- Write only in your own lessons: `verkennen.json` and, for text only, the lesson's own components. Don't commit, build the site or deploy.
+- No real student names or data. Everything students see is Dutch.
 
-## Report back
+## Report back (in English, short)
 
-Per lesson, briefly: which components got a page and which were left out (one-word reason). Then:
-
-1. Components that break or look wrong on their own page, with the error.
-2. **3D candidates**: visualisations where a 3D version (Three.js) would genuinely help understanding, not just look nicer, for example physical things (the parts of a computer, a hard disk, a network of machines, a circuit board) or ideas with real depth (layers, stacks, a 3D grid). One line each: lesson, component, why 3D helps.
+1. Per lesson: pages kept, pages dropped (one-word reason), components whose text you changed.
+2. Pages you kept that still depend too much on outside knowledge or a teacher, and what the component would need.
+3. **Missing concepts**: read your domains in `curriculum.md` (the subdomains and what students must be able to do) and list the important concepts that have **no page at all** yet. One line each: domain, concept, which lesson covers it, and what a visualisation would show to make it click.

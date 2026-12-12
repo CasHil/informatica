@@ -2,14 +2,36 @@
   {
     "component": "Zoekgebied",
     "dia": 3,
-    "slug": "waar-zit-de-fout",
-    "titel": "Dezelfde fout, twee manieren van bouwen",
-    "intro": "Finn en Yara bouwen hetzelfde programma en krijgen dezelfde foute uitvoer: Noor heeft 1 spul, maar dat moet 2 zijn. Elk blok is een stuk van het programma, zo hoog als het aantal regels. Ga met **Volgende** door de stappen en kijk hoe groot het zoekgebied is.",
+    "slug": "vaak-testen-tijdens-het-bouwen",
+    "titel": "Vaak testen tijdens het bouwen",
+    "intro": "Als een programma iets verkeerds doet, moet je zoeken waar de fout zit. Hoe meer nieuwe code je nog nooit hebt uitgevoerd, hoe meer je moet nalezen. Hier bouwen twee leerlingen hetzelfde programma, dat bijhoudt wie welke spullen heeft geleend, en ze krijgen dezelfde foute uitkomst: het scherm zegt 1 spul, het hoort er 2 te zijn. Finn typte alles en voerde één keer uit, Yara voerde uit na elke functie. Klik op **Volgende** en kijk hoeveel regels elk van hen moet nalezen.",
+    "begrippen": [
+      {
+        "term": "Functie",
+        "uitleg": "Een stukje code met een naam dat één klus doet. Een programma bestaat vaak uit een paar functies en een hoofdprogramma dat ze aanroept."
+      },
+      {
+        "term": "Zoekgebied",
+        "uitleg": "De regels code waarin de fout nog kan zitten. Hoe kleiner, hoe sneller je hem vindt."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 1. Finn typte alles en voerde één keer uit. Hoeveel regels moet hij nalezen?", "antwoord": "31: alle blokken samen (4 + 5 + 6 + 16 regels). Hij weet niet welk deel werkte, dus de fout kan overal zitten." },
-      { "vraag": "Ga naar stap 2. Yara voerde uit na elke functie. Hoeveel regels moet zij nalezen, en waarom zo weinig?", "antwoord": "6, alleen `tel_spullen`. De eerste twee functies werkten al toen ze ze testte, dus de fout zit in de functie die nieuw is." },
-      { "vraag": "Hoeveel keer zo groot is het zoekgebied van Finn als dat van Yara?", "antwoord": "Ruim 5 keer zo groot: 31 tegen 6 regels. En in een groter programma wordt dat verschil nog groter." },
-      { "vraag": "Ga naar stap 3 en lees de zin onder de blokken. Waar zoek je als iets niet werkt?", "antwoord": "In wat nieuw is sinds de laatste keer dat het werkte." }
+      {
+        "vraag": "Ga naar stap 1. Finn typte alles en voerde één keer uit. Hoeveel regels moet hij nalezen?",
+        "antwoord": "31: alle blokken samen (4 + 5 + 6 + 16 regels). Hij weet niet welk deel werkte, dus de fout kan overal zitten."
+      },
+      {
+        "vraag": "Ga naar stap 2. Yara voerde uit na elke functie. Hoeveel regels moet zij nalezen, en waarom zo weinig?",
+        "antwoord": "6, alleen `tel_spullen`. De eerste twee functies werkten al toen ze ze testte, dus de fout zit in de functie die nieuw is."
+      },
+      {
+        "vraag": "Hoeveel keer zo groot is het zoekgebied van Finn als dat van Yara?",
+        "antwoord": "Ruim 5 keer zo groot: 31 tegen 6 regels. En in een groter programma wordt dat verschil nog groter."
+      },
+      {
+        "vraag": "Ga naar stap 3 en lees de zin onder de blokken. Waar zoek je als iets niet werkt?",
+        "antwoord": "In wat nieuw is sinds de laatste keer dat het werkte."
+      }
     ],
     "kern": "Voer je programma vaak uit, na elke functie die je afmaakt. Dan zit de fout altijd in het stuk dat nieuw is, en hoef je maar een klein stuk na te lezen."
   },
@@ -17,14 +39,43 @@
     "component": "FunctieTest",
     "dia": 7,
     "slug": "een-functie-los-testen",
-    "titel": "Eerst de tests, dan uitvoeren",
-    "intro": "Links staat de functie `tel_spullen`, rechts de proefgegevens en een testtabel. De tests komen er eerst, met wat je verwacht. Pas daarna wordt de functie uitgevoerd. Ga met **Volgende** door de stappen.",
+    "titel": "Een functie los testen",
+    "intro": "Een functie test je los van de rest van het programma, voordat je verder bouwt. Je schrijft eerst op wat je verwacht en voert dan pas uit. Hier staat de functie `tel_spullen`, die telt hoeveel spullen iemand van je geleend heeft. Rechts staan de proefgegevens en een tabel met tests. Klik op **Volgende** en kijk welke tests kloppen.",
+    "begrippen": [
+      {
+        "term": "Test",
+        "uitleg": "Een aanroep van de functie waarvan je de goede uitkomst al weet, zodat je kunt zien of de functie klopt."
+      },
+      {
+        "term": "Randgeval",
+        "uitleg": "Een bijzonder geval waar functies vaak mis mee gaan, zoals een lege lijst, of iemand die helemaal niet voorkomt."
+      },
+      {
+        "term": "None",
+        "uitleg": "De waarde die Python teruggeeft als een functie geen `return` bereikt. Het betekent: niets."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 1. Noor heeft twee spullen. Waarom zijn dit de drie tests, en wat verwacht je bij elke?", "antwoord": "Een gewoon geval (Noor: 2), en twee randgevallen: iemand zonder spullen (Sam: 0) en een lege lijst (0)." },
-      { "vraag": "Voorspel eerst hoeveel van de drie tests kloppen. Ga dan naar stap 2.", "antwoord": "Eén: de test met Sam (0). De andere twee kloppen niet: Noor geeft 1 in plaats van 2, en de lege lijst geeft `None` in plaats van 0." },
-      { "vraag": "Ga naar stap 3. Welke regel is fout, en wat is er mis mee?", "antwoord": "Regel 6, `return aantal`. Hij staat te ver naar rechts, dus in de lus. Na de eerste ronde stopt de functie al." },
-      { "vraag": "De test met Sam klopt, terwijl de functie fout is. Hoe kan dat? En waarom geeft de lege lijst `None`?", "antwoord": "Het eerste spul is van Noor, niet van Sam: `aantal` blijft 0 en de functie stopt met 0, toevallig goed. Bij een lege lijst draait de lus niet, dus de `return` wordt nooit bereikt en komt er `None` uit." },
-      { "vraag": "Ga naar stap 4. Wat is er veranderd, en wat zegt de tabel?", "antwoord": "De `return` staat nu onder de lus. Alle drie de tests zijn goed." }
+      {
+        "vraag": "Ga naar stap 1. Noor heeft twee spullen. Waarom zijn dit de drie tests, en wat verwacht je bij elke?",
+        "antwoord": "Een gewoon geval (Noor: 2), en twee randgevallen: iemand zonder spullen (Sam: 0) en een lege lijst (0)."
+      },
+      {
+        "vraag": "Voorspel eerst hoeveel van de drie tests kloppen. Ga dan naar stap 2.",
+        "antwoord": "Eén: de test met Sam (0). De andere twee kloppen niet: Noor geeft 1 in plaats van 2, en de lege lijst geeft `None` in plaats van 0."
+      },
+      {
+        "vraag": "Ga naar stap 3. Welke regel is fout, en wat is er mis mee?",
+        "antwoord": "Regel 6, `return aantal`. Hij staat te ver naar rechts, dus in de lus. Na de eerste ronde stopt de functie al."
+      },
+      {
+        "vraag": "De test met Sam klopt, terwijl de functie fout is. Hoe kan dat? En waarom geeft de lege lijst `None`?",
+        "antwoord": "Het eerste spul is van Noor, niet van Sam: `aantal` blijft 0 en de functie stopt met 0, toevallig goed. Bij een lege lijst draait de lus niet, dus de `return` wordt nooit bereikt en komt er `None` uit."
+      },
+      {
+        "vraag": "Ga naar stap 4. Wat is er veranderd, en wat zegt de tabel?",
+        "antwoord": "De `return` staat nu onder de lus. Alle drie de tests zijn goed."
+      }
     ],
     "kern": "Test een functie los voordat je verder bouwt, met een gewoon geval en randgevallen, en schrijf eerst op wat je verwacht. Een test die toevallig klopt, bewijst weinig: daarom heb je meer dan één nodig."
   }

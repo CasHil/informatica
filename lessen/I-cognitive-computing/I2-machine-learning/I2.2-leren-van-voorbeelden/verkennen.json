@@ -2,9 +2,19 @@
   {
     "component": "LijnPassen",
     "dia": 4,
-    "slug": "welke-lijn-past-het-best",
-    "titel": "Welke lijn past het best?",
-    "intro": "Acht leerlingen: de uren die ze oefenden en het cijfer dat ze haalden. De lijn wordt vastgelegd door twee knoppen, **a** en **b**. Draai eraan met de **+** en **−** knoppen en kijk hoe de lijn beweegt. Vink daarna **Toon afstanden** en **Toon totale fout** aan.",
+    "slug": "een-lijn-door-punten",
+    "titel": "Een lijn door punten",
+    "intro": "Een computer kan leren door een lijn zo te leggen dat hij zo goed mogelijk bij gegevens past. Hier zijn de gegevens acht leerlingen: de uren die ze oefenden (horizontaal) en het cijfer dat ze haalden (verticaal). Elke gele stip is een leerling. De lijn wordt vastgelegd door twee getallen, **a** en **b**. Draai ze met de knoppen **+** en **−** en kijk hoe de lijn beweegt. Vink daarna **Toon afstanden** en **Toon totale fout** aan.",
+    "begrippen": [
+      {
+        "term": "a en b",
+        "uitleg": "Twee getallen die een lijn vastleggen: de lijn is y = a · x + b. Het getal a zegt hoeveel het cijfer stijgt per uur oefenen, b is het cijfer bij 0 uur."
+      },
+      {
+        "term": "Totale fout",
+        "uitleg": "Een getal dat zegt hoe slecht een lijn past. Je rekent per stip hoe ver de lijn ernaast zit en telt dat bij elkaar op. Hoe kleiner de fout, hoe beter de lijn past."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Zet de lijn zo dat hij volgens jou zo goed mogelijk door de punten loopt. Welke waarden van a en b heb je?",
@@ -27,14 +37,24 @@
   },
   {
     "component": "FoutSpoor",
-    "slug": "de-fout-van-een-lijn-uitrekenen",
-    "titel": "De fout van een lijn uitrekenen",
-    "intro": "Je ziet acht punten en een lijn. Per punt reken je uit hoe ver de lijn ernaast zit: het verschil tussen wat de lijn voorspelt en het echte cijfer. Dat verschil kwadrateer je, en dan tel je alles op. Ga met **Volgende** punt voor punt door de tabel.",
+    "slug": "de-fout-van-een-lijn",
+    "titel": "De fout van een lijn",
+    "intro": "Hoe goed een lijn past bij een groep punten, druk je uit in één getal: de fout. Je ziet acht stippen (uren geoefend en het cijfer dat de leerling haalde) en een lijn die voor elk aantal uren een cijfer voorspelt. Per stip reken je uit hoe ver de lijn eronder of erboven zit, en je kwadrateert dat verschil. Alle kwadraten samen zijn de fout. Ga met **Volgende** stip voor stip door de tabel.",
+    "begrippen": [
+      {
+        "term": "Voorspelling",
+        "uitleg": "Het cijfer dat de lijn geeft bij een aantal uren. Bij a = 0,5 en b = 3 is dat 0,5 maal het aantal uren plus 3."
+      },
+      {
+        "term": "Kwadraat",
+        "uitleg": "Een getal met zichzelf vermenigvuldigen. Het kwadraat van -1,5 is 2,25. Een kwadraat is nooit negatief."
+      }
+    ],
     "stappenMax": 10,
     "instellingen": {
       "a": {
         "label": "a: hoe steil de lijn loopt",
-        "uitleg": "Kies een waarde.",
+        "uitleg": "Hoeveel het voorspelde cijfer stijgt voor elk uur extra oefenen.",
         "opties": [
           0.3,
           0.5,
@@ -44,7 +64,7 @@
       },
       "b": {
         "label": "b: waar de lijn begint",
-        "uitleg": "Een getal van 0 tot 5.",
+        "uitleg": "Het voorspelde cijfer bij 0 uur oefenen, een getal van 0 tot 5.",
         "min": 0,
         "max": 5,
         "stap": 0.1
@@ -72,9 +92,15 @@
   },
   {
     "component": "ZoekSpoor",
-    "slug": "de-computer-probeert-alle-lijnen",
-    "titel": "De computer probeert alle lijnen",
-    "intro": "Een computer weet niet welke lijn goed is, maar kan heel snel proberen. Hij probeert voor elke waarde van a alle waarden van b en onthoudt de lijn met de kleinste fout. Ga met **Volgende** door de stappen. De grijze lijnen zijn de beste lijnen van eerdere stappen.",
+    "slug": "alle-lijnen-proberen",
+    "titel": "Alle lijnen proberen",
+    "intro": "Een computer weet niet welke lijn het best bij de punten past, maar hij kan heel snel proberen. Hij legt een lijn met twee getallen, **a** (hoe steil) en **b** (waar de lijn begint), en rekent uit hoe groot de fout is: hoe slecht de lijn bij de punten past. Voor elke waarde van a probeert hij alle waarden van b en onthoudt de lijn met de kleinste fout. Ga met **Volgende** door de stappen. De lichte lijnen zijn de beste lijnen van eerdere stappen.",
+    "begrippen": [
+      {
+        "term": "Fout",
+        "uitleg": "Een getal dat zegt hoe slecht een lijn bij de punten past: hoe kleiner, hoe beter. Je telt de kwadraten van de afstanden tussen lijn en punten op."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar de teller \"geprobeerd\" bij de laatste stap. Hoeveel lijnen heeft de computer geprobeerd?",

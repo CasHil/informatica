@@ -1,26 +1,85 @@
 [
   {
     "component": "EffectKaarten",
-    "slug": "negen-reacties-op-een-melding",
-    "titel": "Negen reacties op één melding",
-    "intro": "De app Taaltik (verzonnen) stuurt Noor: je reeks van 12 dagen is bijna weg, nog 2 uur. Bovenaan staat steeds één reactie van Noor. Bedenk in welke van de drie groepen hij hoort, en klik dan op **Volgende**. Dan staat de kaart in zijn groep en komt de volgende.",
-    "opdrachten": [
-      { "vraag": "De eerste kaart is: Ik schrik even. In welke groep hoort hij? Waar kijk je naar?", "antwoord": "In de groep met gevoelens (groep 3). Het gaat om wat Noor voelt, niet om wat hij doet of denkt." },
-      { "vraag": "Kijk bij elke kaart naar het werkwoord in de zin (schrik, open, zie, snap, zet). Bij welke groep hoort welk soort werkwoord?", "antwoord": "Voelen: ik schrik, ik word gestrest, ik heb zin. Doen: ik open de app, ik doe een oefening, ik zet een wekker. Denken: ik zie dat er 2 uur bij staat, ik snap, ik onthoud." },
-      { "vraag": "Ga naar de laatste stap. Hoe heten de drie groepen, en hoeveel kaarten staan er in elke groep?", "antwoord": "Denken, Doen en Voelen, elk met 3 kaarten. Eén melding heeft dus effect op wat je denkt, wat je doet en wat je voelt." }
+    "slug": "denken-doen-en-voelen",
+    "titel": "Denken, doen en voelen",
+    "intro": "Een ontwerpkeuze, bijvoorbeeld een melding, heeft effect op drie dingen: wat je denkt, wat je doet en wat je voelt. De app Taaltik (verzonnen) leert je een taal en telt je reeks: het aantal dagen achter elkaar dat je geoefend hebt. Taaltik stuurt Noor: je reeks van 12 dagen is bijna weg, nog 2 uur. Bovenaan staat steeds één reactie van Noor. Bedenk in welke van de drie groepen hij hoort en klik dan op **Volgende**. Dan staat de kaart in zijn groep en komt de volgende.",
+    "begrippen": [
+      {
+        "term": "Melding",
+        "uitleg": "Een bericht dat een app op je telefoon laat verschijnen, ook als je de app niet open hebt."
+      },
+      {
+        "term": "Reeks",
+        "uitleg": "Het aantal dagen achter elkaar dat je iets hebt gedaan, bijvoorbeeld geoefend in een app. Mis je een dag, dan begint de reeks opnieuw."
+      }
     ],
-    "kern": "Een ontwerpkeuze heeft effect op drie dingen: wat je denkt, wat je doet en wat je voelt. Je kunt elke reactie in één van die drie groepen zetten."
+    "onderschriften": [
+      "Taaltik stuurt Noor: je reeks van 12 dagen is bijna weg, nog 2 uur. Noor reageert op negen manieren. Ze komen één voor één. Er zijn drie groepen, nog zonder naam.",
+      "Eerste reactie: Ik schrik even. In welke groep hoort deze?",
+      "Ik schrik even staat in groep 3: het gaat om wat Noor voelt. Nieuwe reactie: Ik open de app meteen.",
+      "Ik open de app meteen staat in groep 2: Noor doet iets. Nieuwe reactie: Ik zie dat er 2 uur bij staat.",
+      "Ik zie dat er 2 uur bij staat staat in groep 1: het gaat om wat Noor opmerkt, in zijn hoofd. Nieuwe reactie: Ik snap dat mijn reeks weg is als ik niet speel.",
+      "Ik snap dat mijn reeks weg is staat ook in groep 1: een gedachte. Nieuwe reactie: Ik word een beetje gestrest.",
+      "Ik word een beetje gestrest staat in groep 3, bij de gevoelens. Nieuwe reactie: Ik doe snel nog één oefening.",
+      "Ik doe snel nog één oefening staat in groep 2: Noor doet iets. Nieuwe reactie: Ik heb zin om mijn reeks te houden.",
+      "Ik heb zin om mijn reeks te houden staat in groep 3: een gevoel. Nieuwe reactie: Ik zet een wekker voor morgen.",
+      "Ik zet een wekker voor morgen staat in groep 2: een handeling. Laatste reactie: Ik onthoud dat ik elke dag moet oefenen.",
+      "Ik onthoud dat ik elke dag moet oefenen staat in groep 1. Nu staan alle negen reacties in een groep, drie per groep.",
+      "De groepen krijgen een naam. Groep 1 is Denken (wat je opmerkt en snapt), groep 2 is Doen (wat je doet) en groep 3 is Voelen (wat je voelt)."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "De eerste kaart is: Ik schrik even. In welke groep hoort hij? Waar kijk je naar?",
+        "antwoord": "In de groep met gevoelens (groep 3). Het gaat om wat Noor voelt, niet om wat hij doet of denkt."
+      },
+      {
+        "vraag": "Kijk bij elke kaart naar het werkwoord in de zin (schrik, open, zie, snap, zet). Bij welke groep hoort welk soort werkwoord?",
+        "antwoord": "Voelen: ik schrik, ik word gestrest, ik heb zin. Doen: ik open de app, ik doe een oefening, ik zet een wekker. Denken: ik zie dat er 2 uur bij staat, ik snap, ik onthoud."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Hoe heten de drie groepen, en hoeveel kaarten staan er in elke groep?",
+        "antwoord": "Denken, Doen en Voelen, elk met 3 kaarten. Eén melding heeft dus effect op wat je denkt, wat je doet en wat je voelt."
+      }
+    ],
+    "kern": "Een ontwerpkeuze heeft effect op drie dingen: wat je denkt, wat je doet en wat je voelt. Je kunt elke reactie in een van die drie groepen zetten."
   },
   {
     "component": "EffectBanen",
     "dia": 10,
-    "slug": "van-ontwerpkeuze-naar-denken-doen-voelen",
-    "titel": "Van ontwerpkeuze naar denken, doen en voelen",
-    "intro": "Bovenaan staat een ontwerpkeuze: een melding van Taaltik. Daaronder komen met **Volgende** de effecten, een voor een, elk met een soort: denken, doen of voelen. Elk effect volgt uit het vorige.",
+    "slug": "een-keten-van-effecten",
+    "titel": "Een keten van effecten",
+    "intro": "Eén ontwerpkeuze kan een hele keten van effecten in gang zetten: eerst denk je iets, dan voel je iets, dan doe je iets. Bovenaan staat de ontwerpkeuze: een melding van Taaltik, een app waarmee je een taal oefent en een reeks bijhoudt (het aantal dagen achter elkaar dat je geoefend hebt). Daaronder komen met **Volgende** de effecten, een voor een, elk met een soort: denken, doen of voelen. Elk effect volgt uit het vorige.",
+    "begrippen": [
+      {
+        "term": "Melding",
+        "uitleg": "Een bericht dat een app op je telefoon laat verschijnen, ook als je de app niet open hebt."
+      },
+      {
+        "term": "Denken, doen en voelen",
+        "uitleg": "De drie soorten effect van een ontwerpkeuze: wat je denkt, wat je doet en wat je voelt. Alleen wat je doet, kun je zien."
+      }
+    ],
+    "onderschriften": [
+      "De ontwerpkeuze: Taaltik meldt dat je reeks van 12 dagen bijna weg is, nog 2 uur. Welke effecten verwacht je, in welke volgorde?",
+      "Eerste effect, denken: Ik snap: speel ik niet, dan ben ik mijn reeks kwijt. Dat is een gedachte, die zit in je hoofd.",
+      "Tweede effect, voelen: Ik schrik en word gestrest. Het volgt uit de gedachte dat de reeks weg kan zijn.",
+      "Derde effect, doen: Ik open de app en doe één oefening. Het gevoel zet iemand in beweging. Dit is het enige effect dat je kunt zien.",
+      "Vierde effect, voelen: Ik ben opgelucht. De reeks is gered. Eén melding heeft een hele keten in gang gezet."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat denkt iemand bij de melding je reeks van 12 dagen is bijna weg? Klik dan op **Volgende**.", "antwoord": "Ik snap: speel ik niet, dan ben ik mijn reeks kwijt. Dat is een gedachte, het zit in je hoofd (denken)." },
-      { "vraag": "Ga door tot het eind. In welke volgorde komen denken, voelen en doen?", "antwoord": "Eerst denken, dan voelen (ik schrik en word gestrest), dan doen (ik open de app en doe één oefening) en dan weer voelen (opgelucht, de reeks is gered). Eén keuze zet een hele keten van effecten in gang." },
-      { "vraag": "Een camera kan alleen één van de drie soorten filmen. Welke, en waarom?", "antwoord": "Doen: je ziet iemand de app openen. Denken en voelen zitten in het hoofd en zie je niet." }
+      {
+        "vraag": "Voorspel eerst: wat denkt iemand bij de melding je reeks van 12 dagen is bijna weg? Klik dan op **Volgende**.",
+        "antwoord": "Ik snap: speel ik niet, dan ben ik mijn reeks kwijt. Dat is een gedachte, het zit in je hoofd (denken)."
+      },
+      {
+        "vraag": "Ga door tot het eind. In welke volgorde komen denken, voelen en doen?",
+        "antwoord": "Eerst denken, dan voelen (ik schrik en word gestrest), dan doen (ik open de app en doe één oefening) en dan weer voelen (opgelucht, de reeks is gered). Eén keuze zet een hele keten van effecten in gang."
+      },
+      {
+        "vraag": "Een camera kan alleen één van de drie soorten filmen. Welke, en waarom?",
+        "antwoord": "Doen: je ziet iemand de app openen. Denken en voelen zitten in het hoofd en zie je niet."
+      }
     ],
     "kern": "Een ontwerpkeuze zet een keten van effecten in gang: eerst denken, dan voelen, dan doen. Alleen wat je doet, kun je zien."
   }

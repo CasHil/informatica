@@ -1,9 +1,9 @@
 [
   {
     "component": "Campagne",
-    "slug": "het-nepbericht-naar-twee-bedrijven",
-    "titel": "Hetzelfde nepbericht naar twee bedrijven",
-    "intro": "Een verzonnen nepbericht gaat naar een kleine bakkerij (10 mensen) en naar een grote keten (100 mensen). Elke medewerker klikt met kans 5 procent: 1 op de 20. Elke stap is één nieuw nepbericht. Gele stippen zijn mensen die klikten. Onder elk bedrijf staat hoe vaak er minstens één klikte. Ga met **Volgende** door de 8 berichten.",
+    "slug": "nepbericht-naar-twee-bedrijven",
+    "titel": "Kans bij grote groepen",
+    "intro": "Hoe groter een groep, hoe groter de kans dat er iemand een fout maakt, ook als elk persoon maar zelden fout zit. Hier gaat een verzonnen nepbericht naar een kleine bakkerij van 10 mensen en naar een grote keten van 100 mensen. Elke medewerker klikt met 5 procent kans op de link, dus 1 op de 20 keer. Elke klik op **Volgende** is een nieuw nepbericht naar dezelfde twee bedrijven. Gele stippen klikten. Onder elk bedrijf staat bij hoeveel berichten minstens één persoon klikte.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst bij elk bericht: gaat het links mis (minstens één klikt)? En rechts? Klik daarna en vergelijk met je gok.",
@@ -22,13 +22,34 @@
         "antwoord": "De aanvaller heeft maar één klik nodig, de verdediging heeft iedereen nodig, elke keer. Eén misser is genoeg."
       }
     ],
-    "kern": "Als iedereen af en toe een misser maakt, gaat het met genoeg mensen elke keer mis. Eén misser is genoeg voor de aanvaller."
+    "kern": "Als iedereen af en toe een misser maakt, gaat het met genoeg mensen elke keer mis. Eén misser is genoeg voor de aanvaller.",
+    "begrippen": [
+      {
+        "term": "Nepbericht",
+        "uitleg": "Een bericht dat doet alsof het van iemand anders komt, bijvoorbeeld van de baas, om mensen op een link te laten klikken."
+      },
+      {
+        "term": "Kans",
+        "uitleg": "Hoe vaak iets gemiddeld gebeurt. Een kans van 5 procent is 1 op de 20."
+      }
+    ],
+    "onderschriften": [
+      "Twee bedrijven, nog geen bericht. Links 10 mensen, rechts 100. Elk klikt met kans 1 op 20.",
+      "Bericht 1. Links klikte niemand, rechts klikten 5 mensen. Rechts ging het al mis.",
+      "Bericht 2. Links klikten 2 mensen, rechts 5. Beide bedrijven zijn nu misgegaan (links 1 van 2).",
+      "Bericht 3. Links klikte 1 persoon, rechts 3. Links 2 van 3 misgegaan, rechts 3 van 3.",
+      "Bericht 4. Links klikte niemand, rechts 5 mensen. Links nog steeds 2, rechts 4.",
+      "Bericht 5. Links klikte niemand, rechts weer 5. Links 2 van 5, rechts 5 van 5.",
+      "Bericht 6. Links klikte 1 persoon, rechts 4. Links 3 van 6, rechts 6 van 6.",
+      "Bericht 7. Links klikte niemand, rechts 3 mensen. Links 3 van 7, rechts 7 van 7.",
+      "Bericht 8. Links klikte niemand, rechts 6 mensen. Eindstand: links 3 van 8 berichten misgegaan, rechts 8 van 8."
+    ]
   },
   {
     "component": "KansBalk",
-    "slug": "hoe-meer-mensen-hoe-groter-de-kans",
-    "titel": "Hoe groot is de kans op minstens één misser?",
-    "intro": "Elke persoon heeft een kleine kans op een misser, bijvoorbeeld 5%. Bij elke rij staat een groep mensen. De donkere balk is de kans dat niemand een misser maakt. De gele balk is de kans dat minstens één persoon een misser maakt, met het percentage rechts. Ga met **Volgende** naar grotere groepen.",
+    "slug": "kans-op-minstens-een-misser",
+    "titel": "Kans op minstens één misser",
+    "intro": "Hoe groter de groep, hoe groter de kans dat minstens één persoon een misser maakt, ook als elk persoon die kans maar klein is. Hier heeft elke persoon 5% kans op een misser. Elke rij is een groep van een andere grootte. De donkere balk is de kans dat niemand een misser maakt, de gele balk de kans dat minstens één persoon dat doet, met het percentage rechts. Klik op **Volgende** voor een grotere groep en kijk hoe de gele balk groeit.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoe vol is de gele balk bij 10 mensen? Klik daarna tot 10 mensen.",
@@ -47,13 +68,28 @@
         "antwoord": "Die krimpt bij elke persoon erbij met 5%: 95% van 95% van 95%, enzovoort. Bij 100 mensen blijft er bijna niets van over, en wat overblijft (de gele balk) is 99,4%."
       }
     ],
-    "kern": "De kans op niemand die een misser maakt krimpt bij elke persoon erbij met 5%. Wat overblijft, de kans op minstens één misser, groeit snel met de groep."
+    "kern": "De kans op niemand die een misser maakt krimpt bij elke persoon erbij met 5%. Wat overblijft, de kans op minstens één misser, groeit snel met de groep.",
+    "begrippen": [
+      {
+        "term": "Misser",
+        "uitleg": "Een fout van één persoon, zoals klikken op een link in een nepbericht."
+      }
+    ],
+    "onderschriften": [
+      "Eén persoon: 5% kans op een misser. De gele balk is nog klein.",
+      "Twee mensen: 9,8%. Net iets minder dan 2 keer 5%, want als allebei een misser maken, telt dat maar één keer.",
+      "Vijf mensen: 22,6%. De donkere balk (niemand) wordt korter.",
+      "Tien mensen: 40,1%. Bij 10 mensen is de kans op een misser al bijna de helft.",
+      "Twintig mensen: 64,2%. Meer kans dat het misgaat dan dat het goed blijft.",
+      "Vijftig mensen: 92,3%. Bijna zeker dat er iemand een misser maakt.",
+      "Honderd mensen: 99,4%. Er blijft bijna niets over van de donkere balk."
+    ]
   },
   {
     "component": "Soorten",
-    "slug": "drie-soorten-menselijke-fouten",
-    "titel": "Drie soorten menselijke fouten",
-    "intro": "Niet elke menselijke fout is hetzelfde. Bovenaan staan drie soorten. Ga met **Volgende** om per soort een voorbeeld en een oorzaak te zien.",
+    "slug": "soorten-menselijke-fouten",
+    "titel": "Soorten menselijke fouten",
+    "intro": "Niet elke menselijke fout in de beveiliging is hetzelfde. Er zijn er drie soorten: **misleiding**, **vergissing** en **omweg**. Bovenaan staan de drie namen. Met **Volgende** komt er eerst per soort een voorbeeld bij, daarna de oorzaak. Probeer bij elk voorbeeld eerst te bedenken waarom het misgaat.",
     "opdrachten": [
       {
         "vraag": "Kijk bij de voorbeelden: welke soort is een vergissing, en wat is het verschil met misleiding?",
@@ -68,13 +104,28 @@
         "antwoord": "Nee. De oorzaken zijn druk van een ander, haast of een lastig scherm, en een veilige weg die te veel moeite kost. Alle drie zijn menselijk."
       }
     ],
-    "kern": "Er zijn drie soorten menselijke fouten: misleiding, vergissing en omweg. Elke soort heeft een eigen oorzaak, en dus een eigen maatregel."
+    "kern": "Er zijn drie soorten menselijke fouten: misleiding, vergissing en omweg. Elke soort heeft een eigen oorzaak, en dus een eigen maatregel.",
+    "begrippen": [
+      {
+        "term": "Misleiding",
+        "uitleg": "Iemand zet je met opzet onder druk of liegt tegen je, zodat jij iets doet wat niet mag."
+      },
+      {
+        "term": "Wachtwoord op een geeltje",
+        "uitleg": "Een wachtwoord dat iemand op papier bij de computer bewaart omdat het anders te lastig te onthouden is."
+      }
+    ],
+    "onderschriften": [
+      "De drie soorten fouten, nog zonder uitleg.",
+      "Het voorbeeld per soort: een nepbericht van de rector (misleiding), een lijst die naar de verkeerde ontvanger gaat (vergissing) en een wachtwoord op een geeltje (omweg).",
+      "De oorzaak per soort: iemand zet je met opzet onder druk, haast of een lastig scherm, of de veilige weg kost te veel moeite."
+    ]
   },
   {
     "component": "Denkstappen",
-    "slug": "soort-oorzaak-maatregel",
-    "titel": "Soort, oorzaak, maatregel: een voorbeeld",
-    "intro": "Bovenaan staat een geval: een mail met 300 adressen gaat naar de verkeerde ontvanger. Daaronder komt per stap een vraag met het antwoord. Probeer eerst zelf te antwoorden voor je op **Volgende** klikt.",
+    "slug": "van-fout-naar-maatregel",
+    "titel": "Van fout naar maatregel",
+    "intro": "Bij een menselijke fout vraag je niet wie schuld heeft, maar wat er geraakt is, welke soort fout het is, wat de oorzaak was en welke maatregel past. Bovenaan staat een verzonnen geval: een medewerker mailt een lijst met 300 klantadressen naar de verkeerde ontvanger. Daaronder komt met elke klik op **Volgende** één vraag met het antwoord. Bedenk eerst zelf een antwoord voor je klikt.",
     "opdrachten": [
       {
         "vraag": "Welke eigenschap is geraakt, en welke soort fout is dit?",
@@ -89,6 +140,12 @@
         "antwoord": "Het systeem moet de fout opvangen: een waarschuwing bij een extern adres, de mail even vasthouden, een tweede paar ogen. Alleen zeggen 'let beter op' past niet: bij elke mail blijft er een kans op een vergissing."
       }
     ],
-    "kern": "Bij een menselijke fout vraag je eerst wat er geraakt is, dan welke soort en welke oorzaak, en kies je een maatregel die de fout opvangt in plaats van hem te verbieden."
+    "kern": "Bij een menselijke fout vraag je eerst wat er geraakt is, dan welke soort en welke oorzaak, en kies je een maatregel die de fout opvangt in plaats van hem te verbieden.",
+    "begrippen": [
+      {
+        "term": "Vertrouwelijkheid",
+        "uitleg": "Alleen de juiste mensen mogen gegevens zien. Gaan ze naar de verkeerde, dan is de vertrouwelijkheid geraakt."
+      }
+    ]
   }
 ]

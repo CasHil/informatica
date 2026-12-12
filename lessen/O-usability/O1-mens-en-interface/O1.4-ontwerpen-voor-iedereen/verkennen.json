@@ -1,54 +1,159 @@
 [
   {
     "component": "KleurBord",
-    "slug": "vertrekbord-met-kleur",
-    "titel": "Hetzelfde vertrekbord, vier manieren",
-    "intro": "Een vertrekbord waarop alleen de kleur van het bolletje zegt of een trein te laat is. Je ziet het eerst zoals jij het ziet. Met **Volgende** zie je hoe het eruitziet voor iemand die rood en groen moeilijk uit elkaar houdt, daarna in grijstinten, en ten slotte een verbeterd bord.",
+    "slug": "kleur-als-enig-teken",
+    "titel": "Kleur als enig teken",
+    "intro": "Niet iedereen ziet kleuren hetzelfde. Ongeveer 1 op de 12 mannen kan rood en groen moeilijk uit elkaar houden. Zet je informatie alleen in kleur, dan missen sommige mensen die informatie. Je ziet een vertrekbord van een station waarop alleen de kleur van het bolletje zegt of een trein te laat is. Eerst zie je het zoals jij het ziet. Met **Volgende** zie je hoe het eruitziet voor iemand die rood en groen moeilijk uit elkaar houdt, daarna in grijstinten, en ten slotte een verbeterd bord.",
+    "begrippen": [
+      {
+        "term": "Rood-groenkleurenblind",
+        "uitleg": "Iemand die rood en groen moeilijk of niet uit elkaar kan houden. Beide kleuren lijken dan op elkaar."
+      },
+      {
+        "term": "Grijstinten",
+        "uitleg": "Een beeld zonder kleur, alleen licht en donker. Zo zie je een zwart-wit print of een scherm in felle zon."
+      }
+    ],
+    "onderschriften": [
+      "Zoals jij het ziet. Een rood bolletje betekent te laat, een groen bolletje op tijd. Welke treinen zijn te laat?",
+      "Zo ziet iemand het die rood en groen moeilijk uit elkaar houdt (een benadering). De bolletjes lijken op elkaar: je kunt de te late treinen niet meer vinden.",
+      "Alles in grijstinten, zoals op een zwart-wit print. Rood en groen zijn nu allebei grijs en niet meer te onderscheiden.",
+      "Het verbeterde bord, ook in grijstinten. Naast de kleur staat nu een vorm (driehoek bij te laat, rondje bij op tijd) en tekst (zoals +8 min of op tijd). Nu kun je de te late treinen weer vinden."
+    ],
     "opdrachten": [
-      { "vraag": "Kijk naar stap 0. Welke treinen zijn te laat? Hoe weet je dat?", "antwoord": "Zwolle, Den Haag en Leiden: die hebben een rood bolletje. Je weet dat alleen door de kleur." },
-      { "vraag": "Ga naar stap 1 (rood-groenblind) en stap 2 (grijstinten). Kun je nog zien welke treinen te laat zijn?", "antwoord": "Nauwelijks of niet. Rood en groen lijken op elkaar of zijn allebei grijs. Er is geen ander teken meer dat de status laat zien." },
-      { "vraag": "Stap 3 is het verbeterde bord, ook in grijstinten. Wat is er nu anders?", "antwoord": "Er staat ook een vorm (een driehoek bij te laat, een rondje bij op tijd) en tekst ernaast (zoals +8 min en op tijd). Nu hoef je de kleur niet meer te zien." }
+      {
+        "vraag": "Kijk naar stap 0. Welke treinen zijn te laat? Hoe weet je dat?",
+        "antwoord": "Zwolle, Den Haag en Leiden: die hebben een rood bolletje. Je weet dat alleen door de kleur."
+      },
+      {
+        "vraag": "Ga naar stap 1 (rood-groenkleurenblind) en stap 2 (grijstinten). Kun je nog zien welke treinen te laat zijn?",
+        "antwoord": "Nauwelijks of niet. Rood en groen lijken op elkaar of zijn allebei grijs. Er is geen ander teken meer dat de status laat zien."
+      },
+      {
+        "vraag": "Stap 3 is het verbeterde bord, ook in grijstinten. Wat is er nu anders?",
+        "antwoord": "Er staat ook een vorm (een driehoek bij te laat, een rondje bij op tijd) en tekst ernaast (zoals +8 min en op tijd). Nu hoef je de kleur niet meer te zien."
+      }
     ],
     "kern": "Gebruik kleur nooit als enig teken. Voeg tekst of een vorm toe, dan werkt het scherm ook voor wie kleuren niet goed ziet."
   },
   {
     "component": "KegelBeeld",
-    "slug": "waarom-rood-en-groen-verdwijnen",
-    "titel": "Waarom rood en groen kunnen verdwijnen",
-    "intro": "In je oog zitten drie soorten kegeltjes: **L**, **M** en **S**. Je ziet hier twee lampjes en hoe sterk de kegeltjes L en M op elk lampje reageren. De getallen zijn gekozen om het idee te laten zien. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Kijk bij stap 1 naar het rode en het groene lampje. Waaraan merken de hersenen dat het twee kleuren zijn?", "antwoord": "Aan het verschil tussen L en M. Rood: L is 70 en M is 35. Groen: L is 70 en M is 90. Het verschil is anders, dus de kleur ook." },
-      { "vraag": "Ga naar stap 2. De M-kegeltjes doen niet mee. Wat zien de hersenen nu van de twee lampjes?", "antwoord": "Alleen L, en dat is bij allebei 70. Er is geen verschil meer, dus rood en groen zien er hetzelfde uit." },
-      { "vraag": "Wat betekent dit voor een ontwerper die rood en groen als enig verschil gebruikt?", "antwoord": "Een deel van de gebruikers ziet dat verschil niet. Je moet er ook een ander teken bij zetten, zoals tekst of een vorm." }
+    "slug": "kegeltjes-in-je-oog",
+    "titel": "Kegeltjes in je oog",
+    "intro": "Achter in je oog zitten kegeltjes, de cellen waarmee je kleur ziet. Er zijn drie soorten: **L**, **M** en **S**. Je hersenen zien een kleur doordat ze vergelijken hoe sterk de soorten reageren. Hier zie je twee lampjes, rood en groen, en hoe sterk de kegeltjes L en M op elk lampje reageren. De getallen zijn gekozen om het idee te laten zien, ze zijn niet echt gemeten. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      {
+        "term": "Kegeltjes",
+        "uitleg": "Lichtgevoelige cellen achter in je oog waarmee je kleuren ziet. L reageert vooral op rood licht, M op groen licht en S op blauw licht."
+      }
     ],
-    "kern": "Kleuren zie je door het verschil tussen kegeltjes te vergelijken. Als een soort ontbreekt, verdwijnt het verschil tussen rood en groen. Daarom is kleur alleen niet genoeg."
+    "onderschriften": [
+      "Je oog heeft drie soorten kegeltjes: L (reageert het meest op rood licht), M (groen) en S (blauw). Rechts zie je twee lampjes, een rood en een groen.",
+      "Hoe sterk reageren L en M? Bij het rode lampje is L 70 en M 35. Bij het groene lampje is L 70 en M 90. Je hersenen vergelijken L en M: het verschil is bij de twee lampjes anders, dus zie je twee kleuren.",
+      "Nu doen de M-kegeltjes niet mee, zoals bij sommige mensen. Alleen L blijft over, en die geeft bij allebei de lampjes 70. Er is geen verschil meer, dus rood en groen zien er hetzelfde uit."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Kijk bij stap 1 naar het rode en het groene lampje. Waaraan merken de hersenen dat het twee kleuren zijn?",
+        "antwoord": "Aan het verschil tussen L en M. Rood: L is 70 en M is 35. Groen: L is 70 en M is 90. Het verschil is anders, dus de kleur ook."
+      },
+      {
+        "vraag": "Ga naar stap 2. De M-kegeltjes doen niet mee. Wat zien de hersenen nu van de twee lampjes?",
+        "antwoord": "Alleen L, en dat is bij allebei 70. Er is geen verschil meer, dus rood en groen zien er hetzelfde uit."
+      },
+      {
+        "vraag": "Wat betekent dit voor een ontwerper die rood en groen als enig verschil gebruikt?",
+        "antwoord": "Een deel van de gebruikers ziet dat verschil niet. Je moet er ook een ander teken bij zetten, zoals tekst of een vorm."
+      }
+    ],
+    "kern": "Kleuren zie je doordat je hersenen kegeltjes met elkaar vergelijken. Ontbreekt een soort, dan verdwijnt het verschil tussen rood en groen. Daarom is kleur alleen niet genoeg."
   },
   {
     "component": "ContrastRij",
-    "slug": "welke-tekst-is-goed-te-lezen",
-    "titel": "Welke tekst is goed te lezen?",
-    "intro": "Vier keer dezelfde zin in grijs op wit, steeds donkerder. Kijk eerst welke je goed kunt lezen. Met **Volgende** zie je het contrast als getal, en aan het eind de grens. Onder **Probeer zelf** kun je de grens veranderen.",
+    "slug": "contrast-van-tekst",
+    "titel": "Contrast van tekst",
+    "intro": "Contrast is het verschil in helderheid tussen tekst en achtergrond. Is het te klein, dan kun je de tekst moeilijk lezen, zeker met zwakke ogen of in de zon. Je kunt contrast uitrekenen: het is een verhouding, bijvoorbeeld 4,5 : 1. Je ziet vier keer dezelfde zin in grijs op wit, steeds donkerder. Kijk eerst welke je goed kunt lezen. Met **Volgende** zie je het contrast van elke regel als getal, en aan het eind de grens. Onder **Probeer zelf** kun je de grens veranderen.",
+    "begrippen": [
+      {
+        "term": "Contrast",
+        "uitleg": "Hoeveel de tekst in helderheid verschilt van de achtergrond. Je meet het als verhouding: wit tegen zwart is 21 : 1, gelijke kleuren is 1 : 1."
+      },
+      {
+        "term": "Grens (WCAG)",
+        "uitleg": "Een afspraak over toegankelijkheid. Gewone tekst moet minstens 4,5 : 1 halen, grote tekst (vanaf ongeveer 24 pixels) minstens 3 : 1."
+      }
+    ],
+    "onderschriften": [
+      "Vier keer dezelfde zin in grijs op wit, van A (lichtst) tot D (donkerst). Welke kun je goed lezen? Schat het eerst zelf.",
+      "Regel A heeft een contrast van 1,92 : 1. Dat is veel te laag.",
+      "Regel B heeft een contrast van 2,85 : 1. Ook te laag, al is het beter dan A.",
+      "Regel C heeft een contrast van 4,54 : 1. Dat is net genoeg voor gewone tekst (4,5 : 1).",
+      "Regel D heeft een contrast van 7,00 : 1. Dat is ruim genoeg.",
+      "Onderaan staat de grens voor gewone tekst: 4,5 : 1. Alleen regel C en D halen die."
+    ],
     "stappenMax": 5,
     "instellingen": {
-      "grens": { "label": "De grens voor goed leesbaar", "uitleg": "4,5 geldt voor gewone tekst, 3 voor grote tekst.", "opties": [3, 4.5] }
+      "grens": {
+        "label": "De grens voor goed leesbaar",
+        "uitleg": "4,5 geldt voor gewone tekst, 3 voor grote tekst.",
+        "opties": [
+          3,
+          4.5
+        ]
+      }
     },
     "opdrachten": [
-      { "vraag": "Schrijf eerst op welke regels (A tot D) je goed kunt lezen. Ga dan met **Volgende** door de getallen. Klopt het?", "antwoord": "A is 1,92 : 1, B is 2,85 : 1, C is 4,54 : 1 en D is 7,00 : 1. Contrast is een getal, geen gevoel: je kunt het niet goed van je eigen oog afleiden." },
-      { "vraag": "Welke regels halen de grens voor gewone tekst (4,5 : 1)? Welke net wel?", "antwoord": "C en D. C haalt het net: 4,54 is maar een klein beetje hoger dan 4,5." },
-      { "vraag": "Zet de grens op **3**. Welke regels halen die? Wanneer geldt die grens?", "antwoord": "Nog steeds C en D, want B (2,85) komt net te laag uit. Die lagere grens geldt voor grote tekst, vanaf ongeveer 24 pixels." }
+      {
+        "vraag": "Schrijf eerst op welke regels (A tot D) je goed kunt lezen. Ga dan met **Volgende** door de getallen. Klopt het?",
+        "antwoord": "A is 1,92 : 1, B is 2,85 : 1, C is 4,54 : 1 en D is 7,00 : 1. Contrast is een getal, geen gevoel: je kunt het niet goed op het oog beoordelen."
+      },
+      {
+        "vraag": "Welke regels halen de grens voor gewone tekst (4,5 : 1)? Welke haalt hem net?",
+        "antwoord": "C en D. C haalt hem net: 4,54 is maar een klein beetje hoger dan 4,5."
+      },
+      {
+        "vraag": "Zet de grens op **3**. Welke regels halen die? Wanneer geldt die grens?",
+        "antwoord": "Nog steeds C en D, want B (2,85) komt net te laag uit. De lagere grens geldt voor grote tekst, vanaf ongeveer 24 pixels."
+      }
     ],
     "kern": "Contrast tussen tekst en achtergrond kun je meten. Voor gewone tekst moet de verhouding minstens 4,5 : 1 zijn. Een lichtgrijs dat er mooi uitziet, kan dus te zwak zijn."
   },
   {
     "component": "ScherCheck",
-    "slug": "scherm-controleren-in-drie-vragen",
-    "titel": "Een scherm controleren in drie vragen",
-    "intro": "Dit bestelscherm is niet goed toegankelijk. Rechts staan drie vragen die je steeds stelt. Ga met **Volgende** door de vragen: bij elke vraag licht het deel van het scherm op waar het misgaat. De laatste stap laat het verbeterde scherm zien.",
-    "opdrachten": [
-      { "vraag": "Stap 1: wat als de kleur wegvalt? Wat blijft er dan over van de foutmelding bij de datum?", "antwoord": "Niets. De datum 31 februari heeft alleen een rode rand. Wie rood niet ziet, merkt de fout niet." },
-      { "vraag": "Stap 2 en 3: wat is er mis met de labels en met de knop **Koop**?", "antwoord": "De labels (Naam, Reisdatum) zijn lichtgrijs: te weinig contrast, onder de 4,5 : 1. De knop **Koop** is veel te klein om goed te raken: hij moet ongeveer 24 pixels of groter zijn." },
-      { "vraag": "Ga naar het eind. Welke drie dingen zijn er verbeterd?", "antwoord": "De labels zijn donkerder, er staat een tekstmelding bij de datum (met een driehoek als teken) en de knop is groot." }
+    "slug": "toegankelijkheid-controleren",
+    "titel": "Toegankelijkheid controleren",
+    "intro": "Een scherm is toegankelijk als zo veel mogelijk mensen het kunnen gebruiken, ook mensen die slecht zien of moeilijk mikken. Je kunt dat controleren met drie vragen. Dit bestelscherm is niet goed toegankelijk. Rechts staan de drie vragen. Ga met **Volgende** door de vragen: bij elke vraag licht het deel van het scherm op waar het misgaat. De laatste stap laat het verbeterde scherm zien.",
+    "begrippen": [
+      {
+        "term": "Toegankelijk",
+        "uitleg": "Bruikbaar voor zo veel mogelijk mensen, ook voor wie slecht ziet, kleuren verwart of moeilijk kan mikken."
+      },
+      {
+        "term": "Pixel (px)",
+        "uitleg": "Een stipje van het scherm. Een knop van 24 pixels hoog is ongeveer het minimum om goed te kunnen raken."
+      }
     ],
-    "kern": "Controleer een scherm met drie vragen: wat als de kleur wegvalt, is de tekst donker genoeg (4,5 : 1) en is alles groot genoeg om te raken (24 px)."
+    "onderschriften": [
+      "Een bestelscherm voor een kaartje. De naam is ingevuld, bij Reisdatum staat 31 februari, en onderaan staat een knop Koop. Er zijn drie vragen om te controleren.",
+      "Vraag 1: wat als de kleur wegvalt? De datum 31 februari is fout, maar dat staat alleen aangegeven met een rode rand. Wie rood niet ziet, merkt de fout niet.",
+      "Vraag 2: is de tekst donker genoeg? De labels Naam en Reisdatum zijn lichtgrijs en halen de 4,5 : 1 niet.",
+      "Vraag 3: is alles groot genoeg om te raken? De knop Koop is heel klein, veel kleiner dan 24 pixels.",
+      "Het verbeterde scherm: de labels zijn donkerder, bij de datum staat een melding in tekst met een driehoek en de knop Koop is groot."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Stap 1: wat als de kleur wegvalt? Wat blijft er dan over van de foutmelding bij de datum?",
+        "antwoord": "Niets. De datum 31 februari heeft alleen een rode rand. Wie rood niet ziet, merkt de fout niet."
+      },
+      {
+        "vraag": "Stap 2 en 3: wat is er mis met de labels en met de knop **Koop**?",
+        "antwoord": "De labels (Naam, Reisdatum) zijn lichtgrijs: te weinig contrast, onder de 4,5 : 1. De knop **Koop** is veel te klein om goed te raken: hij moet ongeveer 24 pixels of groter zijn."
+      },
+      {
+        "vraag": "Ga naar het eind. Welke drie dingen zijn er verbeterd?",
+        "antwoord": "De labels zijn donkerder, er staat een tekstmelding bij de datum (met een driehoek als teken) en de knop is groot."
+      }
+    ],
+    "kern": "Controleer een scherm met drie vragen: wat als de kleur wegvalt, is de tekst donker genoeg (4,5 : 1) en is alles groot genoeg om te raken (24 pixels)."
   }
 ]

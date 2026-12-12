@@ -2,9 +2,23 @@
   {
     "component": "NeuronKnoppen",
     "dia": 9,
-    "slug": "een-neuron-een-lijn",
-    "titel": "Eén neuron: welke puzzels lukken?",
-    "intro": "Een neuron heeft drie knoppen: **w1**, **w2** en **b**. De som is w1 · x1 + w2 · x2 + b. Is de som groter dan 0, dan is de uitvoer 1, anders 0. Je moet de knoppen zo zetten dat de uitvoer bij alle vier de invoeren klopt met de kolom \"moet\". Rechts zie je de vier invoeren als hoeken van een vierkant, met de lijn van het neuron.",
+    "slug": "een-neuron-en-zijn-lijn",
+    "titel": "Eén neuron en zijn lijn",
+    "intro": "Een neuron is het kleinste rekenstukje van een neuraal netwerk. Het heeft drie knoppen: **w1**, **w2** en **b**. De som is w1 · x1 + w2 · x2 + b. Is de som groter dan 0, dan is de uitvoer 1, anders 0. Je moet de knoppen zo zetten dat de uitvoer bij alle vier de invoeren klopt met de kolom „moet”. Rechts zie je de vier invoeren als hoeken van een vierkant, met de lijn van het neuron. Begin met doel **EN** en draai met de knoppen **+** en **−**.",
+    "begrippen": [
+      {
+        "term": "Neuron",
+        "uitleg": "Een klein rekenstukje. Het vermenigvuldigt elke invoer met een gewicht, telt alles op en voegt de bias toe. Is die som groter dan 0, dan is de uitvoer 1, anders 0."
+      },
+      {
+        "term": "EN, OF en XOR",
+        "uitleg": "Drie puzzels met twee invoeren die 0 of 1 zijn. Bij EN moet de uitvoer 1 zijn als beide invoeren 1 zijn. Bij OF als minstens één invoer 1 is. Bij XOR als precies één invoer 1 is."
+      },
+      {
+        "term": "Gewicht en bias",
+        "uitleg": "De gewichten w1 en w2 vermenigvuldig je met de invoeren x1 en x2. De bias b komt er aan het eind bij. Dit zijn de drie knoppen."
+      }
+    ],
     "instellingen": {
       "doel": {
         "label": "De puzzel die je wilt oplossen",
@@ -34,14 +48,20 @@
         "antwoord": "De gele hoeken, (0, 1) en (1, 0), liggen schuin tegenover elkaar, met de witte hoeken ertussen. Een neuron trekt één rechte lijn, en geen enkele rechte lijn scheidt die twee van de andere twee."
       }
     ],
-    "kern": "Eén neuron trekt één rechte lijn door het vierkant van de invoeren. Wat met één lijn te scheiden is (EN, OF) lukt, wat dat niet is (XOR) lukt niet."
+    "kern": "Eén neuron trekt één rechte lijn door het vierkant van de invoeren. Wat je met één lijn kunt scheiden (EN, OF) lukt, wat dat niet kan (XOR) lukt niet."
   },
   {
     "component": "NetwerkSpoor",
     "dia": 7,
     "slug": "zo-rekent-een-neuron",
-    "titel": "Zo rekent één neuron",
-    "intro": "Dit neuron heeft gewichten 1 en 1 en bias −1. Onder het plaatje staat de rekensom. Bedenk eerst zelf wat de uitvoer wordt en klik dan op **Volgende**. Daarna kun je andere invoeren proberen.",
+    "titel": "Zo rekent een neuron",
+    "intro": "Een neuron is een klein rekenstukje dat twee getallen omzet in één nieuw getal, 0 of 1. Het maakt drie dingen: elke invoer maal zijn gewicht, alles optellen met de bias erbij, en kijken of de som groter is dan 0. Dit neuron heeft gewichten 1 en 1 en bias −1. Onder het plaatje staat de rekensom. Bedenk eerst zelf wat de uitvoer wordt en klik dan op **Volgende**. Daarna kun je andere invoeren proberen.",
+    "begrippen": [
+      {
+        "term": "Gewicht en bias",
+        "uitleg": "Een gewicht is het getal waarmee een invoer wordt vermenigvuldigd. De bias is een getal dat er aan het eind bij komt. Samen bepalen ze wat het neuron doet."
+      }
+    ],
     "stappenMax": 1,
     "instellingen": {
       "invoer": {
@@ -69,9 +89,19 @@
   {
     "component": "NetwerkSpoor",
     "dia": 11,
-    "slug": "twee-lagen-xor",
-    "titel": "Twee lagen: hoe een netwerk XOR oplost",
-    "intro": "Dit netwerk heeft drie neuronen. De neuronen **h1** en **h2** zitten in een verborgen laag, het neuron **uit** combineert ze. Ga met **Volgende** door de rekensom. De uitvoer van h1 en h2 is de invoer van uit.",
+    "slug": "een-netwerk-met-twee-lagen",
+    "titel": "Een netwerk met twee lagen",
+    "intro": "Een neuraal netwerk bestaat uit neuronen die achter elkaar staan. De uitvoer van het ene neuron is de invoer van het volgende. Dit netwerk heeft drie neuronen: **h1** en **h2** zitten in een verborgen laag, het neuron **uit** combineert ze. Een neuron geeft 1 als invoer maal gewicht, plus de bias, groter is dan 0, en anders 0. Ga met **Volgende** door de rekensom. Daarna kun je andere invoeren proberen.",
+    "begrippen": [
+      {
+        "term": "Gewicht en bias",
+        "uitleg": "Een gewicht is het getal waarmee een invoer wordt vermenigvuldigd. De bias is een getal dat er aan het eind bij komt. Samen bepalen ze wat het neuron doet."
+      },
+      {
+        "term": "Verborgen laag",
+        "uitleg": "Een rij neuronen tussen de invoer en de uitvoer. Je ziet ze niet aan de buitenkant, want ze krijgen hun invoer van de vorige laag en geven hun uitvoer door aan de volgende."
+      }
+    ],
     "stappenMax": 3,
     "instellingen": {
       "invoer": {
@@ -98,10 +128,20 @@
   },
   {
     "component": "Xor3D",
-    "slug": "xor-in-3d",
+    "slug": "een-verborgen-neuron",
+    "titel": "Een verborgen neuron",
+    "intro": "XOR is een puzzel met twee invoeren die 0 of 1 zijn: de uitvoer moet 1 zijn als precies één invoer 1 is. De vier invoeren liggen op de grond: geel als XOR 1 geeft, donker als XOR 0 geeft. Eén neuron kan alleen één rechte scheiding trekken. Ga met **Volgende** door het verhaal: eerst draait een rechte scheiding rond, daarna geeft een extra neuron elk punt een derde getal. Sleep om te draaien. Met de schuifjes zet je zelf de gewichten en de bias; de tabel telt hoeveel punten goed zijn.",
+    "begrippen": [
+      {
+        "term": "Neuron",
+        "uitleg": "Een klein rekenstukje: invoer maal gewicht, optellen, bias erbij. Is de som groter dan 0, dan is de uitvoer 1, anders 0."
+      },
+      {
+        "term": "Verborgen neuron EN",
+        "uitleg": "Een extra neuron met gewichten 1 en 1 en bias −1. Zijn uitvoer h is alleen 1 als beide invoeren 1 zijn. Het geeft elk punt een derde getal, zodat het punt kan omhoog."
+      }
+    ],
     "stappen": 3,
-    "titel": "Waarom XOR een tweede laag nodig heeft, in 3D",
-    "intro": "De vier invoeren van XOR liggen op de grond: geel als XOR 1 geeft, donker als XOR 0 geeft. Eén neuron kan maar één rechte scheiding trekken. Ga met **Volgende** door het verhaal: eerst draait een rechte scheiding rond, daarna geeft het verborgen neuron **EN** elk punt een derde getal. Sleep om te draaien. Met de schuifjes zet je zelf de gewichten en de bias; de tabel telt hoeveel punten goed zijn.",
     "opdrachten": [
       {
         "vraag": "Zet het vinkje bij h uit en probeer met w1, w2 en b alle vier goed te krijgen. Wat is het beste dat je haalt?",
@@ -129,9 +169,15 @@
   {
     "component": "NetwerkSpoor",
     "dia": 13,
-    "slug": "wat-doet-dit-netwerk",
-    "titel": "Wat doet dit netwerk?",
-    "intro": "Een nieuw netwerk met andere gewichten. Ga met **Volgende** door h1, h2 en de uitvoer. Probeer daarna alle vier de invoeren en bedenk wat het netwerk doet.",
+    "slug": "een-onbekend-netwerk-doorrekenen",
+    "titel": "Een onbekend netwerk doorrekenen",
+    "intro": "Je kunt zien wat een netwerk van neuronen doet door voor elke invoer de uitvoer uit te rekenen. Een neuron geeft 1 als invoer maal gewicht, plus de bias, groter is dan 0, en anders 0. Dit netwerk heeft twee neuronen **h1** en **h2** in een verborgen laag en een neuron **uit**, met gewichten die je nog niet kent. Ga met **Volgende** door h1, h2 en de uitvoer. Probeer daarna alle vier de invoeren en bedenk wat het netwerk doet.",
+    "begrippen": [
+      {
+        "term": "Gewicht en bias",
+        "uitleg": "Een gewicht is het getal waarmee een invoer wordt vermenigvuldigd. De bias is een getal dat er aan het eind bij komt. Samen bepalen ze wat het neuron doet."
+      }
+    ],
     "stappenMax": 3,
     "instellingen": {
       "invoer": {

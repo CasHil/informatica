@@ -1,18 +1,48 @@
 [
   {
     "component": "KantineDoelen",
-    "slug": "een-tabel-vier-doelen",
-    "titel": "Dezelfde rijen, vier mensen, vier doelen",
-    "intro": "Links staan acht rijen uit de kantine: tijd, product en prijs. Rechts staan vier mensen met elk een eigen vraag aan diezelfde rijen. Klik op **Volgende**. Dan verschijnt het antwoord van één persoon, en de rijen die daarvoor nodig zijn kleuren geel.",
+    "slug": "gegevens-en-doelen",
+    "titel": "Gegevens en doelen",
+    "intro": "Gegevens zijn losse feiten, zoals een tijd, een product en een prijs. Wat je met dezelfde gegevens kunt doen, hangt af van je doel: wat je ermee wilt. Links staan acht aankopen uit een schoolkantine, rechts vier mensen die elk iets anders met die aankopen willen. Klik op **Volgende**: dan verschijnt het antwoord van één persoon en kleuren de rijen die daarvoor nodig zijn geel.",
+    "begrippen": [
+      { "term": "Bewaren", "uitleg": "Gegevens opslaan zodat ze er later nog zijn." },
+      { "term": "Terugvinden", "uitleg": "Eén bepaald gegeven opzoeken in wat je hebt bewaard." },
+      { "term": "Samenvatten", "uitleg": "Gegevens tellen of vergelijken tot een kort antwoord, zoals een totaal of een top 3." },
+      { "term": "Besturen", "uitleg": "Gegevens gebruiken om automatisch iets te laten gebeuren, zoals een kassa die 'uitverkocht' toont." }
+    ],
+    "onderschriften": [
+      "Links staan acht aankopen: het tijdstip, het product en de prijs in euro's. Rechts staan vier mensen met elk een vraag over precies deze rijen. Nog geen antwoorden.",
+      "Noor wil één aankoop terugvinden: wat kocht ze om 10:15? Alleen die ene rij is nodig: thee voor 1,20. De andere zeven rijen doen niet mee.",
+      "De beheerder wil weten wat het meest verkocht wordt. Daarvoor telt hij alle acht de rijen: kaas komt 3 keer voor, appel en thee 2 keer en ham 1 keer. Het antwoord is een samenvatting.",
+      "De boekhouder moet na een jaar kunnen nakijken wat er is verkocht. Hij heeft dus alle acht de rijen nodig en moet ze allemaal bewaren.",
+      "De kassa heeft 3 kaasbroodjes. Alleen de drie rijen met kaas tellen (10:05, 10:12 en 10:24). Na de derde toont de kassa zelf 'uitverkocht'."
+    ],
     "instellingen": {
       "toonDoel": { "label": "Toon het doel achter elk antwoord", "uitleg": "Zet aan om te zien welk doel bij de persoon hoort." }
     },
     "opdrachten": [
       { "vraag": "Voorspel eerst: welke rijen heeft Noor nodig, en welke de beheerder? Klik daarna op **Volgende** tot beide antwoorden er staan.", "antwoord": "Noor heeft maar één rij nodig: 10:15, thee, 1,20. De beheerder heeft alle acht de rijen nodig, want hij telt wat er het vaakst voorkomt. Kaas komt 3 keer voor." },
       { "vraag": "Bekijk de boekhouder en de kassa. Welke rijen kleuren bij allebei, en waarom is dat verschil logisch?", "antwoord": "De boekhouder heeft alle 8 de rijen nodig, want alles moet bewaard blijven. De kassa let alleen op de 3 rijen met kaas (10:05, 10:12 en 10:24): na de derde is het kaasbroodje op." },
-      { "vraag": "Zet **Toon het doel achter elk antwoord** aan en ga weer door de stappen. Welk werkwoord hoort bij welke persoon?", "antwoord": "Noor: terugvinden. De beheerder: samenvatten. De boekhouder: bewaren. De kassa: besturen." },
+      { "vraag": "Zet **Toon het doel achter elk antwoord** aan en ga weer door de stappen. Welk doel hoort bij welke persoon?", "antwoord": "Noor: terugvinden. De beheerder: samenvatten. De boekhouder: bewaren. De kassa: besturen." },
       { "vraag": "Er zijn maar 8 rijen, maar 4 doelen. Wat zegt dat over de rijen zelf?", "antwoord": "De rijen zijn in alle vier de gevallen hetzelfde. Wat je met de gegevens wilt doen, verschilt per persoon. Het doel bepaalt dus welke rijen je gebruikt en wat het antwoord is." }
     ],
     "kern": "Dezelfde gegevens kunnen voor verschillende mensen een ander doel dienen: bewaren, terugvinden, samenvatten of besturen. Het doel bepaalt welke gegevens je gebruikt en wat het resultaat is."
+  },
+  {
+    "component": "Ontleed",
+    "dia": 10,
+    "slug": "een-situatie-ontleden",
+    "titel": "Een situatie ontleden",
+    "intro": "Wie weet wat een systeem met gegevens doet, begrijpt het systeem. Je kunt elke situatie ontleden met drie vragen: wat zijn de gegevens, wat gebeurt er mee, en wat wil iemand ermee? Hier ontleden we een thermostaat, het apparaat dat de verwarming aanstuurt. Klik op **Volgende**: bij elke klik komt het antwoord op één vraag.",
+    "begrippen": [
+      { "term": "Thermostaat", "uitleg": "Een apparaat dat de temperatuur meet en de verwarming aan- of uitzet om de ingestelde temperatuur te halen." },
+      { "term": "Besturen", "uitleg": "Gegevens gebruiken om automatisch iets te laten gebeuren, zonder dat iemand ernaar kijkt." }
+    ],
+    "opdrachten": [
+      { "vraag": "Voorspel eerst de drie antwoorden voor de thermostaat. Klik daarna door en vergelijk.", "antwoord": "Gegevens: 17 graden (gemeten) en 20 graden (ingesteld). Verwerking: de thermostaat vergelijkt ze en ziet dat 17 lager is dan 20. Doel: besturen, want de verwarming gaat aan." },
+      { "vraag": "Een app laat je totaal aantal stappen per week zien. Beantwoord dezelfde drie vragen.", "antwoord": "Gegevens: de stappen per dag. Verwerking: de app telt ze bij elkaar op. Doel: samenvatten, want je krijgt één getal terug." },
+      { "vraag": "De thermostaat slaat misschien ook de temperatuur op. Waarom kies je hier toch besturen en niet bewaren?", "antwoord": "Je kiest het doel dat in de situatie gebeurt: de verwarming gaat aan. Dat hij iets zou kunnen opslaan staat er niet." }
+    ],
+    "kern": "Je ontleedt een situatie met drie vragen: wat zijn de gegevens, wat gebeurt ermee en wat wil iemand ermee. Het doel is wat er in de situatie echt gebeurt."
   }
 ]

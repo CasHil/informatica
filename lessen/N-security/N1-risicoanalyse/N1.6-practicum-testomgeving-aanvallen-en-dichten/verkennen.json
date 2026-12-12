@@ -2,15 +2,43 @@
   {
     "component": "PogingenTeller",
     "dia": 14,
-    "slug": "pogingen-tellen-met-en-zonder-grens",
-    "titel": "Een pin raden: met en zonder grens",
-    "intro": "Dit is een zelfgebouwde kluis in een testprogramma op je eigen computer. Alles is verzonnen. Links een kluis zonder grens, rechts een kluis die na drie pogingen dichtgaat. Een probeerprogramma raadt de pin van `sam`. Onder elk scherm staat het aantal pogingen. Ga met **Volgende** door de stappen.",
+    "slug": "pin-raden-met-en-zonder-grens",
+    "titel": "Een pin raden met een grens",
+    "intro": "Een kluis met een pincode is niet veilig als iemand onbeperkt mag proberen: een programma raadt sneller dan een mens kan typen. Dit is een zelfgebouwde kluis in een testprogramma op je eigen computer, alles is verzonnen. Een probeerprogramma raadt de pin van `sam`. Links staat een kluis zonder grens, rechts een kluis die na drie pogingen dichtgaat. Onder elk scherm staat het aantal pogingen. Klik op **Volgende** om het programma te laten proberen.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel pogingen heeft het probeerprogramma nodig om de pin van sam te vinden? Klik naar de laatste stap.", "antwoord": "4822 pogingen, met pin 4821. Een pin van vier cijfers heeft 10.000 mogelijkheden, dus hoogstens 10.000 pogingen. Het programma probeert ze één voor één." },
-      { "vraag": "Hoe snel loopt de teller aan de linkerkant? Kijk bij stap 2 (duizend pogingen).", "antwoord": "Heel snel: binnen een fractie van een seconde zijn er duizend pogingen. Een programma raadt sneller dan een mens kan typen." },
-      { "vraag": "Kijk naar de rechterkant bij stap 2 en 3. Wat gebeurt er na drie pogingen?", "antwoord": "Er staat 'Geblokkeerd' en de teller blijft op 3 staan. Het probeerprogramma kan niet verder, ook niet bij stap 3." },
-      { "vraag": "Kon een van de eerdere tests dit gat vinden?", "antwoord": "Nee. De tests bewijzen wat je bedacht hebt, niet wat je vergat. Hier ontbrak een eis: dat het aantal pogingen beperkt is." }
+      {
+        "vraag": "Voorspel eerst: hoeveel pogingen heeft het probeerprogramma hooguit nodig voor een pin van vier cijfers? Klik daarna naar de laatste stap.",
+        "antwoord": "Hooguit 10.000, want er zijn 10.000 pincodes. Hier is de pin 4821 en dat kost 4822 pogingen (het programma begint bij 0000)."
+      },
+      {
+        "vraag": "Kijk links bij stap 2. Wat zegt dat over de snelheid van een programma ten opzichte van een mens?",
+        "antwoord": "Binnen een fractie van een seconde zijn er duizend pogingen. Een mens zou daar uren over doen."
+      },
+      {
+        "vraag": "Wat gebeurt er rechts na de derde poging, en wat kan het programma daar nog doen?",
+        "antwoord": "De kluis zegt 'Geblokkeerd' en de teller blijft op 3. Het programma kan niets meer proberen."
+      },
+      {
+        "vraag": "Er is niets mis met één regel code in de linkerkluis: elke regel doet wat hij moet. Wat ontbreekt er dan?",
+        "antwoord": "Een eis: dat het aantal pogingen beperkt is. Een kwetsbaarheid is vaak iets wat niemand bedacht had, en dan kan een test het niet vinden."
+      }
     ],
-    "kern": "Een kwetsbaarheid is vaak een eis die er niet was. Een grens op het aantal pogingen maakt raden onmogelijk."
+    "kern": "Een kwetsbaarheid is vaak een eis die er niet was. Een grens op het aantal pogingen maakt raden onmogelijk.",
+    "begrippen": [
+      {
+        "term": "Pin",
+        "uitleg": "Een code van vier cijfers, van 0000 tot 9999. Dat zijn 10.000 mogelijke codes."
+      },
+      {
+        "term": "Probeerprogramma",
+        "uitleg": "Een klein programma dat zelf alle mogelijkheden afloopt, hier alle pincodes, tot er één werkt."
+      }
+    ],
+    "onderschriften": [
+      "Het probeerprogramma staat klaar bij beide kluizen. Er is nog niets geprobeerd.",
+      "Na 3 pogingen: allebei de kluizen hebben drie keer fout gekregen. Tot nu toe is er geen verschil.",
+      "Links gaat het door: na 1000 pogingen is het nog steeds fout. Rechts staat 'Geblokkeerd' en blijft de teller op 3 staan.",
+      "Links vindt het programma de pin 4821 na 4822 pogingen. Rechts is de kluis dicht gebleven, na 3 pogingen."
+    ]
   }
 ]

@@ -2,9 +2,9 @@
   {
     "component": "Voorspel",
     "dia": 4,
-    "slug": "wat-doet-bestel-met-vreemde-invoer",
-    "titel": "Wat doet de kantine-app met vreemde invoer?",
-    "intro": "Een kantine-app rekent uit wat een bestelling kost: `bestel(aantal)` geeft het aantal keer 2,50. Het saldo is 10 euro. In elke rij staat een invoer, een pijl en een vraagteken. Bedenk eerst wat eruit komt en klik dan op **Volgende** om het antwoord te zien.",
+    "slug": "vreemde-invoer",
+    "titel": "Vreemde invoer",
+    "intro": "Een programma doet precies wat er staat, ook met invoer waar de maker niet aan dacht. Hier zie je een verzonnen kantine-app. De functie `bestel(aantal)` rekent uit wat een bestelling kost: het aantal keer 2,50 euro. Het saldo is 10 euro. Elke rij is één aanroep met een vraagteken als uitkomst. Bedenk eerst zelf wat eruit komt en klik dan op **Volgende** om de uitkomst te zien.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst `bestel(-3)`. Wat gebeurt er met het saldo?",
@@ -52,39 +52,68 @@
           "bij": "TypeError: het programma stopt"
         }
       ]
-    }
+    },
+    "begrippen": [
+      {
+        "term": "Invoer",
+        "uitleg": "Alles wat een gebruiker aan een programma geeft, zoals een getal dat iemand intypt."
+      },
+      {
+        "term": "Functie",
+        "uitleg": "Een stukje code met een naam dat je kunt aanroepen. `bestel(2)` roept de functie `bestel` aan met de invoer 2."
+      },
+      {
+        "term": "TypeError",
+        "uitleg": "Een foutmelding van Python als je iets doet met het verkeerde soort waarde, zoals een tekst vermenigvuldigen met een kommagetal."
+      }
+    ]
   },
   {
     "component": "Controleband",
-    "slug": "dezelfde-invoer-met-controle",
-    "titel": "Dezelfde invoer, met en zonder controle",
-    "intro": "Dezelfde invoer gaat door twee versies van de functie: een zonder controle en een met controle. Gele vakjes zijn uitkomsten die schade kunnen doen. Ga met **Volgende** door de stappen: eerst de uitkomst zonder controle, dan die met controle.",
+    "slug": "invoer-controleren",
+    "titel": "Invoer controleren",
+    "intro": "Een programma kan zijn invoer controleren voordat het ermee rekent. Hier gaat dezelfde invoer door twee versies van de verzonnen kantine-app, die het aantal keer 2,50 euro uitrekent. De tweede versie accepteert alleen een heel getal van 1 tot en met 10 broodjes en geeft anders `ongeldig`. Eerst zie je alleen de invoer. Met **Volgende** verschijnt eerst wat de versie zonder controle uitrekent (geel is een uitkomst die schade kan doen), daarna wat de versie met controle doet.",
     "opdrachten": [
       {
-        "vraag": "Kijk bij stap 1 (zonder controle) welke invoer geel is. Welke twee zijn gewoon gek, welke gevaarlijk?",
-        "antwoord": "Alles behalve 2 is geel: 0 geeft 0.0 (gratis), -3 geeft -7.5, 1000 geeft 2500.0 en 2.5 geeft 6.25. Alleen 2 gaat goed."
+        "vraag": "Kijk naar de kolom zonder controle. Welke invoer geeft een uitkomst met schade, en welke niet?",
+        "antwoord": "Alleen 2 is goed (5.0). De andere vier zijn geel: 0 geeft 0.0 (gratis), -3 geeft -7.5 (het saldo gaat omhoog), 1000 geeft 2500.0 en 2.5 geeft 6.25."
       },
       {
-        "vraag": "Voorspel wat de versie met controle doet met -3. Klik daarna op stap 2.",
-        "antwoord": "Ongeldig. De functie wijst alles af wat buiten 1 tot en met 10 valt, of geen heel getal is."
+        "vraag": "Voorspel wat de versie met controle doet met -3. Ga daarna naar stap 2.",
+        "antwoord": "`ongeldig`. De controle wijst alles af wat geen heel getal van 1 tot en met 10 is."
       },
       {
-        "vraag": "Wat gebeurt er met 2 in beide versies? Waarom is dat belangrijk?",
-        "antwoord": "Het blijft 5.0. De controle laat een gewone, geldige bestelling gewoon door. Een controle mag het gewone gebruik niet breken."
+        "vraag": "Wat gebeurt er met 2 in beide versies, en waarom is dat belangrijk?",
+        "antwoord": "Het blijft 5.0. Een goede controle laat gewone, geldige invoer gewoon door."
       },
       {
-        "vraag": "Waarom wordt 2.5 afgewezen?",
-        "antwoord": "2,5 broodjes bestaan niet: het moet een heel getal zijn. Dat is de eerste controle in de functie."
+        "vraag": "Waarom wijst de controle 2.5 af, terwijl 2.5 een getal is?",
+        "antwoord": "Je kunt geen anderhalf broodje bestellen: het aantal moet een heel getal zijn. Dat is een van de eisen van de controle."
       }
     ],
-    "kern": "Controleer invoer voor je ermee rekent: wat niet aan de eis voldoet, wijs je af. Zo verdwijnen de gele plekken en blijft het gewone gebruik werken."
+    "kern": "Controleer invoer voor je ermee rekent: wat niet aan de eis voldoet, wijs je af. Zo verdwijnen de gele plekken en blijft het gewone gebruik werken.",
+    "begrippen": [
+      {
+        "term": "Invoer",
+        "uitleg": "Alles wat een gebruiker aan een programma geeft, zoals een getal dat iemand intypt."
+      },
+      {
+        "term": "Controle",
+        "uitleg": "Een stukje code dat eerst nagaat of de invoer past bij wat het programma verwacht, voordat het ermee rekent."
+      }
+    ],
+    "onderschriften": [
+      "De invoer die door beide versies gaat: een gewone bestelling van 2 broodjes en vier vreemde.",
+      "Zonder controle rekent het programma alles gewoon uit. Alleen 2 geeft een bruikbare 5.0. Gratis (0.0), een negatief bedrag (-7.5), 2500.0 voor 1000 broodjes en 6.25 voor 2,5 broodje zijn geel: dit kan schade doen.",
+      "Met controle blijft 2 gewoon 5.0. Alles wat geen heel getal van 1 tot en met 10 is, geeft `ongeldig`. De gele uitkomsten zijn weg."
+    ]
   },
   {
     "component": "Voorspel",
     "dia": 11,
-    "slug": "als-een-naam-een-opdracht-wordt",
-    "titel": "Als een naam een opdracht wordt: injectie",
-    "intro": "In dit verzonnen mini-systeem staat elke gebruiker als regel in de vorm `naam=Sam;rol=gast`. De functie `is_beheerder(naam)` zoekt of de tekst `rol=beheerder` in de regel staat. Bedenk eerst wat eruit komt en klik dan op **Volgende**.",
+    "slug": "injectie",
+    "titel": "Injectie",
+    "intro": "Injectie is als gegevens die een gebruiker intypt, door het programma worden gelezen als opdracht. Hier zie je een verzonnen mini-systeem. Elke gebruiker staat als regel in de vorm `naam=Sam;rol=gast`. De functie `is_beheerder(naam)` bouwt zo'n regel met de ingetypte naam en kijkt of de tekst `rol=beheerder` erin staat. Bedenk eerst wat eruit komt en klik dan op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Wat geeft de functie voor de gewone namen Sam en Noor?",
@@ -118,6 +147,16 @@
           "bij": "de naam bevat een opdracht"
         }
       ]
-    }
+    },
+    "begrippen": [
+      {
+        "term": "Tekst",
+        "uitleg": "Een rij tekens, zoals `Sam;rol=gast`. Voor een programma is tekst alleen maar tekens: het ziet niet wat een naam is en wat een opdracht."
+      },
+      {
+        "term": "Beheerder",
+        "uitleg": "Een gebruiker met extra rechten, die bijvoorbeeld instellingen mag veranderen."
+      }
+    ]
   }
 ]

@@ -54,7 +54,7 @@ function pad(start: [number, number], mu: number, n: number, vast: boolean) {
 interface Rol { start: [number, number]; mu: number; n: number; vast: boolean; sec: number; tekst: string }
 const VERHAAL: Rol[] = [
   { start: [0, 2.7], mu: 0, n: 0, vast: true, sec: 1, tekst: 'Elke plek op de grond is een keuze voor a en b. De hoogte is de fout van die lijn: hoe lager, hoe beter de lijn past.' },
-  { start: [0, 2.7], mu: 0.002, n: 40, vast: true, sec: 2.5, tekst: 'b staat vast op 2,7: dat is de kromme uit de les (geel). De bol rolt omlaag tot a ≈ 0,70.' },
+  { start: [0, 2.7], mu: 0.002, n: 40, vast: true, sec: 2.5, tekst: 'b staat vast op 2,7: alleen a verandert, en dat is de gele kromme (een snee door het landschap). De bol rolt omlaag tot a ≈ 0,70.' },
   { start: [0.1, 0], mu: 0.002, n: 800, vast: false, sec: 6, tekst: 'Nu draaien a en b allebei, vanaf a = 0,1 en b = 0. De bol valt snel het dal in en kruipt dan langzaam over de bodem naar het laagste punt.' },
   { start: [0, 2.7], mu: 0.005, n: 30, vast: false, sec: 4, tekst: 'Stapgrootte 0,005 is te groot: de bol springt over het dal heen en komt bij elke stap hoger uit, tot buiten beeld.' },
 ]

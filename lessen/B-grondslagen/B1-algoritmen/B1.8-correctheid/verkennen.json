@@ -1,9 +1,15 @@
 [
   {
     "component": "ZwarteDoos",
-    "slug": "de-zwarte-doos-testen",
-    "titel": "Zoek de fout in de zwarte doos",
-    "intro": "Dit is een sorteerprogramma met een verstopte fout. Jij ziet de code niet, alleen wat er in en uit gaat. Typ een lijst getallen (bijvoorbeeld `5 2 8 1`) en klik op **Test deze lijst**. De tabel laat zien wat eruit hoort te komen (verwacht) en wat eruit kwam (gekregen).",
+    "slug": "testen-met-een-zwarte-doos",
+    "titel": "Testen met een zwarte doos",
+    "intro": "Een programma dat je niet kunt inzien, waarvan je alleen ziet wat erin en eruit gaat, noem je een zwarte doos. Deze doos is een sorteerprogramma met een verstopte fout. Typ een lijst hele getallen van 1 tot en met 99 (bijvoorbeeld `5 2 8 1`, hoogstens 8 getallen) en klik op **Test deze lijst**. De tabel laat zien wat eruit hoort te komen (verwacht), wat eruit kwam (gekregen) en of dat klopt. Zoek een lijst waarbij de doos het verkeerd doet.",
+    "begrippen": [
+      {
+        "term": "Test",
+        "uitleg": "Een programma uitproberen met een invoer waarvan je het goede antwoord kent, en kijken of dat eruit komt."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Test eerst een paar lijsten zonder dubbele getallen, bijvoorbeeld `5 2 8 1` en `3 2 1`. Klopt de doos?",
@@ -26,9 +32,21 @@
   },
   {
     "component": "AlleLijsten",
-    "slug": "kun-je-alle-lijsten-testen",
-    "titel": "Kun je alle lijsten testen?",
-    "intro": "Neem lijsten met getallen van 1 tot en met 10. Voor elke lengte zie je hoeveel verschillende lijsten er bestaan, en hoe lang het duurt om ze allemaal te testen. Ga met **Volgende** door de rijen.",
+    "slug": "waarom-je-niet-alles-kunt-testen",
+    "titel": "Waarom je niet alles kunt testen",
+    "intro": "Wil je zeker weten dat een sorteerprogramma klopt, dan zou je het met elke mogelijke lijst kunnen testen. Dat lukt alleen als er niet te veel lijsten zijn. Neem lijsten met getallen van 1 tot en met 10. Voor drie lengtes zie je hoeveel verschillende lijsten er bestaan en hoe lang het duurt om ze allemaal te testen, door jou (1 test per seconde) en door een computer (1 miljoen per seconde). Ga met **Volgende** door de rijen.",
+    "begrippen": [
+      {
+        "term": "Biljoen",
+        "uitleg": "Een 1 met 12 nullen: 1 000 000 000 000."
+      }
+    ],
+    "onderschriften": [
+      "Een tabel voor lijsten met getallen van 1 tot en met 10, in drie lengtes. Voor elke lengte komt er een rij: het aantal verschillende lijsten en hoe lang het testen van alle lijsten duurt. Nog geen rijen.",
+      "Lijsten van 5 getallen: 100 000 verschillende lijsten. Met 1 test per seconde ben je 28 uur bezig. Een computer is in 0,1 seconde klaar.",
+      "Lijsten van 10 getallen: 10 miljard lijsten. Jij bent 317 jaar bezig, de computer bijna 3 uur. Eén getal erbij is tien keer zoveel lijsten.",
+      "Lijsten van 20 getallen: een 1 met 20 nullen. Jij doet er 3 biljoen jaar over, de computer 3 miljoen jaar. Alles testen kan dus niet."
+    ],
     "opdrachten": [
       {
         "vraag": "Hoeveel lijsten zijn er van 5 getallen, en hoeveel van 10 getallen?",
@@ -48,9 +66,19 @@
   {
     "component": "LijstSpoor",
     "dia": 7,
-    "slug": "waarom-ging-3-1-3-mis",
-    "titel": "Waarom ging [3, 1, 3] mis?",
-    "intro": "Hier loopt het programma uit de zwarte doos stap voor stap met de lijst `[3, 1, 3]`. Links de code met de regel die nu wordt uitgevoerd, rechts de geheugenvakjes. Ga met **Volgende** door het programma en let op de lijst `uitkomst`.",
+    "slug": "een-fout-in-een-sorteerprogramma",
+    "titel": "Een fout in een sorteerprogramma",
+    "intro": "Dit sorteerprogramma werkt voor de meeste lijsten, maar niet voor elke. Het zet elk getal op de plek die past bij hoeveel getallen er kleiner zijn. Hier loopt het programma stap voor stap met de lijst `[3, 1, 3]`, een tegenvoorbeeld: een invoer waarbij het programma een fout antwoord geeft. Links staat de code met de regel die nu wordt uitgevoerd, rechts staan de lijsten en de uitvoer. Ga met **Volgende** door het programma en let op de lijst `uitkomst`.",
+    "begrippen": [
+      {
+        "term": "Lijst en index",
+        "uitleg": "Een lijst is een rij vakjes. Onder elk vakje staat de index: het nummer van het vakje, te beginnen bij 0."
+      },
+      {
+        "term": "[0] * 3",
+        "uitleg": "Maakt een lijst van drie vakjes die alle drie 0 bevatten: [0, 0, 0]."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Hoe bepaalt het programma de plek van een getal, en wat is die plek voor de eerste 3?",
@@ -73,9 +101,19 @@
   },
   {
     "component": "RondeSpoor",
-    "slug": "wat-blijft-waar-na-elke-ronde",
-    "titel": "Wat blijft waar na elke ronde?",
-    "intro": "Selection sort, ronde voor ronde. In elke ronde zoek je eerst de kleinste van de rest (die licht op), en wissel je hem daarna naar voren. Onder de rij staat de zin die na elke ronde waar blijft. Ga met **Volgende** door de stappen.",
+    "slug": "invariant-bij-selection-sort",
+    "titel": "Invariant bij selection sort",
+    "intro": "Hoe weet je zeker dat een sorteeralgoritme klopt? Zoek een zin die na elke ronde waar blijft. Bij selection sort is dat: na ronde k staan de k kleinste getallen vooraan, op volgorde. In elke ronde zoek je eerst de kleinste van de rest (die licht op) en wissel je hem daarna naar voren. Onder de rij staat wat er gebeurt, en de zin die dan waar is. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      {
+        "term": "Selection sort",
+        "uitleg": "Sorteert door elke ronde de kleinste van de getallen die nog niet klaar zijn naar voren te wisselen."
+      },
+      {
+        "term": "Invariant",
+        "uitleg": "Een zin die na elke ronde van een algoritme waar blijft. Als je dat laat zien, weet je wat er aan het eind waar is."
+      }
+    ],
     "stappenMax": 15,
     "instellingen": {
       "lijst": {
@@ -106,9 +144,237 @@
   },
   {
     "component": "Vangnet",
-    "slug": "ontmasker-drie-versies",
-    "titel": "Ontmasker drie foute versies",
-    "intro": "Er zijn vier versies van het programma `is_gesorteerd`. Drie bevatten een fout, één klopt. Rechts staan zes tests. Kijk bij elke versie eerst welke test de fout zou vangen, en klik dan op **Volgende** om de uitslag te zien.",
+    "slug": "tests-die-fouten-vangen",
+    "titel": "Tests die fouten vangen",
+    "intro": "Een functie `is_gesorteerd(lijst)` moet `True` geven als de getallen van klein naar groot staan, en anders `False`. Hier zijn vier versies: drie bevatten een fout, één klopt. Rechts staan zes tests, elk met het antwoord dat eruit hoort te komen. Kijk bij elke versie eerst welke test de fout zou vangen, en klik dan op **Volgende** om de uitslag te zien.",
+    "begrippen": [
+      {
+        "term": "Test",
+        "uitleg": "Een regel zoals `is_gesorteerd([4, 4, 7]) == True`: een aanroep met het antwoord dat eruit hoort te komen. Komt er iets anders uit, dan faalt de test."
+      },
+      {
+        "term": "IndexError",
+        "uitleg": "De foutmelding van Python als je een vakje van een lijst opvraagt dat niet bestaat, zoals vakje 0 van een lege lijst."
+      }
+    ],
+    "props": {
+      "kop": "De zes tests",
+      "standen": [
+        {
+          "code": "def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 2):\n        if lijst[i] > lijst[i + 1]:\n            return False\n    return True",
+          "tests": [
+            {
+              "t": "is_gesorteerd([2, 5, 9]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([9, 2, 5]) == False",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([7]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([4, 4, 7]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([1, 3, 2]) == False",
+              "s": "open"
+            }
+          ],
+          "zeg": "Versie A. Welke van de zes tests zou de fout vangen? Bedenk het eerst zelf."
+        },
+        {
+          "code": "def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 2):\n        if lijst[i] > lijst[i + 1]:\n            return False\n    return True",
+          "tests": [
+            {
+              "t": "is_gesorteerd([2, 5, 9]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([9, 2, 5]) == False",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([7]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([4, 4, 7]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([1, 3, 2]) == False",
+              "s": "fout",
+              "kreeg": "True"
+            }
+          ],
+          "zeg": "Test 6 faalt: A kijkt niet naar het laatste paar van de lijst en geeft True, terwijl het False moet zijn."
+        },
+        {
+          "code": "def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 1):\n        if lijst[i] >= lijst[i + 1]:\n            return False\n    return True",
+          "tests": [
+            {
+              "t": "is_gesorteerd([2, 5, 9]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([9, 2, 5]) == False",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([7]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([4, 4, 7]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([1, 3, 2]) == False",
+              "s": "open"
+            }
+          ],
+          "zeg": "Versie C. Welke test zou de fout vangen?"
+        },
+        {
+          "code": "def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 1):\n        if lijst[i] >= lijst[i + 1]:\n            return False\n    return True",
+          "tests": [
+            {
+              "t": "is_gesorteerd([2, 5, 9]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([9, 2, 5]) == False",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([7]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([4, 4, 7]) == True",
+              "s": "fout",
+              "kreeg": "False"
+            },
+            {
+              "t": "is_gesorteerd([1, 3, 2]) == False",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Test 5 faalt: C keurt gelijke buren af, maar twee gelijke getallen naast elkaar zijn wel gesorteerd."
+        },
+        {
+          "code": "def is_gesorteerd(lijst):\n    vorige = lijst[0]\n    for getal in lijst:\n        if getal < vorige:\n            return False\n        vorige = getal\n    return True",
+          "tests": [
+            {
+              "t": "is_gesorteerd([2, 5, 9]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([9, 2, 5]) == False",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([7]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([4, 4, 7]) == True",
+              "s": "open"
+            },
+            {
+              "t": "is_gesorteerd([1, 3, 2]) == False",
+              "s": "open"
+            }
+          ],
+          "zeg": "Versie D. Welke test zou de fout vangen?"
+        },
+        {
+          "code": "def is_gesorteerd(lijst):\n    vorige = lijst[0]\n    for getal in lijst:\n        if getal < vorige:\n            return False\n        vorige = getal\n    return True",
+          "tests": [
+            {
+              "t": "is_gesorteerd([2, 5, 9]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([9, 2, 5]) == False",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([]) == True",
+              "s": "fout",
+              "kreeg": "IndexError"
+            },
+            {
+              "t": "is_gesorteerd([7]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([4, 4, 7]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([1, 3, 2]) == False",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Test 3 faalt: bij een lege lijst bestaat lijst[0] niet. Dat geeft een IndexError."
+        },
+        {
+          "code": "def is_gesorteerd(lijst):\n    for i in range(len(lijst) - 1):\n        if lijst[i] > lijst[i + 1]:\n            return False\n    return True",
+          "tests": [
+            {
+              "t": "is_gesorteerd([2, 5, 9]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([9, 2, 5]) == False",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([7]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([4, 4, 7]) == True",
+              "s": "goed"
+            },
+            {
+              "t": "is_gesorteerd([1, 3, 2]) == False",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Versie B slaagt voor alle zes tests. Dat geeft vertrouwen, maar bewijst nog niet dat B altijd klopt."
+        }
+      ]
+    },
     "opdrachten": [
       {
         "vraag": "Versie A loopt over `range(len(lijst) - 2)`. Welke test vangt hem?",
@@ -127,9 +393,6 @@
         "antwoord": "Nee. De tests geven vertrouwen, maar ze bewijzen niet dat B voor elke lijst klopt. Een slimme keuze van tests (leeg, één getal, dubbele getallen, het laatste paar) vangt wel de gebruikelijke fouten."
       }
     ],
-    "kern": "Een goede testverzameling bevat bijzondere gevallen: een lege lijst, één getal, gelijke getallen en een fout in het laatste paar. Slaag je voor alle tests, dan heb je vertrouwen, maar nog geen bewijs.",
-    "props": {
-      "kop": "De zes tests"
-    }
+    "kern": "Een goede testverzameling bevat bijzondere gevallen: een lege lijst, één getal, gelijke getallen en een fout in het laatste paar. Slaag je voor alle tests, dan heb je vertrouwen, maar nog geen bewijs."
   }
 ]

@@ -1,30 +1,143 @@
 [
   {
+    "component": "FeitenKaarten",
+    "dia": 4,
+    "slug": "feiten-en-afleiden",
+    "titel": "Feiten en afleiden",
+    "stappen": 1,
+    "props": {
+      "markeer": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "begrippen": [
+      {
+        "term": "Feit",
+        "uitleg": "Iets wat waar is, opgeschreven in een vaste vorm. ouder(sam, noor) betekent: Sam is ouder van Noor. vrouw(noor) betekent: Noor is een vrouw."
+      },
+      {
+        "term": "Afleiden",
+        "uitleg": "Nieuwe kennis halen uit feiten die al bekend zijn, zonder dat die nieuwe kennis er ooit is opgeschreven."
+      }
+    ],
+    "intro": "Bij logisch programmeren schrijf je op wat waar is, en de computer zoekt zelf uit wat daaruit volgt. Je ziet acht feiten over een familie: wie ouder is van wie, en wie een vrouw is. Een grootouder staat er niet tussen. Klik op **Volgende** en kijk welke twee feiten genoeg zijn om te zeggen wie grootouder van Mees is.",
+    "onderschriften": [
+      "Acht feiten over een familie. ouder(sam, noor) betekent: Sam is ouder van Noor. vrouw(noor) betekent: Noor is een vrouw. Nergens staat wie grootouder van wie is.",
+      "Twee feiten lichten op: ouder(sam, yara) en ouder(yara, mees). Sam is ouder van Yara en Yara is ouder van Mees, dus Sam is grootouder van Mees. Dat staat er niet, maar je kunt het afleiden."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst: welke feiten heb je nodig om te zeggen wie grootouder van Mees is? Klik daarna.",
+        "antwoord": "ouder(yara, mees) en ouder(sam, yara). Yara is ouder van Mees, en Sam is ouder van Yara."
+      },
+      {
+        "vraag": "Wie is grootouder van Daan, en welke twee feiten heb je daarvoor nodig?",
+        "antwoord": "Sam: ouder(sam, noor) en ouder(noor, daan). Sam is ouder van Noor en Noor is ouder van Daan."
+      },
+      {
+        "vraag": "Waarom staat \"grootouder\" niet bij de feiten?",
+        "antwoord": "Het volgt uit de feiten ouder en ouder. Je hoeft het niet op te schrijven, want de computer kan het afleiden."
+      }
+    ],
+    "kern": "Uit een paar feiten volgt nieuwe kennis. Bij logisch programmeren schrijf je de feiten op en laat je de computer afleiden wat eruit volgt."
+  },
+  {
     "component": "VraagSpoor",
     "dia": 6,
     "slug": "een-vraag-aan-de-feiten",
-    "titel": "Een vraag stellen aan een lijst met feiten",
-    "intro": "Links staan acht feiten over een familie: wie ouder van wie is, en wie een vrouw is. Boven staat de vraag `ouder(sam, X)`: wie is een kind van Sam? Een woord met een hoofdletter, zoals **X**, is een variabele: het mag elk woord zijn. Klik op **Volgende** om de vraag aan het volgende feit voor te leggen.",
-    "opdrachten": [
-      { "vraag": "Bij welke feiten past de vraag `ouder(sam, X)`, en wat wordt X?", "antwoord": "Bij `ouder(sam, noor)` (X = noor) en `ouder(sam, yara)` (X = yara). Die twee zijn de antwoorden." },
-      { "vraag": "Waarom past de vraag niet bij `ouder(noor, daan)`?", "antwoord": "Het eerste woord moet **sam** zijn, en dat is het niet: het staat er noor. Een woord met een kleine letter is een vaste naam, die moet precies gelijk zijn." },
-      { "vraag": "Waarom past de vraag niet bij `vrouw(noor)`?", "antwoord": "Het feit heeft maar twee woorden (vrouw en noor) en de vraag heeft er drie. De vorm moet kloppen." },
-      { "vraag": "Hoeveel antwoorden zijn er aan het eind?", "antwoord": "Twee: X = noor en X = yara." }
+    "titel": "Een vraag aan de feiten",
+    "begrippen": [
+      {
+        "term": "Feit",
+        "uitleg": "Iets wat waar is, opgeschreven in een vaste vorm. ouder(sam, noor) betekent: Sam is ouder van Noor."
+      },
+      {
+        "term": "Variabele",
+        "uitleg": "Een woord met een hoofdletter, zoals X. Het staat voor een ding dat je zoekt en mag elk woord worden. Een woord met een kleine letter is een vaste naam."
+      }
     ],
-    "kern": "Je stelt een vraag door hem aan alle feiten voor te leggen. Een feit past als de vaste woorden gelijk zijn. Een variabele neemt dan het woord van het feit over."
+    "intro": "Je stelt een vraag aan een lijst met feiten, en de computer zoekt de antwoorden. Links staan acht feiten over een familie: wie ouder is van wie, en wie een vrouw is. Boven staat de vraag `ouder(sam, X)`: van wie is Sam ouder? Het woord met een hoofdletter, **X**, is de variabele: dat is wat je zoekt. Klik op **Volgende** om de vraag aan het volgende feit voor te leggen.",
+    "onderschriften": [
+      "De vraag ouder(sam, X) betekent: van wie is Sam ouder? X is de variabele die je zoekt. De vraag wordt straks aan elk van de acht feiten voorgelegd, en rechts komen de antwoorden.",
+      "ouder(sam, noor) past: sam is gelijk aan sam, en X wordt noor. Eerste antwoord: X = noor.",
+      "ouder(sam, yara) past ook, met X = yara. Tweede antwoord.",
+      "ouder(noor, daan) past niet. Het eerste woord moet sam zijn, en hier staat noor.",
+      "ouder(noor, fenna) past niet, om dezelfde reden.",
+      "ouder(yara, mees) past niet: yara is niet sam.",
+      "vrouw(noor) past niet. Dit feit heeft twee woorden en de vraag heeft er drie, dus de vorm klopt niet.",
+      "vrouw(yara) past niet, om dezelfde reden.",
+      "vrouw(fenna) past niet. Alle feiten zijn bekeken: er zijn twee antwoorden, X = noor en X = yara."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Bij welke feiten past de vraag `ouder(sam, X)`, en wat wordt X?",
+        "antwoord": "Bij `ouder(sam, noor)` (X = noor) en `ouder(sam, yara)` (X = yara). Dat zijn de twee antwoorden."
+      },
+      {
+        "vraag": "Waarom past de vraag niet bij `ouder(noor, daan)`?",
+        "antwoord": "Het eerste woord moet sam zijn, en dat is het niet: er staat noor. Een woord met een kleine letter is een vaste naam, en die moet precies gelijk zijn."
+      },
+      {
+        "vraag": "Waarom past de vraag niet bij `vrouw(noor)`?",
+        "antwoord": "Het feit heeft maar twee woorden (vrouw en noor) en de vraag heeft er drie. De vorm moet kloppen."
+      },
+      {
+        "vraag": "Hoeveel antwoorden zijn er aan het eind?",
+        "antwoord": "Twee: X = noor en X = yara."
+      }
+    ],
+    "kern": "Je legt de vraag aan elk feit voor. Een feit past als de vaste woorden gelijk zijn en de vorm klopt. Een variabele krijgt de waarde van het feit."
   },
   {
     "component": "VraagSpoor",
     "dia": 8,
-    "slug": "twee-vragen-een-gedeelde-variabele",
-    "titel": "Twee vragen met een gedeelde variabele",
-    "intro": "Nu staan er twee vragen: `ouder(X, Y)` en `ouder(Y, Z)`. De variabele **Y** komt in beide voor. Zo vraag je naar grootouders: X is ouder van Y, en Y is ouder van Z. Klik op **Volgende** en kijk hoe de eerste vraag een antwoord vult, en hoe de tweede dat antwoord gebruikt.",
-    "opdrachten": [
-      { "vraag": "Hoeveel feiten passen op de eerste vraag `ouder(X, Y)`?", "antwoord": "Vijf: alle `ouder`-feiten. De feiten met vrouw hebben maar twee woorden en passen niet." },
-      { "vraag": "Kijk bij `ouder(sam, noor)` naar de tweede ronde. Wat zoekt Python nu, en wat vindt hij?", "antwoord": "Nu is Y = noor en zoekt Python `ouder(noor, Z)`. Dat past bij `ouder(noor, daan)` en `ouder(noor, fenna)`, dus Z = daan en Z = fenna." },
-      { "vraag": "Hoeveel antwoorden komen er in totaal en wat zijn ze?", "antwoord": "Drie: sam, noor, daan en sam, noor, fenna en sam, yara, mees. Sam is grootouder van daan, fenna en mees." },
-      { "vraag": "Voor welke Y vindt de tweede vraag niets?", "antwoord": "Voor daan, fenna en mees. Ze hebben geen kinderen in de feiten, dus er past geen `ouder(Y, Z)`." }
+    "slug": "twee-vragen-koppelen",
+    "titel": "Twee vragen koppelen",
+    "begrippen": [
+      {
+        "term": "Feit",
+        "uitleg": "Iets wat waar is, opgeschreven in een vaste vorm. ouder(sam, noor) betekent: Sam is ouder van Noor."
+      },
+      {
+        "term": "Variabele",
+        "uitleg": "Een woord met een hoofdletter, zoals Y. Het staat voor een ding dat je zoekt. Staat dezelfde variabele in twee vragen, dan moet er in beide hetzelfde woord voor staan."
+      },
+      {
+        "term": "Grootouder",
+        "uitleg": "De ouder van een ouder."
+      }
     ],
-    "kern": "Een gedeelde variabele koppelt twee vragen aan elkaar. Het antwoord op de eerste vraag wordt ingevuld in de tweede. Zo vind je een grootouder zonder dat het ooit is opgeschreven."
+    "intro": "Met twee vragen samen kun je meer vragen dan met één. Hier staan `ouder(X, Y)` en `ouder(Y, Z)`. De variabele **Y** staat in beide: X is ouder van Y, en Y is ouder van Z. X is dus een grootouder van Z. Links staan weer de acht feiten over een familie. Klik op **Volgende** en kijk hoe de eerste vraag een antwoord vult, en hoe de tweede vraag dat antwoord gebruikt.",
+    "onderschriften": [
+      "Twee vragen: ouder(X, Y) en ouder(Y, Z). Y staat in beide. Samen zoeken ze een X die ouder is van een Y die zelf ouder is van een Z: een grootouder.",
+      "De eerste vraag ouder(X, Y) wordt aan alle feiten voorgelegd. Vijf feiten passen: de vijf ouder-feiten. De vrouw-feiten hebben een andere vorm. Elk gevonden paar X en Y wordt daarna apart verder onderzocht.",
+      "Voor X = sam en Y = noor zoekt de computer nu ouder(noor, Z). Dat past bij ouder(noor, daan) en ouder(noor, fenna): Z = daan en Z = fenna. Dat zijn twee antwoorden.",
+      "Voor X = sam en Y = yara zoekt de computer ouder(yara, Z). Dat past bij ouder(yara, mees), dus Z = mees. Dat is het derde antwoord.",
+      "Voor X = noor en Y = daan zoekt de computer ouder(daan, Z). Daan is nergens ouder van, dus er is geen antwoord.",
+      "Voor X = noor en Y = fenna zoekt de computer ouder(fenna, Z). Ook hier is geen antwoord.",
+      "Voor X = yara en Y = mees zoekt de computer ouder(mees, Z). Ook hier is geen antwoord. In totaal zijn er drie antwoorden: Sam is grootouder van Daan, Fenna en Mees."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Hoeveel feiten passen op de eerste vraag `ouder(X, Y)`?",
+        "antwoord": "Vijf: alle `ouder`-feiten. De feiten met vrouw hebben maar twee woorden en passen niet."
+      },
+      {
+        "vraag": "Kijk bij X = sam en Y = noor naar de tweede ronde. Wat zoekt de computer nu, en wat vindt hij?",
+        "antwoord": "Y is nu noor, dus de computer zoekt `ouder(noor, Z)`. Dat past bij `ouder(noor, daan)` en `ouder(noor, fenna)`, dus Z = daan en Z = fenna."
+      },
+      {
+        "vraag": "Hoeveel antwoorden komen er in totaal, en wat zijn ze?",
+        "antwoord": "Drie: sam, noor, daan en sam, noor, fenna en sam, yara, mees. Sam is grootouder van daan, fenna en mees."
+      },
+      {
+        "vraag": "Voor welke Y vindt de tweede vraag niets?",
+        "antwoord": "Voor daan, fenna en mees. Zij zijn in de feiten nergens ouder van, dus er past geen `ouder(Y, Z)`."
+      }
+    ],
+    "kern": "Een variabele die in twee vragen staat, koppelt ze. Het antwoord op de eerste vraag wordt ingevuld in de tweede."
   }
 ]

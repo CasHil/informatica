@@ -1,11 +1,14 @@
 [
   {
     "component": "Rondetekenen",
-    "slug": "teken-zelf-een-ronde",
-    "titel": "Teken zelf een korte ronde",
-    "intro": "Je gaat langs negen steden en komt terug bij het begin. Klik de steden aan in de volgorde van je route. Boven de lijn zie je hoe lang de ronde wordt. Is je ronde af, probeer dan een kortere. Met **Toon de beste** zie je de allerkortste van alle 20 160 mogelijke rondes.",
+    "slug": "een-korte-ronde-tekenen",
+    "titel": "Een korte ronde tekenen",
+    "begrippen": [
+      { "term": "Ronde", "uitleg": "Een route die langs alle steden gaat, elke stad één keer, en weer terugkomt bij de eerste stad. Hoe korter, hoe beter." }
+    ],
+    "intro": "Een handelsreiziger moet langs negen steden en weer terug. Welke ronde is het kortst? Er zijn 20 160 verschillende rondes, maar jij mag gewoon kijken. Klik de steden aan in de volgorde van je route. Na de negende stad sluit de ronde zich vanzelf, en boven de kaart zie je hoe lang hij is. Probeer daarna een kortere. Met **Toon de beste** zie je de allerkortste van alle rondes.",
     "opdrachten": [
-      { "vraag": "Maak een ronde en kijk hoe lang hij is. Probeer drie keer een andere ronde. Wat is je beste lengte?", "antwoord": "Dat verschilt per leerling. De langste rondes zijn ruim 40, de kortste is 21,8. Onder de kaart staat je beste poging." },
+      { "vraag": "Maak een ronde en kijk hoe lang hij is. Probeer drie keer een andere ronde. Wat is je beste lengte?", "antwoord": "Dat verschilt per leerling. De langste rondes zijn ruim 50, de kortste is 21,8. Onder de kaart staat je beste poging." },
       { "vraag": "Klik op **Toon de beste**. Hoe lang is de kortste ronde, en lijkt hij op de ronde die jij maakte?", "antwoord": "21,8. De beste ronde kruist zichzelf niet en maakt geen grote sprongen." },
       { "vraag": "Maak met opzet een ronde met kruisende lijnen. Is zo'n ronde ooit de beste?", "antwoord": "Nee. Kruisende lijnen kun je altijd korter maken door het stuk ertussen om te keren. Een beste ronde heeft dus nooit een kruising." }
     ],
@@ -13,22 +16,44 @@
   },
   {
     "component": "Gulzig",
-    "slug": "de-gulzige-regel-op-de-kaart",
-    "titel": "De gulzige regel: steeds de dichtstbijzijnde stad",
-    "intro": "Je begint in stad A en gaat steeds naar de dichtstbijzijnde stad die je nog niet had. Rechts staat bij elke stap de lijst met de afstanden waaruit je koos. De gele regel is de gekozen stad. Klik op **Volgende** voor de volgende stap.",
+    "slug": "dichtstbijzijnde-stad-eerst",
+    "titel": "Dichtstbijzijnde stad eerst",
+    "begrippen": [
+      { "term": "Gulzige regel", "uitleg": "Een simpele regel die op elk moment kiest wat er op dat moment het beste uitziet, zonder vooruit te denken. Dat is snel, maar niet altijd het beste." },
+      { "term": "Ronde", "uitleg": "Een route die langs alle steden gaat, elke stad één keer, en weer terugkomt bij het begin." }
+    ],
+    "intro": "Je moet langs negen steden en weer terug. Een snelle manier om een ronde te maken is de gulzige regel: ga vanuit je stad steeds naar de dichtstbijzijnde stad die je nog niet had. Rechts staat bij elke stap de lijst met afstanden waaruit je koos; de bovenste is de gekozen stad. Klik op **Volgende** voor de volgende stap.",
+    "stappen": 9,
+    "onderschriften": [
+      "Je begint in stad A. De route is nog leeg, de lengte is 0.",
+      "Vanuit A is C met 1,0 verreweg het dichtst. Je gaat naar C. Lengte: 1,0.",
+      "Vanuit C is B het dichtst, met 4,0 (D is 4,1). Lengte: 5,0.",
+      "Vanuit B is F het dichtst, met 2,2. Lengte: 7,2.",
+      "Vanuit F is I het dichtst, met 3,0. Lengte: 10,2.",
+      "Vanuit I is H het dichtst, met 3,2. Lengte: 13,4.",
+      "Vanuit H is D het dichtst, met 1,0. Lengte: 14,4.",
+      "Vanuit D blijven alleen nog G en E over, beide ver weg. G is het dichtst, met 7,3. Een lange sprong. Lengte: 21,7.",
+      "Vanuit G is E de laatste stad, met 1,0. Lengte: 22,7.",
+      "Alle steden zijn bezocht. Nu moet je in één keer terug van E naar A: 5,7. De ronde is 28,3 lang."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel eerst: naar welke stad gaat de eerste stap vanuit A? Klik daarna.", "antwoord": "Naar C, op afstand 1,0. Dat is verreweg de dichtstbijzijnde." },
-      { "vraag": "Klik door tot de laatste keuze. Waarom is de laatste stap naar stad E en de terugweg naar A zo lang?", "antwoord": "De gulzige regel kijkt maar één stap vooruit. Op het eind blijven de steden over die ver weg liggen, en je moet in één keer door naar het begin." },
-      { "vraag": "Hoe lang is de gulzige ronde aan het eind? Vergelijk met de kortste ronde van 21,8.", "antwoord": "28,3. Dat is ruim 6 langer dan de beste, en daarmee ongeveer 30 procent." },
+      { "vraag": "Klik door tot de laatste keuzes. Welke stappen zijn lang, en waarom?", "antwoord": "De sprong van D naar G (7,3) en de terugweg van E naar A (5,7). De gulzige regel kijkt maar één stap vooruit. Op het eind blijven de steden over die ver weg liggen, en je moet in één keer terug naar het begin." },
+      { "vraag": "Hoe lang is de gulzige ronde aan het eind? Vergelijk met de kortste ronde van 21,8.", "antwoord": "28,3. Dat is ruim 6 langer dan de beste, dus ongeveer 30 procent." },
       { "vraag": "Is de gulzige ronde dus fout?", "antwoord": "Nee, hij is een geldige ronde en je krijgt hem snel. Alleen niet de allerbeste." }
     ],
     "kern": "De gulzige regel kiest steeds wat nu het beste lijkt. Dat gaat snel en geeft een redelijke route, maar niet altijd de beste."
   },
   {
     "component": "Verdeling",
-    "slug": "hoe-lang-zijn-alle-rondes",
-    "titel": "Hoe lang zijn alle 20 160 rondes?",
-    "intro": "Elke staaf laat zien hoeveel van de 20 160 rondes ongeveer zo lang zijn. Links staan de korte rondes, rechts de lange. Klik op **Volgende** en zie waar de beste ronde, de gulzige ronde en het gemiddelde liggen.",
+    "slug": "lengtes-van-alle-rondes",
+    "titel": "Lengtes van alle rondes",
+    "begrippen": [
+      { "term": "Ronde", "uitleg": "Een route langs negen steden, elke stad één keer, met de terugweg naar het begin. Met negen steden zijn er 20 160 verschillende rondes." },
+      { "term": "Gulzige ronde", "uitleg": "De ronde die je krijgt als je steeds naar de dichtstbijzijnde stad gaat die je nog niet had." }
+    ],
+    "intro": "Bij negen steden zijn er 20 160 rondes. Sommige zijn kort, de meeste zijn lang. Elke staaf laat zien hoeveel van die rondes ongeveer zo lang zijn: links staan de korte rondes, rechts de lange. Klik op **Volgende** en zie waar de beste ronde, de gulzige ronde en het gemiddelde liggen.",
+    "stappen": 3,
     "opdrachten": [
       { "vraag": "Voorspel eerst: ligt de gulzige ronde bij de kortste rondes of in het midden van de staven? Klik tot de gulzige markering.", "antwoord": "Dichtbij de kortste. De gulzige ronde is 28,3 lang en slechts 74 van de 20 160 rondes zijn korter." },
       { "vraag": "Klik tot het eind. Hoeveel langer is een willekeurige ronde dan de beste?", "antwoord": "Een gemiddelde ronde is 41,9 lang, de beste is 21,8. Dat is bijna twee keer zo lang." },
@@ -39,21 +64,42 @@
   {
     "component": "Verbeteren",
     "slug": "kruisingen-weghalen",
-    "titel": "Een ronde verbeteren door kruisingen weg te halen",
-    "intro": "Je begint met de gulzige ronde. Hij heeft kruisende lijnen. Je haalt een kruising weg door het stuk ertussen om te keren. Klik op **Volgende**: eerst zie je de kruising (geel), dan de verbeterde ronde. Het getal rechts is de lengte.",
+    "titel": "Kruisingen weghalen",
+    "begrippen": [
+      { "term": "Kruising", "uitleg": "Twee wegen van de ronde die elkaar kruisen. Dat is bijna altijd een omweg." },
+      { "term": "Een stuk omkeren", "uitleg": "Het stuk van de ronde tussen twee kruisende wegen in omgekeerde volgorde lopen. Daardoor verdwijnt de kruising en komen er twee nieuwe, kortere wegen." }
+    ],
+    "intro": "Een snelle regel levert een ronde langs negen steden op, maar vaak niet de kortste. Je kunt zo'n ronde verbeteren: zoek twee wegen die elkaar kruisen en loop het stuk ertussen andersom. Dan verdwijnt de kruising en wordt de ronde korter. Je begint met een ronde die de gulzige regel maakte. Klik op **Volgende**: eerst zie je de kruising (geel), dan de verbeterde ronde. Het getal rechts is de lengte.",
+    "stappen": 6,
     "opdrachten": [
-      { "vraag": "Hoe lang is de ronde bij de start en na de eerste verbetering (twee klikken)?", "antwoord": "Van 28,3 naar 24,3: in één stap 4 korter." },
-      { "vraag": "Klik door tot het eind. Welke lengte krijg je, en blijft er een kruising over?", "antwoord": "Na drie verbeteringen: 28,3, 24,3, 22,7 en 21,8. Er blijft geen kruising over." },
+      { "vraag": "Hoe lang is de ronde bij de start en na de eerste verbetering (twee klikken)?", "antwoord": "Van 28,3 naar 24,3: in één verbetering 4 korter." },
+      { "vraag": "Klik door tot het eind. Welke lengtes zie je, en blijft er een kruising over?", "antwoord": "Na drie verbeteringen: 28,3, 24,3, 22,7 en 21,8. Er blijft geen kruising over." },
       { "vraag": "Dit is dezelfde lengte als de beste ronde. Betekent dit dat je altijd zo de beste vindt?", "antwoord": "Nee. Hier komt het uit, maar een ronde zonder kruisingen is niet altijd de allerkortste. Het is een goede verbetering, geen garantie." }
     ],
-    "kern": "Een heuristiek kun je verbeteren met kleine stappen: haal kruisingen weg tot het niet korter meer kan. Dat geeft vaak een goede, maar niet altijd de beste oplossing."
+    "kern": "Een snelle regel kun je verbeteren met kleine stappen: haal kruisingen weg tot het niet korter meer kan. Dat geeft vaak een goede, maar niet altijd de beste oplossing."
   },
   {
     "component": "GulzigRugzak",
     "dia": 14,
-    "slug": "gulzig-rugzak-meeste-punten",
-    "titel": "De rugzak: eerst de meeste punten",
-    "intro": "De gulzige regel voor de rugzak van 10 kg: neem steeds het voorwerp met de meeste punten, als het nog past. De tabel toont de voorwerpen op volgorde. Klik op **Volgende** voor het volgende voorwerp.",
+    "slug": "gulzig-inpakken-op-punten",
+    "titel": "Gulzig inpakken op punten",
+    "begrippen": [
+      { "term": "Rugzakprobleem", "uitleg": "Uit een aantal voorwerpen kies je er een paar, zodat ze samen niet te zwaar zijn en zoveel mogelijk punten opleveren. De punten zeggen hoeveel een voorwerp je waard is." },
+      { "term": "Gulzige regel", "uitleg": "Een simpele regel die op elk moment kiest wat er op dat moment het beste uitziet, zonder vooruit te denken. Dat is snel, maar niet altijd het beste." }
+    ],
+    "intro": "Een rugzak van 10 kg, acht voorwerpen met elk een gewicht en een aantal punten. De gulzige regel is: neem steeds het voorwerp met de meeste punten, als het nog past. De tabel toont de voorwerpen in die volgorde. Rechts zie je het gewicht en de punten tot nu toe. Klik op **Volgende** voor het volgende voorwerp.",
+    "stappen": 8,
+    "onderschriften": [
+      "De rugzak is leeg. De voorwerpen worden één voor één bekeken, het voorwerp met de meeste punten eerst. Rechts staat het gewicht (van 10 kg) en het aantal punten.",
+      "Tent: 9 punten, 4 kg. Past, dus hij gaat erin. Gewicht 4 kg, 9 punten.",
+      "Eten: 8 punten, 3 kg. Past. Gewicht 7 kg, 17 punten.",
+      "Slaapzak: 7 punten, 3 kg. Past precies. Gewicht 10 kg, 24 punten. De rugzak is vol.",
+      "Waterfles: 6 punten, 2 kg. Past niet meer, want 10 + 2 is meer dan 10.",
+      "Camera: 5 punten, 1 kg. Past ook niet meer: de rugzak is vol.",
+      "Kookset: 5 punten, 2 kg. Past niet.",
+      "Regenjas: 4 punten, 1 kg. Past niet.",
+      "Boek: 3 punten, 2 kg. Past niet. Klaar: 24 punten. De beste rugzak heeft 30 punten, dus deze regel mist er 6."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel eerst: past de waterfles nadat de tent, het eten en de slaapzak erin zitten? Klik daarna.", "antwoord": "Nee. Die drie wegen samen al 10 kg, en de rugzak is vol." },
       { "vraag": "Hoeveel punten heeft deze rugzak aan het eind? Vergelijk met de beste rugzak.", "antwoord": "24 punten. De beste rugzak heeft 30 punten, dus deze regel mist 6." },
@@ -64,13 +110,29 @@
   {
     "component": "GulzigRugzak",
     "dia": 15,
-    "slug": "gulzig-rugzak-punten-per-kilo",
-    "titel": "De rugzak: eerst de meeste punten per kilo",
-    "intro": "Een nieuwe gulzige regel voor dezelfde rugzak van 10 kg: neem steeds het voorwerp met de meeste punten per kilo, als het nog past. Klik op **Volgende** voor het volgende voorwerp.",
+    "slug": "gulzig-inpakken-op-punten-per-kilo",
+    "titel": "Gulzig inpakken op punten per kilo",
+    "begrippen": [
+      { "term": "Rugzakprobleem", "uitleg": "Uit een aantal voorwerpen kies je er een paar, zodat ze samen niet te zwaar zijn en zoveel mogelijk punten opleveren. De punten zeggen hoeveel een voorwerp je waard is." },
+      { "term": "Punten per kilo", "uitleg": "Het aantal punten gedeeld door het gewicht. Het zegt hoeveel een voorwerp oplevert voor elke kilo die het meeneemt." }
+    ],
+    "intro": "Een rugzak van 10 kg, acht voorwerpen met elk een gewicht en een aantal punten. Hier is de gulzige regel: neem steeds het voorwerp met de meeste punten per kilo, als het nog past. De tabel toont de voorwerpen in die volgorde. Rechts zie je het gewicht en de punten tot nu toe. Klik op **Volgende** voor het volgende voorwerp.",
+    "stappen": 8,
+    "onderschriften": [
+      "De rugzak is leeg. De voorwerpen komen op volgorde van punten per kilo, het hoogste eerst.",
+      "Camera: 5 punten voor 1 kg, dus 5 punten per kilo. Past. Gewicht 1 kg, 5 punten.",
+      "Regenjas: 4 punten per kilo. Past. Gewicht 2 kg, 9 punten.",
+      "Waterfles: 3 punten per kilo. Past. Gewicht 4 kg, 15 punten.",
+      "Eten: ongeveer 2,67 punten per kilo. Past. Gewicht 7 kg, 23 punten.",
+      "Kookset: 2,5 punten per kilo. Past. Gewicht 9 kg, 28 punten.",
+      "Slaapzak: ongeveer 2,33 punten per kilo, maar 3 kg. Past niet meer, want 9 + 3 is meer dan 10.",
+      "Tent: 2,25 punten per kilo, 4 kg. Past niet.",
+      "Boek: 1,5 punten per kilo, 2 kg. Past niet. Klaar: 28 punten met 9 kg. De beste rugzak heeft 30 punten."
+    ],
     "opdrachten": [
       { "vraag": "Welk voorwerp gaat nu als eerste de rugzak in, en waarom?", "antwoord": "De camera: 5 punten voor 1 kg, dus 5 punten per kilo. Dat is de hoogste score per kilo." },
-      { "vraag": "Hoeveel punten heeft deze rugzak aan het eind? Vergelijk met de eerste regel (eerst de meeste punten).", "antwoord": "28 punten, dus beter dan 24 van de eerste regel. De beste rugzak heeft 30 punten, dus ook deze regel mist er 2." },
-      { "vraag": "Zit er in de rugzak ruimte over? Hoeveel kilo?", "antwoord": "Ja, 1 kilo over: de rugzak is 9 kg en mag 10. Geen enkel voorwerp dat nog over is, weegt 1 kg." }
+      { "vraag": "Hoeveel punten heeft deze rugzak aan het eind? Vergelijk met de beste rugzak (30 punten).", "antwoord": "28 punten. De beste rugzak heeft 30 punten, dus ook deze regel mist er 2. Met de regel 'eerst de meeste punten' kom je op 24, dus deze regel is beter." },
+      { "vraag": "Zit er in de rugzak ruimte over? Hoeveel kilo?", "antwoord": "Ja, 1 kilo over: de rugzak is 9 kg en mag 10. Geen enkel voorwerp dat nog over is, weegt 1 kg of minder." }
     ],
     "kern": "Een andere gulzige regel geeft een ander resultaat. De ene is beter dan de andere, maar geen van beide is zeker de beste."
   }

@@ -1,9 +1,19 @@
 [
   {
     "component": "Sluipverkeer",
-    "slug": "routeapp-in-de-woonwijk",
-    "titel": "Wie wint bij een routeapp?",
-    "intro": "Je ziet de Lindewijk (verzonnen): tien auto's, een hoofdweg en een woonstraat. Bij elke stap krijgen meer bestuurders de routeapp. Wie de app heeft, rijdt door de woonstraat zolang dat sneller is. Onder elke weg staat de reistijd in minuten. Ga met **Volgende** door de stappen.",
+    "slug": "routeapp-en-sluipverkeer",
+    "titel": "Routeapp en sluipverkeer",
+    "begrippen": [
+      {
+        "term": "Routeapp",
+        "uitleg": "Een app die voor elke bestuurder de snelste route zoekt, ook door kleine straten als dat sneller is."
+      },
+      {
+        "term": "Sluipverkeer",
+        "uitleg": "Auto's die door een rustige woonstraat rijden om een file op de hoofdweg te omzeilen."
+      }
+    ],
+    "intro": "Een routeapp is voor de gebruiker handig: hij kiest de snelste weg. Maar wat doet dat met mensen die de app niet gebruiken? Je ziet de Lindewijk (verzonnen): tien auto's, een hoofdweg en een woonstraat. Wie de app heeft, rijdt door de woonstraat zolang dat sneller is. Onder elke weg staat de reistijd in minuten. Ga met **Volgende** door de stappen en kijk wat er met beide wegen gebeurt als meer bestuurders de app krijgen.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat gebeurt er met de reistijd als meer mensen de app krijgen? Klik daarna door tot stap 3.",

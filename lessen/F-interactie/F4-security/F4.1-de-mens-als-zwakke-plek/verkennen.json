@@ -2,52 +2,153 @@
   {
     "component": "Berichtkaart",
     "dia": 5,
-    "slug": "echt-of-nep",
-    "titel": "Echt of nep? Beoordeel een bericht",
-    "intro": "Je ziet een verzonnen bericht: een mail, een chat of een telefoongesprek. Wat denk je: echt of nep? Bedenk eerst waarom. Tik daarna op de stukjes tekst om te zien wat daar opvalt, of klik op **Volgende** om het oordeel en alle aanwijzingen tegelijk te zien. Met 'Probeer zelf' kies je een ander bericht (1 tot en met 7).",
+    "slug": "nepberichten-herkennen",
+    "titel": "Nepberichten herkennen",
+    "intro": "Oplichters sturen berichten die lijken op echte, om geld of inloggegevens van je los te krijgen. Dat heet **phishing**. Je herkent ze niet aan één ding, maar aan een combinatie van aanwijzingen. Je ziet een verzonnen bericht: een mail, een chat of een telefoongesprek. Wat denk je: echt of nep? Bedenk eerst waarom. Tik daarna op de gekleurde stukjes tekst om te zien wat daar opvalt, of klik op **Volgende** om het oordeel en alle aanwijzingen tegelijk te zien. Met 'Probeer zelf' kies je een ander bericht (1 tot en met 7).",
     "stappenMax": 1,
     "instellingen": {
-      "nr": { "label": "Welk bericht?", "uitleg": "Kies een nummer van 1 tot en met 7.", "min": 1, "max": 7, "stap": 1 }
+      "nr": {
+        "label": "Welk bericht?",
+        "uitleg": "Kies een nummer van 1 tot en met 7.",
+        "min": 1,
+        "max": 7,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Bericht 1: een mail van 'PakketPunt'. Is het echt of nep, en waaraan zie je dat?", "antwoord": "Nep. De naam past niet bij het adres, 'Beste klant' kent je niet, je krijgt maar 2 uur en je krijgt een dreigement over een boete. De link gaat naar een site die niets met een bezorger te maken heeft." },
-      { "vraag": "Bericht 2 (nieuw wachtwoord van de fotoclub) heeft een link en een tijdslimiet. Is het echt of nep?", "antwoord": "Echt. De afzender past bij de link, je vroeg het net zelf aan en als je niets doet gebeurt er niets. Een link of een tijdslimiet maakt een bericht niet nep." },
-      { "vraag": "Bericht 4 (Sam, uit je contacten) heeft geen enkele druk. Is het echt of nep?", "antwoord": "Echt. Het gaat over iets wat jullie echt delen (de opgave voor dinsdag), er is geen haast en niemand vraagt om geld of een code." },
-      { "vraag": "Bericht 6 (je hebt een spelcomputer gewonnen) dreigt niets. Waarom is het toch nep?", "antwoord": "Het is te mooi om waar te zijn: een prijs voor iets waar je niet aan meedeed, een klok van 24 uur en een vraag om in te loggen met je schoolaccount. Een prijs hoeft nooit je inlogcode." },
-      { "vraag": "Bericht 7 komt van het account van een vriend. Is het daarom echt?", "antwoord": "Nee. Het is nep: een vriend maakt je minder alert, maar het account kan overgenomen zijn. Het filmpje met jou erin en 'kijk snel' zijn hefbomen, en de link is onverwacht." }
+      {
+        "vraag": "Bericht 1: een mail van 'PakketPunt'. Is het echt of nep, en waaraan zie je dat?",
+        "antwoord": "Nep. De naam past niet bij het adres, 'Beste klant' kent je niet, je krijgt maar 2 uur en je krijgt een dreigement over een boete. De link gaat naar een site die niets met een bezorger te maken heeft."
+      },
+      {
+        "vraag": "Bericht 2 (nieuw wachtwoord van de fotoclub) heeft een link en een tijdslimiet. Is het echt of nep?",
+        "antwoord": "Echt. De afzender past bij de link, je vroeg het net zelf aan en als je niets doet gebeurt er niets. Een link of een tijdslimiet maakt een bericht niet nep."
+      },
+      {
+        "vraag": "Bericht 4 (Sam, uit je contacten) heeft geen enkele druk. Is het echt of nep?",
+        "antwoord": "Echt. Het gaat over iets wat jullie echt delen (de opgave voor dinsdag), er is geen haast en niemand vraagt om geld of een code."
+      },
+      {
+        "vraag": "Bericht 6 (je hebt een spelcomputer gewonnen) dreigt niets. Waarom is het toch nep?",
+        "antwoord": "Het is te mooi om waar te zijn: een prijs voor iets waar je niet aan meedeed, een klok van 24 uur en een vraag om in te loggen met je schoolaccount. Een prijs hoeft nooit je inlogcode."
+      },
+      {
+        "vraag": "Bericht 7 komt van het account van een vriend. Is het daarom echt?",
+        "antwoord": "Nee. Het is nep: een vriend maakt je minder alert, maar het account kan overgenomen zijn. Het filmpje met jou erin en 'kijk snel' zijn hefbomen, en de link is onverwacht."
+      }
     ],
-    "kern": "Je herkent een nepbericht niet aan de link alleen, maar aan druk: haast, dreigementen, te mooie beloningen en afzenders die net niet kloppen. Ook een echt bericht kan druk zetten."
+    "kern": "Je herkent een nepbericht niet aan de link alleen, maar aan druk: haast, dreigementen, te mooie beloningen en afzenders die net niet kloppen. Ook een echt bericht kan druk zetten.",
+    "begrippen": [
+      {
+        "term": "Phishing",
+        "uitleg": "Een nepbericht dat lijkt te komen van een bedrijf of een bekende, bedoeld om je gegevens of geld te stelen."
+      },
+      {
+        "term": "De vijf hefbomen",
+        "uitleg": "Soorten druk waarmee iemand je laat klikken of betalen zonder na te denken: haast (je moet snel zijn), autoriteit (iemand met een belangrijke functie), angst (een dreigement), beloning (een prijs of voordeel) en vertrouwdheid (het lijkt van iemand die je kent)."
+      }
+    ],
+    "onderschriften": [
+      "Een mail aan Yara van 'PakketPunt Klantenservice'. Is hij echt of nep? Bedenk eerst waarom, en tik daarna op de gekleurde stukjes.",
+      "Het oordeel: nep. Je ziet vijf aanwijzingen. De naam en het adres van de afzender passen niet bij elkaar, 'Beste klant' kent je niet, je krijgt maar 2 uur, er komt een dreigement over een boete en de link gaat naar een site die niets met een bezorger te maken heeft."
+    ]
   },
   {
     "component": "Berichtkaart",
     "dia": 16,
-    "slug": "hoe-denk-ik-bij-een-bericht",
-    "titel": "Aanwijzing voor aanwijzing: welke hefboom zit erin?",
-    "intro": "Hier loop je bij één bericht langs alle aanwijzingen. Bij elke stap met **Volgende** licht één stukje op, met uitleg en de naam van de hefboom: het soort druk waarmee iemand je probeert te laten klikken. Denk bij elk stukje: wat voel ik, welke hefboom is het, en hoe kan ik het controleren?",
-    "props": { "modus": "stap", "namen": true },
+    "slug": "hefbomen-van-oplichters",
+    "titel": "Hefbomen van oplichters",
+    "intro": "Een nepbericht zet je onder druk om je te laten klikken of betalen voordat je nadenkt. Die druk heeft vijf soorten, de **hefbomen**. Hier loop je bij één nepmail langs alle aanwijzingen. Bij elke klik op **Volgende** licht één stukje op, met uitleg en soms de naam van de hefboom. Denk bij elk stukje: wat voel ik, welke hefboom is het en hoe kan ik het controleren? Met 'Probeer zelf' kies je een ander bericht (1 tot en met 7).",
+    "props": {
+      "modus": "stap",
+      "namen": true
+    },
     "stappenMax": 5,
     "instellingen": {
-      "nr": { "label": "Welk bericht?", "uitleg": "Kies een nummer van 1 tot en met 7.", "min": 1, "max": 7, "stap": 1 }
+      "nr": {
+        "label": "Welk bericht?",
+        "uitleg": "Kies een nummer van 1 tot en met 7.",
+        "min": 1,
+        "max": 7,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Klik bij bericht 1 door alle stappen. Welke twee hefbomen zitten erin?", "antwoord": "Haast ('binnen 2 uur') en angst (dreigement met vernietigen en een boete)." },
-      { "vraag": "Kies bericht 5 (de beller van de bank). Welke hefbomen zie je, en welke zin is het gevaarlijkst?", "antwoord": "Autoriteit (medewerker van de beveiliging), angst (er wordt nu geld afgeschreven) en haast (blijf aan de lijn). Het gevaarlijkst is 'leest u die aan mij voor?': een echte medewerker vraagt nooit om een code die je net kreeg." },
-      { "vraag": "Kies bericht 3 ('Hoi mam'). Welke hefbomen, en wat zou je als eerste doen om het te controleren?", "antwoord": "Vertrouwdheid (het klinkt als je eigen kind) en haast ('het moet vandaag nog'). Bel het oude nummer van je kind, ook al zegt het bericht dat bellen niet kan." },
-      { "vraag": "Kies bericht 4 (Sam) en klik door. Welke hefbomen zie je?", "antwoord": "Geen. Het bericht komt van een bekend nummer, gaat over iets dat je kunt nagaan en zegt zelf 'geen haast'." }
+      {
+        "vraag": "Klik bij bericht 1 door alle stappen. Welke twee hefbomen zitten erin?",
+        "antwoord": "Haast ('binnen 2 uur') en angst (dreigement met vernietigen en een boete)."
+      },
+      {
+        "vraag": "Kies bericht 5 (de beller van de bank). Welke hefbomen zie je, en welke zin is het gevaarlijkst?",
+        "antwoord": "Autoriteit (medewerker van de beveiliging), angst (er wordt nu geld afgeschreven) en haast (blijf aan de lijn). Het gevaarlijkst is 'leest u die aan mij voor?': een echte medewerker vraagt nooit om een code die je net kreeg."
+      },
+      {
+        "vraag": "Kies bericht 3 ('Hoi mam'). Welke hefbomen, en wat zou je als eerste doen om het te controleren?",
+        "antwoord": "Vertrouwdheid (het klinkt als je eigen kind) en haast ('het moet vandaag nog'). Bel het oude nummer van je kind, ook al zegt het bericht dat bellen niet kan."
+      },
+      {
+        "vraag": "Kies bericht 4 (Sam) en klik door. Welke hefbomen zie je?",
+        "antwoord": "Geen. Het bericht komt van een bekend nummer, gaat over iets dat je kunt nagaan en zegt zelf 'geen haast'."
+      }
     ],
-    "kern": "Een nepbericht zet druk met een hefboom: haast, autoriteit, angst, beloning of vertrouwdheid. Voel de druk, noem de hefboom en controleer het bericht op een andere manier."
+    "kern": "Een nepbericht zet druk met een hefboom: haast, autoriteit, angst, beloning of vertrouwdheid. Voel de druk, noem de hefboom en controleer het bericht op een andere manier.",
+    "begrippen": [
+      {
+        "term": "De vijf hefbomen",
+        "uitleg": "Soorten druk waarmee iemand je laat klikken of betalen zonder na te denken: haast (je moet snel zijn), autoriteit (iemand met een belangrijke functie), angst (een dreigement), beloning (een prijs of voordeel) en vertrouwdheid (het lijkt van iemand die je kent)."
+      },
+      {
+        "term": "Social engineering",
+        "uitleg": "Mensen overhalen om iets te doen, in plaats van een computer te hacken. Een oplichter gebruikt druk om jou zelf een wachtwoord, code of betaling te laten geven."
+      }
+    ],
+    "onderschriften": [
+      "Een mail aan Yara van een 'pakketdienst'. Bij elke klik licht een stukje op met uitleg. Bij sommige stukjes staat ook de naam van de hefboom.",
+      "De afzender: de naam en het adres passen niet bij elkaar. Een afzender is zo na te maken. Hier zit nog geen hefboom in, maar het is de eerste aanwijzing dat het nep is.",
+      "'Beste klant': ze kennen je naam niet, dus dit bericht gaat naar heel veel mensen.",
+      "'Binnen 2 uur' is de hefboom haast. Je krijgt geen tijd om na te denken of na te vragen.",
+      "'Wordt uw pakket vernietigd en krijgt u een boete' is de hefboom angst: een dreigement dat je laat schrikken.",
+      "De link gaat naar een site die niets met een bezorger te maken heeft. Twee hefbomen, haast en angst, dwingen je er snel op te klikken."
+    ]
   },
   {
     "component": "HefboomMatrix",
-    "slug": "welke-hefbomen-gebruikt-elk-bericht",
-    "titel": "Welke hefbomen gebruikt elk bericht?",
-    "intro": "Zes berichten staan onder elkaar, vijf soorten druk (hefbomen) staan erboven. Een gevulde stip is een nepbericht, een lege ring een echt bericht dat toch druk zet. Bij elke stap met **Volgende** komt er een kolom bij. Kijk welke kolom het meeste stippen heeft.",
+    "slug": "echte-en-neppe-berichten-vergeleken",
+    "titel": "Echte en neppe berichten vergeleken",
+    "intro": "Nepberichten gebruiken bijna altijd druk om je te laten klikken: de vijf **hefbomen**. Maar ook een echt bericht kan druk zetten. Hier staan zes verzonnen berichten onder elkaar, en erboven de vijf hefbomen. Een gevulde stip is een nepbericht, een lege ring een echt bericht dat toch druk zet. Klik op **Volgende**: bij elke klik komt er een kolom bij. Kijk welke kolom het meeste stippen heeft.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: welke hefboom komt het vaakst voor? Klik door tot stap 5.", "antwoord": "Haast, bij vijf van de zes berichten. Vier daarvan zijn nep, één is echt (het nieuwe wachtwoord met 30 minuten)." },
-      { "vraag": "Welke berichten gebruiken angst, en welke gebruiken autoriteit?", "antwoord": "Angst: 'Pakket' en 'Telefoon bank'. Autoriteit: alleen 'Telefoon bank'." },
-      { "vraag": "Bericht 4 (Sam) heeft geen stip. Wat zegt dat?", "antwoord": "Het gebruikt geen hefbomen: er is geen druk. Een echt bericht is vaak gewoon saai." },
-      { "vraag": "Klik naar stap 6. Wat leert de lege ring bij 'Nieuw wachtwoord'?", "antwoord": "Ook een echt bericht kan druk zetten. Druk is een alarm, geen bewijs: je moet het bericht dan nog steeds controleren." }
+      {
+        "vraag": "Voorspel eerst: welke hefboom komt het vaakst voor? Klik door tot stap 5.",
+        "antwoord": "Haast, bij vijf van de zes berichten. Vier daarvan zijn nep, één is echt (het nieuwe wachtwoord met 30 minuten)."
+      },
+      {
+        "vraag": "Welke berichten gebruiken angst, en welke gebruiken autoriteit?",
+        "antwoord": "Angst: 'Pakket' en 'Telefoon bank'. Autoriteit: alleen 'Telefoon bank'."
+      },
+      {
+        "vraag": "Bericht 4 (Sam) heeft geen stip. Wat zegt dat?",
+        "antwoord": "Het gebruikt geen hefbomen: er is geen druk. Een echt bericht is vaak gewoon saai."
+      },
+      {
+        "vraag": "Klik naar stap 6. Wat leert de lege ring bij 'Nieuw wachtwoord'?",
+        "antwoord": "Ook een echt bericht kan druk zetten. Druk is een alarm, geen bewijs: je moet het bericht dan nog steeds controleren."
+      }
     ],
-    "kern": "Nepberichten gebruiken bijna altijd een of meer hefbomen, vooral haast. Maar ook echte berichten kunnen druk zetten. Druk is een alarm, geen bewijs."
+    "kern": "Nepberichten gebruiken bijna altijd een of meer hefbomen, vooral haast. Maar ook echte berichten kunnen druk zetten. Druk is een alarm, geen bewijs.",
+    "begrippen": [
+      {
+        "term": "De vijf hefbomen",
+        "uitleg": "Soorten druk waarmee iemand je laat klikken of betalen zonder na te denken: haast (je moet snel zijn), autoriteit (iemand met een belangrijke functie), angst (een dreigement), beloning (een prijs of voordeel) en vertrouwdheid (het lijkt van iemand die je kent)."
+      }
+    ],
+    "onderschriften": [
+      "Zes berichten: Pakket (nep), Nieuw wachtwoord (echt), Hoi mam (nep), Sam (echt), Telefoon bank (nep) en Prijs (nep). De kolommen met hefbomen verschijnen één voor één.",
+      "Haast komt het vaakst voor: bij vijf van de zes berichten. Vier daarvan zijn nep. Het vijfde, Nieuw wachtwoord, is echt: dat heeft een lege ring, want de link werkt 30 minuten.",
+      "Autoriteit zit alleen in Telefoon bank: de beller doet zich voor als iemand van de beveiliging van je bank.",
+      "Angst zit in Pakket (een boete) en in Telefoon bank (er wordt nu geld afgeschreven).",
+      "Beloning zit alleen in Prijs: een gewonnen spelcomputer.",
+      "Vertrouwdheid zit alleen in Hoi mam: het klinkt als je eigen kind. Het bericht van Sam heeft geen enkele stip: er is geen druk.",
+      "Ook een echt bericht kan druk zetten, zoals Nieuw wachtwoord met zijn tijdslimiet. Druk is een alarm, geen bewijs: controleer het bericht altijd nog op een andere manier."
+    ]
   }
 ]

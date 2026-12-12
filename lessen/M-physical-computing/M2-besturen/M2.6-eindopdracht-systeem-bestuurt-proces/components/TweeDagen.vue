@@ -31,7 +31,7 @@ const zeg = computed(() => [
   'Dezelfde besturing, twee dagen met andere aankomsttijden. Haalt hij allebei de deadline van 3,5 s?',
   'Dag 1: alle auto\'s binnen de deadline. De toets zegt: goed.',
   'Dag 2: de laatste auto wacht 3,9 s. Dezelfde besturing, een andere dag, en de eis valt.',
-  'Beide dagen halen de deadline. Dat volgt uit de som van M2.3: 3500 min 2000.',
+  'Beide dagen halen de deadline. Dat volgt uit een som: 3500 min 2000 (de boom heeft 2000 nodig) is 1500.',
 ][stap.value])
 </script>
 

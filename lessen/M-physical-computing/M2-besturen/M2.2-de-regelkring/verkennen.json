@@ -2,40 +2,111 @@
   {
     "component": "KamerGrafiek",
     "dia": 3,
-    "slug": "een-kamer-op-20-graden-houden",
-    "titel": "Hoe houd je een kamer op 20 graden?",
-    "intro": "Een nagebootste kamer begint op 15 graden en moet naar 20. De gestippelde lijn is het doel. Er zijn twee plannen: een vast schema en een plan dat steeds meet en bijstuurt. Ga met **Volgende** door de stappen en kijk waar elke lijn na een uur (60 minuten) eindigt.",
+    "slug": "vast-schema-of-bijsturen",
+    "titel": "Vast schema of bijsturen",
+    "intro": "Een kamer moet warm worden en dat blijven, ook als het buiten kouder wordt. Een nagebootste kamer begint op 15 graden en moet naar 20 (de gestippelde lijn). Er zijn twee plannen. Een vast schema zet de verwarming 8 minuten vol aan en daarna op 30 procent, uitgerekend voor een gewone dag van 10 graden buiten. Het andere plan meet steeds de temperatuur en zet de verwarming aan als het kouder is dan 20 graden, anders uit. Ga met **Volgende** door de stappen en kijk waar elke lijn na een uur (60 minuten) eindigt.",
+    "begrippen": [
+      {
+        "term": "Vast schema",
+        "uitleg": "Een plan dat vooraf is uitgerekend en nooit kijkt hoe het gaat. Het doet elke keer hetzelfde, ook als de situatie anders is."
+      },
+      {
+        "term": "Bijsturen",
+        "uitleg": "Steeds meten wat er gebeurt en daar je handelen op aanpassen. Zo merk je zelf dat het kouder is dan verwacht."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Stap 1 toont het vaste schema (8 minuten vol aan, daarna 30 procent) op een gewone dag. Waar eindigt de lijn na een uur?", "antwoord": "Op 20,0 graden: precies het doel. Het schema is voor deze dag uitgerekend, dus het werkt." },
-      { "vraag": "Voorspel eerst: wat gebeurt er met hetzelfde schema op een koude dag (4 graden buiten)? Klik daarna op stap 2.", "antwoord": "De kamer wordt maar 15,0 graden: de kamer wordt niet warmer dan hij begon. Het schema weet niet dat het kouder is en doet precies hetzelfde." },
-      { "vraag": "Stap 3: het plan dat meet en bijstuurt, op dezelfde koude dag. Waar eindigt het, en wat is er veranderd aan het plan?", "antwoord": "Op 20,0 graden. Er is niets aangepast. Het plan kijkt naar de thermometer en stuurt bij, dus het merkt zelf dat het koud is." },
-      { "vraag": "Wat heeft het ene plan wat het andere niet heeft?", "antwoord": "Het meet wat er gebeurt en gebruikt dat om bij te sturen. Het vaste schema stuurt blind." }
+      {
+        "vraag": "Stap 1 toont het vaste schema (8 minuten vol aan, daarna 30 procent) op een gewone dag. Waar eindigt de lijn na een uur?",
+        "antwoord": "Op 20,0 graden: precies het doel. Het schema is voor deze dag uitgerekend, dus het werkt."
+      },
+      {
+        "vraag": "Voorspel eerst: wat gebeurt er met hetzelfde schema op een koude dag (4 graden buiten)? Klik daarna op stap 2.",
+        "antwoord": "De kamer wordt maar 15,0 graden: de kamer wordt niet warmer dan hij begon. Het schema weet niet dat het kouder is en doet precies hetzelfde."
+      },
+      {
+        "vraag": "Stap 3: het plan dat meet en bijstuurt, op dezelfde koude dag. Waar eindigt het, en wat is er veranderd aan het plan?",
+        "antwoord": "Op 20,0 graden. Er is niets aangepast. Het plan kijkt naar de thermometer en stuurt bij, dus het merkt zelf dat het koud is."
+      },
+      {
+        "vraag": "Wat heeft het ene plan wat het andere niet heeft?",
+        "antwoord": "Het meet wat er gebeurt en gebruikt dat om bij te sturen. Het vaste schema stuurt blind."
+      }
     ],
     "kern": "Een vast schema stuurt blind en werkt alleen op de dag waarvoor het is uitgerekend. Een plan dat meet en bijstuurt werkt ook als de omstandigheden anders zijn."
   },
   {
     "component": "Kring",
-    "slug": "de-regelkring-meten-beslissen-bijsturen",
-    "titel": "De regelkring: meten, beslissen, bijsturen",
-    "intro": "Een regelkring is een rondje van onderdelen die samen een proces sturen. Hier zie je de kring van een kamer met verwarming. Ga met **Volgende** door de stappen en kijk welk onderdeel erbij komt.",
+    "slug": "de-regelkring",
+    "titel": "De regelkring",
+    "intro": "Een regelkring is een rondje van onderdelen die samen een proces sturen, zoals een thermostaat die een kamer op temperatuur houdt. Een sensor meet, een regelaar beslist en een actuator stuurt bij. Hier zie je de kring van een kamer met verwarming. Ga met **Volgende** door de stappen en kijk welk onderdeel erbij komt. Voorspel eerst wat het volgende onderdeel is.",
+    "begrippen": [
+      {
+        "term": "Proces",
+        "uitleg": "Wat je wilt sturen, hier de temperatuur in de kamer."
+      },
+      {
+        "term": "Sensor en actuator",
+        "uitleg": "Een sensor meet iets, zoals een thermometer. Een actuator doet iets, zoals een verwarming die de kamer opwarmt."
+      },
+      {
+        "term": "Regelaar",
+        "uitleg": "Het onderdeel dat beslist: het vergelijkt wat de sensor meldt met het doel en kiest wat de actuator doet. Meestal is het een klein programma."
+      }
+    ],
+    "onderschriften": [
+      "Een lege tekening. Straks bouwen we de regelkring van een kamer met verwarming op.",
+      "De kamer is het proces: wat je wilt sturen. Zijn temperatuur moet 20 graden worden.",
+      "De thermometer is de sensor. Hij meet de temperatuur van de kamer en geeft een getal door.",
+      "De regelaar beslist. Hij vergelijkt het getal met het doel, 20 graden, en kiest wat de verwarming moet doen. Het doel komt van buiten: een mens kiest het.",
+      "De verwarming is de actuator. Hij doet wat de regelaar kiest en verwarmt daarmee de kamer.",
+      "De kring is rond: wat de verwarming doet, meet de sensor weer. Zo kan het systeem steeds bijsturen."
+    ],
     "opdrachten": [
-      { "vraag": "Welk onderdeel is het proces, welk de sensor en welk de actuator?", "antwoord": "De kamer is het proces (wat je wilt sturen). De thermometer is de sensor (meet de kamer). De verwarming is de actuator (stuurt de kamer bij)." },
-      { "vraag": "Wat doet de regelaar, en waar komt het getal 20 vandaan?", "antwoord": "De regelaar vergelijkt de meting met het doel en kiest wat de verwarming moet doen. Het doel van 20 graden komt van buiten: een mens kiest het." },
-      { "vraag": "Ga naar de laatste stap. Welke pijl maakt er een kring van, en wat is er anders dan bij het vaste schema?", "antwoord": "De pijl van de kamer terug naar de thermometer. Wat de verwarming doet, meet de sensor weer. Het vaste schema had geen pijl terug." },
-      { "vraag": "Het raam gaat open en de kamer koelt af. Welk onderdeel merkt dat als eerste?", "antwoord": "De thermometer (de sensor). Die meet dat de temperatuur daalt, en daarna beslist de regelaar wat de verwarming gaat doen." }
+      {
+        "vraag": "Welk onderdeel is het proces, welk de sensor en welk de actuator?",
+        "antwoord": "De kamer is het proces (wat je wilt sturen). De thermometer is de sensor (meet de kamer). De verwarming is de actuator (stuurt de kamer bij)."
+      },
+      {
+        "vraag": "Wat doet de regelaar, en waar komt het getal 20 vandaan?",
+        "antwoord": "De regelaar vergelijkt de meting met het doel en kiest wat de verwarming moet doen. Het doel van 20 graden komt van buiten: een mens kiest het."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Welke pijl maakt er een kring van, en wat is er anders dan bij het vaste schema?",
+        "antwoord": "De pijl van de kamer terug naar de thermometer. Wat de verwarming doet, meet de sensor weer. Het vaste schema had geen pijl terug."
+      },
+      {
+        "vraag": "Het raam gaat open en de kamer koelt af. Welk onderdeel merkt dat als eerste?",
+        "antwoord": "De thermometer (de sensor). Die meet dat de temperatuur daalt, en daarna beslist de regelaar wat de verwarming gaat doen."
+      }
     ],
     "kern": "Een regelkring meet (sensor), beslist (regelaar) en stuurt bij (actuator). Wat de actuator doet verandert het proces, en dat meet de sensor weer."
   },
   {
     "component": "KamerGrafiek",
     "dia": 10,
-    "slug": "de-aan-uit-regelaar-schommelt",
-    "titel": "Wat doet de temperatuur met een aan/uit-regelaar?",
-    "intro": "De verwarming gaat aan als het kouder is dan 20 graden en uit als het warmer is. De lijn is de temperatuur in de kamer, de strook onderin laat zien wanneer de verwarming aan staat. Ga met **Volgende** door de stappen.",
+    "slug": "een-aan-uit-regelaar",
+    "titel": "Een aan/uit-regelaar",
+    "intro": "Een aan/uit-regelaar zet de verwarming aan als het kouder is dan 20 graden en uit als het warmer is. Dat klinkt eenvoudig, maar de verwarming reageert traag. De lijn is de temperatuur in een nagebootste kamer die op 15 graden begint, de strook onderin laat zien wanneer de verwarming aan staat. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      {
+        "term": "Traag reageren",
+        "uitleg": "Een verwarming is na het uitzetten nog warm en blijft de kamer nog even verwarmen. De temperatuur stopt dus niet meteen met stijgen."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: gaat de temperatuur precies naar 20 en blijft hij daar? Klik daarna op stap 1.", "antwoord": "Nee. De temperatuur stijgt, gaat door het doel heen en schommelt daarna op en neer. Na een uur is hij 20,1." },
-      { "vraag": "Stap 2: hoe ver gaat de temperatuur boven het doel uit, en waarom?", "antwoord": "Tot 21,9, bijna 2 graden te warm. De verwarming gaat bij 20 uit, maar hij is nog warm en de kamer warmt nog even door. De verwarming reageert traag." },
-      { "vraag": "Stap 3: hoe vaak is de verwarming aan of uit gezet in een uur?", "antwoord": "7 keer. Dat is veel schakelen. Een echte verwarmingsketel hoort dat liever niet te doen." }
+      {
+        "vraag": "Voorspel eerst: gaat de temperatuur precies naar 20 en blijft hij daar? Klik daarna op stap 1.",
+        "antwoord": "Nee. De temperatuur stijgt, gaat door het doel heen en schommelt daarna op en neer. Na een uur is hij 20,1."
+      },
+      {
+        "vraag": "Stap 2: hoe ver gaat de temperatuur boven het doel uit, en waarom?",
+        "antwoord": "Tot 21,9, bijna 2 graden te warm. De verwarming gaat bij 20 uit, maar hij is nog warm en de kamer warmt nog even door. De verwarming reageert traag."
+      },
+      {
+        "vraag": "Stap 3: hoe vaak is de verwarming aan of uit gezet in een uur?",
+        "antwoord": "7 keer. Dat is veel schakelen. Een echte verwarmingsketel hoort dat liever niet te doen."
+      }
     ],
     "kern": "Een aan/uit-regelaar schommelt rond het doel, omdat de verwarming traag reageert: de temperatuur schiet er een stuk overheen voor hij weer zakt."
   }

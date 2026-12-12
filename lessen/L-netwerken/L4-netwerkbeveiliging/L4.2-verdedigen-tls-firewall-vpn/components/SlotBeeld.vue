@@ -11,9 +11,9 @@ const { $clicks } = useSlideContext()
 const n = computed(() => Math.min(4, $clicks.value ?? 0))
 const adres = computed(() => (n.value === 4 ? 'inlog-bank-sam.example' : 'bank-van-sam.example'))
 const regels = [
-  { kop: 'Versleuteld', tekst: 'Een tussenman ziet alleen onzin. (L4.1: lezen)' },
-  { kop: 'Niet veranderd', tekst: 'De ontvanger merkt dat een pakketje is veranderd. (veranderen)' },
-  { kop: 'De naam klopt', tekst: 'Een certificaat bewijst dat deze sleutel bij deze naam hoort. (vervalsen)' },
+  { kop: 'Versleuteld', tekst: 'Een tussenman ziet alleen onzin. (tegen lezen)' },
+  { kop: 'Niet veranderd', tekst: 'De ontvanger merkt dat een pakketje is veranderd. (tegen veranderen)' },
+  { kop: 'De naam klopt', tekst: 'Een certificaat bewijst dat deze sleutel bij deze naam hoort. (tegen vervalsen)' },
   { kop: 'Niet gezegd', tekst: 'Of de site te vertrouwen is. Ook een nepsite kan een slotje hebben.' },
 ]
 </script>

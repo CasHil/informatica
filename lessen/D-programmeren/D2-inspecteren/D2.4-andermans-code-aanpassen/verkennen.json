@@ -2,43 +2,286 @@
   {
     "component": "Vangnet",
     "dia": 4,
-    "slug": "waar-zet-je-de-nieuwe-regels",
-    "titel": "Dezelfde twee regels, drie plekken",
-    "intro": "Een kassa-functie `prijs`. Het zwembad wil dat kinderen onder de 4 gratis zijn: dat zijn twee nieuwe regels. Rechts staan vijf tests, drie van de oude kassa en twee voor de nieuwe wens. Met **Volgende** zet je de twee regels op plek A, B en C en zie je welke tests mislukken.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst welke tests mislukken als je de regels op plek A zet (bovenaan). Ga dan naar stap 1.", "antwoord": "De twee nieuwe tests: een kind van 3 betaalt 4 euro. De regel voor gratis zet `bedrag` op 0, maar de regel erna (`leeftijd < 12`) maakt er weer 4 van." },
-      { "vraag": "Ga naar stap 2, plek B. Welke test mislukt, en wat krijg je?", "antwoord": "`prijs(3, True) == 0`: je krijgt -1. Het kind is gratis, maar met een pas gaat er daarna nog 1 euro af: het zwembad betaalt de peuter." },
-      { "vraag": "Ga naar stap 3, plek C. Wat is er anders?", "antwoord": "Alle vijf de tests zijn goed. De regel voor gratis komt als laatste, en wint van de regels ervoor." },
-      { "vraag": "Stel dat je alleen de test zonder pas had gedaan (`prijs(3, False) == 0`). Welke plek had er dan goed uitgezien?", "antwoord": "Plek B én plek C. Zonder de test met een pas had je de fout van plek B niet gezien." }
+    "slug": "waar-zet-je-nieuwe-regels",
+    "titel": "Waar zet je nieuwe regels",
+    "intro": "In een functie hangen regels van elkaar af: wat een regel eerder deed, kan een latere regel overschrijven. Dezelfde nieuwe regels geven daarom een ander resultaat als je ze op een andere plek zet. Hier staat de functie `prijs(leeftijd, heeft_pas)` van een zwembad. Een volwassene betaalt 6 euro, een kind onder 12 jaar 4 euro en een pas geeft 1 euro korting. De nieuwe wens: kinderen onder 4 zijn gratis. Rechts staan vijf tests. Voorspel eerst welke tests mislukken en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Overschrijven",
+        "uitleg": "Als een variabele een nieuwe waarde krijgt, is de oude waarde weg. Daarom beslist de volgorde van regels welke waarde blijft."
+      },
+      {
+        "term": "Test",
+        "uitleg": "Een aanroep met een bekende uitkomst, zoals `prijs(3, True) == 0`. Is de uitkomst anders, dan is de test rood (fout)."
+      }
     ],
-    "kern": "Dezelfde regels doen op een andere plek iets anders. De plek kun je niet kiezen zonder te weten wat de regels eromheen met de waarde doen, en tests laten zien of je gelijk hebt."
+    "opdrachten": [
+      {
+        "vraag": "Voorspel eerst welke tests mislukken als je de regels op plek A zet (bovenaan). Ga dan naar stap 1.",
+        "antwoord": "De twee nieuwe tests: een kind van 3 betaalt 4 euro. De regel voor gratis zet `bedrag` op 0, maar de regel erna (`leeftijd < 12`) maakt er weer 4 van."
+      },
+      {
+        "vraag": "Ga naar stap 2, plek B. Welke test mislukt, en wat krijg je?",
+        "antwoord": "`prijs(3, True) == 0`: je krijgt -1. Het kind is gratis, maar met een pas gaat er daarna nog 1 euro af: het zwembad betaalt de peuter."
+      },
+      {
+        "vraag": "Ga naar stap 3, plek C. Wat is er anders?",
+        "antwoord": "Alle vijf de tests zijn goed. De regel voor gratis komt als laatste, en wint van de regels ervoor."
+      },
+      {
+        "vraag": "Stel dat je alleen de test zonder pas had gedaan (`prijs(3, False) == 0`). Welke plek had er dan goed uitgezien?",
+        "antwoord": "Plek B én plek C. Zonder de test met een pas had je de fout van plek B niet gezien."
+      }
+    ],
+    "kern": "Dezelfde regels doen op een andere plek iets anders. De plek kun je niet kiezen zonder te weten wat de regels eromheen met de waarde doen, en tests laten zien of je gelijk hebt.",
+    "props": {
+      "standen": [
+        {
+          "code": "def prijs(leeftijd, heeft_pas):\n    bedrag = 6\n    # plek A\n    if leeftijd < 12:\n        bedrag = 4\n    # plek B\n    if heeft_pas:\n        bedrag = bedrag - 1\n    # plek C\n    return bedrag",
+          "tests": [
+            {
+              "t": "prijs(30, False) == 6",
+              "s": "open"
+            },
+            {
+              "t": "prijs(8, False) == 4",
+              "s": "open"
+            },
+            {
+              "t": "prijs(8, True) == 3",
+              "s": "open"
+            },
+            {
+              "t": "prijs(3, False) == 0",
+              "s": "open"
+            },
+            {
+              "t": "prijs(3, True) == 0",
+              "s": "open"
+            }
+          ],
+          "zeg": "Vijf tests. De eerste drie controleren de bestaande prijzen. De laatste twee komen uit de nieuwe wens: kinderen onder 4 zijn gratis."
+        },
+        {
+          "code": "def prijs(leeftijd, heeft_pas):\n    bedrag = 6\n    «if leeftijd < 4:»\n    «    bedrag = 0»\n    if leeftijd < 12:\n        bedrag = 4\n    if heeft_pas:\n        bedrag = bedrag - 1\n    return bedrag",
+          "tests": [
+            {
+              "t": "prijs(30, False) == 6",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(8, False) == 4",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(8, True) == 3",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(3, False) == 0",
+              "s": "fout",
+              "kreeg": "4"
+            },
+            {
+              "t": "prijs(3, True) == 0",
+              "s": "fout",
+              "kreeg": "3"
+            }
+          ],
+          "zeg": "Plek A: de oude tests kloppen, de nieuwe niet. Een kind van 3 betaalt gewoon 4 euro."
+        },
+        {
+          "code": "def prijs(leeftijd, heeft_pas):\n    bedrag = 6\n    if leeftijd < 12:\n        bedrag = 4\n    «if leeftijd < 4:»\n    «    bedrag = 0»\n    if heeft_pas:\n        bedrag = bedrag - 1\n    return bedrag",
+          "tests": [
+            {
+              "t": "prijs(30, False) == 6",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(8, False) == 4",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(8, True) == 3",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(3, False) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(3, True) == 0",
+              "s": "fout",
+              "kreeg": "-1"
+            }
+          ],
+          "zeg": "Plek B: een kind van 3 is gratis. Maar met een pas krijgt het een euro toe."
+        },
+        {
+          "code": "def prijs(leeftijd, heeft_pas):\n    bedrag = 6\n    if leeftijd < 12:\n        bedrag = 4\n    if heeft_pas:\n        bedrag = bedrag - 1\n    «if leeftijd < 4:»\n    «    bedrag = 0»\n    return bedrag",
+          "tests": [
+            {
+              "t": "prijs(30, False) == 6",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(8, False) == 4",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(8, True) == 3",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(3, False) == 0",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(3, True) == 0",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Plek C: alle vijf goed. De regel voor gratis komt als laatste en wint."
+        }
+      ]
+    }
   },
   {
     "component": "Plattegrond",
     "dia": 9,
-    "slug": "waar-bouw-je-de-wens",
-    "titel": "Waar bouw je de wens in?",
-    "intro": "In een onbekend programma van 46 regels moet je een wens bouwen: vanaf 5 personen 3 euro korting op het totaal. Boven staat de plattegrond: per functie wat erin gaat, wat eruit komt en wie hij aanroept. Daaronder zie je de code waar je op inzoomt. Ga met **Volgende** door de stappen.",
+    "slug": "de-plek-van-een-wens-vinden",
+    "titel": "De plek van een wens vinden",
+    "intro": "Als je andermans code moet aanpassen, zoek je eerst in welke functie de verandering hoort. Je ziet hier een plattegrond van een programma dat een bon voor een zwembad print: per functie wat erin gaat, wat eruit komt en welke functies hij aanroept. De wens is: vanaf 5 personen 3 euro korting op het totaal. Klik op **Volgende** en kijk hoe je de plek vindt.",
+    "begrippen": [
+      {
+        "term": "Functiekaart",
+        "uitleg": "Een regel in de plattegrond: de naam van een functie, wat erin gaat, wat eruit komt en wie hij aanroept."
+      },
+      {
+        "term": "Aanroepen",
+        "uitleg": "Een functie gebruiken. Als `bon` de functie `totaal` aanroept, vraagt `bon` aan `totaal` om een getal."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 1. De tekst `Totaal` staat in `bon`. Is de wens daar te bouwen?", "antwoord": "Nee. `bon` print alleen wat `totaal` teruggeeft, hij rekent niet. De tekst zoeken vindt de plek waar je het resultaat ziet, niet de plek waar het gemaakt wordt." },
-      { "vraag": "Ga naar stap 2 en 3. Welke functie maakt het totaal, en wat is `som` na elke persoon in de lus?", "antwoord": "`totaal`. Voor de familie wordt `som` 5, dan 9, dan 9 (Noor 5, Daan 4, Yara 0). Regel 17 geeft 9 terug, en dat klopt met de bon." },
-      { "vraag": "Ga naar stap 4. Waar komen de twee nieuwe regels, en waarom niet in de lus?", "antwoord": "Na de lus, vóór de `return`. De korting gaat over de hele groep. In de lus zou de korting per persoon eraf gaan." },
-      { "vraag": "Een pas geeft 2 euro korting. In welke functie bouw je dat, en waarom niet in `totaal`?", "antwoord": "In `prijs`: die maakt het bedrag van één persoon, en daar gaat de pas eraf. `totaal` telt alleen op." }
+      {
+        "vraag": "Ga naar stap 1. De tekst `Totaal` staat in `bon`. Is de wens daar te bouwen?",
+        "antwoord": "Nee. `bon` print alleen wat `totaal` teruggeeft, hij rekent niet. De tekst zoeken vindt de plek waar je het resultaat ziet, niet de plek waar het gemaakt wordt."
+      },
+      {
+        "vraag": "Ga naar stap 2 en 3. Welke functie maakt het totaal, en wat is `som` na elke persoon in de lus?",
+        "antwoord": "`totaal`. Voor de familie wordt `som` 5, dan 9, dan 9 (Noor 5, Daan 4, Yara 0). Regel 17 geeft 9 terug, en dat klopt met de bon."
+      },
+      {
+        "vraag": "Ga naar stap 4. Waar komen de twee nieuwe regels, en waarom niet in de lus?",
+        "antwoord": "Na de lus, vóór de `return`. De korting gaat over de hele groep. In de lus zou de korting per persoon eraf gaan."
+      },
+      {
+        "vraag": "Een pas geeft 2 euro korting. In welke functie bouw je dat, en waarom niet in `totaal`?",
+        "antwoord": "In `prijs`: die maakt het bedrag van één persoon, en daar gaat de pas eraf. `totaal` telt alleen op."
+      }
     ],
     "kern": "In andermans code zoek je de plek vanaf de wens: welke functie gaat hierover? Volg de aanroepen, en spoor dan alleen die ene functie."
   },
   {
     "component": "Vangnet",
     "dia": 13,
-    "slug": "senioren-betalen-5-euro",
-    "titel": "Senioren betalen 5 euro: waar zet je het?",
-    "intro": "Een nieuwe wens voor de kassa: wie 65 jaar of ouder is, betaalt 5 euro, en een pas geeft nog steeds 1 euro korting. Rechts staan de tests: de vijf van Sam en vier nieuwe. Je ziet twee plekken voor de nieuwe regels. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar stap 1: de regels onderaan, net als bij de regels voor gratis. Welke test mislukt, en wat krijg je?", "antwoord": "`prijs(70, True) == 4`: je krijgt 5. De regel voor senioren zet `bedrag` op 5 nadat de pas er al 1 euro af had gehaald, dus de korting is weg." },
-      { "vraag": "Ga naar stap 2. Waar staan de regels nu, en wat is het resultaat?", "antwoord": "Na regel 6, vóór de pas. Alle tests zijn goed, ook die van Sam: een senior met pas betaalt 5 - 1 = 4." },
-      { "vraag": "Bij de regel voor gratis was onderaan goed, nu niet. Waarom niet?", "antwoord": "De regel voor gratis moest de pas overschrijven: een peuter krijgt nooit geld toe. De regel voor senioren moet juist vóór de pas komen, want de pas hoort er nog van af te gaan." },
-      { "vraag": "Zou je dit gezien hebben zonder de test `prijs(70, True) == 4`?", "antwoord": "Nee: de andere tests zijn bij beide plekken goed. Daarom neem je de tweede zin van de wens ook mee in je tests." }
+    "slug": "een-wens-en-de-volgorde-van-regels",
+    "titel": "Een wens en de volgorde van regels",
+    "intro": "Je past andermans functie aan, en je gebruikt de tests als vangnet: ze laten zien of je iets stukmaakt. Hier is `prijs(leeftijd, heeft_pas)` van een zwembad al aangepast: kinderen onder 4 zijn gratis. De nieuwe wens is dat iemand van 65 jaar of ouder 5 euro betaalt, en een pas geeft ook dan 1 euro korting. Links staat de code, rechts de tests. Klik op **Volgende** en kijk welke tests mislukken.",
+    "begrippen": [
+      {
+        "term": "Vangnet",
+        "uitleg": "Tests die je steeds opnieuw uitvoert, zodat je meteen ziet als een verandering iets stukmaakt dat eerst werkte."
+      }
     ],
-    "kern": "Eerst de tests, dan één kleine verandering, en dan alle tests opnieuw. Een test die kijkt naar het randgeval van je wens vangt de fout die je zelf niet ziet."
+    "opdrachten": [
+      {
+        "vraag": "Ga naar stap 1: de regels voor senioren staan onderaan, net als die voor gratis. Welke test mislukt, en wat krijg je?",
+        "antwoord": "`prijs(70, True) == 4`: je krijgt 5. De regel voor senioren zet `bedrag` op 5 nadat de pas er al 1 euro af had gehaald, dus de korting is weg."
+      },
+      {
+        "vraag": "Ga naar stap 2. Waar staan de regels nu, en wat is het resultaat?",
+        "antwoord": "Na regel 6, vóór de pas. Alle tests zijn goed, ook die van Sam: een senior met pas betaalt 5 - 1 = 4."
+      },
+      {
+        "vraag": "De regel voor gratis (onder 4 jaar) staat onderaan, de regel voor senioren moet juist vóór de pas. Waarom?",
+        "antwoord": "De regel voor gratis moest de pas overschrijven: een peuter krijgt nooit geld toe. De regel voor senioren moet juist vóór de pas komen, want de pas hoort er nog van af te gaan."
+      },
+      {
+        "vraag": "Zou je dit gezien hebben zonder de test `prijs(70, True) == 4`?",
+        "antwoord": "Nee: de andere tests zijn bij beide plekken goed. Daarom neem je de tweede zin van de wens ook mee in je tests."
+      }
+    ],
+    "kern": "Eerst de tests, dan één kleine verandering, en dan alle tests opnieuw. Een test die kijkt naar het randgeval van je wens vangt de fout die je zelf niet ziet.",
+    "props": {
+      "standen": [
+        {
+          "start": 3,
+          "code": "def prijs(leeftijd, heeft_pas):\n    bedrag = 6\n    if leeftijd < 12:\n        bedrag = 4\n    if heeft_pas:\n        bedrag = bedrag - 1\n    if leeftijd < 4:\n        bedrag = 0\n    return bedrag",
+          "tests": [
+            {
+              "t": "de eerdere vijf tests",
+              "s": "goed"
+            }
+          ],
+          "zeg": "De wens: wie 65 jaar of ouder is, betaalt 5 euro. Een pas geeft ook dan 1 euro korting."
+        },
+        {
+          "start": 3,
+          "code": "def prijs(leeftijd, heeft_pas):\n    bedrag = 6\n    if leeftijd < 12:\n        bedrag = 4\n    if heeft_pas:\n        bedrag = bedrag - 1\n    if leeftijd < 4:\n        bedrag = 0\n    «if leeftijd >= 65:»\n    «    bedrag = 5»\n    return bedrag",
+          "tests": [
+            {
+              "t": "de eerdere vijf tests",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(70, False) == 5",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(64, False) == 6",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(65, False) == 5",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(70, True) == 4",
+              "s": "fout",
+              "kreeg": "5"
+            }
+          ],
+          "zeg": "Onderaan, net als de regels voor gratis. Een senior met een pas betaalt 5: de korting is weg."
+        },
+        {
+          "start": 3,
+          "code": "def prijs(leeftijd, heeft_pas):\n    bedrag = 6\n    if leeftijd < 12:\n        bedrag = 4\n    «if leeftijd >= 65:»\n    «    bedrag = 5»\n    if heeft_pas:\n        bedrag = bedrag - 1\n    if leeftijd < 4:\n        bedrag = 0\n    return bedrag",
+          "tests": [
+            {
+              "t": "de eerdere vijf tests",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(70, False) == 5",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(64, False) == 6",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(65, False) == 5",
+              "s": "goed"
+            },
+            {
+              "t": "prijs(70, True) == 4",
+              "s": "goed"
+            }
+          ],
+          "zeg": "Na regel 6, vóór de pas. Alle tests goed, ook die van Sam."
+        }
+      ]
+    }
   }
 ]

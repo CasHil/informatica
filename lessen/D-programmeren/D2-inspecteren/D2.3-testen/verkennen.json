@@ -2,28 +2,68 @@
   {
     "component": "Grenslijn",
     "dia": 4,
-    "slug": "vind-de-fout-met-weinig-tests",
-    "titel": "Welke invoer vindt de fout?",
-    "intro": "De functie `oordeel` zegt bij een cijfer van 1 tot en met 10 voldoende (5,5 of hoger) of onvoldoende, en daarbuiten ongeldig. Er zit één fout in. Klik op een cijfer om het te testen en kijk wat de functie zegt. Kies bovenaan een versie (A, B of C): elke versie heeft zijn fout op een andere plek.",
+    "slug": "testen-op-de-grens",
+    "titel": "Testen op de grens",
+    "intro": "Een functie testen betekent hem uitproberen met invoer waarvan je het goede antwoord weet. Je kunt niet alle invoer proberen, dus je moet slim kiezen. Hier staat een functie `oordeel(cijfer)`. Volgens de eis geeft hij `ongeldig` bij een cijfer onder 1 of boven 10, `onvoldoende` onder 5,5 en `voldoende` bij 5,5 of hoger. In één versie zit een verstopte fout. Klik op een cijfer op de lijn om het te testen en zoek de fout met zo weinig mogelijk tests. Met de knop **Toon de grenzen** zie je de stukken van de lijn.",
+    "begrippen": [
+      {
+        "term": "Grens",
+        "uitleg": "De plek waar het antwoord van de functie omslaat, zoals bij 5,5 van onvoldoende naar voldoende. Daar beslist één teken (`>` of `>=`) wat er gebeurt."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Kies versie A. Test alleen 7, 3 en 9. Is de functie goed? Zoek dan de fout in zo weinig mogelijk tests.", "antwoord": "Met 7, 3 en 9 klopt alles, maar de functie is niet goed. De fout zit op 5,5: verwacht voldoende, gekregen onvoldoende. Met een slimme keuze vind je hem in één test." },
-      { "vraag": "Klik op **Toon de grenzen**. Uit welke stukken bestaat de lijn, en waar zit de fout bij versie A?", "antwoord": "Vier stukken: ongeldig, onvoldoende, voldoende en ongeldig. De fout zit op een grens, precies waar de uitkomst omslaat (`>` waar `>=` moest)." },
-      { "vraag": "Zoek de fout bij versie B en bij versie C. Op welke cijfers zit hij?", "antwoord": "Versie B: 10 (verwacht voldoende, gekregen ongeldig). Versie C: 0 en 0,5 (verwacht ongeldig, gekregen onvoldoende). Allebei bij een grens." },
-      { "vraag": "Test bij elke versie 7, 3 en 9. Welke versie geeft dan een fout? Welke cijfers vinden de fouten wel?", "antwoord": "Geen enkele versie: 7, 3 en 9 klopt bij alle drie. De fouten zitten alleen op een grens: 5,5 (versie A), 10 (versie B), 0 en 0,5 (versie C)." }
+      {
+        "vraag": "Kies versie A. Test alleen 7, 3 en 9. Is de functie goed? Zoek dan de fout in zo weinig mogelijk tests.",
+        "antwoord": "Met 7, 3 en 9 klopt alles, maar de functie is niet goed. De fout zit op 5,5: verwacht voldoende, gekregen onvoldoende. Met een slimme keuze vind je hem in één test."
+      },
+      {
+        "vraag": "Klik op **Toon de grenzen**. Uit welke stukken bestaat de lijn, en waar zit de fout bij versie A?",
+        "antwoord": "Vier stukken: ongeldig, onvoldoende, voldoende en ongeldig. De fout zit op een grens, precies waar de uitkomst omslaat (`>` waar `>=` moest)."
+      },
+      {
+        "vraag": "Zoek de fout bij versie B en bij versie C. Op welke cijfers zit hij?",
+        "antwoord": "Versie B: 10 (verwacht voldoende, gekregen ongeldig). Versie C: 0 en 0,5 (verwacht ongeldig, gekregen onvoldoende). Allebei bij een grens."
+      },
+      {
+        "vraag": "Test bij elke versie 7, 3 en 9. Welke versie geeft dan een fout? Welke cijfers vinden de fouten wel?",
+        "antwoord": "Geen enkele versie: 7, 3 en 9 klopt bij alle drie. De fouten zitten alleen op een grens: 5,5 (versie A), 10 (versie B), 0 en 0,5 (versie C)."
+      }
     ],
     "kern": "Fouten zitten op de rand. Midden in een stuk doet een functie bijna altijd wat hij moet doen, maar op de grens tussen twee stukken beslist één teken (`>` of `>=`). Test daarom op de grens, en er vlak naast."
   },
   {
     "component": "TestTabel",
     "dia": 9,
-    "slug": "testtabel-opbouwen",
-    "titel": "Eerst verwacht opschrijven, dan uitvoeren",
-    "intro": "Links staat de eis voor een functie die een leeftijd omzet in een soort bezoeker. Rechts bouw je de testtabel op: eerst de invoer en wat je verwacht, pas daarna wordt de functie uitgevoerd. De code van de functie zie je niet: je test tegen de eis. Ga met **Volgende** door de stappen.",
+    "slug": "een-testtabel-opbouwen",
+    "titel": "Een testtabel opbouwen",
+    "intro": "Een testtabel zet vooraf op papier welke invoer je test en wat daar volgens de eis uit moet komen. Pas daarna voer je het programma uit en vergelijk je. Links staat de eis, een functie die voor een leeftijd de groep bepaalt. Rechts bouw je de tabel op. De code van de functie staat er niet bij: je haalt wat je verwacht uit de eis. Klik op **Volgende** en kijk welke rijen er komen.",
+    "begrippen": [
+      {
+        "term": "Gewoon geval, randgeval en ongeldig",
+        "uitleg": "Een gewoon geval zit midden in een groep (30 jaar). Een randgeval zit aan de grens tussen twee groepen (11 en 12 jaar). Een ongeldig geval hoort niet te kunnen (-1 jaar)."
+      },
+      {
+        "term": "Verwacht en gekregen",
+        "uitleg": "`verwacht` is wat de eis zegt dat eruit moet komen. `gekregen` is wat het programma echt teruggeeft. Een test klopt als ze gelijk zijn."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Waar haal je de kolom `verwacht` vandaan: uit de code of uit de eis?", "antwoord": "Uit de eis. De code staat er niet eens bij. Schrijf eerst op wat je verwacht, anders schrijf je op wat het programma doet." },
-      { "vraag": "Ga naar stap 2. Waarom staan er twee rijen bij de eerste grens (11 en 12)?", "antwoord": "Daar slaat de uitkomst om van kind naar volwassene. Aan elke kant van de grens test je één waarde: 11 is nog kind, 12 is volwassene." },
-      { "vraag": "Ga naar stap 3. Welk paar test je bij de tweede grens?", "antwoord": "64 (volwassene) en 65 (senior)." },
-      { "vraag": "Ga naar stap 5. Hoeveel van de acht tests kloppen, en welke niet? Had een gewone test (zoals 70) de fout gevonden?", "antwoord": "Zeven van de acht. Bij 65 verwacht je senior en krijg je volwassene. 70 geeft wel senior, dus een gewone test had de fout gemist." }
+      {
+        "vraag": "Waar haal je de kolom `verwacht` vandaan: uit de code of uit de eis?",
+        "antwoord": "Uit de eis. De code staat er niet eens bij. Schrijf eerst op wat je verwacht, anders schrijf je op wat het programma doet."
+      },
+      {
+        "vraag": "Ga naar stap 2. Waarom staan er twee rijen bij de eerste grens (11 en 12)?",
+        "antwoord": "Daar slaat de uitkomst om van kind naar volwassene. Aan elke kant van de grens test je één waarde: 11 is nog kind, 12 is volwassene."
+      },
+      {
+        "vraag": "Ga naar stap 3. Welk paar test je bij de tweede grens?",
+        "antwoord": "64 (volwassene) en 65 (senior)."
+      },
+      {
+        "vraag": "Ga naar stap 5. Hoeveel van de acht tests kloppen, en welke niet? Had een gewone test (zoals 70) de fout gevonden?",
+        "antwoord": "Zeven van de acht. Bij 65 verwacht je senior en krijg je volwassene. 70 geeft wel senior, dus een gewone test had de fout gemist."
+      }
     ],
     "kern": "Een goede testtabel heeft per stuk een gewoon geval, per grens een paar (aan elke kant één) en iets wat niet mag. De kolom `verwacht` vul je in uit de eis, vóór je uitvoert."
   }

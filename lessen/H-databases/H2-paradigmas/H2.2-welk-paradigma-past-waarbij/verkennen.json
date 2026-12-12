@@ -2,42 +2,73 @@
   {
     "component": "Afwegen",
     "dia": 4,
-    "slug": "een-naam-wijzigen-tabel-of-document",
-    "titel": "Een naam wijzigen: tabel of document?",
-    "intro": "Links staat de auteur Eva Lind in een eigen tabel, en rechts staan dezelfde boeken als documenten. Eva Lind verandert van naam. Hoeveel plekken moet je dan aanpassen? Klik op **Volgende** om de plekken te zien en te tellen.",
+    "slug": "wijzigen-in-tabel-en-document",
+    "titel": "Wijzigen in tabel en document",
+    "begrippen": [
+      { "term": "Tabel", "uitleg": "Gegevens in rijen en kolommen. Elke auteur staat hier één keer met een nummer. Een boek verwijst naar dat nummer in plaats van de naam te herhalen." },
+      { "term": "Document", "uitleg": "Alle gegevens van één ding bij elkaar, als een lijstje van naam en waarde. De naam van de auteur staat dan in elk document zelf." }
+    ],
+    "intro": "Gegevens kun je op twee manieren bewaren: verdeeld over tabellen die naar elkaar verwijzen, of als documenten waarin alles van één ding bij elkaar staat. Welke manier handiger is, hangt af van wat je doet. Hier verandert een auteur van naam. Links zie je de tabel met auteurs, rechts dezelfde boeken als documenten. Klik op **Volgende** om de plekken te zien en te tellen.",
+    "onderschriften": [
+      "Links de tabel auteurs, waarin elke auteur één keer staat. Rechts dezelfde boeken als drie documenten, met de namen van de auteurs erin. De auteur Eva Lind gaat van naam veranderen.",
+      "Geel is waar de naam van Eva Lind staat. In de tabel is het één rij. In de documenten staat haar naam in het document van Het stille meer en in dat van Sterrenkijken.",
+      "In de tabel pas je de naam aan op 1 plek. De boeken verwijzen naar haar nummer, dus de nieuwe naam klopt overal. In de documenten moet je 2 plekken aanpassen: in elk document staat een kopie van haar naam."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: op hoeveel plekken moet je de naam aanpassen in de tabel en in de documenten? Klik daarna.", "antwoord": "In de tabel op 1 plek, in de documenten op 2 plekken (Het stille meer en Sterrenkijken)." },
+      { "vraag": "Voorspel eerst: op hoeveel plekken moet je de naam van Eva Lind aanpassen in de tabel en in de documenten? Klik daarna.", "antwoord": "In de tabel op 1 plek, in de documenten op 2 plekken (Het stille meer en Sterrenkijken)." },
       { "vraag": "Waarom is het in de tabel maar één plek?", "antwoord": "Eva staat één keer in de tabel auteurs, en de boeken verwijzen naar haar nummer. Verander je de naam, dan klopt hij overal." },
       { "vraag": "En in de documenten?", "antwoord": "In elk document staat haar naam als kopie. Je moet elk document aanpassen: hoe meer boeken, hoe meer plekken." },
-      { "vraag": "Stel dat Eva 12 boeken heeft. Hoeveel plekken?", "antwoord": "In de tabel nog steeds 1 plek, in de documenten 12." }
+      { "vraag": "Stel dat Eva 12 boeken heeft. Hoeveel plekken moet je dan aanpassen?", "antwoord": "In de tabel nog steeds 1 plek, in de documenten 12." }
     ],
-    "kern": "In een tabel staat een gegeven één keer en wijs je ernaar. Dat maakt wijzigen eenvoudig. In een document staan kopieën, dus moet je elke kopie wijzigen."
+    "kern": "In tabellen staat elk gegeven één keer, dus wijzigen kost één plek. In documenten staan kopieën, dus moet je elk document aanpassen."
   },
   {
     "component": "Afwegen",
     "dia": 5,
-    "slug": "een-pagina-tonen-tabel-of-document",
-    "titel": "Een boekpagina tonen: tabel of document?",
-    "intro": "Nu andersom: je wilt de hele pagina van het boek Code en koffie tonen, met titel, auteurs en reviews. Hoeveel losse stukjes moet je zoeken? Klik op **Volgende** om te zien wat oplicht, en op het aantal.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst: uit hoeveel tabellen moet je de pagina samenstellen? En uit hoeveel documenten? Klik daarna.", "antwoord": "Uit 4 tabellen en uit 1 document." },
-      { "vraag": "Waarom heb je in de tabellen zoveel nodig?", "antwoord": "De titel staat in boeken, de auteurs in auteurs (via een koppeltabel) en de reviews in reviews. In SQL gaat dat met drie keer JOIN." },
-      { "vraag": "Waarom is het in het document één opzoeking?", "antwoord": "Alles wat bij het boek hoort, ligt bij elkaar in één document: titel, auteurs en reviews." },
-      { "vraag": "Vergelijk met de vorige proef (een naam wijzigen). Welke vorm is wanneer handiger?", "antwoord": "Tabellen zijn handiger om te wijzigen, documenten om één ding in één keer op te halen." }
+    "slug": "lezen-uit-tabel-en-document",
+    "titel": "Lezen uit tabel en document",
+    "begrippen": [
+      { "term": "Tabel", "uitleg": "Gegevens in rijen en kolommen. Elke soort gegeven heeft een eigen tabel, en tabellen verwijzen met nummers naar elkaar." },
+      { "term": "Document", "uitleg": "Alle gegevens van één ding bij elkaar, als een lijstje van naam en waarde." },
+      { "term": "Koppeltabel", "uitleg": "Een tabel die alleen zegt welke rijen van twee andere tabellen bij elkaar horen, hier welke auteur welk boek schreef." },
+      { "term": "JOIN", "uitleg": "Een SQL-opdracht die rijen uit twee tabellen aan elkaar koppelt waar een nummer gelijk is." }
     ],
-    "kern": "Een document is snel als je alles over één ding in één keer nodig hebt. Een tabel is slim als gegevens op meer plekken moeten kloppen."
+    "intro": "Hoe de gegevens zijn bewaard, bepaalt hoeveel werk het is om ze weer op te halen. Je wilt de hele pagina van het boek Code en koffie tonen, met titel, auteurs en reviews. Links zie je de gegevens verdeeld over vier tabellen, rechts als drie documenten. Klik op **Volgende** om te zien wat je nodig hebt en om te tellen uit hoeveel stukken je het haalt.",
+    "onderschriften": [
+      "Links dezelfde gegevens in vier tabellen: auteurs, boeken, boek_auteur (welke auteur welk boek schreef) en reviews. Rechts als drie documenten. Je wilt de pagina van Code en koffie tonen.",
+      "Geel is wat je nodig hebt. In de tabellen is dat een rij van het boek, twee rijen in boek_auteur, de twee auteurs en twee reviews, verspreid over vier tabellen. In de documenten is het één document.",
+      "Dat is dus 4 tabellen tegenover 1 document. Met tabellen koppel je de stukken met JOIN aan elkaar. In het document ligt alles al bij elkaar."
+    ],
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: uit hoeveel tabellen moet je de pagina samenstellen, en uit hoeveel documenten? Klik daarna.", "antwoord": "Uit 4 tabellen en uit 1 document." },
+      { "vraag": "Waarom heb je in de tabellen zoveel nodig?", "antwoord": "De titel staat in boeken, de auteurs in auteurs (via de koppeltabel boek_auteur) en de reviews in reviews. In SQL koppel je die met drie keer JOIN." },
+      { "vraag": "Waarom is het in het document één opzoeking?", "antwoord": "Alles wat bij het boek hoort, ligt bij elkaar in één document: titel, auteurs en reviews." },
+      { "vraag": "Vergelijk met het wijzigen van een auteursnaam. Welke vorm is wanneer handiger?", "antwoord": "Tabellen zijn handiger om te wijzigen (één plek), documenten om één ding in één keer op te halen." }
+    ],
+    "kern": "Bij documenten haal je alles van één ding in één keer op. Bij tabellen koppel je gegevens uit meerdere tabellen aan elkaar."
   },
   {
     "component": "Stappen",
-    "slug": "een-route-van-meer-stappen",
-    "titel": "Vrienden binnen 1, 2, 3 of 4 stappen",
-    "intro": "Je wilt weten wie je bereikt via vrienden, in een aantal stappen. Links staat de zoekopdracht in SQL met een tabel, rechts de lus voor een graaf. Klik op **Volgende** en kijk wat er bij elke extra stap verandert.",
-    "opdrachten": [
-      { "vraag": "Voorspel eerst: wat verandert er in de SQL als het aantal stappen groeit? Klik daarna.", "antwoord": "Er komt elke keer een regel JOIN bij: je koppelt dezelfde tabel opnieuw." },
-      { "vraag": "Hoeveel JOIN-regels heeft de zoekopdracht bij 4 stappen?", "antwoord": "Drie JOIN-regels: bij 1 stap is er geen JOIN, bij 4 stappen zijn er 3." },
-      { "vraag": "Wat verandert er rechts, bij de graaf, bij elke extra stap?", "antwoord": "Alleen het getal in `binnen(vrienden, \"Sam\", ...)`. De lus blijft hetzelfde." },
-      { "vraag": "Wat gaat er mis met de tabelvorm als je het aantal stappen niet van tevoren weet?", "antwoord": "Je moet het aantal stappen vooraf weten, want je schrijft dat aantal JOIN's in de zoekopdracht. Een lus in de graaf werkt voor elk aantal." }
+    "slug": "meer-stappen-in-een-netwerk",
+    "titel": "Meer stappen in een netwerk",
+    "begrippen": [
+      { "term": "Graaf", "uitleg": "Een netwerk van punten (hier mensen) en lijnen (hier vriendschappen). Je vindt een antwoord door de lijnen te volgen." },
+      { "term": "JOIN", "uitleg": "Een SQL-opdracht die een tabel aan een andere tabel koppelt. Je koppelt dezelfde tabel ook aan zichzelf." },
+      { "term": "Lus", "uitleg": "Een stuk code dat steeds opnieuw wordt uitgevoerd, hier één keer per stap." }
     ],
-    "kern": "In een tabel is elke stap een extra koppeling in de zoekopdracht. In een graaf is een stap een ronde van dezelfde lus."
+    "intro": "Je wilt weten wie Sam bereikt via vrienden, in 1, 2, 3 of 4 stappen: vrienden, vrienden van vrienden, enzovoort. Links zie je de zoekopdracht voor een tabel vriendschap, waarin elke rij twee mensen is die elkaar kennen. Rechts zie je de lus voor een graaf. Klik op **Volgende** en kijk wat er bij elke extra stap verandert.",
+    "onderschriften": [
+      "Eén stap, de vrienden van Sam. Links een korte zoekopdracht op de tabel vriendschap. Rechts een lus die door de graaf loopt, met één aanroep: binnen(vrienden, \"Sam\", 1).",
+      "Twee stappen. Links komt er een regel JOIN bij: de tabel vriendschap wordt nog een keer gekoppeld. Rechts blijft de lus gelijk en verandert alleen het getal in de aanroep, nu 2.",
+      "Drie stappen. Links staan nu twee regels JOIN. Rechts is alleen het getal veranderd, nu 3.",
+      "Vier stappen. Links staan drie regels JOIN, rechts staat het getal 4. In de tabelvorm moet je de zoekopdracht herschrijven en het aantal stappen vooraf weten. In de graaf verander je alleen een getal."
+    ],
+    "opdrachten": [
+      { "vraag": "Voorspel eerst: wat verandert er in de zoekopdracht als het aantal stappen groeit? Klik daarna.", "antwoord": "Er komt telkens een regel JOIN bij: je koppelt dezelfde tabel opnieuw." },
+      { "vraag": "Hoeveel JOIN-regels heeft de zoekopdracht bij 4 stappen?", "antwoord": "Drie. Bij 1 stap is er geen JOIN, bij 2 stappen één, bij 3 stappen twee en bij 4 stappen drie." },
+      { "vraag": "Wat verandert er rechts, bij de graaf, bij elke extra stap?", "antwoord": "Alleen het getal in `binnen(vrienden, \"Sam\", ...)`. De lus blijft hetzelfde." },
+      { "vraag": "Wat gaat er mis met de tabelvorm als je het aantal stappen niet vooraf weet?", "antwoord": "Je schrijft het aantal JOIN-regels in de zoekopdracht, dus dat aantal moet vooraf vaststaan. Een lus in de graaf werkt voor elk aantal stappen." }
+    ],
+    "kern": "In een graaf is een stap erbij gewoon een ronde van dezelfde lus. In tabellen is een stap erbij een extra koppeling, dus een langere zoekopdracht."
   }
 ]

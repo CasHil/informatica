@@ -1,9 +1,23 @@
 [
   {
     "component": "Proefrit",
-    "slug": "wat-telt-mee-in-het-systeem",
-    "titel": "Wat telt mee in een verborgen regel?",
-    "intro": "Een gemeente (verzonnen) gebruikt een systeem om aanvragen voor kamerhuursubsidie te controleren. Je vult een aanvraag in met de knoppen en klikt op **Beoordeel deze aanvraag**. Als **Burger** zie je alleen de uitkomst. Als **Onderzoeker** zie je ook de score.",
+    "slug": "verborgen-beslisregel",
+    "titel": "Verborgen beslisregel",
+    "begrippen": [
+      {
+        "term": "Algoritme",
+        "uitleg": "Een vaste reeks regels waarmee een computer uit gegevens een uitkomst berekent. Hier: uit de gegevens van een aanvraag een score, en uit de score een beslissing."
+      },
+      {
+        "term": "Score",
+        "uitleg": "Een getal dat een systeem uitrekent. Is de score hoger dan een grens, dan volgt er een actie, zoals een extra controle."
+      },
+      {
+        "term": "Kamerhuursubsidie",
+        "uitleg": "Geld van de overheid dat helpt bij het betalen van de huur van een kamer, als je daar recht op hebt."
+      }
+    ],
+    "intro": "Steeds vaker beslist een systeem mee over mensen, bijvoorbeeld wie extra wordt gecontroleerd. Maar waarom beslist het zo? Een gemeente (verzonnen) gebruikt een systeem om aanvragen voor kamerhuursubsidie te controleren. Je vult een aanvraag in met de knoppen en klikt op **Beoordeel deze aanvraag**. Als **Burger** zie je alleen de uitkomst. Als **Onderzoeker** zie je ook de score en de geschiedenis van je pogingen. Met **Toon de regel** zie je hoe de score wordt berekend.",
     "opdrachten": [
       {
         "vraag": "Speel eerst als **Burger**. Probeer een aantal aanvragen en raad welke kenmerken meetellen. Zet daarna **Onderzoeker** aan en kijk of je gelijk had.",

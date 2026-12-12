@@ -2,19 +2,51 @@
   {
     "component": "MiniMachine",
     "dia": 10,
-    "slug": "de-kleine-machine-stap-voor-stap",
-    "titel": "De kleine machine: ophalen, decoderen, uitvoeren",
-    "intro": "Dit is een verzonnen processor met één rekenvakje, **A**, en een **teller** die zegt welke cel als volgende komt. Onderaan staat het geheugen: de opdrachten (donker) en de getallen (licht) staan samen. Elke opdracht kost drie stappen: ophalen, decoderen, uitvoeren. Ga met **Volgende** door het programma.",
+    "slug": "ophalen-decoderen-uitvoeren",
+    "titel": "Ophalen, decoderen, uitvoeren",
+    "intro": "Een processor voert een programma uit door steeds hetzelfde te herhalen: een opdracht **ophalen** uit het geheugen, **decoderen** (begrijpen wat er staat) en **uitvoeren**. Hier zie je een verzonnen, heel kleine processor aan het werk. Hij heeft één rekenvakje, **A**, en een **teller** die zegt in welke cel de volgende opdracht staat. Onderaan zie je het geheugen: de opdrachten (donker) en de getallen (licht) staan samen in de cellen. Klik op **Volgende**: elke opdracht kost drie klikken, en onder het beeld staat wat er gebeurt.",
     "instellingen": {
-      "programma": { "label": "Welk programma?", "uitleg": "'som' rekent 7 + 5 - 3 uit, 'sprong' heeft een SPRING die een opdracht overslaat.", "opties": ["som", "sprong"] }
+      "programma": {
+        "label": "Welk programma?",
+        "uitleg": "'som' rekent 7 + 5 - 3 uit, 'sprong' heeft een SPRING die een opdracht overslaat.",
+        "opties": [
+          "som",
+          "sprong"
+        ]
+      }
     },
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat is de waarde van A na de eerste opdracht (LAAD 8)? Klik drie keer op **Volgende**.", "antwoord": "A wordt 7: de inhoud van cel 8. Let op dat de teller al na het ophalen op 1 staat, nog voor de opdracht is uitgevoerd." },
-      { "vraag": "Klik door tot het einde. Welke getallen komen achter elkaar in A te staan, en wat staat er daarna in cel 11?", "antwoord": "A wordt 7, dan 12, dan 9. Daarna bewaart BEWAAR 11 die 9 in cel 11. Het programma rekent dus 7 + 5 - 3 uit." },
-      { "vraag": "Kies bij 'Welk programma?' het programma **sprong**. Welke cel wordt nooit uitgevoerd, en waarom niet?", "antwoord": "Cel 3 (LAAD 8). SPRING 4 zet de teller op 4, dus de machine gaat daar verder. Die LAAD had A op 50 gezet." },
-      { "vraag": "Wat staat er bij het programma **sprong** aan het eind in cel 9, en waarom is dat niet 50?", "antwoord": "12: 6 + 6. De opdracht die 50 in A zou zetten is overgeslagen." },
-      { "vraag": "Hoe weet de machine welke opdracht hij moet ophalen?", "antwoord": "De teller wijst de cel aan. Bij elk ophalen gaat de teller één omhoog, en alleen SPRING zet hem op een ander getal." }
+      {
+        "vraag": "Voorspel eerst: wat is de waarde van A na de eerste opdracht (LAAD 8)? Klik drie keer op **Volgende**.",
+        "antwoord": "A wordt 7: de inhoud van cel 8. Let op dat de teller al na het ophalen op 1 staat, nog voor de opdracht is uitgevoerd."
+      },
+      {
+        "vraag": "Klik door tot het einde. Welke getallen komen achter elkaar in A te staan, en wat staat er daarna in cel 11?",
+        "antwoord": "A wordt 7, dan 12, dan 9. Daarna bewaart BEWAAR 11 die 9 in cel 11. Het programma rekent dus 7 + 5 - 3 uit."
+      },
+      {
+        "vraag": "Kies bij 'Welk programma?' het programma **sprong**. Welke cel wordt nooit uitgevoerd, en waarom niet?",
+        "antwoord": "Cel 3 (LAAD 8). SPRING 4 zet de teller op 4, dus de machine gaat daar verder. Die LAAD had A op 50 gezet."
+      },
+      {
+        "vraag": "Wat staat er bij het programma **sprong** aan het eind in cel 9, en waarom is dat niet 50?",
+        "antwoord": "12: 6 + 6. De opdracht die 50 in A zou zetten is overgeslagen."
+      },
+      {
+        "vraag": "Hoe weet de machine welke opdracht hij moet ophalen?",
+        "antwoord": "De teller wijst de cel aan. Bij elk ophalen gaat de teller één omhoog, en alleen SPRING zet hem op een ander getal."
+      }
     ],
-    "kern": "De processor herhaalt steeds: ophalen (de opdracht uit de cel van de teller), decoderen (begrijpen wat hij moet doen) en uitvoeren. Opdrachten en gegevens staan in hetzelfde geheugen."
+    "kern": "De processor herhaalt steeds: ophalen (de opdracht uit de cel van de teller), decoderen (begrijpen wat hij moet doen) en uitvoeren. Opdrachten en gegevens staan in hetzelfde geheugen.",
+    "begrippen": [
+      {
+        "term": "De zes opdrachten",
+        "uitleg": "LAAD n zet de inhoud van cel n in A. TEL n telt die inhoud bij A op. AFTREK n trekt hem van A af. BEWAAR n zet A in cel n. SPRING n zet de teller op n, dus de machine gaat daar verder. STOP houdt de machine stil."
+      },
+      {
+        "term": "Cel",
+        "uitleg": "Eén vakje van het geheugen. Het nummer onder het vakje is het adres van de cel."
+      }
+    ]
   }
 ]

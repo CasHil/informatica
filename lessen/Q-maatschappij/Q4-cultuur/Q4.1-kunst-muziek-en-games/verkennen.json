@@ -1,9 +1,19 @@
 [
   {
     "component": "Hitlijst",
-    "slug": "populair-wordt-populairder",
-    "titel": "Waarom wordt populair populairder?",
-    "intro": "Acht nummers zijn even goed. Veertig luisteraars kiezen na elkaar één nummer. Kies **Zonder te zien wat anderen kiezen** of **Met zicht op de tellers**. Met **Nog een wereld** doe je hetzelfde experiment opnieuw, met een andere uitkomst van het toeval.",
+    "slug": "populariteit-in-een-hitlijst",
+    "titel": "Populariteit in een hitlijst",
+    "begrippen": [
+      {
+        "term": "Model",
+        "uitleg": "Een vereenvoudigde nabootsing van de werkelijkheid, hier met een computer. Het laat zien wat er kan gebeuren, het is geen echte meting."
+      },
+      {
+        "term": "Toeval",
+        "uitleg": "Wat zomaar gebeurt, zonder reden. Hier: welk nummer in het begin toevallig een paar luisteraars meer heeft."
+      }
+    ],
+    "intro": "Wie bepaalt welk nummer een hit wordt: de kwaliteit, of iets anders? Hier zijn acht nummers even goed. Veertig luisteraars kiezen na elkaar één nummer. Kies **Zonder te zien wat anderen kiezen** (elke keuze staat los van de rest) of **Met zicht op de tellers** (een luisteraar kiest vaker wat al populair is). De balken tellen de keuzes. Met **Nog een wereld** doe je hetzelfde experiment opnieuw, met een andere uitkomst van het toeval.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel van de 40 luisteraars kiest het populairste nummer als niemand ziet wat anderen kiezen? Kijk daarna.",
@@ -22,9 +32,27 @@
   },
   {
     "component": "Lus",
-    "slug": "de-lus-van-populariteit",
-    "titel": "De lus van populariteit",
-    "intro": "Je ziet twee lussen onder elkaar. Boven een nummer dat gezien wordt, onder een nummer dat niet gezien wordt. Met **Volgende** komt er een stap bij.",
+    "slug": "lus-van-populariteit",
+    "titel": "Lus van populariteit",
+    "begrippen": [
+      {
+        "term": "Hitlijst",
+        "uitleg": "Een lijst van nummers, gesorteerd op hoe vaak ze beluisterd worden. Wat bovenaan staat, ziet iedereen."
+      },
+      {
+        "term": "Lus",
+        "uitleg": "Een reeks stappen die terugkeert naar het begin, zodat het effect zichzelf versterkt."
+      }
+    ],
+    "intro": "Een hitlijst zet de nummers met de meeste luisteraars bovenaan. Daardoor ziet iedereen die nummers, en dat heeft gevolgen. Je ziet twee lussen onder elkaar. Boven een nummer dat gezien wordt, onder een nummer dat niet gezien wordt. Met **Volgende** komt er een stap bij.",
+    "stappen": 4,
+    "onderschriften": [
+      "Het begin van de bovenste lus: een nummer krijgt luisteraars.",
+      "Hoe meer luisteraars, hoe hoger het nummer in de lijst komt te staan.",
+      "Hoger in de lijst zien meer mensen het nummer.",
+      "Meer mensen zien het, dus het krijgt nog meer luisteraars. Daarmee begint de lus opnieuw, elke keer sneller.",
+      "De onderste lus: een nummer met weinig luisteraars zakt in de lijst, bijna niemand ziet het en het krijgt nog minder luisteraars. Het verdwijnt."
+    ],
     "opdrachten": [
       {
         "vraag": "Loop de bovenste lus door tot de pijl terug naar het begin. Wat gebeurt er als de lus rond is?",

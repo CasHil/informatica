@@ -1,13 +1,23 @@
 [
   {
     "component": "Onthouden",
-    "slug": "hoeveel-onthoud-je",
-    "titel": "Hoeveel kun je onthouden?",
-    "intro": "Je ziet straks een rij van 11 letters, 7 seconden lang. Daarna verdwijnt hij. Schrijf op wat je nog weet. Kies **Rij 1** of **Rij 2**, klik op **Toon** en klik daarna op **Antwoord** om de rij nog eens te zien, met de brokken onderstreept.",
+    "slug": "onthouden-in-brokken",
+    "titel": "Onthouden in brokken",
+    "intro": "Je kunt maar een paar dingen tegelijk in je hoofd houden. Hoeveel dat er zijn, hangt af van hoe je ze groepeert. Je ziet straks een rij van 11 letters, 7 seconden lang. Daarna verdwijnt hij en schrijf je op wat je nog weet. Kies eerst **Rij 1** of **Rij 2** en klik op **Toon**. Met **Antwoord** zie je de rij nog eens, met de brokken onderstreept.",
+    "begrippen": [
+      {
+        "term": "Werkgeheugen",
+        "uitleg": "Het deel van je geheugen waarin je dingen even vasthoudt terwijl je ermee bezig bent, zoals een telefoonnummer dat je intikt. Het is klein."
+      },
+      {
+        "term": "Brok",
+        "uitleg": "Een groepje dat je als één ding onthoudt. Een bekende afkorting zoals USB is één brok, ook al heeft hij drie letters."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Doe **Rij 1** (KQZBHWLXNVR). Schrijf op wat je onthouden hebt. Hoeveel letters waren het?",
-        "antwoord": "Meestal lang niet alle 11. Elke letter is een los stukje en je werkgeheugen is klein."
+        "antwoord": "Meestal lang niet alle 11. Elke letter is een los stukje, en je werkgeheugen is klein."
       },
       {
         "vraag": "Doe nu **Rij 2** (USBTVDVDGPS), ook 7 seconden. Schrijf weer op wat je weet. Wat valt op?",
@@ -15,16 +25,22 @@
       },
       {
         "vraag": "Beide rijen hebben 11 letters. Waarom is rij 2 dan toch makkelijker?",
-        "antwoord": "Niet het aantal letters telt, maar het aantal brokken. Een bekend woord of afkorting is één blok."
+        "antwoord": "Niet het aantal letters telt, maar het aantal brokken. Een bekend woord of een bekende afkorting is één brok."
       }
     ],
     "kern": "Je werkgeheugen is klein: je houdt maar een paar brokken tegelijk vast. Bekende groepen tellen als één brok, dus groeperen helpt."
   },
   {
     "component": "Herkennen",
-    "slug": "herinneren-of-herkennen",
-    "titel": "Herinneren of herkennen?",
-    "intro": "Je ziet negen woorden uit het menu van een app. Onthoud ze. Als ze weg zijn, schrijf je eerst op wat je nog weet. Daarna zie je een lijst van 18 woorden: kruis aan wat erbij stond. Klik op **Start** en daarna steeds op de knop.",
+    "slug": "herinneren-en-herkennen",
+    "titel": "Herinneren en herkennen",
+    "intro": "Iets herinneren en iets herkennen zijn twee verschillende dingen. Bij herinneren haal je het zelf uit je geheugen, bij herkennen zie je het en weet je: die ken ik. Herkennen is veel makkelijker. Je ziet straks negen woorden uit het menu van een app, een paar seconden lang. Klik op **Start** en daarna steeds op de knop links, die elke keer een andere tekst heeft. Eerst schrijf je op wat je nog weet. Daarna zie je een lijst van 18 woorden en kruis je aan wat erbij stond.",
+    "begrippen": [
+      {
+        "term": "Menu",
+        "uitleg": "Een lijst met keuzes in een app, zoals Home, Zoeken en Instellingen."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Schrijf op wat je weet nadat de woorden weg zijn. Hoeveel van de 9 kun je opnoemen?",
@@ -32,20 +48,26 @@
       },
       {
         "vraag": "Kijk dan naar de lijst van 18 en kruis aan wat erbij stond. Haal je er meer uit?",
-        "antwoord": "Ja, dat gaat bijna altijd beter. Je hoeft de woorden niet te bedenken, je ziet ze en denkt: die kenden we. Dat is herkennen."
+        "antwoord": "Ja, dat gaat bijna altijd beter. Je hoeft de woorden niet te bedenken, je ziet ze en denkt: die ken ik. Dat is herkennen."
       },
       {
         "vraag": "Klik op **Toon antwoord**. Wat betekent dit voor een menu in een app?",
-        "antwoord": "Laat het menu zien in plaats van dat de gebruiker de naam van een knop moet onthouden. Herkennen kost minder moeite dan herinneren."
+        "antwoord": "Laat de keuzes zien in plaats van dat de gebruiker de naam van een knop moet onthouden. Herkennen kost minder moeite dan herinneren."
       }
     ],
     "kern": "Herkennen is makkelijker dan herinneren. Een goed ontwerp laat de keuzes zien, zodat de gebruiker ze niet uit zijn hoofd hoeft te kennen."
   },
   {
     "component": "Werkgeheugen",
-    "slug": "vier-vakjes-in-je-hoofd",
-    "titel": "Het werkgeheugen: vier vakjes",
-    "intro": "Je werkgeheugen is hier getekend als vier vakjes. Boven de vakjes staat een scherm. Klik op **Volgende** en zie wat erin past, wat eruit valt en wat een app kan doen.",
+    "slug": "het-werkgeheugen",
+    "titel": "Het werkgeheugen",
+    "intro": "Je werkgeheugen is het deel van je hoofd waarin je dingen even vasthoudt terwijl je ermee bezig bent. Er past maar weinig in: ongeveer vier brokken. Hier is het getekend als vier vakjes, met daarboven een scherm. Klik op **Volgende** en kijk wat erin past, wat eruit valt en wat een app kan doen om je te helpen.",
+    "begrippen": [
+      {
+        "term": "Brok",
+        "uitleg": "Een groepje dat je als één ding onthoudt. Het getal 483 is één brok, maar de cijfers 4, 8 en 3 los zijn drie brokken."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Ga naar stap 1: een code van zes losse cijfers. Wat gebeurt er?",
@@ -53,24 +75,29 @@
       },
       {
         "vraag": "Stap 2: dezelfde code, maar als 483 en 917. Waarom past het nu wel?",
-        "antwoord": "Elke groep van drie is één brok. Twee brokken nemen maar twee vakjes in, en er blijven er twee leeg."
+        "antwoord": "Elke groep van drie is één brok. Twee brokken nemen maar twee vakjes in, dus er blijven er twee leeg."
       },
       {
-        "vraag": "Stap 3 en 4: de vakjes zijn vol en er komt een melding binnen. Wat valt eruit?",
+        "vraag": "Stap 3 en 4: eerst zijn de vakjes vol, dan komt er een melding binnen. Wat valt eruit?",
         "antwoord": "De melding neemt een vakje in en de eerste groep, 483, valt eruit. Een melding midden in een taak kost je dus echt iets."
       },
       {
         "vraag": "Stap 5: wat doet de app?",
-        "antwoord": "De app vult de code zelf in. Je hoeft niets vast te houden, en dus kan er ook niets uit je hoofd vallen."
+        "antwoord": "De app vult de code zelf in. Je hoeft niets vast te houden, dus er kan ook niets uit je hoofd vallen."
       }
     ],
     "kern": "Je werkgeheugen heeft ongeveer vier vakjes. Wat je op het scherm laat zien of zelf invult, hoeft de gebruiker niet te onthouden."
   },
   {
     "component": "Rijen",
-    "slug": "zeg-waar-het-woord-staat",
-    "titel": "Zeg waar het woord staat",
-    "intro": "Je ziet twee lijsten met het woord LINKS of RECHTS, links of rechts op het scherm. Je moet steeds zeggen waar het woord **staat**, niet wat er staat. Klik op **Volgende** voor lijst A, en nog een keer voor lijst B. Meet je tijd met **Start** en **Stop**.",
+    "slug": "aandacht-en-automatisch-lezen",
+    "titel": "Aandacht en automatisch lezen",
+    "intro": "Lezen gaat vanzelf: zodra je een woord ziet, lees je het, of je dat nu wilt of niet. Dat kan je in de weg zitten als het woord iets anders zegt dan wat je moet doen. Hier zie je twee lijsten met het woord LINKS of RECHTS. Het woord staat links of rechts op het scherm. Je moet steeds zeggen waar het woord **staat**, niet wat er staat. Klik op **Volgende** voor lijst A en nog een keer voor lijst B. Meet je tijd met **Start** en **Stop**.",
+    "onderschriften": [
+      "Je moet zeggen waar elk woord staat, niet wat het woord zegt. Er is nog geen lijst. Klik op Volgende.",
+      "Lijst A: elk woord staat aan de kant die het zelf noemt. LINKS staat links en RECHTS staat rechts. Wat je leest en wat je ziet is hetzelfde.",
+      "Lijst B: elk woord staat aan de andere kant dan het zegt. LINKS staat rechts en RECHTS staat links. Wat je leest botst met wat je moet zeggen."
+    ],
     "opdrachten": [
       {
         "vraag": "Bij lijst A zegt het woord wat het doet: LINKS staat links, RECHTS staat rechts. Zeg hardop waar elk woord staat en meet je tijd.",
@@ -81,7 +108,7 @@
         "antwoord": "Ja, meestal duidelijk. Lezen gaat vanzelf, ook als je dat niet wilt. Dat botst met wat je moet zeggen en kost aandacht."
       },
       {
-        "vraag": "Wat zegt dit over een scherm met knoppen waarvan het woord iets anders zegt dan de plek of de kleur?",
+        "vraag": "Wat betekent dit voor een scherm met knoppen waarvan het woord iets anders zegt dan de plek of de kleur?",
         "antwoord": "Zo'n scherm vraagt veel aandacht: de gebruiker raakt in de war en maakt fouten. Laat woord en plaatje hetzelfde zeggen."
       }
     ],

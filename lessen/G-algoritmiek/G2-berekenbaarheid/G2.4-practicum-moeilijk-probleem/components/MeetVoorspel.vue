@@ -38,7 +38,7 @@ const data = {
       { n: 15, telt: '87 178 291 200', tijd: 'ongeveer 4,7 dagen', soort: 'voorspeld', stap: '× 14', vanaf: 4 },
     ] as Rij[],
     zinnen: [
-      'Gemeten op mijn laptop. Hoe lang duurt 11 steden?',
+      'Zo lang duurde het op een laptop. Hoe lang duurt 11 steden?',
       'Elke stad erbij: de routes worden 8, dan 9 keer zoveel.',
       'Volgende stap: 10 keer zoveel routes, dus ongeveer 10 keer zoveel tijd.',
       'Gemeten: 21 s. Iets langer, maar dezelfde orde van grootte.',
@@ -60,9 +60,9 @@ const data = {
       { n: 26, telt: '67 108 864', tijd: 'ongeveer 3,8 min', soort: 'voorspeld', stap: '× 4,4', vanaf: 2 },
     ] as Rij[],
     zinnen: [
-      'Gemeten op mijn laptop. Wat gebeurt er met de tijd bij twee voorwerpen erbij?',
-      'Twee voorwerpen erbij: ongeveer 4 keer zoveel tijd. Ik reken met mijn laatste factor, 4,4.',
-      'Ik reken door met 4,4 per twee voorwerpen.',
+      'Zo lang duurde het op een laptop. Wat gebeurt er met de tijd bij twee voorwerpen erbij?',
+      'Twee voorwerpen erbij: ongeveer 4 keer zoveel tijd. We rekenen met de laatste factor, 4,4.',
+      'We rekenen door met 4,4 per twee voorwerpen.',
       'Controle: 20 voorwerpen duurde 2,9 s. Binnen een minuut: hoogstens 24 voorwerpen.',
     ],
     gemeten11: '',

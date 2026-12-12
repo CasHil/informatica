@@ -1,13 +1,37 @@
 [
   {
     "component": "Bewijs",
-    "slug": "welke-uitspraak-is-het-sterkst",
-    "titel": "Welke uitspraak is het sterkst?",
-    "intro": "Vier uitspraken over dezelfde knop, A tot en met D, door elkaar. Zet ze eerst zelf van sterkst naar zwakst. Klik dan op **Volgende**: de uitspraken schuiven op volgorde van sterkte.",
+    "slug": "een-ontwerpkeuze-onderbouwen",
+    "titel": "Een ontwerpkeuze onderbouwen",
+    "intro": "Als je een ontwerpkeuze uitlegt, kun je dat sterk of zwak doen. Een sterke uitleg bevat dingen die de lezer kan nakijken: een regel uit de theorie, een test en wat je erna veranderde. Hier staan vier uitspraken over dezelfde knop, A tot en met D, door elkaar. Zet ze eerst zelf van sterkst naar zwakst. Klik dan op **Volgende**: de uitspraken schuiven op volgorde van sterkte.",
+    "begrippen": [
+      {
+        "term": "Wet van Fitts",
+        "uitleg": "Hoe kleiner een knop en hoe verder weg, hoe langer je nodig hebt om hem te raken."
+      },
+      {
+        "term": "Onderbouwen",
+        "uitleg": "Laten zien waarom een keuze goed is, met een reden die iemand anders kan controleren."
+      }
+    ],
+    "onderschriften": [
+      "Vier uitspraken over dezelfde knop, door elkaar: A, B, C en D. Welke vind jij de sterkste, en welke de zwakste?",
+      "De uitspraken staan nu op volgorde van sterkte. B is het sterkst: een model (Fitts), een test en een aanpassing. Dan D (model en test), A (alleen een model) en C, een mening, onderaan.",
+      "Elke laag kan de lezer nakijken. Een mening kan dat niet. Daarom is C het zwakst."
+    ],
     "opdrachten": [
-      { "vraag": "Zet de uitspraken A tot en met D van sterkst naar zwakst. Klik dan op **Volgende**. Klopte jouw volgorde?", "antwoord": "De sterkste is B (model, test en aanpassing), dan D (model en test), dan A (alleen model) en als zwakste C (mening)." },
-      { "vraag": "Waarom staat C, Ik vind de knop mooi, onderaan?", "antwoord": "Niemand kan een mening nakijken. De andere uitspraken noemen iets wat de lezer kan controleren." },
-      { "vraag": "Wat heeft B dat D niet heeft?", "antwoord": "B zegt ook wat er niet klopte (1 van 2 testers tikte ernaast) en wat de ontwerper daarom veranderde en gaat controleren. D laat alleen zien dat het werkte." }
+      {
+        "vraag": "Zet de uitspraken A tot en met D van sterkst naar zwakst. Klik dan op **Volgende**. Klopte jouw volgorde?",
+        "antwoord": "De sterkste is B (model, test en aanpassing), dan D (model en test), dan A (alleen model) en als zwakste C (mening)."
+      },
+      {
+        "vraag": "Waarom staat C, Ik vind de knop mooi, onderaan?",
+        "antwoord": "Niemand kan een mening nakijken. De andere uitspraken noemen iets wat de lezer kan controleren."
+      },
+      {
+        "vraag": "Wat heeft B dat D niet heeft?",
+        "antwoord": "B zegt ook wat er niet klopte (1 van 2 testers tikte ernaast) en wat de ontwerper daarom veranderde en gaat controleren. D laat alleen zien dat het werkte."
+      }
     ],
     "kern": "Een sterke onderbouwing heeft een model, een test en een aanpassing. Elke laag kan de lezer nakijken, een mening niet."
   }

@@ -1,39 +1,132 @@
 [
   {
     "component": "Tikken",
-    "slug": "wanneer-weet-je-dat-het-voorbij-is",
-    "titel": "Wanneer weet je dat het voorbij is?",
-    "intro": "Twee verzonnen apps, A (Dagster) en B (Verras), geven allebei 4 sterren in de eerste 12 tikken. Elk bolletje is een tik, geel is een ster. Klik op **Volgende** voor een volgende tik. Na tik 12 geeft geen van beide nog een ster, maar dat weet jij niet. Onder elke rij zie je hoeveel tikken achter elkaar zonder ster.",
+    "slug": "onvoorspelbare-beloningen",
+    "titel": "Onvoorspelbare beloningen",
+    "intro": "Een app kan je belonen, bijvoorbeeld met sterren. Het uitmaakt of je weet wanneer die komen. Bij een vast ritme merk je snel dat de beloningen gestopt zijn. Bij een onvoorspelbaar ritme hoort een lange stilte erbij, en blijf je tikken. Je ziet twee verzonnen apps, A (Dagster) en B (Verras). Allebei geven ze 4 sterren in de eerste 12 tikken. Elk bolletje is een tik, geel is een ster. Klik op **Volgende** voor de volgende tik. Na tik 12 geeft geen van beide nog een ster, maar dat weet jij niet. Onder elke rij zie je hoeveel tikken je achter elkaar geen ster kreeg.",
+    "begrippen": [
+      {
+        "term": "Beloning",
+        "uitleg": "Iets prettigs dat je krijgt nadat je iets gedaan hebt, zoals een ster na een tik."
+      },
+      {
+        "term": "Stilte",
+        "uitleg": "Het aantal tikken achter elkaar zonder beloning."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga tot en met tik 12. Welke app geeft op een vast ritme sterren, en welke niet? Hoe lang is de langste stilte (tikken zonder ster achter elkaar) in elke app?", "antwoord": "A geeft een ster bij tik 3, 6, 9 en 12: het ritme is vast, de langste stilte is 2. B geeft sterren bij tik 2, 3, 9 en 11: je weet nooit wanneer, de langste stilte is 5." },
-      { "vraag": "Voorspel nu: na welke tik weet je zeker dat de sterren gestopt zijn bij A? En bij B? Ga dan verder tot tik 20.", "antwoord": "Bij A na tik 15: er zijn 3 tikken zonder ster, en dat was nog nooit zo lang. Bij B pas na tik 17, met 6 tikken zonder ster, want stiltes van 5 waren al normaal." },
-      { "vraag": "Waarom duurt het bij B langer voordat je merkt dat het voorbij is?", "antwoord": "In B hoort een lange stilte erbij. Je kunt niet zien of de volgende ster nog komt. Dat is wat onvoorspelbare beloningen doen: je blijft tikken." }
+      {
+        "vraag": "Ga tot en met tik 12. Welke app geeft op een vast ritme sterren, en welke niet? Hoe lang is de langste stilte (tikken zonder ster achter elkaar) in elke app?",
+        "antwoord": "A geeft een ster bij tik 3, 6, 9 en 12: het ritme is vast, de langste stilte is 2. B geeft sterren bij tik 2, 3, 9 en 11: je weet nooit wanneer, de langste stilte is 5."
+      },
+      {
+        "vraag": "Voorspel nu: na welke tik weet je zeker dat de sterren gestopt zijn bij A? En bij B? Ga dan verder tot tik 20.",
+        "antwoord": "Bij A na tik 15: er zijn dan 3 tikken zonder ster, en zo lang was de stilte nog nooit. Bij B pas na tik 17, met 6 tikken zonder ster, want stiltes van 5 waren al normaal."
+      },
+      {
+        "vraag": "Waarom duurt het bij B langer voordat je merkt dat het voorbij is?",
+        "antwoord": "In B hoort een lange stilte erbij. Je kunt niet zien of de volgende ster nog komt. Dat is wat onvoorspelbare beloningen doen: je blijft tikken."
+      }
     ],
     "kern": "Als beloningen onvoorspelbaar zijn, hoort een lange stilte erbij en weet je niet wanneer het is afgelopen. Daardoor blijf je langer tikken."
   },
   {
     "component": "Haak",
     "dia": 7,
-    "slug": "de-haak-drinkie",
-    "titel": "De haak: hoe een gewoonte ontstaat",
-    "intro": "Drinkie (verzonnen) helpt je genoeg water drinken. Een gewoonte bouwt een app met een lus van vier delen: prikkel, actie, beloning en investering. Ga met **Volgende** door de vier delen. Bij de laatste stap zie je hoe de lus terugwijst naar het begin.",
+    "slug": "de-haak-van-een-gewoonte",
+    "titel": "De haak van een gewoonte",
+    "intro": "Veel apps willen dat je ze steeds weer gebruikt. Ze bouwen daarvoor een lus van vier delen: prikkel, actie, beloning en investering. Elke ronde maakt de gewoonte sterker. Drinkie (verzonnen) is een app die je helpt genoeg water te drinken. Ga met **Volgende** door de vier delen. Bij de laatste stap zie je hoe de lus terugwijst naar het begin.",
+    "begrippen": [
+      {
+        "term": "Prikkel",
+        "uitleg": "Wat je aanzet om iets te doen, zoals een melding."
+      },
+      {
+        "term": "Actie",
+        "uitleg": "Wat je dan doet. Hoe kleiner en makkelijker, hoe sneller je het doet."
+      },
+      {
+        "term": "Beloning",
+        "uitleg": "Wat je terugkrijgt voor je actie en wat het prettig maakt."
+      },
+      {
+        "term": "Investering",
+        "uitleg": "Iets wat je in de app stopt of bewaart, zoals je reeks of je foto's. Dat maakt weggaan moeilijker."
+      }
+    ],
+    "onderschriften": [
+      "Een haak is een lus van vier delen die een gewoonte vormt. Drinkie helpt je water te drinken. We gaan de vier delen één voor één langs.",
+      "Prikkel: een melding, tijd voor een glas water. Dit zet je aan, ook als je er zelf niet aan dacht.",
+      "Actie: je tikt op Gedronken. De actie is klein, bijna zonder moeite, dus je doet hem snel.",
+      "Beloning: een druppel vult het glas, soms met een verrassend waterfeitje. Dat maakt de actie prettig.",
+      "Investering: je bewaart je reeks en zet je dagdoel hoger. Je stopt iets in de app, en dat wil je niet kwijt.",
+      "De lus sluit: de reeks maakt de volgende melding belangrijker. Je wilt hem niet kwijt, dus de volgende prikkel werkt sterker. Zo groeit de gewoonte."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel bij elk deel wat het is: wat zet je aan, wat doe je, wat krijg je, wat stop je erin? Controleer met **Volgende**.", "antwoord": "Prikkel: een melding, tijd voor een glas water. Actie: je tikt op Gedronken. Beloning: een druppel vult het glas, soms met een waterfeitje. Investering: je bewaart je reeks en zet je dagdoel hoger." },
-      { "vraag": "Waarom is de actie zo klein, bijna niets?", "antwoord": "Hoe kleiner de actie, hoe makkelijker je hem doet. Een tik op een knop kost bijna geen moeite." },
-      { "vraag": "Ga naar de laatste stap. Hoe maakt de investering de lus sterker?", "antwoord": "De reeks maakt de volgende melding belangrijker: je wilt hem niet kwijt. Zo wordt de volgende prikkel sterker en begint de lus opnieuw." }
+      {
+        "vraag": "Voorspel bij elk deel wat het is: wat zet je aan, wat doe je, wat krijg je, wat stop je erin? Controleer met **Volgende**.",
+        "antwoord": "Prikkel: een melding, tijd voor een glas water. Actie: je tikt op Gedronken. Beloning: een druppel vult het glas, soms met een waterfeitje. Investering: je bewaart je reeks en zet je dagdoel hoger."
+      },
+      {
+        "vraag": "Waarom is de actie zo klein, bijna niets?",
+        "antwoord": "Hoe kleiner de actie, hoe makkelijker je hem doet. Een tik op een knop kost bijna geen moeite."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Hoe maakt de investering de lus sterker?",
+        "antwoord": "De reeks maakt de volgende melding belangrijker: je wilt hem niet kwijt. Zo wordt de volgende prikkel sterker en begint de lus opnieuw."
+      }
     ],
     "kern": "Een haak is een lus van prikkel, actie, beloning en investering. De investering maakt de volgende prikkel sterker, zodat je gewoonte groeit."
   },
   {
     "component": "Haak",
     "dia": 11,
-    "slug": "de-haak-fotoplek",
-    "titel": "De haak in een app om foto's te delen",
-    "intro": "Fotoplek (verzonnen) is een app om foto's te delen. Dezelfde lus met vier delen, een ander voorbeeld. Ga met **Volgende** door de delen en let op wat variabel is: wat je niet vooraf weet.",
+    "slug": "variabele-beloning-en-investering",
+    "titel": "Variabele beloning en investering",
+    "intro": "Een beloning die elke keer anders uitvalt, trekt je sterker aan dan een beloning die je al kent. Je weet vooraf niet wat je krijgt, dus je blijft kijken. Dat noem je een variabele beloning. Fotoplek (verzonnen) is een app om foto's te delen. Hij gebruikt dezelfde lus als andere apps: prikkel, actie, beloning en investering. Ga met **Volgende** door de delen en let op wat variabel is.",
+    "begrippen": [
+      {
+        "term": "Prikkel",
+        "uitleg": "Wat je aanzet om iets te doen, zoals een melding."
+      },
+      {
+        "term": "Actie",
+        "uitleg": "Wat je dan doet. Hoe kleiner en makkelijker, hoe sneller je het doet."
+      },
+      {
+        "term": "Beloning",
+        "uitleg": "Wat je terugkrijgt voor je actie en wat het prettig maakt."
+      },
+      {
+        "term": "Investering",
+        "uitleg": "Iets wat je in de app stopt of bewaart, zoals je reeks of je foto's. Dat maakt weggaan moeilijker."
+      },
+      {
+        "term": "Variabel",
+        "uitleg": "Wisselend: de ene keer veel, de andere keer weinig, zonder dat je het vooraf weet."
+      }
+    ],
+    "onderschriften": [
+      "Fotoplek is een app om foto's te delen. Dezelfde lus van vier delen, met een ander voorbeeld. Let op wat je niet vooraf weet.",
+      "Prikkel: een melding, Sam heeft je foto geliked. Het zet je aan om de app te openen.",
+      "Actie: je opent de app om te kijken. Dat kost bijna geen moeite.",
+      "Beloning: soms veel likes, soms drie, soms een reactie. Je weet vooraf niet wat je krijgt. Dit is het variabele deel: daarom blijf je kijken.",
+      "Investering: je foto's, vrienden en volgers staan er. Je hebt veel in de app gestopt.",
+      "De lus sluit: weggaan betekent dat je dit achterlaat. Daarom blijf je, en komt de volgende melding weer aan."
+    ],
     "opdrachten": [
-      { "vraag": "Welk deel van de lus is niet voorspelbaar? Waarom werkt dat zo goed?", "antwoord": "De beloning: soms veel likes, soms drie, soms een reactie. Je weet vooraf niet wat je krijgt, en dat maakt dat je blijft kijken." },
-      { "vraag": "Wat bewaar je in de app (investering), en wat betekent dat voor weggaan?", "antwoord": "Je foto's, vrienden en volgers. Weggaan betekent dat je dit achterlaat, en dat houdt je in de app." },
-      { "vraag": "Vergelijk met Drinkie. Wat is het verschil in de beloning?", "antwoord": "Bij Drinkie is de beloning voorspelbaar: een druppel vult het glas. Bij Fotoplek is de beloning variabel. Dat maakt het moeilijker om te stoppen." }
+      {
+        "vraag": "Welk deel van de lus is niet voorspelbaar? Waarom werkt dat zo goed?",
+        "antwoord": "De beloning: soms veel likes, soms drie, soms een reactie. Je weet vooraf niet wat je krijgt, en dat maakt dat je blijft kijken."
+      },
+      {
+        "vraag": "Wat bewaar je in de app (investering), en wat betekent dat voor weggaan?",
+        "antwoord": "Je foto's, vrienden en volgers. Weggaan betekent dat je dit achterlaat, en dat houdt je in de app."
+      },
+      {
+        "vraag": "Een app waarin elke beloning altijd hetzelfde is, zoals een druppel die een glas water vult. Wat is dan het verschil in je gedrag?",
+        "antwoord": "Een voorspelbare beloning is minder spannend. Je weet wat je krijgt, dus je hebt minder reden om steeds te kijken. Een variabele beloning maakt het moeilijker om te stoppen."
+      }
     ],
     "kern": "Een variabele beloning en een investering die je niet wilt kwijtraken maken een haak sterk. Dat kan nuttig zijn, maar ook moeilijk om te stoppen."
   }

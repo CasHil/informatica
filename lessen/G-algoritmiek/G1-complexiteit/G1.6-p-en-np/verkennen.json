@@ -2,11 +2,27 @@
   {
     "component": "ControleOfZoek",
     "dia": 5,
-    "slug": "zoeken-of-controleren",
-    "titel": "Een groep vinden of een groep controleren",
-    "intro": "Je zoekt een groep getallen waarvan de som precies 267 is. Elk getal mag je één keer gebruiken. Eerst zie je de puzzel, dan een voorstel van iemand anders, dan het natellen van dat voorstel. Aan het eind vergelijk je hoeveel werk controleren en zoeken kosten. Klik op **Volgende**.",
+    "slug": "zoeken-en-controleren",
+    "titel": "Zoeken en controleren",
+    "begrippen": [
+      { "term": "Som", "uitleg": "Het resultaat van optellen. De som van 2, 3 en 4 is 9." }
+    ],
+    "intro": "Een antwoord controleren is vaak veel makkelijker dan een antwoord vinden. Dat zie je hier. Je zoekt een groep getallen waarvan de som precies 267 is. Elk getal mag je één keer gebruiken. Eerst zie je de puzzel, dan een voorstel van iemand anders, dan het natellen van dat voorstel. Aan het eind vergelijk je hoeveel werk controleren en zoeken kosten. Klik op **Volgende**.",
     "props": { "vanaf": 0 },
     "stappen": 10,
+    "onderschriften": [
+      "Twaalf getallen. Zoek een groep daarvan met som 267. Probeer het zelf even op papier.",
+      "Iemand stelt een groep voor: 31, 49, 39, 78 en 70. Is dat goed? Dat ga je nu nakijken.",
+      "Je begint met optellen: 31.",
+      "31 + 49 = 80.",
+      "80 + 39 = 119.",
+      "119 + 78 = 197.",
+      "197 + 70 = 267. Dat klopt: het voorstel is goed. Controleren kostte maar vijf optellingen.",
+      "Controleren kost evenveel stappen als er getallen zijn: bij 12 getallen 12 stappen, bij 20 getallen 20 en bij 30 getallen 30. Hoeveel groepen zou je moeten proberen om zelf de goede te vinden?",
+      "Bij 12 getallen: 4096 groepen, want elk getal zit er wel of niet in (2 tot de macht 12). Dat is nog te doen.",
+      "Bij 20 getallen: 1 048 576 groepen. Controleren is nog steeds 20 stappen.",
+      "Bij 30 getallen: 1 073 741 824 groepen. Controleren is nog steeds maar 30 stappen, maar zoeken door alles te proberen is bijna onmogelijk."
+    ],
     "opdrachten": [
       { "vraag": "Probeer op papier zelf een groep te vinden met som 267, voordat je doorklikt. Hoe ging dat?", "antwoord": "Meestal gaat dat door proberen en bijsturen. Er is precies één groep (vijf getallen), en die vind je niet snel." },
       { "vraag": "Klik naar het voorstel en tel de getallen op. Hoeveel optellingen kost het controleren, en klopt de uitkomst?", "antwoord": "Vijf getallen, dus vijf stappen: 31 + 49 + 39 + 78 + 70 = 267. Dat controleren duurt een halve minuut en vraagt geen nadenken." },
@@ -19,9 +35,20 @@
     "component": "PenNP",
     "slug": "p-en-np",
     "titel": "P en NP",
-    "intro": "Hier zie je twee soorten problemen als cirkels. Alles in NP heeft voorstellen die je snel kunt controleren. In P zitten de problemen die je ook snel kunt oplossen. Klik op **Volgende** om de cirkels één voor één te zien.",
+    "begrippen": [
+      { "term": "Snel", "uitleg": "Het aantal stappen groeit rustig mee als het probleem groter wordt (zoals n of n²), en niet explosief (zoals 2ⁿ)." },
+      { "term": "Ja-of-nee-vraag", "uitleg": "Een vraag waarop het antwoord ja of nee is, bijvoorbeeld: is er een rondreis langs deze steden die korter is dan 100?" }
+    ],
+    "intro": "Informatici delen problemen in naar hoe moeilijk ze zijn. Hier zie je twee groepen van ja-of-nee-vragen als cirkels. In **NP** zit alles waarvan je een voorstel snel kunt controleren. In **P** zit alles wat je ook snel kunt oplossen. Klik op **Volgende** om de cirkels één voor één te zien verschijnen.",
+    "stappen": 3,
+    "onderschriften": [
+      "Een kader met alle ja-of-nee-vragen. Straks komen er twee groepen in, P en NP.",
+      "NP is de grote ovaal: alle vragen waarvan je een voorstel snel kunt controleren. Daarin staan handelsreiziger (een rondreis opmeten), rugzak (punten en gewicht optellen) en kleuren (kijken of lijnen kleurbotsingen hebben).",
+      "P ligt helemaal binnen NP: vragen die je ook snel kunt oplossen, zoals sorteren en de kortste route tussen twee plekken. Als je iets snel kunt oplossen, kun je een voorstel ook snel controleren.",
+      "De gele ovaal is het stuk van NP buiten P. Daar staat een vraag: staat hier iets in? Niemand weet het. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle manier om ze op te lossen, maar niemand heeft bewezen dat die niet bestaat."
+    ],
     "opdrachten": [
-      { "vraag": "Klik naar de eerste stap. Welke problemen uit de lessen horen bij NP? Waarom?", "antwoord": "Handelsreiziger, rugzak en kleuren. Bij alle drie kun je een voorstel snel controleren: afstanden optellen, punten optellen, kijken of lijnen kleurbotsingen hebben." },
+      { "vraag": "Klik naar de eerste stap. Welke problemen horen bij NP? Waarom?", "antwoord": "Handelsreiziger, rugzak en kleuren. Bij alle drie kun je een voorstel snel controleren: afstanden optellen, punten optellen, kijken of lijnen kleurbotsingen hebben." },
       { "vraag": "Klik naar de tweede stap. Waarom ligt P helemaal binnen NP?", "antwoord": "Als je een probleem snel kunt oplossen, kun je een voorstel ook snel controleren: los het zelf op en vergelijk." },
       { "vraag": "Klik naar de laatste stap. Wat betekent het dat in de gele ovaal een vraag staat?", "antwoord": "Niemand weet of er problemen in NP zitten die niet in P zitten. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode, maar niemand heeft bewezen dat die er niet is." },
       { "vraag": "Betekent NP dat een probleem niet snel op te lossen is?", "antwoord": "Nee. NP betekent: een voorstel is snel te controleren. Sorteren zit ook in NP, want P zit in NP." }

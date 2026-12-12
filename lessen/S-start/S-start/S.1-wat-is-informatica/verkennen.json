@@ -2,8 +2,11 @@
   {
     "component": "Rivier",
     "slug": "wolf-geit-en-kool",
-    "titel": "Hoe krijg je alles naar de overkant?",
-    "intro": "Een boer moet een wolf, een geit en een kool over de rivier brengen. Hij kan in zijn boot maar één ding tegelijk meenemen. Tik op de wolf, de geit of de kool aan de kant van de boot en klik op **Vaar over**. Laat je wolf en geit alleen, of geit en kool alleen, dan wordt er iets opgegeten.",
+    "titel": "Wolf, geit en kool",
+    "intro": "Informatica begint vaak met een probleem dat je met regels en stappen oplost. Een bekend voorbeeld is deze oude puzzel: een boer moet een wolf, een geit en een kool over een rivier brengen, maar in zijn boot past naast hemzelf maar één ding. Laat hij de wolf en de geit samen alleen, dan eet de wolf de geit op. Laat hij de geit en de kool samen alleen, dan eet de geit de kool op. Tik aan de kant van de boer op de wolf, de geit of de kool om hem in de boot te zetten en klik op **Vaar over**.",
+    "begrippen": [
+      { "term": "Overtocht", "uitleg": "Één keer de rivier over varen, heen of terug. De teller bovenin telt je overtochten." }
+    ],
     "opdrachten": [
       {
         "vraag": "Zet eerst de wolf in de boot en vaar over. Wat gebeurt er, en hoe ga je daarna verder?",
@@ -11,7 +14,7 @@
       },
       {
         "vraag": "Vind een oplossing. Wie neem je als eerste mee?",
-        "antwoord": "De geit: dan blijven wolf en kool achter, en die doen elkaar niets. Zo kom je niet in de problemen."
+        "antwoord": "De geit: dan blijven wolf en kool achter, en die doen elkaar niets. Terugvaren zonder iets in de boot mag ook."
       },
       {
         "vraag": "Probeer het zo kort mogelijk. Hoeveel overtochten heeft de kortste oplossing, en hoe gaat hij?",
@@ -19,7 +22,7 @@
       },
       {
         "vraag": "Er zijn twee verschillende oplossingen van 7 overtochten. Wat is het verschil?",
-        "antwoord": "De 3e en de 5e overtocht (wolf en kool) mogen van plek wisselen: je kunt eerst de wolf en dan de kool brengen, of eerst de kool en dan de wolf."
+        "antwoord": "De 3e en de 5e overtocht (wolf en kool) wisselen van plek: je brengt eerst de wolf en dan de kool, of eerst de kool en dan de wolf."
       }
     ],
     "kern": "Een probleem als dit los je op met stappen, en na elke stap controleer je of de regels nog kloppen. Loop je vast, dan ga je een stap terug en probeer je iets anders."
@@ -27,13 +30,16 @@
   {
     "component": "ToestandKaart",
     "dia": 10,
-    "slug": "kaart-van-toestanden-bouwen",
-    "titel": "Een kaart van alle toestanden maken",
-    "intro": "Een toestand schrijf je als wie links staat | wie rechts staat. B is de boer, W de wolf, G de geit en K de kool. Dus BWGK | - is het begin: iedereen links. Klik op **Volgende**: de kaart groeit stap voor stap.",
+    "slug": "toestanden-en-overtochten",
+    "titel": "Toestanden en overtochten",
+    "intro": "Een toestand is een momentopname van een puzzel: wie staat waar? Schrijf je elke toestand op, dan kun je de hele puzzel tekenen als een kaart: elke toestand is een vakje en elke overtocht een lijn ertussen. Een toestand schrijf je als wie links staat | wie rechts staat, met B voor de boer, W voor de wolf, G voor de geit en K voor de kool. BWGK | - is dus het begin: iedereen staat links. Klik op **Volgende**: de kaart groeit stap voor stap en de tekst eronder zegt wat er gebeurt.",
+    "begrippen": [
+      { "term": "Onveilige toestand", "uitleg": "Een toestand waarin iets wordt opgegeten: de wolf en de geit, of de geit en de kool, staan samen zonder de boer. Zo'n toestand mag niet voorkomen. Op de kaart is hij vaag en doorgestreept." }
+    ],
     "opdrachten": [
       {
-        "vraag": "Klik één keer. De boer kan vier dingen doen vanaf het begin. Welke vier toestanden ontstaan?",
-        "antwoord": "Alleen varen, of met de wolf, de geit of de kool meenemen. Dat geeft vier nieuwe toestanden."
+        "vraag": "Klik één keer. De boer kan vanaf het begin vier dingen doen. Welke vier toestanden ontstaan?",
+        "antwoord": "Alleen varen, of de wolf, de geit of de kool meenemen. Dat geeft vier nieuwe toestanden."
       },
       {
         "vraag": "Klik nog een keer. Hoeveel van die vier zijn veilig, en welke?",
@@ -42,20 +48,27 @@
       {
         "vraag": "Klik naar stap 4. Waarom splitst de kaart daar?",
         "antwoord": "Vanaf BWK | G kan de boer de wolf meenemen (K | BWG) of de kool (W | BGK). Beide zijn veilig, dus je krijgt twee nieuwe toestanden."
+      },
+      {
+        "vraag": "Klik naar stap 5. De boer staat nu rechts bij K | BWG. Welke overtochten zijn daarvandaan veilig?",
+        "antwoord": "De geit terugbrengen (BGK | W) is veilig. De wolf terugbrengen (BWK | G) ook, maar dat is een toestand die er al is. Alleen terugvaren (BK | WG) is onveilig: dan blijven wolf en geit samen achter."
       }
     ],
-    "kern": "Een kaart van toestanden laat alle veilige situaties zien en welke overtochten ze verbinden. Zo kun je een probleem tekenen in plaats van steeds opnieuw uitproberen."
+    "kern": "Een kaart van toestanden laat alle veilige situaties zien en welke overtochten ze verbinden. Zo kun je een probleem tekenen in plaats van steeds opnieuw uit te proberen."
   },
   {
     "component": "ToestandKaart",
     "dia": 13,
-    "slug": "kaart-lezen-routes",
-    "titel": "Elke route van begin naar eind is een oplossing",
-    "intro": "Dit is de hele kaart: 10 toestanden en de overtochten ertussen. Klik op **Volgende**: je ziet de routes die van het begin (BWGK | -) naar het eind (- | BWGK) lopen.",
+    "slug": "de-kortste-oplossing",
+    "titel": "De kortste oplossing",
+    "intro": "Op een kaart van toestanden is elke route van het begin naar het eind een oplossing van de puzzel. Hier staat de hele kaart van wolf, geit en kool: 10 veilige toestanden met de overtochten ertussen. B is de boer, W de wolf, G de geit en K de kool, en links van het streepje staat wie op de linkeroever is. Het begin is BWGK | - (iedereen links), het eind is - | BWGK (iedereen rechts). Klik op **Volgende**: de routes lichten geel op.",
+    "begrippen": [
+      { "term": "Route", "uitleg": "Een rij toestanden van het begin naar het eind, waarbij je steeds over een lijn gaat. Elke lijn is één overtocht." }
+    ],
     "opdrachten": [
       {
         "vraag": "Klik één keer. Hoeveel overtochten heeft de route die oplicht?",
-        "antwoord": "7 overtochten: het aantal lijnen tussen begin en eind. In deze route neem je eerst de wolf mee, daarna de kool."
+        "antwoord": "7 overtochten: het aantal lijnen tussen begin en eind. Op deze route neem je eerst de wolf mee en daarna de kool."
       },
       {
         "vraag": "Klik nog een keer. Wat is er anders aan de tweede route?",

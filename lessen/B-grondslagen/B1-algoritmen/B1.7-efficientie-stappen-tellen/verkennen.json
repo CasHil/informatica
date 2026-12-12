@@ -1,9 +1,22 @@
 [
   {
     "component": "Verdubbeltabel",
-    "slug": "wat-doet-verdubbelen",
-    "titel": "Wat doet verdubbelen met het aantal stappen?",
-    "intro": "Drie algoritmen A, B en C zijn geheim. De tabel laat zien hoeveel stappen elk nodig heeft in het ergste geval, voor n = 10, 20, 40 en 80 getallen. In de laatste kolom staat n = 160 nog verborgen. Ga met **Volgende** door de stappen.",
+    "slug": "verdubbelen-en-het-aantal-stappen",
+    "titel": "Verdubbelen en het aantal stappen",
+    "intro": "Om te vergelijken hoe snel algoritmen zijn, tel je hun stappen. Je ziet hoe snel een algoritme groeit aan wat er met het aantal stappen gebeurt als je n verdubbelt. Drie algoritmen A, B en C zijn geheim. De tabel laat zien hoeveel stappen elk nodig heeft in het ergste geval, voor n = 10, 20, 40 en 80. In de laatste kolom staat n = 160 nog verborgen. Voorspel eerst wat daar komt en ga dan met **Volgende** door de stappen.",
+    "begrippen": [
+      { "term": "n", "uitleg": "Het aantal getallen waar een algoritme mee werkt." },
+      { "term": "Het ergste geval", "uitleg": "De situatie waarin een algoritme het meeste stappen nodig heeft." },
+      { "term": "Selection sort", "uitleg": "Sorteert door elke ronde de kleinste van de rest naar voren te zetten. Bij n getallen zijn dat n(n − 1)/2 vergelijkingen." },
+      { "term": "Lineair zoeken", "uitleg": "Zoekt een getal door de rij van voor naar achter na te lopen. In het ergste geval zijn dat n vergelijkingen." },
+      { "term": "Binair zoeken", "uitleg": "Zoekt in een gesorteerde rij door steeds in het midden te kijken en de helft weg te gooien. In het ergste geval zijn dat ⌊log₂ n⌋ + 1 vergelijkingen." }
+    ],
+    "onderschriften": [
+      "Drie geheime algoritmen A, B en C. Per rij staat hoeveel stappen ze in het ergste geval nodig hebben bij n = 10, 20, 40 en 80. Bij n = 160 staat een vraagteken: voorspel wat daar komt.",
+      "Bij n = 160 staat A op 12 720 stappen, B op 160 en C op 8. Vergelijk met n = 80, het dubbele: A ging van 3 160 naar 12 720, B van 80 naar 160, C van 7 naar 8.",
+      "In de kolom 'verdubbel n' staat wat verdubbelen doet. A: × 4, het aantal stappen wordt ongeveer vier keer zo groot. B: × 2, twee keer zo groot. C: + 1, er komt maar één stap bij.",
+      "De namen staan erbij. A is selection sort, B is lineair zoeken en C is binair zoeken. Aan wat verdubbelen doet, herken je dus hoe snel een algoritme groeit."
+    ],
     "opdrachten": [
       { "vraag": "Kijk naar de rijen voor n = 10, 20, 40 en 80. Voorspel eerst wat er bij n = 160 staat, voor A, B en C. Klik daarna op **Volgende**.", "antwoord": "A: 12 720. B: 160. C: 8. B verdubbelt elke keer, C wordt steeds 1 groter, en A wordt ongeveer 4 keer zo groot." },
       { "vraag": "Wat gebeurt er met het aantal stappen als n twee keer zo groot wordt? Zeg het voor A, B en C.", "antwoord": "A wordt ongeveer 4 keer zo groot (780 wordt 3 160), B wordt 2 keer zo groot en C krijgt er maar één stap bij. Zo herken je een algoritme: aan wat verdubbelen doet." },
@@ -14,9 +27,13 @@
   },
   {
     "component": "Driehoek",
-    "slug": "waarom-vier-keer-zoveel-werk",
-    "titel": "Waarom is dat vier keer zoveel werk?",
-    "intro": "Elke stip is één vergelijking en elke rij stippen is één ronde van selection sort. In de eerste ronde vergelijk je een kaart met alle andere, in de volgende ronde met één minder, enzovoort. Ga met **Volgende** door de stappen en kijk hoe de grote driehoek in stukken valt.",
+    "slug": "vergelijkingen-als-driehoek",
+    "titel": "Vergelijkingen als driehoek",
+    "intro": "Bij selection sort vergelijk je in de eerste ronde één kaart met alle andere, in de volgende ronde met één kaart minder, enzovoort. Teken je elke vergelijking als een stip en elke ronde als een rij stippen, dan krijg je een driehoek. Zo zie je waarom twee keer zoveel kaarten ongeveer vier keer zoveel werk is. Links staat de driehoek voor n = 8, rechts voor n = 16. Ga met **Volgende** door de stappen en kijk hoe de grote driehoek in stukken valt.",
+    "begrippen": [
+      { "term": "Selection sort", "uitleg": "Sorteert door elke ronde de kleinste kaart van het deel dat nog niet klaar is naar voren te zetten." },
+      { "term": "n", "uitleg": "Het aantal kaarten dat je sorteert." }
+    ],
     "opdrachten": [
       { "vraag": "Hoeveel stippen heeft de grote driehoek, voor n = 16? En de kleine, voor n = 8?", "antwoord": "De grote 120 (15 + 14 + … + 1), de kleine 28 (7 + 6 + … + 1)." },
       { "vraag": "Hoe zit de grote driehoek in elkaar? Kijk bij elke stap welke stippen een andere kleur krijgen.", "antwoord": "Uit twee kleine driehoeken van 28 stippen en een vierkant van 8 × 8 = 64 stippen. Samen 28 + 28 + 64 = 120." },
@@ -27,9 +44,21 @@
   },
   {
     "component": "Groeigrafiek",
-    "slug": "groeigrafiek-zoeken-en-sorteren",
-    "titel": "Hoe snel groeit het aantal stappen?",
-    "intro": "De grafiek laat zien hoeveel vergelijkingen een algoritme in het ergste geval nodig heeft (op de verticale as), voor n getallen (op de horizontale as). Er komt per stap één lijn bij. Ga met **Volgende** door de stappen.",
+    "slug": "groei-van-het-aantal-stappen",
+    "titel": "Groei van het aantal stappen",
+    "intro": "Een grafiek laat in één blik zien hoe snel het aantal stappen van een algoritme groeit als n groter wordt. Verticaal staat het aantal vergelijkingen dat een algoritme in het ergste geval nodig heeft, horizontaal n, het aantal getallen. Er komt per stap één lijn bij: binair zoeken, lineair zoeken en selection sort. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      { "term": "n", "uitleg": "Het aantal getallen waar een algoritme mee werkt." },
+      { "term": "Het ergste geval", "uitleg": "De situatie waarin een algoritme het meeste vergelijkingen nodig heeft." },
+      { "term": "Binair, lineair en selection", "uitleg": "Binair zoeken kijkt steeds in het midden van een gesorteerde rij. Lineair zoeken loopt de rij van voor naar achter na. Selection sort sorteert door steeds de kleinste van de rest naar voren te zetten." }
+    ],
+    "onderschriften": [
+      "Een lege grafiek. Horizontaal staat n, het aantal getallen (0 tot 1000). Verticaal staat het aantal vergelijkingen in het ergste geval (ook 0 tot 1000).",
+      "De eerste lijn is binair zoeken. Hij loopt bijna vlak langs de horizontale as: bij n = 1000 zijn het maar 10 vergelijkingen.",
+      "Lineair zoeken erbij: bij n getallen n vergelijkingen, dus een rechte schuine lijn. Bij n = 1000 zijn dat er 1000.",
+      "Selection sort erbij: n(n − 1)/2 vergelijkingen. Zijn lijn schiet omhoog en verlaat de grafiek al bij n = 46: bij n = 45 zijn het er 990, bij n = 46 al 1035.",
+      "Bij n = 1000: binair zoeken 10, lineair zoeken 1000, selection sort 499 500. Dat laatste is 500 keer zo hoog als de grafiek."
+    ],
     "opdrachten": [
       { "vraag": "Kijk naar de lijn van binair zoeken. Waarom lijkt hij bijna vlak, terwijl n tot 1000 loopt?", "antwoord": "Bij n = 1000 heeft binair zoeken hoogstens 10 vergelijkingen nodig. In deze grafiek is dat een hele lage lijn, vlak boven de horizontale as." },
       { "vraag": "Selection sort doet n(n − 1)/2 vergelijkingen. Wat gebeurt er met zijn lijn?", "antwoord": "De lijn schiet bij n = 46 door de bovenkant van de grafiek: bij n = 45 is het 990 en bij 46 al 1035, terwijl lineair zoeken dan pas 46 doet." },

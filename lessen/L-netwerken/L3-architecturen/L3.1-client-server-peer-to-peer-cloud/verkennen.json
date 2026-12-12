@@ -2,28 +2,76 @@
   {
     "component": "FotoNet",
     "dia": 5,
-    "slug": "foto-s-delen-ster-of-gelijk",
-    "titel": "Zes computers, vier foto's: wat valt uit?",
-    "intro": "Zes computers willen allemaal dezelfde vier foto's (A, B, C en D). Met de knoppen bovenaan kies je een indeling: alles op één computer, of elk een stuk met elke foto op twee computers. **Klik op een computer** om hem uit te zetten (en nog eens om hem weer aan te zetten). Onderaan zie je hoeveel computers foto's missen en hoeveel verzoeken de drukste computer krijgt.",
+    "slug": "client-server-en-peer-to-peer",
+    "titel": "Client-server en peer-to-peer",
+    "intro": "Computers in een netwerk kunnen hun gegevens op twee manieren verdelen: alles op één computer (een server) of verspreid over gelijkwaardige computers. Hier willen zes computers dezelfde vier foto's (A, B, C en D). Met de knoppen bovenaan kies je een indeling: alles op één computer, of een stuk per computer met elke foto op twee computers. **Klik op een computer** om hem uit te zetten, en nog eens om hem weer aan te zetten. Onderaan staat hoeveel computers foto's missen en hoeveel verzoeken de drukste computer krijgt.",
+    "begrippen": [
+      {
+        "term": "Client-server",
+        "uitleg": "Eén computer (de server) heeft alles en de andere computers (de clients) vragen hem om wat ze nodig hebben."
+      },
+      {
+        "term": "Peer-to-peer",
+        "uitleg": "Alle computers zijn gelijkwaardig: ze hebben elk een deel van de gegevens en vragen elkaar om de rest."
+      },
+      {
+        "term": "Verzoek",
+        "uitleg": "Een vraag van een computer aan een andere computer om een foto te sturen."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Kies 'Alles op één computer'. Hoeveel verzoeken krijgt de server, en hoeveel computers missen foto's?", "antwoord": "De server krijgt 20 verzoeken (5 computers die elk 4 foto's willen). Geen enkele computer mist foto's. Alles is bij elkaar." },
-      { "vraag": "Zet de server uit (klik erop). Wat gebeurt er?", "antwoord": "Alle 5 de overgebleven computers missen alle foto's. Eén computer die uitvalt, legt het hele netwerk plat." },
-      { "vraag": "Kies 'Elk een stuk, elke foto twee keer'. Hoeveel verzoeken krijgt de drukste computer nu?", "antwoord": "3. Het werk is verdeeld, in plaats van 20 op één computer." },
-      { "vraag": "Zet in deze indeling één willekeurige computer uit. Missen er dan computers foto's? Probeer het bij alle zes.", "antwoord": "Nee, bij elke computer die je uitzet blijft elke foto op een andere computer over." },
-      { "vraag": "Zet nu twee computers uit, zo dat een foto nergens meer staat. Welke twee kun je dan kiezen?", "antwoord": "Bijvoorbeeld computer 1 en 4 (foto A staat alleen op die twee), of computer 1 en 6 (foto D). Dan missen alle 4 de overgebleven computers die foto. Een foto die maar op twee computers staat, is weg als beide uitvallen." }
+      {
+        "vraag": "Kies 'Alles op één computer'. Hoeveel verzoeken krijgt de server, en hoeveel computers missen foto's?",
+        "antwoord": "De server krijgt 20 verzoeken (5 computers die elk 4 foto's willen). Geen enkele computer mist foto's. Alles is bij elkaar."
+      },
+      {
+        "vraag": "Zet de server uit (klik erop). Wat gebeurt er?",
+        "antwoord": "Alle 5 de overgebleven computers missen alle foto's. Eén computer die uitvalt, legt het hele netwerk plat."
+      },
+      {
+        "vraag": "Kies 'Elk een stuk, elke foto twee keer'. Hoeveel verzoeken krijgt de drukste computer nu?",
+        "antwoord": "3. Het werk is verdeeld, in plaats van 20 op één computer."
+      },
+      {
+        "vraag": "Zet in deze indeling één willekeurige computer uit. Missen er dan computers foto's? Probeer het bij alle zes.",
+        "antwoord": "Nee, bij elke computer die je uitzet blijft elke foto op een andere computer over. De drukste computer krijgt dan 4 of 5 verzoeken."
+      },
+      {
+        "vraag": "Zet nu twee computers uit, zo dat een foto nergens meer staat. Welke twee kun je dan kiezen?",
+        "antwoord": "Bijvoorbeeld computer 1 en 4 (foto A staat alleen op die twee), of computer 1 en 6 (foto D). Dan missen alle 4 de overgebleven computers die foto. Een foto die maar op twee computers staat, is weg als beide uitvallen."
+      }
     ],
     "kern": "Staat alles op één computer, dan is dat de zwakke plek. Verdeel je de foto's over meer computers, dan is het werk verdeeld en hangt het systeem niet meer aan één computer."
   },
   {
     "component": "CloudSchaal",
     "dia": 13,
-    "slug": "cloud-schaalt-mee",
-    "titel": "Eigen server of cloud bij een drukke kaartverkoop",
-    "intro": "Een eigen server is gekocht, een cloud-server huur je per uur. Elke server kan 500 bezoekers tegelijk aan. Klik op **Volgende** en kijk wat er bij de verkoop gebeurt. Onderaan staat voor hoeveel servers er wordt betaald.",
+    "slug": "eigen-server-of-cloud",
+    "titel": "Eigen server of cloud",
+    "intro": "Een website of kaartverkoop moet soms veel meer bezoekers aankunnen dan op een gewone dag. Een **eigen server** koop je en heb je altijd. In de **cloud** huur je servers per uur, en je kunt er snel bij zetten of ze teruggeven. Elke server kan 500 bezoekers tegelijk aan. Klik op **Volgende** en kijk wat er bij een drukke kaartverkoop gebeurt. Onderaan staat voor hoeveel servers er wordt betaald.",
+    "begrippen": [
+      {
+        "term": "Server",
+        "uitleg": "Een computer die op vragen wacht en antwoordt, bijvoorbeeld door foto's of een website te geven."
+      },
+      {
+        "term": "Cloud",
+        "uitleg": "Servers van een groot bedrijf die je per uur kunt huren, zodat je niet zelf computers hoeft te kopen en te beheren."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "De kaartverkoop opent: 2400 bezoekers. Hoeveel keer te druk is één server (500 bezoekers)?", "antwoord": "Bijna 5 keer te druk (2400 : 500 = 4,8). Allebei de servers vallen om." },
-      { "vraag": "De cloud zet er servers bij. Hoeveel servers heeft de cloud dan, en lukt het nu?", "antwoord": "5 servers (5 × 500 = 2500 bezoekers), dus ja. De eigen server blijft één server en valt nog steeds om." },
-      { "vraag": "De drukte is voorbij. Waarom is de cloud dan goedkoper dan 5 eigen servers kopen?", "antwoord": "De cloud geeft 4 servers terug en je betaalt alleen voor de uren dat je ze nodig had. Eigen servers heb je gekocht, ook als ze de rest van het jaar stilstaan." }
+      {
+        "vraag": "De kaartverkoop opent: 2400 bezoekers. Hoeveel keer te druk is één server (500 bezoekers)?",
+        "antwoord": "Bijna 5 keer te druk (2400 : 500 = 4,8). Allebei de servers vallen om."
+      },
+      {
+        "vraag": "De cloud zet er servers bij. Hoeveel servers heeft de cloud dan, en lukt het nu?",
+        "antwoord": "5 servers (5 × 500 = 2500 bezoekers), dus ja. De eigen server blijft één server en valt nog steeds om."
+      },
+      {
+        "vraag": "De drukte is voorbij. Waarom is de cloud dan goedkoper dan 5 eigen servers kopen?",
+        "antwoord": "De cloud geeft 4 servers terug en je betaalt alleen voor de uren dat je ze nodig had. Eigen servers heb je gekocht, ook als ze de rest van het jaar stilstaan."
+      }
     ],
     "kern": "Een cloud schaalt mee met de drukte: je huurt servers erbij als het druk is en geeft ze terug als het rustig is."
   }

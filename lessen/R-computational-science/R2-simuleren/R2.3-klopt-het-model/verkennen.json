@@ -2,9 +2,25 @@
   {
     "component": "Afkoeling",
     "dia": 4,
-    "slug": "afwijking-per-meting",
-    "titel": "Hoe ver zit het model ernaast?",
-    "intro": "De punten zijn metingen van een kop thee (verzonnen). Er zijn twee modellen, A (donker) en B (geel). Met **Volgende** zie je bij elke meting hoe ver het model ernaast zit (model min meting). Aan het eind staat één getal per model.",
+    "slug": "gemiddelde-afwijking",
+    "titel": "Gemiddelde afwijking",
+    "intro": "Een model is een regel waarmee je iets uitrekent, hier de afkoeling van een kop thee van 90 graden in een kamer van 20 graden. Of een model klopt, kun je meten: je vergelijkt het met echte metingen. De punten zijn metingen, de lijnen zijn twee modellen met een verschillende factor: A (donker) en B (geel). Klik op **Volgende**. Bij elke meting zie je dan hoe ver het model ernaast zit, en aan het eind staat één getal per model.",
+    "begrippen": [
+      {
+        "term": "Factor",
+        "uitleg": "Het deel van het verschil met de kamer dat het model elke minuut laat verdwijnen. Bij factor 0,02 verdwijnt elke minuut 2% van dat verschil."
+      },
+      {
+        "term": "Afwijking",
+        "uitleg": "Het verschil tussen wat het model uitrekent en wat er gemeten is: model min meting. Is het model te warm, dan is de afwijking positief."
+      }
+    ],
+    "onderschriften": [
+      "De punten zijn de metingen van de thee, elke 5 minuten. De gestippelde lijn is de kamer van 20 graden. Model A (donker) en model B (geel) koelen allebei anders af.",
+      "Bij model A staat bij elke meting hoeveel graden het model ernaast zit. Steeds een plus tussen +3,3 en +8,0: model A is te warm en koelt te langzaam af.",
+      "Nu hetzelfde voor model B. Steeds een min tussen −1,4 en −7,4: model B is te koud en koelt te snel af.",
+      "Je wilt één getal per model. Tel de afwijkingen op zonder plus of min en deel door het aantal metingen. Dat geeft de gemiddelde afwijking: A 6,1 graden en B 5,1 graden. B past dus iets beter."
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar de afwijkingen van model A. Zijn ze positief of negatief, en wat betekent dat?",
@@ -24,9 +40,27 @@
   {
     "component": "Afkoeling",
     "dia": 11,
-    "slug": "welke-factor-past-het-best",
-    "titel": "Welke factor past het best?",
-    "intro": "Je probeert steeds een andere factor voor het afkoelen. Onder de grafiek staat de gemiddelde afwijking. Met **Volgende** probeer je de volgende factor.",
+    "slug": "de-beste-factor-zoeken",
+    "titel": "De beste factor zoeken",
+    "intro": "Een model van afkoeling heeft een factor. Welke factor het best past, vind je door te proberen en te kijken welke de kleinste **gemiddelde afwijking** geeft: hoeveel graden het model gemiddeld naast de metingen zit. De punten zijn metingen van een kop thee van 90 graden in een kamer van 20 graden. Klik op **Volgende** om steeds een andere factor te proberen. Onder de grafiek staat de gemiddelde afwijking.",
+    "begrippen": [
+      {
+        "term": "Factor",
+        "uitleg": "Het deel van het verschil met de kamer dat het model elke minuut laat verdwijnen. Bij factor 0,02 verdwijnt elke minuut 2% van dat verschil."
+      },
+      {
+        "term": "Afstellen",
+        "uitleg": "De factor van een model zo kiezen dat het model zo goed mogelijk bij de metingen past, dus met de kleinste gemiddelde afwijking."
+      }
+    ],
+    "onderschriften": [
+      "Alleen de metingen: 13 punten, elke 5 minuten. Nog geen model.",
+      "Factor 0,020: de lijn ligt boven de punten, het model is te warm. De gemiddelde afwijking is 6,1 graden.",
+      "Factor 0,025: de lijn ligt veel dichter bij de punten. De gemiddelde afwijking daalt naar 1,7 graden.",
+      "Factor 0,030: de afwijking is weer iets groter, 2,0 graden. Het model koelt nu al te snel af.",
+      "Factor 0,035: de lijn ligt onder de punten. De gemiddelde afwijking is 5,1 graden.",
+      "Factor 0,027 (geel): de lijn loopt bijna door alle punten. De gemiddelde afwijking is 0,6 graden, de kleinste van alle proeven."
+    ],
     "opdrachten": [
       {
         "vraag": "Welke gemiddelde afwijking hoort bij de factor 0,02, 0,025, 0,03 en 0,035?",
@@ -47,8 +81,23 @@
     "component": "Afkoeling",
     "dia": 13,
     "slug": "afstellen-en-toetsen",
-    "titel": "Afstellen op de eerste metingen, toetsen op de rest",
-    "intro": "Je stelt het model af op de eerste metingen (donker) en toetst het daarna op de rest (de lichte punten worden donker). Met **Volgende** zie je beide stappen.",
+    "titel": "Afstellen en toetsen",
+    "intro": "Een model past altijd goed op de metingen waarmee je het hebt afgesteld. Of het echt klopt, zie je pas bij metingen die je niet hebt gebruikt. Daarom splits je de metingen: je stelt de factor af op de eerste metingen en toetst hem op de rest. Het gaat om een kop thee van 90 graden in een kamer van 20 graden. Klik op **Volgende**. Donkere punten tellen mee, lichte punten niet.",
+    "begrippen": [
+      {
+        "term": "Afstellen",
+        "uitleg": "De factor van een model zo kiezen dat het zo goed mogelijk bij de metingen past."
+      },
+      {
+        "term": "Toetsen",
+        "uitleg": "Kijken hoe goed het model past bij metingen die je niet hebt gebruikt om het af te stellen."
+      }
+    ],
+    "onderschriften": [
+      "De zeven metingen tot en met minuut 30 (donker) gebruik je om af te stellen. De rest (licht) bewaar je om te toetsen.",
+      "Afgesteld op de zeven donkere punten: factor 0,028. De gemiddelde afwijking daarvan is 0,5 graden. Dat is geen verrassing: de factor is hierop gekozen.",
+      "Nu tellen alleen de zes metingen die het model nog niet kende (donker, vanaf minuut 35). De gemiddelde afwijking is 1,3 graden: iets groter, maar nog klein. Dit getal kun je vertrouwen."
+    ],
     "opdrachten": [
       {
         "vraag": "Hoe goed past factor 0,028 op de metingen waarop je hem hebt afgesteld?",
@@ -68,9 +117,20 @@
   {
     "component": "Afkoeling",
     "dia": 15,
-    "slug": "dezelfde-factor-een-ander-glas",
-    "titel": "Dezelfde factor, een ander glas",
-    "intro": "Nu koelt de thee af in een glas (nieuwe verzonnen metingen). Met **Volgende** zie je wat dezelfde factor als bij de mok doet, en daarna een tweede factor.",
+    "slug": "een-factor-voor-een-ander-glas",
+    "titel": "Een factor voor een ander glas",
+    "intro": "Een factor die je voor één situatie hebt afgesteld, hoeft niet voor een andere situatie te kloppen. Hier koelt thee af in een glas van 90 graden in een kamer van 20 graden. De punten zijn de metingen. Klik op **Volgende**: eerst zie je de factor 0,028 die bij een mok paste (een ander voorwerp dan dit glas), daarna een tweede factor.",
+    "begrippen": [
+      {
+        "term": "Factor",
+        "uitleg": "Het deel van het verschil met de kamer dat het model elke minuut laat verdwijnen. Bij factor 0,02 verdwijnt elke minuut 2% van dat verschil."
+      }
+    ],
+    "onderschriften": [
+      "Metingen van de thee in een glas, elke 5 minuten. Het glas koelt sneller af dan een mok.",
+      "Factor 0,028, afgesteld op een mok: de lijn ligt steeds boven de punten. De gemiddelde afwijking is 6,9 graden. Dat past dus niet.",
+      "Een tweede factor, 0,039 (geel), gaat wel door de punten. De gemiddelde afwijking is 0,3 graden. Voor een glas heb je dus een andere factor nodig."
+    ],
     "opdrachten": [
       {
         "vraag": "Voorspel: past factor 0,028 ook bij het glas? Klik daarna.",
@@ -89,9 +149,19 @@
   },
   {
     "component": "CodeSpoor",
-    "slug": "zo-rekent-de-computer-de-afwijking",
-    "titel": "Hoe rekent de computer de gemiddelde afwijking uit?",
-    "intro": "Vier metingen en wat het model zegt (afgerond). Het programma loopt er met een lus langs en telt de afwijkingen op. Ga met **Volgende** stap voor stap door het programma.",
+    "slug": "afwijking-uitrekenen-in-python",
+    "titel": "Afwijking uitrekenen in Python",
+    "intro": "Een computer rekent de gemiddelde afwijking van een model uit met een lus: per meting het verschil, dat zonder min bij een totaal optellen, en tot slot delen door het aantal metingen. Hier zijn vier metingen (op minuut 10, 20, 30 en 40) en wat het model daarvoor uitrekent, afgerond op hele graden. Klik op **Volgende**: de computer voert één regel uit, en een zin vertelt wat er gebeurt.",
+    "begrippen": [
+      {
+        "term": "Lijst en index",
+        "uitleg": "Een lijst is een rij getallen, zoals `[72, 58, 48, 41]`. De index is het nummer van een plek in de lijst. Python begint bij 0, dus `model[0]` is 72."
+      },
+      {
+        "term": "`abs`",
+        "uitleg": "Maakt een getal positief: `abs(-2)` is 2. Zo vallen plussen en mins bij het optellen niet tegen elkaar weg."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk bij elke ronde naar `verschil` en `totaal`. Wat doet `abs` met het verschil?",

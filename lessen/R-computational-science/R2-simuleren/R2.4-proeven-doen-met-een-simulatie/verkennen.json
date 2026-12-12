@@ -1,9 +1,25 @@
 [
   {
     "component": "Herhaal",
-    "slug": "hoeveel-runs-zijn-genoeg",
-    "titel": "Hoeveel runs zijn genoeg?",
-    "intro": "Elke stip is een proef met 40 gevaccineerden: het gemiddelde aantal mensen dat ziek is geweest. Elke rij is zes keer dezelfde proef, met een andere seed. Met **Volgende** bestaat elke proef uit meer runs.",
+    "slug": "aantal-runs-per-proef",
+    "titel": "Aantal runs per proef",
+    "intro": "Een model met toeval geeft bij elke run een andere uitkomst. Daarom herhaal je het vaak en neem je het gemiddelde. Maar hoe vaak is vaak genoeg? Het model is een epidemie onder 100 mensen, van wie er 40 gevaccineerd zijn. Een **proef** is een aantal runs, met als uitkomst het gemiddeld aantal mensen dat ziek is geweest. Elke stip is één proef, en elke rij is dezelfde proef zes keer, met een andere seed. Klik op **Volgende**: elke proef bestaat dan uit meer runs.",
+    "begrippen": [
+      {
+        "term": "Run",
+        "uitleg": "Eén keer het hele epidemiemodel afdraaien, van de eerste besmette tot de epidemie voorbij is. Door het toeval is elke run anders."
+      },
+      {
+        "term": "Seed",
+        "uitleg": "Het beginnetje van de willekeurige getallen van de computer. Met een andere seed krijg je een andere reeks toeval, met dezelfde seed precies dezelfde."
+      }
+    ],
+    "onderschriften": [
+      "Nog geen proeven. Voorspel: als je dezelfde proef zes keer doet, hoe ver liggen de uitkomsten dan uit elkaar?",
+      "Proeven van 5 runs. De zes uitkomsten liggen ver uit elkaar, van 1,2 tot 28,0 mensen ziek. Met 5 runs weet je het gemiddelde niet.",
+      "Proeven van 100 runs. De uitkomsten liggen veel dichter bij elkaar: van 15,0 tot 21,7.",
+      "Proeven van 500 runs. Nu liggen de uitkomsten van 20,0 tot 20,6. Het gemiddelde is stabiel."
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar de proeven met 5 runs. Hoe ver liggen de zes uitkomsten uit elkaar?",
@@ -22,21 +38,35 @@
   },
   {
     "component": "Proefreeks",
-    "slug": "honderd-runs-een-gemiddelde-vertelt-de-helft",
-    "titel": "Honderd runs: wat zegt het gemiddelde?",
-    "intro": "Honderd runs met dezelfde instellingen. Je ziet hoeveel runs eindigen met hoeveel mensen die ziek zijn geweest, per tiental. Met **Volgende** komt het gemiddelde erbij.",
+    "slug": "gemiddelde-en-verdeling",
+    "titel": "Gemiddelde en verdeling",
+    "intro": "Het gemiddelde van veel runs is handig, maar het vertelt niet alles. Hier zijn 100 runs van hetzelfde epidemiemodel (100 mensen, niemand gevaccineerd). Elke balk telt hoeveel runs eindigden met een bepaald aantal mensen dat ziek is geweest, per tiental. Zo zie je de **verdeling** van de uitkomsten. Klik op **Volgende**: dan komt het gemiddelde erbij.",
+    "begrippen": [
+      {
+        "term": "Run",
+        "uitleg": "Eén keer het hele epidemiemodel afdraaien, van de eerste besmette tot de epidemie voorbij is. Door het toeval is elke run anders."
+      },
+      {
+        "term": "Verdeling",
+        "uitleg": "Hoe vaak elke uitkomst voorkomt. Je ziet het aan de hoogte van de balken."
+      }
+    ],
+    "onderschriften": [
+      "Honderd runs. Bij 19 runs werden minder dan 10 mensen ziek: de epidemie kwam niet op gang. Bij 71 runs werden 90 tot 100 mensen ziek en bij 10 runs 80 tot 89. Daartussen is geen enkele run.",
+      "Het gemiddelde is 76,3 mensen ziek geweest. Het ligt in een leeg stuk van de grafiek: geen enkele run zit in de buurt."
+    ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de verdeling. Hoe vaak komt het voor dat bijna niemand ziek is geweest, en hoe vaak bijna iedereen?",
-        "antwoord": "19 van de 100 runs: bijna niemand (minder dan 10). 71 runs: 90 tot 100 mensen. Daartussen komt het bijna niet voor."
+        "vraag": "Kijk naar de verdeling. Hoe vaak werd bijna niemand ziek, en hoe vaak bijna iedereen?",
+        "antwoord": "In 19 van de 100 runs werden minder dan 10 mensen ziek. In 71 runs werden 90 tot 100 mensen ziek, en in 10 runs 80 tot 89. Van 10 tot 79 komt geen enkele run voor."
       },
       {
-        "vraag": "Klik op **Volgende**. Welk gemiddelde zie je, en komt een run in de buurt van dat getal?",
-        "antwoord": "76,3. Maar bijna geen enkele run zit in de buurt daarvan: de meeste runs zijn ver erboven of ver eronder."
+        "vraag": "Voorspel eerst waar het gemiddelde komt te liggen, en klik dan op **Volgende**. Komt een run in de buurt van dat getal?",
+        "antwoord": "Het gemiddelde is 76,3. Geen enkele run zit in de buurt: de kolom 70 tot 79 is leeg. De meeste runs zijn ver erboven, een paar ver eronder."
       },
       {
-        "vraag": "Waarom is alleen het gemiddelde niet genoeg?",
-        "antwoord": "Het gemiddelde beschrijft geen enkele run. De verdeling laat zien dat er twee uitkomsten zijn: meestal een grote epidemie, soms bijna niets."
+        "vraag": "Waarom is het gemiddelde alleen niet genoeg om de epidemie te beschrijven?",
+        "antwoord": "Het gemiddelde beschrijft geen enkele run. De verdeling laat zien dat er twee soorten uitkomsten zijn: meestal een grote epidemie en soms bijna niets."
       }
     ],
     "kern": "Het gemiddelde vertelt maar de helft. Kijk ook naar de verdeling van alle runs."

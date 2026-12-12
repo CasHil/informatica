@@ -1,41 +1,81 @@
 [
   {
     "component": "Kruising",
-    "slug": "wanneer-wint-het-grote-getal-niet",
-    "titel": "Wanneer wint de langzaamste groei?",
-    "intro": "Algoritme X doet 1000 · n stappen. Algoritme Y doet n² stappen. Voor kleine n lijkt X dus veel trager. Klik op **Volgende** voor een grotere n en kijk wie het minst stappen nodig heeft.",
+    "slug": "lineair-tegen-kwadratisch",
+    "titel": "Lineair tegen kwadratisch",
+    "begrippen": [
+      { "term": "n", "uitleg": "De omvang van de invoer, bijvoorbeeld hoeveel getallen een algoritme moet verwerken." },
+      { "term": "Lineair en kwadratisch", "uitleg": "Bij lineaire groei is het aantal stappen een vast getal keer n. Bij kwadratische groei is het n keer n, dus n²." }
+    ],
+    "intro": "Je kunt algoritmen vergelijken door hun aantal stappen te tellen. Algoritme X doet 1000 · n stappen: een flinke vaste factor, maar het groeit rustig. Algoritme Y doet n² stappen. Voor kleine n lijkt X dus veel trager. Klik op **Volgende** voor een grotere n en kijk wie het minste stappen nodig heeft: dat staat in de laatste kolom.",
+    "stappen": 5,
+    "onderschriften": [
+      "Een lege tabel. Straks zie je per n het aantal stappen van X (1000 · n) en van Y (n²).",
+      "n = 10. X doet 10 000 stappen, Y maar 100. Y heeft het minst nodig.",
+      "n = 100. X doet 100 000 stappen, Y 10 000. Y wint nog steeds, maar het verschil is kleiner geworden.",
+      "n = 1000. Allebei doen ze 1 000 000 stappen: even veel. Hier kruisen ze elkaar.",
+      "n = 10 000. X doet 10 miljoen stappen, Y 100 miljoen. Nu wint X.",
+      "n = 1 000 000. X doet 1 miljard stappen, Y 1000 miljard. X is veel sneller en blijft dat ook bij nog grotere n."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel eerst: bij n = 10, wie heeft minder stappen nodig, X of Y? Klik daarna.", "antwoord": "Y. X heeft 10 000 stappen nodig, Y maar 100." },
       { "vraag": "Klik door tot n = 1000. Wat zie je?", "antwoord": "Beide doen 1 000 000 stappen: even veel. Hier kruisen ze elkaar." },
       { "vraag": "Klik naar n = 10 000 en n = 1 000 000. Wie wint nu, en hoeveel stappen zijn het?", "antwoord": "X. Bij n = 10 000: 10 miljoen tegen 100 miljoen. Bij n = 1 000 000: 1 miljard tegen 1000 miljard." },
-      { "vraag": "X heeft een grote vaste factor, 1000, maar toch wint X bij grote n. Waarom?", "antwoord": "n² groeit sneller dan n. Wat je met de factor 1000 voorop lijkt te verliezen, haalt n² vroeg of laat in. Bij grote n telt dus de groeiklasse, niet de factor." }
+      { "vraag": "X heeft een grote vaste factor, 1000, maar toch wint X bij grote n. Waarom?", "antwoord": "n² groeit sneller dan n. Wat je met de factor 1000 voorop lijkt te verliezen, haalt n² vroeg of laat in. Bij grote n telt dus de groeiklasse, niet de vaste factor." }
     ],
-    "kern": "Voor kleine n kan een algoritme met een grote vaste factor verliezen. Voor grote n wint altijd het algoritme dat in een lagere groeiklasse zit."
+    "kern": "Voor kleine n kan een algoritme met een grote vaste factor verliezen. Voor grote n wint altijd het algoritme dat langzamer groeit."
   },
   {
     "component": "Ladder",
-    "slug": "de-groeiladder",
-    "titel": "De groeiladder",
-    "intro": "Zes groeiklassen naast elkaar. De lengte van een balk is het aantal cijfers van het aantal stappen. Een streepje verder is dus tien keer zoveel stappen. Klik op **Volgende** om n groter te maken.",
+    "slug": "groeiklassen-vergelijken",
+    "titel": "Groeiklassen vergelijken",
+    "begrippen": [
+      { "term": "Groeiklasse", "uitleg": "De soort groei van het aantal stappen als n groter wordt, bijvoorbeeld n, n² of 2ⁿ." },
+      { "term": "log₂ n", "uitleg": "Hoe vaak je n door 2 kunt delen voordat je bij 1 uitkomt. Voor n = 1000 is dat ongeveer 10. Dit groeit dus heel langzaam." },
+      { "term": "n · log₂ n", "uitleg": "n keer log₂ n. Dit is iets meer dan n, en veel minder dan n²." }
+    ],
+    "intro": "Het aantal stappen van een algoritme groeit op een bepaalde manier met **n**, de omvang van de invoer. Hier staan zes groeiklassen onder elkaar, van langzaam naar snel. De balk laat zien hoeveel cijfers het aantal stappen heeft: een cijfer meer betekent 10 keer zoveel stappen. Klik op **Volgende** om n groter te maken.",
+    "stappen": 2,
+    "onderschriften": [
+      "n = 10. log₂ n is 3 stappen, n is 10, n · log₂ n is 33, n² is 100, n³ is 1000 en 2ⁿ is 1024. De balken van n³ en 2ⁿ zijn bijna even lang.",
+      "n = 100. n² is 10 000 stappen en n³ is 1 miljoen. 2ⁿ is ongeveer 1,3 · 10³⁰: de balk past niet meer op het scherm en heeft een pijl.",
+      "n = 1000. n³ is 10⁹ stappen, een getal van 10 cijfers. 2ⁿ heeft 302 cijfers: de balk loopt weer buiten beeld."
+    ],
     "opdrachten": [
-      { "vraag": "Kijk bij n = 10. Welke groeiklasse heeft het meeste stappen? En wat is het verschil met n³?", "antwoord": "2ⁿ, met 1024 stappen. n³ heeft er 1000. Bij n = 10 liggen ze nog dicht bij elkaar." },
+      { "vraag": "Kijk bij n = 10. Welke groeiklasse heeft de meeste stappen? En wat is het verschil met n³?", "antwoord": "2ⁿ, met 1024 stappen. n³ heeft er 1000. Bij n = 10 liggen ze nog dicht bij elkaar." },
       { "vraag": "Klik naar n = 100. Hoeveel stappen hebben n² en n³? En 2ⁿ?", "antwoord": "n² heeft 10 000 stappen en n³ heeft er 1 miljoen. 2ⁿ heeft ongeveer 1,3 · 10³⁰: de balk loopt buiten beeld." },
       { "vraag": "Ga naar n = 1000. Hoe lang is het getal van 2ⁿ? Vergelijk dat met n³.", "antwoord": "2ⁿ is een getal van 302 cijfers. n³ is 10⁹, een getal van 10 cijfers." },
-      { "vraag": "Zet de klassen van langzaam naar snel groeiend op volgorde. Welke twee liggen het dichtst bij elkaar?", "antwoord": "log₂ n, n, n · log₂ n, n², n³, 2ⁿ. Bij n = 1000 liggen n en n · log₂ n dicht bij elkaar (1000 en 9966 stappen): n · log₂ n is maar iets steiler dan n." }
+      { "vraag": "Zet de klassen van langzaam naar snel groeiend op volgorde. Hoeveel streepjes verschillen n en n · log₂ n bij n = 1000?", "antwoord": "log₂ n, n, n · log₂ n, n², n³, 2ⁿ. Bij n = 1000 zijn het 1000 en 9966 stappen: ongeveer één streepje verschil (10 keer zoveel). n · log₂ n is dus maar iets steiler dan n." }
     ],
-    "kern": "De klassen staan op een ladder: log n, n, n log n, n², n³ en dan pas 2ⁿ. Elke trede is veel erger dan de vorige, en 2ⁿ klimt op een heel andere manier."
+    "kern": "De groeiklassen staan op volgorde: log n, n, n log n, n², n³ en dan pas 2ⁿ. Elke klasse is veel erger dan de vorige, en 2ⁿ groeit op een heel andere manier dan de rest."
   },
   {
     "component": "ProefN",
-    "slug": "hoeveel-getallen-in-een-seconde",
-    "titel": "Hoeveel getallen sorteer je in een seconde?",
-    "intro": "Een computer doet 10⁹ stappen per seconde. Selection sort (A) en merge sort (B) sorteren een rij van n getallen. De gele lijn is 1 seconde. Klik op **Volgende** om een nieuwe proef te doen en kijk of de balk de lijn haalt.",
+    "slug": "sorteren-in-een-seconde",
+    "titel": "Sorteren in een seconde",
+    "begrippen": [
+      { "term": "Sorteren", "uitleg": "Getallen op volgorde zetten, van klein naar groot." },
+      { "term": "Selection sort", "uitleg": "Een sorteermethode die steeds het kleinste getal opzoekt en vooraan zet. Voor n getallen kost dat ongeveer n²/2 vergelijkingen." },
+      { "term": "Merge sort", "uitleg": "Een sorteermethode die de rij steeds in tweeën deelt en de stukken op volgorde weer samenvoegt. Voor n getallen kost dat ongeveer n · log₂ n vergelijkingen." }
+    ],
+    "intro": "Een computer doet 10⁹ stappen per seconde, ruim genoeg voor kleine klussen. Maar hoeveel getallen kun je sorteren in één seconde? Dat hangt af van de sorteermethode. A is selection sort (ongeveer n²/2 stappen), B is merge sort (ongeveer n · log₂ n stappen). De balk is het aantal stappen, de gele lijn is 1 seconde. Klik op **Volgende** voor een nieuwe proef en kijk of de balk de lijn haalt.",
+    "stappen": 7,
+    "onderschriften": [
+      "Twee sorteermethoden, nog geen proeven. De gele lijn is 1 seconde: 10⁹ stappen. Elk streepje op de as is 10 keer zoveel.",
+      "A, selection sort, met 10 000 getallen: 49 995 000 stappen, ongeveer 50 miljoen. Dat past ruim in een seconde.",
+      "A met 100 000 getallen: bijna 5 miljard stappen. Dat is meer dan 10⁹, dus het past niet in één seconde.",
+      "A met 44 000 getallen: 967 978 000 stappen. Net onder de lijn, dus het past nog. Dit is ongeveer de grens van selection sort.",
+      "B, merge sort, met 1 miljoen getallen: ongeveer 20 miljoen stappen. Dat past ruim.",
+      "B met 10 miljoen getallen: ongeveer 233 miljoen stappen. Past nog steeds.",
+      "B met 100 miljoen getallen: ongeveer 2,7 miljard stappen. Dat past niet.",
+      "B met 30 miljoen getallen: ongeveer 745 miljoen stappen. Past net. Dat is ongeveer de grens van merge sort."
+    ],
     "opdrachten": [
       { "vraag": "Voorspel eerst: selection sort bij n = 100 000. Past dat in één seconde? Klik tot die proef verschijnt.", "antwoord": "Nee. Het zijn bijna 5 miljard stappen (4 999 950 000), meer dan de 10⁹ van één seconde. Bij n = 10 000 waren het er maar ongeveer 50 miljoen." },
       { "vraag": "Selection sort past bij n = 10 000 maar niet bij 100 000. Past n = 44 000 wel?", "antwoord": "Ja, net: 967 978 000 stappen. Dat is dus ongeveer de grens van selection sort in één seconde." },
-      { "vraag": "Merge sort doet maar ongeveer n · log₂ n stappen. Past n = 10 miljoen? En n = 100 miljoen?", "antwoord": "10 miljoen past: ongeveer 232 miljoen stappen. 100 miljoen past niet: ongeveer 2,7 miljard stappen. Merge sort haalt dus ongeveer 30 miljoen getallen (745 miljoen stappen)." },
+      { "vraag": "Merge sort doet ongeveer n · log₂ n stappen. Past n = 10 miljoen? En n = 100 miljoen?", "antwoord": "10 miljoen past: ongeveer 233 miljoen stappen. 100 miljoen past niet: ongeveer 2,7 miljard stappen. Merge sort haalt ongeveer 30 miljoen getallen (745 miljoen stappen)." },
       { "vraag": "Hoeveel keer zoveel getallen sorteert merge sort dan selection sort in dezelfde seconde?", "antwoord": "Ongeveer 700 keer zoveel: ongeveer 30 miljoen tegenover ongeveer 44 000." }
     ],
-    "kern": "Een lagere groeiklasse laat je veel grotere invoer aan in dezelfde tijd. In één seconde sorteert merge sort ongeveer 700 keer zoveel getallen als selection sort."
+    "kern": "Een algoritme dat langzamer groeit, kan in dezelfde tijd veel meer invoer aan. In één seconde sorteert merge sort ongeveer 700 keer zoveel getallen als selection sort."
   }
 ]

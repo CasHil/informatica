@@ -67,7 +67,7 @@ onBeforeUnmount(() => { if (id) clearTimeout(id) })
     </form>
     <div class="vf-docent">
       <button class="les-knop is-stil" @click.stop="opnieuw">Opnieuw beginnen</button>
-      <button class="les-knop is-stil" @click.stop="tip = !tip">Docent: de verborgen regel</button>
+      <button class="les-knop is-stil" @click.stop="tip = !tip">Toon de verborgen regel</button>
       <p v-if="tip" class="les-bijschrift">Naam ingevuld en datum als dd/mm/jjjj, bijvoorbeeld 03/05/2010.</p>
     </div>
   </div>

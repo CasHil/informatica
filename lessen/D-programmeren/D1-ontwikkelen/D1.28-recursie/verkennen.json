@@ -2,32 +2,98 @@
   {
     "component": "Trap",
     "dia": 5,
-    "slug": "trap-van-blokjes",
-    "titel": "Een trap is een kolom plus een kleinere trap",
-    "intro": "Links staat een trap van blokjes, rechts per hoogte één regel. Met **Volgende** maak je steeds de hoogste kolom los: geel is een vraag die wacht. Daarna komen de antwoorden terug. Je kunt de hoogte van de trap zelf kiezen onder 'Probeer zelf'.",
+    "slug": "recursie-met-een-trap-van-blokjes",
+    "titel": "Recursie met een trap van blokjes",
+    "intro": "Een trap van blokjes bestaat uit een kolom, plus een kleinere trap ernaast. Zo'n probleem dat een kleinere versie van zichzelf bevat, los je op met recursie: je vraagt steeds de kleinere versie, tot je bij een geval komt dat je zo weet. Links zie je de trap, rechts per hoogte één regel. Geel is een vraag die wacht op antwoord. Klik op **Volgende** en bedenk eerst hoeveel blokjes de trap heeft.",
+    "begrippen": [
+      {
+        "term": "Recursie",
+        "uitleg": "Een probleem oplossen door het terug te brengen tot een kleinere versie van zichzelf. In code: een functie die zichzelf aanroept."
+      },
+      {
+        "term": "Het makkelijke geval",
+        "uitleg": "De kleinste versie waarvan je het antwoord zo weet. Hier: een trap van hoogte 1 is één blokje."
+      }
+    ],
+    "onderschriften": [
+      "Een trap van hoogte 5: kolommen van 1 tot en met 5 blokjes. Hoeveel blokjes zijn het samen? De vraag is `blokjes(5) = ?`.",
+      "De hoogste kolom van 5 blokjes gaat los. Wat overblijft is een trap van hoogte 4, dus `blokjes(5) = 5 + blokjes(4)`. Dat antwoord weet je nog niet: de vraag wacht.",
+      "Van die trap gaat weer de hoogste kolom los, van 4 blokjes: `blokjes(4) = 4 + blokjes(3)`. Ook deze vraag wacht.",
+      "Nog een kolom los, van 3 blokjes: `blokjes(3) = 3 + blokjes(2)`. Weer wachten.",
+      "Nog een kolom los, van 2 blokjes: `blokjes(2) = 2 + blokjes(1)`. Weer wachten.",
+      "Wat overblijft is een trap van hoogte 1: één blokje. Dat weet je zo, `blokjes(1) = 1`. Dit is het eerste antwoord dat klaar is.",
+      "Nu kan de vraag van hoogte 2 antwoord geven: `blokjes(2) = 2 + 1 = 3`.",
+      "Dan hoogte 3: `blokjes(3) = 3 + 3 = 6`.",
+      "Dan hoogte 4: `blokjes(4) = 4 + 6 = 10`.",
+      "Als laatste hoogte 5: `blokjes(5) = 5 + 10 = 15`. De hele trap heeft 15 blokjes."
+    ],
     "stappenMax": 15,
     "instellingen": {
-      "hoogte": { "label": "Hoogte van de trap", "uitleg": "Kies een getal van 2 tot en met 8.", "min": 2, "max": 8, "stap": 1 }
+      "hoogte": {
+        "label": "Hoogte van de trap",
+        "uitleg": "Kies een getal van 2 tot en met 8.",
+        "min": 2,
+        "max": 8,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel blokjes heeft een trap van hoogte 5? Ga dan naar de laatste stap.", "antwoord": "15, want 5 + 10: de kolom van 5 plus de trap van hoogte 4." },
-      { "vraag": "In welke volgorde komen de antwoorden terug? Welk antwoord is het eerst klaar?", "antwoord": "Van onder naar boven: eerst hoogte 1 (1 blokje), dan hoogte 2 (3), hoogte 3 (6), hoogte 4 (10) en als laatste hoogte 5 (15). Elke vraag wacht tot de kleinere trap antwoord heeft." },
-      { "vraag": "Kies hoogte 8. Hoeveel blokjes heeft die trap, en hoeveel stappen zijn er nodig?", "antwoord": "36 blokjes, en 15 stappen: 2 × 8 - 1. Eerst 7 keer een kolom losmaken, dan hoogte 1, dan 7 antwoorden terug." },
-      { "vraag": "Welke trap weet je zonder iets uit te rekenen, en waarom is dat zo belangrijk?", "antwoord": "Hoogte 1: één blokje. Zonder zo'n makkelijk geval blijft elke vraag doorgegeven worden aan een kleinere trap, en komt er nooit een antwoord." }
+      {
+        "vraag": "Voorspel eerst: hoeveel blokjes heeft een trap van hoogte 5? Ga dan naar de laatste stap.",
+        "antwoord": "15, want 5 + 10: de kolom van 5 plus de trap van hoogte 4."
+      },
+      {
+        "vraag": "In welke volgorde komen de antwoorden terug? Welk antwoord is het eerst klaar?",
+        "antwoord": "Van onder naar boven: eerst hoogte 1 (1 blokje), dan hoogte 2 (3), hoogte 3 (6), hoogte 4 (10) en als laatste hoogte 5 (15). Elke vraag wacht tot de kleinere trap antwoord heeft."
+      },
+      {
+        "vraag": "Kies hoogte 8. Hoeveel blokjes heeft die trap, en hoeveel stappen zijn er nodig?",
+        "antwoord": "36 blokjes, en 15 stappen: 2 × 8 - 1. Eerst 7 keer een kolom losmaken, dan hoogte 1, dan 7 antwoorden terug."
+      },
+      {
+        "vraag": "Welke trap weet je zonder iets uit te rekenen, en waarom is dat zo belangrijk?",
+        "antwoord": "Hoogte 1: één blokje. Zonder zo'n makkelijk geval blijft elke vraag doorgegeven worden aan een kleinere trap, en komt er nooit een antwoord."
+      }
     ],
     "kern": "Een trap van hoogte n is een kolom van n blokjes plus een kleinere trap. Zo'n probleem dat een kleinere versie van zichzelf bevat, los je op door steeds de kleinere versie te vragen, tot je bij een geval komt dat je zo weet."
   },
   {
     "component": "GeheugenSpoor",
     "dia": 8,
-    "slug": "elke-aanroep-een-eigen-kader",
-    "titel": "Elke aanroep krijgt zijn eigen kader",
-    "intro": "De functie `blokjes` roept zichzelf aan. Rechts zie je per aanroep een kader met een eigen vakje `n`. Een kader dat op een antwoord wacht, heeft een bladwijzer bij de regel van de aanroep. Ga met **Volgende** door de stappen.",
+    "slug": "recursie-in-het-geheugen",
+    "titel": "Recursie in het geheugen",
+    "intro": "Een functie die zichzelf aanroept, noemen we recursief. Elke aanroep krijgt zijn eigen kader met eigen variabelen, ook al is het steeds dezelfde functie. Hier telt `blokjes(n)` het aantal blokjes van een trap van hoogte `n`. Links staat de code, rechts het geheugen: kaders die op elkaar komen te liggen en daarna weer verdwijnen. Klik op **Volgende** en kijk hoeveel kaders er tegelijk zijn.",
+    "begrippen": [
+      {
+        "term": "Recursie",
+        "uitleg": "Een probleem oplossen door het terug te brengen tot een kleinere versie van zichzelf. In code: een functie die zichzelf aanroept."
+      },
+      {
+        "term": "Kader",
+        "uitleg": "Het tijdelijke geheugen van één aanroep van een functie, met zijn eigen variabelen. Het verdwijnt als de functie klaar is."
+      },
+      {
+        "term": "Bladwijzer",
+        "uitleg": "De regel waar een aanroep wacht tot de functie klaar is, zodat Python weet waar hij verder moet."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Ga naar stap 4. De functie is nog niet klaar en begint opnieuw. Wat zie je rechts?", "antwoord": "Een nieuw kader bovenop, met `n` is 2. De `n` van 3 is niet weg: die ligt eronder in het eerste kader." },
-      { "vraag": "Ga naar stap 6. Hoeveel kaders liggen er nu tegelijk, en wat is `n` in elk?", "antwoord": "Drie kaders, met `n` is 3, 2 en 1. Pas in het bovenste kader (`n` is 1) kan de functie meteen antwoord geven." },
-      { "vraag": "Ga naar stap 8. Waarom roept het kader met `n` is 1 niets meer aan?", "antwoord": "Bij `n == 1` voert de functie regel 3 uit: `return 1`. Dat is het geval dat je zo weet." },
-      { "vraag": "Ga door tot stap 11. In welke volgorde verdwijnen de kaders, en welke antwoorden geven ze door?", "antwoord": "Eerst het bovenste kader (`n` is 1) met 1, dan `n` is 2 met 2 + 1 = 3, dan `n` is 3 met 3 + 3 = 6. Op het scherm komt 6." }
+      {
+        "vraag": "Ga naar stap 4. De functie is nog niet klaar en begint opnieuw. Wat zie je rechts?",
+        "antwoord": "Een nieuw kader bovenop, met `n` is 2. De `n` van 3 is niet weg: die ligt eronder in het eerste kader."
+      },
+      {
+        "vraag": "Ga naar stap 6. Hoeveel kaders liggen er nu tegelijk, en wat is `n` in elk?",
+        "antwoord": "Drie kaders, met `n` is 3, 2 en 1. Pas in het bovenste kader (`n` is 1) kan de functie meteen antwoord geven."
+      },
+      {
+        "vraag": "Ga naar stap 8. Waarom roept het kader met `n` is 1 niets meer aan?",
+        "antwoord": "Bij `n == 1` voert de functie regel 3 uit: `return 1`. Dat is het geval dat je zo weet."
+      },
+      {
+        "vraag": "Ga door tot stap 11. In welke volgorde verdwijnen de kaders, en welke antwoorden geven ze door?",
+        "antwoord": "Eerst het bovenste kader (`n` is 1) met 1, dan `n` is 2 met 2 + 1 = 3, dan `n` is 3 met 3 + 3 = 6. Op het scherm komt 6."
+      }
     ],
     "kern": "Elke aanroep van een functie krijgt een eigen kader met eigen vakjes, ook als de functie zichzelf aanroept. De kaders liggen op elkaar en verdwijnen van boven naar beneden, waarbij elk kader zijn antwoord doorgeeft aan het kader eronder."
   }

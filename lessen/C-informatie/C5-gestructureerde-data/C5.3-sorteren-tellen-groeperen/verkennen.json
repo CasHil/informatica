@@ -3,8 +3,18 @@
     "component": "TabelSpoor",
     "dia": 7,
     "slug": "order-by",
-    "titel": "ORDER BY zet de rijen in volgorde",
-    "intro": "Je ziet de tabel leerlingen. Klik op **Volgende**: bij elke stap staat er een andere ORDER BY in de zoekopdracht en schuiven de rijen naar hun nieuwe plek.",
+    "titel": "ORDER BY",
+    "begrippen": [
+      {
+        "term": "Zoekopdracht",
+        "uitleg": "Een regel of een paar regels SQL waarmee je een database iets vraagt, zoals `SELECT * FROM leerlingen`. De ster betekent: alle kolommen."
+      },
+      {
+        "term": "Oplopend en aflopend",
+        "uitleg": "Oplopend is van klein naar groot (of van A naar Z). Aflopend is andersom."
+      }
+    ],
+    "intro": "Een database geeft rijen terug in een volgorde die je niet zelf hebt gekozen. Met **ORDER BY** zeg je op welke kolom je ze wilt sorteren. Standaard is dat oplopend, van A naar Z of van klein naar groot. Je ziet de tabel leerlingen met een zoekopdracht eronder. Klik op **Volgende**: bij elke stap staat er een andere ORDER BY in de zoekopdracht en schuiven de rijen naar hun nieuwe plek.",
     "opdrachten": [
       {
         "vraag": "Voorspel: wie staat bovenaan bij `ORDER BY voornaam`, en wie onderaan? Klik daarna op **Volgende**.",
@@ -24,9 +34,19 @@
   {
     "component": "TabelSpoor",
     "dia": 9,
-    "slug": "count-telt-de-rijen",
-    "titel": "COUNT(*) telt de rijen",
-    "intro": "Je ziet de tabel cijfers (24 rijen). Klik op **Volgende**: de zoekopdracht telt de rijen in plaats van ze te laten zien.",
+    "slug": "count",
+    "titel": "COUNT",
+    "begrippen": [
+      {
+        "term": "WHERE",
+        "uitleg": "Het deel van een zoekopdracht waarmee je rijen kiest. Alleen rijen die aan de voorwaarde voldoen blijven over, bijvoorbeeld `WHERE cijfer < 5.5`."
+      },
+      {
+        "term": "Onvoldoende",
+        "uitleg": "Een cijfer lager dan 5,5."
+      }
+    ],
+    "intro": "Soms wil je niet de rijen zelf zien, maar alleen hoeveel het er zijn. Daarvoor is **COUNT(*)**: dat telt de rijen en geeft één getal terug. Je ziet de tabel cijfers (24 rijen) en de zoekopdracht eronder. Klik op **Volgende**: de zoekopdracht telt de rijen in plaats van ze te laten zien.",
     "opdrachten": [
       {
         "vraag": "Voorspel: hoeveel rijen geeft `SELECT COUNT(*) FROM cijfers`? Klik daarna op **Volgende**.",
@@ -47,8 +67,18 @@
     "component": "TabelSpoor",
     "dia": 11,
     "slug": "group-by",
-    "titel": "GROUP BY maakt één groep per waarde",
-    "intro": "Je ziet de tabel cijfers. Klik op **Volgende**: de rijen met dezelfde vak_id krijgen dezelfde kleur, komen bij elkaar te staan, en worden één regel per groep.",
+    "titel": "GROUP BY",
+    "begrippen": [
+      {
+        "term": "COUNT(*)",
+        "uitleg": "Telt hoeveel rijen er zijn. Samen met GROUP BY telt het de rijen per groep."
+      },
+      {
+        "term": "vak_id",
+        "uitleg": "Het nummer van een vak. In de tabel cijfers staat bij elk cijfer het nummer van het vak waarvoor het is (1 is wiskunde, 2 is Engels, 3 is informatica)."
+      }
+    ],
+    "intro": "Wil je niet het totaal tellen, maar per vak, per klas of per woonplaats? Dan gebruik je **GROUP BY**: de database maakt voor elke waarde in die kolom één groep en geeft per groep één resultaatrij. Je ziet de tabel cijfers (drie kolommen, in drie blokken) en de zoekopdracht eronder. Klik op **Volgende**: de rijen met dezelfde vak_id krijgen dezelfde kleur, komen bij elkaar te staan en worden één regel per groep.",
     "opdrachten": [
       {
         "vraag": "Klik twee keer. Hoeveel groepen zie je? Hoeveel rijen zitten in elke groep?",
@@ -59,7 +89,7 @@
         "antwoord": "3 rijen in het resultaat, 24 in de tabel. Elke groep wordt één resultaatrij, met het aantal erbij."
       },
       {
-        "vraag": "Vak 4 (Biologie) staat in de tabel vakken. Komt het voor in het resultaat?",
+        "vraag": "Er bestaat ook een vak 4 (Biologie), maar in de tabel cijfers is geen cijfer voor dat vak. Komt het voor in het resultaat?",
         "antwoord": "Nee. Er zijn geen cijfers voor vak 4, dus er is geen groep en dus ook geen resultaatrij."
       }
     ],
@@ -68,9 +98,19 @@
   {
     "component": "TabelSpoor",
     "dia": 13,
-    "slug": "hoeveel-cijfers-per-vak",
-    "titel": "Hoeveel cijfers heeft elk vak?",
-    "intro": "De vraag: hoeveel cijfers heeft elk vak, met het vak met de meeste cijfers bovenaan? Klik op **Volgende**: je bouwt de zoekopdracht stap voor stap, en aan het eind zie je een variant.",
+    "slug": "tellen-per-groep",
+    "titel": "Tellen per groep",
+    "begrippen": [
+      {
+        "term": "SELECT, FROM, WHERE, GROUP BY, ORDER BY",
+        "uitleg": "De onderdelen van een zoekopdracht. FROM kiest de tabel, WHERE de rijen, GROUP BY maakt groepen, SELECT kiest wat je ziet en ORDER BY zet het resultaat in volgorde."
+      },
+      {
+        "term": "AS",
+        "uitleg": "Geeft een kolom van het resultaat een eigen naam, bijvoorbeeld `COUNT(*) AS aantal`."
+      }
+    ],
+    "intro": "De vraag: hoeveel cijfers heeft elk vak, met het vak met de meeste cijfers bovenaan? Je bouwt de zoekopdracht in de volgorde van het denken: eerst de tabel, dan de groepen, dan wat je wilt zien, dan de volgorde. Je ziet de tabel cijfers (alleen vak_id en datum) en de zoekopdracht eronder. Klik op **Volgende**: aan het eind zie je ook een variant met een extra voorwaarde.",
     "opdrachten": [
       {
         "vraag": "Klik naar stap 3. Hoeveel cijfers heeft elk vak?",

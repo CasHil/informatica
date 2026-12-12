@@ -2,41 +2,380 @@
   {
     "component": "ObjectSpoor",
     "dia": 6,
-    "slug": "een-attribuut-met-objecten",
-    "titel": "Een team dat spelers vasthoudt",
-    "intro": "Een team heeft een lijst met spelers. Rechts zie je de kaarten, elk met een nummer. Een attribuut dat een ander object vasthoudt, wijst met zijn nummer naar die kaart. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar stap 4, `rood.voeg_toe(noor)`. Welke twee namen heeft kaart 1 nu? Wat is `self`?", "antwoord": "`noor` en `speler`: twee naamkaartjes aan dezelfde kaart. `self` is het team (kaart 3), want rood staat voor de punt." },
-      { "vraag": "Ga naar stap 5. Wat komt er in de lijst `spelers` van het team: een kopie van Noor of de kaart zelf?", "antwoord": "De kaart zelf: in de lijst staat het nummer van kaart 1. De lijst houdt de kaart vast, er is geen tweede Noor." },
-      { "vraag": "Voorspel eerst wat `print(rood.spelers[1].naam)` laat zien en ga dan naar stap 7. Lees de uitdrukking van links naar rechts.", "antwoord": "`Daan`. Eerst het team (rood), dan zijn lijst `spelers`, dan de kaart op index 1 (kaart 2) en dan de naam op die kaart." },
-      { "vraag": "Wat zou `rood.spelers[0].naam` laten zien?", "antwoord": "`Noor`: index 0 is de eerste kaart in de lijst." }
+    "slug": "een-attribuut-dat-objecten-vasthoudt",
+    "titel": "Een attribuut met objecten",
+    "intro": "Een attribuut van een object kan zelf een lijst met andere objecten zijn. Zo houdt een team zijn spelers vast. Je ziet hier twee klassen: `Speler` (een naam en 3 levens, hier niet getoond) en `Team` (een naam en een lijst `spelers`). Klik op **Volgende** en kijk wat er in de lijst van het team komt: een kopie van de speler, of de speler zelf.",
+    "begrippen": [
+      {
+        "term": "Klasse en object",
+        "uitleg": "Een klasse is een mal, zoals `Speler`. Een object is één exemplaar dat je met die mal maakt, zoals `noor`. In de animatie is elk object een kaart met zijn attributen."
+      },
+      {
+        "term": "Attribuut",
+        "uitleg": "Een gegeven dat bij één object hoort, zoals `levens` of `naam`. Je leest het met een punt: `noor.levens`."
+      },
+      {
+        "term": "Methode en self",
+        "uitleg": "Een methode is een functie van een klasse, die je met een punt aanroept: `rood.voeg_toe(noor)`. In de methode heet het object voor de punt `self`."
+      },
+      {
+        "term": "Naamkaartje",
+        "uitleg": "Een naam waarmee het programma bij een object kan, zoals `noor`. Eén object kan meerdere naamkaartjes hebben."
+      }
     ],
-    "kern": "Een attribuut kan een lijst met andere objecten zijn. De lijst houdt de kaarten zelf vast, geen kopieën."
+    "opdrachten": [
+      {
+        "vraag": "Ga naar stap 4, `rood.voeg_toe(noor)`. Welke twee namen heeft kaart 1 nu? Wat is `self`?",
+        "antwoord": "`noor` en `speler`: twee naamkaartjes aan dezelfde kaart. `self` is het team (kaart 3), want rood staat voor de punt."
+      },
+      {
+        "vraag": "Ga naar stap 5. Wat komt er in de lijst `spelers` van het team: een kopie van Noor of de kaart zelf?",
+        "antwoord": "De kaart zelf: in de lijst staat het nummer van kaart 1. De lijst houdt de kaart vast, er is geen tweede Noor."
+      },
+      {
+        "vraag": "Voorspel eerst wat `print(rood.spelers[1].naam)` laat zien en ga dan naar stap 7. Lees de uitdrukking van links naar rechts.",
+        "antwoord": "`Daan`. Eerst het team (rood), dan zijn lijst `spelers`, dan de kaart op index 1 (kaart 2) en dan de naam op die kaart."
+      },
+      {
+        "vraag": "Wat zou `rood.spelers[0].naam` laten zien?",
+        "antwoord": "`Noor`: index 0 is de eerste kaart in de lijst."
+      }
+    ],
+    "kern": "Een attribuut kan een lijst met andere objecten zijn. De lijst houdt de kaarten zelf vast, geen kopieën.",
+    "props": {
+      "stappen": [
+        {
+          "regel": 1,
+          "zeg": "Een tweede mal: Team. De klasse Speler (een naam en 3 levens) staat hier niet, maar bestaat wel."
+        },
+        {
+          "regel": 10,
+          "maak": [
+            {
+              "id": "a",
+              "klasse": "Speler"
+            },
+            {
+              "id": "b",
+              "klasse": "Speler"
+            }
+          ],
+          "zet": {
+            "a": {
+              "naam": "\"Noor\"",
+              "levens": 3
+            },
+            "b": {
+              "naam": "\"Daan\"",
+              "levens": 3
+            }
+          },
+          "hang": {
+            "noor": "a",
+            "daan": "b"
+          },
+          "zeg": "Twee spelers, Noor en Daan, elk met 3 levens. Elke kaart krijgt nu een nummer."
+        },
+        {
+          "regel": 11,
+          "maak": {
+            "id": "c",
+            "klasse": "Team"
+          },
+          "zet": {
+            "c": {
+              "naam": "\"Rood\"",
+              "spelers": []
+            }
+          },
+          "hang": {
+            "rood": "c"
+          },
+          "zeg": "Team met haakjes: een nieuwe kaart, __init__ vult hem. Het attribuut spelers is een lege lijst."
+        },
+        {
+          "regel": 6,
+          "wacht": [
+            12
+          ],
+          "hang": {
+            "self": "c",
+            "speler": "a"
+          },
+          "zeg": "rood.voeg_toe(noor). Voor de punt staat rood: dat is self. De parameter speler is een tweede naamkaartje aan kaart 1."
+        },
+        {
+          "regel": 7,
+          "wacht": [
+            12
+          ],
+          "zet": {
+            "c": {
+              "spelers": [
+                {
+                  "naar": "a"
+                }
+              ]
+            }
+          },
+          "zeg": "In de lijst van het team komt geen kopie van Noor. De lijst houdt kaart 1 zelf vast."
+        },
+        {
+          "regel": 13,
+          "hang": {
+            "self": null,
+            "speler": null
+          },
+          "zet": {
+            "c": {
+              "spelers": [
+                {
+                  "naar": "a"
+                },
+                {
+                  "naar": "b"
+                }
+              ]
+            }
+          },
+          "zeg": "Hetzelfde voor daan. De lijst houdt nu kaart 1 en kaart 2 vast."
+        },
+        {
+          "regel": 14,
+          "uit": "Daan",
+          "zeg": "Van links naar rechts: het team, zijn lijst spelers, de kaart op index 1, de naam op die kaart."
+        }
+      ]
+    }
   },
   {
     "component": "ObjectSpoor",
     "dia": 8,
-    "slug": "het-team-vraagt-het-aan-de-speler",
-    "titel": "Het team vraagt het aan elke speler",
-    "intro": "Het team telt hoeveel spelers nog leven. Het leest de kaarten niet zelf, maar vraagt het aan elke speler met `speler.leeft()`. Rechts zie je de kaarten en de gele kaartjes `self`. Ga met **Volgende** door de stappen.",
-    "opdrachten": [
-      { "vraag": "Ga naar stap 5, `speler.leeft()`. Hoeveel kaartjes `self` hangen er nu, en aan welke kaarten?", "antwoord": "Twee: één aan het team (in `aantal_levend`) en één aan kaart 1, de speler (in `leeft`). Elke methode heeft zijn eigen `self`." },
-      { "vraag": "Voorspel wat `leeft()` teruggeeft voor Daan, en ga dan naar stap 9. Wat is `self` daar?", "antwoord": "`False`. Daan heeft 0 levens, en 0 is niet groter dan 0. In `leeft` is `self` nu kaart 2." },
-      { "vraag": "Ga naar stap 11. Wat print het, en hoe vaak is `leeft` aangeroepen?", "antwoord": "`1`, en `leeft` is twee keer aangeroepen: één keer per speler." },
-      { "vraag": "Stel dat het team dertig spelers had. Hoe vaak wordt `leeft` dan aangeroepen, en verandert de regel `print(rood.aantal_levend())`?", "antwoord": "Dertig keer. De regel verandert niet: het team vraagt het aan elke speler in zijn lijst." }
+    "slug": "objecten-laten-samenwerken",
+    "titel": "Objecten laten samenwerken",
+    "intro": "Een object kan een ander object iets vragen door een methode van dat object aan te roepen. Hier telt een team hoeveel van zijn spelers nog leven. Het team vraagt dat per speler aan de speler zelf, want de speler weet of hij nog levens heeft. Rechts staan de kaarten, links de code van twee methodes. Klik op **Volgende** en kijk welk kaartje `self` waar hangt.",
+    "begrippen": [
+      {
+        "term": "Klasse en object",
+        "uitleg": "Een klasse is een mal, zoals `Speler`. Een object is één exemplaar dat je met die mal maakt, zoals `noor`. In de animatie is elk object een kaart met zijn attributen."
+      },
+      {
+        "term": "Methode en self",
+        "uitleg": "Een methode is een functie van een klasse, die je met een punt aanroept: `rood.voeg_toe(noor)`. In de methode heet het object voor de punt `self`."
+      },
+      {
+        "term": "Naamkaartje",
+        "uitleg": "Een naam waarmee het programma bij een object kan, zoals `noor`. Eén object kan meerdere naamkaartjes hebben."
+      }
     ],
-    "kern": "Een methode van het ene object kan een methode van een ander object aanroepen. Het team vraagt het aan de speler, want de speler weet zelf of hij leeft."
+    "opdrachten": [
+      {
+        "vraag": "Ga naar stap 5, `speler.leeft()`. Hoeveel kaartjes `self` hangen er nu, en aan welke kaarten?",
+        "antwoord": "Twee: één aan het team (in `aantal_levend`) en één aan kaart 1, de speler (in `leeft`). Elke methode heeft zijn eigen `self`."
+      },
+      {
+        "vraag": "Voorspel wat `leeft()` teruggeeft voor Daan, en ga dan naar stap 9. Wat is `self` daar?",
+        "antwoord": "`False`. Daan heeft 0 levens, en 0 is niet groter dan 0. In `leeft` is `self` nu kaart 2."
+      },
+      {
+        "vraag": "Ga naar stap 11. Wat print het, en hoe vaak is `leeft` aangeroepen?",
+        "antwoord": "`1`, en `leeft` is twee keer aangeroepen: één keer per speler."
+      },
+      {
+        "vraag": "Stel dat het team dertig spelers had. Hoe vaak wordt `leeft` dan aangeroepen, en verandert de regel `print(rood.aantal_levend())`?",
+        "antwoord": "Dertig keer. De regel verandert niet: het team vraagt het aan elke speler in zijn lijst."
+      }
+    ],
+    "kern": "Een methode van het ene object kan een methode van een ander object aanroepen. Het team vraagt het aan de speler, want de speler weet zelf of hij leeft.",
+    "props": {
+      "stappen": [
+        {
+          "maak": [
+            {
+              "id": "a",
+              "klasse": "Speler"
+            },
+            {
+              "id": "b",
+              "klasse": "Speler"
+            },
+            {
+              "id": "c",
+              "klasse": "Team"
+            }
+          ],
+          "zet": {
+            "a": {
+              "naam": "\"Noor\"",
+              "levens": 3
+            },
+            "b": {
+              "naam": "\"Daan\"",
+              "levens": 0
+            },
+            "c": {
+              "naam": "\"Rood\"",
+              "spelers": [
+                {
+                  "naar": "a"
+                },
+                {
+                  "naar": "b"
+                }
+              ]
+            }
+          },
+          "hang": {
+            "noor": "a",
+            "daan": "b",
+            "rood": "c"
+          },
+          "zeg": "Een team met twee spelers. Noor heeft 3 levens, Daan is drie keer geraakt en heeft 0 levens."
+        },
+        {
+          "regel": 6,
+          "wacht": [
+            13
+          ],
+          "hang": {
+            "self": "c"
+          },
+          "zeg": "rood.aantal_levend(). Voor de punt staat rood: self is het team."
+        },
+        {
+          "regel": 7,
+          "wacht": [
+            13
+          ],
+          "vars": {
+            "aantal": 0
+          },
+          "zeg": "Een gewoon vakje om te tellen. Het begint op 0."
+        },
+        {
+          "regel": 8,
+          "wacht": [
+            13
+          ],
+          "hang": {
+            "speler": "a"
+          },
+          "zeg": "De lus pakt de eerste kaart uit de lijst van het team: kaart 1."
+        },
+        {
+          "regel": 2,
+          "wacht": [
+            13,
+            9
+          ],
+          "hang": {
+            "self2": "a"
+          },
+          "zeg": "speler.leeft(). Het team leest de kaart niet zelf: het vraagt het aan de speler. In leeft is self kaart 1."
+        },
+        {
+          "regel": 3,
+          "wacht": [
+            13,
+            9
+          ],
+          "geeft": "True",
+          "zeg": "3 is groter dan 0. De speler geeft True terug aan het team."
+        },
+        {
+          "regel": 10,
+          "wacht": [
+            13
+          ],
+          "hang": {
+            "self2": null
+          },
+          "vars": {
+            "aantal": 1
+          },
+          "zeg": "Het antwoord was True, dus het team telt er 1 bij."
+        },
+        {
+          "regel": 8,
+          "wacht": [
+            13
+          ],
+          "hang": {
+            "speler": "b"
+          },
+          "zeg": "De volgende kaart uit de lijst: kaart 2."
+        },
+        {
+          "regel": 3,
+          "wacht": [
+            13,
+            9
+          ],
+          "hang": {
+            "self2": "b"
+          },
+          "geeft": "False",
+          "zeg": "Dezelfde vraag aan een ander object. Nu is self in leeft kaart 2. 0 is niet groter dan 0: False."
+        },
+        {
+          "regel": 11,
+          "wacht": [
+            13
+          ],
+          "hang": {
+            "self2": null,
+            "speler": null
+          },
+          "geeft": "1",
+          "zeg": "De lijst is op. Het team geeft zijn telling terug."
+        },
+        {
+          "regel": 13,
+          "hang": {
+            "self": null
+          },
+          "vars": {
+            "aantal": null
+          },
+          "uit": "1",
+          "zeg": "Eén aanroep van buiten. Het team heeft daarvoor twee keer een speler iets gevraagd."
+        }
+      ]
+    }
   },
   {
     "component": "ObjectSpoor",
     "dia": 10,
-    "slug": "twee-teams-een-noor",
-    "titel": "Twee teams, één Noor",
-    "intro": "Noor zit in twee teams: Rood en Blauw. Rechts zie je de kaarten en welke kaart elk team vasthoudt. Voorspel eerst wat regel 7 en 8 printen, en ga dan met **Volgende** door de stappen.",
+    "slug": "een-gedeeld-object",
+    "titel": "Een gedeeld object",
+    "intro": "Twee objecten kunnen hetzelfde object vasthouden. Er is dan maar één exemplaar, dat wordt gedeeld, niet gekopieerd. Hier zitten twee teams allebei met dezelfde speler, Noor. Verandert Noor, dan zien beide teams dat. Voorspel wat het programma print en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Klasse en object",
+        "uitleg": "Een klasse is een mal, zoals `Speler`. Een object is één exemplaar dat je met die mal maakt, zoals `noor`. In de animatie is elk object een kaart met zijn attributen."
+      },
+      {
+        "term": "Naamkaartje",
+        "uitleg": "Een naam waarmee het programma bij een object kan, zoals `noor`. Eén object kan meerdere naamkaartjes hebben."
+      },
+      {
+        "term": "Attribuut",
+        "uitleg": "Een gegeven dat bij één object hoort, zoals `levens` of `naam`. Je leest het met een punt: `noor.levens`."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst wat er op het scherm komt na regel 7 en regel 8. Veel mensen zeggen 2 en 3. Ga naar stap 7 om te kijken.", "antwoord": "Allebei 2. Rood en Blauw kijken naar dezelfde kaart." },
-      { "vraag": "Ga naar stap 4. Hoeveel kaarten van Noor zijn er, en welke plekken houden hem vast?", "antwoord": "Eén kaart, en drie plekken die hem vasthouden: het naamkaartje `noor` en de lijsten van Rood en Blauw." },
-      { "vraag": "Ga naar stap 5, `noor.raak()`. Hoeveel kaarten veranderen er, en hoeveel plekken zien die verandering?", "antwoord": "Eén kaart verandert (levens 3 naar 2). Allebei de teams zien dat, want ze houden dezelfde kaart vast." }
+      {
+        "vraag": "Voorspel eerst wat er op het scherm komt na regel 7 en regel 8. Veel mensen zeggen 2 en 3. Ga naar stap 7 om te kijken.",
+        "antwoord": "Allebei 2. Rood en Blauw kijken naar dezelfde kaart."
+      },
+      {
+        "vraag": "Ga naar stap 4. Hoeveel kaarten van Noor zijn er, en welke plekken houden hem vast?",
+        "antwoord": "Eén kaart, en drie plekken die hem vasthouden: het naamkaartje `noor` en de lijsten van Rood en Blauw."
+      },
+      {
+        "vraag": "Ga naar stap 5, `noor.raak()`. Hoeveel kaarten veranderen er, en hoeveel plekken zien die verandering?",
+        "antwoord": "Eén kaart verandert (levens 3 naar 2). Allebei de teams zien dat, want ze houden dezelfde kaart vast."
+      }
     ],
     "kern": "Twee objecten kunnen hetzelfde object vasthouden. Het is dan gedeeld, niet gekopieerd: verandert het, dan verandert het voor iedereen die het vasthoudt."
   }

@@ -1,15 +1,52 @@
 [
   {
     "component": "Vangnet",
-    "slug": "omzetten-met-een-vangnet",
-    "titel": "Omzetten naar objecten, met de tests als vangnet",
-    "intro": "Een functie die met een dictionary werkt, wordt een methode van een klasse `Leerling`. Je doet het in kleine stappen. Links staat de code, met het nieuwe stuk in het geel. Rechts staat het vangnet: de tests met een vinkje of een kruisje. Klik op **Volgende** na elke stap en kijk wat het vangnet zegt.",
-    "opdrachten": [
-      { "vraag": "In stap 1 krijgt `Leerling` een `__init__`, maar de oude functie staat er nog. Veranderen de tests?", "antwoord": "Nee, alle drie blijven goed. Het gedrag is hetzelfde gebleven. Dit is de kleinste stap die je kunt zetten." },
-      { "vraag": "In stap 2 wordt de functie een methode, maar `self` is vergeten. Wat zegt het vangnet?", "antwoord": "Alle drie de tests zijn fout, met een `NameError`: `cijfers` bestaat hier niet. Je ziet meteen dat de laatste verandering het stuk maakte." },
-      { "vraag": "Hoe maakt stap 3 het weer goed?", "antwoord": "Door `self.cijfers` te schrijven in plaats van `cijfers`. Alle tests zijn weer goed." },
-      { "vraag": "Waarom is een kleine stap slim, en wat doe je als de tests fout zijn?", "antwoord": "Met een kleine stap is het zoekgebied klein: je weet dat de fout in die ene verandering zit. Ga terug naar de laatste groene stand en probeer het opnieuw." }
+    "dia": 8,
+    "slug": "omzetten-naar-objecten",
+    "titel": "Omzetten naar objecten",
+    "begrippen": [
+      {
+        "term": "Dictionary",
+        "uitleg": "Een verzameling gegevens onder namen, zoals leerling[\"cijfers\"] voor de cijfers van een leerling."
+      },
+      {
+        "term": "Klasse en methode",
+        "uitleg": "Een klasse is een mal voor objecten. Een methode is een functie die bij een klasse hoort."
+      },
+      {
+        "term": "self",
+        "uitleg": "De naam in een methode voor het object waar je de methode op aanroept. Zonder self.cijfers vindt de methode de cijfers van het object niet."
+      },
+      {
+        "term": "Test",
+        "uitleg": "Een controle die de code met een vaste invoer uitvoert en kijkt of de uitkomst klopt. Een vinkje is goed, een kruisje is fout."
+      }
     ],
-    "kern": "Zet een programma in kleine stappen om naar een ander paradigma en draai na elke stap de tests. Een rode test wijst naar de stap die je net deed."
+    "intro": "Wie een programma omzet naar een ander paradigma, wil dat het gedrag hetzelfde blijft. Tests helpen daarbij: zij zijn je vangnet. Hier wordt een functie die met een dictionary werkt, een methode van een klasse `Leerling`. Je doet dat in kleine stappen. Links staat de code, met het nieuwe stuk in het geel. Rechts staat het vangnet: de tests met een vinkje of een kruisje. Klik op **Volgende** na elke stap en kijk wat het vangnet zegt.",
+    "onderschriften": [
+      "De functie is_voldoende kijkt of het gemiddelde van de cijfers van een leerling minstens 5,5 is. Rechts staan drie tests, alle drie goed. Dit moet zo blijven.",
+      "Stap 1: je maakt de klasse Leerling met een __init__, maar de oude functie blijft staan. De nieuwe regels zijn geel. Alle drie de tests blijven goed. Dit is de kleinste stap die je kunt zetten.",
+      "Stap 2: je maakt van de functie een methode van Leerling, maar self is vergeten bij cijfers. Alle drie de tests zijn fout, met een NameError: cijfers bestaat hier niet. De laatste stap maakte het stuk.",
+      "Stap 3: je schrijft self.cijfers in plaats van cijfers. Alle drie de tests zijn weer goed, en de functie is nu een methode."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "In stap 1 krijgt `Leerling` een `__init__`, maar de oude functie staat er nog. Veranderen de tests?",
+        "antwoord": "Nee, alle drie blijven goed. Het gedrag is hetzelfde gebleven. Dit is de kleinste stap die je kunt zetten."
+      },
+      {
+        "vraag": "In stap 2 wordt de functie een methode, maar `self` is vergeten. Wat zegt het vangnet?",
+        "antwoord": "Alle drie de tests zijn fout, met een `NameError`: `cijfers` bestaat hier niet. Je ziet meteen dat de laatste verandering het stuk maakte."
+      },
+      {
+        "vraag": "Hoe maakt stap 3 het weer goed?",
+        "antwoord": "Door `self.cijfers` te schrijven in plaats van `cijfers`. Alle tests zijn weer goed."
+      },
+      {
+        "vraag": "Waarom is een kleine stap slim, en wat doe je als de tests fout zijn?",
+        "antwoord": "Met een kleine stap is het zoekgebied klein: je weet dat de fout in die ene verandering zit. Ga terug naar de laatste stand waarin alles goed was en probeer het opnieuw."
+      }
+    ],
+    "kern": "Zet code in kleine stappen om en laat na elke stap de tests draaien. Dan weet je meteen welke stap iets stuk maakte."
   }
 ]

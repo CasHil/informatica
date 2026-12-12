@@ -1,9 +1,9 @@
 [
   {
     "component": "Kluisjes",
-    "slug": "praten-met-het-geheugen",
-    "titel": "Praten met het geheugen: kluisjes",
-    "intro": "Het geheugen is een rij dichte kluisjes met een adres eronder. Jij bent de processor. Je kunt het geheugen maar één ding tegelijk vragen. Bij **LEES** klik je een kluisje open, bij **SCHRIJF** zet je er een getal in. Onder de rij staat hoeveel vragen je al gesteld hebt.",
+    "slug": "het-geheugen-adres-en-inhoud",
+    "titel": "Geheugen met adres en inhoud",
+    "intro": "Een computer onthoudt getallen in zijn **geheugen**: een lange rij vakjes die elk een nummer hebben, het **adres**. Het geheugen kent geen namen, alleen die nummers. Hier zijn de vakjes kluisjes, en jij speelt de **processor**, het onderdeel dat de opdrachten uitvoert. Bij **LEES** klik je een kluisje open om te zien wat erin zit. Bij **SCHRIJF** kies je eerst een getal en zet je het daarna in een kluisje. Onder de rij staat hoeveel vragen je het geheugen al hebt gesteld.",
     "instellingen": {
       "start": {
         "label": "Getallen in de kluisjes",
@@ -13,15 +13,15 @@
     },
     "opdrachten": [
       {
-        "vraag": "Zoek het grootste getal in de tien kluisjes. Hoeveel vragen aan het geheugen heb je minstens nodig?",
-        "antwoord": "10. Je ziet nooit meer dan één kluisje tegelijk open, dus je moet ze allemaal openmaken. Het grootste getal is 41, in kluisje 4."
+        "vraag": "Zoek het grootste getal in de tien kluisjes. Hoeveel vragen aan het geheugen heb je minstens nodig? Probeer het met **LEES**.",
+        "antwoord": "10. Er staat telkens maar één kluisje open, dus je moet ze allemaal openmaken. Met de getallen die er in het begin staan, is het grootste getal 41, in kluisje 4."
       },
       {
         "vraag": "Wat is de som van de getallen in kluisje 0 tot en met 3? Hoeveel vragen kost dat?",
         "antwoord": "14 + 9 + 23 + 6 = 52. Dat kost 4 vragen: je leest elk kluisje één keer."
       },
       {
-        "vraag": "Kies **SCHRIJF**, vul 99 in en klik op kluisje 3. Kies daarna **LEES** en lees kluisje 3. Wat is er met de 6 gebeurd?",
+        "vraag": "Kies **SCHRIJF**, vul 99 in en klik op kluisje 3. Kies daarna **LEES** en klik weer op kluisje 3. Wat is er met de 6 gebeurd?",
         "antwoord": "De 6 is weg: kluisje 3 bevat nu 99. Schrijven overschrijft de oude inhoud. Het schrijven telde ook als vraag."
       },
       {
@@ -29,83 +29,102 @@
         "antwoord": "Nee. Het geheugen antwoordt één vraag tegelijk: het vorige kluisje gaat dicht zodra je een ander opent."
       }
     ],
-    "kern": "Een geheugen kent alleen adressen en inhoud. Je kunt één vakje tegelijk lezen of overschrijven, en schrijven wist wat er stond."
+    "kern": "Een geheugen kent alleen adressen en inhoud. Je kunt één vakje tegelijk lezen of overschrijven, en wat je schrijft wist wat er stond.",
+    "begrippen": [
+      {
+        "term": "Adres en inhoud",
+        "uitleg": "Het adres is het nummer van een vakje in het geheugen. De inhoud is het getal dat in dat vakje staat."
+      },
+      {
+        "term": "Processor",
+        "uitleg": "Het onderdeel van de computer dat rekent en opdrachten uitvoert. Hij onthoudt zelf bijna niets en vraagt alles aan het geheugen."
+      }
+    ]
   },
   {
     "component": "Geheugenreis",
     "dia": 8,
-    "slug": "processor-en-geheugen-aan-het-werk",
-    "titel": "7 + 5 uitrekenen met processor en geheugen",
-    "intro": "Bovenaan staat de processor met twee vakjes, A en B. Onderaan staat het geheugen met adressen. De opdracht: bereken 7 + 5 en bewaar de uitkomst op adres 6. Ga met **Volgende** door de stappen en let op de pijl: die laat zien wat er heen en terug gaat.",
+    "slug": "processor-en-geheugen-samen",
+    "titel": "Processor en geheugen samen",
+    "intro": "De processor rekent, het geheugen onthoudt. Ze werken samen: de processor vraagt een getal aan het geheugen met het **adres** van een vakje, en het geheugen stuurt de **inhoud** terug. Bovenaan zie je de processor met twee vakjes om mee te rekenen, A en B. Onderaan zie je het geheugen: het getal in een vakje is de inhoud, het nummer eronder is het adres. De opdracht is 7 + 5 uitrekenen en de uitkomst bewaren op adres 6. Klik op **Volgende** en let op de pijl: die laat zien wat er tussen processor en geheugen heen en terug gaat.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat komt er terug als de processor LEES 3 vraagt? Klik daarna twee keer op **Volgende**.",
-        "antwoord": "Inhoud 7. De processor stuurt het adres (3), het geheugen stuurt de inhoud terug. Die komt in A."
+        "antwoord": "De inhoud 7. De processor stuurt het adres (3), het geheugen stuurt de inhoud terug. Die komt in A."
       },
       {
         "vraag": "Hoe vaak praat de processor met het geheugen in dit hele voorbeeld, en welke stap gebruikt het geheugen niet?",
-        "antwoord": "Drie keer: twee keer lezen (adres 3 en 4) en één keer schrijven (adres 6). Het optellen A = A + B gebeurt binnen de processor, zonder geheugen."
+        "antwoord": "Drie keer: twee keer lezen (adres 3 en 4) en één keer schrijven (adres 6). Het optellen A = A + B gebeurt in de processor, zonder geheugen."
       },
       {
-        "vraag": "Kijk bij de laatste stap naar adres 6. Wat stond daar eerst, en wat staat er nu?",
+        "vraag": "Kijk bij de laatste stap naar adres 6. Wat stond daar eerst en wat staat er nu?",
         "antwoord": "Eerst 9, nu 12. De oude inhoud is overschreven."
       },
       {
         "vraag": "Wat is het verschil tussen een adres en een inhoud?",
-        "antwoord": "Het adres is het nummer van het vakje (onder het vakje). De inhoud is het getal dat erin staat. De processor stuurt adressen heen en krijgt inhoud terug."
+        "antwoord": "Het adres is het nummer van het vakje, onder het vakje. De inhoud is het getal dat erin staat. De processor stuurt adressen heen en krijgt inhoud terug."
       }
     ],
-    "kern": "De processor rekent alleen met A en B. Alles wat hij moet weten haalt hij uit het geheugen met een adres (LEES) en wat hij wil bewaren zet hij er met een adres terug (SCHRIJF)."
-  },
-  {
-    "component": "StroomUit",
-    "slug": "wat-blijft-er-bij-stroomuitval",
-    "titel": "Wat blijft er als de stroom uitvalt?",
-    "intro": "Links staat de opslag, rechts het werkgeheugen. Je start Word, opent een verslag en typt een nieuwe alinea. Ga met **Volgende** door de stappen. Zeg bij elke stap wat er in de opslag en wat er in het werkgeheugen staat.",
-    "opdrachten": [
+    "kern": "De processor rekent alleen met A en B. Wat hij nodig heeft, haalt hij met een adres uit het geheugen (LEES), en wat hij wil bewaren, zet hij met een adres terug (SCHRIJF).",
+    "begrippen": [
       {
-        "vraag": "Als je Word start, wordt Word dan verplaatst naar het werkgeheugen?",
-        "antwoord": "Nee, er gaat een kopie naartoe. Het origineel blijft in de opslag staan."
+        "term": "LEES en SCHRIJF",
+        "uitleg": "De twee dingen die een processor met het geheugen kan doen. LEES haalt de inhoud van een vakje op. SCHRIJF zet een nieuwe inhoud in een vakje."
       },
       {
-        "vraag": "Bij stap 3 typ je een nieuwe alinea. Waar staat die alinea nu, en staat hij ook al in de opslag?",
-        "antwoord": "Alleen in het werkgeheugen. In de opslag staat nog de oude versie van het verslag."
-      },
-      {
-        "vraag": "Voorspel: wat is er na de stroomuitval nog van de nieuwe alinea? Klik daarna op **Volgende**.",
-        "antwoord": "Niets. Het werkgeheugen is leeg. Wel staat in de opslag nog het verslag zonder de nieuwe alinea, en Word."
-      },
-      {
-        "vraag": "Wat had je moeten doen om de alinea te bewaren?",
-        "antwoord": "Opslaan voor de stroom uitvalt: dan wordt het verslag in de opslag overschreven met de nieuwe versie."
+        "term": "A en B",
+        "uitleg": "Twee vakjes in de processor zelf, waar hij mee rekent. Ze zijn veel sneller dan het geheugen, maar er passen maar twee getallen in."
       }
     ],
-    "kern": "Het werkgeheugen is snel maar vergeet alles bij stroomuitval. De opslag is trager maar bewaart alles. Niet opgeslagen werk bestaat alleen in het werkgeheugen."
+    "onderschriften": [
+      "Je ziet de processor met twee lege vakjes, A en B, en daaronder het geheugen met acht vakjes. De opdracht is 7 + 5 uitrekenen en de uitkomst bewaren op adres 6.",
+      "De processor heeft het eerste getal nodig. Dat staat op adres 3, dus hij stuurt het adres 3 naar het geheugen (de pijl gaat omlaag).",
+      "Het geheugen stuurt de inhoud van vakje 3 terug: 7 (de pijl gaat omhoog). De processor zet die 7 in A. In vakje 3 staat nog steeds 7, want lezen wist niets.",
+      "Nu vraagt de processor het tweede getal: hij stuurt het adres 4 naar het geheugen.",
+      "De inhoud van vakje 4 komt terug: 5. De processor zet die in B. Nu heeft hij allebei de getallen.",
+      "De processor telt zelf op: A wordt 7 + 5 = 12. Het geheugen doet hier niet aan mee, want rekenen gebeurt in de processor.",
+      "De uitkomst moet naar het geheugen. Bij SCHRIJF stuurt de processor twee dingen mee: het adres (6) en de inhoud (12).",
+      "Vakje 6 bevat nu 12. Wat er eerst stond (9) is overschreven en weg."
+    ]
   },
   {
     "component": "Computer3D",
-    "slug": "de-computer-van-binnen",
+    "slug": "werkgeheugen-en-opslag",
     "stappen": 4,
-    "titel": "De computer van binnen, in 3D",
-    "intro": "Dit is het moederbord van een echte computer: de **processor** (CPU) in het midden, twee latjes **werkgeheugen** (RAM) ernaast en de **SSD** voor de opslag. Sleep om de computer te draaien en scroll om in te zoomen. Klik op een onderdeel voor uitleg. Ga met **Volgende** door hetzelfde verhaal als hiervoor: Word starten, je verslag openen, typen en dan valt de stroom uit.",
+    "titel": "Werkgeheugen en opslag",
+    "intro": "Een computer heeft twee soorten geheugen. De **opslag** bewaart je programma's en bestanden ook als de stroom uitvalt. Het **werkgeheugen** is veel sneller, maar vergeet alles zodra de stroom uitvalt. Hier zie je het moederbord van een computer in 3D, met de **processor** in het midden, twee repen werkgeheugen en een SSD als opslag. Sleep om te draaien, scroll om in te zoomen en klik op een onderdeel voor uitleg. Klik op **Volgende** om te zien wat er gebeurt als je Word start, een verslag opent en typt, en dan de stroom uitvalt.",
     "opdrachten": [
       {
-        "vraag": "Klik op de drie onderdelen. Welk onderdeel is het grootst in wat het kan bewaren, en welk onderdeel is het snelst?",
+        "vraag": "Klik op de drie onderdelen. Welk onderdeel kan het meeste bewaren, en welk is het snelst?",
         "antwoord": "De SSD (opslag) kan het meest bewaren. Het werkgeheugen is sneller, maar kleiner. De processor bewaart zelf bijna niets: hij rekent."
       },
       {
-        "vraag": "Ga naar stap 1 en kijk naar de lichtjes die over het moederbord lopen. Van welk onderdeel naar welk onderdeel gaat Word?",
+        "vraag": "Klik één keer op **Volgende** en kijk naar de lichtjes die over het moederbord lopen. Van welk onderdeel naar welk onderdeel gaat Word?",
         "antwoord": "Van de SSD naar het werkgeheugen. Er gaat een kopie: Word blijft ook op de SSD staan."
       },
       {
-        "vraag": "Bij stap 3 typ je. Tussen welke twee onderdelen gaat het meeste verkeer, en waarom niet naar de SSD?",
-        "antwoord": "Tussen de processor en het werkgeheugen. De nieuwe alinea staat alleen in het werkgeheugen zolang je niet opslaat; de SSD heeft nog de oude versie."
+        "vraag": "Klik door tot je typt (stap 3). Tussen welke twee onderdelen is het meeste verkeer, en waarom niet naar de SSD?",
+        "antwoord": "Tussen de processor en het werkgeheugen. De nieuwe alinea staat alleen in het werkgeheugen zolang je niet opslaat. De SSD heeft nog de oude versie."
       },
       {
-        "vraag": "Voorspel bij stap 4: welke onderdelen gaan uit, en wat staat er daarna nog op de SSD?",
-        "antwoord": "Het werkgeheugen gaat leeg en uit. Op de SSD staan nog Word en het verslag zonder de nieuwe alinea."
+        "vraag": "Voorspel bij stap 4: wat gebeurt er met het werkgeheugen, en wat staat er daarna nog op de SSD?",
+        "antwoord": "Het werkgeheugen is leeg. Op de SSD staan nog Word en het verslag zonder de nieuwe alinea."
       }
     ],
-    "kern": "Werkgeheugen en opslag zijn echte, losse onderdelen op het moederbord. Programma's en bestanden gaan als kopie van de opslag naar het werkgeheugen; alleen de opslag houdt ze vast als de stroom uitvalt."
+    "kern": "Programma's en bestanden gaan als kopie van de opslag naar het werkgeheugen. Alleen de opslag houdt ze vast als de stroom uitvalt, dus niet opgeslagen werk raak je kwijt.",
+    "begrippen": [
+      {
+        "term": "Processor",
+        "uitleg": "Het onderdeel dat rekent en de opdrachten van een programma uitvoert. Hij onthoudt zelf bijna niets."
+      },
+      {
+        "term": "Moederbord",
+        "uitleg": "De grote printplaat waar alle onderdelen van de computer op zitten of op aansluiten."
+      },
+      {
+        "term": "SSD",
+        "uitleg": "Een opslagonderdeel zonder bewegende delen, dat al je bestanden en programma's bewaart."
+      }
+    ]
   }
 ]

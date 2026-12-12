@@ -30,7 +30,7 @@ const som = computed(() => delen.value.slice(0, stap.value).reduce((a, b) => a +
 const termen = computed(() => delen.value.slice(0, stap.value).map((d, i) => (i === 0 ? min(d) : d < 0 ? `- ${-d}` : `+ ${d}`)).join(' '))
 const zegLezen = computed(() => {
   const s = stap.value
-  if (s === 0) return 'De eerste plek is niet +128 maar -128. De rest is hetzelfde als in C4.1.'
+  if (s === 0) return 'De eerste plek is niet +128 maar -128. De andere plekken zijn zoals bij gewone binaire getallen: 64, 32, 16, 8, 4, 2 en 1.'
   const p = PLEKKEN[s - 1]
   return props.bits[s - 1] === '1' ? `Een 1 bij ${min(p)}: dat telt mee.` : `Een 0 bij ${min(p)}: dat telt niet mee.`
 })

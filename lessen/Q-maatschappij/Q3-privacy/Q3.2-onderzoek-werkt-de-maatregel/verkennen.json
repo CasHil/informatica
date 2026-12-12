@@ -2,9 +2,23 @@
   {
     "component": "Schudden",
     "dia": 8,
-    "slug": "schudtest-toeval-of-effect",
-    "titel": "Is het verschil toeval of een effect?",
-    "intro": "Twee groepen (A en B) hebben verschillende uitkomsten. Bovenaan staan de aantallen: A heeft 12 van de 14 ja, B 5 van de 14. Met **Schud 1 keer**, **10 keer** en **100 keer** verdeel je alle kaartjes opnieuw willekeurig over A en B en kijk je hoe vaak er zo'n groot verschil ontstaat. Je kunt de getallen ook zelf aanpassen.",
+    "slug": "schudtest",
+    "titel": "Schudtest",
+    "begrippen": [
+      {
+        "term": "Toeval",
+        "uitleg": "Een verschil tussen twee groepen dat zomaar kan ontstaan, ook als de maatregel niets doet."
+      },
+      {
+        "term": "Effect",
+        "uitleg": "Een verschil dat echt komt door de maatregel waarvan je wilt weten of hij werkt."
+      },
+      {
+        "term": "Procentpunten",
+        "uitleg": "Het verschil tussen twee percentages. 86% en 36% liggen 50 procentpunten uit elkaar."
+      }
+    ],
+    "intro": "Twee groepen (A en B) hebben een verschillende uitkomst. Is dat een effect van de maatregel, of kan het toeval zijn? Een manier om dat te onderzoeken is de schudtest: je gooit alle kaartjes bij elkaar, verdeelt ze opnieuw willekeurig over A en B, en kijkt hoe groot het verschil dan wordt. Bovenaan staan de aantallen: in A zeggen 12 van de 14 ja, in B 5 van de 14. Met **Schud 1 keer**, **10 keer** en **100 keer** schud je opnieuw, en de gele balken tellen de keren dat het verschil minstens zo groot was als in het echt. Je kunt de getallen ook zelf aanpassen.",
     "opdrachten": [
       {
         "vraag": "Hoe groot is het verschil tussen A en B in procentpunten?",
@@ -15,8 +29,8 @@
         "antwoord": "Ongeveer 1 keer van de 100. Was het alleen toeval, dan ontstaat zo'n groot verschil dus bijna nooit."
       },
       {
-        "vraag": "Pas de getallen aan: A 7 van 14, B 6 van 14. Schud daarna een paar keer. Wat valt er op?",
-        "antwoord": "Het verschil is maar 7 procentpunten, en bij elke keer schudden is het verschil even groot of groter. Dat kan dus gewoon toeval zijn: er is geen aanwijzing voor een effect."
+        "vraag": "Pas de getallen aan: A 7 van 14, B 6 van 14. Schud daarna 100 keer. Wat valt er op?",
+        "antwoord": "Het verschil is maar 7 procentpunten, en bij het schudden is het verschil elke keer even groot of groter (100 van de 100). Dat kan dus gewoon toeval zijn: er is geen aanwijzing voor een effect."
       },
       {
         "vraag": "Hoe besluit je met de schudtest of een verschil waarschijnlijk toeval is?",

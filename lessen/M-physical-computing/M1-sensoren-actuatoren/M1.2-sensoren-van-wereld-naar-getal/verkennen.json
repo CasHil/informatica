@@ -2,9 +2,19 @@
   {
     "component": "DrempelDag",
     "dia": 4,
-    "slug": "waar-leg-je-de-grens",
-    "titel": "Waar leg je de grens voor de nachtlamp?",
-    "intro": "Een lichtsensor geeft elk uur een getal: 0 is donker, 255 is fel. Je ziet één hele dag als staafjes. Met de schuif leg je een **grens**. Staafjes onder die grens worden geel: dan zou de lamp aanstaan. Onder de grafiek staat hoeveel uur dat is.",
+    "slug": "een-drempel-kiezen",
+    "titel": "Een drempel kiezen",
+    "intro": "Een sensor geeft een getal, en het programma moet daarmee een besluit nemen. Daarvoor leg je een grens, ook wel drempel genoemd: onder dat getal doet het programma het een, erboven het ander. Hier geeft een lichtsensor elk uur een getal: 0 is donker, 255 is fel. Je ziet één hele dag als staafjes. Met de schuif leg je de grens. Staafjes onder de grens worden geel: dan zou een nachtlamp aanstaan. Onder de grafiek staat hoeveel uur dat is.",
+    "begrippen": [
+      {
+        "term": "Drempel",
+        "uitleg": "Een grens waarmee een programma een meetwaarde vergelijkt. Is de waarde lager dan de drempel, dan gebeurt er iets, bijvoorbeeld dat een lamp aangaat."
+      },
+      {
+        "term": "Lichtsensor",
+        "uitleg": "Een sensor die meet hoeveel licht er is en daar een getal van maakt. Hier loopt dat van 0 (donker) tot 255 (fel)."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Zet de grens op **20**. Op welke uren is de lamp aan? Is dat wat je van een nachtlamp verwacht?",
@@ -26,33 +36,21 @@
     "kern": "Een sensor geeft een getal. Een drempel (grens) bepaalt wat het programma daarmee doet, en welke drempel goed is hangt af van je doel."
   },
   {
-    "component": "CodeSpoor",
-    "dia": 12,
-    "slug": "van-sensorwaarde-naar-procent",
-    "titel": "Van 0 tot 1023 naar procent",
-    "intro": "Een draaiknop geeft een getal van 0 tot 1023. Dat zegt je niet veel. Hier reken je het om naar procent. Links staat het programma met de regel die nu draait, rechts zie je de vakjes met waarden. Ga met **Volgende** door de regels.",
-    "opdrachten": [
-      {
-        "vraag": "Voorspel eerst: de knop geeft 512. Hoeveel procent is dat? Klik daarna op **Volgende** tot het antwoord er staat.",
-        "antwoord": "50 procent. 512 keer 100 is 51200, gedeeld door 1023 is bijna 50,05, en afgerond is dat 50. Je hebt een halve draai."
-      },
-      {
-        "vraag": "Waarom deel je door 1023?",
-        "antwoord": "1023 is het grootste getal dat de sensor kan geven. Waarde gedeeld door het maximum is het deel van het geheel. Keer 100 maakt er procent van."
-      },
-      {
-        "vraag": "Wat komt er uit als de sensor 0 geeft? En als hij 1023 geeft?",
-        "antwoord": "0 geeft 0 procent. 1023 geeft 1023 keer 100 gedeeld door 1023 is precies 100 procent. De uiterste standen komen dus uit op 0 en 100."
-      }
-    ],
-    "kern": "Om een sensorwaarde te begrijpen deel je hem door het maximum en vermenigvuldig je met 100. Dan wordt 0 tot 1023 een getal van 0 tot 100 procent."
-  },
-  {
     "component": "MicrobitSim",
     "dia": 11,
-    "slug": "van-0-tot-1023-naar-procent",
-    "titel": "Van 0 tot 1023 naar procent",
-    "intro": "Op pin 0 zit een draaiknop. De micro:bit leest hem als een getal van 0 tot en met 1023. Het programma rekent dat om naar procent: **procent = round(pin0 × 100 / 1023)**. Schuif aan de draaiknop en kijk naar de regel onder het display.",
+    "slug": "sensorwaarde-naar-procent",
+    "titel": "Sensorwaarde naar procent",
+    "intro": "Een sensor geeft een getal in zijn eigen bereik, en dat zegt je zelf niet veel. Een draaiknop op pin 0 van een micro:bit geeft bijvoorbeeld een getal van 0 tot en met 1023. Het programma rekent dat om naar procent met de formule **procent = round(pin0 × 100 / 1023)**. Schuif aan de draaiknop en kijk naar de regel onder het display.",
+    "begrippen": [
+      {
+        "term": "Pin",
+        "uitleg": "Een contactpunt van de micro:bit waar je iets op aansluit. Een draaiknop op pin 0 geeft een getal van 0 tot en met 1023, afhankelijk van hoe ver je draait."
+      },
+      {
+        "term": "Afronden",
+        "uitleg": "Een kommagetal veranderen in het dichtstbijzijnde hele getal. De functie `round` doet dat: 50,05 wordt 50."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: de draaiknop staat op 512. Hoeveel procent? Zet de schuif daarna op 512.",

@@ -2,38 +2,117 @@
   {
     "component": "Reis",
     "dia": 4,
-    "slug": "waar-zakt-het-gevoel",
-    "titel": "Waar zakt het gevoel?",
-    "intro": "Noor wil een afspraak bij een fietsenmaker via Fietsklaar (verzonnen). Er zijn vijf stappen. De lijnen laten zien hoe vier leerlingen denken dat ze zich voelt: boven is blij, onderin is boos. Voorspel eerst waar de lijnen het laagst zakken en klik dan op **Volgende**.",
+    "slug": "de-gevoelslijn",
+    "titel": "De gevoelslijn",
+    "intro": "Als je wilt weten waar een app lastig is, kijk je hoe iemand zich bij elke stap voelt. Dat teken je als een gevoelslijn: hoog is blij, laag is boos. Noor wil een afspraak maken bij een fietsenmaker via Fietsklaar (verzonnen). Er zijn vijf stappen. De lijnen laten zien hoe vier leerlingen denken dat ze zich voelt. Voorspel eerst waar de lijnen het laagst zakken en klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Gebruikersreis",
+        "uitleg": "De stappen die een gebruiker doorloopt om iets voor elkaar te krijgen, bijvoorbeeld een afspraak bij een fietsenmaker maken."
+      },
+      {
+        "term": "Framenummer",
+        "uitleg": "Het nummer dat op het frame (het metalen onderstel) van een fiets staat. Het is niet makkelijk te vinden."
+      },
+      {
+        "term": "Dalpunt",
+        "uitleg": "De stap waarop de gebruiker zich het slechtst voelt. Daar moet je beginnen met verbeteren."
+      }
+    ],
+    "onderschriften": [
+      "De vijf stappen van Noor, van Band is lek tot Fiets ophalen, met een lege gevoelsas: bovenaan blij, onderaan boos. Straks komen de lijnen van vier leerlingen.",
+      "Vier leerlingen tekenden hoe Noor zich voelt bij elke stap. De lijnen verschillen, maar vallen bijna allemaal op dezelfde plek weg.",
+      "Bij stap 3, Afspraak maken, zakken drie van de vier het diepst. Er zit iets in die stap dat bijna iedereen lastig vindt: het formulier met een account en een framenummer. Dat is het dalpunt."
+    ],
     "opdrachten": [
-      { "vraag": "Kijk naar de vier lijnen. Waar liggen ze het dichtst bij elkaar, en waar verschillen ze?", "antwoord": "De lijnen verschillen niet overal, maar bijna alle lijnen zakken op dezelfde plek: bij stap 3." },
-      { "vraag": "Ga naar de laatste stap. Hoeveel van de vier zakken het diepst bij stap 3, en wat is stap 3?", "antwoord": "Drie van de vier. Stap 3 is Afspraak maken: het formulier met een account en een framenummer." },
-      { "vraag": "Waarom zakken ze bijna allemaal op dezelfde plek, ook al verschillen de lijnen?", "antwoord": "Er zit iets in die stap dat bijna iedereen lastig vindt, het formulier. Dat noemen we een dalpunt." }
+      {
+        "vraag": "Kijk naar de vier lijnen. Waar liggen ze het dichtst bij elkaar, en waar verschillen ze?",
+        "antwoord": "De lijnen verschillen niet overal, maar bijna alle lijnen zakken op dezelfde plek: bij stap 3."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Hoeveel van de vier zakken het diepst bij stap 3, en wat is stap 3?",
+        "antwoord": "Drie van de vier. Stap 3 is Afspraak maken: het formulier met een account en een framenummer."
+      },
+      {
+        "vraag": "Waarom zakken ze bijna allemaal op dezelfde plek, ook al verschillen de lijnen?",
+        "antwoord": "Er zit iets in die stap dat bijna iedereen lastig vindt, het formulier. Dat noemen we een dalpunt."
+      }
     ],
     "kern": "De gevoelslijn van mensen verschilt, maar zakt vaak op dezelfde plek. Dat dalpunt is waar je moet gaan verbeteren."
   },
   {
     "component": "Reis",
     "dia": 7,
-    "slug": "doet-denkt-voelt",
-    "titel": "Per stap: doet, denkt, voelt",
-    "intro": "De reis van Noor in vijf stappen. Per stap noteer je drie dingen: wat ze doet, wat ze denkt en wat ze voelt. Voorspel de rij en klik dan op **Volgende**.",
-    "opdrachten": [
-      { "vraag": "Wat doet Noor bij stap 3, Afspraak maken? Waarom staat daar geen gevoel?", "antwoord": "Ze vult het formulier in. Bij Doet schrijf je op wat een camera kan zien, zonder oordeel." },
-      { "vraag": "Ga naar de rij Denkt. Welke gedachte van Noor bij stap 3 valt op?", "antwoord": "Waarom een account? Wat is een framenummer? Ze snapt niet waarom het formulier dit vraagt." },
-      { "vraag": "Wat voelt Noor bij stap 3?", "antwoord": "Gefrustreerd: één woord, gekozen uit wat je net las bij Denkt." }
+    "slug": "doet-denkt-en-voelt",
+    "titel": "Doet, denkt en voelt",
+    "intro": "Een gebruikersreis beschrijft per stap drie dingen: wat de gebruiker doet, wat hij denkt en wat hij voelt. Noor wil een afspraak bij een fietsenmaker maken via Fietsklaar (verzonnen). Hier zie je haar reis in vijf stappen. Voorspel de rij en klik dan op **Volgende**: eerst komt Doet, dan Denkt, dan Voelt.",
+    "begrippen": [
+      {
+        "term": "Gebruikersreis",
+        "uitleg": "De stappen die een gebruiker doorloopt om iets voor elkaar te krijgen, bijvoorbeeld een afspraak bij een fietsenmaker maken."
+      },
+      {
+        "term": "Framenummer",
+        "uitleg": "Het nummer dat op het frame (het metalen onderstel) van een fiets staat. Het is niet makkelijk te vinden."
+      }
     ],
-    "kern": "Een reis is een scenario in stappen. Bij elke stap schrijf je op wat de gebruiker doet (wat je ziet), denkt (in eigen woorden) en voelt (één woord)."
+    "onderschriften": [
+      "De vijf stappen van Noor: Band is lek, Werkplaats zoeken, Afspraak maken, Fiets brengen en Fiets ophalen. Straks komen drie rijen: wat ze doet, denkt en voelt.",
+      "Doet: wat een camera kan zien, zonder oordeel. Bij stap 3 vult ze het formulier in.",
+      "Denkt: wat in haar hoofd zit, in haar eigen woorden. Bij stap 3 denkt ze: Waarom een account? Wat is een framenummer?",
+      "Voelt: één woord. Bij stap 3 voelt ze zich gefrustreerd, een woord uit wat ze net dacht. Bij stap 5 is ze opgelucht."
+    ],
+    "opdrachten": [
+      {
+        "vraag": "Wat doet Noor bij stap 3, Afspraak maken? Waarom staat daar geen gevoel?",
+        "antwoord": "Ze vult het formulier in. Bij Doet schrijf je op wat een camera kan zien, zonder oordeel."
+      },
+      {
+        "vraag": "Ga naar de rij Denkt. Welke gedachte van Noor bij stap 3 valt op?",
+        "antwoord": "Waarom een account? Wat is een framenummer? Ze snapt niet waarom het formulier dit vraagt."
+      },
+      {
+        "vraag": "Wat voelt Noor bij stap 3?",
+        "antwoord": "Gefrustreerd: één woord, gekozen uit wat je net las bij Denkt."
+      }
+    ],
+    "kern": "Een gebruikersreis is een scenario in stappen. Bij elke stap schrijf je op wat de gebruiker doet (wat je ziet), denkt (in eigen woorden) en voelt (één woord)."
   },
   {
     "component": "Reis",
     "dia": 9,
-    "slug": "het-dalpunt-en-zijn-oorzaak",
-    "titel": "Het dalpunt en zijn oorzaak",
-    "intro": "De reis van Noor met alle drie de rijen. Met **Volgende** komt eerst de gevoelslijn (een cijfer van 1 tot 5 per stap), dan het dalpunt en dan de oorzaak.",
+    "slug": "dalpunt-en-oorzaak",
+    "titel": "Dalpunt en oorzaak",
+    "intro": "Op de reis van een gebruiker is er vaak één stap waarop hij zich het slechtst voelt: het dalpunt. Daar moet je eerst iets aan doen. Maar waarom is het daar zo? De oorzaak vind je in wat de gebruiker denkt. Hier zie je de reis van Noor bij Fietsklaar (verzonnen), met wat ze doet, denkt en voelt. Met **Volgende** komt eerst de gevoelslijn (een cijfer van 1 tot 5 per stap), dan het dalpunt en dan de oorzaak.",
+    "begrippen": [
+      {
+        "term": "Gebruikersreis",
+        "uitleg": "De stappen die een gebruiker doorloopt om iets voor elkaar te krijgen, bijvoorbeeld een afspraak bij een fietsenmaker maken."
+      },
+      {
+        "term": "Framenummer",
+        "uitleg": "Het nummer dat op het frame (het metalen onderstel) van een fiets staat. Het is niet makkelijk te vinden."
+      },
+      {
+        "term": "Gevoelslijn",
+        "uitleg": "Een lijn die per stap het gevoel van de gebruiker laat zien, als cijfer van 1 (boos) tot 5 (blij)."
+      }
+    ],
+    "onderschriften": [
+      "De reis van Noor in vijf stappen, met per stap wat ze doet, denkt en voelt. Waar voelt ze zich het slechtst?",
+      "De gevoelslijn: elk gevoel is een cijfer van 1 (boos) tot 5 (blij). Noor begint met 2, zakt naar 1 bij stap 3 en eindigt met 5 bij stap 5.",
+      "Het dalpunt: stap 3, Afspraak maken, met cijfer 1 (gefrustreerd). Hier voelt ze zich het slechtst.",
+      "De oorzaak, gemarkeerd bij Denkt: Waarom een account? Wat is een framenummer? Ze snapt niet waarom het formulier dit vraagt. De oorzaak zit in wat ze denkt en niet in het formulier zelf."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: welke stap krijgt het laagste cijfer? Ga dan door tot de lijn er staat.", "antwoord": "Stap 3, Afspraak maken: cijfer 1 (gefrustreerd). De hoogste is stap 5: opgelucht, 5." },
-      { "vraag": "Waar zoek je de oorzaak van het dalpunt: in Doet, Denkt of Voelt? Ga naar de laatste stap.", "antwoord": "In Denkt. Ze snapt niet waarom het formulier een account en een framenummer vraagt. Dat is de oorzaak, niet het formulier zelf." }
+      {
+        "vraag": "Voorspel eerst: welke stap krijgt het laagste cijfer? Ga dan door tot de lijn er staat.",
+        "antwoord": "Stap 3, Afspraak maken: cijfer 1 (gefrustreerd). De hoogste is stap 5: opgelucht, 5."
+      },
+      {
+        "vraag": "Waar zoek je de oorzaak van het dalpunt: in Doet, Denkt of Voelt? Ga naar de laatste stap.",
+        "antwoord": "In Denkt. Ze snapt niet waarom het formulier een account en een framenummer vraagt. Dat is de oorzaak, niet het formulier zelf."
+      }
     ],
     "kern": "Het dalpunt is de stap met het laagste gevoel. De oorzaak vind je in wat de gebruiker denkt."
   },
@@ -42,11 +121,40 @@
     "dia": 11,
     "slug": "van-dalpunt-naar-ontwerpidee",
     "titel": "Van dalpunt naar ontwerpidee",
-    "intro": "Het dalpunt en zijn oorzaak staan al in de reis van Noor. Nu bedenk je wat je verandert. Voorspel eerst wat jij zou doen. Met **Volgende** zie je het ontwerpidee, het effect en het meetteken.",
+    "intro": "Als je het dalpunt en de oorzaak kent, bedenk je wat je verandert: een ontwerpidee. Een goed idee zegt ook welk effect je verwacht en wat je in een test kunt meten om dat te controleren. Hier staat de reis van Noor bij Fietsklaar (verzonnen), met het dalpunt bij stap 3: ze snapt niet waarom het formulier een account en een framenummer vraagt. Voorspel eerst wat jij zou doen. Met **Volgende** zie je het ontwerpidee, het effect en het meetteken.",
+    "begrippen": [
+      {
+        "term": "Gebruikersreis",
+        "uitleg": "De stappen die een gebruiker doorloopt om iets voor elkaar te krijgen, bijvoorbeeld een afspraak bij een fietsenmaker maken."
+      },
+      {
+        "term": "Framenummer",
+        "uitleg": "Het nummer dat op het frame (het metalen onderstel) van een fiets staat. Het is niet makkelijk te vinden."
+      },
+      {
+        "term": "Meetteken",
+        "uitleg": "Iets wat je in een test kunt tellen of zien, zoals het aantal tikken, zodat je kunt controleren of het ontwerpidee werkt."
+      }
+    ],
+    "onderschriften": [
+      "De reis van Noor met het dalpunt bij stap 3, Afspraak maken. Welke verandering zou jij bedenken?",
+      "Ontwerpidee: afspraak zonder account, en het framenummer is niet verplicht. Het past bij de oorzaak: Noor snapte niet waarom het formulier dit vroeg.",
+      "Effect: je verwacht dat Noor minder stappen nodig heeft (doen) en minder ergernis voelt (voelen).",
+      "Meetteken in de test: het aantal tikken tot de bevestiging, en of de tester afhaakt. Zo kun je controleren of je verwachting klopt."
+    ],
     "opdrachten": [
-      { "vraag": "Wat is het ontwerpidee, en waarom past het bij de oorzaak?", "antwoord": "Afspraak zonder account, en het framenummer is niet verplicht. De oorzaak was dat Noor niet snapte waarom het formulier dit vraagt." },
-      { "vraag": "Wat is het verwachte effect, in denken, doen of voelen?", "antwoord": "Op doen: minder stappen. Op voelen: minder ergernis." },
-      { "vraag": "Wat is het meetteken, en waarom is het nodig?", "antwoord": "Het aantal tikken tot de bevestiging, en of de tester afhaakt. Zonder meetteken is het idee alleen een wens." }
+      {
+        "vraag": "Wat is het ontwerpidee, en waarom past het bij de oorzaak?",
+        "antwoord": "Afspraak zonder account, en het framenummer is niet verplicht. De oorzaak was dat Noor niet snapte waarom het formulier dit vraagt."
+      },
+      {
+        "vraag": "Wat is het verwachte effect, in denken, doen of voelen?",
+        "antwoord": "Op doen: minder stappen. Op voelen: minder ergernis."
+      },
+      {
+        "vraag": "Wat is het meetteken, en waarom is het nodig?",
+        "antwoord": "Het aantal tikken tot de bevestiging, en of de tester afhaakt. Zonder meetteken is het idee alleen een wens."
+      }
     ],
     "kern": "Een goed ontwerpidee heeft een effect en een meetteken: iets wat je in een test kunt tellen of zien."
   }

@@ -3,8 +3,18 @@
     "component": "Hardop",
     "dia": 4,
     "slug": "de-hardoptoets",
-    "titel": "De hardoptoets: werkt het nog als je het zegt?",
-    "intro": "Vijf verzonnen ontwerpen. Bij elk ontwerp stel je één vraag: werkt het nog als de maker hardop zegt wat hij doet? Beslis eerst zelf, klik dan op **Volgende**. Dan zie je wat de maker zegt en of het nog werkt. Onderaan komt een rij met de uitkomsten.",
+    "titel": "De hardoptoets",
+    "intro": "Hoe weet je of een ontwerp eerlijk is? Een toets: zeg hardop wat het ontwerp doet. Werkt het dan nog, dan is het eerlijk. Werkt het alleen als je het niet merkt, dan is het manipuleren. Hier zie je vijf verzonnen ontwerpen. Bij elk ontwerp stel je één vraag: werkt het nog als de maker hardop zegt wat hij doet? Beslis eerst zelf en klik dan op **Volgende**. Dan zie je wat de maker zegt en of het nog werkt. Onderaan komt een rij met de uitkomsten.",
+    "begrippen": [
+      {
+        "term": "Manipuleren",
+        "uitleg": "Iemand een kant op duwen op een manier die alleen werkt omdat hij het niet merkt, of die tegen zijn eigen doel ingaat. Overtuigen kan dat wel hardop."
+      },
+      {
+        "term": "Ontwerpkeuze",
+        "uitleg": "Iets wat de ontwerper bewust zo maakt, zoals een knop, een tekst of een volgorde."
+      }
+    ],
     "opdrachten": [
       {
         "vraag": "Beslis bij elk ontwerp eerst: ja of nee. Klik dan door. Hoeveel werken nog en hoeveel niet?",
@@ -16,7 +26,7 @@
       },
       {
         "vraag": "Wat hebben de drie ontwerpen die niet werken met elkaar gemeen?",
-        "antwoord": "Ze rekenen erop dat de gebruiker het niet merkt of niet doorheeft. Ontwerpen die wel werken, kunnen ook als de gebruiker weet hoe ze werken."
+        "antwoord": "Ze rekenen erop dat de gebruiker het niet merkt of niet doorheeft. Ontwerpen die wel werken, werken ook als de gebruiker weet hoe ze werken."
       }
     ],
     "kern": "Een eerlijk ontwerp werkt ook als de maker hardop zegt wat hij doet. Werkt het alleen als je het niet merkt, dan is het manipuleren."
@@ -24,9 +34,30 @@
   {
     "component": "Toetsen",
     "dia": 13,
-    "slug": "drie-toetsen-en-een-herontwerp",
-    "titel": "Drie toetsen en een herontwerp",
-    "intro": "Fitrun (verzonnen) geeft een gratis proefweek en rekent daarna automatisch. Je legt drie toetsen aan: hardop, mijn doel en uitweg. Klik op **Volgende** voor elke toets, dan het oordeel en dan het herontwerp.",
+    "slug": "drie-toetsen-voor-eerlijk-ontwerp",
+    "titel": "Drie toetsen voor eerlijk ontwerp",
+    "intro": "Je kunt een ontwerp met drie vragen beoordelen: werkt het nog als de maker het hardop zegt (hardop), helpt het mij iets te halen wat ik zelf wil (mijn doel) en is nee zeggen even makkelijk als ja (uitweg)? Zakt een ontwerp, dan kun je het herontwerpen: het doel van de maker blijft, de methode verandert. Fitrun (verzonnen) geeft een gratis proefweek en rekent daarna automatisch. Klik op **Volgende** voor elke toets, dan het oordeel en dan het herontwerp.",
+    "begrippen": [
+      {
+        "term": "Manipuleren",
+        "uitleg": "Iemand een kant op duwen op een manier die alleen werkt omdat hij het niet merkt, of die tegen zijn eigen doel ingaat. Overtuigen kan dat wel hardop."
+      },
+      {
+        "term": "Herontwerp",
+        "uitleg": "Hetzelfde ontwerp opnieuw maken, zodat het de drie toetsen wel haalt, zonder dat de maker zijn doel kwijtraakt."
+      }
+    ],
+    "onderschriften": [
+      "Fitrun, een verzonnen app, geeft een gratis proefweek en rekent daarna automatisch. We leggen drie toetsen aan.",
+      "Toets 1, hardop: werkt het nog als de maker het hardop zegt? De maker rekent erop dat je vergeet op te zeggen. Zegt hij dat hardop, dan werkt het niet meer: je zet een herinnering. Zakt.",
+      "Toets 2, mijn doel: helpt het mij iets te halen wat ik zelf wil? Gratis proberen wil de gebruiker zelf. Slaagt.",
+      "Toets 3, uitweg: is nee zeggen even makkelijk als ja? Opzeggen kan alleen in de winkel. Zakt.",
+      "Het oordeel: manipuleren, want twee van de drie toetsen zakken.",
+      "Het herontwerp: op dag 6 een melding met de prijs (9,99 per maand) en opzeggen kost één tik. Het doel van de maker blijft, de methode verandert."
+    ],
+    "props": {
+      "kort": false
+    },
     "opdrachten": [
       {
         "vraag": "Bij toets 1 (hardop): wat zou de maker hardop zeggen en werkt het dan nog?",
@@ -41,9 +72,6 @@
         "antwoord": "Het doel van de maker blijft: abonnees krijgen. De methode verandert: op dag 6 een melding met de prijs, en opzeggen kost één tik. De maker krijgt waarschijnlijk minder abonnees, maar de toetsen slagen."
       }
     ],
-    "kern": "Een ontwerp is manipulerend als het zakt voor de toets hardop of uitweg. Het doel van de maker mag blijven. Verander de methode.",
-    "props": {
-      "kort": false
-    }
+    "kern": "Een ontwerp is manipulerend als het zakt voor de toets hardop of uitweg. Het doel van de maker mag blijven. Verander de methode."
   }
 ]

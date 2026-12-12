@@ -2,25 +2,73 @@
   {
     "component": "RuisMeter",
     "dia": 4,
-    "slug": "een-sensor-op-tafel-meet-steeds-iets-anders",
-    "titel": "Een sensor die stilligt en toch wisselt",
-    "intro": "Een sensor ligt stil op tafel en meet tien keer. Met elke stap komen er twee metingen bij, als stippen op een getallenlijn. Ga met **Volgende** door de stappen en kijk waar de stippen terechtkomen.",
+    "slug": "ruis-in-metingen",
+    "titel": "Ruis in metingen",
+    "intro": "Een sensor die stilligt op tafel, zou steeds hetzelfde getal moeten geven. In werkelijkheid verschilt elke meting een klein beetje. Dat toeval heet ruis, en daarom zegt één meting nooit precies wat de echte waarde is. Hier meet een sensor tien keer, en met elke stap komen er twee metingen bij als stippen op een getallenlijn. Ga met **Volgende** door de stappen en kijk waar de stippen terechtkomen.",
+    "begrippen": [
+      {
+        "term": "Ruis",
+        "uitleg": "Het kleine toeval in metingen. Een sensor die stilligt, geeft toch elke keer een net iets ander getal."
+      },
+      {
+        "term": "Gemiddelde",
+        "uitleg": "Alle getallen bij elkaar opgeteld, gedeeld door hoeveel het er zijn. Het gemiddelde van 2, 4 en 6 is 12 gedeeld door 3, dus 4."
+      }
+    ],
+    "onderschriften": [
+      "Een lege getallenlijn. De sensor ligt stil op tafel. Straks verschijnen de metingen als stippen.",
+      "De eerste twee metingen: 204 en 207. Al meteen zijn ze niet gelijk, terwijl er niets verandert.",
+      "Twee metingen erbij: 202 en 205. De stippen liggen nu tussen 202 en 207.",
+      "Nog twee: 203 en 206. De metingen blijven wisselen.",
+      "Nog twee: 201 en 204. Er komt een nieuwe laagste meting, 201.",
+      "Nog twee: 206 en 202. Alle tien metingen staan er nu: van 201 tot en met 207.",
+      "De gele streep staat op het gemiddelde van de tien metingen: 204. Hij ligt in het midden van de stippen en zit waarschijnlijk dicht bij de echte waarde."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: de sensor ligt stil. Geeft hij tien keer hetzelfde getal? Klik door tot alle metingen er staan.", "antwoord": "Nee. De metingen lopen van 201 tot en met 207, ook al verandert er niets aan wat gemeten wordt. Dat verschil heet ruis." },
-      { "vraag": "Klik naar de laatste stap. Waar staat de gele streep, en wat is dat voor getal?", "antwoord": "Bij 204: het gemiddelde van de tien metingen. De streep ligt in het midden van de stippen." },
-      { "vraag": "Welke van de metingen is de 'goede'? Kun je dat weten uit één enkele meting?", "antwoord": "Dat kun je niet weten. Eén meting kan er een paar naast zitten, en je ziet dat niet aan het getal zelf. Daarom meet je vaker." }
+      {
+        "vraag": "Voorspel eerst: de sensor ligt stil. Geeft hij tien keer hetzelfde getal? Klik door tot alle metingen er staan.",
+        "antwoord": "Nee. De metingen lopen van 201 tot en met 207, ook al verandert er niets aan wat gemeten wordt. Dat verschil heet ruis."
+      },
+      {
+        "vraag": "Klik naar de laatste stap. Waar staat de gele streep, en wat is dat voor getal?",
+        "antwoord": "Bij 204: het gemiddelde van de tien metingen. De streep ligt in het midden van de stippen."
+      },
+      {
+        "vraag": "Welke van de metingen is de 'goede'? Kun je dat weten uit één enkele meting?",
+        "antwoord": "Dat kun je niet weten. Eén meting kan er een paar naast zitten, en je ziet dat niet aan het getal zelf. Daarom meet je vaker."
+      }
     ],
     "kern": "Een sensor geeft nooit precies hetzelfde getal, ook als er niets verandert. Dat heet ruis. Het gemiddelde van veel metingen ligt dicht bij de echte waarde."
   },
   {
     "component": "RuisMeter",
     "dia": 7,
-    "slug": "spreiding-van-metingen",
-    "titel": "Hoe groot is de ruis? De spreiding",
-    "intro": "Dezelfde tien metingen staan er nu allemaal. Met één stap erbij zie je een haak boven de stippen. Die laat zien hoe ver de metingen uit elkaar liggen.",
+    "slug": "de-spreiding-van-metingen",
+    "titel": "De spreiding van metingen",
+    "intro": "Ruis kun je meten: hoe ver liggen de metingen uit elkaar? Dat getal heet de spreiding. Hier staan dezelfde tien metingen van een sensor die stilligt, als stippen op een getallenlijn. Klik op **Volgende** en kijk wat er boven de stippen verschijnt.",
+    "begrippen": [
+      {
+        "term": "Ruis",
+        "uitleg": "Het kleine toeval in metingen. Een sensor die stilligt, geeft toch elke keer een net iets ander getal."
+      },
+      {
+        "term": "Spreiding",
+        "uitleg": "Hoe ver metingen uit elkaar liggen: de grootste meting min de kleinste. Een spreiding van 0 betekent dat alle metingen gelijk zijn."
+      }
+    ],
+    "onderschriften": [
+      "Tien metingen van een stilliggende sensor. De kleinste is 201, de grootste 207.",
+      "De haak loopt van de kleinste meting (201) tot de grootste (207). De spreiding is 207 − 201 = 6. Hoe groter de spreiding, hoe meer ruis."
+    ],
     "opdrachten": [
-      { "vraag": "Klik op **Volgende**. Welk getal staat er bij de spreiding, en hoe komt het eruit?", "antwoord": "6. Het is de grootste meting min de kleinste: 207 min 201." },
-      { "vraag": "Bedenk: wat betekent een spreiding van 0?", "antwoord": "Dan geven alle metingen precies hetzelfde getal: geen ruis. Hoe groter de spreiding, hoe meer ruis." }
+      {
+        "vraag": "Klik op **Volgende**. Welk getal staat er bij de spreiding, en hoe komt het eruit?",
+        "antwoord": "6. Het is de grootste meting min de kleinste: 207 min 201."
+      },
+      {
+        "vraag": "Bedenk: wat betekent een spreiding van 0?",
+        "antwoord": "Dan geven alle metingen precies hetzelfde getal: geen ruis. Hoe groter de spreiding, hoe meer ruis."
+      }
     ],
     "kern": "De spreiding is de grootste meting min de kleinste. Het is een getal voor hoeveel ruis er is."
   },
@@ -28,50 +76,135 @@
     "component": "Middelen",
     "slug": "meer-metingen-minder-ruis",
     "titel": "Meer metingen, minder ruis",
-    "intro": "Dezelfde sensor meet op drie manieren, elk twaalf keer. Elke rij stippen is één manier. De gele streep is de echte waarde, 204. Rechts staat de spreiding, en onder de naam hoe lang het meten duurt. Klik op **Volgende** voor de volgende rij.",
+    "intro": "Je kunt ruis verkleinen door vaker te meten en het gemiddelde te nemen. Hier meet dezelfde sensor op drie manieren, elk twaalf keer: één meting, het gemiddelde van 4 metingen en het gemiddelde van 16. Elke rij stippen is één manier. De gele streep is de echte waarde, 204. Rechts staat de spreiding, en onder de naam hoe lang het meten duurt. Klik op **Volgende** voor de volgende rij.",
+    "begrippen": [
+      {
+        "term": "Ruis",
+        "uitleg": "Het kleine toeval in metingen. Een sensor die stilligt, geeft toch elke keer een net iets ander getal."
+      },
+      {
+        "term": "Gemiddelde",
+        "uitleg": "Alle getallen bij elkaar opgeteld, gedeeld door hoeveel het er zijn. Het gemiddelde van 2, 4 en 6 is 12 gedeeld door 3, dus 4."
+      },
+      {
+        "term": "Spreiding",
+        "uitleg": "Hoe ver metingen uit elkaar liggen: de grootste meting min de kleinste. Een spreiding van 0 betekent dat alle metingen gelijk zijn."
+      }
+    ],
+    "onderschriften": [
+      "Onder de getallenlijn komen drie rijen met twaalf stippen. Elke stip is één uitkomst. De gele streep is de echte waarde, 204.",
+      "Rij 1: twaalf keer één meting (10 ms per uitkomst). De stippen liggen van 200 tot 210 verspreid: spreiding 10.",
+      "Rij 2: twaalf keer het gemiddelde van 4 metingen (40 ms per uitkomst). De stippen liggen dichter bij 204: spreiding 4,5.",
+      "Rij 3: twaalf keer het gemiddelde van 16 metingen (160 ms per uitkomst). De stippen liggen bijna op de gele streep: spreiding 2,4. Meer metingen geven minder ruis, maar kosten meer tijd."
+    ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: als je het gemiddelde van 4 metingen neemt, liggen de stippen dan verder uit elkaar, even ver of dichter bij elkaar? Klik daarna.", "antwoord": "Dichter bij elkaar. De losse metingen hebben een spreiding van 10, de gemiddelden van 4 een spreiding van 4,5." },
-      { "vraag": "Ga door naar de derde rij, het gemiddelde van 16. Hoe groot is de spreiding nu?", "antwoord": "Ongeveer 2,4. Meer metingen middelen geeft minder ruis. De stippen liggen bijna allemaal bij de gele streep." },
-      { "vraag": "Kijk naar de tijd per rij. Wat kost het middelen?", "antwoord": "Tijd: 10 ms voor één meting, 40 ms voor 4 en 160 ms voor 16. Je wint nauwkeurigheid en je betaalt met tijd." },
-      { "vraag": "Is de ruis bij 16 metingen weg?", "antwoord": "Nee. Hij is kleiner, maar niet nul: de spreiding is nog steeds 2,4." }
+      {
+        "vraag": "Voorspel eerst: als je het gemiddelde van 4 metingen neemt, liggen de stippen dan verder uit elkaar, even ver of dichter bij elkaar? Klik daarna.",
+        "antwoord": "Dichter bij elkaar. De losse metingen hebben een spreiding van 10, de gemiddelden van 4 een spreiding van 4,5."
+      },
+      {
+        "vraag": "Ga door naar de derde rij, het gemiddelde van 16. Hoe groot is de spreiding nu?",
+        "antwoord": "Ongeveer 2,4. Meer metingen middelen geeft minder ruis. De stippen liggen bijna allemaal bij de gele streep."
+      },
+      {
+        "vraag": "Kijk naar de tijd per rij. Wat kost het middelen?",
+        "antwoord": "Tijd: 10 ms voor één meting, 40 ms voor 4 en 160 ms voor 16. Je wint nauwkeurigheid en je betaalt met tijd."
+      },
+      {
+        "vraag": "Is de ruis bij 16 metingen weg?",
+        "antwoord": "Nee. Hij is kleiner, maar niet nul: de spreiding is nog steeds 2,4."
+      }
     ],
     "kern": "Het gemiddelde van meer metingen heeft minder ruis, maar het kost meer tijd. De ruis wordt kleiner en gaat nooit helemaal weg."
   },
   {
     "component": "CodeSpoor",
     "dia": 10,
-    "slug": "zo-middelt-de-computer-vier-metingen",
-    "titel": "Zo middelt de computer vier metingen",
-    "intro": "Een lus meet vier keer en telt de metingen op. Links staat de code met de regel die nu draait. Rechts zie je de vakjes met `totaal`, `ronde` en `gemiddelde`. Ga met **Volgende** regel voor regel door het programma.",
+    "slug": "middelen-in-code",
+    "titel": "Middelen in code",
+    "intro": "Om ruis te verkleinen meet een programma een paar keer en neemt het het gemiddelde: alle metingen bij elkaar opgeteld, gedeeld door het aantal metingen. Hier doet een lus dat vier keer. Links staat de code met de regel die nu draait. De functie `pin0.read_analog()` leest de sensor als een getal. Rechts zie je de vakjes met `totaal`, `ronde` en `gemiddelde`. Ga met **Volgende** regel voor regel door het programma.",
+    "begrippen": [
+      {
+        "term": "Gemiddelde",
+        "uitleg": "Alle getallen bij elkaar opgeteld, gedeeld door hoeveel het er zijn. Het gemiddelde van 2, 4 en 6 is 12 gedeeld door 3, dus 4."
+      },
+      {
+        "term": "Lus",
+        "uitleg": "Met `for ronde in range(4)` herhaalt het programma de regels eronder vier keer. De variabele `ronde` telt de keren: 0, 1, 2 en 3."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Hoe groot is `totaal` na de eerste, de tweede en de derde meting?", "antwoord": "Na de eerste meting 204, na de tweede 411 (204 plus 207), na de derde 613 (411 plus 202). Bij elke ronde komt de nieuwe meting erbij." },
-      { "vraag": "Wat is het gemiddelde aan het eind, en hoe rekent het programma dat uit?", "antwoord": "204,5. Het totaal na vier metingen is 818, en 818 gedeeld door het aantal metingen (4) is 204,5." },
-      { "vraag": "Je wilt 16 metingen in plaats van 4. Wat moet je in de code veranderen?", "antwoord": "Het getal 4 op twee plaatsen: in `range(4)` en bij `totaal / 4`. Vergeet je er één, dan klopt het gemiddelde niet." }
+      {
+        "vraag": "Hoe groot is `totaal` na de eerste, de tweede en de derde meting?",
+        "antwoord": "Na de eerste meting 204, na de tweede 411 (204 plus 207), na de derde 613 (411 plus 202). Bij elke ronde komt de nieuwe meting erbij."
+      },
+      {
+        "vraag": "Wat is het gemiddelde aan het eind, en hoe rekent het programma dat uit?",
+        "antwoord": "204,5. Het totaal na vier metingen is 818, en 818 gedeeld door het aantal metingen (4) is 204,5."
+      },
+      {
+        "vraag": "Je wilt 16 metingen in plaats van 4. Wat moet je in de code veranderen?",
+        "antwoord": "Het getal 4 op twee plaatsen: in `range(4)` en bij `totaal / 4`. Vergeet je er één, dan klopt het gemiddelde niet."
+      }
     ],
     "kern": "Middelen is: alle metingen optellen en delen door het aantal metingen. Dat aantal staat in de lus en bij het delen."
   },
   {
     "component": "IjkLijn",
-    "slug": "ijken-met-twee-punten",
-    "titel": "Ijken: van ruw getal naar graden",
-    "intro": "Een sensor geeft een ruw getal, maar jij wilt graden. Om dat om te rekenen heb je twee ijkpunten nodig: plekken waarvan je de echte temperatuur weet. Ga met **Volgende** door de stappen. Horizontaal staat de ruwe waarde, verticaal de graden.",
+    "slug": "ijken-van-een-sensor",
+    "titel": "Ijken van een sensor",
+    "intro": "Een sensor geeft een ruw getal, maar jij wilt graden. Om dat om te rekenen moet je de sensor ijken: je meet op twee plekken waarvan je de echte temperatuur weet, de ijkpunten. Ga met **Volgende** door de stappen. Horizontaal staat de ruwe waarde van de sensor, verticaal de graden.",
+    "begrippen": [
+      {
+        "term": "Ijken",
+        "uitleg": "Een sensor afstellen door hem te meten bij twee situaties waarvan je de echte waarde weet, zoals ijswater (0 graden) en water van 40 graden. Zo weet je welk ruw getal bij welke temperatuur hoort."
+      },
+      {
+        "term": "Ruwe waarde",
+        "uitleg": "Het getal dat de sensor zelf geeft, voordat je het hebt omgerekend naar een eenheid die jij begrijpt, zoals graden."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Wat zijn de twee ijkpunten, en wat geeft de sensor daar?", "antwoord": "In ijswater (0 graden) geeft de sensor 140. In water van 40 graden geeft hij 268." },
-      { "vraag": "Voorspel eerst: de sensor geeft 236. Hoeveel graden is dat? Klik daarna naar de laatste stap.", "antwoord": "30 graden. Van 140 naar 236 is 96 omhoog, en van 140 naar 268 is 128 omhoog. 96 is driekwart van 128, en driekwart van 40 graden is 30." },
-      { "vraag": "Waarom staat er een rechte lijn tussen de twee punten, en wat neem je daarmee aan?", "antwoord": "Met de lijn lees je elke tussenwaarde af. Je neemt aan dat de sensor overal even sterk reageert: elke stap in het ruwe getal is evenveel graden." }
+      {
+        "vraag": "Wat zijn de twee ijkpunten, en wat geeft de sensor daar?",
+        "antwoord": "In ijswater (0 graden) geeft de sensor 140. In water van 40 graden geeft hij 268."
+      },
+      {
+        "vraag": "Voorspel eerst: de sensor geeft 236. Hoeveel graden is dat? Klik daarna naar de laatste stap.",
+        "antwoord": "30 graden. Van 140 naar 236 is 96 omhoog, en van 140 naar 268 is 128 omhoog. 96 is driekwart van 128, en driekwart van 40 graden is 30."
+      },
+      {
+        "vraag": "Waarom staat er een rechte lijn tussen de twee punten, en wat neem je daarmee aan?",
+        "antwoord": "Met de lijn lees je elke tussenwaarde af. Je neemt aan dat de sensor overal even sterk reageert: elke stap in het ruwe getal is evenveel graden."
+      }
     ],
     "kern": "Ijken is twee punten meten waarvan je de echte waarde weet, en daartussen een rechte lijn trekken. Zo reken je elk ruw getal om naar graden."
   },
   {
     "component": "CodeSpoor",
     "dia": 13,
-    "slug": "ruwe-waarde-naar-graden",
-    "titel": "Zo rekent de computer ruw 236 om",
-    "intro": "Dezelfde omrekening als bij het ijken, nu in code. Je volgt het programma regel voor regel. Rechts zie je de waarden in de vakjes.",
+    "slug": "ijken-in-code",
+    "titel": "Ijken in code",
+    "intro": "Na het ijken kun je een ruwe waarde omrekenen naar graden. Hier is een sensor geijkt in ijswater (ruw 140 bij 0 graden) en in water van 40 graden (ruw 268). De sensor geeft nu 236. Links staat het programma met de regel die nu draait, rechts zie je de waarden in de vakjes. Ga met **Volgende** regel voor regel door het programma.",
+    "begrippen": [
+      {
+        "term": "Ijkpunten",
+        "uitleg": "Twee metingen waarvan je de echte temperatuur weet: ruw 140 bij 0 graden en ruw 268 bij 40 graden. Daarmee reken je elk ander ruw getal om naar graden."
+      }
+    ],
     "opdrachten": [
-      { "vraag": "Wat doet de regel met `verschil`, en waarom is die nodig?", "antwoord": "236 min 140 is 96. Je haalt het begin eraf: hoeveel hoger is de sensor dan bij ijswater? Bij ijswater hoort 0 graden." },
-      { "vraag": "Hoe komt het programma van 96 bij 30 graden?", "antwoord": "96 keer 40 gedeeld door 128 is 30. Over het hele bereik stijgt de sensor 128 (268 min 140), en dat is 40 graden. 96 is er een deel van." },
-      { "vraag": "Wat zou `graden` zijn als de sensor 140 gaf? En bij 268?", "antwoord": "Bij 140 is het verschil 0, dus 0 graden. Bij 268 is het verschil 128, dus 128 keer 40 gedeeld door 128 is 40 graden. De twee ijkpunten komen er dus precies uit." }
+      {
+        "vraag": "Wat doet de regel met `verschil`, en waarom is die nodig?",
+        "antwoord": "236 min 140 is 96. Je haalt het begin eraf: hoeveel hoger is de sensor dan bij ijswater? Bij ijswater hoort 0 graden."
+      },
+      {
+        "vraag": "Hoe komt het programma van 96 bij 30 graden?",
+        "antwoord": "96 keer 40 gedeeld door 128 is 30. Over het hele bereik stijgt de sensor 128 (268 min 140), en dat is 40 graden. 96 is er een deel van."
+      },
+      {
+        "vraag": "Wat zou `graden` zijn als de sensor 140 gaf? En bij 268?",
+        "antwoord": "Bij 140 is het verschil 0, dus 0 graden. Bij 268 is het verschil 128, dus 128 keer 40 gedeeld door 128 is 40 graden. De twee ijkpunten komen er dus precies uit."
+      }
     ],
     "kern": "Eerst het begin eraf, dan de verhouding: (ruw min het ruwe getal bij 0 graden) keer de graden, gedeeld door het bereik van de sensor."
   }

@@ -21,7 +21,7 @@ const regels = [
   ['q1', '1', '1', '→', 'q1'],
 ]
 const zinnen = [
-  'Dit is een Turingmachine. Wat herken je uit het spel?',
+  'Dit is een Turingmachine, een denkbeeldige rekenmachine. Hij heeft vier onderdelen.',
   'De band: een rij vakjes, elk met één symbool of leeg (_). Hij is aan twee kanten oneindig lang.',
   'De kop: staat op één vakje. Hij leest dat vakje, schrijft erin, en stapt één vakje naar links of rechts.',
   'De toestand: een naam, zoals q0. De machine weet alleen in welke toestand hij zit.',

@@ -1,9 +1,30 @@
 [
   {
     "component": "VierVersies",
-    "slug": "wanneer-is-het-computervredebreuk",
-    "titel": "Wanneer is het computervredebreuk?",
-    "intro": "Vier keer dezelfde situatie met een kleine verandering: Sam en Daans laptop. Met **Volgende** zie je eerst de vier versies en daarna per versie of er is binnengedrongen, of er schade is en wat het gevolg is.",
+    "slug": "computervredebreuk",
+    "titel": "Computervredebreuk",
+    "begrippen": [
+      {
+        "term": "Computervredebreuk",
+        "uitleg": "In Nederland strafbaar: zonder toestemming binnendringen in een computer of account van een ander, bijvoorbeeld door een wachtwoord te raden."
+      },
+      {
+        "term": "Binnendringen",
+        "uitleg": "Een computer of account gebruiken waarvoor je geen toestemming hebt, ook al is het niet beveiligd of denk je er niets slechts mee te doen."
+      }
+    ],
+    "intro": "Wanneer is iets computervredebreuk? Dat hangt af van twee vragen: ben je zonder toestemming binnengedrongen, en is er schade? Hier zie je vier keer dezelfde situatie met een kleine verandering: Sam en Daans laptop. Met **Volgende** verschijnen eerst de vier versies, en daarna per versie of er is binnengedrongen, of er schade is en wat het gevolg is.",
+    "stappen": 7,
+    "onderschriften": [
+      "Er is nog niets te zien. Hier komen vier versies van dezelfde situatie met Sam en Daans laptop.",
+      "Versie 1: Sam kijkt mee over Daans schouder, de laptop staat open.",
+      "Versie 2: Sam raadt Daans wachtwoord en leest zijn chats.",
+      "Versie 3: Sam raadt het wachtwoord, ziet een gat in de beveiliging en vertelt dat meteen aan Daan.",
+      "Versie 4: Sam raadt het wachtwoord en wist Daans huiswerk.",
+      "Vraag 1: is er binnengedrongen zonder toestemming? Alleen bij versie 1 niet, want Sam doet niets op de computer. In de andere drie raadt hij het wachtwoord.",
+      "Vraag 2: is er schade? Alleen bij versie 4, want daar wist Sam Daans huiswerk.",
+      "Het gevolg: versie 1 is geen binnendringen. Versie 2 en 3 zijn strafbaar, ook zonder schade en met goede bedoelingen. Versie 4 is strafbaar, en Sam moet de schade betalen."
+    ],
     "opdrachten": [
       {
         "vraag": "Kijk naar de eerste versie (Sam kijkt mee over de schouder). Is dat binnendringen?",

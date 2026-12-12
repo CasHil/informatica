@@ -1,41 +1,111 @@
 [
   {
     "component": "Beurten",
-    "slug": "een-processor-meerdere-programmas",
-    "titel": "Eén processor, drie programma's: wie is aan de beurt?",
-    "intro": "Muziek, Chat en Spel hebben allemaal werk, maar de processor kan er maar één tegelijk doen. Elke rij is een programma. Een gekleurd blok betekent: dit programma had de processor. Elke stap met **Volgende** is één beurt.",
+    "slug": "beurten-van-de-processor",
+    "titel": "Beurten van de processor",
+    "intro": "Een computer heeft een **processor** die de opdrachten van programma's uitvoert, maar hij kan er maar één tegelijk doen. Toch lijken muziek, chat en een spel tegelijk te draaien. Dat komt doordat het **besturingssysteem** de processor in korte beurten verdeelt. Elke rij hieronder is een programma, een gekleurd blok betekent: dit programma had de processor. Klik op **Volgende**: elke klik is één beurt.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst de volgorde van de eerste drie beurten. Klik daarna drie keer op **Volgende**.", "antwoord": "Muziek, Chat, Spel. Het besturingssysteem geeft om de beurt iedereen die nog werk heeft één beurt." },
-      { "vraag": "Na welke beurt is Chat klaar? Wie krijgt daarna nog beurten?", "antwoord": "Na beurt 5 (Chat had 2 beurten nodig). Daarna wisselen alleen Muziek en Spel nog af." },
-      { "vraag": "Kijk naar de laatste twee beurten. Wie is dan aan de beurt, en waarom wisselt het niet meer?", "antwoord": "Spel krijgt beurt 8 en 9. Muziek en Chat zijn dan al klaar, dus er is niemand meer om af te wisselen." },
-      { "vraag": "Voor ons lijkt het of Muziek, Chat en Spel tegelijk draaien. Is dat zo?", "antwoord": "Nee. Er is steeds maar één programma aan de beurt. De beurten volgen elkaar zo snel op dat het lijkt alsof alles tegelijk gebeurt." }
+      {
+        "vraag": "Voorspel eerst de volgorde van de eerste drie beurten. Klik daarna drie keer op **Volgende**.",
+        "antwoord": "Muziek, Chat, Spel. Het besturingssysteem geeft om de beurt iedereen die nog werk heeft één beurt."
+      },
+      {
+        "vraag": "Na welke beurt is Chat klaar? Wie krijgt daarna nog beurten?",
+        "antwoord": "Na beurt 5 (Chat had 2 beurten nodig). Daarna wisselen alleen Muziek en Spel nog af."
+      },
+      {
+        "vraag": "Kijk naar de laatste twee beurten. Wie is dan aan de beurt, en waarom wisselt het niet meer?",
+        "antwoord": "Spel krijgt beurt 8 en 9. Muziek en Chat zijn dan al klaar, dus er is niemand meer om af te wisselen."
+      },
+      {
+        "vraag": "Voor ons lijkt het of Muziek, Chat en Spel tegelijk draaien. Is dat zo?",
+        "antwoord": "Nee. Er is steeds maar één programma aan de beurt. De beurten volgen elkaar zo snel op dat het lijkt alsof alles tegelijk gebeurt."
+      }
     ],
-    "kern": "Het besturingssysteem verdeelt de processor: elk programma krijgt kort een beurt. Het lijkt of alles tegelijk gebeurt, maar de processor doet steeds één ding."
+    "kern": "Het besturingssysteem verdeelt de processor: elk programma krijgt kort een beurt. Het lijkt of alles tegelijk gebeurt, maar de processor doet steeds één ding.",
+    "begrippen": [
+      {
+        "term": "Processor",
+        "uitleg": "Het onderdeel van de computer dat de opdrachten van programma's uitvoert. Hij doet er steeds één tegelijk."
+      },
+      {
+        "term": "Besturingssysteem",
+        "uitleg": "Het programma dat de computer beheert, zoals Windows, Android of iOS. Het verdeelt de processor en het geheugen over de programma's en regelt de apparaten."
+      },
+      {
+        "term": "Beurt",
+        "uitleg": "Een korte periode waarin één programma de processor mag gebruiken. Daarna is het volgende programma aan de beurt."
+      }
+    ]
   },
   {
     "component": "Vakken",
-    "slug": "elk-programma-eigen-geheugen",
-    "titel": "Elk programma krijgt eigen geheugen",
-    "intro": "Je ziet het werkgeheugen als een rij van twaalf genummerde vakjes. Het besturingssysteem verdeelt ze over de programma's die starten. Ga met **Volgende** door de stappen en kijk wie welke vakjes krijgt.",
+    "slug": "eigen-geheugen-per-programma",
+    "titel": "Eigen geheugen per programma",
+    "intro": "Alle programma's die draaien, gebruiken hetzelfde **werkgeheugen**. Als ze elkaars gegevens zouden kunnen veranderen, ging er veel mis. Daarom verdeelt het **besturingssysteem** het geheugen: elk programma krijgt eigen vakjes en mag alleen daarin schrijven. Je ziet het werkgeheugen als een rij van twaalf genummerde vakjes. Klik op **Volgende** en kijk wie welke vakjes krijgt en wat er gebeurt als een programma in een vakje van een ander wil schrijven.",
     "opdrachten": [
-      { "vraag": "Hoeveel vakjes krijgt elk programma, en welke vakjes zijn van Chat?", "antwoord": "Elk programma krijgt 3 vakjes. Chat heeft vakje 4, 5 en 6." },
-      { "vraag": "Voorspel: wat gebeurt er als Spel schrijft in vakje 5? Klik door tot stap 3.", "antwoord": "Het besturingssysteem weigert. Vakje 5 is van Chat, en een programma mag alleen in zijn eigen vakjes schrijven." },
-      { "vraag": "Op stap 4 wordt Spel gestopt. Wat gebeurt er met de vakjes van Spel, en merkt Chat er iets van?", "antwoord": "De vakjes 7, 8 en 9 zijn weer vrij. Chat merkt er niets van: zijn eigen vakjes blijven gewoon van hem." },
-      { "vraag": "Waarom is het slim dat het besturingssysteem dit bewaakt, en niet de programma's zelf?", "antwoord": "Dan kan één programma dat fout gaat of kwaad wil de gegevens van de andere programma's niet kapotmaken." }
+      {
+        "vraag": "Hoeveel vakjes krijgt elk programma, en welke vakjes zijn van Chat?",
+        "antwoord": "Elk programma krijgt 3 vakjes. Chat heeft vakje 4, 5 en 6."
+      },
+      {
+        "vraag": "Voorspel: wat gebeurt er als Spel schrijft in vakje 5? Klik door tot stap 3.",
+        "antwoord": "Het besturingssysteem weigert. Vakje 5 is van Chat, en een programma mag alleen in zijn eigen vakjes schrijven."
+      },
+      {
+        "vraag": "Op stap 4 wordt Spel gestopt. Wat gebeurt er met de vakjes van Spel, en merkt Chat er iets van?",
+        "antwoord": "De vakjes 7, 8 en 9 zijn weer vrij. Chat merkt er niets van: zijn eigen vakjes blijven gewoon van hem."
+      },
+      {
+        "vraag": "Waarom is het slim dat het besturingssysteem dit bewaakt, en niet de programma's zelf?",
+        "antwoord": "Dan kan één programma dat fout gaat of kwaad wil de gegevens van de andere programma's niet kapotmaken."
+      }
     ],
-    "kern": "Het besturingssysteem geeft elk programma eigen stukjes geheugen en weigert schrijven in het geheugen van een ander. Zo kan één programma de rest niet in de war brengen."
+    "kern": "Het besturingssysteem geeft elk programma eigen stukjes geheugen en weigert schrijven in het geheugen van een ander. Zo kan één programma de rest niet in de war brengen.",
+    "begrippen": [
+      {
+        "term": "Werkgeheugen",
+        "uitleg": "Het snelle geheugen van de computer waarin staat wat op dit moment open is, zoals de programma's die draaien."
+      },
+      {
+        "term": "Besturingssysteem",
+        "uitleg": "Het programma dat de computer beheert, zoals Windows, Android of iOS. Het verdeelt de processor en het geheugen over de programma's en regelt de apparaten."
+      }
+    ]
   },
   {
     "component": "Keten",
-    "slug": "een-app-vraagt-het-besturingssysteem",
-    "titel": "Wat gebeurt er als een app een foto opslaat?",
-    "intro": "Drie lagen onder elkaar: de foto-app, het besturingssysteem en de opslag. De laag die iets zegt, kleurt geel. Onderaan staat de gedachte bij de stap. Ga met **Volgende** door de stappen.",
+    "slug": "app-en-besturingssysteem",
+    "titel": "App en besturingssysteem",
+    "intro": "Een app mag niet zelf bij de onderdelen van de computer, zoals de opslag. Hij vraagt het aan het **besturingssysteem**, dat controleert of het mag en de opslag aanstuurt. Hier sla je een foto op. Je ziet drie lagen onder elkaar: de foto-app, het besturingssysteem en de opslag. De laag die iets zegt, kleurt geel en onderaan staat wat er gebeurt. Klik op **Volgende**.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: mag de foto-app zelf bij de opslag? Klik daarna op **Volgende**.", "antwoord": "Nee. De app vraagt het besturingssysteem: 'Opslaan: foto.jpg'." },
-      { "vraag": "Wat controleert het besturingssysteem voordat het de opslag aanstuurt?", "antwoord": "Of dit programma mag schrijven, of er plek is en in welke map het bestand komt." },
-      { "vraag": "In welke volgorde zeggen de lagen iets, van begin tot einde?", "antwoord": "App, besturingssysteem, opslag, besturingssysteem, app. De vraag gaat omlaag, het antwoord komt omhoog." },
-      { "vraag": "Waar staat in de keten de opdracht 'Schrijf op blok 120'? Wie geeft die opdracht?", "antwoord": "Bij de opslag (stap 3), en hij komt van het besturingssysteem. De app zelf weet niet in welk blok het bestand komt." }
+      {
+        "vraag": "Voorspel eerst: mag de foto-app zelf bij de opslag? Klik daarna op **Volgende**.",
+        "antwoord": "Nee. De app vraagt het besturingssysteem: 'Opslaan: foto.jpg'."
+      },
+      {
+        "vraag": "Wat controleert het besturingssysteem voordat het de opslag aanstuurt?",
+        "antwoord": "Of dit programma mag schrijven, of er plek is en in welke map het bestand komt."
+      },
+      {
+        "vraag": "In welke volgorde zeggen de lagen iets, van begin tot einde?",
+        "antwoord": "App, besturingssysteem, opslag, besturingssysteem, app. De vraag gaat omlaag, het antwoord komt omhoog."
+      },
+      {
+        "vraag": "Waar staat in de keten de opdracht 'Schrijf op blok 120'? Wie geeft die opdracht?",
+        "antwoord": "Bij de opslag (stap 3), en hij komt van het besturingssysteem. De app zelf weet niet in welk blok het bestand komt."
+      }
     ],
-    "kern": "Een app praat nooit zelf met de hardware. Het besturingssysteem zit ertussen: het controleert de vraag, stuurt de opslag aan en meldt de app het resultaat."
+    "kern": "Een app praat nooit zelf met de hardware. Het besturingssysteem zit ertussen: het controleert de vraag, stuurt de opslag aan en meldt de app het resultaat.",
+    "begrippen": [
+      {
+        "term": "Besturingssysteem",
+        "uitleg": "Het programma dat de computer beheert, zoals Windows, Android of iOS. Het verdeelt de processor en het geheugen over de programma's en regelt de apparaten."
+      },
+      {
+        "term": "Opslag",
+        "uitleg": "Het onderdeel dat je bestanden bewaart, ook als de computer uitstaat."
+      }
+    ]
   }
 ]

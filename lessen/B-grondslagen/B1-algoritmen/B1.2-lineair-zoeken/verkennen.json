@@ -1,9 +1,13 @@
 [
   {
     "component": "ZoekKaarten",
-    "slug": "zoek-het-getal-op-de-kaarten",
-    "titel": "Zoek het getal tussen de dichte kaarten",
-    "intro": "Alle kaarten liggen dicht en de getallen liggen door elkaar. Je zoekt het getal bovenaan. Klik een kaart om hem om te draaien en kijk of je het getal hebt. Probeer met zo weinig mogelijk kaarten het getal te vinden.",
+    "slug": "zoeken-in-een-rij-kaarten",
+    "titel": "Zoeken in een rij kaarten",
+    "intro": "Een computer kan in een rij getallen maar één plek tegelijk bekijken. Zoek je een getal in een rij die door elkaar ligt, dan weet je niet waar je moet beginnen. Hier liggen 16 kaarten met de afbeelding naar beneden en je zoekt het getal bovenaan. Klik op een kaart om hem om te draaien. Onder elke kaart staat zijn plek, te beginnen bij 0. Probeer het getal te vinden met zo weinig mogelijk kaarten.",
+    "begrippen": [
+      { "term": "Plek", "uitleg": "Het nummer van een kaart in de rij. De eerste kaart heeft plek 0, de tweede plek 1, enzovoort." },
+      { "term": "Het ergste geval", "uitleg": "De situatie waarin je het meeste werk hebt. Hier: het getal ligt helemaal achteraan, of het zit er niet in." }
+    ],
     "opdrachten": [
       { "vraag": "Speel **Ronde 1** (je zoekt 58). Je hebt geen aanwijzing waar het getal ligt. Hoeveel kaarten moet je in het slechtste geval omdraaien?", "antwoord": "Alle 16. Omdat de rij door elkaar ligt, vertelt een kaart je niets over de andere kaarten. Je kunt alleen één voor één kijken." },
       { "vraag": "Klik bij Ronde 1 op **Van voor naar achter**. Na hoeveel kaarten vind je 58?", "antwoord": "Na 12 kaarten: 58 ligt op plek 11, en je telt plek 0 mee." },
@@ -14,9 +18,13 @@
   },
   {
     "component": "LineairSpoor",
-    "slug": "lineair-zoeken-stap-voor-stap",
-    "titel": "Lineair zoeken, stap voor stap",
-    "intro": "Hier zie je lineair zoeken. Eén wijzer, **i**, loopt van voor naar achter. Elk vakje dat is bekeken, wordt grijs. Onder de rij staat bij elke stap de gedachte erbij, en het aantal vergelijkingen tot nu toe. Ga met **Volgende** door de stappen.",
+    "slug": "lineair-zoeken",
+    "titel": "Lineair zoeken",
+    "intro": "Lineair zoeken is de eenvoudigste manier om een getal in een rij te vinden: je kijkt de getallen van voor naar achter na, tot je het getal hebt gevonden. Hier zie je dat stap voor stap. De wijzer **i** wijst naar de plek die nu wordt bekeken. Elk vakje dat is bekeken, wordt grijs, en onder de rij staat wat er in die stap gebeurt, plus het aantal vergelijkingen tot nu toe. Ga met **Volgende** door de stappen.",
+    "begrippen": [
+      { "term": "Vergelijking", "uitleg": "Eén keer kijken of het getal op een plek gelijk is aan het getal dat je zoekt. Hoe meer vergelijkingen, hoe meer werk." },
+      { "term": "-1", "uitleg": "De uitvoer als het getal er niet in zit. Een plek met nummer -1 bestaat niet, dus dit betekent: niet gevonden." }
+    ],
     "stappenMax": 13,
     "instellingen": {
       "doel": { "label": "Het getal dat je zoekt", "uitleg": "Kies een getal uit de rij, of juist een getal dat er niet in staat.", "min": 0, "max": 99, "stap": 1 },

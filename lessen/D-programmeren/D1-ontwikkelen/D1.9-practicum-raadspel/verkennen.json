@@ -1,9 +1,13 @@
 [
   {
     "component": "Spelverloop",
-    "slug": "het-raadspel-als-stroomschema",
-    "titel": "Het raadspel als stroomschema",
-    "intro": "Links staat het plan van het raadspel als stroomschema, rechts een voorbeeldspel. Het geheime getal is 37 en de speler gokt 50, 25 en 37. Klik op **Volgende**: het blokje dat nu aan de beurt is licht op, en de pijl terug licht op als er een nieuwe ronde begint. Bij 'Probeer zelf' kies je zelf een geheim getal en gokken.",
+    "slug": "het-raadspel",
+    "titel": "Het raadspel",
+    "intro": "In een raadspel kiest de computer een geheim getal en probeert de speler het te raden. Na elke gok zegt de computer of het getal hoger of lager is, tot de speler het goed heeft. Een stroomschema laat zo'n plan zien als blokjes met pijlen. Links staat het schema, rechts een voorbeeldspel met het geheime getal 37 en de gokken 50, 25 en 37. Klik op **Volgende**: het blokje dat nu aan de beurt is licht op, en de pijl terug licht op als er een nieuwe ronde begint. Bij 'Probeer zelf' kies je zelf een geheim getal en gokken.",
+    "begrippen": [
+      { "term": "Stroomschema", "uitleg": "Een tekening van de stappen van een programma. Een blokje is een opdracht, een ruit is een vraag met een pijl voor elk antwoord." },
+      { "term": "Lus", "uitleg": "Een stuk programma dat zich herhaalt. In het schema is dat de pijl terug naar boven: zolang het getal niet geraden is, begint er een nieuwe ronde." }
+    ],
     "stappenMax": 19,
     "instellingen": {
       "geheim": { "label": "Het geheime getal", "uitleg": "Een getal van 1 tot 100.", "min": 1, "max": 100, "stap": 1 },

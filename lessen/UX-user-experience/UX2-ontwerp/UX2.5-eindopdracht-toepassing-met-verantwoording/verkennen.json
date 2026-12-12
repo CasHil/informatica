@@ -3,11 +3,37 @@
     "component": "Waarom",
     "slug": "de-waarom-ladder",
     "titel": "De waarom-ladder",
-    "intro": "Dezelfde ontwerpkeuze, twee keer drie keer gevraagd: waarom? Links staat een zwak antwoord, rechts een sterk antwoord. De keuze: Andere tijd kiezen is een klein tekstlinkje. Voorspel eerst waar de keten bij A stopt. Klik dan op **Volgende**.",
+    "intro": "Als je een ontwerpkeuze moet verantwoorden, helpt het om jezelf drie keer te vragen: waarom? Een goede reden houdt stand. Een zwakke reden is na twee keer op. Hier zie je dezelfde ontwerpkeuze twee keer, met links een zwak antwoord en rechts een sterk antwoord. De keuze: Andere tijd kiezen is een klein tekstlinkje (bij een app om een afspraak bij een fietsenmaker te maken). Voorspel eerst waar de keten bij A stopt. Klik dan op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Verantwoorden",
+        "uitleg": "Uitleggen waarom je een keuze maakte, met redenen die iemand anders kan nakijken."
+      },
+      {
+        "term": "Bewijs",
+        "uitleg": "Iets wat je gemeten of gezien hebt, zoals het aantal tikken in een test. Het maakt een reden controleerbaar."
+      }
+    ],
+    "onderschriften": [
+      "De ontwerpkeuze, in beide kolommen hetzelfde: Andere tijd kiezen is een klein tekstlinkje. Links komt een zwak antwoord, rechts een sterk antwoord, elk op drie keer waarom.",
+      "Eerste waarom. A: Dat ziet er netter uit. B: Dan tikt niemand het per ongeluk. Het antwoord van B noemt een effect.",
+      "Tweede waarom. A: Het is gewoon mooier. B: Noor haast zich op dit scherm en wil één ding: bevestigen. Dat noemt de gebruiker.",
+      "Derde waarom. A houdt op: er komt niets meer. B geeft bewijs uit de test: versie 1 had 6 tikken, versie 2 heeft er 4.",
+      "B heeft drie schakels: Effect, Gebruiker en Bewijs. Elk daarvan kan een lezer nakijken. Bij A kan niemand iets controleren."
+    ],
     "opdrachten": [
-      { "vraag": "Ga door tot de derde waarom. Wat gebeurt er bij antwoord A, en wat bij B?", "antwoord": "Bij A houdt de keten op: Dat ziet er netter uit, Het is gewoon mooier, en dan niets meer. Bij B blijft hij staan, tot en met het bewijs uit de test (versie 1: 6 tikken, versie 2: 4)." },
-      { "vraag": "Welk antwoord kan een lezer nakijken?", "antwoord": "B. Het noemt een effect, een gebruiker en een bewijs. Bij A kan niemand iets controleren." },
-      { "vraag": "Ga naar de laatste stap. Hoe heten de drie schakels van antwoord B?", "antwoord": "Effect (dan tikt niemand het per ongeluk), Gebruiker (Noor haast zich en wil één ding) en Bewijs (de aantallen tikken uit de test)." }
+      {
+        "vraag": "Ga door tot de derde waarom. Wat gebeurt er bij antwoord A, en wat bij B?",
+        "antwoord": "Bij A houdt de keten op: Dat ziet er netter uit, Het is gewoon mooier, en dan niets meer. Bij B blijft hij staan, tot en met het bewijs uit de test (versie 1: 6 tikken, versie 2: 4)."
+      },
+      {
+        "vraag": "Welk antwoord kan een lezer nakijken?",
+        "antwoord": "B. Het noemt een effect, een gebruiker en een bewijs. Bij A kan niemand iets controleren."
+      },
+      {
+        "vraag": "Ga naar de laatste stap. Hoe heten de drie schakels van antwoord B?",
+        "antwoord": "Effect (dan tikt niemand het per ongeluk), Gebruiker (Noor haast zich en wil één ding) en Bewijs (de aantallen tikken uit de test)."
+      }
     ],
     "kern": "Een goede verantwoording houdt stand als je drie keer waarom vraagt. Het antwoord heeft drie schakels: effect, gebruiker en bewijs."
   }

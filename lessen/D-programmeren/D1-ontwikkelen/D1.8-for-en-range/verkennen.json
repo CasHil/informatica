@@ -2,9 +2,12 @@
   {
     "component": "Getallenlijn",
     "dia": 7,
-    "slug": "range-op-een-getallenlijn",
-    "titel": "range op een getallenlijn",
-    "intro": "Hier zie je welke getallen `range` oplevert. De start is een dichte stip, de stop is een open rondje dat niet meedoet. Klik op **Volgende** om de getallen één voor één te zien verschijnen. Bij 'Probeer zelf' vul je zelf een start, een stop en een stap in.",
+    "slug": "range",
+    "titel": "range",
+    "intro": "Met `range` maak je een rij getallen, bijvoorbeeld om een lus een vast aantal keer te laten draaien. Je geeft een start, een stop en een stap op. Python begint bij de start, telt steeds de stap erbij op en stopt vóór de stop. Op de getallenlijn is de start een dichte stip en de stop een open rondje dat niet meedoet. Klik op **Volgende** om de getallen één voor één te zien verschijnen. Bij 'Probeer zelf' vul je zelf een start, een stop en een stap in.",
+    "begrippen": [
+      { "term": "Lus", "uitleg": "Een stuk programma dat zich herhaalt. Met `for i in range(5):` doorloopt `i` de getallen die `range` oplevert, en het blok draait één keer per getal." }
+    ],
     "stappenMax": 13,
     "instellingen": {
       "start": { "label": "Start", "uitleg": "Het eerste getal, van 0 tot 12.", "min": 0, "max": 12, "stap": 1 },
@@ -20,24 +23,15 @@
     "kern": "`range(start, stop, stap)` geeft de getallen vanaf `start`, steeds `stap` erbij, zolang ze kleiner zijn dan `stop`. De stop zelf doet nooit mee."
   },
   {
-    "component": "Getallenlijn",
-    "dia": 12,
-    "slug": "wat-levert-deze-range",
-    "titel": "Probeer het uit: wat levert deze range?",
-    "intro": "Je stelt zelf een start, een stop en een stap in met de knoppen. Na elke verandering zijn de getallen weer verborgen: voorspel eerst en klik dan op **Volgende** of op alle getallen tegelijk.",
-    "opdrachten": [
-      { "vraag": "Begin met start 2, stop 8 en stap 2. Voorspel de getallen en controleer het.", "antwoord": "2, 4 en 6. Het volgende getal, 8, is de stop en doet niet mee." },
-      { "vraag": "Kun je zo instellen dat de stop er wél in zit? Probeer een stop die niet precies op een getal van je rij valt, bijvoorbeeld start 2, stop 7 en stap 2.", "antwoord": "Dan komen 2, 4 en 6 eruit. De 7 is geen getal van de rij, en wat je stopt-getal ook is, het doet nooit mee." },
-      { "vraag": "Zoek een instelling waarbij er geen enkel getal uitkomt.", "antwoord": "Zet de start gelijk aan of boven de stop, bijvoorbeeld start 8 en stop 8. Dan is er niets dat kleiner is dan de stop." }
-    ],
-    "kern": "Voorspel een `range` altijd zo: begin bij de start, tel steeds de stap erbij op en stop vóór de stop."
-  },
-  {
     "component": "CodeSpoor",
     "dia": 13,
-    "slug": "een-totaal-laten-groeien",
-    "titel": "Een totaal groeit elke ronde een stukje",
-    "intro": "Dit programma telt de getallen van 1 tot en met 4 bij elkaar op. Klik op **Volgende** en kijk naar de vakjes `i` en `totaal` in het geheugen.",
+    "slug": "een-totaal-optellen",
+    "titel": "Een totaal optellen in een lus",
+    "intro": "Een lus is handig om iets op te tellen. Je begint met een totaal van 0 en telt er elke ronde iets bij op. Dit programma telt de getallen van 1 tot en met 4 bij elkaar op. Met `for i in range(1, 5)` doorloopt de variabele `i` die getallen. Klik op **Volgende** en kijk naar de vakjes `i` en `totaal` in het geheugen.",
+    "begrippen": [
+      { "term": "for", "uitleg": "Een lus die voor elk getal uit een rij één keer het blok draait. De variabele achter `for` krijgt elke ronde het volgende getal." },
+      { "term": "range(1, 5)", "uitleg": "De getallen vanaf 1 tot vóór 5: 1, 2, 3 en 4. De 5 doet niet mee." }
+    ],
     "opdrachten": [
       { "vraag": "Wat zit er in `totaal` na elke ronde van de lus?", "antwoord": "Na ronde 1: 1. Daarna 3, dan 6 en na de vierde ronde 10. Elke ronde komt er `i` bij." },
       { "vraag": "Welke waarden krijgt `i`, en waarom komt de 5 er niet bij?", "antwoord": "1, 2, 3 en 4. `range(1, 5)` stopt vóór 5." },

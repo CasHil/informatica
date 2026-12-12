@@ -2,51 +2,168 @@
   {
     "component": "Automaat",
     "dia": 6,
-    "slug": "het-draaihek-en-zijn-toestand",
-    "titel": "Het draaihek: dicht of open?",
-    "intro": "Een draaihek heeft twee toestanden: **dicht** en **open**. Een pijl laat zien wat er gebeurt bij een invoer: **munt** of **duw**. De gele cirkel is de toestand waar het hek nu in zit. Onderaan staat de invoer, die bij elke stap een symbool verder wordt gelezen. Ga met **Volgende** door de invoer.",
     "stappenMax": 12,
+    "slug": "toestand-van-een-draaihek",
+    "titel": "Toestand van een draaihek",
+    "begrippen": [
+      {
+        "term": "Toestand",
+        "uitleg": "Wat een machine op dit moment van zichzelf weet, bijvoorbeeld: open of dicht. Meer onthoudt hij niet."
+      },
+      {
+        "term": "Invoer",
+        "uitleg": "Wat er van buiten binnenkomt: een munt, een duw, een druk op een knop. Hier lees je de invoer symbool voor symbool, van links naar rechts."
+      },
+      {
+        "term": "Overgang",
+        "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
+      }
+    ],
+    "intro": "Veel machines onthouden maar één ding: in welke **toestand** ze zitten. Een draaihek, zoals bij een pretpark, heeft er twee: **dicht** en **open**. Een munt opent het hek en een duw sluit het weer. De pijlen laten zien welke invoer het hek van de ene toestand naar de andere brengt. De gele cirkel is de toestand van nu. Onderaan staat de invoer, met één symbool per stap. Ga met **Volgende** door de invoer en kijk waar de gele cirkel heen gaat.",
+    "onderschriften": [
+      "Het hek is dicht: de gele cirkel staat bij dicht. Onderaan staat de invoer, twaalf keer munt of duw. Bij elke stap wordt één symbool gelezen.",
+      "Munt: het hek is dicht en een munt opent het. Nu is het hek open.",
+      "Munt: het hek is al open, dus er verandert niets. De pijl loopt terug naar open.",
+      "Duw: het hek is open en gaat dicht.",
+      "Munt: het hek gaat weer open.",
+      "Duw: het hek gaat dicht.",
+      "Duw: het hek is al dicht en blijft dicht. Een duw op een dicht hek doet niets.",
+      "Munt: het hek gaat open.",
+      "Duw: het hek gaat dicht.",
+      "Munt: het hek gaat open.",
+      "Munt: het hek is al open en blijft open.",
+      "Munt: ook nu blijft het hek open.",
+      "Duw: het hek gaat dicht. Er zijn 7 munten gebruikt, maar het hek hoefde ze niet te tellen. Het hoefde alleen te weten of het open of dicht was."
+    ],
     "instellingen": {
-      "invoer": { "label": "De invoer", "uitleg": "Gebruik alleen munt en duw, gescheiden door komma's (hoogstens 12).", "max": 12 }
+      "invoer": {
+        "label": "De invoer",
+        "uitleg": "Gebruik alleen munt en duw, gescheiden door komma's (hoogstens 12).",
+        "max": 12
+      }
     },
     "opdrachten": [
-      { "vraag": "Loop de invoer van het voorbeeld door. In welke toestand zit het hek na de eerste drie symbolen (munt, munt, duw)?", "antwoord": "Eerst open (na de eerste munt), dan nog steeds open (de tweede munt verandert niets) en dan dicht (na duw)." },
-      { "vraag": "Aan het eind van de 12 symbolen: in welke toestand zit het hek? Hoeveel munten zijn er in totaal gebruikt?", "antwoord": "Het hek is dicht. Er zijn 6 munten gebruikt, maar dat doet er niet toe: het hek hoeft alleen te weten of het open of dicht is." },
-      { "vraag": "Zet de invoer op alleen munt, munt, munt. Wat gebeurt er na de eerste munt?", "antwoord": "Het hek gaat open en blijft open. Een tweede munt in toestand open verandert niets: de pijl loopt terug naar open." },
-      { "vraag": "Duw en munt doen niet altijd hetzelfde. Wat doet duw als het hek dicht is, en wat als het open is?", "antwoord": "Als het hek dicht is, blijft het dicht. Als het open is, gaat het dicht. Wat een invoer doet, hangt dus af van de toestand." }
+      {
+        "vraag": "Loop de invoer van het voorbeeld door. In welke toestand zit het hek na de eerste drie symbolen (munt, munt, duw)?",
+        "antwoord": "Eerst open (na de eerste munt), dan nog steeds open (de tweede munt verandert niets) en dan dicht (na duw)."
+      },
+      {
+        "vraag": "Aan het eind van de 12 symbolen: in welke toestand zit het hek? Hoeveel munten zijn er in totaal gebruikt?",
+        "antwoord": "Het hek is dicht. Er zijn 7 munten gebruikt, maar dat doet er niet toe: het hek hoeft alleen te weten of het open of dicht is."
+      },
+      {
+        "vraag": "Zet de invoer op alleen munt, munt, munt. Wat gebeurt er na de eerste munt?",
+        "antwoord": "Het hek gaat open en blijft open. Een tweede munt in toestand open verandert niets: de pijl loopt terug naar open."
+      },
+      {
+        "vraag": "Duw en munt doen niet altijd hetzelfde. Wat doet duw als het hek dicht is, en wat als het open is?",
+        "antwoord": "Als het hek dicht is, blijft het dicht. Als het open is, gaat het dicht. Wat een invoer doet, hangt dus af van de toestand."
+      }
     ],
     "kern": "Een toestand is wat een machine nodig heeft om te weten wat een volgende invoer doet. Het draaihek hoeft niet te tellen: het hoeft alleen te onthouden of het open of dicht is."
   },
   {
     "component": "Automaat",
     "dia": 11,
-    "props": { "invoer": ["kort", "kort", "lang", "kort", "kort"] },
-    "slug": "de-lamp-met-drie-toestanden",
-    "titel": "Volg de lamp: kort of lang drukken",
-    "intro": "Een lamp heeft drie toestanden: **uit**, **zacht** en **fel**. De schakelaar kent twee invoeren: **kort** drukken en **lang** drukken. Volg de toestand van de lamp bij de invoer onderaan. Voorspel steeds de volgende toestand en klik dan op **Volgende**.",
+    "props": {
+      "invoer": [
+        "kort",
+        "kort",
+        "lang",
+        "kort",
+        "kort"
+      ]
+    },
     "stappenMax": 10,
+    "slug": "lamp-met-drie-toestanden",
+    "titel": "Een lamp met drie toestanden",
+    "begrippen": [
+      {
+        "term": "Toestand",
+        "uitleg": "Wat een machine op dit moment van zichzelf weet, bijvoorbeeld: open of dicht. Meer onthoudt hij niet."
+      },
+      {
+        "term": "Invoer",
+        "uitleg": "Wat er van buiten binnenkomt: een munt, een duw, een druk op een knop. Hier lees je de invoer symbool voor symbool, van links naar rechts."
+      },
+      {
+        "term": "Overgang",
+        "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
+      }
+    ],
+    "intro": "Een lamp met één schakelaar kan **uit**, **zacht** of **fel** branden. Dat zijn zijn drie **toestanden**. De schakelaar kent twee invoeren: **kort** drukken en **lang** drukken. Wat een druk doet, hangt af van de toestand waarin de lamp zit. De pijlen laten zien waar de lamp heen gaat, en de gele cirkel is de toestand van nu. Voorspel steeds de volgende toestand en klik dan op **Volgende**.",
+    "onderschriften": [
+      "De lamp is uit: de gele cirkel staat bij uit. Onderaan staat de invoer: kort, kort, lang, kort, kort.",
+      "Kort: de lamp is uit en gaat zacht branden.",
+      "Kort: nu is de lamp zacht en dezelfde invoer brengt hem naar fel. Hetzelfde symbool, een andere uitkomst, want de toestand was anders.",
+      "Lang: de lamp brandt fel en gaat uit.",
+      "Kort: de lamp is uit en gaat zacht branden.",
+      "Kort: de lamp gaat van zacht naar fel. Hij eindigt fel."
+    ],
     "instellingen": {
-      "invoer": { "label": "De invoer", "uitleg": "Gebruik alleen kort en lang, gescheiden door komma's (hoogstens 10).", "max": 10 }
+      "invoer": {
+        "label": "De invoer",
+        "uitleg": "Gebruik alleen kort en lang, gescheiden door komma's (hoogstens 10).",
+        "max": 10
+      }
     },
     "opdrachten": [
-      { "vraag": "Volg kort, kort, lang, kort, kort. Welke toestanden komt de lamp achter elkaar in?", "antwoord": "Zacht, fel, uit, zacht en fel. De lamp eindigt dus fel." },
-      { "vraag": "Hetzelfde symbool, **kort**, doet drie verschillende dingen. Welke?", "antwoord": "In toestand uit gaat de lamp naar zacht. In zacht gaat hij naar fel. In fel gaat hij naar uit. Wat kort doet, hangt dus af van de toestand." },
-      { "vraag": "Zet de invoer op lang, lang, kort. Wat gebeurt er?", "antwoord": "Lang in toestand uit doet niets: de lamp blijft uit. Daarna gaat de lamp met kort naar zacht." },
-      { "vraag": "Wat is de kortste invoer die de lamp van uit naar fel brengt?", "antwoord": "kort, kort: twee keer kort drukken." }
+      {
+        "vraag": "Volg kort, kort, lang, kort, kort. Welke toestanden komt de lamp achter elkaar in?",
+        "antwoord": "Zacht, fel, uit, zacht en fel. De lamp eindigt dus fel."
+      },
+      {
+        "vraag": "Hetzelfde symbool, **kort**, doet drie verschillende dingen. Welke?",
+        "antwoord": "In toestand uit gaat de lamp naar zacht. In zacht gaat hij naar fel. In fel gaat hij naar uit. Wat kort doet, hangt dus af van de toestand."
+      },
+      {
+        "vraag": "Zet de invoer op lang, lang, kort. Wat gebeurt er?",
+        "antwoord": "Lang in toestand uit doet niets: de lamp blijft uit. Daarna gaat de lamp met kort naar zacht."
+      },
+      {
+        "vraag": "Wat is de kortste invoer die de lamp van uit naar fel brengt?",
+        "antwoord": "kort, kort: twee keer kort drukken."
+      }
     ],
     "kern": "Dezelfde invoer kan in een andere toestand iets anders doen. De toestand onthoudt precies genoeg uit het verleden om te weten wat een volgende invoer doet."
   },
   {
     "component": "Automaat",
     "dia": 15,
-    "slug": "dezelfde-toestand-dezelfde-toekomst",
-    "titel": "Dezelfde toestand, dezelfde toekomst",
-    "intro": "Dit is een slot met drie toestanden: **leeg**, **half** en **open**. Je bedient het zelf met de knoppen **A** en **B**. Elke druk op een knop doet direct een stap, en de gele cirkel laat zien waar het slot nu is. Met **Terug** en **Opnieuw** kun je opnieuw proberen.",
+    "slug": "wat-een-toestand-onthoudt",
+    "titel": "Wat een toestand onthoudt",
+    "begrippen": [
+      {
+        "term": "Toestand",
+        "uitleg": "Wat een machine op dit moment van zichzelf weet, bijvoorbeeld: open of dicht. Meer onthoudt hij niet."
+      },
+      {
+        "term": "Invoer",
+        "uitleg": "Wat er van buiten binnenkomt: een munt, een duw, een druk op een knop. Hier lees je de invoer symbool voor symbool, van links naar rechts."
+      },
+      {
+        "term": "Overgang",
+        "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
+      }
+    ],
+    "intro": "Een **toestand** vat samen wat een machine uit het verleden nog nodig heeft. Daarom maakt het niet uit hoe de machine in die toestand kwam: de toekomst is dan hetzelfde. Hier is een slot met drie toestanden: **leeg**, **half** en **open**. Je bedient het zelf met de knoppen **A** en **B**. Elke druk op een knop doet direct een stap, en de gele cirkel laat zien waar het slot nu zit. Met **Terug** en **Opnieuw** kun je opnieuw proberen.",
     "opdrachten": [
-      { "vraag": "Druk achter elkaar op B, B, A. In welke toestand zit het slot?", "antwoord": "In half. B in leeg doet niets (het slot blijft leeg), en A brengt het naar half." },
-      { "vraag": "Klik op **Opnieuw** en druk op A, A. In welke toestand zit het slot nu? Vergelijk met de vorige opdracht.", "antwoord": "Ook in half. Het slot zit in dezelfde toestand, al kwam je er op een andere manier." },
-      { "vraag": "Druk nu vanuit beide manieren op B. Wat gebeurt er?", "antwoord": "Het slot gaat open, allebei de keren. Dezelfde toestand betekent dezelfde toekomst, ongeacht hoe je er kwam." },
-      { "vraag": "Wat is de kortste invoer die het slot opent? En wat gebeurt er als het slot open is en je op A of B drukt?", "antwoord": "A, B. Als het slot open is, blijft het open: elke volgende knop doet niets meer." }
+      {
+        "vraag": "Druk achter elkaar op B, B, A. In welke toestand zit het slot?",
+        "antwoord": "In half. B in leeg doet niets (het slot blijft leeg), en A brengt het naar half."
+      },
+      {
+        "vraag": "Klik op **Opnieuw** en druk op A, A. In welke toestand zit het slot nu? Vergelijk met de vorige opdracht.",
+        "antwoord": "Ook in half. Het slot zit in dezelfde toestand, al kwam je er op een andere manier."
+      },
+      {
+        "vraag": "Druk nu vanuit beide manieren (B, B, A en A, A) op B. Wat gebeurt er?",
+        "antwoord": "Het slot gaat open, allebei de keren. Dezelfde toestand betekent dezelfde toekomst, ongeacht hoe je er kwam."
+      },
+      {
+        "vraag": "Wat is de kortste invoer die het slot opent? En wat gebeurt er als het slot open is en je op A of B drukt?",
+        "antwoord": "A, B. Als het slot open is, blijft het open: elke volgende knop doet niets meer."
+      }
     ],
     "kern": "Twee verschillende invoeren die in dezelfde toestand eindigen, hebben dezelfde toekomst. De toestand vat samen wat uit het verleden nog nodig is."
   }

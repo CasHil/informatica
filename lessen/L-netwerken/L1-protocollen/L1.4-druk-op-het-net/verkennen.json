@@ -2,38 +2,121 @@
   {
     "component": "Wachtrij",
     "dia": 4,
-    "slug": "router-met-wachtrij",
-    "titel": "Een router met een wachtrij",
-    "intro": "Elke tik komen er pakketjes binnen. De router stuurt er een vast aantal door; de rest wacht in de rij, en als de rij vol is, valt er iets weg. Klik op **Volgende** om tik voor tik te kijken. Rechts staat het totaal aantal verloren pakketjes. Onder de tekening staat een tabel.",
-    "instellingen": {
-      "aankomsten": { "label": "Pakketjes die per tik binnenkomen", "uitleg": "Een getal per tik, van 0 tot 8, gescheiden door komma's (hoogstens 10 tikken).", "max": 10 },
-      "snelheid": { "label": "Pakketjes die de router per tik doorstuurt", "uitleg": "Kies een getal van 1 tot 5.", "min": 1, "max": 5, "stap": 1 },
-      "buffer": { "label": "Plekken in de wachtrij", "uitleg": "Kies een getal van 2 tot 8.", "min": 2, "max": 8, "stap": 1 }
-    },
+    "slug": "router-met-een-wachtrij",
+    "titel": "Router met een wachtrij",
+    "intro": "Een router kan per tik maar een paar pakketjes doorsturen. Wat daarboven binnenkomt, wacht in de **wachtrij**, en is de rij vol, dan valt er iets weg. Hier komen elke tik 3 pakketjes binnen, stuurt de router er 2 door en heeft de rij 6 plekken. Klik op **Volgende** om tik voor tik te kijken. Rechts staat het totaal aantal verloren pakketjes, en onder de tekening staat een tabel.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist."
+      },
+      {
+        "term": "Router",
+        "uitleg": "Een apparaat onderweg dat pakketjes doorstuurt naar het volgende apparaat."
+      },
+      {
+        "term": "Wachtrij",
+        "uitleg": "Als er meer pakketjes binnenkomen dan de router kan doorsturen, wachten ze in een rij met een vast aantal plekken. Is de rij vol, dan valt een nieuw pakketje weg."
+      },
+      {
+        "term": "Tik",
+        "uitleg": "Een vast stukje tijd. Per tik komen er pakketjes binnen en stuurt de router er een aantal door."
+      }
+    ],
     "stappenMax": 10,
+    "instellingen": {
+      "aankomsten": {
+        "label": "Pakketjes die per tik binnenkomen",
+        "uitleg": "Een getal per tik, van 0 tot 8, gescheiden door komma's (hoogstens 10 tikken).",
+        "max": 10
+      },
+      "snelheid": {
+        "label": "Pakketjes die de router per tik doorstuurt",
+        "uitleg": "Kies een getal van 1 tot 5.",
+        "min": 1,
+        "max": 5,
+        "stap": 1
+      },
+      "buffer": {
+        "label": "Plekken in de wachtrij",
+        "uitleg": "Kies een getal van 2 tot 8.",
+        "min": 2,
+        "max": 8,
+        "stap": 1
+      }
+    },
     "opdrachten": [
-      { "vraag": "Er komen 3 per tik binnen en er gaan er 2 per tik uit. Voorspel: hoeveel groeit de rij per tik? Klik daarna door.", "antwoord": "Met 1 per tik: elke tik blijft er één over. Na tik 4 staan er 4 in de rij." },
-      { "vraag": "In welke tik valt het eerste pakketje weg, en hoeveel zijn er na 8 tikken verloren?", "antwoord": "In tik 5, omdat de rij dan vol is. Na tik 8 zijn er 4 verloren: vanaf tik 5 valt er elke tik één weg." },
-      { "vraag": "Zet het aantal plekken op 8. Wanneer valt het eerste pakketje nu weg? Verandert er iets aan de wachttijd?", "antwoord": "Pas in tik 7, en na tik 8 zijn er 2 verloren. De wachttijd loopt wel op tot 3 tikken (bij 6 plekken was dat 2). Een grotere rij stelt het probleem uit en maakt het wachten langer, maar lost het niet op." },
-      { "vraag": "Zet de snelheid van de router op 3. Wat gebeurt er met de rij en met de verloren pakketjes?", "antwoord": "Niets: er komt in elke tik evenveel binnen als er uitgaat. De rij blijft leeg en er valt niets weg." }
+      {
+        "vraag": "Er komen 3 per tik binnen en er gaan er 2 per tik uit. Voorspel: hoeveel groeit de rij per tik? Klik daarna door.",
+        "antwoord": "Met 1 per tik: elke tik blijft er één over. Na tik 4 staan er 4 in de rij."
+      },
+      {
+        "vraag": "In welke tik valt het eerste pakketje weg, en hoeveel zijn er na 8 tikken verloren?",
+        "antwoord": "In tik 5, omdat de rij dan vol is. Na tik 8 zijn er 4 verloren: vanaf tik 5 valt er elke tik één weg."
+      },
+      {
+        "vraag": "Zet het aantal plekken op 8. Wanneer valt het eerste pakketje nu weg? Verandert er iets aan de wachttijd?",
+        "antwoord": "Pas in tik 7, en na tik 8 zijn er 2 verloren. De wachttijd loopt wel op tot 3 tikken (bij 6 plekken was dat 2). Een grotere rij stelt het probleem uit en maakt het wachten langer, maar lost het niet op."
+      },
+      {
+        "vraag": "Zet de snelheid van de router op 3. Wat gebeurt er met de rij en met de verloren pakketjes?",
+        "antwoord": "Niets: er komt in elke tik evenveel binnen als er uitgaat. De rij blijft leeg en er valt niets weg."
+      }
     ],
     "kern": "Komt er langere tijd meer binnen dan de router kan doorsturen, dan groeit de rij tot hij vol is. Daarna valt er steeds iets weg. Een grotere rij stelt dat alleen uit."
   },
   {
     "component": "Wachtrij",
     "dia": 8,
-    "slug": "een-korte-piek-opvangen",
+    "slug": "een-korte-drukte-opvangen",
     "titel": "Een korte drukte opvangen",
-    "intro": "Nu komen er drie tikken lang 4 pakketjes binnen en daarna rustig 1 per tik. De router stuurt er 2 per tik door. Klik op **Volgende** en kijk hoe de rij zich vult en weer leegloopt.",
-    "instellingen": {
-      "aankomsten": { "label": "Pakketjes die per tik binnenkomen", "uitleg": "Een getal per tik, van 0 tot 8, gescheiden door komma's (hoogstens 10 tikken).", "max": 10 },
-      "snelheid": { "label": "Pakketjes die de router per tik doorstuurt", "uitleg": "Kies een getal van 1 tot 5.", "min": 1, "max": 5, "stap": 1 }
-    },
+    "intro": "Een router stuurt per tik een vast aantal pakketjes door. Wat daarboven binnenkomt, wacht in de wachtrij, en is de rij vol, dan valt er iets weg. Hier komen drie tikken lang 4 pakketjes per tik binnen en daarna rustig 1 per tik. De router stuurt er 2 per tik door en de rij heeft 6 plekken. Klik op **Volgende** en kijk hoe de rij vol en weer leeg loopt.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist."
+      },
+      {
+        "term": "Router",
+        "uitleg": "Een apparaat onderweg dat pakketjes doorstuurt naar het volgende apparaat."
+      },
+      {
+        "term": "Wachtrij",
+        "uitleg": "Als er meer pakketjes binnenkomen dan de router kan doorsturen, wachten ze in een rij met een vast aantal plekken. Is de rij vol, dan valt een nieuw pakketje weg."
+      },
+      {
+        "term": "Tik",
+        "uitleg": "Een vast stukje tijd. Per tik komen er pakketjes binnen en stuurt de router er een aantal door."
+      }
+    ],
     "stappenMax": 10,
+    "instellingen": {
+      "aankomsten": {
+        "label": "Pakketjes die per tik binnenkomen",
+        "uitleg": "Een getal per tik, van 0 tot 8, gescheiden door komma's (hoogstens 10 tikken).",
+        "max": 10
+      },
+      "snelheid": {
+        "label": "Pakketjes die de router per tik doorstuurt",
+        "uitleg": "Kies een getal van 1 tot 5.",
+        "min": 1,
+        "max": 5,
+        "stap": 1
+      }
+    },
     "opdrachten": [
-      { "vraag": "In welke tik valt er iets weg, en hoeveel?", "antwoord": "In tik 3: er komen 4 binnen, maar er is nog maar plek voor 2. Er vallen er 2 weg." },
-      { "vraag": "Wat gebeurt er met de rij nadat de drukte voorbij is?", "antwoord": "De rij loopt leeg: de router stuurt 2 per tik door terwijl er maar 1 per tik binnenkomt. Na tik 6 staat er nog 1." },
-      { "vraag": "Maak de drukte korter: vul `4, 4, 1, 1, 1, 1` in. Valt er nu iets weg?", "antwoord": "Nee. Twee tikken drukte past nog in de rij van 6 plekken en daarna loopt de rij leeg. Een rij vangt dus een korte piek op, maar geen lange." }
+      {
+        "vraag": "In welke tik valt er iets weg, en hoeveel?",
+        "antwoord": "In tik 3: er komen 4 binnen, maar er is nog maar plek voor 2. Er vallen er 2 weg."
+      },
+      {
+        "vraag": "Wat gebeurt er met de rij nadat de drukte voorbij is?",
+        "antwoord": "De rij loopt leeg: de router stuurt 2 per tik door terwijl er maar 1 per tik binnenkomt. Na tik 6 staat er nog 1."
+      },
+      {
+        "vraag": "Maak de drukte korter: vul `4, 4, 1, 1, 1, 1` in. Valt er nu iets weg?",
+        "antwoord": "Nee. Twee tikken drukte past nog in de rij van 6 plekken en daarna loopt de rij leeg. Een rij vangt dus een korte piek op, maar geen lange."
+      }
     ],
     "kern": "Een wachtrij vangt een korte drukte op: hij loopt vol en daarna weer leeg. Pas als de drukte te lang duurt, valt er iets weg."
   },
@@ -41,34 +124,98 @@
     "component": "Wachtrij",
     "dia": 10,
     "slug": "verloren-pakketjes-opnieuw-sturen",
-    "titel": "Wat als verloren pakketjes opnieuw komen?",
-    "intro": "Dezelfde drukte als eerst: 3 per tik erbij en 2 per tik eruit. Maar nu stuurt de zender elk pakketje dat is weggevallen in de volgende tik opnieuw. In de tabel zie je **nieuw**, **opnieuw erbij** en **komt binnen**. Klik op **Volgende**.",
+    "titel": "Verloren pakketjes opnieuw sturen",
+    "intro": "Raakt een pakketje kwijt, dan stuurt de zender het opnieuw. Dat is logisch, maar die herhalingen nemen ook plek in op het net. Hier komen 3 pakketjes per tik binnen, stuurt de router er 2 door en heeft de rij 6 plekken. Elk pakketje dat wegvalt, stuurt de zender in de volgende tik opnieuw. In de tabel zie je per tik **nieuw** (verse pakketjes), **opnieuw erbij** (de herhalingen) en **komt binnen** (samen). Klik op **Volgende**.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist."
+      },
+      {
+        "term": "Router",
+        "uitleg": "Een apparaat onderweg dat pakketjes doorstuurt naar het volgende apparaat."
+      },
+      {
+        "term": "Wachtrij",
+        "uitleg": "Als er meer pakketjes binnenkomen dan de router kan doorsturen, wachten ze in een rij met een vast aantal plekken. Is de rij vol, dan valt een nieuw pakketje weg."
+      },
+      {
+        "term": "Tik",
+        "uitleg": "Een vast stukje tijd. Per tik komen er pakketjes binnen en stuurt de router er een aantal door."
+      }
+    ],
     "instellingen": {
-      "opnieuw": { "label": "Verloren pakketjes opnieuw sturen", "uitleg": "Aan of uit." }
+      "opnieuw": {
+        "label": "Verloren pakketjes opnieuw sturen",
+        "uitleg": "Aan of uit."
+      }
     },
     "opdrachten": [
-      { "vraag": "Hoe verandert het aantal pakketjes dat binnenkomt vanaf tik 5? Kijk naar de rij 'komt binnen' in de tabel.", "antwoord": "Het groeit: 3, 3, 3, 3, 3, 4, 5, 6. Elke tik komen de pakketjes die in de vorige tik zijn weggevallen er opnieuw bij." },
-      { "vraag": "Hoeveel pakketjes zijn er na tik 8 verloren? Zet daarna 'opnieuw' uit en vergelijk.", "antwoord": "Met opnieuw sturen 10, zonder opnieuw sturen maar 4. Opnieuw sturen maakt de drukte groter, en dus gaat er nog meer verloren." },
-      { "vraag": "Dat is slecht nieuws: een zender die een verloren pakketje opnieuw stuurt, maakt het net nog drukker. Welke oplossing kun je bedenken?", "antwoord": "De zender moet merken dat het druk is en minder pakketjes sturen. Dat doen Sam en Noor op de volgende pagina (de zaagtand)." }
+      {
+        "vraag": "Hoe verandert het aantal pakketjes dat binnenkomt vanaf tik 5? Kijk naar de rij 'komt binnen' in de tabel.",
+        "antwoord": "Het groeit: 3, 3, 3, 3, 3, 4, 5, 6. Elke tik komen de pakketjes die in de vorige tik zijn weggevallen er opnieuw bij."
+      },
+      {
+        "vraag": "Hoeveel pakketjes zijn er na tik 8 verloren? Zet daarna 'opnieuw' uit en vergelijk.",
+        "antwoord": "Met opnieuw sturen 10, zonder opnieuw sturen maar 4. Opnieuw sturen maakt de drukte groter, en dus gaat er nog meer verloren."
+      },
+      {
+        "vraag": "Een zender die een verloren pakketje opnieuw stuurt, maakt het net nog drukker. Welke oplossing kun je bedenken?",
+        "antwoord": "De zender moet merken dat het druk is en dan minder pakketjes sturen. Dan neemt de drukte af."
+      }
     ],
     "kern": "Opnieuw sturen kost ruimte. Als iedereen bij drukte meer stuurt, wordt het alleen maar drukker."
   },
   {
     "component": "Zaagtand",
     "dia": 13,
-    "slug": "sam-en-noor-delen-een-verbinding",
-    "titel": "Sam en Noor delen één verbinding",
-    "intro": "Sam en Noor sturen allebei pakketjes over dezelfde verbinding. Die kan een vaste hoeveelheid aan (de stippellijn). De regel: past alles, dan sturen ze volgende ronde allebei één pakketje meer; gaat er iets verloren, dan sturen ze allebei de helft. Klik op **Volgende** voor de volgende ronde.",
-    "instellingen": {
-      "capaciteit": { "label": "Capaciteit van de verbinding", "uitleg": "Kies een getal van 6 tot 13 pakketjes per ronde.", "min": 6, "max": 13, "stap": 1 },
-      "rondes": { "label": "Aantal rondes", "uitleg": "Kies een getal van 5 tot 20.", "min": 5, "max": 20, "stap": 1 }
-    },
+    "slug": "een-verbinding-eerlijk-delen",
+    "titel": "Een verbinding eerlijk delen",
+    "intro": "Meerdere zenders delen vaak één verbinding. Die kan maar een vast aantal pakketjes per ronde aan: de **capaciteit** (de stippellijn). Hier delen Sam en Noor een verbinding met capaciteit 12. De regel is: past alles, dan sturen ze volgende ronde elk één pakketje meer. Gaat er iets verloren, dan sturen ze elk de helft (naar beneden afgerond). Klik op **Volgende** voor de volgende ronde. Onder de grafiek staat steeds wat er gebeurde.",
+    "begrippen": [
+      {
+        "term": "Pakketje",
+        "uitleg": "Een klein stukje van een bericht dat over het internet reist."
+      },
+      {
+        "term": "Capaciteit",
+        "uitleg": "Het aantal pakketjes dat een verbinding per ronde aankan. Wat daarboven komt, gaat verloren."
+      }
+    ],
     "stappenMax": 20,
+    "instellingen": {
+      "capaciteit": {
+        "label": "Capaciteit van de verbinding",
+        "uitleg": "Kies een getal van 6 tot 13 pakketjes per ronde.",
+        "min": 6,
+        "max": 13,
+        "stap": 1
+      },
+      "rondes": {
+        "label": "Aantal rondes",
+        "uitleg": "Kies een getal van 5 tot 20.",
+        "min": 5,
+        "max": 20,
+        "stap": 1
+      }
+    },
     "opdrachten": [
-      { "vraag": "In welke rondes gaat er iets verloren (het gele 'weg')?", "antwoord": "In ronde 3, 7 en 12. Dan zijn Sam en Noor samen over de capaciteit van 12 gegaan en halveren ze." },
-      { "vraag": "Sam begint met 2 en Noor met 8. Hoe verschillen ze in ronde 1 en in ronde 13?", "antwoord": "In ronde 1: 2 en 8, een verschil van 6. In ronde 13: 3 en 4, een verschil van 1. Door steeds te halveren en 1 bij te tellen komen ze dicht bij elkaar." },
-      { "vraag": "Zet de capaciteit op 8. Hoe vaak gaat er nu iets verloren in de eerste 13 rondes, en hoe zit het met een capaciteit van 13?", "antwoord": "Bij 8: vier keer (ronde 1, 4, 8 en 11). Bij 13: drie keer (ronde 3, 8 en 13). Een kleinere verbinding raakt vaker vol." },
-      { "vraag": "Waarom heet dit de zaagtand?", "antwoord": "Het totaal gaat langzaam omhoog en klapt dan naar beneden bij verlies. De grafiek ziet eruit als de tanden van een zaag." }
+      {
+        "vraag": "In welke rondes gaat er iets verloren (het gele 'weg')?",
+        "antwoord": "In ronde 3, 7 en 12. Dan zijn Sam en Noor samen over de capaciteit van 12 gegaan en halveren ze."
+      },
+      {
+        "vraag": "Sam begint met 2 en Noor met 8. Hoe verschillen ze in ronde 1 en in ronde 13?",
+        "antwoord": "In ronde 1: 2 en 8, een verschil van 6. In ronde 13: 3 en 4, een verschil van 1. Door steeds te halveren en 1 bij te tellen komen ze dicht bij elkaar."
+      },
+      {
+        "vraag": "Zet de capaciteit op 8. Hoe vaak gaat er nu iets verloren in de eerste 13 rondes, en hoe zit het met een capaciteit van 13?",
+        "antwoord": "Bij 8: vier keer (ronde 1, 4, 8 en 11). Bij 13: drie keer (ronde 3, 8 en 13). Een kleinere verbinding raakt vaker vol."
+      },
+      {
+        "vraag": "Waarom heet dit de zaagtand?",
+        "antwoord": "Het totaal gaat langzaam omhoog en klapt dan naar beneden bij verlies. De grafiek ziet eruit als de tanden van een zaag."
+      }
     ],
     "kern": "Als iedereen langzaam meer stuurt en bij verlies de helft, verdelen ze de verbinding eerlijk. Het totaal zakt en stijgt steeds weer als een zaag."
   }
