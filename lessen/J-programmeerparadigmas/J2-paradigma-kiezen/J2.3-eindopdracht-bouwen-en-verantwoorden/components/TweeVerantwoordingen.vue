@@ -53,9 +53,9 @@ const k = computed(() => Math.min(rijen.length, Math.max(0, $clicks.value ?? 0))
 .tv-rij {
   display: grid; grid-template-columns: 1fr 46px 46px; align-items: center; gap: 8px;
   padding: 6px 10px; border-radius: var(--r-sm); background: var(--c-sage);
-  opacity: 0.55; transition: opacity 0.3s ease;
+  background: var(--c-cream); outline: 2px dashed #625f55; outline-offset: -2px; transition: background-color 0.3s ease;
 }
-.tv-rij.is-aan { opacity: 1; }
+.tv-rij.is-aan { background: var(--c-sage); outline: none; }
 .tv-rij.is-nu { background: var(--c-sunflower); }
 .tv-vraag { font-size: 18px; line-height: 1.15; font-weight: 700; }
 .tv-merk { font-size: 24px; font-weight: 900; text-align: center; opacity: 0; }

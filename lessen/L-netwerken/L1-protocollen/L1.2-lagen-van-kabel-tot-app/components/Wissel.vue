@@ -52,7 +52,7 @@ const regel = [
 .ws-naam { font-weight: 900; color: var(--c-forest); }
 .ws-laag.is-nieuw .ws-naam { color: var(--c-ink); }
 .ws-ding { font-family: var(--f-mono); font-weight: 700; }
-.ws-vlag { font-size: 18px; font-weight: 900; text-align: center; color: var(--c-cream); background: var(--c-forest); border-radius: var(--r-sm); padding: 2px 0; opacity: 0.55; }
+.ws-vlag { font-size: 18px; font-weight: 900; text-align: center; color: var(--c-cream); background: var(--c-forest); border-radius: var(--r-sm); padding: 2px 0; }
 .ws-laag.is-nieuw .ws-vlag { opacity: 1; background: var(--c-ink); }
 .slidev-layout .ws-regel { margin-top: 12px; font-size: 26px; font-weight: 700; min-height: 36px; }
 </style>

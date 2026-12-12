@@ -50,7 +50,7 @@ const zinnen = [
 .ud { display: grid; grid-template-columns: 1fr 190px 1fr; gap: 12px; width: 880px; margin-top: 4px; align-items: start; }
 .ud-naam { font-size: 24px; font-weight: 900; color: var(--c-forest); margin-bottom: 4px; }
 .ud-kaart { display: flex; flex-direction: column; padding: 12px 14px; min-height: 190px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); transition: background 0.3s ease; }
-.ud-kaart span { font-size: 16px; color: var(--c-moss); transition: opacity 0.4s ease; }
+.ud-kaart span { font-size: 16px; color: var(--c-forest); transition: opacity 0.4s ease; }
 .ud-kaart b { font-size: 22px; margin-bottom: 8px; transition: opacity 0.4s ease; }
 .ud-kaart .is-uit { opacity: 0; }
 .ud-kaart.is-goed { background: var(--c-sage); box-shadow: none; }

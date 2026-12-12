@@ -81,13 +81,14 @@ const zin = computed(() => {
 .zw-klasse.is-pad { border-color: var(--c-sunflower); }
 .zw-klasse.is-vondst { background: var(--c-forest); border-color: var(--c-sunflower); }
 .zw-klasse.is-vondst .zw-naam, .zw-klasse.is-vondst .zw-methode, .zw-klasse.is-vondst .zw-van { color: var(--c-cream); }
+.zw-klasse.is-vondst .zw-methode.is-aan { color: var(--c-ink); }
 .zw-naam { margin: 0; font-size: 18px; font-weight: 700; color: var(--c-forest); display: flex; justify-content: space-between; gap: 8px; }
-.zw-van { margin: 0 0 2px; font-size: 14px; color: var(--c-moss); }
+.zw-van { margin: 0 0 2px; font-size: 14px; color: var(--c-forest); }
 .zw-object { font-size: 13px; background: var(--c-sunflower); color: var(--c-ink); border-radius: 4px; padding: 0 6px; }
 .zw-methode { margin: 0; font-family: var(--f-mono); font-size: 16px; line-height: 1.4; color: var(--c-ink); padding: 0 4px; border-radius: 4px; }
-.zw-methode.zw-leeg { font-family: var(--f-sans); font-size: 14px; color: var(--c-moss); }
+.zw-methode.zw-leeg { font-family: var(--f-sans); font-size: 14px; color: var(--c-forest); }
 .zw-methode.is-aan { background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
-.zw-nee { margin: 2px 0 0; font-size: 14px; font-weight: 700; color: var(--c-moss); }
+.zw-nee { margin: 2px 0 0; font-size: 14px; font-weight: 700; color: var(--c-forest); }
 .zw-zin { margin: 8px 0 0; font-size: 18px; font-weight: 700; color: var(--c-forest); min-height: 48px; }
 
 .slidev-layout .zw p { margin: 0; padding-top: 0; padding-bottom: 0; }

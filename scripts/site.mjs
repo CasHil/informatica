@@ -160,7 +160,10 @@ const veiligeHtml = (html) => html.replace(/<\/?([a-zA-Z][\w-]*)[^>]*>/g, (tag, 
   TOEGESTAAN.has(naam.toLowerCase()) && !/\son\w+=/i.test(tag) ? tag : esc(tag))
 md.renderer.rules.html_inline = (t, i) => veiligeHtml(t[i].content)
 md.renderer.rules.html_block = (t, i) => veiligeHtml(t[i].content)
-md.renderer.rules.table_open = () => '<div class="tabel"><table>\n'
+// Wide tables and code scroll sideways; tabindex lets keyboard users scroll them too (WCAG 2.1.1).
+md.renderer.rules.table_open = () => '<div class="tabel" tabindex="0" role="region" aria-label="Tabel, schuif opzij voor de rest"><table>\n'
+const standaardFence = md.renderer.rules.fence
+md.renderer.rules.fence = (t, i, o, e, s) => standaardFence(t, i, o, e, s).replace(/^<pre/, '<pre tabindex="0"')
 md.renderer.rules.table_close = () => '</table></div>\n'
 const standaardLink = md.renderer.rules.link_open ?? ((t, i, o, e, s) => s.renderToken(t, i, o))
 md.renderer.rules.link_open = (tokens, i, opties, env, self) => {
@@ -344,7 +347,7 @@ ${bestanden}`]
 ${delenHtml.map(([s, html]) => `<div class="deel" data-deel="${s}"${s === sleutel ? '' : ' hidden'}>
 ${html}
 </div>`).join('\n')}
-${vis.length ? `<section id="zelf-proberen" class="blok vis-blok"><h2>Zelf proberen</h2><p class="onder">De visualisaties uit deze les, om zelf mee te spelen.</p><ul class="lijst">${vis.map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}</span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul></section>` : ''}
+${vis.length ? `<section id="zelf-proberen" class="blok vis-blok"><h2>Zelf proberen</h2><ul class="lijst">${vis.map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}</span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul></section>` : ''}
 <nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
     schrijf(sitePad, pagina({
       titel: titelVan(label),
@@ -371,7 +374,6 @@ function voorpagina() {
   const g2 = groep('keuze2')
   const inhoud = `<section class="paneel held">
 <h1>Informatica voor havo en vwo</h1>
-<p class="lead">${volgorde.length} lessen voor het hele examenprogramma, met per les een interactief deck, een lesplan en een werkblad.</p>
 <div class="acties"><a class="knop vol" href="#domeinen">Naar de lessen</a>${visAlle.length ? `<a class="knop rand" href="/vis/">Zelf proberen</a>` : ''}<a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
 </section>
 <section id="domeinen" class="blok">
@@ -714,10 +716,9 @@ ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.ker
   const inhoud = `<section class="paneel">
 <p class="pad"><a href="/">Alle lessen</a></p>
 <h1>Zelf proberen</h1>
-<p class="lead">${visAlle.length} interactieve visualisaties. Elke visualisatie legt zichzelf uit, dus je hebt de les er niet voor nodig.</p>
 </section>
 <div class="vis-zoek"><label for="vis-zoek">Zoek een onderwerp</label><input id="vis-zoek" type="search" placeholder="bijvoorbeeld binair zoeken, pixels of firewall" autocomplete="off"><p id="vis-geen" hidden>Niets gevonden. Probeer een ander woord.</p></div>
-${drieD.length ? `<section class="blok vis-3d" id="in-3d"><h2>In 3D</h2><p class="onder">Draai, zoom en klik: deze visualisaties laten iets zien wat plat niet lukt.</p><ul class="lijst">${drieD.map((v) => item(v, true)).join('')}</ul></section>` : ''}
+${drieD.length ? `<section class="blok vis-3d" id="in-3d"><h2>In 3D</h2><ul class="lijst">${drieD.map((v) => item(v, true)).join('')}</ul></section>` : ''}
 <section class="blok"><h2>Kernprogramma</h2>${groep('kern').map(domeinBlok).join('')}</section>
 <section class="blok"><h2>Keuzethema's</h2><h3>Groep 1</h3>${groep('keuze1').map(domeinBlok).join('')}<h3>Groep 2</h3>${groep('keuze2').map(domeinBlok).join('')}</section>
 <script>${ZOEK}</script>`

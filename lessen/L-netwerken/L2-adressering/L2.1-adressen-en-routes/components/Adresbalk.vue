@@ -71,7 +71,7 @@ const tekst = (x: number) => x.toLocaleString('en-US').replace(/,/g, ' ')
 .ab-bit.is-app { background: var(--c-sage); color: var(--c-ink); box-shadow: none; }
 .ab-bit.is-streep { box-shadow: -4px 0 0 var(--c-sunflower); }
 .ab-uit { display: flex; align-items: center; gap: 28px; margin-top: 22px; }
-.ab-n { font-size: 76px; font-weight: 700; line-height: 1; color: var(--c-sage); min-width: 150px; font-variant-numeric: tabular-nums; }
+.ab-n { font-size: 76px; font-weight: 700; line-height: 1; color: var(--c-moss); min-width: 150px; font-variant-numeric: tabular-nums; }
 .ab-n.is-aan { color: var(--c-forest); }
 .ab-tekst { font-size: 24px; line-height: 1.5; }
 .ab-aantal { background: var(--c-sunflower); padding: 0 10px; border-radius: var(--r-sm); }

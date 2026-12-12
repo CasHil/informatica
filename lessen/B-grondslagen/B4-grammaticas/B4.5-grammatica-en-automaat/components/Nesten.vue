@@ -46,10 +46,11 @@ const uitleg = computed(() => {
 
 <style>
 .ne-lijst { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; min-height: 270px; }
-.ne-rij { display: grid; grid-template-columns: 60px 340px 1fr; align-items: center; font-family: var(--f-mono); font-size: 36px; font-weight: 700; color: var(--c-ink); opacity: 0.45; transition: opacity 0.3s ease; }
-.ne-rij.is-nu { opacity: 1; }
-.ne-pijl { color: var(--c-moss); }
+.ne-rij { display: grid; grid-template-columns: 60px 340px 1fr; align-items: center; font-family: var(--f-mono); font-size: 36px; font-weight: 700; color: #625F55; transition: color 0.3s ease; }
+.ne-rij.is-nu { color: var(--c-ink); }
+.ne-rij:not(.is-nu) .ne-s { background: transparent; outline: 2px dashed #625F55; outline-offset: -2px; }
+.ne-pijl { color: inherit; }
 .ne-s { background: var(--c-sunflower); border-radius: 6px; padding: 0 8px; margin: 0 2px; }
-.ne-regel { font-size: 24px; color: var(--c-moss); font-weight: 500; }
+.ne-regel { font-size: 24px; color: inherit; font-weight: 500; }
 .slidev-layout p.ne-tekst { font-size: 22px; margin: 6px 0 0; color: var(--c-forest); font-weight: 700; min-height: 1.4em; }
 </style>

@@ -117,7 +117,7 @@ const scherm = computed<Scherm>(() => [
 .bp-code { background: #EDE5D0; padding: 8px 0; font-size: 17px; }
 .bp-regel { display: flex; border-left: 5px solid transparent; transition: background-color 0.3s ease; }
 .bp-regel.is-fout { background: var(--c-sunflower); border-left-color: var(--c-ink); font-weight: 700; }
-.bp-nr { width: 2em; text-align: right; padding-right: 0.7em; color: var(--c-moss); opacity: 0.7; flex: none; }
+.bp-nr { width: 2em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
 .bp-scherm {
   background: var(--c-forest);
   color: var(--c-cream);

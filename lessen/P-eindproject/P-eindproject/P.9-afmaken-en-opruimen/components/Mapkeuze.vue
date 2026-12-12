@@ -65,7 +65,9 @@ python voorraadhulp.py</pre>
 .mk-bestand.is-start, .mk-bestand.is-test { background: var(--c-sunflower); font-weight: 700; }
 .mk-bestand.is-readme { background: var(--c-sage); }
 .mk-kol { transition: opacity 0.4s ease; }
-.mk-kol.is-weg { opacity: 0.35; }
+.mk-kol.is-weg { color: #625F55; }
+.mk-kol.is-weg .mk-kop, .mk-kol.is-weg .mk-l, .mk-kol.is-weg .mk-zeg { color: #625F55; }
+.mk-kol.is-weg .mk-bestand { background: #EDE5D0; outline: 2px dashed #625F55; outline-offset: -2px; }
 .mk-na { opacity: 0; }
 .mk-na.is-zicht { opacity: 1; }
 .slidev-layout p.mk-zeg { font-size: 22px; font-weight: 700; margin: 10px 0 0; opacity: 0; transition: opacity 0.35s ease; max-width: none; }

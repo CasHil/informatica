@@ -36,7 +36,7 @@ const uitslag = computed(() => (nu.value ? nu.value.x > machines[nu.value.m].gre
       <div class="fb-kop">groter_dan(grens)</div>
       <div class="fb-tekst">maakt een machine</div>
       <div class="fb-regel" :class="{ 'is-nu': k === 1 }">boven_50 = groter_dan(50)</div>
-      <div class="fb-regel" :class="{ 'is-nu': k === 2 }" :style="{ opacity: k >= 2 ? 1 : 0.25 }">boven_10 = groter_dan(10)</div>
+      <div class="fb-regel" :class="{ 'is-nu': k === 2, 'is-later': k < 2 }">boven_10 = groter_dan(10)</div>
     </div>
     <div class="fb-pijl">→</div>
     <div class="fb-machines">
@@ -72,6 +72,7 @@ const uitslag = computed(() => (nu.value ? nu.value.x > machines[nu.value.m].gre
 .fb-tekst { font-size: 18px; color: var(--c-sage); }
 .fb-regel { font-family: var(--f-mono); font-size: 19px; padding: 4px 8px; border-radius: var(--r-sm); transition: opacity 0.3s ease; }
 .fb-regel.is-nu { background: var(--c-sunflower); color: var(--c-ink); }
+.fb-regel.is-later { color: var(--c-sage); outline: 2px dashed var(--c-sage); outline-offset: -2px; }
 .fb-pijl { font-size: 36px; font-weight: 700; color: var(--c-moss); padding-top: 28px; text-align: center; }
 .fb-machines { display: flex; gap: 22px; min-height: 130px; }
 .fb-machine {
@@ -82,6 +83,7 @@ const uitslag = computed(() => (nu.value ? nu.value.x > machines[nu.value.m].gre
 .fb-machine.is-aan { background: var(--c-sunflower); border-left-color: var(--c-forest); }
 .fb-naam { font-family: var(--f-mono); font-size: 24px; font-weight: 700; }
 .fb-binnen { font-size: 18px; color: var(--c-moss); margin-top: 6px; }
+.fb-machine.is-aan .fb-binnen { color: var(--c-forest); }
 .fb-test { font-family: var(--f-mono); font-size: 22px; margin-top: 4px; }
 .fb-leeg { font-size: 20px; color: var(--c-moss); padding-top: 26px; }
 .fb-aanroep {

@@ -111,6 +111,6 @@ const tekst = computed(() => {
 .pi-laat { stroke: #d62828; stroke-width: 4; }
 .pi-ok { fill: #3f6a4b; stroke: var(--c-cream); stroke-width: 2; }
 .pi-ok-tekst { font-size: 15px; font-weight: 700; fill: #3f6a4b; }
-.pi-mis { font-size: 17px; font-weight: 800; fill: #d62828; }
+.pi-mis { font-size: 17px; font-weight: 800; fill: #a4262c; }
 .pi-tekst { margin: 6px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.3em; }
 </style>

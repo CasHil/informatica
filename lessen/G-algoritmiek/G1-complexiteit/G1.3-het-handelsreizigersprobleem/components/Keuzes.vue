@@ -46,13 +46,15 @@ const gedeeld = computed(() => klik.value === props.n)
 <style>
 .kz { margin-top: 12px; }
 .kz-rij { display: flex; gap: 12px; }
-.kz-plek { width: 100px; height: 110px; border-radius: var(--r-sm); border: 2px solid var(--c-sage); display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0.35; transition: opacity 0.3s ease, background-color 0.3s ease; }
+.kz-plek { width: 100px; height: 110px; border-radius: var(--r-sm); border: 2px dashed #625f55; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: background-color 0.3s ease; }
 .kz-plek b { font-size: 52px; font-weight: 900; line-height: 1; color: var(--c-forest); }
-.kz-plek span { font-size: 20px; color: var(--c-moss); }
+.kz-plek span { font-size: 20px; color: #625f55; }
 .kz-plek:not(.is-zicht) b { opacity: 0; }
-.kz-start { opacity: 1; background: var(--c-forest); border-color: var(--c-forest); }
+.kz-start { border-style: solid; background: var(--c-forest); border-color: var(--c-forest); }
 .kz-start b, .kz-start span { color: var(--c-cream); }
-.kz-plek.is-zicht { opacity: 1; background: var(--c-sage); }
+.kz-plek.is-zicht { background: var(--c-sage); border: 2px solid var(--c-sage); }
+.kz-plek.is-zicht span { color: var(--c-forest); }
+.kz-plek.is-zicht.kz-start span { color: var(--c-cream); }
 .kz-plek.is-nu { background: var(--c-sunflower); }
 .slidev-layout p.kz-product { font-size: 30px; font-weight: 900; margin: 28px 0 0; color: var(--c-forest); font-variant-numeric: tabular-nums; min-height: 56px; }
 .kz-deel { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 0 12px; color: var(--c-ink); }

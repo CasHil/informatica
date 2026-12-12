@@ -86,7 +86,8 @@ const tekst = computed(() => {
 .gv { width: 100%; max-width: 880px; }
 .gv-rijen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .gv-kol { background: rgb(27 31 28 / 0.05); border-radius: 12px; padding: 10px 12px; transition: opacity 300ms ease; }
-.gv-kol.is-uit { opacity: 0.4; }
+.gv-kol.is-uit { color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
+.gv-kol.is-uit h4 { color: #625F55; }
 .gv-kol h4 { margin: 0 0 6px; font-size: 18px; font-weight: 800; }
 .gv-staven { display: flex; align-items: flex-end; gap: 3px; height: 66px; }
 .gv-staaf { flex: 1; background: #3f6a4b; color: #f5efe0; font-size: 12px; font-weight: 700; text-align: center; border-radius: 3px 3px 0 0; overflow: hidden; }
@@ -94,7 +95,7 @@ const tekst = computed(() => {
 .gv-balk span { display: block; height: 100%; background: #f2b705; border-radius: 8px; transition: width 600ms cubic-bezier(0.32, 0.72, 0, 1); }
 .gv-tel { margin: 6px 0 0; font-size: 28px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
 .gv-tel small { font-size: 14px; font-weight: 600; }
-.gv-geval { margin: 2px 0 0; font-size: 15px; opacity: 0.75; }
+.gv-geval { margin: 2px 0 0; font-size: 15px; color: #4f4d45; }
 .gv-gem { margin: 10px 0 0; font-size: 20px; font-weight: 800; color: #d62828; opacity: 0; transition: opacity 300ms ease; }
 .gv-gem.is-aan { opacity: 1; }
 .gv-tekst { margin: 6px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }

@@ -87,25 +87,25 @@ const celK = (i: number) => 8 - i
   <div class="bo">
     <div class="bo-raster" role="table" aria-label="Binair optellen">
       <div class="bo-rij bo-over" role="row">
-        <span class="bo-label">overdracht</span>
-        <span v-for="(c, i) in cellen" :key="i" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra }">{{ overdrachtBoven[i] }}</span>
+        <span role="rowheader" class="bo-label">overdracht</span>
+        <span v-for="(c, i) in cellen" :key="i" role="cell" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra }">{{ overdrachtBoven[i] }}</span>
       </div>
       <div class="bo-rij" role="row">
-        <span class="bo-label">{{ A }}</span>
-        <span v-for="(c, i) in cellen" :key="i" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra }">{{ c.a }}</span>
+        <span role="rowheader" class="bo-label">{{ A }}</span>
+        <span v-for="(c, i) in cellen" :key="i" role="cell" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra }">{{ c.a }}</span>
       </div>
       <div class="bo-rij bo-onder" role="row">
-        <span class="bo-label">+ {{ B }}</span>
-        <span v-for="(c, i) in cellen" :key="i" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra }">{{ c.b }}</span>
+        <span role="rowheader" class="bo-label">+ {{ B }}</span>
+        <span v-for="(c, i) in cellen" :key="i" role="cell" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra }">{{ c.b }}</span>
       </div>
       <div class="bo-rij bo-uit" role="row">
-        <span class="bo-label">{{ stap === 9 ? `= ${antwoord}` : '=' }}</span>
-        <span v-for="(c, i) in cellen" :key="i" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra, 'is-weg': c.extra && c.r }">{{ c.r }}</span>
+        <span role="rowheader" class="bo-label">{{ stap === 9 ? `= ${antwoord}` : '=' }}</span>
+        <span v-for="(c, i) in cellen" :key="i" role="cell" class="bo-cel" :class="{ 'is-nu': huidig >= 0 && celK(i) === huidig, 'is-extra': c.extra, 'is-weg': c.extra && c.r }">{{ c.r }}</span>
       </div>
       <div class="bo-rij bo-noot" role="row">
-        <span class="bo-label" />
-        <span class="bo-wegtekst" :class="{ 'is-aan': stap === 9 && overloop }">past niet in een byte</span>
-        <span class="bo-bytetekst">de acht plekken van een byte</span>
+        <span role="rowheader" class="bo-label" />
+        <span role="cell" class="bo-wegtekst" :class="{ 'is-aan': stap === 9 && overloop }">past niet in een byte</span>
+        <span role="cell" class="bo-bytetekst">de acht plekken van een byte</span>
       </div>
     </div>
     <p class="bo-tekst">{{ tekst }}</p>
@@ -127,7 +127,7 @@ const celK = (i: number) => 8 - i
 .bo-noot { grid-template-columns: 110px 1fr 8fr; }
 .bo-wegtekst { font-size: 13px; color: transparent; text-align: center; line-height: 1.1; }
 .bo-wegtekst.is-aan { color: #d62828; font-weight: 700; }
-.bo-bytetekst { font-size: 13px; color: rgb(27 31 28 / 0.6); text-align: center; border-top: 2px solid rgb(27 31 28 / 0.25); padding-top: 3px; }
+.bo-bytetekst { font-size: 13px; color: #625F55; text-align: center; border-top: 2px solid #625F55; padding-top: 3px; }
 .bo-tekst { margin: 10px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .bo-rij { grid-template-columns: 62px repeat(9, 1fr); } .bo-noot { grid-template-columns: 62px 1fr 8fr; } .bo-label { font-size: 15px; } .bo-cel { font-size: 18px; height: 38px; } .bo-tekst { font-size: 17px; } }
 </style>

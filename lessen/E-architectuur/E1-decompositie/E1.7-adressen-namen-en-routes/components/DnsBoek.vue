@@ -58,8 +58,8 @@ const antwoord = computed(() => {
 <style>
 .dns { display: flex; gap: 48px; align-items: flex-start; margin-top: 12px; }
 .dns-gesprek { width: 330px; display: flex; flex-direction: column; gap: 22px; padding-top: 14px; }
-.dns-regel { opacity: 0.15; transition: opacity 0.4s ease; }
-.dns-regel.is-aan { opacity: 1; }
+.dns-regel:not(.is-aan) .dns-wie, .dns-regel:not(.is-aan) .dns-tekst { color: #625F55; font-weight: 400; }
+
 .dns-wie { display: block; font-size: 20px; font-weight: 700; color: var(--c-moss); }
 .dns-tekst { display: block; min-height: 1.3em; font-size: 30px; font-weight: 900; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .dns-regel.is-fout .dns-tekst { color: var(--c-moss); font-style: italic; }

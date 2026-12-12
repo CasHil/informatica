@@ -51,7 +51,7 @@ const oordeel = computed(() => (stap.value === 2 ? 'klopt' : stap.value >= 3 ? '
 .pr-raster { display: grid; gap: 2px; }
 .pr-cel { display: flex; align-items: center; justify-content: center; width: 34px; height: 30px; font-family: var(--f-mono); font-size: 22px; font-weight: 700; color: var(--c-forest); border-radius: 3px; box-sizing: border-box; transition: background-color 0.3s ease; }
 .pr-cel.is-donker { background: var(--c-forest); }
-.pr-cel.is-licht { background: var(--c-sage); opacity: 0.55; }
+.pr-cel.is-licht { background: #D3DEC6; }
 .pr-uitleg { min-width: 300px; }
 .slidev-layout p.pr-groot { font-size: 56px; font-weight: 900; line-height: 1; margin: 0 0 8px; color: var(--c-forest); }
 .slidev-layout p.pr-oordeel { display: inline-block; font-size: 32px; font-weight: 900; margin: 14px 0 0; padding: 2px 14px; border-radius: var(--r-sm); background: var(--c-sunflower); color: var(--c-ink); }

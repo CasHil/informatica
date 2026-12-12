@@ -88,6 +88,9 @@ The Cloudflare Pages project is `informatica` (https://informatica-3jf.pages.dev
 - Python: the course assumes Python 3.11 or newer; error messages on slides and in answers are the 3.11+ wording. A lesson that shows an error message says in its lesson plan (Materiaal) what differs on older versions.
 - CI: only `scripts/check_lessen.py` runs in CI (standard library, under a second). Never build decks in CI; the repo stays inside the free Actions minutes.
 - `dist/`, `node_modules/` and `.slidev/` are ignored by the root `.gitignore`.
+- Scope: the SLO *Handreiking schoolexamen informatica havo/vwo* is the source of truth (Casper, 12 December 2026). No topics beyond it; see `briefs/slo-aansluiting.md`.
+- WCAG 2.1 AA for every slide, page and visualisation: text contrast 4.5:1 (3:1 for large text), no dimming text with `opacity`, names for SVGs, inputs and icon buttons. `kiek.mjs` and `vis-test.mjs` report contrast failures (via `scripts/contrast.js`); colours that pass are in `briefs/toegankelijkheid.md`.
+- No meta text on the site: nothing that talks about the site, the visualisations or the slides themselves ("deze visualisaties laten zien…", "legt zichzelf uit"). Students and teachers only see the subject.
 
 ## Who made a lesson
 

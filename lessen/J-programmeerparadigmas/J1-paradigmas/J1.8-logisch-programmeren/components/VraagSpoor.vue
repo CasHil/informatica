@@ -192,7 +192,8 @@ const klaar = computed(() => stap.value.r === rondes.value.length - 1
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
 .vq-feit.is-past { background: var(--c-sage); border-left-color: var(--c-forest); font-weight: 700; }
-.vq-feit.is-niet { opacity: 0.45; }
+.vq-feit.is-niet { color: #625f55; border-left-style: dashed; border-left-color: #625f55; }
+.vq-feit.is-niet .vq-tekst { color: #625f55; }
 .vq-feit.is-nu { box-shadow: 0 0 0 3px var(--c-sunflower); }
 .vq-uitslag { font-family: var(--f-sans); font-size: 18px; font-weight: 700; color: var(--c-forest); }
 .vq-feit.is-niet .vq-uitslag { color: var(--c-moss); font-weight: 400; }

@@ -37,7 +37,7 @@ const regels = [
 <style>
 .br { display: grid; grid-template-columns: 260px 1fr; gap: 24px; margin-top: 6px; }
 .br-vragen { display: flex; flex-direction: column; gap: 10px; }
-.br-vraag { font-size: 21px; font-weight: 700; color: var(--c-sage); border: 2px dashed var(--c-sage); border-radius: var(--r-sm); padding: 8px 12px; }
+.br-vraag { font-size: 21px; font-weight: 700; color: #625F55; border: 2px dashed #625F55; border-radius: var(--r-sm); padding: 8px 12px; }
 .br-vraag.is-ja { color: var(--c-forest); border: 2px solid var(--c-forest); }
 .br-vraag.is-nu { background: var(--c-forest); color: var(--c-cream); }
 .br-vink { display: inline-block; width: 28px; }

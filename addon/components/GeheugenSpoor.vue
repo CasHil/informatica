@@ -228,7 +228,6 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
   text-align: right;
   padding-right: 0.7em;
   color: var(--c-moss);
-  opacity: 0.7;
   flex: none;
   user-select: none;
 }
@@ -236,7 +235,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
 .gs-regel.is-bladwijzer .gs-bron { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
 .gs-bron b { font-weight: 700; color: var(--c-forest); }
 .gs-tekst { color: var(--c-moss); }
-.gs-commentaar { color: var(--c-moss); opacity: 0.75; }
+.gs-commentaar { color: var(--c-moss); }
 .gs-geeft {
   margin-left: 0.8em;
   padding: 0 0.45em;
@@ -319,4 +318,7 @@ const bestaat = (w: Waarde | undefined) => w !== undefined && w !== null
   max-width: none;
 }
 .gs.is-smal { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+
+/* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
+.gs-regel.is-nu .gs-nr, .gs-regel.is-nu .gs-tekst, .gs-regel.is-nu .gs-commentaar { color: var(--c-forest); }
 </style>

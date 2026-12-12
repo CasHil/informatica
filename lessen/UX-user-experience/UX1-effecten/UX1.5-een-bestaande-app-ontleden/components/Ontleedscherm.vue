@@ -89,7 +89,7 @@ const is = (i: number) => n.value >= i
 .slidev-layout .os-hart { font-size: 34px; line-height: 1; color: var(--c-forest); }
 .slidev-layout .os-teller { font-size: 18px; font-weight: 700; color: var(--c-forest); }
 .slidev-layout .os-delen { margin-top: 18px; background: var(--c-forest); color: var(--c-cream); font-weight: 700; font-size: 20px; border-radius: 8px; padding: 8px 0; }
-.slidev-layout .os-minder { font-size: 18px; color: var(--c-moss); text-decoration: underline; line-height: 1.1; margin-top: 8px; opacity: 0.8; }
+.slidev-layout .os-minder { font-size: 18px; color: var(--c-forest); text-decoration: underline; line-height: 1.1; margin-top: 8px; font-weight: 400; }
 .os-balk { position: absolute; left: 14px; right: 14px; bottom: 38px; height: 6px; background: var(--c-cream); border-radius: 3px; }
 .os-balk-vol { width: 62%; height: 100%; background: var(--c-forest); border-radius: 3px; }
 .os-nr {
@@ -99,7 +99,7 @@ const is = (i: number) => n.value >= i
 }
 .os-nr.is-aan { opacity: 1; transform: none; }
 .os-leeg { position: absolute; border: 2px dashed var(--c-forest); border-radius: 8px; opacity: 0; transition: opacity 0.25s; }
-.os-leeg.is-aan { opacity: 0.7; }
+.os-leeg.is-aan { opacity: 1; }
 .os-leeg-klok { left: 30px; top: 2px; width: 56px; height: 32px; }
 .os-leeg-einde { left: 50px; top: 346px; width: 150px; height: 24px; }
 .os-lijst { padding-top: 20px; }

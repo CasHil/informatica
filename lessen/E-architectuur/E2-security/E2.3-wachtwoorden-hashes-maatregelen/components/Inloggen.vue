@@ -50,10 +50,10 @@ const zin = computed(() => [
 .ig-kol > b { font-size: 26px; color: var(--c-forest); }
 .ig-vak {
   height: 56px; display: flex; align-items: center; padding: 0 14px; font-size: 26px; font-weight: 700;
-  background: var(--c-sage); border-radius: var(--r-sm); opacity: 0.25; transition: opacity 0.4s ease;
+  background: transparent; color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; border-radius: var(--r-sm); transition: background-color 0.4s ease;
 }
 .ig-vak.is-mono { font-family: var(--f-mono); }
-.ig-vak.is-aan { opacity: 1; }
+.ig-vak.is-aan { background: var(--c-sage); color: var(--c-ink); outline: none; }
 .ig-uit {
   height: 44px; display: flex; align-items: center; padding: 0 14px; font-size: 24px; font-weight: 700;
   background: var(--c-sunflower); border-radius: var(--r-sm); opacity: 0; transition: opacity 0.4s ease;

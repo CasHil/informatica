@@ -198,7 +198,7 @@ function eenheid(m: number) {
   color: var(--c-cream);
   transform: translateY(-5px);
 }
-.wg-munt.is-voorbij { opacity: 0.3; }
+.wg-munt.is-voorbij { background: transparent; color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
 .wg-munt.is-gegeven { background: var(--c-sunflower); }
 .wg-leeg { font-size: 18px; color: var(--c-moss); }
 .slidev-layout p.wg-gedachte {

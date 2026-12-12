@@ -70,7 +70,7 @@ const eigenG = computed(() => getallen(props.eigen))
 .br-adres .is-net { color: var(--c-forest); background: var(--c-sage); padding: 0 2px; border-radius: 4px; }
 .br-lengte { color: var(--c-moss); margin-left: 8px; }
 .br-lijst { display: flex; flex-direction: column; gap: 14px; }
-.br-rij { display: grid; grid-template-columns: 200px 300px 1fr; align-items: center; gap: 16px; opacity: 0.15; transition: opacity 0.35s ease; }
+.br-rij { display: grid; grid-template-columns: 200px 300px 1fr; align-items: center; gap: 16px; opacity: 0; transition: opacity 0.35s ease; }
 .br-rij.is-aan { opacity: 1; }
 .br-naam { font-size: 24px; }
 .br-rij .br-adres { font-size: 30px; }

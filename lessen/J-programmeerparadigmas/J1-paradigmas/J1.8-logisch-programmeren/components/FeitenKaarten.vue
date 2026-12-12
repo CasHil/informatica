@@ -52,5 +52,5 @@ const tekst = (rij: string[]) => `${rij[0]}(${rij.slice(1).join(', ')})`
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
 .fk-kaart.is-op { background: var(--c-sunflower); border-left-color: var(--c-forest); font-weight: 700; }
-.fk-kaart.is-uit { opacity: 0.4; }
+.fk-kaart.is-uit { color: #625f55; border-left-style: dashed; border-left-color: #625f55; }
 </style>

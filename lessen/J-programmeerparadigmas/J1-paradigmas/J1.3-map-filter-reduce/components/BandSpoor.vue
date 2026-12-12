@@ -108,8 +108,8 @@ const gevallen = computed(() => props.soort === 'filter' && !!nu.value && !nu.va
   transition: background-color 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
 }
 .band-vak.is-nu { background: var(--c-forest); color: var(--c-cream); transform: translateY(4px); }
-.band-vak.is-klaar { opacity: 0.45; }
-.band-vak.is-af { opacity: 0.25; text-decoration: line-through; }
+.band-vak.is-klaar { background: var(--c-cream); color: #625f55; outline: 2px dashed #625f55; outline-offset: -2px; }
+.band-vak.is-af { color: #625f55; text-decoration: line-through; }
 .band-vak.is-uit { background: var(--c-sunflower); color: var(--c-ink); }
 .band-vak.is-groot { min-width: 90px; font-size: 30px; }
 .band-vak.is-leeg { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }

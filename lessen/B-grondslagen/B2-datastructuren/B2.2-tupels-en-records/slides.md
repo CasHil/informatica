@@ -149,7 +149,7 @@ class: code-compact
 
 # Tupel en record in Python
 
-```python {all|1-3|5-7|9-10}{lines:true}
+```python {all|1-3|5-7|9-11}{lines:true}
 plek = (52.37, 4.89)
 breedte, lengte = plek
 print(plek[0])
@@ -158,7 +158,8 @@ leerling = {"naam": "Noor", "klas": "4a", "kluisnummer": 214}
 print(leerling["klas"])
 leerling["klas"] = "4b"
 
-leerlingen = [leerling, {"naam": "Daan", "klas": "4b", "kluisnummer": 87}]
+leerlingen = [leerling,
+              {"naam": "Daan", "klas": "4b", "kluisnummer": 87}]
 print(leerlingen[1]["naam"])
 ```
 
@@ -166,7 +167,7 @@ print(leerlingen[1]["naam"])
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: de schrijfwijze in Python. Ik loop de code regel voor regel na en zeg de waarden hardop.
 Klik 1 (regel 1 tot 3): een tupel schrijf je met ronde haken. Je vraagt een waarde op met een index, `plek[0]` is 52.37. Regel 2 is nieuw: uitpakken. "`breedte, lengte = plek` zet de eerste waarde in `breedte` en de tweede in `lengte`. Dat kan alleen als het aantal klopt." Een tupel kun je niet veranderen: `plek[0] = 53.0` geeft een `TypeError` (werkblad opdracht 3).
 Klik 2 (regel 5 tot 7): een record is een dictionary. De veldnamen zijn de sleutels. "Bij een dictionary zeggen we sleutel, bij een record veldnaam: dezelfde naam voor hetzelfde ding, uit D1.16 of uit deze les." Opvragen met de naam, en veranderen met een toekenning: een record is wel te veranderen, een tupel niet.
-Klik 3 (regel 9 en 10): een rij van records. Dit kennen ze uit D1.17 en B2.1: een lijst van dictionaries. `leerlingen[1]` pakt het tweede record, `["naam"]` daarbinnen het veld. "Eerst de index, dan de veldnaam."
+Klik 3 (regel 9 tot 11): een rij van records. Dit kennen ze uit D1.17 en B2.1: een lijst van dictionaries. `leerlingen[1]` pakt het tweede record, `["naam"]` daarbinnen het veld. "Eerst de index, dan de veldnaam."
 Bewust niet: `namedtuple` (extra, werkblad opdracht 7) en dictionaries met andere sleutels dan tekst.
 Als een leerling afhaakt, schrijf ik de zin op het bord: "plek is een tupel, leerling is een record, leerlingen is een rij van records".
 -->

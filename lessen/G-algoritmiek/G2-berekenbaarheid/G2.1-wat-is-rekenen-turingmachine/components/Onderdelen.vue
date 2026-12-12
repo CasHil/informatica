@@ -55,7 +55,7 @@ const zinnen = [
 .od-band { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; padding: 6px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-sunflower); transition: box-shadow 0.3s ease; }
 .od-band.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }
 .od-vak { height: 58px; display: flex; align-items: center; justify-content: center; font-family: var(--f-mono); font-size: 30px; font-weight: 700; color: var(--c-ink); background: var(--c-sage); border-radius: var(--r-sm); }
-.od-vak.is-leeg { background: transparent; color: var(--c-sage); box-shadow: inset 0 0 0 2px var(--c-sage); }
+.od-vak.is-leeg { background: transparent; color: #625f55; box-shadow: inset 0 0 0 2px #625f55; }
 .od-kopregel { position: relative; height: 74px; }
 .od-kop { position: absolute; top: 0; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; padding: 4px 10px; border-radius: var(--r-sm); box-shadow: 0 0 0 0 var(--c-sunflower); transition: box-shadow 0.3s ease; }
 .od-kop.is-nu { box-shadow: 0 0 0 5px var(--c-sunflower); }

@@ -20,7 +20,8 @@ const vragen = [
 
 <template>
   <div class="sc">
-    <div class="sc-scherm">
+    <!-- bewust slecht: het scherm zonder verbeteringen heeft lichte labels als voorbeeld -->
+    <div class="sc-scherm" :data-bewust-slecht="!beter ? '' : undefined">
       <p class="sc-titel">Kaartje kopen</p>
       <div class="sc-veld" :class="{ 'is-kijk': stap === 2 || stap === 4 }">
         <label :class="{ 'is-licht': !beter, 'is-markeer': stap === 2 }">Naam</label>
@@ -56,7 +57,7 @@ const vragen = [
 .sc-knop.is-groot { font-size: 22px; padding: 12px 36px; border-radius: 8px; }
 .is-markeer { outline: 4px solid var(--c-sunflower); outline-offset: 3px; }
 .sc-vragen { margin: 0; font-size: 26px; }
-.slidev-layout ol.sc-vragen > li { opacity: 0.35; margin: 22px 0; padding-left: 0; transition: opacity 0.3s; }
+.slidev-layout ol.sc-vragen > li { color: #625F55; margin: 22px 0; padding-left: 0; }
 .slidev-layout ol.sc-vragen > li.is-nu { opacity: 1; font-weight: 700; color: var(--c-forest); }
-.slidev-layout ol.sc-vragen > li.is-klaar { opacity: 0.7; }
+.slidev-layout ol.sc-vragen > li.is-klaar::after { content: ' \2713'; }
 </style>

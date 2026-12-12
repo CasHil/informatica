@@ -134,6 +134,7 @@ function zichtbaar(i: number) {
   font-size: 0.75em;
 }
 .slidev-layout .rspoor-lijst ol.rspoor-ol > li.is-nu { background: var(--c-sunflower); font-weight: 700; }
+.slidev-layout .rspoor-lijst ol.rspoor-ol > li.is-nu .rspoor-nr { color: var(--c-forest); }
 .slidev-layout .rspoor-lijst ol.rspoor-ol > li.is-verborgen { opacity: 0; }
 .rspoor-ronde { min-height: 1.4em; }
 .slidev-layout p.rspoor-melding {

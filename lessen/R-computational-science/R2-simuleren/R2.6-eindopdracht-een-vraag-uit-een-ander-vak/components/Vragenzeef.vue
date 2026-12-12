@@ -41,8 +41,11 @@ const versies = [
   opacity: 0;
   transition: opacity 0.25s ease;
 }
-.vz-rij.is-zichtbaar { opacity: 0.45; }
-.vz-rij.is-nu { opacity: 1; background: var(--c-sage); }
+.vz-rij.is-zichtbaar { opacity: 1; }
+.vz-rij.is-zichtbaar .vz-vraag, .vz-rij.is-zichtbaar .vz-oordeel { color: #625F55; }
+.vz-rij.is-nu { background: var(--c-sage); }
+.vz-rij.is-nu .vz-vraag { color: var(--c-ink); }
+.vz-rij.is-nu .vz-oordeel { color: var(--c-forest); }
 .vz-vraag { font-size: 25px; line-height: 1.25; }
 .vz-oordeel { font-size: 21px; font-weight: 800; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .vz-rij { transition: none; } }

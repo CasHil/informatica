@@ -73,6 +73,6 @@ const zichtbaar = (nr: number) => n.value >= nr
 .slidev-layout ol.bn-lijst > li.is-zicht { opacity: 1; }
 .slidev-layout ol.bn-lijst > li.is-nu { background: var(--c-sage); }
 .slidev-layout ol.bn-lijst > li strong { display: inline-block; width: 26px; color: var(--c-forest); }
-.slidev-layout ol.bn-lijst > li span { display: block; font-size: 16px; color: var(--c-moss); margin-left: 26px; }
+.slidev-layout ol.bn-lijst > li span { display: block; font-size: 16px; color: var(--c-forest); margin-left: 26px; }
 @media (prefers-reduced-motion: reduce) { .bn-merk { transition: none; } }
 </style>

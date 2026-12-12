@@ -122,7 +122,7 @@ const toestand = (k: Knoop) => (k.w === s.value.knoop ? 'is-nu' : s.value.bezoch
 .bl-lijst { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 44px; margin-top: 4px; }
 .bl-label { font-weight: 800; font-size: 18px; margin-right: 4px; }
 .bl-vak { min-width: 44px; height: 40px; padding: 0 6px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; background: #3f6a4b; color: #f5efe0; font-weight: 800; font-size: 18px; }
-.bl-leeg { opacity: 0.6; font-size: 16px; }
+.bl-leeg { color: #625F55; font-style: italic; font-size: 16px; }
 .bl-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.2em; }
 @media (prefers-reduced-motion: reduce) { .bl-wijzer, .bl-knoop circle { transition: none; } }
 @media (max-width: 640px) { .bl-tekst { font-size: 17px; } }

@@ -51,7 +51,8 @@ const zinnen = computed(() => {
 .mw { margin-top: 6px; }
 .mw-weg { margin: 0 0 8px; transition: opacity 0.35s, transform 0.35s; }
 .mw-weg.is-uit { opacity: 0; transform: translateY(8px); }
-.mw-weg.is-verlies { opacity: 0.45; }
+.mw-weg.is-verlies .mw-naam, .mw-weg.is-verlies .mw-naam span { color: #625F55; }
+.mw-weg.is-verlies .mw-blok { background: transparent; color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
 .slidev-layout p.mw-naam { font-size: 20px; font-weight: 700; color: var(--c-forest); margin: 0 0 4px; }
 .mw-naam span { font-weight: 300; color: var(--c-moss); margin-left: 8px; }
 .mw-rij { display: flex; gap: 6px; }

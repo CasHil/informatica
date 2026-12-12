@@ -44,6 +44,7 @@ const zin = computed(() => {
 .rl-rij { display: flex; gap: 14px; }
 .rl-deel { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 14px 6px 10px; border-radius: var(--r-sm); background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); transition: background-color 0.3s ease; }
 .rl-deel.is-gedaan { background: var(--c-sage); box-shadow: none; }
+.rl-deel.is-gedaan .rl-naam { color: var(--c-forest); }
 .rl-deel.is-nu { background: var(--c-sunflower); box-shadow: none; }
 .rl-teken { font-family: var(--f-mono); font-size: 44px; font-weight: 700; color: var(--c-ink); }
 .rl-naam { font-size: 18px; color: var(--c-moss); margin-top: 6px; text-align: center; }

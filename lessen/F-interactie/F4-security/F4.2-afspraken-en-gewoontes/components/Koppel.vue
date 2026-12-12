@@ -58,7 +58,7 @@ const paren = computed(() => stappen[props.stap - 1])
 .kp-afspraak { background: var(--c-sage); }
 .kp-techniek { border: 2px dashed var(--c-moss); color: var(--c-moss); transition: background 0.3s; }
 .kp-paar.is-open .kp-techniek { border: 2px solid var(--c-forest); background: var(--c-forest); color: var(--c-cream); }
-.kp-label { display: block; font-size: 18px; font-weight: 700; opacity: 0.8; margin-bottom: 2px; }
+.kp-label { display: block; font-size: 18px; font-weight: 700; margin-bottom: 2px; }
 .kp-pijl { display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 900; color: var(--c-forest); }
 .slidev-layout p.kp-zonder {
   grid-column: 1 / -1;

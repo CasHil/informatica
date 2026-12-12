@@ -110,19 +110,19 @@ const delen = computed(() => TEKST.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 .or-regel { padding: 2px 8px; border-radius: 8px; border: 2px solid transparent; }
 .or-regel code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 17px; white-space: pre; background: none; padding: 0; }
 .or-regel.is-nu { background: #f9e08b; border-color: #c99700; }
-.or-kop { font-size: 14px; font-weight: 700; color: rgb(27 31 28 / 0.6); margin-bottom: 4px; }
+.or-kop { font-size: 14px; font-weight: 700; color: #625f55; margin-bottom: 4px; }
 .or-toren { display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; min-height: 270px; position: relative; border-bottom: 4px solid #1b1f1c; }
 .or-kader { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 8px; border: 2px solid #1e3a2b; background: #b8cfb0; font-size: 15px; }
 .or-kader b { font-family: ui-monospace, Menlo, Consolas, monospace; }
-.or-kader span { font-size: 13px; opacity: 0.8; text-align: right; }
+.or-kader span { font-size: 13px; text-align: right; }
 .or-kader.is-top { background: #f2b705; }
 .or-kader.is-basis { background: #f6c9c4; border-color: #d62828; }
 .or-stip { text-align: center; font-size: 22px; line-height: 1; }
 .or-stip span { font-size: 14px; font-weight: 700; }
 .or-fout { padding: 8px 10px; border-radius: 8px; background: #1b1f1c; color: #ff9d94; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; margin-bottom: 6px; }
-.or-leeg { text-align: center; padding: 10px; opacity: 0.5; }
+.or-leeg { text-align: center; padding: 10px; color: #625f55; }
 .or-uit { margin-top: 8px; min-height: 36px; background: #1b1f1c; color: #f5efe0; border-radius: 8px; padding: 6px 10px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; display: flex; gap: 14px; flex-wrap: wrap; }
-.or-leegtekst { opacity: 0.4; }
+.or-leegtekst { color: #b8cfb0; }
 .or-kader-enter-active, .or-kader-leave-active { transition: opacity 300ms ease, transform 300ms ease; }
 .or-kader-enter-from { opacity: 0; transform: translateY(-16px); }
 .or-kader-leave-to { opacity: 0; transform: translateY(-16px); }

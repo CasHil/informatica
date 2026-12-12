@@ -97,7 +97,7 @@ const zinnen = [
   z-index: 1;
 }
 .ok-doos b { font-size: 17px; }
-.ok-doos span { font-size: 14px; color: var(--c-moss); font-weight: 700; }
+.ok-doos span { font-size: 14px; color: var(--c-forest); font-weight: 700; }
 .ok-doos.is-aan { opacity: 1; }
 .ok-doos.is-nu { background: var(--c-sunflower); border-color: var(--c-sunflower); }
 .ok-pijl {
@@ -113,9 +113,9 @@ const zinnen = [
   opacity: 0; transition: opacity 0.4s ease, background-color 0.4s ease;
 }
 .ok-net { border: 3px solid var(--c-forest); border-radius: var(--r-sm); margin: 0 14px; background: var(--c-sage); }
-.ok-net b { font-size: 17px; } .ok-net span { font-size: 14px; color: var(--c-moss); font-weight: 700; }
+.ok-net b { font-size: 17px; } .ok-net span { font-size: 14px; color: var(--c-forest); font-weight: 700; }
 .ok-afspraak { border-top: 3px dashed var(--c-forest); border-bottom: 3px dashed var(--c-forest); margin: 6px 0; }
-.ok-afspraak b { font-size: 17px; } .ok-afspraak span { font-size: 13px; color: var(--c-moss); font-weight: 700; }
+.ok-afspraak b { font-size: 17px; } .ok-afspraak span { font-size: 13px; color: var(--c-forest); font-weight: 700; }
 .ok-net.is-aan, .ok-afspraak.is-aan { opacity: 1; }
 .ok-net.is-nu, .ok-afspraak.is-nu { background: var(--c-sunflower); }
 .slidev-layout p.ok-zin { margin: 12px 0 0; font-size: 22px; line-height: 1.3; min-height: 2.6em; max-width: 840px; }

@@ -88,13 +88,11 @@ const meldRegels = computed(() => props.melding.replace(/\n$/, '').split('\n'))
   width: 2.2em;
   text-align: right;
   padding-right: 0.8em;
-  color: var(--c-moss);
-  opacity: 0.7;
+  color: var(--c-forest);
   flex: none;
 }
-.fl-melding.is-bezig .fl-meld { opacity: 0.45; }
+.fl-melding.is-bezig .fl-meld { color: var(--c-sage); }
 .fl-melding.is-bezig .fl-meld.is-nu {
-  opacity: 1;
   background: var(--c-sunflower);
   color: var(--c-ink);
   font-weight: 700;

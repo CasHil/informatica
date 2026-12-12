@@ -164,14 +164,14 @@ const delen = computed(() => uitleg.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filte
 <style scoped>
 .lg { width: 100%; max-width: 880px; }
 .lg-rijen { display: flex; flex-direction: column; gap: 6px; min-height: 250px; }
-.lg-rij { display: flex; align-items: center; gap: 14px; padding: 8px 14px; border-radius: 12px; background: rgb(27 31 28 / 0.05); opacity: 0.7; }
-.lg-rij.is-nu { opacity: 1; background: #fffdf6; box-shadow: 0 0 0 3px #1e3a2b; }
-.lg-nr { flex: 0 0 76px; font-size: 14px; font-weight: 700; color: rgb(27 31 28 / 0.6); }
+.lg-rij { display: flex; align-items: center; gap: 14px; padding: 8px 14px; border-radius: 12px; background: rgb(27 31 28 / 0.05); }
+.lg-rij.is-nu { background: #fffdf6; box-shadow: 0 0 0 3px #1e3a2b; }
+.lg-nr { flex: 0 0 76px; font-size: 14px; font-weight: 700; color: #625f55; }
 .lg-code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 24px; white-space: pre-wrap; overflow-wrap: anywhere; background: none; padding: 0; }
 .lg-op { color: #1e3a2b; font-weight: 700; }
 .lg-naam { color: #1b1f1c; }
 .lg-waar { color: #3f6a4b; font-weight: 700; }
-.lg-onwaar { color: #d62828; font-weight: 700; }
+.lg-onwaar { color: #a4262c; font-weight: 700; }
 .lg-nieuw { background: #f2b705; border-radius: 6px; padding: 0 4px; font-weight: 700; color: #1b1f1c; }
 p.lg-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 p.lg-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }

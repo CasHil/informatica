@@ -22,15 +22,15 @@ interface Vinding { naam: string; jaar: string; soort: Soort; reden: string }
 const vindingen: Vinding[] = [
   {
     naam: 'Digitale fotografie',
-    jaar: '1975',
-    soort: 'push',
-    reden: 'Een ingenieur van Kodak bouwde in 1975 de eerste digitale camera. De foto was heel klein en de camera groot en traag. Er was nog geen vraag naar: de techniek kwam eerst. Pas toen computers en internet gewoon werden, wilden mensen foto’s meteen bekijken en delen.',
+    jaar: 'jaren 90',
+    soort: 'pull',
+    reden: 'Mensen wilden meer foto’s maken en ze meteen zien, zonder een rolletje te laten ontwikkelen. Die vraag was er al. Digitale fotografie voorzag daarin.',
   },
   {
     naam: 'Sms',
     jaar: '1992',
     soort: 'push',
-    reden: 'Sms was bedoeld voor korte berichten van het telefoonbedrijf zelf. Niemand had om een tekstbericht op de telefoon gevraagd. Pas toen mensen het zelf gingen gebruiken, bleek er een enorme vraag.',
+    reden: 'Sms was een bijzaak in de standaard voor mobiele telefoons. Telefoonbedrijven stuurden er eerst vooral meldingen mee, zoals ‘u hebt een voicemail’. Niemand had om tekstberichten tussen mensen gevraagd. Pas toen mensen het zelf gingen gebruiken, bleek er een enorme vraag.',
   },
   {
     naam: 'Internetwinkelen',

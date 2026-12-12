@@ -191,7 +191,7 @@ const onderschrift = computed(() => props.tekst?.[Math.min(klik.value, (props.te
 
 <template>
   <div class="schk">
-    <svg :viewBox="`0 0 ${breed} ${hoog}`" :width="breed" :height="hoog" role="img">
+    <svg :viewBox="`0 0 ${breed} ${hoog}`" :width="breed" :height="hoog" role="img" :aria-label="`Schakeling van poorten. ${onderschrift}`">
       <g v-for="(k, i) in kaders ?? []" :key="'k' + i" v-show="toonbaar(k.toon)">
         <rect :x="k.x" :y="k.y" :width="k.b" :height="k.h" rx="10" class="schk-kader" />
         <text :x="k.x + 10" :y="k.y + 20" class="schk-kadernaam">{{ k.naam }}</text>

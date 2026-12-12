@@ -106,17 +106,19 @@ const delen = computed(() => tekst.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 .om { width: 100%; max-width: 880px; }
 .om-rij { display: grid; grid-template-columns: minmax(0, 1fr) 190px minmax(0, 1.3fr); gap: 12px; align-items: center; min-height: 190px; }
 .om-doos { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 10px; border: 3px solid #1e3a2b; border-radius: 14px; background: #fffdf6; min-height: 150px; justify-content: center; text-align: center; transition: opacity 300ms ease, background 300ms ease; }
-.om-doos.is-leeg { opacity: 0.45; border-style: dashed; }
+.om-doos.is-leeg { border-style: dashed; border-color: #625f55; color: #625f55; }
+.om-doos.is-leeg .om-kop { color: #625f55; }
 .om-doos.is-fout { border-color: #d62828; background: #fdecea; }
-.om-kop { font-size: 13px; font-weight: 700; color: rgb(27 31 28 / 0.6); }
+.om-kop { font-size: 13px; font-weight: 700; color: #625f55; }
 .om-waarde { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 28px; overflow-wrap: anywhere; }
 .om-melding { font-size: 15px; color: #b3201f; font-weight: 700; }
 .om-type { font-size: 14px; font-weight: 700; border-radius: 999px; padding: 2px 10px; background: #b8cfb0; }
 .om-type.is-int { background: #f2b705; }
 .om-type.is-float { background: #f9c9a0; }
 .om-type.is-fout { background: #d62828; color: #fffdf6; }
-.om-midden { display: flex; flex-direction: column; align-items: center; gap: 2px; opacity: 0.2; transition: opacity 300ms ease; }
-.om-midden.is-aan { opacity: 1; }
+.om-midden { display: flex; flex-direction: column; align-items: center; gap: 2px; color: #625f55; }
+.om-midden:not(.is-aan) code { background: transparent; color: #625f55; box-shadow: inset 0 0 0 2px #625f55; }
+.om-midden.is-aan { color: inherit; }
 .om-midden code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 17px; background: #f2b705; border-radius: 8px; padding: 4px 8px; overflow-wrap: anywhere; text-align: center; }
 .om-pijl { font-size: 28px; }
 p.om-tekst { margin: 14px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }

@@ -60,7 +60,7 @@ const gedachte = computed(() => {
   <div class="rs">
     <div class="rs-code">
       <div v-for="(r, i) in code" :key="i" class="rs-regel" :class="{ 'is-aan': actief.includes(i) }">
-        <pre>{{ r }}</pre>
+        <pre tabindex="0">{{ r }}</pre>
       </div>
     </div>
     <div class="rs-beeld">
@@ -119,7 +119,7 @@ const gedachte = computed(() => {
 .rs-stip::after {
   content: ''; position: absolute; left: -1px; top: 28px; width: 2px; height: 54px; background: var(--c-moss);
 }
-.rs-stip.is-zichtbaar { opacity: 0.55; }
+.rs-stip.is-zichtbaar { opacity: 1; }
 .rs-stip.is-nu { opacity: 1; }
 .rs-stip.is-nu span { background: var(--c-sunflower); color: var(--c-ink); }
 .rs-stip.is-nu::after { background: var(--c-ink); }

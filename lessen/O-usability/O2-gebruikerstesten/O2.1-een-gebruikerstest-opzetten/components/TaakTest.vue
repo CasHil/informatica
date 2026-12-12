@@ -70,7 +70,7 @@ const telling = computed(() => (stap.value ? uitkomst[stap.value - 1].filter((u)
 .tt-testers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .tt-tester { background: #E7E0CC; border-radius: var(--r-sm); padding: 8px 12px; font-size: 18px; display: flex; flex-direction: column; }
 .tt-tester b { font-size: 20px; }
-.tt-tester em { font-style: normal; color: #555; }
+.tt-tester em { font-style: normal; color: #444; }
 .tt-tester.is-ok { background: var(--c-sage); }
 .tt-uit { font-size: 34px; font-weight: 900; color: var(--c-forest); margin: 16px 0 0; }
 </style>

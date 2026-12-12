@@ -178,7 +178,7 @@ const delen = [
 .ok.is-kaal .ok-code { font-size: 23px; }
 .ok.is-kaal .ok-code.is-stand-5 { font-size: 18px; line-height: 1.38; }
 .ok-regel { display: flex; white-space: pre; border-left: 6px solid transparent; }
-.ok-nr { width: 2.1em; text-align: right; padding-right: 0.7em; color: var(--c-moss); opacity: 0.7; flex: none; }
+.ok-nr { width: 2.1em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
 .ok-regel.is-commentaar .ok-tekst { color: var(--c-moss); }
 .slidev-layout .ok-code mark {
   background: var(--c-sunflower);

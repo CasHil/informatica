@@ -42,7 +42,7 @@ const laatste = computed(() => logboek.value.slice(-4))
   <div class="kl">
     <div class="kl-rij">
       <div v-for="(w, i) in waarden" :key="i" class="kl-kolom">
-        <button class="kl-vak" :class="{ 'is-open': open === i }" @click.stop="klik(i)">
+        <button class="kl-vak" :class="{ 'is-open': open === i }" :aria-label="open === i ? `Kluisje ${i}: ${w}` : `Kluisje ${i}, dicht`" @click.stop="klik(i)">
           {{ open === i ? w : '' }}
         </button>
         <div class="kl-adres">{{ i }}</div>

@@ -117,8 +117,8 @@ const html = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 .vt { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1b1f1c); }
 .vt-rij { display: flex; gap: 22px; flex-wrap: wrap; align-items: flex-start; }
 .vt-mails { flex: 1 1 280px; display: flex; flex-direction: column; gap: 3px; }
-.vt-mail { display: flex; align-items: center; gap: 8px; padding: 3px 8px; border-radius: 6px; font-size: 14px; border: 1px solid rgb(27 31 28 / 0.12); opacity: 0.55; transition: opacity 0.25s ease, background-color 0.25s ease; }
-.vt-mail.is-klaar { opacity: 1; }
+.vt-mail { display: flex; align-items: center; gap: 8px; padding: 3px 8px; border-radius: 6px; font-size: 14px; border: 1px solid rgb(27 31 28 / 0.12); transition: background-color 0.25s ease; }
+.vt-mail:not(.is-klaar):not(.is-nu) { color: #625F55; border: 1px dashed #625F55; }
 .vt-mail.is-nu { background: rgb(242 183 5 / 0.35); border-color: var(--c-sunflower, #f2b705); }
 .vt-nr { font-weight: 800; width: 1.4em; text-align: right; }
 .vt-ond { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -138,7 +138,7 @@ const html = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 .vt-vak.is-nu { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 5px #d62828; }
 .vt-cijfers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 0; }
 .vt-cijfers div { background: rgb(27 31 28 / 0.05); border-radius: 8px; padding: 6px 8px; }
-.vt-cijfers dt { font-size: 12px; opacity: 0.75; }
+.vt-cijfers dt { font-size: 12px; color: #625F55; }
 .vt-cijfers dd { margin: 0; font-weight: 800; font-size: 16px; }
 .vt-tekst { margin: 14px 0 0; font-size: 17px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .vt-mail, .vt-vak { transition: none; } }

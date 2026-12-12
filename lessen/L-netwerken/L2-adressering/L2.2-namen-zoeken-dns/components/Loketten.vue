@@ -62,10 +62,10 @@ const laatste = (id: string, i: number) => stap.value === stappen.length && id =
 }
 .lk-kaart.is-bezocht { background: var(--c-sage); box-shadow: none; }
 .lk-naam { font-size: 24px; font-weight: 700; color: var(--c-forest); }
-.lk-kop { font-size: 16px; color: var(--c-moss); margin-bottom: 8px; }
+.lk-kop { font-size: 16px; color: var(--c-forest); margin-bottom: 8px; }
 .lk-regel { display: flex; gap: 8px; font-size: 19px; padding: 3px 6px; border-radius: 4px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .lk-regel.is-gebruikt { background: var(--c-forest); color: var(--c-cream); font-weight: 700; }
 .lk-regel.is-adres { background: var(--c-sunflower); color: var(--c-ink); }
-.lk-pijl { color: inherit; opacity: 0.7; }
+.lk-pijl { color: inherit; }
 .slidev-layout p.lk-zin { font-size: 22px; min-height: 2.6em; margin-top: 16px; max-width: 848px; }
 </style>

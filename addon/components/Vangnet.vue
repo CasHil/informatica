@@ -102,7 +102,7 @@ const teken = { goed: '✓', fout: '✗', open: '' }
 }
 .vn-regel { display: flex; white-space: pre; }
 .vn-pad { width: 1em; flex: none; }
-.vn-nr { width: 2.3em; text-align: right; padding-right: 0.7em; color: var(--c-moss); opacity: 0.75; flex: none; }
+.vn-nr { width: 2.3em; text-align: right; padding-right: 0.7em; color: var(--c-moss); flex: none; }
 .slidev-layout .vn-code mark {
   background: var(--c-sunflower);
   color: var(--c-ink);
@@ -148,4 +148,7 @@ const teken = { goed: '✓', fout: '✗', open: '' }
   margin: 0;
   max-width: none;
 }
+
+/* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
+.vn-regel.is-nu .vn-nr, .vn-regel.is-nu .vn-tekst, .vn-regel.is-nu .vn-commentaar { color: var(--c-forest); }
 </style>

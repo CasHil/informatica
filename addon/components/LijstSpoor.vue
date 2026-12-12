@@ -253,13 +253,12 @@ function toon(w: Waarde | undefined) {
   text-align: right;
   padding-right: 0.7em;
   color: var(--c-moss);
-  opacity: 0.7;
   flex: none;
   user-select: none;
 }
 .ls-bron b { font-weight: 700; color: var(--c-forest); }
 .ls-tekst { color: var(--c-moss); }
-.ls-commentaar { color: var(--c-moss); opacity: 0.75; }
+.ls-commentaar { color: var(--c-moss); }
 .ls-rechts { display: flex; flex-direction: column; gap: 12px; }
 .ls-kop {
   font-size: 16px;
@@ -387,4 +386,7 @@ function toon(w: Waarde | undefined) {
   margin: 0;
   max-width: none;
 }
+
+/* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
+.ls-regel.is-nu .ls-nr, .ls-regel.is-nu .ls-tekst, .ls-regel.is-nu .ls-commentaar { color: var(--c-forest); }
 </style>

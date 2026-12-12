@@ -54,7 +54,7 @@ function cel(i: number) {
 <template>
   <div class="sp">
     <div class="sp-links">
-      <textarea v-model="tekst" class="sp-tekst" rows="10" spellcheck="false" />
+      <textarea v-model="tekst" aria-label="Machinetaalprogramma" class="sp-tekst" rows="10" spellcheck="false" />
       <input v-model="dataTekst" class="sp-data" spellcheck="false" placeholder="cellen vooraf, bijvoorbeeld 10=7, 11=2">
       <div class="sp-knoppen">
         <button class="les-knop" @click="laad">Laad</button>

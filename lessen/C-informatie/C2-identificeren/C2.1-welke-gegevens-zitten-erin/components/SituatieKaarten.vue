@@ -91,7 +91,7 @@ const delen = computed(() => {
 .sk-rij { display: flex; justify-content: space-between; gap: 12px; font-size: 21px; padding: 2px 0; border-top: 1px solid var(--c-sage); }
 .sk-k { color: var(--c-moss); }
 .sk-w { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
-.sk-rij.is-gedimd { opacity: 0.3; }
+.sk-rij.is-gedimd .sk-k, .sk-rij.is-gedimd .sk-w { color: #625F55; font-weight: 400; text-decoration: line-through; }
 .sk-rij.is-mist .sk-w { color: var(--c-forest); border: 2px dashed var(--c-forest); border-radius: 4px; padding: 0 10px; }
 .slidev-layout p.sk-doel { margin-top: 18px; font-size: 24px; font-weight: 700; color: var(--c-forest); }
 @keyframes sk-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

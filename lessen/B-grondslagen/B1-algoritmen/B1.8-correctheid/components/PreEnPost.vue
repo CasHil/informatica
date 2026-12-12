@@ -175,7 +175,7 @@ const toon = computed(() => kanten.value.map((k) => {
 }
 .pp-index { font-size: 13px; color: var(--c-moss); margin-top: 2px; }
 .pp-merk { font-size: 12px; font-weight: 700; color: var(--c-forest); min-height: 1.2em; white-space: nowrap; }
-.pp-cel.is-weg { opacity: 0.3; }
+.pp-cel.is-weg .pp-getal { background: transparent; color: #625F55; text-decoration: line-through; border: 3px dashed #625F55; }
 .pp-cel.is-mid .pp-getal { background: var(--c-sunflower); border-color: var(--c-ink); }
 .pp-cel.is-gevonden .pp-getal { background: var(--c-forest); color: var(--c-cream); border-color: var(--c-forest); }
 .pp-rij { display: flex; align-items: center; gap: 10px; margin: 4px 0; font-size: 18px; }

@@ -90,10 +90,10 @@ const delen = computed(() => b.value.tekst.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filt
 .fw-regel.is-werk, .fw-regel.is-klaar { background: #fffdf6; border-color: #1e3a2b; }
 .fw-onder { display: flex; gap: 12px; align-items: stretch; margin-top: 10px; }
 .fw-vak { display: flex; flex-direction: column; align-items: center; min-width: 64px; }
-.fw-vak span { font-size: 12px; color: rgb(27 31 28 / 0.6); }
+.fw-vak span { font-size: 12px; color: #625f55; }
 .fw-vak b { display: flex; align-items: center; justify-content: center; width: 54px; height: 40px; border: 3px solid #1e3a2b; border-radius: 8px; font-size: 22px; background: #fffdf6; }
 .fw-uit { flex: 1; min-width: 0; min-height: 56px; background: #1b1f1c; color: #f5efe0; border-radius: 8px; padding: 6px 10px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; display: flex; flex-direction: column; }
-.fw-leeg { opacity: 0.4; }
+.fw-leeg { color: #b8cfb0; }
 p.fw-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 p.fw-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (max-width: 640px) { .fw-kolommen { grid-template-columns: 1fr; } p.fw-tekst { font-size: 17px; } }

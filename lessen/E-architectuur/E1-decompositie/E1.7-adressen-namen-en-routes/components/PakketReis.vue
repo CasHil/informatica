@@ -141,7 +141,7 @@ function uit(k: Knoop) { return b.value.kruis && k === 'r2' }
 .pr-knoop.is-hier { fill: var(--c-forest); }
 .pr-knoop.is-dns { fill: var(--c-sunflower); }
 .pr-naam { font-size: 20px; font-weight: 900; fill: var(--c-ink); }
-.pr-sub { font-size: 16px; font-weight: 700; fill: var(--c-moss); }
+.pr-sub { font-size: 16px; font-weight: 700; fill: var(--c-forest); }
 .pr-knoop.is-hier + .pr-naam { fill: var(--c-cream); }
 .pr-knoop.is-hier + .pr-naam + .pr-sub { fill: var(--c-sage); }
 .pr-uit .pr-sub { font-size: 15px; }

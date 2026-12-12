@@ -143,13 +143,13 @@ const zeg = computed(() => {
 .rg-cel {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-width: 34px; padding: 3px 6px; border-radius: 6px;
-  background: var(--c-cream); color: var(--c-ink); opacity: 0.55;
-  transition: background-color 0.3s, opacity 0.3s;
+  background: var(--c-cream); color: #625F55; border: 1px solid transparent;
+  transition: background-color 0.3s, color 0.3s;
 }
 .rg-cel b { font-size: 24px; line-height: 1.1; }
 .rg-cel small { font-size: 13px; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.rg-cel.is-aan { background: var(--c-sunflower); opacity: 1; }
-.rg-cel.is-voor { opacity: 0.3; }
+.rg-cel.is-aan { background: var(--c-sunflower); color: var(--c-ink); }
+.rg-cel.is-voor { border: 1px dashed #625F55; }
 .rg-bits { flex-wrap: nowrap; gap: 3px; }
 .rg-bits .rg-cel { flex: 1 1 0; min-width: 0; padding: 3px 0; }
 .rg-bits .rg-cel small { font-size: 11px; }

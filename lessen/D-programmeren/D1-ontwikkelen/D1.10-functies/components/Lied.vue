@@ -108,12 +108,12 @@ function kleur(regel: string) {
   width: 2.2em;
   text-align: right;
   padding-right: 0.8em;
-  color: var(--c-moss);
-  opacity: 0.7;
+  color: var(--c-forest);
   flex: none;
 }
 .lied-code b { color: var(--c-forest); }
 .lied-tekst { color: var(--c-moss); }
+.lied-regel.is-blok .lied-tekst { color: var(--c-forest); }
 .lied-regel.is-doel .lied-tekst { color: var(--c-ink); }
 .lied-bij { display: flex; flex-direction: column; }
 .lied-getal { font-size: 150px; font-weight: 900; line-height: 0.9; color: var(--c-forest); }

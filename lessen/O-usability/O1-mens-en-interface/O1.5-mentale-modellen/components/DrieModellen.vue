@@ -64,13 +64,15 @@ const mentaalTekst = computed(() => (stap.value >= 4 ? props.mentaal2 : props.me
   min-height: 250px;
   transition: opacity 0.3s, box-shadow 0.3s;
 }
-.dm-doos.is-uit { opacity: 0.12; }
+.dm-doos.is-uit { background: transparent; outline: 2px dashed #625F55; outline-offset: -2px; }
+.dm-doos > * { transition: opacity 0.3s; }
+.dm-doos.is-uit > * { opacity: 0; }
 .dm-doos.is-fout { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
 .dm-doos.is-nieuw { box-shadow: inset 0 0 0 4px var(--c-moss); }
 .slidev-layout p.dm-kop { font-size: 26px; font-weight: 900; margin: 0; color: var(--c-forest); }
 .slidev-layout p.dm-sub { font-size: 17px; margin: 0 0 10px; color: var(--c-moss); }
 .slidev-layout p.dm-tekst { font-size: 22px; line-height: 1.3; margin: 0; }
-.dm-pijl { align-self: center; font-size: 34px; color: var(--c-forest); text-align: center; opacity: 0.12; transition: opacity 0.3s; }
+.dm-pijl { align-self: center; font-size: 34px; color: var(--c-forest); text-align: center; opacity: 0; transition: opacity 0.3s; }
 .dm-pijl.is-aan { opacity: 1; }
 .slidev-layout p.dm-fout { font-size: 24px; font-weight: 700; margin: 16px 0 0; opacity: 0; background: var(--c-sunflower); padding: 8px 14px; border-radius: var(--r-sm); width: fit-content; }
 .slidev-layout p.dm-fout.is-goed { background: var(--c-sage); }

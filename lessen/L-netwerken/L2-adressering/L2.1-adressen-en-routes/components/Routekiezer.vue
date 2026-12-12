@@ -87,13 +87,13 @@ const zin = computed(() => {
 .rk { margin-top: 6px; }
 .rk-doel { display: flex; align-items: baseline; gap: 16px; }
 .rk-label { font-size: 20px; color: var(--c-moss); font-weight: 700; }
-.rk-adres { font-size: 36px; font-weight: 700; color: var(--c-sage); font-variant-numeric: tabular-nums; }
+.rk-adres { font-size: 36px; font-weight: 700; color: var(--c-moss); font-variant-numeric: tabular-nums; }
 .rk-adres.is-aan { color: var(--c-forest); }
 .slidev-layout table.rk-tabel { font-size: 26px; margin-top: 10px; font-variant-numeric: tabular-nums; }
 .slidev-layout table.rk-tabel td, .slidev-layout table.rk-tabel th { padding: 6px 36px 6px 8px; }
 .slidev-layout table.rk-tabel tr { transition: background-color 0.3s ease, opacity 0.3s ease; }
 .slidev-layout table.rk-tabel tr.is-past { background: var(--c-sage); }
-.slidev-layout table.rk-tabel tr.is-niet { opacity: 0.3; }
+.slidev-layout table.rk-tabel tr.is-niet { color: #625F55; text-decoration: line-through; }
 .slidev-layout table.rk-tabel tr.is-winnaar { background: var(--c-sunflower); font-weight: 700; opacity: 1; }
 .slidev-layout p.rk-zin { font-size: 24px; min-height: 2.6em; margin-top: 10px; max-width: 848px; }
 </style>

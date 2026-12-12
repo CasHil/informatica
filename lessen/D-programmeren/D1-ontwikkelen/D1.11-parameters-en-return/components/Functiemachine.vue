@@ -224,10 +224,10 @@ const kop = computed(() => `def ${props.naam}(${props.params.join(', ')}):`)
   flex-direction: column;
   align-items: center;
   line-height: 1;
-  opacity: 0.25;
   transition: opacity 0.3s ease;
 }
-.fm-pijl.is-aan { opacity: 1; }
+.fm-pijl:not(.is-aan) { color: #625f55; }
+.fm-pijl:not(.is-aan) .fm-pijlteken, .fm-pijl:not(.is-aan) .fm-pijlnaam { color: #625f55; }
 .fm-pijlwaarde {
   font-family: var(--f-mono);
   font-size: 20px;

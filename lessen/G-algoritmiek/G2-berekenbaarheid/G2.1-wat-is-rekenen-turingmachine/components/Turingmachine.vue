@@ -338,7 +338,7 @@ const opbouwZin = computed(() =>
     <div v-if="bewerkbaar" class="tm-invoer">
       <label>Band <input v-model="bandTekst" class="tm-veld" spellcheck="false"></label>
       <label>Begin <input v-model="beginTekst" class="tm-veld tm-kort" spellcheck="false"></label>
-      <textarea v-model="regelTekst" class="tm-regels" rows="6" spellcheck="false" />
+      <textarea v-model="regelTekst" aria-label="Regels van de Turingmachine" class="tm-regels" rows="6" spellcheck="false" />
     </div>
   </div>
 </template>
@@ -360,7 +360,7 @@ const opbouwZin = computed(() =>
   border-radius: var(--r-sm);
   transition: background-color 0.3s ease;
 }
-.tm-vak.is-leeg { background: transparent; color: var(--c-sage); box-shadow: inset 0 0 0 2px var(--c-sage); }
+.tm-vak.is-leeg { background: transparent; color: #625f55; box-shadow: inset 0 0 0 2px #625f55; }
 .tm-vak.is-kop { box-shadow: inset 0 0 0 4px var(--c-forest); }
 .tm-vak.is-geschreven:not(.is-kop) { background: var(--c-sunflower); }
 .tm-kop {

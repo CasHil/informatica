@@ -188,7 +188,7 @@ onBeforeUnmount(stop)
   transform: translateY(-6px);
 }
 .zoek-vak.is-doel { background: var(--c-sunflower); }
-.zoek-vak.is-weg { opacity: 0.18; }
+.zoek-vak.is-weg { background: transparent; color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
 .zoek-knoppen {
   display: flex;
   align-items: center;

@@ -71,8 +71,8 @@ const zin = computed(() => {
 .sw-knaam { font-weight: 900; color: var(--c-forest); }
 .sw-app { background: var(--c-forest); color: var(--c-cream); border-radius: 4px; padding: 1px 6px; animation: sw-in 0.3s ease both; font-size: 14px; }
 .sw-rob { grid-column: 1 / 3; text-align: center; background: var(--c-moss); }
-.sw-pijl { align-self: center; text-align: center; font-size: 14px; color: var(--c-moss); opacity: 0.25; }
-.sw-pijl.is-aan { opacity: 1; font-weight: 700; }
+.sw-pijl { align-self: center; text-align: center; font-size: 14px; color: #625F55; }
+.sw-pijl.is-aan { color: var(--c-forest); font-weight: 700; }
 .sw-data { background: #EDE5D0; border-radius: var(--r-sm); padding: 6px 12px; min-height: 150px; }
 .sw-titel { font-weight: 900; color: var(--c-forest); font-size: 18px; margin-bottom: 3px; }
 .sw b { font-weight: 900; color: var(--c-forest); }

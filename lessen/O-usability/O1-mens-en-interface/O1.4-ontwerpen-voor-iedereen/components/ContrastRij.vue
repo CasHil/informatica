@@ -44,7 +44,8 @@ const rijenMetUitkomst = computed(() =>
   <div class="cr">
     <div v-for="(r, i) in rijenMetUitkomst" :key="i" class="cr-rij">
       <b class="cr-letter">{{ r.letter }}</b>
-      <div class="cr-proef" :style="{ color: r.kleur, background: r.achtergrond }">{{ r.tekst }}</div>
+      <!-- bewust slecht: de proeftekst toont op zichtbare wijze lage contrasten als voorbeeld -->
+      <div class="cr-proef" data-bewust-slecht :style="{ color: r.kleur, background: r.achtergrond }">{{ r.tekst }}</div>
       <div class="cr-uit" :class="{ 'is-open': stap > i, 'is-ok': r.ok }">
         <b>{{ nl(r.v) }} : 1</b>
         <span>{{ r.ok ? 'haalt de grens' : 'haalt de grens niet' }}</span>

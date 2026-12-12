@@ -292,7 +292,7 @@ const min = (n: number) => String(n).replace('-', '−')
   font-family: var(--f-sans);
   font-weight: 700;
   text-anchor: middle;
-  fill: var(--c-moss);
+  fill: var(--c-forest);
   font-variant-numeric: tabular-nums;
 }
 .gl-getal.is-aan, .gl-getal.is-stop { fill: var(--c-ink); }
@@ -315,7 +315,7 @@ const min = (n: number) => String(n).replace('-', '−')
   font-size: 17px;
   font-weight: 700;
   text-anchor: middle;
-  fill: var(--c-moss);
+  fill: var(--c-forest);
 }
 .gl-merk.is-stop path, .gl-merk.is-stop text { fill: var(--c-forest); }
 .gl-uit {

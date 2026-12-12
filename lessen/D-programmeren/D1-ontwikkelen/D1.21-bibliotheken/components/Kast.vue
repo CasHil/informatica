@@ -121,7 +121,7 @@ const zeg = computed(() => [
 .ka-regel { display: flex; border-left: 5px solid transparent; transition: background-color 0.3s ease; }
 .ka-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
 .ka-regel.is-fout { background: var(--c-sunflower); border-left-color: var(--c-ink); font-weight: 700; }
-.ka-nr { width: 2.1em; text-align: right; padding-right: 0.7em; color: var(--c-moss); opacity: 0.7; flex: none; }
+.ka-nr { width: 2.1em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
 .slidev-layout .ka-code mark {
   background: var(--c-forest);
   color: var(--c-cream);

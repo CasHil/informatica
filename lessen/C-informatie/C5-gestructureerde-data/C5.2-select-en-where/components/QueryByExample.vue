@@ -153,9 +153,9 @@ const wis = () => { toon.value = alle(); crit.value = Object.fromEntries(kolomme
 .slidev-layout table.qbe-tabel tr.qbe-vorm td { background: #EDE5D0; text-align: center; }
 .slidev-layout table.qbe-tabel td.is-getal { text-align: right; }
 .slidev-layout table.qbe-tabel th.is-uit,
-.slidev-layout table.qbe-tabel td.is-uit { opacity: 0.35; }
+.slidev-layout table.qbe-tabel td.is-uit { color: #625F55; font-weight: 400; border-bottom: 1px dashed #625F55; }
 .slidev-layout table.qbe-tabel tbody tr:not(.is-weg) td:not(.qbe-kop):not(.is-uit) { background: var(--c-sunflower); font-weight: 700; }
-.slidev-layout table.qbe-tabel tbody tr.is-weg td { opacity: 0.3; }
+.slidev-layout table.qbe-tabel tbody tr.is-weg td { color: #625F55; text-decoration: line-through; border-bottom: 1px dashed #625F55; }
 .qbe-vak { width: 6.2em; font-family: var(--f-mono); font-size: 15px; padding: 2px 6px; border: 1.5px solid var(--c-forest); border-radius: 4px; background: var(--c-cream); color: var(--c-ink); }
 .qbe-tabel input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--c-forest); }
 .qbe-rechts { flex: 1 1 230px; min-width: 0; }

@@ -65,10 +65,11 @@ const hashOntvanger = computed(() => (klik.value === 5 ? '7f80ba98' : '48719fa9'
 .ot-kaart { display: flex; flex-direction: column; gap: 4px; padding: 10px 14px; min-height: 200px; border-radius: var(--r-sm); box-shadow: inset 0 0 0 2px var(--c-sage); transition: background 0.3s ease; }
 .ot-rij { display: flex; flex-direction: column; transition: opacity 0.4s ease; }
 .ot-rij.is-uit { opacity: 0; }
-.ot-rij span, .ot-leeg { font-size: 16px; color: var(--c-moss); }
+.ot-rij span, .ot-leeg { font-size: 16px; color: var(--c-forest); }
 .ot-rij b { font-size: 22px; word-break: break-word; }
 .ot-rij b.is-slot { font-size: 18px; }
-.ot-kaart.is-leeg { opacity: 0.5; }
+.ot-kaart.is-leeg { box-shadow: none; outline: 2px dashed #625F55; outline-offset: -2px; }
+.ot-kaart.is-leeg, .ot-kaart.is-leeg * { color: #625F55; }
 .ot-kaart.is-veranderd { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .ot-kaart.is-goed { background: var(--c-sage); box-shadow: none; }
 .ot-kaart.is-fout { background: var(--c-sunflower); box-shadow: none; }

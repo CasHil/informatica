@@ -76,7 +76,7 @@ const gedachte = computed(() => {
 .sw-sleutel, .sw-getal { height: 52px; font-size: 30px; color: var(--c-moss); box-shadow: inset 0 0 0 2px var(--c-sage); }
 .sw-sleutel.is-aan, .sw-getal.is-aan { background: var(--c-sunflower); color: var(--c-ink); box-shadow: none; }
 .sw-uit { background: var(--c-forest); color: var(--c-cream); box-shadow: none; transition: background 0.3s; }
-.sw-uit.is-leeg { background: transparent; color: var(--c-sage); box-shadow: inset 0 0 0 2px var(--c-sage); }
+.sw-uit.is-leeg { background: transparent; color: var(--c-moss); box-shadow: inset 0 0 0 2px var(--c-sage); }
 .sw-cel.is-licht { background: var(--c-sunflower); color: var(--c-ink); box-shadow: none; }
 .slidev-layout p.sw-gedachte { font-size: var(--t-heading); font-weight: 700; color: var(--c-forest); margin-top: 22px; }
 </style>

@@ -124,7 +124,7 @@ const tekst = computed(() => {
 .tb-bits { font: 800 22px ui-monospace, Menlo, monospace; letter-spacing: 1px; overflow-wrap: anywhere; }
 .tb-bits .is-herhaal { background: var(--c-sage, #b8cfb0); border-radius: 3px; }
 .tb-bits .is-herhaal2 { background: #f2b705; border-radius: 3px; }
-.tb-rest { color: rgb(27 31 28 / 0.4); }
+.tb-rest { color: #625F55; }
 .tb-noot { margin-top: 6px; font-size: 16px; color: rgb(27 31 28 / 0.75); }
 .tb-som { display: flex; gap: 14px; align-items: baseline; margin-top: 10px; font-size: 24px; font-weight: 700; }
 .tb-som b { font: 800 28px ui-monospace, Menlo, monospace; color: #d62828; }

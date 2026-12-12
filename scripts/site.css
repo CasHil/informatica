@@ -18,15 +18,16 @@ body { margin: 0; background: var(--cream); color: var(--body); font: 400 18px/1
 a { color: var(--indigo); text-decoration-color: var(--sunflower); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 a { transition: color 150ms var(--zacht), text-decoration-color 150ms var(--zacht); }
 a:hover { text-decoration-color: var(--indigo); }
-strong, b, th { font-weight: 700; color: var(--indigo); }
-h1, h2, h3, h4 { font-family: var(--display); font-weight: 800; color: var(--indigo); line-height: 1.1; letter-spacing: -0.01em; }
-h1 { font-size: 36px; margin: 0; }
-h2 { font-size: 30px; margin: 0 0 12px; }
-h3 { font-size: 22px; margin: 28px 0 8px; }
-h4 { font-size: 19px; margin: 20px 0 6px; }
-code, pre, kbd { font-family: var(--mono); font-size: 0.86em; }
-:not(pre) > code { background: var(--track); padding: 0.08em 0.3em; border-radius: 4px; color: var(--indigo); }
-pre { background: var(--indigo); color: var(--cream); padding: 16px 18px; border-radius: 16px; overflow-x: auto; line-height: 1.45; }
+/* Element styles stay out of the visualisations (.vk-maat): they bring their own colours. */
+:where(strong, b, th):where(:not(.vk-maat *)) { font-weight: 700; color: var(--indigo); }
+:where(h1, h2, h3, h4):where(:not(.vk-maat *)) { font-family: var(--display); font-weight: 800; color: var(--indigo); line-height: 1.1; letter-spacing: -0.01em; }
+:where(h1):where(:not(.vk-maat *)) { font-size: 36px; margin: 0; }
+:where(h2):where(:not(.vk-maat *)) { font-size: 30px; margin: 0 0 12px; }
+:where(h3):where(:not(.vk-maat *)) { font-size: 22px; margin: 28px 0 8px; }
+:where(h4):where(:not(.vk-maat *)) { font-size: 19px; margin: 20px 0 6px; }
+:where(code, pre, kbd):where(:not(.vk-maat *)) { font-family: var(--mono); font-size: 0.86em; }
+:where(:not(pre) > code):where(:not(.vk-maat *)) { background: var(--track); padding: 0.08em 0.3em; border-radius: 4px; color: var(--indigo); }
+:where(pre):where(:not(.vk-maat *)) { background: var(--indigo); color: var(--cream); padding: 16px 18px; border-radius: 16px; overflow-x: auto; line-height: 1.45; }
 kbd { border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 6px; padding: 0 0.4em; background: var(--wit); }
 hr { border: 0; border-top: 1px solid var(--rule); margin: 32px 0; }
 blockquote { margin: 16px 0; padding: 2px 0 2px 16px; border-left: 3px solid var(--sunflower); }

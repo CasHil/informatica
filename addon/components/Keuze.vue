@@ -52,7 +52,7 @@ const letters = 'ABCDEF'
   margin: 0;
   padding: 0;
   font-size: var(--t-body-lg);
-  transition: opacity 0.3s ease;
+  transition: color 0.3s ease;
 }
 .slidev-layout ol.keuze > li::before,
 .slidev-layout ol.keuze > li::marker { content: none; display: none; }
@@ -62,7 +62,10 @@ const letters = 'ABCDEF'
   min-width: 1.1em;
 }
 .keuze-tekst { position: relative; }
-.keuze.is-onthuld > li:not(.is-goed) { opacity: 0.28; }
+/* Na het onthullen: de foute antwoorden worden rustiger, maar blijven leesbaar (WCAG AA). */
+.keuze.is-onthuld > li:not(.is-goed) .keuze-letter,
+.keuze.is-onthuld > li:not(.is-goed) .keuze-tekst { color: #625F55; font-weight: 300; }
+.keuze.is-onthuld > li:not(.is-goed) .keuze-tekst { text-decoration: line-through; text-decoration-thickness: 1.5px; }
 .keuze.is-onthuld > li.is-goed .keuze-tekst {
   background: var(--c-sunflower);
   color: var(--c-ink);

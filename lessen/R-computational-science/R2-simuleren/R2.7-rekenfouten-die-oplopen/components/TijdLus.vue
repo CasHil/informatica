@@ -92,7 +92,7 @@ const opmerking = computed(() => {
 .tl-paneel.is-bijna { background: var(--c-sunflower); }
 .tl-paneel.is-klaar { background: var(--c-forest); color: var(--c-cream); }
 .tl-regel { display: flex; gap: 10px; align-items: baseline; font-size: 24px; }
-.tl-etiket { font-size: 18px; opacity: 0.8; }
+.tl-etiket { font-size: 18px; font-style: italic; }
 .tl-mono { font-family: var(--f-mono); font-size: 22px; }
 .slidev-layout p.tl-zin { margin-top: 10px; min-height: 1.4em; }
 </style>

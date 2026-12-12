@@ -53,7 +53,7 @@ const zin = computed(() => {
 
 <template>
   <div class="zt">
-    <svg :viewBox="`0 0 ${B} ${H}`" width="848" :height="H" role="img">
+    <svg :viewBox="`0 0 ${B} ${H}`" width="848" :height="H" role="img" aria-label="Lijndiagram: pakketjes per ronde van twee afzenders ten opzichte van de capaciteit">
       <line :x1="L" :x2="B" :y1="y(capaciteit)" :y2="y(capaciteit)" stroke="var(--c-ink)" stroke-width="2" stroke-dasharray="8 6" />
       <text :x="L + 2" :y="y(capaciteit) - 6" class="zt-t">capaciteit {{ capaciteit }}</text>
       <g v-for="(r, i) in alle.slice(0, getoond)" :key="i">

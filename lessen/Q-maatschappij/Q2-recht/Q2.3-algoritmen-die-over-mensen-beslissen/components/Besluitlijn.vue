@@ -44,8 +44,8 @@ const lijnen = [
 .bl-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .bl-nr { font-weight: 900; font-size: 26px; color: var(--c-forest); }
 .bl-doos { border: 2px solid var(--c-forest); border-radius: 6px; padding: 6px 8px; font-size: 18px; text-align: center; line-height: 1.15; }
-.bl-mens.is-leeg { border-style: dashed; border-color: var(--c-sage); color: var(--c-sage); }
-.bl-oordeel { font-size: 20px; text-align: center; color: var(--c-moss); border: 2px dashed var(--c-sage); border-radius: 4px; padding: 3px 6px; min-height: 52px; display: flex; flex-direction: column; justify-content: center; }
+.bl-mens.is-leeg { border-style: dashed; border-color: #625F55; color: #625F55; }
+.bl-oordeel { font-size: 20px; text-align: center; color: var(--c-moss); border: 2px dashed #625F55; border-radius: 4px; padding: 3px 6px; min-height: 52px; display: flex; flex-direction: column; justify-content: center; }
 .bl-rij.is-open .bl-oordeel { background: var(--c-forest); color: var(--c-cream); border: 2px solid var(--c-forest); animation: bl-in 0.3s ease both; }
 .bl-oordeel b { font-weight: 900; font-size: 24px; line-height: 1.1; }
 .bl-oordeel i { font-style: normal; font-size: 15px; line-height: 1.1; color: var(--c-cream); }

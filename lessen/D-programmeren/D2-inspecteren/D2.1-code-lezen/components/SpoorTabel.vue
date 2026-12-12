@@ -139,8 +139,7 @@ function kleur(regel: string) {
   width: 2.2em;
   text-align: right;
   padding-right: 0.8em;
-  color: var(--c-moss);
-  opacity: 0.7;
+  color: var(--c-forest);
   flex: none;
   user-select: none;
 }
@@ -166,7 +165,7 @@ function kleur(regel: string) {
 }
 .slidev-layout .st-tabel th:first-child { font-family: var(--f-sans); }
 .slidev-layout .st-tabel td.st-ronde { color: var(--c-moss); font-weight: 700; }
-.st-tabel tr.is-leeg .st-ronde { opacity: 0.35; }
+.slidev-layout .st-tabel tr.is-leeg td.st-ronde { color: #625f55; font-weight: 400; }
 .st-cel {
   display: inline-block;
   min-width: 2.4em;

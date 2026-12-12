@@ -56,13 +56,15 @@ const tekst = computed(() => {
         <p>Wil je 10% korting op je volgende bestelling?</p>
         <div class="as-keuze">
           <span class="as-ja">Ja, graag</span>
-          <span v-if="beschaam" class="as-nee-klein">Nee, ik betaal liever te veel</span>
+          <!-- bewust slecht: de dark pattern is juist de bleke, kleine tekst -->
+          <span v-if="beschaam" class="as-nee-klein" data-bewust-slecht>Nee, ik betaal liever te veel</span>
           <span v-else class="as-ja is-nee">Nee, bedankt</span>
         </div>
       </div>
 
       <div class="as-betaal">{{ verborgen ? 'Verder naar betalen' : `Betaal ${euro(totaal)}` }}</div>
-      <p v-if="verborgen" class="as-klein">Excl. servicekosten.</p>
+      <!-- bewust slecht: verborgen kosten in bleke kleine letters -->
+      <p v-if="verborgen" class="as-klein" data-bewust-slecht>Excl. servicekosten.</p>
     </div>
     <p class="as-tekst">{{ tekst }}</p>
   </div>

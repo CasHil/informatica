@@ -22,7 +22,7 @@ function wis() { waarden.value = [null, null, null, null] }
   <div class="tik">
     <div v-for="(n, i) in namen" :key="i" class="tik-rij">
       <span class="tik-naam">{{ n }}</span>
-      <input class="tik-veld" type="number" min="0" max="99" :value="waarden[i] ?? ''" @input="zet(i, $event)" @click.stop @keydown.stop />
+      <input class="tik-veld" :aria-label="`Tikken per bord: ${n}`" type="number" min="0" max="99" :value="waarden[i] ?? ''" @input="zet(i, $event)" @click.stop @keydown.stop />
       <div class="tik-baan"><div class="tik-balk" :style="{ width: ((waarden[i] ?? 0) / max) * 100 + '%' }" /></div>
     </div>
     <div class="tik-knoppen">

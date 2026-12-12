@@ -273,8 +273,8 @@ clicks: 6
 
 <!--
 CONTROLE 6 (0:27 tot 0:29), doel 4. Per uitvinding klikken de leerlingen zelf op Market pull of Technology push (bij tweetallen: eerst overleggen, dan klikken); ik klik voor de klas op Volgende. De uitslag met de reden verschijnt direct.
-Verwacht: digitale fotografie (push), sms (push), internetwinkelen (pull), deeleconomie (pull), tablet (push), slimme speaker (push). De reden telt: zoek in de uitslag naar "was er al een vraag?"
-Wie bij sms "pull" kiest, denkt aan het succes achteraf. Vraag: "Vroeg iemand er vooraf om?" Wie bij digitale fotografie "pull" kiest, ziet dat mensen later foto's willen delen; dat is waar, en dat is later. Beide goed als de reden klopt en de kijker "bij de uitvinding" noemt.
+Verwacht: digitale fotografie (pull), sms (push), internetwinkelen (pull), deeleconomie (pull), tablet (push), slimme speaker (push). De reden telt: zoek in de uitslag naar "was er al een vraag?"
+Wie bij sms "pull" kiest, denkt aan het succes achteraf. Vraag: "Vroeg iemand er vooraf om?" Digitale fotografie is pull, zoals de SLO-handreiking het noemt: mensen wilden al meer foto's maken en ze meteen zien.
 Heeft minder dan 80% het goed, dan zet ik één voorbeeld op het bord (de videobel-boom in 2020: pull, thuisblijven).
 -->
 

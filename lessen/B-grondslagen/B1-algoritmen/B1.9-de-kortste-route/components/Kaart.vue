@@ -218,7 +218,7 @@ const breedte = computed(() => props.breed ?? (props.tabel ? 500 : 640))
             :cx="kaart.knopen[k][0]" :cy="kaart.knopen[k][1]" r="22" class="kk-knoop"
             :class="{ 'is-vast': staat.vast.includes(k), 'is-huidig': staat.huidig === k, 'is-pad': staat.pad?.includes(k) && !staat.route }"
           />
-          <text :x="kaart.knopen[k][0]" :y="kaart.knopen[k][1] + 7" class="kk-naam" :class="{ 'is-vast': staat.vast.includes(k) }" text-anchor="middle">{{ k }}</text>
+          <text :x="kaart.knopen[k][0]" :y="kaart.knopen[k][1] + 7" class="kk-naam" :class="{ 'is-vast': staat.vast.includes(k), 'is-pad': staat.pad?.includes(k) && !staat.route }" text-anchor="middle">{{ k }}</text>
           <g v-if="toon && !tabel && staat.d[k] !== undefined">
             <rect :x="kaart.knopen[k][0] + 12" :y="kaart.knopen[k][1] - 48" width="38" height="26" rx="6" class="kk-badge" :class="{ 'is-vast': staat.vast.includes(k) }" />
             <text :x="kaart.knopen[k][0] + 31" :y="kaart.knopen[k][1] - 29" class="kk-badgetekst" :class="{ 'is-vast': staat.vast.includes(k) }" text-anchor="middle">{{ staat.d[k] }}</text>
@@ -254,7 +254,7 @@ const breedte = computed(() => props.breed ?? (props.tabel ? 500 : 640))
 .kk-knoop.is-pad { fill: var(--c-moss); }
 .kk-knoop.is-huidig { stroke: var(--c-sunflower); stroke-width: 6; }
 .kk-naam { font-family: var(--f-sans); font-size: 22px; font-weight: 900; fill: var(--c-ink); }
-.kk-naam.is-vast { fill: var(--c-cream); }
+.kk-naam.is-vast, .kk-naam.is-pad { fill: var(--c-cream); }
 .kk-badge { fill: var(--c-cream); stroke: var(--c-moss); stroke-width: 2.5; }
 .kk-badge.is-vast { fill: var(--c-sunflower); stroke: var(--c-sunflower); }
 .kk-badgetekst { font-family: var(--f-sans); font-size: 20px; font-weight: 700; fill: var(--c-ink); }

@@ -173,11 +173,10 @@ const goed = computed(() => huidig.value?.gekregen !== undefined && huidig.value
   width: 2em;
   text-align: right;
   padding-right: 0.7em;
-  color: var(--c-moss);
-  opacity: 0.7;
+  color: var(--c-forest);
   flex: none;
 }
-.fz-regel.is-schoon .fz-bron, .fz-regel.is-schoon .fz-nr { opacity: 0.38; }
+.fz-regel.is-schoon .fz-bron, .fz-regel.is-schoon .fz-nr { color: #625f55; }
 .fz-regel.is-verdacht { background: var(--c-sunflower); border-left-color: var(--c-forest); font-weight: 700; }
 .fz-regel.is-nieuw { background: var(--c-sage); border-left-color: var(--c-forest); font-weight: 700; }
 .fz-regel.is-sonde { background: var(--c-forest); color: var(--c-cream); }

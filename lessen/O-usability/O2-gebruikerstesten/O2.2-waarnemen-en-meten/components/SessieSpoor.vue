@@ -95,7 +95,7 @@ const toonTwee = computed(() => props.modus === 'ontdek' && stap.value > n.value
 .ss { display: grid; grid-template-columns: 520px 1fr; gap: 28px; margin-top: 4px; align-items: start; }
 .slidev-layout ol.ss-lijst { list-style: none; padding: 0; margin: 0; }
 .slidev-layout ol.ss-lijst > li { display: grid; grid-template-columns: 64px 1fr; gap: 10px; margin: 0; padding: 3px 0; font-size: 20px; line-height: 1.2; opacity: 0; transition: opacity 0.25s; }
-.slidev-layout ol.ss-lijst > li.is-open { opacity: 0.75; }
+.slidev-layout ol.ss-lijst > li.is-open { color: #625F55; }
 .slidev-layout ol.ss-lijst > li.is-nu { opacity: 1; font-weight: 700; }
 .ss-lijst b { color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .ss-lijst .soort-fout span { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-sunflower); text-decoration-thickness: 3px; }

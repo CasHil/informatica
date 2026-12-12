@@ -148,8 +148,8 @@ const kaart = [
 .mm-breed { flex: 1; }
 .mm-breed span.mm-ir { min-width: 190px; font-family: var(--f-mono); justify-content: flex-start; }
 .mm-fases { position: absolute; right: 14px; bottom: -34px; display: flex; gap: 8px; }
-.mm-fases b { font-size: 20px; padding: 2px 12px; border-radius: var(--r-sm); background: var(--c-sage); color: var(--c-ink); opacity: 0.55; }
-.mm-fases b.is-nu { background: var(--c-sunflower); opacity: 1; }
+.mm-fases b { font-size: 20px; padding: 2px 12px; border-radius: var(--r-sm); background: transparent; color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
+.mm-fases b.is-nu { background: var(--c-sunflower); color: var(--c-ink); outline: none; }
 .mm-rij { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 44px; }
 .mm-kolom { display: flex; flex-direction: column; align-items: center; }
 .mm-cel { box-sizing: border-box; width: 100%; height: 50px; display: flex; align-items: center; justify-content: center; background: var(--c-sage); border-radius: var(--r-sm); font-size: 22px; font-weight: 700; color: var(--c-ink); font-family: var(--f-mono); transition: background-color 0.3s ease; }

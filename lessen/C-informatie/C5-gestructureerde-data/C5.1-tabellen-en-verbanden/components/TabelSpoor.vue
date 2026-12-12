@@ -173,10 +173,10 @@ function pyWaarde(v: Cel) {
 .ts-blokken table.ts-tabel th,
 .ts-blokken table.ts-tabel td { font-size: 16px; padding: 2px 10px 2px 8px; }
 .slidev-layout table.ts-tabel th.is-kolom { background: var(--c-sage); }
-.slidev-layout table.ts-tabel th.is-uit { opacity: 0.35; }
+.slidev-layout table.ts-tabel th.is-uit { color: #625F55; font-weight: 400; border-bottom: 1px dashed #625F55; }
 .slidev-layout table.ts-tabel td.is-cel { background: var(--c-sunflower); font-weight: 700; }
 .slidev-layout table.ts-tabel td.is-kolom { background: var(--c-sage); }
-.slidev-layout table.ts-tabel td.is-uit { opacity: 0.3; }
+.slidev-layout table.ts-tabel td.is-uit { color: #625F55; border-bottom: 1px dashed #625F55; }
 .slidev-layout table.ts-tabel tr.is-groep td { color: var(--c-ink); }
 .slidev-layout table.ts-tabel tr.ts-g0 td { background: var(--c-sunflower); }
 .slidev-layout table.ts-tabel tr.ts-g1 td { background: var(--c-sage); }
@@ -198,10 +198,10 @@ function pyWaarde(v: Cel) {
 .slidev-layout pre.ts-py { font-size: 15px !important; line-height: 1.5 !important; padding: 8px 12px !important; }
 .ts-py-rij { display: block; border-radius: 3px; transition: opacity 0.3s, background-color 0.3s; }
 .ts-py-rij.is-rij { background: var(--c-sunflower); }
-.ts-py-rij.is-uit { opacity: 0.3; }
+.ts-py-rij.is-uit { color: #625F55; }
 .ts-py-paar { transition: opacity 0.3s, background-color 0.3s; }
 .ts-py-paar.is-paar { background: var(--c-sunflower); font-weight: 700; }
-.ts-py-paar.is-uit { opacity: 0.3; }
+.ts-py-paar.is-uit { color: #625F55; text-decoration: line-through; }
 
 .ts-onder { display: flex; gap: 40px; align-items: flex-start; margin-top: 18px; min-height: 0; }
 .ts-onder.is-leeg { display: none; }

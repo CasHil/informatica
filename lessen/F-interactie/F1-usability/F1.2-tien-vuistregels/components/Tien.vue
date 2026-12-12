@@ -98,7 +98,7 @@ const naam = computed(() => klik.value >= 2 && klik.value % 2 === 0)
 .tn-deur { position: relative; width: 150px; height: 220px; background: var(--c-forest); border-radius: 4px; }
 .tn-handvat { position: absolute; right: 14px; top: 70px; width: 14px; height: 80px; background: var(--c-cream); border-radius: 7px; }
 .tn-sticker { position: absolute; font-size: 14px; max-width: 100px; line-height: 1.1; font-weight: 700; background: var(--c-cream); color: var(--c-ink); padding: 1px 6px; border-radius: 3px; }
-.tn-sticker.is-klein { top: 190px !important; left: 10px !important; font-weight: 300; background: var(--c-sage); color: var(--c-moss); }
+.tn-sticker.is-klein { top: 190px !important; left: 10px !important; font-weight: 300; background: var(--c-sage); color: var(--c-ink); }
 .tn-knop { font-size: 22px; font-weight: 700; background: var(--c-forest); color: var(--c-cream); padding: 6px 20px; border-radius: var(--r-sm); }
 .tn-veld { display: flex; gap: 10px; align-items: center; width: 100%; font-size: 20px; }
 .tn-veld span { width: 150px; }

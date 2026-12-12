@@ -161,7 +161,7 @@ function plek(i: number | null) {
   margin-top: 4px;
   font-variant-numeric: tabular-nums;
 }
-.spoor-vak.is-weg { opacity: 0.2; }
+.spoor-vak.is-weg .spoor-waarde { background: transparent; color: #625F55; text-decoration: line-through; outline: 2px dashed #625F55; outline-offset: -2px; }
 .spoor-vak.is-midden .spoor-waarde {
   background: var(--c-forest);
   color: var(--c-cream);

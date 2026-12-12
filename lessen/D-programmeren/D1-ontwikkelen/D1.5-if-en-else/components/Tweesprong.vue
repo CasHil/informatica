@@ -248,10 +248,11 @@ function samen(kant: boolean) {
   transition: background-color 0.25s ease, border-color 0.25s ease, opacity 0.3s ease;
 }
 .ts-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
-.ts-regel.is-over { opacity: 0.3; }
-.ts-nr { width: 1.9em; text-align: right; padding-right: 0.7em; color: var(--c-moss); opacity: 0.7; flex: none; }
+.ts-regel.is-over, .ts-regel.is-over * { color: #625f55; }
+.ts-nr { width: 1.9em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
 .ts-bron b { font-weight: 700; color: var(--c-forest); }
 .ts-tekst { color: var(--c-moss); }
+.ts-regel.is-nu .ts-tekst { color: var(--c-forest); }
 .ts-scherm {
   font-family: var(--f-mono);
   font-size: 17px;
@@ -268,7 +269,7 @@ function samen(kant: boolean) {
 .ts-diagram { width: 100%; height: auto; display: block; overflow: visible; }
 .ts-lijn { fill: none; stroke: var(--c-sage); stroke-width: 4; stroke-linejoin: round; transition: stroke 0.3s ease, opacity 0.3s ease, stroke-width 0.3s ease; }
 .ts-lijn.is-aan { stroke: var(--c-forest); stroke-width: 6; }
-.ts-lijn.is-uit { opacity: 0.35; }
+.ts-lijn.is-uit { stroke: #625f55; stroke-dasharray: 6 6; stroke-width: 3; }
 .ts-ruit { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; transition: fill 0.3s ease; }
 .ts-ruit.is-nu { fill: var(--c-sage); }
 .ts-vraag { font-family: var(--f-mono); font-size: 16px; font-weight: 700; fill: var(--c-ink); }
@@ -276,11 +277,12 @@ function samen(kant: boolean) {
 .ts-vraag.is-zin { font-family: var(--f-sans); font-size: 18px; }
 .ts-kant { font-size: 17px; font-weight: 700; fill: var(--c-moss); transition: opacity 0.3s ease, fill 0.3s ease; }
 .ts-kant.is-aan { fill: var(--c-forest); }
-.ts-kant.is-uit { opacity: 0.35; }
+.ts-kant.is-uit { fill: #625f55; font-weight: 400; }
 .ts-blok { transition: opacity 0.3s ease; }
 .ts-blok rect { fill: var(--c-sage); transition: fill 0.3s ease; }
 .ts-blok text { font-size: 17px; font-weight: 700; fill: var(--c-ink); }
-.ts-blok.is-uit { opacity: 0.3; }
+.ts-blok.is-uit rect { fill: none; stroke: #625f55; stroke-width: 2; stroke-dasharray: 5 4; }
+.ts-blok.is-uit text { fill: #625f55; font-weight: 400; }
 .ts-blok.is-nu rect { fill: var(--c-forest); }
 .ts-blok.is-nu text { fill: var(--c-cream); }
 .ts-bal { transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease; }

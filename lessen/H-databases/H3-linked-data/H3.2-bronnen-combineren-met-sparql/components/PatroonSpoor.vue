@@ -72,7 +72,7 @@ const soort = (x: string) => (x.startsWith('?') ? 'v' : x.startsWith('"') || /^\
 .ps-kop2 { margin-top: 8px; }
 .ps-patroon { display: flex; gap: 6px; margin-bottom: 3px; padding: 2px 4px; border-left: 5px solid transparent; transition: opacity .2s; }
 .ps-patroon.is-nu { border-left-color: var(--c-forest); }
-.ps-patroon.is-later { opacity: .4; }
+.ps-patroon.is-later { color: #625f55; border-left-style: dashed; border-left-color: #625f55; }
 .ps-chip { font-family: var(--f-mono); font-size: 18px; padding: 1px 9px; border-radius: 6px; white-space: nowrap; }
 .ps-v { background: var(--c-sunflower); color: var(--c-ink); }
 .ps-a { background: var(--c-sage); color: var(--c-ink); }
@@ -85,7 +85,7 @@ const soort = (x: string) => (x.startsWith('?') ? 'v' : x.startsWith('"') || /^\
 .ps-tabel td.is-mark { background: var(--c-sunflower); }
 .ps-leeg { font-size: 18px; color: var(--c-moss); margin: 4px 0; }
 .ps-feit { font-family: var(--f-mono); font-size: 18px; padding: 1px 6px; margin-bottom: 3px; background: var(--c-sage); border-radius: 6px; display: flex; gap: 10px; animation: ps-in .3s ease both; }
-.ps-bron { color: var(--c-moss); min-width: 70px; font-family: var(--f-sans); }
+.ps-bron { color: var(--c-forest); min-width: 70px; font-family: var(--f-sans); }
 @keyframes ps-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .ps-feit { animation: none; } }
 </style>

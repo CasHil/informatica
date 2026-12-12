@@ -84,3 +84,18 @@
   color: var(--c-forest);
   border-bottom: 2px solid var(--c-forest);
 }
+
+/* Code met een gemarkeerde regel ({2|4} in een codeblok). Slidev maakt de andere regels
+   doorzichtig (opacity 0.3), en dan is de tekst niet meer leesbaar (WCAG AA vraagt 4,5:1).
+   Hier blijven alle regels leesbaar: de andere regels krijgen één rustige kleur die nog
+   4,5:1 haalt, de gemarkeerde regel een lichte band met een streep ervoor. */
+.slidev-layout .slidev-code .slidev-code-dishonored { opacity: 1; }
+.slidev-layout .slidev-code .slidev-code-dishonored span { color: #625F55 !important; }
+.slidev-layout .slidev-code .slidev-code-highlighted {
+  background: #FBF8F0;
+  box-shadow: -6px 0 0 #FBF8F0, -10px 0 0 var(--c-forest);
+  border-radius: 2px;
+}
+
+/* Slidev's line numbers are light grey (about 2:1 on the code background); muted passes AA. */
+.slidev-code-line-numbers .slidev-code code .line::before { color: #625F55 !important; opacity: 1 !important; }

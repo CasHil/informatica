@@ -111,7 +111,7 @@ Zes controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordj
 | 3 | 13 | Welke twee middelen laten niets achter? | A (telefoon en videobellen) | 1 | Kaart 3 en kaart 4 naast elkaar lezen, laatste regel |
 | 4 | 15 | Welke zin zegt alleen wat de techniek kan? | D (een groepschat laat dertig mensen tegelijk een bericht lezen) | 3 | Twee zinnen op het bord sorteren in kan en vinden |
 | 5 | 21 | E-mail: drie cijfers | 3, 3, 3 | 2 | Nog een middel op het bord (voicemail), voordoen met de drie vragen |
-| 6 | 17 | Pull of push, per uitvinding, met de reden | Digitale fotografie push, sms push, internetwinkelen pull, deeleconomie pull, tablet push, slimme speaker push | 4 | Eén extra voorbeeld op het bord (videobellen in 2020: pull) en de vraag "Was er eerst een vraag?" |
+| 6 | 17 | Pull of push, per uitvinding, met de reden | Digitale fotografie pull, sms push, internetwinkelen pull, deeleconomie pull, tablet push, slimme speaker push | 4 | Eén extra voorbeeld op het bord (videobellen in 2020: pull) en de vraag "Was er eerst een vraag?" |
 
 **Begeleide inoefening (slide 21, 4 minuten).** Ik doe voor (spraakbericht, slide 20), wij doen samen (tweetal voor e-mail, 1 minuut), jij doet (wisbordje met drie cijfers). Na de klik vraag ik: "Toch voelt e-mail anders dan chat. Waarom?" Dat is stap 4 in actie: gewoontes, niet techniek.
 
@@ -121,7 +121,7 @@ Wat de foute antwoorden betekenen:
 - Moment 2, antwoord B (sms): de leerling verwart persoon met groep. Antwoord A (telefoon): de leerling denkt aan een conferentiegesprek, dat op de kaarten niet staat.
 - Moment 3, antwoord B: de leerling draait het om. Antwoord D: de leerling vergeet dat een sms op de telefoon blijft.
 - Moment 4, antwoord A, B of C: de leerling ziet geen verschil tussen "kan" en "gebeurt". Vraag: "Hoe zou je dat meten?"
-- Moment 6, sms of digitale fotografie op pull: de leerling kijkt naar het succes achteraf. Vraag: "Vroeg iemand er vooraf om?" Internetwinkelen of deeleconomie op push: de leerling denkt dat nieuwe techniek altijd eerst komt.
+- Moment 6, sms op pull: de leerling kijkt naar het succes achteraf. Vraag: "Vroeg iemand er vooraf om?" Digitale fotografie, internetwinkelen of deeleconomie op push: de leerling denkt dat nieuwe techniek altijd eerst komt.
 - Moment 5, snelheid 2: de leerling telt het wachten op antwoord mee, niet het aankomen. Bereik 1: de leerling ziet een e-mailadres als een huisadres.
 
 ## Zelfstandig werken

@@ -93,7 +93,7 @@ const geweigerd = computed(() => (stand.value.log.length > 0 && !stand.value.log
 .bs-kaart.is-nee .bs-naam, .bs-kaart.is-nee .bs-saldo, .bs-kaart.is-nee .bs-label { color: var(--c-ink); }
 .bs-naam { margin: 0; font-family: var(--f-mono); font-size: 24px; font-weight: 700; color: var(--c-forest); }
 .bs-saldo { margin: 6px 0 0; font-family: var(--f-mono); font-size: 52px; font-weight: 700; line-height: 1; color: var(--c-ink); }
-.bs-label { margin: 4px 0 0; font-size: 17px; color: var(--c-moss); }
+.bs-label { margin: 4px 0 0; font-size: 17px; color: var(--c-forest); }
 .bs-log { flex: 1; min-width: 0; }
 .bs-regel { display: flex; justify-content: space-between; gap: 16px; margin: 0 0 8px; padding: 6px 12px; font-size: 20px; font-weight: 700; color: var(--c-forest); border-left: 6px solid var(--c-forest); background: var(--c-sage); border-radius: var(--r-sm); }
 .bs-regel.is-nee { border-left-color: var(--c-sunflower); background: #EDE5D0; color: var(--c-ink); }

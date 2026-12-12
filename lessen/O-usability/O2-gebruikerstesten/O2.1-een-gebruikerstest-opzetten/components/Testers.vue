@@ -45,11 +45,11 @@ const uitleg = [
 <style>
 .te { display: grid; grid-template-columns: 420px 1fr; gap: 0 48px; margin-top: 12px; align-items: start; }
 .te-raster { display: grid; grid-template-columns: repeat(5, 64px); gap: 14px; }
-.te-stip { width: 64px; height: 64px; border-radius: 50%; display: inline-block; transition: opacity 0.3s; }
+.te-stip { width: 64px; height: 64px; border-radius: 50%; display: inline-block; transition: transform 0.3s; }
 .te-stip.g0 { background: var(--c-forest); }
 .te-stip.g1 { background: var(--c-moss); }
 .te-stip.g2 { background: var(--c-sage); }
-.te-stip.is-dim { opacity: 0.25; }
+.te-stip.is-dim { transform: scale(0.55); }
 .te-stip.is-gekozen { box-shadow: 0 0 0 5px var(--c-cream), 0 0 0 9px var(--c-sunflower); }
 .te-leg p { display: flex; align-items: center; gap: 12px; font-size: 24px; margin: 0 0 14px; }
 .te-leg .te-stip { width: 26px; height: 26px; flex: none; }

@@ -50,7 +50,8 @@ const namen = [
 .ml-lamp.is-blauw { background: #00f; left: 65px; top: 98px; }
 .ml-naam { position: absolute; transform: translate(-50%, -50%); font-size: 16px; font-weight: 900; color: #000; }
 .ml-lijst { list-style: none; padding: 0; margin: 14px 0 0; }
-.slidev-layout .ml-lijst li { font-size: 30px; margin: 0 0 18px; padding: 0; opacity: 0.15; transition: opacity 0.3s ease; }
+.slidev-layout .ml-lijst li { font-size: 30px; margin: 0 0 18px; padding: 0 0 0 12px; color: #625F55; border-left: 4px dashed #625F55; transition: color 0.3s ease; }
+.slidev-layout .ml-lijst li b { color: inherit; }
 .slidev-layout .ml-lijst li::before { display: none; content: none; }
-.slidev-layout .ml-lijst li.is-aan { opacity: 1; }
+.slidev-layout .ml-lijst li.is-aan { color: var(--c-ink); border-left: 4px solid var(--c-forest); }
 </style>

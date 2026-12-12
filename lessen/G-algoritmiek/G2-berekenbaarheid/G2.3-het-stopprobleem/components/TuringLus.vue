@@ -108,6 +108,6 @@ const tekst = computed(() => {
 .tl-vak { width: 60px; display: flex; flex-direction: column; align-items: center; }
 .tl-sym { width: 100%; height: 44px; display: flex; align-items: center; justify-content: center; background: var(--c-cream); border: 2px solid var(--c-forest); border-radius: 6px; font-family: var(--f-mono); font-size: 26px; font-weight: 700; box-sizing: border-box; }
 .tl-vak.is-hier .tl-sym { background: var(--c-sunflower); }
-.tl-pijl { height: 18px; font-size: 15px; color: #d62828; }
+.tl-pijl { height: 18px; font-size: 15px; color: #8c1c22; }
 .tl-tekst { margin: 8px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.3em; }
 </style>

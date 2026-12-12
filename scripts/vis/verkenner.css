@@ -10,7 +10,12 @@
 
 .vk-stappen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 16px; }
 .vk-schuif { flex: 1 1 220px; display: flex; flex-direction: column; gap: 2px; min-width: 180px; }
-.vk-schuif input[type=range] { width: 100%; accent-color: #1f1d52; }
+.vk-reeks { display: flex; gap: 3px; padding: 6px 0; }
+.vk-blok { flex: 1 1 0; min-width: 4px; height: 14px; padding: 0; border: 1.5px solid #1f1d52; border-radius: 4px; background: transparent; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
+.vk-blok.is-gedaan { background: #1f1d52; }
+.vk-blok.is-nu { background: #f2b705; border-color: #1f1d52; }
+.vk-blok:hover:not(.is-nu) { background: #8e8cb3; }
+.vk-blok:focus-visible { outline: 3px solid #1f1d52; outline-offset: 2px; }
 .vk-teller { font-size: 15px; color: #5f5d84; font-variant-numeric: tabular-nums; }
 .vk-hint { margin: 6px 0 0; font-size: 14px; color: #5f5d84; }
 @media (hover: none) { .vk-hint { display: none; } }

@@ -58,12 +58,12 @@ const rijen = (s: Soort) => (s === 'NOT' ? [[0], [1]] : [[0, 0], [0, 1], [1, 0],
 .pb-kaart { min-height: 300px; border-radius: 14px; border: 2px solid rgb(27 31 28 / 0.15); padding: 8px 6px; display: flex; flex-direction: column; align-items: center; gap: 4px; transition: box-shadow 300ms ease; }
 .pb-kaart.is-leeg { border-style: dashed; justify-content: center; }
 .pb-kaart.is-nieuw { box-shadow: 0 0 0 3px #d62828; }
-.pb-vraag { font-size: 40px; color: rgb(27 31 28 / 0.25); font-weight: 800; }
+.pb-vraag { font-size: 40px; color: #625F55; font-weight: 800; }
 .pb-kop { font-weight: 800; font-size: 22px; color: var(--c-forest, #1e3a2b); }
 .pb-kaart :deep(svg) { max-width: 100%; height: auto; }
 .pb-uitleg { font-size: 14px; text-align: center; min-height: 2.4em; line-height: 1.2; }
 .pb-tabel { border-collapse: separate; border-spacing: 3px; font: 800 18px ui-monospace, Menlo, monospace; }
-.pb-tabel th { font-size: 14px; color: rgb(27 31 28 / 0.6); }
+.pb-tabel th { font-size: 14px; color: #625F55; }
 .pb-tabel td { text-align: center; min-width: 30px; height: 28px; background: rgb(184 207 176 / 0.35); border-radius: 6px; }
 .pb-tabel td.pb-uit { background: transparent; border: 2px solid rgb(27 31 28 / 0.2); }
 .pb-tabel td.pb-uit.is-een { background: var(--c-sage, #b8cfb0); border-color: transparent; }

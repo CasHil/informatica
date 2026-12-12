@@ -90,7 +90,11 @@ const RIJ = 46
 .pr-kop .pr-tester:first-child { grid-column: 3; }
 .pr-tester { text-align: center; }
 .pr-rij { border-radius: var(--r-sm); background: #EDE5D0; transition: top 0.7s ease, opacity 0.4s, box-shadow 0.4s; }
-.pr-rij.is-grijs { opacity: 0.4; }
+.pr-rij.is-grijs { color: #625F55; background: transparent; box-shadow: inset 0 0 0 2px #625F55; border-style: dashed; }
+.pr-rij.is-grijs .pr-letter, .pr-rij.is-grijs .pr-ernst, .pr-rij.is-grijs .pr-score { color: #625F55; }
+.pr-rij.is-grijs .pr-naam { text-decoration: line-through; }
+.pr-rij.is-grijs .pr-cel i { border-color: #625F55; }
+.pr-rij.is-grijs .pr-cel i.is-aan { background: #625F55; }
 .pr-rij.is-ramp { box-shadow: 0 0 0 3px var(--c-sunflower); }
 .pr-letter { font-weight: 900; color: var(--c-forest); text-align: center; font-size: 22px; }
 .pr-naam { font-size: 18.5px; line-height: 1.15; padding-right: 6px; }

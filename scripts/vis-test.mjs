@@ -67,6 +67,8 @@ const srv = createServer((q, r) => {
 const port = srv.address().port
 const { chromium } = require('playwright-chromium')
 const browser = await chromium.launch()
+const CONTRAST = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'contrast.js'), 'utf8')
+const contrastFouten = async (pg, waar) => (await pg.evaluate(CONTRAST)).map((c) => `contrast ${c.ratio}:1, nodig ${c.nodig}:1 (${waar}): "${c.tekst}" ${c.fg} op ${c.bg}, ${c.px}px, in ${c.doel}`)
 let problemen = 0
 for (const v of paginas) {
   // --stil: prefers-reduced-motion, so animations jump to their end state (handy for 3D screenshots).
@@ -84,6 +86,7 @@ for (const v of paginas) {
     const begin = await meet()
     if (!begin.h || (begin.tekst < 2 && !begin.svg)) opmerkingen.push('leeg beeld bij stap 0')
     if (begin.brede) opmerkingen.push('iets steekt rechts buiten de dia (breder dan 960px)')
+    opmerkingen.push(...await contrastFouten(pg, 'stap 0'))
     await pg.screenshot({ path: join(shots, `${naam}_0.png`), fullPage: true })
     if (v.stappen) {
       for (let i = 1; i <= v.stappen; i++) {
@@ -93,6 +96,7 @@ for (const v of paginas) {
       await pg.waitForTimeout(500)
       const eind = await meet()
       if (!eind.h || (eind.tekst < 2 && !eind.svg)) opmerkingen.push(`leeg beeld bij stap ${v.stappen}`)
+      opmerkingen.push(...await contrastFouten(pg, `stap ${v.stappen}`))
       await pg.screenshot({ path: join(shots, `${naam}_eind.png`), fullPage: true })
     }
     // Change each setting once: numbers +1 (or to min), lists drop their last value.

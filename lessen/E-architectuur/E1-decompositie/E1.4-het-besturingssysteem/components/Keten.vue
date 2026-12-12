@@ -68,7 +68,7 @@ const pijl = [
 .kt-laag.is-os { background: var(--c-moss); color: var(--c-cream); }
 .kt-laag.is-aan { background: var(--c-sunflower); color: var(--c-ink); }
 .kt-wie { display: flex; flex-direction: column; line-height: 1.15; }
-.kt-laagnaam { font-size: 15px; opacity: 0.8; }
+.kt-laagnaam { font-size: 15px; }
 .kt-wie b { font-size: 24px; }
 .kt-zegt { font-size: 22px; font-weight: 700; }
 .kt-pijl { height: 28px; text-align: center; font-size: 26px; line-height: 28px; font-weight: 900; color: var(--c-forest); }

@@ -137,6 +137,7 @@ const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
   transition: background-color 0.25s ease;
 }
 .ps-regel.is-nu { background: var(--c-sunflower); }
+.ps-regel.is-nu .ps-nr { color: var(--c-forest); }
 .ps-nr { width: 26px; text-align: right; padding-right: 10px; color: var(--c-moss); flex: none; }
 .ps-band { display: flex; gap: 5px; padding-top: 14px; }
 .ps-vak {
@@ -154,7 +155,7 @@ const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
   border-radius: var(--r-sm);
   transition: background-color 0.3s ease, opacity 0.3s ease;
 }
-.ps-vak.is-gelezen { background: var(--c-sage); opacity: 0.55; }
+.ps-vak.is-gelezen { background: transparent; color: #625F55; text-decoration: line-through; box-shadow: inset 0 0 0 2px #625F55; }
 .ps-vak.is-nu { background: var(--c-sunflower); box-shadow: inset 0 0 0 2px var(--c-forest); }
 .ps-vak.is-nu::before {
   content: '';
@@ -179,6 +180,7 @@ const toon = (v: string | null) => (v === null ? '' : `"${v}"`)
 .ps-vakje span { display: block; font-size: 15px; color: var(--c-moss); }
 .ps-vakje b { font-family: var(--f-mono); font-size: 24px; color: var(--c-ink); }
 .ps-vakje.is-uit { background: var(--c-sunflower); }
+.ps-vakje.is-uit span { color: var(--c-forest); }
 .slidev-layout p.ps-zeg {
   grid-column: 1 / 3;
   font-size: 22px;

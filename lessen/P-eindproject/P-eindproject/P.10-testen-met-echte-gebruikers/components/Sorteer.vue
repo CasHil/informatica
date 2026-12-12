@@ -56,7 +56,8 @@ const past = (id: string) => cumul[id] <= BUDGET
 .so-rij { position: absolute; left: 0; right: 0; height: 54px; padding: 0 16px; background: #EDE5D0; border-radius: 6px; transition: top 0.6s ease, background 0.3s; line-height: 1.1; }
 .so-tekst b { color: var(--c-forest); margin-right: 6px; }
 .so-rij.is-ja { background: var(--c-sunflower); }
-.so-rij.is-nee { opacity: 0.6; }
+.so-rij.is-nee { color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
+.so-rij.is-nee .so-tekst b, .so-rij.is-nee .so-besluit { color: #625F55; }
 .so-besluit { font-weight: 900; color: var(--c-forest); }
 .so-voet { margin-top: 6px; color: var(--c-moss); opacity: 0; transition: opacity 0.4s; }
 .so-voet.is-zichtbaar { opacity: 1; }

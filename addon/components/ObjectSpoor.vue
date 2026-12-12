@@ -257,7 +257,6 @@ function kleur(regel: string) {
   text-align: right;
   padding-right: 0.6em;
   color: var(--c-moss);
-  opacity: 0.7;
   flex: none;
   user-select: none;
 }
@@ -265,7 +264,7 @@ function kleur(regel: string) {
 .os-regel.is-bladwijzer .os-bron { box-shadow: inset 0 -3px 0 var(--c-sunflower); }
 .os-bron b { font-weight: 700; color: var(--c-forest); }
 .os-tekst { color: var(--c-moss); }
-.os-commentaar { color: var(--c-moss); opacity: 0.75; }
+.os-commentaar { color: var(--c-moss); }
 .os-geeft {
   margin-left: 0.8em;
   padding: 0 0.45em;
@@ -383,4 +382,7 @@ function kleur(regel: string) {
 }
 .os-onder { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px 12px; }
 .os-onder.is-twee { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+
+/* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
+.os-regel.is-nu .os-nr, .os-regel.is-nu .os-tekst, .os-regel.is-nu .os-commentaar { color: var(--c-forest); }
 </style>

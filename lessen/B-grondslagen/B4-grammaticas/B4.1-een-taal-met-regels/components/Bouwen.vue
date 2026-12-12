@@ -71,7 +71,7 @@ const klaar = (i: number) => !rijen.value[i].tekens.some(isNt)
   transition: opacity 0.3s ease;
 }
 .bw-rij.is-zichtbaar { opacity: 1; }
-.bw-rij:not(.is-nieuw).is-zichtbaar { opacity: 0.8; }
+.bw-rij:not(.is-nieuw).is-zichtbaar { color: #4f4d45; }
 .bw-tekens { display: flex; gap: 16px; font-size: 44px; align-items: center; }
 .bw-regel { display: flex; gap: 10px; font-size: 24px; align-items: center; }
 .bw-nt { font-weight: 900; color: var(--c-forest); }

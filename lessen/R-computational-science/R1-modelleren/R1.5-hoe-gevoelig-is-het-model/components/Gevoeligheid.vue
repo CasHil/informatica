@@ -164,10 +164,9 @@ const stijlen = ['gev-alt-a', 'gev-alt-b', 'gev-alt-c']
   grid-template-columns: 26px 150px 1fr 74px;
   align-items: center;
   column-gap: 8px;
-  opacity: 0.25;
-  transition: opacity 0.4s ease;
 }
-.gev-rij.is-aan { opacity: 1; }
+.gev-rij .gev-naam { color: #625F55; }
+.gev-rij.is-aan .gev-naam { color: var(--c-forest); }
 .gev-rang { font-size: 22px; font-weight: 900; color: var(--c-forest); }
 .gev-naam { font-size: 22px; font-weight: 700; color: var(--c-forest); }
 .gev-balk { height: 22px; background: var(--c-sage); border-radius: var(--r-sm); overflow: hidden; display: block; }

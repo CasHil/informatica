@@ -43,7 +43,7 @@ const kolommen = computed(() => [
 .tn-doos span { font-size: 17px; }
 .tn-doos.is-ik { width: 90px; }
 .tn-doos.is-warm { background: var(--c-sunflower); box-shadow: inset 0 0 0 3px var(--c-ink); }
-.tn-doos.is-leeg { opacity: 0.35; }
+.tn-doos.is-leeg { color: #625F55; box-shadow: none; outline: 3px dashed #625F55; outline-offset: -3px; }
 .tn-buis { width: 46px; writing-mode: vertical-rl; text-align: center; background: var(--c-moss); color: var(--c-cream); border-radius: 8px; font-size: 17px; font-weight: 700; }
 .slidev-layout p.tn-zin { font-size: var(--t-heading); font-weight: 700; margin: 22px 0 0; }
 </style>

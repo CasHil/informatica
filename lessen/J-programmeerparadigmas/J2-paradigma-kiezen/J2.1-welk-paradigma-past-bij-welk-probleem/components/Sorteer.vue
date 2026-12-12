@@ -62,7 +62,7 @@ const inKolom = (n: number) => kaarten.slice(0, k.value).filter(c => c.kolom ===
   border-radius: var(--r-sm); background: var(--c-sage); color: var(--c-ink);
   animation: sr-in 0.35s ease both;
 }
-.sr-kaart small { font-size: 15px; color: var(--c-moss); }
+.sr-kaart small { font-size: 15px; color: var(--c-forest); }
 .sr-kaart.is-nu { background: var(--c-sunflower); }
 .slidev-layout p.sr-waarom {
   font-size: 21px; line-height: 1.25; margin: 0; padding: 7px 12px; min-height: 36px;

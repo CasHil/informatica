@@ -78,11 +78,11 @@ const kaartX = (m: Maat) => Math.max(0, Math.min(880 - 205, m.x - 102))
 .tl-veld { position: relative; height: 304px; }
 .tl-svg { position: absolute; left: 0; top: 0; overflow: visible; }
 .tl-as { stroke: rgb(27 31 28 / 0.5); stroke-width: 3; }
-.tl-label { font-size: 15px; fill: rgb(27 31 28 / 0.6); }
+.tl-label { font-size: 15px; fill: #625F55; }
 .tl-schade { fill: none; stroke: #d62828; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity 500ms ease; }
 .tl-schade.is-aan { opacity: 1; }
 .tl-inc { stroke: #d62828; stroke-width: 3; stroke-dasharray: 6 5; }
-.tl-inctekst { font-size: 15px; font-weight: 700; fill: #d62828; }
+.tl-inctekst { font-size: 15px; font-weight: 700; fill: #a4262c; }
 .tl-punt circle { fill: rgb(27 31 28 / 0.15); transition: fill 400ms ease; }
 .tl-punt.is-prev.is-aan circle { fill: #f2b705; }
 .tl-punt.is-det.is-aan circle { fill: #b8cfb0; }
@@ -97,7 +97,7 @@ const kaartX = (m: Maat) => Math.max(0, Math.min(880 - 205, m.x - 102))
 .tl-kaart.is-rep { background: #3f6a4b; color: #f5efe0; }
 .tl-kaart.is-cor { background: #1e3a2b; color: #f5efe0; }
 .tl-kaart b { font-size: 19px; font-weight: 800; }
-.tl-kaart i { font-size: 14px; font-style: normal; opacity: 0.85; margin-bottom: 3px; }
+.tl-kaart i { font-size: 14px; font-style: normal; margin-bottom: 3px; }
 .tl-kaart span { font-size: 15px; }
 .tl-kaart em { font-size: 14px; font-style: normal; font-weight: 700; margin-top: 3px; }
 .slidev-layout p.tl-tekst { margin: 6px 0 0; font-size: 20px; line-height: 1.4; min-height: 3.6em; }

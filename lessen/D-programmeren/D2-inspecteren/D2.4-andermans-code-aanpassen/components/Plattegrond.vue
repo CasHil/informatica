@@ -111,7 +111,7 @@ const regels = computed(() => (huidig.value?.paneel?.regels ?? []).map((ruw) => 
 .pg-paneel.is-leeg { opacity: 0; }
 .pg-kop { font-family: var(--f-sans); font-size: 15px; font-weight: 700; color: var(--c-moss); padding: 0 14px 2px; }
 .pg-regel { display: flex; white-space: pre; padding-left: 4px; }
-.pg-nr { width: 2.4em; text-align: right; padding-right: 0.8em; color: var(--c-moss); opacity: 0.75; flex: none; }
+.pg-nr { width: 2.4em; text-align: right; padding-right: 0.8em; color: var(--c-forest); flex: none; }
 .pg-regel.is-wijs { background: var(--c-sunflower); font-weight: 700; }
 .pg-regel.is-plek { color: var(--c-forest); font-weight: 700; font-family: var(--f-sans); }
 .pg-regel.is-plek > span:last-child { background: var(--c-sunflower); border-radius: 3px; padding: 0 6px; }

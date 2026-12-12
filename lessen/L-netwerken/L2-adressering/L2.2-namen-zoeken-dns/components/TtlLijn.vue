@@ -30,7 +30,7 @@ const label = (t: number) => `${10 + Math.floor(t / 60)}:${String(t % 60).padSta
 
 <template>
   <div class="ttl">
-    <svg viewBox="0 0 848 250" width="848" height="250" role="img">
+    <svg viewBox="0 0 848 250" width="848" height="250" role="img" aria-label="Tijdlijn met de geldigheidsduur (TTL) van een DNS-antwoord">
       <line :x1="min(0)" :x2="min(70)" y1="170" y2="170" stroke="var(--c-forest)" stroke-width="3" />
       <g v-for="t in ticks" :key="t">
         <line :x1="min(t)" :x2="min(t)" y1="164" y2="176" stroke="var(--c-forest)" stroke-width="3" />

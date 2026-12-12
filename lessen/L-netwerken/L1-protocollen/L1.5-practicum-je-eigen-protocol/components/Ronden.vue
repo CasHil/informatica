@@ -144,7 +144,7 @@ const compleet = computed(() => beeld.value.binnen.length === woorden.length)
 .rd-vak.is-bevestigd { background: var(--c-moss); color: var(--c-cream); }
 .rd-vak.is-leeg { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }
 .rd-vak.is-binnen { background: var(--c-forest); color: var(--c-cream); }
-.rd-nr { width: 28px; font-weight: 900; font-size: 18px; opacity: 0.8; }
+.rd-nr { width: 28px; font-weight: 900; font-size: 18px; }
 .rd-woord { flex: 1; font-weight: 700; }
 .rd-oke { font-size: 16px; font-weight: 900; }
 .rd-midden { display: flex; flex-direction: column; gap: 10px; padding-top: 6px; }

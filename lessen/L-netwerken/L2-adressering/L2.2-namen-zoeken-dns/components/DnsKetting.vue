@@ -69,7 +69,7 @@ const pijl = (b: Bericht) => {
 
 <template>
   <div class="dk">
-    <svg :viewBox="`0 0 848 ${hoogte}`" width="848" :height="hoogte" role="img">
+    <svg :viewBox="`0 0 848 ${hoogte}`" width="848" :height="hoogte" role="img" aria-label="Berichten van een DNS-opzoeking tussen vrager, resolver en servers">
       <g v-for="k in kolommen" :key="k.id">
         <line :x1="k.x" :x2="k.x" y1="40" :y2="hoogte" stroke="var(--c-sage)" stroke-width="3" />
         <rect :x="k.x - 58" y="4" width="116" height="34" rx="6" fill="var(--c-forest)" />

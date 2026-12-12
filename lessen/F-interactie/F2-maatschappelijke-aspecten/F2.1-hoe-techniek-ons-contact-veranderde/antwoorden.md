@@ -61,7 +61,7 @@ Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
 
 **B5.** (T2)
 
-a. Internetwinkelen: PU (mensen wilden meer keuze, lagere prijs en thuisbezorgd; Amazon en bol.com antwoordden daarop). Tablet: PS (bijna niemand vroeg erom; eerdere tablets mislukten; de vraag kwam na de iPad van 2010). Digitale fotografie: PS bij de uitvinding in 1975 (een ingenieur van Kodak bouwde de eerste camera zonder dat iemand erom vroeg); het gewone gebruik groeide later door vraag. Sms: PS (bedoeld voor berichten van het telefoonbedrijf zelf; pas later groeide de vraag). Goed als een reden noemt of er vooraf een vraag was. Het mag ook PU voor digitale fotografie als de leerling "bij het gewone gebruik" noemt.
+a. Internetwinkelen: PU (mensen wilden meer keuze, lagere prijs en thuisbezorgd; Amazon en bol.com antwoordden daarop). Tablet: PS (bijna niemand vroeg erom; eerdere tablets mislukten; de vraag kwam na de iPad van 2010). Digitale fotografie: PU (mensen wilden meer foto's maken en ze meteen zien, zonder rolletje; zo noemt de SLO-handreiking het). Sms: PS (een bijzaak die telefoonbedrijven eerst vooral voor meldingen gebruikten; pas later groeide de vraag). Goed als een reden noemt of er vooraf een vraag was.
 
 b. Voorbeelden. Cyberpesten: pesten gaat ook buiten school door, voor een groep, en een bericht blijft staan (techniek: chat heeft bereik 3 en blijvendheid 3); persoonlijke sfeer: thuis is geen veilige plek meer; dat mensen het doen is wat mensen ervan maken. Deeleconomie: je vertrouwt vreemden op basis van beoordelingen (Airbnb 2008); je kamer of auto is niet meer alleen van jou; dat het kan is techniek, dat mensen het doen is wat zij ervan maken. Internet of things: apparaten in huis sturen gegevens naar een bedrijf; wanneer je thuis bent of wat je zegt gaat het huis uit; dat het kan is techniek, wat een bedrijf ermee doet en of je het aanzet is wat mensen ervan maken.
 
@@ -90,4 +90,4 @@ Veelgemaakte fouten:
 | Controle 3 | A (telefoon en videobellen) |
 | Controle 4 | D (een groepschat laat dertig mensen tegelijk een bericht lezen) |
 | Controle 5 | 3, 3, 3 |
-| Controle 6 | Digitale fotografie push, sms push, internetwinkelen pull, deeleconomie pull, tablet push, slimme speaker push |
+| Controle 6 | Digitale fotografie pull, sms push, internetwinkelen pull, deeleconomie pull, tablet push, slimme speaker push |

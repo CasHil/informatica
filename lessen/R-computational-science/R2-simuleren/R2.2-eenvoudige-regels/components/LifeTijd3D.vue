@@ -213,7 +213,7 @@ onBeforeUnmount(() => {
       <p class="lt-hulp">Sleep om te draaien. Omhoog is later.</p>
     </div>
     <div class="lt-paneel">
-      <div class="lt-rooster" :style="{ gridTemplateColumns: `repeat(${N}, 1fr)` }" role="grid" aria-label="De generatie bovenop; klik om de startcellen te veranderen">
+      <div class="lt-rooster" :style="{ gridTemplateColumns: `repeat(${N}, 1fr)` }" role="group" aria-label="De generatie bovenop; klik om de startcellen te veranderen">
         <button
           v-for="i in N * N" :key="i"
           class="lt-cel" :class="{ 'is-start': start.has(i - 1), 'is-nu': bovenste.has(i - 1) }"
@@ -224,7 +224,7 @@ onBeforeUnmount(() => {
       <p class="lt-legenda"><span class="lt-stip is-nu" /> leeft nu (bovenop) <span class="lt-stip is-start" /> start</p>
       <p class="lt-meting">generatie <b>{{ Math.max(0, zichtbaar - 1) }}</b> · levende cellen <b>{{ levend }}</b></p>
       <div class="lt-knoppen">
-        <select :value="eigen ? '' : stap" @change="kies" @click.stop @keydown.stop>
+        <select aria-label="Startpatroon" :value="eigen ? '' : stap" @change="kies" @click.stop @keydown.stop>
           <option value="" disabled>patroon…</option>
           <option v-for="(p, i) in PATRONEN" :key="p.naam" :value="i">{{ p.naam }}</option>
         </select>

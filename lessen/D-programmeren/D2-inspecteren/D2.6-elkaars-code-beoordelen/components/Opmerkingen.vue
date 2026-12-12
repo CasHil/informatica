@@ -108,7 +108,7 @@ const naam = { waar: 'waar', merk: 'wat ik merkte', voorstel: 'voorstel' }
 }
 .om-regel { display: flex; white-space: pre; transition: background-color 0.3s ease; }
 .om-regel.is-geel { background: var(--c-sunflower); font-weight: 700; }
-.om-nr { width: 2.3em; text-align: right; padding-right: 0.7em; color: var(--c-moss); opacity: 0.75; flex: none; }
+.om-nr { width: 2.3em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
 .om-lijst { display: flex; flex-direction: column; gap: 10px; }
 .om-opm {
   padding: 2px 0 2px 12px;

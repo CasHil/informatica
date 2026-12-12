@@ -87,10 +87,10 @@ const zinnen = [
   box-shadow: inset 0 0 0 3px var(--c-sage);
   transition: background-color 0.3s ease, box-shadow 0.3s ease;
 }
-.zg-blok.is-werkte { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }
+.zg-blok.is-werkte { background: transparent; box-shadow: inset 0 0 0 2px #625f55; }
 .zg-blok.is-zoek { background: var(--c-sunflower); box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .zg-naam { font-family: var(--f-mono); font-size: 15px; font-weight: 700; color: var(--c-ink); line-height: 1.2; }
-.zg-tag { font-size: 13px; font-weight: 700; color: var(--c-moss); line-height: 1.2; }
+.zg-tag { font-size: 13px; font-weight: 700; color: var(--c-forest); line-height: 1.2; }
 .zg-blok.is-zoek .zg-tag { color: var(--c-ink); }
 .zg-scherm {
   font-family: var(--f-mono);
@@ -104,7 +104,7 @@ const zinnen = [
 .zg-scherm b { color: var(--c-sunflower); }
 .zg-verwacht { font-size: 15px; font-weight: 700; color: var(--c-moss); margin-top: 4px; }
 .zg-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); margin-top: 26px; }
-.zg-getal { font-size: 34px; font-weight: 900; color: var(--c-sage); line-height: 1.1; transition: color 0.3s ease; }
+.zg-getal { font-size: 34px; font-weight: 900; color: #625f55; line-height: 1.1; transition: color 0.3s ease; }
 .zg-getal.is-aan { color: var(--c-forest); }
 .slidev-layout p.zg-zeg {
   grid-column: 1 / -1;

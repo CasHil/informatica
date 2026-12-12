@@ -41,8 +41,9 @@ const verwacht = (jaar: number) => 2300 * 2 ** ((jaar - 1971) / 2)
 
 <style>
 .mo { width: 880px; margin-top: 8px; display: grid; gap: 4px; }
-.mo-rij { display: grid; grid-template-columns: 62px 380px 1fr; align-items: center; gap: 10px; height: 40px; opacity: 0.35; transition: opacity 0.3s ease; }
-.mo-rij.is-aan { opacity: 1; }
+.mo-rij { display: grid; grid-template-columns: 62px 380px 1fr; align-items: center; gap: 10px; height: 40px; }
+.mo-rij:not(.is-aan) .mo-jaar, .mo-rij:not(.is-aan) .mo-tekst { color: #625F55; }
+.mo-rij:not(.is-aan) .mo-baan { background: transparent; outline: 2px dashed #625F55; outline-offset: -2px; }
 .mo-jaar { font-weight: 700; font-size: 22px; color: var(--c-moss); }
 .mo-baan { position: relative; height: 26px; background: var(--c-sage); border-radius: var(--r-sm); }
 .mo-vul { position: absolute; left: 0; top: 0; height: 100%; background: var(--c-forest); border-radius: var(--r-sm); transition: width 0.5s ease; }

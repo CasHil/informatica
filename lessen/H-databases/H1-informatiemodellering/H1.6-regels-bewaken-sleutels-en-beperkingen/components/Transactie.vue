@@ -91,8 +91,8 @@ const mislukkingNu = computed(() => props.mislukt && stap.value === 3)
 .tr-saldo { font-size: 36px; font-weight: 800; color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .tr-tag { font-size: 14px; color: var(--c-moss); }
 .tr-sql { font-family: var(--f-mono, monospace); font-size: 15px; background: #fffaf0; border: 1px solid #e6dec9; border-radius: 8px; padding: 8px 12px; display: flex; flex-direction: column; gap: 2px; }
-.tr-regel { color: var(--c-moss); opacity: 0.6; padding: 1px 4px; border-radius: 4px; overflow-wrap: anywhere; }
-.tr-regel.is-aan { opacity: 1; background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
+.tr-regel { color: #625f55; padding: 1px 4px; border-radius: 4px; overflow-wrap: anywhere; }
+.tr-regel.is-aan { background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
 .tr-regel.is-fout { background: #f6d6cd; color: #a8341f; }
 .tr-zin { margin: 0; font-size: 18px; line-height: 1.4; min-height: 4.2em; color: var(--c-ink); }
 @media (max-width: 640px) { .tr-rek { grid-template-columns: 1fr 1fr; } .tr-saldo { font-size: 28px; } }

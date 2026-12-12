@@ -95,7 +95,7 @@ const kleur = (l: Laag) => `is-${l}`
         <text x="595" y="29" text-anchor="middle">kabel</text>
       </svg>
       <div class="lr-band">
-        <div class="lr-pakket" :style="{ transform: `translateX(${pakX}px)` }" :aria-label="`Pakketje: ${beeld.pakket.map((k) => KOPPEN[k].tekst).join(', ')}`">
+        <div class="lr-pakket" role="img" :style="{ transform: `translateX(${pakX}px)` }" :aria-label="`Pakketje: ${beeld.pakket.map((k) => KOPPEN[k].tekst).join(', ')}`">
           <TransitionGroup name="lr-kop">
             <span
               v-for="k in beeld.pakket" :key="k"
@@ -118,7 +118,7 @@ const kleur = (l: Laag) => `is-${l}`
 .lr-naam { font-weight: 800; font-size: 18px; color: var(--c-ink, #1b1f1c); text-align: center; }
 .lr-laag { position: absolute; left: 0; width: 220px; height: 50px; box-sizing: border-box; border-radius: 12px; padding: 5px 12px; display: flex; flex-direction: column; justify-content: center; line-height: 1.15; transition: box-shadow 300ms ease, transform 300ms ease, opacity 300ms ease; }
 .lr-laag b { font-size: 17px; font-weight: 800; }
-.lr-laag span { font-size: 14px; opacity: 0.85; }
+.lr-laag span { font-size: 14px; }
 .lr-laag.is-leeg { background: transparent; border: 2px dashed rgb(27 31 28 / 0.15); }
 .lr-laag.is-toe, .lr-kop.is-toe { background: #f2b705; color: #1b1f1c; }
 .lr-laag.is-tra, .lr-kop.is-tra { background: #b8cfb0; color: #1b1f1c; }
@@ -127,15 +127,16 @@ const kleur = (l: Laag) => `is-${l}`
 .lr-laag.is-leeg { background: transparent !important; }
 .lr-laag.is-actief { box-shadow: 0 0 0 4px #fffdf6, 0 0 0 7px #d62828; transform: scale(1.03); }
 .lr-draad { position: absolute; left: 0; top: 262px; overflow: visible; }
-.lr-draad path, .lr-draad line { fill: none; stroke: rgb(27 31 28 / 0.35); stroke-width: 3; transition: stroke 300ms ease; }
-.lr-draad .is-aan { stroke: #d62828; }
-.lr-draad text { font-size: 13px; fill: rgb(27 31 28 / 0.6); }
+.lr-draad path, .lr-draad line { fill: none; stroke: #8a877c; stroke-width: 3; transition: stroke 300ms ease; }
+.lr-draad .is-aan { stroke: #a4262c; }
+.lr-draad text { font-size: 13px; fill: #625f55; }
 .lr-band { position: absolute; left: 0; top: 304px; width: 880px; height: 56px; }
 .lr-pakket { position: absolute; left: 0; top: 4px; display: flex; gap: 4px; transition: transform 700ms cubic-bezier(0.32, 0.72, 0, 1); }
 .lr-kop { display: inline-flex; align-items: center; justify-content: center; height: 40px; border-radius: 8px; font-size: 14px; font-weight: 700; white-space: nowrap; box-sizing: border-box; transition: opacity 300ms ease, box-shadow 300ms ease; }
 .lr-kop.is-nieuw { box-shadow: 0 0 0 3px #d62828; }
 .lr-kop.is-leest { box-shadow: 0 0 0 3px #d62828; }
-.lr-kop.is-dicht { opacity: 0.35; }
+/* Dicht: de router kijkt hier niet in. Geen doorzichtigheid (WCAG AA), maar een lege, gestippelde kop. */
+.lr-kop.is-dicht { background: #F5EFE0 !important; color: #625F55 !important; border: 2px dashed #625F55; }
 .lr-kop-enter-active, .lr-kop-leave-active { transition: opacity 400ms ease, transform 400ms ease; }
 .lr-kop-enter-from { opacity: 0; transform: translateY(-24px); }
 .lr-kop-leave-to { opacity: 0; transform: translateY(24px); }

@@ -53,7 +53,7 @@ const zin = computed(() => [
 .ob-stippen { display: flex; flex-wrap: wrap; gap: 8px; width: 760px; min-height: 130px; align-content: flex-start; }
 .ob-stip { width: 30px; height: 30px; border-radius: 50%; background: var(--c-sunflower); box-shadow: inset 0 0 0 3px var(--c-ink); animation: ob-in 0.3s both; }
 .ob-stip.is-echt { background: var(--c-forest); box-shadow: none; }
-.ob-stip.is-weg { opacity: 0.35; }
+.ob-stip.is-weg { background: transparent; box-shadow: none; border: 3px dashed #625F55; box-sizing: border-box; }
 .slidev-layout p.ob-uitslag { font-size: 24px; margin: 14px 0 0; }
 .slidev-layout p.ob-legenda { font-size: var(--t-caption); color: var(--c-moss); margin: 6px 0 0; }
 .ob-groot { font-weight: 900; font-size: 32px; color: var(--c-forest); }

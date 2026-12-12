@@ -97,7 +97,7 @@ const celAan = (i: number) => (stap.value === 2 && i === 0) || (stap.value === 3
 .vn-uit { left: 400px; top: 248px; width: 220px; height: 54px; padding: 6px 14px; font-size: 20px; font-weight: 800; color: var(--c-forest); display: flex; flex-direction: column; }
 .vn-bus { position: absolute; left: 10px; top: 186px; width: 860px; height: 18px; border-radius: 9px; background: var(--c-moss); transition: background-color 300ms ease; display: flex; align-items: center; justify-content: center; }
 .vn-bus b { font-size: 14px; color: var(--c-cream); letter-spacing: 0.1em; }
-.vn-bus.is-aan { background: #d62828; }
+.vn-bus.is-aan { background: #a4262c; }
 .vn-steel { position: absolute; width: 10px; background: var(--c-moss); transition: background-color 300ms ease; }
 .vn-s-proc { left: 205px; top: 150px; height: 36px; }
 .vn-s-mem { left: 670px; top: 150px; height: 36px; }

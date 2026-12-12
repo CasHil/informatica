@@ -102,7 +102,7 @@ const zegStukken = computed(() => zeg.value.split('`').map((t, i) => ({ t, code:
 .rk-rij { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
 .rk-veld { text-align: center; }
 .rk-naam { font-size: 15px; font-weight: 700; color: var(--c-forest); min-height: 1.4em; }
-.rk-naam.is-weg { color: var(--c-moss); opacity: 0.55; }
+.rk-naam.is-weg { color: #625F55; font-style: italic; }
 .rk-waarde {
   font-family: var(--f-mono);
   font-size: 16px;

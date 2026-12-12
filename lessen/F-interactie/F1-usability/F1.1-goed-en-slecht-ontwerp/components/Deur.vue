@@ -85,10 +85,10 @@ function wissel() {
 }
 .dr-vlak { position: absolute; inset: 0; z-index: 1; cursor: pointer; }
 .dr-sticker {
-  position: absolute; z-index: 2; font-size: 18px; font-weight: 700; line-height: 1.1;
-  background: var(--c-cream); color: var(--c-ink); padding: 3px 8px; border-radius: 3px; pointer-events: none;
+  position: absolute; z-index: 0; font-size: 18px; font-weight: 700; line-height: 1.1;
+  background: var(--c-cream); color: var(--c-ink); padding: 3px 8px; border-radius: 3px;
 }
-.dr-sticker.dr-klein { font-size: 18px; font-weight: 300; background: var(--c-sage); color: var(--c-moss); }
+.dr-sticker.dr-klein { font-size: 18px; font-weight: 300; background: var(--c-sage); color: var(--c-ink); }
 .slidev-layout p.dr-tekst { font-size: 30px; font-weight: 700; min-height: 120px; margin: 0 0 14px; }
 .dr-knoppen { display: flex; gap: 12px; margin-bottom: 14px; }
 @media (prefers-reduced-motion: reduce) { .dr-deur { transition: none; } .dr-deur.is-schud { animation: none; } }

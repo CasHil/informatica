@@ -134,9 +134,11 @@ const bw = (n: Knoop) => Math.max(34, n.sym.length * 15 + 18)
   transition: opacity 0.3s ease;
   font-size: 28px;
 }
-.ob-rij.is-zichtbaar { opacity: 0.6; }
-.ob-rij.is-nu { opacity: 1; }
+.ob-rij.is-zichtbaar { opacity: 1; color: #625F55; }
+.ob-rij.is-zichtbaar .ob-pijl { color: #625F55; }
+.ob-rij.is-nu { opacity: 1; color: var(--c-ink); }
 .ob-pijl { color: var(--c-moss); font-weight: 900; }
+.ob-rij.is-nu .ob-pijl { color: var(--c-moss); }
 .ob-tekens { display: flex; gap: 12px; }
 .ob-regel { display: flex; gap: 8px; font-size: 22px; margin-left: 40px; }
 .ob-nt { font-weight: 900; color: var(--c-forest); }

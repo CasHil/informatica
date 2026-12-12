@@ -64,7 +64,7 @@ const kanten = computed(() => [
   transition: background-color 0.25s ease, opacity 0.25s ease;
 }
 .vt-regel.is-aan { background: var(--c-sunflower); border-left-color: var(--c-forest); font-weight: 700; }
-.vt-regel.is-dof { opacity: 0.45; }
+.vt-regel.is-dof, .vt-regel.is-dof * { color: #625f55; }
 .slidev-layout p.vt-zeg {
   grid-column: 1 / -1;
   font-size: 21px;

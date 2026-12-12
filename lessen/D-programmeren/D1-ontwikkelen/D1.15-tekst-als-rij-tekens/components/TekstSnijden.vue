@@ -71,17 +71,17 @@ const binnen = (i: number) => stap.value >= 3 && i >= van.value && i < tot.value
 .ts-vak:first-child { margin-left: 0; }
 .ts-vak b { font-size: 26px; font-family: ui-monospace, Menlo, Consolas, monospace; }
 .ts-vak.is-binnen { background: #f2b705; }
-.ts-vak.is-buiten { opacity: 0.35; }
+.ts-vak.is-buiten { border-style: dashed; border-color: #625f55; color: #625f55; }
 .ts-streepjes { position: absolute; left: 0; right: 0; top: 0; bottom: 0; pointer-events: none; }
 .ts-streep { position: absolute; top: -8px; bottom: -26px; width: 0; border-left: 2px dashed transparent; }
-.ts-nr { position: absolute; bottom: -22px; left: 0; transform: translateX(-50%); font-size: 14px; color: rgb(27 31 28 / 0.65); }
+.ts-nr { position: absolute; bottom: -22px; left: 0; transform: translateX(-50%); font-size: 14px; color: #625f55; }
 .ts-streep.is-start, .ts-streep.is-stop { border-left: 4px solid #d62828; }
 .ts-streep.is-stop { border-left-color: #1e3a2b; }
 .ts-streep.is-start .ts-nr, .ts-streep.is-stop .ts-nr { font-weight: 800; color: #1b1f1c; }
-.ts-label { position: absolute; top: -34px; left: 0; transform: translateX(-50%); font-size: 14px; font-weight: 800; border-radius: 999px; padding: 1px 10px; color: #f5efe0; background: #d62828; }
+.ts-label { position: absolute; top: -34px; left: 0; transform: translateX(-50%); font-size: 14px; font-weight: 800; border-radius: 999px; padding: 1px 10px; color: #f5efe0; background: #a4262c; }
 .ts-label.is-stop { background: #1e3a2b; }
 .ts-uit { display: flex; align-items: center; gap: 14px; }
-.ts-pijl { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 18px; color: rgb(27 31 28 / 0.65); }
+.ts-pijl { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 18px; color: #625f55; }
 .ts-pijl::after { content: ' ="'; }
 .ts-resultaat { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 24px; min-width: 40px; opacity: 0; transition: opacity 300ms ease; }
 .ts-resultaat.is-aan { opacity: 1; }

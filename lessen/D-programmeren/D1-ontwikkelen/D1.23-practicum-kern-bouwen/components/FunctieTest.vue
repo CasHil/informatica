@@ -85,7 +85,7 @@ const zinnen = [
 .ft-regel { display: flex; white-space: pre; border-radius: 4px; transition: background-color 0.3s ease; }
 .ft-regel.is-fout { background: var(--c-sunflower); }
 .ft-regel.is-goed { background: var(--c-sage); }
-.ft-nr { width: 22px; color: var(--c-moss); font-size: 13px; padding-top: 3px; flex: none; }
+.ft-nr { width: 22px; color: var(--c-forest); font-size: 13px; padding-top: 3px; flex: none; }
 .ft-kop { font-size: 15px; font-weight: 700; color: var(--c-moss); margin-bottom: 4px; }
 .slidev-layout .ft-kop code { font-size: 14px; }
 .ft-proef { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }

@@ -129,7 +129,7 @@ function veranderd(id: string, i: number) {
 }
 .dl-regel { display: flex; padding: 0 8px; white-space: pre; }
 .dl-regel.is-nu { background: var(--c-sage); border-left: 5px solid var(--c-forest); padding-left: 3px; }
-.dl-nr { width: 28px; color: var(--c-moss); flex: none; }
+.dl-nr { width: 28px; color: var(--c-forest); flex: none; }
 .dl-kop { font-size: 16px; font-weight: 700; color: var(--c-forest); margin: 0 0 4px; }
 .dl-rijblok { margin-bottom: 6px; }
 .dl-tags { display: flex; gap: 8px; min-height: 26px; margin-bottom: 2px; }

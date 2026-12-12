@@ -67,9 +67,16 @@ const dec = (s: string) => parseInt(s, 2)
   font-size: 24px; font-weight: 700; transition: background-color 0.3s ease;
 }
 .re-bits b.is-aan { background: var(--c-forest); color: var(--c-cream); }
+.re-rij.is-gekozen .re-bits b { background: var(--c-sage); color: var(--c-ink); }
+.re-rij.is-gekozen .re-bits b.is-aan { background: var(--c-forest); color: var(--c-cream); }
+.re-rij.is-gekozen .re-code, .re-rij.is-gekozen .re-dec { color: var(--c-forest); }
+.re-rij.is-gekozen .re-pijl { color: var(--c-forest); }
 .re-dec { font-size: 22px; color: var(--c-moss); width: 36px; font-variant-numeric: tabular-nums; }
-.re-rij { padding: 3px 10px; border-radius: var(--r-sm); opacity: 0.5; transition: opacity 0.3s ease; }
-.re-rij.is-gekozen { opacity: 1; box-shadow: inset 0 0 0 3px var(--c-forest); background: rgba(184, 207, 176, 0.35); }
+.re-rij { padding: 3px 10px; border-radius: var(--r-sm); color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
+.re-rij .re-bits b { background: #EDE5D0; color: #625F55; }
+.re-rij .re-bits b.is-aan { background: #625F55; color: var(--c-cream); }
+.re-rij .re-code, .re-rij .re-dec, .re-rij .re-naam, .re-rij .re-pijl { color: #625F55; }
+.re-rij.is-gekozen { color: var(--c-ink); outline: none; box-shadow: inset 0 0 0 3px var(--c-forest); background: rgba(184, 207, 176, 0.35); }
 .re-code { font-size: 20px; font-weight: 700; color: var(--c-moss); width: 36px; font-family: var(--f-mono); }
 .re-naam { font-size: 24px; font-weight: 700; width: 130px; }
 .re-pijl { font-size: 20px; font-weight: 700; color: var(--c-forest); }

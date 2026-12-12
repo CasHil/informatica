@@ -144,7 +144,7 @@ const vak = 60
   font-variant-numeric: tabular-nums;
   transition: opacity 0.3s ease, background-color 0.3s ease;
 }
-.sv-vak.is-op { opacity: 0.2; }
+.sv-vak.is-op { background: transparent; color: #625F55; text-decoration: line-through; outline: 2px dashed #625F55; outline-offset: -2px; }
 .sv-vak.is-wijs { background: var(--c-forest); color: var(--c-cream); }
 .sv-vak.is-leeg { background: transparent; box-shadow: inset 0 0 0 2px var(--c-sage); }
 .sv-vak.is-nieuw { background: var(--c-sunflower); }
@@ -159,7 +159,7 @@ const vak = 60
   transform: translateX(-30%);
   transition: left 0.4s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease;
 }
-.sv-wijzer.is-uit { opacity: 0.35; }
+.sv-wijzer.is-uit { color: #625F55; text-decoration: line-through; }
 .slidev-layout p.sv-gedachte { font-size: var(--t-body); min-height: 1.4em; margin: 10px 0 0; max-width: 848px; }
 .slidev-layout p.sv-tel { margin-top: 2px; font-size: 24px; color: var(--c-ink); }
 .sv-tel strong { color: var(--c-forest); font-variant-numeric: tabular-nums; }

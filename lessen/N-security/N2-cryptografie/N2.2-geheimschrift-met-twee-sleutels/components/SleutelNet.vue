@@ -76,7 +76,7 @@ const tekst = (x: number) => (x >= 10000 ? x.toLocaleString('nl-NL').replace(/\.
 .sn-slot { font-size: 12px; font-weight: 900; text-anchor: middle; fill: var(--c-ink); }
 .sn-groot { font-size: 28px; font-weight: 900; text-anchor: middle; fill: var(--c-moss); }
 .sn-rij { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 8px 0; border-bottom: 2px solid var(--c-sage); transition: opacity 0.4s ease; }
-.sn-rij.is-uit { opacity: 0.18; }
+.sn-rij.is-uit { opacity: 0; }
 .sn-label { font-size: 22px; }
 .sn-getal { font-size: 40px; font-weight: 900; color: var(--c-forest); }
 .sn-getal.is-veel { color: var(--c-moss); }

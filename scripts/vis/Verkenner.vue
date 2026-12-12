@@ -174,7 +174,9 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
     <div v-if="stappen" class="vk-stappen" role="group" aria-label="Stappen">
       <button type="button" class="vk-knop" :disabled="klik <= 0" @click="stop(); naar(klik - 1)" aria-label="Vorige stap">← Vorige</button>
       <div class="vk-schuif">
-        <input type="range" min="0" :max="stappen" :value="klik" aria-label="Stap" @input="stop(); naar(+($event.target as HTMLInputElement).value)">
+        <div class="vk-reeks">
+          <button v-for="i in stappen" :key="i" type="button" class="vk-blok" :class="{ 'is-gedaan': i <= klik, 'is-nu': i === klik }" :aria-label="`Ga naar stap ${i}`" :aria-current="i === klik ? 'step' : undefined" @click="stop(); naar(i)" />
+        </div>
         <span class="vk-teller" aria-live="polite">{{ klik === 0 ? 'Begin' : `Stap ${klik} van ${stappen}` }}</span>
       </div>
       <button type="button" class="vk-knop vk-vol-knop" :disabled="klik >= stappen" @click="stop(); naar(klik + 1)" aria-label="Volgende stap">Volgende →</button>

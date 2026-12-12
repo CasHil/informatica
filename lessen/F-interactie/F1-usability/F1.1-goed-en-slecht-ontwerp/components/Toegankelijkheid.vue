@@ -125,7 +125,8 @@ const tekst = computed(() => {
       <button v-for="m in MODI" :key="m.id" type="button" :class="{ 'is-aan': modus === m.id }" :aria-pressed="modus === m.id" @click.stop="modus = m.id">{{ m.naam }}</button>
     </div>
 
-    <div class="tg-scherm" :style="{ filter }" :class="{ 'is-goed': ontwerp === 'goed' }">
+    <!-- data-bewust-slecht: het slechte ontwerp en de nagebootste beperkingen zijn met opzet slecht leesbaar; scripts/contrast.js slaat ze over. -->
+    <div class="tg-scherm" :style="{ filter }" :class="{ 'is-goed': ontwerp === 'goed' }" :data-bewust-slecht="ontwerp === 'slecht' || modus !== 'normaal' ? '' : undefined">
       <h4>Jouw treinen vandaag</h4>
       <div class="tg-rij" :class="{ 'is-focus': focusId === 'r1' }">
         <span class="tg-punt" :style="{ background: GROEN }" />

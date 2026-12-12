@@ -51,7 +51,7 @@ const nu = (t: string) => (k.value >= 3 && keten.includes(t) ? 'is-keten' : '')
 .kn-taak { background: var(--c-sage); border-radius: var(--r-sm); padding: 6px 10px; display: grid; gap: 0; }
 .kn-taak b { font-size: 22px; color: var(--c-forest); }
 .slidev-layout .kn-taak code { font-size: 22px; background: transparent; padding: 0; font-weight: 700; }
-.kn-taak i { font-style: normal; font-size: 15px; color: var(--c-moss); min-height: 1.2em; }
+.kn-taak i { font-style: normal; font-size: 15px; color: var(--c-forest); min-height: 1.2em; }
 .kn-lanen { display: grid; gap: 6px; margin-top: 16px; }
 .kn-lane { display: grid; grid-template-columns: 150px repeat(5, 90px) 1fr; gap: 8px; align-items: center; transition: opacity 0.3s ease; }
 .kn-lane.is-uit { opacity: 0; }

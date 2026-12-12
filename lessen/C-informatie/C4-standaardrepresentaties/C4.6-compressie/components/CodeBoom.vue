@@ -105,9 +105,9 @@ const gebruikt = (pad: string) => stand.value.pad !== '' && stand.value.pad.star
 .cb-tekst { font-family: var(--f-sans); font-weight: 700; font-size: 20px; fill: var(--c-ink); }
 .cb-rechts { flex: 1; min-width: 0; }
 .cb-kop { font-size: 18px; color: var(--c-moss); margin: 0 0 4px; }
-.cb-bits { font-family: var(--f-mono); font-size: 36px; font-weight: 700; letter-spacing: 0.12em; margin: 0 0 18px; color: var(--c-sage); }
-.cb-bits .is-gelezen { color: var(--c-forest); }
+.cb-bits { font-family: var(--f-mono); font-size: 36px; font-weight: 700; letter-spacing: 0.12em; margin: 0 0 18px; color: #625F55; }
+.cb-bits .is-gelezen { color: var(--c-forest); text-decoration: underline; }
 .cb-bits .is-nu { background: var(--c-sunflower); color: var(--c-ink); border-radius: 4px; }
 .cb-uit { font-size: 28px; font-weight: 700; margin: 0; display: flex; gap: 12px; flex-wrap: wrap; }
-.cb-uit .is-leeg { color: var(--c-sage); font-weight: 400; }
+.cb-uit .is-leeg { color: #625F55; font-weight: 400; }
 </style>

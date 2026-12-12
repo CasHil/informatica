@@ -78,7 +78,7 @@ const zinnen = [
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 .fl-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
-.fl-nr { width: 2em; text-align: right; padding-right: 0.7em; color: var(--c-moss); opacity: 0.7; flex: none; }
+.fl-nr { width: 2em; text-align: right; padding-right: 0.7em; color: var(--c-forest); flex: none; }
 .fl-scherm {
   font-family: var(--f-mono);
   font-size: 18px;

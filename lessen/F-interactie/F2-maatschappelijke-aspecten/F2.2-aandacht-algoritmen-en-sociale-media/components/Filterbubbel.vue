@@ -19,7 +19,7 @@ const ronde = computed(() => Math.min(RONDES, Math.max(0, $clicks.value ?? 0)))
 
 const ONDERWERPEN = ['Games', 'Muziek', 'Voetbal', 'Koken', 'Nieuws', 'Dieren']
 const KLEUREN = ['#d62828', '#f2b705', '#3f6a4b', '#8a5a2b', '#1e3a2b', '#6a8f6f']
-const TEKSTKLEUR = ['#fff', '#1b1f1c', '#fff', '#fff', '#fff', '#fff']
+const TEKSTKLEUR = ['#fff', '#1b1f1c', '#fff', '#fff', '#fff', '#1b1f1c']
 
 function plaatsen(punten: number[]): number[] {
   const som = punten.reduce((a, b) => a + b, 0)

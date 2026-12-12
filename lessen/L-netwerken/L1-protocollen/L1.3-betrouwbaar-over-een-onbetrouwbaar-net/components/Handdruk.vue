@@ -101,7 +101,7 @@ const bandGegAan = computed(() => stap.value >= 4)
 .hd-svg { width: 100%; height: auto; display: block; }
 .hd-band { fill: rgb(27 31 28 / 0.05); }
 .hd-band.is-hand { fill: rgb(242 183 5 / 0.18); }
-.hd-fase { font-size: 14px; font-weight: 800; fill: rgb(27 31 28 / 0.6); }
+.hd-fase { font-size: 14px; font-weight: 800; fill: #625F55; }
 .hd-naam { font-size: 19px; font-weight: 800; fill: var(--c-ink, #1b1f1c); }
 .hd-lijn { stroke: rgb(27 31 28 / 0.3); stroke-width: 3; stroke-dasharray: 3 6; }
 .hd-pijl { stroke: #1e3a2b; stroke-width: 3; }
@@ -111,8 +111,8 @@ const bandGegAan = computed(() => stap.value >= 4)
 .hd-punt.is-terug { fill: #3f6a4b; }
 .hd-kruis { stroke: #d62828; stroke-width: 4; stroke-linecap: round; }
 .hd-label { font-size: 14.5px; font-weight: 700; fill: var(--c-ink, #1b1f1c); }
-.hd-label.is-weg { fill: #d62828; }
-.hd-label.is-wacht { fill: #a06a00; }
+.hd-label.is-weg { fill: #A4262C; }
+.hd-label.is-wacht { fill: #7a4e00; }
 .hd-wacht { fill: #f2b705; }
 .is-nu .hd-pijl, .is-nu .hd-label { stroke-width: 4.5; }
 .is-nu .hd-label { font-size: 16px; }

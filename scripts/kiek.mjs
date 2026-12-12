@@ -117,6 +117,7 @@ mkdirSync(out, { recursive: true })
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 960, height: 540 } })
 const fouten = []
+const CONTRAST = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'contrast.js'), 'utf8')
 page.on('pageerror', (e) => {
   if (!/Wake Lock/.test(e.message)) fouten.push(`pageerror: ${e.message}`)
 })
@@ -128,6 +129,7 @@ for (const { s, c } of staten) {
     return el ? el.scrollHeight - el.clientHeight : 0
   })
   if (over > 4) fouten.push(`slide ${s} klik ${c}: inhoud loopt ${over}px onder de slide uit`)
+  for (const f of await page.evaluate(CONTRAST)) fouten.push(`slide ${s} klik ${c}: contrast ${f.ratio}:1, nodig ${f.nodig}:1: "${f.tekst}" ${f.fg} op ${f.bg}, ${f.px}px, in ${f.doel}`)
   await page.screenshot({ path: join(out, `${String(s).padStart(2, '0')}-${c}.png`) })
 }
 await browser.close()

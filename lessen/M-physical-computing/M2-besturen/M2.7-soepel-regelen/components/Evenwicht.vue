@@ -51,7 +51,9 @@ const nu = computed(() => (klik.value > 0 ? rijen.value[klik.value - 1] : null))
 .ev-kop, .ev-rij { display: grid; grid-template-columns: 90px 1fr 1fr 190px; column-gap: 18px; align-items: center; }
 .ev-kop { font-size: 17px; color: var(--c-moss); font-weight: 700; }
 .ev-rij { opacity: 0; transition: opacity 0.2s; }
-.ev-rij.is-open { opacity: 0.45; }
+.ev-rij.is-open { opacity: 1; }
+.ev-rij.is-open:not(.is-nu) .ev-t, .ev-rij.is-open:not(.is-nu) .ev-uit { color: #625F55; font-weight: 400; }
+.ev-rij.is-open:not(.is-nu) .ev-balkvak { background: #E4DBC2; box-shadow: inset 0 0 0 2px #625F55; }
 .ev-rij.is-nu { opacity: 1; }
 .ev-t { font-size: 34px; color: var(--c-forest); }
 .ev-balkvak { position: relative; height: 34px; background: #EDE5D0; border-radius: var(--r-sm); display: block; }

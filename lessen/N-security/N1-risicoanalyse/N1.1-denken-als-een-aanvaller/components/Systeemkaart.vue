@@ -49,7 +49,7 @@ const nu = computed(() => (n.value > 0 ? props.punten[n.value - 1] : null))
 
 <template>
   <div class="sk">
-    <svg viewBox="0 0 840 300" class="sk-svg" role="img">
+    <svg viewBox="0 0 840 300" class="sk-svg" role="img" aria-label="Kaart van het systeem met onderdelen en verbindingen">
       <line
         v-for="(l, i) in lijnen"
         :key="'l' + i"

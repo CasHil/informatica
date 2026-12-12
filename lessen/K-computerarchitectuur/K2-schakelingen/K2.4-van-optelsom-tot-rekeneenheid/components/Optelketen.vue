@@ -67,7 +67,7 @@ const regel = computed(() => {
 
 <template>
   <div class="ok">
-    <svg viewBox="0 0 840 318" width="840" height="318" role="img">
+    <svg viewBox="0 0 840 318" width="840" height="318" role="img" aria-label="Optelketen: vier opgetelde bits van rechts naar links, met de overdracht van kolom naar kolom">
       <text x="4" y="24" class="ok-rij">A</text>
       <text x="4" y="68" class="ok-rij">B</text>
       <text v-if="aftrekken" x="4" y="112" class="ok-rij ok-klein" :class="{ 'is-uit': !bInvoer }">B omgedraaid</text>

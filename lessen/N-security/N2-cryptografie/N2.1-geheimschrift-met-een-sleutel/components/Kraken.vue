@@ -151,7 +151,7 @@ const gedachte = computed(() => props.gedachten[Math.min(klik.value, props.gedac
   font-size: 22px;
   line-height: 1.2;
 }
-.kr-l { color: var(--c-moss); opacity: 0.75; }
+.kr-l { color: #625F55; }
 .kr-l.is-bekend { color: var(--c-ink); font-weight: 900; opacity: 1; }
 .slidev-layout p.kr-gedachte {
   font-size: var(--t-caption);

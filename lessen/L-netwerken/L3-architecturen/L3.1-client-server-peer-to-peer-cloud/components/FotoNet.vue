@@ -126,13 +126,13 @@ function kies(m: 'ster' | 'gelijk') {
 .fn-knoppen { display: flex; gap: 10px; margin-bottom: 4px; }
 .fn-knoppen .les-knop { padding: 6px 12px; font-size: 18px; }
 .fn-svg { width: 100%; height: 285px; display: block; }
-.fn-lijn { stroke: var(--c-sage); stroke-width: 2; }
-.fn-lijn.is-dood { stroke-dasharray: 4 6; opacity: 0.5; }
+.fn-lijn { stroke: var(--c-moss); stroke-width: 2; }
+.fn-lijn.is-dood { stroke-dasharray: 4 6; stroke: #625F55; }
 .fn-node { cursor: pointer; transition: transform 0.5s cubic-bezier(0.33, 1, 0.68, 1); }
 .fn-kader { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; }
 .fn-node.is-leeg .fn-kader { fill: var(--c-sunflower); }
 .fn-node.is-uit .fn-kader { fill: var(--c-sage); stroke: var(--c-moss); stroke-dasharray: 6 4; }
-.fn-node.is-uit text { opacity: 0.45; }
+.fn-node.is-uit .fn-naam { text-decoration: line-through; }
 .fn-naam { font-size: 17px; font-weight: 700; fill: var(--c-ink); }
 .fn-fotos { font-size: 22px; font-weight: 900; fill: var(--c-forest); letter-spacing: 0.05em; }
 .fn-kruis { stroke: var(--c-ink); stroke-width: 5; stroke-linecap: round; }

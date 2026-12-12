@@ -251,7 +251,7 @@ const uitvoer = computed(() => {
 }
 .bs-bladregel.is-lees { background: var(--c-sage); }
 .bs-bladregel.is-nieuw { background: var(--c-sunflower); }
-.bs-einde { color: var(--c-moss); font-size: 16px; font-weight: 700; margin-left: 2px; }
+.bs-einde { color: var(--c-forest); font-size: 16px; font-weight: 700; margin-left: 2px; }
 .bs-vakjes { position: relative; display: flex; flex-wrap: wrap; gap: 8px 10px; min-height: 64px; }
 .bs-vak { display: flex; flex-direction: column; opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; }
 .bs-vak.is-aan { opacity: 1; transform: none; }

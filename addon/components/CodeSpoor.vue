@@ -196,13 +196,12 @@ function toon(w: string | number | boolean | null | undefined) {
   text-align: right;
   padding-right: 0.8em;
   color: var(--c-moss);
-  opacity: 0.7;
   flex: none;
   user-select: none;
 }
 .cs-bron b { font-weight: 700; color: var(--c-forest); }
 .cs-tekst { color: var(--c-moss); }
-.cs-commentaar { color: var(--c-moss); opacity: 0.75; }
+.cs-commentaar { color: var(--c-moss); }
 .cs-rechts { display: flex; flex-direction: column; gap: 14px; }
 .cs-kop {
   font-size: 16px;
@@ -265,4 +264,7 @@ function toon(w: string | number | boolean | null | undefined) {
 }
 .cs.is-smal { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
 .cs.is-smal .cs-code { --paneel: calc((100cqw - 32px) * 0.565); }
+
+/* WCAG AA: moss haalt 4,5:1 op de codeachtergrond, niet op sage; op de huidige regel dus forest. */
+.cs-regel.is-nu .cs-nr, .cs-regel.is-nu .cs-tekst, .cs-regel.is-nu .cs-commentaar { color: var(--c-forest); }
 </style>

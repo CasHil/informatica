@@ -46,14 +46,16 @@ const stap = computed(() => $clicks.value ?? 0)
   min-height: 200px;
   border-radius: var(--r-sm);
   padding: 14px 14px 12px;
-  background: var(--c-sage);
   display: flex;
   flex-direction: column;
   gap: 12px;
-  opacity: 0.18;
-  transition: opacity 0.35s ease, background-color 0.35s ease;
+  background: #EDE5D0;
+  outline: 2px dashed #625F55;
+  outline-offset: -2px;
+  transition: background-color 0.35s ease;
 }
-.kl-vak.is-open { opacity: 1; }
+.kl-vak:not(.is-open) .kl-naam, .kl-vak:not(.is-open) .kl-tekst { color: #625F55; }
+.kl-vak.is-open { background: var(--c-sage); outline: none; }
 .kl-vak.is-nu { background: var(--c-sunflower); }
 .kl-naam { font-size: 25px; color: var(--c-forest); }
 .kl-tekst { font-size: 22px; line-height: 1.25; color: var(--c-ink); }

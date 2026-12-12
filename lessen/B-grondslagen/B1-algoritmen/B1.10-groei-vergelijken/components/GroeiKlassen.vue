@@ -116,7 +116,8 @@ const tekst = computed(() => {
 .gk-as .gk-n { font-weight: 800; font-size: 14px; }
 .gk-legenda { display: grid; gap: 6px; font-size: 18px; font-weight: 700; }
 .gk-item { display: flex; align-items: center; gap: 8px; transition: opacity 300ms ease; }
-.gk-item.is-uit { opacity: 0.25; }
+.gk-item.is-uit { color: #625F55; text-decoration: line-through; }
+.gk-item.is-uit i { opacity: 0.35; }
 .gk-legenda i { width: 22px; height: 6px; border-radius: 3px; display: inline-block; }
 .gk-tabel { border-collapse: collapse; margin: 6px 0 0; font-size: 16px; font-variant-numeric: tabular-nums; }
 .gk-tabel th, .gk-tabel td { padding: 3px 14px; text-align: right; border-bottom: 1px solid rgb(27 31 28 / 0.12); }

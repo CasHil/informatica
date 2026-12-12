@@ -83,5 +83,5 @@ const tabel = Array.from({ length: 8 }, (_, i) => {
 .mh-tabel th, .mh-tabel td { padding: 3px 18px 3px 0 !important; }
 .mh-tabel tr { transition: opacity 0.3s ease, background-color 0.3s ease; }
 .mh-tabel tr.is-nu { background: var(--c-sunflower); }
-.mh-tabel tr.is-weg { opacity: 0.15; }
+.mh-tabel tr.is-weg { color: #625F55; text-decoration: line-through; }
 </style>

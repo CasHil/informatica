@@ -170,5 +170,5 @@ const gebied = computed(() => {
 .nk-hoek { fill: var(--c-cream); stroke: var(--c-ink); stroke-width: 2.5; }
 .nk-hoek.is-een { fill: var(--c-sunflower); }
 .nk-hoektekst { font-size: 15px; font-weight: 900; fill: var(--c-ink); font-family: var(--f-sans); }
-.nk-as { font-size: 15px; fill: var(--c-moss); font-family: var(--f-sans); }
+.nk-as { font-size: 15px; fill: var(--c-forest); font-family: var(--f-sans); }
 </style>

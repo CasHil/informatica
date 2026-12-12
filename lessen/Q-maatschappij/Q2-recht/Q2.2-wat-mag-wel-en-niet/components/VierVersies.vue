@@ -44,7 +44,7 @@ const klik = computed(() => $clicks.value ?? 0)
 }
 .vv-kaart.is-zichtbaar { opacity: 1; transform: none; }
 .vv-kaart.is-nieuw { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
-.vv-nr { font-size: 15px; font-weight: 700; color: var(--c-moss); text-transform: uppercase; letter-spacing: 0.04em; }
+.vv-nr { font-size: 15px; font-weight: 700; color: var(--c-forest); text-transform: uppercase; letter-spacing: 0.04em; }
 .vv-tekst { font-size: 20px; font-weight: 700; line-height: 1.2; }
 .vv-rij, .vv-gevolg { opacity: 0; transition: opacity 0.35s ease; }
 .vv-rij.is-zichtbaar, .vv-gevolg.is-zichtbaar { opacity: 1; }

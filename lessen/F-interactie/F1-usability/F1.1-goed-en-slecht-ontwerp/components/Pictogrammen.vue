@@ -66,8 +66,8 @@ function opnieuw() {
       <div class="pg-balk">
         <span class="pg-titel">Boodschappen</span>
         <div class="pg-knoppen">
-          <button v-for="k in knoppen" :key="k.id" class="pg-knop" :class="{ 'met-naam': namen }" @click.stop="tik(k)">
-            <svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <button v-for="k in knoppen" :key="k.id" class="pg-knop" :class="{ 'met-naam': namen }" :aria-label="k.naam" @click.stop="tik(k)">
+            <svg aria-hidden="true" viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
               <g v-if="k.id === 'delen'"><circle cx="11" cy="20" r="4" /><circle cx="29" cy="10" r="4" /><circle cx="29" cy="30" r="4" /><path d="M14.5 18l11-6M14.5 22l11 6" /></g>
               <g v-else-if="k.id === 'prullenbak'"><path d="M8 11h24M15 11V7h10v4M11 11l2 22h14l2-22M17 17v10M23 17v10" /></g>
               <g v-else-if="k.id === 'kruisA'"><rect x="6" y="6" width="28" height="28" rx="4" /><path d="M14 14l12 12M26 14L14 26" /></g>
