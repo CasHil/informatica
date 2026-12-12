@@ -120,9 +120,11 @@ export function gebruik(les, addonNamen) {
       const elders = geimporteerd.get(naam)
       if (!bijLes && !elders && !addonNamen.has(naam)) continue
       const attrs = leesAttributen(m[2])
+      const omhulsel = tekst.slice(0, m.index).match(/<div class="([^"]+)">\s*$/)
       uit.push({
         component: naam,
         bron: bijLes ? join(les.map, 'components', `${naam}.vue`) : elders ?? null,
+        klasse: omhulsel?.[1] ?? '',
         dia: dia.nummer,
         kop,
         klikken: dia.frontmatter.clicks ? Number(dia.frontmatter.clicks) : null,
@@ -156,7 +158,7 @@ export function visVan(les, addonMap) {
     const attrs = { ...(g?.zelfstandig ? g.attrs : {}) }
     for (const [k, w] of Object.entries(v.props ?? {})) attrs[k] = { expr: JSON.stringify(w) }
     const stappen = v.stappen ?? g?.klikken ?? 0
-    return { ...v, code: les.code, bron, attrs, stappen, script: g?.script ?? '', map: les.map, id: `${les.code}/${v.slug}` }
+    return { ...v, code: les.code, bron, attrs, stappen, script: g?.script ?? '', klasse: g?.klasse ?? '', map: les.map, id: `${les.code}/${v.slug}` }
   })
   return { gebruik: alle, paginas }
 }

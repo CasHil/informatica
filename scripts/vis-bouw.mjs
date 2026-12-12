@@ -1,6 +1,6 @@
 // Build the JavaScript for the /vis/ pages: one shared explorer (scripts/vis/) plus one small
 // chunk per visualisation, loaded on demand. Called by scripts/site.mjs.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -18,7 +18,9 @@ export async function bouwVis(paginas, uit, werk = join(root, 'dist', 'vis-bron'
   paginas.forEach((p, i) => {
     // A slide's <script setup> becomes module code; its relative imports point at the lesson.
     const script = (p.script ?? '').replace(/(from\s+|import\s+)(['"])(\.{1,2}\/[^'"]+)\2/g, (_, a, q, pad) => `${a}${q}${join(p.map, pad)}${q}`)
-    writeFileSync(join(werk, 'w', `v${i}.ts`), `// @ts-nocheck\nimport Comp from ${JSON.stringify(p.bron)}\n${script}\nexport default Comp\nexport const attrs = ${attrCode(p.attrs)}\n`)
+    // The lesson's own style.css (if any) and the class of the <div> the slide wraps the component in.
+    const stijl = existsSync(join(p.map, 'style.css')) ? `import ${JSON.stringify(join(p.map, 'style.css'))}\n` : ''
+    writeFileSync(join(werk, 'w', `v${i}.ts`), `// @ts-nocheck\n${stijl}import Comp from ${JSON.stringify(p.bron)}\n${script}\nexport default Comp\nexport const attrs = ${attrCode(p.attrs)}\nexport const klasse = ${JSON.stringify(p.klasse ?? '')}\n`)
     regels.push(`  ${JSON.stringify(p.id)}: () => import('./w/v${i}.ts'),`)
   })
   writeFileSync(join(werk, 'register.ts'), `export default {\n${regels.join('\n')}\n}\n`)

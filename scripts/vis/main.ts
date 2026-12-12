@@ -17,7 +17,7 @@ const data = JSON.parse(document.getElementById('vis-data')?.textContent ?? '{}'
 const laad = register[data.id]
 if (plek && laad) {
   laad().then((mod: any) => {
-    createApp(Verkenner, { comp: mod.default, attrs: mod.attrs, data }).mount(plek)
+    createApp(Verkenner, { comp: mod.default, attrs: mod.attrs, klasse: mod.klasse, data }).mount(plek)
   }).catch((e: unknown) => {
     plek.innerHTML = '<p class="vk-fout">Deze visualisatie kon niet laden. Probeer de pagina opnieuw te openen.</p>'
     console.error(e)

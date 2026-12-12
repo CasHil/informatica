@@ -11,6 +11,8 @@ interface Instelling { label?: string; uitleg?: string; min?: number; max?: numb
 const props = defineProps<{
   comp: Component
   attrs?: (clicks: number) => Record<string, unknown>
+  /** Class of the <div> the slide wraps the component in (lesson styles hang on it). */
+  klasse?: string
   data: { id: string; stappen?: number; stappenMax?: number; instellingen?: Record<string, Instelling> }
 }>()
 
@@ -132,7 +134,8 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
     <div ref="podium" class="vk-podium" :class="{ 'vk-schuift': smal }">
       <div class="vk-maat" :style="{ width: `${BREED * schaal}px`, height: `${hoogte * schaal}px` }">
         <div ref="dia" class="vk-dia slidev-layout" :style="{ transform: `scale(${schaal})` }">
-          <component :is="comp" v-bind="compProps" :key="sleutel" />
+          <div v-if="klasse" :class="klasse"><component :is="comp" v-bind="compProps" :key="sleutel" /></div>
+          <component :is="comp" v-else v-bind="compProps" :key="sleutel" />
         </div>
       </div>
     </div>
