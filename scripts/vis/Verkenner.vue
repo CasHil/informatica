@@ -5,7 +5,7 @@
  * clicks), a caption per step, a speed control, and the settings a student may change
  * ("Probeer zelf").
  */
-import { computed, nextTick, onBeforeUnmount, onMounted, provide, reactive, ref, watch, type Component } from 'vue'
+import { computed, defineComponent, nextTick, onBeforeUnmount, onMounted, provide, reactive, ref, watch, type Component } from 'vue'
 import { KLIK } from './slidev-client'
 
 interface Instelling { label?: string; uitleg?: string; min?: number; max?: number; stap?: number; opties?: (string | number)[] }
@@ -20,6 +20,11 @@ const props = defineProps<{
 const BREED = 960
 const klik = ref(0)
 provide(KLIK, klik)
+// Gives a copy of the component its own step counter (the hidden measuring stage below).
+const KlikBron = defineComponent({
+  props: { klik: { type: Number, required: true } },
+  setup(p, { slots }) { provide(KLIK, computed(() => p.klik)); return () => slots.default?.() },
+})
 
 // ---------- speed ----------
 // One factor for everything that moves: CSS transitions and animations on the stage (through the
@@ -28,6 +33,7 @@ const SNELHEDEN = [0.25, 0.5, 1, 2]
 const snelheid = ref(1)
 provide(Symbol.for('vis-snelheid'), snelheid)
 const tekstSnelheid = (s: number) => (s === 0.25 ? '¼×' : s === 0.5 ? '½×' : `${s}×`)
+const snelheidKeuze = computed({ get: () => String(snelheid.value), set: (v: string) => { snelheid.value = Number(v) } })
 function zetTempo(el: Element | null | undefined) {
   for (const a of (el as any)?.getAnimations?.({ subtree: true }) ?? []) a.playbackRate = snelheid.value
 }
@@ -89,8 +95,6 @@ function terug() {
   klik.value = 0
 }
 const compProps = computed(() => ({ ...basis(klik.value), ...eigen }))
-// What happens at this step, in words (only for the example; your own settings may differ).
-const onderschrift = computed(() => (veranderd.value ? '' : props.data.onderschriften?.[klik.value] ?? ''))
 
 // ---------- steps ----------
 const stappen = computed(() => (veranderd.value ? (props.data.stappenMax ?? props.data.stappen ?? 0) : (props.data.stappen ?? 0)))
@@ -108,6 +112,9 @@ watch(snelheid, () => {
   if (speelt.value) { clearInterval(timer); speelt.value = false; speel() }
 })
 function stop() { speelt.value = false; clearInterval(timer) }
+// The main button: Start at the beginning, Volgende in between, Opnieuw at the end.
+const aanEind = computed(() => klik.value >= stappen.value)
+function verder() { stop(); naar(aanEind.value ? 0 : klik.value + 1) }
 function toets(e: KeyboardEvent) {
   const doel = e.target as HTMLElement
   if (!stappen.value || doel.closest('input, textarea, select, [contenteditable]') || e.altKey || e.ctrlKey || e.metaKey) return
@@ -164,9 +171,50 @@ async function meet(stil = false) {
     schaal.value = A / ondergrens
     if (stil) { await nextTick(); requestAnimationFrame(() => { meten.value = false }) }
   }
-  hoogte.value = dia.value?.offsetHeight ?? hoogte.value
+  zetHoogte()
   if (dia.value) bereikbaar(dia.value)
+  if (breed.value !== gemetenBreed || sleutel.value !== gemetenSleutel) meetStappen()
 }
+// ---------- a stage that doesn't jump ----------
+// The stage is as tall as its tallest step, so the controls under it stay where they are while
+// you click through (a moving button is a missed click). A hidden copy of the component, at the
+// same width and without transitions, is stepped through once to find that height; it is redone
+// when the width or the settings change. `piek` keeps the tallest height seen live as a fallback.
+const meetKlik = ref(0)
+const meetAan = ref(false)
+const meetDia = ref<HTMLElement>()
+const maxHoogte = ref(0)
+let piek = 0
+let gemetenBreed = -1
+let gemetenSleutel = -1
+let meetRonde = 0
+function zetHoogte() {
+  const h = dia.value?.offsetHeight ?? 0
+  piek = Math.max(piek, h)
+  hoogte.value = Math.max(h, maxHoogte.value, piek) || hoogte.value
+}
+const beeld = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
+async function meetStappen() {
+  const ronde = ++meetRonde
+  gemetenBreed = breed.value; gemetenSleutel = sleutel.value
+  piek = 0; maxHoogte.value = 0
+  if (!stappen.value) { zetHoogte(); return }
+  meetKlik.value = 0
+  meetAan.value = true
+  await nextTick(); await beeld()
+  let max = 0
+  for (let k = 0; k <= stappen.value; k++) {
+    if (ronde !== meetRonde) return
+    meetKlik.value = k
+    await nextTick(); await beeld()
+    max = Math.max(max, meetDia.value?.offsetHeight ?? 0)
+  }
+  if (ronde !== meetRonde) return
+  meetAan.value = false
+  maxHoogte.value = max
+  zetHoogte()
+}
+const meetProps = computed(() => ({ ...basis(meetKlik.value), ...eigen }))
 // A panel that scrolls sideways (code, a wide table on a phone) must be reachable by keyboard too
 // (WCAG 2.1.1): give it a tab stop when it really overflows and has nothing focusable inside.
 function bereikbaar(root: HTMLElement) {
@@ -224,7 +272,7 @@ onMounted(() => {
   ro = new ResizeObserver((items) => {
     for (const i of items) {
       if (i.target === podium.value) plan()
-      else { hoogte.value = dia.value?.offsetHeight ?? hoogte.value; if (smal.value) naRust() }
+      else { zetHoogte(); if (smal.value) naRust() }
     }
   })
   if (podium.value) ro.observe(podium.value)
@@ -241,37 +289,70 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
 </script>
 
 <template>
-  <div class="vk" :class="{ 'vk-vol': vol }">
-    <div ref="podium" class="vk-podium">
-      <div class="vk-maat" :style="{ width: `${breed * schaal}px`, height: `${hoogte * schaal}px` }">
-        <div ref="dia" class="vk-dia slidev-layout" :class="{ 'is-smal': smal, 'vk-meten': meten }" :style="{ width: `${breed}px`, transform: `scale(${schaal})` }" :data-schaal="schaal.toFixed(3)" :data-breed="breed" @transitionrun.capture="opAnimatie" @animationstart.capture="opAnimatie">
-          <div v-if="klasse" :class="klasse"><component :is="comp" v-bind="compProps" :key="sleutel" /></div>
-          <component :is="comp" v-else v-bind="compProps" :key="sleutel" />
+  <div class="vk" :class="{ 'vk-vol': vol, 'vk-met-stappen': stappen > 0 }">
+    <div class="vk-speler">
+      <div ref="podium" class="vk-podium">
+        <div class="vk-maat" :style="{ width: `${breed * schaal}px`, height: `${hoogte * schaal}px` }">
+          <div ref="dia" class="vk-dia slidev-layout" :class="{ 'is-smal': smal, 'vk-meten': meten }" :style="{ width: `${breed}px`, transform: `scale(${schaal})` }" :data-schaal="schaal.toFixed(3)" :data-breed="breed" @transitionrun.capture="opAnimatie" @animationstart.capture="opAnimatie">
+            <div v-if="klasse" :class="klasse"><component :is="comp" v-bind="compProps" :key="sleutel" /></div>
+            <component :is="comp" v-else v-bind="compProps" :key="sleutel" />
+          </div>
+        </div>
+        <!-- hidden copy that measures the tallest step (see meetStappen) -->
+        <div v-if="meetAan" class="vk-meetplek" aria-hidden="true" inert>
+          <div ref="meetDia" class="vk-dia slidev-layout vk-meten" :class="{ 'is-smal': smal }" :style="{ width: `${breed}px` }">
+            <KlikBron :klik="meetKlik">
+              <div v-if="klasse" :class="klasse"><component :is="comp" v-bind="meetProps" /></div>
+              <component :is="comp" v-else v-bind="meetProps" />
+            </KlikBron>
+          </div>
         </div>
       </div>
-    </div>
-    <p v-if="onderschrift" class="vk-onderschrift" aria-live="polite" v-html="onderschrift" />
-    <div class="vk-balk">
-      <div class="vk-tempo" role="group" aria-label="Snelheid van de animatie">
-        <span>Snelheid</span>
-        <button v-for="s in SNELHEDEN" :key="s" type="button" :aria-pressed="snelheid === s" :class="{ 'is-aan': snelheid === s }" @click="snelheid = s">{{ tekstSnelheid(s) }}</button>
-      </div>
-      <button type="button" class="vk-scherm" :aria-pressed="vol" @click="volledig">{{ vol ? 'Sluit volledig scherm' : 'Volledig scherm' }}</button>
-    </div>
 
-    <div v-if="stappen" class="vk-stappen" role="group" aria-label="Stappen">
-      <button type="button" class="vk-knop vk-vorige" :disabled="klik <= 0" @click="stop(); naar(klik - 1)" aria-label="Vorige stap">← Vorige</button>
-      <div class="vk-schuif">
-        <div class="vk-reeks">
-          <button v-for="i in stappen" :key="i" type="button" class="vk-blok" :class="{ 'is-gedaan': i <= klik, 'is-nu': i === klik }" :aria-label="`Ga naar stap ${i}`" :aria-current="i === klik ? 'step' : undefined" @click="stop(); naar(i)" />
-        </div>
-        <span class="vk-teller" aria-live="polite">{{ klik === 0 ? 'Begin' : `Stap ${klik} van ${stappen}` }}</span>
+      <!-- All captions in one grid cell: the box is as tall as the longest, so nothing below it moves. -->
+      <div v-if="data.onderschriften?.length && !veranderd" class="vk-onderschrift">
+        <p v-for="(t, k) in data.onderschriften" :key="k" :class="{ 'is-nu': k === klik }" aria-hidden="true" v-html="t" />
+        <p class="vk-sr" aria-live="polite" v-html="data.onderschriften[klik] ?? ''" />
       </div>
-      <button type="button" class="vk-knop vk-vol-knop vk-volgende" :disabled="klik >= stappen" @click="stop(); naar(klik + 1)" aria-label="Volgende stap">Volgende →</button>
-      <button type="button" class="vk-knop vk-licht vk-speel" @click="speel">{{ speelt ? 'Pauze' : 'Speel af' }}</button>
-      <button type="button" class="vk-knop vk-licht vk-opnieuw" :disabled="klik === 0" @click="stop(); naar(0)">Opnieuw</button>
+
+      <div class="vk-bediening">
+        <div v-if="stappen" class="vk-stappen" role="group" aria-label="Stappen">
+          <button type="button" class="vk-knop vk-vorige" :disabled="klik <= 0" title="Vorige stap (←)" aria-label="Vorige stap" @click="stop(); naar(klik - 1)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          </button>
+          <div class="vk-schuif">
+            <div class="vk-reeks">
+              <button v-for="i in stappen" :key="i" type="button" class="vk-blok" :class="{ 'is-gedaan': i <= klik, 'is-nu': i === klik }" :aria-label="`Ga naar stap ${i}`" :aria-current="i === klik ? 'step' : undefined" @click="stop(); naar(i)" />
+            </div>
+            <span class="vk-teller" aria-live="polite">{{ klik === 0 ? 'Begin' : `Stap ${klik} van ${stappen}` }}</span>
+          </div>
+          <button type="button" class="vk-knop vk-hoofd vk-volgende" :class="{ 'is-eind': aanEind }" :title="aanEind ? 'Terug naar het begin' : 'Volgende stap (→)'" @click="verder">
+            <template v-if="aanEind">Opnieuw <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" /></svg></template>
+            <template v-else>{{ klik === 0 ? 'Start' : 'Volgende' }} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></template>
+          </button>
+        </div>
+        <div class="vk-gereedschap">
+          <button v-if="stappen" type="button" class="vk-klein vk-speel" :aria-pressed="speelt" @click="speel">
+            <svg v-if="speelt" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" /></svg>
+            <svg v-else viewBox="0 0 24 24" aria-hidden="true"><path class="vul" d="M7 4.5v15l12-7.5z" /></svg>
+            {{ speelt ? 'Pauze' : 'Speel af' }}
+          </button>
+          <button v-if="stappen" type="button" class="vk-klein vk-opnieuw" :disabled="klik === 0" title="Opnieuw" aria-label="Opnieuw" @click="stop(); naar(0)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" /></svg>
+          </button>
+          <label class="vk-tempo">
+            <span>Tempo</span>
+            <select v-model="snelheidKeuze" aria-label="Tempo van de animatie">
+              <option v-for="s in SNELHEDEN" :key="s" :value="String(s)">{{ tekstSnelheid(s) }}</option>
+            </select>
+          </label>
+          <button type="button" class="vk-klein vk-scherm" :aria-pressed="vol" :title="vol ? 'Sluit volledig scherm (Esc)' : 'Volledig scherm'" :aria-label="vol ? 'Sluit volledig scherm' : 'Volledig scherm'" @click="volledig">
+            <svg v-if="vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" /></svg>
+            <svg v-else viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg>
+          </button>
+        </div>
+      </div>
     </div>
-    <p v-if="stappen" class="vk-hint">Tip: met de pijltjestoetsen ga je ook een stap verder of terug.</p>
 
     <section v-if="velden.length" class="vk-zelf" aria-labelledby="vk-zelf-kop">
       <h2 id="vk-zelf-kop">Probeer zelf</h2>
@@ -290,6 +371,5 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
       </form>
       <button v-if="veranderd" type="button" class="vk-knop vk-licht" @click="terug">Terug naar het voorbeeld</button>
     </section>
-
   </div>
 </template>

@@ -44,6 +44,9 @@ let HOOG = 400
 const doek = ref<HTMLDivElement>()
 const labels = ref(HOEKEN.map(() => ({ x: 0, y: 0, z: 0 })))
 const assen = ref([{ x: 0, y: 0 }, { x: 0, y: 0 }, { x: 0, y: 0 }])
+// label widths in px (15px bold): measured once after mounting, estimated until then
+const labelBreed = HOEKEN.map((h) => h.naam.length * 9 + 12)
+const labelEls = ref<HTMLElement[]>([])
 
 let renderer: THREE.WebGLRenderer | undefined
 let controls: OrbitControls | undefined
@@ -84,7 +87,7 @@ onMounted(() => {
   const ro = new ResizeObserver(pasaan)
   ro.observe(el)
   opruimen.push(() => ro.disconnect())
-  camera.position.set(7.4, 3.6, 4.6)
+  camera.position.set(8.1, 3.9, 5.0)
   controls = new OrbitControls(camera, renderer.domElement)
   controls.enableDamping = !stil
   controls.enablePan = false
@@ -160,13 +163,40 @@ onMounted(() => {
     a.setXYZ(4, nu.x, nu.y, nu.z); a.setXYZ(5, -h, -h, nu.z)
     a.needsUpdate = true
     hulp.computeLineDistances()
-    HOEKEN.forEach((hk, i) => {
-      plek(...hk.rgb, v).project(camera)
-      labels.value[i] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG, z: v.z }
+    // Labels: each corner name sits just outside the cube (pushed away from the cube's centre on
+    // screen), then overlapping names and axis letters are nudged apart and kept inside the canvas.
+    const scherm = (p: THREE.Vector3) => { v.copy(p).project(camera); return { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG, z: v.z } }
+    const midden = scherm(new THREE.Vector3(0, 0, 0))
+    const as = asEind.map(scherm)
+    const vakken = HOEKEN.map((hk, i) => {
+      const p = scherm(plek(...hk.rgb, new THREE.Vector3()))
+      const dx = p.x - midden.x, dy = p.y - midden.y, d = Math.hypot(dx, dy) || 1
+      const b = labelBreed[i], hgt = 22
+      // centre of the label, 16px beyond the dot along the line from the centre
+      return { x: p.x + (dx / d) * (16 + b / 2 * Math.abs(dx / d)), y: p.y + (dy / d) * (16 + hgt / 2 * Math.abs(dy / d)), b, h: hgt, z: p.z }
     })
-    asEind.forEach((p, i) => { v.copy(p).project(camera); assen.value[i] = { x: (v.x * 0.5 + 0.5) * BREED, y: (-v.y * 0.5 + 0.5) * HOOG } })
+    const vast = as.map((a) => ({ x: a.x, y: a.y, b: 22, h: 26 }))
+    for (let ronde = 0; ronde < 6; ronde++) {
+      for (let i = 0; i < vakken.length; i++) {
+        const a = vakken[i]
+        for (const o of [...vakken.slice(i + 1), ...vast]) {
+          const ox = (a.b + o.b) / 2 + 4 - Math.abs(a.x - o.x)
+          const oy = (a.h + o.h) / 2 + 2 - Math.abs(a.y - o.y)
+          if (ox <= 0 || oy <= 0) continue
+          // push apart along the axis that needs the smaller move
+          const isVast = !vakken.includes(o as any)
+          if (oy < ox) { const s = (a.y < o.y ? -1 : 1) * oy; a.y += isVast ? s : s / 2; if (!isVast) (o as any).y -= s / 2 }
+          else { const s = (a.x < o.x ? -1 : 1) * ox; a.x += isVast ? s : s / 2; if (!isVast) (o as any).x -= s / 2 }
+        }
+        a.x = Math.min(BREED - a.b / 2 - 4, Math.max(a.b / 2 + 4, a.x))
+        a.y = Math.min(HOOG - a.h / 2 - 4, Math.max(a.h / 2 + 4, a.y))
+      }
+    }
+    labels.value = vakken.map((a) => ({ x: a.x, y: a.y, z: a.z }))
+    assen.value = as.map((a) => ({ x: Math.min(BREED - 14, Math.max(14, a.x)), y: Math.min(HOOG - 14, Math.max(14, a.y)) }))
     renderer!.render(scene, camera)
   }
+  requestAnimationFrame(() => labelEls.value.forEach((l, i) => { if (l?.offsetWidth) labelBreed[i] = l.offsetWidth }))
   loop()
   io = new IntersectionObserver(([e]) => { zichtbaar = e.isIntersecting })
   io.observe(el)
@@ -194,10 +224,10 @@ onBeforeUnmount(() => {
 <template>
   <div class="kk">
     <div ref="doek" class="kk-doek">
-      <span v-for="(h, i) in HOEKEN" :key="h.naam" class="kk-hoek" :style="{ left: `${labels[i].x}px`, top: `${labels[i].y}px` }">{{ h.naam }}</span>
+      <span v-for="(h, i) in HOEKEN" :key="h.naam" ref="labelEls" class="kk-hoek" :class="{ 'is-nu': h.naam === naam }" :style="{ left: `${labels[i].x}px`, top: `${labels[i].y}px`, zIndex: labels[i].z < 0.5 ? 2 : 1 }">{{ h.naam }}</span>
       <span v-for="(a, i) in assen" :key="i" class="kk-as" :class="['is-r', 'is-g', 'is-b'][i]" :style="{ left: `${a.x}px`, top: `${a.y}px` }">{{ ['R', 'G', 'B'][i] }}</span>
-      <p class="kk-hulp">Sleep om de kubus te draaien.</p>
     </div>
+    <p class="kk-hulp">Sleep om de kubus te draaien.</p>
     <div class="kk-paneel">
       <div class="kk-vlak" :style="{ background: css, color: licht ? '#1B1F1C' : '#F5EFE0' }">
         <b>{{ hex }}</b>
@@ -215,15 +245,17 @@ onBeforeUnmount(() => {
 </template>
 
 <style>
-.kk { display: grid; grid-template-columns: 520px 1fr; gap: 28px; width: 880px; margin-top: 4px; align-items: start; }
+.kk { display: grid; grid-template-columns: 520px 1fr; grid-template-rows: auto auto; column-gap: 28px; row-gap: 6px; width: 880px; margin-top: 4px; align-items: start; }
 .kk-doek { position: relative; width: 520px; height: 400px; border-radius: var(--r-sm); overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #fffdf6 0%, var(--c-cream) 70%, #ebe3cf 100%); }
 .kk-doek canvas { display: block; cursor: grab; touch-action: none; }
 .kk-doek canvas:active { cursor: grabbing; }
 .kk-doek[data-geen-webgl]::after { content: 'Je browser kan dit 3D-beeld niet tonen.'; position: absolute; inset: 0; display: grid; place-items: center; font-size: 20px; color: var(--c-moss); }
-.kk-hoek { position: absolute; transform: translate(-50%, -150%); font-size: 15px; font-weight: 700; color: var(--c-ink); background: rgb(245 239 224 / 0.85); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
+.kk-hoek { position: absolute; transform: translate(-50%, -50%); line-height: 22px; transition: background-color 0.2s ease, color 0.2s ease; font-size: 15px; font-weight: 700; color: var(--c-ink); background: rgb(245 239 224 / 0.85); padding: 0 6px; border-radius: 6px; pointer-events: none; white-space: nowrap; }
 .kk-as { position: absolute; transform: translate(-50%, -50%); font-size: 20px; font-weight: 900; pointer-events: none; }
 .kk-as.is-r { color: #d62828; } .kk-as.is-g { color: #1f9d3a; } .kk-as.is-b { color: #2350d8; }
-.kk-hulp { position: absolute; left: 12px; bottom: 6px; margin: 0; font-size: 14px; color: var(--c-moss); pointer-events: none; }
+.kk-hoek.is-nu { background: var(--c-ink); color: #f5efe0; }
+.slidev-layout p.kk-hulp { grid-column: 1; grid-row: 2; margin: 0; font-size: 15px; color: var(--c-moss); }
+.kk-paneel { grid-column: 2; grid-row: 1 / span 2; }
 .kk-paneel { display: flex; flex-direction: column; gap: 12px; }
 .kk-vlak { height: 110px; border-radius: var(--r-sm); display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: inset 0 0 0 2px rgb(27 31 28 / 0.25); transition: background-color 0.2s ease; }
 .kk-vlak b { font-family: var(--f-mono); font-size: 28px; font-weight: 700; }
@@ -239,7 +271,8 @@ onBeforeUnmount(() => {
   .kk { grid-template-columns: minmax(0, 1fr); width: 100%; gap: 14px; }
   .kk-doek { width: 100%; height: auto; aspect-ratio: 520 / 400; }
   .kk-hoek { font-size: 16px; }
-  .kk-hulp { font-size: 16px; top: 6px; bottom: auto; }
+  .slidev-layout p.kk-hulp { font-size: 16px; grid-row: auto; }
+  .kk-paneel { grid-column: 1; grid-row: auto; }
   .kk-schuif input { height: 34px; }
 }
 </style>

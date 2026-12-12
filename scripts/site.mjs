@@ -666,7 +666,7 @@ async function visPaginas() {
 <h1>${esc(v.titel)}</h1>
 ${v.intro ? `<div class="lead">${blok(v.intro, v)}</div>` : ''}
 </section>
-${begrippen ? `<section class="vis-begrippen" aria-labelledby="begrippen-kop"><h2 id="begrippen-kop">Wat je moet weten</h2><dl>${begrippen}</dl></section>` : ''}
+${begrippen ? `<details class="vis-begrippen"><summary><span class="titel">Wat je moet weten</span><span class="termen">${(v.begrippen ?? []).map((b) => `<span>${regel(b.term, v)}</span>`).join('')}</span></summary><dl>${begrippen}</dl></details>` : ''}
 <div id="verkenner" class="verkenner"><noscript><p class="melding">Voor deze visualisatie heb je JavaScript nodig.</p></noscript></div>
 <script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
 ${opdrachten ? `<section class="blok vis-opdrachten"><h2>Probeer dit</h2><ol>${opdrachten}</ol></section>` : ''}

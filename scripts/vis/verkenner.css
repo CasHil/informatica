@@ -1,52 +1,76 @@
 /* The explorer on /vis/ pages. The page around it uses site.css (cashil.dev style); the stage
-   inside uses the deck theme, with the free Nunito instead of Museo Sans Rounded. */
-:root { --f-sans: 'Nunito', system-ui, sans-serif; }
+   inside uses the deck theme, with the free Nunito instead of Museo Sans Rounded.
+   Layout: one card (the "player") holds the stage, the caption and the controls, so what belongs
+   together sits together. Nothing in it changes height between steps (see Verkenner.vue). */
+:root { --f-sans: 'Nunito', system-ui, sans-serif; --vk-ease: cubic-bezier(0.32, 0.72, 0, 1); }
 
 .vk { position: relative; touch-action: manipulation; }
-.vk-podium { position: relative; width: 100%; overflow: hidden; overscroll-behavior-x: contain; border-radius: 24px; background: var(--c-cream); box-shadow: 0 0 0 1px #e6dec9; }
+.vk-speler { position: relative; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px #e6dec9, 0 18px 48px -24px rgb(31 29 82 / 0.35); overflow: hidden; }
+.vk-podium { position: relative; width: 100%; overflow: hidden; overscroll-behavior-x: contain; background: var(--c-cream); }
 .vk-dia.slidev-layout { position: absolute; top: 0; left: 0; width: 960px; height: auto; min-height: 120px; padding: 28px 40px 32px; transform-origin: top left; box-sizing: border-box; container: dia / inline-size; }
 /* On a phone the stage is narrower than a slide (see Verkenner.vue); components can adapt with
    @container dia (max-width: 700px) { … }. In the deck the slide is always wide, so those rules never apply there. */
 .vk-dia.slidev-layout.is-smal { padding: 20px 20px 24px; }
 /* while the stage measures its width (on load, on resize) nothing animates */
 .vk-meten, .vk-meten *, .vk-meten *::before, .vk-meten *::after { transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
-/* Full screen: a fixed overlay (also on iPhone, which has no Fullscreen API for pages). */
-.vk-vol { position: fixed; inset: 0; z-index: 100; overflow: auto; overscroll-behavior: contain; background: var(--c-cream); padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); display: flex; flex-direction: column; justify-content: center; }
-.vk-vol .vk-podium { max-width: min(100%, calc((100dvh - 150px) * 16 / 9)); margin: 0 auto; }
-.vk-vol .vk-zelf, .vk-vol .vk-hint { display: none; }
-:root.vk-op-slot { overflow: hidden; }
+.vk-meetplek { position: absolute; top: 0; left: 0; width: 0; height: 0; overflow: hidden; visibility: hidden; pointer-events: none; }
+.vk-meetplek .vk-dia.slidev-layout { position: absolute; transform: none; }
+.vk-maat { position: relative; transition: height 280ms var(--vk-ease); }
 
-.vk-stappen { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 16px; }
-.vk-schuif { flex: 1 1 220px; display: flex; flex-direction: column; gap: 2px; min-width: 180px; }
-/* Each step is a button 32px tall (a comfortable touch target, WCAG 2.5.8); the bar is drawn inside it. */
-.vk-reeks { display: flex; gap: 3px; }
-.vk-blok { position: relative; flex: 1 1 0; min-width: 4px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; }
-.vk-blok::before { content: ''; position: absolute; inset: 9px 0; border: 1.5px solid #1f1d52; border-radius: 4px; background: transparent; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
-.vk-blok.is-gedaan::before { background: #1f1d52; }
-.vk-blok.is-nu::before { background: #f2b705; }
-@media (hover: hover) { .vk-blok:hover:not(.is-nu)::before { background: #8e8cb3; } }
-.vk-blok:focus-visible { outline: 3px solid #1f1d52; outline-offset: 0; border-radius: 6px; }
-.vk-teller { font-size: 15px; color: #5f5d84; font-variant-numeric: tabular-nums; }
-.vk-hint { margin: 6px 0 0; font-size: 14px; color: #5f5d84; }
-@media (hover: none) { .vk-hint { display: none; } }
-
-.vk-knop, .vk-scherm { font: 700 16px/1 "Figtree", system-ui, sans-serif; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 0; cursor: pointer; background: #1f1d52; color: #fbf7ec; transition: opacity 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
-.vk-knop.vk-vol-knop { background: #f2b705; color: #1f1d52; }
-.vk-knop.vk-licht, .vk-scherm { background: #f3eddd; color: #383664; }
-.vk-knop:hover:not(:disabled), .vk-scherm:hover { opacity: 0.88; }
-.vk-knop:active:not(:disabled) { opacity: 0.75; }
-.vk-knop:disabled { opacity: 0.4; cursor: default; }
-.vk-knop:focus-visible, .vk-scherm:focus-visible, .vk-veld input:focus-visible, .vk-veld select:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
-.vk-balk { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.vk-tempo { display: flex; align-items: center; gap: 4px; font: 400 14px/1 "Figtree", system-ui, sans-serif; color: #5f5d84; }
-.vk-tempo span { margin-right: 4px; }
-.vk-tempo button { font: 700 14px/1 "Figtree", system-ui, sans-serif; min-width: 44px; min-height: 36px; padding: 8px 10px; border: 0; border-radius: 999px; background: #f3eddd; color: #383664; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1); }
-.vk-tempo button.is-aan { background: #1f1d52; color: #fbf7ec; }
-.vk-tempo button:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
-.vk-onderschrift { margin: 12px 0 0; padding: 14px 18px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px #e6dec9; font: 400 18px/1.45 "Figtree", system-ui, sans-serif; color: #383664; }
+/* Caption: every step's text in one grid cell, only the current one visible. */
+.vk-onderschrift { display: grid; padding: 16px 24px; border-top: 1px solid #ece5d3; font: 400 18px/1.5 "Figtree", system-ui, sans-serif; color: #383664; }
+.vk-onderschrift > p { grid-area: 1 / 1; margin: 0; visibility: hidden; opacity: 0; transform: translateY(6px); transition: opacity 220ms var(--vk-ease), transform 320ms var(--vk-ease), visibility 0s 220ms; }
+.vk-onderschrift > p.is-nu { visibility: visible; opacity: 1; transform: none; transition: opacity 220ms var(--vk-ease) 60ms, transform 320ms var(--vk-ease) 60ms, visibility 0s; }
 .vk-onderschrift code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
-.vk-scherm { min-height: 36px; padding: 8px 14px; font-size: 14px; }
-.vk-vol .vk-balk { margin-top: 12px; }
+.vk-onderschrift > p.vk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Controls: a dark bar at the bottom of the card. Primary action (sunflower) on the right, where
+   the eye ends and the thumb rests; the rest is quieter. */
+.vk-bediening { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 14px 18px; background: #1f1d52; color: #fbf7ec; }
+.vk-stappen { flex: 1 1 420px; display: flex; align-items: center; gap: 12px; min-width: 0; }
+.vk-schuif { flex: 1 1 auto; display: flex; flex-direction: column; gap: 2px; min-width: 120px; }
+/* Each step is a button 28px tall (a comfortable touch target, WCAG 2.5.8); the bar is drawn inside it. */
+.vk-reeks { display: flex; gap: 4px; }
+.vk-blok { position: relative; flex: 1 1 0; min-width: 4px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
+.vk-blok::before { content: ''; position: absolute; inset: 10px 0; border-radius: 99px; background: rgb(251 247 236 / 0.22); transition: background-color 200ms var(--vk-ease), inset 200ms var(--vk-ease); }
+.vk-blok.is-gedaan::before { background: #fbf7ec; }
+.vk-blok.is-nu::before { background: #f2b705; inset: 8px 0; }
+@media (hover: hover) { .vk-blok:hover:not(.is-nu)::before { background: rgb(251 247 236 / 0.6); } }
+.vk-blok:focus-visible { outline: 3px solid #f2b705; outline-offset: 0; border-radius: 6px; }
+.vk-teller { font: 500 14px/1.2 "Figtree", system-ui, sans-serif; color: #d9d6ef; font-variant-numeric: tabular-nums; }
+
+.vk-knop { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 700 17px/1 "Figtree", system-ui, sans-serif; min-height: 48px; padding: 12px 20px; border-radius: 999px; border: 0; cursor: pointer; background: #383664; color: #fbf7ec; transition: background-color 150ms var(--vk-ease), transform 150ms var(--vk-ease); white-space: nowrap; }
+.vk-knop svg, .vk-klein svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.vk-klein svg .vul { fill: currentColor; stroke: none; }
+.vk-knop.vk-vorige { width: 48px; padding: 0; }
+.vk-knop.vk-hoofd { min-width: 150px; background: #f2b705; color: #1f1d52; box-shadow: 0 6px 18px -8px rgb(242 183 5 / 0.8); }
+.vk-knop.vk-hoofd.is-eind { background: #fbf7ec; box-shadow: none; }
+@media (hover: hover) { .vk-knop:hover:not(:disabled) { background: #4a4880; } .vk-knop.vk-hoofd:hover { background: #ffc81f; } .vk-knop.vk-hoofd.is-eind:hover { background: #fff; } }
+.vk-knop:active:not(:disabled) { transform: scale(0.96); }
+.vk-knop:disabled { background: transparent; color: #8e8cb3; box-shadow: inset 0 0 0 1.5px #4a4880; cursor: default; }
+.vk-knop.vk-licht { background: #fff; color: #1f1d52; box-shadow: inset 0 0 0 1.5px #e6dec9; }
+
+.vk-gereedschap { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.vk-klein { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; font: 700 15px/1 "Figtree", system-ui, sans-serif; min-height: 40px; min-width: 40px; justify-content: center; padding: 8px 12px; border: 0; border-radius: 999px; background: transparent; color: #fbf7ec; cursor: pointer; transition: background-color 150ms var(--vk-ease); }
+.vk-klein.vk-opnieuw, .vk-klein.vk-scherm { padding: 8px; }
+@media (hover: hover) { .vk-klein:hover:not(:disabled) { background: #383664; } }
+.vk-klein:disabled { color: #8e8cb3; cursor: default; }
+.vk-klein[aria-pressed=true] { background: #383664; }
+.vk-tempo { display: inline-flex; align-items: center; gap: 6px; font: 500 14px/1 "Figtree", system-ui, sans-serif; color: #d9d6ef; padding-left: 6px; }
+.vk-tempo select { font: 700 15px/1 "Figtree", system-ui, sans-serif; min-height: 40px; padding: 6px 28px 6px 12px; border: 0; border-radius: 999px; background: #383664 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbf7ec' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 8px center / 14px; color: #fbf7ec; appearance: none; cursor: pointer; }
+.vk-knop:focus-visible, .vk-klein:focus-visible, .vk-tempo select:focus-visible, .vk-veld input:focus-visible, .vk-veld select:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+/* without steps the bar only holds the tools, on the right */
+.vk:not(.vk-met-stappen) .vk-bediening { justify-content: flex-end; padding: 8px 12px; background: #f3eddd; color: #383664; }
+.vk:not(.vk-met-stappen) .vk-klein { color: #383664; }
+.vk:not(.vk-met-stappen) .vk-tempo { color: #5f5d84; }
+.vk:not(.vk-met-stappen) .vk-tempo select { background-color: #fff; color: #1f1d52; box-shadow: inset 0 0 0 1px #e6dec9; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f1d52' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/svg%3E"); }
+@media (hover: hover) { .vk:not(.vk-met-stappen) .vk-klein:hover { background: #e6dec9; } }
+
+/* Full screen: a fixed overlay (also on iPhone, which has no Fullscreen API for pages). */
+.vk-vol { position: fixed; inset: 0; z-index: 100; overflow: auto; overscroll-behavior: contain; background: #1f1d52; padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); display: flex; flex-direction: column; justify-content: center; }
+.vk-vol .vk-speler { width: 100%; max-width: min(100%, calc((100dvh - 200px) * 16 / 9)); margin: 0 auto; box-shadow: none; }
+.vk-vol .vk-zelf { display: none; }
+:root.vk-op-slot { overflow: hidden; }
 
 .vk-zelf { margin-top: 28px; padding: 20px 24px 24px; border-radius: 24px; background: #f3eddd; }
 .vk-zelf h2 { margin: 0 0 4px; font-size: 24px; }
@@ -61,23 +85,27 @@
 .vk-veld input[aria-invalid=true] + small { color: #b3261e; }
 .vk-fout { padding: 20px; border-radius: 16px; background: #f3eddd; }
 
-@media (prefers-reduced-motion: reduce) { .vk-knop, .vk-scherm { transition: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .vk-knop, .vk-klein, .vk-maat, .vk-blok::before { transition: none; }
+  .vk-onderschrift > p, .vk-onderschrift > p.is-nu { transition: none; transform: none; }
+}
 
-.vk-maat { position: relative; }
-
-/* Phones: the step bar over the full width, then Vorige and Volgende side by side under the thumb,
-   then Speel af and Opnieuw. Touch targets 44px or more. */
+/* Phones: progress over the full width, then Vorige and the main button under the thumb, then
+   the tools. Touch targets 44px or more. */
 @media (max-width: 600px) {
-  .vk-stappen { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "schuif schuif" "vorige volgende" "speel opnieuw"; gap: 10px; }
-  .vk-schuif { grid-area: schuif; min-width: 0; }
-  .vk-vorige { grid-area: vorige; } .vk-volgende { grid-area: volgende; } .vk-speel { grid-area: speel; } .vk-opnieuw { grid-area: opnieuw; }
-  .vk-knop { width: 100%; min-height: 48px; }
-  .vk-balk { gap: 8px 12px; }
-  .vk-tempo button, .vk-scherm { min-height: 44px; }
-  .vk-onderschrift { font-size: 17px; padding: 12px 14px; }
+  .vk-speler { border-radius: 20px; }
+  .vk-bediening { padding: 12px; gap: 10px; }
+  .vk-stappen { flex-basis: 100%; display: grid; grid-template-columns: 52px 1fr; grid-template-areas: "schuif schuif" "vorige volgende"; gap: 8px 10px; }
+  .vk-schuif { grid-area: schuif; }
+  .vk-vorige { grid-area: vorige; } .vk-volgende { grid-area: volgende; }
+  .vk-knop.vk-vorige { width: 52px; }
+  .vk-knop { min-height: 52px; }
+  .vk-gereedschap { width: 100%; justify-content: space-between; margin-left: 0; }
+  .vk-klein { min-height: 44px; min-width: 44px; }
+  .vk-tempo select { min-height: 44px; }
+  .vk-onderschrift { font-size: 17px; padding: 12px 16px; }
   .vk-zelf { padding: 18px 16px 20px; }
 }
-@media (pointer: coarse) { .vk-tempo button { min-height: 44px; } }
 
 [data-vk-schuif]:focus-visible { outline: 3px solid #1f1d52; outline-offset: 2px; }
 /* Buttons inside a visualisation are big enough to tap on a phone (WCAG 2.5.8: 24px on the screen is about 34px on the narrow stage). */

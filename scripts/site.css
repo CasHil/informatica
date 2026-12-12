@@ -167,7 +167,7 @@ main { padding-bottom: 48px; }
 /* Visualisation pages (/vis/). The explorer itself is styled in scripts/vis/verkenner.css. */
 .vis-kop .lead p { margin: 0; }
 .vis-kop .lead { max-width: 40em; }
-.verkenner { margin: -8px 0 48px; min-height: 200px; }
+.verkenner { margin: 0 0 48px; min-height: 200px; }
 .vis-opdrachten ol { margin: 0; padding-left: 1.4em; max-width: 780px; }
 .vis-opdrachten li { margin: 0 0 18px; padding-left: 4px; }
 .vis-opdrachten li::marker { color: var(--indigo); font-weight: 800; }
@@ -209,9 +209,18 @@ main { padding-bottom: 48px; }
 @media (prefers-reduced-motion: reduce) { .vis-domein > summary::after { transition: none; } }
 
 /* Vis page: the terms you need, before you start. */
-.vis-begrippen { margin: 0 0 28px; max-width: 780px; padding: 20px 24px; border-radius: 24px; background: var(--track); }
-.vis-begrippen h2 { margin: 0 0 10px; font-size: 22px; }
-.vis-begrippen dl { margin: 0; display: grid; gap: 10px; }
+.vis-begrippen { margin: 0 0 20px; max-width: 100%; border-radius: 20px; background: var(--track); }
+.vis-begrippen > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 12px 20px; min-height: 52px; cursor: pointer; list-style: none; }
+.vis-begrippen > summary::-webkit-details-marker { display: none; }
+.vis-begrippen > summary::after { content: '+'; margin-left: auto; font: 700 24px/1 var(--display); color: var(--indigo); transition: transform 220ms var(--curve); }
+.vis-begrippen[open] > summary::after { transform: rotate(45deg); }
+.vis-begrippen .titel { font: 800 18px/1.2 var(--display); color: var(--indigo); text-align: left; }
+.vis-begrippen > summary { justify-content: flex-start; text-align: left; }
+.vis-begrippen .termen { display: flex; flex-wrap: wrap; gap: 6px; }
+.vis-begrippen .termen > span { padding: 3px 10px; border-radius: 999px; background: var(--wit); color: var(--indigo); font-size: 15px; font-weight: 600; box-shadow: inset 0 0 0 1px var(--rule); }
+.vis-begrippen[open] .termen { display: none; }
+.vis-begrippen > summary:focus-visible { outline: 3px solid var(--sunflower); outline-offset: 2px; border-radius: 20px; }
+.vis-begrippen dl { margin: 0; padding: 0 20px 18px; display: grid; gap: 10px; max-width: 780px; }
 .vis-begrippen dt { display: inline; font-weight: 700; color: var(--indigo); }
 .vis-begrippen dt::after { content: ': '; }
 .vis-begrippen dd { display: inline; margin: 0; }

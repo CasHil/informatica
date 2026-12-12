@@ -46,7 +46,7 @@ for (const c of codes) {
 if (!paginas.length) { console.log('geen verkennen.json met items in deze lessen'); process.exit(0) }
 
 const run = join(root, 'dist', 'vis-test', `${codes.slice(0, 3).join('_')}${codes.length > 3 ? '_enz' : ''}-${process.pid}`)
-rmSync(run, { recursive: true, force: true })
+if (!process.env.HOUD) rmSync(run, { recursive: true, force: true })
 const site = join(run, 'site')
 const shots = join(root, 'dist', 'vis-test', 'shots')
 mkdirSync(shots, { recursive: true })
@@ -72,6 +72,50 @@ const { chromium } = require('playwright-chromium')
 const browser = await chromium.launch()
 const CONTRAST = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'contrast.js'), 'utf8')
 const contrastFouten = async (pg, waar) => (await pg.evaluate(CONTRAST)).map((c) => `contrast ${c.ratio}:1, nodig ${c.nodig}:1 (${waar}): "${c.tekst}" ${c.fg} op ${c.bg}, ${c.px}px, in ${c.doel}`)
+// Text that overlaps other text, or is cut off by a box that clips it, and where the controls are
+// (they must not move between steps: a moving button is a missed click).
+const LAYOUT = () => {
+  const d = document.querySelector('.vk-dia'); if (!d) return { botsing: [], af: [], y: 0 }
+  const vakken = []
+  const w = document.createTreeWalker(d, NodeFilter.SHOW_TEXT)
+  for (let n = w.nextNode(); n; n = w.nextNode()) {
+    const t = n.textContent.trim(); if (!t) continue
+    const el = n.parentElement; if (!el || el.closest('[data-bewust-slecht], .vk-meetplek')) continue
+    const st = getComputedStyle(el); if (st.visibility === 'hidden' || st.display === 'none' || Number(st.opacity) < 0.15) continue
+    let zicht = true
+    for (let e = el; e && e !== d; e = e.parentElement) { const s2 = getComputedStyle(e); if (Number(s2.opacity) < 0.15 || s2.visibility === 'hidden') { zicht = false; break } }
+    if (!zicht) continue
+    const r = document.createRange(); r.selectNodeContents(n)
+    // the glyphs, not the line box: big digits have tall line boxes that overlap without the ink touching
+    for (const q of r.getClientRects()) if (q.width > 2 && q.height > 2) { const k = q.height * 0.2; vakken.push({ t: t.slice(0, 24), el, b: { left: q.left, right: q.right, top: q.top + k, bottom: q.bottom - k, width: q.width, height: q.height - 2 * k } }) }
+  }
+  const botsing = []
+  for (let i = 0; i < vakken.length; i++) for (let j = i + 1; j < vakken.length; j++) {
+    const a = vakken[i], c = vakken[j]
+    if (a.el === c.el) continue
+    const ox = Math.min(a.b.right, c.b.right) - Math.max(a.b.left, c.b.left)
+    const oy = Math.min(a.b.bottom, c.b.bottom) - Math.max(a.b.top, c.b.top)
+    if (ox <= 0 || oy <= 0) continue
+    const klein = Math.min(a.b.width * a.b.height, c.b.width * c.b.height)
+    if (ox * oy > 0.25 * klein) botsing.push(`"${a.t}" over "${c.t}"`)
+  }
+  const af = []
+  for (const v of vakken) {
+    for (let e = v.el.parentElement; e && e !== d.parentElement; e = e.parentElement) {
+      const s2 = getComputedStyle(e)
+      if (!/hidden|clip/.test(s2.overflow) || /auto|scroll/.test(s2.overflowX)) continue
+      const r = e.getBoundingClientRect()
+      const buiten = Math.max(r.left - v.b.left, v.b.right - r.right, r.top - v.b.top, v.b.bottom - r.bottom)
+      if (buiten > Math.min(v.b.height, v.b.width) * 0.3) { af.push(`"${v.t}"`); break }
+    }
+  }
+  const bal = document.querySelector('.vk-bediening')
+  return { botsing: [...new Set(botsing)].slice(0, 4), af: [...new Set(af)].slice(0, 4), y: bal ? Math.round(bal.getBoundingClientRect().top + scrollY) : 0 }
+}
+const layoutFouten = (m, waar) => [
+  ...(m.botsing.length ? [`tekst over tekst (${waar}): ${m.botsing.join(', ')}`] : []),
+  ...(m.af.length ? [`tekst afgesneden (${waar}): ${m.af.join(', ')}`] : []),
+]
 let problemen = 0
 // On a phone: what sticks out of a narrow stage, the scale, and the smallest text.
 const TELEFOON = { viewport: { width: 375, height: 812 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }
@@ -151,12 +195,20 @@ for (const v of paginas) {
     if (!begin.h || (begin.tekst < 2 && !begin.svg)) opmerkingen.push('leeg beeld bij stap 0')
     if (begin.brede) opmerkingen.push('iets steekt rechts buiten de dia (breder dan 960px)')
     opmerkingen.push(...await contrastFouten(pg, 'stap 0'))
+    opmerkingen.push(...layoutFouten(await pg.evaluate(LAYOUT), 'stap 0'))
     await pg.screenshot({ path: join(shots, `${naam}_0.png`), fullPage: true })
     if (v.stappen) {
+      const y0 = (await pg.evaluate(LAYOUT)).y
+      const sprongen = []
       for (let i = 1; i <= v.stappen; i++) {
         await pg.keyboard.press('ArrowRight')
-        if (kiek.includes(i)) { await pg.waitForTimeout(400); await pg.screenshot({ path: join(shots, `${naam}_s${i}.png`), fullPage: true }) }
+        await pg.waitForTimeout(450)
+        const m = await pg.evaluate(LAYOUT)
+        if (Math.abs(m.y - y0) > 2) sprongen.push(`${i}: ${m.y - y0 > 0 ? '+' : ''}${m.y - y0}px`)
+        opmerkingen.push(...layoutFouten(m, `stap ${i}`))
+        if (kiek.includes(i)) { await pg.screenshot({ path: join(shots, `${naam}_s${i}.png`), fullPage: true }) }
       }
+      if (sprongen.length) opmerkingen.push(`bediening verspringt (stap ${sprongen.slice(0, 4).join(', ')})`)
       await pg.waitForTimeout(500)
       const eind = await meet()
       if (!eind.h || (eind.tekst < 2 && !eind.svg)) opmerkingen.push(`leeg beeld bij stap ${v.stappen}`)
@@ -187,13 +239,13 @@ for (const v of paginas) {
   if (!process.argv.includes('--geen-telefoon')) {
     try { opmerkingen.push(...await telefoon(v, naam)) } catch (e) { opmerkingen.push(`telefoon: kon niet laden: ${e.message}`) }
   }
-  const alles = [...opmerkingen, ...fouten.filter((f) => !/favicon|Download the Vue Devtools|GL Driver Message|GPU stall/.test(f))]
+  const alles = [...new Set(opmerkingen), ...fouten.filter((f) => !/favicon|Download the Vue Devtools|GL Driver Message|GPU stall/.test(f))]
   if (alles.length) problemen += 1
   console.log(`${alles.length ? 'FOUT' : 'ok  '} ${v.id}${alles.length ? `\n      ${alles.join('\n      ')}` : ''}`)
   await pg.close()
 }
 await browser.close()
 srv.close()
-rmSync(run, { recursive: true, force: true })
+if (!process.env.HOUD) rmSync(run, { recursive: true, force: true })
 console.log(`${paginas.length} visualisaties, ${problemen} met problemen. Screenshots: ${shots}`)
 process.exit(problemen ? 1 : 0)
