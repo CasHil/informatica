@@ -4,6 +4,8 @@
 // (and with every "Probeer zelf" setting changed once), and reports browser errors, Vue
 // warnings and empty renders. Screenshots go to dist/vis-test/<run>/shots/.
 //   node scripts/vis-test.mjs B1.3,D1.5
+//   node scripts/vis-test.mjs E1.2 --los Computer3D:4   one component of that lesson, without
+//                                                       verkennen.json (name:steps), for building one
 // Several runs can go at once: each uses its own folder.
 import { createServer } from 'node:http'
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
@@ -15,6 +17,8 @@ import { bouwVis } from './vis-bouw.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const require = createRequire(join(root, 'package.json'))
+const losArg = process.argv.indexOf('--los')
+const los = losArg > 0 ? process.argv[losArg + 1] : null
 const codes = (process.argv[2] ?? '').split(',').map((s) => s.trim()).filter(Boolean)
 if (!codes.length) { console.error('gebruik: node scripts/vis-test.mjs B1.3,D1.5'); process.exit(2) }
 
@@ -25,6 +29,11 @@ const paginas = []
 for (const c of codes) {
   const les = lessen.find((l) => l.code === c)
   if (!les) { console.error(`onbekende les ${c}`); process.exit(2) }
+  if (los) {
+    const [naam, stappen = '0'] = los.split(':')
+    paginas.push({ code: c, slug: naam.toLowerCase(), titel: naam, id: `${c}/${naam}`, bron: join(les.map, 'components', `${naam}.vue`), attrs: {}, stappen: Number(stappen) })
+    continue
+  }
   try { paginas.push(...visVan(les, join(root, 'addon', 'components')).paginas) } catch (e) { console.error(String(e.message)); process.exit(1) }
 }
 if (!paginas.length) { console.log('geen verkennen.json met items in deze lessen'); process.exit(0) }
@@ -97,7 +106,7 @@ for (const v of paginas) {
   } catch (e) {
     opmerkingen.push(`kon niet laden: ${e.message}`)
   }
-  const alles = [...opmerkingen, ...fouten.filter((f) => !/favicon|Download the Vue Devtools/.test(f))]
+  const alles = [...opmerkingen, ...fouten.filter((f) => !/favicon|Download the Vue Devtools|GL Driver Message|GPU stall/.test(f))]
   if (alles.length) problemen += 1
   console.log(`${alles.length ? 'FOUT' : 'ok  '} ${v.id}${alles.length ? `\n      ${alles.join('\n      ')}` : ''}`)
   await pg.close()

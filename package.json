@@ -12,7 +12,8 @@
     "publiceer": "node scripts/publiceer.mjs"
   },
   "dependencies": {
-    "@slidev/cli": "53.1.0"
+    "@slidev/cli": "53.1.0",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@fontsource/bricolage-grotesque": "^5.3.1",
