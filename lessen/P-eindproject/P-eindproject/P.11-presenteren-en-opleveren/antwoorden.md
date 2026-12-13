@@ -1,18 +1,20 @@
 # Antwoorden P.11: Presenteren en opleveren
 
-Het oordeel over het eindproject volgt het raamwerk "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md). Vandaag levert bewijs voor het onderdeel "Oplevering en presentatie" en voor het samenwerken. Hieronder staan de presentatiecriteria in detail; het is geen tweede rubric, het is de uitwerking van dat ene onderdeel.
+Het eindproject beoordeel je met "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md). Deze les is bewijs voor "Oplevering en presentatie" en voor het samenwerken. De presentatiecriteria hieronder werken dat ene onderdeel uit.
 
-## Opdracht 1 (T1): de twee pitches
+## Opdracht 1 (T1)
 
 **Pitch 1** (over de techniek): "Wij maakten Kluslijst in Python. Het heeft een while-lus en een lijst met dictionaries. Het is 84 regels en heeft vijf functies."
 
 **Pitch 2** (over Ria): "Ria vergat steeds wie de was ophing. Kijk: ze zet de klus op donderdag en vinkt hem af. Drie testers deden dit zonder hulp. De dag kies je nu met ma tot zo. Wat nog niet kan: het hele woord typen. Alleen de letter werkt."
 
-Wat Ria nog niet weet na pitch 1: voor wie het is, wat ze ermee kan, of het werkt, wat het niet kan. Alle vier. Na pitch 2 weet ze alle vier. Een goed antwoord noemt de vragen van de gebruiker; wie "hoe lang het duurde om het te maken" schrijft, denkt nog als maker.
+**a.** Na pitch 1 weet Ria nog niet voor wie het is, wat ze ermee kan, of het werkt en wat het niet kan. Na pitch 2 weet ze alle vier. Wie "hoe lang het duurde om het te maken" schrijft, denkt nog als maker.
 
-Welke pitch Ria wil horen: pitch 2, omdat hij het probleem noemt, het laat zien, bewijst dat het werkt en eerlijk zegt wat nog niet kan.
+**b.** Pitch 2: hij noemt het probleem, laat het zien, bewijst dat het werkt en zegt eerlijk wat nog niet kan.
 
-## Opdracht 2 (T2): een voorbeeld voor Kluslijst
+## Opdracht 2 (T2): voorbeeld voor Kluslijst
+
+**a.**
 
 | Deel | Voorbeeld |
 | --- | --- |
@@ -21,7 +23,9 @@ Welke pitch Ria wil horen: pitch 2, omdat hij het probleem noemt, het laat zien,
 | 3 Bewijs uit de test | "Drie testers deden dit zonder hulp. Na de test kies je de dag met ma tot zo in plaats van met een getal." |
 | 4 Wat het nog niet kan | "Wat nog niet kan: het hele woord typen. Alleen de letter werkt; het menu laat zien welke." |
 
-De proef: `t`, `was ophangen`, `do`, `l`, `a`, `1`, `l`. (Dit is de invoer van de verbeterde versie waarin de dag een afkorting is; bij de oorspronkelijke versie is het `4` in plaats van `do`.) Een proef met vooraf opgeschreven invoer voorkomt dat de groep op het moment zelf iets verkeerds typt.
+**b.** De proef: `t`, `was ophangen`, `do`, `l`, `a`, `1`, `l`. Dat is de invoer van de verbeterde versie, waarin de dag een afkorting is; in de versie die Ria testte, was het `4` in plaats van `do`.
+
+**c.** Eigen antwoord: elk deel heeft een naam bij elke ronde.
 
 Veelgemaakte fouten:
 
@@ -30,9 +34,9 @@ Veelgemaakte fouten:
 - Deel 3 zonder getal: "testers vonden het fijn". Een bewijs heeft een aantal en wat ze deden.
 - Deel 4 ontbreekt of is "alles werkt". Vraag: "Wat gebeurt er als ik hier een letter typ?" Bijna elk product heeft een gebrek.
 
-## Opdracht 3 (T1): het opleverdossier
+## Opdracht 3 (T1)
 
-De lijst op het werkblad is de norm; een groep met alle punten gedaan heeft de oplevering compleet. Wat vaak ontbreekt: de startregel in één regel, wat het niet kan, het testrapport, en de verklaring over eigen werk en hulp. Controleer vooral dat de tests nog slagen na de laatste verandering uit P.10: een product waarvan de tests falen, is niet opgeleverd.
+De lijst op het werkblad is de norm: zijn alle punten gedaan, dan is de oplevering compleet. Wat vaak ontbreekt: de startregel in één regel, wat het niet kan, het testrapport, en de verklaring over eigen werk en hulp. Controleer vooral dat de tests nog slagen na de laatste verandering uit P.10: een product waarvan de tests falen, is niet opgeleverd.
 
 **Voorbeeld README voor Kluslijst**
 
@@ -59,9 +63,9 @@ De code staat in kluslijst.py. De tests staan in test_kluslijst.py en draai je m
 
 (Dit is de README van P.9, bijgewerkt na de test van P.10: de dag is een afkorting, de lijst wordt bewaard, een letter bij Nummer geeft een melding. De twee bekende gebreken zijn de twee problemen die in P.10 niet in de tijd pasten.)
 
-## Opdracht 4 (T2): de presentatiecriteria in detail
+## Opdracht 4 (T2): de presentatiecriteria
 
-Per criterium een cijfer van 0 tot 3, voor één groep, per bezoeker. Ik gebruik dezelfde vier voor mijn eigen notitie bij de markt.
+Per criterium een cijfer van 0 tot 3, per bezoeker. Je gebruikt dezelfde vier voor je eigen notities op de markt.
 
 | Criterium | 0 niet te zien | 1 een beetje | 2 goed | 3 heel goed |
 | --- | --- | --- | --- | --- |
@@ -72,7 +76,7 @@ Per criterium een cijfer van 0 tot 3, voor één groep, per bezoeker. Ik gebruik
 
 Dit sluit aan op onderdeel 7 in P.1: niveau 2 vraagt probleem, gebruiker, een demo met een voorbereide proef, een terugblik (in deel 3: wat de test veranderde) en dat iedereen spreekt; niveau 3 voegt de gebruiker aan het woord en antwoorden zonder af te lezen toe.
 
-Het cijfer van de groep is geen som van deze kaarten. De kaarten geven mij en de groep feedback en een tweede blik op wat ik zelf zag; het raamwerk van P.1 bepaalt hoe het onderdeel telt. De kaart voor de echte gebruiker telt niet als cijfer, maar de reactie komt terug in P.12.
+Het cijfer van de groep is geen som van deze kaarten. De kaarten geven de groep feedback en jou een tweede blik; het raamwerk van P.1 bepaalt hoe het onderdeel telt. De kaart voor de echte gebruiker telt niet als cijfer, maar de reactie komt terug in P.12.
 
 Goede top en tip (voorbeelden voor de les):
 
@@ -83,7 +87,7 @@ Goede top en tip (voorbeelden voor de les):
 
 ## Opdracht 5 (I, vwo)
 
-Voorbeeld voor Kluslijst:
+Voorbeeld voor Kluslijst. Een goed antwoord noemt een concrete verandering en een realistisch aantal minuten.
 
 | Gebrek | Wat zou je veranderen? | Minuten |
 | --- | --- | --- |
@@ -96,11 +100,11 @@ Voorbeeld voor Kluslijst:
 2. (R, doel 2) Bijvoorbeeld: hoe je het start (de ene regel), wat het kan in drie taken, wat het niet kan, hoe je de tests draait. Elke twee van deze. Veelgemaakt: de code of de tests noemen voor de gebruiker, of een telefoonnummer.
 3. (T2, doel 3) Een top en een tip over één criterium, met wat de leerling zag. "Goed gedaan" is geen top. Veelgemaakt: een compliment zonder criterium, of een tip over de mensen.
 
-## De markt bijhouden (voor mijzelf)
+## De markt bijhouden
 
 Per groep een regel, drie minuten kijken in ronde 1 of 2:
 
 | Groep | 1 Gebruiker | 2 Proef | 3 Bewijs | 4 Spreken (wie niet?) | Opleverdossier |
 | --- | --- | --- | --- | --- | --- |
 
-Mijlpaal 11 teken ik af als het opleverdossier compleet is en ik de pitch heb gezien. Is het opleverdossier niet af, dan krijgt de groep tot de volgende schooldag; de pitch kan ik achteraf niet inhalen, dus die zie ik in elk geval vandaag. Ontbrekende README: huiswerk, geen reden om de pitch over te slaan.
+Teken mijlpaal 11 af als het opleverdossier compleet is en je de pitch hebt gezien. Is het dossier niet af, dan heeft de groep tot de volgende schooldag. De pitch kan niet later, dus die zie je in elk geval vandaag. Een ontbrekende README is geen reden om de pitch over te slaan.
