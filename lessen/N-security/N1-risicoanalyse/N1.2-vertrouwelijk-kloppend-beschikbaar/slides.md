@@ -287,10 +287,10 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b (ingevulde afwegingen) sa
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 3 en 7
+- Havo: opdracht 2 en 3a tot en met 3c
+- Vwo: opdracht 2 en 3a tot en met 3g
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -302,9 +302,9 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Havo: opdracht 2 (maatregelen en afwegingen, 5 minuten) en 3 (uitvaltijd uitrekenen, 6 minuten). Vwo: opdracht 2 (4 minuten), 3 (4 minuten) en 7 (twee onderdelen na elkaar, 3 minuten).
+Havo: opdracht 2 (maatregelen en afwegingen, 5 minuten) en 3 (uitvaltijd uitrekenen, 6 minuten). Vwo: opdracht 2 (4 minuten), 3a tot en met 3c (4 minuten) en 3d tot en met 3g (twee onderdelen na elkaar, 3 minuten).
 Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk.
 -->
 

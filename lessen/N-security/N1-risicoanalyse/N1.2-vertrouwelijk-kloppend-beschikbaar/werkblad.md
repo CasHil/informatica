@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Alles op dit werkblad is verzonnen. Een jaar rekenen we op 365 dagen van 24 uur: 8760 uur.
+De systemen op dit werkblad zijn bedacht voor de les.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 0: tien punten verdelen per systeem
 
-## Opdracht 0: tien punten per systeem (ontdekken, in de les)
-
-Verdeel per systeem precies 10 punten over geheim, kloppend en bereikbaar. Hoe meer punten, hoe zwaarder het weegt. Schrijf erbij waarom.
+**a.** Verdeel per systeem precies 10 punten over geheim, kloppend en bereikbaar. Hoe meer punten, hoe zwaarder het weegt. Schrijf erbij waarom.
 
 | Systeem | Geheim | Kloppend | Bereikbaar | Samen | Waarom |
 | --- | --- | --- | --- | --- | --- |
@@ -28,11 +26,13 @@ Verdeel per systeem precies 10 punten over geheim, kloppend en bereikbaar. Hoe m
 | afweging | een maatregel verhoogt de ene eigenschap en kan een andere verlagen |
 | beschikbaarheidspercentage | het deel van de tijd dat het systeem werkt |
 
-Uitvaltijd per jaar = 8760 uur × (100 min het percentage) ÷ 100.
+> **Uitvaltijd uitrekenen.** Een jaar rekenen we op 365 dagen van 24 uur: 8760 uur.
+>
+> Uitvaltijd per jaar = 8760 uur × (100 min het percentage) ÷ 100.
 
-## Opdracht 1: het dossier van de huisarts (samen)
+## Opdracht 1: afwegen bij het dossier van de huisarts
 
-**a.** Kies een maatregel. Schrijf op wat omhoog gaat en wat omlaag kan. Rij 1 doen we samen.
+**a.** Vul rij 2 en 3 in: wat gaat omhoog en wat kan omlaag? Rij 1 is al ingevuld.
 
 | Maatregel | Omhoog | Kan omlaag | Waarom |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Uitvaltijd per jaar = 8760 uur × (100 min het percentage) ÷ 100.
 | Een back-up op een andere plek | | | |
 | Een maatregel van jezelf: | | | |
 
-**b.** Extra steun. Hier staat bij drie maatregelen wat omhoog gaat. Schrijf erbij wat omlaag kan.
+**b.** Bij deze drie maatregelen staat al wat omhoog gaat. Schrijf erbij wat omlaag kan.
 
 | Maatregel | Omhoog | Kan omlaag |
 | --- | --- | --- |
@@ -48,9 +48,9 @@ Uitvaltijd per jaar = 8760 uur × (100 min het percentage) ÷ 100.
 | Een kopie van alles op een tweede plek | bereikbaar | |
 | Het systeem slaat elk uur automatisch op | kloppend | |
 
-## Opdracht 2: vijf maatregelen (havo en vwo)
+## Opdracht 2: vijf maatregelen afwegen
 
-Zet bij elke maatregel wat omhoog gaat en wat kan omlaag (of wat het kost).
+**a.** Schrijf bij elke maatregel wat omhoog gaat en wat omlaag kan of wat het kost.
 
 | Maatregel | Omhoog | Kan omlaag of kost |
 | --- | --- | --- |
@@ -60,9 +60,9 @@ Zet bij elke maatregel wat omhoog gaat en wat kan omlaag (of wat het kost).
 | Elk uur een back-up | | |
 | Een logboek van wie wanneer inlogt | | |
 
-## Opdracht 3: de uitvaltijd uitrekenen (havo en vwo)
+## Opdracht 3: de uitvaltijd uitrekenen
 
-**a.** Vul de tabel in. Rij 2 is al gedaan.
+**a.** Vul de tabel in. Rij 2 is al ingevuld.
 
 | Beschikbaarheid | Uitval | Uitvaltijd per jaar in uren |
 | --- | --- | --- |
@@ -71,11 +71,23 @@ Zet bij elke maatregel wat omhoog gaat en wat kan omlaag (of wat het kost).
 | 99,9% | 0,1% | |
 | 99,99% | 0,01% | |
 
-**b.** Een webshop verliest 200 euro per uur dat hij niet werkt. Wat verliest hij per jaar bij 99% en wat bij 99,9%?
+**b.** Een webshop verliest 200 euro per uur dat hij niet werkt. Reken uit wat hij per jaar verliest bij 99% en bij 99,9%. ........
 
-**c.** Een extra negen in het percentage kost veel geld. Voor welke systemen uit opdracht 0 vind jij dat het waard is? Noem er één en geef een reden.
+**c.** Een extra negen in het percentage kost veel geld. Kies een systeem uit opdracht 0 waarvoor jij dat het waard vindt, en geef een reden. ........
 
-## Opdracht 4: Python, de uitvaltijd (huiswerk)
+Een app werkt alleen als de app én de server werken. De beschikbaarheid van het geheel krijg je door de twee kansen te vermenigvuldigen.
+
+**d.** (vwo) De app en de server zijn allebei 99,9% beschikbaar. Reken de beschikbaarheid van het geheel uit (0,999 × 0,999). ........
+
+**e.** (vwo) Hoeveel uren uitval per jaar is dat? ........
+
+**f.** (vwo) Nu is de app 99,9% en de server 99% beschikbaar. Reken de beschikbaarheid van het geheel uit. ........
+
+**g.** (vwo) Welk onderdeel moet je dus eerst verbeteren? ........
+
+## Opdracht 4: de uitvaltijd met Python
+
+Deze opdracht maak je thuis.
 
 ```python
 def uitval_in_uren(percentage):
@@ -85,15 +97,19 @@ def uitval_in_uren(percentage):
 print(round(uitval_in_uren(99), 2))
 ```
 
-**a.** (traceren) Voorspel wat het programma laat zien. Controleer het in Python.
+**a.** Voorspel wat het programma laat zien, en controleer je voorspelling in Python. ........
 
-**b.** (schrijven) Laat het programma ook de uitval voor 99,9 en 99,99 zien. Klopt dat met opdracht 3?
+**b.** Laat het programma ook de uitval voor 99,9 en 99,99 printen. Vergelijk met je tabel van opdracht 3. ........
 
-**c.** (schrijven) Schrijf een tweede functie `uitval_in_minuten(percentage)` die de uitval in minuten teruggeeft. Wat geeft hij voor 99,99?
+**c.** Schrijf een tweede functie `uitval_in_minuten(percentage)` die de uitval in minuten teruggeeft. ........
 
-**d.** (schrijven, vwo) Schrijf een functie `haalbaar(percentage, max_uren)` die `True` teruggeeft als de uitval per jaar niet groter is dan `max_uren`, en anders `False`. Test hem met `haalbaar(99.9, 10)` en `haalbaar(99, 10)`.
+**d.** Wat geeft `uitval_in_minuten(99.99)`? ........
 
-## Opdracht 5: kloppend controleren met een hash (vwo, huiswerk)
+**e.** (vwo) Schrijf een functie `haalbaar(percentage, max_uren)` die `True` teruggeeft als de uitval per jaar niet groter is dan `max_uren`, en anders `False`. Test hem met `haalbaar(99.9, 10)` en `haalbaar(99, 10)`. ........
+
+## Opdracht 5: kloppend controleren met een hash (vwo)
+
+Deze opdracht maak je thuis.
 
 ```python
 import hashlib
@@ -106,23 +122,19 @@ print(vingerafdruk("Cijfer: 7") == origineel)
 print(vingerafdruk("Cijfer: 4") == origineel)
 ```
 
-**a.** (traceren) Voorspel de twee regels uitvoer. Controleer het.
+**a.** Voorspel de twee regels uitvoer, en controleer je voorspelling in Python. ........
 
-**b.** (uitleggen) Wat kun je met deze vingerafdruk wel zien, en wat niet? Denk aan: dát iets veranderd is, wat het was en door wie.
+**b.** Leg uit wat je met deze vingerafdruk wel en niet kunt zien. Denk aan: dát iets veranderd is, wat het was en door wie. ........
 
-**c.** (uitleggen) Waar moet je de vingerafdruk van het origineel bewaren om iets aan de controle te hebben?
+**c.** Waar moet je de vingerafdruk van het origineel bewaren om iets aan de controle te hebben? ........
 
 ## Opdracht 6: een eigen systeem afwegen (extra)
 
-Kies een systeem uit je eigen leven (een spel met een account, het wifi-netwerk thuis, het ov-systeem). Geef per eigenschap hoog, midden of laag met een reden. Kies dan één maatregel en schrijf op wat omhoog gaat en wat omlaag kan.
+Kies een systeem uit je eigen leven: een spel met een account, het wifi-netwerk thuis of het ov.
 
-## Opdracht 7: twee onderdelen na elkaar (vwo)
+**a.** Geef per eigenschap hoog, midden of laag, met een reden. ........
 
-Een app werkt alleen als de app én de server werken.
-
-**a.** Allebei zijn 99,9% beschikbaar. Wat is de beschikbaarheid van het geheel? (Vermenigvuldig de twee kansen: 0,999 × 0,999.) Hoeveel uren uitval per jaar is dat?
-
-**b.** De app is 99,9% en de server 99%. Wat is de beschikbaarheid van het geheel? Welk onderdeel moet je dus eerst verbeteren?
+**b.** Kies één maatregel en schrijf op wat omhoog gaat en wat omlaag kan. ........
 
 ## Exit-ticket (knip af en lever in)
 
@@ -130,4 +142,4 @@ Naam: ............................................
 
 1. De webagenda van de huisarts. Per eigenschap hoog, midden of laag, met één zin reden.
 2. Je versleutelt alle bestanden met één sleutel. Wat gaat omhoog en wat kan omlaag?
-3. Een dienst belooft 99,99%. Hoeveel minuten per jaar uit de lucht?
+3. Een dienst belooft 99,99%. Hoeveel minuten per jaar is hij uit de lucht?

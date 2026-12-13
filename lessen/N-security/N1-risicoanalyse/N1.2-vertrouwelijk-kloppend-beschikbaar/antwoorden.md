@@ -4,7 +4,7 @@ Alle rekenwerk en alle code is met Python 3 gecontroleerd.
 
 ## Opdracht 0
 
-(T2) Open vraag: er is geen goed antwoord, de reden telt. Een redelijke verdeling om naast de klas te leggen (geheim, kloppend, bereikbaar):
+**a.** (T2) Open vraag: er is geen goed antwoord, de reden telt. Een redelijke verdeling om naast de klas te leggen (geheim, kloppend, bereikbaar):
 
 | Systeem | Geheim | Kloppend | Bereikbaar | Reden |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,9 @@ Goed werk: de som is 10, de verdelingen verschillen per systeem en elke verdelin
 
 ## Opdracht 2
 
-(T1) | Maatregel | Omhoog | Kan omlaag of kost |
+**a.** (T1)
+
+| Maatregel | Omhoog | Kan omlaag of kost |
 | --- | --- | --- |
 | Wachtwoord van 14 tekens | geheim | bereikbaar voor wie het vergeet; gemak |
 | Updates in de nacht | geheim en kloppend (fouten gerepareerd) | bereikbaar als een update misgaat of het systeem opnieuw moet starten |
@@ -60,6 +62,14 @@ Andere goede antwoorden zijn welkom, als de omlaag-kolom iets echts noemt.
 
 **c.** (I) Open. Een goed antwoord kiest een systeem waar uitval veel kost of gevaarlijk is (het dossier, de brandmelder) en zegt dat de extra negen daar meer oplevert dan hij kost. Voor het weer of het rooster is 99% vaak genoeg.
 
+**d.** (T2) 0,999 × 0,999 = 0,998001, dus 99,8001%.
+
+**e.** (T2) De uitval is 0,1999% van 8760 uur, ongeveer 17,5 uur per jaar. Dat is bijna het dubbele van elk onderdeel apart: twee dingen die allebei moeten werken, maken het geheel zwakker dan elk deel.
+
+**f.** (T2) 0,999 × 0,99 = 0,98901, dus 98,901%. Dat is ongeveer 96,3 uur uitval per jaar.
+
+**g.** (T2) Eerst de server: de zwakste schakel bepaalt het meest.
+
 ## Opdracht 4
 
 **a.** (T1) Uitvoer: `87.6`.
@@ -73,9 +83,9 @@ def uitval_in_minuten(percentage):
     return uitval_in_uren(percentage) * 60
 ```
 
-`uitval_in_minuten(99.99)` geeft ongeveer 52.6 (met `round(..., 1)`: `52.6`).
+**d.** (T1) Ongeveer 52,6 (zonder `round` staat er 52.56000000002689).
 
-**d.** (T2)
+**e.** (T2)
 
 ```python
 def haalbaar(percentage, max_uren):
@@ -94,13 +104,9 @@ def haalbaar(percentage, max_uren):
 
 ## Opdracht 6
 
-(I) Open. Let op: elke eigenschap heeft een niveau én een reden; de maatregel noemt wat omlaag kan.
+**a.** (I) Open. Let op: elke eigenschap heeft een niveau én een reden.
 
-## Opdracht 7
-
-**a.** (T2) 0,999 × 0,999 = 0,998001, dus 99,8001%. De uitval is 0,1999% van 8760 uur, ongeveer 17,5 uur per jaar. Dat is bijna het dubbele van elk onderdeel apart. Twee dingen die allebei moeten werken maken het geheel zwakker dan elk deel.
-
-**b.** (T2) 0,999 × 0,99 = 0,98901, dus 98,901%. Uitval ongeveer 96,3 uur per jaar. Eerst de server verbeteren: de zwakste schakel bepaalt het meest.
+**b.** (I) Open. De maatregel noemt iets echts dat omlaag kan.
 
 ## Exit-ticket
 
@@ -112,5 +118,5 @@ def haalbaar(percentage, max_uren):
 
 - Een maatregel noemen zonder prijs. Vraag: "Wat kost het?"
 - 99% lezen als "bijna altijd": het is 87,6 uur per jaar.
-- Bij opdracht 7 de percentages optellen in plaats van vermenigvuldigen.
+- Bij opdracht 3d tot en met 3g de percentages optellen in plaats van vermenigvuldigen.
 - Het belang als gevoel opschrijven ("ik vind geheim belangrijk") in plaats van als schade bij uitval.
