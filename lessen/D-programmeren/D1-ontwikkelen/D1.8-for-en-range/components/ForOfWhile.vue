@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /**
  * Dezelfde aftelling op twee manieren geschreven: links met `for`, rechts met `while`. Per stap
- * lichten in beide programma's dezelfde drie klussen op: het begin (waar de teller start), de stop
- * (wanneer de lus ophoudt) en de vernieuwing (de teller naar het volgende getal). Bij `for` zitten
+ * lichten in beide programma's dezelfde drie onderdelen op: de start, de voorwaarde (gaat de lus
+ * door?) en de stap (de teller naar het volgende getal). Bij `for` zitten
  * die drie in één regel; bij `while` staan ze verspreid. Het beeld hangt alleen af van het kliknummer.
  * Het aantal stappen is 3 × start + 3 (start 1 tot en met 8).
  *
@@ -22,32 +22,32 @@ const beelden = computed<Beeld[]>(() => {
   const s = n.value
   const uit: Beeld[] = []
   const gedrukt: string[] = []
-  uit.push({ rol: null, voor: -1, terwijl: -1, teller: [null, null], uit: [], tekst: `Twee programma's die allebei aftellen van ${s} naar 1. Links een \`for\`, rechts een \`while\`. In elke lus zitten drie klussen: waar de teller **begint**, wanneer de lus **stopt** en hoe de teller naar het **volgende** getal gaat.` })
-  uit.push({ rol: 'begin', voor: 1, terwijl: 1, teller: [s, s], uit: [], tekst: `**Begin.** De teller wordt ${s}. Bij \`for\` doet \`range(${s}, 0, -1)\` dat: die levert de getallen ${s} tot en met 1. Bij \`while\` moet je het zelf doen met \`teller = ${s}\`.` })
+  uit.push({ rol: null, voor: -1, terwijl: -1, teller: [null, null], uit: [], tekst: `Twee programma's die allebei aftellen van ${s} naar 1. Links een \`for\`, rechts een \`while\`. Elke lus heeft drie onderdelen: de **start**, de **voorwaarde** en de **stap**.` })
+  uit.push({ rol: 'begin', voor: 1, terwijl: 1, teller: [s, s], uit: [], tekst: `**Start.** De teller wordt ${s}. Bij \`for\` doet \`range(${s}, 0, -1)\` dat: die levert de getallen ${s} tot en met 1. Bij \`while\` moet je het zelf doen met \`teller = ${s}\`.` })
   for (let t = s; t >= 1; t--) {
-    uit.push({ rol: 'stop', voor: 1, terwijl: 2, teller: [t, t], uit: [...gedrukt], tekst: `**Stop?** Bij \`for\`: is er nog een getal over in de range? Ja, ${t}. Bij \`while\` staat de vraag in de regel zelf: \`${t} > 0\` is waar, dus de lus gaat door.` })
+    uit.push({ rol: 'stop', voor: 1, terwijl: 2, teller: [t, t], uit: [...gedrukt], tekst: `**Voorwaarde.** Bij \`for\`: is er nog een getal over in de range? Ja, ${t}. Bij \`while\`: \`${t} > 0\` is waar, dus de lus gaat door.` })
     gedrukt.push(String(t))
-    uit.push({ rol: 'werk', voor: 2, terwijl: 3, teller: [t, t], uit: [...gedrukt], tekst: `**Werk.** De inhoud van de lus draait één keer: \`print(teller)\` laat ${t} zien.` })
+    uit.push({ rol: 'werk', voor: 2, terwijl: 3, teller: [t, t], uit: [...gedrukt], tekst: `**Blok.** Het blok draait één keer: \`print(teller)\` laat ${t} zien.` })
     const volgende = t - 1
     uit.push({ rol: 'vernieuw', voor: 1, terwijl: 4, teller: [volgende >= 1 ? volgende : t, volgende], uit: [...gedrukt],
       tekst: volgende >= 1
-        ? `**Volgende.** De teller wordt ${volgende}. Bij \`for\` pakt de lus zelf het volgende getal uit de range. Bij \`while\` moet je dat zelf opschrijven: \`teller = teller - 1\`.`
-        : `**Volgende.** Bij \`while\` wordt de teller ${volgende}: \`teller = teller - 1\`. Bij \`for\` komt er geen nieuw getal meer: de range is op.` })
+        ? `**Stap.** De teller wordt ${volgende}. Bij \`for\` pakt de lus zelf het volgende getal uit de range. Bij \`while\` moet je dat zelf opschrijven: \`teller = teller - 1\`.`
+        : `**Stap.** Bij \`while\` wordt de teller ${volgende}: \`teller = teller - 1\`. Bij \`for\` komt er geen nieuw getal meer: de range is op.` })
   }
-  uit.push({ rol: 'stop', voor: 1, terwijl: 2, teller: [1, 0], uit: [...gedrukt], tekst: `**Stop.** Bij \`while\`: \`0 > 0\` is niet waar, dus de lus houdt op. Bij \`for\`: de range is op, dus de lus houdt op. Vergeet je bij \`while\` de vernieuwing, dan is de vraag altijd waar en stopt de lus nooit.` })
-  uit.push({ rol: 'klaar', voor: 3, terwijl: 5, teller: [1, 0], uit: [...gedrukt, 'Lift-off!'], tekst: `Beide programma's laten dezelfde uitvoer zien. Het verschil: bij \`for\` zorgt de lus zelf voor begin, stop en vernieuwing; bij \`while\` schrijf je ze alle drie zelf op.` })
+  uit.push({ rol: 'stop', voor: 1, terwijl: 2, teller: [1, 0], uit: [...gedrukt], tekst: `**Voorwaarde.** Bij \`while\`: \`0 > 0\` is niet waar, dus de lus houdt op. Bij \`for\`: de range is op, dus de lus houdt op. Vergeet je bij \`while\` de stap, dan blijft de voorwaarde waar en stopt de lus nooit.` })
+  uit.push({ rol: 'klaar', voor: 3, terwijl: 5, teller: [1, 0], uit: [...gedrukt, 'Start!'], tekst: `Beide programma's laten dezelfde uitvoer zien. Bij \`for\` regelt de lus zelf de start, de voorwaarde en de stap; bij \`while\` schrijf je ze alle drie zelf op.` })
   return uit
 })
 const stap = computed(() => Math.min(beelden.value.length - 1, Math.max(0, ($clicks.value ?? 0) - props.at + 1)))
 const b = computed(() => beelden.value[stap.value])
 
-const codeVoor = computed(() => [`for teller in range(${n.value}, 0, -1):`, '    print(teller)', 'print("Lift-off!")'])
-const codeTerwijl = computed(() => [`teller = ${n.value}`, 'while teller > 0:', '    print(teller)', '    teller = teller - 1', 'print("Lift-off!")'])
+const codeVoor = computed(() => [`for teller in range(${n.value}, 0, -1):`, '    print(teller)', 'print("Start!")'])
+const codeTerwijl = computed(() => [`teller = ${n.value}`, 'while teller > 0:', '    print(teller)', '    teller = teller - 1', 'print("Start!")'])
 const rolVoorRegel = (kant: 'voor' | 'terwijl', i: number): Rol | null => {
   if (b.value.rol === null || (kant === 'voor' ? b.value.voor : b.value.terwijl) !== i + 1) return null
   return b.value.rol
 }
-const LABEL: Record<Rol, string> = { begin: 'begin', stop: 'stop?', vernieuw: 'volgende', werk: 'werk', klaar: 'klaar' }
+const LABEL: Record<Rol, string> = { begin: 'start', stop: 'door?', vernieuw: 'stap', werk: 'blok', klaar: 'klaar' }
 const delen = computed(() => b.value.tekst.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter(Boolean).map((t) => (
   t.startsWith('`') ? { k: 'c', t: t.slice(1, -1) } : t.startsWith('**') ? { k: 'b', t: t.slice(2, -2) } : { k: 't', t })))
 </script>

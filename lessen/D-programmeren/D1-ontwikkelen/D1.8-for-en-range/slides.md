@@ -356,16 +356,16 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna werk
 
 # Nu jij: werk verder op het werkblad
 
-- Havo 2, 3, 4a. Vwo 3, 4, 6a
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 7 of 8
+- Havo: 2, 3 en 4a. Vwo: 3, 4 en 6a
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 4e of 7
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 8).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4e of 7).
 Wie bij controle 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 en 4a zijn op papier. Opdracht 3 en 4b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: range(1, 10) voor 1 tot en met 10, de dubbele punt vergeten, en totaal = 0 in het blok zetten.
