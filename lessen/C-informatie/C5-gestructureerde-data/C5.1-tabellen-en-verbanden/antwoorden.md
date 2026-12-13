@@ -6,13 +6,13 @@ Alles is nagerekend met Python 3 (`sqlite3` en `schooldata.py`) op `schooldb.sql
 
 **a.** (T1) Vier regels: nummer 1, 2, 3 en 19. Wie 3 zegt, mist regel 19 (Sam heeft ook een cijfer in november).
 
-**b.** (T1) Tien regels: nummer 1, 4, 7, 10, 12, 15, 19, 20, 21 en 22 (alle regels met Wiskunde). Samen 14 aanpassingen.
+**b.** (T1) Tien regels: nummer 1, 4, 7, 10, 12, 15, 19, 20, 21 en 22 (alle regels met Wiskunde). Met a erbij zijn het 14 aanpassingen.
 
-**c.** (I) Sam woont dan op sommige regels in Zeist en op een andere in Bunnik: de lijst spreekt zichzelf tegen en je weet niet meer wat klopt. Het komt doordat hetzelfde feit op meer dan één plek staat. In de losse tabellen pas je Sam op 1 plek aan en de docent ook op 1 plek: 2 aanpassingen.
+**c.** (I) Sam woont dan op drie regels in Bunnik en op één in Zeist: de lijst spreekt zichzelf tegen en je weet niet meer wat klopt. Dat komt doordat hetzelfde feit op meer dan één plek staat. In de losse tabellen pas je Sam op 1 plek aan en de docent ook: 2 aanpassingen.
 
 ## Opdracht 2
 
-(T1) Alle drie de rijen zoek je op met dezelfde drie stappen.
+(T1) Elke rij zoek je op met dezelfde drie stappen.
 
 | cijfer_id | leerling_id | wie? | vak_id | welk vak? | cijfer |
 | --- | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Veelgemaakte fout bij cijfer 24: het cijfer_id (24) zoeken in leerlingen. Er is 
 
 ## Opdracht 4
 
-**a, b en c.** (T2) Voorbeeld van een goed ontwerp (namen mogen anders; de structuur telt):
+**a, b en c.** (T2) Een voorbeeld van een goed ontwerp. Namen mogen anders; het gaat om de opbouw.
 
 | tabel | kolommen | primaire sleutel | verwijzing |
 | --- | --- | --- | --- |
@@ -46,19 +46,19 @@ Veelgemaakte fout bij cijfer 24: het cijfer_id (24) zoeken in leerlingen. Er is 
 | leden | lid_id, naam, woonplaats | lid_id | geen |
 | uitleningen | uitlening_id, lid_id, boek_id, datum | uitlening_id | lid_id wijst naar leden.lid_id; boek_id wijst naar boeken.boek_id |
 
-**d.** (T2) Voorbeeld: boeken (1, Zomerwind, Noor Smit) en (2, Nachtvuur, Daan Bos); leden (1, Sam, Zeist) en (2, Yara, Bunnik); uitleningen (1, lid 1, boek 2, 2026-10-01) en (2, lid 2, boek 2, 2026-10-08). Controleer dat elk lid_id en boek_id in uitleningen echt in de andere tabel staat.
+**d.** (T2) (havo) Voorbeeld: boeken (1, Zomerwind, Noor Smit) en (2, Nachtvuur, Daan Bos); leden (1, Sam, Zeist) en (2, Yara, Bunnik); uitleningen (1, lid 1, boek 2, 2026-10-01) en (2, lid 2, boek 2, 2026-10-08). Controleer dat elk lid_id en boek_id in uitleningen echt in de andere tabel staat.
 
 Veelgemaakte fouten: de titel of naam als primaire sleutel kiezen (kan dubbel voorkomen); in uitleningen de naam van het lid opnieuw opschrijven in plaats van het lid_id (dan staat het feit weer twee keer); alleen één tabel maken.
 
-## Opdracht 5
+## Opdracht 5 (vwo)
 
-**e.** (I) In dit ontwerp 1 rij (het lid in leden). In één grote lijst moet je de woonplaats bij elke uitlening van dat lid aanpassen: 6 rijen, evenveel als dat lid uitleningen heeft.
+**a.** (I) In dit ontwerp 1 rij (het lid in leden). In één grote lijst moet je de woonplaats bij elke uitlening van dat lid aanpassen: 6 rijen, evenveel als dat lid uitleningen heeft.
 
-**f.** (I) De verwijzing wijst naar een rij die niet meer bestaat. Bij die uitlening kun je niet meer zien wie het boek heeft geleend. (Dit voorkomen heet in een database "referentiële integriteit"; dat komt later in H1.6, niet toetsen.)
+**b.** (I) De verwijzing wijst naar een rij die niet meer bestaat. Bij die uitlening kun je niet meer zien wie het boek heeft geleend. (Een database die dat voorkomt, bewaakt de "referentiële integriteit"; dat komt in H1.6 en wordt hier niet getoetst.)
 
-**g.** (I) In leden moet de sleutel elk lid precies één keer aanwijzen. In uitleningen is lid_id geen sleutel maar een verwijzing: één lid mag meerdere boeken lenen, dus dezelfde waarde komt vaker voor. De primaire sleutel van uitleningen is uitlening_id.
+**c.** (I) In leden moet de sleutel elk lid precies één keer aanwijzen. In uitleningen is lid_id geen sleutel maar een verwijzing: één lid mag meerdere boeken lenen, dus dezelfde waarde komt vaker voor. De primaire sleutel van uitleningen is uitlening_id.
 
-## Opdracht 6
+## Opdracht 6 (extra)
 
 **a.** (T1) Uitvoer:
 
@@ -77,7 +77,7 @@ for cijfer in cijfers:
 
 Uitvoer: vier dictionaries, cijfer_id 7, 8, 9 en 20 (4.5, 6.0, 7.0, 6.0).
 
-**c.** (T2)
+**c.** (T2) (vwo)
 
 ```python
 for cijfer in cijfers[:5]:

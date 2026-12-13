@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen en cijfers zijn verzonnen. Bij de opdrachten gebruik je deze drie tabellen.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Bij de opdrachten gebruik je deze drie tabellen.
 
 **leerlingen**
 
@@ -59,7 +57,7 @@ Alle namen en cijfers zijn verzonnen. Bij de opdrachten gebruik je deze drie tab
 
 ## Opdracht 1: één grote lijst
 
-Dit is dezelfde school, maar nu staat alles in één lijst. Op elke regel staat wie het cijfer haalde, waar die leerling woont, welk vak het is en wie dat vak geeft.
+Dit is dezelfde school, maar nu staat alles in één lijst. Elke regel is één cijfer, met de naam en woonplaats van de leerling en het vak met de docent.
 
 | nr | voornaam | woonplaats | vak | docent | cijfer |
 | --- | --- | --- | --- | --- | --- |
@@ -88,15 +86,17 @@ Dit is dezelfde school, maar nu staat alles in één lijst. Op elke regel staat 
 | 23 | Noor | Utrecht | Informatica | Visser | 8.5 |
 | 24 | Ravi | Bunnik | Informatica | Visser | 5.0 |
 
-**a.** Sam verhuist naar Bunnik. Bij hoeveel regels moet je de woonplaats aanpassen? Schrijf de nummers op.
+**a.** Sam verhuist naar Bunnik. Bij welke regels moet je de woonplaats aanpassen? Schrijf de nummers op.
 
 **b.** Docent Smit stopt. De nieuwe docent wiskunde heet De Vries. Bij hoeveel regels pas je de docent aan?
 
-**c.** Je past alles aan, maar je vergeet één regel van Sam. Wat staat er dan in de lijst, en waarom is dat een probleem?
+**c.** Je vergeet bij het aanpassen één regel van Sam. Waarom is dat een probleem?
 
-## Opdracht 2: een cijfer opzoeken (samen)
+## Opdracht 2: een cijfer opzoeken
 
-Gebruik de drie tabellen bovenaan. In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en het vak erbij. Stappen: pak het nummer, zoek het op in de andere tabel, lees de rij.
+In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en het vak erbij in de tabellen bovenaan.
+
+> **Zo zoek je een verwijzing op.** Pak het nummer. Zoek het op in de eerste kolom van de andere tabel. Lees die rij.
 
 | cijfer_id | leerling_id | wie? | vak_id | welk vak? | cijfer |
 | --- | --- | --- | --- | --- | --- |
@@ -104,9 +104,9 @@ Gebruik de drie tabellen bovenaan. In de tabel cijfers staat geen naam en geen v
 | 11 | | | | | |
 | 24 | | | | | |
 
-## Opdracht 3: opzoeken (iedereen)
+## Opdracht 3: zelf opzoeken
 
-**a.** Zoek van deze cijfers op wie ze haalde, voor welk vak en welk cijfer het was.
+**a.** Vul de tabel in.
 
 | cijfer_id | wie? | welk vak? | cijfer |
 | --- | --- | --- | --- |
@@ -114,39 +114,35 @@ Gebruik de drie tabellen bovenaan. In de tabel cijfers staat geen naam en geen v
 | 9 | | | |
 | 20 | | | |
 
-**b.** Noor heeft leerling_id 2. Welke cijfer_id's in de tabel cijfers horen bij Noor? Je moet de hele tabel cijfers doorlopen.
+**b.** Noor heeft leerling_id 2. Welke cijfer_id's horen bij Noor?
 
 **c.** Fenna heeft geen enkel cijfer. Hoe zie je dat in de tabel cijfers?
 
-## Opdracht 4: een bibliotheek ontwerpen (havo)
+## Opdracht 4: een bibliotheek ontwerpen
 
 Een bibliotheek wil bewaren: van elk boek de titel en de schrijver, van elk lid de naam en de woonplaats, en wie welk boek op welke datum heeft geleend.
 
 **a.** Welke tabellen maak je? Geef elke tabel een naam en schrijf de kolommen op.
 
-**b.** Kies bij elke tabel een primaire sleutel. Schrijf die als eerste kolom.
+**b.** Kies bij elke tabel een primaire sleutel. Zet die als eerste kolom.
 
-**c.** Welke kolommen zijn een verwijzing? Naar welke tabel en welke kolom wijzen ze?
+**c.** Welke kolommen zijn een verwijzing? Schrijf op naar welke tabel en welke kolom ze wijzen.
 
-*Huiswerk of extra:*
+**d.** (havo) Schrijf voor elke tabel twee rijen op. Zorg dat elke uitlening wijst naar een lid en een boek die echt in jouw tabellen staan.
 
-**d.** Schrijf twee rijen op voor elke tabel met verzonnen gegevens, zodat een uitlening echt naar een lid en een boek wijst.
+## Opdracht 5: wat gaat er mis? (vwo)
 
-## Opdracht 5: dezelfde bibliotheek, dieper (vwo)
+Gebruik je ontwerp van opdracht 4.
 
-Doe 4a tot en met 4c (de bibliotheek hierboven, zonder 4d) en beantwoord ook:
+**a.** Een lid heeft zes boeken geleend en verhuist. Hoeveel rijen pas je aan in jouw ontwerp? En in één grote lijst, zoals bij opdracht 1?
 
-**e.** Een lid verhuist. Dat lid heeft zes boeken geleend. Hoeveel rijen pas je aan in jouw ontwerp? En in een ontwerp met één grote lijst waar alles steeds opnieuw in staat?
+**b.** Je verwijdert een lid uit de tabel leden. Er staat nog een uitlening met het lid_id van dat lid. Wat is er mis met die verwijzing?
 
-**f.** Je verwijdert een lid uit de tabel leden, maar er staat nog een uitlening met dat lid_id. Wat is er dan mis met de verwijzing?
+**c.** In de tabel leden komt elk lid_id maar één keer voor. In de tabel uitleningen komt hetzelfde lid_id vaker voor. Leg uit waarom dat allebei klopt.
 
-*Huiswerk of extra:*
+## Opdracht 6: opzoeken met Python (extra)
 
-**g.** In de tabel leden mag de primaire sleutel nooit dubbel voorkomen. In de tabel uitleningen komt lid_id wel vaker voor. Leg uit waarom dat allebei klopt.
-
-## Opdracht 6: met Python (huiswerk of extra, computer nodig)
-
-Zet `schooldata.py` en `schooldb.sql` in dezelfde map als je programma. Met `lees_tabel("cijfers")` krijg je de tabel als lijst van dictionaries, zoals in D1.17.
+Zet `schooldata.py` en `schooldb.sql` in dezelfde map als je programma. Met `lees_tabel("cijfers")` krijg je de tabel als lijst van dictionaries.
 
 ```python
 from schooldata import lees_tabel
@@ -158,8 +154,8 @@ print(len(cijfers))
 print(cijfers[0])
 ```
 
-**a.** (traceren) Voorspel wat dit programma print. Voer het daarna uit. Klopte je voorspelling?
+**a.** Wat print dit programma? Voorspel eerst en voer het daarna uit.
 
-**b.** (schrijven) Schrijf een `for`-lus die alleen de cijfers van leerling 3 print (`if`).
+**b.** Schrijf een `for`-lus met een `if` die alleen de cijfers van leerling 3 print.
 
-**c.** (vwo, schrijven) Schrijf een lus die voor de eerste vijf cijfers print: `Sam haalde een 6.5 voor Wiskunde`. Zoek de naam en het vak op met twee kleine lussen of een functie.
+**c.** (vwo) Schrijf een lus die voor de eerste vijf cijfers een zin print, zoals `Sam haalde een 6.5 voor Wiskunde`.
