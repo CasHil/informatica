@@ -158,7 +158,7 @@ Klik 1: "Het doel staat vast: 20 graden." Klik 2: "KP is hoeveel procent vermoge
 Klik 3: "De sensor meldt 17 graden." Klik 4: "Hoe ver zit ik onder het doel? 20 min 17 is 3. Dat is de afwijking."
 Klik 5: "Drie graden maal veertig procent is honderdtwintig procent." Klik 6 en 7: "Meer dan honderd kan een verwarming niet. Dus ik begrens het op honderd."
 Klik 8: "Onder nul kan ook niet, maar hier is het 100, dus dit gebeurt niet." Klik 9: "De regelaar vraagt vol vermogen."
-Nieuw ten opzichte van M2.2: regel geeft nu een vermogen van 0 tot 100 terug, niet 1 of 0. Ik zeg erbij: de afwijking is hier het verschil met het doel, geen Python-fout. Een kamer die al warmer is dan 20 geeft een negatieve afwijking en dus een negatief vermogen: dat begrenzen we op 0 (werkblad opdracht 1e).
+Nieuw ten opzichte van M2.2: regel geeft nu een vermogen van 0 tot 100 terug, niet 1 of 0. Ik zeg erbij: de afwijking is hier het verschil met het doel, geen Python-fout. Een kamer die al warmer is dan 20 geeft een negatieve afwijking en dus een negatief vermogen: dat begrenzen we op 0 (werkblad opdracht 1, rij e).
 Bewust nog niet: KP kiezen, en waar de temperatuur uiteindelijk blijft.
 Ik loop de code regel voor regel na en noem de waarden hardop. Haakt iemand af, dan doet een leerling de stappen met meting 19,5 voordat ik verder klik. Verbinding: elke regel is een stap van de formule op het werkblad.
 -->
@@ -284,7 +284,7 @@ Ik zeg waarop de klas let: de hoogste temperatuur en de afwijking. Een leerling 
 Verbinding: aan/uit uit M2.2 is KP oneindig.
 Ik zeg: "Een kleine KP is soepel maar slordig. Een grote KP is nauwkeurig maar nerveus. Een goede regelaar zoekt een tussenweg."
 Ik vergelijk ook "aan/uit" met KP 400: ze lijken veel op elkaar. Aan/uit is KP oneindig.
-Bewust niet erbij: hoe je de blijvende afwijking toch wegwerkt (werkblad opdracht 4, extra voor vwo).
+Bewust niet erbij: hoe je de blijvende afwijking toch wegwerkt (werkblad opdracht 4, extra).
 De getallen zijn die na 60 minuten, net als in regelaar.py.
 -->
 
@@ -294,17 +294,17 @@ De getallen zijn die na 60 minuten, net als in regelaar.py.
 
 - Basis begint met 2, verdieping met 3
 - Alleen werken, eerste twee minuten zonder hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Maak opdracht 4
 
 <Timer :minuten="8" />
 
 <!--
 BEGELEIDE INOEFENING (0:34 tot 0:38) en ZELFSTANDIG WERKEN (0:38 tot 0:46).
-Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 4).
+Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 4).
 Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij deze KP hoort?" en "Wat is je volgende stap?".
-Eerst opdracht 1 op het werkblad: 1a ik doe (meting 18), 1b wij doen (meting 19,2), 1c, 1d, 1e jij doet. Na 1c en 1d de antwoorden op het wisbordje.
-Ik begin pas met het zelfstandig werken als 1c (100) en 1e (0) bij bijna iedereen goed zijn. Anders doe ik eerst 1e klassikaal: "Meting 21: de kamer is te warm. Wat doet de verwarming?"
+Eerst opdracht 1 op het werkblad: rij a doe ik voor (meting 18), rij b doen we samen (meting 19,2), rij c, d en e doen ze zelf. Na rij c en d de antwoorden op het wisbordje.
+Ik begin pas met het zelfstandig werken als rij c (100) en rij e (0) bij bijna iedereen goed zijn. Anders doe ik eerst rij e klassikaal: "Meting 21: de kamer is te warm. Wat doet de verwarming?"
 Eerst 1f en 1g (1 minuut). Basis: opdracht 2a tot en met 2c (Python, 7 minuten met opstarten). Verdieping: opdracht 3a tot en met 3c op papier (7 minuten). De rest is huiswerk: ongeveer 12 minuten basis, 20 minuten verdieping.
 Zijn er geen computers? Dan lezen de leerlingen bij opdracht 2 de getallen af in de demo van de vorige slide.
 Is er een micro:bit? Dan is opdracht 5 (extra) microbit_kamer.py.
