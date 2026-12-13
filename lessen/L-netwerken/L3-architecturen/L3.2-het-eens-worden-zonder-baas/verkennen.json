@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "dubbel-verkocht-voorkomen",
     "titel": "Dubbel verkocht voorkomen",
-    "intro": "Houden meerdere computers samen een lijst bij zonder baas, dan kunnen ze het oneens worden. Hier houden vijf **knopen** elk een kopie van de lijst bij en zeggen ze ja tegen de eerste die om de laatste concertkaart vraagt. Sam en Noor vragen tegelijk. De **drempel** is het aantal ja's dat je nodig hebt om de kaart te krijgen, en die gaat stap voor stap omhoog van 1 naar 3. Klik op **Volgende** en volg het verhaal.",
+    "intro": "Vijf **knopen** bewaren elk een kopie van de lijst en zeggen ja tegen de eerste die om de laatste concertkaart vraagt. Sam en Noor vragen tegelijk; de **drempel** is het aantal ja's dat je nodig hebt. Klik op **Volgende**: de drempel gaat stap voor stap van 1 naar 3.",
     "begrippen": [
       {
         "term": "Knoop",
@@ -44,7 +44,7 @@
     "dia": 9,
     "slug": "twee-meerderheden-overlappen",
     "titel": "Twee meerderheden overlappen",
-    "intro": "Een meerderheid is meer dan de helft van alle knopen. Twee meerderheden uit dezelfde groep kunnen daarom nooit helemaal los van elkaar staan. Hier zie je vijf knopen en twee kopers, Sam en Noor, die allebei ja's van een groep knopen willen. Je zet hun groepen zo ver mogelijk uit elkaar. Klik op **Volgende** en kijk of ze naast elkaar passen.",
+    "intro": "Sam en Noor willen allebei ja's van een groep knopen. Je zet hun groepen zo ver mogelijk uit elkaar. Klik op **Volgende** en kijk of ze naast elkaar passen.",
     "begrippen": [
       {
         "term": "Knoop",
@@ -80,7 +80,7 @@
     "dia": 11,
     "slug": "hoeveel-knopen-mogen-uitvallen",
     "titel": "Hoeveel knopen mogen uitvallen",
-    "intro": "Een groep knopen besluit met een meerderheid. Valt er een knoop uit, dan blijft het aantal ja's dat je nodig hebt hetzelfde, want een meerderheid is meer dan de helft van **alle** knopen, ook die uitgevallen zijn. Klik op **Volgende** om knopen één voor één uit te zetten en kijk wanneer de groep niet meer kan besluiten. Je kunt ook het aantal knopen veranderen.",
+    "intro": "Klik op **Volgende** om knopen een voor een uit te zetten. Kijk wanneer de groep niet meer kan besluiten. Je kunt ook het aantal knopen veranderen.",
     "begrippen": [
       {
         "term": "Knoop",
@@ -119,6 +119,6 @@
         "antwoord": "Nee. 'Nodig' blijft hetzelfde: een meerderheid van alle knopen telt, ook van de uitgevallen."
       }
     ],
-    "kern": "Een meerderheid is meer dan de helft van alle knopen, niet van de knopen die nog werken. Bij n knopen heb je de helft (naar beneden afgerond) plus 1 nodig. De rest mag uitvallen."
+    "kern": "Een meerderheid is meer dan de helft van alle knopen, ook de uitgevallen: bij n knopen is dat n // 2 + 1. De rest mag uitvallen."
   }
 ]
