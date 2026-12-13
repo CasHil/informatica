@@ -14,7 +14,7 @@ Een scenario onderbouwen
 <!--
 Les Q1.5, alleen vwo. Vorige les: Q1.4 (voorspellen, wat doet deze techniek over tien jaar?). Volgende les: Q2.1.
 Klaarleggen: wisbordjes en stiften, blaadjes voor de ontdekking, werkblad Q1.5 (één per leerling), exit-tickets.
-Geen computer nodig. Alle gegevens, apps en scholen zijn verzonnen.
+Geen computer nodig. De app, de scholen en alle getallen zijn voorbeelden.
 -->
 
 ---
@@ -59,7 +59,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:05 tot 0:11). Eerst vraag ik de klas: "Wie heeft een rechte lijn? Een lijn die steeds steiler wordt? Een lijn die afvlakt?" De klas steekt de hand op en ik noteer de aantallen op het bord.
-Klik 1: lineair, elk jaar 70 erbij (160 min 90). In 2036: 860 scholen. Klik 2: exponentieel, elk jaar ongeveer 1,93 keer zoveel (de factor van 2021 naar 2026). In 2028 al meer dan 1000 scholen, en dat kan niet: er zijn er maar 1000. Klik 3: verzadiging, er is een grens van 400 (budget en lessen); komt het in 2036 uit op 400. Alle drie passen bij de zes punten (of komen er dichtbij).
+Klik 1: lineair, elk jaar 70 erbij (160 min 90). In 2036: 860 scholen. Klik 2: exponentieel, elk jaar ongeveer 1,93 keer zoveel (de factor van 2021 naar 2026). In 2029 al meer dan 1000 scholen, en dat kan niet: er zijn er maar 1000. Klik 3: verzadiging, er is een grens van 400 (budget en lessen); in 2036 komt die uit op 400. Alle drie passen bij de zes punten (of komen er dichtbij).
 Ik zeg waarop de klas let: waar elke lijn in 2036 uitkomt en welke aanname erbij hoort. Na klik 4 verklaart een leerling waarom de exponentiële lijn onmogelijk is, en een tweede leerling zegt dat in eigen woorden na.
 Ik vraag: "Welke is de goede?" De klas stemt en verdedigt haar keuze. Pas daarna doe ik klik 4: de aannames.
 De ontdekking: de gegevens geven geen antwoord. De aanname geeft het antwoord.
@@ -108,7 +108,7 @@ clicks: 5
 <Kwadrant />
 
 <!--
-UITLEG stap 1 en VOORDOEN (0:13 tot 0:19). Eén nieuw idee: een scenario ontstaat uit twee onzekerheden die van grote invloed zijn. De app uit de ontdekking is Leerhulp (verzonnen).
+UITLEG stap 1 en VOORDOEN (0:13 tot 0:19). Eén nieuw idee: een scenario ontstaat uit twee onzekerheden die van grote invloed zijn. De app uit de ontdekking is de leerhulp-app.
 Ik denk hardop: "Wat weet ik niet, en wat verandert er dan veel? Dat het gebruik groeit, weet ik al min of meer. Maar twee dingen weet ik echt niet."
 Klik 1: "Eerste onzekerheid: blijft de app betrouwbaar, of maakt hij vaak fouten? Dat weet niemand, en het verandert veel: wie vertrouwt hem dan nog? Tweede onzekerheid: wie betaalt, de school voor iedereen of de ouders zelf? Dat weet niemand, en het verandert wie hem krijgt. Deze twee zet ik tegenover elkaar."
 Klik 2: "Fouten en de school betaalt: overal dezelfde fouten. De maker wint en wie blind vertrouwt, verliest."
@@ -250,10 +250,10 @@ Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 3a samen met de klas
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 2 en 3, eigen assen
+- Opdracht 2a of 2b, dan opdracht 3
+- Uitdaging: 2b en ook 3c
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -265,7 +265,7 @@ Klaar? Dan maak je opdracht 4. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 3a klassikaal en kort ik het zelfstandig werken in tot 8 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4). Wie bij controle 2 tot en met 4 onder de 80% zat, werkt eerst met mij aan opdracht 3a.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4). Wie bij controle 2 tot en met 4 onder de 80% zat, werkt eerst met mij aan opdracht 3a.
 Ik loop rond en begin bij wie bij controle 2 of 4 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?"
 Alles gaat op papier. Opdracht 5 (Python) is huiswerk voor de verdieping.
 -->

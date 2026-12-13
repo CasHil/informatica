@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Zes jaar verzonnen gegevens (scholen die een leerhulp-app gebruiken, van de 1000 scholen in de regio)
+ * Zes jaar voorbeeldgegevens (scholen die een leerhulp-app gebruiken, van de 1000 scholen in de regio)
  * en drie lijnen die er allemaal doorheen passen maar anders doorlopen.
  * Klik 1: lineair (elk jaar evenveel erbij), klik 2: exponentieel (elk jaar evenveel keer zoveel, afgekapt bij 1000),
  * klik 3: verzadiging (er is een grens van 400), klik 4: de aannames onder de grafiek.
@@ -12,7 +12,7 @@ import { useSlideContext } from '@slidev/client'
 const { $clicks } = useSlideContext()
 const c = computed(() => $clicks.value ?? 0)
 
-const data = [6, 12, 25, 48, 90, 160] // 2021 tot en met 2026 (verzonnen)
+const data = [6, 12, 25, 48, 90, 160] // 2021 tot en met 2026
 // Narrow stage (/vis/ on a phone): a narrower drawing, so its text keeps its size.
 const breedte = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const B = computed(() => (breedte.value < 700 ? 430 : 880))

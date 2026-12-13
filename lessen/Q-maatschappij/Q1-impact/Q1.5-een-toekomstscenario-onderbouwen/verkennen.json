@@ -17,7 +17,7 @@
         "uitleg": "De groei stopt bij een grens, omdat er niet meer mensen of scholen zijn die mee kunnen doen."
       }
     ],
-    "intro": "Je ziet een tijdje hoe iets groeit en wilt voorspellen hoe het verder gaat. Maar dezelfde gegevens passen bij meerdere lijnen die daarna heel anders doorlopen. De punten zijn het aantal scholen (verzonnen) dat een leerhulp-app gebruikt, van de 1000 scholen in de regio, van 2021 tot en met 2026. Met **Volgende** komen er drie lijnen bij die allemaal door de punten gaan, maar daarna anders doorlopen.",
+    "intro": "Dezelfde gegevens kunnen passen bij lijnen die daarna heel anders doorlopen. De punten zijn het aantal van de 1000 scholen in de regio dat een leerhulp-app gebruikt, van 2021 tot en met 2026. Klik op **Start** en daarna op **Volgende**: er komen drie lijnen bij die allemaal door de punten gaan.",
     "stappen": 4,
     "onderschriften": [
       "Zes punten: het aantal scholen met de app in 2021 tot en met 2026 (6, 12, 25, 48, 90 en 160). De verticale streep is nu. Wat gebeurt er hierna?",
@@ -60,7 +60,7 @@
         "uitleg": "Moeten twee dingen allebei gebeuren, dan vermenigvuldig je hun kansen. 80% keer 80% is 0,8 × 0,8 = 0,64, dus 64%."
       }
     ],
-    "intro": "Een verhaal over de toekomst bestaat vaak uit schakels: eerst gebeurt dit, dan dat, dan dat. Het hele verhaal gebeurt alleen als alle schakels gebeuren. Hier heeft elke schakel 80% kans, als de vorige is gebeurd. Met **Volgende** voeg je een schakel toe en zie je onder de keten wat de kans op het hele verhaal is.",
+    "intro": "Een verhaal over de toekomst gebeurt alleen als alle schakels gebeuren. Hier heeft elke schakel 80% kans, als de vorige gebeurd is. Klik op **Start** en daarna op **Volgende**: er komt steeds een schakel bij, en onder de keten zie je de kans op het hele verhaal.",
     "stappen": 5,
     "onderschriften": [
       "Nog geen schakels. Elke schakel die je toevoegt, heeft 80% kans als de vorige is gebeurd.",
