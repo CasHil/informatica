@@ -2,7 +2,7 @@
 
 Alle uitkomsten zijn uitgevoerd op `filmhuis.sql` (SQLite 3, via Python `sqlite3`). Zonder `ORDER BY` ligt de volgorde van de rijen niet vast. Bij een vraag zijn meer goede queries mogelijk (bijvoorbeeld `JOIN ... USING` of een andere volgorde van de JOIN's); kijk naar het resultaat en de controle, niet naar de letters van de query.
 
-## Opdracht 1: samen
+## Opdracht 1: van vraag naar query
 
 **1.1** (T1) Vier vragen: zien: titel en duur; staat in: `films`; rijen: duur boven 120 minuten; tellen of ordenen: geen.
 

@@ -1,5 +1,4 @@
--- schooldb.sql: een kleine, verzonnen schooldatabase voor unit C5.
--- Alle namen en cijfers zijn verzonnen.
+-- schooldb.sql: een kleine schooldatabase voor unit C5.
 -- Gebruik (SQLite):
 --   sqlite3 school.db < schooldb.sql
 -- of in Python:
