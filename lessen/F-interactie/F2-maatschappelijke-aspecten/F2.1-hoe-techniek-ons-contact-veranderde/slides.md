@@ -13,7 +13,7 @@ Hoe techniek ons contact veranderde
 
 <!--
 Les F2.1. Vorige les: F1.3 (een interface beoordelen). Volgende les: F2.2 (aandacht, algoritmen en sociale media).
-Klaarleggen: per tweetal één kaartenset (werkblad, deel A, geknipt), wisbordjes en stiften, werkblad F2.1 (één per leerling), exit-tickets.
+Klaarleggen: per tweetal één kaartenset (de kaarten van het werkblad, geknipt), wisbordjes en stiften, werkblad F2.1 (één per leerling), exit-tickets.
 -->
 
 ---
@@ -52,8 +52,8 @@ Zes middelen: brief, telegram, telefoon, sms, chat en videobellen.
 Leg de zes kaarten met je buurman of buurvrouw van oud naar nieuw.
 
 <!--
-ONTDEKKEN ronde 1 (0:03 tot 0:06). Ik deel de kaartensets uit (werkblad deel A). De kaarten hebben nog geen jaartal.
-Ze gokken: dat mag. Ik laat ze hun volgorde onderaan het werkblad (opdracht A1) opschrijven voordat ik klik.
+ONTDEKKEN ronde 1 (0:03 tot 0:06). Ik deel de kaartensets uit (de kaarten van het werkblad). De kaarten hebben nog geen jaartal.
+Ze gokken: dat mag. Ik laat ze hun volgorde bij opdracht 1 van het werkblad opschrijven voordat ik klik.
 Ik zeg nog niets over snelheid, bereik of blijvendheid.
 -->
 
@@ -83,7 +83,7 @@ Chat is vanaf de jaren negentig op de computer, videobellen vanaf ongeveer 2003;
 | Blijvendheid: wat blijft er? | niets | bij jullie | ook bij een bedrijf |
 
 <!--
-ONTDEKKEN ronde 2 (0:07 tot 0:13). Per vraag leggen de tweetallen de kaarten in een rij van laag naar hoog (werkblad opdracht A2).
+ONTDEKKEN ronde 2 (0:07 tot 0:13). Per vraag leggen de tweetallen de kaarten in een rij van laag naar hoog (werkblad opdracht 2).
 Kaarten met hetzelfde niveau leggen ze onder elkaar. Ze schrijven per kaart een cijfer 1, 2 of 3 in de tabel.
 Ik loop rond en luister: "Waarom leg je telefoon hier?" Ik geef geen antwoorden. De tijdlijn onthult ze straks.
 Vragen die helpen: "Wat staat er op de kaart waaruit je dat haalt?" "Wat verandert er als de ander niet thuis is?"
@@ -358,7 +358,7 @@ Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, b
 Wie 2 bij snelheid schrijft, denkt aan wachten op antwoord: het bericht is er wel in seconden.
 Wie 1 bij bereik schrijft, denkt aan een adres als een huisadres. Een e-mailadres hoort bij een persoon.
 Klik: de vraag waarom het toch anders voelt. Mogelijke antwoorden: formeler, minder snel een antwoord verwacht, andere gewoontes. Dat is stap 4: gewoontes, niet techniek.
-Heeft minder dan 80% de drie cijfers goed, dan zet ik nog een middel op het bord (voicemail) en doe ik het voor met de drie vragen. Wie twijfelt, doet B1 samen met mij.
+Heeft minder dan 80% de drie cijfers goed, dan zet ik nog een middel op het bord (voicemail) en doe ik het voor met de drie vragen. Wie twijfelt, doet opdracht 3 samen met mij.
 Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewoon. Een uitvinding is nog geen gebruik. Dat is historisch perspectief.
 -->
 
@@ -366,19 +366,19 @@ Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewo
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: B1 en B3. Vwo: B3, B4.
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht C. Ik kijk mee.
+- Havo: opdracht 3 en 5
+- Vwo: opdracht 5 en 6
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 5d
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:47). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route; begin met B1 als e-mail lastig was), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht C).
-Ik loop eerst langs de tweetallen die bij controle 5 twijfelden. Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan B1. Ik vraag "Hoe controleer je dat je cijfer bij de kaart past?".
-Havo: B1 3 min, B3 4 min, plus 1 minuut beginnen. Vwo: B3 4 min en het begin van B4, plus 1 minuut beginnen; B2 en B5 zijn huiswerk. Huiswerk: havo B2, B5 en wat niet af is (ongeveer 10 minuten), vwo B2, B5 en wat van B4 niet af is (ongeveer 15 minuten).
-Klaar? Opdracht C op het werkblad.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Vwo begint met opdracht 3 als e-mail lastig was.
+Ik loop eerst langs de tweetallen die bij controle 5 twijfelden. Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3. Ik vraag "Hoe controleer je dat je cijfer bij de kaart past?".
+Havo: opdracht 3 (3 minuten) en 5 (4 minuten), plus 1 minuut beginnen. Vwo: opdracht 5 (4 minuten) en het begin van 6, plus 1 minuut beginnen.
+Huiswerk: havo opdracht 4, 7 en wat niet af is (ongeveer 10 minuten); vwo opdracht 4, 7 en wat van 6 niet af is (ongeveer 15 minuten).
 -->
 
 ---
