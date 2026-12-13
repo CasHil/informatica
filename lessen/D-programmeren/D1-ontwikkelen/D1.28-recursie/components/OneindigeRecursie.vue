@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /**
- * Een functie die zichzelf aanroept zonder makkelijk geval: elke aanroep legt een nieuw kader
+ * Een functie die zichzelf aanroept zonder basisgeval: elke aanroep legt een nieuw kader
  * op de stapel, er komt nooit een antwoord, en na ongeveer 1000 kaders stopt Python met een
- * RecursionError. Met `basisgeval="ja"` staat er een makkelijk geval in (`if n == 0: return`) en
+ * RecursionError. Met `basisgeval="ja"` staat er een basisgeval in (`if n == 0: return`) en
  * loopt de stapel na vier aanroepen weer leeg. Acht stappen. Het beeld hangt alleen af van het
  * kliknummer.
  *
@@ -49,7 +49,7 @@ const TEKST = computed(() => {
   const s = stap.value
   if (metBasis.value) {
     return [
-      'Dit is een recursieve functie mét een makkelijk geval: bij `n == 0` doet hij niets meer. We roepen `aftellen(3)` aan.',
+      'Dit is een recursieve functie mét een basisgeval: bij `n == 0` doet hij niets meer. We roepen `aftellen(3)` aan.',
       '`aftellen(3)` krijgt een kader met `n = 3`, laat 3 zien en roept `aftellen(2)` aan. Het kader van 3 wacht.',
       'Een nieuw kader bovenop, `n = 2`. Het laat 2 zien en roept `aftellen(1)` aan.',
       'Nog een kader: `n = 1`. Het laat 1 zien en roept `aftellen(0)` aan.',
@@ -57,10 +57,10 @@ const TEKST = computed(() => {
       '`return`: het kader van `n = 0` verdwijnt. De functie eronder (`n = 1`) was klaar na zijn aanroep.',
       'Ook het kader `n = 1` is klaar en verdwijnt. Het laat niets meer zien.',
       'Het kader `n = 2` verdwijnt. Nog één kader over.',
-    ][s] ?? 'Het laatste kader (`n = 3`) verdwijnt: de stapel is leeg en het programma is klaar. Dankzij het makkelijke geval stopte de keten na vier aanroepen.'
+    ][s] ?? 'Het laatste kader (`n = 3`) verdwijnt: de stapel is leeg en het programma is klaar. Dankzij het basisgeval stopte de keten na vier aanroepen.'
   }
   return [
-    'Een recursieve functie **zonder** makkelijk geval: `aftellen` roept zichzelf aan en nergens staat dat hij moet stoppen. We roepen `aftellen(3)` aan.',
+    'Een recursieve functie **zonder** basisgeval: `aftellen` roept zichzelf aan en nergens staat dat hij moet stoppen. We roepen `aftellen(3)` aan.',
     '`aftellen(3)` krijgt een kader met `n = 3`, laat 3 zien en roept `aftellen(2)` aan. Dat kader wacht op een antwoord.',
     'Een nieuw kader bovenop, `n = 2`. Het laat 2 zien en roept `aftellen(1)` aan. Het kader van 3 wacht nog steeds.',
     'Kader `n = 1`: het laat 1 zien en roept `aftellen(0)` aan. Er is niets dat de keten stopt, dus ook 0 gaat gewoon door.',
