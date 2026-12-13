@@ -387,20 +387,20 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2, 3. Vwo: 3, 4
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 7. Ik kijk mee
+- Havo: 2 en 3. Vwo: 3 en 4
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 7
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de startwaarde (aantal = 0) in de lus zetten, de print in het blok laten staan zodat er elke ronde iets op het scherm komt, en print(cijfers[cijfer]) omdat de lusvariabele voor een index wordt aangezien.
-Huiswerk havo, ongeveer 25 minuten: opdracht 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 4c, 5 en 6.
+Huiswerk havo, ongeveer 25 minuten: opdracht 3d, 4a tot en met 4d en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4d, 4e, 5 en 6.
 -->
 
 ---
