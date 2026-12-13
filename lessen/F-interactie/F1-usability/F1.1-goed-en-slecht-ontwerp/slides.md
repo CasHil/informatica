@@ -249,18 +249,18 @@ Heeft minder dan 80% het goed, dan maken we samen van klacht C een melding in dr
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2, dan havo 3 of vwo 4
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 5. Ik kijk mee.
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2 en 4
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 5
 
 <Timer :minuten="14" />
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5).
-Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat?".
-Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2 (3 minuten) en 4 (9 minuten). Opdracht 3 voor vwo en 5 voor iedereen is huiswerk.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
+Geen computer nodig. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat?".
+Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2 (3 minuten) en 4 (9 minuten). Huiswerk: opdracht 5 voor iedereen, vwo ook opdracht 3.
 -->
 
 ---
