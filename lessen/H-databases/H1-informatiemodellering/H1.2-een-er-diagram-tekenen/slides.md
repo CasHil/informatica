@@ -14,7 +14,6 @@ Een ER-diagram tekenen
 <!--
 Les H1.2. Vorige les: H1.1 (van verhaal naar model). Volgende les: H1.3 (van model naar tabellen).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.2 (één per leerling), potloden en liniaal en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
-Alle clubs, personen en gegevens zijn verzonnen.
 -->
 
 ---
@@ -70,7 +69,7 @@ const stappen = [
   { kolommen: ['naam'] },
   { kolommen: ['naam', 'geboortejaar'] },
   { kolommen: ['naam', 'geboortejaar', 'woonplaats'] },
-  { kolommen: ['lid_id'], zeg: 'Uniek: elke rij is anders. Het nummer is verzonnen.' },
+  { kolommen: ['lid_id'], zeg: 'Uniek: elke rij is anders. Het nummer is zelf bedacht.' },
 ]
 </script>
 
@@ -79,7 +78,7 @@ const stappen = [
 <!--
 ONTDEKKEN (0:08 tot 0:12). De kolom lid_id is nog verborgen. Ik zeg waarop de klas let: welke rijen nog gelijk zijn. De klas voorspelt eerst: "Werkt naam? Werkt naam met geboortejaar? Alle drie?" Daarna klik ik.
 Klik 1: naam. Drie Sams. Klik 2: naam en geboortejaar. Rij 1 en 4 zijn nog gelijk. Klik 3: ook woonplaats. Nog steeds gelijk: twee echte leden die alles delen.
-Klik 4: het nummer verschijnt. "Wat is er anders aan dit gegeven?" Een leerling zegt: het is verzonnen, en elk lid krijgt een ander nummer.
+Klik 4: het nummer verschijnt. "Wat is er anders aan dit gegeven?" Een leerling zegt: het is zelf bedacht, en elk lid krijgt een ander nummer.
 Vraag door: "Wie bedenkt het nummer? Wat gebeurt er als Sam 2 verhuist?" (het nummer verandert niet). Een leerling legt uit waarom het nummer wel werkt.
 -->
 
@@ -124,7 +123,7 @@ clicks: 1
 
 Een rit heeft een vertrektijd, een bestemming en een spoor.
 
-<Keuze :opties="['De vertrektijd', 'De bestemming', 'Het spoor', 'Geen van deze: verzin een ritnummer']" :goed="3" />
+<Keuze :opties="['De vertrektijd', 'De bestemming', 'Het spoor', 'Geen van deze: bedenk een ritnummer']" :goed="3" />
 
 <!--
 CONTROLE 1 (0:14 tot 0:16), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
@@ -262,7 +261,7 @@ Een vertoning is van één film. Het getal staat bij het kader.
 <Keuze :opties="['Film N, Vertoning 1', 'Film 1, Vertoning N', 'Film N, Vertoning N', 'Film 1, Vertoning 1']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:34), doel 2. Jij doet: de klas kiest eerst alleen op het wisbordje en tekent daarna in werkblad opdracht 2 (onderaan).
+CONTROLE 4 (0:32 tot 0:34), doel 2. Jij doet: de klas kiest eerst alleen op het wisbordje en tekent daarna in werkblad opdracht 2c.
 Goed: B. Bij één vertoning: één film, dus 1 bij Film. Bij één film: veel vertoningen, dus N bij Vertoning.
 Wie A kiest, zet het getal bij het kader waar hij vandaan komt. Wie C of D ziet maar een van de twee kanten.
 Heeft minder dan 80% het goed, dan begin ik nog niet aan opdracht 3. Eerst doen we slide 9, klik 2 en 3, samen met film en vertoning.
@@ -292,16 +291,16 @@ Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde 
 
 - Havo: opdracht 3, 4. Vwo: 3, 5
 - Werk alleen, eerst twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Opdracht 6 is huiswerk.
-Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 let ik op twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c en 2d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 let ik op twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
 -->
 
 ---
