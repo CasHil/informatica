@@ -57,7 +57,7 @@ clicks: 2
 <TaakTest />
 
 <!--
-ONTDEKKEN (0:03 tot 0:09). Dit is de app van een bibliotheek, Leesplein. De zes testers zijn verzonnen.
+ONTDEKKEN (0:03 tot 0:09). Dit is de app van een bibliotheek, Leesplein.
 Klik 0: ik laat de app zien en vertel: een boek houd je vast om het te komen ophalen, dat doe je met de knop Houd vast.
 Klik 1: taak A. Vóór de klik: "Hoeveel van de zes slagen?" Wisbordje, omhoog. Uitkomst: 6 van 6.
 Klik 2: taak B, dezelfde app. Vóór de klik schrijft de klas opnieuw. Uitkomst: 2 van 6. De leerlingen zeggen waarom: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken.
@@ -281,19 +281,19 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% een taak zonder sche
 
 # Maak nu zelf je eigen testplan
 
-- Havo: opdracht 2. Vwo: 2 en 3a
-- De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Tweede taak of opdracht 4
+- Havo: opdracht 2, met de hulpzinnen
+- Vwo: opdracht 2, daarna 3a en 3b
+- De eerste twee minuten werk je alleen
+- Klaar? Schrijf een tweede taak
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders verbeter ik eerst twee taken klassikaal.
-Ik zeg de zes punten: wat (havo opdracht 2 met zinnen, vwo opdracht 2 en 3a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee bij opdracht 2; 3b en 4 zijn huiswerk) en klaar (een tweede taak of opdracht 4).
-Havo: opdracht 2 (11 min). Vwo: opdracht 2 (8 min) en 3a (3 min). Opstarten en lezen: 1 minuut.
+Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik. Klaar? Een tweede taak of opdracht 4.
+Havo: opdracht 2 (11 minuten). Vwo: opdracht 2 (8 minuten), 3a en 3b (3 minuten).
 Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 2 met de zinnen erbij. Ik vraag "Hoe controleer je dat er geen schermwoord in je taak staat?".
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 3b (Python) en 4 (proefronde met iemand thuis) zijn huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Huiswerk: opdracht 4 (proefronde met iemand thuis), voor vwo ook 3c (Python).
 -->
 
 ---
