@@ -44,7 +44,7 @@ Was bij vraag 2 van het exit-ticket van UX1.2 minder dan 80% goed (gevoel stuurt
 Allebei: in 12 tikken 4 sterren. Schrijf A of B.
 
 <!--
-ONTDEKKEN (0:04 tot 0:06). Voorspellen. Beide apps zijn verzonnen en geven in de eerste 12 tikken evenveel sterren.
+ONTDEKKEN (0:04 tot 0:06). Voorspellen. Beide apps geven in de eerste 12 tikken evenveel sterren.
 Iedereen schrijft A of B op en houdt het bordje tegelijk omhoog. Ik tel de verdeling op het bord en zeg niets over het waarom.
 Ik vraag niet "wat is goed", maar bij twee leerlingen kort: "Waarom die?"
 -->
@@ -117,7 +117,7 @@ Een haak bouwt een gewoonte: iets wat je herhaalt zonder na te denken.
 />
 
 <!--
-UITLEG stap 1 (0:14 tot 0:18). Eén nieuw idee: de haak als lus van vier delen. Een haak is een ontwerp dat een gewoonte bouwt; een gewoonte is gedrag dat je herhaalt zonder erbij na te denken (de zin staat onder de kop). Drinkie is een verzonnen app die helpt genoeg water te drinken.
+UITLEG stap 1 (0:14 tot 0:18). Eén nieuw idee: de haak als lus van vier delen. Een haak is een ontwerp dat een gewoonte bouwt; een gewoonte is gedrag dat je herhaalt zonder erbij na te denken (de zin staat onder de kop). Drinkie is een app die helpt genoeg water te drinken.
 Ik klik per deel en stel bij elk deel een vraag. Prikkel: "Wat zet je aan?" Actie: "Wat doe je, kleiner kan niet?" Beloning: "Wat krijg je ervoor?" Investering: "Wat stop je erin, zodat je hem niet zomaar weggooit?"
 Bij de laatste klik komt de lijn terug. De investering maakt de volgende prikkel sterker: een reeks van 12 dagen laat je niet los. Verwijs naar de lus uit F2.2: tonen, meten, meer van wat scoort. Dit is dezelfde gedachte, nu vanuit de gebruiker.
 Het idee komt uit het boek Hooked van Nir Eyal met Ryan Hoover (2014). De namen in het Nederlands zijn van mij.
@@ -193,7 +193,7 @@ clicks: 5
 />
 
 <!--
-VOORDOEN, hardop denken (0:22 tot 0:26). Fotoplek is een verzonnen app om foto's te delen. Ik klik per deel. Ik stel elke keer dezelfde vraag en geef dan het antwoord.
+VOORDOEN, hardop denken (0:22 tot 0:26). Fotoplek is een app om foto's te delen. Ik klik per deel. Ik stel elke keer dezelfde vraag en geef dan het antwoord.
 Klik 1: "Wat zet me aan? Een melding: iemand heeft iets met mijn foto gedaan. Dat is de prikkel."
 Klik 2: "Wat doe ik? Ik open de app. Kleiner kan niet. Dat is de actie, en een gedragsmatig effect."
 Klik 3: "Wat krijg ik? Soms veel likes, soms drie, soms een reactie. Ik weet vooraf niet wat. Variabel dus."
@@ -220,7 +220,7 @@ clicks: 3
 />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30). Wij doen. Looptijd is een verzonnen hardloop-app. Dit is een gewoonte die de gebruiker zelf wil.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30). Wij doen. Looptijd is een hardloop-app. Dit is een gewoonte die de gebruiker zelf wil.
 Voordat ik klik, staan de prikkel en de actie er al. Iedereen schrijft op het wisbordje een beloning of een investering voor Looptijd en zet erbij welk deel het is. Daarna gaan de bordjes omhoog. Ik kies twee antwoorden en vraag: "Is dit een beloning of een investering?" (Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft.)
 Klik 1, 2 en 3 geven het voorbeeld. Een leerling verklaart waarom het deel een beloning of een investering is. Eigen ideeën zijn goed als het deel klopt.
 Heeft minder dan 80% het deel goed, dan zet ik nog één voorbeeld op het bord (een leer-app), steeds met de vragen van slide 7.
@@ -247,7 +247,7 @@ Ik laat ze pas zelfstandig werken als controle 2 tot en met 5 goed gingen.
 
 - Havo 2 en 3, vwo 3 en 4
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 5
 
 <Timer :minuten="14" />
@@ -255,7 +255,7 @@ Ik laat ze pas zelfstandig werken als controle 2 tot en met 5 goed gingen.
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen.
 Havo: opdracht 2 (5 minuten) en 3 (7 minuten). Vwo: opdracht 3 (7 minuten) en 4 (5 minuten). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis, ongeveer 10 minuten) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis, ongeveer 10 minuten) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
 Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik bij opdracht 2 "Hoe weet je dat dit dat deel is?" en bij opdracht 3 en 4 "Hoe controleer je dat?".
 -->
 

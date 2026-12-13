@@ -10,7 +10,9 @@
 
 Controle van de getallen: A heeft sterren op tik 3, 6, 9 en 12, dus de stiltes in de eerste 12 tikken zijn 2, 2, 2, 2 (tik 1 en 2, 4 en 5, 7 en 8, 10 en 11). B heeft sterren op tik 2, 3, 9 en 11, dus de stiltes zijn 1 (tik 1), 5 (tik 4 tot en met 8), 1 (tik 10). Tik 12 is dan al stilte 1. De langste stilte tot tik 12 is dus 2 bij A en 5 bij B.
 
-## Opdracht 2 (T1)
+## Opdracht 2
+
+(T1)
 
 | Zin | Deel | Vast of variabel |
 | --- | --- | --- |
@@ -23,19 +25,19 @@ Controle van de getallen: A heeft sterren op tik 3, 6, 9 en 12, dus de stiltes i
 
 Twijfelgeval: c bevat een vaste en een variabele beloning (het vlammetje is vast, het citaat variabel). Goed antwoord: variabel, omdat je niet weet of er een citaat komt; een leerling die "vast én variabel" schrijft en het uitlegt, heeft het ook goed.
 
-## Opdracht 3 (T2)
+## Opdracht 3
 
-Eigen antwoorden. Controleer per haak:
+(T2) Eigen antwoorden. Controleer bij a dat de gewoonte er een is die de gebruiker zelf wil, en bij b per deel:
 
 - Prikkel: iets wat je aanzet (melding, tijdstip, vriend). Niet: de beloning.
 - Actie: zo klein mogelijk (één tik, één zin). Niet: "oefenen" als hele taak.
 - Beloning: wat je krijgt nadat je het deed; vast of variabel is benoemd en past.
 - Investering: iets wat je erin stopt en wat blijft (reeks, gegevens, vrienden, voortgang). Niet: een beloning.
-- Verwacht effect met een gedragsmatig effect (vaker oefenen) en een affectief effect (trots, nieuwsgierig).
+Bij c: een verwacht effect met een gedragsmatig effect (vaker oefenen) en een affectief effect (trots, nieuwsgierig).
 
-Voorbeeld (woorden oefenen, verzonnen app Woordvuur): prikkel: melding om 19:00; actie: één kaartje omdraaien; beloning: een vlammetje en soms een vraag over een mooi woord (variabel); investering: je woordenlijst en je reeks. Verwachting: "Ik verwacht dat dit bij leerlingen die graag hun reeks houden een gedragsmatig effect (vaker oefenen) en een affectief effect (trots) geeft."
+Voorbeeld (woorden oefenen, app Woordvuur): prikkel: melding om 19:00; actie: één kaartje omdraaien; beloning: een vlammetje en soms een vraag over een mooi woord (variabel); investering: je woordenlijst en je reeks. Verwachting: "Ik verwacht dat dit bij leerlingen die graag hun reeks houden een gedragsmatig effect (vaker oefenen) en een affectief effect (trots) geeft."
 
-## Opdracht 4 (vwo)
+## Opdracht 4
 
 **a.** (T2) Willen: bijvoorbeeld je vrienden zien en erbij horen (affectief: verbonden voelen). Misschien niet willen: steeds weer kijken zonder dat je het wilt (gedragsmatig), of onrust als er geen likes zijn (affectief). Andere goede antwoorden zijn mogelijk.
 
@@ -43,9 +45,9 @@ Voorbeeld (woorden oefenen, verzonnen app Woordvuur): prikkel: melding om 19:00;
 
 **c.** (I) Nee, niet zonder meer. Een hoog getal laat zien dat mensen de app vaak openen, niet of ze dat zelf willen of dat het door de haak komt. Je mist een vergelijking (zonder haak) en je weet niet wat de gebruiker erbij voelt. Een betere toets: twee groepen, één met en één zonder de variabele beloning, en daarna vragen of ze het prettig vonden. Een toetsbare bewering is: "Gebruikers met een variabele beloning openen de app vaker dan gebruikers met een vaste beloning." Of ze dat willen, vraag je apart.
 
-## Opdracht 5 (huiswerk) (T2)
+## Opdracht 5
 
-Eigen antwoorden. Controleer per deel of het bij de app past en of de leerling een eigen oordeel geeft bij "Wil je zelf deze gewoonte?" zonder dat de les daar een vast antwoord op geeft.
+(T2) Eigen antwoorden. Controleer bij a of elk deel bij de app past. Bij b geeft de leerling een eigen oordeel; daar is geen vast antwoord op.
 
 ## Exit-ticket
 
@@ -61,9 +63,9 @@ Veelgemaakte foute antwoorden: "omdat het leuk is" (een oordeel, geen reden); "o
 
 Veelgemaakte foute antwoorden: investering als beloning ("een confetti-animatie"); alleen een gedragsmatig effect zonder affectief effect; het verwacht effect als zekerheid ("de gebruiker wordt blij") zonder "ik verwacht".
 
-**4.** Wat de leerling nog niet snapt. Sorteer op vraag 3. Geen label: dit is geen toetsvraag.
+**4.** Eigen antwoord, zonder label.
 
-## Antwoorden op de controlemomenten
+## Bij de slides
 
 | Moment | Goed | Opmerking |
 | --- | --- | --- |
