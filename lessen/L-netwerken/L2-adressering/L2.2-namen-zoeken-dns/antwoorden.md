@@ -8,7 +8,7 @@ Alle antwoorden zijn met de hand uitgewerkt en de Python-antwoorden zijn uitgevo
 
 **b.** (T1) `mail.fietsclub.example`: loket **P**, **R**, **T**. Adres **203.0.113.51**.
 
-**c.** (T2) `www.bakkerij.test`: loket P zegt voor .test: ga naar loket S. Loket S heeft alleen een regel voor `klas` en niets voor `bakkerij`. Er is geen adres. De browser meldt dat de server niet gevonden is (zoals in E1.7). Veelgemaakt: een adres verzinnen, of bij loket S blijven zoeken terwijl er geen regel is.
+**c.** (T2) `www.bakkerij.test`: loket P zegt voor .test: ga naar loket S. Loket S heeft alleen een regel voor `klas` en niets voor `bakkerij`. Er is geen adres. De browser meldt dat de server niet gevonden is (zoals in E1.7). Veelgemaakt: zelf een adres bedenken, of bij loket S blijven zoeken terwijl er geen regel is.
 
 **d.** (T1) P, R, **U**. Adres **198.51.100.20**.
 
@@ -40,7 +40,9 @@ Veelgemaakte fouten: de berichten tussen jou en de resolver vergeten (dan staat 
 
 **c.** (I) Adressen kunnen veranderen. Als de resolver ze voor altijd onthield, zou hij niet merken dat een site verhuist, en leerlingen zouden naar een oud adres blijven gaan. Ook zou het geheugen onbeperkt groeien. De TTL is het compromis: lang genoeg om verkeer te sparen, kort genoeg om wijzigingen door te laten komen.
 
-**d.** (I) De fietsclub zet de TTL vooraf laag, bijvoorbeeld op 60 seconden, een dag of twee voor de verhuizing (zodat alle oude antwoorden van een uur of dag zijn verlopen). Na de verhuizing kan hij de TTL weer verhogen. Het nadeel van een lage TTL: resolvers moeten vaker rondvragen en de domeinserver krijgt veel meer vragen. Die extra belasting past bij L1.4.
+**d.** (I) De fietsclub zet de TTL vooraf laag, bijvoorbeeld op 60 seconden, een dag of twee voor de verhuizing (zodat alle oude antwoorden van een uur of dag zijn verlopen). Na de verhuizing kan hij de TTL weer verhogen.
+
+**e.** (I) Het nadeel van een lage TTL: resolvers moeten vaker rondvragen en de domeinserver krijgt veel meer vragen. Die extra belasting past bij L1.4.
 
 ## Opdracht 4
 
@@ -80,9 +82,13 @@ None
 
 De naam `www.bakkerij.test` komt uit bij loket `server_test` dat alleen `klas.test` kent: geen adres, het antwoord is `None`.
 
-**b.** (T2) De tweede aanroep drukt niets af (geen `print` van servers) en geeft meteen `198.51.100.21` terug: het antwoord staat in het geheugen. Met een teller `aantal_vragen` die na elke vraag aan een server met 1 omhoog gaat, geeft het programma voor de volgorde `www.fietsclub.example`, dezelfde naam nog eens, `mail.fietsclub.example` de tellerstanden 3, 3 en 6 (de derde naam zit niet in het geheugen en kost dus weer drie vragen).
+**b.** (T1) De uitvoer staat bij a.
 
-**c.** (I) De resolver onthoudt ook de verwijzingen: bij elke verwijzing naar een volgende server bewaart hij in een tweede dictionary welk deel van de naam bij die server hoort (bijvoorbeeld `fietsclub.example` hoort bij `server_fietsclub`). Bij een nieuwe naam begint hij niet bij de wortel, maar bij de langste verwijzing waarmee de naam eindigt. Voor `mail.fietsclub.example` is dat `server_fietsclub`: één vraag. De uitwerking is uitgevoerd: de tellerstanden worden 3, 3, 4 en na `shop.bakkerij.example` 6 (twee vragen, want `server_example` was al bekend).
+**c.** (T2) Zie de beschrijving in de opdracht. Controleer dat `geheugen = {}` buiten de functie staat; anders begint elke aanroep met een leeg geheugen.
+
+**d.** (T2) De tweede aanroep drukt niets af (geen `print` van servers) en geeft meteen `198.51.100.21` terug: het antwoord staat in het geheugen. Wil je het verschil laten tellen: met een teller `aantal_vragen` die na elke vraag aan een server met 1 omhoog gaat, geeft het programma voor de volgorde `www.fietsclub.example`, dezelfde naam nog eens, `mail.fietsclub.example` de tellerstanden 3, 3 en 6 (de derde naam zit niet in het geheugen en kost dus weer drie vragen).
+
+**e.** (I) De resolver onthoudt ook de verwijzingen: bij elke verwijzing naar een volgende server bewaart hij in een tweede dictionary welk deel van de naam bij die server hoort (bijvoorbeeld `fietsclub.example` hoort bij `server_fietsclub`). Bij een nieuwe naam begint hij niet bij de wortel, maar bij de langste verwijzing waarmee de naam eindigt. Voor `mail.fietsclub.example` is dat `server_fietsclub`: één vraag. De uitwerking is uitgevoerd: de tellerstanden worden 3, 3, 4 en na `shop.bakkerij.example` 6 (twee vragen, want `server_example` was al bekend).
 
 ## Exit-ticket
 

@@ -2,13 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Zo werkt het zoeken in alle opdrachten:
-
-- Een naam lees je **van rechts naar links**. De resolver begint bij de wortelserver, dan de server van het topniveau (zoals `.example`), dan de server van het domein.
-- Een loket geeft een **verwijzing** (naar een volgend loket) of een **adres**.
-- Een resolver **onthoudt** wat hij leert, zo lang als de TTL zegt.
+> **Zo zoek je een naam op.** Lees de naam **van rechts naar links**. De resolver vraagt eerst de wortelserver, dan de server van het topniveau (zoals `.example`), dan de server van het domein. Elk loket geeft een **verwijzing** naar een volgend loket of een **adres**. De resolver **onthoudt** wat hij leert, zo lang als de TTL zegt.
 
 ## De loketten
 
@@ -27,19 +21,21 @@ Zo werkt het zoeken in alle opdrachten:
 | www | 198.51.100.20 |
 | shop | 198.51.100.21 |
 
-## Opdracht 1: zoeken in de loketten
+## Opdracht 1: zoek namen op in de loketten
 
-**a.** Zoek `shop.bakkerij.example`. Begin bij loket P. Schrijf de loketten in volgorde en het adres op.
-
-Volgorde: .......... Adres: ..............
-
-**b.** Zoek `mail.fietsclub.example`.
+**a.** Zoek `shop.bakkerij.example` op, te beginnen bij loket P. Schrijf de loketten in volgorde en het adres op.
 
 Volgorde: .......... Adres: ..............
 
-**c.** Zoek `www.bakkerij.test`. Wat gebeurt er? Welk loket kan niets met de naam, en wat meldt je browser dan?
+**b.** Zoek `mail.fietsclub.example` op.
 
-**d.** Extra oefening, de eerste twee loketten staan er al. Zoek `www.bakkerij.example`.
+Volgorde: .......... Adres: ..............
+
+**c.** Zoek `www.bakkerij.test` op.
+
+Hier stopt het zoeken: loket .......... Je browser meldt: ......................................
+
+**d.** Zoek `www.bakkerij.example` op. De eerste twee loketten staan er al.
 
 Volgorde: P, R, .......... Adres: ..............
 
@@ -47,15 +43,17 @@ Volgorde: P, R, .......... Adres: ..............
 
 De resolver van school heeft een leeg geheugen. Tel elke vraag en elk antwoord apart, ook tussen jou en de resolver. Het zoeken van `www.fietsclub.example` kostte zo 8 berichten (4 vragen, 4 antwoorden).
 
-**a.** Iemand vraagt `www.bakkerij.example`. Hoeveel berichten?
+**a.** Iemand vraagt `www.bakkerij.example`. Hoeveel berichten zijn dat? ........
 
-**b.** Direct daarna vraagt iemand anders dezelfde naam. Hoeveel berichten?
+**b.** Direct daarna vraagt iemand anders dezelfde naam. Hoeveel berichten zijn dat? ........
 
-**c.** Daarna vraagt iemand `shop.bakkerij.example`. De resolver onthield dat loket U bij bakkerij.example hoort. Hoeveel berichten, en welke servers slaat hij over?
+**c.** Daarna vraagt iemand `shop.bakkerij.example`. De resolver onthield dat loket U bij bakkerij.example hoort. Hoeveel berichten zijn dat? ........
 
-**d.** Daarna vraagt iemand `www.fietsclub.example`. De resolver kent loket R (voor .example) al. Hoeveel berichten?
+Servers die hij overslaat: ......................................
 
-## Opdracht 3: de TTL
+**d.** (vwo) Daarna vraagt iemand `www.fietsclub.example`. De resolver kent loket R (voor .example) al. Hoeveel berichten zijn dat? ........
+
+## Opdracht 3: zoek uit wat de TTL doet
 
 Een resolver leert om **14:00** het adres van www.fietsclub.example: 203.0.113.50. De TTL is **600 seconden** (10 minuten). Om **14:03** krijgt de fietsclub het adres 203.0.113.60.
 
@@ -67,19 +65,23 @@ Een resolver leert om **14:00** het adres van www.fietsclub.example: 203.0.113.5
 | Daan | 14:09 | |
 | Sam | 14:12 | |
 
-**b.** Hoe laat is het adres bij deze resolver zeker overal bijgewerkt?
+**b.** Vanaf hoe laat geeft deze resolver zeker het nieuwe adres? ........
 
-**c.** Waarom kan de resolver niet gewoon alle adressen voor altijd onthouden?
+**c.** Leg uit waarom de resolver niet alle adressen voor altijd onthoudt.
 
-**d.** De fietsclub gaat morgen verhuizen en wil dat iedereen snel het nieuwe adres krijgt. Wat kan de fietsclub vandaag met de TTL doen? Wat is het nadeel?
+De fietsclub gaat morgen verhuizen en wil dat iedereen snel het nieuwe adres krijgt.
 
-## Opdracht 4: waarom niet één groot boek? (havo)
+**d.** (extra) Wat kan de fietsclub vandaag met de TTL doen?
+
+**e.** (extra) Wat is daarvan het nadeel?
+
+## Opdracht 4: leg uit waarom DNS niet één groot boek is (havo)
 
 **a.** Noem twee problemen als alle namen van de wereld in één DNS-boek op één computer stonden. (Denk aan de wachtrij van les L1.4 en aan wat er gebeurt als die computer uitvalt.)
 
-**b.** Welk probleem lost het geheugen van de resolver op?
+**b.** Schrijf op welk probleem het geheugen van de resolver oplost.
 
-## Opdracht 5: soorten antwoorden (vwo; havo extra)
+## Opdracht 5: herken soorten antwoorden (vwo)
 
 Een domeinserver geeft niet alleen adressen. Elk antwoord heeft een soort.
 
@@ -95,11 +97,11 @@ Een domeinserver geeft niet alleen adressen. Elk antwoord heeft een soort.
 
 Betekenissen: **a** de mailserver van het domein; **b** welke server over het domein gaat (een verwijzing); **c** een IPv4-adres bij de naam; **d** een andere naam voor dezelfde computer; **e** een IPv6-adres bij de naam.
 
-**b.** In de loketten van dit werkblad is `fietsclub` in loket R een verwijzing en `www` in loket T een adres. Welke soort is elk?
+**b.** In de loketten van dit werkblad is `fietsclub` in loket R een verwijzing en `www` in loket T een adres. Schrijf bij allebei de soort op.
 
 **c.** Een domeinserver antwoordt op `www.fietsclub.example`: "dat is een andere naam voor `webhost.fietsclub.example`". Wat moet de resolver nu nog doen voor hij jou een adres kan geven?
 
-## Opdracht 6: Python (huiswerk)
+## Opdracht 6: bouw een resolver in Python (extra)
 
 Je hebt een computer met Python nodig. Dit programma is de resolver van de loketten. Je kent dictionaries uit D1.16.
 
@@ -129,8 +131,12 @@ print(zoek("shop.bakkerij.example"))
 print(zoek("www.bakkerij.test"))
 ```
 
-**a.** (traceren) Voorspel wat het programma afdrukt. Voer het dan uit.
+**a.** Voorspel wat het programma afdrukt.
 
-**b.** (schrijven) Voeg onder `servers` een regel `geheugen = {}` toe, en laat `zoek` eerst kijken of `naam in geheugen` staat (dan `return geheugen[naam]`) en na het zoeken `geheugen[naam] = server` doen. Roep `zoek("shop.bakkerij.example")` twee keer aan. Wat is nu anders aan de tweede aanroep?
+**b.** Voer het programma uit en vergelijk de uitvoer met je voorspelling.
 
-**c.** (vwo, uitleggen) Hoe zorg je dat de resolver ook onthoudt welke server bij `fietsclub.example` hoort, zodat `mail.fietsclub.example` na `www.fietsclub.example` maar één vraag kost? Schrijf het in woorden.
+**c.** Geef de resolver een geheugen. Zet onder `servers` de regel `geheugen = {}`. Laat `zoek` eerst kijken of `naam in geheugen` staat (dan `return geheugen[naam]`), en laat het na het zoeken `geheugen[naam] = server` doen.
+
+**d.** Roep `zoek("shop.bakkerij.example")` twee keer aan. Wat is anders aan de tweede aanroep?
+
+**e.** (vwo) De resolver moet ook onthouden welke server bij `fietsclub.example` hoort. Dan kost `mail.fietsclub.example` na `www.fietsclub.example` maar één vraag. Beschrijf in woorden hoe je dat bouwt.
