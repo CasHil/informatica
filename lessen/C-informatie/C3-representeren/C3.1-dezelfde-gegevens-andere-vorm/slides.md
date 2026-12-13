@@ -292,15 +292,15 @@ Controle: de dictionary is {"Zomerwind": 2011, "Nachtvuur": 2019, "Maanbrug": 20
 
 - Havo: 3 en 4. Vwo: 3 en 5.
 - Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst kaart, dan buur, dan ik
+- Hulp: eerst je buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
-Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Opdracht 4 en 5 op papier of in Python (computer opstarten kost 3 minuten, dus papier is de norm; typen kan thuis).
+Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
+Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Iedereen werkt op papier; typen kan thuis. Vwo maakt opdracht 4 thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.
 -->
 
