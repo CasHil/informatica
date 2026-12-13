@@ -45,22 +45,22 @@ const fmt = (x: number) => new Intl.NumberFormat('nl-NL', { minimumFractionDigit
 const tekst = computed(() => {
   const s = stap.value
   const r = ritten.value
-  if (s === 0) return 'Een computer kan niet echt dobbelen. Hij rekent getallen uit die willekeurig lijken, en begint daarbij bij één startgetal: het zaad. Hier trekt een rit vijf getallen, voor vijf stoplichten. Onder 1/3 is een licht rood.'
-  if (s === 1) return `Rit 1 met zaad ${r[0].zaad}: de vijf getallen hierboven. ${r[0].wacht === 0 ? 'Geen enkel licht is rood.' : `${r[0].wacht} ${r[0].wacht === 1 ? 'licht is' : 'lichten zijn'} rood (onder 0,333): ${r[0].wacht} ${r[0].wacht === 1 ? 'minuut' : 'minuten'} wachten.`}`
+  if (s === 0) return 'Een computer kan niet echt dobbelen. Hij rekent getallen uit die willekeurig lijken, en begint daarbij bij één startgetal: de seed. Hier trekt een rit vijf getallen, voor vijf stoplichten. Onder 1/3 is een licht rood.'
+  if (s === 1) return `Rit 1 met seed ${r[0].zaad}: de vijf getallen hierboven. ${r[0].wacht === 0 ? 'Geen enkel licht is rood.' : `${r[0].wacht} ${r[0].wacht === 1 ? 'licht is' : 'lichten zijn'} rood (onder 0,333): ${r[0].wacht} ${r[0].wacht === 1 ? 'minuut' : 'minuten'} wachten.`}`
   if (s === 2) return gelijk(0, 1)
-    ? `Rit 2 met hetzelfde zaad ${r[1].zaad}: precies dezelfde vijf getallen, en dus dezelfde rit. Het lijkt toeval, maar het is een vaste reeks.`
-    : `Rit 2 met zaad ${r[1].zaad}: andere getallen dan rit 1.`
+    ? `Rit 2 met dezelfde seed ${r[1].zaad}: precies dezelfde vijf getallen, en dus dezelfde rit. Het lijkt toeval, maar het is een vaste reeks.`
+    : `Rit 2 met seed ${r[1].zaad}: andere getallen dan rit 1.`
   if (s === 3) return gelijk(0, 2)
-    ? `Rit 3 met zaad ${r[2].zaad}: dezelfde getallen als rit 1, want het zaad is hetzelfde.`
-    : `Rit 3 met een ander zaad, ${r[2].zaad}: andere getallen, en ${r[2].wacht} ${r[2].wacht === 1 ? 'minuut' : 'minuten'} wachten in plaats van ${r[0].wacht}.`
-  return 'Dus: kies je zelf een zaad, dan kun je een simulatie precies herhalen en het resultaat van een ander nakijken. Wil je juist elke keer een andere rit, dan neem je elke keer een ander zaad (of laat je Python er zelf een kiezen).'
+    ? `Rit 3 met seed ${r[2].zaad}: dezelfde getallen als rit 1, want de seed is hetzelfde.`
+    : `Rit 3 met een andere seed, ${r[2].zaad}: andere getallen, en ${r[2].wacht} ${r[2].wacht === 1 ? 'minuut' : 'minuten'} wachten in plaats van ${r[0].wacht}.`
+  return 'Dus: kies je zelf een seed, dan kun je een simulatie precies herhalen en het resultaat van een ander nakijken. Wil je juist elke keer een andere rit, dan neem je elke keer een andere seed (of laat je Python er zelf een kiezen).'
 })
 </script>
 
 <template>
   <div class="zt">
     <div v-for="(r, i) in ritten" v-show="i < zichtbaar" :key="r.nr" class="zt-rit" :class="{ 'is-nu': stap === i + 1 }">
-      <div class="zt-kop"><b>Rit {{ r.nr }}</b><code>zaad {{ r.zaad }}</code></div>
+      <div class="zt-kop"><b>Rit {{ r.nr }}</b><code>seed {{ r.zaad }}</code></div>
       <div class="zt-getallen">
         <div v-for="(g, k) in r.getallen" :key="k" class="zt-licht" :class="r.rood[k] ? 'is-rood' : 'is-groen'">
           <span class="zt-bol" />
