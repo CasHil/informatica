@@ -2,19 +2,18 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo bouw je een keten vooruit.**
+> - **Eerste gevolg:** wat de techniek direct verandert.
+> - **Vervolggevolg:** wat er verandert doordat mensen iets gaan doen met het eerste gevolg.
+> - **Label:** **zeker** (volgt direct uit de techniek of gebeurt al), **waarschijnlijk** (past bij een trend die al loopt) of **mogelijk** (hangt af van keuzes van mensen of van regels).
+> - **Aanname:** wat waar moet zijn, zodat het gevolg uitkomt. Je schrijft het na "als".
+> - **Signaal:** iets wat je kunt tellen of zien, met een plek en een moment. Daaraan zie je later of je voorspelling klopte.
 
-Zo bouw je een keten (de keten met "dus" uit Q1.1, maar nu vooruit: dat heet voorspellen):
+## Opdracht 1: voorspel samen de gevolgen van een vertaaloortje
 
-- **Eerste gevolg:** wat de techniek direct verandert.
-- **Vervolggevolg:** wat er verandert doordat mensen met het eerste gevolg iets gaan doen.
-- **Label:** zeker (volgt direct uit de techniek of gebeurt al), waarschijnlijk (past bij een trend die al loopt) of mogelijk (hangt af van keuzes van mensen of van regels).
-- **Aanname:** het stuk na "als". Wat moet waar zijn?
-- **Signaal:** iets wat je kunt tellen of zien, met een plek en een moment, waaraan je later ziet of je voorspelling klopt.
+Stel: er bestaat een oortje dat alles wat iemand zegt direct vertaalt in jouw taal, uit elke taal.
 
-## Opdracht 1: samen, een oortje dat live vertaalt
-
-Een oortje vertaalt wat iemand zegt direct in jouw taal, in elke taal. Dat is verzonnen, maar stel dat het kan.
+**a.** Vul de keten in.
 
 | | Gevolg | Label |
 | --- | --- | --- |
@@ -22,15 +21,17 @@ Een oortje vertaalt wat iemand zegt direct in jouw taal, in elke taal. Dat is ve
 | Vervolggevolg 1 | | |
 | Vervolggevolg 2 | | |
 
-Signaal bij je vervolggevolg: ................................................................
+**b.** Schrijf een signaal bij een van je vervolggevolgen. Controleer: staan er een getal of gebeurtenis, een plek en een moment in?
 
-Staat er een getal of gebeurtenis, een plek en een moment in?
+................................................................
 
-## Opdracht 2: de bussenketen labelen (havo in de les, vwo huiswerk)
+## Opdracht 2: label de gevolgen van bussen zonder chauffeur (havo)
 
-Techniek: bussen rijden zonder chauffeur. Geef elk gevolg een label en schrijf de aanname.
+Vwo maakt deze opdracht thuis.
 
-| Gevolg | Label | Aanname (als ...) |
+Stel: bussen rijden zonder chauffeur. Geef elk gevolg een label en schrijf de aanname erbij.
+
+| Gevolg | Label | Aanname (als …) |
 | --- | --- | --- |
 | Een buskilometer wordt goedkoper | | |
 | Er zijn minder buschauffeurs nodig | | |
@@ -38,31 +39,37 @@ Techniek: bussen rijden zonder chauffeur. Geef elk gevolg een label en schrijf d
 | Nieuw werk: meekijken op afstand | | |
 | Over tien jaar rijden alle bussen zonder chauffeur | | |
 
-## Opdracht 3: jouw eigen keten
+## Opdracht 3: bouw je eigen keten
 
-Kies één verzonnen techniek:
+Kies een techniek:
 
 - **A** Een drone brengt pakjes in tien minuten naar je huis.
 - **B** Een slimme bril herkent iedereen op straat en toont zijn naam.
-- **C** Een app die je huiswerk voor je plant, op basis van je agenda en je cijfers.
+- **C** Een app plant je huiswerk, op basis van je agenda en je cijfers.
 
-Teken of schrijf een keten: techniek, minstens één eerste gevolg, minstens twee vervolggevolgen. Zet bij elk gevolg een label.
+**a.** Schrijf of teken een keten: de techniek, een eerste gevolg en minstens twee vervolggevolgen. Zet bij elk gevolg een label.
 
 - Havo: één keten. Schrijf bij elk vervolggevolg een aanname.
-- Vwo: twee takken (twee eerste gevolgen, elk met een vervolggevolg). Schrijf bij elk gevolg een aanname.
+- Vwo: twee takken, elk met een eigen eerste gevolg en een vervolggevolg. Schrijf bij elk gevolg een aanname.
 
-Mijn signaal: ................................................................
+**b.** Schrijf een signaal bij je keten. ................................................................
 
-## Opdracht 4: onzeker en eerlijk (vwo in de les, havo extra)
+## Opdracht 4: zoek het onzekerste gevolg (vwo)
 
-**a.** Welk gevolg in jouw keten is het onzekerst? Wat bepaalt dat: de techniek, de regels of wat mensen kiezen?
+Havo: maak deze opdracht als je klaar bent.
 
-**b.** Noem bij dat gevolg iemand die erbij wint en iemand die erbij verliest (denk aan Q1.1: ook mensen die de techniek niet gebruiken).
+**a.** Welk gevolg in jouw keten is het onzekerst? Hangt dat af van de techniek, van de regels of van wat mensen kiezen?
+
+**b.** Noem bij dat gevolg iemand die wint en iemand die verliest. Denk ook aan mensen die de techniek niet gebruiken.
 
 **c.** Wat zou je moeten zien om te zeggen: "Mijn voorspelling klopte niet"?
 
-## Opdracht 5: interview (huiswerk, ongeveer 15 minuten)
+## Opdracht 5: interview iemand (huiswerk)
 
-Vraag iemand die minstens twintig jaar ouder is: welke techniek veranderde jouw leven het meest? Schrijf op wat die techniek direct veranderde, en wat daardoor weer veranderde. Was dat laatste te voorspellen? Schrijf drie zinnen op.
+Vraag iemand die minstens twintig jaar ouder is dan jij: welke techniek veranderde jouw leven het meest? Schrijf drie zinnen:
 
-Gebruik geen echte namen in je verslag; schrijf "een buurvrouw" of "mijn oma".
+1. Wat veranderde die techniek direct?
+2. Wat veranderde daardoor weer?
+3. Was dat te voorspellen?
+
+Gebruik geen namen; schrijf bijvoorbeeld "mijn oma" of "een buurman".

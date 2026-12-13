@@ -14,7 +14,7 @@ Voorspellen met een keten van gevolgen
 <!--
 Les Q1.4. Vorige les: Q1.3 (Nieuws, bubbels en democratie). Volgende les: Q2.1 (Van wie is het?). Bouwt op Q1.1 (keten met dus, neveneffect). Q1.3 eindigde met: wat betekent dit voor over tien jaar?
 Klaarleggen: wisbordjes en stiften, losse blaadjes (één per leerling) voor het ontdekken, werkblad Q1.4, exit-tickets.
-Alle technieken en personen in deze les zijn verzonnen, behalve de auto: die is een bekend voorbeeld uit de geschiedenis, zonder cijfers.
+De auto is een bekend voorbeeld uit de geschiedenis, zonder cijfers. De andere technieken zijn voorbeelden.
 -->
 
 ---
@@ -255,7 +255,7 @@ Ik zeg: "Wie kan nu zonder mij een keten met drie delen maken? Steek je hand op.
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -267,7 +267,7 @@ Klaar? Dan maak je opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als bij het wij-doen-moment de handen omhoog gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij de controles twijfelden. Havo kiest een techniek uit opdracht 3 en maakt één keten; vwo maakt twee takken en doet opdracht 4.
 Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk. Ik vraag naar de aanpak: "Hoe controleer je dat?"
 -->
@@ -283,7 +283,7 @@ Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk. Ik vraag naar de aanpak
 <!--
 EXIT-TICKET (0:45 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Doel 1, 2 en 3 in die volgorde.
 Goed: eerste gevolg, daarna minstens twee vervolggevolgen, elk met zeker, waarschijnlijk of mogelijk, en een signaal met getal, plek of moment.
-Een slimme bril is verzonnen: hij filmt en toont je alles om je heen. Voorbeeld: "Mensen filmen elkaar zonder dat het opvalt" (zeker), "Winkels vragen een bril af te doen" (mogelijk), signaal: aantal winkels met een bordje.
+De slimme bril filmt en toont je alles om je heen. Voorbeeld: "Mensen filmen elkaar zonder dat het opvalt" (zeker), "Winkels vragen een bril af te doen" (mogelijk), signaal: aantal winkels met een bordje.
 Ik sorteer de briefjes na de les op vraag 3: wie nog geen signaal met een getal, plek of moment kan bedenken, krijgt bij de terugkoppeling een extra voorbeeld. Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met één minuut over goede en slechte signalen.
 -->
 

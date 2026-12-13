@@ -10,7 +10,7 @@
         "uitleg": "Wat er verandert door een techniek. Het eerste gevolg heeft vaak zelf weer gevolgen: de vervolggevolgen."
       }
     ],
-    "intro": "Een nieuwe techniek verandert meer dan je in eerste instantie denkt, want elk gevolg heeft zelf weer gevolgen. Wie iets wil voorspellen, tekent daarom een keten. Links staat een techniek (hier de auto die betaalbaar wordt voor gezinnen), in het midden de eerste gevolgen en rechts de vervolggevolgen. Met **Volgende** komt er steeds één gevolg bij.",
+    "intro": "Een techniek verandert meer dan je eerst denkt: elk gevolg heeft weer gevolgen. Klik op **Start** en daarna op **Volgende**: bij de auto die betaalbaar wordt, komt er steeds één gevolg bij. Links staat de techniek, in het midden de eerste gevolgen en rechts de vervolggevolgen.",
     "stappen": 5,
     "onderschriften": [
       "Links staat de techniek: de auto wordt betaalbaar voor gezinnen. De gevolgen komen met elke klik.",
@@ -61,7 +61,7 @@
         "uitleg": "Hoe groot de kans is dat een gevolg uitkomt: zeker is bijna niet anders, waarschijnlijk betekent dat het meestal zo gaat, mogelijk betekent dat het kan maar ook niet hoeft."
       }
     ],
-    "intro": "Een voorspelling is nooit helemaal zeker. Bij elk gevolg hoort hoe zeker het is, en welke aanname daarvoor waar moet zijn. Hier staan de gevolgen van bussen die zonder chauffeur rijden. Met **Volgende** zie je bij elk gevolg hoe zeker het is, en welke aanname daarbij hoort.",
+    "intro": "Een voorspelling is nooit helemaal zeker. Klik op **Start** en daarna op **Volgende**: bij elk gevolg van bussen zonder chauffeur zie je hoe zeker het is en welke aanname erbij hoort.",
     "stappen": 4,
     "onderschriften": [
       "Bussen die zonder chauffeur rijden en vier gevolgen. Nog is niet te zien hoe zeker elk gevolg is.",
