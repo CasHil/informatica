@@ -3,18 +3,18 @@
     "component": "FietsdeelNet",
     "slug": "zwakke-plekken-beoordelen",
     "titel": "Zwakke plekken beoordelen",
-    "intro": "Bij een beveiligingsadvies sorteer je de zwakke plekken op risico: eerst wat het grootste risico is, dan de rest. Hier zie je Fietsdeel, een verzonnen app voor deelfietsen, met een telefoon, een server, een beheerportaal en een back-up. Met elke klik op **Volgende** komt er een zwakke plek bij. Bij elke plek staat de soort (mens, techniek of organisatie), kans maal gevolg en de score. Bij de laatste klik staat de lijst van hoog naar laag.",
+    "intro": "Fietsdeel is een app voor deelfietsen, met een telefoon, een server, een beheerportaal en een back-up. Met elke klik op **Volgende** komt er een zwakke plek bij, met de soort, kans maal gevolg en de score. Bij de laatste klik staat de lijst van hoog naar laag.",
     "opdrachten": [
       {
-        "vraag": "Voorspel bij elke plek eerst de soort en de score. Klik dan en vergelijk. Welke plek krijgt de hoogste score?",
+        "vraag": "Voorspel bij elke plek eerst de score, klik dan en vergelijk. Welke plek krijgt de hoogste score?",
         "antwoord": "De beheerder die overal hetzelfde wachtwoord gebruikt (mens): 3 maal 3 is 9. De nepmail aan gebruikers (mens) en de fout in de app krijgen 6."
       },
       {
-        "vraag": "Hoe hoog scoort de plek 'De versleuteling zelf wordt gekraakt', en waarom?",
+        "vraag": "Waarom scoort 'De versleuteling zelf wordt gekraakt' maar 3?",
         "antwoord": "3: kans 1 en gevolg 3. Een goede versleuteling kraak je zelden, dus de kans is klein. Het gevolg is wel groot."
       },
       {
-        "vraag": "Ga naar de laatste stap. Welke plek staat bovenaan en welke onderaan?",
+        "vraag": "Ga naar de laatste stap. Welke plek staat onderaan?",
         "antwoord": "Bovenaan staat de beheerder (mens, 9). Daarna volgen een fout in de app, een nepmail en een uitvallende server (allemaal 6), dan het afgeluisterde slot (4). Onderaan staat de versleuteling (3)."
       },
       {
