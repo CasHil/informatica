@@ -1,6 +1,6 @@
 # Antwoorden B1.6: Verdeel en heers: merge sort
 
-Alle code is uitgevoerd met Python 3.13; alle tellingen zijn nagerekend met een telversie van dezelfde functies.
+Alle code is uitgevoerd; alle tellingen zijn nagerekend met een telversie van dezelfde functies.
 
 ## Opdracht 1
 
@@ -27,9 +27,11 @@ Veelgemaakte fouten: op waarde splitsen (de kleine getallen links); de paren ach
 
 **a.** (T1) 3 of 1? 1. 3 of 9? 3. 8 of 9? 8. 10 of 9? 9. 10 of 12? 10. 15 of 12? 12. Nu is de rechterrij op.
 
-Uitkomst: **1 3 8 9 10 12 15**, **6 vergelijkingen**. De 15 ging er zonder vergelijken achter: er was niets meer om hem mee te vergelijken, en de linkerrij is gesorteerd, dus wat over is, is groter dan alles in de uitkomst.
+Uitkomst: **1 3 8 9 10 12 15**, **6 vergelijkingen**.
 
-**b.** (T2)
+**b.** (T2) De 15. De rechterrij was op, dus er was niets meer om hem mee te vergelijken. De linkerrij is gesorteerd, dus wat over is, is groter dan alles in de uitkomst.
+
+**c.** (T2)
 
 ```python
 def samenvoegen(links, rechts):
@@ -52,15 +54,15 @@ def samenvoegen(links, rechts):
     return uitkomst
 ```
 
-De eerste lus stopt zodra één rij op is. In de andere rij staan dan nog getallen. Zonder de twee lussen onderaan ontbreken die getallen in de uitkomst: `samenvoegen([1, 4, 6], [2, 3, 9])` geeft dan `[1, 2, 3, 4, 6]`, de 9 is weg. Van de twee lussen onderaan doet er altijd hoogstens één iets.
-
 Ook goed: `i += 1` in plaats van `i = i + 1`.
+
+**d.** (T2) De eerste lus stopt zodra één rij op is. In de andere rij staan dan nog getallen. Zonder de twee lussen onderaan ontbreken die getallen in de uitkomst: `samenvoegen([1, 4, 6], [2, 3, 9])` geeft dan `[1, 2, 3, 4, 6]`, de 9 is weg. Van de twee lussen onderaan doet er altijd hoogstens één iets.
 
 ## Opdracht 3
 
 **a.** (T1) De eerste twee zijn gewone gevallen (de tweede met rijen van ongelijke lengte). De derde is een randgeval: één rij is leeg.
 
-**b.** (T1) Met de functie uit 2b: `Alle tests geslaagd`.
+**b.** (T1) Met de functie uit 2c: `Alle tests geslaagd`.
 
 **c.** (T2) Bijvoorbeeld:
 
@@ -87,9 +89,9 @@ def samenvoeg_sorteer(lijst):
     return samenvoegen(links, rechts)
 ```
 
-Basisgeval: `if len(lijst) <= 1: return lijst` (een rijtje van hoogstens één is gesorteerd). Recursieve stap: de twee aanroepen op de helften; die zijn korter, dus ze komen dichter bij het basisgeval. `len(lijst) == 1` is bijna goed, maar gaat mis bij een lege lijst: dan roept de functie zichzelf steeds opnieuw aan met een lege lijst, tot de `RecursionError`.
+**b.** (T2) Basisgeval: `if len(lijst) <= 1: return lijst` (een rijtje van hoogstens één is gesorteerd). Recursieve stap: de twee aanroepen op de helften; die zijn korter, dus ze komen dichter bij het basisgeval. `len(lijst) == 1` is bijna goed, maar gaat mis bij een lege lijst: dan roept de functie zichzelf steeds opnieuw aan met een lege lijst, tot de `RecursionError`.
 
-**b.** (T2)
+**c.** (T2)
 
 | volgorde | aanroep | geeft terug |
 | --- | --- | --- |
@@ -101,11 +103,11 @@ Basisgeval: `if len(lijst) <= 1: return lijst` (een rijtje van hoogstens één i
 | 6 | `samenvoeg_sorteer([7])` | `[7]` |
 | 7 | `samenvoeg_sorteer([3])` | `[3]` |
 
-Stapel als `samenvoeg_sorteer([5])` bezig is, van onder naar boven: het kader van `[5, 1, 7, 3]` (bladwijzer op de regel `links = ...`), het kader van `[5, 1]` (bladwijzer op `links = ...`), het kader van `[5]` bovenaan.
+**d.** (T2) Stapel als `samenvoeg_sorteer([5])` bezig is, van onder naar boven: het kader van `[5, 1, 7, 3]` (bladwijzer op de regel `links = ...`), het kader van `[5, 1]` (bladwijzer op `links = ...`), het kader van `[5]` bovenaan.
 
-**c.** (T2) Bij 8 getallen: 1 + 2 + 4 + 8 = **15** aanroepen. Bij `[4, 1, 3]`: **5** aanroepen (`[4, 1, 3]`, `[4]`, `[1, 3]`, `[1]`, `[3]`), en de uitkomst is `[1, 3, 4]`. De helften zijn hier ongelijk (1 en 2); dat maakt niets uit.
+**e.** (T2) Bij 8 getallen: 1 + 2 + 4 + 8 = **15** aanroepen. Bij `[4, 1, 3]`: **5** aanroepen (`[4, 1, 3]`, `[4]`, `[1, 3]`, `[1]`, `[3]`), en de uitkomst is `[1, 3, 4]`. De helften zijn hier ongelijk (1 en 2); dat maakt niets uit.
 
-**d.** (T2) Eén mogelijke oplossing:
+**f.** (T2) Eén mogelijke oplossing:
 
 ```python
 import random
