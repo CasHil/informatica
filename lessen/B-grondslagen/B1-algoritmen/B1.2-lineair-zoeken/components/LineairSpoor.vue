@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /**
  * Lineair zoeken stap voor stap, één klik per vergelijking. Eén wijzer (i) loopt van voor
- * naar achter; elk bekeken vakje wordt grijs, een vondst licht op. Onder de rij staat de
+ * naar achter; elk bekeken vakje wordt doorgestreept, een vondst licht op. Onder de rij staat de
  * gedachte bij die stap en het aantal vergelijkingen tot nu toe. Zelfde beeld als
  * BinairSpoor in B1.3, zodat de klas de twee straks naast elkaar kan leggen.
  * Het beeld hangt alleen af van het kliknummer.
