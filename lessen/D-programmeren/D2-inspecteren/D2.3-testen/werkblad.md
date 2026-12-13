@@ -2,17 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Een **testgeval** is één invoer met de uitkomst die je verwacht. Je kiest testgevallen in drie soorten:
-
-- **gewoon**: een waarde midden in een stuk (het gewone geval uit het practicum);
-- **rand**: een waarde op een grens, en de waarde er vlak naast aan de andere kant (samen een paar randgevallen);
-- **ongeldig**: een waarde die volgens de eis niet mag.
-
-De kolom **verwacht** vul je in uit de eis, vóór je het programma uitvoert.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Tussen haakjes staat wat je doet: traceren (de code nalopen of narekenen), uitleggen (in woorden zeggen wat er aan de hand is) of schrijven (zelf iets opschrijven of bedenken).
+> **Zo kies je testgevallen.** Een **testgeval** is één invoer met de uitkomst die je verwacht. Je kiest drie soorten:
+>
+> - **gewoon**: een waarde midden in een stuk;
+> - **rand**: een waarde op een grens, en de waarde er vlak naast aan de andere kant;
+> - **ongeldig**: een waarde die volgens de eis niet mag.
+>
+> De kolom **verwacht** vul je in uit de eis, voordat je het programma uitvoert.
 
 ## Ontdekken: waar zit de fout?
 
@@ -22,9 +18,9 @@ De eis voor de functie `oordeel(cijfer)`:
 - een cijfer lager dan 5,5 is `onvoldoende`;
 - een cijfer onder de 1 of boven de 10 is `ongeldig`.
 
-**a.** (uitleggen) Drie tests kloppen: `oordeel(7)`, `oordeel(3)` en `oordeel(9)`. Is de functie goed? Omcirkel: ja / nee
+**a.** Drie tests kloppen: `oordeel(7)`, `oordeel(3)` en `oordeel(9)`. Is de functie goed? Omcirkel: ja / nee
 
-**b.** (schrijven) Schrijf de tests mee die de klas doet.
+**b.** Schrijf de tests op die de klas doet.
 
 | invoer | verwacht | gekregen | klopt het? |
 | --- | --- | --- | --- |
@@ -35,13 +31,13 @@ De eis voor de functie `oordeel(cijfer)`:
 | | | | |
 | | | | |
 
-**c.** (uitleggen) Bij welke invoer ging het mis?
+**c.** Bij welke invoer ging het mis?
 
-**d.** (uitleggen) Waarom vonden de eerste drie tests de fout niet?
+**d.** Waarom vonden de eerste drie tests de fout niet?
 
-## Opdracht 1: samen een testtabel maken
+## Opdracht 1: maak samen een testtabel
 
-Dezelfde eis als hierboven. Er zijn twee nieuwe versies van `oordeel`, elk met een andere fout. Maak een testtabel waarmee je ze allebei vangt. Vul alleen invoer en verwacht in. Rij 1 doen we samen.
+Dezelfde eis als hierboven. Er zijn twee nieuwe versies van `oordeel`, elk met een andere fout. Maak een testtabel waarmee je ze allebei vangt. Vul alleen invoer en verwacht in; rij 1 doet je docent voor.
 
 | | soort | invoer | verwacht | gekregen (versie B) | gekregen (versie C) |
 | --- | --- | --- | --- | --- | --- |
@@ -54,7 +50,7 @@ Dezelfde eis als hierboven. Er zijn twee nieuwe versies van `oordeel`, elk met e
 | 7 | rand bij 1 | | | | |
 | 8 | rand bij 1 | | | | |
 
-Hulp: de getallenlijn. De functie rekent met halve punten, dus naast 5,5 ligt 5.
+De getallenlijn helpt. De functie rekent met halve punten, dus naast 5,5 ligt 5.
 
 ```text
  0   1   2   3   4   5   6   7   8   9   10   11
@@ -63,13 +59,13 @@ Hulp: de getallenlijn. De functie rekent met halve punten, dus naast 5,5 ligt 5.
  ongeldig: alles onder de 1 en alles boven de 10
 ```
 
-**a.** (uitleggen) Welke rij van jouw tabel vangt de fout van versie B?
+**a.** Welke rij van jouw tabel vangt de fout van versie B?
 
-**b.** (uitleggen) Welke rij vangt de fout van versie C?
+**b.** Welke rij vangt de fout van versie C?
 
-**c.** (uitleggen) Bij twee van de randen is de buitenste waarde ook een ongeldige invoer. Welke twee waarden zijn dat in jouw tabel?
+**c.** Bij twee van de randen is de buitenste waarde ook een ongeldige invoer. Welke twee waarden zijn dat in jouw tabel?
 
-## Opdracht 2: verzendkosten (havo en vwo)
+## Opdracht 2: test de verzendkosten
 
 De eis voor de functie `verzendkosten(bedrag)`:
 
@@ -77,9 +73,9 @@ De eis voor de functie `verzendkosten(bedrag)`:
 - onder de 20 euro kost verzenden 4 euro: de functie geeft `4`;
 - een bedrag van 0 euro of lager is ongeldig: de functie geeft `-1`.
 
-**a.** (uitleggen) Bij welke twee bedragen slaat de uitkomst om?
+**a.** Bij welke twee bedragen slaat de uitkomst om?
 
-**b.** (schrijven) Maak de testtabel. Vul eerst alleen invoer en verwacht in. Dek dan de code hieronder af met je hand.
+**b.** Vul in de testtabel invoer en verwacht in. Kijk nog niet naar de code bij c.
 
 | | soort | invoer | verwacht | gekregen | klopt het? |
 | --- | --- | --- | --- | --- | --- |
@@ -91,7 +87,7 @@ De eis voor de functie `verzendkosten(bedrag)`:
 | 6 | rand | | | | |
 | 7 | ongeldig | | | | |
 
-**c.** (traceren) Dit is de functie. Bepaal voor elke rij wat je krijgt: spoor de code, of voer hem uit. Vul de laatste twee kolommen in.
+**c.** Dit is de functie. Vul de laatste twee kolommen van je tabel in: spoor de code of voer hem uit.
 
 ```python
 def verzendkosten(bedrag):
@@ -102,11 +98,13 @@ def verzendkosten(bedrag):
     return 4
 ```
 
-**d.** (uitleggen) Welke rij klopt niet? Welke regel van de functie is fout, en hoe moet hij zijn?
+**d.** Welke rij klopt niet? ........
 
-**e.** (uitleggen) Noor heeft alleen getest met 50, 8 en −5. Wat had zij over deze functie gezegd?
+**e.** Welke regel van de functie is fout? Schrijf op hoe hij moet zijn.
 
-## Opdracht 3: tests als code (havo en vwo)
+**f.** Noor heeft alleen getest met 50, 8 en −5. Wat had zij over deze functie gezegd?
+
+## Opdracht 3: schrijf tests als code
 
 Onder de functie van opdracht 2 (met de fout er nog in) staan deze regels. De functie staat op regel 1 tot en met 6, regel 7 is leeg.
 
@@ -118,15 +116,15 @@ assert verzendkosten(-5) == -1
 print("Alle tests geslaagd")
 ```
 
-**a.** (traceren) Voorspel wat er gebeurt als je het programma uitvoert. Op welke regel stopt het? Komt `Alle tests geslaagd` op het scherm? Wordt de test met −5 nog uitgevoerd?
+**a.** Voorspel wat er gebeurt als je het programma uitvoert. Op welke regel stopt het? En komt `Alle tests geslaagd` op het scherm?
 
-**b.** (schrijven) (computer) Typ de functie en de tests over. Voer uit en controleer je voorspelling. Herstel de functie en voer opnieuw uit.
+**b.** Typ op de computer de functie en de tests over en voer uit. Klopt je voorspelling? Herstel daarna de functie en voer opnieuw uit.
 
-**c.** (schrijven) (computer) Schrijf de andere randgevallen uit je tabel van opdracht 2 er als `assert` bij. Voer uit. Wat zie je als alles klopt?
+**c.** Schrijf de andere randgevallen uit je tabel van opdracht 2 erbij als `assert`. Wat zie je als alles klopt?
 
-**d.** (uitleggen) Yara haalt de regel met `print` weg en voert uit. Ze ziet niets en zegt: "Mijn tests doen het niet." Wat zeg je tegen Yara?
+**d.** Yara haalt de regel met `print` weg en voert uit. Ze ziet niets en zegt: "Mijn tests doen het niet." Wat zeg je tegen Yara?
 
-## Opdracht 4: een lijst testen (vwo, havo extra)
+## Opdracht 4: test een functie met een lijst (vwo)
 
 Dit is `eindcijfer` uit de vorige les, zonder de fout. De eis: het eindcijfer is het gemiddelde van je cijfers, waarbij het laagste cijfer niet meetelt.
 
@@ -144,7 +142,7 @@ def eindcijfer(cijfers):
 
 Bij een lijst zijn de randen anders dan bij één getal: denk aan de kortste lijst, aan gelijke waarden en aan de plek van het laagste cijfer.
 
-**a.** (schrijven) Vul bij elk testgeval in wat je verwacht volgens de eis. Reken met de hand.
+**a.** Vul bij elk testgeval in wat je verwacht volgens de eis. Reken met de hand.
 
 | | soort | invoer | verwacht | gekregen |
 | --- | --- | --- | --- | --- |
@@ -155,17 +153,19 @@ Bij een lijst zijn de randen anders dan bij één getal: denk aan de kortste lij
 | 5 | rand: twee cijfers | `[6, 8]` | | |
 | 6 | rand: één cijfer | `[7]` | | |
 
-**b.** (traceren) Bepaal bij elke rij wat je krijgt, door de code te sporen of uit te voeren. Bij welke rij gaat het mis, en welke soort fout is dat (D2.2)?
+**b.** Vul de kolom gekregen in: spoor de code of voer hem uit.
 
-**c.** (uitleggen) Wat zegt de eis over een lijst met één cijfer? Is de functie hier fout, of de eis? Schrijf op wat jij in de eis zou zetten.
+**c.** Bij welke rij gaat het mis? Welke soort fout is dat?
 
-**d.** (schrijven) Schrijf rij 1, 3 en 5 op als `assert`.
+**d.** De eis zegt niets over een lijst met één cijfer. Schrijf op wat jij in de eis zou zetten.
 
-**e.** (uitleggen) Welk testgeval ontbreekt nog in de tabel? Wat gebeurt er dan?
+**e.** Schrijf rij 1, 3 en 5 op als `assert`.
 
-## Opdracht 5: invoer die geen getal is (vwo huiswerk, havo extra)
+**f.** Welk testgeval ontbreekt nog in de tabel? Wat gebeurt er dan?
 
-Een gebruiker kan ook iets typen wat geen getal is. `int("vijf")` geeft een `ValueError` en het programma stopt (D1.3). Deze functie controleert de tekst eerst. De methode `isdigit()` geeft `True` als een tekst alleen uit cijfers bestaat en niet leeg is.
+## Opdracht 5: test invoer die geen getal is (vwo)
+
+`int("vijf")` geeft een `ValueError`, en dan stopt het programma. Deze functie controleert de tekst daarom eerst. `isdigit()` geeft `True` als een tekst niet leeg is en alleen uit cijfers bestaat.
 
 ```python
 def lees_leeftijd(tekst):
@@ -176,7 +176,7 @@ def lees_leeftijd(tekst):
 
 De eis: de functie krijgt de tekst die de gebruiker typte. Is die tekst een heel getal van 0 of hoger, dan geeft de functie dat getal. Anders geeft hij `-1`.
 
-**a.** (schrijven) Vul in wat je verwacht volgens de eis.
+**a.** Vul in wat je verwacht volgens de eis.
 
 | | soort | invoer | verwacht | gekregen |
 | --- | --- | --- | --- | --- |
@@ -188,15 +188,13 @@ De eis: de functie krijgt de tekst die de gebruiker typte. Is die tekst een heel
 | 6 | ongeldig | `"12.5"` | | |
 | 7 | ? | `" 15"` (met een spatie ervoor) | | |
 
-**b.** (schrijven) Typ de functie over en schrijf rij 1 tot en met 6 als `assert`. Voer uit. Kloppen ze?
+**b.** Typ de functie over en schrijf rij 1 tot en met 6 als `assert`. Kloppen ze als je het programma uitvoert?
 
-**c.** (uitleggen) Rij 7: wat zegt de eis? Wat doet de functie? Wat zou een gebruiker willen? Schrijf op wat je zou veranderen: de eis of de functie.
+**c.** Kijk naar rij 7. Wat zou een gebruiker willen? Schrijf op wat je zou veranderen: de eis of de functie.
 
-**d.** (schrijven) Schrijf een programma dat de leeftijd vraagt met `input`, en opnieuw vraagt zolang `lees_leeftijd` het antwoord afkeurt.
+**d.** Schrijf een programma dat de leeftijd vraagt met `input`, en opnieuw vraagt zolang `lees_leeftijd` het antwoord afkeurt.
 
-## Opdracht 6: extra
-
-**a.** (traceren) Een test die liegt. Voorspel wat er gebeurt, voer het daarna uit.
+## Opdracht 6: test slimmer (extra)
 
 ```python
 def gemiddelde(a, b):
@@ -207,6 +205,12 @@ assert gemiddelde(0.1, 0.2) == 0.15
 print("Alle tests geslaagd")
 ```
 
-Print daarna `gemiddelde(0.1, 0.2)`. Wat zie je? De functie is goed; de computer kan sommige kommagetallen niet precies bewaren (daarover gaat een latere les, C4.3). Herstel de test met `round(gemiddelde(0.1, 0.2), 2) == 0.15`: `round(x, 2)` rondt af op twee cijfers achter de komma.
+**a.** Wat gebeurt er als je dit uitvoert? Voorspel eerst en voer het daarna uit.
 
-**b.** (schrijven) Neem een functie met `return` uit je eigen programma van het practicum (D1.22 tot en met D1.25). Schrijf de eis op in één zin. Maak een testtabel met minstens één gewoon geval, twee randgevallen en één ongeldige invoer, en schrijf ze als `assert`. Vind je een fout?
+**b.** Print `gemiddelde(0.1, 0.2)`. Wat zie je?
+
+> **Kommagetallen.** De functie is goed, maar de computer kan sommige kommagetallen niet precies bewaren (daarover gaat C4.3). `round(x, 2)` rondt `x` af op twee cijfers achter de komma.
+
+**c.** Herstel de test met `round`. Schrijf de nieuwe regel op.
+
+**d.** Neem een functie met `return` uit je eigen programma van het practicum. Schrijf de eis op in één zin. Maak een testtabel met minstens één gewoon geval, twee randgevallen en één ongeldige invoer, en schrijf ze als `assert`. Vind je een fout?

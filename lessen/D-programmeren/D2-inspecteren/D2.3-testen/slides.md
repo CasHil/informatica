@@ -287,9 +287,9 @@ Heeft minder dan 80% het goed bij het wisbordje, dan zet ik "Toon de grenzen" aa
 # Nu jij: kies zelf je testgevallen
 
 - Havo: opdracht 2, dan 3a
-- Vwo: opdracht 2, dan 4
+- Vwo: opdracht 2, dan 4a t/m 4c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -301,7 +301,7 @@ Eerst verwacht invullen. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2a en de eerste twee rijen van 2b samen.
-Ik zeg de zes punten: wat (de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij controle 4 aan één kant van de grens bleven.
 Mijn vaste vragen over de taak: "Waar slaat de uitkomst om?" "Welke waarde ligt er net naast?" "Heb je verwacht ingevuld voor je de code las?" Over de aanpak: "Hoe weet je dat je de grens goed hebt gekozen?"
 Huiswerk: havo opdracht 3b en 3c, vwo opdracht 3, opdracht 5 en wat van opdracht 4 over is. Klaar? Opdracht 6.
