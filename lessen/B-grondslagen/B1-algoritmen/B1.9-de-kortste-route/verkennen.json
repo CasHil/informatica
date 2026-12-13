@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "steeds-de-kortste-weg-nemen",
     "titel": "Steeds de kortste weg nemen",
-    "intro": "Een kaart met kruisingen en wegen ertussen noem je een graaf. Het getal bij een weg is het gewicht: hier de tijd die je erover doet. Je staat op kruising A en wilt zo snel mogelijk naar F. Een simpele regel is: kies steeds de kortste weg naar een kruising waar je nog niet geweest bent. Klik op **Volgende**: je loopt de route met die regel, en aan het eind zie je de echt kortste route ernaast.",
+    "intro": "Je staat op kruising A en wilt zo snel mogelijk naar F; het getal bij een weg is de tijd. Een simpele regel: kies steeds de kortste weg naar een kruising waar je nog niet was. Klik op **Volgende** om die route te lopen; aan het eind zie je de echt kortste route ernaast.",
     "begrippen": [
       {
         "term": "Graaf",
@@ -40,11 +40,11 @@
       },
       {
         "vraag": "Op welke kruising gaat de regel mis, en waarom?",
-        "antwoord": "Op C. Vanaf C is D de kortste weg (3), maar daarna kost D naar F nog 6. Via E kost het 4 en daarna 2. Een korte eerste stap zegt niets over de rest van de route."
+        "antwoord": "Op C. Vanaf C is D de kortste weg (3), maar daarna kost D naar F nog 6. Via E kost het 4 en daarna 2."
       },
       {
         "vraag": "Kies kaart 2 en loop weer tot het eind. Hoe groot is het verschil nu?",
-        "antwoord": "De regel geeft 20, terwijl er een route van 10 is. Op sommige kaarten is steeds de kortste weg nemen dus erg fout."
+        "antwoord": "De regel geeft 20, terwijl er een route van 10 is."
       }
     ],
     "kern": "Steeds de kortste weg nemen levert niet altijd de kortste route op. Een weg die nu kort is, kan later veel kosten."
@@ -54,7 +54,7 @@
     "dia": 5,
     "slug": "het-algoritme-van-dijkstra",
     "titel": "Het algoritme van Dijkstra",
-    "intro": "Het algoritme van Dijkstra vindt in een kaart met kruisingen en wegen altijd de kortste route. Bij elke kruising staat de kortste afstand vanaf A die we tot nu toe weten. Een kruising die op slot zit (donker) ligt vast: korter wordt het niet meer. Elke ronde zet het algoritme de dichtstbijzijnde kruising vast en werkt de afstanden van zijn buren bij. Onder de kaart staat wat er gebeurt. Ga met **Volgende** door de stappen.",
+    "intro": "Bij elke kruising staat de kortste afstand vanaf A die we tot nu toe kennen. Elke ronde zet het algoritme de dichtstbijzijnde kruising vast en werkt de afstanden van zijn buren bij. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Graaf en gewicht",
@@ -82,29 +82,29 @@
     "opdrachten": [
       {
         "vraag": "Kijk naar de eerste stappen op kaart 1. Welke kruising wordt na A als eerste vastgezet, en waarom die?",
-        "antwoord": "B, met afstand 3. Van alle kruisingen die nog niet vastliggen heeft B de kleinste afstand. Een andere route ernaartoe kan niet korter zijn."
+        "antwoord": "B, met afstand 3. Van alle kruisingen die nog niet vastliggen, heeft B de kleinste afstand. Een andere route ernaartoe kan niet korter zijn."
       },
       {
         "vraag": "Kruising C krijgt eerst afstand 6, later afstand 5. Hoe kan dat?",
-        "antwoord": "Vanuit A kost C 6. Maar via B kost het 3 + 2 = 5, en dat is korter. Het algoritme werkt de afstand dan bij: Verbeterd."
+        "antwoord": "Vanuit A kost C 6, maar via B kost het 3 + 2 = 5. Dat is korter, dus het algoritme werkt de afstand bij."
       },
       {
-        "vraag": "Wat gebeurt er met de afstand van D, en met welk getal eindigt hij?",
-        "antwoord": "D krijgt eerst 10 (via B) en daarna 8 (via C). Hij eindigt op 8."
+        "vraag": "Wat gebeurt er met de afstand van D?",
+        "antwoord": "D krijgt eerst 10 (via B) en daarna 8 (via C)."
       },
       {
-        "vraag": "Klik naar het laatste beeld. Welke route en hoe lang? Vergelijk met een route waarbij je steeds de kortste weg neemt (A, B, C, D, F, lengte 14).",
-        "antwoord": "A, B, C, E, F met lengte 11. De simpele regel geeft 14."
+        "vraag": "Klik naar het laatste beeld. Welke route vindt Dijkstra, en hoe lang is hij?",
+        "antwoord": "A, B, C, E, F met lengte 11. Steeds de kortste weg nemen gaf 14."
       }
     ],
-    "kern": "Dijkstra zet steeds de kruising met de kleinste afstand vast en werkt de afstanden van zijn buren bij. Een vastgezette kruising wordt nooit meer korter, en zo vind je de kortste route."
+    "kern": "Dijkstra zet steeds de kruising met de kleinste afstand vast en werkt de afstanden van zijn buren bij. Een vastgezette afstand wordt nooit meer korter."
   },
   {
     "component": "Kaart",
     "dia": 10,
     "slug": "dijkstra-met-een-afstandstabel",
     "titel": "Dijkstra met een afstandstabel",
-    "intro": "Dijkstra houdt voor elke kruising drie dingen bij, in een tabel: de afstand vanaf A tot nu toe, via welke kruising je erkomt, en of de kruising al vastligt. Hier zie je de tabel naast de kaart. Elke ronde zet het algoritme de dichtstbijzijnde kruising vast en verbetert daarna de afstanden van zijn buren. Voorspel bij elke stap wat er in de tabel verandert, en klik dan op **Volgende**.",
+    "intro": "Dijkstra houdt per kruising in een tabel bij: de afstand vanaf A tot nu toe, via welke kruising je er komt, en of de kruising vastligt. Voorspel bij elke stap wat er in de tabel verandert en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Via",
@@ -135,7 +135,7 @@
     },
     "opdrachten": [
       {
-        "vraag": "Op kaart 2: welke afstanden zitten er in de tabel nadat A is vastgezet, en welke kruising wordt daarna vastgezet?",
+        "vraag": "Op kaart 2: welke afstanden staan in de tabel nadat A is vastgezet? Welke kruising wordt daarna vastgezet?",
         "antwoord": "B is 3, C is 5 en D is 7. Daarna wordt B vastgezet, de kleinste."
       },
       {
@@ -143,14 +143,14 @@
         "antwoord": "Eerst 12 (via B: 3 + 9), daarna 8 (via C: 5 + 3). Zodra C vastligt, blijkt de weg via C korter."
       },
       {
-        "vraag": "De afstand van D verandert ook. Van welk getal naar welk, en via welke kruising?",
+        "vraag": "De afstand van D verandert ook. Van welk getal naar welk?",
         "antwoord": "Van 7 (rechtstreeks vanuit A) naar 6, via C (5 + 1). De kolom \"via\" laat dat zien."
       },
       {
         "vraag": "Welke route en welke lengte krijg je naar F? Klopt dat met wat de kolom \"via\" zegt?",
-        "antwoord": "A, C, D, F met lengte 10. F komt via D, D komt via C en C komt via A. Zo lees je de route van achter naar voren uit de tabel."
+        "antwoord": "A, C, D, F met lengte 10. F komt via D, D via C en C via A: zo lees je de route van achter naar voren."
       }
     ],
-    "kern": "In de tabel zie je per kruising de beste afstand tot nu toe en via welke kruising die geldt. Aan het eind lees je de route van achter naar voren af: van de eindkruising terug via de kolom \"via\" naar het begin."
+    "kern": "De tabel toont per kruising de beste afstand tot nu toe en via welke kruising die loopt. Aan het eind lees je de route van achter naar voren af."
   }
 ]
