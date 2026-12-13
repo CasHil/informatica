@@ -152,7 +152,7 @@ clicks: 3
 
 <!--
 DOELEN (0:14 tot 0:15). Bewust na de ontdekking: de klas heeft het patroon zelf gevonden.
-Waarom dit ertoe doet: wie versleuteling kiest of beoordeelt, moet weten dat het aantal sleutels maar de helft van het verhaal is. De andere helft is het patroon. Dit is ook de reden dat je nooit je eigen geheimschrift verzint.
+Waarom dit ertoe doet: wie versleuteling kiest of beoordeelt, moet weten dat het aantal sleutels maar de helft van het verhaal is. De andere helft is het patroon. Dit is ook de reden dat je nooit zelf een geheimschrift bedenkt.
 Per doel staat het werkwoord en het criterium op de slide.
 Doel 1 controleer ik op slide 10, doel 2 op slide 13 en 16, doel 3 op slide 15 en in het exit-ticket.
 -->
@@ -220,7 +220,7 @@ clicks: 1
 <!--
 UITLEG stap 2 (0:23 tot 0:25). Eerst laat ik de klas voorspellen bij klik 0: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Dan klik ik. De klas let op de hoogste balk; een leerling verklaart waarom die weg is.
 Dezelfde 417 letters, nu met het sleutelwoord HERFST (6 letters). De hoogste balk is verdwenen; de balken zijn bijna gelijk (hoogstens 32 van 417).
-Ik zeg eerlijk dat een sleutelwoord van 6 letters niet veilig is tegen een kraker die weet dat het zo werkt. Elke 6e letter gebruikt dezelfde schuif; dat is dus zes Caesar-codes door elkaar. Dat kraken kost meer werk, maar het kan. Dit hoort bij vwo (opdracht 5c). Hier gaat het om het idee: laat de uitkomst van de plek afhangen.
+Ik zeg eerlijk dat een sleutelwoord van 6 letters niet veilig is tegen een kraker die weet dat het zo werkt. Elke 6e letter gebruikt dezelfde schuif; dat is dus zes Caesar-codes door elkaar. Dat kraken kost meer werk, maar het kan. Dit hoort bij vwo (opdracht 5c en 5d). Hier gaat het om het idee: laat de uitkomst van de plek afhangen.
 -->
 
 ---
@@ -253,7 +253,7 @@ Klik 1: het huis is nog te zien, alleen de kleuren zijn anders. Ik vraag: "Welk 
 Klik 2: elke kleur schuift met een getal dat per plek anders is. Het huis is weg. Ik vraag: "Welk idee is dit?" (sleutelwoord, de uitkomst hangt van de plek af).
 Ik leg het verband met de balken van slide 9 en 12. Bij letters en bij kleuren laat een vaste vervanging hetzelfde patroon zien, alleen in een andere weergave.
 De klas let op de vorm; een leerling verklaart welk idee van net het plaatje laat zien.
-Moderne versleuteling doet dit ook. AES (E2.2) werkt op blokken bits, en in een goede modus hangt de uitkomst ook af van de plek en van een eenmalige startwaarde. Eén modus (ECB) doet het niet; daarmee zie je in een versleutelde foto nog de vorm. Daarom gebruik je geteste versleuteling in software en verzin je nooit zelf een geheimschrift.
+Moderne versleuteling doet dit ook. AES (E2.2) werkt op blokken bits, en in een goede modus hangt de uitkomst ook af van de plek en van een eenmalige startwaarde. Eén modus (ECB) doet het niet; daarmee zie je in een versleutelde foto nog de vorm. Daarom gebruik je geteste versleuteling in software en bedenk je nooit zelf een geheimschrift.
 -->
 
 ---
@@ -306,9 +306,9 @@ Begin pas met zelfstandig werken als controle 5 goed ging.
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2, 3, 4
-- Vwo: opdracht 2, 3, 5b, 5c
+- Vwo: opdracht 2, 3, 5b tot en met 5d
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -320,10 +320,10 @@ Lastig? Eerst 2a, 2b. Klaar? Opdracht 2e. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2e).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2e).
 Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a en 2b. Daarna loop ik rond, begin ik bij de leerlingen die bij de wisbordjes twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen: computer nodig.
-Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo: 1 min opstarten, 2 min opdracht 2d, 4 min opdracht 3, 4 min opdracht 5b en 5c (5a en opdracht 4 zijn huiswerk).
+Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo: 1 min opstarten, 2 min opdracht 2d, 4 min opdracht 3, 4 min opdracht 5b tot en met 5d (5a en opdracht 4 zijn huiswerk).
 -->
 
 ---
@@ -337,7 +337,7 @@ Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
-Antwoorden: 1. De letters houden hun frequentie: tellen verraadt ze (doel 1 en 3). 2. DAN (E min 1 is D, E min 4 is A, Q min 3 is N) (doel 2). 3. Aantal sleutels is niet genoeg, kijk of patronen lekken; en gebruik geteste versleuteling in plaats van een eigen verzinsel (doel 3).
+Antwoorden: 1. De letters houden hun frequentie: tellen verraadt ze (doel 1 en 3). 2. DAN (E min 1 is D, E min 4 is A, Q min 3 is N) (doel 2). 3. Aantal sleutels is niet genoeg, kijk of patronen lekken; en gebruik geteste versleuteling in plaats van een zelfbedachte methode (doel 3).
 Na de les noteer ik per antwoord het percentage: vraag 1 goed … %, fout … %; vraag 2 DAN … %, anders … %; vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, dan begin ik de volgende les met vijf minuten ontsleutelen op het bord. Heeft minder dan 80% vraag 1 of 3 goed, dan begin ik met de vraag "Waarom helpt een vaste vervanging niet, ook niet met 10^30 sleutels?".
 -->
 
