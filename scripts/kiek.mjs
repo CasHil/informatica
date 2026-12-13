@@ -91,6 +91,14 @@ const server = spawn(join(root, 'node_modules', '.bin', 'slidev'), [join(map, 's
   cwd: root,
   stdio: ['ignore', 'pipe', 'pipe'],
 })
+// Ruim de server altijd op, en geef het na 8 minuten op: anders blijft een vastgelopen run eeuwig hangen.
+const opruimen = () => { try { server.kill() } catch {} }
+process.on('exit', opruimen)
+for (const sig of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(sig, () => process.exit(130))
+setTimeout(() => {
+  console.log('kiek: na 8 minuten nog niet klaar, gestopt. Draai opnieuw.')
+  process.exit(2)
+}, 8 * 60_000).unref()
 let log = ''
 server.stdout.on('data', d => (log += d))
 server.stderr.on('data', d => (log += d))
@@ -115,24 +123,36 @@ const out = join(root, 'dist', 'shots', code)
 if (!wens.length) rmSync(out, { recursive: true, force: true })
 mkdirSync(out, { recursive: true })
 const browser = await chromium.launch()
-const page = await browser.newPage({ viewport: { width: 960, height: 540 } })
+let page = await browser.newPage({ viewport: { width: 960, height: 540 } })
+page.setDefaultTimeout(30_000)
 const fouten = []
 const CONTRAST = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'contrast.js'), 'utf8')
-page.on('pageerror', (e) => {
+const meld = (e) => {
   if (!/Wake Lock/.test(e.message)) fouten.push(`pageerror: ${e.message}`)
-})
-for (const { s, c } of staten) {
-  await page.goto(`${base}/${s}?clicks=${c}&embedded=true`, { waitUntil: 'networkidle' })
-  await page.waitForTimeout(1400)
-  const over = await page.evaluate(() => {
-    const el = document.querySelector('.slidev-page:not([style*="display: none"]) .slidev-layout') ?? document.querySelector('.slidev-layout')
-    return el ? el.scrollHeight - el.clientHeight : 0
-  })
-  if (over > 4) fouten.push(`slide ${s} klik ${c}: inhoud loopt ${over}px onder de slide uit`)
-  for (const f of await page.evaluate(CONTRAST)) fouten.push(`slide ${s} klik ${c}: contrast ${f.ratio}:1, nodig ${f.nodig}:1: "${f.tekst}" ${f.fg} op ${f.bg}, ${f.px}px, in ${f.doel}`)
-  await page.screenshot({ path: join(out, `${String(s).padStart(2, '0')}-${c}.png`) })
 }
-await browser.close()
+page.on('pageerror', meld)
+// Een slide die niet binnen 30 seconden antwoordt, telt als fout; de run gaat door met de volgende.
+const binnen = (p, ms = 30_000) => Promise.race([p, new Promise((_, nee) => setTimeout(() => nee(new Error('reageert niet binnen 30 s')), ms))])
+for (const { s, c } of staten) {
+  try {
+    await binnen(page.goto(`${base}/${s}?clicks=${c}&embedded=true`, { waitUntil: 'networkidle' }), 45_000)
+    await page.waitForTimeout(1400)
+    const over = await binnen(page.evaluate(() => {
+      const el = document.querySelector('.slidev-page:not([style*="display: none"]) .slidev-layout') ?? document.querySelector('.slidev-layout')
+      return el ? el.scrollHeight - el.clientHeight : 0
+    }))
+    if (over > 4) fouten.push(`slide ${s} klik ${c}: inhoud loopt ${over}px onder de slide uit`)
+    for (const f of await binnen(page.evaluate(CONTRAST))) fouten.push(`slide ${s} klik ${c}: contrast ${f.ratio}:1, nodig ${f.nodig}:1: "${f.tekst}" ${f.fg} op ${f.bg}, ${f.px}px, in ${f.doel}`)
+    await binnen(page.screenshot({ path: join(out, `${String(s).padStart(2, '0')}-${c}.png`) }))
+  }
+  catch (e) {
+    fouten.push(`slide ${s} klik ${c}: ${e.message.split('\n')[0]}`)
+    page = await browser.newPage({ viewport: { width: 960, height: 540 } })
+    page.setDefaultTimeout(30_000)
+    page.on('pageerror', meld)
+  }
+}
+await binnen(browser.close()).catch(() => {})
 server.kill()
 
 for (const regel of log.split('\n')) {
