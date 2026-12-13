@@ -12,205 +12,186 @@
 | **Volgende les** | geen: dit is de laatste vwo-les van thema J (J2.3 sluit het thema voor iedereen af) |
 | **Voorkennis** | een functie als waarde meegeven aan `map` en `filter`, en `list(...)` eromheen om het resultaat te zien (J1.3, zie Aanname); een functie zonder bijwerkingen, en `print` als bijwerking (J1.2); functies met parameters en `return`, kaders die verdwijnen na `return` (D1.10, D1.11, D1.12); `while` (D1.7); `range` en `for` (D1.8, D1.14); een functie die zichzelf of andere functies aanroept (D1.28) |
 
-**Aanname (nagekeken).** J1.3 bestond toen ik dit bouwde alleen als lege map. Bij het nakijken is J1.3 gelezen: het gebruikt `list(map(dubbel, ...))` en `list(filter(even, ...))` met benoemde functies en laat het `map`-object zonder `list` niet zien, zoals hier is aangenomen. Ik reken op: een functie als waarde meegeven (de naam zonder haakjes), `list(map(f, lijst))` en `list(filter(f, lijst))` met functies die met `def` zijn gemaakt, en dat de leerlingen weten dat `map` en `filter` een functie als argument krijgen. Ik reken er niet op dat J1.3 laat zien dat `map` en `filter` lui rekenen of dat het resultaat zonder `list` iets anders is; dat is het ontdekkingsmoment van deze les (slide 3 en 4). Als J1.3 dat wel al deed, wordt slide 3 een ophaalvraag en gaat het deck verder bij slide 5. Ik reken ook niet op `lambda` en gebruik alleen benoemde functies. J1.2 heeft zuivere functies en bijwerkingen behandeld; ik gebruik het woord bijwerking voor de `print` in `kwadraat`. Van J1.8 gebruik ik niets behalve dat het de vorige les is; het slot van J1.8 noemt J1.9 en belooft alleen "lui rekenen" en "functies die functies maken", en dat zijn de twee onderwerpen hier.
+**Aansluiting.** De klas kent uit J1.3 `list(map(f, lijst))` en `list(filter(f, lijst))` met benoemde functies, maar heeft nog niet gezien dat `map` lui rekent: dat is de ontdekking van deze les. `lambda` komt niet voor. Uit J1.2 kent de klas het woord bijwerking; de `print` in `kwadraat` is er een.
 
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. **voorspellen** hoe vaak en in welke volgorde de functies van een luie keten van `map`, `filter` en `neem` worden aangeroepen (toepassen). Je laat het zien door het aantal aanroepen op te schrijven (controle 1 en 4, exit-ticket vraag 1);
-2. een eigen luie reeks **schrijven** met `yield` (een generator) en er een aantal elementen uit halen (toepassen). Je laat het zien door `oneven()` te schrijven (exit-ticket vraag 2; controle 2 toetst of je de werking voorspelt);
-3. een functie **schrijven** die een functie teruggeeft (zoals `groter_dan(grens)`) en die gebruiken in `map` of `filter` (toepassen). Je laat het zien door `kleiner_dan(grens)` te schrijven (exit-ticket vraag 3; controle 3 toetst of je de werking voorspelt).
+1. **voorspellen** hoe vaak en in welke volgorde de functies van een luie keten van `map`, `filter` en `neem` worden aangeroepen (toepassen). Je laat het zien door het aantal aanroepen op te schrijven.
+2. een eigen luie reeks **schrijven** met `yield` en er een aantal elementen uit halen (toepassen). Je laat het zien door `oneven()` te schrijven.
+3. een functie **schrijven** die een functie teruggeeft, zoals `groter_dan(grens)`, en die gebruiken in `map` of `filter` (toepassen). Je laat het zien door `kleiner_dan(grens)` te schrijven.
 
-Waarom dit ertoe doet: met lui rekenen werk je met reeksen die te groot of oneindig zijn, en je rekent alleen wat nodig is. Functies die functies maken zijn de bouwstenen van het functionele paradigma uit J1.2 en J1.3: samen bouw je programma's als een keten van kleine stappen zonder dat er iets verandert.
+De doelen komen op slide 6, na de ontdekking: de klas ziet eerst zelf dat `map` niet meteen rekent.
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat `map` niet rekent, en pas daarna krijgt het een naam en een doel. De slide toont per doel het werkwoord en het criterium.
-
-Vaste woorden in deze les: **lui rekenen** of **luie evaluatie** (pas rekenen als erom gevraagd wordt), **recept** (wat `map` en `filter` teruggeven, voor ze iets uitrekenen; in Python een iterator, dat woord laat ik weg), **luie reeks** en **generator** (een functie met `yield`), **`next`** (vraagt om het volgende element), **hogere-ordefunctie** (een functie die een functie krijgt of teruggeeft). Een **machine** is op slide 12 de functie die `groter_dan` teruggeeft, met de grens erin. Het Engelse woord closure noem ik één keer.
+Vaste woorden: **lui rekenen** (pas rekenen als erom gevraagd wordt), **recept** (wat `map` en `filter` teruggeven voordat ze rekenen; het woord iterator laat je weg), **luie reeks** (een functie met `yield`; het woord generator noem je één keer), **`next`** (vraagt om het volgende element), **hogere-ordefunctie** (krijgt of geeft een functie) en **machine** (op slide 12: de functie die `groter_dan` teruggeeft, met de grens erin).
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over `list(map(dubbel, ...))`, wisbordjes | Schrijft een letter, steekt het bordje op |
-| 0:03 | Ontdekken | 3, 4, 5 | Laat voorspellen wat het scherm toont, speelt de computer, geeft de naam | Voorspelt, kijkt, zegt wat er gebeurt |
-| 0:11 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
-| 0:12 | Uitleg stap 1, voordoen en controle 1 | 7, 8 | Speelt de keten van achteren naar voren, wisbordvraag | Voorspelt het aantal aanroepen, schrijft |
-| 0:17 | Uitleg stap 2, voordoen en controle 2 | 9, 10 | Speelt `yield` stap voor stap, wisbordvraag | Zegt waar de functie staat, schrijft |
-| 0:22 | Uitleg stap 3 en controle 3 | 11, 12, 13 | Laat zien hoe een functie een functie teruggeeft, wisbordvraag | Voorspelt `boven_10(30)`, schrijft |
-| 0:28 | Naam | 14 | Zegt wat hogere orde betekent | Luistert, wijst aan in slide 7 |
-| 0:29 | Begeleide inoefening en controle 4 | 15 | 1a en 1b op het bord, daarna loslaten | Werkblad opdracht 1 |
-| 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 17, 18 | Exit-ticket, slotvraag | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over `list(map(dubbel, ...))` | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 tot 5 | Laat voorspellen, speelt de computer, geeft de naam | Voorspelt, kijkt |
+| 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:12 | Voordoen: een keten | 7 en 8 | Speelt de keten getal voor getal, wisbordvraag | Voorspelt het aantal aanroepen |
+| 0:17 | Voordoen: `yield` | 9 en 10 | Speelt `telwerk` stap voor stap, wisbordvraag | Zegt waar de functie staat |
+| 0:22 | Uitleg: functie als uitkomst | 11 tot 13 | `groter_dan` en de machines, wisbordvraag | Voorspelt `boven_10(30)` |
+| 0:28 | Naam | 14 | Hogere orde | Wijst het aan in slide 7 |
+| 0:29 | Begeleide inoefening | 15 | 1a voor, 1b samen, 1c alleen | Werkblad opdracht 1 |
+| 0:34 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
+| 0:46 | Afsluiting | 17 en 18 | Exit-ticket, slotvraag | Vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is stap 3 op slide 11 en 12: 5 minuten, met een voorspelling van de klas op slide 12, en daarna controle 3.
+Het langste stuk uitleg achter elkaar is `groter_dan` op slide 11 en 12: 5 minuten, met een voorspelling op slide 12.
 
-Optelling: 3 + 8 + 1 + 5 + 5 + 6 + 1 + 5 + 12 + 4 = 50 minuten.
-
-Loopt de les uit: eerst vervalt slide 14 (de naam hogere orde zeg ik dan in het exit-ticket; scheelt een minuut). Daarna kort ik slide 5 in (de naam lui rekenen zeg ik bij slide 4; scheelt een minuut). Dan kort ik het zelfstandig werken in tot negen minuten: de basisroute doet 2a tot en met 2c, de verdieping 2c, 2d en 3b. Controle 1 tot en met 4 en het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Sla slide 14 over en noem het woord hogere orde bij het exit-ticket. Noem de naam lui rekenen al op slide 4 en sla slide 5 over. Kort het zelfstandig werken in tot negen minuten. Sla controle 1 tot en met 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit J1.3: wat staat er na `list(map(dubbel, [1, 2, 3]))`? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Wat staat er na `list(map(dubbel, [1, 2, 3]))`? Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed antwoord: B (`[2, 4, 6]`).
-- Wie A (`[1, 2, 3]`) kiest, denkt dat `map` niets verandert.
-- Wie C (6) kiest, verwart `map` met `sum` of `reduce`.
-- Wie D (`[1, 4, 9]`) kiest, verwart `dubbel` met `kwadraat`.
-- Tweede vraag, mondeling, uit D1.8 (een eerdere unit): "Wat print `for i in range(3): print(i * 2)`?" Drie regels: 0, 2 en 4. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet kan nalopen, kan `telwerk` op slide 9 straks ook niet volgen; dan loop ik die langzamer na.
-- Vervolgvraag, mondeling: "Waarom staat er `list()` omheen?" Ik laat een paar antwoorden komen en ga er niet op in: dat is precies waar de les over gaat.
+- Goed: B (`[2, 4, 6]`).
+- A: denkt dat `map` niets verandert.
+- C (6): verwart `map` met `sum`.
+- D: verwart `dubbel` met `kwadraat`.
+
+Vraag daarna mondeling: "Wat print `for i in range(3): print(i * 2)`?" (0, 2 en 4). Wie dat niet kan nalopen, kan `telwerk` op slide 9 ook niet volgen; loop die dan langzamer na. Vraag ten slotte: "Waarom staat er `list()` omheen?" Laat een paar antwoorden komen en ga er niet op in: daar gaat de les over.
 
 ## Uitleg in kleine stappen
 
-Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
-
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | `map` rekent niet meteen, pas bij `next` (zelf ontdekt, daarna: lui rekenen) | Nog geen keten, geen `yield` |
-| 1 | 7, 8 | In een keten vraagt elke stap aan de stap ervoor: alleen wat nodig is wordt gerekend | Geen woorden iterator of generator |
-| 2 | 9, 10 | `yield` geeft terug en pauzeert: een eigen luie reeks, ook oneindig | Geen `send`, geen `yield from` |
-| 3 | 11, 12, 13 | Een functie kan een functie teruggeven; die onthoudt de waarde waarmee hij gemaakt is | Geen `nonlocal`, geen `lambda` |
-| 4 | 14 | De naam hogere-ordefunctie voor krijgen of geven | Geen vergelijking met andere talen |
+| 0 | 3 tot 5 | `map` rekent pas bij `next`: lui rekenen | Een keten, `yield` |
+| 1 | 7 en 8 | In een keten wordt alleen gerekend wat nodig is | De woorden iterator en generator |
+| 2 | 9 en 10 | `yield` geeft terug en pauzeert: een eigen luie reeks | `send`, `yield from` |
+| 3 | 11 tot 13 | Een functie geeft een functie terug, die de grens onthoudt | `nonlocal`, `lambda` |
+| 4 | 14 | De naam hogere-ordefunctie | Andere talen |
 
-**Verbinding:** op slide 4 wijs ik terug naar de opener (J1.3): de `list(...)` eromheen vraagt om het recept uit te rekenen, en op slide 14 vervangt `groter_dan(50)` de vaste `groter_dan_50` van slide 7 (van vorige les en weergave naar een flexibeler versie).
+**Slides 3 tot 5, 8 minuten.** Zeg tot slide 5 niets over lui rekenen of een recept.
 
-**Demo's (slide 4, 7, 9 en 12).** De klas voorspelt eerst. Bij slide 4 let ze op het moment waarop `reken` op het scherm komt, en een leerling verklaart waarom `list(m)` alleen `[9]` geeft. Bij slide 7 let ze op hoe vaak er "nee" komt voor er iets uitkomt, en een leerling verklaart waarom het geen miljoen aanroepen zijn. Bij slide 9 let ze op waar de functie staat na `yield`, en een leerling verklaart waarom `n` blijft staan. Bij slide 12 let ze op de grens in elke machine, en een leerling verklaart waarom dezelfde 30 twee antwoorden geeft.
+1. Slide 3 (2 minuten): de klas voorspelt wat het scherm toont (werkblad Ontdekken a). De meeste leerlingen kiezen A of B; goed is C.
+2. Slide 4 (4 minuten): vraag bij elke klik eerst wat er op het scherm komt. Bij klik 3 draait `kwadraat` pas, door het eerste `next`. De laatste klik verrast: `list(m)` geeft alleen `[9]`.
+3. Slide 5 (2 minuten): de naam. Vraag: "Wanneer wil je niet alles uitrekenen?" Bewaar de antwoorden voor slide 7.
 
-**Ontdekken (slide 3, 4 en 5, 8 minuten).**
+Helpende vragen: "Waarom staat dit hier al?" en "Wanneer draait `kwadraat`?"
 
-1. Slide 3 (2 minuten): voorspel wat het scherm toont. De `print` in `kwadraat` is een bijwerking (J1.2); daardoor zien we wanneer de functie draait. De meeste leerlingen kiezen A of B. Goed is C: alleen `klaar met map`.
-2. Slide 4 (4 minuten): de computer wordt stap voor stap gespeeld. Bij elke klik vraag ik eerst wat er op het scherm komt. Klik 3: pas bij het eerste `next` draait `kwadraat`. De laatste klik is de verrassing: `list(m)` geeft alleen `[9]`, want 1 en 4 zijn al opgehaald.
-3. Slide 5 (2 minuten): de naam. "Lui rekenen: alleen als het moet." Ik vraag: "In welke situatie wil je niet alles uitrekenen?" en bewaar de antwoorden voor slide 7.
+**Slide 11, 2 minuten.** `groter_dan(grens)` maakt binnenin een functie `test` en geeft die terug. Zeg bij klik 3: "Geen haakjes: ik geef de functie zelf, niet de uitkomst." Vraag aan het eind: "De aanroep `groter_dan(50)` is klaar. Hoe weet `test` dan nog dat het 50 was?" Laat gokken; slide 12 geeft het antwoord.
 
-Ik zeg tot slide 5 niets over lui rekenen of recept. Vragen die helpen: "Waarom staat dit hier al?" "Wanneer draait kwadraat?"
+**Slide 12, 3 minuten.** Laat eerst voorspellen wat `boven_10(30)` geeft. Klik dan. Na klik 5: "Hetzelfde getal, een andere machine, een ander antwoord." Zeg het woord closure één keer.
+
+**Slide 14, 1 minuut.** `map` en `filter` krijgen een functie, `groter_dan` geeft er een: allebei hogere orde. Wijs terug naar slide 7: `groter_dan_50` kan nu `groter_dan(50)` worden.
 
 ## Voordoen (hardop denken)
 
-Ik loop de code regel voor regel na en zeg de waarden hardop (bij `kwadraat` het getal, bij `telwerk` de waarde van `n`). Haakt een leerling af (kan niet zeggen welk getal er nu wacht), dan ga ik terug naar de vorige klik en laat ik de leerling het getal aanwijzen.
+**Slide 7, 4 minuten.** De keten `filter(groter_dan_50, map(kwadraat, range(1, 1_000_000)))` met `neem(reeks, 3)`. Laat eerst voorspellen hoe vaak `kwadraat` draait. Eén klik per getal.
 
-**Slide 7, 4 minuten.** De keten `filter(groter_dan_50, map(kwadraat, range(1, 1_000_000)))` met `neem(reeks, 3)`. Eerst voorspellen: hoe vaak wordt `kwadraat` aangeroepen? Eén klik per getal.
-
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 1 | "neem vraagt om het eerste element. filter vraagt aan map, map vraagt aan range: 1. kwadraat(1) is 1. Is 1 groter dan 50? Nee. Dus filter vraagt opnieuw." |
-| 2 tot 7 | "Hetzelfde met 2, 3, 4, tot 7: 49, nog steeds niet groter dan 50." (de klas zegt "nee") |
-| 8 | "8: kwadraat is 64. Groter dan 50: ja. Nu pas komt er iets uit: next 1 is klaar. Acht keer kwadraat voor één uitkomst." |
-| 9, 10 | "9: 81, klaar. 10: 100, klaar. Drie uitkomsten, tien keer kwadraat." |
+| 1 | "neem vraagt om het eerste element. filter vraagt het aan map, map aan range: 1. Kwadraat 1. Groter dan 50? Nee. Dus vraagt filter opnieuw." |
+| 2 tot 7 | "Hetzelfde met 2, 3, 4, tot 7: 49, nog steeds niet groter dan 50." De klas zegt "nee". |
+| 8 | "8: kwadraat 64. Groter dan 50: ja. Nu pas komt er iets uit. Acht keer kwadraat voor één uitkomst." |
+| 9 en 10 | "9: 81. 10: 100. Drie uitkomsten, tien keer kwadraat." |
 
-Ik wijs op de onderste regel: alles uitrekenen had 999 999 keer `kwadraat` gekost.
+Wijs op de onderste regel: alles uitrekenen had 999 999 keer `kwadraat` gekost.
 
-**Slide 9, 4 minuten.** `telwerk` met `yield`, één klik per stap.
+**Slide 9, 4 minuten.** `telwerk` met `yield`. Zeg vooraf: "`return` stopt een functie voorgoed. `yield` pauzeert hem."
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
 | 1 | "telwerk() draait nog niet. t is alleen een luie reeks." |
-| 2, 3 | "Ik vraag om het volgende. Nu pas gaat telwerk draaien. n wordt 1." |
-| 4 | "yield geeft 1 terug en pauzeert. Kijk naar het geheugen: n blijft staan. Bij een gewone functie verdween het kader na return." |
-| 5 tot 7 | "Het volgende next gaat verder ná de yield. n was 1, wordt 2. Terug naar while True, weer yield: 2." |
-| 8 tot 10 | "Hetzelfde voor 3. while True zou eindeloos duren, maar dat geeft niets: de functie loopt alleen zolang iemand om het volgende vraagt." |
+| 2 en 3 | "Ik vraag om het volgende. Nu pas gaat telwerk draaien. n wordt 1." |
+| 4 | "yield geeft 1 terug en pauzeert. Kijk: n blijft staan. Bij een gewone functie verdween het kader na return." |
+| 5 tot 7 | "Het volgende next gaat verder ná de yield, niet bij regel 2. n wordt 2, en weer yield: 2." |
+| 8 tot 10 | "Hetzelfde voor 3. while True duurt eindeloos, maar de functie loopt alleen zolang iemand om het volgende vraagt." |
+
+Kan een leerling niet zeggen welk getal er nu wacht, ga dan een klik terug en laat de leerling het aanwijzen.
 
 ## Begeleide inoefening en controle van begrip
 
-Vijf controlemomenten (de voorkennisvraag op slide 2 telt niet mee). Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | `neem(reeks, 1)`: hoe vaak rekent `kwadraat`? | B (8) | 1 | Slide 7 opnieuw, klik 7 en 8; per klik: "Welk getal wacht nu?" |
-| 2 | 10 | Drie keer `next(t)`: wat print de laatste regel? | C (3) | 2 | Slide 9 opnieuw vanaf klik 5; de klas zegt waar de functie nu staat |
-| 3 | 13 | `boven_5 = groter_dan(5)`: wat printen `boven_5(5)` en `boven_5(9)`? | B (False True) | 3 | Slide 12 opnieuw; per klik: "Welke machine, welk getal?" |
-| 4 | 15 | Wat komt uit `neem(map(kwadraat, filter(deelbaar_door(3), telwerk())), 3)`? (schrijven) | `[9, 36, 81]` | 1 en 3 | 1c nog één keer samen, van binnen naar buiten |
+| 1 | 8 | `neem(reeks, 1)`: hoe vaak rekent `kwadraat`? | B (8) | 1 | Slide 7, klik 7 en 8: "Welk getal wacht nu?" |
+| 2 | 10 | Drie keer `next(t)`: wat print de laatste regel? | C (3) | 2 | Slide 9 vanaf klik 5: waar staat de functie nu? |
+| 3 | 13 | Wat print `boven_5(5), boven_5(9)`? | B (False True) | 3 | Slide 12: "Welke machine, welk getal?" Daarna `boven_10(10)` |
+| 4 | 15 | Welke lijst geeft werkblad 1c? | `[9, 36, 81]` | 1 en 3 | Maak 1c samen, van binnen naar buiten |
 
-De goede letters wisselen: B (slide 2), C (slide 3), B (slide 8), C (slide 10), B (slide 13). Moment 4 is een lijst schrijven, geen letter.
+Wat een fout antwoord betekent:
 
-**Begeleide inoefening (slide 15, 5 minuten), werkblad opdracht 1.**
+- Moment 1, A (1): denkt dat één uitkomst één aanroep kost. C (10): onthoudt het getal van slide 7. D: denkt dat alles toch wordt uitgerekend.
+- Moment 2, A (1): denkt dat elke `next` opnieuw begint. Dit is de belangrijkste fout. B (2): telt de vorige aanroepen. D (4): geeft `n` na het ophogen.
+- Moment 3, A: leest "groter dan" als "groter of gelijk aan". D: draait de twee getallen om.
+- Moment 4, `[3, 6, 9]`: kwadraat vergeten. `[1, 4, 9]`: kwadraat vóór het filter. `[9, 36, 81, 144]`: vier getallen.
 
-- 1a, ik doe: `neem(map(maal(3), telwerk()), 4)`. Ik zeg: "telwerk geeft 1, 2, 3, 4. maal(3) is een machine die met 3 vermenigvuldigt: 3, 6, 9, 12."
-- 1b, wij doen: `neem(filter(groter_dan(5), telwerk()), 2)`. "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop." Antwoord `[6, 7]`.
-- 1c, jij doet: de regel van slide 15, alleen. Na ongeveer anderhalve minuut de lijst op het wisbordje.
+**Slide 15, 5 minuten: werkblad opdracht 1.**
 
-Wat de foute antwoorden betekenen:
-
-- Moment 1, A (1): de leerling denkt dat één uitkomst één aanroep kost. C (10): onthoudt het getal van drie uitkomsten. D (1 000 000): denkt dat alles toch wordt uitgerekend.
-- Moment 2, A (1): de leerling denkt dat elke `next` opnieuw begint. Dit is de belangrijkste fout: de functie onthoudt waar hij was. B (2): telt het aantal vorige aanroepen. D (4): geeft de waarde van `n` na het ophogen, niet de waarde die `yield` teruggaf.
-- Moment 3, A: leest "groter dan" als "groter of gelijk aan". C: leest alles als niet waar. D: draait de twee getallen om.
-- Moment 4, `[3, 6, 9]`: kwadraat vergeten. `[1, 4, 9]`: kwadraat voor het filter toegepast (de binnenste keten werkt eerst). `[9, 36, 81, 144]`: vier getallen in plaats van drie.
+- 1a doe jij voor: "telwerk geeft 1, 2, 3, 4. maal(3) is een machine die met 3 vermenigvuldigt: 3, 6, 9, 12."
+- 1b samen: "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop."
+- 1c alleen. Na anderhalve minuut de lijst op het wisbordje: dat is moment 4.
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Alleen starten als moment 4 goed ging (ongeveer 80% heeft `[9, 36, 81]`). Anders eerst 1c nog één keer samen en de tijd inkorten tot negen minuten.
+**Slide 16, 12 minuten.** Begin pas als moment 4 goed ging; maak anders eerst 1c samen en houd negen minuten over. De slide noemt de routes. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst de buur, dan jij. Computer opstarten en `lui.py` openen kost twee minuten.
 
-De instructie telt mee in de twaalf minuten en staat ook op de slide:
+| Opdracht | Soort | Inhoud | Basis | Verdieping |
+| --- | --- | --- | --- | --- |
+| 2a, 2b | vastzetting | Aanroepen tellen; wat `print(map(...))` toont | in de les | overslaan |
+| 2c, 2d | verdieping | Een recept dat op is; `neem` tegenover `list` | in de les | in de les |
+| 3a | vastzetting | Tellen met `print` op de computer | in de les | overslaan |
+| 3b, 3c | synthese | `even()` en `fibonacci()` met `yield` | huiswerk | in de les |
+| 4a | synthese | `kleiner_dan(grens)` | huiswerk | huiswerk |
+| 4b tot 4d | synthese | `na_elkaar(f, g)` | extra | huiswerk |
+| 5 | verdieping | Wanneer lui rekenen helpt; `StopIteration` | extra | huiswerk |
+| 6 | synthese | `priemgetallen()` | extra | extra |
 
-- Wat: basis opdracht 2, dan 3a; verdieping opdracht 2c, 2d, 3b en 3c.
-- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hoe lang: twaalf minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik kijk tijdens het rondlopen mee en geef geen cijfer. Wat in de tabel huiswerk heet, doe je thuis.
-- Klaar: opdracht 6.
+Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4 en 5).
 
-| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- | --- |
-| 2a | vastzetting | Hoe vaak rekent `kwadraat` bij twee uitkomsten | in de les | overslaan | 2 |
-| 2b, 2c | vastzetting | Wat toont `print(map(...))`, en een recept dat op is | in de les | 2c in de les | 3 |
-| 2d | verdieping | Waarom `neem` stopt en `list` bij oneindig niet | in de les | in de les | 2 |
-| 3a | vastzetting | `print` in `kwadraat` en tellen op de computer | in de les | overslaan | 5 (met opstarten) |
-| 3b | synthese | Eigen generator `even()` | huiswerk | in de les | 5 |
-| 3c | synthese | `fibonacci()` | huiswerk | in de les | 5 |
-| 4a | synthese | `kleiner_dan(grens)` | huiswerk | huiswerk | 8 |
-| 4b, 4c | synthese | `na_elkaar(f, g)` | extra | huiswerk | 15 |
-| 5 | verdieping | Redeneren over lui rekenen: logbestand, `StopIteration`, wanneer het niet helpt | extra | huiswerk | 15 |
-| 6 | synthese | `priemgetallen()` | extra | extra | 15 |
-
-Basisroute in de les: 2a, 2b, 2c, 2d (7 minuten), dan 3a (5 minuten). Verdieping in de les: 2c en 2d (3 minuten), 3b (5 minuten) en 3c (5 minuten, mogelijk deels thuis). Computer starten en `lui.py` openen telt twee minuten mee binnen de 5 van 3a of 3b.
-
-**Huiswerk:** basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4a, 4b, 4c, 5), opdracht 6 voor wie meer wil.
-
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Mijn vaste vragen: "Wie vraagt hier om het volgende element?" en "Waar staat de functie nu?" Over de aanpak vraag ik: "Hoe controleer je dat?" (bij 3b: met `neem`, kijk of de eerste getallen kloppen). Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht, 1b, en gaat daarna zelfstandig verder met opdracht 2.
+Wie bij moment 3 of 4 fout had, maakt eerst met jou 1b. Vaste vragen tijdens het rondlopen: "Wie vraagt hier om het volgende element?" en "Waar staat de functie nu?" Bij 3b: "Hoe controleer je dat?" (met `neem`).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 17, 4 minuten.** Vier vragen op een briefje, met naam, inleveren bij de deur:
 
-1. Hoe vaak rekent `kwadraat` bij `neem(map(kwadraat, telwerk()), 2)`? (doel 1; antwoord: 2 keer, één per uitkomst)
-2. Schrijf `oneven()`: 1, 3, 5, ... (doel 2; antwoord: `n = 1`, `while True:`, `yield n`, `n = n + 2`)
-3. Schrijf `kleiner_dan(grens)`. (doel 3; antwoord: een functie met een binnenste `test(x)` die `x < grens` geeft en teruggeven van `test` zonder haakjes)
+1. Hoe vaak rekent `kwadraat` bij `neem(map(kwadraat, telwerk()), 2)`? (doel 1; twee keer)
+2. Schrijf `oneven()`: 1, 3, 5, ... (doel 2; `n = 1`, `while True:`, `yield n`, `n = n + 2`)
+3. Schrijf `kleiner_dan(grens)`. (doel 3; een binnenste `test(x)` met `x < grens`, en `return test` zonder haakjes)
 4. Wat snap je nog niet helemaal?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed (2) … %, 1 000 000 of oneindig … %, anders … %. Vraag 2: goed … %, `return` in plaats van `yield` … %, anders … %. Vraag 3: goed … %, `test(x)` met haakjes teruggegeven … %. Dat zegt of `yield` is aangekomen. Er is geen volgende les over dit onderwerp. Is minder dan 80% goed bij vraag 2, dan krijgen die leerlingen hun briefje terug met de vraag "Waar staat de functie na een `yield`?" en loop ik slide 9 met hen na bij de eerstvolgende gelegenheid. Slide 18 is geen vooruitblik maar een slotvraag: "Waar rekent een programma te vroeg?" Dit is de laatste vwo-les van thema J.
+Na de les: vraag 2 goed … %, `return` in plaats van `yield` … %, anders … %. Is minder dan 80% goed, geef die leerlingen hun briefje terug met de vraag "Waar staat de functie na een `yield`?" en loop slide 9 met ze na.
+
+**Slide 18.** Geen vooruitblik maar een slotvraag: "Waar rekent een programma dat jij kent te vroeg?"
 
 ## Differentiatie havo/vwo
 
-- **Havo:** slaat deze les over (vwo-les).
-- **Vwo basis:** een keten lezen en tellen (opdracht 1 en 2), tellen op de computer (3a), daarna thuis een eigen `yield`-reeks (3b) en `kleiner_dan` (4a).
-- **Vwo verdieping:** `fibonacci()` (3c), `na_elkaar` (4b en 4c), redeneren over lui rekenen en `StopIteration` (opdracht 5).
-- **Sneller klaar (beide):** opdracht 6, de priemgetallen.
-- **Meer steun nodig:** opdracht 1b en 1c samen met een klasgenoot, en slide 7 en 9 nog eens.
+- **Havo:** slaat deze les over.
+- **Vwo basis:** een keten lezen en tellen (opdracht 1 tot en met 3a), thuis `even()` en `kleiner_dan`.
+- **Vwo verdieping:** `fibonacci()` (3c), `na_elkaar` (4b tot en met 4d) en opdracht 5.
+- **Sneller klaar:** opdracht 6, de priemgetallen.
+- **Meer steun nodig:** maak 1b en 1c samen met een klasgenoot en bekijk slide 7 en 9 nog eens.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Lui rekenen | lui rekenen | Pas rekenen als erom gevraagd wordt | `map(kwadraat, [1, 2, 3])` zonder `next` of `list` | Een lus die alles meteen uitrekent |
-| Luie reeks | luie reeks | Een reeks waarvan elk element pas wordt gemaakt als iemand het vraagt | `telwerk()` met `yield` | Een lijst zoals `[1, 2, 3]` |
+| Lui rekenen | lui rekenen | Pas rekenen als erom gevraagd wordt | `map(kwadraat, [1, 2, 3])` zonder `next` | Een lus die alles meteen uitrekent |
+| Luie reeks | luie reeks | Elk element wordt pas gemaakt als iemand erom vraagt | `telwerk()` met `yield` | De lijst `[1, 2, 3]` |
 | Hogere-ordefunctie | hogere-ordefunctie | Een functie die een functie krijgt of teruggeeft | `map`, `filter`, `groter_dan` | `kwadraat` |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `map` rekent meteen alles uit | Antwoord A of B op slide 3 | Eerst laten voorspellen vóór slide 4 | Slide 4: alleen `klaar met map`, pas bij `next` een `reken` | Hypothese |
-| Een luie reeks kun je opnieuw gebruiken | Opdracht 2c: verwacht twee keer `[1, 4, 9]` | De laatste klik van slide 4 laten voorspellen | Slide 4, laatste klik: het recept is op; maak een nieuwe `map` | Hypothese |
-| `return` en `yield` zijn hetzelfde | Gebruikt `return n` in `even()` | Zeggen "`return` stopt, `yield` pauzeert" (slide 9) | Slide 9: `yield` pauzeert, `return` stopt voorgoed | Hypothese |
-| Elke `next` begint opnieuw | Moment 2, antwoord A | Bij slide 9 vragen "Waar staat de functie nu?" | Slide 9, klik 5 tot en met 7: de functie gaat verder ná de `yield`, `n` blijft | Hypothese |
-| `return test()` in plaats van `return test` | Exit-ticket vraag 3 | Zeggen "zonder haakjes geef je de functie zelf" (slide 11) | Slide 11: zonder haakjes geef je de functie zelf | Hypothese |
-| Lui rekenen is altijd sneller | Zegt dit bij opdracht 5c | Opdracht 5c laten maken vóór ik er iets over zeg | Opdracht 5c: bij een som van de hele reeks moet toch alles | Hypothese |
-| `groter_dan(50)` geeft een getal terug | Wil `groter_dan(50) + 1` doen | De machine tekenen (slide 12) | Slide 12: het is een machine; roep hem aan met een getal | Hypothese |
+| `map` rekent meteen alles uit | A of B op slide 3 | Laat eerst voorspellen | Slide 4: pas bij `next` verschijnt `reken` | Hypothese |
+| Een recept kun je opnieuw gebruiken | 2c: twee keer `[1, 4, 9]` | Laat de laatste klik van slide 4 voorspellen | Het recept is op; maak een nieuwe `map` | Hypothese |
+| `return` en `yield` zijn hetzelfde | `return n` in `even()` | "`return` stopt, `yield` pauzeert" (slide 9) | Slide 9, klik 4 | Hypothese |
+| Elke `next` begint opnieuw | Moment 2, A | Vraag op slide 9: "Waar staat de functie nu?" | Slide 9, klik 5 tot en met 7 | Hypothese |
+| `return test()` in plaats van `return test` | Exit-ticket vraag 3 | "Zonder haakjes geef je de functie zelf" (slide 11) | Slide 11, klik 3 | Hypothese |
+| Lui rekenen is altijd sneller | Opdracht 5c | Laat 5c maken voor je er iets over zegt | Een som over alles moet toch alles uitrekenen | Hypothese |
+| `groter_dan(50)` geeft een getal | Wil `groter_dan(50) + 1` doen | Teken de machine (slide 12) | Het is een machine; roep hem aan met een getal | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- J1.9` vanuit `tooling/projects/informatica`).
 - [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- [lui.py](lui.py): `kwadraat`, `groter_dan_50`, `neem`, `telwerk`, `groter_dan`, `maal` en `deelbaar_door`. Draait met alleen Python, zonder installatie of internet. Zet het bestand bij de leerlingen klaar.
-- Wisbordjes en stiften (de controlemomenten), briefjes voor het exit-ticket (de doelen 1 tot en met 3).
-- Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3, 4, 5 en 6 (mag ook als huiswerk).
-- Slide 7 en 12 gebruiken de onderdelen `PijplijnSpoor` (dient doel 1) en `FabriekSpoor` (dient doel 3) in `components/`: het eerste rekent de tabel zelf uit, het tweede is een vaste beeldreeks. Slide 4 en 9 gebruiken de gedeelde `CodeSpoor` (dient de ontdekking vóór doel 1, en doel 2).
-- Foutmelding in opdracht 5b: `StopIteration` (zonder tekst erachter). Dit is hetzelfde in Python 3.11 en nieuwer en in oudere versies.
-- `<map object at 0x...>` (opdracht 2b): het adres verschilt per computer.
+- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- [lui.py](lui.py) met de hulpfuncties van het werkblad. Zet het bij de leerlingen klaar.
+- Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3 tot en met 6; mag ook thuis. `StopIteration` (opdracht 5b) is op alle versies gelijk; het adres in `<map object at 0x...>` (opdracht 2b) verschilt per computer.
+- Slide 4 en 9 gebruiken `CodeSpoor`, slide 7 `PijplijnSpoor` en slide 12 `FabriekSpoor`.

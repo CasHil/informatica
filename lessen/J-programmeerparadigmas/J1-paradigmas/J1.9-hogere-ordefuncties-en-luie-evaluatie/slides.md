@@ -98,7 +98,7 @@ Klik 1: "map maakt een recept. Er gebeurt nog niets." Klik 2: de print van regel
 Klik 3: pas bij next(m) draait kwadraat, voor één element. Klik 4: de uitkomst 1 komt uit het recept.
 Klik 5 en 6: hetzelfde voor 2. Klik 7 en 8: list haalt wat er nog over is, en dat is alleen 9: de eerste twee zijn al weg.
 De klas let op het moment waarop reken op het scherm komt. Een leerling verklaart waarom list(m) alleen [9] geeft.
-Ik zeg: "Het recept is opgebruikt: een tweede list(m) geeft een lege lijst." Dit komt terug op het werkblad (opdracht 2c). Ik leg het nu niet uit.
+Ik zeg: "Het recept is opgebruikt: een tweede list(m) geeft een lege lijst." Dit komt terug in opdracht 2c van het werkblad. Ik leg het nu niet uit.
 Ik vraag: "Waarom is dit handig?" Ik luister en bewaar de antwoorden voor slide 7.
 -->
 
@@ -349,7 +349,7 @@ Heeft minder dan 80% het goed, dan doen we 1c nog één keer samen, stap voor st
 - Basis: opdracht 2, dan 3a
 - Verdieping: 2c, 2d, 3b, 3c
 - Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -361,7 +361,7 @@ Computer? Open eerst lui.py. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging (ongeveer 80% heeft [9, 36, 81]).
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Over de aanpak vraag ik: "Hoe controleer je dat?" Mijn vaste vragen: "Wie vraagt hier om het volgende element?" en "Waar staat de functie nu?"
 Voor de computer: reken twee minuten om lui.py te openen en op te starten. Opdracht 3b (basis), 3c, 4, 5 en 6 zijn huiswerk of voor wie klaar is.
 -->
