@@ -270,7 +270,7 @@ const stappenE = [
 ]
 </script>
 
-# Een denkfout zoek je in vijf vaste stappen
+# Een denkfout zoek je in vijf stappen
 
 <FoutZoeker :code="codeE" aanroep="eindcijfer([6, 4, 8])" :stappen="stappenE" />
 
