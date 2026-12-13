@@ -59,20 +59,22 @@ d. (R) Ja. Terugdraaien maakt een nieuwe versie die de wijziging ongedaan maakt;
 
 e. (I) Een oude map terugzetten vervangt alles, ook wat daarna goed was, en je weet niet meer wat er verloren is. Een nieuwe commit maakt precies één wijziging ongedaan en laat zien dat je dat deed. Elk antwoord dat twee van deze drie dingen noemt (alleen die wijziging, de rest blijft, je ziet het in de geschiedenis) is goed.
 
-### A7 (vwo) (T2)
+### Extra: een oude versie bekijken (vwo)
+
+(T2)
 
 `git show <id van de eerste commit>:punten.py` toont het bestand van toen: 7 regels (de `def totaal`, de lus, `return som`, een lege regel en de `print`). Wie knoppen gebruikt, klikt in de geschiedenis de eerste commit aan en kijkt naar het bestand. Een leerling die ook ziet dat het bestand in zijn werkmap niet is veranderd, heeft het idee: kijken is niet hetzelfde als terugzetten.
 
-## Afteken-punt 1: wat ik controleer
+## Afteken-punt 1: wat je controleert
 
-Per leerling, met een groepsgenoot als eerste controleur en mij als steekproef:
+Per leerling. Een groepsgenoot controleert eerst, jij doet steekproeven:
 
 - Vier regels in de geschiedenis, waarvan één een terugdraaiing is.
 - Drie boodschappen zeggen wat er nu werkt of wat er veranderde. `update`, `fix`, `test` en `def2` tellen niet.
 - `punten.py` geeft `10` en `3.3333333333333335`.
 - De leerling kan op een vraag antwoorden: "Waar zie je welke regel in commit 3 veranderde?"
 
-Niet aftekenen als er maar drie versies staan (de terugdraaiing ontbreekt); de leerling doet stap 5 af. Een zwakke boodschap bespreek ik; opnieuw beginnen hoeft niet.
+Niet aftekenen als er maar drie versies staan (de terugdraaiing ontbreekt); de leerling doet stap 5 af. Bespreek een zwakke boodschap; opnieuw beginnen hoeft niet.
 
 ## Deel B: rollen en afspraken (T2)
 
@@ -101,7 +103,7 @@ De aanwezigheidslijst voor Noor, ronde 1 en 2. Bij een groep van vier:
 | `registreer(spelers, naam, was_er)` | M2 | Daan | na registreren staat de aanwezigheid in de lijst | 2 | te doen |
 | `voeg_toe(spelers, naam)` | M3 | Yara | een nieuwe speler staat in de lijst met 0 trainingen | 2 | te doen |
 
-Wat ik zoek bij het aftekenen:
+Waar je op let bij het aftekenen:
 
 - Voor elke moet-eis staat een kaart met één eigenaar met naam, geen "iedereen" of "samen".
 - Het klaar-als is te controleren zonder de eigenaar: het noemt een invoer en een uitkomst, of iets wat je kunt aanwijzen. "Het werkt" en "mooi" zijn niet goed.
@@ -126,7 +128,7 @@ Wat ik zoek bij het aftekenen:
 
 Deel D begint in de les (5 minuten) en wordt thuis afgemaakt. Nakijken bij de planning: staan alle moet-eisen vóór P.7 (de demo)? Staat er in elke ronde niet meer dan een groep in één les kan? Een planning waarin alles in ronde 1 staat, is geen planning: vraag "Wat laat je vallen als ronde 1 niet af komt?" Het goede antwoord noemt de kan-eisen eerst.
 
-## Deel E (vwo): afhankelijkheden
+## Deel E (vwo): welke taak moet eerst klaar zijn?
 
 Voor het voorbeeldbord: `toon_percentages()` hangt af van `percentage(speler)` en van de proefspelers, de test hangt af van `percentage(speler)`.
 
@@ -148,9 +150,9 @@ Veel gemaakte fouten bij vraag 3: "iedereen" als eigenaar; "het werkt" als klaar
 
 Het logboek (drie zinnen per les, uit P.1) voedt onderdeel 8. Een logboekregel van deze les is goed als hij iets concreets noemt ("ik legde `percentage` vast en draaide het bonuspunt terug") en niet alleen "geoefend met git".
 
-## Mijn lijst na de les
+## Na de les
 
-| Wat | Hoe ik het zie | Wat ik doe in P.5 |
+| Wat | Waar je het ziet | Wat je doet in P.5 |
 | --- | --- | --- |
 | Bord zonder klaar-als of met "iedereen" | Briefjes, vraag 3 | Eerst naar die groepen, tijdens de stand-up en het delen |
 | Geen terugdraaiing in de geschiedenis | Afteken-punt 1 | De leerling doet stap 5 thuis opnieuw en laat het de volgende les zien |
