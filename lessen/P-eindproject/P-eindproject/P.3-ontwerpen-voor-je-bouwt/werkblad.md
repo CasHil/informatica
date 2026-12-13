@@ -4,34 +4,32 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Groepsleden: ............................................................................
 
-Neem je eisenlijst van P.2 mee. Dit werkblad is mijlpaal 3: het ontwerp. De bladen 5 tot en met 9 maak je met je groep; elk groepslid kiest een eigen blad.
+Leg je eisenlijst van P.2 op tafel. Blad 5 tot en met 9 samen zijn mijlpaal 3: het ontwerp. Elk groepslid neemt een eigen blad.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Oefenen: functiekaarten
 
-## Eerst oefenen (5 minuten)
-
-**De kaart van `genoeg_spelers`.** Het programma van Noor vergelijkt het aantal spelers dat komt met het minimum van 8. Vul de kaart in met het soort en een voorbeeld.
+**De kaart van `genoeg_spelers`.** Deze functie van Noors programma vergelijkt het aantal spelers dat komt met het minimum van 8. Vul de kaart in: wat gaat erin, wat komt eruit (met het soort), en wat geeft het voorbeeld?
 
 | naam | erin | eruit (met het soort) | voorbeeld |
 | --- | --- | --- | --- |
 | genoeg_spelers | | | genoeg_spelers(8, 8) geeft ........ |
 
-**De kaart van de buren.** Je krijgt de kaart van de buurgroep. Schrijf een aanroep, en wat eruit komt.
+**De kaart van de buren.** Je krijgt een functiekaart van de buurgroep. Schrijf een aanroep op, en wat eruit komt.
 
 Aanroep: ............................................  Uitkomst: ............................................
 
-Klopt het met wat de schrijvers bedoelden? ja / nee. Zo niet, wat ontbrak op de kaart? ............................................
+Bedoelden de buren dit? ja / nee. Zo niet, wat ontbrak op hun kaart? ............................................
 
 ## Blad 5: de gegevens
 
-Wat moet het product onthouden? Maak per ding een kaart (zoals in C2.1) en kies de structuur.
+Wat moet het product onthouden? Schrijf per ding de eigenschappen op en kies een structuur.
 
 | Ding | Eigenschappen met een naam | Structuur (lijst, dictionary, lijst van dictionaries) |
 | --- | --- | --- |
 | | | |
 | | | |
 
-Schrijf **één voorbeeld helemaal uit**, met echte (verzonnen) waarden, zoals het in Python zou staan:
+Schrijf **één voorbeeld helemaal uit** met echte waarden, zoals het in Python zou staan:
 
 ```text
 
@@ -39,11 +37,11 @@ Schrijf **één voorbeeld helemaal uit**, met echte (verzonnen) waarden, zoals h
 
 ```
 
-*Vwo:* schrijf een tweede variant van de structuur en kies met een argument. Variant 2: ............................................ Ik kies ........ omdat ............................................
+*Vwo:* bedenk een tweede structuur en kies er één, met een argument. Structuur 2: ............................................ Ik kies ........ omdat ............................................
 
 ## Blad 6: de schetsen
 
-Maak een schets van twee belangrijke momenten in je product. Teken wat de gebruiker op het scherm ziet, regel voor regel, met wat hij typt. Gebruik een eigen vel.
+Schets twee belangrijke momenten in je product op een eigen vel. Schrijf regel voor regel op wat de gebruiker op het scherm ziet en wat hij typt.
 
 **Moment 1:** ............................................ (bijvoorbeeld: het hoofdmenu en de eerste handeling)
 
@@ -57,11 +55,11 @@ Controleer elke schets met de drie vragen:
 | Wat gebeurt er nu? Staat het op het scherm? | | |
 | Wat als ik iets fout doe? Staat er wat wel kan? | | |
 
-Zet een V bij elke vraag die de schets beantwoordt. Een lege vraag is een verbetering voor je schets.
+Zet een V bij elke vraag die de schets beantwoordt. Staat er geen V? Verbeter dan je schets.
 
 ## Blad 7: de functiekaarten
 
-Schrijf minstens één kaart per moet-eis. Een kaart is een afspraak: een ander moet met alleen deze kaart de functie kunnen gebruiken.
+Schrijf minstens één kaart per moet-eis. Een groepsgenoot moet de functie kunnen gebruiken met alleen deze kaart.
 
 | naam | erin (met het soort) | eruit (met het soort: getal, tekst, lijst, niets) | voorbeeld met echte waarden | bij welke eis? |
 | --- | --- | --- | --- | --- |
@@ -72,15 +70,15 @@ Schrijf minstens één kaart per moet-eis. Een kaart is een afspraak: een ander 
 | | | | | |
 | | | | | |
 
-Komt er niets uit een functie omdat hij alleen iets laat zien? Schrijf: niets, laat zien.
+Laat een functie alleen iets zien en geeft hij niets terug? Schrijf dan bij eruit: niets, laat zien.
 
 *Vwo:* schrijf bij elke kaart ook één randgeval (een lege lijst, een naam die niet voorkomt, een bestand dat ontbreekt) en wat de functie dan teruggeeft.
 
-**Het hoofdprogramma in woorden.** In welke volgorde roept het programma de functies aan? Schrijf het als een lijstje: ............................................................................
+**Het hoofdprogramma in woorden.** In welke volgorde roept het programma de functies aan? ............................................................................
 
 ## Blad 8: de lagen
 
-Teken je product in de drie lagen (E1). Zet in elke laag wat erin zit, en teken pijlen alleen tussen buren.
+Vul in wat er bij jullie product in elke laag zit. Teken op je vel de drie lagen met pijlen, alleen tussen lagen die naast elkaar liggen.
 
 | Laag | Wat zit erin bij ons product? |
 | --- | --- |
@@ -94,7 +92,7 @@ Waar staat het bestand uiteindelijk? ...........................................
 
 *Vwo:* welke laag verandert, en welke blijft gelijk?
 
-| Scenario | Verandert | Blijft gelijk |
+| Situatie | Verandert | Blijft gelijk |
 | --- | --- | --- |
 | De gebruiker krijgt een andere laptop met een ander besturingssysteem | | |
 | De groep voegt een functie toe | | |
@@ -102,14 +100,14 @@ Waar staat het bestand uiteindelijk? ...........................................
 
 ## Blad 9: past alles?
 
-Controleer met je groep, elk doet één punt.
+Controleer het ontwerp. Verdeel de punten over de groep.
 
 | Controle | Klopt? | Wat moet er aan? |
 | --- | --- | --- |
 | Elke moet-eis uit P.2 zit in minstens één functie | | |
 | Bij elke kaart staat een voorbeeld en de soorten van erin en eruit | | |
-| Het voorbeeld van de gegevens (blad 5) wordt gebruikt in minstens één voorbeeld van een kaart | | |
-| Als functie A iets teruggeeft dat functie B nodig heeft, hebben ze hetzelfde soort afgesproken | | |
+| Het voorbeeld van de gegevens (blad 5) komt terug in het voorbeeld van minstens één kaart | | |
+| Geeft functie A iets door aan functie B, dan staat bij allebei hetzelfde soort | | |
 | De schets beantwoordt de drie vragen | | |
 | In het lagenplaatje gaat elke pijl naar een buurlaag | | |
 
@@ -125,4 +123,6 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 ## Huiswerk
 
-Maak het ontwerp af (de bladen die nog niet af zijn) en lever het in als één set: de gegevens, de schetsen, de functiekaarten en het lagenplaatje (ongeveer 25 minuten, vwo 30). Vwo: een randgeval bij elke kaart, de twee varianten van de gegevens met een keuze en de drie scenario's bij de lagen. Je docent leest het en geeft schriftelijk terugkoppeling.
+- Maak de bladen af die nog niet af zijn (ongeveer 25 minuten).
+- Vwo: een randgeval bij elke kaart, de tweede structuur met je keuze en de drie situaties bij de lagen (ongeveer 5 minuten extra).
+- Lever blad 5 tot en met 9 samen in. Je docent leest het en schrijft er terugkoppeling bij.

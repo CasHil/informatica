@@ -264,7 +264,7 @@ Heeft minder dan 80% het goed, dan schrijven we de kaart van genoeg_spelers same
 
 - Blad 5 tot 9: ieder een deel
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je groep, dan ik
 - Klaar? Maak kaarten voor zou-moeten-eisen
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -277,7 +277,7 @@ Niet af? Huiswerk.
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste vier minuten). Elk groepslid kiest een eigen onderdeel; in de laatste vier minuten wisselen ze en lezen ze elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
-Ik zeg de zes punten: wat (blad 5 tot en met 9, elk een eigen deel), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de kaarten van de zou-moeten-eisen).
+Ik zeg de zes punten: wat (blad 5 tot en met 9, elk een eigen deel), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de kaarten van de zou-moeten-eisen).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan blad 5. Ik vraag "Hoe controleer je dat de buurgroep deze kaart kan gebruiken?" of "Waar staat het antwoord op de derde vraag?".
 Ik loop langs en kijk: heeft elke moet-eis een functie? Staat er bij elke kaart een voorbeeld? Klopt de eruit-kolom met wat de aanroeper nodig heeft?
 Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrijkst: zonder die twee gaat mijlpaal 3 niet door.

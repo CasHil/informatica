@@ -12,9 +12,9 @@
 | **Volgende les** | P.4 Samenwerken: taken, planning en versiebeheer |
 | **Voorkennis** | de eisenlijst uit P.2 (moet-eisen met criteria); een kaart per ding en een lijst van dictionaries (C2.1, D1.16, D1.17); de functiekaart: naam, erin, eruit (D1.19); `print` tegenover `return` (D1.11); bestanden lezen en schrijven met `open` (D1.18); de drie vragen van een interface: wat kan ik hier doen, wat gebeurt er nu, wat als ik iets fout doe (F1.1); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
-**Aanname over de buren.** Ik neem aan dat de groepen een goedgekeurde of nagelezen eisenlijst uit P.2 hebben (vier tot zes moet-eisen met criteria). Mijlpaal 2 beoordeel ik buiten de les. Zonder eisenlijst kan een groep vandaag toch ontwerpen, met de lijst van Noor uit P.2 (zie de antwoorden). Ik neem aan dat E1.1 de drie lagen heeft behandeld en dat de leerlingen weten dat een eigen Python-programma in de toepassingslaag zit. Ik neem aan dat P.4 het ontwerp gebruikt om taken te verdelen en de planning te maken; deze les verdeelt de taken niet, behalve voor de duur van de les ("elk een eigen deel"). Ik beloof voor P.4 niets anders dan dat het ontwerp bestaat.
+**Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 met vier tot zes moet-eisen. Een groep zonder eisenlijst ontwerpt vandaag met Noors lijst uit de antwoorden van P.2. E1.1 heeft de drie lagen behandeld. P.4 verdeelt de taken met dit ontwerp.
 
-**Het eindproject in het kort.** Zie het lesplan van P.1. Het beoordelingsmodel staat in de [antwoorden van P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject). Deze les is mijlpaal 3 en hoort bij onderdeel 3 (ontwerp, 10 procent, samen).
+**Het project.** Deze les levert mijlpaal 3 op, het ontwerp: onderdeel 3 van het [beoordelingsmodel](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject) (10 procent, samen). Lees het buiten de les en geef schriftelijk terugkoppeling.
 
 ## Leerdoelen
 
@@ -24,196 +24,184 @@ Aan het eind van deze les kan de leerling:
 2. een schets van een scherm **maken** (toepassen) die de drie vragen beantwoordt: wat kan ik hier doen, wat gebeurt er nu, wat als ik iets fout doe. Je laat het zien door bij een schets de ontbrekende vraag aan te wijzen en voor je eigen product op te schrijven wat de gebruiker na een foute invoer ziet;
 3. de onderdelen van het eigen product **indelen** in de drie lagen (toepassen) en zeggen welke laag verandert als er iets verandert. Je laat het zien door te zeggen welke laag verandert bij een nieuwe functie en bij een nieuwe laptop.
 
-Waarom dit ertoe doet: drie of vier mensen bouwen straks tegelijk aan één programma. Wie zijn deel schrijft zonder af te spreken wat erin en eruit gaat, ontdekt op de dag van de demo dat de delen niet passen. Een ontwerp is niet iets voor de docent. Het is wat de bouwers elkaar beloven.
+De doelen komen op slide 6, nadat de klas heeft gezien dat twee goede functies niet op elkaar passen. Zeg erbij waarom: "Drie of vier mensen bouwen straks tegelijk. Een ontwerp is wat jullie elkaar beloven."
 
-De doelen komen op slide 6, na de ontdekking. Dat is een bewuste keuze: de klas heeft dan zelf gezien dat twee goede functies niet bij elkaar passen. De woorden "ontwerp" en "functiekaart als afspraak" komen daarna. De slide toont per doel het werkwoord en het criterium.
-
-**Dit is een projectles en wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. Nieuw is één idee over de werkwijze (een ontwerp is een afspraak tussen bouwers) met drie hulpmiddelen: de functiekaart met voorbeeld, de schets met drie vragen en het lagenplaatje. De groepen werken 13 minuten zelfstandig; het ontwerp wordt thuis afgemaakt.
+Dit is een projectles: er komt geen Python bij en niemand typt.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over de structuur van gegevens, wisbordjes, een mondelinge vraag over de lagen | Schrijft een letter, steekt het bordje op |
-| 0:03 | Ontdekken | 3, 4, 5 | Laat twee functies koppelen en laat voorspellen | Schrijft werkt, foutmelding of verkeerd antwoord; ziet de foutmelding |
-| 0:11 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
-| 0:12 | Uitleg stap 1 en controle 1 | 7, 8 | De functiekaart met type en voorbeeld, wisbordvraag | Schrijft een letter |
-| 0:16 | Uitleg stap 2, voordoen en controle 2 | 9, 10 | Maakt een schets met de drie vragen, wisbordvraag | Zegt de vraag mee, schrijft een letter |
-| 0:21 | Uitleg stap 3, voordoen en controle 3 | 11, 12 | Plaatst het product in de drie lagen, wisbordvraag | Zegt in welke laag, schrijft een letter |
-| 0:27 | Begeleide inoefening en controle 4 | 13 | Laat een kaart schrijven en ruilen met de buurgroep | Schrijft een kaart, doet een aanroep, schrijft de uitkomst |
-| 0:32 | Zelfstandig werken (groep) | 14 | Loopt langs, kijkt naar voorbeelden en passen | Maakt het ontwerp, elk een eigen deel |
-| 0:45 | Afsluiting | 15, 16 | Exit-ticket, huiswerk, vooruitblik | Vult briefje in, alleen |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over gegevens | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 tot 5 | Laat twee functies koppelen | Voorspelt, ziet de foutmelding |
+| 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:12 | Uitleg en controle 1 | 7 en 8 | De functiekaart, wisbordvraag | Schrijft een letter op |
+| 0:16 | Voordoen en controle 2 | 9 en 10 | Een schets met de drie vragen | Zegt de vraag mee, schrijft een letter op |
+| 0:21 | Voordoen en controle 3 | 11 en 12 | Het product in drie lagen | Zegt de laag, schrijft een letter op |
+| 0:27 | Begeleide inoefening, controle 4 | 13 | Laat kaarten ruilen met de buurgroep | Schrijft een kaart en een aanroep |
+| 0:32 | Zelfstandig werken | 14 | Loopt langs, let op voorbeelden | Blad 5 tot en met 9, elk een eigen blad |
+| 0:45 | Afsluiting | 15 en 16 | Exit-ticket, huiswerk | Vult het briefje alleen in |
 
-Het langste stuk uitleg achter elkaar is het voordoen van de lagen op slide 11: 4 minuten, met een gok vooraf en vier klikken waarbij de klas meedenkt.
+Het langste stuk uitleg achter elkaar is het voordoen van de lagen op slide 11: 4 minuten, met een gok vooraf.
 
-Optelling: 3 + 8 + 1 + 4 + 5 + 6 + 5 + 13 + 5 = 50 minuten (voorkennis, ontdekken, doelen, stap 1 met controle, stap 2 met controle, stap 3 met controle, begeleide inoefening, zelfstandig werken, afsluiting).
-
-Loopt de les uit: slide 3 en de uitleg bij klik 1 van slide 4 gaan sneller en slide 5 vervalt (de zin zeg ik bij klik 3), dat scheelt twee minuten. Daarna gaat de oefening met de buurgroep (slide 13) terug naar 3 minuten: alleen schrijven en ruilen, zonder nabespreken. Het zelfstandig werken krimpt dan naar 12 minuten en het lagenplaatje (blad 8) wordt huiswerk. Controle 1 en 2, het goede voorbeeld bij de functiekaart en het exit-ticket sla ik nooit over: een groep die met kaarten zonder voorbeeld naar huis gaat, heeft de ontdekking van vandaag niet gebruikt.
+> **Loopt de les uit?** Ga snel door slide 3 en klik 1 van slide 4, en sla slide 5 over (zeg de zin bij klik 3). Laat de buurgroepen op slide 13 alleen schrijven en ruilen, zonder nabespreken. Blad 8 wordt dan huiswerk. Sla controle 1 en 2 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit D1.16, D1.17 en C2.1: hoe bewaar je 14 spelers met elk een naam en een status? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** "Hoe bewaar je 14 spelers met elk een naam en een status?" Bordjes tegelijk omhoog.
 
-- Goed antwoord: B (een lijst van dictionaries). Eén kaart per speler, een stapel kaarten.
-- Wie A (twee losse lijsten) kiest: dat kan, maar zodra één lijst verschuift, klopt niets meer (D1.16).
-- Wie C (een dictionary met 28 sleutels) kiest: je kunt dan niet met een lus langs alle spelers.
-- Wie D (een lange tekst) kiest: in een tekst kun je niet rekenen.
-- Vervolgvraag, mondeling: "Hoe heet zo'n kaart in het vak?" Een dictionary.
-- Ophaalvraag uit een eerdere unit, mondeling, uit E1.1: "Welke drie lagen heb je geleerd, van onder naar boven?" Fysiek, logisch, toepassing. Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het antwoord in eigen woorden na. Wie de lagen niet weet, heeft slide 11 extra nodig: ik zeg de drie namen daar nog eens bij elke klik.
+- Goed: B, een lijst van dictionaries. Eén kaart per speler.
+- A (twee losse lijsten): als één lijst verschuift, klopt niets meer.
+- C (één dictionary met 28 sleutels): je kunt niet met een lus langs de spelers.
+- D (een lange tekst): daarin kun je niet rekenen.
 
-Brugzin: "Dit is de gegevens-stap van het ontwerp. Er komen er drie bij."
+Vraag daarna mondeling, met een naamstokje: "Welke drie lagen ken je, van onder naar boven?" Fysiek, logisch, toepassing. Laat een tweede leerling het herhalen. Weet de klas het niet, noem de namen dan bij elke klik van slide 11.
+
+Brug: "Gegevens kiezen is één stap van een ontwerp. Er komen er vandaag drie bij."
 
 ## Uitleg in kleine stappen
 
-Elke stap brengt één nieuw idee. Tussen de stappen doet de leerling iets.
-
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Twee goede functies kunnen niet bij elkaar passen als je niet hebt afgesproken wat erin en eruit gaat (zelf ontdekt) | Nog geen naam |
-| 1 | 7 | De functiekaart uit D1.19 krijgt het soort (getal, tekst, lijst, niets) en een voorbeeld met echte waarden | Geen typeaanduidingen in Python (`int`), geen docstrings |
-| 2 | 9 | Een schets beantwoordt de drie vragen uit F1.1 voor één scherm | Geen kleuren, geen knoppen, geen tekenprogramma |
-| 3 | 11 | De onderdelen van het product liggen in de drie lagen, en een laag praat alleen met zijn buren | Geen netwerk, geen server (E1.8, E1.9) |
+| 0 | 3 tot 5 | Twee goede functies passen niet als je niet afspreekt wat erin en eruit gaat | De naam ontwerp |
+| 1 | 7 | De functiekaart krijgt het soort en een voorbeeld met echte waarden | Typeaanduidingen in Python |
+| 2 | 9 | Een schets beantwoordt de drie vragen voor één scherm | Kleuren, knoppen |
+| 3 | 11 | Het product ligt in drie lagen, en een laag praat alleen met zijn buren | Netwerk en server |
 
-Bewust niet in deze les:
+Taken verdelen komt in P.4. Het product werkt met tekst en bestanden, zonder database of knoppen.
 
-- **Taken verdelen en plannen.** Dat is P.4. Vandaag verdelen de groepsleden alleen het ontwerpwerk.
-- **Code.** Niemand typt vandaag, behalve het voorbeeld in een functiekaart. Een functie die er alleen op papier staat, mag er wel zo uitzien.
-- **Een database of een scherm met knoppen.** Het product werkt met tekst en bestanden.
-- **Alle mogelijke ontwerpnotaties.** Een schets, een tabel en een tekening zijn genoeg.
+**Slides 3 tot 5, 8 minuten.**
 
-**Ontdekken (slide 3 tot en met 5, 8 minuten).**
+1. Slide 3: "Yara schreef `tel_komers`, Daan `genoeg_spelers`. Los werken ze prima. Wat gebeurt er als je ze koppelt? Schrijf op: werkt, foutmelding of verkeerd antwoord." Tel hardop.
+2. Slide 4, klik 1: Yara's functie geeft een tekst ("2 spelers komen"), Daans functie verwacht een getal. Vraag: "Wie heeft het fout gedaan?" Niemand: ze hebben het nooit afgesproken.
+3. Klik 2: lees de foutmelding samen. Een leerling legt uit waarom hij komt, een tweede zegt het na.
+4. Klik 3: de kaart die ze vooraf hadden moeten maken. Yara verandert één regel: `return n`.
+5. Slide 5: "Voor je bouwt, spreek je af hoe de delen passen. Dat heet een ontwerp."
 
-1. Slide 3, 1 minuut. "Yara heeft `tel_komers` geschreven, Daan `genoeg_spelers`. Elk werkt los prima. Wat gebeurt er als je ze koppelt? Schrijf op: werkt, foutmelding of verkeerd antwoord." Ik tel hardop.
-2. Slide 4, 6 minuten. Klik 1: de functies staan naast elkaar met hun "eruit" en "erin". Yara geeft een tekst ("2 spelers komen") en Daan verwacht een getal. Vraag: "Wie heeft het fout gedaan?" Niemand: ze hebben het nooit afgesproken. Klik 2: de foutmelding. Lees hem samen. Klik 3: de kaart die ze vooraf hadden moeten maken. Yara past één regel aan.
-3. Slide 5, 1 minuut. De zin: voor je bouwt, spreek je af hoe de delen passen. Dat heet een ontwerp.
+Helpende vragen: "Wat had Yara aan Daan moeten laten weten?" en "Op welk woord zat het misverstand?" (getal en tekst).
 
-De klas let bij slide 4 op het woord in "erin" en "eruit": tekst of getal. Na klik 2 verklaart een willekeurige leerling waarom de foutmelding komt, en een tweede leerling zegt dat in eigen woorden na. Bij slide 11 let de klas op de pijlen: gaat een pijl naar een buurlaag? Een leerling verklaart waar het bestand staat.
-
-**Verbinding:** op slide 7 zeg ik dat de functiekaart uit D1.19 hier een afspraak tussen bouwers wordt (van een eerdere les naar deze les), en op slide 14 dat elke moet-eis uit P.2 een functie en een kaart krijgt (van vorige les naar deze les).
-
-Vragen die helpen: "Wat had Yara aan Daan moeten laten weten?" en "Op welk woord zat het misverstand?" (getal en tekst).
+**Verbinding:** de functiekaart uit D1.19 wordt hier een afspraak tussen bouwers (slide 7), en elke moet-eis uit P.2 krijgt een functie (slide 14).
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 2 minuten. De functiekaart.** Vier klikken: naam, erin, eruit, voorbeeld. Ik zeg erbij: "De kaart uit D1.19 had naam, erin, eruit. Er komen twee dingen bij. Bij eruit zeg ik het soort: getal, tekst, lijst, of niets. En ik schrijf een voorbeeld met echte waarden. Met deze kaart kan Daan zijn functie schrijven zonder de code van Yara te lezen."
+**Slide 7, 2 minuten.** Vier klikken: naam, erin, eruit, voorbeeld. "De kaart uit D1.19 had naam, erin en eruit. Nu komen er twee dingen bij: bij eruit het soort, en een voorbeeld met echte waarden. Met deze kaart kan Daan zijn functie schrijven zonder Yara's code te lezen."
 
-**Slide 9, 3 minuten. Een schets.** Ik schets Noors scherm en denk hardop, één klik per vraag.
+**Slide 9, 3 minuten.** Schets Noors scherm, één klik per vraag:
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 1 | "Wat kan ik hier doen? Het menu staat er: 1 reactie invoeren, 2 lijst tonen, 3 stoppen." |
-| 2 | "Ik kies 2. Wat gebeurt er nu? Er staat hoeveel er komen, en wat dat betekent: nog 5 nodig. Dat is het antwoord op Noors vraag." |
-| 3 | "Wat als ik 7 typ? Er staat niet alleen fout. Er staat dat het niet kan en wat ik wel kan typen." |
+| 1 | "Wat kan ik hier doen? Het menu staat er: reactie invoeren, lijst tonen, stoppen." |
+| 2 | "Ik kies 2. Wat gebeurt er nu? Er staat hoeveel er komen, en hoeveel er nog nodig zijn." |
+| 3 | "Wat als ik 7 typ? Er staat niet alleen 'fout', maar ook wat ik wel kan typen." |
 
-**Slide 11, 4 minuten. De lagen.** Voor ik klik vraag ik: "Waar staat het bestand `spelers.txt`?" Ze gokken. Daarna vier klikken. Ik zeg: "Ons programma zit in de toepassingslaag: menu, functies, de lijst met spelers. Het besturingssysteem eronder weet hoe bestanden werken, dat weten wij niet. De laptop zelf is de fysieke laag. Als de functie `bewaar_lijst` het bestand schrijft, praat ons programma niet met de schijf. Het vraagt het besturingssysteem, met `open`. Dat stuurt de schijf aan. Een laag praat alleen met zijn buren." Slotzin: "Als de gebruiker een andere laptop krijgt, veranderen de onderste lagen en blijft onze code hetzelfde. Als wij een functie toevoegen, verandert alleen de bovenste laag."
+**Slide 11, 4 minuten.** Vraag eerst: "Waar staat het bestand `spelers.txt`?" Laat gokken en klik dan vier keer.
+
+1. "Ons programma zit in de toepassingslaag: menu, functies, de lijst met spelers."
+2. "Daaronder het besturingssysteem. Dat weet hoe bestanden werken."
+3. "Onderaan de laptop zelf, de fysieke laag."
+4. "`bewaar_lijst` praat niet met de schijf. Het vraagt het besturingssysteem met `open`, en dat stuurt de schijf aan. Een laag praat alleen met zijn buren."
+
+Slotzin: "Krijgt Noor een andere laptop, dan veranderen de onderste lagen en blijft onze code hetzelfde. Voegen wij een functie toe, dan verandert alleen de bovenste laag."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 1 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft. Iedereen antwoordt tegelijk op een wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort voordat de groepen zelfstandig werken.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welke kaart kan Daan gebruiken zonder de code? | C (`tel_komers(spelers)` geeft een getal, bijvoorbeeld 2) | 1 | Terug naar slide 4, klik 3: welk woord maakte het verschil? (getal) |
-| 2 | 10 | Je kiest 2 en er gebeurt niets. Welke vraag ontbreekt? | B (wat gebeurt er nu?) | 2 | Nog een voorbeeld: na het invoeren van een naam komt geen bevestiging. Welke vraag? |
-| 3 | 12 | De groep voegt een functie toe. Welke laag verandert? | A (de toepassingslaag) | 3 | Nog één: Noor krijgt een andere laptop met een ander besturingssysteem. Welke lagen? (de onderste twee) |
-| 4 | 13 | Een aanroep van de functie van de buren, met uitkomst (schrijf en toon) | een aanroep met een argument van het goede soort en een uitkomst van het goede soort | 1 | De kaart van `genoeg_spelers` samen herschrijven met een voorbeeld |
+| 1 | 8 | Welke kaart kan Daan gebruiken zonder de code? | C | 1 | Terug naar slide 4, klik 3: welk woord maakte het verschil? |
+| 2 | 10 | Je kiest 2 en er gebeurt niets. Welke vraag ontbreekt? | B (wat gebeurt er nu?) | 2 | Na een naam invoeren komt geen bevestiging: welke vraag? |
+| 3 | 12 | De groep voegt een functie toe. Welke laag verandert? | A (toepassingslaag) | 3 | Noor krijgt een andere laptop: welke lagen? (de onderste twee) |
+| 4 | 13 | Een aanroep van de functie van de buren, met uitkomst | Argument en uitkomst van het goede soort | 1 | Herschrijf samen de kaart van `genoeg_spelers` |
 
-De goede letters zijn B (ophaalvraag), C, B en A: niet steeds dezelfde.
+Wat een fout antwoord betekent:
 
-**Ik doe, wij doen, jij doet.** De kaart van `tel_komers` doe ik voor (slide 7). Wij doen: de kaart van `genoeg_spelers` (erin: een getal en een minimum; eruit: waar of niet waar; voorbeeld: `genoeg_spelers(8, 8)` geeft `True`). Jij doet (slide 13, 5 minuten): elke groep schrijft op papier de kaart van één functie uit de eigen eisenlijst met een voorbeeld. De kaart gaat naar de buurgroep. De buren schrijven op het wisbordje een aanroep en wat eruit komt, zonder te vragen wat de schrijvers bedoelen. Alle bordjes tegelijk omhoog: moment 4. Een kaart waaruit de buren geen aanroep kunnen maken, heeft geen goed voorbeeld.
+- Moment 1, A of B: de kaart zegt wat de functie wil, niet hoe je hem gebruikt. D: geen voorbeeld, dus "het aantal" kan ook "2 spelers" zijn.
+- Moment 2, A: het menu stond er wel. C: de gebruiker deed niets fout. D: terug naar slide 9, klik 2.
+- Moment 3, B: de leerling denkt dat Python het besturingssysteem is. C of D: de leerling zoekt de verandering in de computer, niet in de code.
+- Moment 4, een argument of uitkomst van het verkeerde soort: de kaart zegt niet duidelijk wat erin gaat of eruit komt.
 
-Wat de foute antwoorden betekenen:
+**Slide 13, 5 minuten.**
 
-- Moment 1, antwoord A of B: een kaart zegt wat de functie wil, niet hoe je hem gebruikt. Antwoord D: erin en eruit staan er, maar "het aantal" kan ook "2 spelers" zijn: er staat geen voorbeeld bij.
-- Moment 2, antwoord A: het menu stond er wel. Antwoord C: de gebruiker deed niets fout. Antwoord D: terug naar slide 9, klik 2.
-- Moment 3, antwoord B: de leerling denkt dat Python bij het besturingssysteem hoort. Python is een programma dat ons programma uitvoert, in de toepassingslaag. Antwoord C of D: de leerling ziet een verandering "in de computer" in plaats van "in onze code".
-- Moment 4, een aanroep met het verkeerde soort argument (een tekst waar een getal moet): de kaart zegt niet duidelijk genoeg wat erin gaat. Een uitkomst van het verkeerde soort: de kaart zegt niet duidelijk wat eruit komt.
+1. Wij doen: vul samen de kaart van `genoeg_spelers` in (bovenaan het werkblad). Voorbeeld: `genoeg_spelers(8, 8)` geeft `True`.
+2. Jij doet: elke groep schrijft de kaart van één eigen functie, met voorbeeld, en geeft hem aan de buurgroep.
+3. De buren schrijven een aanroep en de uitkomst op het wisbordje, zonder iets te vragen. Bordjes tegelijk omhoog: moment 4.
 
 ## Zelfstandig werken
 
-**Slide 14, 13 minuten, in de groep.** Alleen starten als moment 2 tot en met 4 goed gingen. Anders eerst moment 4 klassikaal herhalen en het zelfstandig werken inkorten. Op papier: geen computers, dus geen opstarttijd. De onderdelen zijn parallel te doen; de leerlingen verdelen ze, en de laatste 4 minuten wisselen ze en lezen elkaars werk.
+**Slide 14, 13 minuten, in de groep.** Begin pas als moment 2 tot en met 4 goed gingen; herhaal anders eerst moment 4 klassikaal. Elk groepslid neemt een eigen blad; de laatste 4 minuten lezen ze elkaars werk (blad 9).
 
-De instructie telt mee in de dertien minuten en staat ook op de slide:
+| Blad | Inhoud | Minuten | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 5 | Gegevens met één voorbeeld uitgeschreven | 3 | in de les | in de les; tweede structuur thuis |
+| 6 | Schetsen van twee momenten, met de drie vragen | 6 | in de les | in de les |
+| 7 | Functiekaarten: minstens één per moet-eis | 7 | in de les | in de les; randgeval per kaart thuis |
+| 8 | Het product in drie lagen | 3 | in de les | in de les; de drie situaties thuis |
+| 9 | Past alles? | 4 | samen | samen |
 
-- Wat: blad 5 tot en met 9, elk groepslid een eigen blad, voor havo en vwo hetzelfde (de vwo-uitbreidingen zijn huiswerk).
-- Hoe: in de groep, met een eigen deel. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: dertien minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik lees het ontwerp na de les (mijlpaal 3). Wat niet af is, is huiswerk.
-- Klaar: de kaarten van de zou-moeten-eisen uitwerken.
+De eerste twee minuten werkt iedereen zonder hulp. In een groep van drie neemt één leerling blad 5 en 8. Wat niet af is, is huiswerk; wie klaar is, schrijft kaarten bij de zou-moeten-eisen.
 
-| Blad op het werkblad | Soort | Inhoud | Persoonsminuten | Havo | Vwo |
-| --- | --- | --- | --- | --- | --- |
-| 5 | vastzetting | Gegevens: een kaart per ding en de structuur, met één voorbeeld uitgeschreven | 3 | in de les | in de les; de tweede variant en de keuze zijn huiswerk |
-| 6 | synthese | Schetsen van twee belangrijke momenten, met de drie vragen | 6 | in de les | in de les |
-| 7 | synthese | Functiekaarten: minstens één per moet-eis, met voorbeeld | 7 | in de les | in de les; het randgeval per kaart is huiswerk |
-| 8 | vastzetting | Lagen: een tekening van het product | 3 | in de les | in de les; de drie scenario's zijn huiswerk |
-| 9 | verdieping | Controle: past alles? Elke moet-eis in een functie, elk voorbeeld klopt met de gegevens | 4 | in de les | in de les |
-
-Wie bij moment 2, 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan blad 5, de makkelijkste opdracht, en gaat daarna met de groep verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij blad 7 vraag ik "Hoe controleer je dat de buurgroep deze kaart kan gebruiken?", bij blad 6 "Waar in je schets staat het antwoord op de derde vraag?".
-
-Haalbaarheid: dat is 19 persoonsminuten werk plus 4 minuten wisselen, verdeeld over 3 of 4 leerlingen: 5 tot 7 minuten per leerling en 4 minuten samen. Dat past in 13 minuten, maar alleen als de groep direct verdeelt. Bij een groep van drie neemt één leerling blad 5 en 8. Wat niet af is, is huiswerk.
+Wie bij moment 2, 3 of 4 fout zat, begint met jou aan blad 5. Vraag bij blad 7: "Kan de buurgroep deze kaart gebruiken?" en bij blad 6: "Waar staat het antwoord op de derde vraag?"
 
 Tijdbewaking:
 
-- 0:34: elk groepslid weet welk blad hij doet. Zo niet: ik verdeel ze, met één zin: "Wie neemt de gegevens, wie de schets, wie de kaarten?"
-- 0:41: de eerste kaarten staan er. Ik kijk of er een voorbeeld bij staat.
-- 0:41 tot 0:45: wisselen en lezen: past mijn kaart bij jouw gegevens?
+- 0:34: iedereen weet welk blad hij doet. Zo niet: "Wie neemt de gegevens, wie de schets, wie de kaarten?"
+- 0:41: kijk of er voorbeelden bij de kaarten staan. Daarna lezen ze elkaars werk.
 
-Wat ik veel zie, en wat ik dan vraag:
+Wat je vaak ziet, en wat je dan vraagt:
 
-- Een functiekaart zonder voorbeeld: "Welke aanroep kun je hieronder typen? Wat komt eruit?"
-- Een kaart waarbij "eruit" alleen "print" is: "Wat kan het hoofdprogramma met die uitkomst doen?" (D1.11)
-- Een schets zonder het derde antwoord (wat als iets fout gaat): "Wat staat er als ik 7 typ?"
-- Een groep waarin de gegevens twee keer verschillend zijn opgeschreven: ik vraag welk voorbeeld klopt en laat dat naast de kaarten leggen.
-- Een tekening waarin het bestand in de toepassingslaag staat: "Wie schrijft het? Wie bewaart het?"
+| Wat je ziet | Wat je vraagt |
+| --- | --- |
+| Een kaart zonder voorbeeld | "Welke aanroep typ je? Wat komt eruit?" |
+| Bij eruit staat "print" | "Wat kan het hoofdprogramma met die uitkomst?" (D1.11) |
+| Een schets zonder foute invoer | "Wat staat er als ik 7 typ?" |
+| Twee verschillende versies van de gegevens | "Welk voorbeeld klopt?" Leg het naast de kaarten |
+| Het bestand in de toepassingslaag | "Wie schrijft het? Waar staat het?" |
 
-**Huiswerk (ongeveer 25 minuten, vwo 30):** het ontwerp afmaken (de bladen die nog niet af zijn) en inleveren: dat is mijlpaal 3. Havo: alle moet-eisen hebben een functie en elke functie heeft een kaart met voorbeeld. Vwo: ook een randgeval per kaart, de twee varianten van de gegevens met een keuze en een argument, en de drie scenario's bij de lagen. Ik lees het ontwerp buiten de les en geef schriftelijke terugkoppeling (zie de antwoorden).
+**Huiswerk** (ongeveer 25 minuten, vwo 30): het ontwerp afmaken en inleveren. Elke moet-eis heeft een functie, elke functie een kaart met voorbeeld. Vwo: ook een randgeval per kaart, een tweede structuur met een keuze, en de drie situaties bij de lagen.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 15, 4 minuten, en slide 16, 1 minuut.** Drie vragen op een briefje, alleen, naam en groep erop, inleveren bij de deur:
+**Slides 15 en 16, 5 minuten.** Drie vragen op een briefje, alleen, met naam en groep:
 
-1. Schrijf één functiekaart van jullie product, met een voorbeeld. (doel 1; goed als er een naam is, erin met soort, eruit met soort en een aanroep met uitkomst)
-2. Wat ziet de gebruiker na een foute invoer in jullie product? (doel 2; goed als er een tekst staat die zegt wat er mis was en wat wel kan)
-3. Welke laag verandert bij een nieuwe laptop? (doel 3; goed als de leerling de fysieke laag noemt en ook het besturingssysteem als dat anders is, en zegt dat de eigen code hetzelfde blijft)
+1. Schrijf één functiekaart van jullie product, met een voorbeeld. (doel 1)
+2. Wat ziet de gebruiker na een foute invoer in jullie product? (doel 2)
+3. Welke laag verandert bij een nieuwe laptop? (doel 3)
 
-Na de les noteer ik per vraag het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is bij vraag 1 minder dan 80% goed, dan begin ik P.4 met één kaart op het bord (naam, erin, eruit, voorbeeld), voordat de groepen het werk uit het ontwerp verdelen. Na de les leg ik de briefjes per groep naast elkaar. Schrijven twee leerlingen van één groep een kaart die niet bij elkaar past (andere soort bij "eruit" voor dezelfde functie), dan is dat de afspraak die nog niet is gemaakt: de groep krijgt dat bij het teruggeven van het ontwerp.
+Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 1 goed, begin P.4 dan met één kaart op het bord. Leg de briefjes per groep naast elkaar: geven twee leerlingen een ander soort bij eruit voor dezelfde functie, dan schrijf je die ontbrekende afspraak bij het ontwerp.
 
-Slide 16 is de vooruitblik: hoe verdelen jullie het werk dat in dit ontwerp staat?
+Slide 16: "Hoe verdelen jullie het werk dat in dit ontwerp staat?"
 
 ## Differentiatie havo/vwo
 
-- **Havo:** gegevens, twee schetsen, functiekaarten met voorbeeld voor alle moet-eisen en een lagenplaatje. Eén structuur voor de gegevens.
-- **Vwo:** hetzelfde, plus bij de gegevens twee varianten (bijvoorbeeld een lijst van dictionaries en een dictionary van dictionaries) en een keuze met een argument; bij de kaarten een randgeval; bij het lagenplaatje drie scenario's met de vraag welke laag verandert (een andere laptop, een nieuwe functie, een bestand op een USB-stick).
-- **Sneller klaar (beide):** de kaarten van de zou-moeten-eisen ook uitwerken en alvast het hoofdprogramma in woorden schrijven: in welke volgorde roept het de functies aan?
-- **Meer steun nodig:** werken met het voorbeeldontwerp van Noor (antwoorden) naast het eigen blad en eerst alleen de moet-eisen die "het programma toont ..." zijn.
+- **Havo:** gegevens, twee schetsen, kaarten met voorbeeld voor alle moet-eisen en het lagenplaatje.
+- **Vwo:** daarnaast twee structuren voor de gegevens met een keuze, een randgeval per kaart en drie situaties bij de lagen (een andere laptop, een nieuwe functie, een bestand op een USB-stick).
+- **Sneller klaar:** kaarten bij de zou-moeten-eisen en het hoofdprogramma in woorden.
+- **Meer steun nodig:** leg het ontwerp van Noor uit de antwoorden naast het eigen blad.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Functiekaart | functiekaart | Een afspraak over een functie: naam, erin, eruit met het soort, en een voorbeeld met echte waarden | `tel_komers(spelers)` geeft 2 | "tel_komers: telt de spelers" |
+| Functiekaart | functiekaart | Een afspraak over een functie: naam, erin, eruit met het soort, en een voorbeeld | `tel_komers(spelers)` geeft 2 | "tel_komers: telt de spelers" |
 | Schets | schets | Wat de gebruiker op één moment ziet, met antwoord op de drie vragen | Het menu met "Dat kan niet. Typ 1, 2 of 3." | Een plaatje met kleuren en een logo |
-| Laag | laag | Een van de drie delen (fysiek, logisch, toepassing) die alleen met zijn buren praat | Het programma in de toepassingslaag | Python als besturingssysteem |
+| Laag | laag | Een van de drie delen die alleen met zijn buren praat | Het programma in de toepassingslaag | Python als besturingssysteem |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een ontwerp is een mooi plaatje voor de docent | De groep maakt een schets met kleuren | Slide 4: de klas ziet zelf wat er misgaat zonder afspraak | Slide 4: het ontwerp is wat bouwers elkaar beloven | Hypothese |
-| Een kaart zonder voorbeeld is genoeg | Antwoord A, B of D bij moment 1 | Slide 7: het voorbeeld is de vierde klik | Moment 4: kan de buurgroep er een aanroep van maken? | Hypothese |
-| `print` is wat eruit komt | "Eruit: print" | Slide 7: eruit zegt het soort (getal, tekst, lijst, niets) | D1.11: print laat zien, return geeft een waarde terug | Hypothese |
-| Een schets hoeft alleen het gelukspad | Geen antwoord op de derde vraag | Slide 9: de derde vraag heeft een eigen klik | Slide 9, klik 3: wat als ik 7 typ? | Hypothese |
-| Python is het besturingssysteem | Antwoord B bij moment 3 | Slide 11: Python staat in de toepassingslaag | Python is een programma dat ons programma uitvoert; het zit in de toepassingslaag | Hypothese |
-| Het bestand staat in ons programma | Een tekening met het bestand in de toepassingslaag | De gok vooraf op slide 11: waar staat het bestand? | Slide 11, klik 4: het bestand staat op de schijf, in de fysieke laag | Hypothese |
-| Een laag kan met elke laag praten | Pijlen die een laag overslaan | Slide 11, klik 4: "elke laag praat alleen met zijn buren" | Slide 11: een laag praat alleen met zijn buren | Hypothese |
-| Alle moet-eisen in één grote functie | Eén kaart met "erin: alles" | Blad 9: elke moet-eis in een eigen functie | Elke moet-eis hoort bij een deeltaak (D1.19): één ding per functie | Hypothese |
+| Een ontwerp is een mooi plaatje voor de docent | Een schets met kleuren | Slide 4: zonder afspraak gaat het mis | Het ontwerp is wat bouwers elkaar beloven | Hypothese |
+| Een kaart zonder voorbeeld is genoeg | Moment 1, A, B of D | Slide 7: het voorbeeld is de vierde klik | Moment 4: kunnen de buren er een aanroep van maken? | Hypothese |
+| `print` is wat eruit komt | "Eruit: print" | Slide 7: eruit zegt het soort | D1.11: print laat zien, return geeft terug | Hypothese |
+| Een schets toont alleen het geval dat goed gaat | Geen antwoord op de derde vraag | Slide 9: de derde vraag heeft een eigen klik | "Wat als ik 7 typ?" | Hypothese |
+| Python is het besturingssysteem | Moment 3, B | Slide 11 | Python voert ons programma uit, in de toepassingslaag | Hypothese |
+| Het bestand staat in ons programma | Bestand in de toepassingslaag | De gok op slide 11 | Slide 11, klik 4: het staat op de schijf | Hypothese |
+| Een laag kan met elke laag praten | Pijlen die een laag overslaan | Slide 11, klik 4 | Een laag praat alleen met zijn buren | Hypothese |
+| Alle moet-eisen in één grote functie | Eén kaart met "erin: alles" | Blad 9 | Eén deeltaak per functie (D1.19) | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- P.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de bladen 5 tot en met 9 per groep, en de [antwoorden](antwoorden.md): het ontwerp van Noor als voorbeeld, uitwerkingen van de controles en het exit-ticket, hoe ik mijlpaal 3 beoordeel en de niveaus voor onderdeel 3.
-- De eisenlijst van elke groep (mijlpaal 2) en het kansblad.
-- Wisbordjes en stiften (dienen de controle van elk doel), A3-papier of grote vellen (één per groep voor het lagenplaatje en de schetsen; ze dienen doel 2 en 3), briefjes voor het exit-ticket.
-- Geen computers voor de leerlingen vandaag.
-- Slide 4 gebruikt het eigen onderdeel `Passen` (dient doel 1: zien waarom een afspraak nodig is), slide 11 het eigen onderdeel `Productlagen` (dient doel 3) (beide in `components/`). Slide 7 en 9 gebruiken de ingebouwde klikken van Slidev. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
-- **Foutmelding op slide 4:** `TypeError: '>=' not supported between instances of 'str' and 'int'`. Dezelfde tekst staat in Python 3.11 en nieuwer. In Python 3.10 en ouder staan in de volledige foutmelding geen pijltjes onder de coderegel; de tekst van de melding zelf is gelijk. De slide toont alleen die tekst.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met het ontwerp van Noor als voorbeeld.
+- De eisenlijst en het kansblad van elke groep.
+- Wisbordjes en stiften, één A3-vel per groep (schetsen en lagen), briefjes voor het exit-ticket.
+- Geen computers.
+- De foutmelding op slide 4 (`TypeError: '>=' not supported between instances of 'str' and 'int'`) is in Python 3.10 en ouder dezelfde; alleen de pijltjes onder de coderegel ontbreken daar.

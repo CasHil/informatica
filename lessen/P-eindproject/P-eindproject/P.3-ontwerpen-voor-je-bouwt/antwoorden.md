@@ -23,7 +23,9 @@ TypeError: '>=' not supported between instances of 'str' and 'int'
 
 Dat is de tekst vanaf Python 3.11; ook in oudere versies staat deze zin in de melding. De oplossing is geen andere code maar een afspraak: `tel_komers` geeft een getal terug. Yara past één regel aan (`return n`). Gecontroleerd met Python 3: met de afspraak geeft `genoeg_spelers(tel_komers(spelers), 8)` bij twee komers `False`.
 
-## De kaart van `genoeg_spelers` (T1)
+## De kaart van `genoeg_spelers`
+
+(T1)
 
 | naam | erin | eruit | voorbeeld |
 | --- | --- | --- | --- |
@@ -43,7 +45,7 @@ spelers = [
 ]
 ```
 
-*Vwo-variant:* een dictionary van dictionaries (`{"Sam": {"status": "komt"}, ...}`). Een keuze die klopt: de lijst van dictionaries, want de volgorde van invoer blijft, en een lus over alle spelers is eenvoudiger. De dictionary is sneller bij zoeken op naam; bij 14 spelers maakt dat geen verschil. De groep mag ook de dictionary kiezen als ze het argument geeft.
+*Vwo, tweede structuur:* een dictionary van dictionaries (`{"Sam": {"status": "komt"}, ...}`). Een keuze die klopt: de lijst van dictionaries, want de volgorde van invoer blijft, en een lus over alle spelers is eenvoudiger. De dictionary is sneller bij zoeken op naam; bij 14 spelers maakt dat geen verschil. De groep mag ook de dictionary kiezen als ze het argument geeft.
 
 **Blad 6: de schetsen.**
 
@@ -95,9 +97,9 @@ De kaarten zijn gecontroleerd met een Python-programma dat ze uitvoert: `tel_kom
 
 `bewaar_lijst` en `lees_lijst` schrijven en lezen het bestand. Het bestand staat uiteindelijk op de schijf, in de fysieke laag. Pijlen gaan alleen tussen buren: `open()` van de toepassingslaag naar de logische laag, van daar naar de schijf; `print` van de toepassingslaag naar de logische laag naar het scherm; `input` andersom.
 
-*Vwo-scenario's.*
+*Vwo, de drie situaties.*
 
-| Scenario | Verandert | Blijft gelijk |
+| Situatie | Verandert | Blijft gelijk |
 | --- | --- | --- |
 | Andere laptop met een ander besturingssysteem | de fysieke en de logische laag | de toepassingslaag: ons programma blijft hetzelfde zolang het geen vast pad bevat |
 | De groep voegt een functie toe | de toepassingslaag | de twee lagen eronder |
@@ -113,7 +115,7 @@ De kaarten zijn gecontroleerd met een Python-programma dat ze uitvoert: `tel_kom
 
 ## Mijlpaal 3 beoordelen
 
-Ik lees het ontwerp buiten de les (ongeveer 10 minuten per groep). De niveaus voor onderdeel 3 staan in het beoordelingsmodel van P.1. Ik kijk naar vijf dingen:
+Lees het ontwerp buiten de les (ongeveer 10 minuten per groep). De niveaus voor onderdeel 3 staan in het beoordelingsmodel van P.1. Kijk naar vijf dingen:
 
 1. Zit elke moet-eis uit P.2 in minstens één functie?
 2. Heeft elke functie een kaart met erin en eruit met het soort, en een voorbeeld met echte waarden?
@@ -121,11 +123,11 @@ Ik lees het ontwerp buiten de les (ongeveer 10 minuten per groep). De niveaus vo
 4. Beantwoorden de twee schetsen de drie vragen, ook de derde (wat als ik iets fout doe)?
 5. Gaat elke pijl in het lagenplaatje naar een buurlaag, en staat het bestand in de fysieke laag?
 
-Terugkoppeling: één alinea per groep, schriftelijk op het blad, met de afspraak die nog niet is gemaakt. Niveau 2 betekent alle vijf; niveau 3 betekent dat het ontwerp wordt bijgewerkt als het product verandert (dat zie ik pas later, in de bouwronden).
+Terugkoppeling: één alinea per groep, schriftelijk op het blad, met de afspraak die nog niet is gemaakt. Niveau 2 betekent alle vijf; niveau 3 betekent dat het ontwerp wordt bijgewerkt als het product verandert (dat zie je pas in de bouwronden).
 
-## Ik zie vaak
+## Wat je vaak ziet
 
-| Wat de leerling schrijft | Wat het is | Wat ik zeg |
+| Wat de leerling schrijft | Wat het is | Wat je zegt |
 | --- | --- | --- |
 | "eruit: print" | Geen waarde terug | "Wat kan het hoofdprogramma met die uitkomst doen?" |
 | "eruit: het resultaat" | Geen soort | "Is dat een getal, een tekst, een lijst?" |
