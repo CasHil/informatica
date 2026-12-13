@@ -14,8 +14,7 @@ Auteursrecht en licenties
 <!--
 Les Q2.1. Vorige les: Q1.4 (voorspellen). Volgende les: Q2.2 (wat mag wel en niet). Q2.2 pakt "toestemming" van deze les weer op.
 Klaarleggen: wisbordjes en stiften, losse blaadjes, werkblad Q2.1 (één per leerling), exit-tickets.
-Dit is geen juridisch advies. Het is uitleg van de hoofdregels in de Auteurswet en de Creative Commons-licenties. Bronnen en wat ik niet kon nakijken staan in het lesplan onder Materiaal.
-Alle personen zijn verzonnen (Noor, Sam, Daan, Yara, Lotte).
+Dit is geen juridisch advies. Het is uitleg van de hoofdregels in de Auteurswet en de Creative Commons-licenties. Bronnen staan in het lesplan onder Materiaal.
 -->
 
 ---
@@ -226,8 +225,8 @@ Om te oefenen of te studeren. Niet doorgeven.
 
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: er zijn uitzonderingen. Beide zijn beperkt.
-Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al openbaar, je citeert niet meer dan het doel rechtvaardigt (redelijkerwijs geoorloofd), in verband met je eigen betoog, met naam van de maker en de bron. Een link is geen vermelding. Niet om je werk mooier te maken (vuistregel van de UU-uitleg, nakijken of dit in de wet staat). Nakijken: precieze tekst.
-Kopie voor eigen gebruik: artikel 16b. Een kopie voor jezelf, zonder winstoogmerk, om te oefenen of te studeren. Doorgeven of online zetten mag niet. Bij software en digitale databanken geldt dit niet. Nakijken: de bron moet legaal zijn (Hof van Justitie 2014, ACI Adam); controleer de actuele regels.
+Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al rechtmatig openbaar, het citaat hoort bij je eigen betoog, het is niet langer dan het doel rechtvaardigt, en je noemt de maker en de bron. Een citaat alleen om je werk mooier te maken, valt er niet onder.
+Kopie voor eigen gebruik: artikel 16b. Een kopie voor jezelf, zonder winstoogmerk, om te oefenen of te studeren. Doorgeven of online zetten mag niet. Voor software en digitale databanken geldt dit niet. De bron moet legaal zijn (Hof van Justitie 2014, ACI Adam).
 Ik zeg: "Meer uitzonderingen bestaan, bijvoorbeeld voor onderwijs en parodie. Die bespreken we niet." Dat zijn bewust weggelaten dingen.
 -->
 
@@ -260,12 +259,12 @@ clicks: 4
 4. <span v-click>Licentie: CC BY 4.0</span>
 
 <!--
-VOORDOEN, hardop denken (0:27 tot 0:29). Bij elke klik hoort één regel. Dit is de vermelding bij een foto met CC BY (verzonnen: Lotte Maas, geen echte site).
+VOORDOEN, hardop denken (0:27 tot 0:29). Bij elke klik hoort één regel. Dit is de vermelding bij een foto met CC BY (voorbeeld.example is geen echte site).
 Klik 1: "Eerst de titel van het werk, tussen aanhalingstekens."
 Klik 2: "Dan de maker. Zonder naam kan niemand de maker vinden."
 Klik 3: "Dan de bron: waar heb ik het gevonden? Zo kun je het terugvinden."
 Klik 4: "Tot slot de licentie. Zo ziet de lezer dat het mag."
-Ik zeg: "Onthoud de eerste letters: titel, auteur (maker), bron, licentie." Dit is de aanbevolen manier van Creative Commons, in het Engels TASL. Nakijken op creativecommons.org.
+Ik zeg: "Onthoud de eerste letters: titel, auteur (maker), bron, licentie." Dit is de aanbevolen manier van Creative Commons, in het Engels TASL (bron: creativecommons.org).
 -->
 
 ---
@@ -295,13 +294,13 @@ Ik zeg: "Wie kan nu zonder mij een vermelding schrijven en een licentie lezen? H
 # Werk nu zelf verder op het werkblad
 
 - Havo: 2a tot en met 2d, 3
-- Vwo: 2e, 2f, 3 en 4
+- Vwo: 2e, 2f, 3c en 4
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Dan maak je opdracht 5. Ik kijk tijdens het rondlopen mee.
+Klaar? Havo maakt opdracht 4. Ik kijk tijdens het rondlopen mee.
 
 </div>
 
@@ -309,7 +308,7 @@ Klaar? Dan maak je opdracht 5. Ik kijk tijdens het rondlopen mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als bij controle 4 ongeveer 80% het goed deed.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (havo opdracht 4).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe weet je dat het mag?". Opdracht 5 is huiswerk (computer nodig).
 Havo: 2a tot 2d in 6 minuten, opdracht 3 in 5 minuten. Vwo: 2e en 2f in 2 minuten, opdracht 3c in 4 minuten, opdracht 4 in 5 minuten.
 Valt het tegen, dan doen we alleen 2a tot 2d in de les.
