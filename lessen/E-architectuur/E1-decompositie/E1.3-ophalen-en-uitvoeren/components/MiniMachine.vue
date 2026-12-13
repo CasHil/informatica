@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De oefenmachine van E1.3: een verzonnen processor met één accumulator (A), een
+ * De oefenmachine van E1.3: een kleine processor met één accumulator (A), een
  * programmateller en zes opdrachten (LAAD, TEL, AFTREK, BEWAAR, SPRING, STOP).
  * Opdrachten en gegevens staan in hetzelfde geheugen (12 cellen).
  *
