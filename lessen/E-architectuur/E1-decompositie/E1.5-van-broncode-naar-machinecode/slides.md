@@ -13,7 +13,7 @@ Van broncode naar machinecode
 
 <!--
 Les E1.5. Vorige les: E1.4 Het besturingssysteem. Volgende les: E1.6 Hoe komt een bericht aan?
-Klaarleggen: wisbordjes, werkblad E1.5, exit-tickets, per groepje van drie een vertaalblad, een setje kaartjes en een geheugenblaadje (zie lesplan, Materiaal).
+Klaarleggen: wisbordjes, werkblad E1.5, exit-tickets, per groepje van drie strookjes papier en een geheugenblaadje (zie lesplan, Materiaal). Het vertaalblad staat bovenaan het werkblad.
 Voor de demo op slide 13: een computer met Python 3.11 of nieuwer, een bestand met regels `print("een")`, `print("twee")`, `print("drie"` en het stukje `dis.dis`.
 -->
 
@@ -224,7 +224,7 @@ Uit de functie `stap(a)`, met `dis.dis(stap)`:
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: Python vertaalt de hele tekst eerst naar bytecode.
 Ik doe een demo voor de klas, in de terminal of de Thonny-shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
-Let op: de precieze uitvoer van `dis` verschilt per Python-versie (bij 3.13 staan twee LOAD_FAST-instructies soms samengevoegd). Voor deze regel `b = a + 1` is het in 3.11, 3.12 en 3.13 gelijk.
+Let op: de precieze uitvoer van `dis` verschilt per Python-versie (bij 3.13 staan twee LOAD_FAST-instructies soms samengevoegd). Voor deze regel `b = a + 1` is het in 3.11, 3.12 en 3.13 gelijk; vanaf 3.14 heten LOAD_FAST en LOAD_CONST hier LOAD_FAST_BORROW en LOAD_SMALL_INT.
 Klik 1: "LOAD_FAST zet de waarde van a op een werkplek, LOAD_CONST een getal, BINARY_OP + telt ze op." Dat lijkt op LAAD 0, LAAD #1 en TEL van de kleine machine.
 Klik 2: "Bytecode is machinecode voor een denkbeeldige machine. Je processor kent hem niet. Een programma dat de interpreter heet (geschreven in C en zelf gecompileerd) voert de bytecode uit."
 Dan de demo met een bestand met drie regels `print("een")`, `print("twee")`, `print("drie"` (haakje vergeten). Ik draai het: er verschijnt niets uit regel 1 en 2, alleen "SyntaxError: '(' was never closed". Dat is precies wat een compiler doet: alles vooraf vertalen. Ik verander regel 3 in `pritn("drie")` en draai opnieuw: dit keer verschijnt "een" en "twee", dan pas de NameError. Een onbekende naam ziet Python pas als hij die regel uitvoert.
@@ -292,27 +292,27 @@ LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm st
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1a en 1b.
 Ik loop de code regel voor regel na en noem de waarden hardop; haakt iemand af, dan doe ik die regel nog eens met de kaartjes op het bord.
 Ik doe regel 1 hardop: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal 9 krijgt een hekje, de 0 is een celnummer."
 Wij doen regel 2: de klas zegt de kaartjes en ik schrijf ze op. Jij doet regel 3 en voert alles uit: wat staat er op het scherm? De klas schrijft het getal op het wisbordje, daarna klik ik (antwoord 6).
-Wie 5 schrijft, heeft de laatste regel niet meegenomen (x is 5, y is 6). Wie 4 schrijft, heeft TEL #1 vergeten. Wie iets anders schrijft, let niet op het verschil tussen LAAD 0 en LAAD #0.
+Wie 5 schrijft, toont cel 0 (x is 5, y is 6) of vergeet TEL #1. Wie 1 schrijft, let niet op het verschil tussen LAAD 0 en LAAD #0.
 Daarna koppel ik terug naar doel 2: "Hoeveel keer had de interpreter vertaald als dit programma 10 keer draait? En de compiler?" (30 en 3). Ik ga verder als ongeveer 80% het goede getal heeft.
-Valt het tegen, dan doe ik regel 2 nog eens hardop en daarna pas opdracht 1b.
+Valt het tegen, dan doe ik regel 2 nog eens hardop en daarna pas opdracht 1c.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 1b, 2 en 3
+- Havo: opdracht 1c en 1d, 2 en 3
 - Vwo: opdracht 2, 3 en 4
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Begin aan opdracht 5. Ik kijk mee.
+Klaar? Opdracht 1e. Opdracht 5 maak je thuis.
 
 </div>
 
@@ -320,8 +320,8 @@ Klaar? Begin aan opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (begin aan opdracht 5).
-Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 1b. Ik vraag bij opdracht 1b en 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
+Ik zeg wat er op de slide staat en wijs de timer aan.
+Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 1c. Ik vraag bij opdracht 1 en 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 5 heeft een computer nodig en is huiswerk.
 -->

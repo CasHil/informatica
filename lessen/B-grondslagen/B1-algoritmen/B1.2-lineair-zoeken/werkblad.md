@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Lineair zoeken:** begin op plek 0. Kijk steeds of het element op die plek het doel is. Zo ja: stop. De uitvoer is de plek. Zo nee: ga naar de volgende plek. Zijn de plekken op, dan is de uitvoer -1: het doel zit er niet in.
+> **Zo werkt lineair zoeken.** Begin op plek 0. Is het element op die plek het doel, dan stop je: de uitvoer is de plek. Zo niet, ga dan naar de volgende plek. Zijn de plekken op, dan is de uitvoer -1: het doel zit er niet in. Elke keer dat je een element met het doel vergelijkt, is **één vergelijking**.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Elke keer dat je een element met het doel vergelijkt, is **één vergelijking**. De plek is hetzelfde als de index.
+In Python (de plek heet hier `i`, de index):
 
 ```python
 def lineair_zoeken(lijst, doel):
@@ -16,7 +14,7 @@ def lineair_zoeken(lijst, doel):
     return -1
 ```
 
-## Opdracht 1: samen zoeken
+## Opdracht 1: zoek drie getallen
 
 Bij opdracht 1 en 3 gebruik je deze lijst:
 
@@ -24,9 +22,9 @@ Bij opdracht 1 en 3 gebruik je deze lijst:
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **getal** | 23 | 8 | 41 | 15 | 8 | 62 | 37 | 4 | 50 | 19 |
 
-Vul per plek die je bekijkt een regel in. Stop waar het algoritme stopt.
+Vul een regel in voor elke plek die je bekijkt. Stop waar het algoritme stopt.
 
-**a.** (traceren) Zoek **15**. Deze doen we samen.
+**a.** Zoek 15. Deze vul je samen met de klas in.
 
 | plek | element | gelijk aan 15? |
 | --- | --- | --- |
@@ -37,7 +35,7 @@ Vul per plek die je bekijkt een regel in. Stop waar het algoritme stopt.
 
 Uitvoer: ........ Aantal vergelijkingen: ........
 
-**b.** (traceren) Zoek **37**. Met je buur.
+**b.** Zoek 37, samen met je buur.
 
 | plek | element | gelijk aan 37? |
 | --- | --- | --- |
@@ -51,17 +49,30 @@ Uitvoer: ........ Aantal vergelijkingen: ........
 
 Uitvoer: ........ Aantal vergelijkingen: ........
 
-**c.** (traceren) Zoek **30**. Alleen. Maak de tabel zelf op kladpapier of hieronder.
+**c.** Zoek 30, alleen.
+
+| plek | element | gelijk aan 30? |
+| --- | --- | --- |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 Uitvoer: ........ Aantal vergelijkingen: ........
 
-## Opdracht 2: vergelijkingen tellen (havo; vwo alleen d)
+## Opdracht 2: vergelijkingen tellen
 
 | plek | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **getal** | 31 | 7 | 54 | 18 | 90 | 26 | 3 | 67 | 42 | 15 | 88 | 60 |
 
-**a.** Vul in, zonder de tabel per plek uit te schrijven.
+**a.** Vul de tabel in. Je hoeft niet elke plek op te schrijven.
 
 | doel | uitvoer | aantal vergelijkingen |
 | --- | --- | --- |
@@ -74,7 +85,7 @@ Uitvoer: ........ Aantal vergelijkingen: ........
 
 **c.** Bij welke twee soorten doelen krijg je het ergste geval? Hoeveel vergelijkingen zijn dat in deze lijst?
 
-**d.** Vul in.
+**d.** Vul de tabel in.
 
 | aantal elementen | vergelijkingen in het ergste geval |
 | --- | --- |
@@ -82,11 +93,11 @@ Uitvoer: ........ Aantal vergelijkingen: ........
 | 1000 | |
 | 1 000 000 | |
 
-De lijst van 1 000 000 elementen wordt twee keer zo lang. Hoeveel vergelijkingen komen er in het ergste geval bij?
+**e.** De lijst van 1 000 000 elementen wordt twee keer zo lang. Hoeveel vergelijkingen komen er in het ergste geval bij?
 
-## Opdracht 3: de functie lezen (havo en vwo)
+## Opdracht 3: wat geeft de functie terug?
 
-**a.** (traceren) De lijst van opdracht 1 heet `getallen`. Voorspel wat elke regel print.
+**a.** De lijst van opdracht 1 heet `getallen`. Wat printen deze drie regels?
 
 ```python
 print(lineair_zoeken(getallen, 8))
@@ -94,7 +105,7 @@ print(lineair_zoeken(getallen, 19))
 print(lineair_zoeken(getallen, 100))
 ```
 
-**b.** (traceren, uitleggen) Lineair zoeken werkt ook met tekst. Voorspel wat elke regel print, en leg de tweede uit.
+**b.** Lineair zoeken werkt ook met tekst. Wat printen de laatste twee regels? Leg uit waarom de uitkomsten verschillen.
 
 ```python
 namen = ["Sam", "Noor", "Daan", "Yara", "Mila", "Finn"]
@@ -102,7 +113,7 @@ print(lineair_zoeken(namen, "Yara"))
 print(lineair_zoeken(namen, "yara"))
 ```
 
-**c.** (schrijven; huiswerk, computer) Typ de functie en de lijst `getallen` over. Maak eerst deze testtabel af, voer daarna de tests uit en vul de laatste kolom in.
+**c.** Vul de lege aanroepen en de kolom "verwacht" in. Typ daarna de functie en de lijst `getallen` over op de computer, voer de tests uit en vul de kolom "gekregen" in.
 
 | soort | aanroep | verwacht | gekregen |
 | --- | --- | --- | --- |
@@ -112,26 +123,26 @@ print(lineair_zoeken(namen, "yara"))
 | rand: zit er niet in | | | |
 | rand: lege lijst | `lineair_zoeken([], 5)` | | |
 
-## Opdracht 4: alle plekken (vwo; havo extra)
+## Opdracht 4: alle plekken (vwo)
 
-(schrijven) Schrijf op papier een functie `alle_plekken(lijst, doel)` die een lijst teruggeeft met álle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst.
+**a.** Schrijf op papier een functie `alle_plekken(lijst, doel)` die een lijst teruggeeft met alle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst.
 
 ```python
 print(alle_plekken(getallen, 8))     # [1, 4]
 print(alle_plekken(getallen, 30))    # []
 ```
 
-Hoeveel vergelijkingen doet jouw functie bij een lijst van n elementen? Is er een beste en een ergste geval?
+**b.** Hoeveel vergelijkingen doet jouw functie bij een lijst van n elementen? Is er een beste en een ergste geval?
 
-## Opdracht 5: redeneren (vwo, huiswerk)
+## Opdracht 5: redeneren (vwo)
 
-**a.** Het doel zit zeker in een lijst van 10 elementen, en het kan op elke plek even vaak staan. Hoeveel vergelijkingen kost lineair zoeken dan gemiddeld? En bij een lijst van n elementen?
+**a.** Het doel zit zeker in een lijst van 10 elementen, en het staat op elke plek even vaak. Hoeveel vergelijkingen kost lineair zoeken dan gemiddeld? En bij een lijst van n elementen?
 
 **b.** Noor zegt: "Ik bedenk een slimmer algoritme dat in een lijst die door elkaar staat altijd minder dan n vergelijkingen nodig heeft." Leg uit waarom dat niet kan. Denk aan een plek die haar algoritme overslaat.
 
-**c.** Bij het zoeken naar een doel dat er niet in zit, zou je in een gesorteerde lijst iets slimmers kunnen doen. Wat? (Hier komen we volgende les op terug.)
+**c.** Je zoekt een doel dat er niet in zit, in een gesorteerde lijst. Wat kun je dan slimmer doen?
 
-## Opdracht 6: extra
+## Opdracht 6: een leerling zoeken (extra)
 
 ```python
 leerlingen = [
@@ -141,4 +152,6 @@ leerlingen = [
 ]
 ```
 
-(schrijven) Schrijf een functie `zoek_leerling(leerlingen, naam)` die de plek van de leerling met die naam teruggeeft, of -1. Gebruik hem daarna om het cijfer van Noor te printen.
+**a.** Schrijf een functie `zoek_leerling(leerlingen, naam)` die de plek van de leerling met die naam teruggeeft, of -1.
+
+**b.** Print met je functie het cijfer van Noor.

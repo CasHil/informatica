@@ -3,15 +3,30 @@
     "component": "Stroken",
     "slug": "opdrachten-in-volgorde",
     "titel": "Opdrachten in volgorde",
-    "intro": "Een programma is een rij opdrachten voor de computer. Hij voert ze één voor één uit, van boven naar beneden, precies in de volgorde waarin ze staan. Links staan vijf `print`-opdrachten door elkaar, rechts komt te staan wat er op het scherm verschijnt. Klik de opdrachten aan in de volgorde die jij wilt: de eerste die je aanklikt, komt bovenaan het programma. Klik je er nog een keer op, dan gaat hij terug. Met **Voer uit** zie je wat de computer doet.",
+    "intro": "Links staan vijf `print`-opdrachten door elkaar. Klik ze aan in de volgorde die jij wilt: de eerste komt bovenaan het programma. Klik op **Voer uit** en kijk wat er op het scherm komt.",
     "begrippen": [
-      { "term": "print", "uitleg": "Een opdracht in Python die tekst op het scherm zet. De tekst staat tussen aanhalingstekens, tussen haakjes: `print(\"Hoi\")`." },
-      { "term": "Uitvoer", "uitleg": "Alles wat een programma op het scherm zet. Hier is dat het donkere vak." }
+      {
+        "term": "print",
+        "uitleg": "Een opdracht in Python die tekst op het scherm zet. De tekst staat tussen aanhalingstekens, tussen haakjes: `print(\"Hoi\")`."
+      },
+      {
+        "term": "Uitvoer",
+        "uitleg": "Alles wat een programma op het scherm zet. Hier is dat het donkere vak."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Maak van de vijf opdrachten een klop-klopmop: eerst `Klop klop.`, dan de vraag, het antwoord, de tweede vraag en tot slot de grap. Welke volgorde heb je nodig? Controleer het met **Voer uit**.", "antwoord": "Eerst `Klop klop.`, dan `Wie is daar?`, dan `Boe.`, dan `Boe wie?` en tot slot `Niet huilen, joh!`. In de letters van het scherm is dat B, D, E, A, C." },
-      { "vraag": "Klik de opdrachten nu bewust in een andere volgorde aan, bijvoorbeeld C, A, E, D, B, en voer uit. Wat doet de computer?", "antwoord": "Hij zet alles gewoon op het scherm, precies in de volgorde die jij hebt gekozen. Er komt geen waarschuwing, ook al klopt de mop niet meer." },
-      { "vraag": "Vergelijk de code links met de uitvoer rechts. Welke tekens uit de code staan **niet** op het scherm?", "antwoord": "`print`, de haakjes en de aanhalingstekens. Alleen de tekst ertussen komt op het scherm, elke `print` op een nieuwe regel." }
+      {
+        "vraag": "Maak er een klop-klopmop van: `Klop klop.`, de vraag, het antwoord, de tweede vraag en de grap. Controleer het met **Voer uit**.",
+        "antwoord": "Eerst `Klop klop.`, dan `Wie is daar?`, dan `Boe.`, dan `Boe wie?` en tot slot `Niet huilen, joh!`. In de letters van het scherm is dat B, D, E, A, C."
+      },
+      {
+        "vraag": "Klik de opdrachten nu in een andere volgorde aan, bijvoorbeeld C, A, E, D, B. Wat doet de computer?",
+        "antwoord": "Hij zet alles gewoon op het scherm, precies in de volgorde die jij hebt gekozen. Er komt geen waarschuwing, ook al klopt de mop niet meer."
+      },
+      {
+        "vraag": "Vergelijk de code links met de uitvoer rechts. Welke tekens uit de code staan **niet** op het scherm?",
+        "antwoord": "`print`, de haakjes en de aanhalingstekens. Alleen de tekst ertussen komt op het scherm, elke `print` op een nieuwe regel."
+      }
     ],
     "kern": "De computer voert de opdrachten uit in precies de volgorde waarin ze staan, van boven naar beneden. Hij denkt niet mee en verbetert niets."
   },
@@ -20,15 +35,30 @@
     "dia": 10,
     "slug": "print-met-een-komma",
     "titel": "print met een komma",
-    "intro": "Met `print` zet je tekst op het scherm. Je kunt er meer stukken tekst in zetten, met een komma ertussen: die komen dan samen op één regel. Links staat een programma van drie regels, rechts wat er op het scherm komt. Klik op **Volgende**: dan voert de computer één regel uit. Kijk bij elke stap naar de uitvoer en naar de zin eronder.",
+    "intro": "Links staat een programma van drie regels, rechts wat er op het scherm komt. Klik op **Volgende**: de computer voert dan één regel uit. Let op de uitvoer en de zin eronder.",
     "begrippen": [
-      { "term": "Uitvoer", "uitleg": "Alles wat een programma op het scherm zet." },
-      { "term": "Aanhalingstekens", "uitleg": "De tekens `\"` om een stuk tekst. Ze laten Python zien waar de tekst begint en ophoudt. Ze komen zelf niet op het scherm." }
+      {
+        "term": "Uitvoer",
+        "uitleg": "Alles wat een programma op het scherm zet."
+      },
+      {
+        "term": "Aanhalingstekens",
+        "uitleg": "De tekens `\"` om een stuk tekst. Ze laten Python zien waar de tekst begint en ophoudt. Ze komen zelf niet op het scherm."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst wat regel 1, `print(\"Ik ben\", \"Sam\")`, op het scherm zet. Klik daarna op **Volgende**.", "antwoord": "`Ik ben Sam`: één regel, met een spatie tussen de twee stukken. De komma en de aanhalingstekens staan er niet." },
-      { "vraag": "Regel 2 en 3 hebben samen dezelfde woorden als regel 1. Waarom staan ze toch onder elkaar?", "antwoord": "Elke `print` begint op een nieuwe regel. Twee losse prints geven dus twee regels. Een komma binnen één `print` houdt de stukken op dezelfde regel." },
-      { "vraag": "Hoeveel regels uitvoer geeft het hele programma?", "antwoord": "Drie: `Ik ben Sam`, `Ik ben` en `Sam`. Drie prints, drie regels." }
+      {
+        "vraag": "Wat zet regel 1, `print(\"Ik ben\", \"Sam\")`, op het scherm? Voorspel het en klik dan op **Volgende**.",
+        "antwoord": "`Ik ben Sam`: één regel, met een spatie tussen de twee stukken. De komma en de aanhalingstekens staan er niet."
+      },
+      {
+        "vraag": "Regel 2 en 3 hebben samen dezelfde woorden als regel 1. Waarom staan ze toch onder elkaar?",
+        "antwoord": "Elke `print` begint op een nieuwe regel. Twee losse prints geven dus twee regels. Een komma binnen één `print` houdt de stukken op dezelfde regel."
+      },
+      {
+        "vraag": "Hoeveel regels uitvoer geeft het hele programma?",
+        "antwoord": "Drie: `Ik ben Sam`, `Ik ben` en `Sam`. Drie prints, drie regels."
+      }
     ],
     "kern": "Eén `print` zet één regel op het scherm. Met komma's zet je meer stukken tekst op die ene regel, met een spatie ertussen."
   },
@@ -36,32 +66,62 @@
     "component": "FoutLezen",
     "slug": "een-foutmelding-lezen",
     "titel": "Een foutmelding lezen",
-    "intro": "Als er een fout in je programma zit, begint Python niet eens met uitvoeren. Hij geeft een foutmelding: een Engelse tekst die zegt waar de fout zit en wat er mis is. Links staat een programma met zo'n fout, rechts de melding die Python geeft. Klik op **Volgende**: bij elke stap licht een ander stuk van de melding op en staat eronder wat het betekent.",
+    "intro": "In regel 2 ontbreekt een aanhalingsteken. Rechts staat de foutmelding die Python dan geeft. Klik op **Volgende**: bij elke stap licht een ander stuk van de melding op.",
     "begrippen": [
-      { "term": "Aanhalingstekens", "uitleg": "De tekens `\"` om een stuk tekst. Ze laten Python zien waar de tekst begint en ophoudt." },
-      { "term": "Foutmelding", "uitleg": "De tekst die Python laat zien als hij een programma niet kan uitvoeren. Hij helpt je de fout te vinden en is geen straf." }
+      {
+        "term": "Aanhalingstekens",
+        "uitleg": "De tekens `\"` om een stuk tekst. Ze laten Python zien waar de tekst begint en ophoudt."
+      },
+      {
+        "term": "Foutmelding",
+        "uitleg": "De tekst die Python laat zien als hij een programma niet kan uitvoeren. Hij helpt je de fout te vinden en is geen straf."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Ga door de drie stappen. In welke regel zit de fout, en wat is er mis?", "antwoord": "In regel 2. De tekst `\"Wie is daar?` heeft aan het eind geen aanhalingsteken. Python zegt dat met `unterminated string literal`: de tekst is niet afgesloten." },
-      { "vraag": "Regel 1, `print(\"Klop klop.\")`, is in orde. Komt `Klop klop.` op het scherm?", "antwoord": "Nee, het scherm blijft leeg. Python ziet de fout al voordat hij iets uitvoert, dus ook regel 1 draait niet." },
-      { "vraag": "Wat doet het pijltje `^` in de melding?", "antwoord": "Het wijst aan waar Python vastliep: bij het begin van de tekst die niet is afgesloten." }
+      {
+        "vraag": "In welke regel zit de fout?",
+        "antwoord": "In regel 2. De tekst `\"Wie is daar?` heeft aan het eind geen aanhalingsteken. Dat bedoelt Python met `unterminated string literal`: de tekst is niet afgesloten."
+      },
+      {
+        "vraag": "Regel 1, `print(\"Klop klop.\")`, is in orde. Komt `Klop klop.` op het scherm?",
+        "antwoord": "Nee, het scherm blijft leeg. Python ziet de fout al voordat hij iets uitvoert, dus ook regel 1 draait niet."
+      },
+      {
+        "vraag": "Wat doet het pijltje `^` in de melding?",
+        "antwoord": "Het wijst aan waar Python vastliep: bij het begin van de tekst die niet is afgesloten."
+      }
     ],
-    "kern": "Een foutmelding vertelt je in welke regel de fout zit (`line 2`), waar in die regel (het pijltje) en wat er mis is (de laatste regel). Lees hem van boven naar beneden."
+    "kern": "Een foutmelding zegt in welke regel de fout zit (`line 2`), waar in die regel (het pijltje) en wat er mis is (de laatste regel)."
   },
   {
     "component": "CodeSpoor",
     "dia": 15,
     "slug": "commentaar",
     "titel": "Commentaar met een hekje",
-    "intro": "Soms wil je in een programma iets opschrijven voor mensen, of een regel tijdelijk uitzetten. Dat doe je met een hekje (`#`): de computer slaat alles vanaf het hekje tot het einde van de regel over. Hier staan vier regels, twee met een hekje. Klik op **Volgende** en let op welke regels iets op het scherm zetten en welke niet.",
+    "intro": "Met een hekje (`#`) schrijf je commentaar: de computer slaat alles vanaf het hekje tot het eind van de regel over. Klik op **Volgende** en let op welke regels iets op het scherm zetten.",
     "begrippen": [
-      { "term": "Commentaar", "uitleg": "Tekst in een programma die alleen voor mensen is. De computer leest hem niet." },
-      { "term": "print", "uitleg": "Een opdracht in Python die tekst op het scherm zet: `print(\"Hoi\")`." }
+      {
+        "term": "Commentaar",
+        "uitleg": "Tekst in een programma die alleen voor mensen is. De computer leest hem niet."
+      },
+      {
+        "term": "print",
+        "uitleg": "Een opdracht in Python die tekst op het scherm zet: `print(\"Hoi\")`."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel regels komen er op het scherm? Loop daarna de vier stappen door.", "antwoord": "Twee: `Klop klop.` en `Boe.`. Regel 1 en regel 3 beginnen met een hekje en worden overgeslagen." },
-      { "vraag": "Regel 3 is `# print(\"Wie is daar?\")`. Er staat `print` in. Waarom doet de computer er niets mee?", "antwoord": "Alles na een hekje is voor mensen. De computer leest het niet, ook niet als er een `print` in staat." },
-      { "vraag": "In regel 4 staat `# het antwoord` achter de `print`. Wordt die `print` uitgevoerd?", "antwoord": "Ja, `Boe.` komt op het scherm. Alleen het stuk vanaf het hekje wordt overgeslagen, het stuk ervoor niet." }
+      {
+        "vraag": "Hoeveel regels komen er op het scherm? Voorspel het en loop dan de vier stappen door.",
+        "antwoord": "Twee: `Klop klop.` en `Boe.`. Regel 1 en regel 3 beginnen met een hekje en worden overgeslagen."
+      },
+      {
+        "vraag": "Regel 3 is `# print(\"Wie is daar?\")`. Er staat `print` in. Waarom doet de computer er niets mee?",
+        "antwoord": "Alles na een hekje is voor mensen. De computer leest het niet, ook niet als er een `print` in staat."
+      },
+      {
+        "vraag": "In regel 4 staat `# het antwoord` achter de `print`. Wordt die `print` uitgevoerd?",
+        "antwoord": "Ja, `Boe.` komt op het scherm. Alleen het stuk vanaf het hekje wordt overgeslagen, het stuk ervoor niet."
+      }
     ],
     "kern": "Alles op een regel vanaf een hekje is commentaar: de computer slaat het over. Zo schrijf je uitleg op of zet je een regel tijdelijk uit."
   }

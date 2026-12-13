@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Eén bibliotheek-app, twee manieren om dezelfde taak te vragen, zes verzonnen testers.
+ * Eén bibliotheek-app, twee manieren om dezelfde taak te vragen, zes testers.
  * Het beeld hangt alleen af van het kliknummer:
  *   0 de app, 1 taak A (een aanwijzing) met de uitkomst, 2 taak B (een doel) met de uitkomst.
  * Zet `clicks: 2` op de slide.

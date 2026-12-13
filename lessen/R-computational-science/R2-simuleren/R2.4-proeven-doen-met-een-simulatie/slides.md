@@ -288,19 +288,19 @@ Veelgemaakte fouten: "de ziekte is gevaarlijker" (het model telt alleen hoeveel 
 
 # Doe nu zelf een proef met de contacten
 
-- Opdracht 2, vwo ook 2d
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 3 of 4
+- Iedereen: opdracht 2, vwo ook opdracht 3
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 4 of 5
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1c samen en pas daarna de computer. Ze openen epidemie.py en typen de proef van opdracht 2 onderaan.
-Ik zeg de zes punten: wat (opdracht 2, vwo ook 2d), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3 of 4).
+Ik zeg de zes punten: wat (opdracht 2, vwo ook opdracht 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5).
 Wie bij controle 3 of 4 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat dit een eerlijke proef is?" of "Wat is je volgende stap?".
 Tijd: ongeveer 3 minuten opstarten (bestand openen, draaien), 2 minuten proef draaien, 2 minuten tabel, 3 minuten conclusie. Wie geen computer heeft, werkt opdracht 1 en 2a tot en met 2c op papier met de uitkomsten in de antwoorden en begint thuis met de computer.
-Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Opdracht 3, 4 en 5 zijn huiswerk.
+Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Opdracht 4 en 5 zijn huiswerk, voor vwo ook opdracht 6.
 -->
 
 ---

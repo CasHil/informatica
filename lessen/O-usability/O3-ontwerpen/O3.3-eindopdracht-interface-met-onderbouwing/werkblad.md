@@ -2,17 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
-Je maakt vandaag de onderbouwing van het ontwerp uit O3.2. Het dossier van O3.2 ligt naast je. Het ontwerp en de test zijn van jullie tweetal; de onderbouwing, de terugblik en het logboek schrijf je alleen. De apps (Studieplek, Broodkar, Roosterbord, Fietsklik) zijn verzonnen.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Vandaag leg je uit waarom het ontwerp uit O3.2 werkt. Leg het dossier van O3.2 naast je. Het ontwerp en de test zijn van jullie tweetal. De onderbouwing, de terugblik en het logboek schrijf je alleen.
 
 ## Wat lever je in?
 
-- [ ] Het dossier uit O3.2: blad 1 tot en met 4 compleet, versie 2 getekend
-- [ ] Alle vier de mijlpalen afgetekend (of met een reden genoteerd)
-- [ ] Een onderbouwing van elke ontwerpkeuze (havo drie, vwo vier)
-- [ ] De terugblik
-- [ ] Het logboek, met je hulp genoteerd
+- Het dossier uit O3.2: blad 1 tot en met 4 compleet, versie 2 getekend.
+- Alle vier de mijlpalen afgetekend, of met een reden genoteerd.
+- Een onderbouwing van elke ontwerpkeuze: havo drie, vwo vier.
+- De terugblik.
+- Het logboek, met de hulp die je gebruikte.
 
 ## De planning
 
@@ -24,9 +22,9 @@ Je maakt vandaag de onderbouwing van het ontwerp uit O3.2. Het dossier van O3.2 
 | O3.3, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, collegiale check om 0:30. Docent tekent mijlpaal 3 en 4 af, met een vraag aan jullie allebei | jij schrijft, docent tekent af |
 | O3.3, 0:44 | Inleveren, of een dag afspreken voor wat niet af is | docent |
 
-## Een onderbouwing in vier delen
+## 1 Onderbouw je ontwerpkeuzes
 
-Gebruik per keuze dezelfde vier delen. Neem de keuzes en de verwachtingen uit blad 1 van je dossier en de uitslag uit blad 2 en 3.
+Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4.
 
 | Onderbouwing 1 | |
 | --- | --- |
@@ -56,7 +54,7 @@ Gebruik per keuze dezelfde vier delen. Neem de keuzes en de verwachtingen uit bl
 | **Verwachting en uitslag** | |
 | **Wat het betekent, en wat twee testers hier niet kunnen zeggen** | |
 
-## Terugblik
+## 2 Schrijf je terugblik
 
 Schrijf een alinea. Havo: twee dingen die twee testers niet kunnen zeggen en één ding dat je nu anders zou doen. Vwo: drie dingen die twee testers niet kunnen zeggen, één ding dat je anders zou doen, en een volgende test (welke taak, hoeveel testers, wat meet je) die het antwoord zou geven, met de reden.
 
@@ -68,15 +66,15 @@ Schrijf een alinea. Havo: twee dingen die twee testers niet kunnen zeggen en é�
 
 ..............................................................................................................................
 
-## Collegiale check (om 0:30, 4 minuten)
+## 3 Check de onderbouwing van je buur (om 0:30, 4 minuten)
 
-Ruil met je buur. Zoek drie dingen in de onderbouwing van je buur: een model in eigen woorden, een getal, een uitslag. Geef twee tips: één over wat al sterk is, één over wat nog mist.
+Ruil je werkblad met je buur. Zoek in de onderbouwing van je buur drie dingen: een model in eigen woorden, een getal en een uitslag. Schrijf twee tips op: één over wat al sterk is, één over wat nog mist.
 
 | Sterk (concreet) | Mist nog (concreet) |
 | --- | --- |
 | | |
 
-## Logboek
+## 4 Vul je logboek in
 
 **Wat deed ik en wat deed mijn partner?** ..........................................................................
 
@@ -92,7 +90,7 @@ Ruil met je buur. Zoek drie dingen in de onderbouwing van je buur: een model in 
 
 ## Zo word je beoordeeld
 
-Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 nog niet, 1 begin, 2 op niveau, 3 sterk). Niveau 2 is wat ik van iedereen verwacht. Vijftig punten zijn voor het tweetal samen (onderdeel 1 tot en met 4), vijftig punten zijn alleen van jou (onderdeel 5 tot en met 8).
+Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 nog niet, 1 begin, 2 op niveau, 3 sterk). Niveau 2 is wat je docent van iedereen verwacht. Vijftig punten zijn voor het tweetal samen (onderdeel 1 tot en met 4), vijftig punten zijn alleen van jou (onderdeel 5 tot en met 8).
 
 | Onderdeel | 0 Nog niet | 1 Begin | 2 Op niveau | 3 Sterk |
 | --- | --- | --- | --- | --- |
@@ -108,13 +106,4 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 n
 
 Punten per onderdeel = weging x niveau : 3. Het cijfer is 1 + 9 x (totaal aantal punten : 100), afgerond op één decimaal. Alles op niveau 2 geeft een 7,0. Alles op niveau 1 geeft een 4,0. De grens voor een 5,5 ligt bij 50 punten. Hoe zwaar dit cijfer meetelt, staat in het PTA van je school.
 
-**Eigen werk.** Het ontwerp, de notities, de verwachtingen en de zinnen zijn van jou en je partner. Gebruik je hulp, dan schrijf je in het logboek welke en waarvoor. Ik kan een keuze aanwijzen en vragen waarom die er is; kun je die niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
-
-## Exit-ticket (op een los briefje)
-
-Uitslag bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
-
-1. Onderbouw in drie of vier zinnen de keuze "een menu van drie links in plaats van negen" (model Hick).
-2. Bij een andere keuze tikte 1 van 2 testers ernaast, terwijl je 2 van 2 goed verwachtte. Wat zegt dat?
-3. Noem iets wat twee testers niet bewijzen, en een volgende test die het wel zou doen.
-4. Wat neem je mee uit thema O?
+**Eigen werk.** Het ontwerp, de notities, de verwachtingen en de zinnen zijn van jou en je partner. Gebruik je hulp, dan schrijf je in het logboek welke en waarvoor. Je docent kan een keuze aanwijzen en vragen waarom die er is; kun je die niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.

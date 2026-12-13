@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 200" width="620" height="200" font-family="Helvetica, Arial, sans-serif">
-<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1B1F1C"/></marker></defs>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1F1D52"/></marker></defs>
 <rect width="620" height="200" fill="#ffffff"/>
-<path d="M46,120 L95,120" stroke="#1B1F1C" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
-<path d="M111.632,93.792 C84,32 176,32 150.09,91.33500000000001" stroke="#1B1F1C" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
-<text x="130.0" y="32.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1E3A2B" stroke="#ffffff" stroke-width="6" paint-order="stroke">a</text>
-<path d="M162.0,120.0 Q230.0,120.0 295.0,120.0" stroke="#1B1F1C" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
-<text x="229.2" y="100.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1E3A2B" stroke="#ffffff" stroke-width="6" paint-order="stroke">b</text>
-<path d="M311.632,93.792 C284,32 376,32 350.09,91.33500000000001" stroke="#1B1F1C" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
-<text x="330.0" y="32.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1E3A2B" stroke="#ffffff" stroke-width="6" paint-order="stroke">b</text>
-<path d="M362.0,120.0 Q430.0,120.0 495.0,120.0" stroke="#1B1F1C" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
-<text x="429.2" y="100.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1E3A2B" stroke="#ffffff" stroke-width="6" paint-order="stroke">a</text>
-<path d="M511.632,93.792 C484,32 576,32 550.09,91.33500000000001" stroke="#1B1F1C" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
-<text x="530.0" y="32.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1E3A2B" stroke="#ffffff" stroke-width="6" paint-order="stroke">a, b</text>
-<circle cx="130" cy="120" r="32" fill="#ffffff" stroke="#1B1F1C" stroke-width="2.5"/>
-<text x="130" y="120" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#1B1F1C">q0</text>
-<circle cx="330" cy="120" r="32" fill="#ffffff" stroke="#1B1F1C" stroke-width="2.5"/>
-<text x="330" y="120" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#1B1F1C">q1</text>
-<circle cx="530" cy="120" r="32" fill="#ffffff" stroke="#1B1F1C" stroke-width="2.5"/>
-<circle cx="530" cy="120" r="25" fill="none" stroke="#1B1F1C" stroke-width="2"/>
-<text x="530" y="120" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#1B1F1C">q2</text>
+<path d="M46,120 L95,120" stroke="#1F1D52" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<path d="M111.632,93.792 C84,32 176,32 150.09,91.33500000000001" stroke="#1F1D52" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<text x="130.0" y="32.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1F1D52" stroke="#ffffff" stroke-width="6" paint-order="stroke">a</text>
+<path d="M162.0,120.0 Q230.0,120.0 295.0,120.0" stroke="#1F1D52" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<text x="229.2" y="100.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1F1D52" stroke="#ffffff" stroke-width="6" paint-order="stroke">b</text>
+<path d="M311.632,93.792 C284,32 376,32 350.09,91.33500000000001" stroke="#1F1D52" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<text x="330.0" y="32.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1F1D52" stroke="#ffffff" stroke-width="6" paint-order="stroke">b</text>
+<path d="M362.0,120.0 Q430.0,120.0 495.0,120.0" stroke="#1F1D52" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<text x="429.2" y="100.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1F1D52" stroke="#ffffff" stroke-width="6" paint-order="stroke">a</text>
+<path d="M511.632,93.792 C484,32 576,32 550.09,91.33500000000001" stroke="#1F1D52" stroke-width="2.5" fill="none" marker-end="url(#k)"/>
+<text x="530.0" y="32.0" text-anchor="middle" dominant-baseline="central" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="#1F1D52" stroke="#ffffff" stroke-width="6" paint-order="stroke">a, b</text>
+<circle cx="130" cy="120" r="32" fill="#ffffff" stroke="#1F1D52" stroke-width="2.5"/>
+<text x="130" y="120" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#1F1D52">q0</text>
+<circle cx="330" cy="120" r="32" fill="#ffffff" stroke="#1F1D52" stroke-width="2.5"/>
+<text x="330" y="120" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#1F1D52">q1</text>
+<circle cx="530" cy="120" r="32" fill="#ffffff" stroke="#1F1D52" stroke-width="2.5"/>
+<circle cx="530" cy="120" r="25" fill="none" stroke="#1F1D52" stroke-width="2"/>
+<text x="530" y="120" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#1F1D52">q2</text>
 </svg>

@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+**De vier taken van het besturingssysteem**
 
-Het besturingssysteem heeft vier taken:
-
-| Taak | Wat het doet |
+| taak | wat het besturingssysteem doet |
 | --- | --- |
 | **Processor** | Verdeelt de beurten over de programma's |
 | **Geheugen** | Geeft elk programma eigen vakjes en houdt ze gescheiden |
@@ -15,20 +13,20 @@ Het besturingssysteem heeft vier taken:
 
 ## Opdracht 1: welke taak is dit?
 
-Zet bij elke situatie de taak: Processor, Geheugen, Bestanden of Apparaten. Situatie a doen we samen voor, b en c samen, d doe je op je wisbordje.
+Schrijf bij elke situatie de taak: Processor, Geheugen, Bestanden of Apparaten.
 
-| | Situatie | Taak |
+| nr | situatie | taak |
 | --- | --- | --- |
-| a | Je muziekspeler en je browser lijken tegelijk te werken. | |
-| b | Een spel mag niet in het geheugen van je chat-app schrijven. | |
-| c | Je zet een werkstuk in de map "School". | |
-| d | Je steekt een usb-stick in en de computer herkent hem. | |
-| e | Een programma start. Het besturingssysteem zoekt vrije vakjes voor dat programma. | |
-| f | Vier programma's staan open. Elk krijgt even vaak een korte beurt. | |
+| 1 | Je muziekspeler en je browser lijken tegelijk te werken. | |
+| 2 | Een spel mag niet in het geheugen van je chatapp schrijven. | |
+| 3 | Je zet een werkstuk in de map "School". | |
+| 4 | Je steekt een usb-stick in en de computer herkent hem. | |
+| 5 | Een programma start en krijgt vrije vakjes in het geheugen. | |
+| 6 | Vier programma's staan open. Elk krijgt even vaak een korte beurt. | |
 
-## Opdracht 2: de beurten uitschrijven
+## Opdracht 2: wie heeft de processor?
 
-Drie programma's hebben werk. Browser heeft **4** beurten nodig, Muziek **2** en Tekst **3**. Het besturingssysteem geeft de beurten om de beurt, in de volgorde Browser, Muziek, Tekst. Wie klaar is, doet niet meer mee.
+Browser heeft **4** beurten nodig, Muziek **2** en Tekst **3**. Het besturingssysteem geeft de beurten in de volgorde Browser, Muziek, Tekst, en dan weer van voren af aan. Wie klaar is, doet niet meer mee.
 
 **a.** Vul in wie in elke beurt de processor heeft.
 
@@ -40,51 +38,57 @@ Drie programma's hebben werk. Browser heeft **4** beurten nodig, Muziek **2** en
 
 Browser: ........  Muziek: ........  Tekst: ........
 
-**c.** Hoeveel beurten van andere programma's zitten er tussen de tweede en de derde beurt van Browser?
+**c.** Hoeveel beurten van andere programma's zitten er tussen de tweede en de derde beurt van Browser? ........
 
-**d.** Een beurt duurt 10 milliseconden. Na hoeveel milliseconden is Tekst klaar? Reken met alleen de beurten, het wisselen telt hier niet mee.
+**d.** Een beurt duurt 10 milliseconden en wisselen kost geen tijd. Na hoeveel milliseconden is Tekst klaar? ........
 
-## Opdracht 3: een liedje afspelen door de lagen
+## Opdracht 3: een liedje door de lagen
 
-Je tikt in je muziekapp op een liedje. De app zet het liedje op je speaker. Vul de tabel in. Gebruik de woorden uit het kader.
+Je tikt in je muziekapp op een liedje en het klinkt uit je speaker. Dit gebeurt er, door elkaar:
 
-Kader: de opslag leest het liedje, de muziekapp vraagt om het liedje, het besturingssysteem zoekt het bestand en geeft de opdracht door, de speaker maakt geluid.
+- de opslag leest het liedje en de speaker maakt geluid;
+- de muziekapp vraagt om het liedje;
+- het besturingssysteem zoekt het bestand en geeft de opdracht door.
 
-| Laag | Wie | Wat gebeurt er |
-| --- | --- | --- |
-| Toepassingslaag | | |
-| Logische laag | | |
-| Fysieke laag | | |
+**a.** Zet elke zin bij de goede laag.
+
+| laag | wat er gebeurt |
+| --- | --- |
+| toepassingslaag | |
+| logische laag | |
+| fysieke laag | |
 
 **b.** Waarom mag de muziekapp niet zelf bij de opslag? Noem twee redenen.
 
-## Opdracht 4: kijk op je eigen computer (huiswerk)
+## Opdracht 4: kijk in Taakbeheer
 
-Een proces is een programma dat draait. Open Taakbeheer (Windows: `Ctrl+Shift+Esc`), Activiteitenweergave (Mac) of de Taakbeheer van je Chromebook (`Zoeken+Esc`).
+Een **proces** is een programma dat draait. Open Taakbeheer (Windows: `Ctrl+Shift+Esc`), Activiteitenweergave (Mac) of Taakbeheer op een Chromebook (`Zoeken+Esc`).
 
-**a.** Hoeveel programma's of processen staan er in de lijst?
+**a.** Hoeveel processen staan er in de lijst? ........
 
-**b.** Welk programma gebruikt nu het meeste geheugen? Welk gebruikt het meeste van de processor?
+**b.** Welk proces gebruikt nu het meeste geheugen? En welk het meeste van de processor?
 
 **c.** Sluit een programma dat je niet nodig hebt. Wat gebeurt er met de lijst en met het geheugen?
 
-## Opdracht 5: hoe lang moet een beurt duren? (vwo, havo extra)
+## Opdracht 5: hoe lang duurt een beurt? (vwo)
 
-Elke keer dat de processor van programma wisselt, kost dat **0,1 milliseconde** (voorbeeldwaarde) waarin niets nuttigs gebeurt.
+Elke keer dat de processor van programma wisselt, kost dat **0,1 milliseconde** (ms). In die tijd gebeurt er niets nuttigs.
 
-**a.** Een beurt duurt 10 milliseconden. Welk deel van de tijd gaat verloren aan wisselen? Geef een percentage, afgerond op één decimaal. Tip: de totale tijd per beurt is beurt plus wisselen.
+> **Zo reken je.** De tijd per beurt is de beurt plus het wisselen. Het deel dat verloren gaat, is het wisselen gedeeld door die tijd.
 
-**b.** Nu duurt een beurt 1 milliseconde. Welk percentage gaat nu verloren?
+**a.** Een beurt duurt 10 ms. Hoeveel procent van de tijd gaat naar wisselen? Rond af op één decimaal.
 
-**c.** Er zijn 10 programma's. Hoe lang moet het programma waar jij mee werkt wachten tussen twee van zijn beurten, als elke beurt 10 milliseconden duurt, plus 0,1 milliseconde wisselen? En als elke beurt 100 milliseconden duurt, plus 0,1 milliseconde wisselen?
+**b.** Een beurt duurt 1 ms. Hoeveel procent gaat nu naar wisselen?
 
-**d.** Wat is de afweging? Schrijf in twee zinnen waarom een besturingssysteem de beurt niet zo kort mogelijk maakt, en ook niet heel lang.
+**c.** Er draaien 10 programma's en een beurt duurt 10 ms. Hoe lang wacht jouw programma tussen twee van zijn beurten? En als een beurt 100 ms duurt?
 
-**e.** Een processor heeft 4 kernen en er draaien 40 programma's. Hoeveel programma's zijn er gemiddeld per kern? Doet een extra kern het wisselen overbodig?
+**d.** Waarom maakt een besturingssysteem de beurt niet zo kort mogelijk, maar ook niet heel lang? Schrijf het op in twee zinnen.
 
-## Opdracht 6: je programma is een proces (huiswerk, computer nodig)
+**e.** Een processor heeft 4 kernen en er draaien 40 programma's. Moet het besturingssysteem dan nog wisselen? Leg uit.
 
-Typ dit programma over en draai het twee keer.
+## Opdracht 6: jouw programma is een proces
+
+Typ dit programma over en voer het twee keer uit.
 
 ```python
 import os
@@ -92,22 +96,26 @@ print("Mijn procesnummer:", os.getpid())
 print("Aantal kernen:", os.cpu_count())
 ```
 
-**a.** (uitleggen) Is het procesnummer de tweede keer hetzelfde? Wat zegt dat over hoe het besturingssysteem jouw programma ziet?
+**a.** Is het procesnummer de tweede keer hetzelfde? Wat zegt dat over hoe het besturingssysteem je programma ziet?
 
-**b.** (uitleggen) Het aantal kernen is wat jouw computer meldt. Hoeveel programma's staan er in Taakbeheer (opdracht 4)? Zijn er meer programma's dan kernen?
+**b.** Vergelijk het aantal kernen met het aantal processen uit opdracht 4. Wat valt je op?
 
-## Opdracht 7: het DBMS (extra, huiswerk)
+## Opdracht 7: het DBMS (extra)
 
-Een school bewaart de cijfers van alle leerlingen in een database. De cijferapp vraagt het gemiddelde van een leerling.
+Een school bewaart de cijfers van alle leerlingen in een database. Tussen de cijferapp en de bestanden met de cijfers zit een **DBMS** (database management system).
 
-**a.** (uitleggen) Wat is een DBMS en wat doet het tussen de cijferapp en de bestanden met de cijfers?
-
-.................................................................................................
-
-**b.** (toepassen) In welke laag zit het DBMS? In welke laag zit de cijferapp? In welke laag staan de bestanden zelf?
+**a.** De cijferapp vraagt het gemiddelde van een leerling. Wat doet het DBMS dan?
 
 .................................................................................................
 
-**c.** (uitleggen) Ook de app voor de absentie wil bij dezelfde leerlinggegevens. Waarom is het handiger dat beide apps het DBMS gebruiken dan dat ze elk zelf in de bestanden zoeken?
+**b.** Schrijf bij elk onderdeel de laag.
+
+| onderdeel | laag |
+| --- | --- |
+| de cijferapp | |
+| het DBMS | |
+| de bestanden met de cijfers | |
+
+**c.** Ook de absentieapp wil bij dezelfde leerlinggegevens. Waarom is het handig dat beide apps het DBMS gebruiken?
 
 .................................................................................................

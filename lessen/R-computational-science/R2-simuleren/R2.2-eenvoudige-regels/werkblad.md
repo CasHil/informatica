@@ -2,19 +2,17 @@
 
 Naam: ............................................  Klas: ..............
 
-De drie regels. Elke cel is levend (#) of dood (.). Buren zijn de acht cellen om een cel heen. Cellen buiten het raster tellen als dood. Alle cellen veranderen tegelijk.
+> **De drie regels.** Elke cel is levend (#) of dood (leeg). De buren van een cel zijn de acht cellen eromheen, ook schuin. Cellen buiten het rooster tellen als dood. Alle cellen veranderen tegelijk.
+>
+> 1. Een levende cel met 2 of 3 levende buren blijft levend.
+> 2. Een dode cel met precies 3 levende buren wordt levend.
+> 3. Alle andere cellen zijn dood.
 
-1. Een levende cel met 2 of 3 levende buren blijft levend.
-2. Een dode cel met precies 3 levende buren wordt levend.
-3. Alle andere cellen zijn dood.
+## Opdracht 1: een generatie met de hand
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Rijen en kolommen tellen vanaf 0. Zet een # in elke levende cel.
 
-## Opdracht 1: een generatie met de hand (alle routes, op papier: 1a samen, 1b en 1c 3 minuten)
-
-Rijen en kolommen tellen vanaf 0. Teken in de lege rasters.
-
-**a.** (traceren, samen) Drie levende cellen in een L: rij 1 kolom 1, rij 2 kolom 1, en rij 2 kolom 2. Teken de volgende generatie. Hoeveel cellen leven er?
+**a.** Hieronder staat een L van drie levende cellen. Teken de volgende generatie. Hoeveel cellen leven er?
 
 Start:
 
@@ -27,27 +25,69 @@ Start:
 | **4** | | | | | | |
 | **5** | | | | | | |
 
-Volgende generatie (teken zelf een raster van 6 bij 6 of gebruik de achterkant).
+Volgende generatie:
 
-**b.** (traceren) Vier levende cellen in een T: rij 1 kolom 1, rij 1 kolom 2, rij 1 kolom 3, en rij 2 kolom 2. Teken de volgende generatie. Hoeveel cellen leven er? Kijk naar de cel in rij 0 kolom 2. Hoeveel levende buren heeft die in de start?
+| | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **0** | | | | | | |
+| **1** | | | | | | |
+| **2** | | | | | | |
+| **3** | | | | | | |
+| **4** | | | | | | |
+| **5** | | | | | | |
 
-**c.** (traceren) Teken ook generatie 2 van de T. Hoeveel cellen leven er dan?
+Hieronder staat een T van vier levende cellen.
 
-## Opdracht 2: het programma draaien (alle routes, 6 minuten, computer)
+| | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **0** | | | | | | |
+| **1** | | # | # | # | | |
+| **2** | | | # | | | |
+| **3** | | | | | | |
+| **4** | | | | | | |
+| **5** | | | | | | |
 
-Open het bestand `leven.py` en draai het. Het rooster is 10 bij 10 en het patroon is het zweefvliegtuig. Het programma laat acht generaties zien.
+**b.** Hoeveel levende buren heeft de dode cel in rij 0, kolom 2?
 
-**a.** (traceren) Hoeveel cellen leven er in generatie 0? En in generatie 8?
+**c.** Teken generatie 1 van de T. Hoeveel cellen leven er?
 
-**b.** (uitleggen) Vergelijk generatie 0 en generatie 4. Wat is er hetzelfde, wat is er anders? Hoeveel rijen en kolommen is het patroon opgeschoven?
+| | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **0** | | | | | | |
+| **1** | | | | | | |
+| **2** | | | | | | |
+| **3** | | | | | | |
+| **4** | | | | | | |
+| **5** | | | | | | |
 
-**c.** (uitleggen) Verander `START = "zweefvliegtuig"` in `START = "knipper"` en `GENERATIES = 8` in `GENERATIES = 4`. Draai opnieuw. Wat gebeurt er met het patroon? Hoeveel cellen leven er steeds?
+**d.** Teken generatie 2 van de T. Hoeveel cellen leven er?
 
-**d.** (traceren) Probeer `START = "blok"`. Wat gebeurt er met het blok?
+| | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **0** | | | | | | |
+| **1** | | | | | | |
+| **2** | | | | | | |
+| **3** | | | | | | |
+| **4** | | | | | | |
+| **5** | | | | | | |
 
-**e.** (uitleggen) Welk van de drie patronen (zweefvliegtuig, knipper, blok) beweegt zich door het rooster? Staat er ergens in de code een regel waarin dat staat? Leg uit in één zin.
+## Opdracht 2: drie patronen
 
-## Opdracht 3: een patroon dat verandert (havo, 12 minuten, computer)
+Open `leven.py` (bijvoorbeeld in Thonny) en draai het. Het rooster is 10 bij 10 en het patroon is het zweefvliegtuig. Het programma print generatie 0 tot en met 8.
+
+**a.** Hoeveel cellen leven er in generatie 0? En in generatie 8?
+
+**b.** Vergelijk generatie 0 met generatie 4. Wat is hetzelfde gebleven, en wat niet?
+
+**c.** Hoeveel rijen en hoeveel kolommen is het patroon opgeschoven van generatie 0 naar generatie 4?
+
+**d.** Verander `START = "zweefvliegtuig"` in `START = "knipper"` en `GENERATIES = 8` in `GENERATIES = 4`. Draai opnieuw. Wat gebeurt er met het patroon?
+
+**e.** Verander `START` in `"blok"` en draai opnieuw. Wat gebeurt er met het blok?
+
+**f.** Welk van de drie patronen beweegt door het rooster? Staat er ergens in de code dat het moet bewegen?
+
+## Opdracht 3: de T in het programma (havo)
 
 Voeg in `PATRONEN` een regel toe voor de T uit opdracht 1:
 
@@ -55,30 +95,40 @@ Voeg in `PATRONEN` een regel toe voor de T uit opdracht 1:
     "T": [[0, 0], [0, 1], [0, 2], [1, 1]],
 ```
 
-Verander de instellingen bovenaan: `START = "T"`, `RIJEN = 14`, `KOLOMMEN = 14`, `BEGIN_RIJ = 5`, `BEGIN_KOLOM = 5`, `GENERATIES = 14` en `TOON_ROOSTER = False`. Draai.
+Verander de instellingen bovenaan: `START = "T"`, `RIJEN = 14`, `KOLOMMEN = 14`, `BEGIN_RIJ = 5`, `BEGIN_KOLOM = 5`, `GENERATIES = 14` en `TOON_ROOSTER = False`.
 
-**a.** (traceren) Schrijf het aantal levende cellen per generatie op.
+**a.** Draai het programma en vul de tabel in.
 
 | generatie | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| levend | | | | | | | | | | | | |
+| **levend** | | | | | | | | | | | | |
 
-**b.** (uitleggen) Klopt generatie 1 en 2 met je tekening van opdracht 1b en 1c?
+**b.** Klopt generatie 1 en 2 met je tekeningen bij opdracht 1c en 1d?
 
-**c.** (uitleggen) Wat gebeurt er met het aantal cellen op den duur? Zet `TOON_ROOSTER = True` en kijk naar de laatste generaties: wat zie je?
+**c.** Wat gebeurt er op den duur met het aantal levende cellen?
 
-## Opdracht 4: een patroon dat groeit (vwo, 12 minuten, computer)
+**d.** Zet `TOON_ROOSTER = True` en draai opnieuw. Wat zie je in de laatste generaties?
 
-Het R-pentomino heeft vijf cellen. Gebruik `START = "r-pentomino"`, `RIJEN = 30`, `KOLOMMEN = 60`, `BEGIN_RIJ = 14`, `BEGIN_KOLOM = 36`, `GENERATIES = 100` en `TOON_ROOSTER = False`.
+## Opdracht 4: de R-pentomino (vwo)
 
-**a.** (traceren) Hoeveel cellen leven er in generatie 0, 10, 30, 60 en 100?
+De R-pentomino is een patroon van vijf cellen. Gebruik `START = "r-pentomino"`, `RIJEN = 30`, `KOLOMMEN = 60`, `BEGIN_RIJ = 14`, `BEGIN_KOLOM = 36`, `GENERATIES = 100` en `TOON_ROOSTER = False`.
 
-**b.** (uitleggen) Draai het programma nog een keer, zonder iets te veranderen. Verschilt de uitkomst? Waarom wel of niet? Vergelijk met de epidemie van R2.1.
+**a.** Draai het programma en vul de tabel in.
 
-**c.** (uitleggen) Op een rooster zonder rand stopt de groei van het R-pentomino pas na 1103 generaties, bij 116 levende cellen. Kun je dat getal uit de drie regels afleiden zonder te draaien? Leg uit wat dat zegt over "eenvoudige regels".
+| generatie | 0 | 10 | 30 | 60 | 100 |
+| --- | --- | --- | --- | --- | --- |
+| **levend** | | | | | |
 
-**d.** (uitleggen) Waarom is het rooster van 30 bij 60 groot genoeg voor generatie 100, maar zou 10 bij 10 de uitkomst veranderen?
+**b.** Draai het programma nog een keer, zonder iets te veranderen. Is de uitkomst hetzelfde? Leg uit waarom de epidemie van R2.1 zonder seed wel steeds iets anders gaf.
 
-## Opdracht 5: een regel veranderen (extra, 15 minuten, computer)
+**c.** Op een rooster zonder rand stopt de groei pas na 1103 generaties, bij 116 levende cellen. Kun je dat uit de drie regels afleiden zonder het programma te draaien? Leg uit.
 
-(schrijven) Verander in de functie `volgende` de eerste `if`-regel, zodat een levende cel ook blijft leven bij 4 buren: `(n == 2 or n == 3 or n == 4)`. Draai het zweefvliegtuig met 4 generaties en het R-pentomino met 20 generaties (grote rooster uit opdracht 4). Wat valt je op?
+**d.** Een rooster van 30 bij 60 is groot genoeg tot generatie 100. Waarom zou een rooster van 10 bij 10 de uitkomst veranderen?
+
+## Opdracht 5: een regel veranderen (extra)
+
+Verander in de functie `volgende` de eerste `if`-regel, zodat een levende cel ook bij 4 buren blijft leven: `(n == 2 or n == 3 or n == 4)`.
+
+**a.** Draai het zweefvliegtuig met 4 generaties (rooster 10 bij 10). Wat gebeurt er nu met het patroon?
+
+**b.** Draai de R-pentomino met 20 generaties op het grote rooster uit opdracht 4. Groeit het patroon sneller of langzamer dan met de gewone regels? Met de gewone regels leven er na 10 generaties 11 cellen.

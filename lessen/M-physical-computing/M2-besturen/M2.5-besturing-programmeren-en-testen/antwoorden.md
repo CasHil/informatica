@@ -1,6 +1,6 @@
 # Antwoorden M2.5: Practicum, de besturing programmeren en testen
 
-Alle programma's en uitkomsten zijn gedraaid met `materiaal/oplossing_*.py`, `sim_microbit.py` (de versie van M1.1) en `scenarios.py` (Python 3.13, op 7 december 2026 opnieuw gedraaid). De wereld is deterministisch: dezelfde invoer geeft steeds dezelfde uitkomst.
+Alle uitkomsten komen uit `materiaal/oplossing_*.py` met `sim_microbit.py` en `scenarios.py` uit M2.4 (opnieuw gedraaid op 13 december 2026). Dezelfde invoer geeft steeds dezelfde uitkomst.
 
 ## Niveau per opdracht (RTTI)
 
@@ -11,7 +11,7 @@ Alle programma's en uitkomsten zijn gedraaid met `materiaal/oplossing_*.py`, `si
 | 1c, de acties | (T1) |
 | Stap 2, de testtabel | (T2) |
 | Stap 3, een fout inperken | (I) |
-| Voor vwo, het ronde-onderzoek | (I) |
+| Stap 4 (vwo), de ronde onderzoeken | (I) |
 
 ## De uitwerkingen
 
@@ -67,7 +67,7 @@ De acties: `toestand == "aan"` geeft pin1 op 1, alle andere toestanden 0.
 
 Scenario 1 en 2 zijn voor M2.6; in de les werken de leerlingen met scenario 0 en 2.
 
-## Wat de ronde doet (voor de randgevallen en het vwo-blok)
+## Wat de ronde doet (voor de randgevallen en stap 4)
 
 Kamer (ronde in ms; K1 in oefenronde, K3 in storing):
 
@@ -114,7 +114,7 @@ Een test waarvan de uitkomst afwijkt van de verwachting, is een **gevonden fout*
 | fout | wat je ziet in de toets | herstel |
 | --- | --- | --- |
 | Geen `fout`-toestand | K3: 150,0 s aan na de fout (kamer); B4: 300,0 s (plantenbak) | de eerste voorwaarde: sensor onmogelijk laag, dus `fout` |
-| `ONDER = BOVEN` | K2: 115 omschakelingen (kamer, ronde 1000); B3 meer dan 60 | een marge tussen de twee grenzen |
+| `ONDER` gelijk aan `BOVEN` | K2: 115 omschakelingen bij allebei 20, 131 bij allebei 19,5 (kamer, ronde 1000); B3: 170 (plantenbak) | een marge tussen de twee grenzen |
 | De boom na een vaste tijd sluiten (`sleep(3000)` en dicht) | S1: 3 botsingen en S3: 3 auto's niet door, in scenario 0 | de boom open laten zolang de sensor een auto ziet |
 | Alle voorwaarden achter `if` in plaats van `elif` | de toestand verandert twee keer in één ronde | `elif` gebruiken zodat er één pijl per ronde wordt gevolgd |
 | De toestand opslaan in een lokale variabele die elke ronde `"uit"` wordt | de verwarming schakelt elke ronde | `toestand = "uit"` vóór de lus, niet erin |
@@ -124,13 +124,13 @@ Een test waarvan de uitkomst afwijkt van de verwachting, is een **gevonden fout*
 
 **Mijlpaal 3: de besturing draait.** Een buurtweetal tekent af als: `SCENARIO = 0` draait zonder foutmelding; alle eisen die de toets noemt zijn goed; elke pijl van het diagram is terug te vinden als `if` of `elif` (de tabel van stap 1b). De toets is hier de scheidsrechter.
 
-**Mijlpaal 4: de proefronde is getest.** Ik teken af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; `SCENARIO = 2` gedraaid; elke leerling heeft een regelvraag beantwoord.
+**Mijlpaal 4: de proefronde is getest.** Je tekent af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; `SCENARIO = 2` gedraaid; elke leerling heeft een regelvraag beantwoord.
 
 ### De regelvragen
 
 Elke leerling krijgt een eigen vraag, de ene over een regel die de ander typte (zie "wie" in de testtabel en het logboek). Vier soorten, van makkelijk naar moeilijk:
 
-| Soort | Voorbeeld | Wat ik wil zien |
+| Soort | Voorbeeld | Wat je wilt zien |
 | --- | --- | --- |
 | 1 Rondleiding | "Wijs de regel aan die hoort bij de pijl van aan naar uit." | De leerling vindt de weg in de eigen code |
 | 2 Een regel | "Wat doet `elif toestand == "uit" and graden < ONDER`? Wat zit er dan in `toestand`?" | Uitleg in eigen woorden |
@@ -152,5 +152,5 @@ Niveaus voor de regelvraag (0 tot 3): 0 kan het niet; 1 leest voor; 2 legt uit w
 
 1. (T1) Doel 1. Een goede regel is bijvoorbeeld `elif toestand == "aan" and graden > BOVEN:` met `toestand = "uit"` erna, die hoort bij de pijl van aan naar uit. Veelgemaakte foute antwoorden: een regel zonder voorwaarde of zonder toestand die verandert (alleen `pin1.write_digital(0)`), en een `if` waar een `elif` hoort, zodat de toestand twee keer kan verspringen.
 2. (T2) Doel 2. Een test met een soort, wat je kiest, een verwachting en een uitkomst. Veelgemaakte foute antwoorden: een test zonder verwachting vooraf, of zonder soort ("ik draaide het programma en het was goed").
-3. (I) Doel 3. Bijvoorbeeld: "BOVEN van 20 naar 20,5 veranderd: K2 ging van 115 naar 57." Eén verandering en een getal. Veelgemaakte foute antwoorden: twee dingen tegelijk veranderd, of "het werkt nu" zonder getal van de toets.
-4. Open vraag, geen label.
+3. (I) Doel 3. Bijvoorbeeld: "BOVEN van 20 naar 20,5 veranderd (ONDER bleef 20): K2 ging van 115 naar 57." Eén verandering en een getal. Veelgemaakte foute antwoorden: twee dingen tegelijk veranderd, of "het werkt nu" zonder getal van de toets.
+4. Eigen antwoord.

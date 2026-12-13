@@ -3,7 +3,7 @@
     "component": "Tikken",
     "slug": "onvoorspelbare-beloningen",
     "titel": "Onvoorspelbare beloningen",
-    "intro": "Een app kan je belonen, bijvoorbeeld met sterren. Het uitmaakt of je weet wanneer die komen. Bij een vast ritme merk je snel dat de beloningen gestopt zijn. Bij een onvoorspelbaar ritme hoort een lange stilte erbij, en blijf je tikken. Je ziet twee verzonnen apps, A (Dagster) en B (Verras). Allebei geven ze 4 sterren in de eerste 12 tikken. Elk bolletje is een tik, geel is een ster. Klik op **Volgende** voor de volgende tik. Na tik 12 geeft geen van beide nog een ster, maar dat weet jij niet. Onder elke rij zie je hoeveel tikken je achter elkaar geen ster kreeg.",
+    "intro": "Dagster (A) en Verras (B) geven allebei 4 sterren in de eerste 12 tikken; elk bolletje is een tik en geel is een ster. Na tik 12 komt er geen ster meer, maar dat weet jij niet. Klik op **Volgende** voor de volgende tik en kijk onder elke rij hoeveel tikken je achter elkaar geen ster kreeg.",
     "begrippen": [
       {
         "term": "Beloning",
@@ -35,7 +35,7 @@
     "dia": 7,
     "slug": "de-haak-van-een-gewoonte",
     "titel": "De haak van een gewoonte",
-    "intro": "Veel apps willen dat je ze steeds weer gebruikt. Ze bouwen daarvoor een lus van vier delen: prikkel, actie, beloning en investering. Elke ronde maakt de gewoonte sterker. Drinkie (verzonnen) is een app die je helpt genoeg water te drinken. Ga met **Volgende** door de vier delen. Bij de laatste stap zie je hoe de lus terugwijst naar het begin.",
+    "intro": "Veel apps bouwen een gewoonte met een lus van vier delen: prikkel, actie, beloning en investering. Drinkie is een app die je helpt genoeg water te drinken. Ga met **Volgende** door de vier delen; bij de laatste stap wijst de lus terug naar het begin.",
     "begrippen": [
       {
         "term": "Prikkel",
@@ -83,7 +83,7 @@
     "dia": 11,
     "slug": "variabele-beloning-en-investering",
     "titel": "Variabele beloning en investering",
-    "intro": "Een beloning die elke keer anders uitvalt, trekt je sterker aan dan een beloning die je al kent. Je weet vooraf niet wat je krijgt, dus je blijft kijken. Dat noem je een variabele beloning. Fotoplek (verzonnen) is een app om foto's te delen. Hij gebruikt dezelfde lus als andere apps: prikkel, actie, beloning en investering. Ga met **Volgende** door de delen en let op wat variabel is.",
+    "intro": "Een variabele beloning valt elke keer anders uit, dus je blijft kijken. Fotoplek is een app om foto's te delen, met dezelfde lus van prikkel, actie, beloning en investering. Ga met **Volgende** door de delen en let op wat variabel is.",
     "begrippen": [
       {
         "term": "Prikkel",
@@ -135,7 +135,7 @@
     "dia": 12,
     "slug": "de-haak-van-een-hardloop-app",
     "titel": "De haak van een hardloop-app",
-    "intro": "Veel apps willen dat je ze steeds weer gebruikt. Ze bouwen daarvoor een haak: een lus van vier delen die een gewoonte vormt. Looptijd (verzonnen) is een app voor hardlopers. Dit is een gewoonte die de gebruiker zelf wil. De eerste twee delen staan er al. Raad eerst wat er bij een beloning en een investering hoort, en klik dan op **Volgende**.",
+    "intro": "Een haak is een lus van vier delen die een gewoonte vormt. Looptijd is een app voor hardlopers die zelf vaker willen rennen; de eerste twee delen staan er al. Raad wat er bij een beloning en een investering hoort, en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Prikkel",

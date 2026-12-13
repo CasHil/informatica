@@ -12,7 +12,7 @@ layout: cover
 Representaties vergelijken
 
 <!--
-Les C3.2. Vorige les: C3.1 Dezelfde gegevens, andere vorm. Volgende les: C4.1 (andere les; ik beloof daar niets over).
+Les C3.2. Vorige les: C3.1 Dezelfde gegevens, andere vorm. Volgende les: C4.1 Tellen met twee cijfers.
 Klaarleggen: wisbordjes en stiften, werkblad C3.2 (één per leerling), exit-tickets.
 Een computer is niet nodig. Op de slides staan twee programma's die ik stap voor stap laat zien.
 -->
@@ -193,7 +193,7 @@ clicks: 4
 <!--
 UITLEG stap 2 en voordoen (0:20 tot 0:25). Eén nieuw idee: het aantal bekeken kaarten. Per rij eerst voorspellen, dan klikken.
 Hardop bij rij 1: "Een lus langs 10 kaarten. De leerling die ik zoek, staat als laatste. Ik bekijk elke kaart: 10."
-Bij rij 2: "Twintig keer zoveel kaarten, twintig keer zoveel werk. De lus groeit met de lijst mee."
+Bij rij 2: "Tweehonderd keer zoveel kaarten, tweehonderd keer zoveel werk. De lus groeit met de lijst mee."
 Bij rij 3 en 4: "Ik pak het laatje met de sleutel. Eén. En bij 2000? Ook één."
 Dit is wat de computer bekijkt, niet hoe lang het duurt. Een kaart bekijken is voor de computer snel; bij een miljoen kaarten merk je het (de lus doet daar ongeveer 50 milliseconden over, de dictionary een fractie van een milliseconde).
 Niet in deze les: waarom de dictionary maar één laatje opent.
@@ -286,14 +286,14 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 
 - Havo: 3 en 4. Vwo: 3 en 5.
 - Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst kaart, dan buur, dan ik
+- Hulp: eerst je buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
+Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
 Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5a tot en met c ongeveer 7 minuten. Alles op papier. Wat niet af is: huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
@@ -322,5 +322,5 @@ layout: end
 Daarna: hoe slaat een computer ze op?
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik: vandaag ging het over de vorm in Python. Onder die vormen slaat de computer alles op als getallen en bits. Over dat onderwerp gaat een volgende les in domein C. Ik beloof niets over de inhoud.
+AFSLUITING (0:49 tot 0:50). Vooruitblik: vandaag ging het over de vorm in Python. Onder die vormen slaat de computer alles op als bits. Daar gaat C4 over.
 -->

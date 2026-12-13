@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Je kent de fysieke laag, adres en inhoud, werkgeheugen en opslag. Een cel is een vakje van het geheugen en het celnummer is het adres. Vandaag speel je zelf de processor van een kleine machine met één rekenvakje, A. A begint op 0.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Vandaag speel je de processor van een kleine machine. De machine heeft één rekenvakje, **A**, dat begint op 0. Het geheugen bestaat uit cellen; het celnummer is het adres.
 
 **De zes opdrachten van de machine** (n is een celnummer):
 
-| opdracht | wat gebeurt er |
+| opdracht | wat er gebeurt |
 | --- | --- |
 | LAAD n | A wordt de inhoud van cel n |
 | TEL n | A wordt A plus de inhoud van cel n |
@@ -17,27 +15,31 @@ Je kent de fysieke laag, adres en inhoud, werkgeheugen en opslag. Een cel is een
 | SPRING n | de teller wordt n |
 | STOP | de machine houdt op |
 
-## Opdracht 1: speel de processor (met je buurman of buurvrouw)
+## Opdracht 1: speel de processor
 
-Een van jullie is de processor en schrijft alleen op kladpapier. De ander is het geheugen en houdt de bijlage zo vast dat de processor hem niet ziet. Het programma staat vanaf cel 0. De processor mag alleen twee dingen aan het geheugen vragen: "wat staat in cel n?" en "zet dit getal in cel n". De processor voert het programma uit tot STOP.
+Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier. De ander is het geheugen en houdt een geheugenblad (achteraan dit werkblad) zo vast dat de processor het niet ziet. Het programma begint in cel 0. De processor mag het geheugen maar twee dingen vragen: "Wat staat er in cel n?" en "Zet dit getal in cel n."
 
-**Ronde 1** (geheugenblad 1). Wat komt er in cel 11? ..........
+**a.** Speel ronde 1 met geheugenblad 1. Wat komt er in cel 11? ..........
 
-**Ronde 2** (wissel van rol, geheugenblad 2). Wat komt er in cel 11? ..........
+**b.** Wissel van rol en speel ronde 2 met geheugenblad 2. Wat komt er in cel 11? ..........
 
-**a.** (uitleggen) Wat schreef je op je kladpapier om bij te houden? Noem twee dingen.
-
-.................................................................................................
-
-**b.** (uitleggen) Hoe vaak vroeg je aan het geheugen "wat staat in cel n?" in ronde 1? Hoeveel keer daarvan was het om een opdracht te krijgen?
+**c.** Wat schreef je op je kladpapier om bij te houden? Noem twee dingen.
 
 .................................................................................................
 
-## Opdracht 2: een programma met een sprong (traceren, samen)
+**d.** Hoe vaak vroeg je in ronde 1 "Wat staat er in cel n?"? En hoe vaak was dat om een opdracht te krijgen?
 
-Het geheugen bevat: cel 0 LAAD 7, cel 1 TEL 7, cel 2 SPRING 4, cel 3 LAAD 8, cel 4 BEWAAR 9, cel 5 STOP, cel 7 bevat 6, cel 8 bevat 50, cel 9 bevat 0. De teller begint op 0.
+.................................................................................................
 
-| stap | opdracht (uit welke cel) | teller na ophalen | teller na uitvoeren | A | wat verandert er in het geheugen? |
+## Opdracht 2: een programma met een sprong
+
+| cel | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **inhoud** | LAAD 7 | TEL 7 | SPRING 4 | LAAD 8 | BEWAAR 9 | STOP | | 6 | 50 | 0 |
+
+**a.** Voer het programma uit. De teller begint op 0.
+
+| stap | opdracht (uit cel) | teller na ophalen | teller na uitvoeren | A | wat verandert er in het geheugen? |
 | --- | --- | --- | --- | --- | --- |
 | 1 | LAAD 7 (cel 0) | | | | |
 | 2 | | | | | |
@@ -45,13 +47,17 @@ Het geheugen bevat: cel 0 LAAD 7, cel 1 TEL 7, cel 2 SPRING 4, cel 3 LAAD 8, cel
 | 4 | | | | | |
 | 5 | | | | | |
 
-**a.** Wat staat er aan het eind in cel 9? ..........
+**b.** Wat staat er aan het eind in cel 9? ..........
 
-**b.** Welke opdracht wordt nooit uitgevoerd? ..........
+**c.** Welke opdracht wordt nooit uitgevoerd? ..........
 
-## Opdracht 3: tel drie keer op (traceren, havo)
+## Opdracht 3: drie keer optellen (havo)
 
-Het geheugen bevat: cel 0 LAAD 8, cel 1 TEL 8, cel 2 TEL 8, cel 3 BEWAAR 9, cel 4 STOP, cel 8 bevat 5, cel 9 bevat 0.
+| cel | 0 | 1 | 2 | 3 | 4 | 5 tot en met 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **inhoud** | LAAD 8 | TEL 8 | TEL 8 | BEWAAR 9 | STOP | | 5 | 0 |
+
+**a.** Voer het programma uit.
 
 | stap | opdracht | teller na ophalen | A |
 | --- | --- | --- | --- |
@@ -61,41 +67,43 @@ Het geheugen bevat: cel 0 LAAD 8, cel 1 TEL 8, cel 2 TEL 8, cel 3 BEWAAR 9, cel 
 | 4 | | | |
 | 5 | | | |
 
-**a.** Wat staat er aan het eind in cel 9? ..........
+**b.** Wat staat er aan het eind in cel 9? ..........
 
-**b.** Hoeveel opdrachten haalt de machine op, STOP meegerekend? ..........
+**c.** Hoeveel opdrachten haalt de machine op, STOP meegeteld? ..........
 
-**c.** (uitleggen) Welk getal moet er in cel 8 staan om in cel 9 het getal 21 te krijgen?
+**d.** Welk getal moet er in cel 8 staan, zodat er aan het eind 21 in cel 9 staat? ..........
 
-## Opdracht 4: schrijf zelf een programma (havo en vwo)
+## Opdracht 4: schrijf zelf een programma
 
-Cel 8 bevat 12 en cel 9 bevat 5.
+In cel 8 staat 12 en in cel 9 staat 5.
 
-**a.** (schrijven) Schrijf een programma in cel 0 tot en met 3 dat cel 8 min cel 9 uitrekent en het antwoord in cel 10 bewaart. Het programma eindigt met STOP.
+**a.** Schrijf een programma in cel 0 tot en met 3 dat cel 8 min cel 9 uitrekent en de uitkomst in cel 10 bewaart. Het programma eindigt met STOP.
 
 cel 0: ..............  cel 1: ..............  cel 2: ..............  cel 3: ..............
 
-**b.** (uitleggen) Kim schreef dit programma voor "tel cel 8 en cel 9 op en bewaar het in cel 10": cel 0 BEWAAR 10, cel 1 LAAD 8, cel 2 TEL 9, cel 3 STOP. Wat staat er in cel 10 aan het eind? Wat moet Kim veranderen?
+**b.** Kim wil cel 8 en cel 9 optellen en de uitkomst in cel 10 bewaren. Ze schrijft: cel 0 BEWAAR 10, cel 1 LAAD 8, cel 2 TEL 9, cel 3 STOP. Wat staat er aan het eind in cel 10? En wat moet Kim veranderen?
 
 .................................................................................................
 
-## Opdracht 5: een lus en een risico (vwo)
+## Opdracht 5: een lus (vwo)
 
-**a.** (traceren en uitleggen) Het geheugen bevat: cel 0 LAAD 8, cel 1 TEL 8, cel 2 BEWAAR 8, cel 3 SPRING 0, cel 4 STOP, cel 8 bevat 1. Wat staat er in cel 8 nadat de machine de opdrachten van cel 0 tot en met 3 drie keer heeft uitgevoerd? Komt de machine ooit bij STOP? Welk soort opdracht ontbreekt om de machine toch te laten stoppen? Welk begrip uit Python komt daar overeen?
+| cel | 0 | 1 | 2 | 3 | 4 | 5 tot en met 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **inhoud** | LAAD 8 | TEL 8 | BEWAAR 8 | SPRING 0 | STOP | | 1 |
+
+**a.** De machine voert cel 0 tot en met 3 drie keer uit. Wat staat er dan in cel 8? ..........
+
+**b.** Komt de machine ooit bij STOP? Waarom niet?
+
+**c.** Wat voor opdracht ontbreekt om de machine toch te laten stoppen? Welk woord uit Python lijkt daarop?
+
+**d.** Opdrachten en getallen staan in hetzelfde geheugen. Een programma schrijft per ongeluk een getal in cel 3, waar een opdracht stond. Later komt de teller bij cel 3. Waarom is dat gevaarlijk?
 
 .................................................................................................
 
-.................................................................................................
+## Opdracht 6: de machine in Python
 
-**b.** (uitleggen) De opdrachten en de getallen staan in hetzelfde geheugen. Stel dat een programma per ongeluk een getal in cel 3 schrijft, terwijl daar een opdracht stond. De teller komt later bij cel 3. Wat gebeurt er? Waarom is het een risico dat opdrachten en gegevens samen in het geheugen staan?
-
-.................................................................................................
-
-.................................................................................................
-
-## Opdracht 6: de machine in Python (huiswerk, beide routes)
-
-Een opdracht is een lijst met een naam en een adres, een getal is een gewoon getal. Een lijst mag andere lijsten bevatten: `geheugen[0]` is hier zelf de lijst `["LAAD", 8]`, dus `geheugen[0][1]` is 8. Je hoeft dit niet zelf te schrijven, alleen te lezen. Voer dit uit met Thonny of een andere tool die je op school gebruikt.
+Dit programma doet wat jij in opdracht 1 deed. Een opdracht is een lijst met een naam en een adres: `geheugen[0]` is `["LAAD", 8]`, dus `geheugen[0][1]` is 8.
 
 ```python
 geheugen = [["LAAD", 8], ["TEL", 9], ["AFTREK", 10], ["BEWAAR", 11], ["STOP", 0], 0, 0, 0, 7, 5, 3, 0]
@@ -123,31 +131,27 @@ print("A:", a, "teller:", teller)
 print(geheugen[11])
 ```
 
-**a.** (traceren) Voorspel eerst wat er wordt afgedrukt: ..............................................
+**a.** Wat print dit programma? Schrijf eerst je voorspelling op.
 
-**b.** (uitleggen) Voer het uit. Klopt het met het programma uit opdracht 1, ronde 1?
+..............................................
 
-**c.** (traceren) Verander cel 8 in 10. Wat wordt er afgedrukt? Reken eerst na.
+**b.** Typ het programma over en voer het uit. Klopt de uitvoer met ronde 1 van opdracht 1?
 
-**d.** (uitleggen) Wat gebeurt er als je de regel `teller = teller + 1` weglaat? Reken eerst na wat de machine doet. Probeer het daarna uit (stop met de rode knop in Thonny).
+**c.** Verander de 7 in cel 8 in 10. Wat print het programma nu? Reken het eerst zelf uit.
 
-## Opdracht 7: de onderdelen van de computer (extra, huiswerk)
+**d.** Wat gebeurt er als je de regel `teller = teller + 1` weglaat? Bedenk het eerst en probeer het dan. Stop het programma met de rode knop in Thonny.
 
-De computer van de les heeft een processor, een werkgeheugen, invoer en uitvoer, verbonden door een bus.
+## Opdracht 7: hoe een computer is gebouwd (extra)
 
-**a.** (onthouden) Welke twee delen heeft de processor? Wat doet elk deel?
+Een computer heeft een processor, een werkgeheugen, invoer en uitvoer. Een **bus** verbindt ze. De processor bestaat uit een **besturing** en een **rekeneenheid**.
 
-.................................................................................................
+**a.** Wat doet de besturing, en wat doet de rekeneenheid?
 
-**b.** (uitleggen) Waar staan het programma en de getallen waarmee het rekent? Waarom is het handig dat ze in hetzelfde geheugen staan?
+**b.** Waar staan het programma en de getallen waarmee het rekent? Waarom is dat handig?
 
-.................................................................................................
+**c.** Er is maar één bus voor opdrachten en getallen. Waarom moet de processor daardoor soms wachten?
 
-**c.** (uitleggen) Er is maar één bus voor opdrachten én getallen. Waarom kan de processor daardoor soms moeten wachten?
-
-.................................................................................................
-
-## Bijlage: geheugenbladen (voor het geheugen, niet laten zien)
+## Geheugenbladen (alleen voor het geheugen)
 
 **Geheugenblad 1**
 

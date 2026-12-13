@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /**
  * De drie soorten misleidend ontwerp, een rij per klik: een voorbeeldregel uit een
- * verzonnen app, de soort en het effect dat het gebruikt (doen, voelen of denken).
+ * app, de soort en het effect dat het gebruikt (doen, voelen of denken).
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 3` op de slide.
  */
 import { computed } from 'vue'

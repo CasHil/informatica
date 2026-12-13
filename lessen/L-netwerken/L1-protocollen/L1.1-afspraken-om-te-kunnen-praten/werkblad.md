@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen, adressen en berichten op dit blad zijn verzonnen.
+## Ontdekken: schrijf een briefje
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Begin pas als je docent het zegt.
 
-## Ontdekken: briefjes (voor de les, doe pas mee als de docent het zegt)
-
-**Ronde 1.** Schrijf de reservering zo kort mogelijk op, alleen met cijfers en de naam. Schuif het blad naar je buurman. Hij vult het formulier in.
+**Ronde 1.** Schrijf de reservering zo kort mogelijk op: alleen cijfers en de naam. Schuif het blad daarna naar je buur. Je buur vult het formulier in.
 
 Briefje: ........................................................................
 
@@ -16,36 +14,36 @@ Briefje: .......................................................................
 | --- | --- | --- | --- |
 | | | | |
 
-**Ronde 2.** De klas heeft een vorm afgesproken. Schrijf de afspraak hier op: ........................................................................
+**Ronde 2.** Schrijf de vorm op die de klas heeft afgesproken: ........................................................................
 
-Briefje (Yara, 5 juni, 12:15 uur, 2 personen): ........................................................................
+Schrijf het briefje volgens die vorm (Yara, 5 juni, 12:15 uur, 2 personen): ........................................................................
 
 | naam | datum | tijd | aantal personen |
 | --- | --- | --- | --- |
 | | | | |
 
-## Het protocol BESTEL (nodig bij alle opdrachten)
+## Het protocol BESTEL
 
-Een klant bestelt pannenkoeken bij een server. Elke pannenkoek kost 3 euro.
+Je hebt dit protocol bij alle opdrachten nodig. Een klant bestelt pannenkoeken bij een server. Elke pannenkoek kost 3 euro.
 
 **Formaat**
 
 - Elk bericht is één regel.
 - Een bericht begint met een opdracht in hoofdletters: `HOI`, `BESTEL` of `DAG`.
-- `HOI naam`, `BESTEL aantal soort` en `DAG`: de delen staan los van elkaar met een spatie.
+- De berichten zijn `HOI naam`, `BESTEL aantal soort` en `DAG`. Tussen de delen staat een spatie.
 - Het aantal is één cijfer van 1 tot en met 9.
-- De server antwoordt `OK` of `OK prijs` (3 euro keer het aantal), of `FOUT reden`. Op `DAG` antwoordt hij `DAG`.
+- De server antwoordt `OK`, `OK prijs` (3 euro keer het aantal) of `FOUT reden`. Op `DAG` antwoordt hij `DAG`.
 
 **Volgorde**
 
-- De klant begint. Na elk bericht van de klant komt één antwoord van de server.
-- Eerst `HOI`, en maar één keer.
-- Daarna `BESTEL`, zo vaak je wilt.
-- `DAG` sluit het gesprek af. Daarna mag er niets meer.
+- De klant begint. Op elk bericht van de klant volgt één antwoord van de server.
+- Eerst komt `HOI`, en maar één keer.
+- Daarna komt `BESTEL`, zo vaak als de klant wil.
+- `DAG` sluit het gesprek af. Daarna mag er niets meer komen.
 
-## Opdracht 1: een gesprek schrijven
+## Opdracht 1: Schrijf een gesprek
 
-**a. (voorbeeld)** Sam bestelt 2 jam.
+**a.** Lees het voorbeeld: Sam bestelt 2 jam.
 
 | nr | wie | bericht |
 | --- | --- | --- |
@@ -56,7 +54,7 @@ Een klant bestelt pannenkoeken bij een server. Elke pannenkoek kost 3 euro.
 | 5 | klant | `DAG` |
 | 6 | server | `DAG` |
 
-**b.** Yara bestelt 5 appel. Schrijf het hele gesprek.
+**b.** Yara bestelt 5 appel. Schrijf het hele gesprek op.
 
 | nr | wie | bericht |
 | --- | --- | --- |
@@ -67,13 +65,19 @@ Een klant bestelt pannenkoeken bij een server. Elke pannenkoek kost 3 euro.
 | 5 | klant | |
 | 6 | server | |
 
-**c.** Daan bestelt eerst 4 kaas en daarna nog 1 spek. Schrijf alle berichten op een eigen regel, ook de antwoorden van de server. Hoeveel berichten zijn dat? Wat betaalt Daan in totaal?
+**c.** Daan bestelt eerst 4 kaas en daarna nog 1 spek. Schrijf het hele gesprek op, met elk bericht op een eigen regel.
 
-Berichten: ........................  Totaal: ........ euro
+.................................................................................................
 
-## Opdracht 2: berichten controleren (havo)
+.................................................................................................
 
-Het gesprek is net begonnen en `HOI` is gelukt. Zet bij elk bericht geldig of fout. Bij fout: welke regel van het formaat is geschonden?
+**d.** Hoeveel berichten zijn het, de antwoorden van de server meegeteld? ........
+
+**e.** Hoeveel euro betaalt Daan in totaal? ........
+
+## Opdracht 2: Controleer berichten (havo)
+
+Het gesprek is net begonnen en `HOI` is gelukt. Schrijf bij elk bericht "geldig" of "fout". Schrijf bij een fout op welke regel van het formaat niet klopt.
 
 | bericht | geldig of fout | welke regel? |
 | --- | --- | --- |
@@ -84,9 +88,9 @@ Het gesprek is net begonnen en `HOI` is gelukt. Zet bij elk bericht geldig of fo
 | `Bestel 3 wafel` | | |
 | `BESTEL 3` | | |
 
-## Opdracht 3: de volgorde in een gesprek
+## Opdracht 3: Zoek fouten in de volgorde
 
-**a.** Gesprek A. Welk bericht van de klant komt op het verkeerde moment? Welke regel van de volgorde is geschonden?
+Gesprek A:
 
 | nr | wie | bericht |
 | --- | --- | --- |
@@ -97,9 +101,13 @@ Het gesprek is net begonnen en `HOI` is gelukt. Zet bij elk bericht geldig of fo
 | 5 | klant | `HOI Sam` |
 | 6 | server | `FOUT volgorde` |
 
-Bericht: ........  Regel: ..................................................
+**a.** Welk bericht van de klant komt in gesprek A op het verkeerde moment? Bericht nr. ........
 
-**b.** Gesprek B. Welke berichten van de klant komen op het verkeerde moment? Zeg bij elk waarom.
+**b.** Schrijf op welke regel van de volgorde niet klopt.
+
+.................................................................................................
+
+Gesprek B:
 
 | nr | wie | bericht |
 | --- | --- | --- |
@@ -112,22 +120,37 @@ Bericht: ........  Regel: ..................................................
 | 7 | klant | `BESTEL 1 kaas` |
 | 8 | server | `FOUT volgorde` |
 
-Berichten: ........  Waarom: ..................................................
+**c.** Welke twee berichten van de klant komen in gesprek B op het verkeerde moment? Bericht nr. ........ en ........
 
-**c.** Verander gesprek A zodat het klopt: schrijf berichten 5 en 6 opnieuw. De klant bestelt dan 1 kaas.
+**d.** Schrijf bij elk van die twee berichten op waarom het niet mag.
+
+.................................................................................................
+
+**e.** Herstel gesprek A: de klant bestelt in bericht 5 nu 1 kaas. Schrijf bericht 5 en 6 opnieuw op.
 
 Bericht 5 (klant): ........................  Bericht 6 (server): ........................
 
-## Opdracht 4: een eigen protocol ontwerpen (vwo in de les, havo huiswerk)
+## Opdracht 4: Ontwerp een protocol voor een deurbel
 
-Een slimme deurbel stuurt een melding naar je telefoon. Je telefoon kan de deur openen. Ontwerp een protocol voor dit gesprek.
+Een slimme deurbel stuurt een melding naar je telefoon. Met je telefoon kun je de deur openen.
 
-1. Welke berichten zijn er, en hoe ziet elk bericht eruit (formaat)? Bedenk er minstens drie.
-2. Wie begint, wie antwoordt waarop, en wanneer stopt het gesprek (volgorde)?
-3. Schrijf een voorbeeldgesprek dat klopt.
-4. Schrijf twee berichten die fout zijn: één met een fout in het formaat en één met een fout in de volgorde.
+**a.** Bedenk minstens drie berichten. Schrijf bij elk op hoe het eruitziet (het formaat).
 
-## Opdracht 5: een server in Python (huiswerk)
+.................................................................................................
+
+**b.** Schrijf op wie begint, wie waarop antwoordt en wanneer het gesprek stopt (de volgorde).
+
+.................................................................................................
+
+**c.** Schrijf een voorbeeldgesprek dat klopt.
+
+.................................................................................................
+
+**d.** Schrijf een bericht op met een fout in het formaat. ........................................
+
+**e.** Schrijf een bericht op met een fout in de volgorde. ........................................
+
+## Opdracht 5: Programmeer een server in Python
 
 De functie `antwoord` bekijkt één bericht en geeft het antwoord van de server. Ze kijkt alleen naar het formaat.
 
@@ -147,9 +170,9 @@ def antwoord(bericht):
     return "FOUT bericht"
 ```
 
-**a. (traceren)** Wat geeft de functie terug? Voorspel eerst, controleer daarna op de computer.
+**a.** Voorspel wat de functie teruggeeft.
 
-| aanroep | verwacht antwoord |
+| aanroep | jouw voorspelling |
 | --- | --- |
 | `antwoord("HOI Sam")` | |
 | `antwoord("BESTEL 4 kaas")` | |
@@ -157,13 +180,24 @@ def antwoord(bericht):
 | `antwoord("bestel 4 kaas")` | |
 | `antwoord("DAG nu")` | |
 
-**b. (schrijven)** Voeg de opdracht `KAART` toe. Zonder woorden erachter. De server antwoordt `OK appel jam kaas spek`. Test met `antwoord("KAART")` en `antwoord("KAART nu")`.
+**b.** Controleer je voorspellingen op de computer.
 
-**c. (vwo, schrijven)** De functie `antwoord` let niet op de volgorde. Schrijf `praat(gesprek, bericht)` die dat wel doet. De lijst `gesprek` bevat de opdrachten die al goed zijn gegaan. Je functie roept `antwoord` aan, geeft `FOUT volgorde` terug als de volgorde niet klopt, en voegt anders de opdracht aan `gesprek` toe. Test met een lege lijst en het gesprek uit opdracht 3b.
+**c.** Voeg de opdracht `KAART` toe, zonder woorden erachter. De server antwoordt dan `OK appel jam kaas spek`.
 
-## Opdracht 6: een echt protocol lezen (vwo, extra voor havo)
+**d.** Test je code met `antwoord("KAART")` en `antwoord("KAART nu")`.
 
-Een mailprogramma stuurt een bericht met het protocol SMTP. De tekst is ingekort en vertaald, de adressen zijn verzonnen.
+**e.** (vwo) De functie `antwoord` let niet op de volgorde. Schrijf een functie `praat(gesprek, bericht)` die dat wel doet:
+
+- `gesprek` is een lijst met de opdrachten die al goed zijn gegaan;
+- de functie roept eerst `antwoord` aan;
+- klopt de volgorde niet, dan geeft ze `FOUT volgorde` terug;
+- klopt alles, dan zet ze de opdracht in `gesprek` en geeft ze het antwoord terug.
+
+Test `praat` met een lege lijst en de berichten van de klant uit gesprek B (opdracht 3).
+
+## Opdracht 6: Lees een echt protocol (vwo)
+
+Een mailprogramma verstuurt een bericht met het protocol SMTP. De tekst is ingekort en vertaald. De adressen zijn voorbeelden.
 
 ```text
 server  220 mail.example.org klaar
@@ -182,10 +216,22 @@ klant   QUIT
 server  221 Tot ziens
 ```
 
-**a.** Wie begint dit gesprek? Hoe verschilt dat van BESTEL?
+**a.** Wie begint dit gesprek? ........................
 
-**b.** Wat is het formaat van de antwoorden van de server?
+**b.** Schrijf op hoe dat verschilt van BESTEL.
 
-**c.** De klant stuurt `RCPT TO` voordat hij `MAIL FROM` stuurde. Wat verwacht je dat de server doet? Is dat een fout in het formaat of in de volgorde?
+.................................................................................................
 
-**d.** Waarom kan een mailserver van het ene bedrijf met een mailserver van een ander bedrijf praten?
+**c.** Beschrijf het formaat van de antwoorden van de server.
+
+.................................................................................................
+
+**d.** Stel: de klant stuurt `RCPT TO` voordat hij `MAIL FROM` heeft gestuurd. Wat doet de server volgens jou?
+
+.................................................................................................
+
+**e.** Is dat een fout in het formaat of in de volgorde? ........................
+
+**f.** Leg uit waarom de mailserver van het ene bedrijf met de mailserver van een ander bedrijf kan praten.
+
+.................................................................................................

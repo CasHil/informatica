@@ -216,7 +216,7 @@ Klik 2: "Ik maak er twee groepen van: 483 en 917. Dat zijn twee brokken. Er pass
 Klik 3: "Ik moet ook weten bij welke winkel en voor welk bedrag. Dat zijn nog twee. Nu is het vol."
 Klik 4: "Er komt een melding binnen. Die neemt een vakje, dus de eerste groep valt eruit. Ik ben de code kwijt."
 Klik 5: "Zo kan het ook: de app vult de code zelf in. Niets onthouden, niets kwijt. Dit is regel 6 in de praktijk: laat herkennen, niet onthouden."
-Ik zeg erbij: 483 917 is een verzonnen code. Vóór klik 2 vraag ik: "Hoeveel vakjes houd ik over?" De klas let op welke vakjes vol raken; bij klik 4 verklaart een leerling (naamstokje) waarom de code eruit valt.
+Vóór klik 2 vraag ik: "Hoeveel vakjes houd ik over?" De klas let op welke vakjes vol raken; bij klik 4 verklaart een leerling (naamstokje) waarom de code eruit valt.
 -->
 
 ---
@@ -244,14 +244,14 @@ Heeft minder dan 80% het goed, dan doe ik nog één stroom op het bord, bijvoorb
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 1, 2, 3a
-- Vwo: opdracht 1, 2a, 5
-- De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 1, 2a en 3
+- Vwo: opdracht 1, 2a en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Opdracht 6. Wat niet af is, maak je thuis.
 
 </div>
 
@@ -259,9 +259,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Havo: opdracht 1 (3 minuten), 2 (4) en 3a (2). Vwo: opdracht 1 (2 minuten), 2a (3) en 5 (4).
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: 2b, de rest van 3 en 4. Opdracht 6 is extra.
+Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Havo: opdracht 1, 2a en 3. Vwo: opdracht 1, 2a en 5.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: 2b, opdracht 4 en wat niet af is. Opdracht 6 is extra.
 -->
 
 ---

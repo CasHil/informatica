@@ -1,6 +1,6 @@
 # Brief: new visualisations for concepts that have none
 
-Goal (Casper, 12 December 2026): the pages on `/vis/` together explain every concept in the Dutch informatica curriculum, each on its own, for a student who has had none of the other lessons. Teachers mix domains in any order. You get a list of missing concepts; build a page for each one.
+Goal (Casper, 12 December 2026): the pages on `/visualisaties/` together explain every concept in the Dutch informatica curriculum, each on its own, for a student who has had none of the other lessons. Teachers mix domains in any order. You get a list of missing concepts; build a page for each one.
 
 Read first: `AGENTS.md` (this project), `briefs/verkennen.md` (how a page's text is written: all its rules apply to your pages too), `briefs/natuurlijk-nederlands.md` and `briefs/taal.md` (Dutch for students), and the header of `scripts/vis-data.mjs` (the `verkennen.json` format).
 

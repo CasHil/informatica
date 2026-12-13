@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "ontwerpen-voor-een-persoon",
     "titel": "Ontwerpen voor een persoon",
-    "intro": "Er bestaat geen beste scherm voor iedereen. Welk scherm het best werkt, hangt af van wie de gebruiker is, wat hij wil en waar hij is. Leenhoek is een verzonnen bibliotheek-app met vier mogelijke startschermen, A tot en met D. Per stap komt er één persoon bij. Kies eerst zelf welk scherm bij die persoon past en klik dan op **Volgende**. Het scherm dat past wordt gemarkeerd.",
+    "intro": "Welk scherm het best werkt, hangt af van wie de gebruiker is, wat hij wil en waar hij is. De bibliotheek-app Leenhoek heeft vier mogelijke startschermen, A tot en met D, en per stap komt er een persoon bij. Kies eerst zelf welk scherm bij die persoon past en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Startscherm",
@@ -39,11 +39,11 @@
     "dia": 9,
     "slug": "de-persona",
     "titel": "De persona",
-    "intro": "Een persona is één verzonnen persoon voor wie je ontwerpt. Hij heeft een naam, een doel in de app en een frustratie. Zo denk je bij het ontwerpen aan één mens en niet aan een hele groep. Zaalklaar (verzonnen) is een app waarmee je laat weten of je komt trainen. Bedenk wat er bij elke regel zou moeten staan en klik dan op **Volgende**.",
+    "intro": "Een persona is één bedachte persoon voor wie je ontwerpt, met een naam, een doel in de app en een frustratie. Zaalklaar is een app waarmee je laat weten of je komt trainen. Bedenk wat er bij elke regel zou moeten staan en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Persona",
-        "uitleg": "Een verzonnen persoon voor wie je ontwerpt, met een naam, een doel en een frustratie. Zo ontwerp je voor één mens in plaats van voor een groep."
+        "uitleg": "Een bedachte persoon voor wie je ontwerpt, met een naam, een doel en een frustratie. Zo ontwerp je voor één mens in plaats van voor een groep."
       },
       {
         "term": "Frustratie",
@@ -70,18 +70,18 @@
         "antwoord": "Wat je kunt verbeteren: elke keer inloggen en zijn team zoeken tussen veertien teams."
       }
     ],
-    "kern": "Een persona is één verzonnen persoon met een naam, een doel in de app en een frustratie. Drie vragen: wie is het, wat wil hij, wat gaat er mis?"
+    "kern": "Een persona is één bedachte persoon met een naam, een doel in de app en een frustratie. Drie vragen: wie is het, wat wil hij, wat gaat er mis?"
   },
   {
     "component": "PersonaKaart",
     "dia": 12,
     "slug": "het-scenario",
     "titel": "Het scenario",
-    "intro": "Een scenario is het korte verhaal van één taak van een persona: wat wil hij en wat gebeurt er? Zo zie je in een situatie waar het misgaat. Een persona is één verzonnen persoon voor wie je ontwerpt. Hier is dat Lars van Zaalklaar (een verzonnen app waarmee je laat weten of je komt trainen). Hij staat klein bovenaan. Met **Volgende** komen de vijf zinnen van het scenario, met wat elke zin doet.",
+    "intro": "Een scenario is het korte verhaal van één taak van een persona: wat wil hij en wat gebeurt er? Bovenaan staat Lars, de persona van Zaalklaar, een app waarmee je laat weten of je komt trainen. Met **Volgende** komen de vijf zinnen van het scenario, met wat elke zin doet.",
     "begrippen": [
       {
         "term": "Persona",
-        "uitleg": "Een verzonnen persoon voor wie je ontwerpt, met een naam, een doel en een frustratie. Zo ontwerp je voor één mens in plaats van voor een groep."
+        "uitleg": "Een bedachte persoon voor wie je ontwerpt, met een naam, een doel en een frustratie. Zo ontwerp je voor één mens in plaats van voor een groep."
       }
     ],
     "onderschriften": [

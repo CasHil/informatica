@@ -12,13 +12,15 @@
 
 ## Opdracht 1
 
-(T2) Een goed voorbeeld: "Wie iets raars ziet (een mail, een bericht, een telefoontje), meldt het dezelfde dag bij Noor. Noor zegt dank en straft niet." Alle vier de vragen: concreet (wie Noor, wanneer dezelfde dag), makkelijk (één bericht), techniek (logbestand of het melden zelf laat zien wat er gebeurde), zonder straf.
+**a.** (T2) Een goed voorbeeld: "Wie iets raars ziet (een mail, een bericht, een telefoontje), meldt het dezelfde dag bij Noor. Noor zegt dank en straft niet." Alle vier de vragen: concreet (wie Noor, wanneer dezelfde dag), makkelijk (één bericht), techniek (logbestand of het melden zelf laat zien wat er gebeurde), zonder straf.
 
-Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon, of "wie het vergeet krijgt straf" (tegenovergestelde van meldcultuur).
+Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon, of "wie het vergeet krijgt straf" (het tegenovergestelde van een meldcultuur).
+
+**b.** (T2) Hangt af van de afspraak. Meestal ontbreekt vraag 1 (geen persoon of geen tijd) of vraag 4 (er staat een straf in).
 
 ## Opdracht 2
 
-(T2) Er is niet één goed antwoord. Een afspraak telt als hij wie, wat en wanneer bevat en een passende techniek noemt. Voorbeelden, bij de zes afspraken:
+**a.** (T2) Er is niet één goed antwoord. Een afspraak telt als hij wie, wat en wanneer bevat en een passende techniek noemt. Voorbeelden, bij de zes afspraken:
 
 | Afspraak | Techniek | Voorbeeldantwoord |
 | --- | --- | --- |
@@ -29,11 +31,9 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon, of "
 | Meldcultuur | Logbestand | Wie iets raars ziet, meldt het dezelfde dag bij Noor, zonder straf |
 | Incidentplan | Back-up | Er hangt een A4 met wie wat doet bij een inbraak. Daan maakt elke maand een back-up |
 
-Controle: de afspraak "iedereen is voorzichtig" is geen afspraak (niet concreet). Een afspraak die nieuwe leden veel tijd kost, lokt een omweg uit.
+**b.** (T2) Elke voorbeeldafspraak hierboven haalt alle vier de vragen, als er een melding zonder straf bij staat. "Iedereen is voorzichtig" haalt vraag 1 niet. Een afspraak die nieuwe leden veel tijd kost, haalt vraag 2 niet.
 
-## Opdracht 2b (vwo)
-
-(I) Voorbeelden:
+**c.** en **d.** (I) (vwo) Voorbeelden:
 
 - Wachtwoordmanager: omweg is het wachtwoord in de groepsapp zetten of op een geeltje schrijven. Verbetering: de club betaalt de manager, en de nieuwe leden krijgen op hun eerste avond hulp bij het instellen.
 - Updatebeleid: omweg is updates op "later" laten staan. Verbetering: automatische updates aanzetten, dus er is niets te onthouden. Daan controleert alleen elke eerste maandag.
@@ -44,7 +44,9 @@ De verbetering werkt als de veilige weg minder stappen heeft dan de omweg.
 
 ## Opdracht 3
 
-(T1) | Afspraak | Techniek | Wat gaat mis zonder de afspraak? |
+(T1)
+
+| Afspraak | Techniek | Wat gaat mis zonder de afspraak? |
 | --- | --- | --- |
 | Updatebeleid | Updates dichten bekende kwetsbaarheden | Updates blijven op "later" staan en de bekende gaten blijven open |
 | Vierogenprincipe | Goedkeuringsstap: twee personen nodig | Eén vergissing of één nepbericht van "de voorzitter" is genoeg |
@@ -52,11 +54,15 @@ De verbetering werkt als de veilige weg minder stappen heeft dan de omweg.
 
 ## Opdracht 4
 
-- a. (T2) Niet concreet (vraag 1). Beter: "Het clubwachtwoord staat in de manager. Noor controleert elke maand wie er toegang heeft." (wie, wat, wanneer)
-- b. (T2) Straft de melding (vraag 4). Beter: "Wie een fout maakt, meldt het bij Noor. Noor bedankt hem en de club past samen de afspraak aan als dat nodig is."
-- c. (I) Te zwaar (vraag 2): de omweg wordt Wachtwoord1, Wachtwoord2, enzovoort, of een geeltje. Beter: een lang wachtwoord in de manager, zonder wekelijks wisselen, plus tweestapsverificatie.
+**a.**
 
-Vwo: als de tweede persoon er niet is, bedenken mensen een noodoplossing, zoals de code doorgeven. Dan verdwijnt de tweede controle. Voorkom het met een aangewezen vervanger, bijvoorbeeld "als Daan er niet is, keurt Sam goed". De vervanger staat vooraf in de afspraak.
+1. (T2) Niet concreet (vraag 1). Beter: "Het clubwachtwoord staat in de manager. Noor controleert elke maand wie er toegang heeft." (wie, wat, wanneer)
+2. (T2) Straft de melding (vraag 4). Beter: "Wie een fout maakt, meldt het bij Noor. Noor bedankt hem en de club past samen de afspraak aan als dat nodig is."
+3. (I) Te zwaar (vraag 2): de omweg wordt Wachtwoord1, Wachtwoord2, enzovoort, of een geeltje. Beter: een lang wachtwoord in de manager, zonder wekelijks wisselen, plus tweestapsverificatie.
+
+**b.** (I) (vwo) Mensen bedenken een noodoplossing, zoals de code van de tweede persoon doorgeven. Dan verdwijnt de tweede controle: één persoon kan weer alles.
+
+**c.** (I) (vwo) Wijs vooraf een vervanger aan, bijvoorbeeld: "Als Daan er niet is, keurt Sam goed." De vervanger staat in de afspraak.
 
 ## Opdracht 5
 

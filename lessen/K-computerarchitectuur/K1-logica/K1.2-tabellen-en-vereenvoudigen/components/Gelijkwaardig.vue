@@ -74,8 +74,8 @@ const tekst = computed(() => {
   }
   if (vb.value.formules.length === 2) {
     return gelijk.value
-      ? 'Op elke rij zijn de twee uitkomsten gelijk. De formules zien er verschillend uit, maar doen hetzelfde: ze zijn gelijkwaardig. Dit is de wet van De Morgan.'
-      : 'Er is een rij waar de uitkomsten verschillen, dus deze formules zijn niet gelijkwaardig.'
+      ? 'Op elke rij zijn de twee uitkomsten gelijk. De formules zien er verschillend uit, maar doen hetzelfde: ze zijn gelijk. Dit is de wet van De Morgan.'
+      : 'Er is een rij waar de uitkomsten verschillen, dus deze formules zijn niet gelijk.'
   }
   if (allesEen.value) return 'Op elke rij is de uitkomst 1, wat A ook is. Zo\'n formule heet een tautologie: hij is altijd waar.'
   if (allesNul.value) return 'Op elke rij is de uitkomst 0, wat A ook is. Zo\'n formule heet een contradictie: hij is nooit waar.'
@@ -111,13 +111,13 @@ const tekst = computed(() => {
 <style scoped>
 .gw { width: 880px; max-width: 100%; }
 .gw-keuze { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
-.gw-keuze button { font: inherit; font-size: 16px; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--c-forest, #1e3a2b); background: transparent; color: var(--c-forest, #1e3a2b); cursor: pointer; }
-.gw-keuze button.is-aan { background: var(--c-forest, #1e3a2b); color: #f5efe0; }
+.gw-keuze button { font: inherit; font-size: 16px; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--c-forest, #1f1d52); background: transparent; color: var(--c-forest, #1f1d52); cursor: pointer; }
+.gw-keuze button.is-aan { background: var(--c-forest, #1f1d52); color: #fbf7ec; }
 .gw-tabel { border-collapse: separate; border-spacing: 4px; font-size: 22px; }
-.gw-tabel th { font-size: 18px; padding: 4px 12px; text-align: center; color: var(--c-forest, #1e3a2b); }
-.gw-tabel td { height: 44px; min-width: 56px; text-align: center; border-radius: 8px; font: 800 24px/1 ui-monospace, Menlo, monospace; background: rgb(184 207 176 / 0.35); padding: 0 12px; }
-.gw-tabel td.gw-u { min-width: 190px; background: transparent; border: 2px dashed rgb(27 31 28 / 0.2); transition: background 300ms ease; }
-.gw-tabel td.gw-u.is-een { background: var(--c-sage, #b8cfb0); border-style: solid; border-color: transparent; }
+.gw-tabel th { font-size: 18px; padding: 4px 12px; text-align: center; color: var(--c-forest, #1f1d52); }
+.gw-tabel td { height: 44px; min-width: 56px; text-align: center; border-radius: 8px; font: 800 24px/1 ui-monospace, Menlo, monospace; background: rgb(214 211 232 / 0.35); padding: 0 12px; }
+.gw-tabel td.gw-u { min-width: 190px; background: transparent; border: 2px dashed rgb(31 29 82 / 0.2); transition: background 300ms ease; }
+.gw-tabel td.gw-u.is-een { background: var(--c-sage, #d6d3e8); border-style: solid; border-color: transparent; }
 .gw-tabel td.gw-gelijk { background: transparent; color: #2e7d32; }
 .gw-tabel td.gw-gelijk.is-nee { color: #d62828; }
 .gw-tabel tr.is-nu td { box-shadow: 0 0 0 3px #d62828; }

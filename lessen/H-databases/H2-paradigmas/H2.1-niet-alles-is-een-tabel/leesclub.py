@@ -1,7 +1,6 @@
 """De leesclub: dezelfde gegevens als document en als graaf.
 
 Zet dit bestand en boeken.json in dezelfde map en start het.
-Alle namen en titels zijn verzonnen.
 """
 import json
 

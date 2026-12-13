@@ -285,13 +285,13 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik:
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a en 3b
-- Vwo: opdracht 2d, 3a, 3b en 4
+- Vwo: opdracht 2d, 2e, 3a, 3b en 4
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alleen. Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Maak opdracht 6.
 
 </div>
 
@@ -299,7 +299,7 @@ Alleen. Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 1b.
 Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 5.
 Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"

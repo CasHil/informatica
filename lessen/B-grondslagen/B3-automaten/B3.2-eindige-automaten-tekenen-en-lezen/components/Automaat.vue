@@ -295,7 +295,7 @@ function opnieuw() { eigen.value = [] }
   border-radius: var(--r-sm);
   transition: background 0.3s ease, opacity 0.3s ease;
 }
-.aut-cel.is-gelezen { background: transparent; color: #625F55; text-decoration: line-through; box-shadow: inset 0 0 0 2px #625F55; }
+.aut-cel.is-gelezen { background: transparent; color: #5F5D84; text-decoration: line-through; box-shadow: inset 0 0 0 2px #5F5D84; }
 .aut-cel.is-volgende, .aut-cel.is-laatste { box-shadow: inset 0 0 0 4px var(--c-sunflower); }
 .aut-leeg { font-size: var(--t-caption); color: var(--c-moss); }
 .aut-melding { margin-left: 14px; font-size: 22px; font-weight: 800; color: var(--c-forest); }

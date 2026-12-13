@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 900 290" width="720" height="232" font-family="Helvetica, Arial, sans-serif">
-<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E3A2B"/></marker></defs>
-<rect x="-20" y="0" width="900" height="290" fill="#F5EFE0"/>
-<path d="M 48 150 L 106 150" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<path d="M 188.00126996161958 162.48613155881787 Q 290.0 196.0 388.19860304221845 163.73474471469964" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="289.0499682509595" y="201.5552190683794" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">kort</text>
-<path d="M 470.0 150.0 Q 570.0 150.0 666.0 150.0" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="569.0" y="128.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">kort</text>
-<path d="M 391.9987300383804 137.51386844118213 Q 290.0 104.0 191.80139695778155 136.26525528530036" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="290.9500317490405" y="98.44478093162061" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">lang</text>
-<path d="M 674.7408011988487 131.11114349938325 Q 430.0 0.0 188.7851186812664 129.22225784932158" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="430.88147997002875" y="43.0833503371762" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">kort, lang</text>
-<path d="M 173.2414064214922 182.55513826650136 C 188.94183423086506 242.1060994002885, 111.05816576913497 242.1060994002885, 124.43445293635858 185.81065209315148" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="150.0" y="246.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">lang</text>
-<circle cx="150" cy="150" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="150" y="150" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">uit</text>
-<circle cx="430" cy="150" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="430" y="150" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">zacht</text>
-<circle cx="710" cy="150" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="710" y="150" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">fel</text>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F1D52"/></marker></defs>
+<rect x="-20" y="0" width="900" height="290" fill="#FBF7EC"/>
+<path d="M 48 150 L 106 150" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<path d="M 188.00126996161958 162.48613155881787 Q 290.0 196.0 388.19860304221845 163.73474471469964" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="289.0499682509595" y="201.5552190683794" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">kort</text>
+<path d="M 470.0 150.0 Q 570.0 150.0 666.0 150.0" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="569.0" y="128.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">kort</text>
+<path d="M 391.9987300383804 137.51386844118213 Q 290.0 104.0 191.80139695778155 136.26525528530036" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="290.9500317490405" y="98.44478093162061" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">lang</text>
+<path d="M 674.7408011988487 131.11114349938325 Q 430.0 0.0 188.7851186812664 129.22225784932158" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="430.88147997002875" y="43.0833503371762" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">kort, lang</text>
+<path d="M 173.2414064214922 182.55513826650136 C 188.94183423086506 242.1060994002885, 111.05816576913497 242.1060994002885, 124.43445293635858 185.81065209315148" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="150.0" y="246.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">lang</text>
+<circle cx="150" cy="150" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="150" y="150" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">uit</text>
+<circle cx="430" cy="150" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="430" y="150" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">zacht</text>
+<circle cx="710" cy="150" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="710" y="150" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">fel</text>
 </svg>

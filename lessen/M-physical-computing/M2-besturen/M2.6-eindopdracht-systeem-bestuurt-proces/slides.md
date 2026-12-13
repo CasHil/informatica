@@ -110,7 +110,7 @@ Mijlpaal 5: de toets is gedaan en verbeterd, de eindbalans is ingevuld. Ik teken
 
 <!--
 DE BEOORDELING (0:11 tot 0:12). Het product telt voor beiden gelijk. Dit staat sinds M2.4 op het werkblad; de niveaus (0 tot 3) staan op het werkblad van vandaag. Niveau 2 is wat ik van iedereen verwacht.
-Vandaag wordt vooral het onderdeel "Testen en de storing" zichtbaar: de eindbalans. Een eerlijke balans met een bekend gebrek telt meer dan een balans waarin alles groen is zonder bewijs.
+Vandaag wordt vooral het onderdeel "Testen en de storing" zichtbaar: de eindbalans. Een eerlijke balans met een bekend gebrek telt meer dan een balans waarin alles goed is zonder bewijs.
 -->
 
 ---
@@ -195,14 +195,14 @@ Wie B kiest, laat het weg: dan is de balans niet eerlijk. Wie C kiest, is vaag: 
 
 - Wat: stap 1 tot en met 4
 - Hoe: tweetal, eerste twee minuten zonder hulp
-- Vast? Hulpkaart, buurtweetal, dan ik
+- Vast? Eerst het buurtweetal, dan ik
 - Klaar? Logboek, daarna tweede proef
 
 <Timer :minuten="17" />
 
 <!--
 PRACTICUM (0:19 tot 0:36). Begin pas als controle 1 tot en met 3 goed gingen.
-Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buurtweetal, ik), het werk (ik teken mijlpaal 5 af, de rest is huiswerk) en klaar (het logboek, daarna een tweede proef).
+Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het buurtweetal, dan ik), het werk (ik teken mijlpaal 5 af, de rest is huiswerk) en klaar (het logboek, daarna een tweede proef).
 Ik vraag naar de aanpak: "Hoe weet je dat deze verandering de fout verhielp?" en "Hoe controleer je dat dit getal klopt?".
 Ik loop langs. Eerst de tweetallen die mijlpaal 4 nog moeten afronden: regelvraag aan elke leerling. Dan mijlpaal 5 per tweetal: de toets is gedaan, één fout is verbeterd, de eindbalans is ingevuld.
 Tijdcontrole: om 0:25 heeft elk tweetal de toets gedraaid; om 0:31 is de eindbalans bezig; om 0:34 zeg ik: "Bedenk je proef en zeg de voorspelling hardop aan je partner."

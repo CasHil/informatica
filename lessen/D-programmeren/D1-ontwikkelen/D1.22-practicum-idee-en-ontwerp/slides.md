@@ -154,16 +154,16 @@ Minder dan 80% goed: terug naar slide 3, bij elke wens de vraag "Wat kun je met 
 
 # Kies je idee en schrijf de eisen
 
-- Stap 1 en 2: ik teken af
-- Tweetal; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Werkblad stap 1 en 2, in je tweetal
+- Eerste twee minuten: geen hulp
+- Vast? Eerst een ander tweetal, dan ik
 - Klaar? Schrijf bij elke eis een test
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:18 tot 0:30). Werkblad stap 1 en 2. Nog niemand typt.
-Ik zeg de zes punten: wat (stap 1 en 2: idee, drie kern-eisen, minstens twee uitbreidingen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken af) en klaar (bij elke eis een test).
+Ik zeg de zes punten: wat (stap 1 en 2: idee, drie kern-eisen, minstens twee uitbreidingen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken af) en klaar (bij elke eis een test).
 Ik loop langs elk tweetal, een halve minuut per tafel. Mijn vraag: "Kunnen jullie deze kern in één les bouwen?" Bij twijfel schuif ik een eis door naar de uitbreidingen. Paraaf bij "idee en kern".
 Om 0:22 heeft elk tweetal een idee. Wie twijfelt, krijgt van mij het idee dat het dichtst bij hun gesprek ligt.
 Eigen idee: alleen tekst (input en print), een kern van drie eisen, gegevens in een lijst of dictionary. Anders kiezen uit het menu.
@@ -189,16 +189,16 @@ Minder dan 80% goed: de kaarten van D1.17 op het bord. Eén kaart, een stapel ka
 
 # Maak je ontwerp af
 
-- Stap 3 tot 6: ik teken af
-- Eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Schrijf een uitbreiding-eis
+- Werkblad stap 3 tot en met 6
+- Eerste twee minuten: geen hulp
+- Vast? Eerst een ander tweetal, dan ik
+- Klaar? Hand omhoog: ik teken af
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 3 tot en met 6: gegevens met één voorbeeld, deeltaken in een boom, een functiekaart per functie, planning en afspraken. Wie klaar is, houdt zijn hand omhoog: mijlpaal 1.
-Ik zeg de zes punten opnieuw: wat, hoe (typer en meelezer wisselen per stap, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (een eis voor een uitbreiding schrijven).
+Ik zeg de zes punten opnieuw: wat, hoe (typer en meelezer wisselen per stap, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (hand omhoog; wie wacht, schrijft al een eis en een test voor een uitbreiding).
 Ik kijk naar drie dingen: is elke kern-eis te testen, staat er één voorbeeld van de gegevens, heeft elke functie een kaart met erin en eruit.
 Veel gezien: bij "eruit" staat overal print. "Wat kan het hoofdprogramma met die uitkomst doen?"
 Eén leerling schrijft alles: ik geef de ander de pen voor de volgende stap.

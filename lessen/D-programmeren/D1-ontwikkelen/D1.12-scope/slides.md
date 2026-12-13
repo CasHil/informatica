@@ -72,7 +72,7 @@ Buiten: 15
 </div>
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). Eerst het werkblad: opdracht Ontdekken, in tweetallen, drie minuten. De leerlingen voorspellen de uitvoer van drie programma's. Dit is het eerste. Ik zeg niets over lokaal of globaal.
+ONTDEKKEN (0:03 tot 0:08). Eerst het werkblad: opdracht 1a tot en met 1c, in tweetallen, drie minuten. De leerlingen voorspellen de uitvoer van drie programma's. Dit is het eerste. Ik zeg niets over lokaal of globaal.
 Daarna hier: "Wie had Buiten: 16?" Handen. Dan klikken.
 De verrassing: de functie zet leeftijd op 16, en toch is hij buiten nog 15. "Hoe kan dat?" Ik verzamel ideeën en reageer nog niet.
 -->
@@ -375,7 +375,7 @@ Ook het kijken naar buiten van de vorige slide vermijd ik. Aan tel_op(10) zie je
 - Eigen vakjes verdwijnen na de aanroep
 
 <!--
-UITLEG, samenvatting (0:29 tot 0:30). De drie stappen in drie regels. Dit staat ook op het werkblad, in het blok "Dit heb je nodig".
+UITLEG, samenvatting (0:29 tot 0:30). De drie stappen in drie regels. Dit staat ook op het werkblad, in het kader bij opdracht 2.
 Dit is de reden dat functies zo bruikbaar zijn: je hoeft alleen te weten wat erin gaat en wat eruit komt. Welke vakjes de functie onderweg gebruikt, gaat de rest van het programma niet aan.
 -->
 
@@ -385,42 +385,42 @@ clicks: 1
 
 # Samen: teken de vakjes op het werkblad
 
-Opdracht 1. Vul per moment in wat er in elk vakje zit.
+Opdracht 2. Vul per moment in wat er in elk vakje zit.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
 
-Opdracht 1c: schrijf de uitvoer op je wisbordje.
+Opdracht 2c: schrijf de uitvoer op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Op papier.
-1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): twee kaders tekenen, uitvoer 20 15.
-1b in tweetallen (wij doen): de wissel uit D1.2 in een functie. Uitvoer 1 2: er is in het hoofdprogramma niets gewisseld.
-1c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 1c. Goed: 4 8.
+2a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): twee kaders tekenen, uitvoer 20 15.
+2b in tweetallen (wij doen): de wissel uit D1.2 in een functie. Uitvoer 1 2: er is in het hoofdprogramma niets gewisseld.
+2c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 2c. Goed: 4 8.
 Wie 8 16 schrijft, denkt dat de functie het vakje getal van het hoofdprogramma verandert. Wie 8 8 schrijft, denkt dat alleen de eerste aanroep dat doet. Wie 4 16 schrijft, denkt dat de uitkomst van regel 6 ergens bewaard blijft.
-Heeft minder dan 80% het goed, dan doen we 1c samen op het bord met kaders. Pas daarna gaat de klas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met kaders. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2, 3. Vwo: bord, 3, 5
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 7. Ik kijk mee
+- Havo: 3 en 4. Vwo: eerst bij het bord, dan 4 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 7
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route; opdracht 2, 3 en 5), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Havo begint meteen. De vwo-leerlingen komen drie minuten bij het bord voor de volgende slide en beginnen daarna aan opdracht 3 en 5.
-Opdracht 2 en 5 zijn op papier, opdracht 3 is op de computer. Ik loop na de vwo-instructie eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Dit gaat vaak mis bij opdracht 3: wel return toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de NameError.
-Huiswerk: opdracht 4 en 6, voor havo zonder 4d (ongeveer 25 minuten), voor vwo met 4d (ongeveer 30 minuten).
+Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 6), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Havo begint meteen. De vwo-leerlingen komen drie minuten bij het bord voor de volgende slide en beginnen daarna aan opdracht 4 en 6.
+Opdracht 3 en 6 zijn op papier, opdracht 4 is op de computer. Ik loop na de vwo-instructie eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Dit gaat vaak mis bij opdracht 4: wel return toevoegen, maar de waarde bij de aanroep niet opvangen. Dan blijft de NameError.
+Huiswerk: opdracht 5 en 7, voor havo zonder 5e tot en met 5g (ongeveer 25 minuten), voor vwo helemaal (ongeveer 30 minuten).
 -->
 
 ---
@@ -463,7 +463,7 @@ Eén nieuw idee: als een functie een andere functie aanroept, komt er een kader 
 Klik 6 is de klik waar het om gaat: twee bladwijzers, twee kaders. Klik 7 en 8: twee vakjes x met een verschillende waarde.
 Voor klik 10: "Naar welke bladwijzer ga ik terug?" De laatste.
 De klas let op de twee vakjes x; een leerling verklaart welke de bovenste functie gebruikt.
-Vooruitblik: een functie mag ook zichzelf aanroepen. Dan krijg je een stapel kaders van dezelfde functie. Dat heet recursie, en dat is les D1.28. Opdracht 5d laat er alvast een zien.
+Vooruitblik: een functie mag ook zichzelf aanroepen. Dan krijg je een stapel kaders van dezelfde functie. Dat heet recursie, en dat is les D1.28. Opdracht 6f en 6g laten er alvast een zien.
 -->
 
 ---

@@ -116,18 +116,18 @@ const celK = (i: number) => 8 - i
 .bo { width: 880px; max-width: 100%; }
 .bo-raster { display: flex; flex-direction: column; gap: 4px; }
 .bo-rij { display: grid; grid-template-columns: 110px repeat(9, 1fr); gap: 4px; align-items: center; }
-.bo-label { font-weight: 800; font-size: 20px; color: var(--c-ink, #1b1f1c); text-align: right; padding-right: 8px; }
-.bo-cel { height: 46px; display: grid; place-items: center; font: 800 26px/1 ui-monospace, Menlo, monospace; border-radius: 8px; background: rgb(184 207 176 / 0.35); color: var(--c-forest, #1e3a2b); transition: background 300ms ease, box-shadow 300ms ease; }
+.bo-label { font-weight: 800; font-size: 20px; color: var(--c-ink, #1f1d52); text-align: right; padding-right: 8px; }
+.bo-cel { height: 46px; display: grid; place-items: center; font: 800 26px/1 ui-monospace, Menlo, monospace; border-radius: 8px; background: rgb(214 211 232 / 0.35); color: var(--c-forest, #1f1d52); transition: background 300ms ease, box-shadow 300ms ease; }
 .bo-over .bo-cel { height: 30px; font-size: 20px; background: transparent; color: #d62828; }
-.bo-uit .bo-cel { background: var(--c-sage, #b8cfb0); }
-.bo-onder .bo-cel { border-bottom: 3px solid var(--c-forest, #1e3a2b); border-radius: 8px 8px 0 0; }
+.bo-uit .bo-cel { background: var(--c-sage, #d6d3e8); }
+.bo-onder .bo-cel { border-bottom: 3px solid var(--c-forest, #1f1d52); border-radius: 8px 8px 0 0; }
 .bo-cel.is-nu { box-shadow: 0 0 0 3px #d62828; }
-.bo-cel.is-extra { background: transparent; border: 2px dashed rgb(27 31 28 / 0.2); }
+.bo-cel.is-extra { background: transparent; border: 2px dashed rgb(31 29 82 / 0.2); }
 .bo-cel.is-weg { background: #fbd3d3; color: #d62828; text-decoration: line-through; border-color: #d62828; }
 .bo-noot { grid-template-columns: 110px 1fr 8fr; }
 .bo-wegtekst { font-size: 13px; color: transparent; text-align: center; line-height: 1.1; }
 .bo-wegtekst.is-aan { color: #d62828; font-weight: 700; }
-.bo-bytetekst { font-size: 13px; color: #625F55; text-align: center; border-top: 2px solid #625F55; padding-top: 3px; }
+.bo-bytetekst { font-size: 13px; color: #5F5D84; text-align: center; border-top: 2px solid #5F5D84; padding-top: 3px; }
 .bo-tekst { margin: 10px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
 @media (max-width: 640px) { .bo-rij { grid-template-columns: 62px repeat(9, 1fr); } .bo-noot { grid-template-columns: 62px 1fr 8fr; } .bo-label { font-size: 15px; } .bo-cel { font-size: 18px; height: 38px; } .bo-tekst { font-size: 17px; } }
 @container dia (max-width: 700px) {

@@ -2,9 +2,7 @@
 
 Naam: ______________________  Klas: __________
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Reken met de afstandstabel hieronder. Kleine afrondverschillen (0,1 of 0,2) in je lengte zijn niet erg.
+Bij opdracht 1, 3 en 5 gebruik je de kaart en de afstandstabel. Een rekenmachine mag.
 
 ![De kaart met negen steden](kaart.svg)
 
@@ -22,19 +20,21 @@ Reken met de afstandstabel hieronder. Kleine afrondverschillen (0,1 of 0,2) in j
 | **H** | 3,6 | 4,5 | 4,5 | 1,0 | 7,3 | 3,6 | 7,1 |  | 3,2 |
 | **I** | 6,4 | 5,1 | 7,1 | 4,1 | 8,1 | 3,0 | 8,2 | 3,2 |  |
 
-## Opdracht 1: zoek een korte ronde (in de les, voor de uitleg)
+De lengte van een ronde is de som van de afstanden, met de terugweg naar de eerste stad erbij. Een verschil van 0,1 of 0,2 door afronden is niet erg.
 
-Begin en eindig in A, bezoek elke stad één keer. Je hebt twee minuten.
+## Opdracht 1: zoek een korte ronde
 
-**1a.** Schrijf je route als letters: A, ......................................, A
+Begin en eindig in A. Bezoek elke stad één keer. Je hebt twee minuten.
 
-**1b.** Tel de afstanden uit de tabel op. Lengte: ................
+**a.** Schrijf je route op: A, ......................................, A
 
-## Opdracht 2: de rugzak met een gulzige regel (in de les)
+**b.** Hoe lang is je ronde? ................
 
-Rugzak van 10 kilo uit G1.4.
+## Opdracht 2: de rugzak op punten per kilo
 
-| voorwerp | kg | punten | punten per kilo |
+De rugzak uit G1.4 mag hoogstens 10 kilo wegen.
+
+| voorwerp | kilo | punten | punten per kilo |
 | --- | --- | --- | --- |
 | tent | 4 | 9 | |
 | slaapzak | 3 | 7 | |
@@ -45,65 +45,79 @@ Rugzak van 10 kilo uit G1.4.
 | camera | 1 | 5 | |
 | boek | 2 | 3 | |
 
-**2a.** Vul de laatste kolom in (punten gedeeld door kilo, op twee decimalen).
+**a.** Vul de laatste kolom in: punten gedeeld door kilo, op twee decimalen.
 
-**2b.** Neem steeds het voorwerp met de meeste punten per kilo, zolang het nog past. Schrijf op wat je meeneemt, het gewicht en de punten.
+**b.** Neem steeds het voorwerp met de meeste punten per kilo, zolang het nog past. Welke voorwerpen neem je mee?
 
-**2c.** De beste rugzak heeft 30 punten. Hoeveel procent van het beste heb jij?
+**c.** Hoeveel kilo en hoeveel punten heeft je rugzak?
 
-## Opdracht 3: de gulzige route, vanaf een andere stad
+> **Zo reken je uit hoe goed een uitkomst is.** Bij de rugzak zijn meer punten beter: uitkomst ÷ beste = hoeveel procent **van** het beste. Bij een ronde is korter beter: (uitkomst − beste) ÷ beste = hoeveel procent **langer** dan het beste.
 
-**3a.** Voer de gulzige regel uit vanaf stad E: ga steeds naar de dichtstbijzijnde stad die je nog niet had. Schrijf de route op.
+**d.** De beste rugzak heeft 30 punten. Hoeveel procent van het beste heb jij?
 
-**3b.** Hoe lang is de ronde (met de terugweg naar E)?
+## Opdracht 3: de gulzige regel vanaf E
 
-**3c.** De beste ronde is 21,8. Hoeveel procent langer is jouw ronde?
+**a.** Begin in E en ga steeds naar de dichtstbijzijnde stad waar je nog niet was. Schrijf de route op.
 
-**3d.** Een klasgenoot begint in H en krijgt de route H, D, A, C, B, F, I, E, G, terug naar H. Hoe lang is die ronde, en hoeveel procent langer dan de beste?
+**b.** Hoe lang is de ronde, met de terugweg naar E?
 
-## Opdracht 4: hoe goed is goed genoeg?
+**c.** De beste ronde is 21,8. Hoeveel procent langer is jouw ronde?
 
-| Probleem | Regel | Uitkomst | Beste | Hoeveel procent van, of langer dan, het beste? |
+Een klasgenoot begint in H en komt uit op de route H, D, A, C, B, F, I, E, G, en terug naar H.
+
+**d.** Hoe lang is die ronde?
+
+**e.** Hoeveel procent langer is die ronde dan de beste?
+
+## Opdracht 4: van het beste of langer dan het beste?
+
+**a.** Vul de laatste kolom in.
+
+| Probleem | Regel | Uitkomst | Beste | Procent van het beste of procent langer? |
 | --- | --- | --- | --- | --- |
-| rugzak | meeste punten eerst | 24 punten | 30 punten | a |
-| rugzak | meeste punten per kilo | 28 punten | 30 punten | b |
-| negen steden | gulzig vanaf A | 28,3 | 21,8 | c |
-| negen steden | gulzig vanaf H | 30,5 | 21,8 | d |
+| rugzak | meeste punten eerst | 24 punten | 30 punten | |
+| negen steden | gulzig vanaf A | 28,3 | 21,8 | |
 
-**4a.** Vul a tot en met d in. Zeg erbij of het "van het beste" of "langer dan het beste" is.
-
-**4b.** Bij 20 steden kan niemand alle rondes proberen. Hoe kun je dan toch zeggen of je route goed is?
+**b.** Bij 20 steden kan niemand alle rondes proberen. Je weet de beste dus niet. Hoe kun je dan toch iets zeggen over hoe goed je route is?
 
 ## Opdracht 5: kruisingen weghalen
 
-Teken de route van opdracht 3d (H, D, A, C, B, F, I, E, G) op de kaart.
+Teken de route van je klasgenoot uit opdracht 3 (H, D, A, C, B, F, I, E, G) op de kaart.
 
-**5a.** De kanten C–B en G–H kruisen. Haal ze weg en maak er twee nieuwe van door het stuk ertussen om te keren. Welke route krijg je? Hoe lang is hij?
+**a.** De kanten C–B en G–H kruisen. Haal ze weg en keer het stuk ertussen om. Schrijf de nieuwe route op.
 
-**5b.** In die nieuwe route kruisen E–I en F–B. Ruil ze. Welke route krijg je, hoe lang is hij, en zie je nog een kruising?
+**b.** Hoe lang is de nieuwe route?
 
-**5c.** Is dit de beste route? Hoeveel procent langer is hij dan 21,8? Wat zegt dit over "geen kruisingen meer"?
+**c.** In de nieuwe route kruisen E–I en F–B. Haal ook die kruising weg. Schrijf de route en de lengte op.
 
-## Opdracht 6 (vwo): wanneer gaat gulzig mis?
+**d.** Kruisen er nu nog kanten?
 
-**6a.** Een rugzak van 10 kilo. Voorwerp X: 6 kg, 10 punten. Voorwerp Y: 5 kg, 8 punten. Voorwerp Z: 5 kg, 8 punten. Wat levert "meeste punten per kilo" op? Wat is de beste rugzak? Hoeveel procent van het beste is dat?
+**e.** Hoeveel procent langer dan de beste (21,8) is deze route?
 
-**6b.** De gulzige route bekijkt bij 1000 steden ongeveer 1000 × 1000 afstanden. De computer doet 10⁹ stappen per seconde. Hoe lang duurt dat?
+**f.** Wat zegt dit over een route zonder kruisingen?
 
-**6c.** Alle routes proberen bij 25 steden: 24!/2 routes, ongeveer 3,1 × 10²³. Hoeveel jaar bij 10⁹ routes per seconde (neem 3 × 10⁷ seconden per jaar)?
+## Opdracht 6: wanneer gaat gulzig mis? (vwo)
 
-## Opdracht 7 (huiswerk, met een computer): `rondes.py`
+De rugzak mag 10 kilo wegen. Voorwerp X weegt 6 kilo en is 10 punten waard. Y en Z wegen elk 5 kilo en zijn elk 8 punten waard.
 
-Open `rondes.py` (staat in de digitale leeromgeving). Het programma bouwt de gulzige route, probeert alle routes en vergelijkt.
+**a.** Welke rugzak geeft de regel "meeste punten per kilo"?
 
-**7a.** Draai het. Klopt de uitkomst met wat je op papier vond?
+**b.** Wat is de beste rugzak?
 
-**7b.** Maak onderaan een lus `for begin in steden:` die de gulzige route vanaf elke stad uitrekent en de lengte print. Welke begin geeft de kortste?
+**c.** Hoeveel procent van het beste haalt de regel?
 
-**7c.** Hoeveel gulzige routes zijn even kort als de beste? Wat zou je met dit idee kunnen doen bij 20 steden, zonder alles te proberen?
+**d.** De gulzige regel bekijkt bij 1000 steden ongeveer 1000 × 1000 afstanden. Een computer doet 10⁹ stappen per seconde. Hoe lang duurt dat?
 
-## Exit-ticket (inleveren bij de deur)
+**e.** Alle rondes proberen bij 25 steden zijn ongeveer 3,1 × 10²³ rondes. Hoeveel jaar kost dat bij 10⁹ rondes per seconde? Reken met 3 × 10⁷ seconden per jaar.
 
-1. Je staat in H. Nog niet bezocht: B 4,5, D 1,0, F 3,6. Waar gaat de gulzige regel heen?
-2. Gulzig 24, het beste is 30. Hoeveel procent van het beste?
-3. Je haalt een kruising weg. Wat gebeurt er met de lengte? Wanneer stop je?
+## Opdracht 7: alle beginsteden in Python
+
+Open `rondes.py` uit de digitale leeromgeving. Het programma maakt de gulzige route vanaf A, probeert alle rondes en vergelijkt de twee.
+
+**a.** Draai het programma. Klopt de uitkomst met wat je in de les zag?
+
+**b.** Zet onderaan een lus `for begin in steden:` die vanaf elke stad de gulzige route maakt en de lengte print. Welke beginstad geeft de kortste ronde?
+
+**c.** Bij hoeveel beginsteden is de gulzige ronde even kort als de beste?
+
+**d.** Hoe kun je dit idee gebruiken bij 20 steden, zonder alle rondes te proberen?

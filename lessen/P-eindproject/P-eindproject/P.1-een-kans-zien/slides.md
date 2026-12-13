@@ -298,7 +298,7 @@ clicks: 3
 UITLEG stap 3a (0:30 tot 0:32). Eén nieuw idee: de context. Een product past alleen als het in de wereld van de gebruiker past. Dat is werken in een context (A6).
 Voorbeeld Noor: betrokkenen: Noor, 14 ouders, de club. Woorden: afmelden, afgelast, "minimaal 8 spelers". Gegevens: naam, komt of komt niet, tijdstip van reageren (zoals de kaarten van C2.1).
 "Een woord dat jij niet kende, is een aanwijzing dat je iets niet weet. Vraag het. Gebruik daarna haar woord, niet het jouwe."
-Vwo: ook de vraag welk vak of welk onderzoek in deze context een rol speelt (werkblad, opdracht 3, vwo).
+Vwo: ook de vraag welk vak of welk onderzoek in deze context een rol speelt (werkblad, stap 3a, de vwo-regel van de contextkaart).
 -->
 
 ---
@@ -373,7 +373,7 @@ Minder dan 80% goed: samen zin A herschrijven met de vier delen.
 
 - Blad 1 en 2, in de groep
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je groep, dan ik
 - Klaar? Breid je interviewplan uit
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -386,7 +386,7 @@ Ik keur je gebruiker goed.
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:36 tot 0:46). Begin pas als controle 2 en 4 goed gingen. Blad 1 en 2 van het werkblad.
-Ik zeg de zes punten: wat (blad 1 en 2: een gebruiker kiezen, contextkaart, probleemstelling, interviewplan), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik keur de gebruiker goed, wat niet af is, is huiswerk) en klaar (het interviewplan uitbreiden).
+Ik zeg de zes punten: wat (blad 1 en 2: een gebruiker kiezen, contextkaart, probleemstelling, interviewplan), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik keur de gebruiker goed, wat niet af is, is huiswerk) en klaar (het interviewplan uitbreiden).
 Tijden: stap 1 en 2 samen 4 minuten, stap 3 drie minuten, stap 4 drie minuten. Wat niet af is, is huiswerk.
 Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, deel a). Drie vragen: kun je hem drie keer spreken? Is het een echt iemand buiten de groep? Past het probleem bij een programma?
 -->

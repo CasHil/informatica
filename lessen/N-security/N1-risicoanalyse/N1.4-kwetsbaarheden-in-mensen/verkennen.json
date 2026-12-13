@@ -3,11 +3,11 @@
     "component": "Campagne",
     "slug": "nepbericht-naar-twee-bedrijven",
     "titel": "Kans bij grote groepen",
-    "intro": "Hoe groter een groep, hoe groter de kans dat er iemand een fout maakt, ook als elk persoon maar zelden fout zit. Hier gaat een verzonnen nepbericht naar een kleine bakkerij van 10 mensen en naar een grote keten van 100 mensen. Elke medewerker klikt met 5 procent kans op de link, dus 1 op de 20 keer. Elke klik op **Volgende** is een nieuw nepbericht naar dezelfde twee bedrijven. Gele stippen klikten. Onder elk bedrijf staat bij hoeveel berichten minstens één persoon klikte.",
+    "intro": "Een nepbericht gaat naar een bakkerij van 10 mensen en een keten van 100 mensen; elke medewerker klikt met 5 procent kans op de link. Elke klik op **Volgende** is een nieuw nepbericht naar allebei, en gele stippen klikten. Onder elk bedrijf staat bij hoeveel berichten minstens één persoon klikte.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst bij elk bericht: gaat het links mis (minstens één klikt)? En rechts? Klik daarna en vergelijk met je gok.",
-        "antwoord": "Links gaat het meestal goed (niemand klikt), rechts bijna altijd mis: er klikken steeds meerdere mensen."
+        "vraag": "Voorspel bij elk bericht of het rechts misgaat, en klik dan. Hoe vaak klopte je gok?",
+        "antwoord": "Rechts gaat het bijna altijd mis: er klikken steeds meerdere mensen. Links gaat het meestal goed."
       },
       {
         "vraag": "Ga naar de laatste stap. Hoe vaak is het bij elk bedrijf misgegaan?",
@@ -18,8 +18,8 @@
         "antwoord": "Nee. Iedereen klikt maar 1 op de 20 keer, overal hetzelfde. Het verschil zit alleen in het aantal mensen."
       },
       {
-        "vraag": "Wat betekent dit voor de aanvaller, en wat voor de verdediger?",
-        "antwoord": "De aanvaller heeft maar één klik nodig, de verdediging heeft iedereen nodig, elke keer. Eén misser is genoeg."
+        "vraag": "Hoeveel kliks heeft de aanvaller nodig?",
+        "antwoord": "Maar één, terwijl de verdediging iedereen nodig heeft, elke keer. Eén misser is genoeg."
       }
     ],
     "kern": "Als iedereen af en toe een misser maakt, gaat het met genoeg mensen elke keer mis. Eén misser is genoeg voor de aanvaller.",
@@ -49,26 +49,26 @@
     "component": "KansBalk",
     "slug": "kans-op-minstens-een-misser",
     "titel": "Kans op minstens één misser",
-    "intro": "Hoe groter de groep, hoe groter de kans dat minstens één persoon een misser maakt, ook als elk persoon die kans maar klein is. Hier heeft elke persoon 5% kans op een misser. Elke rij is een groep van een andere grootte. De donkere balk is de kans dat niemand een misser maakt, de gele balk de kans dat minstens één persoon dat doet, met het percentage rechts. Klik op **Volgende** voor een grotere groep en kijk hoe de gele balk groeit.",
+    "intro": "Elke persoon heeft 5% kans op een misser, en elke rij is een groep van een andere grootte. De donkere balk is de kans dat niemand een misser maakt, de gele balk de kans dat minstens één dat doet. Klik op **Volgende** voor een grotere groep.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: hoe vol is de gele balk bij 10 mensen? Klik daarna tot 10 mensen.",
-        "antwoord": "Ongeveer 40,1%. Dat is veel meer dan je zou denken bij 5% per persoon."
+        "vraag": "Voorspel hoe vol de gele balk is bij 10 mensen, en klik dan tot 10 mensen.",
+        "antwoord": "Ongeveer 40,1%: veel meer dan je bij 5% per persoon zou denken."
       },
       {
         "vraag": "Klik door tot 100 mensen. Wat is de kans op minstens één misser?",
-        "antwoord": "99,4%. Bij 50 mensen is het al 92,3%. De gele balk groeit snel."
+        "antwoord": "99,4%. Bij 50 mensen is het al 92,3%."
       },
       {
         "vraag": "Waarom is de gele balk bij 2 mensen niet precies 10%?",
-        "antwoord": "9,8%. Als beiden een misser maken, tel je dat maar één keer. Optellen zou te veel geven."
+        "antwoord": "Het is 9,8%. Als beiden een misser maken, tel je dat maar één keer, dus optellen geeft te veel."
       },
       {
-        "vraag": "Kijk naar de donkere balk. Wat gebeurt er met de kans dat niemand een misser maakt als er mensen bijkomen?",
-        "antwoord": "Die krimpt bij elke persoon erbij met 5%: 95% van 95% van 95%, enzovoort. Bij 100 mensen blijft er bijna niets van over, en wat overblijft (de gele balk) is 99,4%."
+        "vraag": "Wat gebeurt er met de donkere balk als er mensen bijkomen?",
+        "antwoord": "Die krimpt bij elke persoon erbij met 5%: 95% van 95% van 95%, enzovoort. Bij 100 mensen blijft er bijna niets over."
       }
     ],
-    "kern": "De kans op niemand die een misser maakt krimpt bij elke persoon erbij met 5%. Wat overblijft, de kans op minstens één misser, groeit snel met de groep.",
+    "kern": "De kans dat niemand een misser maakt, krimpt bij elke persoon erbij. De kans op minstens één misser groeit daardoor snel met de groep.",
     "begrippen": [
       {
         "term": "Misser",
@@ -89,19 +89,19 @@
     "component": "Soorten",
     "slug": "soorten-menselijke-fouten",
     "titel": "Soorten menselijke fouten",
-    "intro": "Niet elke menselijke fout in de beveiliging is hetzelfde. Er zijn er drie soorten: **misleiding**, **vergissing** en **omweg**. Bovenaan staan de drie namen. Met **Volgende** komt er eerst per soort een voorbeeld bij, daarna de oorzaak. Probeer bij elk voorbeeld eerst te bedenken waarom het misgaat.",
+    "intro": "Er zijn drie soorten menselijke fouten: **misleiding**, **vergissing** en **omweg**. Met **Volgende** komt per soort eerst een voorbeeld en daarna de oorzaak. Bedenk bij elk voorbeeld eerst zelf waarom het misgaat.",
     "opdrachten": [
       {
-        "vraag": "Kijk bij de voorbeelden: welke soort is een vergissing, en wat is het verschil met misleiding?",
+        "vraag": "Wat is het verschil tussen een vergissing en misleiding?",
         "antwoord": "Bij een vergissing wil je het goed doen, maar het gaat mis (de lijst gaat naar de verkeerde ontvanger). Bij misleiding zet iemand je met opzet onder druk."
       },
       {
-        "vraag": "Sam geeft zijn wachtwoord aan Yara om sneller de kassa te openen. Welke soort is dat, en waarom?",
-        "antwoord": "Een omweg. Sam weet dat het niet mag, maar de veilige weg (zelf inloggen) kost te veel moeite."
+        "vraag": "Sam geeft zijn wachtwoord aan Yara om sneller de kassa te openen. Welke soort is dat?",
+        "antwoord": "Een omweg. Sam weet dat het niet mag, maar zelf inloggen kost te veel moeite."
       },
       {
         "vraag": "Kijk naar de oorzaken. Is er bij een van de drie soorten iemand dom?",
-        "antwoord": "Nee. De oorzaken zijn druk van een ander, haast of een lastig scherm, en een veilige weg die te veel moeite kost. Alle drie zijn menselijk."
+        "antwoord": "Nee. De oorzaken zijn druk van een ander, haast of een lastig scherm, en een veilige weg die te veel moeite kost."
       }
     ],
     "kern": "Er zijn drie soorten menselijke fouten: misleiding, vergissing en omweg. Elke soort heeft een eigen oorzaak, en dus een eigen maatregel.",
@@ -125,22 +125,22 @@
     "component": "Denkstappen",
     "slug": "van-fout-naar-maatregel",
     "titel": "Van fout naar maatregel",
-    "intro": "Bij een menselijke fout vraag je niet wie schuld heeft, maar wat er geraakt is, welke soort fout het is, wat de oorzaak was en welke maatregel past. Bovenaan staat een verzonnen geval: een medewerker mailt een lijst met 300 klantadressen naar de verkeerde ontvanger. Daaronder komt met elke klik op **Volgende** één vraag met het antwoord. Bedenk eerst zelf een antwoord voor je klikt.",
+    "intro": "Daan mailt een lijst met 300 klantadressen naar de verkeerde ontvanger. Elke klik op **Volgende** geeft één vraag met het antwoord: wat is geraakt, welke soort, welke oorzaak en welke maatregel. Bedenk eerst zelf een antwoord voor je klikt.",
     "opdrachten": [
       {
-        "vraag": "Welke eigenschap is geraakt, en welke soort fout is dit?",
-        "antwoord": "Vertrouwelijkheid: klantgegevens bij de verkeerde persoon. Het is een vergissing: niemand misleidde Daan, hij wilde het goed doen."
+        "vraag": "Welke soort fout is dit?",
+        "antwoord": "Een vergissing: niemand misleidde Daan, hij wilde het goed doen. Geraakt is de vertrouwelijkheid, want klantgegevens zijn bij de verkeerde persoon."
       },
       {
-        "vraag": "Wat is de oorzaak, en zit die bij Daan of in het systeem?",
-        "antwoord": "Haast op vrijdagmiddag, en het mailprogramma vult het verkeerde adres aan. De oorzaak zit (ook) in het systeem, niet alleen in Daan."
+        "vraag": "Zit de oorzaak bij Daan of in het systeem?",
+        "antwoord": "Ook in het systeem: het mailprogramma vult het verkeerde adres aan, en het is haastig op vrijdagmiddag."
       },
       {
-        "vraag": "Welke maatregel past bij een vergissing? Welke past niet?",
-        "antwoord": "Het systeem moet de fout opvangen: een waarschuwing bij een extern adres, de mail even vasthouden, een tweede paar ogen. Alleen zeggen 'let beter op' past niet: bij elke mail blijft er een kans op een vergissing."
+        "vraag": "Welke maatregel past bij een vergissing?",
+        "antwoord": "Een die de fout opvangt: een waarschuwing bij een extern adres, de mail even vasthouden of een tweede paar ogen. Alleen 'let beter op' past niet, want bij elke mail blijft er een kans op een vergissing."
       }
     ],
-    "kern": "Bij een menselijke fout vraag je eerst wat er geraakt is, dan welke soort en welke oorzaak, en kies je een maatregel die de fout opvangt in plaats van hem te verbieden.",
+    "kern": "Vraag bij een menselijke fout eerst naar soort en oorzaak, niet naar schuld. Kies dan een maatregel die de fout opvangt in plaats van hem te verbieden.",
     "begrippen": [
       {
         "term": "Vertrouwelijkheid",

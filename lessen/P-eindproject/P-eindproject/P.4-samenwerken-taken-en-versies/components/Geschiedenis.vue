@@ -15,7 +15,7 @@
  *   <Geschiedenis :vanaf="0" />   zet `clicks: 3` (stand 0 tot 3)
  *   <Geschiedenis :vanaf="3" />   zet `clicks: 3` (stand 3 tot 6)
  *
- * De ids (a1f3 enzovoort) zijn verzonnen en korter dan echte.
+ * De ids (a1f3 enzovoort) zijn korter dan echte.
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
@@ -102,7 +102,7 @@ function regels(code: string[]) {
 .gs-kop { font-size: 20px; font-weight: 900; color: var(--c-forest); margin-bottom: 6px; display: flex; gap: 12px; align-items: baseline; }
 .gs-vlag { font-size: 16px; font-weight: 700; color: var(--c-ink); background: var(--c-sunflower); border-radius: var(--r-sm); padding: 0 8px; }
 .gs-vlag.is-stil { background: var(--c-sage); }
-.gs-code { font-family: var(--f-mono); font-size: 16px; line-height: 1.35; background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 6px; }
+.gs-code { font-family: var(--f-mono); font-size: 16px; line-height: 1.35; background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 6px; }
 .gs-regel { display: flex; gap: 10px; padding: 0 6px; border-radius: 3px; min-height: 1.35em; white-space: pre; }
 .gs-nr { color: var(--c-moss); width: 1.6em; text-align: right; flex: none; }
 .gs-regel.is-nieuw { background: var(--c-sunflower); }

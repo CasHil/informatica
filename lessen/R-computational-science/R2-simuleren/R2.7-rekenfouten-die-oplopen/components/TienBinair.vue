@@ -114,18 +114,18 @@ const tekst = computed(() => {
 <style scoped>
 .tb { width: 880px; max-width: 100%; }
 .tb-tabel { border-collapse: separate; border-spacing: 4px; font: 700 20px ui-monospace, Menlo, monospace; }
-.tb-tabel th { font: 700 15px system-ui, sans-serif; color: rgb(27 31 28 / 0.6); padding: 0 12px; }
-.tb-tabel td { text-align: center; min-width: 90px; height: 30px; background: rgb(184 207 176 / 0.35); border-radius: 6px; }
-.tb-tabel td.tb-cijfer { background: transparent; border: 2px solid rgb(27 31 28 / 0.2); font-weight: 800; }
-.tb-tabel td.tb-cijfer.is-een { background: var(--c-sage, #b8cfb0); border-color: transparent; }
+.tb-tabel th { font: 700 15px system-ui, sans-serif; color: rgb(31 29 82 / 0.6); padding: 0 12px; }
+.tb-tabel td { text-align: center; min-width: 90px; height: 30px; background: rgb(214 211 232 / 0.35); border-radius: 6px; }
+.tb-tabel td.tb-cijfer { background: transparent; border: 2px solid rgb(31 29 82 / 0.2); font-weight: 800; }
+.tb-tabel td.tb-cijfer.is-een { background: var(--c-sage, #d6d3e8); border-color: transparent; }
 .tb-tabel tr.is-nu td { box-shadow: 0 0 0 3px #d62828; }
 .tb-strook, .tb-regel { display: flex; align-items: baseline; gap: 12px; margin-top: 8px; flex-wrap: wrap; }
-.tb-lab { font-weight: 800; color: var(--c-forest, #1e3a2b); min-width: 150px; font-size: 17px; }
+.tb-lab { font-weight: 800; color: var(--c-forest, #1f1d52); min-width: 150px; font-size: 17px; }
 .tb-bits { font: 800 22px ui-monospace, Menlo, monospace; letter-spacing: 1px; overflow-wrap: anywhere; }
-.tb-bits .is-herhaal { background: var(--c-sage, #b8cfb0); border-radius: 3px; }
+.tb-bits .is-herhaal { background: var(--c-sage, #d6d3e8); border-radius: 3px; }
 .tb-bits .is-herhaal2 { background: #f2b705; border-radius: 3px; }
-.tb-rest { color: #625F55; }
-.tb-noot { margin-top: 6px; font-size: 16px; color: rgb(27 31 28 / 0.75); }
+.tb-rest { color: #5F5D84; }
+.tb-noot { margin-top: 6px; font-size: 16px; color: rgb(31 29 82 / 0.75); }
 .tb-som { display: flex; gap: 14px; align-items: baseline; margin-top: 10px; font-size: 24px; font-weight: 700; }
 .tb-som b { font: 800 28px ui-monospace, Menlo, monospace; color: #d62828; }
 .tb-ongelijk { color: #d62828; }

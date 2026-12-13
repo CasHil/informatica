@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Twee standpunten over dezelfde stelling (verzonnen: "In de pauze mag je op school niet gamen").
+ * Twee standpunten over dezelfde stelling: "In de pauze mag je op school niet gamen".
  * Links standpunt A: drie stellige zinnen. Rechts standpunt B: vijf zinnen. Klik 0: beide staan er,
  * zonder labels, en de klas kiest welk standpunt overtuigt. Klik 1 tot en met 5: bij elke zin van B
  * komt het label van het deel waar hij bij hoort. Het beeld hangt alleen af van het kliknummer.
@@ -38,7 +38,7 @@ const delen = [
 
 <style>
 .sp { display: grid; grid-template-columns: 230px 1fr; gap: 20px; align-items: start; margin-top: 4px; }
-.sp-a, .sp-b { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 16px; }
+.sp-a, .sp-b { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 16px; }
 .sp b { font-size: 22px; color: var(--c-forest); line-height: 1; }
 .sp p { font-size: 19px; line-height: 1.2; margin: 2px 0 0; }
 .sp-b { display: flex; flex-direction: column; gap: 5px; padding: 8px 16px; }

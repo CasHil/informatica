@@ -60,7 +60,7 @@ Noor, 3 april, 19:30 uur, 4 personen. Alleen cijfers en de naam.
 <!--
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Op het werkblad staat bovenaan "Ontdekken": een vak voor het briefje en een leeg formulier (naam, datum, tijd, aantal personen).
 Opdracht: schrijf de reservering zo kort mogelijk op in het vak "Briefje": alleen cijfers en de naam, geen woorden zoals april of uur. Eén regel. 1 minuut.
-Daarna schuift iedereen het werkblad naar de buurman. De buurman vult het formulier in alleen op basis van het briefje, zonder te vragen wat er bedoeld is. 1 minuut.
+Daarna schuift iedereen het werkblad naar de buur. De buur vult het formulier in alleen op basis van het briefje, zonder te vragen wat er bedoeld is. 1 minuut.
 Ik zeg nog niets over formaat of protocol. Ik loop rond en kijk wat leerlingen schrijven: volgorde van de gegevens, streepjes, punten, dubbele punten.
 -->
 
@@ -82,9 +82,9 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:07 tot 0:09). Eén voorbeeldbriefje van wat er misgaat; ik gebruik liever een echt briefje uit de klas.
-Ik vraag de klas eerst: "Hoeveel buren hebben het formulier goed gevuld?" Handen omhoog. Ik schrijf twee of drie echte briefjes uit de klas op het bord, met wat de buurman las.
+Ik vraag de klas eerst: "Hoeveel buren hebben het formulier goed gevuld?" Handen omhoog. Ik schrijf twee of drie echte briefjes uit de klas op het bord, met wat de buur las.
 Bij elke klik een vraag die niemand kan beantwoorden zonder afspraak. In Nederland staat de dag voor de maand, in de Verenigde Staten de maand voor de dag: 4/3 is daar 3 april en hier 4 maart.
-Ik vraag: "Hoe slim de buurman ook is, kan hij dit weten?" Nee: de informatie staat niet in het briefje. Het zat in jouw hoofd.
+Ik vraag: "Hoe slim je buur ook is, kan die dit weten?" Nee: de informatie staat niet in het briefje. Het zat in jouw hoofd.
 -->
 
 ---
@@ -106,8 +106,8 @@ Nieuw briefje: Yara, 5 juni, 12:15 uur, 2 personen. Schrijf het volgens de afspr
 <!--
 ONTDEKKEN, ronde 2 (0:09 tot 0:13). Eerst 2 minuten: de klas spreekt samen één vorm af. Ik schrijf op het bord wat er afgesproken wordt, met een voorbeeld, bijvoorbeeld: naam;dag-maand;tijd;personen en dus Noor;3-4;19:30;4.
 De klas maakt elke keuze zelf (puntkomma of komma, dag of maand eerst). Ik zeg niet welke vorm de beste is: elke vorm werkt, zolang iedereen dezelfde kiest.
-Dan klik ik: nieuw briefje voor Yara, volgens de afspraak. Op het werkblad bij Ronde 2: 1 minuut schrijven, buurman leest en vult het formulier in, 1 minuut.
-Controle: "Hand omhoog als je buurman het nu goed las." Dat is bijna iedereen. Ik zeg: "Wat is er veranderd? De buurman is niet slimmer geworden."
+Dan klik ik: nieuw briefje voor Yara, volgens de afspraak. Op het werkblad bij Ronde 2: 1 minuut schrijven, de buur leest en vult het formulier in, 1 minuut.
+Controle: "Hand omhoog als je buur het nu goed las." Dat is bijna iedereen. Ik zeg: "Wat is er veranderd? De buur is niet slimmer geworden."
 Loopt het uit, dan stel ik zelf een afspraak voor.
 -->
 
@@ -321,7 +321,7 @@ clicks: 7
 ]" />
 
 <!--
-UITLEG stap 4 (0:30 tot 0:32). Eén nieuw idee: echte protocollen zijn hetzelfde soort afspraak. Dit is het begin van een mailgesprek met het protocol SMTP (ingekort; de adressen zijn verzonnen).
+UITLEG stap 4 (0:30 tot 0:32). Eén nieuw idee: echte protocollen zijn hetzelfde soort afspraak. Dit is het begin van een mailgesprek met het protocol SMTP (ingekort; de adressen zijn voorbeelden).
 Bij elke klik komt één bericht erbij. Let op: hier begint de server (220). Dat is een andere volgorde dan bij BESTEL: elk protocol heeft zijn eigen volgorde.
 Bij klik 4 vraag ik de klas: "Welk formaat heeft het bericht van de klant?" Een opdracht in hoofdletters, een dubbele punt, dan het adres tussen punthaken. Het getal 250 betekent dat het goed ging; je ziet statuscodes zoals in E1.8.
 Bij klik 7 vraag ik: "Wat denk je dat de klant nu stuurt?" De tekst van de mail zelf (DATA) en daarna sluit hij af (QUIT).
@@ -359,9 +359,9 @@ Heeft minder dan 80% het goed, dan vraag ik: "Wat gebeurde er in ronde 2 toen ie
 # Werk nu zelf verder op het werkblad
 
 - Havo: 1, 2, 3
-- Vwo: 1c, 3, 4
-- Eerst twee minuten alleen, zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vwo: 1c tot en met 1e, 3, 4
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -373,10 +373,10 @@ Klaar? Opdracht 5 (computer). Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen. Het BESTEL-protocol staat bovenaan het werkblad.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
-Opdracht 1: havo a en b (3 minuten), vwo alleen c (2 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (4 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
-Ik loop eerst langs leerlingen die bij controle 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Huiswerk: opdracht 4 voor havo (8 minuten), opdracht 5 voor allebei (15 minuten, computer; 5c alleen vwo) en opdracht 6 voor vwo (5 minuten, extra voor havo).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Opdracht 1: havo a tot en met e (3 minuten), vwo alleen c tot en met e (2 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (4 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
+Ik loop eerst langs leerlingen die bij controle 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
+Huiswerk: opdracht 4 voor havo (8 minuten), opdracht 5 voor allebei (15 minuten, computer; 5e alleen vwo) en opdracht 6 voor vwo (5 minuten, extra voor havo).
 -->
 
 ---

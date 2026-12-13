@@ -12,200 +12,181 @@
 | **Volgende les** | K4.3 Sneller dan één instructie tegelijk (vwo) |
 | **Voorkennis** | de oefenmachine van K3.1 en K3.2: twintig cellen, elke instructie een getal (opcode en operand), de instructiekaart, een geheugenplan en een tijdelijke cel ([K3.1](../K3.1-de-instructieset/lesplan.md), [K3.2](../K3.2-programmeren-in-machinetaal/lesplan.md)); ophalen, decoderen, uitvoeren, A en de teller (E1.3, [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); `while` en een tellende lus (D1.7, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md)) |
 
-**Aansluiting op de buren.** K3.1 levert de machine en de notatie: twintig cellen, elke instructie een getal (opcode keer honderd plus operand), opcodes 0 tot en met 9 (STOP, LAAD, TEL, AFTREK, BEWAAR, SPRING, LAAD #, TEL #, AFTREK #, TOON), een lege cel is 0 en dus STOP. K3.2 levert het geheugenplan, de tijdelijke cel en `machine.py` met het mechanisme `EXTRA` voor eigen instructies. Deze les gebruikt dezelfde machine, dezelfde notatie en dezelfde simulator, en voegt **één instructie** toe: `SPRING0 n` met opcode 10 (het getal van `SPRING0 8` is 1008). Dat is de enige nieuwe instructie; alle andere getallen zijn die van K3.1. K3.1 vermeldt dat een andere chip in vwo-opdracht 5 een `MAAL` met opcode 10 heeft: elke chip kiest zijn eigen getallen, dus dat botst niet, maar zeg het hardop (slide 7). Havo slaat deze les over. K4.3 gebruikt het lusprogramma van deze les (19 en 27 instructies).
+**Aansluiting.** Deze les gebruikt de machine, de getallen en `machine.py` van K3.1 en K3.2, en voegt één instructie toe: `SPRING0 n` (opcode 10, dus 1008 is `SPRING0 8`). In K3.1 kreeg `MAAL` op een andere chip ook opcode 10; zeg op slide 7 dat elke chip zijn eigen getallen kiest. Havo slaat deze les over.
 
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. **voorspellen** welke instructie de machine na `SPRING0` (getal 10nn) uitvoert, bij A gelijk aan nul en bij A ongelijk aan nul (toepassen). Je laat het zien door bij een gegeven cel en een gegeven A de volgende cel te noemen;
-2. een lus in machinetaal **aanvullen**, met de vier delen test, aftellen, werk en terug (toepassen). Je laat het zien door de lege cellen van de somlus in te vullen, de lus uit te voeren en te zeggen welke instructie herhaalt en welke stopt;
-3. **uitleggen** welke cellen een programma mag gebruiken voor gegevens, en wat er misgaat als `BEWAAR` een cel van het programma zelf overschrijft (begrijpen). Je laat het zien door een veilige cel te kiezen en de fout in twee zinnen uit te leggen.
+1. **voorspellen** welke cel de machine na `SPRING0` (10nn) uitvoert, als A nul is en als A niet nul is (toepassen). Je laat het zien door bij een cel en een waarde van A de volgende cel te noemen.
+2. een lus in machinetaal **aanvullen** met de vier delen test, aftellen, werk en terug (toepassen). Je laat het zien door de somlus aan te vullen, uit te voeren en te zeggen welke instructie herhaalt en welke stopt.
+3. **uitleggen** welke cellen een programma mag gebruiken voor gegevens, en wat er misgaat als `BEWAAR` een cel van het programma overschrijft (begrijpen). Je laat het zien in twee zinnen.
 
-Waarom dit ertoe doet: elke `while` en elke `for` uit Python bestaat in de processor niet. Daar is alleen een sprong die soms springt en soms niet (en dat zijn ook maar getallen). Wie dat snapt, ziet dat een lus geen magie is en dat een programma en zijn gegevens in hetzelfde geheugen wonen.
-
-De doelen komen op slide 6, na de ontdekking: de leerlingen hebben dan zelf bedacht dat de machine een "soms springen" nodig heeft. De slide toont per doel het werkwoord en het criterium.
+De doelen komen pas op slide 6: de klas bedenkt eerst zelf dat de machine "soms springen" nodig heeft.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag: wat betekent 504, wisbordjes | Schrijft een letter, steekt op |
-| 0:03 | Ontdekken: de vraag | 3 | Vraagt hoe je 1000 keer optelt in 20 cellen | Denkt na, noemt "terugspringen" |
-| 0:05 | Ontdekken: het programma met een gat | 4 | Legt uit wat cel 1 (700) is, laat de lus uitvoeren | Voert in tweetallen vier rondes uit (werkblad opdracht 1) |
-| 0:09 | Ontdekken: het loopt door | 5 | Klikt ronde voor ronde, vraagt wat cel 1 moet doen | Zegt het in eigen woorden |
-| 0:11 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
-| 0:12 | Uitleg stap 1 | 7 | Geeft SPRING0 zijn naam, regel en getal (1008) op de kaart | Leest mee |
-| 0:14 | Controle 1 | 8 | Wisbordvraag: A is 0, cel bevat 1009 | Schrijft, steekt op |
-| 0:15 | Voordoen | 9 | Voert het hele programma uit, zegt bij elke klik getal, opcode en operand | Voorspelt de teller bij elke sprong |
-| 0:21 | Uitleg stap 2 | 10 | Laat de vier delen zien, naast Python | Zegt welke regel bij welk deel hoort |
-| 0:23 | Controle 2 | 11 | Wisbordvraag rondes tellen (215) | Schrijft, steekt op |
-| 0:24 | Uitleg stap 3 | 12, 13 | Geheugenindeling, dan de fout met BEWAAR 7 | Voorspelt wat er misgaat |
-| 0:27 | Controle 3 | 14 | Wisbordvraag vrije cel | Schrijft, steekt op |
-| 0:28 | Begeleide inoefening | 15, 16 | Ik doe, wij doen, jij doet: som van 3 + 2 + 1 | Vult instructies en getallen in (werkblad opdracht 2) |
-| 0:34 | Controle 4 | 16 | Wisbordvraag uitkomst | Schrijft, steekt op |
-| 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:45 | Afsluiting | 18 | Exit-ticket | Vult briefje in |
-| 0:49 | Vooruitblik | 19 | Eén vraag naar K4.3 | Luistert |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag: wat doet 504? | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 tot 5 | Vraagt hoe je 1000 keer optelt, toont de lus zonder test | Werkblad opdracht 1 in tweetallen |
+| 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:12 | Uitleg: SPRING0 | 7 en 8 | Zet `SPRING0` op de kaart, wisbordvraag | Schrijft een letter op |
+| 0:15 | Voordoen | 9 | Voert het productprogramma uit | Voorspelt de teller bij elke sprong |
+| 0:21 | Uitleg: vier delen | 10 en 11 | Zet de lus naast Python, wisbordvraag | Wijst de delen aan |
+| 0:24 | Uitleg: het geheugen | 12 tot 14 | Toont de indeling en de fout met `BEWAAR 7`, wisbordvraag | Voorspelt wat er misgaat |
+| 0:28 | Begeleide inoefening | 15 en 16 | Doet cel 0 en 1 voor, cel 2 en 3 samen | Werkblad opdracht 2 |
+| 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
+| 0:45 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, waarin de klas bij elke sprong de teller voorspelt.
+Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, en de klas voorspelt bij elke sprong de teller.
 
-De tijden tellen op tot 50 minuten: 3 + 2 + 4 + 2 + 1 + 2 + 1 + 6 + 2 + 1 + 3 + 1 + 6 + 1 + 10 + 4 + 1 = 50.
-
-**Loopt de les uit:** laat eerst het exacte uitvoeren van ronde 2 en 3 in het voordoen vallen (klik 9 tot en met 16 gaan snel, de klas voorspelt alleen de sprongen), en laat de bug-slide (13) over aan opdracht 4b. In de inoefening schrijft de klas dan alleen de woorden, niet de getallen. Daarna kort ik het zelfstandig werken in tot opdracht 3 of 5. Controle 2, controle 4 en het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Ga in het voordoen snel door ronde 2 (de klas voorspelt alleen de sprongen) en laat slide 13 over aan opdracht 4b. Laat de klas bij opdracht 2 alleen de woorden schrijven, niet de getallen. Kort het zelfstandig werken in tot opdracht 3 of 5. Sla controle 2, controle 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit E1.3 en K3.1: in cel 2 staat 504, welke cel haalt de machine daarna op? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** In cel 2 staat 504. Welke cel haalt de machine daarna op? Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed antwoord: C (cel 4). 504 is opcode 5 (`SPRING`) met operand 04.
-- Wie A (cel 3) kiest, vergeet de sprong en loopt gewoon verder.
-- Wie B (cel 2) kiest, denkt dat de machine op dezelfde plek blijft.
-- Wie D (cel 5) leest de opcode 5 als celnummer: de leerling splitst het getal verkeerd (K3.1).
-- Bij minder dan 80% goed: kaart erbij, de splitsing 5 | 04 op het bord, en teken de teller (2, daarna 4): `SPRING` overschrijft de teller gewoon.
-- Mondelinge traceervraag uit D1.7 (een eerdere unit): "`n = 2`, dan `while n > 0:` met `n = n - 1` in de lus. Hoe vaak wordt `n = n - 1` uitgevoerd?" Twee keer. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Wie 1 of 3 zegt, loopt een `while`-lus nog niet goed na (de laatste test telt dan mee of juist niet); ik loop het kort met het bord na.
-- Mondeling, om naar de ontdekking te gaan: "In Python herhaal je iets met `while`. Welke instructie herhaalt iets in de machine?" Verwacht: "SPRING naar een eerdere cel". Die vraag haalt D1.7 op zonder dat ik het meetel als controle.
+- Goed: C (cel 4). 504 is `SPRING 4`.
+- A (cel 3): vergeet de sprong.
+- B (cel 2): denkt dat de machine blijft staan.
+- D (cel 5): leest de opcode als celnummer.
+
+Heeft minder dan 80% het goed, splits 5 | 04 op het bord en teken de teller: eerst 2, dan 4. Vraag daarna mondeling: "`n = 2`, dan `while n > 0:` met `n = n - 1` erin. Hoe vaak gebeurt `n = n - 1`?" Twee keer (D1.7). En: "Welke instructie herhaalt iets in de machine?" Een `SPRING` terug.
 
 ## Uitleg in kleine stappen
 
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | De machine moet kunnen stoppen op grond van een getal (zelf ontdekt) | Nog geen naam, nog geen instructie |
-| 1 | 7 | `SPRING0 n` (getal 10nn) springt alleen als A nul is en laat A met rust | Andere voorwaarden zoals "kleiner dan" (alleen opdracht 5d) |
-| 2 | 10 | Een lus heeft vier delen: test, aftellen, werk en terug | Geneste lussen, `for` |
-| 3 | 12, 13 | Programma en gegevens delen één geheugen (allemaal getallen): kies zelf de cellen | Registers, stapels, adresseren via een getal |
+| 0 | 3 tot 5 | De machine moet kunnen stoppen op grond van een getal | De naam `SPRING0` |
+| 1 | 7 | `SPRING0 n` springt alleen als A nul is, en laat A met rust | Andere voorwaarden (alleen opdracht 5e) |
+| 2 | 10 | Een lus heeft vier delen: test, aftellen, werk, terug | Geneste lussen, `for` |
+| 3 | 12 en 13 | Programma en gegevens staan in één geheugen; jij kiest de cellen | Registers, stapels |
 
-**Verbinding:** op slide 10 staat de lus in machinetaal naast de Python-regels van `while` (van weergave naar weergave). Ik koppel elk van de vier delen aan een regel uit D1.7.
+**Slides 3 tot 5, 8 minuten.** Zeg niets over wat er in cel 1 moet.
 
-**Ontdekken (slide 3 tot en met 5, 8 minuten).**
+1. Slide 3: "Reken 4 keer 2 uit: dat past. Nu 1000 keer 2. Hoe?" Een leerling noemt `SPRING` terug.
+2. Slide 4: "In cel 1 staat 700, dat is `TEL #0`: plus 0, er gebeurt niets." Een lege cel kan niet, want 0 is `STOP`. Tweetallen doen werkblad opdracht 1a: vier rondes.
+3. Slide 5: klik ronde voor ronde. Uitkomst 4, 8, 12, 16; aantal 1, 0, -1, -2.
+4. Vraag: "Na welke ronde had de machine moeten stoppen?" (na ronde 2, aantal 0) en "Wat moet cel 1 doen?" Vat samen: "Cel 1 moet alleen springen als het getal nul is."
 
-1. Slide 3 (2 minuten). "De machine heeft 20 cellen. Reken 4 keer 2 uit: LAAD en TEL, dat past. Nu 1000 keer 2. Hoe?" Een leerling noemt SPRING terug naar een eerdere cel. Dat is goed: ze kennen het uit E1.3 en van de kaart van K3.1. Ik vraag niet verder over stoppen, dat doet slide 4.
-2. Slide 4 (4 minuten). Het programma staat in het geheugen, in woorden en als getal. Cel 1 bevat 700. Ik leg uit: "700 is `TEL #0`: A plus 0. Die instructie doet niets. Ik heb hem als plaatsvervanger gezet, de machine loopt gewoon door." (Een lege cel kan het niet zijn: die is 0 en dus `STOP`, zie K3.1.) Cel 12 is de uitkomst (begint op 0), cel 13 het aantal keer (2), cel 14 het getal 1, cel 15 het getal dat steeds erbij komt (4). Tweetallen voeren vier rondes uit op het werkblad (opdracht 1a) en schrijven na elke ronde op wat er in `aantal` en `uitkomst` staat. Ik zeg niets over wat in cel 1 moet.
-3. Slide 5 (2 minuten, drie klikken zijn al genoeg). Ik klik ronde voor ronde. Klas ziet: uitkomst 4, 8, 12, 16 en aantal 1, 0, -1, -2. Ik vraag: "Na welke ronde had de machine moeten stoppen? Wat zag je op dat moment?" Verwacht: na ronde 2, `aantal` is 0. Dan: "Wat moet cel 1 doen?" Een leerling zegt: "kijken of het 0 is en dan naar STOP." Ik herhaal dat in een zin: "Cel 1 moet alleen springen als het getal nul is."
+**Slide 10, 2 minuten.** Eén deel per klik: test (113, 1008), aftellen (314, 413), werk (112, 215, 412), terug (500). Vraag dan bij de Python-regels: "Welke regel is de test? Welke het werk? En terug?" Terug doet Python zelf, aan het eind van het blok.
 
-Vragen die helpen: "Wat doet de machine in cel 1?" "Wanneer wil je eruit?" "Waar kun je dat aan zien?"
+**Slides 12 en 13, 3 minuten.**
+
+1. Slide 12: "Cel 0 tot en met 8 is het programma, 12 tot en met 15 de gegevens, de rest is vrij. Wie bepaalt dat? Ik. Voor de machine zijn het allemaal getallen."
+2. Slide 13: "In cel 6 staat nu 407, `BEWAAR 7`. Wat gebeurt er?" Laat de klas voorspellen: loopt door, stopt of loopt vast?
+3. Klik door. "`BEWAAR 7` schrijft 4 in cel 7, waar `SPRING 0` stond. De machine haalt 4 op als instructie, en 4 is geen instructie."
+
+**Verbinding:** op slide 10 staat de lus naast `while` uit D1.7.
 
 ## Voordoen (hardop denken)
 
-Ik loop de code regel voor regel na en noem de waarden hardop: getal, opcode, operand, A en de teller. Haakt een leerling af (die weet niet meer waar de teller staat), dan ga ik terug naar de kaart op slide 7 en zet ik de teller op het bord bij de laatste sprong.
+**Slide 9, 6 minuten.** Het productprogramma met `SPRING0 8` in cel 1: 4 keer 2. Eén klik per instructie, 19 klikken. Zeg bij elke klik het getal, de opcode en de operand. Laat voor elke 1008 en 500 voorspellen waar de teller heen gaat.
 
-**Slide 9, 6 minuten.** Het volledige programma met cel 1 gevuld: 113, 1008, 314, 413, 112, 215, 412, 500, 0 (4 keer 2). Eén klik per instructie, 19 klikken. Bij elke klik zeg ik het getal, de opcode en de operand. Voor elke 500 en 1008 vraagt de klas eerst: "Waar staat de teller straks?" Ik denk de eerste ronde volledig hardop, ronde twee sneller en ronde drie (de uitgang) weer langzaam.
-
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 1 | "Cel 0: 113. Opcode 1, `LAAD`, operand 13. In cel 13 staat 2. A wordt 2. Dat is het aantal keer dat ik nog moet." |
-| 2 | "Cel 1: 1008. Opcode 10, dat is `SPRING0`, operand 8. Is A nul? A is 2, nee. Dus de teller gaat gewoon naar cel 2. Dit is de test: kan ik eruit?" |
-| 3 | "314: opcode 3, `AFTREK 14`. In cel 14 staat 1. 2 min 1 is 1. Een keer minder te gaan." |
-| 4 | "413: `BEWAAR 13`. Ik zet die 1 terug in cel 13. Anders is het aftellen weg zodra A iets anders krijgt." |
-| 5 | "112: `LAAD 12`, de uitkomst tot nu toe. Die is 0." |
+| 1 | "113: `LAAD 13`. A wordt 2, het aantal." |
+| 2 | "1008: opcode 10, `SPRING0 8`. Is A nul? Nee, dus gewoon naar cel 2. Dit is de test." |
+| 3 | "314: `AFTREK 14`. 2 min 1 is 1." |
+| 4 | "413: `BEWAAR 13`. Het nieuwe aantal terug in cel 13." |
+| 5 | "112: `LAAD 12`, de uitkomst tot nu toe: 0." |
 | 6 | "215: `TEL 15`, plus 4. A is 4." |
-| 7 | "412: `BEWAAR 12`, de nieuwe uitkomst terug in cel 12." |
-| 8 | "500: `SPRING 0`, altijd springen. Teller wordt 0. Ronde één is klaar." |
-| 9 tot 16 | "Zelfde cellen, nieuwe getallen. Waar springt 1008 deze keer heen? A is 1, niet nul, dus niet." (Ik laat de klas de teller voorspellen bij klik 10 en 16.) Aan het eind van ronde twee: aantal 0, uitkomst 8. |
-| 17 | "113: `LAAD 13`. A is nu 0." |
-| 18 | "1008: `SPRING0 8`. A is 0. Nu wel! De teller wordt 8." |
-| 19 | "Cel 8: 0. Dat is `STOP`. Cel 12 bevat 8. 4 keer 2 klopt. Negentien instructies uitgevoerd, uit een programma van negen." |
+| 7 | "412: `BEWAAR 12`, de nieuwe uitkomst." |
+| 8 | "500: `SPRING 0`. Altijd springen. Ronde één is klaar." |
+| 9 tot 16 | "Zelfde cellen, nieuwe getallen. Springt 1008 nu? A is 1, dus nee." Na ronde twee: aantal 0, uitkomst 8. |
+| 17 | "`LAAD 13`. A is 0." |
+| 18 | "`SPRING0 8`. A is 0, dus nu wel! De teller wordt 8." |
+| 19 | "Cel 8: 0, `STOP`. Cel 12 bevat 8. Negentien instructies uit een programma van negen." |
 
-De klas let op A en de teller; bij klik 18 verklaart een leerling waarom SPRING0 nu wel springt. Ik zeg twee keer expliciet: "SPRING0 kijkt alleen naar A. Het verandert A niet." Dat is nodig voor de som in de begeleide inoefening.
-
-**Slide 10 (de vier delen, 2 minuten).** Per klik één deel. "Test: 113 en 1008. Is het klaar? Aftellen: 314 en 413. Werk: de eigenlijke som. Terug: 500." Daarna naar rechts: "De Python-regels. Welke regel is de test? Welke is het werk? En terug? Dat doet Python zelf, onzichtbaar, aan het eind van het blok van `while`."
-
-**Slide 12 en 13 (geheugen, 3 minuten).** "Dit is hetzelfde geheugen, nu in drie kleuren. Cel 0 tot en met 8 is het programma, cel 12 tot en met 15 zijn de gegevens, de rest is vrij en bevat 0. Wie bepaalt dat? Ik. Voor de machine is het allemaal getallen." Dan slide 13: "Dit is hetzelfde programma, maar ik heb in cel 6 407 (`BEWAAR 7`) getypt in plaats van 412. Wat gebeurt er?" De klas voorspelt (hand omhoog: loopt door, stopt, vastloper) en let op cel 7 en op wat de machine daar ophaalt. Dan klikken: "407 schrijft de uitkomst in cel 7. Cel 7 was 500, `SPRING 0`. Nu staat daar het getal 4. De machine haalt 4 op als instructie en snapt er niets van: 4 is geen instructie."
+Zeg twee keer: "`SPRING0` kijkt alleen naar A. Het verandert A niet." Dat heeft de klas nodig bij opdracht 2. Haakt iemand af, ga dan terug naar de kaart op slide 7 en zet de teller op het bord.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | A is 0, in cel 3 staat 1009. Welke cel volgt? | D (cel 9) | 1 | Kaart: 1009 is opcode 10, operand 09. Slide 9 klik 2 en 18 naast elkaar laten zien; mondeling nog eens met A is 5 (cel 4) |
-| 2 | 11 | `aantal` begint op 5. Hoe vaak wordt 215 uitgevoerd? | A (5) | 2 | Slide 9 opnieuw: bij `aantal` 2 twee keer, dus bij 5 vijf keer |
-| 3 | 14 | Welke cel is veilig voor een nieuwe variabele? | C (cel 10) | 3 | Slide 12 terug: "wat staat er in cel 7, en wat in cel 10?" |
-| 4 | 16 | Wat staat er na afloop in cel 12 (de som van 3 + 2 + 1)? | B (6) | 1 en 2 | Opdracht 2 samen nalopen, ronde voor ronde |
+| 1 | 8 | A is 0, in cel 3 staat 1009. Welke cel volgt? | D (cel 9) | 1 | Slide 9, klik 2 en 18 naast elkaar; daarna met A is 5 |
+| 2 | 11 | Het aantal begint op 5. Hoe vaak wordt 215 uitgevoerd? | A (5) | 2 | Slide 9: bij 2 was het twee keer |
+| 3 | 14 | Welke cel is veilig voor een nieuw getal? | C (cel 10) | 3 | Slide 12: wat staat er in cel 7, en in cel 10? |
+| 4 | 16 | Wat staat er na afloop in cel 12? | B (6) | 1 en 2 | Loop opdracht 2 samen na, ronde voor ronde |
 
-Wat de foute antwoorden betekenen:
+Wat een fout antwoord betekent:
 
-- Moment 1, A (cel 4): de leerling leest 1009 als `LAAD 9` (opcode 1) of denkt dat de machine bij nul niet springt; vraag "en als A 5 was?". B (cel 3): de leerling denkt dat de machine stil blijft staan. C (cel 10): de leerling neemt de opcode als celnummer.
-- Moment 2, B (6): de leerling telt de laatste test (waarbij A nul is) als werk mee. C (1): de leerling ziet maar één ronde. D (4): één ronde te weinig; de leerling denkt dat de lus bij `aantal` 1 al stopt.
-- Moment 3, A (cel 13): in gebruik door `aantal`. B (cel 7): dat is een instructie (500), BEWAAR zou het programma kapotmaken. D (cel 15): bevat het getal 4, dat je nog nodig hebt.
-- Moment 4, A (3): de leerling leest alleen de eerste ronde. C (9): de leerling kent de som van drie keer 3. D (0): beginwaarde van de som.
+- Moment 1, A (cel 4): leest 1009 als `LAAD 9`, of denkt dat er bij nul niet gesprongen wordt. B (cel 3): de machine blijft staan. C (cel 10): neemt de opcode als celnummer.
+- Moment 2, B (6): telt de laatste test mee als werk. C (1): ziet één ronde. D (4): denkt dat de lus bij 1 stopt.
+- Moment 3, A (cel 13): daar staat het aantal. B (cel 7): dat is een instructie. D (cel 15): daar staat het getal 4.
+- Moment 4, A (3): alleen de eerste ronde. C (9): drie keer 3. D (0): de beginwaarde.
 
-**Begeleide inoefening (slide 15 en 16, 6 minuten), werkblad opdracht 2.** Het programma telt n + (n-1) + ... + 1 op, hier met n = 3. Cel 12 is de som (0), cel 13 is n (3), cel 14 is een (1). Zes cellen zijn leeg (2 tot en met 7); STOP (0) staat in cel 8. De klas schrijft bij elke cel de instructie en het getal; de instructiekaart ligt erbij.
+**Slides 15 en 16, 7 minuten: werkblad opdracht 2.** De instructiekaart ligt erbij.
 
-- Ik doe (2 minuten): cel 0 en 1. "Waar begint elke lus? Met de test. `LAAD 13` is 113, `SPRING0 8` is 1008. De test doet niets met A, dus A is nog steeds n."
-- Wij doen (2 minuten): cel 2 en 3, het werk. "A is nog n. `TEL 12` is 212: de som erbij, A is n plus de som. `BEWAAR 12` is 412: terugzetten." Klas zegt de instructies voor.
-- Jij doet (2 minuten): cel 4 tot en met 7, het aftellen en het terugspringen. Ze kennen die delen al van slide 10. Wie de getallen niet haalt, schrijft eerst de woorden. Na twee minuten: klik op slide 15 laat de goede cellen zien, daarna controle 4 (slide 16).
+1. Jij doet cel 0 en 1 voor: "Een lus begint met de test. `LAAD 13` is 113, `SPRING0 8` is 1008. A is nog steeds n."
+2. Samen cel 2 en 3, het werk: "`TEL 12` is 212: de som erbij. `BEWAAR 12` is 412."
+3. Iedereen vult cel 4 tot en met 7 alleen in. Wie de getallen niet haalt, schrijft eerst de woorden.
+4. Klik de goede cellen op slide 15. Daarna moment 4 op slide 16.
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Alleen starten als controle 3 en 4 goed gingen. Anders eerst opdracht 2 klassikaal afmaken en het zelfstandig werken inkorten tot opdracht 3 en 4a. Op papier; geen computer in de les. De instructiekaart van K3.1 ligt op de achterkant van het werkblad.
+**Slide 17, 10 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders maak je eerst opdracht 2 samen af en kort je in tot opdracht 3 en 4a. In de les is geen computer nodig.
 
-De instructie telt mee in de tien minuten en staat ook op de slide:
+De route staat op de slide: basis maakt opdracht 3 en 4, verdieping opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6a op papier.
 
-- Wat: basis opdracht 3 en 4; verdieping opdracht 4 en 5.
-- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: tien minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik kijk tijdens het rondlopen mee. Wat niet af is, is huiswerk.
-- Klaar: opdracht 6a op papier.
+| Opdracht | Soort | Inhoud | Basis | Verdieping |
+| --- | --- | --- | --- | --- |
+| 1 | ontdekken | De lus zonder test uitvoeren | samen | samen |
+| 2 | vastzetting | De somlus aanvullen | samen | samen |
+| 3 | vastzetting | 7 × 3 per ronde, instructies tellen | in de les | overslaan |
+| 4 | verdieping | Twee fouten: stopt nooit, overschrijft zichzelf | in de les | in de les |
+| 5 | verdieping | Delen door steeds af te trekken | huiswerk | in de les |
+| 6 | synthese | `machine.py`: uitvoeren en `DEEL` maken | huiswerk | huiswerk |
 
-| Opdracht | Soort | Inhoud | Basis (vwo) | Verdieping (vwo) | Minuten |
-| --- | --- | --- | --- | --- | --- |
-| 3 | vastzetting | Het productprogramma met 7 keer 3, per ronde opschrijven; tellen hoeveel instructies | in de les | overslaan | 5 |
-| 4 | verdieping | Twee fouten opsporen (4a: het programma stopt nooit, 4b: het programma wordt overschreven) | in de les | in de les | 4 basis, 3 verdieping |
-| 5 | verdieping | Delen door herhaald aftrekken (12 gedeeld door 4) en zeggen waarom 13 gedeeld door 4 faalt | huiswerk | in de les | 6 |
-| 6 | synthese | Python-simulator `machine.py`: uitvoeren, aanpassen, `DEEL` maken | huiswerk | huiswerk | 15 |
+Huiswerk: opdracht 6 (computer, ongeveer 15 minuten), basis ook opdracht 5 (op papier, hoogstens 10 minuten). Deel `machine.py` uit via de leeromgeving; de leerling hoeft de code niet te lezen.
 
-Basis: opdracht 3 (5) en 4 (4), één minuut ruimte. Verdieping: opdracht 4 (3) en 5 (6), één minuut ruimte. Wat niet af is, is huiswerk.
-
-**Huiswerk:** opdracht 6, ongeveer 15 minuten inclusief opstarten van de computer en Thonny, voor beide routes. Basis: daarnaast opdracht 5 (hoogstens 10 minuten, op papier). Verdieping: wat van opdracht 5 niet af is (hoogstens 5 minuten). Het bestand `machine.py` ligt in deze map; de docent deelt het uit via de leeromgeving. Leerlingen hoeven de code niet te lezen: ze roepen `draai(...)` aan, met een tekst van drie aanhalingstekens en een woordenboek zoals `{12: 0, 13: 2}` (D1), en passen de beginwaarden aan.
-
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3 met alleen de kolommen `aantal` en `uitkomst`, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Wat is je volgende stap?", bij 4 en 5 "Hoe controleer je dat?" (voer het met de hand uit en schrijf per ronde aantal en uitkomst op).
+Wie bij controle 3 of 4 onder de 80% zat, doet eerst met jou opdracht 3, met alleen de kolommen aantal en uitkomst. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4 en 5: voer het uit en schrijf per ronde aantal en uitkomst op).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 18, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. A is 0 en in cel 4 staat 1009. Welke cel haalt de machine daarna op? (doel 1; cel 9. Bij A is 3: cel 5)
-2. Een lus heeft een SPRING die terug springt en een SPRING0 die vooruit springt. Wat doet elk van de twee? (doel 2; terug herhaalt, SPRING0 stopt als A nul is)
-3. In een programma dat cel 0 tot en met 8 vult staat BEWAAR 3. Wat kan er misgaan? (doel 3; cel 3 is een instructie, die wordt overschreven door een getal en het programma raakt kapot of doet iets anders)
+1. A is 0 en in cel 4 staat 1009. Welke cel haalt de machine daarna op? (doel 1, antwoord cel 9)
+2. Een lus heeft een `SPRING` terug en een `SPRING0` vooruit. Wat doet elk van de twee? (doel 2)
+3. Een programma vult cel 0 tot en met 8 en bevat `BEWAAR 3`. Wat kan er misgaan? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed (cel 9) … %, cel 4 of cel 10 … %, anders … %. Vraag 2: goed … %, "SPRING0 herhaalt" … % (de leerling ziet de test als werk), anders … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 2, dan begin ik K4.3 met één minuut op slide 10 van deze les (de vier delen van de lus), voordat ik de ophaalvraag van K4.3 stel.
+Na de les: vraag 1: cel 9 … %, cel 4 of 10 … %. Vraag 2: goed … %, "SPRING0 herhaalt" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin K4.3 dan met één minuut slide 10 van deze les.
 
-**Vooruitblik, slide 19, 1 minuut.** Een lus van negen instructies voerde 19 instructies uit. Elke instructie kost drie stappen (ophalen, decoderen, uitvoeren). Hoeveel stappen zijn dat? Dat is de eerste vraag in K4.3 (en het antwoord is 57).
+**Slide 19, 1 minuut.** Vooruitblik: een lus van negen instructies voerde er 19 uit. Elke instructie kost drie stappen (ophalen, decoderen, uitvoeren). Hoeveel stappen is dat? Daarmee begint K4.3 (antwoord 57).
 
 ## Differentiatie havo/vwo
 
-- **Havo:** slaat deze les over. De eindterm K3 (een eenvoudig programma in machinetaal schrijven) wordt voor havo gedekt door K3.1 en K3.2 en de eindopdracht K4.2; deze les gaat een stap verder met sprongen en lussen.
-- **Vwo, basis:** de lus uitvoeren en aanvullen (opdracht 2 en 3) en twee fouten opsporen (opdracht 4). Doel is dat elke leerling het lusprogramma met de hand kan volgen en de vier delen herkent.
-- **Vwo, verdieping:** een nieuw lusprogramma maken door herhaald aftrekken (opdracht 5) en vaststellen dat SPRING0 alleen "gelijk aan nul" kan testen, en dat 13 gedeeld door 4 daarom nooit stopt. Daarmee is het de aanloop naar voorwaardelijke sprongen met meer voorwaarden (kleiner dan nul), die echte processors wel hebben; in 5d bedenken ze zelf zo'n instructie en geven ze hem een vrij opcode (11).
-- **Sneller klaar (beide):** opdracht 6a op papier: wat voorspel je voor 6 keer 7 en hoeveel stappen duurt het? (42 in 51)
-- **Meer steun nodig:** opdracht 2 nog eens met de eerste vier cellen al ingevuld; of opdracht 3 met alleen de kolommen `aantal` en `uitkomst`.
+- **Havo:** slaat deze les over. K3.1, K3.2 en de eindopdracht K4.2 dekken de eindterm K3.
+- **Vwo, basis:** de lus uitvoeren en aanvullen (opdracht 2 en 3) en twee fouten vinden (4).
+- **Vwo, verdieping:** delen door steeds af te trekken (opdracht 5). Ontdekken dat `SPRING0` alleen op nul test, zodat 13 gedeeld door 4 nooit stopt, en zelf een sprong bedenken die dat oplost (5e).
+- **Sneller klaar:** opdracht 6a op papier (42, na 51 instructies).
+- **Meer steun nodig:** opdracht 2 met de eerste vier cellen al ingevuld, of opdracht 3 met alleen aantal en uitkomst.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Voorwaardelijke sprong | `SPRING0` | De teller wordt n, maar alleen als A nul is | 1008 als A nul is | 500, dat altijd springt |
-| Lus | lus | Een stuk programma dat zich herhaalt, met de delen test, aftellen, werk en terug | De somlus van slide 15 | Negen instructies die één keer lopen |
-| Vrije cel | vrije cel | Een cel die niet bij het programma of de gegevens hoort en 0 bevat | Cel 10 | Cel 7 van het productprogramma |
+| Lus | lus | Een stuk programma dat zich herhaalt: test, aftellen, werk, terug | De somlus van slide 15 | Negen instructies die één keer lopen |
+| Vrije cel | vrije cel | Een cel die niet bij het programma of de gegevens hoort | Cel 10 | Cel 7 van het productprogramma |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| SPRING0 springt als A niet nul is (omgekeerd) | Antwoord A bij controle 1 | Bij slide 9 de klas bij elke sprong de teller laten voorspellen | Slide 9 klik 2 en 18: "nul betekent klaar, dus springen" | Hypothese |
-| 1008 is `LAAD 8` (opcode 1 in plaats van 10) | Antwoord A bij controle 1; leerling schrijft 108 voor `SPRING0 8` | Slide 7 klik 2: zeggen dat opcode 10 is, niet 1 | Slide 7 klik 2: de opcode is alles voor de laatste twee cijfers; `LAAD 8` is 108 | Hypothese |
-| SPRING0 verandert A | De leerling laadt A opnieuw in de som (opdracht 2) | Bij slide 9 twee keer zeggen dat SPRING0 alleen kijkt | Zeg: "SPRING0 kijkt alleen." Laat A voor en na zien | Hypothese |
-| De lus stopt zelf | Leerling vergeet SPRING0 of de BEWAAR van het aantal | Slide 5 laat eerst zien dat het niet stopt | Opdracht 4a: het programma stopt nooit, zoals op slide 5 | Hypothese |
-| Elk deel heeft eigen cellen | De leerling bewaart het aantal in een programmacel | Slide 12 toont programma en gegevens in één geheugen | Slide 12: de machine kent geen verschil, jij bepaalt het | Hypothese |
-| BEWAAR schrijft naar het "geheugen" en dat is veilig | Antwoord B bij controle 3 | De klas voorspelt vóór slide 13 wat er misgaat | Slide 13: cel 7 was een instructie (500) | Hypothese |
-| Een lus heeft altijd een teller | Leerling denkt dat `for` bestaat in de processor | Slide 10 zet de vier delen naast de Python-regels | Slide 10: Python zet dezelfde vier delen voor je neer | Hypothese |
+| `SPRING0` springt als A niet nul is | Moment 1, A | Laat op slide 9 bij elke sprong voorspellen | Slide 9, klik 2 en 18: nul is klaar, dus springen | hypothese |
+| 1008 is `LAAD 8` | Moment 1, A; schrijft 108 | Zeg op slide 7 dat de opcode 10 is | De opcode is alles vóór de laatste twee cijfers | hypothese |
+| `SPRING0` verandert A | Laadt A opnieuw in opdracht 2 | Zeg op slide 9 twee keer dat `SPRING0` alleen kijkt | Laat A voor en na de sprong zien | hypothese |
+| De lus stopt vanzelf | Vergeet `SPRING0` of het bewaren van het aantal | Slide 5 laat zien dat hij doorloopt | Opdracht 4a: de lus stopt nooit | hypothese |
+| Programma en gegevens staan apart | Bewaart het aantal in een programmacel | Slide 12: één geheugen | Jij bepaalt welke cel wat is | hypothese |
+| `BEWAAR` is altijd veilig | Moment 3, B | Laat slide 13 eerst voorspellen | Slide 13: cel 7 was een instructie | hypothese |
+| De processor kent `for` | Denkt dat er een tel-instructie is | Slide 10 zet de vier delen naast Python | Python schrijft dezelfde vier delen voor je | hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- K3.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de instructiekaart van K3.1 op de achterkant, en de [antwoorden](antwoorden.md).
-- `machine.py` in deze map: de machine van K3.2 met `SPRING0` (opcode 10) in `EXTRA`, plus het productprogramma `PRODUCT` en de beginwaarden `GEGEVENS`. `from machine import draai, PRODUCT`; `draai(PRODUCT, {12: 0, 13: 2, 14: 1, 15: 4}, spoor=True)` toont een spoortabel. Deel dit bestand uit voor opdracht 6 (dient doel 2). Python 3.11 of nieuwer (elke Python 3 werkt voor dit bestand). De machine meldt zijn eigen fouten, bijvoorbeeld `machine.MachineFout: na 2000 stappen nog niet gestopt: zit er een lus in?`; die tekst hangt niet af van de Python-versie, alleen de opmaak van de traceback erboven verschilt per versie.
-- Componenten in `components/`: `motor.ts` (kopie van K3.1, met opcode 10 erbij) en `Machine.vue` (gebaseerd op K3.1; getallen met de woorden eronder): `programma="gat"` met `modus="ronde"` voor slide 5, `programma="product"` voor slide 9 (dient doel 1 en 2), `programma="product"` met `modus="kaal"` en `zones` voor slide 12, `programma="bug"` voor slide 13 (dient doel 3), `programma="som"` met `modus="kaal"`, `verberg` en `groepen` voor slide 15; `Kaart.vue` (de kaart van K3.1 met SPRING0 erbij) voor slide 7; `LusDelen.vue` voor slide 10 (dient doel 2). Alle toestanden hangen aan het kliknummer, dus terugklikken en direct springen werken. Dit is de derde kopie van `motor.ts` (K3.1, K3.2, K3.3): verhuis hem met `Machine.vue` naar `addon/components/`.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de instructiekaart op de achterkant) en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- De machine is verzonnen en volgt K3.1. `SPRING0` is een eigen instructie; echte processors hebben vergelijkbare voorwaardelijke sprongen (bijvoorbeeld "spring als het resultaat nul is"), maar ik noem geen merk of instructieset. Er is dus niets nakijken.
+- `machine.py` in deze map, voor opdracht 6: de machine van K3.2 met `SPRING0` en het programma `PRODUCT`. De meldingen, zoals "na 2000 stappen nog niet gestopt: zit er een lus in?", komen uit het bestand zelf; alleen de opmaak van de traceback verschilt per Python-versie.
+- `SPRING0` is een eigen instructie van deze machine. Echte processors hebben vergelijkbare sprongen, zoals "spring als de uitkomst nul is".

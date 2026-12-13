@@ -57,7 +57,7 @@ const vragen = [
 .sc-knop.is-groot { font-size: 22px; padding: 12px 36px; border-radius: 8px; }
 .is-markeer { outline: 4px solid var(--c-sunflower); outline-offset: 3px; }
 .sc-vragen { margin: 0; font-size: 26px; }
-.slidev-layout ol.sc-vragen > li { color: #625F55; margin: 22px 0; padding-left: 0; }
+.slidev-layout ol.sc-vragen > li { color: #5F5D84; margin: 22px 0; padding-left: 0; }
 .slidev-layout ol.sc-vragen > li.is-nu { opacity: 1; font-weight: 700; color: var(--c-forest); }
 .slidev-layout ol.sc-vragen > li.is-klaar::after { content: ' \2713'; }
 @container dia (max-width: 700px) {

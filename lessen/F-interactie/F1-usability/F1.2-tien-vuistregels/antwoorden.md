@@ -6,7 +6,7 @@ A (Wat kan ik hier doen?). Bij vier knoppen zonder tekst zie je niet wat je kunt
 
 ## Opdracht 1 (T2): sorteren
 
-Er is geen vast goed antwoord; het gaat om een indeling die de leerling kan verdedigen. Veelvoorkomende groepjes: "het zegt niet wat er gebeurt" (A, E), "je kunt niet terug" (F), "te veel of te ingewikkeld" (C, G), "moeilijk te onthouden" (H, J), "ziet er hetzelfde uit maar doet iets anders" (B, D). Een indeling met bijvoorbeeld 3 tot 6 groepjes is gebruikelijk. Gaat het mis: de groepjes hebben geen naam, of het zijn tien groepjes van één.
+Bij a en b is er geen vast goed antwoord; het gaat om een indeling die de leerling kan verdedigen. Veelvoorkomende groepjes: "het zegt niet wat er gebeurt" (A, E), "je kunt niet terug" (F), "te veel of te ingewikkeld" (C, G), "moeilijk te onthouden" (H, J), "ziet er hetzelfde uit maar doet iets anders" (B, D). Een indeling met bijvoorbeeld 3 tot 6 groepjes is gebruikelijk. Gaat het mis: de groepjes hebben geen naam, of het zijn tien groepjes van één.
 
 ## Opdracht 2 (R) en de rondes
 
@@ -51,17 +51,19 @@ Grensgevallen: D past ook onder 4 (alle staaf-handvatten gaan naar je toe); E pa
 
 **c.** (T2) Voorbeeld probleem a (wasmachine): een lampje en een piep na Start. Voorbeeld probleem e (routeplanner): "Ik vond geen route. Controleer of je start en bestemming bestaan, of kies een ander tijdstip."
 
-## Opdracht 5 (vwo in de les, havo huiswerk)
+## Opdracht 5 (vwo)
 
-**a.** (T2) Een vraag bij elke actie volgt regel 5 (voorkom fouten), en schaadt regel 7 (wees snel voor experts) en regel 8 (houd het eenvoudig).
+**a.** (T2) Een vraag bij elke actie volgt regel 5 (voorkom fouten). Regel 7 (wees snel voor experts) en regel 8 (houd het eenvoudig) komen in het gedrang.
 
-**b.** (I) (i) Het verwijderen van je account: wel een vraag. De gevolgen zijn groot en niet terug te draaien, en regel 5 weegt dan zwaarder dan snelheid. (ii) Een bericht openen: geen vraag. Er kan niets misgaan en een vraag zou elke keer tijd kosten. Een goed antwoord noemt de gebruiker en de gevolgen.
+**b.** (I) Wel een vraag. De gevolgen zijn groot en niet terug te draaien; regel 5 weegt dan zwaarder dan snelheid.
 
-**c.** (I) Bijvoorbeeld regel 8 (houd het eenvoudig) tegenover regel 10 (geef hulp): hulp bij elk veld maakt het scherm druk. Of regel 6 (laat herkennen) tegenover regel 8: alle opties tonen is rommelig. Elk geldig paar met uitleg is goed.
+**c.** (I) Geen vraag. Er kan niets misgaan, en een vraag kost elke keer tijd. Een goed antwoord bij b en c noemt de gebruiker en de gevolgen.
+
+**d.** (I) Bijvoorbeeld regel 8 (houd het eenvoudig) tegenover regel 10 (geef hulp): hulp bij elk veld maakt het scherm druk. Of regel 6 (laat herkennen) tegenover regel 8: alle opties tonen is rommelig. Elk paar met een goede uitleg is goed.
 
 ## Opdracht 6 (T2)
 
-Eigen antwoorden. Controleer dat de drie delen er staan (wat deed ik, wat verwachtte ik, wat gebeurde er) en dat de regel past bij het probleem.
+Eigen antwoorden. Controleer bij a dat de drie delen er staan (wat deed ik, wat verwachtte ik, wat gebeurde er), en bij b dat de regel past bij het probleem.
 
 ## Exit-ticket
 

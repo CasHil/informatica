@@ -4,31 +4,15 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-De vuistregelkaart (F1.2) en de ernstschaal (F1.3) staan op de achterkant. Je mag ze bij elke opdracht gebruiken.
-
-## Bij de rollen (2 minuten, met je groep)
-
-Taak 1 is de hoofdtaak van jullie opdrachtkaart uit P.7. Kies taak 2 uit jullie moet-eisen (P.2). Een taak zegt wat de tester wil bereiken, niet hoe. Fout: "Druk op Toevoegen." Goed: "Zet de klus 'was ophangen' op donderdag."
-
-| | Taak (één zin, zonder de naam van een knop) |
-| --- | --- |
-| Taak 1 | |
-| Taak 2 | |
-
-| | Wie is de tester? (uit je lijst van P.9) | Hoe hoort hij of zij bij de doelgroep? | Kent de tester het product al? |
-| --- | --- | --- | --- |
-| Tester 1 | | | |
-| Tester 2 | | | |
-
-Schrijf geen echte namen op het rapport: gebruik tester 1 en tester 2.
+De vuistregelkaart (F1.2) en de ernstschaal (F1.3) staan achteraan. Je mag ze bij elke opdracht gebruiken.
 
 ## Opdracht 1: kijk naar Ria
 
-Daan zegt: dit snapt iedereen. Hoeveel problemen komt Ria tegen? Mijn voorspelling: ........
+Daan maakte met Yara het programma Kluslijst. Daan zegt: dit snapt iedereen.
 
-Noteer elk moment waarop Ria vastloopt, aarzelt of iets zegt wat Daan niet verwacht. Schrijf op wat je ziet en hoort.
+**a.** Hoeveel problemen komt Ria tegen? Mijn voorspelling: ........
+
+**b.** Schrijf elk moment op waarop Ria vastloopt, aarzelt of iets zegt wat Daan niet verwacht. Schrijf op wat je ziet en hoort.
 
 | Nr | Wat zag of hoorde je? |
 | --- | --- |
@@ -41,13 +25,13 @@ Noteer elk moment waarop Ria vastloopt, aarzelt of iets zegt wat Daan niet verwa
 
 Aantal momenten dat ik vond: ........ Aantal dat de klas samen vond: ........
 
-Wat Daan na afloop vroeg en wat Ria zei: ......................................................
+**c.** Wat vroeg Daan na afloop, en wat zei Ria? ......................................................
 
-## Opdracht 2: van notitie naar probleem
+## Opdracht 2: maak van een notitie een probleem
 
-Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). Schrijf alleen wat je weet van de notitie.
+Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). Schrijf alleen op wat in de notitie staat.
 
-**Notitie A** (samen): Ria typt 7 bij "Nummer". Er staan twee klussen op de lijst. Het programma stopt met een foutmelding (IndexError).
+**a.** Notitie A (samen met je docent): Ria typt 7 bij "Nummer". Er staan twee klussen op de lijst. Het programma stopt met een foutmelding (IndexError).
 
 | Onderdeel | Jouw antwoord |
 | --- | --- |
@@ -57,7 +41,7 @@ Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). 
 | Vuistregel (nummer en naam) | |
 | Ernst (1 tot 4), met de drie vragen | |
 
-**Notitie B** (alleen): Ria vinkt klus 1 af. Het scherm blijft leeg. Ze zegt: "Is het gelukt? Ik zie niets." Ze typt `l` om te kijken en ziet "1. was ophangen (4)".
+**b.** Notitie B (alleen): Ria vinkt klus 1 af. Het scherm blijft leeg. Ze zegt: "Is het gelukt? Ik zie niets." Ze typt `l` om te kijken en ziet "1. was ophangen (4)".
 
 | Onderdeel | Jouw antwoord |
 | --- | --- |
@@ -65,15 +49,29 @@ Werk elke notitie uit in drie delen, met een vuistregel en een ernst (1 tot 4). 
 | Wat verwachtte hij of zij? | |
 | Wat gebeurde er? | |
 | Vuistregel (nummer en naam) | |
-| Ernst (1 tot 4), met de drie vragen (als je tijd hebt) | |
+| Ernst (1 tot 4), met de drie vragen | |
 
-## Opdracht 3: de test (de notulist schrijft)
+## Opdracht 3: test met twee testers (groep)
 
-Doe twee tests. Regels voor de gespreksleider: leg de taak uit, zeg "denk hardop, ik help niet", zwijg en vraag alleen "wat denk je nu?". Regels voor de notulist: schrijf op wat je ziet en hoort, met de tijd erbij. Geen oordeel.
+**a.** Kies twee taken. Taak 1 is de hoofdtaak van jullie opdrachtkaart uit P.7. Taak 2 komt uit een andere moet-eis (P.2). Een taak zegt wat de tester wil bereiken, niet hoe. Fout: "Druk op Toevoegen." Goed: "Zet de klus 'was ophangen' op donderdag."
 
-Rollen deze test: gespreksleider ............ notulist ............ maker ............ (vierde persoon: tijd en tweede notulist ............)
+| | Taak (één zin, zonder de naam van een knop) |
+| --- | --- |
+| Taak 1 | |
+| Taak 2 | |
 
-**Tester 1**
+**b.** Schrijf op wie de testers zijn. Gebruik in het rapport geen echte namen, maar tester 1 en tester 2.
+
+| | Wie is het? | Hoe hoort hij of zij bij de doelgroep? | Kent de tester het product al? |
+| --- | --- | --- | --- |
+| Tester 1 | | | |
+| Tester 2 | | | |
+
+**c.** Verdeel de rollen. De gespreksleider geeft de taak, zegt "Denk hardop, ik help niet", zwijgt en vraagt alleen "Wat denk je nu?". De notulist schrijft op wat hij ziet en hoort, met de tijd erbij, zonder oordeel.
+
+Gespreksleider: ............ Notulist: ............ Maker: ............ (vierde persoon: tijd en tweede notulist ............)
+
+**d.** Doe de test met tester 1. De notulist schrijft.
 
 | Tijd | Taak | Wat deed de tester? Wat zei hij of zij? |
 | --- | --- | --- |
@@ -86,7 +84,7 @@ Rollen deze test: gespreksleider ............ notulist ............ maker ......
 
 Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je missen? ......................
 
-**Tester 2**
+**e.** Wissel de rollen en doe de test met tester 2.
 
 | Tijd | Taak | Wat deed de tester? Wat zei hij of zij? |
 | --- | --- | --- |
@@ -99,9 +97,9 @@ Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je mis
 
 Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je missen? ......................
 
-## Opdracht 4: het testrapport (per groep één)
+## Opdracht 4: maak het testrapport (groep)
 
-**a.** Zet elke waarneming die over het product gaat in een probleem. Minstens 4 problemen (havo) of 5 (vwo).
+**a.** Maak van elke waarneming over het product een probleem. Havo: minstens 4 problemen, vwo: minstens 5.
 
 | Nr | Wat deed de gebruiker? | Wat verwachtte hij of zij? | Wat gebeurde er? | Regel | Ernst | Testers (x van 2) | Minuten om op te lossen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -111,9 +109,9 @@ Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je mis
 | 4 | | | | | | | |
 | 5 | | | | | | | |
 
-**b.** Sorteer: eerst op ernst (hoog eerst), daarna op het aantal testers. Zet de volgorde van de nummers hier: ..............................
+**b.** Sorteer de problemen: eerst op ernst (hoog eerst), dan op het aantal testers. Volgorde van de nummers: ..............................
 
-**c.** Jullie hebben 25 minuten werk voor het oplossen. Tel de minuten van boven af op tot 25.
+**c.** Jullie hebben 25 minuten om problemen op te lossen. Tel de minuten van boven af op tot 25. Wat niet past, wordt een bekend gebrek.
 
 | Plek | Nr | Minuten | Samen | Besluit (oplossen of bekend gebrek) |
 | --- | --- | --- | --- | --- |
@@ -123,31 +121,37 @@ Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je mis
 | 4 | | | | |
 | 5 | | | | |
 
-**d.** Verdeel het oplossen: wie doet welk probleem voor wanneer? .................................................................
+**d.** Wie lost welk probleem op, en wanneer? .................................................................
 
-**e.** Wie waren de testers en hoe horen ze bij de doelgroep? Wat betekent dat voor wat je mag concluderen? (één zin) ..................................................................
+**e.** Wat betekent het voor je conclusie wie de testers waren? Schrijf één zin. ..................................................................
 
-## Opdracht 5: hoeveel testers? (vwo)
+## Opdracht 5: hoeveel testers zijn genoeg? (vwo)
 
-Onderzoekers (Nielsen en Landauer, 1993) vonden gemiddeld dat één tester ongeveer 31% van de problemen vindt, en dat testers los van elkaar elk met die kans een probleem zien. Het deel van de problemen dat n testers samen vinden, is dan 1 - (1 - 0,31)ⁿ.
+> **De formule.** Eén tester vindt gemiddeld ongeveer 31% van de problemen (Nielsen en Landauer, 1993). Elke tester heeft die kans, los van de anderen. Dan vinden n testers samen dit deel van de problemen: 1 − (1 − 0,31)ⁿ.
 
-**a.** Vul de tabel in (rond af op hele procenten).
+**a.** Vul de tabel in. Rond af op hele procenten.
 
 | Aantal testers n | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
 | Deel van de problemen gevonden | | | | | |
 
-**b.** Jullie hadden twee testers. Hoeveel procent van de problemen vinden zij volgens de formule? Schrijf daarna één zin die je aan een gebruiker durft te zeggen over wat jullie niet gevonden hebben.
+**b.** Jullie hadden twee testers. Schrijf één zin die je eerlijk aan de gebruiker kunt zeggen over de problemen die jullie niet vonden.
 
-**c.** Noem twee redenen waarom de formule jullie test niet precies voorspelt (denk aan wie de testers zijn, en aan of elk probleem even makkelijk te vinden is).
+..................................................................
 
-## Opdracht 6: een derde test (extra, of huiswerk)
+**c.** Noem twee redenen waarom de formule jullie test niet precies voorspelt. Denk aan wie de testers zijn, en of elk probleem even makkelijk te vinden is.
 
-Doe dezelfde test met een derde tester, nadat de gekozen problemen zijn opgelost. Wat is er verbeterd? Wat is er nieuw misgegaan?
+..................................................................
 
-Resultaat: ......................................................................
+## Opdracht 6: doe een derde test (extra)
 
-## Achterkant: vuistregelkaart (F1.2)
+Doe dezelfde test met een derde tester, nadat jullie de gekozen problemen hebben opgelost.
+
+**a.** Wat is er verbeterd? ......................................................................
+
+**b.** Wat gaat er nu nieuw mis? ......................................................................
+
+## Vuistregelkaart (F1.2)
 
 | Nr | Regel | Wat het betekent |
 | --- | --- | --- |
@@ -162,7 +166,7 @@ Resultaat: .....................................................................
 | 9 | Help bij fouten | Zeg in gewone taal wat er mis is en wat je kunt doen |
 | 10 | Geef hulp waar het nodig is | Kort, doorzoekbaar, bij de taak |
 
-## Achterkant: de ernstschaal (F1.3)
+## Ernstschaal (F1.3)
 
 Drie vragen: hoe vaak, hoe erg, te omzeilen? Daarna een cijfer.
 

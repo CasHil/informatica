@@ -281,9 +281,9 @@ clicks: 2
 
 <!--
 BEGELEIDE INOEFENING (0:26 tot 0:32). Werkblad opdracht 1. De machine onthoudt alleen: was het laatste symbool een b? Eerst zonder ring.
-Ik doe (voor de klik): "Ik wil woorden die op b eindigen. Dan moet de ring om de toestand waarin de machine zegt: het laatste was een b. Dat is b." Klik 1: ring om b. Test: "aab" geaccepteerd, "aba" afgewezen (reken het in je hoofd uit), en het lege woord: afgewezen, want je staat in niet b.
+Ik doe (voor de klik): "Ik wil woorden die op b eindigen. Dan moet de ring om de toestand waarin de machine zegt: het laatste was een b. Dat is b." Klik 1: ring om b. Test: aab geaccepteerd, aba afgewezen (reken het in je hoofd uit), en het lege woord: afgewezen, want je staat in niet b.
 Wij doen (klik 2): "Wil ik woorden die niet op b eindigen?" De klas zegt de ring: om niet b. Test: aab is nu afgewezen. Vraag: "En het lege woord?" Geaccepteerd: het eindigt niet op b.
-Jij doet: werkblad 1c (woorden die op a eindigen); de klas leest dit zelf af. Het lege woord is dan een valkuil (zie lesplan).
+Jij doet: werkblad 1e (woorden die op a eindigen). Het lege woord is dan een valkuil.
 -->
 
 ---
@@ -312,20 +312,21 @@ clicks: 1
 <!--
 CONTROLE 3 (0:32 tot 0:34). Doel 3, zonder mijn hulp. De toestanden tellen de a's: nul, één, meer dan één. Woorden met precies één a eindigen in de toestand een.
 Wie A kiest, wil "geen a". Wie C kiest, wil "minstens twee a's". Wie D kiest, accepteert dan ook woorden als aa (twee a's, toestand meer), en die hebben niet precies één a.
-Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eerst opdracht 1c klassikaal.
+Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eerst opdracht 1e klassikaal.
 -->
 
 ---
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Havo 2, 3, 4. Vwo 3, 5
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 3 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Maak opdracht 1 af. Klaar? Opdracht 6.
+Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 6.
 
 </div>
 
@@ -333,7 +334,7 @@ Lastig? Maak opdracht 1 af. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 2 en 3 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 2 of 3 onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig.
 Opdracht 2 en 4 zijn voor vwo huiswerk.
 -->

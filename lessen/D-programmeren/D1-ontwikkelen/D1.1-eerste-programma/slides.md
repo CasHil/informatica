@@ -340,7 +340,7 @@ Werkblad opdracht 2. Lukt het? Help dan je buur.
 BEGELEIDE INOEFENING (0:30 tot 0:35). Nu gaan de computers open. De eerste drie minuten zijn de vaste startroutine.
 Ik doe (1 min): ik laat op het grote scherm de vier stappen zien in de editor van school (bijvoorbeeld Thonny: groene knop of F5). Ik wijs aan waar de code staat en waar de uitvoer komt.
 Wij doen (2 min): iedereen typt opdracht 2a over en voert uit. Wie uitvoer ziet, steekt een duim op. Ik wacht tot ik bijna alle duimen zie; wie klaar is, helpt de buur.
-Jij doet (2 min): opdracht 2b. Haal zelf een aanhalingsteken weg, voer uit, lees de melding, herstel.
+Jij doet (2 min): opdracht 2b tot en met 2d. Haal zelf een aanhalingsteken weg, voer uit, lees de melding, herstel.
 CONTROLE 5, wisbordje: "Welk regelnummer stond in jouw foutmelding?" (2)
 Heeft minder dan 80% een werkend programma, dan doe ik 2a nog één keer voor en zet ik tweetallen achter één computer (bestuurder typt, navigator let op fouten).
 -->
@@ -349,14 +349,14 @@ Heeft minder dan 80% een werkend programma, dan doe ik 2a nog één keer voor en
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3a, 3b, 4a, 4b
-- Vwo: 3c, 4 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: 3a, 3b, 4 en 5a tot 5c
+- Vwo: 3c, 3d, 4, 5 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 2c. Klaar? Opdracht 6.
+Klaar? Maak opdracht 7.
 
 </div>
 
@@ -364,11 +364,11 @@ Lastig? Begin met 2c. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Eerst voorspellen op papier, dan pas typen en uitvoeren.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden of nog geen werkend programma hadden. Wie bij controle 3 of 5 onder de balk zat, werkt eerst met mij aan opdracht 2c.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden of nog geen werkend programma hadden. Wie bij controle 3 of 5 fout had, doet eerst met mij een voorbeeld op het bord: het laatste haakje van regel 1 weg, de melding lezen, herstellen.
 Bij een foutmelding help ik niet meteen. Ik vraag: "Welk regelnummer staat er? Wat zegt de laatste regel?" Over de aanpak vraag ik: "Hoe weet je dat je voorspelling klopt, voordat je typt?"
-Opdracht 5 (eigen programma) is voor havo huiswerk, vwo begint eraan in de les.
+Opdracht 6 (het visitekaartje) is voor havo huiswerk, vwo begint eraan in de les.
 -->
 
 ---

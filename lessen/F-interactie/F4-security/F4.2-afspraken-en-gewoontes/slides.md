@@ -24,7 +24,7 @@ Vooraf: kijk bij de exit-tickets van F4.1 (vraag 2) of de klas "stop, controleer
 Schrijf beide op je wisbordje. Eén uit F4.1, één uit E2.
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog.
+VOORKENNIS (0:00 tot 0:04). Iedereen schrijft twee woorden op en houdt het bordje op mijn teken tegelijk omhoog.
 Goed uit F4.1: haast, autoriteit, angst, beloning, vertrouwdheid. Goed uit E2 (E2.2 en E2.3): versleuteling, hash met zout, de tweede stap (tweestapsverificatie), updates, firewall, back-up. Toegangsbeheer en logbestanden komen niet uit E2: reken ze goed als bonus, ze komen in de les.
 Ik vraag twee leerlingen: "En hoe hangen die twee samen?" Antwoord: een aanvaller omzeilt de techniek via de mens. Dat is het punt van vandaag, aan de andere kant: wat doet een club eraan?
 Wie niets kan noemen uit E2: dat is een signaal voor slide 7, daar komen tweede stap en updates kort terug.
@@ -249,7 +249,7 @@ Heeft minder dan 80% het goed, dan loop ik de vier vragen van slide 13 bij elk a
 
 # Samen: een afspraak over meldingen
 
-Werkblad opdracht 1. Schrijf in tweetallen één afspraak. Toets hem met de vier vragen.
+Werkblad opdracht 1. Schrijf in tweetallen één afspraak. Welke van de vier vragen haalt hij nog niet?
 
 <Timer :minuten="3" />
 
@@ -264,9 +264,9 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Heef
 
 # Nu jij: vijf afspraken voor de club
 
-- Havo: 2, met zinsbouw. Vwo: 2, 2b
+- Havo 2a en 2b, vwo 2a tot en met 2d
 - Alleen; twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 5
 
 <Timer :minuten="11" />
@@ -274,8 +274,8 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Heef
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
 Havo kiest vijf van de zes afspraken uit de les, schrijft per afspraak wie, wat en wanneer en noteert de techniek. Ongeveer twee minuten per afspraak, plus een minuut opstarten.
-Vwo: dezelfde vijf, zonder zinsbouw, en daarna 2b: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
-Ik zeg de zes punten: wat (havo opdracht 2 met zinsbouw, vwo opdracht 2 en 2b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; opdracht 3 en 4 zijn huiswerk) en klaar (opdracht 5).
+Vwo: dezelfde vijf, zonder zinsbouw, en daarna 2c en 2d: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
+Ik zeg de zes punten: wat (havo opdracht 2a en 2b met zinsbouw, vwo 2a tot en met 2d), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; opdracht 3 en 4 zijn huiswerk) en klaar (opdracht 5).
 Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan één afspraak van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat met de vier vragen?".
 -->
 

@@ -342,18 +342,24 @@ Op de computer testen kan thuis.
 
 # Zelfstandig werken: kies je route
 
-- Havo: opdracht 3a, 4. Vwo: 4, 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
-- Ik kijk mee. Klaar? Opdracht 6
+- Havo: opdracht 3a en 4
+- Vwo: opdracht 4 en 5
+- Eerste twee minuten: geen hulp
+- Vast? Eerst je buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 6.
+
+</div>
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG (0:35 tot 0:46). Begin pas als ongeveer 80% van de klas controle 4 goed had.
-Havo: opdracht 3 (5 minuten) en opdracht 4 (5 minuten). Vwo: opdracht 4 (5 minuten) en opdracht 5 op papier (5 minuten). Eén minuut om te starten. Uitvoeren op de computer is huiswerk.
+Havo: opdracht 3a (5 minuten) en opdracht 4 (5 minuten). Vwo: opdracht 4 (5 minuten) en opdracht 5 op papier (5 minuten). Eén minuut om te starten. Uitvoeren op de computer is huiswerk.
 Wat niet af is, is huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de aanpak vraag ik: "Hoe controleer je dat?" Ik loop eerst langs wie bij een controle twijfelde.
 -->
 

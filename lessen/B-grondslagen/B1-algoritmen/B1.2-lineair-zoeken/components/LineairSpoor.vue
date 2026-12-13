@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /**
  * Lineair zoeken stap voor stap, één klik per vergelijking. Eén wijzer (i) loopt van voor
- * naar achter; elk bekeken vakje wordt grijs, een vondst licht op. Onder de rij staat de
+ * naar achter; elk bekeken vakje wordt doorgestreept, een vondst licht op. Onder de rij staat de
  * gedachte bij die stap en het aantal vergelijkingen tot nu toe. Zelfde beeld als
  * BinairSpoor in B1.3, zodat de klas de twee straks naast elkaar kan leggen.
  * Het beeld hangt alleen af van het kliknummer.
@@ -100,7 +100,7 @@ function plek(i: number) {
   transition: background-color 0.3s ease, transform 0.3s ease;
 }
 .lin-index { font-size: 15px; color: var(--c-moss); margin-top: 4px; font-variant-numeric: tabular-nums; }
-.lin-vak.is-bekeken .lin-waarde { background: transparent; color: #625F55; text-decoration: line-through; outline: 2px dashed #625F55; outline-offset: -2px; }
+.lin-vak.is-bekeken .lin-waarde { background: transparent; color: #5F5D84; text-decoration: line-through; outline: 2px dashed #5F5D84; outline-offset: -2px; }
 .lin-vak.is-nu .lin-waarde { background: var(--c-forest); color: var(--c-cream); transform: translateY(-4px); }
 .lin-vak.is-gevonden .lin-waarde { background: var(--c-sunflower); transform: translateY(-4px); }
 .lin-wijzers { position: relative; height: 50px; margin-top: 2px; }

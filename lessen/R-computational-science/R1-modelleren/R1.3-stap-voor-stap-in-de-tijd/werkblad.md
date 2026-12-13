@@ -2,16 +2,14 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo rekent de computer een vallende bal.** De bal begint met snelheid 0 en plaats 0. Doe in elke stap van `dt` seconden **eerst** de plaats en **dan** de snelheid:
+>
+> 1. plaats wordt plaats + snelheid × `dt` (met de snelheid van het begin van de stap)
+> 2. snelheid wordt snelheid + `g` × `dt` (`g` is 9,8 op aarde en 1,6 op de maan)
 
-De regels van een vallende bal (zonder luchtweerstand). De bal begint met snelheid 0 en afstand 0. In elke stap van `dt` seconden doe je **eerst** de plaats en **dan** de snelheid:
+## Opdracht 1: hoe ver valt de bal in 1 seconde?
 
-1. plaats wordt plaats plus snelheid maal `dt` (met de snelheid van het begin van de stap)
-2. snelheid wordt snelheid plus `g` maal `dt` (`g` is 9,8 op aarde en 1,6 op de maan)
-
-## Opdracht 1: aarde en maan
-
-**a.** Aarde, `g = 9,8`. Vul de tabel in voor 1 seconde. De echte afstand is 4,9 meter.
+**a.** Op aarde is `g` = 9,8. Vul de tabel in.
 
 | tijdstap | stap | plaats na de stap | snelheid na de stap |
 | --- | --- | --- | --- |
@@ -19,9 +17,9 @@ De regels van een vallende bal (zonder luchtweerstand). De bal begint met snelhe
 | 0,5 seconde | 1 | | |
 | 0,5 seconde | 2 | | |
 
-Welke tijdstap komt het dichtst bij 4,9 meter? ..........
+**b.** In het echt valt de bal in 1 seconde 4,9 meter. Welke tijdstap komt daar het dichtst bij?
 
-**b.** Maan, `g = 1,6`, 4 stappen van 0,25 seconde (samen 1 seconde). Stap 1 doen we samen.
+**c.** Op de maan is `g` = 1,6. Reken 4 stappen van 0,25 seconde. Stap 1 staat er al.
 
 | stap | plaats na de stap | snelheid na de stap |
 | --- | --- | --- |
@@ -30,11 +28,11 @@ Welke tijdstap komt het dichtst bij 4,9 meter? ..........
 | 3 | | |
 | 4 | | |
 
-De echte afstand op de maan is 0,8 meter. Hoeveel is de fout na 4 stappen? ..........
+**d.** Op de maan valt de bal in het echt 0,8 meter in 1 seconde. Hoe groot is de fout na 4 stappen?
 
 ## Opdracht 2: hoe lang duurt het om 20 meter te vallen?
 
-Met een `while`-lus stop je zodra de bal 20 meter of meer gevallen is. Je telt de stappen en vermenigvuldigt met `dt`.
+Dit programma stopt zodra de bal 20 meter of meer gevallen is. Het print het aantal stappen maal `dt`.
 
 ```python
 g = 9.8
@@ -49,7 +47,7 @@ while plaats < 20:
 print(stappen * dt)
 ```
 
-**a.** (traceren) Reken met de hand voor `dt = 1`. Vul de tabel in en stop als plaats 20 of meer is.
+**a.** Neem `dt = 1`. Vul de tabel in tot de plaats 20 of meer is.
 
 | stap | plaats | snelheid |
 | --- | --- | --- |
@@ -57,33 +55,49 @@ print(stappen * dt)
 | 2 | | |
 | 3 | | |
 
-Het programma print: ..........
+**b.** Wat print het programma bij `dt = 1`?
 
-**b.** (traceren) Reken met de hand voor `dt = 0.5`. Hoeveel stappen? Wat print het programma? (Een tabel van 5 regels is genoeg.)
+**c.** Neem `dt = 0.5`. Vul de tabel in tot de plaats 20 of meer is.
 
-**c.** (uitleggen) De echte valtijd is 2,02 seconde. Welke van de twee tijdstappen geeft het beste antwoord? Verwacht je dat `dt = 0.1` nog beter is?
+| stap | plaats | snelheid |
+| --- | --- | --- |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
 
-## Opdracht 3: de fout voorspellen
+**d.** Wat print het programma bij `dt = 0.5`?
 
-Bij 10 stappen is de plaats na 1 seconde 4,41 meter (fout 0,49). Bij 100 stappen is dat 4,851 (fout 0,049).
+**e.** In het echt duurt de val 2,02 seconde. Welke tijdstap komt daar het dichtst bij?
 
-**a.** Wat verwacht je voor de fout bij 20 stappen? En bij 40 stappen? (Denk: elke keer twee keer zoveel stappen.)
+## Opdracht 3: hoe groot is de fout?
 
-**b.** Wat verwacht je voor de fout bij 1000 stappen?
+Na 1 seconde vallen ligt de computer er steeds een stukje naast. Dat stukje heet de fout.
 
-**c.** Een computer doet een miljoen stappen per seconde. Hoeveel stappen heb je nodig voor een fout kleiner dan 0,001 meter? Hoe lang rekent de computer daar ongeveer over?
+**a.** Vul de tabel in. Let op: 20 stappen is twee keer zoveel als 10.
 
-## Opdracht 4: waarom 4,9 gedeeld door het aantal stappen (vwo; 4a en 4c in de les, 4b thuis)
+| stappen | 10 | 20 | 40 | 100 | 1000 |
+| --- | --- | --- | --- | --- | --- |
+| **fout in meter** | 0,49 | | | 0,049 | |
+
+**b.** Hoeveel stappen heb je minstens nodig voor een fout kleiner dan 0,001 meter?
+
+**c.** Een computer doet een miljoen stappen per seconde. Hoe lang rekent hij over de stappen van vraag b?
+
+## Opdracht 4: waar komt de fout vandaan? (vwo)
 
 Neem `n` stappen in 1 seconde, dus `dt = 1/n`. Na `k` stappen is de snelheid `9,8 · k/n`.
 
-**a.** In stap 1 valt de bal 0 meter. In stap 2 valt hij `9,8 · (1/n) · (1/n)`. Schrijf op hoeveel hij in stap 3 en in stap `k + 1` valt.
+**a.** In stap 1 valt de bal 0 meter. In stap 2 valt hij `9,8 · (1/n) · (1/n)`. Hoeveel valt hij in stap 3? En in stap `k + 1`?
 
-**b.** Tel alle stappen op. Gebruik `0 + 1 + 2 + ... + (n − 1) = n(n − 1)/2`. Laat zien dat de plaats na 1 seconde gelijk is aan `4,9 · (n − 1)/n`. Wat is dan de fout?
+**b.** Tel alle stappen op en gebruik `0 + 1 + 2 + ... + (n − 1) = n(n − 1)/2`. Laat zien dat de bal na 1 seconde `4,9 · (n − 1)/n` meter gevallen is. Hoe groot is de fout dan?
 
-**c.** Draai nu de twee regels in de lus om (eerst de snelheid, dan de plaats). Met 10 stappen komt er 5,39 uit. Bereken het gemiddelde van 4,41 en 5,39. Wat valt je op? Probeer hetzelfde met 2 stappen (2,45 en 7,35).
+**c.** Draai de twee regels in de lus om: eerst de snelheid, dan de plaats. Met 10 stappen valt de bal dan 5,39 meter. Bereken het gemiddelde van 4,41 en 5,39.
 
-## Opdracht 5: Python (huiswerk, computer, ongeveer 15 minuten)
+**d.** Met 2 stappen valt de bal 2,45 meter, en omgedraaid 7,35 meter. Bereken het gemiddelde. Wat valt je op?
+
+## Opdracht 5: de val in Python
 
 ```python
 g = 9.8
@@ -97,9 +111,9 @@ for stap in range(stappen):
 print(round(plaats, 4))
 ```
 
-**a.** (traceren) Voorspel de uitvoer voor `stappen = 10`. Typ de code over en controleer.
+**a.** Voorspel wat het programma print. Typ de code daarna over en controleer.
 
-**b.** (traceren) Draai het programma voor 1, 2, 10, 100 en 1000 stappen. Vul de tabel in.
+**b.** Draai het programma voor 1, 2, 10, 100 en 1000 stappen. Vul de tabel in.
 
 | stappen | gevallen na 1 s | fout (4,9 min dat getal) |
 | --- | --- | --- |
@@ -109,8 +123,16 @@ print(round(plaats, 4))
 | 100 | | |
 | 1000 | | |
 
-**c.** (uitleggen) Probeer `stappen = 10000000` (tien miljoen). Wat merk je? Waarom hoef je niet verder te gaan?
+**c.** Probeer `stappen = 10000000` (tien miljoen). Wat merk je?
 
-## Opdracht 6: extra
+**d.** Waarom heeft het geen zin om nog meer stappen te nemen?
 
-Hoe lang duurt het om 20 meter te vallen op de maan (`g = 1.6`)? (schrijven) Pas het programma van opdracht 2 aan en draai het voor `dt = 1`, `dt = 0.1` en `dt = 0.01`. Welke waarde verwacht je voor de echte valtijd?
+## Opdracht 6: 20 meter vallen op de maan (extra)
+
+Verander in het programma van opdracht 2 `g` in `1.6`. Draai het voor drie tijdstappen.
+
+| `dt` | 1 | 0.1 | 0.01 |
+| --- | --- | --- | --- |
+| **het programma print** | | | |
+
+Hoe lang duurt de val van 20 meter op de maan in het echt, denk je?

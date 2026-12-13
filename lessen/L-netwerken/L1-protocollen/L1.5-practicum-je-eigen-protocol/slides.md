@@ -283,7 +283,7 @@ Dan zeg ik: "Jullie protocol is P. Op de volgende slide ga je het Q maken."
 - Mijlpalen: wisselvallig, druk, ver weg
 - Basis: 2, 3. Verdieping: 2, 4
 - In tweetallen, eerst twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -296,7 +296,7 @@ Klaar? Opdracht 5. Ik teken af.
 <!--
 ZELFSTANDIG WERKEN (0:30 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1c klassikaal en kort ik de tijd in tot 10 minuten (opdracht 2d en 3 vervallen).
 Mijlpaal 1 is 20 van 20 op wisselvallig, mijlpaal 2 is 20 van 20 op druk met minder dan 40 berichten, mijlpaal 3 is hetzelfde op ver weg, met time-out.
-Ik zeg de zes punten: wat (de route en de mijlpalen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpalen af; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route en de mijlpalen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpalen af; huiswerk doe je thuis) en klaar (opdracht 5).
 Ik loop langs, begin bij leerlingen die bij controle 4 twijfelden, en teken af. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer: M1 (al klaar), M2 (druk 20 van 20 en minder dan 40 berichten), M3 (ver weg, verdieping).
 Over het venster zeg ik dat dit het aantal pakketjes per ronde is waar L1.4 over ging ("hoeveel de afzender per ronde stuurt"). Hint bij vastlopen op druk: de zender kan minder per ronde sturen met staat.get("venster", 99). De lus uit opdracht 2c laat zien welk venster het zuinigst is.
 Hint bij ver weg: hoe lang is een pakketje met zijn bevestiging onderweg? Dat is de time-out.

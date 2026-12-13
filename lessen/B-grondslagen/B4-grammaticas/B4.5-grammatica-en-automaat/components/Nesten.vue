@@ -46,9 +46,9 @@ const uitleg = computed(() => {
 
 <style>
 .ne-lijst { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; min-height: 270px; }
-.ne-rij { display: grid; grid-template-columns: 60px 340px 1fr; align-items: center; font-family: var(--f-mono); font-size: 36px; font-weight: 700; color: #625F55; transition: color 0.3s ease; }
+.ne-rij { display: grid; grid-template-columns: 60px 340px 1fr; align-items: center; font-family: var(--f-mono); font-size: 36px; font-weight: 700; color: #5F5D84; transition: color 0.3s ease; }
 .ne-rij.is-nu { color: var(--c-ink); }
-.ne-rij:not(.is-nu) .ne-s { background: transparent; outline: 2px dashed #625F55; outline-offset: -2px; }
+.ne-rij:not(.is-nu) .ne-s { background: transparent; outline: 2px dashed #5F5D84; outline-offset: -2px; }
 .ne-pijl { color: inherit; }
 .ne-s { background: var(--c-sunflower); border-radius: 6px; padding: 0 8px; margin: 0 2px; }
 .ne-regel { font-size: 24px; color: inherit; font-weight: 500; }

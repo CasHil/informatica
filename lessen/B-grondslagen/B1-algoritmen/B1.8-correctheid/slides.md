@@ -60,7 +60,7 @@ Regel: jullie zeggen eerst wat eruit moet komen, dan voer ik uit.
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Ik typ de lijst die de klas roept.
-Bij elke test vraag ik: "Wat verwacht je?" Dan pas op Enter. Ik zet bij elke lijst die klopt een groen streepje op het bord.
+Bij elke test vraag ik: "Wat verwacht je?" Dan pas op Enter. Ik zet bij elke lijst die klopt een streepje op het bord.
 De klas let op welke lijsten wel en niet slagen. Bijna iedereen kiest lijsten met allemaal verschillende getallen. Die slagen allemaal. Laat de klas vijf of zes lijsten proberen.
 Stokt het na zes slagende lijsten: "Welk soort lijst hebben we nog niet geprobeerd?" Niet meer verklappen.
 Zodra iemand een dubbel getal noemt (zoals 3 1 3 of 4 4 7), laat ik het programma falen. Vraag: "Waarom zaten jullie er eerst niet op?"
@@ -237,7 +237,7 @@ clicks: 9
 <!--
 UITLEG stap 3 (0:18 tot 0:22). Eén nieuw idee: een zin die na elke ronde waar blijft. Vóór klik 1 zeg ik: "Dit is selection sort uit B1.4."
 Voor elke wissel laat ik de klas voorspellen: "Welke getallen staan er na ronde 2 vooraan?" Ik laat ze het hardop zeggen en klik dan. De klas let op welke getallen vooraan staan; een leerling verklaart wat er na elke ronde waar is.
-Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkergroen.
+Twee klikken per ronde: eerst de kleinste van de rest (geel), dan de wissel. Vooraan wordt donkerblauw.
 Na klik 2: "Wat is er nu waar?" Een leerling zegt het. Na klik 4 en 6 weer. Richting klik 8: "Wat verandert er in de zin?" Het getal.
 Klik 4: de 2 staat al op plek 1, dus er is niets te wisselen. De zin blijft toch waar.
 Klik 9: er is geen ronde 5, want het laatste getal is vanzelf het grootste. Dan de naam: invariant.
@@ -374,7 +374,7 @@ BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:34), doel 1. Werkblad opdracht 1:
 Rij 1 vul ik op het bord in en de klas zegt mee (ik doe). Rij 2 en 3 in tweetallen (wij doen). Rij 4 tot en met 6 alleen (jij doet).
 Dan stel ik bij elke versie dezelfde vraag, voordat ik klik: "Welke rij van jouw tabel vangt deze versie? Schrijf het rijnummer op je wisbordje en steek op." Dan klik ik.
 Goed: versie A rij 6 (laatste paar verkeerd), versie C rij 5 (dubbele getallen), versie D rij 3 (leeg). Elke versie wordt door precies één rij gevangen.
-Klik 6: versie B klopt voor alle zes. "Betekent dat dat B altijd klopt?" Nee: dat weten we pas met een redenering. Dat is opdracht 5 en 6 voor vwo.
+Klik 6: versie B klopt voor alle zes. "Betekent dat dat B altijd klopt?" Nee: dat weten we pas met een redenering. Dat oefent vwo in opdracht 5 en 7.
 Heeft een leerling bij versie C geen rij die hem vangt, dan ontbreekt de soort "dubbele getallen" in zijn tabel. Laat hem die nu toevoegen.
 Heeft minder dan 80% versie A goed, schrijf dan het verschil tussen range(len(lijst) - 2) en range(len(lijst) - 1) samen op het bord uit.
 -->
@@ -383,24 +383,24 @@ Heeft minder dan 80% versie A goed, schrijf dan het verschil tussen range(len(li
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3a, 4a
-- Vwo: opdracht 2b, 2c, 3b, 5a, 5b
+- Havo: opdracht 2, 3a, 4a en 4b
+- Vwo: opdracht 2b, 2c, 3b, 5a, 5b, 5c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7a en 7b. Ik kijk mee.
+Klaar? Maak opdracht 6a en 6b.
 
 </div>
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4, 5 en 6 goed gingen. Alles gaat op papier; opdracht 7 voeren de leerlingen thuis op de computer uit.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7a en 7b op papier).
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4, 5 en 6 goed gingen. Alles gaat op papier; opdracht 6 voeren de leerlingen thuis op de computer uit.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6a en 6b op papier).
 Wie bij controle 3, 4, 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk havo: opdracht 3b, 4b en 7 (ongeveer 25 minuten). Vwo: opdracht 3a, 4a, 4b, 5c, 6 en 7 (ongeveer 40 minuten); 5d is extra.
+Huiswerk havo: opdracht 3b, 4c, 4d, 6 en 7a tot en met 7d (ongeveer 30 minuten). Vwo: opdracht 3a, 4, 5d, 6 en 7 (ongeveer 50 minuten); 5e en 5f zijn extra.
 -->
 
 ---

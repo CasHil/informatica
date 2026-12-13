@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "twee-getallen-wisselen",
     "titel": "Twee getallen wisselen",
-    "intro": "Je wilt de getallen in twee cellen verwisselen: cel 10 en cel 11 bevatten 7 en 2, en na afloop moet er 2 en 7 staan. Links staat een programma in machinetaal dat dit probeert. Druk op **Draai** en kijk in het geheugen wat er in cel 10 en cel 11 komt te staan. Met **Stap** voer je één instructie tegelijk uit. Pas je het programma aan, druk dan eerst op **Laad**.",
+    "intro": "Cel 10 en 11 bevatten 7 en 2; na afloop moet er 2 en 7 staan. Links staat een programma dat dat probeert. Druk op **Draai**, of op **Stap** voor één instructie tegelijk; pas je het programma aan, druk dan eerst op **Laad**.",
     "props": {
       "programma": "LAAD 11\nBEWAAR 10\nLAAD 10\nBEWAAR 11\nSTOP",
       "data": "10=7, 11=2"
@@ -16,7 +16,7 @@
       },
       {
         "vraag": "Druk op **Laad** en dan steeds op **Stap**. Bij welke instructie gaat de 7 verloren?",
-        "antwoord": "Bij `BEWAAR 10`: cel 10 krijgt de 2 uit A en de 7 die er stond is weg. Daarna is er geen manier meer om de 7 terug te vinden."
+        "antwoord": "Bij `BEWAAR 10`: cel 10 krijgt de 2 uit A, en de 7 die er stond is weg. Daarna vind je de 7 nergens meer terug."
       },
       {
         "vraag": "Schrijf het programma om zodat het wel klopt. Je mag een extra cel gebruiken, bijvoorbeeld cel 12.",
@@ -48,7 +48,7 @@
     "dia": 7,
     "slug": "wisselen-met-tijdelijke-cel",
     "titel": "Wisselen met een tijdelijke cel",
-    "intro": "Om twee getallen te wisselen heb je een derde plek nodig om er een tijdelijk in te bewaren. In cel 10 en 11 staan 7 en 2. Dit programma bewaart de 7 eerst in cel 12 en wisselt dan. Bovenaan zie je de **teller**, de **instructie**, het werkvakje **A** en het **scherm**. Klik op **Volgende**: elke klik is één instructie. Onder het plaatje staat wat er gebeurt.",
+    "intro": "Dit programma bewaart de 7 eerst in cel 12 en wisselt daarna de getallen in cel 10 en 11. Elke klik op **Volgende** voert één instructie uit.",
     "opdrachten": [
       {
         "vraag": "Voorspel de cellen 10, 11 en 12 na afloop. Klik daarna door.",
@@ -60,7 +60,7 @@
       },
       {
         "vraag": "Wat gebeurt er als je de volgorde omdraait en eerst `BEWAAR 10` doet?",
-        "antwoord": "Dan overschrijf je de 7 voordat je hem hebt bewaard. Je ziet dat in het programma van de vorige pagina."
+        "antwoord": "Dan overschrijf je de 7 voordat je hem hebt bewaard, en eindigen cel 10 en 11 allebei op 2."
       }
     ],
     "kern": "Om twee getallen te wisselen heb je een extra cel nodig. Bewaar eerst wat je anders kwijtraakt.",
@@ -88,18 +88,18 @@
     "dia": 10,
     "slug": "tel-met-en-zonder-hekje",
     "titel": "TEL met en zonder hekje",
-    "intro": "Een instructie kan de inhoud van een cel gebruiken, of een getal dat je er direct bij schrijft. Met een hekje (#) is het getal erachter het getal zelf. Dit programma telt op en laat de uitkomst zien. In cel 10 staat x = 5. Klik op **Volgende**: elke klik is één instructie. Let op A. Onder het plaatje staat wat er gebeurt.",
+    "intro": "Met een hekje (#) is het getal achter de instructie het getal zelf, geen celnummer. Cel 10 bevat x = 5. Elke klik op **Volgende** voert één instructie uit; let op A.",
     "opdrachten": [
       {
         "vraag": "Voorspel wat er op het scherm komt. Klik daarna door.",
         "antwoord": "17. Eerst laadt A de 5 uit cel 10, dan komt er twee keer 5 bij (15) en dan het getal 2 zelf: 17."
       },
       {
-        "vraag": "Wat doet `TEL 10` en wat doet `TEL #2`? Wat is het verschil?",
-        "antwoord": "`TEL 10` telt de inhoud van cel 10 bij A (5). `TEL #2` telt het getal 2 zelf bij A. Het hekje maakt het verschil."
+        "vraag": "Wat is het verschil tussen `TEL 10` en `TEL #2`?",
+        "antwoord": "`TEL 10` telt de inhoud van cel 10 bij A op (5). `TEL #2` telt het getal 2 zelf op."
       },
       {
-        "vraag": "Zet in gedachten x op 10. Wat komt er dan op het scherm?",
+        "vraag": "Stel dat cel 10 het getal 10 bevat. Wat komt er dan op het scherm?",
         "antwoord": "32: A wordt 10, 20 en 30 en daarna 32."
       }
     ],
@@ -128,7 +128,7 @@
     "dia": 13,
     "slug": "het-vergeten-hekje",
     "titel": "Het vergeten hekje",
-    "intro": "Dit programma lijkt 5 + 3 uit te rekenen en het resultaat te laten zien. Maar bij de eerste instructie staat `LAAD 5` zonder hekje: dat haalt de inhoud van cel 5, niet het getal 5. Klik op **Volgende** en kijk wat er echt gebeurt, en wat er op het scherm komt. Onder het plaatje staat wat er gebeurt.",
+    "intro": "Dit programma moet 5 + 3 uitrekenen, maar de hekjes ontbreken: `LAAD 5` haalt de inhoud van cel 5, niet het getal 5. Klik op **Volgende** en kijk wat er echt op het scherm komt.",
     "opdrachten": [
       {
         "vraag": "Voorspel wat er op het scherm komt voordat je klikt.",
@@ -136,11 +136,11 @@
       },
       {
         "vraag": "Hoe repareer je het programma?",
-        "antwoord": "Zet hekjes: `LAAD #5` en `TEL #3`. Dan wordt A achtereenvolgens 5 en 8, en komt er 8 op het scherm."
+        "antwoord": "Zet de hekjes erbij: `LAAD #5` en `TEL #3`. Dan wordt A eerst 5 en daarna 8, en komt er 8 op het scherm."
       },
       {
         "vraag": "Waarom krijg je geen foutmelding?",
-        "antwoord": "Een instructie is ook maar een getal. De machine rekent gewoon met wat er in cel 3 staat. Het is aan jou om te zien dat het niet klopt."
+        "antwoord": "Een instructie is ook gewoon een getal. De machine rekent met wat er in cel 3 staat; jij moet zien dat het niet klopt."
       }
     ],
     "kern": "Zonder hekje is het getal een celnummer. Een ontbrekend hekje geeft geen foutmelding, maar wel een verkeerde uitkomst.",
@@ -168,7 +168,7 @@
     "dia": 15,
     "slug": "programmeren-in-machinetaal",
     "titel": "Programmeren in machinetaal",
-    "intro": "Hier schrijf en test je zelf een programma voor de oefenmachine. Links staat een programma, rechts het geheugen. Het programma telt het getal in cel 10 vier keer op en het getal in cel 11 drie keer, en laat de som zien. Pas getallen of instructies aan en druk op **Laad**, daarna op **Stap** of **Draai**. In het vakje onder het programma zet je de beginwaarden van cellen.",
+    "intro": "Hier schrijf en test je zelf een programma. Dit programma telt het getal in cel 10 vier keer op en het getal in cel 11 drie keer, en toont de som. Pas het programma of de beginwaarden aan, druk op **Laad** en daarna op **Stap** of **Draai**.",
     "props": {
       "programma": "LAAD 10\nTEL 10\nTEL 10\nTEL 10\nTEL 11\nTEL 11\nTEL 11\nBEWAAR 12\nTOON 12\nSTOP",
       "data": "10=2, 11=3"
@@ -187,7 +187,7 @@
         "antwoord": "Bijvoorbeeld `LAAD #10`, `AFTREK #4`, `BEWAAR 12`, `TOON 12`, `STOP`. Het scherm laat 6 zien."
       }
     ],
-    "kern": "Programmeren in machinetaal betekent: zelf bepalen welke getallen in welke cellen staan en welke instructies na elkaar komen.",
+    "kern": "Programmeren in machinetaal is zelf bepalen welke getallen in welke cellen staan en welke instructies na elkaar komen.",
     "begrippen": [
       {
         "term": "Cel",

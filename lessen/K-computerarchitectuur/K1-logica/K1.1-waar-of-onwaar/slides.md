@@ -327,10 +327,10 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 3, 4a en 5
-- Vwo: 3c, 3d, 4b en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: 3, 4a, 4b, 5a, 5b en 5c
+- Vwo: 3c, 3d, 4c, 4d en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -342,8 +342,8 @@ Klaar? Opdracht 6 of 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
-Havo: opdracht 3 (3 minuten), 4a (3 minuten), 5 (3 minuten). Vwo: 3c en 3d (1 minuut), 4b (4 minuten), 5 (3 minuten); 7 (3 minuten) als er tijd over is.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
+Havo: opdracht 3 (3 minuten), 4a en 4b (3 minuten), 5a tot en met 5c (3 minuten). Vwo: 3c en 3d (1 minuut), 4c en 4d (4 minuten), 5 (3 minuten); 7 (3 minuten) als er tijd over is.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer nodig).
 Wat niet af is, wordt huiswerk: havo ongeveer 15 minuten, vwo ongeveer 12 minuten.
 -->

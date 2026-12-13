@@ -4,7 +4,6 @@
  * Modus "burger": je ziet alleen de uitkomst van je laatste aanvraag, zonder score en zonder geschiedenis.
  * Modus "onderzoeker": score en geschiedenis staan in beeld, je mag onbeperkt proberen.
  * De regel is een zuivere functie van de invoer. Het beeld hangt niet aan het kliknummer.
- * Alle gegevens zijn verzonnen (Gemeente Dorpsveld, kamerhuursubsidie).
  */
 import { computed, ref } from 'vue'
 
@@ -97,7 +96,7 @@ const ja = (b: boolean) => (b ? 'ja' : 'nee')
 .pr-bar { display: flex; gap: 10px; }
 .pr-bar .les-knop { font-size: 16px; padding: 4px 12px; }
 .pr-hoofd { display: grid; grid-template-columns: 1fr 300px; gap: 20px; align-items: stretch; }
-.pr-form { background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; }
+.pr-form { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; }
 .pr-rij { display: flex; align-items: center; gap: 8px; font-size: 19px; }
 .pr-rij span { width: 230px; }
 .pr-k { font-family: var(--f-sans); font-size: 17px; font-weight: 700; border: 2px solid var(--c-forest); background: transparent; color: var(--c-forest); border-radius: 6px; padding: 2px 12px; cursor: pointer; }

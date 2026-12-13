@@ -56,7 +56,7 @@ const toonUit = computed(() => !!props.uit && klik.value > props.regels.length)
 .ps-tab.is-actief { background: var(--c-sunflower); }
 .ps-pijl { color: var(--c-moss); font-size: 18px; }
 .ps-onder { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px; align-items: start; }
-.ps-sql { margin: 0; background: #EDE5D0; border-radius: 6px; padding: 12px 16px; min-height: 150px; overflow: hidden; }
+.ps-sql { margin: 0; background: #F3EDDD; border-radius: 6px; padding: 12px 16px; min-height: 150px; overflow: hidden; }
 .ps-sql code { font-family: var(--f-mono); font-size: 20px; line-height: 1.5; white-space: pre; display: block; }
 .ps-regel { display: block; padding: 0 4px; border-radius: 3px; }
 .ps-regel.is-nu { background: var(--c-sunflower); font-weight: 700; }

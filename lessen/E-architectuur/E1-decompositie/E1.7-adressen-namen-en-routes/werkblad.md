@@ -2,13 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle adressen op dit blad zijn verzonnen voorbeeldadressen. Ze horen bij geen echte computer.
+De adressen op dit blad zijn voorbeeldadressen. Ze horen bij geen echte computer.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: volg een pakketje
 
-## Opdracht 1: een pakketje volgen
+Er zijn vier routers: A, B, C en D. Noor zit met haar laptop (198.51.100.25) achter router A.
 
-Vier routers A, B, C en D. Noor zit met haar laptop (198.51.100.25) achter router A. Elke router leest het begin van het adres in de regel Aan (de eerste drie getallen) en kijkt in zijn eigen tabel.
+> **Zo werkt een router.** Een router leest in de regel Aan alleen het begin van het adres: de eerste drie getallen. Hij zoekt dat begin op in zijn tabel en geeft het pakketje door aan wie daar staat.
 
 | Tabel van A | | Tabel van B | |
 | --- | --- | --- | --- |
@@ -24,27 +24,27 @@ Vier routers A, B, C en D. Noor zit met haar laptop (198.51.100.25) achter route
 | 198.51.100 | A | 198.51.100 | C |
 | 192.0.2 | B | 192.0.2 | B |
 
-**a. (ik doe)** Een pakketje van Noor naar 192.0.2.40. Welke routers passeert het, in volgorde?
+**a.** Noor stuurt een pakketje naar 192.0.2.40. Langs welke routers gaat het, in volgorde?
 
 Route: ............................................
 
-**b. (wij doen)** Een pakketje van Noor naar 203.0.113.80.
+**b.** Noor stuurt een pakketje naar 203.0.113.80. Langs welke routers gaat het?
 
 Route: ............................................
 
-**c. (jij doet)** Het antwoord komt terug. Het begint bij router D en gaat naar 198.51.100.25.
+**c.** Het antwoord gaat terug. Het begint bij router D en gaat naar 198.51.100.25. Langs welke routers gaat het?
 
 Route: ............................................  Aantal routers: ........
 
-**d. (extra)** Router C is uitgevallen. A heeft een reserveregel: voor 203.0.113 geef je het door aan B. Welke route neemt een pakketje van Noor naar 203.0.113.9 nu?
+**d. (extra)** Router C valt uit. A heeft daarom een reserveregel: voor 203.0.113 geeft hij het pakketje aan B. Langs welke routers gaat een pakketje van Noor naar 203.0.113.9 nu?
 
 Route: ............................................
 
-## Opdracht 2: adressen beoordelen (havo en vwo)
+## Opdracht 2: is dit een geldig adres?
 
-**a.** Is dit een geldig IPv4-adres? Zet een kruisje en schrijf waarom niet als het niet geldig is.
+**a.** Zet een kruisje. Schrijf erbij waarom een adres niet geldig is.
 
-| Adres | geldig | niet geldig | waarom niet? |
+| adres | geldig | niet geldig | waarom niet? |
 | --- | --- | --- | --- |
 | 192.0.2.255 | | | |
 | 198.51.100.1.5 | | | |
@@ -52,13 +52,13 @@ Route: ............................................
 | 198.51.100.0 | | | |
 | 192.0.2 | | | |
 
-**b. (extra)** Hoeveel verschillende IPv4-adressen bestaan er? Schrijf de som op en het antwoord (rond af op miljarden).
+**b. (extra)** Hoeveel verschillende IPv4-adressen zijn er? Schrijf de som op en rond het antwoord af op miljarden.
 
 **c.** Leg in één zin uit waarom er IPv6 bestaat.
 
-## Opdracht 3: opzoeken bij DNS (havo en vwo)
+## Opdracht 3: zoek op met DNS
 
-Het DNS-boek van een school:
+Dit is het DNS-boek van een school:
 
 | naam | adres |
 | --- | --- |
@@ -74,11 +74,11 @@ Het DNS-boek van een school:
 
 **c.** Wat antwoordt DNS op de naam kantine.example.nl? Waarom?
 
-**d.** Sam schrijft de naam example.com op zijn pakketje in plaats van het adres. Waarom weet R1 niet wat hij ermee moet? (alleen havo)
+**d.** Sam zet de naam example.com op zijn pakketje in plaats van het adres. Waarom weet een router dan niet wat hij ermee moet?
 
-## Opdracht 4: een traceroute lezen (havo)
+## Opdracht 4: lees een traceroute (havo)
 
-Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang het duurt. Deze is verzonnen, met voorbeeldadressen. De tijd is de tijd tot dat punt, in milliseconden (ms).
+Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang dat duurt. Achter elke regel staat de tijd tot dat punt, in milliseconden (ms).
 
 ```
  1   192.0.2.1        1 ms
@@ -88,35 +88,35 @@ Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang het d
  5   203.0.113.80    25 ms
 ```
 
-**a.** Het doel is 203.0.113.80. Hoeveel routers staan er tussen de laptop en het doel?
+**a.** Het doel is 203.0.113.80. Hoeveel routers zitten er tussen de laptop en het doel?
 
-**b.** Tussen welke twee regels groeit de tijd het meest? Hoeveel ms?
+**b.** Tussen welke twee regels neemt de tijd het meest toe? Met hoeveel ms?
 
 **c.** Welke regels hebben een adres dat begint met 198.51.100? Wat zegt dat over de route?
 
-**d.** Welke twee regels hebben hetzelfde begin als het doel? Wat zegt dat?
+**d.** Welke twee regels beginnen hetzelfde als het doel? Wat zegt dat?
 
-## Opdracht 5: verder denken (vwo)
+## Opdracht 5: reken en denk verder (vwo)
 
-**a.** IPv4 gebruikt 32 bits per adres, IPv6 gebruikt 128 bits. Hoeveel keer zoveel adressen heeft IPv6 dan IPv4? Schrijf het als macht van 2 en geef een schatting met een macht van 10.
+**a.** Een IPv4-adres heeft 32 bits, een IPv6-adres 128 bits. Hoeveel keer zoveel adressen heeft IPv6? Schrijf het als macht van 2 en schat het daarna als macht van 10.
 
-**b.** In het echt staat het DNS-boek niet op één computer. Sam wil www.example.nl opzoeken. Zet de stappen in de goede volgorde (nummer 1 tot en met 3):
+**b.** In het echt staat het DNS-boek niet op één computer. Sam zoekt www.example.nl op. Zet de stappen op volgorde: schrijf 1, 2 of 3 tussen de haakjes.
 
 - ( ) De server van example.nl antwoordt met het adres van www.example.nl.
-- ( ) Sam vraagt aan een wortelserver naar www.example.nl. Die kent het niet, maar weet welke server .nl kent, en verwijst door.
-- ( ) De server voor .nl weet niet het adres, maar wel welke server voor example.nl is. Hij verwijst door.
+- ( ) Sam vraagt een wortelserver naar www.example.nl. Die kent het adres niet, maar verwijst hem door naar de server van .nl.
+- ( ) De server van .nl kent het adres ook niet, maar verwijst hem door naar de server van example.nl.
 
-**c.** Geef twee redenen waarom één wereldwijd DNS-boek op één computer onhandig zou zijn.
+**c.** Geef twee redenen waarom één DNS-boek voor de hele wereld op één computer onhandig zou zijn.
 
-## Opdracht 6: Python (extra, thuis)
+## Opdracht 6: controleer een adres in Python (extra)
 
-(schrijven) Schrijf een functie `geldig_ipv4(adres)` die `True` teruggeeft als de tekst een geldig IPv4-adres is en anders `False`.
+Schrijf een functie `geldig_ipv4(adres)`. Die geeft `True` als de tekst een geldig IPv4-adres is, en anders `False`.
 
-Hulp: `adres.split(".")` maakt een lijst van de stukken tussen de punten; `deel.isdigit()` is `True` als een stuk alleen uit cijfers bestaat; `int(deel)` maakt er een getal van.
+> **Handig in Python.** `adres.split(".")` maakt een lijst van de stukken tussen de punten. `deel.isdigit()` is `True` als een stuk alleen uit cijfers bestaat. `int(deel)` maakt er een getal van.
 
-Test met deze vijf adressen en schrijf op wat je functie teruggeeft:
+Test je functie met deze vijf adressen:
 
-| Adres | verwacht | jouw uitvoer |
+| adres | verwacht | jouw uitvoer |
 | --- | --- | --- |
 | "192.0.2.255" | True | |
 | "198.51.100.1.5" | False | |

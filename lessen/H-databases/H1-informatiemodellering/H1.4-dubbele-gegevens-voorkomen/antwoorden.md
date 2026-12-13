@@ -1,78 +1,58 @@
 # Antwoorden H1.4: Dubbele gegevens voorkomen
 
-Alle antwoorden zijn nagerekend met een klein Python-programma met `sqlite3`: elke uitkomst is teruggebouwd uit de gesplitste tabellen en vergeleken met de lijst.
-
 ## Opdracht 1
 
-**a.** (T1) Rij 1, 2, 5, 8, 9 en 10: zes plekken. Vergeet je er één, dan zegt de lijst twee verschillende mentoren voor één klas.
+**a.** Rij 1, 2, 5, 8, 9 en 10: zes plekken. Vergeet je er één, dan heeft 4H in de lijst twee mentoren.
 
-**b.** (T2) Nee. Je moet een lid en een uitleendatum verzinnen, of die cellen leeg laten. In beide gevallen staat er in de lijst een uitlening die nooit gebeurd is. Het boek is geen uitlening: het hoort in een eigen tabel.
+**b.** Een lid en een uitleendatum, of je laat die cellen leeg. Dan staat er een uitlening in de lijst die nooit gebeurd is. Het boek is geen uitlening: het hoort in een eigen tabel.
 
-**c.** (T2) Het boek *De Stille Stad* en de schrijver Tim Ouwens. Dat boek staat alleen in rij 4. Noor en haar klas blijven in rij 3 staan, die gegevens zijn niet kwijt.
+**c.** Het boek *De Stille Stad* en de schrijver Tim Ouwens: dat boek staat alleen in rij 4. Noor en haar klas staan nog in rij 3.
 
-**d.** (I) Vier groepen (in de slide met kleuren):
+**d.** Vier groepen (op slide 5 in kleur):
 
-| groep | kolommen | gaat over |
+| letter | kolommen | gaat over |
 | --- | --- | --- |
-| A | nr, datum | de uitlening zelf |
+| A | nr, datum | de uitlening |
 | B | lid | het lid |
 | C | klas, mentor | de klas |
 | D | boek, schrijver | het boek |
 
-Een leerling die `lid` en `klas` bij elkaar zet, heeft het ook goed gezien: de klas hoort bij het lid. In de eindtabellen staat de klas daarom bij het lid, als verwijzing naar de tabel `klassen`. Een leerling die `mentor` bij `lid` zet, vergeet dat de mentor bij de klas hoort (zie het gesprek bij controle 3).
+Wie `lid` en `klas` dezelfde letter geeft, heeft het ook goed gezien: de klas hoort bij het lid. In de tabellen staat de klas daarom bij het lid, en de mentor in een eigen tabel `klassen`. Wie `mentor` bij `lid` zet, vergeet dat de mentor bij de klas hoort.
 
-De uitkomst is:
+De tabellen:
 
-| uitleningen | | | |
-| --- | --- | --- | --- |
-| nr | lid | boek | datum |
-
-| leden | |
-| --- | --- |
-| lid | klas |
-
-| klassen | |
-| --- | --- |
-| klas | mentor |
-
-| boeken | |
-| --- | --- |
-| boek | schrijver |
-
-Elk lid, elke klas en elk boek staat één keer. Met nummers (slide 5, klik 3) en dit zijn de tabellen die H1.5 bouwt:
-
-- `uitleningen(uitleen_id, lid_id, boek_id, datum)`
-- `leden(lid_id, naam, klas)`
+- `uitleningen(nr, lid, boek, datum)`
+- `leden(lid, klas)`
 - `klassen(klas, mentor)`
-- `boeken(boek_id, titel, schrijver)`
+- `boeken(boek, schrijver)`
 
-Zonder nummers: in totaal 40 + 10 + 4 + 10 = 64 cellen, tegenover 70 in de grote lijst. Het gaat niet om het aantal cellen: het gaat erom dat elk feit op één plek staat.
+Elk lid, elke klas en elk boek staat één keer. Met nummers (slide 5, klik 3) zijn dit de tabellen die H1.5 bouwt: `uitleningen(uitleen_id, lid_id, boek_id, datum)`, `leden(lid_id, naam, klas)`, `klassen(klas, mentor)` en `boeken(boek_id, titel, schrijver)`.
 
 ## Opdracht 2
 
-**a.** (R) Over één inschrijving.
+**a.** `trainer`. "De trainer van de inschrijving" klinkt gek. "De sporter van de inschrijving" en "de sport van de inschrijving" klinken goed.
 
-**b.** (T1) `trainer`. De trainer van de inschrijving klinkt gek: het is de trainer van de sport. Hij hoort bij de sport. (`sporter` en `sport` klinken goed: de sporter van de inschrijving, de sport van de inschrijving.)
+**b.** Bij de sport: het is de trainer van de sport.
 
-**c.** (T1) `inschrijvingen(nr, sporter, sport)` met `nr` onderstreept, en `sporten(sport, trainer)` met `sport` onderstreept.
+**c.** `inschrijvingen(nr, sporter, sport)` met `nr` onderstreept, en `sporten(sport, trainer)` met `sport` onderstreept.
 
-**d.** (T1) Inschrijving 5: Sam, judo, en bij judo in `sporten`: Smid.
+**d.** Sam en judo uit `inschrijvingen`, en bij judo in `sporten`: Smid.
 
-**e.** (T2) `kaartjes(kaart, bezoeker, concert)`, `bezoekers(bezoeker, adres)` en `concerten(concert, datum)`. De kolommen `bezoeker` en `concert` in `kaartjes` wijzen naar de andere tabellen. Een leerling die alleen `kaartjes(kaart)` schrijft, kan niet meer teruglezen van wie een kaart is.
+**e.** `kaartjes(kaart, bezoeker, concert)`, `bezoekers(bezoeker, adres)` en `concerten(concert, datum)`. De kolommen `bezoeker` en `concert` in `kaartjes` verwijzen naar de andere tabellen. Wie alleen `kaartjes(kaart)` schrijft, kan niet meer teruglezen van wie een kaartje is.
 
 ## Opdracht 3
 
-**a.** (T1) `dier` en `datum`: het dier van het bezoek, de datum van het bezoek. De soort, de eigenaar en de woonplaats van het bezoek klinken gek.
+**a.** Bij `dier` en `datum`: het dier van het bezoek, de datum van het bezoek. De soort, de eigenaar en de woonplaats van het bezoek klinken gek.
 
-**b.** (T2) `soort` hoort bij het dier (de soort van het dier). `woonplaats` hoort bij de eigenaar: de woonplaats van de eigenaar klinkt goed. De woonplaats van het dier klinkt ook, maar dan kom je via de eigenaar. Sam heeft twee dieren, Bobbel en Pip, en beide hebben dezelfde woonplaats: dat staat dubbel zolang je de woonplaats bij het dier laat staan. Daarom hoort hij bij de eigenaar.
+**b.** Bij het dier: de soort van het dier.
 
-**c.** (T1)
+**c.** Bij de eigenaar. Sam heeft twee dieren, Bobbel en Pip, met dezelfde woonplaats. Bij het dier zou Zeist dus nog twee keer staan.
+
+**d.**
 
 - `bezoeken(bezoek, dier, datum)`, sleutel `bezoek`
 - `dieren(dier, soort, eigenaar)`, sleutel `dier`
 - `eigenaren(eigenaar, woonplaats)`, sleutel `eigenaar`
-
-De volledige tabellen:
 
 | bezoeken | | |
 | --- | --- | --- |
@@ -102,15 +82,15 @@ De volledige tabellen:
 | Noor | Utrecht |
 | Daan | Bunnik |
 
-**d.** (T1) In de lijst: 4 rijen (bezoek 1, 3, 4 en 8, alle van Sam). In de tabellen: 1 rij (Sam in `eigenaren`).
+Veelgemaakte fouten: `eigenaar` in `bezoeken` (dan staat Sam weer in vier rijen) en `woonplaats` in `dieren` (dan staat Zeist twee keer, bij Bobbel en Pip).
 
-**e.** (T1) Bezoek 5: dier Max (`bezoeken`), soort hond en eigenaar Daan (`dieren`), woonplaats Bunnik (`eigenaren`), datum 2026-10-02.
+**e.** In de lijst: 4 rijen (bezoek 1, 3, 4 en 8). In de tabellen: 1 rij (Sam in `eigenaren`).
 
-Veelgemaakte fouten: `eigenaar` bij `bezoeken` zetten (dan staat Sam in 4 rijen, en kom je weer bij dubbele gegevens); `woonplaats` in `dieren` zetten (Sam staat daar nog twee keer, bij Bobbel en Pip).
+**f.** Dier Max en datum 2026-10-02 uit `bezoeken`, soort hond en eigenaar Daan uit `dieren`, woonplaats Bunnik uit `eigenaren`.
 
-## Opdracht 4 (havo)
+## Opdracht 4
 
-**a.** (T1) In `activiteiten`. De nieuwe tabel heeft 6 rijen:
+**a.** De kolom `activiteiten` krijgt één activiteit per rij. De tabel heeft nu 6 rijen:
 
 | deelnemer | hut | leider van de hut | activiteit |
 | --- | --- | --- | --- |
@@ -121,60 +101,62 @@ Veelgemaakte fouten: `eigenaar` bij `bezoeken` zetten (dan staat Sam in 4 rijen,
 | Daan | 3 | Bos | boogschieten |
 | Yara | 1 | Vos | boogschieten |
 
-**b.** (T2) De hut en de leider van Sam staan twee keer, die van Daan ook. Hut 3 met leider Bos staat in 4 rijen, hut 1 met Vos in 2 rijen. Dat het nu dubbel staat, is het gevolg van de eerste stap: je moet de volgende stap nog doen.
+**b.** De hut en de leider van Sam en van Daan staan twee keer. Hut 3 met leider Bos staat in 4 rijen, hut 1 met Vos in 2. Dat komt door de eerste stap: je moet nog splitsen.
 
-**c.** (T2)
+**c.**
 
 - `deelnemers(deelnemer, hut)`, sleutel `deelnemer`
 - `hutten(hut, leider)`, sleutel `hut`
 - `deelnames(deelname_id, deelnemer, activiteit)`, sleutel `deelname_id`
 
-`deelnames` is een tussentabel (H1.3): elke rij is één combinatie van een deelnemer en een activiteit. Een leerling die `deelnemer` en `activiteit` samen als sleutel schrijft, heeft het goed gezien: dat is een sleutel van twee kolommen samen; in deze les kiezen we liever één nummer. Controle: Daan is in hut 3, de leider is Bos, en hij doet kanoën en boogschieten. Dat staat zo ook in het begin.
+Wie `deelnemer` en `activiteit` samen als sleutel kiest, heeft het ook goed: dat is een sleutel van twee kolommen. Controle: Daan zit in hut 3, de leider is Bos, en hij doet kanoën en boogschieten.
+
+**d.** `deelnames`: elke rij is één combinatie van een deelnemer en een activiteit.
 
 ## Opdracht 5
 
-**a.** (I) Goed. `leerling_id` komt vaak voor, maar dat is een verwijzing, geen dubbel gegeven: bij elke rij hoort één cijfer. Het gegeven *wie die leerling is* staat op één plek, in `leerlingen`.
+**a.** Goed. `leerling_id` is een verwijzing, geen dubbel gegeven. Wie die leerling is, staat één keer, in `leerlingen`.
 
-**b.** (T2) Fout. De woonplaats hoort bij de klant, niet bij de bestelling: een klant met drie bestellingen heeft zijn woonplaats drie keer. Maak `bestellingen(bestel_id, klant, product)` en `klanten(klant, woonplaats)`.
+**b.** Fout. De woonplaats hoort bij de klant: een klant met drie bestellingen heeft zijn woonplaats drie keer. Maak `bestellingen(bestel_id, klant, product)` en `klanten(klant, woonplaats)`.
 
-**c.** (T1) Fout. Er staan twee waarden in één cel. Maak één rij per vak: `docent_vakken(nr, docent, vak)` met rijen (1, Visser, informatica) en (2, Visser, wiskunde).
+**c.** Fout. Er staan twee waarden in één cel. Maak één rij per vak: `docent_vakken(nr, docent, vak)` met de rijen (1, Visser, informatica) en (2, Visser, wiskunde).
 
-**d.** (T2) Goed. Elke kolom hoort bij de reis: de bestemming van de reis, de datum van de reis. Dat een bestemming (Rome) twee keer voorkomt, is geen probleem zolang er geen gegevens over Rome bij staan. Staat er een kolom `land`, dan is het wel een probleem (zie slide 13).
+**d.** Goed. Elke kolom hoort bij de reis: de bestemming van de reis, de datum van de reis. Dat Rome vaker voorkomt, is geen probleem zolang er geen gegevens over Rome bij staan. Met een kolom `land` wordt het wel een probleem (slide 13).
 
-**e.** (T2) Ja: `trainingsdag` hoort bij het team (de trainingsdag van het team), maar staat bij elk lid. Alle leden van Dames 1 hebben dinsdag. Maak `lid(lid_id, naam, team_id)` en `team(team_id, naam, trainingsdag)`: dat zijn de tabellen van H1.3. Staat in `lid` de naam van het team in plaats van `team_id`, dan klopt het nog niet helemaal: de naam is niet de sleutel (H1.2).
+**e.** Fout. `trainingsdag` hoort bij het team (de trainingsdag van het team), maar staat bij elk lid: alle leden van Dames 1 hebben dinsdag. Maak `leden(lid_id, naam, team_id)` en `teams(team_id, naam, trainingsdag)`, zoals in H1.3. In `leden` hoort het nummer van het team, niet de naam: een naam is geen goede sleutel (H1.2).
 
 ## Opdracht 6 (vwo)
 
-**a.** (I) `nr → sporter`, `nr → sport`, `nr → trainer` (een nummer bepaalt de hele rij) en `sport → trainer`. De laatste pijl is de reden voor de tabel `sporten`: een kolom die niet de sleutel is, bepaalt een andere kolom. In deze vijf rijen geldt ook `trainer → sport`, maar dat zie je alleen omdat elke trainer toevallig één sport geeft. Of het altijd zo is, weet je uit de gegevens niet: dat vraag je aan de club. (Een goede opmerking van een leerling: complimenteer die.) Een sporter bepaalt niets: Sam doet twee sporten.
+**a.** `nr → sporter`, `nr → sport`, `nr → trainer` (het nummer bepaalt de hele rij) en `sport → trainer`. Een sporter bepaalt niets: Sam doet twee sporten. In deze vijf rijen geldt ook `trainer → sport`, maar alleen omdat elke trainer toevallig één sport geeft. Of dat altijd zo is, vraag je aan de club; noemt een leerling dit, geef dan een compliment.
 
-**b.** (I) `sporter → geboortejaar` (Sam 2010, overal hetzelfde). Je krijgt:
+**b.** `sport → trainer`: een kolom die niet de sleutel is, bepaalt een andere kolom.
 
-- `inschrijvingen(nr, sporter, sport)`
-- `sporten(sport, trainer)`
-- `sporters(sporter, geboortejaar)`
+**c.** `sporter → geboortejaar`. De tabellen worden `inschrijvingen(nr, sporter, sport)`, `sporten(sport, trainer)` en `sporters(sporter, geboortejaar)`.
 
-**c.** (I) `(leerling, vak) → cijfer` en `vak → docent`. De docent hangt maar af van een deel van de sleutel (het vak), niet van de leerling. Elk cijfer van Informatica heeft dus opnieuw de docent Visser. Maak `cijfers(leerling, vak, cijfer)` en `vakken(vak, docent)`.
+**d.** `(leerling, vak) → cijfer`, maar `vak → docent`. De docent hangt maar van een deel van de sleutel af: van het vak, niet van de leerling. Bij elk cijfer voor informatica staat dus opnieuw dezelfde docent. Maak `cijfers(leerling, vak, cijfer)` en `vakken(vak, docent)`.
 
-**d.** (T2) Opdracht 2: derde normaalvorm (de trainer hangt af van de sport, en de sport is niet de sleutel). Opdracht 4a: eerste normaalvorm (één waarde per cel). 6c: een fout met een eigen naam, tweede normaalvorm: een kolom hangt van een deel van de sleutel af. Je ziet deze fout alleen als de sleutel uit twee kolommen bestaat; met één nummer als sleutel kan hij niet voorkomen.
+**e.** Opdracht 2: derde normaalvorm (de trainer hangt af van de sport, en de sport is niet de sleutel). Opdracht 4a: eerste normaalvorm. Opdracht 6d: tweede normaalvorm. Die fout kan alleen bij een sleutel van twee of meer kolommen; met één nummer als sleutel komt hij niet voor.
 
-## Opdracht 7 (huiswerk)
+## Opdracht 7
 
-**a.** (I) Het lijkt dubbel, maar het zijn twee verschillende feiten: de prijs van nu (`producten`) en de prijs die de klant op dat moment betaalde (`bestelregels`). Als de prijs van een product stijgt, mag de oude bestelling niet veranderen. Verwijder je `prijs` uit `bestelregels`, dan klopt de omzet van vorig jaar niet meer. Een kopie die een ander feit bewaart, is geen redundantie.
+**a.** Nee. Het zijn twee verschillende feiten: de prijs van nu (`producten`) en de prijs die de klant toen betaalde (`bestelregels`). Stijgt de prijs, dan mag een oude bestelling niet veranderen. Zonder `prijs` in `bestelregels` klopt de omzet van vorig jaar niet meer.
 
-**b.** (I) Je moet `aantal_geleend` bij elke nieuwe uitlening bijwerken. Vergeet je één keer, dan zegt de database twee dingen: het getal bij het lid en het aantal rijen in `uitleningen`. Dat is weer dubbel bewaren (een afgeleid gegeven). Met SQL tel je het: `SELECT lid_id, COUNT(*) FROM uitleningen GROUP BY lid_id`. (Grote systemen bewaren soms toch zo'n getal, om het snel te hebben. Dan kiest iemand bewust voor dubbele gegevens en zorgt voor het bijwerken.)
+**b.** Je moet `aantal_geleend` bij elke nieuwe uitlening bijwerken. Vergeet je dat één keer, dan zegt het getal bij het lid iets anders dan het aantal rijen in `uitleningen`. Het aantal staat dan dubbel. (Grote systemen bewaren zo'n getal soms toch, om het snel te hebben. Dan kiest iemand daar bewust voor en zorgt hij dat het bijgewerkt wordt.)
+
+**c.** `SELECT lid_id, COUNT(*) FROM uitleningen GROUP BY lid_id;` Met de tien uitleningen uit opdracht 1 (Sam = 1, Noor = 2, Daan = 3, Yara = 4, Ravi = 5) geeft dat (1, 3), (2, 2), (3, 2), (4, 2) en (5, 1).
 
 ## Exit-ticket
 
-1. (R) Doel 1. Twee van: wijzigen (je vergeet een plek en de gegevens spreken elkaar tegen), toevoegen (je moet iets verzinnen om een rij te kunnen maken) of verwijderen (je raakt een gegeven kwijt dat je wilde houden). Goed is ook alle drie. Veelgemaakte fouten: alleen het woord "dubbel" zonder fout, of "het kost ruimte" (dat is geen fout van wijzigen, toevoegen of verwijderen).
-2. (T2) Doel 2 en 3. `kamer`. De kamer hoort bij de tandarts, niet bij de afspraak: `tandartsen(tandarts, kamer)` en `afspraken(afspraak, patiënt, tandarts)` met `tandarts` als verwijzing. (Een leerling die zegt dat ook `patiënt` een eigen tabel verdient, heeft het goed gezien als er gegevens over de patiënt bij komen.) Veelgemaakte fouten: `patiënt` weghalen (de afspraak weet dan niet meer van wie hij is), `kamer` bij `afspraken` laten staan, of `tandarts` weghalen uit `afspraken` (de verwijzing is dan weg).
-3. Vrij antwoord. Sorteer op vraag 2: wie `kamer` bij `afspraken` laat of `patiënt` weghaalt, begint volgende les met een extra splitsopgave.
+1. Doel 1. Twee van: wijzigen (je vergeet een plek en de gegevens spreken elkaar tegen), toevoegen (je moet iets verzinnen om een rij te maken) en verwijderen (je raakt een gegeven kwijt dat je wilde houden). Fout: alleen het woord "dubbel" zonder fout, of "het kost ruimte".
+2. Doel 2 en 3. `kamer`: de kamer hoort bij de tandarts. Maak `tandartsen(tandarts, kamer)` en `afspraken(afspraak, patiënt, tandarts)`, met `tandarts` als verwijzing. Wie ook `patiënten` maakt, heeft gelijk zodra er gegevens over de patiënt bij komen. Veelgemaakte fouten: `patiënt` weghalen, `kamer` in `afspraken` laten staan, of `tandarts` uit `afspraken` halen (dan is de verwijzing weg).
+3. Eigen antwoord. Wie bij vraag 2 `kamer` in `afspraken` laat of `patiënt` weghaalt, krijgt volgende les een extra splitsopgave.
 
 ## Controlevragen op de slides
 
 | Moment | Slide | Goed | Uitleg |
 | --- | --- | --- | --- |
-| Ophaalvraag | 2 | C (1) | Alleen de rij van Sam in `leerlingen`: de cijfers wijzen met een nummer naar die rij |
+| Ophaalvraag | 2 | C (1) | Alleen de rij van Sam in `leerlingen`: de cijfers verwijzen met een nummer naar die rij |
 | 1 | 9 | B | Wolk en Bos staan alleen in rij 3; Zee en Aarts staan nog in rij 1, 2 en 4 |
 | 2 | 11 | D | Noor krijgt twee rijen: één voor tennis, één voor judo |
 | 3 | 13 | A (land) | Het land van de bestemming, niet van de reis |
-| 4 | 16 | C | Het adres bij de bezoeker, de datum bij het concert, het kaartje wijst naar beide |
+| 4 | 16 | C | Het adres bij de bezoeker, de datum bij het concert, het kaartje verwijst naar allebei |

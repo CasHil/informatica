@@ -17,14 +17,14 @@
         "uitleg": "Een manier van programmeren waarbij gegevens door een reeks bewerkingen gaan en er niets wordt onthouden."
       }
     ],
-    "intro": "Wie een programma bouwt, moet ook kunnen zeggen waarom hij het zo bouwde. Je ziet twee verantwoordingen van dezelfde keuze: Sam en Noor kozen allebei een functionele aanpak voor een programma dat meetwaarden verwerkt. Lees beide teksten en bedenk wie het beter doet. Klik daarna op **Volgende**: bij elke klik zie je één vraag, en of de tekst van Sam en die van Noor er wel of niet aan voldoet.",
+    "intro": "Sam en Noor kozen allebei een functionele aanpak voor een programma dat meetwaarden verwerkt. Lees hun twee verantwoordingen en bedenk wie het beter doet. Klik daarna op **Volgende**: bij elke klik zie je één vraag, en of Sam en Noor eraan voldoen.",
     "onderschriften": [
       "Twee verantwoordingen van dezelfde keuze, voor een programma dat meetwaarden verwerkt. Wie beantwoordt het beste waarom? Rechts komen vijf vragen, die je met een vinkje of een kruisje beantwoordt.",
       "Noemt het probleem: Noor wel, ze zegt dat metingen worden gefilterd, omgerekend en gemiddeld. Sam noemt het probleem niet.",
       "Twee criteria met reden: Noor noemt testbaar en begrijpelijk en zegt waarom. Sam zegt alleen dat functioneel nieuwer en sneller is, en dat is geen goede reden.",
       "Noemt een nadeel: Noor wel, wie map niet kent, leest het moeilijker. Sam noemt geen nadeel.",
       "Noemt een alternatief: Noor wel, een lus kon ook, maar dan staan filteren en middelen door elkaar. Sam noemt geen alternatief.",
-      "Laat bewijs zien: Noor wel, zes tests die alle groen zijn. Sam zegt alleen dat het werkt en dat hij het getest heeft, maar laat niets zien."
+      "Laat bewijs zien: Noor wel, zes tests die alle slagen. Sam zegt alleen dat het werkt en dat hij het getest heeft, maar laat niets zien."
     ],
     "opdrachten": [
       {
@@ -32,7 +32,7 @@
         "antwoord": "Op geen enkele. Sam noemt geen probleem, geen twee criteria met reden, geen nadeel, geen alternatief en laat geen bewijs zien."
       },
       {
-        "vraag": "Welke reden geeft Sam, en waarom is die niet sterk?",
+        "vraag": "Welke reden geeft Sam, en waarom is die zwak?",
         "antwoord": "Dat functioneel nieuwer en sneller is. Dat zegt niets over dit probleem en het is niet te controleren."
       },
       {
@@ -41,7 +41,7 @@
       },
       {
         "vraag": "Hoe laat Noor zien dat het programma werkt?",
-        "antwoord": "Ze noemt zes tests die alle groen zijn. Sam zegt alleen dat het werkt."
+        "antwoord": "Ze noemt zes tests die alle slagen. Sam zegt alleen dat het werkt."
       }
     ],
     "kern": "Een goede verantwoording noemt het probleem, twee criteria met een reden, een nadeel, een alternatief en bewijs dat het werkt."

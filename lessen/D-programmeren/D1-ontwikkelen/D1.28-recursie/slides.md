@@ -58,7 +58,7 @@ Tweede vraag mondeling, uit B1.3 (een eerdere unit): "Een gesorteerde lijst heef
 </div>
 <div>
 
-Werkblad, Ontdekken, in tweetallen.
+Werkblad, opdracht 1, met je buur.
 
 Tel de trap van hoogte 4. Los daarna hoogte 10 en 11 op zonder te tekenen.
 
@@ -66,7 +66,7 @@ Tel de trap van hoogte 4. Los daarna hoogte 10 en 11 op zonder te tekenen.
 </div>
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Werkblad, opdracht Ontdekken a tot en met d, in tweetallen, drie minuten.
+ONTDEKKEN (0:03 tot 0:06). Werkblad, opdracht 1a tot en met 1d, in tweetallen, drie minuten.
 a: de trap van hoogte 4 heeft 10 blokjes. b: hoogte 10 heeft 55 blokjes, hoogte 11 heeft 66. c: hoe vond je b zo snel? d: bij welke hoogte weet je het antwoord zonder iets uit te rekenen?
 Ik zeg niets over functies. Ik luister of leerlingen zeggen: "de vorige plus de nieuwe kolom".
 Bespreken: "Hoe wist je hoogte 10 zo snel?" Ik gebruikte het antwoord van hoogte 9. "En als je hoogte 9 niet had gekregen?" Dan vraag ik hoogte 8. "Waar houdt dat op?" Bij hoogte 1.
@@ -85,7 +85,7 @@ Vier leerlingen op een rij. De eerste krijgt de vraag voor hoogte 4.
 <!--
 ONTDEKKEN (0:06 tot 0:09). Het spel, het draaiboek staat in het lesplan. Vier leerlingen voor de klas met de vellen 4, 3, 2 en 1.
 Ik vraag de leerling met 4: "Hoeveel blokjes heeft een trap van hoogte 4?" Die vraagt de buur: "Hoeveel heeft hoogte 3?" Enzovoort. De leerling met 1 zegt: "1." Dan komen de antwoorden terug: 3, 6, 10.
-De klas kijkt en vult werkblad e in: wie gaf als eerste een antwoord, wie als laatste, wat deden de anderen intussen?
+De klas kijkt en vult werkblad 1e en 1f in: wie gaf als eerste een antwoord, wie als laatste, wat deden de anderen intussen?
 Bespreken: de vraag ging heen, de antwoorden kwamen in omgekeerde volgorde terug. Wie wachtte, moest zijn eigen getal onthouden.
 -->
 
@@ -327,7 +327,7 @@ UITLEG stap 3 (0:27 tot 0:30). Eén nieuw idee: recursie is niet altijd de beste
 De lus heeft één kader en één vakje totaal. De recursieve versie heeft voor blokjes(1000) duizend kaders, en loopt dan tegen de grens van Python aan. Voor een rij getallen is de lus eenvoudiger.
 Dan klikken. Waar past recursie wel? Bij iets wat een kleinere versie van zichzelf bevat. De lijst op de slide heeft lijsten in lijsten. Je weet vooraf niet hoe diep. Een lus loopt één laag af; voor elke laag dieper heb je weer een lus nodig. Een recursieve functie pakt elke binnenste lijst uit met een aanroep van zichzelf.
 Andere voorbeelden: mappen met mappen erin, reacties op reacties.
-De verdiepingsroute werkt dit uit in opdracht 5.
+De verdiepingsroute werkt dit uit in opdracht 6.
 -->
 
 ---
@@ -352,35 +352,35 @@ clicks: 1
 
 # Samen: speel faculteit na op het werkblad
 
-Werkblad, opdracht 1.
+Werkblad, opdracht 2.
 
-- 1a: wijs basisgeval en stap aan, samen
-- 1b: vul de tabel in voor `faculteit(4)`
-- 1c: wat geeft `faculteit(5)`? Alleen
+- 2a tot en met 2c: basisgeval en stap, samen
+- 2d: vul de tabel in voor `faculteit(4)`
+- 2e: wat geeft `faculteit(5)`? Alleen
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Schrijf het antwoord van 1c op je wisbordje.
+Schrijf het antwoord van 2e op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe, wij doen, jij doet.
-1a doe ik op het bord, hardop: "Waar roept de functie zichzelf niet aan? Regel 2 en 3: het basisgeval. Waar wel? Regel 4: de stap. Komt n - 1 dichter bij 1? Ja."
-1b in tweetallen: de tabel van boven naar beneden (de vragen), dan de laatste kolom van onder naar boven (de antwoorden). De eerste rij vul ik voor.
-1c alleen. Dan klikken: het antwoord op het wisbordje. Goed: 120, want 5 keer 24.
+2a tot en met 2c doe ik op het bord, hardop: "Waar roept de functie zichzelf niet aan? Regel 2 en 3: het basisgeval. Waar wel? Regel 4: de stap. Komt n - 1 dichter bij 1? Ja."
+2d in tweetallen: de tabel van boven naar beneden (de vragen), dan de laatste kolom van onder naar boven (de antwoorden). De eerste rij vul ik voor.
+2e alleen. Dan klikken: het antwoord op het wisbordje. Goed: 120, want 5 keer 24.
 Wie 15 schrijft, telt op in plaats van te vermenigvuldigen. Wie 24 schrijft, geeft faculteit(4). Wie 20 schrijft, doet alleen de laatste stap: 5 keer 4.
-Minder dan 80% goed: de tabel van 1b samen afmaken op het bord, zelfstandig werken inkorten.
+Minder dan 80% goed: de tabel van 2d samen afmaken op het bord, zelfstandig werken inkorten.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Basisroute: 2a, 2b, dan 3a, 3b, 3d
-- Verdieping: 3b, 3c, 3d, dan 5a, 5b
+- Basisroute: 3a tot en met 3c, dan 4a, 4b, 4d
+- Verdieping: 4b tot en met 4d, dan 6a tot en met 6c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -392,12 +392,12 @@ Klaar? Opdracht 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 2, 3 en 5a zijn op papier, 5b is op de computer. De verdiepingsroute slaat 3a over (dat is de vorige slide met het basisgeval weg) en maakt 5b thuis af. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Veel gezien: bij 2b de uitvoer 3 2 1 (de leerling vergeet dat print pas na de terugkeer komt), en bij 3 het basisgeval wel vinden maar niet nagaan of de stap er komt.
-Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 2: "Welk kader print als eerste?"
-Huiswerk: basisroute 2c, 2d, 3c, 4a en 4b (ongeveer 25 minuten), verdiepingsroute 5b afmaken, 4a, 4c, 5c, 5d en 6 (ongeveer 45 minuten).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 3, 4, 6a en 6b zijn op papier, 6c is op de computer. De verdiepingsroute slaat 4a over (dat is de vorige slide met het basisgeval weg) en maakt 6c thuis af. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Veel gezien: bij 3b de uitvoer 3 2 1 (de leerling vergeet dat print pas na de terugkeer komt), en bij 4 het basisgeval wel vinden maar niet nagaan of de stap er komt.
+Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 3: "Welk kader print als eerste?"
+Huiswerk: basisroute 3d, 3e, 4c en 5a tot en met 5d (ongeveer 25 minuten), verdiepingsroute 6c afmaken, 5a, 5e tot en met 5g, 6d tot en met 6f en opdracht 7 (ongeveer 45 minuten).
 -->
 
 ---

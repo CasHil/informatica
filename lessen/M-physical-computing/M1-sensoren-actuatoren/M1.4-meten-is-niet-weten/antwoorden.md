@@ -1,48 +1,49 @@
 # Antwoorden M1.4: Meten is niet weten
 
-Ijkpunten bij de meeste opdrachten: 140 is 0 graden en 268 is 40 graden. Omrekenen: `graden = (ruw - 140) * 40 / 128`. Alle getallen zijn met Python nagerekend.
+IJkpunten bij de meeste opdrachten: 140 is 0 graden en 268 is 40 graden, dus `graden = (ruw - 140) * 40 / 128`. Alle getallen zijn met Python nagerekend.
 
 ## Opdracht 1
 
+(T1)
+
 | ruwe waarde | min 140 | keer 40, gedeeld door 128 | graden |
 | --- | --- | --- | --- |
-| **a.** (T1) 188 | 48 | 48 keer 40 is 1920, gedeeld door 128 is 15 | **15** |
-| **b.** (T1) 220 | 80 | 80 keer 40 is 3200, gedeeld door 128 is 25 | **25** |
-| **c.** (T1) 252 | 112 | 112 keer 40 is 4480, gedeeld door 128 is 35 | **35** |
-| **d.** (T1) 156 | 16 | 16 keer 40 is 640, gedeeld door 128 is 5 | **5** |
+| **a.** 188 | 48 | 48 keer 40 is 1920, gedeeld door 128 is 15 | **15** |
+| **b.** 220 | 80 | 80 keer 40 is 3200, gedeeld door 128 is 25 | **25** |
+| **c.** 252 | 112 | 112 keer 40 is 4480, gedeeld door 128 is 35 | **35** |
 
-Veelgemaakte fouten: het begin (140) niet aftrekken (188 gedeeld door 3,2 geeft 58,75; 252 keer 40 gedeeld door 128 geeft 79); wel aftrekken maar niet omrekenen (48 graden); het tweede ijkpunt (268) in plaats van het verschil (128) gebruiken.
+Veelgemaakte fouten: 140 niet aftrekken (252 keer 40 gedeeld door 128 geeft 79); wel aftrekken maar niet omrekenen (48 graden); 268 gebruiken in plaats van het verschil 128.
 
 ## Opdracht 2
 
-**a.** (T1) Ijswater: grootste 152, kleinste 148, spreiding **4**. Water van 40 graden: 264 min 260, spreiding **4**.
+**a.** (T1) IJswater: 152 min 148, spreiding **4**. Water van 40 graden: 264 min 260, spreiding **4**.
 
-**b.** (T1) Ijswater: 152 + 148 + 151 + 149 + 150 + 150 = 900, gedeeld door 6 is **150**. Water van 40 graden: 264 + 260 + 263 + 261 + 262 + 262 = 1572, gedeeld door 6 is **262**.
+**b.** (T1) IJswater: 152 + 148 + 151 + 149 + 150 + 150 = 900, gedeeld door 6 is **150**. Water van 40 graden: 264 + 260 + 263 + 261 + 262 + 262 = 1572, gedeeld door 6 is **262**.
 
-**c.** (T2) Ruw 206: 206 min 150 is 56. Het bereik is 262 min 150 is 112. 56 keer 40 gedeeld door 112 is **20 graden**.
+**c.** (T2) 206 min 150 is 56. Het bereik is 262 min 150 is 112. 56 keer 40, gedeeld door 112, is **20 graden**.
 
-**d.** (I) Elke meting heeft ruis (spreiding 4). Een ijkpunt dat je op één meting baseert, kan dan 2 of 3 ruwe eenheden fout zijn, en elke omgerekende waarde erna ook. Het gemiddelde van zes metingen heeft minder ruis.
+**d.** (I) Elke meting heeft ruis (spreiding 4). Een ijkpunt uit één meting kan 2 of 3 eenheden ernaast zitten, en dan is elke omgerekende waarde ook fout. Het gemiddelde van zes metingen heeft minder ruis.
 
-**e.** (vwo) (T2) In woorden: trek 150 af van de ruwe waarde, deel door 112 en vermenigvuldig met 40. In Python: `graden = (ruw - 150) * 40 / 112`.
+**e.** (T2) `graden = (ruw - 150) * 40 / 112`
 
 ## Opdracht 3
 
 | situatie | soort fout | middel |
 | --- | --- | --- |
-| **a.** (T2) Rustig, steeds 2 graden te laag | afwijking | ijken |
-| **b.** (T2) 312, 318, 309, 315, 311, 316, het licht verandert niet | ruis | middelen (gemiddelde 313,5) |
-| **c.** (I) In ijswater rond 155 in plaats van 140, schommelend | allebei | allebei: middelen voor de ruis, ijken voor de afwijking |
-| **d.** (I) In de zon steeds hogere getallen | geen van beide | geen: de temperatuur loopt echt op, de sensor doet zijn werk |
+| **a.** (T2) Rustig steeds 2 graden te weinig | afwijking | ijken |
+| **b.** (T2) 312, 318, 309, 315, 311, 316 | ruis | middelen (gemiddelde 313,5) |
+| **c.** (I) Rond 155 in plaats van 140, schommelend | allebei | allebei |
+| **d.** (I) In de zon steeds hogere getallen | geen | geen: het wordt echt warmer |
 
-Toelichting bij c: de getallen 153, 157, 154, 158, 153 hebben spreiding 5 (ruis), en hun gemiddelde is 155 (nog altijd 15 boven 140: afwijking). Toelichting bij d: wie hier gaat middelen over een uur, verbergt juist wat er echt gebeurt. Middelen is alleen goed voor metingen van iets wat zich stil houdt, of langzamer verandert dan je middelt.
+Bij c hebben 153, 157, 154, 158, 153 een spreiding van 5 (ruis), en hun gemiddelde 155 ligt 15 boven 140 (afwijking). Bij d verberg je met middelen over een uur juist wat er echt gebeurt. Veelgemaakte fout bij a: middelen. Het gemiddelde van rustige metingen die 2 te laag zijn, is nog steeds 2 te laag.
 
-Veelgemaakte fout: bij a kiezen voor middelen. Een gemiddelde van rustige metingen die 2 te laag zijn, is nog steeds 2 te laag.
+**e.** (I) Aan bij 97, 99 en 98, uit bij 103, 104 en 102: aan, uit, aan, uit, aan, uit. De lamp flikkert, terwijl er niets verandert.
 
-**e.** (extra) (I) De lamp gaat aan bij 97, 99 en 98 en uit bij 103, 104 en 102: aan, uit, aan, uit, aan, uit. Hij flikkert, terwijl er niets verandert. Middel: middelen (gemiddelde van 6 is 603 gedeeld door 6 is 100,5, dus uit). Niet helemaal opgelost: ook een gemiddelde schommelt nog een beetje (2,4 bij 16 metingen), dus bij een echte waarde precies op de grens kan de lamp nog steeds af en toe wisselen. Een drempel precies op de waarde die je meet blijft lastig; M2.2 (opdracht 3b, vwo) laat zien wat een verwarming dan doet.
+**f.** (I) Middelen: het gemiddelde van de zes is 603 / 6 = 100,5, dus uit. Maar ook een gemiddelde schommelt nog een beetje (2,4 bij 16 metingen). Ligt het licht precies op de drempel, dan kan de lamp nog af en toe wisselen.
 
 ## Opdracht 4
 
-Uitvoer van `meten.py` (met het vaste zaadje van de nagebootste sensor):
+Uitvoer van `meten.py` (de nagebootste sensor geeft elke keer dezelfde getallen):
 
 ```
 1 meting(en) per uitkomst: spreiding 10.0
@@ -58,13 +59,15 @@ Uitvoer van `meten.py` (met het vaste zaadje van de nagebootste sensor):
 | 4 | 4,5 |
 | 16 | 2,4 |
 
-**b.** (T2) Met `[1, 4, 16, 64]` komt er een vierde regel: `64 meting(en) per uitkomst: spreiding 1.3`. De spreiding wordt niet nul, maar 1,3. Elke keer vier keer zoveel metingen geeft ongeveer de helft: 10,0 naar 4,5 naar 2,4 naar 1,3.
+**b.** (T2) Eigen voorspelling. Wie de reeks ziet (10,0, 4,5, 2,4), voorspelt iets boven de 1.
 
-**c.** (T1) 64 metingen met `sleep(10)` erna: 64 keer 10 is **640 ms**.
+**c.** (T1) Er komt een vierde regel: `64 meting(en) per uitkomst: spreiding 1.3`. Dus niet kleiner dan 1. Elke keer vier keer zoveel metingen geeft ongeveer de helft: 10,0, 4,5, 2,4, 1,3.
 
-**d.** (T2) 16 metingen kosten 160 ms en passen in 200 ms. 64 metingen kosten 640 ms en passen niet. Dus 16.
+**d.** (T1) 64 keer 10 is **640 ms**.
 
-Op een echte micro:bit zijn de getallen anders, omdat de ruis willekeurig is. De verhouding (elke vier keer meer metingen, ongeveer de helft van de spreiding) blijft.
+**e.** (T2) **16**: dat kost 160 ms en past in 200 ms. 64 metingen kosten 640 ms en passen niet.
+
+Op een echte micro:bit zijn de getallen anders, want echte ruis is willekeurig. De verhouding blijft: vier keer zoveel metingen geeft ongeveer de helft van de spreiding.
 
 ## Opdracht 5
 
@@ -77,40 +80,41 @@ ruw 172 is 10.0 graden
 de sensor meet ruw 219.6875 dat is 24.9 graden
 ```
 
-**a.** (T1) Ruw 236 is 30 graden en ruw 172 is 10 graden. Dat klopt met de slides (slide 13) en met opdracht 1.
+**a.** (T1) Ruw 236 is 30 graden, ruw 172 is 10 graden.
 
-**b.** (T2) De kamer is 25 graden, dus ruw 140 + 3,2 keer 25 is **220**. Het programma meet gemiddeld ruw 219,6875 en rekent dat om naar 24,9 graden: **0,1 graad** te laag. Dat komt door de ruis in de 16 metingen.
+**b.** (T2) 140 plus 3,2 keer 25 is **220**.
 
-**c.** (T2) Met Noors lijsten wordt `RUW_0` 150,0 en `RUW_40` 262,0, en `graden(206)` geeft 20,0. Alleen de twee lijsten zijn aangepast (en eventueel de opmerking erboven). De functie `graden` blijft hetzelfde, want de getallen 140 en 268 staan er niet in: de functie gebruikt `RUW_0` en `RUW_40`.
+**c.** (T2) Het programma meet ruw 219,6875 en rekent dat om naar **24,9 graden**: 0,1 graad te weinig. Dat komt door de ruis in de 16 metingen.
 
-**d.** (extra) (I) Als de 140 en de 128 in de functie zelf staan, moet je ze overal veranderen waar je ze gebruikt, en kun je er een vergeten. Met `RUW_0` en `RUW_40` verander je alleen de ijkpunten bovenaan en blijft de functie hetzelfde.
+**d.** (T2) `RUW_0` wordt 150,0 en `RUW_40` 262,0, en `graden(206)` geeft **20,0**. Alleen de twee lijsten veranderen. De functie `graden` blijft gelijk, want daar staan `RUW_0` en `RUW_40` in, niet 140 en 268.
+
+**e.** (I) Staan 140 en 128 in de functie zelf, dan moet je ze overal veranderen waar ze staan, en kun je er een vergeten. Met `RUW_0` en `RUW_40` verander je alleen de ijkpunten bovenaan.
 
 ## Opdracht 6 (vwo)
 
-**a.** (T2) De rechte lijn door (0 graden, 140) en (40 graden, 268) geeft bij 20 graden 140 plus 3,2 keer 20 is **204**. De echte sensor geeft 210: **6 ruwe eenheden** verschil, dat is 6 gedeeld door 3,2 is ongeveer 1,9 graad.
+**a.** (T2) 140 plus 3,2 keer 20 is **204**. De echte sensor geeft 210: **6 eenheden** verschil, ongeveer 1,9 graad.
 
-**b.** (T2) Met de lijn door 0 en 40 graden: (207 min 140) keer 40 gedeeld door 128 is 67 keer 40 is 2680, gedeeld door 128 is **20,9 graden**. Met alleen 0 en 20 graden: (207 min 140) keer 20 gedeeld door (210 min 140) is 67 keer 20 is 1340, gedeeld door 70 is **19,1 graden**.
+**b.** (T2) Met 0 en 40 graden: (207 - 140) * 40 / 128 = 67 * 40 / 128 = **20,9 graden**. Met 0 en 20 graden: (207 - 140) * 20 / (210 - 140) = 67 * 20 / 70 = **19,1 graden**.
 
-**c.** (I) De tweede, met de ijkpunten 0 en 20 graden. De sensor loopt niet recht (tussen 0 en 20 graden stijgt hij 70, tussen 20 en 40 graden maar 58). Hoe dichter je ijkpunten bij de meting liggen, hoe minder die kromming uitmaakt. De prijs: je moet een extra ijkpunt meten, en je hebt een `if` nodig om te kiezen welk stuk je gebruikt.
+**c.** (I) De tweede. De sensor loopt niet recht: van 0 naar 20 graden stijgt hij 70, van 20 naar 40 graden maar 58. Hoe dichter de ijkpunten bij de meting liggen, hoe minder die kromming uitmaakt. Je moet daarvoor wel een extra ijkpunt meten, en met een `if` kiezen welk stuk je gebruikt.
 
-**d.** (I) Als ijkpunt 1 te hoog is, wordt `ruw min RUW_0` te klein, dus bijna alle graden komen te laag uit (alleen bij het tweede ijkpunt zelf klopt het nog). Dat is een afwijking, geen ruis: middelen helpt er niet tegen. Daarom neem je als ijkpunt het gemiddelde van veel metingen: daar haal je de ruis in het ijkpunt zelf weg.
+**d.** (I) Dan wordt `ruw - RUW_0` te klein, dus bijna alle temperaturen komen te laag uit (alleen bij het tweede ijkpunt klopt het nog). Dat is een afwijking, geen ruis: middelen helpt niet. Daarom neem je als ijkpunt het gemiddelde van veel metingen.
 
 ## Opdracht 7 (vwo)
 
-**a.** (T2) 100 ms min 5 ms voor het besluit is 95 ms. Elke meting kost 10 ms, dus **9 metingen** (90 ms). Tien metingen zouden 100 ms plus 5 ms kosten: te lang.
+**a.** (T2) 100 min 5 is 95 ms. Een meting kost 10 ms, dus **9 metingen** (90 ms). Tien metingen plus het besluit is 105 ms: te lang.
 
-**b.** (T2) Uit de tabel: bij 4 metingen ongeveer **4,5**, bij 16 metingen ongeveer **2,4**. Dat zijn ongeveer de helft en ongeveer een kwart van 10. Het is dus ruwweg "keer 2 minder ruis per vier keer zoveel metingen", niet "keer 4 minder".
+**b.** (T2) Bij 4 metingen ongeveer **4,5**, bij 16 ongeveer **2,4**: ongeveer de helft en een kwart van 10. Vier keer zoveel metingen halveert de ruis ongeveer; het deelt hem niet door 4.
 
-**c.** (I) Elke 200 ms beslissen is prima bij iets traags: een kamertemperatuur of de vochtigheid van plantenaarde, die in minuten verandert. Het kan niet bij iets snels: een robot die niet om moet vallen, of een slagboom waar net een auto voor staat. Dan duurt 200 ms te lang en moet je minder middelen.
+**c.** (I) Prima bij iets traags, zoals de temperatuur van een kamer of de vochtigheid van potgrond: die verandert in minuten. Niet bij iets snels, zoals een robot die niet mag omvallen of een slagboom waar een auto voor staat. Dan is 200 ms te lang en moet je minder middelen.
 
 ## Controlevragen en exit-ticket
 
-- Slide 2: A (6.0).
-- Slide 3: C (bijna hetzelfde, maar niet steeds precies).
-- Controle 1: B (6). Controle 2: D. Controle 3: A (10 graden). Controle 4: B (ijken). Controle 5: 35.
+- Slide 2: A (6.0). Slide 3: C (bijna hetzelfde, maar niet steeds precies).
+- Moment 1: B (6). Moment 2: D. Moment 3: A (10 graden). Moment 4: B (ijken). Moment 5: 35.
 
 Exit-ticket:
 
-1. (T1, doel 1) Spreiding 6 (207 min 201), want ruis: elke meting wijkt een beetje af van de echte waarde. Veelgemaakte fouten: 4 (207 min 203, de eerste meting als kleinste), 204 (het gemiddelde) of "de sensor is stuk".
-2. (T1, doel 2) Ongeveer 80 ms (8 keer 10), en je krijgt minder ruis. Veelgemaakte fouten: 10 ms (de tijd van één meting), "geen ruis meer" in plaats van minder ruis, of de tijd goed maar de winst vergeten.
-3. (T2, doel 3) (204 min 140) is 64, keer 40 is 2560, gedeeld door 128 is **20 graden**. Veelgemaakte fouten: 64 (het begin eraf, geen verhouding), 63,75 (204 gedeeld door 3,2) en 40 (het tweede ijkpunt).
+1. (T1, doel 1) Spreiding 6 (207 min 201). De getallen verschillen door ruis: elke meting wijkt een beetje af. Veelgemaakte fouten: 4 (207 min de eerste meting), 204 (het gemiddelde) of "de sensor is stuk".
+2. (T1, doel 2) Ongeveer 80 ms (8 keer 10), en je krijgt minder ruis. Veelgemaakte fouten: 10 ms, of "geen ruis meer".
+3. (T2, doel 3) (204 - 140) * 40 / 128 = 64 * 40 / 128 = **20 graden**. Veelgemaakte fouten: 64 (geen verhouding), 63,75 (204 gedeeld door 3,2) en 40.

@@ -2,19 +2,17 @@
 
 Naam: ............................................  Klas: ..............
 
-Bij alle opdrachten gebruik je deze gesorteerde lijst. Boven elk getal staat de plek (index).
+Bij opdracht 1 en 2 gebruik je deze gesorteerde lijst. Boven elk getal staat de index.
 
-| plek | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **getal** | 2 | 5 | 8 | 12 | 16 | 23 | 38 | 45 | 46 | 56 | 72 | 81 | 90 | 95 | 99 |
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo werkt één ronde.** Midden = (`laag` + `hoog`) gedeeld door 2, naar beneden afgerond. Is het getal op het midden te klein, dan wordt `laag` = midden + 1. Is het te groot, dan wordt `hoog` = midden − 1.
 
-Zo reken je het midden uit: tel `laag` en `hoog` op, deel door 2 en rond naar beneden af.
+## Opdracht 1: zoek 23
 
-## Opdracht 1: samen zoeken
-
-**a.** Zoek **23**. Vul per ronde de tabel in. Ronde 1 doen we samen.
+Vul per ronde een rij in. Stop zodra je 23 hebt gevonden.
 
 | ronde | laag | hoog | midden | getal op midden | te klein, te groot of gevonden? |
 | --- | --- | --- | --- | --- | --- |
@@ -23,22 +21,13 @@ Zo reken je het midden uit: tel `laag` en `hoog` op, deel door 2 en rond naar be
 | 3 | | | | | |
 | 4 | | | | | |
 
-Aantal vergelijkingen: ........
+Hoeveel vergelijkingen had je nodig? ........
 
-**b.** Extra oefening. Zoek **90**. De eerste ronde is al ingevuld.
+## Opdracht 2: zoek 60
 
-| ronde | laag | hoog | midden | getal op midden | te klein, te groot of gevonden? |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 0 | 14 | 7 | 45 | te klein |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
+60 staat niet in de lijst.
 
-Aantal vergelijkingen: ........
-
-## Opdracht 2: zoeken naar iets wat er niet is (havo)
-
-**a.** Zoek **60**. Dat getal staat niet in de lijst. Vul de tabel in tot je zeker weet dat het er niet in zit.
+**a.** Vul de tabel in tot je zeker weet dat 60 er niet in staat.
 
 | ronde | laag | hoog | midden | getal op midden | te klein of te groot? |
 | --- | --- | --- | --- | --- | --- |
@@ -48,28 +37,26 @@ Aantal vergelijkingen: ........
 | 4 | | | | | |
 | 5 | | | | | |
 
-**b.** Wat zijn `laag` en `hoog` na de laatste ronde?
+**b.** Wat zijn `laag` en `hoog` na je laatste ronde?
 
-**c.** Hoe weet het algoritme dat het mag stoppen? Schrijf het op in één zin.
+**c.** Waaraan zie je dat je kunt stoppen? Schrijf het op in één zin.
 
-**d.** Hoeveel vergelijkingen had lineair zoeken nodig gehad om zeker te weten dat 60 er niet in zit? Ga uit van lineair zoeken zoals in les B1.2, dat de hele lijst afloopt.
+## Opdracht 3: hoeveel vergelijkingen?
 
-## Opdracht 3: voorspellen (havo en vwo)
+**a.** Vul de tabel in. Het gaat om het ergste geval: het grootste aantal vergelijkingen dat je ooit nodig hebt.
 
-**a.** Hoeveel vergelijkingen heb je in het ergste geval nodig? Halveer tot er één getal over is en tel alle stappen, ook de laatste. Bij een oneven aantal rond je naar beneden af (15 wordt 7). Voorbeeld voor 15 getallen: 15, 7, 3, 1. Dat zijn 4 vergelijkingen.
+> **Zo tel je bij binair zoeken.** Halveer het aantal steeds, naar beneden afgerond, tot je bij 1 bent. Tel alle getallen in je rijtje. Bij 15 getallen: 15, 7, 3, 1. Dat zijn 4 vergelijkingen.
 
-| aantal getallen | lineair zoeken (ergste geval) | binair zoeken (ergste geval) |
+| aantal getallen | lineair zoeken | binair zoeken |
 | --- | --- | --- |
 | 8 | | |
 | 32 | | |
 | 500 | | |
 | 1 000 000 | | |
 
-**b.** De lijst van 1 000 000 getallen wordt twee keer zo lang. Hoeveel vergelijkingen komen erbij voor lineair zoeken? En voor binair zoeken?
+**b.** De lijst van 1 000 000 getallen wordt twee keer zo lang. Hoeveel vergelijkingen komen erbij bij lineair zoeken? En bij binair zoeken?
 
-**c.** Je zoekt een naam in de contacten op je telefoon. Leg in twee zinnen uit waarom je telefoon dat direct kan, ook met duizenden contacten.
-
-## Opdracht 4: binair zoeken in Python (havo en vwo)
+## Opdracht 4: binair zoeken in Python
 
 Dit is de functie uit de les:
 
@@ -90,7 +77,7 @@ def binair_zoeken(lijst, doel):
 getallen = [2, 5, 8, 12, 16, 23, 38, 45, 46, 56, 72, 81, 90, 95, 99]
 ```
 
-**a.** (traceren) Voorspel eerst, zonder de code te draaien. Wat geven deze drie aanroepen terug?
+**a.** Wat printen deze drie regels? Schrijf eerst je voorspelling op. Typ de code daarna over en controleer.
 
 ```python
 print(binair_zoeken(getallen, 23))
@@ -98,47 +85,51 @@ print(binair_zoeken(getallen, 60))
 print(binair_zoeken(getallen, 99))
 ```
 
-Typ de code daarna over en controleer je voorspelling.
-
-**b.** (traceren en uitleggen) Een klasgenoot heeft één regel anders geschreven:
+**b.** Een klasgenoot verandert één regel:
 
 ```python
         elif lijst[midden] < doel:
             laag = midden
 ```
 
-Bij `binair_zoeken(getallen, 23)` werkt het nog goed. Bij `binair_zoeken(getallen, 99)` niet.
+Zoek 99 met de hand met deze versie. Vul vijf rondes in.
 
-1. Spoor met de hand na wat er gebeurt als je 99 zoekt. Schrijf per ronde `laag`, `hoog` en `midden` op.
-2. Wat gaat er mis? Leg uit waarom dat bij 23 niet gebeurt.
-3. Wat leert dit je over testen met maar één voorbeeld?
+| ronde | laag | hoog | midden | getal op midden |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 14 | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
 
-**c.** (schrijven, huiswerk) Pas de functie aan zodat hij ook telt hoeveel vergelijkingen hij doet. Laat hem de plek en het aantal teruggeven. Twee waarden geef je terug met een komma ertussen: `return midden, vergelijkingen`. Python laat dat zien als `(5, 3)`. Test met een grote lijst:
+**c.** Wat gaat er mis? En waarom gaat het bij 23 wel goed?
+
+## Opdracht 5: tel de vergelijkingen
+
+Pas de functie uit opdracht 4 aan, zodat hij ook telt hoeveel vergelijkingen hij doet. Geef de index en het aantal samen terug met `return midden, vergelijkingen`. Python print dat als `(5, 3)`.
+
+Test je functie met een lijst van een miljoen getallen:
 
 ```python
-groot = list(range(0, 3_000_000, 3))   # 1 000 000 getallen: 0, 3, 6, ...
+groot = list(range(0, 3_000_000, 3))   # 0, 3, 6, ... (1 000 000 getallen)
 print(binair_zoeken(groot, 2_999_997))
 print(binair_zoeken(groot, 1))
 ```
 
-Klopt het aantal met je voorspelling uit opdracht 3?
+Klopt het aantal met je antwoord bij opdracht 3?
 
-## Opdracht 5: redeneren (vwo)
+## Opdracht 6: waarom het altijd werkt (vwo)
 
-**a.** In opdracht 3 heb je geteld. Het kan ook met een formule: het grootste aantal vergelijkingen voor n getallen is ⌊log₂ n⌋ + 1. Hierin is log₂ n de macht waartoe je 2 moet verheffen om n te krijgen (log₂ 8 = 3, want 2³ = 8), en ⌊x⌋ betekent: x naar beneden afgerond. Op je rekenmachine: log(n) / log(2). Controleer de formule voor n = 8, n = 15 en n = 500.
+**a.** Het ergste geval kun je ook uitrekenen: ⌊log₂ n⌋ + 1. Controleer de formule voor n = 8, n = 15 en n = 500.
 
-**b.** Een lijst heeft 2ᵏ − 1 getallen (bijvoorbeeld 7, 15 of 31). Hoeveel vergelijkingen zijn er hoogstens nodig, uitgedrukt in k? Leg uit waarom juist deze lengtes zo mooi uitkomen.
+> **Uitleg bij de formule.** log₂ n is de macht waartoe je 2 moet verheffen om n te krijgen: log₂ 8 = 3, want 2³ = 8. Op je rekenmachine: log(n) ÷ log(2). ⌊x⌋ betekent: rond x naar beneden af.
 
-**c.** Binair zoeken klopt omdat één ding altijd waar blijft: *als het doel in de lijst zit, staat het op een plek van `laag` tot en met `hoog`*.
+**b.** Binair zoeken werkt omdat dit altijd waar blijft: *als het doel in de lijst staat, staat het op een index van `laag` tot en met `hoog`.* Leg uit waarom dat nog steeds waar is na `laag = midden + 1`.
 
-1. Leg uit waarom dit waar is vóór de eerste ronde.
-2. Leg uit waarom het waar blijft na `laag = midden + 1`.
-3. Wat volgt hieruit op het moment dat `laag` groter is dan `hoog`?
+**c.** Wat weet je dus zeker als `laag` groter is dan `hoog`?
 
-**d.** Noem twee situaties waarin lineair zoeken de betere keuze is.
+## Opdracht 7: de computer raadt (extra)
 
-## Opdracht 6: extra
+Schrijf een programma dat jouw getal raadt. Jij neemt een getal van 1 tot en met 1000 in gedachten. Na elke gok typ jij `h` (hoger), `l` (lager) of `g` (goed). De computer mag hoogstens 10 keer gokken.
 
-Draai het raadspel om. Schrijf een programma waarin jij een getal van 1 tot en met 1000 in gedachten neemt en de computer het raadt. Na elke gok typ jij `h` (hoger), `l` (lager) of `g` (goed). De computer mag hoogstens 10 keer gokken.
-
-Lukt dat? Waarom zijn 10 gokken altijd genoeg?
+Waarom zijn 10 gokken altijd genoeg?

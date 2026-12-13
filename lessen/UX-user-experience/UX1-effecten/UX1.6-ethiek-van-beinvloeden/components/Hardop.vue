@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De hardoptoets: vijf verzonnen ontwerpen, één voor één. Klik 0 toont een scherm en de vraag
+ * De hardoptoets: vijf ontwerpen, één voor één. Klik 0 toont een scherm en de vraag
  * "werkt het nog als de maker het hardop zegt?". De volgende klik laat zien wat de maker dan zegt
  * en of het nog werkt. Onderaan staat een rij uitkomsten die groeit. Het beeld hangt alleen af van
  * het kliknummer. Zet `clicks: 9` op de slide.
@@ -111,7 +111,7 @@ const klaar = computed(() => ontwerpen.slice(0, nr.value + (onthuld.value ? 1 : 
 <style>
 .hd { display: flex; flex-direction: column; gap: 22px; margin-top: 6px; }
 .hd-boven { display: grid; grid-template-columns: 400px 1fr; gap: 40px; align-items: center; min-height: 310px; }
-.hd-scherm { background: #EDE5D0; border-radius: var(--r-sm); overflow: hidden; box-shadow: inset 0 0 0 3px var(--c-forest); animation: hd-in 0.35s ease both; }
+.hd-scherm { background: #F3EDDD; border-radius: var(--r-sm); overflow: hidden; box-shadow: inset 0 0 0 3px var(--c-forest); animation: hd-in 0.35s ease both; }
 .hd-balk { background: var(--c-forest); color: var(--c-cream); font-weight: 900; font-size: 18px; padding: 8px 18px; }
 .hd-body { padding: 18px 22px 22px; min-height: 230px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
 .slidev-layout p.hd-kop { font-size: 26px; font-weight: 900; margin: 0; color: var(--c-forest); line-height: 1.15; }

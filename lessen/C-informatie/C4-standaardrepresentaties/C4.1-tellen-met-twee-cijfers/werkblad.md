@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Opdracht 1: ontdekken met vier kaarten
+## Opdracht 1: welke getallen kun je maken?
 
 Je hebt vier kaarten met 8, 4, 2 en 1 stippen. Elke kaart ligt open (o) of dicht (d). Je telt de stippen die je ziet.
 
@@ -15,15 +13,15 @@ Je hebt vier kaarten met 8, 4, 2 en 1 stippen. Elke kaart ligt open (o) of dicht
 | 11 | | | | |
 | 6 | | | | |
 
-**b.** Kun je 11 op een tweede manier maken? Zo ja, laat zien hoe. Zo nee, hoe weet je dat zeker?
+**b.** Kun je 11 ook op een andere manier maken? Leg uit.
 
 **c.** Wat is het grootste getal dat je kunt maken? Welke kaarten liggen dan open?
 
-**d.** Zijn alle getallen van 0 tot en met dat grootste getal te maken? Hoe maak je 0?
+**d.** Kun je elk getal van 0 tot en met dat grootste getal maken? Ook 0?
 
-## Opdracht 2: samen omzetten naar binair
+## Opdracht 2: zet om naar binair
 
-Een open kaart schrijf je op als **1**, een dichte kaart als **0**. Zet deze getallen om. Begin bij de grootste kaart die past en trek hem af.
+Een open kaart schrijf je als **1**, een dichte kaart als **0**. Begin bij de grootste kaart die past en trek die af.
 
 | getal | 32 | 16 | 8 | 4 | 2 | 1 | binair getal |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -31,57 +29,59 @@ Een open kaart schrijf je op als **1**, een dichte kaart als **0**. Zet deze get
 | **b.** 19 | | | | | | | |
 | **c.** 37 | | | | | | | |
 
-Controleer elk antwoord door terug te lezen: tel de waarden van de enen op.
+Controleer elk antwoord: tel de waarden van de enen op.
 
-## Opdracht 3: omzetten (havo en vwo)
+## Opdracht 3: omzetten
 
-**a.** Zet om naar een gewoon (decimaal) getal. Schrijf de optelling op.
+**a.** Zet om naar een decimaal getal. Schrijf de optelling op.
 
 1. 101
 2. 1001
 3. 11110
 4. 10000000
 
-**b.** Zet om naar binair. Schrijf bij elke stap wat er nog bij moet.
+**b.** Zet om naar binair. Schrijf bij elke kaart op wat er nog bij moet.
 
 - Havo: 9, 20 en 45.
 - Vwo: 45, 100 en 200.
 
-**c.** Sam zegt: "11001 is groter dan 10111, want er staan meer enen in 11001." Klopt dat? Reken beide getallen uit.
+**c.** Sam zegt: "11001 is groter dan 10111, want er staan meer enen in." Reken beide getallen uit. Heeft Sam gelijk?
 
-## Opdracht 4: bits en bytes (havo en vwo)
+## Opdracht 4: bits en bytes
 
 **a.** Hoeveel verschillende getallen kun je maken met 3 bits? En met 10 bits?
 
-**b.** Wat is het grootste getal met 5 bits? Schrijf het binair en decimaal op.
+**b.** Wat is het grootste getal met 5 bits? Schrijf het binair en decimaal.
 
-**c.** Een agenda moet de zeven dagen van de week kunnen opslaan, elke dag als een eigen getal. Hoeveel bits heb je daarvoor minstens nodig? Leg uit waarom twee bits niet genoeg zijn.
+**c.** Een agenda geeft elke dag van de week een eigen getal. Hoeveel bits heb je minstens nodig? Leg uit waarom twee bits niet genoeg zijn.
 
-**d.** (vwo) Een spelletje heeft 100 verschillende levels. Hoeveel bits heb je minstens nodig om elk level een eigen nummer te geven? En hoeveel bytes zijn dat, als je alleen hele bytes kunt gebruiken?
+**d.** (vwo) Een spel heeft 100 levels. Hoeveel bits heb je minstens nodig om elk level een eigen nummer te geven? Hoeveel hele bytes zijn dat?
 
-## Opdracht 5: Python laat het zien (huiswerk, computer nodig)
+## Opdracht 5: controleer met Python
 
-Gebruik Python alleen om je antwoorden te controleren, nadat je zelf hebt gerekend.
+Reken eerst zelf. Gebruik Python daarna om te controleren.
 
-**a.** (schrijven) Controleer je antwoorden van opdracht 3 met `bin(...)` en `int("...", 2)`. Typ bijvoorbeeld:
+**a.** Controleer je antwoorden van opdracht 3 met `bin(...)` en `int("...", 2)`, bijvoorbeeld:
 
 ```python
 print(bin(45))
 print(int("101101", 2))
 ```
 
-**b.** (traceren) Voorspel wat dit programma straks op het scherm zet. Draai het daarna. Welk patroon zie je in de laatste bit?
+**b.** Voorspel wat dit programma print. Draai het daarna.
 
 ```python
 for n in range(8):
     print(n, bin(n))
 ```
 
-**c.** (uitleggen) Waarom staat er bij `bin(5)` niet `0b00000101`? Hoeveel nullen zet Python voor een binair getal? Probeer het met een paar getallen.
+**c.** Welk patroon zie je in de laatste bit?
 
-## Opdracht 6: de andere kant op, delen door 2 (vwo)
+**d.** Waarom print Python bij `bin(5)` geen nullen vooraan, zoals `0b00000101`?
 
-Er is een tweede manier om een getal om te zetten naar binair, zonder kaarten. Je deelt steeds door 2 en schrijft de rest op. Dat zijn `//` en `%` uit D1.4.
+## Opdracht 6: omzetten door te delen (vwo)
+
+Je kunt een getal ook omzetten door steeds door 2 te delen en de rest op te schrijven. Daarvoor gebruik je `//` en `%`.
 
 | n | n // 2 | n % 2 |
 | --- | --- | --- |
@@ -92,28 +92,20 @@ Er is een tweede manier om een getal om te zetten naar binair, zonder kaarten. J
 | 2 | | |
 | 1 | | |
 
-**a.** Maak de tabel af. Stop zodra `n // 2` gelijk is aan 0 (dat is bij de rij met n = 1).
+**a.** Maak de tabel af.
 
-**b.** Lees de rest-kolom van onder naar boven. Wat staat er? Vergelijk met opdracht 2c.
+**b.** Lees de kolom `n % 2` van onder naar boven. Vergelijk met opdracht 2c.
 
-**c.** Wat vertelt `n % 2` over de allerlaatste bit van n? Leg uit waarom de rest-kolom de bits van rechts naar links geeft.
+**c.** Leg uit waarom die kolom de bits van rechts naar links geeft.
 
-**d.** (schrijven, huiswerk) Schrijf een functie `naar_binair(getal)` die een tekst met nullen en enen teruggeeft, met een `while`-lus en de twee tekens uit de tabel. Test haar met `bin(...)`.
+**d.** Schrijf een functie `naar_binair(getal)` met een `while`-lus die een tekst met nullen en enen teruggeeft. Test haar met `bin(...)`.
 
-## Opdracht 7: extra, tellen op je vingers
+## Opdracht 7: Romeins of binair (extra)
 
-Met je vingers kun je normaal tot 10 tellen. Als elke vinger een bit is (omhoog is 1, omlaag is 0), kun je veel verder.
+De Romeinen schreven 14 als XIV. Binair is het 1110.
 
-**a.** Tot welk getal kun je met één hand tellen? Welke vingers staan omhoog bij 19?
+**a.** Schrijf 19 als Romeins getal.
 
-**b.** Tot welk getal kun je met twee handen tellen?
+**b.** In 14 is de 1 tien waard, in 41 is hij één waard. Is een X ook op elke plek iets anders waard? Kijk naar IX en XI.
 
-## Opdracht 8: extra, Romeins of binair
-
-De Romeinen schreven 14 als XIV. In binair is het 1110.
-
-**a.** Schrijf 19 als Romeins getal. Welke tekens tel je op en welke trek je af?
-
-**b.** In 14 staat een 1 voor tien. In 41 staat dezelfde 1 voor één. Leg uit: verandert de waarde van een X in een Romeins getal ook als je hem op een andere plek zet? Let op IX en XI.
-
-**c.** Waarom is een stelsel waarin de plek de waarde bepaalt handiger voor een computer dan Romeinse getallen? Noem twee redenen.
+**c.** Noem twee redenen waarom een computer beter met binair kan rekenen dan met Romeinse getallen.

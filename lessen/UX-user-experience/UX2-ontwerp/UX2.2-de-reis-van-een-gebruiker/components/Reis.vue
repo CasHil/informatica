@@ -1,10 +1,10 @@
 <script setup lang="ts">
 /**
- * De reis van Noor bij Fietsklaar (verzonnen app voor een afspraak bij een fietsenmaker):
+ * De reis van Noor bij Fietsklaar (een app voor een afspraak bij een fietsenmaker):
  * vijf stappen, per stap wat ze doet, denkt en voelt, en een gevoelslijn.
  * Het beeld hangt alleen af van het kliknummer.
  *
- *   fase="lijnen"   (clicks: 2)  klik 0 lege assen, klik 1 vier verzonnen lijnen van leerlingen,
+ *   fase="lijnen"   (clicks: 2)  klik 0 lege assen, klik 1 vier voorbeeldlijnen van leerlingen,
  *                                klik 2 de band om stap 3 en de zin eronder
  *   fase="rijen"    (clicks: 3)  klik 1 rij Doen, klik 2 rij Denkt, klik 3 rij Voelt
  *   fase="dal"      (clicks: 3)  alle rijen staan; klik 1 de gevoelslijn, klik 2 het dalpunt, klik 3 de oorzaak
@@ -122,7 +122,7 @@ const streep = ['none', 'none', 'none', '8 6']
 .slidev-layout p.rs-zin { font-size: 22px; margin: 6px 0 0; opacity: 0; transition: opacity 0.4s; }
 .slidev-layout p.rs-zin.is-zicht { opacity: 1; }
 .rs-idee { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 8px; }
-.rs-kaart { font-size: 19px; line-height: 1.25; padding: 10px 14px; background: #EDE5D0; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.rs-kaart { font-size: 19px; line-height: 1.25; padding: 10px 14px; background: #F3EDDD; border-left: 6px solid var(--c-forest); border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .rs-kaart b { display: block; color: var(--c-forest); font-size: 17px; margin-bottom: 2px; }
 .rs-kaart.is-zicht { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .rs-rij, .rs-lijn, .rs-punt, .rs-band, .rs-kaart, .rs-kop b, .slidev-layout p.rs-zin { transition: none; } }

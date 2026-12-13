@@ -102,7 +102,7 @@ const zegStukken = computed(() => zeg.value.split('`').map((t, i) => ({ t, code:
 .rk-rij { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
 .rk-veld { text-align: center; }
 .rk-naam { font-size: 15px; font-weight: 700; color: var(--c-forest); min-height: 1.4em; }
-.rk-naam.is-weg { color: #625F55; font-style: italic; }
+.rk-naam.is-weg { color: #5F5D84; font-style: italic; }
 .rk-waarde {
   font-family: var(--f-mono);
   font-size: 16px;
@@ -121,7 +121,7 @@ const zegStukken = computed(() => zeg.value.split('`').map((t, i) => ({ t, code:
 .rk-code { display: flex; flex-direction: column; gap: 4px; }
 .rk-code:only-child { grid-column: 1 / -1; }
 .slidev-layout .rk-code code { font-family: var(--f-mono); font-size: 15px !important; white-space: pre; }
-.rk-blok { background: #EDE5D0; border-radius: var(--r-sm); padding: 6px 10px; line-height: 1.3; }
+.rk-blok { background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 10px; line-height: 1.3; }
 .rk-uit { font-weight: 700; }
 .rk-uit.is-fout { background: var(--c-sunflower); border-radius: var(--r-sm); padding: 2px 8px; align-self: flex-start; }
 .slidev-layout p.rk-zeg { font-size: 20px; line-height: 1.3; min-height: 3.9em; margin: 4px 0 0; max-width: none; }

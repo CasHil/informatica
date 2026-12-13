@@ -72,7 +72,7 @@ onBeforeUnmount(() => clearInterval(id))
 .onth { display: flex; flex-direction: column; gap: 10px; }
 .onth-rij { display: flex; gap: 8px; align-items: center; }
 .onth-ruimte { flex: 1; }
-.onth-bord { height: 230px; background: #EDE5D0; border-radius: var(--r-sm); display: flex; align-items: center; justify-content: center; }
+.onth-bord { height: 230px; background: #F3EDDD; border-radius: var(--r-sm); display: flex; align-items: center; justify-content: center; }
 .slidev-layout p.onth-tekst { font-family: var(--f-mono); font-size: 76px; font-weight: 700; letter-spacing: 0.04em; margin: 0; color: var(--c-forest); }
 .slidev-layout p.onth-hint { font-size: var(--t-heading); font-weight: 700; margin: 0; }
 .onth-antw { display: flex; gap: 22px; }

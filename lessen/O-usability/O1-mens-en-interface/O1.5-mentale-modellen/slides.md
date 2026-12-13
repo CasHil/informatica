@@ -276,10 +276,10 @@ Heeft minder dan 80% het goed, dan doe ik nog een voorbeeld op het bord (de knop
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 1a, 1b, 2
-- Verdieping: opdracht 1c, 3, 2
-- De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Basis: opdracht 1a, 1b en 2
+- Verdieping: opdracht 1c, 2 en 3
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -291,7 +291,7 @@ Klaar? Opdracht 5. Ik haal het werkblad op.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik haal het werkblad op; wat niet af is, is huiswerk) en klaar (opdracht 5).
+Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik. Ik haal het werkblad aan het eind op; wat niet af is, is huiswerk.
 Geen computer nodig. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden. Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wat niet af is, is huiswerk: ongeveer 10 minuten voor de basisroute, 15 voor de verdieping (opdracht 4 met thermostaat.py, computer nodig).
 -->

@@ -42,7 +42,7 @@ build: lines
 Schuif elke letter 3 plekken op. A wordt D.
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Werkblad opdracht 0a. Iedereen kiest een woord van hoogstens zes letters (geen echte namen of wachtwoorden), schrijft het versleuteld op een briefje, en ruilt met de buurman of buurvrouw. Die ontsleutelt het.
+ONTDEKKEN (0:03 tot 0:06). Werkblad opdracht 0a. Iedereen kiest een woord van hoogstens zes letters (geen echte namen of wachtwoorden), schrijft het versleuteld op een briefje en ruilt met de buur. Die ontsleutelt het.
 De alfabetstrook staat op het werkblad. Zo zien ze dat het werkt: de buurman leest het weer, omdat hij de regel kent.
 Ik zeg nog niets over sleutels. Twee dingen zijn goed om te horen: "ik moest 3 terug schuiven" en "het lukte omdat ik wist dat het 3 was".
 -->
@@ -247,7 +247,7 @@ clicks: 4
 
 <!--
 UITLEG stap 5 (0:29 tot 0:32). Eén nieuw idee: HTTPS is HTTP met dit slot erbij. De pakketjes reizen door de logische laag; de meeluisteraar zit daar. Het versleutelen en ontsleutelen gebeurt bij de browser en de server, in de toepassingslaag.
-Klik 0 (voorspellen): "Wat ziet de meeluisteraar bij gewoon HTTP?" Alles, ook het wachtwoord (een verzonnen wachtwoord).
+Klik 0 (voorspellen): "Wat ziet de meeluisteraar bij gewoon HTTP?" Alles, ook het wachtwoord.
 Klik 1: de server geeft zijn open slot. Klik 2: de browser maakt een sessiesleutel, stopt hem in een kistje en stuurt het. Klik 3: de server opent het; beide hebben dezelfde sleutel. Klik 4: alles gaat nu met die ene sleutel versleuteld; de meeluisteraar ziet onleesbare tekens.
 Waarom dan niet het slot voor alles? Een sessiesleutel is veel sneller en dezelfde sleutel voor beide kanten werkt dan prima.
 Vereenvoudiging: bij het sturen van de sleutel in een kistje laat ik weg hoe de browser weet dat het slot echt van de winkel is (een certificaat). Moderne HTTPS (TLS 1.3) spreekt de sleutel af zoals op slide 19, met wiskunde in plaats van een kistje. Dat noem ik alleen bij vwo.
@@ -307,16 +307,16 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 2 en 3. Vwo: 4a en 4b
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, je buur, dan ik
-- Klaar? Begin aan het huiswerk
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 4a en 4b
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 2d of 5
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 6 goed ging.
-Ik zeg de zes punten: wat (de route; een rekenmachine mag), hoe (alleen, de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2d of een begin met opdracht 5).
+Ik zeg wat er op de slide staat: de eerste twee minuten werkt iedereen alleen, een rekenmachine mag. Ik wijs de timer aan.
 Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?".
 Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2a tot en met 2c (4 minuten) en opdracht 3a tot en met 3c (3 minuten). Vwo: de eerste twee minuten sta ik bij slide 19 voor de uitleg, daarna 4a en 4b (4 minuten); 3a tot en met 3c is voor vwo huiswerk.
 Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3d (ongeveer 3 minuten); vwo ook 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Opdracht 6 (rekenen met sleutelruimte, 10 minuten) is extra; alleen als slide 9 is vervallen is opdracht 6 voor iedereen huiswerk.

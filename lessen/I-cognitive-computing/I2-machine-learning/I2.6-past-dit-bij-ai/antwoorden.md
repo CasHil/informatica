@@ -1,6 +1,6 @@
 # Antwoorden I2.6: Past dit probleem bij AI?
 
-Alle getallen zijn nagerekend (Python 3.13). De 24 besluiten zijn verzonnen.
+Alle getallen zijn nagerekend met Python.
 
 ## Opdracht 1
 
@@ -24,11 +24,18 @@ Alle getallen zijn nagerekend (Python 3.13). De 24 besluiten zijn verzonnen.
 
 **c.** (I) Controle op fraude.
 
-1. Regel: geen duidelijke regel voor wie fraude pleegt. Voorbeelden: er zijn oude controles, maar die kozen mensen of een eerder model. Fout: groot; een onschuldig iemand wordt verdacht, of fraude blijft ongemerkt.
-2. **C**: een mens beslist, het model mag hooguit een lijst maken om aandacht te richten. Het model mag niet zelf een uitkering stoppen of iemand beschuldigen.
-3. De controles van vroeger waren al niet willekeurig: werd er eerder meer gecontroleerd in een bepaalde groep, dan vindt het model daar ook meer fraude en controleert het die groep weer vaker. Het model neemt het verleden over.
+| vraag | antwoord |
+| --- | --- |
+| 1 Regel op te schrijven? | Nee, er is geen duidelijke regel voor wie fraude pleegt |
+| 2 Veel goede voorbeelden? | Er zijn oude controles, maar mensen of een eerder model kozen wie gecontroleerd werd |
+| 3 Wat kost een verkeerde uitkomst? | Veel: een onschuldig iemand wordt verdacht, of fraude blijft onopgemerkt |
+| Keuze | **C**, een mens beslist. |
 
-Veelgemaakte fouten: alleen "AI" of "geen AI" zonder de drie vragen; bij 1b kiezen voor een model omdat "AI slim is"; bij 1c de fout alleen zien als "de computer rekent fout".
+**d.** (I) Het model mag hooguit een lijst maken die helpt kiezen waar een mens naar kijkt. Het mag niet zelf een uitkering stoppen of iemand beschuldigen.
+
+**e.** (I) De controles van vroeger waren niet willekeurig. Werd een groep vroeger vaker gecontroleerd, dan vond men daar ook meer fraude, en het model kiest die groep weer vaker. Het model neemt het verleden over.
+
+Veelgemaakte fouten: alleen "AI" of "geen AI" zonder de drie vragen; bij b een model kiezen omdat "AI slim is"; bij c de fout alleen zien als "de computer rekent fout".
 
 ## Opdracht 2
 
@@ -38,26 +45,17 @@ Veelgemaakte fouten: alleen "AI" of "geen AI" zonder de drie vragen; bij 1b kiez
 
 **c.** (T1) Club ja: 9 van 12. Club nee: 3 van 12.
 
-**d.** (T2) De wijk (en de club): 9 tegen 3. Het cijfer doet er nauwelijks toe: 7 tegen 5. De kolommen "wijk" en "club" geven vrijwel hetzelfde beeld.
+**d.** (T2) Wijk en club: allebei 9 van 12 tegen 3 van 12. Het cijfer maakt weinig uit: 7 tegen 5.
 
-**e.** (I) Wijk A, cijfer 5, club: groep "A, cijfer lager dan 7": 4 van 6 toegelaten. Wijk B, cijfer 9, geen club: groep "B, cijfer 7 of hoger": 2 van 6. De leerling uit wijk A heeft de grootste kans, ook al is het cijfer lager. Dat is niet eerlijk: het cijfer zegt wat de leerling kan, de wijk niet. Het model leert dat uit de besluiten van vroeger.
+**e.** (I) De tweede. In wijk A met een cijfer lager dan 7 werden 4 van de 6 toegelaten, in wijk B met 7 of hoger maar 2 van de 6. Dat is niet eerlijk: het cijfer zegt iets over wat een leerling kan, de wijk niet. Een model neemt dit over uit de besluiten van vroeger.
 
-**f.** (I) De kolom "club" verraadt de wijk: bij 20 van de 24 leerlingen hoort de club bij de wijk (A: bijna altijd ja, B: bijna altijd nee). Zo kan het model dezelfde regel leren zonder de wijk te zien. Zo'n kolom heet een proxy.
+**f.** (I) De kolom "club" verraadt de wijk: bij 20 van de 24 leerlingen past de club bij de wijk (A bijna altijd ja, B bijna altijd nee). Zo leert het model dezelfde regel zonder de wijk te zien. Zo'n kolom heet een proxy.
 
 ## Opdracht 3
 
-Programma-uitvoer:
-
-```text
-(9, 12)
-(3, 12)
-(9, 12)
-(3, 12)
-```
-
 **a.** (T1) `(3, 12)`.
 
-**b.** (T1) `kans(besluiten, "club", "ja")` geeft `(9, 12)`, `"nee"` geeft `(3, 12)`: dezelfde uitkomst als bij de wijk. De kolommen verraden elkaar.
+**b.** (T1) `(9, 12)` en `(3, 12)`: precies hetzelfde als bij de wijk. De kolom club verraadt de wijk.
 
 **c.** (T2)
 
@@ -69,21 +67,31 @@ def percentage(besluiten, kolom, waarde):
 
 `percentage(besluiten, "wijk", "B")` geeft 25 en `percentage(besluiten, "club", "ja")` geeft 75.
 
-**d.** (I) Je telt alleen de leerlingen die aan twee voorwaarden voldoen:
+**d.** (I) Eén mogelijke oplossing:
 
 ```python
-n = [b for b in besluiten if b["wijk"] == "B" and b["cijfer"] > 6]
-print(sum(b["toegelaten"] for b in n), len(n))
+totaal = 0
+toegelaten = 0
+for b in besluiten:
+    if b["wijk"] == "B" and b["cijfer"] >= 7:
+        totaal = totaal + 1
+        if b["toegelaten"]:
+            toegelaten = toegelaten + 1
+print(toegelaten, totaal)
 ```
 
-Dit geeft `2 6`. (Een lus met `if` en `and` is ook goed; een lijstexpressie is niet nodig.)
+Uitvoer: `2 6`. Een eigen functie met twee kolommen en twee waarden is ook goed.
 
 ## Opdracht 4
 
-1. (I) **Klopt niet.** Een computer rekent exact, maar een model leert van data die mensen maakten. Is de data oneerlijk, dan is het model dat ook.
-2. (I) **Half.** Soms is 95% goed genoeg (spam). Bij grote gevolgen telt wie de overige 5% zijn.
-3. (I) **Half.** Alleen als de mens de uitkomst kan nakijken, kan herstellen en tijd heeft. Een mens die elke uitkomst blind goedkeurt, lost niets op.
-4. (I) **Klopt niet.** Een bekende formule schrijf je als regel: exact, snel en uit te leggen.
+(I)
+
+| stelling | klopt? | waarom |
+| --- | --- | --- |
+| Computer is neutraal, dus eerlijk | klopt niet | Een model leert van data die mensen maakten. Is de data oneerlijk, dan het model ook. |
+| 95% goed is goed genoeg | klopt half | Soms wel (spam). Bij grote gevolgen telt wie de andere 5% zijn. |
+| Een mens die kijkt, lost alles op | klopt half | Alleen als die mens kan nakijken, kan herstellen en er tijd voor heeft. |
+| Bekende formule: liever een model | klopt niet | Een bekende formule schrijf je als regel: exact, snel en uit te leggen. |
 
 ## Opdracht 5
 
@@ -93,6 +101,10 @@ Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (
 2. (T1) Chatbot van een webwinkel: **beperkt risico**; de klant moet weten dat hij met een machine praat.
 3. (T1) Model dat sollicitanten rangschikt: **hoog risico** (werk).
 4. (T1) Sociale score voor inwoners: **onaanvaardbaar**; zulke systemen zijn verboden.
+
+## Opdracht 6
+
+Eigen antwoord. Let erop dat de leerling alle drie de vragen beantwoordt en bij c een echte groep noemt.
 
 ## Wisbordvragen en exit-ticket
 

@@ -113,7 +113,7 @@ const rechts = computed(() => (wijzig.value ? '2 plekken' : '1 document'))
 .af-docs { display: grid; gap: 8px; }
 .af-doc {
   font-family: var(--f-mono); font-size: 15px; line-height: 1.5;
-  background: #EDE5D0; border-radius: var(--r-sm); padding: 6px 12px;
+  background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 12px;
   border-left: 6px solid var(--c-forest);
 }
 .af-doc-titel { font-weight: 700; }

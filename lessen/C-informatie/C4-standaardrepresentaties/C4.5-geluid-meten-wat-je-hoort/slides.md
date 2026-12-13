@@ -14,7 +14,7 @@ Samples en bitdiepte
 <!--
 Les C4.5. Vorige les: beeld, pixels en kleur (C4.4). Volgende les in curriculum.md: compressie (C4.6); die komt in deze les niet voor.
 Klaarleggen: wisbordjes en stiften, werkblad C4.5 (één per leerling), ruitjespapier, liniaal of potlood, exit-tickets.
-Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 7, dat is huiswerk.
+Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 6, dat is huiswerk.
 -->
 
 ---
@@ -249,7 +249,7 @@ clicks: 1
 BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:32). Werkblad opdracht 2.
 2a (ik doe): "8 000 samples per seconde, 1 byte, 1 kanaal, 60 seconden. Alles keer elkaar: 8 000 keer 1 keer 1 keer 60 is 480 000 bytes." 2b (wij doen, in tweetallen): 44 100 keer 2 keer 1 keer 10 is 882 000 bytes. 2c (jij doet): alleen, wisbordje omhoog, dan klikken: 22 050 keer 1 keer 2 keer 5 is 220 500 bytes.
 Wie 110 250 schrijft, vergeet het tweede kanaal. Wie 44 100 schrijft, vergeet de seconden. Wie 441 000 schrijft, rekent met 2 bytes in plaats van 1.
-Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo, 2 seconden: 44 100 bytes) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a.
+Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo, 2 seconden: 44 100 bytes) en het zelfstandig werken beperken tot opdracht 2d, 3a en 4a.
 -->
 
 ---
@@ -265,21 +265,21 @@ VERBREDING (0:32 tot 0:34). Vorige les was een plaatje een raster van pixels of 
 Klik 0: notenschrift. Per noot staat hoe hoog en hoe lang, niet hoe het klinkt. Klik op Luister: dit is hoe een computer de beschrijving afspeelt. Klik 1: de golf die de noten maken; de hoogste noot trilt twee keer zo snel als de laagste. Klik 2: een opname meet die golf, elke stip is een sample; een echte opname meet 44 100 keer per seconde.
 Klik 3: wat elk bewaart en kwijtraakt. Een leerling verklaart: kun je uit het notenschrift horen wie speelt? Kun je uit de opname zo de noten lezen? Klik 4: het notenschrift is 8 gegevens, de opname 220 500 bytes.
 Bewust niet: noten leren lezen, MIDI, compressie (volgende les).
-Loopt de les uit: sla deze slide over en geef opdracht 8 als huiswerk.
+Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3a, 4a, 5a, 5b, 6a
-- Vwo: 3b, 4a, 4b, 5b, 5d
+- Havo: 2d, 3a, 4a, 4b, 5a
+- Vwo: 2e, 3a tot en met 3c, 4b, 4d
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Ga verder met opdracht 5, of maak opdracht 7.
 
 </div>
 
@@ -287,10 +287,10 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, als de computer er staat).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 4a.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, en opdracht 6, is huiswerk) en klaar (verder met opdracht 5, of opdracht 7).
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en 44 100 verkeerd opschrijven.
-Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze tien minuten.
+Opdracht 6 (Python) is huiswerk. Computer opstarten kost te veel van deze tien minuten.
 -->
 
 ---

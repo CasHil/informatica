@@ -1,0 +1,88 @@
+/* Het merk van informatica.cashil.dev bovenop het Casper-thema (slidev-brand).
+   De lesdecks en de visualisaties horen bij de site, niet bij de talks: indigo en crème in
+   plaats van bosgroen, Bricolage Grotesque voor koppen en Figtree voor tekst, en dezelfde
+   markering als op cashil.dev (zonnebloem op halve sterkte, op donker zonnebloemkleurige tekst).
+   De themanamen (--c-forest, --c-moss, ...) blijven bestaan, zodat elk component vanzelf meekleurt:
+     forest  -> indigo        #1F1D52   donker vlak, koppen, cijfers
+     forest-deep              #15133A   tekst op de markering op donker
+     moss    -> gedempt indigo #4A4880  bijschriften, opsommingstekens, "niet dit"
+     sage    -> lavendel      #D6D3E8   lichte vlakken, tekst op indigo
+     cream                    #FBF7EC   licht vlak
+     ink     -> indigo        #1F1D52   tekst
+     sunflower                #F2B705   de ene accentkleur
+   Contrast (WCAG AA): indigo op crème 14,5:1; gedempt op crème 7,8:1; lavendel op indigo
+   10,6:1; indigo op zonnebloem 8,5:1. */
+
+@import '@fontsource/figtree/latin-300.css';
+@import '@fontsource/figtree/latin-400.css';
+@import '@fontsource/figtree/latin-600.css';
+@import '@fontsource/figtree/latin-700.css';
+@import '@fontsource/figtree/latin-800.css';
+@import '@fontsource/figtree/latin-900.css';
+@import '@fontsource/bricolage-grotesque/latin-800.css';
+
+/* :root:root wint van de :root van het thema, ongeacht de volgorde van laden. */
+:root:root {
+  --c-forest: #1F1D52;
+  --c-forest-deep: #15133A;
+  --c-moss: #4A4880;
+  --c-sage: #D6D3E8;
+  --c-cream: #FBF7EC;
+  --c-ink: #1F1D52;
+  --c-sunflower: #F2B705;
+  --c-track: #F3EDDD;
+  --c-rule: #E6DEC9;
+  --c-mark: rgb(242 183 5 / 0.5);
+
+  --f-sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --f-display: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+  --r-sm: 8px;
+}
+
+/* Tekst: Figtree 400 leest op een beamer beter dan een lichte 300. */
+.slidev-layout {
+  font-weight: 400;
+}
+
+/* Koppen in Bricolage Grotesque 800, zoals op de site. */
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout.display-h1 h1 {
+  font-family: var(--f-display);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+.slidev-layout h3 {
+  font-family: var(--f-sans);
+  font-weight: 800;
+}
+
+/* De markering van cashil.dev: zonnebloem op halve sterkte achter de tekst, met de tekst er
+   gewoon op. Op een donkere dia: zonnebloemkleurige tekst zonder vlak. */
+.slidev-layout .marker {
+  display: inline;
+  color: inherit;
+  padding: 0.05em 0.1em;
+  white-space: normal;
+  background: var(--c-mark);
+  border-radius: 3px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.slidev-layout .marker::before { content: none; }
+.slidev-layout.is-dark .marker {
+  color: var(--c-sunflower);
+  background: none;
+  padding: 0;
+}
+
+/* Opsommingstekens: een rond bolletje in zonnebloem, zoals de lijsten op de site. */
+.slidev-layout ul > li::before {
+  background: var(--c-sunflower);
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  top: 0.5em;
+  left: 4px;
+}
+.slidev-layout.is-dark ul > li::before { background: var(--c-sunflower); }

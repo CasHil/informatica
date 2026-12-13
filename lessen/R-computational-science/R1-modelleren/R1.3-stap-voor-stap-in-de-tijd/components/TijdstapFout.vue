@@ -35,7 +35,7 @@ const runs = computed(() => props.stappen.map((dt) => {
 const B = 520, H = 300, L = 56, T = 14, R = 14
 const X = (t: number) => L + (t / props.duur) * (B - L - R)
 const Y = (y: number) => T + (1 - y / (exact.value * 1.05)) * (H - T - 36)
-const KLEUREN = ['#d62828', '#3f6a4b', '#1e3a2b']
+const KLEUREN = ['#d62828', '#4a4880', '#1f1d52']
 const echteLijn = computed(() => Array.from({ length: 61 }, (_, i) => {
   const t = (i / 60) * props.duur
   return `${i ? 'L' : 'M'}${X(t).toFixed(1)},${Y(0.5 * props.g * t * t).toFixed(1)}`
@@ -96,8 +96,8 @@ const tekst = computed(() => {
 .tf { width: 860px; max-width: 100%; margin-top: 4px; }
 .tf-rij { display: flex; gap: 14px; align-items: flex-start; }
 .tf-svg { width: 520px; flex: none; max-width: 100%; }
-.tf-as text { font-size: 15px; fill: rgb(27 31 28 / 0.65); }
-.tf-raster { stroke: rgb(27 31 28 / 0.1); stroke-width: 1; }
+.tf-as text { font-size: 15px; fill: rgb(31 29 82 / 0.65); }
+.tf-raster { stroke: rgb(31 29 82 / 0.1); stroke-width: 1; }
 .tf-echt { fill: none; stroke: var(--c-sunflower); stroke-width: 6; opacity: 0.9; }
 .tf-lijn { fill: none; stroke-width: 3; transition: opacity 0.3s ease; }
 .tf-label { font-size: 16px; font-weight: 700; fill: var(--c-ink); }

@@ -14,7 +14,6 @@ Van testnotities naar verbeterpunten
 <!--
 Les O2.3. Vorige les: O2.2 Waarnemen en meten. Volgende les: O3.1 Schetsen en prototypes.
 Klaarleggen: wisbordjes en stiften, werkblad O2.3 (één per leerling, met de twaalf notities van Leenbox en de tien notities van Kluis), briefjes voor het exit-ticket. Geen computers voor de leerlingen.
-Leenbox en Kluis zijn verzonnen apps; de testers en hun uitslagen zijn verzonnen.
 -->
 
 ---
@@ -45,7 +44,7 @@ layout: statement
 Een app om laders te lenen. Twaalf notities.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Leenbox is verzonnen: een app van de schoolmediatheek waarmee je een oplader of kabel reserveert, een lening verlengt en een reservering afzegt.
+ONTDEKKEN (0:03 tot 0:04). Leenbox is een app van de schoolmediatheek waarmee je een oplader of kabel reserveert, een lening verlengt en een reservering afzegt.
 Vijf testers: Sam, Noor, Daan, Yara en Mo. Drie taken: 1 reserveer een oplader voor morgen, 2 verleng je lening, 3 zeg een reservering af.
 De notities zijn de waarnemingen van de notulist, zonder oordeel: wat O2.2 "opmerkingen" op het telblad noemde. Het team heeft tijd voor drie verbeteringen, niet voor twaalf.
 -->
@@ -238,7 +237,7 @@ Kluis: vier testers, tien notities. Werkblad opdracht 2.
 
 <!--
 BEGELEIDE INOEFENING (0:27 tot 0:33). Ik doe, wij doen, jij doet. Doel 1.
-Werkblad opdracht 2: de app Kluis opent je schoolkluisje. Tien notities van vier testers (Fenna, Ravi, Tess, Joris). De matrix is leeg.
+Werkblad opdracht 2a: de app Kluis opent je schoolkluisje. Tien notities van vier testers (Fenna, Ravi, Tess, Joris). De matrix is leeg.
 Ik doe: notitie 1 (Fenna zoekt 40 s: de Open-knop is grijs) op het bord: "Dit is een probleem: de Open-knop ziet er uitgeschakeld uit. Ik maak rij P en zet een stip bij Fenna."
 Wij doen: notitie 2 en 3 samen: dezelfde rij, stippen bij Ravi en Joris.
 Jij doet: notities 4 tot en met 10 zelfstandig, vier minuten. Daarna CONTROLE 5, schrijven en laten zien, zonder slide: "Schrijf: hoeveel van de vier testers liepen tegen de grijze Open-knop aan?" Goed is 3. Wie 1 schrijft, telt notities in plaats van testers. Wie 4 schrijft, telt ook R (kluisnummer) mee. Heeft minder dan 80% het goed, dan lopen we rij P samen na en pas daarna volgt het zelfstandig werken.
@@ -250,18 +249,18 @@ Jij doet: notities 4 tot en met 10 zelfstandig, vier minuten. Daarna CONTROLE 5,
 
 - Opdracht 3 en 4; vwo ook 5a
 - De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging (ongeveer 80%). Anders doen we eerst rij P en R samen en kort ik de tijd in tot 9 minuten.
-Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo ook 5a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; 5b, 5 en 6 zijn huiswerk) en klaar (begin aan opdracht 6).
+Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo ook 5a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee; de rest van 5 en opdracht 6 zijn huiswerk) en klaar (begin aan opdracht 6).
 Wie bij controle 1 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Ik vraag "Hoe controleer je dat je de ramp niet mist?" en "Hoe controleer je dat de controle te meten is?".
 Havo: opdracht 3 (score en volgorde, ernst gegeven, 5 minuten), opdracht 4 (een verbeterpunt voor het eerste probleem, 5 minuten), 2 minuten overgang.
-Vwo: opdracht 3 met eigen ernst en reden, 5 minuten; opdracht 4, 4 minuten; opdracht 5a, 3 minuten (5b is huiswerk).
-Huiswerk: havo opdracht 5 en 6 (ongeveer 18 minuten), vwo opdracht 5b en 6 (ongeveer 15 minuten).
+Vwo: opdracht 3 met eigen ernst en reden, 5 minuten; opdracht 4, 4 minuten; opdracht 5a, 3 minuten (5b en 5c zijn huiswerk).
+Huiswerk: havo opdracht 5 en 6 (ongeveer 18 minuten), vwo opdracht 5b, 5c en 6 (ongeveer 15 minuten).
 Ik loop eerst langs de leerlingen die bij controle 1 en 4 twijfelden.
 -->
 

@@ -1,10 +1,10 @@
 # Antwoorden P.12: Terugkijken
 
-De terugblik wordt beoordeeld met het raamwerk "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject), onderdeel 10 Terugblik (10%, alleen), en voor de samenwerking onderdeel 8 (10%, alleen). Hieronder staan de uitwerkingen en voorbeelden op de drie niveaus; er komt geen tweede rubric.
+Je beoordeelt de terugblik met "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject): onderdeel 10, terugblik (10%, alleen), en onderdeel 8, samenwerken (10%, alleen). Hieronder staan uitwerkingen en voorbeelden op de drie niveaus.
 
 ## Opdracht 1 (T1): Pauzehap
 
-De zes betrokkenen (zie slide 4):
+**a en b.** De zes betrokkenen van slide 4:
 
 | Wie | Wint of verliest | Wat |
 | --- | --- | --- |
@@ -15,9 +15,17 @@ De zes betrokkenen (zie slide 4):
 | Elke leerling | verliest | Wat je koopt wordt bewaard, bijvoorbeeld voor reclame of een profiel |
 | De maker van de app | wint | Geld en gegevens |
 
-Wie bij "één verliezer" de leerling zonder telefoon of "iedereen die zijn gegevens afgeeft" schrijft, heeft het punt. Wie "de kantinemedewerker" schrijft, heeft ook gelijk: hij heeft last van een piek. Het is goed als de leerling zegt: "Ik had alleen de gebruikers bedacht."
+Bij b is de leerling zonder telefoon of "iedereen die zijn gegevens afgeeft" het punt. "De kantinemedewerker" is ook goed: die heeft last van de piek.
 
-## Opdracht 2 (T2): Kluslijst als voorbeeld
+**c.** Eigen antwoord. Een sterk antwoord: "Ik had alleen de gebruikers bedacht."
+
+## Opdracht 2 (T1)
+
+Eigen antwoord. Een goed antwoord geeft de woorden van de gebruiker en zegt wat dat betekent voor het product. Zonder reactie gelden de testers uit P.10, met de zin: "Er is geen reactie van de gebruiker; dit zeiden de testers."
+
+## Opdracht 3 (T2): Kluslijst als voorbeeld
+
+**a.**
 
 | Wie | Gebruikt het product? | Wat wint die persoon? | Wat verliest die persoon? |
 | --- | --- | --- | --- |
@@ -26,15 +34,13 @@ Wie bij "één verliezer" de leerling zonder telefoon of "iedereen die zijn gege
 | Opa | nee | Niets | Hij kan de lijst niet zien of afvinken |
 | Daan en Yara | ja | Leren, een echte gebruiker | Tijd |
 
-Wat bewaart het? Namen van het gezin en de klussen, sinds P.10 in een tekstbestand op één laptop. Weinig, maar het zijn persoonsgegevens: bewaar ze niet langer dan nodig, en zet er geen echte namen van anderen in.
+**b.** Namen van het gezin en de klussen, sinds P.10 in een tekstbestand op één laptop. Weinig, maar het zijn persoonsgegevens: bewaar ze niet langer dan nodig, en zet er geen echte namen van anderen in.
 
-Maatregel: de kinderen laten meekiezen bij het toevoegen, en een afdruk van de lijst op de koelkast voor opa. Laten liggen: een eigen versie voor opa op papier, en een wachtwoord. Dat staat bij "wat het niet kan".
+**c.** Maatregel: de kinderen laten meekiezen bij het toevoegen, en een afdruk van de lijst op de koelkast voor opa.
+
+**d.** Laten liggen: een wachtwoord. Dat komt in de README bij wat het product niet kan.
 
 Een goede maatregel is klein, iets wat de groep echt kan doen en past in een paar minuten werk, en hij hoort bij een persoon in de tabel. Een maatregel als "het product aanpassen voor iedereen" is te groot. Wie schrijft "we doen niets, het is maar een schoolproject", krijgt de vraag: "Wat als dit het echte product van Ria was?"
-
-## Opdracht 3 (T1)
-
-Een eigen antwoord. Een goed antwoord geeft de woorden van de gebruiker en zegt wat dat betekent voor wat het product doet. Komt er geen reactie, dan gelden de testers uit P.10, met de zin: "Er is geen reactie van de gebruiker; dit zeiden de testers."
 
 ## Opdracht 4 (I): voorbeelden op drie niveaus (niveaus van onderdeel 10 in P.1)
 
@@ -55,7 +61,7 @@ Het niveau van een terugblik: 1 Begin (algemene zinnen), 2 Op niveau (voorbeeld 
 
 Veelgemaakte fouten:
 
-- Een oordeel over een persoon ("Noor werkte niet"). Herschrijf: wat gebeurde er en wat spraken jullie af?
+- Een oordeel over een persoon ("Yara deed niets"). Herschrijf: wat gebeurde er en wat spraken jullie af?
 - Alleen goede dingen opschrijven. Een terugblik zegt ook wat niet werkte.
 - De ethische vraag als "geen probleem". Vraag naar wie het product niet gebruikt, en naar wat het bewaart.
 - Een moment zonder handeling voortaan ("het was lastig"). Vraag: "En wat doe je nu anders?"
@@ -96,13 +102,13 @@ Een leerling die zegt "mijn test bewijst dat het werkt", krijgt de vraag: "Voor 
 2. (T2, doel 2) Een moment: wanneer, wat er gebeurde, wat je voortaan doet. "In les 6 maakten we dezelfde functie; voortaan schrijf ik op wie wat doet." Veelgemaakt: "ik ga beter plannen" of "meer communiceren".
 3. (I, doel 3) Vwo: "Niet dat gezinnen eerlijker verdelen, en niet dat ik alle problemen vond." Havo: een kant van de ethische vraag die ze eerst niet zagen, bijvoorbeeld wat de afdruk voor opa kost. Veelgemaakt: "mijn test bewijst dat het werkt".
 
-## Wat ik zoek bij het nakijken
+## Wat je zoekt bij het nakijken
 
-Mijn lijst voor de terugblik, in de volgorde van het raamwerk van P.1 (onderdeel 10):
+Kijk bij de terugblik naar deze punten, in de volgorde van onderdeel 10 in P.1:
 
 - Staat er een voorbeeld uit het eigen project, en wat het product voor de gebruiker doet?
 - Staat er een ethische vraag, en wat de groep eraan deed? Is hij van twee kanten bekeken?
 - Staat er een moment met een handeling voor de volgende keer?
 - Vwo: een dilemma met de drie lenzen, een eigen keuze met het sterkste tegenargument, en een vakgebied met wat de test niet bewijst.
 
-Voor de samenwerking (onderdeel 8) gebruik ik opdracht 4c, het logboek, het versiebeheer en de twee beoordelingen door de groepsgenoten (na P.7 en de tweede als huiswerk bij deze les); ik tel 4c als "een concrete terugblik op de samenwerking", het onderscheid tussen niveau 2 en 3 in dat onderdeel.
+Voor de samenwerking (onderdeel 8) gebruik je opdracht 4c, het logboek, het versiebeheer en de twee beoordelingen door groepsgenoten (na P.7, en de tweede als huiswerk bij deze les). Opdracht 4c telt als "een concrete terugblik op de samenwerking": dat is het verschil tussen niveau 2 en 3.

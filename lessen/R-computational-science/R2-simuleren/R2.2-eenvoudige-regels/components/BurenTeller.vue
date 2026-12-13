@@ -67,7 +67,7 @@ const vakjes = computed(() => {
 
 const tekst = computed(() => {
   if (klaar.value) return 'Alle cellen tegelijk: dit is de nieuwe generatie.'
-  if (!kijk.value) return 'Dit is generatie 0. Ik kijk bij een paar cellen wat er gebeurt.'
+  if (!kijk.value) return 'Dit is generatie 0. Bij een paar cellen zie je wat er gebeurt.'
   const [r, k] = kijk.value
   const n = buren(r, k)
   const leeft = levend.value.has(r * props.kolommen + k)

@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "testen-op-de-grens",
     "titel": "Testen op de grens",
-    "intro": "Een functie testen betekent hem uitproberen met invoer waarvan je het goede antwoord weet. Je kunt niet alle invoer proberen, dus je moet slim kiezen. Hier staat een functie `oordeel(cijfer)`. Volgens de eis geeft hij `ongeldig` bij een cijfer onder 1 of boven 10, `onvoldoende` onder 5,5 en `voldoende` bij 5,5 of hoger. In één versie zit een verstopte fout. Klik op een cijfer op de lijn om het te testen en zoek de fout met zo weinig mogelijk tests. Met de knop **Toon de grenzen** zie je de stukken van de lijn.",
+    "intro": "Volgens de eis geeft `oordeel(cijfer)` `ongeldig` onder 1 of boven 10, `onvoldoende` onder 5,5 en `voldoende` bij 5,5 of hoger. In elke versie zit een fout. Klik op een cijfer op de lijn om het te testen, en zet **Toon de grenzen** aan om de stukken te zien.",
     "begrippen": [
       {
         "term": "Grens",
@@ -25,18 +25,18 @@
         "antwoord": "Versie B: 10 (verwacht voldoende, gekregen ongeldig). Versie C: 0 en 0,5 (verwacht ongeldig, gekregen onvoldoende). Allebei bij een grens."
       },
       {
-        "vraag": "Test bij elke versie 7, 3 en 9. Welke versie geeft dan een fout? Welke cijfers vinden de fouten wel?",
+        "vraag": "Test bij elke versie 7, 3 en 9. Welke versie geeft dan een fout?",
         "antwoord": "Geen enkele versie: 7, 3 en 9 klopt bij alle drie. De fouten zitten alleen op een grens: 5,5 (versie A), 10 (versie B), 0 en 0,5 (versie C)."
       }
     ],
-    "kern": "Fouten zitten op de rand. Midden in een stuk doet een functie bijna altijd wat hij moet doen, maar op de grens tussen twee stukken beslist één teken (`>` of `>=`). Test daarom op de grens, en er vlak naast."
+    "kern": "Fouten zitten op de rand. Op de grens tussen twee stukken beslist één teken (`>` of `>=`), dus test op de grens en er vlak naast."
   },
   {
     "component": "TestTabel",
     "dia": 9,
     "slug": "een-testtabel-opbouwen",
     "titel": "Een testtabel opbouwen",
-    "intro": "Een testtabel zet vooraf op papier welke invoer je test en wat daar volgens de eis uit moet komen. Pas daarna voer je het programma uit en vergelijk je. Links staat de eis, een functie die voor een leeftijd de groep bepaalt. Rechts bouw je de tabel op. De code van de functie staat er niet bij: je haalt wat je verwacht uit de eis. Klik op **Volgende** en kijk welke rijen er komen.",
+    "intro": "Links staat de eis van een functie die bij een leeftijd de groep geeft. Rechts komt de testtabel; de code staat er niet bij, want wat je verwacht haal je uit de eis. Klik op **Volgende** en kijk welke rijen er komen.",
     "begrippen": [
       {
         "term": "Gewoon geval, randgeval en ongeldig",

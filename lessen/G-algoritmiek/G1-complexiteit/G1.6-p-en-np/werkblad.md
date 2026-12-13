@@ -2,72 +2,72 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Woorden van deze les.** Een **voorstel** is een mogelijke oplossing: een groep getallen, een rondreis, een kleuring. **Controleren** is nagaan of één voorstel klopt. **P**: problemen die je zelf snel oplost. **NP**: problemen waarvan je een voorstel snel kunt controleren. Snel betekent polynomiaal.
 
-In deze les is een **voorstel** een mogelijke oplossing (een groep getallen, een rondreis, een kleuring). **Controleren** is nagaan of één voorstel klopt. **P** is een probleem dat je zelf snel oplost. **NP** is een probleem waarvan je een voorstel snel kunt controleren. Snel betekent: polynomiaal.
+## Opdracht 1: voorstel, controle en P of NP
 
-## Opdracht 1: voorstel, controle en soort (iedereen, 6 minuten)
-
-Vul de tabel in. De eerste regel doen we samen. In de laatste kolom schrijf je **P**, **NP** of **?**. Schrijf **?** als een voorstel niet snel te controleren is voor zover je weet.
+**a.** Vul de tabel in. De eerste regel is al ingevuld. Schrijf in de laatste kolom **P**, **NP** of **?**. Schrijf **?** als je geen snelle manier kent om een voorstel te controleren.
 
 | Vraag | Wat is het voorstel? | Hoe controleer je het? | P, NP of ? |
 | --- | --- | --- | --- |
-| Is er een groep getallen met som 267? | een groep getallen | de getallen optellen, kijken of het 267 is | NP |
+| Is er een groep getallen met som 267? | een groep getallen | de getallen optellen en kijken of het 267 is | NP |
 | Kan deze kaart met 3 kleuren worden gekleurd? | | | |
-| Is er een rugzak met minstens 20 punten bij hoogstens 10 kilo? | | | |
+| Is er een rugzak met minstens 20 punten en hoogstens 10 kilo? | | | |
 | Sorteer deze lijst van 100 getallen. | | | |
-| Is er een rondreis langs alle steden onder 900 km? | | | |
+| Is er een rondreis langs alle steden van minder dan 900 km? | | | |
 | Is dit de kortste rondreis langs alle steden? | | | |
 
-**b.** Waarom ligt elk probleem in P ook in NP? Schrijf het in één zin.
+**b.** Waarom zit elk probleem uit P ook in NP? Schrijf het op in één zin.
 
-## Opdracht 2: kleuren controleren (basis, 6 minuten)
+## Opdracht 2: een kleuring controleren (basis)
 
-Een kaart heeft zes gebieden: A, B, C, D, E en F. Twee gebieden die aan elkaar grenzen moeten een andere kleur krijgen. Dit zijn de grenzen:
+Een kaart heeft zes gebieden: A tot en met F. Twee gebieden die aan elkaar grenzen, krijgen een andere kleur. Dit zijn de grenzen:
 
 | grens | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | tussen | A en B | A en C | B en C | B en D | C en E | D en E | D en F | E en F |
 
-**a.** Voorstel 1 gebruikt drie kleuren: A rood, B groen, C blauw, D rood, E groen, F blauw. Controleer het. Vul voor elke grens in of de kleuren verschillen.
+**a.** Voorstel 1: A rood, B groen, C blauw, D rood, E groen, F blauw. Vul per grens in of de twee kleuren verschillen.
 
 | grens | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | verschillend? | | | | | | | | |
 
-Klopt voorstel 1? ........
+**b.** Klopt voorstel 1?
 
-**b.** Voorstel 2: A rood, B groen, C rood, D blauw, E groen, F blauw. Bij welke grens gaat het mis?
+**c.** Voorstel 2: A rood, B groen, C rood, D blauw, E groen, F blauw. Bij welke grens gaat het mis?
 
-**c.** Hoeveel grenzen heb je bij voorstel 1 bekeken om te controleren? ........ En hoeveel als de kaart 16 grenzen had?
+**d.** Hoeveel grenzen heb je bekeken om voorstel 1 te controleren? En hoeveel zijn dat bij een kaart met 16 grenzen?
 
-**d.** Hoeveel verschillende voorstellen zijn er met drie kleuren voor deze zes gebieden? Elk gebied kiest één van drie kleuren. ........
+**e.** Elk gebied krijgt één van de drie kleuren. Hoeveel verschillende voorstellen zijn er voor deze zes gebieden?
 
-**e.** Kan deze kaart met twee kleuren? Leg uit met de gebieden A, B en C.
+**f.** Kan deze kaart met twee kleuren? Leg het uit met de gebieden A, B en C.
 
-## Opdracht 3: controleren tegenover alles proberen (verdieping, 5 minuten in de les)
+## Opdracht 3: controleren tegenover alles proberen (verdieping)
 
-Bij een deelsom met n getallen kost controleren van één voorstel ongeveer n stappen. Alles proberen is 2ⁿ voorstellen controleren, dus ongeveer n · 2ⁿ stappen.
+Je zoekt een groep met een bepaalde som uit n getallen. Eén voorstel controleren kost ongeveer n stappen. Alles proberen is 2ⁿ voorstellen controleren, dus ongeveer n · 2ⁿ stappen.
 
 **a.** Vul de tabel in.
 
-| n | controleren van één voorstel | alles proberen (n · 2ⁿ) |
+| n | één voorstel controleren | alles proberen (n · 2ⁿ) |
 | --- | --- | --- |
 | 10 | 10 | |
 | 20 | 20 | |
 | 30 | 30 | |
 
-**b.** Een computer doet een miljard stappen per seconde. Hoe lang duurt alles proberen bij n = 30? En bij n = 60, als je weet dat 60 · 2⁶⁰ ongeveer 7 · 10¹⁹ is? Reken het tweede antwoord om naar jaren (een jaar is ongeveer 3 · 10⁷ seconden).
+**b.** Een computer doet een miljard stappen per seconde. Hoe lang duurt alles proberen bij n = 30?
 
-**c. (huiswerk)** Een bedrijf zegt: "Er is geen groep met som 267 in deze lijst." Kun je dat net zo snel controleren als een groep die wel werkt? Leg uit wat je zou moeten doen.
+**c.** Bij n = 60 is n · 2ⁿ ongeveer 7 · 10¹⁹. Hoeveel jaar duurt alles proberen dan? Reken met 3 · 10⁷ seconden per jaar.
 
-## Opdracht 4: Python (huiswerk, 15 minuten)
+**d.** Iemand zegt: "In deze lijst is er geen groep met som 267." Kun je dat net zo snel controleren als een groep die wel klopt? Leg uit wat je zou moeten doen.
 
-Het bestand `som.py` bevat `controleer` en `alles_proberen`.
+## Opdracht 4: controleren en alles proberen in Python
 
-**a.** Draai het bestand. Welke twee regels staan er bovenaan in de uitvoer?
+Open `som.py` uit de digitale leeromgeving. Het bestand bevat de functies `controleer` en `alles_proberen`.
 
-**b.** Onderaan staan vier tijden voor 12, 14, 16 en 18 getallen. Schrijf ze op. Met hoeveel vermenigvuldigt de tijd bij elke twee getallen erbij?
+**a.** Draai het bestand. Wat staat er in de eerste twee regels van de uitvoer?
+
+**b.** Daaronder staan de tijden voor 12, 14, 16 en 18 getallen. Vul de tabel in.
 
 | n | tijd in seconden |
 | --- | --- |
@@ -76,18 +76,26 @@ Het bestand `som.py` bevat `controleer` en `alles_proberen`.
 | 16 | |
 | 18 | |
 
-**c.** Voorspel de tijd voor n = 20 en n = 22. Zet `[12, 14, 16, 18]` in de `for`-regel om in `[20, 22]` en controleer je voorspelling (let op: dit kan even duren).
+**c.** Met hoeveel wordt de tijd ongeveer vermenigvuldigd als er twee getallen bij komen?
 
-**d.** Hoeveel keer loopt `controleer` door de getallen voor één voorstel? Waarom blijft dat bij 24 getallen ongeveer even klein, terwijl de totale tijd zo groeit?
+**d.** Voorspel de tijd voor 20 en voor 22 getallen. Verander daarna `[12, 14, 16, 18]` in `[20, 22]` en draai het opnieuw. Klopte je voorspelling? Dit kan even duren.
 
-## Opdracht 5: factoriseren (verdieping, huiswerk, 10 minuten)
+**e.** Hoe vaak loopt `controleer` langs de getallen voor één voorstel?
+
+**f.** Waarom groeit de totale tijd dan toch zo hard?
+
+## Opdracht 5: factoriseren (extra)
 
 Iemand zegt dat 8633 het product is van twee getallen groter dan 1.
 
-**a.** Voorstel: 89 en 97. Controleer het. Hoeveel rekenstappen kost dat?
+**a.** Het voorstel is 89 en 97. Controleer het. Hoeveel rekenstappen kost dat?
 
-**b.** Vinden zonder voorstel: probeer de getallen 2, 3, 4, ... als deler. Bij welk getal stop je? Hoeveel getallen heb je dan geprobeerd?
+**b.** Zonder voorstel probeer je 2, 3, 4, … als deler. Bij welk getal stop je?
 
-**c.** Bij een getal van 100 cijfers zijn de delers ongeveer 10⁵⁰. Hoeveel deelpogingen heb je in het ergste geval met deze methode? En hoeveel stappen kost het controleren van een voorstel?
+**c.** Hoeveel getallen heb je dan geprobeerd?
 
-**d.** Zit dit probleem in NP? Zit het in P? Schrijf op wat je zeker weet en wat niet.
+**d.** Een getal van 100 cijfers heeft delers rond 10⁵⁰. Hoeveel deelpogingen kost het met deze methode in het ergste geval?
+
+**e.** Hoeveel stappen kost het om een voorstel voor zo'n getal te controleren?
+
+**f.** Zit dit probleem in NP? Zit het in P? Schrijf op wat je zeker weet en wat niet.

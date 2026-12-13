@@ -319,14 +319,14 @@ Minder dan 80% goed: opdracht 1 samen doen, per woord met de vinger op de regels
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3, 4, 5
-- Vwo: opdracht 3, 4, 6
+- Havo: opdracht 3, 4 en 5
+- Vwo: opdracht 3c, 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 2. Klaar? Opdracht 7.
+Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
 
 </div>
 
@@ -334,8 +334,8 @@ Lastig? Begin met 2. Klaar? Opdracht 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra of huiswerk.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra.
 -->
 
 ---

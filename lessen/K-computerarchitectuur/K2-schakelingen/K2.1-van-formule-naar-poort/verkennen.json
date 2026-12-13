@@ -4,11 +4,11 @@
     "dia": 4,
     "slug": "schakelaars-in-serie",
     "titel": "Schakelaars in serie",
-    "intro": "Een lamp brandt alleen als de stroom van de batterij door de draden helemaal rond kan lopen. Een schakelaar die open staat onderbreekt de draad. Hier staan twee schakelaars, **A** en **B**, achter elkaar op dezelfde draad. 1 betekent een dichte schakelaar, 0 een open schakelaar. Klik op een schakelaar om hem om te zetten. Rechts komt van elke stand die je probeert een rij in de tabel.",
+    "intro": "Twee schakelaars, **A** en **B**, staan achter elkaar op dezelfde draad. 1 is een dichte schakelaar, 0 een open schakelaar. Klik op een schakelaar om hem om te zetten; elke stand komt in de tabel.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "In serie",
@@ -17,15 +17,15 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: bij welke standen van A en B brandt de lamp? Test daarna alle vier de standen.",
-        "antwoord": "Alleen bij A = 1 en B = 1. Dan zijn beide schakelaars dicht en kan de stroom rond. In de andere drie standen is er een open schakelaar en dus een onderbreking."
+        "vraag": "Voorspel bij welke standen de lamp brandt. Test daarna alle vier de standen.",
+        "antwoord": "Alleen bij A = 1 en B = 1. Dan zijn beide schakelaars dicht en kan de stroom rond."
       },
       {
-        "vraag": "Welke bewerking uit de logica (AND, OR of NOT) is dit? Kijk naar de kolom met de lamp in de tabel.",
-        "antwoord": "AND: de lamp is alleen 1 als A én B 1 zijn."
+        "vraag": "Welke operator is dit: AND, OR of NOT?",
+        "antwoord": "AND: de lamp is alleen 1 als A en B allebei 1 zijn."
       },
       {
-        "vraag": "Je hebt zes schakelaars in serie. Wanneer brandt de lamp dan?",
+        "vraag": "Zes schakelaars staan in serie. Wanneer brandt de lamp?",
         "antwoord": "Alleen als alle zes dicht zijn. Eén open schakelaar onderbreekt de hele draad."
       }
     ],
@@ -36,11 +36,11 @@
     "dia": 5,
     "slug": "schakelaars-parallel",
     "titel": "Schakelaars parallel",
-    "intro": "Dezelfde batterij en lamp, maar nu staan de twee schakelaars **A** en **B** naast elkaar, elk op een eigen draad. De stroom kan dus twee wegen nemen. 1 betekent een dichte schakelaar, 0 een open schakelaar. Klik op een schakelaar om hem om te zetten en kijk wanneer de lamp brandt. Rechts komt van elke stand die je probeert een rij in de tabel.",
+    "intro": "Nu staan **A** en **B** naast elkaar, elk op een eigen draad. De stroom kan dus twee wegen nemen. Klik op een schakelaar om hem om te zetten en kijk wanneer de lamp brandt.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "Parallel",
@@ -49,16 +49,16 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: bij welke standen brandt de lamp? Test daarna alle vier de standen.",
-        "antwoord": "Bij 01, 10 en 11. Alleen bij 00 is de lamp uit. Eén dichte schakelaar is genoeg, want de stroom kiest die weg."
+        "vraag": "Voorspel bij welke standen de lamp brandt. Test daarna alle vier de standen.",
+        "antwoord": "Bij 01, 10 en 11. Eén dichte schakelaar is genoeg, want de stroom neemt die weg."
       },
       {
-        "vraag": "Welke bewerking uit de logica (AND, OR of NOT) is dit?",
-        "antwoord": "OR: de lamp is 1 als A of B (of allebei) 1 is."
+        "vraag": "Welke operator is dit: AND, OR of NOT?",
+        "antwoord": "OR: de lamp is 1 als A of B 1 is, of allebei."
       },
       {
-        "vraag": "Wat is het grote verschil met de schakelaars in serie, in de rij 01?",
-        "antwoord": "In serie is de lamp bij 01 uit, want de open schakelaar A onderbreekt de weg. Parallel brandt hij, want de stroom gaat via B."
+        "vraag": "Wat doet de lamp bij 01 in serie, en wat parallel?",
+        "antwoord": "In serie is hij uit: de open schakelaar A onderbreekt de weg. Parallel brandt hij, want de stroom gaat via B."
       }
     ],
     "kern": "Schakelaars parallel werken als OR: één dichte schakelaar is genoeg om de lamp te laten branden."
@@ -68,119 +68,119 @@
     "dia": 10,
     "slug": "schakeling-doorrekenen",
     "titel": "Een schakeling doorrekenen",
-    "intro": "Een chip bestaat uit poorten die door draden met elkaar zijn verbonden. Elke poort rekent met 1 en 0 en geeft zijn uitkomst door aan de volgende. Hier zie je drie schakelaars (A, B en C), drie poorten en een lamp. Klik op **Volgende** en kijk welke draad geel wordt. Onder het plaatje staat steeds wat er gebeurde.",
+    "intro": "Drie schakelaars (A, B en C), drie poorten en een lamp. Klik op **Volgende** en kijk welke draad geel wordt. Onder de schakeling staat wat er gebeurt.",
     "begrippen": [
       {
         "term": "1 en 0",
-        "uitleg": "Een computer rekent alleen met twee waarden. 1 betekent aan of waar, 0 betekent uit of onwaar. Zo'n 1 of 0 heet een bit."
+        "uitleg": "Een computer rekent met twee waarden: 1 (aan, waar) en 0 (uit, onwaar). Zo'n 1 of 0 heet een bit."
       },
       {
         "term": "Poort",
-        "uitleg": "Een klein onderdeel op een chip met één of twee ingangen en één uitgang. Een AND-poort doet AND, een OR-poort doet OR en een NOT-poort doet NOT. Elke poort heeft zijn eigen vorm."
+        "uitleg": "Een klein onderdeel op een chip met een of twee ingangen en één uitgang. Een AND-poort doet AND, een OR-poort OR en een NOT-poort NOT."
       },
       {
         "term": "AND, OR en NOT",
-        "uitleg": "AND betekent 'en': de uitkomst is 1 alleen als beide ingangen 1 zijn. OR betekent 'of': 1 als minstens één ingang 1 is. NOT draait een bit om."
+        "uitleg": "AND: 1 alleen als beide ingangen 1 zijn. OR: 1 als minstens één ingang 1 is. NOT draait een bit om."
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een gele, dikke draad voert een 1. Een donkergroene, dunne draad voert een 0. Een lichtgroene draad is nog niet uitgerekend."
+        "uitleg": "Een dikke gele draad voert een 1, een dunne blauwe draad een 0. Een lichtpaarse draad is nog niet uitgerekend."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel voor de laatste stap: waarom moet de AND wachten tot de OR en de NOT klaar zijn?",
-        "antwoord": "Een poort kun je pas uitrekenen als al zijn ingangen bekend zijn. De AND heeft de uitkomsten van de OR en de NOT nodig. Je rekent dus van links naar rechts."
+        "vraag": "Waarom moet de AND wachten tot de OR en de NOT klaar zijn?",
+        "antwoord": "Een poort reken je pas uit als al zijn ingangen bekend zijn. De AND heeft de uitkomsten van de OR en de NOT nodig."
       },
       {
-        "vraag": "De schakelaars staan op A = 0, B = 1 en C = 1. Wat zou de lamp doen als C = 0?",
-        "antwoord": "Dan geeft NOT een 1 en geeft de OR ook een 1 (B is 1). De AND krijgt 1 en 1, dus de lamp gaat aan."
+        "vraag": "A = 0, B = 1 en C = 1. Wat doet de lamp als je C op 0 zet?",
+        "antwoord": "De NOT geeft dan 1 en de OR ook (B is 1). De AND krijgt 1 en 1, dus de lamp gaat aan."
       },
       {
-        "vraag": "Welke schakelaars moet je omzetten om de lamp aan te krijgen als alleen C = 1 en A = 0, B = 0 staat?",
-        "antwoord": "Het kan niet met alleen C. NOT C is dan 0, en de AND geeft altijd 0 als één ingang 0 is. De lamp brandt dus alleen als C = 0 is (en A of B 1)."
+        "vraag": "Kan de lamp branden als C = 1?",
+        "antwoord": "Nee. NOT C is dan 0, en een AND met een 0 als ingang geeft altijd 0."
       }
     ],
-    "kern": "Een schakeling reken je van links naar rechts door. Een poort kan pas rekenen als al zijn ingangen bekend zijn."
+    "kern": "Je rekent een schakeling van links naar rechts door. Een poort rekent pas als al zijn ingangen bekend zijn."
   },
   {
     "component": "Schakeling",
     "dia": 12,
     "slug": "formule-omzetten-in-schakeling",
     "titel": "Formule omzetten in een schakeling",
-    "intro": "Elke formule met AND, OR en NOT kun je tekenen als een schakeling: elke bewerking wordt één poort en elke letter één schakelaar. Hier zet je `(A AND B) OR NOT C` om. Klik op **Volgende**: bij elke klik komt er een stuk van de schakeling bij. Onder het plaatje staat waarom.",
+    "intro": "Je zet `(A AND B) OR NOT C` om in een schakeling: elke operator wordt één poort, elke letter een schakelaar. Klik op **Volgende**; bij elke klik komt er een stuk bij.",
     "begrippen": [
       {
         "term": "Poort",
-        "uitleg": "Een klein onderdeel op een chip met één of twee ingangen en één uitgang. Een AND-poort doet AND, een OR-poort doet OR en een NOT-poort doet NOT. Elke poort heeft zijn eigen vorm."
+        "uitleg": "Een klein onderdeel op een chip met een of twee ingangen en één uitgang. Een AND-poort doet AND, een OR-poort OR en een NOT-poort NOT."
       },
       {
         "term": "AND, OR en NOT",
-        "uitleg": "AND betekent 'en': de uitkomst is 1 alleen als beide ingangen 1 zijn. OR betekent 'of': 1 als minstens één ingang 1 is. NOT draait een bit om."
+        "uitleg": "AND: 1 alleen als beide ingangen 1 zijn. OR: 1 als minstens één ingang 1 is. NOT draait een bit om."
       },
       {
         "term": "Formule",
-        "uitleg": "Een som met bits, zoals `(A AND B) OR NOT C`. Elke letter is een bit dat 0 of 1 kan zijn. Wat tussen haakjes staat reken je eerst uit."
+        "uitleg": "Een som met bits, zoals `(A AND B) OR NOT C`. Wat tussen haakjes staat, reken je eerst uit."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: hoeveel poorten krijgt deze schakeling? Klik daarna door.",
-        "antwoord": "Drie: één AND, één NOT en één OR. In de formule staan drie bewerkingen, en elke bewerking wordt één poort."
+        "vraag": "Voorspel: hoeveel poorten krijgt deze schakeling? Klik daarna door.",
+        "antwoord": "Drie: een AND, een NOT en een OR. Elke operator wordt één poort."
       },
       {
         "vraag": "Waarom komt de OR-poort als laatste, vlak voor de lamp?",
-        "antwoord": "De OR is de laatste bewerking in de formule: hij gebruikt de uitkomst van het haakje en van `NOT C`. Je bouwt van binnen naar buiten, net zoals je een formule uitrekent."
+        "antwoord": "De OR gebruikt de uitkomst van het haakje en van `NOT C`. Je bouwt van binnen naar buiten, zoals je een formule uitrekent."
       },
       {
         "vraag": "Hoeveel poorten heeft `NOT (A AND B)`?",
-        "antwoord": "Twee: eerst een AND-poort en daarachter een NOT-poort."
+        "antwoord": "Twee: een AND-poort met een NOT-poort erachter."
       }
     ],
-    "kern": "Eén bewerking is één poort. Je bouwt van binnen naar buiten: de laatste bewerking van de formule staat vlak voor de lamp."
+    "kern": "Eén operator is één poort. De laatste operator van de formule staat vlak voor de lamp."
   },
   {
     "component": "Schakeling",
     "dia": 14,
     "slug": "schakeling-uitproberen",
     "titel": "Een schakeling uitproberen",
-    "intro": "Hier staat de schakeling van de formule `A AND (B OR NOT C)`: een NOT-poort, een OR-poort en een AND-poort achter elkaar, met drie schakelaars en een lamp. Klik op een schakelaar (A, B of C) om hem tussen 0 en 1 om te zetten. De draden worden geel bij een 1 en donkergroen bij een 0. Kijk hoe de lamp reageert.",
+    "intro": "De schakeling van `A AND (B OR NOT C)`. Klik op een schakelaar om hem om te zetten, en kijk hoe de draden en de lamp veranderen.",
     "begrippen": [
       {
         "term": "Poort",
-        "uitleg": "Een klein onderdeel op een chip met één of twee ingangen en één uitgang. Een AND-poort doet AND, een OR-poort doet OR en een NOT-poort doet NOT. Elke poort heeft zijn eigen vorm."
+        "uitleg": "Een klein onderdeel op een chip met een of twee ingangen en één uitgang. Een AND-poort doet AND, een OR-poort OR en een NOT-poort NOT."
       },
       {
         "term": "AND, OR en NOT",
-        "uitleg": "AND betekent 'en': de uitkomst is 1 alleen als beide ingangen 1 zijn. OR betekent 'of': 1 als minstens één ingang 1 is. NOT draait een bit om."
+        "uitleg": "AND: 1 alleen als beide ingangen 1 zijn. OR: 1 als minstens één ingang 1 is. NOT draait een bit om."
       },
       {
         "term": "Draadkleur",
-        "uitleg": "Een gele, dikke draad voert een 1. Een donkergroene, dunne draad voert een 0. Een lichtgroene draad is nog niet uitgerekend."
+        "uitleg": "Een dikke gele draad voert een 1, een dunne blauwe draad een 0. Een lichtpaarse draad is nog niet uitgerekend."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: brandt de lamp bij A = 1, B = 0, C = 1? Zet de schakelaars daarna zo.",
-        "antwoord": "Nee. NOT C is 0, B is 0, dus de OR geeft 0. De AND krijgt 1 en 0 en geeft 0."
+        "vraag": "Voorspel: brandt de lamp bij A = 1, B = 0, C = 1? Zet de schakelaars daarna zo.",
+        "antwoord": "Nee. NOT C is 0 en B is 0, dus de OR geeft 0. De AND krijgt 1 en 0 en geeft 0."
       },
       {
         "vraag": "En bij A = 1, B = 0, C = 0?",
-        "antwoord": "Ja. NOT C is 1, dus de OR geeft 1. De AND krijgt 1 en 1 en geeft 1."
+        "antwoord": "Ja. NOT C is 1, dus de OR geeft 1. De AND krijgt 1 en 1."
       },
       {
-        "vraag": "Zoek een stand waarin de lamp brandt, ook al is B = 0. Welke andere schakelaars staan dan aan of uit?",
-        "antwoord": "A = 1 en C = 0: dan geeft NOT C een 1 en dat is genoeg voor de OR. Zonder A = 1 brandt de lamp nooit, want de AND eist dat A 1 is."
+        "vraag": "Kan de lamp branden als A = 0?",
+        "antwoord": "Nee. De AND geeft alleen 1 als A ook 1 is."
       }
     ],
-    "kern": "Je kunt de uitkomst van een schakeling voor elke stand van de schakelaars volgen door de draden af te lopen, van links naar rechts."
+    "kern": "Volg de draden van links naar rechts, dan zie je bij elke stand wat de lamp doet."
   },
   {
     "component": "Poortenboek",
     "slug": "poorten-en-waarheidstabellen",
     "titel": "Poorten en hun tabellen",
     "stappen": 4,
-    "intro": "Een computerchip rekent met poorten: kleine schakelingen die uit een of twee bits een nieuwe bit maken. Elke poort heeft een eigen tekening, zodat je in een schema meteen ziet wat hij doet. Onder de tekening staat zijn waarheidstabel: voor elke stand van de ingangen de uitkomst. Klik op **Volgende** om de vier poorten een voor een te zien.",
+    "intro": "Elke poort heeft een eigen tekening, met daaronder zijn waarheidstabel. Klik op **Volgende** om de vier poorten een voor een te zien.",
     "begrippen": [
       {
         "term": "Bit",
@@ -188,27 +188,23 @@
       },
       {
         "term": "Ingang en uitgang",
-        "uitleg": "De draden links van een poort zijn de ingangen: daar komen bits binnen. De draad rechts is de uitgang: daar komt het resultaat uit."
+        "uitleg": "Links van een poort zitten de ingangen: daar komen bits binnen. Rechts zit de uitgang: daar komt de uitkomst uit."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "In welke rijen geeft AND een 1, en in welke rijen OR?",
-        "antwoord": "AND alleen bij 1 en 1: één rij. OR in drie rijen: 0 en 1, 1 en 0, en 1 en 1."
+        "vraag": "In hoeveel rijen geeft AND een 1? En OR?",
+        "antwoord": "AND in één rij (1 en 1). OR in drie rijen: 01, 10 en 11."
       },
       {
         "vraag": "Wat is het verschil tussen de kolom van AND en die van NAND?",
-        "antwoord": "Elke uitkomst is omgedraaid. AND geeft 0, 0, 0, 1 en NAND geeft 1, 1, 1, 0. De poort NAND is een AND met een NOT erachter."
+        "antwoord": "Elke uitkomst is omgedraaid: AND geeft 0, 0, 0, 1 en NAND 1, 1, 1, 0. NAND is een AND met een NOT erachter."
       },
       {
-        "vraag": "Hoe herken je de NOT-poort aan zijn tekening en zijn tabel?",
-        "antwoord": "Hij heeft maar één ingang en een rondje aan de uitgang. De tabel heeft maar twee rijen: 0 wordt 1 en 1 wordt 0."
-      },
-      {
-        "vraag": "Je stopt twee keer een NOT achter elkaar. Wat komt er uit als er een 1 in gaat?",
-        "antwoord": "Weer een 1: de eerste NOT maakt er 0 van, de tweede maakt er weer 1 van."
+        "vraag": "Hoe herken je de NOT-poort?",
+        "antwoord": "Hij heeft één ingang en een rondje aan de uitgang. De tabel heeft twee rijen: 0 wordt 1 en 1 wordt 0."
       }
     ],
-    "kern": "Elke poort heeft een eigen tekening en een eigen waarheidstabel. AND geeft 1 als beide ingangen 1 zijn, OR als minstens één, NOT draait om, en een rondje aan de uitgang betekent omdraaien."
+    "kern": "Elke poort heeft een eigen tekening en tabel. Een rondje aan de uitgang betekent: draai om."
   }
 ]

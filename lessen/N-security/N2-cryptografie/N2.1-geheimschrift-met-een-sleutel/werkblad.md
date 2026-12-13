@@ -2,19 +2,19 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle berichten, namen en wachtwoorden in dit werkblad zijn verzonnen. Gebruik in je eigen briefjes nooit een echt wachtwoord.
+Gebruik in je eigen briefjes nooit een echt wachtwoord.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Alfabetstrook**
+>
+> Een letter schuift zoveel plekken als het getal van de sleutelletter. A is 0, B is 1, enzovoort. Na Z begin je weer bij A.
+>
+> | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
 
-**Alfabetstrook.** Een letter schuift zoveel plekken als het getal van de sleutelletter. A is 0, B is 1, enzovoort. Na Z begin je weer bij A.
+## Opdracht 1: Kraak het briefje
 
-| A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
-
-## Opdracht 1: het briefje kraken (in de les, met je buur)
-
-Dit briefje is gemaakt met een gehusseld alfabet. Je kent de sleutel niet.
+Werk samen met je buur. Dit briefje is gemaakt met een gehusseld alfabet. Je kent de sleutel niet.
 
 ```
 IW ETNA QHMFWA HQ ZXRB AWFWA YTN KW BTWOUWAUOXRRTAF KXA FXXA IW UXQWA
@@ -31,21 +31,23 @@ AXXM ZWO QPUWPQ AWWQ NW VXUNW QWW WA DWMOWR ZWO ATWO XXA KW XAKWMWA
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | | | | | | | |
 
-**b.** Welke letter komt het vaakst voor? Welke letter denk je dat het echt is, en waarom?
+**b.** Welke letter komt het vaakst voor?
 
-**c.** Schrijf de eerste twee woorden van het briefje op.
+**c.** Welke letter is dat echt, denk je? Leg uit waarom.
 
-**d.** Hoeveel sleutels heb je geprobeerd om het briefje te kraken?
+**d.** Schrijf de eerste twee woorden van het briefje op.
 
-## Opdracht 2: sleutelwoord (met begeleiding, dan zelf)
+**e.** Hoeveel sleutels heb je geprobeerd om het briefje te kraken?
+
+## Opdracht 2: Versleutel met een sleutelwoord
 
 Sleutelwoord **BED**: de eerste letter schuift 1 plek, de tweede 4, de derde 3, de vierde weer 1, enzovoort. Schrijf per opdracht de drie rijen onder elkaar: tekst, sleutelwoord, uitkomst.
 
-**a.** (ik doe) Ontsleutel `OIHN`. Ontsleutelen is terug schuiven.
+**a.** Ontsleutel `OIHN`. Ontsleutelen is terug schuiven.
 
-**b.** (wij doen) Ontsleutel `TEP`.
+**b.** Ontsleutel `TEP`.
 
-**c.** (jij doet) Versleutel `WAT`.
+**c.** Versleutel `WAT`.
 
 **d.** Ontsleutel dit briefje. Het is in groepjes van vijf letters gezet.
 
@@ -53,9 +55,9 @@ Sleutelwoord **BED**: de eerste letter schuift 1 plek, de tweede 4, de derde 3, 
 WIUUI OIIWO MHUED OMHNE QE
 ```
 
-**e.** (extra) Verzin een woord van vier tot zes letters (geen echt wachtwoord). Versleutel het met BED en ruil met je buur. Je buur ontsleutelt.
+**e.** Klaar? Bedenk een woord van vier tot zes letters (geen echt wachtwoord). Versleutel het met BED en geef het aan je buur om te ontsleutelen.
 
-## Opdracht 3: een plaatje versleutelen (havo en vwo)
+## Opdracht 3: Vergelijk twee versleutelde plaatjes
 
 Een plaatje van 8 bij 8 blokjes. Elk blokje is een cijfer van 0 tot en met 3 (een kleur). Twee versleutelde plaatjes komen van hetzelfde plaatje. Bij het ene is elk cijfer vervangen door steeds hetzelfde andere cijfer. Bij het andere is elk cijfer verschoven met een getal dat per plek verschilt.
 
@@ -92,13 +94,15 @@ Een plaatje van 8 bij 8 blokjes. Elk blokje is een cijfer van 0 tot en met 3 (ee
 | Plaatje X | | | | |
 | Plaatje Y | | | | |
 
-**b.** Welk plaatje is gemaakt met een vaste vervanging, en welk met een verschuiving die per plek verschilt? Leg uit hoe je dat aan de tellingen ziet.
+**b.** Welk plaatje is gemaakt met een vaste vervanging? Leg uit hoe je dat aan de tellingen ziet.
 
-**c.** Kleur in plaatje X alle blokjes met cijfer 2 in. Wat zie je? Doe hetzelfde in plaatje Y. Wat zie je daar?
+**c.** Kleur in plaatje X alle blokjes met cijfer 2 in. Wat zie je?
 
-**d.** Wat verraadt plaatje X, ook al ken je de sleutel niet?
+**d.** Kleur in plaatje Y alle blokjes met cijfer 2 in. Wat zie je?
 
-## Opdracht 4: kiezen en onderbouwen (havo in de les, vwo huiswerk)
+**e.** Wat verraadt plaatje X, ook al ken je de sleutel niet?
+
+## Opdracht 4: Kies een versleuteling
 
 Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 
@@ -111,11 +115,15 @@ Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 
 **b.** Leg bij voorstel 2 uit waarom het niet veilig is, ook al zijn er heel veel sleutels. Gebruik het woord patroon.
 
-**c.** Waarom is voorstel 4 beter dan zelf iets bedenken, terwijl voorstel 3 ook een sleutel heeft?
+**c.** Voorstel 3 en 4 hebben allebei een sleutel. Leg uit waarom voorstel 4 toch beter is.
 
-**d.** Versleuteling dekt één risico uit je risicoanalyse (N1.5). Welk risico, en welke eigenschap (vertrouwelijkheid, integriteit of beschikbaarheid) beschermt het? Wat moet de club nog regelen?
+**d.** Welk risico uit je risicoanalyse (N1.5) dekt versleuteling?
 
-## Opdracht 5: sleutels hergebruiken en kort houden (vwo; 5a is huiswerk)
+**e.** Welke eigenschap beschermt versleuteling: vertrouwelijkheid, integriteit of beschikbaarheid?
+
+**f.** Wat moet de club daarnaast nog regelen?
+
+## Opdracht 5: Ontdek waarom je een sleutel niet hergebruikt (vwo)
 
 Reken met de nummers van de alfabetstrook. Na 25 begin je weer bij 0 (modulo 26).
 
@@ -130,11 +138,13 @@ Reken met de nummers van de alfabetstrook. Na 25 begin je weer bij 0 (modulo 26)
 2. Beide berichten zijn met dezelfde schuif gemaakt. Leg uit waarom de schuif uit je vijf getallen wegvalt: de uitkomst is ook (eerste bericht min tweede bericht).
 3. Het eerste bericht is `KOMNU`. Wat is het tweede bericht? Hij heeft de sleutel nooit gezien.
 
-**c.** Sleutelwoord `BED` heeft drie letters. Versleutel `EENEENEEN`. Wat valt je op, en hoe kun je daar een kraakmethode van maken? (Hint: kijk naar elke derde letter.)
+**c.** Sleutelwoord `BED` heeft drie letters. Versleutel `EENEENEEN`. Wat valt je op?
 
-## Opdracht 6: Python (huiswerk, computer, havo en vwo, ongeveer 15 minuten)
+**d.** Leg uit hoe een kraker hier een kraakmethode van maakt. Tip: kijk naar elke derde letter.
 
-`ALFABET.find("D")` geeft de plek van de letter D in ALFABET, hier 3 (de eerste plek is 0). Dat is het getal van de alfabetstrook.
+## Opdracht 6: Programmeer het geheimschrift
+
+Je hebt een computer nodig; reken op ongeveer 15 minuten. `ALFABET.find("D")` geeft de plek van de letter D in ALFABET, hier 3 (de eerste plek is 0). Dat is het getal van de alfabetstrook.
 
 ```python
 ALFABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
@@ -159,16 +169,14 @@ def versleutel(tekst, sleutelwoord):
     return uit
 ```
 
-**a.** (traceren) Voorspel wat `print(versleutel("GEEN", "BED"))` geeft. Typ de code over en controleer.
+**a.** Voorspel wat `print(versleutel("GEEN", "BED"))` geeft. Typ de code over en controleer.
 
-**b.** (schrijven) Roep `tel_letters` aan met het briefje van opdracht 1 (zonder de regelovergang, als één tekst). Print daarna alleen de letters die voorkomen, in alfabetische volgorde, met `for letter in ALFABET:` en `if letter in telling:`. Welke letter komt het vaakst voor?
+**b.** Roep `tel_letters` aan met het briefje van opdracht 1, als één tekst zonder regelovergang. Print alleen de letters die voorkomen, op alfabetische volgorde. Gebruik `for letter in ALFABET:` en `if letter in telling:`.
 
-**c.** (schrijven) Schrijf een functie `ontsleutel(tekst, sleutelwoord)`. Test hem met `ontsleutel("HIHO", "BED")`.
+**c.** Welke letter komt volgens je programma het vaakst voor?
 
-**d.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Klopt het met opdracht 5c?
+**d.** Schrijf een functie `ontsleutel(tekst, sleutelwoord)`. Test hem met `ontsleutel("HIHO", "BED")`.
+
+**e.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Klopt het met opdracht 5c?
 
 Schrijf nooit een echt wachtwoord in je programma.
-
-## Wat snap je nog niet?
-
-Schrijf één vraag op voor het begin van de volgende les.

@@ -392,16 +392,16 @@ Heeft minder dan 80% zin 3 goed, dan bespreken we "alleen als" samen: r kan alle
 
 - Basis: opdracht 2, 3. Verdieping: 3, 4
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Basis: opdracht 4. Verdieping: 5
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (basis opdracht 4, verdieping begint aan opdracht 5).
-Basis: opdracht 2 (5 minuten) en 3a tot en met 3c (6 minuten). Verdieping: opdracht 3a tot en met 3c (6 minuten) en opdracht 4 (5 minuten).
-Opdracht 3d (Python) en opdracht 5 (verdieping) zijn huiswerk. Wie bij de wisbordjes onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (basis opdracht 4, verdieping begint aan opdracht 5).
+Basis: opdracht 2 (5 minuten) en 3a tot en met 3d (6 minuten). Verdieping: opdracht 3a tot en met 3d (6 minuten) en opdracht 4 (5 minuten).
+Opdracht 3e tot en met 3g (Python) en opdracht 5 (verdieping) zijn huiswerk. Wie bij de wisbordjes onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
 ---

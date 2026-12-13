@@ -21,25 +21,25 @@
         "uitleg": "Je stopt gegevens en de regels erbij samen in objecten. Elk object weet zelf wat het moet doen."
       }
     ],
-    "intro": "Eén probleem kun je op meer dan één manier programmeren. Hier rekent een winkel de totaalprijs van een mand uit. Sam, Noor en Daan doen dat elk met een ander paradigma. Je ziet de mand bovenaan en daaronder hun drie programma's. Klik op **Volgende** en kijk bij elk programma wat er verandert en waar de regel voor de korting zit.",
+    "intro": "Een winkel rekent de totaalprijs van een mand uit. Sam, Noor en Daan doen dat elk met een ander paradigma. Klik op **Volgende** en kijk bij elk programma wat er verandert en waar de regel voor de korting staat.",
     "onderschriften": [
-      "De mand heeft vier producten met de prijzen 3, 7, 1 en 9. Producten van 5 euro of meer krijgen 1 euro korting. Drie programmeurs rekenen de totaalprijs elk op hun eigen manier uit.",
+      "De mand heeft vier producten met de prijzen 3, 7, 1 en 9. Producten van 5 euro of meer krijgen 1 euro korting. Sam, Noor en Daan rekenen de totaalprijs elk op hun eigen manier uit.",
       "Sam werkt imperatief: één vakje som dat steeds een nieuwe waarde krijgt. Het wordt 3, 9, 10 en tot slot 18. De oude waarden zijn weg.",
-      "Noor werkt functioneel: elke stap maakt een nieuwe lijst. De prijzen worden de prijzen na korting (3, 6, 1, 8), en daarvan neemt ze de som: 18. Er verandert niets, er komen alleen nieuwe lijsten.",
+      "Noor werkt functioneel: elke stap maakt een nieuwe lijst. De prijzen worden de prijzen na korting (3, 6, 1, 8), en daarvan neemt ze de som: 18. Er verandert niets.",
       "Daan werkt objectgeoriënteerd: elk product kent zijn eigen regel, te_betalen. Prijs 7 wordt 6 en prijs 9 wordt 8. De regel voor de korting zit bij het product.",
       "Alle drie komen op 18. Bij Sam verandert het vakje som, bij Noor verandert niets en bij Daan zit de regel bij het product."
     ],
     "opdrachten": [
       {
-        "vraag": "Hoeveel is de totaalprijs na korting? Welke prijzen krijgen korting?",
+        "vraag": "Hoeveel is de totaalprijs na korting?",
         "antwoord": "18. De prijzen 7 en 9 worden 6 en 8, de prijzen 3 en 1 blijven gelijk: 3 + 6 + 1 + 8 = 18."
       },
       {
-        "vraag": "Sam: hoe vaak krijgt het vakje som een nieuwe waarde, en wat gebeurt er met de oude waarden?",
-        "antwoord": "Vier keer: 3, 9, 10 en 18 (na de beginwaarde 0). De oude waarden zijn weg: er staat steeds maar één waarde in het vakje."
+        "vraag": "Sam: hoe vaak krijgt het vakje som een nieuwe waarde?",
+        "antwoord": "Vier keer: 3, 9, 10 en 18 (na de beginwaarde 0). De oude waarden zijn weg."
       },
       {
-        "vraag": "Noor: verandert er iets? Wat maakt elke stap?",
+        "vraag": "Noor: verandert er iets?",
         "antwoord": "Nee, niets verandert. Elke stap maakt een nieuwe lijst: de prijzen met korting, en daarna de som."
       },
       {
@@ -47,11 +47,11 @@
         "antwoord": "Bij het product. Elk product weet zelf wat het moet betalen (`te_betalen`). De lus telt alleen op."
       },
       {
-        "vraag": "De grens voor korting gaat van 5 naar 10 euro. Bij welk programma pas je dat aan, en op welke plek?",
+        "vraag": "De grens voor korting gaat van 5 naar 10 euro. Waar pas je dat in elk programma aan?",
         "antwoord": "Bij alle drie, maar op een andere plek: in de lus bij Sam, in de functie `met_korting` bij Noor en in de methode `te_betalen` bij Daan."
       }
     ],
-    "kern": "Je herkent een paradigma aan wat er verandert en waar de regels zitten: in vakjes die veranderen (imperatief), in nieuwe lijsten (functioneel) of in objecten (objectgeoriënteerd)."
+    "kern": "Je herkent een paradigma aan wat er verandert en waar de regels staan. Bij imperatief in vakjes die veranderen, bij functioneel in functies die nieuwe lijsten maken, bij objectgeoriënteerd in objecten."
   },
   {
     "component": "Vangnet",
@@ -60,7 +60,7 @@
     "begrippen": [
       {
         "term": "Test",
-        "uitleg": "Een controle die de functie met een vaste invoer aanroept en kijkt of de uitkomst klopt. Een vinkje is goed, een kruisje is fout."
+        "uitleg": "Een controle die de functie met een vaste invoer aanroept en kijkt of de uitkomst klopt. Een groen vinkje is goed, een rood kruisje is fout."
       },
       {
         "term": "Filter",
@@ -71,16 +71,16 @@
         "uitleg": "Code die steeds opnieuw wordt uitgevoerd voor elk element van een lijst."
       }
     ],
-    "intro": "Je kunt een programma omschrijven zonder dat het gedrag verandert, bijvoorbeeld van een lus naar `filter`. Tests laten dan zien of je iets stuk maakt. De functie telt hoeveel cijfers voldoende zijn (5,5 of hoger). Links staat de code, met het nieuwe stuk in het geel. Rechts staan de tests, met een vinkje of een kruisje. Klik op **Volgende** na elke verandering en kijk wat de tests zeggen.",
+    "intro": "De functie telt hoeveel cijfers voldoende zijn (5,5 of hoger). Links staat de code, met het nieuwe stuk in het geel; rechts staan de tests. Klik op **Volgende** na elke verandering en kijk wat de tests zeggen.",
     "onderschriften": [
       "De functie telt met een lus hoeveel cijfers 5,5 of hoger zijn. Rechts staan drie tests, alle drie goed.",
-      "Je haalt de voorwaarde uit de lus in een eigen functie is_voldoende. De nieuwe regels zijn geel. Alle drie de tests blijven goed: het gedrag is hetzelfde gebleven, alleen de vorm is anders.",
+      "Je haalt de voorwaarde uit de lus in een eigen functie is_voldoende. De nieuwe regels zijn geel. Alle drie de tests blijven goed: alleen de vorm is anders.",
       "Nu vervang je de lus door filter, maar er staat > in plaats van >=. De test met [4, 5.5, 8] faalt: de functie geeft 1 in plaats van 2, want 5,5 is niet groter dan 5,5.",
       "Je zet >= terug. Alle drie de tests zijn weer goed: de functie gebruikt nu filter en doet nog steeds hetzelfde."
     ],
     "opdrachten": [
       {
-        "vraag": "In de tweede stap haalt de code de voorwaarde uit de functie. Veranderen de tests?",
+        "vraag": "In de tweede stap krijgt de voorwaarde een eigen functie. Veranderen de tests?",
         "antwoord": "Nee, alle drie blijven goed. Het gedrag is hetzelfde gebleven, alleen de vorm is veranderd."
       },
       {

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /**
- * Een functie die zichzelf aanroept zonder makkelijk geval: elke aanroep legt een nieuw kader
+ * Een functie die zichzelf aanroept zonder basisgeval: elke aanroep legt een nieuw kader
  * op de stapel, er komt nooit een antwoord, en na ongeveer 1000 kaders stopt Python met een
- * RecursionError. Met `basisgeval="ja"` staat er een makkelijk geval in (`if n == 0: return`) en
+ * RecursionError. Met `basisgeval="ja"` staat er een basisgeval in (`if n == 0: return`) en
  * loopt de stapel na vier aanroepen weer leeg. Acht stappen. Het beeld hangt alleen af van het
  * kliknummer.
  *
@@ -49,7 +49,7 @@ const TEKST = computed(() => {
   const s = stap.value
   if (metBasis.value) {
     return [
-      'Dit is een recursieve functie mét een makkelijk geval: bij `n == 0` doet hij niets meer. We roepen `aftellen(3)` aan.',
+      'Dit is een recursieve functie mét een basisgeval: bij `n == 0` doet hij niets meer. We roepen `aftellen(3)` aan.',
       '`aftellen(3)` krijgt een kader met `n = 3`, laat 3 zien en roept `aftellen(2)` aan. Het kader van 3 wacht.',
       'Een nieuw kader bovenop, `n = 2`. Het laat 2 zien en roept `aftellen(1)` aan.',
       'Nog een kader: `n = 1`. Het laat 1 zien en roept `aftellen(0)` aan.',
@@ -57,10 +57,10 @@ const TEKST = computed(() => {
       '`return`: het kader van `n = 0` verdwijnt. De functie eronder (`n = 1`) was klaar na zijn aanroep.',
       'Ook het kader `n = 1` is klaar en verdwijnt. Het laat niets meer zien.',
       'Het kader `n = 2` verdwijnt. Nog één kader over.',
-    ][s] ?? 'Het laatste kader (`n = 3`) verdwijnt: de stapel is leeg en het programma is klaar. Dankzij het makkelijke geval stopte de keten na vier aanroepen.'
+    ][s] ?? 'Het laatste kader (`n = 3`) verdwijnt: de stapel is leeg en het programma is klaar. Dankzij het basisgeval stopte de keten na vier aanroepen.'
   }
   return [
-    'Een recursieve functie **zonder** makkelijk geval: `aftellen` roept zichzelf aan en nergens staat dat hij moet stoppen. We roepen `aftellen(3)` aan.',
+    'Een recursieve functie **zonder** basisgeval: `aftellen` roept zichzelf aan en nergens staat dat hij moet stoppen. We roepen `aftellen(3)` aan.',
     '`aftellen(3)` krijgt een kader met `n = 3`, laat 3 zien en roept `aftellen(2)` aan. Dat kader wacht op een antwoord.',
     'Een nieuw kader bovenop, `n = 2`. Het laat 2 zien en roept `aftellen(1)` aan. Het kader van 3 wacht nog steeds.',
     'Kader `n = 1`: het laat 1 zien en roept `aftellen(0)` aan. Er is niets dat de keten stopt, dus ook 0 gaat gewoon door.',
@@ -106,28 +106,28 @@ const delen = computed(() => TEKST.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 <style scoped>
 .or { width: 100%; max-width: 880px; }
 .or-boven { display: grid; grid-template-columns: 1fr 1.1fr; gap: 20px; align-items: start; }
-.or-code { background: rgb(27 31 28 / 0.04); border-radius: 14px; padding: 10px 12px; }
+.or-code { background: rgb(31 29 82 / 0.04); border-radius: 14px; padding: 10px 12px; }
 .or-regel { padding: 2px 8px; border-radius: 8px; border: 2px solid transparent; }
 .or-regel code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 17px; white-space: pre; background: none; padding: 0; }
 .or-regel.is-nu { background: #f9e08b; border-color: #c99700; }
-.or-kop { font-size: 14px; font-weight: 700; color: #625f55; margin-bottom: 4px; }
-.or-toren { display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; min-height: 270px; position: relative; border-bottom: 4px solid #1b1f1c; }
-.or-kader { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 8px; border: 2px solid #1e3a2b; background: #b8cfb0; font-size: 15px; }
+.or-kop { font-size: 14px; font-weight: 700; color: #5f5d84; margin-bottom: 4px; }
+.or-toren { display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; min-height: 270px; position: relative; border-bottom: 4px solid #1f1d52; }
+.or-kader { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 8px; border: 2px solid #1f1d52; background: #d6d3e8; font-size: 15px; }
 .or-kader b { font-family: ui-monospace, Menlo, Consolas, monospace; }
 .or-kader span { font-size: 13px; text-align: right; }
 .or-kader.is-top { background: #f2b705; }
 .or-kader.is-basis { background: #f6c9c4; border-color: #d62828; }
 .or-stip { text-align: center; font-size: 22px; line-height: 1; }
 .or-stip span { font-size: 14px; font-weight: 700; }
-.or-fout { padding: 8px 10px; border-radius: 8px; background: #1b1f1c; color: #ff9d94; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; margin-bottom: 6px; }
-.or-leeg { text-align: center; padding: 10px; color: #625f55; }
-.or-uit { margin-top: 8px; min-height: 36px; background: #1b1f1c; color: #f5efe0; border-radius: 8px; padding: 6px 10px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; display: flex; gap: 14px; flex-wrap: wrap; }
-.or-leegtekst { color: #b8cfb0; }
+.or-fout { padding: 8px 10px; border-radius: 8px; background: #1f1d52; color: #ff9d94; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; margin-bottom: 6px; }
+.or-leeg { text-align: center; padding: 10px; color: #5f5d84; }
+.or-uit { margin-top: 8px; min-height: 36px; background: #1f1d52; color: #fbf7ec; border-radius: 8px; padding: 6px 10px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 15px; display: flex; gap: 14px; flex-wrap: wrap; }
+.or-leegtekst { color: #d6d3e8; }
 .or-kader-enter-active, .or-kader-leave-active { transition: opacity 300ms ease, transform 300ms ease; }
 .or-kader-enter-from { opacity: 0; transform: translateY(-16px); }
 .or-kader-leave-to { opacity: 0; transform: translateY(-16px); }
 p.or-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
-p.or-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
+p.or-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(31 29 82 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (prefers-reduced-motion: reduce) { .or-kader-enter-active, .or-kader-leave-active { transition: none; } }
 @media (max-width: 640px) { .or-boven { grid-template-columns: 1fr; } p.or-tekst { font-size: 17px; } }
 </style>

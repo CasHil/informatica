@@ -27,7 +27,7 @@ Niet goed: "Het ging goed", "ik werk aan het scherm" (geen vorige les, geen blok
 | Gegevens | proefspelers in `gegevens.py` | Yara | een lijst met twee spelers | elke speler heeft naam, aanwezig en trainingen |
 | Test | `tests.py` | Daan | geen | de twee `assert`-regels slagen |
 
-Waar ik op let: de dunste lijn is één eis, geen onderdeel; elke rij heeft één eigenaar; de voorlopige versie geeft iets terug van de soort die de functiekaart belooft (D1.19: een getal, geen `None`); het klaar-als is te controleren.
+Waar je op let: de dunste lijn is één eis, geen onderdeel; elke rij heeft één eigenaar; de voorlopige versie geeft iets terug van de soort die de functiekaart belooft (D1.19: een getal, geen `None`); het klaar-als is te controleren.
 
 ## Opdracht 4: het delen
 
@@ -110,12 +110,12 @@ Niet in deze les: een speler zonder trainingen (0 van 0) geeft `ZeroDivisionErro
 
 (T1) Voorbeeld: criterium "Mila met 8 van 10 trainingen toont 80%". Daan voert `hoofd.py` uit, ziet `Mila 80%` en `Joep 50%`, en leest het criterium: het slaagt. Het bord: de taken van M1 staan in Klaar. Een groep die zelf controleert wat zij zelf bouwde, doet het niet goed; de controle is voor iemand anders.
 
-**Wat ik zie bij het afteken-punt:**
+**Waar je op let bij het afteken-punt:**
 
-1. Het criterium slaagt op de gedeelde versie na ophalen. Slaagt het niet: de groep zoekt het zoekgebied; ik teken niet af.
+1. Het criterium slaagt op de gedeelde versie na ophalen. Slaagt het niet, dan zoekt de groep het zoekgebied en teken je niet af.
 2. Elke leerling heeft minstens één commit met een boodschap die zegt wat er nu werkt. Een leerling zonder commit: terug naar het bord, welke taak had hij? Hij doet deze nu, de groep helpt.
 3. De taken van ronde 1 staan in Klaar, of in Bezig met een reden.
-4. De regelvraag: ik wijs een regel aan in een functie die een ander typte. Een goed antwoord noemt wat de regel doet in woorden ("hier deelt hij aanwezig door trainingen") en koppelt aan de functiekaart.
+4. De regelvraag: wijs een regel aan in een functie die een ander typte. Een goed antwoord noemt wat de regel doet in woorden ("hier deelt hij aanwezig door trainingen") en koppelt aan de functiekaart.
 
 ## Opdracht 8 (vwo)
 
@@ -130,11 +130,11 @@ Niet in deze les: een speler zonder trainingen (0 van 0) geeft `ZeroDivisionErro
 1. (T2) Doel 1. Eén eis (bijvoorbeeld M1), de onderdelen die hij raakt (scherm, logica, gegevens) en wat nog voorlopig is. Veelgemaakte fouten: "de logica" (een onderdeel) of "alle moet-eisen" (te breed).
 2. (I) Doel 2. Nee. De kern is klaar als het criterium slaagt. De groep zoekt het zoekgebied: wat is nieuw sinds het laatst werkte? Zo nodig de vijf stappen van D2.2: naspelen, inperken, vermoeden, herstellen, opnieuw testen. Veelgemaakte fouten: "ja, want het werkt bij mij" (zelf gecontroleerd) en "nee, nog even mooier maken" (verwart af met mooi).
 3. (T1) Doel 3. Drie zinnen: vorige les, nu, blokkade. Zie opdracht 2. Veelgemaakte fouten: "het gaat goed" (geen inhoud) en "ik werk aan het scherm" (geen vorige les, geen blokkade).
-4. Wat snap je nog niet? Geen doel en geen label; ik lees het en noteer wat vaker voorkomt.
+4. Wat snap je nog niet? Geen doel; noteer wat vaker voorkomt.
 
-## Mijn lijst na de les
+## Na de les
 
-| Wat | Hoe ik het zie | Wat ik doe in P.6 |
+| Wat | Waar je het ziet | Wat je doet in P.6 |
 | --- | --- | --- |
 | Groep zonder kern | Afteken-punt niet gehaald | Eerst naar die groep, in de eerste minuten na de stand-up |
 | Dunste lijn is een rij | Briefje, vraag 1 | Eén vraag: "Wat kan jullie gebruiker nu proberen?" |

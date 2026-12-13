@@ -79,7 +79,7 @@ Opdracht 1: wat betekent elk getal?
 <!--
 ONTDEKKEN (0:04 tot 0:11). Werkblad opdracht 1, in tweetallen, ongeveer zes minuten. Dezelfde cellen als op de vorige slide, nu zoals de processor ze ziet.
 Een geheugen kent geen woorden: alleen getallen. Ik zeg dat in één zin en daarna niets meer over hoe het zit.
-Opdracht 1a: welk deel van een getal zegt welke instructie, en welk deel zegt de cel? 1b: wat is het getal bij TEL 14 en LAAD 5? 1c: dit programma in alleen getallen: 108, 209, 411, 0 met cel 8 = 7 en cel 9 = 5. Wat staat er in cel 11? (12). 1d: wat zou 605 kunnen zijn?
+Opdracht 1a: welk deel van een getal zegt welke instructie, en welk deel de cel? 1b: welk getal hoort bij TEL 14 en LAAD 5? 1c: het programma 108, 209, 411, 0 met cel 8 = 7 en cel 9 = 5. Wat staat er in cel 11? (12). 1d: wat zou 605 kunnen betekenen?
 Ik loop rond en zeg niets over opcode en operand. Vragen die helpen: "Wat hebben 108 en 209 gemeen?" "Wat is anders aan 310 en 411?" "Waarom is STOP gewoon 0?"
 Na zes minuten stop ik; wie 1c al heeft, doet 1d.
 -->
@@ -300,10 +300,10 @@ Heeft minder dan 80% het goed, dan doe ik nog twee omzettingen op het bord. Pas 
 
 # Werk nu zelf verder
 
-- Havo: 2e, 2f, 3, 4a
-- Vwo: 3, 4a, 5
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: 2e, 2f, 3 en 4
+- Vwo: 3, 4 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -316,8 +316,8 @@ Klaar? Opdracht 6. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 De instructie telt mee in de elf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee; wat huiswerk is, doe je thuis. Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 2e. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
-Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (5 minuten) en 4a (4 minuten); vwo opdracht 3 (3 minuten), 4a (3 minuten) en 5 (5 minuten). Alles op papier, geen computer nodig.
-Huiswerk: wat niet af is, plus 4b (beide routes). Ongeveer 10 minuten.
+Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (4 minuten) en 4 (5 minuten); vwo opdracht 3 (3 minuten), 4 (3 minuten) en 5 (5 minuten). Alles op papier, geen computer nodig.
+Huiswerk: wat niet af is, ongeveer 10 minuten.
 -->
 
 ---

@@ -8,7 +8,7 @@ B. `int("dertien")` geeft een ValueError en het programma stopt. Antwoord op de 
 
 Er zijn veel goede antwoorden; het gaat om eigen woorden en om wat de leerling echt zag.
 
-| Voorbeeld | Wat ging er mis? | Wat dacht je? |
+| Voorbeeld | Wat ging er mis? (a) | Wat dacht je? (b) |
 | --- | --- | --- |
 | Het formulier | Ik typte een datum, tikte op Verzenden en er gebeurde niets. Daarna stond er "Fout 17" en was alles weg. | Is het kapot? Wat moet ik veranderen? |
 | De pictogrammen | Ik wist niet wat de prullenbak deed. Hij verwijderde de notitie niet, maar zette hem in het Archief. De twee kruisjes lijken op elkaar maar doen iets anders. | Ik dacht dat het verwijderen was. |
@@ -40,7 +40,7 @@ Een antwoord als "het is verwarrend" is nog geen klacht. Vraag: "Wat deed je, wa
 
 Er zijn meer goede antwoorden. Voorbeelden:
 
-| Ontwerp | Klacht in drie delen | Vraag | Verbetering |
+| Ontwerp | Klacht in drie delen (a) | Vraag (b) | Verbetering (c) |
 | --- | --- | --- | --- |
 | A (T2) | Ik drukte op Start, ik verwachtte een lampje of geluid, er gebeurde niets zichtbaars. Of: ik wilde stoppen en drukte per ongeluk op Start. | 2 of 3 | Een lampje en een piep na Start, en Stop duidelijk anders van vorm en kleur dan Start. |
 | B (T2) | Ik typte mijn wachtwoord met een typfout, ik verwachtte het opnieuw te mogen proberen, het hele formulier was leeg en er stond alleen "Ongeldig". | 3 | Laat de naam staan en zeg wat er fout is: "Wachtwoord klopt niet. Probeer het opnieuw." |
@@ -52,11 +52,11 @@ Er zijn meer goede antwoorden. Voorbeelden:
 
 **b.** (I) Een goed antwoord zegt dat een goed ontwerp je niet laat nadenken over het ontwerp, maar over je taak. Je merkt het pas als het niet werkt. Een leerling die het oneens is en dat uitlegt (bijvoorbeeld "een goed ontwerp kan ook opvallen en mooi zijn") is ook goed, als die de drie vragen niet vergeet.
 
-**c.** (I) Mogelijke redenen: de maker kent zijn eigen ontwerp te goed en ziet niet wat een nieuwe gebruiker niet ziet; het is niet met echte gebruikers geprobeerd; er was weinig tijd of geld; een ander doel (reclame) kreeg voorrang; niemand merkt het als maar een deel van de gebruikers er last van heeft.
+**c.** (I) Mogelijke redenen: de maker kent zijn eigen ontwerp te goed en ziet niet waar een nieuwe gebruiker vastloopt; het is niet met echte gebruikers geprobeerd; er was weinig tijd of geld; een ander doel (reclame) kreeg voorrang; niemand merkt het als maar een deel van de gebruikers er last van heeft.
 
 ## Opdracht 5 (T2)
 
-Eigen antwoorden. Let op: bij de klacht staan alle drie delen, en het gaat over het ontwerp, niet over de gebruiker.
+Eigen antwoorden. Let op bij b: de klacht heeft alle drie de delen, en gaat over het ontwerp, niet over de gebruiker. Bij c past de vraag bij de klacht uit b. Bij d lost de verbetering de klacht op.
 
 ## Exit-ticket
 

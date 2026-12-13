@@ -157,24 +157,24 @@ const html = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
 </template>
 
 <style scoped>
-.bb { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1b1f1c); }
+.bb { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1f1d52); }
 .bb-boven { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
 .bb-tabel { border-collapse: collapse; font-size: 14px; flex: 0 0 auto; }
-.bb-tabel th, .bb-tabel td { padding: 3px 9px; text-align: left; border-bottom: 1px solid rgb(27 31 28 / 0.12); }
+.bb-tabel th, .bb-tabel td { padding: 3px 9px; text-align: left; border-bottom: 1px solid rgb(31 29 82 / 0.12); }
 .bb-tabel th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.7; }
 .bb-tabel tr.is-strand td:last-child { color: #8a6500; }
 .bb-tabel tr.is-nieuw { background: rgb(242 183 5 / 0.3); }
 .bb-boom { position: relative; flex: 1 1 360px; min-width: 300px; }
 .bb-lijnen { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.bb-lijnen line { stroke: rgb(27 31 28 / 0.3); stroke-width: 2; }
+.bb-lijnen line { stroke: rgb(31 29 82 / 0.3); stroke-width: 2; }
 .bb-lijnen line.is-pad { stroke: #d62828; stroke-width: 4; }
-.bb-knoop { position: absolute; width: 30%; min-width: 108px; transform: translateX(-50%); box-sizing: border-box; padding: 6px 8px; border-radius: 10px; background: var(--c-forest, #1e3a2b); color: var(--c-cream, #f5efe0); text-align: center; font-size: 14px; line-height: 1.2; transition: box-shadow 0.3s ease; }
+.bb-knoop { position: absolute; width: 30%; min-width: 108px; transform: translateX(-50%); box-sizing: border-box; padding: 6px 8px; border-radius: 10px; background: var(--c-forest, #1f1d52); color: var(--c-cream, #fbf7ec); text-align: center; font-size: 14px; line-height: 1.2; transition: box-shadow 0.3s ease; }
 .bb-knoop b { display: block; font-size: 15px; }
 .bb-knoop span { display: block; font-size: 12px; opacity: 0.85; margin-top: 2px; }
-.bb-knoop.is-blad { background: var(--c-sage, #b8cfb0); color: var(--c-ink, #1b1f1c); }
+.bb-knoop.is-blad { background: var(--c-sage, #d6d3e8); color: var(--c-ink, #1f1d52); }
 .bb-knoop.is-blad.is-strand { background: var(--c-sunflower, #f2b705); }
 .bb-knoop.is-pad { box-shadow: 0 0 0 3px #fffdf6, 0 0 0 5px #d62828; }
-.bb-tak { position: absolute; transform: translate(-50%, 0); font-size: 13px; font-weight: 800; background: var(--c-cream, #f5efe0); padding: 0 4px; border-radius: 4px; }
+.bb-tak { position: absolute; transform: translate(-50%, 0); font-size: 13px; font-weight: 800; background: var(--c-cream, #fbf7ec); padding: 0 4px; border-radius: 4px; }
 .bb-tekst { margin: 14px 0 0; font-size: 17px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .bb-knoop { transition: none; } }
 @container dia (max-width: 700px) {

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Vier mogelijke startschermen voor de verzonnen bibliotheek-app Leenhoek (A tot en
+ * Vier mogelijke startschermen voor de bibliotheek-app Leenhoek (A tot en
  * met D). Zonder klikken kiest de klas zelf. Klik 1 tot en met 3 laat een persoon
  * zien en markeert het scherm dat bij die persoon past; klik 4 laat zien dat D bij
  * niemand past. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de
@@ -67,10 +67,10 @@ function status(i: number) {
   border: 3px solid var(--c-forest); border-radius: 14px; padding: 8px 12px 10px; height: 168px; box-sizing: border-box;
   display: flex; flex-direction: column; transition: opacity 0.3s, background 0.3s;
 }
-.pk-tegel.is-stil { border-style: dashed; border-color: #625F55; }
-.pk-tegel.is-stil .pk-letter, .pk-tegel.is-stil .pk-naam, .pk-tegel.is-stil .pk-rij, .pk-tegel.is-stil .pk-rij b { color: #625F55; }
-.pk-tegel.is-stil .pk-rij { border-bottom-color: #625F55; }
-.pk-tegel.is-stil .pk-zoek, .pk-tegel.is-stil .pk-knop, .pk-tegel.is-stil .pk-omslagen i { background: #625F55; }
+.pk-tegel.is-stil { border-style: dashed; border-color: #5F5D84; }
+.pk-tegel.is-stil .pk-letter, .pk-tegel.is-stil .pk-naam, .pk-tegel.is-stil .pk-rij, .pk-tegel.is-stil .pk-rij b { color: #5F5D84; }
+.pk-tegel.is-stil .pk-rij { border-bottom-color: #5F5D84; }
+.pk-tegel.is-stil .pk-zoek, .pk-tegel.is-stil .pk-knop, .pk-tegel.is-stil .pk-omslagen i { background: #5F5D84; }
 .pk-tegel.is-past { background: var(--c-sage); }
 .pk-tegel.is-niemand { border-style: dashed; }
 .slidev-layout .pk-tegel p { margin: 0; }

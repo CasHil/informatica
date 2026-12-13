@@ -74,7 +74,7 @@ const meldRegels = computed(() => props.melding.replace(/\n$/, '').split('\n'))
   padding: 10px 0;
   white-space: pre;
 }
-.fl-code { background: #EDE5D0; }
+.fl-code { background: #F3EDDD; }
 .fl-melding { background: var(--c-forest); color: var(--c-cream); }
 .fl-regel, .fl-meld {
   display: flex;

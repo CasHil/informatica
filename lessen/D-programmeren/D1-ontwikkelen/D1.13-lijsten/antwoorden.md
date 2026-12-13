@@ -1,8 +1,8 @@
 # Antwoorden D1.13: Lijsten, veel waarden onder één naam
 
-Alle programma's zijn uitgevoerd met Python 3.13. De foutmeldingen zijn die van Python 3.11 en nieuwer.
+Alle programma's zijn uitgevoerd met Python 3.15. De foutmeldingen zijn die van Python 3.11 en nieuwer.
 
-## Opdracht Ontdekken
+## Opdracht 1
 
 **a.** (T2) Met wat de leerlingen kennen, wordt het een rij keuzes:
 
@@ -33,7 +33,7 @@ print(cijfers[nummer])
 
 Bij nummer 1 print dit 5, niet 7: de index begint bij 0.
 
-## Opdracht 1
+## Opdracht 2
 
 **a.** (T1)
 
@@ -70,7 +70,7 @@ Uitvoer van regel 5: `[6, 2, 3, 3]`.
 
 Veelgemaakte fouten: `[6, 2, 3, 4]` (het nieuwe vakje al meegeteld bij `len`; de computer rekent eerst uit wat er tussen de haakjes staat, dan komt het vakje erbij), `[1, 2, 3, 3]` (regel 3 overgeslagen), `[4, 2, 3, 3]` (bij `rij[2]` het element met index 1 gepakt).
 
-## Opdracht 2
+## Opdracht 3
 
 Labels: a tot en met c (R), d tot en met f (T1).
 
@@ -89,11 +89,13 @@ Labels: a tot en met c (R), d tot en met f (T1).
 
 Veelgemaakte fout: bij a `"di"` en bij f `"wo"` (tellen vanaf 1).
 
-## Opdracht 3
+## Opdracht 4
 
 **a.** (T1) `['brood', 'melk', 'kaas']`
 
-**b.** (T1)
+**b.** Geen antwoord nodig: de leerling controleert de voorspelling van a.
+
+**c.** (T1)
 
 ```python
 print("Eerste:", boodschappen[0])
@@ -102,7 +104,7 @@ print("Laatste:", boodschappen[len(boodschappen) - 1])
 
 Uitvoer: `Eerste: brood` en `Laatste: kaas`. Wie `boodschappen[2]` schrijft, heeft een programma dat nu werkt en bij vijf elementen niet meer. Wie `boodschappen[3]` schrijft, krijgt een `IndexError`.
 
-**c.** (T2)
+**d.** (T2)
 
 ```python
 boodschappen = []
@@ -119,13 +121,15 @@ Veelgemaakte fout: de regel `boodschappen = []` in de lus zetten. Dan begint elk
 
 Een leerling die 0 intypt bij het aantal, krijgt een `IndexError` op de regel met `Eerste:`: een lege lijst heeft geen element met index 0. Goed gevonden; een `if` eromheen lost het op.
 
-## Opdracht 4
+## Opdracht 5
 
-**a.** (T1) Bij 1 komt er 5 op het scherm: het tweede cijfer in plaats van het eerste. Bij 5 stopt het programma met `IndexError: list index out of range`: index 5 bestaat niet.
+**a.** (T1) Er komt 5 op het scherm: het tweede cijfer in plaats van het eerste.
 
-**b.** (T1) `print(cijfers[nummer - 1])`. Nummer 1 wordt index 0, nummer 5 wordt index 4.
+**b.** (T1) Het programma stopt met `IndexError: list index out of range`: index 5 bestaat niet.
 
-**c.** (T2)
+**c.** (T1) `print(cijfers[nummer - 1])`. Nummer 1 wordt index 0, nummer 5 wordt index 4.
+
+**d.** (T2)
 
 ```python
 cijfers = [7, 5, 8, 6, 9]
@@ -136,54 +140,55 @@ else:
     print(cijfers[nummer - 1])
 ```
 
-Ook goed: `if nummer >= 1 and nummer <= len(cijfers):` met de twee takken omgedraaid. Wie alleen `nummer > 5` controleert, mist de 0 en de negatieve getallen (zie d).
+Ook goed: `if nummer >= 1 and nummer <= len(cijfers):` met de twee takken omgedraaid. Wie alleen `nummer > 5` controleert, mist de 0 en de negatieve getallen (zie e).
 
-**d.** (I) Het programma print 9, het laatste cijfer. Nummer 0 wordt index -1, en een negatieve index telt in Python vanaf het einde: -1 is het laatste element, -2 het een na laatste. Dit is gevaarlijker dan een foutmelding, omdat het programma gewoon doorloopt met een verkeerd antwoord. Niemand merkt dat er iets mis is.
+**e.** (T1) 9, het laatste cijfer.
 
-## Opdracht 5
+**f.** (I) Nummer 0 wordt index -1, en een negatieve index telt in Python vanaf het einde: -1 is het laatste element, -2 het een na laatste.
 
-**a en b.** (T2) Regel 4 print `5`. Regel 9 print `[99, 2, 3]`. De tweede is de verrassing: `p` is veranderd, terwijl het programma alleen iets met `q` deed.
-
-**c.** (I) De tekening na regel 7: één rij vakjes `1 | 2 | 3`, met twee naamkaartjes eraan, `p` en `q`. Regel 8 (`q[0] = 99`) zegt: ga naar de rij waar het kaartje `q` aan hangt en stop 99 in vakje 0. Dat is dezelfde rij als waar `p` aan hangt, en die is nu `99 | 2 | 3`. `print(p)` kijkt naar die rij en ziet de 99.
-
-Het verschil met de getallen: `b = 99` hangt het kaartje `b` aan een nieuwe waarde. `q[0] = 99` verandert een vakje in de rij en laat de kaartjes hangen waar ze hingen.
-
-**d.** (T2) Regel 9 print nu `[1, 2, 3]`. `p.copy()` maakt een tweede rij met dezelfde elementen. De tekening: twee rijen, `p` aan `1 | 2 | 3` en `q` aan `99 | 2 | 3`.
-
-**e.** (I) Uitvoer: `[0, 6, 7]`.
-
-In het kader van `maak_nul` zit één vakje: de parameter `lijst`. Daar zit geen kopie van de lijst in. Het is een tweede naamkaartje aan de rij van `punten`, net als `q = p`. De regel `lijst[0] = 0` verandert een vakje in die rij. Als de functie klaar is, verdwijnt het kader en dus het naamkaartje `lijst`. De rij blijft bestaan, met de 0 erin.
-
-De regel van D1.12 klopt nog steeds: een toekenning aan een naam in een functie (`lijst = [0, 0, 0]`) zou alleen het lokale naamkaartje omhangen, en `punten` zou niet veranderen. Wat nieuw is: via een naamkaartje kun je wel de inhoud van de rij veranderen.
+**g.** (I) Dit is gevaarlijker dan een foutmelding, omdat het programma gewoon doorloopt met een verkeerd antwoord. Niemand merkt dat er iets mis is.
 
 ## Opdracht 6
 
-**a.** (T1) `[2, 0, 1, 4, 0, 1]`. De worp is 4, dus de index is 3. In dat vakje zat 3, er komt 1 bij.
+**a.** (T2) Regel 4 print `5`. Regel 9 print `[99, 2, 3]`.
 
-**b.** (I) De worpen lopen van 1 tot en met 6, de indexen van 0 tot en met 5. Met `- 1` komt worp 1 in vakje 0 en worp 6 in vakje 5. Zonder de `- 1` geeft een 6 een `IndexError`, en vakje 0 blijft altijd 0.
+**b.** (T2) De tweede: `p` is veranderd, terwijl het programma alleen iets met `q` deed.
 
-**c.** (T2) De uitvoer is elke keer anders, bijvoorbeeld `[14, 9, 6, 14, 7, 10]`. De som is altijd 60: elke worp verhoogt precies één teller met 1, en er zijn zestig worpen.
+**c.** (T2) Eén rij vakjes `1 | 2 | 3`, met twee naamkaartjes eraan: `p` en `q`.
 
-**d.** (T1) `print("Aantal zessen:", tellers[5])`. Ook goed: `tellers[len(tellers) - 1]`.
+**d.** (I) Regel 8 (`q[0] = 99`) zegt: ga naar de rij waar het kaartje `q` aan hangt en stop 99 in vakje 0. Dat is dezelfde rij als waar `p` aan hangt, en die is nu `99 | 2 | 3`. `print(p)` kijkt naar die rij en ziet de 99.
 
-**e.** (I) De lijst krijgt acht nullen (`tellers = [0, 0, 0, 0, 0, 0, 0, 0]`) en de worp wordt `random.randint(1, 8)`. Verander je alleen de worp, dan geeft een 7 of 8 een `IndexError`. Verander je alleen de lijst, dan blijven de laatste twee tellers altijd 0.
+Het verschil met de getallen: `b = 99` hangt het kaartje `b` aan een nieuwe waarde. `q[0] = 99` verandert een vakje in de rij en laat de kaartjes hangen waar ze hingen.
+
+**e.** (T2) `[1, 2, 3]`. `p.copy()` maakt een tweede rij met dezelfde elementen.
+
+**f.** (T2) Twee rijen, `p` aan `1 | 2 | 3` en `q` aan `99 | 2 | 3`.
+
+**g.** (T2) `[0, 6, 7]`.
+
+**h.** (I) In het kader van `maak_nul` zit één vakje: de parameter `lijst`. Daar zit geen kopie van de lijst in. Het is een tweede naamkaartje aan de rij van `punten`, net als `q = p`. De regel `lijst[0] = 0` verandert een vakje in die rij. Als de functie klaar is, verdwijnt het kader en dus het naamkaartje `lijst`. De rij blijft bestaan, met de 0 erin.
+
+De regel van D1.12 klopt nog steeds: een toekenning aan een naam in een functie (`lijst = [0, 0, 0]`) zou alleen het lokale naamkaartje omhangen, en `punten` zou niet veranderen. Wat nieuw is: via een naamkaartje kun je wel de inhoud van de rij veranderen.
 
 ## Opdracht 7
 
-**a.** (T2) `kaarten[-1]` is `"boer"` en `kaarten[-2]` is `"vrouw"`. Een negatieve index telt vanaf het einde. Bij `kaarten[-5]` krijg je een `IndexError`: de lijst heeft vier elementen, dus -4 is het eerste.
+**a.** (T1) `[2, 0, 1, 4, 0, 1]`. De worp is 4, dus de index is 3. In dat vakje zat 3, er komt 1 bij.
 
-**b.** (T2)
+**b.** (I) De worpen lopen van 1 tot en met 6, de indexen van 0 tot en met 5. Met `- 1` komt worp 1 in vakje 0 en worp 6 in vakje 5.
 
-```python
-kaarten = ["aas", "heer", "vrouw", "boer"]
-laatste = len(kaarten) - 1
-hulp = kaarten[0]
-kaarten[0] = kaarten[laatste]
-kaarten[laatste] = hulp
-print(kaarten)
-```
+**c.** (T2) Een 6 geeft dan een `IndexError`. Ook blijft vakje 0 altijd 0.
 
-Uitvoer: `['boer', 'heer', 'vrouw', 'aas']`. Zonder hulpvakje raak je een element kwijt: na `kaarten[0] = kaarten[laatste]` staat er twee keer `"boer"` in de lijst.
+**d.** (T1) Nee, de uitvoer is elke keer anders, bijvoorbeeld `[14, 9, 6, 14, 7, 10]`.
+
+**e.** (T1) 60.
+
+**f.** (I) Elke worp verhoogt precies één teller met 1, en er zijn zestig worpen.
+
+**g.** (T1) `print("Aantal zessen:", tellers[5])`. Ook goed: `tellers[len(tellers) - 1]`.
+
+**h.** (T2) De lijst krijgt acht nullen (`tellers = [0, 0, 0, 0, 0, 0, 0, 0]`) en de worp wordt `random.randint(1, 8)`.
+
+**i.** (I) Verander je alleen de worp, dan geeft een 7 of 8 een `IndexError`. Verander je alleen de lijst, dan blijven de laatste twee tellers altijd 0.
 
 ## Exit-ticket
 

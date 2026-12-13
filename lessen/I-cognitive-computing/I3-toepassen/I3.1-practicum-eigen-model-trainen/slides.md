@@ -79,8 +79,8 @@ clicks: 4
 <Gewichtenkaart />
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Een echt model, getraind op zes tekeningen (drie T, drie L). Elk vakje heeft een getal, het gewicht. Groen trekt naar T, geel naar L.
-Voor elke klik vraag ik: "Wat verwacht je nu?" Klik 1: na één ronde zijn de getallen klein, de bovenste rij en het midden worden groen. Klik 2: sterker. Klik 3: na tien rondes bijna klaar. Klik 4: na 200 rondes zijn alle zes goed, gemiddelde fout 0,00.
+ONTDEKKEN (0:05 tot 0:09). Een echt model, getraind op zes tekeningen (drie T, drie L). Elk vakje heeft een getal, het gewicht. Blauw trekt naar T, geel naar L.
+Voor elke klik vraag ik: "Wat verwacht je nu?" Klik 1: na één ronde zijn de getallen klein, de bovenste rij en het midden worden blauw. Klik 2: sterker. Klik 3: na tien rondes bijna klaar. Klik 4: na 200 rondes zijn alle zes goed, gemiddelde fout 0,00.
 Ik vraag: "Komt dit overeen met jouw blaadje? Waar zat je ernaast?" Het model heeft het niet geleerd van een regel, maar van voorbeelden.
 Ik wijs erop dat de linkerkolom en de onderste rij geel zijn: die pleiten voor L. De vakjes rechts in het midden zijn bijna nul: die doen er niet toe.
 De klas let op de kleur van de bovenste rij en van de linkerkolom, en op de gemiddelde fout naast het raster. Na klik 4 legt een leerling (naamstokje) waarom de vakjes rechts in het midden bijna nul zijn.
@@ -158,7 +158,7 @@ Twee verschillen met eerder. Het neuron geeft nu geen 0 of 1 (I2.3), maar een za
 Klik 1: "Het model geeft een getal tussen 0 en 1: hoe zeker het is dat het een T is. Nu zegt het 0,1. Maar het is een T."
 Klik 2: "De fout is 0,1 min 1, dus min 0,9. Een grote fout, en negatief: het model zat te laag."
 Klik 3: "Elke knop (elk gewicht) schuif ik op: min 0,1 keer min 0,9 keer het vakje. Is het vakje wit, dan is het 0 en doe ik niets. Is het zwart, dan is het 1: min 0,1 keer min 0,9 is plus 0,09. Het gewicht gaat omhoog."
-Klik 4: "De bias doet hetzelfde voor een vakje dat altijd 1 is." Ik loop de code regel voor regel na en noem de waarden hardop. Haakt de klas af, dan zet ik één vakje op het bord en rekenen we dat ene gewicht samen uit. Bij klik 3 verwijs ik terug naar de gewichtenkaart van slide 5: het vakje dat omhoog gaat, wordt groener. Slotzin: "Kijk, vergelijk, schuif een stukje op. Duizend keer."
+Klik 4: "De bias doet hetzelfde voor een vakje dat altijd 1 is." Ik loop de code regel voor regel na en noem de waarden hardop. Haakt de klas af, dan zet ik één vakje op het bord en rekenen we dat ene gewicht samen uit. Bij klik 3 verwijs ik terug naar de gewichtenkaart van slide 5: het vakje dat omhoog gaat, wordt blauwer. Slotzin: "Kijk, vergelijk, schuif een stukje op. Duizend keer."
 -->
 
 ---
@@ -183,13 +183,13 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3 en 4
 
 1. Werkblad stap 1 tot en met 4
 2. Tweetal: de eerste twee minuten geen hulp
-3. Vast? Hulpkaart, dan je buur, dan ik
+3. Vast? Eerst je buur, dan ik
 4. Klaar? Vraag mijn paraaf
 
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM DEEL 1 (0:17 tot 0:29). Ik zeg de zes punten: wat (werkblad stap 1 tot en met 4: open de bestanden, typ vier eigen tekeningen per letter erbij, schrijf voorspel, draai en laat je score zien), hoe (in het tweetal, bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, dan het andere tweetal, dan ik), het werk (ik teken mijlpalen af; wat niet af komt, is huiswerk) en klaar (paraaf vragen, stap 5 alvast). Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
+PRACTICUM DEEL 1 (0:17 tot 0:29). Ik zeg de zes punten: wat (werkblad stap 1 tot en met 4: open de bestanden, typ vier eigen tekeningen per letter erbij, schrijf voorspel, draai en laat je score zien), hoe (in het tweetal, bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het andere tweetal, dan ik), het werk (ik teken mijlpalen af; wat niet af komt, is huiswerk) en klaar (paraaf vragen, stap 5 alvast). Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
 Hulp bij voorspel: "Wat moet bij som komen voor vakje 0? En voor vakje 1? Hoeveel vakjes zijn er?" Dan: for i in range(AANTAL) en som = som + gewichten[i] * pixels[i].
 Een score van 50% op de trainingsdata betekent bijna altijd: voorspel is nog niet geschreven.
 Wie sneller klaar is: stap 5 alvast, bestand naar een ander tweetal sturen.
@@ -218,7 +218,7 @@ Daarna deel 2: bestand van de buren opslaan als test.txt.
 
 1. Werkblad stap 5 tot en met 8
 2. Wissel van bestuurder en navigator
-3. Vast? Hulpkaart, dan je buur, dan ik
+3. Vast? Eerst je buur, dan ik
 4. Klaar? Vraag mijn paraaf
 
 <Timer :minuten="12" />

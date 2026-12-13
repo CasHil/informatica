@@ -5,8 +5,8 @@ Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer
 ## De controlemomenten
 
 - **Slide 2 (ophaalvraag):** C (30%). **Slide 7 (controle 1):** B (2,6 s). **Slide 9 (controle 2):** D (11 steden). **Slide 11 (controle 3):** A (20%). **Slide 12 (controle 4):** C (meet nog een paar kaarten). De betekenis van de foute antwoorden staat in het lesplan.
-- **Slide 3, schatting voor 11 steden:** geen goed of fout bij het schatten. Rekent de leerling met 10 keer zoveel (17 s), dan heeft hij het idee. Schat hij 2 of 3 seconden, dan denkt hij lineair.
-- **Exit-ticket:** 1 (T1): 36 minuten (3 minuten × 12), doel 1. Veelgemaakte antwoorden: 4 of 15 minuten (een stad erbij opgeteld in plaats van vermenigvuldigd) en 6 minuten (twee keer zoveel). 2 (T1): 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3 (T1): n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom.
+- **Slide 3, schatting voor 11 steden:** geen goed of fout bij het schatten. Rekent de leerling met 10 keer zoveel (17 s), dan heeft de leerling het idee. Wie 2 of 3 seconden schat, denkt lineair.
+- **Exit-ticket:** 1: 36 minuten (3 minuten × 12), doel 1. Veelgemaakte antwoorden: 4 of 15 minuten (een stad erbij opgeteld in plaats van vermenigvuldigd) en 6 minuten (twee keer zoveel). 2: 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3: n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom.
 
 ## De bestanden en wat ze afdrukken
 
@@ -16,25 +16,25 @@ Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer
 
 ## Stap 1: meten en voorspellen
 
-**Factor (1a).** (T1) Tijd gedeeld door de tijd erboven. Voorbeeld spoor A (mijn laptop): 8 steden 0,017 s, 9 steden 0,16 s (× 9,6), 10 steden 1,7 s (× 10,1). Voorbeeld spoor B: 14 voorwerpen 0,036 s, 16 voorwerpen 0,14 s (× 3,9), 18 voorwerpen 0,61 s (× 4,4). De leerling neemt zijn laatste factor. In de kleine rijen (tijden onder 0,01 s) is de factor erg grillig: wie daar mee rekent, krijgt een rare factor. Dat is een goed moment voor de vraag: "Welke meting vertrouw je het meest?" (de langste: daar is de meetfout het kleinst).
+**Factor (1a en 1b).** Tijd gedeeld door de tijd erboven. Voorbeeld spoor A (mijn laptop): 8 steden 0,017 s, 9 steden 0,16 s (× 9,6), 10 steden 1,7 s (× 10,1). Voorbeeld spoor B: 14 voorwerpen 0,036 s, 16 voorwerpen 0,14 s (× 3,9), 18 voorwerpen 0,61 s (× 4,4). De leerling neemt de laatste factor. In de kleine rijen (tijden onder 0,01 s) is de factor erg grillig: wie daar mee rekent, krijgt een rare factor. Dat is een goed moment voor de vraag: "Welke meting vertrouw je het meest?" (de langste: daar is de meetfout het kleinst).
 
-**Voorspellen (1b).** (T1) Spoor A, 10 steden: laatste factor ongeveer 10, dus 10 keer de tijd van 9 steden (1,6 s op mijn laptop). Spoor B, 20 voorwerpen: laatste factor 4,4, dus 0,61 × 4,4 = 2,7 s. **Meten (1c):** (T1) A 1,7 s, B 2,9 s. De voorspelling is bijna altijd iets te laag (een route of rugzak nakijken kost bij grotere n ook meer werk). Mijlpaal 1 is goed als de meting minder dan een factor twee van de voorspelling afwijkt.
+**Voorspellen (1c).** Spoor A, 10 steden: laatste factor ongeveer 10, dus 10 keer de tijd van 9 steden (1,6 s op mijn laptop). Spoor B, 20 voorwerpen: laatste factor 4,4, dus 0,61 × 4,4 = 2,7 s. **Meten en vergelijken (1d en 1e):** A 1,7 s, B 2,9 s. De voorspelling is bijna altijd iets te laag (een route of rugzak nakijken kost bij grotere n ook meer werk). Mijlpaal 1 is goed als de meting minder dan een factor twee van de voorspelling afwijkt.
 
 ## Stap 2: de grens
 
-**2a, de grens van een minuut.** (T1) De leerling rekent door tot hij boven 60 seconden komt en neemt de n daarvoor.
+**2a en 2b, de grens van een minuut.** De leerling rekent door tot boven 60 seconden en neemt de n daarvoor.
 
 - Spoor A met mijn getallen: 10 steden 1,7 s; 11 steden 17 s (factor 10); 12 steden 187 s (factor 11). Grens: **11 steden**. Gemeten: 11 steden 21 s, ook binnen een minuut.
 - Spoor B met mijn getallen (factor 2 per voorwerp, vanaf 20 voorwerpen = 2,9 s): 21 voorwerpen 5,8 s; 22: 11,6 s; 23: 23,2 s; 24: 46,4 s; 25: 92,8 s. Grens: **24 voorwerpen**. Echt gemeten loopt de tijd iets sneller op (22 voorwerpen duurde 15 s, 24 voorwerpen duurt dan ongeveer 70 s). Daarom is de grens in de praktijk 23 of 24. Nakijken: een grens die één lager of hoger uitkomt dan mijn getal is goed, als de leerling de eigen tijden gebruikte.
 - Op een trage computer ligt de grens een of twee lager (spoor A: 10, spoor B: 22 of 23). Dat is het punt van de les: **de grens is van de computer, de groei niet.**
 
-**2b, het grote getal.** (T2) Spoor A, 15 steden: 1,7 s × 10 × 11 × 12 × 13 × 14 = 408 408 s, dat is ongeveer **4,7 dagen** (reken met de factor n voor elke stap van 10 naar 15: 10, 11, 12, 13, 14). Met meer realistische factoren (de gemeten factor loopt op) wordt het 5 tot 10 dagen. Spoor B, 40 voorwerpen: 0,61 s × 2²² = 2,6 miljoen s, ongeveer **30 dagen** (met de factor 4,4 per twee voorwerpen: ongeveer 85 dagen). Goed is: "een maand tot drie maanden", met de methode erbij.
+**2c, het grote getal.** Spoor A, 15 steden: 1,7 s × 10 × 11 × 12 × 13 × 14 = 408 408 s, dat is ongeveer **4,7 dagen** (reken met de factor n voor elke stap van 10 naar 15: 10, 11, 12, 13, 14). Met meer realistische factoren (de gemeten factor loopt op) wordt het 5 tot 10 dagen. Spoor B, 40 voorwerpen: 0,61 s × 2²² = 2,6 miljoen s, ongeveer **30 dagen** (met de factor 4,4 per twee voorwerpen: ongeveer 85 dagen). Goed is: "een maand tot drie maanden", met de methode erbij.
 
-**2c (vwo), grens van een dag.** (T2) Met mijn getallen: spoor A start `tijd = 1.7`, `n = 10`: de lus stopt bij n = 15 met tijd = 408 408; de grens van een dag is **14 steden** (29 172 s, ongeveer 8 uur). Spoor B met `tijd = 0.61`, `n = 18` en `tijd * 2`: de lus stopt bij n = 36 met 159 908 s; de grens is **35 voorwerpen**. Met een computer 1000 keer zo snel: spoor A grens **16 steden** (twee steden meer), spoor B grens **45 voorwerpen** (tien meer). De les voor vwo: bij een exponentiële of faculteitsgroei levert een veel snellere computer maar een paar extra voorwerpen op. Een goede leerling zegt: 1000 is ongeveer 2¹⁰, dus tien voorwerpen.
+**2d tot en met 2f (vwo), de grens van een dag.** Met mijn getallen: spoor A start `tijd = 1.7`, `n = 10`: de lus stopt bij n = 15 met tijd = 408 408; de grens van een dag is **14 steden** (29 172 s, ongeveer 8 uur). Spoor B met `tijd = 0.61`, `n = 18` en `tijd * 2`: de lus stopt bij n = 36 met 159 908 s; de grens is **35 voorwerpen**. Met een computer 1000 keer zo snel (2f, de tijd gedeeld door 1000): spoor A grens **16 steden** (twee steden meer), spoor B grens **45 voorwerpen** (tien meer). De les voor vwo: bij een exponentiële of faculteitsgroei levert een veel snellere computer maar een paar extra voorwerpen op. Een goede leerling zegt: 1000 is ongeveer 2¹⁰, dus tien voorwerpen.
 
 ## Stap 3: de gulzige regel
 
-**Spoor A, procent langer = (gulzig − beste) : beste × 100.** (3a, T1) De drie kaarten zijn 9 steden met zaad 2, 6 en 7 (met `random.Random(zaad)`: elke Python 3-versie geeft dezelfde steden).
+**Spoor A, procent langer = (gulzig − beste) : beste × 100.** (3a tot en met 3c) De drie kaarten zijn 9 steden met zaad 2, 6 en 7 (met `random.Random(zaad)`: elke Python 3-versie geeft dezelfde steden).
 
 | kaart | beste | gulzig | procent langer |
 | --- | --- | --- | --- |
@@ -42,9 +42,9 @@ Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer
 | zaad 6 | 66,8 | 69,0 | 3% (3,2) |
 | zaad 7 | 58,8 | 72,3 | 23% (22,9) |
 
-Gemiddeld 14% (14,0). Slechtste: 23%. Leerlingen die van de afgeronde getallen uitgaan, rekenen 7,7 : 47,9 = 16%, 2,2 : 66,8 = 3,3% en 13,5 : 58,8 = 23,0%: ook goed (afwijking van een procent is goed).
+Gemiddeld 14% (14,0). Slechtste: 23%. Leerlingen die van de afgeronde getallen uitgaan, rekenen 7,7 : 47,9 = 16%, 2,2 : 66,8 = 3,3% en 13,5 : 58,8 = 23,0%: ook goed (een procent verschil is goed).
 
-**Spoor B, procent van het beste = gulzig : beste × 100.** (3a, T1) De drie sets zijn 16 voorwerpen met zaad 1, 3 en 15, en de rugzak mag 20 kilo wegen.
+**Spoor B, procent van het beste = gulzig : beste × 100.** (3a tot en met 3c) De drie sets zijn 16 voorwerpen met zaad 1, 3 en 15, en de rugzak mag 20 kilo wegen.
 
 | set | beste | gulzig | procent van het beste |
 | --- | --- | --- | --- |
@@ -54,18 +54,18 @@ Gemiddeld 14% (14,0). Slechtste: 23%. Leerlingen die van de afgeronde getallen u
 
 Gemiddeld 97% (97,0). Slechtste: 95%.
 
-**3b, het oordeel.** (I) Er is geen goed of fout; het moet kloppen met de eigen getallen en één getal bevatten. Voorbeelden op niveau:
+**3d, het oordeel.** Er is geen goed of fout; het moet kloppen met de eigen getallen en één getal bevatten. Voorbeelden op niveau:
 
 - A: "Gemiddeld 14% langer dan de beste route, in het slechtste geval 23%: voor een bezorgroute is dat meestal goed genoeg, voor een route die elke dag wordt gereden misschien niet."
 - B: "De regel haalt gemiddeld 97% van het beste en nooit minder dan 95%: dat is hier goed genoeg."
 
 Te mager: "Het is goed." of "Het werkt." (geen getal, geen vergelijking). Een oordeel zonder voorbehoud ("de regel is altijd goed") klopt niet bij drie metingen: zie controle 4.
 
-**3c (vwo).** (I) Spoor A bij 9 steden: n × n = 81 stappen, (n − 1)! = 40 320 routes: ongeveer 500 keer zoveel (497,8). Spoor B bij 16 voorwerpen: n × n = 256, 2ⁿ = 65 536 rugzakken: 256 keer zoveel. Bij 20 steden of 40 voorwerpen is dat verschil astronomisch: n × n = 400 of 1 600 stappen tegenover 1,2 × 10¹⁷ routes of 1,1 × 10¹² rugzakken. De leerling zegt: de gulzige regel is polynomiaal en alles proberen is faculteit of exponentieel (G1.1).
+**3e en 3f (vwo).** Spoor A bij 9 steden: n × n = 81 stappen, (n − 1)! = 40 320 routes: ongeveer 500 keer zoveel (497,8). Spoor B bij 16 voorwerpen: n × n = 256, 2ⁿ = 65 536 rugzakken: 256 keer zoveel. Bij 20 steden of 40 voorwerpen is dat verschil astronomisch: n × n = 400 of 1 600 stappen tegenover 1,2 × 10¹⁷ routes of 1,1 × 10¹² rugzakken. De leerling zegt: de gulzige regel is polynomiaal en alles proberen is faculteit of exponentieel (G1.1).
 
 ## Stap 4: de meetkaart
 
-(T2) Er is geen vast goed antwoord; de kaart wordt in G2.5 beoordeeld (onderdeel 1 en 2 van het beoordelingsmodel). Een kaart op niveau, spoor A, voor een laptop als de mijne:
+Er is geen vast goed antwoord; de kaart wordt in G2.5 beoordeeld (onderdeel 1 en 2 van het beoordelingsmodel). Een kaart op niveau, spoor A, voor een laptop als de mijne:
 
 | | Mijn uitkomst |
 | --- | --- |
@@ -101,4 +101,4 @@ Goede regelvragen en wat ik verwacht:
 
 ## Eigen werk en hulp
 
-Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Of een AI-hulp mag, beslis ik vooraf en zeg ik bij de opzet; het logboek op het werkblad is de plek waar een leerling opschrijft wat hij hulp vroeg. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over "waar komt dit getal vandaan" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling.
+Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Of een AI-hulp mag, beslis ik vooraf en zeg ik bij de opzet; in het logboek op het werkblad schrijft de leerling op welke hulp er was. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over "waar komt dit getal vandaan" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling.

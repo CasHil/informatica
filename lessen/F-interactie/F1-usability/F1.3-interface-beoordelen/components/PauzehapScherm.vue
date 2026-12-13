@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een scherm van Pauzehap, een verzonnen bestel-app van een schoolkantine. Bewust met problemen:
+ * Een scherm van Pauzehap, een bestel-app van een schoolkantine. Bewust met problemen:
  * zie lesplan F1.3. Het scherm is dom: de ouder (Pauzehap.vue) bepaalt wat erop staat en wat
  * een tik doet. `s` kiest het scherm: 0 menu, 1 mand, 2 afhalen, 3 betalen.
  * Met `beter` krijgt scherm 3 het overzicht en de beveiliging tegen dubbel betalen.

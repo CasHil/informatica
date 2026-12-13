@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 800 420" width="640" height="336" font-family="Helvetica, Arial, sans-serif">
-<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E3A2B"/></marker></defs>
-<rect x="-20" y="0" width="800" height="420" fill="#F5EFE0"/>
-<path d="M 48 190 L 106 190" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<path d="M 189.12936500409765 181.69983166579746 Q 315.0 155.0 436.9576984954926 129.13018516762278" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="309.45667329108613" y="133.68635345610136" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">a</text>
-<path d="M 187.94733192202057 202.6491106406735 Q 315.0 245.0 438.2579348857774 286.0859782952591" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="321.0083275543199" y="223.81273967687184" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">b</text>
-<path d="M 456.75859357850777 87.44486173349864 C 441.058165769135 27.893900599711486, 518.9418342308651 27.893900599711486, 505.5655470636414 84.18934790684851" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="480.0" y="24.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">a, b</text>
-<path d="M 503.24140642149223 332.55513826650133 C 518.9418342308651 392.1060994002885, 441.058165769135 392.1060994002885, 454.4344529363586 335.8106520931515" fill="none" stroke="#1E3A2B" stroke-width="3" marker-end="url(#k)"/>
-<text x="480.0" y="396.0" font-size="22" font-weight="700" fill="#3F6A4B" text-anchor="middle" dominant-baseline="central">a, b</text>
-<circle cx="150" cy="190" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="150" y="190" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">start</text>
-<circle cx="480" cy="120" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<circle cx="480" cy="120" r="33" fill="none" stroke="#1E3A2B" stroke-width="3"/>
-<text x="480" y="120" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">goed</text>
-<circle cx="480" cy="300" r="40" fill="#F5EFE0" stroke="#1E3A2B" stroke-width="3.5"/>
-<text x="480" y="300" font-size="22" font-weight="800" fill="#1B1F1C" text-anchor="middle" dominant-baseline="central">fout</text>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F1D52"/></marker></defs>
+<rect x="-20" y="0" width="800" height="420" fill="#FBF7EC"/>
+<path d="M 48 190 L 106 190" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<path d="M 189.12936500409765 181.69983166579746 Q 315.0 155.0 436.9576984954926 129.13018516762278" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="309.45667329108613" y="133.68635345610136" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">a</text>
+<path d="M 187.94733192202057 202.6491106406735 Q 315.0 245.0 438.2579348857774 286.0859782952591" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="321.0083275543199" y="223.81273967687184" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">b</text>
+<path d="M 456.75859357850777 87.44486173349864 C 441.058165769135 27.893900599711486, 518.9418342308651 27.893900599711486, 505.5655470636414 84.18934790684851" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="480.0" y="24.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">a, b</text>
+<path d="M 503.24140642149223 332.55513826650133 C 518.9418342308651 392.1060994002885, 441.058165769135 392.1060994002885, 454.4344529363586 335.8106520931515" fill="none" stroke="#1F1D52" stroke-width="3" marker-end="url(#k)"/>
+<text x="480.0" y="396.0" font-size="22" font-weight="700" fill="#4A4880" text-anchor="middle" dominant-baseline="central">a, b</text>
+<circle cx="150" cy="190" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="150" y="190" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">start</text>
+<circle cx="480" cy="120" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<circle cx="480" cy="120" r="33" fill="none" stroke="#1F1D52" stroke-width="3"/>
+<text x="480" y="120" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">goed</text>
+<circle cx="480" cy="300" r="40" fill="#FBF7EC" stroke="#1F1D52" stroke-width="3.5"/>
+<text x="480" y="300" font-size="22" font-weight="800" fill="#1F1D52" text-anchor="middle" dominant-baseline="central">fout</text>
 </svg>

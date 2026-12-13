@@ -337,7 +337,7 @@ Heeft minder dan 80% het goed, doe dan slide 12 nog eens samen met voeg_toe.
 - Havo: opdracht 1 en 2
 - Vwo: opdracht 2 en 3a
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -349,7 +349,7 @@ Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5).
 Opdracht 3 en 4 hebben een computer nodig, opstarten telt mee. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat de oude lijst ongemoeid blijft?".
 Huiswerk: havo opdracht 3, vwo 3b en 4.
 -->

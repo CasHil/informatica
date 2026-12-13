@@ -67,13 +67,13 @@ const zin = computed(() => {
 .sw { font-size: 15px; }
 .sw-boven { display: grid; grid-template-columns: 330px 70px 1fr; gap: 10px; align-items: start; }
 .sw-huis { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; border: 3px solid var(--c-forest); border-radius: 8px; padding: 6px; min-height: 150px; }
-.sw-kamer { background: #EDE5D0; border-radius: 4px; padding: 2px 6px; min-height: 56px; display: flex; flex-direction: column; gap: 3px; }
+.sw-kamer { background: #F3EDDD; border-radius: 4px; padding: 2px 6px; min-height: 56px; display: flex; flex-direction: column; gap: 3px; }
 .sw-knaam { font-weight: 900; color: var(--c-forest); }
 .sw-app { background: var(--c-forest); color: var(--c-cream); border-radius: 4px; padding: 1px 6px; animation: sw-in 0.3s ease both; font-size: 14px; }
 .sw-rob { grid-column: 1 / 3; text-align: center; background: var(--c-moss); }
-.sw-pijl { align-self: center; text-align: center; font-size: 14px; color: #625F55; }
+.sw-pijl { align-self: center; text-align: center; font-size: 14px; color: #5F5D84; }
 .sw-pijl.is-aan { color: var(--c-forest); font-weight: 700; }
-.sw-data { background: #EDE5D0; border-radius: var(--r-sm); padding: 6px 12px; min-height: 150px; }
+.sw-data { background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 12px; min-height: 150px; }
 .sw-titel { font-weight: 900; color: var(--c-forest); font-size: 18px; margin-bottom: 3px; }
 .sw b { font-weight: 900; color: var(--c-forest); }
 .sw-rij { border-top: 1px solid var(--c-sage); padding: 2px 0; animation: sw-in 0.3s ease both; }

@@ -1,8 +1,8 @@
 # Antwoorden D1.26: Klassen en objecten
 
-Alle code is uitgevoerd met Python 3.13. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat op oudere versies anders is, staat in het lesplan bij Materiaal.
+Alle code is uitgevoerd met Python 3.13 en opnieuw met 3.15. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat op oudere versies anders is, staat in het lesplan bij Materiaal.
 
-## Ontdekken
+## Opdracht 1
 
 **a.** (T1)
 
@@ -21,17 +21,21 @@ Daarna stopt het programma met een foutmelding. De laatste regel daarvan is `Key
 def maak_speler(naam):
     speler = {"naam": naam, "levens": 3}
     return speler
+```
 
+Ook goed: `return {"naam": naam, "levens": 3}` op één regel. De sleutels staan nu op één plek. Elke speler die met deze functie wordt gemaakt, heeft dezelfde sleutels.
+
+**d.** (T1)
+
+```python
 noor = maak_speler("Noor")
 daan = maak_speler("Daan")
 yara = maak_speler("Yara")
 ```
 
-Ook goed: `return {"naam": naam, "levens": 3}` op één regel. De sleutels staan nu op één plek. Elke speler die met deze functie wordt gemaakt, heeft dezelfde sleutels.
+**e.** (I) Ze krijgen allebei een speler als eerste (en enige) parameter, en doen iets met de gegevens van die ene speler. Het zijn functies van een speler. `maak_speler` hoort er ook bij: die maakt een speler.
 
-**d.** (I) Ze krijgen allebei een speler als eerste (en enige) parameter, en doen iets met de gegevens van die ene speler. Het zijn functies van een speler. `maak_speler` hoort er ook bij: die maakt een speler.
-
-## Opdracht 1
+## Opdracht 2
 
 **a.** (T1)
 
@@ -62,7 +66,7 @@ De kaart van `noor`: 3, na twee keer `raak` 1, na `genees(5)` 6. De kaart van `d
 
 Veelgemaakte fouten: `6 3` (vergeten dat `daan.raak()` de kaart van daan verandert) en `5 2` (`genees(5)` gelezen als "zet de levens op 5").
 
-## Opdracht 2
+## Opdracht 3
 
 **a.** (T1) Twee objecten. Na regel 14:
 
@@ -84,9 +88,9 @@ Bo eet twee keer: 5, 3, 1. Mik eet één keer: 5, 3.
 
 **d.** (I) `__init__` van `Huisdier` heeft naast `self` twee parameters, `naam` en `soort`. Er is maar één waarde meegegeven, dus `soort` krijgt geen waarde. Python maakt het object dan niet.
 
-Dit is handiger dan bij Yara, omdat de fout nu meteen komt op de regel waar hij is gemaakt. Bij de dictionary ging het maken goed en kwam de melding pas later, op een andere regel. Een huisdier zonder soort kan niet eens ontstaan.
+**e.** (I) Dit is handiger dan bij Yara, omdat de fout nu meteen komt op de regel waar hij is gemaakt. Bij de dictionary ging het maken goed en kwam de melding pas later, op een andere regel. Een huisdier zonder soort kan niet eens ontstaan.
 
-## Opdracht 3
+## Opdracht 4
 
 **a.** (T2) en **b.** (T2)
 
@@ -121,7 +125,7 @@ Veelgemaakte fouten:
 - `self.saldo = 0` vergeten in `__init__`. Dan geeft de eerste `stort` een `AttributeError: 'Rekening' object has no attribute 'saldo'`.
 - De vergelijking `bedrag < self.saldo`: dan kun je niet precies je hele saldo opnemen.
 
-**c.** (T1)
+**c.** (T1) en **d.** (T1)
 
 ```python
     def overzicht(self):
@@ -142,9 +146,9 @@ Rekening van Sam: 30 euro
 
 Elk object heeft zijn eigen `saldo`. De dubbele punt plak je met `+` aan de naam vast; met een komma zou er een spatie voor komen.
 
-## Opdracht 4
+## Opdracht 5
 
-**a.** (T2), **b.** (T2), **c.** (T1) en **d.** (T1).
+**a.** (T2), **b.** (T2), **c.** (T2), **d.** (T1) en **e.** (T1).
 
 ```python
 class Nummer:
@@ -185,14 +189,13 @@ In `toon` roept het object een eigen methode aan: `self.minuten()`. Wie daar `mi
 
 De lus is dezelfde als in D1.17. Het verschil: `nummer["titel"]` is `nummer.titel` geworden, en het object kan zelf iets doen (`nummer.toon()`).
 
-## Opdracht 5
+## Opdracht 6
 
-**a.** (I)
+**a.** (I) Nee. Er komt `-10` op het scherm. Python verbiedt niemand om een attribuut van buiten de klasse te veranderen.
 
-1. Nee. Er komt `-10` op het scherm. Python verbiedt niemand om een attribuut van buiten de klasse te veranderen.
-2. `-2`: 3 min 5.
-3. De aangepaste methode staat hieronder. De regel "nooit onder 0" staat nu op één plek. Iedereen die `raak` aanroept, houdt zich er vanzelf aan. Zonder methode moet elke plek in het programma die een leven afhaalt, zelf aan de regel denken.
-4. Buiten de klasse verander je een attribuut niet rechtstreeks. Je gebruikt de methoden. Het is een afspraak: Python dwingt hem niet af.
+**b.** (T1) `-2`: 3 min 5.
+
+**c.** (I)
 
 ```python
     def raak(self):
@@ -200,41 +203,19 @@ De lus is dezelfde als in D1.17. Het verschil: `nummer["titel"]` is `nummer.tite
             self.levens = self.levens - 1
 ```
 
-**b.** (I) Er komt `3` op het scherm. `noor.leven = 2` maakt stil een nieuw attribuut `leven` op de kaart van noor. Het attribuut `levens` blijft 3. Dat is dezelfde soort fout als bij Yara: een toekenning aan een naam die nog niet bestaat, maakt die naam aan.
+De regel "nooit onder 0" staat nu op één plek. Iedereen die `raak` aanroept, houdt zich er vanzelf aan. Zonder methode moet elke plek in het programma die een leven afhaalt, zelf aan de regel denken.
 
-Een klasse beschermt tegen een object dat scheef wordt gemaakt: `__init__` geeft elk object dezelfde attributen, en wie een waarde vergeet, krijgt meteen een melding. Een klasse beschermt niet tegen een tikfout in een toekenning aan een attribuut. Lezen van een attribuut dat niet bestaat geeft wel een melding (`AttributeError`), net als een `KeyError` bij een dictionary.
+**d.** (I) Buiten de klasse verander je een attribuut niet rechtstreeks. Je gebruikt de methoden. Het is een afspraak: Python dwingt hem niet af.
 
-**c.** (T2) Zonder `__str__` print Python iets als `<__main__.Speler object at 0x7f41...>`: de klasse en de plek in het geheugen. Met `__str__` komt er `Noor (3 levens)`.
+**e.** (T1) Er komt `3` op het scherm.
 
-`print` vraagt het object om een tekst, en Python roept daarvoor `__str__` aan. De andere methode die Python zelf aanroept is `__init__`. Aan de twee streepjes voor en na de naam zie je dat een methode zo'n vaste rol heeft.
+**f.** (I) `noor.leven = 2` maakt stil een nieuw attribuut `leven` op de kaart van noor. Het attribuut `levens` blijft 3. Dat is dezelfde soort fout als bij Yara: een toekenning aan een naam die nog niet bestaat, maakt die naam aan.
 
-## Opdracht 6
+**g.** (I) Een klasse beschermt tegen een object dat scheef wordt gemaakt: `__init__` geeft elk object dezelfde attributen, en wie een waarde vergeet, krijgt meteen een melding. Een klasse beschermt niet tegen een tikfout in een toekenning aan een attribuut. Lezen van een attribuut dat niet bestaat geeft wel een melding (`AttributeError`), net als een `KeyError` bij een dictionary.
 
-**a.** (T2) en **b.** (T1)
+**h.** (T1) Iets als `<__main__.Speler object at 0x7f41...>`: de klasse en de plek in het geheugen. Het getal verschilt per keer.
 
-```python
-import random
-
-class Dobbelsteen:
-    def __init__(self, zijden):
-        self.zijden = zijden
-        self.worpen = 0
-
-    def gooi(self):
-        self.worpen = self.worpen + 1
-        return random.randint(1, self.zijden)
-
-zes = Dobbelsteen(6)
-twintig = Dobbelsteen(20)
-print(zes.gooi())
-print(zes.gooi())
-print(twintig.gooi())
-print(zes.worpen, twintig.worpen)
-```
-
-De eerste drie regels van de uitvoer zijn elke keer anders. De laatste regel is altijd `2 1`.
-
-**c.** (I) Elke dobbelsteen telt zijn eigen worpen. Met gewone variabelen heb je er voor elke dobbelsteen een nodig (`worpen_zes`, `worpen_twintig`, ...), en moet je bij elke worp zelf de goede ophogen. Met tien dobbelstenen zijn dat tien variabelen en tien plekken waar het mis kan gaan. Als attribuut hoort de teller bij het object en houdt `gooi` hem zelf bij.
+**i.** (T2) Met `__str__` komt er `Noor (3 levens)`. `print` vraagt het object om een tekst, en Python roept daarvoor `__str__` aan. De andere methode die Python zelf aanroept is `__init__`. Aan de twee streepjes voor en na de naam zie je dat een methode zo'n vaste rol heeft.
 
 ## Opdracht 7
 

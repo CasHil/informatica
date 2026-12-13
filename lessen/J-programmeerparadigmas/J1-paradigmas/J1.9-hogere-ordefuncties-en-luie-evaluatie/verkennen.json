@@ -18,15 +18,15 @@
         "uitleg": "Vraagt het recept om het volgende element. Pas dan wordt dat ene element uitgerekend."
       }
     ],
-    "intro": "Rekent een programma alles meteen uit, of pas als het resultaat nodig is? Python rekent bij `map` pas uit als je erom vraagt: dat heet lui rekenen. Links staat de code, met de regel die nu draait. Rechts zie je de vakjes en wat het programma afdrukt. De functie `kwadraat` drukt \"reken\" af, zodat je ziet wanneer hij echt draait. Klik op **Volgende** en let op het moment waarop \"reken\" op het scherm komt.",
+    "intro": "Links staat de code, rechts zie je de vakjes en wat het programma afdrukt. `kwadraat` drukt \"reken\" af, zodat je ziet wanneer hij echt draait. Klik op **Volgende** en let op het moment waarop \"reken\" op het scherm komt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: staat \"reken\" al op het scherm nadat `map(...)` is uitgevoerd? Klik daarna tot regel 6.",
         "antwoord": "Nee. Er staat alleen \"klaar met map\". `map` maakt een recept en rekent nog niets uit."
       },
       {
-        "vraag": "Wanneer draait `kwadraat` voor het eerst, en voor welk getal?",
-        "antwoord": "Bij de eerste `next(m)`: dan komt \"reken 1\" op het scherm, en daarna de uitkomst 1. Pas als je erom vraagt, wordt er gerekend."
+        "vraag": "Bij welke regel draait `kwadraat` voor het eerst?",
+        "antwoord": "Bij de eerste `next(m)`: dan komt \"reken 1\" op het scherm, en daarna de uitkomst 1."
       },
       {
         "vraag": "Waarom is de uitvoer van `list(m)` alleen [9], en niet [1, 4, 9]?",
@@ -37,7 +37,7 @@
         "antwoord": "Drie keer, voor 1, 2 en 3, en elke keer pas op het moment dat het resultaat nodig is."
       }
     ],
-    "kern": "Lui rekenen betekent dat je pas uitrekent wat je nodig hebt. map maakt eerst een recept, en pas bij next of list wordt er gerekend."
+    "kern": "Lui rekenen betekent: pas uitrekenen wat je nodig hebt. `map` maakt eerst een recept, en pas bij `next` of `list` wordt er gerekend."
   },
   {
     "component": "PijplijnSpoor",
@@ -57,7 +57,7 @@
         "uitleg": "Een functie die uit de keten het gevraagde aantal uitkomsten haalt en dan stopt."
       }
     ],
-    "intro": "Met lui rekenen kun je een heel lange reeks gebruiken zonder alles uit te rekenen. Je wilt de eerste drie kwadraten die groter zijn dan 50, uit alle getallen van 1 tot een miljoen. De keten heeft een getal uit `range`, dan `kwadraat`, dan de test `groter_dan_50`, en `neem` stopt na drie uitkomsten. Bovenaan staan de tellers die laten zien hoe vaak er is gerekend. Klik op **Volgende** om het volgende getal door de keten te sturen.",
+    "intro": "Je zoekt de eerste drie kwadraten groter dan 50, uit alle getallen van 1 tot een miljoen. Bovenaan tellen twee tellers hoe vaak er is gerekend. Klik op **Volgende** om het volgende getal door de keten te sturen.",
     "onderschriften": [
       "De keten: een getal uit range(1, 1000000), dan kwadraat, dan groter_dan_50. neem(…, 3) stopt na drie uitkomsten. Er is nog niets gerekend: beide tellers staan op 0.",
       "Het getal 1 gaat door kwadraat en geeft 1. Dat is niet groter dan 50, dus 1 valt af en de keten vraagt om het volgende getal. Beide tellers staan op 1.",
@@ -95,7 +95,7 @@
       },
       {
         "vraag": "Zet bij **Probeer zelf** het aantal uitkomsten op 1. Hoe vaak rekent `kwadraat` nu?",
-        "antwoord": "8 keer: het stopt bij 8, de eerste uitkomst. Elke uitkomst die je erbij wilt, kost een paar berekeningen extra."
+        "antwoord": "8 keer: de keten stopt bij 8, de eerste uitkomst."
       }
     ],
     "kern": "Bij lui rekenen gaat elk element één voor één door de hele keten en stopt de keten zodra er genoeg uitkomsten zijn. Daardoor reken je maar een klein deel uit."
@@ -119,7 +119,7 @@
         "uitleg": "Een reeks die haar elementen één voor één maakt, pas als erom wordt gevraagd. Ze kan zelfs oneindig lang zijn."
       }
     ],
-    "intro": "Een gewone functie begint bij elke aanroep van voren af aan. Met `yield` kan een functie ook halverwege pauzeren en later verdergaan. Zo maak je zelf een luie reeks. Links staat `telwerk`, een functie die voor altijd door kan tellen. Rechts zie je de vakjes en wat er op het scherm komt. Klik op **Volgende** en let op wat er met het vakje **n** gebeurt als de functie pauzeert en weer verder gaat.",
+    "intro": "Met `yield` kan een functie halverwege pauzeren en later verdergaan. Links staat `telwerk`, een functie die eindeloos doortelt. Klik op **Volgende** en let op wat er met het vakje **n** gebeurt als de functie pauzeert.",
     "opdrachten": [
       {
         "vraag": "Draait `telwerk` al bij `t = telwerk()`?",
@@ -130,7 +130,7 @@
         "antwoord": "Het vakje n blijft staan, met zijn waarde. Bij een gewone functie verdwijnt alles na `return`."
       },
       {
-        "vraag": "Waar begint de functie bij de tweede `next(t)`, en wat wordt n?",
+        "vraag": "Waar gaat de functie verder bij de tweede `next(t)`?",
         "antwoord": "Niet bovenaan, maar verder na de `yield`. n was 1 en wordt 2, en de uitvoer is 2."
       },
       {
@@ -154,7 +154,7 @@
         "uitleg": "Twee waarden die ja en nee betekenen. True is waar, False is niet waar."
       }
     ],
-    "intro": "Een functie kan ook een andere functie teruggeven. De functie `groter_dan(grens)` is een fabriek: hij maakt een machine die test of een getal groter is dan de grens. Elke machine onthoudt de grens waarmee hij gemaakt is, ook als de fabriek al klaar is. Klik op **Volgende** om twee machines te maken en ze daarna te gebruiken. Let op de grens in elke machine.",
+    "intro": "De functie `groter_dan(grens)` is een fabriek: hij maakt een machine die test of een getal groter is dan de grens. Klik op **Volgende** om twee machines te maken en te gebruiken. Let op de grens in elke machine.",
     "onderschriften": [
       "Links de fabriek groter_dan(grens): een functie die machines maakt. Rechts komen de machines. Er zijn er nog geen.",
       "boven_50 = groter_dan(50): de fabriek maakt een machine met de grens 50 erin. De machine test of een getal groter is dan 50.",
@@ -173,7 +173,7 @@
         "antwoord": "True en False: 64 is groter dan 50, 30 niet."
       },
       {
-        "vraag": "En wat geeft `boven_10(30)`? Waarom is dat anders dan `boven_50(30)`?",
+        "vraag": "Waarom geeft `boven_10(30)` iets anders dan `boven_50(30)`?",
         "antwoord": "True: 30 is groter dan 10. Elke machine onthoudt zijn eigen grens, ook als de fabriek al klaar is."
       }
     ],

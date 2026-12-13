@@ -14,7 +14,6 @@ Tabellen en hun verbanden
 <!--
 Les C5.1. Vorige les in dit domein: C3.2 (representaties vergelijken). Volgende les: C5.2 (SELECT en WHERE).
 Klaarleggen: wisbordjes en stiften, werkblad C5.1 (één per leerling, met de drie tabellen en de platte lijst op papier), exit-tickets.
-Alle namen en cijfers zijn verzonnen.
 -->
 
 ---
@@ -317,19 +316,19 @@ Heeft minder dan 80% het goed, doe dan eerst nog één cijfer samen (cijfer 6) v
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 5
-- Eerst twee minuten zonder hulp
-- Hulp: kaart, buur, docent. Klaar: opdracht 6
+- Havo: opdracht 3, 4a tot en met 4c
+- Vwo: opdracht 3, 4a tot en met 4c, 5a, 5b
+- Eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik. Klaar: opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst cijfer 6 en 13 klassikaal.
-De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
+De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat de nummers kloppen?"
-Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3 en opdracht 5 (7 minuten: 4a tot en met 4c en 5e, 5f).
-Opdracht 4d, 5g en 6 zijn huiswerk of extra; opdracht 6 heeft een computer nodig.
+Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3, 4a tot en met 4c en 5a, 5b (7 minuten).
+Opdracht 4d (havo) en 5c (vwo) zijn huiswerk. Opdracht 6 is extra en heeft een computer nodig.
 -->
 
 ---

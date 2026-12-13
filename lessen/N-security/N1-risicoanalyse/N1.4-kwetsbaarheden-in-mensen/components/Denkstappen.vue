@@ -30,8 +30,8 @@ const klik = computed(() => $clicks.value ?? 0)
 .ds { margin-top: 6px; }
 .slidev-layout p.ds-geval { font-size: 22px; font-weight: 700; background: var(--c-sage); border-radius: var(--r-sm); padding: 8px 16px; margin: 0 0 8px; max-width: 848px; }
 .ds-stap { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 5px 0; opacity: 0; transition: opacity 0.35s; border-bottom: 1px solid var(--c-sage); }
-.ds-stap.is-open { opacity: 1; color: #625F55; border-bottom-style: dashed; }
-.ds-stap.is-open .ds-vraag { color: #625F55; }
+.ds-stap.is-open { opacity: 1; color: #5F5D84; border-bottom-style: dashed; }
+.ds-stap.is-open .ds-vraag { color: #5F5D84; }
 .ds-stap.is-nu { opacity: 1; }
 .ds-vraag { font-size: 20px; font-weight: 900; color: var(--c-forest); }
 .ds-antwoord { font-size: 20px; line-height: 1.2; }

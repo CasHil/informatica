@@ -1,6 +1,6 @@
 # Antwoorden R2.6: Eindopdracht: een vraag uit een ander vak
 
-Alle getallen zijn uitgevoerd met Python 3.13, met de modellen uit de antwoorden van R2.5 (model A met `random.seed(s)` voor s van 1 tot 20; de rest heeft geen toeval).
+Alle getallen zijn nagerekend met Python 3.15, met de modellen uit de antwoorden van R2.5 (model A met `random.seed(s)` voor s van 1 tot 20; de rest heeft geen toeval).
 
 ## Slides: antwoorden op de wisbordvragen
 
@@ -19,11 +19,16 @@ Alle getallen zijn uitgevoerd met Python 3.13, met de modellen uit de antwoorden
 
 ## RTTI van het werkblad
 
-Het werkblad heeft stappen in plaats van opdrachtletters. Stap 1 (mijlpaal 2 laten aftekenen): (T1). Stap 2 (vraag en proefplan): (T2), een nieuwe vraag bij het eigen model. Stap 3 (proeven en tabel): (T2). Stap 4 (conclusie): (T2); de aanname bij vwo: (I). Stap 5 (verslag): (T2).
+- Opdracht 1 (mijlpaal 2 laten aftekenen): T1.
+- Opdracht 2 (vraag en proefplan): T2, een nieuwe vraag bij het eigen model.
+- Opdracht 3 (proef en tabel): T2.
+- Opdracht 4 (vwo, tweede proef): T2.
+- Opdracht 5 (conclusie): T2; de aanname bij vwo: I.
+- Opdracht 6 (verslag): T2.
 
 ## Voorbeeldvragen per model, met antwoord
 
-Een leerling mag een eigen vraag kiezen. Dit zijn de vragen die de les voor elk model laat zien; ze bewijzen dat elk model in de les een antwoord kan geven. Het eerste is steeds de vraag, daarna wat verandert, wat gelijk blijft, wat je meet en het antwoord.
+Een leerling mag een eigen vraag kiezen. Deze vragen laten zien dat elk model in de les een antwoord kan geven. Gebruik ze als een leerling vastzit.
 
 | Model | Vraag | Verander | Gelijk | Meet | Antwoord |
 | --- | --- | --- | --- | --- | --- |
@@ -41,7 +46,7 @@ Opmerkingen bij de tabel:
 - **A:** het antwoord is een gemiddelde over 20 runs (seed 1 tot 20). De spreiding laat zien waarom je herhaalt: bij kans 0,1 geven de 20 runs 6 tot 8 stappen. Bij begin 200, 1000 en 5000 atomen is het gemiddelde 7,15, 7,1 en 7,0: het begin doet er nauwelijks toe, een goede vraag voor vwo.
 - **B:** de tijd stijgt met een tot twee jaar per verdubbeling van de plaats, en daalt als de groei groter is. Bij begin 5, 20 en 100 konijnen: 17, 13 en 9 jaar. Bij groei boven 2 gaat het model heen en weer springen (zie antwoorden R2.5): dat is een eigenschap van het model, een goed punt voor "wat het model niet kan".
 - **C:** met g = 3,7 (andere planeet, zelfde c) komt het model op 34,0 m/s, met g = 24,8 op 88,0 m/s. Een echte springer heeft op een andere planeet ook een andere luchtweerstand: een model dat dit negeert is een vereenvoudiging, geen waarheid.
-- **D:** het model heeft geen toeval, dus één run is genoeg. Wie toch herhaalt, krijgt elke keer hetzelfde en doet dat niet voor niets: dat is een goede opmerking bij het onderdeel "herhaling".
+- **D:** het model heeft geen toeval, dus één run is genoeg. Wie toch herhaalt en ziet dat er steeds hetzelfde uitkomt, mag dat bij "herhaling" opschrijven.
 - **E:** het model is geen medisch advies. Het dal (het laagste uitvoerpunt in het laatste interval) is bij interval 8 gelijk aan 44,1 mg.
 
 ## Een conclusie op de drie niveaus (model B)
@@ -87,14 +92,14 @@ Voorwaarden voor een cijfer:
 
 ## Individueel en samen
 
-- Modelkaart en model (25) en controle (10) maakt het tweetal samen: beiden krijgen dezelfde niveaus. Laat het gesprek zien dat één partner zijn eigen code niet kan uitleggen, dan krijgt die partner voor deze twee onderdelen een eigen niveau (maximaal 1).
+- Modelkaart en model (25) en controle (10) maakt het tweetal samen: beiden krijgen dezelfde niveaus. Kan een partner in het gesprek de eigen code niet uitleggen, dan krijgt die partner voor deze twee onderdelen een eigen niveau (maximaal 1).
 - Vraag, proeven, conclusie, verslag en gesprek zijn individueel. Twee partners hebben dus verschillende vragen en verslagen op hetzelfde model.
 - Identieke verslagen van twee partners: een gesprek met beiden voor er een cijfer komt.
 
 ## Eigen werk en hulp (ook van een taalmodel)
 
 - Toegestaan: hulp van de partner bij het model, een voorbeeld uit de les, een uitleg van een website of een taalmodel.
-- Voorwaarde: de leerling schrijft in het logboek en onderaan het verslag waarvoor hij hulp had, en kan de code uitleggen.
+- Voorwaarde: de leerling schrijft in het logboek en onderaan het verslag waarvoor de hulp was, en kan de code uitleggen.
 - Niet toegestaan: werk overschrijven; een programma of verslag laten schrijven door een ander of door een taalmodel zonder dat de leerling het kan uitleggen.
 - Een verslag of programma dat de leerling in het gesprek niet kan uitleggen: niveau 0 voor het gesprek en eerst een nieuw gesprek.
 

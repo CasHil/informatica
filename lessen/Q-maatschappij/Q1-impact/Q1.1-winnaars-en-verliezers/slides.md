@@ -14,7 +14,7 @@ Elke techniek heeft ze
 <!--
 Les Q1.1, de eerste les van keuzethema Q. Vorige les in het curriculum: geen (Q start hier; de kern is af, F2 en F3 zijn de directe voorkennis). Volgende les: Q1.2 (werk, economie en automatisering).
 Klaarleggen: wisbordjes en stiften, werkblad Q1.1 (één per leerling), exit-tickets.
-Geen computer nodig. De Lindewijk, FlitsMarkt en alle personen zijn verzonnen.
+Geen computer nodig.
 -->
 
 ---
@@ -58,7 +58,7 @@ layout: statement
 De Lindewijk heeft een drukke hoofdweg en een rustige woonstraat.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). De Lindewijk is verzonnen. "Tien bestuurders rijden elke ochtend dezelfde kant op. De hoofdweg staat vol: 30 minuten. De woonstraat ernaast is leeg, maar langer om te rijden. Dan komt er een app die elke dag de snelste route zoekt."
+ONTDEKKEN (0:03 tot 0:04). "Tien bestuurders rijden elke ochtend dezelfde kant op. De hoofdweg staat vol: 30 minuten. De woonstraat ernaast is leeg, maar langer om te rijden. Dan komt er een app die elke dag de snelste route zoekt."
 Ik zeg nog niets over winnaars of verliezers.
 -->
 
@@ -86,7 +86,7 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:06 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Ik klik ongeveer elke minuut. Voordat ik klik, vraag ik de klas: "Wat gebeurt er met de tijd?"
-Model (verzonnen getallen): hoofdweg = 10 + 2 keer het aantal auto's erop, woonstraat = 12 + het aantal auto's erin. Een bestuurder met de app kiest de snelste route.
+Model: hoofdweg = 10 + 2 keer het aantal auto's erop, woonstraat = 12 + het aantal auto's erin. Een bestuurder met de app kiest de snelste route.
 Klik 0: niemand heeft de app, 30 minuten voor iedereen, de woonstraat is leeg.
 Klik 1: één app, die bestuurder doet er 13 minuten over, de overige negen 28. Dus ook wie de app niet heeft, wint twee minuten. Ik vraag: "Waarom?" (er staat een auto minder op de hoofdweg).
 Klik 2: drie apps, 15 en 24 minuten.
@@ -145,7 +145,7 @@ clicks: 3
 .wl { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .wl-kop, .wl-rij { display: grid; grid-template-columns: 330px 220px 1fr; gap: 14px; align-items: center; }
 .wl-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.wl-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
+.wl-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
 .wl-rij b { color: var(--c-forest); }
 .wl-hoog { background: var(--c-sunflower); }
 .wl-hoog b { color: var(--c-ink); }
@@ -199,7 +199,7 @@ clicks: 3
 .bn-kol h3 { font-size: 28px; color: var(--c-forest); margin: 0 0 4px; }
 .bn-kol p { font-size: 22px; margin: 0; color: var(--c-moss); }
 .bn-vb { display: flex; flex-direction: column; gap: 10px; }
-.bn-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 18px; font-size: 24px; }
+.bn-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 18px; font-size: 24px; }
 .bn-rij b { color: var(--c-forest); }
 .bn-slecht { background: var(--c-sunflower); }
 .bn-slecht b { color: var(--c-ink); }
@@ -245,7 +245,7 @@ clicks: 3
 
 <style>
 .kt { display: flex; flex-direction: column; gap: 34px; margin-top: 22px; }
-.kt-s { position: relative; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; width: 640px; }
+.kt-s { position: relative; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; width: 640px; }
 .kt-s + .kt-s { margin-left: 0; }
 .kt-s:not(:last-child)::after { content: 'dus ↓'; position: absolute; left: 24px; bottom: -30px; font-size: 22px; font-weight: 900; color: var(--c-moss); }
 .kt-hoog { background: var(--c-sunflower); }
@@ -294,19 +294,19 @@ clicks: 4
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.vd-rij { display: grid; grid-template-columns: 430px 1fr; gap: 14px; background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; line-height: 1.3; }
+.vd-rij { display: grid; grid-template-columns: 430px 1fr; gap: 14px; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; line-height: 1.3; }
 .vd-rij b { color: var(--c-forest); }
 .vd-zeker { background: var(--c-sunflower); color: var(--c-ink); }
 .vd-zeker b { color: var(--c-ink); }
 </style>
 
 <!--
-VOORDOEN, hardop denken (0:24 tot 0:28). FlitsMarkt is verzonnen. Elke klik is één denkstap, steeds de vier vragen in dezelfde volgorde.
+VOORDOEN, hardop denken (0:24 tot 0:28). Elke klik is één denkstap, steeds de vier vragen in dezelfde volgorde.
 Klik 1: "Wie gebruikt het? Mensen die geen zin hebben in de winkel. Ze winnen tijd. Dat is waarvoor FlitsMarkt is gemaakt: het bedoelde effect."
 Klik 2: "Nu de vraag die ik niet mag vergeten: wie gebruikt het niet, maar merkt het wel? De kleine winkel verliest klanten. Voetgangers hebben meer fietsen op de stoep. Zij hebben niet gekozen."
 Klik 3: "Wat was niet de bedoeling? Bezorgers krijgen tien minuten. Dat geeft haast. Niemand bij FlitsMarkt wil ongelukken, dus dit is een neveneffect."
 Klik 4: "Ik schrijf de keten op: tien minuten beloven, dus haast, dus racen over de stoep. Zo verklaar ik het effect: ik ga terug van het gevolg naar de oorzaak."
-Ik zeg erbij: FlitsMarkt is verzonnen. Of dit in het echt gebeurt, kun je onderzoeken; dit is een voorbeeld van de vier vragen. Vanaf klik 3 zegt de klas de vraag zelf.
+Ik zeg erbij: of dit in het echt gebeurt, kun je onderzoeken; dit is een voorbeeld van de vier vragen. Vanaf klik 3 zegt de klas de vraag zelf.
 -->
 
 ---
@@ -336,7 +336,7 @@ Heeft minder dan 80% het goed, dan maken we opdracht 2a samen af met de vier vra
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4, 5a, 5b, 5c
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -348,7 +348,7 @@ Klaar? Dan maak je opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2a klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
 Havo: opdracht 3 (5 minuten), opdracht 4 (5 minuten). Vwo: opdracht 4 (4 minuten), opdracht 5a tot en met 5c (6 minuten); 5d is huiswerk. Opstarten en materiaal pakken kost één tot twee minuten. Reken niet meer in.
 Opdracht 6 is huiswerk, ongeveer 10 minuten, niet inleveren. Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe weet je dat schakel 3 uit schakel 2 volgt?"
 -->
@@ -357,14 +357,14 @@ Opdracht 6 is huiswerk, ongeveer 10 minuten, niet inleveren. Ik loop rond en beg
 
 # Wat neem je mee uit deze les?
 
-Over een slimme videodeurbel (verzonnen).
+Over een slimme videodeurbel die ook de straat filmt.
 
 1. Een winnaar en een verliezer, geen gebruikers
 2. Een bedoeld effect en een neveneffect
 3. Een keten van drie schakels
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen, over de slimme videodeurbel (verzonnen: je ziet wie er aanbelt, de bel filmt ook een stuk van de straat): 1 Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1) 2 Noem een bedoeld effect en een neveneffect. (doel 2) 3 Schrijf een keten van drie schakels die een effect verklaart. (doel 3)
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen, over de slimme videodeurbel (je ziet wie er aanbelt, de bel filmt ook een stuk van de straat): 1 Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1) 2 Noem een bedoeld effect en een neveneffect. (doel 2) 3 Schrijf een keten van drie schakels die een effect verklaart. (doel 3)
 Goed: 1 winnaar: een buurman die minder last heeft van inbrekers in de straat (kan; of het zo is, is te onderzoeken); verliezer: een voorbijganger of buurman die gefilmd wordt zonder het te kiezen. De bewoner zelf en het bedrijf dat de deurbel verkoopt tellen niet. 2 bedoeld: zien wie er aanbelt en inbrekers afschrikken; neven: buren en voorbijgangers worden gefilmd. 3 bijvoorbeeld: de deurbel filmt de straat, dus buren voelen zich bekeken, dus ruzie of wantrouwen in de straat.
 Ik sorteer de briefjes na de les op vraag 1: noemt de leerling nog steeds alleen gebruikers? Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan geef ik aan het begin van Q1.2 één extra voorbeeld van een groep die niet gebruikt maar wel merkt.
 -->

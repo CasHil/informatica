@@ -14,7 +14,7 @@ Honderd mensen, één zieke, en toeval
 <!--
 Les R2.1. Vorige les: R1.4 Toeval in een model. Volgende les: R2.2 Eenvoudige regels, ingewikkeld gedrag.
 Ik leg klaar: wisbordjes en stiften, werkblad R2.1 (één per leerling), het bestand epidemie.py (zet het op de leeromgeving of deel het uit; typen kost te veel tijd), exit-tickets.
-Dit is een model met verzonnen getallen, geen echte ziekte.
+De getallen in dit model horen bij geen echte ziekte.
 -->
 
 ---
@@ -78,7 +78,7 @@ Eén klik per punt. Daarna meteen door naar de regels van de epidemie.
 - Hersteld betekent: niet meer besmetbaar
 
 <!--
-ONTDEKKEN (0:05 tot 0:06). Ik lees de vier regels voor. Het zijn verzonnen getallen, geen echte ziekte, en dat is een aanname van het model (R1.1). Een run is één keer de simulatie draaien (in R1.4 heette dat een rit). De ontmoetingen zijn willekeurig: iedereen kan iedereen tegenkomen.
+ONTDEKKEN (0:05 tot 0:06). Ik lees de vier regels voor. De getallen horen bij geen echte ziekte; dat is een aanname van het model (R1.1). Een run is één keer de simulatie draaien (in R1.4 heette dat een rit). De ontmoetingen zijn willekeurig: iedereen kan iedereen tegenkomen.
 Ik vraag: "Welke regels bevatten toeval?" De kans op besmetting en de kans op herstel (de ontmoetingen zelf ook).
 -->
 
@@ -189,7 +189,7 @@ clicks: 7
 
 <!--
 VOORDOEN, hardop denken (0:18 tot 0:26). Acht mensen, 2 ontmoetingen per besmette, kans op besmetting 0,5 en kans op herstel 0,2. Alleen zijn de getallen kleiner dan in het echte model.
-Bovenste rij: gisteren. Onderste rij: de kopie waar ik de nieuwe toestand in schrijf. Zwarte rand: wie nu aan de beurt is. Dikke rand met afgeronde hoeken: met wie hij praat. Ik gooi alleen bij een gezonde: de worp moet kleiner zijn dan de kans.
+Bovenste rij: gisteren. Onderste rij: de kopie waar ik de nieuwe toestand in schrijf. Donkere rand: wie nu aan de beurt is. Dikke rand met afgeronde hoeken: met wie hij praat. Ik gooi alleen bij een gezonde: de worp moet kleiner zijn dan de kans.
 Bij klik 0: "Gisteren: 2 en 5 zijn besmet, 7 is hersteld. De onderste rij is een kopie. Ik lees steeds uit de bovenste rij en schrijf in de onderste."
 Bij klik 1: "Besmette 2 ontmoet 3. Is 3 gezond? Ja. Dan gooi ik: 0,08. Is dat kleiner dan 0,5? Ja. 3 wordt besmet, in de onderste rij."
 Bij klik 2: "2 ontmoet 7. Is 7 gezond? Nee, hersteld. Dan gooi ik niet en er gebeurt niets."
@@ -270,7 +270,7 @@ besmet: 1, 2, 2, 2, 3, 5, 6, 7, 6, 7, 10, 11, 17, 22, 31, 26, ...
 <!--
 UITLEG stap 3 (0:30 tot 0:33). Eén nieuw idee: de dag herhalen en per dag opschrijven hoeveel er besmet zijn. Dat is de lus uit R1.3: de toestand is de lijst, de modelregel is dag(), de tijdstap is één dag en staat vast.
 ["V"] * AANTAL maakt een lijst met honderd keer "V". Dan wordt mens 0 besmet. count telt hoe vaak "B" voorkomt.
-Ik klik: de eerste zestien waarden van run 1 uit de grafiek (seed 5). Dat zijn de punten van de gele lijn die ze net zagen.
+Ik klik: de eerste zestien waarden van run 1 uit de grafiek (seed 5). Dat is het gele vlak van de eerste run die ze net zagen.
 Dat doe ik bewust nog niet: het gemiddelde of een grafiek tekenen (dat komt in R2.3 en R2.4).
 -->
 
@@ -310,9 +310,9 @@ Ik zeg erbij: "Eén run zegt weinig. Twintig is beter. Met 1000 weet je het veel
 
 # Draai nu zelf het model
 
-- Alle routes: opdracht 1 en 2
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Iedereen: opdracht 1 en 2
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 - Klaar? Havo opdracht 3, vwo opdracht 4
 
 <Timer :minuten="9" />
@@ -320,7 +320,7 @@ Ik zeg erbij: "Eén run zegt weinig. Twintig is beter. Met 1000 weet je het veel
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1 klassikaal.
 Het bestand epidemie.py staat klaar op de leeromgeving.
-Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
+Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
 Wie bij controle 3 of 4 een fout antwoord gaf, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 1 is op papier: een dag nalopen met gegeven getallen, ook terwijl de computers opstarten (4 minuten). Opdracht 2: epidemie.py openen en draaien, mislukte runs tellen (5 minuten, met opstarten).
 Opdracht 3 en 4 zijn voor wie klaar is, anders huiswerk (ongeveer 10 minuten).

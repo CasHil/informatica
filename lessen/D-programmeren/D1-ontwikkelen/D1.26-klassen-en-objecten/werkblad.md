@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: drie spelers
 
-## Ontdekken: drie spelers
-
-In tweetallen, op papier. Een spel houdt drie spelers bij. Elke speler is een dictionary.
+Werk met je buur, op papier. Een spel houdt drie spelers bij. Elke speler is een dictionary.
 
 ```python
  1  def raak(speler):
@@ -25,17 +23,39 @@ In tweetallen, op papier. Een spel houdt drie spelers bij. Elke speler is een di
 14      print(speler["naam"], speler["levens"])
 ```
 
-**a.** (traceren) Voorspel wat er op het scherm komt.
+**a.** Wat komt er op het scherm?
 
-**b.** (uitleggen) Op welke regel stopt Python? Op welke regel is de fout gemaakt?
+............................................................
 
-**c.** (schrijven) Schrijf een functie `maak_speler(naam)` die een speler maakt en teruggeeft, zo dat deze fout niet meer kan. Schrijf ook op hoe regel 7, 8 en 9 dan worden.
+............................................................
 
-**d.** (uitleggen) Kijk naar de functies `raak` en `leeft`. Wat hebben ze gemeen?
+............................................................
 
-## Dit heb je nodig
+**b.** Op welke regel stopt Python? En op welke regel is de fout gemaakt?
 
-De klasse `Speler` uit de les:
+............................................................
+
+**c.** Schrijf een functie `maak_speler(naam)` die een speler maakt en teruggeeft. Met die functie kan deze fout niet meer gebeuren.
+
+............................................................
+
+............................................................
+
+............................................................
+
+**d.** Schrijf regel 7, 8 en 9 opnieuw, nu met `maak_speler`.
+
+............................................................
+
+............................................................
+
+............................................................
+
+**e.** Kijk naar de functies `raak` en `leeft`. Wat hebben ze gemeen?
+
+............................................................
+
+> **Zo ziet een klasse eruit.** Een klasse zet de maker en de functies van een speler bij elkaar onder één naam. De maker heet `__init__`; Python roept hem zelf aan als je `Speler("Noor")` schrijft.
 
 ```python
 class Speler:
@@ -45,6 +65,10 @@ class Speler:
 
     def raak(self):
         self.levens = self.levens - 1
+
+noor = Speler("Noor")
+noor.raak()
+print(noor.levens)
 ```
 
 | Woord | Betekenis | Voorbeeld |
@@ -53,7 +77,7 @@ class Speler:
 | object | één ding dat met de mal is gemaakt | `noor = Speler("Noor")` |
 | attribuut | een eigenschap van een object | `noor.levens` |
 | methode | een functie in een klasse | `noor.raak()` |
-| `self` | het object waar de methode voor werkt: het object voor de punt | bij `noor.raak()` is dat het object van `noor` |
+| `self` | het object voor de punt | bij `noor.raak()` is dat het object van `noor` |
 
 Een object teken je als een kaart met een naamkaartje eraan:
 
@@ -66,13 +90,23 @@ Een object teken je als een kaart met een naamkaartje eraan:
 └───────────────┘
 ```
 
-## Opdracht 1: twee methoden erbij (samen)
+## Opdracht 2: geef de speler twee methoden erbij
 
-**a.** (schrijven) Samen op het bord. Schrijf de methode `leeft`. Hij geeft `True` terug als de speler nog minstens één leven heeft, en anders `False`.
+Op papier. Je schrijft de methoden in de klasse `Speler` hierboven.
 
-**b.** (schrijven) In tweetallen. Schrijf de methode `genees`. Hij krijgt een aantal mee en telt dat bij de levens op. Zo roep je hem aan: `noor.genees(2)`.
+**a.** Samen op het bord: schrijf de methode `leeft`. Hij geeft `True` terug als de speler nog minstens één leven heeft, en anders `False`.
 
-**c.** (traceren) Alleen. De klasse heeft nu de methoden `raak`, `leeft` en `genees`. Voorspel de uitvoer. Teken eerst de twee kaarten.
+............................................................
+
+............................................................
+
+**b.** Met je buur: schrijf de methode `genees`. Hij krijgt een aantal mee en telt dat bij de levens op. Zo roep je hem aan: `noor.genees(2)`.
+
+............................................................
+
+............................................................
+
+**c.** Alleen: wat print dit programma? Teken eerst de twee kaarten.
 
 ```python
 noor = Speler("Noor")
@@ -85,7 +119,11 @@ print(noor.levens, daan.levens)
 print(daan.leeft())
 ```
 
-## Opdracht 2: een klasse lezen (basisroute)
+............................................................
+
+............................................................
+
+## Opdracht 3: lees de klasse Huisdier (basisroute)
 
 Op papier.
 
@@ -111,25 +149,37 @@ Op papier.
 19  mik.beschrijf()
 ```
 
-**a.** (traceren) Hoeveel objecten maakt dit programma? Teken van elk object de kaart zoals hij is na regel 14.
+**a.** Hoeveel objecten maakt dit programma? Teken van elk object de kaart zoals hij is na regel 14.
 
-**b.** (traceren) Wat komt er op het scherm?
+**b.** Wat komt er op het scherm?
 
-**c.** (uitleggen) Python voert regel 17 uit en is op regel 8. Wat is `self` op dat moment?
+............................................................
 
-**d.** (uitleggen) Iemand voegt deze regel toe: `luna = Huisdier("Luna")`. Python geeft:
+............................................................
+
+**c.** Python voert regel 17 uit en is op regel 8. Welk object is `self` op dat moment?
+
+............................................................
+
+**d.** Iemand voegt deze regel toe: `luna = Huisdier("Luna")`. Python geeft:
 
 ```text
 TypeError: Huisdier.__init__() missing 1 required positional argument: 'soort'
 ```
 
-Leg uit wat deze melding zegt. Waarom is dit handiger dan wat er bij Yara gebeurde in de opdracht Ontdekken?
+Wat zegt deze melding?
 
-## Opdracht 3: een bankrekening (basisroute en verdiepingsroute)
+............................................................
+
+**e.** Waarom is deze melding handiger dan wat er bij Yara gebeurde in opdracht 1?
+
+............................................................
+
+## Opdracht 4: schrijf een klasse Rekening
 
 Op de computer.
 
-**a.** (schrijven) Schrijf een klasse `Rekening`. Een rekening heeft een `eigenaar` (die geef je mee bij het maken) en een `saldo` dat begint op 0. Schrijf de methode `stort`, die een bedrag bij het saldo optelt. Test met:
+**a.** Schrijf een klasse `Rekening`. Een rekening heeft een `eigenaar`, die je meegeeft bij het maken, en een `saldo` dat begint op 0. Schrijf de methode `stort`, die een bedrag bij het saldo optelt. Test met deze regels; er moet `50` op het scherm komen.
 
 ```python
 rekening = Rekening("Sam")
@@ -137,9 +187,7 @@ rekening.stort(50)
 print(rekening.saldo)
 ```
 
-Er moet `50` op het scherm komen.
-
-**b.** (schrijven, basisroute: huiswerk) Schrijf de methode `neem_op`. Hij haalt een bedrag van het saldo af, maar alleen als er genoeg op staat. Anders print hij `Te weinig saldo` en verandert het saldo niet. Test met:
+**b.** Schrijf de methode `neem_op`. Hij haalt een bedrag van het saldo af, maar alleen als er genoeg op staat. Anders print hij `Te weinig saldo` en blijft het saldo gelijk. Schrijf eerst op wat je verwacht bij deze test. Voer hem daarna uit.
 
 ```python
 rekening.neem_op(20)
@@ -148,11 +196,13 @@ rekening.neem_op(100)
 print(rekening.saldo)
 ```
 
-Schrijf eerst op wat je verwacht. Voer het daarna uit.
+............................................................
 
-**c.** (schrijven, huiswerk) Maak een tweede rekening voor Yara en stort er 10 euro op. Laat zien dat het saldo van Sam niet verandert. Schrijf daarna een methode `overzicht` die een regel print als `Rekening van Sam: 30 euro`.
+**c.** Maak een tweede rekening voor Yara en stort er 10 euro op. Laat zien dat het saldo van Sam niet verandert.
 
-## Opdracht 4: van dictionary naar klasse (huiswerk)
+**d.** Schrijf een methode `overzicht` die een regel print als `Rekening van Sam: 30 euro`.
+
+## Opdracht 5: maak van een dictionary een klasse
 
 Op de computer. In D1.17 was een nummer in een afspeellijst een dictionary:
 
@@ -160,11 +210,13 @@ Op de computer. In D1.17 was een nummer in een afspeellijst een dictionary:
 nummer = {"titel": "Zomerregen", "artiest": "De Kust", "seconden": 215}
 ```
 
-**a.** (schrijven) Schrijf een klasse `Nummer` met de attributen `titel`, `artiest` en `seconden`. Alle drie geef je mee bij het maken.
+**a.** Schrijf een klasse `Nummer` met de attributen `titel`, `artiest` en `seconden`. Alle drie geef je mee bij het maken.
 
-**b.** (schrijven) Schrijf een methode `minuten` die teruggeeft hoeveel hele minuten het nummer duurt (gebruik `//`), en een methode `toon` die een regel print als `Zomerregen van De Kust duurt 3 minuten`.
+**b.** Schrijf een methode `minuten` die teruggeeft hoeveel hele minuten het nummer duurt. Gebruik `//`.
 
-**c.** (schrijven) Maak een lijst met deze drie nummers als objecten. Loop met een `for`-lus door de lijst en roep van elk nummer `toon` aan.
+**c.** Schrijf een methode `toon` die een regel print als `Zomerregen van De Kust duurt 3 minuten`.
+
+**d.** Maak een lijst met deze drie nummers als objecten. Loop met een `for`-lus door de lijst en roep van elk nummer `toon` aan.
 
 | titel | artiest | seconden |
 | --- | --- | --- |
@@ -172,15 +224,13 @@ nummer = {"titel": "Zomerregen", "artiest": "De Kust", "seconden": 215}
 | Nachtbus | Lijn 9 | 187 |
 | Open raam | De Kust | 262 |
 
-**d.** (schrijven) Tel in een tweede lus de seconden van alle nummers op en print het totaal.
+**e.** Tel in een tweede lus de seconden van alle nummers op en print het totaal.
 
 Bewaar dit programma. Je hebt de klasse `Nummer` volgende les weer nodig.
 
-## Opdracht 5: wat regelt een klasse wel en niet? (verdiepingsroute)
+## Opdracht 6: wat regelt een klasse wel en niet? (verdiepingsroute)
 
-Op de computer, met de klasse `Speler` uit de les.
-
-**a.** (traceren, uitleggen en schrijven) Voer uit:
+Op de computer, met de klasse `Speler` van opdracht 1.
 
 ```python
 noor = Speler("Noor")
@@ -188,12 +238,15 @@ noor.levens = -10
 print(noor.levens)
 ```
 
-1. Geeft Python een foutmelding?
-2. Roep nu vijf keer `noor.raak()` aan bij een nieuwe speler. Hoeveel levens heeft hij dan?
-3. Pas `raak` aan zodat de levens nooit onder 0 komen. Waarom is het handig dat je deze regel maar op één plek hoeft te schrijven?
-4. Wat spreek je met je medeprogrammeurs af over `noor.levens = ...` buiten de klasse?
+**a.** Voer dit uit. Geeft Python een foutmelding?
 
-**b.** (traceren en uitleggen, huiswerk) Voorspel eerst. Voer het daarna uit.
+**b.** Maak een nieuwe speler en roep vijf keer `raak()` aan. Hoeveel levens heeft hij dan?
+
+**c.** Pas `raak` aan zodat de levens nooit onder 0 komen. Waarom is het handig dat deze regel maar op één plek staat?
+
+**d.** Wat spreek je met je medeprogrammeurs af over `noor.levens = ...` buiten de klasse?
+
+**e.** Wat print dit programma? Schrijf het eerst op en voer het daarna uit.
 
 ```python
 noor = Speler("Noor")
@@ -201,29 +254,21 @@ noor.leven = 2
 print(noor.levens)
 ```
 
-Wat is hier gebeurd? Vergelijk het met regel 9 van de opdracht Ontdekken. Tegen welke fout beschermt een klasse dus wel, en tegen welke niet?
+**f.** Wat is hier gebeurd? Vergelijk het met regel 9 van opdracht 1.
 
-**c.** (uitleggen, huiswerk) Voer `print(noor)` uit. Wat zie je? Voeg deze methode toe aan de klasse en voer het opnieuw uit:
+**g.** Tegen welke fout beschermt een klasse dus wel, en tegen welke niet?
+
+**h.** Voer `print(noor)` uit. Wat zie je?
+
+**i.** Zet deze methode in de klasse en voer `print(noor)` opnieuw uit. Wie roept `__str__` aan? En welke andere methode roept Python ook zelf aan?
 
 ```python
     def __str__(self):
         return self.naam + " (" + str(self.levens) + " levens)"
 ```
 
-Wie roept `__str__` aan? Welke andere methode ken je die Python zelf aanroept?
+## Opdracht 7: geef een speler een rugzak (extra)
 
-## Opdracht 6: een dobbelsteen (verdiepingsroute, huiswerk)
-
-Op de computer. Je gebruikt `random.randint` uit D1.21.
-
-**a.** (schrijven) Schrijf een klasse `Dobbelsteen`. Bij het maken geef je het aantal zijden mee. Een dobbelsteen houdt ook bij hoe vaak ermee gegooid is (`worpen`, begint op 0). De methode `gooi` telt 1 bij `worpen` op en geeft een willekeurig getal van 1 tot en met het aantal zijden terug.
-
-**b.** (schrijven) Maak een dobbelsteen met 6 zijden en een met 20 zijden. Gooi twee keer met de eerste en één keer met de tweede. Print van allebei `worpen`.
-
-**c.** (uitleggen) Waarom is `worpen` een attribuut en geen gewone variabele in het hoofdprogramma? Wat zou er lastig worden met tien dobbelstenen?
-
-## Opdracht 7: extra
-
-(schrijven) Geef een speler een rugzak. Schrijf een klasse `Speler` waarin elk object een attribuut `rugzak` heeft dat begint als lege lijst. De methode `pak(voorwerp)` zet een voorwerp (een tekst) in de rugzak. De methode `toon` print de naam, het aantal voorwerpen en daaronder elk voorwerp op een eigen regel.
+Schrijf een klasse `Speler` waarin elk object een attribuut `rugzak` heeft dat begint als lege lijst. De methode `pak(voorwerp)` zet een voorwerp (een tekst) in de rugzak. De methode `toon` print de naam, het aantal voorwerpen en daaronder elk voorwerp op een eigen regel.
 
 Maak twee spelers. Geef de ene een touw en een lamp. Laat zien dat de rugzak van de andere leeg blijft.

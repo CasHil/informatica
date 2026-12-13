@@ -14,7 +14,6 @@ Misleidend ontwerp herkennen
 <!--
 Les UX1.4. Vorige les: haken en beloningen (UX1.3). Volgende les: een bestaande app ontleden (UX1.5).
 Klaarleggen: wisbordjes en stiften, werkblad UX1.4 (één per leerling), exit-tickets.
-Alle apps in deze les zijn verzonnen: Sportvos, Duinroos op Reisbeer, Pluspost, Plaatje.
 -->
 
 ---
@@ -46,7 +45,7 @@ Voorspel. Schrijf de letter op je wisbordje.
 <Keuze :opties="['3', '5', '8', '12']" :goed="2" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Sportvos is een verzonnen sportabonnement.
+ONTDEKKEN (0:03 tot 0:04). Sportvos is een sportabonnement.
 Eerst schrijft iedereen een letter op en gaan de bordjes tegelijk omhoog. Ik tel de verdeling op het bord zonder te zeggen wat goed is. Pas daarna klik ik: 8.
 Daarna meteen door naar de volgende slide: nu laat ik het zien.
 -->
@@ -128,11 +127,11 @@ clicks: 4
 <Hotelkaart />
 
 <!--
-VOORDOEN, hardop denken (0:13 tot 0:17). Ik klik per denkstap. Hotel Duinroos en Reisbeer zijn verzonnen. Eerst een halve minuut: wat doet dit scherm met jou? (de klas zegt: haast).
+VOORDOEN, hardop denken (0:13 tot 0:17). Ik klik per denkstap. Eerst een halve minuut: wat doet dit scherm met jou? (de klas zegt: haast).
 Klik 1: "Eerste vraag: wat wil de site van mij? Dat ik nu boek. Een site verdient aan een boeking."
 Klik 2: "Tweede vraag: wat zou ik doen als ik alles zag? Ik zou rustig vergelijken, ook met andere hotels."
 Klik 3: "Derde vraag: werkt het ontwerp mij tegen, dus duwt het me een andere kant op dan ik zelf kies? Ja. De klok en het getal 14 maken me gejaagd."
-Klik 4: "Maar wacht. Ik wil ook weten of het klopt. Als ik de pagina herlaad en de klok staat weer op 04:59, dan is de haast verzonnen. Dan is dit niet gewoon een aanbieding, dan is het misleidend."
+Klik 4: "Maar wacht. Ik wil ook weten of het klopt. Als ik de pagina herlaad en de klok staat weer op 04:59, dan is de haast nep. Dan is dit niet gewoon een aanbieding, dan is het misleidend."
 Ik zeg erbij: stap 4 is mijn extra controle. Zonder die controle weet ik het niet zeker. Ik noem dat nog niet de grens, dat komt straks.
 -->
 
@@ -269,7 +268,7 @@ Voor vwo komt dit terug in opdracht 4.
 - Havo: opdracht 1, 2, daarna 3
 - Vwo: opdracht 1, 2 en 4
 - De eerste twee minuten geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -281,7 +280,7 @@ Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Gingen ze niet goed, doe dan opdracht 1A en 1B klassikaal.
-Ik zeg de zes punten: wat (de route; eerst 1A en 1B, dan 1C en 1D), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route; eerst 1A en 1B, dan 1C en 1D), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1A. Ik loop eerst langs de leerlingen die bij een controle twijfelden, en vraag steeds: "Wat zeg je bij vraag 3 van de test?"
 Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer nodig.
 -->
@@ -291,12 +290,12 @@ Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer n
 # Laat zien wat je meeneemt
 
 1. Sportvos opzeggen: pas de drie vragen toe
-2. "3 mensen kijken mee" is een verzonnen getal. Welke soort?
+2. "3 mensen kijken mee" klopt niet. Welke soort?
 3. "Sale tot zondag", en de sale stopt echt. Misleidend?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 1) de app wil dat je blijft, jij wilt weg, ja het ontwerp duwt tegen je in. 2 (doel 2) druk, effect voelen: een verzonnen getal maakt je gehaast. 3 (doel 3) nee, het klopt en nee zeggen is makkelijk.
+Antwoorden: 1 (doel 1) de app wil dat je blijft, jij wilt weg, ja het ontwerp duwt tegen je in. 2 (doel 2) druk, effect voelen: een getal dat niet klopt maakt je gehaast. 3 (doel 3) nee, het klopt en nee zeggen is makkelijk.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik UX1.5 met één extra voorbeeld van eerlijk overtuigen.
 -->
 

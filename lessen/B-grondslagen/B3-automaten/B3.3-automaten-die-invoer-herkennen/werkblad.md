@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Een automaat **accepteert** een woord als je na het laatste symbool in een **eindtoestand** (dubbele cirkel, ook "de ring") staat. Anders **wijst hij het woord af**. Het lege woord (geen enkel symbool) laat je in de begintoestand.
+> **Ja of nee?** Een **eindtoestand** heeft een dubbele cirkel: de **ring**. Sta je na het laatste symbool in een eindtoestand, dan **accepteert** de automaat het woord. Anders **wijst hij het af**. Het lege woord heeft geen symbolen, dus daarbij blijf je in de begintoestand.
 
 ## Opdracht 1: waar zet je de ring?
 
@@ -12,23 +10,27 @@ Deze automaat onthoudt alleen of het laatste symbool een b was.
 
 ![Eindigt op b](figuren/eindigt-op-b.svg)
 
-**a.** Je wilt woorden die op **b** eindigen. Om welke toestand zet je de ring? ..................
+**a.** Je wilt de woorden die op **b** eindigen. Om welke toestand zet je de ring? ..................
 
-Test: aab ........ aba ........ het lege woord ........
+**b.** Wordt het woord dan geaccepteerd? Schrijf ja of nee.
 
-**b.** Je wilt woorden die **niet** op b eindigen. Om welke toestand zet je de ring? ..................
+aab ........ aba ........ het lege woord ........
 
-Test: aab ........ baa ........ het lege woord ........
+**c.** Je wilt nu de woorden die **niet** op b eindigen. Om welke toestand zet je de ring? ..................
 
-**c.** Je wilt woorden die op **a** eindigen. Je zet de ring om niet b. Welk woord wordt dan ook geaccepteerd, hoewel het niet op a eindigt? ..................
+**d.** Wordt het woord dan geaccepteerd? Schrijf ja of nee.
 
-## Opdracht 2: woorden volgen (havo)
+aab ........ baa ........ het lege woord ........
+
+**e.** Je wilt de woorden die op **a** eindigen, en je zet de ring om niet b. Welk woord wordt dan ook geaccepteerd, terwijl het niet op a eindigt? ..................
+
+## Opdracht 2: volg de woorden
 
 ![Even aantal a's](figuren/even-a.svg)
 
-**a.** Vul in: eindtoestand na het woord, en geaccepteerd of afgewezen.
+**a.** Vul de tabel in.
 
-| woord | toestand aan het eind | geaccepteerd of afgewezen |
+| woord | toestand aan het eind | geaccepteerd of afgewezen? |
 | --- | --- | --- |
 | het lege woord | | |
 | aab | | |
@@ -45,40 +47,44 @@ Test: aab ........ baa ........ het lege woord ........
 
 ![Bevat bb](figuren/bevat-bb.svg)
 
-**a.** Accepteert hij abbaab? ........ baba? ........ bab? ........ bba? ........
+**a.** Wordt het woord geaccepteerd? Schrijf ja of nee.
 
-**b.** Welke woorden accepteert hij? Schrijf het op in één zin.
+abbaab ........ baba ........ bab ........ bba ........
 
-..................................................................................
-
-**c.** In de toestand bb gaat elke invoer terug naar bb. Waarom? Schrijf één zin.
+**b.** Welke woorden accepteert deze automaat? Schrijf het op in één zin.
 
 ..................................................................................
 
-## Opdracht 4: ringen kiezen (havo)
+**c.** Uit de toestand bb kom je nooit meer weg. Leg uit waarom dat klopt.
+
+..................................................................................
+
+## Opdracht 4: kies de ringen
 
 Deze automaat telt de a's: nul, een, of meer (twee of meer).
 
 ![Tel de a's](figuren/tel-a.svg)
 
-Zet bij elke regel de ring(en). Schrijf de toestanden op.
+**a.** Welke toestanden krijgen een ring? Vul de tabel in. Soms zijn het er twee.
 
-| regel | toestand(en) met een ring |
+| je wilt de woorden met … | toestand(en) met een ring |
 | --- | --- |
-| a. precies één a | |
-| b. geen a | |
-| c. minstens één a | |
-| d. twee of meer a's | |
+| precies één a | |
+| geen a | |
+| minstens één a | |
+| twee of meer a's | |
 
-**e.** Een leerling zet alleen een ring om een. Welke van de woorden bab, aab en bbb accepteert zijn automaat? ..................
+**b.** Iemand zet alleen een ring om een. Welke van deze woorden worden dan geaccepteerd: bab, aab, bbb? ..................
 
-## Opdracht 5: zelf ontwerpen (vwo)
+## Opdracht 5: ontwerp een automaat (vwo)
 
-Ontwerp een automaat voor de woorden die met **a beginnen** (woorden van alleen a en b). Je hebt drie toestanden: **start**, **goed** en **fout**.
+Je wilt de woorden van a en b die met **a beginnen**. Je gebruikt drie toestanden: **start**, **goed** en **fout**.
 
-**a.** Welke toestand is begintoestand, welke krijgt een ring? ..................
+**a.** Welke toestand is de begintoestand? ..................
 
-**b.** Maak de overgangstabel.
+**b.** Welke toestand krijgt de ring? ..................
+
+**c.** Vul de overgangstabel in.
 
 | Toestand | a | b |
 | --- | --- | --- |
@@ -86,14 +92,16 @@ Ontwerp een automaat voor de woorden die met **a beginnen** (woorden van alleen 
 | goed | | |
 | fout | | |
 
-**c.** Teken de automaat op een los blaadje. Controleer: drie toestanden keer twee symbolen is ........ overgangen.
+**d.** Teken de automaat op de achterkant. Hoeveel overgangen heeft je tekening? ........
 
-**d.** Test: ab ........ ba ........ aab ........ het lege woord ........
+**e.** Wordt het woord geaccepteerd? Schrijf ja of nee.
 
-**e.** Waarom heb je de toestand fout nodig? Schrijf één zin.
+ab ........ ba ........ aab ........ het lege woord ........
+
+**f.** Waarom heb je de toestand fout nodig? Schrijf het op in één zin.
 
 ..................................................................................
 
-## Opdracht 6: bedenk er zelf een (extra, huiswerk)
+## Opdracht 6: bedenk er zelf een (extra)
 
-Bedenk een regel voor woorden van a en b, bijvoorbeeld "een even aantal tekens". Teken een automaat die precies die woorden accepteert. Test hem met vier woorden die erbij horen en vier die er niet bij horen.
+Bedenk een regel voor woorden van a en b, bijvoorbeeld "een even aantal symbolen". Teken op de achterkant een automaat die precies die woorden accepteert. Test hem met vier woorden die erbij horen en vier die er niet bij horen.

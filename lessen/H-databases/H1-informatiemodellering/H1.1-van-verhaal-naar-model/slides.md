@@ -14,7 +14,6 @@ Van verhaal naar model
 <!--
 Les H1.1, de eerste les van thema H Databases. Er is geen vaste vorige les, want dit is een keuzethema en de kern eindigt bij C5.4. De volgende les is H1.2 (een ER-diagram tekenen).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.1 (één per leerling, dubbelzijdig), potloden en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
-Alle clubs, personen en gegevens zijn verzonnen.
 -->
 
 ---
@@ -141,7 +140,7 @@ clicks: 3
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking: de klas heeft zelf gevonden dat "horen bij elkaar" niet genoeg is.
 Waarom dit ertoe doet: wie een database bouwt zonder plan, bouwt tabellen die later niet kloppen. Een verkeerd bepaald verband zit straks verkeerd in elke tabel.
-Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 in opdracht 2c en het exit-ticket.
+Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 in rij c van opdracht 2 en in het exit-ticket.
 -->
 
 ---
@@ -302,14 +301,14 @@ Heeft minder dan 80% het goed, dan doen we rij c samen op het bord, met de twee 
 
 - Havo: opdracht 3, 4. Vwo: 3, 5
 - Werk alleen, eerst twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Opdracht 3 telt 8 minuten (1 lezen, 3 entiteiten en attributen, 4 verbanden), opdracht 4 of 5 daarna 4 minuten. Geen computer nodig.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan rij c van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 6 is huiswerk.
 -->

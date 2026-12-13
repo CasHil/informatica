@@ -2,20 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo werkt een toestandsdiagram.** Een **toestand** is waar het systeem zit, met de **actie** die het daar doet (lamp aan, boom open). Een pijl gaat naar de volgende toestand; op de pijl staat de **gebeurtenis** die dat veroorzaakt (een knop, een sensor, een tijd die voorbij is). Staat er voor een gebeurtenis geen pijl, dan blijft het systeem waar het is.
+>
+> Je mag het diagram tekenen, maar de tabel is genoeg: toestand, actie, gebeurtenis, volgende toestand.
 
-Een **toestandsdiagram** van een proces bestaat uit:
+## Opdracht 1: het trappenhuislicht
 
-- **toestanden**: waar het systeem zich bevindt, met de **acties** die het daar doet (een lamp aan, een boom open);
-- **pijlen** tussen toestanden, met erop de **gebeurtenis** die het systeem laat doorgaan (een knop, een sensor die iets ziet, een tijd die voorbij is).
-
-Staat er voor een gebeurtenis geen pijl, dan doet die gebeurtenis niets: het systeem blijft waar het is.
-
-Je mag het diagram tekenen of als tabel opschrijven. De tabel heeft vier kolommen: toestand, actie, gebeurtenis, volgende toestand.
-
-## Opdracht 1: samen, het trappenhuislicht
-
-In een trappenhuis is de lamp uit. Als je op de knop drukt, gaat de lamp 25 seconden aan. Daarna knippert hij 5 seconden. Dan gaat hij uit. Als je op de knop drukt terwijl hij knippert, gaat hij weer 25 seconden aan.
+In een trappenhuis is de lamp uit. Druk je op de knop, dan gaat de lamp 25 seconden aan. Daarna knippert hij 5 seconden, en dan gaat hij uit. Druk je op de knop terwijl hij knippert, dan gaat hij weer 25 seconden aan.
 
 | toestand | actie | gebeurtenis | volgende toestand |
 | --- | --- | --- | --- |
@@ -26,22 +19,33 @@ In een trappenhuis is de lamp uit. Als je op de knop drukt, gaat de lamp 25 seco
 
 **a.** Vul de lege vakjes in.
 
-**b.** Je bent in "knipperen" en de knop wordt ingedrukt. In welke toestand ben je daarna?
+**b.** Je bent in "knipperen" en drukt op de knop. In welke toestand ben je daarna?
 
-**c.** In welke toestand staat het trappenhuislicht na deze reeks, vanuit "uit": knop, 25 s, 5 s, knop?
+......................................................
+
+**c.** Je begint in "uit". Daarna gebeurt dit: knop, 25 s, 5 s, knop. In welke toestand ben je aan het eind?
+
+......................................................
 
 ## Opdracht 2: de slagboom
 
-Een parkeergarage heeft een slagboom. Er zijn twee sensoren: sensor A kijkt voor de boom en ziet of een auto wil binnenkomen. Sensor B kijkt onder de boom en ziet of er een auto onder staat. De boom is normaal dicht.
+Een parkeergarage heeft een slagboom met twee sensoren. Sensor A kijkt vóór de boom: wil er een auto naar binnen? Sensor B kijkt onder de boom: staat daar een auto? De boom is normaal dicht.
 
 - Ziet sensor A een auto, dan gaat de boom open. Dat duurt 2 seconden.
-- Is de boom open, dan blijft hij open zolang sensor B een auto onder de boom ziet.
-- Ziet sensor B niets meer, dan wacht de boom nog 3 seconden en sluit dan. Het sluiten duurt 2 seconden.
-- Daarna is de boom weer dicht.
+- De boom blijft open zolang sensor B een auto onder de boom ziet.
+- Ziet sensor B niets meer, dan wacht de boom nog 3 seconden. Daarna sluit hij; dat duurt 2 seconden.
 
-**a.** Welke toestanden heb je nodig? Schrijf ze op, met per toestand de actie van de boom.
+**a.** Welke vijf toestanden heb je nodig? Schrijf bij elke toestand wat de boom doet.
 
-**b.** Maak de tabel (toestand, actie, gebeurtenis, volgende toestand). Er zijn vijf rijen.
+| toestand | actie van de boom |
+| --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
+
+**b.** Vul de tabel in.
 
 | toestand | actie | gebeurtenis | volgende toestand |
 | --- | --- | --- | --- |
@@ -51,13 +55,20 @@ Een parkeergarage heeft een slagboom. Er zijn twee sensoren: sensor A kijkt voor
 | | | | |
 | | | | |
 
-**c.** (vwo) Dit ontwerp is niet veilig. Wat gebeurt er als er een auto onder de boom komt terwijl de boom sluit? En als er een auto bijkomt tijdens de 3 seconden wachttijd?
+**c.** (vwo) Dit ontwerp is niet veilig. Wat gaat er mis als er een auto onder de boom komt terwijl hij sluit? En als er een auto bijkomt tijdens de 3 seconden wachten?
 
-**d.** (vwo) Voeg twee rijen toe aan de tabel zodat de boom veilig is.
+......................................................
+
+**d.** (vwo) Schrijf twee rijen op die je aan de tabel toevoegt, zodat de boom veilig is.
+
+| toestand | actie | gebeurtenis | volgende toestand |
+| --- | --- | --- | --- |
+| | | | |
+| | | | |
 
 ## Opdracht 3: van code naar diagram
 
-Een alarm op de micro:bit. Op de display staat `.` (rustig), `I` (ingeschakeld) of `!` (alarm).
+Een alarm op de micro:bit. Het display toont `.` (rustig), `I` (ingeschakeld) of `!` (alarm).
 
 ```python
 toestand = "rustig"
@@ -79,28 +90,58 @@ while True:
     sleep(20)
 ```
 
-**a.** (uitleggen) Maak de tabel van dit programma (toestand, actie, gebeurtenis, volgende toestand). Er zijn vier rijen. Wat staat er als actie?
+**a.** Vul de tabel van dit programma in.
 
-**b.** (traceren, vwo, huiswerk) In welke toestand zit het alarm na deze reeks, vanuit "rustig": A, B, B, A, A, B?
+| toestand | actie | gebeurtenis | volgende toestand |
+| --- | --- | --- | --- |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
 
-## Opdracht 4: het voetgangerslicht draaien (huiswerk, computer nodig)
+**b.** (vwo) Je begint in "rustig". Daarna druk je op A, B, B, A, A, B. In welke toestand is het alarm aan het eind?
 
-Zet `sim_microbit.py` en `oversteek.py` in één map en open `oversteek.py` (Thonny of een andere editor). Draai het. De nagebootste knop wordt ingedrukt na 3, 7, 11 en 15 seconden.
+......................................................
 
-**a.** (traceren) Schrijf op wat het programma print. Welke druk op de knop heeft geen gevolg en waarom?
+## Opdracht 4: het voetgangerslicht in Python
 
-**b.** (traceren) Haal de regel weg met `button_a.was_pressed()` en het commentaar erachter (in de toestand herstel; op slide 11 was dat regel 18). Voorspel eerst wat er verandert. Draai dan opnieuw en schrijf op wanneer het weer oranje wordt.
+Hiervoor heb je een computer nodig. Zet `sim_microbit.py` en `oversteek.py` in één map, open `oversteek.py` en start het. In de simulatie drukt iemand op de knop na 3, 7, 11 en 15 seconden.
 
-**c.** (traceren) Zet die regel terug. Verander in "oranje" `sleep(2000)` in `sleep(3000)`. Wat gebeurt er met de knop van 15 seconden? Draai en kijk.
+**a.** Schrijf op wanneer het display verandert, en wat het dan toont.
 
-**d.** (schrijven, extra) Voeg in het diagram van slide 7 een toestand "knipperen" toe tussen oversteken en herstel. Teken hem, of schrijf de rijen op.
+| tijd (ms) | display |
+| --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
-## Opdracht 5: een toestand knipperen toevoegen (vwo, huiswerk, computer nodig)
+**b.** Welke twee drukken op de knop hebben geen gevolg? Leg uit waarom.
 
-(schrijven) Voeg aan `oversteek.py` een toestand `"knipperen"` toe tussen "oversteken" en "herstel". In die toestand knippert de display 3 keer: `V` laten zien, 500 ms wachten, `.` laten zien, 500 ms wachten, en dat drie keer. Gebruik een `for`-lus. Daarna gaat het naar "herstel".
+......................................................
 
-**a.** (uitleggen) Schrijf op welke twee dingen je in de code moet veranderen. (Denk aan controle 3.)
+**c.** Haal in de toestand "herstel" de regel `button_a.was_pressed()` weg (de regel met "tellen we niet mee"). Voorspel eerst wat er verandert. Start het programma dan opnieuw. Wanneer wordt het display nu voor de tweede keer `O`?
 
-**b.** (traceren) Draai het programma en schrijf de eerste negen regels van de uitvoer op.
+......................................................
 
-**c.** (schrijven) Het alarm van opdracht 3 heeft twee toestanden waar de knop A hetzelfde doet. Hoe kun je dat korter schrijven in de code? Bedenk een manier.
+**d.** Zet die regel terug. Verander in de toestand "oranje" `sleep(2000)` in `sleep(3000)`. Start het programma. Wat gebeurt er nu met de druk na 15 seconden?
+
+......................................................
+
+## Opdracht 5: knipperen toevoegen (vwo)
+
+Je voegt aan `oversteek.py` een toestand `"knipperen"` toe, tussen "oversteken" en "herstel". In die toestand knippert het display drie keer: `V` tonen, 500 ms wachten, `.` tonen, 500 ms wachten. Gebruik een `for`-lus. Daarna gaat het systeem naar "herstel".
+
+**a.** Welke twee dingen moet je in de code veranderen?
+
+......................................................
+
+**b.** Verander de code en start het programma. Schrijf de eerste negen regels van de uitvoer op.
+
+......................................................
+
+**c.** In het alarm van opdracht 3 doet knop A in twee toestanden hetzelfde. Bedenk een manier om dat korter te schrijven.
+
+......................................................

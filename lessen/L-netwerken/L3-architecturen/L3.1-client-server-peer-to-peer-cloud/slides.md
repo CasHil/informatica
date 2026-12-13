@@ -293,7 +293,7 @@ clicks: 1
 <Keuze :opties="['Client-server', 'Cloud', 'Peer-to-peer', 'Geen van de drie']" :goed="2" />
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:36), CONTROLE 5. Werkblad opdracht 1: ik doe a en b, wij doen c en d, jij doet e en f.
+BEGELEIDE INOEFENING (0:30 tot 0:36), CONTROLE 5. Werkblad opdracht 1: ik doe rij a, wij doen b en c, jij doet d, e en f.
 Ik doe: opdracht 1a (schoolmail) hardop met mijn drie vragen: waar staan de gegevens, wie doet wat, wat valt uit. Wij doen: 1b en 1c in tweetallen, dan een paar antwoorden. Jij doet: 1d, 1e en 1f alleen.
 Deze vraag is 1d. Wisbordjes, tegelijk omhoog, dan klikken. Goed: C.
 Wie A kiest, denkt dat elk apparaat dat iets vraagt "client" is en dus client-server. Ik vraag: "Is er een server die alles bewaart?" Nee.
@@ -308,14 +308,14 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1e en 1f samen. De zelfstand
 
 - Iedereen: opdracht 2 en 3a
 - Eerst twee minuten alleen, zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 4, of 6 met computer
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1e samen met de klas.
-Ik zeg de zes punten: wat (opdracht 2 en 3a, beide routes), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, of 6 met computer).
+Ik zeg de zes punten: wat (opdracht 2 en 3a, beide routes), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, of 6 met computer).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1e. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk: havo opdracht 4a tot en met 4c (ongeveer 8 minuten); vwo opdracht 3b en 4a tot en met 4d (ongeveer 17 minuten). Opdracht 5 en 6 zijn extra; 6 heeft een computer nodig.
 -->

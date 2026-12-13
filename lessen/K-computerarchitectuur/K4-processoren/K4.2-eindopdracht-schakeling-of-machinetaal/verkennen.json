@@ -4,7 +4,7 @@
     "dia": 10,
     "slug": "meerderheid-van-drie",
     "titel": "Meerderheid van drie",
-    "intro": "Een schakeling test je door voor elke mogelijke invoer te kijken of de uitgang klopt met wat je wilt. Hier is de wens: de uitgang is 1 als minstens twee van de drie ingangen **A**, **B** en **C** 1 zijn (de meerderheid). De schakeling heeft drie AND-poorten en twee OR-poorten. Rechts staat de waarheidstabel met wat er uit moet komen. Klik op **Volgende**: elke klik zet de ingangen op de volgende rij. Een gele draad voert een 1 en een lichtgroene een 0.",
+    "intro": "De uitgang moet 1 zijn als minstens twee van de drie ingangen **A**, **B** en **C** 1 zijn. Rechts staat de waarheidstabel met wat eruit moet komen. Elke klik op **Volgende** zet de ingangen op de volgende rij; een gele draad voert een 1, een lichtpaarse een 0.",
     "opdrachten": [
       {
         "vraag": "Voorspel de uitgang voor 101 voordat je klikt. Welke AND-poort geeft dan 1?",
@@ -15,7 +15,7 @@
         "antwoord": "011, 101, 110 en 111. In al die rijen zijn minstens twee ingangen 1."
       },
       {
-        "vraag": "Waarom is het testen van alle acht de rijen genoeg om te weten dat de schakeling klopt?",
+        "vraag": "Waarom weet je na alle acht rijen zeker dat de schakeling klopt?",
         "antwoord": "Met drie ingangen zijn er maar acht standen. Als alle acht kloppen, is er geen stand meer die je kunt missen."
       },
       {
@@ -23,7 +23,7 @@
         "antwoord": "16 rijen. Elke extra ingang verdubbelt het aantal rijen."
       }
     ],
-    "kern": "Een schakeling test je door elke rij van de waarheidstabel te proberen en de uitgang te vergelijken met wat hij moet zijn. Bij weinig ingangen is dat een volledige test.",
+    "kern": "Een schakeling test je door elke rij van de waarheidstabel te proberen en de uitgang te vergelijken met wat hij moet zijn. Bij weinig ingangen test je zo alles.",
     "begrippen": [
       {
         "term": "AND en OR",

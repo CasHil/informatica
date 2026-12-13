@@ -39,7 +39,7 @@ Was bij vraag 2 van het exit-ticket van C4.1 minder dan 80% goed, dan zet ik vó
 
 # Schrijf deze 24 bits over
 
-<p style="font-family: var(--f-mono); font-size: 52px; font-weight: 700; letter-spacing: 0.02em; margin: 24px 0">000111100011101000101011</p>
+<p style="font-family: var(--f-mono); font-size: 52px; font-weight: 700; letter-spacing: 0.02em; margin: 24px 0">000111110001110101010010</p>
 
 Op je wisbordje. Je hebt 30 seconden.
 
@@ -62,7 +62,7 @@ Dit zijn drie bytes. Ik verklap niet wat ze betekenen: dat komt aan het eind van
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Werkblad opdracht 1, in tweetallen, op papier. Ik loop rond en luister naar wat ze verzinnen.
-Wat ik verwacht: groepjes van drie of vier met een eigen teken, of de bits per byte als gewoon getal (30 58 43). Dat laatste is een goed kortschrift. Vraag erbij: "Kun je 58 terugzetten naar bits zonder te rekenen?" Nee, dat is rekenwerk uit C4.1. Is er een schrift waarbij je het terug ziet?
+Wat ik verwacht: groepjes van drie of vier met een eigen teken, of de bits per byte als gewoon getal (31 29 82). Dat laatste is een goed kortschrift. Vraag erbij: "Kun je 82 terugzetten naar bits zonder te rekenen?" Nee, dat is rekenwerk uit C4.1. Is er een schrift waarbij je het terug ziet?
 Vragen die helpen: "Hoe groot is je groepje?", "Hoeveel verschillende groepjes bestaan er? Heb je genoeg tekens?", "Waar gaat het mis als een getal uit twee cijfers bestaat?"
 Na drie minuten, ook als niet iedereen klaar is, naar de volgende slide.
 -->
@@ -73,15 +73,15 @@ clicks: 4
 
 # Vier bits passen in één teken
 
-<Nibbles modus="ontdek" bits="000111100011101000101011" />
+<Nibbles modus="ontdek" bits="000111110001110101010010" />
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Eerst de klas laten zeggen wat ze zouden doen, dan klikken. Ik gebruik hun ideeën: "Wie had groepjes van vier?"
 Ik zeg waarop de klas let: de lengte van het resultaat en of je het kunt terugzetten. Een leerling verklaart waarom vier bits.
 Klik 1: groepjes van vier. Waarom vier? Omdat er maar 16 verschillende groepjes bestaan, en dat zijn precies 16 tekens die je nodig hebt. Bij groepjes van twee heb je nog lange rijen, bij groepjes van acht zijn het er 256 tekens.
-Klik 2: elk groepje als gewoon getal: 1, 14, 3, 10, 2, 11. Vraag: "Wat gaat er mis als ik ze achter elkaar schrijf: 114310211?" Je kunt niet meer zien waar een groepje ophoudt.
+Klik 2: elk groepje als gewoon getal: 1, 15, 1, 13, 5, 2. Vraag: "Wat gaat er mis als ik ze achter elkaar schrijf: 11511352?" Je kunt niet meer zien waar een groepje ophoudt.
 Klik 3: de getallen van 10 en meer zijn geel: twee cijfers voor één groepje.
-Klik 4: we hebben één teken per groepje nodig, zestien verschillende. We hebben maar tien cijfers, dus na de 9 nemen we letters: A is 10, B is 11, tot F is 15. Het resultaat: 1E3A2B, zes tekens in plaats van 24 bits.
+Klik 4: we hebben één teken per groepje nodig, zestien verschillende. We hebben maar tien cijfers, dus na de 9 nemen we letters: A is 10, B is 11, tot F is 15. Het resultaat: 1F1D52, zes tekens in plaats van 24 bits.
 -->
 
 ---
@@ -230,7 +230,7 @@ Minder dan 80% goed: terug naar slide 12, klik 1 tot en met 4 met A5.
 
 <!--
 UITLEG stap 4 (0:29 tot 0:33). Eén nieuw idee: een kleurcode is #RRGGBB: drie bytes, elk als twee hextekens. De bytes zeggen hoeveel rood, groen en blauw er in de kleur zit, van 0 tot en met 255. Hoe kleuren in beeld mengen is stof voor een latere les over beeld.
-De 24 bits van het begin van de les waren deze code: 1E3A2B. Laat de klas zien dat de kleur op het scherm de donkergroene kleur van de slides is.
+De 24 bits van het begin van de les waren deze code: 1F1D52. Laat de klas zien dat de kleur op het scherm de donkerblauwe kleur van de slides is.
 Voorspel eerst: "Wat is #FFFFFF?" Ik zeg waarop de klas let: de drie waarden naast de kleur. Typ het of klik op wit: alles op 255. "En #000000?" Zwart. Daarna typ ik #F2B705 (zonnebloem): F2 is 242 rood, B7 is 183 groen, 05 is 5 blauw.
 Vraag: "Waarom is hex hier handig?" Een byte is altijd precies twee tekens, dus een kleurcode is altijd zes tekens lang. In decimaal wisselt de lengte (0 tot 255). Een leerling verklaart dit in eigen woorden.
 Dit is een invoerveld: tikken werkt in het venster dat de klas ziet.
@@ -271,7 +271,7 @@ Minder dan 80% goed bij controle 4 of 5: samen nog één voorbeeld op het bord (
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 3c, 3d, 4 en 6
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -283,7 +283,7 @@ Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, of 5 op de computer).
+Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, of 5 op de computer).
 Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->

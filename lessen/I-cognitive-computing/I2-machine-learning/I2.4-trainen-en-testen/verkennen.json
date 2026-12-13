@@ -3,24 +3,24 @@
     "component": "ModelVergelijk",
     "slug": "overfitten",
     "titel": "Overfitten",
-    "intro": "Een model dat alles onthoudt, scoort perfect op wat het kent. Maar hoe goed is het op iets nieuws? Twee modellen leren van dezelfde acht leerlingen (uren geoefend, cijfer). **Noor** trekt een rechte lijn. **Daan** onthoudt elk cijfer en geeft voor een nieuwe leerling het cijfer van de bekende leerling die er het dichtst bij zit. Ga met **Volgende** door de stappen en bedenk steeds eerst wie volgens jou wint.",
+    "intro": "Noor en Daan leren van dezelfde acht leerlingen: uren geoefend en cijfer. **Noor** trekt een rechte lijn, **Daan** geeft een nieuwe leerling het cijfer van de bekende leerling die er het dichtst bij zit. Ga met **Volgende** door de stappen en voorspel steeds eerst wie wint.",
     "begrippen": [
       {
         "term": "Gemiddelde fout",
-        "uitleg": "Per leerling bereken je hoe ver het model naast het echte cijfer zit, kwadrateer je dat en neem je het gemiddelde. Hoe kleiner, hoe beter het model."
+        "uitleg": "Per leerling het verschil tussen voorspelling en echt cijfer, in het kwadraat, en daarvan het gemiddelde. Hoe kleiner, hoe beter."
       },
       {
         "term": "Overfitten",
-        "uitleg": "Te precies leren van de voorbeelden, inclusief het toeval daarin. Zo’n model is perfect op wat het kent en slecht op iets nieuws."
+        "uitleg": "Te precies leren van de voorbeelden, ook van het toeval erin. Zo'n model is perfect op wat het kent en slecht op iets nieuws."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de stap met beide modellen en de bekende leerlingen. Wie heeft de kleinste fout, en hoe groot is die?",
-        "antwoord": "Daan: zijn fout is 0,0, want hij zit er op alle acht leerlingen precies op. Noor heeft gemiddeld een fout van 0,3."
+        "vraag": "Kijk naar de stap met beide modellen. Wie heeft de kleinste fout op de bekende leerlingen?",
+        "antwoord": "Daan, met 0,0: hij zit op alle acht precies goed. Noor heeft gemiddeld 0,3."
       },
       {
-        "vraag": "Voorspel eerst: wie voorspelt de vier nieuwe leerlingen (open cirkels) het best? Klik daarna naar het eind.",
+        "vraag": "Wie voorspelt de vier nieuwe leerlingen (open cirkels) het best? Voorspel eerst en klik dan naar het eind.",
         "antwoord": "Noor, met een gemiddelde fout van 0,6. Daan komt op 1,6, bijna drie keer zo veel."
       },
       {
@@ -29,16 +29,16 @@
       },
       {
         "vraag": "Welke fout vertelt je of een model goed is: die op bekende of die op nieuwe voorbeelden?",
-        "antwoord": "Die op nieuwe voorbeelden. Zo test je dus: je houdt een deel van de voorbeelden apart en kijkt of het model daar ook goed op scoort."
+        "antwoord": "Die op nieuwe voorbeelden. Daarom houd je een deel van de voorbeelden apart om op te testen."
       }
     ],
-    "kern": "Een model dat alles onthoudt, scoort perfect op wat het kent maar slecht op nieuwe voorbeelden. Dat heet overfitten. Test daarom altijd op voorbeelden die het model nooit zag."
+    "kern": "Een model dat alles onthoudt, scoort perfect op wat het kent maar slecht op nieuwe voorbeelden: dat heet overfitten. Test daarom altijd op voorbeelden die het model nooit zag."
   },
   {
     "component": "LeerCurve",
     "slug": "fout-bij-meer-voorbeelden",
     "titel": "Fout bij meer voorbeelden",
-    "intro": "Een model leert van voorbeelden en wordt getest op voorbeelden die het nog nooit zag. Hier leert een lijn van steeds meer voorbeelden (uren geoefend en het cijfer dat erbij hoort). De dikke lijn is de fout op de voorbeelden waarvan de lijn leerde, de gestippelde lijn de fout op nieuwe voorbeelden. Klik op **Volgende** om meer voorbeelden toe te voegen en kijk naar de kloof tussen de twee lijnen.",
+    "intro": "Een lijn leert van steeds meer voorbeelden: uren geoefend en cijfer. De dikke lijn is de fout op de voorbeelden waarvan hij leerde, de gestippelde de fout op nieuwe voorbeelden. Klik op **Volgende** en kijk naar de kloof tussen de twee.",
     "begrippen": [
       {
         "term": "Fout",
@@ -46,39 +46,39 @@
       },
       {
         "term": "Ruis",
-        "uitleg": "Het toeval in de cijfers: twee leerlingen die even lang oefenen, halen toch niet precies hetzelfde cijfer. Geen model kan dat toeval voorspellen."
+        "uitleg": "Het toeval in de cijfers: twee leerlingen die even lang oefenen, halen niet precies hetzelfde cijfer. Geen model kan dat voorspellen."
       }
     ],
     "onderschriften": [
-      "Nog geen voorbeelden. Straks zie je per aantal voorbeelden twee getallen: de fout op de voorbeelden waarvan de lijn leerde, en de fout op nieuwe voorbeelden.",
-      "Met 2 voorbeelden: fout 0,03 op de bekende en 1,41 op nieuwe, een kloof van 1,38. Door twee punten gaat precies één lijn, dus die past er bijna perfect op. Voor nieuwe voorbeelden is zo’n lijn een gok.",
+      "Nog geen voorbeelden. Straks zie je per aantal twee fouten: op de bekende voorbeelden en op nieuwe.",
+      "Met 2 voorbeelden: 0,03 op de bekende en 1,41 op nieuwe. Door twee punten gaat precies één lijn, maar voor nieuwe voorbeelden is die lijn een gok.",
       "Met 4 voorbeelden: 0,14 tegen 0,59. De kloof is nog maar 0,45.",
       "Met 8 voorbeelden: 0,25 tegen 0,40. De kloof is 0,15.",
       "Met 16 voorbeelden: 0,30 tegen 0,35. De kloof is 0,05.",
       "Met 32 voorbeelden: 0,31 tegen 0,33. De kloof is 0,02.",
-      "Met 64 voorbeelden: 0,33 tegen 0,32. De twee lijnen komen samen bij ongeveer 0,33. Dat is de ruis in de cijfers: lager kan geen model komen."
+      "Met 64 voorbeelden: 0,33 tegen 0,32. De lijnen komen samen bij ongeveer 0,33: de ruis in de cijfers. Lager kan geen model."
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk bij 2 voorbeelden. Hoe groot is de fout op bekende en op nieuwe voorbeelden? Waarom zo verschillend?",
-        "antwoord": "0,03 tegen 1,41: een kloof van 1,38. Door twee punten gaat precies één lijn, dus de fout op die twee is bijna 0. Voor nieuwe voorbeelden is zo'n lijn een gok."
+        "vraag": "Kijk bij 2 voorbeelden. Waarom is de fout op nieuwe voorbeelden zoveel groter?",
+        "antwoord": "0,03 tegen 1,41. Door twee punten gaat precies één lijn, dus op die twee is de fout bijna 0. Voor nieuwe voorbeelden is zo'n lijn een gok."
       },
       {
-        "vraag": "Voorspel: wat gebeurt er met de kloof als je meer voorbeelden geeft? Klik door tot 64.",
-        "antwoord": "De kloof krimpt van 1,38 naar 0,01. Bij 64 voorbeelden is de fout op bekende 0,33 en op nieuwe 0,32."
+        "vraag": "Wat gebeurt er met de kloof als er meer voorbeelden bij komen? Voorspel eerst en klik dan door tot 64.",
+        "antwoord": "De kloof krimpt van 1,38 naar 0,01. Bij 64 voorbeelden is de fout 0,33 op bekende en 0,32 op nieuwe voorbeelden."
       },
       {
         "vraag": "De twee lijnen komen samen bij 0,33 en dalen daarna niet meer. Hoe komt dat?",
-        "antwoord": "Elk cijfer heeft toeval, ruis, van ongeveer plus of min 1. Niemand kan beter voorspellen dan die ruis, dus 0,33 is de ondergrens."
+        "antwoord": "Elk cijfer heeft ruis van ongeveer plus of min 1. Die kan niemand voorspellen, dus lager dan 0,33 kom je niet."
       }
     ],
-    "kern": "Met te weinig voorbeelden overfit een model ook: het leert het toeval mee. Met meer voorbeelden worden de fouten op bekend en nieuw even groot."
+    "kern": "Met te weinig voorbeelden overfit een model: het leert het toeval mee. Met meer voorbeelden worden de fout op bekende en op nieuwe voorbeelden even groot."
   },
   {
     "component": "TrainSpoor",
     "slug": "trainen-met-stapjes",
     "titel": "Trainen met stapjes",
-    "intro": "Een model leren betekent: de getallen in het model zo zetten dat de fout klein wordt. Hier is dat model een lijn met twee getallen, **a** en **b**, die bij acht punten moet passen. Alle mogelijke lijnen proberen kost te veel tijd. De computer doet het daarom anders: in elke ronde probeert hij een toevallig andere stand van a en b (de gestippelde proeflijn). Is de fout van de proef kleiner, dan houdt hij de proef, anders blijft de oude lijn staan. Klik op **Volgende** om de rondes te volgen.",
+    "intro": "Een lijn met twee getallen, **a** en **b**, moet bij acht punten passen. In elke ronde probeert de computer een toevallig andere stand (de gestippelde proeflijn) en houdt die alleen als de fout kleiner is. Klik op **Volgende** om de rondes te volgen.",
     "begrippen": [
       {
         "term": "Fout",
@@ -86,35 +86,35 @@
       },
       {
         "term": "Trainen",
-        "uitleg": "Een model stap voor stap beter maken, door de getallen in het model (hier a en b) steeds een klein beetje te veranderen."
+        "uitleg": "Een model stap voor stap beter maken door de getallen erin (hier a en b) steeds een beetje te veranderen."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "In ronde 1 geeft de proef 314,99. De fout is nu 299,0. Wat gebeurt er met de lijn?",
-        "antwoord": "Niets: 314,99 is niet kleiner dan 299,0, dus de proef wordt weggegooid en a en b blijven 0."
+        "vraag": "In ronde 1 geeft de proef een fout van 314,99. De beste fout is 299,0. Wat gebeurt er met de lijn?",
+        "antwoord": "Niets: 314,99 is niet kleiner dan 299,0. De proef gaat weg en a en b blijven 0."
       },
       {
         "vraag": "Wat gebeurt er in ronde 2, waar de proef 287,57 geeft?",
-        "antwoord": "287,57 is kleiner dan 299,0, dus de proef wordt gehouden. a en b worden 0,05 en -0,15 en de beste fout wordt 287,57."
+        "antwoord": "287,57 is kleiner dan 299,0, dus de proef blijft. a en b worden ongeveer 0,05 en −0,15, en de beste fout wordt 287,57."
       },
       {
-        "vraag": "Klik naar ronde 200. Hoe groot is de fout daar? De beste lijn die je vindt door alle 1281 lijnen te proberen, heeft fout 2,16.",
-        "antwoord": "2,16: precies zo laag. Er waren maar 200 rondes nodig in plaats van 1281 lijnen."
+        "vraag": "Klik naar ronde 200. Hoe groot is de fout daar? Ter vergelijking: de beste van 1281 lijnen heeft fout 2,16.",
+        "antwoord": "2,16: net zo laag, met maar 200 rondes."
       },
       {
-        "vraag": "Bij ronde 20 en 50 wordt de proef toch weggegooid, terwijl de fout daar nog groot is. Waarom?",
-        "antwoord": "De proef moet kleiner zijn dan de beste fout tot dan toe. Bij ronde 50 is de proef 5,5 en de beste fout 5,27, dus niet kleiner. Een slechte gok doet dus nooit pijn."
+        "vraag": "Bij ronde 50 is de fout van de proef nog 5,5. Waarom gaat de proef toch weg?",
+        "antwoord": "De proef moet kleiner zijn dan de beste fout tot dan toe, en die is 5,27. Een slechte proef kost dus nooit iets."
       }
     ],
-    "kern": "Trainen is stapjes bijstellen: probeer iets nieuws, houd het alleen als de fout kleiner wordt. Dat werkt ook als er miljoenen knoppen zijn."
+    "kern": "Trainen is in kleine stapjes bijstellen: probeer iets nieuws en houd het alleen als de fout kleiner wordt. Dat werkt ook met miljoenen knoppen."
   },
   {
     "component": "VerwarringsTabel",
     "slug": "verwarringsmatrix",
     "titel": "Verwarringsmatrix",
     "stappen": 12,
-    "intro": "Hoe goed is een model dat ja of nee zegt? Een percentage goed vertelt niet alles, want je kunt op twee manieren fout zitten. Een spamfilter krijgt hier twaalf mails die hij nog nooit zag. Wij weten bij elke mail of het echt spam is. Klik op **Volgende**: elke mail komt in een van de vier vakjes van de tabel, en onder de tabel zie je de score.",
+    "intro": "Een spamfilter beoordeelt twaalf mails die hij nog nooit zag. Klik op **Volgende**: elke mail komt in een van de vier vakjes, en onder de tabel staat de score.",
     "begrippen": [
       {
         "term": "Spam",
@@ -122,7 +122,7 @@
       },
       {
         "term": "Vals alarm",
-        "uitleg": "Het model zegt „spam”, maar de mail was in werkelijkheid gewoon goed. Je mist dan een mail die je wilde lezen."
+        "uitleg": "Het filter zegt „spam”, maar de mail was gewoon goed. Die mail lees je dan niet."
       },
       {
         "term": "Gemiste spam",
@@ -131,26 +131,26 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst hoeveel van de vier spammails het filter mist en hoeveel valse alarmen er komen. Klik daarna naar het eind.",
+        "vraag": "Hoeveel van de vier spammails mist het filter, en hoeveel valse alarmen geeft het? Voorspel eerst en klik dan naar het eind.",
         "antwoord": "Het filter mist 2 van de 4 spammails (mail 5 en 11) en geeft 1 vals alarm (mail 6)."
       },
       {
-        "vraag": "Het filter heeft 9 van de 12 goed, dus 75%. Een filter dat nooit iets als spam aanmerkt, heeft er 8 van de 12 goed. Hoeveel procent is dat, en wat zegt dat over 75%?",
-        "antwoord": "8 van 12 is 67%. Een filter dat niets doet, scoort dus al bijna even hoog, omdat de meeste mails geen spam zijn. Een percentage goed zegt weinig als de ene soort veel vaker voorkomt."
+        "vraag": "Het filter heeft 9 van de 12 goed: 75%. Een filter dat nooit „spam” zegt, heeft er 8 goed. Hoeveel procent is dat?",
+        "antwoord": "67%. Een filter dat niets doet, scoort dus bijna even hoog, omdat de meeste mails geen spam zijn. Een percentage goed zegt weinig als de ene soort veel vaker voorkomt."
       },
       {
-        "vraag": "Welk vakje geeft de grootste ergernis voor de gebruiker: vals alarm of gemiste spam? Leg uit.",
-        "antwoord": "Dat hangt af van de mail. Bij een filter voor reclame is een gemiste spammail irritant, maar een vals alarm kan een belangrijke mail kosten. Bij een filter voor gevaarlijke mails is missen erger. Daarom kijk je naar beide vakjes en niet naar één percentage."
+        "vraag": "Wat is erger: vals alarm of gemiste spam? Leg uit.",
+        "antwoord": "Dat hangt af van het filter. Bij reclame is een vals alarm erger: je mist misschien een belangrijke mail. Bij gevaarlijke mails is missen erger."
       }
     ],
-    "kern": "De verwarringsmatrix telt vier uitkomsten: goed herkend, goed afgewezen, vals alarm en gemist. Het percentage goed verbergt welke fout het model maakt, dus kijk naar de vakjes."
+    "kern": "De verwarringsmatrix telt vier uitkomsten: goed herkend, goed afgewezen, vals alarm en gemist. Het percentage goed verbergt welke fout het model maakt."
   },
   {
     "component": "TrainTestSplit",
     "slug": "trainen-en-testen",
     "titel": "Trainen en testen",
     "stappen": 0,
-    "intro": "Een model leert van voorbeelden, maar je wilt weten hoe het gaat met voorbeelden die het nog nooit zag. Daarom houd je een deel van je gegevens apart als test. Hier staan veertig leerlingen: uren geoefend en het cijfer dat ze haalden. Een lijn leert van een deel van hen (volle stippen) en wordt getest op de rest (open stippen). Schuif met de balk hoeveel leerlingen voor het trainen zijn en kijk naar de twee foutcijfers.",
+    "intro": "Veertig leerlingen: uren geoefend en cijfer. Een lijn leert van een deel van hen (volle stippen) en wordt getest op de rest (open stippen). Schuif met de balk hoeveel leerlingen voor het trainen zijn en kijk naar de twee fouten.",
     "begrippen": [
       {
         "term": "Trainingsdata",
@@ -158,17 +158,17 @@
       },
       {
         "term": "Testdata",
-        "uitleg": "Voorbeelden die je apart houdt. Het model ziet ze nooit tijdens het leren, zodat je eerlijk kunt meten hoe goed het is op iets nieuws."
+        "uitleg": "Voorbeelden die je apart houdt. Het model ziet ze nooit tijdens het leren, dus je meet er eerlijk mee hoe goed het is op iets nieuws."
       },
       {
         "term": "Fout",
-        "uitleg": "Hoe ver de lijn gemiddeld naast de echte cijfers zit (het verschil, in het kwadraat, gemiddeld over de leerlingen). Kleiner is beter."
+        "uitleg": "Hoe ver de lijn gemiddeld naast de echte cijfers zit: het verschil in het kwadraat, gemiddeld over de leerlingen. Kleiner is beter."
       }
     ],
     "instellingen": {
       "graad": {
         "label": "Hoe buigzaam is de lijn?",
-        "uitleg": "1 is een rechte lijn, hogere getallen geven een lijn met meer bochten. Standaard 6.",
+        "uitleg": "1 is een rechte lijn, een hoger getal geeft meer bochten. Standaard 6.",
         "min": 1,
         "max": 8,
         "stap": 1
@@ -176,22 +176,22 @@
     },
     "opdrachten": [
       {
-        "vraag": "Zet de schuif op 10% en kijk naar beide fouten. Zet hem daarna op 90%. Wat gebeurt er met de fout op de trainingsdata en op de testdata?",
-        "antwoord": "Bij 10% (4 leerlingen) leert de lijn bijna perfect: de fout op de trainingsdata is 0,00 en op de testdata 1,53. Bij 90% (36 leerlingen) is de fout op de trainingsdata 0,76 en op de testdata 1,30. Met meer voorbeelden past de lijn minder precies op de training, maar beter op nieuwe leerlingen."
+        "vraag": "Zet de schuif op 10% en daarna op 90%. Wat gebeurt er met de twee fouten?",
+        "antwoord": "Bij 10% (4 leerlingen): 0,00 op de trainingsdata en 1,53 op de testdata. Bij 90% (36 leerlingen): 0,76 en 1,30. Met meer voorbeelden past de lijn minder precies op de training, maar beter op nieuwe leerlingen."
       },
       {
         "vraag": "Zet de schuif op 50% en probeer bij **Probeer zelf** graad 1, 2 en 6. Welke lijn is het best op de testdata?",
-        "antwoord": "Graad 2 is het beste op de test: 1,08. Graad 1 (rechte lijn) geeft 1,29 op de training en 1,96 op de test: te simpel, beide fouten zijn groot. Graad 6 geeft 0,37 en 2,11: heel mooi op de training, slechter op de test dan graad 2."
+        "antwoord": "Graad 2, met 1,08 op de test. Graad 1 is te simpel (1,29 en 1,96). Graad 6 past mooi op de training (0,37), maar is slechter op de test (2,11)."
       },
       {
         "vraag": "Waarom is de fout op de trainingsdata meestal kleiner dan op de testdata?",
-        "antwoord": "De lijn is gemaakt om precies op de trainingsvoorbeelden te passen, ook op het toeval dat erin zit. De testleerlingen hebben ander toeval, dus daar past de lijn minder goed."
+        "antwoord": "De lijn is gemaakt om op de trainingsvoorbeelden te passen, ook op het toeval erin. De testleerlingen hebben ander toeval."
       },
       {
-        "vraag": "Zet graad op 2 en de schuif op 90%. De fout op de testdata (0,25) is nu kleiner dan op de trainingsdata (0,83). Hoe kan dat?",
-        "antwoord": "Er blijven maar 4 leerlingen over om te testen, en die liggen toevallig dicht bij de lijn. Een test op zo weinig voorbeelden is onbetrouwbaar. Houd daarom genoeg voorbeelden over voor de test."
+        "vraag": "Zet graad op 2 en de schuif op 90%. Waarom is de testfout (0,25) nu kleiner dan de trainingsfout (0,83)?",
+        "antwoord": "Er blijven maar 4 testleerlingen over, en die liggen toevallig dicht bij de lijn. Een test op zo weinig voorbeelden is onbetrouwbaar."
       }
     ],
-    "kern": "Test een model altijd op voorbeelden die het nooit zag, want op zijn trainingsdata scoort het te mooi. Je hebt genoeg voorbeelden nodig voor beide delen: te weinig om van te leren, of te weinig om op te testen, geeft een slecht beeld."
+    "kern": "Test een model altijd op voorbeelden die het nooit zag, want op zijn trainingsdata scoort het te mooi. Houd genoeg voorbeelden over voor allebei."
   }
 ]

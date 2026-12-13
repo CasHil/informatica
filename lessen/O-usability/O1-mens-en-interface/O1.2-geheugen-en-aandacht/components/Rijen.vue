@@ -56,7 +56,7 @@ onBeforeUnmount(() => clearInterval(id))
 .rijen { display: grid; grid-template-columns: 260px 1fr; gap: var(--s-gap); align-items: start; }
 .slidev-layout p.rijen-kop { font-size: var(--t-heading); font-weight: 800; margin: 0 0 8px; line-height: 1.15; }
 .slidev-layout p.rijen-tijd { font-size: 64px; font-weight: 900; margin: 18px 0 8px; font-variant-numeric: tabular-nums; color: var(--c-forest); }
-.rijen-bord { background: #EDE5D0; border-radius: var(--r-sm); height: 350px; padding: 8px 24px; display: flex; flex-direction: column; justify-content: space-between; }
+.rijen-bord { background: #F3EDDD; border-radius: var(--r-sm); height: 350px; padding: 8px 24px; display: flex; flex-direction: column; justify-content: space-between; }
 .rijen-rij { display: flex; font-size: 24px; font-weight: 800; line-height: 1.1; color: var(--c-forest); }
 .rijen-rij.is-r { justify-content: flex-end; }
 </style>

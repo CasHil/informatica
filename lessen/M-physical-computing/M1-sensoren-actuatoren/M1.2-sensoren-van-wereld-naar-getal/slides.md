@@ -178,7 +178,7 @@ UITLEG stap 2 (0:18 tot 0:22). Eén nieuw idee: digitaal is twee waarden, analoo
 Klik 1: een knop is ingedrukt of niet. Klik 2: read_digital() geeft 0 of 1, hetzelfde idee voor een pin. Klik 3: de lichtsensor van de micro:bit geeft 256 stappen. Klik 4: read_analog() geeft 1024 stappen, 0 tot en met 1023.
 Klik 1 tot 4 laten elke keer de uitkomst en het woord ernaast zien.
 Ik zeg: "Digitaal: twee waarden. Analoog: een heel bereik. De computer zet een spanning om in een getal; hoe fijner de stappen, hoe nauwkeuriger."
-Wat er niet bij komt: hoe die omzetting werkt (alleen voor vwo, opdracht 6). En ruis, dat komt in M1.4.
+Wat er niet bij komt: hoe die omzetting werkt (alleen voor vwo, opdracht 7). En ruis, dat komt in M1.4.
 Bereik van read_light_level(): 0 tot 255; van read_analog(): 0 tot 1023. Bron: BBC micro:bit MicroPython docs, Input/Output Pins & Display.
 -->
 
@@ -212,7 +212,7 @@ const programma = (inv) => ({ tekst: `pin0 = ${inv.pin0}, procent = ${Math.round
 UITLEG stap 3, deel 1 (0:23 tot 0:25). Bedien deze slide in het venster dat de klas ziet. Eén nieuw idee: je rekent het getal om naar iets wat jij begrijpt.
 Eerst voorspelt de klas: "De draaiknop staat op 512. Hoeveel procent?" De klas let op de uitvoer bij elke schuifstand. Dan zet ik de schuif op 512; een leerling verklaart hoe 512 bij 50 komt. Daarna 0, 1023 en een getal van de klas.
 Ik leg uit: 0 hoort bij 0 procent, 1023 bij 100 procent, en alles ertussen verdeel je gelijkmatig.
-Wat er niet bij komt: een andere eenheid dan procent (graden: werkblad opdracht 5), en ijken met twee punten (M1.4).
+Wat er niet bij komt: een andere eenheid dan procent (graden: werkblad opdracht 6), en ijken met twee punten (M1.4).
 -->
 
 ---
@@ -270,17 +270,17 @@ class: cols-2-slide
 
 **Meet jouw licht**
 
-1. Start het programma van slide 7
-2. Voeg `print(licht)` toe
-3. Leg je hand op het display
-4. Schrijf het getal op
+1. Start het programma van opdracht 1
+2. Leg je hand op het display
+3. Schrijf het laagste en hoogste getal op
+4. Kies een drempel daartussen
 
 </div>
 <div>
 
 **Jij doet**
 
-Werkblad, opdracht 1: kies je drempel voor een nachtlamp.
+Werkblad, opdracht 1: meet jouw licht en kies een drempel.
 
 Schrijf op je wisbordje wat jouw sensor in het donker geeft.
 
@@ -288,9 +288,9 @@ Schrijf op je wisbordje wat jouw sensor in het donker geeft.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik laat zien hoe ik print(licht) toevoeg en de uitvoer open (micro:bit: seriële console in de editor; simulatie: gewoon in de uitvoer). Bron: Micro:bit Educational Foundation, Python Editor user guide.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik laat zien waar print(licht) staat en open de uitvoer (micro:bit: seriële console in de editor; simulatie: gewoon in de uitvoer). Bron: Micro:bit Educational Foundation, Python Editor user guide.
 Wij doen: één tweetal laat zijn getal zien met en zonder hand.
-Jij doet: iedereen meet en schrijft op het wisbordje: het getal met de hand erop. Op mijn teken houden ze het bordje omhoog. In de simulatie geeft sim.wereld.licht steeds hetzelfde: dan schrijft iedereen het getal op dat in de uitvoer staat.
+Jij doet: iedereen meet en schrijft op het wisbordje: het getal met de hand erop. Op mijn teken houden ze het bordje omhoog. In de simulatie speelt de dag uit opdracht 1 af: dan schrijft iedereen het laagste getal uit de uitvoer op (2).
 Goed: een getal dicht bij 0 (in de simulatie: het getal dat de uitvoer geeft). Wie een getal boven de 150 heeft, houdt de hand niet voor de lampjes of de sensor werkt niet. Daarna kiezen ze een drempel en lopen we langs hun keuze.
 Ik ga pas verder als ongeveer 80% een bruikbaar getal heeft.
 -->
@@ -299,14 +299,14 @@ Ik ga pas verder als ongeveer 80% een bruikbaar getal heeft.
 
 # Werk nu zelf verder
 
-- Iedereen: opdracht 1 tot en met 4
-- Thuis: havo opdracht 5, vwo opdracht 6
+- Iedereen: opdracht 2 tot en met 5
+- Thuis: havo opdracht 6, vwo opdracht 7
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 5 of 6. Ik kijk mee.
+Klaar? Begin aan opdracht 6 of 7. Ik kijk mee.
 
 </div>
 
@@ -314,9 +314,9 @@ Klaar? Maak opdracht 5 of 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Tijdsindeling: opdracht 1a en 1b (de dag met een drempel, papier) 3 minuten (1c is al de begeleide inoefening); opdracht 2 (soorten sensoren, papier) 1 minuut; opdracht 3a en 3c (omrekentabel) 3 minuten; opdracht 3b en 4 (functies schrijven en testen) 3 minuten, wie niet klaar is maakt ze thuis af; opdracht 5 (graden, havo) en opdracht 6 (vwo, stapgrootte) zijn huiswerk of extra.
-Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen, 1c in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
-Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1b.
+Tijdsindeling: opdracht 2 (de dag met een drempel, papier) 3 minuten; opdracht 3 (digitaal of analoog) 1 minuut; opdracht 4 (omrekenen) 3 minuten; opdracht 5 (lamp_aan en het randgeval) 3 minuten. Opdracht 6 (havo, graden) en 7 (vwo, stapgrootte) zijn huiswerk.
+Ik zeg: opdracht 2 tot en met 5, alleen; de eerste twee minuten zonder hulp; vast, eerst je buur, dan ik; wat niet af is doe je thuis; klaar, dan begin je aan 6 of 7.
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2b.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 

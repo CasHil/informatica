@@ -4,10 +4,10 @@
     "dia": 7,
     "slug": "vuistregels-bij-een-deur",
     "titel": "Vuistregels bij een deur",
-    "intro": "Slecht ontwerp is meestal niet toevallig: elk probleem hoort bij een vuistregel voor goed ontwerp die is overtreden. Hier zie je een deur waar je naar buiten wilt, met twee problemen. Je krijgt per probleem twee stappen. Eerst staat er het probleem, en dan de vuistregel die erbij hoort. Bedenk eerst zelf welke regel het is en klik dan op **Volgende** om te controleren.",
+    "intro": "Bij elk probleem in een ontwerp hoort een vuistregel die is overtreden. Hier zie je een deur met twee problemen. Bedenk bij elk probleem zelf de regel en klik dan op **Volgende**.",
     "opdrachten": [
       {
-        "vraag": "Het handvat zegt trekken, maar je moet duwen. Welke vuistregel wordt hier overtreden? Controleer met **Volgende**.",
+        "vraag": "Het handvat zegt trekken, maar je moet duwen. Welke vuistregel wordt overtreden?",
         "antwoord": "Nummer 2: Spreek de taal van de gebruiker. Een staaf als handvat zegt 'trek', dus dat is wat mensen doen."
       },
       {
@@ -16,10 +16,10 @@
       },
       {
         "vraag": "Zou je beide problemen met dezelfde verbetering oplossen?",
-        "antwoord": "Nee, het zijn twee verschillende regels. Je kunt bij één deur op twee manieren fouten maken, en je lost ze op een verschillende manier op."
+        "antwoord": "Nee, het zijn twee verschillende regels. Het handvat los je op met een duwplaat, de stickers door ze weg te halen."
       }
     ],
-    "kern": "Bij de deur worden twee vuistregels overtreden: het handvat spreekt de verkeerde taal (2) en er staat te veel op, zodat je wat belangrijk is niet ziet (8).",
+    "kern": "Bij de deur worden twee vuistregels overtreden. Het handvat spreekt de verkeerde taal (2), en er staat zoveel op dat je het belangrijke niet ziet (8).",
     "begrippen": [
       {
         "term": "Vuistregel",
@@ -32,14 +32,14 @@
     "dia": 9,
     "slug": "vuistregels-bij-een-formulier",
     "titel": "Vuistregels bij een formulier",
-    "intro": "Slecht ontwerp is meestal niet toevallig: elk probleem hoort bij een vuistregel voor goed ontwerp die is overtreden. Hier zie je vier problemen van een formulier om je aan te melden voor een excursie. Je krijgt per probleem twee stappen. Eerst staat er het probleem, en dan de vuistregel die erbij hoort. Bedenk eerst zelf welke regel het is en klik dan op **Volgende** om te controleren.",
+    "intro": "Bij elk probleem in een ontwerp hoort een vuistregel die is overtreden. Hier zie je vier problemen van een formulier om je aan te melden voor een excursie. Bedenk bij elk probleem zelf de regel en klik dan op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Je tikt op Verzenden en er gebeurt drie seconden niets. Welke regel?",
         "antwoord": "Nummer 1: Laat zien wat er gebeurt. Binnen een paar seconden moet je zien dat er iets gebeurt."
       },
       {
-        "vraag": "Wissen wist alles en terug kan niet. Welke regel, en wat zou een betere knop doen?",
+        "vraag": "Wissen wist alles en terug kan niet. Welke regel is dat?",
         "antwoord": "Nummer 3: Laat de gebruiker de baas zijn. Een betere knop vraagt om bevestiging, of laat je het ongedaan maken."
       },
       {
@@ -47,11 +47,11 @@
         "antwoord": "Nummer 5: Voorkom fouten. Maak een foute invoer onmogelijk, bijvoorbeeld met een datumkiezer."
       },
       {
-        "vraag": "De melding is 'Fout 17'. Welke regel, en hoe moet de melding eruit zien?",
+        "vraag": "De melding is 'Fout 17'. Welke regel is dat?",
         "antwoord": "Nummer 9: Help bij fouten. Een goede melding zegt in gewone taal wat er misging en wat je kunt doen, bijvoorbeeld: 'Typ de datum als 03/05/2010'."
       }
     ],
-    "kern": "Eén formulier kan vier regels tegelijk overtreden: geen feedback (1), geen ongedaan maken (3), fouten niet voorkomen (5) en een onbruikbare foutmelding (9).",
+    "kern": "Eén formulier kan vier regels tegelijk overtreden. Het laat niet zien wat er gebeurt (1), je kunt niet terug (3), het voorkomt geen fouten (5) en de foutmelding helpt niet (9).",
     "begrippen": [
       {
         "term": "Vuistregel",
@@ -68,18 +68,18 @@
     "dia": 11,
     "slug": "vuistregels-bij-pictogrammen",
     "titel": "Vuistregels bij pictogrammen",
-    "intro": "Slecht ontwerp is meestal niet toevallig: elk probleem hoort bij een vuistregel voor goed ontwerp die is overtreden. Hier zie je vier problemen van een notitie-app met pictogrammen: kleine plaatjes op knoppen. Je krijgt per probleem twee stappen. Eerst staat er het probleem, en dan de vuistregel die erbij hoort. Bedenk eerst zelf welke regel het is en klik dan op **Volgende** om te controleren.",
+    "intro": "Bij elk probleem in een ontwerp hoort een vuistregel die is overtreden. Hier zie je vier problemen van een notitie-app met pictogrammen. Bedenk bij elk probleem zelf de regel en klik dan op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Twee gelijke kruisjes doen iets anders. Welke regel is dat?",
         "antwoord": "Nummer 4: Doe overal hetzelfde. Wat er hetzelfde uitziet, moet hetzelfde doen."
       },
       {
-        "vraag": "Je moet onthouden welk van de zes pictogrammen 'delen' is. Welke regel, en wat is de oplossing?",
+        "vraag": "Je moet onthouden welk van de zes pictogrammen 'delen' is. Welke regel is dat?",
         "antwoord": "Nummer 6: Laat herkennen, niet onthouden. De oplossing: zet er een naam bij, dan zie je wat het doet."
       },
       {
-        "vraag": "Een kopie maken kost elke keer vier tikken. Welke regel, en wat zou een expert willen?",
+        "vraag": "Een kopie maken kost elke keer vier tikken. Welke regel is dat?",
         "antwoord": "Nummer 7: Wees snel voor experts. Een expert wil een snelle weg, zoals een sneltoets."
       },
       {
@@ -87,7 +87,7 @@
         "antwoord": "Nummer 10: Geef hulp waar het nodig is. Hulp moet kort, doorzoekbaar en bij de taak zijn."
       }
     ],
-    "kern": "Bij de pictogrammen zijn de regels 4, 6, 7 en 10 overtreden: gelijk uitzien maar iets anders doen, onthouden in plaats van herkennen, geen snelle weg voor experts en onbruikbare hulp.",
+    "kern": "Bij de pictogrammen zijn de regels 4, 6, 7 en 10 overtreden. Gelijke knoppen doen iets anders, je moet onthouden, er is geen snelle weg en de hulp helpt niet.",
     "begrippen": [
       {
         "term": "Vuistregel",

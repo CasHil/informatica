@@ -13,7 +13,7 @@
         "uitleg": "In deze lijst een medische eigenschap van een lid, zoals astma of diabetes. Zulke gegevens zijn gevoelig: je wilt niet dat ze bij een bekende naam terechtkomen."
       }
     ],
-    "intro": "Een lijst met gegevens over mensen lijkt veilig als de namen eruit zijn. Maar is hij dan ook echt anoniem? Zwemclub De Brasem heeft een lijst met 12 leden gelekt, zonder namen (verzonnen). Per lid staan er een geboortejaar, een postcode, het geslacht en een bijzonderheid in. Je weet drie gewone dingen over Noor, een lid van de club. Met **Volgende** voeg je een feit toe en zie je welke rijen nog kunnen kloppen: de andere rijen worden vaag.",
+    "intro": "Zwemclub De Brasem heeft een ledenlijst gelekt, zonder namen. Je weet drie gewone dingen over Noor, een lid van de club. Klik op **Volgende** om er telkens één toe te voegen en kijk welke rijen dan nog kunnen kloppen.",
     "stappen": 3,
     "onderschriften": [
       "De gelekte lijst met 12 leden, zonder namen. Onderaan komen straks drie feiten over Noor. Nu passen alle 12 rijen.",
@@ -52,7 +52,7 @@
         "uitleg": "Het aantal leden in de kleinste groep van leden met precies dezelfde gegevens (geboortejaar, postcode en geslacht). Bij k = 3 valt elk lid samen met minstens twee anderen, dus je kunt hem er niet uitpikken."
       }
     ],
-    "intro": "Als gewone gegevens samen een persoon verraden, kun je de gegevens grover maken. Dan lijken meer mensen op elkaar. Hier zie je dezelfde ledenlijst van zwemclub De Brasem. Rechts staat hoe groot de kleinste groep is (k) en hoeveel leden nog een eigen rij hebben (geel). Daaronder staat welke vragen de club nog kan beantwoorden. Met **Volgende** wordt eerst de postcode grover, dan het geboortejaar, en daarna verdwijnt het geslacht.",
+    "intro": "Dezelfde ledenlijst, maar nu worden de gegevens grover gemaakt. Rechts zie je hoe groot de kleinste groep is (k) en welke vragen de club nog kan beantwoorden. Klik op **Volgende**: eerst wordt de postcode grover, dan het geboortejaar, en daarna verdwijnt het geslacht.",
     "stappen": 3,
     "onderschriften": [
       "De lijst zoals hij was. Elk van de 12 leden heeft een unieke combinatie (rijen geel), dus de kleinste groep is 1. De kolom Groep laat per lid zien hoeveel leden dezelfde gegevens hebben.",
@@ -70,7 +70,7 @@
         "antwoord": "k = 3. Bij elk lid in de lijst zijn er minstens twee anderen met dezelfde gegevens."
       },
       {
-        "vraag": "Welke vragen kan de club na stap 3 niet meer beantwoorden, en welke nog wel?",
+        "vraag": "Welke vragen kan de club na stap 3 niet meer beantwoorden? En welke nog wel?",
         "antwoord": "De vragen over postcode 7411, het jaar 2013 en het aantal meisjes kan de club niet meer beantwoorden. \"Hoeveel leden hebben diabetes?\" kan nog steeds."
       },
       {
@@ -78,7 +78,7 @@
         "antwoord": "Je verliest detail. De lijst is veiliger, maar minder precies."
       }
     ],
-    "kern": "Door gegevens grover te maken, kom je in groepen terecht van minstens k personen. Dat beschermt de privacy, maar je verliest detail."
+    "kern": "Grover maken zet elk lid in een groep van minstens k leden. Dat beschermt de privacy, maar de lijst verliest detail."
   },
   {
     "component": "Ledenlijst",
@@ -95,7 +95,7 @@
         "uitleg": "In deze lijst een medische eigenschap van een lid, zoals astma of diabetes. Zulke gegevens zijn gevoelig."
       }
     ],
-    "intro": "Je hebt de gegevens zo grof gemaakt dat elk lid in een groep van minstens 3 zit (k = 3). Dat lijkt veilig. Maar wat staat er in de groep? Hier zie je de grove lijst van zwemclub De Brasem, met de bijzonderheid per lid. Klik op **Volgende**: een groep van drie leden wordt gemarkeerd. Kijk goed naar wat zij gemeen hebben.",
+    "intro": "De lijst is zo grof gemaakt dat elk lid in een groep van minstens drie zit (k = 3). Klik op **Volgende** en kijk wat de drie leden van de gemarkeerde groep gemeen hebben.",
     "stappen": 1,
     "onderschriften": [
       "De ledenlijst na het grover maken. De kleinste groep is 3. Voor elk lid kun je dus niet zien welke rij van hem is, maar misschien wel iets anders.",
@@ -104,7 +104,7 @@
     "opdrachten": [
       {
         "vraag": "Kijk naar de gemarkeerde groep. Wat hebben de drie leden gemeen?",
-        "antwoord": "Alle drie hebben diabetes. Wie weet dat iemand tot deze groep hoort (postcode 742, geboren in 2010 of 2011), weet daarom ook dat die persoon diabetes heeft."
+        "antwoord": "Alle drie hebben diabetes. Wie weet dat iemand in 742* woont en in 2010 of 2011 is geboren, weet dus ook dat die persoon diabetes heeft."
       },
       {
         "vraag": "De groep is groot genoeg (3). Waarom helpt dat hier niet?",

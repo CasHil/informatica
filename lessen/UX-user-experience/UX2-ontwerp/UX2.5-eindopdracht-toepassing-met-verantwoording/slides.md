@@ -153,9 +153,9 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 
 # Schrijf de verantwoording van twee keuzes
 
-- Verantwoording 1 en 2 (havo drie, vwo vier)
+- Opdracht 1: verantwoording 1 en 2
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Volgende keuze of de rubric
 
 <Timer :minuten="13" />
@@ -163,9 +163,9 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 <!--
 SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Ik teken af (mijlpaal 3, 4 en 5 uit UX2.4) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
 Op het werkblad controleert elke leerling zelf: staat de keuze concreet, staat de persona met de stap uit de reis erbij, staat het effect (denken, doen of voelen) met een verwachting in een getal, en staat het bewijs uit mijn test (ook als de verwachting niet klopte) met wat het betekent?
-Havo: elke keuze vier delen. Vwo: bij elke keuze ook wat één tester niet kan zeggen.
+Havo en vwo: elke keuze vier delen. Vwo: bij verantwoording 4 ook een neveneffect.
 Ik loop eerst langs de leerlingen die mijlpaal 3, 4 of 5 nog niet hebben.
-Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken af en stel een vraag; aan het eind lever je alles in) en klaar (volgende keuze of de rubric). Wie bij controle 1 onder de 80% zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
+Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af en stel een vraag; aan het eind lever je alles in) en klaar (volgende keuze of de rubric). Wie bij controle 1 onder de 80% zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
 -->
 
 ---
@@ -205,10 +205,10 @@ Daarna de collegiale check.
 
 <Timer :minuten="4" />
 
-Zoek in het werk van je buur drie dingen: een gebruiker, een getal, een uitslag.
+Opdracht 2. Zoek bij elke keuze een gebruiker, een getal en een uitslag. Schrijf dan twee tips.
 
 <!--
-COLLEGIALE CHECK (0:30 tot 0:34). Tweetallen wisselen de werkbladen. Elke lezer geeft twee tips: één wat al sterk is, één wat nog mist (geen gebruiker, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
+COLLEGIALE CHECK (0:30 tot 0:34). Werkblad opdracht 2. Leerlingen wisselen hun werkblad met iemand uit een ander tweetal. Elke lezer geeft twee tips: één wat al sterk is, één wat nog mist (geen gebruiker, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
 Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
 -->
 
@@ -216,7 +216,7 @@ Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
 
 # Schrijf de rest: terugblik en logboek
 
-Wat zegt één tester niet? Welke test volgt?
+Maak opdracht 1 af. Dan opdracht 3: wat zegt één tester niet? En opdracht 4: je logboek.
 
 <Timer :minuten="10" />
 
@@ -244,7 +244,7 @@ INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stape
 
 # Exit-ticket
 
-1. Verantwoord de keuze: tekstlink in plaats van knop
+1. Verantwoord: tekstlink in plaats van knop (Noor, gegevens, 3 tikken)
 2. Verwacht 3, gemeten 4. Wat zegt dat?
 3. Noem iets wat één tester niet bewijst
 4. Wat neem je mee uit thema UX?

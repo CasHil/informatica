@@ -2,23 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **De test.** Stel drie vragen: 1. Wat wil de app dat ik doe? 2. Wat zou ik kiezen als ik alles zag? 3. Werkt het ontwerp mij tegen?
 
-De drie vragen (de test):
+> **Soorten en grens.** Er zijn drie soorten misleidend ontwerp: **moeite** (effect: doen), **druk** (effect: voelen) en **verstopt** (effect: denken). Eerlijk overtuigen is het als het klopt en je even makkelijk nee kunt zeggen als ja.
 
-1. Wat wil de app dat ik doe?
-2. Wat zou ik kiezen als ik alles zag?
-3. Werkt het ontwerp mij tegen?
+## Opdracht 1: Test vier schermen
 
-De drie soorten: **moeite** (effect: doen), **druk** (effect: voelen), **verstopt** (effect: denken).
-
-De grens met eerlijk overtuigen: klopt het, en kan ik even makkelijk nee zeggen als ja?
-
-Alle apps hieronder zijn verzonnen.
-
-## Opdracht 1: vier schermen
-
-Vul voor elk scherm in: wat wil de app, wat zou jij kiezen, duwt het ontwerp je (ja of nee), en de soort.
+Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, duwt het ontwerp je (ja of nee), en welke soort is het.
 
 **A. Pluspost.** Een nieuwsbriefscherm met twee knoppen: een grote groene "Ja, ik wil korting" en een grijze "Nee, ik betaal liever de volle prijs".
 
@@ -44,32 +34,34 @@ Vul voor elk scherm in: wat wil de app, wat zou jij kiezen, duwt het ontwerp je 
 | --- | --- | --- | --- |
 | | | | |
 
-Vwo: noem bij D ook de tweede soort die erin zit.
+**D (vwo).** Noem ook de tweede soort die in scherm D zit: ........................
 
-## Opdracht 2: eerlijk of misleidend?
+## Opdracht 2: Beoordeel of het eerlijk is
 
-Beantwoord bij elk geval de twee grensvragen: klopt het, en kan ik even makkelijk nee zeggen als ja? Schrijf daarna: eerlijk of misleidend.
+Beantwoord bij elk geval de twee grensvragen: klopt het, en kun je even makkelijk nee zeggen als ja? Schrijf daarna op of het eerlijk of misleidend is.
 
 **E.** Treinbuddy toont bij een treinrit "Nog 2 plaatsen vrij". Het getal komt uit het boekingssysteem en wordt elke minuut ververst. Nee zeggen is één tik.
 
 **F.** Reisbeer toont "Nog 1 kamer!" bij hotel Duinroos. Het hotel heeft twintig kamers vrij; Reisbeer laat er maar één zien.
 
-**G (vwo).** Sportvos biedt je bij het opzeggen 50% korting aan. Dit is het zevende scherm van acht. Is het aanbod misleidend? En de route erheen?
+**G (vwo).** Sportvos biedt je bij het opzeggen 50% korting aan. Dit is het zevende scherm van acht. Beoordeel het aanbod en de route erheen apart.
 
-## Opdracht 3: maak het eerlijk
+## Opdracht 3: Maak het opzeggen eerlijk
 
-Herontwerp het opzeggen bij Sportvos in hoogstens drie schermen. Schrijf bij elk scherm de titel en de knop. Zeg daarna: wat verliest Sportvos, en wat wint de gebruiker?
+**a.** Ontwerp het opzeggen bij Sportvos opnieuw, in hoogstens drie schermen. Schrijf bij elk scherm de titel en de knop.
 
-## Opdracht 4: de wet (vwo)
+**b.** Schrijf op wat Sportvos daardoor verliest en wat de gebruiker wint.
+
+## Opdracht 4: Pas de wet toe (vwo)
 
 In de Digital Services Act (EU, 2022) staat in artikel 25 ongeveer dit (vrij samengevat; het geldt voor onlineplatforms en niet voor kleine bedrijven): een onlineplatform mag zijn schermen niet zo ontwerpen of inrichten dat het gebruikers misleidt of manipuleert, of hun vermogen om vrij en geïnformeerd te kiezen wezenlijk beperkt.
 
-**a.** Neem aan dat de apps A tot en met D onlineplatforms zijn. Welke van de schermen vallen volgens jou onder deze tekst? Geef per scherm één reden.
+**a.** Neem aan dat de apps A tot en met D onlineplatforms zijn. Kies welke schermen volgens jou onder deze tekst vallen. Geef per scherm een reden.
 
-**b.** De wet noemt geen lijst met patronen. Noem een voordeel en een nadeel daarvan.
+**b.** De wet noemt geen lijst met patronen. Noem daarvan een voordeel en een nadeel.
 
-**c.** Het eerlijke aanbod van Sportvos (opdracht 2G) staat in een misleidende route. Hoe zou een toezichthouder dat moeten beoordelen: het aanbod, de route of het geheel? Kies en onderbouw in drie zinnen.
+**c.** Het eerlijke aanbod van Sportvos (opdracht 2G) staat in een misleidende route. Kies wat een toezichthouder moet beoordelen: het aanbod, de route of het geheel. Onderbouw je keuze in drie zinnen.
 
-## Opdracht 5: extra
+## Opdracht 5: Test een scherm op je telefoon (extra)
 
-Open op je eigen telefoon een scherm dat jou iets laat kiezen (een abonnement, meldingen, toestemming). Loop de drie vragen langs. Is het eerlijk overtuigen of misleidend? Noteer de soort en je reden, zonder de naam van de app erbij te zetten.
+Open op je telefoon een scherm waar je iets kiest, zoals een abonnement, meldingen of toestemming. Stel de drie vragen van de test. Schrijf op of het eerlijk of misleidend is, met de soort en je reden. Zet de naam van de app er niet bij.

@@ -44,7 +44,7 @@ WHERE woonplaats = 'Utrecht' AND klas = '4V';
 
 2 rijen. Veelgemaakte fouten: `SELECT *` (te veel kolommen), `OR` in plaats van `AND` (5 rijen: Noor, Daan, Yara, Lotte en Fenna, want elke 4V-leerling of elke Utrechter komt mee), `Utrecht` zonder aanhalingstekens (`no such column: Utrecht`).
 
-## Opdracht 3 en 4
+## Opdracht 3
 
 | | Zoekopdracht | Aantal rijen | Resultaat |
 | --- | --- | --- | --- |
@@ -55,9 +55,9 @@ WHERE woonplaats = 'Utrecht' AND klas = '4V';
 
 Bij 3b is er geen `WHERE`: alle rijen doen mee. Wie hier `WHERE` toevoegt, heeft de ontdekking van slide 3 niet onthouden (kolommen én rijen: rijen mag "alle" zijn).
 
-**Opdracht 4a** (T1): de voorspellingen uit 3a tot en met 3d kloppen met de tabel hierboven.
+**e.** (T1) De voorspellingen uit 3a tot en met 3d kloppen met de tabel hierboven.
 
-**Opdracht 4b** (I)
+**f.** (I)
 
 | Wat je typt | Melding of resultaat |
 | --- | --- |
@@ -65,9 +65,9 @@ Bij 3b is er geen `WHERE`: alle rijen doen mee. Wie hier `WHERE` toevoegt, heeft
 | `SELECT * FROM leerlingen WHERE woonplaats = Zeist;` | `Fout: no such column: Zeist` |
 | `SELECT * FROM leerlingen WHERE woonplaats = 'zeist';` | geen melding, 0 rijen |
 
-Oorzaken: het eerste woord is geen SQL-woord (typefout). Zonder aanhalingstekens leest SQLite `Zeist` als de naam van een kolom, en die bestaat niet. Bij `'zeist'` klopt de zoekopdracht, maar tekst is hoofdlettergevoelig: er is geen rij met precies `zeist`, dus 0 rijen. Een zoekopdracht zonder fout kan dus toch niets opleveren; dat is geen foutmelding. De exacte tekst van de melding kan per SQLite-versie iets verschillen.
+**g.** (I) Het eerste woord is geen SQL-woord (typefout). Zonder aanhalingstekens leest SQLite `Zeist` als de naam van een kolom, en die bestaat niet. Bij `'zeist'` klopt de zoekopdracht, maar tekst is hoofdlettergevoelig: er is geen rij met precies `zeist`, dus 0 rijen. Een zoekopdracht zonder fout kan dus toch niets opleveren; dat is geen foutmelding. De exacte tekst van de melding kan per SQLite-versie iets verschillen.
 
-## Opdracht 5 (havo)
+## Opdracht 4 (havo)
 
 **a.** (T1)
 
@@ -86,9 +86,11 @@ SELECT cijfer_id, cijfer FROM cijfers WHERE vak_id = 2 AND cijfer >= 8;
 SELECT * FROM cijfers WHERE datum > '2026-10-31';
 ```
 
-6 rijen: cijfer_id 19 tot en met 24. `>` werkt omdat de datum als jaar-maand-dag is opgeschreven: dan staat de volgorde van de tekst gelijk aan de volgorde in de tijd. Bij dag-maand-jaar werkt het niet.
+6 rijen: cijfer_id 19 tot en met 24.
 
-**c.** (T1)
+**c.** (T2) `>` werkt omdat de datum als jaar-maand-dag is opgeschreven: dan staat de volgorde van de tekst gelijk aan de volgorde in de tijd. Bij dag-maand-jaar werkt het niet.
+
+**d.** (T1)
 
 ```sql
 SELECT * FROM cijfers WHERE leerling_id = 3 AND cijfer < 6;
@@ -96,7 +98,7 @@ SELECT * FROM cijfers WHERE leerling_id = 3 AND cijfer < 6;
 
 1 rij: cijfer_id 7 (leerling 3, vak 1, 4.5, 2026-09-18). Het cijfer 6.0 (cijfer_id 8 en 20) valt af, want 6.0 is niet kleiner dan 6.
 
-**d.** (T1)
+**e.** (T1)
 
 ```sql
 SELECT voornaam FROM leerlingen WHERE woonplaats <> 'Zeist';
@@ -104,7 +106,7 @@ SELECT voornaam FROM leerlingen WHERE woonplaats <> 'Zeist';
 
 5 rijen: Noor, Daan, Yara, Lotte, Ravi.
 
-## Opdracht 6 (vwo)
+## Opdracht 5 (vwo)
 
 **a.** (T2) `SELECT voornaam FROM leerlingen WHERE klas = '4V' OR woonplaats = 'Bunnik';`: 5 rijen: Noor, Yara, Lotte, Ravi, Fenna. (Yara voldoet aan allebei en komt één keer voor.)
 
@@ -115,17 +117,19 @@ SELECT voornaam FROM leerlingen WHERE woonplaats <> 'Zeist';
 | zonder haakjes | 5 | Noor, Yara, Lotte, Ravi, Fenna |
 | met haakjes | 1 | Ravi |
 
-Zonder haakjes gaat `AND` eerder dan `OR`: de zoekopdracht betekent "4V, of (Bunnik en Ravi)". Met haakjes: "(4V of Bunnik), en Ravi". Regel: `AND` bindt sterker dan `OR`; zet haakjes zodat het duidelijk is wat je bedoelt.
+**c.** (I) Zonder haakjes gaat `AND` eerder dan `OR`: de zoekopdracht betekent "4V, of (Bunnik en Ravi)". Met haakjes: "(4V of Bunnik), en Ravi". Regel: `AND` bindt sterker dan `OR`; zet haakjes zodat het duidelijk is wat je bedoelt.
 
-**c.** (T2)
+**d.** (T2)
 
 ```sql
 SELECT * FROM cijfers WHERE (vak_id = 1 OR vak_id = 3) AND cijfer < 5.5;
 ```
 
-3 rijen: cijfer_id 7, 12 en 24. Zonder haakjes (`WHERE vak_id = 1 OR vak_id = 3 AND cijfer < 5.5`) geeft SQL 11 rijen: alle tien cijfers voor Wiskunde, plus cijfer 24 (Informatica, 5.0). Dat komt doordat `AND` eerder gaat: "vak 1, of (vak 3 en onder 5.5)".
+3 rijen: cijfer_id 7, 12 en 24.
 
-## Opdracht 7
+**e.** (T2) Zonder haakjes (`WHERE vak_id = 1 OR vak_id = 3 AND cijfer < 5.5`) geeft SQL 11 rijen: alle tien cijfers voor Wiskunde, plus cijfer 24 (Informatica, 5.0). Dat komt doordat `AND` eerder gaat: "vak 1, of (vak 3 en onder 5.5)".
+
+## Opdracht 6
 
 **a.** (T2)
 
@@ -157,6 +161,8 @@ for leerling in leerlingen:
 
 Uitvoer: `Ravi`.
 
+**d.** (I)
+
 | SQL | Python |
 | --- | --- |
 | `=` | `==` |
@@ -167,7 +173,7 @@ Uitvoer: `Ravi`.
 
 De `WHERE` is de `if` in de lus. Het verschil: in SQL zeg je wat je wilt hebben, in Python schrijf je hoe de computer het moet zoeken.
 
-## Opdracht 8 (extra)
+## Opdracht 7 (extra)
 
 **a.** (T1)
 
@@ -182,9 +188,11 @@ De vinkjes bij voornaam en klas bepalen de kolommen van `SELECT`. De twee voorwa
 
 **b.** (T1) Noor (4V, Utrecht) en Lotte (4V, Utrecht): 2 rijen. De woonplaats staat niet in het resultaat, maar de voorwaarde werkt wel.
 
-**c.** (T2) Vinkjes bij voornaam en klas, voorwaarde `< 4` onder leerling_id. SQL: `SELECT voornaam, klas FROM leerlingen WHERE leerling_id < 4;`. Resultaat: Sam (4H), Noor (4V) en Daan (4H).
+**c.** (T2) Vinkjes bij voornaam en klas, voorwaarde `< 4` onder leerling_id.
 
-**d.** (T3) Voorbeeld: een voordeel is dat je geen regels hoeft te onthouden en geen schrijffout in `SELECT` of `WHERE` kunt maken. Een nadeel is dat een formulier minder kan dan SQL en dat SQL overal werkt waar een database is. Elk redelijk antwoord met één voordeel en één nadeel is goed.
+**d.** (T2) `SELECT voornaam, klas FROM leerlingen WHERE leerling_id < 4;` Resultaat: Sam (4H), Noor (4V) en Daan (4H).
+
+**e.** (T3) Voorbeeld: een voordeel is dat je geen regels hoeft te onthouden en geen schrijffout in `SELECT` of `WHERE` kunt maken. Een nadeel is dat een formulier minder kan dan SQL en dat SQL overal werkt waar een database is. Elk redelijk antwoord met één voordeel en één nadeel is goed.
 
 ## Exit-ticket
 

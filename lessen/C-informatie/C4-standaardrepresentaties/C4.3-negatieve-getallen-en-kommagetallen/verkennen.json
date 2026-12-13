@@ -5,9 +5,18 @@
     "slug": "aftellen-onder-nul",
     "titel": "Aftellen onder nul",
     "begrippen": [
-      { "term": "Bit en byte", "uitleg": "Een bit is een 0 of een 1, als een lampje dat uit of aan staat. Acht bits samen heten een byte." },
-      { "term": "Gewoon getal", "uitleg": "Je leest de bits als een gewoon binair getal: van rechts naar links tellen de plekken voor 1, 2, 4, 8, 16, 32, 64 en 128. Zo past een byte op de getallen 0 tot en met 255." },
-      { "term": "Getal met min-teken", "uitleg": "Een andere manier om dezelfde acht bits te lezen, zodat ook negatieve getallen kunnen. Dan loopt een byte van -128 tot en met 127." }
+      {
+        "term": "Bit en byte",
+        "uitleg": "Een bit is een 0 of een 1, als een lampje dat uit of aan staat. Acht bits samen heten een byte."
+      },
+      {
+        "term": "Gewoon getal",
+        "uitleg": "Je leest de bits als een gewoon binair getal: van rechts naar links tellen de plekken voor 1, 2, 4, 8, 16, 32, 64 en 128. Zo past een byte op de getallen 0 tot en met 255."
+      },
+      {
+        "term": "Getal met min-teken",
+        "uitleg": "Een andere manier om dezelfde acht bits te lezen, zodat ook negatieve getallen kunnen. Dan loopt een byte van -128 tot en met 127."
+      }
     ],
     "onderschriften": [
       "Acht lampjes (bits), allemaal uit: `00000000`. Gewoon gelezen is dat 0. Je gaat aftellen: bij elke klik gaat er één af. Let op de bits.",
@@ -17,11 +26,20 @@
       "`11111100`: gewoon gelezen 252.",
       "`11111011`: gewoon gelezen 251. Nu komt er een derde kolom bij: met min-teken gelezen zijn dit de getallen 0, -1, -2, -3, -4 en -5. Alle negatieve getallen beginnen met een 1."
     ],
-    "intro": "Een computer heeft geen min-teken, alleen nullen en enen. Toch kan hij negatieve getallen opslaan. Hoe, dat zie je als je aftelt vanaf 0. Hier tellen acht lampjes (bits) af, beginnend bij `00000000`. In de kolom **gewoon** staat elke stand als gewoon binair getal. Klik op **Volgende**: elke stap telt er één af. Bij de laatste stap komt de derde kolom **met min-teken** erbij.",
+    "intro": "Acht lampjes (bits) tellen af vanaf `00000000`. De kolom **gewoon** toont elke stand als gewoon binair getal. Klik op **Volgende**: bij de laatste stap komt de kolom **met min-teken** erbij.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: welke bits komen er na `00000000` als je 1 aftelt? Klik daarna op **Volgende**.", "antwoord": "`11111111`. De teller kan niet lager dan 0 en springt rond naar het hoogste getal van acht bits: 255." },
-      { "vraag": "Klik door tot het einde. Welke getallen staan er in de kolom **gewoon**, en welke in de kolom **met min-teken**?", "antwoord": "Gewoon: 255, 254, 253, 252 en 251. Met min-teken: -1, -2, -3, -4 en -5." },
-      { "vraag": "Wat valt op aan de bits van -1, -2 en -3?", "antwoord": "Ze beginnen allemaal met een 1. Die bit vooraan laat zien dat het getal negatief is. Hetzelfde bitpatroon kan dus 255 zijn of -1: het hangt ervan af hoe je het leest." }
+      {
+        "vraag": "Voorspel eerst: welke bits komen er na `00000000` als je 1 aftelt? Klik daarna op **Volgende**.",
+        "antwoord": "`11111111`. De teller kan niet lager dan 0 en springt rond naar het hoogste getal van acht bits: 255."
+      },
+      {
+        "vraag": "Klik door tot het einde. Welke getallen staan er in de kolom **gewoon**, en welke in de kolom **met min-teken**?",
+        "antwoord": "Gewoon: 255, 254, 253, 252 en 251. Met min-teken: -1, -2, -3, -4 en -5."
+      },
+      {
+        "vraag": "Wat valt op aan de bits van -1, -2 en -3?",
+        "antwoord": "Ze beginnen allemaal met een 1. Die bit vooraan laat zien dat het getal negatief is. Hetzelfde bitpatroon is dus 255 of -1, afhankelijk van hoe je het leest."
+      }
     ],
     "kern": "Als je vanaf 0 aftelt, krijg je bits die met een 1 beginnen. Lees je die bits als getal met min-teken, dan zijn dat de negatieve getallen: `11111111` is -1."
   },
@@ -31,19 +49,48 @@
     "slug": "twee-complement-lezen",
     "titel": "Twee-complement lezen",
     "begrippen": [
-      { "term": "Twee-complement", "uitleg": "De manier waarop computers negatieve getallen opslaan. In een byte telt de eerste plek voor -128 in plaats van +128. Zo kun je met acht bits getallen van -128 tot en met 127 schrijven." },
-      { "term": "Plekwaarde", "uitleg": "Elke plek in een bitreeks heeft een eigen waarde: van rechts naar links 1, 2, 4, 8, 16, 32 en 64. Staat er op een plek een 1, dan telt de waarde mee, bij een 0 niet." }
+      {
+        "term": "Twee-complement",
+        "uitleg": "De manier waarop computers negatieve getallen opslaan. In een byte telt de eerste plek voor -128 in plaats van +128. Zo kun je met acht bits getallen van -128 tot en met 127 schrijven."
+      },
+      {
+        "term": "Plekwaarde",
+        "uitleg": "Elke plek in een byte heeft een eigen waarde: van rechts naar links 1, 2, 4, 8, 16, 32, 64, en vooraan -128. Bij een 1 telt de plek mee, bij een 0 niet."
+      }
     ],
     "stappenMax": 8,
     "instellingen": {
-      "bits": { "label": "De bitreeks", "uitleg": "Kies een reeks van acht bits.", "opties": ["11111101", "00000101", "10000000", "01111111", "11111111", "10000001"] }
+      "bits": {
+        "label": "De bitreeks",
+        "uitleg": "Kies een reeks van acht bits.",
+        "opties": [
+          "11111101",
+          "00000101",
+          "10000000",
+          "01111111",
+          "11111111",
+          "10000001"
+        ]
+      }
     },
-    "intro": "Hoe schrijf je een negatief getal in een byte? Door één plek van waarde te veranderen. Je ziet acht plekken. De eerste plek is niet +128 maar -128, de andere zijn zoals bij gewone binaire getallen. Staat er een 1 onder een plek, dan telt die plek mee. Klik op **Volgende**: bij elke stap beslis je over één plek, en onderaan groeit de som.",
+    "intro": "De eerste plek van een byte telt hier niet +128, maar -128. Staat er een 1 onder een plek, dan telt die plek mee. Klik op **Volgende**: bij elke stap komt er één plek bij de som.",
     "opdrachten": [
-      { "vraag": "Reken `11111101` door. Welke plekken tellen mee, en wat is de som?", "antwoord": "-128, 64, 32, 16, 8, 4 en 1 (de plek van 2 is een 0). Samen -128 + 64 + 32 + 16 + 8 + 4 + 1 = -3." },
-      { "vraag": "Kies `11111111`. Voorspel eerst het getal.", "antwoord": "-1. Alle plekken tellen mee: -128 + 127 = -1." },
-      { "vraag": "Kies `10000000` en daarna `01111111`. Wat is het kleinste en wat het grootste getal in één byte?", "antwoord": "`10000000` is -128, het kleinste. `01111111` is 127, het grootste. Een byte met min-teken gaat dus van -128 tot en met 127." },
-      { "vraag": "Kies `00000101`. Wat is het verschil met gewoon binair lezen?", "antwoord": "Geen: het is 5. Begint de reeks met een 0, dan telt de plek van -128 niet mee en lees je het getal zoals altijd." }
+      {
+        "vraag": "Reken `11111101` door. Welke plekken tellen mee, en wat is de som?",
+        "antwoord": "-128, 64, 32, 16, 8, 4 en 1 (de plek van 2 is een 0). Samen -128 + 64 + 32 + 16 + 8 + 4 + 1 = -3."
+      },
+      {
+        "vraag": "Kies `11111111`. Voorspel eerst het getal.",
+        "antwoord": "-1. Alle plekken tellen mee: -128 + 127 = -1."
+      },
+      {
+        "vraag": "Kies `10000000` en daarna `01111111`. Wat is het kleinste en wat het grootste getal in één byte?",
+        "antwoord": "`10000000` is -128, het kleinste. `01111111` is 127, het grootste. Een byte met min-teken gaat dus van -128 tot en met 127."
+      },
+      {
+        "vraag": "Kies `00000101`. Wat is het verschil met gewoon binair lezen?",
+        "antwoord": "Geen: het is 5. Begint de reeks met een 0, dan telt de plek van -128 niet mee en lees je het getal zoals altijd."
+      }
     ],
     "kern": "Bij getallen met min-teken telt de eerste bit als -128. Begint een byte met een 1, dan is het getal negatief."
   },
@@ -53,18 +100,42 @@
     "slug": "twee-complement-schrijven",
     "titel": "Twee-complement schrijven",
     "begrippen": [
-      { "term": "Twee-complement", "uitleg": "De manier waarop computers negatieve getallen opslaan. In een byte telt de eerste plek voor -128 in plaats van +128, zodat je getallen van -128 tot en met 127 kunt schrijven." },
-      { "term": "Bits omdraaien", "uitleg": "Elke 0 wordt een 1 en elke 1 een 0. Van `00000101` wordt `11111010`." }
+      {
+        "term": "Twee-complement",
+        "uitleg": "De manier waarop computers negatieve getallen opslaan. In een byte telt de eerste plek voor -128 in plaats van +128, zodat je getallen van -128 tot en met 127 kunt schrijven."
+      },
+      {
+        "term": "Bits omdraaien",
+        "uitleg": "Elke 0 wordt een 1 en elke 1 een 0. Van `00000101` wordt `11111010`."
+      }
     ],
     "instellingen": {
-      "getal": { "label": "Het getal zonder min-teken", "uitleg": "Kies een getal van 1 tot en met 128. Je schrijft dan het negatieve getal op.", "min": 1, "max": 128, "stap": 1 }
+      "getal": {
+        "label": "Het getal zonder min-teken",
+        "uitleg": "Kies een getal van 1 tot en met 128. Je schrijft dan het negatieve getal op.",
+        "min": 1,
+        "max": 128,
+        "stap": 1
+      }
     },
-    "intro": "Om een negatief getal als byte op te schrijven, hoef je niet te zoeken: er is een vaste werkwijze. Je schrijft het getal zonder min-teken als gewone byte, draait alle bits om en telt er 1 bij. Hier schrijf je -5 op. Klik op **Volgende**: elke stap voegt een regel toe. Onderaan lees je het resultaat terug met de plekken -128, 64, 32 en zo verder.",
+    "intro": "Een negatief getal schrijf je in drie stappen: het getal zonder min-teken als byte, alle bits omdraaien, er 1 bij tellen. Klik op **Volgende**: elke stap voegt een regel toe. Onderaan lees je het resultaat terug.",
     "opdrachten": [
-      { "vraag": "Schrijf -5 op. Wat zijn de drie regels bits, en wat lees je terug?", "antwoord": "`00000101`, dan omgedraaid `11111010`, dan er 1 bij: `11111011`. Terug lezen: -128 + 64 + 32 + 16 + 8 + 2 + 1 = -5." },
-      { "vraag": "Kies **1**. Welke bits krijg je voor -1?", "antwoord": "`11111111`. Dat klopt: alle acht plekken tellen mee en -128 + 127 = -1." },
-      { "vraag": "Kies **128**. Wat valt op?", "antwoord": "Je krijgt `10000000`, en dat is -128: het kleinste getal in een byte. Er is geen +128, want daar is geen plek voor." },
-      { "vraag": "Kies zelf een getal en voorspel het resultaat. Controleer dan met de stappen. Welke bits veranderen bij 'er 1 bijtellen'?", "antwoord": "Alleen de bits rechts: de enen helemaal rechts worden nullen en de eerste 0 daarvoor wordt een 1. Bij -5 verandert alleen de laatste bit, van 0 naar 1. Bij -4 wordt `11111011` na het bijtellen `11111100`." }
+      {
+        "vraag": "Schrijf -5 op. Wat zijn de drie regels bits, en wat lees je terug?",
+        "antwoord": "`00000101`, dan omgedraaid `11111010`, dan er 1 bij: `11111011`. Terug lezen: -128 + 64 + 32 + 16 + 8 + 2 + 1 = -5."
+      },
+      {
+        "vraag": "Kies **1**. Welke bits krijg je voor -1?",
+        "antwoord": "`11111111`. Dat klopt: alle acht plekken tellen mee en -128 + 127 = -1."
+      },
+      {
+        "vraag": "Kies **128**. Wat valt op?",
+        "antwoord": "Je krijgt `10000000`, en dat is -128: het kleinste getal in een byte. Er is geen +128, want daar is geen plek voor."
+      },
+      {
+        "vraag": "Kies zelf een getal en voorspel het resultaat. Welke bits veranderen er bij 'er 1 bijtellen'?",
+        "antwoord": "Alleen bits aan de rechterkant: de enen helemaal rechts worden nullen, en de 0 daarvoor wordt een 1. Bij -5 verandert alleen de laatste bit. Bij -4 wordt `11111011` na het bijtellen `11111100`."
+      }
     ],
     "kern": "Om -n op te schrijven draai je alle bits van n om en tel je er 1 bij. Lees je het resultaat terug, dan krijg je weer -n."
   },
@@ -74,12 +145,21 @@
     "slug": "overloop-van-een-byte",
     "titel": "Overloop van een byte",
     "begrippen": [
-      { "term": "Bit en byte", "uitleg": "Een bit is een 0 of een 1, als een lampje dat uit of aan staat. Acht bits samen heten een byte." },
-      { "term": "Gewoon en met min-teken", "uitleg": "Dezelfde acht bits kun je op twee manieren lezen. Gewoon geeft de getallen 0 tot en met 255. Met min-teken geeft het -128 tot en met 127, waarbij een 1 vooraan een negatief getal betekent." },
-      { "term": "Overloop", "uitleg": "Als een teller boven zijn hoogste stand komt en weer helemaal onderaan begint, zoals de kilometerteller van een auto." }
+      {
+        "term": "Bit en byte",
+        "uitleg": "Een bit is een 0 of een 1, als een lampje dat uit of aan staat. Acht bits samen heten een byte."
+      },
+      {
+        "term": "Gewoon en met min-teken",
+        "uitleg": "Dezelfde acht bits kun je op twee manieren lezen. Gewoon geeft de getallen 0 tot en met 255. Met min-teken geeft het -128 tot en met 127, waarbij een 1 vooraan een negatief getal betekent."
+      },
+      {
+        "term": "Overloop",
+        "uitleg": "Als een teller boven zijn hoogste stand komt en weer helemaal onderaan begint, zoals de kilometerteller van een auto."
+      }
     ],
     "onderschriften": [
-      "Acht lampjes tellen op, vanaf 125 (`01111101`). In de kolom **gewoon** staat 125, met min-teken ook 125. De 0 vooraan betekent: positief. Je telt op met elke klik.",
+      "Acht lampjes tellen op vanaf 125 (`01111101`). Gewoon en met min-teken is dat 125. De 0 vooraan betekent: positief.",
       "126: `01111110`. Gewoon en met min-teken is het hetzelfde getal.",
       "127: `01111111`. Dit is het grootste getal dat met min-teken in een byte past. Alle bits staan aan, behalve die helemaal links.",
       "Nog één erbij: `10000000`. Gewoon gelezen is dat 128. Met min-teken is het -128: de 1 vooraan maakt het negatief. De teller is overgelopen.",
@@ -87,16 +167,47 @@
     ],
     "stappenMax": 11,
     "instellingen": {
-      "start": { "label": "Waar de teller begint", "uitleg": "Kies een getal van 0 tot en met 255.", "min": 0, "max": 255, "stap": 1 },
-      "richting": { "label": "Richting", "uitleg": "Optellen (op) of aftellen (af).", "opties": ["op", "af"] },
-      "rijen": { "label": "Aantal rijen", "uitleg": "Hoeveel standen je wilt zien (2 tot en met 12).", "min": 2, "max": 12, "stap": 1 }
+      "start": {
+        "label": "Waar de teller begint",
+        "uitleg": "Kies een getal van 0 tot en met 255.",
+        "min": 0,
+        "max": 255,
+        "stap": 1
+      },
+      "richting": {
+        "label": "Richting",
+        "uitleg": "Optellen (op) of aftellen (af).",
+        "opties": [
+          "op",
+          "af"
+        ]
+      },
+      "rijen": {
+        "label": "Aantal rijen",
+        "uitleg": "Hoeveel standen je wilt zien (2 tot en met 12).",
+        "min": 2,
+        "max": 12,
+        "stap": 1
+      }
     },
-    "intro": "Een byte heeft maar acht bits, dus er is een hoogste getal. Wat gebeurt er als je er nog één bij optelt? Hier telt een teller van acht lampjes op, beginnend bij 125. Elke rij is een stand. Je ziet de bits, het getal als gewoon getal en het getal met min-teken. Klik op **Volgende** en let op wat er na het hoogste getal gebeurt. Bij **Waar de teller begint** kies je een andere start.",
+    "intro": "Een teller van acht lampjes telt op vanaf 125. Elke rij toont de bits, het gewone getal en het getal met min-teken. Klik op **Volgende** en let op wat er na 127 gebeurt.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat komt er na 127 als je met min-teken leest? Klik daarna door tot het einde.", "antwoord": "-128. De bits worden `10000000`: een 1 vooraan. Gewoon gelezen is dat 128, met min-teken is het -128." },
-      { "vraag": "Welk getal komt er na -128, en wat zegt dit over het bereik van een byte?", "antwoord": "-127 (bits `10000001`). De teller klapt om van het hoogste getal (127) naar het laagste (-128), zoals een kilometerteller. Dit heet overloop." },
-      { "vraag": "Zet het begin op **253** en de richting op **op**. Wat zie je in de kolom **gewoon**?", "antwoord": "De teller gaat van 255 terug naar 0: 253, 254, 255, 0. Daar klapt hij om als hij als gewoon getal wordt gelezen." },
-      { "vraag": "Zet het begin op **128** en de richting op **af**. Wat komt er na 128 (dat is met min-teken -128)?", "antwoord": "127 (bits `01111111`). De teller klapt andersom om: van het laagste getal -128 naar het hoogste getal 127." }
+      {
+        "vraag": "Voorspel eerst: wat komt er na 127 als je met min-teken leest? Klik daarna door tot het einde.",
+        "antwoord": "-128. De bits worden `10000000`: een 1 vooraan. Gewoon gelezen is dat 128, met min-teken is het -128."
+      },
+      {
+        "vraag": "Welk getal komt er na -128, en wat zegt dit over het bereik van een byte?",
+        "antwoord": "-127 (bits `10000001`). De teller klapt om van het hoogste getal (127) naar het laagste (-128), zoals een kilometerteller. Dit heet overloop."
+      },
+      {
+        "vraag": "Zet het begin op **253** en de richting op **op**. Wat zie je in de kolom **gewoon**?",
+        "antwoord": "De teller gaat van 255 terug naar 0: 253, 254, 255, 0. Daar klapt hij om als hij als gewoon getal wordt gelezen."
+      },
+      {
+        "vraag": "Zet het begin op **128** en de richting op **af**. Wat komt er na 128 (dat is met min-teken -128)?",
+        "antwoord": "127 (bits `01111111`). De teller klapt andersom om: van het laagste getal -128 naar het hoogste getal 127."
+      }
     ],
     "kern": "Een byte met min-teken gaat van -128 tot en met 127. Tel je door na 127, dan klapt de teller om naar -128. Dat heet overloop."
   },
@@ -105,15 +216,33 @@
     "slug": "kommagetallen-met-kaarten",
     "titel": "Kommagetallen met kaarten",
     "begrippen": [
-      { "term": "Kaarten achter de komma", "uitleg": "Zoals de kaarten 8, 4, 2 en 1 elk half zoveel waard zijn als de vorige, gaan ze achter de komma door: een half, een kwart, een achtste, enzovoort. Een open kaart telt mee." },
-      { "term": "Precies en benaderen", "uitleg": "Precies betekent dat de som exact het doel is. Benaderen betekent dat je er heel dichtbij komt, maar er net onder of boven zit." }
+      {
+        "term": "Kaarten achter de komma",
+        "uitleg": "Elke kaart is de helft van de kaart ervoor, net als 8, 4, 2 en 1: een half, een kwart, een achtste, enzovoort. Een open kaart telt mee."
+      },
+      {
+        "term": "Precies en benaderen",
+        "uitleg": "Precies betekent dat de som exact het doel is. Benaderen betekent dat je er heel dichtbij komt, maar er net onder of boven zit."
+      }
     ],
-    "intro": "Een computer slaat een kommagetal op met dezelfde nullen en enen als een heel getal. Achter de komma zijn de kaarten een half, een kwart, een achtste en zo verder, elk de helft van de vorige. Klik op een kaart om hem open te leggen. Het getal onder de kaarten is de som van de open kaarten. Kies een doel, bijvoorbeeld **doel 0,75**, en probeer er zo dichtbij mogelijk te komen. Met **Zo dichtbij mogelijk** doet de computer het voor je.",
+    "intro": "Achter de komma zijn de kaarten een half, een kwart, een achtste enzovoort. Klik op een kaart om hem open te leggen; onder de kaarten staat de som. Kies een doel, zoals **doel 0,75**, en kom er zo dicht mogelijk bij.",
     "opdrachten": [
-      { "vraag": "Kies doel **0,75**. Welke kaarten leg je open?", "antwoord": "Een half en een kwart: 0,5 + 0,25 = 0,75. Het verschil is 0." },
-      { "vraag": "Kies doel **0,625**. Welke kaarten leg je open?", "antwoord": "Een half en een achtste: 0,5 + 0,125 = 0,625. Dat lukt precies." },
-      { "vraag": "Kies doel **0,3** en klik op **Zo dichtbij mogelijk**. Wat is het verschil met 0,3?", "antwoord": "De beste uitkomst is 0,30078125: het verschil is 0,00078125. Het lukt dus niet precies. Met meer kaarten kom je dichterbij, maar nooit precies op 0,3." },
-      { "vraag": "Probeer 0,3 nog eens met de hand. Wat gebeurt er als je een kleinere kaart erbij legt?", "antwoord": "Je komt steeds iets dichterbij, maar je zit er altijd net boven of net onder. 0,3 is geen som van halven, kwarten, achtsten en zo verder." }
+      {
+        "vraag": "Kies doel **0,75**. Welke kaarten leg je open?",
+        "antwoord": "Een half en een kwart: 0,5 + 0,25 = 0,75. Het verschil is 0."
+      },
+      {
+        "vraag": "Kies doel **0,625**. Welke kaarten leg je open?",
+        "antwoord": "Een half en een achtste: 0,5 + 0,125 = 0,625. Dat lukt precies."
+      },
+      {
+        "vraag": "Kies doel **0,3** en klik op **Zo dichtbij mogelijk**. Wat is het verschil met 0,3?",
+        "antwoord": "De beste uitkomst is 0,30078125, dus het verschil is 0,00078125. Het lukt niet precies. Met meer kaarten kom je dichterbij, maar nooit precies op 0,3."
+      },
+      {
+        "vraag": "Probeer 0,3 nog eens met de hand. Wat gebeurt er als je een kleinere kaart erbij legt?",
+        "antwoord": "Je komt steeds iets dichterbij, maar je zit er altijd net boven of net onder. 0,3 is geen som van halven, kwarten, achtsten en zo verder."
+      }
     ],
     "kern": "Met kaarten die steeds de helft zijn kun je getallen als 0,75 of 0,625 precies maken. Een getal als 0,3 lukt nooit precies, alleen bij benadering."
   },
@@ -122,15 +251,30 @@
     "slug": "breuken-die-nooit-ophouden",
     "titel": "Breuken die nooit ophouden",
     "begrippen": [
-      { "term": "Breuk als kommagetal", "uitleg": "Een breuk als 1/3 schrijf je met een komma: 0,333... De drie puntjes betekenen dat het eindeloos doorgaat." },
-      { "term": "Bits achter de komma", "uitleg": "In een computer staan achter de komma ook bits: een half, een kwart, een achtste en zo verder. Een breuk is 'op' als je hem met een eindig aantal van die bits precies kunt maken." }
+      {
+        "term": "Breuk als kommagetal",
+        "uitleg": "Een breuk als 1/3 schrijf je met een komma: 0,333... De drie puntjes betekenen dat het eindeloos doorgaat."
+      },
+      {
+        "term": "Bits achter de komma",
+        "uitleg": "In een computer staan achter de komma ook bits: een half, een kwart, een achtste en zo verder. Een breuk is 'op' als je hem met een eindig aantal van die bits precies kunt maken."
+      }
     ],
-    "intro": "Sommige breuken kun je niet met een eindig aantal cijfers opschrijven. Zo is 1/3 in decimalen 0,333... en dat houdt nooit op. In bits gebeurt hetzelfde bij 1/10, terwijl dat in decimalen kort is: 0,1. Links zie je 1/3 in decimalen, rechts 1/10 in bits. Klik op **Volgende**: bij elke stap komen er cijfers bij, en onder de getallen staat wat er gebeurt.",
+    "intro": "Links staat 1/3 in decimalen, rechts 1/10 in bits. Klik op **Volgende**: bij elke stap komen er cijfers bij.",
     "opdrachten": [
-      { "vraag": "Klik tot het einde. Houdt een van de twee ooit op?", "antwoord": "Nee, allebei herhalen ze zich steeds. 1/3 wordt 0,3333... en 1/10 in bits wordt 0,0 0011 0011 0011..." },
-      { "vraag": "Je kent 1/10 als 0,1. Waarom is 1/10 in bits dan zo lastig?", "antwoord": "In decimalen is 1/10 kort, in bits niet: er komt een herhalend patroon `0011`. Welke breuken eindigen, hangt dus af van het talstelsel." },
-      { "vraag": "Een computer bewaart een vast aantal bits. Wat gebeurt er dan met 0,1?", "antwoord": "Hij kapt af. Daardoor is wat er staat net iets anders dan 0,1. Daarom geeft `0.1 + 0.2` in Python niet precies 0,3." }
+      {
+        "vraag": "Klik tot het einde. Houdt een van de twee ooit op?",
+        "antwoord": "Nee, allebei herhalen ze zich steeds. 1/3 wordt 0,3333... en 1/10 in bits wordt 0,0 0011 0011 0011..."
+      },
+      {
+        "vraag": "Je kent 1/10 als 0,1. Waarom is 1/10 in bits dan zo lastig?",
+        "antwoord": "In bits krijgt 1/10 een patroon `0011` dat steeds terugkomt. Welke breuken ophouden, hangt dus af van het talstelsel."
+      },
+      {
+        "vraag": "Een computer bewaart een vast aantal bits. Wat gebeurt er dan met 0,1?",
+        "antwoord": "Hij kapt af. Daardoor is wat er staat net iets anders dan 0,1. Daarom geeft `0.1 + 0.2` in Python niet precies 0,3."
+      }
     ],
-    "kern": "Sommige breuken houden in het tweetallig stelsel nooit op, ook al zijn ze in decimalen kort, zoals 1/10. Een computer moet ze afkappen, en dan is de waarde net iets anders."
+    "kern": "Sommige breuken houden in bits nooit op, ook al zijn ze in decimalen kort, zoals 1/10. Een computer kapt ze af, en dan is de waarde net iets anders."
   }
 ]

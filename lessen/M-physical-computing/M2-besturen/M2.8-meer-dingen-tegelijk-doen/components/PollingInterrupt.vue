@@ -113,16 +113,16 @@ const tekst = computed(() => {
 <style scoped>
 .pi { width: 860px; max-width: 100%; margin-top: 4px; }
 .pi-svg { width: 100%; height: auto; display: block; }
-.pi-as text { font-size: 15px; fill: rgb(27 31 28 / 0.65); }
-.pi-raster { stroke: rgb(27 31 28 / 0.1); stroke-width: 1; }
+.pi-as text { font-size: 15px; fill: rgb(31 29 82 / 0.65); }
+.pi-raster { stroke: rgb(31 29 82 / 0.1); stroke-width: 1; }
 .pi-rij { font-size: 18px; font-weight: 800; fill: var(--c-forest); }
-.pi-nr { font-size: 14px; fill: rgb(27 31 28 / 0.7); }
-.pi-lijn { stroke: rgb(27 31 28 / 0.3); stroke-width: 2; }
+.pi-nr { font-size: 14px; fill: rgb(31 29 82 / 0.7); }
+.pi-lijn { stroke: rgb(31 29 82 / 0.3); stroke-width: 2; }
 .pi-druk { fill: var(--c-sunflower); stroke: var(--c-ink); stroke-width: 1.5; }
 .pi-kijk { stroke: var(--c-forest); stroke-width: 3; }
 .pi-laat { stroke: #d62828; stroke-width: 4; }
-.pi-ok { fill: #3f6a4b; stroke: var(--c-cream); stroke-width: 2; }
-.pi-ok-tekst { font-size: 15px; font-weight: 700; fill: #3f6a4b; }
+.pi-ok { fill: #4a4880; stroke: var(--c-cream); stroke-width: 2; }
+.pi-ok-tekst { font-size: 15px; font-weight: 700; fill: #4a4880; }
 .pi-mis { font-size: 17px; font-weight: 800; fill: #a4262c; }
 .pi-tekst { margin: 6px 0 0; font-size: 19px; line-height: 1.4; min-height: 4.3em; }
 @container dia (max-width: 700px) {

@@ -2,15 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Alles op dit werkblad is verzonnen. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem.
+> **Alleen op papier.** De systemen op dit werkblad zijn bedacht voor de les. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 0: zwakke plekken zoeken in een fietsenstalling
 
-## Opdracht 0: de slimme fietsenstalling (ontdekken, in de les)
+Je opent het slot met een qr-code in de app. Een camera kijkt mee. De beheerder ziet op een pagina wie er staat. Het systeem bestaat uit een gebruiker, de app, een server met een database, het slot, de camera en de beheerder.
 
-Je opent het slot met een qr-code in de app. Een camera kijkt mee. De beheerder ziet op een pagina wie er staat. Met een gebruiker, de app, een server met een database, het slot, de camera en de beheerder erbij.
-
-Schrijf in tweetallen zoveel plekken op als je kunt waar iets mis kan gaan. Wees precies: niet "de app", maar wat er aan de app mis kan gaan.
+**a.** Schrijf in tweetallen zoveel plekken op als je kunt waar iets mis kan gaan. Wees precies: niet "de app", maar wat er aan de app mis kan gaan.
 
 1. ................................................................
 2. ................................................................
@@ -19,7 +17,7 @@ Schrijf in tweetallen zoveel plekken op als je kunt waar iets mis kan gaan. Wees
 5. ................................................................
 6. ................................................................
 
-Zet een kruisje bij elke plek van jou die ook op de kaart van slide 5 stond.
+**b.** Zet een kruisje bij elke plek van jou die ook op de kaart van slide 5 stond.
 
 ## Wat je nu weet
 
@@ -32,17 +30,17 @@ Zet een kruisje bij elke plek van jou die ook op de kaart van slide 5 stond.
 | kwetsbaarheid | een zwakke plek in het systeem zelf | een slot dat elke code goedkeurt |
 | bedreiging | wat een aanvaller met die zwakke plek kan doen | iemand loopt met een fiets weg |
 
-De aanvallersblik is drie vragen, steeds in dezelfde volgorde:
+> **De aanvallersblik.** Stel steeds dezelfde drie vragen, in deze volgorde:
+>
+> 1. Wat is de buit? (het activum)
+> 2. Waar is de zwakste plek? (de kwetsbaarheid)
+> 3. Wat kan ik daar doen? (de bedreiging)
 
-1. Wat is de buit? (het activum)
-2. Waar is de zwakste plek? (de kwetsbaarheid)
-3. Wat kan ik daar doen? (de bedreiging)
+## Opdracht 1: een slimme deurbel bekijken
 
-## Opdracht 1: de slimme deurbel (samen)
+Een deurbel met een camera, een app, wifi en een knop. In de app zie je wie er voor de deur staat.
 
-Een deurbel met een camera, een app, wifi en een knop. Je ziet in de app wie er voor de deur staat.
-
-**a.** Vul de tabel in. Rij 1 doen we samen op het bord.
+**a.** Vul rij 2 en 3 van de tabel in. Rij 1 is al ingevuld.
 
 | | Activum | Aanvaller en motief | Kwetsbaarheid | Bedreiging |
 | --- | --- | --- | --- | --- |
@@ -50,28 +48,28 @@ Een deurbel met een camera, een app, wifi en een knop. Je ziet in de app wie er 
 | 2 | | | | |
 | 3 | | | | |
 
-**b.** Extra steun: onder de tabel staan vier zinnen over een slimme thermostaat. Zet achter elke zin of het een activum, aanvaller, kwetsbaarheid of bedreiging is.
+**b.** Hieronder staan vier zinnen over een slimme thermostaat. Schrijf achter elke zin of het een activum, aanvaller, kwetsbaarheid of bedreiging is.
 
 - De thermostaat weet wanneer niemand thuis is. ............................
 - Een inbreker wil weten wanneer het huis leeg is. ............................
 - De thermostaat stuurt zijn gegevens zonder versleuteling. ............................
 - Iemand ziet af en toe mee wanneer je op vakantie bent. ............................
 
-## Opdracht 2: de kantine-app (havo en vwo)
+## Opdracht 2: een risico van de kantine-app beschrijven
 
 Leerlingen bestellen een broodje in de app en betalen met hun saldo. Bij de kassa houd je je pas voor de lezer. Een beheerder past het menu aan op een pagina op internet.
 
-**a.** Noem twee activa van de kantine.
+**a.** Noem twee activa van de kantine. ........
 
-**b.** Maak één rij van aanvaller, motief, kwetsbaarheid en bedreiging. Verzin die zelf en laat ze op elkaar aansluiten.
+**b.** Bedenk één rij van aanvaller, motief, kwetsbaarheid en bedreiging die op elkaar aansluiten.
 
 | Aanvaller | Motief | Kwetsbaarheid | Bedreiging |
 | --- | --- | --- | --- |
 | | | | |
 
-**c.** Welke eigenschap (vertrouwelijkheid, integriteit of beschikbaarheid) raakt jouw bedreiging, en waarom?
+**c.** Leg uit welke eigenschap jouw bedreiging raakt: vertrouwelijkheid, integriteit of beschikbaarheid. ........
 
-## Opdracht 3: oppervlak tellen en verkleinen (havo)
+## Opdracht 3: het oppervlak tellen en verkleinen (havo)
 
 De kantine als lijst van dictionaries. Elk onderdeel heeft een naam en een lijst ingangen.
 
@@ -83,15 +81,15 @@ kantine = [
 ]
 ```
 
-**a.** (traceren) Hoeveel ingangen heeft de kantine? Tel ze, met de hand.
+**a.** Tel met de hand hoeveel ingangen de kantine heeft. ........
 
-**b.** (traceren) De beheerder mag het menu alleen nog in de kantine zelf aanpassen. Die ingang vervalt. Hoeveel ingangen blijven er?
+**b.** De beheerder mag het menu alleen nog in de kantine zelf aanpassen, dus die ingang vervalt. Hoeveel ingangen blijven er over? ........
 
-**c.** (uitleggen) Wat is het nadeel van deze keuze? Schrijf één zin.
+**c.** Schrijf in één zin op wat het nadeel van deze keuze is. ........
 
-## Opdracht 4: Python, de teller (huiswerk)
+## Opdracht 4: de ingangen tellen met Python
 
-Je hebt deze dictionary en deze functie:
+Deze opdracht maak je thuis. Je hebt deze lijst en deze functie:
 
 ```python
 kantine = [
@@ -107,27 +105,29 @@ def aantal_ingangen(systeem):
     return totaal
 ```
 
-**a.** (traceren) Voorspel wat `print(aantal_ingangen(kantine))` laat zien. Controleer het in Python.
+**a.** Voorspel wat `print(aantal_ingangen(kantine))` laat zien, en controleer je voorspelling in Python. ........
 
-**b.** (schrijven) Voeg bij de kassa de ingang `"saldo opwaarderen"` toe (met `append`). Wat laat het programma nu zien? Klopt dat met wat je verwachtte?
+**b.** Voeg met `append` bij de kassa de ingang `"saldo opwaarderen"` toe. Wat laat het programma nu zien? ........
 
-**c.** (schrijven) Schrijf een regel code die alleen het aantal ingangen van de app telt en print.
+**c.** Schrijf een regel code die alleen het aantal ingangen van de app print. ........
 
-**d.** (schrijven, vwo) Schrijf een functie `meeste_ingangen(systeem)` die de `"naam"` van het onderdeel teruggeeft met de meeste ingangen. Test hem met `kantine`. Wat geeft hij bij een gelijke stand?
+**d.** (vwo) Schrijf een functie `meeste_ingangen(systeem)` die de `"naam"` teruggeeft van het onderdeel met de meeste ingangen. Test hem met `kantine`. ........
 
-## Opdracht 5: kleiner is niet altijd beter (vwo)
+**e.** (vwo) Wat geeft jouw functie als twee onderdelen evenveel ingangen hebben? ........
+
+## Opdracht 5: afwegen of kleiner beter is (vwo)
 
 Een collega zegt: "Haal de app weg, dan heeft de kantine geen aanvalsoppervlak meer op internet."
 
-**a.** Geef twee redenen waarom dat een goed idee is.
+**a.** Geef twee redenen waarom dat een goed idee is. ........
 
-**b.** Geef twee redenen waarom dat geen goed idee is. Denk aan gebruikers, geld en gemak.
+**b.** Geef twee redenen waarom dat geen goed idee is. Denk aan gebruikers, geld en gemak. ........
 
-**c.** Wanneer is een kleiner oppervlak de juiste keuze, en wanneer niet? Schrijf twee zinnen.
+**c.** Leg in twee zinnen uit wanneer een kleiner oppervlak de juiste keuze is en wanneer niet. ........
 
-## Opdracht 6: een eigen systeem op papier (extra)
+## Opdracht 6: een eigen systeem bekijken (extra)
 
-Kies iets uit je eigen leven: de ov-chipkaart, de wifi van je huis, een spel met een account. Beantwoord de drie vragen van de aanvallersblik, in drie zinnen. Test niets op het echte systeem: alleen opschrijven.
+Kies iets uit je eigen leven: de ov-chipkaart, de wifi thuis of een spel met een account. Beantwoord de drie vragen van de aanvallersblik in drie zinnen. Test niets op het echte systeem: je schrijft het alleen op. ........
 
 ## Exit-ticket (knip af en lever in)
 

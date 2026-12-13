@@ -30,6 +30,6 @@ const midden = 400
 .bladen { display: flex; flex-direction: column; gap: 12px; }
 .blad { display: flex; align-items: center; gap: 14px; }
 .blad-nr { font-size: 28px; font-weight: 800; width: 28px; color: var(--c-forest); }
-.blad-baan { position: relative; width: 800px; height: 52px; background: #EDE5D0; border-radius: var(--r-sm); }
+.blad-baan { position: relative; width: 800px; height: 52px; background: #F3EDDD; border-radius: var(--r-sm); }
 .blad-vlak { position: absolute; top: 0; height: 52px; background: var(--c-forest); }
 </style>

@@ -140,7 +140,7 @@ UITLEG stap 1, de som (0:14 tot 0:16). Eerst laat ik de klas voorspellen: "Wat k
 De kans dat niemand klikt: 0,95 keer zichzelf, zoveel keer als er mensen zijn (D1.4: machtsverheffen met **).
 Rij 1: 0.95 ** 10 = 0,5987. Rij 2: één min dat is 0,4013, dus 40,1%: dezelfde 40% als op de balk. Rij 3: 99,4%.
 Waarom "één min": minstens één klikt is het tegenovergestelde van niemand klikt.
-Bewust niet: waarom de kansen mogen worden vermenigvuldigd (onafhankelijk). Dat komt bij vwo (opdracht 4c).
+Bewust niet: waarom de kansen mogen worden vermenigvuldigd (onafhankelijk). Dat komt bij vwo (opdracht 4c en 4d).
 Verbinding: de balk van slide 7 en deze rijen zijn twee weergaven van dezelfde kans. Ik loop de code regel voor regel na en zeg de waarden hardop: "0.95 tot de macht 10 is 0,5987."
 -->
 
@@ -239,7 +239,7 @@ Klik 2: "Dan de soort. Is er iemand die Daan misleidde? Nee. Deed hij het met op
 Klik 3: "Waarom ging het mis? Het is vrijdag 16:55: haast. En het mailprogramma vult een adres aan dat bijna lijkt op het goede. Dat is een oorzaak in het systeem, niet in Daan."
 Klik 4: "Welke maatregel past bij een vergissing? Een die de fout opvangt: een waarschuwing bij een extern adres, de mail een paar minuten vasthouden zodat je hem kunt terughalen, of een tweede paar ogen bij bijlagen met klantgegevens. Dat laatste is het vierogenprincipe uit F4.2."
 Klik 5: "Wat past niet? Alleen zeggen: let beter op. Terug naar de 100 mensen: ook als Daan één keer op de 1000 mails vergist, blijft er bij genoeg mails een fout. De maatregel moet de fout opvangen, niet verbieden."
-Ik zeg erbij: dit gaat over een verzonnen bakkerij. Namen zijn verzonnen.
+Ik zeg erbij: de bakkerij en de namen zijn bedacht voor de les.
 -->
 
 ---
@@ -280,13 +280,13 @@ Ik ga alleen verder als controle 5 goed ging.
 # Werk nu zelf verder op het werkblad
 
 - Havo: 1, 2c, 2d, 2e
-- Vwo: 1c, 3a, 3b, 4a, 4b
+- Vwo: 1c, 1d, 3a tot en met 3c, 4a, 4b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 2a. Klaar? Opdracht 3c.
+Lastig? Begin met 2a. Klaar? Opdracht 3d en 3e.
 
 </div>
 
@@ -294,9 +294,9 @@ Lastig? Begin met 2a. Klaar? Opdracht 3c.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3c).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d en 3e).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 5 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 4 min opdracht 1a en 1b, 2 min opdracht 1c, 5 min opdracht 2c tot en met 2e. Vwo: 1 min opstarten, 2 min opdracht 1c, 5 min opdracht 3a en 3b, 4 min opdracht 4a en 4b.
+Opdracht 5 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 4 min opdracht 1a en 1b, 2 min opdracht 1c en 1d, 5 min opdracht 2c tot en met 2e. Vwo: 1 min opstarten, 2 min opdracht 1c en 1d, 5 min opdracht 3a tot en met 3c, 4 min opdracht 4a en 4b.
 -->
 
 ---

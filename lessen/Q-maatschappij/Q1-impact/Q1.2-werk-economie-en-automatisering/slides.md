@@ -14,7 +14,7 @@ Wat neemt een machine over?
 <!--
 Les Q1.2. Vorige les: Q1.1 (winnaars en verliezers, bedoeld effect en neveneffect, keten). Volgende les: Q1.3 (nieuws, bubbels en democratie).
 Klaarleggen: wisbordjes en stiften, werkblad Q1.2 (één per leerling), exit-tickets.
-Geen computer nodig. De supermarkt, de bibliotheek, de beroepen met hun percentages en alle personen zijn verzonnen.
+Geen computer nodig. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13.
 -->
 
 ---
@@ -43,7 +43,7 @@ layout: statement
 Wat doet ze in een week?
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Noor en de supermarkt zijn verzonnen. "Noor werkt 36 uur per week. Ik laat zien wat ze doet. Daarna komt er een machine in de winkel."
+ONTDEKKEN (0:03 tot 0:04). "Noor werkt 36 uur per week. Ik laat zien wat ze doet. Daarna komt er een machine in de winkel."
 Ik zeg nog niets over banen die verdwijnen.
 -->
 
@@ -93,7 +93,7 @@ Klik 0: de week, 36 uur in zes taken. Ik vraag: "Welke balk gaat krimpen?"
 Ik zeg waarop de klas let: welke balk krimpt en wat er onderaan overblijft. Na klik 2 verklaart een leerling waarom de baan niet verdwijnt.
 Klik 1: de zelfscankassa neemt 10 van de 12 uur over. Er blijven 2 uur over: iemand houdt toezicht. Noors baan verdwijnt niet, de balk krimpt. Ik vraag: "Wat gebeurt er met de 10 uur?" (de klas mag gokken, ik beantwoord het nog niet)
 Klik 2: 10 van 36 uur is 28%. De andere 26 uur blijven bestaan.
-De getallen zijn verzonnen en het model is een speelgoedmodel: een echte winkel kiest zelf hoeveel uur toezicht nodig is. Ik zeg: "Dit laat zien wat er kan gebeuren, niet wat in elke winkel gebeurt" (kan en vinden uit F2.1).
+Het model is eenvoudig: een echte winkel kiest zelf hoeveel uur toezicht nodig is. Ik zeg: "Dit laat zien wat er kan gebeuren, niet wat in elke winkel gebeurt" (kan en vinden uit F2.1).
 -->
 
 ---
@@ -142,7 +142,7 @@ clicks: 3
 
 <style>
 .st { display: flex; flex-direction: column; gap: 14px; margin-top: 12px; }
-.st-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; }
+.st-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; font-size: 26px; }
 .st-rij b { color: var(--c-forest); margin-right: 8px; }
 .st-rij i { font-style: normal; font-weight: 900; color: var(--c-forest); }
 .st-zeker { background: var(--c-sunflower); }
@@ -193,7 +193,7 @@ clicks: 3
 .uk { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .uk-kop, .uk-rij { display: grid; grid-template-columns: 230px 1fr 1fr; gap: 14px; align-items: center; }
 .uk-kop { font-size: 18px; font-weight: 900; color: var(--c-moss); }
-.uk-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
+.uk-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 18px; font-size: 24px; }
 .uk-rij b { color: var(--c-forest); }
 </style>
 
@@ -243,7 +243,7 @@ Hoe kan dat? Wat telt als "in gevaar"?
 
 <style>
 .on { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 10px; }
-.on-kol { background: #EDE5D0; border-radius: var(--r-sm); padding: 24px; text-align: center; }
+.on-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 24px; text-align: center; }
 .on-g { font-size: 52px; white-space: nowrap; font-weight: 900; color: var(--c-forest); line-height: 1; }
 .on-t { font-size: 22px; margin-top: 12px; color: var(--c-moss); }
 </style>
@@ -264,14 +264,14 @@ clicks: 4
 <Telwijze />
 
 <!--
-VOORDOEN, hardop denken (0:23 tot 0:27). Acht verzonnen beroepen met het deel van de uren dat een programma kan overnemen. Bedien deze slide in het venster. De klas zegt het getal voordat ik klik.
+VOORDOEN, hardop denken (0:23 tot 0:27). Acht beroepen met het deel van de uren dat een programma kan overnemen. Bedien deze slide in het venster. De klas zegt het getal voordat ik klik.
 Ik zeg waarop de klas let: welke balken geel zijn en hoeveel dat er zijn. Na klik 4 verklaart een leerling waarom dezelfde gegevens vier percentages geven.
 Klik 0: "Ik zie acht balken. Ik tel nog niet. Eerst moet ik beslissen wanneer een beroep 'in gevaar' is."
 Klik 1: "Ik kies drempel 30%: in gevaar als minstens 30% van de uren kan. Ik tel de gele balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%."
 Klik 2: "Nu drempel 50%. De bezorger valt af: drie van acht, 37,5%."
 Klik 3: "Drempel 70%. Alleen de kassamedewerker: één van acht, 12,5%."
 Klik 4: "Of ik tel niet de beroepen maar alle uren. De balken opgeteld: 270, gedeeld door 8 is 33,75, dus ongeveer 34%."
-Ik zeg erbij: dezelfde acht beroepen, dezelfde gegevens, en vier antwoorden: 50%, 37,5%, 12,5% en 34%. Geen van de vier is fout. Ze beantwoorden vier verschillende vragen. De percentages zijn verzonnen.
+Ik zeg erbij: dezelfde acht beroepen, dezelfde gegevens, en vier antwoorden: 50%, 37,5%, 12,5% en 34%. Geen van de vier is fout. Ze beantwoorden vier verschillende vragen. Het zijn voorbeeldgetallen, geen onderzoek.
 -->
 
 ---
@@ -319,7 +319,7 @@ Heeft minder dan 80% het goed, dan doe ik 2a nog een keer klassikaal en kort ik 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4, 5a, 5b
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -331,7 +331,7 @@ Klaar? Dan maak je opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4a.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4a.
 Havo: opdracht 3 (4 minuten), opdracht 4 (6 minuten). Vwo: opdracht 4 (5 minuten), opdracht 5a en 5b (5 minuten). Opstarten en materiaal pakken kost 2 minuten. Reken niet meer in. Opdracht 5c en 6 zijn huiswerk.
 Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?" Bij vwo vraag ik: "Wie maakt de keuze voor de vrije uren, en wat zou je willen meten?"
 -->
@@ -345,7 +345,7 @@ Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aa
 3. Een vraag bij "banen verdwijnen"
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 Een bakker (verzonnen) werkt 40 uur: brood bakken 20, verkopen 12, bestellen 8. Een bestel-app neemt 6 van de 8 uur bestellen over. Welk deel van de uren neemt de app over? (doel 1) 2 Noem de drie uitkomsten voor de vrije 6 uur, en bij één een winnaar en een verliezer. (doel 2) 3 Een bericht zegt: "Een kwart van alle banen verdwijnt." Welke vraag stel je eerst? (doel 3)
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 Een bakker werkt 40 uur: brood bakken 20, verkopen 12, bestellen 8. Een bestel-app neemt 6 van de 8 uur bestellen over. Welk deel van de uren neemt de app over? (doel 1) 2 Noem de drie uitkomsten voor de vrije 6 uur, en bij één een winnaar en een verliezer. (doel 2) 3 Een bericht zegt: "Een kwart van alle banen verdwijnt." Welke vraag stel je eerst? (doel 3)
 Antwoorden: 1 6 van 40 is 15%. 2 minder uren, andere taken, groei; bijvoorbeeld bij minder uren: de bakker wint (lagere kosten), de medewerker verliest (minder inkomen). 3 Hoe is het geteld? Wat telt als verdwijnen, welk land, welke periode, hele banen of taken?
 Ik sorteer de briefjes na de les op vraag 3: staat er "wie zegt het?" in plaats van "hoe is het geteld?" Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begin ik Q1.3 met één minuut voor de vraag "hoe is dit getal gemaakt?"
 -->

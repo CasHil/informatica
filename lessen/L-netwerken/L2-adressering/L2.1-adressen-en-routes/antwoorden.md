@@ -8,7 +8,9 @@ Alle antwoorden zijn nagerekend met het Python-pakket `ipaddress` en met de hand
 
 **b.** (T1) 10.4.9.1: passende regels /0, /8 en /16. De /24 past niet, want het derde getal is 9 en niet 8. De langste is /16, dus **R3**.
 
-**c.** (T1)
+**c.** (T1) 10.7.7.7: passende regels /0 en /8. De /16 past niet, want het tweede getal is 7 en niet 4. De langste is /8, dus **R2**.
+
+**d.** (T1)
 
 | bestemming | passende regels | gaat naar |
 | --- | --- | --- |
@@ -51,7 +53,9 @@ Veelgemaakte fouten: de eerste regel die past nemen (altijd R1, want /0 staat bo
 
 Toelichting: 192.168.50.20 begint met 192.168, maar het derde getal is 50 en niet 5; dat is een ander netwerk. 192.168.5.1 is de router zelf: die zit in Sams eigen netwerk, dus die bereik je direct.
 
-**c.** (T2) Bij /16 is het netwerkdeel `192.168` (de eerste twee getallen). Dan verandert 192.168.50.20 van antwoord: die is nu **direct** te bereiken. De andere drie veranderen niet. Een grotere buurt betekent dat meer adressen buren zijn.
+**c.** (T2) Bij /16 is het netwerkdeel `192.168` (de eerste twee getallen).
+
+**d.** (T2) 192.168.50.20 verandert van antwoord: die is nu **direct** te bereiken. De andere drie veranderen niet. Een grotere buurt betekent dat meer adressen buren zijn.
 
 ## Opdracht 4
 
@@ -69,13 +73,15 @@ Toelichting: 192.168.50.20 begint met 192.168, maar het derde getal is 50 en nie
 
 ## Opdracht 5
 
-**a.** (T2) /22 is 16 bits (de eerste twee getallen) plus **6** bits van het derde getal. Het derde getal 8 is `00001000`, de eerste zes bits zijn `000010`. Het apparaatdeel is de rest: 2 bits van het derde getal en alle 8 van het vierde, samen 10 bits en 2 tot de macht 10 is 1 024. Kleinste adres: derde getal `00001000` = 8, vierde getal 0: **10.4.8.0**. Grootste adres: derde getal `00001011` = 11, vierde getal 255: **10.4.11.255**. Het netwerk loopt dus van 10.4.8.0 tot en met 10.4.11.255.
+**a.** (T2) /22 is 16 bits (de eerste twee getallen) plus **6** bits van het derde getal. Het derde getal 8 is `00001000`, de eerste zes bits zijn `000010`.
 
-**b.** (T2) 10 is `00001010`: de eerste zes bits zijn `000010`, gelijk aan die van het netwerk. **Ja**, 10.4.10.200 zit erin. 12 is `00001100`: de eerste zes bits zijn `000011`, dat is niet gelijk. **Nee**, 10.4.12.1 zit er niet in.
+**b.** (T2) Het apparaatdeel is de rest: 2 bits van het derde getal en alle 8 van het vierde, samen 10 bits en 2 tot de macht 10 is 1 024. Kleinste adres: derde getal `00001000` = 8, vierde getal 0: **10.4.8.0**. Grootste adres: derde getal `00001011` = 11, vierde getal 255: **10.4.11.255**. Het netwerk loopt dus van 10.4.8.0 tot en met 10.4.11.255.
 
-**c.** (T1) 1 024 min 2 is **1 022** apparaten (eerste en laatste adres zijn gereserveerd).
+**c.** (T2) 10 is `00001010`: de eerste zes bits zijn `000010`, gelijk aan die van het netwerk. **Ja**, 10.4.10.200 zit erin. 12 is `00001100`: de eerste zes bits zijn `000011`, dat is niet gelijk. **Nee**, 10.4.12.1 zit er niet in.
 
-**d.** (T2) 10.4.9.50: de /22 past (9 zit tussen 8 en 11) en de /24 past ook; de /24 is langer, dus **R3**. 10.4.10.50: de /22 past, de /24 niet (het derde getal is 10, niet 9), dus **R2**. 10.4.12.50: alleen de /0 past (12 valt buiten 8 tot en met 11), dus **R1**.
+**d.** (T1) 1 024 min 2 is **1 022** apparaten (eerste en laatste adres zijn gereserveerd).
+
+**e.** (T2) 10.4.9.50: de /22 past (9 zit tussen 8 en 11) en de /24 past ook; de /24 is langer, dus **R3**. 10.4.10.50: de /22 past, de /24 niet (het derde getal is 10, niet 9), dus **R2**. 10.4.12.50: alleen de /0 past (12 valt buiten 8 tot en met 11), dus **R1**.
 
 ## Opdracht 6
 
@@ -88,9 +94,13 @@ True
 False
 ```
 
-**b.** (T2) De uitvoer is `R4 R3 R2 R1`. Met de extra regel `"10.4.9.0/24": "R5"` gaat 10.4.9.1 naar **R5**: er passen nu vier regels (/0, /8, /16 en de nieuwe /24 voor 10.4.9) en de nieuwe /24 is de langste.
+**b.** (T1) De uitvoer staat bij a. Klopt de voorspelling niet, kijk dan bij opdracht 5b en 5c.
 
-**c.** (I) De regel vergelijkt de lengte van het netwerk dat nu past met de lengte van de beste tot nu toe, en bewaart het langste. Zo blijft aan het eind de langste passende regel over.
+**c.** (T2) De uitvoer is `R4 R3 R2 R1`.
+
+**d.** (T2) Met de extra regel `"10.4.9.0/24": "R5"` gaat 10.4.9.1 naar **R5**: er passen nu vier regels (/0, /8, /16 en de nieuwe /24 voor 10.4.9) en de nieuwe /24 is de langste.
+
+**e.** (I) De regel vergelijkt de lengte van het netwerk dat nu past met de lengte van de beste tot nu toe, en bewaart het langste. Zo blijft aan het eind de langste passende regel over.
 
 ## Exit-ticket
 

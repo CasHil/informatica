@@ -2,9 +2,40 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: meet jouw licht
 
-## Opdracht 1: de dag en jouw drempel
+Dit is het programma van de les, met `print(licht)` erbij. Zet het onder de regels uit `start.py`.
+
+```python
+DREMPEL = 100
+
+while True:
+    licht = display.read_light_level()
+    print(licht)
+    if licht < DREMPEL:
+        display.show(Image.HEART)
+    else:
+        display.clear()
+    sleep(200)
+```
+
+Werk je in de simulatie? Zet dan deze drie regels in `start.py`, onder `except ImportError:`. De simulatie speelt dan een hele dag af: één uur per seconde.
+
+```python
+    DAG = [2, 2, 2, 2, 3, 10, 35, 80, 130, 170, 200, 215, 220, 95, 210, 190, 150, 100, 60, 30, 12, 6, 3, 2]
+    sim.wereld.licht = lambda t: DAG[(t // 1000) % 24]
+    sim.stop_na = 24000
+```
+
+**a.** Start het programma. Op de micro:bit: leg je hand op het display en haal hem weer weg. Schrijf het laagste en het hoogste getal op dat je ziet.
+
+laagste getal: ........  hoogste getal: ........
+
+**b.** Kies een drempel voor een nachtlamp, ergens tussen die twee getallen.
+
+drempel: ........
+
+## Opdracht 2: de dag en de drempel
 
 Een lichtsensor in een kamer geeft elk uur een getal van 0 (donker) tot 255 (fel).
 
@@ -18,33 +49,17 @@ Een lichtsensor in een kamer geeft elk uur een getal van 0 (donker) tot 255 (fel
 
 De lamp gaat aan als het licht **kleiner dan** `DREMPEL` is.
 
-**a.** (traceren) `DREMPEL` is 100. Op welke uren brandt de lamp? Hoeveel uur is dat in totaal?
+**a.** `DREMPEL` is 100. Op welke uren brandt de lamp? Hoeveel uur is dat samen?
 
 ......................................................
 
-**b.** Kies zelf een drempel waarbij de lamp om 13 uur niet brandt, maar wel van 0 tot en met 4 uur. Welke drempel kies je, en op welke uren brandt de lamp dan?
+**b.** Kies een drempel waarbij de lamp van 0 tot en met 4 uur brandt, maar om 13 uur niet. Op welke uren brandt de lamp dan?
 
-Drempel: ........  Uren: ......................................................
+drempel: ........  uren: ......................................................
 
-**c.** (schrijven) Doe het nu met de micro:bit of de simulatie. Gebruik het programma van de les met `print(licht)` erbij. Op de micro:bit: leg je hand op het display en haal hem weg. Schrijf op:
+## Opdracht 3: digitaal of analoog?
 
-licht met hand erop: ........  licht zonder hand: ........
-
-Kies een drempel die tussen die twee getallen ligt: ........
-
-In de simulatie voeg je dit toe in het deel onder `except ImportError:`, na de regels uit `start.py`:
-
-```python
-    DAG = [2, 2, 2, 2, 3, 10, 35, 80, 130, 170, 200, 215, 220, 95, 210, 190, 150, 100, 60, 30, 12, 6, 3, 2]
-    sim.wereld.licht = lambda t: DAG[(t // 1000) % 24]
-    sim.stop_na = 24000
-```
-
-Een uur is nu een seconde nagebootste tijd. Bij welke tijd (in ms) verandert het display als `DREMPEL` 100 is? ......................................................
-
-## Opdracht 2: soorten sensoren
-
-Vul de tabel in. "Digitaal" is twee waarden, "analoog" is meer dan twee waarden.
+Vul de tabel in. Digitaal betekent twee waarden, analoog meer dan twee.
 
 | sensor | digitaal of analoog? | welke waarden? |
 | --- | --- | --- |
@@ -54,9 +69,9 @@ Vul de tabel in. "Digitaal" is twee waarden, "analoog" is meer dan twee waarden.
 | `pin0.read_analog()` | | |
 | een deurcontact: open of dicht | | |
 
-## Opdracht 3: omrekenen naar procent
+## Opdracht 4: omrekenen naar procent
 
-De sensor op pin0 geeft een getal van 0 tot en met 1023. De formule is `procent = round(waarde * 100 / 1023)`.
+> **Zo reken je om.** De sensor op pin0 geeft een getal van 0 tot en met 1023. Procent is `round(waarde * 100 / 1023)`.
 
 **a.** Vul de tabel in. Gebruik een rekenmachine.
 
@@ -64,33 +79,35 @@ De sensor op pin0 geeft een getal van 0 tot en met 1023. De formule is `procent 
 | --- | --- | --- | --- | --- | --- | --- |
 | **procent** | | | | | | |
 
-**b.** (schrijven) Schrijf een functie `naar_procent(waarde, maximum)` die `round(waarde * 100 / maximum)` teruggeeft. Controleer in Python met deze drie aanroepen en schrijf op wat er uitkomt:
+**b.** De lichtsensor geeft 60, van maximaal 255. Hoeveel procent is dat?
+
+........
+
+**c.** Schrijf een functie `naar_procent(waarde, maximum)` die `round(waarde * 100 / maximum)` teruggeeft. Wat geven deze drie aanroepen?
 
 - `naar_procent(512, 1023)`: ........
 - `naar_procent(128, 255)`: ........
 - `naar_procent(255, 255)`: ........
 
-**c.** De lichtsensor geeft 60 (van maximaal 255). Hoeveel procent is dat? ........
+## Opdracht 5: een drempel in code
 
-## Opdracht 4: een drempel in code
+**a.** Schrijf een functie `lamp_aan(licht, drempel)` die `True` teruggeeft als het licht kleiner is dan de drempel, en anders `False`.
 
-**a.** (schrijven) Schrijf een functie `lamp_aan(licht, drempel)` die `True` teruggeeft als het licht kleiner is dan de drempel, en anders `False`.
-
-**b.** (traceren) Wat geeft `lamp_aan(meting, 100)` voor elke meting uit deze rij? Schrijf `True` of `False`.
+**b.** Wat geeft `lamp_aan(meting, 100)` bij elke meting? Schrijf `True` of `False`.
 
 | meting | 50 | 100 | 99 | 101 | 12 |
 | --- | --- | --- | --- | --- | --- |
 | **lamp_aan** | | | | | |
 
-**c.** (uitleggen) Welke meting uit de rij is het randgeval? Waarom is dat er een?
+**c.** Welke meting uit de rij is het randgeval? Leg uit waarom.
 
 ......................................................
 
-## Opdracht 5: graden uit een ruwe waarde (havo, huiswerk)
+## Opdracht 6: graden uit een sensorwaarde (havo)
 
-Een verzonnen oefensensor geeft 0 bij 0 °C en 1023 bij 40 °C, en alles ertussen is gelijkmatig verdeeld. De formule is `graden = waarde * 40 / 1023`.
+Een oefensensor geeft 0 bij 0 °C en 1023 bij 40 °C. Alles daartussen is gelijk verdeeld, dus `graden = waarde * 40 / 1023`.
 
-**a.** Vul de tabel in, afgerond op twee decimalen.
+**a.** Vul de tabel in. Rond af op twee decimalen.
 
 | waarde | 0 | 256 | 512 | 767 | 1023 |
 | --- | --- | --- | --- | --- | --- |
@@ -100,20 +117,20 @@ Een verzonnen oefensensor geeft 0 bij 0 °C en 1023 bij 40 °C, en alles ertusse
 
 ......................................................
 
-**c.** (schrijven) Schrijf een functie `naar_graden(waarde)` en controleer je antwoord op a.
+**c.** Schrijf een functie `naar_graden(waarde)` en controleer er je antwoorden bij a mee.
 
-## Opdracht 6: hoe fijn is een stap? (vwo, huiswerk)
+## Opdracht 7: hoe groot is één stap? (vwo)
 
-Een sensor die van 0 tot 1023 gaat, heeft 1024 verschillende getallen. Dat zijn 10 bits, want 2 tot de macht 10 is 1024.
+Een sensor die van 0 tot en met 1023 gaat, kent 1024 getallen. Dat zijn 10 bits, want 2¹⁰ = 1024. Tussen 0 en 1023 zitten 1023 stappen.
 
-**a.** Het bereik is 0 tot 40 °C en de sensor geeft 1024 getallen. Hoe groot is één stap in graden? (Er zijn 1023 stappen tussen 0 en 1023.)
-
-......................................................
-
-**b.** Een andere sensor heeft 12 bits (de getallen 0 tot en met 4095). Hoe groot is één stap voor 0 tot 40 °C?
+**a.** De sensor meet van 0 tot 40 °C. Hoe groot is één stap in graden?
 
 ......................................................
 
-**c.** Een leerling print de temperatuur op vijf decimalen. Waarom heeft dat meestal geen zin? Gebruik het woord "stap".
+**b.** Een andere sensor heeft 12 bits: de getallen 0 tot en met 4095. Hoe groot is één stap bij 0 tot 40 °C?
+
+......................................................
+
+**c.** Een leerling print de temperatuur met vijf decimalen. Leg uit waarom dat meestal geen zin heeft. Gebruik het woord "stap".
 
 ......................................................

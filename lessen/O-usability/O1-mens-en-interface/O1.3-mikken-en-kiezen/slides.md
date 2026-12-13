@@ -56,7 +56,7 @@ De klas let op welke borden de meeste stippen geven. Wie naast het vlak tikt, te
 
 <!--
 ONTDEKKEN (0:07 tot 0:12). Ik vraag per bord: "Wie had meer dan 30? Tussen 20 en 30? Minder dan 20?" en vul het gemiddelde ruwweg in. Of vijf leerlingen lezen hun score voor en ik neem het gemiddelde.
-Heeft de klas geen gegevens, dan klik ik op Voorbeeld (verzonnen waarden).
+Heeft de klas geen gegevens, dan klik ik op Voorbeeld (voorbeeldwaarden).
 Vragen die helpen: "Klopt de volgorde van je voorspelling?" "Wat is moeilijker: smaller maken of verder weg zetten?" (Bord 2 en 3: smal-dichtbij is meestal trager dan breed-ver, maar de verschillen zijn niet altijd groot.)
 Een leerling verklaart waarom het ene bord trager is. Ik zeg nog niets over een wet of een formule.
 -->
@@ -246,14 +246,14 @@ Heeft minder dan 80% het goed, dan doe ik nog één paar op het bord en gaan we 
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3, 4a, 4b
-- Vwo: opdracht 2, 4, 5
-- De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 2, 4 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Opdracht 6. Wat niet af is, maak je thuis.
 
 </div>
 
@@ -261,9 +261,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Havo: opdracht 2 (3 minuten), 3 (5), 4a en 4b (3). Vwo: opdracht 2 met ID (4), 4 (3), 5 (4).
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Rekenmachine bij de hand. Huiswerk: opdracht 3 (havo 3c en 3d), 4c, 4d, 5c en 5d; opdracht 6 is extra.
+Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Havo: opdracht 2, 3 en 4. Vwo: opdracht 2 met ID, 4 en 5.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Rekenmachine bij de hand. Huiswerk: wat niet af is, en voor vwo opdracht 3. Opdracht 6 is extra.
 -->
 
 ---

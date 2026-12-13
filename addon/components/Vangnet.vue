@@ -98,7 +98,7 @@ const teken = { goed: '✓', fout: '✗', open: '' }
   font-size: var(--vn-maat);
   line-height: 1.42;
   overflow: hidden;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 10px 0;
 }
@@ -106,7 +106,7 @@ const teken = { goed: '✓', fout: '✗', open: '' }
 .vn-pad { width: 1em; flex: none; }
 .vn-nr { width: 2.3em; text-align: right; padding-right: 0.7em; color: var(--c-moss); flex: none; }
 .slidev-layout .vn-code mark {
-  background: var(--c-sunflower);
+  background: var(--c-mark, rgb(242 183 5 / 0.5));
   color: var(--c-ink);
   border-radius: 3px;
   padding: 0 1px;
@@ -137,9 +137,11 @@ const teken = { goed: '✓', fout: '✗', open: '' }
   font-size: 14px;
   box-shadow: inset 0 0 0 2px var(--c-sage);
 }
-.vn-test.is-goed .vn-teken { background: var(--c-moss); color: var(--c-cream); box-shadow: none; }
-.vn-test.is-fout { background: var(--c-sunflower); font-weight: 700; }
-.vn-test.is-fout .vn-teken { background: var(--c-ink); color: var(--c-sunflower); box-shadow: none; }
+/* Een geslaagde test is echt groen (de lessen zeggen "alle tests groen"); crème op #1F7A3A is 5,0:1. */
+.vn-test.is-goed .vn-teken { background: #1F7A3A; color: var(--c-cream); box-shadow: none; }
+/* Een test die faalt, is rood, zoals in de tekst ("alles rood"): lichtrode rij, donkerrode ✗. */
+.vn-test.is-fout { background: #F6D6CD; font-weight: 700; }
+.vn-test.is-fout .vn-teken { background: #A4262C; color: #FBF7EC; box-shadow: none; }
 .vn-wat { display: flex; flex-direction: column; white-space: pre; }
 .vn-kreeg { font-family: var(--f-sans); font-size: 15px; }
 .slidev-layout p.vn-zeg {

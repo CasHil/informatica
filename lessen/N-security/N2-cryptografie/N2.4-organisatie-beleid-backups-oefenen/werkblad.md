@@ -2,31 +2,29 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle organisaties, namen en bedragen in dit werkblad zijn verzonnen. Je probeert niets uit op een echt systeem.
+Je probeert niets uit op een echt systeem.
 
-**Woorden van vandaag**
+> **Woorden van vandaag**
+>
+> | Woord | Wat het betekent |
+> | --- | --- |
+> | 3-2-1-regel | 3 kopieën, op 2 soorten opslag, 1 op een andere plek; plus een kopie die niet meeverandert |
+> | synchroniseren | een map overal gelijk houden, ook als je per ongeluk wist of als ransomware versleutelt; dus geen back-up |
+> | dataverlies | het werk sinds de laatste back-up dat je kwijt bent |
+> | hersteltijd | hoe lang het stil ligt tot alles terug is |
+> | herstelproef | een back-up echt terugzetten, om te weten of het werkt en hoe lang het duurt |
+> | minste rechten | iedereen krijgt alleen de rechten die hij nodig heeft |
+> | beleid | een afspraak op papier: wie, wat en wanneer |
+> | draaiboek | de handelingen, in volgorde en met namen, voor als het misgaat |
 
-| Woord | Wat het betekent |
-| --- | --- |
-| 3-2-1-regel | 3 kopieën, op 2 soorten opslag, 1 op een andere plek; plus een kopie die niet meeverandert |
-| synchroniseren | een map overal gelijk houden, ook als je per ongeluk wist of als ransomware versleutelt; dus geen back-up |
-| dataverlies | het werk sinds de laatste back-up dat je kwijt bent |
-| hersteltijd | hoe lang het stil ligt tot alles terug is |
-| herstelproef | een back-up echt terugzetten, om te weten of het werkt en hoe lang het duurt |
-| minste rechten | iedereen krijgt alleen de rechten die hij nodig heeft |
-| beleid | een afspraak op papier: wie, wat en wanneer |
-| draaiboek | de handelingen, in volgorde en met namen, voor als het misgaat |
+> **De vier vragen bij een back-upschema**
+>
+> 1. Wat mag ik kwijt?
+> 2. Hoe lang mag het stil?
+> 3. Wat kost het?
+> 4. Wat is de grens van mijn keuze?
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-**De vier vragen bij een back-upschema:**
-
-1. Wat mag ik kwijt?
-2. Hoe lang mag het stil?
-3. Wat kost het?
-4. Wat is de grens van mijn keuze?
-
-## Opdracht 1: samen oefenen
+## Opdracht 1: Oefen samen
 
 **a.** Zaterdag 08:00: alle bestanden zijn onleesbaar. Zet de handelingen in de goede volgorde. Een ervan doe je nooit.
 
@@ -38,7 +36,7 @@ Volgorde: ........ ........ ........ ........ ........   Nooit: ........
 
 ...............................................................
 
-## Opdracht 2: back-upopzetten beoordelen
+## Opdracht 2: Beoordeel drie back-upopzetten
 
 Bakkerij De Korenbloem heeft een bestelsysteem op een server in de achterkamer. Drie opzetten:
 
@@ -55,19 +53,23 @@ Bakkerij De Korenbloem heeft een bestelsysteem op een server in de achterkamer. 
 | ransomware versleutelt alles | | | |
 | een map is per ongeluk gewist, na 3 dagen gemerkt | | | |
 
-**b.** Welke opzet overleeft het meest? Waarom?
+**b.** Welke opzet overleeft het meest? Leg uit waarom.
 
 ...............................................................
 
-**c. (thuis)** Verbeter opzet X met één kleine, goedkope verandering zodat hij ook brand en ransomware overleeft. Wat verander je?
+**c.** Verbeter opzet X met één kleine, goedkope verandering zodat hij ook brand en ransomware overleeft. Wat verander je?
 
 ...............................................................
 
-**d. (vwo)** Controleer opzet Z met de vier regels van de 3-2-1-regel (3 kopieën, 2 soorten, 1 elders, 1 die niet meeverandert). Welke regel mist? Wat voeg je toe?
+**d.** (vwo) Controleer opzet Z met de vier regels van de 3-2-1-regel: 3 kopieën, 2 soorten, 1 elders, 1 die niet meeverandert. Welke regel mist?
 
 ...............................................................
 
-## Opdracht 3: dataverlies en hersteltijd uitrekenen
+**e.** (vwo) Wat voeg je toe aan opzet Z?
+
+...............................................................
+
+## Opdracht 3: Reken dataverlies en schade uit
 
 **a.** Vul in. Tijden zijn op een 24-uurs klok. Bij de tweede en derde regel moet je de dag goed tellen.
 
@@ -82,22 +84,24 @@ Bakkerij De Korenbloem heeft een bestelsysteem op een server in de achterkamer. 
 
 ...............................................................
 
-**c. (vwo, begin in de les, rest thuis)** Webwinkel Bloem verkoopt overdag (08:00 tot 22:00) 12 bestellingen per uur van 30 euro. De storing komt in het slechtste geval vlak voor sluiting. Vergelijk twee schema's.
+**c.** (vwo) Webwinkel Bloem verkoopt overdag (08:00 tot 22:00) 12 bestellingen per uur van 30 euro. De storing komt in het slechtste geval vlak voor sluiting. Vul de tabel in voor twee schema's.
 
 | schema | slechtste dataverlies in uren | bestellingen kwijt | schade in euro |
 | --- | --- | --- | --- |
 | elke nacht om 02:00 | | | |
 | elk uur | | | |
 
-Een storing komt gemiddeld eens per twee jaar voor (kans 0,5 per jaar). Elk uur een back-up kost 600 euro per jaar extra. Reken de verwachte schade per jaar uit (kans maal schade, N1.5) voor beide schema's. Welk schema kies je, en waarom?
+**d.** (vwo) Een storing komt gemiddeld eens per twee jaar voor (kans 0,5 per jaar). Reken voor beide schema's de verwachte schade per jaar uit: kans maal schade (N1.5).
 
 ...............................................................
 
-## Opdracht 4: rechten en beleid
+**e.** (vwo) Elk uur een back-up kost 600 euro per jaar extra. Welk schema kies je? Leg uit waarom.
 
-(4a en 4b: havo in de les, vwo thuis.)
+...............................................................
 
-Dierenpension De Poot heeft vier mensen en zes mappen. Maak een tabel met minste rechten: zet een kruisje waar iemand de map echt nodig heeft.
+## Opdracht 4: Verdeel de rechten
+
+Dierenpension De Poot heeft vier mensen en zes mappen. Iedereen krijgt alleen de rechten die hij nodig heeft (minste rechten).
 
 | | Klantgegevens | Dieren en medisch | Planning | Boekhouding | Website | Back-ups |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -106,19 +110,23 @@ Dierenpension De Poot heeft vier mensen en zes mappen. Maak een tabel met minste
 | Verzorger (dieren eten geven, medisch) | | | | | | |
 | Boekhouder (een dag per week, van buiten) | | | | | | |
 
-**a.** Vul de tabel in.
+**a.** Zet een kruisje waar iemand de map echt nodig heeft.
 
-**b.** Het account van de baliemedewerker wordt gehackt. Hoeveel van de zes mappen ziet de aanvaller? Hoeveel zou het zijn als iedereen alles mocht?
-
-...............................................................
-
-**c. (thuis)** Schrijf een beleidsregel met wie, wat en wanneer voor een medewerker die vertrekt.
+**b.** Het account van de baliemedewerker wordt gehackt. Hoeveel van de zes mappen ziet de aanvaller?
 
 ...............................................................
 
-## Opdracht 5: dataverlies in Python (huiswerk, computer)
+**c.** Hoeveel mappen zou de aanvaller zien als iedereen alles mocht?
 
-Thonny is een voorbeeld; elke Python-omgeving werkt.
+...............................................................
+
+**d.** Schrijf een beleidsregel met wie, wat en wanneer voor een medewerker die vertrekt.
+
+...............................................................
+
+## Opdracht 5: Reken dataverlies uit in Python
+
+Je hebt een computer met Python nodig, bijvoorbeeld Thonny.
 
 ```python
 def dataverlies(backup_uur, storing_uur):
@@ -128,22 +136,28 @@ print(dataverlies(2, 16))
 print(dataverlies(22, 3))
 ```
 
-**a. (traceren, uitleggen)** Voorspel de twee uitvoerregels. Typ de code en controleer. Waarom staat er `% 24`?
+**a.** Voorspel de twee uitvoerregels. Typ de code daarna over en controleer.
 
-**b. (schrijven)** Schrijf een `for`-lus die voor elk uur van de storing (0 tot en met 23) het dataverlies bij een back-up om 02:00 print. Wat is het grootste dataverlies?
+**b.** Leg uit waarom er `% 24` staat.
 
-**c. (vwo, schrijven)** Pas de functie aan voor een back-up elke `interval` uur, met de eerste om uur `begin`:
+**c.** Schrijf een `for`-lus die voor elk uur van de storing (0 tot en met 23) het dataverlies bij een back-up om 02:00 print.
+
+**d.** Wat is het grootste dataverlies?
+
+**e.** (vwo) Pas de functie aan voor een back-up elke `interval` uur, met de eerste om uur `begin`:
 
 ```python
 def dataverlies_elke(interval, begin, storing):
     return (storing - begin) % interval
 ```
 
-Bereken met een lijst of lus voor elk storingsuur 0 tot en met 23 het grootste en het gemiddelde dataverlies bij interval 24, 6 en 1 (`begin` is 2). Wat valt op?
+Bereken met een lijst of lus voor elk storingsuur 0 tot en met 23 het grootste en het gemiddelde dataverlies bij interval 24, 6 en 1 (`begin` is 2).
 
-## Opdracht 6: extra, kiezen binnen een budget
+**f.** (vwo) Wat valt je op aan de uitkomsten van e?
 
-Fotostudio Lente heeft 150 euro per jaar. De top drie risico's (N1.5, kans maal gevolg, elk 6): ransomware, de laptop wordt gestolen en een account wordt gekraakt. Kies maatregelen die binnen het budget blijven en leg uit welke risico's je ermee kleiner maakt en welke niet.
+## Opdracht 6: Kies maatregelen binnen een budget (extra)
+
+Fotostudio Lente heeft 150 euro per jaar. De top drie risico's (N1.5, kans maal gevolg, elk 6): ransomware, de laptop wordt gestolen en een account wordt gekraakt.
 
 | maatregel | kosten per jaar |
 | --- | --- |
@@ -152,6 +166,12 @@ Fotostudio Lente heeft 150 euro per jaar. De top drie risico's (N1.5, kans maal 
 | C een herstelproef twee keer per jaar | 0 euro (een uur eigen tijd) |
 | D een wachtwoordkluis | 36 euro |
 | E een tweede stap met een sleutel | 50 euro |
+
+**a.** Kies maatregelen die samen binnen het budget blijven.
+
+...............................................................
+
+**b.** Leg uit welke risico's je ermee kleiner maakt en welke niet.
 
 ...............................................................
 

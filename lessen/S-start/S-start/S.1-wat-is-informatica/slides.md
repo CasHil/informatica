@@ -253,21 +253,21 @@ Volgende les schrijven de leerlingen zelf zulke stappen.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2a, 2b, 2c en 3
+- Havo: opdracht 2a tot en met 2e, en 3
 - Vwo: opdracht 2 en 3
-- Hoe: alleen, eerste twee minuten zonder hulp
-- Hulp: hulpkaart, dan buur, dan ik
+- Eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 5. Ik kijk mee.
+Klaar? Opdracht 5.
 
 </div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 5).
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 5).
 Opdracht 3 is een nieuwe puzzel (kikkers): daar moet blijken of de leerling zelf een toestand kan opschrijven en een kaart kan tekenen.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is, is huiswerk. Vwo maakt thuis ook opdracht 4.
 -->

@@ -321,8 +321,8 @@ Heeft minder dan 80% het goed, dan loop ik de drie vragen van slide 8 hardop doo
 
 - Havo: 2, 3a en 3b
 - Vwo: 3a, 3b, 4 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -333,7 +333,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt de eerste minuten met mij aan opdracht 2, de makkelijkste. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag bij opdracht 2 en 3 "Welke van de drie vragen gebruik je nu?" en bij 4 en 5 "Hoe controleer je dat?".
 Richttijd, opstarten meegeteld: havo opdracht 2 (de rest van de tabel, 4 minuten) en 3a en 3b (rekenen met het model, rij A staat erbij, 6 minuten). Vwo: opdracht 3a en 3b (4 minuten), 4 (4 minuten) en 5 (3 minuten). Opdracht 3c en wat niet af is, wordt huiswerk. Alles op papier; rekenmachine mag.
 Huiswerk: opdracht 3c, wat niet af is, plus opdracht 6 (samen ongeveer 15 minuten).

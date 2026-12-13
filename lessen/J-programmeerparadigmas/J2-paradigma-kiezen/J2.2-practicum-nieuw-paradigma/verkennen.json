@@ -22,10 +22,10 @@
         "uitleg": "Een controle die de code met een vaste invoer uitvoert en kijkt of de uitkomst klopt. Een vinkje is goed, een kruisje is fout."
       }
     ],
-    "intro": "Wie een programma omzet naar een ander paradigma, wil dat het gedrag hetzelfde blijft. Tests helpen daarbij: zij zijn je vangnet. Hier wordt een functie die met een dictionary werkt, een methode van een klasse `Leerling`. Je doet dat in kleine stappen. Links staat de code, met het nieuwe stuk in het geel. Rechts staat het vangnet: de tests met een vinkje of een kruisje. Klik op **Volgende** na elke stap en kijk wat het vangnet zegt.",
+    "intro": "Hier wordt een functie die met een dictionary werkt, in kleine stappen een methode van de klasse `Leerling`. Links staat de code, met het nieuwe stuk gemarkeerd; rechts staan de tests, met een vinkje of een kruisje. Klik op **Volgende** na elke stap en kijk wat de tests zeggen.",
     "onderschriften": [
       "De functie is_voldoende kijkt of het gemiddelde van de cijfers van een leerling minstens 5,5 is. Rechts staan drie tests, alle drie goed. Dit moet zo blijven.",
-      "Stap 1: je maakt de klasse Leerling met een __init__, maar de oude functie blijft staan. De nieuwe regels zijn geel. Alle drie de tests blijven goed. Dit is de kleinste stap die je kunt zetten.",
+      "Stap 1: je maakt de klasse Leerling met een __init__, maar de oude functie blijft staan. Alle drie de tests blijven goed. Dit is de kleinste stap die je kunt zetten.",
       "Stap 2: je maakt van de functie een methode van Leerling, maar self is vergeten bij cijfers. Alle drie de tests zijn fout, met een NameError: cijfers bestaat hier niet. De laatste stap maakte het stuk.",
       "Stap 3: je schrijft self.cijfers in plaats van cijfers. Alle drie de tests zijn weer goed, en de functie is nu een methode."
     ],
@@ -43,8 +43,8 @@
         "antwoord": "Door `self.cijfers` te schrijven in plaats van `cijfers`. Alle tests zijn weer goed."
       },
       {
-        "vraag": "Waarom is een kleine stap slim, en wat doe je als de tests fout zijn?",
-        "antwoord": "Met een kleine stap is het zoekgebied klein: je weet dat de fout in die ene verandering zit. Ga terug naar de laatste stand waarin alles goed was en probeer het opnieuw."
+        "vraag": "Waarom zet je kleine stappen?",
+        "antwoord": "Dan is het zoekgebied klein: de fout zit in die ene verandering. Gaat het mis, ga dan terug naar de laatste stand waarin alles goed was."
       }
     ],
     "kern": "Zet code in kleine stappen om en laat na elke stap de tests draaien. Dan weet je meteen welke stap iets stuk maakte."

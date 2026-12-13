@@ -107,7 +107,7 @@ clicks: 2
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee. Dit is de kaart van K3.1. Klik 1: een nieuwe instructie, SPRING0 n: is A nul, dan wordt de teller n. Is A niet nul, dan gaat de machine gewoon naar de volgende cel.
 Klik 2: het getal. Opcode 10 is nieuw, want 0 tot en met 9 zijn bezet. Dus 1008 is opcode 10, operand 08. Let op: niet opcode 1 (LAAD). De opcode is alles voor de laatste twee cijfers.
 Ik zeg erbij: SPRING0 kijkt alleen naar A en verandert A niet. Elke chip kiest zijn eigen getallen: de MAAL van K3.1 (opdracht 5) had op een andere chip ook opcode 10.
-Er zijn geen andere voorwaarden (zoals kleiner dan nul): dat komt alleen terug in opdracht 5.
+Er zijn geen andere voorwaarden (zoals kleiner dan nul): dat komt alleen terug in opdracht 5e.
 -->
 
 ---
@@ -247,10 +247,10 @@ Heeft minder dan 80% het goed, dan lopen we opdracht 2 samen na, ronde voor rond
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 3, 4
-- Verdieping: opdracht 4, 5
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Basis: opdracht 3 en 4
+- Verdieping: opdracht 4 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 

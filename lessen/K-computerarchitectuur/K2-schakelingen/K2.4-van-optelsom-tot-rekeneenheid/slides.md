@@ -240,10 +240,10 @@ Opdracht 1a op je werkblad, met A = 0111 en B = 0010. Ik doe TEL.
 ]" :breed="260" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:35). Werkblad opdracht 1 en 2.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:35). Werkblad opdracht 1a.
 Ik doe TEL voor: "0111 plus 0010. Kolom voor kolom: 1 + 0 = 1, 1 + 1 = 10, 1 + 0 + 1 = 10, 0 + 0 + 1 = 1. Dat is 1001." Wij doen AFTREK samen: 0010 omdraaien is 1101, Oin 1. Jij doet AND en OR alleen: elke plek apart.
 Na ongeveer 4 minuten schrijft iedereen alle vier uitkomsten op het wisbordje. Dan klik ik. Voor controle 5 moeten alle vier goed zijn.
-Heeft minder dan 80% het goed, dan doen we opdracht 1 nog een keer samen en kort ik het zelfstandig werken in.
+Heeft minder dan 80% het goed, dan doen we opdracht 1b samen en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -252,8 +252,8 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1 nog een keer samen en kort
 
 - Havo: 1b, 2, 3 en 4
 - Vwo: 3, 5 en 6
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -265,7 +265,7 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, wordt huiswerk) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, wordt huiswerk) en klaar (opdracht 7).
 Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan opdracht 1b (havo) of 3a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Alles kan op papier. Wat niet af is, wordt huiswerk.

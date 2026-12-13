@@ -14,191 +14,167 @@
 
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. een overgangstabel **omzetten** in een tekening van cirkels en pijlen met labels, met de begintoestand aangegeven (toepassen). Je laat het zien door de lamp uit de tabel te tekenen;
-2. met de vinger een rij invoer **volgen** over een tekening en de eindtoestand **noemen** (toepassen). Je laat het zien door na elke invoer de toestand te zeggen;
+1. een overgangstabel **omzetten** in een tekening met cirkels, pijlen met labels en een beginpijl (toepassen). Je laat het zien door de lamp uit de tabel te tekenen.
+2. met de vinger een rij invoer **volgen** over een tekening en de eindtoestand **noemen** (toepassen). Je laat het zien door na elke invoer de toestand te zeggen.
 3. in een tekening **aanwijzen** welke overgang ontbreekt of dubbel is (toepassen). Je laat het zien door per toestand de symbolen op de pijlen te tellen.
 
-Waarom dit ertoe doet: een tekening zie je in één blik, een tabel moet je lezen. Ontwerpers van apparaten, spellen en protocollen tekenen eerst, en een ontbrekende pijl is zo een fout die je ziet voordat hij in een product zit.
-
-De doelen komen op slide 6, na de ontdekking van de tekening. De slide toont per doel het werkwoord en het criterium.
+Waarom het ertoe doet: een tekening zie je in één blik, een tabel moet je lezen. Wie eerst tekent, ziet een ontbrekende pijl voordat de fout in een apparaat zit. De doelen komen op slide 6, na de ontdekking van de tekening.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de tabel van het hek | Schrijft een letter, houdt hem omhoog |
-| 0:03 | Ontdekken | 3 | Laat de klas het hek tekenen zonder tabel | Tekent in tweetallen |
-| 0:07 | Ontdekken en naam geven | 4, 5 | Toont wat de tekeningen gemeen hebben, dan de beginpijl | Vergelijkt met eigen tekening |
-| 0:10 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
-| 0:11 | Uitleg stap 1 en voordoen tekenen | 7 | Tekent de kluis uit de tabel, drie zinnen per rij | Kijkt, zegt vanaf klik 3 de pijl mee |
-| 0:17 | Controle 2 | 8 | Wisbordvraag over een lus | Schrijft, houdt het bordje omhoog |
-| 0:18 | Voordoen lezen | 9 | Volgt BAAB met de vinger | Zegt de toestand mee |
-| 0:22 | Controle 3 | 10 | Wisbordvraag lamp | Schrijft, houdt het bordje omhoog |
-| 0:24 | Uitleg stap 2 | 11, 12 | Laat de kluis vastlopen, dan de regel | Voorspelt, kijkt |
-| 0:28 | Controle 4 | 13 | Wisbordvraag spelfiguur | Schrijft, houdt het bordje omhoog |
-| 0:30 | Begeleide inoefening | 14 | Tekent de lamp: ik, wij, jij | Werkblad opdracht 1 |
-| 0:36 | Zelfstandig werken | 15 | Loopt rond | Werkblad, eigen route |
-| 0:47 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over het hek (moment 1) | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 tot 5 | Laat het hek tekenen zonder voorbeeld, toont wat de tekeningen gemeen hebben, dan de beginpijl | Tekent in tweetallen, vergelijkt |
+| 0:10 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:11 | Voordoen tekenen en controle 2 | 7, 8 | Tekent de kluis uit de tabel; wisbordvraag | Zegt vanaf klik 3 de pijl mee |
+| 0:18 | Voordoen lezen en controle 3 | 9, 10 | Volgt B A A B met de vinger; wisbordvraag | Zegt de toestand mee |
+| 0:24 | Uitleg en controle 4 | 11, 12, 13 | Laat de kluis vastlopen, dan de regel; wisbordvraag | Voorspelt, telt per cirkel |
+| 0:30 | Begeleide inoefening | 14 | De lamp tekenen: ik, wij, jij | Werkblad opdracht 1 |
+| 0:36 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
+| 0:47 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Samen: 3 (voorkennis) + 7 (ontdekken, slide 3 tot en met 5) + 1 (doelen) + 6 (tekenen voordoen) + 1 (controle 2) + 4 (lezen voordoen) + 2 (controle 3) + 4 (vast en regel) + 2 (controle 4) + 6 (begeleide inoefening) + 11 (zelfstandig) + 3 (exit) = 50 minuten. De tijdstippen in de tabel zijn de beginmomenten.
+Het langste stuk uitleg achter elkaar is het tekenen op slide 7: 6 minuten, waarin de klas vanaf klik 3 de pijl meezegt.
 
-Het langste stuk uitleg achter elkaar is het tekenen voordoen op slide 7: 6 minuten, waarin de klas vanaf klik 3 de pijl meezegt.
-
-Loopt de les uit: kort het zelfstandig werken in tot 8 minuten en maak opdracht 3 of 2 huiswerk; sla slide 11 over (de uitleg van de regel op slide 12 is genoeg) als controle 3 vlot ging. Het exit-ticket vervalt nooit.
+> **Loopt de les uit?** Sla slide 11 over als controle 3 vlot ging; de regel op slide 12 is genoeg. Kort het zelfstandig werken in tot 8 minuten en geef opdracht 2 of 3 mee als huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Ophaalvraag uit B3.1: het hek begint dicht en krijgt duw, munt, munt, duw. Welke toestand? Iedereen schrijft een letter en houdt die op mijn teken tegelijk omhoog.
+**Slide 2, 3 minuten.** Het hek begint dicht en krijgt duw, munt, munt, duw. Welke toestand? Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed antwoord: A (dicht). Weg: dicht, dicht, open, open, dicht.
-- Wie B (open) kiest, vergeet de laatste duw of stopt na de munten.
-- Vraag erbij: "In welke toestand begin je? Wat is de invoer?" Dat haalt de woorden toestand en invoer terug.
-- Tweede vraag, mondeling, uit B1.9: "Je tekende een graaf. Hoe heten de punten en hoe heten de lijnen ertussen?" Knopen en kanten. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord herhalen. Wie het niet weet, krijgt het woord terug; dat is geen probleem voor deze les, want de graaf komt alleen als vergelijking terug bij slide 4.
+- Goed: A (dicht). Dicht, dicht, open, open, dicht.
+- B (open) vergeet de laatste duw.
+- Vraag erbij: "In welke toestand begin je? Wat is de invoer?" Zo komen de woorden toestand en invoer terug.
+- Mondeling, uit B1.9: "Hoe heten de punten en de lijnen van een graaf?" Knopen en kanten. Wacht drie seconden en kies een leerling met een naamstokje.
 
 ## Uitleg in kleine stappen
 
-Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
-
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Een tabel kan een tekening zijn: cirkel, pijl, label, en een pijl van nergens naar de begintoestand (zelf ontdekt) | Nog geen eindtoestanden (B3.3) |
-| 1 | 7 | Elk vakje van de tabel is één overgang; een lus, en één pijl met meer symbolen | Nog geen woorden die geaccepteerd worden |
-| 2 | 9 | Lezen: je vinger op de begintoestand, pijl met het volgende symbool | Nog geen "ja of nee" aan het eind |
+| 0 | 3 tot 5 | Een tabel kan een tekening zijn: cirkel, pijl, label en een beginpijl | Geen eindtoestanden (B3.3) |
+| 1 | 7 | Elk vakje van de tabel is één pijl; een lus; één pijl met meer symbolen | Geen geaccepteerde woorden |
+| 2 | 9 | Lezen: vinger op de begintoestand, dan de pijl met het volgende symbool | Geen ja of nee aan het eind |
 | 3 | 11, 12 | Compleet: per toestand per symbool precies één pijl | Geen niet-deterministische automaten |
 
-**Ontdekken (slide 3 tot en met 5, 7 minuten).**
+**Slides 3 tot 5, 7 minuten: ontdekken.**
 
-1. Slide 3. De klas ziet de tabel van het hek en tekent zonder woorden, "zo dat iemand die de tabel niet kent het snapt". Tweetallen, vier minuten, kladpapier of wisbordje. Ik zeg niet dat het cirkels en pijlen moeten zijn.
-2. Ik loop rond en kies twee of drie tekeningen: één met cirkels en pijlen, één met een andere vorm (een lijstje, een rij vakjes). Ik laat ze zien en vraag: "Hoe weet je waar je begint? Wat teken je als het hek blijft staan?"
-3. Slide 4: wat de tekeningen gemeen hebben, namelijk een cirkel per toestand, een pijl per overgang, een woord bij de pijl. Eén klik per onderdeel.
-4. Slide 5: de pijl van nergens. Zonder die pijl weet de lezer niet waar hij begint.
+1. Slide 3 (4 minuten): de klas ziet de tabel van het hek en tekent in tweetallen, "zo dat iemand die de tabel niet kent het snapt". Zeg niet dat het cirkels en pijlen moeten zijn.
+2. Loop rond en laat twee of drie tekeningen zien: één met cirkels en pijlen, één met een andere vorm. Vraag: "Hoe weet je waar je begint? Wat teken je als het hek blijft staan?"
+3. Slide 4: wat de tekeningen gemeen hebben, één klik per onderdeel. Zeg erbij dat cirkels en pijlen ook in B1.9 stonden: een graaf, hier met labels.
+4. Slide 5: de pijl van nergens. Een leerling verklaart waarom die nodig is.
 
-**Verbinding:** op slide 7 zeg ik bij elke klik welke rij van de tabel bij welke pijlen hoort (van tabel naar tekening), en op slide 9 lees ik de tekening weer terug naar de invoer. Op slide 4 zeg ik dat cirkels en pijlen ook in B1.9 stonden: een graaf met knopen en kanten, hier met labels erbij.
-
-**Demo's.** Slide 4 en 5: de klas vergelijkt eerst met de eigen tekening (voorspellen), ik zeg dat ze letten op wat elke tekening gemeen heeft en op de plek waar je begint (waarnemen), en een leerling verklaart waarom de beginpijl nodig is. Slide 9: de klas zegt vanaf klik 3 de toestand voor ik klik, ik zeg dat ze alleen naar de pijlen uit hun eigen cirkel kijken, en een leerling verklaart waarom een lus geen stap terug is. Slide 11: de klas voorspelt wat de kluis bij B doet, let op de cirkel waar hij blijft hangen, en een leerling verklaart waarom een ontbrekende pijl de machine vast laat zitten.
+**Slides 11 en 12, 4 minuten: een ontbrekende pijl.** De klas voorspelt wat de kluis bij B doet. Hij blijft hangen: in half is geen pijl voor B. Een leerling verklaart waarom de machine dan vastzit. Slide 12 geeft de regel: per toestand per symbool precies één pijl.
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 6 minuten (tekenen).** De kluis uit B3.1 (code A gevolgd door B). Eén klik per rij:
+**Slide 7, 6 minuten: tekenen.** De kluis uit B3.1 (code A gevolgd door B). Zeg bij elke klik welke rij van de tabel bij welke pijlen hoort.
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
 | 1 | "Drie rijen, dus drie cirkels. De kluis begint in leeg: daar komt de pijl van nergens." |
-| 2 | "Rij leeg. Bij A naar half: pijl van leeg naar half met A. Bij B blijft hij leeg: een lus met B." |
+| 2 | "Rij leeg. Bij A naar half: een pijl van leeg naar half met A. Bij B blijft hij leeg: een lus met B." |
 | 3 | "Rij half. Bij A blijft hij half: een lus. Bij B naar open: een pijl van half naar open." |
-| 4 | "Rij open. A en B geven allebei open. Eén lus met A en B erbij, gescheiden door een komma." |
+| 4 | "Rij open. A en B geven allebei open: één lus met A, B." |
 
-**Slide 9, 4 minuten (lezen).** Invoer B A A B, begin in leeg. Per klik dezelfde drie zinnen: "Waar staat mijn vinger?" "Wat is het volgende symbool?" "Welke pijl uit deze cirkel heeft dat label?"
+**Slide 9, 4 minuten: lezen.** Invoer B A A B, begin in leeg. Zeg bij elke klik: "Waar staat mijn vinger? Wat is het volgende symbool? Welke pijl uit deze cirkel heeft dat label?"
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 1 | "Vinger op leeg, de begintoestand. B. Uit leeg gaat een pijl met B; die gaat terug naar leeg." |
+| 1 | "Vinger op leeg. B. De pijl met B gaat terug naar leeg." |
 | 2 | "Op leeg. A. De pijl met A gaat naar half." |
-| 3 | "Op half. A. Dat is een lus: ik blijf op half." |
+| 3 | "Op half. A. Een lus: ik blijf op half." |
 | 4 | "Op half. B. De pijl met B gaat naar open. De invoer is op: ik ben in open." |
 
-Ik zeg erbij dat je alleen kijkt naar de pijlen die uit je eigen cirkel vertrekken. Vanaf klik 3 zegt de klas de toestand voor ik klik.
+Zeg erbij dat je alleen kijkt naar pijlen uit je eigen cirkel. Vanaf klik 3 zegt de klas de toestand voordat je klikt; een leerling verklaart waarom een lus geen stap terug is.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, en pas daarna gaat de klas zelfstandig werken. Moment 1 is de ophaalvraag op slide 2.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft; anders doe je wat in de laatste kolom staat, met een extra opgave van hetzelfde soort.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | Hek, duw munt munt duw: welke toestand? | A (dicht) | voorkennis | Tabel nog eens samen lezen |
-| 2 | 8 | Tabel: half geeft bij A weer half. Wat teken je? | C (een lus bij half met A) | 1 | Nog één vakje samen tekenen (open bij A) |
-| 3 | 10 | Lamp uit; kort, lang, kort, kort | B (fel) | 2 | Nog één rij, nu met de vinger op het scherm |
-| 4 | 13 | Wat klopt er niet aan deze spelfiguur? | D (dood mist een pijl voor genees) | 3 | Per cirkel samen tellen, eerst bij dood en dan bij gewond |
+| 1 | 2 | Hek: duw, munt, munt, duw. Welke toestand? | A (dicht) | voorkennis | Lees de tabel samen nog eens |
+| 2 | 8 | Half geeft bij A weer half. Wat teken je? | C (een lus bij half met A) | 1 | Teken samen nog één vakje (open bij A) |
+| 3 | 10 | Lamp uit; kort, lang, kort, kort | B (fel) | 2 | Nog één rij, met de vinger op het scherm |
+| 4 | 13 | Wat klopt er niet aan deze spelfiguur? | D (dood mist een pijl voor genees) | 3 | Tel samen per cirkel, eerst bij dood |
 
-**Begeleide inoefening (slide 14, 6 minuten), werkblad opdracht 1.** De lamp tekenen uit de tabel.
+Wat een fout antwoord betekent:
 
-- Ik doe: de drie cirkels, de beginpijl en de rij uit (kort naar zacht, lang een lus), met de zinnen van slide 7.
+- Moment 2: A of B verwisselt van en naar of pakt de verkeerde rij. D denkt dat "niets verandert" geen pijl nodig heeft.
+- Moment 3: C (zacht) mist de laatste kort. A (uit) leest de lange druk bij zacht verkeerd. D heeft niet per cirkel gekeken.
+- Moment 4: B of C telt niet per cirkel. A vindt dat een dode spelfiguur niets meer hoeft te doen.
+
+**Slide 14, 6 minuten: werkblad opdracht 1, de lamp tekenen.**
+
+- Ik doe: de drie cirkels, de beginpijl en de rij uit (kort naar zacht, lang een lus).
 - Wij doen: de rij zacht. De klas zegt de pijlen.
-- Jij doet: de rij fel en daarna de hele tekening afmaken, twee minuten alleen. Daarna de klik op slide 14 om te controleren.
-- Op het werkblad staat de controle: tel de overgangen (drie toestanden keer twee symbolen is zes).
-
-Wat de foute antwoorden betekenen:
-
-- Moment 2, A of B: de leerling verwisselt van en naar of pakt de verkeerde rij.
-- Moment 2, D: de leerling denkt dat "geen verandering" geen pijl nodig heeft.
-- Moment 3, C (zacht): de leerling mist de laatste kort. Antwoord A (uit): de leerling leest de lange druk bij zacht verkeerd.
-- Moment 3, D (geen pijl): de leerling heeft de pijlen niet per cirkel bekeken.
-- Moment 4, B of C: de leerling telt niet per cirkel. B: telt de genees-pijl van gewond naar gezond bij gezond mee. C: ziet niet dat gewond raak én genees heeft.
-- Moment 4, A: de leerling vindt dat een dode spelfiguur niets meer hoeft te doen.
+- Jij doet: de rij fel en de rest van de tekening, 2 minuten alleen. Controleer daarna met de klik. Bij fel is één pijl met "kort, lang" goed, twee pijlen ook.
+- Opdracht 1b en 1c zijn de controle: drie toestanden keer twee symbolen is zes overgangen.
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Pas beginnen als moment 3 en 4 goed gingen. Anders de lamp klassikaal afmaken. Geen computer nodig; de figuren staan op het werkblad.
+**Slide 15, 11 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders de lamp klassikaal af. Geen computer nodig.
 
-De instructie telt mee in de elf minuten en staat ook op de slide:
+Op de slide staat:
 
-- Wat: havo opdracht 2 en 3; vwo opdracht 3 en 4. Vond je opdracht 1 lastig, maak die dan eerst af.
-- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: elf minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
-- Klaar: opdracht 5 en 6.
+- Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4.
+- De eerste twee minuten werk je alleen.
+- Vast? Eerst je buur, dan ik.
+- Lastig? Maak opdracht 1 af. Klaar? Opdracht 5 en 6.
 
-| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- | --- |
-| 1 | demo | De lamp tekenen (begeleid) | zie boven | in de les | in de les |
-| 2 | vastzetting | De spelfiguur lezen: tabel maken en rijen volgen | 5 | in de les | huiswerk |
-| 3 | verdieping | Fouten zoeken in twee tekeningen | 4 | in de les | in de les |
-| 4 | synthese | Een koffieautomaat ontwerpen | 6 | extra | in de les |
-| 5 | verdieping | Tellen: hoeveel overgangen? | 2 | extra | huiswerk |
-| 6 | synthese | Een eigen apparaat tekenen | 10 | extra, huiswerk | extra, huiswerk |
+| Opdracht | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- |
+| 1 | De lamp tekenen (begeleid) | in de les | in de les |
+| 2 | De spelfiguur lezen: tabel en rijen volgen | in de les, 5 min. | huiswerk |
+| 3 | Fouten zoeken in twee tekeningen | in de les, 4 min. | in de les, 4 min. |
+| 4 | Een koffieautomaat ontwerpen | extra | in de les, 6 min. |
+| 5 | Overgangen tellen | extra | huiswerk |
+| 6 | Een eigen apparaat tekenen | extra | extra |
 
-Havo in de les: 2 en 3 (5 + 4 = 9 minuten, plus twee minuten voor opstarten en nakijken). Vwo in de les: 3 en 4 (4 + 6 = 10 minuten, plus een minuut).
-
-Wie bij moment 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 1, de makkelijkste opdracht, en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 en 2 vraag ik "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?".
-
-**Huiswerk:** havo ongeveer 10 minuten (opdracht 5 en 6 of een deel ervan), vwo ongeveer 10 minuten (opdracht 2 en 5).
+Huiswerk: vwo ongeveer 10 minuten (opdracht 2 en 5). Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 16, 3 minuten.** Drie vragen op een briefje met je naam; inleveren bij de deur:
+**Slide 16, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur.
 
-1. Teken een lamp met een knop en een tik. De knop wisselt tussen uit en aan, een tik doet niets. De lamp begint uit. (doel 1)
-2. Hoeveel overgangen heeft een automaat met vier toestanden en drie symbolen? (doel 3; goed: 12)
-3. Hoe weet je waar een automaat begint? (doel 2; goed: de pijl van nergens)
+1. Teken een lamp met een knop en een tik. De knop wisselt tussen uit en aan, een tik doet niets. De lamp begint uit. (doel 1; de tekening staat in de antwoorden)
+2. Hoeveel overgangen heeft een automaat met vier toestanden en drie symbolen? (doel 3: 12)
+3. Hoe weet je waar een automaat begint? (doel 1: de pijl van nergens)
 
-Het goede antwoord op vraag 1 staat als figuur in de antwoorden (`figuren/exit.svg`).
+Noteer na de les per vraag het percentage goed; let bij vraag 1 op een vergeten beginpijl of lus. Is vraag 1 onder de 80%, teken de lamp dan aan het begin van de volgende les samen, één rij per leerling. Is vraag 2 onder de 80%, tel de overgangen van de kluis dan samen per cirkel.
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, beginpijl vergeten … %, lus vergeten … %, anders … %. Vraag 2: 12 … %, 4 of 7 … %, anders … %. Vraag 3: pijl van nergens … %, anders … %. Is minder dan 80% goed bij vraag 1, dan teken ik aan het begin van de volgende les de lamp nog eens met de klas, één rij per leerling. Is minder dan 80% goed bij vraag 2, dan tel ik de overgangen van de kluis nog eens samen per cirkel.
-
-Slide 17 is de vooruitblik: wanneer zegt een automaat ja?
+**Slide 17, 1 minuut.** Vooruitblik: wanneer zegt een automaat ja?
 
 ## Differentiatie havo/vwo
 
-- **Havo:** tekenen uit een tabel en lezen van een tekening (opdracht 1: demo, opdracht 2: vastzetting, opdracht 3: verdieping). Een compleet diagram controleren door te tellen.
-- **Vwo:** zelf een automaat ontwerpen uit een beschrijving, waarbij je bepaalt welke toestanden nodig zijn en dat de tekening compleet moet zijn (opdracht 4, synthese). Het tellen van overgangen met een formule (toestanden keer symbolen, opdracht 5, verdieping).
-- **Sneller klaar (beide):** opdracht 6 (synthese).
-- **Meer steun nodig:** opdracht 1 met de uitgewerkte rij uit, en samen tellen per cirkel.
+- **Havo:** tekenen uit een tabel, lezen van een tekening, en controleren door te tellen (opdracht 1 tot en met 3).
+- **Vwo:** zelf een automaat ontwerpen uit een beschrijving, compleet (opdracht 4), en tellen met toestanden keer symbolen (opdracht 5).
+- **Sneller klaar:** opdracht 6.
+- **Meer steun nodig:** doe bij opdracht 1 de rij uit nog eens voor en tel samen per cirkel.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Overgang | overgang | Eén vakje van de tabel, getekend als pijl met een label | Van `half` naar `open` met B | Een cirkel |
-| Begintoestand | begintoestand | De toestand waar je vinger begint, aangewezen met de pijl van nergens | `leeg` bij de kluis | De cirkel die het meest links staat |
+| Begintoestand | begintoestand | De toestand waar de pijl van nergens naar wijst | `leeg` bij de kluis | De cirkel die het meest links staat |
 | Lus | lus | Een overgang van een toestand naar zichzelf | `half` blijft `half` bij A | Een pijl naar een andere cirkel |
 | Compleet | compleet | Elke toestand heeft voor elk symbool precies één pijl | Zes overgangen bij drie toestanden en twee symbolen | Een tekening waarin bij `dood` een pijl ontbreekt |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een pijl is een stap in de tijd en geen overgang van A naar B | Tekent pijlen zonder richting of verwisselt van en naar | Elke pijl hardop zeggen als "van … naar …" | Slide 7: "van leeg naar half" hardop zeggen | Hypothese |
-| Als niets verandert, hoef je geen pijl te tekenen | Antwoord D bij moment 2 | Slide 7, klik 2: eerst de lus bij B in leeg laten tekenen | Lus: ook "blijven" is een overgang | Hypothese |
-| Een pijl hoort bij één symbool | Tekent twee pijlen voor "A, B" of vindt "kort, lang" fout | Bij klik 4 zeggen dat A en B dezelfde bestemming hebben | Slide 7, klik 4: één pijl kan meer overgangen dragen | Hypothese |
-| Je begint bij de eerste cirkel die je ziet | Begint bij links of boven in plaats van bij de beginpijl | Slide 5: eerst vragen of het hek open of dicht begint | Slide 5: de beginpijl is het begin, niet de plek | Hypothese |
-| Een ontbrekende pijl is "dan gebeurt er niets" | Antwoord A bij moment 4 | Elke keer per cirkel tellen, ook bij dood | Slide 11: de machine zit vast | Hypothese |
+| Een pijl heeft geen richting | Tekent pijlen zonder punt of verwisselt van en naar | Zeg elke pijl hardop als "van … naar …" | Slide 7: "van leeg naar half" | hypothese |
+| Als niets verandert, hoef je geen pijl te tekenen | D bij moment 2 | Slide 7, klik 2: eerst de lus bij B in leeg | Ook "blijven" is een overgang | hypothese |
+| Een pijl hoort bij één symbool | Tekent twee pijlen voor "A, B" of vindt "kort, lang" fout | Zeg bij klik 4 dat A en B dezelfde bestemming hebben | Slide 7, klik 4 | hypothese |
+| Je begint bij de eerste cirkel die je ziet | Begint links of boven | Vraag op slide 5 eerst of het hek open of dicht begint | De beginpijl wijst het begin aan, niet de plek | hypothese |
+| Een ontbrekende pijl betekent "er gebeurt niets" | A bij moment 4 | Tel steeds per cirkel, ook bij dood | Slide 11: de machine zit vast | hypothese |
 
 ## Materiaal
 
-- Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Gebruik: geldige en ongeldige reeksen beoordelen, dient doel 2; als extra oefening als B3.1 hem niet gebruikte. Haal de PowerPoint en het werkblad van de site; ze staan bewust niet in deze map.
 - Deck: `slides.md` in deze map (`npm run les -- B3.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) met figuren uit `figuren/` (SVG), één per leerling, en de [antwoorden](antwoorden.md).
+- [Werkblad](werkblad.md) met figuren uit `figuren/`, één per leerling, en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften of kladpapier, briefjes voor het exit-ticket.
-- Het onderdeel `Automaat` in `components/` dient doel 1 en 2 (tekenen en volgen) en werkt met klikken; het is identiek aan het onderdeel in B3.1 en B3.3.
-- Aanname: B3.1 is gegeven (toestand, invoer, overgangstabel; draaihek, lamp, kluis). Van B3.3 ga ik alleen uit van de titel; ik beloof alleen dat een automaat daar ja of nee zegt over een rij invoer.
+- Het onderdeel `Automaat` in `components/` werkt met klikken; het staat ook in B3.1 en B3.3.
+- Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten): geldige en ongeldige reeksen beoordelen, voor doel 2, als B3.1 hem nog niet gebruikte. Haal de PowerPoint en het werkblad van de site.

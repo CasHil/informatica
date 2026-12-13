@@ -4,17 +4,38 @@
     "slug": "de-rugzak-vullen",
     "titel": "De rugzak vullen",
     "begrippen": [
-      { "term": "Rugzakprobleem", "uitleg": "Een klassiek rekenprobleem: uit een aantal voorwerpen kies je er een paar, zodat ze samen niet te zwaar zijn en zoveel mogelijk punten opleveren." }
+      {
+        "term": "Rugzakprobleem",
+        "uitleg": "Een klassiek rekenprobleem: uit een aantal voorwerpen kies je er een paar, zodat ze samen niet te zwaar zijn en zoveel mogelijk punten opleveren."
+      }
     ],
-    "intro": "Je gaat op tocht en je rugzak mag niet te zwaar worden. Elk voorwerp heeft een gewicht en een aantal punten: hoeveel het je waard is. Kies de voorwerpen die samen de meeste punten opleveren. Klik op een voorwerp om het in de rugzak te doen of eruit te halen. Rechts zie je het gewicht en de punten. Met **Toon de beste** zie je het beste antwoord.",
+    "intro": "Elk voorwerp heeft een gewicht en een aantal punten, en je rugzak mag niet te zwaar worden. Klik op een voorwerp om het erin te doen of eruit te halen, en zoek de meeste punten. Met **Toon de beste** zie je de beste rugzak.",
     "instellingen": {
-      "maximum": { "label": "Maximaal gewicht (kg)", "uitleg": "Hoeveel kilo mag de rugzak wegen?", "min": 3, "max": 20, "stap": 1 }
+      "maximum": {
+        "label": "Maximaal gewicht (kg)",
+        "uitleg": "Hoeveel kilo mag de rugzak wegen?",
+        "min": 3,
+        "max": 20,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Doe de drie voorwerpen met de meeste punten erin: de tent, het eten en de slaapzak. Hoeveel punten heb je dan? Klik daarna op **Toon de beste**.", "antwoord": "Tent, eten en slaapzak wegen samen 10 kg en geven 24 punten. De beste rugzak heeft 30 punten, en daar zit de tent niet in: slaapzak, eten, waterfles, regenjas en camera. Met de tent haal je hoogstens 29 punten." },
-      { "vraag": "Hoeveel verschillende rugzakken zijn er met deze 8 voorwerpen? Kijk wat **Toon de beste** erover zegt.", "antwoord": "256, want elk voorwerp zit er wel of niet in: 2 tot de macht 8. Om zeker te weten dat je de beste hebt, moet je ze allemaal proberen." },
-      { "vraag": "Zet het maximale gewicht op 5 kg. Wat is nu de beste score? En bij 15 kg?", "antwoord": "Bij 5 kg: 17 punten (eten, regenjas en camera). Bij 15 kg: 40 punten. Het beste antwoord verandert dus sterk met het gewicht, en het is niet steeds hetzelfde voorwerp dat meegaat." },
-      { "vraag": "Zet het maximale gewicht op 20 kg. Wat is nu de beste rugzak?", "antwoord": "Alles gaat mee, want alles samen weegt 18 kg. Dat zijn 47 punten. Dan hoef je niet meer te kiezen, en is het probleem makkelijk." }
+      {
+        "vraag": "Doe de drie voorwerpen met de meeste punten erin: de tent, het eten en de slaapzak. Hoeveel punten heb je dan? Klik daarna op **Toon de beste**.",
+        "antwoord": "Tent, eten en slaapzak wegen samen 10 kg en geven 24 punten. De beste rugzak heeft 30 punten, en daar zit de tent niet in: slaapzak, eten, waterfles, regenjas en camera. Met de tent haal je hoogstens 29 punten."
+      },
+      {
+        "vraag": "Hoeveel verschillende rugzakken zijn er met deze 8 voorwerpen? Kijk wat **Toon de beste** erover zegt.",
+        "antwoord": "256, want elk voorwerp zit er wel of niet in: 2 tot de macht 8. Om zeker te weten dat je de beste hebt, moet je ze allemaal proberen."
+      },
+      {
+        "vraag": "Zet het maximale gewicht op 5 kg. Wat is nu de beste score? En bij 15 kg?",
+        "antwoord": "Bij 5 kg: 17 punten (eten, regenjas en camera). Bij 15 kg: 40 punten. De beste rugzak verandert sterk met het maximumgewicht."
+      },
+      {
+        "vraag": "Zet het maximale gewicht op 20 kg. Wat is nu de beste rugzak?",
+        "antwoord": "Alles gaat mee, want alles samen weegt 18 kg: 47 punten. Dan hoef je niet meer te kiezen."
+      }
     ],
     "kern": "Bij het rugzakprobleem zit elk voorwerp er wel of niet in, dus er zijn 2ⁿ rugzakken. Het voorwerp met de meeste punten zit niet altijd in de beste rugzak."
   },
@@ -24,9 +45,12 @@
     "slug": "rugzakken-tellen",
     "titel": "Rugzakken tellen",
     "begrippen": [
-      { "term": "Rugzak", "uitleg": "Een keuze uit de voorwerpen: elk voorwerp zit er wel of niet in. Of de rugzak niet te zwaar is, maakt voor het tellen nog niet uit." }
+      {
+        "term": "Rugzak",
+        "uitleg": "Een keuze uit de voorwerpen: elk voorwerp zit er wel of niet in. Of de rugzak niet te zwaar is, maakt voor het tellen nog niet uit."
+      }
     ],
-    "intro": "Bij elk voorwerp heb je twee keuzes: het gaat wel of niet mee. Hoeveel verschillende rugzakken kun je dan maken? In de tabel staat dat aantal bij een aantal voorwerpen, en hoe lang het kost om ze allemaal na te kijken. De computer kijkt een miljard rugzakken per seconde na. Klik op **Volgende** voor een nieuwe rij.",
+    "intro": "Elk voorwerp gaat wel of niet mee. De tabel laat zien hoeveel rugzakken er dan zijn, en hoe lang het duurt om ze allemaal na te kijken bij een miljard per seconde. Klik op **Volgende** voor een nieuwe rij.",
     "stappen": 7,
     "stappenMax": 10,
     "onderschriften": [
@@ -40,13 +64,29 @@
       "60 voorwerpen: ongeveer 1,2 triljoen rugzakken. Dat kost 37 jaar. Met maar 20 voorwerpen erbij is het onmogelijk geworden."
     ],
     "instellingen": {
-      "ns": { "label": "Aantal voorwerpen", "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 10).", "max": 10 }
+      "ns": {
+        "label": "Aantal voorwerpen",
+        "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 10).",
+        "max": 10
+      }
     },
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel rugzakken kun je maken met 3 voorwerpen? En met 8? Klik daarna.", "antwoord": "8 en 256: bij elk voorwerp is er een keuze uit twee, dus 2 · 2 · 2 = 8. Met elk voorwerp erbij verdubbelt het aantal rugzakken." },
-      { "vraag": "Klik door tot 40 voorwerpen. Hoeveel rugzakken zijn dat, en hoe lang duurt alles proberen?", "antwoord": "Ongeveer 1,1 biljoen rugzakken: ongeveer 18 minuten. Dat lijkt nog te doen." },
-      { "vraag": "Klik naar 60 voorwerpen. Hoeveel erbij, en hoe lang duurt het nu?", "antwoord": "Maar 20 voorwerpen erbij, maar het duurt ongeveer 37 jaar. Het aantal rugzakken is dan 1,2 triljoen en veel meer dan een computer in een mensenleven kan nakijken." },
-      { "vraag": "Zet bij **Aantal voorwerpen** zelf een rij neer, bijvoorbeeld 50, 51, 52. Wat gebeurt er elke keer als er één voorwerp bij komt?", "antwoord": "Het aantal rugzakken en de tijd worden elke keer twee keer zo groot." }
+      {
+        "vraag": "Voorspel eerst: hoeveel rugzakken kun je maken met 3 voorwerpen? En met 8? Klik daarna.",
+        "antwoord": "8 en 256: bij elk voorwerp is er een keuze uit twee, dus 2 · 2 · 2 = 8. Met elk voorwerp erbij verdubbelt het aantal rugzakken."
+      },
+      {
+        "vraag": "Klik door tot 40 voorwerpen. Hoeveel rugzakken zijn dat, en hoe lang duurt alles proberen?",
+        "antwoord": "Ongeveer 1,1 biljoen rugzakken: ongeveer 18 minuten. Dat lijkt nog te doen."
+      },
+      {
+        "vraag": "Klik naar 60 voorwerpen. Hoeveel erbij, en hoe lang duurt het nu?",
+        "antwoord": "Ongeveer 37 jaar, voor 1,2 triljoen rugzakken. Dat is veel meer dan een computer redelijkerwijs kan nakijken."
+      },
+      {
+        "vraag": "Zet bij **Aantal voorwerpen** zelf een rij neer, bijvoorbeeld 50, 51, 52. Wat gebeurt er elke keer als er één voorwerp bij komt?",
+        "antwoord": "Het aantal rugzakken en de tijd worden elke keer twee keer zo groot."
+      }
     ],
     "kern": "Met n voorwerpen zijn er 2ⁿ rugzakken. Alle rugzakken proberen duurt bij 60 voorwerpen al tientallen jaren."
   },
@@ -56,10 +96,16 @@
     "slug": "kleuringen-tellen",
     "titel": "Kleuringen tellen",
     "begrippen": [
-      { "term": "Graaf", "uitleg": "Een tekening met knopen (de cirkels) en lijnen ertussen. Een lijn betekent dat twee knopen met elkaar te maken hebben." },
-      { "term": "Kleuring", "uitleg": "Elke knoop krijgt een kleur. Een kleuring is goed als geen twee knopen met een lijn ertussen dezelfde kleur hebben. Deze pagina telt alle kleuringen, ook de slechte." }
+      {
+        "term": "Graaf",
+        "uitleg": "Een tekening met knopen (de cirkels) en lijnen ertussen. Een lijn betekent dat twee knopen met elkaar te maken hebben."
+      },
+      {
+        "term": "Kleuring",
+        "uitleg": "Elke knoop krijgt een kleur. Een kleuring is goed als geen twee knopen met een lijn ertussen dezelfde kleur hebben. Deze pagina telt alle kleuringen, ook de slechte."
+      }
     ],
-    "intro": "In een graaf krijgt elke knoop één van drie kleuren. Hoeveel verschillende kleuringen zijn er dan? In de tabel staat dat aantal bij een aantal knopen, en hoe lang het kost om ze allemaal na te kijken. De computer kijkt een miljard kleuringen per seconde na. Klik op **Volgende** voor een nieuwe rij.",
+    "intro": "Elke knoop krijgt één van drie kleuren. De tabel laat zien hoeveel kleuringen er dan zijn, en hoe lang het duurt om ze allemaal na te kijken bij een miljard per seconde. Klik op **Volgende** voor een nieuwe rij.",
     "stappen": 7,
     "stappenMax": 10,
     "onderschriften": [
@@ -73,13 +119,29 @@
       "40 knopen: ongeveer 12 triljoen kleuringen. Dat kost 386 jaar."
     ],
     "instellingen": {
-      "ns": { "label": "Aantal knopen", "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 10).", "max": 10 }
+      "ns": {
+        "label": "Aantal knopen",
+        "uitleg": "Getallen van klein naar groot, gescheiden door komma's (hoogstens 10).",
+        "max": 10
+      }
     },
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel kleuringen zijn er met 3 knopen en 3 kleuren? Klik daarna.", "antwoord": "27: elke knoop heeft 3 keuzes, dus 3 · 3 · 3." },
-      { "vraag": "Klik door naar 20 knopen. Hoeveel kleuringen zijn dat, en hoe lang duurt alles proberen?", "antwoord": "Ongeveer 3,5 miljard kleuringen: ongeveer 3 seconden. Voor 20 knopen is alles proberen nog te doen." },
-      { "vraag": "Klik door naar 30 en 40 knopen. Wat gebeurt er met de tijd?", "antwoord": "Bij 30 knopen: ruim 200 biljoen kleuringen, ongeveer 2 dagen. Bij 40 knopen: ongeveer 12 triljoen kleuringen en bijna 390 jaar." },
-      { "vraag": "Dit lijkt op het tellen van rugzakken, maar de tabel groeit sneller. Waarom?", "antwoord": "Bij de rugzak heeft elk voorwerp 2 keuzes (erin of eruit). Bij kleuren heeft elke knoop er 3. Het is nog steeds exponentieel, maar met een grotere basis: 3ⁿ in plaats van 2ⁿ." }
+      {
+        "vraag": "Voorspel eerst: hoeveel kleuringen zijn er met 3 knopen en 3 kleuren? Klik daarna.",
+        "antwoord": "27: elke knoop heeft 3 keuzes, dus 3 · 3 · 3."
+      },
+      {
+        "vraag": "Klik door naar 20 knopen. Hoeveel kleuringen zijn dat, en hoe lang duurt alles proberen?",
+        "antwoord": "Ongeveer 3,5 miljard kleuringen: ongeveer 3 seconden. Voor 20 knopen is alles proberen nog te doen."
+      },
+      {
+        "vraag": "Klik door naar 30 en 40 knopen. Wat gebeurt er met de tijd?",
+        "antwoord": "Bij 30 knopen: ruim 200 biljoen kleuringen, ongeveer 2 dagen. Bij 40 knopen: ongeveer 12 triljoen kleuringen, bijna 390 jaar."
+      },
+      {
+        "vraag": "Dit lijkt op het tellen van rugzakken, maar de tabel groeit sneller. Waarom?",
+        "antwoord": "Bij de rugzak heeft elk voorwerp 2 keuzes, bij kleuren heeft elke knoop er 3. Het is nog steeds exponentieel, maar met 3ⁿ in plaats van 2ⁿ."
+      }
     ],
     "kern": "Met n knopen en drie kleuren zijn er 3ⁿ kleuringen. Ook alle kleuringen proberen is onhaalbaar bij een grote graaf."
   },
@@ -89,52 +151,111 @@
     "slug": "een-graaf-kleuren",
     "titel": "Een graaf kleuren",
     "begrippen": [
-      { "term": "Graaf", "uitleg": "Een tekening met knopen (de cirkels) en lijnen ertussen." },
-      { "term": "Botsing", "uitleg": "Een lijn waar de twee knopen dezelfde kleur hebben. Dat mag niet in een goede kleuring." }
+      {
+        "term": "Graaf",
+        "uitleg": "Een tekening met knopen (de cirkels) en lijnen ertussen."
+      },
+      {
+        "term": "Botsing",
+        "uitleg": "Een lijn waar de twee knopen dezelfde kleur hebben. Dat mag niet in een goede kleuring."
+      }
     ],
-    "intro": "Knopen die met een lijn verbonden zijn, mogen niet dezelfde kleur hebben. Lukt het om alle knopen zo te kleuren? Klik op een knoop om hem een kleur te geven (klik nog eens voor de volgende kleur). Een lijn waar twee knopen dezelfde kleur hebben, wordt dik: dat is een botsing. Onder de graaf zie je het aantal botsingen. Je bent klaar als dat 0 is.",
-    "props": { "vrij": true, "toonBotsing": true },
+    "intro": "Knopen met een lijn ertussen mogen niet dezelfde kleur hebben. Klik op een knoop om hem een kleur te geven, en nog eens voor de volgende kleur. Een botsing maakt de lijn dik; je bent klaar als er 0 botsingen zijn.",
+    "props": {
+      "vrij": true,
+      "toonBotsing": true
+    },
     "stappen": 0,
     "instellingen": {
-      "kleuren": { "label": "Aantal kleuren", "uitleg": "Hoeveel kleuren mag je gebruiken?", "opties": [2, 3, 4] }
+      "kleuren": {
+        "label": "Aantal kleuren",
+        "uitleg": "Hoeveel kleuren mag je gebruiken?",
+        "opties": [
+          2,
+          3,
+          4
+        ]
+      }
     },
     "opdrachten": [
-      { "vraag": "Kleur de graaf met drie kleuren zonder botsingen. Lukt het? Begin bij een knoop met veel buren.", "antwoord": "Dat kan: bijvoorbeeld D=1, A=2, B=3, E=2, F=3, G=1, C=1 en H=3. Beginnen bij D (vier buren) helpt, omdat die het meest beperkt." },
-      { "vraag": "Zet het aantal kleuren op 2 en probeer opnieuw. Lukt het?", "antwoord": "Nee. A, B en D zijn alle drie met elkaar verbonden. Dan heeft elke knoop een andere kleur nodig, en met twee kleuren blijft er altijd een botsing." },
-      { "vraag": "Zet het aantal kleuren op 4. Is het nu makkelijker?", "antwoord": "Ja. Met meer kleuren heb je meer ruimte. De vraag is steeds: wat is het minste aantal kleuren dat genoeg is?" }
+      {
+        "vraag": "Kleur de graaf met drie kleuren zonder botsingen. Lukt het? Begin bij een knoop met veel buren.",
+        "antwoord": "Dat kan: bijvoorbeeld D=1, A=2, B=3, E=2, F=3, G=1, C=1 en H=3. Beginnen bij D (vier buren) helpt, omdat die het meest beperkt."
+      },
+      {
+        "vraag": "Zet het aantal kleuren op 2 en probeer opnieuw. Lukt het?",
+        "antwoord": "Nee. A, B en D zijn alle drie met elkaar verbonden. Dan heeft elke knoop een andere kleur nodig, en met twee kleuren blijft er altijd een botsing."
+      },
+      {
+        "vraag": "Zet het aantal kleuren op 4. Is het nu makkelijker?",
+        "antwoord": "Ja. Met meer kleuren heb je meer ruimte. De vraag is steeds: wat is het minste aantal kleuren dat genoeg is?"
+      }
     ],
-    "kern": "Een kleuring is goed als geen enkele lijn twee knopen met dezelfde kleur verbindt. Of drie kleuren genoeg zijn, kun je alleen zeker weten door te proberen of na te denken."
+    "kern": "Een kleuring is goed als geen enkele lijn twee knopen met dezelfde kleur verbindt. Of drie kleuren genoeg zijn, weet je pas zeker als je het geprobeerd of beredeneerd hebt."
   },
   {
     "component": "KleurStappen",
     "slug": "kleuren-knoop-voor-knoop",
     "titel": "Kleuren knoop voor knoop",
     "begrippen": [
-      { "term": "Graaf", "uitleg": "Een tekening met knopen (de cirkels) en lijnen ertussen." },
-      { "term": "Buur", "uitleg": "Een knoop waar een lijn naartoe gaat. Buren mogen niet dezelfde kleur hebben." }
+      {
+        "term": "Graaf",
+        "uitleg": "Een tekening met knopen (de cirkels) en lijnen ertussen."
+      },
+      {
+        "term": "Buur",
+        "uitleg": "Een knoop waar een lijn naartoe gaat. Buren mogen niet dezelfde kleur hebben."
+      }
     ],
-    "intro": "Een graaf is goed gekleurd als twee knopen met een lijn ertussen nooit dezelfde kleur hebben. Hier wordt een graaf in acht stappen gekleurd, met drie kleuren (1, 2 en 3). Bij elke stap staat onder de graaf wat er gebeurt en waarom die kleur past. De knoop met de rand is aan de beurt. Klik op **Volgende**.",
+    "intro": "Een graaf wordt in acht stappen gekleurd met de kleuren 1, 2 en 3. De knoop met de rand is aan de beurt; onder de graaf staat waarom die kleur past. Klik op **Volgende**.",
     "opdrachten": [
-      { "vraag": "Waarom begint de kleuring bij knoop D, en niet bij een knoop met één of twee buren?", "antwoord": "D heeft vier buren (A, B, E en F), dus de meeste beperkingen. Eerst de lastige knopen kleuren is slimmer dan ze voor het laatst bewaren." },
-      { "vraag": "Kijk bij stap 4 en stap 5 (E en F). Waarom heeft elke knoop daar maar één kleur over?", "antwoord": "E ligt naast D (kleur 1) en B (kleur 3), dus alleen 2 is over. F ligt naast D (1) en E (2), dus alleen 3 is over." },
-      { "vraag": "Kijk bij stap 7, knoop C. Waarom mag C hier kiezen, terwijl de knopen ervoor niet konden kiezen?", "antwoord": "C heeft maar één gekleurde buur (A, kleur 2). Kleur 1 en 3 mogen allebei, dus C heeft een vrije keuze." },
-      { "vraag": "Hoeveel botsingen zijn er aan het eind?", "antwoord": "Nul. Elke knoop kreeg een kleur die niemand van zijn buren al had." }
+      {
+        "vraag": "Waarom begint de kleuring bij knoop D, en niet bij een knoop met één of twee buren?",
+        "antwoord": "D heeft vier buren (A, B, E en F), dus de meeste beperkingen. Eerst de lastige knopen kleuren is slimmer dan ze voor het laatst bewaren."
+      },
+      {
+        "vraag": "Kijk bij stap 4 en stap 5 (E en F). Waarom heeft elke knoop daar maar één kleur over?",
+        "antwoord": "E ligt naast D (kleur 1) en B (kleur 3), dus alleen 2 is over. F ligt naast D (1) en E (2), dus alleen 3 is over."
+      },
+      {
+        "vraag": "Kijk bij stap 7, knoop C. Waarom mag C hier kiezen, terwijl de knopen ervoor niet konden kiezen?",
+        "antwoord": "C heeft maar één gekleurde buur (A, kleur 2). Kleur 1 en 3 mogen allebei, dus C heeft een vrije keuze."
+      },
+      {
+        "vraag": "Hoeveel botsingen zijn er aan het eind?",
+        "antwoord": "Nul. Elke knoop kreeg een kleur die niemand van zijn buren al had."
+      }
     ],
-    "kern": "Je kleurt knoop voor knoop en kiest elke keer een kleur die geen buur al heeft. Zo kom je soms zonder te proberen aan een goede kleuring."
+    "kern": "Je kleurt knoop voor knoop en kiest steeds een kleur die nog geen buur heeft. Zo vind je soms zonder te proberen een goede kleuring."
   },
   {
     "component": "RoosterKleuren",
     "slug": "een-rooster-als-kleurprobleem",
     "titel": "Een rooster als kleurprobleem",
     "begrippen": [
-      { "term": "Toetsrooster", "uitleg": "Een plan wanneer elke toets wordt gemaakt. Een leerling kan niet twee toetsen tegelijk maken." },
-      { "term": "Afkortingen", "uitleg": "wi is wiskunde, na natuurkunde, sk scheikunde, ec economie, bi biologie en in informatica." }
+      {
+        "term": "Toetsrooster",
+        "uitleg": "Een plan wanneer elke toets wordt gemaakt. Een leerling kan niet twee toetsen tegelijk maken."
+      },
+      {
+        "term": "Afkortingen",
+        "uitleg": "wi is wiskunde, na natuurkunde, sk scheikunde, ec economie, bi biologie en in informatica."
+      }
     ],
-    "intro": "Zes leerlingen maken elk een paar toetsen. Twee toetsen van dezelfde leerling mogen niet tegelijk. Hoe maak je zo'n rooster met zo weinig mogelijk tijdsloten? In de tabel staat wie welke toetsen maakt. Klik op **Volgende** en je ziet hoe dit een kleurprobleem wordt: toetsen worden knopen, en een tijdslot is een kleur.",
+    "intro": "Zes leerlingen maken elk een paar toetsen, en twee toetsen van dezelfde leerling mogen niet tegelijk. Hoe maak je een rooster met zo weinig mogelijk tijdsloten? Klik op **Volgende** en zie hoe toetsen knopen worden en tijdsloten kleuren.",
     "opdrachten": [
-      { "vraag": "Kijk naar de stap met de lijnen. Waarom is er een lijn tussen wi en na?", "antwoord": "Sam maakt beide toetsen. Die twee mogen niet op hetzelfde moment, dus verbind je ze met een lijn." },
-      { "vraag": "Hoeveel tijdsloten heb je in de laatste stap nodig?", "antwoord": "Drie. Wiskunde en biologie delen kleur 1, natuurkunde en economie kleur 2, scheikunde en informatica kleur 3." },
-      { "vraag": "Waarom kunnen wi, na en sk niet in hetzelfde tijdslot zitten?", "antwoord": "Sam maakt wi, na en sk allemaal. Alle drie hebben onderling een lijn, dus ze hebben alle drie een eigen kleur nodig." }
+      {
+        "vraag": "Kijk naar de stap met de lijnen. Waarom is er een lijn tussen wi en na?",
+        "antwoord": "Sam maakt beide toetsen. Die twee mogen niet op hetzelfde moment, dus verbind je ze met een lijn."
+      },
+      {
+        "vraag": "Hoeveel tijdsloten heb je in de laatste stap nodig?",
+        "antwoord": "Drie. Wiskunde en biologie delen kleur 1, natuurkunde en economie kleur 2, scheikunde en informatica kleur 3."
+      },
+      {
+        "vraag": "Waarom kunnen wi, na en sk niet in hetzelfde tijdslot zitten?",
+        "antwoord": "Sam maakt wi, na en sk allemaal. Alle drie hebben onderling een lijn, dus ze hebben alle drie een eigen kleur nodig."
+      }
     ],
     "kern": "Een rooster maken is een graaf kleuren: toetsen zijn knopen, een gedeelde leerling is een lijn en een tijdslot is een kleur."
   }

@@ -1,18 +1,18 @@
 # Antwoorden G2.2: Een Turingmachine programmeren
 
-Alle uitkomsten en stappenaantallen zijn nagerekend met een simulator in Python (en de machine in opdracht 8 met `turing.py`).
-
-## Opdracht 0
-
-**0a.** (T2) Voorbeeld: "In welke fase ik zat: nog naar rechts lopen, of al aan het optellen." Een goed antwoord noemt de fase, niet de plek. Een plek ("waar ik was") onthoudt de band zelf.
-
-**0b.** (T2) Fase 1: naar rechts lopen tot het einde van het getal (het lege vakje). Fase 2: terug naar links en optellen met overdracht (een 1 wordt 0, een 0 wordt 1).
-
-Ronde 2: 111 wordt 1000. De kop schrijft de laatste 1 in het lege vakje links van het getal: het getal wordt één cijfer langer.
+Alle uitkomsten en aantallen stappen zijn nagerekend met een simulator in Python.
 
 ## Opdracht 1
 
-**1a.** (T1)
+**a.** Bijvoorbeeld: "In welke fase ik zat: nog naar rechts lopen, of al optellen." Een goed antwoord noemt de fase, niet de plek. De plek onthoudt de band zelf.
+
+**b.** Fase 1: naar rechts lopen tot het lege vakje. Fase 2: terug naar links en optellen met overdracht (een 1 wordt 0, een 0 wordt 1).
+
+Ronde 2: 111 wordt 1000. De kop schrijft de laatste 1 in het lege vakje links van het getal: het getal wordt één cijfer langer.
+
+## Opdracht 2
+
+**a.**
 
 | toestand | leest | schrijft | ga | nieuwe toestand |
 | --- | --- | --- | --- | --- |
@@ -23,17 +23,17 @@ Ronde 2: 111 wordt 1000. De kop schrijft de laatste 1 in het lege vakje links va
 | oneven | 1 | 1 | → | even |
 | oneven | _ | N | ← | stop |
 
-De richting bij de laatste twee regels mag ook `→`: de machine stopt toch. Elke toestand heeft drie regels, voor 0, 1 en leeg: de tabel is compleet.
+Bij de laatste twee regels mag de richting ook `→` zijn: de machine stopt toch. Elke toestand heeft nu een regel voor 0, 1 en leeg: de tabel is compleet.
 
-**1b.** (T1) Band 1001: twee enen, dus `E`, achter de rij: 1001E. Vijf stappen (vier cijfers en één stap voor het lege vakje).
+**b.** Twee enen, dus `E`: 1001E, in 5 stappen.
 
-**1c.** (T1) Band 111: drie enen, dus `N`: 111N, in vier stappen.
+**c.** Drie enen, dus `N`: 111N, in 4 stappen.
 
-Veelgemaakte fouten: het laatste cijfer bepaalt het antwoord (1001 eindigt op 1, dus "oneven"); nullen tellen mee.
+Veelgemaakte fouten: alleen naar het laatste cijfer kijken (1001 eindigt op 1, dus "oneven"), of de nullen meetellen.
 
-## Opdracht 2
+## Opdracht 3
 
-**2a.** (T1) Band 1101.
+**a.**
 
 | stap | toestand | de kop leest | schrijft | ga | nieuwe toestand | band daarna |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -45,34 +45,38 @@ Veelgemaakte fouten: het laatste cijfer bepaalt het antwoord (1001 eindigt op 1,
 | 6 | q1 | 1 | 0 | ← | q1 | 1100 |
 | 7 | q1 | 0 | 1 | ← | stop | 1110 |
 
-**2b.** (T1) `1110`. 1101 is dertien, 1110 is veertien. Zeven stappen.
+**b.** 1110, en dat is veertien. Het klopt: dertien plus één.
 
-Veelgemaakte fouten: bij stap 5 de band veranderen (de kop schrijft daar een leeg vakje, dat verandert niets); bij stap 7 de toestand q1 laten staan in plaats van `stop`.
+Veelgemaakte fouten: bij stap 5 de band veranderen, of na stap 7 in q1 blijven in plaats van `stop`.
 
-## Opdracht 3
+## Opdracht 4
 
-**3a.** (T2)
+**a.**
 
-| invoer | gewoon of rand? | na afloop op de band | klopt het? |
+| invoer | gewoon geval of randgeval? | na afloop op de band | klopt het? |
 | --- | --- | --- | --- |
-| 1001 | gewoon geval | 1010 | ja (negen plus één is tien) |
-| 1111 | randgeval (alles enen) | 10000 | ja (vijftien plus één is zestien) |
-| 0 | randgeval (het getal nul) | 1 | ja (nul plus één is één) |
-| (lege band) | randgeval | 1 | de lege band is hier "geen getal"; de machine schrijft 1: dat is een keuze, geen fout, zolang je weet wat je wilt |
+| 1001 | gewoon geval | 1010 | ja: negen plus één is tien |
+| 1111 | randgeval (alleen enen) | 10000 | ja: vijftien plus één is zestien |
+| 0 | randgeval (het getal 0) | 1 | ja: nul plus één is één |
+| (lege band) | randgeval | 1 | een lege band is geen getal; dat de machine 1 schrijft, is een keuze |
 
-Stappen (niet gevraagd): 1001 in 7 stappen, 1111 in 10, 0 in 3, de lege band in 2.
+Niet gevraagd: 1001 kost 7 stappen, 1111 10, 0 3 en de lege band 2.
 
-**3b.** (T2) De laatste regel: `q1 _ 1 ← stop` (q1 leest een leeg vakje: de overdracht loopt het getal uit). Hij wordt bij 1111 gebruikt omdat alle cijfers 1 zijn, en bij de lege band omdat q1 meteen een leeg vakje leest. Bij 1001 stopt de overdracht bij de 0.
+**b.** De laatste regel: `q1 _ 1 ← stop`. Bij 1111 loopt de overdracht het getal uit; bij de lege band leest q1 meteen een leeg vakje. Bij 1001 stopt de overdracht al bij de 0.
 
-**3c.** (I) De machine loopt steeds verder naar rechts. Hij leest een leeg vakje, de derde regel zegt "schrijf leeg, ga naar rechts, blijf in q0", en dat gaat eindeloos door. Hij stopt nooit (hij gaat eeuwig door) en loopt ook niet vast: er is steeds een regel. De fout is de derde regel. Een goede regel: `q0 _ _ → stop` (de richting maakt niet uit).
+**c.** Vier vakjes rechts van het laatste cijfer. Na drie stappen is het getal gelezen; daarna loopt de kop over lege vakjes steeds verder naar rechts.
 
-Opmerking voor de docent: dit is een machine die nooit stopt; G2.3 begint hier.
+**d.** Nee. Bij elk leeg vakje zegt de derde regel: "schrijf leeg, ga naar rechts, blijf in q0". Er is dus steeds een regel, de machine loopt niet vast, maar hij stopt ook nooit.
 
-**3d (huiswerk).** (I) Sam testte alleen gewone gevallen. Niet getest: een randgeval waarin alle cijfers 1 zijn (bijvoorbeeld 111 of 1111, de overdracht loopt het getal uit) en de lege band of het getal nul (bijvoorbeeld 0). Goed is ook: een getal van één cijfer (1 of 0).
+**e.** `q0 _ _ → stop` (de richting maakt niet uit). G2.3 begint bij zo'n machine die nooit stopt.
 
-## Opdracht 4 (havo)
+**f.** Sam testte alleen gewone gevallen. Niet getest: alleen enen (bijvoorbeeld 111, waar de overdracht het getal uitloopt) en het getal 0 of een lege band. Een getal van één cijfer (1 of 0) is ook goed.
 
-**4a.** (T2) (In de les alleen het plan; de tabel mag huiswerk zijn.) Plan: één fase, naar rechts lopen tot het lege vakje en daar een 0 schrijven.
+## Opdracht 5 (havo)
+
+**a.** Eén fase: naar rechts lopen tot het lege vakje en daar een 0 schrijven.
+
+**b.**
 
 | toestand | leest | schrijft | ga | nieuwe toestand |
 | --- | --- | --- | --- | --- |
@@ -80,9 +84,9 @@ Opmerking voor de docent: dit is een machine die nooit stopt; G2.3 begint hier.
 | q0 | 1 | 1 | → | q0 |
 | q0 | _ | 0 | → | stop |
 
-Band 101 wordt 1010 in vier stappen.
+Band 101 wordt 1010 in 4 stappen.
 
-**4b (huiswerk).** (T2) Plan: één fase, elk symbool omkeren en doorlopen tot het lege vakje.
+**c.** Plan: één fase, elk symbool omkeren en doorlopen tot het lege vakje.
 
 | toestand | leest | schrijft | ga | nieuwe toestand |
 | --- | --- | --- | --- | --- |
@@ -90,11 +94,11 @@ Band 101 wordt 1010 in vier stappen.
 | q0 | 1 | 0 | → | q0 |
 | q0 | _ | _ | → | stop |
 
-**4c (huiswerk).** (T2) 1001 wordt 0110 in vijf stappen: een gewoon geval. De lege band is het randgeval: de machine leest meteen een leeg vakje en stopt in één stap; de band blijft leeg. Goed is ook: een getal van één cijfer.
+**d.** 1001 wordt 0110 in 5 stappen: een gewoon geval. Bij de lege band leest de machine meteen een leeg vakje en stopt na 1 stap; de band blijft leeg. Dat is het randgeval.
 
-## Opdracht 5 (vwo)
+## Opdracht 6 (vwo)
 
-**5a.** (T1)
+**a.**
 
 | invoer | n | k | stappen |
 | --- | --- | --- | --- |
@@ -103,47 +107,35 @@ Band 101 wordt 1010 in vier stappen.
 | 1110 | 4 | 0 | 6 |
 | 1111 | 4 | 4 | 10 |
 
-**5b.** (I) 4 + 2 + 2 = 8, 4 + 1 + 2 = 7, 4 + 0 + 2 = 6, 4 + 4 + 2 = 10: het klopt. Het hoogste aantal is bij k = n, dus alleen enen: n + n + 2 = 2n + 2 stappen (bij 1111 is dat 10). De machine loopt eerst n vakjes naar rechts, draait om, en loopt dan hooguit n vakjes terug, plus de stap op het lege vakje.
+**b.** Ja: 4 + 1 + 2 = 7, 4 + 0 + 2 = 6 en 4 + 4 + 2 = 10.
 
-**5c (huiswerk).** (I) 2 · 100 + 2 = 202 stappen. Het aantal stappen is een rechte lijn in n: lineaire groei (G1.1). Python telt `getal + 1` als één opdracht, de machine gebruikt n + k + 2 kleine stappen: op een hoger niveau één stap, op een lager niveau veel stappen. Het is dezelfde uitkomst (zie G2.1, slide met de niveaus).
+**c.** Bij alleen enen, k = n: n + n + 2 = 2n + 2 stappen. De kop loopt n vakjes naar rechts, één stap op het lege vakje, en dan n vakjes terug plus één schrijfstap.
 
-## Opdracht 6 (vwo)
+**d.** 2 · 100 + 2 = 202 stappen. Dat is lineaire groei (G1.1).
 
-**6a.** (I)
+**e.** Op een hoog niveau is plus één één opdracht, op het laagste niveau zijn het n + k + 2 kleine stappen. De uitkomst is hetzelfde.
+
+## Opdracht 7 (vwo)
+
+**a.**
 
 | toestand | leest | schrijft | ga | nieuwe toestand |
 | --- | --- | --- | --- | --- |
 | q1 | 0 | 1 | ← | q1 |
 | q1 | 1 | 0 | ← | stop |
 
-(De regels van q0 zijn die van plus één: doorlopen tot het lege vakje en dan `q0 _ _ ← q1`.)
+**b.**
 
-**6b (huiswerk).** (T2) 1100 wordt 1011 in 8 stappen, eindigend in `stop`. De band 1 wordt 0 in 3 stappen, `stop`. De band 0: de machine loopt vast na 3 stappen. Hij staat dan in q1, de band is `1` (hij had de 0 al in een 1 veranderd) en de kop staat links van het getal op een leeg vakje: er is geen regel voor q1 en een leeg vakje.
+| invoer | stappen | band na afloop | stop of vast? |
+| --- | --- | --- | --- |
+| 1100 | 8 | 1011 | stop |
+| 1 | 3 | 0 | stop |
+| 0 | 3 | 1 | vast: q1 leest het lege vakje links van het getal, en daar is geen regel voor |
 
-**6c (huiswerk).** (I) Er is geen goed antwoord; het gaat om de redenering. Vastlopen is eerlijk: 0 min 1 bestaat bij natuurlijke getallen niet, dus er is geen antwoord. Een regel `q1 _ _ → stop` zou stoppen met een band die 1 laat zien, en dat is fout. Een goede oplossing: vastlopen laten, of een eigen fouttoestand toevoegen. Wie ook merkt dat 1000 het getal 0111 geeft (een voorloopnul), heeft goed nagedacht: de uitkomst is juist, maar de notatie heeft een nul te veel.
-
-## Opdracht 7
-
-(I) Vrij werk. Let op: een plan in fasen, een compleet tabelletje (elke toestand heeft een regel voor elk symbool dat kan voorkomen) en een test met minstens één randgeval.
-
-## Opdracht 8 (huiswerk)
-
-**8a.** (T1) `1100_` na 8 stappen. Het programma zet er een leeg vakje achter, omdat de kop op het lege vakje rechts van het getal komt.
-
-**8b.** (T1) `1110_` na 7 stappen: gelijk aan de spoortabel van opdracht 2.
-
-**8c.** (T2) Het programma print: "De kop is links van de band gelopen: dat kan deze versie niet." Bij 111 moet de kop links van het getal schrijven en de lijst begint bij 0, dus daar is geen vakje. Oplossing: `def draai(regels, band, kop=0):` en de regel `kop = 0` in de functie weghalen (wie `kop` als parameter geeft, gebruikt die). Dan `draai(regels, ["_", "1", "1", "1"], 1)`: de band wordt `1000_` na 8 stappen.
-
-**8d (extra).** (T2) Met `["_"] + list(bin(n)[2:])` en `kop = 1`:
-
-| n | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| stappen | 3 | 4 | 4 | 6 | 5 | 6 | 5 | 8 | 6 | 7 | 6 | 8 | 6 | 7 | 6 | 10 |
-
-Het meeste (10) kost 15, en 7 en 11 kosten er 8: alle getallen met veel enen aan het eind. Dat past bij n + k + 2.
+**c.** Er is geen vast antwoord; het gaat om de redenering. Vastlopen is eerlijk: 0 min 1 bestaat niet bij natuurlijke getallen. Een regel `q1 _ _ → stop` zou stoppen met 1 op de band, en dat is fout. Wie ook ziet dat 1000 de uitkomst 0111 geeft (met een nul vooraan), heeft goed nagedacht.
 
 ## Exit-ticket
 
-1. (T2) Fases: (1) naar rechts lopen tot het lege vakje; (2) een stap terug en de laatste 1 wissen. Regels van fase 1: `q0 1 1 → q0` en `q0 _ _ ← q1`. Fase 2 (niet gevraagd): `q1 1 _ → stop`. Goed is elk plan dat de fases benoemt en een toestand per fase gebruikt. Veelgemaakte antwoorden: een plan zonder fasen ("loop naar rechts en tel op") en regels zonder toestand, of alleen de regel voor 1 (de regel voor het lege vakje vergeten).
-2. (T2) Een invoer met een 0, bijvoorbeeld 101: in q0 leest de machine een 0 en er is geen regel voor. De tabel is niet compleet: er is geen regel voor het symbool 0. Goed is ook: "een symbool waar geen regel voor is". Veelgemaakte antwoorden: 111 (alleen enen en een leeg vakje: daar zijn regels voor) en "de machine stopt" (vastlopen en stoppen verward).
-3. Vrije vraag. Sorteer: wie "waarom een fase een toestand is" of "hoe ik test" schrijft, krijgt dat de volgende les kort opnieuw uitgelegd.
+1. Fase 1: naar rechts lopen tot het lege vakje. Fase 2: een stap terug en de laatste 1 wissen. Regels van fase 1: `q0 1 1 → q0` en `q0 _ _ ← q1` (doel 1). Veelgemaakt: een plan zonder fasen, of alleen de regel voor 1.
+2. Een invoer met een 0, bijvoorbeeld 101: er is geen regel voor het symbool 0, dus de tabel is niet compleet (doel 3). Veelgemaakt: 111 (daar zijn wel regels voor) of "de machine stopt" (stoppen en vastlopen verward).
+3. Eigen antwoord. Gebruik het voor de start van G2.3.

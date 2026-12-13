@@ -2,10 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## De kaarten
-
 Van vier leerlingen is een kaart gemaakt.
 
 | | kaart 1 | kaart 2 | kaart 3 | kaart 4 |
@@ -14,9 +10,9 @@ Van vier leerlingen is een kaart gemaakt.
 | **klas** | 4A | 4B | 4A | 4B |
 | **cijfer** | 6.5 | 8.0 | 5.5 | 7.0 |
 
-## Opdracht Ontdekken (in tweetallen)
+## Opdracht 1: zoeken in de kaarten
 
-Beantwoord a, b en c met de kaarten. Let op hoe je zoekt: wat doe je eerst, wat daarna?
+Gebruik de kaarten hierboven. Let op hoe je zoekt: wat doe je eerst, wat daarna?
 
 **a.** Welk cijfer staat er op de derde kaart?
 
@@ -24,11 +20,9 @@ Beantwoord a, b en c met de kaarten. Let op hoe je zoekt: wat doe je eerst, wat 
 
 **c.** Wat is het gemiddelde cijfer van de vier leerlingen?
 
-**d.** (uitleggen) Je wilt deze kaarten in een Python-programma bewaren. Welke structuur die je kent, past bij één kaart? En welke bij de hele stapel?
+**d.** Je wilt de kaarten in Python bewaren. Welke structuur past bij één kaart? En welke bij de hele stapel?
 
-## Dit heb je nodig
-
-Lees dit pas na de bespreking van de opdracht hierboven.
+> **Zo zet je de kaarten in Python.** De stapel is een lijst, en elke kaart is een dictionary. Je zoekt eerst de kaart en dan de sleutel: `leerlingen[1]` is de hele kaart van Noor, en `leerlingen[1]["cijfer"]` is 8.0.
 
 ```python
 leerlingen = [
@@ -37,30 +31,21 @@ leerlingen = [
     {"naam": "Daan", "klas": "4A", "cijfer": 5.5},
     {"naam": "Yara", "klas": "4B", "cijfer": 7.0}
 ]
-```
 
-- De stapel is een **lijst**. Elke kaart is een **dictionary**. Tussen de kaarten staan komma's.
-- Opzoeken: **eerst de kaart, dan de sleutel**. `leerlingen[1]` is de hele kaart van Noor. `leerlingen[1]["cijfer"]` is 8.0.
-- In een lus is de lusvariabele elke ronde **één hele kaart**:
+for leerling in leerlingen:            # leerling is elke ronde één hele kaart
+    print(leerling["naam"])            # op die kaart zoek je met een sleutel
 
-```python
-for leerling in leerlingen:        # leerling is één kaart
-    print(leerling["naam"])        # op die kaart zoek je met een sleutel
-```
+leerlingen[2]["cijfer"] = 6.0          # iets veranderen op één kaart
 
-- Veranderen doe je op één kaart: `leerlingen[2]["cijfer"] = 6.0`
-- Een kaart toevoegen doe je aan de lijst:
-
-```python
 nieuw = {"naam": "Tess", "klas": "4A", "cijfer": 7.5}
-leerlingen.append(nieuw)
+leerlingen.append(nieuw)               # een kaart toevoegen aan de lijst
 ```
 
-## Opdracht 1: samen lezen, lopen, rekenen
+## Opdracht 2: lezen, lopen en rekenen
 
-Gebruik de lijst `leerlingen` uit "Dit heb je nodig".
+Gebruik de lijst `leerlingen` hierboven, met de vier kaarten van het begin (Daan heeft 5.5).
 
-**a.** (traceren) Wat leveren deze expressies op? De eerste doen we samen.
+**a.** Vul de tabel in.
 
 | expressie | welke kaart? | welke sleutel? | waarde |
 | --- | --- | --- | --- |
@@ -68,7 +53,7 @@ Gebruik de lijst `leerlingen` uit "Dit heb je nodig".
 | `leerlingen[3]["cijfer"]` | | | |
 | `leerlingen[2]` | | geen | |
 
-**b.** (traceren) Wat zet deze lus op het scherm? In tweetallen.
+**b.** Wat zet deze lus op het scherm?
 
 ```python
 for leerling in leerlingen:
@@ -76,7 +61,7 @@ for leerling in leerlingen:
         print(leerling["naam"], leerling["klas"])
 ```
 
-**c.** (traceren) Wat zet dit programma op het scherm? Alleen.
+**c.** Wat zet dit programma op het scherm?
 
 ```python
 totaal = 0
@@ -85,9 +70,9 @@ for leerling in leerlingen:
 print(totaal / len(leerlingen))
 ```
 
-## Opdracht 2: een afspeellijst lezen (havo)
+## Opdracht 3: een afspeellijst lezen (havo)
 
-Op papier.
+Doe dit op papier.
 
 ```python
 nummers = [
@@ -98,19 +83,23 @@ nummers = [
 ]
 ```
 
-**a.** (traceren) Wat leveren deze expressies op?
+**a.** Vul de tabel in.
 
-1. `nummers[1]["titel"]`
-2. `nummers[3]["seconden"]`
-3. `len(nummers)`
-4. `nummers[0]["artiest"]`
+| expressie | waarde |
+| --- | --- |
+| `nummers[1]["titel"]` | |
+| `nummers[3]["seconden"]` | |
+| `len(nummers)` | |
+| `nummers[0]["artiest"]` | |
 
-**b.** (schrijven) Schrijf de expressie op.
+**b.** Schrijf de expressie op.
 
-1. De artiest van het derde nummer.
-2. Het aantal seconden van het eerste nummer.
+| gevraagd | expressie |
+| --- | --- |
+| de artiest van het derde nummer | |
+| het aantal seconden van het eerste nummer | |
 
-**c.** (traceren) Wat zet deze lus op het scherm?
+**c.** Wat zet deze lus op het scherm?
 
 ```python
 for nummer in nummers:
@@ -118,49 +107,47 @@ for nummer in nummers:
         print(nummer["titel"])
 ```
 
-**d.** (uitleggen) Een klasgenoot wil de titel van het eerste nummer printen en schrijft `print(nummers["titel"])`. Python geeft een foutmelding die eindigt met:
+**d.** Een klasgenoot wil de titel van het eerste nummer printen en schrijft `print(nummers["titel"])`. Python geeft deze foutmelding:
 
 ```text
 TypeError: list indices must be integers or slices, not str
 ```
 
-In gewoon Nederlands: tussen de haken van een lijst hoort een heel getal, geen tekst. Leg uit wat de klasgenoot vergeet, en schrijf de regel goed op.
+Dat betekent: tussen de haken van een lijst hoort een heel getal, geen tekst. Schrijf de regel goed op.
 
-## Opdracht 3: de afspeellijst in Python (havo en vwo)
+## Opdracht 4: de afspeellijst in Python
 
-Op de computer. Begin met de lijst `nummers` van opdracht 2. Je docent zegt of je die moet overtypen of kunt openen.
+Doe dit op de computer. Begin met de lijst `nummers` van opdracht 3.
 
-**a.** (schrijven) Schrijf een lus die van elk nummer de titel en de artiest print, bijvoorbeeld `Zomerregen van De Lantaarns`.
+**a.** Schrijf een lus die van elk nummer de titel en de artiest print, bijvoorbeeld `Zomerregen van De Lantaarns`.
 
-**b.** (schrijven) Schrijf een tweede lus die alleen de titels print van de nummers van De Lantaarns.
+**b.** Schrijf een tweede lus die alleen de titels print van de nummers van De Lantaarns.
 
-**c.** (schrijven, havo: huiswerk) Laat de gebruiker een nummer toevoegen. Vraag met `input` om de titel, de artiest en het aantal seconden. Maak er een dictionary van en zet die met `append` in de lijst. Print daarna het aantal nummers en draai je lus van a nog een keer. Let op: het aantal seconden moet een getal zijn, geen tekst.
+**c.** Laat de gebruiker een nummer toevoegen. Vraag met `input` om de titel, de artiest en het aantal seconden, maak er een dictionary van en zet die met `append` in de lijst. Het aantal seconden moet een getal zijn. Print daarna het aantal nummers.
 
-## Opdracht 4: rekenen met de afspeellijst (havo en vwo, huiswerk)
+**d.** Reken met een lus uit hoe lang de hele afspeellijst duurt. Print het in seconden, en ook in minuten en seconden (gebruik `//` en `%`).
 
-Ga verder met het programma van opdracht 3.
+**e.** Print de titel van het langste nummer. Begin met `langste = nummers[0]` en onthoud in `langste` steeds de hele kaart van het langste nummer tot nu toe.
 
-**a.** (schrijven) Reken met een lus uit hoe lang de hele afspeellijst duurt, in seconden. Print daarna ook de minuten en de seconden die overblijven. Geheugensteun uit D1.4: `//` en `%`.
-
-**b.** (schrijven) Print de titel van het langste nummer. Tip: gebruik het recept van D1.14 voor het grootste. Begin met de eerste kaart (`langste = nummers[0]`) en onthoud in `langste` steeds de hele kaart van het langste nummer tot nu toe.
-
-**c.** (schrijven) "Stil water" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Welke uitkomsten van a veranderen daardoor?
+**f.** "Stil water" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Welke uitkomst van d verandert daardoor?
 
 ## Opdracht 5: een lijst in een dictionary (vwo)
 
-Structuren kunnen ook andersom in elkaar zitten: een dictionary waarin een waarde een lijst is.
+Een waarde in een dictionary kan ook een lijst zijn.
 
 ```python
 leerling = {"naam": "Sam", "cijfers": [6.5, 7.0, 7.5]}
 ```
 
-**a.** (traceren) Op papier. Lees weer van links naar rechts. Wat leveren deze expressies op?
+**a.** Vul de tabel in. Lees van links naar rechts.
 
-1. `leerling["cijfers"]`
-2. `leerling["cijfers"][0]`
-3. `len(leerling["cijfers"])`
+| expressie | waarde |
+| --- | --- |
+| `leerling["cijfers"]` | |
+| `leerling["cijfers"][0]` | |
+| `len(leerling["cijfers"])` | |
 
-**b.** (schrijven) Op de computer. Schrijf een functie `gemiddelde(cijfers)` die een lijst met cijfers krijgt en het gemiddelde teruggeeft met `return`. Gebruik de functie om van elke leerling de naam en het gemiddelde te printen:
+**b.** Schrijf op de computer een functie `gemiddelde(cijfers)` die het gemiddelde van een lijst cijfers teruggeeft. Print daarmee van elke leerling de naam en het gemiddelde:
 
 ```python
 klas = [
@@ -170,17 +157,17 @@ klas = [
 ]
 ```
 
-**c.** (schrijven, huiswerk)
+**c.** Print de naam van de leerling met het hoogste gemiddelde.
 
-1. Print de naam van de leerling met het hoogste gemiddelde.
-2. Daan haalt een 8.0. Schrijf één regel die dat cijfer aan zijn lijst toevoegt. Lees je regel van links naar rechts: wat is elk stuk?
-3. Wat is zijn nieuwe gemiddelde?
+**d.** Daan haalt een 8.0. Schrijf één regel die dat cijfer aan zijn lijst toevoegt.
 
-## Opdracht 6: is de lusvariabele een kopie? (vwo, huiswerk)
+**e.** Wat is het nieuwe gemiddelde van Daan?
 
-Gebruik de lijst `leerlingen` uit "Dit heb je nodig".
+## Opdracht 6: is de lusvariabele een kopie? (vwo)
 
-**a.** (traceren) Iedereen krijgt een half punt erbij. Voorspel eerst wat dit programma print. Voer het daarna uit.
+Gebruik de lijst `leerlingen` met de vier kaarten van het begin.
+
+**a.** Iedereen krijgt een half punt erbij. Wat print dit programma? Schrijf eerst je voorspelling op en voer het daarna uit.
 
 ```python
 for leerling in leerlingen:
@@ -188,7 +175,7 @@ for leerling in leerlingen:
 print(leerlingen[0]["cijfer"])
 ```
 
-**b.** (traceren) Dit programma ken je in een andere vorm uit D1.14. Voorspel ook hier eerst. Voer het daarna uit.
+**b.** Wat print dit programma? Schrijf eerst je voorspelling op en voer het daarna uit.
 
 ```python
 getallen = [1, 2, 3]
@@ -197,14 +184,14 @@ for getal in getallen:
 print(getallen)
 ```
 
-**c.** (uitleggen) Bij a verandert de lijst, bij b niet. Leg het verschil uit. Kijk goed wat er links van de `=` staat: bij a staat daar een sleutel op een kaart, bij b de lusvariabele zelf. Gebruik het woord naamkaartje uit opdracht 5 van D1.13.
+**c.** Bij a verandert de lijst, bij b niet. Leg uit waarom. Kijk naar wat er links van de `=` staat.
 
-**d.** (uitleggen) Maak de zin af: "De lusvariabele `leerling` is geen kopie van de kaart, maar ..."
+**d.** Maak de zin af: "De lusvariabele `leerling` is geen kopie van de kaart, maar …"
 
-## Opdracht 7: extra
+## Opdracht 7: een leerling zoeken (extra)
 
-(schrijven) Schrijf een functie `zoek(leerlingen, naam)` die door de lijst loopt en de kaart teruggeeft van de leerling met die naam. Staat de naam er niet in, dan geeft de functie `None` terug.
+Schrijf een functie `zoek(leerlingen, naam)` die de kaart teruggeeft van de leerling met die naam. Staat de naam er niet in, dan geeft de functie `None` terug.
 
 Gebruik de functie in een programma dat om een naam vraagt en het cijfer van die leerling print, of `Die leerling ken ik niet`.
 
-Denkvraag: in D1.16 vond je een cijfer in één stap met `cijfers["Daan"]`. Hier heb je een lus nodig. Wat is het voordeel van de lijst van dictionaries, en wat is het nadeel?
+In D1.16 vond je een cijfer in één stap met `cijfers["Daan"]`. Hier heb je een lus nodig. Wat is het voordeel van een lijst van dictionaries, en wat het nadeel?

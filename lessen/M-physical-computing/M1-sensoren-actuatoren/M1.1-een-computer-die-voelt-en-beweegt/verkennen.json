@@ -4,7 +4,7 @@
     "dia": 8,
     "slug": "sensor-microcontroller-actuator",
     "titel": "Sensor, microcontroller, actuator",
-    "intro": "Een apparaat dat voelt en beweegt, werkt in een kring: iets merkt de wereld op, een kleine computer beslist, en iets anders doet iets in de wereld. Hier zie je dat bij een thermostaat, als een rij van vier blokken. Klik op **Volgende** en kijk welk blok erbij komt. Voorspel eerst wat er in het volgende blok komt te staan. Aan het eind staan de namen van de delen onder de blokken.",
+    "intro": "Een thermostaat in vier blokken: de wereld, wat hij merkt, wat hij beslist en wat hij doet. Klik op **Volgende** en voorspel eerst wat er in het volgende blok komt. Aan het eind staan de namen onder de blokken.",
     "begrippen": [
       {
         "term": "Sensor en actuator",
@@ -16,38 +16,38 @@
       }
     ],
     "onderschriften": [
-      "Het eerste blok is de wereld: de kamer wordt kouder. Een thermostaat moet dat merken en iets doen.",
-      "De thermostaat merkt de kou op en maakt er een getal van: de temperatuur is 17 graden.",
-      "Een kleine computer beslist: is het onder 19 graden, dan gaat de verwarming aan. Het besluit valt tussen merken en doen in.",
-      "De verwarming gaat aan. De thermostaat heeft iets in de wereld veranderd.",
-      "De pijl terug: daarna meet de thermostaat weer opnieuw. Hij kijkt niet één keer, maar blijft kijken. Dat is dezelfde lus als `while True` in een programma.",
-      "Nu staan de namen er. De temperatuurmeting is de sensor, de kleine computer is de microcontroller en de verwarming is de actuator."
+      "De wereld: de kamer wordt kouder. Een thermostaat moet dat merken en iets doen.",
+      "De thermostaat merkt de kou en maakt er een getal van: 17 graden.",
+      "Een kleine computer beslist: onder 19 graden gaat de verwarming aan.",
+      "De verwarming gaat aan. De thermostaat verandert iets in de wereld.",
+      "De pijl terug: daarna meet de thermostaat opnieuw. Hij blijft kijken, net als `while True` in een programma.",
+      "De namen: de temperatuurmeting is de sensor, de kleine computer is de microcontroller en de verwarming is de actuator."
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst wat in het tweede blok komt te staan. Klik daarna op **Volgende** tot het blok er staat.",
+        "vraag": "Wat komt er in het tweede blok te staan? Voorspel het en klik dan op **Volgende**.",
         "antwoord": "\"Temperatuur is 17 graden\". De thermostaat merkt de wereld op en maakt er een getal van."
       },
       {
-        "vraag": "Wat gebeurt er in het derde blok? Waarom staat daar een vraag met \"Dan\"?",
+        "vraag": "Waarom staat er in het derde blok een vraag met \"Dan\"?",
         "antwoord": "Daar valt het besluit: onder 19 graden gaat de verwarming aan. Het besluit zit in de computer, tussen merken en doen in."
       },
       {
-        "vraag": "Ga door tot de laatste stap. Waar wijst de pijl onderaan naartoe, en waarom?",
+        "vraag": "Ga door tot de laatste stap. Waar wijst de pijl onderaan naartoe?",
         "antwoord": "Terug naar het begin: \"en meten we weer opnieuw\". Een thermostaat kijkt niet één keer maar blijft kijken. Dat is dezelfde lus als `while True` in een programma."
       },
       {
-        "vraag": "Kijk bij de laatste stap naar de namen onder de blokken. Welk blok is de sensor, en welk de actuator?",
+        "vraag": "Welk blok is bij de laatste stap de sensor, en welk de actuator?",
         "antwoord": "De temperatuurmeting is de sensor (die merkt iets). De verwarming is de actuator (die doet iets). De microcontroller beslist ertussenin."
       }
     ],
-    "kern": "Een apparaat dat voelt en beweegt werkt in een kring: een sensor merkt, de microcontroller beslist, een actuator doet, en dan begint het opnieuw."
+    "kern": "Een sensor merkt, de microcontroller beslist en een actuator doet iets. Daarna begint het opnieuw."
   },
   {
     "component": "Microbit3D",
     "slug": "de-microbit",
     "titel": "De microbit",
-    "intro": "Een micro:bit is een heel klein computertje met sensoren en actuatoren aan boord, op twee kanten van het bordje. Ga met **Volgende** langs de **sensoren**, de **actuatoren** en de **pinnen**: het bordje draait zelf om als iets aan de achterkant zit. Klik daarna op **Kantel zelf** en sleep om de micro:bit te kantelen. Rechtsboven zie je wat de bewegingssensor meet, net als `accelerometer.get_x()`, `get_y()` en `get_z()` in Python.",
+    "intro": "De micro:bit is een kleine computer met sensoren en actuatoren aan twee kanten. Ga met **Volgende** langs de sensoren, de actuatoren en de pinnen. Klik daarna op **Kantel zelf** en sleep om het bordje te kantelen.",
     "begrippen": [
       {
         "term": "Sensor en actuator",
@@ -77,21 +77,21 @@
         "antwoord": "Ongeveer −1024: de zwaartekracht trekt de hele 1 g langs de z-as. `get_x()` en `get_y()` zijn dan ongeveer 0."
       },
       {
-        "vraag": "Kantel de micro:bit tot hij rechtop staat. Wat gebeurt er met z, en welke waarde neemt het over?",
-        "antwoord": "z gaat naar 0 en y wordt ongeveer 1024 (positief of negatief, afhankelijk van welke kant boven is). De zwaartekracht verdeelt zich altijd over x, y en z."
+        "vraag": "Kantel de micro:bit tot hij rechtop staat. Wat gebeurt er met z, en met y?",
+        "antwoord": "z gaat naar 0 en y wordt ongeveer 1024 (plus of min, afhankelijk van welke kant boven is). De zwaartekracht verdeelt zich altijd over x, y en z."
       },
       {
         "vraag": "Je wilt een lamp aansluiten op de micro:bit. Welke pinnen gebruik je?",
         "antwoord": "Een van de pinnen 0, 1 of 2 voor het signaal, en GND om de stroomkring te sluiten. 3V geeft een vaste spanning."
       }
     ],
-    "kern": "Een computer voelt met sensoren en doet iets met actuatoren. Op de micro:bit zitten ze aan beide kanten, en via de pinnen sluit je er meer op aan. De bewegingssensor meet de zwaartekracht in drie richtingen."
+    "kern": "Op de micro:bit zitten sensoren en actuatoren aan twee kanten, en via de pinnen sluit je er meer op aan. De bewegingssensor meet de zwaartekracht in drie richtingen."
   },
   {
     "component": "MicrobitSim",
     "slug": "een-knop-en-een-display",
     "titel": "Een knop en een display",
-    "intro": "Een programma leest een invoer, beslist met een `if` en zet de uitvoer. Hier is dat een nagebootste micro:bit met het volgende programma: is knop A ingedrukt, toon dan een blij gezicht op de 25 lampjes, anders maak je het display leeg. Links zet je de invoer: de knop **A**. In het midden zie je het display, rechts wat het programma doet. Klik op **A** en kijk wat er met de lampjes gebeurt.",
+    "intro": "Een micro:bit met dit programma: is knop A ingedrukt, dan een blij gezicht, anders een leeg display. Links staat knop **A**, in het midden het display, rechts wat het programma doet. Klik op **A** en kijk naar de lampjes.",
     "begrippen": [
       {
         "term": "Invoer en uitvoer",
@@ -108,14 +108,14 @@
         "antwoord": "Een blij gezicht met lampjes. Het programma ziet dat A is ingedrukt en toont het gezicht."
       },
       {
-        "vraag": "Klik nog een keer op **A** zodat de knop weer uit staat. Wat doet het display, en welk deel van het programma is daarvoor verantwoordelijk?",
-        "antwoord": "Het display wordt leeg. Dat komt door het `else`-deel: als A niet is ingedrukt, wordt het display leeggemaakt."
+        "vraag": "Klik nog een keer op **A**, zodat de knop weer los is. Welk deel van het programma maakt het display leeg?",
+        "antwoord": "Het `else`-deel: als A niet is ingedrukt, maakt het programma het display leeg."
       },
       {
         "vraag": "Welk onderdeel is hier de sensor, welk het besluit en welk de actuator?",
         "antwoord": "Sensor: knop A. Besluit: is A ingedrukt? Actuator: de lampjes. Het programma beslist steeds opnieuw, dus het display volgt de knop."
       }
     ],
-    "kern": "Een programma leest de invoer (de knop), beslist met `if` en zet de uitvoer (de lampjes). Zodra de invoer verandert, volgt de uitvoer."
+    "kern": "Een programma leest de invoer (de knop), beslist met `if` en zet de uitvoer (de lampjes). Verandert de invoer, dan volgt de uitvoer."
   }
 ]

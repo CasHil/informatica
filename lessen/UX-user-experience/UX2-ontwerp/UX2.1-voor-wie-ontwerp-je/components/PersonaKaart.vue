@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De persona en het scenario van de verzonnen sport-app Zaalklaar (persona Lars).
+ * De persona en het scenario van de sport-app Zaalklaar (persona Lars).
  * deel="persona": klik 1 tot en met 3 vult naam, doel en frustratie.
  * deel="scenario": de persona staat er klein boven, klik 1 tot en met 5 laat een zin
  * van het scenario verschijnen met wat die zin doet.

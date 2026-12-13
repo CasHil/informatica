@@ -3,15 +3,15 @@
     "component": "BackupRamp",
     "slug": "back-up-tegen-rampen",
     "titel": "Back-ups en rampen",
-    "intro": "Een goede back-up staat op een andere plek en kan niet door dezelfde ramp worden geraakt. Hier zie je vier opzetten (manieren) waarop een verzonnen fotostudio de foto's bewaart. Rechts komen vijf rampen. Met elke klik op **Volgende** komt er een ramp bij, en per opzet zie je of de foto's blijven of weg zijn. Onderaan staat het totaal. Voorspel eerst, klik dan.",
+    "intro": "Hier zie je vier opzetten (manieren) waarop een fotostudio de foto's bewaart. Met elke klik op **Volgende** komt er een ramp bij, en per opzet zie je of de foto's blijven of weg zijn. Voorspel eerst, klik dan.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: overleeft opzet 3 (een cloudmap die alles automatisch bijwerkt) alle rampen? Klik door tot het einde.",
         "antwoord": "Nee, 3 van de 5. Als een map gewist wordt of ransomware alles versleutelt, werkt de cloud dat netjes bij: de foto's zijn ook daar weg of versleuteld."
       },
       {
-        "vraag": "Opzet 2 heeft elke vrijdag een kopie erbij op een schijf in de laptoptas. Welke rampen overleeft die, en welke niet?",
-        "antwoord": "Hij overleeft het uitvallen van de opslag en een map die je pas na een week mist (er staat nog een oudere kopie). Maar de tas met laptop wordt samen met de schijf gestolen, ransomware raakt de aangesloten schijf en bij brand is alles weg. Totaal 2 van de 5."
+        "vraag": "Opzet 2 heeft elke vrijdag een kopie erbij op een schijf in de laptoptas. Hoeveel rampen overleeft die?",
+        "antwoord": "2 van de 5: het uitvallen van de opslag en een map die je pas na een week mist. Diefstal van de tas, ransomware op de aangesloten schijf en brand raken de laptop en de schijf allebei."
       },
       {
         "vraag": "Opzet 4 overleeft alles. Wat is er anders dan bij opzet 2?",
@@ -50,10 +50,10 @@
     "component": "Tijdlijn",
     "slug": "dataverlies-en-hersteltijd",
     "titel": "Dataverlies en hersteltijd",
-    "intro": "Als er iets mis gaat, verlies je alles sinds de laatste back-up en daarna ligt alles stil tot het hersteld is. Hier zie je een dag van 00:00 tot 24:00. Elke nacht om 02:00 wordt er een back-up gemaakt. Om 16:00 valt het systeem uit. Klik op **Volgende** en kijk hoeveel werk je kwijt bent en hoe lang alles stilligt.",
+    "intro": "Hier zie je een dag van 00:00 tot 24:00. Elke nacht om 02:00 wordt er een back-up gemaakt en om 16:00 valt het systeem uit. Klik op **Volgende** en kijk hoeveel werk je kwijt bent en hoe lang alles stilligt.",
     "opdrachten": [
       {
-        "vraag": "Stap 2: hoeveel werk ben je kwijt, en hoe kom je aan dat getal?",
+        "vraag": "Stap 2: hoeveel werk ben je kwijt?",
         "antwoord": "14 uur werk. De laatste back-up was om 02:00, de storing is om 16:00, en alles daartussen is weg."
       },
       {
@@ -61,8 +61,8 @@
         "antwoord": "4 uur: van 16:00 tot 20:00. Dat is de hersteltijd, de tijd tot alles weer werkt."
       },
       {
-        "vraag": "Stap 4: wat verandert er als je elk uur een back-up maakt, en wat kost dat?",
-        "antwoord": "Je verliest hoogstens 1 uur werk. Maar het kost meer opslag en rekentijd. Je kiest zelf hoeveel verlies je kunt hebben."
+        "vraag": "Stap 4: wat verandert er als je elk uur een back-up maakt?",
+        "antwoord": "Je verliest hoogstens 1 uur werk. Dat kost wel meer opslag en rekentijd, dus je kiest zelf hoeveel verlies je kunt hebben."
       },
       {
         "vraag": "Wat zijn de twee getallen waar je over kunt praten bij een back-up?",
@@ -96,7 +96,7 @@
     "component": "Rechten",
     "slug": "minste-rechten",
     "titel": "Minste rechten",
-    "intro": "Als iemand je account hackt, kan de aanvaller alles wat jij mag. Daarom geef je iedereen alleen de rechten die nodig zijn voor het werk: de minste rechten. Hier zie je een studio met drie accounts en zes mappen. Een 'ja' betekent dat die persoon bij die map mag. Klik op **Volgende**: eerst mag iedereen alles, dan wordt het account van de stagiair gehackt. Daarna worden de rechten aangepast en volgt er een beleid.",
+    "intro": "Een studio heeft drie accounts en zes mappen; een 'ja' betekent dat die persoon bij die map mag. Klik op **Volgende**: eerst mag iedereen alles en wordt het account van de stagiair gehackt. Daarna worden de rechten aangepast en volgt er een beleid.",
     "opdrachten": [
       {
         "vraag": "Stap 1: het account van de stagiair wordt gehackt. Hoeveel mappen ziet de aanvaller?",

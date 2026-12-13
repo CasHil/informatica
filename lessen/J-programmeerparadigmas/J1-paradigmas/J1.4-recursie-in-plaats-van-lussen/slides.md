@@ -368,7 +368,7 @@ Heeft minder dan 80% het goed, maak dan de tabel van opdracht 1c samen af op het
 - Basisroute: opdracht 2a, 3a, 3b
 - Verdiepingsroute: opdracht 2b, 3c, 3d
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -380,7 +380,7 @@ Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 en verder is huiswerk) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 4 en verder is huiswerk) en klaar (opdracht 7).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: 2a (3 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 2b (3 minuten), 3c en 3d (4 minuten). Wat niet af is, wordt huiswerk.
 Vaste vraag aan wie vastloopt: "Teken de kaders. Welk kader is als eerste klaar?" Vraag over de aanpak: "Hoe controleer je dat je tabel klopt?"

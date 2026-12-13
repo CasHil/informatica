@@ -312,7 +312,7 @@ CONTROLE 5 (einde): "Laat je buur zien dat A een blij gezicht geeft." Ik loop la
 - Iedereen: opdracht 2 en 3
 - Havo: opdracht 4. Vwo: opdracht 5
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -325,7 +325,7 @@ Klaar? Maak opdracht 3b. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
 Tijdsindeling: opdracht 2 (voorspellen, op papier) 3 minuten; opdracht 3 (eigen programma, hardware of simulatie) 5 minuten; opdracht 4 (havo, keten tekenen) 3 minuten of opdracht 5 (vwo) 3 minuten. Opdracht 6 is huiswerk.
-Ik zeg de zes punten: wat (opdracht 2 en 3, daarna havo 4 of vwo 5), hoe (opdracht 2 alleen op papier, opdracht 3 in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 en wat niet af is doe je thuis) en klaar (opdracht 3b, een eigen gezicht).
+Ik zeg de zes punten: wat (opdracht 2 en 3, daarna havo 4 of vwo 5), hoe (opdracht 2 alleen op papier, opdracht 3 in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 6 en wat niet af is doe je thuis) en klaar (opdracht 3b, een eigen gezicht).
 Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de tweetallen die bij controle 5 aarzelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->

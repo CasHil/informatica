@@ -5,9 +5,12 @@
     "slug": "rondreizen-tellen",
     "titel": "Rondreizen tellen",
     "begrippen": [
-      { "term": "Rondreis", "uitleg": "Een route die in één stad begint, langs alle andere steden gaat (elke stad één keer) en weer terugkomt bij het begin." }
+      {
+        "term": "Rondreis",
+        "uitleg": "Een route die in één stad begint, langs alle andere steden gaat (elke stad één keer) en weer terugkomt bij het begin."
+      }
     ],
-    "intro": "Een handelsreiziger wil langs een aantal steden en weer terug naar huis. Hoeveel verschillende rondreizen zijn er? Je telt ze met keuzes: je begint in stad A, en bij elke volgende plek kies je een stad die je nog niet had. Elk vakje is zo'n plek, en het getal is het aantal keuzes dat je daar hebt. Klik op **Volgende** om de vakjes één voor één te vullen.",
+    "intro": "Hoeveel rondreizen zijn er langs een aantal steden? Je begint in stad A, en elk vakje is een volgende plek in de rondreis; het getal is het aantal steden dat je daar nog kunt kiezen. Klik op **Volgende** om de vakjes één voor één te vullen.",
     "stappen": 5,
     "stappenMax": 7,
     "onderschriften": [
@@ -19,25 +22,49 @@
       "Een rondreis en dezelfde rondreis achterstevoren zijn dezelfde ronde. Je hebt elke ronde dus twee keer geteld. 24 gedeeld door 2 geeft 12 rondreizen."
     ],
     "instellingen": {
-      "n": { "label": "Aantal steden", "uitleg": "Kies tussen 3 en 7 steden.", "min": 3, "max": 7, "stap": 1 }
+      "n": {
+        "label": "Aantal steden",
+        "uitleg": "Kies tussen 3 en 7 steden.",
+        "min": 3,
+        "max": 7,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Voorspel eerst voor 5 steden: hoeveel keuzes heb je voor de eerste stad na A? En voor de tweede? Klik daarna.", "antwoord": "Eerst 4 keuzes (B, C, D of E), dan 3, dan 2, dan 1. Elke stad die je al had, kan niet meer." },
-      { "vraag": "Klik tot het eind. Waarom deel je aan het eind door 2?", "antwoord": "Een rondreis en dezelfde rondreis achterstevoren zijn dezelfde ronde. Je hebt elke ronde dus twee keer geteld: 4 · 3 · 2 · 1 = 24, gedeeld door 2 is 12 rondreizen." },
-      { "vraag": "Zet het aantal steden op 7. Voorspel hoeveel rondreizen het zijn en klik door.", "antwoord": "6 · 5 · 4 · 3 · 2 · 1 = 720, gedeeld door 2 is 360 rondreizen. Van 5 naar 7 steden is het aantal rondreizen dus 30 keer zo groot." },
-      { "vraag": "Zet het aantal steden op 3. Hoeveel rondreizen zijn er? Klopt dat met wat je zelf kunt bedenken?", "antwoord": "2 · 1 = 2, gedeeld door 2 is 1 rondreis. Met drie steden is er ook maar één ronde: A, B, C en terug, en achterstevoren is dezelfde." }
+      {
+        "vraag": "Voorspel eerst voor 5 steden: hoeveel keuzes heb je voor de eerste stad na A? En voor de tweede? Klik daarna.",
+        "antwoord": "Eerst 4 keuzes (B, C, D of E), dan 3, dan 2, dan 1. Elke stad die je al had, kan niet meer."
+      },
+      {
+        "vraag": "Klik tot het eind. Waarom deel je aan het eind door 2?",
+        "antwoord": "Een rondreis en dezelfde rondreis achterstevoren zijn dezelfde ronde. Je hebt elke ronde dus twee keer geteld: 4 · 3 · 2 · 1 = 24, gedeeld door 2 is 12 rondreizen."
+      },
+      {
+        "vraag": "Zet het aantal steden op 7. Voorspel hoeveel rondreizen het zijn en klik door.",
+        "antwoord": "6 · 5 · 4 · 3 · 2 · 1 = 720, gedeeld door 2 is 360 rondreizen. Van 5 naar 7 steden is het aantal rondreizen dus 30 keer zo groot."
+      },
+      {
+        "vraag": "Zet het aantal steden op 3. Hoeveel rondreizen zijn er? Klopt dat met wat je zelf kunt bedenken?",
+        "antwoord": "2 · 1 = 2, gedeeld door 2 is 1 rondreis. Met drie steden is er ook maar één ronde: A, B, C en terug, en achterstevoren is dezelfde."
+      }
     ],
-    "kern": "Elke stad die je kiest, laat één keuze minder over. Het aantal rondreizen is daarom (n − 1)! gedeeld door 2, en dat groeit nog veel harder dan 2ⁿ."
+    "kern": "Elke stad die je kiest, laat één keuze minder over. Daarom zijn er (n − 1)! / 2 rondreizen, en dat groeit nog harder dan 2ⁿ."
   },
   {
     "component": "RondreisTijd",
     "slug": "alle-rondreizen-proberen",
     "titel": "Alle rondreizen proberen",
     "begrippen": [
-      { "term": "Alles proberen", "uitleg": "Een manier om de beste oplossing te vinden: alle mogelijkheden één voor één bekijken en de beste bewaren." },
-      { "term": "Haalbaar", "uitleg": "Een berekening is haalbaar als de computer er binnen een dag mee klaar is." }
+      {
+        "term": "Alles proberen",
+        "uitleg": "Een manier om de beste oplossing te vinden: alle mogelijkheden één voor één bekijken en de beste bewaren."
+      },
+      {
+        "term": "Haalbaar",
+        "uitleg": "Een berekening is haalbaar als de computer er binnen een dag mee klaar is."
+      }
     ],
-    "intro": "Een handelsreiziger zoekt de kortste rondreis langs een aantal steden. Een manier om hem te vinden is alle rondreizen te proberen. Een computer bekijkt een miljard rondreizen per seconde. In de tabel staat per aantal steden hoeveel rondreizen er zijn en hoe lang het proberen kost. Rijen die langer duren dan een dag zijn donker. Klik op **Volgende** voor meer steden.",
+    "intro": "Een computer probeert alle rondreizen, een miljard per seconde. De tabel laat per aantal steden zien hoeveel rondreizen er zijn en hoe lang dat duurt; rijen die langer dan een dag duren, zijn donker. Klik op **Volgende** voor meer steden.",
     "stappen": 6,
     "onderschriften": [
       "Een lege tabel. Per aantal steden komt er een rij met het aantal rondreizen en de tijd om ze allemaal te proberen.",
@@ -49,10 +76,22 @@
       "30 steden: ongeveer 4,4 · 10³⁰ rondreizen. Dat kost ongeveer 10 200 keer de leeftijd van het heelal."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoe lang duurt het bij 15 steden? Seconden, uren of jaren? Klik daarna.", "antwoord": "Ongeveer 44 seconden: 43 589 145 600 rondreizen. Dat is nog niets." },
-      { "vraag": "Bij 20 steden zijn het 5 steden meer. Hoe lang duurt het nu?", "antwoord": "Ongeveer 704 dagen, bijna twee jaar. De rij is donker: dit is langer dan een dag, dus niet haalbaar." },
-      { "vraag": "Klik door naar 25 en 30 steden. Welke eenheid van de tijd verandert steeds?", "antwoord": "Van seconden naar dagen naar miljoenen jaren, en bij 30 steden ruim 10 000 keer de leeftijd van het heelal. Bij elke vijf steden erbij wordt de tijd een gigantische factor groter." },
-      { "vraag": "Je koopt een computer die 1000 keer zo snel is. Kun je dan veel meer steden aan in een dag? Redeneer met de tabel.", "antwoord": "Bijna niet. Tussen 15 steden (44 seconden) en 20 steden (704 dagen) zit al een factor van meer dan een miljoen. Een factor 1000 haalt maar een paar steden binnen." }
+      {
+        "vraag": "Voorspel eerst: hoe lang duurt het bij 15 steden? Seconden, uren of jaren? Klik daarna.",
+        "antwoord": "Ongeveer 44 seconden: 43 589 145 600 rondreizen. Dat is nog niets."
+      },
+      {
+        "vraag": "Bij 20 steden zijn het 5 steden meer. Hoe lang duurt het nu?",
+        "antwoord": "Ongeveer 704 dagen, bijna twee jaar. De rij is donker: dit is langer dan een dag, dus niet haalbaar."
+      },
+      {
+        "vraag": "Klik door naar 25 en 30 steden. Welke eenheid van de tijd verandert steeds?",
+        "antwoord": "Van seconden naar dagen naar miljoenen jaren, en bij 30 steden ruim 10 000 keer de leeftijd van het heelal. Bij elke vijf steden erbij wordt de tijd enorm veel groter."
+      },
+      {
+        "vraag": "Je koopt een computer die 1000 keer zo snel is. Kun je dan veel meer steden aan in een dag? Redeneer met de tabel.",
+        "antwoord": "Bijna niet. Tussen 15 steden (44 seconden) en 20 steden (704 dagen) zit al een factor van meer dan een miljoen. Een factor 1000 haalt maar een paar steden binnen."
+      }
     ],
     "kern": "Alle rondreizen proberen groeit nog harder dan 2ⁿ. Al bij 20 steden duurt het jaren, ook op een snelle computer."
   },
@@ -61,9 +100,12 @@
     "slug": "een-rondreis-nakijken",
     "titel": "Een rondreis nakijken",
     "begrippen": [
-      { "term": "Lengte van een rondreis", "uitleg": "De afstanden van alle stukken tussen twee steden bij elkaar opgeteld, inclusief het stuk terug naar het begin." }
+      {
+        "term": "Lengte van een rondreis",
+        "uitleg": "De afstanden van alle stukken tussen twee steden bij elkaar opgeteld, inclusief het stuk terug naar het begin."
+      }
     ],
-    "intro": "Iemand stelt een rondreis langs vijf steden voor, A tot en met E. Is die rondreis kort genoeg? Dat kijk je na door de afstanden bij elkaar op te tellen. Elke lijn is een weg, het getal erbij is de afstand. Klik op **Volgende** en je telt de rondreis kant voor kant op. Aan het eind zie je wat nakijken en alles proberen kosten bij 20 steden.",
+    "intro": "Iemand stelt een rondreis voor langs vijf steden, A tot en met E. Je kijkt hem na door de afstanden op te tellen; het getal bij een lijn is de afstand. Klik op **Volgende** om de rondreis stuk voor stuk op te tellen.",
     "stappen": 6,
     "onderschriften": [
       "Vijf steden met alle wegen ertussen. De voorgestelde rondreis is A, B, C, D, E en weer terug naar A. Je gaat de lengte uitrekenen.",
@@ -75,9 +117,18 @@
       "Bij 20 steden kost nakijken van één rondreis 20 optellingen. Maar er zijn 60 822 550 204 416 000 rondreizen. Eén voorstel nakijken is snel, de beste vinden is heel veel nakijken."
     ],
     "opdrachten": [
-      { "vraag": "Klik tot en met stap 5. Hoeveel optellingen kostte het om de lengte van deze rondreis te bepalen, en wat is de lengte?", "antwoord": "5 optellingen, voor 5 kanten: 11 + 4 + 13 + 3 + 12 = 43." },
-      { "vraag": "Hoeveel optellingen kost het nakijken van één rondreis door 20 steden? Klik naar de laatste stap om te checken.", "antwoord": "20 optellingen: bij elke stad één. Dat doe je met een rekenmachine in een minuut." },
-      { "vraag": "Hoeveel rondreizen zou je moeten nakijken als je de allerbeste rondreis door 20 steden wilt vinden door alles te proberen?", "antwoord": "60 822 550 204 416 000 rondreizen. Eén nakijken is snel, maar de beste vinden is heel veel nakijken." }
+      {
+        "vraag": "Klik tot en met stap 5. Hoeveel optellingen kostte het om de lengte van deze rondreis te bepalen, en wat is de lengte?",
+        "antwoord": "5 optellingen, voor 5 kanten: 11 + 4 + 13 + 3 + 12 = 43."
+      },
+      {
+        "vraag": "Hoeveel optellingen kost het om één rondreis langs 20 steden na te kijken? Controleer het bij de laatste stap.",
+        "antwoord": "20 optellingen: bij elke stad één. Dat doe je met een rekenmachine in een minuut."
+      },
+      {
+        "vraag": "Je wilt de kortste rondreis langs 20 steden vinden door alles te proberen. Hoeveel rondreizen moet je dan nakijken?",
+        "antwoord": "60 822 550 204 416 000 rondreizen. Eén nakijken is snel, maar de beste vinden is heel veel nakijken."
+      }
     ],
     "kern": "Een voorgestelde rondreis nakijken kost maar n optellingen. De beste rondreis vinden kost bij alles proberen een gigantisch aantal rondreizen."
   }

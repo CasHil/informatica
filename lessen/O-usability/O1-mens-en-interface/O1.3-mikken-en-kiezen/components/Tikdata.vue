@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /**
  * De docent vult in hoeveel tikken de klas gemiddeld haalde per bord (in tien seconden).
- * De balken groeien mee. "Voorbeeld" laadt verzonnen waarden als de klas geen gegevens heeft.
+ * De balken groeien mee. "Voorbeeld" laadt voorbeeldwaarden als de klas geen gegevens heeft.
  * Interactief onderdeel; geen kliknummer.
  */
 import { computed, ref } from 'vue'
@@ -38,7 +38,7 @@ function wis() { waarden.value = [null, null, null, null] }
 .tik-rij { display: grid; grid-template-columns: 250px 90px 1fr; gap: 16px; align-items: center; }
 .tik-naam { font-size: 24px; font-weight: 700; }
 .tik-veld { font: inherit; font-size: 26px; font-weight: 700; width: 90px; padding: 4px 8px; border: 2px solid var(--c-forest); border-radius: 6px; background: #fff; color: var(--c-ink); }
-.tik-baan { height: 44px; background: #EDE5D0; border-radius: var(--r-sm); }
+.tik-baan { height: 44px; background: #F3EDDD; border-radius: var(--r-sm); }
 .tik-balk { height: 44px; background: var(--c-forest); border-radius: var(--r-sm); transition: width 0.5s ease; }
 .tik-knoppen { display: flex; gap: 10px; align-items: center; margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .tik-balk { transition: none; } }

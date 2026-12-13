@@ -13,7 +13,7 @@ Modellen en simulaties
 
 <!--
 Les R1.1, de eerste les van keuzethema R. Vorige les: lussen en lijsten uit D1 (geen vorige R-les). Volgende les: R1.2 Van verschijnsel naar regels.
-Ik leg klaar: wisbordjes en stiften, werkblad R1.1 (één per leerling), exit-tickets, computers voor opdracht 4 (mag thuis).
+Ik leg klaar: wisbordjes en stiften, werkblad R1.1 (één per leerling), exit-tickets, computers voor opdracht 5 en 6 (mag thuis).
 -->
 
 ---
@@ -324,7 +324,7 @@ CONTROLE 3 (0:29 tot 0:31). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
 Goed is B: een aanname die niet klopt. De computer rekent precies uit wat wij hem vertellen; de fout zit in wat wij aannamen.
 Wie A kiest, geeft de computer de schuld. Ik zeg: "Hij doet precies wat de regel zegt. Als de uitkomst gek is, kijk je naar de aannames."
 Wie C of D kiest, zoekt de fout in de instelling. De instelling is niet fout: het model heeft geen grens.
-Vervolgvraag, mondeling, voor wie sneller is: "Hoe zou je die aanname veranderen?" Dat is werkblad opdracht 5 (vwo).
+Vervolgvraag, mondeling, voor wie sneller is: "Hoe zou je die aanname veranderen?" Dat is werkblad opdracht 6 (vwo).
 Heeft minder dan 80% het goed, dan ga ik terug naar de vier aannames op slide 6 en vraag ik welke hier meespeelt.
 -->
 
@@ -359,14 +359,14 @@ Heeft minder dan 80% het goed, dan doen we jaar 3 nog eens samen, met de drie st
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2a, 2b, 3a
-- Vwo: 2, 3a, 3b
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 2a, 2b en 3
+- Vwo: opdracht 2, 3 en 4
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 4.
+Maak eerst opdracht 1 af. Klaar? Opdracht 7. Thuis: opdracht 5, vwo ook 6.
 
 </div>
 
@@ -374,10 +374,10 @@ Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 4.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 voor ongeveer 80% goed ging; anders doe ik eerst jaar 4 van opdracht 1 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 7). Tegen vwo zeg ik: "Eerst 2 en 3. Opdracht 4 als je tijd over hebt."
 Wie bij controle 4 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Opdracht 2 (de kassa) is op papier; geen computer nodig.
-Huiswerk: opdracht 4 (typen, draaien, drie proeven; ongeveer 15 minuten). Vwo: opdracht 5, ongeveer 15 minuten extra.
-Wie klaar is, doet opdracht 6.
+Huiswerk: opdracht 5 (typen, draaien, drie proeven; ongeveer 15 minuten). Vwo: ook opdracht 6, ongeveer 15 minuten extra.
+Wie klaar is, doet opdracht 7.
 -->
 
 ---

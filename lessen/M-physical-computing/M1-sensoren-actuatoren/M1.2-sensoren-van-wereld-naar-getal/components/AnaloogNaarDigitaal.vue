@@ -139,12 +139,12 @@ const tekst = computed(() => {
 .ad-keuze button { font: inherit; font-size: 16px; padding: 4px 12px; border-radius: 999px; border: 2px solid var(--c-forest); background: transparent; color: var(--c-forest); cursor: pointer; }
 .ad-keuze button.is-gekozen { background: var(--c-forest); color: var(--c-cream); }
 .ad-svg { width: 100%; height: auto; display: block; }
-.ad-as text { font-size: 15px; fill: rgb(27 31 28 / 0.65); }
-.ad-raster { stroke: rgb(27 31 28 / 0.12); stroke-width: 1; }
+.ad-as text { font-size: 15px; fill: rgb(31 29 82 / 0.65); }
+.ad-raster { stroke: rgb(31 29 82 / 0.12); stroke-width: 1; }
 .ad-niveau { stroke: rgb(214 40 40 / 0.35); stroke-width: 1; stroke-dasharray: 3 3; }
 .ad-lijn { fill: none; stroke: var(--c-forest); stroke-width: 3.5; }
 .ad-lijn.is-zwak { opacity: 0.35; }
-.ad-streep { stroke: rgb(27 31 28 / 0.25); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.ad-streep { stroke: rgb(31 29 82 / 0.25); stroke-width: 1.5; stroke-dasharray: 3 3; }
 .ad-punt { fill: var(--c-forest); }
 .ad-punt.is-zwak { opacity: 0.45; }
 .ad-trap { fill: none; stroke: #d62828; stroke-width: 3; }
@@ -152,7 +152,7 @@ const tekst = computed(() => {
 .ad-rond.is-zoom { stroke: var(--c-sunflower); stroke-width: 4; }
 .ad-zoomkader { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 2; }
 .ad-zoomtitel { font-size: 16px; font-weight: 700; fill: var(--c-forest); }
-.ad-zoomniveau { stroke: rgb(27 31 28 / 0.35); stroke-width: 2; }
+.ad-zoomniveau { stroke: rgb(31 29 82 / 0.35); stroke-width: 2; }
 .ad-zoomniveau.is-gekozen { stroke: #d62828; stroke-width: 3; }
 .ad-zoomtekst { font-size: 14px; fill: var(--c-ink); }
 .ad-zoomafrond { stroke: var(--c-sunflower); stroke-width: 3; stroke-dasharray: 4 3; }

@@ -10,7 +10,7 @@ import { useSlideContext } from '@slidev/client'
 
 const teksten = [
   { naam: 'Sam', tekst: 'Ik koos functioneel, want dat is nieuwer en sneller. Mijn programma werkt. Ik heb het getest.' },
-  { naam: 'Noor', tekst: 'Metingen gaan door filteren, omrekenen en middelen, en niets wordt onthouden. Daarom functioneel. Testbaar: elke functie los getest. Begrijpelijk: de stappen staan in volgorde. Nadeel: wie map niet kent, leest het moeilijker. Een lus kon ook, maar dan staan filteren en middelen door elkaar. Zes tests, alle groen.' },
+  { naam: 'Noor', tekst: 'Metingen gaan door filteren, omrekenen en middelen, en niets wordt onthouden. Daarom functioneel. Testbaar: elke functie los getest. Begrijpelijk: de stappen staan in volgorde. Nadeel: wie map niet kent, leest het moeilijker. Een lus kon ook, maar dan staan filteren en middelen door elkaar. Zes tests, alle geslaagd.' },
 ]
 const rijen = [
   { vraag: 'Noemt het probleem', sam: false, noor: true },
@@ -53,7 +53,7 @@ const k = computed(() => Math.min(rijen.length, Math.max(0, $clicks.value ?? 0))
 .tv-rij {
   display: grid; grid-template-columns: 1fr 46px 46px; align-items: center; gap: 8px;
   padding: 6px 10px; border-radius: var(--r-sm); background: var(--c-sage);
-  background: var(--c-cream); outline: 2px dashed #625f55; outline-offset: -2px; transition: background-color 0.3s ease;
+  background: var(--c-cream); outline: 2px dashed #5f5d84; outline-offset: -2px; transition: background-color 0.3s ease;
 }
 .tv-rij.is-aan { background: var(--c-sage); outline: none; }
 .tv-rij.is-nu { background: var(--c-sunflower); }

@@ -3,7 +3,7 @@
     "component": "Pwm",
     "slug": "dimmen-met-pwm",
     "titel": "Dimmen met PWM",
-    "intro": "Een lamp kent maar twee standen: aan en uit. Toch kun je hem dimmen, door hem heel snel aan en uit te zetten. Dat heet PWM (pulsbreedtemodulatie). Bovenaan zie je het signaal: hoog is aan, laag is uit. Rechts zie je de lamp. Zet de knop op **Vertraagd** om te zien wat er echt gebeurt, en op **Echt snel** om te zien wat je oog ziet. Met de schuif kies je hoe lang de lamp per keer aan is.",
+    "intro": "Een lamp kent alleen aan en uit. Toch kun je hem dimmen door hem heel snel aan en uit te zetten. Kies **Vertraagd** om te zien wat er echt gebeurt en **Echt snel** om te zien wat je oog ziet; met de schuif kies je hoe lang de lamp per keer aan is.",
     "begrippen": [
       {
         "term": "Inschakelduur",
@@ -16,15 +16,15 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Zet de inschakelduur op 50% en kies **Vertraagd**. Wat doet de lamp, en hoe lang is hij aan?",
+        "vraag": "Zet de inschakelduur op 50% en kies **Vertraagd**. Hoe lang is de lamp per keer aan?",
         "antwoord": "De lamp knippert: de helft van de tijd aan, de helft uit. In het signaal is de balk even lang hoog als laag."
       },
       {
-        "vraag": "Kies nu **Echt snel**. Wat is er veranderd, en wat doet je oog?",
+        "vraag": "Kies nu **Echt snel**. Wat doet je oog?",
         "antwoord": "De lamp knippert niet meer maar brandt half zo fel. Je oog kan het knipperen niet volgen en neemt het gemiddelde."
       },
       {
-        "vraag": "Zet de inschakelduur op 25%, daarna op 75%. Wat zie je in het signaal en bij de lamp?",
+        "vraag": "Zet de inschakelduur op 25% en daarna op 75%. Wat gebeurt er met de lamp?",
         "antwoord": "Bij 25% is het signaal maar kort hoog en brandt de lamp zwak. Bij 75% is het lang hoog en brandt de lamp fel. Hoe langer aan, hoe feller."
       },
       {
@@ -32,14 +32,14 @@
         "antwoord": "Bij 0% is het signaal altijd laag: de lamp is bijna uit. Bij 100% is het altijd hoog: de lamp brandt vol."
       }
     ],
-    "kern": "Een actuator die alleen aan of uit kent, dim je door hem heel snel aan en uit te zetten. Het deel van de tijd dat hij aan is (de inschakelduur) bepaalt hoe fel hij lijkt."
+    "kern": "Een lamp die alleen aan of uit kan, dim je door hem heel snel aan en uit te zetten. De inschakelduur bepaalt hoe fel hij lijkt."
   },
   {
     "component": "CodeSpoor",
     "dia": 12,
     "slug": "een-schaal-omrekenen",
     "titel": "Een schaal omrekenen",
-    "intro": "Een sensor en een actuator gebruiken vaak niet dezelfde getallen. De lichtsensor geeft een getal van 0 tot 255, de pin waarmee je een lamp dimt loopt van 0 tot 1023. Een dimmer maakt de lamp ook feller als het donkerder wordt, dus je moet de schaal omdraaien en omrekenen. Links staat het programma met de regel die nu draait, rechts zie je de vakjes met waarden en de uitvoer. Ga met **Volgende** door de regels.",
+    "intro": "De lichtsensor geeft 0 tot 255, de pin van de lamp gaat van 0 tot 1023. De dimmer maakt de lamp feller als het donkerder wordt. Ga met **Volgende** door de regels en kijk hoe de waarden veranderen.",
     "begrippen": [
       {
         "term": "Pin en write_analog",
@@ -52,18 +52,18 @@
     ],
     "opdrachten": [
       {
-        "vraag": "De sensor geeft 51. Wat is `donker`, en waarom is dat nodig?",
-        "antwoord": "255 min 51 is 204. De lamp moet feller worden als het donkerder is, dus je draait de schaal om: veel licht wordt weinig donker."
+        "vraag": "De sensor geeft 51. Wat is `donker`?",
+        "antwoord": "255 min 51 is 204. De lamp moet feller worden als het donkerder is, dus je draait de schaal om."
       },
       {
         "vraag": "Hoe komt het programma van 204 bij de pinwaarde 818?",
-        "antwoord": "204 keer 1023 gedeeld door 255 is 818,4, afgerond 818. De sensor loopt van 0 tot 255, de pin van 0 tot 1023: je rekent de ene schaal om naar de andere."
+        "antwoord": "204 keer 1023, gedeeld door 255, is 818,4. Afgerond 818. Zo reken je van de schaal van de sensor (0 tot 255) naar die van de pin (0 tot 1023)."
       },
       {
         "vraag": "Hoe fel brandt de lamp bij de laatste stap?",
         "antwoord": "818 van 1023 is ongeveer 80 procent. Het is vrij donker, dus de lamp brandt flink."
       }
     ],
-    "kern": "Een programma rekent een sensorwaarde om naar een waarde voor een actuator. Verschillen de schalen (255 en 1023), dan reken je met een verhouding om."
+    "kern": "Een programma rekent een sensorwaarde om naar een waarde voor een actuator. Hebben ze verschillende schalen, dan reken je om met een verhouding."
   }
 ]

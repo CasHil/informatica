@@ -2,7 +2,7 @@
 
 Druk deze pagina af en knip de kaarten uit. Zeven spelers: Sam, DNS, R1, R2, R3, R4 en de server. Voor elke ronde heeft Sam een leeg pakketje (een briefje met "Aan", "Van" en "Boodschap").
 
-Alle adressen zijn verzonnen voorbeeldadressen. Ze horen bij geen echte computer.
+Alle adressen zijn voorbeeldadressen. Ze horen bij geen echte computer.
 
 ## Kaart Sam
 

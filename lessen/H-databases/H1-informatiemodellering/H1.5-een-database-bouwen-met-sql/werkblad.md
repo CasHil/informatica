@@ -2,21 +2,19 @@
 
 Naam: ............................................  Klas: ..............
 
-Je bouwt de database van de schoolbieb uit H1.4: vier tabellen. Alle namen en gegevens zijn verzonnen. Je gebruikt `bouw.py` (start het in bijvoorbeeld Thonny). De map moet ook `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql` bevatten.
+Je bouwt de database van de schoolbieb uit H1.4: vier tabellen. Start `bouw.py` (bijvoorbeeld in Thonny). In dezelfde map staan `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-In `bouw.py` typ je achter `sql>` een opdracht en sluit je af met een puntkomma. Handig:
+Achter `sql>` typ je een opdracht, met een puntkomma aan het eind. Verder kun je typen:
 
 | je typt | wat het doet |
 | --- | --- |
-| `tabellen` | laat zien welke tabellen er zijn, met kolommen en het aantal rijen |
+| `tabellen` | toont de tabellen, met hun kolommen en het aantal rijen |
 | `@leden_rest.sql` | voert alle opdrachten uit dat bestand uit |
-| `nieuw` | gooit de hele database weg en begint opnieuw |
+| `nieuw` | gooit de hele database weg, zodat je opnieuw kunt beginnen |
 
-## Opdracht 1: een lege computer (uitleggen)
+## Opdracht 1: wat moet een lege computer weten?
 
-De computer weet niets. Schrijf in gewone woorden op wat hij moet doen om deze tabel te krijgen. Eén regel per stap.
+De computer weet nog niets. Schrijf in gewone woorden op wat hij moet doen om deze tabel te maken. Schrijf één stap per regel.
 
 | lid_id | naam | klas |
 | --- | --- | --- |
@@ -30,25 +28,27 @@ De computer weet niets. Schrijf in gewone woorden op wat hij moet doen om deze t
 
 .........................................................................................................
 
-## Opdracht 2: de tabel klassen (wij doen)
+## Opdracht 2: maak samen de tabel klassen
 
 De tabel `klassen` heeft de kolommen `klas` (tekst, de sleutel) en `mentor` (tekst).
 
-**a.** (schrijven) Vul aan:
+**a.** Vul aan:
 
 ```sql
 CREATE TABLE klassen (klas ........ PRIMARY KEY, mentor ........);
 ```
 
-**b.** (schrijven) Schrijf de opdrachten die de rijen (4H, Jansen) en (4V, De Wit) toevoegen.
+**b.** Schrijf de opdrachten die de rijen (4H, Jansen) en (4V, De Wit) toevoegen.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**c.** (traceren) Typ `tabellen`. Wat staat er achter `klassen`? .........................
+**c.** Typ `tabellen`. Wat staat er achter `klassen`?
 
-## Opdracht 3: de tabel leden (jij doet)
+.........................................................................................................
+
+## Opdracht 3: maak zelf de tabel leden
 
 De tabel `leden` heeft de kolommen `lid_id` (heel getal, de sleutel), `naam` (tekst) en `klas` (tekst).
 
@@ -60,39 +60,49 @@ De tabel `leden` heeft de kolommen `lid_id` (heel getal, de sleutel), `naam` (te
 | 4 | Yara | 4V |
 | 5 | Ravi | 4H |
 
-**a.** (schrijven) Schrijf de opdracht die de tabel maakt.
+**a.** Schrijf de opdracht die de tabel maakt.
 
 .........................................................................................................
 
-**b.** (schrijven) Schrijf de opdrachten voor de rijen 1 en 2. De rijen 3 tot en met 5 voeg je toe met `@leden_rest.sql`.
-
-.........................................................................................................
-
-.........................................................................................................
-
-**c.** (traceren) Typ `SELECT * FROM leden WHERE klas = '4H';`. Welke namen komen eruit? .........................
-
-## Opdracht 4: de tabel boeken
-
-De tabel `boeken` heeft de kolommen `boek_id` (heel getal, de sleutel), `titel` en `schrijver` (tekst). Je hebt het op het scherm gezien.
-
-**a.** (schrijven) Maak de tabel. Voeg zelf deze twee rijen toe: (1, De Gouden Kaart, Mila Vos) en (2, Nachtvlucht, Joris Kok). Voeg de rest toe met `@boeken_rest.sql`.
+**b.** Schrijf de opdrachten voor de rijen 1 en 2. Voeg daarna de rijen 3 tot en met 5 toe met `@leden_rest.sql`.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**b.** (traceren) Welke titel komt uit `SELECT titel FROM boeken WHERE schrijver = 'Joris Kok';`? .........................
-
-## Opdracht 5: uitleningen en de controle
-
-**a.** (schrijven) De tabel `uitleningen` heeft de kolommen `uitleen_id`, `lid_id` en `boek_id` (alle drie hele getallen, `uitleen_id` is de sleutel) en `datum` (tekst). Schrijf de opdracht die de tabel maakt en voer hem uit. Typ daarna `@uitleningen_rijen.sql`.
+**c.** Typ `SELECT * FROM leden WHERE klas = '4H';`. Welke namen komen eruit?
 
 .........................................................................................................
 
-**b.** (traceren) Typ `tabellen`. Hoeveel rijen hebben de vier tabellen? klassen: ........ leden: ........ boeken: ........ uitleningen: ........
+## Opdracht 4: maak de tabel boeken
 
-**c.** (traceren) Typ deze query (of kopieer hem). Hij zet de vier tabellen weer aan elkaar:
+De tabel `boeken` heeft de kolommen `boek_id` (heel getal, de sleutel), `titel` (tekst) en `schrijver` (tekst).
+
+**a.** Schrijf de opdracht die de tabel maakt.
+
+.........................................................................................................
+
+**b.** Schrijf de opdrachten voor de rijen (1, De Gouden Kaart, Mila Vos) en (2, Nachtvlucht, Joris Kok). Voeg daarna de rest toe met `@boeken_rest.sql`.
+
+.........................................................................................................
+
+.........................................................................................................
+
+**c.** Typ `SELECT titel FROM boeken WHERE schrijver = 'Joris Kok';`. Welke titel komt eruit?
+
+.........................................................................................................
+
+## Opdracht 5: maak uitleningen en controleer
+
+**a.** De tabel `uitleningen` heeft de kolommen `uitleen_id`, `lid_id` en `boek_id` (hele getallen, `uitleen_id` is de sleutel) en `datum` (tekst). Schrijf de opdracht die de tabel maakt. Voer hem uit en typ daarna `@uitleningen_rijen.sql`.
+
+.........................................................................................................
+
+**b.** Typ `tabellen`. Hoeveel rijen heeft elke tabel?
+
+klassen: ........  leden: ........  boeken: ........  uitleningen: ........
+
+**c.** Deze query zet de vier tabellen weer aan elkaar. Typ hem over.
 
 ```sql
 SELECT uitleningen.uitleen_id, leden.naam, leden.klas, klassen.mentor,
@@ -104,38 +114,72 @@ JOIN boeken ON uitleningen.boek_id = boeken.boek_id
 ORDER BY uitleningen.uitleen_id;
 ```
 
-Hoeveel rijen komen eruit? ........ Wat staat er bij uitlening 4: naam ........ titel ........ schrijver ........
+Hoeveel rijen komen eruit? ........ Wat staat er bij uitlening 4?
 
-**d.** (uitleggen) Vergelijk met de lijst in opdracht 1 van het werkblad van H1.4. Is er iets verloren gegaan? .........................
+naam: ........................  titel: ........................  schrijver: ........................
 
-**e.** (uitleggen) Voeg met `INSERT INTO uitleningen VALUES (11, 9, 1, '2026-11-09');` een uitlening van lid 9 toe. Dat lid bestaat niet. Wat meldt de computer? ......................... Hoeveel rijen telt `uitleningen` nu? ........ Hoeveel rijen geeft de query van c nu? ........ Hoe verklaar je het verschil?
-
-.........................................................................................................
-
-## Opdracht 6: gegevens wijzigen (vwo)
-
-Mevrouw Bakker wordt de nieuwe mentor van 4H. In H1.4 moest je dat in zes rijen van de uitleenlijst veranderen.
-
-**a.** (traceren) Dit is de opdracht: `UPDATE klassen SET mentor = 'Bakker' WHERE klas = '4H';`. Typ hem en daarna de query van opdracht 5c. Bij hoeveel uitleningen staat nu Bakker? ........ Hoeveel rijen heb je zelf veranderd? ........
-
-**b.** (uitleggen) Wat gebeurt er als je het deel `WHERE klas = '4H'` vergeet? Leg uit, en controleer met `SELECT * FROM klassen;`. (Typ daarna `nieuw` en bouw de database opnieuw op als je dat wilt, of ga door.)
+**d.** Vergelijk de uitkomst met de uitleenlijst van H1.4. Is er iets verloren gegaan?
 
 .........................................................................................................
 
-**c.** (uitleggen) SQLite is soepel met types. Typ `INSERT INTO leden VALUES (7, 5, '4H');`. De naam is een getal. Gaat dit goed? Wat zegt dat over wat een type afdwingt?
+**e.** Typ `INSERT INTO uitleningen VALUES (11, 9, 1, '2026-11-09');`. Lid 9 bestaat niet. Wat meldt de computer?
 
 .........................................................................................................
 
-## Opdracht 7: de concertkaartjes (klaar? doe deze)
+**f.** Hoeveel rijen telt `uitleningen` nu? En hoeveel rijen geeft de query van c nu?
 
-Bouw de tabellen uit H1.4 (slide 16) voor een ticketsite: `kaartjes(kaart, bezoeker, concert)`, `bezoekers(bezoeker, adres)` en `concerten(concert, datum)`. Kies zelf de types. Voeg toe: concerten Zomerfestival (2026-07-04) en Najaarsconcert (2026-10-17); bezoekers Sam (Laan 12) en Noor (Kerkstraat 4); kaartjes 1 (Sam, Zomerfestival), 2 (Noor, Zomerfestival) en 3 (Sam, Najaarsconcert).
+`uitleningen`: ........  de query: ........
 
-**a.** (schrijven) Schrijf de drie CREATE TABLE-opdrachten.
+**g.** Leg het verschil uit.
+
+.........................................................................................................
+
+## Opdracht 6: verander de mentor (vwo)
+
+Mevrouw Bakker wordt de nieuwe mentor van 4H. In H1.4 moest je dat in zes rijen van de uitleenlijst aanpassen.
+
+**a.** Typ `UPDATE klassen SET mentor = 'Bakker' WHERE klas = '4H';` en daarna de query van opdracht 5c. Bij hoeveel uitleningen staat nu Bakker? En hoeveel rijen heb je zelf veranderd?
+
+Uitleningen met Bakker: ........  Zelf veranderd: ........
+
+**b.** Wat gebeurt er als je `WHERE klas = '4H'` weglaat? Voorspel het eerst. Typ het daarna en kijk met `SELECT * FROM klassen;`.
+
+.........................................................................................................
+
+**c.** Typ `INSERT INTO leden VALUES (7, 5, '4H');`. De naam is nu een getal. Gaat dat goed? Wat zegt dat over een type in SQLite?
+
+.........................................................................................................
+
+## Opdracht 7: bouw de database van de ticketsite
+
+In H1.4 maakte je deze tabellen: `kaartjes(kaart, bezoeker, concert)`, `bezoekers(bezoeker, adres)` en `concerten(concert, datum)`.
+
+| concert | datum |
+| --- | --- |
+| Zomerfestival | 2026-07-04 |
+| Najaarsconcert | 2026-10-17 |
+
+| bezoeker | adres |
+| --- | --- |
+| Sam | Laan 12 |
+| Noor | Kerkstraat 4 |
+
+| kaart | bezoeker | concert |
+| --- | --- | --- |
+| 1 | Sam | Zomerfestival |
+| 2 | Noor | Zomerfestival |
+| 3 | Sam | Najaarsconcert |
+
+**a.** Schrijf de drie opdrachten die de tabellen maken. Kies zelf de types. Voeg daarna de rijen toe.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**b.** (schrijven) Vwo: schrijf een query die per kaartje het nummer, de bezoeker, het adres, het concert en de datum toont.
+.........................................................................................................
+
+**b.** (vwo) Schrijf een query die per kaartje het nummer, de bezoeker, het adres, het concert en de datum toont.
+
+.........................................................................................................
 
 .........................................................................................................

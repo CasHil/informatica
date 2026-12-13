@@ -1,6 +1,6 @@
 # Antwoorden O3.3: Eindopdracht, een interface met onderbouwing
 
-Voor de docent: het beoordelingsmodel (acht onderdelen met niveaus en weging), hoe het cijfer wordt berekend, een uitgewerkte onderbouwing als voorbeeld, de regels over eigen werk en AI-hulp, de handleiding voor het gesprek, en de antwoorden op de controlevragen en het exit-ticket. De apps en de uitslagen zijn verzonnen.
+Hier staan het beoordelingsmodel met de berekening van het cijfer, een uitgewerkte onderbouwing, de regels over eigen werk en AI-hulp, de handleiding voor het gesprek en de antwoorden bij de slides.
 
 ## Inhoud
 
@@ -9,7 +9,7 @@ Voor de docent: het beoordelingsmodel (acht onderdelen met niveaus en weging), h
 3. [Een uitgewerkte onderbouwing](#een-uitgewerkte-onderbouwing)
 4. [Eigen werk en AI-hulp](#eigen-werk-en-ai-hulp)
 5. [Het gesprek en het aftekenen](#het-gesprek-en-het-aftekenen)
-6. [Controlevragen en exit-ticket](#controlevragen-en-exit-ticket)
+6. [Bij de slides](#bij-de-slides)
 
 ## Het beoordelingsmodel
 
@@ -23,8 +23,8 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van elke 
 | 2 | Prototype | O3 | 10 | samen | het prototype in versie 1 en 2, mijlpaal 1 en 4 |
 | 3 | Testopzet en waarnemen | O2 | 10 | samen | het notulistblad, mijlpaal 2 |
 | 4 | Verbeterlijst | O2 | 15 | samen | blad 3 van het dossier, mijlpaal 3 |
-| 5 | Onderbouwing van keuzes | O1, O3 | 25 | alleen | werkblad O3.3, onderbouwing 1 tot en met 3 of 4 |
-| 6 | Terugblik | O2 | 10 | alleen | werkblad O3.3, terugblik |
+| 5 | Onderbouwing van keuzes | O1, O3 | 25 | alleen | werkblad O3.3, opdracht 1 (onderbouwing 1 tot en met 3 of 4) |
+| 6 | Terugblik | O2 | 10 | alleen | werkblad O3.3, opdracht 2 |
 | 7 | Proces en logboek | O3 | 5 | alleen | het logboek van O3.2 en O3.3 |
 | 8 | Uitleg in gesprek | O1, O3 | 10 | alleen | de twee korte vragen (mijlpaal 3 en tijdens het schrijven) |
 | | **Totaal** | | **100** | 50 samen, 50 alleen | |
@@ -122,7 +122,7 @@ Waarom deze keuzes: de onderbouwing laat zien dat de leerling het model snapt en
 
 Bij niveau 1 vraag ik door: "Wat staat er in je tabel bij verwachting?" en geef geen antwoord. Bij niveau 0 stel ik de vraag een tweede keer na het lezen van het werkblad.
 
-## Controlevragen en exit-ticket
+## Bij de slides
 
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
@@ -137,4 +137,4 @@ Bij niveau 1 vraag ik door: "Wat staat er in je tabel bij verwachting?" en geef 
 1. (T2) Doel 1. **Hick** zegt dat kiezen langer duurt als er meer keuzes zijn; met drie links kiest de gebruiker sneller. Verwachting: "Beide testers vinden Boek zonder te zoeken." Uitslag: dat klopte (2 van 2). Het model is hier bevestigd; bij twee testers is het geen bewijs. Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag. Fout: "Hick" noemen zonder uitleg (niveau 1) of schrijven dat de leerling het mooi vindt.
 2. (I) Doel 2. **Het model of het ontwerp moet anders.** De verwachting klopte niet: dat zegt iets over het model (past het hier?) of over iets anders op het scherm (vergelijk de uitgewerkte keuze 1). Niet: de tester deed het fout. Wat verander je: iets wat bij de uitslag past. Fout: "de tester deed het fout" of de verwachting verzwijgen.
 3. (I) Doel 3. **Voorbeelden:** hoe vaak het voorkomt, of andere gebruikers het ook zo doen, of dat het ontwerp voor iedereen werkt, of een percentage. Volgende test: meer testers (bijvoorbeeld vijf), een nieuwe tester die de app niet kent, of een meting (aantal tikken, taak gelukt). Fout: een percentage geven bij twee testers.
-4. Vrije reflectie, geen label; ik noteer wat leerlingen noemen voor mijn eigen lesplan.
+4. Eigen antwoord, zonder label.

@@ -44,7 +44,7 @@ const klaar1 = computed(() => k.value >= 3)
 <style>
 .pi { display: flex; flex-direction: column; gap: 12px; margin-top: 0; }
 .pi-kolommen { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.pi-kol { background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 16px; min-height: 130px; }
+.pi-kol { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 16px; min-height: 130px; }
 .pi-kol b { font-size: 16px; color: var(--c-forest); }
 .slidev-layout p.pi-zin { font-size: 18px; line-height: 1.2; margin: 3px 0; opacity: 0; transform: translateY(-4px); transition: opacity 0.3s, transform 0.3s; }
 .slidev-layout p.pi-zin.is-zichtbaar { opacity: 1; transform: none; }

@@ -203,7 +203,7 @@ Valt het tegen, dan zet ik slide 11 klik 1 en klik 2 naast elkaar en zeg ik het 
 
 # Open het bestand en pas het aan
 
-Werkblad opdracht 2. Ik doe de tekst, wij doen een scherm erbij, jij verbindt het.
+Werkblad opdracht 2. Stap 4 doe ik voor, stap 5 doen we samen, stap 6 doe je zelf.
 
 <Timer :minuten="9" />
 
@@ -223,7 +223,7 @@ Zonder computers doen de leerlingen dit op papier met kaartjes; zie het lesplan.
 
 - Opdracht 3, 4 en 5
 - Tweetal; eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Laat het meetteken zien
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -236,22 +236,20 @@ Vwo: vier schermen. Ik teken mijlpaal 2 af.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan los ik eerst het kapotte pad van slide 11 samen met de klas op en kort ik de tijd in tot 8 minuten.
-Ik zeg de zes punten: wat (opdracht 3, 4 en 5), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 2 af, de rest is huiswerk) en klaar (het meetteken laten zien). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Daarna vraag ik: "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik zeg de zes punten: wat (opdracht 3, 4 en 5), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 2 af, de rest is huiswerk) en klaar (het meetteken laten zien). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Daarna vraag ik: "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Tweetallen, met het ontwerpidee uit UX2.2. Havo: opdracht 3 (schets en schermenlijst, 4 minuten), 4 (drie schermen bouwen, 5 minuten) en 5 (controle, 2 minuten). Vwo: ook minstens vier schermen met een scherm voor mislukt (4 minuten bouwen, 1 minuut overgang).
 Mijlpaal 2 teken ik af op papier: elke knop leidt naar een scherm dat bestaat, elk scherm behalve start heeft een knop die ernaar wijst, en het bestand heeft minstens drie schermen (vwo vier).
-Huiswerk: opdracht 1, het bestand verder bouwen tot minstens vier (havo) of vijf schermen (vwo); ongeveer 17 tot 27 minuten. Het bestand en de lijst gaan mee naar UX2.4 (op een stick of in een gedeelde map).
+Huiswerk: opdracht 1 en 6 (vwo ook 7), en het bestand verder bouwen tot minstens vier (havo) of vijf schermen (vwo); ongeveer 17 (havo) of 27 minuten (vwo). Het bestand en de lijst gaan mee naar UX2.4 (op een stick of in een gedeelde map).
 -->
 
 ---
 
 # Exit-ticket
 
-1. Schrijf de rij en de href bij een pijl
-2. Een knop wijst naar bevestigd, het scherm heet klaar
+1. Een pijl van tijd naar gegevens, knop Woensdag 16:00. Schrijf de rij en de href.
+2. Een knop wijst naar bevestigd, het scherm heet klaar. Wat gebeurt er?
 3. Wat is een onbereikbaar scherm?
 4. Wat snap je nog niet?
-
-Bij vraag 1: pijl van tijd naar gegevens, knop Woensdag 16:00. Bij vraag 2: wat gebeurt er?
 
 <!--
 AFSLUITING (0:45 tot 0:49). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (de rij tijd, Woensdag 16:00, gegevens en href="#gegevens"). Vraag 2 toetst doel 2 (de knop is doodlopend: de tester tikt en er gebeurt niets; de namen moeten gelijk zijn). Vraag 3 toetst doel 3 (een scherm waar geen enkele knop heen wijst).

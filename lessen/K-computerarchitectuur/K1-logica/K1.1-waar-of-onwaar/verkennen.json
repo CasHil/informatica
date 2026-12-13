@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "en-regel-and",
     "titel": "AND (de en-regel)",
-    "intro": "**AND** betekent 'en': de uitkomst is alleen 1 als beide ingangen 1 zijn. Hier zie je een doos met twee schakelaars, **A** en **B**, en een lamp. De lamp laat de uitkomst zien: 1 is aan, 0 is uit. Klik op een schakelaar om hem om te zetten. Onder de doos komt voor elke stand die je probeert een rij in de tabel. Probeer zo alle vier de standen.",
+    "intro": "Een doos met twee schakelaars, **A** en **B**, en een lamp: 1 is aan, 0 is uit. Klik op een schakelaar om hem om te zetten. Elke stand die je probeert, komt in de tabel onder de doos.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -12,11 +12,11 @@
       },
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met op elke rij één mogelijke stand van de ingangen en de uitkomst die daarbij hoort. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
       },
       {
         "term": "Ingang",
-        "uitleg": "Een plek waar je een 1 of 0 in stopt, hier een schakelaar. De uitkomst komt eruit, hier de lamp."
+        "uitleg": "Waar je een 1 of 0 in stopt, hier een schakelaar. De uitkomst zie je aan de lamp."
       }
     ],
     "props": {
@@ -25,26 +25,22 @@
     },
     "opdrachten": [
       {
-        "vraag": "Probeer alle vier de standen van A en B (00, 01, 10 en 11). Wanneer brandt de lamp?",
+        "vraag": "Probeer alle vier de standen: 00, 01, 10 en 11. Wanneer brandt de lamp?",
         "antwoord": "Alleen bij A = 1 en B = 1. In de andere drie standen is de lamp uit."
       },
       {
-        "vraag": "Voorspel eerst: wat doet de lamp als alleen A aan staat (A = 1, B = 0)? Zet de schakelaars daarna zo.",
+        "vraag": "Voorspel: wat doet de lamp als alleen A aan staat? Zet daarna A op 1 en B op 0.",
         "antwoord": "De lamp is uit (0). Eén schakelaar is niet genoeg: ze moeten allebei aan staan."
-      },
-      {
-        "vraag": "Klik op **Wis** en zet de schakelaars weer in de standen. Wat zie je in de tabel?",
-        "antwoord": "Na **Wis** staat alleen de eerste rij (00) nog in de tabel. De andere rijen hebben een vraagteken. Elke stand die je probeert vult een rij."
       }
     ],
-    "kern": "AND geeft alleen een 1 als beide ingangen 1 zijn. Een waarheidstabel zet alle standen van de ingangen met de uitkomst op een rij."
+    "kern": "AND geeft alleen 1 als beide ingangen 1 zijn. Een waarheidstabel zet alle standen met hun uitkomst op een rij."
   },
   {
     "component": "Doos",
     "dia": 5,
     "slug": "of-regel-or",
     "titel": "OR (de of-regel)",
-    "intro": "**OR** betekent 'of': de uitkomst is 1 als minstens één van de ingangen 1 is. Hier zie je een doos met twee schakelaars, **A** en **B**, en een lamp die de uitkomst laat zien (1 is aan, 0 is uit). Zet de schakelaars om en kijk wat de lamp doet. De tabel onder de doos onthoudt de standen die je al hebt geprobeerd.",
+    "intro": "Weer twee schakelaars, **A** en **B**, en een lamp: 1 is aan, 0 is uit. Zet de schakelaars om en kijk wat de lamp doet. De tabel onder de doos onthoudt elke stand.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -52,7 +48,7 @@
       },
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met op elke rij één mogelijke stand van de ingangen en de uitkomst die daarbij hoort. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
       }
     ],
     "props": {
@@ -65,22 +61,22 @@
         "antwoord": "Alleen als A = 0 en B = 0. In alle andere standen brandt de lamp."
       },
       {
-        "vraag": "Zet A en B allebei op 1. Brandt de lamp? Waarom is dat opvallend?",
-        "antwoord": "Ja, de lamp brandt. Dat is opvallend omdat 'of' in het dagelijks leven vaak 'het een of het ander, niet allebei' betekent. OR telt 'allebei' wel mee."
+        "vraag": "Zet A en B allebei op 1. Brandt de lamp?",
+        "antwoord": "Ja. In gewone taal betekent 'of' vaak 'het een of het ander, niet allebei'. OR telt 'allebei' wel mee."
       },
       {
-        "vraag": "Welke van de vier rijen heeft een 0 als uitkomst?",
-        "antwoord": "Alleen de rij 00. Bij AND was dat precies andersom: daar was alleen de rij 11 een 1."
+        "vraag": "Vergelijk met de AND-doos. Wat is precies andersom?",
+        "antwoord": "Bij AND is alleen de rij 11 een 1. Bij OR is alleen de rij 00 een 0."
       }
     ],
-    "kern": "OR geeft een 1 als minstens één ingang 1 is, ook als ze allebei 1 zijn. Alleen bij 00 is de uitkomst 0."
+    "kern": "OR geeft 1 als minstens één ingang 1 is, ook als ze allebei 1 zijn. Alleen bij 00 is de uitkomst 0."
   },
   {
     "component": "Doos",
     "dia": 5,
     "slug": "omkeerregel-not",
     "titel": "NOT (de omkeerregel)",
-    "intro": "**NOT** betekent 'niet': de uitkomst is het omgekeerde van de ingang. Deze doos heeft maar één schakelaar, **A**, en een lamp die de uitkomst laat zien (1 is aan, 0 is uit). Zet de schakelaar om en kijk wat de lamp doet. De tabel heeft maar twee rijen, want A kan alleen 0 of 1 zijn.",
+    "intro": "Deze doos heeft maar één schakelaar, **A**, en een lamp: 1 is aan, 0 is uit. Zet de schakelaar om en kijk wat de lamp doet.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -94,11 +90,11 @@
     "opdrachten": [
       {
         "vraag": "Wat doet de lamp als A = 0? En als A = 1?",
-        "antwoord": "Bij A = 0 brandt de lamp (1), bij A = 1 is hij uit (0). De lamp doet altijd het omgekeerde van de schakelaar."
+        "antwoord": "Bij A = 0 brandt de lamp, bij A = 1 is hij uit. De lamp doet altijd het omgekeerde van de schakelaar."
       },
       {
-        "vraag": "Wat zou er gebeuren als je twee van deze dozen achter elkaar zet?",
-        "antwoord": "De uitkomst is dan weer hetzelfde als de ingang: eerst omdraaien en dan nog een keer omdraaien brengt je terug."
+        "vraag": "Je zet twee van deze dozen achter elkaar. Wat komt eruit?",
+        "antwoord": "Hetzelfde als wat erin ging: twee keer omdraaien brengt je terug."
       }
     ],
     "kern": "NOT draait een bit om: 0 wordt 1 en 1 wordt 0. Het heeft maar één ingang."
@@ -108,7 +104,7 @@
     "dia": 11,
     "slug": "voorrang-van-not-and-or",
     "titel": "Voorrang van NOT, AND en OR",
-    "intro": "In een formule met bits (1 en 0) kunnen meerdere bewerkingen staan. De volgorde bepaalt de uitkomst, net als bij `2 + 3 * 4` in de wiskunde. Hier reken je `A AND NOT B` uit voor A = 1 en B = 0. Elke regel is één stap, met rechts wat er gebeurt. Klik op **Volgende** voor de volgende regel en probeer steeds eerst zelf te bedenken wat er komt.",
+    "intro": "Je rekent `A AND NOT B` uit voor A = 1 en B = 0. Elke regel is één stap, met rechts wat er gebeurt. Bedenk eerst zelf de volgende regel en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -116,35 +112,35 @@
       },
       {
         "term": "Formule",
-        "uitleg": "Een rekensom met bits, zoals `A AND NOT B`. Letters als A en B staan voor een bit dat 1 of 0 kan zijn."
+        "uitleg": "Een rekensom met bits, zoals `A AND NOT B`. A en B staan elk voor een bit, 1 of 0."
       },
       {
         "term": "Voorrang",
-        "uitleg": "De volgorde waarin je een formule uitrekent. Bij bits gaat NOT eerst, dan AND, dan OR. Haakjes gaan voor alles."
+        "uitleg": "De volgorde waarin je rekent: eerst haakjes, dan NOT, dan AND, dan OR."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Na het invullen staat er `1 AND NOT 0`. Welke bewerking doe je eerst, AND of NOT? Zeg het voordat je op Volgende klikt.",
-        "antwoord": "NOT gaat eerst: `NOT 0` is 1. Dan blijft `1 AND 1` over. NOT hoort alleen bij het bit dat er direct achter staat."
+        "vraag": "Er staat `1 AND NOT 0`. Wat reken je eerst uit?",
+        "antwoord": "`NOT 0`, en dat is 1. Dan blijft `1 AND 1` over. NOT hoort alleen bij het bit dat er direct achter staat."
       },
       {
-        "vraag": "Wat is de uitkomst als A = 0 en B = 0? Reken zelf met dezelfde stappen.",
+        "vraag": "Wat is de uitkomst als A = 0 en B = 0?",
         "antwoord": "`0 AND NOT 0` wordt `0 AND 1`, en dat is 0."
       },
       {
         "vraag": "Wat is de uitkomst als A = 1 en B = 1?",
-        "antwoord": "`1 AND NOT 1` wordt `1 AND 0`, en dat is 0. Alleen A = 1 en B = 0 geeft een 1."
+        "antwoord": "`1 AND NOT 1` wordt `1 AND 0`, en dat is 0. Alleen A = 1 en B = 0 geeft 1."
       }
     ],
-    "kern": "Reken een formule uit door eerst de waarden in te vullen en dan NOT, dan AND en dan OR toe te passen. Doe dat in kleine stappen, één regel per stap."
+    "kern": "Vul eerst de waarden in. Reken daarna NOT, dan AND, dan OR uit, één stap per regel."
   },
   {
     "component": "Regels",
     "dia": 12,
     "slug": "haakjes-in-een-formule",
     "titel": "Haakjes in een formule",
-    "intro": "Haakjes in een formule werken zoals in de wiskunde: wat tussen de haakjes staat reken je eerst uit. Hier reken je `NOT (A OR B)` uit voor A = 0 en B = 1. Elke regel is één stap, met rechts wat er gebeurt. Klik op **Volgende** voor de volgende regel.",
+    "intro": "Je rekent `NOT (A OR B)` uit voor A = 0 en B = 1. Elke regel is één stap, met rechts wat er gebeurt. Klik op **Volgende** voor de volgende regel.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -152,7 +148,7 @@
       },
       {
         "term": "Formule",
-        "uitleg": "Een rekensom met bits, zoals `A AND NOT B`. Letters als A en B staan voor een bit dat 1 of 0 kan zijn."
+        "uitleg": "Een rekensom met bits, zoals `A AND NOT B`. A en B staan elk voor een bit, 1 of 0."
       },
       {
         "term": "OR",
@@ -160,27 +156,27 @@
       },
       {
         "term": "NOT",
-        "uitleg": "Betekent 'niet': het draait een bit om. Van 1 maakt het 0 en van 0 maakt het 1."
+        "uitleg": "Betekent 'niet': het draait een bit om. 1 wordt 0 en 0 wordt 1."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Wat gebeurt er eerst: het NOT of wat tussen de haakjes staat? Kijk naar de derde regel.",
-        "antwoord": "Eerst wat tussen de haakjes staat: `0 OR 1` is 1. Daarna geldt het NOT voor die uitkomst: `NOT 1` is 0."
+        "vraag": "Wat reken je eerst uit: het NOT of wat tussen de haakjes staat?",
+        "antwoord": "Wat tussen de haakjes staat: `0 OR 1` is 1. Daarna het NOT: `NOT 1` is 0."
       },
       {
-        "vraag": "Reken dezelfde waarden uit voor `NOT A OR B` (zonder haakjes), met A = 0 en B = 1. Is de uitkomst hetzelfde?",
-        "antwoord": "Nee. Zonder haakjes hoort NOT alleen bij A: `NOT 0 OR 1` is `1 OR 1`, en dat is 1. Met haakjes was het 0. Haakjes veranderen dus de uitkomst."
+        "vraag": "Reken `NOT A OR B` uit, zonder haakjes, met A = 0 en B = 1.",
+        "antwoord": "Nu hoort NOT alleen bij A: `NOT 0 OR 1` wordt `1 OR 1`, en dat is 1. Met haakjes was het 0."
       }
     ],
-    "kern": "Haakjes gaan voor: reken eerst uit wat tussen de haakjes staat. Een NOT vóór een haakje geldt voor de uitkomst van het hele haakje."
+    "kern": "Reken eerst uit wat tussen de haakjes staat. Een NOT vóór een haakje geldt voor de uitkomst van het hele haakje."
   },
   {
     "component": "FormuleTabel",
     "dia": 14,
     "slug": "waarheidstabel-opbouwen",
     "titel": "Een waarheidstabel opbouwen",
-    "intro": "Een waarheidstabel rekent een formule in één keer uit voor alle mogelijke standen van de ingangen. Hier maak je de tabel van `A AND NOT B`, met de ingangen A en B. Je rekent niet alles in je hoofd uit, maar bouwt hem op met een tussenkolom. Klik op **Volgende** om eerst de tussenkolom `NOT B` te zien en daarna de uitkomst. Voorspel steeds de hele kolom voordat je klikt.",
+    "intro": "Je maakt de tabel van `A AND NOT B`, met eerst de tussenkolom `NOT B`. Voorspel elke kolom voordat je op **Volgende** klikt.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -188,32 +184,32 @@
       },
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met op elke rij één mogelijke stand van de ingangen en de uitkomst die daarbij hoort. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
       },
       {
         "term": "Tussenkolom",
-        "uitleg": "Een kolom met de uitkomst van een deel van de formule. Je gebruikt hem om de volgende kolom uit te rekenen."
+        "uitleg": "Een kolom met de uitkomst van één stap van de formule. Die kolom gebruik je voor de volgende."
       }
     ],
     "onderschriften": [
-      "Links staan A en B met alle vier de standen: 00, 01, 10 en 11. De kolommen voor de uitkomst zijn nog leeg.",
-      "De tussenkolom `NOT B` is ingevuld. Hij draait B om: waar B = 0 staat een 1 (rij 1 en 3), waar B = 1 staat een 0.",
-      "De kolom `A AND NOT B` is klaar. Dit is een AND van A en de kolom ernaast. Alleen in de derde rij zijn ze allebei 1, dus alleen daar is de uitkomst 1."
+      "Links staan A en B met alle vier de standen. De andere kolommen zijn nog leeg.",
+      "De tussenkolom `NOT B` draait B om: waar B = 0 staat een 1.",
+      "`A AND NOT B` is de AND van A en de kolom ernaast. Alleen in rij 3 zijn ze allebei 1."
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel de kolom `NOT B` voordat je klikt. Wat wordt hij van boven naar beneden?",
-        "antwoord": "1, 0, 1, 0. NOT draait B om: waar B = 0 staat een 1 en waar B = 1 staat een 0."
+        "vraag": "Voorspel de kolom `NOT B` van boven naar beneden.",
+        "antwoord": "1, 0, 1, 0. Waar B = 0 staat een 1, waar B = 1 staat een 0."
       },
       {
-        "vraag": "In hoeveel rijen is `A AND NOT B` gelijk aan 1, en in welke?",
-        "antwoord": "In één rij: A = 1 en B = 0 (de derde rij). Alleen daar is A een 1 en is NOT B ook een 1."
+        "vraag": "In welke rij is `A AND NOT B` gelijk aan 1?",
+        "antwoord": "Alleen in rij 3: A = 1 en B = 0. Alleen daar zijn A en NOT B allebei 1."
       },
       {
         "vraag": "Waarom is een tussenkolom handig?",
-        "antwoord": "Je rekent elke bewerking apart uit. Zo maak je minder fouten dan wanneer je de hele formule in één keer in je hoofd uitrekent."
+        "antwoord": "Je rekent elke stap apart uit. Zo maak je minder fouten dan als je alles in één keer in je hoofd doet."
       }
     ],
-    "kern": "Bouw de tabel van een formule op met een kolom per tussenstap. De laatste kolom is de uitkomst voor elke stand van de ingangen."
+    "kern": "Maak een kolom per tussenstap. De laatste kolom is de uitkomst voor elke stand."
   }
 ]

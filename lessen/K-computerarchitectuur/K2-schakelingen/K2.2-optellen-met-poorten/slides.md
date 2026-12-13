@@ -49,7 +49,7 @@ Schrijf de uitkomst met twee cijfers. Eerst zelf, dan klikken.
 ]" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). In tweetallen schrijven ze alle vier de sommen op papier voordat ik klik (opdracht 0 hoeft niet op het werkblad).
+ONTDEKKEN (0:03 tot 0:06). In tweetallen schrijven ze alle vier de sommen op papier voordat ik klik (dit staat niet op het werkblad).
 Per klik één uitkomst. Bij 1 + 1: "In binair is dat 10: een 1 voor de overdracht en een 0 voor de som."
 Ik zeg nog niets over poorten.
 -->
@@ -88,7 +88,7 @@ build: words
 <!--
 ONTDEKKEN (0:09 tot 0:11). De ontdekking krijgt een naam. XOR is de "exclusieve of": 1 als de twee bits verschillen.
 Links is AND (de overdracht), rechts is XOR (de som). K2.1 behandelde AND, OR en NOT; XOR is vandaag nieuw en dit is de enige nieuwe poort.
-Ik vraag: "Hoe zou je XOR met AND, OR en NOT maken?" Wie opdracht 4b van K1.1 of K2.1 heeft gemaakt, kent de formule (A OR B) AND NOT (A AND B): laat ik die leerling hem zeggen, zonder verder uit te werken.
+Ik vraag: "Hoe zou je XOR met AND, OR en NOT maken?" Wie opdracht 4c van K1.1 of 4d van K2.1 heeft gemaakt, kent de formule (A OR B) AND NOT (A AND B): laat ik die leerling hem zeggen, zonder verder uit te werken.
 -->
 
 ---
@@ -270,7 +270,7 @@ Opdracht 1 op je werkblad. Uitkomst: overdracht, dan som.
 ]" :breed="220" />
 
 <!--
-BEGELEIDE INOEFENING (0:27 tot 0:33). Werkblad opdracht 1, de acht rijen. Ik doe rij 2 van de tabel (0 + 0 + 1) op het bord met x1, a1, a2, som en Ouit. Wij doen rij 4 (0 + 1 + 1) samen. Jij doet rij 6 en 8 alleen.
+BEGELEIDE INOEFENING (0:27 tot 0:33). Werkblad opdracht 1, de acht rijen. Ik doe rij 2 van de tabel (0 + 0 + 1) op het bord met x, e, f, som en Ouit. Wij doen rij 4 (0 + 1 + 1) samen. Jij doet rij 6 en 8 alleen.
 Ik zeg hardop bij rij 2: "A XOR B is 0, A AND B is 0. Dan: 0 XOR Oin is 1, 0 AND Oin is 0. Ouit is 0 OR 0 is 0."
 Na ongeveer 4 minuten klik ik de uitkomsten van rij 2, 4 en 8 (Oin = 1). Rij 6 (1 + 0 + 1) klik ik bewust niet: die is de vraag van de volgende slide. Ik controleer vooral de rijen met Oin = 1: daar gaat het vaak fout.
 Een handige controle: tel de enen in A, B en Oin. Dat aantal is gelijk aan 2 keer de overdracht plus de som.
@@ -294,10 +294,10 @@ Heeft minder dan 80% het goed, dan doen we nog twee rijen van opdracht 1 samen e
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 1, 2 en 3
-- Vwo: 1 (snel), 2b, 4 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: 1, 2a, 2b en 3
+- Vwo: 1, 2b, 4a en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -309,10 +309,10 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 4b (Python) en 4c zijn huiswerk voor vwo; opdracht 6 is vrijwillig.
+Huiswerk: 2c voor iedereen, 4b (Python) en 4c ook voor vwo. Opdracht 6 is vrijwillig.
 -->
 
 ---

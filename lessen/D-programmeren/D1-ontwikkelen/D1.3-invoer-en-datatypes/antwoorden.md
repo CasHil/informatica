@@ -1,6 +1,6 @@
 # Antwoorden D1.3: Invoer en datatypes
 
-Alle code is uitgevoerd met Python 3. De foutmeldingen zijn letterlijk overgenomen; in een oudere versie van Python kan de tekst iets afwijken.
+Alle code is uitgevoerd met Python 3.15. De foutmeldingen zijn letterlijk overgenomen; in een oudere versie van Python kan de tekst iets afwijken.
 
 ## Opdracht 1
 
@@ -87,15 +87,17 @@ ValueError: invalid literal for int() with base 10: 'vijftien'
 
 ## Opdracht 4
 
-**a.** (T1) Het programma stopt op regel 3 (`totaal = punten + bonus`). De laatste regel van de foutmelding:
+**a.** (T1) Op regel 3 (`totaal = punten + bonus`).
+
+**b.** (T1)
 
 ```text
 TypeError: can only concatenate str (not "int") to str
 ```
 
-**b.** (T2) Voorbeeld van een goed antwoord: `punten` is tekst, want het komt van `input()`, en `bonus` is een getal. Tekst en een getal kun je niet bij elkaar optellen.
+**c.** (T2) Voorbeeld van een goed antwoord: `punten` is tekst, want het komt van `input()`, en `bonus` is een getal. Tekst en een getal kun je niet bij elkaar optellen.
 
-**c.** (T1) Regel 1 wordt:
+**d.** (T1) Regel 1 wordt:
 
 ```python
 punten = int(input("Hoeveel punten heb je? "))
@@ -103,7 +105,7 @@ punten = int(input("Hoeveel punten heb je? "))
 
 Bij 25 punten komt er `Totaal: 35` op het scherm.
 
-**d.** (I) Er komt `Totaal: 2510` op het scherm. Nu zijn beide waarden tekst en plakt Python ze aan elkaar. De foutmelding is weg, maar het antwoord is fout. Een programma zonder foutmelding is nog geen goed programma: dit is lastiger te vinden dan een programma dat stopt.
+**e.** (I) Er komt `Totaal: 2510` op het scherm. Nu zijn beide waarden tekst en plakt Python ze aan elkaar. De foutmelding is weg, maar het antwoord is fout. Een programma zonder foutmelding is nog geen goed programma: dit is lastiger te vinden dan een programma dat stopt.
 
 ## Opdracht 5
 
@@ -141,11 +143,11 @@ print("Samen:", totaal)
 
 Met 2.50 en 1.25 komt er `Samen: 3.75` op het scherm.
 
-**b.** (T2) `Samen: 7.0`. Het totaal is een `float`, en Python laat bij een `float` altijd een punt zien, ook als er niets achter de komma staat.
+**b.** (T2) Er komt `Samen: 7.0` op het scherm. Het totaal is een `float`, en Python laat bij een `float` altijd een punt zien, ook als er niets achter de komma staat.
 
 **c.** (T2) `Samen: 2.501.25`. Zonder `float()` zijn het twee teksten, en die worden aan elkaar geplakt.
 
-Voor de docent: bij sommige bedragen laat een `float` een heel klein afrondverschil zien (probeer 0.1 en 0.2). Dat is geen fout van de leerling. Het komt in deze les bewust niet aan bod.
+Let op: bij sommige bedragen laat een `float` een heel klein afrondverschil zien (probeer 0.1 en 0.2). Dat is geen fout van de leerling. Het komt in deze les bewust niet aan bod.
 
 ## Opdracht 7
 
@@ -167,7 +169,7 @@ jaar = input("Geboortejaar? ")
 print("Gebruikersnaam:", naam + jaar)
 ```
 
-Omzetten hoeft niet: `input()` geeft al tekst terug, en je wilt hier plakken, niet rekenen. Wie eerst `int()` gebruikt en daarna `str()`, krijgt hetzelfde resultaat met twee stappen te veel.
+**d.** (T2) Nee. `input()` geeft al tekst terug, en je wilt hier plakken, niet rekenen. Wie eerst `int()` gebruikt en daarna `str()`, krijgt hetzelfde resultaat met twee stappen te veel.
 
 ## Exit-ticket
 

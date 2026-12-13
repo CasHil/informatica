@@ -74,7 +74,7 @@ const pijl2 = computed(() => stap.value === 5)
 .db-doos.is-aan { box-shadow: 0 0 0 4px #fffdf6, 0 0 0 7px #d62828; }
 .db-app2 { width: 300px; opacity: 0; }
 .db-app2.is-zichtbaar { opacity: 1; }
-.db-pijl { position: absolute; width: 36px; text-align: center; font-size: 30px; font-weight: 800; line-height: 1; color: #625F55; transition: color 300ms ease; }
+.db-pijl { position: absolute; width: 36px; text-align: center; font-size: 30px; font-weight: 800; line-height: 1; color: #5F5D84; transition: color 300ms ease; }
 .db-pijl.is-aan { color: #d62828; }
 .db-pijl2 { opacity: 0; }
 .db-pijl2.is-zichtbaar { opacity: 1; }

@@ -3,11 +3,11 @@
     "component": "Eisen",
     "slug": "meetbare-eisen",
     "titel": "Meetbare eisen",
-    "intro": "Een wens als „deze kamer moet lekker warm zijn” laat niet zien of een systeem goed werkt. Een eis die je kunt meten, wel. Hier houden twee thermostaten, A en B, dezelfde kamer vijf minuten (300 seconden) op 20 graden. Je ziet de temperatuur van elk. Het grijsgroene vlak is het gebied van 19 tot 21 graden. Eerst is er alleen de wens. Ga met **Volgende** door de stappen en kijk wat elke eis laat zien.",
+    "intro": "Twee thermostaten, A en B, houden dezelfde kamer 300 seconden op 20 graden. Het lichtpaarse vlak is het gebied van 19 tot 21 graden. Eerst is er alleen de wens dat de kamer lekker warm is. Ga met **Volgende** door de stappen en kijk wat elke eis laat zien.",
     "begrippen": [
       {
         "term": "Eis",
-        "uitleg": "Een afspraak waaraan een systeem moet voldoen en die je kunt meten: met een getal, een grens en een moment. Bijvoorbeeld: na 60 seconden hoogstens 2 seconden buiten 19 tot 21 graden."
+        "uitleg": "Iets wat een systeem moet halen en wat je kunt meten: met een getal, een grens en een moment. Bijvoorbeeld: na 60 seconden hoogstens 2 seconden buiten 19 tot 21 graden."
       },
       {
         "term": "Schakelen",
@@ -17,32 +17,32 @@
     "opdrachten": [
       {
         "vraag": "Kijk eerst naar de twee grafieken zonder eisen. Welke thermostaat is beter?",
-        "antwoord": "Dat is moeilijk te zeggen. Beide houden de kamer rond 20 graden. De wens \"lekker warm\" ziet het verschil niet."
+        "antwoord": "Dat is lastig te zeggen. Beide houden de kamer rond 20 graden. Met de wens \"lekker warm\" zie je geen verschil."
       },
       {
-        "vraag": "Stap 1: eis 1 zegt: na 60 seconden hoogstens 2 seconden buiten 19 tot 21 graden. Wat is de uitslag?",
-        "antwoord": "Beide zijn goed: allebei 0 seconden buiten dat gebied. Deze eis maakt het verschil niet duidelijk."
+        "vraag": "Ga naar stap 1. Eis 1: na 60 seconden hoogstens 2 seconden buiten 19 tot 21 graden. Halen A en B die eis?",
+        "antwoord": "Ja, allebei: 0 seconden buiten dat gebied. Deze eis laat dus nog geen verschil zien."
       },
       {
-        "vraag": "Stap 2: eis 2 zegt dat de verwarming hoogstens 40 keer mag schakelen in 300 seconden. Wat zie je?",
-        "antwoord": "Thermostaat A schakelt 21 keer: goed. Thermostaat B schakelt 115 keer: fout. B houdt de temperatuur even goed vast, maar schakelt veel te vaak."
+        "vraag": "Ga naar stap 2. Eis 2: de verwarming schakelt hoogstens 40 keer in 300 seconden. Welke thermostaat haalt die eis?",
+        "antwoord": "Alleen A: die schakelt 21 keer. B schakelt 115 keer. B houdt de temperatuur even goed vast, maar schakelt veel te vaak."
       },
       {
-        "vraag": "Waarom is een eis als \"hoogstens 40 keer schakelen\" nuttiger dan \"lekker warm\"?",
-        "antwoord": "Een eis heeft een getal, een grens en een moment, dus je kunt hem meten en een uitslag geven. Een wens kun je niet meten."
+        "vraag": "Waarom heb je meer aan \"hoogstens 40 keer schakelen\" dan aan \"lekker warm\"?",
+        "antwoord": "Die eis heeft een getal, een grens en een moment. Je kunt hem dus meten en zeggen of hij gehaald is."
       }
     ],
-    "kern": "Een goede eis is meetbaar: een getal, een grens en een moment. Met meerdere eisen zie je wat een wens verbergt."
+    "kern": "Een goede eis is meetbaar: een getal, een grens en een moment. Meetbare eisen laten zien wat een wens verbergt."
   },
   {
     "component": "Modelblad",
     "slug": "een-model-van-een-systeem",
     "titel": "Een model van een systeem",
-    "intro": "Voordat je een besturing programmeert, maak je een model op papier: een toestandsdiagram en een regelkring. Hier zie je dat voor een koelkastdeur die alarm moet geven als hij te lang openstaat. Links staat het toestandsdiagram, rechts de regelkring. Ga met **Volgende** door de stappen.",
+    "intro": "Het model van een koelkastdeur die alarm geeft als hij te lang openstaat. Links staat het toestandsdiagram, rechts de regelkring. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Toestandsdiagram",
-        "uitleg": "Een tekening van de toestanden waarin een systeem kan zijn (cirkels) en de gebeurtenissen die het van de ene naar de andere toestand brengen (pijlen met een voorwaarde)."
+        "uitleg": "Een tekening van de toestanden van een systeem (cirkels) en de pijlen ertussen. Op elke pijl staat de voorwaarde om naar de volgende toestand te gaan."
       },
       {
         "term": "Regelkring",
@@ -63,18 +63,18 @@
         "antwoord": "Dicht, open en alarm."
       },
       {
-        "vraag": "Stap 2: bij elke pijl staat een voorwaarde. Welke hoort bij de pijl van \"open\" naar \"alarm\", en waarom kan het programma die controleren?",
-        "antwoord": "\"60 s open\". Het programma kan dat meten met de klok. Elke pijl heeft een voorwaarde die de sensor of de klok kan zien."
+        "vraag": "Ga naar stap 2. Welke voorwaarde staat op de pijl van \"open\" naar \"alarm\"?",
+        "antwoord": "\"60 s open\". Het programma kan dat meten met de klok. Op elke pijl staat een voorwaarde die de sensor of de klok kan zien."
       },
       {
-        "vraag": "Stap 3: wat is de sensor, het programma, de actuator en het proces in de regelkring?",
-        "antwoord": "Sensor: de sensor die ziet of de deur open is. Programma: de regelaar. Actuator: de zoemer. Proces: de deur."
+        "vraag": "Ga naar stap 3. Wat is in de regelkring de sensor, de regelaar, de actuator en het proces?",
+        "antwoord": "Sensor: de sensor die ziet of de deur open is. Regelaar: het programma. Actuator: de zoemer. Proces: de deur."
       },
       {
-        "vraag": "Stap 4: wat is de verstoring, en waar hoort de deadline?",
-        "antwoord": "De verstoring is dat iemand de deur open laat staan: dat komt van buiten. De deadline (alarm binnen 60 s) hoort bij de overgang naar de toestand alarm."
+        "vraag": "Ga naar stap 4. Wat is de verstoring?",
+        "antwoord": "Iemand laat de deur open staan. Dat komt van buiten. De deadline, alarm binnen 60 s, hoort bij de pijl naar alarm."
       }
     ],
-    "kern": "Een model beschrijft eerst de toestanden en overgangen, dan de regelkring. Elke pijl heeft een voorwaarde die je kunt meten, en een verstoring komt van buiten."
+    "kern": "Een model laat de toestanden met hun pijlen zien en de regelkring. Op elke pijl staat een voorwaarde die je kunt meten."
   }
 ]

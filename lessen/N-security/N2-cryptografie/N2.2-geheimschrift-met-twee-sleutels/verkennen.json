@@ -3,19 +3,19 @@
     "component": "SleutelNet",
     "slug": "aantal-sleutels",
     "titel": "Sleutels voor veel mensen",
-    "intro": "Als elk tweetal een eigen geheime sleutel nodig heeft, groeit het aantal sleutels veel sneller dan het aantal mensen. Hier staan mensen in een cirkel, met een lijn voor elke gedeelde sleutel tussen twee mensen. Rechts staat hoeveel sleutels dat zijn. Klik op **Volgende** voor steeds meer mensen. Aan het eind zie je een andere aanpak: één sleutelpaar per persoon.",
+    "intro": "Hier staan mensen in een cirkel, met een lijn voor elke gedeelde sleutel tussen twee mensen; rechts staat hoeveel sleutels dat zijn. Klik op **Volgende** voor steeds meer mensen. Aan het eind zie je een andere aanpak: één sleutelpaar per persoon.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: bij 4 mensen, zijn dat 6 of 7 sleutels? Klik daarna naar 4 mensen.",
         "antwoord": "6. Elke twee mensen hebben één sleutel nodig: bij 3 mensen zijn dat 3 sleutels, bij 4 mensen 6, bij 5 mensen 10 en bij 6 mensen 15."
       },
       {
-        "vraag": "Hoeveel gedeelde sleutels zijn er bij 10 mensen? En wat zegt de som n maal (n min 1) gedeeld door 2?",
+        "vraag": "Hoeveel gedeelde sleutels zijn er bij 10 mensen?",
         "antwoord": "45. De som is 10 maal 9 gedeeld door 2. Elke persoon heeft een sleutel met alle anderen, en elk paar telt maar één keer."
       },
       {
-        "vraag": "Klik naar de stap met sleutelparen (10 mensen). Wat verandert er in het plaatje en in de getallen?",
-        "antwoord": "De lijnen zijn weg. Iedereen heeft één sleutelpaar (met P erop): 10 paren in plaats van 45 gedeelde sleutels. Het open slot staat in een openbaar boek."
+        "vraag": "Klik naar de stap met sleutelparen (10 mensen). Hoeveel sleutels zijn het nu?",
+        "antwoord": "10 sleutelparen in plaats van 45 gedeelde sleutels. De lijnen zijn weg: iedereen heeft één sleutelpaar (met P erop), en het open slot staat in een openbaar boek."
       },
       {
         "vraag": "Ga naar de laatste stap, 1000 mensen. Hoe groot is het verschil?",
@@ -47,7 +47,7 @@
     "component": "Valdeur",
     "slug": "heen-makkelijk-terug-moeilijk",
     "titel": "Heen makkelijk, terug moeilijk",
-    "intro": "Een open slot kan openbaar zijn omdat een bewerking de ene kant op makkelijk is en terug heel veel werk, behalve voor wie een geheim kent. Stel je een lijst van namen met een kluisnummer voor, gesorteerd op naam. Rechts staat hoeveel stappen je hoogstens nodig hebt, bij 40 namen en bij een miljoen namen. Klik op **Volgende** en vergelijk de richtingen.",
+    "intro": "Stel je een lijst van namen met een kluisnummer voor, gesorteerd op naam. Rechts staat hoeveel stappen je hoogstens nodig hebt, bij 40 namen en bij een miljoen namen. Klik op **Volgende** en vergelijk de twee zoekrichtingen.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel stappen heb je hoogstens nodig om bij een naam het nummer te vinden, bij 40 namen en bij een miljoen?",
@@ -90,7 +90,7 @@
     "component": "Hybride",
     "slug": "sleutelpaar-en-gedeelde-sleutel",
     "titel": "Hybride versleutelen",
-    "intro": "Versleutelen met een sleutelpaar is veilig voor mensen die elkaar niet kennen, maar traag. Met een gedeelde sleutel gaat het snel, maar je moet eerst veilig een sleutel afspreken. Daarom combineren computers de twee: hybride. In dit voorbeeld is een bestand 1000 stukjes groot en rekent een sleutelpaar per stukje 100 keer zoveel als een gedeelde sleutel. De balken tonen het rekenwerk in eenheden. Klik op **Volgende** voor de drie aanpakken.",
+    "intro": "Een sleutelpaar is veilig voor mensen die elkaar niet kennen, maar traag; een gedeelde sleutel is snel, maar moet eerst veilig worden afgesproken. In dit voorbeeld is een bestand 1000 stukjes groot en kost een sleutelpaar per stukje 100 keer zoveel rekenwerk. Klik op **Volgende** voor de drie aanpakken.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat kies je, alles met het sleutelpaar of alles met een gedeelde sleutel? Klik daarna.",
@@ -101,7 +101,7 @@
         "antwoord": "Hoe spreek je die sleutel af met iemand die je niet kent? Dat kan niet veilig zonder iets extra."
       },
       {
-        "vraag": "Ga naar de laatste rij: hybride. Hoeveel rekenwerk is dat, en waarom?",
+        "vraag": "Ga naar de laatste rij: hybride. Hoeveel rekenwerk is dat?",
         "antwoord": "1100 eenheden: 100 voor één sleutelpaar-stap en 1000 maal 1 voor de rest. Je spreekt de sleutel af met het sleutelpaar en versleutelt de rest met de gedeelde sleutel."
       }
     ],

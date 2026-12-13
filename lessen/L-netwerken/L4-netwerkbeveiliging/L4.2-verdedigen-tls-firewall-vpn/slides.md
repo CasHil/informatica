@@ -67,7 +67,7 @@ Wens van de school: iedereen mag de beveiligde site (443) zien. Alleen 10.0.0.5 
 
 <!--
 ONTDEKKEN (0:04 tot 0:09). Tweetallen, drie minuten, op het wisbordje of papier: schrijf per pakketje toelaten of blokkeren, en schrijf daarna de regels die jullie gebruikten.
-Ik lees de wens van de school voor. De adressen zijn verzonnen voorbeelden (reservebereiken uit RFC 5737 en een intern adres).
+Ik lees de wens van de school voor. De adressen zijn voorbeeldadressen (reservebereiken uit RFC 5737 en een intern adres).
 Daarna klik ik de zes besluiten één voor één en laat ik de klas eerst hun eigen besluit tonen.
 Vragen die ik stel: "Welke regel gebruikte je bij 4?" "Wat doe je met een pakketje waar je geen regel voor hebt?" "Staat 'blokkeren' of 'toelaten' onderaan?"
 Ik zoek: regels over Van en poort, als lijst, en de regel die zegt "al het andere blokkeren".
@@ -269,16 +269,16 @@ Heeft minder dan 80% het goed, dan doen we 1d samen. Het zelfstandig werken word
 
 - Wat: opdracht 2a-d en 3
 - Hoe: alleen; eerste twee minuten geen hulp
-- Hulp: hulpkaart, dan je buur, dan ik
-- Klaar? 2e, of 5 met computer
+- Hulp: eerst je buur, dan ik
+- Klaar? 2e tot en met 2g, of 5 met computer
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst 1d samen met de klas.
-Ik zeg de zes punten: wat (opdracht 2a tot en met 2d en 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (2e, of 5 met een computer).
+Ik zeg de zes punten: wat (opdracht 2a tot en met 2d en 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (2e tot en met 2g, of 5 met een computer).
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
-Huiswerk: havo opdracht 2e en 4 (ongeveer 6 minuten); vwo opdracht 2e, 4 en 6 (ongeveer 12 minuten). Opdracht 5 is extra en heeft een computer nodig.
+Huiswerk: havo opdracht 2e tot en met 2g en 4 (ongeveer 6 minuten); vwo opdracht 2e tot en met 2g, 4 en 6 (ongeveer 12 minuten). Opdracht 5 is extra en heeft een computer nodig.
 -->
 
 ---

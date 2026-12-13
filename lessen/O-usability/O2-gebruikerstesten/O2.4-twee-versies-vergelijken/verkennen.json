@@ -3,7 +3,7 @@
     "component": "Identiek",
     "slug": "toeval-in-testresultaten",
     "titel": "Toeval in testresultaten",
-    "intro": "Je test twee versies van een knop, A en B, en kijkt welke vaker lukt. Maar een verschil in de uitkomst hoeft niet te betekenen dat de ene versie beter is. Hier zijn A en B **precies dezelfde knop**. Bij elke test doen 10 gebruikers per versie mee, en het aantal gevulde stippen is het aantal dat de taak haalt. Daarna wordt de hele test steeds opnieuw gedaan. Voorspel steeds: is B beter? Ga met **Volgende** naar meer rondes. In het staafdiagram is geel: B minstens 2 hoger. Donker: A minstens 2 hoger.",
+    "intro": "Versie A en B zijn hier **precies dezelfde knop**, elk getest met 10 gebruikers; een gevulde stip is een gebruiker bij wie de taak lukt. Voorspel steeds of B beter is, en ga met **Volgende** naar meer rondes. In het staafdiagram is geel: B minstens 2 hoger, en donker: A minstens 2 hoger.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",
@@ -43,7 +43,7 @@
     "dia": 9,
     "slug": "de-schudtest",
     "titel": "De schudtest",
-    "intro": "Je hebt twee versies van een app getest met 20 gebruikers per versie: A haalt 12, B haalt 16. Het verschil B min A is +4. Maar kan dat toeval zijn? Dat controleer je met een schudtest: je gooit alle gebruikers op één hoop, alsof er geen verschil is tussen A en B, en deelt ze opnieuw in tweeën. Dat herhaal je heel vaak en je kijkt hoe vaak toeval alleen zo'n verschil geeft. Ga met **Volgende** door de stappen.",
+    "intro": "Bij 20 gebruikers per versie haalt A 12 en B 16: B min A is +4. In een schudtest gooi je alle gebruikers in één pot, alsof A en B niet verschillen, en deel je ze steeds opnieuw in tweeën. Ga met **Volgende** door de stappen en kijk hoe vaak toeval alleen zo'n verschil geeft.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",
@@ -99,13 +99,13 @@
         "antwoord": "In 37 van de 1000 rondes, ongeveer 4%. Hoe groter het verschil, hoe zeldzamer het door toeval komt."
       }
     ],
-    "kern": "De schudtest laat zien hoe vaak toeval alleen een even groot verschil geeft. Gebeurt dat vaak, dan bewijst je verschil niets. Gebeurt dat zelden, dan is het waarschijnlijk echt."
+    "kern": "De schudtest laat zien hoe vaak toeval alleen een even groot verschil geeft. Gebeurt dat in 5% van de rondes of minder, dan is het verschil aangetoond."
   },
   {
     "component": "Groepsgrootte",
     "slug": "hoeveel-gebruikers-heb-je-nodig",
     "titel": "Hoeveel gebruikers heb je nodig",
-    "intro": "Je vergelijkt twee versies van een app, A en B. Hoe zeker ben je dat een verschil geen toeval is? Dat hangt af van het aantal gebruikers. Hier is het verschil steeds hetzelfde: versie A haalt 60% en versie B haalt 80%. Alleen het aantal gebruikers per versie verandert. De balk met het getal is de kans dat toeval alleen zo'n verschil geeft. De gele lijn is 5%. Voorspel het getal bij de volgende rij en klik dan op **Volgende**.",
+    "intro": "Versie A haalt steeds 60% en versie B 80%; alleen het aantal gebruikers per versie verandert. Het getal bij elke balk is de kans dat toeval alleen zo'n verschil geeft, en de gele lijn is 5%. Voorspel het getal bij de volgende rij en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Twee versies vergelijken",
@@ -133,9 +133,9 @@
       },
       {
         "vraag": "Bij welke aantallen valt de kans onder de gele lijn van 5%?",
-        "antwoord": "Bij 50 en bij 100 per versie. Pas dan is het verschil waarschijnlijk niet alleen toeval."
+        "antwoord": "Bij 50 en bij 100 per versie. Pas dan is het verschil aangetoond."
       }
     ],
-    "kern": "Meer gebruikers maakt het verschil niet groter, maar maakt je zekerder dat het niet door toeval komt. Met weinig gebruikers kun je een echt verschil niet van toeval onderscheiden."
+    "kern": "Meer gebruikers maakt het verschil niet groter, maar wel zekerder. Met weinig gebruikers kun je een echt verschil niet van toeval onderscheiden."
   }
 ]

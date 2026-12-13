@@ -248,16 +248,16 @@ Heeft minder dan 80% het goed, dan laat ik slide 11 nog een keer zien en vraag i
 
 - Wat: stap 1, 2 en 3
 - Hoe: tweetal, eerste twee minuten zonder hulp
-- Vast? Hulpkaart, buurtweetal, dan ik
-- Klaar? Logboek, daarna extra opdracht
+- Vast? Eerst het buurtweetal, dan ik
+- Klaar? Logboek, vwo ook stap 4
 
 <Timer :minuten="19" />
 
 <!--
 PRACTICUM (0:27 tot 0:46). Begin pas als controle 2 en 3 goed gingen. Zo niet, dan doe ik eerst één voorbeeld klassikaal.
-Ik zeg de zes punten: wat (stap 1, 2 en 3 met het eigen sjabloon), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buurtweetal, ik), het werk (mijlpaal 3 door het buurtweetal, mijlpaal 4 door mij, de rest is huiswerk) en klaar (het logboek, daarna een extra opdracht voor wie sneller klaar is).
+Ik zeg de zes punten: wat (stap 1, 2 en 3 met het eigen sjabloon), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het buurtweetal, dan ik), het werk (mijlpaal 3 door het buurtweetal, mijlpaal 4 door mij, de rest is huiswerk) en klaar (het logboek; vwo doet ook stap 4, de ronde onderzoeken).
 Ik loop rond met vragen over de aanpak: "Hoe weet je dat deze regel bij die pijl hoort?" en "Hoe controleer je dat?".
-Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; zie het lesplan).
+Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; de vragen staan in de antwoorden).
 Tijdcontrole: om 0:34 heeft elk tweetal het sjabloon ingevuld en draait scenario 0; om 0:40 begint elk tweetal aan de testtabel; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
 

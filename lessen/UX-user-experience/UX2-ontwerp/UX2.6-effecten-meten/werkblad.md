@@ -2,79 +2,85 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo gebruik je de schudtest.** Je kent hem uit O2.4. Gebruik `schudtest.py` voor uitkomsten als gelukt of niet (nullen en enen), en `schudscores.py` voor cijfers. Bovenin het bestand verander je alleen de getallen. De uitvoer wijkt bij elke run een beetje af; dat hoort. Ligt de toevalskans onder 5% (0,05), dan is het verschil aangetoond; anders is het niet aangetoond.
 
-Alle apps (Fitrun, Dommel), getallen en gebruikers op dit blad zijn verzonnen. Je gebruikt de schudtest uit O2.4: `schudtest.py` voor uitkomsten als geslaagd of niet (nullen en enen) en `schudscores.py` voor cijfers. Bovenin die bestanden verander je alleen de getallen. Een uitvoer wijkt bij elke run een beetje af; dat hoort.
+## Opdracht 1: kies de beste versie van Fitrun
 
-## Opdracht 1: Fitrun, welke versie is beter? (in de les)
+Versie A: na de proefweek loopt het abonnement stil door. Versie B: een melding op dag 6, en opzeggen met één tik. Elke versie heeft 200 gebruikers.
 
-Versie A: stil abonnement na de proefweek. Versie B: een melding op dag 6, opzeggen met één tik. 200 gebruikers per versie. Schrijf per maat op welke versie je kiest.
+**a.** Schrijf per maat op welke versie je kiest.
 
-| maat | A | B | jouw keuze (A of B) |
+| Maat | A | B | Jouw keuze (A of B) |
 | --- | --- | --- | --- |
-| abonnee na dag 8 (van 200) | 124 | 82 | |
-| cijfer na 30 dagen (10 gebruikers per versie) | 2,9 | 3,8 | |
-| abonnee na dag 60 (van 200) | 54 | 62 | |
+| Abonnee na dag 8 (van 200) | 124 | 82 | |
+| Cijfer na 30 dagen (10 gebruikers per versie) | 2,9 | 3,8 | |
+| Abonnee na dag 60 (van 200) | 54 | 62 | |
 
-**Waarom is de winnaar niet steeds dezelfde?** ...........................................................................
+**b.** Waarom wint niet steeds dezelfde versie? ...........................................................................
 
-## Opdracht 2: Dommel test twee herinneringen (begeleide inoefening)
+## Opdracht 2: vergelijk de cijfers van Dommel
 
-Gebruikers gaven na een week een cijfer van 1 tot 5 voor "ik voel me uitgerust". Dezelfde schudtest als in O2.4, nu met cijfers.
+Dommel test twee herinneringen. Na een week gaven gebruikers een cijfer van 1 tot 5 voor "ik voel me uitgerust".
 
-| | cijfers van 10 gebruikers | som |
+| | Cijfers van 10 gebruikers | Som |
 | --- | --- | --- |
 | A | 3 3 2 4 3 3 4 2 3 4 | |
 | B | 3 4 3 4 3 4 3 4 3 4 | |
 
-**a.** Reken de sommen uit en het verschil (B min A): ........
+**a.** Reken de twee sommen uit. Hoe groot is het verschil (B min A)? ........
 
-**b.** Voorspel: is de toevalskans groter of kleiner dan 5% (0,05)? ........
+**b.** Voorspel: is de toevalskans groter of kleiner dan 5%? ........
 
-**c.** Draai `schudscores.py` met deze getallen. Toevalskans: ........
+**c.** Zet deze cijfers in `schudscores.py` en draai het. Toevalskans: ........
 
-**d.** (uitleggen) Schrijf de conclusie in één zin. Gebruik "aangetoond" of "niet aangetoond".
+**d.** Schrijf de conclusie in één zin. Gebruik "aangetoond" of "niet aangetoond".
 
 .....................................................................................................................
 
-## Opdracht 3: Fitrun, drie maten (zelfstandig)
+## Opdracht 3: test de drie maten van Fitrun
 
-**a.** Draai `schudscores.py` met de standaardgetallen bovenin (A en B, de cijfers na 30 dagen). Toevalskans: ........ Conclusie: ........................
+**a.** Draai `schudscores.py` met de getallen die er al in staan: de cijfers na 30 dagen. Toevalskans: ........ Conclusie: ........................
 
-**b.** Abonnee na dag 60: draai `schudtest.py` met GROEP = 200, GELUKT_A = 54, GELUKT_B = 62. Toevalskans: ........ Conclusie: ........................
+**b.** Test de abonnees na dag 60. Draai `schudtest.py` met GROEP = 200, GELUKT_A = 54 en GELUKT_B = 62. Toevalskans: ........ Conclusie: ........................
 
-**c.** Abonnee na dag 8. A had 124 abonnees en B 82. De test kijkt of B minstens zo veel hoger is dan A. Je wilt weten of **A** hoger is, dus draai je de versies om: GELUKT_A = 82 en GELUKT_B = 124. Toevalskans: ........ Conclusie: ........................
+**c.** Test de abonnees na dag 8: A had er 124, B 82. De test kijkt of B hoger is dan A, maar jij wilt weten of A hoger is. Draai de versies dus om: GELUKT_A = 82 en GELUKT_B = 124. Toevalskans: ........ Conclusie: ........................
 
-(uitleggen) Wat gebeurt er als je de versies niet omdraait? ..............................................................
+**d.** Wat gebeurt er als je de versies niet omdraait? Leg uit waarom. ..............................................................
 
-## Opdracht 4: het besluit voor Fitrun (basis, in de les)
+Maak in de les opdracht 4 of opdracht 5; je docent zegt welke. De andere maak je thuis.
 
-Hoofdmaat: abonnee na dag 60. Tegenmaat: het cijfer na 30 dagen. Schrijf het besluit in drie zinnen.
+> **Hoofdmaat en tegenmaat.** De **hoofdmaat** meet het echte doel. De **tegenmaat** meet iets wat niet slechter mag worden. Je kiest ze allebei vóór de test.
+
+## Opdracht 4: neem een besluit voor Fitrun
+
+De hoofdmaat is abonnee na dag 60. De tegenmaat is het cijfer na 30 dagen. Schrijf je besluit in drie zinnen.
 
 1. De hoofdmaat laat zien dat ......................................................................
 2. De tegenmaat laat zien dat .....................................................................
 3. Ik besluit .............................. omdat ....................................................
 
-## Opdracht 5: twintig maten (verdieping, in de les; basis thuis)
+## Opdracht 5: meet twintig dingen tegelijk
 
 Een team meet 20 verschillende dingen aan twee versies die precies hetzelfde zijn. Ze noemen een uitkomst "aangetoond" als de toevalskans onder 5% ligt.
 
 **a.** Hoeveel "aangetoonde" verschillen verwacht je gemiddeld, ook al zijn de versies gelijk? ........
 
-**b.** Hoe groot is de kans op minstens één "aangetoond" verschil? (Tip: de kans dat een maat niet onder 5% valt is 0,95. Bereken 0,95 tot de macht 20 en trek van 1 af.) ........
+**b.** Hoe groot is de kans op minstens één "aangetoond" verschil? De kans dat één maat niet onder 5% valt, is 0,95. Bereken 0,95 tot de macht 20 en trek dat van 1 af. ........
 
-**c.** Het team kiest na afloop de maat met de mooiste uitslag. Wat gaat daar mis, en wat doe je vooraf om dat te voorkomen?
+**c.** Het team kiest na afloop de maat met de mooiste uitslag. Wat gaat daar mis? ........................................................
 
-.....................................................................................................................
+**d.** Wat doe je vooraf om dat te voorkomen? ........................................................
 
-## Opdracht 6: maten voor een app die jij kent (huiswerk)
+## Opdracht 6: kies maten voor een app die jij gebruikt
 
-Kies een app die je gebruikt en drie effecten die een ontwerpkeuze kan hebben (denken, doen, voelen). Kies per effect een maat en schrijf op wat die maat niet laat zien. Kies daarna een hoofdmaat en een tegenmaat voor een ontwerpverandering. Ongeveer 4 minuten.
+Deze opdracht maak je thuis. Kies een app en een ontwerpkeuze in die app.
 
-| effect | maat | wat laat de maat niet zien? |
+**a.** Kies per soort effect een maat, en schrijf op wat die maat niet laat zien.
+
+| Effect | Maat | Wat laat de maat niet zien? |
 | --- | --- | --- |
-| denken | | |
-| doen | | |
-| voelen | | |
+| Denken | | |
+| Doen | | |
+| Voelen | | |
 
-Hoofdmaat: ........................ Tegenmaat: ........................
+**b.** Welke maat is je hoofdmaat, en welke je tegenmaat? Hoofdmaat: ........................ Tegenmaat: ........................

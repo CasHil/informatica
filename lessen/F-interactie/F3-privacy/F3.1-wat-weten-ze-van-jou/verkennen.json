@@ -3,27 +3,27 @@
     "component": "DataLagen",
     "slug": "profielen-uit-losse-gegevens",
     "titel": "Profielen uit losse gegevens",
-    "intro": "Een los gegeven over jou, zoals je rooster of een aankoop, lijkt onschuldig. Maar wie er meer bij zoekt en ze combineert, kan er dingen uit afleiden die niemand opschreef. Dat afgeleide beeld heet een **profiel**. Daan is een verzonnen leerling. Links zie je zijn week, verdeeld in dagen en dagdelen. Rechts staat een kaart met wat je over hem weet. Het begint met alleen zijn rooster. Klik op **Volgende**: bij elke klik komt er een soort gegevens bij. Kijk wat je steeds meer over Daan kunt zeggen.",
+    "intro": "Links zie je de week van Daan en rechts wat je over hem weet, eerst alleen zijn rooster. Klik op **Volgende**: bij elke klik komt er een soort gegevens bij. Wat kun je nu over Daan zeggen?",
     "opdrachten": [
       {
         "vraag": "Kijk eerst alleen naar het rooster. Wat weet je over Daan, en wat niet?",
         "antwoord": "Hij zit op het Lindehof in 4 havo, en op woensdag is zijn les uit om 12:30. Verder weet je niets: niet waar hij woont of wat hij doet buiten school."
       },
       {
-        "vraag": "Klik naar stap 1, de plekken. Wat kun je er nu bij zeggen?",
+        "vraag": "Ga naar stap 1, de plekken. Wat kun je nu zeggen?",
         "antwoord": "Hij slaapt in Oostwijk, zit woensdagavond in de sporthal en vrijdagavond ver weg. Nu weet je ook waar hij woont en waar hij 's avonds is."
       },
       {
-        "vraag": "Klik naar stap 2, de aankopen. Welke dingen kun je er nu bij verbinden, bijvoorbeeld op woensdag en donderdag?",
-        "antwoord": "Woensdag koopt hij sportdrank (sporthal), donderdag zalf (praktijk): hij sport, en misschien heeft hij een blessure. Vrijdag koopt hij een concertkaartje."
+        "vraag": "Ga naar stap 2, de aankopen. Wat kun je verbinden, bijvoorbeeld op woensdag en donderdag?",
+        "antwoord": "Woensdag koopt hij sportdrank (sporthal) en donderdag zalf (praktijk): hij sport, en misschien heeft hij een blessure. Vrijdag koopt hij een concertkaartje."
       },
       {
-        "vraag": "Klik naar stap 3. Welke drie dingen leidt het systeem af, en kreeg Daan ooit te horen dat dit gebeurt?",
-        "antwoord": "Hij woont in Oostwijk, sport (met een blessure) en is vrijdagavond waarschijnlijk weg. Geen van die gegevens was opgeschreven: ze zijn afgeleid uit losse stukjes."
+        "vraag": "Ga naar stap 3. Welke drie dingen leidt het systeem af?",
+        "antwoord": "Hij woont in Oostwijk, hij sport (misschien met een blessure) en hij is vrijdagavond waarschijnlijk weg. Niets daarvan stond in de gegevens: het is afgeleid uit losse stukjes."
       },
       {
-        "vraag": "Is één soort gegevens al voldoende om dit te weten? Waarom werkt het samen veel sterker?",
-        "antwoord": "Nee. Alleen het rooster of alleen de aankopen zegt weinig. Pas door de lagen te combineren (rooster, plekken en aankopen) krijg je een profiel."
+        "vraag": "Is één soort gegevens al genoeg om dit te weten?",
+        "antwoord": "Nee. Alleen het rooster of alleen de aankopen zegt weinig. Pas als je rooster, plekken en aankopen combineert, krijg je een profiel."
       }
     ],
     "kern": "Losse gegevens lijken onschuldig, maar samen geven ze een profiel. Wie rooster, plekken en aankopen combineert, kan dingen afleiden die niemand je vertelde.",
@@ -48,23 +48,23 @@
     "component": "DataSoorten",
     "slug": "tabel-of-tekst",
     "titel": "Gestructureerde data en tekst",
-    "intro": "Gegevens kunnen in een vaste vorm staan, zoals een tabel met kolommen. Dat heet **gestructureerd**. Ze kunnen ook los staan, als gewone tekst, foto of spraak. Dat heet **ongestructureerd**. Je ziet dezelfde feiten over vier verzonnen klanten, eerst als tabel en daarna als berichten. De vraag is steeds: wie kocht een tent? Klik op **Volgende** om de vorm te wisselen.",
+    "intro": "Gegevens in een vaste vorm, zoals een tabel met kolommen, heten **gestructureerd**. Gewone tekst, foto's en spraak heten **ongestructureerd**. Je ziet dezelfde feiten over vier klanten, eerst als tabel en dan als berichten; klik op **Volgende** om te wisselen.",
     "stappen": 2,
     "opdrachten": [
       {
-        "vraag": "Bekijk de tabel. Hoe vind je wie een tent kocht, en hoeveel zijn het?",
-        "antwoord": "Kijk in de kolom koopt. Drie klanten kochten een tent: Mila, Lotte en Daan."
+        "vraag": "Bekijk de tabel. Hoeveel klanten kochten een tent?",
+        "antwoord": "Drie: Mila, Lotte en Daan. Je ziet het in de kolom koopt."
       },
       {
-        "vraag": "Klik naar stap 1 en zoek in de berichten naar het woord tent. Hoeveel kopers vind je, en wie mis je?",
+        "vraag": "Ga naar stap 1 en zoek in de berichten naar het woord tent. Hoeveel kopers vind je?",
         "antwoord": "Twee: Mila en Lotte. Daan kocht ook een tent, maar schreef 'een onderkomen voor het festival'. Het woord tent staat er niet."
       },
       {
         "vraag": "Waarom is het zoeken in tekst lastiger dan in een tabel?",
-        "antwoord": "Een tabel heeft vaste kolommen, dus de computer weet waar hij moet kijken. Tekst heeft geen vaste plek voor een gegeven en mensen schrijven alles anders op."
+        "antwoord": "Een tabel heeft vaste kolommen, dus de computer weet waar hij moet kijken. In tekst heeft een gegeven geen vaste plek, en iedereen schrijft het anders op."
       }
     ],
-    "kern": "Gestructureerde data staat in een vaste vorm en is makkelijk te tellen. Ongestructureerde data (tekst, foto's, spraak) heeft geen vaste vorm en moet eerst worden uitgelezen. Big data is zeer veel van beide soorten bij elkaar.",
+    "kern": "Gestructureerde gegevens hebben een vaste vorm en zijn makkelijk te tellen. Ongestructureerde gegevens moet een programma eerst uitlezen; big data is heel veel van beide soorten bij elkaar.",
     "begrippen": [
       {
         "term": "Big data",
@@ -76,11 +76,11 @@
     "component": "Voorspeller",
     "slug": "gedrag-voorspellen",
     "titel": "Gedrag voorspellen met big data",
-    "intro": "Een webwinkel wil weten wat een klant straks gaat doen. Elk los gegeven zegt daar weinig over. Maar als je veel gegevens over dezelfde persoon combineert, gaat de kans dat de voorspelling klopt stap voor stap omhoog. Dat is **gedrag voorspellen**. Mila is een verzonnen klant. Klik op **Volgende**: er komt steeds een gegeven bij en je ziet hoe de kans op kamperen verandert. De getallen zijn verzonnen, de manier van rekenen is echt.",
+    "intro": "Een webwinkel wil weten of Mila gaat kamperen. Klik op **Volgende**: er komt steeds een gegeven over Mila bij, en je ziet hoe de kans verandert. De getallen zijn een rekenvoorbeeld, de manier van rekenen is echt.",
     "stappen": 4,
     "opdrachten": [
       {
-        "vraag": "Welk gegeven geeft alleen de hoogste kans op kamperen, en hoe hoog is die?",
+        "vraag": "Welk gegeven geeft in zijn eentje de hoogste kans op kamperen?",
         "antwoord": "Het weer in de Ardennen opzoeken: 24%. Dat is nog ver van zeker."
       },
       {
@@ -88,11 +88,11 @@
         "antwoord": "88%. Geen van de gegevens alleen komt boven de 24%."
       },
       {
-        "vraag": "Is 88% een feit? Wat betekent het voor de klanten die het niet zijn?",
+        "vraag": "Is 88% een feit?",
         "antwoord": "Nee, het is een kans: bij 12 van de 100 klanten met dit patroon is de voorspelling fout. Die klanten krijgen reclame die niet bij hen past."
       }
     ],
-    "kern": "Een voorspelling uit big data komt uit het combineren van veel kleine gegevens. Geen gegeven alleen zegt het, samen wel, en het blijft een kans en geen zekerheid.",
+    "kern": "Een voorspelling uit big data ontstaat door veel kleine gegevens te combineren. Samen zeggen ze meer dan elk apart, maar het blijft een kans en geen zekerheid.",
     "begrippen": [
       {
         "term": "Kans",

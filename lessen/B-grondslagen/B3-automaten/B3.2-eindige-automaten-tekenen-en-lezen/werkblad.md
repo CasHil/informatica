@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo teken je een automaat.** Een tekening van een automaat heeft een **cirkel** per toestand, een **pijl** per overgang met een **label** (de invoer), en een **pijl van nergens** naar de begintoestand.
 
-Een tekening van een automaat heeft een **cirkel** per toestand, een **pijl** per overgang met een **label** (de invoer), en een **pijl van nergens** naar de begintoestand.
-
-## Opdracht 1: de lamp tekenen
+## Opdracht 1: teken de lamp
 
 De lamp begint uit.
 
@@ -16,7 +14,7 @@ De lamp begint uit.
 | zacht | fel | uit |
 | fel | uit | uit |
 
-**a.** Teken de automaat in het vak hieronder. Begin met de cirkels en de beginpijl. Ik doe de rij uit voor, wij doen zacht samen, en jij doet fel zelf.
+**a.** Teken de automaat in het vak hieronder. Begin met de cirkels en de beginpijl. De rijen uit en zacht doen we samen; de rij fel teken je zelf.
 
 &nbsp;
 
@@ -26,11 +24,13 @@ De lamp begint uit.
 
 &nbsp;
 
-**b.** Controle: hoeveel toestanden en symbolen? ........ keer ........ is ........ overgangen. Tel nu de labels bij alle pijlen in je tekening: ........
+**b.** Hoeveel overgangen moet je tekening hebben? ........ toestanden keer ........ symbolen is ........ overgangen.
 
-**c.** Volg met je vinger: kort, kort, lang, kort. Waar eindig je? ..................
+**c.** Tel de labels bij alle pijlen in je tekening. Klopt dat met b? ........
 
-## Opdracht 2: de spelfiguur lezen (havo)
+**d.** Volg met je vinger: kort, kort, lang, kort. Waar eindig je? ..................
+
+## Opdracht 2: lees de spelfiguur (havo)
 
 Een spelfiguur is gezond, gewond of dood. De invoer is **raak** of **genees**.
 
@@ -44,11 +44,11 @@ Een spelfiguur is gezond, gewond of dood. De invoer is **raak** of **genees**.
 | gewond | | |
 | dood | | |
 
-**b.** De spelfiguur begint gezond. Invoer: raak, genees, raak, raak. Waar eindig je? ..................
+**b.** De spelfiguur begint gezond. De invoer is raak, genees, raak, raak. Waar eindig je? ..................
 
-**c.** Invoer: raak, genees, genees, raak. Waar eindig je? ..................
+**c.** De invoer is raak, genees, genees, raak. Waar eindig je? ..................
 
-**d.** Wat is de kortste rij invoer waarmee de spelfiguur dood is? ..................
+**d.** Schrijf de kortste rij invoer op waarna de spelfiguur dood is. ..................
 
 ## Opdracht 3: zoek de fout
 
@@ -56,7 +56,7 @@ Bij beide tekeningen hoort een spelfiguur met de symbolen raak en genees, en dri
 
 ![Tekening A](figuren/fout1.svg)
 
-**a.** Tekening A. Tel per cirkel de symbolen op de pijlen die eruit gaan.
+**a.** Tel bij tekening A per cirkel de symbolen op de pijlen die eruit gaan.
 
 | Cirkel | symbolen op de pijlen die eruit gaan |
 | --- | --- |
@@ -64,21 +64,21 @@ Bij beide tekeningen hoort een spelfiguur met de symbolen raak en genees, en dri
 | gewond | |
 | dood | |
 
-Wat ontbreekt? ..................................................
+**b.** Wat ontbreekt er in tekening A? ..................................................
 
 ![Tekening B](figuren/fout2.svg)
 
-**b.** Tekening B. Tel opnieuw per cirkel. Wat is er mis? ..................................................
+**c.** Tel bij tekening B opnieuw per cirkel. Wat is er mis? ..................................................
 
-**c.** Hoeveel overgangen moet een compleet diagram met drie toestanden en twee symbolen hebben? ........ Hoeveel zie je in A? ........ En in B? ........
+**d.** Hoeveel overgangen moet een compleet diagram met drie toestanden en twee symbolen hebben? ........ Hoeveel zie je in A? ........ En in B? ........
 
-## Opdracht 4: de koffieautomaat ontwerpen (vwo)
+## Opdracht 4: ontwerp de koffieautomaat (vwo)
 
 Een koffieautomaat neemt munten van 10 of 20 cent. Bij 30 cent of meer is hij **klaar**, en dan blijft hij klaar, wat je er ook in gooit. Je hebt vier toestanden: **0** (begin), **10**, **20** en **klaar**. De invoer is **10** of **20**.
 
 **a.** Hoeveel overgangen moet je tekening hebben? ........
 
-**b.** Maak eerst de tabel.
+**b.** Vul de tabel in.
 
 | Toestand | 10 | 20 |
 | --- | --- | --- |
@@ -89,11 +89,11 @@ Een koffieautomaat neemt munten van 10 of 20 cent. Bij 30 cent of meer is hij **
 
 **c.** Teken de automaat op een los blaadje of achterop. Voeg waar het kan pijlen samen met één label met een komma.
 
-**d.** Jij gooit 20, 10, 10. Waar eindig je? ..................
+**d.** Je gooit 20, 10, 10. Waar eindig je? ..................
 
 **e.** Welke rijen van twee munten brengen je in klaar? ..................
 
-## Opdracht 5: tellen
+## Opdracht 5: tel de overgangen
 
 **a.** Een automaat heeft vijf toestanden en de symbolen a, b en c. Hoeveel overgangen moet hij hebben? ..................
 
@@ -103,6 +103,12 @@ Een koffieautomaat neemt munten van 10 of 20 cent. Bij 30 cent of meer is hij **
 
 ..................................................................................
 
-## Opdracht 6: bedenk er zelf een (extra, huiswerk)
+## Opdracht 6: bedenk er zelf een (extra)
 
-Kies een apparaat (een deurslot, een verwarming, een spelletje) met drie toestanden en twee soorten invoer. Maak de tabel en teken de automaat. Laat iemand thuis een rij van vier invoeren volgen en kijk of jullie in dezelfde toestand eindigen.
+Kies een apparaat met drie toestanden en twee soorten invoer, zoals een deurslot, een verwarming of een spelletje.
+
+**a.** Maak de overgangstabel.
+
+**b.** Teken de automaat.
+
+**c.** Laat iemand thuis met je tekening een rij van vier invoeren volgen. Eindigen jullie in dezelfde toestand?

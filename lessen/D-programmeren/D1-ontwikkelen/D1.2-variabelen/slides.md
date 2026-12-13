@@ -358,13 +358,13 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3a klassikaal op het bord voo
 # Nu jij: werk verder op het werkblad
 
 - Havo: 3 en 4a
-- Vwo: 3b, 3c, 4c, 5a, 5b
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vwo: 3b tot 3d, 4c, 4d en 5a tot 5d
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 3a. Klaar? Opdracht 6.
+Lastig? Begin met 3a. Klaar? Begin aan opdracht 6.
 
 </div>
 
@@ -372,7 +372,7 @@ Lastig? Begin met 3a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:43). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Opdracht 3 en 4 zijn op papier. Wie wil controleren, typt het programma daarna over en voert het uit (startroutine uit D1.1).
 Ik loop eerst langs de leerlingen die bij controle 1 of 4 fout zaten. Ik laat ze vakjes tekenen en hardop "wordt" zeggen. Wie onder de balk zat, werkt eerst met mij aan opdracht 3a. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 6 (eigen programma op de computer) is huiswerk voor wie er in de les niet aan toekomt.

@@ -12,184 +12,178 @@
 | **Volgende les** | K1.2 Waarheidstabellen en formules vereenvoudigen |
 | **Voorkennis** | `and`, `or` en `True`/`False` in Python (D1.6); een bit is 1 of 0 en een tabel telt binair op (C4.1); de processor rekent met bits (E1.2) |
 
-**Aanname over de buren.** Dit is de eerste les van het thema; ik stel hier de kernwoorden vast: waarheidstabel, AND, OR, NOT, formule, operator, 1 en 0 (voor waar en onwaar), en de rijvolgorde 00, 01, 10, 11. K1.2 bouwt hierop (drie variabelen, gelijke formules, De Morgan). K2.1 laat zien dat elke operator een poort is. De les noemt XOR niet; opdracht 4b laat de formule voor "precies één van de twee" zien zonder naam, zodat K2.2 er een naam aan kan geven. Ik neem aan dat E1.2 en E1.3 laten zien dat een processor opdrachten uitvoert; hier gebruik ik alleen dat een computer met bits (1 en 0) werkt.
-
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. voor AND, OR en NOT **uitleggen** wanneer de uitkomst 1 is en de waarheidstabel invullen (begrijpen). Je laat het zien door de drie tabellen in te vullen en de regel in één zin te zeggen;
-2. de uitkomst van een formule met twee variabelen en hoogstens drie operatoren **uitrekenen** voor gegeven waarden, met de voorrang NOT, AND, OR en haakjes eerst (toepassen). Je laat het zien door elke tussenstap op te schrijven;
-3. de waarheidstabel van zo'n formule **opstellen**, met een kolom per tussenstap (toepassen). Je laat het zien door een tabel te maken met een tussenkolom per operator.
+1. voor AND, OR en NOT **uitleggen** wanneer de uitkomst 1 is (begrijpen). Je laat het zien door de drie tabellen in te vullen en de regel in één zin te zeggen.
+2. een formule met twee variabelen en hoogstens drie operatoren **uitrekenen** voor gegeven waarden, met haakjes eerst en dan NOT, AND, OR (toepassen). Je laat het zien door elke tussenstap op te schrijven.
+3. de waarheidstabel van zo'n formule **opstellen** (toepassen). Je laat het zien met een tussenkolom per operator.
 
-Waarom dit ertoe doet: een processor rekent met 1 en 0 en met niets anders. Elke schakeling in een chip is een AND, OR of NOT, of een combinatie daarvan. Wie hiermee kan rekenen, kan in K2 uitrekenen wat zo'n schakeling doet.
-
-De doelen komen op slide 6, na de dozen: de leerlingen vinden de drie regels eerst zelf, daarna krijgen ze een naam. De slide toont per doel het werkwoord en het criterium.
+De doelen komen pas op slide 6, na de dozen: de klas vindt de drie regels eerst zelf.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren en overzicht van de unit | 2, 3 | Ophaalvraag over `and`, wisbordjes, een mondelinge vraag over bits, dan een minuut overzicht | Schrijft een letter, steekt op, zegt het antwoord |
-| 0:03 | Ontdekken | 4, 5 | Bedient drie dozen met schakelaars en lamp | Zoekt de regel per doos, vult opdracht 1 in |
-| 0:12 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
-| 0:13 | Uitleg stap 1 tot 3 | 7, 8, 9 | Geeft AND, OR en NOT hun naam en tabel | Koppelt elke doos aan een naam |
-| 0:17 | Controle 1 | 10 | Wisbordvraag over OR | Schrijft, steekt op |
-| 0:20 | Voordoen | 11, 12 | Rekent twee formules uit, hardop | Zegt mee vanaf klik 2 |
-| 0:24 | Controle 2 | 13 | Wisbordvraag over voorrang | Schrijft, steekt op |
-| 0:25 | Uitleg stap 4 en voordoen | 14 | Bouwt de tabel van een formule kolom voor kolom op | Voorspelt elke kolom |
-| 0:29 | Controle 3 | 15 | Wisbordvraag: de laatste kolom | Schrijft, steekt op |
-| 0:31 | Begeleide inoefening | 16, 17 | Ik doe, wij doen, jij doet; controle 4 | Werkblad opdracht 2 |
-| 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 en 3 | Wisbordvraag over `and`, daarna het overzicht | Schrijft een letter op |
+| 0:03 | Ontdekken | 4 en 5 | Bedient drie dozen met schakelaars en een lamp | Voorspelt, vult opdracht 1 in |
+| 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:13 | Uitleg: AND, OR, NOT | 7 tot 9 | Geeft elke doos een naam en een tabel | Koppelt doos aan naam |
+| 0:17 | Controle van begrip | 10 | Wisbordvraag over OR | Schrijft op |
+| 0:20 | Voordoen | 11 en 12 | Rekent twee formules hardop uit | Zegt mee vanaf klik 2 |
+| 0:24 | Controle van begrip | 13 | Wisbordvraag over voorrang | Schrijft op |
+| 0:25 | Voordoen: de tabel | 14 | Bouwt de tabel kolom voor kolom op | Voorspelt elke kolom |
+| 0:29 | Controle van begrip | 15 | Wisbordvraag over de laatste kolom | Schrijft op |
+| 0:31 | Begeleide inoefening | 16 en 17 | Doet voor, doet samen, laat los | Werkblad opdracht 2 |
+| 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
+| 0:46 | Afsluiting | 19 en 20 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-De tijden tellen op tot 50 minuten: 3 + 9 + 1 + 7 + 5 + 6 + 5 + 10 + 3 + 1 = 50. De overzichtsslide (slide 3) valt binnen de drie minuten van de opener: de ophaalvragen duren ongeveer twee minuten, het overzicht één. (De ontdekking is 9 minuten omdat de leerlingen drie tabellen invullen; uitleg stap 1 tot en met controle 1 is 7 minuten.)
+Het langste stuk uitleg achter elkaar is slide 7 tot 9: 4 minuten, met een klik per tabel en de klas die meezegt.
 
-Het langste stuk uitleg achter elkaar is stap 1 tot en met 3 op slide 7 tot en met 9: 4 minuten, met een klik per tabel en de klas die meezegt.
-
-**Loopt de les uit:** doe doos 3 klassikaal en vul de tabel samen in; laat slide 12 (haakjes) vervallen, controle 2 gaat dan over `NOT A OR B` zonder haakjesvoorbeeld; kort het zelfstandig werken in tot opdracht 3 en 5. Controle 1, 3 en 4 en het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Laat de klas de tabel van doos 3 samen invullen en sla slide 12 (haakjes) over. Kort het zelfstandig werken in tot opdracht 3 en 5. Sla controle 1, 3 en 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2 en 3, 3 minuten.** Eén ophaalvraag uit D1.6: `leeftijd >= 12 and heeft_kaartje` met `leeftijd = 15` en `heeft_kaartje = False`. Iedereen schrijft een letter en steekt op mijn teken tegelijk op.
+**Slide 2, 2 minuten.** `leeftijd >= 12 and heeft_kaartje` met `leeftijd = 15` en `heeft_kaartje = False`. Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed antwoord: B (`False`).
-- Wie A (`True`) kiest, leest `and` als `or`, of kijkt alleen naar de leeftijd.
-- Wie C (foutmelding) of D (15) kiest, ziet een voorwaarde niet als één `True` of `False`: terug naar D1.6.
-- Mondeling daarna, uit C4.1 (een eerdere unit): "Hoeveel bits heeft een lamp die aan of uit kan zijn?" Goed: één (1 of 0). Ik wacht minstens drie seconden en kies de leerling met een naamstokje; een tweede leerling zegt het antwoord in eigen woorden na. Wie "twee" zegt, telt aan en uit als twee bits: dan herhaal ik dat één bit twee standen heeft.
-- Slide 3 is het overzicht (voorstructurering, een minuut). Ik zeg: "Dit thema gaat over wat onder de processor zit. In K1.1 leer je rekenen met AND, OR en NOT. In K1.2 schrijf je formules korter. Daarna bekijken we in K2 hoe schakelingen dit doen." Ik klik niet.
+- Goed: B (`False`).
+- A (`True`): de leerling leest `and` als `or`, of kijkt alleen naar de leeftijd.
+- C of D: de leerling ziet een voorwaarde niet als één `True` of `False`. Ga terug naar D1.6.
+
+Vraag daarna mondeling: "Hoeveel bits heeft een lamp die aan of uit kan zijn?" Goed is één. Wie "twee" zegt, telt aan en uit als twee bits: één bit heeft twee standen.
+
+**Slide 3, 1 minuut.** Zeg: "Dit thema gaat over wat onder de processor zit. Vandaag leer je rekenen met AND, OR en NOT. Volgende les schrijf je formules korter. Daarna zie je in K2 hoe schakelingen dit doen."
 
 ## Uitleg in kleine stappen
 
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 4, 5 | In elke doos zit een regel, en een tabel met alle standen laat hem zien (zelf ontdekt) | Nog geen namen |
-| 1 | 7 | Waarheidstabel, 1 en 0, en AND | Geen formules met meer dan één operator |
-| 2 | 8 | OR: ook allebei 1 geeft 1 | Geen "of" uit gewone taal in detail |
-| 3 | 9 | NOT: één invoer, draait om | Nog geen combinaties |
-| 4 | 11, 12 | Een formule uitrekenen: invullen, haakjes eerst, NOT voor AND voor OR | Nog niet vereenvoudigen (K1.2) |
-| 5 | 14 | Een formule als tabel: een kolom per tussenstap | Nog geen drie variabelen (K1.2) |
+| 0 | 4 en 5 | In elke doos zit een regel; een tabel met alle standen laat hem zien | Namen |
+| 1 | 7 | De waarheidstabel, 1 en 0, en AND | Formules met meer operatoren |
+| 2 | 8 | OR: ook allebei 1 geeft 1 | Combinaties |
+| 3 | 9 | NOT: één invoer, draait om | Combinaties |
+| 4 | 11 en 12 | Een formule uitrekenen: haakjes, dan NOT, AND, OR | Vereenvoudigen (K1.2) |
+| 5 | 14 | Een tabel met een kolom per tussenstap | Drie variabelen (K1.2) |
 
-**Ontdekken (slide 4 en 5, 9 minuten).**
+**Slides 4 en 5, 9 minuten.** Noem AND, OR en NOT nog niet.
 
-1. Slide 4: ik leg uit dat elke doos een geheime regel heeft en dat ze moeten uitzoeken wanneer de lamp brandt. Zeg: "Alle standen proberen. Hoeveel zijn dat bij twee schakelaars?" (vier).
-2. Slide 5: ik bedien de dozen, de klas voorspelt welke stand de lamp aanzet en zegt welke stand ik probeer. De leerlingen vullen werkblad opdracht 1 in. Doos 1 en 2 kosten elk drie minuten, doos 3 een minuut.
-3. Aan het eind zegt een leerling elke regel in eigen woorden. Vragen die helpen: "Wat is de enige stand waarbij het lampje brandt?", "Brandt de lamp bij 1 1 in doos 2? Verwacht je dat?"
-4. Doos 1 is AND, doos 2 is OR, doos 3 is NOT. Dat zeg ik pas op slide 7, 8 en 9. Bij elke stand let de klas op de lamp, en een leerling verklaart, gekozen met een naamstokje, waarom de lamp bij die stand brandt of niet.
+1. Slide 4: "In elke doos zit een geheime regel. Zoek uit wanneer de lamp brandt." Vraag: "Hoeveel standen zijn er bij twee schakelaars?" (vier).
+2. Slide 5: de klas zegt welke stand je probeert en voorspelt de lamp. De leerlingen vullen opdracht 1 in. Doos 1 en 2 kosten elk drie minuten, doos 3 een minuut.
+3. Vraag bij doos 2, stand 1 1: "Brandt de lamp? Had je dat verwacht?"
+4. Een leerling zegt per doos de regel in eigen woorden.
 
-**Verbinding:** op slide 7 koppel ik de rijvolgorde 00, 01, 10, 11 aan het binair tellen van C4.1 en AND aan `and` uit D1.6 (slide 2), en op slide 14 koppel ik de tabel aan het uitrekenen van slide 11 (rij 3 van `A AND NOT B`).
+Helpende vragen: "Bij welke stand brandt de lamp?" en "Welke doos laat de lamp het vaakst branden?"
+
+**Slides 7 tot 9, 4 minuten.** Elke klik toont de kolom van één doos. Zeg bij slide 7: "Let op de volgorde 00, 01, 10, 11. Dat is binair tellen, zoals in C4.1." Wijs bij slide 8 naar de laatste rij: "Allebei 1, en toch 1."
+
+**Verbinding:** op slide 7 koppel je AND aan `and` uit slide 2 (D1.6). Op slide 14 wijs je rij 3 aan: dat is de som van slide 11.
 
 ## Voordoen (hardop denken)
 
-**Slide 11, 2 minuten.** `A AND NOT B` met A = 1 en B = 0. Eén klik per denkstap:
+**Slide 11, 2 minuten.** `A AND NOT B` met A = 1 en B = 0. Eén klik per denkstap.
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 0 | "Dit is een formule met twee operatoren. Ik wil weten wat eruit komt als A 1 is en B 0." |
+| 0 | "Wat komt eruit als A 1 is en B 0?" |
 | 1 | "Eerst vul ik de waarden in. A wordt 1, B wordt 0." |
-| 2 | "Welke operator reken ik eerst? NOT hoort bij alleen B, dus NOT gaat voor AND. NOT 0 is 1. Nu staat er 1 AND 1." |
+| 2 | "Wat reken ik eerst? NOT hoort alleen bij B, en NOT gaat voor AND. NOT 0 is 1. Nu staat er 1 AND 1." |
 | 3 | "1 AND 1 is 1. De uitkomst is 1." |
 
-**Slide 12, 2 minuten.** `NOT (A OR B)` met A = 0 en B = 1, zelfde zinnen. Klik 2: "Er staan haakjes, dus daar begin ik. 0 OR 1 is 1. Pas daarna het NOT om het haakje." Ik zeg erbij: zonder haakjes was het `NOT A OR B` geweest en hoort NOT alleen bij A.
+**Slide 12, 2 minuten.** `NOT (A OR B)` met A = 0 en B = 1, met dezelfde zinnen. Bij klik 2: "Er staan haakjes, dus daar begin ik. 0 OR 1 is 1. Pas daarna het NOT." Zeg erbij: "Zonder haakjes hoort NOT alleen bij A."
 
-**Slide 14, 4 minuten.** De tabel van `A AND NOT B`. Eerst de vier rijen. Klik 1 (NOT B): "Ik begin met het deel dat het eerst moet: NOT B. B is 0 in rij 1 en 3, dus daar wordt het 1." Klik 2: "Nu de AND met A en de kolom hiernaast. Alleen in rij 3 zijn ze allebei 1." Ik koppel aan slide 11: dat was rij 3, A = 1 en B = 0, uitkomst 1. De klas voorspelt elke kolom voor ik klik.
+**Slide 14, 4 minuten.** De tabel van `A AND NOT B`. Laat de klas elke kolom voorspellen voordat je klikt.
+
+| Klik | Wat je zegt |
+| --- | --- |
+| 1 | "Ik begin met het deel dat voorgaat: NOT B. B is 0 in rij 1 en 3, dus daar staat een 1." |
+| 2 | "Nu de AND van A en de kolom hiernaast. Alleen in rij 3 zijn ze allebei 1." |
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Overal geldt: iedereen antwoordt tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig met een naamstokje. "Zijn er vragen?" is geen controlemoment. Onder de 80% volgt de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat het zelfstandig werken begint.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | A OR B bij A = 1 en B = 1 | A (1) | 1 | De drie tabellen samen nalopen, vooral de laatste rij van OR |
-| 2 | 13 | NOT A OR B bij A = 0 en B = 1 | D (1, want NOT 0 is 1 en 1 OR 1 is 1) | 2 | Nog één voorbeeld: A = 1, B = 0, `NOT A AND B` |
-| 3 | 15 | Laatste kolom van NOT A OR B | C (1 1 0 1) | 3 | NOT A en daarna de OR samen doen, rij voor rij |
-| 4 | 17 | Laatste kolom van NOT (A OR B), alleen gemaakt | D (1 0 0 0) | 2 en 3 | Opdracht 2b klassikaal, zelfstandig werk inkorten |
+| 1 | 10 | A OR B bij A = 1 en B = 1 | A (1) | 1 | Loop de laatste rij van de OR-tabel samen na |
+| 2 | 13 | NOT A OR B bij A = 0 en B = 1 | D (1) | 2 | Nog een voorbeeld: `NOT A AND B` bij A = 1, B = 0 |
+| 3 | 15 | Laatste kolom van NOT A OR B | C (1 1 0 1) | 3 | Doe samen kolom NOT A, dan de OR |
+| 4 | 17 | Laatste kolom van NOT (A OR B) | D (1 0 0 0) | 2 en 3 | Doe opdracht 2b klassikaal |
 
-**Begeleide inoefening (slide 16 en 17, 5 minuten), werkblad opdracht 2.**
+Wat een fout antwoord betekent:
 
-- Ik doe: tabel van `A OR NOT B`, kolom NOT B op het bord, de klas zegt voor ("tussenstap eerst, dan de OR").
-- Wij doen: de laatste kolom samen, rij voor rij (1 0 1 1).
-- Jij doet: `NOT (A OR B)` alleen. Daarna controle 4 op het wisbordje.
+- Moment 1, B (0): de leerling leest OR als "het een of het ander, niet allebei".
+- Moment 2, B: de leerling zet haakjes om `A OR B`. NOT geldt alleen voor wat er direct achter staat.
+- Moment 2, A: OR gelezen als AND. C: de leerling denkt dat NOT 0 gelijk is aan 0.
+- Moment 3, A: alleen de tussenkolom NOT A. B: kolom B. D: de hele formule omgedraaid.
+- Moment 4, A: het NOT vergeten. B: NOT (A AND B) gerekend. C: AND in plaats van OR.
 
-Wat de foute antwoorden betekenen:
+**Slides 16 en 17, 5 minuten: werkblad opdracht 2.**
 
-- Moment 1, B (0): leest OR als "het één of het ander". Terug naar de laatste rij van de OR-tabel.
-- Moment 1, C of D: heeft de tabel niet als regel onthouden.
-- Moment 2, B: zet haakjes om `A OR B` en past NOT toe op het geheel; NOT geldt alleen voor wat er direct achter staat.
-- Moment 2, A: leest OR als AND. Moment 2, C: denkt dat NOT 0 gelijk is aan 0.
-- Moment 3, A (1 1 0 0): geeft de tussenkolom NOT A. B (0 1 0 1): geeft kolom B. D: ontkent het geheel.
-- Moment 4, A (0 1 1 1): vergeet het NOT. B (1 1 1 0): rekent NOT (A AND B). C (0 0 0 1): rekent AND in plaats van OR.
+1. Jij doet 2a voor: kolom NOT B op het bord, de klas zegt voor. "Eerst de tussenstap, dan de OR."
+2. Samen: de laatste kolom van 2a, rij voor rij (1 0 1 1).
+3. Iedereen maakt 2b alleen. Daarna moment 4 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten, inclusief het pakken van pen en werkblad.** Begin pas als controle 4 goed ging. Anders eerst opdracht 2b klassikaal en de tijd inkorten.
+**Slide 18, 10 minuten.** Begin pas als moment 4 goed ging.
 
-De instructie telt mee in de tien minuten en staat ook op de slide:
+De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, vwo opdracht 3c, 3d, 4c, 4d en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 of 7.
 
-- Wat: havo opdracht 3, 4a en 5; vwo opdracht 3c en 3d, 4b en 5.
-- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: tien minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik kijk tijdens het rondlopen mee. Wat huiswerk heet, doe je thuis.
-- Klaar: opdracht 6 of 7.
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | ontdekken | De drie dozen | samen | samen |
+| 2 | vastzetting | Een tabel met een tussenkolom | samen | samen |
+| 3 | vastzetting | Formules uitrekenen | in de les | c en d |
+| 4a en 4b | vastzetting | Tabel van `NOT A AND NOT B` | in de les | overslaan |
+| 4c en 4d | verdieping | Tabel van "precies één van de twee" | huiswerk | in de les |
+| 5 | verdieping | Van zin naar formule | a tot en met c | in de les |
+| 6 | synthese | Een tabel in Python | huiswerk | huiswerk |
+| 7 | synthese | Hoeveel tabellen zijn er? | extra | extra, anders huiswerk |
 
-| Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
-| --- | --- | --- | --- | --- | --- |
-| 3a tot en met 3d | vastzetting | Formules uitrekenen voor gegeven waarden | 3 (havo), 1 (vwo, alleen c en d) | in de les | c en d in de les |
-| 4a | vastzetting | Tabel van `NOT A AND NOT B` | 3 | in de les | overslaan |
-| 4b | verdieping | Tabel van `(A OR B) AND NOT (A AND B)` | 4 | huiswerk | in de les |
-| 5 | verdieping | Van zin naar formule | 3 | in de les, a en b | in de les, a tot en met c |
-| 6 | synthese | Python: een tabel laten printen | 10 | huiswerk | huiswerk |
-| 7 | synthese | Hoeveel tabellen zijn er mogelijk? | 3 | extra | als er tijd over is, anders huiswerk |
+Huiswerk: havo ongeveer 15 minuten (4c, 4d en 6), vwo ongeveer 12 minuten (6 en wat nog niet af is). Opdracht 6 vraagt een computer met Python.
 
-Wie bij controle 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 2b en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 3 vraag ik "Welke operator reken je eerst, en waarom?", bij opdracht 4 "Hoe controleer je je tabel?".
-
-Budget: havo 3 + 3 + 3 = 9 minuten, vwo 1 + 4 + 3 = 8 minuten, dan opdracht 7 (3 minuten) of opdracht 5c verder. Computers zijn alleen nodig voor opdracht 6.
-
-**Huiswerk:** havo ongeveer 15 minuten (4b en 6), vwo ongeveer 12 minuten (6 en wat van 5 en 7 nog niet af is).
+Wie bij moment 4 onder de balk zat, doet eerst met jou opdracht 2b. Vraag tijdens het rondlopen: "Welke operator reken je eerst, en waarom?" (opdracht 3) of "Hoe controleer je je tabel?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 3 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 19, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wanneer is A AND B gelijk aan 1? En A OR B? (doel 1)
-2. Reken uit: A = 1, B = 1, formule `NOT (A AND B)`. (doel 2; antwoord 0)
+2. Reken uit: A = 1, B = 1, formule `NOT (A AND B)`. (doel 2, antwoord 0)
 3. Wat snap je nog niet helemaal?
 
-Doel 3 is gecontroleerd bij controle 3 en 4 en in opdracht 2.
+Na de les: vraag 1 beide goed … %, één goed … %, fout … %. Vraag 2: 0 … %, 1 … %, anders … %. Heeft minder dan 80% vraag 2 goed, begin K1.2 dan met een extra uitrekenopgave.
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: beide goed … %, alleen AND of alleen OR goed … %, fout … %. Vraag 2: 0 … %, 1 … %, anders … %. Is minder dan 80% goed bij vraag 2, dan doe ik bij de ophaalvraag aan het begin van K1.2 (een formule uitrekenen voor gegeven waarden) eerst één extra uitrekenopgave. Is minder dan 80% goed bij vraag 1, dan laat ik de drie tabellen van deze les nog eens zien.
-
-Slide 20 is de vooruitblik: lijken `NOT (A AND B)` en `NOT A OR NOT B` op elkaar, en doen ze hetzelfde?
+**Slide 20.** Vooruitblik: lijken `NOT (A AND B)` en `NOT A OR NOT B` op elkaar, en doen ze hetzelfde?
 
 ## Differentiatie havo/vwo
 
-- **Havo:** (vastzetting en verdieping) opdracht 3 tot en met 5a en 5b in de les; 4b en de Python-opdracht als huiswerk. Alles met twee variabelen en hoogstens drie operatoren.
-- **Vwo:** (verdieping en synthese) opdracht 4b (de formule voor "precies één van de twee") en 7 (16 mogelijke tabellen, 2 tot de macht 4: elke kolom van 4 bits is een tabel). Dat raakt aan K1.2, waar het aantal rijen 2 tot de macht n wordt.
-- **Sneller klaar (beide):** opdracht 6.
-- **Meer steun nodig:** opdracht 2 nog een keer, met een tussenkolom per operator.
+- **Havo:** formules uitrekenen en tabellen maken met twee variabelen. Opdracht 4c en 4d zijn huiswerk.
+- **Vwo:** opdracht 4c en 4d (de formule voor "precies één van de twee", zonder naam; K2.2 noemt hem XOR) en opdracht 7: 16 mogelijke tabellen, 2 tot de macht 4. Dat bereidt K1.2 voor.
+- **Sneller klaar:** opdracht 6 in de les.
+- **Meer steun nodig:** doe opdracht 2b samen nog een keer, met een tussenkolom per operator.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Waarheidstabel | waarheidstabel | Een tabel met alle standen van de invoer en de uitkomst erbij | De tabel van doos 1 (AND) | Een rij met alleen de stand waarbij de lamp brandt |
-| Formule | formule | Een uitdrukking met AND, OR en NOT die voor elke stand 1 of 0 geeft | `A AND NOT B` | `A + B` zonder woorden |
-| Tussenkolom | tussenkolom | Een extra kolom met de uitkomst van één stap, zodat je geen fout maakt | De kolom `NOT B` bij `A AND NOT B` | De laatste kolom |
+| Waarheidstabel | waarheidstabel | Een tabel met alle standen van de invoer en de uitkomst | De tabel van doos 1 | Alleen de stand waarbij de lamp brandt |
+| Formule | formule | Een uitdrukking met AND, OR en NOT die 1 of 0 geeft | `A AND NOT B` | `A + B` |
+| Tussenkolom | tussenkolom | Een kolom met de uitkomst van één stap | `NOT B` bij `A AND NOT B` | De laatste kolom |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| OR is "het één of het ander, niet allebei" | Antwoord B bij controle 1; rij 1 1 van OR op nul | De klas vult de OR-doos zelf in en ziet de laatste rij (slide 5) | De OR-tabel, laatste rij; vergelijk met `or` in Python | Hypothese |
-| NOT geldt voor alles wat erna komt | Antwoord B bij controle 2 | Voordoen op slide 11: "NOT hoort bij alleen B" | Haakjes: `NOT A OR B` is anders dan `NOT (A OR B)`; slide 12 | Hypothese |
-| AND en OR zijn hetzelfde als je er maar naar kijkt | Verwisselt de kolommen | Het spel met de dozen: eerst de regel, dan de naam | De doos: "wanneer brandt hij alleen bij 1 1?" | Hypothese |
-| Een tabel invullen kan zonder tussenkolom | Rekenfouten in ingewikkelde formules | Slide 14: elke tussenstap een eigen kolom | Kolom per tussenstap, slide 14 | Hypothese |
-| 1 is "een getal", niet "waar" | Rekent 1 + 1 = 2 | Slide 7: 1 betekent aan, of waar | Eén bit heeft alleen 1 en 0; True en False zijn dat in Python ook | Hypothese |
+| OR is "het een of het ander, niet allebei" | Moment 1, B | De klas vult de OR-doos zelf in (slide 5) | De laatste rij van de OR-tabel; `or` in Python | hypothese |
+| NOT geldt voor alles wat erna komt | Moment 2, B | "NOT hoort alleen bij B" (slide 11) | `NOT A OR B` naast `NOT (A OR B)` (slide 12) | hypothese |
+| AND en OR zijn hetzelfde | Verwisselt de kolommen | Eerst de regel van de doos, dan de naam | "Wanneer brandt hij alleen bij 1 1?" | hypothese |
+| Een tabel kan zonder tussenkolom | Rekenfouten in langere formules | Elke tussenstap een eigen kolom (slide 14) | Slide 14 nog eens | hypothese |
+| 1 is een getal, niet "waar" | Rekent 1 + 1 = 2 | Slide 7: 1 betekent aan, of waar | Een bit is 1 of 0, zoals True en False | hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- K1.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 5 (de dozen) dient doel 1: de klas vindt zelf de regel van AND, OR en NOT. Hij is interactief en hangt niet aan het kliknummer: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De standen die je probeert, komen in het logboek onder elke doos; met "Wis" begin je opnieuw.
+- Slide 5 (de dozen) is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Met **Wis** begin je opnieuw.
 - Een computer met Python voor opdracht 6 (mag thuis).
-- De notatie AND, OR en NOT staat in woorden, niet in symbolen, zodat hij aansluit op Python. Welke symbolen (·, +, ¬) het schoolexamen verwacht: nakijken: bij de eigen sectie of de examenopdracht.
+- De les schrijft AND, OR en NOT in woorden, zoals in Python. Welke symbolen (·, +, ¬) het schoolexamen verwacht: nakijken: bij de eigen sectie of de examenopdracht.

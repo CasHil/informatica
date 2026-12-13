@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een kop thee koelt af: de metingen (verzonnen, zie het lesplan) als punten, en daarbij
+ * Een kop thee koelt af: de metingen (met een programma gemaakt, zie het lesplan) als punten, en daarbij
  * een of meer modellen als lijn. Het beeld hangt alleen af van het kliknummer: stappen[klik]
  * zegt wat er te zien is. Zet `clicks:` op de slide gelijk aan stappen.length - 1.
  *

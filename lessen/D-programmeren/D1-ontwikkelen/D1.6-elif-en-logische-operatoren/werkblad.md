@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Dit heb je nodig:
+> **Zo werkt een keten.** Python stelt de vragen van `if`, `elif` en `else` van boven naar beneden. Bij de eerste vraag die `True` is, draait het blok eronder en slaat Python de rest van de keten over. Is geen enkele vraag `True`, dan draait het blok onder `else`.
 
 ```python
 if leeftijd < 12:
@@ -15,11 +13,7 @@ else:
     print("12 euro")
 ```
 
-- `if`, `elif` en `else` vormen samen één keten. Python stelt de vragen van boven naar beneden.
-- Bij de eerste vraag die `True` is, draait het blok eronder. De rest van de keten wordt overgeslagen.
-- Is geen enkele vraag `True`, dan draait het blok onder `else`.
-
-Twee voorwaarden combineren:
+Met `and` en `or` zet je twee vergelijkingen in één voorwaarde: `leeftijd >= 16 and kaartje == "ja"`.
 
 | A | B | `A and B` | `A or B` |
 | --- | --- | --- | --- |
@@ -28,11 +22,7 @@ Twee voorwaarden combineren:
 | False | True | False | True |
 | False | False | False | False |
 
-`and` is alleen True als allebei True zijn. `or` is True als er minstens één True is. Links en rechts van `and` en `or` staat een hele vergelijking: `leeftijd >= 16 and kaartje == "ja"`.
-
-## Opdracht 1: samen, een keten lezen
-
-De letters: **a** en **b** zijn traceren, **c** is traceren in een ander programma.
+## Opdracht 1: welke vragen stelt Python?
 
 ```python
 temperatuur = int(input("Temperatuur? "))
@@ -46,15 +36,15 @@ else:
     print("warm")
 ```
 
-Schrijf bij elke vraag True of False. Wordt een vraag niet meer gesteld, schrijf dan: niet gesteld.
+Vul de tabel in. Schrijf bij elke vraag True of False. Stelt Python een vraag niet meer, schrijf dan: niet gesteld. Rij a doen we samen, rij b en c doe je met je buur.
 
 | | invoer | `temperatuur < 0` | `temperatuur < 15` | `temperatuur < 25` | op het scherm |
 | --- | --- | --- | --- | --- | --- |
-| **a.** (traceren) samen | 20 | | | | |
-| **b.** (traceren) in tweetallen | 5 | | | | |
-| **b.** (traceren) in tweetallen | 25 | | | | |
+| **a.** | 20 | | | | |
+| **b.** | 5 | | | | |
+| **c.** | 25 | | | | |
 
-**c.** (traceren) Alleen. Dit is een ander programma. Vul eerst de eerste rij in.
+**d.** Dit programma doe je alleen. Vul de tabel in, te beginnen met de eerste rij.
 
 ```python
 dag = input("Dag? ")
@@ -71,11 +61,9 @@ else:
 | zondag | 10 | | | | |
 | zaterdag | 10 | | | | |
 
-## Opdracht 2: True of False (havo)
+## Opdracht 2: True of False? (havo)
 
-Dit is traceren.
-
-In de vakjes zit dit: `leeftijd = 15`, `pas = "ja"` en `saldo = 0`. Schrijf eerst onder elke vergelijking True of False. Schrijf daarna de uitkomst van de hele voorwaarde op.
+In de vakjes zit dit: `leeftijd = 15`, `pas = "ja"` en `saldo = 0`. Schrijf bij elke voorwaarde de uitkomst. Reken eerst de linkerkant en de rechterkant uit.
 
 | voorwaarde | uitkomst |
 | --- | --- |
@@ -88,9 +76,9 @@ In de vakjes zit dit: `leeftijd = 15`, `pas = "ja"` en `saldo = 0`. Schrijf eers
 | `leeftijd != 15 or saldo != 0` | |
 | `leeftijd > 10 and saldo >= 0` | |
 
-## Opdracht 3: de kaartjes repareren (havo en vwo)
+## Opdracht 3: repareer de kaartjes
 
-Dit is het programma van de bioscoop, met de fout uit de les. Onder de 12 betaal je 5 euro, van 12 tot en met 17 betaal je 8 euro, vanaf 18 betaal je 12 euro.
+Dit is het programma van de bioscoop uit de les. Onder de 12 betaal je 5 euro, van 12 tot en met 17 betaal je 8 euro, vanaf 18 betaal je 12 euro.
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -102,9 +90,9 @@ if leeftijd >= 18:
     print("12 euro")
 ```
 
-**a.** (schrijven) Typ het programma over en maak er één keten van met `elif` en `else`.
+**a.** Typ het programma over en maak er één keten van met `elif` en `else`.
 
-**b.** (traceren) Test je programma. Schrijf op wat er op het scherm komt.
+**b.** Test je programma. Wat komt er op het scherm?
 
 | invoer | op het scherm |
 | --- | --- |
@@ -114,9 +102,9 @@ if leeftijd >= 18:
 | 12 | |
 | 18 | |
 
-**c.** (schrijven) De bioscoop krijgt een vierde prijs: wie 65 of ouder is, betaalt 7 euro. Pas je programma aan en test het met 70 en met 65.
+**c.** Wie 65 of ouder is, betaalt voortaan 7 euro. Pas je programma aan en test het met 70 en met 65.
 
-**d.** (uitleggen) Daan lost c zo op. Wat betaalt iemand van 70 bij Daan? Leg uit waarom.
+**d.** Daan lost c zo op. Wat betaalt iemand van 70 bij Daan? Leg uit waarom.
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -130,9 +118,9 @@ elif leeftijd >= 65:
     print("7 euro")
 ```
 
-## Opdracht 4: twee voorwaarden in één regel (huiswerk)
+## Opdracht 4: twee voorwaarden in één regel
 
-**a.** (schrijven) Je mag de zaal in als je 16 of ouder bent en een kaartje hebt. Vul de voorwaarde in, typ het programma over en test de vier gevallen.
+**a.** Je mag de zaal in als je 16 of ouder bent en een kaartje hebt. Vul de voorwaarde in. Typ het programma daarna over en test de vier gevallen.
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -150,7 +138,7 @@ else:
 | 14 | ja | |
 | 14 | nee | |
 
-**b.** (uitleggen) Yara schrijft een programma dat zegt of het weekend is. Ze typt `maandag`. Er komt `weekend` op het scherm, zonder foutmelding.
+**b.** Yara wil weten of het weekend is. Ze typt `maandag`, en er komt zonder foutmelding `weekend` op het scherm. Wat is er mis met de voorwaarde? Schrijf de regel goed op.
 
 ```python
 dag = input("Dag? ")
@@ -160,22 +148,18 @@ else:
     print("doordeweeks")
 ```
 
-Wat is er mis met de voorwaarde? Schrijf de regel goed op.
+## Opdracht 5: draai een voorwaarde om met not
 
-## Opdracht 5: not (vwo in de les, havo huiswerk)
+> **Zo werkt not.** `not` draait een uitkomst om: `not True` is `False`, en `not False` is `True`. Zet haakjes om de voorwaarde die je omdraait.
+>
+> ```python
+> if not (leeftijd >= 16):
+>     print("Je bent te jong.")
+> ```
+>
+> In `leeftijd` zit 14. `leeftijd >= 16` is False, dus `not (leeftijd >= 16)` is True en het blok draait.
 
-Lees eerst dit.
-
-`not` draait een uitkomst om: `not True` is `False`, en `not False` is `True`. Je zet `not` voor een voorwaarde. Met haakjes laat je zien waar `not` bij hoort:
-
-```python
-if not (leeftijd >= 16):
-    print("Je bent te jong.")
-```
-
-In `leeftijd` zit 14. `leeftijd >= 16` is dan False, dus `not (leeftijd >= 16)` is True. Het blok draait.
-
-**a.** (traceren) In `x` zit 7. Schrijf de uitkomst op.
+**a.** In `x` zit 7. Schrijf bij elke voorwaarde de uitkomst.
 
 | voorwaarde | uitkomst |
 | --- | --- |
@@ -183,7 +167,7 @@ In `leeftijd` zit 14. `leeftijd >= 16` is dan False, dus `not (leeftijd >= 16)` 
 | `not (x == 3)` | |
 | `not (x < 5 or x > 10)` | |
 
-**b.** (traceren) Wat print dit programma als je `geheim` typt? En als je `hallo` typt?
+**b.** Wat print dit programma als je `geheim` typt? En als je `hallo` typt?
 
 ```python
 wachtwoord = input("Wachtwoord? ")
@@ -193,11 +177,11 @@ else:
     print("Welkom!")
 ```
 
-**c.** (schrijven) Vaak kan het zonder `not`. Schrijf deze twee voorwaarden zonder `not`, met een ander vergelijkingsteken: `not (wachtwoord == "geheim")` en `not (leeftijd >= 16)`.
+**c.** Schrijf deze twee voorwaarden zonder `not`, met een ander vergelijkingsteken: `not (wachtwoord == "geheim")` en `not (leeftijd >= 16)`.
 
-## Opdracht 6: een if in een if (vwo huiswerk, havo extra)
+## Opdracht 6: een if in een if
 
-In een blok mag elke opdracht staan, dus ook weer een `if`. Die tweede `if` springt dan in, en zijn blok springt nog een keer in.
+In een blok mag ook weer een `if` staan. Die springt dan in, en zijn blok springt nog een keer in.
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -207,11 +191,11 @@ if leeftijd >= 16:
         print("Loop maar door.")
 ```
 
-**a.** (traceren) Wat komt er op het scherm bij 17 en ja? Bij 17 en nee? Bij 14 en ja?
+**a.** Wat komt er op het scherm bij 17 en ja? Bij 17 en nee? Bij 14 en ja?
 
-**b.** (schrijven) Schrijf dit programma met één `if`. Welk woord heb je nodig?
+**b.** Schrijf dit programma met één `if`.
 
-**c.** (traceren) Dit programma geeft elke bezoeker een eigen antwoord. Wat komt er op het scherm bij 17 en nee? En bij 14 en ja?
+**c.** Dit programma geeft elke bezoeker een eigen antwoord. Wat komt er op het scherm bij 17 en nee? En bij 14 en ja?
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -225,13 +209,11 @@ else:
     print("Je bent te jong.")
 ```
 
-**d.** (uitleggen) Waarom lukt het programma van c niet met één `if` en `and`?
+**d.** Waarom lukt het programma van c niet met één `if` en `and`?
 
-## Opdracht 7: dezelfde voorwaarde, anders geschreven (vwo huiswerk)
+## Opdracht 7: dezelfde voorwaarde anders schrijven (vwo)
 
-Een tabel met alle gevallen, zoals bovenaan dit werkblad, heet een waarheidstabel.
-
-**a.** (traceren) Vul de waarheidstabel in.
+**a.** Vul de tabel in.
 
 | A | B | `A and B` | `not (A and B)` | `not A` | `not B` | `not A or not B` |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -240,18 +222,10 @@ Een tabel met alle gevallen, zoals bovenaan dit werkblad, heet een waarheidstabe
 | False | True | | | | | |
 | False | False | | | | | |
 
-**b.** (uitleggen) Vergelijk de vierde en de laatste kolom. Wat valt je op? Zeg het in een gewone zin over de zaal: wanneer mag je niet naar binnen?
+**b.** Vergelijk de vierde en de laatste kolom. Wat valt je op?
 
-**c.** (schrijven) Schrijf zonder `not`: `not (leeftijd >= 16 and kaartje == "ja")`.
+**c.** Wanneer mag je dus niet de zaal in? Zeg het in een gewone zin.
 
-**d.** (schrijven) Schrijf zonder `not`: `not (x < 5 or x > 10)`. Controleer je antwoord met x = 4, 5, 10 en 11.
+**d.** Schrijf zonder `not`: `not (leeftijd >= 16 and kaartje == "ja")`.
 
-## Opdracht 8: schrikkeljaar (extra)
-
-Een jaar is een schrikkeljaar als het deelbaar is door 4 en niet door 100. Is het deelbaar door 400, dan is het altijd een schrikkeljaar.
-
-**a.** (schrijven) Een jaar is deelbaar door 4 als de rest bij delen door 4 gelijk is aan 0. Schrijf dat als vergelijking met `%`.
-
-**b.** (schrijven) Schrijf een programma dat een jaar vraagt en `schrikkeljaar` of `geen schrikkeljaar` laat zien. Gebruik één voorwaarde met `and` en `or`. Zet haakjes om het stuk dat bij elkaar hoort.
-
-**c.** (traceren) Test met 2024, 2023, 1900 en 2000.
+**e.** Schrijf zonder `not`: `not (x < 5 or x > 10)`. Controleer je antwoord met x = 4, 5, 10 en 11.

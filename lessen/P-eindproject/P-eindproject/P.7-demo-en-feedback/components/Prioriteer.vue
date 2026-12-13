@@ -50,7 +50,7 @@ const items = [
   gap: 4px;
 }
 .pr-vak {
-  background: #EDE5D0; border-radius: var(--r-sm);
+  background: #F3EDDD; border-radius: var(--r-sm);
   font-size: 19px; font-weight: 700; color: var(--c-moss);
   padding: 6px 10px;
 }

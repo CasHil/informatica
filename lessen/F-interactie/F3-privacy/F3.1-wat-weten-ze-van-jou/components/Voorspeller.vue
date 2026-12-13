@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /**
- * Kleine gegevens over één verzonnen klant (Mila) die samen een voorspelling geven
+ * Kleine gegevens over één klant (Mila) die samen een voorspelling geven
  * die geen van de gegevens alleen geeft. De voorspelling is: gaat Mila binnenkort
- * kamperen? Elk gegeven maakt dat een beetje waarschijnlijker. De kansen zijn verzonnen
+ * kamperen? Elk gegeven maakt dat een beetje waarschijnlijker. De kansen zijn een rekenvoorbeeld
  * en worden hier berekend: begin bij een gewone kans en vermenigvuldig de kansverhouding
  * (odds) met de factor van elk gegeven.
  *
@@ -46,7 +46,7 @@ const zin = computed(() => {
 <template>
   <div class="vs">
     <div class="vs-links">
-      <div class="vs-titel">Mila (verzonnen)</div>
+      <div class="vs-titel">Mila</div>
       <div class="vs-rij vs-kop"><span>Gegeven</span><span>Alleen</span></div>
       <div v-for="(g, i) in gegevens.slice(0, stap)" :key="g.tekst" class="vs-rij">
         <span>{{ g.tekst }}</span><span class="vs-alleen">{{ alleen[i] }}%</span>
@@ -66,7 +66,7 @@ const zin = computed(() => {
 <style scoped>
 .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 18px; }
 .vs-titel { font-weight: 900; color: var(--c-forest); font-size: 20px; margin-bottom: 4px; }
-.vs-links, .vs-rechts { background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 14px; min-height: 190px; }
+.vs-links, .vs-rechts { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 14px; min-height: 190px; }
 .vs-rij { display: flex; justify-content: space-between; border-top: 1px solid var(--c-sage); padding: 3px 0; animation: vs-in 0.3s ease both; }
 .vs-kop { color: var(--c-moss); font-weight: 700; border-top: 0; animation: none; }
 .vs-alleen { font-weight: 700; color: var(--c-moss); }

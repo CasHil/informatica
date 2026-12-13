@@ -67,7 +67,7 @@ Het logboek rechts vult zich met de standen die ik probeer.
 
 # En als de schakelaars naast elkaar staan?
 
-Voorspel weer eerst: opdracht 1b.
+Voorspel weer eerst: opdracht 1c.
 
 <Kring soort="parallel" />
 
@@ -165,7 +165,7 @@ clicks: 3
 
 <!--
 VOORDOEN (0:15 tot 0:19). Doel 2. Eén klik per denkstap. Ik zeg hardop:
-Klik 0: "Dit is een schakeling met drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een groene is 0."
+Klik 0: "Dit is een schakeling met drie poorten. Ik begin links, bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een blauwe is 0."
 Klik 1: "Welke poort kan ik nu uitrekenen? De OR: zijn beide ingangen bekend? Ja, A en B. B is 1, dus OR is 1."
 Klik 2: "De NOT heeft maar C nodig. C is 1, NOT draait om: 0."
 Klik 3: "De AND moet wachten tot de OR en de NOT klaar zijn. Nu zijn ze allebei bekend: 1 en 0. AND geeft 0. De lamp blijft uit."
@@ -281,7 +281,7 @@ Elke operator wordt één poort.
 <!--
 CONTROLE 4 (0:31 tot 0:33). Doel 3. Wisbordjes. De operatoren zijn OR, NOT, NOT, OR en AND. Dat zijn er vijf.
 Goed: C (5). Wie A kiest, telt de haakjes of het aantal letters. Wie B kiest, telt de twee NOT's als één (je mag een NOT delen, maar dat doen we hier niet). Wie D telt de lamp als poort mee.
-Ik zeg: "Dit is de formule van opdracht 4b uit K1.1: 1 als precies één van A en B 1 is. Vijf poorten voor zoiets kleins. Zou het met minder kunnen?" (in K2.2 komt dit terug).
+Ik zeg: "Deze formule doet hetzelfde als opdracht 4c uit K1.1: 1 als precies één van A en B 1 is. Vijf poorten voor zoiets kleins. Zou het met minder kunnen?" (in K2.2 komt dit terug).
 Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder, dan doen we 2c nog een keer klassikaal, met de poorten genummerd.
 -->
 
@@ -289,10 +289,10 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3, 4a en 5a
-- Vwo: opdracht 4, 5 en 6
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: 3, 4a, 4b, 4c, 5a, 5b en 5c
+- Vwo: 4, 5 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -304,11 +304,11 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 3 (havo) of 4a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Havo: opdracht 3 (4 minuten, draden doorrekenen), 4a (3 minuten), 5a (4 minuten). Vwo: 4 (5 minuten), 5 (4 minuten), 6 (6 minuten; 6d mag huiswerk worden).
+Havo: opdracht 3 (4 minuten, draden doorrekenen), 4a tot en met 4c (3 minuten), 5a tot en met 5c (4 minuten). Vwo: 4 (5 minuten), 5 (4 minuten), 6 (6 minuten; 6d mag huiswerk worden).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer).
-Huiswerk: havo ongeveer 20 minuten (4b en 7), vwo ongeveer 15 minuten (7 en wat nog niet af is).
+Huiswerk: havo ongeveer 20 minuten (4d tot en met 4f en 7), vwo ongeveer 15 minuten (7 en wat nog niet af is).
 -->
 
 ---

@@ -108,8 +108,8 @@ function boog(a: string, b: string) {
 <style>
 .vp { margin-top: 4px; }
 .vp-svg { width: 100%; max-height: 330px; display: block; }
-.vp-lijn { fill: none; stroke: #625f55; stroke-width: 2; transition: all 0.3s ease; }
-.vp-lees { stroke: #625f55; stroke-width: 2; stroke-dasharray: 6 6; transition: all 0.3s ease; }
+.vp-lijn { fill: none; stroke: #5f5d84; stroke-width: 2; transition: all 0.3s ease; }
+.vp-lees { stroke: #5f5d84; stroke-width: 2; stroke-dasharray: 6 6; transition: all 0.3s ease; }
 .vp-lijn.is-actief { stroke: var(--c-forest); stroke-width: 6; opacity: 1; }
 .vp-lees.is-actief { stroke: var(--c-forest); stroke-width: 5; opacity: 1; }
 .vp-mens { fill: var(--c-cream); stroke: var(--c-forest); stroke-width: 3; transition: fill 0.3s ease; }
@@ -119,8 +119,8 @@ function boog(a: string, b: string) {
 .is-vriend .vp-mens { fill: var(--c-sage); }
 .is-bereikt .vp-boek { fill: var(--c-sage); }
 .is-tip .vp-boek { fill: var(--c-sunflower); }
-.is-af .vp-naam { fill: #625f55; font-weight: 400; }
-.is-af .vp-mens, .is-af .vp-boek { stroke: #625f55; stroke-dasharray: 5 4; }
+.is-af .vp-naam { fill: #5f5d84; font-weight: 400; }
+.is-af .vp-mens, .is-af .vp-boek { stroke: #5f5d84; stroke-dasharray: 5 4; }
 .vp-bijschrift {
   margin: 8px 0 0;
   font-size: var(--t-body);

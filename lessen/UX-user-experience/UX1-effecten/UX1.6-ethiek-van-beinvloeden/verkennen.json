@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "de-hardoptoets",
     "titel": "De hardoptoets",
-    "intro": "Hoe weet je of een ontwerp eerlijk is? Een toets: zeg hardop wat het ontwerp doet. Werkt het dan nog, dan is het eerlijk. Werkt het alleen als je het niet merkt, dan is het manipuleren. Hier zie je vijf verzonnen ontwerpen. Bij elk ontwerp stel je één vraag: werkt het nog als de maker hardop zegt wat hij doet? Beslis eerst zelf en klik dan op **Volgende**. Dan zie je wat de maker zegt en of het nog werkt. Onderaan komt een rij met de uitkomsten.",
+    "intro": "Een eerlijk ontwerp werkt nog als de maker hardop zegt wat hij doet; werkt het alleen als je het niet merkt, dan is het manipuleren. Hier zie je vijf ontwerpen. Beslis bij elk ontwerp eerst zelf of het hardop nog werkt, en klik dan op **Volgende** om te zien wat de maker zegt.",
     "begrippen": [
       {
         "term": "Manipuleren",
@@ -36,7 +36,7 @@
     "dia": 13,
     "slug": "drie-toetsen-voor-eerlijk-ontwerp",
     "titel": "Drie toetsen voor eerlijk ontwerp",
-    "intro": "Je kunt een ontwerp met drie vragen beoordelen: werkt het nog als de maker het hardop zegt (hardop), helpt het mij iets te halen wat ik zelf wil (mijn doel) en is nee zeggen even makkelijk als ja (uitweg)? Zakt een ontwerp, dan kun je het herontwerpen: het doel van de maker blijft, de methode verandert. Fitrun (verzonnen) geeft een gratis proefweek en rekent daarna automatisch. Klik op **Volgende** voor elke toets, dan het oordeel en dan het herontwerp.",
+    "intro": "Je beoordeelt een ontwerp met drie toetsen: werkt het nog als de maker het hardop zegt, helpt het mij iets te halen wat ik zelf wil, en is nee zeggen even makkelijk als ja? De app Fitrun geeft een gratis proefweek en rekent daarna automatisch. Klik op **Volgende** voor elke toets, dan het oordeel en dan een herontwerp dat het doel van de maker houdt.",
     "begrippen": [
       {
         "term": "Manipuleren",
@@ -48,7 +48,7 @@
       }
     ],
     "onderschriften": [
-      "Fitrun, een verzonnen app, geeft een gratis proefweek en rekent daarna automatisch. We leggen drie toetsen aan.",
+      "Fitrun geeft een gratis proefweek en rekent daarna automatisch. We leggen drie toetsen aan.",
       "Toets 1, hardop: werkt het nog als de maker het hardop zegt? De maker rekent erop dat je vergeet op te zeggen. Zegt hij dat hardop, dan werkt het niet meer: je zet een herinnering. Zakt.",
       "Toets 2, mijn doel: helpt het mij iets te halen wat ik zelf wil? Gratis proberen wil de gebruiker zelf. Slaagt.",
       "Toets 3, uitweg: is nee zeggen even makkelijk als ja? Opzeggen kan alleen in de winkel. Zakt.",
@@ -72,6 +72,6 @@
         "antwoord": "Het doel van de maker blijft: abonnees krijgen. De methode verandert: op dag 6 een melding met de prijs, en opzeggen kost één tik. De maker krijgt waarschijnlijk minder abonnees, maar de toetsen slagen."
       }
     ],
-    "kern": "Een ontwerp is manipulerend als het zakt voor de toets hardop of uitweg. Het doel van de maker mag blijven. Verander de methode."
+    "kern": "Een ontwerp is manipulerend als het zakt voor de toets hardop of uitweg. Het doel van de maker mag blijven, maar de methode moet veranderen."
   }
 ]

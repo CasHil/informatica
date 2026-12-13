@@ -22,7 +22,7 @@ Veelgemaakte fout: "C, want nieuwe regels horen onderaan." Dat klopt hier toeval
 
 ## Verkennen
 
-**Kaarten.** (T1)
+**a.** (T1)
 
 | functie | erin | eruit | roept aan |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Veelgemaakte fout: "C, want nieuwe regels horen onderaan." Dat klopt hier toeval
 | `totaal(groep)` | een lijst met personen | een getal: wat de hele groep betaalt | `prijs` (voor elke persoon één keer) |
 | `prijs(leeftijd, heeft_pas)` | een getal en `True` of `False` | een getal: wat één persoon betaalt | niemand |
 
-**Begin.** (T1) Het programma begint op regel 29: de lijst `familie` wordt gemaakt. Daarna draaien de tests van Sam (regel 36 tot en met 43), en daarom staat `Alle tests geslaagd` bovenaan de uitvoer. Regel 46 is het hoofdprogramma: die roept `bon` aan. De regels met `def` worden alleen opgeslagen (D2.1).
+**b.** (T1) Het programma begint op regel 29: de lijst `familie` wordt gemaakt. Daarna draaien de tests van Sam (regel 36 tot en met 43), en daarom staat `Alle tests geslaagd` bovenaan de uitvoer. Regel 46 is het hoofdprogramma: die roept `bon` aan. De regels met `def` worden alleen opgeslagen (D2.1).
 
 Uitvoer van `zwembad.py`:
 
@@ -87,7 +87,9 @@ Vóór de verandering geeft `totaal(vijf)` 30; na de verandering kloppen alle vi
 | 3 | rand | `prijs(65, False)` | 5 |
 | 4 | met pas | `prijs(70, True)` | 4 |
 
-**c.** (T2) Na regel 6 (ook goed: na regel 4). De regels erna moeten nog iets met het seniorenbedrag doen: de pas haalt er 1 euro af (regel 7 en 8). Daarom moeten de seniorenregels vóór de pas staan. Gratis (regel 9 en 10) kan een senior niet raken.
+**c.** (T2) Na regel 6 (ook goed: na regel 4).
+
+**d.** (T2) De regels erna moeten nog iets met het seniorenbedrag doen: de pas haalt er 1 euro af (regel 7 en 8). Daarom moeten de seniorenregels vóór de pas staan. Gratis (regel 9 en 10) kan een senior niet raken.
 
 Zo werken de vier plekken (de tests van Sam slagen op elke plek):
 
@@ -150,7 +152,7 @@ AssertionError
 
 Op het scherm staat bij `File` het volledige pad. In Python 3.10 en ouder ontbreekt de regel met dakjes.
 
-Wat dit laat zien: het vangnet vangt alleen wat je test. Zonder test 4 had de fout erin gezeten met alleen maar groene tests.
+Wat dit laat zien: het vangnet vangt alleen wat je test. Zonder test 4 had de fout erin gezeten terwijl alle tests slaagden.
 
 **Papieren route.** (T1) Met de regels na regel 6: `prijs(70, True)`: `bedrag` 6, niet onder de 12, wel 65 of ouder: 5, pas: 4, niet onder de 4. Uitkomst 4. `prijs(64, False)`: 6, niet onder de 12, niet 65 of ouder, geen pas, niet onder de 4. Uitkomst 6.
 
@@ -182,7 +184,9 @@ Ook goed: na regel 25 (nog in de lus, vóór de print op regel 26) een losse `if
 
 **c en d.** (T1) De bon van 3a, met bovenaan `Alle tests geslaagd` en daaronder ook de bon van de familie.
 
-**e.** (T2) Ja, de tests van `prijs` en `totaal` slagen nog; aan die functies is niets veranderd. Het getal 65 staat nu op twee plekken: in `prijs` en in `bon`. (Het getal 12 stond er al twee keer in: regel 5 en regel 22.) Daar gaat D2.5 over.
+**e.** (T2) Ja, de tests van `prijs` en `totaal` slagen nog; aan die functies is niets veranderd.
+
+**f.** (T2) 65. Het getal 65 staat nu op twee plekken: in `prijs` en in `bon`. (Het getal 12 stond er al twee keer in: regel 5 en regel 22.) Daar gaat D2.5 over.
 
 ## Opdracht 4
 
@@ -241,9 +245,11 @@ Veelgemaakte fout: `tel_kinderen` laten printen in plaats van `return`. Dan kun 
 
 **a.** (T2) Regel 5 (`if leeftijd < 12:` in `prijs`) en regel 22 (`if persoon["leeftijd"] < 12:` in `bon`). Wie opdracht 4 heeft gedaan: ook de regel in `tel_kinderen`. En als je het programma met de hand doorzoekt: de test op regel 38.
 
-**b.** (I) `assert prijs(12, False) == 6`. Na de wens is iemand van 12 een kind en betaalt 4. De test moet worden `assert prijs(12, False) == 4`. Dat mag nu, omdat de wens de eis verandert: de test volgt de eis. In de les ging het om een test die niet meer klopte terwijl de eis hetzelfde bleef; dan heeft de test gelijk en zit de fout in je verandering. Een goed paar voor de nieuwe grens is 12 en 13: `assert prijs(13, False) == 6` erbij.
+**b.** (T2) `assert prijs(12, False) == 6`. Na de wens is iemand van 12 een kind en betaalt 4. De test moet worden `assert prijs(12, False) == 4`.
 
-**c.** (I) Regel 22. Een kind van 12 betaalt dan 4 euro (regel 5 is wel veranderd), maar staat op de bon als `volwassene`. Geen test merkt het: `bon` heeft geen asserts. Als hij regel 5 vergeet, vangt de veranderde test van 5b het wel. Les voor D2.5: wat op twee plekken staat, vergeet je op één plek.
+**c.** (I) Dat mag nu, omdat de wens de eis verandert: de test volgt de eis. In de les ging het om een test die niet meer klopte terwijl de eis hetzelfde bleef; dan heeft de test gelijk en zit de fout in je verandering. Een goed paar voor de nieuwe grens is 12 en 13: `assert prijs(13, False) == 6` erbij.
+
+**d.** (I) Regel 22. Een kind van 12 betaalt dan 4 euro (regel 5 is wel veranderd), maar staat op de bon als `volwassene`. Geen test merkt het: `bon` heeft geen asserts. Als hij regel 5 vergeet, vangt de veranderde test van 5b het wel. Les voor D2.5: wat op twee plekken staat, vergeet je op één plek.
 
 ## Opdracht 6
 

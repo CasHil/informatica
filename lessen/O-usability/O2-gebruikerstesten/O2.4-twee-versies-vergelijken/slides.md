@@ -14,7 +14,7 @@ Twee versies vergelijken
 <!--
 Les O2.4 (alleen vwo). Vorige les in het thema: O2.3 Van resultaten naar verbeterpunten.
 Klaarleggen: per tweetal een dobbelsteen (of een dobbelsteen-app op de telefoon, als de school dat toestaat), wisbordjes en stiften, werkblad O2.4, exit-tickets.
-Het bestand schudtest.py staat klaar in de digitale leeromgeving; de code staat ook op het werkblad.
+Zet schudtest.py en valsalarm.py klaar in de digitale leeromgeving; de code van allebei staat ook op het werkblad.
 Het bord is leeg: ik teken er straks een tabel met twee kolommen op.
 -->
 
@@ -309,10 +309,10 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (20 pe
 
 # Draai nu zelf de schudtest
 
-- Basis: 2a, 2b, 2c
+- Basis: opdracht 2, a tot en met d
 - Verdieping: 2a, 2c, dan 3
 - De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -324,7 +324,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
-Ik zeg de zes punten: wat (de route), hoe (alleen achter een eigen computer, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (hulpkaart, buur, ik), het werk (ik lees de conclusies mee; het werkblad lever je in, en wat niet af is, is huiswerk) en klaar (opdracht 6). Start met het bestand schudtest.py.
+Ik zeg de zes punten: wat (de route), hoe (alleen achter een eigen computer, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst je buur, dan ik), het werk (ik lees de conclusies mee; het werkblad lever je in, en wat niet af is, is huiswerk) en klaar (opdracht 6). Start met het bestand schudtest.py.
 Wie bij controle 2 tot en met 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat je conclusie bij de toevalskans past?".
 Computers starten kost ongeveer 2 minuten; reken dat mee. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden.
 Basis: drie meetuitkomsten door het bestand laten draaien en een conclusie schrijven. Verdieping: twee uitkomsten, en dan zelf onderzoeken hoe vaak een test een vals alarm geeft.

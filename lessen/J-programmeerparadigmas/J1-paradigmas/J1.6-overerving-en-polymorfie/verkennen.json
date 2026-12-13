@@ -17,18 +17,18 @@
         "uitleg": "Een klasse die de methoden van een andere klasse overneemt, zodat je ze niet opnieuw hoeft te schrijven. Je schrijft alleen op wat anders is."
       }
     ],
-    "intro": "Een bank heeft drie soorten rekening: een gewone, een betaalrekening en een spaarrekening. Als je voor elke soort een eigen klasse schrijft, staat bijna dezelfde code drie keer in je programma. Je ziet de drie klassen met hun methoden. Klik op **Volgende** en kijk wat er gelijk is en wat anders, en wat er gebeurt als de bank een methode verbetert. Voorspel steeds eerst wat er komt.",
+    "intro": "Een bank heeft drie soorten rekening, elk met een eigen klasse. Bijna dezelfde code staat dus drie keer in het programma. Klik op **Volgende** en kijk wat gelijk is en wat anders.",
     "opdrachten": [
       {
         "vraag": "Welke methode verschilt tussen de drie klassen, en welke zijn gelijk?",
-        "antwoord": "Alleen `opnemen` is anders (geel bij de betaalrekening en de spaarrekening). `__init__` en `storten` zijn in alle drie gelijk."
+        "antwoord": "Alleen `opnemen` is anders bij de betaalrekening en de spaarrekening. `__init__` en `storten` zijn in alle drie gelijk."
       },
       {
-        "vraag": "De bank verandert `storten`. Op hoeveel plekken moet je dat aanpassen, en wat gaat er mis als je er één vergeet?",
+        "vraag": "De bank verandert `storten`. Op hoeveel plekken moet je dat aanpassen?",
         "antwoord": "Op drie plekken. Vergeet je er één, dan werken de rekeningen niet meer hetzelfde."
       },
       {
-        "vraag": "Klik naar het laatste beeld. Wat staat er nu bij de betaalrekening en de spaarrekening bij `__init__` en `storten`?",
+        "vraag": "Klik naar het laatste beeld. Wat staat er nu bij de betaalrekening en de spaarrekening op de plek van `__init__` en `storten`?",
         "antwoord": "Geërfd. De twee soorten schrijven alleen op wat anders is, en nemen de rest over van Rekening."
       }
     ],
@@ -53,15 +53,15 @@
         "uitleg": "Een functie die bij een klasse hoort, zoals storten of opnemen."
       }
     ],
-    "intro": "Een subklasse erft alle methoden van de bovenklasse. Hier is `Betaalrekening` een subklasse van `Rekening`: in de code staat `class Betaalrekening(Rekening)` en verder niets. Betaalrekening heeft dus zelf geen methoden. Boven zie je de aanroep, eronder de twee klassen. Klik op **Volgende** en kijk waar Python een methode zoekt: eerst in de klasse van het object, daarna in de bovenklasse.",
+    "intro": "Hier is `Betaalrekening` een subklasse van `Rekening`, zonder eigen methoden. Boven zie je de aanroep, eronder de twee klassen. Klik op **Volgende** en kijk in welke klasse Python de methode vindt.",
     "opdrachten": [
       {
-        "vraag": "Waar zoekt Python `__init__` als je `Betaalrekening(\"Noor\", 20)` maakt, en waar vindt Python hem?",
-        "antwoord": "Eerst in Betaalrekening (daar niet), dan in Rekening, daar staat hij. Noor krijgt een saldo van 20."
+        "vraag": "Je maakt `Betaalrekening(\"Noor\", 20)`. In welke klasse vindt Python `__init__`?",
+        "antwoord": "In Rekening. Python zoekt eerst in Betaalrekening, maar daar staat hij niet. Noor krijgt saldo 20."
       },
       {
         "vraag": "En bij `noor.storten(10)`?",
-        "antwoord": "Dezelfde zoekweg: eerst Betaalrekening, dan Rekening, die heeft storten. Het saldo wordt 30."
+        "antwoord": "Ook in Rekening: eerst Betaalrekening, dan Rekening. Het saldo wordt 30."
       },
       {
         "vraag": "Betaalrekening heeft geen enkele eigen methode. Waarom werkt het dan toch?",
@@ -85,15 +85,15 @@
         "uitleg": "Een methode in de subklasse met dezelfde naam als in de bovenklasse. Voor objecten van de subklasse wint de eigen methode."
       }
     ],
-    "intro": "Staat een methode met dezelfde naam in de subklasse, dan gebruikt Python die. De gewone `Rekening` laat je niet meer opnemen dan je saldo. De `Betaalrekening` heeft een eigen `opnemen` en mag tot 100 onder nul. Het gele kader is de klasse waar Python de methode vindt. Klik op **Volgende** en kijk welke klasse de methode uitvoert. Sam heeft een gewone rekening, Noor een betaalrekening.",
+    "intro": "De `Betaalrekening` heeft een eigen `opnemen` en mag tot 100 onder nul. Sam heeft een gewone rekening, Noor een betaalrekening. Klik op **Volgende** en kijk welke klasse de methode uitvoert.",
     "opdrachten": [
       {
         "vraag": "Bij `noor.opnemen(100)` staat `opnemen` in twee klassen. Welke wint?",
-        "antwoord": "Betaalrekening: Python zoekt daar eerst en vindt hem direct. De eigen methode overschrijft die van de bovenklasse. Het saldo wordt -80 en de uitkomst is True."
+        "antwoord": "Die van Betaalrekening: Python zoekt daar eerst. Het saldo wordt -80 en de uitkomst is True."
       },
       {
         "vraag": "Wat gebeurt er bij `sam.opnemen(100)`, waar Sam een gewone Rekening heeft?",
-        "antwoord": "De `opnemen` van Rekening beslist: 100 is meer dan het saldo van 20, dus False. De methode van de bovenklasse blijft bestaan voor de andere soorten."
+        "antwoord": "De `opnemen` van Rekening: 100 is meer dan het saldo van 20, dus False. De methode van de bovenklasse blijft gelden voor gewone rekeningen."
       },
       {
         "vraag": "Betaalrekening heeft geen eigen `storten`. Wat doet `noor.storten(5)` met saldo -80?",
@@ -110,22 +110,22 @@
     "begrippen": [
       {
         "term": "Polymorfie",
-        "uitleg": "Dezelfde aanroep doet bij elk soort object iets anders, afhankelijk van de klasse van het object."
+        "uitleg": "Dezelfde aanroep doet bij elke soort object iets anders, afhankelijk van de klasse van het object."
       },
       {
         "term": "Overschrijven",
         "uitleg": "Een methode in de subklasse met dezelfde naam als in de bovenklasse. Voor objecten van de subklasse wint de eigen methode."
       }
     ],
-    "intro": "In één lus roept de code bij drie rekeningen dezelfde regel aan: `r.opnemen(120)`. Sam heeft een gewone rekening, Noor een betaalrekening en Daan een spaarrekening, alle drie met saldo 80. Elke soort heeft een eigen `opnemen`: de gewone weigert meer dan het saldo, de betaalrekening mag tot 100 onder nul, de spaarrekening weigert meer dan 50 per keer. Klik op **Volgende** en kijk welke methode elk object uitvoert.",
+    "intro": "Sam heeft een gewone rekening, Noor een betaalrekening en Daan een spaarrekening, alle drie met saldo 80. Eén lus roept bij alle drie `r.opnemen(120)` aan. Klik op **Volgende** en kijk welke methode elk object uitvoert.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat geeft `opnemen(120)` bij elk van de drie? Klik dan door.",
         "antwoord": "Sam: False, Noor: True (saldo -40) en Daan: False. Alleen de betaalrekening mag onder nul."
       },
       {
-        "vraag": "Is de regel in de lus voor de drie rekeningen hetzelfde?",
-        "antwoord": "Ja: precies dezelfde regel. Wat er gebeurt, hangt af van de soort rekening die in `r` zit."
+        "vraag": "Is de regel in de lus bij de drie rekeningen dezelfde?",
+        "antwoord": "Ja. Wat er gebeurt, hangt af van de soort rekening in `r`."
       },
       {
         "vraag": "Wat moet je in de lus veranderen als er een vierde soort rekening bijkomt?",

@@ -3,12 +3,24 @@
     "component": "VormenKaart",
     "slug": "gegevens-in-verschillende-vormen",
     "titel": "Gegevens in verschillende vormen",
-    "intro": "Dezelfde gegevens kun je op verschillende manieren opschrijven, en elke manier heet een representatie. Je ziet hier vier leerlingen (Sam, Noor, Daan en Yara) met hun klas en cijfer, in vier vormen. Sommige vormen bewaren maar een deel van de gegevens. Klik op **Volgende**: in alle vier de vormen licht tegelijk hetzelfde gegeven op, en een vorm die dat gegeven niet bewaart krijgt een label met een stippellijn.",
+    "intro": "Vier leerlingen met hun klas en cijfer, in vier vormen. Elke vorm heet een representatie. Klik op **Volgende**: in alle vormen licht hetzelfde gegeven op, en een vorm die het niet bewaart, krijgt een label.",
     "begrippen": [
-      { "term": "Lijst", "uitleg": "Waarden achter elkaar tussen vierkante haken, in een vaste volgorde. Twee lijsten naast elkaar horen bij elkaar omdat ze op dezelfde plek staan." },
-      { "term": "Dictionary", "uitleg": "Een verzameling laatjes, elk met een sleutel (het label) en een waarde. Hier is de naam de sleutel en het cijfer de waarde." },
-      { "term": "Lijst van dictionaries", "uitleg": "Een lijst waarin elk onderdeel een dictionary is: één kaart per leerling, met daarop naam, klas en cijfer." },
-      { "term": "Tekstbestand", "uitleg": "Gewone tekst, hier met één regel per leerling en puntkomma's tussen de gegevens." }
+      {
+        "term": "Lijst",
+        "uitleg": "Waarden achter elkaar tussen vierkante haken, in een vaste volgorde. Twee lijsten naast elkaar horen bij elkaar omdat ze op dezelfde plek staan."
+      },
+      {
+        "term": "Dictionary",
+        "uitleg": "Een verzameling laatjes, elk met een sleutel (het label) en een waarde. Hier is de naam de sleutel en het cijfer de waarde."
+      },
+      {
+        "term": "Lijst van dictionaries",
+        "uitleg": "Een lijst waarin elk onderdeel een dictionary is: één kaart per leerling, met daarop naam, klas en cijfer."
+      },
+      {
+        "term": "Tekstbestand",
+        "uitleg": "Gewone tekst, hier met één regel per leerling en puntkomma's tussen de gegevens."
+      }
     ],
     "onderschriften": [
       "Vier vormen voor dezelfde vier leerlingen. Twee lijsten en de dictionary hebben namen en cijfers. De lijst van dictionaries en het tekstbestand hebben ook de klassen. Nog niets is gemarkeerd.",
@@ -18,15 +30,15 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Klik één keer op **Volgende**. De klassen lichten op. In welke vormen is dat niet gelukt, en wat staat er in het label?",
+        "vraag": "Klik één keer op **Volgende**: de klassen lichten op. Welke vormen hebben geen klassen?",
         "antwoord": "In de eerste twee vormen, de twee lijsten en de dictionary. Daar staat **klas: niet bewaard**. Alleen de lijst van dictionaries en het tekstbestand hebben de klassen bewaard."
       },
       {
-        "vraag": "Klik nog een keer: alles van Noor licht op. Welke vormen hebben de meeste gegevens over haar?",
+        "vraag": "Klik nog een keer: alles van Noor licht op. Welke vormen weten het meest over haar?",
         "antwoord": "De lijst van dictionaries en het tekstbestand: naam Noor, klas 4A en cijfer 6.0. De twee lijsten en de dictionary kennen alleen haar naam en cijfer."
       },
       {
-        "vraag": "Je wilt weten wie er in 4A zit. In welke vormen kan dat, en in welke niet?",
+        "vraag": "Je wilt weten wie er in 4A zit. In welke vormen kan dat?",
         "antwoord": "Alleen in de lijst van dictionaries en het tekstbestand (Noor en Yara). In de andere twee vormen staat de klas niet, dus het antwoord staat er niet in."
       },
       {
@@ -41,10 +53,16 @@
     "dia": 11,
     "slug": "een-lijst-omzetten-in-een-dictionary",
     "titel": "Een lijst omzetten in een dictionary",
-    "intro": "Met een kort Python-programma kun je gegevens van de ene vorm naar de andere omzetten. Hier staat een lijst `leerlingen` met twee kaarten: elke kaart is een dictionary met een naam, een klas en een cijfer. Het programma maakt er een nieuwe dictionary van met alleen naam en cijfer. Links zie je de code, rechts het geheugen en de uitvoer. Klik op **Volgende**: elke klik voert één regel uit en de tekst eronder zegt wat er gebeurt.",
+    "intro": "De lijst `leerlingen` heeft twee kaarten, met elk een naam, een klas en een cijfer. Het programma maakt er een dictionary van met alleen naam en cijfer. Klik op **Volgende**: elke klik voert één regel uit.",
     "begrippen": [
-      { "term": "Dictionary", "uitleg": "Een verzameling laatjes, elk met een sleutel (het label) en een waarde. Met `cijfers[\"Sam\"]` pak je de waarde van het laatje Sam." },
-      { "term": "Lus", "uitleg": "Met `for kaart in leerlingen:` voert Python de regels eronder één keer uit voor elke kaart in de lijst. Bij elke ronde is `kaart` de volgende kaart." }
+      {
+        "term": "Dictionary",
+        "uitleg": "Een verzameling laatjes, elk met een sleutel (het label) en een waarde. Met `cijfers[\"Sam\"]` pak je de waarde van het laatje Sam."
+      },
+      {
+        "term": "Lus",
+        "uitleg": "Met `for kaart in leerlingen:` voert Python de regels eronder één keer uit voor elke kaart in de lijst. Bij elke ronde is `kaart` de volgende kaart."
+      }
     ],
     "opdrachten": [
       {
@@ -56,8 +74,8 @@
         "antwoord": "Nergens. De lus pakt alleen `kaart[\"naam\"]` en `kaart[\"cijfer\"]`. De klas gaat verloren bij het omzetten."
       },
       {
-        "vraag": "Welke stap zorgt na stap 4 voor een tweede laatje? Hoeveel laatjes heeft de dictionary aan het eind?",
-        "antwoord": "Stap 7, regel 4 in de tweede ronde van de lus. Aan het eind zijn het er 2: `{'Sam': 7.5, 'Noor': 6.0}`. Er is voor elke kaart in de lijst één laatje gekomen."
+        "vraag": "Hoeveel laatjes heeft de dictionary aan het eind?",
+        "antwoord": "Twee: `{'Sam': 7.5, 'Noor': 6.0}`. Elke kaart in de lijst levert één laatje op. Het tweede komt erbij in stap 7."
       }
     ],
     "kern": "Een lus kan een vorm omzetten in een andere, maar hij maakt geen gegevens bij. Wat je niet meeneemt, ben je kwijt."

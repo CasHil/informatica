@@ -9,14 +9,14 @@
   font-family: var(--f-mono);
   font-size: 20px !important;
   line-height: 1.45 !important;
-  background: #EDE5D0 !important;
+  background: #F3EDDD !important;
   border-radius: var(--r-sm);
   padding: 16px 20px !important;
 }
 .slidev-layout :not(pre) > code {
   font-family: var(--f-mono);
   font-size: 0.86em;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: 4px;
   padding: 0.05em 0.3em;
 }
@@ -40,8 +40,9 @@
   color: var(--c-cream);
   background: var(--c-forest);
   border: 0;
-  border-radius: var(--r-sm);
-  padding: 6px 14px;
+  border-radius: 999px; /* pillen, zoals de knoppen op de site */
+  padding: 7px 18px;
+  min-width: 2.4em; /* ook een knop met één teken blijft op de telefoon groot genoeg om te tikken */
   cursor: pointer;
 }
 .les-knop:hover { background: var(--c-moss); }
@@ -90,7 +91,7 @@
    Hier blijven alle regels leesbaar: de andere regels krijgen één rustige kleur die nog
    4,5:1 haalt, de gemarkeerde regel een lichte band met een streep ervoor. */
 .slidev-layout .slidev-code .slidev-code-dishonored { opacity: 1; }
-.slidev-layout .slidev-code .slidev-code-dishonored span { color: #625F55 !important; }
+.slidev-layout .slidev-code .slidev-code-dishonored span { color: #5F5D84 !important; }
 .slidev-layout .slidev-code .slidev-code-highlighted {
   background: #FBF8F0;
   box-shadow: -6px 0 0 #FBF8F0, -10px 0 0 var(--c-forest);
@@ -98,4 +99,4 @@
 }
 
 /* Slidev's line numbers are light grey (about 2:1 on the code background); muted passes AA. */
-.slidev-code-line-numbers .slidev-code code .line::before { color: #625F55 !important; opacity: 1 !important; }
+.slidev-code-line-numbers .slidev-code code .line::before { color: #5F5D84 !important; opacity: 1 !important; }

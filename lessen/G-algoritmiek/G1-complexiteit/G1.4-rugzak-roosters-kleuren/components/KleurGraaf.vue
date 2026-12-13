@@ -11,8 +11,8 @@
  *
  * - `knopen`: [{ id, x, y }] met x en y in een vlak van `breedte` bij `hoogte`.
  * - `kanten`: [['A', 'B'], ...].
- * - `kleuren`: aantal kleuren bij het klikken (standaard 3). Kleur 1 is donkergroen,
- *   2 zonnebloemgeel, 3 saliegroen, 4 mos. Het kleurnummer staat ook bij de knoop.
+ * - `kleuren`: aantal kleuren bij het klikken (standaard 3). Kleur 1 is donkerblauw,
+ *   2 zonnebloemgeel, 3 lichtpaars, 4 grijsblauw. Het kleurnummer staat ook bij de knoop.
  * - `kleur`: { knoop: kleurnummer } in vast beeld.
  * - `naam`: { knoop: tekst } als de tekst in de cirkel anders moet zijn dan de id.
  * - `zichtbaar`: ids van de knopen die getekend worden (standaard alle).

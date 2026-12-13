@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /**
  * De modelkaart van één model: het verschijnsel staat altijd bovenaan, daaronder verschijnt per klik
- * één regel van de kaart (toestand, modelregel, instellingen, begin en duur, controle).
+ * één regel van de kaart (toestand, modelregel, instellingen, begin en duur, controlefeit).
  * De nieuwste regel is gemarkeerd. Het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 5` op de slide.
  *
@@ -16,9 +16,9 @@ const stap = computed(() => Math.min(Math.max($clicks.value ?? 0, 0), 5))
 const regels = [
   { kop: 'Toestand', tekst: 'de snelheid van de springer, in meter per seconde' },
   { kop: 'Modelregel', tekst: 'nieuwe snelheid = oude snelheid + (g min luchtweerstand), met luchtweerstand = c keer snelheid keer snelheid' },
-  { kop: 'Instellingen', tekst: 'g = 9,8 · c = 0,0032 · tijdstap 1 seconde' },
-  { kop: 'Begin en duur', tekst: 'snelheid 0 · 60 stappen' },
-  { kop: 'Controle', tekst: 'eindsnelheid ongeveer 55 m/s, en wortel uit g gedeeld door c' },
+  { kop: 'Instellingen', tekst: 'g = 9,8 · c = 0,0032' },
+  { kop: 'Begin en duur', tekst: 'snelheid 0 · tijdstap 1 seconde · 60 stappen' },
+  { kop: 'Controlefeit', tekst: 'een springer zonder open scherm haalt ongeveer 55 m/s' },
 ]
 </script>
 

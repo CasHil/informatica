@@ -6,7 +6,7 @@
  * modus "ontdek" (alle groepjes tegelijk, 4 klikken):
  *   klik 1 verdeelt in groepjes, klik 2 toont elk groepje als decimaal getal, klik 3 zet de
  *   getallen van 10 of meer in het geel (twee cijfers in één plek), klik 4 geeft ze één teken.
- *   <Nibbles modus="ontdek" bits="000111100011101000101011" />      clicks: 4
+ *   <Nibbles modus="ontdek" bits="000111110001110101010010" />      clicks: 4
  * modus "voordoen" (één klik per groepje, 1 + aantal groepjes klikken):
  *   klik 1 verdeelt, daarna telt elke klik de waarden van één groepje op en geeft het zijn teken.
  *   <Nibbles modus="voordoen" bits="10111100" />                     clicks: 3

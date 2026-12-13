@@ -2,17 +2,14 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Drie vragen om een systeem te beoordelen.**
+> 1. Wat is het doel?
+> 2. Wat is nieuw? Wat doet het bij een situatie die niemand vooraf uitschreef?
+> 3. Wie voorzag dat? Kon een mens voor elk geval een regel schrijven? Zo ja, dan zijn het vaste regels. Zo nee, dan is het AI.
 
-Je gebruikt drie vragen om een systeem te beoordelen:
+## Opdracht 1: vaste regels of AI?
 
-1. **Wat is het doel?**
-2. **Wat is nieuw?** Wat doet het bij een situatie die niemand specifiek uitschreef?
-3. **Wie voorzag dat?** Kon een mens voor elk geval een regel schrijven? Zo ja, dan zijn het vaste regels. Zo nee, dan is het AI.
-
-## Opdracht 1: samen
-
-Vul de tabel in. Systeem 1 doet de docent voor, systeem 2 doen jullie samen, systeem 3 doe je alleen. Systeem 4 bespreken we daarna.
+Vul de tabel in.
 
 | Systeem | Wat is nieuw? | Doet het daar iets goeds mee? | Vaste regels (V) of AI (A)? |
 | --- | --- | --- | --- |
@@ -21,39 +18,43 @@ Vul de tabel in. Systeem 1 doet de docent voor, systeem 2 doen jullie samen, sys
 | 3. Een webwinkel met een lijstje dat een medewerker schreef: wie een tent koopt, ziet een slaapzak | | | |
 | 4. Een app die een zin vertaalt die nog nooit is vertaald | | | |
 
-## Opdracht 2: pas de drie vragen toe
+## Opdracht 2: intelligent of niet?
 
-**a.** Schrijf in eigen woorden op: wat is de test voor intelligent gedrag?
+**a.** Schrijf in eigen woorden op wat de test voor intelligent gedrag is.
 
-**b.** Beoordeel de systemen. Zet erbij of het gedrag intelligent is en geef één reden.
+**b.** Is het gedrag van deze systemen intelligent? Schrijf bij elk systeem ja of nee, met één reden.
 
 1. Een kassa die de prijs van een artikel opzoekt in een lijst.
-2. Een spamfilter dat een nieuwe phishingmail vangt die het nog nooit zag.
-3. Een rolluik dat om 22:00 uur sluit.
+2. Een spamfilter dat een nieuwe phishingmail tegenhoudt die het nog nooit zag.
+3. Een rolluik dat om 22:00 uur dichtgaat.
 
-**c.** In de les werd P voor een mens aangezien. Waarom was P toch geen intelligent systeem? Gebruik de test uit **a**.
+**c.** In de les hield de klas P eerst voor een mens. P is het programma met vier regels uit opdracht 5. Leg met de test uit **a** uit waarom P geen intelligent gedrag laat zien.
 
-## Opdracht 3: waar of niet waar? (havo)
+## Opdracht 3: klopt de stelling? (havo)
 
-Zeg of de stelling klopt en leg uit met één zin.
+Schrijf bij elke stelling of hij klopt, en leg in één zin uit waarom.
 
 1. Een snelle computer is intelligent.
-2. Een programma met veel regels is slimmer dan een met weinig regels.
+2. Een programma met veel regels is slimmer dan een programma met weinig regels.
 3. Een systeem dat leert, laat altijd intelligent gedrag zien.
 
 ## Opdracht 4: schaken en het AI-effect (vwo)
 
-In 1997 versloeg een schaakcomputer de wereldkampioen. Het programma zocht vooruit en gebruikte regels die mensen hadden geschreven.
+In 1997 versloeg een schaakcomputer de wereldkampioen. Het programma zocht zetten vooruit en gebruikte regels die mensen hadden geschreven.
 
 **a.** Laat het schaakprogramma intelligent gedrag zien volgens de test? Leg uit.
 
-**b.** Betekent "AI" dus dat een systeem zelf leert? Leg uit met dit voorbeeld.
+**b.** Betekent AI dat een systeem zelf leert? Leg uit met dit voorbeeld.
 
-**c.** Veel mensen noemen schaakprogramma's nu "gewoon software", terwijl ze het vroeger AI noemden. Waarom, denk je? Verzin een ander voorbeeld van iets dat eerst AI leek en nu gewoon is.
+**c.** Veel mensen noemen schaakprogramma's nu "gewoon software", maar vroeger noemden ze het AI. Hoe komt dat, denk je?
 
-## Opdracht 5: extra, met computer (huiswerk, ongeveer 15 minuten)
+**d.** Bedenk nog een voorbeeld van iets wat eerst AI leek en nu gewoon is.
 
-Typ het programma `antwoord` van slide 6 over en draai het. Hulp: `zin.startswith("ik ben ")` is waar als de zin zo begint, `strip(".?! ")` haalt die tekens van het begin en eind weg, en `zin[7:]` is de zin vanaf teken 7, dus zonder "ik ben ".
+## Opdracht 5: het programma P (extra)
+
+Dit is het programma P uit de les. Typ het over en voer het uit.
+
+> **Nieuwe Python.** `zin.startswith("ik ben ")` is waar als de zin zo begint. `strip(".?! ")` haalt die tekens weg aan het begin en het eind. `zin[7:]` is de zin vanaf teken 7, dus zonder "ik ben ".
 
 ```python
 def antwoord(zin):
@@ -69,16 +70,8 @@ def antwoord(zin):
 print(antwoord("Ik ben blij."))
 ```
 
-**a.** (traceren) Wat geeft `antwoord("Ik heb honger")` terug? Voorspel eerst, draai daarna.
+**a.** Wat geeft `antwoord("Ik heb honger")` terug? Schrijf eerst je voorspelling op en controleer die daarna.
 
-**b.** (schrijven) Voeg een regel toe voor zinnen met het woord "school". Welke zin typ je om hem te testen?
+**b.** Voeg een regel toe voor zinnen met het woord "school". Schrijf op met welke zin je hem test.
 
-**c.** (uitleggen) Bedenk drie zinnen waar het programma een raar antwoord op geeft. Wat zegt dat over een programma met vaste regels?
-
-## Afsluiting: exit-ticket
-
-Op een los briefje:
-
-1. Wat is de test voor intelligent gedrag?
-2. Noem een programma met vaste regels en een AI-systeem.
-3. Wat is cognitive computing, in één zin?
+**c.** Bedenk drie zinnen waarop P een raar antwoord geeft. Wat zegt dat over een programma met vaste regels?

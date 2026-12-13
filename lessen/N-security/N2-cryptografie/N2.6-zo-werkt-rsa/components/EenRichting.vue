@@ -62,7 +62,7 @@ const tekst = (x: number) => x.toLocaleString('nl-NL')
 .er-naam b { font-size: 22px; color: var(--c-forest); }
 .er-naam span { font-size: 18px; font-family: var(--f-mono); color: var(--c-moss); }
 .er-banen { display: flex; flex-direction: column; gap: 4px; position: relative;
-  background: repeating-linear-gradient(to right, transparent 0, transparent calc(100% / 7 - 1px), rgba(63, 106, 75, 0.25) calc(100% / 7 - 1px), rgba(63, 106, 75, 0.25) calc(100% / 7)); }
+  background: repeating-linear-gradient(to right, transparent 0, transparent calc(100% / 7 - 1px), rgba(74, 72, 128, 0.25) calc(100% / 7 - 1px), rgba(74, 72, 128, 0.25) calc(100% / 7)); }
 .er-baan { display: flex; align-items: center; height: 22px; }
 .er-balk { display: block; height: 100%; border-radius: 3px; transition: width 0.4s ease; }
 .er-getal { font-size: 18px; font-weight: 700; margin-left: 8px; color: var(--c-ink); white-space: nowrap; }

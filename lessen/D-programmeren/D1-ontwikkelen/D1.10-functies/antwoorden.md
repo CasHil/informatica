@@ -1,18 +1,20 @@
 # Antwoorden D1.10: Functies
 
-Alle code is uitgevoerd met Python 3 (versie 3.13) en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat er in oudere versies anders is, staat in het lesplan onder Materiaal.
+Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn die van Python 3.11 en nieuwer; wat er in oudere versies anders is, staat in het lesplan onder Materiaal.
 
-## Opdracht Ontdekken
+## Opdracht 1
 
 **a.** (T1) Drie regels: regel 4, 8 en 12.
 
-**b.** (T2) Op twintig plekken. Je vergeet er makkelijk één, of je maakt op één plek een typfout. Dan zijn de refreinen niet meer gelijk en dat zie je pas als je het hele lied naleest.
+**b.** (T1) Op twintig plekken.
 
-**c.** (I) In een liedboekje staat het refrein één keer uitgeschreven. Daarna staat er alleen nog het woord "Refrein". Dat wil je in een programma ook: het blok één keer schrijven, het een naam geven en daarna alleen de naam noemen.
+**c.** (T2) Je vergeet er makkelijk één, of je maakt op één plek een typfout. Dan zijn de refreinen niet meer gelijk en dat zie je pas als je het hele lied naleest.
 
-Het gaat er bij c om dat de leerling het idee zelf zegt. De woorden "functie", "def" en "aanroepen" komen pas daarna.
+**d.** (I) In een liedboekje staat het refrein één keer uitgeschreven. Daarna staat er alleen nog het woord "Refrein". Dat wil je in een programma ook: het blok één keer schrijven, het een naam geven en daarna alleen de naam noemen.
 
-## Opdracht 1
+Het gaat er bij d om dat de leerling het idee zelf zegt. De woorden "functie", "def" en "aanroepen" komen pas daarna.
+
+## Opdracht 2
 
 **a.** (T1) Volgorde: 1, 4, 5, 2, 6, 7, 2, 8, 2.
 
@@ -48,10 +50,10 @@ Veelgemaakte fouten:
 
 - De volgorde begint met 1, 2: de leerling voert het blok uit bij het lezen van de definitie. Vraag: "Staat er op regel 1 een aanroep of een definitie?"
 - Regel 1 (en 5) ontbreekt: niet fout gedacht, wel afgesproken dat de regel met `def` meetelt. Python doet daar iets: hij onthoudt de naam.
-- Na het blok gaat de leerling door met de regel onder het blok (bij a: na regel 2 naar regel 4). De leerling vergeet de bladwijzer. Laat hem een pijl terug tekenen naar de aanroep.
+- Na het blok gaat de leerling door met de regel onder het blok (bij a: na regel 2 naar regel 4). De leerling vergeet de bladwijzer. Laat een pijl terug tekenen naar de aanroep.
 - Bij c `tak tik tak`: de lus doet de aanroep twee keer. `tik tak tik tik tak`: de def-blokken zijn als uitvoer gelezen.
 
-## Opdracht 2
+## Opdracht 3
 
 **a.** (T1)
 
@@ -77,7 +79,7 @@ def lijn():
 
 Veelgemaakte fouten: `lijn` zonder haakjes (er gebeurt niets, en er komt geen foutmelding), de dubbele punt na `def lijn()` vergeten (`SyntaxError`), het blok niet ingesprongen (`IndentationError`).
 
-## Opdracht 3
+## Opdracht 4
 
 **a.** (T1) De regels `print("3")`, `print("2")`, `print("1")` en `print("Start!")` staan er twee keer: regel 2 tot en met 5 en regel 7 tot en met 10.
 
@@ -113,7 +115,7 @@ def aftellen():
 
 Of met `for i in range(3, 0, -1): print(i)`, als de leerling `range` met drie getallen kent. De rest van het programma merkt er niets van: de aanroepen blijven `aftellen()` en de uitvoer is gelijk. Dat is het punt: wie de functie aanroept, hoeft niet te weten hoe hij het vanbinnen doet.
 
-## Opdracht 4
+## Opdracht 5
 
 **a.** (T2) Er gebeurt niets, ook geen foutmelding. `groet` zonder haakjes is alleen de naam, geen aanroep. Verbetering: `groet()`.
 
@@ -123,7 +125,7 @@ Of met `for i in range(3, 0, -1): print(i)`, als de leerling `range` met drie ge
 
 **d.** (T2) Er gebeurt niets. De functie is gedefinieerd, maar wordt nergens aangeroepen. Verbetering: onderaan, tegen de kantlijn, `groet()` toevoegen.
 
-## Opdracht 5
+## Opdracht 6
 
 **a.** (T1)
 
@@ -139,50 +141,19 @@ Einde
 
 **c.** (I) De eerste keer bij regel 10 (de aanroep van `kop`) en bij regel 5 (de eerste aanroep van `lijn`). De tweede keer bij regel 10 en regel 7. Python gaat steeds terug naar de bladwijzer die hij het laatst heeft gelegd.
 
-**d.** (I) Ja, het werkt en de uitvoer is gelijk. Bij een definitie onthoudt Python alleen de naam en het blok. Hij voert het blok niet uit, dus hij merkt dan nog niet dat er `lijn()` in staat. Pas bij de aanroep op regel 10 voert hij het blok van `kop` uit, en dan kent hij `lijn` al. Het gaat alleen mis als de aanroep `kop()` boven een van de twee definities staat.
+**d.** (T2) Ja, het werkt en de uitvoer is gelijk.
 
-## Opdracht 6
+**e.** (I) Bij een definitie onthoudt Python alleen de naam en het blok. Hij voert het blok niet uit, dus hij merkt dan nog niet dat er `lijn()` in staat. Pas bij de aanroep op regel 10 voert hij het blok van `kop` uit, en dan kent hij `lijn` al. Het gaat alleen mis als de aanroep `kop()` boven een van de twee definities staat.
 
-(T2) Eigen werk. Let op:
+## Opdracht 7
+
+**a.** (T2) Eigen werk. Let op:
 
 - het refrein staat één keer in het programma, in een functie met een naam die zegt wat het is;
 - de definitie staat bovenaan, de coupletten en de aanroepen staan eronder;
 - er zijn minstens drie aanroepen.
 
-## Opdracht 7
-
-**a.** (T1)
-
-```python
-import random
-
-def gooi():
-    worp = random.randint(1, 6)
-    print("Je gooit", worp)
-
-gooi()
-gooi()
-gooi()
-```
-
-**b.** (T2)
-
-```python
-for i in range(10):
-    gooi()
-```
-
-**c.** (T2)
-
-```python
-def gooi():
-    worp = random.randint(1, 6)
-    print("Je gooit", worp)
-    if worp == 6:
-        print("Zes!")
-```
-
-Op één plek: in de functie, met twee regels erbij. Alle tien de worpen doen meteen mee.
+**b.** (T1) Eén regel in de functie aanpassen is genoeg: alle refreinen veranderen mee.
 
 ## Exit-ticket
 

@@ -58,11 +58,11 @@ for speler in spelers:
     print(speler["naam"], speler["levens"])
 ```
 
-Het hele programma staat op je werkblad, bij Ontdekken.
+Het hele programma staat op je werkblad, bij opdracht 1.
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). Werkblad, opdracht Ontdekken, in tweetallen, vier minuten.
-a: voorspel de uitvoer. b: op welke regel stopt Python, op welke regel zit de fout? c: schrijf een functie maak_speler(naam) waarmee deze fout niet meer kan.
+ONTDEKKEN (0:03 tot 0:07). Werkblad, opdracht 1, in tweetallen, vier minuten.
+a: voorspel de uitvoer. b: op welke regel stopt Python, op welke regel zit de fout? c en d: schrijf een functie maak_speler(naam) waarmee deze fout niet meer kan, en gebruik hem.
 Ik zeg niets over klassen. Ik loop rond en kijk wie de tikfout bij Yara ziet.
 Vragen die helpen: "Hoe weet je zeker dat de vierde speler ook goed wordt gemaakt?" "Wie controleert dat?"
 -->
@@ -96,7 +96,7 @@ De fout is gemaakt op regel 9, bij Yara.
 ONTDEKKEN (0:07 tot 0:10). "Wie had drie regels uitvoer?" Handen. Dan de vragen: "Op welke regel stopt Python?" Regel 2. "Op welke regel is de fout gemaakt?" Regel 9. Dan klikken.
 "Wat is daar lastig aan?" De melding wijst naar een regel waar niets mis mee is.
 Twee tweetallen lezen hun maak_speler voor. Ik schrijf er één op het bord.
-Vraag d van het werkblad: "Kijk naar raak en leeft. Wat hebben ze gemeen?" Allebei een speler als eerste parameter: het zijn functies van een speler.
+Vraag 1e van het werkblad: "Kijk naar raak en leeft. Wat hebben ze gemeen?" Allebei een speler als eerste parameter: het zijn functies van een speler.
 -->
 
 ---
@@ -324,39 +324,39 @@ clicks: 1
 
 # Samen: geef de speler twee methoden erbij
 
-Werkblad, opdracht 1.
+Werkblad, opdracht 2.
 
-- 1a: `leeft`, samen op het bord
-- 1b: `genees`, in tweetallen
-- 1c: voorspel de uitvoer, alleen
+- 2a: `leeft`, samen op het bord
+- 2b: `genees`, met je buur
+- 2c: voorspel de uitvoer, alleen
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Schrijf de eerste regel van de uitvoer van 1c op je wisbordje.
+Schrijf de eerste regel van de uitvoer van 2c op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe, wij doen, jij doet.
-1a schrijf ik op het bord, hardop: "Een methode staat ingesprongen onder class. De eerste parameter is altijd self. Wat moet eruit komen? True of False. return self.levens > 0."
-1b in tweetallen: genees(self, aantal). Eén tweetal leest voor. self vooraan, de eigen parameter erachter. Bij noor.genees(5) geef je alleen de 5 mee.
-1c alleen. Dan klikken: de eerste regel van de uitvoer op het wisbordje. Goed: 6 2.
+2a schrijf ik op het bord, hardop: "Een methode staat ingesprongen onder class. De eerste parameter is altijd self. Wat moet eruit komen? True of False. return self.levens > 0."
+2b in tweetallen: genees(self, aantal). Eén tweetal leest voor. self vooraan, de eigen parameter erachter. Bij noor.genees(5) geef je alleen de 5 mee.
+2c alleen. Dan klikken: de eerste regel van de uitvoer op het wisbordje. Goed: 6 2.
 Wie 6 3 schrijft, vergeet dat daan.raak() een andere kaart raakt. Wie 5 2 schrijft, leest genees als een toekenning.
-Minder dan 80% goed: 1c samen op het bord met twee kaarten, zelfstandig werken inkorten.
+Minder dan 80% goed: 2c samen op het bord met twee kaarten, zelfstandig werken inkorten.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Basisroute: opdracht 2, dan 3a
-- Verdiepingsroute: 3a, 3b, dan 5a
+- Basisroute: opdracht 3, dan 4a
+- Verdiepingsroute: 4a, 4b, dan 6a tot en met 6d
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Opdracht 7.
 
 </div>
 
@@ -364,10 +364,10 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Opdracht 2 is op papier, opdracht 3 en 5 op de computer. Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Opdracht 3 is op papier, opdracht 4 en 6 op de computer. Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: self vergeten als eerste parameter, saldo zonder self. ervoor, __init__ met één streepje, een methode die niet is ingesprongen onder class. Mijn vraag: "Van welke rekening is dit saldo?"
-Huiswerk: basisroute 3b, 3c en 4 (ongeveer 30 minuten), verdiepingsroute 3c, 4, 5b, 5c en 6 (ongeveer 40 minuten). Opdracht 4 heeft iedereen nodig voor D1.27.
+Huiswerk: basisroute 4b tot en met 4d en opdracht 5 (ongeveer 30 minuten), verdiepingsroute 4c, 4d, opdracht 5 en 6e tot en met 6i (ongeveer 35 minuten). Opdracht 5 heeft iedereen nodig voor D1.27.
 -->
 
 ---

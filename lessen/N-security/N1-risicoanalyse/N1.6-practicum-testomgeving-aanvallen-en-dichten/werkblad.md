@@ -2,34 +2,30 @@
 
 Naam: ............................................  Klas: ..............
 
-**Spelregels.**
-
-1. Alles op dit werkblad doe je alleen met je eigen programma op je eigen computer. Nooit op school, nooit op een echte site of app.
-2. Je probes roepen alleen jouw eigen `inloggen` aan, in jouw eigen bestand. Niet het programma van je buur.
-3. Geen netwerk: je `import`eert niets als `requests`, `socket` of `urllib`. Je hebt ze vandaag niet nodig.
-4. Alleen verzonnen namen en pins. Nooit een pin of wachtwoord dat je echt gebruikt.
-5. Zie je elders een zwakke plek? Dan meld je het en probeer je het niet uit.
-6. Twijfel je of iets mag? Stop en vraag het.
-
-Binnendringen zonder toestemming heet computervredebreuk en is strafbaar.
+> **Spelregels**
+>
+> 1. Alles op dit werkblad doe je alleen met je eigen programma op je eigen computer. Nooit op school, nooit op een echte site of app.
+> 2. Je probes roepen alleen jouw eigen `inloggen` aan, in jouw eigen bestand. Niet het programma van je buur.
+> 3. Geen netwerk: je `import`eert niets als `requests`, `socket` of `urllib`. Je hebt ze vandaag niet nodig.
+> 4. Gebruik alleen namen en pins die je zelf bedenkt. Nooit een pin of wachtwoord dat je echt gebruikt.
+> 5. Zie je elders een zwakke plek? Dan meld je het en probeer je het niet uit.
+> 6. Twijfel je of iets mag? Stop en vraag het.
+>
+> Binnendringen zonder toestemming heet computervredebreuk en is strafbaar.
 
 Handtekening: ............................................  (ik heb de regels gelezen)
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: Bouw de kluis
 
-## Opdracht 1: de kluis bouwen (M1)
-
-Schrijf een programma met een dictionary `gebruikers` (drie namen, elk met een pin van vier cijfers, als tekst) en een functie `inloggen(naam, pin)`.
-
-**a.** De eisen:
+Je programma krijgt een dictionary `gebruikers`: drie namen, elk met een pin van vier cijfers, als tekst. De functie `inloggen(naam, pin)` moet dit doen:
 
 - Een goede pin geeft `"Welkom "` en de naam.
 - Een verkeerde pin geeft een melding.
 - Een onbekende naam geeft een melding.
 
-**b.** (schrijven) Schrijf de functie. Kijk pas in het voorbeeld als je vastzit.
+**a.** Schrijf de dictionary en de functie. Kijk pas in het voorbeeld als je vastzit.
 
-**c.** (schrijven) Schrijf drie tests met `assert` en laat ze slagen:
+**b.** Schrijf deze drie tests onder je functie en laat ze slagen:
 
 ```python
 assert inloggen("sam", "4821") == "Welkom sam"
@@ -52,9 +48,9 @@ def inloggen(naam, pin):
 
 Afgetekend door docent (M1): .........
 
-## Opdracht 2: lees je code als een aanvaller
+## Opdracht 2: Lees je code als een aanvaller
 
-Beantwoord de drie vragen voor je eigen kluis (uitleggen). Eén zin per vraag.
+Beantwoord de drie vragen voor je eigen kluis, in één zin per vraag.
 
 1. Wat verraadt de melding aan iemand die niet is ingelogd?
 
@@ -62,9 +58,9 @@ Beantwoord de drie vragen voor je eigen kluis (uitleggen). Eén zin per vraag.
 
 3. Wat staat er leesbaar in je programma?
 
-## Opdracht 3: twee metingen (M2)
+## Opdracht 3: Meet twee gaten
 
-Zet onder je tests twee probes. Een probe is een stukje code dat één zwakke plek test en meet. Ze roepen alleen je eigen functie aan.
+Zet onder je tests twee probes. Een probe is een stukje code dat één zwakke plek test en meet. Hij roept alleen je eigen functie aan.
 
 ```python
 def raad_pin(naam):
@@ -83,11 +79,11 @@ def bestaat(naam):
 
 `str(getal).zfill(4)` vult links aan met nullen: 7 wordt `"0007"`.
 
-**a.** (traceren) Voorspel wat `print(raad_pin("noor"))` laat zien. Draai het daarna.
+**a.** Voorspel wat `print(raad_pin("noor"))` laat zien. Draai het daarna.
 
 Voorspelling: ........................  Uitvoer: ........................
 
-**b.** (traceren) Voorspel en draai `bestaat` voor deze namen. Vul de tabel in.
+**b.** Voorspel wat `bestaat` geeft voor deze namen. Draai het daarna en vul de tabel in.
 
 ```python
 for naam in ["sam", "eva", "daan", "joep"]:
@@ -101,7 +97,7 @@ for naam in ["sam", "eva", "daan", "joep"]:
 | daan | | |
 | joep | | |
 
-**c.** (uitleggen) Welke twee gaten heb je nu gemeten? Schrijf elk in één zin met je meting erbij.
+**c.** Schrijf de twee gaten op die je gemeten hebt, elk in één zin met je meting erbij.
 
 Gat 1: ............................................................
 
@@ -109,18 +105,18 @@ Gat 2: ............................................................
 
 Afgetekend door docent (M2): .........
 
-## Opdracht 4: dichten en opnieuw meten (M3)
+## Opdracht 4: Dicht de gaten en meet opnieuw
 
 Elke fix doe je in vier stappen: de eis, de code, de tests, opnieuw meten.
 
-**a. (schrijven) Gat 1: een gelijke melding.**
+**a.** Dicht gat 1 met één melding voor allebei.
 
 1. Eis: een onbekende naam en een foute pin krijgen dezelfde melding: `"Naam of pin klopt niet"`.
 2. Verander de code.
 3. Draai de tests. Welke falen, en waarom? ........................................
 4. Pas de tests aan de nieuwe eis aan en draai opnieuw.
 
-**b. (schrijven) Gat 2: een teller.**
+**b.** Dicht gat 2 met een teller.
 
 1. Eis: na drie foute pogingen voor één naam geeft `inloggen` altijd `"Geblokkeerd"`, ook bij de goede pin.
 2. Bovenaan komt `pogingen = {}`. In `inloggen`: een naam die nog niet in `pogingen` staat, krijgt 0. Is de teller 3 of meer, dan `"Geblokkeerd"`. Bij een goede pin zet je de teller op 0. Bij een foute pin tel je er één bij. Dit doe je ook voor namen die niet bestaan.
@@ -135,7 +131,7 @@ assert inloggen("daan", "7305") == "Geblokkeerd"
 
 4. Draai alle tests. Ze moeten slagen. Zet de test met daan als laatste.
 
-**c. (traceren) Hertest.** Draai de tests én de probes opnieuw. Wat zie je nu?
+**c.** Draai de tests en de probes opnieuw. Vul de tabel in.
 
 | | voor de fix | na de fix |
 | --- | --- | --- |
@@ -143,29 +139,31 @@ assert inloggen("daan", "7305") == "Geblokkeerd"
 | `bestaat("sam")` | | |
 | `bestaat("eva")` | | |
 
-**d.** (uitleggen) Welk nadeel heeft blokkeren na drie pogingen? Welke eigenschap (vertrouwelijkheid, integriteit, beschikbaarheid) raakt dat? ............................................
+**d.** Schrijf een nadeel op van blokkeren na drie pogingen. ............................................
+
+**e.** Welke eigenschap raakt dat nadeel: vertrouwelijkheid, integriteit of beschikbaarheid? ............................................
 
 Afgetekend door docent (M3): .........
 
-## Opdracht 5: een melding schrijven (M4)
+## Opdracht 5: Schrijf een melding
 
-Een melding heeft drie delen:
+> **Een melding heeft drie delen**
+>
+> 1. Wat ik vond, met mijn meting.
+> 2. Wat een aanvaller daarmee kon.
+> 3. Wat ik deed, en het bewijs dat het dicht is (en het nadeel).
 
-1. Wat ik vond, met mijn meting.
-2. Wat een aanvaller daarmee kon.
-3. Wat ik deed, en het bewijs dat het dicht is (en het nadeel).
+**a.** Schrijf een melding over gat 2 (de pogingen).
 
-**a.** (uitleggen) Schrijf een melding over gat 2 (de pogingen). In de les.
-
-**b.** (uitleggen) Schrijf een melding over gat 1 (de namen). Huiswerk.
+**b.** Schrijf een melding over gat 1 (de namen).
 
 Afgetekend door docent (M4): .........
 
-## Opdracht 6: het derde gat (verdieping)
+## Opdracht 6: Dicht het derde gat (extra)
 
-De pins staan leesbaar in je programma. Sla alleen een hash met zout op. Dit is de aanpak uit E2.3.
+De pins staan leesbaar in je programma. Sla daarom alleen een hash met zout op, zoals in E2.3.
 
-**a.** (schrijven) Maak een versie met `registreren(naam, pin)`. Hij bewaart een zout (een willekeurig getal als tekst) en de hash van zout plus pin. `inloggen` vergelijkt de hash van wat iemand typt met de bewaarde hash. Begin zo:
+**a.** Maak een versie met `registreren(naam, pin)`. Hij bewaart een zout (een willekeurig getal als tekst) en de hash van zout plus pin. `inloggen` vergelijkt de hash van wat iemand typt met de bewaarde hash. Begin zo:
 
 ```python
 import hashlib
@@ -182,7 +180,7 @@ def maak_hash(pin, zout):
 
 Schrijf `registreren` en pas `inloggen` aan. Roep `registreren("sam", "4821")` en de andere twee aan. Je tests moeten blijven slagen.
 
-**b.** (traceren) Meet hoe snel je tienduizend hashes maakt:
+**b.** Meet hoe snel je tienduizend hashes maakt:
 
 ```python
 import time
@@ -195,11 +193,13 @@ print(time.perf_counter() - start)
 
 Uitvoer: ........ seconde.
 
-**c.** (uitleggen) Er zijn maar tienduizend pins van vier cijfers. Wat zegt je meting over de veiligheid van een hash van een korte pin, als iemand de hash heeft? Wat is een betere maatregel dan alleen hashen?
+**c.** Er zijn maar tienduizend pins van vier cijfers. Iemand heeft de hashes en de zouten gekopieerd. Leg met je meting uit of de hash een korte pin dan beschermt.
 
-## Opdracht 7: is hij nu veilig? (huiswerk)
+**d.** Noem een betere maatregel dan alleen hashen.
 
-Je kluis heeft een teller. (uitleggen) Schrijf op, in vier of vijf zinnen:
+## Opdracht 7: Beoordeel of je kluis nu veilig is
+
+Je kluis heeft nu een teller. Schrijf in vier of vijf zinnen op:
 
 1. Twee risico's die nog over zijn (bijvoorbeeld: Sam wordt buitengesloten; of de blokkade gaat nooit meer weg).
 2. Welke eigenschap (vertrouwelijkheid, integriteit, beschikbaarheid) elk risico raakt.

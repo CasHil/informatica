@@ -44,7 +44,7 @@ const c = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))
 .mt-kop div { display: flex; flex-direction: column; }
 .mt-kop b { font-size: 36px; color: var(--c-forest); line-height: 1; }
 .mt-kop span { font-size: 18px; color: var(--c-moss); line-height: 1.2; }
-.mt-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 16px; animation: mt-in 0.35s ease both; }
+.mt-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 16px; animation: mt-in 0.35s ease both; }
 .mt-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .mt-naam { font-size: 20px; font-weight: 700; color: var(--c-forest); line-height: 1.2; }
 .mt-balk { display: flex; align-items: center; gap: 12px; }

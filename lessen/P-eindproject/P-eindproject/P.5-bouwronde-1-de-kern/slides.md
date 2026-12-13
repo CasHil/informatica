@@ -271,7 +271,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en schrijven we sam
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Vast? Hulpkaart, dan buur, dan ik.
+Vast? Eerst je groep, dan ik.
 
 </div>
 
@@ -279,7 +279,7 @@ Vast? Hulpkaart, dan buur, dan ik.
 
 <!--
 PRACTICUM, deel 1 (0:15 tot 0:29). Werkblad opdracht 2 tot en met 5.
-Ik zeg de zes punten: wat (opdracht 2 tot en met 5), hoe (in de groep, de eerste twee minuten zonder hulp: dat is de stand-up), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs het bord) en klaar (de volgende taak van het bord).
+Ik zeg de zes punten: wat (opdracht 2 tot en met 5), hoe (in de groep, de eerste twee minuten zonder hulp: dat is de stand-up), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs het bord) en klaar (de volgende taak van het bord).
 Eén ding nieuw in het geraamte: een eigen bestand importeer je net als `random` (`import logica`, dan `logica.percentage(s)`, zonder `.py`, dezelfde map). Dat staat met een voorbeeld op het werkblad bij opdracht 5; ik zeg het in één zin hardop bij de groepen die erom vragen.
 Stand-up: twee minuten, staand, de planner houdt de tijd. Drie vragen per persoon, een zin per vraag. De planner noteert blokkades op het bord.
 Het delen zet de docent vooraf klaar, de leerlingen volgen de stappen van het werkblad. Wie vastloopt, kijkt eerst op het werkblad, vraagt dan de buur en dan mij.
@@ -310,7 +310,7 @@ Wie zijn taak al af heeft, begint aan de volgende taak op het bord. Eigen bestan
 
 1. Opdracht 6 en 7, vwo ook 8
 2. Eerste twee minuten: geen hulp
-3. Vast? Hulpkaart, dan buur, dan ik
+3. Vast? Eerst je groep, dan ik
 4. Klaar? Volgende taak van het bord
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -323,7 +323,7 @@ Kern af? Steek je hand op. Ik kijk mee.
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad opdracht 6 (tien minuten) en 7 (vier minuten), vwo ook opdracht 8.
-Ik zeg de zes punten: wat (opdracht 6 en 7, vwo ook 8), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik loop langs het bord en teken de kern af) en klaar (de volgende taak van het bord).
+Ik zeg de zes punten: wat (opdracht 6 en 7, vwo ook 8), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs het bord en teken de kern af) en klaar (de volgende taak van het bord).
 De leerlingen maken hun eigen taak echt, één tegelijk. Test los, leg vast, deel. Haal op voordat je begint.
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
 Ik loop eerst langs de groepen waarvan de kaarten in P.4 geen klaar-als hadden. Ik geef geen code. Ik wijs naar de functiekaart of naar het klaar-als.

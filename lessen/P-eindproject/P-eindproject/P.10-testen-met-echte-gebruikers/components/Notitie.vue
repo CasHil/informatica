@@ -42,6 +42,6 @@ const rijen = [
 .nt-rijen { display: flex; flex-direction: column; gap: 4px; }
 .nt-rij { display: grid; grid-template-columns: 230px 1fr; gap: 14px; font-size: 20px; line-height: 1.15; padding: 4px 14px; border-radius: 6px; opacity: 0; transform: translateY(-6px); transition: opacity 0.3s, transform 0.3s; }
 .nt-rij b { color: var(--c-forest); }
-.nt-rij.is-zichtbaar { opacity: 1; transform: none; background: #EDE5D0; }
+.nt-rij.is-zichtbaar { opacity: 1; transform: none; background: #F3EDDD; }
 .nt-rij.is-nu { background: var(--c-sunflower); }
 </style>

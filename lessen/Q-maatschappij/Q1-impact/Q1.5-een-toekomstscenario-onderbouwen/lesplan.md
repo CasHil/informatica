@@ -12,183 +12,161 @@
 | **Volgende les** | Q2.1 Van wie is het? Auteursrecht en licenties (hv-les; havo en vwo volgen die samen) |
 | **Voorkennis** | een keten van gevolgen, de labels zeker, waarschijnlijk en mogelijk, de aanname achter een gevolg en een signaal met getal, plek en moment ([Q1.4](../Q1.4-voorspellen-over-tien-jaar/lesplan.md)); winnaars en verliezers van een techniek ([Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md)); procenten vermenigvuldigen (wiskunde, onderbouw) |
 
-**Hand-overs.** Van Q1.4 (de les ervoor, waar alleen vwo mee doorgaat): de keten van eerste gevolg en vervolggevolg, de labels zeker (volgt direct uit de techniek of gebeurt al), waarschijnlijk (past bij een lopende trend) en mogelijk (hangt af van keuzes of regels), de aanname per gevolg (het stuk na "als") en een signaal met getal of gebeurtenis, plek en moment. Ik herhaal dat niet, ik gebruik het; de term "voorspellen" en de bus- en autoketens komen uit Q1.4. Q1.4 beloofde Q1.5 alleen als vervolg voor vwo en dat klopt: deze les gebruikt labels, aannames en signalen. Van Q1.1: winnaar en verliezer, en "schakel" in een keten met "dus". Nieuw in deze les zijn drie dingen die Q1.4 niet doet: (1) dezelfde gegevens passen bij meer dan één toekomst, (2) een scenario uit twee onzekerheden, en (3) de kans op een verhaal is het product van de schakels en een signaal dat scenario's *scheidt*. Ik ga ervan uit dat leerlingen procenten kunnen vermenigvuldigen (onderbouw); let op: of vwo 4 dat vlot kan zonder kansrekening, de les zegt dat de percentages schattingen zijn. De app, de scholen en de cijfers zijn verzonnen (een leerhulp-app, 1000 scholen); ik gebruik geen echte merken of echte voorspellingen.
+**Voor de les.** Deze les is alleen voor vwo; havo slaat hem over. Hij gebruikt uit Q1.4 de keten, de labels, de aanname en het signaal, en uit Q1.1 winnaar, verliezer en schakel. Nieuw zijn drie dingen: dezelfde gegevens passen bij meer dan één toekomst, een scenario komt uit twee onzekerheden, en de kans op een verhaal is het product van de schakels. De leerlingen moeten procenten kunnen vermenigvuldigen; kansrekening is niet nodig. De app, de scholen en alle getallen zijn voorbeelden. De les is op papier; alleen opdracht 5 (huiswerk) vraagt een computer.
 
 ## Leerdoelen
 
 Aan het eind van deze les kan de leerling:
 
-1. **uitleggen** hoe een aanname een lijn bepaalt: bij dezelfde gegevens een lineaire, een exponentiële en een lijn met een grens beschrijven en zeggen welke aanname erachter zit (begrijpen). Je laat het zien door bij elke lijn de aanname op te schrijven;
-2. bij een techniek twee onzekerheden **kiezen** die onzeker en van grote invloed zijn, en daaruit vier scenario's met een naam en een winnaar en een verliezer maken (evalueren). Je laat het zien door de twee onzekerheden te kiezen, met een reden, en de vier werelden te benoemen;
-3. een scenario **onderbouwen**: de kans op het hele verhaal uitrekenen, de zwakste schakel noemen en een signaal kiezen dat twee scenario's uit elkaar haalt (evalueren). Je laat het zien door de kans met vermenigvuldigen uit te rekenen en de zwakste schakel en het signaal op te schrijven.
+1. **uitleggen** hoe een aanname een lijn bepaalt: bij dezelfde gegevens een lineaire, een exponentiële en een afvlakkende lijn met hun aanname beschrijven (begrijpen). Je ziet het bij slide 4, opdracht 1 en exit-ticket vraag 1;
+2. bij een techniek twee onzekerheden **kiezen** die onzeker zijn en veel invloed hebben, en daaruit vier werelden maken met een naam, een winnaar en een verliezer (evalueren). Je ziet het in controle 1, opdracht 2 en exit-ticket vraag 2;
+3. een scenario **onderbouwen**: de kans op het hele verhaal uitrekenen, de zwakste schakel noemen en een signaal kiezen dat twee scenario's scheidt (evalueren). Je ziet het in controle 2 tot en met 4, opdracht 3 en exit-ticket vraag 3.
 
-Waarom dit ertoe doet: scholen, bedrijven en de overheid kiezen nu al voor een toekomst die niemand kent. Wie met meerdere scenario's werkt en ze kan onderbouwen, wordt minder verrast en kan anderen beter overtuigen. Het hoort ook bij het examen: positieve en negatieve effecten van informatica voorspellen.
-
-De doelen komen op slide 6, na de ontdekking: de leerlingen hebben zelf gezien dat één lijn een aanname verbergt. De slide toont per doel het werkwoord en het criterium.
+De doelen komen op slide 6, nadat de klas zelf heeft gezien dat één lijn een aanname verbergt.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit Q1.4, wisbordjes | Schrijft een letter, steekt op |
-| 0:03 | Ontdekken | 3, 4, 5 | Zes jaar gegevens, laat de leerlingen een lijn tekenen, onthult drie lijnen | Gokt, tekent, stemt, verdedigt |
-| 0:12 | Leerdoelen | 6 | Benoemt de doelen en het waarom | Luistert |
-| 0:13 | Uitleg stap 1, voordoen en controle 1 | 7, 8 | Denkt hardop bij twee onzekerheden en vier werelden, wisbordvraag | Kijkt, zegt de volgende wereld, schrijft |
-| 0:20 | Uitleg stap 2 en controle 2 | 9, 10 | Laat de kans op een keten stap voor stap dalen, wisbordvraag | Voorspelt, rekent, schrijft |
-| 0:25 | Uitleg stap 3 en controle 3 | 11, 12 | Het scheidende signaal, wisbordvraag | Schrijft, steekt op |
-| 0:29 | Begeleide inoefening: wij doen | 13 | Vier schakels, de kans en de zwakste schakel | Rekent, schrijft, steekt op |
-| 0:32 | Begeleide inoefening: jij doet, controle 4 | 14 | Wisbordvraag | Schrijft alleen, steekt op |
-| 0:34 | Zelfstandig werken | 15 | Loopt rond | Werkblad, eigen route |
-| 0:45 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag uit Q1.4, mondelinge vraag | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 tot en met 5 | Zes jaar gegevens, laat een lijn tekenen, toont drie lijnen | Tekent, stemt, verdedigt |
+| 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:13 | Voordoen en controle 1 | 7 en 8 | Denkt hardop: twee onzekerheden, vier werelden | Zegt de volgende wereld, schrijft een letter op |
+| 0:20 | Uitleg en controle 2 | 9 en 10 | De kans op een keten daalt | Voorspelt, rekent, schrijft een letter op |
+| 0:25 | Uitleg en controle 3 | 11 en 12 | Het scheidende signaal | Schrijft een letter op |
+| 0:29 | Begeleide inoefening | 13 | Vier schakels samen | Rekent, schrijft op |
+| 0:32 | Controle 4 | 14 | Wisbordvraag | Rekent alleen, schrijft een letter op |
+| 0:34 | Zelfstandig werken | 15 | Loopt rond | Opdracht 2 en 3 |
+| 0:45 | Afsluiting | 16 en 17 | Exit-ticket | Vult het briefje in |
 
-Tijd: 3 + 9 + 1 + 7 + 5 + 4 + 3 + 2 + 11 + 4 + 1 = 50 minuten.
+Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, en de klas zegt steeds de volgende wereld.
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, waarin de klas steeds de volgende wereld zegt.
-
-Loopt de les uit: sla de tweede helft van de ontdekking over (alleen lineair en verzadiging laten zien, exponentieel mondeling), en kort het zelfstandig werken in tot 8 minuten (alleen opdracht 2). Het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Laat op slide 4 alleen de lineaire lijn en de verzadiging zien en bespreek de exponentiële mondeling. Maak het zelfstandig werken 8 minuten, alleen opdracht 2. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Ophaalvraag uit Q1.4: welk label past bij een gevolg dat direct uit de techniek volgt? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** "Welk label past bij een gevolg dat direct uit de techniek volgt?" Bordjes tegelijk omhoog.
 
-- Goed antwoord: B (zeker).
-- Wie A kiest (waarschijnlijk), verwart zeker met een lopende trend.
-- Wie C kiest (mogelijk), ziet geen verschil met keuzes van mensen.
-- Wie D kiest (onmogelijk), kent het label niet: onmogelijk is geen label in Q1.4.
-- Brugzin: "In Q1.4 maakten jullie één keten met labels. Vandaag: wat als je niet weet welke keten gebeurt?"
-- Tweede vraag, mondeling, uit D1.21: "Wat moet bovenaan je programma staan om `math.exp` te gebruiken?" Goed: `import math`; zonder die regel volgt een NameError. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb het nodig bij huiswerkopdracht 5. Wie het niet weet, hoort het kort opnieuw.
+- Goed: B, zeker.
+- A (waarschijnlijk): verwart zeker met een lopende trend.
+- C (mogelijk): ziet geen verschil met keuzes van mensen.
+- D (onmogelijk): is geen label uit Q1.4.
+
+Vraag daarna, met een naamstokje: "Wat moet bovenaan je programma staan om `math.exp` te gebruiken?" `import math`; zonder die regel krijg je een NameError (D1.21). Dat is nodig bij opdracht 5. Brug: "In Q1.4 maakte je één keten met labels. Vandaag: wat als je niet weet welke keten gebeurt?"
 
 ## Uitleg in kleine stappen
 
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Dezelfde gegevens passen bij meer dan één toekomst: de aanname bepaalt de lijn (zelf ontdekt) | Geen regressie, geen formules voor de lijnen |
-| 1 | 7, 8 | Een scenario komt uit twee onzekerheden die onzeker en van grote invloed zijn: 2 keer 2 is vier werelden | Geen drie onzekerheden, geen kansen per hoek |
-| 2 | 9, 10 | De kans op een verhaal is het product van de schakels, dus elk verhaal wordt minder waarschijnlijk naarmate het langer wordt | Niet-onafhankelijke kansen, andere rekenregels |
-| 3 | 11, 12 | Een scheidend signaal komt in één scenario voor en in het andere niet | Kansen bijwerken als er signalen binnenkomen |
+| 0 | 3 tot en met 5 | Dezelfde gegevens passen bij meer dan één toekomst; de aanname bepaalt de lijn | Regressie, formules voor de lijnen |
+| 1 | 7 en 8 | Een scenario komt uit twee onzekerheden die onzeker zijn en veel invloed hebben: 2 × 2 is vier werelden | Drie onzekerheden, kansen per wereld |
+| 2 | 9 en 10 | De kans op een verhaal is het product van de schakels; hoe langer het verhaal, hoe kleiner de kans | Afhankelijke kansen, andere rekenregels |
+| 3 | 11 en 12 | Een scheidend signaal komt in het ene scenario voor en in het andere niet | Kansen bijwerken als er signalen komen |
 
-**Verbinding:** op slide 9 verbind ik de labels uit Q1.4 (de vorige les) met de kans op het hele verhaal: het hele verhaal is zwakker dan zijn zwakste schakel. Op slide 11 verbind ik het signaal uit Q1.4 (getal, plek, moment) met het scheidende signaal van vandaag.
+**Slides 3 tot en met 5, 9 minuten.** Zeg tot klik 4 op slide 4 niets over aannames.
 
-**Demo (slide 4).** De klas tekent vooraf op slide 3 een eigen lijn en stemt voor de klikken. Ik zeg waarop ze let: waar elke lijn in 2036 uitkomt en welke aanname erbij hoort. Na klik 4 verklaart een leerling waarom de exponentiële lijn onmogelijk is, en een tweede leerling zegt dat in eigen woorden na.
+1. Slide 3, 2 minuten: "Zoveel van de 1000 scholen in de regio gebruiken een leerhulp-app: 6, 12, 25, 48, 90, 160, van 2021 tot en met 2026. Schrijf op hoeveel het er in 2036 zijn, en teken je lijn vanaf 2026." Alleen, zonder overleg.
+2. Slide 4, 6 minuten: vraag wie een rechte lijn heeft, een lijn die steeds steiler wordt en een lijn die afvlakt; noteer de aantallen. Klik de drie lijnen: lineair (860 in 2036), exponentieel (in 2029 al meer dan 1000, dus onmogelijk) en verzadiging (400). Laat stemmen en verdedigen: "Welke is de goede?" Pas dan klik 4: de aannames. Laat een leerling uitleggen waarom de exponentiële lijn onmogelijk is.
+3. Slide 5, 1 minuut: "De aanname maakt de toekomst."
 
-**Ontdekken (slide 3 tot en met 5, 9 minuten).**
+Helpende vragen: "Wat moet er waar zijn om jouw lijn te laten kloppen?", "Kan dat tot 2036?" en "Wat is de bovengrens?"
 
-1. Slide 3 (2 minuten): ik zet de verzonnen cijfers op het bord: aantal scholen van de 1000 in de regio dat een leerhulp-app gebruikt, 2021 tot en met 2026: 6, 12, 25, 48, 90, 160. Iedereen krijgt een blaadje, schrijft een getal voor 2036 en tekent een lijn vanaf 2026. Alleen, zonder overleg.
-2. Slide 4 (6 minuten): ik laat handen zien: "Wie heeft een rechte lijn? Een steeds steilere? Een die afvlakt?" Ik noteer de aantallen. Dan klik ik de drie lijnen: lineair (860 in 2036), exponentieel (in 2028 al over de 1000, dus onmogelijk) en verzadiging (400). Ik vraag: "Welke is de goede?" en laat stemmen en verdedigen. Pas daarna klik 4, de aannames.
-3. Slide 5 (1 minuut): de ontdekking in één zin: de aanname maakt de toekomst.
-
-Ik zeg tot klik 4 niets over aannames. Vragen die helpen: "Wat moet er waar zijn om jouw lijn te laten kloppen?", "Kan dat tot 2036?", "Wat is de bovengrens?"
+**Verbinding:** op slide 9 worden de labels uit Q1.4 een kans per schakel; op slide 11 wordt het signaal uit Q1.4 een signaal dat twee scenario's scheidt.
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 6 minuten.** Techniek: de leerhulp-app uit de ontdekking. Eén klik per denkstap. Ik zeg steeds dezelfde vraag: "Wat weet ik niet, en wat verandert er dan veel?"
+**Slide 7, 6 minuten.** De leerhulp-app uit de ontdekking. Stel bij elke klik dezelfde vraag: "Wat weet ik niet, en wat verandert er dan veel?" Vanaf klik 3 zegt de klas de volgende wereld.
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 1 | "Wat weet ik niet? Of de app betrouwbaar blijft of vaak fouten maakt. Dat verandert veel: wie vertrouwt hem dan nog? En wie betaalt: de school voor iedereen of de ouders zelf? Dat verandert wie hem krijgt. Dat zijn mijn twee onzekerheden. Dat het gebruik groeit, weet ik al min of meer, dus dat is geen scenario." |
-| 2 | "Fouten en de school betaalt: overal dezelfde fouten. De maker wint en wie blind vertrouwt, verliest." |
-| 3 | "Betrouwbaar en de school betaalt: een gelijke tutor. Leerlingen zonder hulp thuis winnen, de bijlesbureaus verliezen." |
-| 4 | "Fouten en ouders betalen: weinig gebruik. Leraren die zelf uitleggen winnen, wie er wel op rekende, verliest." |
-| 5 | "Betrouwbaar en ouders betalen: een tutor voor wie het kan betalen. Gezinnen met geld winnen, gezinnen zonder geld verliezen. Dit scenario wil ik onderbouwen." |
+| 1 | "Wat weet ik niet? Of de app betrouwbaar blijft of vaak fouten maakt; dat bepaalt wie hem vertrouwt. En wie betaalt: de school voor iedereen, of de ouders? Dat bepaalt wie hem krijgt. Dat het gebruik groeit, weet ik al min of meer, dus daar bouw ik geen scenario op." |
+| 2 | "Fouten, en de school betaalt: overal dezelfde fouten. De maker wint; wie blind vertrouwt, verliest." |
+| 3 | "Betrouwbaar, en de school betaalt: een gelijke tutor. Leerlingen zonder hulp thuis winnen; de bijlesbureaus verliezen." |
+| 4 | "Fouten, en de ouders betalen: weinig gebruik. Leraren die zelf uitleggen winnen; wie er wel op rekende, verliest." |
+| 5 | "Betrouwbaar, en de ouders betalen: een tutor voor wie het kan betalen. Gezinnen met geld winnen, gezinnen zonder geld verliezen. Dit scenario wil ik onderbouwen." |
 
-Ik sluit af met: "Een scenario is geen voorspelling. Het is een verhaal dat kan kloppen. Ik wil vier verhalen hebben, geen gok."
+Slotzin: "Een scenario is geen voorspelling, maar een verhaal dat kan kloppen. Ik wil vier verhalen, geen gok."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment antwoordt iedereen tegelijk op een wisbordje en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig, met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, voordat de klas zelfstandig gaat werken.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke onzekerheid is het best om scenario's op te bouwen? | C (of de app betrouwbaar blijft) | 2 | Vier kandidaten in een tabel op het bord: onzeker ja of nee, invloed groot of klein |
-| 2 | 10 | Vijf schakels van 90%: kans op het hele verhaal? | A (ongeveer 59%) | 3 | Slide 9 opnieuw, elk getal zelf laten uitrekenen |
-| 3 | 12 | Welk signaal scheidt "Gelijke tutor" van "Tutor voor wie betaalt"? | D (of de school de app voor alle leerlingen betaalt, in 2030) | 3 | Vraag: "Wat is het verschil tussen de twee scenario's?" en leid het signaal daaruit af |
-| 4 | 14 | Drie schakels 80%, 50%, 90%: kans op het verhaal? | B (ongeveer 36%) | 3 | Opdracht 3a samen doen |
+| 2 | 10 | Vijf schakels van 90%: hoe groot is de kans op het hele verhaal? | A (ongeveer 59%) | 3 | Slide 9 opnieuw; laat elk getal zelf uitrekenen |
+| 3 | 12 | Welk signaal scheidt "Gelijke tutor" van "Tutor voor wie betaalt"? | D (of de school de app in 2030 voor alle leerlingen betaalt) | 3 | Vraag: "Wat is het verschil tussen de twee scenario's?" |
+| 4 | 14 | Drie schakels van 80%, 50% en 90%: hoe groot is de kans? | B (ongeveer 36%) | 3 | Doe opdracht 3a samen |
 
-Doel 1 is gecontroleerd op slide 4 (de klas verdedigt na klik 3 een lijn en noemt de aanname) en komt terug in het exit-ticket (vraag 1) en werkblad opdracht 1. De goede letters zijn B (voorkennis), C, A, D, B: de letters wisselen steeds.
+Wat een fout antwoord betekent:
 
-Wat de foute antwoorden betekenen:
+- Moment 1, A (of leerlingen een laptop hebben): bijna zeker, dus niet onzeker. B (de kleur van het logo) en D (of het regent): onzeker, maar zonder invloed.
+- Moment 2, B (90%): denkt dat het verhaal even waarschijnlijk is als één schakel. C of D: schat zonder te vermenigvuldigen.
+- Moment 3, A (downloads): gebeurt in alle scenario's. B (leuk vinden): een mening, zonder getal of moment. C (wifi): is in beide scenario's hetzelfde.
+- Moment 4, A (73%): neemt het gemiddelde. C (50%): neemt de zwakste schakel als kans op het geheel. D (220%): telt op.
 
-- Moment 1, antwoord A (of leerlingen een laptop hebben): vrijwel zeker, dus niet onzeker. B (de kleur van het logo): onzeker maar zonder invloed. D (of het regent): onzeker, geen invloed op de techniek.
-- Moment 2, antwoord B (90%): de leerling denkt dat het verhaal even waarschijnlijk is als zijn schakels. C (45%) en D (10%): schat zonder te vermenigvuldigen, of kijkt naar de kans dat een schakel faalt.
-- Moment 3, antwoord A (downloads): gebeurt in alle scenario's. B (leuk vinden): een mening zonder getal of moment. C (wifi): voor beide scenario's hetzelfde.
-- Moment 4, antwoord A (73%): neemt het gemiddelde. C (50%): neemt de zwakste schakel als kans op het geheel. D (220%): telt op.
-
-**Ik doe, wij doen, jij doet.** Ik doe: de vier werelden van slide 7. Wij doen (slide 13, 3 minuten): "Tutor voor wie betaalt" met vier schakels (90%, 80%, 70%, 90%); iedereen schrijft de kans op het hele verhaal en de zwakste schakel op het wisbordje (ongeveer 45%, de derde, 70%). Jij doet (slide 14, 2 minuten): "Overal dezelfde fouten" met drie schakels (80%, 50%, 90%), alleen, daarna tegelijk opsteken (ongeveer 36%, zwakste 50%).
+**Slide 13, 3 minuten.** Samen: "Tutor voor wie betaalt" met vier schakels (90%, 80%, 70% en 90%). Iedereen schrijft de kans en de zwakste schakel op het wisbordje: ongeveer 45%, en de derde schakel (70%). Daarna doet iedereen controle 4 alleen.
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 2 tot en met 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 3a klassikaal en kort het zelfstandig werken in tot 8 minuten.
+**Slide 15, 11 minuten.** Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst opdracht 3a klassikaal en maak het zelfstandig werken 8 minuten. Zeg: "Werk alleen. Maak opdracht 2a of, als je een uitdaging wilt, 2b. Daarna opdracht 3; wie 2b koos, maakt ook 3c. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 4."
 
-De instructie telt mee in de elf minuten en staat ook op de slide:
+| Opdracht | Inhoud | Basis | Uitdaging | Tijd |
+| --- | --- | --- | --- | --- |
+| 1 | Drie lijnen in 2031 uitrekenen en de aanname noemen | huiswerk | huiswerk | 5 minuten |
+| 2 | Bezorgrobot: vier werelden (2a met gegeven onzekerheden, 2b zelf kiezen) | 2a in de les | 2b in de les | 6 minuten |
+| 3a en b | De kans op het verhaal en de zwakste schakel | in de les | in de les | 5 minuten |
+| 3c | Een scheidend signaal | huiswerk | in de les | 3 minuten |
+| 4 | Een onderbouwing van zes zinnen | extra | huiswerk | 10 minuten |
+| 5 | Python: de lijnen en de kans narekenen | extra | huiswerk | 15 minuten |
 
-- Wat: basis opdracht 2 en 3; verdieping opdracht 2 en 3 met eigen assen.
-- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: elf minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
-- Klaar: opdracht 4.
+Wie bij moment 2 tot en met 4 twijfelde, begint met jou aan opdracht 3a. Vraag bij het rondlopen: "Hoe controleer je dat?" Opdracht 5 gaat van voorspellen (5a) via uitvoeren en uitleggen (5b) naar zelf aanpassen (5c).
 
-| Opdracht | Soort | Inhoud | Basis | Verdieping | Minuten |
-| --- | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Drie lijnen in 2031 uitrekenen en de aanname noemen | huiswerk | huiswerk | 5 |
-| 2 | synthese | Bezorgrobot: de vier werelden invullen (basis) of zelf twee onzekerheden kiezen (verdieping) | in de les | in de les | 6 |
-| 3a en 3b | vastzetting | Kans op het verhaal, zwakste schakel, schakel schrappen | in de les | in de les | 5 |
-| 3c | verdieping | Een scheidend signaal kiezen | huiswerk | in de les (als er tijd is) | 3 |
-| 4 | synthese | Een onderbouwing van 6 zinnen schrijven | extra | huiswerk | 10 |
-| 5 | verdieping | Python: de drie lijnen en de kans uitrekenen | extra | huiswerk | 15 |
-
-Wie bij moment 2 tot en met 4 onder de balk zat, werkt de eerste minuten met mij aan opdracht 3a (de kans uitrekenen, het makkelijkst) en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Wat is je volgende stap?", bij 3 "Hoe controleer je dat?".
-
-Opdracht 5 is code in een huiswerkopdracht: het werkblad gaat van traceren (5a) via uitleggen (5b) naar schrijven (5c). Het voordoen van code in de les en tweetallen met bestuurder en navigator zijn hier niet van toepassing: de les is op papier en opdracht 5 is individueel huiswerk.
-
-Basis in de les: opdracht 2 en 3a, 3b (11 minuten). Verdieping in de les: opdracht 2 met eigen assen en 3a, 3b (11 minuten); 3c als er tijd is. Alles is op papier. Opdracht 5 vraagt een computer; opstarten kost ongeveer 3 minuten, daarom is het nooit les.
-
-**Huiswerk:** basis ongeveer 10 minuten (opdracht 1 en 3c). Verdieping ongeveer 35 minuten (opdracht 1, 4 en 5).
+**Huiswerk:** basis ongeveer 10 minuten (opdracht 1 en 3c), uitdaging ongeveer 35 minuten (opdracht 1, 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 16, 4 minuten.** Op een briefje, naam erop, inleveren bij de deur:
+**Slide 16, 4 minuten.** Vier vragen op een briefje, alleen, met naam:
 
-1. Waarom geeft één lijn te weinig informatie? (doel 1; antwoord: elke lijn is een aanname, dezelfde gegevens passen bij meer lijnen)
-2. Wat maakt een onzekerheid geschikt voor een scenario? (doel 2; antwoord: onzeker én van grote invloed)
-3. Waarom is een lang verhaal minder waarschijnlijk? (doel 3; antwoord: je vermenigvuldigt de kansen van de schakels, dus elke schakel erbij maakt de kans kleiner)
+1. Waarom geeft één lijn te weinig informatie? (doel 1; elke lijn is een aanname, en dezelfde gegevens passen bij meer lijnen)
+2. Wat maakt een onzekerheid geschikt voor een scenario? (doel 2; onzeker én veel invloed)
+3. Waarom is een lang verhaal minder waarschijnlijk? (doel 3; je vermenigvuldigt de kansen, dus elke schakel erbij maakt de kans kleiner)
 4. Wat snap je nog niet helemaal?
 
-Na de les noteer ik per vraag het percentage per antwoord: goed … %, fout … %. Ik sorteer de briefjes op vraag 3. Is minder dan 80% goed bij vraag 3 (het gemiddelde of de som), dan geef ik de vwo-leerlingen aan het begin van Q2.1 één voorbeeld van het vermenigvuldigen van kansen. Is minder dan 80% goed bij vraag 1 of 2, dan laat ik hen daar slide 4 of slide 8 van deze les nog één keer zien.
+Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (gemiddelde of som … %). Is vraag 3 bij minder dan 80% goed, geef vwo aan het begin van Q2.1 dan één voorbeeld van kansen vermenigvuldigen. Bij vraag 1 of 2: laat slide 4 of 8 nog één keer zien.
 
-Slide 17 is de vooruitblik op Q2.1: techniek wordt gemaakt en gedeeld; van wie is wat je maakt? Ik beloof geen onderdeel.
+**Slide 17.** Vooruitblik op Q2.1: "Van wie is wat je maakt?"
 
 ## Differentiatie havo/vwo
 
-- **Havo:** slaat deze les over. Q1.4 geeft havo al de keten, de labels en het signaal.
-- **Vwo basis:** de drie lijnen herkennen, vier werelden invullen met gegeven assen, de kans op een keten uitrekenen, de zwakste schakel noemen.
-- **Vwo verdieping:** zelf twee onzekerheden kiezen en verantwoorden, een schakel schrappen en het effect zien, een scheidend signaal kiezen, en als huiswerk een onderbouwing schrijven en de berekeningen in Python doen.
-- **Sneller klaar:** opdracht 4, een onderbouwing van zes zinnen.
-- **Meer steun nodig:** opdracht 3a met de eerste twee vermenigvuldigingen ingevuld.
+- **Havo:** slaat deze les over; Q1.4 gaf havo al de keten, de labels en het signaal.
+- **Vwo basis:** de drie lijnen herkennen, vier werelden invullen met gegeven onzekerheden, de kans op een keten uitrekenen en de zwakste schakel noemen.
+- **Vwo uitdaging:** zelf twee onzekerheden kiezen en verantwoorden, een scheidend signaal kiezen, en thuis een onderbouwing schrijven en de berekeningen in Python doen.
+- **Sneller klaar:** opdracht 4.
+- **Meer steun nodig:** opdracht 3a met de eerste twee vermenigvuldigingen al op het bord.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Aanname | aanname | Wat waar moet zijn in de wereld om een lijn of gevolg te laten kloppen | Elk jaar komen er 70 scholen bij (lineair) | De gegevens zelf |
+| Aanname | aanname | Wat er in de wereld waar moet zijn om een lijn of gevolg te laten kloppen | Elk jaar komen er 70 scholen bij (lineair) | De gegevens zelf |
 | Onzekerheid | onzekerheid | Iets wat je niet weet en dat veel verandert | Of de app betrouwbaar blijft | Dat het gebruik groeit (dat weet je al min of meer) |
-| Scenario | scenario | Een verhaal over de toekomst dat kan kloppen, uit twee onzekerheden | Tutor voor wie betaalt | Een voorspelling |
-| Scheidend signaal | scheidend signaal | Iets met getal of gebeurtenis, plek en moment dat in het ene scenario voorkomt en in het andere niet | Of de school de app voor alle leerlingen betaalt, in 2030 | Het aantal downloads |
+| Scenario | scenario | Een verhaal over de toekomst dat kan kloppen, gemaakt uit twee onzekerheden | Tutor voor wie betaalt | Een voorspelling |
+| Scheidend signaal | scheidend signaal | Een getal of gebeurtenis met plek en moment, dat in het ene scenario voorkomt en in het andere niet | Of de school de app in 2030 voor alle leerlingen betaalt | Het aantal downloads |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De gegevens van vroeger bepalen de toekomst | Eén lijn zonder aanname | Eerst zelf een lijn laten tekenen (slide 3) | Slide 4: drie lijnen door dezelfde punten | Hypothese |
-| Een scenario is een voorspelling | "Welk scenario klopt?" | Op slide 7 zeggen: "Een scenario is geen voorspelling" | Een scenario is een verhaal dat kan kloppen; je kijkt welk het wordt | Hypothese |
-| Elke onzekerheid is bruikbaar | Antwoord B of D bij moment 1 | Bij slide 7 eerst vragen: "Wat weet ik al min of meer?" | Onzeker én grote invloed, anders geen scenario | Hypothese |
-| Een uitgebreid verhaal is aannemelijker | "Dit klinkt logisch" bij een lange keten | Eerst laten raden op slide 9, dan klikken | Slide 9: de balk wordt korter bij elke schakel | Hypothese |
-| Kansen van schakels tel je op of middel je | Antwoord A of D bij moment 4 | Bij slide 9 het product hardop uitrekenen | Vermenigvuldigen: elke schakel moet gebeuren | Hypothese |
-| Het signaal telt alleen als het klopt | "Ik had gelijk of niet" | Bij slide 11 zeggen waarvoor een signaal dient | Het signaal laat zien welk scenario het wordt, niet of je gelijk had | Hypothese |
+| De gegevens van vroeger bepalen de toekomst | Eén lijn zonder aanname | Laat eerst zelf een lijn tekenen (slide 3) | Slide 4: drie lijnen door dezelfde punten | Hypothese |
+| Een scenario is een voorspelling | "Welk scenario klopt?" | Slide 7: "Een scenario is geen voorspelling" | Een scenario kan kloppen; je kijkt later welk het wordt | Hypothese |
+| Elke onzekerheid is bruikbaar | Moment 1, B of D | Vraag bij slide 7 eerst: "Wat weet ik al min of meer?" | Onzeker én veel invloed, anders geen scenario | Hypothese |
+| Een uitgebreid verhaal is aannemelijker | "Dit klinkt logisch" bij een lange keten | Laat op slide 9 eerst raden, dan klikken | De balk wordt bij elke schakel korter | Hypothese |
+| Kansen van schakels tel je op of middel je | Moment 4, A of D | Reken bij slide 9 het product hardop uit | Vermenigvuldigen: elke schakel moet gebeuren | Hypothese |
+| Het signaal telt alleen als het klopt | "Ik had gelijk of niet" | Zeg bij slide 11 waarvoor een signaal dient | Het signaal laat zien welk scenario het wordt | Hypothese |
 
 ## Materiaal
 
 - Deck: `slides.md` in deze map (`npm run les -- Q1.5` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) en [antwoorden](antwoorden.md). Wisbordjes en stiften, blaadjes voor de ontdekking, briefjes voor het exit-ticket. Een computer met Python voor opdracht 5 (huiswerk).
-- Slide 4 (`Toekomstlijnen`, doel 1), slide 7 (`Kwadrant`, doel 2) en slide 9 (`Ketenkans`, doel 3) hangen alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
-- Python 3.11 of nieuwer, `import math` kennen ze uit D1.21. Geen foutmeldingen in de les.
-- Alle gegevens zijn verzonnen: de leerhulp-app, de 1000 scholen, de cijfers 6, 12, 25, 48, 90 en 160, de percentages bij de schakels en de bezorgrobot. De drie lijnen rekenen ze zo: lineair 70 per jaar erbij (160 min 90), exponentieel keer 1,93 per jaar (160 gedeeld door 6, vijfde machtswortel), verzadiging met grens 400 (`400 / (1 + e^(-0,79 * (jaar - 2026,5)))`, op de zes jaren gefit met afwijkingen van hoogstens 4 scholen).
-- Bronnen: de les gebruikt geen echte voorspellingen of cijfers. De rekenregel voor de kans op een keten is de productregel uit de kansrekening. Let op: of leerlingen die in wiskunde nog geen kansrekening hadden, de regel op slide 9 begrijpen; zo niet, laat dan klik voor klik 0,8 keer 0,8 uitrekenen. Voor een echte discussie over scenario's: de scenariomethode met twee onzekerheden staat in veel boeken over toekomstverkenning (bron: Planbureau voor de Leefomgeving, Scenario's maken voor milieu, natuur en ruimte: een handreiking, 2013, https://www.pbl.nl/publicaties/scenarios-maken-voor-milieu-natuur-en-ruimte-een-handreiking; Peter Schwartz, The Art of the Long View, 1991; geraadpleegd 2026-12-07).
+- [Werkblad](werkblad.md) en [antwoorden](antwoorden.md). Wisbordjes en stiften, blaadjes voor slide 3, briefjes voor het exit-ticket. Thuis een computer met Python 3.11 of nieuwer voor opdracht 5.
+- Slide 4 (`Toekomstlijnen`), 7 (`Kwadrant`) en 9 (`Ketenkans`) hangen alleen aan het kliknummer.
+- De drie lijnen: lineair 70 per jaar erbij (160 min 90), exponentieel 1,93 keer per jaar (de vijfdemachtswortel van 160 gedeeld door 6), verzadiging met grens 400 (`400 / (1 + e^(-0,79 × (jaar − 2026,5)))`, op de zes jaren gefit met afwijkingen van hoogstens 4 scholen). De code van opdracht 5 is uitgevoerd; de uitvoer staat in de antwoorden.
+- Bronnen: de les gebruikt geen echte voorspellingen of cijfers. De kans op een keten volgt de productregel uit de kansrekening. Over de scenariomethode met twee onzekerheden: Planbureau voor de Leefomgeving, Scenario's maken voor milieu, natuur en ruimte: een handreiking (2013), https://www.pbl.nl/publicaties/scenarios-maken-voor-milieu-natuur-en-ruimte-een-handreiking; Peter Schwartz, The Art of the Long View (1991); geraadpleegd 2026-12-07.

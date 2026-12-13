@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "client-server-en-peer-to-peer",
     "titel": "Client-server en peer-to-peer",
-    "intro": "Computers in een netwerk kunnen hun gegevens op twee manieren verdelen: alles op één computer (een server) of verspreid over gelijkwaardige computers. Hier willen zes computers dezelfde vier foto's (A, B, C en D). Met de knoppen bovenaan kies je een indeling: alles op één computer, of een stuk per computer met elke foto op twee computers. **Klik op een computer** om hem uit te zetten, en nog eens om hem weer aan te zetten. Onderaan staat hoeveel computers foto's missen en hoeveel verzoeken de drukste computer krijgt.",
+    "intro": "Zes computers willen dezelfde vier foto's: kies bovenaan alles op één computer, of een stuk per computer. **Klik op een computer** om hem uit of weer aan te zetten. Onderaan zie je hoeveel computers foto's missen en hoe druk de drukste computer het heeft.",
     "begrippen": [
       {
         "term": "Client-server",
@@ -41,14 +41,14 @@
         "antwoord": "Bijvoorbeeld computer 1 en 4 (foto A staat alleen op die twee), of computer 1 en 6 (foto D). Dan missen alle 4 de overgebleven computers die foto. Een foto die maar op twee computers staat, is weg als beide uitvallen."
       }
     ],
-    "kern": "Staat alles op één computer, dan is dat de zwakke plek. Verdeel je de foto's over meer computers, dan is het werk verdeeld en hangt het systeem niet meer aan één computer."
+    "kern": "Staat alles op één computer, dan is dat de zwakke schakel. Verdeel je de foto's over meer computers, dan is het werk verdeeld en hangt het systeem niet meer aan één computer."
   },
   {
     "component": "CloudSchaal",
     "dia": 13,
     "slug": "eigen-server-of-cloud",
     "titel": "Eigen server of cloud",
-    "intro": "Een website of kaartverkoop moet soms veel meer bezoekers aankunnen dan op een gewone dag. Een **eigen server** koop je en heb je altijd. In de **cloud** huur je servers per uur, en je kunt er snel bij zetten of ze teruggeven. Elke server kan 500 bezoekers tegelijk aan. Klik op **Volgende** en kijk wat er bij een drukke kaartverkoop gebeurt. Onderaan staat voor hoeveel servers er wordt betaald.",
+    "intro": "Een **eigen server** koop je en heb je altijd; in de **cloud** huur je servers per uur. Elke server kan 500 bezoekers tegelijk aan. Klik op **Volgende** en kijk wat er gebeurt bij een drukke kaartverkoop.",
     "begrippen": [
       {
         "term": "Server",

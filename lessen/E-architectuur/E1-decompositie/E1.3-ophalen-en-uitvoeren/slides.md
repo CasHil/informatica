@@ -13,7 +13,7 @@ Hoe weet een processor wat hij moet doen?
 
 <!--
 Les E1.3. Vorige les: E1.2 Processor en geheugen. Volgende les: E1.4 Het besturingssysteem.
-Klaarleggen: wisbordjes en stiften, werkblad E1.3 (één per leerling, met de bijlage met twee geheugenbladen), kladpapier, exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad E1.3 (één per leerling, met de twee geheugenbladen achteraan), kladpapier, exit-tickets.
 Woorden uit eerdere lessen: fysieke laag (E1.1); adres, inhoud, werkgeheugen, LEES, SCHRIJF (E1.2). Vandaag zitten we nog steeds in de fysieke laag.
 -->
 
@@ -48,7 +48,7 @@ Vandaag staat het programma zelf in het geheugen
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg de regels hardop en laat de slide staan.
-"Tweetallen. De een is de processor, de ander is het geheugen. Het geheugen houdt een blad vast met twaalf cellen: de bijlage van het werkblad. De processor mag dat blad niet zien.
+"Tweetallen. De een is de processor, de ander is het geheugen. Het geheugen houdt een blad vast met twaalf cellen: een geheugenblad achteraan het werkblad. De processor mag dat blad niet zien.
 De processor mag aan het geheugen maar twee dingen vragen: wat staat er in cel 5? En: zet dit getal in cel 5. Het geheugen antwoordt alleen op die vragen.
 Het programma staat vanaf cel 0 in het geheugen. De processor heeft alleen kladpapier en zes opdrachten die hij kan uitvoeren. Op de volgende slide zie je die zes. De processor voert het programma uit tot hij STOP tegenkomt."
 Ik zeg de woorden teller, ophalen en decoderen nog niet. De leerlingen moeten zelf merken wat ze moeten bijhouden.
@@ -281,16 +281,16 @@ Controlevraag, mondeling (naamstokje): "Waar staat het programma, en waar staan 
 clicks: 0
 ---
 
-# Nu jij: werk alléén verder
+# Nu jij: werk alleen verder
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Opdracht 6 of 7. Opdracht 6 maak je thuis af.
 
 </div>
 
@@ -298,7 +298,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 3 en 4 goed gingen (ongeveer 80%).
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6, a en c op papier).
+Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk; a en c kunnen al op papier.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6.
 Alles is op papier. Opdracht 6 is huiswerk en heeft een computer met Python nodig.

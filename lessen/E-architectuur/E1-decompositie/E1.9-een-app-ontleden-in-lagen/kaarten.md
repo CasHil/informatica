@@ -2,7 +2,7 @@
 
 Druk af, knip de tien kaartjes uit en schud ze. Eén set per tweetal. De letters staan niet in de goede volgorde. De goede volgorde staat in het lesplan, niet op de kaartjes.
 
-Alle namen en adressen zijn verzonnen voorbeelden.
+Alle namen en adressen zijn voorbeelden.
 
 | Letter | Onderdeel | Wat het doet |
 | --- | --- | --- |

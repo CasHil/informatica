@@ -164,17 +164,17 @@ const delen = computed(() => uitleg.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filte
 <style scoped>
 .lg { width: 100%; max-width: 880px; }
 .lg-rijen { display: flex; flex-direction: column; gap: 6px; min-height: 250px; }
-.lg-rij { display: flex; align-items: center; gap: 14px; padding: 8px 14px; border-radius: 12px; background: rgb(27 31 28 / 0.05); }
-.lg-rij.is-nu { background: #fffdf6; box-shadow: 0 0 0 3px #1e3a2b; }
-.lg-nr { flex: 0 0 76px; font-size: 14px; font-weight: 700; color: #625f55; }
+.lg-rij { display: flex; align-items: center; gap: 14px; padding: 8px 14px; border-radius: 12px; background: rgb(31 29 82 / 0.05); }
+.lg-rij.is-nu { background: #fffdf6; box-shadow: 0 0 0 3px #1f1d52; }
+.lg-nr { flex: 0 0 76px; font-size: 14px; font-weight: 700; color: #5f5d84; }
 .lg-code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 24px; white-space: pre-wrap; overflow-wrap: anywhere; background: none; padding: 0; }
-.lg-op { color: #1e3a2b; font-weight: 700; }
-.lg-naam { color: #1b1f1c; }
-.lg-waar { color: #3f6a4b; font-weight: 700; }
+.lg-op { color: #1f1d52; font-weight: 700; }
+.lg-naam { color: #1f1d52; }
+.lg-waar { color: #4a4880; font-weight: 700; }
 .lg-onwaar { color: #a4262c; font-weight: 700; }
-.lg-nieuw { background: #f2b705; border-radius: 6px; padding: 0 4px; font-weight: 700; color: #1b1f1c; }
+.lg-nieuw { background: #f2b705; border-radius: 6px; padding: 0 4px; font-weight: 700; color: #1f1d52; }
 p.lg-tekst { margin: 12px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
-p.lg-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
+p.lg-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(31 29 82 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (max-width: 600px) { .lg-nr { flex-basis: 56px; } .lg-code { font-size: 18px; } p.lg-tekst { font-size: 17px; } }
 
 @container dia (max-width: 700px) {

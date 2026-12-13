@@ -1,14 +1,14 @@
 # Antwoorden H2.4: Eindopdracht, model, database en verantwoording
 
-Alle SQL is uitgevoerd met SQLite 3.53.1 en `PRAGMA foreign_keys = ON` (zoals `bouw.py`). Elke situatie heeft hieronder een uitwerking als maatstaf; de leerling mag een ander model hebben als het klopt.
+Alle SQL is uitgevoerd met SQLite 3.55 en verwijzingen aan, zoals in `bouw.py`. Elke situatie heeft hieronder een uitwerking als maatstaf; een ander model dat klopt, is ook goed.
 
 ## Opdracht 1 en 2
 
-**1a.** (T2) Bijna iedereen kiest B. Een goed antwoord noemt de eis uit de situatie ("B zegt wat het café nodig heeft") of de prijs ("B zegt wat het niet kan").
+**1a.** Bijna iedereen kiest B. Een goed antwoord noemt de eis uit de situatie ("B zegt wat het café nodig heeft") of de prijs ("B zegt wat het niet kan").
 
-**1b.** (T1) eis: "Het café legt ..."; voordeel: "Dat past ..."; prijs: "Het kost ..."; keuze: "Daarom ...". (In de lopende tekst van de slide staan ze in die volgorde.)
+**1b.** Eis: "Het café legt ...". Voordeel: "Dat past ...". Prijs: "Wil het later ...". Keuze: "Daarom ...".
 
-**2.** (T2) Een goed antwoord, als voorbeeld (de leerling mag anders, zolang de vier delen er zijn):
+**2.** Een voorbeeld. Een ander antwoord is ook goed, zolang de vier delen erin staan.
 
 - Eis: het café wil per reparatie de bezoeker en de vrijwilliger kunnen opzoeken en in één keer een document met alles erin tonen.
 - Voordeel: een document heeft alles bij elkaar, zonder `JOIN`.
@@ -18,8 +18,6 @@ Alle SQL is uitgevoerd met SQLite 3.53.1 en `PRAGMA foreign_keys = ON` (zoals `b
 Een antwoord zonder prijs of met een prijs die geen prijs is ("het is minder mooi") is niveau 1.
 
 ## De situaties
-
-Niveau van de onderdelen van het werkblad (RTTI): stap 2a (T2), 2b (T2), 2c (T2), stap 3 (T2), stap 4 (T2), stap 5a (T2), 5b (T1), stap 6 onderdeel 1 tot en met 4 (I). Stap 6 onderdeel 5 (terugblik) krijgt geen label.
 
 ### Situatie A Padelclub De Smash
 
@@ -166,7 +164,7 @@ INSERT INTO adopties (adoptie_id, dier_id, adoptant_id, datum) VALUES (7, 1, 2, 
 INSERT INTO adopties (adoptie_id, dier_id, adoptant_id, datum) VALUES (8, 2, 3, '2026-08-15');
 ```
 
-Vraag 1: Hoeveel adopties was er per adoptant?
+Vraag 1: Hoeveel adopties waren er per adoptant?
 
 ```sql
 SELECT adoptanten.naam, COUNT(*)
@@ -434,7 +432,7 @@ Nachtvlucht      Sam   2026-11-14
 Foute rij (verwijzing naar een boek of ruiler die er niet is): `INSERT INTO ruilen (ruil_id, boek_id, ruiler_id, datum) VALUES (99, 9, 1, '2026-12-31');` geeft `Fout: FOREIGN KEY constraint failed`. Een tweede foute rij: een rij zonder datum geeft `NOT NULL constraint failed: ruilen.datum`.
 
 
-**De vierde tabel (vwo).** De leerling bedenkt zelf een één-op-veel verband en keurt het met mij. Voorbeelden: A `locaties`(locatie_id, naam) met `banen.locatie_id`; B `hokken`(hok_id, naam) met `dieren.hok_id`; C `studios`(studio_id, naam) met `uitzendingen.studio_id`; D `kasten`(kast_id, plek) met `ruilen.kast_id`. De verwijzing staat aan de N-kant; het verhaal blijft kloppen en de drie vragen veranderen niet.
+**De vierde tabel (vwo).** De leerling bedenkt zelf een één-op-veel verband en overlegt het met jou. Voorbeelden: A `locaties`(locatie_id, naam) met `banen.locatie_id`; B `hokken`(hok_id, naam) met `dieren.hok_id`; C `studios`(studio_id, naam) met `uitzendingen.studio_id`; D `kasten`(kast_id, plek) met `ruilen.kast_id`. De verwijzing staat aan de N-kant; het verhaal blijft kloppen en de drie vragen veranderen niet.
 
 ## De afweging: een voorbeeld per situatie
 
@@ -447,13 +445,13 @@ Alleen als maatstaf: de leerling schrijft hem in eigen woorden en met de eigen s
 | C Schoolradio | welke presentatoren met elkaar werkten | graaf: lijnen tussen presentatoren en programma's | tellen per programma is lastiger | tabellen, graaf als de netwerkvraag hoofdvraag wordt |
 | D Boekenruilkast | wie ruilde met wie via welk boek | graaf | tellen en regels | tabellen |
 
-Niveau 3 voegt toe wanneer de leerling anders zou kiezen: "als de club een open boekenlijst met allerlei eigenschappen krijgt, kies ik documenten".
+Niveau 3 voegt toe wanneer de leerling anders zou kiezen: "als de ruilkast per boek allerlei eigen gegevens gaat bijhouden, kies ik documenten".
 
 ## Het beoordelingsmodel
 
-De niveaus staan in het werkblad ("De beoordeling"). Hier staat hoe ik ze toepas.
+De niveaus staan in het werkblad ("De beoordeling"). Hier staat hoe je ze toepast.
 
-| # | Onderdeel | Eindterm | Weging | Waar ik het zie |
+| # | Onderdeel | Eindterm | Weging | Waar je het ziet |
 | --- | --- | --- | --- | --- |
 | 1 | Model | H1 | 20 | tekening, mijlpaal 1, paden van de vragen |
 | 2 | Tabellen en geen dubbele gegevens | H1 | 15 | stap 3, `tabellen.sql`, verantwoording 2 |
@@ -463,18 +461,18 @@ De niveaus staan in het werkblad ("De beoordeling"). Hier staat hoe ik ze toepas
 | 6 | Verantwoording en eigen werk | H1, H2 | 10 | verantwoording 1, 3 en 5, het logboek, de regelvragen |
 | | **Totaal** | | **100** | |
 
-**Havo en vwo.** Het model is hetzelfde; het verschil zit in de eisen van stap 4 (vier tabellen en een `CHECK` voor vwo) en in onderdeel 5 (vwo wijst twee paradigma's af of aan, havo één).
+**Havo en vwo.** Het model is hetzelfde. Het verschil zit in stap 4 (vwo: vier tabellen en een `CHECK`) en in onderdeel 5 (vwo weegt twee paradigma's af, havo één).
 
 **Het cijfer.** Punten per onderdeel = weging × niveau : 3. Het cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal. Alles op niveau 1 is 4,0; alles op niveau 2 is 7,0; alles op niveau 3 is 10,0. De grens voor een 5,5 ligt bij 50 punten.
 
-**Voorbeeld.** Niveaus 2, 2, 3, 2, 1, 2 geven 13,3 + 10 + 20 + 10 + 6,7 + 6,7 = 66,7 punten. Het cijfer is 1 + 9 × 0,667 = 7,0. Wie de database goed maakt maar de afweging overslaat (onderdeel 5 niveau 0, rest 3): 80 punten, cijfer 8,2; het onderdeel telt 20 van de 100 en dat zeg ik bij slide 9.
+**Voorbeeld.** Niveaus 2, 2, 3, 2, 1, 2 geven 13,3 + 10 + 20 + 10 + 6,7 + 6,7 = 66,7 punten. Het cijfer is 1 + 9 × 0,667 = 7,0. Wie de database goed maakt maar de afweging overslaat (onderdeel 5 niveau 0, rest 3): 80 punten, cijfer 8,2; het onderdeel telt 20 van de 100, en dat zeg je bij slide 9.
 
 **Voorwaarden.**
 
 - Wie een database niet kan uitleggen bij twee gevraagde regels, krijgt eerst een gesprek en nog geen cijfer. Wat de leerling daarna niet kan uitleggen, telt niet mee bij onderdeel 2, 3 en 4.
 - Niet op tijd ingeleverd: wat er is, wordt beoordeeld; verder gelden de regels van de school.
 - De opdracht is individueel; samenwerken bij het begrijpen mag, het eigen werk niet delen. Twee bijna gelijke inleveringen zijn reden voor een gesprek met beide leerlingen.
-- Of de school een PTA-eis heeft voor de weging van deze opdracht, zoek ik vooraf op (nakijken: examenreglement en PTA).
+- Zoek vooraf op of het PTA van de school iets zegt over de weging van deze opdracht.
 
 ## Eigen werk en AI-hulp
 
@@ -485,11 +483,11 @@ Dezelfde afspraak als in het practicum van D1.22 tot en met D1.25: de keuze en d
 
 ## Exit-ticket
 
-1. (T2) Doel 1. De tabel met twee verwijzingen, met als reden het veel-op-veel verband en de eigen gegevens (bijvoorbeeld `reserveringen` tussen `spelers` en `banen`, met een datum). Veelgemaakte fouten: een tabel met alleen eigen gegevens noemen, of de tabel met de meeste kolommen.
-2. (T2) Doel 2. Eén zin uit de eigen situatie, zoals "De club telt reserveringen per baan". Veelgemaakte fouten: een kenmerk van het paradigma ("tabellen zijn handig") en een keuze in plaats van een eis ("ik kies tabellen").
-3. Doel 3. Geen label: een onderdeel uit de beoordeling van het werkblad met één actie voor thuis. Veelgemaakte fout: "alles" of een onderdeel zonder actie.
+1. Doel 1. De tabel met twee verwijzingen, met als reden het veel-op-veel verband en de eigen gegevens (bijvoorbeeld `reserveringen` tussen `spelers` en `banen`, met een datum). Veelgemaakte fouten: een tabel met alleen eigen gegevens noemen, of de tabel met de meeste kolommen.
+2. Doel 2. Eén zin uit de eigen situatie, zoals "De club telt reserveringen per baan". Veelgemaakte fouten: een kenmerk van het paradigma ("tabellen zijn handig") en een keuze in plaats van een eis ("ik kies tabellen").
+3. Doel 3. Een onderdeel uit de beoordeling met één actie voor thuis. Veelgemaakte fout: "alles" of een onderdeel zonder actie.
 
-## Wat ik na de les doe
+## Na de les
 
-- De briefjes sorteren op vraag 1 (tussentabel) en 3 (zwakste onderdeel). Een leerling die vraag 1 niet kan, heeft het model niet begrepen: vóór het inleveren een gesprek van twee minuten.
-- De inleverlijst (stap 7) naast de planning leggen: wie na twee dagen mijlpaal 2 niet heeft, vraagt hulp.
+- Sorteer de briefjes op vraag 1 (tussentabel) en 3 (zwakste onderdeel). Wie vraag 1 niet kan, heeft het model niet begrepen: voer vóór het inleveren een gesprek van twee minuten.
+- Leg de inleverlijst (stap 7) naast de planning. Wie na twee dagen mijlpaal 2 niet heeft, krijgt hulp.

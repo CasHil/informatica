@@ -263,7 +263,7 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Ik doe tik 1 op het bord (1 
 Dan wisbordje: totaal weggevallen. Goed: 4 (twee in tik 2, twee in tik 3). Daarna klik ik voor het antwoord.
 Wie 2 schrijft, telt alleen tik 2. Dan laat ik de rij na tik 2 nog eens tellen (rij 2 van 5, plek voor 3, dus 2 weg) en wijs ik op tik 3.
 Wie 6 of 7 schrijft, telt de pakketjes die nog in de rij staan mee: die zijn niet weg.
-Heeft minder dan 80% het goed, dan doe ik opdracht 1b klassikaal.
+Heeft minder dan 80% het goed, dan doe ik opdracht 1c klassikaal.
 -->
 
 ---
@@ -272,22 +272,22 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1b klassikaal.
 
 - Havo: 2, 3, 4
 - Vwo: 2, 4, 5
-- Eerst twee minuten alleen, zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Opdracht 5 of 6. Ik kijk mee.
+Lastig? Begin met 1c. Klaar? Opdracht 5 of 6. Ik kijk mee.
 
 </div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1b klassikaal en kort ik de tijd in tot 8 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 of 6).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Vwo: opdracht 2a tot en met c, 4 en 5a, b; opdracht 2d en 5c zijn huiswerk. Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
+ZELFSTANDIG WERKEN (0:37 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1c klassikaal en kort ik de tijd in tot 8 minuten.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 of 6).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
+Havo: opdracht 2a tot en met 2d, 3 en 4. Vwo: opdracht 2a tot en met 2d, 4 en 5a tot en met 5c; opdracht 2e tot en met 2g en 5d zijn huiswerk. Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
 -->
 
 ---

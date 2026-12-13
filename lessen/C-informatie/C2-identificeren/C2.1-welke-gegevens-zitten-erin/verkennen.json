@@ -4,22 +4,40 @@
     "dia": 5,
     "slug": "gegevens-bij-een-ding-zetten",
     "titel": "Gegevens bij een ding zetten",
-    "intro": "Wil je gegevens bijhouden, dan zoek je eerst de dingen waar ze bij horen, en zet je elk gegeven op de kaart van het juiste ding. Bovenaan staat een kort verhaal. Elk gegeven daarin is dik gedrukt en heeft een stippellijn zolang het nog bij geen enkel ding hoort. Klik op **Volgende**: er komen kaarten bij en gegevens die een plek krijgen kleuren geel.",
+    "intro": "Bovenaan staat een kort verhaal. Elk gegeven daarin heeft een stippellijn zolang het nog bij geen enkel ding hoort. Klik op **Volgende**: er komen kaarten bij, en een gegeven dat een plek krijgt, wordt geel.",
     "begrippen": [
-      { "term": "Ding", "uitleg": "Iets waarvan je gegevens bijhoudt, zoals een leerling, een fiets of een uitlening. Elk ding krijgt een eigen kaart." },
-      { "term": "Gegeven", "uitleg": "Eén los feit, zoals een naam, een nummer of een tijd." },
-      { "term": "Uitlening", "uitleg": "Het moment dat iemand een fiets meeneemt en terugbrengt. Dat is zelf ook een ding, met eigen gegevens zoals de tijden." }
+      {
+        "term": "Ding",
+        "uitleg": "Iets waarvan je gegevens bijhoudt, zoals een leerling, een fiets of een uitlening. Elk ding krijgt een eigen kaart."
+      },
+      {
+        "term": "Gegeven",
+        "uitleg": "Eén los feit, zoals een naam, een nummer of een tijd."
+      },
+      {
+        "term": "Uitlening",
+        "uitleg": "Het moment dat iemand een fiets meeneemt en terugbrengt. Dat is zelf ook een ding, met eigen gegevens zoals de tijden."
+      }
     ],
     "onderschriften": [
       "Het verhaal staat bovenaan. De dikgedrukte stukken met stippellijn zijn gegevens: Noor, 8:15, fiets 14, 16:40 en lek. Ze horen nog bij geen ding.",
-      "Er komen twee kaarten: Leerling en Fiets. Noor staat op de leerlingenkaart, fiets 14 en lek op de fietskaart. Deze drie gegevens kleuren geel. 8:15 en 16:40 horen bij geen van beide kaarten en houden hun stippellijn.",
+      "Er komen twee kaarten: Leerling en Fiets. Noor, fiets 14 en lek krijgen een plek en worden geel. 8:15 en 16:40 horen bij geen van beide kaarten en houden hun stippellijn.",
       "De tijden horen bij de lening zelf. Daarom komt er een kaart Uitlening: mee om 8:15, terug om 16:40. De uitlening wijst naar Noor (wie) en fiets 14 (welke fiets). Nu heeft elk gegeven een plek.",
-      "Het doel verschijnt: welke fietsen zijn nu uit? Daarvoor heb je alleen het fietsnummer en de tijden nodig. De naam Noor (twee keer) en de lekke band zijn grijs: die heb je voor dit doel niet nodig."
+      "Het doel verschijnt: welke fietsen zijn nu uit? Daarvoor heb je alleen het fietsnummer en de tijden nodig. De naam Noor (twee keer) en de lekke band zijn doorgestreept: die heb je voor dit doel niet nodig."
     ],
     "opdrachten": [
-      { "vraag": "Klik één keer op **Volgende**. Welke twee gegevens hebben nog geen plek?", "antwoord": "8:15 en 16:40. Ze horen niet bij Noor en ook niet bij de fiets. De kaarten Leerling en Fiets hebben er geen plek voor." },
-      { "vraag": "Klik nog een keer. Op welke kaart komen 8:15 en 16:40 terecht? Wat is dat voor ding?", "antwoord": "Op de kaart Uitlening. De uitlening is zelf een ding: een gebeurtenis. Ze wijst naar Noor en naar fiets 14, en heeft zelf de tijden **mee om 8:15** en **terug om 16:40**." },
-      { "vraag": "Klik nog een keer. Het doel staat nu in beeld: welke fietsen zijn nu uit? Welke regels worden grijs, en waarom?", "antwoord": "De naam Noor (twee keer) en de band die lek is worden grijs. Voor de vraag welke fietsen uit zijn, heb je alleen het fietsnummer en de tijden van de uitlening nodig." }
+      {
+        "vraag": "Klik één keer op **Volgende**. Welke twee gegevens hebben nog geen plek?",
+        "antwoord": "8:15 en 16:40. Ze horen niet bij Noor en ook niet bij de fiets. De kaarten Leerling en Fiets hebben er geen plek voor."
+      },
+      {
+        "vraag": "Klik nog een keer. Op welke kaart komen 8:15 en 16:40 terecht?",
+        "antwoord": "Op de kaart Uitlening. De uitlening is zelf een ding: een gebeurtenis. Ze wijst naar Noor en naar fiets 14, en heeft de tijden **mee om 8:15** en **terug om 16:40**."
+      },
+      {
+        "vraag": "Klik nog een keer. Het doel is: welke fietsen zijn nu uit? Welke regels worden doorgestreept, en waarom?",
+        "antwoord": "De naam Noor (twee keer) en de lekke band. Voor dit doel heb je alleen het fietsnummer en de tijden van de uitlening nodig."
+      }
     ],
     "kern": "Een gebeurtenis, zoals een uitlening, is ook een ding met eigen gegevens. Het doel bepaalt welke gegevens je nodig hebt en welke je kunt laten liggen."
   },
@@ -28,21 +46,36 @@
     "dia": 12,
     "slug": "nodige-gegevens-kiezen",
     "titel": "Nodige gegevens kiezen",
-    "intro": "Niet elk gegeven in een verhaal heb je nodig, en soms ontbreekt juist het gegeven dat je wel nodig hebt. Het doel bepaalt welke het zijn. Hier leent Daan een boek uit de schoolbieb. Bovenaan staat het verhaal, daaronder de kaarten met de gegevens per ding. Klik op **Volgende** om eerst de kaarten te zien en dan het doel.",
+    "intro": "Daan leent een boek uit de schoolbieb. Bovenaan staat het verhaal, daaronder de kaarten met de gegevens per ding. Klik op **Volgende** om eerst de kaarten te zien en dan het doel.",
     "begrippen": [
-      { "term": "Ding", "uitleg": "Iets waarvan je gegevens bijhoudt, zoals een leerling, een boek of een uitlening. Elk ding krijgt een eigen kaart." },
-      { "term": "Uitlening", "uitleg": "Het moment dat iemand een boek meeneemt. Dat is zelf ook een ding, met eigen gegevens zoals de datums." }
+      {
+        "term": "Ding",
+        "uitleg": "Iets waarvan je gegevens bijhoudt, zoals een leerling, een boek of een uitlening. Elk ding krijgt een eigen kaart."
+      },
+      {
+        "term": "Uitlening",
+        "uitleg": "Het moment dat iemand een boek meeneemt. Dat is zelf ook een ding, met eigen gegevens zoals de datums."
+      }
     ],
     "onderschriften": [
       "Het verhaal: Daan leent boek 207 op maandag en moet het vrijdag inleveren. De kaft is gescheurd. De dikgedrukte gegevens hebben nog geen plek.",
       "Alle gegevens staan op een kaart. Leerling: naam Daan. Boek: nummer 207 en kaft gescheurd. Uitlening: uitgeleend maandag, inleveren vrijdag, en wie (Daan) en welk boek (207).",
-      "Het doel verschijnt: welke leerlingen zijn te laat? Daarvoor heb je de naam Daan en de inleverdatum vrijdag nodig. Het boeknummer, de kaft en de uitleendatum zijn grijs. Er is ook een vraagteken bij **terug op**: om te weten of Daan te laat is, moet je weten wanneer hij het boek terugbrengt, en dat staat niet in het verhaal."
+      "Het doel verschijnt: welke leerlingen zijn te laat? Daarvoor heb je de naam Daan en de inleverdatum vrijdag nodig. Het boeknummer, de kaft en de uitleendatum zijn doorgestreept. Bij **terug op** staat een vraagteken: dat gegeven heb je nodig, maar het staat niet in het verhaal."
     ],
     "opdrachten": [
-      { "vraag": "Kijk naar de kaarten. Welke gegevens heb je nodig om te weten welke leerlingen te laat zijn? Klik daarna op **Volgende**.", "antwoord": "De naam van de leerling (Daan) en de inleverdatum (vrijdag). Het boeknummer, de kaft en de uitleendatum heb je hiervoor niet nodig." },
-      { "vraag": "Wat betekent het vraagteken bij **terug op**?", "antwoord": "Dit gegeven heb je nodig, maar het staat niet in het verhaal. Om te weten of iemand te laat is, moet je weten wanneer het boek echt is teruggebracht. Het systeem moet dat gegeven dus nog gaan vastleggen." },
-      { "vraag": "Je vraagt in plaats daarvan: welke boeken zijn gescheurd? Welke gegevens heb je dan nodig?", "antwoord": "Het boeknummer en de staat van de kaft. De leerling en de datums heb je dan niet nodig." }
+      {
+        "vraag": "Welke gegevens heb je nodig om te weten welke leerlingen te laat zijn? Klik daarna op **Volgende** en vergelijk.",
+        "antwoord": "De naam van de leerling (Daan) en de inleverdatum (vrijdag). Het boeknummer, de kaft en de uitleendatum heb je hiervoor niet nodig."
+      },
+      {
+        "vraag": "Wat betekent het vraagteken bij **terug op**?",
+        "antwoord": "Dit gegeven heb je nodig, maar het staat niet in het verhaal. Om te weten of iemand te laat is, moet je weten wanneer het boek is teruggebracht. Dat moet het systeem dus nog vastleggen."
+      },
+      {
+        "vraag": "Je vraagt in plaats daarvan: welke boeken zijn gescheurd? Welke gegevens heb je dan nodig?",
+        "antwoord": "Het boeknummer en de staat van de kaft. De leerling en de datums heb je dan niet nodig."
+      }
     ],
-    "kern": "Het doel bepaalt welke gegevens je nodig hebt. Mist er een gegeven dat het doel nodig heeft, dan moet je dat gaan vastleggen."
+    "kern": "Het doel bepaalt welke gegevens je nodig hebt. Ontbreekt er een gegeven dat het doel nodig heeft, dan moet je dat gaan vastleggen."
   }
 ]

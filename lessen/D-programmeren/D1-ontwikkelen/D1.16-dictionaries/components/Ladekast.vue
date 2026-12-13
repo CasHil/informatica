@@ -122,7 +122,7 @@ const uitvoer = computed(() => {
   font-family: var(--f-mono);
   font-size: 20px;
   line-height: 1.45;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 9px 0;
   min-height: 48px;

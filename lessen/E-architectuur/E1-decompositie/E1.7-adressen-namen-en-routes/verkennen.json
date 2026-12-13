@@ -3,7 +3,7 @@
     "component": "Adres",
     "slug": "het-ip-adres",
     "titel": "Het IP-adres",
-    "intro": "Elk apparaat op het internet heeft een **IP-adres**, een soort huisnummer waarmee pakketjes de weg vinden. Zo'n adres (IPv4) bestaat uit vier getallen met punten ertussen. Hier zie je het adres van een laptop thuis. Klik op **Volgende** om het adres stap voor stap te ontleden. Bij 'Probeer zelf' kun je andere adressen kiezen.",
+    "intro": "Elk apparaat op het internet heeft een **IP-adres**: vier getallen met punten ertussen. Klik op **Volgende** om het adres van een laptop stap voor stap te ontleden. Bij **Probeer zelf** kies je een ander adres.",
     "stappenMax": 2,
     "instellingen": {
       "adres": {
@@ -23,11 +23,11 @@
         "antwoord": "Vier getallen, gescheiden door punten."
       },
       {
-        "vraag": "Klik naar stap 2. Hoeveel verschillende waarden kan één getal hebben, en waarom?",
-        "antwoord": "256, van 0 tot en met 255. Elk getal is één byte: 8 bits, dus 2^8 = 256 mogelijkheden."
+        "vraag": "Ga naar stap 2. Hoeveel verschillende waarden kan één getal hebben?",
+        "antwoord": "256, van 0 tot en met 255. Elk getal is één byte: 8 bits, dus 2⁸ = 256 mogelijkheden."
       },
       {
-        "vraag": "Kies bij 'Probeer zelf' het adres **255.255.255.255**. Wat is er bijzonder aan?",
+        "vraag": "Kies bij **Probeer zelf** het adres **255.255.255.255**. Wat is er bijzonder aan?",
         "antwoord": "Elk getal is het hoogste dat in één byte past: 255. Een getal van 256 of meer past er niet in."
       },
       {
@@ -47,26 +47,26 @@
     "component": "DnsBoek",
     "slug": "dns-het-telefoonboek",
     "titel": "DNS, het telefoonboek",
-    "intro": "Mensen onthouden namen als example.com, maar het internet werkt met adressen. **DNS** is de dienst die een naam omzet in het bijbehorende adres, zoals een telefoonboek een naam omzet in een nummer. Links zie je het gesprek tussen Sam en DNS, rechts het telefoonboek van DNS. Klik op **Volgende**: elke klik is één opzoeking.",
+    "intro": "Mensen onthouden namen als example.com, maar het internet werkt met adressen. **DNS** zet een naam om in een adres, zoals een telefoonboek een naam omzet in een nummer. Klik op **Volgende**: elke klik is één keer opzoeken.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: welk adres hoort bij www.example.nl? Klik daarna op **Volgende**.",
         "antwoord": "198.51.100.25. DNS zoekt de naam op in het boek en geeft het adres terug."
       },
       {
-        "vraag": "Bij de tweede opzoeking vraagt Sam naar mail.example.nl. Wat is het adres, en wat valt je op bij het adres van www.example.nl?",
-        "antwoord": "198.51.100.26. Het begint hetzelfde als dat van www.example.nl: allebei op hetzelfde netwerk, met een ander laatste getal."
+        "vraag": "Sam vraagt daarna naar mail.example.nl. Wat valt je op als je het adres vergelijkt met dat van www.example.nl?",
+        "antwoord": "Het adres is 198.51.100.26. Het begint hetzelfde als dat van www.example.nl: de twee computers staan op hetzelfde netwerk."
       },
       {
-        "vraag": "Wat gebeurt er bij de derde opzoeking, shop.example.nl, en waarom?",
-        "antwoord": "DNS antwoordt: niet gevonden. De naam staat niet in het boek, dus er is geen adres om aan Sam te geven."
+        "vraag": "Sam vraagt als laatste naar shop.example.nl. Wat antwoordt DNS?",
+        "antwoord": "Niet gevonden. De naam staat niet in het boek, dus er is geen adres om aan Sam te geven."
       },
       {
-        "vraag": "Waarom heeft Sam een telefoonboek nodig? Kan hij niet gewoon de naam op het pakketje zetten?",
-        "antwoord": "Nee. Routers kunnen alleen met adressen werken. Namen zijn voor mensen, adressen voor het netwerk."
+        "vraag": "Waarom zet Sam niet gewoon de naam op het pakketje?",
+        "antwoord": "Routers werken alleen met adressen. Namen zijn voor mensen, adressen voor het netwerk."
       }
     ],
-    "kern": "DNS zet een naam om in een adres. Staat de naam niet in het boek, dan krijg je 'niet gevonden' en kan er geen pakketje worden verstuurd.",
+    "kern": "DNS zet een naam om in een adres. Staat de naam niet in het boek, dan krijg je 'niet gevonden' en kan het pakketje nergens heen.",
     "begrippen": [
       {
         "term": "IP-adres",
@@ -85,19 +85,19 @@
     "dia": 13,
     "slug": "routers-en-routetabellen",
     "titel": "Routers en routetabellen",
-    "intro": "Een pakketje reist van router naar router, en geen router kent de hele route. Elke router kijkt alleen naar het begin van het adres, zoekt dat op in zijn eigen tabel en geeft het pakketje door aan de volgende. Hier wil Sam naar example.com. Eerst zoekt hij het adres op bij **DNS**, daarna reist het pakketje langs de routers R1, R2 en R3 naar de server. Onder het plaatje staat de tabel van de router waar het pakketje nu is. Klik op **Volgende**.",
+    "intro": "Sam stuurt een pakketje naar example.com. Hij zoekt eerst het adres op bij **DNS**, daarna gaat het pakketje langs de routers R1, R2 en R3. Klik op **Volgende** en kijk in de tabel onder het plaatje wat elke router doet.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: weet R1 de hele route naar de server? Klik door tot stap 5.",
         "antwoord": "Nee. R1 kijkt naar het begin van het adres (203.0.113) en zegt alleen: geef het aan R2. Bij stap 5 staat dat in zijn tabel."
       },
       {
-        "vraag": "Welke routers heeft het pakketje onderweg gezien, en welke regel van hun tabel hebben ze gebruikt?",
+        "vraag": "Welke regel van hun tabel gebruiken de routers onderweg?",
         "antwoord": "R1, R2 en R3. Telkens de regel die begint met 203.0.113: R1 geeft het aan R2, R2 aan R3, en R3 bezorgt het bij de server."
       },
       {
-        "vraag": "Hoeveel routers zitten er tussen Sam en de server, en kende er één de hele route?",
-        "antwoord": "3 routers. Geen enkele kende de hele route: elke router wist alleen wat de volgende stap was."
+        "vraag": "Kende één van de routers de hele route?",
+        "antwoord": "Nee. Elk van de drie routers wist alleen wat de volgende stap was."
       }
     ],
     "kern": "Een router kent niet de hele route. Hij kijkt naar het begin van het adres, zoekt dat op in zijn tabel en geeft het pakketje door aan de volgende.",
@@ -121,22 +121,22 @@
     "dia": 15,
     "slug": "reserveroute-bij-een-storing",
     "titel": "Reserveroute bij een storing",
-    "intro": "Routers en verbindingen vallen weleens uit. Toch komt een pakketje meestal aan, omdat een router in zijn tabel ook een reserveroute heeft. Hier is router R2 uitgevallen terwijl het pakketje van Sam naar de server van example.com bij R1 staat. Onder het plaatje zie je de tabel van de router waar het pakketje nu is. Klik op **Volgende** en kijk welke weg R1 kiest.",
+    "intro": "Router R2 is uitgevallen, en het pakketje van Sam staat bij R1. Klik op **Volgende** en kijk welke weg R1 nu kiest. Onder het plaatje staat de tabel van de router waar het pakketje is.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat doet R1 als R2 niet meer werkt? Klik op **Volgende**.",
         "antwoord": "R1 neemt de reserveregel in zijn tabel: geef het pakketje aan R4."
       },
       {
-        "vraag": "Via welke routers komt het pakketje nu aan, en is dat meer of minder dan eerder?",
-        "antwoord": "R1, R4 en R3: ook drie routers. Alleen R2 is vervangen door R4."
+        "vraag": "Via welke routers komt het pakketje nu aan?",
+        "antwoord": "Via R1, R4 en R3: ook drie routers. Alleen R2 is vervangen door R4."
       },
       {
         "vraag": "Moest iemand de hele route opnieuw bedenken?",
         "antwoord": "Nee. R1 had al een reserveregel, en R4 en R3 deden hun gewone werk. Niemand hoefde de hele route te kennen."
       }
     ],
-    "kern": "Doordat elke router alleen de volgende stap kent en een reserveroute in zijn tabel heeft, kan het netwerk een storing omzeilen zonder dat iemand de hele route plant.",
+    "kern": "Elke router kent alleen de volgende stap, en heeft voor een storing een reserveregel in zijn tabel. Zo vindt het pakketje toch een weg, zonder dat iemand de hele route plant.",
     "begrippen": [
       {
         "term": "Router",

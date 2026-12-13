@@ -239,12 +239,12 @@ Heeft minder dan 80% het goed, dan maken we de tabel samen af, regel voor regel,
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Begin aan opdracht 6. Die maak je thuis af.
 
 </div>
 
@@ -252,7 +252,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6, a en b op papier).
+Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk; a en c kunnen al op papier.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 4 minuten. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6 minuten.
 Opdracht 6 is huiswerk en heeft een computer met Python nodig.

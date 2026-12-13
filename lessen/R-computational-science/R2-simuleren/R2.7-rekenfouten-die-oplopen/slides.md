@@ -256,7 +256,7 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Goed: B.
-Wie A kiest, draait een ronde te veel bij 0.8 (controle 2). Wie C kiest, vergeet dat int afkapt: bij 0.3 geeft dat 2 in plaats van 3. Wie D kiest, krijgt een lus die niet stopt: bij 1.0 wordt t nooit precies 1.0 (werkblad opdracht 3).
+Wie A kiest, draait een ronde te veel bij 0.8 (controle 2). Wie C kiest, vergeet dat int afkapt: bij 0.3 geeft dat 2 in plaats van 3. Wie D kiest, krijgt een lus die niet stopt: bij 1.0 wordt t nooit precies 1.0 (werkblad opdracht 3d).
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en noem ik de drie tegenvoorbeelden.
 -->
 
@@ -282,21 +282,21 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfs
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 2, 3a, 3b, 5a
-- Hoe: alleen, eerste twee minuten zonder hulp
-- Hulp: hulpkaart, dan buur, dan ik
+- Iedereen: opdracht 2 en 3
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 5 (extra)
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Begin aan opdracht 6. Ik kijk mee.
+Thuis: opdracht 4 en 6.
 
 </div>
 
 <Timer :minuten="16" />
 
 <!--
-ZELFSTANDIG WERKEN (0:30 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route; opdracht 4 en 6 zijn huiswerk, bij verdieping ook 3c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer; opstarten van de computer duurt 2 minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:30 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (opdracht 2 en 3; opdracht 4 en 6 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer; opstarten van de computer duurt 2 minuten), hulp (buur, dan ik), het werk (ik kijk mee) en klaar (opdracht 5, extra).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
@@ -323,5 +323,5 @@ layout: end
 Reken de tijd uit, tel hem niet op
 
 <!--
-AFSLUITING (0:49). Eén zin om mee te nemen. Ik beloof niets over een volgende les; het thema gaat verder met de andere lessen van R2.
+AFSLUITING (0:49). Eén zin om mee te nemen. Er is geen vaste volgende les, dus ik beloof er niets over.
 -->

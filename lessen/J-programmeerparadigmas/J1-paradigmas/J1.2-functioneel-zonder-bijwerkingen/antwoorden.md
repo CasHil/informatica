@@ -4,7 +4,7 @@ Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 
 ## Opdracht 1
 
-**a.** (T1) Eén rij vakjes met `"Sam"`, `"Noor"` en `"Yara"`. Aan die rij hangen de kaartjes `namen` (hoofdprogramma) en tijdens de aanroep ook `lijst`. `naam` is een apart vakje met `"Yara"`. `aantal` is een apart vakje met 3.
+**a.** (T1) Tijdens de aanroep: één rij vakjes met `"Sam"`, `"Noor"` en `"Yara"`. Aan die rij hangen de kaartjes `namen` (hoofdprogramma) en tijdens de aanroep ook `lijst`. `naam` is een apart vakje met `"Yara"`. `aantal` is een apart vakje met 3.
 
 **b.** (T1)
 
@@ -15,7 +15,7 @@ Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 
 **c.** (T1) Ja: de lijst `namen` van de aanroeper is veranderd. Dat is een bijwerking.
 
-Veelgemaakte fout: `['Sam', 'Noor']` als tweede regel. Dan denkt de leerling dat de functie een kopie van de lijst krijgt. Terug naar slide 4.
+Veelgemaakte fout: `['Sam', 'Noor']` als tweede regel. Dan denkt de leerling dat de functie een kopie van de lijst krijgt. Laat slide 4 nog eens zien.
 
 ## Opdracht 2
 
@@ -68,9 +68,9 @@ None
 [1, 2, 3]
 ```
 
-`sort` verandert de lijst zelf (bijwerking) en geeft `None` terug. `sorted` maakt een nieuwe lijst: dat is de zuivere versie.
+**b.** (T1) `sorted`. `sort` verandert de lijst zelf (bijwerking) en geeft `None` terug; `sorted` maakt een nieuwe lijst.
 
-**b.** (T2)
+**c.** (T2)
 
 ```python
 def gemiddelde(cijfers):
@@ -79,9 +79,9 @@ def gemiddelde(cijfers):
 print("Gemiddelde:", gemiddelde([7, 5, 8, 6, 9]))   # Gemiddelde: 7.0
 ```
 
-Je kunt `gemiddelde` testen zonder naar het scherm te kijken: `gemiddelde([7, 5, 8, 6, 9]) == 7.0`.
+**d.** (T2) Je kunt `gemiddelde` testen zonder naar het scherm te kijken: `gemiddelde([7, 5, 8, 6, 9]) == 7.0`.
 
-**c.** (I) Een programma moet iets doen met de buitenwereld: invoer lezen, iets tonen, iets opslaan. Dat zijn bijwerkingen. Je zet ze aan de rand van het programma (de invoer, het tonen), en houdt de kern zuiver.
+**e.** (I) Een programma moet iets doen met de buitenwereld: invoer lezen, iets tonen, iets opslaan. Dat zijn bijwerkingen. Je zet ze aan de rand van het programma (de invoer, het tonen), en houdt de kern zuiver.
 
 ## Opdracht 5 (T2)
 
@@ -109,7 +109,7 @@ getallen = [1, 2, 3, 4, 5, 6]
 print(som(kwadrateer(alleen_even(getallen))))   # 56
 ```
 
-Tussenresultaten: `alleen_even` geeft `[2, 4, 6]`, `kwadrateer` geeft `[4, 16, 36]`, `som` geeft 56. De functies werken van binnen naar buiten: wat je het laatst schrijft, werkt het eerst. Omdat alle drie zuiver zijn, kun je ze in elke volgorde samenstellen en elk apart testen.
+Tussenresultaten: `alleen_even` geeft `[2, 4, 6]`, `kwadrateer` geeft `[4, 16, 36]`, `som` geeft 56. De functies werken van binnen naar buiten: wat je het laatst schrijft, werkt het eerst. Omdat alle drie zuiver zijn, kun je elke functie apart testen en ze zonder verrassingen aan elkaar koppelen.
 
 ## Exit-ticket
 

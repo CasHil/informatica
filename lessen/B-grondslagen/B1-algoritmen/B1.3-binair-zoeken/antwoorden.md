@@ -1,71 +1,56 @@
 # Antwoorden B1.3: Binair zoeken
 
-De lijst bij alle opdrachten:
+De lijst bij opdracht 1 en 2:
 
-| plek | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **getal** | 2 | 5 | 8 | 12 | 16 | 23 | 38 | 45 | 46 | 56 | 72 | 81 | 90 | 95 | 99 |
 
 ## Opdracht 1
 
-**a.** (T1) Zoek 23.
+(T1)
 
 | ronde | laag | hoog | midden | getal op midden | besluit |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0 | 14 | 7 | 45 | te groot, dus hoog = 6 |
-| 2 | 0 | 6 | 3 | 12 | te klein, dus laag = 4 |
-| 3 | 4 | 6 | 5 | 23 | gevonden op plek 5 |
+| 1 | 0 | 14 | 7 | 45 | te groot, dus `hoog` = 6 |
+| 2 | 0 | 6 | 3 | 12 | te klein, dus `laag` = 4 |
+| 3 | 4 | 6 | 5 | 23 | gevonden op index 5 |
 
-Aantal vergelijkingen: **3**. Ronde 4 blijft leeg.
+**3** vergelijkingen. Ronde 4 blijft leeg.
 
-**b.** (T1) Zoek 90.
-
-| ronde | laag | hoog | midden | getal op midden | besluit |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 0 | 14 | 7 | 45 | te klein, dus laag = 8 |
-| 2 | 8 | 14 | 11 | 81 | te klein, dus laag = 12 |
-| 3 | 12 | 14 | 13 | 95 | te groot, dus hoog = 12 |
-| 4 | 12 | 12 | 12 | 90 | gevonden op plek 12 |
-
-Aantal vergelijkingen: **4**.
+Veelgemaakte fout: 4 vergelijkingen, omdat de leerling na de vondst doorgaat.
 
 ## Opdracht 2
 
-**a.** (T1) Zoek 60.
+**a.** (T1)
 
 | ronde | laag | hoog | midden | getal op midden | besluit |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 0 | 14 | 7 | 45 | te klein, dus laag = 8 |
-| 2 | 8 | 14 | 11 | 81 | te groot, dus hoog = 10 |
-| 3 | 8 | 10 | 9 | 56 | te klein, dus laag = 10 |
-| 4 | 10 | 10 | 10 | 72 | te groot, dus hoog = 9 |
+| 1 | 0 | 14 | 7 | 45 | te klein, dus `laag` = 8 |
+| 2 | 8 | 14 | 11 | 81 | te groot, dus `hoog` = 10 |
+| 3 | 8 | 10 | 9 | 56 | te klein, dus `laag` = 10 |
+| 4 | 10 | 10 | 10 | 72 | te groot, dus `hoog` = 9 |
 
-Ronde 5 is er niet.
+Ronde 5 blijft leeg.
 
 **b.** (T1) `laag` = 10 en `hoog` = 9.
 
-**c.** (T1) `laag` is groter dan `hoog`: er is geen plek meer over waar 60 kan staan. In de code is de voorwaarde `laag <= hoog` dan niet meer waar, de lus stopt en de functie geeft -1 terug.
-
-**d.** (T2) 15. Lineair zoeken uit B1.2 bekijkt elk element. Een leerling die opmerkt dat je in een gesorteerde lijst al bij 72 kunt stoppen (11 vergelijkingen), heeft een goed punt. Geef daar een compliment voor.
+**c.** (T1) `laag` is groter dan `hoog`: er is geen index meer over waar 60 kan staan. In de code is `laag <= hoog` dan niet meer waar, de lus stopt en de functie geeft -1 terug.
 
 ## Opdracht 3
 
 **a.** (T1)
 
-| aantal getallen | lineair (ergste geval) | binair (ergste geval) | halveren |
+| aantal getallen | lineair zoeken | binair zoeken | halveren |
 | --- | --- | --- | --- |
 | 8 | 8 | 4 | 8, 4, 2, 1 |
 | 32 | 32 | 6 | 32, 16, 8, 4, 2, 1 |
 | 500 | 500 | 9 | 500, 250, 125, 62, 31, 15, 7, 3, 1 |
-| 1 000 000 | 1 000 000 | 20 | twintig keer |
+| 1 000 000 | 1 000 000 | 20 | twintig getallen |
 
-Veelgemaakte fout: de laatste stap niet meetellen (3, 5, 8 en 19). Ook als er nog één element over is, moet je dat element bekijken.
+Veelgemaakte fout: de laatste stap niet meetellen (3, 5, 8 en 19). Ook het laatste getal dat over is, moet je bekijken.
 
-**b.** (T2) Lineair: 1 000 000 erbij. Binair: 1 erbij (21 in totaal).
-
-**c.** (T2) Voorbeeld van een goed antwoord: de contacten staan op alfabetische volgorde, dus de telefoon kan binair zoeken. Voor duizenden namen zijn dan maar een stuk of twaalf vergelijkingen nodig.
-
-Punten om op te letten: de leerling noemt dat de lijst gesorteerd is, en dat het aantal stappen klein blijft.
+**b.** (T2) Lineair zoeken: 1 000 000 erbij. Binair zoeken: 1 erbij, dus 21.
 
 ## Opdracht 4
 
@@ -73,21 +58,19 @@ Punten om op te letten: de leerling noemt dat de lijst gesorteerd is, en dat het
 
 **b.** (T2)
 
-1. Zoeken naar 99 met `laag = midden`:
+| ronde | laag | hoog | midden | getal op midden |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 14 | 7 | 45 |
+| 2 | 7 | 14 | 10 | 72 |
+| 3 | 10 | 14 | 12 | 90 |
+| 4 | 12 | 14 | 13 | 95 |
+| 5 | 13 | 14 | 13 | 95 |
 
-   | ronde | laag | hoog | midden | getal op midden |
-   | --- | --- | --- | --- | --- |
-   | 1 | 0 | 14 | 7 | 45 |
-   | 2 | 7 | 14 | 10 | 72 |
-   | 3 | 10 | 14 | 12 | 90 |
-   | 4 | 12 | 14 | 13 | 95 |
-   | 5 | 13 | 14 | 13 | 95 |
-   | 6 | 13 | 14 | 13 | 95 |
+**c.** (T2) Vanaf ronde 5 verandert er niets meer: (13 + 14) // 2 = 13, en `laag` wordt weer 13. De lus stopt nooit. Bij 23 gaat het goed, omdat 23 gevonden wordt voordat `laag` en `hoog` naast elkaar staan. Eén voorbeeld dat goed gaat, bewijst dus niet dat de code klopt.
 
-2. Vanaf ronde 5 verandert er niets meer: (13 + 14) // 2 = 13, en `laag` wordt weer 13. De lus stopt nooit. Bij 23 gaat het goed omdat het doel gevonden wordt voordat `laag` en `hoog` naast elkaar staan.
-3. Eén voorbeeld dat goed gaat, bewijst niet dat de code klopt. Test ook de randen: het eerste element, het laatste element en een getal dat er niet in zit.
+## Opdracht 5
 
-**c.** (T2) Eén mogelijke oplossing:
+(T2) Eén mogelijke oplossing:
 
 ```python
 def binair_zoeken(lijst, doel):
@@ -106,34 +89,25 @@ def binair_zoeken(lijst, doel):
     return -1, vergelijkingen
 ```
 
-Uitvoer met de grote lijst: `(999999, 20)` en `(-1, 20)`. Beide zoektochten zijn een ergste geval: 20 vergelijkingen, zoals voorspeld in opdracht 3. Een zoektocht kan eerder klaar zijn, nooit later.
+Uitvoer: `(999999, 20)` en `(-1, 20)`. Allebei het ergste geval: 20 vergelijkingen, zoals in opdracht 3.
 
-## Opdracht 5
+Let op: wie bij "niet gevonden" alleen `return -1` laat staan, krijgt `-1` in plaats van `(-1, 20)`. Dat is ook goed, als de leerling het verschil kan uitleggen.
+
+## Opdracht 6
 
 **a.** (T2)
 
 | n | log₂ n | ⌊log₂ n⌋ + 1 | geteld in opdracht 3 |
 | --- | --- | --- | --- |
 | 8 | 3 | 4 | 4 |
-| 15 | ongeveer 3,9 | 4 | 4 |
+| 15 | ongeveer 3,9 | 4 | 4 (voorbeeld) |
 | 500 | ongeveer 8,97 | 9 | 9 |
 
-**b.** (I) Precies k. Bij 2ᵏ − 1 elementen blijven er na het bekijken van het midden aan beide kanten evenveel elementen over, namelijk 2ᵏ⁻¹ − 1. Dat is weer een lengte van dezelfde vorm. Zo ga je van 15 naar 7 naar 3 naar 1.
+**b.** (I) `laag = midden + 1` gebeurt alleen als het getal op `midden` kleiner is dan het doel. De lijst is gesorteerd, dus alle getallen op index `midden` en lager zijn ook kleiner dan het doel. Daar kan het doel niet staan. Als het in de lijst staat, staat het dus op een index van `midden + 1` tot en met `hoog`.
 
-**c.** (I)
+**c.** (I) Dan is er geen index meer van `laag` tot en met `hoog`. Het doel staat dus niet in de lijst, en -1 teruggeven is juist.
 
-1. Vóór de eerste ronde is `laag` = 0 en `hoog` de laatste plek. Dat is de hele lijst, dus als het doel erin zit, zit het daartussen.
-2. `laag = midden + 1` gebeurt alleen als het getal op `midden` kleiner is dan het doel. De lijst is gesorteerd, dus alle getallen op plek `midden` en lager zijn ook kleiner dan het doel. Daar kan het doel niet staan. Het staat dus, als het er is, van `midden + 1` tot en met `hoog`.
-3. Dan is er geen enkele plek meer van `laag` tot en met `hoog`. Het doel zit dus niet in de lijst, en -1 teruggeven is juist.
-
-**d.** (T2) Bijvoorbeeld:
-
-- De lijst is niet gesorteerd en je zoekt maar één keer. Eerst sorteren kost meer dan één keer alles aflopen.
-- De lijst is heel kort. Bij vijf elementen scheelt het niets en is lineair zoeken eenvoudiger.
-
-Ook goed: de gegevens komen één voor één binnen en je kunt niet naar het midden springen.
-
-## Opdracht 6
+## Opdracht 7
 
 (I) Eén mogelijke oplossing:
 
@@ -161,5 +135,5 @@ Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn ti
 ## Exit-ticket
 
 1. (R) In een gesorteerde lijst weet je na één vergelijking welke helft afvalt: alles links is kleiner, alles rechts is groter. Zonder volgorde weet je dat niet.
-2. (T1) 7 (100, 50, 25, 12, 6, 3, 1). Veelgemaakte antwoorden: 6 (de laatste vergelijking niet meegeteld), 50 (één keer halveren) en 100 (lineair denken).
-3. Eigen antwoord, geen label. Gebruik deze antwoorden voor de start van B1.4.
+2. (T1) 7 (100, 50, 25, 12, 6, 3, 1). Veelgemaakte antwoorden: 6 (de laatste vergelijking niet meegeteld), 50 (één keer halveren) en 100 (lineair gedacht).
+3. Eigen antwoord, zonder label. Gebruik de antwoorden voor de start van B1.4.

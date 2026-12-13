@@ -115,23 +115,23 @@ const tekst = computed(() => {
 </template>
 
 <style scoped>
-.tt { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1b1f1c); }
+.tt { width: 100%; max-width: 880px; margin: 0 auto; font-family: var(--f-sans, system-ui, sans-serif); color: var(--c-ink, #1f1d52); }
 .tt-plot { width: 100%; max-width: 640px; display: block; margin: 0 auto; }
-.tt-as { stroke: rgb(27 31 28 / 0.45); stroke-width: 1.5; }
-.tt-tik { font-size: 12px; fill: rgb(27 31 28 / 0.7); }
-.tt-label { font-size: 13px; fill: rgb(27 31 28 / 0.8); }
+.tt-as { stroke: rgb(31 29 82 / 0.45); stroke-width: 1.5; }
+.tt-tik { font-size: 12px; fill: rgb(31 29 82 / 0.7); }
+.tt-label { font-size: 13px; fill: rgb(31 29 82 / 0.8); }
 .tt-lijn { fill: none; stroke: #d62828; stroke-width: 3; }
-.tt-train { fill: var(--c-forest, #1e3a2b); }
+.tt-train { fill: var(--c-forest, #1f1d52); }
 .tt-test { fill: none; stroke: #b07f00; stroke-width: 2.5; }
 .tt-schuif { margin: 10px auto 0; max-width: 640px; }
 .tt-schuif label { display: block; font-size: 15px; margin-bottom: 4px; }
-.tt-schuif input { width: 100%; accent-color: var(--c-forest, #1e3a2b); }
+.tt-schuif input { width: 100%; accent-color: var(--c-forest, #1f1d52); }
 .tt-fouten { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 640px; margin: 10px auto 0; }
-.tt-fout { position: relative; background: rgb(27 31 28 / 0.05); border-radius: 8px; padding: 6px 10px 12px; overflow: hidden; }
+.tt-fout { position: relative; background: rgb(31 29 82 / 0.05); border-radius: 8px; padding: 6px 10px 12px; overflow: hidden; }
 .tt-fout span { display: block; font-size: 13px; opacity: 0.8; }
 .tt-fout b { font-size: 24px; font-variant-numeric: tabular-nums; }
 .tt-fout i { position: absolute; left: 0; bottom: 0; height: 6px; transition: width 0.3s ease; }
-.tt-fout.is-train i { background: var(--c-forest, #1e3a2b); }
+.tt-fout.is-train i { background: var(--c-forest, #1f1d52); }
 .tt-fout.is-test i { background: #b07f00; }
 .tt-tekst { margin: 12px auto 0; max-width: 640px; font-size: 16px; line-height: 1.45; min-height: 4.4em; }
 @media (prefers-reduced-motion: reduce) { .tt-fout i { transition: none; } }

@@ -1,92 +1,103 @@
 # Werkblad G1.4: Meer moeilijke problemen
 
-Naam: ______________________  Klas: __________
+Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Je mag bij alle opdrachten een rekenmachine gebruiken.
 
-Afspraak voor dit blad: een computer kijkt **1 miljard (10⁹) kandidaten per seconde** na. Een rekenmachine mag.
+> **Afspraak.** Een computer kijkt 10⁹ kandidaten per seconde na. Een **kandidaat** is een mogelijke oplossing, goed of niet: een rugzak, een kleuring of een rooster.
 
-## Opdracht 1: kleuren (in de les, met je buurman of buurvrouw)
+## Opdracht 1: knopen kleuren
 
-Twee knopen met een kant ertussen krijgen een andere kleur. Je hebt de kleuren 1, 2 en 3.
+Werk samen met je buur. Twee knopen met een kant ertussen krijgen een andere kleur. Je hebt de kleuren 1, 2 en 3.
 
 ![Figuur 1](figuur-1.svg)
 
-**1a.** Geef elke knoop van figuur 1 een kleur (schrijf het cijfer bij de letter), zonder botsingen.
+**a.** Geef elke knoop van figuur 1 een kleur, zonder botsingen. Schrijf het cijfer bij de letter.
 
-**1b.** Kan het ook met twee kleuren? Welke drie knopen laten zien waarom niet?
+**b.** Kan het ook met twee kleuren? Welke drie knopen laten zien waarom niet?
 
-![Figuur 2: een kleuring met één botsing (A2 betekent: knoop A heeft kleur 2)](figuur-2.svg)
+![Figuur 2: A2 betekent dat knoop A kleur 2 heeft](figuur-2.svg)
 
-**1c.** In figuur 2 is één kant fout. Verander de kleur van **één** knoop, zodat er geen botsing meer is. Welke knoop, en welke kleur?
+**c.** In figuur 2 botsen twee knopen. Verander de kleur van één knoop, zodat er geen botsing meer is. Welke knoop krijgt welke kleur?
 
 ## Opdracht 2: rugzak, kleuren of geen van beide?
 
-Schrijf **R** (rugzak), **K** (kleuren) of **G** (geen van beide, dit probleem is snel op te lossen). Zeg erbij waarom.
+Vul de tabel in. Schrijf **R** (rugzak), **K** (kleuren) of **G** (geen van beide: dit is snel op te lossen).
 
-| | Situatie | R, K of G? | Waarom |
+| | Situatie | R, K of G? | Waarom? |
 | --- | --- | --- | --- |
-| a | Een koerier neemt hooguit 20 kilo mee. Elk pakket heeft een gewicht en een vergoeding. Hij wil zoveel mogelijk verdienen. | | |
+| a | Een koerier neemt hoogstens 20 kilo mee. Elk pakket heeft een gewicht en een vergoeding. Hij wil zoveel mogelijk verdienen. | | |
 | b | Een school zet twaalf proefwerken in vijf tijdsloten. Wie twee vakken doet, kan niet twee proefwerken tegelijk maken. | | |
 | c | Je zoekt één naam in een alfabetische lijst van een miljoen namen. | | |
 | d | Een festival verdeelt zes podia over vier radiofrequenties. Podia die dicht bij elkaar staan, mogen niet dezelfde frequentie hebben. | | |
 | e | Een bakker zet taarten in een vitrine van 30 cm breed. Elke taart heeft een breedte en een winst. Hij wil de meeste winst. | | |
-| f | Een lijst van 500 getallen sorteren van klein naar groot. | | |
+| f | Je sorteert een lijst van 500 getallen van klein naar groot. | | |
 
-## Opdracht 3: nakijken is snel
+## Opdracht 3: nakijken
 
-De rugzak van de les mag 10 kilo wegen. Tent 4 kg (9 punten), slaapzak 3 kg (7), kookset 2 kg (5), eten 3 kg (8), waterfles 2 kg (6), regenjas 1 kg (4), camera 1 kg (5), boek 2 kg (3).
+De rugzak mag hoogstens 10 kilo wegen.
 
-**3a.** Past de rugzak tent, slaapzak, kookset? Hoeveel kilo en hoeveel punten?
+| voorwerp | tent | slaapzak | kookset | eten | waterfles | regenjas | camera | boek |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| kilo | 4 | 3 | 2 | 3 | 2 | 1 | 1 | 2 |
+| punten | 9 | 7 | 5 | 8 | 6 | 4 | 5 | 3 |
 
-**3b.** Past de rugzak tent, eten, waterfles, boek? Hoeveel kilo?
+**a.** Je neemt de tent, de slaapzak en de kookset mee. Past dat? Hoeveel kilo en hoeveel punten is het?
 
-**3c.** Hoeveel stappen kost het om één rugzak na te kijken als er 8 voorwerpen zijn? En bij 1000 voorwerpen? Welke letter gebruiken we voor het aantal voorwerpen, en hoe groeit het werk daarmee?
+**b.** Je neemt de tent, het eten, de waterfles en het boek mee. Past dat?
 
-**3d.** Een rooster voor zes toetsen. Wie welke toetsen maakt: Sam wi, na, sk. Noor wi, ec. Daan na, bi. Yara sk, bi, ec. Lotte bi, in. Finn ec, in.
+**c.** Hoeveel stappen kost het om één rugzak na te kijken als er 8 voorwerpen zijn? En bij 1000 voorwerpen?
 
-| Tijdslot 1 | Tijdslot 2 | Tijdslot 3 |
+**d.** Hoe groeit het werk van nakijken met het aantal voorwerpen n?
+
+Een rooster voor zes toetsen. Sam maakt wi, na en sk. Noor maakt wi en ec. Daan maakt na en bi. Yara maakt sk, bi en ec. Lotte maakt bi en in. Finn maakt ec en in.
+
+| tijdslot 1 | tijdslot 2 | tijdslot 3 |
 | --- | --- | --- |
 | wi, in | na, ec | sk, bi |
 
-Klopt dit rooster? Wie heeft een probleem? Hoeveel keer moest je een toets van een leerling nakijken?
+**e.** Klopt dit rooster? Zo nee: wie heeft een probleem?
+
+**f.** Hoe vaak heb je bij e een toets van een leerling opgezocht in het rooster?
 
 ## Opdracht 4: hoeveel kandidaten?
 
-**4a.** Vul in: het aantal rugzakken bij n voorwerpen is 2ⁿ.
+**a.** Bij n voorwerpen zijn er 2ⁿ rugzakken. Vul de tabel in.
 
-| n | 10 | 15 | 20 |
+| voorwerpen | 10 | 15 | 20 |
 | --- | --- | --- | --- |
 | rugzakken | | | |
 
-**4b.** Elke knoop krijgt één van drie kleuren. Hoeveel kleuringen zijn er bij 5 knopen? Bij 10 knopen? Hoeveel keer zoveel als er één knoop bij komt?
+**b.** Elke knoop krijgt één van drie kleuren. Vul de tabel in.
 
-**4c.** Een rugzakprobleem met 50 voorwerpen. Alle rugzakken proberen kost 2⁵⁰ nakijkstappen, ongeveer 1,1 × 10¹⁵. Hoe lang duurt dat op de computer van de afspraak? Geef je antwoord in dagen.
+| knopen | 5 | 10 |
+| --- | --- | --- |
+| kleuringen | | |
 
-**4d.** (huiswerk) Kleuren met 25 knopen en drie kleuren. Hoe lang duurt alles proberen, in minuten?
+**c.** Hoeveel keer zoveel kleuringen zijn er als er één knoop bij komt?
 
-## Opdracht 5 (vwo): waarom zo veel?
+**d.** Een rugzak met 50 voorwerpen heeft 2⁵⁰ ≈ 1,1 · 10¹⁵ kandidaten. Hoeveel dagen duurt het om ze allemaal na te kijken?
 
-**5a.** Leg uit waarom er bij n voorwerpen precies 2ⁿ rugzakken zijn. Gebruik de woorden "erin of eruit".
+**e.** Hoeveel minuten duurt het om alle kleuringen van 25 knopen met drie kleuren na te kijken?
 
-**5b.** Een slimme leerling zegt: "Ik geef knoop A altijd kleur 1. Dat scheelt een heleboel." Hoeveel kleuringen blijven er over bij 8 knopen? Hoeveel keer minder is dat? Hoe lang duurt alles proberen dan bij 40 knopen (in jaren), en is dat haalbaar?
+## Opdracht 5: waarom zo veel? (vwo)
 
-## Opdracht 6 (huiswerk, met een computer): de tijd meten
+**a.** Leg uit waarom er bij n voorwerpen precies 2ⁿ rugzakken zijn. Gebruik de woorden "erin" en "eruit".
 
-Open `rugzak.py` (staat in de digitale leeromgeving). Het programma probeert alle rugzakken en meet de tijd.
+**b.** Een leerling zegt: "Ik geef knoop A altijd kleur 1. Dat scheelt een heleboel." Hoeveel kleuringen blijven er dan over bij 8 knopen? Hoeveel keer minder is dat?
 
-**6a.** Draai het programma. Schrijf de tijden op.
+**c.** Hoeveel jaar duurt alles proberen met deze truc bij 40 knopen? Is dat haalbaar?
+
+## Opdracht 6: de tijd meten in Python
+
+Open `rugzak.py` uit de digitale leeromgeving. Het programma probeert alle rugzakken en meet de tijd.
+
+**a.** Draai het programma en vul de tijden in.
 
 | voorwerpen | 10 | 12 | 14 | 16 | 18 |
 | --- | --- | --- | --- | --- | --- |
 | seconden | | | | | |
 
-**6b.** Hoeveel keer zoveel tijd kost twee voorwerpen erbij, ongeveer?
+**b.** Hoeveel keer zoveel tijd kosten twee voorwerpen erbij, ongeveer?
 
-**6c.** Schat hoe lang het programma bij 24 voorwerpen over de berekening doet. Doe geen proef: reken.
-
-## Exit-ticket (inleveren bij de deur)
-
-1. Rugzak max 10 kg: slaapzak, kookset, eten, boek. Past hij? Hoeveel punten?
-2. Je kleurt 10 knopen met 3 kleuren. Hoeveel kleuringen zijn er?
-3. Zes kinderen, drie teams, ruziemakers niet samen. Welk probleem is dit?
+**c.** Schat hoe lang het programma over 24 voorwerpen doet. Draai het niet: reken het uit.

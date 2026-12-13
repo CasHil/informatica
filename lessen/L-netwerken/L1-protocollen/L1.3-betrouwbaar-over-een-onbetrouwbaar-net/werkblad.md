@@ -2,15 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle woorden en getallen op dit blad zijn verzonnen.
+## Ontdekken: speel het kanaalspel
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Begin pas als je docent het zegt. Jullie zijn met z'n drieën: zender (Z), kanaal (K) en ontvanger (O). K kijkt bij elk strookje naar het volgende getal op de kanaalkaart. Bij 1 of 2 raakt het strookje kwijt, anders geeft K het door.
 
-## Ontdekken: het kanaalspel (doe pas mee als de docent het zegt)
-
-Jullie zijn met zijn drieën: zender (Z), kanaal (K) en ontvanger (O). Het kanaal gebruikt de kanaalkaart: per strookje het volgende getal. Bij 1 of 2 raakt het strookje kwijt, anders geeft K het door.
-
-**Ronde 1.** Alleen Z stuurt. O schrijft op wat er aankomt, bij het nummer.
+**Ronde 1.** Alleen Z stuurt. O schrijft elke letter die aankomt bij het goede nummer.
 
 | nummer | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,7 +14,7 @@ Jullie zijn met zijn drieën: zender (Z), kanaal (K) en ontvanger (O). Het kanaa
 
 Het woord van O: ........................
 
-**Ronde 2.** Nieuw woord. Nu mag O strookjes terugsturen. Wat hebben jullie afgesproken?
+**Ronde 2.** Nieuw woord. Nu mag O ook strookjes terugsturen. Schrijf op wat jullie hebben afgesproken.
 
 ..................................................................
 
@@ -26,9 +22,11 @@ Het woord van O: ........................
 | --- | --- | --- | --- | --- | --- | --- |
 | letter | | | | | | |
 
-Het woord van O: ........................  Aantal strookjes dat Z in totaal stuurde: ........
+Het woord van O: ........................
 
-## Opdracht 1: een verhaal met verlies (iedereen)
+Hoeveel strookjes stuurde Z in totaal? ........
+
+## Opdracht 1: Tel de stukken in een verhaal met verlies
 
 Een zender stuurt een woord in vier stukken.
 
@@ -42,23 +40,29 @@ Een zender stuurt een woord in vier stukken.
 | 6 | Stuk 2 en stuk 3 komen aan. De ontvanger bevestigt allebei. |
 | 7 | Beide bevestigingen komen aan. |
 
-**a.** Welk stuk kwam twee keer aan? ........ Wat doet de ontvanger met het tweede? ..................................................
+**a.** Welk stuk kwam twee keer aan? ........
 
-**b.** Hoeveel stukken verstuurde de zender in totaal? ........
-
-**c.** Hoeveel bevestigingen verstuurde de ontvanger in totaal? ........ Hoeveel daarvan raakten zoek? ........
-
-**d.** Waarom stuurde de zender stuk 2 opnieuw, ook al was het aangekomen?
+**b.** Wat doet de ontvanger met dat stuk als het de tweede keer aankomt?
 
 ..................................................................
 
-## Opdracht 2: zelf doen met dobbelstenen (havo)
+**c.** Hoeveel stukken verstuurde de zender in totaal? ........
 
-Vijf stukken. Er zijn 15 worpen, in deze volgorde:
+**d.** Hoeveel bevestigingen verstuurde de ontvanger in totaal? ........
+
+**e.** Hoeveel bevestigingen raakten zoek? ........
+
+**f.** Leg uit waarom de zender stuk 2 opnieuw stuurde, terwijl het was aangekomen.
+
+..................................................................
+
+## Opdracht 2: Speel een overdracht met dobbelstenen (havo)
+
+Er zijn vijf stukken. Bij een worp van 1 of 2 raakt een stuk of een bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Dit zijn de 15 worpen, in volgorde:
 
 `3  1  6  5  2  |  4  6  4  |  5  1  |  6  |  4  |  2  |  5  |  3`
 
-Bij 1 of 2 raakt het stuk of de bevestiging kwijt. Elke keer dat iets door het kanaal gaat, gebruik je de volgende worp. Vul de tabel in.
+**a.** Vul de tabel in. Ronde 1 is al half ingevuld.
 
 | ronde | zender stuurt | worpen | kwijt | ontvanger bevestigt | worpen | kwijt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -67,15 +71,17 @@ Bij 1 of 2 raakt het stuk of de bevestiging kwijt. Elke keer dat iets door het k
 | 3 | | | | | | |
 | 4 | | | | | | |
 
-**a.** Hoeveel rondes zijn er nodig? ........
+**b.** Hoeveel rondes zijn er nodig? ........
 
-**b.** Hoeveel stukken verstuurde de zender in totaal? ........ Welk stuk kwam twee keer aan? ........
+**c.** Hoeveel stukken verstuurde de zender in totaal? ........
 
-## Opdracht 3: TCP of UDP? (iedereen)
+**d.** Welk stuk kwam twee keer aan? ........
+
+## Opdracht 3: Kies TCP of UDP
 
 TCP bevestigt elk stuk en stuurt opnieuw bij verlies. UDP stuurt en vergeet.
 
-**a.** Kies voor elke toepassing TCP of UDP en geef één reden.
+**a.** Kies voor elke toepassing TCP of UDP. Geef één reden.
 
 | toepassing | TCP of UDP | reden |
 | --- | --- | --- |
@@ -84,25 +90,39 @@ TCP bevestigt elk stuk en stuurt opnieuw bij verlies. UDP stuurt en vergeet.
 | een e-mail versturen | | |
 | een online spel | | |
 
-**b.** Waarom is TCP voor een online spel niet altijd handig?
+**b.** Leg uit waarom TCP voor een online spel niet altijd handig is.
 
 ..................................................................
 
-## Opdracht 4: redeneren (vwo)
+## Opdracht 4: Redeneer over het herstel (vwo)
 
-**a.** De time-out is te kort. Wat gebeurt er?
+**a.** De time-out is te kort. Wat gebeurt er dan?
 
-**b.** De time-out is te lang. Wat gebeurt er?
+..................................................................
 
-**c.** Waarom kan de zender niet weten of het stuk of de bevestiging is kwijtgeraakt?
+**b.** De time-out is te lang. Wat gebeurt er dan?
 
-**d.** De ontvanger gooit een dubbel stuk weg en bevestigt het niet. Wat doet de zender? Waarom is dat een probleem?
+..................................................................
 
-**e.** Waarom zijn stuknummers nodig, als de ontvanger toch al bevestigt?
+**c.** Leg uit waarom de zender niet kan weten of het stuk of de bevestiging kwijt is.
 
-## Opdracht 5: simuleren in Python (huiswerk)
+..................................................................
 
-De functie `stuur_stuk` laat een stuk net zo lang opnieuw sturen tot de bevestiging is aangekomen. Ze telt hoeveel keer het stuk is verstuurd. `kans` is de kans dat iets kwijtraakt (0,25 is een op vier).
+**d.** Stel: de ontvanger gooit een dubbel stuk weg en bevestigt het niet. Wat doet de zender dan?
+
+..................................................................
+
+**e.** Leg uit waarom dat een probleem is.
+
+..................................................................
+
+**f.** De ontvanger bevestigt al. Leg uit waarom stuknummers dan toch nodig zijn.
+
+..................................................................
+
+## Opdracht 5: Simuleer verlies in Python
+
+De functie `stuur_stuk` stuurt een stuk steeds opnieuw, tot de bevestiging is aangekomen. Ze telt hoe vaak het stuk is verstuurd. `kans` is de kans dat iets kwijtraakt (0,25 is één op vier).
 
 ```python
 import random
@@ -123,8 +143,24 @@ def stuur_woord(kans, stukken):
     return totaal
 ```
 
-**a. (traceren)** Wat geeft `stuur_stuk(0)` terug? Waarom? Wat geeft `stuur_woord(0, 6)` terug?
+**a.** Wat geeft `stuur_stuk(0)` terug? ........
 
-**b. (schrijven)** Schrijf een functie `gemiddeld(kans, stukken, herhalingen)` die `stuur_woord` zo vaak aanroept als `herhalingen` aangeeft en het gemiddelde teruggeeft. Roep `gemiddeld(0.25, 6, 1000)` een paar keer aan. Welke waarde zit er ongeveer tussen?
+**b.** Leg uit waarom.
 
-**c. (vwo, uitleggen)** Per stuk is het verwachte aantal keer sturen gelijk aan 1 / (1 − kans)², dus 1 gedeeld door (1 min kans) in het kwadraat. Bereken dat voor kans 0,25 en voor zes stukken. Komt het in de buurt van wat je in b vond? Reken ook uit wat het is bij kans 0,5.
+..................................................................
+
+**c.** Wat geeft `stuur_woord(0, 6)` terug? ........
+
+**d.** Schrijf een functie `gemiddeld(kans, stukken, herhalingen)`. Die roept `stuur_woord` zo vaak aan als `herhalingen` zegt, en geeft het gemiddelde terug.
+
+**e.** Roep `gemiddeld(0.25, 6, 1000)` een paar keer aan. Rond welke waarde liggen de uitkomsten? ........
+
+> **De formule.** Per stuk is het verwachte aantal keer sturen 1 / (1 − kans)², dus 1 gedeeld door (1 min kans) in het kwadraat.
+
+**f.** (vwo) Bereken met de formule hoe vaak de zender gemiddeld stuurt bij zes stukken en kans 0,25. ........
+
+**g.** (vwo) Vergelijk je antwoord met e. Wat zie je?
+
+..................................................................
+
+**h.** (vwo) Bereken hetzelfde bij kans 0,5. ........

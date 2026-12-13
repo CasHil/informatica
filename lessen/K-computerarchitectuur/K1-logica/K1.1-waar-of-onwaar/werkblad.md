@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+1 betekent aan (waar), 0 betekent uit (onwaar). Zet de standen altijd in deze volgorde: 00, 01, 10, 11.
 
-1 betekent aan (waar), 0 betekent uit (onwaar). De standen schrijf je steeds in deze volgorde: 00, 01, 10, 11.
+## Opdracht 1: wanneer brandt de lamp?
 
-## Opdracht 1: de drie dozen
-
-Probeer alle standen. Schrijf op wat de lamp doet.
+Je docent probeert alle standen van de schakelaars. Vul per doos in wat de lamp doet, en schrijf de regel op.
 
 **Doos 1**
 
@@ -19,7 +17,7 @@ Probeer alle standen. Schrijf op wat de lamp doet.
 | 1 | 0 | |
 | 1 | 1 | |
 
-Regel in eigen woorden: ......................................................................
+De lamp brandt als ......................................................................
 
 **Doos 2**
 
@@ -30,7 +28,7 @@ Regel in eigen woorden: ........................................................
 | 1 | 0 | |
 | 1 | 1 | |
 
-Regel in eigen woorden: ......................................................................
+De lamp brandt als ......................................................................
 
 **Doos 3**
 
@@ -39,13 +37,13 @@ Regel in eigen woorden: ........................................................
 | 0 | |
 | 1 | |
 
-Regel in eigen woorden: ......................................................................
+De lamp brandt als ......................................................................
 
-## Opdracht 2: samen een tabel maken
+## Opdracht 2: een tabel met een tussenkolom
 
-Zo werkt het: reken eerst het deel uit dat eerst moet, in een eigen kolom. Dan de rest.
+> **Zo maak je een tabel.** Reken eerst het deel uit dat voorgaat, in een eigen kolom. Gebruik die kolom daarna voor de rest.
 
-**a.** (ik doe, wij doen) `A OR NOT B`
+**a.** Vul samen met je docent de tabel van `A OR NOT B` in.
 
 | A | B | NOT B | A OR NOT B |
 | --- | --- | --- | --- |
@@ -54,7 +52,7 @@ Zo werkt het: reken eerst het deel uit dat eerst moet, in een eigen kolom. Dan d
 | 1 | 0 | | |
 | 1 | 1 | | |
 
-**b.** (jij doet) `NOT (A OR B)`. Bedenk zelf welke tussenkolom je nodig hebt.
+**b.** Vul nu alleen de tabel van `NOT (A OR B)` in. Zet zelf de kop boven de tussenkolom.
 
 | A | B | | NOT (A OR B) |
 | --- | --- | --- | --- |
@@ -63,21 +61,23 @@ Zo werkt het: reken eerst het deel uit dat eerst moet, in een eigen kolom. Dan d
 | 1 | 0 | | |
 | 1 | 1 | | |
 
-## Opdracht 3: uitrekenen
+## Opdracht 3: reken de formule uit
 
-Voorrang: eerst haakjes, dan NOT, dan AND, dan OR. Schrijf elke tussenstap op.
+> **Voorrang.** Eerst haakjes, dan NOT, dan AND, dan OR.
 
-**a.** A = 1 en B = 1: `A AND NOT B`
+Schrijf elke tussenstap op.
 
-**b.** A = 0 en B = 0: `NOT A AND NOT B`
+**a.** `A AND NOT B` met A = 1 en B = 1
 
-**c.** A = 1 en B = 0: `NOT (A AND B)`
+**b.** `NOT A AND NOT B` met A = 0 en B = 0
 
-**d.** A = 0 en B = 1: `NOT (NOT A AND B)`
+**c.** `NOT (A AND B)` met A = 1 en B = 0
 
-## Opdracht 4: tabellen met tussenkolommen
+**d.** `NOT (NOT A AND B)` met A = 0 en B = 1
 
-**a.** (havo) Maak de tabel van `NOT A AND NOT B`. Wat valt je op als je hem vergelijkt met opdracht 2b?
+## Opdracht 4: tabellen met meer tussenkolommen
+
+**a.** Vul de tabel van `NOT A AND NOT B` in.
 
 | A | B | NOT A | NOT B | NOT A AND NOT B |
 | --- | --- | --- | --- | --- |
@@ -86,7 +86,9 @@ Voorrang: eerst haakjes, dan NOT, dan AND, dan OR. Schrijf elke tussenstap op.
 | 1 | 0 | | | |
 | 1 | 1 | | | |
 
-**b.** (vwo, havo thuis) Maak de tabel van `(A OR B) AND NOT (A AND B)`. Welke zin uit gewone taal past hierbij?
+**b.** Vergelijk de laatste kolom met de laatste kolom van opdracht 2b. Wat valt je op?
+
+**c.** Vul de tabel van `(A OR B) AND NOT (A AND B)` in.
 
 | A | B | A OR B | A AND B | NOT (A AND B) | uitkomst |
 | --- | --- | --- | --- | --- | --- |
@@ -95,19 +97,28 @@ Voorrang: eerst haakjes, dan NOT, dan AND, dan OR. Schrijf elke tussenstap op.
 | 1 | 0 | | | | |
 | 1 | 1 | | | | |
 
+**d.** Wanneer is de uitkomst 1? Zeg het in één zin, zonder AND, OR en NOT.
+
 ## Opdracht 5: van zin naar formule
 
-Zet A voor "het is warm" en B voor "het raam is open".
+A betekent "het is warm" en B betekent "het raam is open".
 
-**a.** De ventilator gaat aan als het warm is en het raam niet open is. Schrijf de formule en maak de tabel van de laatste kolom (rijen 00, 01, 10, 11).
+**a.** De ventilator gaat aan als het warm is en het raam niet open is. Schrijf de formule op.
 
-**b.** De verwarming gaat aan als het niet warm is en het raam ook niet open is. Schrijf de formule en maak de tabel van de laatste kolom.
+**b.** De verwarming gaat aan als het niet warm is en het raam ook niet open is. Schrijf de formule op.
 
-**c.** (vwo) Je mag een gratis ijsje als je een kaartje hebt (A) of een pas (B), maar niet allebei. Schrijf de formule.
+**c.** Vul de tabel in.
 
-## Opdracht 6: Python (huiswerk, computer)
+| A | B | ventilator | verwarming |
+| --- | --- | --- | --- |
+| 0 | 0 | | |
+| 0 | 1 | | |
+| 1 | 0 | | |
+| 1 | 1 | | |
 
-Voorspel de vier regels uitvoer (traceren). Voer het daarna uit.
+**d.** (vwo) Je krijgt een gratis ijsje als je een kaartje hebt (A) of een pas (B), maar niet allebei. Schrijf de formule op.
+
+## Opdracht 6: een tabel in Python
 
 ```python
 for a in [False, True]:
@@ -115,16 +126,25 @@ for a in [False, True]:
         print(a, b, a and not b)
 ```
 
-**a.** (uitleggen) Welke kolom uit opdracht 4 of 5 is dit?
+**a.** Wat print dit programma? Schrijf eerst je voorspelling op. Voer het daarna uit en controleer.
 
-**b.** (schrijven) Pas de laatste regel aan zodat hij de tabel van `not (a or b)` print. Controleer met opdracht 2b.
+```
+.....................................
+.....................................
+.....................................
+.....................................
+```
 
-## Opdracht 7: hoeveel tabellen? (vwo)
+**b.** Welke kolom uit opdracht 5c print het programma in de laatste kolom?
 
-Een tabel met twee variabelen heeft vier rijen; in de laatste kolom staat in elke rij een 0 of een 1.
+**c.** Verander de laatste regel zo dat het programma de tabel van `not (a or b)` print. Controleer je uitkomst met opdracht 2b.
+
+## Opdracht 7: hoeveel tabellen zijn er? (vwo)
+
+Een tabel met twee variabelen heeft vier rijen. In de laatste kolom staat in elke rij een 0 of een 1.
 
 **a.** Hoeveel verschillende laatste kolommen zijn er mogelijk?
 
-**b.** Welke daarvan hebben we vandaag gemaakt met AND, OR en NOT? Schrijf er drie op.
+**b.** Schrijf drie van die kolommen op die je vandaag hebt gemaakt, met de formule erbij.
 
-**c.** Kun je de kolom 0 1 1 0 maken met alleen AND, OR en NOT? Waar heb je dat gezien?
+**c.** Kun je de kolom 0 1 1 0 maken met alleen AND, OR en NOT? Bij welke opdracht zag je dat?

@@ -52,7 +52,7 @@ Ik zeg niets over een derde cel. Ik loop rond en kijk welke programma's ik zie. 
 
 ---
 
-# Typ een programma en kijk wat er gebeurt
+# Draai jullie programma
 
 <Speeltuin programma="LAAD 11&#10;BEWAAR 10&#10;LAAD 10&#10;BEWAAR 11&#10;STOP" data="10=7, 11=2" />
 
@@ -258,10 +258,10 @@ Het programma van een tweetal met een fout uitvoeren leert meer dan altijd het g
 
 # Werk nu zelf verder
 
-- Havo: 3, 4, 5a, 5b
-- Vwo: 3, 5, 7
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: 3, 4, 5a en 5b
+- Vwo: 3, 5 en 7
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 

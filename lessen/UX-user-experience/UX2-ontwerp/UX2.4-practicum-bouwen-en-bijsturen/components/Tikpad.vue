@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De test van het prototype van Fietsklaar (verzonnen app): een nieuwe tester tikt, de docent telt.
+ * De test van het prototype van Fietsklaar: een nieuwe tester tikt, de docent telt.
  * Het beeld hangt alleen af van het kliknummer.
  *
  *   fase="sporen"   (clicks: 3)  de vier schermen; klik 1 tikken 1 en 2, klik 2 tikken 3 en 4,
@@ -89,13 +89,13 @@ const notitie = [
 .slidev-layout p.tp-zin { font-size: 26px; font-weight: 700; margin: 22px 0 0; }
 .slidev-layout p.tp-uitleg { font-size: 18px; color: var(--c-moss); margin: 6px 0 0; }
 .tp-notitie { display: flex; flex-direction: column; gap: 10px; }
-.tp-regel { display: grid; grid-template-columns: 250px 1fr; gap: 10px; font-size: 22px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #EDE5D0; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.tp-regel { display: grid; grid-template-columns: 250px 1fr; gap: 10px; font-size: 22px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .tp-regel.is-zicht { opacity: 1; transform: none; }
 .tp-regel b { color: var(--c-forest); }
 .tp-versies { display: flex; flex-direction: column; gap: 10px; }
-.tp-vers { font-size: 22px; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #EDE5D0; border-radius: 0 var(--r-sm) var(--r-sm) 0; display: flex; gap: 20px; align-items: baseline; }
+.tp-vers { font-size: 22px; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; display: flex; gap: 20px; align-items: baseline; }
 .tp-groot { font-size: 34px; font-weight: 900; }
-.tp-kaart { font-size: 22px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-moss); background: #EDE5D0; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.tp-kaart { font-size: 22px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-moss); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .tp-kaart b, .tp-vers b { color: var(--c-forest); display: block; font-size: 18px; }
 .tp-kaart.tp-uit { border-left-color: var(--c-sunflower); }
 .tp-kaart.is-zicht { opacity: 1; transform: none; }

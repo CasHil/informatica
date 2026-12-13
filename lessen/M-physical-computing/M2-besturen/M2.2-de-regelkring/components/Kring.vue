@@ -21,7 +21,7 @@ const smal = computed(() => stageB.value < 700)
     <svg v-if="smal" viewBox="0 0 435 450" class="kr-svg">
       <defs>
         <marker id="kr-pijl-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-          <path d="M0 0 L10 5 L0 10 z" fill="#1B1F1C" />
+          <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
         </marker>
       </defs>
       <g class="kr-pijl-lijn">
@@ -61,7 +61,7 @@ const smal = computed(() => stageB.value < 700)
     <svg v-else viewBox="0 0 800 330" class="kr-svg">
       <defs>
         <marker id="kr-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-          <path d="M0 0 L10 5 L0 10 z" fill="#1B1F1C" />
+          <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
         </marker>
       </defs>
       <g class="kr-pijl-lijn">

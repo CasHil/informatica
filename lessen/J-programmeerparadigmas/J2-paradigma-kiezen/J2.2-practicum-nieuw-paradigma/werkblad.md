@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Je zet vandaag een programma om van imperatief naar een nieuw paradigma. Het gedrag verandert niet; de code wel. Het vangnet is de uitvoer.
+Je zet een programma om van imperatief naar een ander paradigma. De code verandert, het gedrag niet. Het vangnet is de uitvoer.
 
 ## Het programma (`startcode.py`)
 
@@ -61,7 +59,7 @@ rapport(leerlingen)
 
 ## Het vangnet
 
-Zo ziet de uitvoer eruit. Jouw omzetting klopt pas als de uitvoer **precies** zo is. Regel 1 en 2 zijn voor havo mijlpaal 3; vwo doet alle zes.
+Dit is de uitvoer van `startcode.py`. Jouw omzetting klopt pas als de uitvoer **precies** zo is. Havo zet regel 1 en 2 om, vwo alle zes.
 
 ```text
 ['Sam', 'Daan', 'Yara']
@@ -72,41 +70,41 @@ Daan 8.3 voldoende
 Yara 5.5 voldoende
 ```
 
-Let op Yara: zij heeft precies 5,5 en is dus voldoende.
+Let op Yara: zij heeft precies 5,5 gemiddeld, en dat is voldoende.
 
 ## Mijlpalen
 
 | # | Mijlpaal | Paraaf docent |
 | --- | --- | --- |
-| 1 | Route gekozen en `startcode.py` geeft de uitvoer van het vangnet | |
-| 2 | Eerste stuk omgezet, vangnet groen (ik wijs aan waar het paradigma zit) | |
-| 3 | De uitvoer is gelijk (havo: regel 1 en 2, vwo: alle zes) | |
-| 4 | De vergelijking in vier zinnen (huiswerk) | |
+| 1 | Route gekozen, en `startcode.py` geeft de uitvoer van het vangnet | |
+| 2 | Eerste stuk omgezet, de uitvoer klopt nog, en ik wijs aan waar het paradigma zit | |
+| 3 | De uitvoer is gelijk aan het vangnet (havo: regel 1 en 2, vwo: alle zes) | |
+| 4 | De vergelijking in vier zinnen | |
 
-## Stap 1: opstarten (3 minuten, traceren)
+## Stap 1: start het programma
 
-Open `startcode.py`, voer het uit en vergelijk de uitvoer met het vangnet. Staat er iets anders? Kijk dan of de getallen goed zijn.
+Open `startcode.py` en voer het uit. Vergelijk de uitvoer met het vangnet. Staat er iets anders? Kijk dan of je de cijfers goed hebt.
 
-## Stap 2: kies je route (1 minuut, uitleggen)
+## Stap 2: kies je route
 
-Ik kies: functioneel / objectgeoriënteerd (omcirkel). Mijn reden in één zin:
+Omcirkel je route: functioneel / objectgeoriënteerd. Schrijf je reden op in één zin.
 
 ........................................................................
 
-## Stap 3: zet het eerste stuk om (6 minuten, schrijven)
+## Stap 3: zet het eerste stuk om
 
-Doe één stap tegelijk en voer na elke stap uit: de uitvoer moet gelijk blijven.
+Zet één stukje tegelijk om. Voer na elk stukje het programma uit: de uitvoer moet gelijk blijven.
 
-**Functionele route.** Bouwstenen:
+**Functionele route.**
 
-- `gemiddelde` kan korter: `sum` en `len`.
-- `namen_voldoende` wordt een `filter` met `is_voldoende`, en een `map` die de naam pakt. Je hebt een functie `naam_van(leerling)` nodig.
-- Niets in je functies verandert iets buiten die functie, en er is geen `print` in een functie die iets moet teruggeven.
+- Maak `gemiddelde` korter met `sum` en `len`.
+- Maak van `namen_voldoende` een `filter` met `is_voldoende`, en een `map` die de naam pakt. Daarvoor schrijf je een functie `naam_van(leerling)`.
+- Een functie verandert niets buiten zichzelf. Een functie die iets moet teruggeven, bevat geen `print`.
 
-**Objectgeoriënteerde route.** Bouwstenen:
+**Objectgeoriënteerde route.**
 
-- Een klasse `Leerling` met `__init__(self, naam, cijfers)` en de methoden `gemiddelde(self)` en `is_voldoende(self)`.
-- De vier leerlingen maak je zo:
+- Schrijf een klasse `Leerling` met `__init__(self, naam, cijfers)` en de methoden `gemiddelde(self)` en `is_voldoende(self)`.
+- Maak de vier leerlingen zo:
 
 ```python
 klas = [
@@ -117,49 +115,50 @@ klas = [
 ]
 ```
 
-- In een methode staat `self.cijfers`, niet `cijfers`.
+- In een methode schrijf je `self.cijfers`, niet `cijfers`.
 - Een methode mag een andere methode van hetzelfde object aanroepen: `self.gemiddelde()`.
 
-## Stap 4: de rest van het basisdeel (8 minuten, schrijven)
+## Stap 4: zet `namen_voldoende` en `beste` om
 
-Zet `namen_voldoende` en `beste` om.
+**Functionele route.** Voor `beste` gebruik je `reduce` (`from functools import reduce`). Schrijf een functie `hoogste(a, b)` die van twee leerlingen degene met het hoogste gemiddelde teruggeeft; bij gelijke gemiddelden is dat `a`. Dan geeft `reduce(hoogste, leerlingen, leerlingen[0])` de beste leerling.
 
-**Functionele route.** Voor `beste` gebruik je `reduce`: `from functools import reduce`. Je schrijft een functie `hoogste(a, b)` die van twee leerlingen degene met het hoogste gemiddelde teruggeeft (bij gelijke gemiddelden de eerste). Dan geeft `reduce(hoogste, leerlingen, leerlingen[0])` de beste leerling (de beginwaarde is de eerste leerling, zoals in J1.3).
+**Objectgeoriënteerde route.** Schrijf een klasse `Klas` met `__init__(self, leerlingen)` en de methoden `namen_voldoende(self)` en `beste(self)`. `Klas` bewaart de lijst met `Leerling`-objecten in `self.leerlingen`. Een methode van `Klas` roept methoden van `Leerling` aan, zoals `leerling.is_voldoende()`.
 
-**Objectgeoriënteerde route.** Een klasse `Klas` met `__init__(self, leerlingen)`, een methode `namen_voldoende(self)` en een methode `beste(self)`. `Klas` bewaart de lijst met `Leerling`-objecten in `self.leerlingen`. Een methode van `Klas` roept methoden van `Leerling` aan, bijvoorbeeld `leerling.is_voldoende()`.
+## Stap 5: zet `rapport` om (vwo)
 
-## Stap 5: `rapport` (vwo, 6 minuten, schrijven)
+Zet ook `rapport` om, en vergelijk met de laatste vier regels van het vangnet.
 
-Zet ook `rapport` om. Functioneel: een functie `regel(leerling)` die een tekst teruggeeft; het hoofdprogramma print. Objectgeoriënteerd: een methode `regel(self)` bij `Leerling` en een methode `rapport(self)` bij `Klas`. Vergelijk met de laatste vier regels van het vangnet.
+- Functioneel: een functie `regel(leerling)` geeft een tekst terug. Het hoofdprogramma print.
+- Objectgeoriënteerd: een methode `regel(self)` bij `Leerling` en een methode `rapport(self)` bij `Klas`.
 
-## Stap 6: de vergelijking (huiswerk, 10 minuten, uitleggen)
+## Stap 6: vergelijk de oude en de nieuwe versie
 
-Schrijf vier zinnen. Gebruik de keuzekaart van J2.1.
+Vul de tabel in. Gebruik de keuzekaart van J2.1.
 
 | | Jouw zin |
 | --- | --- |
 | **Wat bleef gelijk en wat veranderde?** | |
-| **Waar zit het paradigma?** (noem een regel) | |
-| **Criterium 1** (begrijpelijk, wijzigbaar of testbaar): beter, slechter of gelijk, en waarom | |
+| **Waar zit het paradigma?** Noem een regel. | |
+| **Begrijpelijk, wijzigbaar of testbaar:** is de nieuwe versie beter, slechter of gelijk? Waarom? | |
 | **Een nadeel van de nieuwe versie** | |
 
-## Stap 7: de wijzigingstest (vwo, huiswerk, 15 minuten, schrijven)
+## Stap 7: voer een nieuwe eis door (vwo)
 
 Nieuwe eis: een gemiddelde van 5,0 tot 5,5 is niet "onvoldoende" maar "herkansing". Noor krijgt dan "Noor 5.0 herkansing".
 
-Voer de eis door in de oude versie (`startcode.py`) en in jouw nieuwe versie. Tel per versie hoeveel regels je aanpast of toevoegt.
+**a.** Voer de eis door in `startcode.py` en in jouw nieuwe versie. Tel per versie wat je aanpast.
 
 | | Oude versie | Nieuwe versie |
 | --- | --- | --- |
 | Regels aangepast of toegevoegd | | |
-| In hoeveel functies of methoden ingegrepen | | |
+| Aantal functies of methoden waarin je iets veranderde | | |
 
-Wat zegt dit over het criterium wijzigbaar bij dit programma?
+**b.** Wat zegt dit over hoe wijzigbaar de twee versies zijn?
 
 ........................................................................
 
 ## Logboek
 
-Wat is af en wat doe ik thuis?
+Wat is af, en wat doe je thuis?
 
 ........................................................................

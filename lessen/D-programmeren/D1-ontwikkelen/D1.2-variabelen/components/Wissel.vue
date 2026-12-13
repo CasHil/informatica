@@ -112,7 +112,7 @@ function kies(k: [Naam, Naam]) {
   font-family: var(--f-mono);
   font-size: 19px;
   line-height: 1.42;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 10px 0;
 }
@@ -123,7 +123,7 @@ function kies(k: [Naam, Naam]) {
   transition: background-color 0.25s ease, border-color 0.25s ease;
 }
 .ws-regel.is-nu { background: var(--c-sage); border-left-color: var(--c-forest); }
-.ws-regel.is-leeg .ws-nr { color: #625f55; }
+.ws-regel.is-leeg .ws-nr { color: #5f5d84; }
 .ws-nr { width: 2.2em; text-align: right; padding-right: 0.8em; color: var(--c-forest); flex: none; }
 .ws-vakjes { display: flex; gap: 14px; min-height: 66px; }
 .ws-vak {

@@ -2,7 +2,7 @@
 /**
  * Twee onzekerheden, vier werelden. Klik 1 toont de assen, klik 2 tot en met 5 elk een scenario
  * met naam, winnaar en verliezer. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 5` op de slide.
- * Verzonnen: een leerhulp-app voor elke leerling.
+ * Voorbeeld: een leerhulp-app voor elke leerling.
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
@@ -41,7 +41,7 @@ const cellen = [
 .kw-as { font-size: 19px; font-weight: 900; color: var(--c-forest); display: flex; align-items: center; justify-content: center; text-align: center; }
 .kw-as.is-open { animation: kw-in 0.3s ease both; }
 .kw-cel { border: 3px dashed var(--c-sage); border-radius: var(--r-sm); padding: 8px 12px; display: flex; flex-direction: column; justify-content: center; gap: 4px; font-size: 18px; line-height: 1.2; }
-.kw-cel.is-open { background: #EDE5D0; border: 3px solid var(--c-forest); animation: kw-in 0.3s ease both; }
+.kw-cel.is-open { background: #F3EDDD; border: 3px solid var(--c-forest); animation: kw-in 0.3s ease both; }
 .kw-cel b { font-size: 22px; font-weight: 900; color: var(--c-forest); }
 @keyframes kw-in { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .kw-as.is-open, .kw-cel.is-open { animation: none; } }

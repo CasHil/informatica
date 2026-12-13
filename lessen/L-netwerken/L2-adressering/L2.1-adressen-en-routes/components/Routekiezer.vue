@@ -93,7 +93,7 @@ const zin = computed(() => {
 .slidev-layout table.rk-tabel td, .slidev-layout table.rk-tabel th { padding: 6px 36px 6px 8px; }
 .slidev-layout table.rk-tabel tr { transition: background-color 0.3s ease, opacity 0.3s ease; }
 .slidev-layout table.rk-tabel tr.is-past { background: var(--c-sage); }
-.slidev-layout table.rk-tabel tr.is-niet { color: #625F55; text-decoration: line-through; }
+.slidev-layout table.rk-tabel tr.is-niet { color: #5F5D84; text-decoration: line-through; }
 .slidev-layout table.rk-tabel tr.is-winnaar { background: var(--c-sunflower); font-weight: 700; opacity: 1; }
 .slidev-layout p.rk-zin { font-size: 24px; min-height: 2.6em; margin-top: 10px; max-width: 848px; }
 </style>

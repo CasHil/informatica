@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Dezelfde feiten over vier verzonnen klanten, eerst als tabel (gestructureerd) en daarna
+ * Dezelfde feiten over vier klanten, eerst als tabel (gestructureerd) en daarna
  * als losse tekst (ongestructureerd). De vraag is steeds: wie kocht een tent?
  *
  * Klik 0: de tabel; een computer vindt het antwoord direct in de kolom 'koopt'.
@@ -61,7 +61,7 @@ const zin = computed(() => {
 
 <style scoped>
 .ds { font-size: 17px; }
-.ds-blok { background: #EDE5D0; border-radius: var(--r-sm); padding: 10px 14px; min-height: 200px; }
+.ds-blok { background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 14px; min-height: 200px; }
 .ds-titel { font-weight: 900; color: var(--c-forest); font-size: 20px; margin-bottom: 4px; }
 .ds-tab { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px 14px; }
 .ds-h { font-weight: 700; color: var(--c-moss); border-bottom: 2px solid var(--c-forest); }

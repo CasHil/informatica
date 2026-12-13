@@ -4,23 +4,54 @@
     "dia": 6,
     "slug": "sorteren-door-selectie",
     "titel": "Sorteren door selectie",
-    "intro": "Sorteren is dingen op volgorde zetten, hier van klein naar groot. Bij sorteren door selectie zoek je steeds de kleinste kaart van het deel dat nog niet klaar is en zet je die vooraan. Zes kaarten liggen door elkaar. Links groeit het donkere deel: dat is klaar. De gele kaart is de kleinste tot nu toe. Ga met **Volgende** door de stappen en lees onder de kaarten wat er gebeurt.",
+    "intro": "Zes kaarten liggen door elkaar. Elke ronde zoek je de kleinste kaart van het deel dat nog niet klaar is, en zet je die vooraan. Ga met **Volgende** door de stappen en lees onder de kaarten wat er gebeurt.",
     "begrippen": [
-      { "term": "Plek", "uitleg": "Het nummer onder een kaart. De eerste plek is 0." },
-      { "term": "Wissel", "uitleg": "Twee kaarten ruilen van plek. Zo komt de kleinste kaart vooraan." },
-      { "term": "Vergelijking", "uitleg": "Kijken of de ene kaart kleiner is dan de andere. Hoe meer vergelijkingen, hoe meer werk." }
+      {
+        "term": "Plek",
+        "uitleg": "Het nummer onder een kaart. De eerste plek is 0."
+      },
+      {
+        "term": "Wissel",
+        "uitleg": "Twee kaarten ruilen van plek. Zo komt de kleinste kaart vooraan."
+      },
+      {
+        "term": "Vergelijking",
+        "uitleg": "Kijken of de ene kaart kleiner is dan de andere."
+      }
     ],
     "stappenMax": 43,
     "instellingen": {
-      "lijst": { "label": "De kaarten", "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 8).", "max": 8 },
-      "detail": { "label": "Rondes met elke vergelijking", "uitleg": "Hoeveel rondes vanaf het begin je stap voor stap wilt zien. Kies 7 om alles te zien.", "min": 0, "max": 7, "stap": 1 }
+      "lijst": {
+        "label": "De kaarten",
+        "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 8).",
+        "max": 8
+      },
+      "detail": {
+        "label": "Rondes met elke vergelijking",
+        "uitleg": "Hoeveel rondes vanaf het begin je stap voor stap wilt zien. Kies 7 om alles te zien.",
+        "min": 0,
+        "max": 7,
+        "stap": 1
+      }
     },
     "opdrachten": [
-      { "vraag": "Kijk naar de eerste ronde. Welke kaart komt op plek 0 te liggen, en waar gaat de kaart heen die daar lag?", "antwoord": "De 7 gaat naar plek 0. Hij lag op plek 4. De 35 die op plek 0 lag, gaat naar plek 4: de twee kaarten wisselen van plaats." },
-      { "vraag": "Hoeveel vergelijkingen doet de eerste ronde, en hoeveel de tweede? Voorspel het totaal voor alle rondes samen, en tel het daarna na: zet **Rondes met elke vergelijking** op 5 en tel hoe vaak een kaart met een rand wordt vergeleken.", "antwoord": "De eerste ronde doet 5 vergelijkingen, de tweede 4, dan 3, 2 en 1. Samen 15. Elke ronde hoeft één kaart minder te bekijken, want het donkere deel hoeft niet meer." },
-      { "vraag": "Zet de kaarten op een rij die al gesorteerd is, bijvoorbeeld 1, 2, 3, 4, 5, 6, en zet het aantal rondes met elke vergelijking op 5. Tel de vergelijkingen (kaarten met een rand) en de wissels (kaarten die van plek ruilen).", "antwoord": "Nog steeds 15 vergelijkingen, maar geen enkele wissel: elke kaart ligt al op zijn plek. Het algoritme zoekt elke ronde opnieuw de kleinste, ook als dat zinloos is." },
-      { "vraag": "Hoeveel kaarten zijn na elke ronde definitief klaar, en waarom is de laatste kaart vanzelf goed?", "antwoord": "Na elke ronde precies één. Als alle andere kaarten op hun plek liggen, blijft voor de laatste kaart alleen de laatste plek over. Daarom heb je maar 5 rondes nodig voor 6 kaarten." }
+      {
+        "vraag": "Kijk naar de eerste ronde. Welke kaart komt op plek 0 te liggen, en waar gaat de kaart heen die daar lag?",
+        "antwoord": "De 7 gaat van plek 4 naar plek 0. De 35 die op plek 0 lag, gaat naar plek 4: de twee kaarten wisselen."
+      },
+      {
+        "vraag": "Hoeveel vergelijkingen doen alle rondes samen? Voorspel eerst. Zet daarna **Rondes met elke vergelijking** op 5 en tel na.",
+        "antwoord": "5 + 4 + 3 + 2 + 1 = 15. Elke ronde bekijkt één kaart minder, want het donkere deel is al klaar."
+      },
+      {
+        "vraag": "Leg de kaarten op volgorde: 1, 2, 3, 4, 5, 6. Zet **Rondes met elke vergelijking** op 5. Hoeveel wissels zijn er nodig?",
+        "antwoord": "Geen enkele, maar het zijn nog steeds 15 vergelijkingen. Het algoritme zoekt elke ronde opnieuw de kleinste, ook als alles al goed ligt."
+      },
+      {
+        "vraag": "Waarom heb je voor 6 kaarten maar 5 rondes nodig?",
+        "antwoord": "Na elke ronde ligt er één kaart goed. Liggen alle andere kaarten goed, dan blijft voor de laatste alleen de laatste plek over."
+      }
     ],
-    "kern": "Sorteren door selectie zoekt elke ronde de kleinste kaart van wat nog niet klaar is en zet hem vooraan. Het gesorteerde deel groeit zo elke ronde met één kaart."
+    "kern": "Sorteren door selectie zoekt elke ronde de kleinste kaart van wat nog niet klaar is en zet hem vooraan. Zo groeit het gesorteerde deel elke ronde met één kaart."
   }
 ]

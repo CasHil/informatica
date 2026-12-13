@@ -1,6 +1,6 @@
 # Antwoorden D1.6: Meer keuzes: elif, and, or, not
 
-Alle programma's zijn uitgevoerd met Python 3.
+Alle programma's zijn uitgevoerd met Python 3.15.
 
 ## Opdracht 1
 
@@ -8,11 +8,11 @@ Alle programma's zijn uitgevoerd met Python 3.
 | --- | --- | --- | --- | --- | --- |
 | **a.** (T1) | 20 | False | False | True | `lekker` |
 | **b.** (T1) | 5 | False | True | niet gesteld | `koud` |
-| **b.** (T1) | 25 | False | False | False | `warm` |
+| **c.** (T1) | 25 | False | False | False | `warm` |
 
 Bij 25 zijn alle vragen False: `25 < 25` is niet waar. Dan draait het blok onder `else`.
 
-**c.** (T2)
+**d.** (T2)
 
 | dag | uur | `dag == "zondag"` | `uur >= 18` | de hele voorwaarde | op het scherm |
 | --- | --- | --- | --- | --- | --- |
@@ -153,40 +153,17 @@ if leeftijd >= 16 and kaartje == "ja":
 | False | True | False | True | True | False | True |
 | False | False | False | True | True | True | True |
 
-**b.** (I) De twee kolommen zijn gelijk. `not (A and B)` is dus hetzelfde als `not A or not B`. In een gewone zin: je mag niet naar binnen als je te jong bent of geen kaartje hebt. Eén van de twee is genoeg om buiten te blijven.
+**b.** (I) De twee kolommen zijn gelijk. `not (A and B)` is dus hetzelfde als `not A or not B`.
+
+**c.** (I) Je mag niet naar binnen als je te jong bent of geen kaartje hebt. Eén van de twee is genoeg om buiten te blijven.
 
 Dit heet een regel van De Morgan. De naam hoeft de leerling niet te kennen.
 
-**c.** (T2) `leeftijd < 16 or kaartje != "ja"`
+**d.** (T2) `leeftijd < 16 or kaartje != "ja"`
 
-**d.** (T2) `x >= 5 and x <= 10`. Controle: bij 4 zijn beide False, bij 5 en 10 beide True, bij 11 beide False.
+**e.** (T2) `x >= 5 and x <= 10`. Controle: bij 4 zijn beide False, bij 5 en 10 beide True, bij 11 beide False.
 
-Veelgemaakte fouten: bij c `and` laten staan (het woord draait mee om: `and` wordt `or`), en bij d `x > 5 and x < 10` schrijven. Het omgekeerde van `<` is `>=`, niet `>`.
-
-## Opdracht 8
-
-**a.** (T1) `jaar % 4 == 0`
-
-**b.** (T2)
-
-```python
-jaar = int(input("Jaar? "))
-if (jaar % 4 == 0 and jaar % 100 != 0) or jaar % 400 == 0:
-    print("schrikkeljaar")
-else:
-    print("geen schrikkeljaar")
-```
-
-**c.** (T1)
-
-| invoer | op het scherm |
-| --- | --- |
-| 2024 | `schrikkeljaar` |
-| 2023 | `geen schrikkeljaar` |
-| 1900 | `geen schrikkeljaar` |
-| 2000 | `schrikkeljaar` |
-
-Zonder de haakjes geeft Python hier hetzelfde antwoord, omdat `and` voorgaat op `or`. Met haakjes hoeft de lezer dat niet te weten.
+Veelgemaakte fouten: bij d `and` laten staan (het woord draait mee om: `and` wordt `or`), en bij e `x > 5 and x < 10` schrijven. Het omgekeerde van `<` is `>=`, niet `>`.
 
 ## Exit-ticket
 

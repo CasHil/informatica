@@ -2,18 +2,16 @@
 
 Naam: ............................................  Klas: ..............
 
-Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn verzonnen. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
+Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn bedacht voor deze opdracht. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **De vier vragen bij elke rij**
+>
+> 1. Welk risico, en welke score?
+> 2. Welke maatregel, en is het techniek of organisatie?
+> 3. Wat is de grens: welke aanval of fout komt er nog doorheen?
+> 4. Wat blijft er over, met een nieuwe score?
 
-**De vier vragen bij elke rij:**
-
-1. Welk risico, en welke score?
-2. Welke maatregel, en is het techniek of organisatie?
-3. Wat is de grens: welke aanval of fout komt er nog doorheen?
-4. Wat blijft er over, met een nieuwe score?
-
-## Stap 1: planningsblad
+## Stap 1: Plan je werk
 
 | Mijlpaal | Wanneer | Afgetekend door docent |
 | --- | --- | --- |
@@ -22,7 +20,7 @@ Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke
 | M3 Het complete advies ingeleverd | ............ (datum) | |
 | M4 Uitleg van één rij in een gesprek van twee minuten | wordt nog afgesproken | |
 
-Thuis nog nodig volgens mij: ............ minuten (havo reken op 35, vwo op 45).
+Schat hoeveel minuten je thuis nog nodig hebt (havo: reken op 35, vwo op 45): ............ minuten.
 
 ## Hierop word je beoordeeld
 
@@ -38,7 +36,7 @@ Thuis nog nodig volgens mij: ............ minuten (havo reken op 35, vwo op 45).
 
 Niveau 0 is ontbreekt of fout. Niveau 1 is begonnen of niet af. Niveau 3 is meer dan goed (bijvoorbeeld bij risico's alle drie de soorten en een reden voor de volgorde): vraag je docent naar het hele model. Onderdeel 7 is een gesprek per leerling.
 
-## Stap 2: kies een scenario, teken en zet de gegevens erbij
+## Stap 2: Kies een scenario en teken het
 
 Kies één scenario (of bedenk er een met toestemming van de docent). Teken op papier de onderdelen (apparaten, servers, diensten van anderen), de gebruikers en welke gegevens waar staan. Zet bij elk gegeven (het activum, N1.1) de belangrijkste eigenschap: moet het geheim blijven, moet het kloppen, of moet het altijd beschikbaar zijn?
 
@@ -68,7 +66,7 @@ Gegevens en eigenschap:
 | | | |
 | | | |
 
-## Stap 3: risico's
+## Stap 3: Beschrijf de risico's
 
 Schrijf voor M1 drie risico's, thuis maak je het aantal af: havo vier, vwo vijf. Gebruik de methode van N1.5. Kans en gevolg zijn cijfers van 1 tot 3, met een korte reden. Score = kans × gevolg; 6 of meer is hoog, 3 of 4 midden, 1 of 2 laag. De plek is de kwetsbaarheid, "wat gebeurt er" is de bedreiging (N1.1). Soort: mens, techniek of organisatie. De eerste rij is een voorbeeld uit de les.
 
@@ -81,9 +79,13 @@ Schrijf voor M1 drie risico's, thuis maak je het aantal af: havo vier, vwo vijf.
 | 4 (havo en vwo) | | | | | | |
 | 5 (vwo) | | | | | | |
 
-Welk risico heeft de hoogste score? Nummer: ......  Welk heeft de laagste? Nummer: ......  Klopt het dat de versleuteling zelf lager staat dan een menselijke fout? Ja / nee, want: ............................................
+Welk risico heeft de hoogste score? Nummer: ......
 
-## Stap 4: maatregelen met grens
+Welk risico heeft de laagste score? Nummer: ......
+
+Staat de versleuteling zelf lager dan een menselijke fout? Ja / nee, want: ............................................
+
+## Stap 4: Kies maatregelen met hun grens
 
 Havo: bij de twee hoogste risico's. Vwo: bij elk risico met score 6 of meer. Per risico een technische maatregel én een organisatorische maatregel, elk met een grens. Eén rij (één maatregel) is ongeveer drie minuten; voor M2 schrijf je er drie.
 
@@ -110,7 +112,7 @@ Organisatorische maatregelen: back-up met 3-2-1 en een herstelproef, minste rech
 | | | | | | |
 | | | | | | |
 
-## Stap 5: cryptokeuze en restrisico
+## Stap 5: Kies je techniek en bepaal wat overblijft
 
 Kies minstens twee soorten techniek uit het advies en leg uit waarom (havo: één zin per keuze; vwo: ook waarom niet een andere).
 
@@ -127,7 +129,7 @@ Keuze uit de vier van N1.5 voor wat overblijft (verkleinen, vermijden, overdrage
 
 Wat het kost, in tijd of geld, en voor wie: ............................................................
 
-## Stap 6: controlelijst, logboek en eigen werk
+## Stap 6: Controleer je werk en vul je logboek in
 
 Vink af wat klopt:
 

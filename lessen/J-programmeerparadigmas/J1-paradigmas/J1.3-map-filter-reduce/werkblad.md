@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Je gebruikt deze functies. Bij `reduce` hoort `from functools import reduce`.
+Je gebruikt deze functies. Voor `reduce` zet je bovenaan `from functools import reduce`.
 
 ```python
 def dubbel(x):
@@ -20,11 +18,11 @@ def maal(a, b):
     return a * b
 ```
 
-Onthoud: `dubbel` is de functie zelf, `dubbel(5)` is de uitkomst. Voor `map` en `filter` schrijf je `list(...)` eromheen om de uitkomst als lijst te zien.
+> **Functie of uitkomst.** `dubbel` is de functie zelf, `dubbel(5)` is de uitkomst. Zet `list(...)` om `map` en `filter` heen, dan zie je de uitkomst als lijst.
 
-## Opdracht 1: uitvoer voorspellen (traceren; havo en vwo, 3 minuten)
+## Opdracht 1: voorspel de uitvoer
 
-Schrijf op wat er geprint wordt.
+Schrijf op wat elke regel print.
 
 | | Regel | Uitvoer |
 | --- | --- | --- |
@@ -35,7 +33,7 @@ Schrijf op wat er geprint wordt.
 | e | `print(reduce(maal, [1, 2, 3, 4], 1))` | |
 | f | `print(list(map(len, ["Sam", "Noor", "Yara"])))` | |
 
-## Opdracht 2: één regel per opdracht (schrijven; havo a en b, vwo alles)
+## Opdracht 2: schrijf één regel per opdracht
 
 Gebruik deze lijst en deze functies:
 
@@ -49,21 +47,25 @@ def verhoog(cijfer):
     return cijfer + 1
 ```
 
-**a.** Een lijst met alleen de voldoendes. Typ de regel, voorspel de uitkomst, controleer.
+**a.** Schrijf een regel die een lijst met alleen de voldoendes geeft. Voorspel de uitkomst en controleer die.
 
-**b.** Een lijst waarin elk cijfer 1 hoger is (`verhoog`).
+**b.** Schrijf een regel die een lijst geeft waarin elk cijfer 1 hoger is. Gebruik `verhoog`.
 
-**c.** Het totaal van alle cijfers (`reduce` met `plus`).
+**c.** Schrijf een regel die het totaal van alle cijfers geeft. Gebruik `reduce` met `plus`.
 
-**d.** Eerst alleen de voldoendes, dan allemaal 1 omhoog, dan het totaal. Je mag het in drie stappen of in één regel doen. Wat is de uitkomst?
+**d.** Neem eerst alleen de voldoendes, verhoog die dan allemaal met 1 en bereken daarna het totaal. Dat mag in drie stappen of in één regel. Schrijf de uitkomst op.
 
-## Opdracht 3: een voorbeeld uit het dagelijks leven (uitleggen; huiswerk, havo)
+## Opdracht 3: zoek map, filter en reduce in het dagelijks leven (havo)
 
-Een sinaasappelpers, een zeef en een weegschaal die alles optelt. Welke is `map`, welke `filter` en welke `reduce`? Leg per apparaat uit wat erin gaat en wat eruit komt. Bedenk daarna zelf drie apparaten of handelingen, één voor elke van de drie.
+Je hebt een sinaasappelpers, een zeef en een weegschaal die alles optelt.
 
-## Opdracht 4: korte schrijfwijze, lambda (vwo, huiswerk)
+**a.** Welke is `map`, welke `filter` en welke `reduce`? Leg per apparaat uit wat erin gaat en wat eruit komt.
 
-Soms heeft een functie zo'n korte regel dat een `def` met een naam zwaar voelt. Een **lambda** is een functie zonder naam:
+**b.** Bedenk zelf drie apparaten of handelingen: één voor `map`, één voor `filter` en één voor `reduce`.
+
+## Opdracht 4: schrijf het korter met lambda (vwo)
+
+Soms is een functie zo kort dat een `def` met een naam overdreven voelt. Een **lambda** is een functie zonder naam:
 
 ```python
 lambda x: x * 2        # hetzelfde als dubbel
@@ -72,22 +74,26 @@ lambda a, b: a + b     # hetzelfde als plus
 
 Je schrijft hem op de plek waar je hem nodig hebt: `list(map(lambda x: x * 2, [1, 2, 3]))`.
 
-**a.** (schrijven) Schrijf opdracht 2a, 2b en 2c opnieuw zonder `voldoende`, `verhoog` en `plus`, met `lambda`.
+**a.** Schrijf opdracht 2a, 2b en 2c opnieuw met `lambda`, zonder `voldoende`, `verhoog` en `plus`.
 
-**b.** (schrijven) Zoek het grootste getal van `[4, 9, 2]` met `reduce` en een lambda die van twee getallen het grootste kiest. Hint: `a if a > b else b`. Zonder beginwaarde begint `reduce` met het eerste getal van de lijst.
+**b.** Zoek het grootste getal van `[4, 9, 2]` met `reduce` en een lambda die van twee getallen het grootste kiest. Tip: `a if a > b else b`. Zonder beginwaarde begint `reduce` met het eerste getal van de lijst.
 
-**c.** (uitleggen) Wanneer gebruik je liever een `def` met een naam dan een `lambda`? Geef twee redenen.
+**c.** Geef twee redenen om liever een `def` met een naam te gebruiken dan een `lambda`.
 
-## Opdracht 5: lus tegenover map en filter (vwo, huiswerk)
+## Opdracht 5: vergelijk een lus met map en filter (vwo)
 
-**a.** (schrijven) Schrijf opdracht 2d als gewone lus, in de stijl van J1.1 (zeg hoe).
+**a.** Schrijf opdracht 2d als gewone lus, zoals in J1.1: je zegt hoe.
 
-**b.** (schrijven) Schrijf hem met `map`, `filter` en `reduce` (zeg wat).
+**b.** Schrijf opdracht 2d met `map`, `filter` en `reduce`: je zegt wat.
 
-**c.** (uitleggen) Welke is korter? Welke is makkelijker te lezen? Welke kun je makkelijker veranderen als de grens voor een voldoende 5,5 wordt? Beantwoord kort.
+**c.** Welke versie is makkelijker te lezen? Leg kort uit.
 
-**d.** (uitleggen) In J1.2 leerde je dat een zuivere functie geen bijwerkingen heeft. Waarom is het slim dat de functies die je aan `map` en `filter` meegeeft, zuiver zijn?
+**d.** De grens voor een voldoende wordt 5,5. In welke versie pas je dat makkelijker aan?
 
-## Opdracht 6: extra, schrijf je eigen filter (schrijven)
+**e.** In J1.2 leerde je dat een zuivere functie geen bijwerkingen heeft. Waarom is het slim dat de functies die je aan `map` en `filter` meegeeft, zuiver zijn?
 
-Schrijf een functie `mijn_filter(lijst, test)` met een lus, die doet wat `filter` doet en een lijst teruggeeft. Controleer hem met `even` en met `voldoende`. Waar lijkt hij op uit de les?
+## Opdracht 6: schrijf je eigen filter (extra)
+
+**a.** Schrijf een functie `mijn_filter(lijst, test)` met een lus. Hij doet wat `filter` doet en geeft een lijst terug. Controleer hem met `even` en met `voldoende`.
+
+**b.** Welk deel van je functie is altijd hetzelfde, en welk deel geef je mee?

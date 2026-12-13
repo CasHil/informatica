@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De slimme deur van het Lindehof (verzonnen) in vijf treden. Klik 0 toont trede 1,
+ * De slimme deur van het Lindehof in vijf treden. Klik 0 toont trede 1,
  * elke klik voegt een trede toe: wat de school wint en wat de leerling inlevert.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de slide.
  */
@@ -37,7 +37,7 @@ const treden = [
 .tp { display: flex; flex-direction: column; gap: 8px; }
 .tp-kop, .tp-rij { display: grid; grid-template-columns: 42px 1fr 210px 230px; gap: 12px; align-items: center; }
 .tp-kop { font-size: 16px; font-weight: 900; color: var(--c-moss); }
-.tp-rij { background: #EDE5D0; border-radius: var(--r-sm); padding: 8px 14px; animation: tp-in 0.35s ease both; }
+.tp-rij { background: #F3EDDD; border-radius: var(--r-sm); padding: 8px 14px; animation: tp-in 0.35s ease both; }
 .tp-rij.is-nu { box-shadow: inset 0 0 0 3px var(--c-sunflower); }
 .tp-nr { font-weight: 900; font-size: 30px; color: var(--c-forest); }
 .tp-t { font-size: 20px; line-height: 1.2; }

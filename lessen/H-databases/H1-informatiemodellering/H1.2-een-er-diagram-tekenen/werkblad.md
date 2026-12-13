@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle clubs, personen en gegevens in dit werkblad zijn verzonnen. Teken met potlood en liniaal.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Teken met potlood en liniaal.
 
 ## Opdracht 1: elk lid precies één keer terugvinden
 
@@ -19,23 +17,29 @@ Smash heeft er nieuwe leden bij. Dit zijn zes leden:
 | Yara | 2005 | Zeist |
 | Daan | 1998 | Utrecht |
 
-**a.** Kun je elk lid precies één keer terugvinden met alleen de naam? Welke rijen zijn dan niet te onderscheiden?
+**a.** Je zoekt een lid op met alleen de naam. Welke rijen kun je dan niet uit elkaar houden?
 
 .............................................................................................
 
-**b.** En met naam en geboortejaar samen? En met alle drie de gegevens?
+**b.** Welke rijen kun je niet uit elkaar houden met naam en geboortejaar samen?
 
 .............................................................................................
 
-**c.** Wat moet je doen om elk lid altijd precies één keer terug te vinden?
+**c.** Welke rijen kun je niet uit elkaar houden met alle drie de gegevens?
+
+.............................................................................................
+
+**d.** Wat moet je doen om elk lid altijd precies één keer terug te vinden?
 
 .............................................................................................
 
 ## Opdracht 2: samen tekenen
 
-**Afspraken voor het tekenen.** Een entiteit is een kader met de naam in enkelvoud. Onder de naam staan de attributen. De sleutel krijgt een streep eronder. Tussen twee kaders staat een lijn met een werkwoord. Bij elk kader staat een 1 of een N: het getal zegt hoeveel van dat kader er horen bij één van het andere kader.
+> **Zo teken je een ER-diagram.** Een entiteit is een kader met de naam in enkelvoud. Onder de naam staan de attributen. De sleutel krijgt een streep eronder. Tussen twee kaders staat een lijn met een werkwoord. Bij elk kader staat een 1 of een N: het getal zegt hoeveel van dat kader er horen bij één van het andere kader.
 
-**a.** Teken de kaders van Lid en Team uit het verhaal van Smash (H1.1). Zet de attributen erin en onderstreep de sleutel. Teken de lijn met het werkwoord "speelt in" en de 1 en de N, samen met de klas.
+Teken mee met de klas.
+
+**a.** Teken Lid en Team uit het verhaal van Smash (H1.1): twee kaders met attributen en een onderstreepte sleutel, een lijn met "speelt in", een 1 en een N.
 
 Ruimte voor tekening:
 
@@ -46,7 +50,7 @@ Ruimte voor tekening:
 |   |   |
 |   |   |
 
-**b.** Teken nu samen met de klas Team en Trainer, met sleutels, een werkwoord op de lijn en de getallen.
+**b.** Teken Team en Trainer, met sleutels, een werkwoord op de lijn en de getallen.
 
 |   |   |
 | --- | --- |
@@ -55,7 +59,7 @@ Ruimte voor tekening:
 |   |   |
 |   |   |
 
-**c.** Een film draait meerdere keren. Een vertoning is van één film. Teken dit zelf (jij doet): twee kaders met sleutel en attributen, een lijn met een werkwoord en de getallen. Lees je lijn voor in twee zinnen.
+**c.** Een film draait meerdere keren. Een vertoning is van één film. Teken dit zelf: twee kaders met sleutel en attributen, een lijn met een werkwoord en de getallen.
 
 |   |   |
 | --- | --- |
@@ -63,6 +67,8 @@ Ruimte voor tekening:
 |   |   |
 |   |   |
 |   |   |
+
+**d.** Schrijf je lijn op in twee zinnen.
 
 Zin 1: ...............................................................................
 
@@ -72,16 +78,18 @@ Zin 2: .........................................................................
 
 De Leeshoek is een bibliotheek. Leden lenen boeken. Van een lid bewaart de bieb de naam en de woonplaats. Van een boek de titel en het jaar van verschijnen. Een lid leent meerdere boeken, en een boek wordt door de jaren heen door meerdere leden geleend. Elk boek staat in één afdeling. Een afdeling heeft meerdere boeken. Van een afdeling bewaart de bieb de naam en de verdieping.
 
-Teken het ER-diagram op een leeg vel: drie kaders met attributen en een onderstreepte sleutel, twee lijnen met een werkwoord en getallen. Lees daarna beide lijnen voor in twee zinnen.
+**a.** Teken het ER-diagram op een leeg vel: drie kaders met attributen en een onderstreepte sleutel, twee lijnen met een werkwoord en getallen.
 
-Controleer jezelf met deze vragen:
+**b.** Schrijf beide lijnen op in twee zinnen.
 
-- Heeft elk kader een sleutel met een streep eronder?
-- Staat de naam van elke entiteit in enkelvoud?
-- Staat bij elke lijn een werkwoord en bij beide kanten een getal?
-- Staat het getal bij het kader waar je naartoe kijkt?
+> **Zo controleer je je diagram.**
+>
+> - Heeft elk kader een sleutel met een streep eronder?
+> - Staat de naam van elke entiteit in enkelvoud?
+> - Staat bij elke lijn een werkwoord en bij beide kanten een getal?
+> - Staat het getal bij het kader waar je naartoe kijkt?
 
-## Opdracht 4: diagrammen lezen (havo in de les, vwo huiswerk)
+## Opdracht 4: diagrammen lezen
 
 In deze tekeningen staat het getal bij het kader waar je naartoe kijkt.
 
@@ -92,28 +100,24 @@ c.  Land  1 --- heeft --- N  Stad
 d.  Persoon  1 --- heeft --- N  Geboorteplaats
 ```
 
-**a.** Lees diagram a, b en c voor in twee zinnen.
+**a.** Schrijf diagram a, b en c elk op in twee zinnen.
 
-**b.** Een persoon is in één plaats geboren. In een plaats kunnen veel personen geboren zijn. Wat klopt er niet aan diagram d? Teken het goed.
+**b.** Een persoon is in één plaats geboren. In een plaats kunnen veel personen geboren zijn. Wat klopt er niet aan diagram d?
 
-## Opdracht 5: andere notaties en betere sleutels (vwo in de les)
+**c.** Teken diagram d goed.
+
+## Opdracht 5: andere notaties en betere sleutels (vwo)
 
 **a.** Teken de lijn tussen Leerling en Vak uit diagram b van opdracht 4 met een kraaienpoot. Gebruik de poot voor "veel" en een streepje voor "één".
 
 **b.** Teken de lijn tussen Mentor en Leerling uit diagram a van opdracht 4 met een kraaienpoot.
 
-**c.** Een lid van Smash heeft een e-mailadres. Is dat een goede sleutel? Noem één voordeel en twee nadelen.
+Een lid van Smash heeft een e-mailadres. Je overweegt dat als sleutel te gebruiken.
 
-## Opdracht 6: je eigen situatie (huiswerk)
+**c.** Noem één voordeel van het e-mailadres als sleutel.
+
+**d.** Noem twee nadelen.
+
+## Opdracht 6: je eigen situatie
 
 Kies een situatie die je kent (een app, je sportclub, je school, een webwinkel). Teken een ER-diagram met minstens drie entiteiten. Zet er attributen en sleutels in, geef de lijnen een werkwoord en getallen. Schrijf bij elke lijn de twee zinnen.
-
-## Exit-ticket
-
-Naam: ............................................
-
-1. Een kinderopvang bewaart kinderen (naam, geboortedatum) en groepen (naam, ruimte). Elk kind zit in één groep. Een groep heeft meerdere kinderen. Teken het ER-diagram met sleutels.
-
-2. Lees je lijn voor in twee zinnen.
-
-3. Wat snap je nog niet helemaal?

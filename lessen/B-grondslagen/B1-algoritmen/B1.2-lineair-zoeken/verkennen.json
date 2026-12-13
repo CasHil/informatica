@@ -3,39 +3,85 @@
     "component": "ZoekKaarten",
     "slug": "zoeken-in-een-rij-kaarten",
     "titel": "Zoeken in een rij kaarten",
-    "intro": "Een computer kan in een rij getallen maar één plek tegelijk bekijken. Zoek je een getal in een rij die door elkaar ligt, dan weet je niet waar je moet beginnen. Hier liggen 16 kaarten met de afbeelding naar beneden en je zoekt het getal bovenaan. Klik op een kaart om hem om te draaien. Onder elke kaart staat zijn plek, te beginnen bij 0. Probeer het getal te vinden met zo weinig mogelijk kaarten.",
+    "intro": "Hier liggen 16 kaarten door elkaar, met het getal naar beneden. Onder elke kaart staat zijn plek, te beginnen bij 0. Klik op kaarten om het getal bovenaan te vinden, met zo weinig mogelijk kaarten.",
     "begrippen": [
-      { "term": "Plek", "uitleg": "Het nummer van een kaart in de rij. De eerste kaart heeft plek 0, de tweede plek 1, enzovoort." },
-      { "term": "Het ergste geval", "uitleg": "De situatie waarin je het meeste werk hebt. Hier: het getal ligt helemaal achteraan, of het zit er niet in." }
+      {
+        "term": "Plek",
+        "uitleg": "Het nummer van een kaart in de rij. De eerste kaart heeft plek 0, de tweede plek 1, enzovoort."
+      },
+      {
+        "term": "Het ergste geval",
+        "uitleg": "Het meeste werk dat je kunt hebben. Hier: het getal ligt helemaal achteraan, of het zit er niet in."
+      }
     ],
     "opdrachten": [
-      { "vraag": "Speel **Ronde 1** (je zoekt 58). Je hebt geen aanwijzing waar het getal ligt. Hoeveel kaarten moet je in het slechtste geval omdraaien?", "antwoord": "Alle 16. Omdat de rij door elkaar ligt, vertelt een kaart je niets over de andere kaarten. Je kunt alleen één voor één kijken." },
-      { "vraag": "Klik bij Ronde 1 op **Van voor naar achter**. Na hoeveel kaarten vind je 58?", "antwoord": "Na 12 kaarten: 58 ligt op plek 11, en je telt plek 0 mee." },
-      { "vraag": "Speel **Ronde 2** (je zoekt 44) en klik op **Van voor naar achter**. Wanneer weet je zeker dat 44 er niet in zit?", "antwoord": "Pas als alle 16 kaarten om zijn. Een getal dat er niet in zit is het ergste geval: je moet de hele rij bekijken." },
-      { "vraag": "Speel **Ronde 3** (je zoekt 8). Hoeveel kaarten kost dat van voor naar achter, en hoe komt dat?", "antwoord": "4 kaarten, want 8 ligt op plek 3. Hoe vaker je gelukkig vooraan raakt, hoe sneller het gaat, maar je weet dat van tevoren niet." }
+      {
+        "vraag": "Speel **Ronde 1**: je zoekt 58. Hoeveel kaarten moet je met pech omdraaien?",
+        "antwoord": "Alle 16. De rij ligt door elkaar, dus een kaart vertelt je niets over de andere kaarten. Je kunt alleen één voor één kijken."
+      },
+      {
+        "vraag": "Klik bij Ronde 1 op **Van voor naar achter**. Na hoeveel kaarten vind je 58?",
+        "antwoord": "Na 12 kaarten: 58 ligt op plek 11, en je telt plek 0 mee."
+      },
+      {
+        "vraag": "Speel **Ronde 2** (je zoekt 44) en klik op **Van voor naar achter**. Wanneer weet je zeker dat 44 er niet in zit?",
+        "antwoord": "Pas als alle 16 kaarten om zijn. Een getal dat er niet in zit, is het ergste geval: je moet de hele rij bekijken."
+      },
+      {
+        "vraag": "Speel **Ronde 3**: je zoekt 8. Hoeveel kaarten kost dat van voor naar achter?",
+        "antwoord": "4 kaarten, want 8 ligt op plek 3. Ligt het getal vooraan, dan gaat het snel, maar dat weet je van tevoren niet."
+      }
     ],
-    "kern": "Ligt de rij door elkaar, dan kun je niets slimmers doen dan van voor naar achter kijken. Het ergste geval is dat het getal helemaal achteraan ligt of er niet in zit: dan bekijk je alle kaarten."
+    "kern": "Ligt de rij door elkaar, dan kun je alleen van voor naar achter kijken. In het ergste geval ligt het getal achteraan of zit het er niet in, en bekijk je alle kaarten."
   },
   {
     "component": "LineairSpoor",
     "slug": "lineair-zoeken",
     "titel": "Lineair zoeken",
-    "intro": "Lineair zoeken is de eenvoudigste manier om een getal in een rij te vinden: je kijkt de getallen van voor naar achter na, tot je het getal hebt gevonden. Hier zie je dat stap voor stap. De wijzer **i** wijst naar de plek die nu wordt bekeken. Elk vakje dat is bekeken, wordt grijs, en onder de rij staat wat er in die stap gebeurt, plus het aantal vergelijkingen tot nu toe. Ga met **Volgende** door de stappen.",
+    "intro": "De wijzer **i** loopt van voor naar achter door de rij en wijst de plek aan die nu wordt bekeken. Onder de rij staat wat er gebeurt en hoeveel vergelijkingen het tot nu toe kost. Ga met **Volgende** door de stappen.",
     "begrippen": [
-      { "term": "Vergelijking", "uitleg": "Eén keer kijken of het getal op een plek gelijk is aan het getal dat je zoekt. Hoe meer vergelijkingen, hoe meer werk." },
-      { "term": "-1", "uitleg": "De uitvoer als het getal er niet in zit. Een plek met nummer -1 bestaat niet, dus dit betekent: niet gevonden." }
+      {
+        "term": "Vergelijking",
+        "uitleg": "Eén keer kijken of het getal op een plek het getal is dat je zoekt."
+      },
+      {
+        "term": "-1",
+        "uitleg": "De uitvoer als het getal er niet in zit. Plek -1 bestaat niet, dus dit betekent: niet gevonden."
+      }
     ],
     "stappenMax": 13,
     "instellingen": {
-      "doel": { "label": "Het getal dat je zoekt", "uitleg": "Kies een getal uit de rij, of juist een getal dat er niet in staat.", "min": 0, "max": 99, "stap": 1 },
-      "lijst": { "label": "De rij", "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 12).", "max": 12 }
+      "doel": {
+        "label": "Het getal dat je zoekt",
+        "uitleg": "Kies een getal uit de rij, of juist een getal dat er niet in staat.",
+        "min": 0,
+        "max": 99,
+        "stap": 1
+      },
+      "lijst": {
+        "label": "De rij",
+        "uitleg": "Getallen door elkaar, gescheiden door komma's (hoogstens 12).",
+        "max": 12
+      }
     },
     "opdrachten": [
-      { "vraag": "Loop het voorbeeld door (je zoekt 36). Op welke plek staat 36, en hoeveel vergelijkingen heb je nodig?", "antwoord": "Op plek 6. Dat kost 7 vergelijkingen, want je begint bij plek 0." },
-      { "vraag": "Zet het getal dat je zoekt op **27**, het eerste getal van de rij. En daarna op **70**, het laatste. Hoeveel vergelijkingen kost elk?", "antwoord": "27 kost 1 vergelijking en 70 kost er 10. Bij lineair zoeken hangt het aantal vergelijkingen af van de plek waar het getal staat." },
-      { "vraag": "Zoek een getal dat er niet in zit, bijvoorbeeld **50**. Hoeveel vergelijkingen kost het, en wat is de uitvoer?", "antwoord": "10 vergelijkingen: alle getallen in de rij. De uitvoer is -1, dat betekent: er niet in. Dit is het ergste geval." },
-      { "vraag": "Zet in de rij hetzelfde getal twee keer, bijvoorbeeld 36, 5, 36, en zoek 36. Op welke plek stopt het zoeken?", "antwoord": "Op plek 0, bij het eerste 36. Lineair zoeken stopt bij de eerste vondst, dus het tweede 36 wordt niet meer bekeken." }
+      {
+        "vraag": "Loop het voorbeeld door (je zoekt 36). Op welke plek staat 36, en hoeveel vergelijkingen heb je nodig?",
+        "antwoord": "Op plek 6. Dat kost 7 vergelijkingen, want je begint bij plek 0."
+      },
+      {
+        "vraag": "Zoek **27**, het eerste getal van de rij. Zoek daarna **70**, het laatste. Hoeveel vergelijkingen kost elk?",
+        "antwoord": "27 kost 1 vergelijking en 70 kost er 10. Het aantal hangt af van de plek waar het getal staat."
+      },
+      {
+        "vraag": "Zoek een getal dat er niet in zit, bijvoorbeeld **50**. Hoeveel vergelijkingen kost het?",
+        "antwoord": "10: alle getallen in de rij. De uitvoer is -1. Dit is het ergste geval."
+      },
+      {
+        "vraag": "Maak de rij 36, 5, 36 en zoek 36. Op welke plek stopt het zoeken?",
+        "antwoord": "Op plek 0, bij de eerste 36. Lineair zoeken stopt bij de eerste vondst."
+      }
     ],
-    "kern": "Lineair zoeken bekijkt de getallen van voor naar achter tot het doel gevonden is. In het ergste geval, het getal staat achteraan of er niet in, moet je alle n getallen bekijken."
+    "kern": "Lineair zoeken bekijkt de getallen van voor naar achter tot het doel gevonden is. In het ergste geval staat het doel achteraan of zit het er niet in, en bekijk je alle n getallen."
   }
 ]

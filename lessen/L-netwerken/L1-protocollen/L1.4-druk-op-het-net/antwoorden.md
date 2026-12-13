@@ -14,13 +14,13 @@ Alle tabellen zijn met een kort Python-programma nagerekend (de router en de afz
 | blijft in de rij | 2 | 2 | 2 | 1 | 0 | 0 |
 | wachttijd (tikken) | 1 | 1 | 1 | 1 | 0 | 0 |
 
-Totaal weggevallen: **4**.
+**b.** (T1) **4**.
 
 Uitwerking van tik 2: de rij heeft 2 van 5 plekken, dus plek voor 3. Van de 5 passen er 3, dus 2 vallen weg. De rij is dan 5, de router stuurt 3, er blijven 2. De wachttijd is (5 min 1) gedeeld door 3 is 1 (naar beneden afgerond). In tik 4 past alles (2 + 2 = 4); er blijft 1 over, wachttijd (4 min 1) gedeeld door 3 is 1. In tik 5 staan er 3 (1 + 2) en gaan ze allemaal weg: wachttijd 0. In tik 6 stuurt de router maar 2, want er zijn er maar 2.
 
-Veelgemaakte fouten: het verlies in tik 2 en 3 vergeten omdat de rij na het versturen niet vol is (de volgorde: eerst binnen, dan wegvallen); de pakketjes in de rij bij het verlies meetellen.
+Veelgemaakte fouten: het verlies in tik 2 en 3 vergeten omdat de rij na het versturen niet vol is (de volgorde is: eerst binnen, dan wegvallen), en de pakketjes in de rij bij het verlies meetellen.
 
-**b.** (T1) Router 2 per tik, 4 plekken, binnen 3 per tik.
+**c.** (T1) Router 2 per tik, 4 plekken, binnen 3 per tik.
 
 | tik | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Veelgemaakte fouten: het verlies in tik 2 en 3 vergeten omdat de rij na het vers
 | blijft in de rij | 1 | 2 | 2 | 2 | 2 | 2 |
 | wachttijd (tikken) | 1 | 1 | 1 | 1 | 1 | 1 |
 
-Vanaf tik 3 is de rij steeds even vol (2 na het versturen) en valt er elke tik 1 weg: het netwerk is in evenwicht, maar met verlies. De wachttijd verandert niet meer.
+**d.** (T2) Vanaf tik 3 is de rij steeds even vol (2 na het versturen) en valt er elke tik 1 weg: het netwerk is in evenwicht, maar met verlies. De wachttijd verandert niet meer.
 
 ## Opdracht 2
 
@@ -47,17 +47,23 @@ Router 2 per tik, 6 plekken, elke afzender 1 per tik.
 | blijft in de rij | 1 | 2 | 3 | 4 | 4 | 4 |
 | wachttijd (tikken) | 1 | 1 | 2 | 2 | 2 | 2 |
 
-Voor het eerst valt er iets weg in **tik 5**: de rij heeft dan 4 van 6 en er komen 3 bij, plek voor 2.
+Voor het eerst valt er iets weg in tik 5: de rij heeft dan 4 van 6 en er komen 3 bij, plek voor 2.
 
-**c.** (T2) Met 4 afzenders valt er vanaf **tik 3** iets weg, **2 per tik**. In tik 1 is de rij 2 na het versturen, in tik 2 is die 4, dan is er plek voor 2 en vallen er 2 van de 4 weg.
+**c.** (T2) **Tik 3**. Na tik 1 is de rij 2, na tik 2 is die 4; in tik 3 is er plek voor 2 van de 4.
 
-**d.** (I) Met 10 plekken en 3 afzenders valt er pas in **tik 9** iets weg (de rij groeit elke tik met 1 tot 8, dan is er plek voor 2 en komen er 3). De wachttijd is dan **4 tikken** (9 pakketjes voor het laatste pakketje, 9 gedeeld door 2 is 4, naar beneden afgerond). Beter: het verlies begint later. Slechter: elk pakketje wacht langer, 4 tikken in plaats van 2. Een grotere rij stelt het verlies uit en vergroot de vertraging; het lost niet op dat er te veel binnenkomt. (Dit effect heet in de praktijk "bufferbloat"; de les gebruikt het woord niet.)
+**d.** (T2) **2** per tik.
+
+**e.** (vwo) (T2) **Tik 9**. De rij groeit elke tik met 1 tot 8; dan is er plek voor 2 en komen er 3.
+
+**f.** (vwo) (T2) **4 tikken**: 9 pakketjes vóór het laatste, 9 gedeeld door 2 is 4, naar beneden afgerond.
+
+**g.** (vwo) (I) Beter: het verlies begint later. Slechter: elk pakketje wacht langer, 4 tikken in plaats van 2. Een grotere rij stelt het verlies uit en vergroot de vertraging; het lost niet op dat er te veel binnenkomt. (Dit effect heet in de praktijk "bufferbloat"; de les gebruikt het woord niet.)
 
 ## Opdracht 3
 
 **a.** (T2) Voorbeeld van een goed antwoord: "Een volle rij blijft vol, want er komt meer binnen dan er uitgaat. Als de afzenders het verloren pakketje opnieuw sturen, komt er nog meer bij, dus er valt nog meer weg." Het antwoord noemt dat opnieuw sturen meetelt als extra aanbod en dat de rij vol blijft. Wie schrijft "opnieuw sturen is slecht", heeft het idee nog niet: het probleem is dat er te veel wordt gestuurd. Het opnieuw sturen zelf is nodig, anders mist de ontvanger een stuk.
 
-**b.** (T2) Er staat een wachtrij in de router die vol raakt: pakketjes moeten wachten (vertraging, het gesprek loopt achter) en als de rij vol is, valt er iets weg (verlies, het beeld hapert). Beide woorden moeten in het antwoord staan.
+**b.** (T2) De wachtrij in de router raakt vol. Pakketjes moeten wachten (vertraging: het gesprek loopt achter), en als de rij vol is, valt er iets weg (verlies: het beeld hapert). Alle drie de woorden moeten in het antwoord staan.
 
 ## Opdracht 4
 
@@ -78,15 +84,28 @@ Veelgemaakte fouten: in ronde 2 verlies noteren (10 is niet meer dan 10, het pas
 
 ## Opdracht 5
 
-**a.** (T2) Sam 4 en Noor 12, verlies: Sam 2, Noor 6, verschil 4. Weer verlies: Sam 1, Noor 3, verschil 2. Weer verlies: Sam 1 (de helft van 1 is 0, maar het blijft minstens 1), Noor 1, verschil 0.
+**a.** (T2)
 
-**b.** (I) Een erbij voor beiden verandert het verschil niet (beiden tellen er 1 bij op). Halveren maakt het verschil ook de helft: het verschil tussen 12 en 4 is 8, tussen 6 en 2 is 4. Elke verliesronde halveert dus het verschil.
+| | Sam | Noor | verschil |
+| --- | --- | --- | --- |
+| begin | 4 | 12 | 8 |
+| na 1 keer verlies | 2 | 6 | 4 |
+| na 2 keer verlies | 1 | 3 | 2 |
+| na 3 keer verlies | 1 | 1 | 0 |
 
-**c.** (I) Nee. Als beiden 1 erbij doen of 1 afhalen, blijft het verschil gelijk (behalve als iemand op 1 blijft staan). Wie veel stuurde, blijft veel sturen en wie weinig stuurde, blijft weinig. Alleen halveren, waarbij een groot getal meer daalt dan een klein getal, brengt ze samen. Dit is de reden dat de regel "één erbij, de helft bij verlies" eerlijk uitpakt.
+Na de derde keer blijft Sam op 1: de helft van 1 is 0, maar het is minstens 1.
+
+**b.** (I) Niets: allebei tellen ze er 1 bij op, dus het verschil blijft gelijk.
+
+**c.** (I) Het verschil wordt ook de helft: van 8 naar 4. Elke keer verlies halveert dus het verschil.
+
+**d.** (I) Nee. Als beiden 1 erbij doen of 1 afhalen, blijft het verschil gelijk (behalve als iemand op 1 blijft staan). Wie veel stuurde, blijft veel sturen en wie weinig stuurde, blijft weinig. Alleen halveren, waarbij een groot getal meer daalt dan een klein getal, brengt ze samen. Dit is de reden dat de regel "één erbij, de helft bij verlies" eerlijk uitpakt.
 
 ## Opdracht 6
 
-**a.** (T1) Het programma drukt zes regels af. De laatste is `tik 6 verstuurd 2 rij 0 verloren 4`.
+**a.** (T1) `tik 6 verstuurd 2 rij 0 verloren 4`.
+
+**b.** (T1) Het programma drukt zes regels af:
 
 ```
 tik 1 verstuurd 3 rij 2 verloren 0
@@ -97,9 +116,11 @@ tik 5 verstuurd 3 rij 0 verloren 4
 tik 6 verstuurd 2 rij 0 verloren 4
 ```
 
-**b.** (T2) Met `plekken = 8` is het verlies in totaal 1 (in tik 3), in plaats van 4. De rij is langer, dus de wachttijd van het laatste pakketje is langer: de rij is nu na tik 2 al 4 en na tik 3 5. Vergelijk opdracht 2d.
+**c.** (T2) Het verlies is in totaal 1 (in tik 3) in plaats van 4.
 
-**c.** (T1) Ronde 3 drukt `3 4 10 14` af: Sam 4, Noor 10, samen 14 (meer dan 12, dus daarna halveren). De hele uitvoer:
+**d.** (T2) De wachttijd wordt langer, want de rij is langer: na tik 2 staat de rij op 4 en na tik 3 op 5. Vergelijk opdracht 2g.
+
+**e.** (T1) Ronde 3 drukt `3 4 10 14` af: Sam 4, Noor 10, samen 14 (meer dan 12, dus daarna halveren). De hele uitvoer:
 
 ```
 1 2 8 10
@@ -112,7 +133,9 @@ tik 6 verstuurd 2 rij 0 verloren 4
 8 2 4 6
 ```
 
-**d.** (I) Met Yara erbij (`yara = 5`, regels `yara = max(1, yara // 2)` en `yara = yara + 1` toegevoegd, en `totaal = sam + noor + yara`) gaat het in ronde 1, 4 en 8 mis (totaal 15, 13 en 15). Met drie afzenders groeit het totaal met 3 per ronde in plaats van 2, dus het verlies komt vaker en elke afzender haalt een kleiner stuk van de verbinding. De uitvoer van de eerste acht rondes (ronde, Sam, Noor, Yara, totaal):
+**f.** (vwo) (T2) Voeg `yara = 5` toe, maak `totaal = sam + noor + yara`, en voeg `yara = max(1, yara // 2)` en `yara = yara + 1` toe op de goede plekken.
+
+**g.** (vwo) (I) Het gaat in ronde 1, 4 en 8 mis (totaal 15, 13 en 15). Met drie afzenders groeit het totaal met 3 per ronde in plaats van 2, dus het verlies komt vaker en elke afzender haalt een kleiner stuk van de verbinding. De uitvoer van de eerste acht rondes (ronde, Sam, Noor, Yara, totaal):
 
 ```
 1 2 8 5 15

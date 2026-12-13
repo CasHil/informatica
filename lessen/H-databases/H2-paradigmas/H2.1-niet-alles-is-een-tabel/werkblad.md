@@ -2,15 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen, titels en gegevens zijn verzonnen. Opdracht 1 tot en met 4 doe je op papier. Opdracht 5 en 6 hebben een computer nodig.
+Opdracht 1 tot en met 4 en 6 doe je op papier. Voor opdracht 5 heb je een computer nodig.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Opdracht 1: een boek als document (samen en alleen)
-
-**a.** (schrijven) Schrijf mee met de docent de eerste twee vakjes van dit boek op:
+## Opdracht 1: schrijf een boek als document
 
 *Tijd voor thee*: roman van Mira Vos, 288 pagina's, uitgekomen in 2020. Yara gaf het een 5.
+
+**a.** Schrijf samen met je docent de eerste twee vakjes op.
 
 ```python
 boek = {
@@ -18,7 +16,7 @@ boek = {
     "soort": ............................,
 ```
 
-**b.** (schrijven) Schrijf zelf de rest. Gebruik een lijst voor de auteurs en een lijst met een dictionary voor de reviews.
+**b.** Schrijf zelf de rest. Gebruik een lijst voor de auteurs en een lijst met een dictionary voor de reviews.
 
 ```python
     "auteurs": ............................,
@@ -28,7 +26,7 @@ boek = {
 }
 ```
 
-## Opdracht 2: een document lezen (havo, a tot en met g ongeveer 3 minuten, h huiswerk; vwo mag het overslaan)
+## Opdracht 2: lees een document (havo)
 
 ```python
 film = {
@@ -44,25 +42,27 @@ film = {
 }
 ```
 
-Wat geven deze uitdrukkingen? Schrijf de uitkomst op. Als Python een foutmelding geeft, schrijf dan de melding.
+Wat geven deze uitdrukkingen? Geeft Python een foutmelding, schrijf dan de melding op.
 
 | | uitdrukking | uitkomst |
 | --- | --- | --- |
-| **a** (traceren) | `film["duur"]` | |
-| **b** (traceren) | `film["acteurs"][2]` | |
-| **c** (traceren) | `film["beoordelingen"][1]["kijker"]` | |
-| **d** (traceren) | `len(film["acteurs"])` | |
-| **e** (traceren) | `film["beoordelingen"][0]["punten"] + film["beoordelingen"][2]["punten"]` | |
-| **f** (traceren) | `"jaar" in film` | |
-| **g** (traceren) | `film["jaar"]` | |
+| **a** | `film["duur"]` | |
+| **b** | `film["acteurs"][2]` | |
+| **c** | `film["beoordelingen"][1]["kijker"]` | |
+| **d** | `len(film["acteurs"])` | |
+| **e** | `film["beoordelingen"][0]["punten"] + film["beoordelingen"][2]["punten"]` | |
+| **f** | `"jaar" in film` | |
+| **g** | `film["jaar"]` | |
 
-**h.** (schrijven) Dit document heeft geen vakje `jaar`. Schrijf twee regels Python die `jaar` printen als het vakje er is, en niets doen als het er niet is.
+**h.** Schrijf twee regels Python die `jaar` printen als het vakje er is, en anders niets doen.
 
-## Opdracht 3: een graaf (havo en vwo, a tot en met c ongeveer 5 minuten, d huiswerk)
+.........................................................................................................
 
-Vijf lezers. Deze paren zijn bevriend (in beide richtingen): Yara en Noor, Yara en Milan, Noor en Sam, Milan en Lotte.
+.........................................................................................................
 
-Dit las iedereen:
+## Opdracht 3: volg de lijnen van een graaf
+
+Vijf lezers. Deze paren zijn bevriend, in beide richtingen: Yara en Noor, Yara en Milan, Noor en Sam, Milan en Lotte. Dit las iedereen:
 
 | lezer | las |
 | --- | --- |
@@ -72,44 +72,59 @@ Dit las iedereen:
 | Sam | Het stille meer |
 | Lotte | Het stille meer, Tijd voor thee |
 
-**a.** (schrijven) Schrijf de vriendschappen op als dictionary van lijsten. Elke lezer krijgt een sleutel, en elke vriendschap staat bij allebei de lezers.
+**a.** Schrijf de vriendschappen op als dictionary van lijsten. Elke lezer krijgt een sleutel, en elke vriendschap staat bij allebei de lezers.
 
 ```python
 vrienden = {
+
+
+
+
+
+}
 ```
 
-**b.** (traceren) Hoeveel stappen langs vriendenlijnen is het van Yara naar Lotte? En van Yara naar Sam? Schrijf het pad erbij.
+**b.** Vul de tabel in. Een stap is één vriendenlijn.
 
-**c.** (traceren) Welke boeken kun je Yara tippen? Een tip is een boek dat een vriend van Yara las en Yara zelf niet. Schrijf de tips op en zet erachter via wie.
+| van | naar | aantal stappen | pad |
+| --- | --- | --- | --- |
+| Yara | Lotte | | |
+| Yara | Sam | | |
 
-**d.** (uitleggen) Noem één vriend van een vriend van Sam die Sam zelf niet kent.
+**c.** Een tip is een boek dat een vriend van Yara las en Yara zelf niet. Welke boeken kun je Yara tippen? Schrijf achter elke tip via welke vriend.
 
-## Opdracht 4: welke vorm past? (vwo, a en b ongeveer 3 minuten, c en d huiswerk)
+.........................................................................................................
 
-Kies bij elke situatie de vorm die het eerst past: **tabel**, **document** of **graaf**. Schrijf in één zin waarom.
+**d.** Wie is een vriend van een vriend van Sam, maar geen vriend van Sam zelf?
 
-**a.** (uitleggen) Een museum bewaart schilderijen (met schilder en jaar), fossielen (met vindplaats en tijdperk) en beelden (met materiaal en hoogte). Elke pagina op de website toont alles van één voorwerp.
+.........................................................................................................
 
-**b.** (uitleggen) De bieb wil weten hoeveel boeken er per maand zijn uitgeleend.
+## Opdracht 4: welke vorm past? (vwo)
 
-**c.** (uitleggen) Een leesclub wil weten wie via vrienden van vrienden bij elkaar in de buurt zit.
+Kies bij a, b en c de vorm die het best past: **tabel**, **document** of **graaf**. Schrijf in één zin waarom.
 
-**d.** (uitleggen) Een klasgenoot zegt: "Een document is gewoon een tabel met één rij." Leg met de boeken uit de les uit waarom dat niet klopt.
+**a.** Een museum bewaart schilderijen (met schilder en jaar), fossielen (met vindplaats en tijdperk) en beelden (met materiaal en hoogte). Elke pagina op de website toont alles van één voorwerp.
 
-## Opdracht 5: de leesclub in Python (huiswerk, ongeveer 15 minuten)
+**b.** De bieb wil weten hoeveel boeken er per maand zijn uitgeleend.
+
+**c.** Een leesclub wil weten wie via vrienden van vrienden bij elkaar in de buurt zit.
+
+**d.** Een klasgenoot zegt: "Een document is gewoon een tabel met één rij." Leg met het boek uit opdracht 1 uit waarom dat niet klopt.
+
+## Opdracht 5: de leesclub in Python
 
 Zet `leesclub.py` en `boeken.json` in dezelfde map en start `leesclub.py`.
 
-**a.** (traceren) Wat staat er na het starten op het scherm? Schrijf het op.
+**a.** Wat staat er na het starten op het scherm?
 
-**b.** (schrijven) Voeg *Tijd voor thee* (opdracht 1) toe aan `boeken.json`, achter *Sterrenkijken* (let op de komma). Start opnieuw. Wat is het totaal aantal pagina's nu?
+**b.** Zet je document van opdracht 1 in `boeken.json`, achter *Sterrenkijken*. Let op de komma. Start opnieuw. Hoeveel pagina's zijn het nu samen?
 
-**c.** (schrijven) Voeg onder de bestaande `print`-regels een regel toe die de tips voor Lotte print. Wat komt er?
+**c.** Zet onder de `print`-regels een regel die de tips voor Lotte print. Wat komt er op het scherm?
 
-**d.** (schrijven) Schrijf een functie `boeken_van(auteur, boeken)` die een lijst met de titels van die auteur teruggeeft. Test hem met `"Eva Lind"`.
+**d.** Schrijf een functie `boeken_van(auteur, boeken)` die een lijst met de titels van die auteur teruggeeft. Wat geeft `boeken_van("Eva Lind", boeken)`?
 
-**e.** (vwo, schrijven) Schrijf een functie `gemiddelde(boek)` die het gemiddelde van de punten van de reviews teruggeeft. Welk boek heeft het hoogste gemiddelde?
+**e.** (vwo) Schrijf een functie `gemiddelde(boek)` die het gemiddelde van de punten in de reviews teruggeeft. Welk boek heeft het hoogste gemiddelde?
 
-## Opdracht 6: voor wie klaar is
+## Opdracht 6: maak je eigen document (extra)
 
-Kies een serie, spel of band die je kent. Schrijf één item als document met minstens één lijst en één lijst met dictionaries. Schrijf vijf vragen over je document (zoals bij opdracht 2) en laat een klasgenoot de uitkomsten voorspellen.
+Kies een serie, spel of band die je kent. Schrijf één item als document, met minstens één lijst en één lijst met dictionaries. Schrijf er vijf uitdrukkingen bij zoals in opdracht 2, en laat een klasgenoot de uitkomsten voorspellen.

@@ -4,11 +4,11 @@
     "dia": 3,
     "slug": "oude-tests-opnieuw-uitvoeren",
     "titel": "Oude tests opnieuw uitvoeren",
-    "intro": "Als je een programma uitbreidt, kun je per ongeluk iets stukmaken dat eerst werkte. Daarom voer je na elke verandering alle tests opnieuw uit, ook de oude. Je ziet hier de tests van een programma dat bijhoudt welke spullen je aan wie hebt uitgeleend, na een uitbreiding: hoofdletters maken niet meer uit (`Noor` en `noor` zijn dezelfde persoon). Klik op **Volgende** en kijk wat er gebeurt met de tests.",
+    "intro": "Een programma houdt bij aan wie je spullen hebt uitgeleend. De nieuwe uitbreiding: hoofdletters maken niet meer uit (`Noor` en `noor` zijn dezelfde persoon). Klik op **Volgende** en kijk wat er met de tests gebeurt.",
     "begrippen": [
       {
         "term": "Test",
-        "uitleg": "Een invoer waarvan je al weet wat het programma moet doen. Je typt de invoer, en vergelijkt wat eruit komt met wat je verwachtte."
+        "uitleg": "Een invoer waarvan je al weet wat het programma moet doen. Je vergelijkt wat eruit komt met wat je verwachtte."
       },
       {
         "term": "Menu van het programma",
@@ -21,12 +21,12 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 0 en lees de vraag onderaan. Welke tests voer je nu uit: alleen de nieuwe, of ook de oude? Voorspel, en ga dan naar stap 1.",
+        "vraag": "Kijk bij stap 0. Voer je nu alleen de nieuwe test uit, of ook de oude? Voorspel eerst en ga dan naar stap 1.",
         "antwoord": "Alle vijf. In stap 1 zie je waarom: een oude test is nu fout."
       },
       {
         "vraag": "Ga naar stap 1. Welke test is fout? Wat verwachtte hij, en wat kreeg hij?",
-        "antwoord": "Test 2 (`p, Noor`). Verwacht 2, gekregen 0. In les 2 was die test goed. De uitbreiding heeft iets stukgemaakt dat eerst werkte."
+        "antwoord": "Test 2 (`p, Noor`): verwacht 2, gekregen 0. In les 2 was die test goed; de uitbreiding heeft hem stukgemaakt."
       },
       {
         "vraag": "Ga naar stap 2. Waarom geeft `p, Noor` nu 0?",

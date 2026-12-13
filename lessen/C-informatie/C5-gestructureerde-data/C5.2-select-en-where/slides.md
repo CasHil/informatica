@@ -15,7 +15,6 @@ SELECT en WHERE
 Les C5.2. Vorige les: C5.1 (tabellen en hun verbanden). Volgende les: C5.3 (sorteren, tellen en groeperen).
 Klaarleggen: wisbordjes en stiften, werkblad C5.2 (één per leerling, met de drie tabellen erop), exit-tickets.
 Computers: de leerlingen starten ze pas bij het zelfstandig werken (slide 17). Zet `vraag.py` en `schooldb.sql` vooraf in één map die de leerlingen kunnen openen, en test dat op een schoolcomputer.
-Alle namen en cijfers zijn verzonnen.
 -->
 
 ---
@@ -94,7 +93,7 @@ clicks: 3
 DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
 Waarom dit ertoe doet: bijna elke app vraagt zo aan een database om gegevens. Wie de vraag goed vertaalt, krijgt precies de gegevens die hij wil, niet te veel en niet te weinig.
 Per doel een werkwoord en hoe je het laat zien: aanwijzen door tabel, kolommen en rijen te benoemen, vertalen door de hele zoekopdracht te schrijven, voorspellen door de rijen op te schrijven en daarna uit te voeren.
-Doel 1 wordt gecontroleerd bij controle 1 en 2. Doel 3 bij controle 3 en bij opdracht 4 van het werkblad. Doel 2 bij controle 4 en in het exit-ticket.
+Doel 1 wordt gecontroleerd bij controle 1 en 2. Doel 3 bij controle 3 en bij opdracht 3 van het werkblad. Doel 2 bij controle 4 en in het exit-ticket.
 -->
 
 ---
@@ -219,7 +218,7 @@ Niet erbij: AND, OR, NOT, LIKE, BETWEEN.
 clicks: 2
 ---
 
-# AND eist dat beide voorwaarden kloppen
+# AND: beide moeten kloppen
 
 <script setup lang="ts">
 import { leerlingen } from './schooldata'
@@ -239,7 +238,7 @@ UITLEG stap 4 (0:20 tot 0:23). Eén nieuw idee: AND voegt een voorwaarde toe; de
 Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als er bij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
 De klas let op welke rij uit de gele groep verdwijnt. Een leerling verklaart waarom Fenna afvalt.
 Zeg: "Meer voorwaarden betekent minder rijen." (AND maakt het resultaat kleiner of gelijk.)
-Niet erbij: OR en haakjes (alleen vwo, werkblad opdracht 6).
+Niet erbij: OR en haakjes (alleen vwo, werkblad opdracht 5).
 -->
 
 ---
@@ -361,26 +360,26 @@ VERBREDING (0:35 tot 0:37). Query by Example (QBE): de vraag stellen door een fo
 Klik 1: een voorwaarde per kolom wordt een WHERE. Klik 2: twee voorwaarden in twee kolommen worden AND. Klik 3: de vinkjes bepalen de kolommen van SELECT; verborgen kolommen blijven meedoen in de voorwaarde (dat is de misconceptie uit de tabel). Klik 4: een vergelijkingsteken vóór een getal, > 3.
 Een leerling verklaart: welke rij blijft over, en hoe zie je dat in de SQL? Laat daarna twee leerlingen zelf een voorwaarde typen, bijvoorbeeld klas 4V en woonplaats Utrecht, en de SQL voorspellen.
 Bewust niet: OR-rijen in het formulier, meer dan één tabel, kolommen sorteren.
-Loopt de les uit: sla deze slide over en geef opdracht 8 als huiswerk.
+Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Iedereen: opdracht 3, dan 4 (computer)
-- Klaar: havo 5a en 5b, vwo 6a en 6b
-- Eerst twee minuten zonder hulp
-- Hulp: kaart, buur, docent. Klaar: opdracht 7
+- Iedereen: opdracht 3 (3e tot en met 3g op de computer)
+- Daarna havo: 4a en 4b / vwo: 5a tot en met 5c
+- Eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik. Klaar: opdracht 6
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
-De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen; wie klaar is, doet havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
-Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
-Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken).
-Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
+De instructie zeg ik hardop: wat (opdracht 3 voor iedereen; daarna havo 4a en 4b, vwo 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (eerst je buur, dan ik) en klaar (opdracht 6).
+Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met 3a tot en met 3d op papier." Opstarten kost zo'n 3 minuten.
+Tijdsindeling: 3a tot en met 3d vijf minuten op papier, 3e tot en met 3g vier minuten op de computer.
+Valt de computer uit: 3e tot en met 3g doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
 Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je zoekopdracht klopt?" Wat niet af is, is huiswerk.
 -->
 

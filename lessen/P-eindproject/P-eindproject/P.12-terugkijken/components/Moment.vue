@@ -34,6 +34,6 @@ const delen = [
 .slidev-layout p.mo-vaag.is-door { text-decoration: line-through; color: var(--c-moss); }
 .mo-rij { display: grid; grid-template-columns: 250px 1fr; gap: 16px; font-size: 24px; line-height: 1.2; padding: 10px 16px; border-radius: 6px; opacity: 0; transform: translateY(-6px); transition: opacity 0.3s, transform 0.3s; }
 .mo-rij b { color: var(--c-forest); }
-.mo-rij.is-zichtbaar { opacity: 1; transform: none; background: #EDE5D0; }
+.mo-rij.is-zichtbaar { opacity: 1; transform: none; background: #F3EDDD; }
 .mo-rij.is-nu { background: var(--c-sunflower); }
 </style>

@@ -6,7 +6,7 @@ Alle woorden en afleidingen zijn nagelopen met een programma dat de taal opsomt 
 
 **a.** (T1) Het woord A07.
 
-| stap | regel die ik gebruik | wat er nu staat |
+| stap | regel die je gebruikt | wat er nu staat |
 | --- | --- | --- |
 | 0 | (begin) | PLEK |
 | 1 | PLEK → LETTER CIJFER CIJFER | LETTER CIJFER CIJFER |
@@ -16,9 +16,21 @@ Alle woorden en afleidingen zijn nagelopen met een programma dat de taal opsomt 
 
 Na stap 4 staan er alleen terminals: A07 is een woord.
 
-**b.** (T1) C99: PLEK → LETTER CIJFER CIJFER, LETTER → C, CIJFER → 9, CIJFER → 9. Dat zijn vier regeltoepassingen in totaal. Let op de volgorde: steeds het meest linkse hoofdletterwoord.
+**b.** (T1)
 
-**c.** (T2) Elk woord met een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42. Bijna-woorden: A7 (te weinig cijfers), D12 (D is geen LETTER), 12A (verkeerde volgorde), AB1 (twee letters). Laat de leerling zeggen welke regel niet past.
+| stap | regel die je gebruikt | wat er nu staat |
+| --- | --- | --- |
+| 0 | (begin) | PLEK |
+| 1 | PLEK → LETTER CIJFER CIJFER | LETTER CIJFER CIJFER |
+| 2 | LETTER → C | C CIJFER CIJFER |
+| 3 | CIJFER → 9 | C 9 CIJFER |
+| 4 | CIJFER → 9 | C 9 9 |
+
+Let op de volgorde: steeds het meest linkse hoofdletterwoord.
+
+**c.** (T1) Een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42.
+
+**d.** (T2) Bijvoorbeeld A7 (te weinig cijfers: PLEK vraagt twee CIJFERs), D12 (D is geen LETTER), 12A (verkeerde volgorde) of AB1 (twee letters). Laat de leerling zeggen welke regel niet past.
 
 ## Opdracht 2
 
@@ -45,11 +57,11 @@ Veelgemaakte fout: C00 afkeuren omdat er "niets" staat. 0 is een CIJFER.
 
 ## Opdracht 4
 
-**a.** (T2) `SOM → CIJFER | CIJFER + SOM | CIJFER * SOM`. Alleen de regel voor SOM verandert. Het is ook goed om het te schrijven als vier regels met steeds `SOM →`.
+**a.** (T2) `SOM → CIJFER | CIJFER + SOM | CIJFER * SOM`. Alleen de regel voor SOM verandert. Drie losse regels die elk met `SOM →` beginnen, zijn ook goed.
 
-**b.** (T1) Zes stappen:
+**b.** (T1)
 
-| stap | regel | wat er nu staat |
+| stap | regel die je gebruikt | wat er nu staat |
 | --- | --- | --- |
 | 0 | (begin) | SOM |
 | 1 | SOM → CIJFER + SOM | CIJFER + SOM |
@@ -61,11 +73,11 @@ Veelgemaakte fout: C00 afkeuren omdat er "niets" staat. 0 is een CIJFER.
 
 **c.** (I) Nee. Een woord begint met een CIJFER, want elke regel van SOM begint met CIJFER. Er is geen regel die met een sterretje begint.
 
-## Opdracht 5 (havo)
+## Opdracht 5
 
 **a.** (T1)
 
-| stap | regel | wat er nu staat |
+| stap | regel die je gebruikt | wat er nu staat |
 | --- | --- | --- |
 | 0 | (begin) | TIJD |
 | 1 | TIJD → UUR : MINUUT | UUR : MINUUT |
@@ -91,11 +103,11 @@ Veelgemaakte fout: C00 afkeuren omdat er "niets" staat. 0 is een CIJFER.
 
 **a.** (T1) `0` geeft 0. `00` geeft 0. `07` geeft een SyntaxError. `70` geeft 70. `700` geeft 700. `4 2` geeft een SyntaxError.
 
-Foutmeldingen vanaf Python 3.11: bij `07` "leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers", bij `4 2` "invalid syntax". Beide zijn getest in Python 3.13.
+Foutmeldingen vanaf Python 3.11: bij `07` "leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers", bij `4 2` "invalid syntax" (soms met "Perhaps you forgot a comma?" erachter).
 
 **b.** (I) Goed is bijvoorbeeld: een getal begint niet met een nul als er nog cijfers volgen, behalve als het alleen nullen zijn. De precieze regel komt in B4.3.
 
-**c.** (T2) Open. Voorbeelden: `5 = x` (links van = moet een naam staan), `print("a"` (haakje niet gesloten), `x = = 5`.
+**c.** (T2) Eigen antwoord. Voorbeelden: `5 = x` (links van = moet een naam staan), `print("a"` (haakje niet gesloten), `x = = 5`.
 
 ## Exit-ticket
 
@@ -111,5 +123,5 @@ Foutmeldingen vanaf Python 3.11: bij `07` "leading zeros in decimal integer lite
 | Controle 1 (slide 10) | A (SOM en CIJFER) | C: vergeet dat een nonterminal rechts van de pijl ook kan staan |
 | Controle 2 (slide 12) | D (`SOM → CIJFER`) | A: wil nog een plus; B: probeert een terminal te vervangen |
 | Controle 3 (slide 14) | C (oneindig veel) | A, B, D: stoppen bij een vast aantal cijfers |
-| Controle 4 (slide 15) | woord van de vorm letter, cijfer, cijfer | A7, D12, 12A |
+| Controle 4 (slide 15) | een letter A, B of C, dan twee cijfers | A7, D12, 12A |
 | Controle 5 (slide 16) | B (`LETTER → ...`) | C: letters bij de cijfers gezet |

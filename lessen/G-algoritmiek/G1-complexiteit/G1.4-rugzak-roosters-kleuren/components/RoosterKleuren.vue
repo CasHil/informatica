@@ -12,7 +12,7 @@ import { toetsen, toetsKanten, toetsKleur, leerlingen } from './data'
 const { $clicks } = useSlideContext()
 const c = computed(() => Math.min(3, $clicks.value ?? 0))
 const alleen = computed(() => (c.value >= 1 ? toetsen.map(t => t.id) : []))
-const tekst = ['Wie maakt welke toetsen?', 'Elke toets wordt een knoop.', 'Twee toetsen van dezelfde leerling krijgen een kant.', 'Een tijdslot is een kleur. Drie tijdsloten zijn genoeg.']
+const tekst = ['Wie maakt welke toetsen?', 'Elke toets wordt een knoop.', 'Twee toetsen van dezelfde leerling krijgen een kant.', 'Elk tijdslot is een kleur. Drie zijn genoeg.']
 </script>
 
 <template>

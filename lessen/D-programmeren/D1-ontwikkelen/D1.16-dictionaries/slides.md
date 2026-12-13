@@ -314,7 +314,7 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 - Havo: opdracht 2, dan 3a en 3b
 - Vwo: opdracht 3, dan 5a en 5b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -328,9 +328,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
 Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: ronde haken in plaats van rechte, de aanhalingstekens om de sleutel vergeten (dan zoekt Python een variabele: NameError), en een hoofdletter die niet klopt.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Huiswerk havo, ongeveer 20 minuten: 3c en 4. Huiswerk vwo, ongeveer 25 minuten: 4, 5c en 6.
+Huiswerk havo, ongeveer 20 minuten: 3c tot en met 3e, en 4. Huiswerk vwo, ongeveer 25 minuten: 4, 5c en 6.
 -->
 
 ---

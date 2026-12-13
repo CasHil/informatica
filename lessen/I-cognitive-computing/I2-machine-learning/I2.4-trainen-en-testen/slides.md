@@ -62,7 +62,7 @@ Klik 2: Daans onthouder, de trapjes. Hij zit er op alle acht precies op: fout 0,
 Ik stop voor klik 3 en vraag op het wisbordje: "Wie voorspelt de vier NIEUWE leerlingen straks het best: N of D?" Iedereen schrijft een letter op en houdt het bordje omhoog. Ik turf op het bord.
 De klas let op de lengte van de streepjes per model. Een leerling legt straks uit waarom Daan verliest.
 Klik 3: vier nieuwe leerlingen (open cirkels), nooit eerder gezien.
-Klik 4: wat zeggen de modellen? De groene streepjes zijn de fout van Noor, de grijze gestippelde die van Daan.
+Klik 4: wat zeggen de modellen? De doorgetrokken streepjes zijn de fout van Noor, de gestippelde die van Daan.
 Klik 5: Noor 0,6, Daan 1,6. Daan wint op de leerlingen die hij kende, verliest op nieuwe leerlingen. Ik laat het even bezinken en vraag: "Waarom?" Twee leerlingen antwoorden: Daan heeft alles onthouden, ook het toeval in elk cijfer.
 -->
 
@@ -108,7 +108,7 @@ Waarom dit ertoe doet: elk systeem dat leert kan zo misgaan, van een foto-herken
   <div v-for="i in 2" :key="'x' + i" style="width: 60px; height: 60px; background: var(--c-sunflower); border-radius: 6px"></div>
 </div>
 
-Groen: trainen, het model leert hiervan.
+Donkerblauw: trainen, het model leert hiervan.
 
 Geel: testen, het model ziet dit nooit tijdens het leren.
 
@@ -183,7 +183,7 @@ clicks: 6
 UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: te weinig voorbeelden kan ook overfitten. Eerst laat ik voorspellen: "De lijn leert van steeds meer voorbeelden. Wat doet de fout op bekende voorbeelden? En op nieuwe?" De klas mag gokken. De klas let op de afstand tussen de twee lijnen; een leerling legt uit waarom die kleiner wordt.
 Bij elke klik hoort een groter aantal. Klik 1: 2 voorbeelden. "Twee punten: één lijn gaat er precies doorheen: fout 0,03 op de bekende, maar 1,41 op nieuwe." Klik 2 en 3: 4 en 8 voorbeelden: de kloof krimpt. Klik 4 tot 6: 16, 32 en 64: de twee lijnen komen samen bij 0,33.
 Dat laatste getal is de ruis in de cijfers: elk cijfer heeft toevallige afwijking van ongeveer plus of min 1. Niemand kan beter voorspellen dan die ruis: dat is de bodem.
-De getallen zijn gemiddelden over 30 keer trainen met andere voorbeelden (werkblad opdracht 6, met Python, laat het zelf zien).
+De getallen zijn gemiddelden over 30 keer trainen met andere voorbeelden (vwo rekent ze na in werkblad opdracht 7).
 -->
 
 ---
@@ -307,7 +307,7 @@ Heeft minder dan 80% het goed, dan spreek ik de regel nog eens uit: "a plus een 
 - Havo: opdracht 1, dan 3
 - Vwo: opdracht 4, dan 5
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -319,9 +319,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders kijk ik eerst opdracht 2 klassikaal na.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
+Opdracht 6 en 7 (Python) hebben een computer nodig en zijn huiswerk, tenzij iemand snel klaar is.
 -->
 
 ---
@@ -335,7 +335,7 @@ Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Anders weet je alleen hoe goed het model is op wat het al kent (een toets met open boek): je meet niet of het ook werkt op nieuw materiaal (doel 1). 2. Overfitten: het model heeft de trainingsdata uit het hoofd geleerd. Je verzamelt meer (en gevarieerdere) voorbeelden of kiest een eenvoudiger model (doel 2). 3. De proef wordt weggegooid, de oude stand blijft (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik I2.5 met één rekenvoorbeeld van overfitten (training 0,0, test 2,0). Ik sorteer de briefjes op vraag 2. Wie alleen "meer data" of alleen "simpeler" noemt, heeft één goed antwoord; wie "nog beter trainen" zegt, begrijpt het probleem nog niet.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik I2.5 met één rekenvoorbeeld van overfitten (training 0,0, test 2,0). Ik sorteer de briefjes op vraag 2. Wie alleen "meer data" of alleen "simpeler" noemt, heeft één goed antwoord; wie "langer trainen" zegt, begrijpt het probleem nog niet.
 -->
 
 ---

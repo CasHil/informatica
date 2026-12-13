@@ -270,16 +270,16 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1 nog een keer met een ander 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 2 en 3. Vwo: 2 en 4
-- Alleen. Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, je buur, dan ik
-- Klaar? Begin aan het huiswerk
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2 en 4
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 5
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (begin aan het huiswerk).
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan geval G tot en met I. Daarna vraag ik bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je dat?". Een computer is niet nodig.
 Huiswerk: opdracht 5 (alle leerlingen, ongeveer 10 minuten); vwo ook opdracht 4c (ongeveer 4 minuten).
 -->

@@ -216,8 +216,8 @@ SPRING 0 twee keer genomen, SPRING0 8 een keer: 3 sprongen.
 <!--
 BEGELEIDE INOEFENING (0:26 tot 0:32), werkblad opdracht 2.
 Ik doe (2 min): bij klik 1 en 2 vraag ik de klas welke sprongen genomen worden. Bij klik 3 zet ik de som op het bord en zegt de klas de getallen.
-Wij doen (2 min): 2a samen opschrijven. Dan zetten we 2b aan: aantal 3, getal 7, 27 instructies.
-Jij doet (2 min): je maakt 2b af. Daarna controle 4.
+Wij doen (2 min): 2a tot en met 2c samen opschrijven. Dan zetten we 2d aan: aantal 3, getal 7, 27 instructies.
+Jij doet (2 min): je maakt 2d en 2e af. Daarna controle 4.
 -->
 
 ---
@@ -233,7 +233,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:32 tot 0:33). Goed: B. 27 + 2 + 4 × 2 = 37.
 Wie A kiest, vergeet het vullen en de sprongen. Wie C kiest, telt de sprongen één keer. Wie D kiest, rekent zonder pijplijn (3 keer 27).
-Heeft minder dan 80% het goed, dan lopen we opdracht 2b samen na en wijzen we de sprongen aan in het spoor van K3.3.
+Heeft minder dan 80% het goed, dan lopen we opdracht 2d en 2e samen na en wijzen we de sprongen aan in het spoor van K3.3.
 -->
 
 ---
@@ -241,9 +241,9 @@ Heeft minder dan 80% het goed, dan lopen we opdracht 2b samen na en wijzen we de
 # Werk nu zelf verder op het werkblad
 
 - Basis: opdracht 3 en 4
-- Verdieping: 3, 4d en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Verdieping: 3, 4d, 4e en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -254,8 +254,8 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 3.
-Basis: opdracht 3 (6 min) en 4 (5 min). Verdieping: opdracht 3 (5 min), 4d (2 min) en het begin van 5 (5 min). De rest is huiswerk.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 3.
+Basis: opdracht 3 (6 min) en 4 (5 min). Verdieping: opdracht 3 (5 min), 4d en 4e (2 min) en het begin van 5 (5 min). De rest is huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; opdracht 6 heeft een computer nodig.
 -->
 

@@ -81,7 +81,7 @@ function breedte(f: number) {
 .fs.is-vergelijk .fs-kop, .fs.is-vergelijk .fs-rij { grid-template-columns: 150px 1fr 1fr; }
 .fs-kop { font-size: 18px; color: var(--c-moss); font-weight: 700; }
 .fs-rij { min-height: 44px; }
-.fs-n { font-size: 24px; font-weight: 700; color: #625F55; transition: color 0.4s ease; font-variant-numeric: tabular-nums; }
+.fs-n { font-size: 24px; font-weight: 700; color: #5F5D84; transition: color 0.4s ease; font-variant-numeric: tabular-nums; }
 .fs-som { font-family: var(--f-mono); font-size: 22px; color: var(--c-ink); position: relative; min-height: 30px; }
 .fs-vraag { position: absolute; left: 0; font-weight: 700; color: var(--c-moss); transition: opacity 0.3s ease; }
 .fs-waarde { opacity: 0; transition: opacity 0.4s ease; font-weight: 700; }

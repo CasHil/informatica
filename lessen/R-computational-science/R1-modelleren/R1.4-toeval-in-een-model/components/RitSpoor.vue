@@ -96,7 +96,7 @@ const gedachte = computed(() => {
 
 <style>
 .rs { display: grid; grid-template-columns: 470px 1fr; column-gap: 24px; margin-top: 6px; align-items: start; }
-.rs-code { background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 0; }
+.rs-code { background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 0; }
 .rs-regel { padding: 3px 18px; border-left: 6px solid transparent; transition: background-color 0.3s ease; }
 .rs-regel pre { margin: 0; font-family: var(--f-mono); font-size: 18px; line-height: 1.4; color: var(--c-ink); }
 .rs-regel.is-aan { background: var(--c-sunflower); border-left-color: var(--c-forest); }
@@ -105,8 +105,8 @@ const gedachte = computed(() => {
   display: flex; align-items: center; justify-content: center;
   font-weight: 700; font-size: 20px; height: 100%;
 }
-.rs-rood { background: var(--c-forest); color: var(--c-cream); border-radius: var(--r-sm) 0 0 var(--r-sm); }
-.rs-groen { flex: 1; background: var(--c-sage); color: var(--c-ink); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.rs-rood { background: #A4161A; color: var(--c-cream); border-radius: var(--r-sm) 0 0 var(--r-sm); }
+.rs-groen { flex: 1; background: #CDE8C8; color: var(--c-ink); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
 .rs-stip {
   position: absolute; top: -26px; width: 0; opacity: 0;
   transition: opacity 0.3s ease, left 0.3s ease;
@@ -130,8 +130,8 @@ const gedachte = computed(() => {
   font-weight: 700; font-size: 18px; color: var(--c-moss); box-shadow: inset 0 0 0 2px var(--c-sage);
   transition: background-color 0.3s ease;
 }
-.rs-licht.is-gedaan { background: var(--c-sage); color: var(--c-ink); box-shadow: none; }
-.rs-licht.is-rood { background: var(--c-forest); color: var(--c-cream); }
+.rs-licht.is-gedaan { background: #CDE8C8; color: var(--c-ink); box-shadow: none; }
+.rs-licht.is-rood { background: #A4161A; color: var(--c-cream); }
 .slidev-layout p.rs-teller { font-size: 28px; margin: 14px 0 0; }
 .slidev-layout p.rs-gedachte { font-size: 24px; color: var(--c-ink); min-height: 2.6em; margin-top: 16px; max-width: 860px; }
 @container dia (max-width: 700px) {

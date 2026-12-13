@@ -23,7 +23,7 @@
         "uitleg": "Nieuwe kennis halen uit feiten die al bekend zijn, zonder dat die nieuwe kennis er ooit is opgeschreven."
       }
     ],
-    "intro": "Bij logisch programmeren schrijf je op wat waar is, en de computer zoekt zelf uit wat daaruit volgt. Je ziet acht feiten over een familie: wie ouder is van wie, en wie een vrouw is. Een grootouder staat er niet tussen. Klik op **Volgende** en kijk welke twee feiten genoeg zijn om te zeggen wie grootouder van Mees is.",
+    "intro": "Je ziet acht feiten over een familie: wie ouder is van wie, en wie een vrouw is. Wie grootouder is, staat er niet bij. Klik op **Volgende** en kijk welke twee feiten laten zien wie grootouder van Mees is.",
     "onderschriften": [
       "Acht feiten over een familie. ouder(sam, noor) betekent: Sam is ouder van Noor. vrouw(noor) betekent: Noor is een vrouw. Nergens staat wie grootouder van wie is.",
       "Twee feiten lichten op: ouder(sam, yara) en ouder(yara, mees). Sam is ouder van Yara en Yara is ouder van Mees, dus Sam is grootouder van Mees. Dat staat er niet, maar je kunt het afleiden."
@@ -34,8 +34,8 @@
         "antwoord": "ouder(yara, mees) en ouder(sam, yara). Yara is ouder van Mees, en Sam is ouder van Yara."
       },
       {
-        "vraag": "Wie is grootouder van Daan, en welke twee feiten heb je daarvoor nodig?",
-        "antwoord": "Sam: ouder(sam, noor) en ouder(noor, daan). Sam is ouder van Noor en Noor is ouder van Daan."
+        "vraag": "Welke twee feiten laten zien wie grootouder van Daan is?",
+        "antwoord": "ouder(sam, noor) en ouder(noor, daan). Sam is ouder van Noor en Noor is ouder van Daan, dus Sam is grootouder van Daan."
       },
       {
         "vraag": "Waarom staat \"grootouder\" niet bij de feiten?",
@@ -59,7 +59,7 @@
         "uitleg": "Een woord met een hoofdletter, zoals X. Het staat voor een ding dat je zoekt en mag elk woord worden. Een woord met een kleine letter is een vaste naam."
       }
     ],
-    "intro": "Je stelt een vraag aan een lijst met feiten, en de computer zoekt de antwoorden. Links staan acht feiten over een familie: wie ouder is van wie, en wie een vrouw is. Boven staat de vraag `ouder(sam, X)`: van wie is Sam ouder? Het woord met een hoofdletter, **X**, is de variabele: dat is wat je zoekt. Klik op **Volgende** om de vraag aan het volgende feit voor te leggen.",
+    "intro": "Links staan acht feiten over een familie. De vraag `ouder(sam, X)` betekent: van wie is Sam ouder? Klik op **Volgende** om de vraag aan het volgende feit voor te leggen.",
     "onderschriften": [
       "De vraag ouder(sam, X) betekent: van wie is Sam ouder? X is de variabele die je zoekt. De vraag wordt straks aan elk van de acht feiten voorgelegd, en rechts komen de antwoorden.",
       "ouder(sam, noor) past: sam is gelijk aan sam, en X wordt noor. Eerste antwoord: X = noor.",
@@ -89,7 +89,7 @@
         "antwoord": "Twee: X = noor en X = yara."
       }
     ],
-    "kern": "Je legt de vraag aan elk feit voor. Een feit past als de vaste woorden gelijk zijn en de vorm klopt. Een variabele krijgt de waarde van het feit."
+    "kern": "Een feit past als de vaste woorden gelijk zijn en de vorm klopt. De variabele krijgt dan de waarde uit het feit."
   },
   {
     "component": "VraagSpoor",
@@ -110,7 +110,7 @@
         "uitleg": "De ouder van een ouder."
       }
     ],
-    "intro": "Met twee vragen samen kun je meer vragen dan met één. Hier staan `ouder(X, Y)` en `ouder(Y, Z)`. De variabele **Y** staat in beide: X is ouder van Y, en Y is ouder van Z. X is dus een grootouder van Z. Links staan weer de acht feiten over een familie. Klik op **Volgende** en kijk hoe de eerste vraag een antwoord vult, en hoe de tweede vraag dat antwoord gebruikt.",
+    "intro": "De vragen `ouder(X, Y)` en `ouder(Y, Z)` delen de variabele **Y**. Samen vinden ze een X die grootouder is van Z. Klik op **Volgende** en kijk hoe het antwoord op de eerste vraag in de tweede wordt ingevuld.",
     "onderschriften": [
       "Twee vragen: ouder(X, Y) en ouder(Y, Z). Y staat in beide. Samen zoeken ze een X die ouder is van een Y die zelf ouder is van een Z: een grootouder.",
       "De eerste vraag ouder(X, Y) wordt aan alle feiten voorgelegd. Vijf feiten passen: de vijf ouder-feiten. De vrouw-feiten hebben een andere vorm. Elk gevonden paar X en Y wordt daarna apart verder onderzocht.",
@@ -126,12 +126,12 @@
         "antwoord": "Vijf: alle `ouder`-feiten. De feiten met vrouw hebben maar twee woorden en passen niet."
       },
       {
-        "vraag": "Kijk bij X = sam en Y = noor naar de tweede ronde. Wat zoekt de computer nu, en wat vindt hij?",
+        "vraag": "Wat zoekt de computer in de tweede ronde bij X = sam en Y = noor?",
         "antwoord": "Y is nu noor, dus de computer zoekt `ouder(noor, Z)`. Dat past bij `ouder(noor, daan)` en `ouder(noor, fenna)`, dus Z = daan en Z = fenna."
       },
       {
-        "vraag": "Hoeveel antwoorden komen er in totaal, en wat zijn ze?",
-        "antwoord": "Drie: sam, noor, daan en sam, noor, fenna en sam, yara, mees. Sam is grootouder van daan, fenna en mees."
+        "vraag": "Welke antwoorden komen er in totaal?",
+        "antwoord": "Drie: sam, noor, daan en sam, noor, fenna en sam, yara, mees. Sam is grootouder van Daan, Fenna en Mees."
       },
       {
         "vraag": "Voor welke Y vindt de tweede vraag niets?",

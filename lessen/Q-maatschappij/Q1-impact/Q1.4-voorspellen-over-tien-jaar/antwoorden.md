@@ -1,6 +1,6 @@
 # Antwoorden Q1.4: Voorspellen
 
-De antwoorden bij open vragen zijn voorbeelden. Beoordeel op de vorm: staat er een eerste gevolg en een vervolggevolg, hoort het label bij de redenering, en heeft het signaal een getal of gebeurtenis, een plek en een moment?
+De antwoorden bij open vragen zijn voorbeelden. Kijk naar de vorm: staan er een eerste gevolg en een vervolggevolg, past het label bij de redenering, en heeft het signaal een getal of gebeurtenis, een plek en een moment?
 
 ## Controlemomenten in de les
 
@@ -12,7 +12,7 @@ De antwoorden bij open vragen zijn voorbeelden. Beoordeel op de vorm: staat er e
 
 ## Opdracht 1
 
-(T1) Voorbeeld:
+**a.** (T1) Voorbeeld:
 
 | | Gevolg | Label |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ De antwoorden bij open vragen zijn voorbeelden. Beoordeel op de vorm: staat er e
 | Vervolggevolg 1 | Minder mensen leren een vreemde taal | mogelijk (hangt af van wat mensen kiezen) |
 | Vervolggevolg 2 | Meer mensen werken en reizen in landen waar ze de taal niet spreken | waarschijnlijk (past bij mensen die dat al doen) |
 
-Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Goed: getal, plek, moment. Slecht: "mensen leren minder talen" (geen getal, plek of moment).
+**b.** Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Goed: getal, plek, moment. Slecht: "mensen leren minder talen" (geen getal, plek of moment).
 
 ## Opdracht 2
 
@@ -38,14 +38,14 @@ Veelgemaakte fout: de laatste regel "zeker" noemen omdat het techniek is. De tec
 
 ## Opdracht 3
 
-(T2) Voorbeeld bij A (drone):
+(T2) Voorbeeld bij A (drone), met **a** de keten en **b** het signaal:
 
 - Eerste gevolg: pakjes komen veel sneller. Label: zeker (volgt uit de techniek zelf).
 - Vervolggevolg 1: mensen bestellen vaker online. Label: waarschijnlijk. Aanname: bezorgen blijft goedkoop genoeg.
 - Vervolggevolg 2: winkelstraten krijgen minder klanten. Label: mogelijk. Aanname: mensen gaan niet voor het gemak toch naar de winkel.
 - Signaal: het aantal bezorgde pakjes per jaar in de gemeente, volgens de bezorgers, vergeleken met nu.
 
-Voorbeeld bij B (bril die iedereen herkent; verzonnen):
+Voorbeeld bij B (bril die iedereen herkent):
 
 - Eerste gevolg: je ziet van een onbekende direct naam en gegevens. Label: zeker, als de bril het kan.
 - Vervolggevolg 1: mensen durven minder rustig over straat. Label: mogelijk. Aanname: mensen weten dat anderen zo'n bril dragen.
@@ -59,7 +59,7 @@ Voorbeeld bij C (huiswerk-app):
 - Vervolggevolg 2: scholen geven meer huiswerk omdat het toch gepland wordt. Label: mogelijk. Aanname: docenten merken het niet.
 - Signaal: het gemiddeld aantal uren huiswerk dat leerlingen in de schoolenquête noemen.
 
-Vwo: het tweede takje moet een ander eerste gevolg hebben, niet een kopie.
+Vwo: de tweede tak heeft een ander eerste gevolg, geen kopie.
 
 ## Opdracht 4 (vwo)
 
@@ -71,11 +71,11 @@ Vwo: het tweede takje moet een ander eerste gevolg hebben, niet een kopie.
 
 ## Opdracht 5
 
-(T2) Open. Let op: de leerling schrijft een eerste gevolg, een vervolggevolg en een oordeel (was het te voorspellen?). Vaak is het antwoord: het eerste gevolg wel, het vervolggevolg meestal niet. Dat is de kern van de les.
+(T2) Open. Kijk of de leerling een eerste gevolg, een vervolggevolg en een oordeel geeft (was het te voorspellen?). Vaak is het antwoord: het eerste gevolg wel, het vervolggevolg meestal niet. Dat is de kern van de les.
 
 ## Exit-ticket
 
-Slimme bril (verzonnen: filmt en toont je alles om je heen). Voorbeeld:
+Over een slimme bril die filmt en je alles om je heen toont. Voorbeeld:
 
 1. (T1) Doel 1. Eerste gevolg: mensen filmen elkaar zonder dat het opvalt. Vervolggevolgen: mensen gedragen zich anders waar iemand een bril draagt; winkels, scholen of sportclubs maken regels. Veelgemaakte fout: drie losse gevolgen naast elkaar, of een keten van alleen eerste gevolgen.
 2. (T1) Doel 2. Labels: zeker, mogelijk, waarschijnlijk (in deze volgorde). Veelgemaakte fout: alles "zeker" noemen, of een label zonder aanname.

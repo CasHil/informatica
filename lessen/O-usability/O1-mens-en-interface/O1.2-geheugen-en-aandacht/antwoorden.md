@@ -2,72 +2,74 @@
 
 ## Opdracht 1
 
-(T1) Per rij het aantal tekens en brokken.
-
 | tekens | losse tekens | brokken | wat maakt er een brok van? |
 | --- | --- | --- | --- |
-| ABCDEFGH | 8 | 1 | het begin van het alfabet in volgorde |
-| HFBDCAGE | 8 | 8 | geen regel (zonder regel blijft het 8 losse letters; zij die er patronen in zien, mogen minder noemen) |
+| ABCDEFGH | 8 | 1 | het begin van het alfabet, op volgorde |
+| HFBDCAGE | 8 | 8 | niets: zonder regel blijven het acht losse letters |
 | 2 4 6 8 10 12 | 6 | 1 | de regel "steeds twee erbij" |
 | FIETSBOOMKAARTLAMP | 18 | 4 | vier woorden: fiets, boom, kaart, lamp |
-| QXZVKJ | 6 | 6 | geen betekenis |
+| QXZVKJ | 6 | 6 | niets: de letters betekenen samen niets |
 
-Veelgemaakte fout: "8" bij ABCDEFGH. Je telt dan letters in plaats van brokken.
+Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaats van brokken. Ziet een leerling bij HFBDCAGE een eigen ezelsbruggetje, dan mag die minder brokken noemen als het ezelsbruggetje klopt.
 
 ## Opdracht 2
 
-**a.** (T1)
+**a.**
 
 | ontwerp | H of R | verbetering |
 | --- | --- | --- |
-| Opdrachtregel | R | een lijst met commando's met uitleg, of aanvullen met de tab-toets |
+| Opdrachtregel | R | een lijst met commando's en uitleg, of aanvullen met de tab-toets |
 | Menu met woorden en pictogrammen | H | |
 | Zoekbalk met suggesties | H | |
-| "Typ de bestelcode van het vorige scherm" | R | de code zelf invullen of kopiëren naar het volgende scherm |
+| "Typ de bestelcode van het vorige scherm" | R | de app vult de code zelf in, of laat hem staan |
 | Wachtwoordregel die verdwijnt | R | de regel zichtbaar laten tijdens het typen |
 | Adresvak dat je adres voorstelt | H | |
 
-**b.** (T2) Voorbeeld: de bestelcode. De gebruiker moet de code onthouden (zes cijfers, twee brokken als je groepeert) terwijl hij naar scherm 2 gaat. Een melding of afleiding duwt de code uit het werkgeheugen en dan moet hij terug. Elk R-antwoord met een kloppend brok en een kloppende fout is goed.
+**b.** Bijvoorbeeld de bestelcode. De gebruiker moet zes cijfers onthouden (twee brokken als je groepeert) terwijl die naar het volgende scherm gaat. Een melding of iets anders duwt de code uit het werkgeheugen, en dan moet de gebruiker terug. Elk R-ontwerp met een kloppend brok en een kloppende fout is goed.
 
 ## Opdracht 3
 
-**a.** (T1) Zes brokken als je elk cijfer los onthoudt; twee brokken (741 en 528) als je groepeert.
+**a.** Zes brokken als je elk cijfer los onthoudt. Twee brokken (741 en 528) als je groepeert.
 
-**b.** (T2) De melding neemt een vakje. Bij zes losse cijfers vallen er al twee uit; bij twee brokken passen ze nog, maar met winkel en bedrag erbij is het vol. De melding duwt dan iets weg.
+**b.** Twee groepen, de winkel en het bedrag zijn samen vier brokken: het werkgeheugen is vol. De melding neemt een vakje in, dus er valt iets uit, bijvoorbeeld een groep van de code. Je bent de code kwijt.
 
-**c.** (T2) Beste oplossing: scherm 2 vult de code zelf in (of laat de code staan). Dan hoeft de gebruiker niets te onthouden. Alternatief: de code boven scherm 2 laten staan, of kopiëren met één tik.
+**c.** Het beste: scherm 2 vult de code zelf in. Dan hoeft de gebruiker niets te onthouden. Ook goed: de code blijft op scherm 2 staan, of je kopieert hem met één tik.
 
 ## Opdracht 4
 
-**a.** (T1)
+**a.**
 
 | gedraging | trekt aandacht? | kenmerk |
 | --- | --- | --- |
 | Melding met geluid | ja | geluid |
 | Knipperende rode stip | ja | beweging en kleur |
-| Rustige grijze regel onderaan | nee | geen kenmerk dat opvalt |
+| Rustige grijze regel onderaan | nee | |
 | Video die vanzelf begint | ja | beweging (en geluid) |
-| Grote gele knop "Verstuur" | ja, maar hoort bij de taak | kleur en grootte |
-| Kleine tekst "Stap 2 van 3" | nee | klein en grijs |
-| Pop-up over het formulier | ja | grootte, positie, het ligt over de taak |
-| Nieuwe kleur voor het huidige veld | ja, maar helpt de taak | kleur |
+| Grote gele knop "Verstuur" | ja, maar hij hoort bij de taak | kleur en grootte |
+| Kleine tekst "Stap 2 van 3" | nee | |
+| Pop-up over het formulier | ja | grootte; hij ligt over je taak heen |
+| Veld waarin je typt, krijgt een kleur | ja, maar het helpt de taak | kleur |
 
-**b.** (I) Mag nooit storen: video die vanzelf begint, de pop-up midden over het formulier (de gebruiker moet er eerst vanaf). Mag storen als het belangrijk is: een melding met een beveiligingswaarschuwing, of een fout in een veld. Elk goed onderbouwd voorbeeld telt. Kern: aandacht trekken mag alleen voor wat bij de taak hoort of echt belangrijk is.
+**b.** De video die vanzelf begint, of de pop-up midden over het formulier: die hebben niets met je taak te maken, en voor de pop-up moet je je taak zelfs onderbreken. Elk goed onderbouwd antwoord telt.
+
+**c.** Alleen als het bij je taak hoort of echt belangrijk is. Bijvoorbeeld een foutmelding bij een veld, of een waarschuwing dat iemand anders op je account inlogt.
 
 ## Opdracht 5 (vwo)
 
-**a.** (I) Zeven bij Miller: wie mag herhalen (de fonologische lus), houdt meer vast. Vier bij Cowan: als herhalen is voorkomen, blijft de echte capaciteit over. Beide getallen zijn goed, bij een andere situatie.
+**a.** Bij Miller mochten de deelnemers herhalen in hun hoofd, en daarmee houd je meer vast. Bij Cowan werd herhalen voorkomen, dus bleef alleen de echte ruimte van het werkgeheugen over: ongeveer vier.
 
-**b.** (I) Een menu dat je moet onthouden, onthoud je meestal zonder te herhalen, terwijl je naar iets anders kijkt. Dan geldt vier. Een ontwerper die op zeven rekent, maakt een menu van zes opties dat meer is dan de gebruiker vasthoudt.
+**b.** Bij een app onthoud je de opties meestal zonder ze te herhalen, terwijl je al naar iets anders kijkt. Dan geldt vier. Wie van zeven uitgaat, denkt dat zes opties passen, maar de gebruiker houdt ze niet allemaal vast.
 
-**c.** (I) Als bovengrens vier (of minder). Bij de vuistregels hoort regel 6 ("Laat herkennen, niet onthouden"): het scherm moet de opties laten zien, niet laten onthouden.
+**c.** Vier, of minder.
 
-## Opdracht 6
+**d.** Laat de opties op het scherm staan, zodat de gebruiker ze herkent en niet hoeft te onthouden. Dan maakt de grens van het werkgeheugen niet meer uit.
 
-(I) Eigen antwoord. Verwacht: de rij met bekende brokken gaat beter dan de willekeurige rij (zelfde lengte). Dat past bij het model: brokken tellen, geen letters. Als het niet zo is, goed redeneren: waren de brokken wel bekend voor de klasgenoot?
+## Opdracht 6 (extra)
+
+Eigen antwoord. Verwacht: de rij met bekende brokken gaat beter dan de willekeurige rij, al zijn ze even lang. Dat past bij het model: je telt brokken, geen tekens. Gaat het anders, dan is een goede uitleg bijvoorbeeld dat de brokken voor de klasgenoot niet bekend waren.
 
 ## Exit-ticket
 
-1. (R) Doel 1. Ongeveer vier brokken. Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken).
-2. (T1) Doel 2. Voorbeeld: een menu met woorden (herkennen) en een opdrachtregel of een code die je moet onthouden (herinneren). Veelgemaakt antwoord: twee voorbeelden van hetzelfde soort.
-3. (R) Doel 3. Aandacht is beperkt; een melding trekt aandacht weg van de taak. Veelgemaakte antwoorden: "je ogen kunnen niet scherpstellen" of "het scherm is te klein" (het oog in plaats van aandacht).
+1. Doel 1. Ongeveer vier brokken. Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken).
+2. Doel 2. Bijvoorbeeld een menu met woorden (herkennen) en een opdrachtregel of een code die je moet onthouden (herinneren). Veelgemaakte fout: twee voorbeelden van hetzelfde soort.
+3. Doel 3. Je aandacht is beperkt, en een melding trekt die weg van je taak. Veelgemaakte antwoorden: "je ogen kunnen niet scherpstellen" of "het scherm is te klein" (het oog in plaats van aandacht).

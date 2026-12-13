@@ -5,15 +5,33 @@
     "slug": "meerdere-waarden-in-een-cel",
     "titel": "Meerdere waarden in één cel",
     "begrippen": [
-      { "term": "Cel", "uitleg": "Eén vakje in een tabel: het punt waar een rij en een kolom elkaar kruisen. In een cel hoort één waarde." },
-      { "term": "Tussentabel", "uitleg": "Een extra tabel waarin elke rij één combinatie van twee dingen is, bijvoorbeeld één inschrijving van één lid voor één toernooi." }
+      {
+        "term": "Cel",
+        "uitleg": "Eén vakje in een tabel: het punt waar een rij en een kolom elkaar kruisen. In een cel hoort één waarde."
+      },
+      {
+        "term": "Tussentabel",
+        "uitleg": "Een extra tabel waarin elke rij één combinatie van twee dingen is, bijvoorbeeld één inschrijving van één lid voor één toernooi."
+      }
     ],
-    "intro": "Een database bewaart gegevens in tabellen, en in elke cel hoort één waarde. Maar wat doe je als een lid aan meerdere toernooien meedoet, en je ook wilt bijhouden of elke inschrijving is betaald? Je ziet een tabel met leden van een volleybalclub en een tabel met toernooien. Klik op **Volgende** en bekijk drie pogingen om dit op te lossen. De gele cellen laten zien wat er misgaat.",
+    "intro": "In elke cel van een tabel hoort één waarde. Maar wat doe je als een lid aan meerdere toernooien meedoet, en je ook wilt bijhouden of elke inschrijving is betaald? Je ziet drie pogingen om dit op te lossen; de gele cellen laten zien wat er misgaat.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: waar zet je de toernooien van een lid? Klik door naar de eerste poging, een kolom `toernooi_id` bij de leden. Wat gaat er mis?", "antwoord": "Yara doet mee aan drie toernooien en krijgt drie waarden in één cel: '1 en 2 en 3'. Een cel is voor één waarde." },
-      { "vraag": "Tweede poging: een kolom per toernooi. Wat valt je op aan de tabel? Wat gebeurt er bij een vierde toernooi?", "antwoord": "Veel cellen blijven leeg, want de meeste leden doen aan één toernooi mee, Fenna zelfs aan geen. Bij een vierde toernooi moet je een nieuwe kolom toevoegen." },
-      { "vraag": "Yara heeft de Herfstcup nog niet betaald. Waar zet je dat in de tabel met een kolom per toernooi?", "antwoord": "Nergens goed. Het gegeven 'betaald' hoort niet bij het lid en niet bij het toernooi, maar bij de combinatie van die twee." },
-      { "vraag": "Kijk naar de laatste stap, de tabel inschrijvingen. Hoe vaak staat Yara (lid 1) erin, en waar staat nu dat ze de Herfstcup niet betaald heeft?", "antwoord": "Drie keer, één keer per toernooi. In de rij met lid_id 1 en toernooi_id 3 staat bij betaald: nee." }
+      {
+        "vraag": "Voorspel eerst: waar zet je de toernooien van een lid? Klik door naar de eerste poging, een kolom `toernooi_id` bij de leden. Wat gaat er mis?",
+        "antwoord": "Yara doet mee aan drie toernooien en krijgt drie waarden in één cel: '1 en 2 en 3'. Een cel is voor één waarde."
+      },
+      {
+        "vraag": "Tweede poging: een kolom per toernooi. Wat valt je op aan de tabel? Wat gebeurt er bij een vierde toernooi?",
+        "antwoord": "Veel cellen blijven leeg, want de meeste leden doen aan één toernooi mee, Fenna zelfs aan geen. Bij een vierde toernooi moet je een nieuwe kolom toevoegen."
+      },
+      {
+        "vraag": "Yara heeft de Herfstcup nog niet betaald. Waar zet je dat in de tabel met een kolom per toernooi?",
+        "antwoord": "Nergens goed. Het gegeven 'betaald' hoort niet bij het lid en niet bij het toernooi, maar bij de combinatie van die twee."
+      },
+      {
+        "vraag": "Kijk naar de laatste stap, de tabel inschrijvingen. Hoe vaak staat Yara (lid 1) erin, en waar staat nu dat ze de Herfstcup niet betaald heeft?",
+        "antwoord": "Drie keer, één keer per toernooi. In de rij met lid_id 1 en toernooi_id 3 staat bij betaald: nee."
+      }
     ],
     "kern": "Past een gegeven niet in één cel, dan zet je het niet in een lijst, maar maak je een eigen tabel waarin elke rij één combinatie is, hier één inschrijving."
   },
@@ -23,15 +41,33 @@
     "slug": "verwijzing-bij-een-op-veel",
     "titel": "Verwijzing bij één-op-veel",
     "begrippen": [
-      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer (de sleutel) van een rij in een andere tabel. Zo hoort team_id 2 bij het team met team_id 2." },
-      { "term": "Sleutel", "uitleg": "Een kolom met een nummer dat voor elke rij anders is, zodat je elke rij precies één keer terugvindt." }
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een kolom met het nummer (de sleutel) van een rij in een andere tabel. Zo hoort team_id 2 bij het team met team_id 2."
+      },
+      {
+        "term": "Sleutel",
+        "uitleg": "Een kolom met een nummer dat voor elke rij anders is, zodat je elke rij precies één keer terugvindt."
+      }
     ],
-    "intro": "Een database bestaat uit losse tabellen. Om te laten zien welke rijen bij elkaar horen, zet je in de ene tabel het nummer van een rij uit de andere tabel: een verwijzing. Elk lid speelt in één team, en een team heeft veel leden. In welke tabel zet je de verwijzing? Klik op **Volgende** en bekijk twee pogingen.",
+    "intro": "Om te laten zien welke rijen bij elkaar horen, zet je in de ene tabel het nummer van een rij uit de andere tabel: een verwijzing. Elk lid speelt in één team, en een team heeft veel leden. Je ziet twee pogingen om te kiezen in welke tabel de verwijzing komt.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: komt de verwijzing in de tabel van de leden of in de tabel van de teams? Klik daarna door.", "antwoord": "In de tabel van de leden: een kolom team_id." },
-      { "vraag": "Kijk naar de poging met de verwijzing in de tabel teams, bij Dames 1. Wat gaat er mis?", "antwoord": "Dames 1 heeft drie leden, dus je krijgt drie waarden in één cel: '1 en 2 en 3'. Dat past niet in één cel." },
-      { "vraag": "Kijk naar de tabel leden met de kolom team_id. Past het nu wel?", "antwoord": "Ja. Een lid speelt in één team, dus er past één waarde. Yara en Fenna hebben allebei team 1, Sam heeft team 2." },
-      { "vraag": "Een team heeft één trainer, en een trainer kan meerdere teams hebben. In welke tabel zet je dan de verwijzing?", "antwoord": "In de tabel teams, een kolom trainer_id. Een team heeft één trainer, dus één waarde past. Een trainer met twee teams staat gewoon in twee rijen." }
+      {
+        "vraag": "Voorspel eerst: komt de verwijzing in de tabel van de leden of in de tabel van de teams? Klik daarna door.",
+        "antwoord": "In de tabel van de leden: een kolom team_id."
+      },
+      {
+        "vraag": "Kijk naar de poging met de verwijzing in de tabel teams, bij Dames 1. Wat gaat er mis?",
+        "antwoord": "Dames 1 heeft drie leden, dus je krijgt drie waarden in één cel: '1 en 2 en 3'. Dat past niet in één cel."
+      },
+      {
+        "vraag": "Kijk naar de tabel leden met de kolom team_id. Past het nu wel?",
+        "antwoord": "Ja. Een lid speelt in één team, dus er past één waarde. Yara en Fenna hebben allebei team 1, Sam heeft team 2."
+      },
+      {
+        "vraag": "Een team heeft één trainer, en een trainer kan meerdere teams hebben. In welke tabel zet je dan de verwijzing?",
+        "antwoord": "In de tabel teams, een kolom trainer_id. Een team heeft één trainer, dus één waarde past. Een trainer met twee teams staat gewoon in twee rijen."
+      }
     ],
     "kern": "Bij een één-op-veel verband zet je de verwijzing in de tabel van de kant met veel. Daar heeft elke rij maar één waarde nodig."
   },
@@ -41,15 +77,33 @@
     "slug": "veel-op-veel-splitsen",
     "titel": "Veel-op-veel splitsen",
     "begrippen": [
-      { "term": "Entiteit", "uitleg": "Een soort ding waar je gegevens van bewaart, zoals Lid of Toernooi. In het diagram is het een kader." },
-      { "term": "Veel-op-veel", "uitleg": "Een verband waarbij aan allebei de kanten meerdere dingen horen: een lid doet mee aan meerdere toernooien en een toernooi heeft meerdere leden." },
-      { "term": "N", "uitleg": "Staat in een ER-diagram voor veel: meer dan één." }
+      {
+        "term": "Entiteit",
+        "uitleg": "Een soort ding waar je gegevens van bewaart, zoals Lid of Toernooi. In het diagram is het een kader."
+      },
+      {
+        "term": "Veel-op-veel",
+        "uitleg": "Een verband waarbij aan allebei de kanten meerdere dingen horen: een lid doet mee aan meerdere toernooien en een toernooi heeft meerdere leden."
+      },
+      {
+        "term": "N",
+        "uitleg": "Staat in een ER-diagram voor veel: meer dan één."
+      }
     ],
-    "intro": "Een veel-op-veel verband kun je niet met één kolom opslaan: in een cel past maar één waarde. De oplossing is een extra kader tussen de twee. Je ziet de kaders Lid en Toernooi van een volleybalclub, met een veel-op-veel lijn ertussen. Klik op **Volgende** en kijk hoe die ene lijn wordt vervangen.",
+    "intro": "Een veel-op-veel-verband kun je niet met één kolom opslaan: in een cel past maar één waarde. De oplossing is een extra kader tussen de twee. Je ziet hoe de lijn tussen Lid en Toernooi wordt vervangen.",
     "opdrachten": [
-      { "vraag": "Welk nieuw kader komt er, en welk gegeven staat erin?", "antwoord": "Inschrijving, met het gegeven betaald. Dat gegeven hoort bij de combinatie van een lid en een toernooi." },
-      { "vraag": "Hoeveel lijnen heb je nu, en van welk soort is elke lijn?", "antwoord": "Twee. Een lid heeft veel inschrijvingen (één-op-veel) en een toernooi heeft veel inschrijvingen (ook één-op-veel)." },
-      { "vraag": "Waarom is dit handiger dan één veel-op-veel lijn?", "antwoord": "Bij één-op-veel weet je de regel: de verwijzing komt in de tabel van de kant met de N. Dus Inschrijving krijgt de kolommen lid_id en toernooi_id." }
+      {
+        "vraag": "Welk nieuw kader komt er, en welk gegeven staat erin?",
+        "antwoord": "Inschrijving, met het gegeven betaald. Dat gegeven hoort bij de combinatie van een lid en een toernooi."
+      },
+      {
+        "vraag": "Hoeveel lijnen heb je nu, en van welk soort is elke lijn?",
+        "antwoord": "Twee. Een lid heeft veel inschrijvingen (één-op-veel) en een toernooi heeft veel inschrijvingen (ook één-op-veel)."
+      },
+      {
+        "vraag": "Waarom is dit handiger dan één veel-op-veel lijn?",
+        "antwoord": "Bij één-op-veel weet je de regel: de verwijzing komt in de tabel van de kant met de N. Dus Inschrijving krijgt de kolommen lid_id en toernooi_id."
+      }
     ],
     "kern": "Een veel-op-veel verband splits je met een extra kader in het midden. Daarna zijn er twee één-op-veel verbanden, en die kun je in tabellen zetten."
   },
@@ -59,15 +113,33 @@
     "slug": "de-tussentabel",
     "titel": "De tussentabel",
     "begrippen": [
-      { "term": "Tussentabel", "uitleg": "Een extra tabel waarin elke rij één combinatie van twee dingen is, bijvoorbeeld één inschrijving van één lid voor één toernooi." },
-      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Zo wijst lid_id 1 naar het lid met lid_id 1." }
+      {
+        "term": "Tussentabel",
+        "uitleg": "Een extra tabel waarin elke rij één combinatie van twee dingen is, bijvoorbeeld één inschrijving van één lid voor één toernooi."
+      },
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Zo wijst lid_id 1 naar het lid met lid_id 1."
+      }
     ],
-    "intro": "Een lid kan aan meerdere toernooien meedoen en een toernooi heeft meerdere leden. Dat los je op met een tussentabel. Je ziet bovenaan een tabel met leden en een tabel met toernooien, daaronder de tussentabel inschrijvingen. Klik op **Volgende** en lees de tabel rij voor rij.",
+    "intro": "Een lid kan aan meerdere toernooien meedoen en een toernooi heeft meerdere leden. Dat los je op met een tussentabel. Bovenaan staan de leden en de toernooien, daaronder de tussentabel inschrijvingen, die je rij voor rij leest.",
     "opdrachten": [
-      { "vraag": "Welke twee kolommen van inschrijvingen verwijzen naar een andere tabel?", "antwoord": "lid_id en toernooi_id. Ze zijn gekleurd, en elk nummer wijst naar een rij in de tabel leden of toernooien." },
-      { "vraag": "Hoe vaak staat lid 1 (Yara) in de tabel? Klik naar de laatste stap.", "antwoord": "Drie keer: voor elk toernooi waaraan Yara meedoet één rij." },
-      { "vraag": "Waar staat dat Yara de Herfstcup nog niet betaald heeft?", "antwoord": "In de rij met lid_id 1 en toernooi_id 3: betaald is nee." },
-      { "vraag": "Fenna doet nergens aan mee. Hoeveel rijen heeft ze in inschrijvingen?", "antwoord": "Geen. Wie nergens aan meedoet, staat niet in de tussentabel, maar blijft gewoon in de tabel leden staan." }
+      {
+        "vraag": "Welke twee kolommen van inschrijvingen verwijzen naar een andere tabel?",
+        "antwoord": "lid_id en toernooi_id. Ze zijn gekleurd, en elk nummer wijst naar een rij in de tabel leden of toernooien."
+      },
+      {
+        "vraag": "Hoe vaak staat lid 1 (Yara) in de tabel? Klik naar de laatste stap.",
+        "antwoord": "Drie keer: voor elk toernooi waaraan Yara meedoet één rij."
+      },
+      {
+        "vraag": "Waar staat dat Yara de Herfstcup nog niet betaald heeft?",
+        "antwoord": "In de rij met lid_id 1 en toernooi_id 3: betaald is nee."
+      },
+      {
+        "vraag": "Fenna doet nergens aan mee. Hoeveel rijen heeft ze in inschrijvingen?",
+        "antwoord": "Geen. Wie nergens aan meedoet, staat niet in de tussentabel, maar blijft gewoon in de tabel leden staan."
+      }
     ],
     "kern": "Een tussentabel heeft een rij per combinatie. Daarin staan twee verwijzingen, plus eventuele gegevens die bij de combinatie horen."
   },
@@ -77,16 +149,37 @@
     "slug": "van-lijn-naar-tabellen",
     "titel": "Van lijn naar tabellen",
     "begrippen": [
-      { "term": "Verband", "uitleg": "Zo horen twee soorten dingen bij elkaar. Een afdeling bevat bijvoorbeeld boeken." },
-      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer van een rij in een andere tabel." },
-      { "term": "Tussentabel", "uitleg": "Een extra tabel met één rij per combinatie van twee dingen, voor een veel-op-veel verband." },
-      { "term": "N", "uitleg": "Staat in een ER-diagram voor veel: meer dan één." }
+      {
+        "term": "Verband",
+        "uitleg": "Zo horen twee soorten dingen bij elkaar. Een afdeling bevat bijvoorbeeld boeken."
+      },
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een kolom met het nummer van een rij in een andere tabel."
+      },
+      {
+        "term": "Tussentabel",
+        "uitleg": "Een extra tabel met één rij per combinatie van twee dingen, voor een veel-op-veel verband."
+      },
+      {
+        "term": "N",
+        "uitleg": "Staat in een ER-diagram voor veel: meer dan één."
+      }
     ],
-    "intro": "Elke lijn in een ER-diagram wordt in de database iets anders. Je ziet een kleine bibliotheek met drie kaders: Afdeling, Boek en Lid. Een afdeling bevat boeken, en boeken worden door leden geleend. Klik op **Volgende**: bij elke lijn zie je wat er in de tabellen moet komen.",
+    "intro": "Elke lijn in een ER-diagram wordt in de database iets anders. Je ziet een kleine bibliotheek met drie kaders: Afdeling, Boek en Lid. Bij elke lijn zie je wat er in de tabellen moet komen.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: welke lijn is één-op-veel en welke veel-op-veel? Klik daarna door.", "antwoord": "Afdeling en Boek is één-op-veel. Boek en Lid is veel-op-veel: een boek wordt door meer leden geleend en een lid leent meer boeken." },
-      { "vraag": "Wat doe je bij de lijn tussen Afdeling en Boek?", "antwoord": "Je zet een verwijzing in de tabel van de kant met de N. Boek krijgt een kolom afdeling_id." },
-      { "vraag": "Wat doe je bij de lijn tussen Boek en Lid?", "antwoord": "Je maakt een tussentabel met boek_id en lid_id. Een lijn met N aan beide kanten los je nooit met één kolom op." }
+      {
+        "vraag": "Voorspel eerst: welke lijn is één-op-veel en welke veel-op-veel? Klik daarna door.",
+        "antwoord": "Afdeling en Boek is één-op-veel. Boek en Lid is veel-op-veel: een boek wordt door meer leden geleend en een lid leent meer boeken."
+      },
+      {
+        "vraag": "Wat doe je bij de lijn tussen Afdeling en Boek?",
+        "antwoord": "Je zet een verwijzing in de tabel van de kant met de N. Boek krijgt een kolom afdeling_id."
+      },
+      {
+        "vraag": "Wat doe je bij de lijn tussen Boek en Lid?",
+        "antwoord": "Je maakt een tussentabel met boek_id en lid_id. Een lijn met N aan beide kanten los je nooit met één kolom op."
+      }
     ],
     "kern": "Eén-op-veel wordt een verwijzing in de tabel van de N-kant. Veel-op-veel wordt een tussentabel met twee verwijzingen."
   }

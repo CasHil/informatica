@@ -2,62 +2,74 @@
 
 ## Opdracht 1
 
-(T1) Per zoektaak: direct of zoeken, en het kenmerk.
-
-| zoektaak | direct of zoeken? | kenmerk(en) |
+| zoektaak | valt op of zoeken? | kenmerk |
 | --- | --- | --- |
-| Eén rode knop tussen zes grijze | direct | kleur |
-| Eén grote knop tussen zes kleine | direct | grootte |
-| "Verwijder" rood met vierkante hoeken, tussen rood-rond en grijs-vierkant | zoeken | combinatie van kleur en vorm |
-| Het woord "nu" in een alinea | zoeken | geen kenmerk anders (alleen de letters zelf) |
-| Eén knipperend pictogram | direct | beweging |
-| "Contact" tussen alleen blauwe links | zoeken | alle links hebben hetzelfde kenmerk; je zoekt op woord |
+| Eén rode knop tussen zes grijze | valt op | kleur |
+| Eén grote knop tussen zes kleine | valt op | grootte |
+| "Verwijder" rood met vierkante hoeken, tussen rood-rond en grijs-vierkant | zoeken | een combinatie van kleur en vorm |
+| Het woord "nu" in een alinea | zoeken | geen kenmerk is anders, alleen de letters zelf |
+| Eén knipperend pictogram | valt op | beweging |
+| "Contact" tussen alleen blauwe links | zoeken | alle links hebben hetzelfde kenmerk; je zoekt op het woord |
 
-Veelgemaakte fout: "nu" als direct aanmerken omdat het kort is. Kort is geen kenmerk dat opvalt.
+Veelgemaakte fout: "nu" valt op omdat het kort is. Kort is geen kenmerk dat opvalt.
 
 ## Opdracht 2
 
-**a.** (T1) 52 : 2 = 26, dus **26** keer.
+**a.** 52 : 2 = 26, dus **26** keer.
 
-**b.** (R) Je ziet maar ongeveer 1 op 26 van de breedte tegelijk scherp (een klein stuk).
+**b.** Je ziet maar ongeveer 1 op de 26 delen van de breedte tegelijk scherp: een heel klein stuk.
 
-**c.** (R) Je ogen springen en staan steeds even stil (sprong, fixatie). Je brein plakt die beelden tot één beeld, en tijdens een sprong zie je bijna niets.
+**c.** Je ogen springen steeds naar een nieuwe plek (sprong) en staan daar even stil (fixatie). Tijdens een sprong zie je bijna niets, en je brein plakt de beelden van de fixaties aan elkaar tot één beeld.
 
-**d. (vwo)** (T2) Breedte = 2 · 60 · tan(1°) = 120 · 0,017455 = 2,09 cm. Aandeel: 2,09 : 52 = 0,040, dus ongeveer **4%**. Telefoon: 2 · 30 · tan(1°) = 1,05 cm; 7 : 1,05 = 6,7, dus ongeveer **7** keer. Havo rekent met 2 cm (26 keer), vwo met 2,09 cm (bijna 25 keer): beide zeggen "ongeveer 1 op 25". Andere afrondingen zijn goed zolang de redenering klopt.
+## Opdracht 3 (vwo)
 
-## Opdracht 3
+**a.** 2 · 60 · tan(1°) = 120 · 0,017455 = **2,09 cm**.
 
-**a.** (T1) Het label "Huisnummer" staat even ver van het veld erboven (Straat) als van het veld eronder. Je weet niet bij welk veld het hoort.
+**b.** 2,09 : 52 = 0,040, dus ongeveer **4%**.
 
-**b.** (T1) Bijvoorbeeld: label naar eigen veld 0,3 cm; veld naar volgend label 1,2 cm; label naar eigen veld 0,3 cm. Eis: de afstand label tot eigen veld is duidelijk kleiner dan veld tot volgend label (minstens ongeveer twee keer zo klein).
+**c.** 2 · 30 · tan(1°) = 1,05 cm. 7 : 1,05 = 6,7, dus ongeveer **7** keer.
 
-**c. (havo)** (T1) De tekening heeft het label dicht boven zijn eigen veld en een grotere witruimte tussen de paren. Wet: nabijheid.
-
-**c. (vwo)** (T2) Zet de velden die bij elkaar horen in dezelfde kleur (gelijkheid), bijvoorbeeld een gekleurde achtergrond per paar. Nadeel: kleur alleen helpt niet wie kleuren niet goed ziet, en kleur kan afleiden (alles valt dan op).
+Opdracht 2 rekent met 2 cm (26 keer), deze opdracht met 2,09 cm (bijna 25 keer). Allebei komen ze uit op ongeveer 1 op de 25. Een andere afronding is goed als de berekening klopt.
 
 ## Opdracht 4
 
-**a.** (T1) De banner. Kenmerken: beweging en kleur (twee kenmerken, beide opvallend).
+**a.** Bij "Huisnummer". Het label staat even ver van het veld erboven (Straat) als van het veld eronder. Je ziet dus niet bij welk veld het hoort.
 
-**b.** (T2) Het knipperende, oranje stuk trekt de blik naar een proefles, niet naar Inloggen. De knop "Inloggen" is grijs en valt niet op, dus wie wil inloggen moet zoeken.
+**b.** Bijvoorbeeld: label naar eigen veld 0,3 cm, veld naar volgend label 1,2 cm, label naar eigen veld 0,3 cm. Goed als de afstand van een label tot zijn eigen veld duidelijk kleiner is dan de afstand tot het veld erboven, ongeveer twee keer zo klein of meer.
 
-**c.** (T2) Bijvoorbeeld: (1) de knop "Inloggen" een kleur geven die verder nergens gebruikt wordt (kleur); (2) de banner niet laten knipperen, of kleiner maken (beweging weg). Ook goed: "Inloggen" groter dan "Account maken" (grootte).
+**c.** Het label staat dicht boven zijn eigen veld, met meer witruimte tussen de twee paren. De wet is nabijheid.
 
-## Opdracht 5 (vwo)
+**d.** (vwo) Geef de velden die bij elkaar horen dezelfde kleur, bijvoorbeeld een gekleurde achtergrond per paar label en veld. Dat is gelijkheid.
 
-**a.** (I) Als alles geel is, verschilt niets meer van de rest: er is geen kenmerk dat één element onderscheidt. De bezoeker moet zoeken en kijkt waarschijnlijk naar het grootste (de titel). Het model voorspelt dat het opvallen verdwijnt.
+**e.** (vwo) Wie kleuren niet goed ziet, heeft er niets aan. Ook kan kleur afleiden: als alles kleur heeft, valt niets meer op.
 
-**b.** (I) Meestal de knop: dat is wat de webshop wil dat de bezoeker doet. Een element rustig maken: de nieuwsbrief (grijs en klein) of de korting (zonder kleur). Andere keuzes zijn goed als ze onderbouwd zijn.
+## Opdracht 5 (havo)
 
-**c.** (I) Als geel niet te onderscheiden is van grijs, valt de knop niet meer op. Voeg een tweede kenmerk toe: grootte of een duidelijke vorm of rand. (Bron voor het aantal mensen met kleurenzwakte: nakijken; het gaat om ongeveer 1 op 12 mannen.)
+**a.** De banner. Hij knippert en is oranje: beweging en kleur.
 
-## Opdracht 6
+**b.** De knipperende, oranje banner trekt de blik naar de proefles in plaats van naar Inloggen. De knop "Inloggen" is grijs en valt niet op, dus wie wil inloggen, moet zoeken.
 
-(I) Eigen antwoord. Goed is een voorspelling met per nummer een kenmerk (kleur, grootte, beweging, afstand) en een eerlijke vergelijking. Het model voorspelt wat meestal opvalt; afwijkingen komen door wat de buur wil weten.
+**c.** Bijvoorbeeld: geef de knop "Inloggen" een kleur die verder nergens op het scherm staat (kleur), en laat de banner niet meer knipperen (beweging). Ook goed: maak "Inloggen" groter dan "Account maken" (grootte).
+
+## Opdracht 6 (vwo)
+
+**a.** Als alles geel is, verschilt niets meer van de rest. Geen element valt dan nog op, dus de bezoeker moet zoeken. Waarschijnlijk kijkt hij eerst naar het grootste element, de titel.
+
+**b.** Meestal de knop, want dat is wat de webshop wil dat de bezoeker doet. Een andere keuze is goed als de leerling die onderbouwt.
+
+**c.** Bijvoorbeeld de nieuwsbrief (grijs en klein) of de korting (zonder kleur).
+
+**d.** Als geel en grijs er hetzelfde uitzien, valt de gele knop niet meer op.
+
+**e.** Grootte, of een duidelijke vorm of rand. (Ongeveer 1 op de 12 mannen ziet kleuren minder goed. nakijken: bron voor dit getal.)
+
+## Opdracht 7 (extra)
+
+Eigen antwoord. Goed is een voorspelling met bij elk nummer een kenmerk (kleur, grootte, beweging, afstand) en een eerlijke vergelijking met wat de buur nog wist. Het model voorspelt wat meestal opvalt. Wijkt de buur af, dan komt dat vaak door wat die zocht.
 
 ## Exit-ticket
 
-1. (R) Doel 1. Het scherpe plekje is heel klein (ongeveer 2 graden); je ogen springen en staan steeds even stil. Veelgemaakte antwoorden: "je ogen glijden over het scherm" en "je ziet het hele scherm scherp, maar traag".
-2. (T1) Doel 2. Eén kenmerk (kleur of grootte) anders maken, alleen bij die ene knop. Veelgemaakt antwoord: alle vier de knoppen een kleur geven.
-3. (T1) Doel 3. De afstand tot dat veld is kleiner dan tot het andere veld (nabijheid). Veelgemaakte antwoorden: het label groter of in een kleur maken.
-4. (R) De woorden van thema O. Het oog is een biologisch model (hoe het lichaam werkt); opvallen is een cognitief model (hoe het brein informatie verwerkt). Een model is een vereenvoudigd plaatje waarmee je iets voorspelt. Alleen de twee namen goed is genoeg.
+1. Doel 1. Het scherpe plekje is heel klein (ongeveer 2 graden), en je ogen springen en staan steeds even stil. Veelgemaakte antwoorden: "je ogen glijden over het scherm" en "je ziet het hele scherm scherp, maar traag".
+2. Doel 2. Maak één kenmerk anders (kleur of grootte), alleen bij die ene knop. Veelgemaakt antwoord: alle vier de knoppen een kleur geven.
+3. Doel 3. Het label staat dichter bij dat veld dan bij het andere veld (nabijheid). Veelgemaakte antwoorden: het label groter maken of een kleur geven.
+4. Het oog is een biologisch model (hoe het lichaam werkt). Opvallen is een cognitief model (hoe het brein informatie verwerkt). Alleen de twee namen goed is genoeg.

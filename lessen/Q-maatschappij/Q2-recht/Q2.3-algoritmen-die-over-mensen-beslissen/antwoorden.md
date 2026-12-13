@@ -26,7 +26,7 @@ Veelgemaakte fout: "Er tekent iemand, dus nee." Het gaat erom of die mens kan af
 
 ## Opdracht 2
 
-**a.** (T1) De brief beantwoordt geen van de vier vragen. Hij zegt alleen dat er controle komt en dat een score de reden is. Wie besliste staat er niet, de feiten ontbreken, de zwaarte (de grens) ontbreekt, en over wat Yara kan doen staat niets.
+**a.** (T1) Geen enkele. Hij zegt alleen dat er controle komt en dat een score de reden is. Wie besliste staat er niet, de feiten ontbreken, de zwaarte (de grens) ontbreekt, en over wat Yara kan doen staat niets.
 
 **b.** (T1) 3 verhuizingen = 30, wisselend inkomen = 20, wijk Noord = 0, eerder fout = 15. Samen 30 + 20 + 15 = 65 punten. Grens 50, dus controle.
 
@@ -38,7 +38,7 @@ Goed als: wie besliste (mens of systeem), de drie feiten, 65 punten met de grens
 
 Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie Kinderopvangtoeslag (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
 
-**a.** (T2) "Welke feiten telden mee?" en "Hoe zwaar?". Ouders kregen vaak geen duidelijke reden, dus die twee bleven onbeantwoord. Ook goed: "Wat kan ik doen?", als de leerling beredeneert dat zonder reden bezwaar maken lastig is.
+**a.** (T2) "Welke feiten telden mee?" en "Hoe zwaar telde elk feit?". Ouders kregen vaak geen duidelijke reden, dus die twee bleven onbeantwoord. Ook goed: "Wat kan ik doen?", als de leerling beredeneert dat zonder reden bezwaar maken lastig is.
 
 **b.** (T2) Bijvoorbeeld uitleg (ouders kregen geen duidelijke reden) en herstel (ouders moesten grote bedragen terugbetalen en konden dat niet snel herstellen). Ook goed: een mens die echt meekijkt, als de leerling beredeneert dat niemand de score kritisch toetste.
 
@@ -46,9 +46,11 @@ Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationali
 
 ## Opdracht 4
 
-**a.** (T1) Groter. Aan de start is het aandeel van Zuid 5 / (4 + 5) = 55,6%.
+**a.** (T1) 5 / (4 + 5) = 55,6%.
 
-**b.** (T1) Uitvoer:
+**b.** (T1) Groter.
+
+**c.** (T1) Uitvoer:
 
 ```
 1 60.7
@@ -58,7 +60,7 @@ Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationali
 5 66.2
 ```
 
-**c.** (T2) Met 50 en 50 wordt de uitvoer:
+**d.** (T2) Met 50 en 50 wordt de uitvoer:
 
 ```
 1 53.6
@@ -68,9 +70,9 @@ Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationali
 5 51.5
 ```
 
-Het aandeel gaat richting 50%, het echte verschil is nul. Controles moeten dus niet naar de plek gaan waar eerder het meest is gevonden, maar zo verdeeld worden dat het beeld zich kan corrigeren (bijvoorbeeld een deel willekeurig).
+Het aandeel gaat richting 50%: het echte verschil is nul. Controles moeten dus niet naar de plek waar eerder het meest is gevonden, maar zo verdeeld worden dat het beeld zich kan herstellen, bijvoorbeeld voor een deel willekeurig.
 
-**d.** (I) Het systeem ziet alleen wat het heeft gecontroleerd. Waar het meer controleert, vindt het meer, en dat lijkt dan een bewijs dat het gelijk had. Een mens die buiten het systeem kijkt (of een eerlijke willekeurige steekproef) kan dat doorbreken. Het is een voorbeeld van een terugkoppeling die zich versterkt.
+**e.** (I) Het systeem ziet alleen wat het heeft gecontroleerd. Waar het meer controleert, vindt het meer, en dat lijkt dan een bewijs dat het gelijk had. Een mens die buiten het systeem kijkt, of een willekeurige steekproef, kan dat doorbreken. Zo'n kringloop heet een terugkoppeling die zichzelf versterkt.
 
 ## Opdracht 5
 
@@ -84,7 +86,7 @@ Ook goed: een eis dat het systeem een deel van de controles willekeurig verdeelt
 
 ## Opdracht 6
 
-(T2) Antwoorden verschillen per algoritme. Goed: organisatie, doel van het algoritme, en een eerlijke aanduiding van welke van de vier vragen het register beantwoordt (meestal: wie besliste en wat het doet; zelden: hoe zwaar). Nakijken: of het register het gekozen algoritme nog vermeldt.
+(T2) Antwoorden verschillen per algoritme. Goed: de organisatie (a), het doel van het algoritme (b), en eerlijk welke briefvragen het register beantwoordt (c; meestal wie besliste en wat het doet, zelden hoe zwaar). Nakijken: of het register het gekozen algoritme nog vermeldt.
 
 ## Exit-ticket
 

@@ -24,7 +24,7 @@ const klik = computed(() => Math.max(0, $clicks.value ?? 0))
 
 <style>
 .ob { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
-.ob-deel { display: grid; grid-template-columns: 190px 1fr; gap: 10px; font-size: 21px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #EDE5D0; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
+.ob-deel { display: grid; grid-template-columns: 190px 1fr; gap: 10px; font-size: 21px; line-height: 1.25; padding: 10px 14px; border-left: 6px solid var(--c-forest); background: #F3EDDD; border-radius: 0 var(--r-sm) var(--r-sm) 0; opacity: 0; transform: translateY(-6px); transition: opacity 0.4s, transform 0.4s; }
 .ob-deel.is-zicht { opacity: 1; transform: none; }
 .ob-deel b { color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .ob-deel { transition: none; } }

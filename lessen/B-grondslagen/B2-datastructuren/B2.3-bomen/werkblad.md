@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo werkt een zoekboom.** Bij elke knoop ga je naar **links** als je getal kleiner is en naar **rechts** als het groter is. Is er geen knoop meer, dan zit het getal er niet in (zoeken) of komt hier de nieuwe knoop (invoegen).
 
-Zo werkt een zoekboom: bij elke knoop ga je naar **links** als je getal kleiner is en naar **rechts** als het groter is. Is er geen knoop meer, dan zit het getal er niet in (zoeken) of komt hier de nieuwe knoop (invoegen).
+> **Zo tel je stappen.** Een knoop bekijken is **1 stap**, een nieuwe knoop maken is **1 stap**. Zoeken kost dus het aantal knopen dat je bekijkt. Invoegen kost het aantal knopen dat je bekijkt plus 1.
 
-Stappen tellen: een knoop bekijken is **1 stap**, een nieuwe knoop maken is **1 stap**. Zoeken kost dus het aantal knopen dat je bekijkt. Invoegen kost het aantal knopen dat je bekijkt plus 1.
-
-## Opdracht 1: samen een boom bouwen
+## Opdracht 1: bouw samen een boom
 
 Voeg deze getallen in, in deze volgorde, in een lege boom: **40, 20, 60, 10, 30, 50, 70**.
 
@@ -16,15 +14,17 @@ Voeg deze getallen in, in deze volgorde, in een lege boom: **40, 20, 60, 10, 30,
 
 **b.** Voeg 10 en 30 toe.
 
-**c.** Voeg 50 en 70 toe. Noteer wat de wortel is en welke knopen bladeren zijn.
+**c.** Voeg 50 en 70 toe.
+
+**d.** Welke knoop is de wortel? Welke knopen zijn bladeren?
 
 Wortel: ........ Bladeren: ........
 
-Voeg nu 45 in. Schrijf op: bij welke knopen ga je links of rechts, waar komt 45, en hoeveel stappen?
+**e.** Voeg 45 in. Schrijf bij elke knoop op of je links of rechts gaat, waar 45 komt en hoeveel stappen het kost.
 
 .......................................................................................
 
-## Opdracht 2: zoeken en niveaus (havo in de les, vwo huiswerk)
+## Opdracht 2: zoek in de boom en tel de niveaus
 
 Dit is de boom van opdracht 1:
 
@@ -36,7 +36,7 @@ Dit is de boom van opdracht 1:
    10   30  50   70
 ```
 
-**a.** Welke knopen bekijk je bij het zoeken naar 30? En naar 35? En naar 70? Zet erbij of het getal erin zit.
+**a.** Vul de tabel in: welke knopen bekijk je als je 30, 35 en 70 zoekt, en zit het getal in de boom?
 
 | zoek | knopen die je bekijkt | erin? |
 | --- | --- | --- |
@@ -44,9 +44,9 @@ Dit is de boom van opdracht 1:
 | 35 | | |
 | 70 | | |
 
-**b.** Wat is het grootste aantal knopen dat je in deze boom hoeft te bekijken?
+**b.** Hoeveel knopen bekijk je in deze boom hoogstens?
 
-**c.** Elk niveau heeft hoogstens twee keer zoveel knopen als het niveau erboven (1, 2, 4, 8, …). Een boom in balans heeft alle niveaus vol. Hoeveel niveaus heeft een boom in balans met deze aantallen knopen? Hoeveel knopen bekijk je hoogstens?
+**c.** Elk niveau heeft hoogstens twee keer zoveel knopen als het niveau erboven (1, 2, 4, 8, …). Een boom in balans heeft alle niveaus vol. Vul de tabel in voor een boom in balans.
 
 | aantal knopen | niveaus | hoogstens bekijken |
 | --- | --- | --- |
@@ -55,11 +55,11 @@ Dit is de boom van opdracht 1:
 | 31 | | |
 | 1023 | | |
 
-Waar zag je 15 en 4 eerder? Schrijf het op.
+**d.** Bij 15 getallen hoort 4. Waar zag je die twee getallen eerder?
 
-## Opdracht 3: invoegen
+## Opdracht 3: voeg getallen in
 
-Voeg in de boom van opdracht 2 achter elkaar in: **45, 5, 65**. Vul per getal de tabel in.
+**a.** Voeg in de boom van opdracht 2 achter elkaar **45, 5 en 65** in. Vul per getal de tabel in.
 
 | getal | route (40 links of rechts, dan …) | naast welke knoop komt het | stappen |
 | --- | --- | --- | --- |
@@ -67,15 +67,15 @@ Voeg in de boom van opdracht 2 achter elkaar in: **45, 5, 65**. Vul per getal de
 | 5 | | | |
 | 65 | | | |
 
-Hoeveel knopen bekijk je nu hoogstens bij het zoeken?
+**b.** Hoeveel knopen bekijk je nu hoogstens als je zoekt?
 
-## Opdracht 4: de volgorde telt
+## Opdracht 4: verander de volgorde
 
-**a.** Voeg dezelfde zeven getallen nu in van klein naar groot: **10, 20, 30, 40, 50, 60, 70**. Teken de boom. Hoe ziet hij eruit?
+**a.** Voeg dezelfde zeven getallen nu in van klein naar groot: **10, 20, 30, 40, 50, 60, 70**. Teken de boom.
 
-**b.** Hoeveel knopen bekijk je om 70 te vinden? En in de boom van opdracht 1?
+**b.** Hoeveel knopen bekijk je om 70 te vinden, in deze boom en in de boom van opdracht 1?
 
-**c.** (huiswerk) Tel het aantal stappen om alle zeven getallen in te voegen: eerst in de volgorde van opdracht 1, dan van klein naar groot. Noteer per getal het aantal stappen.
+**c.** Tel per getal hoeveel stappen het invoegen kost: in de volgorde van opdracht 1 en van klein naar groot.
 
 | getal | stappen, volgorde van opdracht 1 | stappen, klein naar groot |
 | --- | --- | --- |
@@ -88,13 +88,15 @@ Hoeveel knopen bekijk je nu hoogstens bij het zoeken?
 | 7e getal | | |
 | samen | | |
 
-**d.** Waaraan uit B2.1 doet de boom van onderdeel a denken?
+**d.** Aan welke structuur uit B2.1 doet de boom van a je denken?
 
-**e.** (huiswerk) Hoe moet je de zeven getallen invoegen zodat de boom in balans is? Welke binaire zoekregel uit B1.3 herken je?
+**e.** In welke volgorde moet je de zeven getallen invoegen zodat de boom in balans is?
 
-## Opdracht 5: lijst, boom in balans of scheef? (huiswerk)
+**f.** Welke regel van binair zoeken (B1.3) herken je in die volgorde?
 
-**a.** Vul in: hoeveel stappen kost het in het ergste geval bij 1023 getallen?
+## Opdracht 5: kies een lijst of een boom
+
+**a.** Vul in hoeveel stappen het in het ergste geval kost bij 1023 getallen.
 
 | | gesorteerde lijst | boom in balans | scheve boom |
 | --- | --- | --- | --- |
@@ -103,14 +105,14 @@ Hoeveel knopen bekijk je nu hoogstens bij het zoeken?
 
 Tip: invoegen in een gesorteerde lijst is eerst de plek zoeken (binair zoeken, B1.3) en dan opschuiven zoals in B2.1: in het ergste geval n opschuiven en één neerzetten.
 
-**b.** Kies per situatie een gesorteerde lijst of een boom in balans. Leg uit met stappen.
+**b.** Kies per situatie een gesorteerde lijst of een boom in balans. Leg je keuze uit met stappen.
 
 1. Een woordenlijst wordt één keer ingelezen en daarna een miljoen keer doorzocht. Er komt nooit iets bij.
 2. Een telefoonboek waarin dagelijks 100 nieuwe namen komen (in willekeurige volgorde) en waarin veel gezocht wordt.
 
-**c.** (sneller klaar) Er komen telkens nieuwe getallen binnen, altijd groter dan alle getallen die er al zijn. Welke bouw kies je, een zoekboom of een gesorteerde lijst met `append`? Waarom?
+**c.** (extra) Er komen telkens nieuwe getallen binnen, altijd groter dan alle getallen die er al zijn. Welke bouw kies je, een zoekboom of een gesorteerde lijst met `append`? Waarom?
 
-## Opdracht 6: een boom in Python
+## Opdracht 6: zoek in een boom in Python
 
 ```python
 def maak(waarde, links, rechts):
@@ -134,7 +136,7 @@ def zoek(boom, doel):
 
 `knoop is not None` betekent: `knoop` is niet `None`, er is dus nog een knoop.
 
-**a.** (traceren) Volg `zoek(boom, 50)` met een spoortabel.
+**a.** Volg `zoek(boom, 50)` in de spoortabel.
 
 | ronde | `knoop["waarde"]` | `doel` vergeleken met de waarde | `knoop` wordt |
 | --- | --- | --- | --- |
@@ -142,14 +144,14 @@ def zoek(boom, doel):
 | 2 | | | |
 | 3 | | | |
 
-**b.** (traceren) Wat geven deze regels? Schrijf op wat Python teruggeeft.
+**b.** Schrijf op wat Python bij elke regel teruggeeft.
 
 1. `zoek(boom, 35)`
 2. `boom["links"]["waarde"]`
 3. `boom["rechts"]["links"]["waarde"]`
 4. `boom["links"]["rechts"]["waarde"]`
 
-**c.** (schrijven, vwo) Maak `invoegen(boom, getal)` af: een functie die een nieuw getal op de goede plek in de boom zet. Gelijke getallen mogen naar rechts. Gebruik `maak` om de nieuwe knoop te maken. Schrijf de drie regels in de les op papier. `knoop["links"] is None` betekent: er is links geen kind.
+**c.** (vwo) Maak de functie `invoegen(boom, getal)` af. Die zet een nieuw getal op de goede plek in de boom; gelijke getallen gaan naar rechts. Schrijf op de drie plekken met puntjes de ontbrekende regel. Gebruik `maak` voor de nieuwe knoop. `knoop["links"] is None` betekent: er is links geen kind.
 
 ```python
 def invoegen(boom, getal):
@@ -170,11 +172,11 @@ def invoegen(boom, getal):
                 knoop = ...
 ```
 
-Op de puntjes schrijf je zelf de regel.
+**d.** (vwo) Test je functie op de computer met `invoegen(boom, 45)` en daarna `zoek(boom, 45)`. Wat is nu `boom["rechts"]["links"]["links"]["waarde"]`?
 
-Thuis testen: `invoegen(boom, 45)` en daarna `zoek(boom, 45)`. Wat is nu `boom["rechts"]["links"]["links"]["waarde"]`?
+## Opdracht 7: bereken de diepte (vwo, extra)
 
-## Opdracht 7: de diepte (vwo, extra, met computer, alleen als je recursie kent uit D1.28)
+Je hebt een computer nodig en je kent recursie uit D1.28.
 
 ```python
 def diepte(knoop):
@@ -183,6 +185,8 @@ def diepte(knoop):
     return 1 + max(diepte(knoop["links"]), diepte(knoop["rechts"]))
 ```
 
-**a.** (traceren) Wat geeft `diepte(boom)` voor de boom van opdracht 6, voor en na `invoegen(boom, 45)`?
+**a.** Wat geeft `diepte(boom)` voor de boom van opdracht 6, voor en na `invoegen(boom, 45)`?
 
-**b.** (uitleggen) Bouw met `invoegen` de scheve boom van opdracht 4a (10, 20, 30, 40, 50, 60, 70). Wat geeft `diepte` nu? Wat betekent die uitkomst voor het aantal stappen bij zoeken?
+**b.** Bouw met `invoegen` de scheve boom van opdracht 4a (10, 20, 30, 40, 50, 60, 70). Wat geeft `diepte` nu?
+
+**c.** Wat zegt die uitkomst over het aantal stappen bij zoeken?

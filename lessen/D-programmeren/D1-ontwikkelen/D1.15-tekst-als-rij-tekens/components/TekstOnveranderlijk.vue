@@ -68,26 +68,26 @@ const delen = computed(() => TEKST.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter
 <style scoped>
 .to { width: 100%; max-width: 880px; }
 .to-boven { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
-.to-code { background: rgb(27 31 28 / 0.04); border-radius: 14px; padding: 10px 12px; min-height: 190px; }
+.to-code { background: rgb(31 29 82 / 0.04); border-radius: 14px; padding: 10px 12px; min-height: 190px; }
 .to-regel { padding: 3px 8px; border-radius: 8px; border: 2px solid transparent; }
 .to-regel code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 17px; white-space: pre-wrap; overflow-wrap: anywhere; background: none; padding: 0; }
 .to-regel.is-nu { background: #f9e08b; border-color: #c99700; }
 .to-regel.is-fout { background: #f6c9c4; border-color: #d62828; }
-.to-fout { margin: 8px 0 0; padding: 8px 10px; border-radius: 8px; background: #1b1f1c; color: #ff9d94; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+.to-fout { margin: 8px 0 0; padding: 8px 10px; border-radius: 8px; background: #1f1d52; color: #ff9d94; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
 .to-geheugen { display: flex; flex-direction: column; gap: 22px; padding-top: 6px; }
 .to-rij { display: flex; align-items: center; gap: 12px; transition: opacity 300ms ease; }
 .to-rij.is-weg { opacity: 0; }
 .to-naam { width: 56px; font-size: 15px; font-weight: 700; }
 .to-vakken { display: flex; gap: 6px; }
-.to-vak { position: relative; width: 52px; height: 56px; border: 3px solid #1e3a2b; border-radius: 8px; background: #fffdf6; display: flex; align-items: center; justify-content: center; transition: background 250ms ease, border-color 250ms ease; }
+.to-vak { position: relative; width: 52px; height: 56px; border: 3px solid #1f1d52; border-radius: 8px; background: #fffdf6; display: flex; align-items: center; justify-content: center; transition: background 250ms ease, border-color 250ms ease; }
 .to-vak b { font-size: 26px; font-family: ui-monospace, Menlo, Consolas, monospace; }
-.to-vak i { position: absolute; bottom: -22px; font-style: normal; font-size: 14px; color: #625f55; }
+.to-vak i { position: absolute; bottom: -22px; font-style: normal; font-size: 14px; color: #5f5d84; }
 .to-vak.is-fout { border-color: #d62828; background: #f6c9c4; animation: to-wiebel 400ms ease 2; }
 .to-vak.is-nieuw { background: #f2b705; }
-.to-vak.is-stuk { background: #b8cfb0; }
+.to-vak.is-stuk { background: #d6d3e8; }
 @keyframes to-wiebel { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 p.to-tekst { margin: 28px 0 0; font-size: 20px; line-height: 1.4; min-height: 4.2em; }
-p.to-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(27 31 28 / 0.08); border-radius: 5px; padding: 1px 5px; }
+p.to-tekst code { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 0.9em; background: rgb(31 29 82 / 0.08); border-radius: 5px; padding: 1px 5px; }
 @media (prefers-reduced-motion: reduce) { .to-vak, .to-rij { transition: none; animation: none !important; } }
 @media (max-width: 640px) { .to-boven { grid-template-columns: 1fr; } p.to-tekst { font-size: 17px; } }
 @container dia (max-width: 700px) {

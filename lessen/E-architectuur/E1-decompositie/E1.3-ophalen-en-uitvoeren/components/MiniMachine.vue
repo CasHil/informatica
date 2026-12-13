@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De oefenmachine van E1.3: een verzonnen processor met één accumulator (A), een
+ * De oefenmachine van E1.3: een kleine processor met één accumulator (A), een
  * programmateller en zes opdrachten (LAAD, TEL, AFTREK, BEWAAR, SPRING, STOP).
  * Opdrachten en gegevens staan in hetzelfde geheugen (12 cellen).
  *
@@ -148,7 +148,7 @@ const kaart = [
 .mm-breed { flex: 1; }
 .mm-breed span.mm-ir { min-width: 190px; font-family: var(--f-mono); justify-content: flex-start; }
 .mm-fases { position: absolute; right: 14px; bottom: -34px; display: flex; gap: 8px; }
-.mm-fases b { font-size: 20px; padding: 2px 12px; border-radius: var(--r-sm); background: transparent; color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
+.mm-fases b { font-size: 20px; padding: 2px 12px; border-radius: var(--r-sm); background: transparent; color: #5F5D84; outline: 2px dashed #5F5D84; outline-offset: -2px; }
 .mm-fases b.is-nu { background: var(--c-sunflower); color: var(--c-ink); outline: none; }
 .mm-rij { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 44px; }
 .mm-kolom { display: flex; flex-direction: column; align-items: center; }

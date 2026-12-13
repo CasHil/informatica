@@ -1,42 +1,44 @@
 # Antwoorden UX1.1: Wat voel je bij een app?
 
-## Opdracht 1 (T1)
+## Opdracht 1
 
 De vier verschillen en een voorbeeldgevoel (leerlingen mogen andere woorden gebruiken, als het maar een gevoel is):
 
 | Verschil | A (Zadel) | B (Rit) |
 | --- | --- | --- |
 | Aanhef | "Hoi Noor!": persoonlijk, uitgenodigd | "Fiets reserveren": zakelijk, neutraal |
-| Kleur en vorm | zacht, rond, groen: vriendelijk | strak, hoekig, donker: serieus |
+| Kleur en vorm | zacht, rond, lichtpaars: vriendelijk | strak, hoekig, donker: serieus |
 | Foutmelding | "Pech, ...": meegeleefd, minder streng | "Niet beschikbaar ...": kil, helder |
 | Bevestiging | vinkje en "Gelukt!": beloond, blij | "Reservering opgeslagen.": rustig, afgerond |
 
 Let op: een leerling die "A is beter" schrijft, noemt een oordeel. Vraag: "Wat voel je dan?". De boodschap van de foutmelding is in beide apps gelijk; het gaat om de woorden, niet om de inhoud.
 
-## Opdracht 2 (T1)
+## Opdracht 2
+
+**a.** (T1)
 
 | Klacht | Antwoord | Reden |
 | --- | --- | --- |
-| a | bruikbaarheid | Je ziet niet wat er gebeurt: "Wat gebeurt er nu?" (F1.1) |
-| b | gebruikerservaring | Alles kan werken; het gaat om hoe het voelt |
-| c | bruikbaarheid | Te veel stappen voor één doel |
-| d | gebruikerservaring | Een gevoel (blij) door een ontwerpkeuze (het geluid) |
-| e | bruikbaarheid | Fouten voorkomen: twee knoppen die op elkaar lijken |
-| f | gebruikerservaring | Een gevoel (zenuwachtig) dat wel invloed heeft op wat je durft te doen |
+| 1 | bruikbaarheid | Je ziet niet wat er gebeurt: "Wat gebeurt er nu?" (F1.1) |
+| 2 | gebruikerservaring | Alles kan werken; het gaat om hoe het voelt |
+| 3 | bruikbaarheid | Te veel stappen voor één doel |
+| 4 | gebruikerservaring | Een gevoel (blij) door een ontwerpkeuze (het geluid) |
+| 5 | bruikbaarheid | Fouten voorkomen: twee knoppen die op elkaar lijken |
+| 6 | gebruikerservaring | Een gevoel (zenuwachtig) dat wel invloed heeft op wat je durft te doen |
 
-Twijfelgeval: f kan ook een bruikbaarheidsprobleem worden, als de leerling door het gevoel niets durft te doen. Goed antwoord: "Het begint als gevoel, maar het gevolg is dat je je doel niet bereikt." Gebruikerservaring en bruikbaarheid raken elkaar; de vraag is waar de klacht begint. Voor een goede uitleg is geen vast antwoord nodig; kijk of de leerling het gevoel en het doel scheidt.
+**b.** (I) Twijfelgeval: klacht 6 kan ook een bruikbaarheidsprobleem worden, als de leerling door het gevoel niets durft te doen. Goed antwoord: "Het begint als gevoel, maar het gevolg is dat je je doel niet bereikt." Gebruikerservaring en bruikbaarheid raken elkaar; de vraag is waar de klacht begint. Voor een goede uitleg is geen vast antwoord nodig; kijk of de leerling het gevoel en het doel scheidt.
 
 ## Opdracht 3
 
-**Drie ontwerpkeuzes en het verwacht effect** (T2). Mogelijke ontwerpkeuzes: rustige, lichte kleuren; één vraag per scherm; grote letters; kalme, korte zinnen zonder uitroeptekens; geen geluid en geen bewegende plaatjes; steeds zichtbaar waar je bent en hoeveel stappen er nog zijn; tijd om te lezen (niets verdwijnt vanzelf).
+**a.** (T2) Mogelijke ontwerpkeuzes: rustige, lichte kleuren; één vraag per scherm; grote letters; kalme, korte zinnen zonder uitroeptekens; geen geluid en geen bewegende plaatjes; steeds zichtbaar waar je bent en hoeveel stappen er nog zijn; tijd om te lezen (niets verdwijnt vanzelf).
 
-Voorbeeld verwacht effect: "Ik verwacht dat één vraag per scherm bij ouderen een gevoel van rust geeft." Controleer de vorm: keuze, bij wie, gevoel.
+**b.** (T2) Voorbeeld: "Ik verwacht dat één vraag per scherm bij ouderen een gevoel van rust geeft." Controleer de vorm: keuze, bij wie, gevoel.
 
-Niet goed: "Ik maak een mooie app" (geen keuze), "Ouderen zijn dan blij" (geen keuze, andere gevoel dan gevraagd), "Felle kleuren" (past niet bij rust).
+Niet goed bij a en b: "Ik maak een mooie app" (geen keuze), "Ouderen zijn dan blij" (geen keuze, andere gevoel dan gevraagd), "Felle kleuren" (past niet bij rust).
 
-**Waarom verwachten en niet beloven** (I): de gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden.
+**c.** (I) de gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden.
 
-## Opdracht 4 (vwo)
+## Opdracht 4
 
 **a.** (T1) Daan: waarschijnlijk beloond, trots. Een kleine stap voelt als een succes.
 
@@ -46,9 +48,9 @@ Niet goed: "Ik maak een mooie app" (geen keuze), "Ouderen zijn dan blij" (geen k
 
 **d.** (I) Een goed antwoord noemt: twee groepen (bijvoorbeeld 20 beginners en 20 mensen die al lang sparen), dezelfde melding, daarna dezelfde vraag ("Hoe voelde je je bij deze melding? Geef een cijfer van 1 tot 5") en de gemiddelden of verdelingen vergelijken. Een eerlijke toets laat beide groepen dezelfde taak doen. Voorbeeld van een te zwakke aanpak: alleen aan Sara vragen, want dan heb je geen vergelijking.
 
-## Opdracht 5 (huiswerk) (T2)
+## Opdracht 5
 
-Eigen antwoorden. Controleer per keten:
+(T2) Eigen antwoorden. Controleer bij a per rij en bij b de vorm:
 
 - Staat er een ontwerpkeuze die de ontwerper kan veranderen (dus geen "de app is mooi")?
 - Is het effect een gevoel of reactie en geen oordeel?
@@ -69,9 +71,9 @@ Veelgemaakte foute antwoorden: een oordeel zonder keuze ("de app is leuk"); een 
 
 Veelgemaakte foute antwoorden: een keuze die "leuk" is maar niet rustig (een grapje, een geluidje, felle kleuren); alleen een gevoel noemen ("dat het rustig is") zonder keuze.
 
-**4.** Wat de leerling nog niet snapt. Sorteer en kijk of er een patroon is voor UX1.2. Geen label: dit is geen toetsvraag.
+**4.** Eigen antwoord, zonder label.
 
-## Antwoorden op de controlemomenten
+## Bij de slides
 
 | Moment | Goed | Opmerking |
 | --- | --- | --- |

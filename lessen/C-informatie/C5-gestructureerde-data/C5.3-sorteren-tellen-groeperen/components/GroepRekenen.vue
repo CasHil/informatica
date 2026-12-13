@@ -90,10 +90,10 @@ const zin = computed(() => {
 .gr-groep { background: #fff; border: 1px solid #e6dec9; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
 .gr-naam { font-weight: 700; color: var(--c-forest); font-size: 16px; }
 .gr-chips { display: flex; flex-wrap: wrap; gap: 5px; min-height: 108px; align-content: flex-start; }
-.gr-chip { background: var(--c-sage); color: var(--c-forest-deep, #12261b); border-radius: 6px; padding: 2px 7px; border: 1px solid transparent; font-size: 15px; font-variant-numeric: tabular-nums; transition: color 0.4s, background 0.3s; }
-.gr-chips.is-samen .gr-chip { background: transparent; color: #625F55; border: 1px dashed #625F55; }
+.gr-chip { background: var(--c-sage); color: var(--c-forest-deep, #15133a); border-radius: 6px; padding: 2px 7px; border: 1px solid transparent; font-size: 15px; font-variant-numeric: tabular-nums; transition: color 0.4s, background 0.3s; }
+.gr-chips.is-samen .gr-chip { background: transparent; color: #5F5D84; border: 1px dashed #5F5D84; }
 .gr-chip.is-wint { background: var(--c-sunflower); color: var(--c-ink); font-weight: 700; }
-.gr-chip.is-weg { background: transparent; color: #625F55; border: 1px dashed #625F55; text-decoration: line-through; }
+.gr-chip.is-weg { background: transparent; color: #5F5D84; border: 1px dashed #5F5D84; text-decoration: line-through; }
 .gr-uit { min-height: 56px; display: flex; align-items: baseline; gap: 10px; border-top: 2px solid var(--c-sage); padding-top: 6px; }
 .gr-fn { font-family: var(--f-mono, monospace); font-size: 15px; color: var(--c-moss); font-weight: 700; }
 .gr-getal { font-size: 34px; font-weight: 800; color: var(--c-forest); font-variant-numeric: tabular-nums; }

@@ -2,37 +2,42 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Opdracht 1: een korter schrift verzinnen
+## Opdracht 1: schrijf 24 bits korter
 
 Dit zijn 24 bits:
 
-`000111100011101000101011`
+`000111110001110101010010`
 
-**a.** Schrijf ze korter op, in een schrift dat je zelf verzint. Je tafelgenoot moet het kunnen terugzetten naar de 24 bits.
+**a.** Bedenk een korter schrift en schrijf de bits daarin op. Je tafelgenoot moet ze kunnen terugzetten naar de 24 bits.
 
-**b.** Hoeveel verschillende groepjes van vier bits bestaan er? (Denk aan C4.1: 2 tot de macht n.)
+**b.** Hoeveel verschillende groepjes van vier bits bestaan er?
 
-**c.** Je schrijft elk groepje van vier bits als een gewoon getal. Wat gaat er mis als je die getallen zonder spaties achter elkaar zet?
+**c.** Je schrijft elk groepje van vier bits als gewoon getal en zet de getallen zonder spaties achter elkaar. Wat gaat er mis?
 
-## Opdracht 2: samen omzetten
+## Opdracht 2: omzetten naar hex
 
-Zo werkt het: zet elk groepje van vier bits om met de kaarten 8, 4, 2, 1 en zoek het teken erbij.
+Zet elk groepje van vier bits om met de kaarten 8, 4, 2 en 1, en zoek het teken erbij.
 
 | decimaal | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **hex** | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C | D | E | F |
 
-**a.** Zet 10110011 om naar hex. Groepjes: ........ en ........
+**a.** Zet 10110011 om naar hex.
 
-**b.** Zet het decimale getal 90 om naar hex. Reken: `90 // 16` is ........ en `90 % 16` is ........
+Groepjes: ........ en ........  Hex: ........
 
-**c.** Een kleurcode is `#3C7A00`. Het rode deel is 3C, het groene deel is 7A, het blauwe deel is 00. Hoeveel groen zit er in de kleur (decimaal)?
+**b.** Zet 90 om naar hex.
 
-## Opdracht 3: omzetten (havo en vwo)
+`90 // 16` is ........ en `90 % 16` is ........  Hex: ........
+
+**c.** In de kleurcode `#3C7A00` is 3C het rode deel, 7A het groene deel en 00 het blauwe deel. Hoeveel groen zit erin (decimaal)?
+
+## Opdracht 3: omzetten
 
 Schrijf je tussenstappen op. Controleer elk antwoord door terug te rekenen.
+
+- Havo: maak a1 tot en met a3, b1 en b2, c2 en c3, d1 en d2.
+- Vwo: maak c en d helemaal.
 
 **a.** Zet om naar hex:
 
@@ -41,7 +46,7 @@ Schrijf je tussenstappen op. Controleer elk antwoord door terug te rekenen.
 3. 11111111
 4. 10000001
 
-**b.** Zet om naar bits (acht bits per twee hextekens):
+**b.** Zet om naar bits:
 
 1. 7C
 2. E1
@@ -61,29 +66,29 @@ Schrijf je tussenstappen op. Controleer elk antwoord door terug te rekenen.
 3. 255
 4. 171
 
-Havo maakt van elk onderdeel twee tot drie nummers (a: 1 tot en met 3, b: 1 en 2, c: 2 en 3, d: 1 en 2). Vwo maakt 3d helemaal en slaat 3a en 3b over als opdracht 2 goed ging.
+## Opdracht 4: kleurcodes lezen
 
-## Opdracht 4: kleurcodes lezen (havo en vwo)
+Een kleurcode is `#RRGGBB`: twee tekens rood, twee tekens groen, twee tekens blauw.
 
-**a.** Vul de tabel in. Een kleurcode is `#RRGGBB`: twee tekens rood, twee tekens groen, twee tekens blauw.
+**a.** Vul de tabel in.
 
 | code | rood | groen | blauw |
 | --- | --- | --- | --- |
 | #FF8000 | | | |
 | #0A141E | | | |
-| #F5EFE0 | | | |
+| #FBF7EC | | | |
 
-**b.** Wat is de code als er van alle drie 0 is? En als er van alle drie 255 is?
+**b.** Wat is de code als rood, groen en blauw alle drie 0 zijn? En als ze alle drie 255 zijn?
 
-**c.** Je wilt een kleur met rood 30, groen 58 en blauw 43 opslaan. Wat is de kleurcode? (Kijk eens naar opdracht 1.)
+**c.** Wat is de kleurcode bij rood 31, groen 29 en blauw 82? Vergelijk met opdracht 1.
 
-**d.** Een kleurcode is altijd zes tekens lang. Leg uit waarom, met het woord byte.
+**d.** Leg uit waarom een kleurcode altijd zes tekens lang is. Gebruik het woord byte.
 
-## Opdracht 5: Python rekent mee (huiswerk, computer nodig)
+## Opdracht 5: controleer met Python
 
-Reken eerst zelf, controleer dan met Python.
+Reken eerst zelf. Gebruik Python daarna om te controleren.
 
-**a.** (traceren) Voorspel de uitvoer. Draai het daarna.
+**a.** Voorspel wat dit programma print. Draai het daarna.
 
 ```python
 print(hex(200))
@@ -92,9 +97,9 @@ print(0xC8)
 print(hex(255))
 ```
 
-**b.** (schrijven) Controleer je antwoorden van opdracht 3c en 3d met `int("1A", 16)` en `hex(45)`. Let op: Python schrijft de letters klein en zet `0x` ervoor.
+**b.** Controleer je antwoorden van opdracht 3c en 3d met `int("1A", 16)` en `hex(45)`. Python schrijft de letters klein en zet `0x` ervoor.
 
-**c.** (vwo, schrijven) Vul de functie aan zodat `kleurcode(30, 58, 43)` de tekst `"#1E3A2B"` teruggeeft. De functie `hexbyte` gebruik je voor elk van de drie delen.
+**c.** (vwo) Vul de functie aan, zodat `kleurcode(31, 29, 82)` de tekst `"#1F1D52"` teruggeeft.
 
 ```python
 CIJFERS = "0123456789ABCDEF"
@@ -107,19 +112,23 @@ def hexbyte(getal):
 def kleurcode(rood, groen, blauw):
     return "#" + hexbyte(rood) + ........ + ........
 
-print(kleurcode(30, 58, 43))
+print(kleurcode(31, 29, 82))
 ```
 
 ## Opdracht 6: waarom zestien? (vwo)
 
 **a.** Zet om naar decimaal: 1FF, 100 en ABC. Bij drie hextekens telt de linkse plek 256 keer.
 
-**b.** Een byte is 8 bits. Waarom past dat precies in twee hextekens? Zou het ook precies passen als je groepjes van 3 bits nam? Of van 5 bits?
+**b.** Leg uit waarom een byte van 8 bits precies in twee hextekens past.
 
-**c.** Hoeveel hextekens heb je nodig voor 16 bits? En voor 32 bits? Hoeveel verschillende waarden passen in `n` hextekens (een formule met 16)?
+**c.** Zou dat ook lukken met groepjes van 3 bits, of van 5 bits? Leg uit.
 
-## Opdracht 7: extra, hex in het wild
+**d.** Hoeveel hextekens heb je nodig voor 16 bits? En voor 32 bits?
 
-**a.** Een netwerkkaart heeft een adres van 48 bits. Dat adres wordt als hexadecimale tekens geschreven. Uit hoeveel tekens bestaat het?
+**e.** Hoeveel verschillende waarden passen in n hextekens? Schrijf een formule.
 
-**b.** Het rode deel van `#FF0000` is FF. Waarom is FF het grootste rode deel dat een kleurcode kan hebben? Reken het uit met bits.
+## Opdracht 7: hex in het wild (extra)
+
+**a.** Een netwerkkaart heeft een adres van 48 bits, geschreven in hex. Uit hoeveel tekens bestaat het?
+
+**b.** Het rode deel van `#FF0000` is FF. Leg met bits uit waarom FF het grootste rode deel is.

@@ -2,7 +2,7 @@
 
 Alle code is uitgevoerd met Python 3.11, 3.12 en 3.13. Bij programma's met toeval staat één mogelijke uitvoer, en erbij wat altijd moet kloppen.
 
-## Ontdekken: drie wensen
+## Opdracht 1
 
 **a.** (T2) `winnaar = random.choice(namen)`
 
@@ -18,7 +18,7 @@ Veel leerlingen schrijven hier `namen = random.shuffle(namen)`. Dat is fout, en 
 
 Veelgemaakte fouten: de bibliotheek weglaten (`choice(namen)`), de functie en de bibliotheek omdraaien (`choice.random(namen)`), de uitkomst van `choice` niet opvangen.
 
-## Opdracht 1
+## Opdracht 2
 
 **a.** (T1) `worp = random.randint(1, 6)`
 
@@ -43,7 +43,7 @@ winnaar = random.choice(namen)
 
 **d.** (T1) `random.shuffle`. Hij zet de lijst die je hem geeft in een willekeurige volgorde. Je vangt dus niets op: je schrijft `random.shuffle(namen)` en gebruikt daarna `namen`.
 
-## Opdracht 2
+## Opdracht 3
 
 **a.** (T1) Eén mogelijke uitvoer: `Aan de beurt: Daan`. Bij elke uitvoering kan er een andere naam staan, en soms twee keer achter elkaar dezelfde. Dat is toeval, geen fout.
 
@@ -79,19 +79,19 @@ Veelgemaakte fouten: `random.randint(1, 11)` (uit gewoonte van `range`; dan kan 
 
 Je test zo'n programma door het een paar keer uit te voeren en elke keer deze dingen na te lopen.
 
-## Opdracht 3
+## Opdracht 4
 
 **a.** (T1) Python 3.11: `NameError: name 'math' is not defined`. Python 3.12 en nieuwer zet erachter: `. Did you forget to import 'math'?`. Reparatie: bovenaan `import math`. Uitvoer daarna: `5.0`.
 
 **b.** (T1) `NameError: name 'randint' is not defined`. De bibliotheek is wel geïmporteerd, maar Python kent alleen de naam `random`; de functie zit daarin. Reparatie: `worp = random.randint(1, 6)`. Uitvoer daarna: een getal van 1 tot en met 6.
 
-**c.** (T1) `AttributeError: module 'random' has no attribute 'randit'. Did you mean: 'randint'?` Een tikfout in de naam van de functie. Python zegt dat de bibliotheek ("module") `random` geen `randit` heeft en stelt de goede naam voor. Reparatie: `randint`.
+**c.** (T1) `AttributeError: module 'random' has no attribute 'randit'. Did you mean: 'randint'?` Een tikfout in de naam van de functie. Python zegt dat de bibliotheek ("module") `random` geen `randit` heeft en stelt de goede naam voor. Python 3.15 zegt het anders: `Did you mean '.randint' instead of '.randit'?`. Reparatie: `randint`.
 
 **d.** (I) Het programma print `None`. `random.shuffle` schudt de lijst en geeft niets terug; door `kaarten =` gaat die `None` in het vakje en ben je de geschudde lijst kwijt. Reparatie: de regel wordt `random.shuffle(kaarten)`. Uitvoer daarna: de drie kaarten in een willekeurige volgorde, bijvoorbeeld `['heer', 'aas', 'vrouw']`.
 
 Wat de vier laten zien: lees de laatste regel van de foutmelding. Het woord tussen aanhalingstekens is de naam die Python niet kent. En een programma zonder foutmelding kan toch fout zijn.
 
-## Opdracht 4
+## Opdracht 5
 
 **a.** (T1) Naam: `gooi`. Erin: niets. Eruit: een heel getal van 1 tot en met 6 (het aantal ogen).
 
@@ -102,9 +102,9 @@ Wat de vier laten zien: lees de laatste regel van de foutmelding. Het woord tuss
 Dubbel na 1 keer gooien
 ```
 
-3 is handig omdat beide dobbelstenen dan meteen gelijk zijn: de lus stopt na één ronde, en je ziet dat het hoofdprogramma werkt. Bij een voorlopige versie die steeds iets anders teruggeeft, zou je dat niet kunnen controleren.
+**c.** (I) 3 is handig omdat beide dobbelstenen dan meteen gelijk zijn: de lus stopt na één ronde, en je ziet dat het hoofdprogramma werkt. Bij een voorlopige versie die steeds iets anders teruggeeft, zou je dat niet kunnen controleren.
 
-**c.** (T1)
+**d.** (T1)
 
 ```python
 # Gooit één dobbelsteen en geeft het aantal ogen terug.
@@ -125,22 +125,17 @@ Het aantal keer gooien verschilt per uitvoering. Gemiddeld is het 6 keer.
 
 Veelgemaakte fouten: `random.randint(1, 6)` (werkt, maar gebruikt de constante niet), `random.randint(0, ZIJDEN)` (dan kan er 0 uitkomen), `print` in plaats van `return` (de lus stopt dan meteen: `None` is gelijk aan `None`).
 
-**d.** (R) De `import`, de constante, de functie, het hoofdprogramma.
+**e.** (R) De `import`, de constante, de functie, het hoofdprogramma.
 
-**e.** (I) Drie van deze:
+**f.** (T2) Eén regel: `ZIJDEN = 20`.
 
-- elk getal is een heel getal van 1 tot en met 6;
-- op de laatste regel met twee getallen zijn de getallen gelijk, op alle regels daarvoor niet;
-- het aantal in de slotzin is gelijk aan het aantal regels met worpen;
-- het aantal is minstens 1.
+**g.** (T2) Langer: de kans op dubbel is 1 op 20 in plaats van 1 op 6, dus gemiddeld 20 keer gooien.
 
-**f.** (T2) Eén regel: `ZIJDEN = 20`. Het spel duurt langer: de kans op dubbel is 1 op 20 in plaats van 1 op 6, dus gemiddeld 20 keer gooien.
-
-## Opdracht 5
+## Opdracht 6
 
 **a.** (T2) `187`. Narekenen: 20 dagen in januari na de 11e, dan 28 + 31 + 30 + 31 + 30 en 17 dagen in juli.
 
-Tot je verjaardag, bijvoorbeeld voor iemand die op 3 oktober jarig is:
+**b.** (T2) Bijvoorbeeld voor iemand die op 3 oktober jarig is:
 
 ```python
 import datetime
@@ -153,21 +148,21 @@ print(verschil.days)
 
 Het jaartal zelf intypen (`datetime.date(2027, 10, 3)`) is ook goed. Is de verjaardag dit jaar al geweest, dan komt er een negatief getal uit en moet het jaartal één hoger.
 
-**b.** (I) Na `from random import randint` kent Python de naam `randint` zelf, en niet de naam `random`. Voordeel: de aanroep is korter. Nadeel: aan de regel `randint(1, 6)` zie je niet meer uit welke bibliotheek de functie komt, en als je zelf een functie `randint` maakt, verdringt de ene de andere. In deze cursus gebruiken we `import random`.
+**c.** (I) Na `from random import randint` kent Python de naam `randint` zelf, en niet de naam `random`. Voordeel: de aanroep is korter. Nadeel: aan de regel `randint(1, 6)` zie je niet meer uit welke bibliotheek de functie komt, en als je zelf een functie `randint` maakt, verdringt de ene de andere. In deze cursus gebruiken we `import random`.
 
-**c.** (I) Bij `import random` zoekt Python eerst in de map van het programma zelf. Daar staat een bestand `random.py`: het eigen programma. Python importeert dat, in plaats van de bibliotheek. In het eigen programma bestaat geen functie `choice`. De oplossing is het bestand een andere naam geven.
+**d.** (I) Bij `import random` zoekt Python eerst in de map van het programma zelf. Daar staat een bestand `random.py`: het eigen programma. Python importeert dat, in plaats van de bibliotheek. In het eigen programma bestaat geen functie `choice`. De oplossing is het bestand een andere naam geven.
 
 De foutmelding in Python 3.11 en 3.12: `AttributeError: partially initialized module 'random' has no attribute 'choice' (most likely due to a circular import)`. Python 3.13 zegt wat er aan de hand is: `module 'random' has no attribute 'choice' (consider renaming '...random.py' since it has the same name as the standard library module named 'random' and prevents importing that standard library module)`.
 
-**d.** (T2) `help(random.choice)` laat zien: `choice(seq) method of random.Random instance` en daaronder de zin `Choose a random element from a non-empty sequence.` Vertaald: kies een willekeurig element uit een rij die niet leeg is. Een lege lijst mag dus niet. `random.choice([])` geeft `IndexError: Cannot choose from an empty sequence`.
+**e.** (T2) `help(random.choice)` laat zien: `choice(seq) method of random.Random instance` en daaronder de zin `Choose a random element from a non-empty sequence.` Vertaald: kies een willekeurig element uit een rij die niet leeg is. Een lege lijst mag dus niet. In sommige editors sluit je het hulpscherm met de toets `q`.
 
-In sommige editors sluit je het hulpscherm met de toets `q`.
+**f.** (T1) `IndexError: Cannot choose from an empty sequence`.
 
-## Opdracht 6
+## Opdracht 7
 
-(T2) Bovenaan het programma, boven de functies: `import random`. In het hoofdprogramma, na de lijst met vragen en vóór `score = speel_quiz(vragen)`: `random.shuffle(vragen)`.
+**a.** (T2) Bovenaan het programma, boven de functies: `import random`. In het hoofdprogramma, na de lijst met vragen en vóór `score = speel_quiz(vragen)`: `random.shuffle(vragen)`.
 
-De `import` staat bovenaan omdat dat de vaste opbouw is. Het schudden staat vóór de aanroep van `speel_quiz` omdat de vragen geschud moeten zijn voordat de eerste vraag gesteld wordt, en na de lijst omdat het vakje `vragen` moet bestaan. Niet `vragen = random.shuffle(vragen)`: dan krijgt `speel_quiz` de waarde `None` en volgt een `TypeError` bij de `for`.
+**b.** (I) De `import` staat bovenaan omdat dat de vaste opbouw is. Het schudden staat vóór de aanroep van `speel_quiz` omdat de vragen geschud moeten zijn voordat de eerste vraag gesteld wordt, en na de lijst omdat het vakje `vragen` moet bestaan. Niet `vragen = random.shuffle(vragen)`: dan krijgt `speel_quiz` de waarde `None` en volgt een `TypeError` bij de `for`.
 
 ## Controlemomenten in de les
 
@@ -177,7 +172,7 @@ De `import` staat bovenaan omdat dat de vaste opbouw is. Het schudden staat vó�
 | 1 (slide 8) | B: `math.sqrt(16)`, uitkomst `4.0` |
 | 2 (slide 10) | D: 1 tot en met 6 |
 | 3 (slide 12) | B: `None` |
-| 4 (slide 13) | `winnaar = random.choice(namen)` |
+| 4 (slide 13) | opdracht 2c: `winnaar = random.choice(namen)` |
 
 ## Exit-ticket
 

@@ -2,21 +2,17 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt op een micro:bit of, als je er geen hebt, in de simulatie. Begin je programma met de regels uit `start.py`. Die zorgen dat hetzelfde programma op allebei werkt.
+> **Zo start je.** Werk op een micro:bit of in de simulatie. Zet de regels uit `start.py` bovenaan je programma. Dan werkt hetzelfde programma op allebei.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: knop A en knop B
 
-## Opdracht 1: knop A en knop B (schrijven, samen en dan alleen)
-
-Schrijf een programma dat steeds opnieuw kijkt:
+Schrijf een programma dat steeds opnieuw kijkt naar de knoppen:
 
 - knop A ingedrukt: toon `Image.HAPPY`
-- anders knop B ingedrukt: toon `Image.SAD`
+- anders, knop B ingedrukt: toon `Image.SAD`
 - anders: maak het display leeg
 
-Rust tussen twee keer kijken: `sleep(100)`.
-
-Gebruik dit als hulp:
+Je mag zo beginnen:
 
 ```python
 while True:
@@ -30,8 +26,6 @@ Laat je buur zien dat het werkt. Zet een kruisje als je buur het gezien heeft: [
 
 ## Opdracht 2: wat staat er op het display?
 
-**a.** (traceren) Dit programma draait. Wat zie je op het display in elk van de vier situaties? Schrijf: leeg, blij of verdrietig.
-
 ```python
 while True:
     if button_a.is_pressed():
@@ -43,6 +37,8 @@ while True:
     sleep(100)
 ```
 
+**a.** Wat zie je op het display? Schrijf in elke rij: leeg, blij of verdrietig.
+
 | situatie | display |
 | --- | --- |
 | A los, B los | |
@@ -50,7 +46,7 @@ while True:
 | A los, B ingedrukt | |
 | A ingedrukt, B ingedrukt | |
 
-**b.** (traceren) Nu zonder `else`. Je drukt A in en laat hem daarna los. Wat staat er op het display nadat je hebt losgelaten?
+**b.** Dit programma heeft geen `else`. Je drukt A in en laat hem weer los. Wat staat er op het display nadat je hebt losgelaten?
 
 ```python
 while True:
@@ -59,15 +55,15 @@ while True:
     sleep(100)
 ```
 
-Antwoord: ......................................................
+......................................................
 
-**c.** (schrijven) Wat moet je toevoegen zodat het display weer leeg wordt als je loslaat?
+**c.** Wat moet je toevoegen, zodat het display weer leeg wordt als je loslaat?
 
 ......................................................
 
 ## Opdracht 3: je eigen programma
 
-**a.** (schrijven) Maak een programma dat op A een `Image.YES` toont, op B een `Image.NO`, en anders het display leegmaakt. Test alle vier de knopcombinaties en schrijf op wat je ziet:
+**a.** Schrijf een programma dat bij knop A `Image.YES` toont, bij knop B `Image.NO`, en anders het display leegmaakt. Test alle vier de knopcombinaties en schrijf op wat je ziet.
 
 | A | B | wat zie je? |
 | --- | --- | --- |
@@ -76,11 +72,13 @@ Antwoord: ......................................................
 | los | in | |
 | in | in | |
 
-**b.** (schrijven) Klaar? Teken je eigen gezicht met `display.set_pixel(x, y, 9)`. Daarin is `x` de kolom van links naar rechts (0 tot en met 4), `y` de rij van boven naar beneden (0 tot en met 4) en 9 de felste stand. Probeer eerst op papier een rooster van 5 bij 5.
+**b.** Klaar met a? Teken dan je eigen gezicht met `display.set_pixel(x, y, 9)`. Teken het eerst op papier in een rooster van 5 bij 5.
 
-## Opdracht 4: apparaten ontleden (havo)
+> **Zo werkt `set_pixel`.** `x` is de kolom, van links naar rechts (0 tot en met 4). `y` is de rij, van boven naar beneden (0 tot en met 4). 9 is de felste stand.
 
-Vul de tabel in. Gebruik gewone woorden voor het besluit.
+## Opdracht 4: sensor en actuator in apparaten (havo)
+
+Vul de tabel in. Schrijf het besluit in gewone woorden.
 
 | apparaat | sensor (wat merkt het?) | besluit | actuator (wat doet het?) |
 | --- | --- | --- | --- |
@@ -90,7 +88,7 @@ Vul de tabel in. Gebruik gewone woorden voor het besluit.
 
 ## Opdracht 5: waarom mist dit programma een druk? (vwo)
 
-Je drukt één keer op A, van 500 tot 900 milliseconden na de start. Het programma kijkt maar één keer per seconde. In de simulatie: vervang in `start.py` de regel met `button_a.script` door `button_a.script([(500, 900)])` en laat de regel van B weg. Op de micro:bit: druk één keer kort op A, kort na het starten.
+Dit programma kijkt maar één keer per seconde naar knop A. Je drukt één keer op A, van 500 tot 900 milliseconden na de start.
 
 ```python
 aantal = 0
@@ -101,12 +99,18 @@ while True:
     sleep(1000)
 ```
 
-**a.** (traceren) Wat staat er op het display na 4 seconden? Leg uit.
+In de simulatie: zet in `start.py` de regel `button_a.script([(500, 900)])` in plaats van de twee regels met `script`. Op de micro:bit: druk één keer kort op A, vlak na de start.
 
-**b.** (traceren) Je vervangt `is_pressed()` door `was_pressed()`. Wat staat er nu na 4 seconden?
+**a.** Wat staat er na 4 seconden op het display? Leg uit waarom.
 
-**c.** (uitleggen) Leg het verschil tussen de twee functies uit in één of twee zinnen. Gebruik de woorden "nu" en "sinds de vorige keer".
+**b.** Je vervangt `is_pressed()` door `was_pressed()`. Wat staat er nu na 4 seconden op het display?
 
-## Opdracht 6: bedenk een slim apparaat (huiswerk)
+**c.** Leg in één of twee zinnen het verschil uit tussen `is_pressed()` en `was_pressed()`. Gebruik de woorden "nu" en "sinds de vorige keer".
 
-Bedenk een apparaat dat iets merkt en iets doet, en dat je niet in de les hebt gehad. Maak een tekening met vier blokken, zoals bij de deur: wat gebeurt er in de wereld, sensor, besluit, actuator. Schrijf onder de tekening het besluit als een `if`, in gewone woorden of in Python. Geef alles een naam die klopt: noem de sensor en de actuator bij naam.
+## Opdracht 6: bedenk een slim apparaat
+
+Bedenk een apparaat dat iets merkt en iets doet, en dat niet in de les voorkwam.
+
+**a.** Teken vier blokken, zoals bij de schuifdeur: wat er in de wereld gebeurt, de sensor, het besluit en de actuator. Noem de sensor en de actuator bij naam.
+
+**b.** Schrijf het besluit op als een `if`, in gewone woorden of in Python.

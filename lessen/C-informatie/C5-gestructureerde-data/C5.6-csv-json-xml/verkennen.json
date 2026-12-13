@@ -17,7 +17,7 @@
         "uitleg": "Tekst met tags: een begintag `<naam>`, de waarde, en een eindtag `</naam>`. Tags kunnen in elkaar zitten."
       }
     ],
-    "intro": "Gegevens zitten niet altijd in een database. Ze reizen ook als bestand tussen programma's, bijvoorbeeld als export van een spreadsheet of als antwoord van een website. Drie veelgebruikte bestandsvormen zijn CSV, JSON en XML. Hier staan dezelfde twee leerlingen in alle drie, naast elkaar. Klik op **Volgende**: er licht steeds iets op in alle drie.",
+    "intro": "Je ziet dezelfde twee leerlingen in drie bestandsvormen naast elkaar: CSV, JSON en XML. Klik op **Volgende**: er licht steeds iets op in alle drie.",
     "stappen": 3,
     "onderschriften": [
       "Dezelfde twee leerlingen, Sam en Noor, in drie bestandsvormen: CSV links, JSON in het midden en XML rechts.",
@@ -26,12 +26,24 @@
       "Sam heeft nu twee cijfers. CSV herhaalt Sam op twee regels. JSON en XML zetten één lijst met cijfers in Sam, dus Sam staat maar één keer."
     ],
     "opdrachten": [
-      { "vraag": "Klik één keer. Waar staat de woonplaats van Noor in elke vorm?", "antwoord": "CSV: op de derde plek van haar regel, achter twee komma's. JSON: achter `\"woonplaats\":`. XML: tussen `<woonplaats>` en `</woonplaats>`." },
-      { "vraag": "Klik nog een keer. Hoe vaak staat het woord woonplaats in elke vorm?", "antwoord": "CSV: 1 keer (alleen in de kopregel). JSON: 2 keer (bij elke leerling). XML: 4 keer (elke keer een begin en een eind)." },
-      { "vraag": "Wat betekent dat voor de grootte van de bestanden, als er veel leerlingen zijn?", "antwoord": "CSV is het kleinst, want de namen van de kolommen staan maar één keer. XML is het grootst: de namen staan bij elke leerling twee keer." },
-      { "vraag": "Klik nog een keer: Sam heeft meer dan één cijfer. Hoe gaat elke vorm daarmee om?", "antwoord": "CSV herhaalt Sam op elke regel. JSON en XML zetten een lijst met cijfers in Sam. Alle cijfers van Sam staan dan op één plek." }
+      {
+        "vraag": "Klik één keer. Waar staat de woonplaats van Noor in elke vorm?",
+        "antwoord": "CSV: op de derde plek van haar regel, achter twee komma's. JSON: achter `\"woonplaats\":`. XML: tussen `<woonplaats>` en `</woonplaats>`."
+      },
+      {
+        "vraag": "Klik nog een keer. Hoe vaak staat het woord woonplaats in elke vorm?",
+        "antwoord": "CSV: 1 keer (alleen in de kopregel). JSON: 2 keer (bij elke leerling). XML: 4 keer (elke keer een begin en een eind)."
+      },
+      {
+        "vraag": "Wat betekent dat voor de grootte van de bestanden, als er veel leerlingen zijn?",
+        "antwoord": "CSV is het kleinst, want de namen van de kolommen staan maar één keer. XML is het grootst: de namen staan bij elke leerling twee keer."
+      },
+      {
+        "vraag": "Klik nog een keer: Sam heeft meer dan één cijfer. Hoe gaat elke vorm daarmee om?",
+        "antwoord": "CSV herhaalt Sam op elke regel. JSON en XML zetten een lijst met cijfers in Sam. Alle cijfers van Sam staan dan op één plek."
+      }
     ],
-    "kern": "CSV, JSON en XML bewaren dezelfde gegevens op een andere manier. CSV is klein maar plat, JSON en XML kunnen lijsten in een ding zetten, en XML is het uitgebreidst."
+    "kern": "CSV, JSON en XML bewaren dezelfde gegevens op een andere manier. CSV is klein maar plat; JSON en XML kunnen een lijst in een ding zetten."
   },
   {
     "component": "CodeSpoor",
@@ -52,24 +64,68 @@
         "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus `leerlingen[1]` is de tweede leerling."
       }
     ],
-    "intro": "Een CSV-bestand is gewone tekst met komma's. Python kan er een lijst van dictionaries van maken, één dictionary per regel, met de eerste regel (de kopregel) als sleutels. Hier staat een programma dat leerlingen.csv zo inleest. Klik op **Volgende** en kijk wat elke regel doet: links de code, rechts het geheugen en de uitvoer.",
+    "intro": "Je ziet een programma dat leerlingen.csv inleest als lijst van dictionaries, één per regel. Links staat de code, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wat elke regel doet.",
     "props": {
       "code": "import csv\nleerlingen = []\nwith open(\"leerlingen.csv\", encoding=\"utf-8\") as bestand:\n    for rij in csv.DictReader(bestand):\n        leerlingen.append(rij)\nprint(leerlingen[1][\"woonplaats\"])",
       "stappen": [
-        { "regel": 1, "zeg": "Met `import csv` haal je de bibliotheek binnen waarmee Python CSV-bestanden leest." },
-        { "regel": 2, "vars": { "leerlingen": "[]" }, "zeg": "Eerst een lege lijst. Daar komen de leerlingen straks in." },
-        { "regel": 3, "zeg": "Het bestand leerlingen.csv gaat open." },
-        { "regel": 4, "vars": { "rij": "{\"leerling_id\": \"1\", ...}" }, "zeg": "De kopregel van het bestand geeft de sleutels. Elke volgende regel wordt een dictionary met leerling_id, voornaam, klas en woonplaats. Eerst de regel van Sam." },
-        { "regel": 5, "vars": { "leerlingen": "[Sam]" }, "zeg": "Die dictionary gaat achteraan in de lijst." },
-        { "regel": 4, "vars": { "rij": "{\"leerling_id\": \"8\", ...}", "leerlingen": "[Sam, ..., Fenna]" }, "zeg": "Zo gaat het door tot de laatste regel: acht dictionaries. Let op de aanhalingstekens: ook \"8\" is tekst." },
-        { "regel": 6, "uit": "Utrecht", "zeg": "Index 1 is de tweede leerling, Noor. De sleutel woonplaats geeft Utrecht." }
+        {
+          "regel": 1,
+          "zeg": "Met `import csv` haal je de bibliotheek binnen waarmee Python CSV-bestanden leest."
+        },
+        {
+          "regel": 2,
+          "vars": {
+            "leerlingen": "[]"
+          },
+          "zeg": "Eerst een lege lijst. Daar komen de leerlingen straks in."
+        },
+        {
+          "regel": 3,
+          "zeg": "Het bestand leerlingen.csv gaat open."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "rij": "{\"leerling_id\": \"1\", ...}"
+          },
+          "zeg": "De kopregel van het bestand geeft de sleutels. Elke volgende regel wordt een dictionary met leerling_id, voornaam, klas en woonplaats. Eerst de regel van Sam."
+        },
+        {
+          "regel": 5,
+          "vars": {
+            "leerlingen": "[Sam]"
+          },
+          "zeg": "Die dictionary gaat achteraan in de lijst."
+        },
+        {
+          "regel": 4,
+          "vars": {
+            "rij": "{\"leerling_id\": \"8\", ...}",
+            "leerlingen": "[Sam, ..., Fenna]"
+          },
+          "zeg": "Zo gaat het door tot de laatste regel: acht dictionaries. Let op de aanhalingstekens: ook \"8\" is tekst."
+        },
+        {
+          "regel": 6,
+          "uit": "Utrecht",
+          "zeg": "Index 1 is de tweede leerling, Noor. De sleutel woonplaats geeft Utrecht."
+        }
       ]
     },
     "stappen": 7,
     "opdrachten": [
-      { "vraag": "Waar komen de sleutels van elke dictionary vandaan?", "antwoord": "Uit de kopregel van het bestand: leerling_id, voornaam, klas en woonplaats. `csv.DictReader` maakt van elke regel daarna een dictionary." },
-      { "vraag": "Klik naar stap 6. Welke waarde heeft `\"leerling_id\"` van de laatste dictionary, en welk type is dat?", "antwoord": "\"8\", tussen aanhalingstekens. Uit een CSV-bestand komt alles als tekst, ook getallen." },
-      { "vraag": "Klik naar het einde. Waarom print `leerlingen[1][\"woonplaats\"]` het woord Utrecht?", "antwoord": "Index 1 is de tweede leerling, Noor. Haar woonplaats is Utrecht." }
+      {
+        "vraag": "Waar komen de sleutels van elke dictionary vandaan?",
+        "antwoord": "Uit de kopregel van het bestand: leerling_id, voornaam, klas en woonplaats. `csv.DictReader` maakt van elke regel daarna een dictionary."
+      },
+      {
+        "vraag": "Klik naar stap 6. Welke waarde heeft `\"leerling_id\"` van de laatste dictionary, en welk type is dat?",
+        "antwoord": "\"8\", tussen aanhalingstekens. Uit een CSV-bestand komt alles als tekst, ook getallen."
+      },
+      {
+        "vraag": "Klik naar het einde. Waarom print `leerlingen[1][\"woonplaats\"]` het woord Utrecht?",
+        "antwoord": "Index 1 is de tweede leerling, Noor. Haar woonplaats is Utrecht."
+      }
     ],
     "kern": "`csv.DictReader` maakt van elke regel van een CSV-bestand een dictionary, met de kopregel als sleutels. Alle waarden zijn tekst."
   },
@@ -88,21 +144,46 @@
         "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus `leerlingen[1]` is de tweede leerling."
       }
     ],
-    "intro": "Een JSON-bestand bewaart gegevens als tekst met lijsten en dingen in dingen: een leerling heeft bijvoorbeeld een lijst met cijfers. Python leest zo'n bestand in één keer in met `json.load`, zonder lus. Hier staat een programma dat cijfers.json inleest. Klik op **Volgende** en kijk wat elke regel doet: links de code, rechts het geheugen en de uitvoer.",
+    "intro": "Je ziet een programma dat cijfers.json in één keer inleest met `json.load`. Links staat de code, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wat elke regel doet.",
     "props": {
       "code": "import json\nwith open(\"cijfers.json\", encoding=\"utf-8\") as bestand:\n    leerlingen = json.load(bestand)\nprint(leerlingen[1][\"cijfers\"][0][\"cijfer\"])",
       "stappen": [
-        { "regel": 1, "zeg": "Met `import json` haal je de bibliotheek binnen waarmee Python JSON-bestanden leest." },
-        { "regel": 2, "zeg": "Het bestand cijfers.json gaat open." },
-        { "regel": 3, "vars": { "leerlingen": "[Sam, Noor, ...]" }, "zeg": "`json.load` leest het hele bestand in één keer. Er komen meteen lijsten, dictionaries en gewone getallen uit. Een lus is niet nodig." },
-        { "regel": 4, "uit": "8.5", "zeg": "Index 1 is Noor. De sleutel cijfers geeft haar lijst met cijfers, index 0 het eerste cijfer en de sleutel cijfer het getal zelf: een echt getal, geen tekst." }
+        {
+          "regel": 1,
+          "zeg": "Met `import json` haal je de bibliotheek binnen waarmee Python JSON-bestanden leest."
+        },
+        {
+          "regel": 2,
+          "zeg": "Het bestand cijfers.json gaat open."
+        },
+        {
+          "regel": 3,
+          "vars": {
+            "leerlingen": "[Sam, Noor, ...]"
+          },
+          "zeg": "`json.load` leest het hele bestand in één keer. Er komen meteen lijsten, dictionaries en gewone getallen uit. Een lus is niet nodig."
+        },
+        {
+          "regel": 4,
+          "uit": "8.5",
+          "zeg": "Index 1 is Noor. De sleutel cijfers geeft haar lijst met cijfers, index 0 het eerste cijfer en de sleutel cijfer het getal zelf: een echt getal, geen tekst."
+        }
       ]
     },
     "stappen": 4,
     "opdrachten": [
-      { "vraag": "Klik naar stap 3. Hoeveel regels code heb je nodig om het bestand om te zetten naar lijsten en dictionaries?", "antwoord": "Eén: `json.load`. Er is geen lege lijst, geen lus en geen append nodig." },
-      { "vraag": "Klik naar het einde. Welk pad volgt `leerlingen[1][\"cijfers\"][0][\"cijfer\"]`?", "antwoord": "Tweede leerling (Noor), haar lijst met cijfers, het eerste cijfer, het getal zelf: 8.5." },
-      { "vraag": "Is 8.5 hier tekst of een getal, en wat is het verschil met CSV?", "antwoord": "Een getal. JSON bewaart getallen als getallen, CSV maakt er tekst van." }
+      {
+        "vraag": "Klik naar stap 3. Hoeveel regels code heb je nodig om het bestand om te zetten naar lijsten en dictionaries?",
+        "antwoord": "Eén: `json.load`. Er is geen lege lijst, geen lus en geen append nodig."
+      },
+      {
+        "vraag": "Klik naar het einde. Welk pad volgt `leerlingen[1][\"cijfers\"][0][\"cijfer\"]`?",
+        "antwoord": "Tweede leerling (Noor), haar lijst met cijfers, het eerste cijfer, het getal zelf: 8.5."
+      },
+      {
+        "vraag": "Is 8.5 hier tekst of een getal, en wat is het verschil met CSV?",
+        "antwoord": "Een getal. JSON bewaart getallen als getallen, CSV maakt er tekst van."
+      }
     ],
     "kern": "`json.load` leest een JSON-bestand in één keer en maakt er lijsten, dictionaries en getallen van. Zo kun je met een pad door dingen in dingen lopen."
   }

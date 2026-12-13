@@ -13,7 +13,7 @@
         "uitleg": "Alle waarden bij elkaar opgeteld en gedeeld door het aantal waarden. Hier: het gemiddelde aantal sterren (1 tot en met 5) dat bezoekers gaven."
       }
     ],
-    "intro": "Een filmhuis wil weten welke film het populairst is. Klinkt duidelijk, maar een computer kan er niets mee: wat telt als populair? Hier staan drie manieren om dat te meten, met telkens de top drie van het filmhuis. Voorspel eerst wat er uit komt en klik dan op **Volgende** om de drie lijsten één voor één te zien.",
+    "intro": "Een filmhuis wil weten welke film het populairst is, maar wat telt als populair? Je ziet drie manieren om dat te meten, elk met een top drie. Voorspel eerst de winnaar en klik dan op **Volgende**.",
     "stappen": 3,
     "onderschriften": [
       "Er is nog niets te zien. De vraag is: welke film is het populairst? Er zijn drie manieren om dat te meten, en je ziet ze zo naast elkaar.",
@@ -22,12 +22,24 @@
       "Populair is: het hoogste gemiddelde aantal sterren. Nu wint Stofjes met 4,45 sterren. Die film staat bij de andere twee lijsten niet in de top drie."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel: is de film met de meeste verkochte kaartjes ook de film met de meeste opbrengst? Klik door en kijk.", "antwoord": "Nee. Pixelpret verkoopt de meeste kaartjes (447), maar Zilveren Maan levert het meeste geld op (4004 euro, tegen 3352,50 euro)." },
-      { "vraag": "Klik naar de derde opvatting, het hoogste gemiddelde aantal sterren. Welke film wint nu?", "antwoord": "Stofjes, met 4,45 sterren. Die film staat bij kaartjes en opbrengst niet eens in de top drie." },
-      { "vraag": "Welke film staat in alle drie de lijsten in de top drie?", "antwoord": "Zilveren Maan: tweede bij kaartjes, eerste bij opbrengst, tweede bij sterren." },
-      { "vraag": "Wat betekent dit voor een vraag als 'welke film is het populairst'?", "antwoord": "Je moet eerst vastleggen wat je meet. Dezelfde gegevens geven drie verschillende winnaars." }
+      {
+        "vraag": "Voorspel: is de film met de meeste verkochte kaartjes ook de film met de meeste opbrengst? Klik door en kijk.",
+        "antwoord": "Nee. Pixelpret verkoopt de meeste kaartjes (447), maar Zilveren Maan levert het meeste geld op (4004 euro, tegen 3352,50 euro)."
+      },
+      {
+        "vraag": "Klik naar de derde opvatting, het hoogste gemiddelde aantal sterren. Welke film wint nu?",
+        "antwoord": "Stofjes, met 4,45 sterren. Die film staat bij kaartjes en opbrengst niet eens in de top drie."
+      },
+      {
+        "vraag": "Welke film staat in alle drie de lijsten in de top drie?",
+        "antwoord": "Zilveren Maan: tweede bij kaartjes, eerste bij opbrengst, tweede bij sterren."
+      },
+      {
+        "vraag": "Wat betekent dit voor een vraag als 'welke film is het populairst'?",
+        "antwoord": "Je moet eerst vastleggen wat je meet. Dezelfde gegevens geven drie verschillende winnaars."
+      }
     ],
-    "kern": "Een vraag als 'het populairst' kan op meer dan één manier worden gemeten, en elke manier geeft een andere winnaar. Leg eerst vast wat je telt, voordat je de zoekopdracht schrijft."
+    "kern": "Een vraag als 'het populairst' kun je op meer manieren meten, en elke manier geeft een andere winnaar. Leg eerst vast wat je telt en schrijf dan pas de zoekopdracht."
   },
   {
     "component": "VraagNaarQuery",
@@ -51,13 +63,25 @@
         "uitleg": "Rijen met dezelfde waarde in één groep zetten, zodat je per groep kunt tellen of optellen."
       }
     ],
-    "intro": "Een vraag in gewone woorden omzetten in een query lukt het best in stukjes. Hier hoort een vraag over een filmhuis: hoeveel kaartjes zijn er per film verkocht, de meeste bovenaan? Boven staat de vraag, daaronder bouwt de query zich op. Klik op **Volgende**: bij elke stap licht een stuk van de vraag op en komen de bijbehorende regels van de query erbij. Onderaan staat de gedachte erachter.",
+    "intro": "Je ziet de vraag: hoeveel kaartjes zijn er per film verkocht, de meeste bovenaan? Daaronder bouwt de query zich in stukjes op. Klik op **Volgende**: bij elke stap licht een stuk van de vraag op en komen de regels erbij die daarbij horen.",
     "opdrachten": [
-      { "vraag": "Klik één keer. Welk stuk van de vraag licht op, en welke regels komen er?", "antwoord": "'Hoeveel kaartjes': je telt kaartjes. Er komen `SELECT COUNT(*) AS aantal` en `FROM kaartjes` bij." },
-      { "vraag": "Klik nog een keer. Wat doet 'per film' met de query?", "antwoord": "Het geeft één rij per film: `GROUP BY films.titel`, met de titel in SELECT." },
-      { "vraag": "Klik nog een keer. Waarom komen er twee JOINs bij?", "antwoord": "De titel staat niet in kaartjes. De route is kaartjes naar voorstellingen naar films: twee tabellen erbij, dus twee keer JOIN." },
-      { "vraag": "Klik naar het einde. Wat is de laatste stap, en hoe controleer je of het klopt?", "antwoord": "`ORDER BY aantal DESC`: de meeste kaartjes bovenaan. Controle: alle aantallen samen moeten 1814 zijn, zoveel kaartjes zijn er." }
+      {
+        "vraag": "Klik één keer. Welk stuk van de vraag licht op, en welke regels komen er?",
+        "antwoord": "'Hoeveel kaartjes': je telt kaartjes. Er komen `SELECT COUNT(*) AS aantal` en `FROM kaartjes` bij."
+      },
+      {
+        "vraag": "Klik nog een keer. Wat doet 'per film' met de query?",
+        "antwoord": "Het geeft één rij per film: `GROUP BY films.titel`, met de titel in SELECT."
+      },
+      {
+        "vraag": "Klik nog een keer. Waarom komen er twee JOINs bij?",
+        "antwoord": "De titel staat niet in kaartjes. De route is kaartjes naar voorstellingen naar films: twee tabellen erbij, dus twee keer JOIN."
+      },
+      {
+        "vraag": "Klik naar het einde. Wat is de laatste stap, en hoe controleer je of het klopt?",
+        "antwoord": "`ORDER BY aantal DESC`: de meeste kaartjes bovenaan. Controle: alle aantallen samen moeten 1814 zijn, zoveel kaartjes zijn er."
+      }
     ],
-    "kern": "Bouw een query in stukjes uit de vraag: wat tel of kies je (SELECT, FROM), per wat (GROUP BY), welke tabellen heb je nodig (JOIN) en in welke volgorde (ORDER BY). Controleer het resultaat daarna."
+    "kern": "Bouw een query in stukjes uit de vraag: wat tel je (SELECT, FROM), per wat (GROUP BY), welke tabellen (JOIN) en in welke volgorde (ORDER BY). Controleer daarna het resultaat."
   }
 ]

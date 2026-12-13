@@ -4,26 +4,26 @@
     "dia": 5,
     "slug": "contact-door-de-tijd",
     "titel": "Contact door de tijd",
-    "intro": "Door nieuwe techniek veranderde de manier waarop mensen contact hebben steeds opnieuw. Je kunt die veranderingen vergelijken op drie dingen: hoe snel de ander je bericht heeft, wie je kunt bereiken en wat er achteraf van overblijft. Je ziet zes manieren om contact te hebben, eerst door elkaar. Klik op **Volgende**: eerst komen ze op volgorde van opkomst, daarna komt per klik een rij bij. Hoe hoger de balk, hoe meer.",
+    "intro": "Je ziet zes manieren om contact te hebben, eerst door elkaar. Klik op **Volgende**: eerst komen ze op volgorde van opkomst, daarna komt per klik een rij bij voor snelheid, bereik en blijvendheid. Hoe hoger de balk, hoe meer.",
     "props": {
       "vanaf": 0
     },
     "stappen": 4,
     "opdrachten": [
       {
-        "vraag": "Zet de zes in gedachten eerst op volgorde van opkomst, van oud naar nieuw. Klik dan op **Volgende**. Hoeveel had je goed?",
+        "vraag": "Zet de zes eerst zelf op volgorde van opkomst, van oud naar nieuw. Klik dan op **Volgende**. Hoeveel had je goed?",
         "antwoord": "De echte volgorde is: brief (eeuwen), telegram (rond 1840), telefoon (rond 1880), sms (1992), chat (rond 1996) en videobellen (rond 2003)."
       },
       {
-        "vraag": "Klik naar stap 2. Welke zijn seconden snel, en welke is ook na de telefoon niet sneller geworden?",
-        "antwoord": "Telefoon, sms, chat en videobellen zijn allemaal seconden snel. Na de telefoon werd het dus niet sneller."
+        "vraag": "Ga naar stap 2. Welke middelen zijn in seconden bij de ander?",
+        "antwoord": "Telefoon, sms, chat en videobellen. Na de telefoon werd het dus niet sneller."
       },
       {
-        "vraag": "Klik naar stap 3. Bij welke middelen kun je een groep bereiken, en waar maar één persoon?",
-        "antwoord": "Een groep: chat en videobellen. Eén persoon: sms. Eén huis: brief, telegram en telefoon."
+        "vraag": "Ga naar stap 3. Bij welke middelen bereik je een groep?",
+        "antwoord": "Bij chat en videobellen. Met sms bereik je één persoon, met brief, telegram en telefoon één huis."
       },
       {
-        "vraag": "Klik naar stap 4. Wat blijft er over van een telefoongesprek, en wat van een chat?",
+        "vraag": "Ga naar stap 4. Wat blijft er over van een telefoongesprek, en wat van een chat?",
         "antwoord": "Van een telefoongesprek niets. Een chat blijft bewaard, bij jullie en ook bij het bedrijf. Videobellen is net als bellen: niets blijft over."
       }
     ],
@@ -55,22 +55,22 @@
     "slug": "market-pull-en-technology-push",
     "titel": "Market pull en technology push",
     "stappen": 6,
-    "intro": "Een nieuwe uitvinding komt op twee manieren in de wereld. Bij **market pull** vragen mensen er al om en bedenkt iemand het antwoord. Bij **technology push** is er eerst de techniek en zoekt iemand er daarna een gebruik bij. Je ziet zes uitvindingen op volgorde van opkomst. Klik op **Volgende** voor de volgende uitvinding en kies zelf: pull of push. Daarna zie je het antwoord met de reden.",
+    "intro": "Bij **market pull** vragen mensen al om iets en bedenkt iemand het antwoord. Bij **technology push** is de techniek er eerst en komt het gebruik later. Klik op **Volgende**, kies bij elke uitvinding pull of push, en kijk daarna naar de reden.",
     "opdrachten": [
       {
         "vraag": "Kies bij alle zes de uitvindingen. Hoeveel had je goed?",
-        "antwoord": "Het goede antwoord is: digitale fotografie pull, sms push, internetwinkelen pull, deeleconomie pull, tablet push en slimme speaker push. Het gaat om de reden: was er vooraf een vraag?"
+        "antwoord": "Digitale fotografie pull, sms push, internetwinkelen pull, deeleconomie pull, tablet push en slimme speaker push. Het gaat om de reden: was er vooraf een vraag?"
       },
       {
-        "vraag": "Waarom is de sms een voorbeeld van technology push, terwijl bijna iedereen hem later gebruikte?",
-        "antwoord": "Bij de uitvinding vroeg niemand om een tekstbericht op de telefoon: het was een bijzaak, die telefoonbedrijven eerst vooral voor meldingen gebruikten, zoals 'u hebt een voicemail'. De vraag groeide pas toen mensen het zelf gingen gebruiken."
+        "vraag": "Bijna iedereen ging later sms gebruiken. Waarom is de sms toch technology push?",
+        "antwoord": "Niemand vroeg om een tekstbericht op de telefoon. Telefoonbedrijven gebruikten het eerst vooral voor meldingen, zoals 'u hebt een voicemail'. De vraag groeide pas toen mensen het zelf gingen gebruiken."
       },
       {
         "vraag": "Bedenk een uitvinding die jij gebruikt. Was er eerst een vraag of eerst de techniek?",
-        "antwoord": "Eigen antwoord. Een goed antwoord noemt een reden: vroeg iemand er voor de uitvinding al om? Vaak is het allebei: de techniek komt eerst en groeit pas als er een vraag is."
+        "antwoord": "Eigen antwoord, met een reden: vroeg iemand er al om voordat het er was? Vaak is het allebei: de techniek komt eerst en groeit als er vraag komt."
       }
     ],
-    "kern": "Market pull: de vraag is er eerst en de techniek antwoordt. Technology push: de techniek is er eerst en het gebruik volgt. In het echt werken ze vaak samen.",
+    "kern": "Bij market pull is de vraag er eerst, bij technology push de techniek. In het echt werken ze vaak samen.",
     "begrippen": [
       {
         "term": "Deeleconomie",
@@ -83,22 +83,22 @@
     "slug": "internet-of-things",
     "titel": "Internet of things",
     "stappen": 7,
-    "intro": "Het **internet of things** zijn dingen met een internetverbinding die zelf gegevens versturen, zoals een thermostaat of een deurbel met camera. Ze maken het leven makkelijker, maar wat in huis gebeurt, gaat daardoor ook naar buiten. Je ziet een huis met vier kamers. Klik op **Volgende**: er komt steeds een apparaat bij en rechts zie je wat het doorgeeft. Aan het eind zie je wie de gegevens kan zien.",
+    "intro": "Het **internet of things** zijn dingen met een internetverbinding die zelf gegevens versturen, zoals een thermostaat of een deurbel met camera. Klik op **Volgende**: er komt steeds een apparaat bij, en rechts zie je wat het doorgeeft. Aan het eind zie je wie de gegevens kan zien.",
     "opdrachten": [
       {
-        "vraag": "Wat weet het bedrijf achter de thermostaat, en wat de slimme speaker? Klik naar stap 3.",
+        "vraag": "Ga naar stap 3. Wat weet het bedrijf achter de thermostaat, en wat het bedrijf achter de slimme speaker?",
         "antwoord": "De thermostaat geeft door wanneer er iemand thuis is en hoe warm je het wilt. De speaker geeft door wat je zegt en vraagt."
       },
       {
-        "vraag": "Klik naar stap 6. Waarom zeggen de gegevens samen meer dan elk apart?",
+        "vraag": "Ga naar stap 6. Waarom zeggen de gegevens samen meer dan elk apart?",
         "antwoord": "Samen laten ze zien wanneer je thuis bent, hoe je huis eruitziet, wat je zegt en hoe je slaapt. Dat zegt iets over je hele leven thuis."
       },
       {
-        "vraag": "Klik naar stap 7. Welke vier groepen kunnen de gegevens zien, en wie bepaalt dat?",
+        "vraag": "Ga naar stap 7. Welke vier groepen kunnen de gegevens zien?",
         "antwoord": "Jij zelf, je gezin, het bedrijf achter het apparaat en anderen bij een lek of inbraak. Jij kiest wat je aanzet, maar wat het bedrijf ermee doet en hoe goed het beveiligd is, heb je niet in de hand."
       }
     ],
-    "kern": "Apparaten in huis die met internet verbonden zijn, geven gegevens door aan bedrijven. Samen laten ze veel zien van je persoonlijke leven, en wie ze kan zien hangt van meer af dan van jou.",
+    "kern": "Apparaten in huis met een internetverbinding geven gegevens door aan bedrijven. Samen laten ze veel zien van je leven thuis, en wie ze ziet, heb je niet helemaal zelf in de hand.",
     "begrippen": [
       {
         "term": "Persoonlijke sfeer",

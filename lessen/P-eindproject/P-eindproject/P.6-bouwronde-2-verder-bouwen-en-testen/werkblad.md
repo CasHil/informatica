@@ -2,13 +2,11 @@
 
 Naam: ............................................  Groep: ..............
 
-Opdracht 1, 2 en 5 doe je met je groep op het groepsblad. Opdracht 3, 4 en 6 doe je alleen op je eigen blad. Voor elke opdracht staat hoeveel minuten je hebt.
+Opdracht 1, 2 en 5 doe je met je groep. Opdracht 3, 4 en 6 doe je alleen.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: maak de testtabel (groep)
 
-## Opdracht 1: de testtabel (groep, 5 minuten)
-
-Neem de eisenlijst uit P.2. Schrijf per criterium van de moet-eisen die al gebouwd zijn (de kern uit P.5) een test op. Het verwachte antwoord komt uit het criterium, niet uit je programma. Verdeel de eisen: iedereen schrijft de tests van zijn eigen eis. Een eis die nog niet gebouwd is, zet je in de tabel met zijn criterium; de test schrijf je in opdracht 4, vóór de code.
+Zet elk criterium van jullie moet-eisen uit P.2 in de tabel. Is de eis al gebouwd? Schrijf er dan een test bij. Het verwachte antwoord komt uit het criterium, niet uit je programma. Een eis die nog niet gebouwd is, krijgt zijn test pas in opdracht 4.
 
 | Eis | Acceptatiecriterium | Test (invoer, verwacht) | Eigenaar | Uitslag |
 | --- | --- | --- | --- | --- |
@@ -18,7 +16,7 @@ Neem de eisenlijst uit P.2. Schrijf per criterium van de moet-eisen die al gebou
 | | | | | |
 | | | | | |
 
-Voorbeeld voor de aanwezigheidslijst (de eerste regel is al ingevuld; M2 en M3 zijn nog niet gebouwd, dus hun test volgt in opdracht 4):
+Zo begint de tabel van de aanwezigheidslijst. M2 en M3 zijn nog niet gebouwd.
 
 | Eis | Acceptatiecriterium | Test (invoer, verwacht) | Eigenaar | Uitslag |
 | --- | --- | --- | --- | --- |
@@ -36,26 +34,26 @@ mila = {"naam": "Mila", "aanwezig": 8, "trainingen": 10}
 assert logica.percentage(mila) == 80
 ```
 
-Slaagt de test, dan gebeurt er niets. Slaagt hij niet, dan zie je een `AssertionError`. Geeft de code zelf een fout (zoals `ZeroDivisionError`), dan stopt de test ook met een melding, en de tests daarna worden niet meer uitgevoerd.
+> **Zo lees je de uitslag.** Slaagt de test, dan gebeurt er niets. Slaagt hij niet, dan krijg je een `AssertionError`. Geeft de code zelf een fout, zoals `ZeroDivisionError`, dan stopt het programma ook; de tests daarna worden dan niet uitgevoerd.
 
-## Opdracht 2: alles uitvoeren (groep, 4 minuten)
+## Opdracht 2: voer alle tests uit (groep)
 
-1. Haal op, zodat je de gedeelde versie hebt. Voer `tests.py` uit.
-2. Vul de kolom Uitslag in de testtabel in (groen of rood).
-3. Zet voor elke rode test een bugkaart op het bord (opdracht 3). Een eis zonder code staat als taak op het bord, niet als bug.
+1. Haal op en voer `tests.py` uit.
+2. Vul de kolom Uitslag in: groen (geslaagd) of rood (niet geslaagd).
+3. Maak voor elke rode test een bugkaart (opdracht 3). Een eis zonder code is een taak op het bord, geen bug.
 
 Welke eisen hadden vóór deze les geen enkele test? ........................................
 
-## Opdracht 3: een bugkaart en een reparatie (alleen, 3 minuten)
+## Opdracht 3: schrijf een bugkaart en herstel de bug (alleen)
 
-Een bugkaart heeft drie zinnen en een eigenaar:
+Vul de bugkaart in voor een rode test:
 
 - Ik deed: ...................................................................................
 - Ik verwachtte: ............................................................................
 - Het gebeurde: ..............................................................................
 - Eigenaar en ronde: .......................................................................
 
-Herstel nu één rode test met de vijf stappen van D2.2. Vul in:
+Herstel nu die rode test met de vijf stappen van het debuggen. Schrijf bij elke stap wat je deed.
 
 | Stap | Wat deed je? |
 | --- | --- |
@@ -65,48 +63,52 @@ Herstel nu één rode test met de vijf stappen van D2.2. Vul in:
 | Herstellen | |
 | Opnieuw testen (welke tests heb je uitgevoerd?) | |
 
-Hoeveel tests voerde je in de laatste stap uit? ........ Waarom niet alleen de rode? ...................................
+Hoeveel tests voerde je in de laatste stap uit? ........
 
-## Opdracht 4: verder bouwen (alleen, 10 minuten)
+Leg uit waarom je niet alleen de rode test opnieuw uitvoert. ...................................
 
-Pak de volgende moet-eis van het bord. Schrijf eerst de test, dan de code.
+## Opdracht 4: bouw de volgende eis, test eerst (alleen)
+
+Pak de volgende moet-eis van het bord.
 
 1. Zet je taak op Bezig.
-2. Schrijf de test op (invoer en verwacht uit het criterium). Voer uit: hij is rood. Dat klopt.
-3. Maak de functie echt, in je eigen bestand. Voer de test uit.
-4. Haal op, voer alle tests uit, leg vast met een boodschap die zegt wat er nu werkt, en deel.
+2. Schrijf de test, met invoer en verwacht uit het criterium. Voer hem uit: hij is rood, en dat klopt.
+3. Schrijf de functie in je eigen bestand. Voer de test opnieuw uit.
+4. Haal op, voer alle tests uit, leg vast en deel.
 
-Wat is je zoekgebied als er na stap 4 een andere test rood wordt? ........................................
+Wordt er na stap 4 een andere test rood? Waar zoek je dan de fout? ........................................
 
-## Opdracht 5: afteken-punt (groep, 4 minuten)
+## Opdracht 5: controleer of je klaar bent voor het afteken-punt (groep)
 
-Controleer samen:
+| Controle | Klopt? |
+| --- | --- |
+| Elke gebouwde moet-eis heeft een test voor elk criterium, in de gedeelde versie | |
+| Elke rode test heeft een bugkaart met een eigenaar | |
+| Minstens twee moet-eisen werken en slagen voor al hun tests | |
+| Het bord is bijgewerkt en iedereen heeft vastgelegd en gedeeld | |
 
-- Elk criterium van elke gebouwde moet-eis staat in de testtabel, met een test in de gedeelde versie. Wat nog niet gebouwd is, staat als taak op het bord.
-- Elke rode test heeft een bugkaart met drie zinnen en een eigenaar.
-- Minstens twee moet-eisen werken en slagen voor al hun tests.
-- Het bord is bijgewerkt en iedereen heeft vastgelegd en gedeeld.
-
-Dit is een onderdeel van mijlpaal 6 (alle moet-eisen werken en zijn getest). Wat nog ontbreekt, maak je thuis af. De docent stelt ook een regelvraag over een functie die een ander typte.
+Je docent tekent af en stelt een vraag over een functie die een ander typte. Wat nog ontbreekt voor mijlpaal 6 (alle moet-eisen werken en zijn getest), maak je thuis af.
 
 Afgetekend door docent: ............................................
 
-## Opdracht 6 (vwo): een afrondingsgeval (5 minuten)
+## Opdracht 6: hoe rondt Python af? (vwo)
 
-Een speler heeft 1 van 8 trainingen bijgewoond.
+Een speler was bij 1 van de 8 trainingen. Dat is 12,5 procent.
 
-a. 1 van 8 is 12,5 procent. Welk geheel getal verwacht jij op het scherm? ........ Wat geeft `round(100 * 1 / 8)` in Python? Probeer het uit. ........
+**a.** Welk geheel getal verwacht jij op het scherm? ........
 
-b. Probeer ook 3 van 8 en 5 van 8. Wat valt op? ........................................
+**b.** Voer `round(100 * 1 / 8)` uit in Python. Wat krijg je? ........
 
-c. Is dit een bug of een keuze? Wie beslist? Schrijf er een test voor die vastlegt wat de groep kiest.
+**c.** Probeer ook 3 van 8 en 5 van 8. Wat valt op? ........................................
+
+**d.** Is dit een bug of een keuze? Wie beslist dat? Schrijf een test die vastlegt wat jullie kiezen.
 
 ...............................................................................................
 
-## Huiswerk (havo ongeveer 15 tot 20 minuten, vwo ongeveer 20 tot 25)
+## Huiswerk (ongeveer 15 tot 20 minuten)
 
-1. Maak je test en functie af als ze niet af zijn, en leg vast en deel.
-2. Werk het bord bij, ook de openstaande bugkaarten.
-3. Schrijf je logboekregel voor deze les (wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt).
-4. Maak de opdrachtkaart voor de demo van volgende les: de eerste bladzijde van werkblad P.7 (ongeveer 5 minuten).
+1. Maak je test en functie af, leg vast en deel.
+2. Werk het bord bij, ook de bugkaarten.
+3. Vul je logboek in: wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt?
+4. Maak de opdrachtkaart voor de demo: de eerste bladzijde van werkblad P.7 (ongeveer 5 minuten).
 5. Vwo: opdracht 6, als je die in de les niet deed.

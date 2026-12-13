@@ -18,7 +18,7 @@
         "uitleg": "De rij letters van het woord. De gele letter is de volgende die gelezen wordt."
       }
     ],
-    "intro": "Een automaat leest een woord letter voor letter en volgt bij elke letter de pijl met die letter. Deze automaat heeft drie toestanden, **q0**, **q1** en **q2**, en controleert of een woord op **ab** eindigt. Boven de tekening staat het woord, onder de tekening staat wat er in elke stap gebeurt. Het laatste oordeel is geaccepteerd of afgewezen. Ga met **Volgende** door het woord. Onder **Probeer zelf** kies je een ander woord.",
+    "intro": "Deze automaat accepteert de woorden die op **ab** eindigen. Bovenaan staat het woord; bij elke letter volg je de pijl met die letter. Ga met **Volgende** door het woord. Onder **Probeer zelf** kies je een ander woord.",
     "instellingen": {
       "woord": {
         "label": "Het woord",
@@ -37,12 +37,12 @@
     },
     "opdrachten": [
       {
-        "vraag": "Loop abaab door. Welke toestanden bezoek je, en wat is het oordeel?",
-        "antwoord": "q1, q2, q1, q1 en q2. Het woord is op in q2, een eindtoestand: geaccepteerd."
+        "vraag": "Loop abaab door. Welke toestanden bezoek je?",
+        "antwoord": "q1, q2, q1, q1 en q2. Het woord is op in q2, een eindtoestand, dus het wordt geaccepteerd."
       },
       {
-        "vraag": "Kies abb. Waar eindig je, en wordt het geaccepteerd?",
-        "antwoord": "In q0: eerst q1, dan q2, dan met b terug naar q0. Afgewezen."
+        "vraag": "Kies abb. In welke toestand eindig je?",
+        "antwoord": "In q0: eerst q1, dan q2, dan met b terug naar q0. Het woord wordt afgewezen."
       },
       {
         "vraag": "Probeer ab, aab en bbab. Wat hebben de geaccepteerde woorden gemeen?",
@@ -50,7 +50,7 @@
       },
       {
         "vraag": "Probeer ba en aba. Waarom worden ze afgewezen?",
-        "antwoord": "Ze eindigen niet op ab. ba eindigt in q1, aba ook: daar was het laatste symbool een a, en dat is geen eindtoestand."
+        "antwoord": "Ze eindigen niet op ab. Allebei eindigen ze in q1, en dat is geen eindtoestand."
       }
     ],
     "kern": "Een woord lees je door bij elke letter de pijl te volgen. Het woord wordt geaccepteerd als je na de laatste letter in een eindtoestand staat."
@@ -74,7 +74,7 @@
         "uitleg": "Een Python-opslag met sleutels en waarden, zoals een woordenboek. `tabel[\"q1\"]` geeft de waarde bij de sleutel \"q1\"."
       }
     ],
-    "intro": "Een programma kan geen tekening lezen, dus een automaat moet als gegevens worden opgeslagen. Dat kan met een **dictionary** met een laatje per toestand. In het laatje staat bij elke letter de toestand waar je naartoe gaat. Links staat de automaat die controleert of een woord op **ab** eindigt, rechts dezelfde automaat als Python-code. Elke klik zet een laatje erbij en laat de pijlen oplichten die bij dat laatje horen. Ga met **Volgende** door de stappen.",
+    "intro": "Een programma kan geen tekening lezen. Daarom sla je de automaat op als **dictionary**, met een laatje per toestand. Links staat de automaat voor woorden die op **ab** eindigen, rechts dezelfde automaat als Python-code. Ga met **Volgende** door de stappen.",
     "onderschriften": [
       "Links een automaat met drie toestanden (q0, q1 en q2, de dubbele cirkel is de eindtoestand), rechts de code, nog vaag. Elke toestand wordt een laatje.",
       "Het laatje van q0. De pijlen die uit q0 vertrekken lichten op: a naar q1 en b terug naar q0. Dat wordt `\"q0\": {\"a\": \"q1\", \"b\": \"q0\"}`.",
@@ -84,20 +84,20 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk bij q0. Welke pijlen lichten op, en wat staat er in het laatje?",
-        "antwoord": "De pijl met a naar q1 en de pijl met b die terugloopt naar q0. In het laatje: `\"q0\": {\"a\": \"q1\", \"b\": \"q0\"}`."
+        "vraag": "Kijk bij q0. Wat staat er in het laatje?",
+        "antwoord": "`\"q0\": {\"a\": \"q1\", \"b\": \"q0\"}`: de pijl met a gaat naar q1, de pijl met b terug naar q0."
       },
       {
-        "vraag": "Hoeveel pijlen heeft de automaat, en hoeveel paren staan er in de dictionary?",
-        "antwoord": "6 pijlen en 6 paren (3 laatjes met elk 2 paren). Elke pijl is precies één paar."
+        "vraag": "De automaat heeft 6 pijlen. Hoeveel paren staan er in de dictionary?",
+        "antwoord": "Ook 6: 3 laatjes met elk 2 paren. Elke pijl is precies één paar."
       },
       {
         "vraag": "Wat geeft `tabel[\"q1\"][\"b\"]`? Controleer het in het plaatje.",
         "antwoord": "\"q2\". Eerst kies je het laatje van q1, dan de pijl met b: die gaat naar q2."
       },
       {
-        "vraag": "Wat zijn `begin` en `eind` aan het eind van de code, en waar zie je ze in de tekening?",
-        "antwoord": "`begin = \"q0\"` (de toestand waar de automaat begint) en `eind = [\"q2\"]` (de dubbele cirkel). Zo kan het programma de hele tekening onthouden."
+        "vraag": "Waar zie je `begin` en `eind` in de tekening?",
+        "antwoord": "`begin = \"q0\"` is de toestand met de pijl van nergens. `eind = [\"q2\"]` is de toestand met de dubbele cirkel."
       }
     ],
     "kern": "Elke toestand wordt een laatje in een dictionary. Daarin staat per symbool de toestand waar je naartoe gaat. Samen met begin en eind kan een programma de hele automaat onthouden."
@@ -122,7 +122,7 @@
         "uitleg": "Wat de automaat op dit moment onthoudt. In de tekening is dat een cirkel, hier q0, q1 of q2."
       }
     ],
-    "intro": "Met de automaat opgeslagen in een dictionary kan een functie een woord lezen zoals jij met je vinger deed: bij elke letter de pijl volgen. De automaat controleert of een woord op **ab** eindigt. In de code is `tabel` de dictionary met de pijlen, `begin` de begintoestand en `eind` de lijst met eindtoestanden. Links staat de code met onder de code het woord, rechts de automaat met de vakjes `toestand` en `symbool`. Onder de tekening staat wat de regel doet. Ga met **Volgende** door het programma.",
+    "intro": "De functie `accepteert` leest een woord zoals jij met je vinger deed: bij elke letter de pijl volgen. Links staat de code, rechts de automaat voor woorden die op **ab** eindigen, met de vakjes `toestand` en `symbool`. Ga met **Volgende** door het programma.",
     "instellingen": {
       "woord": {
         "label": "Het woord",
@@ -140,18 +140,18 @@
     "opdrachten": [
       {
         "vraag": "Loop aab door. Wat doet regel 6 (`toestand = tabel[toestand][symbool]`) bij elk symbool?",
-        "antwoord": "Ze zoekt in het laatje van de huidige toestand de pijl met dat symbool en zet de toestand op waar die naartoe gaat. Het vakje `toestand` verandert mee met de gele cirkel."
+        "antwoord": "Ze zoekt in het laatje van de huidige toestand de pijl met dat symbool, en zet `toestand` op de toestand waar die pijl naartoe gaat."
       },
       {
         "vraag": "Hoe vaak draait de lus, en waarom?",
         "antwoord": "3 keer: één keer per symbool van het woord. Bij elke ronde pakt `symbool` de volgende letter."
       },
       {
-        "vraag": "Kijk naar de laatste stap, regel 7. Wat komt er terug bij aab, en waarom?",
+        "vraag": "Kijk naar de laatste stap, regel 7. Wat geeft de functie terug bij aab?",
         "antwoord": "True. Na aab sta je in q2, en q2 staat in `eind`."
       },
       {
-        "vraag": "Kies abb. Wat komt er nu terug, en waarom?",
+        "vraag": "Kies abb. Wat geeft de functie nu terug?",
         "antwoord": "False. Na abb sta je in q0 en q0 staat niet in `eind`. Het woord wordt afgewezen."
       }
     ],
@@ -173,7 +173,7 @@
         "uitleg": "De functie stopt meteen en geeft `False` terug: het woord is afgewezen."
       }
     ],
-    "intro": "Een automaat hoeft niet bij elke letter een pijl te hebben. Als er bij een letter geen pijl is, kan het woord niet geaccepteerd worden. De functie `accepteert` controleert dat in regel 4 en 5: staat de letter niet in `tabel[toestand]`, dan stopt ze meteen met `return False`. Deze automaat accepteert precies het woord **ab**, en bij de meeste letters ontbreekt een pijl. Ga met **Volgende** door het programma met het woord **ba**.",
+    "intro": "Deze automaat accepteert alleen het woord **ab**; bij de meeste letters ontbreekt een pijl. Ontbreekt de pijl, dan stopt de functie in regel 4 en 5 meteen met `return False`. Ga met **Volgende** door het programma met het woord **ba**.",
     "instellingen": {
       "woord": {
         "label": "Het woord",
@@ -193,16 +193,16 @@
         "antwoord": "In q0 is er alleen een pijl voor a. Het symbool b staat niet in `tabel[\"q0\"]`, dus regel 4 is waar en regel 5 geeft `False`."
       },
       {
-        "vraag": "Kies ab. Wat komt er terug, en waarom?",
+        "vraag": "Kies ab. Wat geeft de functie terug?",
         "antwoord": "True. Beide symbolen hebben een pijl: a naar q1 en b naar q2. q2 staat in `eind`."
       },
       {
-        "vraag": "Kies abb. Waar gaat het mis, en wat komt er terug?",
-        "antwoord": "Bij de tweede b. In q2 staan geen pijlen, dus de functie geeft `False`. Het woord is te lang."
+        "vraag": "Kies abb. Bij welk symbool stopt de functie?",
+        "antwoord": "Bij de tweede b. Het laatje van q2 is leeg, dus de functie geeft `False`."
       },
       {
         "vraag": "Waarom is \"geen pijl\" hetzelfde als afgewezen?",
-        "antwoord": "Als de automaat bij een symbool niet verder kan, kan het woord niet eindigen in een eindtoestand. Dus mag het niet geaccepteerd worden."
+        "antwoord": "Als de automaat niet verder kan, kan het woord nooit in een eindtoestand eindigen. Daarom wordt het afgewezen."
       }
     ],
     "kern": "Heeft een toestand geen pijl voor het symbool, dan zit de automaat vast en wordt het woord afgewezen. In de code is dat een `return False` in de lus."
@@ -212,7 +212,7 @@
     "dia": 13,
     "slug": "automaat-voor-een-even-aantal-as",
     "titel": "Automaat voor een even aantal a's",
-    "intro": "Een programma kan geen tekening lezen. Een automaat moet dus als gegevens worden opgeslagen, bijvoorbeeld in een **dictionary** met een laatje per toestand. In het laatje staat bij elke letter naar welke toestand je gaat. Links zie je een automaat met twee toestanden die controleert of een woord een even aantal a's heeft. Rechts staat dezelfde automaat als Python-code. Elke klik zet een laatje erbij en laat de pijlen oplichten die erbij horen. Ga met **Volgende** door de stappen.",
+    "intro": "Deze automaat accepteert de woorden met een even aantal a's. Links staat de tekening, rechts dezelfde automaat als dictionary met een laatje per toestand. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Toestand",
@@ -243,12 +243,12 @@
         "antwoord": "`\"q1\"`. Eerst kies je het laatje van q0 en dan de pijl met a."
       },
       {
-        "vraag": "Het woord `ab` loopt door de tabel. Waar eindig je, en wordt het geaccepteerd?",
-        "antwoord": "q0, dan met a naar q1, dan met b in q1. Dat is geen eindtoestand, dus het woord wordt afgewezen: er is maar één a."
+        "vraag": "Het woord `ab` loopt door de tabel. In welke toestand eindig je?",
+        "antwoord": "In q1: met a naar q1, met b blijf je in q1. Dat is geen eindtoestand, dus het woord wordt afgewezen."
       },
       {
         "vraag": "Het woord `aa`. Waar eindig je?",
-        "antwoord": "In q0: eerst a naar q1, dan a terug naar q0. Dat is de eindtoestand, dus het woord wordt geaccepteerd."
+        "antwoord": "In q0: met a naar q1, met de tweede a terug naar q0. Dat is de eindtoestand, dus het woord wordt geaccepteerd."
       }
     ],
     "kern": "Elke toestand wordt een laatje met per letter de volgende toestand. Samen met begin en eind kan een programma de automaat onthouden."

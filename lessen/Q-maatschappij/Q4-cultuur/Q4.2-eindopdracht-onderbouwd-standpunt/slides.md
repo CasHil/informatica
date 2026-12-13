@@ -45,7 +45,7 @@ layout: statement
 Kijk naar A en naar B. Schrijf A of B op je wisbordje.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Ik zeg alleen: "Dit is een verzonnen stelling: in de pauze mag je op school niet gamen. Twee standpunten, A en B. Welke overtuigt jou meer, en waarom?" Op de volgende slide staan ze. Ik zeg nog niets over onderdelen.
+ONTDEKKEN (0:03 tot 0:04). Ik zeg alleen: "Dit is de stelling: in de pauze mag je op school niet gamen. Twee standpunten, A en B. Welke overtuigt jou meer, en waarom?" Op de volgende slide staan ze. Ik zeg nog niets over onderdelen.
 -->
 
 ---
@@ -58,7 +58,7 @@ clicks: 5
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Klik 0: A en B staan er zonder labels. Iedereen schrijft A of B op het wisbordje en alle bordjes gaan tegelijk omhoog. Ik tel. De meeste klassen kiezen B. Ik vraag: "Waarom? Wijs aan wat B heeft wat A niet heeft." Ik neem één of twee leerlingen, zonder oordeel. Ik zoek: reden, voorbeeld of feit, tegenargument.
-Klik 1: "Standpunt": B zegt wat hij vindt, en wat. Klik 2: "Argument en feit": een reden met een feit dat een ander kan nakijken (het Berkenlaan College en de enquête zijn verzonnen). Klik 3: "Tegenargument": B laat horen wat de ander zegt, en antwoordt. Klik 4: "Voorwaarde": B zegt wat het probleem kleiner maakt (net als de maatregel van Q3.1). Klik 5: "Conclusie met zekerheid": B zegt hoe zeker hij is en wat hij niet weet (Q3.2).
+Klik 1: "Standpunt": B zegt wat hij vindt, en wat. Klik 2: "Argument en feit": een reden met een feit dat een ander kan nakijken. Klik 3: "Tegenargument": B laat horen wat de ander zegt, en antwoordt. Klik 4: "Voorwaarde": B zegt wat het probleem kleiner maakt (net als de maatregel van Q3.1). Klik 5: "Conclusie met zekerheid": B zegt hoe zeker hij is en wat hij niet weet (Q3.2).
 De klas let op wat B heeft wat A niet heeft, zin voor zin. Een leerling verklaart waarom de zin met het feit overtuigender is dan een mening.
 Vragen die helpen: "Wat zou A moeten toevoegen?" "Wat vond je al overtuigend zonder het te weten?" Ik zeg tot de volgende slide niet dat een standpunt vijf delen heeft.
 -->
@@ -100,7 +100,7 @@ clicks: 5
 
 <style>
 .vd { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; }
-.vd-rij { display: grid; grid-template-columns: 230px 1fr; gap: 20px; background: #EDE5D0; border-radius: var(--r-sm); padding: 12px 20px; align-items: baseline; }
+.vd-rij { display: grid; grid-template-columns: 230px 1fr; gap: 20px; background: #F3EDDD; border-radius: var(--r-sm); padding: 12px 20px; align-items: baseline; }
 .vd-rij b { font-size: 26px; color: var(--c-forest); }
 .vd-rij span { font-size: 23px; line-height: 1.2; }
 </style>
@@ -120,12 +120,12 @@ clicks: 3
 <div class="ar">
 <div v-click="1" class="ar-rij"><b>Bewering</b><span>Een verbod treft leerlingen die thuis geen computer hebben.</span></div>
 <div v-click="2" class="ar-rij"><b>Reden</b><span>want zij spelen alleen in de pauze met vrienden.</span></div>
-<div v-click="3" class="ar-rij ar-nu"><b>Feit</b><span>Op het Berkenlaan College is dat 1 op 5 spelers (enquête 2025, verzonnen).</span></div>
+<div v-click="3" class="ar-rij ar-nu"><b>Feit</b><span>Op het Berkenlaan College is dat 1 op 5 spelers (enquête 2025).</span></div>
 </div>
 
 <style>
 .ar { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
-.ar-rij { display: grid; grid-template-columns: 190px 1fr; gap: 20px; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
+.ar-rij { display: grid; grid-template-columns: 190px 1fr; gap: 20px; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
 .ar-rij b { font-size: 28px; color: var(--c-forest); }
 .ar-rij span { font-size: 24px; line-height: 1.25; }
 .ar-nu { background: var(--c-sunflower); color: var(--c-ink); }
@@ -135,7 +135,7 @@ clicks: 3
 VOORDOEN (0:12 tot 0:15). Eén klik per denkstap. Vaste zinnen: "Wat beweer ik?" "Waarom? Dat is mijn reden." "Welk feit kan een ander nakijken?"
 Klik 1: "Wat beweer ik? Een verbod treft leerlingen die thuis geen computer hebben. Dat is een bewering over wie het raakt (invalshoek maatschappij: wie verliest)."
 Klik 2: "Waarom? Dat is mijn reden: zij spelen alleen in de pauze met vrienden. Zonder 'want' is het een mening. Met 'dus' maak ik er een keten van, zoals in Q1.1: geen computer thuis, dus alleen in de pauze spelen, dus een verbod haalt hun enige speeltijd weg."
-Klik 3: "Welk feit kan een ander nakijken? Op het Berkenlaan College is dat 1 op 5 spelers, volgens een enquête uit 2025. De school en de enquête zijn verzonnen, maar zo schrijf jij het op met jouw echte bron: wat, waar, welk jaar." Als ik het niet zeker weet: ik zet "nakijken:" erachter en ga het zoeken.
+Klik 3: "Welk feit kan een ander nakijken? Op het Berkenlaan College is dat 1 op 5 spelers, volgens een enquête uit 2025. Zo schrijf jij het op, met jouw eigen bron: wat, waar, welk jaar." Als ik het niet zeker weet: ik zet "nakijken:" erachter en ga het zoeken.
 Vanaf klik 2 zegt de klas de volgende zin zelf.
 -->
 
@@ -211,16 +211,18 @@ Klik 1: eigen werk. Klik 2: logboek. Klik 3: gesprek. Daarna vraag ik: "Wat note
 
 # Schrijf deel 1 tot en met 3
 
-- Opdracht 1: deel 1 tot en met 3
-- Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst hulpkaart, dan je buur, dan ik
-- Klaar? Loop de rubric door
+- Opdracht 1a tot en met c
+- Havo: drie argumenten, vwo: vier
+- De eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik
+
+Klaar? Loop de rubric door.
 
 <Timer :minuten="11" />
 
 <!--
-SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1, deel 1 tot en met 3 (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst de hulpkaart, dan je buur, dan ik. Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven, en het werkblad lever je aan het eind in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
-De leerlingen werken alleen. Ik controleer mijlpaal 2 (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar) en teken af. Wie het huiswerk niet heeft, schrijft het eerst in de tweede kolom van het werkblad en gebruikt dat feit later.
+SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1a tot en met c (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst je buur, dan ik. Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven, en het werkblad lever je aan het eind in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
+De leerlingen werken alleen. Ik controleer mijlpaal 2 (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar) en teken af. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4, en gebruikt dat feit later.
 Havo: standpunt, drie argumenten (elk bewering, reden, feit), tegenargument met weerwoord. Vwo: vier argumenten en een uitgewerkt tegenargument met weerwoord.
 Ik loop eerst langs de leerlingen die mijlpaal 1 niet of laat hadden. Ik stel per leerling één vraag: "Welk feit hoort bij dit argument, en uit welk jaar is het?"
 Bij 0:29 zeg ik: nog 2 minuten, schrijf je laatste zin af.
@@ -249,10 +251,10 @@ Daarna de collegiale check.
 
 <Timer :minuten="4" />
 
-Zoek in het werk van je buur drie dingen: een feit met bron, een tegenargument, een weerwoord.
+Opdracht 2. Zoek bij je buur een feit met bron, een tegenargument en een weerwoord. Schrijf dan twee tips: wat is sterk, wat mist nog?
 
 <!--
-COLLEGIALE CHECK (0:32 tot 0:36). Tweetallen wisselen de werkbladen. Elke lezer zoekt: een feit met bron en jaar, een tegenargument, een weerwoord. Dan geeft hij twee tips: één wat al sterk is, één wat nog mist (geen bron, geen jaar, een tegenargument zonder weerwoord). Dit geeft geen punten; de lezer tekent niets af.
+COLLEGIALE CHECK (0:32 tot 0:36). Werkblad opdracht 2. Tweetallen wisselen de werkbladen. Elke lezer zoekt: een feit met bron en jaar, een tegenargument, een weerwoord. Dan geeft hij twee tips: één wat al sterk is, één wat nog mist (geen bron, geen jaar, een tegenargument zonder weerwoord). Dit geeft geen punten; de lezer tekent niets af.
 Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
 -->
 
@@ -260,12 +262,12 @@ Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
 
 # Schrijf deel 4 en 5, en het logboek
 
-Voorwaarde, conclusie met zekerheid, logboek.
+Opdracht 3: voorwaarde en conclusie. Opdracht 4: je logboek.
 
 <Timer :minuten="9" />
 
 <!--
-SCHRIJVEN 2 (0:36 tot 0:45). Alleen. Deel 4: een voorwaarde of maatregel die het probleem kleiner maakt, met de soort (techniek, wet of gedrag), wat hij tegenhoudt en het gat (Q3.1). Vwo: ook één zin over hoe je zou onderzoeken of het werkt (doel, meting, vergelijking; Q3.2). Deel 5: de conclusie met zekerheid: uitkomst, wat het wel bewijst, wat het niet bewijst, en wat je nog zou willen weten. Dan het logboek.
+SCHRIJVEN 2 (0:36 tot 0:45). Werkblad opdracht 3 en 4. Alleen. Deel 4 (opdracht 3a en 3b): een voorwaarde of maatregel die het probleem kleiner maakt, met de soort (technisch, juridisch of sociaal), wat hij tegenhoudt en het gat (Q3.1). Vwo: ook één zin over hoe je zou onderzoeken of het werkt (doel, meting, vergelijking; Q3.2). Deel 5 (opdracht 3c): de conclusie met zekerheid: uitkomst, wat het wel bewijst, wat het niet bewijst, en wat je nog zou willen weten. Dan het logboek.
 Ik tel af: bij 0:42 zeg ik dat de laatste twee minuten voor het logboek zijn. Wat niet af is, maak je thuis af (ongeveer 20 minuten havo, 30 vwo).
 -->
 

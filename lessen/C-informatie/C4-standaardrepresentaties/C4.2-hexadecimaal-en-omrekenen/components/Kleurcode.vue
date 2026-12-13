@@ -8,12 +8,12 @@
  */
 import { computed, ref } from 'vue'
 
-const props = withDefaults(defineProps<{ start?: string }>(), { start: '1E3A2B' })
+const props = withDefaults(defineProps<{ start?: string }>(), { start: '1F1D52' })
 
 const voorbeelden = [
-  { naam: 'donkergroen', code: '1E3A2B' },
+  { naam: 'donkerblauw', code: '1F1D52' },
   { naam: 'zonnebloem', code: 'F2B705' },
-  { naam: 'crème', code: 'F5EFE0' },
+  { naam: 'crème', code: 'FBF7EC' },
   { naam: 'wit', code: 'FFFFFF' },
   { naam: 'zwart', code: '000000' },
 ]

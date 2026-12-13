@@ -4,33 +4,31 @@ Naam: ............................................  Klas: ..............
 
 Een bericht gaat in **pakketjes** door het netwerk. Elk pakketje heeft een buitenkant met **Aan**, **Van** en het **stuknummer** ("stuk 2 van 4"). Het netwerk heeft vier lagen:
 
-| Laag | Wat het doet |
+| laag | wat de laag doet |
 | --- | --- |
-| **Toepassing** | De app maakt het bericht en laat het zien |
-| **Transport** | Knipt in stukken, telt ze, vraagt een ontbrekend stuk opnieuw |
-| **Internet** | Zet Aan en Van op het pakketje en kiest de weg |
-| **Verbinding** | Brengt het pakketje over wifi of kabel naar de volgende buur |
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+| **toepassing** | De app maakt het bericht en laat het zien |
+| **transport** | Knipt het bericht in stukken, telt ze en vraagt een ontbrekend stuk opnieuw |
+| **internet** | Zet Aan en Van op het pakketje en kiest de weg |
+| **verbinding** | Brengt het pakketje over wifi of kabel naar de volgende buur |
 
 ## Opdracht 1: welke laag is dit?
 
-Zet bij elke situatie de laag. Situatie a, b en c doen we samen, d doe je op je wisbordje.
+Schrijf bij elke situatie de laag.
 
-| | Situatie | Laag |
+| nr | situatie | laag |
 | --- | --- | --- |
-| a | Je browser laat het bericht zien. | |
-| b | Stuk 2 wordt opnieuw gevraagd. | |
-| c | Het pakketje krijgt Aan en Van. | |
-| d | Een pakketje gaat over wifi naar de router thuis. | |
-| e | Een bericht van 400 woorden wordt in 10 stukken geknipt. | |
-| f | Een router kiest welke buur het pakketje krijgt. | |
+| 1 | Je browser laat het bericht zien. | |
+| 2 | Stuk 2 wordt opnieuw gevraagd. | |
+| 3 | Het pakketje krijgt Aan en Van. | |
+| 4 | Een pakketje gaat over wifi naar de router thuis. | |
+| 5 | Een bericht van 400 woorden wordt in 10 stukken geknipt. | |
+| 6 | Een router kiest welke buur het pakketje krijgt. | |
 
-## Opdracht 2: de zin weer in elkaar zetten
+## Opdracht 2: zet de zin weer in elkaar
 
 Sam stuurt Noor een zin in vijf stukken:
 
-| Stuk | Inhoud |
+| stuk | inhoud |
 | --- | --- |
 | 1 | Noor, ik ben laat |
 | 2 | want mijn bus |
@@ -38,72 +36,67 @@ Sam stuurt Noor een zin in vijf stukken:
 | 4 | maar ik kom |
 | 5 | zo snel mogelijk |
 
-Bij Noor komen aan, in deze volgorde: stuk 3, stuk 1, stuk 5, stuk 2. Stuk 4 is verloren.
+Bij Noor komen aan, in deze volgorde: stuk 3, stuk 1, stuk 5, stuk 2. Stuk 4 is onderweg verloren gegaan.
 
-**a.** Zet de aangekomen stukken op nummer. Welk nummer mist?
+**a.** Welk stuk mist Noor, als ze de stukken op nummer legt? ........
 
 **b.** Wat stuurt Noor terug naar Sam?
 
-**c.** Noor leest nu zonder stuk 4. Wat zou ze denken dat Sam bedoelt? Waarom is dat een probleem?
+**c.** Stel dat Noor de zin zonder stuk 4 leest. Wat denkt ze dan dat Sam bedoelt? Waarom is dat een probleem?
 
-**d.** Schrijf de hele zin op zoals Noor hem leest nadat stuk 4 is aangekomen.
+**d.** Schrijf de hele zin op, zoals Noor hem leest als stuk 4 er ook is.
 
 ## Opdracht 3: de kabel valt uit
 
-Dit is het netwerk van de les. Elke lijn is een verbinding, elke letter een tussenstation (router). Sam zit bij Z, Yara bij O.
+Dit is het netwerk uit de les. Sam zit bij Z, Yara bij O. A tot en met E zijn routers. Dit zijn de verbindingen:
 
-Verbindingen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O.
+Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O
 
 **a.** Noem één weg van Z naar O.
 
-**b.** De verbinding A-D valt uit. Noem een weg van Z naar O die dat vermijdt.
+**b.** De verbinding A-D valt uit. Noem een weg van Z naar O zonder A-D.
 
-**c.** Is er één verbinding die, als hij uitvalt, Yara onbereikbaar maakt? Leg uit hoe je dat controleert.
+**c.** Is er één verbinding die Yara onbereikbaar maakt als hij uitvalt? Hoe controleer je dat?
 
 **d.** Waarom is het handig dat een pakketje meer dan één weg kan nemen?
 
 ## Opdracht 4: kleine of grote pakketjes? (vwo)
 
-Een bericht heeft 60 woorden. De buitenkant van elk pakketje kost net zoveel ruimte als **5 woorden**.
+Een bericht heeft 60 woorden. De buitenkant van elk pakketje neemt evenveel ruimte in als **5 woorden**.
 
-**a.** Het bericht gaat in stukken van 3 woorden. Hoeveel pakketjes? Hoeveel woorden gaan er in totaal over het netwerk? Welk deel daarvan is buitenkant (in procenten, op één decimaal)?
+**a.** Vul de tabel in. Rond het percentage af op één decimaal.
 
-**b.** Nu stukken van 12 woorden. Beantwoord dezelfde drie vragen.
+| woorden per stuk | aantal pakketjes | woorden over het netwerk, buitenkant meegeteld | deel buitenkant |
+| --- | --- | --- | --- |
+| 3 | | | |
+| 12 | | | |
 
-**c.** Eén pakketje gaat verloren. Hoeveel woorden moeten er opnieuw over het netwerk, bij stukken van 3 en bij stukken van 12?
+**b.** Eén pakketje gaat verloren. Hoeveel woorden moeten er opnieuw over het netwerk bij stukken van 3? En bij stukken van 12?
 
-**d.** Wat is de afweging tussen kleine en grote pakketjes? Schrijf het in twee zinnen.
+**c.** Wat is het voordeel van kleine pakketjes, en wat het nadeel? Schrijf het op in twee zinnen.
 
-## Opdracht 5: thuis, de zin in stukken (huiswerk, ongeveer 8 minuten)
+## Opdracht 5: knip zelf een zin in stukken
 
-Bedenk een zin van 15 woorden. Knip hem in vijf stukken van drie woorden. Schrijf op elk stuk een buitenkant (Aan, Van, stuk ... van 5). Schud de stukken en laat iemand thuis de zin in elkaar zetten, zonder dat die persoon de zin kent.
+**a.** Bedenk een zin van 15 woorden. Knip hem in vijf stukken van drie woorden. Schrijf op elk stuk een buitenkant: Aan, Van en "stuk … van 5".
 
-**a.** Lukte het? Wat hielp het meest op de buitenkant?
+**b.** Schud de stukken. Laat iemand thuis de zin in elkaar zetten, zonder dat die de zin kent. Wat op de buitenkant hielp het meest?
 
-**b.** Haal één stuk weg en vraag opnieuw. Wat zei de ander?
+**c.** Haal één stuk weg en laat het opnieuw doen. Wat zei de ander?
 
-## Opdracht 6: bevestigingen (vwo, huiswerk, ongeveer 6 minuten)
+## Opdracht 6: bevestigingen (vwo)
 
-Yara stuurt voor elk pakketje dat aankomt een korte bevestiging terug: "stuk 2 ontvangen". Sam stuurt een stuk opnieuw als de bevestiging uitblijft.
+Yara stuurt voor elk pakketje dat aankomt een korte bevestiging terug: "stuk 2 ontvangen". Komt er geen bevestiging, dan stuurt Sam dat stuk opnieuw.
 
-**a.** Sam stuurt een bericht van 5 pakketjes. Er gaat niets mis. Hoeveel pakketjes en bevestigingen gaan er in totaal over het netwerk?
+**a.** Sam stuurt een bericht van 5 pakketjes en er gaat niets mis. Hoeveel pakketjes en bevestigingen gaan er samen over het netwerk? ........
 
-**b.** Een bevestiging van stuk 2 raakt verloren. Wat doet Sam? Wat heeft Yara dan twee keer?
+**b.** De bevestiging van stuk 2 gaat verloren. Wat doet Sam? En wat heeft Yara daardoor twee keer?
 
-**c.** Hoe herkent Yara dat dubbele stuk? Waar kijkt ze naar?
+**c.** Hoe ziet Yara dat ze een stuk dubbel heeft?
 
-## Opdracht 7: vier, vijf en zeven lagen (extra, huiswerk)
+## Opdracht 7: vijf en zeven lagen (extra)
 
-**a.** (onthouden) Hoeveel lagen heeft het TCP/IP-model, en hoeveel het OSI-model?
+> **Andere modellen.** Ons model heeft vier lagen. Het TCP/IP-model heeft er vijf: het splitst onze laag verbinding in **datalink** (de afspraken tussen twee buren) en **fysiek** (de kabel of het radiosignaal zelf). Het OSI-model heeft zeven lagen.
 
-.................................................................................................
-
-**b.** (uitleggen) Welke laag van ons model met vier lagen is bij TCP/IP in tweeën gesplitst? Hoe heten de twee delen en wat doet elk?
-
-.................................................................................................
-
-.................................................................................................
-
-**c.** (toepassen) Een pakketje gaat over een netwerkkabel. Noem de laag in het model met vier lagen en in het model met vijf lagen die bij de kabel zelf hoort.
+Een pakketje gaat over een netwerkkabel. Welke laag hoort bij de kabel zelf in ons model? En in het TCP/IP-model?
 
 .................................................................................................

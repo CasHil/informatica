@@ -4,7 +4,7 @@
     "dia": 10,
     "slug": "ophalen-decoderen-uitvoeren",
     "titel": "Ophalen, decoderen, uitvoeren",
-    "intro": "Een processor voert een programma uit door steeds hetzelfde te herhalen: een opdracht **ophalen** uit het geheugen, **decoderen** (begrijpen wat er staat) en **uitvoeren**. Hier zie je een verzonnen, heel kleine processor aan het werk. Hij heeft één rekenvakje, **A**, en een **teller** die zegt in welke cel de volgende opdracht staat. Onderaan zie je het geheugen: de opdrachten (donker) en de getallen (licht) staan samen in de cellen. Klik op **Volgende**: elke opdracht kost drie klikken, en onder het beeld staat wat er gebeurt.",
+    "intro": "Een heel kleine processor voert een programma uit. Hij heeft één rekenvakje, **A**, en een **teller** die zegt in welke cel de volgende opdracht staat. Klik op **Volgende**: elke opdracht kost drie klikken, ophalen, decoderen en uitvoeren.",
     "instellingen": {
       "programma": {
         "label": "Welk programma?",
@@ -17,19 +17,19 @@
     },
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wat is de waarde van A na de eerste opdracht (LAAD 8)? Klik drie keer op **Volgende**.",
+        "vraag": "Wat staat er in A na de eerste opdracht (LAAD 8)? Voorspel het eerst en klik dan drie keer op **Volgende**.",
         "antwoord": "A wordt 7: de inhoud van cel 8. Let op dat de teller al na het ophalen op 1 staat, nog voor de opdracht is uitgevoerd."
       },
       {
-        "vraag": "Klik door tot het einde. Welke getallen komen achter elkaar in A te staan, en wat staat er daarna in cel 11?",
-        "antwoord": "A wordt 7, dan 12, dan 9. Daarna bewaart BEWAAR 11 die 9 in cel 11. Het programma rekent dus 7 + 5 - 3 uit."
+        "vraag": "Klik door tot het einde. Welke getallen komen achter elkaar in A te staan?",
+        "antwoord": "7, dan 12, dan 9. Daarna zet BEWAAR 11 die 9 in cel 11. Het programma rekent dus 7 + 5 - 3 uit."
       },
       {
-        "vraag": "Kies bij 'Welk programma?' het programma **sprong**. Welke cel wordt nooit uitgevoerd, en waarom niet?",
+        "vraag": "Kies bij 'Welk programma?' het programma **sprong**. Welke cel wordt nooit uitgevoerd?",
         "antwoord": "Cel 3 (LAAD 8). SPRING 4 zet de teller op 4, dus de machine gaat daar verder. Die LAAD had A op 50 gezet."
       },
       {
-        "vraag": "Wat staat er bij het programma **sprong** aan het eind in cel 9, en waarom is dat niet 50?",
+        "vraag": "Wat staat er bij het programma **sprong** aan het eind in cel 9?",
         "antwoord": "12: 6 + 6. De opdracht die 50 in A zou zetten is overgeslagen."
       },
       {
@@ -37,7 +37,7 @@
         "antwoord": "De teller wijst de cel aan. Bij elk ophalen gaat de teller één omhoog, en alleen SPRING zet hem op een ander getal."
       }
     ],
-    "kern": "De processor herhaalt steeds: ophalen (de opdracht uit de cel van de teller), decoderen (begrijpen wat hij moet doen) en uitvoeren. Opdrachten en gegevens staan in hetzelfde geheugen.",
+    "kern": "De processor herhaalt steeds: ophalen (de opdracht uit de cel van de teller), decoderen en uitvoeren. Opdrachten en gegevens staan in hetzelfde geheugen.",
     "begrippen": [
       {
         "term": "De zes opdrachten",
@@ -54,7 +54,7 @@
     "slug": "von-neumann-architectuur",
     "stappen": 5,
     "titel": "Von Neumann-architectuur",
-    "intro": "Bijna elke computer, van een telefoon tot een supercomputer, is op dezelfde manier gebouwd. Er is een **processor** die rekent en bepaalt wat er gebeurt, een **werkgeheugen**, **invoer** (zoals een toetsenbord) en **uitvoer** (zoals een scherm). Een **bus** verbindt alles. Het bijzondere is dat het programma en de gegevens in hetzelfde geheugen staan. Klik op **Volgende** en lees onder het plaatje wat er per stap gebeurt.",
+    "intro": "Bijna elke computer heeft een **processor**, een **werkgeheugen**, **invoer** en **uitvoer**, verbonden door een **bus**. Het programma en de gegevens staan in hetzelfde geheugen. Klik op **Volgende** en lees onder het plaatje wat er gebeurt.",
     "begrippen": [
       {
         "term": "Bus",
@@ -71,20 +71,20 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk bij stap 1 naar het geheugen. Welke cellen zijn opdrachten en welke gegevens? Hoe kan de computer dat zien?",
-        "antwoord": "De eerste drie cellen (LAAD 4, TEL 5, STOP) zijn opdrachten, de rest gegevens. In het geheugen zelf is er geen verschil: alles is een rij bits. De processor behandelt een cel als opdracht omdat hij die ophaalt, en als gegeven als hij er mee rekent."
+        "vraag": "Kijk bij stap 1 naar het geheugen. Welke cellen zijn opdrachten en welke gegevens?",
+        "antwoord": "De eerste drie cellen (LAAD 4, TEL 5, STOP) zijn opdrachten, de rest gegevens. In het geheugen zelf is er geen verschil: alles is een rij bits. Een cel is een opdracht als de processor hem ophaalt, en een gegeven als hij ermee rekent."
       },
       {
         "vraag": "Klik naar stap 2 en 3. Via welk onderdeel gaan de opdracht en het getal naar de processor?",
         "antwoord": "Allebei via dezelfde bus. De opdracht gaat naar de besturing, het getal naar de rekeneenheid."
       },
       {
-        "vraag": "Het programma doet LAAD 4 en TEL 5. Welk getal komt er uit, met de cellen die je ziet?",
+        "vraag": "Het programma doet LAAD 4 en TEL 5. Welk getal komt eruit?",
         "antwoord": "7 + 5 = 12. LAAD 4 zet de 7 uit cel 4 in het rekenvak, TEL 5 telt de 5 uit cel 5 erbij."
       },
       {
         "vraag": "Klik naar de laatste stap. Waarom moet de processor soms wachten?",
-        "antwoord": "Opdrachten en gegevens gaan over één bus, en er past maar één bericht tegelijk op. Dat knelpunt heet de Von Neumann-bottleneck."
+        "antwoord": "Opdrachten en gegevens gaan over één bus, en daar past maar één bericht tegelijk op. Dat knelpunt heet de Von Neumann-bottleneck."
       }
     ],
     "kern": "In de Von Neumann-architectuur staan programma en gegevens in hetzelfde werkgeheugen en gaat alles over één bus. Dat maakt de computer flexibel, maar de bus kan een knelpunt worden."

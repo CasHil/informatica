@@ -1,16 +1,6 @@
 # Antwoorden D1.19: Een groot probleem opdelen
 
-Alle code is uitgevoerd met Python 3.13. Bij opdelen bestaat niet één goed antwoord: de uitwerkingen hieronder zijn voorbeelden. Let bij het nakijken op de punten die erbij staan.
-
-## Ontdekken: de quiz
-
-Klussen die leerlingen vaak opschrijven: vragen stellen, het antwoord nakijken, punten tellen, de uitslag laten zien. De boom van slide 4:
-
-- stel alle vragen (te groot, wordt: stel één vraag, en dat steeds opnieuw);
-- bepaal het oordeel;
-- toon de uitslag.
-
-Een goede klus begint met een werkwoord en zegt wat er moet gebeuren, niet hoe. "Maak een variabele score" is een regel code, geen klus.
+Alle code is uitgevoerd met Python 3.11 of nieuwer. Bij opdelen bestaat niet één goed antwoord: de uitwerkingen hieronder zijn voorbeelden. Let bij het nakijken op de punten die erbij staan.
 
 ## Opdracht 1
 
@@ -42,7 +32,7 @@ else:
     print("Niet over")
 ```
 
-Voor het wisbordje (controle 4): `gem = gemiddelde(cijfers)`.
+Voor het wisbordje (moment 4): `gem = gemiddelde(cijfers)`.
 
 Veelgemaakte fouten: `if is_over(gem, onvoldoendes) == "True":` (`True` is iets anders dan de tekst `"True"`: de vergelijking is altijd `False` en het programma zegt altijd "Niet over"), `if is_over:` (zonder haakjes en argumenten wordt de functie niet aangeroepen, en de voorwaarde is dan altijd waar).
 
@@ -99,13 +89,11 @@ Veelgemaakte fouten: `return` ingesprongen in de lus zetten (de functie stopt da
 
 Veelgemaakte fout: `<=` in plaats van `<`. De test met 5.5 erin vangt die fout: hij geeft dan 3.
 
-**d.** (I) Minstens vijf keer: het geraamte, twee keer bij `gemiddelde` (los en het geheel), twee keer bij `tel_onvoldoendes`. Na elke uitvoering weet je dat alles tot daar werkt. Gaat er iets mis, dan zit de fout in het kleine stuk dat je sinds de vorige keer hebt veranderd.
+**d.** (I) Je voerde het minstens vijf keer uit: het geraamte, twee keer bij `gemiddelde` en twee keer bij `tel_onvoldoendes`. Na elke uitvoering weet je dat alles tot daar werkt. Gaat er iets mis, dan zit de fout in het kleine stuk dat je sinds de vorige keer hebt veranderd.
 
 ## Opdracht 3
 
-**a.** (T1) Naam: `is_over`. Erin: het gemiddelde en het aantal onvoldoendes. Eruit: `True` of `False`.
-
-**b.** (T1)
+**a.** (T1)
 
 ```python
 def is_over(gem, onvoldoendes):
@@ -120,7 +108,7 @@ Onvoldoendes: 2
 Over
 ```
 
-**c.** (T1)
+**b.** (T1)
 
 | test | verwacht |
 | --- | --- |
@@ -129,7 +117,7 @@ Over
 | `is_over(5.9, 0)` | `False` (gemiddelde te laag) |
 | `is_over(7.5, 3)` | `False` (te veel onvoldoendes) |
 
-**d.** (T2) Eén mogelijke oplossing:
+**c.** (T2) Eén mogelijke oplossing:
 
 ```python
 def is_over(gem, onvoldoendes):
@@ -164,7 +152,7 @@ Veelgemaakte fouten: `gem > 6` (de tweede test geeft dan `False`), `or` in plaat
 | `is_lang_genoeg` | het wachtwoord | `True` of `False` |
 | `heeft_cijfer` | het wachtwoord | `True` of `False` |
 
-Het wachtwoord vragen en de sterkte tonen zijn elk één regel. Die blijven in het hoofdprogramma.
+Het wachtwoord vragen en de sterkte tonen zijn elk één regel. Die blijven in het hoofdprogramma; een leerling die ze ook een functiekaart geeft, is niet fout.
 
 Let op: de twee kleine functies geven `True` of `False` terug, geen punten. Punten tellen is de klus van `bepaal_sterkte`. Een opdeling waarin de kleine functies 0 of 1 teruggeven, werkt ook.
 
@@ -233,9 +221,9 @@ Tests: `bepaal_sterkte("kaas")` geeft `zwak`, `bepaal_sterkte("kaas4")` geeft `m
 - Je kunt hem niet los testen met getallen waarvan je de uitkomst weet: je moet elke keer cijfers intypen en op het scherm kijken.
 - Het gemiddelde komt niet terug als waarde. `is_over` kan er niets mee, en je kunt de functie niet gebruiken voor cijfers die uit een lijst of een bestand komen.
 
-**b.** (I) Het is geen probleem zolang je aan het bouwen bent en weet dat de uitkomst voorlopig is: het doel is dat het programma draait. Het is wel een probleem als je vergeet de functie af te maken: het programma lijkt te werken, maar geeft een fout antwoord. Wat helpt: een uitkomst kiezen die opvalt (zoals de tekst "nog niet af"), een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie voorlopig is.
+**b.** (I) Tijdens het bouwen is dat geen probleem: het doel is dat het programma draait. Vergeet je de functie af te maken, dan lijkt het programma te werken maar geeft het een fout antwoord. Wat helpt: een uitkomst kiezen die opvalt (zoals de tekst "nog niet af"), een commentaarregel `# VOORLOPIG` erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst `False` mislukt zolang de functie voorlopig is.
 
-**c.** (I) `is_over(5.9, 0)` en `is_over(7.5, 3)`: met `or` geven die allebei `True`, terwijl `False` verwacht is. Een test waarbij beide voorwaarden waar zijn, kan het verschil tussen `and` en `or` niet zien. Kies tests die verschillende gevallen raken: alles goed, alleen het ene fout, alleen het andere fout, en de grens (precies 6).
+**c.** (I) `is_over(5.9, 0)` en `is_over(7.5, 3)`: met `or` geven die allebei `True`, terwijl `False` verwacht is. Een test waarbij beide voorwaarden waar zijn, ziet het verschil tussen `and` en `or` niet. Bespreek: kies tests die verschillende gevallen raken: alles goed, alleen het ene fout, alleen het andere fout, en de grens (precies 6).
 
 ## Opdracht 6
 
@@ -292,16 +280,6 @@ Met de antwoorden `8`, `def` en `4` print het programma `Score: 2 van 3` en `Vol
 Losse tests van `geef_oordeel`: `geef_oordeel(3, 3)` geeft `Alles goed!`, `geef_oordeel(2, 3)` geeft `Voldoende`, `geef_oordeel(1, 3)` en `geef_oordeel(0, 3)` geven `Nog even oefenen`.
 
 Let op: het antwoord moet precies gelijk zijn. `Def` of `8 ` (met een spatie) telt als fout. Dat mag hier.
-
-## Controlemomenten in de les
-
-| Moment | Antwoord |
-| --- | --- |
-| Voorkennis (slide 2) | B: `nieuw = korting(20)` |
-| 1 (slide 8) | A: de score en het aantal vragen |
-| 2 (slide 10) | A: `return "nog niet af"` |
-| 3 (slide 12) | B: één functie afmaken en los testen |
-| 4 (slide 13) | drie deeltaken, en `gem = gemiddelde(cijfers)` |
 
 ## Exit-ticket
 

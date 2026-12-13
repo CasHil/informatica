@@ -49,12 +49,12 @@ const stap = computed(() => $clicks.value ?? 0)
   display: flex;
   flex-direction: column;
   gap: 12px;
-  background: #EDE5D0;
-  outline: 2px dashed #625F55;
+  background: #F3EDDD;
+  outline: 2px dashed #5F5D84;
   outline-offset: -2px;
   transition: background-color 0.35s ease;
 }
-.kl-vak:not(.is-open) .kl-naam, .kl-vak:not(.is-open) .kl-tekst { color: #625F55; }
+.kl-vak:not(.is-open) .kl-naam, .kl-vak:not(.is-open) .kl-tekst { color: #5F5D84; }
 .kl-vak.is-open { background: var(--c-sage); outline: none; }
 .kl-vak.is-nu { background: var(--c-sunflower); }
 .kl-naam { font-size: 25px; color: var(--c-forest); }

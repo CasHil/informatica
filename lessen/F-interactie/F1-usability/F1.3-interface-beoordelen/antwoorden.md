@@ -6,7 +6,7 @@ C (Laat de gebruiker de baas zijn, regel 3). Wie per ongeluk alles wist, moet ku
 
 ## De acht problemen van Pauzehap
 
-De nummers zijn die van slide 5 en van het bord. De ernst is mijn beoordeling; bij twijfel is een cijfer verschil goed als de leerling de drie vragen gebruikt.
+De nummers zijn die van slide 5 en van het bord. De ernst is een voorstel; bij twijfel is een cijfer verschil goed als de leerling de drie vragen gebruikt.
 
 | Nr | Probleem in drie delen | Regel | Ernst | Reden (hoe vaak, hoe erg, omzeilen) | Mogelijke verbetering |
 | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ De nummers zijn die van slide 5 en van het bord. De ernst is mijn beoordeling; b
 | 7 | Ik kwam op Betalen, ik verwachtte te zien wat ik bestelde en wat het kost, er stond alleen een knop. | 6 | 2 | Elke keer. Je betaalt zonder overzicht. Je kunt terug naar de mand, maar dat is een omweg. | Overzicht en totaal op het scherm, het bedrag op de knop. |
 | 8 | Ik tikte twee keer op Betaal, ik verwachtte één keer te betalen, ik betaalde twee keer. | 5 | 4 | Soms (dubbel tikken bij een traag scherm). Je betaalt te veel en kunt het niet zelf terugdraaien. | Na de eerste tik gaat de knop uit en staat er Betaald. |
 
-Geen bedoeld probleem bij regel 4 (Terug staat op elk scherm op dezelfde plek) en regel 7 (Zelfde als gisteren is de snelle weg voor experts). Een leerling die dit ontdekt en benoemt, kan het bij "Extra voor wie klaar is" gebruiken. Leerlingen kunnen ook echte problemen vinden die niet op de lijst staan, bijvoorbeeld: het veld Afhaaltijd zegt niet in welke notatie je de tijd moet typen (regel 5 of 6), of Betaal staat bovenaan het scherm terwijl Verder op de andere schermen onderaan staat (regel 4). Tel zo'n probleem mee als de drie delen, de regel en de reden kloppen.
+Geen bedoeld probleem bij regel 4 (Terug staat op elk scherm op dezelfde plek) en regel 7 (Zelfde als gisteren is de snelle weg voor experts). Een leerling die dit ontdekt en benoemt, kan het bij opdracht 6 gebruiken. Leerlingen kunnen ook echte problemen vinden die niet op de lijst staan, bijvoorbeeld: het veld Afhaaltijd zegt niet in welke notatie je de tijd moet typen (regel 5 of 6), of Betaal staat bovenaan het scherm terwijl Verder op de andere schermen onderaan staat (regel 4). Tel zo'n probleem mee als de drie delen, de regel en de reden kloppen.
 
 Grensgevallen: probleem 2 past ook onder regel 6 (je moet onthouden wat M-3 is); probleem 6 past ook onder regel 5 (de fout had voorkomen kunnen worden); probleem 5 past ook onder regel 5 (een vraag vooraf); probleem 7 past ook onder regel 1 (je ziet niet wat je gaat betalen); probleem 8 past ook onder regel 3 (na het betalen kun je niet annuleren) en regel 1. Een leerling die de keuze uitlegt, heeft het goed. Probleem 7 en 8 staan op hetzelfde scherm en worden met één verandering opgelost.
 
@@ -39,7 +39,7 @@ Eigen lijst. De klas vindt samen meestal minstens zes van de acht. Een leerling 
 
 ## Opdracht 2 (T2) en 3 (T2)
 
-Zie de tabel hierboven. Beoordeel een leerlingwerkblad zo: het probleem moet echt in Pauzehap zitten (geen smaak), de drie delen moeten er staan, de regel moet passen, de ernst moet een reden hebben en de verbetering moet het probleem zelf oplossen.
+Zie de tabel hierboven: opdracht 2a is de kolom met drie delen, 2b de regel, 2c de ernst en 2d de reden. Opdracht 3c en 3d: de verbetering moet het probleem zelf oplossen. Beoordeel een leerlingwerkblad zo: het probleem moet echt in Pauzehap zitten (geen smaak), de drie delen moeten er staan, de regel moet passen, de ernst moet een reden hebben en de verbetering moet het probleem zelf oplossen.
 
 Veelgemaakte fouten:
 
@@ -62,15 +62,21 @@ Maximaal 12 punten. Suggestie voor het cijfer: 1 + 9 × punten ÷ 12, afgerond o
 
 Havo: minimaal 3 problemen, de reden mag korter zijn (een of twee vragen noemt al 2 punten). Vwo: minimaal 4, voor 3 punten bij Ernst moeten alle drie de vragen erin staan.
 
-## Opdracht 5 (vwo, huiswerk)
+## Opdracht 4
 
-**a.** (I) Een goed antwoord kiest op ernst en op moeite: 8 en 7 samen (een verandering aan het scherm Betalen, ernst 4 en 2), 5 (ernst 3, weinig moeite: een vraag erbij) en 6 (ernst 3, enige moeite). De volgorde 8, 5, 6 is verdedigbaar. Andere keuzes zijn goed als de ernst en de moeite worden genoemd.
+Zelfcontrole met de rubric; zie hierboven.
 
-**b.** (I) Bijvoorbeeld 3 (reclamebalk, ernst 1) en 4 (hulp, ernst 1): ze hinderen niemand echt en kosten tijd (nieuwe tekst schrijven).
+## Opdracht 5 (vwo)
 
-**c.** (T2) Regel 4 en regel 7. Terug staat op elk scherm op dezelfde plek; Zelfde als gisteren is de snelle weg voor wie dagelijks hetzelfde bestelt.
+**a.** (I) Bijvoorbeeld 8 (samen met 7), 5 en 6.
 
-## Extra voor wie klaar is (T2)
+**b.** (I) Een goed antwoord kiest op ernst en op moeite: 8 en 7 samen (één verandering aan het scherm Betalen, ernst 4 en 2), 5 (ernst 3, weinig moeite: een vraag erbij) en 6 (ernst 3, enige moeite). Andere keuzes zijn goed als de ernst en de moeite worden genoemd.
+
+**c.** (I) Bijvoorbeeld 3 (reclamebalk, ernst 1) en 4 (hulp, ernst 1): ze hinderen niemand echt en kosten tijd (nieuwe tekst schrijven).
+
+**d.** (T2) Regel 4 en regel 7. Terug staat op elk scherm op dezelfde plek; Zelfde als gisteren is de snelle weg voor wie dagelijks hetzelfde bestelt.
+
+## Opdracht 6 (T2)
 
 Regel 4 en regel 7 (zie hierboven). Daarnaast mag een leerling bijvoorbeeld de duidelijke knop Verder noemen (regel 4) of dat het scherm Mand het overzicht toont (regel 6).
 

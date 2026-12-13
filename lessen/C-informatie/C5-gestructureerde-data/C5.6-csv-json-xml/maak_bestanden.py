@@ -4,7 +4,7 @@ Gebruik:  python3 maak_bestanden.py   (in deze map; schrijft de zes bestanden hi
   leerlingen.csv / .json / .xml   de acht leerlingen, plat: dezelfde rijen in drie vormen
   cijfers.csv                     een rij per cijfer (plat)
   cijfers.json / cijfers.xml      een leerling met een lijst cijfers erin (genest)
-Alles is verzonnen. De bestanden die in de les gebruikt worden staan al in deze map.
+De bestanden die in de les gebruikt worden staan al in deze map.
 """
 import csv
 import json

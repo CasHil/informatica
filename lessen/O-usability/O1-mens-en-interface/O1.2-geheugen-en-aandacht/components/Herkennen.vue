@@ -67,7 +67,7 @@ onBeforeUnmount(() => clearInterval(id))
 .herk { display: flex; flex-direction: column; gap: 12px; }
 .herk-rij { display: flex; gap: 16px; align-items: center; }
 .slidev-layout p.herk-kop { font-size: var(--t-body); font-weight: 700; margin: 0; }
-.herk-bord { height: 280px; background: #EDE5D0; border-radius: var(--r-sm); padding: 16px 24px; }
+.herk-bord { height: 280px; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 24px; }
 .slidev-layout ul.herk-rooster { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px 16px; font-size: 24px; }
 .slidev-layout ul.herk-rooster li { margin: 0; padding: 6px 4px; font-weight: 600; border-radius: 6px; }
 .slidev-layout ul.herk-drie { grid-template-columns: repeat(3, 1fr); font-size: 34px; gap: 24px; }

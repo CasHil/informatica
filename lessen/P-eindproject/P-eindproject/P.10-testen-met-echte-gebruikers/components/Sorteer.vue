@@ -56,11 +56,11 @@ const past = (id: string) => cumul[id] <= BUDGET
 .so-kop, .so-rij { display: grid; grid-template-columns: 1fr 110px 80px 100px 190px; gap: 12px; align-items: center; }
 .so-kop { font-size: 16px; font-weight: 900; color: var(--c-moss); padding: 0 16px; }
 .so-lijst { position: relative; height: 320px; margin-top: 6px; }
-.so-rij { position: absolute; left: 0; right: 0; height: 54px; padding: 0 16px; background: #EDE5D0; border-radius: 6px; transition: top 0.6s ease, background 0.3s; line-height: 1.1; }
+.so-rij { position: absolute; left: 0; right: 0; height: 54px; padding: 0 16px; background: #F3EDDD; border-radius: 6px; transition: top 0.6s ease, background 0.3s; line-height: 1.1; }
 .so-tekst b { color: var(--c-forest); margin-right: 6px; }
 .so-rij.is-ja { background: var(--c-sunflower); }
-.so-rij.is-nee { color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
-.so-rij.is-nee .so-tekst b, .so-rij.is-nee .so-besluit { color: #625F55; }
+.so-rij.is-nee { color: #5F5D84; outline: 2px dashed #5F5D84; outline-offset: -2px; }
+.so-rij.is-nee .so-tekst b, .so-rij.is-nee .so-besluit { color: #5F5D84; }
 .so-besluit { font-weight: 900; color: var(--c-forest); }
 .so-voet { margin-top: 6px; color: var(--c-moss); opacity: 0; transition: opacity 0.4s; }
 .so-voet.is-zichtbaar { opacity: 1; }
@@ -71,9 +71,9 @@ const past = (id: string) => cumul[id] <= BUDGET
   .so-kop { display: none; }
   .so-rij { grid-template-columns: 1fr 1fr; height: 108px; row-gap: 4px; padding: 6px 12px; align-content: center; }
   .so-tekst { grid-column: 1 / -1; }
-  .so-rij > span[data-k]::before { content: attr(data-k); color: var(--c-muted-text, #625F55); font-weight: 400; }
+  .so-rij > span[data-k]::before { content: attr(data-k); color: var(--c-muted-text, #5F5D84); font-weight: 400; }
   .so-rij.is-ja > span[data-k]::before { color: var(--c-ink); }
-  .so-rij.is-nee > span[data-k]::before { color: #625F55; }
+  .so-rij.is-nee > span[data-k]::before { color: #5F5D84; }
   .so-besluit::before { content: '' !important; }
   .so-besluit { grid-column: 2; }
 }

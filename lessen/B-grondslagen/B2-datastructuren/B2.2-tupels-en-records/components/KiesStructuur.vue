@@ -149,7 +149,7 @@ const keuzes: { soort: Soort; label: string; uitleg: string }[] = [
 .ks-voorbeeld {
   font-family: var(--f-mono);
   font-size: 18px;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 6px 10px;
   justify-self: start;

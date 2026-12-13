@@ -13,7 +13,7 @@ Wat zit er onder je app?
 
 <!--
 Les E1.1. Volgende les: E1.2 Processor en geheugen. Eerste les van het domein Architectuur.
-Klaarleggen: wisbordjes en stiften, per tweetal een set van twaalf kaartjes (werkblad, bijlage; geknipt), werkblad, exit-tickets.
+Klaarleggen: wisbordjes en stiften, per tweetal een set van twaalf kaartjes (achteraan het werkblad; geknipt), werkblad, exit-tickets.
 Dit is de les die de woorden vastlegt voor het hele domein: fysieke laag, logische laag, toepassingslaag.
 -->
 
@@ -201,7 +201,7 @@ clicks: 3
 UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: je kunt één laag vervangen zonder de rest aan te passen, omdat de lagen alleen met hun buren praten.
 Per klik zeg ik: "Wat verandert? Wat moet blijven werken?" Bij het nieuwe spel: alleen de toepassingslaag verandert; de telefoon zelf niet.
 Een vergelijking: je verwisselt je telefoonhoesje. De telefoon merkt het niet. Dat kan alleen omdat het hoesje en de telefoon een duidelijke afspraak hebben over de vorm.
-Zo kan één app op honderden verschillende telefoons draaien: de logische laag verbergt de verschillen. (Vwo-opdracht 5.)
+Zo kan één app op honderden verschillende telefoons draaien: de logische laag verbergt de verschillen. (Vwo, opdracht 5.)
 Bewust niet: wat er misgaat als de nieuwe laag niet aansluit op de oude (versies, compatibiliteit).
 -->
 
@@ -253,7 +253,7 @@ Wij doen nummer 3 en 4: de klas zegt de laag, ik schrijf op het bord. Bij 3: "He
 Jij doet 5 en 6 alleen.
 CONTROLE 4, schrijven en tonen: "Nummer 5, welke laag?" Goed: logische laag. En daarna nummer 3: logische laag. Wie bij 3 fysiek schrijft, ziet "kaartlezer" en "stuurprogramma van de kaartlezer" als hetzelfde.
 Antwoorden: 1 fysiek, 2 toepassing, 3 logisch, 4 fysiek, 5 logisch, 6 fysiek.
-Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdracht 3 klassikaal (de reis van de foto, stap 1 tot 3). Vwo ziet slide 8 nog eens en de klas noemt bij elke klik de laag.
+Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdracht 3 klassikaal (de reis van de foto, stap 1 tot 3). Vwo ziet slide 9 nog eens en de klas noemt bij elke klik de laag.
 -->
 
 ---
@@ -262,12 +262,12 @@ Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdrac
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Begin aan opdracht 6. Wat niet af is, maak je thuis.
 
 </div>
 
@@ -275,7 +275,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen (ongeveer 80%).
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6).
+Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5. Vwo: opdracht 4 ongeveer 4, opdracht 5 ongeveer 5.
 Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.

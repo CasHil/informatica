@@ -2,28 +2,16 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-De drie vragen waarmee je beoordeelt of AI past:
-
-1. Kun je de regel opschrijven?
-2. Zijn er veel goede voorbeelden?
-3. Wat kost een verkeerde uitkomst, en wie wordt erdoor geraakt?
+> **Drie vragen.** Hiermee beoordeel je of AI past.
+> 1. Kun je de regel opschrijven?
+> 2. Zijn er veel goede voorbeelden?
+> 3. Wat kost een verkeerde uitkomst, en wie wordt erdoor geraakt?
 
 ## Opdracht 1: regels, een model of een mens?
 
-Beantwoord bij elke casus de drie vragen en kies: **A** regels, **B** een model dat uit voorbeelden leert, of **C** een mens beslist (eventueel met hulp van een model). Schrijf een reden van één zin.
+Beantwoord bij elk probleem de drie vragen. Kies daarna: **A** regels, **B** een model dat leert van voorbeelden, of **C** een mens beslist (eventueel met hulp van een model).
 
-**a.** (samen) Een bibliotheek wil boeken op genre sorteren aan de hand van de samenvatting.
-
-| vraag | antwoord |
-| --- | --- |
-| 1 Regel op te schrijven? | |
-| 2 Veel goede voorbeelden? | |
-| 3 Wat kost een verkeerde uitkomst? | |
-| Keuze (A, B of C) en reden | |
-
-**b.** (alleen) Een sportclub wil elke maand het lidmaatschapsgeld berekenen uit de leeftijd van het lid en het aantal trainingen.
+**a.** Een bibliotheek wil boeken op genre sorteren aan de hand van de samenvatting.
 
 | vraag | antwoord |
 | --- | --- |
@@ -32,15 +20,31 @@ Beantwoord bij elke casus de drie vragen en kies: **A** regels, **B** een model 
 | 3 Wat kost een verkeerde uitkomst? | |
 | Keuze (A, B of C) en reden | |
 
-**c.** Een gemeente wil met een model bepalen bij welke aanvragen voor een uitkering extra gecontroleerd wordt of er is gefraudeerd. Het model leert van aanvragen die vroeger zijn gecontroleerd.
+**b.** Een sportclub wil elke maand het lidmaatschapsgeld berekenen uit de leeftijd van het lid en het aantal trainingen.
 
-1. Beantwoord de drie vragen.
-2. Welke keuze maak je (A, B of C)? Wat mag het model wel doen, en wat mag het niet?
-3. Wat is het risico van "leren van aanvragen die vroeger zijn gecontroleerd"? Gebruik het woord "vroeger".
+| vraag | antwoord |
+| --- | --- |
+| 1 Regel op te schrijven? | |
+| 2 Veel goede voorbeelden? | |
+| 3 Wat kost een verkeerde uitkomst? | |
+| Keuze (A, B of C) en reden | |
 
-## Opdracht 2: wat leert het model? (havo en vwo)
+**c.** Een gemeente wil met een model kiezen welke aanvragen voor een uitkering extra worden gecontroleerd op fraude. Het model leert van aanvragen die vroeger zijn gecontroleerd.
 
-Dit zijn 24 besluiten uit het verleden over wie meedoet aan een talentprogramma. De gegevens zijn verzonnen. Een cijfer van 7 of hoger noemen we hoog.
+| vraag | antwoord |
+| --- | --- |
+| 1 Regel op te schrijven? | |
+| 2 Veel goede voorbeelden? | |
+| 3 Wat kost een verkeerde uitkomst? | |
+| Keuze (A, B of C) en reden | |
+
+**d.** Wat mag het model bij c wel doen, en wat niet?
+
+**e.** Het model leert van aanvragen die **vroeger** zijn gecontroleerd. Wat is daar het risico van?
+
+## Opdracht 2: wat leert het model?
+
+Dit zijn 24 besluiten van vroeger over wie mocht meedoen aan een talentprogramma. Een model gaat hiervan leren.
 
 | nr | wijk | cijfer | club | toegelaten |
 | --- | --- | --- | --- | --- |
@@ -69,7 +73,7 @@ Dit zijn 24 besluiten uit het verleden over wie meedoet aan een talentprogramma.
 | 23 | B | 4 | nee | nee |
 | 24 | B | 6 | ja | nee |
 
-**a.** Tel hoeveel leerlingen er per wijk zijn toegelaten.
+**a.** Tel per wijk hoeveel leerlingen zijn toegelaten.
 
 | groep | toegelaten | totaal |
 | --- | --- | --- |
@@ -90,15 +94,15 @@ Dit zijn 24 besluiten uit het verleden over wie meedoet aan een talentprogramma.
 | club ja | | |
 | club nee | | |
 
-**d.** Een model leert van deze besluiten. Welke kolom bepaalt vooral of iemand wordt toegelaten? Welke twee kolommen geven vrijwel hetzelfde beeld?
+**d.** Bij welke twee kolommen is het verschil in toelating het grootst?
 
-**e.** Een leerling uit wijk B heeft een 9 en zit niet in een club. Een leerling uit wijk A heeft een 5 en zit in een club. Wie heeft volgens de besluiten van vroeger de grootste kans om te worden toegelaten? Is dat eerlijk? Leg uit in twee zinnen.
+**e.** Een leerling uit wijk B heeft een 9 en zit niet in een club. Een leerling uit wijk A heeft een 5 en zit in een club. Wie werd vroeger vaker toegelaten: een leerling zoals de eerste of zoals de tweede? Is dat eerlijk? Leg uit.
 
-**f.** (vwo) Je haalt de kolom "wijk" weg en traint op de andere kolommen. Waarom verandert het beeld nauwelijks? Gebruik het woord "club".
+**f.** (vwo) Je haalt de kolom "wijk" weg en traint het model op de andere kolommen. Waarom verandert er dan bijna niets?
 
-## Opdracht 3: de kans uitrekenen met Python (huiswerk, vwo; havo extra)
+## Opdracht 3: tellen met Python (vwo)
 
-Dit programma zet de 24 besluiten in een lijst van dictionaries en telt hoeveel leerlingen met een bepaalde waarde zijn toegelaten. Typ de code over (de lijst kun je inkorten tot de eerste zes rijen om te testen) en voer hem uit.
+Je hebt een computer met Python nodig. Dit programma zet de 24 besluiten in een lijst van dictionaries. De functie `kans` telt hoeveel leerlingen met een bepaalde waarde zijn toegelaten, en hoeveel het er in totaal zijn.
 
 ```python
 besluiten = [
@@ -141,36 +145,44 @@ def kans(besluiten, kolom, waarde):
 print(kans(besluiten, "wijk", "A"))
 ```
 
-**a.** Voorspel eerst wat `kans(besluiten, "wijk", "B")` geeft. Controleer.
+**a.** Wat geeft `kans(besluiten, "wijk", "B")`? Schrijf eerst je voorspelling op. Controleer het daarna met de computer.
 
-**b.** Laat het programma ook de kans voor `"club", "ja"` en `"club", "nee"` printen. Wat valt je op?
+**b.** Print ook `kans(besluiten, "club", "ja")` en `kans(besluiten, "club", "nee")`. Wat valt je op?
 
-**c.** Schrijf een tweede functie `percentage(besluiten, kolom, waarde)` die het aantal toegelaten deelt door het totaal en afrondt op hele procenten. Gebruik `round(...)`.
+**c.** Schrijf een functie `percentage(besluiten, kolom, waarde)`. Die deelt het aantal toegelaten door het totaal en rondt af op hele procenten met `round(...)`.
 
-**d.** Hoe zou je het programma aanpassen om de kans te geven voor de combinatie "wijk B en cijfer hoger dan 6"? Schrijf op wat je verandert; typ het als je tijd hebt.
+**d.** Tel hoeveel leerlingen uit wijk B met een cijfer van 7 of hoger zijn toegelaten, en hoeveel het er in totaal zijn. Schrijf de code op.
 
-## Opdracht 4: grenzen van AI (huiswerk)
+## Opdracht 4: klopt dit over AI?
 
-Zet achter elke stelling of hij **klopt**, **niet klopt** of **half klopt**, en leg het uit in één zin.
+Vul bij elke stelling in: klopt, klopt niet of klopt half. Leg het uit in één zin.
 
-1. "Een computer beslist neutraal, dus eerlijk."
-2. "Als een model 95% van de gevallen goed heeft, is het goed genoeg."
-3. "Een mens die naar de uitkomst kijkt, lost alle problemen op."
-4. "Voor een probleem met een bekende formule gebruik je liever een model."
+| stelling | klopt? | waarom? |
+| --- | --- | --- |
+| Een computer beslist neutraal, dus eerlijk. | | |
+| Als een model 95% van de gevallen goed heeft, is het goed genoeg. | | |
+| Een mens die naar de uitkomst kijkt, lost alle problemen op. | | |
+| Voor een probleem met een bekende formule gebruik je liever een model. | | |
 
-## Opdracht 5: risicoklassen (huiswerk, havo in de les als er tijd is)
+## Opdracht 5: in welke risicoklasse?
 
-Zet elk systeem in een klasse: **onaanvaardbaar**, **hoog risico**, **beperkt risico** of **minimaal risico**. Schrijf een reden. Bij twijfel mag je twee klassen noemen.
+> **Vier risicoklassen.** De Europese AI-verordening deelt AI-systemen in vier klassen in. **Onaanvaardbaar**: verboden. **Hoog risico**: bijvoorbeeld bij school, werk of krediet; er gelden strenge eisen, zoals een mens die toezicht houdt. **Beperkt risico**: je moet melden dat het AI is. **Minimaal risico**: geen extra eisen.
 
-1. Een spamfilter.
-2. Een chatbot van een webwinkel.
-3. Een model dat sollicitanten rangschikt.
-4. Een systeem dat alle inwoners van een stad een sociale score geeft op basis van hun gedrag.
+Zet elk systeem in een klasse en schrijf een reden op. Twijfel je, noem dan twee klassen.
+
+| systeem | klasse | reden |
+| --- | --- | --- |
+| Een spamfilter | | |
+| Een chatbot van een webwinkel | | |
+| Een model dat sollicitanten rangschikt | | |
+| Een systeem dat alle inwoners van een stad een score geeft voor hun gedrag | | |
 
 ## Opdracht 6: een eigen probleem (extra)
 
-Bedenk een probleem waar je een model voor zou willen gebruiken, bijvoorbeeld voor de eindopdracht van dit thema (I3.2).
+Bedenk een probleem waarvoor je een model zou willen gebruiken, bijvoorbeeld voor de eindopdracht van dit thema.
 
-1. Beantwoord de drie vragen.
-2. Welke gegevens heb je nodig? Hoe kom je eraan?
-3. Welke groep zou het model benadelen? Wat kun je daaraan doen?
+**a.** Beantwoord de drie vragen.
+
+**b.** Welke gegevens heb je nodig, en hoe kom je eraan?
+
+**c.** Welke groep zou het model kunnen benadelen? Wat kun je daaraan doen?

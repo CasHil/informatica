@@ -32,7 +32,7 @@ Dit is een keuze die bij Noors context hoort. Bij de uitleenlijst van D1.22 was 
 
 ## Noors eisenlijst met criteria
 
-Proefgegevens: 14 spelers (Sam, Noor, Daan, Yara, ...). Alle namen zijn verzonnen.
+Proefgegevens: 14 spelers (Sam, Noor, Daan, Yara, …).
 
 **Moet**
 
@@ -49,7 +49,9 @@ Hier staan vier moet-eisen en geen zes; Noor heeft een klein probleem. De groepe
 
 Gecontroleerd: een programma dat M3 uitvoert geeft bij 8 komers "Genoeg: de training gaat door." en bij 7 komers "Te weinig: nog 1 speler nodig."
 
-## Yara's korting (T1)
+## Yara's korting
+
+(T1)
 
 Eis: het programma geeft 10% korting als de bestelling 20 euro of meer is.
 
@@ -68,7 +70,7 @@ De grens ligt bij 20,00: net eronder geen korting, op de grens wel. Een groep di
 
 ## Mijlpaal 2 beoordelen
 
-Ik lees de eisenlijst buiten de les (ongeveer 10 minuten per groep). Ik kijk naar vijf dingen:
+Lees de eisenlijst buiten de les (ongeveer 10 minuten per groep). Kijk naar vijf dingen:
 
 1. Zijn er vier tot zes moet-eisen, minstens twee zou-moeten- of kan-eisen, en lost de lijst samen de probleemstelling op?
 2. Heeft elke moet-eis een criterium met een invoer, een verwachte uitkomst en een test op de grens?
@@ -78,9 +80,9 @@ Ik lees de eisenlijst buiten de les (ongeveer 10 minuten per groep). Ik kijk naa
 
 Terugkoppeling: één alinea per groep, schriftelijk op het blad, voordat de groep het blad terugkrijgt. De niveaus voor onderdeel 2 staan in het beoordelingsmodel van P.1 (niveau 2: vier tot zes moet-eisen met criteria; niveau 3: ook de gebruiker heeft ze gezien of de lijst is bijgewerkt na de demo).
 
-## Ik zie vaak
+## Wat je vaak ziet
 
-| Wat de leerling schrijft | Wat het is | Wat ik zeg |
+| Wat de leerling schrijft | Wat het is | Wat je zegt |
 | --- | --- | --- |
 | "Het programma is gebruiksvriendelijk." | Een wens en geen eis | "Wat doet de gebruiker, en wat ziet hij?" |
 | "Het programma gebruikt een lijst." | Een stuk code | "Wat merkt de gebruiker daarvan?" |

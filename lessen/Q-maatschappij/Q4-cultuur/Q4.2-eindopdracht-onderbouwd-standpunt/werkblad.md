@@ -2,88 +2,87 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle scholen, enquêtes en personen in de voorbeelden zijn verzonnen. Jouw feiten niet: die zoek je op en zet je bron erbij.
+> **Een standpunt heeft vijf delen.** Elk deel beantwoordt één vraag. 1 **Standpunt:** wat vind je, en welke vraag beantwoord je? 2 **Argumenten:** wat is je bewering, je reden en je feit? 3 **Tegenargument:** wat zegt de ander, en wat antwoord je? 4 **Voorwaarde:** wat maakt het probleem kleiner, en wat is het gat? 5 **Conclusie:** hoe zeker ben je, en wat weet je niet? Een feit kan een ander nakijken: wat, waar, welk jaar. Weet je het niet zeker, schrijf dan "nakijken:" erachter en zoek het op.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: schrijf je standpunt, argumenten en tegenargument
 
-## Wat je nodig hebt
-
-- **Een standpunt heeft vijf delen**, elk met één vraag: 1 standpunt (wat vind ik en wat is de kernvraag?), 2 argumenten (waarom, per invalshoek?), 3 tegenargument met weerwoord (wat zeggen anderen en wat antwoord ik?), 4 voorwaarde of maatregel (wat moet er gebeuren?), 5 conclusie met zekerheid (hoe zeker ben ik?).
-- **Een argument** is een bewering, een reden ("want") en een feit dat een ander kan nakijken (wat, waar, welk jaar). Weet je het niet zeker: schrijf "nakijken:" erachter en zoek het.
-- **Elke invalshoek stelt een eigen vraag.** Maatschappij (Q1): wie wint en wie verliest, ook wie de techniek niet gebruikt, en wat is het vervolgeffect ("dus ... dus ...")? Recht (Q2): wat mag, is er toestemming, en wie moet schade betalen? Privacy (Q3): welk gegeven, welke maatregel en wat is het gat? Cultuur (Q4): wat komt erbij, wat verdwijnt, voor wie? Een argument beantwoordt de vraag van zijn invalshoek.
-- **Een maatregel** heeft een soort (technisch, juridisch, sociaal), houdt iets tegen en heeft een gat (Q3.1).
-- **Een conclusie** zegt wat de uitkomst is, wat die wel bewijst en wat niet (Q3.2).
-
-## Opdracht 1: bouwplan (in de les, schrijven 1)
-
-Je stelling uit Q4.1 (opdracht 3): ........................................................
+Je stelling uit Q4.1: ........................................................
 
 Ik ben voor / tegen. Mijn invalshoeken (havo: drie, vwo: vier): ........................................................
 
-**Deel 1: standpunt en kernvraag**
+**a.** Schrijf je standpunt en je kernvraag.
 
 Ik vind dat ........................................................ omdat ........................................................
 
 De vraag waar mijn standpunt een antwoord op is: ........................................................
 
-**Deel 2: argumenten** (havo: drie, vwo: vier; schrijf in je schrift als je meer ruimte nodig hebt)
+> **De vraag van elke invalshoek.** Een argument beantwoordt de vraag van zijn invalshoek. **Maatschappij:** wie wint en wie verliest, ook wie de techniek niet gebruikt? Wat is het vervolgeffect ("dus … dus …")? **Recht:** wat mag, is er toestemming, en wie moet schade betalen? **Privacy:** welk gegeven, welke maatregel, en wat is het gat? **Cultuur:** wat komt erbij, wat verdwijnt, en voor wie?
+
+**b.** Schrijf per invalshoek een argument: een bewering, een reden en een feit. Havo schrijft er drie, vwo vier. Meer ruimte nodig? Schrijf verder in je schrift.
 
 Argument 1, invalshoek ........................
 
-Een argument is ........................................................ (bewering) want ........................................................ (reden).
+........................................................ (bewering) want ........................................................ (reden).
 
 Het feit is ........................................................ (bron: ............................, jaar: ........ )
 
 Argument 2, invalshoek ........................
 
-Een argument is ........................................................ want ........................................................
+........................................................ (bewering) want ........................................................ (reden).
 
 Het feit is ........................................................ (bron: ............................, jaar: ........ )
 
 Argument 3, invalshoek ........................
 
-Een argument is ........................................................ want ........................................................
+........................................................ (bewering) want ........................................................ (reden).
 
 Het feit is ........................................................ (bron: ............................, jaar: ........ )
 
-Argument 4 (alleen vwo), invalshoek ........................
+Argument 4 (vwo), invalshoek ........................
 
-Een argument is ........................................................ want ........................................................
+........................................................ (bewering) want ........................................................ (reden).
 
 Het feit is ........................................................ (bron: ............................, jaar: ........ )
 
-**Deel 3: tegenargument en weerwoord**
+**c.** Schrijf het sterkste tegenargument op, en je weerwoord.
 
-Sommigen zeggen ........................................................ en dat is een serieus punt, want ........................................................
+Sommigen zeggen ........................................................ Dat is een serieus punt, want ........................................................
 
-Maar ........................................................ (mijn weerwoord, met een reden of een feit)
+Maar ........................................................ (je weerwoord, met een reden of een feit)
 
-Vwo: het feit bij mijn weerwoord is ........................................................ (bron en jaar)
+Vwo: het feit bij mijn weerwoord is ........................................................ (bron: ............................, jaar: ........ )
 
-## Opdracht 2: collegiale check (4 minuten)
+## Opdracht 2: lees het standpunt van je buur
 
-Wissel je blad met een klasgenoot. Lees alleen deel 1 tot en met 3 en vul in:
+Wissel je werkblad met je buur. Lees alleen opdracht 1.
 
-- Ik kan het standpunt in één zin zeggen: ........................................................
-- Het sterkste argument is nummer ........ , omdat ........................................................
-- Tip 1 (een feit dat ik zou willen nakijken): ........................................................
-- Tip 2 (een tegenargument dat nog ontbreekt of te makkelijk is): ........................................................
+**a.** Zet een kruisje bij wat je vindt.
 
-Je geeft de tips; de schrijver beslist wat hij ermee doet.
+| Een feit met bron en jaar | Een tegenargument | Een weerwoord |
+| --- | --- | --- |
+| | | |
 
-## Opdracht 3: voorwaarde en conclusie (schrijven 2)
+**b.** Wat is al sterk? ........................................................
 
-**Deel 4: voorwaarde of maatregel**
+**c.** Wat mist nog? Denk aan een bron, een jaar of een weerwoord. ........................................................
+
+Je geeft de tips. Je buur beslist wat hij ermee doet.
+
+## Opdracht 3: schrijf je voorwaarde en je conclusie
+
+**a.** Schrijf een maatregel die het probleem kleiner maakt.
 
 Mijn maatregel is ........................................................ (soort: technisch / juridisch / sociaal).
 
 Die houdt ........................................................ tegen.
 
-Het gat: ........................................................ (wat blijft mogelijk?)
+Het gat: ........................................................ (wat blijft er mogelijk?)
 
-Vwo: hoe onderzoek ik of de maatregel werkt? Doel: ........................................................ Meting: ........................................................ Vergelijking: ........................................................
+**b.** (vwo) Hoe onderzoek je of je maatregel werkt?
 
-**Deel 5: conclusie met zekerheid**
+Doel: ........................................................ Meting: ........................................................ Vergelijking: ........................................................
+
+**c.** Schrijf je conclusie.
 
 Mijn conclusie is ........................................................
 
@@ -91,19 +90,19 @@ Dat bewijst wel ........................................................
 
 Dat bewijst niet ........................................................
 
-Ik ben ............ zeker (kies: heel / redelijk / niet erg), omdat ........................................................
+Ik ben ............ zeker (heel / redelijk / niet erg), omdat ........................................................
 
 Vwo: dit zou ik nog willen weten: ........................................................
 
-## Opdracht 4: logboek (2 minuten)
+## Opdracht 4: vul je logboek in
 
-| Wat deed ik | Wat hielp me (een medeleerling, een bron, een programma met AI) | Wat heb ik daarvan overgenomen |
+| Wat deed ik? | Wie of wat hielp me (een klasgenoot, een bron, een AI-programma)? | Wat heb ik daarvan overgenomen? |
 | --- | --- | --- |
 | | | |
 | | | |
 | | | |
 
-Regel: het standpunt en de zinnen zijn van jou. Hulp zet je in het logboek. Kan je een zin niet uitleggen, dan volgt eerst een gesprek en krijg je voor dat onderdeel nog geen cijfer.
+Het standpunt en de zinnen zijn van jou. Hulp zet je in het logboek. Kun je een zin niet uitleggen, dan volgt eerst een gesprek en krijg je voor dat onderdeel nog geen cijfer.
 
 ## Mijlpalen
 
@@ -111,25 +110,25 @@ Regel: het standpunt en de zinnen zijn van jou. Hulp zet je in het logboek. Kan 
 | --- | --- | --- |
 | 1 | Stelling, voor of tegen, invalshoeken, kernvraag, één bewering met reden (Q4.1) | |
 | 2 | Per invalshoek een feit met bron en jaar (huiswerk Q4.1) | |
-| 3 | Elk deel staat erin met minstens een zin (einde Q4.2) | |
+| 3 | Elk van de vijf delen staat erin met minstens een zin (einde van deze les) | |
 | 4 | Afgemaakt, nagekeken met de rubric, ingeleverd | |
 
-Thuis: ongeveer 20 minuten (havo) of 30 minuten (vwo) om af te maken. Inleverdag: ........................
+Thuis maak je je standpunt af: ongeveer 20 minuten (havo) of 30 minuten (vwo). Inleverdag: ........................
 
-## Zo wordt je werk beoordeeld (rubric voor jou)
+## Zo wordt je werk beoordeeld
 
-Elk onderdeel krijgt een niveau van 0 tot en met 3. Punten = weging x niveau : 3. Cijfer = 1 + 9 x (totaal : 100). Overal niveau 2 geeft een 7,0.
+Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 0 betekent dat het onderdeel ontbreekt. Punten = weging x niveau : 3. Cijfer = 1 + 9 x (totaal : 100). Overal niveau 2 geeft een 7,0.
 
 | Onderdeel | Weging | 1 begin | 2 voldoende | 3 sterk |
 | --- | --- | --- | --- | --- |
 | Standpunt en kernvraag | 10 | Je zegt voor of tegen | Voor of tegen, met een kernvraag | De kernvraag is scherp en het standpunt volgt eruit |
-| Argumenten per invalshoek | 25 | Beweringen zonder reden, of een invalshoek is alleen een naam | Elk argument heeft een reden en beantwoordt de vraag van zijn invalshoek (kader hierboven), over het juiste aantal invalshoeken | Bewering, reden en een feit; de vraag van de invalshoek is helemaal beantwoord (bijvoorbeeld de keten tot het vervolgeffect); de invalshoeken verschillen echt |
+| Argumenten per invalshoek | 25 | Beweringen zonder reden, of een invalshoek is alleen een naam | Elk argument heeft een reden en beantwoordt de vraag van zijn invalshoek; het aantal klopt | Bewering, reden en feit; de vraag van de invalshoek is helemaal beantwoord (bijvoorbeeld de keten tot het vervolgeffect); de invalshoeken verschillen echt |
 | Feiten en bronnen | 20 | Feiten zonder bron | Bron en jaar bij de meeste feiten | Elk feit is na te kijken; wat onzeker is, staat als "nakijken:" |
-| Tegenargument en weerwoord | 15 | Een tegenargument zonder antwoord | Eerlijk tegenargument met een weerwoord | Het sterkste tegenargument, en een weerwoord met reden of feit |
+| Tegenargument en weerwoord | 15 | Een tegenargument zonder antwoord | Een eerlijk tegenargument met een weerwoord | Het sterkste tegenargument, en een weerwoord met reden of feit |
 | Voorwaarde of maatregel | 10 | "Er moet iets gebeuren" | Een maatregel met soort en wat hij tegenhoudt | Ook het gat; vwo: een onderzoeksplan |
 | Conclusie met zekerheid | 10 | Alleen een conclusie | Conclusie met wat het wel bewijst | Ook wat het niet bewijst en hoe zeker je bent |
-| Taal, opbouw en logboek | 10 | Vijf delen, maar warrig | Duidelijk gebouwd; logboek ingevuld | Je lezer kan je volgen; het logboek klopt |
+| Taal, opbouw en logboek | 10 | Vijf delen, maar warrig | Duidelijk opgebouwd; logboek ingevuld | Je lezer kan je volgen; het logboek klopt |
 
-Niveau 0 betekent dat het onderdeel ontbreekt. Lengte: havo ongeveer 300 tot 400 woorden, vwo ongeveer 450 tot 550.
+Lengte: havo ongeveer 300 tot 400 woorden, vwo ongeveer 450 tot 550.
 
 Mijn eigen schatting vóór het inleveren (niveau per onderdeel): ......  ......  ......  ......  ......  ......  ......

@@ -279,16 +279,16 @@ Goed: c samenvatten, d besturen. Verder als ongeveer 80% het goed heeft. Anders 
 
 - Havo: 3 en 4. Vwo: 3 en 5.
 - Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst kaart, dan buur, dan ik
+- Hulp: eerst je buur, dan ik
 - Klaar? Opdracht 6. De rest is huiswerk
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 4 goed ging.
-Ik zeg alle zes punten van de instructie: wat, hoe, hoe lang (de timer), hulp, wat er met het werk gebeurt (ik kijk mee) en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
+Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 ongeveer 7 minuten. Wat niet af is: huiswerk.
+Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 ongeveer 7 minuten. Vwo maakt opdracht 4 en 5e thuis. Wat niet af is, is huiswerk.
 -->
 
 ---

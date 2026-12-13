@@ -12,190 +12,190 @@
 | **Volgende les** | I2.5 Taalmodellen: het volgende woord voorspellen |
 | **Voorkennis** | het model met knoppen en de fout uit I2.2 (lijn, kwadraten optellen, de functie `fout(a, b)`); het netwerk met negen knoppen en de zin "alles proberen kan niet meer" uit I2.3; `for` met `range`, `if`, lijsten (D1.8, D1.13); `random.randint` als voorbeeld van een functie uit een bibliotheek (D1.21) |
 
-**Aansluiting op de buurlessen** (nagekeken tegen die lessen): I2.3 eindigt met de slide waarop 7 tot de macht 9 (ruim 40 miljoen) knopstanden staan en de zin dat alles proberen niet meer kan; dat is de ophaalvraag. I2.1 liet de leerlingen een regel en het lerende programma testen op zes nieuwe berichten (zonder die term) en beloofde in opdracht 4c dat "een grens kiezen na het zien van de antwoorden" hier terugkomt: dat is opdracht 5 (vwo, validatiedata), en bij slide 5 zeg ik dat die zes berichten al testdata waren. I2.5 haalt trainingsdata, testdata en overfitten op en gebruikt de woorden zoals hier.
+Woorden in deze les: **trainingsdata** en **testdata** (de voorbeelden waarvan het model leert, en die het nooit ziet tijdens het leren), **overfitten** (te precies op de trainingsdata gepast, dus slecht op nieuwe voorbeelden), **trainingsronde** (een nieuwe stand proberen en die alleen houden als de fout kleiner is) en **ruis** (toeval in de voorbeelden dat niemand kan voorspellen). "Te simpel" (slecht op training én test) zeg je alleen in gewone woorden. "Validatiedata" komt alleen voor in vwo-opdracht 5; gradiënt en learning rate komen niet voor.
 
-Woorden in deze les: **trainingsdata** en **testdata** (de voorbeelden waarvan het model leert, en die het nooit zag tijdens het leren), **overfitten** (te precies op de trainingsdata gepast, dus slecht op nieuwe voorbeelden), **trainingsronde** (een nieuwe stand van de knoppen proberen en alleen houden als de fout kleiner is), **ruis** (toevallige afwijking in de voorbeelden die niemand kan voorspellen). "Te simpel" (slecht op training én test) noem ik alleen in woorden. De woorden "validatiedata", "gradiënt" en "learning rate" komen niet voor, behalve "validatiedata" in vwo-opdracht 5.
+I2.1 beloofde dat "een grens kiezen na het zien van de antwoorden" hier terugkomt: dat is opdracht 5. I2.5 gebruikt trainingsdata, testdata en overfitten zoals hier.
 
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. **uitleggen** waarom je een model op nieuwe voorbeelden test en de voorbeelden daarvoor splitst in trainingsdata en testdata (begrijpen). Je laat het zien door de reden in één zin op te schrijven;
-2. aan de fout op training en test overfitten **herkennen**, een model kiezen en noemen wat helpt (meer voorbeelden, een eenvoudiger model, nooit de testdata trainen) (toepassen). Je laat het zien door in een tabel met trainingsfout en testfout het overfittende model aan te wijzen en één oplossing te noemen;
-3. een trainingslus in Python lezen en **beschrijven** wat een ronde doet: een proef, en houden alleen als de fout kleiner is (begrijpen). Je laat het zien door bij een proef met een grotere fout op te schrijven wat er met a en b gebeurt.
+1. **uitleggen** waarom je een model op nieuwe voorbeelden test en de voorbeelden daarom splitst in trainingsdata en testdata (begrijpen). Je laat het zien in één zin.
+2. overfitten **herkennen** aan de trainingsfout en de testfout, een model kiezen en noemen wat helpt (toepassen). Je laat het zien door in een tabel het overfittende model aan te wijzen en één oplossing te noemen.
+3. een trainingslus in Python lezen en **beschrijven** wat één ronde doet (begrijpen). Je laat het zien door op te schrijven wat er met a en b gebeurt bij een proef met een grotere fout.
 
-Waarom dit ertoe doet: bijna elk systeem dat leert, kan zo misgaan, van een foto-herkenner tot een taalmodel. Wie weet hoe getest wordt, kan beoordelen of een uitkomst te vertrouwen is. En de trainingslus is hoe de knoppen van echte netwerken worden gezet.
-
-De doelen komen op slide 6, na het Noor-en-Daan-experiment. De klas heeft dan zelf gezien dat Daan op nieuwe leerlingen verliest. De slide toont per doel het werkwoord en het criterium. Elk doel is op hetzelfde niveau gecontroleerd: doel 1 bij moment 1 en exit-vraag 1, doel 2 bij moment 2 tot en met 4 en exit-vraag 2, doel 3 bij moment 5 en 6 en exit-vraag 3.
+De doelen komen pas op slide 6: de klas ziet eerst zelf dat Daan op nieuwe leerlingen verliest.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit I2.3, wisbordjes, en een mondelinge vraag uit D1.8 | Schrijft een letter, steekt op |
-| 0:04 | Ontdekken | 3, 4, 5 | Noor en Daan: eerst voorspellen, dan het experiment | Kiest, voorspelt op het wisbordje, kijkt |
-| 0:13 | Leerdoelen | 6 | Noemt de drie doelen en het waarom | Luistert |
-| 0:14 | Uitleg stap 1 | 7, 8 | Splitsen in trainen en testen. Controle 1 | Wisbordje |
-| 0:17 | Uitleg stap 2 | 9, 10 | Overfitten herkennen. Controle 2 | Wisbordje |
-| 0:21 | Uitleg stap 3 | 11, 12 | Meer voorbeelden dichten de kloof. Controle 3 | Voorspelt, wisbordje |
-| 0:26 | Begeleide inoefening | 13 | Ik doe, wij doen, jij doet. Controle 4 | Werkblad opdracht 2, wisbordje |
-| 0:31 | Uitleg stap 4 | 14, 15, 16, 17 | Trainen in stapjes en de code. Controle 5 en 6 | Voorspelt, volgt de rondes, wisbordje |
-| 0:38 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over I2.3, mondelinge vraag over `range` | Schrijft een letter op |
+| 0:04 | Ontdekken | 3 tot 5 | Noor en Daan: eerst voorspellen, dan het experiment | Voorspelt op het wisbordje, kijkt |
+| 0:13 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:14 | Uitleg: splitsen | 7 en 8 | Trainen en testen, wisbordvraag | Schrijft een letter op |
+| 0:17 | Uitleg: overfitten | 9 en 10 | Overfitten herkennen, wisbordvraag | Schrijft een letter op |
+| 0:21 | Uitleg: meer voorbeelden | 11 en 12 | De grafiek, wisbordvraag | Voorspelt, schrijft op |
+| 0:26 | Begeleide inoefening | 13 | Doet model B voor, laat dan los | Werkblad opdracht 2 |
+| 0:31 | Uitleg: de trainingslus | 14 tot 17 | De rondes en de code, twee wisbordvragen | Voorspelt, zegt mee |
+| 0:38 | Zelfstandig werken | 18 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
+| 0:46 | Afsluiting | 19 en 20 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Totale tijd: 4 + 9 + 1 + 3 + 4 + 5 + 5 + 7 + 8 + 4 = 50 minuten.
+Het langste stuk uitleg achter elkaar is 4 minuten: slide 11 en het voordoen op slide 14, telkens met een wisbordvraag erna.
 
-Het langste stuk uitleg achter elkaar is stap 3 op slide 11 (4 minuten) en het voordoen op slide 14 (4 minuten), met telkens een controlemoment erachter.
-
-**Loopt de les uit?** Sla slide 16 en 17 over (de code lezen wordt huiswerk, werkblad opdracht 4 en 6 dekken het) en vat de trainingslus samen met "proef, kleiner? houden, anders weggooien". Dat levert 2 minuten op. Het zelfstandig werken wordt dan 6 minuten: alleen opdracht 1 (havo) of opdracht 4 (vwo). Het exit-ticket vervalt nooit.
+> **Loopt de les uit?** Sla slide 16 en 17 over en vat de lus samen: "Proef, kleiner? Houden. Anders weggooien." Havo maakt dan alleen opdracht 1, vwo alleen opdracht 4. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit I2.3: waarom proberen we niet alle knopstanden van het netwerk met negen knoppen? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** Waarom proberen we niet alle knopstanden van het netwerk met negen knoppen? Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed antwoord: A (er zijn er veel te veel).
-- Wie B (het netwerk past dan niet) of C (de fout wordt groter) kiest, zoekt het probleem in het netwerk of in de fout. Het gaat om het aantal.
-- Wie D (een knop heeft één waarde) kiest, vergeet dat elke knop in I2.3 zeven waarden mocht hebben.
+- Goed: A (er zijn er veel te veel: 7 tot de macht 9, ruim 40 miljoen).
+- B of C: de leerling zoekt het probleem in het netwerk of de fout, niet in het aantal.
+- D: de leerling vergeet dat elke knop zeven waarden had.
 
-Daarna mondeling: "Een echt netwerk heeft miljoenen knoppen. Alles proberen kan niet. Wat dan?" Dat is stap 4 van vandaag. Eerst het andere probleem: hoe weet je dat een getraind model werkt?
+Vraag daarna mondeling:
 
-Mondelinge ophaalvraag uit een eerdere unit (D1.8): "Welke getallen geeft `range(3)`?" Goed: 0, 1 en 2. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het antwoord in eigen woorden herhalen. Zo bereid ik `for ronde in range(200)` voor.
+- "Een echt netwerk heeft miljoenen knoppen. Wat dan?" Dat komt straks. Eerst: hoe weet je of een getraind model werkt?
+- "Welke getallen geeft `range(3)`?" 0, 1 en 2. Dat heb je straks nodig bij `for ronde in range(200)`.
 
 ## Uitleg in kleine stappen
 
-Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
-
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Goed op wat je kent is niet genoeg (zelf ontdekt) | Nog geen namen |
-| 1 | 7, 8 | Trainingsdata en testdata: het model ziet de test nooit tijdens het leren | Geen validatiedata (alleen vwo, opdracht 5) |
-| 2 | 9, 10 | Overfitten: veel kleinere fout op training dan op test | Geen wiskunde, geen "te simpel" als term |
-| 3 | 11, 12 | Te weinig voorbeelden geeft ook een kloof; meer voorbeelden dichten hem | Niet: meer voorbeelden helpt elk model (Daan blijft slecht) |
-| 4 | 14 tot en met 17 | Trainen is stapjes: een proef houden alleen als de fout kleiner is | Geen gradiënten, geen stapgrootte, geen zekerheid dat de beste stand wordt gevonden |
+| 0 | 3 tot 5 | Goed op wat je kent is niet genoeg | Namen |
+| 1 | 7 en 8 | Trainingsdata en testdata: het model ziet de test nooit tijdens het leren | Validatiedata (alleen vwo, opdracht 5) |
+| 2 | 9 en 10 | Overfitten: veel kleinere trainingsfout dan testfout | "Te simpel" als term |
+| 3 | 11 en 12 | Meer voorbeelden maken de kloof kleiner | Dat meer voorbeelden elk model helpt (Daan blijft slecht) |
+| 4 | 14 tot 17 | Trainen in rondes: een proef houden alleen als de fout kleiner is | Gradiënten, stapgrootte |
 
-**Verbinding:** op slide 14 zeg ik dat 200 rondes bijna dezelfde lijn vinden als de 1281 lijnen van I2.2 (de vorige lessen), en op slide 16 wijs ik bij elke regel van de lus aan welke ronde van slide 14 dat is (van weergave naar weergave).
+**Slides 3 tot 5, 9 minuten.** Zeg tot slide 5 niets over overfitten, trainingsdata of testdata.
 
-**Ontdekken (slide 3 tot en met 5, 9 minuten).**
+1. Slide 3, 1 minuut: Noor en Daan leren van de acht leerlingen uit I2.2. Noor trekt de beste lijn (a = 0,7, b = 2,7). Daan onthoudt alles en geeft een nieuwe leerling het cijfer van de dichtstbijzijnde bekende leerling.
+2. Slide 4, 6 minuten: klik 1 is Noors lijn (fout 0,3), klik 2 Daans trapjes (fout 0,0). Vraag: "Wie wint?" Vraag vóór klik 3 op het wisbordje: "Wie voorspelt vier nieuwe leerlingen het best, N of D?" Turf. Klik 3 tot 5: nieuwe leerlingen, de fouten als streepjes, Noor 0,6 en Daan 1,6. Laat twee leerlingen uitleggen waarom.
+3. Slide 5, 2 minuten: een leerling zegt de ontdekking in eigen woorden, dan pas de namen. Zeg erbij: "De zes nieuwe berichten in I2.1 waren al testdata."
 
-1. Slide 3, 1 minuut. Noor en Daan leren van dezelfde acht leerlingen als in I2.2. Noor trekt de beste lijn (uit I2.2: a = 0,7, b = 2,7). Daan onthoudt elk cijfer en geeft voor een nieuwe leerling het cijfer van de dichtstbijzijnde bekende leerling.
-2. Slide 4, 6 minuten. Eén klik per stap. Klik 1: Noors lijn (gemiddelde fout per leerling 0,3). Klik 2: Daans trapjes, fout 0,0. "Wie wint?" De meesten zeggen Daan. Stop voor klik 3 en vraag op het wisbordje: "Wie voorspelt vier nieuwe leerlingen straks het best, N of D?" Turf. Klik 3: vier nieuwe leerlingen. Klik 4: de fouten als streepjes. Klik 5: Noor 0,6, Daan 1,6. Laat de klas verwoorden waarom.
-3. Slide 5, 2 minuten. Een leerling zegt de ontdekking in eigen woorden, dan de zin op de slide. Dan pas de namen. Brug naar I2.1: de zes nieuwe berichten daar waren al testdata (ze zaten niet bij de tien voorbeelden).
+**Slide 7, 2 minuten.** "Net waren de nieuwe leerlingen de test. Ze zaten niet bij de acht." Je splitst vooraf, op toeval, bijvoorbeeld 80 procent trainen en 20 procent testen. Ziet het model de testdata tijdens het leren, dan is de test een toets met open boek.
 
-Ik zeg tot slide 5 niets over "overfitten", "trainingsdata" of "testdata".
+**Slide 9, 2 minuten.** "Daan heeft ook het toeval in elk cijfer onthouden. Bij nieuwe leerlingen is dat toeval anders." Overfitten herken je aan een veel kleinere trainingsfout dan testfout. Dat Noor iets slechter wordt (0,3 naar 0,6) is normaal: het verschil moet klein zijn.
+
+**Slide 11, 4 minuten.** Laat eerst voorspellen: "Wat doen de twee fouten als de lijn van meer voorbeelden leert?" Klik dan door:
+
+1. Klik 1, 2 voorbeelden: "Door twee punten gaat precies één lijn: 0,03 op bekende, 1,41 op nieuwe voorbeelden."
+2. Klik 2 en 3, 4 en 8 voorbeelden: de kloof krimpt.
+3. Klik 4 tot 6, 16 tot 64 voorbeelden: de lijnen komen samen bij 0,33. "Dat is de ruis: toeval van ongeveer plus of min 1 in elk cijfer. Lager kan geen model."
+
+De getallen zijn gemiddelden over 30 keer trainen; vwo rekent ze na in opdracht 7.
+
+**Verbinding:** op slide 14 zet je de 200 rondes naast de 1281 lijnen van I2.2. Op slide 16 wijs je bij elke regel code de ronde van slide 14 aan.
 
 ## Voordoen (hardop denken)
 
-**Slide 14, 4 minuten.** Het voordoen van de trainingsronde. Eerst vraag ik: "Alles proberen kan niet meer. Wat zou jij doen?" Dan één klik per gekozen ronde. Ik zeg elke ronde dezelfde vier zinnen: "Ik draai een beetje aan a en b." "Wat is de fout van deze proef?" "Is die kleiner dan mijn beste?" "Ja: houden. Nee: weggooien."
+**Slide 14, 4 minuten.** Vraag eerst: "Alles proberen kan niet. Wat zou jij doen?" Geef één klik per ronde en zeg elke keer dezelfde vier zinnen:
 
-| Klik | Wat ik zeg |
+1. "Ik draai een beetje aan a en b."
+2. "Wat is de fout van deze proef?"
+3. "Is die kleiner dan mijn beste?"
+4. "Ja: houden. Nee: weggooien."
+
+| Klik | Wat je zegt |
 | --- | --- |
 | 0 | "Begin: a is 0 en b is 0. De fout is 299." |
-| 1 | "Ronde 1. Ik draai een beetje: de gestippelde lijn. De fout is 314,99. Is dat kleiner dan 299? Nee. Weggooien." |
-| 2 | "Ronde 2. De fout is 287,57. Kleiner dan 299. Houden: de lijn schuift naar de nieuwe stand." |
-| 3 | "Ronde 3. 290,81, niet kleiner dan 287,57. Weggooien." |
-| 4 | "Ronde 4. 258,06. Kleiner. Houden." |
-| 5 | "Ronde 5. 322,74. Veel groter. Weggooien. Niet elke ronde helpt, en dat hoeft ook niet." |
+| 1 | "Ronde 1: de gestippelde lijn. Fout 314,99. Kleiner dan 299? Nee. Weggooien." |
+| 2 | "Ronde 2: 287,57. Kleiner. Houden: de lijn schuift." |
+| 3 | "Ronde 3: 290,81. Niet kleiner dan 287,57. Weggooien." |
+| 4 | "Ronde 4: 258,06. Kleiner. Houden." |
+| 5 | "Ronde 5: 322,74. Weggooien. Niet elke ronde helpt, en dat hoeft ook niet." |
 | 6 | "Ronde 12: de beste fout is nu 187,36." |
-| 7 tot 10 | "Na 20, 50, 100 en 200 rondes: de lijn schuift steeds dichter naar de stippen, en na 200 rondes is de fout 2,16. Dat is dezelfde uitkomst als in I2.2, met 200 proeven in plaats van 1281." |
+| 7 tot 10 | "Na 200 rondes is de fout 2,16. Dat is de lijn uit I2.2, met 200 proeven in plaats van 1281." |
 
-Daarna zeg ik: "Dit werkt ook met miljoenen knoppen: je draait een beetje aan álle knoppen. Echte netwerken gebruiken een slimmere stap dan toeval, maar het idee is hetzelfde."
+Zeg daarna: "Dit werkt ook met miljoenen knoppen: je draait een beetje aan alle knoppen. Echte netwerken kiezen de stap slimmer dan toeval, maar het idee is hetzelfde."
 
-**Slide 16, 1 minuut.** Ik loop de code regel voor regel na en zeg de waarden hardop: "In ronde 1 is nieuw_a 0 plus min 0,073, dus min 0,073, en nieuw_b is 0 plus 0,208. De fout daarvan is 314,99. Is dat kleiner dan 299,0? Nee. Dus a en b blijven 0." Haakt iemand af (een wisbordje dat niet omhoog gaat), dan ga ik terug naar de rondes van slide 14. De code per klik: "Beginstand." "Een toevallig duwtje aan a en b." "Is de proef beter? Dan wordt de proef de nieuwe stand."
+**Slide 16, 1 minuut.** Loop de code regel voor regel na en zeg de waarden hardop: "In ronde 1 is nieuw_a 0 plus min 0,073, en nieuw_b is 0 plus 0,208. De fout is 314,99. Kleiner dan 299? Nee. Dus a en b blijven 0." Haakt iemand af, ga dan terug naar slide 14.
 
 ## Begeleide inoefening en controle van begrip
 
-Zes controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | 100 voorbeelden: wat doe je? | B (trainen op 80, testen op de rest) | 1 | Terug naar slide 4, klik 5: de testleerlingen waren nieuw |
-| 2 | 10 | Welk model leerde uit het hoofd: P (0,0 / 1,8), Q (0,4 / 0,7), R (1,2 / 1,3)? | A (P) | 2 | Alleen naar het verschil per rij kijken: 1,8, 0,3 en 0,1 |
-| 3 | 12 | Training 0,0 en test 1,4 bij 2 voorbeelden: wat doe je? | C (meer voorbeelden) | 2 | Slide 11 nog eens, klik 1 en klik 6 |
-| 4 | 13 | Welk van de modellen A tot en met D kies je? | D (0,6 / 0,7) | 2 | De verschillen samen uitrekenen, daarna kiezen op de laagste testfout |
-| 5 | 15 | De proef geeft een grotere fout: wat nu? | B (de proef gaat weg, de oude stand blijft) | 3 | Slide 14, klik 1 en 2 vergelijken |
-| 6 | 17 | Wat doet `random.uniform(-0.1, 0.1)`? | D (een toevallig getal tussen −0,1 en 0,1) | 3 | De regel uitspreken: "a plus een klein toevallig getal" |
+| 1 | 8 | 100 voorbeelden: wat doe je? | B (trainen op 80, testen op de rest) | 1 | Slide 4, klik 5: de testleerlingen waren nieuw |
+| 2 | 10 | Welk model leerde uit het hoofd? | A (P: 0,0 en 1,8) | 2 | Kijk samen alleen naar het verschil per rij |
+| 3 | 12 | Training 0,0, test 1,4, twee voorbeelden: wat doe je? | C (meer voorbeelden) | 2 | Slide 11 opnieuw, klik 1 en 6 |
+| 4 | 13 | Welk model kies je? | D (0,6 en 0,7) | 2 | Reken de verschillen samen uit, kies op de laagste testfout |
+| 5 | 15 | De proef geeft een grotere fout: wat nu? | B (de oude stand blijft) | 3 | Slide 14, vergelijk klik 1 en 2 |
+| 6 | 17 | Wat doet `random.uniform(-0.1, 0.1)`? | D (een toevallig getal tussen −0,1 en 0,1) | 3 | Zeg de regel hardop: "a plus een klein toevallig getal" |
 
-**Begeleide inoefening (slide 13, 5 minuten), werkblad opdracht 2.** Vier modellen (A: 2,5 / 2,6; B: 0,0 / 2,1; C: 0,4 / 1,5; D: 0,6 / 0,7).
+Wat een fout antwoord betekent:
 
-- Ik doe: model B. "Op de training perfect, op de test 2,1. Verschil 2,1. Dat is overfitten." Ik schrijf het erbij.
-- Wij doen: model A. "Slecht op training en test, verschil klein: te simpel."
-- Jij doet: model C en D in tweetallen (2 minuten) op het werkblad, daarna moment 4: ieder schrijft de letter van het model dat hij kiest.
+- Moment 1, A of C: de leerling test op voorbeelden die het model al kent, zoals Daan. D: zonder trainen is er niets om te testen.
+- Moment 2, B: Q heeft de laagste testfout, maar dat was de vraag niet. C: R is slecht op beide, dus te simpel.
+- Moment 3, A: kijkt alleen naar de trainingsfout. B: met de testdata meetrainen maakt de test waardeloos.
+- Moment 4, B: kijkt alleen naar de trainingsfout. A: kijkt naar het kleine verschil, niet naar hoe groot de fout is.
+- Moment 5, A: houdt elke proef. C: de lus loopt altijd alle rondes.
+- Moment 6, B: verwart het met `fout`. C: ziet niet dat de regel `a + …` het optellen doet.
 
-Wat de foute antwoorden betekenen:
+**Slide 13, 5 minuten: werkblad opdracht 2.**
 
-- Moment 1, antwoord A of C: de leerling test op voorbeelden die het model al kende (Daan). Antwoord D: geen model om te testen.
-- Moment 2, antwoord B: de leerling ziet de laagste testfout van Q, het beste model, maar niet de vraag. Antwoord C: een model dat op beide slecht scoort is te simpel, niet uit het hoofd geleerd.
-- Moment 3, antwoord A: kijkt alleen naar de trainingsfout. Antwoord B: wil de testdata meetrainen, dan is de test niet meer nieuw.
-- Moment 4, antwoord B: kijkt alleen naar de trainingsfout. Antwoord A: kijkt naar het kleine verschil, niet naar hoe groot de fout is.
-- Moment 5, antwoord A: houdt elke proef, dan wordt de fout niet gegarandeerd kleiner. Antwoord C: de lus loopt altijd alle rondes.
-- Moment 6, antwoord C: ziet niet dat de functie alleen een getal geeft.
+1. Model B doe jij voor: "Op de training perfect, op de test 2,1. Verschil 2,1. Dat is overfitten." Schrijf het op het bord.
+2. Model A samen: "Slecht op training én test, klein verschil. Dit model is te simpel."
+3. Model C en D in tweetallen, 2 minuten. Daarna moment 4.
 
 ## Zelfstandig werken
 
-**Slide 18, 8 minuten.** Alleen starten als moment 4 en 5 goed gingen. Anders eerst opdracht 2 klassikaal nakijken.
+**Slide 18, 8 minuten.** Begin pas als moment 4 en 5 goed gingen; kijk anders eerst opdracht 2 klassikaal na.
 
-De instructie telt mee in de acht minuten en staat ook op de slide:
+De slide zegt het al: havo maakt opdracht 1 en dan 3, vwo opdracht 4 en dan 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Wat niet af is, is huiswerk.
 
-- Wat: havo opdracht 1, dan 3; vwo opdracht 4, dan 5.
-- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: acht minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik kijk tijdens het rondlopen mee. Wat in de tabel huiswerk heet, doe je thuis.
-- Klaar: opdracht 6.
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | Daan voorspelt vier nieuwe leerlingen | in de les | huiswerk |
+| 2 | vastzetting | Welk model kies je? | samen | samen |
+| 3 | verdieping | De voorbeelden verdelen | in de les | extra |
+| 4 | vastzetting | De trainingslus met de hand | huiswerk | in de les |
+| 5 | verdieping | Eerlijk testen, validatiedata | extra | in de les |
+| 6 | synthese | De kloof in Python (computer) | huiswerk | huiswerk |
+| 7 | synthese | Gemiddeld over 30 keer trainen (computer) | extra | huiswerk |
 
-| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Daan voorspelt vier nieuwe leerlingen | in de les | huiswerk | 5 |
-| 2 | vastzetting | Welk model kies je (begeleid) | in de les gedaan | in de les gedaan | al gedaan |
-| 3 | verdieping | De data verdelen en lekken | in de les | extra | 3 |
-| 4 | vastzetting | De trainingslus met de hand | huiswerk | in de les | 4 |
-| 5 | verdieping | Eerlijk testen en validatiedata | extra | in de les | 4 |
-| 6 | synthese | Python: de kloof in de grafiek zelf maken | huiswerk | huiswerk | 20 tot 25 met opstarten van de computer |
-
-Havo: 5 + 3 = 8 minuten in de les. Vwo: 4 + 4 = 8 minuten in de les.
-
-**Huiswerk.** Havo: opdracht 4 (ongeveer 5 minuten) en opdracht 6a en 6b (ongeveer 20 minuten, inclusief opstarten van de computer). Vwo: opdracht 1 (5 minuten) en opdracht 6, ook 6c en 6d (ongeveer 25 minuten).
-
-Wie bij een controlemoment onder de balk zat, werkt de eerste minuten met mij aan opdracht 2 en gaat daarna zelfstandig verder. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 1 vraag ik "Hoe controleer je dat?", bij opdracht 3 en 4 "Wat is je volgende stap?". Opdracht 1 tot en met 5 kunnen op papier; opdracht 6 heeft een computer met Python nodig.
+Wie bij een moment fout had, maakt eerst met jou opdracht 2 af. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1) of "Wat is je volgende stap?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 4 minuten.** Drie vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 19, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Waarom test je een model op nieuwe voorbeelden? Antwoord: anders weet je alleen hoe goed het model is op wat het al kent. (doel 1)
-2. Training 0,0 en test 2,0. Wat is dat en wat doe je eraan? Antwoord: overfitten; meer en gevarieerdere voorbeelden verzamelen of een eenvoudiger model kiezen. (doel 2)
-3. Een proef geeft een grotere fout. Wat gebeurt er? Antwoord: de proef wordt weggegooid, de oude knoppen blijven. (doel 3)
+1. Waarom test je een model op nieuwe voorbeelden? (doel 1: anders weet je alleen hoe goed het is op wat het al kent)
+2. Training 0,0 en test 2,0. Wat is dat, en wat doe je eraan? (doel 2: overfitten; meer voorbeelden of een eenvoudiger model)
+3. Een proef geeft een grotere fout. Wat gebeurt er? (doel 3: de proef gaat weg, de oude stand blijft)
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: beide oplossingen … %, één … %, "langer trainen" … %. Vraag 3: goed … %, fout … %. Wie alleen "meer data" of alleen "simpeler" noemt, heeft één goed antwoord; wie "langer trainen" zegt, begrijpt het probleem nog niet. Is minder dan 80% goed bij vraag 2, dan begin ik I2.5 met één rekenvoorbeeld van overfitten (training 0,0, test 2,0). Slide 20 is de vooruitblik: ook een taalmodel heeft knoppen die getraind en getest worden, met veel tekst.
+Na de les: vraag 1 goed … %. Vraag 2: beide oplossingen … %, één … %, "langer trainen" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin I2.5 dan met één rekenvoorbeeld van overfitten.
+
+**Slide 20.** Vooruitblik: ook een taalmodel heeft knoppen die getraind en getest worden, met heel veel tekst.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** rekent Daans fout op de nieuwe leerlingen uit (opdracht 1), vergelijkt vier modellen (opdracht 2) en bedenkt wat er mis kan met de verdeling van data (opdracht 3). De trainingslus met de hand (opdracht 4) is huiswerk.
-- **Vwo:** werkt de trainingslus met de hand uit (opdracht 4) en redeneert over eerlijk testen met een derde groep (opdracht 5: validatiedata). Thuis berekent het vwo de gemiddelde grafiek zelf (6c, 6d).
-- **Sneller klaar (beide):** opdracht 6 of, voor havo, opdracht 5.
-- **Meer steun nodig:** opdracht 1, alleen de eerste twee rijen, met de drie regels uit het voordoen: dichtstbijzijnde, verschil, kwadraat.
+- **Havo:** Daans fout op nieuwe leerlingen uitrekenen (opdracht 1), modellen vergelijken (opdracht 2) en de voorbeelden verdelen (opdracht 3). De trainingslus (opdracht 4) is huiswerk.
+- **Vwo:** de trainingslus met de hand (opdracht 4), eerlijk testen met een derde groep (opdracht 5) en thuis de gemiddelde grafiek zelf maken (opdracht 7).
+- **Sneller klaar:** opdracht 6, of opdracht 5 voor havo.
+- **Meer steun nodig:** doe de eerste twee rijen van opdracht 1 samen, met drie stappen: dichtstbijzijnde, verschil, kwadraat.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Testdata | testdata | Voorbeelden die het model nooit zag tijdens het leren | De vier nieuwe leerlingen bij Noor en Daan | De acht leerlingen waarop het model trainde |
-| Overfitten | overfitten | Te precies op de trainingsdata gepast, dus slecht op nieuwe voorbeelden | Daan: fout 0,0 op training en 1,6 op test | Noor: 0,3 tegen 0,6 |
-| Trainingsronde | trainingsronde | Een proef met nieuwe knoppen, die je houdt als de fout kleiner is | Ronde 2: fout 287,57 tegen 299,0 | Alle knopstanden proberen |
+| Testdata | testdata | Voorbeelden die het model nooit zag tijdens het leren | De vier nieuwe leerlingen | De acht leerlingen waarop het model trainde |
+| Overfitten | overfitten | Te precies op de trainingsdata gepast, dus slecht op nieuwe voorbeelden | Daan: 0,0 op training, 1,6 op test | Noor: 0,3 tegen 0,6 |
+| Trainingsronde | trainingsronde | Een proef die je houdt als de fout kleiner is | Ronde 2: 287,57 tegen 299,0 | Alle knopstanden proberen |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een fout van 0 op de training is het beste | Antwoord B bij moment 4 | Vraag bij elke tabel eerst naar de testfout | Slide 4 klik 2 en 5: Daan scoort 0 en verliest | Hypothese |
-| Je mag de testdata meetrainen als je weinig data hebt | Antwoord B bij moment 3 | Zeg bij slide 7 dat het model de test nooit ziet tijdens het leren | Open boek-toets: de test meet dan niets meer | Hypothese |
-| Meer data lost elke fout op | Zegt "meer data" bij elke vraag | Zeg bij slide 11 dat meer voorbeelden alleen de kloof dichten | Daan blijft slecht met meer data, alleen de lijn profiteert (slide 11 noemt de ruis) | Hypothese |
-| Trainen is zoeken naar de perfecte stand | Zegt "tot de fout nul is" | Noem op slide 11 de ruis en de ondergrens 0,33 | Slide 11: er is ruis, de ondergrens ligt bij 0,33 | Hypothese |
-| Een model dat beter scoort begrijpt het beter | Zegt "Noor snapt het" | Zeg zelf "het model scoort", niet "het begrijpt" | Ook Noor "snapt" niets: een lijn met twee knoppen | Hypothese |
+| Een fout van 0 op de training is het best | Moment 4, B | Vraag bij elke tabel eerst naar de testfout | Slide 4, klik 2 en 5: Daan scoort 0 en verliest | hypothese |
+| Bij weinig data mag je de testdata meetrainen | Moment 3, B | Zeg bij slide 7 dat het model de test nooit ziet | Een toets met open boek meet niets | hypothese |
+| Meer data lost elke fout op | Zegt bij elke vraag "meer data" | Zeg bij slide 11 dat meer voorbeelden de kloof dichten | Daan blijft slecht met meer data | hypothese |
+| Trainen gaat door tot de fout nul is | Zegt "tot de fout nul is" | Noem bij slide 11 de ruis | Slide 11: de bodem ligt bij 0,33 | hypothese |
+| Een model dat beter scoort, begrijpt het beter | Zegt "Noor snapt het" | Zeg zelf "het model scoort", niet "het begrijpt" | Noor is een lijn met twee knoppen | hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- I2.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften (de controlemomenten bij doel 1 tot 3), briefjes voor het exit-ticket.
-- Computers met Python voor opdracht 6 (mag huiswerk zijn). Alles werkt met gewoon Python, zonder extra bibliotheken. `random.seed(...)` zorgt dat iedereen dezelfde getallen krijgt: dat werkt vanaf Python 3 op elke computer hetzelfde voor `random.uniform` en `random.random`.
-- Alle gegevens (uren en cijfers) zijn verzonnen; de 200 testvoorbeelden en de trainingsvoorbeelden van opdracht 6 komen uit `random` met vaste `seed`.
-- De getallen in de slides (grafiek op slide 11, de trainingsrondes op slide 14) zijn met Python berekend en staan in de componenten (`LeerCurve.vue`, `TrainSpoor.vue`). Draai opdracht 6 om ze te controleren.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Computers met Python voor opdracht 6 en 7 (mag thuis), zonder extra bibliotheken. Door `random.seed` krijgt iedereen dezelfde getallen.
+- De getallen op slide 11 en 14 zijn met Python berekend; opdracht 6 en 7 laten ze narekenen.

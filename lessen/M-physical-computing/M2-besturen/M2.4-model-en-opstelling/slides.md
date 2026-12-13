@@ -188,7 +188,7 @@ Slagboom-tweetallen ijken geen getal: zij meten hoe lang de boom nodig heeft om 
 
 - Stap 1, 2 en 3 in je tweetal
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan tweetal, dan ik
+- Vast? Eerst een ander tweetal, dan ik
 - Klaar? Werk je logboek en testverwachting bij
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -201,9 +201,9 @@ Ik loop langs en teken af.
 
 <!--
 PRACTICUM (0:22 tot 0:46). Begin pas als controle 2 en 3 goed gingen. Gingen ze niet goed, dan doe ik eerst een voorbeeld klassikaal.
-Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
+Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan stap 1 met het ingevulde blad van de koelkastdeur. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (zie het lesplan voor de criteria); mijlpaal 2 aan het eind of in M2.5.
+Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (de criteria staan in de antwoorden); mijlpaal 2 aan het eind of in M2.5.
 Tijdcontrole: om 0:28 heeft elk tweetal een proces en eisen; om 0:36 werkt elk tweetal aan het model of aan stap 3; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
 

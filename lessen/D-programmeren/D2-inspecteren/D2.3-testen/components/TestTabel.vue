@@ -76,7 +76,7 @@ const klaar = computed(() => !!huidig.value?.uitgevoerd)
   align-items: start;
 }
 .tt-eis {
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 12px 16px;
   font-size: 18px;

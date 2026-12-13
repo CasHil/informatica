@@ -3,26 +3,26 @@
     "component": "VerwarrendFormulier",
     "slug": "formulieren-en-foutmeldingen",
     "titel": "Formulieren en foutmeldingen",
-    "intro": "Een formulier hoort je te helpen om iets in te vullen. Als veel mensen er moeite mee hebben, ligt dat meestal aan het ontwerp en niet aan de gebruiker. Hier zie je een formulier om je aan te melden voor een excursie. Vul het in en klik op **Verzenden**. Let goed op wat er gebeurt, ook als je even moet wachten, en kijk wat er met wat je had ingevuld gebeurt.",
+    "intro": "Hier zie je een formulier om je aan te melden voor een excursie. Vul het in en klik op **Verzenden**. Let op wat er gebeurt, ook als je even moet wachten.",
     "opdrachten": [
       {
-        "vraag": "Vul een naam in, vul bij geboortedatum `3 mei 2010` in en klik op **Verzenden**. Wat gebeurt er, en wat gebeurt er met wat je had ingevuld?",
+        "vraag": "Vul een naam in, typ bij geboortedatum `3 mei 2010` en klik op **Verzenden**. Wat gebeurt er?",
         "antwoord": "Eerst gebeurt er ongeveer drie seconden niets. Dan staat er 'Fout 17' en zijn alle velden leeg. Je weet niet wat er fout was."
       },
       {
-        "vraag": "Probeer het nu met een datum in de vorm 03/05/2010. Wat gebeurt er, en welke regel bleef verborgen?",
-        "antwoord": "Nu staat er 'Aangemeld.' De verborgen regel: de datum moet als dd/mm/jjjj, met twee cijfers voor dag en maand en een schuine streep. Het formulier zegt dat nergens."
+        "vraag": "Probeer het nu met de datum 03/05/2010. Welke regel bleef verborgen?",
+        "antwoord": "Nu staat er 'Aangemeld.' De datum moet als dd/mm/jjjj: twee cijfers voor dag en maand, met schuine strepen. Het formulier zegt dat nergens."
       },
       {
         "vraag": "Vul alles in en klik op **Wissen**. Wat valt je op?",
         "antwoord": "Alles is meteen weg, zonder vraag of terugknop. Een vergissing kun je niet herstellen."
       },
       {
-        "vraag": "Noem drie dingen die niet kloppen, elk met wat jij deed, wat je verwachtte en wat er gebeurde.",
-        "antwoord": "Bijvoorbeeld: (1) ik typte een datum, ik verwachtte dat die werd geaccepteerd, maar er kwam Fout 17; (2) ik klikte op Verzenden, ik verwachtte een reactie, maar er gebeurde drie seconden niets; (3) ik klikte op Wissen, ik verwachtte een vraag, maar alles was meteen weg."
+        "vraag": "Noem drie dingen die niet kloppen. Zeg bij elk wat je deed, wat je verwachtte en wat er gebeurde.",
+        "antwoord": "Bijvoorbeeld: ik typte een datum en verwachtte dat die goed was, maar kreeg Fout 17. Ik klikte op Verzenden en verwachtte een reactie, maar drie seconden gebeurde er niets. Ik klikte op Wissen en verwachtte een vraag, maar alles was meteen weg."
       }
     ],
-    "kern": "Als iemand dit formulier niet invult, ligt dat aan het ontwerp en niet aan de gebruiker. Het zegt niet wat de regels zijn, reageert niet op wat je doet en maakt fouten niet duidelijk.",
+    "kern": "Hebben veel mensen moeite met dit formulier, dan ligt dat aan het ontwerp. Het zegt niet wat de regels zijn, reageert niet op wat je doet en maakt fouten niet duidelijk.",
     "begrippen": [
       {
         "term": "Foutmelding",
@@ -34,30 +34,30 @@
     "component": "Pictogrammen",
     "slug": "pictogrammen-en-knoppen",
     "titel": "Pictogrammen en knoppen",
-    "intro": "Een pictogram is een klein plaatje op een knop, zoals een prullenbak of een kruisje. Het werkt alleen als iedereen meteen snapt wat het doet. Hier zie je een notitie-app met zes pictogrammen zonder naam. Bedenk eerst bij elk pictogram wat het volgens jou doet. Tik dan erop en kijk wat er echt gebeurt. Onderaan staat hoe vaak je getikt hebt. Met **Toon namen** zie je hoe het had gekund.",
+    "intro": "Hier zie je een notitie-app met zes pictogrammen zonder naam. Bedenk bij elk pictogram wat het doet, tik erop en kijk wat er echt gebeurt. Met **Toon namen** zie je hoe het had gekund.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wat doet het pictogram van de prullenbak? Tik erop.",
-        "antwoord": "Je denkt dat de notitie wordt verwijderd, maar hij wordt gearchiveerd: hij staat in het Archief en je ziet hem niet meer."
+        "vraag": "Wat doet het pictogram van de prullenbak? Voorspel het en tik erop.",
+        "antwoord": "Je denkt dat de notitie verdwijnt, maar hij wordt gearchiveerd: hij staat nu in het Archief."
       },
       {
         "vraag": "Er zijn twee pictogrammen met een kruisje. Doen ze hetzelfde?",
         "antwoord": "Nee. Het kruis in een vierkantje sluit de notitie (wijzigingen niet opgeslagen), het losse kruis verwijdert de notitie voorgoed."
       },
       {
-        "vraag": "Hoeveel tikken heb je nodig om een kopie van de notitie te maken? Begin met **Opnieuw** en zoek het. Hint: het zit in het menu.",
+        "vraag": "Hoeveel tikken heb je nodig om een kopie van de notitie te maken? Begin met **Opnieuw**. Tip: kijk in het menu.",
         "antwoord": "4 tikken: menu, Extra, Opties, Kopie maken. Het zit diep verstopt."
       },
       {
-        "vraag": "Tik op het vraagtekenpictogram (hulp). Wat krijg je, en is dat handig als je snel iets wilt weten?",
+        "vraag": "Tik op het vraagteken. Is wat je krijgt handig als je snel iets wilt weten?",
         "antwoord": "Een pdf van 212 pagina's waarin je niet kunt zoeken. Dat is niet handig voor een snelle vraag."
       },
       {
-        "vraag": "Klik op **Toon namen**. Wat verandert er, en wat had je daarmee eerder kunnen weten?",
+        "vraag": "Klik op **Toon namen**. Wat verandert er?",
         "antwoord": "Onder elk pictogram komt een naam (Delen, Archiveren, Sluiten, Verwijderen, Menu, Help). Dan hoef je niet te raden wat het doet."
       }
     ],
-    "kern": "Een pictogram zonder naam is een gok. Als het niet duidelijk is wat een knop doet, dan is dat een fout van het ontwerp: zet er een naam bij en zet vaak gebruikte dingen niet ver weg.",
+    "kern": "Een pictogram zonder naam is een gok, en dat is een fout van het ontwerp. Zet er een naam bij en verstop vaak gebruikte dingen niet diep in een menu.",
     "begrippen": [
       {
         "term": "Archiveren",
@@ -73,7 +73,7 @@
     "component": "Deur",
     "slug": "duwen-of-trekken",
     "titel": "Duwen of trekken",
-    "intro": "Een ontwerp moet laten zien wat je ermee kunt doen. Een deur met een handvat nodigt uit om te trekken, een plaat vlak tegen de deur nodigt uit om te duwen. Hier zie je een deur waar je naar buiten wilt. Beslis eerst voor jezelf: trek je of duw je? Probeer het dan uit met **Trek aan de deur** en **Duw tegen de deur**. Met **Betere deur** zie je hoe het ook kan.",
+    "intro": "Je staat binnen en wilt naar buiten. Beslis eerst: trek je of duw je? Probeer het dan met **Trek aan de deur** en **Duw tegen de deur**, en kijk daarna naar **Betere deur**.",
     "opdrachten": [
       {
         "vraag": "Kies eerst: trekken of duwen? Probeer dan allebei.",
@@ -81,18 +81,18 @@
       },
       {
         "vraag": "Zoek het woord 'duwen' op de deur. Waarom zie je het niet meteen?",
-        "antwoord": "Het staat klein onderaan, tussen vier grotere stickers. Wat er toe doet verdrinkt tussen wat er niet toe doet."
+        "antwoord": "Het staat klein onderaan, tussen vier grotere stickers. Wat ertoe doet, valt weg tussen wat er niet toe doet."
       },
       {
-        "vraag": "Klik op **Betere deur** en probeer weer te trekken en te duwen. Wat is er veranderd?",
+        "vraag": "Klik op **Betere deur** en probeer opnieuw. Wat is er veranderd?",
         "antwoord": "De deur heeft nu een duwplaat met één groot woord: DUWEN. Het ontwerp zegt zelf wat je moet doen. Wie toch trekt, merkt het meteen."
       },
       {
-        "vraag": "Is wie aan de eerste deur trekt dom?",
+        "vraag": "Is iemand die aan de eerste deur trekt dom?",
         "antwoord": "Nee. Als veel mensen dezelfde fout maken, ligt het aan het ontwerp. Het handvat zegt trekken, de deur wil duwen."
       }
     ],
-    "kern": "Een ontwerp moet laten zien wat je ermee kunt doen. Een handvat dat 'trekken' zegt bij een deur die je moet duwen, is een ontwerpfout, geen gebruikersfout.",
+    "kern": "Een ontwerp moet laten zien wat je ermee kunt doen. Een handvat dat 'trekken' zegt bij een deur die je moet duwen, is een fout van het ontwerp, niet van de gebruiker.",
     "begrippen": [
       {
         "term": "Ontwerpfout",
@@ -105,7 +105,7 @@
     "dia": 12,
     "slug": "de-drie-vragen-van-een-gebruiker",
     "titel": "De drie vragen van een gebruiker",
-    "intro": "Wie een app of apparaat gebruikt, stelt zichzelf onbewust drie vragen: wat kan ik hier doen, wat gebeurt er nu, en wat als ik iets fout doe? Klachten over een ontwerp zijn meestal terug te voeren op een van die drie. Hier zie je de drie vragen als kolommen en zes klachten. Bij elke klacht heb je twee klikken: eerst verschijnt de klacht in het midden, daarna gaat hij naar zijn kolom. Bedenk bij elke klacht eerst zelf in welke kolom hij hoort.",
+    "intro": "Wie een app of apparaat gebruikt, stelt zichzelf drie vragen: wat kan ik hier doen, wat gebeurt er nu, en wat als ik iets fout doe? Je ziet die drie vragen als kolommen, en zes klachten. Bedenk bij elke klacht zelf de kolom en klik dan op **Volgende**.",
     "props": {
       "van": 0,
       "tot": 6
@@ -113,7 +113,7 @@
     "stappen": 12,
     "opdrachten": [
       {
-        "vraag": "Sorteer alle zes klachten: bedenk bij elke klacht eerst de kolom en klik dan op **Volgende**. Wat is de uitkomst?",
+        "vraag": "Sorteer alle zes klachten. In welke kolom komt elke klacht?",
         "antwoord": "Kolom 1 (Wat kan ik hier doen?): het handvat dat 'trekken' zegt en de pictogrammen zonder naam. Kolom 2 (Wat gebeurt er nu?): drie seconden niets na Verzenden en de prullenbak die archiveert. Kolom 3 (Wat als ik iets fout doe?): Wissen dat alles wist en een datum die niet kan."
       },
       {
@@ -153,7 +153,7 @@
     "slug": "toegankelijkheid",
     "titel": "Toegankelijkheid",
     "stappen": 0,
-    "intro": "Een ontwerp is toegankelijk als iedereen het kan gebruiken, ook mensen die kleuren anders zien, weinig contrast kunnen lezen of geen muis gebruiken. Hier zie je een klein treinscherm in een slecht en een goed ontwerp. Kies bij **Zo kijk je** hoe iemand naar het scherm kijkt, en wissel tussen **Slecht** en **Goed**. Bij **Alleen toetsenbord** druk je met de knop op Tab.",
+    "intro": "Een ontwerp is toegankelijk als iedereen het kan gebruiken, ook wie kleuren anders ziet, weinig contrast ziet of geen muis gebruikt. Kies bij **Zo kijk je** hoe iemand naar dit treinscherm kijkt, en wissel tussen **Slecht** en **Goed**. Bij **Alleen toetsenbord** druk je op de knop Tab.",
     "begrippen": [
       {
         "term": "Kleurenblind",
@@ -170,22 +170,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kies **Slecht** en kijk als groenblind. Hoe zien het rode en groene bolletje eruit, en kun je zien welke trein vertraagd is?",
-        "antwoord": "Het groen wordt #897a48 en het rood #685926: twee bruingele tinten. Het verschil tussen de kleuren (de afstand tussen de RGB-waarden) is van 207 gegaan naar 58. Wie alleen op de kleur let, ziet bijna niet welke trein vertraagd is."
+        "vraag": "Kies **Slecht** en kijk als groenblind. Kun je zien welke trein vertraagd is?",
+        "antwoord": "Bijna niet. Groen wordt #897a48 en rood #685926: twee bruingele tinten. De afstand tussen de kleuren zakt van 207 naar 58."
       },
       {
-        "vraag": "Kies nu **Goed** en kijk weer als groenblind. Wat is er veranderd en waarom helpt het?",
-        "antwoord": "Bij elke trein staat nu ook een woord en een symbool (✓ Op tijd, ▲ 12 minuten vertraagd). De informatie zit niet meer alleen in de kleur, dus het scherm werkt ook voor wie rood en groen niet uit elkaar houdt."
+        "vraag": "Kies nu **Goed** en kijk weer als groenblind. Waarom werkt dit scherm wel?",
+        "antwoord": "Bij elke trein staat ook een woord en een symbool: ✓ Op tijd en ▲ 12 minuten vertraagd. De informatie zit dus niet alleen in de kleur."
       },
       {
         "vraag": "Kijk met **Weinig contrast** naar beide ontwerpen. Wat gebeurt er met het kleine lettertje?",
-        "antwoord": "Bij Slecht zakt de contrastverhouding van 2,0 : 1 naar 1,4 : 1: het lettertje verdwijnt bijna, en het was al te zwak (minimum 4,5 : 1). Bij Goed gaat het van 8,9 : 1 naar 2,6 : 1: je kunt het nog lezen, maar het valt onder de grens. Begin dus met veel contrast."
+        "antwoord": "Bij Slecht zakt het contrast van 2,0 : 1 naar 1,4 : 1, terwijl het minimum 4,5 : 1 is: het lettertje verdwijnt bijna. Bij Goed zakt het van 8,9 : 1 naar 2,6 : 1, en je kunt het nog lezen. Begin dus met veel contrast."
       },
       {
-        "vraag": "Kies **Alleen toetsenbord** en druk bij beide ontwerpen een paar keer op Tab. Wat is het probleem bij Slecht?",
-        "antwoord": "Er zijn maar 3 van de 4 onderdelen bereikbaar: „Annuleer” is niet met het toetsenbord te bedienen. En er staat geen rand om het onderdeel waar je bent, dus je weet niet waar je zit. Bij Goed kom je langs alle 4 en zie je steeds waar je bent."
+        "vraag": "Kies **Alleen toetsenbord** en druk bij beide ontwerpen een paar keer op Tab. Wat gaat er mis bij Slecht?",
+        "antwoord": "Je bereikt maar 3 van de 4 onderdelen: Annuleer kun je niet met het toetsenbord bedienen. En er staat geen rand om het onderdeel waar je bent. Bij Goed kom je langs alle 4 en zie je steeds waar je bent."
       }
     ],
-    "kern": "Een toegankelijk ontwerp vertrouwt nooit op één zintuig of één manier van bedienen: kleur krijgt een woord of symbool, tekst krijgt genoeg contrast, en alles werkt met het toetsenbord en laat zien waar je bent."
+    "kern": "Een toegankelijk ontwerp hangt nooit af van één zintuig of één manier van bedienen. Kleur krijgt een woord of symbool, tekst krijgt genoeg contrast en alles werkt met het toetsenbord."
   }
 ]

@@ -61,7 +61,7 @@ const beelden = computed<Beeld[]>(() => {
   }]
   uit.push({
     stap: 1, rest, munt: 0, gegeven: [],
-    zeg: `Stap 1: de grootste munt, ${naam(m[0])}. In de pseudocode is dat \`i ← 0\` (plek 0 van de lijst), in de flowchart het eerste vierkant.`,
+    zeg: `Stap 1: de grootste munt, ${naam(m[0])}. In de pseudocode is dat \`i ← 0\` (index 0 van de lijst), in de flowchart de eerste rechthoek.`,
   })
   let veilig = 0
   while (rest > 0 && i < m.length && veilig++ < 60) {
@@ -134,7 +134,7 @@ const zegStukken = computed(() => beeld.value.zeg.split('`').map((t, i) => ({ t,
       <svg class="dv-flow" viewBox="0 0 320 366" role="img" aria-label="Flowchart van het wisselgeld-algoritme">
         <defs>
           <marker id="dv-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M0 0 L10 5 L0 10 z" fill="#1B1F1C" />
+            <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
           </marker>
         </defs>
         <!-- pijlen -->
@@ -222,7 +222,7 @@ const zegStukken = computed(() => beeld.value.zeg.split('`').map((t, i) => ({ t,
   list-style: decimal;
   margin: 0;
   padding: 8px 8px 8px 2em;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   font-size: 16px;
   line-height: 1.25;
@@ -240,7 +240,7 @@ const zegStukken = computed(() => beeld.value.zeg.split('`').map((t, i) => ({ t,
   font-family: var(--f-mono);
   font-size: 14px;
   line-height: 1.45;
-  background: #EDE5D0;
+  background: #F3EDDD;
   border-radius: var(--r-sm);
   padding: 8px 0;
 }

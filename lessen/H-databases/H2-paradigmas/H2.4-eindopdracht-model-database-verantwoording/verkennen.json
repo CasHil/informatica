@@ -5,23 +5,44 @@
     "slug": "een-keuze-verantwoorden",
     "titel": "Een keuze verantwoorden",
     "begrippen": [
-      { "term": "Tabellen", "uitleg": "Gegevens in rijen en kolommen, met vaste kolommen. Een relationele database bewaart gegevens zo." },
-      { "term": "Documenten", "uitleg": "Alle gegevens van één ding bij elkaar, waarbij elk document andere gegevens mag hebben." },
-      { "term": "JOIN", "uitleg": "Een SQL-opdracht die rijen uit twee tabellen aan elkaar koppelt." }
+      {
+        "term": "Tabellen",
+        "uitleg": "Gegevens in rijen en kolommen, met vaste kolommen. Een relationele database bewaart gegevens zo."
+      },
+      {
+        "term": "Documenten",
+        "uitleg": "Alle gegevens van één ding bij elkaar, waarbij elk document andere gegevens mag hebben."
+      },
+      {
+        "term": "JOIN",
+        "uitleg": "Een SQL-opdracht die rijen uit twee tabellen aan elkaar koppelt."
+      }
     ],
-    "intro": "Wie een techniek kiest, zoals tabellen of documenten, moet zeggen waarom. Een goede verantwoording heeft vier delen: wat is nodig, wat is het voordeel, wat kost het en wat kies je daarom. Je ziet de uitleg van iemand die een database kiest voor een repaircafé, een café waar vrijwilligers kapotte spullen repareren. Klik op **Volgende**: bij elke klik krijgt één deel een naam en een kleur.",
+    "intro": "Een goede verantwoording van een keuze heeft vier delen: wat is nodig, wat is het voordeel, wat kost het en wat kies je daarom. Hier staat de uitleg van iemand die een database kiest voor een repaircafé, waar vrijwilligers kapotte spullen repareren. Klik op **Volgende**: bij elke klik krijgt één zin zijn naam.",
     "onderschriften": [
-      "Dit is de verantwoording van één keuze voor het repaircafé, in vier zinnen. Lees ze eerst door. Welke zin zegt wat het café nodig heeft, welke wat goed gaat en welke wat het kost?",
+      "De verantwoording van één keuze voor het repaircafé, in vier zinnen. Welke zin zegt wat het café nodig heeft, welke wat goed gaat en welke wat het kost?",
       "De eerste zin is de eis: wat het café nodig heeft. Het legt zes gegevens per reparatie vast en telt per vrijwilliger en per ruimte.",
-      "De tweede zin is het voordeel: waarom tabellen hier goed passen. De vaste kolommen en JOIN's passen bij de vragen, en de database dwingt zelf af dat een reparatie bij een bestaande vrijwilliger hoort.",
+      "De tweede zin is het voordeel: vaste kolommen en JOIN's passen bij de vragen, en de database dwingt zelf af dat een reparatie bij een bestaande vrijwilliger hoort.",
       "De derde zin is de prijs: wat het kost. Tabellen zijn minder flexibel, dus foto's of vrije opmerkingen passen er slecht in.",
       "De vierde zin is de keuze: tabellen, met opmerkingen later als losse documenten ernaast. Zonder deze zin weet de lezer niet wat je besluit."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: welke zin zegt wat het café nodig heeft? Klik op **Volgende** om te kijken.", "antwoord": "De eerste zin, de **eis**: het café legt zes gegevens per reparatie vast en telt per vrijwilliger en per ruimte." },
-      { "vraag": "Welke zin legt uit waarom tabellen hier goed passen, en welke zegt wat het kost?", "antwoord": "De tweede zin is het **voordeel**: vaste kolommen en JOIN's, en de database dwingt af dat een reparatie bij een bestaande vrijwilliger hoort. De derde zin is de **prijs**: het kost flexibiliteit voor foto's of vrije opmerkingen." },
-      { "vraag": "Wat staat er in de laatste zin, en waarom is die nodig?", "antwoord": "De **keuze**: tabellen, en opmerkingen later als losse documenten. Zonder deze zin weet de lezer niet wat je besluit, ook al staat alles ervoor." },
-      { "vraag": "Waarom hoort er een deel prijs in, als je al een voordeel hebt genoemd?", "antwoord": "Elke keuze heeft een nadeel. Noem je alleen voordelen, dan lijkt het alsof je niet hebt afgewogen." }
+      {
+        "vraag": "Welke zin zegt wat het café nodig heeft? Voorspel eerst en klik dan op **Volgende**.",
+        "antwoord": "De eerste zin, de **eis**: het café legt zes gegevens per reparatie vast en telt per vrijwilliger en per ruimte."
+      },
+      {
+        "vraag": "Welke zin zegt wat het kost?",
+        "antwoord": "De derde zin, de **prijs**: tabellen zijn minder flexibel, dus foto's of vrije opmerkingen passen er slecht in."
+      },
+      {
+        "vraag": "Waarom is de laatste zin nodig?",
+        "antwoord": "Het is de **keuze**. Zonder deze zin weet de lezer niet wat je besluit, ook al staat alles ervoor."
+      },
+      {
+        "vraag": "Waarom hoort er een deel prijs in, als je al een voordeel hebt genoemd?",
+        "antwoord": "Elke keuze heeft een nadeel. Noem je alleen voordelen, dan heb je niet afgewogen."
+      }
     ],
     "kern": "Verantwoord een keuze in vier delen: wat is nodig, wat is het voordeel, wat kost het en wat kies je daarom."
   }

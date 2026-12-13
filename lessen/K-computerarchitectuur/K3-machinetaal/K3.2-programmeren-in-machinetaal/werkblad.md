@@ -2,13 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Je kent de instructiekaart uit K3.1 (op de achterkant). De machine heeft twintig cellen (0 tot en met 19). Een programma begint in cel 0 en eindigt met `STOP`. Cel 10 en verder gebruik je voor gegevens.
+De machine heeft twintig cellen (0 tot en met 19). Een programma begint in cel 0 en eindigt met `STOP`. Cel 10 en verder gebruik je voor getallen. De instructiekaart staat op de achterkant.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: wissel twee getallen om
 
-## Opdracht 1: twee getallen omwisselen (met je buurman of buurvrouw)
+Werk samen met je buur. Cel 10 bevat 7 en cel 11 bevat 2. Na afloop moet de 2 in cel 10 staan en de 7 in cel 11.
 
-(schrijven) Cel 10 bevat 7 en cel 11 bevat 2. Schrijf een programma dat ze omwisselt: na afloop staat de 2 in cel 10 en de 7 in cel 11.
+**a.** Schrijf het programma.
 
 | cel | instructie |
 | --- | --- |
@@ -21,21 +21,26 @@ Je kent de instructiekaart uit K3.1 (op de achterkant). De machine heeft twintig
 | 6 | |
 | 7 | |
 
-**a.** (traceren) Voer je programma uit, regel voor regel. Wat staat er in cel 10 en 11 na afloop? ..........  ..........
+**b.** Voer je programma regel voor regel uit. Wat staat er na afloop in cel 10 en cel 11?
 
-**b.** (uitleggen) Klopt het? Zo niet: welke instructie maakt het mis?
+cel 10: ..........   cel 11: ..........
+
+**c.** Klopt het niet? Welke instructie gaat er dan mis?
 
 .................................................................................................
 
-## Opdracht 2: kaartjes en popcorn (samen)
+## Opdracht 2: reken kaartjes en popcorn uit
 
-(schrijven) Een bioscoopkaartje kost 4, een portie popcorn kost 3. Cel 10 bevat het aantal kaartjes k, cel 11 het aantal porties p. Het totaal 4k + 3p moet in cel 12 komen en op het scherm.
+Een bioscoopkaartje kost 4 en een portie popcorn kost 3. Cel 10 bevat het aantal kaartjes k, cel 11 het aantal porties p. Het totaal 4k + 3p moet in cel 12 komen en op het scherm.
+
+**a.** Maak eerst een plan.
 
 | | jouw plan |
 | --- | --- |
-| Geheugenplan (cel 10, 11, 12) | |
-| De formule | |
-| In woorden (wat doet A, in volgorde?) | |
+| wat staat in cel 10, 11 en 12? | |
+| wat doet A, in volgorde? | |
+
+**b.** Schrijf het programma.
 
 | cel | instructie |
 | --- | --- |
@@ -50,15 +55,15 @@ Je kent de instructiekaart uit K3.1 (op de achterkant). De machine heeft twintig
 | 8 | |
 | 9 | |
 
-**a.** (traceren) Hoeveel instructies is dit, STOP meegeteld? ..........
+**c.** Hoeveel instructies heeft je programma, `STOP` meegeteld? ..........
 
-**b.** (traceren) Test: k is 2 en p is 3. Wat komt er op het scherm? Reken eerst zelf het antwoord uit, voor je het programma uitvoert. ..........
+**d.** Test je programma met k = 2 en p = 3. Reken eerst zelf uit wat er op het scherm moet komen. ..........
 
-## Opdracht 3: drie cellen laten doorschuiven
+## Opdracht 3: schuif drie getallen door
 
-(schrijven) Cel 10 bevat a, cel 11 bevat b en cel 12 bevat c (bijvoorbeeld 1, 2 en 3). Na afloop moet cel 10 de oude b bevatten, cel 11 de oude c en cel 12 de oude a. Gebruik cel 13 als tijdelijke cel.
+Cel 10 bevat a, cel 11 bevat b en cel 12 bevat c. Na afloop bevat cel 10 de oude b, cel 11 de oude c en cel 12 de oude a. Gebruik cel 13 als tijdelijke cel.
 
-**a.** (schrijven) Schrijf het programma.
+**a.** Schrijf het programma.
 
 | cel | instructie |
 | --- | --- |
@@ -72,40 +77,51 @@ Je kent de instructiekaart uit K3.1 (op de achterkant). De machine heeft twintig
 | 7 | |
 | 8 | |
 
-**b.** (traceren) Controleer met a is 1, b is 2 en c is 3. Wat staat er na afloop in cel 10, 11, 12 en 13? ..........  ..........  ..........  ..........
+**b.** Test je programma met a = 1, b = 2 en c = 3. Wat staat er na afloop in de cellen?
 
-## Opdracht 4: temperatuur (havo in de les, vwo huiswerk)
+cel 10: ..........   cel 11: ..........   cel 12: ..........   cel 13: ..........
 
-Een vuistregel om graden Celsius om te rekenen naar Fahrenheit: 2 × C + 30 (dat is een benadering). C staat in cel 10, de uitkomst komt in cel 11 en op het scherm.
+## Opdracht 4: reken Celsius om naar Fahrenheit
 
-**a.** (schrijven) Schrijf het programma. ....................................................................
+Een vuistregel: Fahrenheit is ongeveer 2 × Celsius + 30. Celsius staat in cel 10. De uitkomst komt in cel 11 en op het scherm.
 
-**b.** (traceren) Controleer: wat komt er op het scherm bij C is 20? Reken eerst zelf. ..........
-
-## Opdracht 5: zoek de fout
-
-Bij elk programma staat wat het moest doen. De cellen vooraf staan erbij. Voer uit met de hand, zeg wat er op het scherm komt, zeg welke instructie de fout veroorzaakt en schrijf het goede programma.
-
-**a.** (traceren) Moet: het getal in cel 10 plus 5 laten zien. Cel 10 bevat 7.
-`LAAD 10`, `TEL 5`, `BEWAAR 10`, `TOON 10`, `STOP`
-
-Op het scherm: ..........   Fout in instructie: ..........   Goed: ..........
-
-**b.** (traceren) Moet: 3 × het getal in cel 10 laten zien. Cel 10 bevat 4.
-`LAAD 10`, `TEL 10`, `TEL 11`, `BEWAAR 11`, `TOON 11`, `STOP`
-
-Op het scherm: ..........   Fout in instructie: ..........   Goed: ..........
-
-**c.** (uitleggen; vwo) Moet: cel 10 plus cel 11 laten zien. Cel 10 bevat 4, cel 11 bevat 5.
-`LAAD 10`, `TEL 11`, `BEWAAR 12`, `TOON 12` (geen `STOP`)
-
-Dit programma werkt toch. Waarom? Zet het getal 7 in cel 4. Wat gebeurt er dan?
+**a.** Schrijf het programma.
 
 .................................................................................................
 
-## Opdracht 6: de machine in Python (huiswerk)
+**b.** Cel 10 bevat 20. Reken eerst zelf uit wat er op het scherm moet komen. Klopt je programma? ..........
 
-Zet `machine.py` in dezelfde map als je programma. Een programma schrijf je als tekst met drie aanhalingstekens; de beginwaarden van cellen geef je als woordenboek.
+## Opdracht 5: zoek de fout
+
+Bij elk programma staat wat het moest doen. Voer het met de hand uit en vul de tabel in.
+
+**a.** Het programma moet het getal in cel 10 plus 5 laten zien. Cel 10 bevat 7.
+
+`LAAD 10`, `TEL 5`, `BEWAAR 10`, `TOON 10`, `STOP`
+
+| op het scherm | foute instructie | zo moet die instructie zijn |
+| --- | --- | --- |
+| | | |
+
+**b.** Het programma moet 3 × het getal in cel 10 laten zien. Cel 10 bevat 4.
+
+`LAAD 10`, `TEL 10`, `TEL 11`, `BEWAAR 11`, `TOON 11`, `STOP`
+
+| op het scherm | foute instructie | zo moet die instructie zijn |
+| --- | --- | --- |
+| | | |
+
+**c.** (vwo) Het programma moet cel 10 plus cel 11 laten zien. Cel 10 bevat 4 en cel 11 bevat 5.
+
+`LAAD 10`, `TEL 11`, `BEWAAR 12`, `TOON 12`
+
+Er staat geen `STOP`, en toch werkt het. Waarom? En wat gebeurt er als cel 4 vooraf het getal 7 bevat?
+
+.................................................................................................
+
+## Opdracht 6: de machine in Python
+
+Hiervoor heb je een computer met Python nodig. Zet `machine.py` in dezelfde map als je programma. Een programma schrijf je als tekst tussen drie aanhalingstekens; de beginwaarden van de cellen geef je als woordenboek.
 
 ```python
 from machine import draai
@@ -122,37 +138,44 @@ STOP
 draai(wissel, {10: 7, 11: 2}, spoor=True)
 ```
 
-**a.** (traceren) Voorspel wat de spoortabel laat zien, voer uit en vergelijk. Bij welke stap staat de 7 voor het eerst in cel 12? ..........
+**a.** Voer het programma uit. Bij welke stap in de tabel staat de 7 voor het eerst in cel 12? ..........
 
-**b.** (traceren) Zet in `wissel` de regels `LAAD 11` en `BEWAAR 10` als eerste twee (het programma van opdracht 1) en voer uit. Wat zie je?
-
-.................................................................................................
-
-**c.** (schrijven) Typ je programma van opdracht 2 in en test het met drie keer andere getallen. Schrijf de drie tests op (k, p, scherm).
+**b.** Verander `wissel` in het programma `LAAD 11`, `BEWAAR 10`, `LAAD 10`, `BEWAAR 11`, `STOP` en voer het uit. Wat staat er na afloop in cel 10 en cel 11?
 
 .................................................................................................
 
-**d.** (uitleggen) Haal in `wissel` de regel `STOP` weg en voeg `6: 7` toe aan de beginwaarden: `{10: 7, 11: 2, 6: 7}`. Welke melding krijg je? Waarom?
+**c.** Typ je programma van opdracht 2 in. Test het met drie andere waarden van k en p, en schrijf ze op.
+
+| k | p | op het scherm |
+| --- | --- | --- |
+| | | |
+| | | |
+| | | |
+
+**d.** Haal in `wissel` de regel `STOP` weg en zet `6: 7` bij de beginwaarden: `{10: 7, 11: 2, 6: 7}`. Welke melding krijg je? En waarom?
 
 .................................................................................................
 
-## Opdracht 7: omwisselen zonder tijdelijke cel (vwo)
+## Opdracht 7: wissel zonder tijdelijke cel (vwo)
 
-Je kunt twee cellen ook omwisselen met alleen optellen en aftrekken, zonder derde cel. Cel 10 bevat a en cel 11 bevat b.
+Je kunt twee getallen ook omwisselen met alleen optellen en aftrekken. Cel 10 bevat a en cel 11 bevat b.
 
-**a.** (traceren) Welke waarde krijgt cel 10 als je `LAAD 10`, `TEL 11`, `BEWAAR 10` uitvoert?
-
-.................................................................................................
-
-**b.** (schrijven) Maak het programma af zodat a en b van plaats wisselen (hoogstens 9 instructies, STOP meegeteld).
+**a.** Je voert `LAAD 10`, `TEL 11`, `BEWAAR 10` uit. Wat staat er dan in cel 10?
 
 .................................................................................................
 
-**c.** (uitleggen) Vergelijk met het wisselprogramma uit de les (met een tijdelijke cel): hoeveel instructies, en hoeveel cellen heb je nodig?
+**b.** Maak het programma af, zodat a en b van plaats wisselen. Gebruik hoogstens 9 instructies, `STOP` meegeteld.
 
 .................................................................................................
 
-## De instructiekaart (achterkant)
+**c.** Vergelijk met het wisselprogramma met een tijdelijke cel. Vul de tabel in.
+
+| | instructies | cellen |
+| --- | --- | --- |
+| met tijdelijke cel | | |
+| zonder tijdelijke cel | | |
+
+## De instructiekaart
 
 | getal | instructie | wat gebeurt er |
 | --- | --- | --- |
@@ -166,3 +189,5 @@ Je kunt twee cellen ook omwisselen met alleen optellen en aftrekken, zonder derd
 | 7ww | `TEL #w` | A wordt A plus het getal w |
 | 8ww | `AFTREK #w` | A wordt A min het getal w |
 | 9nn | `TOON n` | de inhoud van cel n komt op het scherm |
+
+nn is een celnummer en ww een getal, allebei met twee cijfers. Een lege cel bevat 0, en dat is `STOP`.

@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle personen, de school (het Lindehof) en de systemen op dit blad zijn verzonnen.
+## Opdracht 1: tot welke stap doe jij mee?
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Het Lindehof wil een slimme deur. Je docent laat de stappen één voor één zien.
 
-## Opdracht 1: de slimme deur, stap voor stap
-
-Bij elke stap schrijf je **J** (ik doe mee) of **N** (hier stop ik). Doe het voordat de klas de volgende stap ziet.
+**a.** Schrijf bij elke stap **J** (ik doe mee) of **N** (hier stop ik). Doe het voordat je de volgende stap ziet.
 
 | stap | wat gebeurt er | J of N |
 | --- | --- | --- |
@@ -18,11 +16,15 @@ Bij elke stap schrijf je **J** (ik doe mee) of **N** (hier stop ik). Doe het voo
 | 4 | Camera's in de gangen volgen waar je loopt. | |
 | 5 | Het systeem leest ook je gezicht: gestrest of verveeld? | |
 
-**Waar stopte jij, en waarom daar?** ...........................................................................
+**b.** Waar stopte jij, en waarom daar?
 
-## Opdracht 2: de gezichtsdeur (havo)
+...........................................................................................
 
-Een **argument** is een bewering met een reden: "..., want ...". Een **waarde** is iets wat iemand belangrijk vindt (bijvoorbeeld veiligheid, privacy, gemak, vrijheid, zorg).
+> **Zo maak je een argument.** Een **belanghebbende** is iemand die iets wint of inlevert. Een **waarde** is iets wat die belangrijk vindt, zoals veiligheid, privacy, gemak, vrijheid of zorg. Een **argument** is een bewering met een reden: **Ik kies** de school. **Ik zeg:** de deur is goed, **want** vreemden komen er niet in.
+
+## Opdracht 2: wie wil wat bij de gezichtsdeur? (havo)
+
+Vul de tabel in. De eerste rij is een voorbeeld.
 
 | belanghebbende | waarde | argument (met "want") | voor of tegen de deur? |
 | --- | --- | --- | --- |
@@ -30,9 +32,9 @@ Een **argument** is een bewering met een reden: "..., want ...". Een **waarde** 
 | De ouders | | | |
 | De leverancier | | | |
 
-## Opdracht 3: de schoolapp deelt je locatie (samen)
+## Opdracht 3: de schoolapp deelt je locatie
 
-De schoolapp deelt je locatie met je mentor en je ouders, elke dag van 7:30 tot 17:00. Gebruik de drie zinnen: **Ik kies ...**, **Ik zeg ...**, **want ...**.
+De schoolapp deelt je locatie met je mentor en je ouders, elke dag van 7:30 tot 17:00.
 
 **a.** Noem drie belanghebbenden en bij elk de waarde.
 
@@ -48,73 +50,93 @@ Voor: ..........................................................................
 
 Tegen: ..........................................................................................
 
-**c.** Schrijf één voorwaarde die het dilemma kleiner maakt. Welke vraag beantwoordt je voorwaarde? (nodig, minder ingrijpend, nee kunnen zeggen)
+> **Drie vragen maken een dilemma kleiner.** Is het nodig voor het doel? Kan het minder ingrijpend? Kan ik nee zeggen zonder nadeel?
+
+**c.** Schrijf één voorwaarde die het dilemma kleiner maakt.
 
 ...........................................................................................
 
-## Opdracht 4: kies zelf (havo)
-
-Nog steeds de schoolapp met locatie.
-
-**a.** Wat kies je: invoeren, niet invoeren, of alleen met voorwaarden? ..............................
-
-**b.** Mijn argument: ......, want ......
+**d.** Welke van de drie vragen beantwoordt jouw voorwaarde?
 
 ...........................................................................................
 
-**c.** Het sterkste tegenargument (van een andere belanghebbende):
+## Opdracht 4: wat kies jij? (havo)
+
+Het gaat nog steeds om de schoolapp die je locatie deelt.
+
+**a.** Wat kies je: invoeren, niet invoeren, of alleen met voorwaarden?
 
 ...........................................................................................
 
-**d.** Mijn antwoord daarop:
+**b.** Schrijf je argument, met "want".
 
 ...........................................................................................
 
-**e.** Mijn voorwaarden (minstens twee):
+**c.** Wat is het sterkste tegenargument? Schrijf het op zoals een andere belanghebbende het zou zeggen.
 
 ...........................................................................................
 
-## Opdracht 5: ethische analyse (vwo)
+**d.** Wat antwoord je op dat tegenargument?
+
+...........................................................................................
+
+**e.** Schrijf minstens twee voorwaarden.
+
+...........................................................................................
+
+## Opdracht 5: drie lenzen (vwo)
 
 Stap 4 van de slimme deur: camera's in de gangen volgen waar je loopt.
 
-**a.** Bekijk de maatregel met elke lens. Schrijf per lens twee zinnen en eindig met: ja, nee of het hangt af van ...
+**a.** Bekijk deze stap met elke lens. Schrijf per lens twee zinnen, en eindig met ja, nee of "het hangt af van …".
 
 | lens | de vraag | mijn analyse | uitkomst |
 | --- | --- | --- | --- |
 | Gevolgen | Wat gebeurt er, voor wie? | | |
 | Plichten en rechten | Welke regel of welk recht geldt? | | |
-| Deugden | Wat doet een goed mens (een eerlijke, zorgzame, verstandige school)? | | |
+| Deugden | Wat doet een goed mens, of een eerlijke, zorgzame school? | | |
 
-**b.** Geven de lenzen hetzelfde antwoord? Welke lens weegt voor jou het zwaarst, en waarom? Leg het uit in drie zinnen.
+**b.** Geven de drie lenzen hetzelfde antwoord?
+
+...........................................................................................
+
+**c.** Welke lens weegt voor jou het zwaarst? Leg uit waarom.
+
+...........................................................................................
+
+**d.** Een klasgenoot zegt: "Als de wet het toestaat, is het goed." Reageer met één van de lenzen.
+
+...........................................................................................
+
+**e.** Stel: je werkt bij het bedrijf dat dit systeem bouwt, en je baas wil dat het systeem ook emoties uit gezichten afleest. Welke twee vragen stel je jezelf voordat je ja of nee zegt? En wat doe je als de antwoorden je niet bevallen?
 
 ...........................................................................................
 
 ...........................................................................................
 
-**c.** (huiswerk) Een klasgenoot zegt: "Als de wet het toestaat, is het goed." Reageer met één van de lenzen.
+## Opdracht 6: betalen met je gezicht
 
-...........................................................................................
+De kantine van het Lindehof wil dat leerlingen met hun gezicht betalen, zonder pas of telefoon. Schrijf de antwoorden in je schrift.
 
-**d.** (huiswerk) Stel dat jij bij een bedrijf werkt dat dit systeem bouwt, en je baas vraagt om ook emoties uit gezichten af te lezen. Welke twee vragen stel je jezelf voordat je ja of nee zegt? Wat doe je als de antwoorden niet bevallen?
+**a.** Noem twee belanghebbenden, met hun waarde.
 
-...........................................................................................
+**b.** Schrijf een argument voor en een argument tegen.
 
-...........................................................................................
+**c.** Wat kies jij? Noem minstens één voorwaarde.
 
-## Opdracht 6: betalen met je gezicht (huiswerk, ongeveer 10 minuten, niet inleveren)
+**d.** (vwo) Bekijk je keuze met twee lenzen. Geven ze hetzelfde antwoord?
 
-De kantine van het Lindehof wil dat leerlingen met hun gezicht betalen, zonder pas of telefoon. Schrijf in je schrift: twee belanghebbenden met hun waarde, een argument voor, een argument tegen, en wat jij kiest met minstens één voorwaarde.
+## Opdracht 7: een beroepscode
 
-Vwo, ook (ongeveer 5 minuten): bekijk je keuze met twee lenzen. Geven ze hetzelfde antwoord?
+Je werkt als ICT'er bij het bedrijf dat de gezichtsdeur van het Lindehof bouwt. Je ziet dat de gezichten van de leerlingen ook worden gebruikt om een nieuw product te testen voor een andere klant. Je baas zegt: "Dat merkt niemand."
 
-## Opdracht 7: een beroepscode (huiswerk, ongeveer 5 minuten, niet inleveren)
+**a.** Welke regel van de VRI-gedragscode past hierbij? Kies er één.
 
-Je werkt als ICT-er bij het bedrijf dat de gezichtsdeur van het Lindehof bouwt (verzonnen). Je ziet dat de gezichtsbestanden van de school ook worden gebruikt om een nieuw product te testen voor een andere klant. Je baas zegt: "Dat merkt niemand."
+1. Gebruik gegevens alleen voor het doel waarvoor ze zijn gegeven.
+2. Kies altijd de goedkoopste oplossing.
+3. Zeg nooit nee tegen een klant.
 
-**a.** Welke regel van de VRI-gedragscode past hierbij? Kies uit: (1) gegevens alleen gebruiken voor het doel waarvoor ze zijn gegeven, (2) altijd de goedkoopste oplossing kiezen, (3) nooit nee zeggen tegen een klant.
-
-**b.** Wat doe je? Schrijf een argument voor en een argument tegen doen wat je baas zegt.
+**b.** Schrijf een argument voor en een argument tegen doen wat je baas zegt.
 
 ...........................................................................................
 

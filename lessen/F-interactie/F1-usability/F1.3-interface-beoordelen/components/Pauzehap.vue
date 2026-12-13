@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Pauzehap: een verzonnen bestel-app van een schoolkantine, bewust met acht problemen.
+ * Pauzehap: een bestel-app van een schoolkantine, bewust met acht problemen.
  * Drie standen:
  *   modus="live"   de docent (of een leerling) bedient de app. Taak: bestel een tosti en haal hem
  *                  om 10:25 op. Hangt niet aan het kliknummer.

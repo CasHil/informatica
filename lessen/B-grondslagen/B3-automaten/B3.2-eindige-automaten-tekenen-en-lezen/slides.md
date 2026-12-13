@@ -377,13 +377,14 @@ Op het werkblad staat een controle: tel de overgangen (drie toestanden, twee sym
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Havo 2, 3. Vwo 3, 4
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Maak opdracht 1 af. Klaar? Opdracht 5 en 6.
+Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 5 en 6.
 
 </div>
 
@@ -391,7 +392,7 @@ Lastig? Maak opdracht 1 af. Klaar? Opdracht 5 en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. Gaat het niet goed, dan maak ik eerst de lamp klassikaal af.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 en 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 en 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig.
 Opdracht 2 is voor vwo huiswerk.
 -->

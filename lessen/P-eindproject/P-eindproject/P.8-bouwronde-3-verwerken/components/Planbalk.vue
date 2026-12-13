@@ -77,7 +77,7 @@ const reserve = computed(() => {
 .pb-kop { height: 26px; }
 .pb-rij { height: 38px; opacity: 0; transition: opacity 0.35s ease; }
 .pb-rij.is-zicht { opacity: 1; }
-.pb-rij.is-af .pb-naam { color: #625F55; text-decoration: line-through; }
+.pb-rij.is-af .pb-naam { color: #5F5D84; text-decoration: line-through; }
 .pb-naam { font-size: 20px; font-weight: 700; color: var(--c-forest); }
 .pb-as { position: relative; height: 100%; display: block; overflow: hidden; }
 .pb-kop .pb-as { overflow: visible; }
@@ -90,6 +90,6 @@ const reserve = computed(() => {
 }
 .pb-staaf.is-over { background: var(--c-sunflower); color: var(--c-ink); }
 .pb-min { font-size: 18px; font-weight: 700; }
-.pb-rij.is-af .pb-staaf { background: transparent; color: #625F55; outline: 2px dashed #625F55; outline-offset: -2px; }
+.pb-rij.is-af .pb-staaf { background: transparent; color: #5F5D84; outline: 2px dashed #5F5D84; outline-offset: -2px; }
 .slidev-layout p.pb-zeg { font-size: 22px; font-weight: 700; margin: 10px 0 0; min-height: 1.4em; color: var(--c-forest); }
 </style>

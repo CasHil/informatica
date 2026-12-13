@@ -1,8 +1,8 @@
 # Antwoorden D1.28: Recursie
 
-Alle code is uitgevoerd met Python 3.13. De foutmelding is die van Python 3.11 en nieuwer; wat op oudere versies anders kan zijn, staat in het lesplan bij Materiaal.
+Alle code is uitgevoerd met Python 3.13 en opnieuw met 3.15. De foutmelding is die van Python 3.11 en nieuwer; wat op oudere versies anders kan zijn, staat in het lesplan bij Materiaal.
 
-## Ontdekken
+## Opdracht 1
 
 **a.** (T1) 10 (1 + 2 + 3 + 4).
 
@@ -12,13 +12,19 @@ Alle code is uitgevoerd met Python 3.13. De foutmelding is die van Python 3.11 e
 
 **d.** (T2) Bij hoogte 1: dat is één blokje.
 
-**e.** (I) De leerling met het vel 1 gaf als eerste een antwoord, terwijl hij de vraag als laatste kreeg. De leerling met het vel 4 gaf als laatste antwoord, terwijl hij de vraag als eerste kreeg. De anderen wachtten op het antwoord van hun buur. Ze moesten intussen hun eigen getal onthouden.
+**e.** (I) De leerling met het vel 1 gaf als eerste een antwoord, terwijl hij de vraag als laatste kreeg. De leerling met het vel 4 gaf als laatste antwoord, terwijl hij de vraag als eerste kreeg.
 
-## Opdracht 1
+**f.** (I) De anderen wachtten op het antwoord van hun buur. Ze moesten intussen hun eigen getal onthouden.
 
-**a.** (T1) Het basisgeval is regel 2 en 3: bij n is 1 geeft de functie meteen 1 terug. De recursieve stap is regel 4: de functie roept zichzelf aan met n - 1. Elke stap maakt n één kleiner, dus voor elke n van 1 of hoger komt de functie bij 1 uit.
+## Opdracht 2
 
-**b.** (T1)
+**a.** (T1) Regel 2 en 3: bij n is 1 geeft de functie meteen 1 terug.
+
+**b.** (T1) Regel 4: de functie roept zichzelf aan met n - 1.
+
+**c.** (T1) Ja. Elke stap maakt n één kleiner, dus voor elke n van 1 of hoger komt de functie bij 1 uit.
+
+**d.** (T1)
 
 | aanroep | n | wacht op | geeft terug |
 | --- | --- | --- | --- |
@@ -29,11 +35,11 @@ Alle code is uitgevoerd met Python 3.13. De foutmelding is die van Python 3.11 e
 
 De kolom "geeft terug" vul je van onder naar boven in.
 
-**c.** (T1) 120. `faculteit(5)` wacht op `faculteit(4)`. Die geeft 24, en 5 × 24 = 120.
+**e.** (T1) 120. `faculteit(5)` wacht op `faculteit(4)`. Die geeft 24, en 5 × 24 = 120.
 
 Veelgemaakte fouten: 15 (opgeteld in plaats van vermenigvuldigd), 24 (dat is `faculteit(4)`), 20 (alleen 5 × 4).
 
-## Opdracht 2
+## Opdracht 3
 
 **a.** (T1)
 
@@ -53,11 +59,11 @@ Elk kader print eerst zijn eigen n en roept daarna de volgende aan. Het kader me
 3
 ```
 
-Nu roept elk kader eerst de volgende aan en print pas daarna. Het kader met n is 3 wacht op het kader met n is 2, dat wacht op het kader met n is 1, dat wacht op het kader met n is 0. Dat laatste doet niets en is meteen klaar. Dan gaat het kader met n is 1 verder bij zijn bladwijzer en print 1. Daarna print het kader met n is 2, en als laatste dat met n is 3. De `print` staat na de aanroep, dus hij wordt uitgevoerd op de terugweg.
+**c.** (T2) Het kader met n is 1 print als eerste. Elk kader roept eerst de volgende aan en print pas daarna. Het kader met n is 3 wacht op het kader met n is 2, dat wacht op het kader met n is 1, dat wacht op het kader met n is 0. Dat laatste doet niets en is meteen klaar. Dan gaat het kader met n is 1 verder bij zijn bladwijzer en print 1. Daarna print het kader met n is 2, en als laatste dat met n is 3. De `print` staat na de aanroep, dus hij wordt uitgevoerd op de terugweg.
 
 Veelgemaakte fout: `3 2 1`. De leerling leest de aanroep als "ga terug naar boven", zoals bij een lus, en vergeet dat het wachtende kader na de terugkeer nog een regel te doen heeft.
 
-**c.** (T2)
+**d.** (T2)
 
 ```text
 2
@@ -68,9 +74,9 @@ Veelgemaakte fout: `3 2 1`. De leerling leest de aanroep als "ga terug naar bove
 
 Elk kader print voor de aanroep (op de heenweg) en na de aanroep (op de terugweg).
 
-**d.** (I) Het basisgeval is n is 0 (of kleiner). Dan is `n > 0` niet waar, het blok wordt overgeslagen en de functie roept zichzelf niet aan. Een basisgeval hoeft dus geen eigen `return` te hebben: het is elke invoer waarbij de functie zichzelf niet meer aanroept.
+**e.** (I) Het basisgeval is n is 0 (of kleiner). Dan is `n > 0` niet waar, het blok wordt overgeslagen en de functie roept zichzelf niet aan. Een basisgeval hoeft dus geen eigen `return` te hebben: het is elke invoer waarbij de functie zichzelf niet meer aanroept.
 
-## Opdracht 3
+## Opdracht 4
 
 **a.** (T1) Er is geen basisgeval. `som_tot(3)` vraagt `som_tot(2)`, dan 1, 0, -1, enzovoort. De stapel groeit tot Python stopt met `RecursionError: maximum recursion depth exceeded`. Dit gaat mis bij elke invoer. Oplossing: een basisgeval toevoegen.
 
@@ -96,7 +102,7 @@ Dan stopt de functie altijd. `som_even(6)` geeft nog steeds 12. `som_even(5)` ge
 
 **d.** (I) Een recursieve functie stopt alleen als er een basisgeval is en elke recursieve stap dichter bij dat basisgeval komt, zodat hij er ook echt uitkomt.
 
-## Opdracht 4
+## Opdracht 5
 
 **a.** (T2)
 
@@ -129,17 +135,23 @@ def macht_lus(grondtal, n):
     return uitkomst
 ```
 
-Welke eenvoudiger leest, is een mening; allebei de antwoorden zijn goed als de reden klopt. De recursieve versie heeft voor `macht(2, 10)` elf kaders nodig (n is 10, 9, ... tot en met 0). De lus heeft er één.
+**c.** (I) Welke eenvoudiger leest, is een mening; allebei de antwoorden zijn goed als de reden klopt.
 
-**c.** (I) `blokjes(100)` en `blokjes_lus(100)` geven allebei 5050. `blokjes_lus(2000)` geeft 2001000. `blokjes(2000)` geeft `RecursionError: maximum recursion depth exceeded`.
+**d.** (T2) De recursieve versie heeft voor `macht(2, 10)` elf kaders nodig (n is 10, 9, ... tot en met 0). De lus heeft er één.
 
-De grootste n die nog werkt, ligt net onder de 1000. In een los programma met Python 3.13 is het 999; in een omgeving als Thonny kan het iets lager zijn. Python staat standaard hooguit 1000 kaders op de stapel toe, en het hoofdprogramma en de omgeving gebruiken er zelf ook een paar. De recursieve versie heeft voor n is 2000 tweeduizend wachtende kaders nodig. De lus heeft er altijd één, met één vakje `totaal`.
+**e.** (T1) `blokjes(100)` en `blokjes_lus(100)` geven allebei 5050. `blokjes_lus(2000)` geeft 2001000. `blokjes(2000)` geeft `RecursionError: maximum recursion depth exceeded`.
 
-## Opdracht 5
+**f.** (T2) De grootste n die nog werkt, ligt net onder de 1000. In een los programma met Python 3.13 en 3.15 is het 999; in een omgeving als Thonny kan het iets lager zijn.
 
-**a.** (T2) 21 (5 + 2 + 3 + 1 + 4 + 6). Er zijn vier lijsten: de buitenste, `[2, 3]`, `[1, [4, 6]]` en `[4, 6]`.
+**g.** (I) Python staat standaard hooguit 1000 kaders op de stapel toe, en het hoofdprogramma en de omgeving gebruiken er zelf ook een paar. De recursieve versie heeft voor n is 2000 tweeduizend wachtende kaders nodig. De lus heeft er altijd één, met één vakje `totaal`.
 
-**b.** (I)
+## Opdracht 6
+
+**a.** (T1) 21 (5 + 2 + 3 + 1 + 4 + 6).
+
+**b.** (T1) Vier lijsten: de buitenste, `[2, 3]`, `[1, [4, 6]]` en `[4, 6]`.
+
+**c.** (I)
 
 ```python
 def som_alles(doos):
@@ -165,11 +177,11 @@ print(som_alles([]))
 
 De functie wordt voor `doos` vier keer aangeroepen: één keer per lijst. Veelgemaakte fouten: de `return` in de lus zetten (dan komt alleen het eerste ding terug: 5), en `som_alles(ding)` aanroepen zonder de uitkomst bij `totaal` op te tellen.
 
-**c.** (I) Het basisgeval is een doos zonder dozen erin (ook de lege doos): dan komt de lus nooit op de regel met `som_alles(ding)` en roept de functie zichzelf niet aan. Er staat geen aparte `if` voor; het basisgeval zit in de `else`.
+**d.** (I) Het basisgeval is een doos zonder dozen erin (ook de lege doos): dan komt de lus nooit op de regel met `som_alles(ding)` en roept de functie zichzelf niet aan. Er staat geen aparte `if` voor; het basisgeval zit in de `else`.
 
-Met lussen in lussen heb je voor elke laag een eigen lus nodig. Twee lagen: een lus in een lus. Drie lagen: drie lussen. Je moet vooraf weten hoeveel lagen er zijn, en dat weet je hier niet. De recursieve functie zegt bij elke binnenste doos: dit is hetzelfde probleem, kleiner. Elke laag krijgt zo zijn eigen kader met zijn eigen lus.
+**e.** (I) Met lussen in lussen heb je voor elke laag een eigen lus nodig. Twee lagen: een lus in een lus. Drie lagen: drie lussen. Je moet vooraf weten hoeveel lagen er zijn, en dat weet je hier niet. De recursieve functie zegt bij elke binnenste doos: dit is hetzelfde probleem, kleiner. Elke laag krijgt zo zijn eigen kader met zijn eigen lus.
 
-**d.** (I)
+**f.** (I)
 
 ```python
 def diepte(doos):
@@ -184,7 +196,7 @@ def diepte(doos):
 
 `diepte([1, 2])` geeft 1 en `diepte(doos)` geeft 3. De functie zoekt de diepste doos die erin zit (het recept voor het grootste uit D1.14) en telt er 1 bij op voor de doos zelf.
 
-## Opdracht 6
+## Opdracht 7
 
 **a.** (T2)
 
@@ -200,11 +212,15 @@ fib(5)
    └─ fib(1)
 ```
 
-Samen 9 aanroepen. `fib(2)` wordt drie keer uitgerekend, `fib(3)` twee keer.
+**b.** (T1) Samen 9 aanroepen.
 
-**b.** (T1) `fib(10)` geeft 55 en `fib(25)` geeft 75025, allebei zonder merkbare wachttijd. `fib(32)` geeft 2178309 en `fib(36)` geeft 14930352, en daar moet je op wachten: een paar tellen, afhankelijk van de computer. Elke stap hoger duurt ruim anderhalf keer zo lang.
+**c.** (T1) Drie keer. `fib(3)` wordt twee keer uitgerekend.
 
-**c.** (I) Elke aanroep doet zelf twee aanroepen, en die doen er weer twee. De boom wordt bij elke stap omlaag bijna twee keer zo breed. Dezelfde getallen worden steeds opnieuw uitgerekend: in de boom van `fib(5)` staat `fib(3)` al twee keer, in die van `fib(30)` honderdduizenden keren.
+**d.** (T1) `fib(10)` geeft 55 en `fib(25)` geeft 75025, allebei zonder merkbare wachttijd. `fib(32)` geeft 2178309 en `fib(36)` geeft 14930352, en daar moet je op wachten: een paar tellen, afhankelijk van de computer. Elke stap hoger duurt ruim anderhalf keer zo lang.
+
+**e.** (I) Elke aanroep doet zelf twee aanroepen, en die doen er weer twee. De boom wordt bij elke stap omlaag bijna twee keer zo breed. Dezelfde getallen worden steeds opnieuw uitgerekend: in de boom van `fib(5)` staat `fib(3)` al twee keer, in die van `fib(30)` honderdduizenden keren.
+
+**f.** (T2)
 
 ```python
 def fib_lus(n):
@@ -219,27 +235,9 @@ def fib_lus(n):
 
 `fib_lus(30)` geeft 832040 na 28 rondes van de lus.
 
-**d.** (I) Bij `blokjes` deed de recursieve versie evenveel werk als de lus: één aanroep per getal, alleen met meer kaders. Bij `fib` doet de recursieve versie veel meer werk dan nodig, omdat hij hetzelfde steeds opnieuw uitrekent. De rij van Fibonacci is een rij: je loopt hem af met een lus. Dat een probleem recursief is op te schrijven, betekent nog niet dat dat de beste manier is om het uit te rekenen. Hoeveel werk een algoritme doet, komt terug in B1.7.
+**g.** (I) Bij `blokjes` deed de recursieve versie evenveel werk als de lus: één aanroep per getal, alleen met meer kaders. Bij `fib` doet de recursieve versie veel meer werk dan nodig, omdat hij hetzelfde steeds opnieuw uitrekent.
 
-## Opdracht 7
-
-**a.** (T1) De uitvoer voor drie schijven:
-
-```text
-Schijf 1 van A naar C
-Schijf 2 van A naar B
-Schijf 1 van C naar B
-Schijf 3 van A naar C
-Schijf 1 van B naar A
-Schijf 2 van B naar C
-Schijf 1 van A naar C
-```
-
-**b.** (T2) 3 schijven: 7 zetten. 4 schijven: 15. 5 schijven: 31. Elke schijf erbij is twee keer het vorige aantal plus 1, want je verplaatst de kleinere stapel twee keer en de grootste schijf één keer. De regel: 2ⁿ - 1. Voor 10 schijven zijn dat 1023 zetten.
-
-**c.** (I) Het basisgeval is n is 0: nul schijven verplaatsen is niets doen. Dan is `n > 0` niet waar en roept de functie zichzelf niet aan.
-
-Met een lus moet je zelf bijhouden welke deelstapel je aan het verplaatsen bent, en waar je daarna mee verder moet. Bij recursie doet de stapel kaders dat: elk wachtend kader onthoudt zijn eigen n, zijn eigen stokken en de regel waar het was.
+**h.** (I) De rij van Fibonacci is een rij: je loopt hem af met een lus. Dat een probleem recursief is op te schrijven, betekent nog niet dat dat de beste manier is om het uit te rekenen. Hoeveel werk een algoritme doet, komt terug in B1.7.
 
 ## Exit-ticket
 

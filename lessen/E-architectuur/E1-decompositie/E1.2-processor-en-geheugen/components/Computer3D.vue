@@ -73,8 +73,8 @@ const labels = ref<Record<Deel, { x: number; y: number; zicht: boolean }>>({
 })
 
 const KLEUR = {
-  bord: 0x1e3a2b, bordDiep: 0x12261b, moss: 0x3f6a4b, sage: 0xb8cfb0, cream: 0xf5efe0,
-  ink: 0x1b1f1c, zon: 0xf2b705, metaal: 0xc9d3c4,
+  bord: 0x1f1d52, bordDiep: 0x15133a, moss: 0x4a4880, sage: 0xd6d3e8, cream: 0xfbf7ec,
+  ink: 0x1f1d52, zon: 0xf2b705, metaal: 0xc9d3c4,
 }
 
 let renderer: THREE.WebGLRenderer | undefined
@@ -134,7 +134,7 @@ onMounted(() => {
   opruimen.push(() => ro.disconnect())
 
   // ---------- light ----------
-  const hemi = new THREE.HemisphereLight(0xfff8e8, 0x1e3a2b, 1.1)
+  const hemi = new THREE.HemisphereLight(0xfff8e8, 0x1f1d52, 1.1)
   scene.add(hemi)
   const zon = new THREE.DirectionalLight(0xffffff, 2.2)
   zon.position.set(6, 12, 5)
@@ -162,7 +162,7 @@ onMounted(() => {
     g.fillStyle = achter; g.fillRect(0, 0, b, h)
     g.fillStyle = kleur; g.textAlign = 'center'; g.textBaseline = 'middle'
     regels.forEach((r, i) => {
-      g.font = `${i === 0 ? 800 : 600} ${i === 0 ? h * 0.26 : h * 0.11}px Nunito, system-ui, sans-serif`
+      g.font = `${i === 0 ? 800 : 600} ${i === 0 ? h * 0.26 : h * 0.11}px Figtree, system-ui, sans-serif`
       g.fillText(r, b / 2, h * (regels.length === 1 ? 0.5 : 0.42 + i * 0.26))
     })
     const t = new THREE.CanvasTexture(c)
@@ -237,7 +237,7 @@ onMounted(() => {
   cpu.add(blok(2.0, 0.1, 2.0, mat(KLEUR.moss, { roughness: 0.5 }), 0, 0.19, 0))
   const ihs = new THREE.Mesh(new THREE.BoxGeometry(1.62, 0.16, 1.62), [
     mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
-    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#1B1F1C', '#C9D3C4'), roughness: 0.35, metalness: 0.6 }),
+    new THREE.MeshStandardMaterial({ map: tekstTextuur(['CPU', 'processor'], '#1F1D52', '#C9D3C4'), roughness: 0.35, metalness: 0.6 }),
     mat(KLEUR.metaal), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }), mat(KLEUR.metaal, { roughness: 0.32, metalness: 0.9 }),
   ])
   ihs.position.y = 0.32
@@ -267,7 +267,7 @@ onMounted(() => {
         reep.add(chip)
       }
     }
-    const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#1B1F1C', '#F5EFE0', 256, 64), roughness: 0.8 }))
+    const sticker = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.38), new THREE.MeshStandardMaterial({ map: tekstTextuur(['RAM'], '#1F1D52', '#FBF7EC', 256, 64), roughness: 0.8 }))
     sticker.position.set(0.091, 0.42, 1.1)
     sticker.rotation.y = Math.PI / 2
     reep.add(sticker)
@@ -286,7 +286,7 @@ onMounted(() => {
     chipsSsd.push(m)
     ssd.add(blok(c === 0 ? 0.7 : 0.9, 0.07, 0.72, m, -1.05 + c * 1.05, 0.23, 0))
   }
-  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#1B1F1C', '#F5EFE0', 256, 160), roughness: 0.8 }))
+  const ssdSticker = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.6), new THREE.MeshStandardMaterial({ map: tekstTextuur(['SSD', 'opslag'], '#1F1D52', '#FBF7EC', 256, 160), roughness: 0.8 }))
   ssdSticker.rotation.x = -Math.PI / 2
   ssdSticker.position.set(1.45, 0.205, 0)
   ssd.add(ssdSticker)

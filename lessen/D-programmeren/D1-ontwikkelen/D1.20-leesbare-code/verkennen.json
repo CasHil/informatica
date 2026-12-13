@@ -4,40 +4,40 @@
     "dia": 7,
     "slug": "leesbare-code",
     "titel": "Leesbare code",
-    "intro": "Code moet niet alleen werken, maar ook te lezen zijn, want jij of iemand anders moet er later aan kunnen werken. Een programma dat hetzelfde blijft doen, kun je leesbaarder maken met betere namen, constanten, commentaar en een vaste volgorde. Links zie je de code, met geel wat er in die stap veranderd is. Rechts staat uitleg en het resultaat: de uitvoer blijft steeds hetzelfde. Probeer eerst te raden wat het programma in de eerste stap doet en klik dan op **Volgende**.",
+    "intro": "Links staat steeds hetzelfde programma, met geel wat in die stap is veranderd. Rechts zie je de uitvoer, die gelijk blijft. Raad eerst wat het programma doet en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Constante",
-        "uitleg": "Een variabele die je niet verandert, zoals een prijs. Je schrijft de naam in hoofdletters, bovenaan, zodat je het getal op één plek kunt aanpassen."
+        "uitleg": "Een getal met een betekenis, met een naam in hoofdletters bovenaan. Moet het getal anders, dan verander je één regel."
       },
       {
         "term": "Commentaar",
-        "uitleg": "Een regel die met `#` begint. Python slaat hem over; hij is er alleen voor wie de code leest."
+        "uitleg": "Een regel die met `#` begint. Python slaat hem over; hij is er voor wie de code leest."
       },
       {
         "term": "Functie",
-        "uitleg": "Een stukje code met een naam dat één klus doet, zoals `def bereken_totaal(aantal, prijs):`. Je roept hem aan met die naam."
+        "uitleg": "Een stuk code met een naam dat één klus doet, zoals `bereken_totaal(aantal, prijs)`."
       }
     ],
     "stappen": 5,
     "opdrachten": [
       {
-        "vraag": "Kijk eerst alleen naar de code in stap 0. Schrijf in één zin op waar je dit programma voor gebruikt. Klik pas daarna door naar stap 5.",
-        "antwoord": "Het is een kassa voor kaartjes: aantal keer 12,50, en vanaf 10 kaartjes gaat er 15 euro groepskorting af. In stap 0 moet je dat raden, in stap 5 lees je het."
+        "vraag": "Kijk naar de code in stap 0. Schrijf in één zin op waar je dit programma voor gebruikt.",
+        "antwoord": "Voor kaartjes: aantal keer 12,50, en vanaf 10 kaartjes gaat er 15 euro groepskorting af. In stap 0 moet je dat raden, in stap 5 lees je het."
       },
       {
         "vraag": "De korting gaat van 15 naar 20 euro. Welke regel verander je in stap 0, en welke in stap 5?",
         "antwoord": "In stap 0 is het regel 4 (`c = c - 15`), en je moet eerst uitzoeken dat 15 de korting is. In stap 5 is het regel 3 (`GROEPSKORTING = 15`): een getal met een naam."
       },
       {
-        "vraag": "Ga door stap 1 tot en met 3. Verandert er iets aan wat het programma doet? Hoe zie je dat?",
-        "antwoord": "Nee. Onderaan staat bij elke stap `135.0`, dezelfde uitvoer als in stap 0. Opknappen verandert hoe de code eruitziet, niet wat hij doet."
+        "vraag": "Ga door stap 1 tot en met 3. Verandert de uitvoer?",
+        "antwoord": "Nee, bij elke stap staat er `135.0`. Opknappen verandert hoe de code eruitziet, niet wat hij doet."
       },
       {
-        "vraag": "Kijk bij stap 4 naar de twee commentaarregels. Waarom staat er geen commentaar bij `totaal = aantal * prijs`?",
-        "antwoord": "Die regel zegt zelf al wat hij doet. Commentaar is er voor wat de code niet zegt: wat een functie doet, en waarom iets zo moet (hier: één korting per groep, niet per kaartje)."
+        "vraag": "Kijk bij stap 4 naar het commentaar. Waarom staat er geen commentaar bij `totaal = aantal * prijs`?",
+        "antwoord": "Die regel zegt zelf al wat hij doet. Commentaar zegt wat de code niet zegt: wat een functie doet, of waarom iets zo moet."
       }
     ],
-    "kern": "Goede namen en constanten laten de code zelf zeggen wat hij doet, en commentaar zegt wat de code niet zegt. Een vaste opbouw (constanten, functies, hoofdprogramma) maakt het makkelijk om iets terug te vinden."
+    "kern": "Goede namen en constanten laten de code zelf zeggen wat hij doet; commentaar zegt wat de code niet zegt. Een vaste opbouw (constanten, functies, hoofdprogramma) maakt alles makkelijk terug te vinden."
   }
 ]

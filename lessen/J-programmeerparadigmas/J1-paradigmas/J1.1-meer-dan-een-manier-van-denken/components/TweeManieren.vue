@@ -95,7 +95,7 @@ const klaar = computed(() => stap.value > n.value)
   font-variant-numeric: tabular-nums;
   transition: background-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
 }
-.tm-prijs.is-klaar { background: var(--c-cream); color: #625f55; outline: 2px dashed #625f55; outline-offset: -2px; }
+.tm-prijs.is-klaar { background: var(--c-cream); color: #5f5d84; outline: 2px dashed #5f5d84; outline-offset: -2px; }
 .tm-prijs.is-nu { background: var(--c-forest); color: var(--c-cream); transform: translateY(-4px); }
 .tm-kolommen { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-gap); margin-top: 16px; }
 .tm-kolom h3 { font-size: var(--t-heading); margin: 0 0 8px; color: var(--c-forest); }

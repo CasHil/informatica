@@ -189,8 +189,8 @@ Zo spoor je een fout op: voer het stappenplan zelf uit, regel voor regel, en kij
 BEGELEIDE INOEFENING, CONTROLE 4 en 5 (0:26 tot 0:32). Werkblad opdracht 1. Bedien deze slide in het venster dat de klas ziet.
 Ik doe: ik splits hardop ("eerst omhoog naar rij 4, dan draaien, dan naar kolom D") en schrijf het eerste stuk op het bord: drie keer vooruit.
 Wij doen: "Welke draai?" Iedereen schrijft links of rechts op het wisbordje. Goed: rechts.
-Jij doet: het laatste stuk, alleen. Daarna ruilen met je buur: de buur is de robot en schuift met een vinger over het raster, letterlijk.
-Wisbordje: het aantal opdrachten in je stappenplan. Goed: 7 (of 8 voor wie eerst draait en dan loopt, ook goed).
+Jij doet: het laatste stuk, alleen (opdracht 1b). Daarna ruilen met je buur (1c): de buur is de robot en schuift met een vinger over het raster, letterlijk.
+Wisbordje: het aantal opdrachten in je stappenplan (1d). Goed: 7 (of 8 voor wie eerst draait en dan loopt, ook goed).
 Ik tik één stappenplan van een leerling in. Daarna een van 8: "Twee stappenplannen, allebei goed."
 Minder dan 80% goed: werkblad opdracht 2a samen voor we verder gaan.
 -->
@@ -252,7 +252,7 @@ Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er hake
 - Havo: opdracht 2, 3 en 4a
 - Vwo: opdracht 2a, 4 en 5a
 - Hoe: alleen, eerste twee minuten zonder hulp
-- Hulp: hulpkaart, dan buur, dan ik
+- Hulp: eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -263,9 +263,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tip voor wie vastloopt: schuif met een gum als robot over het raster en zet een pijltje voor de kijkrichting.
-Wat niet af is, is huiswerk: havo 4b en 4c, vwo de rest van 5.
+Wat niet af is, is huiswerk: havo 4b en 4c, vwo 5b tot en met 5e.
 -->
 
 ---

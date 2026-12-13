@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen, adressen en berichten op dit blad zijn verzonnen. De IP-adressen komen uit de reeksen die voor voorbeelden bestaan (192.0.2.x en 198.51.100.x).
+## Ontdekken: wie leest welke regel?
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Ontdekken: wie leest welke regel? (doe pas mee als de docent het zegt)
+Begin pas als je docent het zegt. Werk samen met je buur.
 
 Sam stuurt dit pakketje. Het gaat via router-thuis naar een server.
 
@@ -17,24 +15,28 @@ Sam stuurt dit pakketje. Het gaat via router-thuis naar een server.
 4  GET /over.html
 ```
 
-1. Welke regels heeft router-thuis nodig om het pakketje door te sturen? Zet een kruis: regel 1 ☐  regel 2 ☐  regel 3 ☐  regel 4 ☐
-2. Het pakketje komt bij de volgende router. Welke regel is nu anders? Regel ........
-3. Welke regels zijn alleen voor de computers aan het eind, niet voor de routers? Regel ........ en regel ........
+**a.** Zet een kruis bij de regels die router-thuis nodig heeft om het pakketje door te sturen.
 
-## De vier lagen (nodig bij alle opdrachten)
+regel 1 ☐  regel 2 ☐  regel 3 ☐  regel 4 ☐
 
-De kop van de laag staat bovenaan, het bericht zit binnenin. Een laag leest alleen zijn eigen kop.
+**b.** Het pakketje komt bij de volgende router. Welke regel is nu anders? Regel ........
+
+**c.** Welke twee regels zijn alleen voor de computers aan het begin en het eind, niet voor de routers? Regel ........ en regel ........
+
+## De vier lagen
+
+Je hebt deze tabel bij alle opdrachten nodig. De kop van de buitenste laag staat bovenaan; het bericht zit binnenin. Een laag leest alleen zijn eigen kop.
 
 | laag | protocol | de kop bevat |
 | --- | --- | --- |
-| Verbinding | wifi of kabel | van en naar de volgende buur |
+| Verbinding | wifi of kabel | van en naar: de volgende buur |
 | Internet | IP | van en aan: het adres |
 | Transport | TCP | poorten en stuknummer |
 | Toepassing | HTTP | het bericht zelf |
 
-Een router leest verbinding en internet. Een computer aan het eind pakt alle lagen uit, van buiten naar binnen.
+Een router leest verbinding en internet. De computer aan het eind pakt alle lagen uit, van buiten naar binnen.
 
-## Opdracht 1: wie leest wat?
+## Opdracht 1: Wijs aan wie wat leest
 
 Yara stuurt dit pakketje van haar telefoon via router-school naar een server.
 
@@ -45,7 +47,7 @@ Yara stuurt dit pakketje van haar telefoon via router-school naar een server.
 4  GET /nieuws.html
 ```
 
-**a.** Zet bij elke regel de laag en het protocol.
+**a.** Schrijf bij elke regel de laag en het protocol.
 
 | regel | laag | protocol |
 | --- | --- | --- |
@@ -56,17 +58,17 @@ Yara stuurt dit pakketje van haar telefoon via router-school naar een server.
 
 **b.** Welke regels leest router-school? Regel ........
 
-**c.** Het pakketje gaat daarna naar router-stad. Schrijf regel 1 zoals die dan is:
+**c.** Router-school stuurt het pakketje naar router-stad. Schrijf regel 1 op zoals die dan is.
 
 ..................................................................
 
 **d.** Welke regels zijn dan nog precies hetzelfde als bij Yara? Regel ........
 
-## Opdracht 2: een reis met drie routers (havo)
+## Opdracht 2: Volg een reis langs drie routers (havo)
 
-Noor stuurt een pakketje van haar laptop naar een server. De route: laptop-Noor, router-thuis, router-A, router-B, server-weer. Het adres van Noor is 192.0.2.10, dat van de server 198.51.100.7.
+Noor stuurt een pakketje van haar laptop naar een server. De route is: laptop-Noor, router-thuis, router-A, router-B, server-weer. Het adres van Noor is 192.0.2.10, dat van de server 198.51.100.7.
 
-**a.** Vul voor elke sprong de kop verbinding in en zeg wat de kop internet is.
+**a.** Vul de tabel in.
 
 | sprong | kop verbinding | kop internet |
 | --- | --- | --- |
@@ -75,9 +77,11 @@ Noor stuurt een pakketje van haar laptop naar een server. De route: laptop-Noor,
 | 3 | | |
 | 4 | | |
 
-**b.** Hoeveel keer is de kop verbinding gemaakt? ........ Hoeveel keer is de kop internet vervangen? ........
+**b.** Hoe vaak is er een nieuwe kop verbinding gemaakt? ........
 
-## Opdracht 3: poorten (iedereen)
+**c.** Hoe vaak is de kop internet vervangen? ........
+
+## Opdracht 3: Zoek het programma bij een poort
 
 De server draait drie programma's: het webprogramma (poort 80), het mailprogramma (poort 25) en het naamprogramma (poort 53).
 
@@ -85,21 +89,29 @@ De server draait drie programma's: het webprogramma (poort 80), het mailprogramm
 
 **b.** Welk programma krijgt een stuk met poort 80? ......................
 
-**c.** Een stuk komt aan met poort 53. Welk programma krijgt het? ......................
+**c.** Welk programma krijgt een stuk met poort 53? ......................
 
 **d.** Op de laptop van Sam draaien de browser (poort 50312) en een muziekapp (poort 50400). Het antwoord van de server komt binnen met poort 50400. Welke app krijgt het? ......................
 
 **e.** In welke kop staan de poorten? ......................
 
-## Opdracht 4: redeneren (vwo)
+## Opdracht 4: Redeneer over de lagen (vwo)
 
-**a.** Waarom verandert de kop verbinding bij elke sprong, terwijl de kop internet gelijk blijft?
+**a.** Leg uit waarom de kop verbinding bij elke sprong verandert, terwijl de kop internet gelijk blijft.
 
-**b.** Er komt een nieuw soort verbinding, bijvoorbeeld via een satelliet. Welke laag moet worden aangepast zodat de apps ermee werken? Leg uit.
+.................................................................................................
 
-**c.** Een fabrikant maakt een app die in de toepassingslaag kijkt of je wifi of een kabel gebruikt, en daar zijn gedrag op aanpast. Welk probleem veroorzaakt dat voor het idee van lagen?
+**b.** Er komt een nieuw soort verbinding, bijvoorbeeld via een satelliet. Welke laag moet worden aangepast zodat de apps ermee werken? ......................
 
-## Opdracht 5: inpakken en uitpakken in Python (huiswerk)
+**c.** Leg uit waarom de andere lagen niet hoeven te veranderen.
+
+.................................................................................................
+
+**d.** Een app kijkt of je wifi of een kabel gebruikt, en past zich daarop aan. Leg uit welk probleem dat geeft voor het idee van lagen.
+
+.................................................................................................
+
+## Opdracht 5: Pak een pakketje in en uit met Python
 
 Een pakketje is een dictionary in een dictionary in een dictionary. De buitenste kop is de verbinding.
 
@@ -114,7 +126,7 @@ def uitpakken(pakketje):
     return pakketje["inhoud"]["inhoud"]["inhoud"]
 ```
 
-**a. (traceren)** Wat staat er op het scherm? Voorspel eerst, controleer daarna op de computer.
+**a.** Voorspel wat er op het scherm komt.
 
 ```python
 p = inpakken("GET /over.html")
@@ -123,14 +135,33 @@ print(p["inhoud"]["aan"])
 print(p["inhoud"]["inhoud"]["poort_naar"])
 ```
 
-**b. (schrijven)** Schrijf `volgende_sprong(pakketje, van, naar)`. Ze geeft een pakketje terug met een nieuwe kop verbinding (`van` en `naar`) en dezelfde inhoud erbinnen. Test: `q = volgende_sprong(p, "router-thuis", "router-aanbieder")` en print `q["van"]`, `q["naar"]` en `uitpakken(q)`.
+.................................................................................................
 
-**c. (vwo, schrijven)** Een lijst `route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]` beschrijft de reis. Gebruik een `for`-lus die het pakketje van `inpakken` langs de routers laat gaan met `volgende_sprong`, en print bij elke sprong de kop verbinding en het adres `aan`. Wat valt je op aan het adres?
+**b.** Controleer je voorspelling op de computer.
 
-## Opdracht 6: zeven lagen (vwo, extra voor havo)
+**c.** Schrijf een functie `volgende_sprong(pakketje, van, naar)`. Die geeft een pakketje terug met een nieuwe kop verbinding (`van` en `naar`) en dezelfde inhoud.
 
-Boeken tonen vaak een model met zeven lagen (het OSI-model): 1 fysiek, 2 datalink, 3 netwerk, 4 transport, 5 sessie, 6 presentatie, 7 toepassing.
+**d.** Test je functie met `q = volgende_sprong(p, "router-thuis", "router-aanbieder")`. Print `q["van"]`, `q["naar"]` en `uitpakken(q)`.
 
-**a.** Welke lagen uit dit model passen bij onze laag verbinding, internet, transport en toepassing?
+**e.** (vwo) De lijst `route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]` beschrijft de reis. Schrijf een `for`-lus die het pakketje van `inpakken` met `volgende_sprong` langs de route stuurt. Print bij elke sprong de kop verbinding en het adres `aan`.
 
-**b.** Waarom zou een vak over internet met vier lagen kunnen werken?
+**f.** (vwo) Wat valt je op aan het adres `aan`?
+
+.................................................................................................
+
+## Opdracht 6: Vergelijk met zeven lagen (vwo)
+
+Boeken tonen vaak een model met zeven lagen, het OSI-model: 1 fysiek, 2 datalink, 3 netwerk, 4 transport, 5 sessie, 6 presentatie, 7 toepassing.
+
+**a.** Schrijf bij elk van onze vier lagen welke lagen van het OSI-model erbij passen.
+
+| onze laag | lagen van het OSI-model |
+| --- | --- |
+| Verbinding | |
+| Internet | |
+| Transport | |
+| Toepassing | |
+
+**b.** Leg uit waarom je het internet ook met vier lagen kunt beschrijven.
+
+.................................................................................................

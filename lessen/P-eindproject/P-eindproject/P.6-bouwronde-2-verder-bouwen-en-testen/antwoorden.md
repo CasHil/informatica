@@ -45,7 +45,7 @@ ZeroDivisionError: division by zero
 Alle tests geslaagd
 ```
 
-Waar ik op let bij het beoordelen:
+Waar je op let:
 
 - Het verwachte antwoord komt uit het criterium. Een test als `assert percentage(finn) == percentage(finn)` slaagt altijd en test niets.
 - Elke moet-eis heeft minstens één test; een eis met alleen een gewoon geval is zwak (vraag: "Wat is de gekste invoer?").
@@ -103,7 +103,7 @@ Mila 80%
 Finn nog geen training
 ```
 
-**Hoeveel tests in de laatste stap?** Alle (in het voorbeeld drie `assert`-blokken plus het scherm met de hand). Een reparatie kan een ander onderdeel raken: dit is het voorbeeld.
+**Hoeveel tests in de laatste stap?** Alle: in het voorbeeld vier `assert`-regels, plus het scherm met de hand. Een reparatie kan een ander onderdeel raken: dit is het voorbeeld.
 
 **Zoekgebied (opdracht 4):** wat nieuw is sinds de laatste keer dat alle tests slaagden: de nieuwe functie en de regel die hem aanroept.
 
@@ -135,7 +135,7 @@ Test: Mila 8 van 10, `registreer(mila, True)` geeft 9 van 11. Een veelgemaakte f
 
 ## Opdracht 5: afteken-punt
 
-(T1) Wat ik zie:
+(T1) Waar je op let:
 
 1. Elk criterium van elke moet-eis heeft een test in de gedeelde versie.
 2. `python3 tests.py` op de gedeelde versie na ophalen; elke rode test heeft een bugkaart met drie zinnen en een eigenaar.
@@ -146,11 +146,13 @@ Een groep zonder tests voor een gebouwde moet-eis tekent niet af. Een groep met 
 
 ## Opdracht 6 (vwo)
 
-**a.** (T1) Het exacte percentage is 12,5. Een leerling verwacht meestal 13. `round(100 * 1 / 8)` geeft 12.
+**a.** (T1) Meestal 13.
 
-**b.** (T2) 3 van 8 geeft 38 (37,5 wordt 38), 5 van 8 geeft 62 (62,5 wordt 62). Python rondt een half af naar het dichtstbijzijnde even getal, dus 12,5 wordt 12 en 37,5 wordt 38. Dat is geen toeval maar de afspraak van Python; ook `round(0.5)` is 0 en `round(1.5)` is 2.
+**b.** (T1) `round(100 * 1 / 8)` geeft 12.
 
-**c.** (I) Het is een keuze die de gebruiker raakt, dus de trainer beslist, niet de programmeur. Is 13 gewenst, dan vervangt de groep `round` door een eigen afronding, bijvoorbeeld `int(100 * deel + 0.5)`, en schrijft de test `percentage` van 1 van 8 gelijk aan 13. Een test legt de keuze vast, zodat hij niet stilletjes verandert. Elk antwoord dat de gebruiker noemt en een test voorstelt, is goed.
+**c.** (T2) 3 van 8 geeft 38 (37,5 wordt 38), 5 van 8 geeft 62 (62,5 wordt 62). Python rondt een half af naar het dichtstbijzijnde even getal, dus 12,5 wordt 12 en 37,5 wordt 38. Dat is geen toeval maar de afspraak van Python; ook `round(0.5)` is 0 en `round(1.5)` is 2.
+
+**d.** (I) Het is een keuze die de gebruiker raakt, dus de trainer beslist, niet de programmeur. Is 13 gewenst, dan vervangt de groep `round` door een eigen afronding, bijvoorbeeld `int(100 * deel + 0.5)`, en schrijft de test `percentage` van 1 van 8 gelijk aan 13. Een test legt de keuze vast, zodat hij niet stilletjes verandert. Elk antwoord dat de gebruiker noemt en een test voorstelt, is goed.
 
 ```python
 >>> int(100 * 1 / 8 + 0.5)
@@ -162,11 +164,11 @@ Een groep zonder tests voor een gebouwde moet-eis tekent niet af. Een groep met 
 1. (T2) Doel 1. Een test met invoer en verwacht uit een criterium, bijvoorbeeld `percentage(finn) is None` bij "Finn toont nog geen training". Veelgemaakte fouten: "ik test of het werkt", of een test zonder verwachte uitkomst.
 2. (R) Doel 2. Alle tests opnieuw uitvoeren (en kijken naar elk onderdeel). Veelgemaakte fouten: alleen de rode test herhalen, of vastleggen zonder uitvoeren.
 3. (T1) Doel 3. Een kaart met drie zinnen en een eigenaar. Zie opdracht 2 en 3. Veelgemaakte fouten: "het werkt niet" (geen drie delen) en een naam als oorzaak ("Lotte maakte een fout") in plaats van gedrag.
-4. Wat snap je nog niet? Geen doel en geen label.
+4. Wat snap je nog niet? Geen doel.
 
-## Mijn lijst na de les
+## Na de les
 
-| Wat | Hoe ik het zie | Wat ik doe in P.7 |
+| Wat | Waar je het ziet | Wat je doet in P.7 |
 | --- | --- | --- |
 | Een groep zonder test voor een moet-eis | Afteken-punt | Tijdens de voorbereiding van de demo eerst naar die groep |
 | Een groep die na een reparatie alleen de rode test herhaalt | Exit-ticket, vraag 2 | Eén voorbeeld: de tweede bug op het scherm |

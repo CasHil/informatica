@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-adres-zoeken-bij-loketten",
     "titel": "Een adres zoeken bij loketten",
-    "intro": "Een computer heeft een IP-adres nodig, maar mensen onthouden namen. Het adres bij een naam staat in een enorm telefoonboek dat niemand helemaal kent: elk loket kent een stukje en wijst je door naar het volgende. Zo werkt DNS. Hier zoek je het adres van `www.fietsclub.example` bij vier loketten en begin je bij loket P. Klik op **Volgende**: bij elke stap zie je welke regel je gebruikt en waar die je heen stuurt.",
+    "intro": "Het adres bij een naam staat in een telefoonboek dat niemand helemaal kent: elk loket kent een stukje en wijst je door. Je zoekt `www.fietsclub.example` en begint bij loket P. Klik op **Volgende** en kijk welke regel je gebruikt en waar die je heen stuurt.",
     "begrippen": [
       {
         "term": "DNS",
@@ -36,7 +36,7 @@
     "dia": 7,
     "slug": "een-naam-opzoeken-met-dns",
     "titel": "Een naam opzoeken met DNS",
-    "intro": "Je typt een naam zoals `www.fietsclub.example`, maar je telefoon heeft een IP-adres nodig. Hij vraagt dat aan een **resolver**, die het zoekwerk voor je doet en daarvoor een rij servers afloopt. Je ziet vijf kolommen: jij, de resolver en drie soorten servers. Elke pijl is een bericht. Klik op **Volgende** om bericht voor bericht te volgen. Onder de tekening staat wat er gebeurt.",
+    "intro": "Je telefoon vraagt het adres bij een naam aan een **resolver**, die het zoekwerk doet. Elke pijl is een bericht tussen jou, de resolver en drie soorten servers. Klik op **Volgende** om bericht voor bericht te volgen.",
     "begrippen": [
       {
         "term": "DNS",
@@ -72,7 +72,7 @@
     "dia": 9,
     "slug": "een-antwoord-uit-het-geheugen",
     "titel": "Een antwoord uit het geheugen",
-    "intro": "Een resolver onthoudt de adressen die hij heeft opgezocht, zodat hij ze niet elke keer opnieuw hoeft te vragen. Hier vraagt Noor dezelfde naam, `www.fietsclub.example`, als iemand een minuut eerder bij dezelfde resolver. Zonder geheugen kost zo'n zoektocht acht berichten. Klik op **Volgende** en tel de berichten.",
+    "intro": "Een resolver onthoudt de adressen die hij heeft opgezocht. Noor vraagt `www.fietsclub.example`, een minuut nadat iemand anders dat deed. Klik op **Volgende** en tel de berichten.",
     "begrippen": [
       {
         "term": "DNS",
@@ -100,7 +100,7 @@
     "dia": 11,
     "slug": "een-andere-naam-in-hetzelfde-domein",
     "titel": "Een andere naam in hetzelfde domein",
-    "intro": "Een resolver onthoudt niet alleen adressen, maar ook welke server welk deel van een naam kent. Hier vraagt Noor de naam `mail.fietsclub.example`, terwijl de resolver al eerder `www.fietsclub.example` heeft opgezocht. Dat adres van `mail` kent hij nog niet. Klik op **Volgende** en kijk welke servers hij overslaat.",
+    "intro": "Een resolver onthoudt ook welke server welk deel van een naam kent. Noor vraagt `mail.fietsclub.example`, nadat de resolver `www.fietsclub.example` al heeft opgezocht. Klik op **Volgende** en kijk welke servers hij overslaat.",
     "begrippen": [
       {
         "term": "DNS",
@@ -132,7 +132,7 @@
     "dia": 12,
     "slug": "hoe-lang-onthoudt-een-resolver",
     "titel": "Hoe lang onthoudt een resolver",
-    "intro": "Een resolver onthoudt een opgezocht adres een tijd lang, zodat hij niet steeds opnieuw hoeft te zoeken. Die tijd heet de **TTL**. Verandert het adres in de tussentijd, dan krijgt niet iedereen meteen het nieuwe. Hier zie je een tijdlijn van 10:00 tot 11:10 met een TTL van één uur. Klik op **Volgende**: bij elke klik komt er een gebeurtenis bij. Onder de tijdlijn staat wat er gebeurt.",
+    "intro": "Een resolver onthoudt een adres zo lang als de **TTL** zegt, hier één uur. Verandert het adres in die tijd, dan krijgt niet iedereen meteen het nieuwe. Klik op **Volgende**: bij elke klik komt er een gebeurtenis op de tijdlijn bij.",
     "begrippen": [
       {
         "term": "DNS",

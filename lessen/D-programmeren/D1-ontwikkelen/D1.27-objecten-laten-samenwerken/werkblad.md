@@ -2,21 +2,29 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Ontdekken: het rollenspel
+## Opdracht 1: hoeveel spelers leven nog?
 
 Vier klasgenoten spelen een object: drie spelers en team Rood. Het team mag de kaarten van de spelers niet lezen.
 
-**a.** (uitleggen) De docent roept `rood.aantal_levend()` aan. Schrijf in stappen op wat het team moet doen om het antwoord te geven.
+**a.** De docent roept `rood.aantal_levend()` aan. Schrijf in stappen op wat het team moet doen om het antwoord te geven.
 
-**b.** (uitleggen) Noor wordt daarna drie keer geraakt. De docent roept opnieuw `rood.aantal_levend()` aan. Mag het team het antwoord van net geven? Waarom wel of niet?
+............................................................
 
-**c.** (uitleggen) Wat houdt het team vast: de spelers zelf, of een lijstje met hun levens? Hoe weet je dat?
+............................................................
 
-## Dit heb je nodig
+............................................................
 
-De klasse `Speler` uit D1.26 en de klasse `Team` uit de les:
+**b.** Noor wordt daarna drie keer geraakt. De docent roept opnieuw `rood.aantal_levend()` aan. Mag het team het antwoord van net geven? Waarom wel of niet?
+
+............................................................
+
+**c.** Wat houdt het team vast: de spelers zelf, of een lijstje met hun levens? Hoe weet je dat?
+
+............................................................
+
+## De klassen Speler en Team
+
+Bij de volgende opdrachten gebruik je de klasse `Speler` uit D1.26 en de klasse `Team`:
 
 ```python
 class Speler:
@@ -29,7 +37,6 @@ class Speler:
 
     def leeft(self):
         return self.levens > 0
-
 
 class Team:
     def __init__(self, naam):
@@ -47,7 +54,7 @@ class Team:
         return aantal
 ```
 
-Een uitdrukking met meer punten lees je van links naar rechts. Bij elke stap sta je op één kaart of in één lijst:
+> **Zo lees je een uitdrukking met meer punten.** Lees van links naar rechts. Bij elke stap sta je op één kaart of in één lijst.
 
 | `rood` | `.spelers` | `[1]` | `.naam` |
 | --- | --- | --- | --- |
@@ -64,13 +71,25 @@ Teken een object als een kaart met een nummer. Een lijst die objecten vasthoudt,
 └───────────────┘  └───────────────┘  └────────────────┘
 ```
 
-## Opdracht 1: twee methoden voor het team (samen)
+## Opdracht 2: geef het team twee methoden erbij
 
-**a.** (schrijven) Samen op het bord. Schrijf de methode `totaal_levens` van `Team`. Hij geeft terug hoeveel levens alle spelers van het team samen hebben.
+Op papier.
 
-**b.** (schrijven) In tweetallen. Schrijf de methode `raak_iedereen` van `Team`. Hij zorgt dat elke speler van het team één keer geraakt wordt.
+**a.** Samen op het bord: schrijf de methode `totaal_levens` van `Team`. Hij geeft terug hoeveel levens alle spelers van het team samen hebben.
 
-**c.** (traceren) Alleen. Voorspel de uitvoer. Teken eerst de vier kaarten.
+............................................................
+
+............................................................
+
+............................................................
+
+**b.** Met je buur: schrijf de methode `raak_iedereen` van `Team`. Hij zorgt dat elke speler van het team één keer geraakt wordt.
+
+............................................................
+
+............................................................
+
+**c.** Alleen: wat print dit programma? Teken eerst de vier kaarten.
 
 ```python
 sam = Speler("Sam")
@@ -90,7 +109,13 @@ print(blauw.aantal_levend())
 print(daan.levens)
 ```
 
-## Opdracht 2: een afspeellijst lezen (basisroute)
+............................................................
+
+............................................................
+
+............................................................
+
+## Opdracht 3: lees de afspeellijst (basisroute)
 
 Op papier. De klasse `Nummer` ken je van het huiswerk van D1.26.
 
@@ -121,34 +146,50 @@ Op papier. De klasse `Nummer` ken je van het huiswerk van D1.26.
 24  feest.voeg_toe(raam)
 ```
 
-**a.** (traceren) Hoeveel objecten zijn er na regel 24? Teken de kaarten met hun nummers en naamkaartjes.
+**a.** Hoeveel objecten zijn er na regel 24? Teken de kaarten met hun nummers en naamkaartjes.
 
-**b.** (traceren) Wat geven deze uitdrukkingen? Schrijf bij de eerste ook de vier leesstappen op.
+**b.** Wat geven deze uitdrukkingen? Vul de tabel in.
 
-1. `feest.nummers[0].titel`
-2. `feest.nummers[2].minuten()`
-3. `len(feest.nummers)`
-4. `feest.naam`
+| uitdrukking | uitkomst |
+| --- | --- |
+| `feest.nummers[0].titel` | |
+| `feest.nummers[2].minuten()` | |
+| `len(feest.nummers)` | |
+| `feest.naam` | |
 
-**c.** (uitleggen) Python voert `feest.voeg_toe(bus)` uit en is op regel 16. Aan welke kaart hangt `self`? Aan welke kaart hangt `nummer`?
+**c.** Schrijf de vier leesstappen op van `feest.nummers[0].titel`.
 
-**d.** (uitleggen) `print(feest.titel)` geeft een `AttributeError`. Leg uit waarom. Wat bedoelde de schrijver waarschijnlijk?
+............................................................
 
-## Opdracht 3: de afspeellijst uitbreiden (basisroute en verdiepingsroute)
+**d.** Python voert `feest.voeg_toe(bus)` uit en is op regel 16. Aan welke kaart hangt `self`? En aan welke kaart hangt `nummer`?
 
-Op de computer. Typ de klassen van opdracht 2 over, of open het bestand dat je docent heeft klaargezet.
+............................................................
 
-**a.** (schrijven) Schrijf de methode `totale_duur` van `Afspeellijst`. Hij geeft het aantal seconden van alle nummers samen terug. Test met `print(feest.totale_duur())`. Er moet `664` komen.
+**e.** `print(feest.titel)` geeft een `AttributeError`. Leg uit waarom.
 
-**b.** (schrijven, huiswerk) Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Gebruik het recept van D1.14 voor het grootste zoeken. Test met:
+............................................................
+
+**f.** Wat bedoelde de schrijver waarschijnlijk?
+
+............................................................
+
+## Opdracht 4: breid de afspeellijst uit
+
+Op de computer. Typ de klassen van opdracht 3 over, of open het bestand dat je docent heeft klaargezet.
+
+**a.** Schrijf de methode `totale_duur` van `Afspeellijst`. Hij geeft het aantal seconden van alle nummers samen terug. Test met `print(feest.totale_duur())`; er moet `664` komen.
+
+**b.** Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Gebruik het recept van D1.14 voor het grootste zoeken. Test met:
 
 ```python
 print(feest.langste().titel)
 ```
 
-Lees deze regel van links naar rechts. Wat is `feest.langste()`?
+**c.** Lees de testregel van links naar rechts. Wat is `feest.langste()`?
 
-**c.** (schrijven, huiswerk) Schrijf de methode `toon`. Hij print de naam van de lijst en daaronder van elk nummer de titel en het aantal minuten. De minuten vraagt de afspeellijst aan het nummer met `nummer.minuten()`:
+............................................................
+
+**d.** Schrijf de methode `toon`. Hij print de naam van de lijst en daaronder van elk nummer de titel en het aantal minuten. De minuten vraagt de afspeellijst aan het nummer met `nummer.minuten()`:
 
 ```text
 Feest:
@@ -157,11 +198,11 @@ Feest:
 - Open raam (4 min)
 ```
 
-## Opdracht 4: één nummer, twee lijsten (huiswerk)
+## Opdracht 5: zet één nummer in twee lijsten
 
-Op de computer. Ga verder met het programma van opdracht 3.
+Op de computer. Ga verder met het programma van opdracht 4.
 
-**a.** (traceren) Voeg dit toe. Voorspel eerst wat de laatste twee regels printen. Voer het daarna uit.
+**a.** Voeg deze regels toe. Wat printen de laatste twee regels? Schrijf het eerst op en voer het daarna uit.
 
 ```python
 rustig = Afspeellijst("Rustig")
@@ -172,11 +213,21 @@ print(feest.nummers[2].titel)
 print(rustig.nummers[0].titel)
 ```
 
-**b.** (uitleggen) Teken de kaarten na `rustig.voeg_toe(zomer)`. Hoeveel kaarten van de klasse `Nummer` zijn er? Leg met je tekening uit wat je bij a zag. Gebruik het woord gedeeld.
+............................................................
 
-**c.** (traceren) Voeg toe: `raam.seconden = 300`. Wat geven `feest.totale_duur()` en `rustig.totale_duur()` nu? Reken het eerst uit.
+............................................................
 
-**d.** (traceren en uitleggen, verdiepingsroute) Soms wil je juist geen gedeeld object. Zo maak je een los exemplaar:
+**b.** Teken de kaarten na `rustig.voeg_toe(zomer)`. Hoeveel kaarten van de klasse `Nummer` zijn er?
+
+**c.** Leg met je tekening uit wat je bij a zag. Gebruik het woord gedeeld.
+
+............................................................
+
+**d.** Voeg toe: `raam.seconden = 300`. Wat geven `feest.totale_duur()` en `rustig.totale_duur()` nu? Reken het eerst uit.
+
+............................................................
+
+**e.** Alleen de verdiepingsroute. Soms wil je juist geen gedeeld object. Zo maak je een los exemplaar:
 
 ```python
 remix = Nummer(zomer.titel, zomer.artiest, zomer.seconden)
@@ -184,9 +235,15 @@ remix.titel = "Zomerregen (remix)"
 print(zomer.titel)
 ```
 
-Wat komt er op het scherm, en waarom? Noem een situatie waarin je een object wilt delen, en een waarin je een los exemplaar wilt.
+Wat komt er op het scherm, en waarom?
 
-## Opdracht 5: een strijder met een wapen (verdiepingsroute)
+............................................................
+
+**f.** Alleen de verdiepingsroute. Noem een situatie waarin je een object wilt delen, en een waarin je een los exemplaar wilt.
+
+............................................................
+
+## Opdracht 6: laat twee strijders vechten (verdiepingsroute)
 
 Een attribuut kan ook precies één ander object vasthouden. En een methode kan een object als parameter krijgen.
 
@@ -221,15 +278,33 @@ Een attribuut kan ook precies één ander object vasthouden. En een methode kan 
 28  print(noor.levens, daan.levens)
 ```
 
-**a.** (traceren) Op papier. Teken de vier kaarten na regel 24. Voorspel daarna de uitvoer van het hele programma.
+**a.** Op papier: teken de vier kaarten na regel 24.
 
-**b.** (traceren en uitleggen, huiswerk) Op papier, daarna controleren op de computer. Python voert regel 25 uit en is op regel 13.
+**b.** Wat print het hele programma?
 
-1. Welke methoden zijn er op dat moment bezig?
-2. Wat is `self` in `val_aan`? Wat is `self` in `krijg_schade`?
-3. Waarom roept `val_aan` de methode `ander.krijg_schade(...)` aan, en schrijft hij niet zelf `ander.levens = ander.levens - 4`?
+............................................................
 
-**c.** (traceren en uitleggen, huiswerk) Voeg onderaan toe. Voorspel eerst.
+............................................................
+
+............................................................
+
+............................................................
+
+Python voert regel 25 uit en is op regel 13. Beantwoord c tot en met e op papier en controleer ze daarna op de computer.
+
+**c.** Welke methoden zijn er op dat moment bezig?
+
+............................................................
+
+**d.** Wat is `self` in `val_aan`? En wat is `self` in `krijg_schade`?
+
+............................................................
+
+**e.** Waarom roept `val_aan` de methode `ander.krijg_schade(...)` aan, en schrijft hij niet zelf `ander.levens = ander.levens - 4`?
+
+............................................................
+
+**f.** Voeg deze regels onderaan toe. Wat printen ze? Schrijf het eerst op.
 
 ```python
 yara = Strijder("Yara", zwaard)
@@ -239,36 +314,39 @@ noor.val_aan(yara)
 print(noor.levens, yara.levens)
 ```
 
-Leg uit waarom de slag van Noor nu ook harder aankomt.
+............................................................
 
-## Opdracht 6: een winkelwagen ontwerpen (verdiepingsroute, huiswerk)
+............................................................
+
+............................................................
+
+**g.** Leg uit waarom de slag van Noor nu ook harder aankomt.
+
+............................................................
+
+## Opdracht 7: ontwerp een winkelwagen (verdiepingsroute)
 
 Op de computer. Je ontwerpt zelf twee klassen die samenwerken.
 
 Een webwinkel heeft producten (een naam en een prijs in hele euro's) en een winkelwagen. In de wagen kun je producten leggen. De wagen kan het totaalbedrag geven en een bon printen.
 
-**a.** (schrijven) Schrijf eerst op papier voor elke klasse op: welke attributen heeft een object, en welke methoden? Welke klasse houdt objecten van de andere klasse vast?
+**a.** Vul op papier de tabel in.
 
-**b.** (schrijven) Schrijf de twee klassen. Test met een wagen met drie producten.
+| klasse | attributen | methoden |
+| --- | --- | --- |
+| | | |
+| | | |
 
-**c.** (uitleggen) Een product wordt 5 euro duurder nadat het in de wagen is gelegd. Verandert het totaal van de wagen? Is dat wat een webwinkel wil? Wat zou je anders kunnen doen?
+**b.** Welke klasse houdt objecten van de andere klasse vast?
 
-## Opdracht 7: extra, buiten de lesstof
+............................................................
 
-Dit hoort niet bij de stof van deze les en wordt niet getoetst. Het is voor wie verder wil kijken.
+**c.** Schrijf de twee klassen. Test met een wagen met drie producten.
 
-Soms is een nieuwe klasse bijna hetzelfde als een bestaande. Een genezer is een speler die ook nog iemand kan genezen. Dan hoef je de klasse `Speler` niet over te typen:
+**d.** Een product wordt 5 euro duurder nadat het in de wagen is gelegd. Verandert het totaal van de wagen?
 
-```python
-class Genezer(Speler):
-    def genees(self, ander):
-        ander.levens = ander.levens + 1
-```
+............................................................
 
-De naam tussen de haakjes zegt: een `Genezer` is een `Speler`, met alles wat daarbij hoort. Dat heet overerving.
+**e.** Is dat wat een webwinkel wil? Wat zou je anders kunnen doen?
 
-**a.** (traceren) Maak een genezer `yara` en een speler `sam`. Onderzoek: heeft `yara` een attribuut `levens`? Kan `yara` geraakt worden? Kan `sam` iemand genezen?
-
-**b.** (uitleggen) Voeg `yara` toe aan een team. Werkt `aantal_levend` nog? Waarom hoefde je de klasse `Team` niet aan te passen?
-
-**c.** (uitleggen) Vandaag hield een team spelers vast: een team hééft spelers. Bij overerving ís een genezer een speler. Bedenk voor elk van de twee nog een eigen voorbeeld.
+............................................................

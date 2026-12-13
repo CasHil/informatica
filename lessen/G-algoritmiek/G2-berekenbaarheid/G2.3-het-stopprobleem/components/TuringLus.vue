@@ -59,9 +59,9 @@ const tekst = computed(() => {
   const sa = stopt.value[0]
   if (s === 0) return 'Eén machine met vier regels, twee verschillende invoeren. De pijl wijst de plek aan die de machine nu leest, en de machine begint in de toestand zoek. Klik om beide een stap te laten zetten.'
   if (sa !== null && s < sa) return `Stap ${s}: beide machines lezen een 1 en gaan een vakje naar rechts. Tot nu toe verschilt er niets.`
-  if (sa !== null && s === sa) return `Stap ${s}: machine A leest een leeg vakje en stopt in de toestand stop. Machine B staat op een 0 en gaat naar links, ze loopt dus nog.`
-  if (s <= 8) return `Stap ${s}: machine A staat stil, klaar. Machine B bleef bezig: ze loopt heen en weer tussen de 0 en de 1 ervoor, en komt telkens in dezelfde situatie terug.`
-  if (s < STAPPEN) return `Stap ${s}: machine B is nog altijd bezig. Ze doet precies hetzelfde als eerder en zal dat blijven doen, maar zonder de regels te doorzien zou je niet weten of ze straks stopt.`
+  if (sa !== null && s === sa) return `Stap ${s}: machine A leest een leeg vakje en stopt in de toestand stop. Machine B staat op een 0 en gaat naar links: die is nog bezig.`
+  if (s <= 8) return `Stap ${s}: machine A staat stil, klaar. Machine B is nog bezig: hij loopt heen en weer tussen de 0 en de 1 ervoor, en komt telkens in dezelfde situatie terug.`
+  if (s < STAPPEN) return `Stap ${s}: machine B is nog altijd bezig. Hij doet steeds hetzelfde en blijft dat doen. Zonder naar de regels te kijken, weet je niet of hij straks stopt.`
   return `Na ${s} stappen: A stopte na ${sa}, B niet. Hier zie je het aan de regels, maar dat lukt niet bij elk programma. Er bestaat geen programma dat voor elke machine en invoer van tevoren zegt: stopt hij of niet?`
 })
 </script>
@@ -101,7 +101,7 @@ const tekst = computed(() => {
 .tl-regel span { grid-column: 2 / 4; }
 .tl-regel.is-nu code { background: var(--c-sunflower); color: var(--c-ink); }
 .tl-machine { background: var(--c-sage); color: var(--c-ink); border-radius: var(--r-sm); padding: 8px 12px; margin-bottom: 8px; }
-.tl-machine.is-klaar { box-shadow: inset 0 0 0 3px #3f6a4b; }
+.tl-machine.is-klaar { box-shadow: inset 0 0 0 3px #4a4880; }
 .tl-kop { display: flex; gap: 14px; align-items: baseline; font-size: 18px; }
 .tl-status { margin-left: auto; font-weight: 700; }
 .tl-lint { display: flex; gap: 6px; margin-top: 6px; }

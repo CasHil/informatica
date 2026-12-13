@@ -2,31 +2,22 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **De rekeneenheid.** Ze rekent met getallen van vier bits. De opdrachtcode kiest welke uitkomst naar buiten gaat.
+>
+> | opdrachtcode | bewerking | uitkomst |
+> | --- | --- | --- |
+> | 00 | TEL | A + B |
+> | 01 | AFTREK | A min B |
+> | 10 | AND | per plek: 1 als beide bits 1 zijn |
+> | 11 | OR | per plek: 1 als minstens één bit 1 is |
+>
+> **Aftrekken:** draai alle bits van B om, zet de overdracht in (Oin) van de eerste kolom op 1 en tel op. Een vijfde bit links valt weg.
+>
+> De **nul-vlag** is 1 als de uitkomst 0000 is, en anders 0.
 
-De rekeneenheid werkt met vier bits (getallen van 0 tot en met 15). Voor aftrekken geldt: draai alle bits van B om, zet de overdracht-in van de eerste kolom op 1, en tel op. De overdracht die links uitkomt, valt weg.
+## Opdracht 1: vul de vier uitkomsten in
 
-| opdrachtcode | bewerking | uitkomst |
-| --- | --- | --- |
-| 00 | TEL | A + B |
-| 01 | AFTREK | A min B (met omdraaien en Oin = 1) |
-| 10 | AND | elke plek apart: 1 als beide 1 zijn |
-| 11 | OR | elke plek apart: 1 als minstens één 1 is |
-
-De nul-vlag is 1 als de uitkomst 0000 is, en anders 0.
-
-## Opdracht 1: de vier uitkomsten
-
-**a.** (ik doe, wij doen, jij doet) A = 0111 en B = 0010.
-
-| opdrachtcode | bewerking | uitkomst | nul-vlag |
-| --- | --- | --- | --- |
-| 00 | TEL | | |
-| 01 | AFTREK | | |
-| 10 | AND | | |
-| 11 | OR | | |
-
-**b.** A = 1001 en B = 0011.
+**a.** A = 0111 en B = 0010. Vul de tabel in.
 
 | opdrachtcode | bewerking | uitkomst | nul-vlag |
 | --- | --- | --- | --- |
@@ -35,11 +26,20 @@ De nul-vlag is 1 als de uitkomst 0000 is, en anders 0.
 | 10 | AND | | |
 | 11 | OR | | |
 
-## Opdracht 2: vier optellers (havo)
+**b.** A = 1001 en B = 0011. Vul de tabel in.
 
-Reken kolom voor kolom, van rechts naar links. De overdracht-in van de eerste kolom is 0.
+| opdrachtcode | bewerking | uitkomst | nul-vlag |
+| --- | --- | --- | --- |
+| 00 | TEL | | |
+| 01 | AFTREK | | |
+| 10 | AND | | |
+| 11 | OR | | |
 
-**a.** 0101 + 0110
+## Opdracht 2: tel op met vier optellers (havo)
+
+Reken kolom voor kolom, van rechts naar links. De overdracht in van kolom 1 is 0.
+
+**a.** Reken 0101 + 0110 uit.
 
 | kolom (van rechts) | A | B | overdracht in | som | overdracht uit |
 | --- | --- | --- | --- | --- | --- |
@@ -50,24 +50,44 @@ Reken kolom voor kolom, van rechts naar links. De overdracht-in van de eerste ko
 
 Uitkomst: ............ (decimaal ........)
 
-**b.** 1001 + 1001. Maak dezelfde tabel zelf. Welke overdracht uit kolom 4 blijft over? Past de uitkomst in vier bits? Wat is het juiste antwoord, en hoe heet dit?
+**b.** Reken 1001 + 1001 uit.
 
-## Opdracht 3: aftrekken
+| kolom (van rechts) | A | B | overdracht in | som | overdracht uit |
+| --- | --- | --- | --- | --- | --- |
+| 1 | | | 0 | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
 
-**a.** 0110 min 0100
+Uitkomst in vier bits: ............
+
+**c.** 9 + 9 is 18. Waarom klopt de uitkomst van b niet? Hoe heet dit?
+
+## Opdracht 3: trek af met de opteller
+
+**a.** Reken 0110 min 0100 uit.
 
 | stap | wat | bits |
 | --- | --- | --- |
 | 1 | B omdraaien | |
 | 2 | Oin van kolom 1 | |
-| 3 | optellen: A + omgedraaide B + Oin | |
+| 3 | A + omgedraaide B + Oin | |
 | 4 | uitkomst (vijfde bit weglaten) | |
 
-**b.** 0100 min 0110. Doe dezelfde stappen. Lees de uitkomst als getal met min-teken (C4.3). Welk getal is het? Was de overdracht uit van kolom 4 nu 1 of 0?
+**b.** Reken 0100 min 0110 uit met dezelfde stappen.
 
-## Opdracht 4: uitvoer en vlag (havo)
+| stap | wat | bits |
+| --- | --- | --- |
+| 1 | B omdraaien | |
+| 2 | Oin van kolom 1 | |
+| 3 | A + omgedraaide B + Oin | |
+| 4 | uitkomst | |
 
-Geef de uitkomst en de nul-vlag.
+**c.** Lees de uitkomst van b als getal met min-teken (C4.3). Welk getal is het?
+
+## Opdracht 4: bepaal uitkomst en nul-vlag (havo)
+
+**a.** Vul de tabel in.
 
 | A | B | opdrachtcode | uitkomst | nul-vlag |
 | --- | --- | --- | --- | --- |
@@ -76,31 +96,44 @@ Geef de uitkomst en de nul-vlag.
 | 1100 | 1010 | 10 AND | | |
 | 0101 | 0010 | 10 AND | | |
 
-Bij de vierde regel: A en B zijn niet gelijk. Toch is de nul-vlag 1. Waarom?
+**b.** In de vierde regel zijn A en B niet gelijk. Toch is de nul-vlag 1. Leg uit hoe dat kan.
 
-## Opdracht 5: vergelijken met een rekeneenheid (vwo)
+## Opdracht 5: vergelijk met de rekeneenheid (vwo)
 
 Een processor heeft geen aparte schakeling om twee getallen te vergelijken. Hij gebruikt de rekeneenheid.
 
-**a.** Welke opdrachtcode kies je om te zien of A gelijk is aan B? Welk bit lees je dan af?
+**a.** Je wilt weten of A gelijk is aan B. Welke opdrachtcode kies je, en welk bit lees je af?
 
-**b.** Reken 0110 min 0100 en 0100 min 0110 na met opdracht 3. Wat is de overdracht uit van kolom 4 bij A groter dan B, en wat bij A kleiner dan B?
+**b.** Kijk terug naar opdracht 3a en 3b. Was de overdracht uit kolom 4 een 1 of een 0? Vul in.
 
-**c.** Hoe kun je dus zien of A groter dan of gelijk is aan B, zonder de uitkomst te lezen?
+| aftrekking | A groter of kleiner dan B? | overdracht uit kolom 4 |
+| --- | --- | --- |
+| 0110 min 0100 | | |
+| 0100 min 0110 | | |
 
-## Opdracht 6: poortjes tellen en wachten (vwo)
+**c.** Hoe zie je na AFTREK of A groter dan of gelijk aan B is, zonder naar de uitkomst te kijken?
 
-Een volledige opteller heeft 5 poorten (K2.2). Bij aftrekken zit er per bit ook een XOR voor B.
+## Opdracht 6: tel de poorten en de wachttijd (vwo)
 
-**a.** Hoeveel poorten heeft een rekeneenheid voor TEL en AFTREK met vier bits? En met acht bits? En met 32 bits? (Alleen optellen en aftrekken, zonder de keuze.)
+Een volledige opteller heeft 5 poorten (K2.2). Voor aftrekken komt er per bit één XOR bij, voor B.
 
-**b.** Reken 0111 + 0001. In welke kolom ontstaat een overdracht, en welke kolom moet daarop wachten? Welke twee getallen van vier bits geven de langste keten van overdrachten, door alle vier de kolommen?
+**a.** Hoeveel poorten heeft een rekeneenheid die optelt en aftrekt? Reken het uit voor 4, 8 en 32 bits.
 
-**c.** Waarom is dat voor de snelheid van de schakeling van belang? Eén zin.
+| bits | poorten |
+| --- | --- |
+| 4 | |
+| 8 | |
+| 32 | |
+
+**b.** Reken 0111 + 0001 uit. Welke kolom moet op welke kolom wachten?
+
+**c.** Geef twee getallen van vier bits waarbij de overdracht door alle vier de kolommen loopt.
+
+**d.** Waarom maakt zo'n lange keten de schakeling langzamer? Eén zin.
 
 ## Opdracht 7: de rekeneenheid in Python (extra)
 
-Python heeft `+`, `-`, `&` (AND) en `|` (OR). Het getal blijft op vier bits door `& 0b1111`. Dit houdt alleen de laatste vier bits over.
+`&` is AND en `|` is OR. `& 0b1111` houdt alleen de laatste vier bits over.
 
 ```python
 def rekeneenheid(a, b, code):
@@ -117,6 +150,12 @@ def rekeneenheid(a, b, code):
     return uit, vlag
 ```
 
-**a.** (traceren) Voorspel wat `rekeneenheid(9, 9, 0)`, `rekeneenheid(4, 6, 1)` en `rekeneenheid(6, 6, 1)` geven. Controleer in Python. Schrijf de uitkomst ook als vier bits met `format(uit, '04b')`.
+**a.** Wat geven deze drie aanroepen? Schrijf eerst je voorspelling op en controleer daarna in Python.
 
-**b.** (uitleggen) Waarom geeft `rekeneenheid(4, 6, 1)` het getal 14? En wat is dat getal met min-teken?
+```python
+print(rekeneenheid(9, 9, 0))
+print(rekeneenheid(4, 6, 1))
+print(rekeneenheid(6, 6, 1))
+```
+
+**b.** `rekeneenheid(4, 6, 1)` geeft 14, terwijl 4 min 6 gelijk is aan -2. Leg uit waarom allebei klopt.

@@ -1,8 +1,8 @@
 # Antwoorden I2.7: Leren door belonen
 
-Alle getallen zijn met Python berekend (`automaten.py` uit opdracht 6, Python 3.11) of met de hand nagerekend.
+Alle getallen zijn met Python berekend (`automaten.py` uit opdracht 6) of met de hand nagerekend.
 
-## Opdracht 1: de automaten
+## Opdracht 1
 
 De uitkomsten liggen vast. In ronde 1 (set 1) geeft de n-de trekking van een automaat altijd dezelfde uitkomst.
 
@@ -13,17 +13,17 @@ De uitkomsten liggen vast. In ronde 1 (set 1) geeft de n-de trekking van een aut
 | Set 2 (ronde 2), echte kans | 70% | 30% | 50% |
 | Set 2, alleen deze automaat | 8 munten | 3 munten | 5 munten |
 
-Een plan "twee keer elk proberen, dan de beste kiezen" kost zes trekkingen en gebruikt er zes. Set 1: in de eerste twee gaf A 2 munten, B 1 en C 0. A lijkt de beste en krijgt de laatste zes trekkingen, die 1 munt opleveren: totaal 3 + 1 = 4. Set 2: A gaf 2, B 1 en C 1; A krijgt de laatste zes, goed voor 4 munten: totaal 4 + 4 = 8. In set 1 won A toevallig vroeg en verloor C vroeg. Dat is het punt van de les: een schatting uit twee trekkingen is onbetrouwbaar.
+Ter vergelijking het plan "eerst elke automaat twee keer, daarna steeds de beste". Set 1: na zes trekkingen heeft A 2 munten, B 1 en C 0. A krijgt de laatste zes trekkingen en geeft er 1: totaal 4. Set 2: A 2, B 1, C 1; A geeft daarna 4: totaal 8. In set 1 had C toevallig een slechte start. Dat is het punt van de les: een schatting uit twee trekkingen is onbetrouwbaar.
 
-**1a.** (T1) Open antwoord. Een goed plan noemt proberen en daarna kiezen. Een plan als "steeds C" zonder reden laat zien dat de leerling al denkt te weten wat goed is.
+**a.** (T1) Eigen antwoord. Een goed plan noemt proberen en daarna kiezen. Een plan als "steeds C" zonder reden laat zien dat de leerling al denkt te weten wat goed is.
 
-**1b.** (T1) Eigen tabel. Het aantal munten hangt af van de keuzes. Gemiddeld (verwacht): 6 munten bij willekeurig kiezen, 8,4 bij altijd C in set 1.
+**b.** (T1) Eigen tabel. Het aantal munten hangt af van de keuzes. Gemiddeld (verwacht): 6 munten bij willekeurig kiezen, 8,4 bij altijd C in set 1.
 
-**1c.** (I) Voorbeeld: "Ik probeer elke automaat drie keer en kies dan de beste, maar blijf af en toe de andere proberen, want een automaat kan een slechte start hebben." Het beste antwoord noemt dat één trekking weinig zegt.
+**c.** (I) Voorbeeld: "Ik probeer elke automaat drie keer en kies dan de beste, maar blijf af en toe de andere proberen, want een automaat kan een slechte start hebben." Het beste antwoord noemt dat één trekking weinig zegt.
 
-## Opdracht 2: de schatting bijstellen (samen)
+## Opdracht 2
 
-(T1) Alle drie de trekkingen.
+(T1)
 
 | trekking | beloning | schatting was | verrassing | verandering | schatting wordt |
 | --- | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Bij trekking 3 is de verandering min 0,136, afgerond min 0,14. Zonder afronden k
 
 **Veelgemaakte fouten.** Het minteken bij de verrassing vergeten (dan wordt de schatting 0,82). Voor de nieuwe schatting de beloning invullen (0). Het stapje 0,2 zonder de verrassing aftrekken (0,48).
 
-## Opdracht 3: twee automaten tegelijk bijhouden
+## Opdracht 3
 
 | trekking | automaat | beloning | schatting was | verrassing | verandering | schatting wordt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -50,21 +50,21 @@ Bij trekking 3 is de verandering min 0,136, afgerond min 0,14. Zonder afronden k
 
 **b.** (T1) F.
 
-**c.** (I) Open. Een goed antwoord zegt ja en noemt een getal: E staat op 0,46 na slechts drie trekkingen, en de laatste gaf een munt (de schatting steeg van 0,32 naar 0,46). Drie trekkingen zijn te weinig om zeker te zijn dat F beter is. Een antwoord "nee, F is beter" is verdedigbaar als het zegt hoeveel trekkingen er nog zijn. Een antwoord zonder getal of zonder reden is niet goed genoeg.
+**c.** (I) Eigen antwoord met een getal. Goed: "Ja, E is pas drie keer getrokken en stond net op 0,46 na een munt. Dat is te weinig om zeker te weten dat F beter is." Ook goed: "nee", als de leerling erbij zegt dat er nog maar weinig trekkingen over zijn.
 
 **Veelgemaakte fouten.** Beide automaten dezelfde schatting laten delen (er is één schatting per automaat). Bij trekking 3 beginnen met 0,50 in plaats van 0,40 (de schatting van E na trekking 1).
 
-## Opdracht 4: hoe vaak verkennen?
+## Opdracht 4
 
-**a.** (T1) Kans op verkennen 0,3 (57,4 munten). Het verschil met 0,2 (57,0) is klein: een leerling die 0,2 of 0,3 noemt en zegt dat ze dicht bij elkaar liggen heeft het goed.
+**a.** (T1) 0,3 (57,4 munten). Het verschil met 0,2 (57,0) is klein; 0,2 is ook goed als de leerling dat ziet.
 
-**b.** (I) Bij 300 trekkingen is 0,2 het best (183,3), en 0,3 (180,0) is slechter. De beste kans op verkennen schuift naar beneden naarmate het systeem langer speelt. Verklaring: verkennen kost telkens trekkingen aan een automaat die waarschijnlijk niet de beste is. Na lang spelen weet het systeem welke de beste is en kost verder verkennen alleen nog trekkingen. Verkennen loont vooral vroeg.
+**b.** (I) 0,2 (183,3 munten; 0,3 geeft 180,0). Verkennen kost telkens een trekking aan een automaat die waarschijnlijk niet de beste is. Na lang spelen weet het systeem welke de beste is, en dan kost verkennen alleen nog munten: verkennen loont vooral in het begin.
 
-**c.** (T2) Altijd verkennen betekent elke automaat evenveel trekken: gemiddeld een derde van de trekkingen per automaat. Dan is de kans op een munt gemiddeld (30% + 50% + 70%) gedeeld door 3 = 50%. Bij 100 trekkingen is dat 50 munten. Het getal 50,3 is toevalsafwijking van 1000 keer spelen.
+**c.** (T2) Altijd verkennen betekent elke automaat even vaak trekken. De kans op een munt is dan gemiddeld (30% + 50% + 70%) / 3 = 50%: 50 munten bij 100 trekkingen. Het verschil met 50,3 is toeval.
 
-**d.** (T2) Automaat A, steeds. Alle schattingen starten op 0. Het systeem kiest de hoogste schatting, bij gelijke schattingen de eerste, A. Een munt maakt de schatting van A hoger dan 0, en zonder munt blijft A op 0 en gelijk aan B en C. Beide keren kiest het systeem weer A. B en C worden nooit getrokken, dus hun schatting kan niet stijgen. A geeft 30% munten: 30 van 100 trekkingen, 90 van 300.
+**d.** (T2) Steeds automaat A. Bij de start staan alle schattingen gelijk op 0, dus kiest het programma A. Een munt maakt A hoger dan 0; zonder munt blijft A gelijk aan B en C. Beide keren wordt het weer A, en B en C krijgen nooit een kans. A geeft 30% munten: 30 van de 100.
 
-## Opdracht 5 (verdieping): een beloning die pas aan het eind komt
+## Opdracht 5
 
 | na gang | waarde van vakje 0 | waarde van vakje 1 | waarde van vakje 2 |
 | --- | --- | --- | --- |
@@ -73,7 +73,7 @@ Bij trekking 3 is de verandering min 0,136, afgerond min 0,14. Zonder afronden k
 | 2 | 0 | 0,225 | 0,750 |
 | 3 | 0,101 | 0,450 | 0,875 |
 
-(T2) Tabel voor gang 2 en 3 (opdracht 5a).
+**a.** (T2) Zie de tabel.
 
 Uitwerking gang 2: vakje 0: doel = 0 + 0,9 maal 0 = 0, geen verandering. Vakje 1: doel = 0 + 0,9 maal 0,500 = 0,450, verrassing 0,450, plus 0,5 maal 0,450 = 0,225. Vakje 2: doel = 1 + 0 = 1, verrassing 0,500, plus 0,250 geeft 0,750.
 
@@ -81,21 +81,23 @@ Uitwerking gang 3: vakje 0: doel 0,9 maal 0,225 = 0,2025, plus 0,5 maal 0,2025 =
 
 **b.** (I) Bij de stap van vakje 0 naar 1 is de waarde van vakje 1 in gang 2 nog 0 (de update van vakje 1 komt pas daarna). Het doel van vakje 0 is dus 0. De beloning is pas bij vakje 2 aangekomen en schuift per gang één vakje terug.
 
-**c.** (I) Drie gangen: vakje 0 krijgt in gang 3 een waarde. Bij een gang van tien vakjes (0 tot en met 9) zijn dat negen gangen: de beloning moet één vakje per gang terug, en vakje 8 krijgt hem als eerste. In een echt systeem gebeurt dit duizenden keren; dit heet leren met uitgestelde beloning en is wat een schaakprogramma doet, dat pas aan het eind weet of het won.
+**c.** (I) Na drie gangen. Bij tien vakjes (0 tot en met 9) zijn het er negen: de beloning schuift één vakje per gang terug, en vakje 8 krijgt hem als eerste. Zo leert ook een schaakprogramma, dat pas aan het eind weet of het won.
 
-De verwachte waarden na heel veel gangen zijn 0,9 tot de macht 2, 0,9 en 1 (vakje 0 tot 2): 0,81, 0,9 en 1,0. Dat is geen vraag van het werkblad.
+Na heel veel gangen worden de waarden 0,81, 0,9 en 1,0 (vakje 0 tot en met 2).
 
-## Opdracht 6: Python
+## Opdracht 6
 
-**a.** (T1) Munten: 57. Keer getrokken: [18, 5, 77]. Schattingen: [0.21, 0.26, 0.76]. Automaat C is het vaakst getrokken (77 van 100 keer): het systeem heeft gevonden dat C het beste is, door soms te verkennen en dan C hoger te schatten.
+**a.** (T1) Uitvoer: munten 57, keer getrokken [18, 5, 77], schattingen [0.21, 0.26, 0.76]. Automaat C, 77 keer: door soms te verkennen heeft het programma ontdekt dat C de hoogste schatting verdient.
 
-**b.** (T1) Munten: 30. Keer getrokken: [100, 0, 0]. Het systeem trekt A elke keer: de uitkomst uit opdracht 4d. Geen verkennen betekent nooit B en C zien.
+**b.** (T1) `[100, 0, 0]`, en 30 munten. Het programma trekt steeds A, zoals in opdracht 4d: zonder verkennen ziet het B en C nooit.
 
-**c.** (T1) Munten: 52. Keer getrokken: [39, 35, 26]. De verdeling lijkt willekeurig, maar de schattingen aan het eind (A 0,17, B 0,59, C 0,90) zijn juist goed: het systeem leert wel, maar gebruikt het niet. Dat laat het verschil tussen leren en kiezen zien.
+**c.** (T1) 52 munten, keer getrokken [39, 35, 26], schattingen ongeveer 0,17, 0,59 en 0,90. Het programma leert wel welke automaat goed is, maar gebruikt dat nooit: het kiest altijd willekeurig.
 
-**d.** (T2) Gemiddelde van 1000 keer spelen: `epsilon=0.2`: 57,0 (57,022); `epsilon=0`: 30,0 (29,968); `epsilon=1`: 50,25.
+**d.** (T2) Gemiddeld over 1000 keer spelen: 57,0 (57,022) met de standaard 0,2; 30,0 (29,968) zonder verkennen; 50,25 met altijd verkennen.
 
-**e.** (T2) `stap=0.05`: 47,4. `stap=0.2`: 57,0. `stap=0.5`: 56,3. Met een kleine stap leert het systeem te langzaam: na 100 trekkingen zijn de schattingen nog niet ver van 0 en de verschillen tussen de automaten klein, dus het kiest vaker de verkeerde. Een grote stap (0,5) leert snel, maar elke toevallige munt of misser telt zwaar mee; bij deze automaten is dat nog bijna even goed als 0,2.
+**e.** (T2) `stap=0.05`: 47,4. `stap=0.2`: 57,0. `stap=0.5`: 56,3. Stap 0,2 geeft het meest; 0,5 is bijna even goed.
+
+**f.** (I) Met een kleine stap leert het programma te langzaam. Na 100 trekkingen liggen de schattingen nog dicht bij 0 en dicht bij elkaar, dus kiest het vaker de verkeerde automaat.
 
 ## Exit-ticket
 

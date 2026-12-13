@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Alle namen en gegevens zijn verzonnen. Opdracht 0 tot en met 4 doe je op papier. Opdracht 5 tot en met 7 hebben een computer nodig (huiswerk). In elke query staat `PREFIX ex: <http://example.org/>` bovenaan; die laat je op papier weg.
+Opdracht 0 tot en met 4 maak je op papier, opdracht 5 tot en met 7 op de computer. Elke query begint met `PREFIX ex: <http://example.org/>`; op papier laat je die regel weg.
 
 ## De gegevens (drie bronnen)
 
@@ -33,121 +31,149 @@ Spelers: leerling7 en leerling9 spelen bij rijnoord, leerling31 bij zwaluwen, le
 
 utrecht, houten en zeist liggen in provincieUtrecht. zwolle ligt in overijssel.
 
-Elke rij hierboven is eigenlijk een paar triples. De tabel leest als: `ex:leerling7 ex:naam "Daan"`, `ex:leerling7 ex:woontIn ex:utrecht`, `ex:leerling7 ex:zitInKlas ex:klas4b`. De predicaten heten `naam`, `woontIn`, `zitInKlas`, `ligtIn`, `aantalLeden`, `speeltBij`, `trainerVan`, `inProvincie`.
+> **Elke rij is een paar triples.** De rij van Daan staat als `ex:leerling7 ex:naam "Daan" .`, `ex:leerling7 ex:woontIn ex:utrecht .` en `ex:leerling7 ex:zitInKlas ex:klas4b .` De predicaten heten `naam`, `woontIn`, `zitInKlas`, `ligtIn`, `aantalLeden`, `speeltBij`, `trainerVan` en `inProvincie`.
 
 ## Opdracht 0: zoek met de hand
 
-**a.** (traceren) Welke leerlingen spelen bij een club in Utrecht? ........................................
+**a.** Welke leerlingen spelen bij een club in Utrecht?
 
-**b.** (traceren) Hoe heten ze? ........................................
+.........................................................................................................
 
-**c.** (uitleggen) Hoeveel keer moest je zoeken, en wat gebruikte je van de vorige keer?
+**b.** Hoe heten ze?
 
-.....................................................................................
+.........................................................................................................
 
-## Opdracht 1: patronen schrijven (samen en alleen)
+**c.** Hoe vaak moest je zoeken, en wat gebruikte je steeds van de vorige keer?
 
-Schrijf het patroon of de patronen op die bij de vraag horen. Gebruik `?` voor wat je zoekt. Het eerste doen we samen.
+.........................................................................................................
 
-**a.** (schrijven) Welke clubs liggen in Houten? `?club ex:ligtIn ex:houten .`
+## Opdracht 1: schrijf patronen
 
-**b.** (schrijven) Wie speelt bij een club in Houten?
+Schrijf de patronen op die bij de vraag horen. Zet een `?` voor wat je zoekt. Vraag a doe je samen met je docent.
 
-.....................................................................................
+**a.** Welke clubs liggen in Houten? `?club ex:ligtIn ex:houten .`
 
-**c.** (schrijven) Hoe heten de spelers van clubs in Zwolle?
+**b.** Wie speelt bij een club in Houten?
 
-.....................................................................................
+.........................................................................................................
 
-(uitleggen) Welke variabele staat in meer dan één patroon bij b en c? ........................................
+**c.** Hoe heten de spelers van clubs in Zwolle?
 
-## Opdracht 2: voorspel de rijen (basis, ongeveer 3 minuten)
+.........................................................................................................
 
-Schrijf op wat in de tabel komt.
+**d.** Welke variabele staat bij b en c in meer dan één patroon?
 
-**a.** (traceren) `SELECT ?x WHERE { ?x ex:woontIn ex:zeist . }`
+.........................................................................................................
 
-.....................................................................................
+## Opdracht 2: voorspel de uitkomst (basis)
 
-**b.** (traceren) `SELECT ?club WHERE { ?l ex:speeltBij ?club . ?l ex:woontIn ex:utrecht . }`
+Schrijf op wat er in de tabel van de uitkomst komt.
 
-.....................................................................................
+**a.** `SELECT ?x WHERE { ?x ex:woontIn ex:zeist . }`
 
-**c.** (traceren) `SELECT ?naam WHERE { ?club ex:ligtIn ex:utrecht . ?l ex:speeltBij ?club . ?l ex:naam ?naam . }`
+.........................................................................................................
 
-.....................................................................................
+**b.** `SELECT ?club WHERE { ?l ex:speeltBij ?club . ?l ex:woontIn ex:utrecht . }`
 
-## Opdracht 3: een vraag schrijven (basis en verdieping)
+.........................................................................................................
 
-Schrijf de query (zonder de PREFIX-regel) en daarna de uitkomst. Basis: a, b en c (ongeveer 5 minuten). Verdieping: alleen a en b (ongeveer 3 minuten).
+**c.** `SELECT ?naam WHERE { ?club ex:ligtIn ex:utrecht . ?l ex:speeltBij ?club . ?l ex:naam ?naam . }`
 
-**a.** (schrijven) De namen van de leerlingen in klas4b.
+.........................................................................................................
 
-.....................................................................................
+## Opdracht 3: schrijf een query
 
-**b.** (schrijven) De namen van de leerlingen die in Utrecht wonen en bij een club spelen.
+Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
-.....................................................................................
+**a.** Geef de namen van de leerlingen in klas4b.
 
-**c.** (schrijven) De namen van de clubs waar leerlingen uit klas4b spelen. (Mag een naam twee keer in je antwoord staan?)
+.........................................................................................................
 
-.....................................................................................
+**b.** Geef de namen van de leerlingen die in Utrecht wonen en bij een club spelen.
 
-## Opdracht 4: verdieping (ongeveer 7 minuten)
+.........................................................................................................
 
-**a.** (schrijven) In één query kan dezelfde variabele ook in drie patronen staan. Welke leerlingen wonen en spelen in dezelfde plaats? Schrijf de query en de uitkomst (namen).
+**c.** (basis) Geef de namen van de clubs waar leerlingen uit klas4b spelen. Mag een naam twee keer in de uitkomst staan?
 
-Hulp: `?l ex:woontIn ?plaats .` en `?club ex:ligtIn ?plaats .`
+.........................................................................................................
 
-.....................................................................................
+## Opdracht 4: combineer meer patronen (verdieping)
 
-**b.** (schrijven) Met `FILTER` selecteer je op een getal: `FILTER (?leden > 100)`. Schrijf de query voor de clubs (naam en aantal leden) met meer dan 100 leden. Zet er `ORDER BY DESC(?leden)` achter. Wat is de uitkomst?
+**a.** Welke leerlingen wonen en spelen in dezelfde plaats? Schrijf de query en de namen in de uitkomst. Gebruik `?l ex:woontIn ?plaats .` en `?club ex:ligtIn ?plaats .`
 
-.....................................................................................
+.........................................................................................................
 
-**c.** (schrijven) Eén naam staat twee keer in het antwoord van 3c. Met welk woord achter `SELECT` voorkom je dat? (Het woord begint met een D en betekent "elk antwoord één keer".)
+**b.** Met `FILTER (?leden > 100)` houd je alleen rijen over met meer dan 100 leden. Schrijf de query voor de naam en het aantal leden van die clubs, met `ORDER BY DESC(?leden)` erachter. Schrijf ook de uitkomst op.
 
-.....................................................................................
+.........................................................................................................
 
-## Opdracht 5: dezelfde vraag in SQL (huiswerk, verdieping, ongeveer 15 minuten, computer)
+**c.** In de uitkomst van 3c staat één naam twee keer. Welk woord zet je achter `SELECT` om elk antwoord maar één keer te krijgen? Het begint met een D.
 
-Draai `python3 naar_sql.py`. Dat maakt de tabel `triples(onderwerp, predicaat, voorwerp, bron)` in `triples.db` (zonder `ex:` en zonder aanhalingstekens).
+.........................................................................................................
 
-**a.** (traceren) Vergelijk: `SELECT ?club WHERE { ?club ex:ligtIn ex:utrecht . }` is in SQL
+## Opdracht 5: stel dezelfde vraag in SQL (verdieping)
+
+Start `python3 naar_sql.py`. Dat maakt in `triples.db` de tabel `triples(onderwerp, predicaat, voorwerp, bron)`, zonder `ex:` en zonder aanhalingstekens.
+
+**a.** De query `SELECT ?club WHERE { ?club ex:ligtIn ex:utrecht . }` is in SQL:
 
 ```sql
 SELECT onderwerp FROM triples
 WHERE predicaat = 'ligtIn' AND voorwerp = 'utrecht';
 ```
 
-Draai het in `sqlite3` (of met Python en `sqlite3`). Klopt de uitkomst met 0a?
+Voer deze SQL uit, in `sqlite3` of met Python. Klopt de uitkomst met de tabel Clubs bovenaan het werkblad?
 
-**b.** (schrijven) Schrijf de SQL-query voor opdracht 2c (namen van spelers van clubs in Utrecht). Je hebt de tabel `triples` drie keer nodig, met `JOIN` en bijnamen (`AS c`, `AS l`, `AS n`).
+.........................................................................................................
 
-**c.** (uitleggen) Wat in SQL komt overeen met een gedeelde variabele in SPARQL? Waar zit het in jouw query?
+**b.** Schrijf de SQL voor opdracht 2c: de namen van spelers van clubs in Utrecht. Je hebt de tabel `triples` drie keer nodig, met `JOIN` en de bijnamen `AS c`, `AS l` en `AS n`.
 
-## Opdracht 6: sparql.py (huiswerk, ongeveer 15 minuten, computer)
+.........................................................................................................
 
-In de map staan `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl` en `vraag.rq`. In de `.ttl`-bestanden staat een puntkomma achter een regel: dat is de verkorting uit H3.1 opdracht 5 (hetzelfde onderwerp, een nieuw predicaat). Draai:
+.........................................................................................................
+
+**c.** Wat komt in SQL overeen met een variabele die in twee patronen staat? Wijs het aan in je query.
+
+.........................................................................................................
+
+## Opdracht 6: draai je queries met sparql.py
+
+In de map staan `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl` en `vraag.rq`. De puntkomma in de `.ttl`-bestanden is de verkorting uit H3.1: hetzelfde onderwerp, een nieuw predicaat. Start:
 
 `python3 sparql.py vraag.rq school.ttl club.ttl gemeente.ttl`
 
-**a.** (traceren) Voorspel de uitvoer van `vraag.rq` en vergelijk.
+**a.** Voorspel de uitvoer van `vraag.rq`. Vergelijk daarna.
 
-**b.** (schrijven) Voer opdracht 1b, 1c en 3b in als eigen query uit. Klopt je uitkomst?
+.........................................................................................................
 
-**c.** (uitleggen) Maak een bestand `extra.ttl` met één feit: `ex:leerling12 ex:speeltBij ex:domtoren .` (begin met `@prefix ex: <http://example.org/> .`). Draai `vraag.rq` opnieuw met `extra.ttl` erbij. Wat verandert er, en wat heb je aan de query veranderd?
+**b.** Voer je antwoorden op 1b, 1c en 3b uit als eigen query. Klopt je uitkomst?
 
-**d.** (traceren) Maak met opzet één fout: laat de `PREFIX`-regel weg. Wat meldt `sparql.py`?
+.........................................................................................................
 
-## Opdracht 7: een echte kennisbank (extra, thuis, ongeveer 15 minuten, internet)
+**c.** Maak een bestand `extra.ttl` met de regel `@prefix ex: <http://example.org/> .` en het feit `ex:leerling12 ex:speeltBij ex:domtoren .` Start `vraag.rq` opnieuw met `extra.ttl` erbij. Wat verandert er in de uitvoer?
 
-Op query.wikidata.org kun je SPARQL op de gegevens van Wikidata loslaten. Voer in:
+.........................................................................................................
+
+**d.** Moest je de query daarvoor aanpassen? Leg uit waarom wel of niet.
+
+.........................................................................................................
+
+**e.** Haal de `PREFIX`-regel uit `vraag.rq` en start opnieuw. Wat meldt `sparql.py`?
+
+.........................................................................................................
+
+## Opdracht 7: vraag een echte kennisbank (extra)
+
+Op query.wikidata.org stel je SPARQL-vragen aan de gegevens van Wikidata. Voer in:
 
 ```sparql
 SELECT ?kat WHERE { ?kat wdt:P31 wd:Q146 . } LIMIT 10
 ```
 
-**a.** (uitleggen) Wat staat er in de tabel? Wat betekent dit patroon in gewone woorden?
+**a.** Wat zegt dit patroon in gewone woorden?
 
-**b.** (uitleggen) Wikidata gebruikt nummers (Q146, P31) als adressen. Waarom is dat handig, en wat is lastig voor de lezer?
+.........................................................................................................
+
+**b.** Wikidata gebruikt nummers als adressen, zoals Q146 en P31. Noem een voordeel en een nadeel daarvan.
+
+.........................................................................................................

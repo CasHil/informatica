@@ -154,8 +154,8 @@ function opRoute(a: string, b?: string) {
   transition: opacity 0.4s ease, stroke 0.3s ease, stroke-width 0.3s ease;
 }
 .kaart-lijn.is-aan { opacity: 1; }
-.kaart-lijn.is-aan.is-fout { stroke: #625F55; stroke-dasharray: 2 9; }
-.kaart-lijn.is-aan.is-stil { stroke: #625F55; stroke-dasharray: 10 8; }
+.kaart-lijn.is-aan.is-fout { stroke: #5F5D84; stroke-dasharray: 2 9; }
+.kaart-lijn.is-aan.is-stil { stroke: #5F5D84; stroke-dasharray: 10 8; }
 .kaart-lijn.is-route { stroke: var(--c-sunflower); stroke-width: 9; }
 .kaart-onder { fill: var(--c-cream); opacity: 0; }
 .kaart-onder.is-aan { opacity: 1; }
@@ -180,9 +180,9 @@ function opRoute(a: string, b?: string) {
 .kaart-knoop.is-route text { fill: var(--c-ink); }
 .kaart-knoop.is-vraag rect { stroke: var(--c-sunflower); stroke-width: 5; }
 .kaart-knoop.is-aan.is-stil rect,
-.kaart-knoop.is-aan.is-fout rect { fill: var(--c-cream); stroke: #625F55; stroke-dasharray: 6 4; stroke-width: 2; }
+.kaart-knoop.is-aan.is-fout rect { fill: var(--c-cream); stroke: #5F5D84; stroke-dasharray: 6 4; stroke-width: 2; }
 .kaart-knoop.is-aan.is-stil text,
-.kaart-knoop.is-aan.is-fout text { fill: #625F55; }
+.kaart-knoop.is-aan.is-fout text { fill: #5F5D84; }
 .kaart-streep { stroke: var(--c-ink); stroke-width: 3; opacity: 0; transition: opacity 0.3s ease; }
 .kaart-knoop.is-fout .kaart-streep { opacity: 1; }
 .slidev-layout p.kaart-gedachte {

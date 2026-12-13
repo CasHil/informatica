@@ -3,24 +3,28 @@
     "component": "LifeSpoor",
     "dia": 7,
     "slug": "de-glider",
-    "titel": "De glider in Game of Life",
-    "intro": "Game of Life is een spel zonder spelers: een rooster van cellen dat zich generatie voor generatie verandert volgens een paar eenvoudige regels. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, en alle andere cellen zijn in de volgende generatie dood. Hier begint een patroon van vijf levende cellen, de **glider**. Klik op **Volgende** om een generatie verder te gaan. Een cel met een stippelrand leefde in de vorige generatie en is nu dood.",
+    "titel": "Het zweefvliegtuig",
+    "intro": "Elke cel in het rooster is levend of dood, en alle cellen veranderen tegelijk, generatie na generatie. Dit patroon van vijf cellen heet het **zweefvliegtuig**. Klik op **Volgende** om een generatie verder te gaan; een stippelrand betekent dat die cel net is doodgegaan.",
     "begrippen": [
       {
+        "term": "De drie regels",
+        "uitleg": "Een levende cel met 2 of 3 levende buren blijft levend. Een dode cel met precies 3 levende buren wordt levend. Alle andere cellen zijn dood."
+      },
+      {
         "term": "Buren",
-        "uitleg": "De acht vakjes direct om een cel heen: boven, onder, links, rechts en de vier schuine."
+        "uitleg": "De acht cellen om een cel heen: boven, onder, links, rechts en de vier schuine."
       },
       {
         "term": "Generatie",
-        "uitleg": "Eén stap in de tijd. Bij elke generatie worden alle cellen tegelijk opnieuw bepaald, uitgaande van de vorige generatie."
+        "uitleg": "Eén stap van het model. Alle cellen worden tegelijk opnieuw bepaald uit de vorige generatie."
       }
     ],
     "onderschriften": [
-      "Generatie 0: vijf levende cellen. Boven een cel, daaronder een cel schuin rechts, en onderaan drie cellen naast elkaar.",
-      "Generatie 1: er sterven cellen en er worden nieuwe geboren, maar het zijn er weer vijf. De vorm is anders.",
-      "Generatie 2: weer vijf cellen, in weer een andere vorm. De stippelranden laten zien welke cellen een generatie eerder nog leefden.",
+      "Generatie 0: vijf levende cellen. Bovenaan één cel, daaronder één cel schuin rechts, en onderaan drie cellen naast elkaar.",
+      "Generatie 1: er gaan cellen dood en er komen nieuwe bij, maar het zijn er weer vijf. De vorm is anders.",
+      "Generatie 2: weer vijf cellen, in weer een andere vorm.",
       "Generatie 3: weer vijf cellen. Nog één generatie, dan komt de beginvorm terug.",
-      "Generatie 4: dezelfde vorm als bij generatie 0, maar één vakje naar rechts en één vakje omlaag. De glider is dus verplaatst."
+      "Generatie 4: dezelfde vorm als in generatie 0, maar één cel naar rechts en één cel omlaag. Het zweefvliegtuig is verplaatst."
     ],
     "opdrachten": [
       {
@@ -29,30 +33,30 @@
       },
       {
         "vraag": "Vergelijk generatie 0 met generatie 4. Wat is er veranderd?",
-        "antwoord": "Het patroon is hetzelfde, maar één vakje naar rechts en één vakje omlaag opgeschoven."
+        "antwoord": "De vorm is hetzelfde, maar één cel naar rechts en één cel omlaag opgeschoven."
       },
       {
-        "vraag": "In de regels staat nergens \"beweeg\". Hoe kan het patroon dan toch bewegen?",
-        "antwoord": "Elke generatie sterven er cellen en worden er nieuwe levend op een andere plek. Dat ziet eruit als een patroon dat beweegt."
+        "vraag": "In de regels staat nergens dat iets beweegt. Hoe kan het patroon dan toch bewegen?",
+        "antwoord": "Elke generatie gaan er cellen dood en worden er cellen levend op een andere plek. Zo lijkt het patroon te bewegen."
       }
     ],
-    "kern": "In de regels staat niets over bewegen, maar het patroon beweegt toch. Dat komt door wat er bij elke generatie sterft en wordt geboren."
+    "kern": "In de regels staat niets over bewegen, en toch beweegt het patroon. Dat komt door welke cellen er elke generatie doodgaan en levend worden."
   },
   {
     "component": "LifeSpoor",
     "dia": 8,
     "slug": "de-r-pentomino",
     "titel": "De R-pentomino",
-    "intro": "In Game of Life leeft een cel verder of niet, afhankelijk van hoeveel levende buren hij heeft. Die regels zijn heel eenvoudig, maar wat er uit komt niet. Hier begint een groot rooster met vijf levende cellen: de **R-pentomino**. Klik op **Volgende** om te springen naar generatie 10, 30, 60 en 100. Onder het rooster staat het aantal levende cellen.",
+    "intro": "Een groot rooster begint met vijf levende cellen: de **R-pentomino**. Klik op **Volgende** om naar generatie 10, 30, 60 en 100 te springen. Onder het rooster staat het aantal levende cellen.",
     "begrippen": [
       {
-        "term": "Game of Life",
-        "uitleg": "Een rooster met levende en dode cellen. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, alle andere cellen zijn dood. Alle cellen veranderen tegelijk."
+        "term": "De drie regels",
+        "uitleg": "Een levende cel met 2 of 3 levende buren blijft levend. Een dode cel met precies 3 levende buren wordt levend. Alle andere cellen zijn dood. Alle cellen veranderen tegelijk."
       }
     ],
     "onderschriften": [
       "Generatie 0: vijf levende cellen bij elkaar in het midden van een groot rooster.",
-      "Generatie 10: er leven 11 cellen. Het patroon is al groter en onregelmatig.",
+      "Generatie 10: 11 levende cellen. Het patroon is al groter en onregelmatig.",
       "Generatie 30: 27 levende cellen. Er zijn nieuwe vormen ontstaan.",
       "Generatie 60: 79 levende cellen. Het patroon breidt zich naar alle kanten uit.",
       "Generatie 100: 121 levende cellen, veel meer dan de vijf waarmee je begon."
@@ -60,78 +64,84 @@
     "opdrachten": [
       {
         "vraag": "Voorspel: hoeveel levende cellen zijn er na 100 generaties? Klik door tot het einde.",
-        "antwoord": "Meer dan 100, veel meer dan de 5 waarmee je begon. Het precieze aantal is 121."
+        "antwoord": "121, veel meer dan de 5 waarmee je begon."
       },
       {
         "vraag": "Verandert het patroon langzaam en netjes, of lijkt het rommelig?",
-        "antwoord": "Rommelig: er ontstaan nieuwe vormen die weer verdwijnen. Met dezelfde regels als bij de glider."
+        "antwoord": "Rommelig: er ontstaan vormen die weer verdwijnen. En dat met dezelfde regels als bij het zweefvliegtuig."
       },
       {
-        "vraag": "Wat zegt dit over het voorspellen van een uitkomst uit alleen de regels?",
-        "antwoord": "Je kunt de uitkomst niet zomaar uit de regels zien. Je moet het simuleren: generatie voor generatie uitrekenen."
+        "vraag": "Kun je uit de regels alleen zien hoeveel cellen er na 100 generaties leven?",
+        "antwoord": "Nee. Je moet het simuleren: generatie voor generatie uitrekenen."
       }
     ],
-    "kern": "Eenvoudige regels kunnen een complexe uitkomst geven. Wat er na 100 generaties gebeurt, zie je pas als je de simulatie draait."
+    "kern": "Eenvoudige regels kunnen een ingewikkelde uitkomst geven. Wat er na 100 generaties gebeurt, zie je pas als je de simulatie draait."
   },
   {
     "component": "LifeTijd3D",
     "slug": "game-of-life-door-de-tijd",
     "titel": "Game of Life door de tijd",
-    "intro": "Game of Life is een rooster van cellen dat zich generatie voor generatie verandert. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, en alle andere cellen zijn dood. Hier staat elke generatie als een laagje blokjes bovenop de vorige: de oudste onderaan, de nieuwste bovenop in het geel. Zo wordt een patroon een vorm in de ruimte. Klik op **Volgende** om vier patronen te bekijken en sleep om de stapel te draaien. In het kleine rooster zet je zelf cellen aan of uit.",
+    "intro": "Hier ligt elke generatie als een laagje blokjes op de vorige: de oudste onderaan, de nieuwste bovenop in het geel. Klik op **Volgende** voor vier patronen en sleep om de stapel te draaien. In het kleine rooster zet je zelf cellen aan of uit.",
     "begrippen": [
       {
         "term": "Generatie",
-        "uitleg": "Eén stap in de tijd. Alle cellen worden tegelijk opnieuw bepaald, uitgaande van de vorige generatie."
+        "uitleg": "Eén stap van het model. Alle cellen worden tegelijk opnieuw bepaald uit de vorige generatie."
       }
     ],
     "stappen": 3,
     "opdrachten": [
       {
-        "vraag": "Bekijk de stapel van het knipperlicht van opzij. Na hoeveel generaties is een laag weer hetzelfde als een eerdere laag?",
+        "vraag": "Bekijk de stapel van de knipper van opzij. Na hoeveel generaties is een laag weer hetzelfde als een eerdere laag?",
         "antwoord": "Na 2 generaties: liggend, staand, liggend, staand. De zuil herhaalt zich om de laag."
       },
       {
-        "vraag": "Waarom helt de stapel van het zweefvliegtuig, en hoe schuin?",
-        "antwoord": "Na 4 generaties heeft het zweefvliegtuig weer dezelfde vorm, maar één hokje schuin verder (één rij omlaag en één kolom opzij). Elke 4 lagen schuift de vorm dus één hokje: een schuine trap."
+        "vraag": "Waarom loopt de stapel van het zweefvliegtuig schuin omhoog?",
+        "antwoord": "Na 4 generaties heeft het zweefvliegtuig weer dezelfde vorm, één cel schuin verder. Elke 4 lagen schuift de vorm dus één cel op: een schuine trap."
       },
       {
         "vraag": "Wat gebeurt er met het zweefvliegtuig als hij de hoek haalt?",
-        "antwoord": "Hij loopt vast: buiten de rand zijn alle cellen dood, dus hij kan niet verder schuiven. Rond generatie 23 wordt hij een blok van 2 bij 2 dat blijft staan; de schuine trap gaat over in een rechte zuil."
+        "antwoord": "Hij loopt vast, want buiten de rand zijn alle cellen dood. Rond generatie 23 wordt hij een blok van 2 bij 2 dat blijft staan: de schuine trap wordt een rechte zuil."
       },
       {
-        "vraag": "Klik op **Leeg** en zet drie cellen schuin naast elkaar (zoals een diagonaal). Voorspel eerst: hoe ziet de stapel eruit?",
-        "antwoord": "De twee buitenste cellen hebben maar één buur en sterven. De middelste heeft er twee en blijft leven. Daarna heeft die nog maar 0 buren, dus de stapel is na twee lagen weg."
+        "vraag": "Klik op **Leeg** en zet drie cellen schuin achter elkaar. Voorspel eerst: hoe ziet de stapel eruit?",
+        "antwoord": "De twee buitenste cellen hebben maar één buur en gaan dood. De middelste heeft er twee en blijft levend, maar heeft daarna geen buren meer. Na twee lagen is de stapel weg."
       },
       {
-        "vraag": "Bij de R-pentomino groeit de stapel alle kanten op. Kun je zonder te rekenen voorspellen hoe generatie 20 eruitziet?",
-        "antwoord": "Nee. De regels zijn simpel, maar het gedrag niet. De enige manier om het te weten is generatie voor generatie uitrekenen: daarom simuleren we."
+        "vraag": "Kun je zonder te rekenen voorspellen hoe de stapel van de R-pentomino er bij generatie 20 uitziet?",
+        "antwoord": "Nee. De regels zijn eenvoudig, maar het gedrag niet. Je weet het pas als je generatie voor generatie uitrekent."
       }
     ],
-    "kern": "Met de tijd als derde richting zie je gedrag in één oogopslag: een zuil herhaalt, een rechte zuil staat stil, een schuine trap beweegt. Simpele regels kunnen toch gedrag geven dat je alleen door uitrekenen kunt kennen."
+    "kern": "Met de tijd als derde richting zie je gedrag in één keer: een zuil die zich herhaalt, een rechte zuil die stilstaat, een schuine trap die beweegt. Wat de R-pentomino doet, weet je pas door uit te rekenen."
   },
   {
     "component": "BurenTeller",
     "slug": "buren-tellen",
     "titel": "Buren tellen",
-    "intro": "Om de volgende generatie van Game of Life uit te rekenen, tel je voor elke cel hoeveel van zijn acht buren leven. De buren zijn de vakjes eromheen, ook schuin. Een levende cel met 2 of 3 levende buren blijft leven, een dode cel met precies 3 levende buren wordt levend, en de rest is dood. Hier zie je een rooster van 5 bij 5 met vijf levende cellen. De cel waar je naar kijkt heeft een zwarte rand, zijn buren een gele rand. Klik op **Volgende**. Onder het rooster staat wat er met de cel gebeurt.",
+    "intro": "Om de volgende generatie te bepalen, tel je voor elke cel hoeveel van zijn acht buren leven. De cel waar je naar kijkt heeft een donkere rand, zijn buren een gele rand. Klik op **Volgende**; onder het rooster staat wat er met de cel gebeurt.",
     "opdrachten": [
       {
-        "vraag": "Kijk naar de eerste cel (rij 1, kolom 2). Levend, en hoeveel levende buren?",
-        "antwoord": "Levend met 1 buur. Een levende cel met minder dan 2 buren gaat dood."
+        "vraag": "Kijk naar de eerste cel, bovenaan (rij 0, kolom 1). Hoeveel levende buren heeft hij?",
+        "antwoord": "Eén. Een levende cel met minder dan 2 levende buren gaat dood."
       },
       {
-        "vraag": "Kijk naar de cel links daaronder (rij 2, kolom 1). Wat wordt hij?",
-        "antwoord": "Die is dood en heeft precies 3 levende buren: hij wordt levend."
+        "vraag": "Kijk naar de cel links daaronder (rij 1, kolom 0). Wat wordt hij?",
+        "antwoord": "Hij is dood en heeft precies 3 levende buren, dus hij wordt levend."
       },
       {
-        "vraag": "De cel in het midden (rij 2, kolom 2) is dood en heeft 5 levende buren. Wat wordt hij?",
-        "antwoord": "Hij blijft dood. Een dode cel wordt alleen levend met precies 3 buren, niet met meer."
+        "vraag": "De cel in het midden (rij 1, kolom 1) is dood en heeft 5 levende buren. Wat wordt hij?",
+        "antwoord": "Hij blijft dood. Een dode cel wordt alleen levend bij precies 3 levende buren."
       },
       {
         "vraag": "Waarom wordt de nieuwe generatie voor alle cellen tegelijk berekend uit de oude?",
-        "antwoord": "Als je een cel al aanpast, tellen de buren er meteen verkeerd mee. Je telt dus steeds in de oude generatie."
+        "antwoord": "Pas je een cel al aan, dan tellen de buren van de volgende cel verkeerd. Je telt dus steeds in de oude generatie."
       }
     ],
-    "kern": "Voor elke cel tel je de levende buren in de oude generatie. Daarmee bepaal je of hij in de nieuwe generatie leeft."
+    "kern": "Voor elke cel tel je de levende buren in de oude generatie. Daarmee bepaal je of hij in de nieuwe generatie leeft.",
+    "begrippen": [
+      {
+        "term": "De drie regels",
+        "uitleg": "Een levende cel met 2 of 3 levende buren blijft levend. Een dode cel met precies 3 levende buren wordt levend. Alle andere cellen zijn dood."
+      }
+    ]
   }
 ]

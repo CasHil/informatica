@@ -76,7 +76,7 @@ const uitslag = computed(() => (nu.value ? nu.value.x > machines[nu.value.m].gre
 .fb-pijl { font-size: 36px; font-weight: 700; color: var(--c-moss); padding-top: 28px; text-align: center; }
 .fb-machines { display: flex; gap: 22px; min-height: 130px; }
 .fb-machine {
-  background: #EDE5D0; border-left: 6px solid var(--c-sage); border-radius: var(--r-sm);
+  background: #F3EDDD; border-left: 6px solid var(--c-sage); border-radius: var(--r-sm);
   padding: 12px 18px; min-width: 190px; animation: fb-in 0.3s ease;
   transition: background-color 0.3s ease;
 }

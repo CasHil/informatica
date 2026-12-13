@@ -2,25 +2,25 @@
 
 Naam: ............................................  Klas: ..............
 
-In dit blok gebruiken we drie woorden: **fysieke laag**, **logische laag** en **toepassingslaag**.
+## Opdracht 1: leg de kaartjes in een stapel
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Werk samen met je buur. Je krijgt twaalf kaartjes; ze staan ook achteraan dit werkblad.
 
-## Opdracht 1: een stapel maken (samen met je buurman of buurvrouw)
+**a.** Leg de kaartjes in rijen. Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft.
 
-Je krijgt van je docent twaalf kaartjes (ze staan ook in de bijlage). Leg ze in een stapel. Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken.
+**b.** Hoeveel rijen heb je gemaakt? ........
 
-Schrijf op hoeveel rijen je hebt en waarom elk kaartje op zijn plek ligt.
-
-.................................................................................................
+**c.** Waarom ligt Windows onder WhatsApp?
 
 .................................................................................................
 
-## Opdracht 2: een pinautomaat in drie lagen (samen)
+> **De drie lagen.** De **fysieke laag** is alles wat je kunt aanraken, zoals de processor en het scherm. De **logische laag** is de software die de onderdelen aanstuurt: het besturingssysteem en de stuurprogramma's. De **toepassingslaag** zijn de programma's waar jij zelf mee werkt.
 
-Een pinautomaat is ook een computer. Zet elk onderdeel in een laag: **F** (fysieke laag), **L** (logische laag) of **T** (toepassingslaag).
+## Opdracht 2: een pinautomaat in lagen
 
-| nr | onderdeel | laag (F, L of T) |
+Een pinautomaat is ook een computer. Schrijf bij elk onderdeel de laag: **F** (fysiek), **L** (logisch) of **T** (toepassing).
+
+| nr | onderdeel | laag |
 | --- | --- | --- |
 | 1 | Toetsenpaneel | |
 | 2 | Het menu "Kies je bedrag" | |
@@ -31,60 +31,58 @@ Een pinautomaat is ook een computer. Zet elk onderdeel in een laag: **F** (fysie
 
 ## Opdracht 3: de reis van een foto (havo)
 
-Je tikt in de camera-app op de sluiterknop. Hieronder staan zes stappen door elkaar.
+Je tikt in de camera-app op de knop om een foto te maken. Dit zijn de stappen, door elkaar:
 
 | letter | stap |
 | --- | --- |
 | a | De camerasensor legt het licht vast als getallen. |
 | b | De camera-app vraagt het besturingssysteem om een foto. |
-| c | Het besturingssysteem vraagt, via het stuurprogramma, de sensor om een foto. |
-| d | Je tikt op de sluiterknop. |
+| c | Het besturingssysteem vraagt via het stuurprogramma de sensor om een foto. |
+| d | Je tikt op de knop. |
 | e | De app laat de foto zien in je galerij. |
 | f | Het besturingssysteem geeft de foto door aan de app. |
 
-**a.** Zet de letters in de goede volgorde: ... , ... , ... , ... , ... , ...
+**a.** Zet de letters in de goede volgorde. Schrijf bij elke stap de laag (F, L of T).
 
-**b.** Schrijf bij elke stap in welke laag het gebeurt (F, L of T).
+| stap | letter | laag |
+| --- | --- | --- |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
 
-| stap in volgorde | laag |
-| --- | --- |
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
+**b.** Welke laag stuurt de camerasensor aan? En waarom doet de camera-app dat niet zelf?
 
-**c.** Welke laag praat rechtstreeks met de camerasensor? Waarom praat de camera-app dat niet zelf?
+## Opdracht 4: welke laag verandert?
 
-## Opdracht 4: welke laag verandert? (havo en vwo)
+**a.** Schrijf bij elke situatie welke laag verandert: fysiek, logisch of toepassing.
 
-Schrijf per situatie op welke laag verandert: fysiek, logisch of toepassing.
+| nr | situatie | laag |
+| --- | --- | --- |
+| 1 | Je installeert Spotify. | |
+| 2 | Je telefoon krijgt een nieuwe versie van Android. | |
+| 3 | Je stopt een extra geheugenkaart in je telefoon. | |
+| 4 | Je krijgt een nieuw scherm, omdat het oude kapot is. | |
+| 5 | Je installeert een nieuwe versie van Word. | |
+| 6 | Je installeert een nieuw stuurprogramma voor je muis. | |
 
-| situatie | laag |
-| --- | --- |
-| a. Je installeert Spotify. | |
-| b. Je telefoon krijgt een nieuwe versie van Android. | |
-| c. Je stopt een extra geheugenkaart in je telefoon. | |
-| d. Je krijgt een nieuw scherm omdat het oude kapot is. | |
-| e. Je installeert een nieuwe versie van Word. | |
-| f. Je installeert een nieuw stuurprogramma voor je muis. | |
+**b.** Bij situatie 1 veranderen de andere twee lagen niet. Waarom is dat handig?
 
-**g.** Kies één situatie. Welke lagen veranderen niet, en waarom is dat handig?
+## Opdracht 5: waarom lagen handig zijn (vwo)
 
-## Opdracht 5: redeneren (vwo)
+**a.** WhatsApp werkt op honderden soorten Android-telefoons, met verschillende schermen, camera's en processoren. De makers kennen al die telefoons niet. Leg uit hoe dat toch kan. Gebruik de woorden *logische laag* en *toepassingslaag*.
 
-**a.** WhatsApp werkt op honderden verschillende Android-telefoons, met verschillende schermen, camera's en processoren. De makers van WhatsApp kennen niet al die telefoons. Hoe kan dat? Gebruik de woorden *logische laag* en *toepassingslaag*.
+**b.** Er is een WhatsApp voor Android en een aparte voor iOS. Welke laag verschilt tussen die telefoons? En wat betekent dat voor de makers?
 
-**b.** Er is een versie van WhatsApp voor Android en een aparte voor iOS. Welke laag verschilt er tussen de twee telefoons, en wat betekent dat voor de makers?
+**c.** Lagen hebben voordelen. Noem een nadeel.
 
-**c.** Elke extra laag heeft een voordeel. Bedenk een nadeel van lagen.
+## Opdracht 6: jouw eigen apparaat in lagen
 
-## Opdracht 6: een eigen apparaat in lagen (huiswerk, beide routes)
+Kies een apparaat: een slimme speaker, een fietscomputer, een smartwatch of iets van thuis.
 
-Kies een apparaat: een slimme speaker, een fietscomputer, een smartwatch of een apparaat van thuis.
-
-**a.** Noem minstens drie onderdelen of programma's per laag.
+**a.** Noem per laag drie onderdelen of programma's.
 
 | laag | drie voorbeelden |
 | --- | --- |
@@ -92,9 +90,9 @@ Kies een apparaat: een slimme speaker, een fietscomputer, een smartwatch of een 
 | logische laag | |
 | fysieke laag | |
 
-**b.** Beschrijf in vier zinnen wat er door de lagen gebeurt als je het apparaat iets laat doen. Zeg bij elke zin in welke laag het gebeurt.
+**b.** Je laat het apparaat iets doen. Beschrijf in vier zinnen wat er dan door de lagen gaat. Zet achter elke zin de laag.
 
-## Bijlage: kaartjes (knippen)
+## Kaartjes om te knippen
 
 | | | |
 | --- | --- | --- |

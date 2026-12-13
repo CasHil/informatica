@@ -3,19 +3,19 @@
     "component": "Tijdlijn",
     "slug": "reactietijd-van-een-slagboom",
     "titel": "Reactietijd van een slagboom",
-    "intro": "Een slagboom moet openen voor een auto die komt aanrijden, en de auto mag hoogstens 3,5 seconde wachten. Het programma kijkt steeds na een vaste tijd (de ronde) of er een auto staat. De boom zelf heeft 2 seconden nodig om open te gaan. Twee auto's komen aan, de gele streepjes laten zien waar de deadline ligt. Elke verticale streep bij **kijkt** is één blik. Ga met **Volgende** door de rondes van 3000, 1000 en 250 milliseconden en voorspel eerst of beide auto’s het halen.",
+    "intro": "Een slagboom gaat open voor een auto, en de auto mag hoogstens 3,5 seconde wachten. Het programma kijkt na elke ronde of er een auto staat; elke streep bij **kijkt** is één blik. De gele streepjes zijn de deadlines. Ga met **Volgende** door rondes van 3000, 1000 en 250 ms en voorspel eerst of beide auto's het halen.",
     "begrippen": [
       {
         "term": "Deadline",
-        "uitleg": "De uiterste tijd waarbinnen iets moet gebeuren. Hier mag een auto hoogstens 3,5 seconde wachten voor de boom omhoog is."
+        "uitleg": "De uiterste tijd waarbinnen iets moet gebeuren. Hier mag een auto hoogstens 3,5 seconde wachten."
       },
       {
         "term": "Sleep en ronde",
-        "uitleg": "Een programma dat steeds opnieuw kijkt, wacht tussen twee blikken even met `sleep(...)`. De tijd tussen twee blikken is de ronde. Tijdens die tijd ziet het programma niets."
+        "uitleg": "Tussen twee blikken wacht het programma met `sleep(...)`. De tijd tussen twee blikken is de ronde. In die tijd ziet het programma niets."
       },
       {
         "term": "Actuator",
-        "uitleg": "Het onderdeel dat iets doet in de wereld. Hier is dat de motor die de boom omhoog brengt. Hij heeft 2 seconden nodig, hoe snel het programma ook is."
+        "uitleg": "Het onderdeel dat iets doet in de wereld, hier de motor van de boom. Die heeft 2 seconden nodig, hoe snel het programma ook is."
       }
     ],
     "opdrachten": [
@@ -24,16 +24,16 @@
         "antwoord": "Nee, geen van beide. Auto 1 wacht 3,7 s en auto 2 wacht 4,5 s. De auto stond er gewoon, maar het programma had nog niet gekeken."
       },
       {
-        "vraag": "Stap 2: de ronde is 1000 ms. Wat verandert er, en wat is de wachttijd van beide auto's?",
-        "antwoord": "Beide halen het nu: 2,7 s en 2,5 s. Hoe vaker het programma kijkt, hoe eerder het de auto ziet."
+        "vraag": "Ga naar stap 2: een ronde van 1000 ms. Hoe lang wachten de auto's nu?",
+        "antwoord": "2,7 s en 2,5 s, dus allebei op tijd. Hoe vaker het programma kijkt, hoe eerder het de auto ziet."
       },
       {
-        "vraag": "Stap 3: de ronde is 250 ms. De wachttijd wordt korter, maar gaat hij naar 0? Waarom niet?",
-        "antwoord": "Nee: 2,2 s en 2,0 s. Zelfs als het programma de auto meteen ziet, heeft de boom 2 seconden nodig om te openen. Die tijd kun je niet korter maken met vaker kijken."
+        "vraag": "Ga naar stap 3: een ronde van 250 ms. Waarom wordt de wachttijd geen 0?",
+        "antwoord": "De wachttijd is 2,2 s en 2,0 s. Ook als het programma de auto meteen ziet, heeft de boom 2 seconden nodig om open te gaan."
       },
       {
         "vraag": "Wat bepaalt in dit voorbeeld hoe lang een auto wacht?",
-        "antwoord": "Twee dingen: hoe lang het duurt voor het programma de auto ziet (de ronde) en hoe lang de boom nodig heeft om te openen."
+        "antwoord": "Hoe lang het duurt voordat het programma de auto ziet (de ronde), en hoe lang de boom nodig heeft om open te gaan."
       }
     ],
     "kern": "De reactietijd is de tijd van de gebeurtenis tot het effect in de wereld. Vaker kijken verkort hem, maar niet onder de tijd die de actuator zelf nodig heeft."
@@ -42,15 +42,15 @@
     "component": "Budget",
     "slug": "deadline-en-sleep",
     "titel": "Deadline en sleep",
-    "intro": "Een auto mag hoogstens 3500 milliseconden (ms) wachten. Die tijd moet je verdelen over twee dingen: de boom die opent en het wachten tot het programma weer kijkt. Dat wachten heet de sleep. Je rekent met het slechtste geval: de auto komt net na een blik aan en wacht dus een hele sleep. Ga met **Volgende** door de stappen en kijk of het past.",
+    "intro": "Een auto mag hoogstens 3500 ms wachten. Die tijd verdeel je over de boom die opengaat en de sleep tot het programma weer kijkt. Reken met het slechtste geval: de auto komt net na een blik aan. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Deadline",
-        "uitleg": "De uiterste tijd waarbinnen iets moet gebeuren. Hier mag een auto hoogstens 3,5 seconde wachten voor de boom omhoog is."
+        "uitleg": "De uiterste tijd waarbinnen iets moet gebeuren. Hier mag een auto hoogstens 3,5 seconde wachten."
       },
       {
         "term": "Sleep en ronde",
-        "uitleg": "Een programma dat steeds opnieuw kijkt, wacht tussen twee blikken even met `sleep(...)`. De tijd tussen twee blikken is de ronde. Tijdens die tijd ziet het programma niets."
+        "uitleg": "Tussen twee blikken wacht het programma met `sleep(...)`. De tijd tussen twee blikken is de ronde. In die tijd ziet het programma niets."
       },
       {
         "term": "Slechtste geval",
@@ -60,48 +60,48 @@
     "opdrachten": [
       {
         "vraag": "Hoeveel van de 3500 ms is al weg, en hoeveel blijft er over voor de sleep?",
-        "antwoord": "2000 ms is nodig voor het openen van de boom, en dat kun je niet korten. Er blijft 3500 min 2000 is 1500 ms over."
+        "antwoord": "De boom heeft 2000 ms nodig, en dat kun je niet korter maken. Er blijft 3500 − 2000 = 1500 ms over."
       },
       {
-        "vraag": "Stap 3: een sleep van 1000 ms. Past dat? Reken het in het slechtste geval uit.",
-        "antwoord": "Ja. In het slechtste geval komt de auto net na een blik en wacht hij een hele sleep: 1000 plus 2000 is 3000, en dat is minder dan 3500."
+        "vraag": "Ga naar stap 3: een sleep van 1000 ms. Past dat in het slechtste geval?",
+        "antwoord": "Ja. De auto wacht hoogstens een hele sleep: 1000 + 2000 = 3000, minder dan 3500."
       },
       {
-        "vraag": "Stap 4: een sleep van 2000 ms. Past dat?",
-        "antwoord": "Nee. 2000 plus 2000 is 4000, en dat is meer dan 3500. De balk steekt voorbij de deadline."
+        "vraag": "Ga naar stap 4: een sleep van 2000 ms. Past dat?",
+        "antwoord": "Nee. 2000 + 2000 = 4000, meer dan 3500. De balk steekt voorbij de deadline."
       },
       {
         "vraag": "Wat is de grootste sleep die nog net past?",
-        "antwoord": "1500 ms: dan is het slechtste geval 1500 plus 2000 is precies 3500."
+        "antwoord": "1500 ms. Dan is het slechtste geval 1500 + 2000 = 3500, precies de deadline."
       }
     ],
-    "kern": "Reken met het slechtste geval: de sleep plus de tijd die de actuator nodig heeft moet binnen de deadline passen. Wat overblijft is het budget voor de sleep."
+    "kern": "Reken met het slechtste geval: de sleep plus de tijd van de actuator moet binnen de deadline passen."
   },
   {
     "component": "Blind",
     "slug": "blind-tijdens-een-sleep",
     "titel": "Blind tijdens een sleep",
-    "intro": "Een programma dat `sleep(5000)` uitvoert, doet 5 seconden niets en ziet in die tijd ook niets: het is blind. Hier moet het programma elke 5 seconden iets melden, maar ook een auto opmerken die op 1,3 seconde aankomt. Boven zie je een programma met `sleep(5000)`, onder een programma dat elke 0,1 seconde kijkt. Ga met **Volgende** door de stappen.",
+    "intro": "Een programma moet elke 5 seconden iets melden en ook een auto zien die op 1,3 seconde aankomt. Boven staat een programma met `sleep(5000)`, onder een programma dat elke 0,1 seconde kijkt. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Sleep en ronde",
-        "uitleg": "Een programma dat steeds opnieuw kijkt, wacht tussen twee blikken even met `sleep(...)`. De tijd tussen twee blikken is de ronde. Tijdens die tijd ziet het programma niets."
+        "uitleg": "Tussen twee blikken wacht het programma met `sleep(...)`. De tijd tussen twee blikken is de ronde. In die tijd ziet het programma niets."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: het bovenste programma slaapt 5 seconden tussen twee blikken. Wat gebeurt er met de auto die op 1,3 s aankomt? Klik door naar stap 2.",
-        "antwoord": "Hij wordt pas gezien op 5 s: 3,7 s wachten. Dat is al langer dan de deadline van 3,5 s, en de boom moet dan nog open."
+        "vraag": "Voorspel eerst: wanneer ziet het bovenste programma de auto die op 1,3 s aankomt? Ga daarna naar stap 2.",
+        "antwoord": "Pas op 5 s, na 3,7 s wachten. Dat is al langer dan de deadline van 3,5 s, en de boom moet dan nog open."
       },
       {
         "vraag": "Wat doet het bovenste programma tussen 0 s en 5 s?",
-        "antwoord": "Niets: het slaapt. Alles wat er in die tijd gebeurt merkt het niet. Het is blind."
+        "antwoord": "Niets: het slaapt. Wat er in die tijd gebeurt, ziet het niet."
       },
       {
-        "vraag": "Stap 3: het onderste programma kijkt elke 0,1 seconde. Komt de melding toch elke 5 seconden?",
-        "antwoord": "Ja, de melding komt nog steeds op 5 s en 10 s. Maar de auto wordt al na 0,1 seconde gezien, op 1,4 s."
+        "vraag": "Ga naar stap 3. Het onderste programma kijkt elke 0,1 seconde. Komt de melding nog elke 5 seconden?",
+        "antwoord": "Ja, op 5 s en 10 s. En de auto wordt al op 1,4 s gezien."
       }
     ],
-    "kern": "Een lange sleep maakt je programma blind tussen twee blikken. Kijk vaak in korte rondes en bekijk de klok, in plaats van lang op een melding te wachten."
+    "kern": "Een lange sleep maakt een programma blind tussen twee blikken. Kijk daarom in korte rondes, en kijk op de klok voor wat op vaste tijden moet."
   }
 ]

@@ -15,7 +15,6 @@ Computercriminaliteit en aansprakelijkheid
 Les Q2.2. Vorige les: Q2.1 (Van wie is het?). Volgende les: Q3.1 (Privacy beschermen: techniek, wet en gedrag); de laatste slide kondigt die aan.
 Klaarleggen: wisbordjes en stiften, losse blaadjes, werkblad Q2.2 (één per leerling), exit-tickets.
 Dit is geen juridisch advies: de les legt hoofdregels uit en laat zien hoe je erover redeneert. Bronnen en wat ik niet kon nakijken staan in het lesplan onder Materiaal.
-Alle personen en bedrijven zijn verzonnen (Sam, Daan, Noor, Yara, de bakkerij).
 Bij binnenkomst geef ik de briefjes van het exit-ticket van Q2.1 terug. Wie de maker of de licentie vergat, krijgt er een extra voorbeeld op (zie lesplan).
 -->
 
@@ -46,7 +45,7 @@ layout: statement
 Sam zit er naast. Wat doet Sam?
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Ik zet de scène neer: Sam en Daan zijn klasgenoten (verzonnen). Daan loopt even weg, zijn laptop staat aan.
+ONTDEKKEN (0:03 tot 0:04). Ik zet de scène neer: Sam en Daan zijn klasgenoten. Daan loopt even weg, zijn laptop staat aan.
 Ik zeg: "Ik laat vier versies zien van wat Sam doet. Schrijf bij elke versie op je blaadje: strafbaar, ja of nee? Alleen jij, eerst zonder overleg."
 -->
 
@@ -157,7 +156,7 @@ clicks: 4
 </table>
 
 <!--
-VOORDOEN, hardop denken (0:17 tot 0:22). Verzonnen voorbeeld: Daan bouwt voor een bakkerij een webwinkel. Een fout in de code laat bestellingen verdwijnen, een heel weekend lang. Bij elke klik hoort één vraag en ik denk hardop.
+VOORDOEN, hardop denken (0:17 tot 0:22). Daan bouwt voor een bakkerij een webwinkel. Een fout in de code laat bestellingen verdwijnen, een heel weekend lang. Bij elke klik hoort één vraag en ik denk hardop.
 Klik 1: "Eerst: wat ging er mis? Er is iets niet gebeurd wat had moeten gebeuren: de bestellingen kwamen niet aan."
 Klik 2: "Is het hem te verwijten? Als niemand het had kunnen weten, niet. Maar hij testte niet en zei niets. Dat is te verwijten."
 Klik 3: "Is er schade? Ja: de bakker miste bestellingen. Zonder schade is er niets te betalen."
@@ -251,9 +250,9 @@ Eerst met je buur. Schrijf per situatie: strafbaar, betalen, allebei of geen van
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Ik doe (Sam en Daan, de webshop), wij doen (opdracht 1), jij doet (zo meteen).
-Situatie 1: Noor ziet dat de site van de sportclub een gat heeft, meldt het en kopieert niets. Antwoord: geen van beide, mits ze niets deed wat ze niet had mogen.
-Situatie 2: Yara wist met Noors wachtwoord haar bestanden. Antwoord: allebei.
-Situatie 3: Daans app heeft een fout, zonder opzet, en een klant mist geld. Antwoord: betalen, niet strafbaar.
+Situatie a: Noor ziet dat de site van de sportclub een gat heeft, meldt het en kopieert niets. Antwoord: geen van beide, mits ze niets deed wat ze niet had mogen.
+Situatie b: Yara wist met Noors wachtwoord haar bestanden. Antwoord: allebei.
+Situatie c: Daans app heeft een fout, zonder opzet, en een klant mist geld. Antwoord: betalen, niet strafbaar.
 Bij de klik komt de opdracht. Twee tweetallen lezen voor, de klas zegt of de redenering klopt (toestemming, opzet, schade).
 Ik zeg: "Wie kan nu zelf zeggen of iets strafbaar is, betalen, of allebei? Hand omhoog." Pas bij ongeveer 80% start ik het zelfstandig werken.
 -->
@@ -265,11 +264,11 @@ Ik zeg: "Wie kan nu zelf zeggen of iets strafbaar is, betalen, of allebei? Hand 
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 4 en 5
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Dan maak je opdracht 6. Ik kijk tijdens het rondlopen mee.
+Havo klaar? Maak opdracht 4 en 5. Opdracht 6 maak je thuis.
 
 </div>
 
@@ -277,7 +276,7 @@ Klaar? Dan maak je opdracht 6. Ik kijk tijdens het rondlopen mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als bij controle 4 ongeveer 80% het goed deed.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (havo opdracht 4 en 5).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (zes situaties) in 6 minuten, opdracht 3 in 5 minuten. Vwo: opdracht 2 in 5 minuten, 4 in 3 minuten, 5 in 3 minuten. Opdracht 6 is huiswerk.
 Valt het tegen, dan doen we alleen opdracht 2.

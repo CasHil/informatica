@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: het dobbelspel
 
-Deze les gaat over wat je mag zeggen als je twee versies van een ontwerp hebt getest. Elke gebruiker in een test slaagt (gelukt) of slaagt niet (mislukt). **B min A** is het aantal geslaagden bij B min het aantal geslaagden bij A, als de groepen even groot zijn.
+Gooi 10 keer voor versie A en 10 keer voor versie B, met dezelfde dobbelsteen. Elke worp is één gebruiker: 1 tot en met 4 is gelukt, 5 of 6 is mislukt.
 
-## Opdracht 1: het dobbelspel (in de les)
-
-Je gooide 10 keer voor versie A en 10 keer voor versie B met dezelfde dobbelsteen. 1 tot en met 4 is gelukt.
+**a.** Vul de tabel in. B min A is het aantal geslaagden bij B min het aantal geslaagden bij A.
 
 | | geslaagd van 10 |
 | --- | --- |
@@ -16,13 +14,13 @@ Je gooide 10 keer voor versie A en 10 keer voor versie B met dezelfde dobbelstee
 | versie B | |
 | B min A | |
 
-Op het bord staat de uitkomst van de klas. Tweetallen met B min A van +2 of meer: ........ van ........
+**b.** Kijk naar het bord. Hoeveel tweetallen hadden een B min A van +2 of meer? ........ van ........
 
-## Opdracht 2: de schudtest draaien (basis en verdieping)
+## Opdracht 2: draai de schudtest
 
-Je gebruikt het bestand `schudtest.py`. Bovenin staan drie getallen die je verandert: `GROEP` (gebruikers per versie), `GELUKT_A` en `GELUKT_B`. Je past verder niets aan. De toevalskans staat daarna op het scherm als een getal tussen 0 en 1. Draai het programma één keer per uitkomst; een uitvoer wijkt een beetje af per keer, dat hoort.
+> **Zo lees je de toevalskans.** De toevalskans is het deel van de schudrondes waarin toeval een even groot verschil geeft als in je test. Is die 0,05 (5%) of minder, dan is het verschil **aangetoond**. Is die groter, dan is het **niet aangetoond**. Dat is niet hetzelfde als gelijk.
 
-Staat het bestand niet klaar? Typ dan de code hieronder over (dat kost ongeveer 4 minuten).
+Open `schudtest.py` of typ de code hieronder over. Verander alleen de drie getallen bovenaan: `GROEP` (gebruikers per versie), `GELUKT_A` en `GELUKT_B`. Elke keer dat je het programma draait, komt er een iets ander getal uit. Dat hoort zo.
 
 ```python
 import random
@@ -43,50 +41,101 @@ for ronde in range(RONDES):
 print("toevalskans:", vaker / RONDES)
 ```
 
-Vul de tabel in. Schrijf in de laatste kolom één zin met "aangetoond" of "niet aangetoond", de toevalskans en wie hoger scoort.
+Draai het programma één keer voor elke rij en vul de rij in. Schrijf als conclusie één zin met "aangetoond" of "niet aangetoond", de toevalskans en welke versie hoger scoort.
 
-| | per versie | A gelukt | B gelukt | B min A | toevalskans (jouw uitvoer) | conclusie in één zin |
+| | per versie | A gelukt | B gelukt | B min A | toevalskans | conclusie in één zin |
 | --- | --- | --- | --- | --- | --- | --- |
-| **2a** | 30 | 18 | 26 | | | |
-| **2b** | 30 | 18 | 22 | | | |
-| **2c** | 60 | 36 | 44 | | | |
+| **a.** | 30 | 18 | 26 | | | |
+| **b.** | 30 | 18 | 22 | | | |
+| **c.** | 60 | 36 | 44 | | | |
 
-**2d.** (uitleggen) In 2b en 2c is het niet aangetoond. Wat kan het team doen om het wel te weten te komen? Schrijf het in één zin.
+**d.** Bij b en c is het niet aangetoond. Wat kan het team doen om het wel te weten te komen? Schrijf het op in één zin.
+
+...............................................................................................
 
 ## Opdracht 3: een vals alarm (verdieping)
 
-Een team test twee versies die in werkelijkheid gelijk zijn: bij allebei slaagt 70% van de gebruikers. Het bestand `valsalarm.py` doet dat 200 keer, met 20 gebruikers per versie, en past elke keer de schudtest toe. Het telt hoe vaak de test zegt dat B beter is (toevalskans 5% of minder). Draaien duurt een paar seconden.
+Dit programma test 200 keer twee versies die precies gelijk zijn: bij allebei lukt de taak bij 70% van de gebruikers. Elke test heeft 20 gebruikers per versie. Het programma telt hoe vaak de schudtest toch zegt dat B aangetoond beter is. Open `valsalarm.py` of typ de code over.
 
-**a.** Draai `valsalarm.py` drie keer. Schrijf de drie uitvoeren op: ........ ........ ........ (van 200)
+```python
+import random
 
-**b.** (uitleggen) Het team test 20 versies van een knop tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop "aangetoond beter" lijkt? Schat het met je uitvoer bij a. (huiswerk)
+GROEP = 20
+KANS = 0.7
+TESTS = 200
+RONDES = 1000
 
-**c.** (uitleggen) Het team kiest de beste van die 20 en zegt: "Deze knop is aangetoond beter." Wat is er mis met die zin? (huiswerk)
+def toevalskans(gelukt_a, gelukt_b):
+    pot = [1] * (gelukt_a + gelukt_b) + [0] * (2 * GROEP - gelukt_a - gelukt_b)
+    vaker = 0
+    for ronde in range(RONDES):
+        random.shuffle(pot)
+        a = sum(pot[:GROEP])
+        b = sum(pot[GROEP:])
+        if b - a >= gelukt_b - gelukt_a:
+            vaker = vaker + 1
+    return vaker / RONDES
 
-## Opdracht 4: een advies in drie zinnen (basis, huiswerk)
+alarm = 0
+for test in range(TESTS):
+    gelukt_a = 0
+    gelukt_b = 0
+    for gebruiker in range(GROEP):
+        if random.random() < KANS:
+            gelukt_a = gelukt_a + 1
+        if random.random() < KANS:
+            gelukt_b = gelukt_b + 1
+    if gelukt_b > gelukt_a and toevalskans(gelukt_a, gelukt_b) <= 0.05:
+        alarm = alarm + 1
+print("vals alarm:", alarm, "van", TESTS)
+```
 
-Het team uit 2b en 2c (30 en 60 gebruikers per versie, niet aangetoond) vraagt: "Zetten we versie B live?" Schrijf een advies van drie zinnen. Zeg in de eerste zin wat de test wel en niet liet zien, in de tweede wat je niet mag zeggen, en in de derde wat het team nu kan doen.
+**a.** Draai het programma drie keer. Schrijf de drie uitkomsten op: ........ ........ ........ (van 200)
 
-## Opdracht 5: aangetoond, maar de moeite waard? (verdieping, huiswerk)
+**b.** Een team test 20 nieuwe knoppen, elk tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop aangetoond beter lijkt? Schat het met je uitkomsten bij a.
 
-Een webwinkel test twee versies van de bestelknop met 5000 gebruikers per versie. Bij A slaagden 3000 gebruikers (60%), bij B 3100 (62%).
+...............................................................................................
 
-**a.** Zet in `schudtest.py` `GROEP = 5000`, `GELUKT_A = 3000` en `GELUKT_B = 3100` en draai het. Het duurt een paar seconden. Toevalskans: ........
+**c.** Het team kiest de beste van die 20 en zegt: "Deze knop is aangetoond beter." Wat is er mis met die zin?
 
-**b.** (uitleggen) Is het aangetoond?
+...............................................................................................
 
-**c.** (uitleggen) B kost de webwinkel drie dagen werk en een duurder abonnement. Het verschil is 2 procentpunt. Welke vraag moet het team nog beantwoorden voor ze B kiezen? Noem er twee.
+## Opdracht 4: schrijf een advies (basis)
 
-## Opdracht 6: sneller klaar
+Het team uit opdracht 2b en 2c vraagt: "Zetten we versie B live?" Schrijf een advies van drie zinnen:
 
-Draai opdracht 2a vijf keer en schrijf de vijf uitvoeren op: ........ ........ ........ ........ ........
+1. Wat liet de test wel en niet zien?
+2. Wat mag je niet zeggen?
+3. Wat kan het team nu doen?
 
-**a.** Wat is de kleinste en de grootste?
+...............................................................................................
 
-**b.** (uitleggen) Zet `RONDES = 100` en draai nog vijf keer. Wat gebeurt er met het verschil tussen de uitvoeren? Waarom?
+...............................................................................................
 
-## Zelfcheck
+...............................................................................................
 
-- Ik kan uitleggen waarom A 4 en B 7 van 10 toeval kan zijn bij twee gelijke knoppen.
-- Ik kan een toevalskans in een zin omzetten: "toeval geeft zo'n verschil in ... van de rondes".
-- Ik weet het verschil tussen "niet aangetoond" en "gelijk".
+## Opdracht 5: aangetoond, maar de moeite waard? (verdieping)
+
+Een webwinkel test twee versies van de bestelknop, met 5000 gebruikers per versie. Bij A slaagden 3000 gebruikers (60%), bij B 3100 (62%).
+
+**a.** Zet in `schudtest.py` `GROEP = 5000`, `GELUKT_A = 3000` en `GELUKT_B = 3100`, en draai het. Wat is de toevalskans? ........
+
+**b.** Is het verschil aangetoond?
+
+...............................................................................................
+
+**c.** Versie B kost de webwinkel drie dagen werk en een duurder abonnement. Welke twee vragen moet het team nog beantwoorden voordat het B kiest?
+
+...............................................................................................
+
+...............................................................................................
+
+## Opdracht 6: hoe precies is de schudtest? (extra)
+
+**a.** Draai de schudtest van opdracht 2a vijf keer. Schrijf de vijf uitkomsten op. Wat is de kleinste en wat de grootste?
+
+........  ........  ........  ........  ........
+
+**b.** Zet `RONDES = 100` en draai nog vijf keer. Liggen de uitkomsten nu verder uit elkaar of dichter bij elkaar? Leg uit waarom.
+
+...............................................................................................

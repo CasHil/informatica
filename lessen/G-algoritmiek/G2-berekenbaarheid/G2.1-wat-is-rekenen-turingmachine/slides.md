@@ -13,7 +13,7 @@ De Turingmachine
 
 <!--
 Les G2.1. Vorige les: goed genoeg, heuristieken (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
-Klaarleggen: werkblad G2.1 (één per leerling, met de regelkaart en de strook van opdracht 0), wisbordjes en stiften, briefjes voor het exit-ticket.
+Klaarleggen: werkblad G2.1 (één per leerling, met de regelkaart en de strook van opdracht 1), wisbordjes en stiften, briefjes voor het exit-ticket.
 Slide 4 en 5 horen bij elkaar: slide 4 is de opdracht, slide 5 laat de uitkomst zien.
 -->
 
@@ -66,7 +66,7 @@ Strook: 111+11. Begin links, in q0. Doe precies wat de kaart zegt.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Tweetallen: één is de machine, de ander controleert. Wissel na de eerste helft.
-Op het werkblad staan dezelfde regelkaart en de strook (opdracht 0). De machine zet een vinger op het eerste vakje. Elke stap: in welke toestand ben ik? Wat staat onder mijn vinger? Zoek die rij op de kaart en doe wat er staat: schrijf, schuif één vakje, nieuwe toestand.
+Op het werkblad staan dezelfde regelkaart en de strook (opdracht 1). De machine zet een vinger op het eerste vakje. Elke stap: in welke toestand ben ik? Wat staat onder mijn vinger? Zoek die rij op de kaart en doe wat er staat: schrijf, schuif één vakje, nieuwe toestand.
 Ik doe de eerste stap voor als procedure, zonder te zeggen waar het om gaat: "q0, ik zie een 1. Rij 1: schrijf 1, ga naar rechts, blijf in q0." Meer niet. `_` is een leeg vakje, `→` is naar rechts, `←` naar links. De machine stopt als hij in `stop` komt.
 Ik verklap niet dat het optellen is. Ik loop rond en kijk of ze de toestand bijhouden. Een tweetal dat klaar is, doet het nog een keer met 11+1.
 -->
@@ -195,7 +195,7 @@ clicks: 6
 <Turingmachine spoor band="11+1" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
 <!--
-VOORDOEN (0:19 tot 0:23). Eén klik per stap. Ik doe de spoortabel, zoals bij een programma in D1: één rij per stap. De regels staan op het werkblad bij opdracht 0. Drie vragen per stap: in welke toestand ben ik? Wat leest de kop? Welke rij hoort daarbij?
+VOORDOEN (0:19 tot 0:23). Eén klik per stap. Ik doe de spoortabel, zoals bij een programma in D1: één rij per stap. De regels staan bovenaan het werkblad. Drie vragen per stap: in welke toestand ben ik? Wat leest de kop? Welke rij hoort daarbij?
 Klik 0: "Ik doe 11+1. Ik schrijf elke stap in een spoortabel: toestand, wat de kop las, wat hij schreef, welke kant op, nieuwe toestand en hoe de band eruit ziet."
 Klik 1: "q0, ik zie een 1. Rij 1: schrijf een 1, ga rechts, blijf in q0. De band blijft 11+1."
 Klik 2: "Weer q0 en weer een 1. Dezelfde regel."
@@ -289,23 +289,23 @@ clicks: 6
 <Turingmachine spoor band="1+11" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35), doel 1. Werkblad opdracht 1. Ik doe stap 1 en 2 (klik 1 en 2, hardop denken), wij doen stap 3 en 4 (de klas zegt wat er komt voordat ik klik), jij doet stap 5 en 6 (op het werkblad, daarna klik ik).
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35), doel 1. Werkblad opdracht 2. Ik doe stap 1 en 2 (klik 1 en 2, hardop denken), wij doen stap 3 en 4 (de klas zegt wat er komt voordat ik klik), jij doet stap 5 en 6 (op het werkblad, daarna klik ik).
 Vóór klik 5 en 6 schrijft iedereen op het wisbordje wat er na stap 6 op de band staat en in welke toestand de machine is: 111 en stop. Dan klik ik.
-Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 te wissen of de plus te vervangen. Wie "q2" schrijft, is één stap te vroeg. Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af voor het zelfstandig werken.
+Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 te wissen of de plus te vervangen. Wie "q2" schrijft, is één stap te vroeg. Heeft minder dan 80% het goed, dan maken we opdracht 2 samen af voor het zelfstandig werken.
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3, 4
-- Vwo: opdracht 3, 4, 5
+- Havo: opdracht 3, 4 en 5
+- Vwo: opdracht 4, 5 en 6
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Twijfel je? Begin met 2. Klaar? Huiswerk.
+Twijfel je? Begin met opdracht 3. Klaar? Begin aan opdracht 7.
 
 </div>
 
@@ -313,8 +313,8 @@ Twijfel je? Begin met 2. Klaar? Huiswerk.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (begin alvast aan het huiswerk).
-Wie bij controle 2 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe houd je de toestand bij?" of "Hoe controleer je dat?". Opdracht 6 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (begin aan opdracht 7).
+Wie bij controle 2 of 5 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe houd je de toestand bij?" of "Hoe controleer je dat?". Opdracht 7 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
 -->
 
 ---

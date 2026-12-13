@@ -48,7 +48,7 @@ Veelgemaakte fouten: `filter(voldoende(cijfers))` (haakjes: er wordt een functie
 
 ## Opdracht 3 (T1)
 
-De sinaasappelpers is `map`: elke sinaasappel gaat erin, elk glas sap komt eruit, evenveel uit als in. De zeef is `filter`: alleen wat door de gaatjes past blijft over (of juist niet): minder eruit dan erin. De weegschaal die alles optelt is `reduce`: veel dingen erin, één getal eruit. Elk eigen voorbeeld is goed als het de juiste vorm heeft (evenveel uit als in / minder uit / één uit).
+**a.** De sinaasappelpers is `map`: elke sinaasappel gaat erin, elk glas sap komt eruit, evenveel uit als in. De zeef is `filter`: alleen wat door de gaatjes past blijft over (of juist niet): minder eruit dan erin. De weegschaal die alles optelt is `reduce`: veel dingen erin, één getal eruit. **b.** Elk eigen voorbeeld is goed als het de juiste vorm heeft: evenveel uit als in, minder uit dan in, of één ding uit.
 
 ## Opdracht 4
 
@@ -84,11 +84,15 @@ print(totaal)    # 26
 
 **b.** (T2) `reduce(plus, map(verhoog, filter(voldoende, cijfers)), 0)`, uitkomst 26.
 
-**c.** (I) Open vraag. De regel met `map`, `filter` en `reduce` is korter en zegt wat; de lus is langer maar je ziet elke stap. Voor de grens 5,5: bij de `def`-versie verander je één getal in `voldoende`; bij de lus ook één getal, maar de lus combineert filteren, ophogen en optellen in één blok, dus een extra eis maakt dat blok ingewikkelder. Elk goed beredeneerd antwoord is goed.
+**c.** (I) Open vraag. De regel met `map`, `filter` en `reduce` is korter en zegt wat; de lus is langer, maar je ziet elke stap. Elk goed beredeneerd antwoord is goed.
 
-**d.** (I) `map` en `filter` roepen de functie zelf aan, en jij ziet niet wanneer en hoe vaak. Als de functie iets buiten zichzelf doet (een lijst veranderen, iets tonen), gebeurt dat op een plek waar je het niet verwacht, en kun je de functie niet los testen. Een zuivere functie geeft altijd dezelfde uitkomst voor hetzelfde element, dus het maakt niet uit wanneer hij wordt aangeroepen.
+**d.** (I) In beide versies verander je één getal: in `voldoende` of in de `if` van de lus. De lus doet filteren, ophogen en optellen in één blok, dus elke extra eis maakt dat blok ingewikkelder; bij `map` en `filter` blijft elke stap een eigen functie.
 
-## Opdracht 6 (T2)
+**e.** (I) `map` en `filter` roepen de functie zelf aan, en jij ziet niet wanneer en hoe vaak. Als de functie iets buiten zichzelf doet (een lijst veranderen, iets tonen), gebeurt dat op een plek waar je het niet verwacht, en kun je de functie niet los testen. Een zuivere functie geeft altijd dezelfde uitkomst voor hetzelfde element, dus het maakt niet uit wanneer hij wordt aangeroepen.
+
+## Opdracht 6
+
+**a.** (T2)
 
 ```python
 def mijn_filter(lijst, test):
@@ -102,7 +106,7 @@ print(mijn_filter([1, 2, 3, 4], even))    # [2, 4]
 print(mijn_filter(cijfers, voldoende))    # [8, 9, 6]
 ```
 
-Hij lijkt op `pas_toe` uit de les, met een `if` erbij: het skelet is hetzelfde, alleen de stap die bepaalt wat erin komt, wordt doorgegeven.
+**b.** (T2) Het skelet is altijd hetzelfde: een lege lijst, een lus, een `if` met `append` en een `return`. De test die bepaalt wat erin komt, geef je mee. Hij lijkt dus op `pas_toe` uit de les, met een `if` erbij.
 
 ## Exit-ticket
 

@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "haakjes-in-een-formule",
     "titel": "Haakjes in een formule",
-    "intro": "Een formule schrijft een regel op met letters en logische tekens, zodat er maar één betekenis is. Haakjes zijn daarbij belangrijk. Neem de regel: \"De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat.\" Die zin kun je op twee manieren lezen. Hier is p: de pas is geldig, q: het is lesuur en r: het alarm gaat af. De tabel heeft een rij voor elke combinatie van waar (W) en onwaar (O). Klik op **Volgende** om eerst lezing A en dan lezing B in te vullen.",
+    "intro": "Neem de regel: \"De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat.\" Die zin kun je op twee manieren lezen, met p: de pas is geldig, q: het is lesuur en r: het alarm gaat af. De tabel vult voor elke combinatie van waar (W) en onwaar (O) eerst lezing A en dan lezing B in.",
     "opdrachten": [
       {
         "vraag": "Lees lezing A: (p én q) of r. Wanneer is die waar? Klik tot de kolom A er staat en kijk naar de rijen.",
@@ -42,7 +42,7 @@
     "dia": 12,
     "slug": "als-dan-implicatie",
     "titel": "Als-dan (implicatie)",
-    "intro": "In de logica is \"als p, dan q\" een belofte. Je belooft: \"als het regent, dan heb ik een paraplu\". Het teken daarvoor is `→`. Hier is p: het regent, en q: ik heb een paraplu. De tabel heeft een rij voor elke combinatie van waar (W) en onwaar (O). Klik op **Volgende**: eerst de kolom p → q, dan de kolom ¬p ∨ q (niet p, of q) en tot slot kleurt de rij waarin de belofte gebroken is.",
+    "intro": "In de logica is \"als p, dan q\" een belofte, met het teken `→`. Hier is p: het regent, en q: ik heb een paraplu. De tabel vult eerst de kolom p → q in, dan ¬p ∨ q (niet p, of q), en maakt tot slot de rij geel waarin de belofte gebroken is.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: in hoeveel van de vier rijen breek je je belofte? Klik daarna.",
@@ -76,7 +76,7 @@
     "dia": 15,
     "slug": "een-eis-als-formule",
     "titel": "Een eis als formule",
-    "intro": "Een eis aan een programma kun je als formule opschrijven. Neem een functie `mag_opnemen` die True geeft als je geld mag opnemen. Een geblokkeerde pas mag nooit geld opnemen. Met g bedoelen we: de pas is geblokkeerd, en met m: de functie geeft True. De eis is dus \"als g, dan niet m\", in tekens g → ¬m. De tabel heeft een rij voor elke combinatie van waar (W) en onwaar (O). Klik op **Volgende**: eerst ¬m, dan de eis en dan de rij die de eis schendt.",
+    "intro": "Een geblokkeerde pas mag nooit geld opnemen: dat is een eis aan de functie `mag_opnemen`. Met g bedoelen we: de pas is geblokkeerd, en met m: de functie geeft True, dus de eis is g → ¬m. De tabel vult eerst ¬m in, dan de eis, en maakt dan de rij geel die de eis schendt.",
     "opdrachten": [
       {
         "vraag": "Klik tot de kolom g → ¬m verschijnt. In hoeveel rijen is de eis onwaar?",

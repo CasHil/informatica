@@ -2,38 +2,46 @@
 
 Naam: ............................................  Klas: ..............
 
-Je hebt een liniaal en een potlood nodig. Een rekenmachine mag bij opdracht 2d.
+Je hebt een liniaal en een potlood nodig. Bij opdracht 3 mag je een rekenmachine gebruiken.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Opvallen.** Verschilt iets in één kenmerk van de rest (kleur, vorm, grootte of beweging), dan valt het op: je ziet het zonder te zoeken. Moet je op een combinatie van kenmerken letten, dan moet je zoeken.
 
-## Opdracht 1: snel of zoeken? (huiswerk, of in de les als je moment 2 lastig vond)
+## Opdracht 1: valt het op of moet je zoeken?
 
-Valt het doel direct op (één kenmerk is anders), of moet je zoeken (een combinatie)? Vul in en noem het kenmerk.
+Vul de tabel in. Schrijf in de laatste kolom welk kenmerk de reden is.
 
-| zoektaak | direct of zoeken? | kenmerk(en) |
+| zoektaak | valt op of zoeken? | kenmerk |
 | --- | --- | --- |
 | Eén rode knop tussen zes grijze knoppen | | |
 | Eén grote knop tussen zes kleine knoppen | | |
 | De knop "Verwijder" (rood, vierkante hoeken) tussen rode knoppen met ronde hoeken en grijze knoppen met vierkante hoeken | | |
-| Het woord "nu" tussen een hele alinea tekst in dezelfde letter | | |
-| Eén pictogram dat knippert tussen stilstaande pictogrammen | | |
+| Het woord "nu" in een alinea tekst, in dezelfde letter als de rest | | |
+| Eén pictogram dat knippert tussen pictogrammen die stilstaan | | |
 | De link "Contact" in een alinea waarin alle links blauw zijn | | |
 
-## Opdracht 2: de duim
+## Opdracht 2: hoe groot is je scherpe plekje?
 
-Steek je duim uit op armlengte, met één oog dicht. De breedte van je duim is ongeveer **2 graden**. Alleen binnen die 2 graden zie je scherp.
+Steek je duim uit op armlengte en doe één oog dicht. Je duim is ongeveer **2 graden** breed. Alleen binnen die 2 graden zie je scherp.
 
-**a.** Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Hoeveel keer past je scherpe plekje naast elkaar in de breedte van het scherm? Rond af op een heel getal.
+**a.** Op 60 cm afstand is 2 graden ongeveer 2 cm breed. Een computerscherm is 52 cm breed. Hoe vaak past je scherpe plekje naast elkaar in die breedte?
 
-**b.** Wat betekent dat voor hoeveel je van het scherm tegelijk scherp ziet? Schrijf het in één zin.
+**b.** Welk deel van de schermbreedte zie je dus tegelijk scherp? Schrijf het op in één zin.
 
-**c.** Je merkt het niet dat de rest wazig is. Waarom niet? (Gebruik de woorden *sprong* en *fixatie*.)
+**c.** Je merkt niet dat de rest wazig is. Leg uit waarom niet. Gebruik de woorden *sprong* en *fixatie*.
 
-**d. (vwo, doe het na a tot en met c)** De breedte van het scherpe plekje op afstand a is 2 · a · tan(1°). Bereken de breedte op 60 cm, en daarna hoeveel procent van de schermbreedte (52 cm) dat is. Daarna: een telefoon van 7 cm breed op 30 cm afstand. Hoeveel keer past het scherpe plekje in de breedte?
+## Opdracht 3: rekenen met de hoek (vwo)
 
-## Opdracht 3: een formulier verbeteren
+De breedte van het scherpe plekje op afstand a is 2 · a · tan(1°).
 
-Een formulier heeft twee velden onder elkaar, elk met een label erboven. De afstanden:
+**a.** Bereken de breedte op 60 cm.
+
+**b.** Hoeveel procent van de schermbreedte van 52 cm is dat?
+
+**c.** Je kijkt op 30 cm afstand naar een telefoon van 7 cm breed. Hoe vaak past het scherpe plekje in de breedte van de telefoon?
+
+## Opdracht 4: een formulier verbeteren
+
+Een formulier heeft twee velden onder elkaar, met elk een label erboven. Dit zijn de afstanden:
 
 | van | naar | afstand |
 | --- | --- | --- |
@@ -41,17 +49,19 @@ Een formulier heeft twee velden onder elkaar, elk met een label erboven. De afst
 | veld "Straat" | label "Huisnummer" | 1,0 cm |
 | label "Huisnummer" | veld "Huisnummer" | 1,0 cm |
 
-**a.** Wat gaat er mis voor een gebruiker? Noem het label waar het fout kan gaan.
+**a.** Bij welk label kan een gebruiker zich vergissen? Leg uit waarom.
 
-**b.** Kies nieuwe afstanden (in cm) voor de drie regels van de tabel.
+**b.** Kies nieuwe afstanden in cm voor de drie regels van de tabel.
 
-**c. (havo)** Teken het formulier met je nieuwe afstanden en schrijf erbij welke wet je gebruikt (nabijheid of gelijkheid).
+**c.** Teken het formulier met je nieuwe afstanden. Welke wet gebruik je: nabijheid of gelijkheid?
 
-**c. (vwo, alleen als er tijd is)** Je mag één ding veranderen zonder de afstand aan te passen. Hoe laat je met kleur zien welke velden bij elkaar horen? Noem het nadeel.
+**d.** (vwo) Je mag de afstanden niet veranderen. Hoe laat je met kleur zien welke velden bij elkaar horen?
 
-## Opdracht 4: een aanmeldscherm (havo)
+**e.** (vwo) Noem een nadeel van kleur als enige hulpmiddel.
 
-Het aanmeldscherm van Sportclub Noord (verzonnen) heeft deze elementen. Alle tekst is 20 punten, grijs, op een witte achtergrond.
+## Opdracht 5: een aanmeldscherm (havo)
+
+Het aanmeldscherm van Sportclub Noord heeft deze elementen. Alle tekst is 20 punten, grijs, op een witte achtergrond.
 
 | element | opvallende eigenschap |
 | --- | --- |
@@ -65,18 +75,26 @@ Het aanmeldscherm van Sportclub Noord (verzonnen) heeft deze elementen. Alle tek
 
 **b.** De meeste bezoekers willen inloggen. Wat gaat er mis? Schrijf het op in twee zinnen.
 
-**c.** Bedenk twee veranderingen waardoor de bezoekers sneller inloggen. Zeg bij elk welk kenmerk je gebruikt.
+**c.** Bedenk twee veranderingen waardoor bezoekers sneller inloggen. Schrijf bij elke verandering welk kenmerk je gebruikt.
 
-## Opdracht 5: als alles opvalt (vwo)
+## Opdracht 6: als alles opvalt (vwo)
 
-Een webshop kleurt vijf elementen op de pagina geel: de knop, de korting, de titel, de prijs en een nieuwsbrief.
+Een webshop maakt vijf elementen op de pagina geel: de knop, de korting, de titel, de prijs en de nieuwsbrief.
 
-**a.** Wat voorspelt het model over wat de bezoeker ziet? Leg het uit met het begrip opvallen.
+**a.** Wat ziet de bezoeker volgens het model? Leg het uit met het begrip opvallen.
 
-**b.** Je mag één element geel laten. Welke kies je, en waarom? Noem één element dat je juist rustig maakt.
+**b.** Je mag één element geel laten. Welk element kies je, en waarom?
 
-**c.** Een deel van de bezoekers ziet geel niet goed verschillen van grijs (kleurenblind of op een slecht scherm). Wat gaat er dan mis met jouw ontwerp uit b, en welk tweede kenmerk voeg je toe?
+**c.** Welk element maak je juist rustig?
 
-## Opdracht 6: je eigen app (extra)
+**d.** Sommige bezoekers zien geel en grijs niet goed als verschillend, bijvoorbeeld door kleurenblindheid of een slecht scherm. Wat gaat er dan mis met je ontwerp uit b?
 
-Kies een scherm uit een app die je vaak gebruikt. Voorspel in welke volgorde de blik gaat (nummer 1 tot 5) en schrijf per nummer het kenmerk. Laat je buur het scherm drie seconden zien en vraag wat hij nog weet. Klopt het met je voorspelling? Schrijf in twee zinnen waarom wel of niet.
+**e.** Welk tweede kenmerk voeg je toe om dat op te lossen?
+
+## Opdracht 7: je eigen app (extra)
+
+**a.** Kies een scherm uit een app die je vaak gebruikt. Voorspel waar de blik heen gaat: zet de nummers 1 tot en met 5 bij de elementen, en schrijf bij elk nummer het kenmerk.
+
+**b.** Laat je buur het scherm drie seconden zien. Wat weet je buur nog?
+
+**c.** Klopt dat met je voorspelling? Leg in twee zinnen uit waarom wel of niet.

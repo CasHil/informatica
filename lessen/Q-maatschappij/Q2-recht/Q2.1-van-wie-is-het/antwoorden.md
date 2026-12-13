@@ -38,7 +38,7 @@ Veelgemaakte fouten:
 - Bij c: "mag met bron". Een citaat moet kort zijn en in verband met je eigen betoog staan.
 - Bij d: de hele situatie als "mag" of als "mag niet" beoordelen; er zijn twee handelingen.
 
-Bij c eist artikel 15a Auteurswet dat het citaat naar de regels van het maatschappelijk verkeer redelijkerwijs geoorloofd is en dat aantal en omvang van het geciteerde door het doel zijn gerechtvaardigd. Bij d staat artikel 16b lid 2 voor een boek alleen een klein gedeelte toe voor eigen oefening, studie of gebruik, niet om door te geven; de onderwijsexceptie (artikel 16) geldt alleen voor onderwijsinstellingen, niet voor een leerling die scans rondmailt. Bron: Auteurswet, artikel 15a, 16 en 16b.
+Bij c eist artikel 15a Auteurswet dat het citaat naar de regels van het maatschappelijk verkeer redelijkerwijs geoorloofd is en dat aantal en omvang van het geciteerde door het doel zijn gerechtvaardigd. Bij d staat artikel 16b voor een boek alleen een klein gedeelte toe voor eigen oefening, studie of gebruik, niet om door te geven; de onderwijsexceptie (artikel 16) geldt alleen voor onderwijsinstellingen, niet voor een leerling die scans rondmailt. Bron: Auteurswet, artikel 15a, 16 en 16b.
 
 ## Opdracht 3
 
@@ -50,13 +50,13 @@ Bij c eist artikel 15a Auteurswet dat het citaat naar de regels van het maatscha
 
 ## Opdracht 4
 
-**a.** (T1) Ja, de MIT-licentie. Je mag de code gebruiken, aanpassen, delen en zelfs verkopen.
+**a.** (T1) Met de MIT-licentie mag je de code gebruiken, aanpassen, delen en zelfs verkopen.
 
-**b.** (T1) Je mag niet zonder toestemming van de maker kopiëren of gebruiken: zonder licentie zijn alle rechten voorbehouden. Je kunt de maker vragen een licentie toe te voegen of de code zelf nabouwen zonder te kopiëren.
+**b.** (T1) Zonder licentie zijn alle rechten voorbehouden: je mag de code niet kopiëren of gebruiken zonder toestemming. Vraag de maker om toestemming of om een licentie, of schrijf de code zelf zonder te kopiëren.
 
 **c.** (T1) De tekst van de licentie en de melding van de maker (copyrightregel) in alle kopieën van het programma.
 
-De MIT-voorwaarde ("de copyrightmelding en deze toestemmingstekst moeten in alle kopieën of grote delen staan") Bron: Open Source Initiative, The MIT License (opensource.org/license/mit).
+De MIT-voorwaarde: de copyrightmelding en de toestemmingstekst moeten in alle kopieën of grote delen staan. Bron: Open Source Initiative, The MIT License (opensource.org/license/mit).
 
 ## Opdracht 5
 

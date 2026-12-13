@@ -2,23 +2,25 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Je mag bij alle opdrachten een rekenmachine gebruiken.
 
-Bij alle opdrachten mag je een rekenmachine gebruiken. Een computer doet **10⁹ stappen per seconde**. De zes groeiklassen van de les, van langzaam naar snel groeiend: **log₂ n**, **n**, **n · log₂ n**, **n²**, **n³**, **2ⁿ**. Hierin is log₂ n hoe vaak je n kunt halveren tot er 1 overblijft (op je rekenmachine: log(n) / log(2)).
+> **Wat je nodig hebt.** Een computer doet 10⁹ stappen per seconde. De zes groeiklassen, van langzaam naar snel groeiend: log₂ n, n, n · log₂ n, n², n³, 2ⁿ. log₂ n is hoe vaak je n kunt halveren tot er 1 over is. Op je rekenmachine: log(n) / log(2).
 
-## Opdracht 1: het grootste n (samen)
+## Opdracht 1: het grootste n
 
-Gezocht: het grootste n waarvoor het aantal stappen hoogstens het genoemde aantal is.
+Zoek het grootste n waarbij het algoritme niet meer stappen doet dan gegeven.
 
-**a. (ik doe)** n² met 10⁶ stappen. Het antwoord is de wortel van 10⁶: n = ........
+> **Machten van 2.** 2¹⁰ = 1024, ongeveer 10³. Dus 2²⁰ is ongeveer 10⁶, 2³⁰ ongeveer 10⁹ en 2⁴⁰ ongeveer 10¹².
 
-**b. (wij doen)** n² met 10¹⁰ stappen: n = ........
+**a.** n² stappen, hoogstens 10⁶: n = ........
 
-**c. (jij doet)** 2ⁿ met 10¹² stappen. Tip: 2¹⁰ = 1024, 2²⁰ ongeveer 10⁶, 2³⁰ ongeveer 10⁹ en 2⁴⁰ ongeveer 10¹². Reken zelf na of 2⁴⁰ nog past: n = ........
+**b.** n² stappen, hoogstens 10¹⁰: n = ........
 
-## Opdracht 2: groeiklassen kennen
+**c.** 2ⁿ stappen, hoogstens 10¹². Reken na of 2⁴⁰ nog past: n = ........
 
-**a.** Koppel elk algoritme aan zijn groeiklasse.
+## Opdracht 2: groeiklassen herkennen
+
+**a.** Schrijf bij elk algoritme zijn groeiklasse.
 
 | algoritme | groeiklasse |
 | --- | --- |
@@ -28,23 +30,25 @@ Gezocht: het grootste n waarvoor het aantal stappen hoogstens het genoemde aanta
 | merge sort (B1.6) | |
 | alle teams langslopen (G1.1) | |
 
-**b.** Vul in voor n = 1024 (log₂ 1024 = 10).
+**b.** Vul de tabel in voor n = 1024. Gebruik log₂ 1024 = 10. Laat 2ⁿ leeg.
 
 | groeiklasse | log₂ n | n | n · log₂ n | n² | n³ | 2ⁿ |
 | --- | --- | --- | --- | --- | --- | --- |
 | aantal stappen | | | | | | |
 
-Bij 2ⁿ past het getal niet op je rekenmachine. Schrijf op hoe groot het ongeveer is (aantal cijfers) en of het groter is dan het geschatte aantal atomen in het waarneembare heelal, ongeveer 10⁸⁰.
+**c.** 2¹⁰²⁴ past niet op je rekenmachine. Is het groter of kleiner dan 10⁸⁰, ongeveer het aantal atomen in het heelal? Leg uit.
 
-## Opdracht 3: snellere computers (havo)
+## Opdracht 3: een snellere computer (havo)
 
-Een algoritme moet binnen **één uur** klaar zijn. Een uur is 3600 seconden, dat zijn 3,6 · 10¹² stappen op een computer van 10⁹ stappen per seconde.
+Een algoritme moet binnen een uur klaar zijn. In een uur doet de computer 3600 · 10⁹ = 3,6 · 10¹² stappen.
 
-**a.** Het algoritme doet n² stappen. Tot welke n lukt dat binnen een uur?
+**a.** Het algoritme doet n² stappen. Tot welke n is het binnen een uur klaar?
 
-**b.** Je koopt een computer die 100 keer sneller is. Tot welke n lukt het nu? Hoeveel keer zo groot is dat n?
+**b.** Je koopt een computer die 100 keer sneller is. Tot welke n is het nu binnen een uur klaar? Hoeveel keer zo groot is dat n?
 
-**c. (huiswerk)** Het algoritme doet 2ⁿ stappen. Tot welke n lukt het binnen een uur op de gewone computer? Tot welke n op de computer die 100 keer sneller is? Hoeveel n erbij is dat?
+**c.** Een ander algoritme doet 2ⁿ stappen. Tot welke n is het binnen een uur klaar op de gewone computer?
+
+**d.** Tot welke n is het 2ⁿ-algoritme binnen een uur klaar op de computer die 100 keer sneller is? Hoeveel n komt erbij?
 
 ## Opdracht 4: wie wint bij welke n?
 
@@ -58,32 +62,38 @@ Algoritme A doet 100 · n stappen. Algoritme B doet n² stappen.
 | B: n² | | | | |
 | minste stappen | | | | |
 
-**b.** Bij welke n doen ze evenveel stappen (het kruispunt)?
+**b.** Bij welke n doen A en B evenveel stappen?
 
-**c.** Je moet 1 000 000 getallen verwerken. Welk algoritme kies je? Hoeveel stappen scheelt dat ongeveer?
+**c.** Je moet 1 000 000 getallen verwerken. Welk algoritme kies je? Hoeveel keer zoveel stappen doet het andere?
 
-## Opdracht 5: verdieping (vwo)
+## Opdracht 5: vaste factoren en snellere computers (vwo)
 
-**a.** Algoritme C doet 20 · n · log₂ n stappen, algoritme D doet n². Bij welke n is C voor het eerst beter dan D? Zoek met je rekenmachine; begin bij n = 100.
+**a.** Algoritme C doet 20 · n · log₂ n stappen, algoritme D doet n². Vanaf welke n doet C minder stappen dan D? Begin bij n = 100.
 
-**b.** Nu doet C 1000 · n · log₂ n stappen. Bij welke n is C beter dan D, ongeveer? Wat zegt dit over een algoritme met een grote vaste factor?
+**b.** Nu doet C 1000 · n · log₂ n stappen. Vanaf welke n doet C nu minder stappen dan D, ongeveer?
 
-**c. (huiswerk)** Een computer wordt 1000 keer sneller. Bij een algoritme met n² stappen wordt het grootste n √1000 keer zo groot. Laat met een formule zien waarom, en bereken die factor. Wat is de factor bij n³? Bij 2ⁿ: hoeveel erbij, en waarom is het ongeveer log₂ 1000?
+**c.** Wat zegt dit over een algoritme met een grote vaste factor?
 
-## Opdracht 6: sorteren in Python (huiswerk, beide routes)
+**d.** Een computer wordt 1000 keer sneller. Laat met een formule zien dat het grootste n bij n² dan √1000 keer zo groot wordt.
 
-Open `sorteren.py`. Het telt de vergelijkingen van selection sort en merge sort bij een lijst met willekeurige getallen, voor n = 250, 500, 1000, 2000 en 4000.
+**e.** Met welke factor wordt het grootste n bij n³ groter?
 
-**a.** (traceren) Voorspel eerst: hoeveel vergelijkingen doet selection sort bij n = 2000? (Gebruik n(n − 1) / 2.) En ongeveer hoeveel merge sort (n · log₂ n)?
+**f.** Hoeveel komt er bij 2ⁿ bij het grootste n bij? Leg uit waarom dat ongeveer log₂ 1000 is.
 
-**b.** (traceren) Draai het programma en vul de tabel in. De laatste kolom is selection sort gedeeld door merge sort.
+## Opdracht 6: sorteren in Python
 
-| n | selection sort | merge sort | deling |
+Open `sorteren.py`. Het telt de vergelijkingen van selection sort en merge sort voor n = 250, 500, 1000, 2000 en 4000. Per n print het n, de twee tellingen en selection sort gedeeld door merge sort.
+
+**a.** Hoeveel vergelijkingen doet selection sort bij n = 2000, denk je? Gebruik n(n − 1) / 2. En merge sort, met n · log₂ n?
+
+**b.** Draai het programma en vul de tabel in.
+
+| n | selection sort | merge sort | selection sort / merge sort |
 | --- | --- | --- | --- |
 | 1000 | | | |
 | 2000 | | | |
 | 4000 | | | |
 
-**c.** (uitleggen) Bij elke verdubbeling van n: met welke factor groeit selection sort? En merge sort? Klopt dat met n² en n · log₂ n?
+**c.** Met welke factor groeit selection sort als n verdubbelt? En merge sort?
 
-**d.** (uitleggen) Schat hoeveel keer zoveel vergelijkingen selection sort nodig heeft als merge sort bij n = 1 000 000. Gebruik de formules.
+**d.** Hoeveel keer zoveel vergelijkingen doet selection sort als merge sort bij n = 1 000 000, ongeveer? Gebruik de formules.

@@ -28,7 +28,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:00 tot 0:01). Ophalen uit R2.5. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: het controlefeit, iets wat je zonder het model weet, zoals de metingen van R2.3 maar dan vooraf. De uitvoer van je partner (A) kan dezelfde fout hebben. Je vraag (B) komt pas na het controleren. Een tweede run (D) geeft bij een model zonder toeval hetzelfde, en bij toeval nog geen controle.
-Heeft minder dan 80% het goed, dan noem ik nog één keer het controlefeit van het konijnenmodel: het aantal stopt bij de plaats. Brug: "Dat laat je nu aan je buurtweetal zien."
+Heeft minder dan 80% het goed, dan noem ik nog één keer het controlefeit van het konijnenmodel: het aantal stopt bij de plaats. Brug: "Dat laat je zo aan je buurtweetal zien."
 Tweede vraag mondeling, uit R1.4: "Wat doet random.seed in een model met toeval?" (de toevalsgetallen worden herhaalbaar: dezelfde seed, dezelfde run). Ik heb dat straks nodig bij de herhaling in het proefplan. Ik wacht minstens drie seconden, kies met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen.
 -->
 
@@ -44,7 +44,7 @@ Tweede vraag mondeling, uit R1.4: "Wat doet random.seed in een model met toeval?
 <Timer :minuten="4" />
 
 <!--
-VOORKENNIS (0:01 tot 0:05). Mijlpaal 2. Tweetallen zoeken een buurtweetal; zij laten elkaar in vijf minuten zien: het programma draait, de eerste twee stappen kloppen met de handrekening, de uitvoer ligt naast het controlefeit, het logboek is bijgewerkt. Het buurtweetal tekent af op het werkblad van R2.5. Ik controleer steekproefsgewijs.
+VOORKENNIS (0:01 tot 0:05). Mijlpaal 2, opdracht 1 op het werkblad. Tweetallen zoeken een buurtweetal en laten elkaar in vier minuten zien: het programma draait, de eerste twee stappen kloppen met de handrekening, de uitvoer ligt naast het controlefeit, het logboek is bijgewerkt. Het buurtweetal tekent af op het werkblad van R2.6. Ik doe steekproeven: "Leg regel 4 uit."
 Wie niet af is, repareert nu eerst het model, volgens het logboek, en schrijft de oorzaak van een verschil op. Wie zonder werkend model komt, werkt de eerste 10 minuten van deel 1 eraan; vraag en proefplan komen daarna.
 Dit haalt tegelijk de vaardigheden van vorige les op: handrekening, controlefeit, instelling.
 -->
@@ -182,7 +182,7 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:22 tot 0:24). Alle wisbordjes gaan tegelijk omhoog. Goed is A: in dit model, getallen en voorwaarden: niveau 3.
-B springt van model naar echte wereld en noemt geen getallen. C zegt dat het model iets bewijst over echte konijnen. D is onjuist: plaats maakt iets uit (12, 13, 15), maar weinig; het is geen mening over het model.
+B springt van het model naar de echte wereld en noemt geen getallen. C zegt dat het model iets bewijst over echte konijnen. D klopt niet: de plaats maakt wel iets uit (12, 13, 15), alleen weinig.
 Heeft minder dan 80% het goed, dan leg ik de drie delen van een conclusie langs elke optie: staat "in dit model" erin? staan er getallen? staan er voorwaarden?
 -->
 
@@ -210,39 +210,39 @@ clicks: 1
 CONTROLE 3 (0:25 tot 0:27). De regels voor eigen werk. Alle wisbordjes gaan tegelijk omhoog. Goed is D.
 Hulp is toegestaan (een voorbeeld, een partner, een uitleg), maar je schrijft op waarvoor, in je logboek, en je moet elke regel van je eigen code kunnen uitleggen in het gesprek. Lukt dat niet, dan eerst een gesprek en nog geen cijfer.
 A en B zijn precies wat niet mag: hulp verzwijgen. Bij C is het doorsturen van werk overschrijven.
-Dit staat ook op het werkblad onder "Beoordeling en eigen werk".
+Dit staat ook op het werkblad, onder "Eigen werk".
 -->
 
 ---
 
 # Deel 1: vraag en proefplan
 
-- Wat: vraag, plan, check met je model
-- Hoe: alleen, eerste twee minuten zonder hulp
-- Hulp: hulpkaart, dan buur, dan ik
+- Wat: opdracht 2, vraag en proefplan
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 - Klaar? Laat mijlpaal 3 aftekenen
 
 <Timer :minuten="6" />
 
 <!--
-PRACTICUM, deel 1 (0:27 tot 0:33). Ik zeg de zes punten: wat (de vraag, de vijf regels van het plan en de check of je model de vraag kan beantwoorden), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 3 af) en klaar (mijlpaal 3 laten aftekenen). Ieder voor zich op papier, op hetzelfde model als de partner. Elke leerling stelt een eigen vraag; de partners moeten dus niet dezelfde vraag stellen.
+PRACTICUM, deel 1 (0:27 tot 0:33). Ik zeg de zes punten: wat (opdracht 2: de vraag, het proefplan en de check of je model de vraag kan beantwoorden), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 3 af) en klaar (mijlpaal 3 laten aftekenen). Ieder voor zich op papier, op hetzelfde model als de partner. Elke leerling stelt een eigen vraag; partners stellen dus niet dezelfde vraag.
 Ik loop langs en teken mijlpaal 3 af: staat er een vraag met een getal om te meten, verandert één instelling, staat vast wat gelijk blijft, wordt het aantal herhalingen genoemd (bij toeval: minstens 20)?
-Haalt iemand dat niet, dan geef ik één opmerking en gaat hij terug aan het werk. De voorbeeldvragen per model staan in de antwoorden; ik pak er een uit als een leerling vastzit.
+Haalt een leerling dat niet, dan geef ik één opmerking en gaat die verder. De voorbeeldvragen per model staan in de antwoorden; ik pak er een uit als een leerling vastzit.
 -->
 
 ---
 
 # Deel 2: proeven en conclusie
 
-- Wat: proef, tabel, conclusie in drie delen
-- Hoe: alleen, eerste twee minuten zonder hulp
-- Hulp: hulpkaart, dan buur, dan ik
+- Wat: opdracht 3 en 5, proef en conclusie
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 - Klaar? Laat mijlpaal 4 aftekenen
 
 <Timer :minuten="13" />
 
 <!--
-PRACTICUM, deel 2 (0:33 tot 0:46). Ik zeg de zes punten: wat (de proef, de tabel en de conclusie in drie delen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 4 af; het logboek werk je bij) en klaar (een tweede proef). De computers staan aan. De rollen van typer en meelezer vervallen: elke leerling draait een eigen proef met het gezamenlijke model. Waar het kan, werken partners naast elkaar en vergelijken ze de uitkomsten.
+PRACTICUM, deel 2 (0:33 tot 0:46). Ik zeg de zes punten: wat (opdracht 3 en 5: de proef, de tabel en de conclusie in drie delen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 4 af; het logboek werk je bij) en klaar (opdracht 4, een tweede proef; voor vwo verplicht). De computers staan aan. De rollen van typer en meelezer vervallen: elke leerling draait een eigen proef met het gezamenlijke model. Waar het kan, werken partners naast elkaar en vergelijken ze de uitkomsten.
 Wat ik zie: een proef met twee veranderde instellingen, een conclusie zonder voorwaarden, een model met toeval dat één keer gedraaid is. Dan zeg ik: "Wat veranderde je? Wat blijft gelijk? Hoe vaak draaide je?"
 Om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet." Mijlpaal 4 is ook huiswerk als je er niet uitkomt.
 -->

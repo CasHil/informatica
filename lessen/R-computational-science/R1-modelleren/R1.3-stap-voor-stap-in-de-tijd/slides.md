@@ -322,7 +322,7 @@ clicks: 3
 ]" :breed="340" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Doel 2. Werkblad opdracht 1b: de tabel voor de maan.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Doel 2. Werkblad opdracht 1c: de tabel voor de maan.
 Snelheid na elke stap: 0,4, 0,8, 1,2, 1,6 (elke stap erbij: 1,6 keer 0,25 is 0,4).
 Ik doe: stap 1. "Plaats: oude snelheid 0 keer 0,25 is 0. Daarna de snelheid: 0 plus 0,4." Dan klik ik (klik 1).
 Wij doen: stap 2 in tweetallen. Plaats is 0 plus 0,4 keer 0,25 is 0,1. Snelheid 0,8. Dan klik ik (klik 2).
@@ -336,14 +336,14 @@ Eindresultaat na stap 4: 0,6 meter. Echt: 0,8. Dezelfde fout als op de aarde.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2a, 2b, 3
-- Vwo: 2a, 2b, 4a, 4c
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 2 en 3
+- Vwo: opdracht 2, 4a, 4c en 4d
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 5.
+Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: opdracht 5, vwo ook 3 en 4b.
 
 </div>
 
@@ -351,8 +351,8 @@ Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
+Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
 Wie klaar is, doet opdracht 6.
 -->
 

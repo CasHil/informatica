@@ -14,7 +14,6 @@ Van model naar tabellen
 <!--
 Les H1.3. Vorige les: H1.2 (een ER-diagram tekenen). Volgende les: H1.4 (dubbele gegevens voorkomen: normaliseren).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.3 (één per leerling), potloden en liniaal en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
-Alle clubs, personen en gegevens zijn verzonnen.
 -->
 
 ---
@@ -325,14 +324,14 @@ Heeft minder dan 80% het goed, dan begin ik nog niet aan het zelfstandig werken.
 
 - Havo: opdracht 3, 4. Vwo: 3, 5
 - Werk alleen, eerst twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Opdracht 3 (sportschool naar tabellen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig. Opdracht 6 is huiswerk.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 controleer ik drie dingen: elke tabel een primaire sleutel, de verwijzing aan de N-kant, en een tussentabel bij het veel-op-veel verband met de attributen van de combinatie erin.
 -->

@@ -3,11 +3,11 @@
     "component": "Maten",
     "slug": "een-maat-kiezen",
     "titel": "Een maat kiezen",
-    "intro": "Om te weten welke versie van een app beter is, moet je iets meten. Maar wat je meet, bepaalt wie wint. Een andere maat kan een andere winnaar geven. Fitrun (verzonnen) test twee versies van het einde van een gratis proefweek. A: een stil abonnement na de proefweek. B: een melding op dag 6, en opzeggen kost één tik. Met **Volgende** komt er steeds een maat bij. Kies bij elke maat welke versie wint.",
+    "intro": "Fitrun test twee versies van het einde van een gratis proefweek. A: het abonnement loopt stil door. B: een melding op dag 6, en opzeggen kost één tik. Met **Volgende** komt er steeds een maat bij: kies bij elke maat welke versie wint.",
     "begrippen": [
       {
         "term": "Fitrun",
-        "uitleg": "Een verzonnen app voor hardlopers met een gratis proefweek. Daarna loopt het abonnement door, tenzij je opzegt."
+        "uitleg": "Een app voor hardlopers met een gratis proefweek. Daarna loopt het abonnement door, tenzij je opzegt."
       },
       {
         "term": "Maat",
@@ -26,8 +26,12 @@
         "antwoord": "A: 124 van 200 tegen 82 van 200. A wint ruim."
       },
       {
-        "vraag": "Maat 2: het cijfer dat gebruikers na 30 dagen gaven (van 5). En maat 3: abonnees na dag 60. Wie wint?",
-        "antwoord": "Cijfer: B wint (3,8 tegen 2,9). Abonnees na dag 60: A 54 en B 62, dichter bij elkaar. Het is de vraag of dat verschil groot genoeg is."
+        "vraag": "Maat 2: het cijfer dat gebruikers na 30 dagen gaven (van 5). Welke versie wint?",
+        "antwoord": "B wint: 3,8 tegen 2,9."
+      },
+      {
+        "vraag": "Maat 3: abonnees na dag 60. Welke versie wint?",
+        "antwoord": "B heeft er 62, A 54. Dat ligt dicht bij elkaar: het is de vraag of dat verschil groot genoeg is."
       },
       {
         "vraag": "Waarom is de winnaar niet steeds dezelfde?",
@@ -40,11 +44,11 @@
     "component": "Besluit",
     "slug": "hoofdmaat-en-tegenmaat",
     "titel": "Hoofdmaat en tegenmaat",
-    "intro": "Om te kiezen tussen twee versies kies je vooraf een hoofdmaat: het echte doel, zoals hoeveel mensen na 60 dagen nog abonnee zijn. Daarnaast kies je een tegenmaat: iets wat niet slechter mag worden, zoals het cijfer van gebruikers. Een snelle maat is makkelijk te meten, maar staat ver van het echte doel. Hier staat dezelfde test van Fitrun (verzonnen, een app voor hardlopers) als bij een andere maat, nu met toevalskans en uitslag per maat. Met **Volgende** komen de snelle maat, de hoofdmaat en de tegenmaat, en dan het besluit.",
+    "intro": "De hoofdmaat meet het echte doel; de tegenmaat meet iets wat niet slechter mag worden. Hier zie je dezelfde test van Fitrun, met de toevalskans en de uitslag per maat. Met **Volgende** komen de snelle maat, de hoofdmaat en de tegenmaat, en dan het besluit.",
     "begrippen": [
       {
         "term": "Fitrun",
-        "uitleg": "Een verzonnen app voor hardlopers met een gratis proefweek. Daarna loopt het abonnement door, tenzij je opzegt."
+        "uitleg": "Een app voor hardlopers met een gratis proefweek. Daarna loopt het abonnement door, tenzij je opzegt."
       },
       {
         "term": "Toevalskans",
@@ -68,12 +72,16 @@
         "antwoord": "Ja: 124 tegen 82, toevalskans bijna 0. De stille verlenging werkt op dag 8."
       },
       {
-        "vraag": "Maat 2 (hoofdmaat): abonnee na dag 60. Waarom is dit de maat die telt, en wat is de uitslag?",
-        "antwoord": "Het is het echte doel: wie blijft er na 60 dagen. A 54 en B 62, toevalskans 0,22: niet aangetoond dat er een verschil is. De winst van A van dag 8 blijft niet staan."
+        "vraag": "Maat 2 (hoofdmaat): abonnee na dag 60. Wat is de uitslag?",
+        "antwoord": "A 54 en B 62, toevalskans 0,22: niet aangetoond dat er een verschil is. De winst van A op dag 8 blijft niet staan."
       },
       {
-        "vraag": "Maat 3 (tegenmaat): het cijfer. Wat is de uitslag, en wat is het besluit?",
-        "antwoord": "B krijgt 3,8 tegen 2,9 voor A, toevalskans 0,011: B is aangetoond prettiger. Besluit: kies B."
+        "vraag": "Maat 3 (tegenmaat): het cijfer. Wat is de uitslag?",
+        "antwoord": "B krijgt 3,8 tegen 2,9 voor A, toevalskans 0,011: B is aangetoond prettiger."
+      },
+      {
+        "vraag": "Welk besluit neem je, en waarom?",
+        "antwoord": "Kies B. Op de hoofdmaat is A niet aangetoond beter, en op de tegenmaat is B aangetoond prettiger."
       },
       {
         "vraag": "Waarom betekent niet aangetoond niet gelijk?",

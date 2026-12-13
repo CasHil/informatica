@@ -4,17 +4,41 @@
     "slug": "een-taal-met-regels",
     "titel": "Een taal met regels",
     "begrippen": [
-      { "term": "Grammatica", "uitleg": "Een lijstje regels waarmee je alle woorden van een taal kunt maken. Wat je met de regels niet kunt maken, hoort niet bij de taal." },
-      { "term": "Nonterminal", "uitleg": "Een symbool dat je nog moet vervangen, zoals **SOM** of **CIJFER**. Het staat in hoofdletters en komt links van een pijl." },
-      { "term": "Terminal", "uitleg": "Een symbool dat blijft staan, zoals `7` of `+`. Een woord van de taal bestaat alleen uit terminals." }
+      {
+        "term": "Grammatica",
+        "uitleg": "Een lijstje regels waarmee je alle woorden van een taal kunt maken. Wat je met de regels niet kunt maken, hoort niet bij de taal."
+      },
+      {
+        "term": "Nonterminal",
+        "uitleg": "Een symbool dat je nog moet vervangen, zoals **SOM** of **CIJFER**. Het staat in hoofdletters en komt links van een pijl."
+      },
+      {
+        "term": "Terminal",
+        "uitleg": "Een symbool dat blijft staan, zoals `7` of `+`. Een woord van de taal bestaat alleen uit terminals."
+      }
     ],
-    "intro": "Een taal heeft regels die bepalen welke woorden erbij horen. Zo'n lijstje regels heet een grammatica. Hier maken twee soorten regels sommen zoals `3 + 4`: een som is een cijfer, of een cijfer, een plusteken en nog een som. Je begint met het symbool **SOM**. Klik een knop in om de regel toe te passen op het eerste symbool dat erbij hoort. Zodra er geen hoofdletterwoord meer staat, heb je een woord van de taal. Met **Een stap terug** en **Opnieuw** probeer je iets anders.",
+    "intro": "Twee regels maken sommen zoals `3 + 4`. Je begint met **SOM**. Klik op een regel om hem toe te passen op het meest linkse hoofdletterwoord. Staat er geen hoofdletterwoord meer, dan heb je een woord van de taal.",
     "opdrachten": [
-      { "vraag": "Maak het woord **7**. Welke regels gebruik je, en hoeveel stappen kost dat?", "antwoord": "Eerst `SOM → CIJFER`, dan `CIJFER → 7`: twee stappen." },
-      { "vraag": "Maak het woord **3 + 4 + 5**. Hoeveel stappen heb je nodig?", "antwoord": "Zes. Twee keer `SOM → CIJFER + SOM` (voor de twee plustekens), één keer `SOM → CIJFER` om te stoppen en drie keer een cijfer kiezen." },
-      { "vraag": "Kun je met deze regels het woord **12** maken, dus twee cijfers naast elkaar? Probeer het.", "antwoord": "Nee. Elke SOM geeft één cijfer, en daarna kan er alleen een plusteken met een nieuwe SOM komen. Twee cijfers direct naast elkaar kan niet." },
-      { "vraag": "Kun je een woord maken dat eindigt op een plusteken, zoals `3 +`?", "antwoord": "Nee. Na een plusteken staat altijd weer een SOM, en die wordt een cijfer. Een woord eindigt dus altijd op een cijfer." },
-      { "vraag": "Hoeveel woorden kun je met deze regels maken?", "antwoord": "Oneindig veel. Je mag `SOM → CIJFER + SOM` zo vaak toepassen als je wilt, en dan wordt het woord steeds langer." }
+      {
+        "vraag": "Maak het woord **7**. Welke regels gebruik je?",
+        "antwoord": "Eerst `SOM → CIJFER`, dan `CIJFER → 7`: twee stappen."
+      },
+      {
+        "vraag": "Maak het woord **3 + 4 + 5**. Hoeveel stappen heb je nodig?",
+        "antwoord": "Zes: twee keer `SOM → CIJFER + SOM` voor de twee plustekens, één keer `SOM → CIJFER` om te stoppen en drie keer een cijfer."
+      },
+      {
+        "vraag": "Probeer het woord **12** te maken, met twee cijfers naast elkaar. Lukt dat?",
+        "antwoord": "Nee. Elke SOM geeft één cijfer, en daarna kan er alleen een plusteken met een nieuwe SOM komen. Twee cijfers direct naast elkaar kan niet."
+      },
+      {
+        "vraag": "Kun je een woord maken dat eindigt op een plusteken, zoals `3 +`?",
+        "antwoord": "Nee. Na een plusteken staat altijd weer een SOM, en die wordt een cijfer. Een woord eindigt dus altijd op een cijfer."
+      },
+      {
+        "vraag": "Hoeveel woorden kun je met deze regels maken?",
+        "antwoord": "Oneindig veel. Je mag `SOM → CIJFER + SOM` zo vaak toepassen als je wilt, en elke keer wordt het woord langer."
+      }
     ],
     "kern": "Je maakt een woord door bij het startsymbool te beginnen en regels toe te passen tot er alleen terminals over zijn. Met een paar regels kun je oneindig veel woorden maken."
   },
@@ -23,22 +47,40 @@
     "slug": "terminals-en-nonterminals",
     "titel": "Terminals en nonterminals",
     "begrippen": [
-      { "term": "Startsymbool", "uitleg": "Het symbool waar je mee begint, hier **SOM**." },
-      { "term": "Regel", "uitleg": "Een pijl met links een nonterminal en rechts waar je die door vervangt. `SOM → CIJFER` betekent: je mag SOM vervangen door CIJFER." }
+      {
+        "term": "Startsymbool",
+        "uitleg": "Het symbool waar je mee begint, hier **SOM**."
+      },
+      {
+        "term": "Regel",
+        "uitleg": "Een pijl met links een nonterminal en rechts waar je die door vervangt. `SOM → CIJFER` betekent: je mag SOM vervangen door CIJFER."
+      }
     ],
     "onderschriften": [
-      "Je begint met het startsymbool **SOM**. Dat is een nonterminal (vet, groen): hij moet nog worden vervangen. Rechts van elke volgende rij staat de regel die je net gebruikte.",
+      "Je begint met het startsymbool **SOM**. Dat is een nonterminal (vet): hij moet nog worden vervangen. Rechts van elke volgende rij staat de regel die je net gebruikte.",
       "De regel `SOM → CIJFER + SOM` vervangt SOM door drie symbolen: CIJFER, het plusteken en weer SOM. Er staan nu twee nonterminals, CIJFER en SOM. Het plusteken is een terminal en blijft staan.",
       "De regel `CIJFER → 3` vervangt het eerste CIJFER door een 3. Dat is een terminal, dus de 3 blijft staan. Er is nog één nonterminal over: SOM.",
       "De regel `SOM → CIJFER` vervangt de SOM door een CIJFER. Zo stopt de som: er komt geen plusteken meer bij. Er staat nog één nonterminal.",
       "De regel `CIJFER → 4` maakt van het laatste CIJFER een 4. Nu staan er alleen terminals: `3 + 4` is een woord van de taal."
     ],
-    "intro": "Een grammatica maakt een woord in stappen. Je begint met één symbool en vervangt in elke stap een symbool door wat de regel zegt, tot er niets meer te vervangen is. Dit voorbeeld bouwt de som `3 + 4`. Elke rij is een tussenstand en rechts ervan staat de regel die je gebruikte. Symbolen die nog vervangen moeten worden (**nonterminals**) staan in vet groen, de symbolen die blijven staan (**terminals**) in letters met vaste breedte. Klik op **Volgende**.",
+    "intro": "Hier wordt de som `3 + 4` gebouwd. Elke rij is een tussenstand, met rechts de regel die je gebruikte. **Nonterminals** moeten nog vervangen worden en staan vet; **terminals** blijven staan. Klik op **Volgende**.",
     "opdrachten": [
-      { "vraag": "Welk woord komt er na vier stappen uit?", "antwoord": "`3 + 4`. Het begint bij SOM en wordt stap voor stap vervangen tot er alleen terminals staan." },
-      { "vraag": "Op welk symbool wordt de regel in elke stap toegepast?", "antwoord": "Op het eerste symbool van links dat bij de regel hoort: eerst SOM, dan het eerste CIJFER, dan SOM, dan het laatste CIJFER." },
-      { "vraag": "Hoeveel nonterminals staan er na de eerste stap, en hoeveel na de laatste?", "antwoord": "Na de eerste stap twee (CIJFER en SOM), na de laatste geen enkele. Dan is het woord klaar." },
-      { "vraag": "Je wilt `3 + 4 + 5` maken. Wat staat er na de eerste stap, en welke regel gebruik je als tweede?", "antwoord": "Na de eerste stap staat er hetzelfde: `CIJFER + SOM`. Daarna `CIJFER → 3`. Voor het tweede plusteken pas je later nog een keer `SOM → CIJFER + SOM` toe." }
+      {
+        "vraag": "Welk woord komt er na vier stappen uit?",
+        "antwoord": "`3 + 4`. Het begint bij SOM en wordt stap voor stap vervangen tot er alleen terminals staan."
+      },
+      {
+        "vraag": "Op welk symbool pas je in elke stap de regel toe?",
+        "antwoord": "Op het meest linkse hoofdletterwoord: eerst SOM, dan het eerste CIJFER, dan SOM, dan het laatste CIJFER."
+      },
+      {
+        "vraag": "Hoeveel nonterminals staan er na de eerste stap?",
+        "antwoord": "Twee: CIJFER en SOM. Na de laatste stap staat er geen enkele meer, en dan is het woord klaar."
+      },
+      {
+        "vraag": "Je wilt `3 + 4 + 5` maken. Welke regel gebruik je dan als eerste?",
+        "antwoord": "Ook `SOM → CIJFER + SOM`, en daarna `CIJFER → 3`. Voor het tweede plusteken pas je later nog een keer `SOM → CIJFER + SOM` toe."
+      }
     ],
     "kern": "Een woord van de taal bouw je vanaf het startsymbool, een regel per stap. Je bent klaar zodra er alleen terminals staan."
   }

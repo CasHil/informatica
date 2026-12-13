@@ -14,7 +14,6 @@ Een model vergelijken met metingen
 <!--
 Les R2.3. Vorige les: R2.2 Eenvoudige regels, ingewikkeld gedrag. Volgende les: R2.4 Proeven doen met een simulatie.
 Ik leg klaar: wisbordjes en stiften, werkblad R2.3 (één per leerling), briefjes voor het exit-ticket.
-De metingen in deze les zijn verzonnen (zie het lesplan, Materiaal). Ik zeg dat hardop als de klas ernaar vraagt.
 -->
 
 ---
@@ -44,7 +43,7 @@ Brug: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat deze 
 clicks: 2
 ---
 
-# Welk past beter: donker (A) of geel (B)?
+# Welk model past beter: donker (A) of geel (B)?
 
 <Afkoeling :stappen="[
   { punten: 'alle' },
@@ -53,7 +52,7 @@ clicks: 2
 ]" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). De punten zijn metingen van een kop thee, elke vijf minuten. Ik zeg erbij dat ze verzonnen zijn, maar gemaakt zoals echte metingen.
+ONTDEKKEN (0:03 tot 0:07). De punten zijn metingen van een kop thee, elke vijf minuten.
 Bij klik 1: model A (donker). Bij klik 2: model B (geel). Voordat ik de tweede keer klik, vraag ik: "Wat verwacht je van een tweede model met een andere factor?"
 Na klik 2 schrijft iedereen A of B op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Ik tel de bordjes hardop. Waarschijnlijk is de klas verdeeld.
 De klas let op of de lijn boven of onder de punten loopt en hoe dicht hij bij het begin zit. Een leerling per kamp verklaart zijn keuze.
@@ -296,7 +295,7 @@ clicks: 2
 ]" />
 
 <!--
-UITLEG stap 4, vervolg (0:29 tot 0:31). Dezelfde thee, nu in een glas (nieuwe, verzonnen metingen). Voordat ik klik, vraag ik: "Past factor = 0,028 ook hier?" De klas schrijft ja of nee op het wisbordje, of steekt de hand op.
+UITLEG stap 4, vervolg (0:29 tot 0:31). Dezelfde thee, nu in een glas (nieuwe metingen). Voordat ik klik, vraag ik: "Past factor = 0,028 ook hier?" De klas schrijft ja of nee op het wisbordje, of steekt de hand op.
 De klas let op de richting van de afwijkingen; een leerling verklaart waarom het glas anders is dan de mok.
 Bij klik 1: nee, gemiddelde afwijking 6,9 graden. Het model zit steeds te hoog: het glas koelt sneller af.
 Bij klik 2: met factor = 0,039 past het weer (0,3). De formule blijft gelden, maar de factor hoort bij de beker en de omstandigheden waar je hem voor bepaalde. Dat is dezelfde les als de vorige slide: nieuwe metingen kunnen een nieuwe situatie zijn.
@@ -333,15 +332,15 @@ Wie 0,0 of een klein getal schrijft, rekent met plus en min. Wie 11,2 schrijft, 
 # Werk nu zelf verder op het werkblad
 
 - Opdracht 2 en 3, vwo ook 4a
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 4 of 5d
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 4 of 7a
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders maak ik eerst opdracht 1 samen af en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5d).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 7a).
 Wie bij controle 3 of 4 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo: opdracht 2 en 3 (samen ongeveer 8 minuten). Vwo: opdracht 2, 3 en 4a (ongeveer 9 minuten). Opdracht 5 (computer) en 6 zijn huiswerk.
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde.

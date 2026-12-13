@@ -2,14 +2,12 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-**Herschrijven** is de code veranderen zonder dat het gedrag verandert. De tests blijven dezelfde, en ze moeten na elke stap allemaal slagen. Zo herschrijf je:
-
-1. **Het vangnet.** Bewaar een kopie. Voer alle tests uit: alles moet slagen. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij.
-2. **Eén kleine stap.** Bijvoorbeeld: een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen.
-3. **Alle tests.** Groen: zet de volgende stap. Rood: draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw.
-4. **Tests verander je niet.** Moet er een test veranderen, dan is het geen herschrijven maar een wens (D2.4).
+> **Zo herschrijf je.** Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde.
+>
+> 1. **Het vangnet.** Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij.
+> 2. **Eén kleine stap.** Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen.
+> 3. **Alle tests.** Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw.
+> 4. **Tests verander je niet.** Moet er een test veranderen, dan is het geen herschrijven maar een wens.
 
 ## Het programma van Daan
 
@@ -85,46 +83,46 @@ Daan heeft het programma van Sam uitgebreid met de wensen van vorige les. Alle t
 67  bon(familie)
 ```
 
-## Ontdekken: de kindergrens gaat naar 13
+## Ontdekken: verschuif de kindergrens naar 13
 
 Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro.
 
-**a.** (traceren) Welke regels van het programma verander je? (De test op regel 55 telt niet mee.)
+**a.** Welke regels van het programma verander je? (De test op regel 55 telt niet mee.)
 
 ............................................................................................
 
-**b.** (uitleggen) Na de demo. Noor veranderde twee regels en alle tests slaagden. Welke regel vergat ze, en waarom merkte geen test het?
+**b.** Noor veranderde twee regels, en alle tests slaagden. Welke regel vergat ze? En waarom merkte geen test het?
 
 ............................................................................................
 
-**c.** (uitleggen) Daan veranderde vier regels. Welke regel had hij moeten laten staan? Waarom?
+**c.** Daan veranderde vier regels. Welke regel had hij moeten laten staan, en waarom?
 
 ............................................................................................
 
-## Opdracht 1: samen, is dit een senior?
+## Opdracht 1: schrijf samen de functie is_senior
 
 De vraag "is dit een senior?" staat twee keer in het programma: op regel 7 en op regel 37.
 
-**a.** (schrijven) Schrijf de functie `is_senior(leeftijd)`. Erin een leeftijd, eruit `True` of `False`.
+**a.** Schrijf de functie `is_senior(leeftijd)`. Erin een leeftijd, eruit `True` of `False`.
 
 ```text
 def is_senior(leeftijd):
     ...........................................
 ```
 
-**b.** (schrijven) Schrijf twee tests als `assert`: een paar randgevallen.
+**b.** Schrijf twee tests als `assert`: een paar randgevallen.
 
 ............................................................................................
 
 ............................................................................................
 
-**c.** (schrijven) Schrijf regel 7 en regel 37 op zoals ze worden.
+**c.** Schrijf regel 7 en regel 37 op zoals ze worden.
 
 Regel 7: ............................................................
 
 Regel 37: ...........................................................
 
-**d.** (schrijven) Zet de stappen in volgorde. Schrijf na elke stap die iets verandert "alle tests".
+**d.** Vul stap 2 tot en met 4 in, in de goede volgorde. Schrijf achter elke stap "alle tests".
 
 | | stap |
 | --- | --- |
@@ -133,13 +131,13 @@ Regel 37: ...........................................................
 | 3 | |
 | 4 | |
 
-## Opdracht 2: herschrijf op de computer (havo en vwo)
+## Opdracht 2: herschrijf op de computer
 
 Open `zwembad2.py`. Sla een kopie op als `zwembad2_herschreven.py` en werk in de kopie.
 
-Houd een logboek bij: één rij per stap. Vul na elke stap in of alle tests slaagden.
+Houd een logboek bij: één rij per stap. Vul na elke stap in of alle tests slagen.
 
-| stap | wat ik veranderde | alle tests groen? |
+| stap | wat ik veranderde | slagen alle tests? |
 | --- | --- | --- |
 | 0 | niets, alleen uitgevoerd | |
 | 1 | test `tk(twaalf) == 0` erbij | |
@@ -151,7 +149,7 @@ Houd een logboek bij: één rij per stap. Vul na elke stap in of alle tests slaa
 | 7 | | |
 | 8 | | |
 
-**a.** (schrijven) Stap 1: zet onder de lijst `familie` een groep met alleen een kind van 12, en een test erbij:
+**a.** Stap 1: zet onder de lijst `familie` een groep met alleen een kind van 12, en zet de test erbij:
 
 ```python
 twaalf = [{"naam": "Ben", "leeftijd": 12, "pas": False}]
@@ -161,72 +159,73 @@ twaalf = [{"naam": "Ben", "leeftijd": 12, "pas": False}]
 assert tk(twaalf) == 0
 ```
 
-**b.** (schrijven) Stap 2 tot en met 5: `is_kind`, zoals op het bord. Eerst de functie met twee tests, dan één plek per stap.
+**b.** Stap 2 tot en met 5: maak de functie `is_kind(leeftijd)` met twee tests. Laat daarna regel 5, 26 en 35 de functie aanroepen, één regel per stap.
 
-**c.** (schrijven) Stap 6 tot en met 8: `is_senior`, zoals in opdracht 1.
+**c.** Stap 6 tot en met 8: doe hetzelfde met `is_senior`, zoals in opdracht 1.
 
-**d.** (traceren) Vergelijk de bon onderaan met de bon van het begin. Is er iets veranderd? ............
+**d.** Vergelijk de bon onderaan met de bon van het begin. Is er iets veranderd? ............
 
-**e.** (uitleggen) Ging er een stap rood? Wat had je gedaan, en wat deed je toen?
+**e.** Ging er na een stap een test mis? Wat had je gedaan, en wat deed je toen?
 
 ............................................................................................
 
-## Opdracht 3: namen en constanten (huiswerk: havo 3a tot en met 3c, vwo alles)
+## Opdracht 3: kies betere namen en constanten
 
 Je werkt verder in je kopie. Na elke stap: alle tests.
 
-**a.** (schrijven) Geef de functie `tk` een naam die zegt wat hij doet. Op hoeveel plekken moet de naam veranderen? Vergeet de tests niet.
+**a.** Geef de functie `tk` een naam die zegt wat hij doet. Op hoeveel plekken moet de naam veranderen? Vergeet de tests niet.
 
 ............................................................................................
 
-**b.** (schrijven) Geef `n` en `p` in die functie een naam die zegt wat erin zit.
+**b.** Geef `n` en `p` in die functie een naam die zegt wat erin zit.
 
 ............................................................................................
 
-**c.** (uitleggen) Er staan nog getallen met een betekenis in het programma (D1.20). Noor stelt voor: zet bovenaan `KINDERGRENS = 12` en gebruik die ook op regel 32, want daar staat ook 12. Waarom is dat geen goed idee? Welke naam geef jij de 12 op regel 32?
+**c.** Noor stelt voor: zet bovenaan `KINDERGRENS = 12` en gebruik die ook op regel 32, want daar staat ook 12. Waarom is dat geen goed idee? Welke naam geef jij de 12 op regel 32?
 
 ............................................................................................
 
-**d.** (schrijven) Maak de constanten voor de kindergrens, de seniorengrens en de grote groep. Eén constante per stap.
+**d.** (vwo) Maak de constanten voor de kindergrens, de seniorengrens en de grote groep. Eén constante per stap.
 
-**e.** (traceren) Loop de vijf vragen van D1.20 na. Welke vraag is nog niet in orde?
+**e.** (vwo) Loop de vijf vragen van D1.20 na. Welke vraag is nog niet in orde?
 
 ............................................................................................
 
-## Opdracht 4: een dubbele aanroep (vwo: 4a in de les, de rest huiswerk; havo extra)
+## Opdracht 4: haal een dubbele aanroep weg (vwo)
 
 Op regel 18 en regel 41 staat precies hetzelfde stuk: `prijs(persoon["leeftijd"], persoon["pas"])`.
 
-**a.** (schrijven) Schrijf een functie `prijs_van(persoon)` die de prijs van één persoon teruggeeft. Schrijf er een test bij met de eerste persoon van `familie`. Wat verwacht je?
+**a.** Schrijf een functie `prijs_van(persoon)` die de prijs van één persoon teruggeeft.
 
 ............................................................................................
 
-**b.** (schrijven) Laat regel 18 en regel 41 de nieuwe functie aanroepen. Hoeveel stappen zijn dat? Voer ze uit, met de tests.
+**b.** Schrijf er een test bij met de eerste persoon van `familie`. Wat verwacht je?
 
-**c.** (uitleggen) Daan zegt: "Dan maak ik ook een functie voor `bedrag = bedrag - 1`, en een voor `print("Zwembad De Plons")`." Is dat een goed idee? Schrijf op wanneer een nieuwe functie het programma beter maakt, en wanneer niet.
+............................................................................................
+
+**c.** Laat regel 18 en regel 41 de nieuwe functie aanroepen, met de tests na elke stap. Hoeveel stappen waren dat? ........
+
+**d.** Daan zegt: "Dan maak ik ook een functie voor `bedrag = bedrag - 1`, en een voor `print("Zwembad De Plons")`." Is dat een goed idee? Leg uit wanneer een nieuwe functie het programma beter maakt.
 
 ............................................................................................
 
 ............................................................................................
 
-## Opdracht 5: de wens, nu in één regel (havo en vwo, huiswerk)
+## Opdracht 5: bouw de wens in één regel
 
 Neem je herschreven programma. Bouw nu de wens van het begin: kinderen tot 13 jaar betalen 4 euro.
 
-**a.** (traceren) Welke regel verander je? ........................................
+**a.** Welke regel verander je? ........................................
 
-**b.** (schrijven) Welke tests veranderen mee? Schrijf ze op zoals ze worden.
-
-............................................................................................
-
-**c.** (uitleggen) Is dit herschrijven? Waarom (niet)?
+**b.** Welke tests veranderen mee? Schrijf ze op zoals ze worden.
 
 ............................................................................................
 
-## Opdracht 6: extra, je eigen programma
+**c.** Is dit herschrijven? Leg uit.
 
-Open je practicumprogramma (D1.22 tot en met D1.25). (schrijven) Zoek één stuk code dat op twee of meer plekken staat. Herschrijf het in stappen, met tests ervoor en erna. Schrijf in een logboek zoals bij opdracht 2 wat je deed. Volgende les beoordeelt een ander tweetal je programma.
+............................................................................................
 
-## Exit-ticket
+## Opdracht 6: herschrijf je eigen programma (extra)
 
-Op het briefje dat je bij de deur inlevert.
+Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma.
+

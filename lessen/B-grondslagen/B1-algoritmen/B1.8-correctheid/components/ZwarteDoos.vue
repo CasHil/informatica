@@ -104,7 +104,7 @@ function opnieuw() {
   padding: 6px 12px;
   border: 0;
   border-radius: var(--r-sm);
-  background: #EDE5D0;
+  background: #F3EDDD;
   color: var(--c-ink);
   box-shadow: inset 0 0 0 2px var(--c-sage);
 }

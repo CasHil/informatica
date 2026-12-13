@@ -42,7 +42,7 @@ const versies = [
   transition: opacity 0.25s ease;
 }
 .vz-rij.is-zichtbaar { opacity: 1; }
-.vz-rij.is-zichtbaar .vz-vraag, .vz-rij.is-zichtbaar .vz-oordeel { color: #625F55; }
+.vz-rij.is-zichtbaar .vz-vraag, .vz-rij.is-zichtbaar .vz-oordeel { color: #5F5D84; }
 .vz-rij.is-nu { background: var(--c-sage); }
 .vz-rij.is-nu .vz-vraag { color: var(--c-ink); }
 .vz-rij.is-nu .vz-oordeel { color: var(--c-forest); }

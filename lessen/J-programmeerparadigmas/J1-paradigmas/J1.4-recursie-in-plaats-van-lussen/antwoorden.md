@@ -24,7 +24,9 @@ De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 
 **c.** (I) Op het bord is niets doorgekrast. Elk antwoord is één keer opgeschreven. Bij een lus verandert het vakje `totaal` steeds (0, 3, 4, 8, 10).
 
-**d.** (I) Dan zegt Yara 2 + 5 = 7, Daan 11, Noor 12 en Sam 15. De uitkomst is 5 te groot. De som van niemand moet 0 zijn, omdat 0 niets verandert aan een som.
+**d.** (I) Dan zegt Yara 2 + 5 = 7, Daan 11, Noor 12 en Sam 15. De uitkomst is 5 te groot.
+
+**e.** (I) 0 verandert niets aan een som. Elk ander getal komt er bij de uitkomst bij.
 
 ## Opdracht 1
 
@@ -54,7 +56,7 @@ De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 | `som([1])` | `[]` | 0 | 1 + 0 = 1 |
 | `som([])` | | | 0 |
 
-`som([2, 5, 1])` is **8**. Er liggen op het hoogste punt **4** kaders: de lijsten `[2, 5, 1]`, `[5, 1]`, `[1]` en `[]`.
+`som([2, 5, 1])` is **8**. Op het hoogste punt liggen er **4** kaders, met de lijsten `[2, 5, 1]`, `[5, 1]`, `[1]` en `[]`.
 
 **b.** (T2)
 
@@ -127,7 +129,7 @@ def omkeren(tekst):
 
 **b.** (I) Het vakje `totaal` van de lus: het zit hier als parameter in de aanroep en wordt in elk kader als nieuwe waarde doorgegeven. Niets verandert, er komt steeds een nieuw kader met een nieuwe waarde.
 
-**c.** (I) `RecursionError: maximum recursion depth exceeded`. Ook deze versie maakt 2001 kaders: de parameter verhelpt het aantal wachtende kaders niet. Sommige talen (zoals Haskell) zien dat de aanroep het laatste is en gebruiken het kader opnieuw (staartrecursie); Python doet dat niet.
+**c.** (I) `RecursionError: maximum recursion depth exceeded`. Ook deze versie heeft voor 2000 getallen 2001 kaders nodig, meer dan de grens van ongeveer 1000: de parameter verhelpt het aantal wachtende kaders niet. Sommige talen (zoals Haskell) zien dat de aanroep het laatste is en gebruiken het kader opnieuw (staartrecursie); Python doet dat niet.
 
 ## Opdracht 7 (T2)
 

@@ -4,9 +4,12 @@
     "dia": 4,
     "slug": "een-vraag-met-twee-wegen",
     "titel": "Een vraag met twee wegen",
-    "intro": "Een programma kan een vraag stellen waarop het antwoord ja of nee is, en daarna één van twee wegen kiezen. Zo werkt een poortje bij een attractie: je moet 140 cm of langer zijn om in te stappen. Rechts zie je het stroomdiagram met de vraag en de twee wegen, en een balletje voor elke bezoeker. Klik op **Volgende** en kijk welke weg het balletje neemt. Voorspel dat eerst. Bij 'Probeer zelf' kies je andere lengtes.",
+    "intro": "Je mag in de achtbaan als je 140 cm of langer bent. Elk balletje is een bezoeker. Voorspel welke weg hij neemt en klik dan op **Volgende**.",
     "begrippen": [
-      { "term": "Stroomdiagram", "uitleg": "Een tekening van de stappen van een programma met pijlen ertussen. Een ruit is een vraag, met een pijl voor elk antwoord." }
+      {
+        "term": "Stroomdiagram",
+        "uitleg": "Een tekening van de stappen van een programma met pijlen ertussen. Een ruit is een vraag, met een pijl voor elk antwoord."
+      }
     ],
     "stappenMax": 12,
     "instellingen": {
@@ -18,7 +21,7 @@
     },
     "opdrachten": [
       {
-        "vraag": "Er komen drie bezoekers: 150, 120 en 140 cm. Voorspel van elke bezoeker welke weg hij neemt. Klik daarna door.",
+        "vraag": "Er komen drie bezoekers: 150, 120 en 140 cm. Welke weg neemt elke bezoeker? Voorspel het en klik dan door.",
         "antwoord": "150 gaat naar links (ja, mag in). 120 gaat naar rechts (nee, te klein). 140 gaat ook naar links: precies 140 is lang genoeg."
       },
       {
@@ -37,9 +40,12 @@
     "dia": 7,
     "slug": "true-en-false",
     "titel": "True en False",
-    "intro": "Als je in Python twee waarden vergelijkt, krijg je geen getal terug maar `True` (waar) of `False` (niet waar). Op die uitkomst kiest een programma later welke weg het neemt. Hier staan vier vergelijkingen met een vraagteken erachter. Bedenk bij elke of Python `True` of `False` teruggeeft en klik dan op **Volgende** om het te controleren.",
+    "intro": "Een vergelijking geeft `True` (waar) of `False` (niet waar). Bedenk bij elke vergelijking wat Python teruggeeft. Klik dan op **Volgende**.",
     "begrippen": [
-      { "term": "Vergelijkingstekens", "uitleg": "`>` is groter dan, `>=` is groter dan of gelijk aan, `<` is kleiner dan, `==` is gelijk aan en `!=` is niet gelijk aan." }
+      {
+        "term": "Vergelijkingstekens",
+        "uitleg": "`>` is groter dan, `>=` is groter dan of gelijk aan, `<` is kleiner dan, `==` is gelijk aan en `!=` is niet gelijk aan."
+      }
     ],
     "onderschriften": [
       "Vier vergelijkingen, nog zonder uitkomst. Bedenk bij elke of Python `True` of `False` geeft.",
@@ -93,11 +99,20 @@
     "dia": 10,
     "slug": "if-zonder-else",
     "titel": "if zonder else",
-    "intro": "Met `if` laat je een programma kiezen. Achter `if` staat een vraag, en daaronder een ingesprongen blok regels. Dat blok draait alleen als het antwoord op de vraag `True` is. Links staat het programma met wat het op het scherm zet, rechts het stroomdiagram. Per bezoeker doorloopt het programma drie stappen: de invoer, de vraag en het blok. Klik op **Volgende** en kijk welke regels lichten en welke vervagen.",
+    "intro": "Achter `if` staat een vraag, en daaronder een ingesprongen blok. Dat blok draait alleen als het antwoord `True` is. Klik op **Volgende** en kijk welke regels draaien en welke niet.",
     "begrippen": [
-      { "term": "Blok", "uitleg": "De regels onder een `if` die iets verder naar rechts beginnen (ingesprongen). Ze horen samen bij die `if`." },
-      { "term": "Stroomdiagram", "uitleg": "Een tekening van de stappen van een programma met pijlen ertussen. Een ruit is een vraag, met een pijl voor elk antwoord." },
-      { "term": "input en int", "uitleg": "`input()` vraagt de gebruiker iets te typen. `int()` maakt van die tekst een getal, zodat je ermee kunt vergelijken." }
+      {
+        "term": "Blok",
+        "uitleg": "De regels onder een `if` die iets verder naar rechts beginnen (ingesprongen). Ze horen samen bij die `if`."
+      },
+      {
+        "term": "Stroomdiagram",
+        "uitleg": "Een tekening van de stappen van een programma met pijlen ertussen. Een ruit is een vraag, met een pijl voor elk antwoord."
+      },
+      {
+        "term": "input en int",
+        "uitleg": "`input()` vraagt de gebruiker iets te typen. `int()` maakt van die tekst een getal, zodat je ermee kunt vergelijken."
+      }
     ],
     "stappenMax": 16,
     "instellingen": {
@@ -128,10 +143,16 @@
     "dia": 12,
     "slug": "if-met-else",
     "titel": "if met else",
-    "intro": "Met `else` geef je een `if` een tweede weg: een blok dat draait als de vraag `False` is. Zo gebeurt er altijd iets, en kiest het programma tussen twee mogelijkheden. Links staat het programma, rechts het stroomdiagram. Klik op **Volgende** en kijk bij elke bezoeker welke regels draaien en welke vervagen.",
+    "intro": "Met `else` krijgt een `if` een tweede blok, dat draait als de vraag `False` is. Klik op **Volgende** en kijk bij elke bezoeker welke regels draaien.",
     "begrippen": [
-      { "term": "Blok", "uitleg": "De regels onder een `if` of `else` die iets verder naar rechts beginnen (ingesprongen). Ze horen samen bij die `if` of `else`." },
-      { "term": "Stroomdiagram", "uitleg": "Een tekening van de stappen van een programma met pijlen ertussen. Een ruit is een vraag, met een pijl voor elk antwoord." }
+      {
+        "term": "Blok",
+        "uitleg": "De regels onder een `if` of `else` die iets verder naar rechts beginnen (ingesprongen). Ze horen samen bij die `if` of `else`."
+      },
+      {
+        "term": "Stroomdiagram",
+        "uitleg": "Een tekening van de stappen van een programma met pijlen ertussen. Een ruit is een vraag, met een pijl voor elk antwoord."
+      }
     ],
     "stappenMax": 16,
     "instellingen": {
@@ -152,7 +173,7 @@
       },
       {
         "vraag": "Kunnen het `if`-blok en het `else`-blok allebei draaien voor dezelfde bezoeker?",
-        "antwoord": "Nee, nooit. Er draait er precies één, daarna komen de wegen weer samen en draait de regel eronder."
+        "antwoord": "Nee, nooit. Er draait er precies één. Daarna komen de wegen weer samen en draait de regel eronder."
       }
     ],
     "kern": "Met `if` en `else` draait er precies één van de twee blokken: `if` bij `True`, `else` bij `False`."

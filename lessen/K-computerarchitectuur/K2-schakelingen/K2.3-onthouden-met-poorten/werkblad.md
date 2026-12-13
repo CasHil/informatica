@@ -2,35 +2,28 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **De flipflop.** Twee NOR-poorten. Een NOR geeft alleen 1 als beide ingangen 0 zijn. De bovenste poort krijgt `R` en `niet Q` en geeft `Q`. De onderste krijgt `S` en `Q` en geeft `niet Q`.
+>
+> | S | R | Q wordt | commando |
+> | --- | --- | --- | --- |
+> | 1 | 0 | 1 | instellen |
+> | 0 | 1 | 0 | wissen |
+> | 0 | 0 | blijft zoals het was | vasthouden |
+>
+> S = 1 en R = 1 tegelijk mag niet.
 
-De flipflop heeft twee ingangen, `S` en `R`, en twee uitgangen, `Q` en `niet Q`. Er zitten twee NOR-poorten in. Een NOR geeft 1 alleen als beide ingangen 0 zijn.
+## Opdracht 1: wat is Q na elke stap?
 
-- bovenste poort: ingangen `R` en `niet Q`, uitgang `Q`
-- onderste poort: ingangen `S` en `Q`, uitgang `niet Q`
+Q begint steeds op 0. Vul de tabellen in.
 
-De drie commando's:
-
-| S | R | Q wordt | naam |
-| --- | --- | --- | --- |
-| 1 | 0 | 1 | instellen |
-| 0 | 1 | 0 | wissen |
-| 0 | 0 | blijft zoals het was | vasthouden |
-
-S = 1 en R = 1 samen is verboden.
-
-## Opdracht 1: Q na elke stap
-
-Q begint steeds op 0.
-
-**a.** (ik doe) S = 1, R = 0, daarna S = 0, R = 0.
+**a.**
 
 | stap | S | R | commando | Q |
 | --- | --- | --- | --- | --- |
 | 1 | 1 | 0 | | |
 | 2 | 0 | 0 | | |
 
-**b.** (wij doen) S = 0, R = 1, daarna 0 en 0, daarna nog een keer 0 en 0.
+**b.**
 
 | stap | S | R | commando | Q |
 | --- | --- | --- | --- | --- |
@@ -38,7 +31,7 @@ Q begint steeds op 0.
 | 2 | 0 | 0 | | |
 | 3 | 0 | 0 | | |
 
-**c.** (jij doet) Zes stappen.
+**c.**
 
 | stap | S | R | commando | Q |
 | --- | --- | --- | --- | --- |
@@ -49,22 +42,24 @@ Q begint steeds op 0.
 | 5 | 1 | 0 | | |
 | 6 | 0 | 0 | | |
 
-## Opdracht 2: twee standen, allebei goed (havo)
+## Opdracht 2: twee standen die allebei kloppen (havo)
 
-Zet S = 0 en R = 0. Er zijn twee mogelijke standen. Reken met de NOR-regel na of ze kloppen.
+S en R zijn allebei 0. Er zijn dan twee mogelijke standen, X en Y.
 
-| stand | Q | niet Q | bovenste NOR krijgt (R, niet Q) | uitvoer | = Q? | onderste NOR krijgt (S, Q) | uitvoer | = niet Q? |
+**a.** Reken met de NOR-regel uit wat elke poort geeft. Vul de tabel in.
+
+| stand | Q | niet Q | bovenste NOR krijgt (R, niet Q) | geeft | = Q? | onderste NOR krijgt (S, Q) | geeft | = niet Q? |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | X | 1 | 0 | | | | | | |
 | Y | 0 | 1 | | | | | | |
 
-**a.** Klopt stand X? En stand Y?
+**b.** Klopt stand X? En stand Y?
 
-**b.** Welke stand de schakeling heeft, hangt af van iets. Waarvan?
+**c.** Waarvan hangt het af in welke stand de flipflop staat?
 
 ## Opdracht 3: een byte in acht flipflops
 
-De gewichten van links naar rechts: 128, 64, 32, 16, 8, 4, 2, 1.
+De gewichten van links naar rechts zijn 128, 64, 32, 16, 8, 4, 2 en 1.
 
 **a.** Schrijf het getal 100 als acht bits: ................
 
@@ -72,26 +67,26 @@ De gewichten van links naar rechts: 128, 64, 32, 16, 8, 4, 2, 1.
 
 **c.** Welk getal bewaren acht flipflops met 10010010? ................
 
-**d.** (vwo) Hoeveel verschillende getallen bewaren 10 flipflops? En 16?
+**d.** (vwo) Hoeveel verschillende getallen kunnen 10 flipflops bewaren? En 16?
 
 ## Opdracht 4: hoeveel flipflops minstens? (havo)
 
-Leg uit hoe je het weet, bijvoorbeeld met de gewichten 1, 2, 4, 8, 16, ...
+Vul de tabel in.
 
-| getal | minstens aantal flipflops |
-| --- | --- |
-| 15 | |
-| 16 | |
-| 100 | |
-| 1000 | |
+| getal | minstens aantal flipflops | zo weet je het |
+| --- | --- | --- |
+| 15 | | |
+| 16 | | |
+| 100 | | |
+| 1000 | | |
 
 ## Opdracht 5: de verboden stand (vwo)
 
-Reken tik voor tik. In elke tik werken beide poorten tegelijk bij, ze kijken naar de waarden van de vorige tik. Begin met Q = 0 en niet Q = 1.
+Reken tik voor tik. In elke tik werken beide poorten tegelijk bij, met de waarden van de vorige tik. Begin met Q = 0 en niet Q = 1.
 
 **a.** Zet S = 1 en R = 1. Wat zijn Q en niet Q na één tik?
 
-**b.** Zet nu S = 0 en R = 0 tegelijk. Schrijf Q en niet Q op na de volgende vier tikken.
+**b.** Zet nu S en R tegelijk op 0. Vul de tabel in.
 
 | tik | Q | niet Q |
 | --- | --- | --- |
@@ -100,32 +95,36 @@ Reken tik voor tik. In elke tik werken beide poorten tegelijk bij, ze kijken naa
 | 3 | | |
 | 4 | | |
 
-**c.** Wat zie je? Een echte chip heeft nooit twee precies even snelle poorten. Waarom kun je dan niet voorspellen of Q 0 of 1 wordt?
+**c.** Wat zie je in de tabel?
+
+**d.** In een echte chip zijn twee poorten nooit precies even snel. Waarom kun je dan niet voorspellen of Q 0 of 1 wordt?
 
 ## Opdracht 6: één schrijflijn (vwo)
 
-Je wilt niet S en R apart bedienen, maar één gegeven `D` (0 of 1) opslaan op het moment dat `E` (schrijven) 1 is. Je zet voor de flipflop twee extra poorten:
+Je wilt één bit `D` (0 of 1) bewaren op het moment dat `E` (schrijven) 1 is. Daarvoor zet je twee extra poorten voor de flipflop:
 
 - `S = D AND E`
 - `R = (NOT D) AND E`
 
 **a.** Vul de tabel in.
 
-| E | D | S | R | wat doet de flipflop? |
+| E | D | S | R | commando |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | | | |
 | 0 | 1 | | | |
 | 1 | 0 | | | |
 | 1 | 1 | | | |
 
-**b.** Wat doet de flipflop als E = 0, wat D ook is? En als E = 1?
+**b.** Wat doet de flipflop als E = 0? En als E = 1?
 
-**c.** Waarom kan S = 1 en R = 1 nu nooit meer voorkomen?
+**c.** Leg uit waarom S = 1 en R = 1 nu nooit meer samen voorkomen.
 
 ## Opdracht 7: een heel geheugen (extra)
 
 Een flipflop bewaart één bit.
 
-**a.** Hoeveel flipflops heb je voor 1000 bytes?
+**a.** Hoeveel flipflops heb je nodig voor 1000 bytes?
 
-**b.** Een telefoon heeft ongeveer 4 gigabyte werkgeheugen (4 000 000 000 bytes). Hoeveel bits is dat? Waarom zou je daar geen flipflops uit twee poorten voor gebruiken, denk je? (Het werkgeheugen gebruikt een andere techniek.)
+**b.** Een telefoon heeft ongeveer 4 gigabyte werkgeheugen: 4 000 000 000 bytes. Hoeveel bits is dat?
+
+**c.** Waarom bouw je dat werkgeheugen niet uit flipflops van twee poorten, denk je?

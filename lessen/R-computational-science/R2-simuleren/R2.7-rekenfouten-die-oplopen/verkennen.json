@@ -3,7 +3,7 @@
     "component": "FoutSpoor",
     "slug": "afrondfouten-bij-optellen",
     "titel": "Afrondfouten bij optellen",
-    "intro": "Een computer kan het getal 0,1 niet precies opslaan, zoals je 1/3 niet precies als kommagetal kunt schrijven. Er zit een piepkleine afrondfout in. Tel je 0,1 steeds opnieuw bij zichzelf op, dan loopt die fout op. De tabel laat zien wat Python uitrekent als je 0,1 tien keer, honderd keer en zo door tot een miljoen keer optelt. Rechts staat hoe ver dat van het juiste getal zit. Klik op **Volgende** voor de volgende rij.",
+    "intro": "Een computer kan 0,1 niet precies opslaan, net zoals je 1/3 niet precies als kommagetal schrijft. Tel je 0,1 steeds opnieuw op, dan loopt die kleine fout op. Klik op **Volgende** voor de volgende rij: rechts staat hoe ver Python naast het juiste getal zit.",
     "begrippen": [
       {
         "term": "Afwijking",
@@ -36,16 +36,16 @@
       },
       {
         "vraag": "Zet **Vergelijk** aan. Wat is de afwijking als je niet optelt, maar het aantal keer 0,1 rekent?",
-        "antwoord": "0 in alle rijen. Eén vermenigvuldiging geeft de goede uitkomst, de fout loopt alleen op bij herhaald optellen."
+        "antwoord": "Bij deze aantallen 0 in elke rij. Eén vermenigvuldiging rondt maar één keer af, dus de fout loopt niet op."
       }
     ],
-    "kern": "Elke optelling met 0,1 maakt een heel kleine fout. Bij veel optellingen loopt die op. Rekenen met een formule in plaats van herhaald optellen voorkomt dat."
+    "kern": "Elke optelling met 0,1 maakt een heel kleine fout, en bij veel optellingen loopt die op. Vermenigvuldig in plaats van steeds op te tellen, dan gebeurt dat niet."
   },
   {
     "component": "TijdLus",
     "slug": "een-lus-met-kommagetallen",
     "titel": "Een lus met kommagetallen",
-    "intro": "Een `while`-lus draait zolang een voorwaarde klopt. Deze lus telt de tijd `t` steeds met 0,1 op, zolang `t < 1.0`. Je zou verwachten dat dat precies 10 keer gebeurt, want 10 keer 0,1 is 1. Maar de computer rekent met afgeronde kommagetallen. De tijdlijn loopt van 0 tot 1,1. Klik op **Volgende** voor een stap erbij. Onder de tijdlijn staat telkens wat de computer doet.",
+    "intro": "Deze lus telt steeds 0,1 bij de tijd `t` op, zolang `t < 1.0`. Je verwacht 10 ronden, want 10 keer 0,1 is 1. Klik op **Volgende** en kijk wat de computer doet.",
     "begrippen": [
       {
         "term": "Lus (`while`)",
@@ -67,17 +67,17 @@
       },
       {
         "vraag": "Wat zou je doen om de lus precies 10 keer te laten draaien?",
-        "antwoord": "Tel het aantal stappen in een gewone teller (een geheel getal) in plaats van met 0,1 op te tellen. Gehele getallen zijn exact."
+        "antwoord": "Tel de stappen met een gewone teller (een geheel getal) in plaats van 0,1 op te tellen. Met hele getallen tel je zonder afrondfout."
       }
     ],
-    "kern": "Door kleine afrondfouten bij optellen kan een vergelijking als `t < 1.0` net niet kloppen. Een lus met een tijd die je optelt kan zo een stap extra draaien."
+    "kern": "Door kleine afrondfouten kan `t < 1.0` net nog waar zijn. Een lus die de tijd optelt, kan zo een ronde te veel draaien."
   },
   {
     "component": "TienBinair",
     "slug": "waarom-0-1-niet-past",
     "titel": "Waarom 0,1 niet past",
     "stappen": 11,
-    "intro": "Een computer rekent binair, met breuken van een half, een kwart, een achtste en zo verder. Het getal 0,1 is daarmee niet precies te schrijven, net zoals je 1/3 niet precies als decimaal kommagetal kunt schrijven. Je ziet hier hoe je 0,1 binair omzet, waar de computer de cijfers afkapt en wat dat doet met een som. Klik op **Volgende** voor de volgende stap.",
+    "intro": "Een computer rekent binair, met een half, een kwart, een achtste en zo verder. Daarmee kun je 0,1 niet precies schrijven, net zoals 1/3 niet precies past als kommagetal. Klik op **Volgende** om te zien hoe je 0,1 omzet, waar de computer afkapt en wat dat met een som doet.",
     "begrippen": [
       {
         "term": "Binaire breuk",
@@ -95,7 +95,7 @@
       },
       {
         "vraag": "Kun je 0,5 en 0,25 wel precies binair opslaan? Waarom?",
-        "antwoord": "Ja, want 0,5 is een half en 0,25 een kwart. Dat zijn precies de plekken achter de komma. Met 0,1 lukt dat niet: het is geen optelling van een paar van die plekken."
+        "antwoord": "Ja: 0,5 is een half en 0,25 een kwart, en dat zijn precies plekken achter de komma. 0,1 is geen optelling van een paar van die plekken."
       },
       {
         "vraag": "Is de opgeslagen waarde van 0,1 iets groter of iets kleiner dan 0,1? Hoe zie je dat?",
@@ -103,9 +103,9 @@
       },
       {
         "vraag": "Waarom is 0,1 + 0,2 niet gelijk aan 0,3?",
-        "antwoord": "Zowel 0,1 als 0,2 is een beetje afgerond opgeslagen en die kleine afwijkingen tellen mee in de som. Er komt 0,30000000000000004 uit, en dat is niet hetzelfde als de opgeslagen 0,3."
+        "antwoord": "0,1 en 0,2 zijn allebei een beetje afgerond opgeslagen, en die afwijkingen tellen mee in de som. Er komt 0,30000000000000004 uit, en dat is niet hetzelfde als de opgeslagen 0,3."
       }
     ],
-    "kern": "Een computer slaat kommagetallen binair op, en een getal als 0,1 heeft in binair eindeloos veel cijfers. Hij kapt af, dus rekenen met zulke getallen geeft kleine afwijkingen."
+    "kern": "In binair heeft 0,1 eindeloos veel cijfers, dus de computer kapt het af. Rekenen met zulke getallen geeft daardoor kleine afwijkingen."
   }
 ]

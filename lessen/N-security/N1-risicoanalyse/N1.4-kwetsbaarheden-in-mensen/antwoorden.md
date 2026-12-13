@@ -15,7 +15,9 @@ Alle getallen zijn met Python nagerekend. Formule: kans = 1 min (1 min p) tot de
 
 **b.** (T1) 1 min 0,9^5 = 1 min 0,59049 = 0,40951, dus ongeveer 41%. Bij vijf mensen is de kans dus al bijna 4 op de 10, ook als elk persoon "maar" 10% kans heeft.
 
-**c.** (T2) 1 min 0,99^600 = 0,9976, dus ongeveer 99,8%. Zelfs als iedereen heel goed oplet (1 op 100) is het vrijwel zeker dat iemand klikt. "Iedereen moet beter opletten" verlaagt de kans per persoon, maar bij een grote groep blijft de kans op minstens één misser groot. De oplossing is een systeem dat één misser opvangt.
+**c.** (T2) 1 min 0,99^600 = 0,9976, dus ongeveer 99,8%.
+
+**d.** (I) Zelfs als iedereen heel goed oplet (1 op 100) is het vrijwel zeker dat iemand klikt. "Iedereen moet beter opletten" verlaagt de kans per persoon, maar bij een grote groep blijft de kans op minstens één misser groot. De oplossing is een systeem dat één misser opvangt.
 
 ## Opdracht 2
 
@@ -44,9 +46,11 @@ Veelgemaakte fouten:
 | Het bestelschema met klantadressen naar een leverancier | Vergissing | Haast op vrijdag 16:55; verkeerde ontvanger | Waarschuwing bij externe ontvangers, mail even vasthouden, bijlagen met klantgegevens met een tweede paar ogen |
 | De back-upschijf is niet aangesloten en Sam zegt niets | Vergissing (de schijf) en schaamte (niet melden) | Het was zijn taak, hij voelt zich schuldig | Een afspraak dat melden veilig is en niet bestraft wordt; de back-up meldt zelf als hij mist (F4.1, schaamte) |
 
-Opmerking bij 3b: "let beter op" helpt niet bij de vergissing van Yara (of die van Daan in de les), want bij elke mail blijft er kans op een fout (zie de balken en opdracht 1). Een goed antwoord zegt dat het systeem de fout moet opvangen.
+**c.** (I) "Let beter op" helpt niet bij de vergissing van Yara (of die van Daan in de les), want bij elke mail blijft er kans op een fout (zie de balken en opdracht 1). Een goed antwoord zegt dat het systeem de fout moet opvangen.
 
-**c.** (I) Sam schaamt zich: het was zijn taak. Een bedrijf kan melden veilig maken: geen straf voor iemand die zegt dat er iets mis is, en een afspraak dat een melding een bedankje krijgt. Dit hoort bij F4.1 (schaamte).
+**d.** (I) Schaamte: het was zijn taak, en hij voelt zich schuldig.
+
+**e.** (I) Melden veilig maken: geen straf voor iemand die zegt dat er iets mis is, en een afspraak dat een melding een bedankje krijgt. Dit hoort bij F4.1 (schaamte).
 
 ## Opdracht 4 (vwo)
 
@@ -54,7 +58,7 @@ Opmerking bij 3b: "let beter op" helpt niet bij de vergissing van Yara (of die v
 
 **b.** (T2) 45 mensen: 1 min 0,95^45 = 0,9006; bij 44 mensen is het 0,8953.
 
-**c.** (I) Voorbeelden van goede antwoorden (twee zijn genoeg):
+**c.** en **d.** (I) Voorbeelden van goede antwoorden (twee zijn genoeg), elk met de richting van de echte kans:
 
 - Niet iedereen heeft dezelfde kans: iemand die veel haast heeft of toegang tot geld heeft, heeft een grotere kans, en een aanvaller kiest vaak juist die mensen. Dan is de echte kans op minstens één misser groter dan het model met gemiddeld 5%.
 - Mensen beslissen niet onafhankelijk: collega's waarschuwen elkaar ("kreeg jij dit ook?"). Na de eerste melding daalt de kans bij de rest. De echte kans is dan kleiner dan het model.
@@ -78,7 +82,7 @@ for aantal in [1, 2, 5, 10, 20, 50, 100]:
     print(aantal, round(kans_minstens_een(0.05, aantal), 3))
 ```
 
-Uitvoer: `1 0.05`, `2 0.098`, `5 0.226`, `10 0.401`, `20 0.642`, `50 0.923`, `100 0.994`. Dit komt overeen met de balken (5,0%; 9,8%; 22,6%; 40,1%; 64,2%; 92,3%; 99,4%).
+Uitvoer: `1 0.05`, `2 0.098`, `5 0.226`, `10 0.401`, `20 0.642`, `50 0.923`, `100 0.994`. Dat komt overeen met de balken (5,0%; 9,8%; 22,6%; 40,1%; 64,2%; 92,3%; 99,4%).
 
 **c.** (T2) Voorbeeld:
 
@@ -89,7 +93,9 @@ while kans_minstens_een(0.05, aantal) < 0.5:
 print(aantal)
 ```
 
-Uitvoer: 14. Voor 1% en 90%: 230 mensen (bij 229 is de kans 89,99%, bij 230 90,09%).
+Uitvoer: 14.
+
+**d.** (T2) Met `kans_minstens_een(0.01, aantal) < 0.9` komt er 230 uit (bij 229 is de kans 89,99%, bij 230 90,09%).
 
 ## Exit-ticket
 

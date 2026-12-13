@@ -2,8 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sam is ouder van Noor. `vrouw(noor)` betekent: Noor is een vrouw.
 
 | nr | feit |
@@ -17,67 +15,69 @@ Bij alle opdrachten gebruik je deze acht feiten. `ouder(sam, noor)` betekent: Sa
 | 7 | `vrouw(yara)` |
 | 8 | `vrouw(fenna)` |
 
-Een woord met een **hoofdletter** (X, Y, K) is een gat dat de computer invult. Een woord met een **kleine letter** (sam, noor) is een vaste naam. In één antwoord krijgt dezelfde hoofdletter altijd dezelfde waarde.
+> **Hoofdletter of kleine letter.** Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde.
 
-## Ontdekken (in tweetallen)
+## Ontdekken: wie is grootouder van Mees? (in tweetallen)
 
-**a.** (traceren) Wie zijn de kinderen van Sam?
+**a.** Wie zijn de kinderen van Sam?
 
-**b.** (traceren) Wie is de ouder van Mees?
+**b.** Wie is de ouder van Mees?
 
-**c.** (uitleggen) Wie is grootouder van Mees? Niemand schreef dat op. Hoe weet je het?
+**c.** Wie is grootouder van Mees? Dat staat niet bij de feiten. Hoe weet je het toch?
 
-**d.** (schrijven) Schrijf je redenering als een regel die voor iedereen werkt, niet alleen voor Mees. Begin zo: "X is grootouder van Z als ..."
+**d.** Schrijf je redenering op als een regel die voor iedereen werkt, niet alleen voor Mees. Begin zo: "X is grootouder van Z als ..."
 
-## Opdracht 1: samen vragen beantwoorden
+## Opdracht 1: vind alle antwoorden
 
-Loop de feiten van boven naar beneden af. Schrijf per vraag alle antwoorden op.
+Loop de feiten van boven naar beneden af. Schrijf bij elke vraag alle antwoorden op.
 
-**a.** (ik doe, traceren) `ouder(X, mees)`
+**a.** `ouder(X, mees)`
 
-**b.** (wij doen, traceren) `ouder(noor, K), vrouw(K)`
+**b.** `ouder(noor, K), vrouw(K)`
 
-**c.** (jij doet, traceren) `ouder(X, Y), vrouw(Y)`
+**c.** `ouder(X, Y), vrouw(Y)`
 
 Aantal antwoorden bij c: ........
 
-## Opdracht 2: vragen schrijven en lezen (basis, op papier)
+## Opdracht 2: schrijf zelf een vraag
 
-**a.** (schrijven) Schrijf een vraag die alle kleinkinderen van Sam vindt. Wat zijn de antwoorden?
+**a.** Schrijf een vraag die alle kleinkinderen van Sam vindt. Schrijf ook de antwoorden op.
 
-**b.** (schrijven) Schrijf een vraag die de moeder van Daan vindt. Een moeder is een ouder die een vrouw is.
+**b.** Schrijf een vraag die de moeder van Daan vindt. Een moeder is een ouder die een vrouw is.
 
-**c.** (uitleggen, ook voor verdieping) Waarom geeft `ouder(X, Y), ouder(Y, X)` geen enkel antwoord?
+**c.** Leg uit waarom `ouder(X, Y), ouder(Y, X)` geen enkel antwoord geeft.
 
-## Opdracht 3: de motor draaien (computer)
+## Opdracht 3: vragen aan de motor (computer)
 
-Open het bestand `logica.py` (van je docent) en draai het. Je ziet twee regels uitvoer. De vraag `vraag([["ouder", "sam", "X"]])` geeft een lijst met antwoorden.
+Open het bestand `logica.py` van je docent en draai het. Onderaan staan twee vragen. Hun antwoorden zie je als een lijst.
 
-**a.** (traceren) Voorspel eerst op papier, typ de vragen daarna in onderaan het bestand en vergelijk.
+**a.** Voorspel op papier wat deze vier vragen geven. Typ ze daarna onderaan in het bestand en vergelijk.
 
 1. `vraag([["ouder", "noor", "K"]])`
 2. `vraag([["ouder", "X", "Y"], ["vrouw", "X"]])`
 3. `vraag([["vrouw", "sam"]])`
 4. `vraag([["vrouw", "noor"]])`
 
-**b.** (schrijven, huiswerk) Voeg onder de andere feiten het feit `["ouder", "daan", "lars"]` toe. Schrijf een vraag met drie doelen die de achterkleinkinderen van Sam vindt. Wie is het?
+**b.** Zet het feit `["ouder", "daan", "lars"]` onder de andere feiten. Schrijf een vraag met drie doelen die de achterkleinkinderen van Sam vindt.
 
-**c.** (schrijven, huiswerk) Schrijf een functie `kleinkinderen_van(naam)` die een lijst met alleen de namen teruggeeft. Gebruik `vraag`. Test met `"sam"` en met `"noor"`.
+**c.** Schrijf een functie `kleinkinderen_van(naam)` die een lijst met alleen de namen teruggeeft. Gebruik `vraag`. Test hem met `"sam"` en met `"noor"`.
 
-## Opdracht 4: onder de motorkap (verdieping)
+## Opdracht 4: hoe `past` werkt (verdieping)
 
-**a.** (traceren) Wat geeft `past` terug? Voorspel met de hand.
+**a.** Voorspel met de hand wat `past` teruggeeft.
 
 1. `past(["ouder", "X", "daan"], ["ouder", "noor", "daan"], {})`
 2. `past(["ouder", "Y", "Z"], ["ouder", "yara", "mees"], {"Y": "noor"})`
 3. `past(["ouder", "X", "X"], ["ouder", "sam", "noor"], {})`
 4. `past(["ouder", "Y", "Z"], ["ouder", "noor", "daan"], {"Y": "noor"})`
 
-**b.** (uitleggen, huiswerk) Broers en zussen hebben dezelfde ouder. Probeer de vraag `[["ouder", "P", "X"], ["ouder", "P", "Y"]]` met de acht feiten van het begin (haal het feit van 3b weer weg). Hoeveel antwoorden krijg je? Wat is er mis? Pas dan `zoek` aan zodat een doel `["ongelijk", "X", "Y"]` alleen doorgaat als X en Y verschillende waarden hebben. Hint: zet bovenaan in `zoek`, onder het basisgeval, een `if`.
+**b.** Broers en zussen hebben dezelfde ouder. Haal het feit van 3b weer weg en draai de vraag `[["ouder", "P", "X"], ["ouder", "P", "Y"]]`. Hoeveel antwoorden krijg je, en wat is daar mis mee?
 
-## Opdracht 5: twee manieren van denken
+**c.** Pas `zoek` aan: een doel `["ongelijk", "X", "Y"]` gaat alleen door als X en Y een verschillende waarde hebben. Zet daarvoor in `zoek`, onder het basisgeval, een `if`.
 
-Dit is de grootouder-vraag als gewoon Python met lussen:
+## Opdracht 5: lussen of feiten en regels
+
+Dit is de grootouder-vraag in gewoon Python, met lussen:
 
 ```python
 def grootouders_van_lus(naam):
@@ -90,14 +90,14 @@ def grootouders_van_lus(naam):
     return resultaat
 ```
 
-**a.** (traceren) Draai `grootouders_van_lus("mees")` en vergelijk het met de vraag `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]`.
+**a.** Draai `grootouders_van_lus("mees")`. Vergelijk de uitkomst met de vraag `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]`.
 
-**b.** (uitleggen) Kan `grootouders_van_lus` ook de kleinkinderen van Sam vinden? Wat moet je dan doen? En de vraag in de motor?
+**b.** Je wilt nu de kleinkinderen van Sam. Wat moet je daarvoor veranderen in de lusversie? En wat in de vraag aan de motor?
 
-**c.** (uitleggen) Wat bepaal jij in de lusversie, en wat bepaalt de computer in de motorversie? Schrijf twee zinnen.
+**c.** Wat bepaal jij in de lusversie, en wat bepaalt de computer in de motorversie? Schrijf twee zinnen.
 
-## Opdracht 6: extra
+## Opdracht 6: alle voorouders (extra)
 
-**a.** (schrijven) Een voorouder is een ouder, of een ouder van een ouder, enzovoort. Schrijf een recursieve functie `voorouders(naam)` die met `vraag` alle voorouders in een lijst teruggeeft. Wat is het basisgeval?
+**a.** Een voorouder is een ouder, of een ouder van een ouder, enzovoort. Schrijf een recursieve functie `voorouders(naam)` die met `vraag` alle voorouders in een lijst teruggeeft. Wat is het basisgeval?
 
-**b.** (uitleggen) `vraag([["vrouw", "noor"]])` geeft `[{}]` en `vraag([["vrouw", "sam"]])` geeft `[]`. Leg uit wat die twee antwoorden betekenen.
+**b.** `vraag([["vrouw", "noor"]])` geeft `[{}]` en `vraag([["vrouw", "sam"]])` geeft `[]`. Leg uit wat die twee antwoorden betekenen.

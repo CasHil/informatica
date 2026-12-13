@@ -335,18 +335,18 @@ else:
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 1c, zaterdag en 19: schrijf de uitvoer op je wisbordje.
+Opdracht 1d, zaterdag en 19: schrijf de uitvoer op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Op papier. Per vraag schrijft de leerling True, False of niet gesteld.
 1a (invoer 20) vul ik op het bord in, de klas zegt voor: False, False, True, en dan stoppen. Uitvoer: lekker.
-1b (invoer 5 en 25) in tweetallen. Bij 5 blijft de derde vraag leeg: niet gesteld.
-1c is een ander programma, met or. Dat staat op het werkblad: alleen, eerst alleen de rij met zaterdag en 19. De andere twee rijen komen bij het zelfstandig werken.
-Dan klikken en op het wisbordje: de uitvoer van 1c bij zaterdag en 19. Goed: gesloten (False or True is True).
+1b en 1c (invoer 5 en 25) in tweetallen. Bij 5 is de derde vraag niet gesteld.
+1d is een ander programma, met or. Dat doen ze alleen, eerst alleen de rij met zaterdag en 19. De andere twee rijen komen bij het zelfstandig werken.
+Dan klikken en op het wisbordje: de uitvoer van 1d bij zaterdag en 19. Goed: gesloten (False or True is True).
 Wie open schrijft, leest or als and. Terug naar de tabel van slide 11.
-Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna werken ze zelfstandig.
+Heeft minder dan 80% het goed, dan doen we 1d samen op het bord. Pas daarna werken ze zelfstandig.
 -->
 
 ---
@@ -354,19 +354,19 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna werk
 # Nu jij: werk verder op het werkblad
 
 - Havo: opdracht 2 en 3. Vwo: 3 en 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 4, daarna 8
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 4, daarna 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 8).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 6).
 Opdracht 3 is op de computer: het kaartjesprogramma repareren met elif. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: elif laten inspringen, een voorwaarde achter else zetten, en bij and of or maar aan één kant een vergelijking schrijven.
-Iedereen vult eerst de laatste twee rijen van opdracht 1c in.
+Iedereen vult eerst de laatste twee rijen van opdracht 1d in.
 Huiswerk havo: 3c en 3d afmaken, opdracht 4 en 5, ongeveer 25 minuten. Huiswerk vwo: opdracht 4, 6 en 7, ongeveer 30 minuten.
 not (opdracht 5) en een if in een if (opdracht 6) staan met uitleg op het werkblad. De antwoorden van opdracht 5 zet ik aan het begin van D1.7 op het bord.
 -->

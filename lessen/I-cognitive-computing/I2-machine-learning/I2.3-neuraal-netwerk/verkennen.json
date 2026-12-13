@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "een-neuron-en-zijn-lijn",
     "titel": "Eén neuron en zijn lijn",
-    "intro": "Een neuron is het kleinste rekenstukje van een neuraal netwerk. Het heeft drie knoppen: **w1**, **w2** en **b**. De som is w1 · x1 + w2 · x2 + b. Is de som groter dan 0, dan is de uitvoer 1, anders 0. Je moet de knoppen zo zetten dat de uitvoer bij alle vier de invoeren klopt met de kolom „moet”. Rechts zie je de vier invoeren als hoeken van een vierkant, met de lijn van het neuron. Begin met doel **EN** en draai met de knoppen **+** en **−**.",
+    "intro": "Een neuron heeft drie knoppen: **w1**, **w2** en **b**. Is w1 · x1 + w2 · x2 + b groter dan 0, dan is de uitvoer 1, anders 0. Kies een doel, zoals **EN**, en draai met **+** en **−** tot alle vier de rijen kloppen.",
     "begrippen": [
       {
         "term": "Neuron",
@@ -32,20 +32,20 @@
     },
     "opdrachten": [
       {
-        "vraag": "Kies **EN** (alleen 1 als x1 en x2 allebei 1 zijn). Zet w1 = 1, w2 = 1 en b = −1. Wat zie je bij de vier rijen en in het vierkant?",
-        "antwoord": "Alle vier de rijen kloppen (\"Gelukt: 4 van 4\"). De lijn knipt precies één hoek af: alleen (1, 1) ligt aan de kant waar de uitvoer 1 is."
+        "vraag": "Kies **EN** en zet w1 = 1, w2 = 1 en b = −1. Wat zie je in het vierkant?",
+        "antwoord": "Alle vier de rijen kloppen. De lijn knipt precies één hoek af: alleen (1, 1) ligt aan de kant van de 1."
       },
       {
-        "vraag": "Kies **OF** (1 als minstens één van de twee 1 is). Zoek een stand die lukt. Welke hoek ligt nu apart?",
-        "antwoord": "Bijvoorbeeld w1 = 1, w2 = 1 en b = 0. Alleen de hoek (0, 0) valt aan de kant van de 0, de andere drie liggen aan de kant van de 1."
+        "vraag": "Kies **OF** en zoek een stand die lukt. Welke hoek ligt nu apart?",
+        "antwoord": "Bijvoorbeeld w1 = 1, w2 = 1 en b = 0. Alleen de hoek (0, 0) ligt aan de kant van de 0."
       },
       {
-        "vraag": "Kies **XOR** (1 als precies één van de twee 1 is). Probeer minstens vijf standen. Hoeveel rijen krijg je goed?",
-        "antwoord": "Hooguit 3 van 4, nooit 4 van 4. Als je alle 343 standen met knoppen van −3 tot en met 3 probeert: EN lukt bij 10 standen, OF bij 14 en XOR bij 0."
+        "vraag": "Kies **XOR** en probeer minstens vijf standen. Hoeveel rijen krijg je goed?",
+        "antwoord": "Hoogstens 3 van de 4. Van alle 343 standen met knoppen van −3 tot en met 3 werken er 10 voor EN, 14 voor OF en 0 voor XOR."
       },
       {
         "vraag": "Waarom lukt XOR nooit? Kijk naar de gele hoeken in het vierkant.",
-        "antwoord": "De gele hoeken, (0, 1) en (1, 0), liggen schuin tegenover elkaar, met de witte hoeken ertussen. Een neuron trekt één rechte lijn, en geen enkele rechte lijn scheidt die twee van de andere twee."
+        "antwoord": "De gele hoeken, (0, 1) en (1, 0), liggen schuin tegenover elkaar. Een neuron trekt één rechte lijn, en geen rechte lijn scheidt die twee van de andere twee."
       }
     ],
     "kern": "Eén neuron trekt één rechte lijn door het vierkant van de invoeren. Wat je met één lijn kunt scheiden (EN, OF) lukt, wat dat niet kan (XOR) lukt niet."
@@ -55,7 +55,7 @@
     "dia": 7,
     "slug": "zo-rekent-een-neuron",
     "titel": "Zo rekent een neuron",
-    "intro": "Een neuron is een klein rekenstukje dat twee getallen omzet in één nieuw getal, 0 of 1. Het maakt drie dingen: elke invoer maal zijn gewicht, alles optellen met de bias erbij, en kijken of de som groter is dan 0. Dit neuron heeft gewichten 1 en 1 en bias −1. Onder het plaatje staat de rekensom. Bedenk eerst zelf wat de uitvoer wordt en klik dan op **Volgende**. Daarna kun je andere invoeren proberen.",
+    "intro": "Dit neuron heeft gewichten 1 en 1 en bias −1. Onder het plaatje staat de rekensom. Bedenk eerst zelf de uitvoer en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Gewicht en bias",
@@ -72,26 +72,26 @@
     },
     "opdrachten": [
       {
-        "vraag": "Invoer 1 en 0. Reken zelf: maal de gewichten, tel op, doe de bias erbij. Wat is de som en wat de uitvoer?",
-        "antwoord": "1 · 1 + 1 · 0 + (−1) = 0. De som is 0 en de uitvoer is 0, want 0 is niet groter dan 0."
+        "vraag": "Invoer 1 en 0. Wat is de som, en wat is de uitvoer?",
+        "antwoord": "1 · 1 + 1 · 0 + (−1) = 0. De uitvoer is 0, want 0 is niet groter dan 0."
       },
       {
-        "vraag": "Probeer alle vier de invoeren: 0, 0 en 0, 1 en 1, 0 en 1, 1. Voor welke invoer is de uitvoer 1?",
-        "antwoord": "Alleen voor 1, 1: de som is dan 1 + 1 − 1 = 1, en dat is groter dan 0. Dit neuron geeft dus 1 als beide invoeren 1 zijn."
+        "vraag": "Probeer alle vier de invoeren. Bij welke invoer is de uitvoer 1?",
+        "antwoord": "Alleen bij 1 en 1: de som is dan 1 + 1 − 1 = 1. Dit neuron rekent dus EN."
       },
       {
         "vraag": "Wat is het verschil tussen de som en de uitvoer?",
         "antwoord": "De som kan elk getal zijn, de uitvoer is altijd 0 of 1. De uitvoer is alleen 1 als de som echt groter is dan 0."
       }
     ],
-    "kern": "Een neuron maakt drie dingen: invoer maal gewicht, optellen met de bias erbij, en kijken of de som groter is dan 0."
+    "kern": "Een neuron doet drie dingen: elke invoer keer zijn gewicht, alles optellen met de bias erbij, en kijken of de som groter is dan 0."
   },
   {
     "component": "NetwerkSpoor",
     "dia": 11,
     "slug": "een-netwerk-met-twee-lagen",
     "titel": "Een netwerk met twee lagen",
-    "intro": "Een neuraal netwerk bestaat uit neuronen die achter elkaar staan. De uitvoer van het ene neuron is de invoer van het volgende. Dit netwerk heeft drie neuronen: **h1** en **h2** zitten in een verborgen laag, het neuron **uit** combineert ze. Een neuron geeft 1 als invoer maal gewicht, plus de bias, groter is dan 0, en anders 0. Ga met **Volgende** door de rekensom. Daarna kun je andere invoeren proberen.",
+    "intro": "De uitvoer van **h1** en **h2** is de invoer van het neuron **uit**. h1 en h2 vormen de verborgen laag. Ga met **Volgende** door de rekensom en probeer daarna andere invoeren.",
     "begrippen": [
       {
         "term": "Gewicht en bias",
@@ -113,24 +113,24 @@
     "opdrachten": [
       {
         "vraag": "Invoer 1 en 0. Wat zijn h1, h2 en de uitvoer?",
-        "antwoord": "h1 = 1 (som 1), h2 = 0 (som 0, niet groter dan 0) en uit = 1 (som 1 · 1 + (−1) · 0 = 1). Dat is het goede XOR-antwoord."
+        "antwoord": "h1 = 1 (som 1), h2 = 0 (som 0) en uit = 1 (som 1 · 1 + (−1) · 0 = 1). Dat is het goede XOR-antwoord."
       },
       {
-        "vraag": "Probeer alle vier de invoeren en schrijf de uitvoer op. Welke tabel krijg je?",
-        "antwoord": "0, 0 geeft 0 en 0, 1 geeft 1 en 1, 0 geeft 1 en 1, 1 geeft 0. Dit is XOR, de puzzel die één neuron niet kon."
+        "vraag": "Probeer alle vier de invoeren. Welke tabel krijg je?",
+        "antwoord": "0, 1, 1, 0. Dat is XOR, wat één neuron niet kon."
       },
       {
-        "vraag": "Kijk bij 1 en 1 naar h1 en h2. Wat doen die twee, en wat doet uit met hun antwoord?",
-        "antwoord": "h1 is een OF-neuron (1) en h2 een EN-neuron (ook 1). Het laatste neuron trekt h2 van h1 af: 1 − 1 = 0. Twee lijnen waren nodig, en uit combineert ze."
+        "vraag": "Kijk bij invoer 1 en 1 naar h1 en h2. Wat doet uit met hun uitvoer?",
+        "antwoord": "h1 rekent OF en h2 rekent EN; allebei geven ze 1. Uit trekt h2 van h1 af: 1 − 1 = 0."
       }
     ],
-    "kern": "Eén lijn lukt niet, twee lijnen wel. In een netwerk met een verborgen laag is de uitvoer van een neuron de invoer van het volgende."
+    "kern": "Eén lijn lukt niet, twee lijnen wel. In een netwerk is de uitvoer van het ene neuron de invoer van het volgende."
   },
   {
     "component": "Xor3D",
     "slug": "een-verborgen-neuron",
     "titel": "Een verborgen neuron",
-    "intro": "XOR is een puzzel met twee invoeren die 0 of 1 zijn: de uitvoer moet 1 zijn als precies één invoer 1 is. De vier invoeren liggen op de grond: geel als XOR 1 geeft, donker als XOR 0 geeft. Eén neuron kan alleen één rechte scheiding trekken. Ga met **Volgende** door het verhaal: eerst draait een rechte scheiding rond, daarna geeft een extra neuron elk punt een derde getal. Sleep om te draaien. Met de schuifjes zet je zelf de gewichten en de bias; de tabel telt hoeveel punten goed zijn.",
+    "intro": "De vier invoeren liggen op de grond: geel als XOR 1 geeft, donker als XOR 0 geeft. Ga met **Volgende** door de stappen en sleep om te draaien. Met de schuifjes zet je zelf de gewichten en de bias.",
     "begrippen": [
       {
         "term": "Neuron",
@@ -144,34 +144,34 @@
     "stappen": 3,
     "opdrachten": [
       {
-        "vraag": "Zet het vinkje bij h uit en probeer met w1, w2 en b alle vier goed te krijgen. Wat is het beste dat je haalt?",
-        "antwoord": "3 van de 4. Er is geen rechte lijn met (0, 1) en (1, 0) aan de ene kant en (0, 0) en (1, 1) aan de andere: die twee paren liggen kruislings."
+        "vraag": "Zet het vinkje bij h uit. Probeer met w1, w2 en b alle vier goed te krijgen. Wat is het beste dat je haalt?",
+        "antwoord": "3 van de 4. Geen rechte lijn heeft (0, 1) en (1, 0) aan de ene kant en (0, 0) en (1, 1) aan de andere."
       },
       {
-        "vraag": "Welk punt gaat omhoog als h aan staat, en waarom alleen dat punt?",
-        "antwoord": "(1, 1). h is de uitvoer van het neuron EN: 1 + 1 − 1 = 1 is groter dan 0. Bij de andere drie is de som 0 of −1, dus h = 0."
+        "vraag": "Welk punt gaat omhoog als h aan staat?",
+        "antwoord": "(1, 1). h is de uitvoer van een EN-neuron: alleen bij (1, 1) is de som 1 + 1 − 1 = 1 groter dan 0."
       },
       {
-        "vraag": "Reken het vlak van stap 3 na voor (1, 1): x1 + x2 − 2·h − 0,5. Wat komt eruit, en wat is de uitvoer?",
-        "antwoord": "1 + 1 − 2 − 0,5 = −0,5. Dat is niet groter dan 0, dus de uitvoer is 0. Precies wat XOR wil."
+        "vraag": "Reken het vlak van stap 3 na voor (1, 1): x1 + x2 − 2 · h − 0,5. Wat is de uitvoer?",
+        "antwoord": "1 + 1 − 2 − 0,5 = −0,5. Dat is niet groter dan 0, dus de uitvoer is 0, precies wat XOR wil."
       },
       {
-        "vraag": "Zet w bij h op −3 in plaats van −2. Klopt het nog? En bij −1?",
-        "antwoord": "Bij −3 nog steeds 4 van de 4 (voor (1, 1): 2 − 3 − 0,5 = −1,5). Bij −1 niet: 2 − 1 − 0,5 = 0,5 geeft uitvoer 1 bij (1, 1), dus 3 van de 4."
+        "vraag": "Zet het gewicht bij h op −3 in plaats van −2. Klopt het nog? En bij −1?",
+        "antwoord": "Bij −3 wel: voor (1, 1) is het 2 − 3 − 0,5 = −1,5. Bij −1 niet: 2 − 1 − 0,5 = 0,5, dus (1, 1) geeft 1."
       },
       {
-        "vraag": "Draai het beeld zo dat je recht van boven kijkt. Wat zie je dan, en wat zegt dat over de tweede laag?",
-        "antwoord": "Van boven lijkt het weer het vierkant van de grond en lijkt het vlak een schuine strook. De derde richting (h) is wat het verschil maakt: de verborgen laag geeft de punten een nieuwe plek, en daar is één plat vlak wel genoeg."
+        "vraag": "Draai het beeld zo dat je recht van boven kijkt. Wat zie je?",
+        "antwoord": "Weer het vierkant, met het vlak als schuine strook. De derde richting, h, maakt het verschil: daar is één plat vlak wel genoeg."
       }
     ],
-    "kern": "Eén neuron scheidt met één rechte lijn, en dat lukt niet voor XOR. Een verborgen neuron geeft elk punt een extra getal. In die nieuwe ruimte scheidt één plat vlak de punten wel: zo rekent een netwerk met twee lagen."
+    "kern": "Eén neuron scheidt met één rechte lijn, en dat lukt niet voor XOR. Een verborgen neuron geeft elk punt een extra getal, en dan scheidt één plat vlak de punten wel."
   },
   {
     "component": "NetwerkSpoor",
     "dia": 13,
     "slug": "een-onbekend-netwerk-doorrekenen",
     "titel": "Een onbekend netwerk doorrekenen",
-    "intro": "Je kunt zien wat een netwerk van neuronen doet door voor elke invoer de uitvoer uit te rekenen. Een neuron geeft 1 als invoer maal gewicht, plus de bias, groter is dan 0, en anders 0. Dit netwerk heeft twee neuronen **h1** en **h2** in een verborgen laag en een neuron **uit**, met gewichten die je nog niet kent. Ga met **Volgende** door h1, h2 en de uitvoer. Probeer daarna alle vier de invoeren en bedenk wat het netwerk doet.",
+    "intro": "Een netwerk met h1 en h2 in de verborgen laag en een neuron **uit**, met andere gewichten. Ga met **Volgende** door de rekensom. Probeer daarna alle vier de invoeren en bedenk wat het netwerk doet.",
     "begrippen": [
       {
         "term": "Gewicht en bias",
@@ -192,14 +192,14 @@
         "antwoord": "h1: 1 · 0 + 1 · 0 + (−1) = −1, dus 0. h2: (−1) · 0 + (−1) · 0 + 1 = 1, dus 1. uit: 1 · 0 + 1 · 1 + 0 = 1, dus 1."
       },
       {
-        "vraag": "Vul de tabel in voor de andere drie invoeren. Wat krijg je?",
-        "antwoord": "0, 1 geeft 0 en 1, 0 geeft 0 en 1, 1 geeft 1. De uitvoer is 1 als de twee invoeren gelijk zijn en 0 als ze verschillen."
+        "vraag": "Reken de andere drie invoeren uit. Wanneer geeft het netwerk 1?",
+        "antwoord": "0, 1 geeft 0, 1, 0 geeft 0 en 1, 1 geeft 1. De uitvoer is 1 als de twee invoeren gelijk zijn."
       },
       {
-        "vraag": "Welke twee dingen controleren h1 en h2, en hoe zet uit ze om?",
-        "antwoord": "h1 controleert of beide invoeren 1 zijn, h2 of beide 0 zijn. Uit telt h1 en h2 op, en geeft 1 als een van de twee 1 is."
+        "vraag": "Wat controleren h1 en h2?",
+        "antwoord": "h1 controleert of beide invoeren 1 zijn, h2 of beide 0 zijn. Uit geeft 1 als een van de twee 1 is."
       }
     ],
-    "kern": "Wat een netwerk doet, zie je door voor alle invoeren de uitvoer uit te rekenen. Elk neuron heeft een eenvoudige taak, samen doen ze meer."
+    "kern": "Wat een netwerk doet, zie je door voor alle invoeren de uitvoer uit te rekenen. Elk neuron doet iets eenvoudigs; samen doen ze meer."
   }
 ]

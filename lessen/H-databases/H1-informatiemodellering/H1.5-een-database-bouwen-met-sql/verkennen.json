@@ -5,23 +5,44 @@
     "slug": "create-insert-en-select",
     "titel": "CREATE, INSERT en SELECT",
     "begrippen": [
-      { "term": "SQL", "uitleg": "De taal waarmee je met een database praat. Je typt een opdracht en de database voert die uit." },
-      { "term": "Primaire sleutel", "uitleg": "Een kolom waarin elke waarde maar één keer voorkomt, zodat je elke rij precies één keer terugvindt." },
-      { "term": "Type", "uitleg": "Het soort waarde dat in een kolom mag staan. INTEGER is een heel getal, TEXT is tekst." }
+      {
+        "term": "SQL",
+        "uitleg": "De taal waarmee je met een database praat. Je typt een opdracht en de database voert die uit."
+      },
+      {
+        "term": "Primaire sleutel",
+        "uitleg": "Een kolom waarin elke waarde maar één keer voorkomt, zodat je elke rij precies één keer terugvindt."
+      },
+      {
+        "term": "Type",
+        "uitleg": "Het soort waarde dat in een kolom mag staan. INTEGER is een heel getal, TEXT is tekst."
+      }
     ],
-    "intro": "Een database bouw je met opdrachten in een taal die SQL heet. Je maakt eerst een tabel, zet er rijen in en leest ze daarna terug. Links zie je de opdrachten die al zijn getypt, de laatste is geel. Rechts zie je de tabel zoals die er na die opdracht uitziet. Klik op **Volgende** om de opdrachten één voor één uit te voeren.",
+    "intro": "Links staan de SQL-opdrachten, de nieuwste gemarkeerd. Rechts zie je de tabel zoals die er na die opdracht uitziet. Klik op **Volgende** om de opdrachten één voor één uit te voeren.",
     "onderschriften": [
-      "Een lege database. Links komen de opdrachten te staan die je typt, rechts de tabellen die daarvan ontstaan.",
-      "CREATE TABLE maakt de tabel boeken met drie kolommen: boek_id (een heel getal en de sleutel), titel en schrijver (tekst). De kop is geel, want de tabel is net gemaakt. Er staan nog geen rijen in.",
-      "INSERT INTO zet één rij in de tabel: boek 1, De Gouden Kaart van Mila Vos. De waarden na VALUES staan in dezelfde volgorde als de kolommen. De nieuwe rij is geel.",
+      "Een lege database. Links komen de opdrachten, rechts de tabellen die ze maken.",
+      "CREATE TABLE maakt de tabel boeken met drie kolommen: boek_id (een heel getal en de sleutel), titel en schrijver (tekst). De kop is gemarkeerd, want de tabel is net gemaakt. Er staan nog geen rijen in.",
+      "INSERT INTO zet één rij in de tabel: boek 1, De Gouden Kaart van Mila Vos. De waarden na VALUES staan in dezelfde volgorde als de kolommen. De nieuwe rij is gemarkeerd.",
       "Een tweede INSERT INTO zet boek 2 erbij: Nachtvlucht van Joris Kok. De tabel heeft nu twee rijen.",
       "SELECT * FROM boeken leest de tabel terug. De ster betekent alle kolommen. De uitkomst toont de twee rijen die je erin zette."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: heeft de tabel direct na CREATE TABLE al rijen? Klik naar de eerste opdracht.", "antwoord": "Nee. CREATE TABLE maakt alleen de lege tabel met kolommen. Rijen komen er pas met INSERT INTO bij." },
-      { "vraag": "Welke kolom is de primaire sleutel van boeken, en welk type heeft titel?", "antwoord": "boek_id is de sleutel (PRIMARY KEY), titel is TEXT." },
-      { "vraag": "In de tweede INSERT staat (2, 'Nachtvlucht', 'Joris Kok'). Welke waarde hoort bij welke kolom?", "antwoord": "2 hoort bij boek_id, Nachtvlucht bij titel en Joris Kok bij schrijver. De volgorde van de waarden is de volgorde van de kolommen." },
-      { "vraag": "Hoeveel rijen toont de laatste SELECT, en waarom precies zoveel?", "antwoord": "Twee: er zijn twee INSERT-opdrachten uitgevoerd, dus er staan twee rijen in de tabel." }
+      {
+        "vraag": "Heeft de tabel direct na CREATE TABLE al rijen? Voorspel eerst en klik dan naar de eerste opdracht.",
+        "antwoord": "Nee. CREATE TABLE maakt alleen de lege tabel met kolommen. Rijen komen er pas met INSERT INTO bij."
+      },
+      {
+        "vraag": "Welke kolom is de primaire sleutel van boeken?",
+        "antwoord": "boek_id: daar staat PRIMARY KEY achter."
+      },
+      {
+        "vraag": "In de tweede INSERT staat (2, 'Nachtvlucht', 'Joris Kok'). Welke waarde hoort bij welke kolom?",
+        "antwoord": "2 hoort bij boek_id, Nachtvlucht bij titel en Joris Kok bij schrijver. De volgorde van de waarden is de volgorde van de kolommen."
+      },
+      {
+        "vraag": "Hoeveel rijen toont de laatste SELECT? Leg uit waarom.",
+        "antwoord": "Twee: er zijn twee INSERT-opdrachten uitgevoerd, dus er staan twee rijen in de tabel."
+      }
     ],
     "kern": "CREATE TABLE maakt de lege tabel, INSERT INTO zet er rijen in en SELECT leest ze terug."
   },
@@ -31,10 +52,16 @@
     "slug": "sql-foutmeldingen",
     "titel": "SQL-foutmeldingen",
     "begrippen": [
-      { "term": "SQL", "uitleg": "De taal waarmee je met een database praat. Je typt een opdracht en de database voert die uit." },
-      { "term": "Kolom", "uitleg": "Eén soort gegeven in een tabel, zoals de naam of de klas." }
+      {
+        "term": "SQL",
+        "uitleg": "De taal waarmee je met een database praat. Je typt een opdracht en de database voert die uit."
+      },
+      {
+        "term": "Kolom",
+        "uitleg": "Eén soort gegeven in een tabel, zoals de naam of de klas."
+      }
     ],
-    "intro": "Als een SQL-opdracht niet kan, voert de database hem niet uit. Je krijgt dan een foutmelding die zegt wat er mis is. Zo'n melding is een hulpmiddel: er staat vaak precies in waar het misging. Links zie je de opdrachten, rechts de tabellen. Klik op **Volgende** en lees bij elke fout wat de database zegt.",
+    "intro": "Kan een SQL-opdracht niet, dan voert de database hem niet uit en krijg je een foutmelding. Die zegt wat er mis is. Klik op **Volgende** en lees bij elke fout wat de database zegt.",
     "onderschriften": [
       "De database heeft een tabel klassen met twee rijen. De tabel leden bestaat nog niet.",
       "Je probeert een lid in de tabel leden te zetten, maar die tabel bestaat niet. De database zegt: no such table: leden (die tabel bestaat niet). Er verandert niets.",
@@ -43,10 +70,22 @@
       "Nu passen de drie waarden bij de drie kolommen: lid 1, Sam, klas 4H. De opdracht lukt, en de tabel leden heeft één rij."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: wat zegt de database als je een rij zet in een tabel die nog niet bestaat? Klik naar de eerste opdracht.", "antwoord": "no such table: leden. De tabel bestaat niet, dus de rij komt er niet in." },
-      { "vraag": "Hoe los je die eerste fout op?", "antwoord": "Maak eerst de tabel met CREATE TABLE. Daarna kan INSERT INTO werken." },
-      { "vraag": "De tweede INSERT geeft de fout 2 values for 3 columns. Wat is er mis en hoe herstel je het?", "antwoord": "Er staan drie kolommen maar twee waarden. Voeg de derde waarde toe, hier de klas '4H'." },
-      { "vraag": "Verandert er iets in de tabellen als een opdracht een fout geeft?", "antwoord": "Nee. In beide fouten blijven de tabellen zoals ze waren." }
+      {
+        "vraag": "Wat zegt de database als je een rij zet in een tabel die nog niet bestaat? Voorspel eerst en klik dan naar de eerste opdracht.",
+        "antwoord": "no such table: leden. De tabel bestaat niet, dus de rij komt er niet in."
+      },
+      {
+        "vraag": "Hoe los je die eerste fout op?",
+        "antwoord": "Maak eerst de tabel met CREATE TABLE. Daarna kan INSERT INTO werken."
+      },
+      {
+        "vraag": "De tweede INSERT geeft 2 values for 3 columns. Hoe herstel je dat?",
+        "antwoord": "Er staan drie kolommen maar twee waarden. Voeg de derde waarde toe, hier de klas '4H'."
+      },
+      {
+        "vraag": "Verandert er iets in de tabellen als een opdracht een fout geeft?",
+        "antwoord": "Nee. Na beide fouten blijven de tabellen zoals ze waren."
+      }
     ],
     "kern": "Een foutmelding zegt wat er mis is, bijvoorbeeld een tabel die niet bestaat of een verkeerd aantal waarden. De opdracht wordt dan niet uitgevoerd."
   },
@@ -56,21 +95,39 @@
     "slug": "join",
     "titel": "Tabellen samenvoegen met JOIN",
     "begrippen": [
-      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer van een rij in een andere tabel. In uitleningen wijst boek_id naar een rij in boeken." },
-      { "term": "SQL", "uitleg": "De taal waarmee je met een database praat. Je typt een opdracht en de database voert die uit." }
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een kolom met het nummer van een rij in een andere tabel. In uitleningen verwijst boek_id naar een rij in boeken."
+      },
+      {
+        "term": "SQL",
+        "uitleg": "De taal waarmee je met een database praat. Je typt een opdracht en de database voert die uit."
+      }
     ],
-    "intro": "Een database bewaart elk gegeven maar één keer, verdeeld over tabellen die met nummers naar elkaar wijzen. Met JOIN voeg je tabellen weer samen, zodat je alles bij elkaar ziet. In dit voorbeeld heeft een schoolbieb vier tabellen: uitleningen (met lid_id en boek_id), leden (met naam en klas), klassen (met mentor) en boeken (met titel en schrijver). Klik op **Volgende** om de opdracht te zien en dan de uitkomst.",
+    "intro": "Een schoolbieb heeft vier tabellen: uitleningen, leden, klassen en boeken. Met JOIN zet je ze weer aan elkaar. Klik op **Volgende** om eerst de opdracht en dan de uitkomst te zien.",
     "onderschriften": [
-      "Een schoolbieb met vier tabellen: uitleningen, leden, klassen en boeken. Ze wijzen met nummers en namen naar elkaar. Je wilt de uitleningen met alle gegevens weer bij elkaar zien.",
+      "Een schoolbieb met vier tabellen: uitleningen, leden, klassen en boeken. Ze verwijzen met nummers en namen naar elkaar. Je wilt de uitleningen met alle gegevens weer bij elkaar zien.",
       "Dit is de opdracht. SELECT noemt de kolommen die je wilt zien. FROM uitleningen is de eerste tabel. Elke JOIN ... ON voegt een tabel toe: rijen horen bij elkaar waar de twee kolommen na ON dezelfde waarde hebben. ORDER BY zet de rijen op uitleen_id.",
       "De uitkomst heeft 10 rijen: één per uitlening. Elke rij toont de naam, de klas, de mentor, de titel, de schrijver en de datum bij elkaar, uit vier tabellen gehaald."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel rijen heeft de uitkomst? Klik daarna naar de uitkomst.", "antwoord": "10. Er zijn tien uitleningen, en elke uitlening hoort bij precies één lid en één boek." },
-      { "vraag": "Uit welke tabel komt de kolom mentor?", "antwoord": "Uit klassen. Het is de kolom mentor in de tabel klassen." },
-      { "vraag": "Welke kolommen vergelijkt de tweede JOIN, en waarom?", "antwoord": "leden.klas en klassen.klas. Zo hoort elk lid bij de mentor van zijn klas." },
-      { "vraag": "Sam staat in de uitkomst meer dan één keer. Waarom is dat goed?", "antwoord": "Sam leende meer dan één boek en elke uitlening is een rij. Zijn naam staat maar één keer in de tabel leden, maar de JOIN zet hem bij elke uitlening." }
+      {
+        "vraag": "Hoeveel rijen heeft de uitkomst? Voorspel eerst en klik dan naar de uitkomst.",
+        "antwoord": "10. Er zijn tien uitleningen, en elke uitlening hoort bij precies één lid en één boek."
+      },
+      {
+        "vraag": "Uit welke tabel komt de kolom mentor?",
+        "antwoord": "Uit klassen. Het is de kolom mentor in de tabel klassen."
+      },
+      {
+        "vraag": "Welke kolommen vergelijkt de tweede JOIN?",
+        "antwoord": "leden.klas en klassen.klas. Zo hoort elk lid bij de mentor van zijn klas."
+      },
+      {
+        "vraag": "Sam staat in de uitkomst meer dan één keer. Waarom is dat goed?",
+        "antwoord": "Sam leende meer dan één boek en elke uitlening is een rij. Zijn naam staat maar één keer in de tabel leden, maar de JOIN zet hem bij elke uitlening."
+      }
     ],
-    "kern": "Met JOIN ... ON voeg je tabellen samen op de kolommen die naar elkaar wijzen. Zo staat elk gegeven in de database één keer, en zie je het toch weer bij elkaar."
+    "kern": "Met JOIN ... ON zet je tabellen aan elkaar op de kolommen die naar elkaar verwijzen. Zo staat elk gegeven één keer in de database, en zie je het toch bij elkaar."
   }
 ]

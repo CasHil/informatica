@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een brief van een gemeente (verzonnen) waar bij elke klik één antwoord op een vraag van de burger
+ * Een brief van een gemeente waar bij elke klik één antwoord op een vraag van de burger
  * bijkomt. De vier vragen staan links; ze worden afgevinkt naarmate de brief ze beantwoordt.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de slide.
  */
@@ -37,11 +37,11 @@ const regels = [
 <style>
 .br { display: grid; grid-template-columns: 260px 1fr; gap: 24px; margin-top: 6px; }
 .br-vragen { display: flex; flex-direction: column; gap: 10px; }
-.br-vraag { font-size: 21px; font-weight: 700; color: #625F55; border: 2px dashed #625F55; border-radius: var(--r-sm); padding: 8px 12px; }
+.br-vraag { font-size: 21px; font-weight: 700; color: #5F5D84; border: 2px dashed #5F5D84; border-radius: var(--r-sm); padding: 8px 12px; }
 .br-vraag.is-ja { color: var(--c-forest); border: 2px solid var(--c-forest); }
 .br-vraag.is-nu { background: var(--c-forest); color: var(--c-cream); }
 .br-vink { display: inline-block; width: 28px; }
-.br-brief { background: #EDE5D0; border-radius: var(--r-sm); padding: 14px 20px; }
+.br-brief { background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 20px; }
 .br-r { font-size: 20px; line-height: 1.3; margin: 0 0 10px; }
 .br-nieuw { border-left: 5px solid var(--c-forest); padding-left: 10px; animation: br-in 0.3s ease both; }
 @keyframes br-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

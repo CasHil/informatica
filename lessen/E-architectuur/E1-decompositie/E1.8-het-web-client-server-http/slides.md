@@ -139,7 +139,7 @@ clicks: 5
 UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: de opbouw van verzoek en antwoord. Bij elke klik wijs ik één ding aan.
 Klik 1: "De browser stuurt een verzoek." Klik 2: "Drie dingen: GET is de methode, wat wil ik. /over.html is het pad, welke pagina. Host is de computer." Klik 3: "Het antwoord." Klik 4: "De eerste regel, de statusregel. 200 betekent gelukt." Klik 5: "Daaronder wat de server nog meer weet, en na de lege regel de pagina zelf."
 Bewust nog niet: andere methoden dan GET, cookies, wat de rest van de kopregels doet.
-Let op: de pagina /over.html is verzonnen, het voorbeeld van vorige slide was de voorpagina.
+Let op: /over.html is een voorbeeldpagina; op de vorige slide ging het om de voorpagina.
 -->
 
 ---
@@ -314,14 +314,14 @@ Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 2, 3, 4
-- Vwo: 2, 3, 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 2, 3 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 3e of 6. Ik kijk mee.
+Klaar? Opdracht 3e of 6.
 
 </div>
 
@@ -329,7 +329,7 @@ Klaar? Opdracht 3e of 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3e of 6).
+Ik zeg wat er op de slide staat en wijs de timer aan.
 Opdracht 2 tot en met 4 kunnen op papier. Opdracht 6 (ontwikkelaarstools) en 7 (Python) hebben een computer nodig: dat is huiswerk of voor wie klaar is.
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
 -->
