@@ -367,13 +367,13 @@ Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het pa
 # Nu jij: werk zelfstandig verder op het werkblad
 
 - Havo: opdracht 2 en 3
-- Vwo: opdracht 3, 4a, 4b, 4c
+- Vwo: opdracht 3 en 4a tot en met 4c
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 4d en 4e.
+Klaar? Maak opdracht 4d en 4e.
 
 </div>
 
@@ -381,9 +381,9 @@ Klaar? Opdracht 4d en 4e.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 4 en 5 goed gingen. Anders loop ik eerst het postcodepatroon deel voor deel na op het bord en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4d en 4e).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4d en 4e).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
-Huiswerk havo: opdracht 4a tot en met 4c en 5a. Huiswerk vwo: opdracht 2, 4d en 5. Opdracht 6 is extra voor vwo.
+Huiswerk havo: opdracht 4a tot en met 4c, 5a en 5b. Huiswerk vwo: opdracht 2, 4d en 5. Opdracht 6 is extra voor vwo.
 -->
 
 ---
