@@ -24,7 +24,7 @@ Eigen groepsnamen als "meelezen", "vervalst" en "stuk" zijn goed. Groepen op een
 | Hacker verandert openingstijden | integriteit | toepassingslaag (de site zelf) |
 | Programma versleutelt alle bestanden | beschikbaarheid | logische laag (het programma draait op het besturingssysteem en pakt de bestanden af) |
 
-Bij het derde geval is toepassingslaag ook te verdedigen: het is zelf een programma. De les kiest voor logische laag omdat het schadelijke programma het besturingssysteem en de bestanden aanpakt, niet de app waar de gebruiker mee werkt. Accepteer toepassingslaag als de leerling het goed beargumenteert.
+Bij het derde geval is toepassingslaag ook te verdedigen: het is zelf een programma. De les kiest de logische laag, omdat het programma het besturingssysteem en de bestanden aanpakt. Keur toepassingslaag goed als de leerling het goed uitlegt.
 
 ## Opdracht 2
 
@@ -50,7 +50,7 @@ Veelgemaakte fouten:
 
 **a.** (T2) Open antwoord. Controleer of het geval een duidelijke eigenschap heeft, of de laag klopt en of er geen echte namen of gegevens in staan.
 
-**b.** (T1) De ander schrijft eigenschap, laag en één zin waarom; vergelijk met de bedoeling van de maker.
+**b.** (T1) De buur schrijft eigenschap, laag en één zin waarom. Vergelijk met wat de maker bedoelde.
 
 **c.** (I) Een verschil komt meestal doordat het geval meer dan één eigenschap raakt. Dat is geen fout; laat beide opschrijven.
 
@@ -64,9 +64,9 @@ Veelgemaakte fouten:
 | logische laag | bij de start van de verkoop komen zoveel bezoekers dat de site vastloopt | beschikbaarheid | overbelasting |
 | fysieke laag | de laptop van de penningmeester met de gegevens wordt gestolen | vertrouwelijkheid | diefstal of verlies |
 
-**b.** (I) Open antwoord. Een goede onderbouwing noemt wat het schoolfeest nodig heeft (bijvoorbeeld "bij de start van de verkoop moet de site het doen, dus beschikbaarheid") of wat de schade is als het misgaat. Let op: "de ergste" hangt af van de context.
+**b.** (I) Open antwoord. Een goede onderbouwing noemt wat het schoolfeest nodig heeft (bijvoorbeeld "bij de start van de verkoop moet de site het doen, dus beschikbaarheid") of wat de schade is als het misgaat. Wat het ergst is, hangt af van de situatie.
 
-**c.** (I) Voorbeeld: elke bezoeker elke keer laten inloggen met een code per sms maakt de site veiliger, maar bezoekers zonder bereik komen er niet meer in en bij veel verkeer duurt het langer: minder beschikbaar. Afweging: kies de zwaarte van het slot naar wat er te verliezen valt.
+**c.** (I) Voorbeeld: elke keer inloggen met een code per sms maakt de site veiliger. Maar wie geen bereik heeft, komt er niet meer in: minder beschikbaar. Afweging: maak het slot zo zwaar als past bij wat er te verliezen valt.
 
 ## Opdracht 5
 
@@ -76,13 +76,15 @@ Veelgemaakte fouten:
 
 **a.** (R) Onloochenbaarheid: de klant kan niet ontkennen dat hij de bestelling deed. De winkel kan de bestelling met een digitale handtekening of een inlogregistratie met tijdstip bewaren.
 
-**b.** (T1) Phishing. De vertrouwelijkheid kan geraakt worden (je bankgegevens komen bij een vreemde). Niet op de link klikken, de afzender controleren en de webshop of bank zelf openen.
+**b.** (T1) Phishing. Het kan de vertrouwelijkheid raken: je bankgegevens komen bij een vreemde.
+
+**c.** (T1) Niet op de link klikken. Controleer de afzender, en open de site van de bezorger of je bank zelf.
 
 ## Exit-ticket
 
 1. (T1, doel 1) Vertrouwelijkheid. (Wie het niet mag, ziet de adressen. Er is niets veranderd en de beheerder kan er nog bij.)
 2. (T2, doel 2 en 3) Fysieke laag, beschikbaarheid. In één zin: "De server is hardware en is weg, dus fysieke laag; niemand komt er meer bij, dus beschikbaarheid."
-3. Open, geen label; gebruik de antwoorden voor het begin van E2.2.
+3. Eigen antwoord, zonder label. Gebruik de antwoorden voor het begin van E2.2.
 
 Veelgemaakte fouten: bij 1 "integriteit" omdat de lezer "bij iets komt waar hij niet bij hoort": er is niets veranderd. Bij 2 "logische laag" omdat het om een server gaat: een server is hardware met software erop, en het water raakt de hardware.
 

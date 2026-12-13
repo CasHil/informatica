@@ -2,31 +2,31 @@
   {
     "component": "Gevallen",
     "slug": "drie-beveiligingsdoelen",
-    "titel": "Drie beveiligingsdoelen",
-    "intro": "Wat er met gegevens en computers mis kan gaan, lijkt eindeloos, maar valt in drie soorten uiteen. Je ziet zes gevallen waarin iets misging. Bedenk bij elk geval eerst zelf wat er misging. Klik daarna op **Volgende**: eerst vallen de gevallen uiteen in drie groepen, dan krijgen de groepen een naam en daarna zie je op welke laag van de computer het misging.",
+    "titel": "Drie eigenschappen van veilige gegevens",
+    "intro": "Hier staan zes gevallen waarin iets misging. Bedenk eerst zelf welke bij elkaar horen. Klik daarna op **Volgende**: de gevallen vallen in drie groepen, de groepen krijgen een naam en je ziet op welke laag het misging.",
     "props": {
       "begin": 0
     },
     "stappen": 5,
     "opdrachten": [
       {
-        "vraag": "Kijk naar de zes gevallen bij het begin. Wat gaat er bij elk geval mis? Bedenk drie groepen en klik dan op **Volgende**.",
+        "vraag": "Kijk naar de zes gevallen. Verdeel ze in drie groepen en klik dan op **Volgende**.",
         "antwoord": "Drie soorten: iemand ziet iets wat geheim hoort te zijn, iets is veranderd en klopt niet meer, of iets werkt niet meer. Elke groep heeft twee gevallen."
       },
       {
-        "vraag": "Een 4 wordt een 8 in het cijferprogramma. Bij welke groep hoort dat, en bij welke laag?",
+        "vraag": "Een 4 wordt een 8 in het cijferprogramma. Bij welke groep en welke laag hoort dat?",
         "antwoord": "Integriteit (de gegevens kloppen niet meer) en de toepassingslaag, want het gaat mis in het programma zelf. Hetzelfde geldt voor de trui van 1 euro in plaats van 49."
       },
       {
-        "vraag": "Klik naar stap 3. Welke vakken zijn nog leeg? Bedenk eerst zelf voorbeelden en klik dan naar stap 5.",
-        "antwoord": "Vier vakken zijn leeg: integriteit op de fysieke laag (een vreemde steekt een eigen stick in de kassa), integriteit op de logische laag (een pakketje wordt onderweg veranderd), vertrouwelijkheid op de toepassingslaag (door een fout ziet Sam andermans gegevens) en beschikbaarheid op de toepassingslaag (een fout laat de app steeds vastlopen)."
+        "vraag": "Ga naar stap 3. Bedenk voor elk leeg vak een voorbeeld, en ga dan naar stap 5.",
+        "antwoord": "Bijvoorbeeld: een vreemde stick in de kassa (integriteit, fysiek), een pakketje dat onderweg verandert (integriteit, logisch), een fout waardoor Sam andermans gegevens ziet (vertrouwelijkheid, toepassing) en een app die steeds vastloopt (beschikbaarheid, toepassing)."
       },
       {
-        "vraag": "Een kat trekt de stekker uit de server van een webwinkel. Welk doel is geraakt, en op welke laag?",
+        "vraag": "Een kat trekt de stekker uit de server van een webwinkel. Welke eigenschap is geraakt, en op welke laag?",
         "antwoord": "Beschikbaarheid, op de fysieke laag. De klanten kunnen niet meer bij de winkel, en de oorzaak zit in de hardware."
       }
     ],
-    "kern": "Wat er mis kan gaan met gegevens is in drie soorten te verdelen: vertrouwelijkheid, integriteit en beschikbaarheid. Elke soort kan op elke laag misgaan, van de toepassing tot de hardware.",
+    "kern": "Wat er mis kan gaan met gegevens, valt in drie soorten: vertrouwelijkheid, integriteit en beschikbaarheid. Elke soort kan op elke laag misgaan.",
     "begrippen": [
       {
         "term": "Vertrouwelijkheid",
