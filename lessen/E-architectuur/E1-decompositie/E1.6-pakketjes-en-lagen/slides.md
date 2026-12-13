@@ -270,9 +270,9 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:32). Werkblad opdracht 1.
-Ik doe regel 1, hardop: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
-Wij doen regel 2 en 3: de klas zegt het antwoord en ik klik en schrijf. Bij regel 3: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
-Jij doet regel 4 op de volgende slide met een wisbordje (controle 4). Daarna werkblad opdracht 1e en 1f en rondlopen.
+Ik doe situatie 1, hardop: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
+Wij doen situatie 2 en 3: de klas zegt het antwoord en ik klik en schrijf. Bij situatie 3: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
+Jij doet situatie 4 op de volgende slide met een wisbordje (controle 4). Daarna situatie 5 en 6 alleen.
 -->
 
 ---
@@ -291,21 +291,21 @@ Goed is D: het gaat om de stap over één wifi- of kabelverbinding.
 Wie A kiest, denkt aan wat er op het scherm komt, niet aan wat het pakketje doet.
 Wie B kiest, denkt aan het knippen en tellen. Dat was de vorige stap.
 Wie C kiest, denkt aan de route: internet kiest welke weg, verbinding brengt het één stap verder.
-Ik begin pas met het zelfstandig werken als ongeveer 80% het goed heeft. Anders doe ik opdracht 1e en 1f eerst klassikaal en kort ik het zelfstandig werken met twee minuten in.
+Ik begin pas met het zelfstandig werken als ongeveer 80% het goed heeft. Anders doe ik situatie 5 en 6 eerst klassikaal en kort ik het zelfstandig werken met twee minuten in.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 1e, 1f, 2, 3
-- Vwo: 2, 3, 4
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 1 afmaken, 2 en 3
+- Vwo: opdracht 2, 3 en 4
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Havo opdracht 4, vwo 5.
+Klaar? Opdracht 4 of 7. Thuis: opdracht 5, vwo ook 6.
 
 </div>
 
@@ -313,8 +313,8 @@ Klaar? Havo opdracht 4, vwo 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 5).
-Wie bij de wisbordjes twijfelde, werkt eerst met mij aan opdracht 1e. Daarna loop ik rond en vraag ik bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
+Ik zeg wat er op de slide staat en wijs de timer aan.
+Wie bij de wisbordjes twijfelde, werkt eerst met mij aan situatie 5 en 6 van opdracht 1. Daarna loop ik rond en vraag ik bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14).
 -->
 

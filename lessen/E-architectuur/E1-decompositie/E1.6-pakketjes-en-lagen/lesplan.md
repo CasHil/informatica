@@ -12,205 +12,173 @@
 | **Volgende les** | E1.7 Het internet: adressen, namen en routes |
 | **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), het besturingssysteem als software in de logische laag (E1.4), een lijst met genummerde onderdelen waarin je ziet dat er één mist (algemene kennis, geen les) |
 
-**Aansluiting op de buren.** E1.1 heeft de drie lagen ingevoerd met precies deze woorden en op slide 5 gezegd dat er "andere indelingen in lagen" bestaan. Ik gebruik vandaag de vier netwerklagen toepassing, transport, internet en verbinding en leg ze naast de drie lagen van E1.1 zonder ze te vermengen. E1.5 eindigt met de vooruitblik "een bericht van jouw computer naar een andere computer, met papieren pakketjes". E1.7 neemt van deze les over: het pakketje met buitenkant (Aan, Van, stuknummer), "router" als woord voor een tussenstation, en de ophaalvraag "wat moest buiten op elk pakketje staan?" (goed: voor wie het is en van wie, plus het stuknummer); E1.8 gebruikt de vier netwerklagen. Ik leer hier geen echte adressen, namen of routes: tussenstations kiezen in het spel zelf een buur. De woorden protocol, DNS, IP en HTTP komen niet voor.
+E1.1 zei al dat er andere indelingen in lagen bestaan; vandaag komen de vier netwerklagen: toepassing, transport, internet, verbinding. Leg ze naast de drie lagen van E1.1, maar meng ze niet. E1.7 bouwt verder op het pakketje met buitenkant en het woord router. Echte adressen, DNS en HTTP komen nog niet voor.
 
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. **uitleggen** waarom een bericht in genummerde pakketjes met Aan en Van door een netwerk gaat (begrijpen). Je laat het zien door op te schrijven wat Aan, Van en het stuknummer elk oplossen;
-2. **beschrijven** wat de ontvanger doet bij een verloren pakketje of een verkeerde volgorde (begrijpen). Je laat het zien door bij "pakketje 2 van 5 mist" op te schrijven wat de ontvanger doet;
-3. de vier netwerklagen **noemen** (toepassing, transport, internet, verbinding) en bij een klus de juiste laag aanwijzen (onthouden). Je laat het zien door de vier lagen met elk één klus op te schrijven en bij een situatie de laag te kiezen.
+1. **uitleggen** waarom een bericht in genummerde pakketjes met Aan en Van door een netwerk gaat (begrijpen). Je laat het zien door op te schrijven wat Aan, Van en het stuknummer elk oplossen.
+2. **beschrijven** wat de ontvanger doet bij een verloren pakketje of een verkeerde volgorde (begrijpen). Je laat het zien door bij "stuk 2 van 5 mist" op te schrijven wat de ontvanger doet.
+3. de vier netwerklagen **noemen** en bij een klus de juiste laag aanwijzen (onthouden). Je laat het zien door de vier lagen met elk één klus op te schrijven en bij een situatie de laag te kiezen.
 
-Waarom dit ertoe doet: elke foto, elk bericht en elke video die je ontvangt is eerst in stukjes door het netwerk gegaan. Wie dat snapt, snapt ook waarom beeld soms hapert en waarom een foto toch heel aankomt.
-
-De doelen komen op slide 7, na het spel. Dat is een bewuste keuze: de leerlingen ontdekken eerst zelf dat een stukje een buitenkant nodig heeft en dat de ontvanger een gemist stuk opnieuw moet vragen. Daarna geef ik het een naam en zeg ik wat ze ermee gaan kunnen. De slide toont per doel het werkwoord en het criterium.
+De doelen komen pas op slide 7, na het spel: de klas ontdekt eerst zelf dat een stukje een buitenkant nodig heeft.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over de drie lagen | Schrijft een letter, steekt het bordje op |
-| 0:04 | Ontdekken, ronde 1 | 3 | Deelt kaarten en strookjes uit, laat spelen zonder in te grijpen | Speelt in een groepje van zeven, strookjes met alleen woorden |
-| 0:07 | Ontdekken, ronde 2 | 4 | Geeft nieuwe strookjes en laat de buitenkant bedenken, speelt storm | Bedenkt de buitenkant, vraagt een gemist stuk opnieuw |
-| 0:12 | Ontdekken, nabespreking | 5 | Schrijft op het bord wat de groepjes noemen | Zegt wat er op de buitenkant stond en waarom |
-| 0:13 | De naam | 6 | Noemt pakketje en router | Schrijft de twee woorden op |
-| 0:14 | Leerdoelen | 7 | Benoemt de drie doelen en het waarom | Luistert |
-| 0:15 | Uitleg stap 1: de buitenkant | 8, 9 | Laat de buitenkant opbouwen, wisbordvraag | Voorspelt, antwoordt op controle 1 |
-| 0:19 | Uitleg stap 2: eigen weg, verlies | 10, 11 | Laat vier pakketjes door het netwerk reizen, wisbordvraag | Voorspelt, antwoordt op controle 2 |
-| 0:23 | Voordoen | 12 | Denkt hardop bij het in elkaar zetten van de zin | Kijkt, zegt de volgende stap mee |
-| 0:26 | Uitleg stap 3: vier lagen | 13, 14 | Laat de lagen als dozen in dozen zien, wisbordvraag | Voorspelt, antwoordt op controle 3 |
-| 0:29 | Uitleg stap 4: vijf en zeven lagen | 15 | Laat vier, vijf en zeven lagen naast elkaar zien | Zegt welke laag gesplitst wordt |
-| 0:31 | Begeleide inoefening | 16, 17 | Ik doe, wij doen, jij doet met situaties | Werkblad opdracht 1, controle 4 |
-| 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij de twijfelaars | Werkblad, eigen route |
-| 0:46 | Afsluiting | 19, 20 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over de drie lagen | Schrijft een letter op |
+| 0:04 | Ontdekken | 3 tot 6 | Leidt het pakketjesspel in twee rondes | Speelt in groepjes van zeven |
+| 0:14 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
+| 0:15 | Uitleg: de buitenkant | 8 en 9 | Bouwt de buitenkant op, wisbordvraag | Voorspelt, schrijft een letter op |
+| 0:19 | Uitleg: eigen weg, verlies | 10 en 11 | Laat vier pakketjes reizen, wisbordvraag | Voorspelt, schrijft een letter op |
+| 0:23 | Voordoen | 12 | Zet hardop de zin in elkaar | Zegt de volgende stap mee |
+| 0:26 | Uitleg: vier lagen | 13 en 14 | Laat de lagen als dozen in dozen zien, wisbordvraag | Schrijft een letter op |
+| 0:29 | Uitleg: vijf en zeven lagen | 15 | Zet drie modellen naast elkaar | Zegt welke laag gesplitst wordt |
+| 0:31 | Begeleide inoefening | 16 en 17 | Doet situatie 1 voor, laat dan los | Werkblad opdracht 1 |
+| 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
+| 0:46 | Afsluiting | 19 en 20 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is stap 1 (slide 8) of stap 2 (slide 10): ongeveer 3 minuten, daarna doet de klas steeds iets (een wisbordvraag).
+Het langste stuk uitleg achter elkaar duurt ongeveer 3 minuten (slide 8 of 10); daarna doet de klas steeds iets.
 
-Tijden bij elkaar: 4 (voorkennis) + 3 (ronde 1) + 5 (ronde 2) + 1 (nabespreking) + 1 (naam) + 1 (doelen) + 4 (stap 1) + 4 (stap 2) + 3 (voordoen) + 3 (stap 3) + 2 (stap 4) + 5 (begeleid) + 10 (zelfstandig) + 4 (afsluiting) = 50 minuten.
-
-Loopt de les uit: sla controle 2 (slide 11) over en kort het zelfstandig werken in tot 9 minuten; opdracht 3 wordt dan huiswerk. Sla het exit-ticket nooit over. Loopt het spel uit, stop ronde 1 na twee minuten: het gaat om de chaos, niet om het einde.
+> **Loopt de les uit?** Stop ronde 1 van het spel na twee minuten: het gaat om de chaos, niet om het einde. Sla controle 2 (slide 11) over en maak opdracht 3 huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Eén ophaalvraag uit E1.1: in welke laag zit een chat-app? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 4 minuten.** In welke laag zit een chatapp? Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed antwoord: C (toepassingslaag).
-- Wie B kiest (logische laag), verwart de app met het besturingssysteem (E1.4). Kort herhalen: het besturingssysteem beheert, de app gebruik je zelf.
-- Wie A kiest (fysieke laag), denkt dat alles wat je ziet hardware is. Herhaal wat in de fysieke laag zit: alles wat je kunt aanraken.
-- Wie D kiest, weet de lagen niet meer; laat slide 6 van E1.1 (de drie lagen) nog eens zien.
-- Bij minder dan 80% goed herhaal ik in één minuut de drie lagen van E1.1 voor ik het spel start.
-- E1.5 beloofde: bij veel foute antwoorden op vraag 1 van het exit-ticket ("Python is een andere taal" in plaats van "de processor kent alleen machinecode") ga ik nu één minuut terug naar de kleine machine van E1.3 en E1.5 voor ik het spel start.
-- Tweede vraag, mondeling: "Je krijgt van een brief van vier bladzijden alleen de bladzijden 1, 2 en 4. Hoe merk je dat er één mist?" Goed: aan de nummers, bladzijde 3 ontbreekt. Dat is het idee dat vandaag terugkomt: de ontvanger moet zelf merken dat er iets niet klopt. Zegt een leerling "dat zie je zo", dan vraag ik waaraan; de nummers zijn het antwoord.
-- Na de klik: "Die app zit in de toepassingslaag. Maar de foto moet naar een telefoon aan de andere kant van de stad. Hoe komt die daar?" Ik laat de vraag hangen; het spel is het antwoord.
+- Goed: C (toepassingslaag).
+- B: verwart de app met het besturingssysteem.
+- A: denkt dat alles wat je ziet hardware is.
+- D: weet de lagen niet meer. Heeft minder dan 80% het goed, herhaal dan in één minuut de drie lagen van E1.1.
+
+Vraag daarna: "Je krijgt van een brief van vier bladzijden alleen bladzijde 1, 2 en 4. Hoe merk je dat er één mist?" (aan de nummers). En: "De foto moet naar een telefoon aan de andere kant van de stad. Hoe komt hij daar?" Laat die vraag hangen.
 
 ## Uitleg in kleine stappen
 
-Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
-
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3 tot 6 | Een stukje bericht heeft een buitenkant nodig; een gemist stuk vraag je opnieuw (zelf ontdekt, daarna de naam) | Geen echte adressen, geen woord protocol |
-| 1 | 8 | De buitenkant heeft drie dingen: Aan, Van en het stuknummer | Hoe een adres er echt uitziet (E1.7) |
-| 2 | 10 | Elk pakketje neemt zijn eigen weg, dus de volgorde klopt niet vanzelf en een pakketje kan verloren gaan | Hoe de routers de weg kiezen (E1.7), hoe het verlies precies ontdekt wordt |
+| 0 | 3 tot 6 | Een stukje bericht heeft een buitenkant nodig; een gemist stuk vraag je opnieuw | Echte adressen |
+| 1 | 8 | Op de buitenkant staan Aan, Van en het stuknummer | Hoe een adres eruitziet (E1.7) |
+| 2 | 10 | Elk pakketje neemt een eigen weg; de volgorde klopt niet vanzelf en een pakketje kan verloren gaan | Hoe routers de weg kiezen (E1.7) |
 | 3 | 13 | Het netwerk heeft vier lagen met elk één klus | Het woord protocol |
-| 4 | 15 | Ons model is een vereenvoudiging: TCP/IP heeft vijf lagen (verbinding wordt datalink en fysiek), OSI zeven | Wat elke OSI-laag precies doet, protocollen per laag |
+| 4 | 15 | TCP/IP heeft vijf lagen, OSI zeven | Wat elke OSI-laag doet |
 
-**Ontdekken (slide 3 tot en met 6, 10 minuten).** Het pakketjesspel met papier, in groepjes van zeven.
+**Slides 3 tot 6, 10 minuten: het pakketjesspel in groepjes van zeven.**
 
-1. Per groepje een netwerkkaart op A3 (zie Materiaal): zeven plekken, Z (zender, Sam), O (ontvanger, Yara) en vijf tussenstations A tot en met E, met lijnen ertussen. Elke leerling staat bij een plek.
-2. De zin: "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta". Twaalf woorden, vier strookjes van drie woorden.
-3. **Ronde 1 (3 minuten).** Sam knipt de zin in vier strookjes en geeft ze door aan een buur op de kaart. Op de strookjes staan alleen woorden, tussenstations praten niet en schrijven niets bij. Verwachte uitkomst: tussenstations weten niet waarheen, strookjes blijven hangen of dwalen, en als er iets bij Yara komt, ligt het door elkaar. Ik grijp niet in. Daarna: "Wat ging er mis?"
-4. **Ronde 2 (5 minuten).** Nieuwe strookjes. Nu mag Sam op de buitenkant schrijven wat hij wil. Tussenstations lezen de buitenkant en kiezen een buur die niet de vorige is. Storm: ik loop langs en pak per groepje één strookje weg. Yara mist dan iets en stuurt een strookje terug met "stuur stuk 3 opnieuw". Sam stuurt het nog eens. Ik zeg niet wat er op de buitenkant moet staan.
-5. **Nabespreking (slide 5, 1 minuut).** "Wat stond er op de buitenkant?" Op het bord: Aan, Van, stuknummer (en "van 4"). Vragen: "Waarom Van?", "Kwamen de strookjes in dezelfde volgorde aan?", "Wat deed een tussenstation?" (lezen en doorgeven). Dan slide 6: zo'n stukje met buitenkant heet een pakketje, en een tussenstation heet in het echt een router.
+1. Elk groepje krijgt een netwerkkaart: Z (Sam, de zender), O (Yara, de ontvanger) en tussenstations A tot en met E. Elke leerling staat bij een plek. Strookjes gaan alleen langs een lijn.
+2. De zin: "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta", op vier strookjes van drie woorden.
+3. **Ronde 1, 3 minuten.** Op de strookjes staan alleen woorden; tussenstations praten niet en schrijven niets bij. Grijp niet in. Vraag daarna: "Wat ging er mis?"
+4. **Ronde 2, 5 minuten.** Nieuwe strookjes; Sam mag op de buitenkant schrijven wat hij wil. Tussenstations lezen de buitenkant en geven door aan een buur. Pak per groepje één strookje weg. Yara merkt het en vraagt dat stuk opnieuw. Zeg niet wat er op de buitenkant moet.
+5. **Slide 5, 1 minuut.** "Wat stond er op de buitenkant?" Schrijf op het bord: Aan, Van, stuknummer. Vraag: "Kwamen de strookjes in dezelfde volgorde aan?"
+6. **Slide 6.** Zo'n stukje met buitenkant heet een pakketje; een tussenstation heet een router.
 
-**Verbinding:** op slide 13 leg ik de vier netwerklagen naast de drie lagen van E1.1 (de app is de toepassingslaag, wifi en kabel zijn de fysieke laag), en het voordoen van slide 12 koppel ik aan de laag transport (van vorige stap naar nieuwe stap).
+Zeg tot slide 6 niets over pakketjes, routers of lagen. Help met: "Hoe wist Yara welk strookje eerst kwam?"
 
-**Vijf en zeven lagen (slide 15, 2 minuten).** Aansluiting op het examenprogramma (SLO-handreiking, E1): "de TCP/IP-architectuur kent vijf lagen en de OSI-architectuur zelfs zeven". Ons model met vier lagen blijft het werkmodel; slide 15 zet het naast de twee officiële modellen op één raster. Klik 1: bij TCP/IP is de laag verbinding gesplitst in datalink (afspraken tussen twee buren) en fysiek (kabel of radiosignaal). Klik 2: bij OSI is de toepassing gesplitst in toepassing, presentatie en sessie, en heet internet daar netwerk. De leerlingen hoeven presentatie en sessie niet uit te leggen, alleen de drie modellen naast elkaar te kunnen zetten. Controle: "In welke laag van TCP/IP zit het wifi-signaal?" (fysiek). De twee minuten gaan van het zelfstandig werken af (12 naar 10 minuten). Onderdeel: component `LagenModellen.vue` (nieuw, met een eigen pagina op /vis/); `LagenReis.vue` is niet veranderd.
+**Slides 8, 10 en 13.** Laat steeds eerst voorspellen: welke drie dingen op de buitenkant staan, welk pakketje het eerst aankomt, wie het bericht in stukken knipt. Leg bij slide 13 de vier netwerklagen naast de lagen van E1.1: de app is de toepassingslaag, wifi en kabel zijn de fysieke laag.
 
-**Demo's (slide 8, 10 en 13).** De klas voorspelt eerst: op slide 8 welke drie dingen op de buitenkant staan, op slide 10 welk pakketje het eerst aankomt, op slide 13 wie het bericht in stukken knipt. Ik zeg waarop ze letten: op slide 8 op elke regel die erbij komt, op slide 10 op de weg per pakketje en op slide 13 op de klus per laag. Daarna verklaart een leerling het verschil met zijn voorspelling.
-
-Ik zeg tot slide 6 niets over pakketjes, routers of lagen. Vragen die helpen: "Hoe wist Yara welk strookje eerst kwam?", "Wat gebeurde er met het strookje dat de storm pakte?"
+**Slide 15, 2 minuten.** Klik 1: TCP/IP splitst verbinding in datalink (afspraken tussen twee buren) en fysiek (kabel of radiosignaal). Klik 2: OSI splitst de toepassing in drieën, en internet heet daar netwerk. Vraag: "In welke laag van TCP/IP zit het wifi-signaal?" (fysiek). Presentatie en sessie hoeft de klas alleen als naam te herkennen.
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 3 minuten.** De vraag: wat doet Yara met de pakketjes 4, 2 en 1? Eén klik per denkstap. Voor klik 1 vraag ik de klas: "Wat is het eerste dat jullie zouden doen?"
+**Slide 12, 3 minuten.** Yara heeft de pakketjes 4, 2 en 1. Vraag voor klik 1: "Wat zou jij eerst doen?"
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 1 | "Dit heb ik: 4, 2 en 1. Hoe ze aankwamen zegt niets over de volgorde van de zin. Ik leg ze eerst op nummer." |
-| 2 | "Nu kijk ik welk vakje leeg is. Vakje 3. Stuk 3 mist. Ik ga nog niet lezen, want de zin zou niet kloppen." |
-| 3 | "Ik stuur Sam een bericht: stuur stuk 3 opnieuw. Alleen dat ene stuk, niet alles." |
+| 1 | "Ik heb 4, 2 en 1. Hoe ze aankwamen, zegt niets over de volgorde. Ik leg ze eerst op nummer." |
+| 2 | "Vakje 3 is leeg: stuk 3 mist. Ik ga nog niet lezen, want dan klopt de zin niet." |
+| 3 | "Ik stuur Sam: stuur stuk 3 opnieuw. Alleen dat ene stuk." |
 | 4 | "Stuk 3 is er. Alle vier de vakjes zijn vol." |
 | 5 | "Pas nu lees ik van 1 tot en met 4: Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta." |
 
-Na klik 5: "Ordenen, een gat zien en opnieuw vragen: dat is één klus. Welke laag doet die? Dat is de volgende stap."
+Vraag na klik 5: "Ordenen, een gat zien en opnieuw vragen. Welke laag doet die klus?"
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten. Bij elk moment geldt dezelfde regel: iedereen antwoordt tegelijk op een wisbordje, en ik ga pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaat de klas zelfstandig werken.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Een pakketje heeft alleen Aan en Van. Wat kan Yara niet? | A (de stukjes op volgorde zetten) | 1 | Slide 8 nog een keer, klik 4 apart: wat gaat er mis zonder dit regeltje? |
-| 2 | 11 | Aangekomen: 4, 2, 1. Wat doet Yara? | D (stuk 3 opnieuw vragen) | 2 | Slide 10, klik 5 tot 9 nog een keer; vraag wat Sam de tweede keer stuurde |
-| 3 | 14 | Welke laag knipt een bericht in genummerde stukjes? | B (transport) | 3 | Slide 13, klik 2 nog een keer: wat staat er op de buitenkant van deze laag? |
-| 4 | 17 | Een pakketje gaat over wifi. Welke laag? | D (verbinding) | 3 | Opdracht 1e en 1f eerst klassikaal; zelfstandig werken met twee minuten inkorten |
+| 1 | 9 | Alleen Aan en Van. Wat kan Yara niet? | A (de stukjes op volgorde zetten) | 1 | Slide 8 nog eens, klik 4 apart |
+| 2 | 11 | Aangekomen: 4, 2, 1. Wat doet Yara? | D (stuk 3 opnieuw vragen) | 2 | Slide 10, klik 5 tot 9 nog eens |
+| 3 | 14 | Welke laag knipt een bericht in genummerde stukjes? | B (transport) | 3 | Slide 13, klik 2 nog eens |
+| 4 | 17 | Een pakketje gaat over wifi. Welke laag? | D (verbinding) | 3 | Doe situatie 5 en 6 samen |
 
-**Begeleide inoefening (slide 16 en 17, 5 minuten), werkblad opdracht 1.**
+Wat een fout antwoord betekent:
 
-- Ik doe situatie a: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
-- Wij doen b en c: de klas zegt voor, ik schrijf. Bij c: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
-- Jij doet d op het wisbordje (controle 4); daarna klik ik het antwoord. Wie klaar is, begint aan e en f.
+- Moment 1, B: leest Van niet; Van staat er wel op. C: denkt aan geheimhouding. D: verwart aankomen met compleet zijn.
+- Moment 2, A: raadt; een gok kan fout zijn. B: leest door ondanks het gat (zie opdracht 2c). C: laat te veel opnieuw sturen.
+- Moment 3, A: denkt dat de app knipt. C: verwart stuknummers met adressen. D: denkt aan kabel of wifi.
+- Moment 4, B: denkt aan knippen en tellen. C: verwart de weg kiezen (internet) met één stap over wifi (verbinding).
 
-Wat de foute antwoorden betekenen:
+**Slides 16 en 17, 5 minuten: werkblad opdracht 1.**
 
-- Moment 1, antwoord B: leest "Van" niet; Van staat er wel op. Laat de buitenkant opnoemen.
-- Moment 1, antwoord C: denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan. Terug naar slide 8.
-- Moment 1, antwoord D: verwart aankomen met compleet zijn. Aankomen kan altijd, maar Yara weet niet of alles er is.
-- Moment 2, antwoord A: vertrouwt op gokken. Vraag: "Zou je raden bij ik kook ..?" Een gok kan fout zijn.
-- Moment 2, antwoord B: leest door ondanks het gat, de zin klopt dan niet meer (zie opdracht 2c).
-- Moment 2, antwoord C: stuurt te veel opnieuw. Alleen wat mist.
-- Moment 3, antwoord A: denkt dat de app dat doet. De app maakt het bericht, meer niet.
-- Moment 3, antwoord C: verwart nummers met adressen. Internet zet Aan en Van erop, transport het stuknummer.
-- Moment 3, antwoord D: denkt aan kabel of wifi.
-- Moment 4, antwoord A: denkt aan wat er op het scherm komt, niet aan wat het pakketje doet.
-- Moment 4, antwoord B: denkt aan het knippen en tellen, dat was de vorige stap.
-- Moment 4, antwoord C: verwart de route kiezen (internet) met één stap over wifi (verbinding).
+1. Doe situatie 1 voor: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
+2. Situatie 2 en 3 samen. Bij 3: "Aan en Van zet de laag internet erop."
+3. Situatie 4 op het wisbordje (moment 4). Wie klaar is, doet situatie 5 en 6.
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Alleen starten als moment 3 en 4 goed gingen. Anders eerst opdracht 1e en 1f klassikaal doen en het zelfstandig werken inkorten tot 7 minuten. Er is geen computer nodig. De eerste minuut gaat naar uitdelen en opstarten.
+**Slide 18, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De instructie telt mee in de tien minuten en staat ook op de slide:
+De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig.
 
-- Wat: havo opdracht 1e, 1f, 2 en 3; vwo opdracht 2, 3 en 4.
-- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: twaalf minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik kijk tijdens het rondlopen mee. Opdracht 5 en 6 doe je thuis.
-- Klaar: havo opdracht 4, vwo opdracht 5.
+| Opdracht | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- |
+| 1 | Welke laag is dit? | samen, 5 en 6 in de les | samen |
+| 2 | Zet de zin weer in elkaar | in de les | in de les |
+| 3 | De kabel valt uit | in de les | in de les |
+| 4 | Kleine of grote pakketjes? | extra | in de les |
+| 5 | Knip zelf een zin in stukken | huiswerk | huiswerk |
+| 6 | Bevestigingen | overslaan | huiswerk |
+| 7 | Vijf en zeven lagen | extra | extra |
 
-| Opdracht | Soort | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- | --- |
-| 1e, 1f | vastzetting | Nog twee situaties koppelen aan een laag | in de les | overslaan | 2 |
-| 2 | vastzetting | De zin weer in elkaar zetten, een gemist stuk vinden | in de les | in de les | havo 4, vwo 3 |
-| 3 | verdieping | De kabel valt uit: een andere weg zoeken | in de les | in de les | havo 4, vwo 3 |
-| 4 | verdieping | Kleine of grote pakketjes? (rekenen) | extra | in de les | 5 |
-| 5 | synthese | Thuis een zin in stukken knippen | huiswerk | huiswerk | 8 (thuis) |
-| 6 | verdieping | Bevestigingen | niet | huiswerk | 6 (thuis) |
-
-Telt per route: havo 2 + 4 + 4 = 10 minuten, vwo 3 + 3 + 5 = 11 minuten, plus 1 minuut voor uitdelen en terug naar je plek.
-
-**Huiswerk:** havo opdracht 5 (ongeveer 8 minuten); vwo opdracht 5 en 6 (ongeveer 14 minuten). Opdracht 4 is voor de havo-leerling die klaar is extra.
-
-Wie bij moment 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 1e en gaat daarna zelfstandig verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij opdracht 2 vraag ik "Hoe controleer je dat?", bij opdracht 3 "Wat is je volgende stap?".
+Wie bij moment 3 of 4 fout had, maakt eerst met jou situatie 5 en 6. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 3 minuten, slide 20 de vooruitblik.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 19, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom heeft een pakketje een buitenkant? (doel 1)
-2. Pakketje 2 van 5 mist. Wat doet de ontvanger? (doel 2)
+2. Stuk 2 van 5 mist. Wat doet de ontvanger? (doel 2)
 3. Noem de vier netwerklagen en één klus. (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les noteer ik per antwoord het percentage. Vraag 2: alleen stuk 2 opnieuw vragen … % goed, alles opnieuw … %, raden of doorlezen … %, anders … %. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.7 bij de ophaalvraag één extra mondelinge vraag: "Een stuk mist. Wat vraagt de ontvanger opnieuw?" Is vraag 3 onder de 80%, dan vraag ik er in E1.7 één keer om de vier lagen te noemen.
+Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of doorlezen … %. Heeft minder dan 80% vraag 2 goed, vraag dan bij de start van E1.7: "Een stuk mist. Wat vraagt de ontvanger opnieuw?"
 
-Slide 20 is de vooruitblik: in het spel kozen tussenstations zelf een buur. Hoe doet een echte router dat, en hoe ziet een adres er echt uit? E1.7 gaat daar over.
+**Slide 20.** Vooruitblik: in het spel kozen de tussenstations zelf een buur. Hoe doet een echte router dat? Dat is E1.7.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** het spel, de buitenkant, het opnieuw vragen en de vier lagen herkennen (vastzetting en verdieping). Opdracht 2 en 3 zijn de kern; opdracht 4 is extra voor wie klaar is.
-- **Vwo:** opdracht 4 (verdieping) rekent met de afweging tussen kleine en grote pakketjes (veel buitenkant tegen duur verlies). Huiswerkopdracht 6 over bevestigingen en dubbele pakketjes laat zien dat het stuknummer ook een dubbele ontvangst herkent.
-- **Sneller klaar (beide):** opdracht 5, thuis een zin in stukken knippen.
-- **Meer steun nodig:** opdracht 1 met de tabel van de vier lagen ernaast en bij opdracht 2 eerst alleen de stukken op nummer leggen.
+- **Havo:** de buitenkant, het opnieuw vragen en de vier lagen herkennen (opdracht 1 tot en met 3).
+- **Vwo:** in opdracht 4 rekenen aan kleine tegen grote pakketjes; in opdracht 6 zien dat het stuknummer ook een dubbel pakketje herkent.
+- **Sneller klaar:** opdracht 4 (havo) of 7.
+- **Meer steun nodig:** leg bij opdracht 2 eerst alleen de stukken op nummer.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Pakketje | pakketje | Een stukje van een bericht met een buitenkant (Aan, Van, stuknummer) | "Stuk 2 van 4: eten bij mij" met Aan en Van | Het hele bericht in één keer |
-| Router | router | Een tussenstation dat een pakketje doorgeeft aan een buur (in het spel: tussenstation) | Station C in het spel | De zender of de ontvanger |
-| Netwerklaag | laag | Eén van de vier lagen (toepassing, transport, internet, verbinding) met elk één klus | Transport knipt en telt de stukken | De fysieke laag van E1.1 |
+| Pakketje | pakketje | Een stukje bericht met een buitenkant: Aan, Van, stuknummer | "Stuk 2 van 4: eten bij mij" | Het hele bericht in één keer |
+| Router | router | Een tussenstation dat een pakketje aan een buur geeft | Station C in het spel | De zender of de ontvanger |
+| Netwerklaag | laag | Een van de vier lagen, elk met één klus | Transport knipt en telt | De fysieke laag van E1.1 |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een bericht reist als één geheel | Ronde 1, of de ophaalvraag van E1.7 | Eerst het spel laten spelen, dan pas de naam (slide 3 tot 6) | Slide 10: vier pakketjes, vier wegen | Hypothese |
-| Wat het eerst vertrekt, komt het eerst aan | Voorspelling bij slide 10 is 1 | Eerst laten voorspellen, dan klikken | Klik 3: pakketje 4 is er eerst, 3 is verloren | Hypothese |
-| Bij verlies moet alles opnieuw | Antwoord C bij moment 2 | Op slide 12 hardop "alleen dat ene stuk" zeggen | Slide 12: alleen stuk 3 | Hypothese |
-| Een stuk dat mist valt niet op | Antwoord A of B bij moment 2 | Het stuknummer "van 4" op de buitenkant laten bedenken (ronde 2) | Opdracht 2c: de zin klopt niet meer | Hypothese |
-| De netwerklagen zijn de drie lagen van E1.1 | Leerling zet "transport" bij "logische laag" en stopt | De vier lagen eerst los noemen, dan pas naast E1.1 leggen (slide 13) | Naast elkaar: de app is de toepassingslaag van E1.1, wifi en kabel zijn fysieke laag, transport en internet zijn software in de logische laag | Hypothese |
-| Internet en verbinding zijn hetzelfde | Antwoord C bij moment 4 | Per laag één klus laten opschrijven (slide 13) | Internet kiest de weg, verbinding brengt het één stap verder | Hypothese |
-| Elk tussenstation kent de hele weg | Vraag in de les | In het spel mag een station alleen aan een buur geven | Het kent alleen zijn buren (dat onderzoekt E1.7) | Hypothese |
+| Een bericht reist als één geheel | Ronde 1 | Eerst het spel, dan de naam | Slide 10: vier pakketjes, vier wegen | hypothese |
+| Wat het eerst vertrekt, komt het eerst aan | Voorspelling bij slide 10 | Laat eerst voorspellen | Slide 10, klik 3: stuk 4 is er eerst | hypothese |
+| Bij verlies moet alles opnieuw | Moment 2, C | Zeg op slide 12 "alleen dat ene stuk" | Slide 12: alleen stuk 3 | hypothese |
+| Een ontbrekend stuk valt niet op | Moment 2, A of B | Laat het stuknummer zelf bedenken (ronde 2) | Opdracht 2c: de zin klopt niet meer | hypothese |
+| De netwerklagen zijn de lagen van E1.1 | Zet transport bij de logische laag en stopt | Noem de vier lagen eerst los | Leg ze naast elkaar (slide 13) | hypothese |
+| Internet en verbinding zijn hetzelfde | Moment 4, C | Laat per laag één klus opschrijven | Internet kiest de weg, verbinding brengt één stap verder | hypothese |
+| Elk tussenstation kent de hele weg | Vraag in de les | Een station geeft alleen aan een buur | Het kent alleen zijn buren (E1.7) | hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- E1.6` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- Wisbordjes en stiften (controlemomenten voor alle drie de doelen), briefjes voor het exit-ticket.
-- Per groepje van zeven: een netwerkkaart op A3 (dient doel 1 en 2: de klas ontdekt de buitenkant en het opnieuw vragen) met zeven plekken en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O (Z is zender Sam, O is ontvanger Yara, A tot en met E tussenstations). Leerlingen staan bij hun plek en mogen strookjes alleen geven langs een lijn. Bij groepen van minder dan zeven: tussenstations doen er twee.
-- Vier strookjes (doel 1 en 2) met de woorden "Yara, kom vanavond", "om zeven uur", "eten bij mij" en "ik kook pasta", een tweede set voor ronde 2 en losse strookjes om op te schrijven. De docent heeft een paar "stormkaartjes" (gewoon papier, dient doel 2) om een strookje mee weg te halen.
-- Feiten voor de docent: dat een bericht in stukjes met een buitenkant over het internet gaat, is waar en de vier-lagen-indeling (toepassing, transport, internet, verbinding; in sommige Nederlandse leermiddelen heet verbinding "netwerktoegang") is gebruikelijk. De bekende naam in de literatuur is het TCP/IP-model (bron: R. Braden (1989), Requirements for Internet Hosts — Communication Layers, RFC 1122, sectie 1.1.3 (rfc-editor.org), https://www.rfc-editor.org/rfc/rfc1122, geraadpleegd 2026-12-08). Ik noem de afkortingen niet.
-- Voor opdracht 5: papier en schaar. Er staan geen foutmeldingen of code in deze les, dus verschillen tussen Python-versies spelen niet.
-- Slide 8, 10, 12 en 13 zijn click-driven (`<Pakketje>`, `<Verzending>`, `<Ontvangst>`, `<Inpakken>`): klik in het venster dat de klas ziet; terug en springen werkt.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. Bij minder dan zeven leerlingen doen tussenstations er twee.
+- Twee sets van vier strookjes ("Yara, kom vanavond", "om zeven uur", "eten bij mij", "ik kook pasta") en losse strookjes om op te schrijven.
+- Slide 8, 10, 12 en 13 hangen aan het kliknummer; terugklikken werkt.
+- Bron: R. Braden (1989), RFC 1122, sectie 1.1.3, https://www.rfc-editor.org/rfc/rfc1122 (geraadpleegd 8 december 2026). In sommige Nederlandse leermiddelen heet de laag verbinding "netwerktoegang". De vijf lagen van TCP/IP en de zeven van OSI komen uit de SLO-handreiking, subdomein E1.

@@ -3,10 +3,10 @@
     "component": "Pakketje",
     "slug": "het-pakketje-en-zijn-buitenkant",
     "titel": "Het pakketje en zijn buitenkant",
-    "intro": "Een bericht dat over het internet gaat, wordt in kleine stukjes geknipt: **pakketjes**. Net als bij een pakketje van de post staat er op de buitenkant wat nodig is om het te bezorgen. Hier stuurt Sam een zin naar Yara, en je ziet één pakketje als kaart. Klik op **Volgende**: elke klik voegt één regel toe, eerst de inhoud en daarna de buitenkant. Onder de kaart staat waarom die regel nodig is.",
+    "intro": "Sam stuurt een zin naar Yara, in stukjes: **pakketjes**. Je ziet één pakketje als kaart. Klik op **Volgende**: elke klik voegt één regel toe, eerst de inhoud en dan de buitenkant.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst welke gegevens er op de buitenkant moeten staan, behalve de inhoud. Klik daarna door tot het einde.",
+        "vraag": "Welke gegevens staan er op de buitenkant, behalve de inhoud? Voorspel het eerst en klik dan door tot het einde.",
         "antwoord": "Aan (voor wie), Van (van wie) en Stuk (welk stuk van hoeveel). In dit voorbeeld: Aan Yara, Van Sam, stuk 2 van 4."
       },
       {
@@ -34,19 +34,19 @@
     "component": "Verzending",
     "slug": "pakketjes-door-een-netwerk",
     "titel": "Pakketjes door een netwerk",
-    "intro": "Een bericht gaat niet in één keer over het internet. Het wordt in genummerde **pakketjes** geknipt, en elk pakketje zoekt zelf een weg langs **routers**: apparaten die pakketjes doorsturen. Daardoor komen ze niet altijd in de goede volgorde aan, en soms raakt er een kwijt. Hier stuurt Sam vier pakketjes met een zin naar Yara. Klik op **Volgende**: elke klik schuift elk pakketje één verbinding op. Onderaan zie je wat Yara ontvangt, in de volgorde van aankomst.",
+    "intro": "Sam stuurt vier genummerde **pakketjes** naar Yara. Elk pakketje zoekt een eigen weg langs **routers**: apparaten die pakketjes doorsturen. Klik op **Volgende**: elk pakketje schuift één verbinding op, en onderaan zie je wat Yara ontvangt.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: komen de pakketjes in de volgorde 1, 2, 3, 4 aan? Klik door tot stap 5.",
+        "vraag": "Komen de pakketjes in de volgorde 1, 2, 3, 4 aan? Voorspel het eerst en klik dan door tot stap 5.",
         "antwoord": "Nee. De volgorde van aankomst is 4, 2, 1. Elk pakketje kiest zijn eigen weg, en de wegen zijn niet even lang."
       },
       {
-        "vraag": "Wat gebeurt er met pakketje 3, en bij welke stap zie je dat?",
+        "vraag": "Wat gebeurt er met pakketje 3?",
         "antwoord": "Het raakt onderweg kwijt (het x-teken) bij stap 3. Yara krijgt het niet."
       },
       {
-        "vraag": "Klik verder naar stap 9. Wat doet Yara met het ontbrekende stuk, en welke weg neemt het nu?",
-        "antwoord": "Yara vraagt bij stap 6 om stuk 3 opnieuw, en het gaat via een andere weg. Bij stap 9 is het er. Yara heeft dan alle vier de stukken."
+        "vraag": "Klik verder tot stap 9. Wat doet Yara met het ontbrekende stuk?",
+        "antwoord": "Ze vraagt bij stap 6 stuk 3 opnieuw. Het gaat nu via een andere weg en is er bij stap 9."
       },
       {
         "vraag": "In welke volgorde heeft Yara de stukken uiteindelijk ontvangen?",
@@ -81,10 +81,10 @@
     "component": "Ontvangst",
     "slug": "een-bericht-weer-in-elkaar-zetten",
     "titel": "Een bericht weer in elkaar zetten",
-    "intro": "Pakketjes komen niet in de goede volgorde aan, en soms mist er een. De ontvanger moet er dus weer één bericht van maken. Hier heeft Yara drie van de vier pakketjes met een zin binnengekregen, in de volgorde 4, 2, 1. Stuk 3 is er nog niet. Boven staat wat er is aangekomen, daaronder de vier plekken op nummer. Klik op **Volgende** en zie wat Yara doet.",
+    "intro": "Yara heeft drie van de vier pakketjes binnen, in de volgorde 4, 2, 1. Boven staat wat er is aangekomen, daaronder vier plekken op nummer. Klik op **Volgende** en kijk wat Yara doet.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wat doet Yara als eerste met de stukken? Klik op **Volgende**.",
+        "vraag": "Wat doet Yara als eerste met de stukken? Voorspel het eerst en klik dan op **Volgende**.",
         "antwoord": "Ze legt de stukken op nummer. Daarmee zie je meteen wat er ontbreekt."
       },
       {
@@ -92,7 +92,7 @@
         "antwoord": "Bij nummer 3 blijft een leeg, geel vak over. De stukken 1, 2 en 4 liggen er wel."
       },
       {
-        "vraag": "Mag Yara de zin alvast lezen als stuk 3 mist? Waarom niet?",
+        "vraag": "Mag Yara de zin alvast lezen als stuk 3 mist?",
         "antwoord": "Nee. Dan mist er een stuk midden in de zin. Ze vraagt stuk 3 opnieuw en leest pas als alle vier er zijn."
       },
       {
@@ -143,37 +143,37 @@
         "uitleg": "Een computer die op vragen wacht en antwoorden terugstuurt, bijvoorbeeld de computer met de website van school."
       }
     ],
-    "intro": "Als je een website opent, gaat je vraag niet in één keer naar de server. Het werk is verdeeld over **vier lagen** (toepassing, transport, internet en verbinding), en elke laag heeft één klus. Het TCP/IP-model van het internet telt er vijf: daar is de verbinding gesplitst in datalink en fysiek. Het OSI-model heeft er zeven. Bij de verzender zet elke laag een eigen **kop** voor het bericht, bij de ontvanger haalt elke laag zijn eigen kop er weer af. Klik op **Volgende** en volg één pakketje van de laptop van Sam, via een router, naar de server van school. Het rode kader laat zien welke laag nu aan het werk is.",
+    "intro": "Een pakketje gaat van de laptop van Sam via een router naar de server van school. Bij Sam zet elke laag een eigen **kop** voor het bericht, bij de server haalt elke laag die kop er weer af. Klik op **Volgende**; het rode kader laat zien welke laag aan het werk is.",
     "opdrachten": [
       {
-        "vraag": "Kijk bij stap 1 tot 4. In welke volgorde komen de koppen erbij, en welke kop zit aan de buitenkant?",
-        "antwoord": "Eerst het bericht (Toepassing), dan de kop van Transport, dan Internet en als laatste Verbinding. De kop van Verbinding zit dus aan de buitenkant, net als de buitenste envelop."
+        "vraag": "Kijk bij stap 1 tot 4. Welke kop zit aan de buitenkant?",
+        "antwoord": "De kop van Verbinding. Eerst komt het bericht (Toepassing), dan de kop van Transport, dan Internet en als laatste Verbinding, net als de buitenste envelop."
       },
       {
-        "vraag": "Voorspel eerst: welke koppen leest de router? Klik daarna door tot stap 8.",
-        "antwoord": "Alleen Verbinding en Internet. De router heeft geen lagen Transport en Toepassing, dus de poort en het bericht zelf bekijkt hij niet."
+        "vraag": "Welke koppen leest de router? Voorspel het eerst en klik dan door tot stap 8.",
+        "antwoord": "Alleen Verbinding en Internet. De router heeft geen lagen Transport en Toepassing, dus het bericht zelf bekijkt hij niet."
       },
       {
-        "vraag": "Welke kop is bij stap 8 anders dan bij stap 4, en waarom alleen die?",
-        "antwoord": "Alleen de kop van Verbinding: eerst wifi naar de router, nu de kabel naar de server. Elke stap tussen twee apparaten krijgt een eigen verbindingskop. Het adres van de server blijft de hele reis hetzelfde."
+        "vraag": "Welke kop is bij stap 8 anders dan bij stap 4?",
+        "antwoord": "Alleen de kop van Verbinding: eerst wifi naar de router, nu de kabel naar de server. Het adres van de server blijft de hele reis hetzelfde."
       },
       {
-        "vraag": "In welke volgorde gaan de koppen er bij de server af? Waarom is dat precies andersom?",
-        "antwoord": "Verbinding, Internet, Transport, en dan leest Toepassing het bericht. Wat er als laatste op ging, zit aan de buitenkant en gaat er dus als eerste af."
+        "vraag": "In welke volgorde gaan de koppen er bij de server af?",
+        "antwoord": "Verbinding, Internet, Transport, en dan leest Toepassing het bericht. Wat er als laatste op ging, gaat er als eerste af."
       },
       {
-        "vraag": "Sam pakt een kabel in plaats van wifi. Welke laag moet daarvoor iets anders doen, en welke lagen merken er niets van?",
-        "antwoord": "Alleen de laag Verbinding. Transport, Internet en Toepassing werken precies hetzelfde. Dat is het voordeel van lagen: je kunt er één vervangen zonder de rest te veranderen."
+        "vraag": "Sam pakt een kabel in plaats van wifi. Welke laag moet daarvoor iets anders doen?",
+        "antwoord": "Alleen de laag Verbinding; de andere lagen merken er niets van. Zo kun je één laag vervangen zonder de rest te veranderen."
       }
     ],
-    "kern": "Elke laag heeft één klus en een eigen kop. Bij de verzender gaan de koppen er van boven naar beneden op, bij de ontvanger van onder naar boven af, en elke laag leest alleen zijn eigen kop. Een router kijkt alleen naar de onderste twee lagen. Dit model met vier lagen is een vereenvoudiging van het TCP/IP-model met vijf lagen en het OSI-model met zeven lagen."
+    "kern": "Elke laag heeft één klus en een eigen kop. Bij de verzender gaan de koppen er van boven naar beneden op, bij de ontvanger van onder naar boven af."
   },
   {
     "component": "LagenModellen",
     "slug": "vier-vijf-en-zeven-lagen",
     "stappen": 2,
     "titel": "Vier, vijf en zeven lagen",
-    "intro": "Een netwerk verdeel je in **lagen**: elke laag heeft één klus en praat alleen met de laag erboven en eronder. Er bestaan meerdere indelingen. Een vereenvoudigde indeling heeft vier lagen, het **TCP/IP-model** van het internet heeft er vijf en het **OSI-model** zeven. Ze beschrijven hetzelfde, alleen met een grovere of fijnere verdeling. Klik op **Volgende**: de modellen komen naast elkaar te staan, op een raster waar je kunt zien welke laag in welke overgaat.",
+    "intro": "Een netwerk kun je op meer manieren in **lagen** verdelen: in vier lagen, in vijf (het **TCP/IP-model**) of in zeven (het **OSI-model**). Klik op **Volgende**: de modellen komen naast elkaar te staan.",
     "begrippen": [
       {
         "term": "Datalink",
@@ -190,7 +190,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Welke laag van het vierlagenmodel is in het TCP/IP-model in tweeën gesplitst, en in welke twee?",
+        "vraag": "Welke laag van het model met vier lagen is in het TCP/IP-model in tweeën gesplitst?",
         "antwoord": "De laag verbinding: die wordt datalink en fysiek."
       },
       {
@@ -198,8 +198,8 @@
         "antwoord": "De toepassing: die wordt toepassing, presentatie en sessie. Transport, netwerk (internet), datalink en fysiek blijven los staan."
       },
       {
-        "vraag": "Waar vind je in alle drie de modellen de laag die het adres van de ontvanger bijhoudt?",
-        "antwoord": "In de laag internet (in het OSI-model heet die netwerk). Die staat in alle drie de modellen op dezelfde hoogte."
+        "vraag": "In welke laag staat het adres van de ontvanger?",
+        "antwoord": "In de laag internet; in het OSI-model heet die netwerk. Die staat in alle drie de modellen op dezelfde hoogte."
       },
       {
         "vraag": "Een wifi-signaal heeft een bepaalde sterkte en frequentie. In welke laag van het TCP/IP-model hoort dat?",
