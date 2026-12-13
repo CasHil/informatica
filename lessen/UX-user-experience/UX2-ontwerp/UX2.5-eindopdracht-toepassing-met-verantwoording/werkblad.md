@@ -5,112 +5,109 @@ Naam van je partner: ............................................
 
 Dit is de eindopdracht van thema UX. Je levert in: je dossier uit UX2.2 tot en met UX2.4 (reis, schermenlijst, testnotitie), de bestanden `v1` en `v2`, en dit werkblad. Het prototype en de test zijn van jullie samen. De verantwoording, de terugblik en het logboek schrijf je alleen.
 
-Havo: drie verantwoorde keuzes. Vwo: vier.
+> **Zo verantwoord je één keuze.** Een verantwoording heeft vier delen. 1 **De keuze**, zo concreet dat je hem kunt tekenen. 2 **Voor wie en waar**: de persona, de stap in de reis en het gevoelscijfer. 3 **Het effect**: op denken, doen of voelen, hoe de keuze dat veroorzaakt, en een verwachting als getal. 4 **Bewijs en betekenis**: wat je test liet zien (ook als het niet klopte), wat dat zegt en wat je daarom verandert.
+>
+> Voorbeeld. 1 Andere tijd kiezen is een klein tekstlinkje, geen knop. 2 Noor haast zich op het scherm gegevens (dalpunt, gevoelscijfer 1); ze wil alleen bevestigen. 3 Op doen: minder per ongeluk tikken. Verwachting: 3 tikken. 4 Versie 1: 6 tikken, versie 2: 4. De tik op de titel bleef. Het eerste probleem is weg; de titel pak ik hierna aan.
+>
+> Schrijf het niet over: gebruik je eigen test.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: verantwoord je keuzes
 
-## Zo verantwoord je één keuze
+Havo verantwoordt drie keuzes, vwo vier.
 
-Een verantwoording heeft vier delen, met drie schakels erin: effect, gebruiker, bewijs.
+**Verantwoording 1**
 
-| Deel | Wat staat erin |
-| --- | --- |
-| 1 De keuze | Zo concreet dat je hem kunt tekenen |
-| 2 Voor wie en waar | De persona, de stap in de reis, het gevoelscijfer |
-| 3 Het effect | Denken, doen of voelen, hoe de keuze dat veroorzaakt, een verwachting als getal |
-| 4 Bewijs en betekenis | Wat de test liet zien (ook als het niet klopte), wat dat zegt over het ontwerp, wat je daarom verandert |
+De keuze: ........................................................
 
-Een voorbeeld staat op slide 6. Kopieer het niet: gebruik jouw eigen test.
+Voor wie en waar: ........................................................
 
-## Verantwoording 1
+Het effect: ........................................................ Verwachting (een getal): ........................
 
-**1. De keuze:** ........................................................
+Wat liet de test zien? ........................................................
 
-**2. Voor wie en waar:** ........................................................
+Wat zegt dat, en wat verander je? ........................................................
 
-**3. Het effect:** ........................................................
+**Verantwoording 2**
 
-Verwachting (een getal): ........................................
+De keuze: ........................................................
 
-**4. Bewijs en betekenis:** ........................................................
+Voor wie en waar: ........................................................
 
-Klopte de verwachting? ja / nee. Zo nee: wat zegt dat over het ontwerp, en wat verander ik? ........................................................
+Het effect: ........................................................ Verwachting (een getal): ........................
 
-## Verantwoording 2
+Wat liet de test zien? ........................................................
 
-**1. De keuze:** ........................................................
+Wat zegt dat, en wat verander je? ........................................................
 
-**2. Voor wie en waar:** ........................................................
+**Verantwoording 3**
 
-**3. Het effect:** ........................................................
+De keuze: ........................................................
 
-Verwachting (een getal): ........................................
+Voor wie en waar: ........................................................
 
-**4. Bewijs en betekenis:** ........................................................
+Het effect: ........................................................ Verwachting (een getal): ........................
 
-## Verantwoording 3
+Wat liet de test zien? ........................................................
 
-(Zelfde indeling als hierboven: keuze, voor wie en waar, effect met getal, bewijs en betekenis.)
+Wat zegt dat, en wat verander je? ........................................................
 
-........................................................
+**Verantwoording 4 (vwo)**
 
-........................................................
+De keuze: ........................................................
 
-........................................................
+Voor wie en waar: ........................................................
 
-........................................................
+Het effect: ........................................................ Verwachting (een getal): ........................
 
-## Verantwoording 4 (vwo)
+Wat liet de test zien? ........................................................
 
-(Zelfde indeling.) Noem bij deze keuze ook een neveneffect, of een gebruiker voor wie de keuze anders uitpakt.
+Wat zegt dat, en wat verander je? ........................................................
 
-........................................................
+Een neveneffect, of een gebruiker voor wie deze keuze anders uitpakt: ........................................................
 
-........................................................
+## Opdracht 2: lees de verantwoording van een ander
 
-........................................................
+Wissel je werkblad met iemand uit een ander tweetal. Lees alleen opdracht 1.
 
-........................................................
+**a.** Zet een kruisje bij elke keuze waar je het vindt.
 
-Vwo, bij elke verantwoording: wat kan één tester hier niet over zeggen? ........................................................
+| | Keuze 1 | Keuze 2 | Keuze 3 | Keuze 4 |
+| --- | --- | --- | --- | --- |
+| Een gebruiker | | | | |
+| Een getal | | | | |
+| Een uitslag van de test | | | | |
 
-## Collegiale check
+**b.** Wat is al sterk? ........................................................
 
-Wissel je werkblad met een ander tweetal. Lees alleen. Zoek drie dingen: een gebruiker, een getal, een uitslag.
+**c.** Wat mist nog? ........................................................
 
-- Gebruiker gevonden bij keuze: 1 / 2 / 3 / 4
-- Getal gevonden bij keuze: 1 / 2 / 3 / 4
-- Uitslag gevonden bij keuze: 1 / 2 / 3 / 4
+Dit levert geen punten op. Je buur beslist wat hij met je tips doet.
 
-Tip 1 (wat al sterk is): ........................................................
+## Opdracht 3: kijk terug
 
-Tip 2 (wat nog mist): ........................................................
-
-Dit geeft geen punten. De lezer tekent niets af.
-
-## Terugblik
-
-Havo: noem twee dingen die één tester niet kan zeggen (bijvoorbeeld hoe vaak het voorkomt, of anderen het ook zo doen) en één ding dat je nu anders zou doen.
+**a.** Noem dingen die één tester niet kan zeggen, bijvoorbeeld hoe vaak iets voorkomt. Havo noemt er twee, vwo drie.
 
 1. ........................................................
 2. ........................................................
-3. Anders: ........................................................
+3. (vwo) ........................................................
 
-Vwo: noem drie dingen die één tester niet kan zeggen, en beschrijf een volgende test: welke taak, hoeveel testers, wat meet je, en waarom geeft dat het antwoord.
+**b.** Wat zou je nu anders doen? ........................................................
 
-1. ........................................................
-2. ........................................................
-3. ........................................................
+**c.** (vwo) Beschrijf een volgende test: welke taak, hoeveel testers, wat meet je, en waarom geeft dat het antwoord?
 
-Volgende test: ........................................................
+........................................................
 
-## Logboek (alleen jij)
+## Opdracht 4: vul je logboek in
 
-| Wat deed ik zelf | Welke hulp kreeg ik, van wie of wat | Waar veranderde de test iets aan mijn plan |
+Dit doe je alleen.
+
+| Wat deed ik zelf? | Welke hulp kreeg ik, van wie of wat? | Waar veranderde de test iets aan mijn plan? |
 | --- | --- | --- |
 | | | |
 | | | |
 | | | |
+
+Het ontwerp, de notities en de zinnen zijn van jou en van jullie. Gebruik je hulp, noteer dat dan in het logboek. Kun je een keuze niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
 
 ## Mijlpalen
 
@@ -123,7 +120,7 @@ Volgende test: ........................................................
 | 5 | Versie 2 met één wijziging en verwachting | |
 | 6 | Alles ingeleverd | |
 
-## De beoordeling (voor jou)
+## Zo wordt je werk beoordeeld
 
 Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (sterk). Punten = weging x niveau : 3. Cijfer = 1 + 9 x (punten : 100). Alles op niveau 2 geeft een 7,0. Een 5,5 haal je bij 50 punten.
 
@@ -138,15 +135,4 @@ Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (ster
 | 7 Terugblik en logboek (alleen) | 5 | Havo twee, vwo drie dingen die één tester niet kan zeggen, en één ding dat je anders doet; logboek ingevuld met hulp |
 | 8 Uitleg in gesprek (alleen) | 10 | Je legt een eigen keuze uit met effect, gebruiker en bewijs, ook een keuze die je partner bedacht |
 
-Niveau 3 vraagt per onderdeel iets extra's, zoals een hertest van v2 (onderdeel 4), een uitleg wat een niet-kloppende verwachting zegt (onderdeel 5), of een neveneffect (onderdeel 6). De volledige tabel mag je bij de docent inzien.
-
-Eigen werk: het ontwerp, de notities en de zinnen zijn van jou en van jullie. Gebruik je hulp, dan noteer je dat in het logboek. Kun je een keuze niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
-
-## Exit-ticket (op een los briefje)
-
-Gegeven voor vraag 1: persona Noor, scherm gegevens, verwachting 3 tikken.
-
-1. Verantwoord de keuze "Andere tijd kiezen is een tekstlinkje in plaats van een knop" in drie of vier zinnen.
-2. Je verwachtte 3 tikken en de test gaf er 4. Wat zegt dat?
-3. Noem iets wat één tester niet bewijst, en een volgende test die het wel zou doen.
-4. Wat neem je mee uit thema UX?
+Niveau 3 vraagt per onderdeel iets extra's, zoals een hertest van v2 (onderdeel 4), een uitleg van wat een verwachting die niet klopte zegt (onderdeel 5), of een neveneffect (onderdeel 6). De volledige tabel mag je bij de docent inzien.

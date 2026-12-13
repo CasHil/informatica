@@ -1,6 +1,6 @@
 # Antwoorden UX2.5: Eindopdracht, een toepassing met verantwoording
 
-Voor de docent: het beoordelingsmodel (acht onderdelen met niveaus en weging), hoe het cijfer wordt berekend, een uitgewerkte verantwoording als voorbeeld, de regels over eigen werk en AI-hulp, de handleiding voor het gesprek, en de antwoorden op de controlevragen en het exit-ticket. De apps en de uitslagen zijn verzonnen.
+Voor de docent: het beoordelingsmodel (acht onderdelen met niveaus en weging), hoe het cijfer wordt berekend, een uitgewerkte verantwoording als voorbeeld, de regels over eigen werk en AI-hulp, de handleiding voor het gesprek, en de antwoorden op de controlevragen en het exit-ticket.
 
 ## Inhoud
 
@@ -23,9 +23,9 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van elke 
 | 2 | Reis en dalpunt | P1, P2 | 10 | samen | de reis van UX2.2, mijlpaal 1 |
 | 3 | Prototype | P2 | 20 | samen | `v1` en `v2`, schermenlijst, mijlpaal 2, 3 en 5 |
 | 4 | Test en bijsturen | P2 | 15 | samen | testnotitie en werkblad UX2.4, mijlpaal 4 en 5 |
-| 5 | Verantwoording van keuzes | P2 | 20 | alleen | werkblad UX2.5, verantwoording 1 tot en met 3 of 4 |
-| 6 | Effecten verklaren | P1 | 15 | alleen | deel 3 van elke verantwoording en de terugblik |
-| 7 | Terugblik en logboek | P2 | 5 | alleen | werkblad UX2.5, terugblik en logboek |
+| 5 | Verantwoording van keuzes | P2 | 20 | alleen | werkblad UX2.5, opdracht 1 |
+| 6 | Effecten verklaren | P1 | 15 | alleen | het effect bij elke verantwoording en de terugblik |
+| 7 | Terugblik en logboek | P2 | 5 | alleen | werkblad UX2.5, opdracht 3 en 4 |
 | 8 | Uitleg in gesprek | P1, P2 | 10 | alleen | de twee korte vragen |
 | | **Totaal** | | **100** | 50 samen, 50 alleen | |
 
@@ -108,7 +108,7 @@ Drie regels gelden voor iedereen:
 2. **Hulp noteer je.** In het logboek staat welke hulp, waarvoor, en wat de leerling zelf deed.
 3. **Wie een keuze niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer voor dat onderdeel.** Het gesprek gaat over de keuze en niet over de bron.
 
-Over AI-hulp beslis ik vóór de les van UX2.4 en zeg ik die les (bij het logboek van opdracht 5) en deze les (slide 9). Twee keuzes:
+Beslis vóór UX2.4 over AI-hulp en noem je keuze in UX2.4 (bij het logboek, opdracht 5) en in deze les (slide 9). Twee keuzes:
 
 - **Keuze 1: geen AI-hulp bij het schrijven.** Een leerling mag AI gebruiken om uit te laten leggen wat een begrip betekent (bijvoorbeeld wat een neveneffect is), niet om zinnen van de verantwoording, de terugblik of de verwachtingen te laten schrijven. Het logboek noemt het gebruik.
 - **Keuze 2: AI-hulp als lezer.** De leerling mag een zelf geschreven tekst laten nalezen en zich laten vertellen wat er onduidelijk is, maar neemt geen zinnen over. Het logboek noemt wat de leerling aanpaste en waarom.
@@ -138,11 +138,11 @@ Bij niveau 1 vraag ik door: "Wat staat er in je werkblad bij verwachting?" en ge
 
 De goede letters zijn A, D, C en B: ze volgen elkaar niet op dezelfde letter.
 
-**Opdrachten op het werkblad.** Verantwoording 1 en 2 (T2), verantwoording 3 (T2), verantwoording 4 voor vwo (I), de collegiale check (T2), de terugblik (I). Het logboek krijgt geen label.
+**Opdrachten op het werkblad.** Opdracht 1: verantwoording 1 tot en met 3 (T2), verantwoording 4 voor vwo (I). Opdracht 2, de collegiale check (T2). Opdracht 3, de terugblik (I). Opdracht 4, het logboek, krijgt geen label. Opdracht 1 tot en met 4 hebben geen vast antwoord: gebruik het uitgewerkte voorbeeld en de rubric hierboven.
 
-**Exit-ticket.** Gegeven bij vraag 1: persona Noor, scherm gegevens, verwachting 3 tikken.
+**Exit-ticket (slide 16).** Gegeven bij vraag 1: persona Noor, scherm gegevens, verwachting 3 tikken.
 
 1. (T2) Doel 1. **Een goede verantwoording.** "Ik maak Andere tijd kiezen een tekstlinkje, geen knop. Noor haast zich op het scherm gegevens en wil alleen bevestigen. Het effect is op doen: minder per ongeluk tikken; ik verwacht 3 tikken. De test gaf 4 tikken: het linkje is weg, maar de tik op de titel is gebleven." Vier delen: keuze, voor wie en waar, effect met getal, bewijs. Drie zinnen volstaan, als de vier delen erin zitten. Veelgemaakt: "Het is beter voor gebruikers" zonder persona, getal of uitslag; of de uitslag zonder te zeggen wat die betekent.
 2. (I) Doel 2. **Een probleem is weg en een ander bleef.** De verwachting klopte niet: dat zegt iets over het ontwerp (er was meer dan één probleem). Niet goed: "de tester deed het fout" (de schuld buiten het ontwerp) of "niets, het klopte bijna".
 3. (I) Doel 3. **Voorbeelden:** hoe vaak het voorkomt, of andere gebruikers het ook zo doen, of een percentage. Volgende test: meer testers (bijvoorbeeld vijf), een nieuwe tester die de app niet kent, of een meting (aantal tikken, afhaken). Veelgemaakt: een percentage geven ("100 procent kon het"), of alleen schrijven dat één tester weinig is zonder te zeggen wat er ontbreekt.
-4. Geen label. Vrije reflectie; ik noteer wat leerlingen noemen voor mijn eigen lesplan.
+4. Geen label. Vrije reflectie; noteer wat leerlingen noemen voor je eigen lesplan.
