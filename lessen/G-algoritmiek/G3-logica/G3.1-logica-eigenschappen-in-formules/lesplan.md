@@ -108,6 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 17 | "Bedrag groter dan saldo, dan niet opnemen": welke formule? | D (b → ¬m) | 1 | Vraag: wanneer is de eis geschonden? (b en m) |
 | 4 | 18 | `return not geblokkeerd`: welke invoer schendt de eis? | B ((50, 80, False)) | 3 | Per optie b en m invullen op het bord |
 | 5 | 19 | Vertaal "De lift rijdt alleen als de deur dicht is" | r → d | 1 | Vraag: "Mag de lift rijden als de deur open is?" |
+| 6 | 14 | Mondeling: is "een geblokkeerde pas mag nooit geld opnemen" een eis, ja of nee? En "`mag_opnemen(50, 20, True)` geeft `False`"? | Ja, en nee (dat is één testgeval) | 3 | Vraag: "Geldt dit voor elke pas en elk bedrag?" Een eis geldt voor elk gebruik |
 
 Foute antwoorden:
 
@@ -116,6 +117,7 @@ Foute antwoorden:
 - Controle 3: A schrijft de verboden situatie op, B draait de belofte om (¬b → m), C draait p en q om.
 - Controle 4: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet geschonden.
 - Controle 5: d → r draait "alleen als" om.
+- Controle 6: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie "Een eis beschrijft wat het programma nu doet").
 
 **Slide 19, 3 minuten: werkblad opdracht 1.** Zin a doe je voor ("knop is k, niet overbelast is ¬o"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 5).
 
@@ -161,6 +163,12 @@ Is minder dan 80% goed bij vraag 2, begin de volgende les dan met de tabel van s
 - **Meer steun nodig:** schrijf bij elke zin eerst de stellingen met hun letter op.
 
 ## Misconcepties
+
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Implicatie | implicatie | Een als-dan-stelling p → q, die alleen onwaar is als p waar is en q onwaar | "Als het regent, neem ik een paraplu mee" met droog weer: waar | Dezelfde belofte met regen en zonder paraplu: onwaar |
+| Eis | eis | Een formule die moet gelden voor elk gebruik van het programma | "Een geblokkeerde pas mag nooit geld opnemen", als g → ¬m | Eén testgeval, zoals `mag_opnemen(50, 20, True)` geeft `False` |
+| Tegenvoorbeeld | tegenvoorbeeld | Een invoer waarbij de eis onwaar wordt | g waar en m waar: een geblokkeerde pas die toch geld krijgt | Een invoer waarbij de eis waar blijft, zoals (50, 20, False) |
 
 | Misconceptie | Herkennen | Herstellen |
 | --- | --- | --- |

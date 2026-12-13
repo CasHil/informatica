@@ -198,7 +198,7 @@ function siteLink(href, env) {
   const doel = resolve(dirname(env.bestand), decodeURI(padDeel))
   if (!doel.startsWith(root + sep)) return null
   const rel = posixPad(relative(root, doel))
-  const vast = { 'curriculum.md': '/#domeinen', 'lesmodel.md': '/lesmodel/', 'bronnen.md': '/bronnen/', 'README.md': '/' }
+  const vast = { 'curriculum.md': '/#domeinen', 'lesmodel.md': '/lesmodel/norm/', 'zo-werken-de-lessen.md': '/lesmodel/', 'bronnen.md': '/bronnen/', 'README.md': '/' }
   if (vast[rel]) return vast[rel] + (vast[rel].includes('#') ? '' : frag)
   if (!rel.startsWith('lessen/')) return null
   let map = doel
@@ -329,7 +329,7 @@ function tijdlijn(html) {
     const [fase, slide, docent, leerling] = [kol('^fase'), kol('^slide'), kol('docent'), kol('leerling')]
     if (fase < 0 || docent < 0) return heel
     const items = rest.map((r) => `<li><span class="tijd">${r[0]}</span><div class="stap"><p class="fase">${r[fase]}${slide >= 0 && r[slide] ? ` <span class="chip">${/[,–-]|en/.test(r[slide]) ? 'slides' : 'slide'} ${r[slide]}</span>` : ''}</p><p><span class="wie">Docent</span> ${r[docent]}</p>${leerling >= 0 ? `<p><span class="wie">Leerling</span> ${r[leerling]}</p>` : ''}</div></li>`).join('')
-    return `<ol class="tijdlijn">${items}</ol>`
+    return `<ol class="tijdlijn">${items}</ol><p class="waarom"><a href="/lesmodel/">Waarom deze volgorde?</a></p>`
   })
 }
 
@@ -402,7 +402,7 @@ ${opmaak[sleutel] ? opmaak[sleutel](render(tekst, join(map, bestand), code)) : r
 </article>
 ${bestanden}`]
   })
-  const buur = (c, pijl) => (c ? `<a href="/les/${c}/">${pijl === '←' ? '← ' : ''}<span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
+  const buur = (c, rel) => (c ? `<a href="/les/${c}/" rel="${rel}"><small>${rel === 'prev' ? 'Vorige les' : 'Volgende les'}</small><span class="code">${esc(c)}</span> ${esc(info.get(c).titel)}</a>` : '<span></span>')
 
   delen.forEach(([sleutel, label, , sitePad], hier) => {
     const tabs = delen.map(([s, l, , p]) => `<a href="${p}" data-deel="${s}" data-titel="${esc(titelVan(l))}"${s === sleutel ? ' aria-current="page"' : ''}>${l}</a>`).join('')
@@ -411,14 +411,14 @@ ${bestanden}`]
 <p class="pad"><a href="/domein/${i.domein.slug}/">${esc(i.domein.letter)} ${esc(i.domein.naam)}</a> <span aria-hidden="true">/</span> ${esc(i.unit.code)} ${esc(i.unit.naam)}</p>
 <h1><span class="code">${esc(code)}</span> ${esc(i.titel)}</h1>
 <p class="feiten">${esc(niveauTekst(i.niveau.split(' ')[0]))}, 50 minuten</p>
-<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${vis.length ? `<a class="knop rand" href="#zelf-proberen">Zelf proberen</a>` : ''}${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+<div class="acties"><a class="knop vol" href="/dia/${code}/">Dia's openen</a>${heeftWerkblad ? `<a class="knop rand" href="${werkbladPdf(code)}" download>Werkblad als pdf</a>` : ''}</div>
+${vis.length ? `<div class="zelf"><p>Zelf proberen</p><ul>${vis.map((v) => `<li><a href="${visPad(v)}">${esc(v.titel)}</a></li>`).join('')}</ul></div>` : ''}
 </section>
 <nav class="tabs" aria-label="Onderdelen van de les" style="--count:${delen.length};--at:${hier}"><div class="tabs-rij">${tabs}</div><div class="pil" aria-hidden="true"><div class="pil-labels">${labels}</div></div></nav>
 ${delenHtml.map(([s, html]) => `<div class="deel" data-deel="${s}"${s === sleutel ? '' : ' hidden'}>
 ${html}
 </div>`).join('\n')}
-${vis.length ? `<section id="zelf-proberen" class="blok vis-blok"><h2>Zelf proberen</h2><ul class="lijst">${vis.map((v) => `<li><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}</span><span class="pijl" aria-hidden="true">→</span></a></li>`).join('')}</ul></section>` : ''}
-<nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
+<nav class="buren" aria-label="Andere lessen">${buur(vorige, 'prev')}${buur(volgende, 'next')}</nav>`
     schrijf(sitePad, pagina({
       titel: titelVan(label),
       beschrijving: `${label} bij les ${code} ${i.titel}, informatica ${niveauTekst(i.niveau.split(' ')[0])}.`,
@@ -431,8 +431,43 @@ ${vis.length ? `<section id="zelf-proberen" class="blok vis-blok"><h2>Zelf probe
 // ---------- home, domains, lesmodel and bronnen ----------
 
 function domeinRij(d) {
-  return `<li><a href="/domein/${d.slug}/"><span class="letter">${esc(d.letter)}</span><span class="naam">${esc(d.naam)}<small>${aantallen(d.rijen)}</small></span><span class="pijl" aria-hidden="true">→</span></a></li>`
+  return `<li><a href="/domein/${d.slug}/"><span class="letter">${esc(d.letter)}</span><span class="naam">${esc(d.naam)}<small>${aantallen(d.rijen)}</small></span></a></li>`
 }
+
+// Search on the home page. Every word must occur in code, title, unit or domain (accents and
+// case ignored). A code match ranks first, then a title match. Enter opens the first result.
+const ZOEK_LES = `(() => {
+  const vorm = document.querySelector('.zoek-les'); if (!vorm) return
+  const veld = document.getElementById('les-zoek')
+  const uit = document.getElementById('zoek-uit'), lijst = uit.querySelector('ul'), tel = document.getElementById('les-tel')
+  const rest = document.getElementById('domeinen')
+  const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '')
+  const lessen = JSON.parse(document.getElementById('les-data').textContent).map(([c, t, h, n]) => ({ c, t, n, h: norm(h), tn: norm(t), cn: norm(c) }))
+  const MAX = 30
+  let eerste = null
+  vorm.hidden = false
+  const zoek = () => {
+    const q = norm(veld.value.trim())
+    const woorden = q.split(/\\s+/).filter(Boolean)
+    if (!woorden.length) { uit.hidden = true; rest.hidden = false; eerste = null; return }
+    const score = (l) => (l.cn === q ? 0 : l.cn.startsWith(q) ? 1 : l.tn.includes(q) ? 2 : 3)
+    const hits = lessen.filter((l) => woorden.every((w) => l.h.includes(w))).sort((a, b) => score(a) - score(b))
+    eerste = hits[0] ?? null
+    const deel = (klasse, tekst) => Object.assign(document.createElement('span'), { className: klasse, textContent: tekst })
+    lijst.replaceChildren(...hits.slice(0, MAX).map((l) => {
+      const a = Object.assign(document.createElement('a'), { href: '/les/' + l.c + '/' })
+      a.append(deel('code', l.c), deel('naam', l.t), ...(l.n ? [deel('niveau', l.n)] : []))
+      const li = document.createElement('li'); li.append(a); return li
+    }))
+    tel.textContent = hits.length === 0 ? 'Geen les gevonden. Probeer een ander woord of een code als B1.3.' : hits.length === 1 ? 'Eén les.' : hits.length > MAX ? hits.length + ' lessen; de eerste ' + MAX + ' staan hier. Typ verder om minder te zien.' : hits.length + ' lessen.'
+    uit.hidden = false; rest.hidden = true
+  }
+  veld.addEventListener('input', zoek)
+  // On a phone the keyboard covers half the screen: bring the field to the top so the matches show below it.
+  veld.addEventListener('focus', () => { if (innerWidth < 640) vorm.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) })
+  vorm.addEventListener('submit', (e) => { e.preventDefault(); if (eerste) location.href = '/les/' + eerste.c + '/' })
+  if (veld.value) zoek()
+})()`
 
 function voorpagina() {
   // Casper wants the domains alphabetical by letter (8 December 2026), not in teaching order,
@@ -442,13 +477,38 @@ function voorpagina() {
   const kern = groep('kern')
   const g1 = groep('keuze1')
   const g2 = groep('keuze2')
+  // The most common visit is a teacher who knows what tomorrow's lesson is about. So the page
+  // opens with a search over every lesson (code, title, unit, domain); while you type, the
+  // matches replace the domain list. Without JavaScript the search stays hidden and the domain
+  // list is the way in.
+  // Besides code and title, a lesson is found by its key terms (the "Vaste term" column of the
+  // Begrippen table in its lesson plan) and the titles of its visualisations.
+  const termen = (code) => {
+    const bestand = join(perCode.get(code).map, 'lesplan.md')
+    if (!existsSync(bestand)) return ''
+    const regels = readFileSync(bestand, 'utf8').split('\n')
+    const k = regels.findIndex((r) => /^\|\s*Begrip\s*\|\s*Vaste term/.test(r))
+    if (k < 0) return ''
+    const uit = []
+    for (const r of regels.slice(k + 2)) { if (!r.startsWith('|')) break; uit.push(r.split('|')[2] ?? '') }
+    return uit.join(' ').replace(/[`*]/g, '')
+  }
+  const zoekData = volgorde.map((c) => {
+    const i = info.get(c)
+    const vis = (visPerLes.get(c) ?? []).map((v) => v.titel).join(' ')
+    return [c, i.titel, `${c} ${i.titel} ${i.unit.naam} ${i.domein.naam} ${termen(c)} ${vis}`.replace(/\s+/g, ' '), i.niveau.startsWith('hv') ? '' : niveauTekst(i.niveau.split(' ')[0])]
+  })
   const inhoud = `<section class="paneel held">
 <h1>Informatica voor havo en vwo</h1>
-<div class="acties"><a class="knop vol" href="#domeinen">Naar de lessen</a>${visAlle.length ? `<a class="knop rand" href="/visualisaties/">Zelf proberen</a>` : ''}<a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
+<p class="lead">${volgorde.length} lessen van 50 minuten, elk met dia's, een lesplan en een werkblad.</p>
+<form class="zoek-les" role="search" hidden><label for="les-zoek">Zoek een les</label><input id="les-zoek" type="search" placeholder="zoals sorteren of D1.5" autocomplete="off" enterkeyhint="go" aria-describedby="les-tel"></form>
+<div class="acties">${visAlle.length ? `<a class="knop rand" href="/visualisaties/">Zelf proberen</a>` : ''}<a class="knop rand" href="/lesmodel/">Zo werken de lessen</a></div>
 </section>
-<section id="domeinen" class="blok">
+<section id="zoek-uit" class="blok" hidden><h2>Gevonden</h2><p id="les-tel" class="onder" aria-live="polite"></p><ul class="lijst"></ul></section>
+<div id="domeinen">
+<section class="blok">
 <h2>Kernprogramma</h2>
-<p class="onder">Verplicht voor iedereen.</p>
+<p class="onder">Verplicht voor iedereen, volgens de handreiking schoolexamen van SLO.</p>
 <ul class="domeinen">${kern.map(domeinRij).join('')}</ul>
 </section>
 <section class="blok">
@@ -459,6 +519,9 @@ function voorpagina() {
 <h3>Groep 2</h3>
 <ul class="domeinen">${g2.map(domeinRij).join('')}</ul>
 </section>
+</div>
+<script type="application/json" id="les-data">${JSON.stringify(zoekData).replace(/</g, '\\u003c')}</script>
+<script>${ZOEK_LES}</script>
 <section class="blok over">
 <h2>Over deze lessen</h2>
 <p>Elke les duurt 50 minuten en volgt hetzelfde <a href="/lesmodel/">lesmodel</a>: leerlingen ontdekken eerst zelf het idee, daarna volgt uitleg in kleine stappen, met controle van begrip op wisbordjes. Het lesplan zegt per fase wat je doet en wat een fout antwoord betekent.</p>
@@ -485,7 +548,23 @@ ${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>
     schrijf(`/domein/${d.slug}/`, pagina({ titel: `${d.letter} ${d.naam} | ${config.titel}`, beschrijving: `Lessen informatica, domein ${d.letter} ${d.naam}: ${aantallen(d.rijen)}.`, klasse: 'domein', inhoud }))
   }
 
-  for (const [bestand, pad, titel] of [['lesmodel.md', '/lesmodel/', 'Lesmodel'], ['bronnen.md', '/bronnen/', 'Bronnen']]) {
+  // /lesmodel/ explains to teachers why a lesson is built the way it is; the norm that lesson
+  // writers follow (lesmodel.md) is one level deeper. The first heading and paragraph of the
+  // explanation go into the panel.
+  {
+    const bestand = join(root, 'zo-werken-de-lessen.md')
+    // The figure is our own SVG (scripts/lesgolf.svg); Markdown only lets safe tags through.
+    const golf = `<figure class="golf"><div class="golf-raam" tabindex="0" role="region" aria-label="Figuur: de semantische golf van een les">${readFileSync(join(root, 'scripts', 'lesgolf.svg'), 'utf8').trim()}</div><figcaption>De semantische golf van een les: steeds van een voorbeeld naar de regel en weer terug.</figcaption></figure>`
+    const html = render(readFileSync(bestand, 'utf8'), bestand).replace('<p>[figuur: lesgolf]</p>', golf)
+    const [, kop, lead, rest] = html.match(/^<h1>([\s\S]*?)<\/h1>\s*<p>([\s\S]*?)<\/p>([\s\S]*)$/)
+    schrijf('/lesmodel/', pagina({
+      titel: `Zo werken de lessen | ${config.titel}`,
+      beschrijving: 'Waarom elke les informatica dezelfde opbouw heeft: semantische golf, conceptcheckvragen, PRIMM, scaffolding en flow.',
+      klasse: 'lesmodel',
+      inhoud: `<section class="paneel"><p class="pad"><a href="/">Alle lessen</a></p><h1>${kop}</h1><p class="lead">${lead}</p></section>\n<article class="tekst uitleg">${rest}</article>`,
+    }))
+  }
+  for (const [bestand, pad, titel] of [['lesmodel.md', '/lesmodel/norm/', 'Lesmodel: de norm'], ['bronnen.md', '/bronnen/', 'Bronnen']]) {
     const tekst = readFileSync(join(root, bestand), 'utf8')
     schrijf(pad, pagina({ titel: `${titel} | ${config.titel}`, inhoud: `<article class="tekst los">${render(tekst, join(root, bestand))}</article>` }))
   }
@@ -519,7 +598,7 @@ function stijl() {
   writeFileSync(join(uit, '_redirects'), '/vis /visualisaties/ 301\n/vis/* /visualisaties/:splat 301\n')
   writeFileSync(join(uit, '_headers'), `/dia/*/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`)
   writeFileSync(join(uit, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.domein}/sitemap.xml\n`)
-  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/visualisaties/', ...visAlle.map(visPad)] : [])]
+  const urls = ['/', '/lesmodel/', '/lesmodel/norm/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/visualisaties/', ...visAlle.map(visPad)] : [])]
   writeFileSync(join(uit, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${config.domein}${u}</loc></url>`).join('\n')}\n</urlset>\n`)
 }
 
@@ -733,7 +812,7 @@ async function visPaginas() {
     const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen, onderschriften: v.onderschriften?.map((t) => regel(t, v)) }
     const begrippen = (v.begrippen ?? []).map((b) => `<div><dt>${regel(b.term, v)}</dt><dd>${regel(b.uitleg, v)}</dd></div>`).join('')
     const opdrachten = (v.opdrachten ?? []).map((o) => `<li><div class="vraag">${regel(o.vraag, v)}</div>${o.antwoord ? `<details><summary>Wat zie je?</summary><div>${regel(o.antwoord, v)}</div></details>` : ''}</li>`).join('')
-    const buur = (w, pijl) => (w ? `<a href="${visPad(w)}">${pijl === '←' ? '← ' : ''}${esc(w.titel)}${pijl === '→' ? ' →' : ''}</a>` : '<span></span>')
+    const buur = (w, rel) => (w ? `<a href="${visPad(w)}" rel="${rel}"><small>${rel === 'prev' ? 'Vorige' : 'Volgende'}</small>${esc(w.titel)}</a>` : '<span></span>')
     const inhoud = `<section class="paneel vis-kop">
 <p class="pad"><a href="/visualisaties/">Zelf proberen</a> <span aria-hidden="true">/</span> <a href="/les/${v.code}/">${esc(v.code)} ${esc(i.titel)}</a></p>
 <h1>${esc(v.titel)}</h1>
@@ -745,7 +824,7 @@ ${begrippen ? `<details class="vis-begrippen"><summary><span class="titel">Wat j
 ${opdrachten ? `<section class="blok vis-opdrachten"><h2>Probeer dit</h2><ol>${opdrachten}</ol></section>` : ''}
 ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.kern, v)}</section>` : ''}
 <p class="vis-bron">Uit les <a href="/les/${v.code}/">${esc(v.code)} ${esc(i.titel)}</a>. <a href="/dia/${v.code}/${v.dia ? `#/${v.dia}` : ''}">Bekijk in de dia's</a>.</p>
-<nav class="buren">${buur(vorige, '←')}${buur(volgende, '→')}</nav>`
+<nav class="buren" aria-label="Andere visualisaties">${buur(vorige, 'prev')}${buur(volgende, 'next')}</nav>`
     schrijf(visPad(v), pagina({
       titel: `${v.titel} | ${config.titel}`,
       beschrijving: `Interactieve visualisatie bij les ${v.code} ${i.titel}, informatica ${niveauTekst(i.niveau.split(' ')[0])}.`,
@@ -761,7 +840,7 @@ ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${blok(v.ker
   const eerst = (d) => (d.letter === 'S' && d.groep === 'kern' ? 0 : 1)
   const metVis = (d) => d.rijen.map((r) => r.code).filter((c) => info.get(c).domein === d && (visPerLes.get(c) ?? []).length)
   const groep = (g) => domeinen.filter((d) => d.groep === g && metVis(d).length).sort((a, b) => eerst(a) - eerst(b) || a.letter.localeCompare(b.letter, 'nl'))
-  const item = (v, metCode) => `<li data-zoek="${esc(`${v.titel} ${v.code} ${info.get(v.code).titel}`.toLowerCase())}"><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}${metCode ? ` <span class="code">${esc(v.code)}</span>` : ''}</span><span class="pijl" aria-hidden="true">→</span></a></li>`
+  const item = (v, metCode) => `<li data-zoek="${esc(`${v.titel} ${v.code} ${info.get(v.code).titel}`.toLowerCase())}"><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}${metCode ? ` <span class="code">${esc(v.code)}</span>` : ''}</span></a></li>`
   const domeinBlok = (d) => {
     const cs = metVis(d)
     const n = cs.reduce((t, c) => t + visPerLes.get(c).length, 0)

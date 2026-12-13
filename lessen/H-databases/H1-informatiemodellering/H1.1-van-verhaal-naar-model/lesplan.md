@@ -100,6 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 13 | Een team heeft één trainer, een trainer kan meer teams hebben. Welk verband? | B (één trainer, veel teams) | 2 | Slide 12 nog eens, met trainer en team |
 | 3 | 15 | Een docent heeft meer klassen, een klas heeft meer docenten | D (veel-op-veel) | 2 | Slide 7: Yara en de Voorjaarscup hebben allebei meer lijnen |
 | 4 | 16 | Een film draait meer keren, een vertoning is van één film | A (één film, veel vertoningen) | 2 | Rij c van opdracht 2 samen op het bord |
+| 5 | 11 | Mondeling: is geboortejaar een attribuut van lid, ja of nee? En Sam? | Ja, en nee (Sam is één lid) | 1 | Slide 10: "Is dit één gegeven over het lid?" |
 
 Foute antwoorden:
 
@@ -107,6 +108,7 @@ Foute antwoorden:
 - Controle 2: C draait de kanten om (laat opdracht 1b zien: Joris heeft twee lijnen). A vergeet dat een team maar één trainer heeft.
 - Controle 3: A of B kijkt maar één kant op.
 - Controle 4: B of C kijkt niet welke kant "veel" is. D ziet een vertoning niet als ding.
+- Controle 5: ja bij Sam betekent dat de leerling een exemplaar voor een gegeven aanziet, of een attribuut voor een entiteit.
 
 **Slide 16, 5 minuten: werkblad opdracht 2.** Rij a doe je voor, rij b doet de klas met jou, rij c doet iedereen eerst alleen op het wisbordje (controle 4) en daarna op het werkblad. Laat een leerling de twee zinnen van rij c voorlezen: dat is doel 3.
 
@@ -150,6 +152,13 @@ Is minder dan 80% goed bij vraag 2, doe dan aan het begin van H1.2 één verband
 - **Meer steun nodig:** bij opdracht 3 eerst alleen de entiteiten zoeken; de twee vragen staan in de tabelkop.
 
 ## Misconcepties
+
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Entiteit | entiteit | Een soort ding waar je gegevens van bewaart | Lid, team, toernooi | Sam (één lid) of "dinsdag" |
+| Attribuut | attribuut | Eén gegeven over een entiteit | Geboortejaar van een lid | Lid zelf, of "Sam" |
+| Eén-op-veel | één-op-veel | Eén kant heeft één, de andere kant veel | Eén team heeft veel leden, een lid speelt in één team | Lid en toernooi: beide kanten veel |
+| Veel-op-veel | veel-op-veel | Aan beide kanten veel | Een lid doet aan meer toernooien mee, een toernooi heeft meer leden | Lid en team: een lid zit in één team |
 
 | Misconceptie | Herkennen | Herstellen |
 | --- | --- | --- |

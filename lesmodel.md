@@ -1,6 +1,6 @@
 # Lesmodel: hoe elke les is opgebouwd
 
-Elke les in deze map volgt hetzelfde model. Het combineert twee dingen: ontdekkend en visueel leren zoals in de video's van 3Blue1Brown, en zes principes van expliciete instructie. Dit bestand is de norm voor wie een les schrijft of naloopt, mens of AI.
+Elke les in deze map volgt hetzelfde model. Het combineert twee dingen: ontdekkend en visueel leren zoals in de video's van 3Blue1Brown, en zes principes van expliciete instructie. Dit bestand is de norm voor wie een les schrijft of naloopt, mens of AI. Waarom de les zo is opgebouwd, met de theorie erachter (semantische golf, conceptcheckvragen, PRIMM, scaffolding, flow), staat voor docenten in [Zo werken de lessen](zo-werken-de-lessen.md). Botsen de twee, dan geldt dit bestand.
 
 ## De zes principes
 
@@ -23,6 +23,7 @@ Elke les in deze map volgt hetzelfde model. Het combineert twee dingen: ontdekke
 - **Elke demo is voorspellen, waarnemen, verklaren.** Dit geldt ook voor live code, een simulatie en een unplugged-opdracht. De klas voorspelt, ik zeg waar ze op moet letten, ik laat het zien, en een leerling verklaart het verschil. Alleen "kijk maar" is te weinig.
 - **Hele taak eerst** (naar keuze). Een les mag openen met de volledige taak, bijvoorbeeld het hele spel of het hele programma, en pas daarna in stukken uit elkaar halen.
 - **Minstens één expliciete verbinding per les.** Ik zeg hardop hoe twee dingen samenhangen: twee weergaven van hetzelfde (stroomschema en code, zoekvraag en resultaat), de vorige les en deze, of de stof en de wereld van de leerling. In het lesplan staat dat onder "Uitleg in kleine stappen" in een regel `**Verbinding:**`, met de slide.
+- **Een semantische golf.** De uitleg gaat van een concreet voorbeeld naar de vakterm en de regel (inpakken) en meteen weer terug naar een nieuw, concreet voorbeeld (uitpakken). Geen stap blijft alleen abstract: na elke regel volgt een geval waarop de leerling hem toepast.
 - **Eén vaste term per begrip.** Ik wissel mijn woorden niet af ("lijst" of "array", "programma" of "algoritme"): wisselend taalgebruik van de docent veroorzaakt misconcepties.
 
 ## Vaste onderdelen per les
@@ -108,6 +109,7 @@ Practicumlessen en projectlessen wijken hiervan af; het lesplan zegt dan waarom.
 
 **Controle van begrip**
 
+- **Conceptcheckvragen.** Elk kernbegrip uit de tabel `Begrippen` krijgt in de les minstens één conceptcheckvraag: een korte gesloten vraag die je alleen goed beantwoordt als je het begrip snapt ("Is dit een voorbeeld van …, ja of nee?"). Bouw hem uit de kolommen Voorbeeld en Geen voorbeeld. Elk fout antwoord hoort bij een misconceptie uit de tabel.
 - Iedereen antwoordt: op een wisbordje, met stoplichtbekers (groen: ik snap het, oranje: bijna, rood: nee) of op een briefje. Een mondelinge vraag stel ik naast de wisbordjes, niet in plaats ervan.
 - Na een vraag wacht ik minstens drie seconden. Bij een vraag die nadenken vraagt, langer. Ik kies de leerling willekeurig (naamstokjes) en laat een goed antwoord door een tweede leerling in eigen woorden herhalen.
 - Onder de 80% geef ik eerst corrigerende feedback (een ander voorbeeld, een andere weergave) en een extra opgave. Daarna pas begint het zelfstandig werken. Leerlingen die dan nog onder de balk zitten, werken met mij aan de makkelijkste opdracht.
@@ -125,7 +127,7 @@ Op de slide staan hoogstens vier korte punten (zeven woorden per punt, dertig wo
 
 **Hulp in drie stappen.** Eerst een hint in de vorm van een vraag ("Wat moet je doen?", "Hoe controleer je dat?"), dan de eerste stap samen, pas daarna de uitleg. Die vragen stelt de docent; het werkblad heeft geen hulpkaart (helderheidsronde, december 2026). Hulp die de leerling echt nodig heeft, zoals een regel of een formule, staat als kader bij de opdracht.
 
-**Differentiatie.** Elke opdracht in de tabel van "Zelfstandig werken" heeft een soort: `demo` (voordoen), `vastzetting` (oefenen met hetzelfde type), `verdieping` (nieuwe situatie) of `synthese` (zelf iets bouwen of beredeneren). Een les met meerdere routes mag de leerling de route laten kiezen na een zelfcheck met sterren.
+**Differentiatie.** Elke opdracht in de tabel van "Zelfstandig werken" heeft een soort: `demo` (voordoen), `vastzetting` (oefenen met hetzelfde type), `verdieping` (nieuwe situatie) of `synthese` (zelf iets bouwen of beredeneren). Een les met meerdere routes mag de leerling de route laten kiezen na een zelfcheck met sterren. De routes houden elke leerling in de zone van de naaste ontwikkeling: de opdracht is net te moeilijk om zonder steun te doen, en de steun (voorbeeld, aanvullen, leeg) bouwt af. Zo blijft de uitdaging passen bij wat de leerling kan (flow).
 
 ## Lezen, uitleggen, schrijven (programmeerlessen)
 
@@ -134,7 +136,8 @@ Dit onderdeel geldt voor programmeerlessen: alle lessen in domein D en elke les 
 1. **Opener.** Een traceervraag ("welke waarde heeft `x` hierna?") of een uitlegvraag ("wat doet dit stukje code, in gewone woorden?"). Wie fout naloopt, is nog niet klaar om te schrijven.
 2. **Volgorde per nieuwe constructie.** Werkblad en lesplan gaan van traceren via uitleggen naar schrijven. Het lesplan en `antwoorden.md` zeggen welke van de drie een opdracht is; het werkblad niet, want de leerling heeft aan dat label niets.
 3. **Afbouwen.** Eerst een uitgewerkt voorbeeld, dan een aanvulopdracht (code met gaten of een deels ingevulde tabel), dan een lege opdracht.
-4. **Tweetallen.** Bij programmeren werken leerlingen in een tweetal met twee rollen: de bestuurder typt en zegt wat hij doet, de navigator denkt mee en let op fouten. Ze wisselen ongeveer elke 5 minuten. Ik stel de tweetallen samen en leg uit waarom.
+4. **PRIMM.** De volgorde hierboven is het PRIMM-model (Sentance, Waite en Kallia 2019): voorspellen (wat komt er op het scherm?), uitvoeren (draai het en vergelijk), onderzoeken (regel voor regel, met waarden), aanpassen (verander een werkend programma of herstel fouten) en maken (een leeg programma voor een nieuw probleem). Elke nieuwe constructie krijgt minstens één aanpasopdracht vóór de eerste lege opdracht.
+5. **Tweetallen.** Bij programmeren werken leerlingen in een tweetal met twee rollen: de bestuurder typt en zegt wat hij doet, de navigator denkt mee en let op fouten. Ze wisselen ongeveer elke 5 minuten. Ik stel de tweetallen samen en leg uit waarom.
 
 ## Feedback en toetsing
 
@@ -187,10 +190,12 @@ Een les is klaar als alle punten kloppen.
 - [ ] De opdrachten in "Zelfstandig werken" hebben een soort (demo, vastzetting, verdieping, synthese), en het lesplan noemt een feedbackvraag op het niveau van de aanpak.
 - [ ] Het lesplan heeft de regel `**Verbinding:**` met een expliciete verbinding en de slide waar die valt.
 - [ ] Elke demo is voorspellen, waarnemen, verklaren, en de sprekersnotities zeggen waarop de klas let.
+- [ ] De uitleg is een semantische golf: na elke regel of vakterm volgt een nieuw, concreet voorbeeld waarop de leerling hem toepast.
+- [ ] Elk kernbegrip uit `Begrippen` heeft een conceptcheckvraag in de les, gebouwd uit voorbeeld en geen voorbeeld.
 - [ ] Het exit-ticket heeft per vraag het doel, en een regel met de percentages per antwoord en wat ik dan aan het begin van de volgende les doe. Beloof niets over de inhoud van de volgende les dat daar niet staat.
 - [ ] `antwoorden.md` zet een RTTI-label (R, T1, T2 of I) bij elke vraag van het exit-ticket en elke opdracht van het werkblad.
 - [ ] De misconceptietabel heeft de kolommen Misconceptie, Herkennen, Voorkomen, Herstellen en Bron. De tabel `Begrippen` noemt één vaste term per kernbegrip, en de slides en het werkblad gebruiken die term.
-- [ ] In een programmeerles gaan de opdrachten per nieuwe constructie van traceren via uitleggen naar schrijven, bouwt de steun af (voorbeeld, aanvullen, leeg) en zijn tweetallen met bestuurder en navigator door de docent samengesteld.
+- [ ] In een programmeerles gaan de opdrachten per nieuwe constructie van traceren via uitleggen naar schrijven, bouwt de steun af (voorbeeld, aanvullen, leeg), komt er een aanpasopdracht vóór de eerste lege opdracht (PRIMM) en zijn tweetallen met bestuurder en navigator door de docent samengesteld.
 - [ ] Het werkblad volgt "Helderheid": één handeling per vraag, geen labels voor de docent, geen hulpkaart, alles wat de leerling nodig heeft staat erop.
 - [ ] Een spel of hulpmiddel in de les noemt het doel dat het dient. Is er geen doel, dan vervalt het.
 - [ ] Motivatie: de les zegt waarom de stof ertoe doet (relevantie), heeft een uitdaging op het niveau van de route (uitdaging), laat de leerling ergens kiezen, zoals de route of een extra opdracht (keuze), en geeft binnen de les terugkoppeling (feedback).

@@ -96,12 +96,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 10 | Klant 1, Bestelling N: wat zegt het diagram? | A (één klant, veel bestellingen) | 3 | Slide 9, klik 2 en 3, met de twee vragen |
 | 3 | 12 | Elk lid speelt in één team. Wat klopt er niet aan Lid 1, Team N? | C (1 en N omgewisseld) | 3 | Lees de tekening hardop en vergelijk met het verhaal |
 | 4 | 13 | Een film draait meer keren, een vertoning is van één film. Welke getallen? | B (Film 1, Vertoning N) | 2 | Slide 9, klik 2 en 3, met film en vertoning |
+| 5 | 12 | Mondeling: is een kader "Leden" goed, ja of nee? En een kader "Lid"? | Nee, en ja | 2 | Vraag: "Is dit het soort of één exemplaar?" Het kader is het soort, in enkelvoud |
 
 Foute antwoorden:
 
 - Controle 1: A, B en C testen maar één rit. Vraag: "Kunnen twee ritten dit gegeven delen?"
 - Controle 2 en 4: B (controle 2) en A (controle 4) zetten het getal bij het kader waar ze vandaan komen. De andere fouten kijken maar naar één kant.
 - Controle 3: A en B kijken naar de lijn in plaats van naar de getallen.
+- Controle 5: ja bij "Leden" of "Sam" betekent dat de leerling het kader voor een groep of één exemplaar houdt.
 
 **Slide 11, 4 minuten: werkblad opdracht 2b.** Team en Trainer samen. De klas noemt de attributen, kiest de sleutels en het werkwoord, en voorspelt waar de N komt voordat je klikt. Zegt iemand "de naam van het team" als sleutel, vraag dan: "Krijgen twee teams nooit dezelfde naam?"
 
@@ -149,6 +151,12 @@ Zet minder dan 80% de getallen goed, doe dan aan het begin van H1.3 één diagra
 - **Meer steun nodig:** bij opdracht 3 eerst alleen de kaders met sleutels tekenen, en de twee vragen in de kantlijn schrijven.
 
 ## Misconcepties
+
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Sleutel | sleutel | Een gegeven dat elk exemplaar uniek maakt en nooit verandert | `lid_id`, of een bedacht ritnummer | De naam van een lid (drie keer Sam) |
+| Kader | kader | De tekening van één entiteit, met de naam in enkelvoud | Een kader "Lid" | Een kader "Leden" of "Sam" |
+| Lijn | lijn | De tekening van één verband, met een werkwoord en een 1 of N bij elk kader | Lid 1 speelt in Team N | Een lijn zonder werkwoord, of met een naam van een entiteit erop |
 
 | Misconceptie | Herkennen | Herstellen |
 | --- | --- | --- |

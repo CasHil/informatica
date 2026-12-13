@@ -230,7 +230,7 @@ def main():
     for folder in lessons:
         check_lesson(folder, curriculum, problems)
     # Links in the project's own docs.
-    for md in [curriculum_path, ROOT / "lesmodel.md", ROOT / "README.md"]:
+    for md in [curriculum_path, ROOT / "lesmodel.md", ROOT / "zo-werken-de-lessen.md", ROOT / "README.md"]:
         if not md.is_file():
             continue
         for lineno, line in enumerate(md.read_text(encoding="utf-8").splitlines(), 1):

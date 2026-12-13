@@ -338,7 +338,7 @@ const kanVol = typeof document !== 'undefined' && !!document.documentElement.req
           </div>
           <button type="button" class="vk-knop vk-hoofd vk-volgende" :class="{ 'is-eind': aanEind }" :title="aanEind ? 'Terug naar het begin' : 'Volgende stap (→)'" @click="verder">
             <template v-if="aanEind">Opnieuw <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" /></svg></template>
-            <template v-else>{{ klik === 0 ? 'Start' : 'Volgende' }} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></template>
+            <template v-else>{{ klik === 0 ? 'Start' : 'Volgende' }}</template>
           </button>
         </div>
         <div class="vk-gereedschap">

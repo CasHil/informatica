@@ -97,6 +97,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 10 | Team N, Trainer 1: waar komt `trainer_id`? | B (in Team) | 2 | Slide 9 met trainer en team: past het in één cel? |
 | 3 | 13 | Een leerling volgt meer vakken, een vak heeft meer leerlingen. Welke tabellen? | D (een derde tabel met leerling_id en vak_id) | 3 | Slide 4, klik 2 en 3, met leerling en vak |
 | 4 | 15 | De Leeshoek: welke tabellen? | A (met afdeling_id in boeken en de tabel uitleningen) | 2 en 3 | Opdracht 2 klassikaal afmaken met de regel |
+| 5 | 10 | Mondeling: is `toernooi_id` in `toernooien` een primaire sleutel, ja of nee? En `trainer_id` in `teams`? | Ja, en nee (dat is een verwijzing) | 1 | Vraag: "Wijst deze kolom naar een andere tabel?" Slide 9 nog eens |
 
 Foute antwoorden:
 
@@ -104,6 +105,7 @@ Foute antwoorden:
 - Controle 2: A zet de verwijzing aan de 1-kant, C bewaart het twee keer, D maakt een tussentabel.
 - Controle 3: A en B zetten een kolom bij één kant, C is de eerste poging van slide 4.
 - Controle 4: B zet de verwijzing aan de 1-kant, C mist de tussentabel, D zet alleen de kaders om.
+- Controle 5: ja bij `trainer_id` in `teams` betekent dat de leerling sleutel en verwijzing door elkaar haalt.
 
 **Slide 14, 3 minuten: werkblad opdracht 2.** De Leeshoek uit H1.2. De klas zegt per lijn het verband; jij klikt. Afdeling en Boek: de N staat bij Boek, dus `boeken` krijgt `afdeling_id`. Boek en Lid: veel-op-veel, dus de tussentabel `uitleningen` met `boek_id`, `lid_id` en "geleend op".
 
@@ -150,6 +152,12 @@ Is minder dan 80% goed bij vraag 1, zet dan aan het begin van H1.4 één extra v
 - **Meer steun nodig:** bij opdracht 3 eerst alleen de tabellen met sleutels, en bij elke lijn "Waar staat de N?" in de kantlijn.
 
 ## Misconcepties
+
+| Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
+| --- | --- | --- | --- | --- |
+| Primaire sleutel | primaire sleutel | De kolom die elke rij van een tabel uniek maakt | `toernooi_id` in `toernooien` | `trainer_id` in `teams` (dat is een verwijzing) |
+| Verwijzing | verwijzing | Een kolom met de sleutel van een rij in een andere tabel | `trainer_id` in `teams` | De naam van de trainer in `teams` |
+| Tussentabel | tussentabel | Een tabel waarin elke rij één combinatie van twee dingen is | `inschrijvingen` met `lid_id`, `toernooi_id` en betaald | Een kolom `toernooi_1`, `toernooi_2` in `leden` |
 
 | Misconceptie | Herkennen | Herstellen |
 | --- | --- | --- |
