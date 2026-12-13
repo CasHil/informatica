@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "vier-bits-optellen",
     "titel": "Vier bits optellen",
-    "intro": "Getallen van meerdere bits tel je op kolom voor kolom, van rechts naar links, net als op papier. De overdracht van elke kolom gaat naar de kolom links ernaast. Een chip doet dat met een rij optellers achter elkaar. Hier zie je er vier, voor twee getallen van vier bits, **A** en **B**. Klik op **Volgende**: elke klik maakt één kolom af, te beginnen rechts. Onder het plaatje staat wat er in die kolom gebeurt. Met **Probeer zelf** kies je andere getallen.",
+    "intro": "Een chip telt getallen van vier bits op met vier optellers achter elkaar, kolom voor kolom van rechts naar links. Elke klik op **Volgende** maakt één kolom af. Met **Probeer zelf** kies je andere getallen voor **A** en **B**.",
     "stappenMax": 5,
     "instellingen": {
       "a": {
@@ -59,7 +59,7 @@
       },
       {
         "vraag": "Kies bij **Probeer zelf** A = 1111 en B = 0001. Wat is de uitkomst en wat valt je op?",
-        "antwoord": "0000: elke kolom geeft overdracht 1 aan de volgende. Uit de laatste kolom komt een overdracht die niet meer past: overloop. Het goede antwoord is 16, dat past niet in vier bits."
+        "antwoord": "0000: elke kolom geeft overdracht 1 aan de volgende. Uit de laatste kolom komt een overdracht die niet meer past. Dat heet overloop: 16 past niet in vier bits."
       },
       {
         "vraag": "Kies A = 0101 en B = 0000. Welke overdrachten zie je?",
@@ -70,19 +70,19 @@
         "antwoord": "Acht, één per kolom."
       }
     ],
-    "kern": "Bij het optellen van getallen met meer bits loopt de overdracht van kolom naar kolom mee. Dat maakt een rij volledige optellers.",
+    "kern": "Bij getallen van meer bits loopt de overdracht van kolom naar kolom mee. Daarom staan er evenveel volledige optellers achter elkaar als er bits zijn.",
     "begrippen": [
       {
         "term": "Overdracht",
-        "uitleg": "Optellen in binair gaat kolom voor kolom, net als op papier. Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op en gaat de 1 als overdracht naar de kolom links ernaast."
+        "uitleg": "Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op. De 1 gaat als overdracht naar de kolom links ernaast."
       },
       {
         "term": "Volledige opteller",
-        "uitleg": "Een schakeling die twee bits en een overdracht van rechts optelt. Je krijgt een som en een overdracht naar links. Hier is er per kolom één, in het plaatje de blokken met een +."
+        "uitleg": "Een schakeling die twee bits en een overdracht van rechts optelt. Je krijgt een som en een overdracht naar links. In het plaatje is elk blok met een + er één."
       },
       {
         "term": "Overloop",
-        "uitleg": "Een uitkomst die niet meer in vier bits past, omdat de overdracht links uit de laatste kolom komt. Je houdt dan een fout antwoord over."
+        "uitleg": "Een uitkomst die niet in vier bits past, omdat er links uit de laatste kolom een overdracht komt. De uitkomst is dan fout."
       }
     ]
   },
@@ -91,7 +91,7 @@
     "dia": 11,
     "slug": "aftrekken-met-optellers",
     "titel": "Aftrekken met optellers",
-    "intro": "Een chip heeft geen aparte schakeling om af te trekken: hij gebruikt dezelfde optellers. Een aftrekking A min B doe je zo: draai alle bits van B om (van 0 wordt 1 en van 1 wordt 0) en tel dat op bij A, met 1 als overdracht in de eerste kolom. De vijfde bit die links uit komt valt weg. Klik op **Volgende**: eerst wordt B omgedraaid, daarna maakt elke klik één kolom af. Onder het plaatje staat wat er gebeurt. Met **Probeer zelf** kies je andere getallen.",
+    "intro": "Een chip trekt af met dezelfde optellers: draai alle bits van B om en tel op, met 1 als overdracht in de eerste kolom. De eerste klik op **Volgende** draait B om, daarna maakt elke klik één kolom af. Met **Probeer zelf** kies je andere getallen.",
     "stappenMax": 5,
     "instellingen": {
       "a": {
@@ -142,7 +142,7 @@
     "opdrachten": [
       {
         "vraag": "Voorspel 6 min 3 (0110 min 0011). Wat wordt B na het omdraaien?",
-        "antwoord": "1100. Elk bit is omgekeerd. De overdracht in de eerste kolom is 1."
+        "antwoord": "1100: elk bit is omgedraaid. De overdracht in de eerste kolom is 1."
       },
       {
         "vraag": "Wat is het eindresultaat, en wat gebeurt er met de overdracht uit de laatste kolom?",
@@ -161,15 +161,15 @@
     "begrippen": [
       {
         "term": "Overdracht",
-        "uitleg": "Optellen in binair gaat kolom voor kolom, net als op papier. Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op en gaat de 1 als overdracht naar de kolom links ernaast."
+        "uitleg": "Past de uitkomst van een kolom niet in één bit (1 + 1 = 10), dan schrijf je de 0 op. De 1 gaat als overdracht naar de kolom links ernaast."
       },
       {
         "term": "Omdraaien",
-        "uitleg": "Van elk bit van een getal het omgekeerde nemen: 0 wordt 1 en 1 wordt 0. Dat doet een XOR-poort met 1. Een XOR met 0 laat het bit zoals het is."
+        "uitleg": "Van elk bit het omgekeerde nemen: 0 wordt 1 en 1 wordt 0. Een XOR-poort met 1 doet dat; een XOR met 0 laat het bit zoals het is."
       },
       {
         "term": "Overloop",
-        "uitleg": "De overdracht links uit de laatste kolom. Bij optellen betekent dat een fout antwoord. Bij aftrekken laat je hem gewoon vallen."
+        "uitleg": "De overdracht links uit de laatste kolom. Bij optellen is de uitkomst dan fout. Bij aftrekken laat je hem gewoon vallen."
       }
     ]
   },
@@ -178,7 +178,7 @@
     "dia": 13,
     "slug": "rekeneenheid",
     "titel": "De rekeneenheid",
-    "intro": "De rekeneenheid van een processor kan meerdere dingen: optellen, aftrekken, en bewerkingen op de afzonderlijke bits. Hij rekent alle uitkomsten tegelijk uit. Een **opdrachtcode** van twee bits kiest daarna welke uitkomst naar buiten gaat. Hier zie je getallen **A** en **B** van vier bits, de vier uitkomsten en onderaan de gekozen opdracht. Klik op **Volgende** en kijk welke rij wordt gekozen. Onder het plaatje staat wat er gebeurt.",
+    "intro": "De rekeneenheid rekent vier uitkomsten tegelijk uit: TEL, AFTREK, AND en OR. Een **opdrachtcode** van twee bits kiest welke uitkomst naar buiten gaat. Klik op **Volgende** en kijk welke rij gekozen wordt.",
     "opdrachten": [
       {
         "vraag": "Voorspel bij A = 0101 en B = 0011: welke opdrachtcode geeft de uitkomst 0111? Klik daarna door.",
@@ -186,11 +186,11 @@
       },
       {
         "vraag": "Waarom rekent de rekeneenheid alle vier de uitkomsten uit, terwijl er maar één naar buiten gaat?",
-        "antwoord": "De schakelingen voor optellen, aftrekken, AND en OR zitten er alle vier in en werken altijd. De opdrachtcode kiest alleen welke uitkomst de rekeneenheid verlaat."
+        "antwoord": "De schakelingen voor alle vier de bewerkingen zitten erin en werken altijd. De opdrachtcode kiest alleen welke uitkomst naar buiten gaat."
       },
       {
         "vraag": "Wanneer gaat de nul-vlag aan? Wat kun je daarmee doen?",
-        "antwoord": "Als de gekozen uitkomst 0000 is. Trek je twee getallen van elkaar af en gaat de vlag aan, dan zijn ze gelijk. Zo kan een processor getallen vergelijken."
+        "antwoord": "Als de gekozen uitkomst 0000 is. Trek je twee getallen af en gaat de vlag aan, dan zijn ze gelijk. Zo vergelijkt een processor getallen."
       }
     ],
     "kern": "De rekeneenheid rekent alles tegelijk uit en de opdrachtcode kiest één uitkomst. De nul-vlag laat zien of die uitkomst nul is.",
@@ -205,7 +205,7 @@
       },
       {
         "term": "Nul-vlag",
-        "uitleg": "Een lampje dat aangaat (1) als de gekozen uitkomst 0000 is. Zo ziet een processor of een uitkomst nul was, bijvoorbeeld om twee getallen te vergelijken."
+        "uitleg": "Een bit dat 1 wordt als de gekozen uitkomst 0000 is. Zo ziet een processor bijvoorbeeld of twee getallen gelijk zijn."
       }
     ],
     "onderschriften": [
