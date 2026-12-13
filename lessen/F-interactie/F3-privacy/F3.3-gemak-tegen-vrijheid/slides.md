@@ -14,7 +14,7 @@ Een dilemma
 <!--
 Les F3.3. Vorige les: F3.2 (de AVG). Volgende les in het curriculum: F4.1 (de mens als zwakke plek).
 Klaarleggen: wisbordjes en stiften, werkblad F3.3 (één per leerling), exit-tickets, bord voor staafjes.
-Geen computer nodig. Het Lindehof, het systeem en alle personen zijn verzonnen.
+Geen computer nodig.
 -->
 
 ---
@@ -44,7 +44,7 @@ layout: statement
 Ik laat vijf stappen zien. Na elke stap schrijf je J of N.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Het Lindehof is verzonnen. Werkvorm: bij elke stap schrijf je J (doe ik mee) of N (hier stop ik) op werkblad opdracht 1. Eerst schrijven, dan op mijn teken tegelijk omhoog.
+ONTDEKKEN (0:03 tot 0:04). Werkvorm: bij elke stap schrijf je J (doe ik mee) of N (hier stop ik) op werkblad opdracht 1a. Eerst schrijven, dan op mijn teken tegelijk omhoog.
 Ik zeg vooraf niet wat het is of wat de wet zegt.
 -->
 
@@ -309,7 +309,7 @@ Je bouwt een webshop en ziet de klantgegevens. Mag je er reclame mee sturen voor
 <Keuze :opties="['Ja, ze liggen toch voor het grijpen', 'Nee: je gebruikt ze alleen voor het doel waarvoor ze zijn gegeven', 'Ja, als de reclame gratis is', 'Alleen als niemand het merkt']" :goed="1" />
 
 <!--
-CONTROLE 4b (0:29 tot 0:30), doel 4. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 5 (0:29 tot 0:30), doel 4. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Gedragsregel 5 van de VRI-code: gegevens uit de opdracht alleen gebruiken voor het doel waarvoor ze zijn verstrekt.
 Wie A of C kiest, ziet geen verschil tussen kunnen en mogen. Wie D kiest, hoort bij "niemand merkt het": de code zegt dat je handelen toetsbaar moet zijn (regel 6). Ik vraag: "Zou je het ook doen als de klant meekeek?"
 Heeft minder dan 80% het goed, dan lees ik regel 5 voor en doen we de vraag nog een keer met een andere situatie (een ziekenhuisadministratie).
@@ -330,8 +330,8 @@ Schrijf één voorwaarde op je wisbordje die het dilemma kleiner maakt.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36), doel 2. Ik doe 3a voor met de drie zinnen: de belanghebbenden (leerling, ouders, mentor) en hun waarden (vrijheid en privacy; zorg; zorg en overzicht). Daarna doen we 3b: één argument voor en één tegen, in tweetallen en daarna klassikaal. Iedereen doet 3c alleen.
-Controle 5: de voorwaarde op het wisbordje, dan klikken voor de vraag. Goede antwoorden: "alleen op het schoolterrein", "alleen in schooltijd", "de leerling kan het uitzetten", "gegevens na 24 uur wissen", "alleen met toestemming van de leerling".
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36), doel 2. Ik doe 3a voor met de drie zinnen: de belanghebbenden (leerling, ouders, mentor) en hun waarden (vrijheid en privacy; zorg; zorg en overzicht). Daarna doen we 3b: één argument voor en één tegen, in tweetallen en daarna klassikaal. Iedereen doet 3c en 3d alleen.
+Controle 6: de voorwaarde op het wisbordje, dan klikken voor de vraag. Goede antwoorden: "alleen op het schoolterrein", "alleen in schooltijd", "de leerling kan het uitzetten", "gegevens na 24 uur wissen", "alleen met toestemming van de leerling".
 Dit is geen voorwaarde: "het mag niet" of "ouders betalen". Ik vraag: "Welke van de drie vragen van slide 11 beantwoordt jouw voorwaarde?"
 Heeft minder dan 80% het goed, dan doe ik opdracht 3c klassikaal.
 -->
@@ -341,17 +341,17 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3c klassikaal.
 # Nu jij: werk alleen verder op het werkblad
 
 - Eerst opdracht 3 afmaken
-- Havo 2 en 4, vwo 5a en 5b
+- Havo 2 en 4, vwo 5a tot en met 5c
 - Alleen; twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 5 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
-Havo: opdracht 2 (3 min), opdracht 4 (5 min). Vwo: 5a en 5b (8 min). Opdracht 5c, 5d en opdracht 6 zijn huiswerk.
-Ik zeg de zes punten: wat (eerst opdracht 3 afmaken, dan de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en lever niets in; 5c, 5d en 6 zijn huiswerk) en klaar (begin alvast aan opdracht 6).
-Wie bij controle 3 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat je argument een reden heeft?". Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 6 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
+Havo: opdracht 2 (3 min), opdracht 4 (5 min). Vwo: 5a tot en met 5c (8 min). Opdracht 5d, 5e, 6 en 7 zijn huiswerk.
+Ik zeg de zes punten: wat (eerst opdracht 3 afmaken, dan de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; 5d, 5e, 6 en 7 zijn huiswerk) en klaar (begin alvast aan opdracht 6).
+Wie bij controle 3 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 3c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat je argument een reden heeft?". Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
 -->
 
 ---
