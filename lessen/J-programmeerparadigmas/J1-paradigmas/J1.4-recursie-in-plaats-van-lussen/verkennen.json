@@ -13,7 +13,7 @@
         "uitleg": "Het antwoord als je getallen bij elkaar optelt. De som van 3, 1 en 4 is 8."
       }
     ],
-    "intro": "Hoe tel je getallen op als niemand mag opschrijven of doorkrassen en iedereen alleen zijn buur mag vragen? Vier leerlingen staan in een rij, elk met een getal. Achter de rij staat een lege stoel. Iedereen kent alleen zijn eigen getal en vraagt zijn buur: wat is de som van de rest? Klik op **Volgende** om de vragen naar rechts te sturen en de antwoorden terug te zien komen.",
+    "intro": "Vier leerlingen staan in een rij, elk met een getal, en achter de rij staat een lege stoel. Iedereen kent alleen zijn eigen getal en vraagt zijn buur: wat is de som van de rest? Klik op **Volgende** om de vragen naar rechts te sturen en de antwoorden terug te zien komen.",
     "onderschriften": [
       "Vier leerlingen met de getallen 3, 1, 4 en 2, en een lege stoel. Je wilt de som van alle getallen weten. Iedereen kent alleen zijn eigen getal en praat alleen met zijn buur rechts.",
       "Sam heeft het getal 3 en vraagt aan Noor: wat is de som van de rest? Sam kan pas antwoorden als Noor antwoordt, dus Sam wacht.",
@@ -35,11 +35,11 @@
     },
     "opdrachten": [
       {
-        "vraag": "Wat is de som van de rest bij de lege stoel? En waarom niet 1?",
-        "antwoord": "0: de som van niemand is 0. Was het 1, dan zou elk antwoord één te groot zijn, want iedereen rekent door met wat de lege stoel zegt."
+        "vraag": "Wat is de som van de rest bij de lege stoel?",
+        "antwoord": "0: de som van niemand is 0. Was het 1, dan zou elk antwoord één te groot zijn."
       },
       {
-        "vraag": "Voorspel eerst het antwoord van elke leerling, van rechts naar links, voor 3, 1, 4, 2. Klik dan door.",
+        "vraag": "Voorspel voor 3, 1, 4, 2 wat elke leerling antwoordt, van rechts naar links. Klik dan door.",
         "antwoord": "Yara 2 + 0 = 2, Daan 4 + 2 = 6, Noor 1 + 6 = 7 en Sam 3 + 7 = 10. Sam heeft het eindantwoord: 10."
       },
       {
@@ -47,7 +47,7 @@
         "antwoord": "Yara, de laatste in de rij. Haar buur is de lege stoel, en die kent zijn antwoord al zonder te vragen: 0."
       },
       {
-        "vraag": "Zet bij **Probeer zelf** een andere lijst in, bijvoorbeeld 5, 5. Wat is het antwoord van de eerste leerling?",
+        "vraag": "Zet bij **Probeer zelf** de lijst 5, 5 in. Wat antwoordt de eerste leerling?",
         "antwoord": "10. De tweede leerling antwoordt 5 + 0 = 5 en de eerste 5 + 5 = 10."
       }
     ],
@@ -143,26 +143,26 @@
         "uitleg": "Een merkteken op de regel waar een functie is aangeroepen. Als de functie klaar is, gaat het programma daar verder."
       }
     ],
-    "intro": "Als een functie zichzelf aanroept, krijgt elke aanroep een eigen kader met eigen vakjes. De kaders komen op elkaar te liggen, en pas als het onderste antwoord er is, kunnen de andere hun antwoord uitrekenen. De functie `som` telt de getallen van een lijst op. Links staat de code met de regel die nu draait, rechts het geheugen. Klik op **Volgende** en let op de stapel kaders.",
+    "intro": "Als een functie zichzelf aanroept, krijgt elke aanroep een eigen kader met eigen vakjes, en de kaders komen op elkaar te liggen. Links staat de functie `som` met de regel die nu draait, rechts het geheugen. Klik op **Volgende** en let op de stapel kaders.",
     "opdrachten": [
       {
         "vraag": "Klik tot de functie voor de tweede keer wordt aangeroepen. Wat is er veranderd in het geheugen?",
         "antwoord": "Er is een tweede kader bijgekomen met lijst = [1]. Het eerste kader met [3, 1] ligt eronder en blijft bewaard."
       },
       {
-        "vraag": "Hoeveel kaders liggen er tegelijk op het hoogst, en met welke waarden van lijst?",
+        "vraag": "Hoeveel kaders liggen er op het hoogste punt tegelijk op de stapel?",
         "antwoord": "Drie: [3, 1], [1] en []. Elk kader krijgt een lijst die één getal korter is."
       },
       {
-        "vraag": "Wat geeft het kader met de lege lijst terug, en wat gebeurt er daarna?",
-        "antwoord": "0. Dat kader verdwijnt, en het kader eronder rekent 1 + 0 = 1. Daarna rekent het onderste kader 3 + 1 = 4."
+        "vraag": "Wat geeft het kader met de lege lijst terug?",
+        "antwoord": "0. Daarna verdwijnt dat kader en rekent het kader eronder 1 + 0 = 1; het onderste rekent 3 + 1 = 4."
       },
       {
         "vraag": "Verandert er in een kader ooit een vakje?",
         "antwoord": "Nee. Elk kader krijgt zijn lijst één keer en geeft één keer iets terug. Er verandert niets nadat het is gemaakt."
       }
     ],
-    "kern": "Elke aanroep van een functie krijgt een eigen kader. Bij recursie liggen de kaders op elkaar en rekent het onderste, kleinste kader als eerste uit."
+    "kern": "Elke aanroep van een functie krijgt een eigen kader. Bij recursie liggen de kaders op elkaar, en het bovenste kader, met de kleinste lijst, rekent als eerste uit."
   },
   {
     "component": "Vertaal",
@@ -182,21 +182,21 @@
         "uitleg": "Het kleinste geval, waarvan je het antwoord al weet, zoals de lege lijst. Daar stopt de recursie."
       }
     ],
-    "intro": "Dezelfde taak, de som van een lijst, kun je met een lus en met recursie oplossen. Links staat de functie met een lus, rechts dezelfde functie met recursie. Klik op **Volgende** om te zien welke regels bij elkaar horen: een geel gemarkeerde regel links hoort bij de gele regels rechts, met één zin eronder.",
+    "intro": "De som van een lijst kun je met een lus en met recursie uitrekenen. Links staat de versie met een lus, rechts de recursieve versie. Klik op **Volgende**: de regels die bij elkaar horen, lichten tegelijk geel op, met één zin eronder.",
     "opdrachten": [
       {
         "vraag": "Welke regel in de lus hoort bij het basisgeval van de recursie (regel 2 en 3 rechts)?",
         "antwoord": "Regel 2 links: `totaal = 0`. De beginwaarde van de lus is het antwoord bij de lege lijst."
       },
       {
-        "vraag": "Wat gebeurt er in de lus bij elke ronde, en wat doet de recursie daarvoor in de plaats?",
-        "antwoord": "In de lus komt er bij elke ronde een getal bij `totaal` (regel 3 en 4). In de recursie hoort dat bij één stap: `lijst[0] + som(lijst[1:])`."
+        "vraag": "Wat doet de recursie in plaats van de ronde van de lus?",
+        "antwoord": "In de lus komt er bij elke ronde een getal bij `totaal` (regel 3 en 4). In de recursie gebeurt dat in één stap: `lijst[0] + som(lijst[1:])`."
       },
       {
         "vraag": "In welke functie verandert een vakje steeds van waarde?",
         "antwoord": "In de lus: `totaal` krijgt steeds een nieuwe waarde (regel 2 en 4). In de recursie verandert niets: elk kader krijgt zijn lijst één keer."
       }
     ],
-    "kern": "Een lus en recursie lossen hetzelfde op. In de lus verandert een vakje steeds. In de recursie verandert er niets, want elke aanroep krijgt een nieuwe, kleinere lijst."
+    "kern": "Een lus en recursie lossen hetzelfde op. In de lus verandert een vakje steeds; in de recursie verandert niets, want elke aanroep krijgt een nieuwe, kleinere lijst."
   }
 ]
