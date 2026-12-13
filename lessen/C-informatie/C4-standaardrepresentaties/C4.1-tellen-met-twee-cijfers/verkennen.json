@@ -5,20 +5,50 @@
     "slug": "binair-tellen-met-kaarten",
     "titel": "Binair tellen met kaarten",
     "begrippen": [
-      { "term": "Bit", "uitleg": "Het kleinste stukje informatie in een computer: een 0 of een 1, zoals een schakelaar die uit of aan staat." },
-      { "term": "Binair", "uitleg": "Getallen opschrijven met alleen nullen en enen. Een computer rekent zo, omdat hij alleen 'uit' en 'aan' kent." }
+      {
+        "term": "Bit",
+        "uitleg": "Het kleinste stukje informatie in een computer: een 0 of een 1, zoals een schakelaar die uit of aan staat."
+      },
+      {
+        "term": "Binair",
+        "uitleg": "Getallen opschrijven met alleen nullen en enen. Een computer rekent zo, omdat hij alleen 'uit' en 'aan' kent."
+      }
     ],
     "instellingen": {
-      "aantal": { "label": "Aantal kaarten om mee te beginnen", "uitleg": "Kies een getal van 1 tot en met 8.", "min": 1, "max": 8, "stap": 1 },
-      "bits": { "label": "Toon de bits", "uitleg": "Zet aan om onder elke kaart een 1 (open) of 0 (dicht) te zien." }
+      "aantal": {
+        "label": "Aantal kaarten om mee te beginnen",
+        "uitleg": "Kies een getal van 1 tot en met 8.",
+        "min": 1,
+        "max": 8,
+        "stap": 1
+      },
+      "bits": {
+        "label": "Toon de bits",
+        "uitleg": "Zet aan om onder elke kaart een 1 (open) of 0 (dicht) te zien."
+      }
     },
-    "intro": "Een computer heeft maar twee tekens: 0 en 1. Toch kan hij elk getal opslaan. Dat lukt met kaarten die 1, 2, 4, 8 en zo verder stippen hebben: elke kaart ligt open of dicht, en je telt de stippen die je ziet. Klik op een kaart om hem open of dicht te leggen. Het grote getal rechts is de som van de open kaarten. Met **Kaart erbij** komt er links een kaart met dubbel zoveel stippen bij, met **Alles dicht** begin je opnieuw.",
+    "intro": "Elke kaart heeft 1, 2, 4, 8 of meer stippen en ligt open of dicht. Het grote getal rechts is de som van de open kaarten. Klik op een kaart om hem om te draaien; met **Kaart erbij** komt er links een kaart met dubbel zoveel stippen bij.",
     "opdrachten": [
-      { "vraag": "Leg met 4 kaarten het getal 11 neer. Welke kaarten zijn open?", "antwoord": "De kaarten 8, 2 en 1, want 8 + 2 + 1 = 11. De kaart met 4 stippen blijft dicht." },
-      { "vraag": "Hoeveel verschillende getallen kun je met 4 kaarten maken? Wat is het grootste? Controleer het met alle kaarten open en alle kaarten dicht.", "antwoord": "16 getallen, van 0 (alles dicht) tot en met 15 (alles open), want 8 + 4 + 2 + 1 = 15." },
-      { "vraag": "Klik op **Kaart erbij**. Wat gebeurt er met het aantal getallen dat je kunt maken?", "antwoord": "Het aantal verdubbelt: van 16 naar 32 getallen, van 0 tot en met 31. De nieuwe kaart is zelf al groter dan alle andere kaarten samen." },
-      { "vraag": "Zet **Toon de bits** aan en leg 6 neer. Welke bitreeks staat er onder de kaarten?", "antwoord": "`0110`: de kaarten 4 en 2 zijn open (een 1), de kaarten 8 en 1 zijn dicht (een 0). Zo schrijf je 6 binair op." },
-      { "vraag": "Kun je een getal op twee manieren maken? Probeer 9 of 10 met 4 kaarten.", "antwoord": "Nee. Elk getal kan op precies één manier. 9 is altijd 8 + 1 en 10 is altijd 8 + 2." }
+      {
+        "vraag": "Leg met 4 kaarten het getal 11 neer. Welke kaarten zijn open?",
+        "antwoord": "De kaarten 8, 2 en 1, want 8 + 2 + 1 = 11. De kaart met 4 stippen blijft dicht."
+      },
+      {
+        "vraag": "Hoeveel verschillende getallen kun je met 4 kaarten maken? Probeer alles open en alles dicht.",
+        "antwoord": "16 getallen, van 0 (alles dicht) tot en met 15 (alles open), want 8 + 4 + 2 + 1 = 15."
+      },
+      {
+        "vraag": "Klik op **Kaart erbij**. Wat gebeurt er met het aantal getallen dat je kunt maken?",
+        "antwoord": "Het aantal verdubbelt: van 16 naar 32 getallen, van 0 tot en met 31. De nieuwe kaart is zelf al groter dan alle andere kaarten samen."
+      },
+      {
+        "vraag": "Zet **Toon de bits** aan en leg 6 neer. Welke bitreeks staat er onder de kaarten?",
+        "antwoord": "`0110`: de kaarten 4 en 2 zijn open (een 1), de kaarten 8 en 1 zijn dicht (een 0). Zo schrijf je 6 binair op."
+      },
+      {
+        "vraag": "Kun je een getal op twee manieren maken? Probeer 9 of 10 met 4 kaarten.",
+        "antwoord": "Nee. Elk getal kan op precies één manier. 9 is altijd 8 + 1 en 10 is altijd 8 + 2."
+      }
     ],
     "kern": "Met kaarten van 1, 2, 4, 8 en zo verder kun je elk getal op precies één manier maken: elke kaart ligt open (1) of dicht (0). Dat is binair tellen."
   },
@@ -28,20 +58,52 @@
     "slug": "binair-naar-decimaal",
     "titel": "Binair naar decimaal",
     "begrippen": [
-      { "term": "Bitreeks", "uitleg": "Een rij nullen en enen, zoals `1011`. Elke 0 of 1 is een bit." },
-      { "term": "Decimaal", "uitleg": "Het getalsysteem dat jij gebruikt, met de cijfers 0 tot en met 9. Het getal 11 is een decimaal getal." },
-      { "term": "Waarde van een plek", "uitleg": "Elke plek in een bitreeks is een kaart met een eigen waarde: van rechts naar links 1, 2, 4, 8, 16, en zo verder. De 1 helemaal links telt dus het zwaarst." }
+      {
+        "term": "Bitreeks",
+        "uitleg": "Een rij nullen en enen, zoals `1011`. Elke 0 of 1 is een bit."
+      },
+      {
+        "term": "Decimaal",
+        "uitleg": "Het getalsysteem dat jij gebruikt, met de cijfers 0 tot en met 9. Het getal 11 is een decimaal getal."
+      },
+      {
+        "term": "Waarde van een plek",
+        "uitleg": "Elke plek in een bitreeks is een kaart met een eigen waarde: van rechts naar links 1, 2, 4, 8, 16, en zo verder. De 1 helemaal links telt dus het zwaarst."
+      }
     ],
     "stappenMax": 8,
     "instellingen": {
-      "bits": { "label": "De bitreeks", "uitleg": "Kies een reeks van 0 en 1.", "opties": ["1011", "0110", "1111", "0001", "10000001", "11111111"] }
+      "bits": {
+        "label": "De bitreeks",
+        "uitleg": "Kies een reeks van 0 en 1.",
+        "opties": [
+          "1011",
+          "0110",
+          "1111",
+          "0001",
+          "10000001",
+          "11111111"
+        ]
+      }
     },
-    "intro": "Een bitreeks als `1011` is een getal. Je leest het met kaarten: elke plek heeft een eigen waarde (van rechts naar links 1, 2, 4, 8). Staat er een 1, dan ligt de kaart open en telt hij mee. Staat er een 0, dan ligt de kaart dicht. Klik op **Volgende**: bij elke stap kijk je van links naar rechts naar één kaart. Onder de kaarten groeit de som. Met **De bitreeks** kies je een andere reeks.",
+    "intro": "Elke plek in een bitreeks is een kaart met een eigen waarde: van rechts naar links 1, 2, 4, 8. Een 1 is een open kaart die meetelt. Klik op **Volgende** om de kaarten van links naar rechts te bekijken.",
     "opdrachten": [
-      { "vraag": "Loop `1011` stap voor stap door. Welke kaarten tellen mee, en wat is de som?", "antwoord": "De kaarten 8, 2 en 1: 8 + 0 + 2 + 1 = 11. De kaart met 4 is dicht en telt niet mee." },
-      { "vraag": "Kies `0110`. Welk getal staat er? Voorspel het eerst.", "antwoord": "6. De open kaarten zijn 4 en 2, en 4 + 2 = 6. De nul voorop doet niets." },
-      { "vraag": "Kies `1111` en daarna `0001`. Wat zijn het grootste en het kleinste getal met 4 bits?", "antwoord": "`1111` is 15 en `0001` is 1 (en `0000` is 0). Met 4 bits kom je dus niet verder dan 15." },
-      { "vraag": "Kies `10000001`. Waarom is dat getal zoveel groter dan `1001`?", "antwoord": "Het is 129 (128 + 1), terwijl `1001` maar 9 is. Een 1 ver naar links telt veel zwaarder dan een 1 rechts, want elke kaart naar links is twee keer zoveel waard." }
+      {
+        "vraag": "Loop `1011` stap voor stap door. Welke kaarten tellen mee, en wat is de som?",
+        "antwoord": "De kaarten 8, 2 en 1: 8 + 0 + 2 + 1 = 11. De kaart met 4 is dicht en telt niet mee."
+      },
+      {
+        "vraag": "Kies `0110`. Welk getal staat er? Voorspel het eerst.",
+        "antwoord": "6. De open kaarten zijn 4 en 2, en 4 + 2 = 6. De nul voorop doet niets."
+      },
+      {
+        "vraag": "Kies `1111` en daarna `0001`. Wat zijn het grootste en het kleinste getal met 4 bits?",
+        "antwoord": "`1111` is 15 en `0001` is 1 (en `0000` is 0). Met 4 bits kom je dus niet verder dan 15."
+      },
+      {
+        "vraag": "Kies `10000001`. Waarom is dat getal zoveel groter dan `1001`?",
+        "antwoord": "Het is 129 (128 + 1), terwijl `1001` maar 9 is. Een 1 ver naar links telt veel zwaarder dan een 1 rechts, want elke kaart naar links is twee keer zoveel waard."
+      }
     ],
     "kern": "Een bitreeks lees je van links naar rechts: tel de waarde van elke kaart op waar een 1 staat. De plek van een bit bepaalt wat hij waard is."
   },
@@ -51,18 +113,42 @@
     "slug": "decimaal-naar-binair",
     "titel": "Decimaal naar binair",
     "begrippen": [
-      { "term": "Bit", "uitleg": "Een 0 of een 1. Een bitreeks is een rij bits." },
-      { "term": "Waarde van een kaart", "uitleg": "Je kaarten hebben van rechts naar links 1, 2, 4 en 8 stippen. Een open kaart is een 1, een dichte kaart een 0." }
+      {
+        "term": "Bit",
+        "uitleg": "Een 0 of een 1. Een bitreeks is een rij bits."
+      },
+      {
+        "term": "Waarde van een kaart",
+        "uitleg": "Je kaarten hebben van rechts naar links 1, 2, 4 en 8 stippen. Een open kaart is een 1, een dichte kaart een 0."
+      }
     ],
     "instellingen": {
-      "getal": { "label": "Het getal dat je omzet", "uitleg": "Kies een getal van 0 tot en met 15.", "min": 0, "max": 15, "stap": 1 }
+      "getal": {
+        "label": "Het getal dat je omzet",
+        "uitleg": "Kies een getal van 0 tot en met 15.",
+        "min": 0,
+        "max": 15,
+        "stap": 1
+      }
     },
-    "intro": "Een gewoon getal als 13 kun je opschrijven met bits, door kaarten open of dicht te leggen. Je gaat van links naar rechts, van de grootste kaart naar de kleinste, en vraagt bij elke kaart: past hij nog in wat er over is? Past hij, dan ligt hij open (een 1) en trek je zijn waarde af. Past hij niet, dan blijft hij dicht (een 0). Klik op **Volgende**. Met **Het getal dat je omzet** kies je een ander getal.",
+    "intro": "Je zet een getal om door bij elke kaart, van groot naar klein, te vragen: past hij nog in wat er over is? Past hij, dan gaat hij open (een 1) en trek je hem af. Klik op **Volgende** voor de volgende kaart.",
     "opdrachten": [
-      { "vraag": "Loop 13 door. Welke kaarten gaan open, en wat staat er na de vier stappen bij 'Nog erbij'?", "antwoord": "De kaarten 8, 4 en 1 gaan open, de kaart met 2 blijft dicht. Er blijft 0 over, dus 13 is `1101`." },
-      { "vraag": "Kies het getal **8**. Voorspel eerst de bitreeks. Klik daarna door.", "antwoord": "`1000`. De kaart van 8 past, daarna is er niets meer over, dus de andere kaarten blijven dicht." },
-      { "vraag": "Kies **15**. Wat valt op aan de bitreeks?", "antwoord": "`1111`. Elke kaart past: 8, 4, 2 en 1 samen zijn precies 15." },
-      { "vraag": "Kies **0**. Wat wordt dan de bitreeks?", "antwoord": "`0000`. Geen enkele kaart past in 0, dus alle kaarten blijven dicht." }
+      {
+        "vraag": "Loop 13 door. Welke kaarten gaan open, en wat staat er na de vier stappen bij 'Nog erbij'?",
+        "antwoord": "De kaarten 8, 4 en 1 gaan open, de kaart met 2 blijft dicht. Er blijft 0 over, dus 13 is `1101`."
+      },
+      {
+        "vraag": "Kies het getal **8**. Voorspel eerst de bitreeks. Klik daarna door.",
+        "antwoord": "`1000`. De kaart van 8 past, daarna is er niets meer over, dus de andere kaarten blijven dicht."
+      },
+      {
+        "vraag": "Kies **15**. Wat valt op aan de bitreeks?",
+        "antwoord": "`1111`. Elke kaart past: 8, 4, 2 en 1 samen zijn precies 15."
+      },
+      {
+        "vraag": "Kies **0**. Wat wordt dan de bitreeks?",
+        "antwoord": "`0000`. Geen enkele kaart past in 0, dus alle kaarten blijven dicht."
+      }
     ],
     "kern": "Om een getal binair te maken ga je van links naar rechts: past de kaart in wat er over is, dan gaat hij open en trek je zijn waarde af. Anders blijft hij dicht."
   },
@@ -71,8 +157,14 @@
     "slug": "bits-en-aantal-getallen",
     "titel": "Bits en aantal getallen",
     "begrippen": [
-      { "term": "Bit en byte", "uitleg": "Een bit is een 0 of een 1. Een byte is een groepje van 8 bits, de eenheid waarin computers geheugen tellen." },
-      { "term": "Macht van twee", "uitleg": "2 keer 2 keer 2 en zo verder. Met 3 bits zijn dat 2 · 2 · 2 = 8 mogelijkheden, geschreven als 2³." }
+      {
+        "term": "Bit en byte",
+        "uitleg": "Een bit is een 0 of een 1. Een byte is een groepje van 8 bits, de eenheid waarin computers geheugen tellen."
+      },
+      {
+        "term": "Macht van twee",
+        "uitleg": "2 keer 2 keer 2 en zo verder. Met 3 bits zijn dat 2 · 2 · 2 = 8 mogelijkheden, geschreven als 2³."
+      }
     ],
     "onderschriften": [
       "Je begint met één kaart, dus met één bit. Er zijn twee getallen mogelijk: 0 (dicht) en 1 (open). Onder de kaarten staat het aantal en daaronder de rij 2, 4, 8 ... die gaat groeien.",
@@ -84,11 +176,20 @@
       "Een zevende kaart, met 64. Met 7 bits zijn er 128 getallen: 0 tot en met 127.",
       "De achtste kaart, met 128. Acht bits samen heten een byte. Met een byte maak je 256 getallen: 0 tot en met 255."
     ],
-    "intro": "Hoeveel verschillende getallen kun je opschrijven met een vast aantal bits? Dat aantal bepaalt hoe groot een getal in een computer mag zijn. Je begint met één kaart, dus één bit. Bij elke klik op **Volgende** komt er links een kaart bij met dubbel zoveel stippen, en alle kaarten liggen open. Onder de kaarten staat hoeveel bits je hebt, in de rij daaronder hoe het aantal mogelijke getallen groeit, en daaronder het grootste getal dat je kunt maken.",
+    "intro": "Hoeveel getallen kun je maken met een vast aantal bits? Bij elke klik op **Volgende** komt er links een kaart bij met dubbel zoveel stippen. Onder de kaarten zie je hoeveel getallen er zijn en wat het grootste is.",
     "opdrachten": [
-      { "vraag": "Klik tot er 4 kaarten liggen. Hoeveel getallen kun je met 4 bits maken? Tot en met welk getal?", "antwoord": "16 getallen, van 0 tot en met 15." },
-      { "vraag": "Voorspel: hoeveel getallen kun je met 8 bits maken? Klik daarna naar het einde.", "antwoord": "256 getallen, van 0 tot en met 255. 8 bits heet ook wel 1 byte." },
-      { "vraag": "Je gaat van 4 naar 5 bits. Hoeveel getallen komen erbij?", "antwoord": "16: van 16 naar 32 getallen. Elke extra bit geeft er net zoveel bij als je al had." }
+      {
+        "vraag": "Klik tot er 4 kaarten liggen. Hoeveel getallen kun je met 4 bits maken? Tot en met welk getal?",
+        "antwoord": "16 getallen, van 0 tot en met 15."
+      },
+      {
+        "vraag": "Voorspel: hoeveel getallen kun je met 8 bits maken? Klik daarna naar het einde.",
+        "antwoord": "256 getallen, van 0 tot en met 255. 8 bits heet ook wel 1 byte."
+      },
+      {
+        "vraag": "Je gaat van 4 naar 5 bits. Hoeveel getallen komen erbij?",
+        "antwoord": "16: van 16 naar 32 getallen. Elke extra bit geeft er net zoveel bij als je al had."
+      }
     ],
     "kern": "Met n bits kun je 2 tot de macht n getallen maken, van 0 tot en met 2ⁿ − 1. Elke extra bit verdubbelt dat aantal."
   },
@@ -117,7 +218,7 @@
         "stap": 1
       }
     },
-    "intro": "Binair optellen werkt precies zoals optellen met pen en papier, maar met maar twee cijfers: 0 en 1. Je telt kolom voor kolom op, van rechts naar links. Komt er 2 of meer uit, dan schrijf je het laatste cijfer op en gaat een 1 als overdracht naar de kolom links. Hier staan twee getallen als byte, dus acht bits. Klik op **Volgende** om een kolom af te maken. Onder het getal zie je steeds wat er gebeurt. Verander daarna de getallen bij **Probeer zelf**.",
+    "intro": "Binair optellen gaat net als optellen onder elkaar, maar met alleen 0 en 1. Komt er in een kolom 2 of meer uit, dan gaat er een 1 naar de kolom links. Klik op **Volgende** om een kolom af te maken, of kies zelf twee getallen bij **Probeer zelf**.",
     "begrippen": [
       {
         "term": "Bit en byte",
@@ -134,11 +235,11 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel bij 45 + 27 in hoeveel kolommen er een overdracht naar links gaat. Klik daarna alle stappen door.",
+        "vraag": "Voorspel bij 45 + 27: in hoeveel kolommen gaat er een 1 naar links? Klik daarna alle stappen door.",
         "antwoord": "In zes kolommen: de eerste zes kolommen van rechts geven allemaal een som van 2 of 3. In de twee linkse kolommen is er geen overdracht. Het antwoord is `01001000`, dat is 72."
       },
       {
-        "vraag": "Zet bij **Probeer zelf** het eerste getal op 255 en het tweede op 1. Wat gebeurt er in elke kolom, en wat is het antwoord?",
+        "vraag": "Zet bij **Probeer zelf** het eerste getal op 255 en het tweede op 1. Wat is het antwoord?",
         "antwoord": "In elke kolom is de som 2 of 3, dus er gaat steeds een 1 door naar links. Het antwoord is `00000000`, dus 0. Het echte antwoord 256 past niet in acht bits: de 1 die links uit de byte valt is de overloop."
       },
       {
@@ -158,20 +259,47 @@
     "slug": "romeinse-getallen",
     "titel": "Romeinse getallen en binair",
     "begrippen": [
-      { "term": "Plekwaarde", "uitleg": "Wat een cijfer waard is door de plek waar het staat. In 14 staat de 1 op de plek van de tientallen, dus hij is 10 waard. In 41 staat dezelfde 1 op de plek van de eenheden en is hij 1 waard." },
-      { "term": "Grondtal", "uitleg": "Het aantal verschillende cijfers van een talstelsel. Decimaal heeft grondtal 10 (de cijfers 0 tot en met 9), binair grondtal 2 (alleen 0 en 1)." },
-      { "term": "Bit", "uitleg": "Eén cijfer van een binair getal: een 0 of een 1, zoals een schakelaar die uit of aan staat." }
+      {
+        "term": "Plekwaarde",
+        "uitleg": "Wat een cijfer waard is door de plek waar het staat. In 14 staat de 1 op de plek van de tientallen, dus hij is 10 waard. In 41 staat dezelfde 1 op de plek van de eenheden en is hij 1 waard."
+      },
+      {
+        "term": "Grondtal",
+        "uitleg": "Het aantal verschillende cijfers van een talstelsel. Decimaal heeft grondtal 10 (de cijfers 0 tot en met 9), binair grondtal 2 (alleen 0 en 1)."
+      },
+      {
+        "term": "Bit",
+        "uitleg": "Eén cijfer van een binair getal: een 0 of een 1, zoals een schakelaar die uit of aan staat."
+      }
     ],
     "stappen": 3,
     "instellingen": {
-      "getal": { "label": "Het getal", "uitleg": "Kies een getal van 1 tot en met 255.", "min": 1, "max": 255, "stap": 1 }
+      "getal": {
+        "label": "Het getal",
+        "uitleg": "Kies een getal van 1 tot en met 255.",
+        "min": 1,
+        "max": 255,
+        "stap": 1
+      }
     },
-    "intro": "Een getal kun je op verschillende manieren opschrijven. De Romeinen schreven 14 als XIV, wij schrijven 14 en een computer 1110. Hier staat steeds hetzelfde getal in die drie schrijfwijzen naast elkaar. Klik op **Volgende**: eerst zie je hoe je decimaal en binair uitrekent, dan hoe je een Romeins getal leest. Met de schuifbalk of de knoppen kies je een ander getal.",
+    "intro": "Hier staat hetzelfde getal als Romeins, decimaal en binair getal. Klik op **Volgende**: eerst zie je hoe je decimaal en binair uitrekent, dan hoe je een Romeins getal leest. Met de schuifbalk kies je een ander getal.",
     "opdrachten": [
-      { "vraag": "Kies 14 en ga naar de laatste stap. Wat is de X in XIV waard? En de 1 in 14?", "antwoord": "De X is 10 waard. De 1 in 14 is ook 10 waard, want hij staat op de plek van de tientallen. Voor dit getal is dat toeval: zet je de 1 ergens anders, zoals in 41, dan is hij 1 waard. De X blijft altijd 10." },
-      { "vraag": "Kies 19 en kijk bij Romeins. Waarom staat er IX en niet VIIII?", "antwoord": "Een kleiner teken vóór een groter teken trek je af: IX is 10 − 1 = 9. Zo komt 19 uit op XIX, X + IX = 10 + 9. Vier dezelfde tekens achter elkaar schrijf je in Romeins liever niet." },
-      { "vraag": "Kies 255 en vergelijk hoeveel tekens elke schrijfwijze nodig heeft. Wat valt je op?", "antwoord": "Romeins: CCLV, 4 tekens. Decimaal: 255, 3 tekens. Binair: 11111111, 8 tekens. Binair heeft de meeste tekens, maar maar twee soorten, en dat past bij een schakelaar die aan of uit staat." },
-      { "vraag": "Probeer 4, 9 en 44. In welke Romeinse getallen staat een aftrekking en hoe zie je dat?", "antwoord": "In alle drie: IV is 5 − 1, IX is 10 − 1 en XLIV is XL (50 − 10) plus IV (5 − 1). Bij zo'n tweetal staat het kleinere teken vóór het grotere." }
+      {
+        "vraag": "Kies 14 en ga naar de laatste stap. Wat is de X in XIV waard? En de 1 in 14?",
+        "antwoord": "De X is 10 waard. De 1 in 14 is ook 10 waard, want hij staat op de plek van de tientallen. Voor dit getal is dat toeval: zet je de 1 ergens anders, zoals in 41, dan is hij 1 waard. De X blijft altijd 10."
+      },
+      {
+        "vraag": "Kies 19 en kijk bij Romeins. Waarom staat er IX en niet VIIII?",
+        "antwoord": "Een kleiner teken vóór een groter teken trek je af: IX is 10 − 1 = 9. Zo komt 19 uit op XIX, X + IX = 10 + 9. Vier dezelfde tekens achter elkaar schrijf je in Romeins liever niet."
+      },
+      {
+        "vraag": "Kies 255 en vergelijk hoeveel tekens elke schrijfwijze nodig heeft. Wat valt je op?",
+        "antwoord": "Romeins: CCLV, 4 tekens. Decimaal: 255, 3 tekens. Binair: 11111111, 8 tekens. Binair heeft de meeste tekens, maar maar twee soorten, en dat past bij een schakelaar die aan of uit staat."
+      },
+      {
+        "vraag": "Probeer 4, 9 en 44. In welke Romeinse getallen staat een aftrekking en hoe zie je dat?",
+        "antwoord": "In alle drie: IV is 5 − 1, IX is 10 − 1 en XLIV is XL (50 − 10) plus IV (5 − 1). Bij zo'n tweetal staat het kleinere teken vóór het grotere."
+      }
     ],
     "kern": "Bij decimaal en binair bepaalt de plek wat een cijfer waard is; bij Romeinse getallen heeft elk teken een vaste waarde. Een computer gebruikt een plekstelsel met maar twee cijfers, omdat een schakelaar twee standen heeft en je ermee kunt rekenen."
   }
