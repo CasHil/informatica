@@ -4,7 +4,7 @@ Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 
 
 ## Opdracht 0
 
-**a.** (T1) `7.5` (10,0 min 5,0).
+**a.** (T1) `5.0`: 10,0 min 2 × 2,50.
 
 **b.** (T1)
 
@@ -34,7 +34,7 @@ Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 
 
 ## Opdracht 2
 
-(T2) Voorbeeldantwoorden, er zijn meer goede:
+**a.** (T2) Voorbeeldantwoorden, er zijn meer goede:
 
 | Veld | Wat kan er binnenkomen? | Controle |
 | --- | --- | --- |
@@ -58,7 +58,9 @@ Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 
 
 **b.** (I) De controle weigert elk teken dat geen letter is. De naam bevat een `;` en een `=`, dus hij komt het programma niet in. Zonder `;` kan er geen tweede veld in de regel komen.
 
-**c.** (I) Open; een keuze, geen fout. Voordeel: de controle is eenvoudig en laat geen vreemde tekens door. Nadeel: echte namen met een spatie, een streepje of een apostrof worden afgewezen. Een betere controle laat deze tekens ook toe (spatie, streepje) maar weigert `;` en `=`.
+**c.** (I) Een keuze, geen fout: de maker heeft bewust alleen letters toegestaan.
+
+**d.** (I) Open. Voordeel: de controle is eenvoudig en laat geen vreemde tekens door. Nadeel: echte namen met een spatie, een streepje of een apostrof worden afgewezen. Een betere controle laat deze tekens ook toe (spatie, streepje) maar weigert `;` en `=`.
 
 ## Opdracht 4
 
@@ -75,26 +77,36 @@ assert bestel_veilig(-3) == "ongeldig: kies 1 tot en met 10"
 
 Alle vier slagen. De melding in de laatste twee moet precies kloppen, anders slaagt de test niet.
 
-**c.** (T2) `aantal > 4` in plaats van `aantal > 10` (en de melding "kies 1 tot en met 4"). De test voor 10 (`== 25.0`) moet veranderen: 10 is nu ongeldig. De rand verschuift van 10 naar 4: nieuwe tests voor 4 (geldig, 10.0) en 5 (ongeldig).
+**c.** (T2) `aantal > 4` in plaats van `aantal > 10`, met de melding "kies 1 tot en met 4". Nieuwe randtests: 4 (geldig, 10.0) en 5 (ongeldig).
 
-**d.** (T2)
+**d.** (T2) De test voor 10 (`== 25.0`), want 10 is nu ongeldig: de rand verschuift van 10 naar 4.
+
+**e.** (T2)
 
 ```python
 def wachtwoord_is_geldig(wachtwoord):
     return len(wachtwoord) >= 12 and len(wachtwoord) <= 64
 ```
 
-`"kort"`: False. Een zin van 20 tekens: True. 65 tekens: False. Het maximum voorkomt dat iemand het programma zoveel tekst geeft dat het traag wordt of vastloopt (beschikbaarheid).
+`"kort"`: False. Een zin van 20 tekens: True. 65 tekens: False.
+
+**f.** (I) Het maximum voorkomt dat iemand het programma zoveel tekst geeft dat het traag wordt of vastloopt (beschikbaarheid).
 
 ## Opdracht 5
 
 **a.** (I) De app staat bij de gebruiker. Hij kan de app veranderen of een bestelling rechtstreeks naar de server sturen zonder de app. De server is de enige plek waar alle bestellingen binnenkomen en die jij beheert. De controle in de app is voor het gemak van de gebruiker, die op de server voor de veiligheid.
 
-**b.** (I) "Laat alleen letters toe" noemt wat mag. "Weiger ; en =" noemt wat verboden is, en je vergeet dan makkelijk een teken (een nieuwe regel, een aanhalingsteken, een ander teken dat in een opdracht iets betekent). Wat je niet kent, laat je niet door: een lijst van wat mag is veiliger dan een lijst van wat niet mag.
+**b.** (I) "Laat alleen letters toe" noemt wat mag; "weiger ; en =" noemt wat verboden is, en dan vergeet je makkelijk een teken. Wat je niet kent, laat je niet door: een lijst van wat mag is veiliger dan een lijst van wat niet mag.
+
+**c.** (T1) Bijvoorbeeld een nieuwe regel, een aanhalingsteken of een ander teken dat in een opdracht iets betekent.
 
 ## Opdracht 6
 
-(I) Open. Let op: alleen eigen code; drie ongeldige testgevallen met uitvoer; een reparatie die de test laat slagen. Tweede deel: bijvoorbeeld (1) uitzoeken welke versie ik gebruik, (2) uitzoeken in welke versie het is opgelost, (3) bijwerken en mijn tests opnieuw uitvoeren.
+**a.** (I) Open. Let op: alleen eigen code, en alle drie de vragen beantwoord.
+
+**b.** (I) Drie ongeldige testgevallen met uitvoer, en een reparatie die de test laat slagen.
+
+**c.** (I) Bijvoorbeeld (1) uitzoeken welke versie ik gebruik, (2) uitzoeken in welke versie het is opgelost, (3) bijwerken en mijn tests opnieuw uitvoeren.
 
 ## Exit-ticket
 
@@ -107,4 +119,4 @@ def wachtwoord_is_geldig(wachtwoord):
 - Denken dat een fout alleen "in de code" zit; de oorzaak is vaak wat er niet gecontroleerd is.
 - Een controle schrijven die alleen het bereik controleert en het type vergeet (`bestel_veilig("2")`).
 - In `bestel_veilig` de `aantal * PRIJS` laten staan vóór de controle.
-- Opdracht 5: denken dat de controle in de app genoeg is.
+- Opdracht 5a: denken dat de controle in de app genoeg is.

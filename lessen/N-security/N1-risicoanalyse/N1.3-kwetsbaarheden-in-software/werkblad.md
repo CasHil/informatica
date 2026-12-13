@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle programma's op dit werkblad zijn klein en verzonnen, voor op je eigen computer. Je probeert niets uit op een echt systeem of op de computer van een ander.
+> **Alleen je eigen computer.** De programma's op dit werkblad zijn klein en bedacht voor de les. Je probeert niets uit op een echt systeem of op de computer van een ander.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Opdracht 0: de kantine-bestelling (ontdekken, in de les)
+## Opdracht 0: een kantine-bestelling testen
 
 ```python
 PRIJS = 2.50
@@ -19,9 +17,9 @@ saldo = saldo - bestel(2)
 print(saldo)
 ```
 
-**a.** (traceren) Voorspel wat dit programma laat zien. ......
+**a.** Voorspel wat dit programma laat zien. ......
 
-**b.** (traceren) Wat geeft `bestel(...)` voor deze invoer, en wat gebeurt er met het saldo?
+**b.** Vul de tabel in: wat geeft `bestel(...)`, en wat gebeurt er met het saldo?
 
 | Invoer | Wat komt eruit? | Wat gebeurt er met het saldo van 10,0? |
 | --- | --- | --- |
@@ -31,7 +29,7 @@ print(saldo)
 | `bestel(1000)` | | |
 | `bestel("2")` | | |
 
-**c.** Bedenk zelf nog één invoer die het programma niet verwachtte. ............
+**c.** Bedenk nog één invoer die het programma niet verwachtte. ............
 
 ## Wat je nu weet
 
@@ -43,20 +41,20 @@ print(saldo)
 | injectie | gegevens die het programma als opdracht leest |
 | bekende zwakke plek in een bibliotheek | andermans code waar iets mis mee is; het antwoord is updaten |
 
-Drie vragen bij andermans of je eigen code:
+> **Drie vragen bij code, van jezelf of van een ander.**
+>
+> 1. Waar komt invoer binnen?
+> 2. Wat neemt de code aan?
+> 3. Wat gebeurt er als dat niet klopt?
 
-1. Waar komt invoer binnen?
-2. Wat neemt de code aan?
-3. Wat gebeurt er als dat niet klopt?
-
-## Opdracht 1: korting in een webshop (samen)
+## Opdracht 1: een kortingsfunctie testen
 
 ```python
 def korting(prijs, percentage):
     return prijs * (100 - percentage) / 100
 ```
 
-**a.** (traceren) Wat geeft `korting(...)` voor deze invoer? Een kolom is een foutmelding.
+**a.** Vul de tabel in: wat geeft `korting(...)`? Eén uitkomst is een foutmelding.
 
 | Invoer | Uitkomst | Klopt dat met wat de maker bedoelde? |
 | --- | --- | --- |
@@ -66,7 +64,7 @@ def korting(prijs, percentage):
 | `korting(-40, 25)` | | |
 | `korting("40", 25)` | | |
 
-**b.** (schrijven) Extra steun. Vul de ontbrekende regels in.
+**b.** Vul de ontbrekende regel in.
 
 ```python
 def korting_veilig(prijs, percentage):
@@ -77,9 +75,11 @@ def korting_veilig(prijs, percentage):
     return prijs * (100 - percentage) / 100
 ```
 
-## Opdracht 2: een registratieformulier doorlichten (havo en vwo)
+## Opdracht 2: een registratieformulier doorlichten
 
-Een webshop vraagt bij het aanmaken van een account vijf dingen. Zet bij elk veld wat er kan binnenkomen dat de maker niet bedacht, en welke controle je zou toevoegen. Rij 1 doen we samen.
+Een webshop vraagt bij het aanmaken van een account vijf dingen. Rij 1 is al ingevuld.
+
+**a.** Schrijf bij elk veld wat er kan binnenkomen dat de maker niet bedacht, en welke controle je toevoegt.
 
 | Veld | Wat kan er binnenkomen? | Controle |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ Een webshop vraagt bij het aanmaken van een account vijf dingen. Zet bij elk vel
 | wachtwoord | | |
 | opmerking (vrije tekst) | | |
 
-## Opdracht 3: de naamcontrole testen (havo en vwo)
+## Opdracht 3: de naamcontrole testen
 
 ```python
 TOEGESTAAN = "abcdefghijklmnopqrstuvwxyz"
@@ -103,7 +103,7 @@ def naam_is_geldig(naam):
     return True
 ```
 
-**a.** (traceren) Wat geeft `naam_is_geldig(...)` voor deze invoer? Doe het met de hand.
+**a.** Vul de tabel met de hand in: wat geeft `naam_is_geldig(...)`?
 
 | Invoer | `True` of `False`? | Welke regel beslist? |
 | --- | --- | --- |
@@ -113,13 +113,15 @@ def naam_is_geldig(naam):
 | `"Jan Jaap"` | | |
 | `"Sam;rol=beheerder"` | | |
 
-**b.** (uitleggen) Leg uit waarom `"Sam;rol=beheerder"` met deze controle niet meer kan doen wat het op slide 11 deed.
+**b.** Leg uit waarom `"Sam;rol=beheerder"` met deze controle niet meer kan doen wat het op slide 11 deed. ........
 
-**c.** (uitleggen) `"Jan Jaap"` wordt afgewezen. Is dat een fout in de controle of een keuze? Noem een voordeel en een nadeel.
+**c.** `"Jan Jaap"` wordt afgewezen. Is dat een fout in de controle of een keuze? ........
 
-## Opdracht 4: Python, uitvoeren, testen, uitbreiden (huiswerk)
+**d.** Noem een voordeel en een nadeel van deze controle. ........
 
-**a.** (traceren) Typ `bestel` en `bestel_veilig` over. Klopt de uitvoer met opdracht 0 en met slide 8?
+## Opdracht 4: de controle uitvoeren en testen in Python
+
+Deze opdracht maak je thuis.
 
 ```python
 PRIJS = 2.50
@@ -132,23 +134,35 @@ def bestel_veilig(aantal):
     return aantal * PRIJS
 ```
 
-**b.** (schrijven) Schrijf vier `assert`-tests (zoals in D2.3): een gewoon geval, een randgeval aan beide kanten (10 en 11) en een ongeldig geval. Alle vier moeten slagen.
+**a.** Typ `bestel` en `bestel_veilig` over en draai ze met de invoer van opdracht 0b. Vergelijk de uitvoer met slide 8. ........
 
-**c.** (schrijven) De kantine staat maximaal 4 broodjes per bestelling toe. Pas de functie aan en pas je tests aan. Welke test moest je veranderen en waarom?
+**b.** Schrijf vier `assert`-tests, zoals in D2.3: een gewoon geval, de randen 10 en 11, en een ongeldig geval. Alle vier moeten slagen. ........
 
-**d.** (schrijven, vwo) Schrijf `wachtwoord_is_geldig(wachtwoord)`: minstens 12 en hoogstens 64 tekens. Test met `"kort"`, een zin van 20 tekens en een tekst van 65 tekens. Waarom is er een maximum?
+**c.** De kantine staat nu hoogstens 4 broodjes per bestelling toe. Pas de functie en je tests aan. ........
 
-## Opdracht 5: één controle is niet genoeg (vwo)
+**d.** Welke test moest je veranderen, en waarom? ........
 
-**a.** Een app controleert bij het invullen dat het aantal tussen 1 en 10 ligt. De bestelling gaat daarna naar een server. Waarom moet de server dezelfde controle nog een keer doen? Denk aan: waar staat de app?
+**e.** (vwo) Schrijf `wachtwoord_is_geldig(wachtwoord)`: minstens 12 en hoogstens 64 tekens. Test hem met `"kort"`, een zin van 20 tekens en een tekst van 65 tekens. ........
 
-**b.** Je kunt een controle op twee manieren schrijven: "weiger alles met ; of =" of "laat alleen letters toe". Waarom is de tweede manier sterker? Noem een teken dat je vergeet bij de eerste.
+**f.** (vwo) Leg uit waarom er een maximum is. ........
 
-## Opdracht 6: eigen code doorlichten (extra)
+## Opdracht 5: uitleggen waarom één controle niet genoeg is (vwo)
 
-Pak een programma dat je zelf schreef (bijvoorbeeld uit D1.22 tot en met D1.25). Beantwoord de drie vragen: waar komt invoer binnen, wat neemt de code aan, wat gebeurt er als dat niet klopt? Schrijf drie ongeldige testgevallen op, voer ze uit en repareer wat breekt. Alleen je eigen code, nooit die van een ander.
+**a.** Een app controleert bij het invullen dat het aantal tussen 1 en 10 ligt. Daarna gaat de bestelling naar een server. Leg uit waarom de server dezelfde controle nog een keer moet doen. Denk aan: waar staat de app? ........
 
-Tweede deel: kies een bibliotheek die je gebruikt heeft. Wat zou je doen als er een zwakke plek in werd gemeld? Schrijf drie stappen.
+**b.** Je kunt een controle op twee manieren schrijven: "weiger alles met ; of =" of "laat alleen letters toe". Leg uit waarom de tweede manier sterker is. ........
+
+**c.** Noem een teken dat je bij de eerste manier makkelijk vergeet. ........
+
+## Opdracht 6: je eigen code doorlichten (extra)
+
+Gebruik alleen je eigen code, nooit die van een ander.
+
+**a.** Kies een programma dat je zelf schreef, bijvoorbeeld uit D1.22 tot en met D1.25. Beantwoord de drie vragen uit het kader. ........
+
+**b.** Schrijf drie ongeldige testgevallen op, voer ze uit en repareer wat breekt. ........
+
+**c.** In een bibliotheek die je gebruikt, wordt een zwakke plek gemeld. Schrijf de drie stappen op die je dan zet. ........
 
 ## Exit-ticket (knip af en lever in)
 

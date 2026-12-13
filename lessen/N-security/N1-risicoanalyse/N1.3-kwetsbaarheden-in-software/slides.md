@@ -14,7 +14,7 @@ Als invoer niet is wat je dacht
 <!--
 Les N1.3. Vorige les: N1.2 (vertrouwelijk, kloppend, beschikbaar). Volgende les: N1.4 (kwetsbaarheden in mensen, titel in curriculum.md).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.3 (één per leerling), exit-tickets.
-Alle code in deze les is een klein, verzonnen programma voor op je eigen computer. Er komt niets bij wat je op een echt systeem zou proberen.
+Alle code in deze les is een klein programma, bedacht voor de les, voor op je eigen computer. Er komt niets bij wat je op een echt systeem zou proberen.
 -->
 
 ---
@@ -195,7 +195,7 @@ print(is_beheerder(regel))
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee, deel 1: een profielregel bestaat uit een naam en een rol, gescheiden door een puntkomma. De rol is gast, tenzij de tekst "rol=beheerder" in de regel staat.
 Nieuw, maar klein: in werkt ook op tekst (en in het werkblad ook not in). "rol=beheerder" in regel is True als dat stuk ergens in de regel staat (zoals "Finn" in een dictionary in D1.16).
-De klas voorspelt: Sam geeft naam=Sam;rol=gast en False. Dit is een verzonnen mini-systeem; niet echt.
+De klas voorspelt: Sam geeft naam=Sam;rol=gast en False. Dit is een mini-systeem, bedacht voor de les; niet echt.
 -->
 
 ---
@@ -274,7 +274,7 @@ Uitvoer: <b>Update nodig: betaalkoppeling</b>
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: de zwakke plek zit niet alleen in je eigen regels. Elke bibliotheek (D1.21) die je gebruikt is andermans code, en daar kan een bekende kwetsbaarheid in zitten. Zulke bekende zwakke plekken worden openbaar gemeld, met de versie waarin ze zitten en de versie waarin ze zijn opgelost.
-Hier is het een mini-versie: twee dictionaries en een lijst met namen (de lus loopt over de lijst, niet over een dictionary: dat is nog geen havo-stof), namen en versies verzonnen (een derde bibliotheek mag je er zelf bij verzinnen). Plaatjes 2.1 is veilig, want de zwakke versie was 1.9. Betaalkoppeling 1.4 staat in de lijst: update nodig. 
+Hier is het een mini-versie: twee dictionaries en een lijst met namen (de lus loopt over de lijst, niet over een dictionary: dat is nog geen havo-stof), namen en versies bedacht voor de les (een derde bibliotheek mag je er zelf bij bedenken). Plaatjes 2.1 is veilig, want de zwakke versie was 1.9. Betaalkoppeling 1.4 staat in de lijst: update nodig. 
 Ik zeg: "Je programma is zo sterk als zijn zwakste bibliotheek." Dit is ook de reden dat updates (E2.3) zo belangrijk zijn.
 Een echte lijst staat op cve.org; ik laat die hier niet zien (zie Materiaal).
 -->
@@ -343,7 +343,7 @@ Hou je bordje omhoog: één invoer die dit breekt, en de controle die je toevoeg
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 1 en 2. Werkblad opdracht 1. Verzonnen webshop.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 1 en 2. Werkblad opdracht 1. Een webshop, bedacht voor de les.
 Ik doe: korting(40, 25) is 30.0, werkt. Ik stel mijn drie vragen: invoer komt binnen bij prijs en percentage; de code neemt aan dat het percentage tussen 0 en 100 ligt; als dat niet klopt, wordt de prijs negatief (korting(40, 150) is -20.0) of hoger dan het origineel (korting(40, -50) is 60.0).
 Wij doen: de controle erbij, en de klas zegt wat ik moet schrijven: if percentage < 0 or percentage > 100: return "ongeldig".
 Jij doet: op het wisbordje één andere invoer die ook breekt (de prijs negatief, of een tekst in plaats van een getal) en de controle ervoor (2 minuten).
@@ -359,7 +359,7 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b samen voordat het zelfsta
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 3 en 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -371,7 +371,7 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2, 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
 Wie bij controle 2, 3 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (de invoer van een registratieformulier doorlichten, 5 minuten) en 3 (de naamcontrole lezen en testen op papier, 5 minuten). Vwo: opdracht 2 (3 minuten), 3 (3 minuten) en 5 (waarom een controle niet genoeg is, 4 minuten).
 Opdracht 4 (Python uitvoeren en uitbreiden) is huiswerk: daar is een computer voor nodig. Opdracht 6 is extra.
