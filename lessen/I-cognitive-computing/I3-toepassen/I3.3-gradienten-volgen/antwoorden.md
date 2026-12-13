@@ -1,6 +1,6 @@
 # Antwoorden I3.3: Gradiënten volgen
 
-Alle getallen zijn met Python berekend (Python 3.11) en met de hand nagerekend. De foutfunctie is die van I2.2: de som van de kwadraten van (a maal uren plus b min cijfer), met uren 1 tot en met 8 en cijfers 3,5; 4,5; 4,0; 6,0; 6,5; 6,0; 8,0; 8,5. Bij opdracht 1 tot en met 3 staat *b* vast op 2,7.
+Alle getallen zijn met Python berekend en met de hand nagerekend. De foutfunctie is die van I2.2: de som van de kwadraten van (a maal uren plus b min cijfer), met uren 1 tot en met 8 en cijfers 3,5; 4,5; 4,0; 6,0; 6,5; 6,0; 8,0; 8,5. Bij opdracht 1 tot en met 3 staat *b* vast op 2,7.
 
 ## Opdracht 1: dalen in de mist
 
@@ -15,13 +15,13 @@ Referentietabel van de fout en de helling (stapje 0,01, helling afgerond op een 
 | 1,00 | 19,92 | 21,14 | 122 |
 | 0,50 | 10,72 | 9,90 | −82 |
 
-De tabel is een hulpmiddel voor de docent: de leerlingen meten zelf in de les, en de waarden hangen van hun keuzes af. Voor elke a geldt: de computer van de slide rekent dezelfde fouten uit.
+De tabel is een hulpmiddel voor de docent. De waarden in de klas hangen af van de keuzes van de leerlingen; de computer rekent voor elke *a* dezelfde fouten uit als deze tabel.
 
 **1a.** (T2) Open antwoord. Een goed antwoord noemt de grootte van de helling en niet alleen het teken. "Helling −286, dat is heel steil, dus ver naar rechts" is beter dan "naar rechts".
 
 **1b.** (T1) Eigen aantal. De klas haalt een fout onder 2,5 vaak in 4 tot 6 metingen. Referentie: a = 0, 0,57, 0,68, 0,70 geeft 4 metingen met fout 2,16 (het recept van het voordoen). Een leerling die alleen op het teken let (a = 0, 1, 0,5, 0,75, 0,625, 0,6875) heeft 6 metingen nodig: dat is halveren zoals binair zoeken in B1.3. De helling zegt méér dan alleen de kant op: zij zegt ook hoe ver.
 
-**1c.** (I) Voorbeeld: "Hoe steiler de helling, hoe groter de stap, en ik ga naar de kant waar de fout daalt." Goed is elk antwoord dat de grootte van de stap aan de grootte van de helling koppelt.
+**1c.** (I) Voorbeeld: "Hoe steiler de helling, hoe groter de stap, naar de kant waar de fout daalt." Goed is elk antwoord dat de grootte van de stap aan de grootte van de helling koppelt.
 
 ## Opdracht 2: drie stappen na elkaar (T1)
 
@@ -43,7 +43,7 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 
 **c.** (T2) Stap = −0,01 · (−204) = +2,04. Nieuwe a = 2,24. De fout is 482,89: slechter dan 54,16.
 
-**d.** (I) De stap is groter dan de afstand tot de bodem (bodem ligt bij 0,70, we springen naar 2,24). Aan de overkant is de wand steiler, dus de volgende stap is nog groter. Antwoord noemt "voorbij de bodem".
+**d.** (I) De stap is groter dan de afstand tot de bodem: de bodem ligt bij 0,70 en de stap springt naar 2,24. Aan de overkant is de wand steiler, dus de volgende stap is nog groter. Antwoord noemt "voorbij de bodem".
 
 ## Opdracht 4: twee knoppen
 
@@ -69,13 +69,15 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 
 **a.** (T1) Uitvoer: `0.701 2.719 2.155`. De beste lijn uit I2.2 is a = 0,70 en b = 2,71 met fout 2,15 (met de formule voor de kleinste kwadraten: a = 0,7024, b = 2,7143, fout 2,1548). De uitkomst van `daal` ligt er heel dicht bij.
 
-**b.** (I) Stapgrootte 0,0005: uitvoer ongeveer `0.791 2.213 2.568`. Na 1000 rondes is de fout nog te groot: te langzaam. Stapgrootte 0,005: de fout loopt uit de hand (een enorm getal, orde 10 tot de macht 25): de stap is te groot en de bol springt over het dal. Slide 12 liet hetzelfde zien met één knop.
+**b.** (I) Stapgrootte 0,0005: uitvoer ongeveer `0.791 2.213 2.568`. Na 1000 rondes is de fout nog te groot: te langzaam. Stapgrootte 0,005: de fout loopt uit de hand (een enorm getal, orde 10 tot de macht 25): de stap is te groot en de bol springt over het dal. Opdracht 3 liet hetzelfde zien met één knop.
 
 **c.** (T2) 330 rondes tot de fout onder 2,3 komt; 417 rondes tot onder 2,2. Een mogelijke aanpassing: in `daal` na de laatste regel van de lus `if fout(a, b) < 2.3:` met daarin `print(ronde + 1)` en `break`.
 
 **d.** (I) 330 rondes maal 3 aanroepen is 990 aanroepen. De toevalslus uit I2.4 deed er 200 voor fout 2,16. Bij twee knoppen is toeval dus goedkoper dan meten, in het aantal aanroepen. Het verschil komt bij meer knoppen: een willekeurige richting wijst bij heel veel knoppen nauwelijks de goede kant op (ruwweg 1 gedeeld door de wortel uit het aantal knoppen), terwijl de helling per knop de goede kant geeft.
 
-**e.** (I) Alles proberen: 7 tot de macht 9 is 40 353 607 lijnen. Deze methode: 10 aanroepen per ronde (1 plus 9 knoppen), dus 10 000 bij 1000 rondes. Bij een miljoen knoppen is 1 000 001 aanroepen per ronde en duizenden rondes nog altijd te veel. Echte netwerken rekenen alle hellingen tegelijk uit, achteruit door het netwerk: terugrekenen (backpropagation). Dat gebruikt de kettingregel uit wiskunde.
+**e.** (I) Alles proberen: 7 tot de macht 9 is 40 353 607 lijnen. Deze methode: 10 aanroepen per ronde (1 plus 9 knoppen), dus 10 000 bij 1000 rondes.
+
+**f.** (I) 1 000 001 aanroepen per ronde, en dat duizenden rondes lang: te veel rekenwerk. Echte netwerken rekenen alle hellingen tegelijk uit, achteruit door het netwerk: terugrekenen (backpropagation). Dat gebruikt de kettingregel uit de wiskunde.
 
 ## Exit-ticket
 

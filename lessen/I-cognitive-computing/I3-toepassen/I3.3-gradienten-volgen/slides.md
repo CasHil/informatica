@@ -284,12 +284,12 @@ Brug naar I3.1: het recept daar was gewicht min leersnelheid maal fout maal invo
 - Basis: opdracht 3, dan 4
 - Verdieping: opdracht 4, dan 5
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 6 met Python). Anders doe ik eerst opdracht 2 nog eens klassikaal.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 6 met Python). Anders doe ik eerst opdracht 2 nog eens klassikaal.
 Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 4 (4 minuten) en 5a, 5b (4 minuten); 5c en 5d zijn huiswerk. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
