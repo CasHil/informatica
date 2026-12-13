@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De test van het prototype van Fietsklaar (verzonnen app): een nieuwe tester tikt, de docent telt.
+ * De test van het prototype van Fietsklaar: een nieuwe tester tikt, de docent telt.
  * Het beeld hangt alleen af van het kliknummer.
  *
  *   fase="sporen"   (clicks: 3)  de vier schermen; klik 1 tikken 1 en 2, klik 2 tikken 3 en 4,

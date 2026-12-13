@@ -1,12 +1,12 @@
 # Antwoorden UX2.4: Practicum, bouwen en bijsturen
 
-Voor de docent: een uitgewerkt voorbeeld van het dossier, de checklists voor mijlpaal 3, 4 en 5 met veelgemaakte fouten, de antwoorden op de controlevragen en het exit-ticket. De app Fietsklaar en de test zijn verzonnen.
+Voor de docent: een uitgewerkt voorbeeld van het dossier, de checklists voor mijlpaal 3, 4 en 5 met veelgemaakte fouten, de antwoorden op de controlevragen en het exit-ticket.
 
 ## Een uitgewerkt voorbeeld (Fietsklaar, Noor)
 
-**Opdracht 1.** (T1) Versie 1 heeft de schermen `start`, `tijd`, `gegevens`, `klaar`, `mislukt` (vijf). Elke knop leidt naar een bestaand scherm; `mislukt` wordt bereikt vanaf `tijd` (Donderdag 10:00, die tijd is net weg). `padcheck.py` meldt dat het pad klopt.
+**Opdracht 1.** (T1) Versie 1 heeft de schermen `start`, `tijd`, `gegevens`, `klaar`, `mislukt` (vijf). Elke knop leidt naar een bestaand scherm; `mislukt` wordt bereikt vanaf `tijd` (Donderdag 10:00, die tijd is net weg). `padcheck.py` meldt dat het pad klopt. Taakkaart: "Maak een afspraak voor woensdag." Fout: "Tik op Afspraak maken" (noemt de knop).
 
-**Opdracht 2.** (T2) Taak: "Maak een afspraak voor woensdag." De tester (naam ingevuld) tikt:
+**Opdracht 2.** (T2) De tester (naam ingevuld) tikt:
 
 | Tik | Scherm | Waar tikte hij | Nodig? |
 | --- | --- | --- | --- |
@@ -19,18 +19,20 @@ Voor de docent: een uitgewerkt voorbeeld van het dossier, de checklists voor mij
 
 Aantal tikken: 6. Nodig: 3. Extra: 3 (tik 2, 4 en 5). Waar zocht hij: op `gegevens` tikte hij op de knop Andere tijd kiezen en kwam terug bij `tijd`. Op `tijd` tikte hij eerst op de titel. Wat zei hij: "Wat doet dit? Ik wil toch bevestigen?" Gevoel: 3. In de reis was het cijfer voor deze stap 1 en hoopten we op 4.
 
-**Opdracht 3.** (T2)
+**Opdracht 3a.** (T2)
 
 | Probleem | Extra tikken | Gevoelscijfer | Past bij dalpunt? |
 | --- | --- | --- | --- |
 | Op `gegevens` tikte hij op Andere tijd kiezen, en moest opnieuw kiezen | 2 (tik 4 en 5) | 3 | ja, het dalpunt is de stap Afspraak maken |
 | Tik op de titel van `tijd` | 1 (tik 2) | 3 | nee |
 
-Gekozen probleem: het eerste (2 extra tikken). Vwo: "Eerst het eerste: het kost twee extra tikken en het zit in het dalpunt van de reis. De titel kost één tik en zit niet in het dalpunt."
+**b.** Het eerste probleem (2 extra tikken).
+
+**c.** (vwo) "Eerst het eerste: het kost twee extra tikken en het zit in het dalpunt van de reis. De titel kost één tik en zit niet in het dalpunt."
 
 **Opdracht 4.** (T2) Eén wijziging in `v2`: Andere tijd kiezen wordt een klein tekstlinkje in plaats van een knop (de knop Bevestig blijft de enige grote knop). Verwachting: 3 tikken. Meten: tikken tellen bij de volgende test.
 
-Voor de leerling bij de hertest (zoals op slide 8): uitslag 4 tikken; de tik op de titel is gebleven. De verwachting klopte niet, wat zegt dat het eerste probleem is opgelost en dat het volgende (de titel) zichtbaar wordt. Dit voorbeeld komt terug in UX2.5.
+Voor de leerling bij de hertest (zoals op slide 8): uitslag 4 tikken; de tik op de titel is gebleven. De verwachting klopte niet: het eerste probleem is opgelost, en nu wordt het volgende (de titel) zichtbaar. Dit voorbeeld komt terug in UX2.5.
 
 ## Checklists voor het aftekenen
 
@@ -65,7 +67,7 @@ Voor de leerling bij de hertest (zoals op slide 8): uitslag 4 tikken; de tik op 
 | Plan om te meten | "Tikken tellen bij een nieuwe tester" | Geen plan |
 | Logboek | Wat ik deed en welke hulp | Leeg |
 
-Ik haal in de les ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat het zien aan het begin van UX2.5.
+In de les haal je ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat het zien aan het begin van UX2.5.
 
 ## Opdracht 6 (vwo)
 
@@ -75,24 +77,24 @@ Ik haal in de les ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat h
 
 ## Opdracht 7 (extra)
 
-(I) De hertest levert een getal. Klopt het met de verwachting, dan is het gekozen probleem op te lossen gebleken (bij één tester). Klopt het niet, dan staat er in het logboek wat het zegt: het probleem was niet de enige oorzaak, of de wijziging werkte anders dan gedacht. Beide zijn bruikbaar voor de verantwoording van UX2.5.
+**a en b.** (I) De hertest levert een getal. Klopt het met de verwachting, dan is het gekozen probleem op te lossen gebleken (bij één tester). Klopt het niet, dan staat er in het logboek wat het zegt: het probleem was niet de enige oorzaak, of de wijziging werkte anders dan gedacht. Beide zijn bruikbaar voor de verantwoording van UX2.5.
 
 ## Controlevragen
 
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
 | Voorkennis | Een knop wijst naar iets wat niet bestaat | C (een doodlopende knop) |
-| Ontdekken | Hoeveel tikken heeft een nieuwe tester nodig | Verzonnen test: 6 tikken, 3 nodig |
+| Ontdekken | Hoeveel tikken heeft een nieuwe tester nodig | 6 tikken, 3 nodig |
 | 1 | De tester vraagt waar hij moet tikken | B (zwijgen en opschrijven waar hij zoekt) |
 | 2 | Twee wijzigingen, 4 tikken tegenover 6 | D (je weet niet welke wijziging hielp) |
 | 3 | Welke taak geef je | C (Maak een afspraak voor woensdag) |
 
 De goede letters zijn C, B, D en C: de laatste twee volgen elkaar niet op, de eerste twee ook niet.
 
-## Exit-ticket
+## Exit-ticket (slide 15)
 
 1. (R) Doel 1. **Dan zie je waar hij zoekt.** Helpen verbergt het probleem, en je weet niet of de volgende tester dezelfde fout maakt.
 2. (T1) Doel 1. **4 extra tikken** (7 tegenover 3), of het verschil. Niet goed: "7", want dat is het aantal tikken zonder de nodige tikken ernaast.
 3. (T1) Doel 2. **Scherm B**: 3 extra tikken is meer dan 1. Vwo zet het gevoelscijfer erbij. Niet goed: "A, die is makkelijk" (kiezen op gemak in plaats van op extra tikken).
 4. (T2) Doel 2 en 3. **Eén wijziging, en een verwachting in een getal**, bijvoorbeeld "4 tikken of minder". Niet goed: "dat het beter wordt", of twee wijzigingen.
-5. Geen label. Vrije reflectie; ik sorteer de briefjes op vraag 4.
+5. Geen label. Vrije reflectie; sorteer de briefjes op vraag 4.

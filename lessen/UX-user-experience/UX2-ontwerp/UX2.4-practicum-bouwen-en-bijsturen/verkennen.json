@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "tikken-tellen",
     "titel": "Tikken tellen",
-    "intro": "Je ziet het meest wat er misgaat in een prototype als je telt hoeveel tikken een nieuwe tester nodig heeft, vergeleken met wat de maker nodig heeft. Elke tik te veel wijst op iets onduidelijks. Hier zie je de vier schermen van het prototype van Fietsklaar (verzonnen), een app om een afspraak bij een fietsenmaker te maken. Als maker heb je 3 tikken nodig. Een nieuwe tester die het nooit zag, tikt anders. Voorspel hoeveel tikken hij nodig heeft en klik dan op **Volgende**. Donker is een nodige tik, geel is een extra tik.",
+    "intro": "Dit zijn de vier schermen van Fietsklaar, een app om een afspraak bij een fietsenmaker te maken. De maker heeft 3 tikken nodig; voorspel hoeveel een nieuwe tester nodig heeft. Klik dan op **Volgende**: donker is een nodige tik, geel een extra tik.",
     "begrippen": [
       {
         "term": "Extra tik",
@@ -23,7 +23,7 @@
         "antwoord": "Zes tikken, van wie drie nodig zijn. De drie extra tikken zijn gele cirkels."
       },
       {
-        "vraag": "Op welke schermen zitten de extra tikken, en wat zijn ze?",
+        "vraag": "Op welke schermen zitten de extra tikken?",
         "antwoord": "Op Kies een tijd (een tik op de titel, en een tweede tik op Woensdag 16:00) en op Wat is er stuk? (Andere tijd kiezen). De tester zoekt, tikt iets wat niets doet en komt terug."
       },
       {
@@ -38,7 +38,7 @@
     "dia": 8,
     "slug": "een-ding-tegelijk-veranderen",
     "titel": "Een ding tegelijk veranderen",
-    "intro": "Na een test verbeter je het prototype en test je opnieuw. Verander je maar één ding per versie, dan weet je wat het effect was. Schrijf je ook je verwachting op voor je test, dan leer je ook van een uitkomst die anders is. Versie 1 van het prototype van Fietsklaar (verzonnen, een app om een afspraak bij een fietsenmaker te maken) had 6 tikken nodig voor een nieuwe tester. Je verandert één ding en test versie 2. Ga met **Volgende** door de stappen en kijk of je verwachting klopt.",
+    "intro": "Versie 1 van Fietsklaar kostte een nieuwe tester 6 tikken. Je verandert één ding en schrijft vooraf op wat je verwacht. Ga met **Volgende** door de stappen en kijk of je verwachting klopt.",
     "begrippen": [
       {
         "term": "Verwachting",
@@ -53,8 +53,8 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Wat is de ene wijziging, en waarom één wijziging tegelijk?",
-        "antwoord": "Andere tijd kiezen wordt een klein tekstlinkje. Bij twee veranderingen weet je niet welke hielp."
+        "vraag": "Wat is de ene wijziging?",
+        "antwoord": "Andere tijd kiezen wordt een klein tekstlinkje. Je verandert maar één ding: bij twee wijzigingen weet je niet welke hielp."
       },
       {
         "vraag": "Wat was de verwachting en wat was de uitslag?",
