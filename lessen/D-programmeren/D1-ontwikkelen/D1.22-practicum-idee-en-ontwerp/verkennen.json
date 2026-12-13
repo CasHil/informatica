@@ -3,7 +3,7 @@
     "component": "Zeef",
     "slug": "kern-en-uitbreidingen",
     "titel": "Kern en uitbreidingen",
-    "intro": "Als je een programma bouwt, wil je meestal meer dan je in de tijd kunt maken. Daarom kies je eerst een kern: de paar wensen waarmee het programma al iets nuttigs doet. De rest bouw je later erbij, of laat je weg. Hier staan zeven wensen voor een programma dat bijhoudt wie welke spullen van je heeft geleend. Er is één les om te bouwen. Bedenk eerst welke drie wensen je als eerste maakt en klik dan op **Volgende**.",
+    "intro": "Hier staan zeven wensen voor een programma dat bijhoudt wie welke spullen van je heeft geleend. Je hebt één les om te bouwen. Kies eerst zelf de drie wensen die je als eerste maakt en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Kern",
@@ -16,22 +16,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kies zelf drie wensen voor de kern voordat je op **Volgende** klikt. Welke wensen zijn het in de oplossing?",
+        "vraag": "Welke drie wensen horen bij de kern? Kies eerst zelf en klik dan op **Volgende**.",
         "antwoord": "A (een spul toevoegen), B (alle spullen tonen) en D (tellen per persoon). Daarmee kun je al bijhouden wie wat heeft en daar iets over zeggen."
       },
       {
         "vraag": "Waarom hoort 'bewaren in een bestand' (C) niet bij de kern?",
-        "antwoord": "Het programma werkt ook zonder: je kunt toevoegen, tonen en tellen zolang het programma draait. Bewaren maakt het beter, maar is niet nodig voor een eerste werkende versie."
+        "antwoord": "Het programma werkt ook zonder: zolang het draait, kun je toevoegen, tonen en tellen. Bewaren maakt het beter, maar is niet nodig voor een eerste versie."
       },
       {
         "vraag": "Wens F valt af. Wat zou je moeten doen om hem toch te kunnen bouwen?",
-        "antwoord": "Eerst iets leren wat je nog niet kent, zoals berichten versturen. Dat past niet in de tijd, dus je kiest ervoor hem weg te laten."
+        "antwoord": "Eerst iets leren wat je nog niet kunt, zoals berichten versturen. Dat past niet in de tijd, dus laat je hem weg."
       },
       {
         "vraag": "Waarom bouw je de kern eerst, en niet alle wensen een beetje?",
         "antwoord": "Zo heb je na de eerste les een programma dat werkt. Gaat er iets mis met de tijd, dan mis je alleen een uitbreiding. Bouw je alles half, dan werkt niets."
       }
     ],
-    "kern": "Bouw eerst de kern: de kleinste versie die al iets nuttigs doet. Wat het programma beter maakt, voeg je daarna toe, en wat niet kan of te veel tijd kost, laat je weg."
+    "kern": "Bouw eerst de kern: de kleinste versie die al iets nuttigs doet. Daarna voeg je toe wat het beter maakt, en wat niet kan of te veel tijd kost, laat je weg."
   }
 ]
