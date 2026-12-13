@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een nagebouwde productpagina (verzonnen winkel) van 800 bij 340 pixels.
+ * Een nagebouwde productpagina van een fietswinkel, 800 bij 340 pixels.
  * `beter` false: alles even groot, even grijs en even ver uit elkaar.
  * `beter` true: grootte, kleur en afstand sturen de blik. Beide toestanden
  * hebben dezelfde elementen op dezelfde volgorde, alleen de vorm verschilt.

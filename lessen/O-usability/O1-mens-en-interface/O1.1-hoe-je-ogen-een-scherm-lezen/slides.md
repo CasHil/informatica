@@ -13,7 +13,7 @@ Mens en interface
 
 <!--
 Les O1.1, de eerste les van keuzethema O Usability. Vorige les: F1.3 (kern), of een andere les in het keuzegedeelte. Volgende les: O1.2 Geheugen en aandacht.
-Klaarleggen: wisbordjes en stiften, werkblad O1.1 (één per leerling), exit-tickets, eventueel een liniaal (opdracht 2).
+Klaarleggen: wisbordjes en stiften, werkblad O1.1 (één per leerling), exit-tickets, een liniaal per leerling (opdracht 2).
 Ik zeg in één zin wat dit thema is: in F1 beoordeelde je interfaces met vuistregels. In thema O vragen we waarom die regels kloppen: wat doen oog en brein van de gebruiker?
 -->
 
@@ -263,14 +263,14 @@ Wie alleen "kleuren toevoegen" schrijft: "Als alles kleur heeft, valt niets op."
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3, daarna 4
-- Vwo: opdracht 2, 3, daarna 5
-- Eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 2, 4 en 5
+- Vwo: opdracht 2, 3, 4 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Opdracht 7. Wat niet af is, maak je thuis.
 
 </div>
 
@@ -278,10 +278,10 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Havo en vwo beginnen allebei met opdracht 2 (de duim, 3 minuten). Havo daarna 3 (4 minuten) en begin van 4. Vwo daarna 3 (3 minuten) en 5 (3 minuten).
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 1 is huiswerk, evenals de rest van opdracht 4 (havo) of 5 (vwo). Opdracht 6 is extra.
+Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Havo en vwo beginnen allebei met opdracht 2 (de duim). Havo daarna 4 (formulier) en 5 (aanmeldscherm). Vwo daarna 3 (rekenen met de hoek), 4 en 6.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Wie controle 2 lastig vond, begint met opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 1 en wat niet af is, zijn huiswerk. Opdracht 7 is extra.
 -->
 
 ---
