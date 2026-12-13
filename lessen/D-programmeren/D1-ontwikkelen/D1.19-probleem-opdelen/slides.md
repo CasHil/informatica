@@ -228,7 +228,7 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Het zelfstandig
 - Havo: opdracht 2
 - Vwo: opdracht 2, dan opdracht 4
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -242,7 +242,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
 Opdracht 2 is op de computer: het geraamte overtypen, uitvoeren, dan één functie tegelijk afmaken en testen.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie alles tegelijk typt en pas aan het eind uitvoert: "Wanneer heb je voor het laatst uitgevoerd?"
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag bij het rondlopen "Hoe controleer je dat?".
 Opdracht 3 is huiswerk voor iedereen. Vwo maakt ook opdracht 5 thuis.
 -->
