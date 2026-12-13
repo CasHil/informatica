@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Aanmelden tegenover opzeggen bij de verzonnen app Sportvos. Links loopt het
+ * Aanmelden tegenover opzeggen bij de app Sportvos. Links loopt het
  * aanmelden (klik 1 tot en met 3), rechts het opzeggen (klik 4 tot en met 11).
  * Elke klik is één scherm. De teller telt de schermen. Het beeld hangt alleen af
  * van het kliknummer. Zet `clicks: 11` op de slide.

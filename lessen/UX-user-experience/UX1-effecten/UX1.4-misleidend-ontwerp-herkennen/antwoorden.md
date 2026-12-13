@@ -21,23 +21,23 @@ Veelgemaakte fouten:
 
 **E.** (T1) Eerlijk. Het getal klopt (het komt uit het boekingssysteem) en nee zeggen is één tik. Een echte schaarste is informatie.
 
-**F.** (T1) Misleidend (druk). Het getal klopt niet met de werkelijkheid: er zijn twintig kamers vrij. De haast is verzonnen. Effect: voelen.
+**F.** (T1) Misleidend (druk). Het getal klopt niet met de werkelijkheid: er zijn twintig kamers vrij. De haast is nep. Effect: voelen.
 
 **G (vwo).** (I) Het aanbod zelf is eerlijk: het klopt en je kunt nee zeggen (de link "Nee, opzeggen" is er). De route is dat niet: zeven schermen voordat je kunt weg, en de aanbieder wint bij elk scherm. Antwoord: het aanbod is niet het probleem, de moeite eromheen wel. Het geheel is misleidend.
 
-## Opdracht 3 (T2)
+## Opdracht 3
 
-Voorbeeld van een goed antwoord:
+**a.** (T2) Voorbeeld van een goed antwoord:
 
 1. Scherm "Abonnement": knop "Opzeggen" even groot als "Aanmelden" was.
 2. Scherm "Weet je het zeker?": één zin ("Je abonnement loopt door tot 31 maart"), knoppen "Opzeggen" en "Terug".
 3. Scherm "Opgezegd": bevestiging op het scherm en per e-mail.
 
-Wat Sportvos verliest: leden die zonder moeite weggaan, en een deel van de omzet. Wat de gebruiker wint: een duidelijke weg, en vertrouwen. Een leerling die ook noemt dat eerlijke opzeggers vaker terugkomen, heeft een goed punt, maar dat is geen eis.
+**b.** Wat Sportvos verliest: leden die zonder moeite weggaan, en een deel van de omzet. Wat de gebruiker wint: een duidelijke weg, en vertrouwen. Een leerling die ook noemt dat eerlijke opzeggers vaker terugkomen, heeft een goed punt, maar dat is geen eis.
 
-Beoordelen op: hoogstens drie schermen, opzeggen even makkelijk als aanmelden, en geen tekst die je beschaamt of bang maakt.
+Beoordeel a op: hoogstens drie schermen, opzeggen even makkelijk als aanmelden, en geen tekst die je beschaamt of bang maakt.
 
-## Opdracht 4 (vwo)
+## Opdracht 4
 
 **a.** (T2) Voorbeeld: A (druk: de weigerknop beschaamt, dat beperkt je vrije keuze), B (verstopt: je kunt niet geïnformeerd kiezen zonder de totaalprijs), C (moeite: opzeggen belemmert je keuze), D (moeite en verstopt: de standaard is alles aan). Goed is: elk scherm met een reden die naar vrij of geïnformeerd kiezen verwijst. A en B mogen ook als grensgeval genoemd worden als de leerling uitlegt waarom.
 
@@ -49,9 +49,9 @@ Lid 3 onder c van artikel 25 noemt als voorbeeld dat opzeggen moeilijker wordt g
 
 Bron: Verordening (EU) 2022/2065, artikel 25 (lid 1 en 3 nagelezen). Nakijken: artikel 19 (kleine bedrijven uitgezonderd), de ingangsdatum en de werking in Nederland.
 
-## Opdracht 5 (T2)
+## Opdracht 5
 
-Geen vast antwoord. Let op: de leerling gebruikt de drie vragen, noemt een soort en een reden, en schrijft het niet als beschuldiging van een bedrijf.
+(T2) Geen vast antwoord. Let op: de leerling gebruikt de drie vragen, noemt een soort en een reden, en schrijft het niet als beschuldiging van een bedrijf.
 
 ## Exit-ticket
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De boekpagina van het verzonnen hotel "Duinroos" op de site Reisbeer. Links de
+ * De boekpagina van hotel "Duinroos" op de site Reisbeer. Links de
  * pagina, rechts de drie vragen van de test. Klik 1 tot en met 3 onthult een vraag
  * met het antwoord, klik 4 onthult dat de haast niet klopt. Het beeld hangt alleen
  * af van het kliknummer. Zet `clicks: 4` op de slide.
