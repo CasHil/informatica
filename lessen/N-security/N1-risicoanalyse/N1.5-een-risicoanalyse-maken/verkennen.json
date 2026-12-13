@@ -4,14 +4,14 @@
     "dia": 5,
     "slug": "risicomatrix",
     "titel": "Risicomatrix",
-    "intro": "Een risicomatrix helpt je kiezen welk probleem je het eerst oplost, door elk probleem te beoordelen op hoe vaak het gebeurt (kans) en hoe erg het dan is (gevolg). Hier heeft een verzonnen zwemclub zes zorgen, A tot en met F, die links in een lijst staan. Rechts komt een raster waarin elke zorg een plek krijgt. Klik op **Volgende** en kijk waar elke zorg terechtkomt.",
+    "intro": "Een zwemclub heeft zes zorgen, A tot en met F. Rechts komt een raster: hoe vaak het gebeurt (kans) en hoe erg het dan is (gevolg). Klik op **Volgende** en kijk waar elke zorg terechtkomt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst voor zorg A (één wachtwoord overal): welke kans en welk gevolg krijgt hij? Klik daarna tot stap 2.",
         "antwoord": "Kans 3 (vaak) en gevolg 3 (groot): A staat rechtsboven."
       },
       {
-        "vraag": "Stap 3: de vakjes krijgen een getal en een kleur. Hoe komt zo'n getal tot stand, en wat is het getal van A?",
+        "vraag": "Bij stap 3 krijgen de vakjes een getal. Hoe reken je dat getal uit?",
         "antwoord": "Het getal is kans maal gevolg. Bij A is dat 3 maal 3 is 9, het hoogste."
       },
       {
@@ -42,7 +42,7 @@
       "De zes zorgen van de zwemclub als lijst. Welke twee zou jij het eerst oplossen?",
       "Eerst alleen de kans. Elke zorg gaat naar de kolom van zijn kans: C staat bij 1, B en D bij 2, A, E en F bij 3.",
       "Nu ook het gevolg. Elke zorg staat op de plek van zijn kans (horizontaal) en zijn gevolg (verticaal). A staat rechtsboven: vaak en groot.",
-      "Elk vakje krijgt een getal: kans maal gevolg. Rechtsboven is dat 3 maal 3 is 9. Donker is hoog (6 of meer), geel is midden (3 tot 5), licht is laag (1 of 2).",
+      "Elk vakje krijgt een getal: kans maal gevolg. Rechtsboven is dat 3 maal 3 is 9. Donker is hoog (6 of meer), geel is midden (3 of 4), licht is laag (1 of 2).",
       "De lijst staat op volgorde van risico: A (9), B (6), E (6), C (3), F (3), D (2). Bovenaan los je het eerst op."
     ]
   },
@@ -50,7 +50,7 @@
     "component": "Denkstappen",
     "slug": "risico-score-en-reden",
     "titel": "Een risico beoordelen",
-    "intro": "Een score voor een risico is een onderbouwde schatting, geen meting. Daarom noteer je er altijd een reden bij. Hier zie je het voorbeeld van een verzonnen zwemclub. Een nepbericht 'van de bond' vraagt de penningmeester om de inloggegevens van de trainersapp. Bij elke klik op **Volgende** komt er een vraag met een antwoord bij. Bedenk eerst zelf een antwoord.",
+    "intro": "Een nepbericht 'van de bond' vraagt de penningmeester van een zwemclub om de inloggegevens van de trainersapp. Bij elke klik op **Volgende** komt er een vraag met een antwoord bij. Bedenk eerst zelf een antwoord.",
     "opdrachten": [
       {
         "vraag": "Hoe zeg je het risico in één zin?",
@@ -89,7 +89,7 @@
         "uitleg": "Iets wat je doet of instelt om een risico kleiner te maken."
       }
     ],
-    "intro": "Als je een risico kent, kun je er op vier manieren mee omgaan: verkleinen, vermijden, overdragen of accepteren. Hier zie je ze als vier vakken, met een uitleg en een voorbeeld uit een verzonnen zwemclub. Met elke klik op **Volgende** komt er een vak bij. Bedenk bij elk vak eerst wat het zou kunnen zijn.",
+    "intro": "Met een risico kun je vier dingen doen: verkleinen, vermijden, overdragen of accepteren. Met elke klik op **Volgende** komt er een vak bij, met een voorbeeld uit een zwemclub. Bedenk eerst zelf wat het zou kunnen zijn.",
     "opdrachten": [
       {
         "vraag": "De club heeft geen back-up en de pc staat in een natte kelder. Welke keuze is een back-up in de cloud?",

@@ -6,7 +6,9 @@ Alle code is gedraaid met Python 3.11 of nieuwer.
 
 **a.** (T1) Alleen `klaar met map`. `map` bouwt een recept en rekent niets uit, dus er staat nergens `reken`.
 
-**b.** (T2) `1`, `4` en daarna `[9]`. Elke `next` haalt één element uit het recept. Wat al is opgehaald, is weg. Daarom zit alleen het derde element nog in `list(m)`.
+**b.** (T1) `1`, `4` en daarna `[9]`.
+
+**c.** (T2) Elke `next` haalt één element uit het recept, en wat al is opgehaald, is weg. Daarom zit alleen het derde element nog in `list(m)`.
 
 ## Opdracht 1
 
@@ -30,7 +32,7 @@ Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (kwadraat voor
 
 ## Opdracht 3
 
-**a.** (T1) Tien keer `reken`, voor 1 tot en met 10. Dat klopt met slide 7: tien keer `kwadraat`, tien keer `groter_dan_50`, drie uitkomsten (64, 81, 100).
+**a.** (T1) Tien keer `reken`, voor 1 tot en met 10. Ook `groter_dan_50` draait tien keer; de uitkomst is `[64, 81, 100]`. Dit is de keten van slide 7.
 
 **b.** (T2)
 
@@ -81,9 +83,16 @@ def na_elkaar(f, g):
     return samen
 ```
 
+**c.** (T2)
+
+```python
+def plus_een(x):
+    return x + 1
+```
+
 `na_elkaar(kwadraat, plus_een)(3)` is `kwadraat(plus_een(3))` = `kwadraat(4)` = **16**. `na_elkaar(plus_een, kwadraat)(3)` is `plus_een(kwadraat(3))` = `plus_een(9)` = **10**. De volgorde telt: `g` gaat eerst, `f` daarna.
 
-**c.** (T2) `[4, 9, 16]`: eerst plus 1 (2, 3, 4), dan het kwadraat.
+**d.** (T2) `[4, 9, 16]`: eerst plus 1 (2, 3, 4), dan het kwadraat.
 
 ## Opdracht 5
 
@@ -115,7 +124,7 @@ def priemgetallen():
         n = n + 1
 ```
 
-`neem(priemgetallen(), 10)` geeft `[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]`. Veelgemaakte fout: `n = n + 1` alleen uitvoeren in de `if`, waardoor de lus op een niet-priemgetal blijft hangen.
+`neem(priemgetallen(), 10)` geeft `[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]`. Veelgemaakte fout: `n = n + 1` binnen de `if` zetten. Dan blijft de lus hangen op het eerste getal dat geen priemgetal is (4).
 
 ## Exit-ticket (slide 17)
 

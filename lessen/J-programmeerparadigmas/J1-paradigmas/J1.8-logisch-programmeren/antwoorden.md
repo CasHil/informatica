@@ -10,7 +10,7 @@ De acht feiten: `ouder(sam, noor)`, `ouder(sam, yara)`, `ouder(noor, daan)`, `ou
 
 **c.** (T1) Sam. Sam is ouder van Yara en Yara is ouder van Mees. Het feit "Sam is grootouder van Mees" staat nergens, maar volgt uit twee feiten met Yara als schakel.
 
-**d.** (T2) "X is grootouder van Z als X ouder is van Y en Y ouder is van Z." Een goed antwoord noemt de schakel Y die in beide feiten voorkomt. Leerlingen die namen gebruiken ("Sam is grootouder als hij ouder is van iemand die ouder is van iemand") zijn er bijna: vraag dan om letters voor de personen.
+**d.** (T2) "X is grootouder van Z als X ouder is van Y en Y ouder is van Z." Een goed antwoord noemt de schakel Y, die in beide feiten voorkomt. Gebruikt een leerling woorden als "iemand", vraag dan om letters voor de personen.
 
 ## Opdracht 1
 
@@ -59,7 +59,7 @@ def kleinkinderen_van(naam):
     return namen
 ```
 
-`kleinkinderen_van("sam")` geeft `['daan', 'fenna', 'mees']` en `kleinkinderen_van("noor")` geeft `[]`. Veelgemaakte fout: `antwoord["Y"]` teruggeven (dat zijn de kinderen). Of de naam als variabele gebruiken: `naam` heeft een kleine letter nodig, dus `"sam"` werkt en een naam als `"Sam"` maakt er per ongeluk een variabele van.
+`kleinkinderen_van("sam")` geeft `['daan', 'fenna', 'mees']` en `kleinkinderen_van("noor")` geeft `[]`. Veelgemaakte fout: `antwoord["Y"]` teruggeven (dat zijn de kinderen). Of een naam met een hoofdletter meegeven: `"Sam"` is voor de motor een variabele, `"sam"` een vaste naam.
 
 ## Opdracht 4
 
@@ -70,7 +70,9 @@ def kleinkinderen_van(naam):
 3. `None`: X wordt sam, daarna moet X ook noor zijn. Dezelfde variabele heeft overal dezelfde waarde.
 4. `{'Y': 'noor', 'Z': 'daan'}`: Y is al noor en het feit heeft noor op die plek, Z wordt daan.
 
-**b.** (T2) Zonder de aanpassing geeft de vraag 9 antwoorden, waaronder `P = sam, X = noor, Y = noor`: iemand is zijn eigen zus. De motor kent geen "niet dezelfde". Aanpassing in `zoek`:
+**b.** (T2) 9 antwoorden, waaronder `P = sam, X = noor, Y = noor`: iemand is dan zijn eigen broer of zus. De motor kent geen "niet dezelfde".
+
+**c.** (T2)
 
 ```python
 def zoek(doelen, n, antwoord):
@@ -89,13 +91,13 @@ def zoek(doelen, n, antwoord):
     return gevonden
 ```
 
-Vraag `[["ouder", "P", "X"], ["ouder", "P", "Y"], ["ongelijk", "X", "Y"]]` geeft 4 antwoorden: noor en yara (twee keer, in beide volgorden) en daan en fenna (idem). Het doel `ongelijk` staat na de twee `ouder`-doelen: pas dan hebben X en Y een waarde. Zet je het eerst, dan geeft `antwoord["X"]` een `KeyError`.
+De vraag `[["ouder", "P", "X"], ["ouder", "P", "Y"], ["ongelijk", "X", "Y"]]` geeft 4 antwoorden: noor en yara (twee keer, in beide volgorden) en daan en fenna (idem). Het doel `ongelijk` staat na de twee `ouder`-doelen: pas dan hebben X en Y een waarde. Zet je het vooraan, dan geeft `antwoord["X"]` een `KeyError`.
 
 ## Opdracht 5
 
 **a.** (T1) `grootouders_van_lus("mees")` geeft `['sam']`, hetzelfde als de vraag met X = sam.
 
-**b.** (I) Nee. De lusversie zoekt omhoog (via `feit[2] == naam`). Voor de kleinkinderen moet je een nieuwe functie schrijven met de plekken omgedraaid. De regel in de motor werkt in beide richtingen: `[["ouder", "sam", "Y"], ["ouder", "Y", "Z"]]` vindt kleinkinderen, `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]` vindt grootouders. Alleen waar de vaste naam staat, verandert.
+**b.** (I) De lusversie zoekt alleen omhoog (via `feit[2] == naam`). Voor de kleinkinderen schrijf je een nieuwe functie, met de plekken omgedraaid. In de vraag aan de motor verplaats je alleen de vaste naam: `[["ouder", "sam", "Y"], ["ouder", "Y", "Z"]]` vindt kleinkinderen, `[["ouder", "X", "Y"], ["ouder", "Y", "mees"]]` vindt grootouders.
 
 **c.** (I) Voorbeeld van een goed antwoord: In de lusversie bepaal ik de volgorde (eerst alle feiten langs, dan binnenin nog een lus) en welke plek ik vergelijk. In de motorversie schrijf ik alleen op wat waar moet zijn, en de computer zoekt zelf welke feiten erbij passen. Dat is het verschil tussen een stappenplan opschrijven (imperatief) en feiten en regels opschrijven (logisch).
 

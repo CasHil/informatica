@@ -53,7 +53,7 @@ Binnendringen zonder toestemming heet computervredebreuk en is strafbaar, ook al
 SPELREGELS (0:03 tot 0:05). Dit zijn de regels van de les. Ik lees ze voor en zeg waarom, kort.
 Alleen je eigen programma: het programma dat je zo zelf schrijft, op je eigen computer. Niet op school en niet op echte sites: ook niet "even kijken", ook niet "ik meld het daarna".
 Elders een zwakke plek gezien? Melden bij de eigenaar, bij een docent of bij de ICT-beheerder. Niet proberen of het echt zo is.
-Geen netwerk, geen echte pins: het programma maakt geen verbinding; alle namen en pins zijn verzonnen.
+Geen netwerk, geen echte pins: het programma maakt geen verbinding; alle namen en pins bedenken ze zelf.
 De wet: artikel 138ab van het Wetboek van Strafrecht, computervredebreuk. Ik noem geen strafmaat; het gaat erom dat "zonder toestemming" voldoende is. Bron: Wetboek van Strafrecht, art. 138ab lid 1 (wetten.overheid.nl).
 Twee regels erbij: een probe roept alleen je eigen `inloggen` aan (niet het programma van je buur), en twijfel je, dan stop je en vraag je het. Iets proberen op een systeem van een ander "om te helpen" is niet toegestaan. Organisaties die dat willen, zeggen op hun eigen website onder welke regels je mag melden (Coordinated Vulnerability Disclosure, in het Nederlands gecoördineerde kwetsbaarheidsmelding). Bron: Nationaal Cyber Security Centrum (NCSC), CVD-beleid (ncsc.nl/onderwerpen/cvd-beleid).
 Zegt een leerling "dan probeer ik het bij school", dan antwoord ik: "Dat is niet de opdracht, en zonder toestemming strafbaar. Wel kun je melden dat je een zwakke plek denkt te zien."
@@ -98,7 +98,7 @@ const standenA = [{
 <Vangnet :standen="standenA" :nummers="false" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:09). Dit is mijn eigen kluis, een programma dat ik zelf geschreven heb en alleen op mijn eigen computer draait. Gebruikers: sam, noor en daan, met pins van vier cijfers. Alles is verzonnen.
+ONTDEKKEN (0:07 tot 0:09). Dit is mijn eigen kluis, een programma dat ik zelf geschreven heb en alleen op mijn eigen computer draait. Gebruikers: sam, noor en daan, met pins van vier cijfers. Geen van die namen of pins is echt.
 Ik vraag aan de klas: "Alle drie de tests slagen. Is hij veilig?" Twee minuten, tweetallen. "Jullie zijn de aanvaller en kennen de code niet. Wat zou je proberen?"
 Ik verwacht: pins proberen, namen proberen. Ik schrijf de ideeën op het bord. Ik zeg nog niet welke werken.
 Ik vraag: "Hoeveel pins zijn er van vier cijfers?" Tienduizend. "Hoeveel pogingen heb je dan hoogstens nodig?" Tienduizend.
@@ -156,10 +156,10 @@ BOUWEN, M1 (0:13 tot 0:20). Ik doe, wij doen, jij doet.
 Ik doe (1,5 minuut), in mijn editor op het grote scherm, hardop: "Eerst de gebruikers: een dictionary. Naam links, pin rechts, pin als tekst in aanhalingstekens. Dan de functie: eerst kijk ik of de naam er is. Zo niet, dan geef ik een melding terug."
 Wij doen (1,5 minuut): de klas zegt wat de tweede `if` doet: de pin vergelijken met wat er staat. "Wat moet er staan als alles goed is?" Welkom plus de naam.
 Jij doet (4 minuten): de leerlingen schrijven de drie tests (`assert`) en laten ze slagen. Wie vastzit, opent het voorbeeld op het werkblad (opdracht 1), maar typt het over en leest het.
-Instructie voor het zelfstandig werken, in het kort: wat (opdracht 1), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (7 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken af bij M1; de kluis lever je morgen in), klaar (begin aan opdracht 2).
+Instructie voor het zelfstandig werken, in het kort: wat (opdracht 1), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (7 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af bij M1; de kluis lever je morgen in), klaar (begin aan opdracht 2).
 M1 aftekenen (ik loop rond): de kluis draait en alle drie de tests slagen. Dat is het bewijs dat het programma "werkt", precies zoals op slide 5.
 Computers: de eerste minuut gaat op aan opstarten. Wie niet op tijd is, doet de eerste regels op papier.
-Ik zeg nog eens dat de pins verzonnen zijn.
+Ik zeg nog eens dat de pins niet echt zijn.
 -->
 
 ---
@@ -225,7 +225,7 @@ Iedereen voorspelt: de klas schrijft, de bordjes gaan op mijn teken omhoog, dan 
 Goed: A. Pin 1590 is de 1591e pin vanaf 0000: 0000 is poging 1, dus 1590 is poging 1591.
 Wie B kiest, vergeet dat het tellen bij 1 begint (de index is 1590, de poging is 1591). Wie C kiest, denkt dat je alles moet proberen. Wie D kiest, ziet niet dat de probe elke pin probeert.
 Heeft minder dan 80% het goed, dan tellen we samen 0000, 0001, 0002 op het bord: de derde poging heeft pin 0002.
-Eis aan de uitvoer: alle leerlingen halen ('gevonden na', 1591). Wie iets anders krijgt, kijkt eerst of de pin van noor 1590 is en of de tests nog groen zijn.
+Eis aan de uitvoer: alle leerlingen halen ('gevonden na', 1591). Wie iets anders krijgt, kijkt eerst of de pin van noor 1590 is en of de tests nog slagen.
 -->
 
 ---
@@ -365,7 +365,7 @@ Klik 1: drie pogingen, allebei fout. Klik 2: links gaat het door, rechts "Geblok
 In hun eigen programma: `raad_pin("noor")` geeft nu ("geblokkeerd na", 3) en `bestaat` geeft voor alle vier de namen True. Als ze dat zien, is het dicht.
 Verbinding: links het beeld van slide 6, rechts na de fix: dezelfde probe, voor en na. De klas let op het verschil in de teller; een leerling verklaart waarom de probe nu stopt.
 Regel voor elke fix: de tests opnieuw én de probes opnieuw. Wie dat vergeet, merkt niet dat een fix iets anders stuk maakt (zoals de tests van slide 12).
-M3 aftekenen: alle tests groen, `raad_pin("noor")` geeft geblokkeerd na 3, en `bestaat` laat geen verschil meer zien.
+M3 aftekenen: alle tests slagen, `raad_pin("noor")` geeft geblokkeerd na 3, en `bestaat` laat geen verschil meer zien.
 Geeft de probe iets anders, dan kijken we eerst of de teller bij Noor al hoger is dan 0 (de tests hebben Noor niet aangeraakt, de probe wel eerder; start het programma opnieuw).
 -->
 
@@ -391,10 +391,10 @@ Verdieping: de slide "Klaar?" staat tijdens het schrijven klaar voor wie al klaa
 
 - De pins staan leesbaar in de code
 - Bewaar alleen een hash met zout
-- Alle tests blijven groen
+- Alle tests blijven slagen
 
 <!--
-VERDIEPING (staat aan tijdens 0:42 tot 0:46, geen eigen minuten). Opdracht 6 op het werkblad: de leerlingen schrijven `registreren(naam, pin)` met een hash en een zout (E2.3) en laten de tests groen blijven.
+VERDIEPING (staat aan tijdens 0:42 tot 0:46, geen eigen minuten). Opdracht 6 op het werkblad: de leerlingen schrijven `registreren(naam, pin)` met een hash en een zout (E2.3) en laten de tests blijven slagen.
 Eén vraag voor de leerlingen die klaar zijn: "Is een hash van een pin van vier cijfers veilig als iemand de hash heeft?" De meting op het werkblad (10 000 hashes in een fractie van een seconde) beantwoordt dat: nee, want er zijn maar tienduizend pins. Dit doen ze niet met een aanvalsprogramma; ze meten alleen de snelheid.
 De rest is huiswerk.
 -->

@@ -3,22 +3,22 @@
     "component": "EenRichting",
     "slug": "vermenigvuldigen-en-ontbinden",
     "titel": "Vermenigvuldigen en ontbinden",
-    "intro": "Twee priemgetallen vermenigvuldigen is weinig werk. Het product weer in die twee priemgetallen splitsen, ontbinden, is veel werk. Dat verschil is de basis van het open slot. Elke rij laat priemgetallen van een bepaalde grootte zien (2, 4, 6 of 8 cijfers). De lichte balk is het werk van het vermenigvuldigen, de donkere het aantal pogingen om te ontbinden door te delen. Let op de schaal: elke lijn is 10 keer zoveel. Klik op **Volgende** voor grotere priemgetallen.",
+    "intro": "Elke rij laat priemgetallen van een bepaalde grootte zien (2, 4, 6 of 8 cijfers). De lichte balk is het werk van het vermenigvuldigen, de donkere het aantal pogingen om het product te ontbinden; elke lijn is 10 keer zoveel. Klik op **Volgende** voor grotere priemgetallen.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: bij priemgetallen van 4 cijfers, hoeveel pogingen heb je nodig om het product te ontbinden? Klik daarna.",
         "antwoord": "1008 pogingen. Je deelt door 2, 3, 4, tot je bij het kleinste priemgetal komt."
       },
       {
-        "vraag": "Vergelijk de twee balken per rij, van 2 tot 8 cijfers. Wat gebeurt er met het vermenigvuldigen en wat met het ontbinden?",
-        "antwoord": "Vermenigvuldigen blijft klein: 4, 16, 36, 64 stappen. Ontbinden groeit enorm: 46, 1008, 100.002 en ruim 10 miljoen pogingen."
+        "vraag": "Vergelijk de twee balken per rij, van 2 tot 8 cijfers. Welk werk groeit het snelst?",
+        "antwoord": "Het ontbinden: 46, 1008, 100.002 en ruim 10 miljoen pogingen. Vermenigvuldigen blijft klein: 4, 16, 36 en 64 stappen."
       },
       {
         "vraag": "Van 6 naar 8 cijfers is het aantal cijfers maar iets groter. Hoeveel keer zoveel pogingen is dat?",
         "antwoord": "Ongeveer 100 keer zoveel: van 100.002 naar 10.000.018. Elk tweetal cijfers erbij maakt het ontbinden ongeveer 100 keer zoveel werk."
       },
       {
-        "vraag": "Ga naar de laatste stap. Hoeveel pogingen heb je bij priemgetallen van 300 cijfers, en hoe lang is dat?",
+        "vraag": "Ga naar de laatste stap. Hoeveel pogingen heb je nodig bij priemgetallen van 300 cijfers?",
         "antwoord": "10 tot de macht 300 pogingen. Het heelal is 4 maal 10 tot de macht 17 seconden oud, dus je komt er nooit uit. Dat is de eenrichtingsstraat waar het slot op rust."
       }
     ],
@@ -39,10 +39,10 @@
     "dia": 9,
     "slug": "rsa-versleutelen-en-ontsleutelen",
     "titel": "RSA versleutelen en ontsleutelen",
-    "intro": "Bij RSA sluit je een getal af met een open slot (n en e) en kan alleen de eigenaar het weer openen met een geheim getal d. Hier wil Noor de letter H naar Sam sturen. H is het getal 8. Noor gebruikt Sams slot: n is 55 en e is 3. Sam opent het met zijn geheime sleutel d. Links staat de code met de regel die nu draait, rechts de waarden. Klik op **Volgende** om regel voor regel te volgen.",
+    "intro": "Noor wil de letter H (het getal 8) naar Sam sturen met Sams open slot: n is 55 en e is 3. Sam opent het met zijn geheime sleutel d. Klik op **Volgende** om de code regel voor regel te volgen.",
     "opdrachten": [
       {
-        "vraag": "Wat doet Noor met m, en welk getal gaat over het internet?",
+        "vraag": "Welk getal gaat er over het internet?",
         "antwoord": "Ze rekent 8 tot de macht 3 en neemt de rest bij 55. Dat is 17. Dat getal (c) gaat over het internet, en iedereen kan het zien."
       },
       {
@@ -54,8 +54,8 @@
         "antwoord": "17 tot de macht 27 heeft 34 cijfers. Bij echte getallen zijn dat er duizenden. `pow` neemt de rest onderweg, dus de getallen blijven klein."
       },
       {
-        "vraag": "Welke getallen mag iedereen weten, en welk getal houdt Sam geheim?",
-        "antwoord": "n, e en c zijn openbaar. Alleen d (27) houdt Sam geheim. Wie d kent, kan de letter terugkrijgen."
+        "vraag": "Welk getal houdt Sam geheim?",
+        "antwoord": "Alleen d (27). n, e en c zijn openbaar; wie d kent, kan de letter terugkrijgen."
       }
     ],
     "kern": "Met het open slot (n en e) maakt Noor van 8 het getal 17. Alleen wie d kent, kan van 17 weer 8 maken.",
@@ -83,15 +83,15 @@
     "dia": 11,
     "slug": "geheime-sleutel-d",
     "titel": "De geheime sleutel d berekenen",
-    "intro": "Bij RSA kiest de eigenaar van het slot twee geheime priemgetallen, p en q. Daaruit volgen het getal n van het slot en de geheime sleutel d. Hier zie je hoe Sam zijn sleutels maakt, met kleine getallen om het te kunnen volgen. Links staat de code met de regel die nu draait, rechts de waarden. Klik op **Volgende** om regel voor regel te volgen.",
+    "intro": "Sam kiest twee geheime priemgetallen, p en q, en rekent daaruit n en zijn geheime sleutel d uit. De getallen zijn klein, zodat je het kunt volgen. Klik op **Volgende** om de code regel voor regel te volgen.",
     "opdrachten": [
       {
-        "vraag": "Wat zijn n en phi, en hoe volgen ze uit p en q?",
+        "vraag": "Hoe volgen n en phi uit p en q?",
         "antwoord": "n is p maal q: 5 maal 11 is 55. phi is (p min 1) maal (q min 1): 4 maal 10 is 40. Zonder p en q kun je phi niet uitrekenen."
       },
       {
-        "vraag": "Hoe vindt de lus het getal d, en wat is het?",
-        "antwoord": "De lus probeert d = 1, 2, 3, enzovoort, tot e maal d, rest bij phi, gelijk is aan 1. Bij d = 27 is 3 maal 27 gelijk aan 81, en 81 rest 40 is 1. Dus d is 27."
+        "vraag": "Welk getal vindt de lus voor d?",
+        "antwoord": "27. De lus probeert d = 1, 2, 3, enzovoort, tot e maal d, rest bij phi, gelijk is aan 1. 3 maal 27 is 81, en 81 rest 40 is 1."
       },
       {
         "vraag": "Waarom is het veilig dat n openbaar is, maar p en q geheim zijn?",
@@ -158,10 +158,10 @@
         "uitleg": "Wat overblijft na delen. In Python is `17 % 5` gelijk aan 2, want 17 is drie keer 5 plus 2."
       }
     ],
-    "intro": "In RSA worden letters door rekenen met de rest versleuteld. Je maakt van een letter een getal m (A is 1, B is 2, enzovoort). Het slot is `m ** e % n`: eerst m tot de macht e, dan de rest na delen door n. Hier is n gelijk aan 55 en e gelijk aan 3. Elke rij is één som. Bedenk eerst wat eruit komt en klik dan op **Volgende** om de uitkomst te zien.",
+    "intro": "Je maakt van een letter een getal m (A is 1, B is 2, enzovoort) en versleutelt met `m ** e % n`: eerst m tot de macht e, dan de rest na delen door n. Hier is n 55 en e 3. Bedenk bij elke rij eerst wat eruit komt en klik dan op **Volgende**.",
     "opdrachten": [
       {
-        "vraag": "Reken `9 ** 3 % 55` uit. Hoe doe je dat, en welk getal wordt de letter I?",
+        "vraag": "Reken `9 ** 3 % 55` uit. Welk getal wordt de letter I?",
         "antwoord": "9 tot de macht 3 is 729. Gedeeld door 55 past 13 keer erin (715), dus de rest is 14. De letter I wordt het getal 14."
       },
       {

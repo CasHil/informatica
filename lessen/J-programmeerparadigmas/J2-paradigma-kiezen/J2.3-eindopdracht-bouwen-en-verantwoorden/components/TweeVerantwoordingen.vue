@@ -10,7 +10,7 @@ import { useSlideContext } from '@slidev/client'
 
 const teksten = [
   { naam: 'Sam', tekst: 'Ik koos functioneel, want dat is nieuwer en sneller. Mijn programma werkt. Ik heb het getest.' },
-  { naam: 'Noor', tekst: 'Metingen gaan door filteren, omrekenen en middelen, en niets wordt onthouden. Daarom functioneel. Testbaar: elke functie los getest. Begrijpelijk: de stappen staan in volgorde. Nadeel: wie map niet kent, leest het moeilijker. Een lus kon ook, maar dan staan filteren en middelen door elkaar. Zes tests, alle groen.' },
+  { naam: 'Noor', tekst: 'Metingen gaan door filteren, omrekenen en middelen, en niets wordt onthouden. Daarom functioneel. Testbaar: elke functie los getest. Begrijpelijk: de stappen staan in volgorde. Nadeel: wie map niet kent, leest het moeilijker. Een lus kon ook, maar dan staan filteren en middelen door elkaar. Zes tests, alle geslaagd.' },
 ]
 const rijen = [
   { vraag: 'Noemt het probleem', sam: false, noor: true },

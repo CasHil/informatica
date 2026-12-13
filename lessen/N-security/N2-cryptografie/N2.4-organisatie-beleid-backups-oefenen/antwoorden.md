@@ -2,7 +2,7 @@
 
 Alle getallen zijn nagerekend met Python 3 (`%` over de klok, de bedragen van opdracht 3).
 
-## Opdracht 1: samen oefenen
+## Opdracht 1: Oefen samen
 
 **a.** (T1) Volgorde: **A, C, D, E, F**. Nooit: **B** (losgeld betalen).
 
@@ -17,7 +17,7 @@ Een andere logische volgorde van C en D is bespreekbaar zolang A eerst komt en B
 
 **b.** (T1) Elke zin die iets noemt wat pas bij het doen blijkt, is goed: een telefoonnummer klopt niet meer, de back-up blijkt niet terug te zetten, het herstel duurt veel langer dan gedacht, niemand weet wie beslist, een wachtwoord ligt op de computer die kapot is.
 
-## Opdracht 2: back-upopzetten beoordelen
+## Opdracht 2: Beoordeel drie back-upopzetten
 
 **a.** (T1)
 
@@ -34,9 +34,11 @@ Uitleg: X staat in dezelfde kast en blijft aangesloten (brand, ransomware); de o
 
 **c.** (T2) Eén goedkope verandering: een schijf elke week offline mee naar huis nemen (dan wordt het Z), of een cloud back-up met oude versies erbij die niet synchroniseert. Beide zetten een kopie op een andere plek die niet meeverandert.
 
-**d. (vwo)** (T2) Drie kopieën: server, schijf in de kast, schijf thuis: ja. Twee soorten: nee, het zijn alleen schijven; een fout die schijven treft (een serie die uitvalt, een firmwarefout) treft alle drie. Eén elders: ja. Eén die niet meeverandert: ja. Toevoegen: een cloud back-up als tweede soort opslag.
+**d.** (vwo, T2) Drie kopieën: server, schijf in de kast, schijf thuis: ja. Twee soorten: nee, het zijn alleen schijven; een fout die schijven treft (een serie die uitvalt, een firmwarefout) treft alle drie. Eén elders: ja. Eén die niet meeverandert: ja.
 
-## Opdracht 3: dataverlies en hersteltijd uitrekenen
+**e.** (vwo, T2) een cloud back-up als tweede soort opslag.
+
+## Opdracht 3: Reken dataverlies en schade uit
 
 **a.** (T1)
 
@@ -49,16 +51,18 @@ Uitleg: X staat in dezelfde kast en blijft aangesloten (brand, ransomware); de o
 
 **b.** (T1) 3 × 6 × 25 = **450 euro** omzet loopt mis.
 
-**c. (vwo)** (I)
+**c.** (vwo, T2)
 
 | schema | slechtste dataverlies in uren | bestellingen kwijt | schade in euro |
 | --- | --- | --- | --- |
 | elke nacht om 02:00 | 14 (vlak voor sluiting, vanaf de opening om 08:00) | 168 | 5040 |
 | elk uur | 1 | 12 | 360 |
 
-Verwachte schade per jaar: nachtelijk 0,5 × 5040 = 2520 euro; elk uur 0,5 × 360 = 180 euro. Het verschil is 2340 euro per jaar, de extra kosten zijn 600 euro. Elk uur scheelt dus netto 1740 euro per jaar: kies elk uur. Een kanttekening: dit is het slechtste geval; gemiddeld is het dataverlies ongeveer de helft. Dan is het verschil 2340 gedeeld door 2, dus 1170 euro per jaar. Dat is nog steeds meer dan de 600 euro kosten (netto 570 euro), dus elk uur blijft beter. Een tweede kanttekening: geld is niet het enige, klantvertrouwen telt mee. In de taal van N1.5: een back-up elk uur verkleint het gevolg; de kans op een storing blijft gelijk.
+**d.** (vwo, T2) Verwachte schade per jaar: nachtelijk 0,5 × 5040 = 2520 euro; elk uur 0,5 × 360 = 180 euro.
 
-## Opdracht 4: rechten en beleid
+**e.** (vwo, I) Het verschil is 2340 euro per jaar, de extra kosten zijn 600 euro. Elk uur scheelt dus netto 1740 euro per jaar: kies elk uur. Een kanttekening: dit is het slechtste geval; gemiddeld is het dataverlies ongeveer de helft. Dan is het verschil 2340 gedeeld door 2, dus 1170 euro per jaar. Dat is nog steeds meer dan de 600 euro kosten (netto 570 euro), dus elk uur blijft beter. Een tweede kanttekening: geld is niet het enige, klantvertrouwen telt mee. In de taal van N1.5: een back-up elk uur verkleint het gevolg; de kans op een storing blijft gelijk.
+
+## Opdracht 4: Verdeel de rechten
 
 **a.** (T2) Een voorbeeld (elke redelijke tabel met uitleg is goed):
 
@@ -71,24 +75,28 @@ Verwachte schade per jaar: nachtelijk 0,5 × 5040 = 2520 euro; elk uur 0,5 × 36
 
 Let op bij leerlingen: de boekhouder van buiten krijgt alleen de boekhouding. Back-ups zijn voor de eigenaar of een beheerder. De baliemedewerker hoeft geen medische gegevens te zien.
 
-**b.** (T1) Bij dit voorbeeld ziet de aanvaller **2 van 6** mappen (Klantgegevens en Planning). Als iedereen alles mocht: 6 van 6. Elk antwoord bij een eigen tabel is goed als het klopt met de tabel.
+**b.** (T1) Bij dit voorbeeld ziet de aanvaller **2 van 6** mappen (Klantgegevens en Planning). Elk antwoord bij een eigen tabel is goed als het klopt met de tabel.
 
-**c.** (T2) Een voorbeeld: "Wie een medewerker laat vertrekken, is de eigenaar. Hij verwijdert het account en alle rechten uiterlijk op de laatste werkdag en schrijft de datum in het logboek." Een goede regel noemt wie, wat en wanneer.
+**c.** (T1) 6 van 6.
 
-## Opdracht 5: dataverlies in Python
+**d.** (T2) Een voorbeeld: "Wie een medewerker laat vertrekken, is de eigenaar. Hij verwijdert het account en alle rechten uiterlijk op de laatste werkdag en schrijft de datum in het logboek." Een goede regel noemt wie, wat en wanneer.
 
-**a.** (T1) `14` en `5`. De klok begint na 24 uur weer bij 0: 03 − 22 = −19, en −19 % 24 = 5. Zonder `% 24` komt een negatief aantal uren.
+## Opdracht 5: Reken dataverlies uit in Python
 
-**b.** (T2)
+**a.** (T1) `14` en `5`.
+
+**b.** (T2) De klok begint na 24 uur weer bij 0: 03 − 22 = −19, en −19 % 24 = 5. Zonder `% 24` komt een negatief aantal uren.
+
+**c.** (T2)
 
 ```python
 for storing in range(24):
     print(storing, dataverlies(2, storing))
 ```
 
-Het grootste dataverlies is **23** (storing om 01:00, vlak voor de back-up van 02:00). De storing om 02:00 geeft 0.
+**d.** (T1) Het grootste dataverlies is **23** (storing om 01:00, vlak voor de back-up van 02:00). De storing om 02:00 geeft 0.
 
-**c. (vwo)** (I) Grootste en gemiddelde dataverlies, back-up eerste keer om 02:00, storing 0 tot en met 23:
+**e.** (vwo, T2) Grootste en gemiddelde dataverlies, back-up eerste keer om 02:00, storing 0 tot en met 23:
 
 | interval | grootste | gemiddelde |
 | --- | --- | --- |
@@ -96,11 +104,11 @@ Het grootste dataverlies is **23** (storing om 01:00, vlak voor de back-up van 0
 | 6 | 5 | 2,5 |
 | 1 | 0 | 0 |
 
-Bij interval 1 in hele uren is het dataverlies 0 in deze meting; in het echt is het hoogstens een uur, want het model rekent alleen met hele uren. Het grootste verlies is steeds het interval min 1 (in hele uren), het gemiddelde ongeveer de helft daarvan. Vaker back-uppen verkleint het verlies recht evenredig met het interval.
+**f.** (vwo, I) Bij interval 1 in hele uren is het dataverlies 0 in deze meting; in het echt is het hoogstens een uur, want het model rekent alleen met hele uren. Het grootste verlies is steeds het interval min 1 (in hele uren), het gemiddelde ongeveer de helft daarvan. Vaker back-uppen verkleint het verlies recht evenredig met het interval.
 
-## Opdracht 6: extra
+## Opdracht 6: Kies maatregelen binnen een budget (extra)
 
-(I) Een goed antwoord, met reden: **A + B + C** (130 euro). Een schijf bij familie (A) en een cloud back-up met versies (B) zorgen dat ransomware en diefstal niet alles kosten: een kopie elders en een kopie die niet meeverandert. De herstelproef (C) laat zien dat het werkt. Samen 10 + 120 + 0 = 130 euro, binnen de 150. Overblijft het gekraakte account (risico 6): een wachtwoordkluis (D, 36 euro) past er niet meer bij, want 130 + 36 = 166 is meer dan 150. Dat is het restrisico, en je zegt het erbij (accepteren, met een reden).
+**a.** en **b.** (I) Een goed antwoord, met reden: **A + B + C** (130 euro). Een schijf bij familie (A) en een cloud back-up met versies (B) zorgen dat ransomware en diefstal niet alles kosten: een kopie elders en een kopie die niet meeverandert. De herstelproef (C) laat zien dat het werkt. Samen 10 + 120 + 0 = 130 euro, binnen de 150. Overblijft het gekraakte account (risico 6): een wachtwoordkluis (D, 36 euro) past er niet meer bij, want 130 + 36 = 166 is meer dan 150. Dat is het restrisico, en je zegt het erbij (accepteren, met een reden).
 
 Een alternatief: A, C, D en E (10 + 0 + 36 + 50 = 96 euro). Het account is dan goed beschermd en de familieschijf (alleen maandelijks bijgewerkt, zonder oude versies van B) redt de foto's na ransomware en diefstal, maar je verliest hooguit een maand werk en versies ontbreken. Welke keuze het beste is hangt af van wat de fotograaf het minst wil kwijtraken. Wat telt: de keuze zegt welke risico's kleiner worden en welke overblijven.
 

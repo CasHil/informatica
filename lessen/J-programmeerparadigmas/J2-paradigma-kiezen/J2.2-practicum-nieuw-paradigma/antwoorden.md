@@ -137,15 +137,15 @@ print(klas.beste())
 klas.rapport()
 ```
 
-Wat dit laat zien: de gegevens (`naam`, `cijfers`) en het gedrag (`gemiddelde`, `is_voldoende`, `regel`) zitten samen in `Leerling`. `Klas` houdt een lijst met `Leerling`-objecten vast en roept hun methoden aan. Binnen de methoden staan lussen en variabelen die veranderen (imperatief): het paradigma dat overheerst is objectgeoriënteerd. Neem een leerling die dat benoemt, goed.
+Wat dit laat zien: de gegevens (`naam`, `cijfers`) en het gedrag (`gemiddelde`, `is_voldoende`, `regel`) zitten samen in `Leerling`. `Klas` houdt een lijst met `Leerling`-objecten vast en roept hun methoden aan. Binnen de methoden staan lussen en variabelen die veranderen (imperatief): het paradigma dat overheerst is objectgeoriënteerd. Noemt een leerling dat, dan is dat goed.
 
-## Mijlpaal 2: wat ik wil horen bij "Wijs aan waar het paradigma zit"
+## Mijlpaal 2: wat je wilt horen bij "Wijs aan waar het paradigma zit"
 
 - Functioneel: "Hier, `list(map(naam_van, filter(is_voldoende, leerlingen)))`: een functie krijgt een andere functie, en er verandert niets buiten de functie." Of: "`gemiddelde` verandert geen variabele buiten zichzelf."
 - Objectgeoriënteerd: "Hier, `class Leerling`: de naam en de cijfers horen bij het object, en `is_voldoende` gebruikt `self.cijfers`." Of: "`klas.beste()` roept `leerling.gemiddelde()` aan."
 - Niet goed: "Hier staat `def`" (dat staat overal) of "Het is nieuwer".
 
-## De vergelijking (stap 6, I): een voorbeeld en wat ik beoordeel
+## De vergelijking (stap 6, I): een voorbeeld en wat je beoordeelt
 
 Voorbeeld (objectgeoriënteerd):
 
@@ -160,7 +160,7 @@ Een vergelijking is goed als ze een criterium noemt met een reden, een nadeel no
 
 ## De wijzigingstest (stap 7, vwo, I)
 
-Nieuwe eis: 5,0 tot 5,5 is "herkansing". Een werkende invoer per versie, met uitvoer "Noor 5.0 herkansing":
+**a.** Nieuwe eis: 5,0 tot 5,5 is "herkansing". Een werkende oplossing per versie, met uitvoer "Noor 5.0 herkansing":
 
 Oude versie, in `rapport`:
 
@@ -198,7 +198,9 @@ Objectgeoriënteerde versie, in `Leerling.regel`:
             uitslag = "onvoldoende"
 ```
 
-Typische telling: oude versie 3 regels vervangen door 7 (één functie), functionele versie één functie erbij van 8 regels en 1 regel aangepast, objectgeoriënteerde versie 3 regels vervangen door 7 (één methode). Alle drie grijpen in op één plek. Het goede antwoord op "Wat zegt dit over wijzigbaar?" is dus: bij dit kleine programma maakt het paradigma voor deze eis geen verschil, want de uitslag werd al op één plek bepaald. Een leerling die schrijft dat het nieuwe paradigma "veel beter" wijzigbaar is, heeft de data niet gelezen. Het verschil zou groot worden bij een eis die veel soorten leerlingen of uitslagen invoert; daarover ging J1.7 (de fles).
+Typische telling: oude versie 3 regels vervangen door 7 (één functie), functionele versie één functie erbij van 8 regels en 1 regel aangepast, objectgeoriënteerde versie 3 regels vervangen door 7 (één methode). Alle drie grijpen in op één plek.
+
+**b.** Het goede antwoord: bij dit kleine programma maakt het paradigma voor deze eis geen verschil, want de uitslag werd al op één plek bepaald. Een leerling die schrijft dat het nieuwe paradigma "veel beter" wijzigbaar is, heeft de data niet gelezen. Het verschil zou groot worden bij een eis die veel soorten leerlingen of uitslagen invoert; daarover ging J1.7 (de fles).
 
 Gevaar bij de oude versie: de regel `if not is_voldoende(...)` blijft misschien staan naast de nieuwe `if`. Controleer de volgorde: de eerste voorwaarde moet 5,5 zijn.
 
@@ -209,11 +211,11 @@ Gevaar bij de oude versie: de regel `if not is_voldoende(...)` blijft misschien 
 - `filter(is_voldoende(leerling), ...)` met haakjes en argument: de functie wordt aangeroepen in plaats van doorgegeven.
 - `self` vergeten in de methode: `NameError: name 'cijfers' is not defined`. `self` vergeten tussen de haakjes van `def`: `TypeError` over het aantal argumenten.
 - De uitvoer is gelijk maar `rapport` print en geeft niets terug, terwijl `map` een waarde nodig heeft (functionele route): `None` in de lijst.
-- Een leerling die `>=` per ongeluk in `>` verandert: vangnet rood bij Yara. Dit is de bedoeling van slide 3.
+- Een leerling die `>=` per ongeluk in `>` verandert: de uitvoer klopt niet meer bij Yara. Dit liet slide 3 zien.
 - De test aanpassen in plaats van de code: dat is het gedrag veranderen.
 
 ## Exit-ticket
 
-1. (R, doel 1) Het gedrag, dus de uitvoer, bleef gelijk. De code veranderde. Veelgemaakt fout: "het aantal regels" of "de uitvoer veranderde".
-2. (T2, doel 2) Functioneel: een regel met `map` of `filter`, of een functie zonder bijwerking. Objectgeoriënteerd: een klasse met attribuut en methode, of `self.cijfers`. Veelgemaakt fout: "hier staat `def`", dat staat overal.
+1. (R, doel 1) Het gedrag, dus de uitvoer, bleef gelijk. De code veranderde. Veelgemaakte fout: "het aantal regels" of "de uitvoer veranderde".
+2. (T2, doel 2) Functioneel: een regel met `map` of `filter`, of een functie zonder bijwerking. Objectgeoriënteerd: een klasse met attribuut en methode, of `self.cijfers`. Veelgemaakte fout: "hier staat `def`", dat staat overal.
 3. (I, doel 3) Een criterium met een reden. Onvoldoende: "beter" zonder reden, of "sneller" zonder meting.

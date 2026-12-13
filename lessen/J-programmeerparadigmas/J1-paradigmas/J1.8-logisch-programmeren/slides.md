@@ -340,7 +340,7 @@ Heeft minder dan 80% het goed, dan doen we 1c nog één keer samen, doel voor do
 - Basis: opdracht 2, dan 3a
 - Verdieping: 2c, 3a, 4a
 - Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -352,9 +352,9 @@ Ik kijk mee. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging (ongeveer 80% heeft 3).
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; alles met een computer mag huiswerk zijn) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; alles met een computer mag huiswerk zijn) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Over de aanpak vraag ik: "Hoe controleer je dat?" Mijn vaste vragen: "Welk gat staat in beide doelen?" en "Welk woord staat nu op de plek van het gat?"
-Voor de computer: leerlingen openen eerst logica.py (reken twee minuten voor het opstarten). Opdracht 3b, 3c, 4, 5 en 6 zijn huiswerk of voor wie klaar is.
+Voor de computer: leerlingen openen eerst logica.py (reken twee minuten voor het opstarten). Opdracht 3b, 3c, 4b, 4c, 5 en 6 zijn huiswerk of voor wie klaar is.
 -->
 
 ---

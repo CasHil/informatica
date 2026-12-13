@@ -44,8 +44,8 @@ clicks: 1
 Vier opzetten, vijf rampen. Welke opzet overleeft welke ramp?
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Studio Lente is een verzonnen fotostudio van één fotograaf. Alle foto's staan op één laptop. Er zijn vier manieren om dat te beschermen (komt op de volgende slide).
-Het activum zijn de foto's, elke ramp is een bedreiging (N1.1). Ik zeg: "Ik laat zo vier opzetten zien en vijf rampen. Bij elke ramp schrijf je op je wisbordje de nummers van de opzetten die de foto's behouden." Dat is voorspellen. Geen aanval wordt uitgevoerd: het zijn verzonnen rampen op papier.
+ONTDEKKEN (0:03 tot 0:05). Studio Lente is een fotostudio van één fotograaf, bedacht voor deze les. Alle foto's staan op één laptop. Er zijn vier manieren om dat te beschermen (komt op de volgende slide).
+Het activum zijn de foto's, elke ramp is een bedreiging (N1.1). Ik zeg: "Ik laat zo vier opzetten zien en vijf rampen. Bij elke ramp schrijf je op je wisbordje de nummers van de opzetten die de foto's behouden." Dat is voorspellen. Geen aanval wordt uitgevoerd: het zijn rampen op papier.
 -->
 
 ---
@@ -252,7 +252,7 @@ clicks: 4
 </style>
 
 <!--
-VOORDOEN (0:27 tot 0:30). Eén klik per denkstap, steeds dezelfde vier vragen. Webwinkel Bloem is verzonnen: overdag open van 08:00 tot 22:00, gemiddeld 12 bestellingen per uur, ongeveer 30 euro per bestelling. Nu maakt de winkel één back-up per nacht.
+VOORDOEN (0:27 tot 0:30). Eén klik per denkstap, steeds dezelfde vier vragen. Webwinkel Bloem (bedacht voor deze les) is overdag open van 08:00 tot 22:00, gemiddeld 12 bestellingen per uur, ongeveer 30 euro per bestelling. Nu maakt de winkel één back-up per nacht.
 Klik 1: "Eerst: wat mag ik kwijt? In het slechtste geval valt het uit vlak voor sluiting. Dan ben ik 14 uur open geweest sinds de back-up: 14 keer 12 is 168 bestellingen. Keer 30 euro: 5040 euro."
 Klik 2: "Hoe lang mag het stil? Elk uur stil is 12 bestellingen, 360 euro. Twee uur is 720 euro. Dat is mijn grens voor de hersteltijd."
 Klik 3: "Wat kost het? Elk uur een back-up kost 50 euro per maand extra, dat is 600 euro per jaar."
@@ -321,13 +321,13 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een brandoefenin
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2, 3, 4a en 4b
-- Vwo: opdracht 2, 2d, 3 en 3c
+- Vwo: opdracht 2, 2d, 2e, 3 en 3c tot en met 3e
 - De eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Huiswerk: 2c, 4c en 5. Klaar? Opdracht 6. Ik kijk mee.
+Huiswerk: 2c, 4d en 5. Klaar? Opdracht 6. Ik kijk mee.
 
 </div>
 
@@ -335,9 +335,9 @@ Huiswerk: 2c, 4c en 5. Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ging het niet goed, dan doe ik eerst een voorbeeld samen en kort ik het zelfstandig werken in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-De eerste minuut gaat op aan opstarten. Havo: opdracht 2a en 2b (3 minuten), 3a en 3b (3 minuten), 4a en 4b (3 minuten). Vwo: 2a en 2b (3 minuten), 2d (2 minuten), 3a en 3b (2 minuten), het begin van 3c (2 minuten); 4a en 4b thuis.
+De eerste minuut gaat op aan opstarten. Havo: opdracht 2a en 2b (3 minuten), 3a en 3b (3 minuten), 4a en 4b (3 minuten). Vwo: 2a en 2b (3 minuten), 2d en 2e (2 minuten), 3a en 3b (2 minuten), het begin van 3c tot en met 3e (2 minuten); 4a en 4b thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie klaar is, doet opdracht 6. Geen computer nodig in de les.
 -->
 

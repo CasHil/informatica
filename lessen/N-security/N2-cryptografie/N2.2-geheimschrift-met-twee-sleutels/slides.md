@@ -120,7 +120,7 @@ UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: het aantal gedeelde sleutels is 
 "Zes mensen. Iedereen heeft vijf gesprekspartners: zes keer vijf is dertig. Maar het tweetal Sam en Noor zit er twee keer in, één keer als Sam naar Noor en één keer als Noor naar Sam. Dus delen door twee: vijftien."
 Bij 30 mensen: 30 × 29 = 870, gedeeld door twee is 435. Bij 1000: 999 000 : 2 = 499 500.
 Het sleutelpaar heeft dit probleem niet: n mensen, n paren.
-Wat er niet bij komt: de formule met letters is voor vwo (opdracht 2d). Havo rekent met getallen.
+Wat er niet bij komt: de formule met letters is voor vwo (opdracht 2d en 2e). Havo rekent met getallen.
 -->
 
 ---
@@ -170,7 +170,7 @@ Klik 1: "Naam naar nummer: de lijst staat op naam, dus ik halveer. Bij 40 namen 
 Klik 2: "Nummer naar naam: de lijst staat niet op nummer. Ik moet alles doorlopen, hoogstens 40."
 Klik 3: "Bij een miljoen namen: 20 stappen tegenover een miljoen. Dat verschil groeit steeds sneller."
 Klik 4: "Maar wie ook een tweede lijst heeft, op nummer gesorteerd, zoekt de andere kant ook in 20 stappen. Dat is de valdeur: een geheim waarmee je terug kunt. In dit beeld heeft alleen de eigenaar die lijst."
-Klik 5: "Eerlijk gezegd: een echt slot gebruikt geen boek maar een som. Welke som, laat N2.6 zien (alleen vwo). Zegt een leerling dat iedereen die tweede lijst zelf kan maken, dan zeg ik: bij 40 namen wel, bij een boek zo groot als een echt slot niet (opdracht 6c, extra). Het idee blijft hetzelfde: heen makkelijk, terug heel moeilijk, behalve met het geheim."
+Klik 5: "Eerlijk gezegd: een echt slot gebruikt geen boek maar een som. Welke som, laat N2.6 zien (alleen vwo). Zegt een leerling dat iedereen die tweede lijst zelf kan maken, dan zeg ik: bij 40 namen wel, bij een boek zo groot als een echt slot niet (opdracht 6e, extra). Het idee blijft hetzelfde: heen makkelijk, terug heel moeilijk, behalve met het geheim."
 De klas let op het aantal stappen aan beide kanten; een leerling verklaart waarom de ene kant makkelijker is.
 Bij 8 miljard namen (mensen op aarde): 33 stappen halveren tegenover 8 miljard doorlopen. Alleen als er tijd is.
 -->
@@ -315,9 +315,9 @@ Heeft minder dan 80% het goed, dan doe ik samen met de klas nog een scenario, bi
 # Werk nu zelf verder op het werkblad
 
 - Havo: 2, 3b, 3c, 4a
-- Vwo: 2a, 2c, 2d, 3b, 3c, 4a
+- Vwo: 2a, 2c, 2d, 2e, 3b, 3c, 4a
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -329,9 +329,9 @@ Lastig? Begin met 2a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis, ook opdracht 5) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis, ook opdracht 5) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Heeft de klas het als geheel niet begrepen, dan doe ik eerst nog een scenario samen en werkt de klas korter zelfstandig.
-De eerste minuut gaat op aan opstarten (werkblad en rekenmachine pakken). Havo: 2a tot en met 2c (3 minuten), 3b en 3c (3 minuten), 4a (3 minuten). Vwo: 2a en 2c (2 minuten), 2d (2 minuten), 3b en 3c (2 minuten), 4a (3 minuten), alleen situatie i en iii.
+De eerste minuut gaat op aan opstarten (werkblad en rekenmachine pakken). Havo: 2a tot en met 2c (3 minuten), 3b en 3c (3 minuten), 4a (3 minuten). Vwo: 2a en 2c (2 minuten), 2d en 2e (2 minuten), 3b en 3c (2 minuten), 4a (3 minuten), alleen situatie i en iii.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 

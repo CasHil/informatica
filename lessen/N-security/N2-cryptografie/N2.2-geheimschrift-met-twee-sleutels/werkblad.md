@@ -2,27 +2,23 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen, berichten en organisaties in dit werkblad zijn verzonnen.
+> **Woorden van vandaag**
+>
+> | Woord | Wat het betekent |
+> | --- | --- |
+> | gedeelde sleutel | één sleutel die twee mensen allebei hebben; hij versleutelt en ontsleutelt (ook wel symmetrisch) |
+> | sleutelpaar | een open slot (publieke sleutel) en een eigen sleutel (private sleutel); samen horen ze bij één persoon (ook wel asymmetrisch) |
+> | valdeur | een bewerking die heen makkelijk is en terug heel moeilijk, behalve voor wie het geheim kent |
+> | hybride | eerst een sleutelpaar om een sleutel af te spreken, daarna die gedeelde sleutel voor alle gegevens |
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **De vier vragen bij elke keuze**
+>
+> 1. Hoeveel mensen zijn het?
+> 2. Kennen ze elkaar? Kunnen ze een sleutel afspreken?
+> 3. Hoeveel gegevens zijn het?
+> 4. Wat is de grens van mijn keuze?
 
-**Woorden van vandaag**
-
-| Woord | Wat het betekent |
-| --- | --- |
-| gedeelde sleutel | één sleutel die twee mensen allebei hebben; hij versleutelt en ontsleutelt (ook wel symmetrisch) |
-| sleutelpaar | een open slot (publieke sleutel) en een eigen sleutel (private sleutel); samen horen ze bij één persoon (ook wel asymmetrisch) |
-| valdeur | een bewerking die heen makkelijk is en terug heel moeilijk, behalve voor wie het geheim kent |
-| hybride | eerst een sleutelpaar om een sleutel af te spreken, daarna die gedeelde sleutel voor alle gegevens |
-
-**De vier vragen bij elke keuze:**
-
-1. Hoeveel mensen zijn het?
-2. Kennen ze elkaar? Kunnen ze een sleutel afspreken?
-3. Hoeveel gegevens zijn het?
-4. Wat is de grens van mijn keuze?
-
-## Opdracht 1: samen kiezen
+## Opdracht 1: Kies een sleutel voor twee situaties
 
 **a.** Twee vriendinnen zien elkaar elke dag op school en delen één map met foto's. Wat kiezen ze: gedeelde sleutel, sleutelpaar of hybride? Schrijf de keuze, een reden en een grens op.
 
@@ -30,13 +26,15 @@ Keuze: ............................  Reden: ....................................
 
 Grens: ...............................................................
 
-**b.** Een school heeft 660 mensen (leerlingen en docenten). Iedereen mag iedereen een bericht sturen.
+**b.** Een school heeft 660 mensen (leerlingen en docenten). Iedereen mag iedereen een bericht sturen. Reken uit hoeveel sleutels de school nodig heeft.
 
-Aantal gedeelde sleutels bij een sleutel per tweetal: ...............   Aantal sleutelparen: ...............
+Gedeelde sleutels, een per tweetal: ...............   Sleutelparen: ...............
 
-Keuze en reden: ...............................................................
+**c.** Wat kiest de school? Schrijf de keuze en een reden op.
 
-## Opdracht 2: sleutels tellen
+...............................................................
+
+## Opdracht 2: Tel de sleutels
 
 **a.** Vul de tabel in. Elke nieuwe persoon heeft een sleutel nodig met iedereen die er al is.
 
@@ -45,11 +43,11 @@ Keuze en reden: ...............................................................
 | gedeelde sleutels, een per tweetal | 1 | 3 | | | | | |
 | sleutelparen, een per persoon | 2 | 3 | | | | | |
 
-**b.** Bij de overgang van 7 naar 8 mensen komen er nieuwe sleutels bij. Hoeveel? Leg uit waarom dat er zoveel zijn.
+**b.** De groep groeit van 7 naar 8 mensen. Hoeveel gedeelde sleutels komen erbij? Leg uit waarom het er zoveel zijn.
 
 ...............................................................
 
-**c.** Reken uit met `n × (n − 1) : 2`. Je mag een rekenmachine gebruiken.
+**c.** Reken het aantal gedeelde sleutels uit met `n × (n − 1) : 2`. Je mag een rekenmachine gebruiken.
 
 | mensen | gedeelde sleutels |
 | --- | --- |
@@ -57,13 +55,17 @@ Keuze en reden: ...............................................................
 | 25 | |
 | 60 | |
 
-**d. (vwo)** Een klas heeft 30 mensen, een school 300 mensen (10 keer zoveel). Reken beide uit. Hoeveel keer zoveel gedeelde sleutels is dat ongeveer? Leg uit waarom het aantal sleutelparen maar 10 keer zoveel wordt, en het aantal gedeelde sleutels ongeveer 100 keer zoveel.
+**d.** (vwo) Een klas heeft 30 mensen, een school 300 (10 keer zoveel). Reken voor beide het aantal gedeelde sleutels uit. Hoeveel keer zoveel is dat bij de school?
 
 ...............................................................
 
-## Opdracht 3: de zoekwedstrijd en de valdeur
+**e.** (vwo) Het aantal sleutelparen wordt 10 keer zoveel, het aantal gedeelde sleutels ongeveer 100 keer. Leg uit hoe dat komt.
 
-Hieronder staat de kluislijst van een verzonnen sportschool: 40 namen met een kluisnummer. De lijst staat op naam, van A tot Z.
+...............................................................
+
+## Opdracht 3: Zoek in de kluislijst
+
+Hieronder staat de kluislijst van een sportschool: 40 namen met een kluisnummer. De lijst staat op naam, van A tot Z.
 
 | naam | nr | naam | nr | naam | nr | naam | nr |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -79,9 +81,8 @@ Hieronder staat de kluislijst van een verzonnen sportschool: 40 namen met een kl
 | Fenna | 130 | Lynn | 383 | Rens | 214 | Zoë | 387 |
 
 Lees per kolom van boven naar beneden: de lijst loopt van A tot Z door vier kolommen. Zoek in die volgorde.
- 
 
-**a.** Zoekwedstrijd in tweetallen (3 minuten, in de les). Noteer de uitkomsten.
+**a.** Doe de zoekwedstrijd met je buur, 3 minuten. Noteer de uitkomsten.
 
 | ronde | persoon A | persoon B |
 | --- | --- | --- |
@@ -90,21 +91,30 @@ Lees per kolom van boven naar beneden: de lijst loopt van A tot Z door vier kolo
 
 Uitkomsten ronde 1: ............................  Uitkomsten ronde 2: ............................
 
-**b.** Wie was het eerst klaar bij "naam naar nummer", en wie bij "nummer naar naam"? Hoeveel stappen deed je ongeveer bij elk van de twee?
+**b.** Schrijf op hoeveel stappen je ongeveer deed bij "naam naar nummer" en bij "nummer naar naam".
 
 ...............................................................
 
-**c.** Hoeveel stappen kost "naam naar nummer" hoogstens bij 40 namen als je halveert (B1.3)? En "nummer naar naam" als je alles doorloopt (B1.2)? Vul in: ............ en ............
+**c.** Vul in hoeveel stappen het bij 40 namen hoogstens kost.
 
-**d.** Dezelfde lijst, maar met een miljoen namen. Hoeveel stappen hoogstens voor naam naar nummer (halveren)? En voor nummer naar naam (doorlopen)? Wie een tweede lijst heeft, gesorteerd op nummer, hoeveel stappen voor nummer naar naam?
+| zoeken | manier | stappen hoogstens |
+| --- | --- | --- |
+| naam naar nummer | halveren (B1.3) | |
+| nummer naar naam | alles doorlopen (B1.2) | |
 
-...............................................................
+**d.** Dezelfde lijst heeft nu een miljoen namen. Vul in hoeveel stappen het hoogstens kost.
+
+| zoeken | manier | stappen hoogstens |
+| --- | --- | --- |
+| naam naar nummer | halveren | |
+| nummer naar naam | alles doorlopen | |
+| nummer naar naam | halveren in een tweede lijst, gesorteerd op nummer | |
 
 **e.** Vul in: "Naam naar nummer" is de kant die ........................ is. "Nummer naar naam" is ............................. voor wie de tweede lijst niet heeft. De tweede lijst is de ............................, het geheim van de eigenaar.
 
-## Opdracht 4: kiezen en verantwoorden
+## Opdracht 4: Kies en verantwoord
 
-Kies bij elke situatie: gedeelde sleutel, sleutelpaar of hybride. Gebruik de vier vragen. Schrijf bij elke keuze een reden met een getal of een feit, en een grens.
+Kies bij elke situatie: gedeelde sleutel, sleutelpaar of hybride. Gebruik de vier vragen. Schrijf bij elke keuze een reden met een getal of een feit, en een grens. Op vwo noem je bij elke keuze ook een getal.
 
 | situatie | keuze | reden | grens |
 | --- | --- | --- | --- |
@@ -113,11 +123,13 @@ Kies bij elke situatie: gedeelde sleutel, sleutelpaar of hybride. Gebruik de vie
 | **iii.** Een ziekenhuis met 2000 medewerkers wil onderling berichten versleutelen | | | |
 | **iv.** Je kijkt een film van 2 GB van een onbekende server | | | |
 
-Beide routes: situatie i en iii (opdracht 4a) in de les, situatie ii en iv (opdracht 4b) als huiswerk. Vwo: noem bij elke keuze ook een getal.
+**a.** Vul de tabel in voor situatie i en iii.
 
-## Opdracht 5: Python (huiswerk, computer)
+**b.** Vul de tabel in voor situatie ii en iv.
 
-Thonny is een voorbeeld; elke Python-omgeving werkt.
+## Opdracht 5: Tel de sleutels in Python
+
+Je hebt een computer met Python nodig, bijvoorbeeld Thonny.
 
 ```python
 def aantal_sleutels(n):
@@ -126,15 +138,15 @@ def aantal_sleutels(n):
 print(aantal_sleutels(5))
 ```
 
-**a.** (traceren) Voorspel de uitvoer. Typ de code en controleer.
+**a.** Voorspel de uitvoer. Typ de code daarna over en controleer.
 
-**b.** (schrijven) Schrijf een `for`-lus die voor 2 tot en met 10 mensen een regel print, zoals `5 mensen: 10 sleutels`.
+**b.** Schrijf een `for`-lus die voor 2 tot en met 10 mensen een regel print, zoals `5 mensen: 10 sleutels`.
 
-**c.** (schrijven) Schrijf een `while`-lus die zoekt bij hoeveel mensen het aantal gedeelde sleutels voor het eerst groter is dan 1000.
+**c.** Schrijf een `while`-lus die zoekt bij hoeveel mensen het aantal gedeelde sleutels voor het eerst groter is dan 1000.
 
-**d. (vwo)** (schrijven) Pas de lus aan voor het eerste aantal mensen met meer dan een miljoen gedeelde sleutels.
+**d.** (vwo) Pas de lus aan voor het eerste aantal mensen met meer dan een miljoen gedeelde sleutels.
 
-## Opdracht 6: extra, de valdeur in Python (computer)
+## Opdracht 6: Bouw de valdeur in Python (extra)
 
 ```python
 kluizen = {"Bas": 303, "Mees": 318, "Pien": 304, "Sam": 169, "Wout": 393, "Yara": 258}
@@ -151,11 +163,15 @@ print(kluizen["Sam"])
 print(naam_bij_nummer(393))
 ```
 
-**a.** (traceren) Voorspel de uitvoer van beide `print`-regels. Typ de code en controleer. Welke kant is makkelijk en welke kant kost stappen?
+**a.** Voorspel de uitvoer van beide `print`-regels. Typ de code daarna over en controleer.
 
-**b.** (schrijven) Maak de tweede lijst, de valdeur. Maak een lege dictionary `omgekeerd = {}` en vul die met een `for`-lus zodat `omgekeerd[393]` de naam geeft. Hoeveel stappen kost nummer naar naam nu?
+**b.** Welke kant is makkelijk, en welke kant kost stappen?
 
-**c.** (uitleggen) Het maken van `omgekeerd` kost één keer alle namen doorlopen. Waarom lukt dat bij een echt slot niet, terwijl het hier wel lukt?
+**c.** Maak de tweede lijst, de valdeur. Begin met een lege dictionary `omgekeerd = {}` en vul die met een `for`-lus, zodat `omgekeerd[393]` de naam geeft.
+
+**d.** Hoeveel stappen kost nummer naar naam nu?
+
+**e.** Het maken van `omgekeerd` kost één keer alle namen doorlopen. Waarom lukt dat bij een echt slot niet, terwijl het hier wel lukt?
 
 ## Exit-ticket (op een briefje)
 

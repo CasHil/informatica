@@ -1,10 +1,10 @@
 # Antwoorden N1.6: Een testomgeving aanvallen en dichten
 
-Alle code en alle uitvoer zijn met Python 3.13 gedraaid. De tests lopen eerst, de probes daarna, in hetzelfde bestand. Pins en namen zijn verzonnen.
+Alle code en alle uitvoer zijn met Python 3.13 gedraaid. De tests lopen eerst, de probes daarna, in hetzelfde bestand.
 
-## Opdracht 1: de kluis (M1)
+## Opdracht 1: Bouw de kluis (M1)
 
-**b.** (T1) en **c.** (T1): het hele bestand na M1 (versie 1):
+**a.** (T1) en **b.** (T1): het hele bestand na M1 (versie 1):
 
 ```python
 gebruikers = {"sam": "4821", "noor": "1590", "daan": "7305"}
@@ -34,13 +34,13 @@ Veelgemaakte fouten:
 - `==` waar `!=` moet staan, en andersom: de test met de goede pin geeft dan `"Verkeerde pin"`.
 - `return "Welkom", naam` met een komma: dat geeft een tuple en de test faalt.
 
-## Opdracht 2: de drie aanvallersvragen
+## Opdracht 2: Lees je code als een aanvaller
 
 1. (T1) De melding verraadt of de naam bestaat: "Onbekende gebruiker" betekent dat er geen account is, "Verkeerde pin" betekent dat het account wel bestaat.
 2. (R) Zo vaak als je wilt: er is geen teller.
 3. (R) De pins zelf, in de code (de dictionary `gebruikers`).
 
-## Opdracht 3: de metingen (M2)
+## Opdracht 3: Meet twee gaten (M2)
 
 **a.** (T2) `raad_pin("noor")` geeft `('gevonden na', 1591)`. Noors pin is `"1590"`, de 1591e pin vanaf `"0000"`. Wie 1590 voorspelt, vergeet dat tellen bij 1 begint.
 
@@ -57,7 +57,7 @@ Veelgemaakte fouten:
 
 Voor de leerling zonder `bestaat`-meting: de melding "Onbekende gebruiker" is al genoeg om gat 1 aan te tonen, maar de meting laat zien hoeveel namen je zo kunt controleren.
 
-## Opdracht 4: dichten en opnieuw meten (M3)
+## Opdracht 4: Dicht de gaten en meet opnieuw (M3)
 
 Het hele bestand na gat 1 en gat 2 (versie 2):
 
@@ -106,9 +106,11 @@ Na de fix geeft `bestaat` voor alle namen True: de melding verraadt niets meer. 
 
 Een leerling die `pogingen` pas aanmaakt voor namen in `gebruikers`, laat gat 1 half open: `bestaat("sam")` geeft na vier pogingen `"Geblokkeerd"`, `bestaat("eva")` blijft `"Naam of pin klopt niet"`. De namen komen dan toch terug. Dat is de hertest van opdracht 4c in actie. Let op: `bestaat` zelf geeft hier nog steeds True voor beide namen, want hij vergelijkt alleen met de oude melding. Laat hem `inloggen("sam", "0000")` en `inloggen("eva", "0000")` vier keer aanroepen en de antwoorden naast elkaar zetten: bij sam staat er de vierde keer "Geblokkeerd", bij eva niet.
 
-**d.** (I) Een aanvaller die Sams naam kent, kan drie keer iets fout invullen en Sam is buitengesloten. Dat raakt de beschikbaarheid. Je dicht een gat voor vertrouwelijkheid en maakt er een voor beschikbaarheid. Goed is ook: Sam typt zelf drie keer fout en komt niet meer binnen.
+**d.** (I) Een aanvaller die Sams naam kent, kan drie keer iets fout invullen en Sam is buitengesloten. Goed is ook: Sam typt zelf drie keer fout en komt niet meer binnen.
 
-## Opdracht 5: de melding (M4)
+**e.** (I) Beschikbaarheid. Je dicht een gat voor vertrouwelijkheid en maakt er een voor beschikbaarheid.
+
+## Opdracht 5: Schrijf een melding (M4)
 
 **a.** (T2) Voorbeeld voor gat 2, zo ongeveer verwacht ik het (ik lees op drie dingen):
 
@@ -120,7 +122,7 @@ Een leerling die `pogingen` pas aanmaakt voor namen in `gebruikers`, laat gat 1 
 
 Waar ik op let: staat er een meting in (een aantal, geen "veel")? Staat er wat een aanvaller kon? Staat er hoe de leerling weet dat het dicht is (de probe die nu stopt)? Het nadeel noemen hoort bij een eerlijke melding.
 
-## Opdracht 6: het derde gat (verdieping)
+## Opdracht 6: Dicht het derde gat (extra)
 
 **a.** (T2) Het hele bestand (versie 3):
 
@@ -173,11 +175,13 @@ De tests slagen. Met de probes eronder geeft `raad_pin("noor")` weer `('geblokke
 
 Let op: de pins staan nog in de aanroepen van `registreren` onderaan. In een echt programma typt de gebruiker zijn pin bij het aanmaken en komt hij nooit in de code. Voor deze oefening is dat goed genoeg; het hoort bij de bespreking.
 
-**b.** (T1) Ongeveer **0,01 seconde** voor tienduizend hashes (0,005 tot 0,05 seconde is goed; het hangt van de computer af).
+**b.** (T1) Ongeveer **0,01 seconde** voor tienduizend hashes (0,002 tot 0,05 seconde is goed; het hangt van de computer af).
 
-**c.** (I) Er zijn maar tienduizend pins van vier cijfers, en tienduizend hashes maken kost ongeveer 0,01 seconde. Wie de hashes en het zout in handen heeft, kan dus alle pins in een blink nalopen: een hash redt een korte pin niet. De teller helpt hier niet, want die staat in je programma en niet bij iemand die de hashes heeft gekopieerd. Een betere maatregel: een langer wachtwoord (lengte weegt zwaarder, E2.3) en een trage hash. Een extra stap bij het inloggen (tweede stap) helpt ook. Ik verwacht een van deze.
+**c.** (I) Nee. Tienduizend hashes maken kost ongeveer 0,01 seconde. Wie de hashes en de zouten heeft, loopt dus in een oogwenk alle pins na: een hash redt een korte pin niet. De teller helpt hier niet, want die zit in je programma en niet bij iemand die de hashes heeft gekopieerd.
 
-## Opdracht 7: is hij nu veilig? (huiswerk)
+**d.** (I) Een langer wachtwoord (lengte weegt zwaarder, E2.3) of een trage hash. Een extra stap bij het inloggen (tweede stap) helpt ook. Ik verwacht een van deze.
+
+## Opdracht 7: Beoordeel of je kluis nu veilig is
 
 (I) Een goed antwoord noemt twee risico's, de eigenschap erbij, kans en gevolg (1 tot 3), de keuze (verkleinen, vermijden, overdragen of accepteren) en een maatregel met een prijs. Bijvoorbeeld (kans en gevolg zijn een schatting, een stap verschil is goed als er een reden bij staat):
 
@@ -197,7 +201,7 @@ Elk antwoord dat een risico, een eigenschap, kans en gevolg met reden en een maa
 
 Dit model gebruik ik bij het nakijken van de kluis, de metingen en de meldingen na de les. De leerlingen krijgen de korte versie vooraf (de spelregels, de vijf onderdelen met hun weging en de aftekenmomenten staan op het werkblad). Of dit practicum meetelt voor het schoolexamen, beslist de sectie in het PTA; nakijken.
 
-**Poortwachter: binnen de regels.** Geen punten, maar een voorwaarde. Alles gebeurde in het eigen programma, zonder netwerk (geen `import` van een netwerkmodule), met verzonnen namen en pins, en de probes riepen alleen het eigen `inloggen` aan. Wie dit overtreedt (bijvoorbeeld een echt account probeert of een andere computer), krijgt eerst een gesprek en nog geen cijfer. Zegt een leerling alleen iets over "het bij school proberen", dan is dat een gesprek, geen overtreding, zolang er niets is gedaan.
+**Poortwachter: binnen de regels.** Geen punten, maar een voorwaarde. Alles gebeurde in het eigen programma, zonder netwerk (geen `import` van een netwerkmodule), met zelfbedachte namen en pins, en de probes riepen alleen het eigen `inloggen` aan. Wie dit overtreedt (bijvoorbeeld een echt account probeert of een andere computer), krijgt eerst een gesprek en nog geen cijfer. Zegt een leerling alleen iets over "het bij school proberen", dan is dat een gesprek, geen overtreding, zolang er niets is gedaan.
 
 **Criteria en weging.**
 
@@ -207,7 +211,7 @@ Dit model gebruik ik bij het nakijken van de kluis, de metingen en de meldingen 
 | 2 Gaten aantonen met een meting | 25% | M2: opdracht 2 en 3 (aantal pogingen, de namen) |
 | 3 Dichten en opnieuw bewijzen | 25% | M3: tests aangepast bewust, teller, hertest met probes (opdracht 4) |
 | 4 De melding | 20% | M4: opdracht 5, drie delen, meting, bewijs |
-| 5 De afweging | 15% | Controle 4, opdracht 4d en 7 (huiswerk, beide routes), exit-ticket vraag 3 |
+| 5 De afweging | 15% | Controle 4, opdracht 4d, 4e en 7 (huiswerk, beide routes), exit-ticket vraag 3 |
 
 **Niveaus per criterium (0 tot en met 3).**
 

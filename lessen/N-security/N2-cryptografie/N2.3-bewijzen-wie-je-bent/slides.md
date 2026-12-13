@@ -72,7 +72,7 @@ clicks: 5
 <Stempel />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Eerst laat ik de klas voorspellen, dan klik ik. Het stempel is de hash van het geheim van Sam en het bericht samen (kersen-42 is verzonnen).
+ONTDEKKEN (0:08 tot 0:11). Eerst laat ik de klas voorspellen, dan klik ik. Het stempel is de hash van het geheim van Sam en het bericht samen (kersen-42 is bedacht voor dit voorbeeld).
 Klik 0: "Sam rekent het stempel uit: de hash van zijn geheim en het bericht. aa129398."
 Klik 1: "Bank kent het geheim, rekent hetzelfde uit. Gelijk: het komt van Sam en niet veranderd."
 Klik 2: ik laat de klas voorspellen: "Eve verandert 'Noor 5' in 'Eve 500' en houdt het stempel. Wat rekent de bank uit?" Een andere hash: 9cfebdf8. Ongeldig.
@@ -167,7 +167,7 @@ Klik 2: "Die partij heeft zelf een certificaat, van een partij hoger. De keten e
 Klik 3: "Eve stuurt haar eigen slot met Sams naam. Niemand die Noor vertrouwt tekent dat. Ze tekent zelf, en dan staat er geen vertrouwde partij in de keten. Noor krijgt een waarschuwing."
 Dit is het slotje van HTTPS: de browser controleert het certificaat van de site. Wie L4.2 deed, kent het: dat was "de naam klopt". Nu de reden. Het slotje zegt niet dat de site goed is, alleen dat de naam klopt.
 De klas let op waar de keten eindigt; een leerling verklaart waarom Eves certificaat een waarschuwing geeft.
-Wat er niet bij komt: hoe een certificaat is opgemaakt (X.509), wat er gebeurt als een partij faalt (alleen vwo, opdracht 4c).
+Wat er niet bij komt: hoe een certificaat is opgemaakt (X.509), wat er gebeurt als een partij faalt (alleen vwo, opdracht 4c en 4d).
 -->
 
 ---
@@ -264,9 +264,9 @@ Heeft minder dan 80% het goed, dan doe ik nog één geval samen met de klas, bij
 
 # Werk nu zelf verder op het werkblad
 
-- Opdracht 3 en 4, vwo ook 4c
+- Opdracht 3 en 4, vwo ook 4c en 4d
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Opdracht 2 en 5: huiswerk
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -279,9 +279,9 @@ Lastig? Begin met 3a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a. Heeft de klas het als geheel niet begrepen, dan doe ik eerst nog een geval samen en werkt de klas korter zelfstandig.
-De eerste minuut gaat op aan opstarten (werkblad pakken). Havo: opdracht 3a (2 minuten), 3b en 3c (2 minuten), 4a en 4b (3 minuten), 4d (2 minuten). Vwo: 3a (2 minuten), 3b en 3c (1 minuut), 4a en 4b (2 minuten), 4c (3 minuten), 4d (2 minuten).
+De eerste minuut gaat op aan opstarten (werkblad pakken). Havo: opdracht 3a (2 minuten), 3b en 3c (2 minuten), 4a en 4b (3 minuten), 4e (2 minuten). Vwo: 3a (2 minuten), 3b en 3c (1 minuut), 4a en 4b (2 minuten), 4c en 4d (3 minuten), 4e (2 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 

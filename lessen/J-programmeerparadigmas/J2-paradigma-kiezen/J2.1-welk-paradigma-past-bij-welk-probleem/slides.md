@@ -22,11 +22,11 @@ clicks: 1
 
 # Alle drie de programma's gaven 18. Wat verschilde?
 
-<Keuze :opties="['De uitkomst', 'Wat verandert en waar de regel woont', 'De programmeertaal', 'Hoe snel ze waren']" :goed="1" />
+<Keuze :opties="['De uitkomst', 'Wat verandert en waar de regel staat', 'De programmeertaal', 'Hoe snel ze waren']" :goed="1" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit J1.7. Iedereen schrijft een letter, op mijn teken tegelijk omhoog.
-Goed: B. Sam, Noor en Daan gaven allemaal 18; ze verschilden in wat er verandert (een variabele, niets, een object) en waar de kortingsregel woont (in de lus, in een functie, in het product).
+Goed: B. Sam, Noor en Daan gaven allemaal 18; ze verschilden in wat er verandert (een variabele, niets, een object) en waar de kortingsregel staat (in de lus, in een functie, in het product).
 Wie A kiest, kijkt naar de uitkomst: die was gelijk. Wie C kiest, denkt dat een paradigma een taal is: alle drie waren Python. Wie D kiest: dat hebben we niet gemeten, en bij zo'n kleine mand is er geen verschil te zien.
 Had meer dan een kwart van de klas bij J1.7 vraag 1 of 2 van het exit-ticket fout? Dan doe ik eerst één herkenningsronde met het fragment op het bord: een functie met map en sum (functioneel). Wat is het kenmerk? Pas daarna ga ik verder.
 Tweede vraag, mondeling, uit D1.17: leden = [{"naam": "Sam"}, {"naam": "Noor"}]. Wat geeft leden[1]["naam"]? Goed: Noor. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie Sam zegt, telt vanaf 1 of leest de lijst als dictionary: dan laat ik de index zien.
@@ -45,7 +45,7 @@ layout: default
 - Elke les gebruikt de keuzekaart
 
 <!--
-OVERZICHT (0:02 tot 0:03). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
+OVERZICHT (0:02 tot 0:03, binnen de tijd van de opener). De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen. Ik klik niet; dit duurt één minuut.
 Ik zeg: "Vandaag leer je kiezen en je keuze uitleggen. Daarmee ga je in J2.2 een programma omzetten, en in J2.3 bouw je zelf iets en verantwoord je het."
 Ik loop de vier punten langs. De keuzekaart van vandaag komt in beide lessen terug.
 -->
@@ -256,7 +256,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 12 nog eens met één voorbeeld 
 
 # Jij doet: kies en onderbouw
 
-Een app rekent elk uur de temperaturen van 100 sensoren om en middelt ze per dag.
+Werkblad opdracht 2. Een app rekent elk uur de temperaturen van 100 sensoren om en middelt ze per dag.
 
 1. Welk paradigma, en waarom?
 2. Welk criterium helpt?
@@ -276,7 +276,7 @@ Ook goed als iemand imperatief kiest met een goede reden, bijvoorbeeld begrijpel
 - Havo: 3a en 3b
 - Vwo: 3a en 4
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -288,7 +288,7 @@ Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gaan die niet goed, dan doe ik eerst opdracht 2 klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat je keuze bij het probleem past?"
 Havo: opdracht 3a en 3b, twee problemen, elk een keuzekaart, 5 minuten per probleem. Vwo: opdracht 3a (5 minuten) en opdracht 4 (5 minuten, de afweging bij een probleem waar de drie vragen twee keer ja zeggen). Alles op papier: geen computer nodig.
 Huiswerk: havo ongeveer 10 minuten (3b afmaken, of opdracht 5). Vwo ongeveer 15 minuten (3b en 4 afmaken, of opdracht 5).

@@ -3,10 +3,10 @@
     "component": "Kraken",
     "slug": "letters-tellen",
     "titel": "Een geheimschrift kraken",
-    "intro": "Een geheimschrift dat elke letter door steeds dezelfde andere letter vervangt, is niet veilig: de letters verraden zich door hoe vaak ze voorkomen. Je ziet een onderschept briefje van 111 letters in geheimschrift. De sleutel ken je niet. Klik op **Volgende**: eerst worden de letters geteld, daarna worden er stap voor stap letters ontcijferd. Onder het briefje staat wat de kraker op dat moment bedenkt.",
+    "intro": "Je ziet een onderschept briefje van 111 letters; elke letter is steeds door dezelfde andere letter vervangen. De sleutel ken je niet. Klik op **Volgende**: eerst worden de letters geteld, daarna ontcijfert de kraker stap voor stap letters.",
     "opdrachten": [
       {
-        "vraag": "Klik één keer op **Volgende**. Welke letter komt het vaakst voor, en hoe vaak?",
+        "vraag": "Klik één keer op **Volgende**. Welke letter komt het vaakst voor?",
         "antwoord": "De W, 25 keer, op een briefje van 111 letters. Daarna komt de A (16 keer) en de X (12 keer)."
       },
       {
@@ -43,7 +43,7 @@
     "dia": 9,
     "slug": "letterpieken",
     "titel": "Pieken in een tekst",
-    "intro": "In elke taal komen sommige letters veel vaker voor dan andere. In het Nederlands is de E de grootste piek. Dat verraadt een geheimschrift dat elke letter vast vervangt. Hier zie je hoe vaak elke letter voorkomt in 417 letters Nederlandse tekst. De hoogste balk is geel. Klik op **Volgende**: eerst met een gehusseld alfabet, dan met sleutelwoord HERFST. Kijk wat er met de pieken gebeurt.",
+    "intro": "Hier zie je hoe vaak elke letter voorkomt in 417 letters Nederlandse tekst. Klik op **Volgende**: eerst met een gehusseld alfabet, dan met sleutelwoord HERFST. Kijk wat er met de pieken gebeurt.",
     "props": {
       "fases": [
         "plain",
@@ -54,11 +54,11 @@
     "stappen": 2,
     "opdrachten": [
       {
-        "vraag": "Kijk bij de tekst zelf: welke letter is het vaakst, en hoe vaak komt hij voor?",
+        "vraag": "Kijk bij de tekst zelf: welke letter komt het vaakst voor?",
         "antwoord": "De E, 90 keer. Dat is veel meer dan elke andere letter."
       },
       {
-        "vraag": "Klik op **Volgende**: gehusseld alfabet. Wat is er veranderd, en wat niet?",
+        "vraag": "Klik op **Volgende**: gehusseld alfabet. Wat is er met de hoogtes van de balken gebeurd?",
         "antwoord": "De letters zijn anders, maar de hoogtes zijn dezelfde. De hoogste balk (90) staat nu bij de W. De vorm van de balken verraadt dus nog steeds welke letter de E is."
       },
       {
@@ -87,7 +87,7 @@
     "component": "SleutelwoordSpoor",
     "slug": "sleutelwoord",
     "titel": "Versleutelen met een sleutelwoord",
-    "intro": "Bij een sleutelwoord bepaalt elke letter van het woord hoeveel plekken de letter van je tekst opschuift in het alfabet: A is 0 plekken, B is 1, C is 2, D is 3, E is 4, enzovoort. Het woord herhaalt zich onder de tekst. Zo wordt dezelfde letter op verschillende plekken een andere letter. Onder elke letter van de tekst staat een letter van het sleutelwoord en daaronder het aantal plekken. Klik op **Volgende** en volg het versleutelen letter voor letter.",
+    "intro": "Bij een sleutelwoord bepaalt elke letter van het woord hoeveel plekken een letter van je tekst opschuift: A is 0, B is 1, C is 2, enzovoort. Het woord herhaalt zich onder de tekst. Klik op **Volgende** en volg het versleutelen letter voor letter.",
     "stappenMax": 8,
     "instellingen": {
       "tekst": {
@@ -117,7 +117,7 @@
         "antwoord": "HIHO. G schuift 1 (H), E schuift 4 (I), E schuift 3 (H), N schuift 1 (O). De twee E's worden I en H: dezelfde letter, andere uitkomst."
       },
       {
-        "vraag": "Kies sleutelwoord **D** (één letter) en tekst GEEN. Wat zie je bij de twee E's, en wat betekent dat?",
+        "vraag": "Kies sleutelwoord **D** (één letter) en tekst GEEN. Wat zie je bij de twee E's?",
         "antwoord": "Beide E's worden H: JHHQ. Met één sleutelletter krijgt elke E dezelfde uitkomst, dus tellen werkt nog. Daarom heeft een sleutelwoord meerdere letters nodig."
       },
       {
@@ -141,7 +141,7 @@
     "component": "BeeldCijfer",
     "slug": "vaste-vervanging-in-een-plaatje",
     "titel": "Vervanging in een plaatje",
-    "intro": "Wat voor letters geldt, geldt ook voor plaatjes: als je steeds dezelfde vervanging gebruikt, blijft het patroon zichtbaar. Hier zie je een plaatje van 8 bij 8 blokjes in vier kleuren: een huisje. Klik op **Volgende**: eerst wordt elke kleur vervangen door steeds dezelfde andere kleur, daarna schuift elke kleur op met een getal dat per plek verschilt.",
+    "intro": "Je ziet een plaatje van 8 bij 8 blokjes in vier kleuren: een huisje. Klik op **Volgende**: eerst wordt elke kleur door steeds dezelfde andere kleur vervangen, daarna schuift elke kleur op met een getal dat per plek verschilt.",
     "opdrachten": [
       {
         "vraag": "Kijk naar het plaatje met vaste vervanging. Wat zie je nog?",

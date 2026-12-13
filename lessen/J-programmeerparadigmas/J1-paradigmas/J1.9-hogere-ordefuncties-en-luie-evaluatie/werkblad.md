@@ -2,8 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 In het bestand `lui.py` staan deze functies al klaar:
 
 ```python
@@ -16,11 +14,11 @@ def maal(k):                # geeft een functie terug: x * k
 def deelbaar_door(d):       # geeft een functie terug: x % d == 0
 ```
 
-`map` en `filter` rekenen pas als iemand om het volgende element vraagt (met `next`, `list` of een `for`-lus). `neem` vraagt n keer.
+> **Lui rekenen.** `map` en `filter` rekenen pas als iemand om het volgende element vraagt. Dat doen `next`, `list` en een `for`-lus. `neem` vraagt precies n keer.
 
-## Ontdekken
+## Ontdekken: wanneer rekent `map`?
 
-**a.** (traceren) Voorspel wat het scherm toont, voordat je de uitkomst ziet:
+**a.** Wat verschijnt er op het scherm? Schrijf je voorspelling op.
 
 ```python
 def kwadraat(x):
@@ -31,29 +29,31 @@ m = map(kwadraat, [1, 2, 3])
 print("klaar met map")
 ```
 
-**b.** (traceren) Je roept daarna `next(m)` twee keer aan en dan `list(m)`. Welke getallen komen eruit, en waarom zit het eerste getal er niet meer in?
+**b.** Daarna roep je twee keer `next(m)` aan, en dan `list(m)`. Welke getallen komen eruit?
 
-## Opdracht 1: samen een keten lezen
+**c.** Waarom staan 1 en 4 niet in de uitkomst van `list(m)`?
 
-Schrijf de lijst op die eruit komt.
+## Opdracht 1: lees een keten
 
-**a.** (ik doe, traceren) `neem(map(maal(3), telwerk()), 4)`
+Schrijf bij elke regel de lijst op die eruit komt.
 
-**b.** (wij doen, traceren) `neem(filter(groter_dan(5), telwerk()), 2)`
+**a.** `neem(map(maal(3), telwerk()), 4)`
 
-**c.** (jij doet, traceren) `neem(map(kwadraat, filter(deelbaar_door(3), telwerk())), 3)`
+**b.** `neem(filter(groter_dan(5), telwerk()), 2)`
 
-## Opdracht 2: lui rekenen begrijpen (basis, op papier)
+**c.** `neem(map(kwadraat, filter(deelbaar_door(3), telwerk())), 3)`
 
-**a.** (traceren) Hoe vaak wordt `kwadraat` aangeroepen bij deze regel? Wat komt eruit?
+## Opdracht 2: hoe vaak wordt er gerekend?
+
+**a.** Hoe vaak wordt `kwadraat` aangeroepen bij deze regel? En wat komt eruit?
 
 ```python
 neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 2)
 ```
 
-**b.** (uitleggen) Wat toont `print(map(kwadraat, [1, 2, 3]))`? Wat zegt dat over `map`?
+**b.** Wat toont `print(map(kwadraat, [1, 2, 3]))`? Wat zegt dat over `map`?
 
-**c.** (uitleggen) Wat toont de tweede `print`? Leg uit.
+**c.** Wat tonen de twee `print`-regels? Leg uit waarom de tweede anders is.
 
 ```python
 m = map(kwadraat, [1, 2, 3])
@@ -61,38 +61,40 @@ print(list(m))
 print(list(m))
 ```
 
-**d.** (uitleggen) `neem(map(kwadraat, telwerk()), 3)` is snel klaar. `list(map(kwadraat, telwerk()))` stopt nooit. Leg het verschil uit in twee zinnen.
+**d.** `neem(map(kwadraat, telwerk()), 3)` is snel klaar, maar `list(map(kwadraat, telwerk()))` stopt nooit. Leg het verschil uit in twee zinnen.
 
-## Opdracht 3: zelf luie reeksen maken (computer)
+## Opdracht 3: maak zelf een luie reeks (computer)
 
 Open `lui.py`.
 
-**a.** (traceren) Zet in `kwadraat` een regel `print("reken", x)` en draai `neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3)`. Hoeveel keer staat er `reken`? Klopt dat met slide 7?
+**a.** Zet in `kwadraat` de regel `print("reken", x)`. Draai `neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3)`. Hoe vaak staat er `reken` op het scherm?
 
-**b.** (schrijven) Schrijf een luie reeks `even()` met `yield` die 2, 4, 6, 8, ... geeft. Controleer met `neem(even(), 5)`.
+**b.** Schrijf met `yield` een luie reeks `even()` die 2, 4, 6, 8, ... geeft. Controleer met `neem(even(), 5)`.
 
-**c.** (schrijven, verdieping) Schrijf een luie reeks `fibonacci()` die 1, 1, 2, 3, 5, 8, ... geeft: elk getal is de som van de twee getallen ervoor. Hint: je hebt drie variabelen nodig, bijvoorbeeld `a`, `b` en `volgende`. Controleer met `neem(fibonacci(), 8)`.
+**c.** Schrijf een luie reeks `fibonacci()` die 1, 1, 2, 3, 5, 8, ... geeft: elk getal is de som van de twee getallen ervoor. Je hebt drie variabelen nodig, bijvoorbeeld `a`, `b` en `volgende`. Controleer met `neem(fibonacci(), 8)`.
 
 ## Opdracht 4: functies die functies maken
 
-**a.** (schrijven) Schrijf `kleiner_dan(grens)`, die een functie teruggeeft. Gebruik hem zo en voorspel eerst de uitkomst:
+**a.** Schrijf `kleiner_dan(grens)`, die een functie teruggeeft. Voorspel daarna wat deze regel print, en controleer:
 
 ```python
 print(list(filter(kleiner_dan(4), [1, 5, 3, 8, 2])))
 ```
 
-**b.** (schrijven, verdieping) Schrijf `na_elkaar(f, g)`, die een nieuwe functie teruggeeft: eerst `g` op `x`, daarna `f` op het resultaat. Met `plus_een(x)` die `x + 1` geeft: wat geven `na_elkaar(kwadraat, plus_een)(3)` en `na_elkaar(plus_een, kwadraat)(3)`? Waarom is het verschil er?
+**b.** Schrijf `na_elkaar(f, g)`. Die geeft een nieuwe functie terug: eerst `g` op `x`, daarna `f` op de uitkomst.
 
-**c.** (traceren, verdieping) Wat geeft `list(map(na_elkaar(kwadraat, plus_een), [1, 2, 3]))`?
+**c.** Schrijf ook `plus_een(x)`, die `x + 1` teruggeeft. Wat geven `na_elkaar(kwadraat, plus_een)(3)` en `na_elkaar(plus_een, kwadraat)(3)`? Waarom verschillen ze?
 
-## Opdracht 5: redeneren (verdieping)
+**d.** Wat geeft `list(map(na_elkaar(kwadraat, plus_een), [1, 2, 3]))`?
 
-**a.** (uitleggen) Een logbestand heeft tien miljoen regels. Je zoekt de eerste drie regels waar het woord `fout` in staat. Leg uit hoe een keten van luie stappen daarbij helpt, en wat er in het ergste geval gebeurt.
+## Opdracht 5: wanneer helpt lui rekenen? (verdieping)
 
-**b.** (traceren) Wat gebeurt er bij `neem(filter(groter_dan_50, range(1, 60)), 12)`? Waarom? (Er zijn maar 9 getallen groter dan 50 in `range(1, 60)`: 51 tot en met 59.)
+**a.** Een logbestand heeft tien miljoen regels. Je zoekt de eerste drie regels met het woord `fout` erin. Leg uit hoe een keten van luie stappen daarbij helpt. Wat gebeurt er in het ergste geval?
 
-**c.** (uitleggen) Is luie evaluatie altijd sneller? Noem een geval waarin het niets helpt.
+**b.** In `range(1, 60)` zijn maar 9 getallen groter dan 50: 51 tot en met 59. Wat gebeurt er bij `neem(filter(groter_dan_50, range(1, 60)), 12)`? Waarom?
 
-## Opdracht 6: extra
+**c.** Is lui rekenen altijd sneller? Noem een geval waarin het niets helpt.
 
-(schrijven) Schrijf een luie reeks `priemgetallen()` die 2, 3, 5, 7, ... geeft. Je mag een hulpfunctie `is_priem(n)` gebruiken. Controleer met `neem(priemgetallen(), 10)`.
+## Opdracht 6: priemgetallen (extra)
+
+Schrijf een luie reeks `priemgetallen()` die 2, 3, 5, 7, ... geeft. Je mag een hulpfunctie `is_priem(n)` schrijven. Controleer met `neem(priemgetallen(), 10)`.
