@@ -361,13 +361,14 @@ Minder dan 80% goed: kort herhalen en bij het exit-ticket extra letten op vraag 
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Havo 2, 3, 5. Vwo 3, 4
+- Havo: opdracht 2, 3 en 5
+- Vwo: opdracht 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Opdracht 6.
+Lastig? Begin met 1b. Klaar? Maak opdracht 6.
 
 </div>
 
@@ -376,7 +377,7 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen. Gaat het niet goed, dan doe ik eerst opdracht 1b klassikaal.
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk.
 -->

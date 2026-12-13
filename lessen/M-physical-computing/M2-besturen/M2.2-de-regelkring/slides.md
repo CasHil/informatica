@@ -257,26 +257,19 @@ Heeft minder dan 80% controle 5 goed, dan doe ik opdracht 1b samen met de klas v
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2a tot en met 2d, 3a
-- Vwo: 2a tot en met 2e, 3a
+- Havo: opdracht 2a, 2b en 3a
+- Vwo: opdracht 2a tot en met 2c en 3a
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik kijk mee. Klaar? Maak opdracht 4.
-
-</div>
+- Klaar? Opdracht 4 op de computer
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
-Ik zeg de zes punten: wat (de route: havo 2a tot en met 2d en 3a; vwo 2a tot en met 2e en 3a; vond je opdracht 1b lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
-Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 1b. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 2 en 3 kunnen op papier. Vwo doet 3b thuis. Opdracht 4 en 5 (regelkring.py in de nagebootste kamer) zijn huiswerk, of in de les voor wie klaar is en een computer heeft.
-Leerlingen starten de computer pas op als ze klaar zijn met opdracht 2 en 3.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als moment 3 tot en met 5 goed gingen.
+Ik zeg de route: havo 2a, 2b en 3a; vwo 2a tot en met 2c en 3a. Vond je opdracht 1b lastig, dan begin je bij mij.
+De eerste twee minuten werkt iedereen zonder hulp. Daarna: eerst je buur, dan ik.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".
+Opdracht 4 en 5 zijn huiswerk; vwo maakt thuis ook 3b en 3c. Wie klaar is en een computer heeft, begint in de les aan opdracht 4. De computer gaat pas aan als opdracht 2 en 3 af zijn.
 -->
 
 ---

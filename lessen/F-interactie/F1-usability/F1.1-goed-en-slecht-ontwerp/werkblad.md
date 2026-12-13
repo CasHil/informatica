@@ -2,31 +2,32 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: wat ging er mis?
 
-De drie vragen van een gebruiker:
+Je zag drie voorbeelden: het formulier, de pictogrammen en de deur.
 
-1. **Wat kan ik hier doen?**
-2. **Wat gebeurt er nu?**
-3. **Wat als ik iets fout doe?**
+**a.** Wat ging er bij elk voorbeeld mis? Schrijf het in je eigen woorden, in één of twee zinnen.
 
-Een goede klacht heeft drie delen: **wat deed ik**, **wat verwachtte ik**, **wat gebeurde er**.
+**b.** Wat dacht je op dat moment?
 
-## Opdracht 1: wat ging er mis? (tijdens de les)
-
-Schrijf per voorbeeld in je eigen woorden wat er misging en wat je op dat moment dacht. Eén of twee zinnen.
-
-| Voorbeeld | Wat ging er mis? | Wat dacht je op dat moment? |
+| voorbeeld | wat ging er mis? | wat dacht je op dat moment? |
 | --- | --- | --- |
-| Het formulier | | |
-| De pictogrammen | | |
-| De deur | | |
+| het formulier | | |
+| de pictogrammen | | |
+| de deur | | |
 
-## Opdracht 2: sorteren (havo en vwo)
+> **De drie vragen van een gebruiker.**
+> 1. Wat kan ik hier doen?
+> 2. Wat gebeurt er nu?
+> 3. Wat als ik iets fout doe?
+>
+> Komt het probleem vóór je actie? Dan is het vraag 1. Erna, en je ziet niets? Vraag 2. Erna, en je kunt niet terug? Vraag 3.
 
-Zet bij elke klacht het nummer van de vraag (1, 2 of 3). Een grensgeval mag twee nummers hebben, als je uitlegt waarom.
+## Opdracht 2: bij welke vraag hoort de klacht?
 
-| Klacht | Vraag |
+Zet bij elke klacht het nummer van de vraag: 1, 2 of 3. Een grensgeval mag twee nummers hebben, als je uitlegt waarom.
+
+| klacht | vraag |
 | --- | --- |
 | **a.** Een kaartjesautomaat heeft vier knoppen zonder tekst. | |
 | **b.** Je steekt je pas in een automaat. Het scherm toont niets, je weet niet of de pas is gelezen. | |
@@ -35,35 +36,44 @@ Zet bij elke klacht het nummer van de vraag (1, 2 of 3). Een grensgeval mag twee
 | **e.** Een wasmachine toont alleen "E4". Je weet niet wat er mis is. | |
 | **f.** Een app laat je een afspraak maken op een dag dat de praktijk dicht is. | |
 
-## Opdracht 3: drie ontwerpen verbeteren (havo in de les, vwo huiswerk)
+> **Een goede klacht heeft drie delen.** Wat deed ik? Wat verwachtte ik? Wat gebeurde er? Bijvoorbeeld: "Ik tikte op Verzenden. Ik verwachtte een bericht. Er gebeurde niets, daarna stond er Fout 17."
 
-Beschrijf bij elk ontwerp één klacht in drie delen, zeg welke vraag erbij hoort en bedenk een verbetering in één zin.
+## Opdracht 3: drie ontwerpen verbeteren
 
-**A. Magnetron.** De knop Start zit links naast de knop Stop, even groot en even kleurig. De tijd stel je in met een draaiknop zonder getallen. Na Start brandt er geen lampje en hoor je niets.
+**A. Magnetron.** De knop Start zit links naast de knop Stop, even groot en in dezelfde kleur. De tijd stel je in met een draaiknop zonder getallen. Na Start brandt er geen lampje en hoor je niets.
 
 **B. Schoolportaal.** Je typt je wachtwoord en tikt op Inloggen. Bij een typfout wordt het hele formulier leeg en staat er alleen "Ongeldig".
 
 **C. Treinkaartjesautomaat.** Eerst kies je Bestemming. Dan moet je een zonenummer intikken dat je alleen kent van de kaart die naast de automaat hangt.
 
-| Ontwerp | Wat deed ik, wat verwachtte ik, wat gebeurde er? | Vraag (1, 2 of 3) | Verbetering |
+**a.** Schrijf bij elk ontwerp één klacht in drie delen.
+
+**b.** Welke vraag hoort bij je klacht? Schrijf 1, 2 of 3.
+
+**c.** Bedenk bij elk ontwerp een verbetering. Eén zin is genoeg.
+
+| ontwerp | klacht in drie delen | vraag | verbetering |
 | --- | --- | --- | --- |
 | A | | | |
 | B | | | |
 | C | | | |
 
-## Opdracht 4: goed ontwerp (vwo in de les, havo extra)
+## Opdracht 4: waarom werkt een goed ontwerp? (vwo)
 
-**a.** Kies een voorwerp of app waar je zonder nadenken mee werkt (een deurklink, een fietsbel, je favoriete app, geen merknaam nodig). Leg met de drie vragen uit waarom het goed werkt.
+**a.** Kies een voorwerp of app waar je zonder nadenken mee werkt, zoals een deurklink, een fietsbel of je favoriete app. Leg met de drie vragen uit waarom het goed werkt.
 
-**b.** Iemand zegt: "Een goed ontwerp merk je niet." Ben je het eens? Leg uit in twee zinnen.
+**b.** Iemand zegt: "Een goed ontwerp merk je niet." Ben je het daarmee eens? Leg het uit in twee zinnen.
 
-**c.** Er zijn veel slechte ontwerpen, ook van mensen die er hun beroep van maken. Noem twee redenen waarom dat zo is.
+**c.** Er zijn veel slechte ontwerpen, ook van mensen die ontwerpen voor hun beroep. Noem twee redenen waarom.
 
-## Opdracht 5: zoek een slecht ontwerp (huiswerk, ongeveer 10 minuten)
+## Opdracht 5: zoek zelf een slecht ontwerp
 
-Zoek in je omgeving een ontwerp dat niet doet wat je ervan verwacht: thuis, op school, in de trein, in een app. Maak een schets (geen foto's van mensen) en schrijf op:
+Zoek thuis, op school, in de trein of in een app een ontwerp dat niet doet wat je verwacht. Maak er een schets van, zonder mensen erop.
 
-1. Wat is het, en wat probeerde je te doen?
-2. Je klacht in drie delen.
-3. Bij welke vraag hoort het?
-4. Hoe zou je het verbeteren?
+**a.** Wat is het, en wat probeerde je te doen?
+
+**b.** Schrijf je klacht in drie delen.
+
+**c.** Bij welke vraag hoort je klacht?
+
+**d.** Hoe zou je het ontwerp verbeteren?

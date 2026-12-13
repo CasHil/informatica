@@ -135,16 +135,16 @@ Minder dan 80% goed: vorige slide terug, een leerling zegt bij elke stap waarom.
 
 # Bouw je eerste uitbreiding
 
-- Stap 1 tot 4: ik teken af
-- Tweetal; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Werkblad stap 1 tot en met 4
+- Eerste twee minuten: geen hulp
+- Vast? Eerst een ander tweetal, dan ik
 - Klaar? Volgende uitbreiding, vier stappen
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 1 (0:13 tot 0:27). Werkblad stap 1 tot en met 4.
-Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 4 af) en klaar (de volgende uitbreiding in vier stappen). Stap 1 doet iedereen nu meteen: ik wacht tot elk tweetal een bestand met les3 in de naam open heeft.
+Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 4 af) en klaar (de volgende uitbreiding in vier stappen). Stap 1 doet iedereen nu meteen: ik wacht tot elk tweetal een bestand met les3 in de naam open heeft.
 Ik teken eerst mijlpaal 3 af bij wie dat nog moet, in de volgorde van de exit-tickets van vorige les. Wie de kern nog niet af heeft, maakt eerst de kern af.
 Daarna mijlpaal 4: de eis en de test op het werkblad, de kolom "opnieuw getest", twee tests uitvoeren, en een regelvraag aan elk van de twee.
 Veel gezien: twee uitbreidingen tegelijk. "Welke test doe je als eerste? Zet de andere terug."
@@ -207,16 +207,16 @@ Minder dan 80% goed: de vijf vragen van het werkblad hardop, en bij elke optie "
 
 # Verwerk de meldingen en knap op
 
-- Stap 6 en 7: ik teken af
-- Eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Werkblad stap 6 en 7
+- Eerste twee minuten: geen hulp
+- Vast? Eerst een ander tweetal, dan ik
 - Klaar? Volgende uitbreiding, vier stappen
 
 <Timer :minuten="7" />
 
 <!--
 PRACTICUM, deel 2 (0:39 tot 0:46). Werkblad stap 6 en 7.
-Ik zeg de zes punten opnieuw: wat (stap 6 en 7), hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 4 af, de rest is huiswerk) en klaar (de volgende uitbreiding). Eerst de meldingen: herstellen, een uitbreiding van maken, of laten. Dan opknappen: de namen en het commentaar boven de functies. De rest is huiswerk.
+Ik zeg de zes punten opnieuw: wat (stap 6 en 7), hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 4 af, de rest is huiswerk) en klaar (de volgende uitbreiding). Eerst de meldingen: herstellen, een uitbreiding van maken, of laten. Dan opknappen: de namen en het commentaar boven de functies. De rest is huiswerk.
 Ik teken mijlpaal 4 af. Wat ik niet haal, teken ik volgende les af tijdens het afronden.
 Opknappen en uitbreiden door elkaar: "Wat verwacht je van de uitvoer na deze verandering: gelijk, of anders?"
 Om 0:44: "Bewaar. Stuur het programma naar je partner. Schrijf je logboek."

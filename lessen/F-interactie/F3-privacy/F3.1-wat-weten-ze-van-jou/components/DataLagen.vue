@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Drie lagen losse gegevens over één verzonnen persoon (Daan) vullen een weekoverzicht en een kaart.
+ * Drie lagen losse gegevens over één persoon (Daan) vullen een weekoverzicht en een kaart.
  * Klik 0: alleen het rooster. Klik 1: plus plekken. Klik 2: plus aankopen.
  * Klik 3: de kaart toont wat je kunt afleiden (het profiel). Het beeld hangt alleen af van het kliknummer.
  * Zet `clicks: 3` op de slide.
@@ -69,7 +69,7 @@ const namen = ['Rooster', 'Plekken', 'Aankopen']
       </p>
     </div>
     <div class="dl-kaart">
-      <div class="dl-titel">Daan (verzonnen)</div>
+      <div class="dl-titel">Daan</div>
       <div v-for="r in rijen" :key="r.k + r.w" class="dl-rij" :class="{ 'is-gedimd': c >= 3 }">
         <span class="dl-k">{{ r.k }}</span><span class="dl-w">{{ r.w }}</span>
       </div>

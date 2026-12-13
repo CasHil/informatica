@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Hoe of wat.** Bij **hoe** (imperatief) bedenk jij de stappen, en verandert de toestand van het programma stap voor stap. Bij **wat** (declaratief) zeg jij wat je wilt, en bedenkt de taal de stappen.
 
-Je hebt twee manieren gezien om een computer iets te laten doen. Bij **hoe** (imperatief) zeg jij de stappen en verandert de toestand van het programma. Bij **wat** (declaratief) zeg jij wat je wilt, en bedenkt de taal de stappen.
+## Opdracht 1: kies hoe of wat
 
-## Opdracht 1: hoe of wat? (uitleggen; havo en vwo, 3 minuten)
-
-Schrijf **H** (hoe) of **W** (wat) achter elke regel. Schrijf kort waarom.
+Schrijf achter elke regel **H** (hoe) of **W** (wat). Schrijf er kort bij waarom.
 
 | | Regel | H of W | Waarom |
 | --- | --- | --- | --- |
@@ -19,7 +17,7 @@ Schrijf **H** (hoe) of **W** (wat) achter elke regel. Schrijf kort waarom.
 | e | `aantal = len(namen)` | | |
 | f | In een spreadsheet: `=GEMIDDELDE(B2:B30)` | | |
 
-## Opdracht 2: één opdracht, twee manieren (havo en vwo)
+## Opdracht 2: los het op twee manieren op
 
 Gebruik deze lijst:
 
@@ -27,34 +25,36 @@ Gebruik deze lijst:
 cijfers = [7, 5, 8, 6, 9]
 ```
 
-**a.** (schrijven) Bereken het totaal van de cijfers op twee manieren: eerst met een `for`-lus en een vakje `totaal` (het patroon uit D1.14), daarna met `sum()`. Voorspel eerst de uitkomst. Typ beide programma's en controleer.
+**a.** Bereken het totaal van de cijfers op twee manieren: eerst met een `for`-lus en een vakje `totaal` (zoals in D1.14), daarna met `sum()`. Voorspel eerst de uitkomst en controleer die dan met beide programma's.
 
-**b.** (schrijven) Zoek het kleinste cijfer op twee manieren: een lus met een vakje `kleinste`, en `min()`.
+**b.** Zoek het kleinste cijfer op twee manieren: eerst met een lus en een vakje `kleinste`, daarna met `min()`.
 
-**c.** (schrijven; vwo in de les, havo huiswerk) Bereken het gemiddelde met alleen `sum()` en `len()` in één regel. Is dat hoe of wat?
+**c.** Bereken het gemiddelde in één regel, met alleen `sum()` en `len()`.
 
-## Opdracht 3: een voorbeeld uit het dagelijks leven (huiswerk)
+**d.** Is je regel bij c hoe of wat? Leg uit.
 
-Je wilt thuis pannenkoeken. Je kunt het recept volgen of je bestelt ze in een restaurant.
+## Opdracht 3: zoek hoe en wat in het dagelijks leven
 
-**a.** (uitleggen) Welke van de twee is "hoe" en welke is "wat"? Leg uit.
+Je hebt zin in pannenkoeken. Je kunt het recept volgen, of je bestelt ze in een restaurant.
 
-**b.** (uitleggen) Bedenk zelf een ander voorbeeld uit het dagelijks leven waarin je kunt zeggen hoe of wat. Schrijf beide zinnen op.
+**a.** Welke van de twee is hoe, en welke is wat? Leg uit.
 
-## Opdracht 4: nadelen en voordelen (vwo)
+**b.** Bedenk zelf een ander voorbeeld uit het dagelijks leven. Schrijf een hoe-zin en een wat-zin op.
+
+## Opdracht 4: weeg voor- en nadelen af (vwo)
 
 Bij `sorted(namen)` zeg je alleen wat je wilt.
 
-**a.** (uitleggen) Noem twee voordelen voor degene die het programma schrijft of leest.
+**a.** Noem twee voordelen voor wie het programma schrijft of leest.
 
-**b.** (uitleggen) Noem één nadeel. Bedenk een situatie waarin je liever zelf de stappen schrijft.
+**b.** Noem één nadeel. Beschrijf een situatie waarin je liever zelf de stappen schrijft.
 
-**c.** (uitleggen) Je kent uit B1.4 en B1.5 eigen sorteeralgoritmen. Waarom is het slim dat jij bij `sorted` niet kiest welk algoritme Python gebruikt?
+**c.** Uit B1.4 tot en met B1.6 ken je eigen sorteeralgoritmen. Waarom is het slim dat jij bij `sorted` niet kiest welk algoritme Python gebruikt?
 
-## Opdracht 5: extra, van hoe naar wat
+## Opdracht 5: verstop hoe in een functie (extra)
 
-Stop je lus uit opdracht 2b in een functie, bijvoorbeeld `def zoek_kleinste(cijfers):` met `return kleinste`. Roep hem aan: `print(zoek_kleinste(cijfers))`. (schrijven)
+Zet je lus uit opdracht 2b in een functie `def zoek_kleinste(cijfers):` die eindigt met `return kleinste`. Roep hem aan met `print(zoek_kleinste(cijfers))`.
 
-**a.** (uitleggen) Wie bedenkt de stappen op de regel waar je de functie aanroept?
+**a.** Wie bedenkt de stappen op de regel waar je de functie aanroept?
 
-**b.** (uitleggen) Wat zegt dit over wat een functie met "hoe" doet?
+**b.** Wat doet een functie dus met het hoe?

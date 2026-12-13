@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen en cijfers zijn verzonnen. Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige les.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige les.
 
 **leerlingen**
 
@@ -67,21 +65,21 @@ WHERE voorwaarde;
 
 Drie vragen bij elke vertaling: welke tabel (FROM)? welke rijen (WHERE)? welke kolommen (SELECT)?
 
-## Opdracht 1: welke vraag hoort bij de markering? (samen)
+## Opdracht 1: welke vraag hoort erbij?
 
-Op het scherm licht een stuk van de tabel leerlingen op: de kolommen voornaam en klas, bij de leerlingen uit Zeist.
+Op het scherm lichten in de tabel leerlingen de kolommen voornaam en klas op, bij de leerlingen uit Zeist.
 
 **a.** Schrijf de vraag in gewone woorden op.
 
 ........................................................................................................
 
-**b.** Welke kolommen kiest de vraag? Welke rijen?
+**b.** Welke kolommen kiest de vraag? En welke rijen?
 
 **c.** Bedenk zelf een vraag over de tabel vakken. Welke kolommen en welke rijen kiest jouw vraag?
 
-## Opdracht 2: van vraag naar zoekopdracht (samen, daarna alleen)
+## Opdracht 2: van vraag naar zoekopdracht
 
-**a.** (wij doen, schrijven) Geef cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
+**a.** Geef cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
 
 ```sql
 SELECT ...........................
@@ -89,13 +87,13 @@ FROM ..............................
 WHERE .............................;
 ```
 
-**b.** (jij doet, schrijven) Geef voornaam en klas van de leerlingen uit Utrecht die in 4V zitten. Schrijf de hele zoekopdracht op je wisbordje en hier:
+**b.** Geef voornaam en klas van de leerlingen uit Utrecht die in 4V zitten. Schrijf de hele zoekopdracht op je wisbordje en hier:
 
 ........................................................................................................
 
-## Opdracht 3: zoekopdrachten schrijven (iedereen, op papier)
+## Opdracht 3: zoekopdrachten schrijven en uitvoeren
 
-Schrijf de hele zoekopdracht (schrijven) en voorspel hoeveel rijen hij geeft (traceren). Controleer het straks in opdracht 4.
+Schrijf bij elke vraag de hele zoekopdracht. Voorspel ook hoeveel rijen hij geeft.
 
 | | Vraag | Jouw zoekopdracht | Voorspeld aantal rijen |
 | --- | --- | --- | --- |
@@ -104,13 +102,11 @@ Schrijf de hele zoekopdracht (schrijven) en voorspel hoeveel rijen hij geeft (tr
 | c | cijfer_id en cijfer van alle cijfers van leerling 7 | | |
 | d | De voornamen van de leerlingen uit 4H die in Zeist wonen | | |
 
-## Opdracht 4: uitvoeren en controleren (iedereen, computer)
+Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`).
 
-Start `vraag.py` (of de browsertool met `schooldb.sql`).
+**e.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet, en wat had je anders moeten lezen?
 
-**a.** (traceren) Voer 3a tot en met 3d uit. Klopte je voorspelling? Zo niet: wat had je anders moeten lezen?
-
-**b.** (uitleggen) Maak met opzet twee fouten en schrijf de melding op.
+**f.** Typ deze drie regels. Schrijf op wat er gebeurt.
 
 | Wat je typt | Melding of resultaat |
 | --- | --- |
@@ -118,27 +114,27 @@ Start `vraag.py` (of de browsertool met `schooldb.sql`).
 | `SELECT * FROM leerlingen WHERE woonplaats = Zeist;` | |
 | `SELECT * FROM leerlingen WHERE woonplaats = 'zeist';` | |
 
-Leg bij elk uit wat de oorzaak is.
+**g.** Leg bij elke regel van f uit wat de oorzaak is.
 
-## Opdracht 5: zelf zoekopdrachten maken (havo)
+## Opdracht 4: zelf zoekopdrachten maken (havo)
 
-**a.** (schrijven) cijfer_id en cijfer van alle cijfers voor Engels (vak_id 2) van 8 of hoger.
+**a.** Schrijf een zoekopdracht voor: cijfer_id en cijfer van alle cijfers voor Engels (vak_id 2) van 8 of hoger.
 
-**b.** (schrijven) Alle kolommen van de cijfers van na 31 oktober. De datum staat als tekst, jaar-maand-dag: `'2026-10-31'`. Waarom werkt `>` bij zo'n datum?
+**b.** Schrijf een zoekopdracht voor: alle kolommen van de cijfers van na 31 oktober. De datum staat als tekst, jaar-maand-dag: `'2026-10-31'`.
 
-*Huiswerk of extra:*
+**c.** Waarom werkt `>` bij zo'n datum?
 
-**c.** (schrijven) Alle kolommen van de cijfers van leerling 3 die lager dan 6 zijn.
+**d.** Schrijf een zoekopdracht voor: alle kolommen van de cijfers van leerling 3 die lager dan 6 zijn.
 
-**d.** (schrijven) De voornamen van de leerlingen die niet in Zeist wonen. Gebruik `<>`.
+**e.** Schrijf een zoekopdracht voor: de voornamen van de leerlingen die niet in Zeist wonen. Gebruik `<>`.
 
-## Opdracht 6: OR en haakjes (vwo)
+## Opdracht 5: OR en haakjes (vwo)
 
 Met `OR` is het genoeg dat één van de twee voorwaarden klopt.
 
-**a.** (schrijven) De voornamen van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
+**a.** Schrijf een zoekopdracht voor: de voornamen van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
 
-**b.** (traceren, uitleggen) Voorspel bij beide zoekopdrachten hoeveel rijen er komen en welke voornamen. Voer ze daarna uit.
+**b.** Voorspel bij beide zoekopdrachten welke voornamen eruit komen. Voer ze daarna uit.
 
 ```sql
 SELECT voornaam FROM leerlingen
@@ -148,15 +144,15 @@ SELECT voornaam FROM leerlingen
 WHERE (klas = '4V' OR woonplaats = 'Bunnik') AND voornaam = 'Ravi';
 ```
 
-Wat doen de haakjes? Welke regel volgt hieruit?
+**c.** Wat doen de haakjes? Welke regel volgt hieruit?
 
-*Huiswerk of extra:*
+**d.** Schrijf met haakjes een zoekopdracht voor: alle kolommen van de onvoldoendes (onder 5.5) voor Wiskunde (vak_id 1) of Informatica (vak_id 3). Hoeveel rijen geeft hij?
 
-**c.** (schrijven) Alle kolommen van de cijfers voor Wiskunde (vak_id 1) of Informatica (vak_id 3) die onvoldoende zijn (onder 5.5). Schrijf de zoekopdracht met haakjes. Hoeveel rijen? Hoeveel rijen krijg je als je de haakjes weglaat, en waarom?
+**e.** Hoeveel rijen krijg je als je bij d de haakjes weglaat? Leg uit waarom.
 
-## Opdracht 7: dezelfde vraag in Python (huiswerk, computer)
+## Opdracht 6: dezelfde vraag in Python
 
-Zet `schooldata.py` en `schooldb.sql` in dezelfde map als je programma. Met `lees_tabel` krijg je een tabel als lijst van dictionaries (D1.17).
+Zet `schooldata.py` en `schooldb.sql` in dezelfde map als je programma. Met `lees_tabel` krijg je een tabel als lijst van dictionaries.
 
 ```python
 from schooldata import lees_tabel
@@ -165,11 +161,13 @@ leerlingen = lees_tabel("leerlingen")
 cijfers = lees_tabel("cijfers")
 ```
 
-**a.** (schrijven) Schrijf een lus die de voornamen print van de leerlingen uit 4H die in Zeist wonen. Vergelijk met je antwoord op 3d.
+**a.** Schrijf een lus die de voornamen print van de leerlingen uit 4H die in Zeist wonen. Vergelijk met 3d.
 
-**b.** (schrijven) Schrijf een lus die van alle cijfers onder 5.5 het cijfer_id en het cijfer print. Vergelijk met het resultaat van 2a.
+**b.** Schrijf een lus die van alle cijfers onder 5.5 het cijfer_id en het cijfer print. Vergelijk met 2a.
 
-**c.** (vwo, schrijven) Doe hetzelfde als 6b (tweede zoekopdracht, met haakjes) in Python met `and`, `or` en haakjes. Vul daarna in:
+**c.** (vwo) Schrijf de tweede zoekopdracht van 5b (met haakjes) als lus in Python, met `and`, `or` en haakjes.
+
+**d.** (vwo) Vul de tabel in.
 
 | SQL | Python |
 | --- | --- |
@@ -179,9 +177,9 @@ cijfers = lees_tabel("cijfers")
 | `FROM leerlingen` | |
 | `SELECT voornaam` | |
 
-## Opdracht 8: extra, een formulier invullen
+## Opdracht 7: een formulier invullen (extra)
 
-Bij Query by Example vraag je iets door een formulier in te vullen. Elke kolom van de tabel `leerlingen` (leerling_id, voornaam, klas, woonplaats) heeft een vinkje (laat zien) en een vak voor een voorwaarde. Dit formulier staat ingevuld:
+Bij Query by Example vraag je iets door een formulier in te vullen. Elke kolom van de tabel `leerlingen` heeft een vinkje (laat zien) en een vak voor een voorwaarde. Dit formulier is ingevuld:
 
 | | leerling_id | voornaam | klas | woonplaats |
 | --- | --- | --- | --- | --- |
@@ -190,8 +188,15 @@ Bij Query by Example vraag je iets door een formulier in te vullen. Elke kolom v
 
 **a.** Schrijf de zoekopdracht in SQL die bij dit formulier hoort.
 
-**b.** Welke rijen geeft hij? Gebruik de tabel `leerlingen`.
+**b.** Welke rijen geeft hij?
 
-**c.** Vul een leeg formulier in voor: voornaam en klas van de leerlingen met een leerling_id kleiner dan 4. Schrijf ook de SQL.
+**c.** Vul het lege formulier in voor: voornaam en klas van de leerlingen met een leerling_id kleiner dan 4.
 
-**d.** Noem één voordeel en één nadeel van een formulier ten opzichte van SQL typen.
+| | leerling_id | voornaam | klas | woonplaats |
+| --- | --- | --- | --- | --- |
+| Laat zien | | | | |
+| Voorwaarde | | | | |
+
+**d.** Schrijf de SQL bij jouw formulier van c.
+
+**e.** Noem één voordeel en één nadeel van een formulier, vergeleken met SQL typen.

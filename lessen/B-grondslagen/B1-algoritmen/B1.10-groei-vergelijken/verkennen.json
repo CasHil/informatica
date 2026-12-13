@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "grootste-n-in-een-seconde",
     "titel": "Grootste n in één seconde",
-    "intro": "Een algoritme doet een aantal stappen dat afhangt van n, het aantal gegevens waar het mee werkt. Hoe sneller dat aantal groeit, hoe kleiner de n die je aankunt. Een computer doet ongeveer 1 miljard stappen per seconde. De tabel laat voor vier soorten algoritmen zien hoe groot n hoogstens mag zijn, als je 1 seconde wilt wachten: een algoritme dat n stappen doet, n², n³ of 2ⁿ. Voorspel steeds de volgende rij en klik dan op **Volgende**.",
+    "intro": "Een computer doet 1 miljard stappen per seconde. Hoe groot mag n zijn als je 1 seconde wacht, bij een algoritme met n, n², n³ of 2ⁿ stappen? Voorspel steeds de volgende rij en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -33,21 +33,21 @@
       },
       {
         "vraag": "En bij 2ⁿ stappen? Waarom zo weinig?",
-        "antwoord": "Maar 29. Want 2²⁹ is ongeveer 537 miljoen, nog binnen 1 seconde, maar 2³⁰ is ruim 1 miljard. Bij elke n erbij verdubbelt het werk."
+        "antwoord": "Maar 29. 2²⁹ is ongeveer 537 miljoen, nog binnen 1 seconde, maar 2³⁰ is ruim 1 miljard. Bij elke n erbij verdubbelt het werk."
       },
       {
         "vraag": "Zet de vier algoritmen op volgorde van wat ze aankunnen, van veel naar weinig.",
         "antwoord": "n (1 miljard), n² (31 622), n³ (1000) en 2ⁿ (29). Bij 2ⁿ zit je het snelst aan je grens."
       }
     ],
-    "kern": "Hoe sneller het aantal stappen groeit, hoe kleiner de n die je in een seconde aankunt. Bij 2ⁿ ben je al bij n = 29 aan het einde."
+    "kern": "Hoe sneller het aantal stappen groeit, hoe kleiner de n die je in een seconde aankunt. Bij 2ⁿ is dat maar 29."
   },
   {
     "component": "Wacht",
     "dia": 4,
     "slug": "een-snellere-computer",
     "titel": "Een snellere computer",
-    "intro": "Kun je een traag algoritme oplossen door een snellere computer te kopen? Dat hangt af van hoe snel het aantal stappen groeit. De tabel laat voor elk soort algoritme zien hoe groot n mag zijn in 1 seconde, op een computer van 1 miljard stappen per seconde. Daarnaast staat een computer die 1000 keer zo snel is, en de **winst**: hoeveel groter n mag worden. Voorspel steeds de winst en klik dan op **Volgende**.",
+    "intro": "Helpt een computer die 1000 keer zo snel is? De tabel toont per soort algoritme hoe groot n mag zijn in 1 seconde, op een gewone en op de snelle computer, en de **winst**. Voorspel steeds de winst en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -72,7 +72,7 @@
       },
       {
         "vraag": "En bij n² en bij n³?",
-        "antwoord": "Bij n² is n maar ongeveer 32 keer zo groot (31 622 wordt 1 miljoen), bij n³ maar 10 keer (1000 wordt 10 000). De winst wordt kleiner naarmate het algoritme sneller groeit."
+        "antwoord": "Bij n² wordt n maar ongeveer 32 keer zo groot (31 622 wordt 1 miljoen), bij n³ maar 10 keer (1000 wordt 10 000). Hoe sneller het algoritme groeit, hoe kleiner de winst."
       },
       {
         "vraag": "Hoeveel winst levert een computer die 1000 keer sneller is bij 2ⁿ stappen?",
@@ -83,13 +83,13 @@
         "antwoord": "Een beter algoritme. Een computer die 1000 keer sneller is, geeft er maar 10 bij n bij."
       }
     ],
-    "kern": "Een snellere computer helpt veel bij een langzaam groeiend algoritme en bijna niets bij een snel groeiend. Bij 2ⁿ levert duizend keer sneller maar +10 op."
+    "kern": "Een snellere computer helpt veel bij een langzaam groeiend algoritme en bijna niets bij een snel groeiend. Bij 2ⁿ levert duizend keer sneller maar 10 erbij op."
   },
   {
     "component": "Exp",
     "slug": "exponentiele-groei",
     "titel": "Exponentiële groei",
-    "intro": "Bij exponentiële groei verdubbelt het werk als n maar met 1 toeneemt. Een algoritme dat 2ⁿ stappen doet, groeit zo. We nemen een computer van 1 miljard stappen per seconde. De tabel laat voor steeds grotere n zien hoeveel stappen dat zijn en hoe lang het duurt. Voorspel steeds de tijd van de volgende rij en klik dan op **Volgende**.",
+    "intro": "Een algoritme doet 2ⁿ stappen op een computer van 1 miljard stappen per seconde. De tabel toont voor steeds grotere n het aantal stappen en de tijd. Voorspel steeds de tijd van de volgende rij en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -127,13 +127,13 @@
         "antwoord": "Ongeveer 4 · 10¹³ jaar, bijna 3000 keer de leeftijd van het heelal. Zo'n algoritme werkt dus alleen voor kleine n."
       }
     ],
-    "kern": "Groeit n met 1, dan verdubbelt het werk bij 2ⁿ. Dat heet exponentiële groei, en het maakt het al bij n = 60 onbruikbaar."
+    "kern": "Bij 2ⁿ verdubbelt het werk als n met 1 groeit: exponentiële groei. Al bij n = 60 is zo'n algoritme onbruikbaar."
   },
   {
     "component": "Groei",
     "slug": "groeisnelheden-vergelijken",
     "titel": "Groeisnelheden vergelijken",
-    "intro": "Hoeveel stappen een algoritme nodig heeft, groeit op verschillende manieren mee met n: als n, als n², als n³ of als 2ⁿ. De grafiek laat dat zien voor n van 0 tot 20. Verticaal staat het aantal stappen, tot 10 000. Elke klik tekent een lijn erbij. Ga met **Volgende** door de stappen en let op welke lijn bovenaan eindigt.",
+    "intro": "De grafiek toont het aantal stappen van n, n², n³ en 2ⁿ, voor n van 0 tot 20 en tot 10 000 stappen. Elke klik tekent een lijn erbij. Ga met **Volgende** door de stappen en let op welke lijn bovenaan eindigt.",
     "begrippen": [
       {
         "term": "n",
@@ -158,7 +158,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Teken eerst n, n² en n³. Wat is er aan de lijn van n³ te zien bij n = 20?",
+        "vraag": "Teken eerst n, n² en n³. Waar komt de lijn van n³ uit bij n = 20?",
         "antwoord": "Hij komt uit op 8000, nog net in de grafiek. n² zit bij 400 en n op 20."
       },
       {
@@ -171,16 +171,16 @@
       },
       {
         "vraag": "Wat gebeurt er met 2ⁿ als je n verder laat doorlopen tot 20?",
-        "antwoord": "2²⁰ is ruim een miljoen, ongeveer 100 keer de hoogte van deze grafiek. Er past dus nooit meer een stuk van de lijn in beeld."
+        "antwoord": "2²⁰ is ruim een miljoen, ongeveer 100 keer de hoogte van deze grafiek."
       }
     ],
-    "kern": "Een macht van n, zoals n² of n³, heet polynomiaal. 2ⁿ is exponentieel en haalt elke macht van n uiteindelijk in. Bij grote n wint dus het polynomiale algoritme."
+    "kern": "Een macht van n, zoals n² of n³, heet polynomiaal; 2ⁿ is exponentieel. 2ⁿ haalt elke macht van n uiteindelijk in."
   },
   {
     "component": "Term",
     "slug": "grootste-term-bij-grote-n",
     "titel": "Grootste term bij grote n",
-    "intro": "Het aantal stappen van een algoritme is vaak een som van delen, zoals 3n² + 5n + 20. Die delen heten termen. Bij grote n is één term zo veel groter dan de rest, dat de rest er niet meer toe doet. De tabel laat voor n = 10, 100, 1000 en 10 000 zien hoeveel stappen elke term bijdraagt. In de laatste kolom staat het totaal gedeeld door n². Ga met **Volgende** door de rijen.",
+    "intro": "Een algoritme doet 3n² + 5n + 20 stappen; die drie delen heten termen. De tabel toont voor n = 10, 100, 1000 en 10 000 wat elke term bijdraagt, en het totaal gedeeld door n². Ga met **Volgende** door de rijen.",
     "begrippen": [
       {
         "term": "n",
@@ -209,21 +209,21 @@
       },
       {
         "vraag": "Waarom doen de 5n en de 20 er bij n = 10 000 bijna niet meer toe?",
-        "antwoord": "Bij n = 10 000 is 3n² gelijk aan 300 miljoen, en 5n en 20 samen zijn maar 50 020. Zo weinig dat het totaal ongeveer drie keer n² is."
+        "antwoord": "Bij n = 10 000 is 3n² gelijk aan 300 miljoen, en 5n en 20 zijn samen maar 50 020. Het totaal is dus ongeveer drie keer n²."
       },
       {
         "vraag": "Wat blijft er over van 3n² + 5n + 20 als je alleen naar de groei kijkt?",
         "antwoord": "Alleen n², met een vaste factor 3. Die vaste factor laat je weg als je zegt: dit algoritme groeit als n²."
       }
     ],
-    "kern": "Bij grote n wordt de grootste term zo veel groter dan de rest dat de rest er niet meer toe doet. Over blijft de grootste term, zonder zijn vaste factor."
+    "kern": "Bij grote n is de grootste term zo veel groter dan de rest, dat de rest er niet meer toe doet. Over blijft de grootste term, zonder zijn vaste factor."
   },
   {
     "component": "GroeiKlassen",
     "slug": "groeiklassen-en-constanten",
     "titel": "Groeiklassen en constanten",
     "stappen": 7,
-    "intro": "Hoe sneller het aantal stappen van een algoritme groeit als de invoer groter wordt, hoe trager het algoritme bij grote invoer. Informatici delen die groei in klassen in met de notatie O(…), met n voor de grootte van de invoer. In de grafiek verschijnen de klassen een voor een. Daarna zie je waarom een vast getal ervoor, zoals de 3 in 3n², niet meetelt. Ga met **Volgende** door de stappen.",
+    "intro": "Informatici delen groei in klassen in met de notatie O(…), met n voor de grootte van de invoer. In de grafiek verschijnen de klassen een voor een; daarna zie je waarom een vaste factor, zoals de 3 in 3n², niet meetelt. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "n",
@@ -241,7 +241,7 @@
     "opdrachten": [
       {
         "vraag": "Voorspel: een algoritme van O(n²) heeft bij n = 10 precies 100 stappen nodig. Hoeveel bij n = 20? En voor O(2ⁿ) bij n = 10 en n = 20?",
-        "antwoord": "Bij O(n²): 400 stappen, vier keer zoveel, omdat n² verviervoudigt als n verdubbelt. Bij O(2ⁿ): 1.024 stappen bij n = 10 en 1.048.576 bij n = 20. Elke stap erbij verdubbelt het werk."
+        "antwoord": "O(n²): 400 stappen, vier keer zoveel, want n² verviervoudigt als n verdubbelt. O(2ⁿ): 1024 stappen bij n = 10 en 1 048 576 bij n = 20."
       },
       {
         "vraag": "Welke klasse hoort bij binair zoeken en welke bij lineair zoeken? Hoeveel stappen hebben ze ongeveer bij n = 1000?",
@@ -249,13 +249,13 @@
       },
       {
         "vraag": "Reken na: wat is 3n² + 50n bij n = 100, en wat is het gedeeld door n²?",
-        "antwoord": "3 · 100² + 50 · 100 = 30.000 + 5.000 = 35.000. Gedeeld door n² (10.000) is dat 3,5. Bij n = 1000 is het 3.050.000 : 1.000.000 = 3,05."
+        "antwoord": "3 · 100² + 50 · 100 = 30 000 + 5000 = 35 000. Gedeeld door n² (10 000) is dat 3,5. Bij n = 1000 is het 3 050 000 / 1 000 000 = 3,05."
       },
       {
         "vraag": "Waarom schrijven we O(n²) in plaats van O(3n² + 50n)?",
-        "antwoord": "Bij grote n telt alleen de grootste term mee en de verhouding met n² wordt bijna 3, een vast getal. Zo'n vast getal hangt af van de computer en van hoe je de stappen telt, maar de groei blijft kwadratisch. Daarom laat je het weg."
+        "antwoord": "Bij grote n telt alleen de grootste term, en de verhouding met n² wordt bijna 3: een vast getal. Dat getal hangt af van de computer en van hoe je telt, maar de groei blijft kwadratisch."
       }
     ],
-    "kern": "O(…) vat samen hoe snel het werk groeit als de invoer groter wordt: constant, log n, n, n² of 2ⁿ. Vaste getallen en kleine termen vallen weg, want bij grote n gaat het alleen om de groeisnelheid."
+    "kern": "O(…) zegt hoe snel het werk groeit als de invoer groter wordt: log n, n, n² of 2ⁿ. Vaste factoren en kleinere termen vallen weg."
   }
 ]

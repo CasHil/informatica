@@ -1,6 +1,6 @@
 # Antwoorden I3.1: Practicum, een eigen model trainen
 
-Alle uitvoer is gemeten met Python 3.13 en de bestanden in de map `materiaal`. De bestanden `voorbeelden.txt` (zes tekeningen) en `test_voorbeeld.txt` (twaalf tekeningen) zijn mijn eigen; de tekeningen van leerlingen verschillen, dus hun scores ook.
+Alle uitvoer is gemeten met Python en de bestanden in de map `materiaal`: `voorbeelden.txt` (zes tekeningen) en `test_voorbeeld.txt` (twaalf tekeningen). De tekeningen van leerlingen verschillen, dus hun scores ook.
 
 ## De oplossing van `voorspel` (stap 3, T1)
 
@@ -45,8 +45,8 @@ trainingsdata: 6 van 6 goed (100%)
 | --- | --- |
 | Gemiddelde fout in de laatste ronde | 0,002 (onder de 0,01) |
 | Score op de trainingsdata | 6 van 6, 100% |
-| Hoogste gewicht | 0,84, in de bovenste rij (vakjes 2 tot en met 5) en in de middelste kolom |
-| Laagste gewicht | -0,89, in de linkerkolom (vakjes 2 tot en met 5) en in de onderste rij (vakje 1 en 2) |
+| Hoogste gewicht | 0,84, in de bovenste rij (vakje 2 tot en met 5) en in de middelste kolom |
+| Laagste gewicht | -0,89, in de linkerkolom (rij 2 tot en met 5) en in de onderste rij (vakje 1, 2 en 4) |
 
 Met meer eigen tekeningen verandert het raster een beetje. Nakijken per tweetal: het hoogste gewicht moet op een plek zitten waar elke T zwart is en elke L wit, en het laagste omgekeerd. Dat zegt of het model het patroon vond.
 
@@ -70,16 +70,16 @@ testdata: 11 van 12 goed (92%)
 | | antwoord |
 | --- | --- |
 | Score op eigen trainingsdata | 100% |
-| Score op de testdata (tekeningen van het andere tweetal) | 92% (11 van 12) met mijn reservebestand; bij echte buren varieert het, vaak tussen 70% en 100% |
+| Score op de testdata (tekeningen van het andere tweetal) | 92% (11 van 12) met het reservebestand; met tekeningen van een ander tweetal vaak tussen 70% en 100% |
 | Welke gaat fout? | Een L die in de middelste kolom staat, niet in de linkerkolom |
 
 **Stap 7** (I). Voor de fout hierboven: de vakjes in de middelste kolom (kolom 3) hebben een positief gewicht (0,84), want elke T uit de trainingsdata had daar een stam. Het model tekent geen vorm: het telt zwarte vakjes. Een L in de middelste kolom lijkt voor het model op een T. Het had dit niet kunnen weten omdat alle L's in de trainingsdata links stonden: er was geen voorbeeld waarin een L ergens anders stond. Een goed leerlingantwoord noemt de plek van het vakje en het woord "voorbeelden" of "nooit gezien".
 
-**Stap 8** (T2). Op mijn reservebestand veranderde de score niet door `LEERSNELHEID` (0,01, 0,1, 0,5) of `RONDES` (2, 20, 200, 2000): steeds 6 van 6 op de trainingsdata en 11 van 12 op de testdata. Dat is het belangrijkste resultaat: het gaat niet om de instelling maar om de voorbeelden. Voegde ik vier tekeningen toe (twee L's in de middelste kolom en twee verschoven T's), dan werd het 12 van 12. Let op: een van die L's is dezelfde tekening als de fout in de test. Dat is een goed gesprek: dan is de test niet meer onafhankelijk, want het model heeft het antwoord gezien. Een eerlijke test gebruikt tekeningen die het model niet zag.
+**Stap 8** (T2). Op het reservebestand veranderde de score niet door `LEERSNELHEID` (0,01, 0,1, 0,5) of `RONDES` (2, 20, 200, 2000): steeds 6 van 6 op de trainingsdata en 11 van 12 op de testdata. Dat is het belangrijkste resultaat: het gaat niet om de instelling maar om de voorbeelden. Met vier extra tekeningen (twee L's in de middelste kolom en twee verschoven T's) werd het 12 van 12. Let op: een van die L's is dezelfde tekening als de fout in de test. Dan is de test niet meer eerlijk, want het model heeft het antwoord al gezien. Goed om in de klas te bespreken. Een eerlijke test gebruikt tekeningen die het model niet zag.
 
-Een leerling die `LEERSNELHEID` op 0.5 zet of `RONDES` op 20 ziet soms wel een andere score; de uitkomst hangt van de eigen tekeningen af. Reken het goed als het tweetal meet en een eerlijke zin schrijft.
+Een tweetal dat `LEERSNELHEID` op 0.5 zet of `RONDES` op 20 ziet soms wel een andere score; de uitkomst hangt van de eigen tekeningen af. Reken het goed als het tweetal meet en een eerlijke zin schrijft.
 
-## Vwo: de verwarringstabel (T2)
+## Een verwarringstabel (vwo, T2)
 
 ```python
 def verwarring(gewichten, bias, voorbeelden, letters):
@@ -104,9 +104,9 @@ het was L         5              1
 het was T         0              6
 ```
 
-De enige fout is een L die voor een T werd aangezien. Het model is beter in T's herkennen dan in L's: dat past bij trainingsdata waarin alle L's links stonden. Een leerling die dit niet kan afmaken, krijgt de dictionary-aanpak van `beoordeel` als hint.
+De enige fout is een L die voor een T werd aangezien. Het model herkent T's beter dan L's: dat past bij trainingsdata waarin alle L's links stonden.
 
-## Sneller klaar (T2)
+## Twee andere letters (T2)
 
 O en X: de verschillen zijn groter (een O heeft een ring van zwarte vakjes, een X twee diagonalen), dus de score is meestal hoger. Het model heeft nog steeds geen idee van vorm: een O die verschoven staat, is voor het model een andere tekening. Eigen antwoord; kijk of het tweetal meet en een reden noemt.
 

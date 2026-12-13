@@ -4,7 +4,7 @@
     "dia": 11,
     "slug": "de-instructiekaart",
     "titel": "De instructiekaart",
-    "intro": "Een processor kent maar een paar instructies. Deze oefenmachine kent er tien, en elke instructie is een getal van drie cijfers: het eerste cijfer zegt welke instructie het is, de laatste twee cijfers zijn het celnummer (`nn`) of het getal zelf (`ww`). De machine rekent in een werkvakje dat **A** heet. Klik op **Volgende** om de tabel op te bouwen. Onder het plaatje staat wat je ziet.",
+    "intro": "Deze oefenmachine kent tien instructies. Elke instructie is een getal van drie cijfers: het eerste cijfer zegt welke instructie het is, de laatste twee zijn een celnummer (`nn`) of het getal zelf (`ww`). Klik op **Volgende** om de kaart op te bouwen.",
     "begrippen": [
       {
         "term": "Cel",
@@ -28,7 +28,7 @@
     "opdrachten": [
       {
         "vraag": "Welk getal hoort bij `TEL 14`? En bij `LAAD 5`?",
-        "antwoord": "214 en 105: het eerste cijfer is de soort (2 is TEL, 1 is LAAD), de laatste twee cijfers zijn het celnummer."
+        "antwoord": "214 en 105. Het eerste cijfer is de instructie (2 is TEL, 1 is LAAD), de laatste twee cijfers zijn het celnummer."
       },
       {
         "vraag": "Wat is het verschil tussen 108 en 608?",
@@ -39,14 +39,14 @@
         "antwoord": "9 is TOON en 10 is het celnummer: `TOON 10` laat de inhoud van cel 10 op het scherm zien."
       }
     ],
-    "kern": "Elke instructie is een getal: het eerste cijfer zegt welke instructie het is, de rest zegt welke cel of welk getal. Met tien instructies bouw je elk programma."
+    "kern": "Elke instructie is een getal: het eerste cijfer zegt welke instructie het is, de rest welke cel of welk getal. Met deze tien instructies bouw je elk programma van deze machine."
   },
   {
     "component": "Machine",
     "dia": 5,
     "slug": "instructies-als-getallen",
     "titel": "Instructies als getallen",
-    "intro": "Een computer kent geen woorden als LAAD of TEL: in het geheugen staan alleen getallen, ook de instructies van het programma. Hier zie je het geheugen van een kleine oefenmachine: twintig cellen, elk met een nummer eronder. De donkere cellen 0 tot en met 5 zijn het programma, de lichte cellen bevatten gegevens (cel 8, 9 en 10 bevatten 7, 5 en 3). Met de instelling hieronder kies je of je de instructies ziet als woorden, als getallen of allebei.",
+    "intro": "In het geheugen staan alleen getallen, ook de instructies van het programma. De donkere cellen 0 tot en met 5 zijn het programma, de lichte cellen bevatten gegevens. Kies bij de instelling of je de instructies ziet als tekst, als getal (code) of allebei.",
     "instellingen": {
       "toon": {
         "label": "Hoe zie je de instructies?",
@@ -60,11 +60,11 @@
     },
     "opdrachten": [
       {
-        "vraag": "Zet de instelling op woorden. Welke instructie staat in cel 3, en welk getal hoort erbij?",
+        "vraag": "Zet de instelling op **tekst**. Welke instructie staat in cel 3? En welk getal hoort erbij?",
         "antwoord": "`BEWAAR 11`, in getallen 411: eerst het getal van BEWAAR (4), dan het celnummer (11)."
       },
       {
-        "vraag": "Wat is het getal van `TEL 9`? Controleer het met de instelling op allebei.",
+        "vraag": "Wat is het getal van `TEL 9`? Controleer het met de instelling op **beide**.",
         "antwoord": "209: TEL is 2 en het celnummer is 09."
       },
       {
@@ -72,8 +72,8 @@
         "antwoord": "`STOP`. Het getal 0 betekent dat de machine ophoudt."
       },
       {
-        "vraag": "Cel 8 bevat het getal 7 en cel 0 bevat 108. In het geheugen zijn beide gewoon getallen. Hoe weet de machine dan dat 108 een instructie is?",
-        "antwoord": "Dat weet de machine niet uit het getal zelf. De teller wijst een cel aan en wat daar staat, leest de machine als instructie. Een getal in een andere cel is gewoon een gegeven."
+        "vraag": "Cel 0 bevat 108 en cel 8 bevat 7. Hoe weet de machine dat 108 een instructie is?",
+        "antwoord": "Dat ziet de machine niet aan het getal. De teller wijst een cel aan, en wat daar staat, leest de machine als instructie. Een getal in een andere cel is gewoon een gegeven."
       }
     ],
     "kern": "In het geheugen is alles een getal. Een getal is een instructie als de machine het als instructie leest.",
@@ -97,7 +97,7 @@
     "dia": 13,
     "slug": "programma-van-getallen-uitvoeren",
     "titel": "Een programma van getallen uitvoeren",
-    "intro": "De machine voert een programma uit door telkens de instructie te lezen waar de **teller** naar wijst en die uit te voeren. Hier staat een programma als getallen: 609, 804, 701, 410, 910 en 0. Onder elk getal staat de instructie die erbij hoort. Klik op **Volgende**: elke klik is één instructie. Onder het plaatje staat wat er gebeurde. Een cel met een gele rand is net gelezen of beschreven.",
+    "intro": "Hier staat het programma 609, 804, 701, 410, 910, 0, met de instructie onder elk getal. Elke klik op **Volgende** voert één instructie uit: de instructie waar de **teller** naar wijst. Een cel met een gele rand is net gelezen of veranderd.",
     "opdrachten": [
       {
         "vraag": "Voorspel wat er op het scherm komt. Klik daarna door tot `TOON 10`.",
@@ -145,11 +145,11 @@
     "dia": 15,
     "slug": "vermenigvuldigen-zonder-maal",
     "titel": "Vermenigvuldigen zonder MAAL",
-    "intro": "De machine kent geen instructie voor vermenigvuldigen. Toch kun je 3 keer een getal x berekenen, door x één keer in A te laden en er twee keer x bij te tellen. In cel 10 staat x = 4. Bovenaan zie je de **teller**, de **instructie** die wordt uitgevoerd, het werkvakje **A** en het **scherm**. Daaronder staat het geheugen. Klik op **Volgende**: elke klik is één instructie. Onder het plaatje staat wat er gebeurt.",
+    "intro": "De machine kan niet vermenigvuldigen. Toch maak je 3 keer x: laad x één keer in A en tel er twee keer x bij op. Cel 10 bevat x = 4; elke klik op **Volgende** voert één instructie uit.",
     "opdrachten": [
       {
         "vraag": "Voorspel de uitkomst voordat je klikt. Hoeveel keer staat `TEL 10` in het programma?",
-        "antwoord": "Twee keer: LAAD 10 zet x in A (4), TEL 10 maakt er 8 van en de tweede TEL 10 maakt er 12 van. 3 keer x is een keer laden en twee keer optellen."
+        "antwoord": "Twee keer. LAAD 10 zet 4 in A, de eerste TEL 10 maakt er 8 van en de tweede 12."
       },
       {
         "vraag": "Wat staat er na afloop in cel 11 en wat op het scherm?",
@@ -160,8 +160,8 @@
         "antwoord": "`LAAD 10` en vier keer `TEL 10`: de eerste keer laden en dan vier keer optellen, dus 5 keer x."
       },
       {
-        "vraag": "Verander x in cel 10 niet in het programma. Wat verandert er dan als je cel 10 vooraf op 7 zet?",
-        "antwoord": "De uitkomst wordt 21. Het programma blijft hetzelfde, alleen het getal in cel 10 is anders."
+        "vraag": "Cel 10 bevat nu 7 in plaats van 4. Wat verandert er?",
+        "antwoord": "De uitkomst wordt 21. Het programma blijft hetzelfde; alleen het getal in cel 10 is anders."
       }
     ],
     "kern": "Wat de kaart niet kan, bouw je uit wat er wel op staat: 3 keer x is een keer laden en twee keer optellen.",

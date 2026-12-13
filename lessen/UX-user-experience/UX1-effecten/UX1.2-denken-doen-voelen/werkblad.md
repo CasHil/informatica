@@ -2,19 +2,17 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Opdracht 1: De melding van Taaltik (in de les)
+## Opdracht 1: Groepeer je reacties op Taaltik
 
 De taalapp Taaltik stuurt: *"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."*
 
-**a.** Wat doet dit met jou? Schrijf drie losse zinnen over jezelf.
+**a.** Schrijf drie losse zinnen over wat dit met jou doet.
 
 1. ..................................................................................
 2. ..................................................................................
 3. ..................................................................................
 
-**b.** Leg met je buurman of buurvrouw jullie zes zinnen in groepjes. Geef elk groepje een naam.
+**b.** Leg samen met je buur jullie zes zinnen in groepjes. Geef elk groepje een naam.
 
 | Naam van het groepje | Welke zinnen horen erbij? |
 | --- | --- |
@@ -22,17 +20,13 @@ De taalapp Taaltik stuurt: *"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur
 | | |
 | | |
 
-## Kaart: de camera-toets
+> **De camera-toets.** Kan een camera het filmen? Dan is het **doen** (gedragsmatig). Merk, snap of onthoud je iets? Dan is het **denken** (cognitief). Is het een gevoel? Dan is het **voelen** (affectief).
 
-| Vraag | Soort |
-| --- | --- |
-| Kan een camera het filmen? | **doen** (gedragsmatig) |
-| Merk, snap of onthoud je iets? | **denken** (cognitief) |
-| Is het een gevoel? | **voelen** (affectief) |
+## Opdracht 2: Vind drie effecten bij Woordje
 
-## Opdracht 2: De reeks van Woordje (in de les, samen)
+Woordje toont na elke oefening: *"Je reeks is 5 dagen. Goed bezig!"* Werk samen met de klas.
 
-Woordje toont na elke oefening: *"Je reeks is 5 dagen. Goed bezig!"*
+**a.** Schrijf bij elke soort wat dit met jou doet.
 
 | Soort | Wat doet dit met jou? |
 | --- | --- |
@@ -40,11 +34,11 @@ Woordje toont na elke oefening: *"Je reeks is 5 dagen. Goed bezig!"*
 | Voelen | |
 | Doen | |
 
-Welk effect volgt uit welk effect? Teken pijlen: ............................................
+**b.** Teken pijlen van het ene effect naar het effect dat eruit volgt.
 
-## Opdracht 3: Sorteren (havo en vwo, 5 tot 6 minuten)
+## Opdracht 3: Sorteer effecten
 
-Drie ontwerpkeuzes met elk drie effecten. Schrijf achter elk effect of het **denken**, **doen** of **voelen** is.
+Schrijf achter elk effect of het **denken**, **doen** of **voelen** is.
 
 **Keuze X.** Een leesapp toont onder elke pagina: *nog 3 minuten*.
 
@@ -70,19 +64,27 @@ Drie ontwerpkeuzes met elk drie effecten. Schrijf achter elk effect of het **den
 | h. Ik controleer het bedrag nog een keer. | |
 | i. Ik onthoud dat ik op het bedrag moet letten. | |
 
-## Opdracht 4: Gevoel stuurt gedrag (vwo, 7 minuten; havo extra)
+## Opdracht 4: Volg een keten van effecten (vwo)
 
-De ontwerpkeuze: Taaltik meldt dat je reeks van 12 dagen bijna weg is.
+Taaltik meldt dat je reeks van 12 dagen bijna weg is.
 
-**a.** Teken een keten van vier effecten (denken, voelen, doen, voelen of een andere volgorde) en zet de soort erbij: ......................................................................................
+**a.** Teken een keten van vier effecten, bijvoorbeeld denken, voelen, doen, voelen. Zet bij elk effect de soort.
 
-**b.** De ontwerper wil dat mensen vaker oefenen. Noem een effect van deze melding dat de ontwerper **niet** wilde, en zeg welke soort het is: ......................................................................................
+......................................................................................
 
-**c.** Waarom kun je niet zeker weten of de melding bij iedereen werkt? Gebruik de woorden *effect* en *verwacht effect*: ......................................................................................
+**b.** De ontwerper wil dat mensen vaker oefenen. Noem een effect van deze melding dat de ontwerper **niet** wilde, met de soort.
 
-## Opdracht 5: Je eigen app (huiswerk, ongeveer 10 minuten)
+......................................................................................
 
-Kies een app die je vaak gebruikt en één ontwerpkeuze daarin.
+**c.** Leg uit waarom je niet zeker weet of de melding bij iedereen werkt. Gebruik de woorden *effect* en *verwacht effect*.
+
+......................................................................................
+
+## Opdracht 5: Ontleed je eigen app (huiswerk)
+
+Kies een app die je vaak gebruikt en een ontwerpkeuze daarin.
+
+**a.** Vul de tabel in.
 
 | Ontwerpkeuze | |
 | --- | --- |
@@ -90,16 +92,18 @@ Kies een app die je vaak gebruikt en één ontwerpkeuze daarin.
 | Doen: wat doe je (niet)? | |
 | Voelen: wat voel je? | |
 
-Welk effect volgt uit welk effect? Schrijf het met "daardoor": ......................................................................................
+**b.** Schrijf met "daardoor" op welk effect uit welk effect volgt.
 
-## Opdracht 6: Van wens naar keuze (havo in de les, vwo huiswerk, 5 minuten)
+......................................................................................
 
-Een ontwerper heeft een wens. Kies één ontwerpkeuze die daarbij past en schrijf het op als verwacht effect: *Ik verwacht dat … bij … een … effect geeft (denken, doen of voelen).*
+## Opdracht 6: Kies een keuze bij een wens
 
-**a.** De app moet ervoor zorgen dat gebruikers vaker een pauze nemen (soort effect: ........................).
+Kies bij elke wens een passende ontwerpkeuze. Schrijf eerst de soort effect op. Schrijf dan de keuze als verwacht effect: *Ik verwacht dat … bij … een … effect geeft (denken, doen of voelen).*
 
-Keuze en verwachting: ......................................................................................
+**a.** De app moet ervoor zorgen dat gebruikers vaker een pauze nemen.
 
-**b.** De app moet ervoor zorgen dat gebruikers zich rustig voelen als ze iets moeten betalen (soort effect: ........................).
+Soort effect: ........................ Keuze en verwachting: ......................................................................................
 
-Keuze en verwachting: ......................................................................................
+**b.** De app moet ervoor zorgen dat gebruikers zich rustig voelen als ze iets moeten betalen.
+
+Soort effect: ........................ Keuze en verwachting: ......................................................................................

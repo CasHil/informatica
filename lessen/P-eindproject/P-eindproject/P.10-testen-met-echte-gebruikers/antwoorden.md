@@ -1,10 +1,10 @@
 # Antwoorden P.10: Testen met echte gebruikers
 
-Het oordeel over het testrapport volgt het raamwerk "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md); hieronder staat waar ik in dit onderdeel op let, geen tweede rubric.
+Het testrapport beoordeel je met "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md). Hieronder staat waar je bij dit onderdeel op let.
 
 ## Kluslijst (het voorbeeldprogramma van de les)
 
-Verzonnen programma van Daan en Yara. Het draait in Python 3 en is gebruikt voor de test van Ria op slide 4.
+Het programma van Daan en Yara, gebruikt voor de test van Ria op slide 4. Uitgevoerd in Python 3.11.
 
 ```python
 klussen = []
@@ -30,11 +30,13 @@ while True:
         print("Onbekende keuze.")
 ```
 
-Ria's invoer in de test: `toevoegen`, `t`, `was ophangen`, `4`, `l`, `a`, `was ophangen`. De laatste invoer geeft `ValueError: invalid literal for int() with base 10: 'was ophangen'`. Ik heb dit uitgevoerd; de uitvoer op slide 4 is gelijk aan wat het programma toont (de lijst is leeg na het opnieuw starten, omdat de klussen alleen in het geheugen staan). Typ je `7` bij Nummer terwijl er twee klussen zijn, dan staat er `IndexError: list index out of range` (notitie A). Afvinken zet `af` op `True`, maar de lijst toont het niet (notitie B).
+Ria's invoer in de test: `toevoegen`, `t`, `was ophangen`, `4`, `l`, `a`, `was ophangen`. De laatste invoer geeft `ValueError: invalid literal for int() with base 10: 'was ophangen'`. De uitvoer op slide 4 is gelijk aan wat het programma toont. Na opnieuw starten is de lijst leeg, omdat de klussen alleen in het geheugen staan. Typ je `7` bij Nummer terwijl er twee klussen zijn, dan staat er `IndexError: list index out of range` (notitie A). Afvinken zet `af` op `True`, maar de lijst toont het niet (notitie B).
 
-## Opdracht 1 (T1)
+## Opdracht 1
 
-Voorspelling: een getal; het gaat om het verschil met wat er gebeurt. De vijf momenten:
+**a.** Eigen voorspelling. Daan verwachtte nul; het gaat om het verschil met wat er gebeurt.
+
+**b.** (T1) De vijf momenten:
 
 | Nr | Wat zag of hoorde je? |
 | --- | --- |
@@ -44,13 +46,13 @@ Voorspelling: een getal; het gaat om het verschil met wat er gebeurt. De vijf mo
 | 4 | Ria typt de naam van de klus bij "Nummer". Het programma stopt met een ValueError. Ze zegt: "Heb ik iets kapotgemaakt?" |
 | 5 | Na het opnieuw starten is de lijst leeg. Ria zegt: "Mijn klus is weg. Moet ik alles opnieuw typen?" |
 
-Een goed antwoord noemt wat Ria deed of zei. Een zin als "de dag-vraag is onduidelijk" is een oordeel; vraag dan: "Wat zag je?" Wie zes of meer momenten noemt, heeft meestal Daans vraag "Vond je het duidelijk?" of Ria's "ja hoor" meegeteld. Dat is geen vastloop; het is wel het belangrijkste wat je ziet: wat ze zegt klopt niet met wat ze deed. Daan verwachtte nul; elke andere voorspelling is dichterbij.
+Een goed antwoord noemt wat Ria deed of zei. "De dag-vraag is onduidelijk" is een oordeel; vraag dan: "Wat zag je?" Wie zes of meer momenten noemt, telde meestal Daans vraag of Ria's "ja hoor" mee. Dat is geen moment waarop ze vastloopt.
 
-Wat Daan vroeg en wat Ria zei: "Vond je het duidelijk?" en "Ja hoor, ging prima."
+**c.** (T1) Daan vroeg: "Vond je het duidelijk?" Ria zei: "Ja hoor, ging prima." Wat ze zegt, klopt niet met wat ze deed.
 
 ## Opdracht 2
 
-**Notitie A** (T1) (Ria typt 7 bij Nummer, twee klussen, IndexError):
+**a.** (T1) Notitie A (Ria typt 7 bij Nummer, twee klussen, IndexError):
 
 | Onderdeel | Antwoord |
 | --- | --- |
@@ -60,7 +62,7 @@ Wat Daan vroeg en wat Ria zei: "Vond je het duidelijk?" en "Ja hoor, ging prima.
 | Vuistregel | Regel 9 (help bij fouten) of regel 5 (voorkom fouten); beide goed met uitleg |
 | Ernst | 3 (groot). Hoe vaak: elke keer dat iemand een nummer buiten de lijst typt. Hoe erg: het programma stopt en de lijst is weg. Te omzeilen: nee, alleen opnieuw beginnen |
 
-**Notitie B** (T2) (Ria vinkt klus 1 af, het scherm blijft leeg):
+**b.** (T2) Notitie B (Ria vinkt klus 1 af, het scherm blijft leeg):
 
 | Onderdeel | Antwoord |
 | --- | --- |
@@ -76,7 +78,7 @@ Veelgemaakte fouten:
 - De drie delen door elkaar: "wat gebeurde er" bevat wat de gebruiker verwachtte. Laat de leerling elk deel in één zin schrijven.
 - Een ernst zonder reden of met alleen het aantal gebruikers als reden.
 
-## Opdracht 3 en 4: wat ik zoek in het testrapport (T2; 4b en 4c: I)
+## Opdracht 3 en 4: waar je op let in het testrapport (T2; 4b en 4c: I)
 
 Een goed rapport heeft:
 
@@ -112,13 +114,13 @@ Sorteren op ernst, dan op aantal testers: E (3, drie testers), D (3, één teste
 
 (0,69¹ = 0,69; 0,69² = 0,4761; 0,69³ = 0,3285; 0,69⁴ = 0,2267; 0,69⁵ = 0,1564.)
 
-**b.** (T2) Twee testers: ongeveer 52%, dus ruim de helft. Een zin die klopt: "Met twee testers vonden we ongeveer de helft van de problemen die er zijn; wat we niet zagen, weten we niet." Niet: "We hebben alles gevonden."
+**b.** (T2) Twee testers vinden volgens de formule ongeveer 52%, dus ruim de helft. Een zin die klopt: "Met twee testers vonden we ongeveer de helft van de problemen die er zijn; wat we niet zagen, weten we niet." Niet: "We hebben alles gevonden."
 
-**c.** (I) Redenen (twee van): de testers zijn vrienden of klasgenoten en geen echte gebruikers; niet elk probleem is even makkelijk te vinden (sommige zijn zo opvallend dat iedereen ze ziet, andere alleen voor een bepaalde gebruiker); de formule gaat uit van dezelfde kans voor elke tester en voor elk probleem; 0,31 is een gemiddelde over andere producten en testers; twee testers is een kleine steekproef. Ik hoor graag dat de leerling zegt: "Het is een schatting, geen bewijs."
+**c.** (I) Redenen (twee van): de testers zijn vrienden of klasgenoten en geen echte gebruikers; niet elk probleem is even makkelijk te vinden (sommige zijn zo opvallend dat iedereen ze ziet, andere alleen voor een bepaalde gebruiker); de formule gaat uit van dezelfde kans voor elke tester en voor elk probleem; 0,31 is een gemiddelde over andere producten en testers; twee testers is een kleine steekproef. Goed als de leerling zegt: "Het is een schatting, geen bewijs."
 
 ## Opdracht 6 (I)
 
-Een eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
+Eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
 
 ## Exit-ticket
 
@@ -128,7 +130,7 @@ Een eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdwe
 
 ## Veelgemaakte fouten en wat je dan doet
 
-| Wat ik zie | Wat het betekent | Wat ik doe |
+| Wat je ziet | Wat het betekent | Wat je doet |
 | --- | --- | --- |
 | De gespreksleider zegt "typ maar een getal" | De test is een uitleg geworden | De test van die tester telt niet; opnieuw met een andere tester of als huiswerk |
 | Het rapport zegt "de tester vond het mooi" | Een mening over het product, geen waarneming | Vragen: wat deed hij, wat zei hij bij welke taak? |

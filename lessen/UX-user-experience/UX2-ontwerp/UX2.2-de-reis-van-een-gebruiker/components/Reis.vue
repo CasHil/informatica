@@ -1,10 +1,10 @@
 <script setup lang="ts">
 /**
- * De reis van Noor bij Fietsklaar (verzonnen app voor een afspraak bij een fietsenmaker):
+ * De reis van Noor bij Fietsklaar (een app voor een afspraak bij een fietsenmaker):
  * vijf stappen, per stap wat ze doet, denkt en voelt, en een gevoelslijn.
  * Het beeld hangt alleen af van het kliknummer.
  *
- *   fase="lijnen"   (clicks: 2)  klik 0 lege assen, klik 1 vier verzonnen lijnen van leerlingen,
+ *   fase="lijnen"   (clicks: 2)  klik 0 lege assen, klik 1 vier voorbeeldlijnen van leerlingen,
  *                                klik 2 de band om stap 3 en de zin eronder
  *   fase="rijen"    (clicks: 3)  klik 1 rij Doen, klik 2 rij Denkt, klik 3 rij Voelt
  *   fase="dal"      (clicks: 3)  alle rijen staan; klik 1 de gevoelslijn, klik 2 het dalpunt, klik 3 de oorzaak

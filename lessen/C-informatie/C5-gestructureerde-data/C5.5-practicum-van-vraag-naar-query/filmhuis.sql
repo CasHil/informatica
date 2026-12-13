@@ -1,5 +1,5 @@
--- filmhuis.sql: een verzonnen database van een klein filmhuis, voor practicum C5.5.
--- Alle films, klanten en aantallen zijn verzonnen. Gemaakt met maak_filmhuis.py.
+-- filmhuis.sql: de database van een klein filmhuis, voor practicum C5.5.
+-- Gemaakt met maak_filmhuis.py.
 -- Gebruik (SQLite): sqlite3 filmhuis.db < filmhuis.sql
 -- of plak het hele script in een browsertool zoals sqliteonline.com en druk op Run.
 --

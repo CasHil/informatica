@@ -78,7 +78,7 @@ Tabel (8 rijen): uitgang 1 bij 011, 101, 110 en 111, anders 0.
 | 1 | (A AND B) OR (B AND C) OR (A AND C) | 5 (3 AND, 2 OR) | 3 |
 | 2 | (A AND B) OR (C AND (A OR B)) | 4 (2 AND, 2 OR) | 3 |
 
-Beide versies geven bij alle 8 rijen de goede uitgang (Python-controle). Conclusie: versie 2 heeft een poort minder en dezelfde diepte; dus is versie 2 altijd beter. Een sterke leerling noemt dat het bij meer ingangen anders kan zijn en dat hij de gelijkheid van de twee formules zelf heeft aangetoond (de tabellen gelijk, of met de regels van K1.2).
+Beide versies geven bij alle 8 rijen de goede uitgang (Python-controle). Conclusie: versie 2 heeft een poort minder en dezelfde diepte, dus hier is versie 2 beter. Een sterke leerling noemt dat het bij meer ingangen anders kan zijn en dat hij de gelijkheid van de twee formules zelf heeft aangetoond (de tabellen gelijk, of met de regels van K1.2).
 
 ### A2: gelijk (havo en vwo)
 
@@ -163,7 +163,13 @@ De regels staan op het werkblad en gelden voor de hele opdracht.
 
 ## Antwoorden op opdracht 1, de controlevragen en het exit-ticket
 
-**Opdracht 1.** a. (T1) In verantwoording 1 kun je alleen controleren dat de leerling zegt dat het werkt; je kunt niets nagaan (geen getallen, geen keuze). b. (T1) In verantwoording 2 kun je poorten tellen (5 en 4), de diepte nagaan, en zien wat de keuze is en waarom (minder poorten, minder energie). c. (I) Verantwoording 2 krijgt het hogere cijfer: ze heeft getallen, een keuze en een reden.
+**Opdracht 1**
+
+**a.** (T1) Niets: de leerling zegt alleen dat het werkt. Er staan geen getallen en geen keuze in.
+
+**b.** (T1) Je kunt de poorten tellen (5 en 4), de diepte nagaan, en zien welke versie gekozen is en waarom (minder poorten, minder energie).
+
+**c.** (I) Verantwoording 2. Ze heeft getallen, een keuze en een reden.
 
 | Moment | Goed antwoord |
 | --- | --- |
@@ -178,7 +184,7 @@ Exit-ticket:
 1. (T2) Doel 2. Een gekozen opdracht met reden (bijvoorbeeld "A1, omdat ik van poorten hou" is zwak; "B1, omdat ik tijdelijke cellen wil oefenen" is goed). Veelgemaakt: alleen een opdracht noemen zonder reden, of een opdracht kiezen die niet bij de route past.
 2. (T2) Doel 3. Een test met uitkomst die niet uit het ontwerp komt. Veelgemaakt: een invoer zonder verwachte uitkomst, of een uitkomst die uit het programma is overgenomen.
 3. (R) Doel 2. Een datum en een aantal uren (havo ongeveer 2 uur, vwo ongeveer 3 uur). Veelgemaakt: alleen de datum, of een aantal uren dat niet bij de route past.
-4. Eigen antwoord, geen label.
+4. Eigen antwoord, zonder label.
 
 ## Veelgemaakte fouten
 

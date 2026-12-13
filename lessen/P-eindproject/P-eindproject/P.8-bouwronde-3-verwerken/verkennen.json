@@ -5,15 +5,15 @@
     "stappen": 9,
     "slug": "plannen-met-schattingen",
     "titel": "Plannen met schattingen",
-    "intro": "Een plan is een lijst met taken, ieder met een schatting van het aantal minuten. Legt het team de taken achter elkaar, dan zie je meteen wat past. Een team van drie leerlingen heeft elk twintig minuten om te bouwen: samen 60 bouwminuten. Dat is de capaciteit en je ziet die als een streep. Je ziet zeven taken voor een klein programma. Klik op **Volgende** en let op waar de balk de streep passeert. Aan het eind leer je waarom je de schattingen beter verhoogt.",
+    "intro": "Een groep van drie heeft elk 20 minuten om te bouwen: samen 60 bouwminuten. Die capaciteit is de streep. Klik op **Start** en **Volgende**: elke stap legt een taak achter de vorige, en jij let op waar de balk over de streep gaat.",
     "begrippen": [
       {
         "term": "Capaciteit",
-        "uitleg": "Hoeveel werk je team in de beschikbare tijd kan doen. Hier 3 personen keer 20 minuten is 60 bouwminuten."
+        "uitleg": "Hoeveel bouwminuten de groep heeft: personen keer 20. Hier 3 keer 20 = 60."
       },
       {
         "term": "Schatting",
-        "uitleg": "Je inschatting van hoeveel minuten een taak kost. Schattingen vallen vaak tegen: het werk blijkt meestal groter dan je dacht."
+        "uitleg": "Hoeveel minuten je denkt dat een taak kost. Meestal valt het tegen."
       }
     ],
     "onderschriften": [
@@ -38,14 +38,14 @@
         "antwoord": "Omdat de taken achter elkaar komen. De zoekfunctie begint waar ‘Eenheid tonen’ eindigt, op 34."
       },
       {
-        "vraag": "Het team kreeg 20 minuten extra, dus een capaciteit van 80. Past de zoekfunctie dan, voor en na keer 1,5?",
-        "antwoord": "Voor keer 1,5 wel: de zoekfunctie eindigt op 74, onder de 80. Na keer 1,5 niet: hij eindigt op 111."
+        "vraag": "Stel dat de capaciteit 80 is. Past de zoekfunctie dan, zonder en met keer 1,5?",
+        "antwoord": "Zonder keer 1,5 wel: de zoekfunctie eindigt op 74, onder de 80. Met keer 1,5 niet: dan eindigt hij op 111."
       },
       {
-        "vraag": "Waarom is het goed om je schattingen te verhogen en een reserve over te houden?",
-        "antwoord": "Taken duren vaak langer dan je denkt. Met reserve loopt je plan niet vast als één taak tegenvalt. Alleen taken die ook na de verhoging passen, beloof je."
+        "vraag": "Waarom houd je reserve over?",
+        "antwoord": "Taken duren vaak langer dan je denkt. Met reserve loopt je plan niet vast als één taak tegenvalt."
       }
     ],
-    "kern": "Leg je taken achter elkaar op een tijdlijn en vergelijk het totaal met je capaciteit. Reken met schattingen die je met de helft verhoogt, want ze vallen meestal tegen."
+    "kern": "Zet je taken achter elkaar en vergelijk het totaal met je capaciteit. Reken elke schatting keer 1,5, want schattingen vallen meestal tegen."
   }
 ]

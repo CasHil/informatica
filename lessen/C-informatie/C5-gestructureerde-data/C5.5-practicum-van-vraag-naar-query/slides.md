@@ -242,8 +242,8 @@ Het doel is terugvinden (rijen laten zien) of samenvatten (tellen, optellen). Da
 
 - Kies 1.2 of 1.3, dan 2.3
 - Daarna 3.1 of 3.2
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -255,7 +255,7 @@ Alleen. Vwo: ook één vraag uit niveau 4. Klaar? Dan 5.1.
 
 <!--
 ZELFSTANDIG WERKEN (0:29 tot 0:45). Begin pas als controle 3 goed ging. Anders bouw ik eerst 2.2 samen op en kort ik de tijd in.
-Ik zeg de zes punten: wat (de vragen per niveau), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (je levert per vraag het inleverblad in) en klaar (vraag 5.1).
+Ik zeg de zes punten: wat (de vragen per niveau), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (je levert per vraag het inleverblad in) en klaar (vraag 5.1).
 Wie bij controle 2 of 3 onder de balk zat, werkt eerst met mij aan 1.2. Daarna vraag ik "Wat is je volgende stap?" en "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Vragen die ik stel: "Welk woord staat na per?" "Waar staat dat gegeven?" "Hoe weet je dat het klopt?"
 Geef geen query. Geef de vier vragen terug. Een leerling die vastloopt op een foutmelding: lees hem samen voor; meestal is het een tabelnaam of ON-regel.

@@ -305,20 +305,20 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en het blok van 750
 
 # Eerst samen, daarna zelf
 
-- Basis: 1f, 2, 3a. Verdieping: 1f, 2, 4
+- Basis: 1f, 1g, 2, 3a. Verdieping: 1f, 1g, 2, 4
 - Alleen werken, eerste twee minuten zonder hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Maak opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 BEGELEIDE INOEFENING (0:32 tot 0:36) en ZELFSTANDIG WERKEN (0:36 tot 0:46).
-Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
 Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij dit programma hoort?" en "Wat is je volgende stap?".
-Eerst opdracht 1: de spoortabel van de lamp. Ik doe 1a (nu 490, laatste 0: nee), we doen 1b samen (nu 500), 1c tot en met 1e doen ze zelf. Na 1d schrijft iedereen het nieuwe laatste_knipper op het wisbordje en houdt het omhoog.
+Eerst opdracht 1: de spoortabel van de lamp. Ik doe rij a (nu 490, laatste 0: nee), we doen rij b samen (nu 500), rij c tot en met e doen ze zelf. Na rij d schrijft iedereen het nieuwe laatste_knipper op het wisbordje en houdt het omhoog.
 Ik begin pas met zelfstandig werken als ongeveer 80% 1d goed heeft (laatste wordt 1000). Anders doe ik eerst 1d en 1e klassikaal.
-Eerst 1f (1 minuut). Basis: opdracht 2 (Python, 6 minuten met opstarten) en 3a (de drie stukjes code, 3 minuten); 3b en 3c zijn huiswerk. Verdieping: opdracht 2 (4 minuten, rapport lezen) en beginnen aan opdracht 4 (de trage sensor met toestanden, 5 minuten); de rest van 4 en opdracht 5 (rekenen aan de rondetijd) zijn huiswerk.
+Eerst 1f en 1g (1 minuut). Basis: opdracht 2 (Python, 6 minuten met opstarten) en 3a (de drie stukjes code, 3 minuten); 3b tot en met 3d zijn huiswerk. Verdieping: opdracht 2 (4 minuten, rapport lezen) en beginnen aan opdracht 4 (de trage sensor met toestanden, 5 minuten); de rest van 4 en opdracht 5 (rekenen aan de rondetijd) zijn huiswerk.
 Zijn er geen computers? Dan staan voor opdracht 2 de rapporten in de antwoorden en de tijdlijnen in het deck (slide 5, 11, 14).
 Is er een micro:bit? Dan is opdracht 6 (extra) taken_2_klok.py op het bordje.
 -->

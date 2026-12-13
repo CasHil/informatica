@@ -32,7 +32,7 @@ print(noor.leeft())
 <Keuze :opties="['False', '1', 'None', 'True']" :goed="3" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.26: de klasse Speler, met raak en leeft (opdracht 1a daar). De klasse staat bovenaan het werkblad.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.26: de klasse Speler, met raak en leeft (opdracht 2a daar). De klasse staat op het werkblad, na opdracht 1.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is D: een nieuwe speler heeft 3 levens, twee keer raak maakt 1, en 1 > 0 is True.
 Wie A kiest, telt drie keer af of leest > als >=. Wie B kiest, geeft het attribuut levens in plaats van wat leeft teruggeeft. Wie C kiest, denkt dat leeft niets teruggeeft.
@@ -53,9 +53,9 @@ Vier leerlingen spelen een object. De klas roept methoden aan.
 <!--
 ONTDEKKEN (0:03 tot 0:10). Rollenspel, het draaiboek staat in het lesplan. Vier leerlingen voor de klas: Noor, Daan en Yara zijn een Speler, de vierde is Team Rood. Iedereen krijgt zijn rolkaart.
 1. De klas roept aan: daan.raak() drie keer, yara.raak() één keer. De spelers strepen levens weg.
-2. Ik roep rood.aantal_levend() aan. Op de kaart van het team staat daar niets. Werkblad, Ontdekken a, in tweetallen: schrijf op wat het team moet doen. Een tweetal leest voor, het team voert het uit. Antwoord: 2.
-3. De klas roept drie keer noor.raak() aan. Werkblad b: mag het team zijn antwoord van net geven? Het team vraagt het opnieuw. Antwoord: 1.
-4. Werkblad c: wat houdt het team vast, de spelers zelf of een lijstje met hun levens?
+2. Ik roep rood.aantal_levend() aan. Op de kaart van het team staat daar niets. Werkblad, opdracht 1a, in tweetallen: schrijf op wat het team moet doen. Een tweetal leest voor, het team voert het uit. Antwoord: 2.
+3. De klas roept drie keer noor.raak() aan. Werkblad 1b: mag het team zijn antwoord van net geven? Het team vraagt het opnieuw. Antwoord: 1.
+4. Werkblad 1c: wat houdt het team vast, de spelers zelf of een lijstje met hun levens?
 Ik zeg nog niets over attributen of lijsten.
 -->
 
@@ -297,39 +297,39 @@ clicks: 1
 
 # Samen: het team krijgt twee methoden erbij
 
-Werkblad, opdracht 1.
+Werkblad, opdracht 2.
 
-- 1a: `totaal_levens`, samen op het bord
-- 1b: `raak_iedereen`, in tweetallen
-- 1c: voorspel de uitvoer, alleen
+- 2a: `totaal_levens`, samen op het bord
+- 2b: `raak_iedereen`, met je buur
+- 2c: voorspel de uitvoer, alleen
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Schrijf de drie getallen van 1c op je wisbordje.
+Schrijf de drie getallen van 2c op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe, wij doen, jij doet.
-1a schrijf ik op het bord, hardop: "Wie weet hoeveel levens een speler heeft? De speler. Ik loop de lijst van het team langs en tel van elke speler de levens op. Lezen mag met een punt: speler.levens."
-1b in tweetallen: raak_iedereen roept van elke speler raak aan. Eén tweetal leest voor. Het team verandert de levens niet zelf: het vraagt het aan de speler.
-1c alleen. Dan klikken: de drie getallen op het wisbordje. Goed: 4 2 2.
+2a schrijf ik op het bord, hardop: "Wie weet hoeveel levens een speler heeft? De speler. Ik loop de lijst van het team langs en tel van elke speler de levens op. Lezen mag met een punt: speler.levens."
+2b in tweetallen: raak_iedereen roept van elke speler raak aan. Eén tweetal leest voor. Het team verandert de levens niet zelf: het vraagt het aan de speler.
+2c alleen. Dan klikken: de drie getallen op het wisbordje. Goed: 4 2 2.
 Wie 4 2 3 schrijft, denkt dat blauw.spelers[2] een kopie van daan is. Wie 5 2 3 schrijft, heeft die regel overgeslagen. Wie 4 3 2 schrijft, telt Yara met 0 levens nog mee.
-Minder dan 80% goed: 1c samen op het bord met vier kaarten, zelfstandig werken inkorten.
+Minder dan 80% goed: 2c samen op het bord met vier kaarten, zelfstandig werken inkorten.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Basisroute: opdracht 2, dan 3a
-- Verdiepingsroute: 3a, dan 5a
+- Basisroute: opdracht 3, dan 4a
+- Verdiepingsroute: 4a, dan 6a en 6b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Opdracht 7.
 
 </div>
 
@@ -337,12 +337,12 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 twijfelde, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 2 en 5a zijn op papier, opdracht 3 is op de computer. De basisroute komt in de les tot een begin van 3a en maakt hem thuis af. De klasse Nummer hebben de leerlingen als huiswerk van D1.26 gemaakt (opdracht 4 daar); hij staat ook op het werkblad.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 twijfelde, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 3 en 6a en 6b zijn op papier, opdracht 4 is op de computer. De basisroute komt in de les tot een begin van 4a en maakt hem thuis af. De klasse Nummer hebben de leerlingen als huiswerk van D1.26 gemaakt (opdracht 5 daar); hij staat ook op het werkblad.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: nummers zonder self. ervoor, self.nummers.seconden in plaats van nummer.seconden (de lijst heeft geen seconden, één nummer wel), en de lijst buiten __init__ maken.
-Huiswerk: basisroute 3a afmaken, 3b, 3c en 4a tot en met 4c (ongeveer 30 minuten), verdiepingsroute 3b, 3c, 4, 5b, 5c en 6 (ongeveer 45 minuten).
+Huiswerk: basisroute 4a afmaken, 4b tot en met 4d en 5a tot en met 5d (ongeveer 30 minuten), verdiepingsroute 4b tot en met 4d, opdracht 5, 6c tot en met 6g en opdracht 7 (ongeveer 45 minuten).
 -->
 
 ---

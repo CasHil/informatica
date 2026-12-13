@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een verzonnen nepbericht gaat naar een klein en een groot bedrijf. Elke medewerker
+ * Een nepbericht, bedacht voor de les, gaat naar een klein en een groot bedrijf. Elke medewerker
  * klikt met kans 5 procent. Elke klik van de docent is één nieuw bericht (een nieuwe
  * "campagne"); de stippen die klikten kleuren geel, daaronder staat hoe vaak er
  * minstens één klikte. De uitkomsten zijn vooraf met een vaste seed getrokken, dus

@@ -2,11 +2,13 @@
 
 Bij persona's en scenario's zijn er meer goede antwoorden. Kijk of de onderdelen er zijn, of de persona één persoon is (geen groep, niet de leerling zelf) en of het scenario één taak beschrijft met een aanleiding en een hindernis.
 
-## Opdracht 1 en 2 (geen label)
+## Opdracht 1 en 2
 
 Geen vast antwoord. Voor opdracht 2: let erop dat de leerlingen de antwoorden in eigen woorden opschrijven, zonder naam van de ondervraagde. De twee antwoorden zijn de bron voor opdracht 3.
 
-## Opdracht 3: de persona (T2)
+## Opdracht 3
+
+(T2)
 
 Voorbeeld voor Haltepraat (uit een gesprek met een leerling die elke ochtend de bus pakt):
 
@@ -16,14 +18,16 @@ Voorbeeld voor Haltepraat (uit een gesprek met een leerling die elke ochtend de 
 | Doel | Weten of haar bus van 7:42 rijdt, zodat ze niet te lang op de halte staat |
 | Frustratie | De app laat alle lijnen zien en ze moet elke ochtend zoeken naar de goede |
 
-Wat telt: een verzonnen naam, een doel dat een taak is (niet "naar school gaan"), en een frustratie die uit het gesprek komt. Veelgemaakte fouten:
+Wat telt: een bedachte naam, een doel dat een taak is (niet "naar school gaan"), en een frustratie die uit het gesprek komt. Veelgemaakte fouten:
 
 - Een groep als persona ("scholieren") of de leerling zelf.
 - Een doel dat geen taak in de app is ("sporten", "gezond leven").
 - Een frustratie die niets met de app te maken heeft ("het is koud").
 - Een naam van een bestaande klasgenoot of bekende.
 
-## Opdracht 4: het scenario (T2)
+## Opdracht 4
+
+(T2)
 
 Voorbeeld bij Fenna:
 
@@ -35,7 +39,9 @@ Voorbeeld bij Fenna:
 
 Wat telt: één persona, één taak, een aanleiding (zin 1), een hindernis (zin 3 en 4) en een afloop (zin 5). Geen schermnamen of lijsten met functies. Een tweetal dat "Fenna kan zoeken, inloggen en filteren" schrijft, heeft een lijst functies en geen verhaal.
 
-## Opdracht 5: drie ontwerpbesluiten met "want" (huiswerk) (T1)
+## Opdracht 5
+
+(T1)
 
 Voorbeelden bij Fenna:
 
@@ -45,13 +51,17 @@ Voorbeelden bij Fenna:
 
 Goed is: een besluit met een "want" dat naar de persona wijst. Fout is: "want ik vind het mooi" of "want gebruikers willen het".
 
-## Opdracht 6 (vwo) (I)
+## Opdracht 6
 
-Voorbeeld: tweede persona Joost, 45, forens, wil alle lijnen en alternatieven zien om een slimme route te kiezen. Dit botst met Fenna (alleen haar lijn, eenvoudig). Keuze: Fenna eerst, want haar taak (een bus controleren) komt het vaakst voor en is het eenvoudigst. Daarna kan Joost een uitgebreide weergave krijgen. Er is geen vast goed antwoord; de keuze moet een reden hebben die naar de personen verwijst. Een leerling die ook noemt dat de eerste keuze Joost kan benadelen, heeft meer gedaan dan gevraagd.
+**a.** (I) Voorbeeld: tweede persona Joost, 45, forens, wil alle lijnen en alternatieven zien om een slimme route te kiezen. Dit botst met Fenna (alleen haar lijn, eenvoudig).
 
-## Opdracht 7 (vwo) (I)
+**b.** (I) Keuze: Fenna eerst, want haar taak (een bus controleren) komt het vaakst voor en is het eenvoudigst. Daarna kan Joost een uitgebreide weergave krijgen. Er is geen vast goed antwoord; de keuze moet een reden hebben die naar de personen verwijst. Een leerling die ook noemt dat de eerste keuze Joost kan benadelen, heeft meer gedaan dan gevraagd.
 
-Voorbeeld voor Fenna: leeftijd 16 komt uit het gesprek (het was een leerling van 16); het doel komt uit het gesprek; de frustratie "alle lijnen" is deels aanname. Controleren: nog twee leerlingen vragen of zij dit ook ervaren. Goed is: onderscheid tussen gevraagd en aangenomen, en een concrete vervolgvraag.
+## Opdracht 7
+
+**a.** (I) Voorbeeld voor Fenna: leeftijd 16 komt uit het gesprek (het was een leerling van 16); het doel komt uit het gesprek; de frustratie "alle lijnen" is deels aanname.
+
+**b.** (I) Controleren: nog twee leerlingen vragen of zij dit ook ervaren. Goed is: onderscheid tussen gevraagd en aangenomen, en een concrete vervolgvraag.
 
 ## Exit-ticket
 

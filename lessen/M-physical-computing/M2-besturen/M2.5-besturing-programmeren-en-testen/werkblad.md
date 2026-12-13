@@ -2,38 +2,36 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toestandsdiagram en ronde.
 
-**Voor je begint.** Zet in één map: `sim_microbit.py` en `scenarios.py` (uit de map van M2.4) en het sjabloon van jullie proces (`sjabloon_kamer.py`, `sjabloon_plantenbak.py` of `sjabloon_slagboom.py`, uit de map van deze les). Open het sjabloon in je editor.
+**Voor je begint.** Zet in één map: `sim_microbit.py` en `scenarios.py` uit de map van M2.4, en het sjabloon van jullie proces uit de map van deze les (`sjabloon_kamer.py`, `sjabloon_plantenbak.py` of `sjabloon_slagboom.py`). Open het sjabloon.
 
-## Stap 1: het sjabloon invullen (ongeveer 8 minuten)
+## Stap 1: het sjabloon invullen
 
-**a. (schrijven) De instellingen.** Vul bovenaan de plekken met `...` in met wat je in M2.4 vond.
+**a.** Vul bovenaan de plekken met `...` in. De waarden komen uit M2.4.
 
 | naam in het programma | waarde | waar komt het vandaan? |
 | --- | --- | --- |
-| PER_GRAAD of PER_PROCENT (kamer en plantenbak) | | de ijking van M2.4, stap 3c |
-| ONDER en BOVEN (kamer en plantenbak) | | de grenzen van jullie diagram |
-| RONDE | | de som van M2.4, stap 2c |
+| `PER_GRAAD` of `PER_PROCENT` (kamer en plantenbak) | | de ijking, M2.4 stap 3c |
+| `ONDER` en `BOVEN` (kamer en plantenbak) | | de grenzen in jullie diagram |
+| `RONDE` | | de grootste ronde, M2.4 stap 2c |
 
-**b. (schrijven) Van pijl naar regel.** Vul de lus in. Elke pijl van jullie diagram is een `if` of `elif`. Schrijf op welke regel bij welke pijl hoort.
+**b.** Maak van elke pijl in jullie diagram een `if` of `elif` in de lus. Schrijf in de tabel welke regel bij welke pijl hoort.
 
-| pijl in het diagram (van, naar) | voorwaarde | mijn regel in het programma |
+| pijl (van, naar) | voorwaarde | regel in het programma |
 | --- | --- | --- |
 | | | |
 | | | |
 | | | |
 | | | |
 
-**c. (schrijven) De acties.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Welke toestand zet pin1 op 1? ............
+**c.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Bij de kamer en de plantenbak zet de toestand `fout` pin1 op 0. Welke toestand zet pin1 op 1?
 
-Bij kamer en plantenbak: de toestand `fout` zet pin1 op 0.
+......................................................
 
 ## Mijlpaal 3: de besturing draait
 
-Zet `SCENARIO = 0` en voer uit. De nagebootste wereld draait de oefenronde, schrijft een samenvatting en daaronder per eis of het goed of fout is.
+Zet `SCENARIO = 0` en start het programma. De nagebootste wereld draait de oefenronde. Daarna zie je per eis of die goed of fout is.
 
 | eis | uitkomst | goed of fout |
 | --- | --- | --- |
@@ -41,46 +39,45 @@ Zet `SCENARIO = 0` en voer uit. De nagebootste wereld draait de oefenronde, schr
 | | | |
 | | | |
 
-Mijlpaal 3 is gehaald als alle eisen van de oefenronde goed zijn. Paraaf van een buurtweetal: ............
+Mijlpaal 3 is gehaald als alle eisen goed zijn. Paraaf van een buurtweetal: ............
 
-## Stap 2: de testtabel (ongeveer 5 minuten)
+## Stap 2: de testtabel
 
-Een test heeft een **soort** (gewoon geval, randgeval of ongeldig geval) en een **verwachting die je opschrijft voor je uitvoert**. Maak minstens zes tests, bij elke eis minstens één, en van elke soort minstens één. Zet erbij wie de test uitvoerde.
+Maak minstens zes tests. Elke eis krijgt minstens één test, en elke soort komt minstens één keer voor: een **gewoon geval**, een **randgeval** (precies op of net over een grens) en een **ongeldig geval** (iets wat niet hoort te gebeuren). Schrijf de verwachting op **voordat** je het programma start.
 
-| nr | soort | wat je verandert of kiest | verwachting (vóór uitvoeren) | uitkomst | goed? | wie |
+| nr | soort | wat je verandert of kiest | verwachting | uitkomst | goed? | wie |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | gewoon | `SCENARIO = 0`, ronde van jullie keuze | | | | |
+| 1 | gewoon | `SCENARIO = 0`, jullie eigen `RONDE` | | | | |
 | 2 | gewoon | | | | | |
 | 3 | rand | | | | | |
 | 4 | rand | | | | | |
 | 5 | ongeldig | `SCENARIO = 2` (de storing) | | | | |
 | 6 | | | | | | |
 
-Ideeën voor een randgeval: zet `RONDE` op de grootste waarde uit M2.4 en een stukje erboven; maak `ONDER` en `BOVEN` bijna gelijk; bij de slagboom: `RONDE = 1500` en `RONDE = 2000` (let op `SCENARIO = 1`).
+Ideeën voor een randgeval: zet `RONDE` op de grootste waarde uit M2.4, en daarna net iets hoger. Of maak `ONDER` en `BOVEN` bijna gelijk. Bij de slagboom: `RONDE = 1500` en `RONDE = 2000`, ook met `SCENARIO = 1`.
 
-## Stap 3: een fout inperken (ongeveer 3 minuten)
+## Stap 3: een fout inperken
 
-Is een eis fout? Verander **één ding**, voer opnieuw uit en schrijf op wat er gebeurde. Daarna het volgende.
+Is een eis fout? Verander **één ding**, start het programma opnieuw en schrijf op wat er veranderde. Pas daarna verander je het volgende.
 
-| wat ik veranderde (één ding) | de eis | uitkomst voor | uitkomst na | hielp het? |
+| wat ik veranderde (één ding) | de eis | uitkomst ervoor | uitkomst erna | hielp het? |
 | --- | --- | --- | --- | --- |
 | | | | | |
 | | | | | |
 
-Was alles al goed? Dan is stap 3 een oefening: maak met opzet een fout (bijvoorbeeld `BOVEN = ONDER`), zie welke eis valt, en haal de fout weer weg.
+Waren alle eisen al goed? Maak dan met opzet een fout, bijvoorbeeld `BOVEN = ONDER`. Kijk welke eis fout gaat en haal de fout daarna weer weg.
 
 ## Mijlpaal 4: de proefronde is getest
 
-De docent controleert: de testtabel heeft minstens zes tests met soorten en verwachtingen vóór uitvoeren; `SCENARIO = 2` is gedraaid; elke leerling beantwoordt één regelvraag over de besturing.
+Je docent kijkt of de testtabel minstens zes tests heeft, met een soort en een verwachting vooraf, en of `SCENARIO = 2` is gedraaid. Daarna krijgt ieder van jullie een vraag over een regel uit jullie programma.
 
-Regelvraag 1 (over een functie of regel van de partner): ............  Niveau: ........
 Paraaf: ............
 
-## Voor vwo
+## Stap 4: de ronde onderzoeken (vwo)
 
-Onderzoek de ronde. Draai de oefenronde met drie waarden van `RONDE` (de grens uit M2.4, een kleinere en een grotere) en schrijf op welke eis als eerste valt en bij welke ronde.
+Draai de oefenronde met drie waarden van `RONDE`: de grootste ronde uit M2.4, een kleinere en een grotere. Welke eis gaat als eerste fout, en bij welke ronde?
 
-| RONDE | eisen goed | eis die valt | waarom? |
+| `RONDE` | eisen goed | eis die fout gaat | waarom? |
 | --- | --- | --- | --- |
 | | | | |
 | | | | |
@@ -92,4 +89,6 @@ Onderzoek de ronde. Draai de oefenronde met drie waarden van `RONDE` (de grens u
 | --- | --- | --- | --- |
 | | | | |
 
-Wat is af? ............  Wat doe je thuis? ............ (ongeveer 15 minuten)
+Wat is af? ......................................................
+
+Wat doe je thuis (ongeveer 15 minuten)? ......................................................

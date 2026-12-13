@@ -14,7 +14,6 @@ Persona's en scenario's
 <!--
 Les UX2.1. Vorige les: een bestaande app ontleden (UX1.5). Dit is de eerste les van UX2: zelf ontwerpen.
 Klaarleggen: wisbordjes en stiften, werkblad UX2.1 (één per tweetal, plus één per leerling voor het exit-ticket), exit-tickets.
-Alle apps in deze les zijn verzonnen: Leenhoek (bibliotheek), Zaalklaar (sportclub).
 -->
 
 ---
@@ -61,7 +60,7 @@ Ik klik per punt. Brug naar de ontdekking: "Elke klacht komt van iemand. Van wie
 <PersonaKeuze :alleen="true" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Leenhoek is een verzonnen bibliotheek-app. Vier mogelijke startschermen A tot en met D.
+ONTDEKKEN (0:03 tot 0:05). Leenhoek is een bibliotheek-app. Vier mogelijke startschermen A tot en met D.
 "Welk scherm is het beste? Schrijf de letter op je wisbordje." Alle bordjes gaan tegelijk omhoog en ik turf op het bord. Ik zeg niet wat goed is en vraag één leerling waarom.
 Verwacht: veel D (mooi) en A (gewoon). Dat is prima.
 -->
@@ -100,7 +99,7 @@ Een valkuil: ontwerpers ontwerpen vaak voor zichzelf. Ik vraag niet wie dat deed
 clicks: 3
 ---
 
-# Een persona is een verzonnen persoon met een doel
+# Een persona is een bedachte persoon met een doel
 
 <Stagger :at="1">
 
@@ -112,7 +111,7 @@ clicks: 3
 
 <!--
 UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: de persona. Ik klik per deel.
-Een persona is verzonnen, maar gebouwd op wat je weet over echte gebruikers. Een naam helpt je aan één mens te denken in plaats van aan "gebruikers". De naam is verzonnen: niet van iemand die je kent.
+Een persona is bedacht, maar gebouwd op wat je weet over echte gebruikers. Een naam helpt je aan één mens te denken in plaats van aan "gebruikers". Kies een naam die niet van iemand is die je kent.
 De frustratie is het belangrijkste deel: daar zit wat je kunt verbeteren.
 Bewust nog niet: het scenario (stap 2), en waar de persona vandaan komt (stap 4).
 -->
@@ -146,7 +145,7 @@ clicks: 3
 <PersonaKaart deel="persona" />
 
 <!--
-VOORDOEN, hardop denken (0:14 tot 0:17). Zaalklaar is een verzonnen app voor een sportclub waarmee je laat weten of je komt trainen.
+VOORDOEN, hardop denken (0:14 tot 0:17). Zaalklaar is een app voor een sportclub waarmee je laat weten of je komt trainen.
 Klik 1: "Ik begin met een naam en leeftijd. Lars, 15. Verzonnen. Dit helpt me om aan één mens te denken, niet aan 'jongeren'."
 Klik 2: "Dan het doel. Niet 'sporten', want daar kan ik niets mee. Het doel in de app: voor 18:00 laten weten of hij komt trainen. Dat kan ik meten: lukt het of niet."
 Klik 3: "En de frustratie: elke keer inloggen en zijn team zoeken tussen veertien teams. Hier zie ik wat ik kan verbeteren."
@@ -264,11 +263,11 @@ Heeft minder dan 80% het goed, dan zet ik twee besluiten op het bord en zegt de 
 
 # Een persona komt van echte mensen
 
-Vraag eerst één of twee echte gebruikers wanneer ze zo'n app gebruiken en wat hen ergert. Verzin daarna pas de naam.
+Vraag eerst één of twee echte gebruikers wanneer ze zo'n app gebruiken en wat hen ergert. Bedenk daarna pas de naam.
 
 <!--
 UITLEG stap 4 (0:30 tot 0:31). Eén nieuw idee: waar een persona vandaan komt. Eén minuut.
-Zonder echte mensen is een persona een gok, en vaak een stereotype ("alle ouderen zien slecht"). Jij vraagt twee dingen: Wanneer gebruik je dit? Wat ergert je daaraan? Daarna maak je er een verzonnen persoon van, zonder de naam van iemand die je kent.
+Zonder echte mensen is een persona een gok, en vaak een stereotype ("alle ouderen zien slecht"). Jij vraagt twee dingen: Wanneer gebruik je dit? Wat ergert je daaraan? Daarna maak je er een bedachte persoon van, zonder de naam van iemand die je kent.
 Een persona is geen gemiddelde van alle gebruikers; het is één duidelijke persoon.
 -->
 
@@ -294,7 +293,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 16 nog eens en leg ik het versch
 
 - Opdracht 1 tot en met 4
 - Tweetal, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 5
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -308,7 +307,7 @@ Bewaar het werkblad voor UX2.2. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst opdracht 1 en 2 klassikaal en kort ik de tijd in.
 Per tweetal één werkblad (opdracht 1 tot en met 4; opdracht 5 tot en met 7 zijn huiswerk); iedereen maakt het exit-ticket zelf.
-Ik zeg de zes punten: wat (opdracht 1 tot en met 4), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; het werkblad bewaren voor UX2.2; opdracht 5 is huiswerk) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (opdracht 1 tot en met 4), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; het werkblad bewaren voor UX2.2; opdracht 5 is huiswerk) en klaar (opdracht 5).
 Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 3. Daarna loop ik langs de tweetallen die twijfelden en vraag ik: "Wie is dit? Wat wil hij of zij? Wat gaat er mis?" en "Hoe controleer je dat je persona uit het gesprek komt?"
 Ik zeg: bewaar het werkblad, want je persona en scenario kun je later gebruiken.
 -->

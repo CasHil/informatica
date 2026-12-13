@@ -215,7 +215,7 @@ Ik ga pas verder als controle 2 en 3 goed gingen. Wie onder de balk zit, doet no
 - Maker: zet het product klaar, zwijgt
 
 <!--
-OVERGANG (0:24 tot 0:26). Eerst taak 2 kiezen: taak 1 is de hoofdtaak van de opdrachtkaart uit P.7, taak 2 een andere moet-eis uit P.2, in één zin zonder de naam van een knop. Een groep van vier heeft een tweede notulist die de tijd bewaakt.
+OVERGANG (0:24 tot 0:26). Werkblad opdracht 3a tot en met c. Eerst taak 2 kiezen: taak 1 is de hoofdtaak van de opdrachtkaart uit P.7, taak 2 een andere moet-eis uit P.2, in één zin zonder de naam van een knop. Een groep van vier heeft een tweede notulist die de tijd bewaakt.
 De tester krijgt een taak op papier (werkblad). De gespreksleider zegt: "Denk hardop. Ik help niet. Ik heb niets aan het goede antwoord, ik wil zien wat jij doet."
 De groep vraagt de tester om toestemming, schrijft geen naam op (tester 1, tester 2) en filmt niet zonder toestemming. Een tester onder de 16 doet alleen mee als er toestemming van thuis is.
 Het product staat klaar, de tester zit achter het scherm of de maker houdt het bij een gesprek. Wie niet rolvast is, wisselt bij tester 2.
@@ -227,13 +227,13 @@ Het product staat klaar, de tester zit achter het scherm of de maker houdt het b
 
 - Wat: opdracht 3, twee tests
 - Hoe: in je groep, vaste rollen
-- Hulp: hulpkaart, groep, dan ik
+- Hulp: eerst je groep, dan ik
 - Klaar: waarnemingen nalopen
 
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM, DE TEST (0:26 tot 0:38). Ik zeg de zes punten: wat (opdracht 3, en daarna opdracht 4), hoe (in de groep met de rollen, de eerste twee minuten help ik niet), hoe lang (de timer), hulp (hulpkaart, groepslid, ik), het werk (notulistbladen en rapport naar mij, de rest is huiswerk) en klaar (opdracht 5 voor vwo, of de derde test inplannen). Ik start de timer. Tester 1: vijf minuten. Wisselen: één minuut. Tester 2: vijf minuten. Daarna één minuut de waarnemingen nalopen.
+PRACTICUM, DE TEST (0:26 tot 0:38). Ik zeg de zes punten: wat (opdracht 3, en daarna opdracht 4), hoe (in de groep met de rollen, de eerste twee minuten help ik niet), hoe lang (de timer), hulp (groepslid, dan ik), het werk (notulistbladen en rapport naar mij, de rest is huiswerk) en klaar (opdracht 5 voor vwo, of de derde test inplannen). Werkblad opdracht 3. Ik start de timer. Tester 1: vijf minuten. Wisselen: één minuut. Tester 2: vijf minuten. Daarna één minuut de waarnemingen nalopen.
 Per tester twee taken: taak 1 uit de opdrachtkaart van P.7, taak 2 uit de eisenlijst (P.2). Na de taken twee vragen: "Wat was het lastigste?" "Wat zou je missen?"
 Ik loop langs de groepen: zwijgt de gespreksleider? Staan er waarnemingen of oordelen op het blad? Is de tester een echte gebruiker?
 Een groep zonder tester: plan B uit het lesplan (een klasgenoot uit een andere groep die de doelgroep zo goed mogelijk benadert; dat zeg je in het rapport).
@@ -244,7 +244,7 @@ Een derde test is huiswerk.
 clicks: 2
 ---
 
-# Eerst de ernstigste, dan wat past in de tijd
+# Los eerst de ernstigste op
 
 <Sorteer />
 
@@ -287,7 +287,7 @@ Wie D kiest, vindt één tester te weinig. Zeg: "Met drie testers vind je ongeve
 <Timer :minuten="5" />
 
 <!--
-PRACTICUM, ORDENEN (0:41 tot 0:46). Begin pas als controle 4 goed ging. Hulp: eerst de hulpkaart, dan een groepslid, dan ik; het rapport gaat aan het eind naar mij. Ik vraag "Hoe controleer je dat de ernst klopt?".
+PRACTICUM, ORDENEN (0:41 tot 0:46). Begin pas als controle 4 goed ging. Hulp: eerst een groepslid, dan ik; het rapport gaat aan het eind naar mij. Ik vraag "Hoe controleer je dat de ernst klopt?".
 De groep maakt één lijst van beide testers, werkblad opdracht 4. Elk probleem: drie delen, regel, ernst, aantal testers, minuten. Het oplossen zelf is huiswerk.
 Stap voor stap: twee minuten de problemen uitwerken, twee minuten sorteren en de tijd schatten, één minuut kiezen binnen 25 minuten werk; de rest wordt bekend gebrek.
 Als vwo-leerlingen klaar zijn, gaan ze verder met opdracht 5.

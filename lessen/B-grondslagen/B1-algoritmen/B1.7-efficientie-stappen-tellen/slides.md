@@ -222,11 +222,11 @@ Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 - Havo: opdracht 2, 3 en 4
 - Vwo: opdracht 2, 4 en 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Maak opdracht 7.
 
 </div>
 
@@ -234,10 +234,10 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. De klas werkt op papier en een rekenmachine mag.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Havo maakt van opdracht 3 onderdeel a tot en met d; 3e is huiswerk.
-Huiswerk havo: opdracht 3e en 6a (ongeveer 20 minuten). Vwo: opdracht 3, 6a en 6b (ongeveer 30 minuten).
+Havo maakt van opdracht 3 onderdeel a tot en met d; 3e en 3f zijn huiswerk.
+Huiswerk havo: opdracht 3e, 3f en 6a (ongeveer 20 minuten). Vwo: opdracht 3 en 6 (ongeveer 30 minuten).
 -->
 
 ---

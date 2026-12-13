@@ -14,7 +14,7 @@
         "uitleg": "De kleinste hoeveelheid informatie in een computer: een 0 of een 1. Een getal dat hoogstens 31 kan zijn, heeft 5 bits nodig."
       }
     ],
-    "intro": "Een computer bewaart een zwart-wit plaatje pixel voor pixel, met 1 bit per pixel. Dat kan korter: tel hoeveel pixels van dezelfde kleur achter elkaar komen en bewaar alleen dat getal. Zo'n stuk heet een run, en deze manier van opschrijven heet **run-length**. Hier zie je een plaatje van 24 bij 12 pixels, dus 288 bits. Rechts staat per rij hoeveel pixels wit zijn, dan hoeveel zwart, dan weer wit, enzovoort. Klik op **Volgende** om de rijen om te zetten.",
+    "intro": "Dit plaatje van 24 bij 12 pixels kost 288 bits. Run-length schrijft elke rij op als stukken: hoeveel pixels wit, dan hoeveel zwart, dan weer wit, enzovoort. Klik op **Volgende** om de rijen om te zetten.",
     "stappen": 4,
     "onderschriften": [
       "Een plaatje van 24 bij 12 pixels. Elke pixel is 1 bit, dus samen 288 bits. Rechts komen straks de getallen per rij.",
@@ -63,7 +63,7 @@
         "uitleg": "Een 0 of een 1. Een zwart-wit pixel is 1 bit, een getal van 0 tot en met 31 is 5 bits."
       }
     ],
-    "intro": "Run-length schrijft een plaatje op als het aantal pixels van dezelfde kleur achter elkaar. Dat maakt het bestand kleiner, maar niet altijd. Hier staan drie zwart-wit plaatjes (A, B en C) van 24 bij 12 pixels, elk 288 bits. Voorspel eerst welk plaatje het meest kleiner wordt en welk het minst. Klik dan op **Volgende** om te zien hoeveel bits ze na run-length kosten.",
+    "intro": "Drie zwart-witplaatjes (A, B en C) van 24 bij 12 pixels kosten elk 288 bits. Voorspel eerst welk plaatje met run-length het meest kleiner wordt, en welk het minst. Klik dan op **Volgende**.",
     "stappen": 1,
     "onderschriften": [
       "Drie plaatjes: A heeft één groot vlak, B is een dambord en C is een huis. Alle drie zijn 288 bits. Onder elk plaatje staat de nog verborgen grootte na run-length.",
@@ -100,7 +100,7 @@
         "uitleg": "Een afspraak over welke bits bij welk ding horen, bijvoorbeeld 00 voor zon."
       }
     ],
-    "intro": "Een computer bewaart alles als bits, dus voor een weerbericht moet je afspreken welke bits bij welk weer horen. Elk uur is zon (Z), wolk (W), regen (R) of storm (S). Er zijn vier soorten weer, en 2 bits geven precies vier codes: 00, 01, 10 en 11. Dit is een **vaste code**: elk uur krijgt evenveel bits. Hier zie je een bericht van 24 uur. Klik op **Volgende** om de codes te zien.",
+    "intro": "Elk uur van een weerbericht is zon (Z), wolk (W), regen (R) of storm (S). Met 2 bits heb je precies vier codes: 00, 01, 10 en 11, voor elk uur evenveel bits. Klik op **Volgende** om de codes te zien.",
     "stappen": 1,
     "onderschriften": [
       "Een weerbericht van 24 uur. Elk vakje is één uur: Z, W, R of S. De codes zijn nog verborgen.",
@@ -136,7 +136,7 @@
         "uitleg": "Een 0 of een 1. In de boom betekent 0 naar links en 1 naar rechts."
       }
     ],
-    "intro": "Als zon vaak voorkomt, geef je zon een korte code en storm een langere. Maar dan moet de ontvanger weten waar een code ophoudt. Een **codeboom** regelt dat: je begint bovenaan, volgt voor elke bit de tak (0 is links, 1 is rechts) en stopt bij een blad. Daar hoort één weersoort bij, en je begint weer bovenaan. Rechts staan de bits die je leest en de uitvoer. Klik op **Volgende** om bit voor bit te lezen.",
+    "intro": "In een **codeboom** begin je bovenaan en volg je voor elke bit een tak: 0 is links, 1 is rechts. Bij een blad schrijf je het weer op en begin je weer bovenaan. Klik op **Volgende** om bit voor bit te lezen.",
     "stappen": 10,
     "stappenMax": 12,
     "onderschriften": [
@@ -200,8 +200,11 @@
         "uitleg": "Een 0 of een 1. Een code bestaat uit een of meer bits."
       }
     ],
-    "intro": "Een weerbericht van 24 uur, elk uur zon (Z), wolk (W), regen (R) of storm (S). Met vaste codes van 2 bits kost het 48 bits. Het kan korter als het weer dat vaak voorkomt een kortere code krijgt: zon 1 bit (0), wolk 2 bits (10), regen 3 bits (110) en storm 3 bits (111). Klik op **Volgende** om de codes onder elk uur te zien, met het totaal onderaan.",
-    "props": { "modus": "boom", "at": 1 },
+    "intro": "Hier krijgt het weer dat vaak voorkomt een kortere code: zon 0, wolk 10, regen 110 en storm 111. Met vaste codes van 2 bits kost dit bericht 48 bits. Klik op **Volgende** om de codes onder elk uur te zien.",
+    "props": {
+      "modus": "boom",
+      "at": 1
+    },
     "stappen": 1,
     "onderschriften": [
       "Een weerbericht van 24 uur: veel zon (Z), een paar keer wolk (W), regen (R) en één keer storm (S). De codes zijn nog verborgen.",
@@ -237,7 +240,7 @@
         "antwoord": "54 bits: langer. Alle vier de soorten komen even vaak voor, en dan is een vaste code beter."
       }
     ],
-    "kern": "Codes van wisselende lengte maken een bericht korter als sommige tekens veel vaker voorkomen dan andere. Komen alle tekens even vaak voor, of juist vooral de tekens met een lange code, dan helpt het niet."
+    "kern": "Codes van wisselende lengte maken een bericht korter als sommige tekens veel vaker voorkomen dan andere. Komen alle tekens even vaak voor, dan helpt het niet."
   },
   {
     "component": "GrijsBeeld",
@@ -257,7 +260,7 @@
         "uitleg": "Stukken van gelijke pixels bewaren als één getal in plaats van elke pixel apart. Hier kost een stuk 13 bits: de grijswaarde (8 bits) en de lengte van het stuk (5 bits)."
       }
     ],
-    "intro": "Bij een foto zijn buurpixels bijna nooit precies gelijk, dus run-length helpt niet. Als je de grijswaarden eerst afrondt, worden buurpixels wel gelijk en kun je ze samenvoegen. Je gooit dan wel een beetje van het plaatje weg: dat heet **compressie met verlies**. Links staat een grijs plaatje van 24 bij 12 pixels (2304 bits), rechts hetzelfde plaatje afgerond. Kies een stapgrootte en kijk onderaan naar het aantal stukken en de bits.",
+    "intro": "Links staat een grijs plaatje van 24 bij 12 pixels (2304 bits), rechts hetzelfde plaatje afgerond. Na afronden zijn meer buurpixels gelijk, zodat run-length ze kan samenvoegen. Kies een stapgrootte en kijk onderaan naar het aantal stukken en bits.",
     "opdrachten": [
       {
         "vraag": "Kijk naar het plaatje zonder afronden. Hoeveel bits kost het na run-length, vergeleken met de 2304 van het origineel?",

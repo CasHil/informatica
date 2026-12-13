@@ -2,18 +2,16 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **De puzzel.** Een boer staat links van een rivier met een wolf, een geit en een kool. Alles moet naar de rechterkant.
+>
+> - In de boot past naast de boer één ding.
+> - Alleen de boer kan varen.
+> - De wolf en de geit mogen nooit samen zijn zonder de boer.
+> - De geit en de kool mogen nooit samen zijn zonder de boer.
 
-**De puzzel.** Een boer staat links van een rivier met een wolf, een geit en een kool. Alles moet naar de rechterkant.
+> **Een toestand opschrijven.** B is de boer, W de wolf, G de geit, K de kool. De streep is de rivier. `WK | BG` betekent: de wolf en de kool staan links, de boer en de geit staan rechts. Staat er aan een kant niemand, dan schrijf je een streepje: `BWGK | -`.
 
-- In de boot past naast de boer één ding.
-- Alleen de boer kan varen.
-- De wolf en de geit mogen nooit samen zijn zonder de boer.
-- De geit en de kool mogen nooit samen zijn zonder de boer.
-
-**Een toestand opschrijven.** B is de boer, W de wolf, G de geit, K de kool. De streep is de rivier. `WK | BG` betekent: de wolf en de kool staan links, de boer en de geit staan rechts. Staat er aan een kant niemand, dan schrijf je een streepje: `BWGK | -`.
-
-## Opdracht 1: samen de kaart afmaken
+## Opdracht 1: maak de kaart af
 
 Het begin van de kaart staat er al. Elke lijn is één overtocht. Maak de kaart af tot iedereen rechts staat.
 
@@ -35,19 +33,25 @@ Tip: een toestand die al op je kaart staat, teken je niet nog een keer. Trek er 
 
 Aantal toestanden op mijn kaart: ........
 
-## Opdracht 2: de kaart lezen (havo en vwo)
+## Opdracht 2: lees de kaart
 
 Gebruik je kaart uit opdracht 1.
 
 **a.** Hoeveel overtochten heeft de kortste oplossing?
 
-**b.** Hoeveel verschillende kortste oplossingen zijn er? Schrijf er één op door bij elke overtocht te noteren wat de boer meeneemt. Schrijf een streepje als hij alleen vaart.
+**b.** Hoeveel verschillende kortste oplossingen zijn er?
 
-**c.** Sam zegt: "Ik breng eerst de wolf naar de overkant." Welke toestand ontstaat er dan? Leg met je kaart uit waarom dat geen goed begin is.
+**c.** Schrijf één kortste oplossing op: noteer bij elke overtocht wat de boer meeneemt. Schrijf een streepje als hij alleen vaart.
 
-**d.** (vwo) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit.
+Sam zegt: "Ik breng eerst de wolf naar de overkant."
 
-## Opdracht 3: een nieuwe puzzel (havo en vwo)
+**d.** Welke toestand ontstaat er dan?
+
+**e.** Leg met je kaart uit waarom dat geen goed begin is.
+
+**f.** (vwo) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit.
+
+## Opdracht 3: los een nieuwe puzzel op
 
 Vier bladeren liggen op een rij in het water. Links zitten twee groene kikkers (G), rechts zit één bruine kikker (B). Eén blad is leeg (`_`).
 
@@ -81,26 +85,36 @@ GG_B  --->  G_GB  --->  .......  --->  GB_G  --->  .......  --->  B_GG
 
 *Vwo:* teken de kaart zelf op de achterkant van dit blad.
 
-**c.** Hoeveel zetten heeft een oplossing? Hoeveel verschillende oplossingen zijn er?
+**c.** Hoeveel zetten heeft een oplossing?
 
-**d.** In één toestand kan geen enkele kikker meer bewegen, terwijl het doel niet bereikt is. Welke toestand is dat?
+**d.** Hoeveel verschillende oplossingen zijn er?
 
-## Opdracht 4: redeneren (vwo, huiswerk)
+**e.** In één toestand kan geen enkele kikker meer bewegen, terwijl het doel niet bereikt is. Welke toestand is dat?
+
+## Opdracht 4: redeneren over de kaart (vwo)
 
 Terug naar de wolf, de geit en de kool.
 
-**a.** Elk van de vier (boer, wolf, geit, kool) staat links of rechts. Hoeveel verschillende verdelingen zijn er in totaal? Hoeveel daarvan zijn niet veilig? Schrijf ze op. Hoeveel verdelingen zouden er zijn als de boer ook nog een kip bij zich had?
+Elk van de vier (boer, wolf, geit, kool) staat links of rechts.
 
-**b.** Leg uit waarom elke oplossing een oneven aantal overtochten heeft.
+**a.** Hoeveel verschillende verdelingen zijn er in totaal?
 
-**c.** In de les zeiden we: "Korter dan 7 kan niet, dat zie je op de kaart." Wat moet er waar zijn aan de kaart om dat te mogen zeggen?
+**b.** Schrijf de verdelingen op die niet veilig zijn. Hoeveel zijn het er?
 
-**d.** Een computer maakt de kaart met deze stappen: schrijf de begintoestand op; probeer bij een toestand elke overtocht; teken alleen de veilige toestanden; herhaal bij elke nieuwe toestand. Leg uit waarom de computer altijd een keer klaar is, hoe de puzzel er ook uitziet.
+**c.** Hoeveel verdelingen zouden er zijn als de boer ook nog een kip bij zich had?
 
-## Opdracht 5: extra
+**d.** Leg uit waarom elke oplossing een oneven aantal overtochten heeft.
+
+**e.** In de les zeiden we: "Korter dan 7 kan niet, dat zie je op de kaart." Wat moet er waar zijn aan de kaart om dat te mogen zeggen?
+
+**f.** Een computer maakt de kaart met deze stappen: schrijf de begintoestand op; probeer bij een toestand elke overtocht; teken alleen de veilige toestanden; herhaal bij elke nieuwe toestand. Leg uit waarom de computer altijd een keer klaar is, hoe de puzzel er ook uitziet.
+
+## Opdracht 5: vier kikkers (extra)
 
 Nu zitten er twee groene kikkers links en twee bruine rechts, met één leeg blad in het midden: `GG_BB`. Het doel is `BB_GG`. De regels zijn dezelfde als in opdracht 3.
 
 **a.** Vind een oplossing. Schrijf alle toestanden onder elkaar.
 
-**b.** Hoeveel zetten heeft je oplossing? Kan het korter?
+**b.** Hoeveel zetten heeft je oplossing?
+
+**c.** Kan het korter? Leg uit.

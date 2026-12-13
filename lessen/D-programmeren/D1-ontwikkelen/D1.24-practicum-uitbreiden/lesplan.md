@@ -12,242 +12,204 @@
 | **Volgende les** | D1.25 Practicum eigen programma: afronden, presenteren en terugkijken |
 | **Voorkennis** | de eigen kern met tests (D1.23); de eigen lijst met uitbreidingen (D1.22); tests vooraf opschrijven, randgeval, zoekgebied (D1.23); de vijf vragen voor leesbare code en opknappen zonder dat de uitvoer verandert (D1.20); `.lower()` geeft een nieuwe tekst terug (D1.15, D1.16) |
 
-De opzet van het hele practicum (mijlpalen, tweetallen, beoordeling) staat in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md).
+De opzet van het practicum (mijlpalen, tweetallen, beoordeling) staat in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md).
+
+**Voor de les.** Koppel de tweetallen voor de testronde: tweetal 1 test 2, 2 test 3, en de laatste test 1. Zo test niemand het programma van wie het zijne test. Zet de koppeling op het bord.
 
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. een uitbreiding **toevoegen** in vaste stappen (een kopie bewaren, de eis en de test opschrijven, bouwen, alle tests opnieuw doen) en uitleggen waarom ook de oude tests opnieuw moeten (toepassen). Je laat het zien door de vier stappen in de goede volgorde te zetten en de reden te geven;
-2. het eigen programma **opknappen** met de vijf vragen van D1.20, zonder dat de uitvoer verandert (toepassen). Je laat het zien door één verandering te noemen en te zeggen hoe je weet dat het programma nog hetzelfde doet;
+1. een uitbreiding **toevoegen** in vaste stappen (een kopie bewaren, de eis en de test opschrijven, bouwen, alle tests opnieuw doen) en uitleggen waarom ook de oude tests opnieuw moeten (toepassen). Je laat het zien door de vier stappen in de goede volgorde te zetten en de reden te geven.
+2. het eigen programma **opknappen** met de vijf vragen van D1.20, zonder dat de uitvoer verandert (toepassen). Je laat het zien door één verandering te noemen en te zeggen hoe je weet dat het programma nog hetzelfde doet.
 3. het programma van een ander tweetal testen en een fout zo **melden** dat de makers er iets mee kunnen (toepassen). Je laat het zien door een melding te schrijven met drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde.
 
-Waarom dit ertoe doet: bijna al het werk aan echte programma's is iets veranderen aan een programma dat al werkt. Het gevaar daarvan is dat je iets breekt wat je niet meer controleert. En je eigen programma test je altijd zoals je het bedoeld hebt; een ander typt wat jij nooit zou typen.
+De doelen komen op slide 5, nadat de klas heeft gezien dat een test uit les 2 stukgaat door een uitbreiding die zelf goed werkt.
 
-De doelen komen op slide 5, nadat de klas heeft gezien dat een test uit les 2 fout gaat door een uitbreiding die zelf goed werkt. De slide toont per doel het werkwoord en het criterium.
-
-**Dit is een practicumles, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. Er zijn twee nieuwe ideeën over de werkwijze (alle tests opnieuw, en een bruikbare melding van een fout); opknappen is toepassen van D1.20. De instructie is in twee korte delen geknipt: 13 minuten aan het begin en 2 minuten vlak voor de testronde, zodat de uitleg staat waar de leerlingen hem nodig hebben. De rest, 29 minuten, is werken: bouwen, elkaars programma testen, verwerken en opknappen.
+Dit is een practicumles: er komt geen nieuwe Python bij. De uitleg is in twee stukken geknipt: 13 minuten aan het begin en 2 minuten vlak voor de testronde. De rest, 29 minuten, is bouwen, testen, verwerken en opknappen.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Vraag over opknappen, wisbordjes | Schrijft een letter, steekt het bordje op |
-| 0:03 | Ontdekken | 3, 4 | Laat de tests na een uitbreiding zien, voert ze opnieuw uit | Schrijft op welke tests hij nu zou uitvoeren |
-| 0:07 | Leerdoelen en de route | 5, 6 | Benoemt de doelen, wijst les 3 aan | Luistert |
-| 0:08 | Voordoen | 7 | Loopt hardop de vier stappen van een uitbreiding langs | Zegt wat de volgende stap is |
-| 0:11 | Controle van begrip | 8 | Wisbordvraag | Schrijft, steekt op |
-| 0:13 | Practicum, deel 1 | 9 | Tekent mijlpaal 3 af bij wie dat nog moet, daarna mijlpaal 4 | Bouwt de eerste uitbreiding in vier stappen |
-| 0:27 | Uitleg en controle | 10 | Legt uit wat een bruikbare melding is, wisbordvraag | Handen van het toetsenbord, schrijft, steekt op |
-| 0:29 | Testronde | 11 | Bewaakt de tijd, luistert mee | Test het programma van een ander tweetal, schrijft meldingen, geeft ze terug |
-| 0:37 | Controle van begrip | 12 | Wisbordvraag over opknappen | Schrijft, steekt op |
-| 0:39 | Practicum, deel 2 | 13 | Loopt rond, tekent mijlpaal 4 af met een regelvraag | Verwerkt de meldingen, knapt op met de vijf vragen |
-| 0:46 | Afsluiting | 14, 15 | Exit-ticket, huiswerk, vooruitblik | Bewaart, stuurt door, vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over opknappen | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 en 4 | Voert na een uitbreiding de tests opnieuw uit | Schrijft op welke tests nog moeten |
+| 0:07 | Leerdoelen en route | 5 en 6 | Noemt de doelen, wijst les 3 aan | Luistert |
+| 0:08 | Voordoen | 7 | Loopt de vier stappen van een uitbreiding langs | Zegt wat de volgende stap is |
+| 0:11 | Controle van begrip | 8 | Wisbordvraag | Schrijft een letter op |
+| 0:13 | Practicum, deel 1 | 9 | Tekent mijlpaal 3 af waar nodig, dan mijlpaal 4 | Werkblad stap 1 tot en met 4 |
+| 0:27 | Uitleg en controle | 10 | Legt een bruikbare melding uit, wisbordvraag | Handen van het toetsenbord |
+| 0:29 | Testronde | 11 | Bewaakt de tijd, luistert mee | Werkblad stap 5 |
+| 0:37 | Controle van begrip | 12 | Wisbordvraag over opknappen | Schrijft een letter op |
+| 0:39 | Practicum, deel 2 | 13 | Tekent mijlpaal 4 af met een regelvraag | Werkblad stap 6 en 7 |
+| 0:46 | Afsluiting | 14 en 15 | Exit-ticket, vooruitblik | Bewaart, stuurt door, vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 3 minuten, met een voorspelling van de klas bij elke stap en daarna controle 2.
+Het langste stuk uitleg achter elkaar is 3 minuten (slide 7); daarna volgt controle 2.
 
-Optelling: 3 + 4 + 1 + 3 + 2 + 14 + 2 + 8 + 2 + 7 + 4 = 50 minuten.
-
-Loopt de les uit: controle 4 (slide 12) vervalt als eerste; opknappen komt terug in het exit-ticket (vraag 2) en in het huiswerk. Scheelt dat te weinig, dan wordt practicum deel 2 korter en is het opknappen huiswerk. De testronde kort ik niet in en sla ik niet over: het is het enige moment waarop iemand anders het programma gebruikt, en het is de A3-opdracht van elke leerling. Het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Sla controle 4 (slide 12) over: opknappen komt terug in het exit-ticket en het huiswerk. Is dat niet genoeg, maak deel 2 dan korter en laat het opknappen thuis doen. Kort de testronde en het exit-ticket nooit in: de testronde is het enige moment waarop een ander het programma gebruikt.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit D1.20. Je knapt je programma op. Wat moet daarna gelijk zijn?
+**Slide 2, 3 minuten.** "Je knapt je programma op. Wat moet daarna gelijk zijn?" Iedereen houdt het wisbordje tegelijk omhoog.
 
-- A De namen
-- B Het aantal regels
-- C Het commentaar
-- D De uitvoer
+- Goed: D (de uitvoer). Vraag 5 van de vijf vragen.
+- A of C (de namen, het commentaar): dat is juist wat je verandert.
+- B (het aantal regels): denkt dat opknappen inkorten is. Commentaar en constanten maken het programma juist langer.
 
-Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+Vraag daarna mondeling:
 
-- Goed antwoord: D. Opknappen verandert hoe de code eruitziet, niet wat het programma doet. Dat was vraag 5 van de vijf vragen.
-- Wie A of C kiest, noemt juist wat je bij het opknappen verandert.
-- Wie B kiest, denkt dat opknappen over korter maken gaat. Het programma mag langer worden: commentaar en constanten komen erbij.
-- Vervolgvraag, mondeling: "Hoe weet je dat de uitvoer gelijk is gebleven?" Door na elke verandering uit te voeren. Vandaag wordt dat: door je tests opnieuw te doen.
+1. "Hoe weet je dat de uitvoer gelijk is gebleven?" Door je tests opnieuw te doen.
+2. "In S.2 voerde je het stappenplan van je buur letterlijk uit. Wat zag jij wat de maker niet zag?" Een onduidelijke stap of een fout. Dat heb je straks nodig bij de testronde.
 
-- Ophaalvraag uit een eerdere unit (S.2), mondeling: "In S.2 was je robot voor je buur en voerde je zijn stappenplan letterlijk uit. Wat zag jij wat de maker zelf niet zag?" Een stap die onduidelijk was, of een fout. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Dat heb ik straks nodig bij de testronde: een ander ziet wat jij niet ziet.
-
-Mijn brugzin: "Bij opknappen wil je dat alles hetzelfde blijft. Bij een uitbreiding wil je dat er iets bij komt, en dat de rest hetzelfde blijft. Kijk of dat lukt."
+Brugzin: "Bij een uitbreiding wil je dat er iets bij komt en dat de rest hetzelfde blijft. Kijk of dat lukt."
 
 ## Uitleg in kleine stappen
 
-Er komt geen nieuwe Python bij. Twee nieuwe ideeën over de werkwijze, elk op een eigen moment in de les.
-
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4 | Een uitbreiding die zelf werkt, kan iets breken wat al werkte. Daarom doe je daarna alle tests opnieuw (zelf ontdekt) | Geen automatische tests, geen woord "regressie" (D2) |
-| 1 | 7 | Een uitbreiding bouw je in vier vaste stappen: kopie, eis en test, bouwen, alle tests | Geen versiebeheer (P.4): de kopie is een bestand met de les in de naam |
-| 2 | 10 | Een bruikbare melding van een fout heeft drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde | Geen oordeel over de code: de tester kijkt alleen naar wat het programma doet. Code beoordelen is D2.6 |
+| 0 | 3 en 4 | Een uitbreiding kan iets breken wat al werkte: doe alle tests opnieuw | Automatische tests, het woord regressie (D2) |
+| 1 | 7 | Een uitbreiding in vier stappen: kopie, eis en test, bouwen, alle tests | Versiebeheer (P.4) |
+| 2 | 10 | Een melding heeft drie delen: wat ik deed, verwachtte, zag | Code beoordelen (D2.6) |
 
-Bewust niet in deze les:
+Opknappen leg je niet opnieuw uit: dat is D1.20, en de vijf vragen staan op het werkblad. `try` en `except` heeft de klas niet gehad; wie foute invoer wil weigeren, doet dat met een `if` of een `while`.
 
-- **Opknappen uitleggen.** Dat is D1.20. De vijf vragen staan op het werkblad; ik haal ze op met slide 2 en slide 12.
-- **Foute invoer opvangen met `try` en `except`.** Dat hebben we niet gehad. Wie een verkeerd getal wil weigeren, doet dat met een `if` of een `while` (zoals de extra opdracht van D1.9).
-- **De demo.** Die komt in D1.25.
+**Slides 3 en 4, 4 minuten.**
 
-**Ontdekken (slide 3 en 4, 4 minuten).**
+1. "Mijn kern werkte: vier tests, alle vier goed. Mijn eerste uitbreiding: hoofdletters maken niet uit. Ik veranderde één regel in `tel_spullen`. Test 5 is nieuw, en hij is goed."
+2. "Welke tests voer ik nu nog uit? Schrijf de nummers op, of: geen." Wisbordje, alleen, één minuut.
+3. Klik 1: alle vijf opnieuw. Test 2 is fout: `Noor` geeft nu 0. "Die was goed. Ik heb hem stukgemaakt."
+4. Vraag: "Waarom gaat `noor` goed en `Noor` fout?" Een leerling legt uit. Klik 2: links staat altijd kleine letters, rechts wat de gebruiker typte. Klik 3: beide kanten in kleine letters, en alle vijf opnieuw.
+5. Een leerling zegt wat de les is. Dan slide 4: iets nieuws kan iets ouds breken.
 
-1. "Mijn kern werkte: vier tests, alle vier goed in les 2. Mijn eerste uitbreiding: hoofdletters maken niet uit. Wie `noor` typt, moet ook 2 zien. Ik heb in `tel_spullen` één regel veranderd; hij staat onder de tabel. Test 5 is nieuw, en hij is goed."
-2. "Ik wil door naar de volgende uitbreiding. Welke tests voer ik nu nog uit? Schrijf de nummers op, of schrijf: geen." Wisbordje, alleen, één minuut. Bordjes omhoog. Ik tel: wie schrijft "geen" of alleen 5, wie schrijft 2 en 3, wie schrijft alles.
-3. Klik 1: ik voer alle vijf uit. Test 2 is fout: `Noor` geeft nu 0. "Die was goed. Ik heb hem stukgemaakt met mijn uitbreiding."
-4. Voor klik 2: "Kijk naar de regel. Waarom gaat `noor` goed en `Noor` fout?" Een leerling legt uit. Klik 2: links staat altijd kleine letters, rechts staat wat de gebruiker typte. Klik 3: beide kanten in kleine letters, en alle vijf opnieuw.
-5. Een leerling zegt in eigen woorden wat de les is. Dan slide 4: iets nieuws kan iets ouds breken. Daarom na elke uitbreiding alle tests opnieuw.
+Helpende vragen: "Welke tests gebruiken de functie die ik veranderde?" (2, 3 en 5) en "Waarom dan toch ook 1 en 4?" (je weet niet altijd wat een verandering raakt, en ze kosten een halve minuut).
 
-De klas voorspelt met de nummers op het wisbordje, let bij klik 1 op welke test van kleur verandert, en een leerling verklaart waarom `noor` goed gaat en `Noor` fout.
+**Slide 10, 1 minuut, vóór controle 3.** "Vind je straks iets wat niet klopt, schrijf dan drie dingen op: wat je typte, wat je verwachtte en wat er gebeurde. Zo kunnen de makers het nadoen. Je kijkt niet in de code en je zegt niet waar de fout zit. En je schrijft ook op wat goed werkt."
 
-**Verbinding:** op slide 3 koppel ik de tests van D1.23 aan de nieuwe uitbreiding: een test uit les 2 gaat stuk. Bij de testronde (slide 11) koppel ik de eisenlijst van D1.22 aan het testen van andermans programma.
-
-Vragen die helpen: "Welke tests gebruiken de functie die ik heb veranderd?" (2, 3 en 5), "Waarom dan toch ook 1 en 4?" (omdat je niet altijd zeker weet wat een verandering raakt, en ze kosten een halve minuut).
+**Verbinding:** de tests van D1.23 gaan op slide 3 stuk; bij de testronde gebruiken de testers de eisenlijst van D1.22.
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 3 minuten. Een uitbreiding in vier stappen.** Ik vertel hoe ik de uitbreiding van slide 3 had moeten bouwen, en wijs per stap de regel op de slide aan.
+**Slide 7, 3 minuten: een uitbreiding in vier stappen.** Vertel hoe je de uitbreiding van slide 3 had moeten bouwen en wijs per stap de regel aan. Laat de klas bij elke stap voorspellen wat de volgende is. Haakt een tweetal af, laat dan een leerling de vier stappen voorlezen met een voorbeeld uit het eigen programma.
 
-| Stap | Wat ik zeg |
+| Stap | Wat je zegt |
 | --- | --- |
-| 1 Kopie | "Mijn kern werkt en is afgetekend. Dat wil ik nooit meer kwijt. Voor ik iets verander, bewaar ik een kopie: `uitleenlijst_les2.py` blijft zoals hij is, ik werk verder in `uitleenlijst_les3.py`. Gaat het helemaal mis, dan heb ik iets om in te leveren." |
-| 2 Eis en test | "Dan schrijf ik op wat erbij komt, als eis: het programma telt ook goed als ik de naam zonder hoofdletter typ. En de test: `p`, `noor`, verwacht 2. Nog geen code." |
-| 3 Bouwen | "Nu vraag ik me af: komt er een functie bij, of verander ik een bestaande? Hier verander ik één regel in `tel_spullen`. Mijn zoekgebied is dus die functie. Was het een grote uitbreiding, dan had ik eerst een functiekaart gemaakt en een voorlopige versie." |
-| 4 Alle tests | "En dan niet alleen de nieuwe test. Alle tests van mijn werkblad, van boven naar beneden. Dat is wat net misging. Pas als alles goed is, kruis ik de uitbreiding aan en bewaar ik." |
+| 1 Kopie | "Mijn kern werkt. Voor ik iets verander, bewaar ik een kopie: `uitleenlijst_les2.py` blijft zoals hij is, ik werk verder in `uitleenlijst_les3.py`." |
+| 2 Eis en test | "Het programma telt ook goed als ik de naam zonder hoofdletter typ. Test: `p`, `noor`, verwacht 2. Nog geen code." |
+| 3 Bouwen | "Ik verander één regel in `tel_spullen`, dus daar zit mijn zoekgebied. `noor` wordt `noor`, `Noor` wordt ook `noor`: gelijk. Bij een grote uitbreiding maak ik eerst een functiekaart en een voorlopige versie." |
+| 4 Alle tests | "Niet alleen de nieuwe test: alle tests, van boven naar beneden. Pas als alles goed is, kruis ik de uitbreiding aan en bewaar ik." |
 
-Bij stap 3 loop ik de veranderde regel in `tel_spullen` na en noem ik de waarden hardop: `noor` wordt `noor`, `Noor` wordt ook `noor`, dus beide kanten zijn gelijk. De klas voorspelt bij elke stap wat de volgende is. Haakt een tweetal af, dan laat ik een leerling de vier stappen voorlezen met één voorbeeld uit zijn eigen programma.
-
-Slotzin: "Vier stappen, en dan opnieuw voor de volgende uitbreiding. Eén uitbreiding tegelijk."
-
-**Slide 10, 1 minuut uitleg vóór controle 3. Een bruikbare melding.** "Straks test je het programma van een ander tweetal. Vind je iets wat niet klopt, dan schrijf je drie dingen op: wat je typte, wat je verwachtte, en wat er gebeurde. Zo kunnen de makers het nadoen. Je kijkt niet in de code en je zegt niet waar de fout zit: dat weten zij beter. En je schrijft ook op wat goed werkt."
+Slotzin: "Vier stappen, en dan opnieuw voor de volgende uitbreiding. Eén tegelijk."
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 2 tot en met 4 ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort. Pas daarna gaan de tweetallen aan het werk.
+Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 4 pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Welke tests voer je nu nog uit? | Alle vijf | 1 | Niets: het antwoord komt met klik 1 |
-| 2 | 8 | Je begint aan een uitbreiding. Wat doe je eerst? | A (een kopie bewaren van wat werkt) | 1 | Slide 7 terug; een leerling leest de vier stappen voor en zegt bij elke stap waarom |
-| 3 | 10 | Welke melding helpt de makers het meest? | C (ik typte noor, verwachtte 2, kreeg 0) | 3 | Bij elke optie de vraag: "Kunnen de makers dit nadoen?" |
-| 4 | 12 | Welke verandering is opknappen? | B (een functie een betere naam geven) | 2 | De vijf vragen van het werkblad hardop; bij elke optie: "Verandert de uitvoer?" |
-| Aftekenen | 9, 13 | Mijlpaal 4: één uitbreiding werkt, alle tests opnieuw (door mij, met een regelvraag) | Zie hieronder | 1 | Niet aftekenen; het tweetal komt terug |
+| 2 | 8 | Je begint aan een uitbreiding. Wat doe je eerst? | A (een kopie bewaren) | 1 | Slide 7; een leerling zegt bij elke stap waarom |
+| 3 | 10 | Welke melding helpt de makers het meest? | C (ik typte noor, verwachtte 2, kreeg 0) | 3 | Per optie: "Kunnen de makers dit nadoen?" |
+| 4 | 12 | Welke verandering is opknappen? | B (een functie een betere naam geven) | 2 | De vijf vragen hardop; per optie: "Verandert de uitvoer?" |
 
-**Ik doe, wij doen, jij doet in dit practicum.** De vier stappen doe ik voor aan mijn eigen uitbreiding (slide 3 en 7). De eerste stap, de kopie, doet de hele klas tegelijk aan het begin van practicum deel 1: ik wacht tot elk tweetal een bestand met `les3` in de naam open heeft. Daarna bouwt elk tweetal de eigen uitbreiding. Bij de testronde is de eerste melding het "wij"-deel: controle 3 laat zien hoe een goede melding eruitziet, en het formulier op het werkblad heeft de drie delen als kolommen.
+Wat een fout antwoord betekent:
 
-Wat de foute antwoorden betekenen:
+- Moment 1, "geen" of alleen 5: denkt dat wat getest is, goed blijft; daar draait de les om. "2, 3 en 5" is sterk geredeneerd; zeg erbij dat je dat bij een groot programma niet altijd overziet.
+- Moment 2, B (meteen typen): dan is er niets om op terug te vallen. C en D: nuttig, maar niet eerst. Opknappen en uitbreiden door elkaar maakt een fout moeilijk te vinden.
+- Moment 3, A: de makers weten niet wat er getypt is. B: aardig, maar je kunt er niets mee. D: de tester raadt naar de oorzaak.
+- Moment 4, A en D: uitbreidingen. C: een fout herstellen verandert de uitvoer, en dat hoort zo. Alleen bij opknappen blijft de uitvoer gelijk.
 
-- Moment 1, "geen" of alleen 5: de leerling denkt dat wat getest is, goed blijft. Dit is de misconceptie waar de les om draait. "2, 3 en 5": de leerling redeneert goed over wat de verandering raakt. Dat is een sterk antwoord; ik zeg erbij dat je dat bij een groter programma niet altijd kunt overzien.
-- Moment 2, antwoord B (de nieuwe code typen): dan is er niets om op terug te vallen. Antwoord C (je partner laten testen) en D (de namen verbeteren): nuttig, maar niet het eerste. Opknappen en uitbreiden doe je niet door elkaar: dan weet je bij een fout niet waar hij vandaan komt.
-- Moment 3, antwoord A (het werkt niet): de makers weten niet wat er getypt is. Antwoord B (leuk programma): aardig, maar je kunt er niets mee. Antwoord D (er zit een fout in `tel_spullen`): de tester raadt naar de oorzaak in plaats van te zeggen wat hij zag.
-- Moment 4, antwoord A (een nieuwe keuze in het menu) en D (een bestand toevoegen): dat zijn uitbreidingen. Antwoord C (een fout herstellen): dat verandert de uitvoer, en dat hoort ook zo. Opknappen is het enige waarbij de uitvoer gelijk moet blijven.
+**Mijlpaal 3 inhalen.** Teken aan het begin van deel 1 mijlpaal 3 af bij wie hem nog niet heeft, in de volgorde van de exit-tickets van D1.23. Wie de kern nog niet af heeft, maakt die eerst af.
 
-**Mijlpaal 3 inhalen.** Aan het begin van practicum deel 1 teken ik mijlpaal 3 af bij de tweetallen die hem nog niet hebben, in de volgorde van de exit-tickets van D1.23 (vraag 4). Wie de kern nog niet af heeft, maakt eerst de kern af en begint daarna pas aan een uitbreiding.
+**Mijlpaal 4: één uitbreiding werkt.** Het tweetal steekt de hand op.
 
-**Mijlpaal 4: één uitbreiding werkt.** Het tweetal steekt de hand op. Ik doe drie dingen:
+1. Kijk naar de eis en de test van de uitbreiding, en naar de kolom "opnieuw getest" bij de oude tests.
+2. Laat de nieuwe test uitvoeren en één oude test die jij aanwijst.
+3. Stel elke leerling een regelvraag over de nieuwe code en noteer de score (0 tot en met 3).
 
-1. Ik kijk op het werkblad naar de eis en de test van de uitbreiding, en naar de kolom "opnieuw getest" bij de oude tests.
-2. Het tweetal voert de nieuwe test uit en één oude test die ik aanwijs.
-3. Ik stel elke leerling een regelvraag over de nieuwe code, en noteer het niveau (0 tot en met 3). Bij mijlpaal 3 ging de vraag over wat de ander typte; nu vraag ik naar keuze.
+Wat je vandaag niet haalt, teken je af in D1.25.
 
-Wat ik in deze les niet haal, teken ik af in D1.25 tijdens het afronden. Daar is tijd voor gemaakt.
+**Slide 11, 8 minuten: de testronde.** Wie alleen werkt, test ook alleen.
 
-**De testronde (slide 11, 8 minuten).** Ik koppel de tweetallen vooraf aan elkaar: tweetal 1 test 2, 2 test 3, enzovoort, zodat niemand het programma test van wie het zijne test. Wie alleen werkt, test ook alleen.
+1. 5 minuten testen. De testers zitten achter de computer van het andere tweetal, met diens eisenlijst (werkblad D1.22, stap 2) ernaast. De makers zijn er niet bij. Getest wordt het laatste programma dat werkt; is de uitbreiding halverwege, dan de kopie van les 2.
+2. Om 0:34: "Eén van jullie blijft zitten en leest de meldingen voor aan een van de makers. De ander gaat terug naar het eigen programma en hoort wat jullie testers vonden." 3 minuten.
+3. Terug op de eigen plek praten de partners elkaar bij en kiezen bij elke melding: herstellen, uitbreiding of laten.
 
-1. (5 minuten) De testers gaan achter de computer van het andere tweetal zitten. De makers leggen hun eisenlijst (werkblad D1.22, stap 2) ernaast en gaan zelf naar het programma dat zij testen. Er is dus geen uitleg van de makers. De testers proberen elke eis, en daarna dingen die de makers niet bedoeld hebben: niets intypen, een letter waar een getal moet, een heel groot getal. Ze vullen het testformulier op hun eigen werkblad in: minstens twee meldingen, waarvan één over iets wat goed werkt.
-2. (3 minuten) Elk tweetal splitst zich. Eén leerling blijft bij het programma dat hij net testte en leest de meldingen voor aan de maker die terugkomt. De ander gaat terug naar de eigen computer en schrijft daar op het eigen werkblad (stap 6) wat de testers melden. Zo is elk tweetal tegelijk tester en maker, ook al test niemand het programma van zijn eigen testers. Daarna gaat iedereen terug naar de eigen plek; de partners praten elkaar in één zin bij en zetten erbij wat ze met elke melding doen: herstellen, een uitbreiding van maken, of laten. Wie alleen werkt, leest eerst voor en loopt dan terug; zijn testers wachten zo lang.
-
-Het programma dat getest wordt, is het laatste dat werkt. Is de uitbreiding halverwege, dan openen de makers de kopie van les 2.
+Luister mee. Testers die gaan uitleggen hoe het moet: "Schrijf op wat je typte en wat je zag. De rest is aan hen."
 
 ## Zelfstandig werken
 
-**Slide 9, 11 en 13, samen 29 minuten**: practicum deel 1 (14 minuten), de testronde (8 minuten) en practicum deel 2 (7 minuten). Begin pas als moment 2 goed ging. Ging het niet goed, dan neem ik eerst slide 7 nog eens door met een tweede voorbeeld.
+**Slide 9, 11 en 13, samen 29 minuten**: deel 1 (14 minuten), de testronde (8 minuten) en deel 2 (7 minuten). Begin pas als moment 2 goed ging. De eerste twee minuten van deel 1 en deel 2 werkt iedereen zonder hulp. Wie klaar is, begint aan de volgende uitbreiding, weer in vier stappen.
 
-De instructie telt mee in de 29 minuten en staat ook op slide 9 en 13:
+| Stap op het werkblad | Inhoud | Tijd | Deel |
+| --- | --- | --- | --- |
+| 1 | Een kopie bewaren, verder in de nieuwe | 1 minuut | 1 |
+| 2 | De eis en de test van de eerste uitbreiding | 2 minuten | 1 |
+| 3 | Bouwen | 7 minuten | 1 |
+| 4 | Alle tests opnieuw, mijlpaal 4 | 4 minuten | 1 |
+| 5 | Het programma van een ander tweetal testen | 8 minuten | testronde |
+| 6 | De meldingen verwerken | 3 minuten | 2 |
+| 7 | Opknappen met de vijf vragen | 4 minuten, de rest thuis | 2 |
 
-- Wat: deel 1 stap 1 tot en met 4 van het werkblad, de testronde stap 5, deel 2 stap 6 en 7. Havo en vwo hebben eigen eisen (zie Differentiatie).
-- Hoe: in het tweetal, typer en meelezer, per functie wisselen. De eerste twee minuten van deel 1 en van deel 2 werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: deel 1 veertien minuten, de testronde acht, deel 2 zeven, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan een ander tweetal, dan ik.
-- Het werk: ik teken mijlpaal 4 af, met een regelvraag. Wat niet af is, is huiswerk.
-- Klaar: de volgende uitbreiding, weer in vier stappen.
+Wie de kern nog moest afmaken, bouwt de uitbreiding in deel 2 en thuis. Wie bij moment 2 fout had, begint met jou aan stap 1 en 2. In vier minuten opknappen lukken de namen en het commentaar boven de functies; de rest is huiswerk.
 
-| Stap op het werkblad | Soort | Inhoud | Richttijd | Deel |
-| --- | --- | --- | --- | --- |
-| 1 | vastzetting | Een kopie bewaren en verder werken in de nieuwe | 1 minuut | 1 |
-| 2 | synthese | De eis en de test van de eerste uitbreiding opschrijven | 2 minuten | 1 |
-| 3 | synthese | Bouwen: een functie aanpassen, of een nieuwe met kaart en voorlopige versie | 7 minuten | 1 |
-| 4 | vastzetting | Alle tests opnieuw; mijlpaal 4 | 4 minuten | 1 |
-| 5 | verdieping | Het programma van een ander tweetal testen; meldingen geven en krijgen | 8 minuten | testronde |
-| 6 | synthese | De meldingen verwerken | 3 minuten | 2 |
-| 7 | vastzetting | Opknappen met de vijf vragen | 4 minuten, de rest thuis | 2 |
+Houd de tijd in de gaten:
 
-Wie bij moment 2 fout had, werkt de eerste minuten met mij aan stap 1 en 2, de makkelijkste stappen, en gaat daarna zelfstandig verder. Ik geef opmerkingen over de aanpak, geen cijfer: bij stap 1 tot en met 3 vraag ik "Wat is jullie volgende stap?", bij stap 4 en 7 "Hoe controleren jullie dat de uitvoer gelijk is gebleven?".
-
-Haalbaarheid: een eerste uitbreiding is klein gekozen (dat was de opdracht in D1.22) en kost 14 minuten als de kern af is. Wie de kern nog moest afmaken, haalt de uitbreiding niet in deel 1 en bouwt hem in deel 2 en thuis; het opknappen is dan helemaal huiswerk. Vier minuten opknappen in de les is genoeg voor de namen en het commentaar boven de functies; de rest is huiswerk.
-
-Tijdbewaking:
-
-- 0:14: elk tweetal heeft een bestand met `les3` in de naam open. Ik loop één keer rond en kijk naar de titelbalken.
+- 0:14: kijk bij elk tweetal of er een bestand met `les3` in de naam open is.
 - 0:27: handen van het toetsenbord, slide 10.
-- 0:34: "Eén van jullie blijft zitten en leest de meldingen voor. De ander gaat terug naar het eigen programma en schrijft op wat jullie testers vonden."
 - 0:44: "Bewaar. Stuur het programma naar je partner. Schrijf je logboek."
 
-Wat ik veel zie, en wat ik dan vraag:
+Wat je vaak ziet, en wat je dan vraagt:
 
-- Twee uitbreidingen tegelijk: "Welke van de twee test je het eerst? Zet de andere terug."
-- Alleen de nieuwe test uitgevoerd: "Wat zegt je werkblad bij test 1 tot en met 4, in de kolom opnieuw getest?"
-- Een uitbreiding die de gegevens verandert (een nieuwe sleutel in de dictionary) en dan een `KeyError` geeft: "Hebben je proefgegevens die sleutel ook?"
-- Opknappen en uitbreiden door elkaar: "Wat verwacht je van de uitvoer na deze verandering: gelijk, of anders?"
-- Testers die de makers gaan uitleggen hoe het moet: "Schrijf op wat je typte en wat je zag. De rest is aan hen."
+- Twee uitbreidingen tegelijk: "Welke test je eerst? Zet de andere terug."
+- Alleen de nieuwe test gedaan: "Wat staat er bij test 1 tot en met 4 in de kolom opnieuw getest?"
+- Een `KeyError` na een nieuwe sleutel in de dictionary: "Hebben je proefgegevens die sleutel ook?"
+- Opknappen en uitbreiden door elkaar: "Wat verwacht je van de uitvoer: gelijk, of anders?"
 
-**Huiswerk:** de meldingen verwerken, het programma opknappen met de vijf vragen (na elke verandering alle tests), en het logboek bijwerken. Havo ongeveer 20 minuten. Vwo ongeveer 35 minuten: vwo bouwt ook de tweede uitbreiding, in dezelfde vier stappen. Wie de eerste uitbreiding nog niet af heeft, maakt die eerst af (15 minuten extra). Controleer met de tabel "basiseisen" van D1.22 of het programma aan alle basiseisen voldoet.
+**Huiswerk:** de meldingen verwerken, opknappen met de vijf vragen (na elke verandering alle tests) en het logboek. Controleer met de basiseisen van D1.22 of alles erin zit. Havo ongeveer 20 minuten; vwo ongeveer 35 minuten, met de tweede uitbreiding.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 14, 4 minuten.** Eerst bewaren en doorsturen. Dan vier vragen op een briefje, alleen, naam erop, inleveren bij de deur:
+**Slide 14, 4 minuten.** Eerst bewaren en doorsturen. Dan vier vragen op een briefje, alleen, met naam:
 
-1. Zet in de goede volgorde: bouwen, een kopie bewaren, alle tests opnieuw, de eis en de test opschrijven. Waarom moeten ook de oude tests opnieuw? (doel 1, toevoegen)
-2. Noem één ding dat je in je programma opknapt. Hoe weet je daarna dat het programma nog hetzelfde doet? (doel 2, opknappen)
-3. Schrijf één melding op die je vandaag hebt gegeven: wat deed je, wat verwachtte je, wat gebeurde er? (doel 3, melden)
+1. Zet in de goede volgorde: bouwen, een kopie bewaren, alle tests opnieuw, de eis en de test opschrijven. Waarom moeten ook de oude tests opnieuw? (doel 1)
+2. Noem één ding dat je opknapt. Hoe weet je daarna dat het programma nog hetzelfde doet? (doel 2)
+3. Schrijf één melding op die je vandaag gaf: wat deed je, wat verwachtte je, wat gebeurde er? (doel 3)
 4. Wat moet er nog gebeuren voor je kunt inleveren?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goede volgorde met reden … %, goede volgorde zonder reden … %, anders … %. Vraag 2: opknappen met controle … %, een uitbreiding of herstelde fout genoemd … %, anders … %. Vraag 3: melding met drie delen … %, melding met één of twee delen … %, anders … %. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van de volgende les één melding met drie delen zien en laat ik elk tweetal een eigen melding herschrijven. Is minder dan 80% goed bij vraag 1, dan loop ik aan het begin van de volgende les met één voorbeeld de vier stappen nog eens langs.
+Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie delen … %. Heeft minder dan 80% vraag 3 goed, laat dan aan het begin van D1.25 een melding met drie delen zien. Spreek wie bij vraag 4 schrijft dat de kern nog niet werkt vóór D1.25 aan: dat tweetal levert de kern in, zonder uitbreiding, en besteedt het afronden aan de tests. Een melding met drie delen telt als niveau 2 voor "samenwerken".
 
-Na de les leg ik de briefjes op vraag 4. Wie schrijft dat de kern nog niet werkt, spreek ik vóór D1.25 aan: dat tweetal levert de kern in en geen uitbreiding, en besteedt het afronden aan de tests. Vraag 3 lees ik voor het onderdeel "samenwerken": een melding met drie delen is niveau 2.
-
-Slide 15 is de vooruitblik: volgende les lever je in en laat je in twee minuten zien wat je programma kan.
+**Slide 15.** Vooruitblik: volgende les lever je in en laat je in twee minuten zien wat je programma kan.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** één uitbreiding in de vier stappen, minstens twee meldingen bij het testen, en opknappen met de vijf vragen. Met de uitbreiding erbij voldoet het programma aan de basiseisen van havo (drie functies, een lijst of dictionary, een bestand of een bibliotheek).
-- **Vwo:** twee uitbreidingen; de tweede is huiswerk. Minstens één uitbreiding leest of schrijft een tekstbestand, en het programma heeft daarna minstens vier functies. Bij het testen zoekt vwo ook randgevallen op en schrijft minstens drie meldingen. Op het werkblad staat een hulpkaart voor het bewaren van een lijst van dictionaries (met `split`, D1.18 opdracht 6).
-- **Sneller klaar (beide):** de volgende uitbreiding van de eigen lijst, weer in vier stappen. Niet meer dan één tegelijk.
-- **Meer steun nodig:** een uitbreiding kiezen die één bestaande functie verandert, zoals hoofdletters negeren of een nette zin bij 1 in plaats van meer. Wie de kern niet af heeft, krijgt in deel 1 mijn hulp bij de laatste functie en doet de uitbreiding thuis.
+- **Havo:** één uitbreiding in vier stappen, minstens twee meldingen, en opknappen met de vijf vragen. Met de uitbreiding erbij voldoet het programma aan de basiseisen van havo.
+- **Vwo:** twee uitbreidingen, de tweede thuis. Minstens één leest of schrijft een tekstbestand, en het programma heeft daarna minstens vier functies. Bij het testen ook randgevallen en minstens drie meldingen. Het werkblad laat zien hoe je een lijst van dictionaries bewaart (met `split`, D1.18 opdracht 6).
+- **Sneller klaar:** de volgende uitbreiding, één tegelijk.
+- **Meer steun nodig:** kies een uitbreiding die één bestaande functie verandert, zoals hoofdletters negeren. Wie de kern niet af heeft, krijgt in deel 1 jouw hulp bij de laatste functie.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Uitbreiding | uitbreiding | Iets wat erbij komt nadat de kern werkt | Hoofdletters negeren in `tel_spullen` | De kern zelf afmaken |
+| Uitbreiding | uitbreiding | Iets wat erbij komt nadat de kern werkt | Hoofdletters negeren in `tel_spullen` | De kern afmaken |
 | Opknappen | opknappen | De code netter maken zonder dat de uitvoer verandert | `x` hernoemen naar `nummer` | Een fout herstellen |
-| Melding | melding | Een bericht aan de makers met wat ik deed, wat ik verwachtte en wat er gebeurde | "Ik typte `noor`, verwachtte 2, kreeg 0" | "Het werkt niet" |
+| Melding | melding | Wat ik deed, wat ik verwachtte en wat er gebeurde | "Ik typte `noor`, verwachtte 2, kreeg 0" | "Het werkt niet" |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wat getest is, blijft goed | "Geen" of alleen 5 bij moment 1; lege kolom "opnieuw getest" | Moment 1 stellen voor klik 1 (slide 3) | Slide 3, klik 1: test 2 was goed en is nu fout | Hypothese |
-| Alleen de test van het veranderde stuk hoeft opnieuw | Voert één test uit na een verandering | Slide 7, stap 4: alle tests, van boven naar beneden | "Weet je zeker wat je verandering raakt? De andere tests kosten een halve minuut" | Hypothese |
-| Een kopie is overbodig, ik kan toch terugtypen | Werkt verder in het bestand van les 2 | Slide 7, stap 1: de kopie als eerste stap | "Wat lever je in als het vandaag misgaat?" | Hypothese |
-| Hoe meer uitbreidingen tegelijk, hoe sneller | Drie halve uitbreidingen, niets werkt | Slide 7, slotzin: één uitbreiding tegelijk | Eén tegelijk; zet de andere terug | Hypothese |
-| Opknappen is hetzelfde als verbeteren | Herstelt fouten of voegt iets toe "bij het opknappen" | Slide 2: wat blijft gelijk? | Moment 4: bij opknappen blijft de uitvoer gelijk | Hypothese |
-| Een goede tester zegt waar de fout zit | Antwoord D bij moment 3; testers lezen de code | Slide 10: de drie delen van een melding | De drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde | Hypothese |
-| Een melding van een fout is kritiek op mij | Makers gaan in discussie met de testers | Bij de testronde zeggen dat ook wat goed werkt wordt gemeld | Elke fout die een klasgenoot vindt, vindt de docent niet meer. Meldingen tellen mee voor de tester, niet tegen de maker | Hypothese |
-| `.lower()` verandert de tekst zelf | `wie.lower()` op een losse regel, zonder de uitkomst te gebruiken | D1.15 ophalen vóór de uitbreiding | D1.15: een tekst verandert niet; je krijgt een nieuwe tekst terug | Hypothese |
+| Wat getest is, blijft goed | Moment 1: "geen" of alleen 5 | Stel moment 1 vóór klik 1 | Slide 3, klik 1 | hypothese |
+| Alleen het veranderde stuk opnieuw testen | Voert één test uit | Slide 7, stap 4 | "Weet je zeker wat je verandering raakt?" | hypothese |
+| Een kopie is overbodig | Werkt verder in het bestand van les 2 | Slide 7, stap 1 | "Wat lever je in als het misgaat?" | hypothese |
+| Meer uitbreidingen tegelijk gaat sneller | Drie halve uitbreidingen | Slide 7, slotzin | Eén tegelijk; zet de rest terug | hypothese |
+| Opknappen is verbeteren | Herstelt fouten "bij het opknappen" | Slide 2 | Moment 4 | hypothese |
+| Een tester zegt waar de fout zit | Moment 3, D; leest de code | Slide 10 | De drie delen van een melding | hypothese |
+| Een melding is kritiek op mij | Makers gaan in discussie | Zeg dat ook wat goed werkt gemeld wordt | Meldingen tellen voor de tester, niet tegen de maker | hypothese |
+| `.lower()` verandert de tekst zelf | `wie.lower()` op een losse regel | Haal D1.15 op | Je krijgt een nieuwe tekst terug | hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- D1.24` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling: de vier stappen, het uitbreidingsblad met de kolom "opnieuw getest", het testformulier, de vijf vragen, een hulpkaart voor bestanden en het logboek.
-- [Antwoorden](antwoorden.md): de uitleenlijst met twee uitbreidingen en de testuitvoer, de fout van slide 3, een voorbeeld van opknappen, de criteria voor mijlpaal 4, voorbeelden van meldingen.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md) met de uitleenlijst met twee uitbreidingen, de fout van slide 3, een voorbeeld van opknappen, de criteria voor mijlpaal 4 en voorbeelden van meldingen.
 - Een computer met Python per tweetal. De werkbladen van D1.22 en D1.23.
-- De koppeling van de tweetallen voor de testronde, vooraf gemaakt (1 test 2, 2 test 3, de laatste test 1).
-- Wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
-- Het onderdeel `Testbord` (slide 3) dient doel 1. Het testformulier op het werkblad dient doel 3.
-- Slide 3 gebruikt het eigen onderdeel `Testbord`, slide 6 het gedeelde onderdeel `Route` (in `addon/components/`). Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld.
-- Deze les toont geen foutmelding op een slide. In de antwoorden staan een `KeyError`, een `IndexError` en een `ValueError`; de laatste regel daarvan is in elke versie van Python 3 gelijk. Python 3.11 en nieuwer wijst in de regels erboven met `~~~~^^^^^` het stuk van de regel aan waar het misging; in Python 3.10 en ouder ontbreekt die aanwijzing.
+- De koppeling van de tweetallen voor de testronde.
+- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, je lijst voor de regelvragen.
+- In de antwoorden staan een `KeyError`, een `IndexError` en een `ValueError`. Python 3.11 en nieuwer wijst met `~~~~^^^^^` aan waar het misging; oudere versies niet.

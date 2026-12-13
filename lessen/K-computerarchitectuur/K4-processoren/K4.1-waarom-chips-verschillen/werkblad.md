@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Een **kern** is een processor op de chip. De **kloksnelheid** zegt hoeveel slagen per seconde een kern doet: 1 GHz is een miljard slagen. We rekenen met een eenvoudig model, niet met metingen.
 
-Een **kern** is een processor op de chip. De **kloksnelheid** zegt hoeveel slagen per seconde een kern doet (1 GHz is een miljard slagen). In de les gebruiken we een eenvoudig model, geen meting.
+## Opdracht 1: ontwerp de chip
 
-## Opdracht 1: ontwerp de chip (individueel, daarna klassikaal)
-
-Per ronde schrijf je eerst jouw keuze op en je voorspelling van de tijd (een kern op 1 GHz doet de taak in 100; minder is sneller). Daarna kijk je naar de uitslag.
+Schrijf per ronde eerst je keuze en je voorspelde tijd op. Eén kern op 1 GHz doet de taak in 100; minder is sneller. Vul de rest in als de uitslag op het bord staat.
 
 | ronde | apparaat en taak | mijn kernen en GHz | mijn voorspelde tijd | mijn echte tijd | de beste keuze (kernen, GHz) en tijd |
 | --- | --- | --- | --- | --- | --- |
@@ -24,13 +22,15 @@ Per ronde schrijf je eerst jouw keuze op en je voorspelling van de tijd (een ker
 
 .................................................................................................
 
-**c.** Is er één chip die in alle drie de rondes wint? Wat betekent dat voor de vraag "wat is de beste chip"?
+**c.** Wint één chip in alle drie de rondes? Wat zegt dat over de vraag "wat is de beste chip?"
 
 .................................................................................................
 
 ## Opdracht 2: kies een chip voor een apparaat
 
-Gebruik de drie vragen: Wat is de grens (energie, warmte, prijs)? Is het werk te verdelen? Welke instructies zijn echt nodig? De feitenkaart staat op de achterkant. De eerste regel is een voorbeeld.
+> **De drie vragen.** Wat is de grens (energie, warmte, prijs)? Is het werk te verdelen? Welke instructies zijn echt nodig?
+
+Vul de tabel in. De eerste regel is een voorbeeld; de feitenkaart staat op de achterkant.
 
 | apparaat | grens | werk (te verdelen?) | keuze |
 | --- | --- | --- | --- |
@@ -52,7 +52,9 @@ Laptop: hoogstens 30 W. Drie chips:
 | B | 8 | 2 | | | |
 | C | 1 | 4 | | | |
 
-**a.** Rij A is voorgedaan: 100 : 3 × (0,1 + 0,9 : 4) = 33,3 × 0,325 = 10,8. Vul rij B en C in. Welke chips passen binnen 30 W?
+Rij A is voorgedaan: 100 : 3 × (0,1 + 0,9 : 4) = 33,3 × 0,325 = 10,8.
+
+**a.** Vul rij B en C in. Welke chips passen binnen 30 W?
 
 .................................................................................................
 
@@ -60,7 +62,7 @@ Laptop: hoogstens 30 W. Drie chips:
 
 .................................................................................................
 
-**c.** (Huiswerk.) Je weet niet welk werk je laptop straks gaat doen (p is 0,9 of 0,1, even vaak). Welke chip kies je? Reken het gemiddelde van de twee tijden uit en leg uit.
+**c.** Je weet niet welk werk je laptop gaat doen: p is even vaak 0,9 als 0,1. Reken per chip het gemiddelde van de twee tijden uit. Welke chip kies je?
 
 .................................................................................................
 
@@ -72,7 +74,7 @@ Met p is 0,9 en één klok van 1 GHz: tijd = 100 × (0,1 + 0,9 : kernen).
 
 .................................................................................................
 
-**b.** Wat is de kortste tijd die je ooit kunt halen, ook met een miljoen kernen? Welk deel van het werk bepaalt dat?
+**b.** Wat is de kortste tijd die je kunt halen, ook met een miljoen kernen? Welk deel van het werk bepaalt dat?
 
 .................................................................................................
 
@@ -92,23 +94,37 @@ In K3.1 bouwde je 5 × x met `LAAD` en vier keer `TEL`. Zonder `TOON` en `STOP` 
 
 .................................................................................................
 
-**c.** Hoe zit het bij 10 × x (zonder `MAAL`: `LAAD`, negen keer `TEL`, `BEWAAR`)? Wat volgt daaruit voor de vraag of een chipontwerper `MAAL` toevoegt?
+**c.** Bij 10 × x is het programma zonder `MAAL`: `LAAD`, negen keer `TEL`, `BEWAAR`. Bij welke waarden van m is `MAAL` nu sneller?
 
 .................................................................................................
 
-## Opdracht 6: huiswerk (ook opdracht 3c)
-
-**a.** De eerste microprocessor (1971) had 2300 transistors. Neem aan dat het aantal elke twee jaar verdubbelt. Hoeveel verdubbelingen zijn er tussen 2000 en 2020? Een chip uit 2000 had ongeveer 42 miljoen transistors. Hoeveel zou je in 2020 verwachten? Een chip uit 2020 had ongeveer 16 miljard. Hoe goed klopt de verwachting?
+**d.** Wanneer heeft een chipontwerper dus reden om `MAAL` toe te voegen?
 
 .................................................................................................
 
-**b.** Een bedrijf ontwerpt een chip voor een slim fietsslot. Beschrijf in vier of vijf zinnen welke chip je kiest, met de drie vragen (grens, werk, instructies).
+## Opdracht 6: transistors en een fietsslot
+
+Neem aan dat het aantal transistors op een chip elke twee jaar verdubbelt.
+
+**a.** Hoeveel verdubbelingen zijn er tussen 2000 en 2020?
 
 .................................................................................................
 
-## Feitenkaart (achterkant)
+**b.** Een chip uit 2000 had ongeveer 42 miljoen transistors. Hoeveel verwacht je dan in 2020?
 
-Afgeronde ordes van grootte, gebruikt voor opdracht 2. Nakijken in het lesplan.
+.................................................................................................
+
+**c.** Een chip uit 2020 had ongeveer 16 miljard transistors. Hoe goed klopt je verwachting?
+
+.................................................................................................
+
+**d.** Een bedrijf ontwerpt een chip voor een slim fietsslot. Welke chip kies je? Gebruik de drie vragen, in vier of vijf zinnen.
+
+.................................................................................................
+
+## Feitenkaart
+
+Afgeronde ordes van grootte, voor opdracht 2.
 
 | apparaat | kernen | klok | vermogen van de chip | opmerking |
 | --- | --- | --- | --- | --- |

@@ -140,7 +140,7 @@ clicks: 3
 <Besluiten />
 
 <!--
-UITLEG stap 2 (0:18 tot 0:23). De gegevens zijn verzonnen: 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling met een wijk en een gemiddeld cijfer, en geel betekent toegelaten.
+UITLEG stap 2 (0:18 tot 0:23). 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling met een wijk en een gemiddeld cijfer, en geel betekent toegelaten.
 Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit waarom een 9 in wijk B minder kans heeft dan een 5 in wijk A. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Een leerling met een 9 in wijk B (2 van 6) wordt minder vaak toegelaten dan een 5 in wijk A (4 van 6).
 Ik zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat. Die trainingsdata zijn de besluiten van mensen." Dat is het nieuwe idee: een model neemt het verleden over. Verwijzing naar I2.4: Daan uit I2.4 nam het toeval in zijn voorbeelden over; hier neemt het model de oneerlijkheid in zijn voorbeelden over.
 Er is ook een kolom "club" (sportclub). Die komt in de volgende vraag terug.
@@ -157,7 +157,7 @@ clicks: 1
 <!--
 CONTROLE 2 (0:23 tot 0:25). Iedereen antwoordt op het wisbordje. Goed: B. In de tabel hebben 20 van de 24 leerlingen een club die past bij hun wijk (A: bijna allemaal ja, B: bijna allemaal nee). Wie in een club zit, is vaker toegelaten: 9 van 12 tegen 3 van 12, precies als bij de wijk.
 Zo'n kolom heet een proxy: een kolom die een andere kolom verraadt. Het model vindt die kolom zelf.
-Wie A kiest, denkt dat een kolom weghalen de oorzaak wegneemt. Wie C kiest, denkt dat de data dan onbruikbaar zijn. Heeft minder dan 80% het goed, dan ga ik terug naar slide 9 en kijken we naar de tabel van "club" op het werkblad (opdracht 2).
+Wie A kiest, denkt dat een kolom weghalen de oorzaak wegneemt. Wie C kiest, denkt dat de data dan onbruikbaar zijn. Heeft minder dan 80% het goed, dan kijken we samen naar de tabel van "club" op het werkblad (opdracht 2c).
 -->
 
 ---
@@ -217,17 +217,17 @@ Dan klik ik voor het antwoord op 1a. Heeft minder dan 80% het goed op het wisbor
 
 # Werk nu zelf verder op het werkblad
 
-- Iedereen: 1c en 2. Vwo ook 2f.
+- Iedereen: 1c, 1d, 1e en 2. Vwo ook 2f.
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2 en 3 goed gingen.
-Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 5 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee) en klaar (opdracht 6).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1c en 2 kunnen op papier. Opdracht 3 vraagt een computer: huiswerk (vwo verplicht, havo als extra).
+Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 5 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee) en klaar (opdracht 6).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1 en 2 kunnen op papier. Opdracht 3 vraagt een computer: huiswerk voor vwo, extra voor havo.
 -->
 
 ---

@@ -2,8 +2,6 @@
 
 Naam: ______________________  Klas: __________  Partner: ______________________
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Wij kiezen spoor: **A de rondreis** (`rondreis.py`)  of  **B de rugzak** (`rugzak.py`). Omcirkel.
 
 Je meet samen met je partner, maar je vult je eigen meetkaart in (laatste bladzijde). Vandaag zijn er drie mijlpalen. Een handtekening zet je pas als het echt klopt.
@@ -14,7 +12,7 @@ Je meet samen met je partner, maar je vult je eigen meetkaart in (laatste bladzi
 | 2 | De kwaliteit is gemeten (stap 3) | docent | |
 | 3 | Mijn meetkaart is af (stap 4) | buurtweetal | |
 
-Planning: om 0:30 heb je je eerste tabel. Om 0:36 ben je bij stap 3. Om 0:41 vul je je meetkaart in.
+Je hebt 20 minuten. Na 5 minuten heb je je eerste tabel, na 11 minuten ben je bij stap 3 en na 16 minuten vul je je meetkaart in.
 
 ## Stap 1: meten en voorspellen (6 minuten)
 
@@ -40,36 +38,46 @@ Open je bestand en draai het. Je ziet twee tabellen: eerst hoe lang **alles prob
 | 20 (voorspeld) | | | |
 | 20 (gemeten) | | | |
 
-**1a.** Reken de laatste kolom uit voor de gemeten rijen: tijd gedeeld door de tijd erboven. Kijk naar de laatste twee getallen. Welke factor neem je om door te rekenen?
+**a.** Vul de laatste kolom in voor de gemeten rijen: deel elke tijd door de tijd in de rij erboven.
+
+**b.** Kies je factor: neem het laatste getal uit die kolom. Dat getal is het betrouwbaarst, want daar is de tijd het langst.
 
 Factor: ............
 
-**1b.** Voorspel de tijd voor de volgende rij (A: 10 steden, B: 20 voorwerpen) met je factor. Schrijf de voorspelling op in de tabel **voor** je meet.
+**c.** Voorspel de tijd voor de volgende rij (A: 10 steden, B: 20 voorwerpen): vermenigvuldig je laatste tijd met je factor. Schrijf de voorspelling in de tabel **voordat** je meet.
 
-**1c.** (schrijven) Meet nu: pas het getal in de lus aan zodat het bestand ook die n draait (A: `range(5, 11)`, B: de lijst `[10, 12, 14, 16, 18, 20]`). Schrijf de gemeten tijd in de laatste rij. Hoeveel verschilt hij van je voorspelling? Is het meer dan een factor twee? ............
+**d.** Meet de volgende rij. Pas daarvoor het getal in de lus aan (A: `range(5, 11)`, B: de lijst `[10, 12, 14, 16, 18, 20]`) en draai het bestand opnieuw. Schrijf de gemeten tijd in de laatste rij.
+
+**e.** Vergelijk je meting met je voorspelling. Is de ene minder dan twee keer zo groot als de andere? ............
 
 Mijlpaal 1: laat je buurtweetal je voorspelling en je meting zien en laat tekenen.
 
 ## Stap 2: de grens van een minuut (4 minuten)
 
-De **grens** is de grootste n waarvoor alles proberen binnen een minuut (60 seconden) klaar is. Reken door met je factor, rij voor rij, tot je boven 60 seconden komt.
+De **grens** is de grootste n waarvoor alles proberen binnen een minuut (60 seconden) klaar is.
 
-Reken nu per extra stad of voorwerp, niet per twee. Spoor A: van n naar n + 1 steden is de factor ongeveer n (van 10 naar 11 steden ongeveer 10 keer zoveel, van 11 naar 12 ongeveer 11 keer). Spoor B: van n naar n + 1 voorwerpen is de factor ongeveer 2.
+> **Zo reken je door.** Neem je laatste gemeten tijd en vermenigvuldig die per stad of voorwerp erbij met de factor voor één stap. Spoor A: van n naar n + 1 steden is die factor ongeveer n (van 10 naar 11 steden × 10, van 11 naar 12 steden × 11). Spoor B: één voorwerp erbij is ongeveer × 2.
 
-| n | tijd (reken door) | binnen een minuut? |
+| n | tijd (doorgerekend) | binnen een minuut? |
 | --- | --- | --- |
 | | | |
 | | | |
 | | | |
 | | | |
 
-**2a.** Mijn grens van een minuut: n = ............
+**a.** Reken in de tabel door, rij voor rij, tot je boven 60 seconden komt.
 
-**2b.** Hoe lang duurt alles proberen bij 15 steden (A) of 40 voorwerpen (B)? Reken door en schrijf het op in dagen of maanden. Gebruik een rekenmachine.
+**b.** Schrijf je grens op: de laatste n die nog binnen een minuut blijft.
 
-............ (vwo: in de les, havo: huiswerk)
+Mijn grens van een minuut: n = ............
 
-**2c (vwo, huiswerk).** (schrijven) Maak de grens van een dag (86 400 seconden) met een `while`-lus. Vul in en draai:
+**c.** Reken uit hoe lang alles proberen duurt bij 15 steden (A) of 40 voorwerpen (B). Gebruik een rekenmachine en schrijf het antwoord in dagen of maanden.
+
+............
+
+### De grens van een dag (vwo)
+
+Een dag is 86 400 seconden. Deze code rekent voor je door:
 
 ```python
 tijd = 1.7        # jouw tijd bij je laatste meting (seconden)
@@ -80,7 +88,13 @@ while tijd < 86400:
 print(n, tijd)
 ```
 
-Wat is de grens van een dag? ............ Hoeveel schuift de grens op als je computer 1000 keer zo snel is? ............
+**d.** Vul in de eerste twee regels je eigen meting in, pas bij spoor B de regel met `tijd * (n - 1)` aan en draai de code.
+
+**e.** Schrijf de grens van een dag op. Let op: de lus stopt bij de eerste n die **boven** een dag komt, dus je grens is één lager.
+
+Mijn grens van een dag: n = ............
+
+**f.** Deel de tijd in de eerste regel door 1000 en draai de code opnieuw. Zo doe je alsof je computer 1000 keer zo snel is. Hoeveel steden of voorwerpen schuift de grens op? ............
 
 ## Stap 3: hoe goed is de gulzige regel? (6 minuten)
 
@@ -102,23 +116,31 @@ Onder aan de uitvoer staan drie kaarten (A) of drie sets (B). De gulzige regel i
 | zaad 3 | | | |
 | zaad 15 | | | |
 
-**3a.** Gemiddeld: ............ %  De slechtste kaart (of set): ............ %
+**a.** Vul de tabel van je spoor in.
 
-**3b.** Is de gulzige regel hier goed genoeg? Schrijf één zin met een getal erin. Er is geen goed of fout: het moet kloppen met jouw getallen.
+**b.** Reken het gemiddelde van je drie percentages uit: ............ %
+
+**c.** Schrijf het percentage van de slechtste kaart of set op: ............ %
+
+**d.** Schrijf in één zin of de gulzige regel hier goed genoeg is, met een getal uit je tabel erin. Er is geen goed of fout: het moet kloppen met jouw getallen.
 
 ............................................................................................
 
-**3c (vwo, huiswerk).** Hoeveel stappen doet de gulzige regel ongeveer (n × n), en hoeveel stappen doet alles proberen? Spoor A bij 9 steden: n × n = ......, (n − 1)! = ...... Spoor B bij 16 voorwerpen: n × n = ......, 2ⁿ = ...... Hoeveel keer zoveel is dat?
+Mijlpaal 2: de docent komt langs en stelt je een vraag over je kaart. Schrijf de vraag op: ............................................................
 
-............
+### Hoeveel stappen? (vwo)
 
-Mijlpaal 2: de docent komt langs en stelt een vraag over je kaart. Schrijf op wat ze vroeg.
+De gulzige regel doet ongeveer n × n stappen. Alles proberen kijkt (n − 1)! routes (A) of 2ⁿ rugzakken (B) na.
+
+**e.** Reken beide uit. Spoor A bij 9 steden: n × n = ......, (n − 1)! = ...... Spoor B bij 16 voorwerpen: n × n = ......, 2ⁿ = ......
+
+**f.** Deel het tweede getal door het eerste. Hoeveel keer zoveel werk is alles proberen? ............
 
 ## Stap 4: de meetkaart (4 minuten)
 
-Vul hem in op de laatste bladzijde. Wat je niet hebt kunnen meten, schrijf je op als "niet gemeten". Dat is beter dan raden.
+**a.** Vul je meetkaart in op de laatste bladzijde. Wat je niet hebt kunnen meten, schrijf je op als "niet gemeten". Dat is beter dan raden.
 
-Mijlpaal 3: laat je buurtweetal de kaart lezen. Kan hij zeggen wat het probleem kost? Zo ja: handtekening.
+Mijlpaal 3: laat je buurtweetal de kaart lezen. Kunnen ze daarna zeggen wat het probleem kost? Dan tekenen ze.
 
 ## Logboek en eigen werk
 
@@ -138,10 +160,10 @@ Naam: ______________________  Spoor: A rondreis / B rugzak  Mijn computer: _____
 
 | | Wat | Mijn uitkomst |
 | --- | --- | --- |
-| 1 | Alles proberen: het grootste n dat ik heb gemeten, en de tijd | n = ......  tijd = ...... s |
+| 1 | Alles proberen: de grootste n die ik heb gemeten, en de tijd | n = ......  tijd = ...... s |
 | 2 | De factor die ik gebruik voor één stap erbij (A: een stad, B: een voorwerp) | ...... |
 | 3 | Mijn grens van een minuut | n = ...... |
-| 4 | Tijd voor het volgende n boven mijn grens (voorspeld) | n = ......  tijd = ...... |
+| 4 | Tijd voor de eerste n boven mijn grens (voorspeld) | n = ......  tijd = ...... |
 | 5 | Gulzige regel op drie kaarten of sets: de drie percentages | ......  ......  ...... |
 | 6 | Gemiddeld, en de slechtste kaart of set | ...... %  ...... % |
 | 7 | Mijn oordeel in één zin (goed genoeg?) | |

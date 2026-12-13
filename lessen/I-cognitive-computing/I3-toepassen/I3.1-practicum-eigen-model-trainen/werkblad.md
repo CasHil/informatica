@@ -2,15 +2,13 @@
 
 Namen: ............................................  Klas: ..............
 
-In dit practicum train je een klein model: één neuron dat op een raster van 5 bij 5 vakjes een **T** van een **L** onderscheidt. Je maakt zelf de voorbeelden, je schrijft één stuk van het model, en je test het op de tekeningen van een ander tweetal.
+Je traint een klein model dat op een raster van 5 bij 5 vakjes een **T** van een **L** onderscheidt. Je maakt zelf de voorbeelden, schrijft één stuk van het model en test het op de tekeningen van een ander tweetal.
 
-Je krijgt twee bestanden uit de map `materiaal`: `leer.py` (het model, met een gat) en `voorbeelden.txt` (zes startvoorbeelden). Bewaar alles in één map. Het model draait met gewoon Python; je hebt geen extra bibliotheken nodig.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Je krijgt twee bestanden: `leer.py` (het model, met een gat) en `voorbeelden.txt` (zes startvoorbeelden). Zet ze samen in één map.
 
 ## De mijlpalen
 
-Laat de docent elke mijlpaal aftekenen. Zonder paraaf ga je niet verder.
+Laat elke mijlpaal aftekenen door de docent. Zonder paraaf ga je niet verder.
 
 | Mijlpaal | Wat de docent ziet | Paraaf |
 | --- | --- | --- |
@@ -39,39 +37,39 @@ L
 #####
 ```
 
-Alle voorbeelden van de letter T beginnen met de regel `T`, alle voorbeelden van de L met `L`. Gebruik hoofdletters.
+Gebruik hoofdletters: elk voorbeeld van de T begint met de regel `T`, elk voorbeeld van de L met `L`.
 
 ## Deel 1: data klaar en een model dat leert
 
-**Stap 1 (2 minuten).** Open `leer.py` en `voorbeelden.txt` naast elkaar. Draai `leer.py` één keer. Het model heeft nog een gat, dus de score is laag (ongeveer 50%). Dat klopt.
+**Stap 1 (2 minuten).** Open `leer.py` en `voorbeelden.txt` naast elkaar. Draai `leer.py`. Het model heeft nog een gat, dus de score is ongeveer 50%. Dat klopt.
 
-**Stap 2 (4 minuten).** Typ vier eigen tekeningen van de T en vier van de L onder de zes die er al staan. Kopieer een blok en verander een paar vakjes: laat de letter een rij lager staan, maak hem dikker, maak hem kleiner. Maak er één die je niet zeker weet. Je hebt dan 7 voorbeelden per letter.
+**Stap 2 (4 minuten).** Typ vier eigen tekeningen van de T en vier van de L onder de zes die er al staan. Kopieer een blok en verander een paar vakjes: zet de letter een rij lager, maak hem dikker of kleiner. Maak er ook één waarvan je twijfelt welke letter het is. Je hebt dan 7 voorbeelden per letter.
 
-Let op: elk blok heeft precies 5 regels van 5 tekens, met een lege regel erna. Een foutmelding van het programma vertelt je welke letter niet klopt.
+Elk blok heeft precies 5 regels van 5 tekens, met een lege regel erna. Klopt een blok niet, dan zegt het programma welk.
 
-**Stap 3 (3 minuten, schrijven).** Zoek de functie `voorspel` in `leer.py`. Het model rekent voor elk vakje uit hoeveel dat vakje meetelt: het gewicht keer het vakje (1 voor zwart, 0 voor wit). Alles bij elkaar plus de bias is `som`. Schrijf de regels die ontbreken:
+**Stap 3 (3 minuten).** Zoek de functie `voorspel` in `leer.py`. Voor elk vakje telt het gewicht keer het vakje mee (zwart is 1, wit is 0). Al die getallen samen plus de bias is `som`. Schrijf de twee regels die ontbreken:
 
-1. Een `for`-lus die `i` van 0 tot en met 24 langs gaat (`range(AANTAL)`).
-2. Een regel in de lus die bij `som` het gewicht van vakje `i` keer vakje `i` optelt.
+1. Een `for`-lus waarin `i` van 0 tot en met 24 loopt (`range(AANTAL)`).
+2. Een regel in de lus die het gewicht van vakje `i` keer vakje `i` bij `som` optelt.
 
 De regel die van `som` een getal tussen 0 en 1 maakt, staat er al.
 
-**Stap 4 (3 minuten).** Draai `leer.py` opnieuw. Noteer:
+**Stap 4 (3 minuten).** Draai `leer.py` opnieuw. Vul de tabel in.
 
 | | jouw antwoord |
 | --- | --- |
 | Gemiddelde fout in de laatste ronde | |
 | Score op de trainingsdata | |
-| Welk vakje heeft het hoogste gewicht? | |
-| Welk vakje heeft het laagste (meest negatieve) gewicht? | |
+| Welke vakjes hebben het hoogste gewicht? | |
+| Welke vakjes hebben het laagste (meest negatieve) gewicht? | |
 
 Vraag mijlpaal 1 en 2 aan.
 
 ## Deel 2: testen op andermans tekeningen
 
-**Stap 5 (2 minuten).** Stuur `voorbeelden.txt` naar een ander tweetal. Jullie krijgen hun bestand. Sla het op als `test.txt`, in dezelfde map als `leer.py`. Geen bestand beschikbaar? Gebruik `test_voorbeeld.txt` uit de map `materiaal`: hernoem het naar `test.txt`.
+**Stap 5 (2 minuten).** Stuur je `voorbeelden.txt` naar een ander tweetal. Sla hun bestand op als `test.txt`, in dezelfde map als `leer.py`. Lukt dat niet? Vraag de docent om `test_voorbeeld.txt` en noem het `test.txt`.
 
-**Stap 6 (3 minuten).** Draai `leer.py`. De score op de testdata (de nieuwe tekeningen) staat onderaan.
+**Stap 6 (3 minuten).** Draai `leer.py`. Onderaan staat de score op de testdata: de tekeningen van het andere tweetal. Vul de tabel in.
 
 | | jouw antwoord |
 | --- | --- |
@@ -79,15 +77,15 @@ Vraag mijlpaal 1 en 2 aan.
 | Score op de testdata (tekeningen van het andere tweetal) | |
 | Welke tekeningen gaan fout? Teken er één na. | |
 
-**Stap 7 (3 minuten, uitleggen).** Kies één fout. Kijk naar het gewichtenraster dat het programma bovenaan toont.
+**Stap 7 (3 minuten).** Kies één fout. Kijk naar de gewichten die het programma bovenaan laat zien.
 
-1. Welk vakje of welke vakjes hebben het model verleid? Schrijf de plek op (rij en kolom).
+1. Door welk vakje of welke vakjes ging het model de fout in? Schrijf rij en kolom op.
 2. Is dit vakje positief (trekt naar T) of negatief (trekt naar L)? Past dat bij de fout?
 3. Waarom had het model dit niet kunnen weten uit jullie trainingsdata?
 
 Vraag mijlpaal 3 aan.
 
-**Stap 8 (4 minuten).** Probeer één verbetering en meet wat er gebeurt. Kies er één:
+**Stap 8 (4 minuten).** Probeer één verbetering en meet wat er gebeurt. Kies één van deze drie:
 
 - Voeg drie tekeningen toe die op de fout lijken en train opnieuw.
 - Verander `LEERSNELHEID` (bovenaan `leer.py`) van 0.1 naar 0.5, of naar 0.01.
@@ -98,26 +96,28 @@ Vraag mijlpaal 3 aan.
 | niets (begin) | | |
 | | | |
 
-Wat verandert er, en wat niet? Eén zin.
+Wat veranderde er, en wat niet? Schrijf het op in één zin.
 
-## Vwo: een verwarringstabel (schrijven)
+## Een verwarringstabel (vwo)
 
-Een score van 90% zegt niet welke fouten het model maakt. Maak in `leer.py` een functie `verwarring(gewichten, bias, voorbeelden, letters)` die telt:
+Een score van 90% zegt niet welke fouten het model maakt. Schrijf in `leer.py` een functie `verwarring(gewichten, bias, voorbeelden, letters)` die deze tabel telt en print:
 
 | | model zegt L | model zegt T |
 | --- | --- | --- |
 | het was een L | | |
 | het was een T | | |
 
-Hint: een dictionary met als sleutel `(echte_letter, gok)`, zoals in `beoordeel`. Print de vier getallen onder de score. Welke fout is vaker? Wat zegt dat over je tekeningen?
+Tip: gebruik een dictionary met als sleutel `(echte_letter, gok)`. Hoe je `gok` berekent, zie je in `beoordeel`.
 
-## Sneller klaar
+Welke fout maakt het model vaker? Wat zegt dat over je tekeningen?
 
-Kies twee andere letters (bijvoorbeeld O en X, of E en F). Maak eigen voorbeelden, train, en meet. Is het makkelijker of moeilijker dan T en L? Waarom?
+## Twee andere letters (extra)
+
+Kies twee andere letters, bijvoorbeeld O en X, of E en F. Maak eigen voorbeelden, train en meet. Is het makkelijker of moeilijker dan T en L? Leg uit waarom.
 
 ## Logboek
 
-Vul na elke stap één regel in. Dit logboek lever je mee in voor de eindopdracht.
+Vul na elke stap één regel in. Dit logboek lever je in bij de eindopdracht.
 
 | tijd | wat deden we | wat ging goed of fout | wat doen we nu |
 | --- | --- | --- | --- |
@@ -126,7 +126,9 @@ Vul na elke stap één regel in. Dit logboek lever je mee in voor de eindopdrach
 | | | | |
 | | | | |
 
-## Reflectieformulier (exit-ticket, alleen invullen)
+## Reflectieformulier
+
+Vul dit alleen in, aan het eind van de les.
 
 1. Wat staat er in `voorbeelden.txt`, en waarom moeten er voorbeelden van beide letters in staan?
 

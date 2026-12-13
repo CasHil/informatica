@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Bij alle opdrachten gebruik je deze tekst. Elke zin eindigt met een punt, en dat punt telt als woord. Deze negen zinnen zijn de trainingsdata van je model.
+Bij alle opdrachten gebruik je deze tekst. Deze negen zinnen zijn de trainingsdata van je model. Elke zin eindigt met een punt, en de punt telt als woord.
 
 ```text
 de kat zit op de mat .
@@ -16,15 +16,11 @@ het kind zit op de bank .
 de kat zit op de mat .
 ```
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo lees je een kans.** Na **het** komt 2 keer brood en 2 keer kind: samen 4 keer. De kans op brood is dan 2 van 4.
 
-Zo lees je een kans: "3 van 14" betekent dat dit woord 3 keer volgde, van de 14 keer dat er na het woord iets stond.
+## Opdracht 1: wat volgt er op een woord?
 
-## Opdracht 1: de tabel maken (samen)
-
-**a.** Welke woorden volgen in de tekst op **eet**? Vul de tabel in. Wij doen dit samen; "het" is al ingevuld als voorbeeld.
-
-Voorbeeld, na **het**: brood 2, kind 2, samen 4. Kans op brood: 2 van 4.
+**a.** Welke woorden volgen op **eet**? Vul de tabel in.
 
 | woord na **eet** | hoe vaak | kans |
 | --- | --- | --- |
@@ -33,10 +29,11 @@ Voorbeeld, na **het**: brood 2, kind 2, samen 4. Kans op brood: 2 van 4.
 
 Samen: ........ keer.
 
-**b.** Doe het zelf voor **slaapt** en voor **kind**.
+**b.** Vul de tabellen in voor **slaapt** en voor **kind**.
 
 | woord na **slaapt** | hoe vaak | kans |
 | --- | --- | --- |
+| | | |
 | | | |
 
 | woord na **kind** | hoe vaak | kans |
@@ -46,11 +43,12 @@ Samen: ........ keer.
 
 ## Opdracht 2: de kans op een hele zin
 
-Een zin bouwen gaat woord voor woord. De kans op de hele zin vind je door de kansen van elke stap met elkaar te vermenigvuldigen. Hier staan de stappen van "de kat slaapt op de mat", de zin van de les:
+> **Zo reken je de kans op een zin.** Het model bouwt een zin woord voor woord. Vermenigvuldig de kansen van alle stappen. Het beginwoord kies je zelf.
+
+Voorbeeld: de stappen van **de kat slaapt op de mat .**
 
 | stap | kans |
 | --- | --- |
-| begin bij de | (we kiezen het beginwoord zelf) |
 | na de komt kat | 4 van 14 |
 | na kat komt slaapt | 1 van 4 |
 | na slaapt komt op | 2 van 2 |
@@ -58,25 +56,37 @@ Een zin bouwen gaat woord voor woord. De kans op de hele zin vind je door de kan
 | na de komt mat | 3 van 14 |
 | na mat komt een punt | 3 van 3 |
 
-Samen: 4/14 × 1/4 × 1 × 1 × 3/14 = 3/196, ongeveer 1,5 procent.
+Samen: 4/14 × 1/4 × 1 × 1 × 3/14 × 1 = 3/196, ongeveer 1,5 procent.
 
-**a.** Zet de stappen van **het kind eet de vis** onder elkaar, net als hierboven (begin bij "het"), en reken de kans uit op de hele zin.
+**a.** Reken de kans uit op **het kind eet de vis .** Begin bij "het" en schrijf de stappen op zoals in het voorbeeld.
 
-**b.** Is dit een zin die in de tekst staat? Is hij daarom onmogelijk voor het model?
+| stap | kans |
+| --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
 
-**c.** (vwo) Doe hetzelfde voor **de hond eet het brood**. Die zin staat wel in de tekst. Is de kans groter of kleiner dan bij a?
+Samen: ........................................
+
+**b.** Deze zin staat niet in de tekst. Kan het model hem toch maken? Leg uit.
+
+**c.** (vwo) Reken ook de kans uit op **de hond eet het brood .** Is die groter of kleiner dan bij a?
 
 ## Opdracht 3: altijd het vaakste woord
 
-Een model kiest nu elke keer het woord dat het vaakst volgde. Zijn er twee woorden even vaak, dan neemt het model het woord dat eerst in het alfabet komt.
+Het model kiest nu elke keer het woord dat het vaakst volgde. Volgen twee woorden even vaak, dan kiest het model het woord dat eerst komt in het alfabet.
 
 **a.** Begin bij **de**. Schrijf de eerste tien woorden op die het model kiest.
 
 **b.** Wat valt je op aan de zin?
 
-**c.** Begin nu bij **het**. Wat gebeurt er?
+**c.** Begin nu bij **het**. Welke zin maakt het model?
 
-## Opdracht 4: dezelfde telling in Python (huiswerk, computer)
+## Opdracht 4: de telling in Python
+
+Je hebt een computer met Python nodig.
 
 ```python
 tekst = """de kat zit op de mat .
@@ -104,11 +114,11 @@ def wat_volgt(woorden, woord):
 print(wat_volgt(woorden, "de"))
 ```
 
-**a.** (traceren) Voorspel eerst wat `wat_volgt(woorden, "kind")` teruggeeft. Draai daarna de code en kijk of je gelijk had.
+**a.** Wat geeft `wat_volgt(woorden, "kind")` terug? Schrijf eerst je voorspelling op. Controleer het daarna met de computer.
 
-**b.** (uitleggen) Wat geeft `wat_volgt(woorden, "mat")`? Wat betekent dat in de zin?
+**b.** Wat geeft `wat_volgt(woorden, "mat")` terug? Wat betekent dat voor de zin?
 
-**c.** (uitleggen) Nu laat je het programma zinnen bouwen. Zet dit onder de functie. Draai het een paar keer en zet drie zinnen op papier.
+Zet deze code onder de functie. Nu bouwt het programma zelf zinnen.
 
 ```python
 import random
@@ -127,27 +137,35 @@ def maak_zin(woorden, begin):
 print(maak_zin(woorden, "de"))
 ```
 
-Welke van je drie zinnen stond in de tekst? Welke niet? Klopt de zin altijd, als je hem als Nederlands leest?
+**c.** Draai het programma een paar keer. Schrijf drie zinnen op.
 
-**d.** (uitleggen, sneller klaar) Vervang de tekst door een eigen tekst van minstens acht zinnen. Hoe vaak komt er een zin uit die klopt?
+**d.** Welke van je drie zinnen staan niet in de tekst?
+
+**e.** Is elke zin die het programma maakt goed Nederlands? Leg uit.
+
+**f.** (extra) Vervang de tekst door een eigen tekst van minstens acht zinnen. Hoe vaak maakt het programma een goede zin?
 
 ## Opdracht 5: twee woorden als context (vwo)
 
-Tot nu keek het model naar één woord. Nu kijkt het naar de laatste **twee** woorden.
+Tot nu toe keek het model naar één woord. Nu kijkt het naar de laatste **twee** woorden.
 
-**a.** Het model bouwt "de kat eet de …". Welke woorden kunnen er volgen als het alleen naar "de" kijkt? En als het naar "eet de" kijkt?
+**a.** Het model bouwt "de kat eet de …". Welke woorden kunnen volgen als het alleen naar "de" kijkt? En als het naar "eet de" kijkt?
 
-**b.** Reken de kans uit op "de kat eet de bank" en op "de kat eet de vis", beide met het model dat één woord als context gebruikt. Welke zin vindt het model waarschijnlijker? Is dat de zin die klopt?
+**b.** Reken met één woord als context de kans uit op **de kat eet de bank .** en op **de kat eet de vis .**
 
-**c.** In de tekst zijn 20 verschillende paren van twee woorden die als context werken. Bij 16 daarvan volgt altijd hetzelfde woord. Wat doet het model met twee woorden als context op deze tekst, vergeleken met één woord? Gebruik het woord "overfitten" uit les I2.4 en noem de trainingsdata.
+**c.** Welke van de twee zinnen vindt het model waarschijnlijker? Is dat de zin die klopt?
 
-**d.** Wat heb je nodig om met twee woorden toch betere zinnen te bouwen?
+**d.** In de tekst staan 20 verschillende paren van twee woorden waarop nog een woord volgt. Bij 16 daarvan volgt altijd hetzelfde woord. Wat gebeurt er met twee woorden als context? Gebruik het woord **overfitten**.
 
-## Opdracht 6: wat betekent "voorspellen"? (huiswerk, vwo; havo als er tijd is)
+**e.** Wat heb je nodig om met twee woorden als context toch nieuwe, goede zinnen te bouwen?
 
-Zet achter elke stelling of hij **klopt**, **niet klopt** of **half klopt**, en leg het uit in één zin.
+## Opdracht 6: klopt dit over chatbots?
 
-1. "Een chatbot zoekt het antwoord op in een grote database."
-2. "Een chatbot weet dat zijn antwoord waar is."
-3. "Als je dezelfde vraag twee keer stelt, kan het antwoord verschillen."
-4. "Een groter taalmodel maakt geen fouten meer."
+Vul bij elke stelling in: klopt, klopt niet of klopt half. Leg het uit in één zin.
+
+| stelling | klopt? | waarom? |
+| --- | --- | --- |
+| Een chatbot zoekt het antwoord op in een grote database. | | |
+| Een chatbot weet dat zijn antwoord waar is. | | |
+| Stel je dezelfde vraag twee keer, dan kan het antwoord verschillen. | | |
+| Een groter taalmodel maakt geen fouten meer. | | |

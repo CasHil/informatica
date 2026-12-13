@@ -225,7 +225,7 @@ Voorbeeld: "De hoogste berg van Nederland ligt in Zeeland."
 CONTROLE 3 (0:29 tot 0:31). Iedereen houdt het wisbordje tegelijk omhoog. Goed: B.
 Wie A kiest, denkt aan een zoekmachine: een taalmodel bouwt de zin, het zoekt hem niet op. Wie C kiest, geeft het model een bedoeling. Wie D kiest, ziet over het hoofd dat de telling klopt: de telling meet wat past, niet wat waar is.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9. Ik vraag: "Waar in de zin controleerde het model of iets waar was?" Nergens.
-Voorbeeld uit de praktijk (2023): advocaten in een Amerikaanse rechtszaak haalden uitspraken aan die een chatbot had verzonnen. Ik controleer de feiten van tevoren (Mata tegen Avianca) en noem geen namen.
+Voorbeeld uit de praktijk (2023): advocaten in een Amerikaanse rechtszaak haalden uitspraken aan die niet bestonden: een chatbot had ze bedacht. Ik controleer de feiten van tevoren (Mata tegen Avianca) en noem geen namen.
 -->
 
 ---
@@ -244,7 +244,7 @@ clicks: 1
 
 # Samen: wat volgt er op "eet"?
 
-Werkblad opdracht 1. Kijk naar de tekst van slide 4.
+Werkblad opdracht 1a. De tekst staat bovenaan het werkblad.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -253,7 +253,7 @@ Antwoord: het 2 van 3, de 1 van 3. Vul daarna "slaapt" en "kind" zelf in.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe: de tabel van "het" voor (brood 2, kind 2). Wij doen: opdracht 1a, "eet" erbij. Op het wisbordje vraag ik: welke woorden volgen op eet en met welke kans?
+BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe: de tabel van "het" voor (brood 2, kind 2; die staat ook in het kader op het werkblad). Wij doen: opdracht 1a, "eet" erbij. Op het wisbordje vraag ik: welke woorden volgen op eet en met welke kans?
 Dan klik ik voor het antwoord. Wie "het 2 van 4" schrijft, telt "de kat eet de vis" of een andere zin mee. Wie voor "het" 1 van 3 schrijft, ziet maar één van twee zinnen.
 Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Heeft minder dan 80% het goed, dan doen we 1b samen en wordt het zelfstandig werken korter.
 -->
@@ -264,14 +264,14 @@ Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Heeft minder dan 80% het goed
 
 - Havo: 2 en 3. Vwo: 2, 3, 5.
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 en 3 kunnen op papier.
 Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tijd op is. Opdracht 6 (stellingen) is op papier.
 -->

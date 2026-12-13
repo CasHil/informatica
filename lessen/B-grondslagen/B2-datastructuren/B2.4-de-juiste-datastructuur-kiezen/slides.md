@@ -269,7 +269,7 @@ clicks: 3
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 1. Elk geval: de vorm, dan de bewerking die het vaakst voorkomt, dan de structuur.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 1a. Elk geval: de vorm, dan de bewerking die het vaakst voorkomt, dan de structuur.
 Ik doe, hardop: "Webwinkel. Wat is de vorm? Veel producten, elk met een nummer. Wat doe ik het vaakst? Zoeken op nummer, 20 000 keer. Zoekboom in balans: 14 stappen per keer. Dat is 280 000 stappen in totaal; met een rij zouden het er 200 miljoen zijn." Dan klik 1.
 Wij doen: de klas zegt voor, ik schrijf. Eerst de vorm (één ding met een paar gegevens die elk een naam hebben), dan de bewerking (een gegeven opvragen, 1 stap). Dan klik 2. Vraag: wat is het verschil met een tupel? Een tupel heeft geen namen, alleen plekken.
 Jij doet: CONTROLE 4. Op het wisbordje: structuur en één woord waarom. Daarna klik 3.
@@ -281,14 +281,14 @@ Minder dan 80% goed: nog één geval samen doen voor het zelfstandig werken.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2a, 2b, 3; vwo ook 5a
+- Opdracht 2a, 2b en 3; vwo ook 5a en 5b
 - De eerste twee minuten werk je alleen
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 6
+- Vast? Eerst je buur, dan ik
+- Klaar? Maak opdracht 6
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Ik kijk mee. De rest is huiswerk.
+De rest is huiswerk.
 
 </div>
 
@@ -296,11 +296,11 @@ Ik kijk mee. De rest is huiswerk.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 2, 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2a.
-Alles op papier, een rekenmachine mag. Havo: 2a en 2b 4 minuten, opdracht 3 (zes situaties) 6 minuten. Vwo: 2a en 2b 3 minuten, opdracht 3 4 minuten, 5a 3 minuten.
+Alles op papier, een rekenmachine mag. Havo: 2a en 2b 4 minuten, opdracht 3 (zes situaties) 6 minuten. Vwo: 2a en 2b 3 minuten, opdracht 3 4 minuten, 5a en 5b 3 minuten.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk: 2c en opdracht 4 voor iedereen (4c op de computer); vwo ook 5b en 5c.
+Huiswerk: 2c en opdracht 4 voor iedereen (4f op de computer); vwo ook 5c tot en met 5f.
 -->
 
 ---

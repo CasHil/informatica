@@ -3,26 +3,26 @@
     "component": "HttpGesprek",
     "slug": "verzoek-en-antwoord-http",
     "titel": "Verzoek en antwoord (HTTP)",
-    "intro": "Als je een website opent, praat je browser met een andere computer, de server. Ze doen dat met **HTTP**: de browser stuurt een verzoek en de server stuurt een antwoord, allebei in gewone tekst. Links zie je het verzoek van de browser, rechts het antwoord van de server. Klik op **Volgende**: bij elke stap licht een stukje op en staat eronder wat het betekent.",
+    "intro": "Je browser en een server praten met **HTTP**: de browser stuurt een verzoek, de server een antwoord, allebei in gewone tekst. Links staat het verzoek, rechts het antwoord. Klik op **Volgende**: bij elke stap licht een stukje op, met eronder wat het betekent.",
     "opdrachten": [
       {
-        "vraag": "Klik naar stap 2. Welke drie dingen staan er in de eerste regel en de regel eronder van het verzoek?",
+        "vraag": "Ga naar stap 2. Welke drie dingen staan er in de eerste twee regels van het verzoek?",
         "antwoord": "De methode (GET), het pad (/over.html) en de host (example.com)."
       },
       {
-        "vraag": "Klik naar stap 4. Wat staat er in de eerste regel van het antwoord, en wat betekent dat?",
+        "vraag": "Ga naar stap 4. Wat betekent de eerste regel van het antwoord?",
         "antwoord": "HTTP/1.1 200 OK: de statusregel. 200 betekent dat het gelukt is."
       },
       {
-        "vraag": "Klik naar het einde. Waaruit bestaat het antwoord, van boven naar beneden?",
+        "vraag": "Ga naar het einde. Waaruit bestaat het antwoord, van boven naar beneden?",
         "antwoord": "De statusregel, daaronder kopregels (zoals Content-Type en Content-Length), een lege regel en dan de inhoud: de pagina als HTML."
       },
       {
-        "vraag": "Wie begint het gesprek, de browser of de server? Kan een server zomaar een pagina sturen?",
-        "antwoord": "De browser begint met een verzoek. De server antwoordt alleen: eerst het verzoek, dan het antwoord."
+        "vraag": "Wie begint het gesprek: de browser of de server?",
+        "antwoord": "De browser, met een verzoek. Een server stuurt alleen iets als antwoord op een verzoek."
       }
     ],
-    "kern": "Het web werkt met verzoek en antwoord, allebei gewone tekst. De client vraagt met een methode, een pad en een host, de server antwoordt met een statusregel, kopregels en de inhoud.",
+    "kern": "Het web werkt met verzoek en antwoord, allebei gewone tekst. Het verzoek noemt een methode, een pad en een host; het antwoord een statusregel, kopregels en de inhoud.",
     "begrippen": [
       {
         "term": "Client en server",
@@ -42,7 +42,7 @@
     "component": "UrlDelen",
     "slug": "de-delen-van-een-url",
     "titel": "De delen van een URL",
-    "intro": "Een **URL** is het adres van één pagina op het web, zoals https://www.example.nl/nieuws/sport.html. Hij bestaat uit drie delen met elk een eigen taak: het schema, de host en het pad. Klik op **Volgende**: elke klik laat één deel zien, met eronder wat het doet.",
+    "intro": "Een **URL** is het adres van één pagina op het web, zoals https://www.example.nl/nieuws/sport.html. Hij bestaat uit drie delen: het schema, de host en het pad. Klik op **Volgende**: elke klik laat één deel zien.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst welke drie delen er in `https://www.example.nl/nieuws/sport.html` zitten. Klik daarna door tot het einde.",
@@ -73,7 +73,7 @@
     "component": "Waterval",
     "slug": "het-laden-van-een-webpagina",
     "titel": "Het laden van een webpagina",
-    "intro": "Een webpagina bestaat uit meer dan één bestand: er zijn ook stijlbestanden, plaatjes en foto's. De browser moet ze allemaal apart bij de server opvragen. Dit overzicht lijkt op het tabblad Netwerk in een browser. Elke rij is één verzoek, de balk laat zien hoe lang het duurt, en de tijd loopt van links naar rechts. Klik op **Volgende**: onder het overzicht staat wat de browser doet.",
+    "intro": "Een webpagina bestaat uit meer bestanden, zoals een stijlblad en plaatjes, en de browser vraagt elk bestand apart op. Elke rij is één verzoek; de balk laat zien hoe lang het duurt. Klik op **Volgende** en lees onder het overzicht wat de browser doet.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel verzoeken kost het openen van één pagina? Klik door tot het einde.",
@@ -84,12 +84,12 @@
         "antwoord": "De browser weet pas welke bestanden hij nodig heeft als hij de HTML gelezen heeft. Die noemt ze."
       },
       {
-        "vraag": "Welk bestand laadt het langst, en wanneer verschijnt de pagina?",
-        "antwoord": "foto.jpg, de langste balk. De pagina wordt pas getoond als alles binnen is, dus op het einde van die balk."
+        "vraag": "Wanneer verschijnt de pagina?",
+        "antwoord": "Pas als alles binnen is, dus aan het eind van de langste balk: foto.jpg."
       },
       {
         "vraag": "De drie bestanden starten tegelijk. Waarom is dat sneller dan achter elkaar?",
-        "antwoord": "De totale wachttijd is dan de duur van het langste bestand (3 vakjes) in plaats van de som (1 + 2 + 3 = 6 vakjes)."
+        "antwoord": "Dan wacht je zo lang als het langste bestand duurt (3 vakjes), en niet zo lang als alle drie bij elkaar (1 + 2 + 3 = 6 vakjes)."
       }
     ],
     "kern": "Een webpagina is meer dan één verzoek. Eerst DNS en de HTML, daarna volgen de bestanden die in de HTML staan, vaak tegelijk.",

@@ -13,7 +13,7 @@ De Turingmachine aan het werk
 
 <!--
 Les G2.2. Vorige les: G2.1 Wat is rekenen? De Turingmachine. Volgende les: G2.3 Het stopprobleem.
-Klaarleggen: werkblad G2.2 (één per leerling, met de bandstrook van opdracht 0), wisbordjes en stiften, briefjes voor het exit-ticket.
+Klaarleggen: werkblad G2.2 (één per leerling, met de bandstroken van opdracht 1), wisbordjes en stiften, briefjes voor het exit-ticket.
 Voor de klas: de slides 9, 11 en 13 zijn de simulator; bedien hem in het venster dat de klas ziet.
 -->
 
@@ -48,7 +48,7 @@ clicks: 1
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Ronde 2: wissel. Maak van 111 het getal 1000.</div>
 
 <!--
-ONTDEKKEN (0:03 tot 0:09). De band legt een strook papier neer met de cijfers 1011 en lege vakjes links en rechts (opdracht 0 op het werkblad). De kop zit achter een boek of draait zich om en ziet de strook niet.
+ONTDEKKEN (0:03 tot 0:09). De band legt een strook papier neer met de cijfers 1011 en lege vakjes links en rechts (opdracht 1 op het werkblad). De kop zit achter een boek of draait zich om en ziet de strook niet.
 Het spel: de kop zegt "lees". De band wijst met een vinger het eerste vakje en zegt wat erin staat, en niets anders. De kop zegt "schrijf 1, ga naar rechts" of iets dergelijks. De band doet dat. Zo gaat het door tot de kop "stop" zegt.
 De kop mag niet vragen "wat staat er rechts?". Dat is de regel waar alles om draait.
 Ronde 1: 1011 wordt 1100 (4 minuten). Wissel dan van rol: ronde 2, 111 wordt 1000 (2 minuten). Ik klik pas als ze wisselen.
@@ -173,7 +173,7 @@ Stap 5: "Leeg vakje. Het getal is op, ik draai om en ga naar q1."
 Stap 6: "q1 leest 1: schrijf 0, ga links. Ik onthoud de overdracht door in q1 te blijven."
 Stap 7: "Nog een 1: weer 0, weer links."
 Stap 8: "Nu leest q1 een 0. Schrijf 1, stop. Op de band staat 1100."
-Dat zijn acht stappen. Ik zet dat getal op het bord: het komt terug in opdracht 5.
+Dat zijn acht stappen. Ik zet dat getal op het bord: het komt terug in opdracht 6.
 -->
 
 ---
@@ -248,7 +248,7 @@ const start = ['even 0 0 → even', 'even 1 1 → oneven']
 <Turingmachine modus="zelf" bewerkbaar band="1101" begin="even" :regels="start" :venster="11" />
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:30). Werkblad opdracht 1. Ik doe de eerste twee regels, de klas doet de rest: ik typ wat ze zeggen.
+BEGELEIDE INOEFENING (0:24 tot 0:30). Werkblad opdracht 2. Ik doe de eerste twee regels, de klas doet de rest: ik typ wat ze zeggen.
 Taak: de machine telt de enen op de band. Is het aantal even, schrijf E achter de rij; is het oneven, schrijf N (van niet even). Beginnen in toestand even, kop op het eerste symbool.
 Toestanden hebben namen die zeggen wat ze onthouden: even en oneven. Ik zeg: "Net als bij de automaten in B3: de toestand onthoudt het enige wat nodig is."
 Ik heb twee regels getypt. Ik druk op Stap: op 1101 leest even een 1 (naar oneven), dan leest oneven de volgende 1 en daar is geen regel voor: de machine loopt vast na één stap. Dan vraag ik: "Waar loopt hij vast? Welke regel mist?"
@@ -258,7 +258,7 @@ De klas dicteert, in deze volgorde:
   even _ E ← stop
   oneven _ N ← stop
 Daarna Speel af op 1101 (drie enen: N). Ik gebruik hier niet 1001: dat is de vraag van controle 4. Ik begin opnieuw met de knop Opnieuw.
-Jij doet (2 minuten): iedereen vult op het werkblad opdracht 1a aan en schrijft bij 1b voor 1001 op het wisbordje wat de machine schrijft; dat is controle 4 op de volgende slide. Ik doe de eerste twee regels (2 minuten), de klas dicteert de rest (2 minuten).
+Jij doet (2 minuten): iedereen vult op het werkblad opdracht 2a aan en schrijft voor 1001 op het wisbordje wat de machine schrijft; dat is controle 4 op de volgende slide. Ik doe de eerste twee regels (2 minuten), de klas dicteert de rest (2 minuten).
 Ik controleer: elke toestand heeft nu drie regels (0, 1, leeg). Zes regels: de tabel is compleet.
 -->
 
@@ -288,14 +288,14 @@ Ik ga pas door als ongeveer 80% het goed heeft. Anders doe ik het nog een keer m
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3, 4
-- Vwo: opdracht 3, 5, 6
+- Havo: opdracht 3, 4 en 5
+- Vwo: opdracht 4, 6 en 7
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Verzin zelf een machine en laat je buur hem testen.
 
 </div>
 
@@ -303,12 +303,12 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:44). Begin pas als controle 4 goed ging.
-Opdracht 1 (de even-oneven-machine) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 2.
-Tijdsindeling, 13 minuten met opstarten (1 minuut): havo opdracht 2 vijf minuten, 3a tot en met 3c vijf minuten, 4a alleen het plan twee minuten. Vwo: 3a tot en met 3c vijf minuten, 5a en 5b vier minuten, 6a drie minuten. Alles op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 7).
+Opdracht 2 (de even-oneven-machine) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 3.
+Tijdsindeling, 13 minuten met opstarten (1 minuut): havo opdracht 3 vijf minuten, 4a tot en met 4e vijf minuten, 5a twee minuten. Vwo: 4a tot en met 4e vijf minuten, 6a tot en met 6c vier minuten, 7a drie minuten. Alles op papier.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (zelf een machine verzinnen).
 Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "In welke fase zit je nu?".
-Wat niet af is, is huiswerk (zie lesplan). Opdracht 8 (Python met turing.py) is huiswerk en heeft een computer nodig.
-Gingen controle 3 en 4 slecht, dan doe ik opdracht 2 nog een keer klassikaal. Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2.
+Wat niet af is, is huiswerk (zie lesplan).
+Gingen controle 3 en 4 slecht, dan doe ik opdracht 3 klassikaal. Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3.
 Ik loop eerst langs wie bij controle 3 en 4 twijfelde.
 -->
 
@@ -337,5 +337,5 @@ layout: end
 Volgende les: het stopprobleem
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op G2.3. Opdracht 3c van het werkblad liet een machine zien die nooit stopt (hij loopt eeuwig naar rechts). "Kun je altijd van tevoren zien of een machine stopt?" Dat is de vraag van volgende week.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op G2.3. Opdracht 4 van het werkblad liet een machine zien die nooit stopt (hij loopt eeuwig naar rechts). "Kun je altijd van tevoren zien of een machine stopt?" Dat is de vraag van volgende week.
 -->

@@ -195,7 +195,7 @@ clicks: 1
 
 <!--
 CONTROLE 4 (0:21 tot 0:23). Doel 2. De klas houdt de wisbordjes tegelijk omhoog.
-Goed is C. Eén kaart bewijst niets: de gulzige regel kan toevallig goed zitten. In je bestand zie je het: de ene kaart 0%, de andere ruim 20%.
+Goed is C. Eén kaart bewijst niets: de gulzige regel kan toevallig goed zitten. In de bestanden zie je het: bij de rondreis is de ene kaart 3% langer, een andere 23%.
 Wie A of B kiest, concludeert uit één meting. Wie D kiest, doet hetzelfde de andere kant op.
 Ik zeg de les erachter: een meting is pas een bewijs als je hem op meer dan één geval doet, en nog steeds geen garantie voor alle gevallen. Daarom blijft "goed genoeg" een oordeel en geen wet. Dit komt terug in de eindopdracht.
 Heeft minder dan 80% het goed, dan leg ik kaart A en B van slide 10 naast elkaar: dezelfde regel, 0% en 20%.
@@ -205,14 +205,14 @@ Heeft minder dan 80% het goed, dan leg ik kaart A en B van slide 10 naast elkaar
 
 # Aan het werk: vier stappen
 
-1. Draai je bestand en meet
-2. Voorspel en zoek je grens
+1. Meet en voorspel
+2. Zoek je grens van een minuut
 3. Meet de gulzige regel op drie kaarten
 4. Vul je meetkaart in
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eerste twee minuten: geen hulp. Vast? Hulpkaart, dan je buur, dan ik.
+Eerste twee minuten: geen hulp. Vast? Eerst je buur, dan ik.
 
 </div>
 
@@ -220,7 +220,7 @@ Eerste twee minuten: geen hulp. Vast? Hulpkaart, dan je buur, dan ik.
 OPZET (0:23 tot 0:25). Ik zeg ook dat dit practicum meetelt voor het cijfer van thema G, samen met de eindopdracht (G2.5). Ik begin pas als controle 1 tot en met 4 goed gingen. Zo niet, dan herhaal ik stap 1 klassikaal op slide 3 of 6 en kort ik het practicum met twee minuten in.
 Tweetallen. Elk tweetal kiest een spoor: A is de rondreis (rondreis.py), B is de rugzak (rugzak.py). Ik zeg: "Spoor A als je graag met afstanden werkt, B als je graag met punten rekent. Het maakt niet uit."
 Het werkblad heeft per stap een tabel. Eén meetkaart per leerling: jullie meten samen, ieder vult zijn eigen kaart in.
-Ik zeg de zes punten van de instructie: wat (de vier stappen en je spoor), hoe (in een tweetal, de eerste twee minuten zonder hulp van mij), hoe lang (de timer, 20 minuten), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 2 af en geef opmerkingen, geen cijfer; de meetkaart neem je mee naar G2.5) en klaar (een vierde kaart of set meten).
+Ik zeg de zes punten van de instructie: wat (de vier stappen en je spoor), hoe (in een tweetal, de eerste twee minuten zonder hulp van mij), hoe lang (de timer, 20 minuten), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 2 af en geef opmerkingen, geen cijfer; de meetkaart neem je mee naar G2.5) en klaar (een vierde kaart of set meten).
 Stap 1 kost zes minuten, stap 2 vier, stap 3 zes, stap 4 vier. Wie op 0:35 nog bij stap 1 zit, slaat stap 2 en 3 niet over maar doet alleen de eerste regel.
 -->
 
@@ -238,7 +238,7 @@ Mijlpaal 1: de voorspelling klopt (stap 1 en 2). Een tweetal in de buurt tekent 
 Mijlpaal 2: de kwaliteit is gemeten (stap 3). Ik teken af, met één regelvraag aan elke leerling: "Wat betekent 0 procent op deze kaart?" of "Waarom meet je op drie kaarten?"
 Mijlpaal 3: de meetkaart is af (stap 4). Het buurtweetal tekent af. De meetkaart neem je mee naar de volgende les: het is je bewijs in de eindopdracht.
 Tijdbewaking: 0:30 "Je hebt je eerste tabel. Heb je voorspeld voordat je gemeten hebt?" 0:36 "Wie is bij stap 3?" 0:41 "Nog vier minuten. Vul je meetkaart in, ook als niet alles af is: schrijf op wat je niet weet."
-Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Wie bij een controle fout had, werkt de eerste minuten met mij aan stap 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan deze factor?". Haalbaar in 20 minuten: havo stap 1 tot en met 4 op het niveau van de werkbladlijnen "basis"; vwo doet stap 2b ook in de les; de grens van een dag (2c) en het aantal stappen van de gulzige regel (3c) zijn huiswerk.
+Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Wie bij een controle fout had, werkt de eerste minuten met mij aan stap 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan deze factor?". Haalbaar in 20 minuten: stap 1 tot en met 4. Havo mag stap 2c thuis afmaken; de vwo-delen (de grens van een dag, 2d tot en met 2f, en het aantal stappen, 3e en 3f) zijn huiswerk.
 -->
 
 ---

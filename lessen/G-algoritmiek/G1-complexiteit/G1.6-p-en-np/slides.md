@@ -230,7 +230,7 @@ Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
 Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
 Rij 3 is de vraag "is er een rugzak met minstens 500 punten?". Jij doet rij 4 alleen: de klas schrijft. Antwoord: een vraagteken: niet snel te controleren, voor zover bekend. "Is dit de kortste?" vraagt om alle andere rondreizen te vergelijken. "Is er een rondreis onder 900 km?" is de ja-nee-vorm die wel te controleren is. Ik wijs erop dat de kortste route van A naar B (B1.9) iets anders is en gewoon in P zit.
 Wie bij rij 4 NP kiest, ziet niet dat de vorm van de vraag telt. Dan ga ik terug naar slide 11.
-Heeft minder dan 80% het goed, dan doen we werkblad opdracht 1 samen, de eerste regel.
+Heeft minder dan 80% het goed, dan vullen we samen de tweede regel van werkblad opdracht 1 in.
 -->
 
 ---
@@ -289,7 +289,7 @@ Pas daarna gaat de klas zelfstandig werken.
 - Opdracht 1 voor iedereen
 - Basis: opdracht 2, verdieping: opdracht 3
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -301,9 +301,9 @@ Klaar? De opdracht van de andere route. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
-Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3a en 3b (5 minuten, de rest is ruimte om af te ronden).
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (de opdracht van de andere route).
-Opdracht 4 (Python) en 5 (verdieping) zijn huiswerk. Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan de eerste regel van opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3a tot en met 3c (6 minuten).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (de opdracht van de andere route).
+Opdracht 3d, 4 (Python) en 5 zijn huiswerk. Wie bij controle 3, 4 of 5 fout had, vult eerst met mij de tweede regel van opdracht 1 in. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---

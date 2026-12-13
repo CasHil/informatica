@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "hardop-denken-bij-een-gebruikerstest",
     "titel": "Hardop denken bij een gebruikerstest",
-    "intro": "Een maker ziet zijn eigen fouten niet meer, want hij weet hoe het programma werkt. Daarom laat je een echte gebruiker het programma proberen en vraag je haar hardop te zeggen wat ze denkt. De maker kijkt en zwijgt. Daan maakte met Yara het programma Kluslijst voor een gezin. Hij gebruikte het zelf tien keer en vindt het duidelijk. Nu probeert Ria, een moeder uit de doelgroep, het uit. Links zie je haar scherm, rechts wat ze zegt. Klik op **Volgende** en tel hoe vaak Ria vastloopt.",
+    "intro": "Daan maakte met Yara het programma Kluslijst en vindt het duidelijk. Nu probeert Ria, een moeder uit de doelgroep, het uit; Daan zwijgt. Klik op **Start** en **Volgende**, en tel hoe vaak Ria vastloopt.",
     "begrippen": [
       {
         "term": "Hardop denken",
@@ -12,7 +12,7 @@
       },
       {
         "term": "Doelgroep",
-        "uitleg": "De mensen voor wie het programma is gemaakt. Een test met iemand uit de doelgroep zegt meer dan een test met iemand die het programma al kent."
+        "uitleg": "De mensen voor wie het programma is. Een test met iemand uit de doelgroep zegt meer dan een test met iemand die het programma al kent."
       }
     ],
     "onderschriften": [
@@ -39,7 +39,7 @@
       },
       {
         "vraag": "Waarom moet Daan zwijgen en niet uitleggen?",
-        "antwoord": "Wil hij uitleggen, dan hoor je niet meer waar Ria zelf vastloopt. Een echte gebruiker heeft ook geen maker naast zich die alles uitlegt."
+        "antwoord": "Legt hij uit, dan zie je niet meer waar Ria zelf vastloopt. Een echte gebruiker heeft ook geen maker naast zich."
       },
       {
         "vraag": "Welk moment is volgens jou het ergst, en waarom?",
@@ -53,7 +53,7 @@
     "dia": 9,
     "slug": "van-notitie-naar-probleem",
     "titel": "Van notitie naar probleem",
-    "intro": "Tijdens een gebruikerstest schrijft de notulist op wat hij ziet en hoort. Dat is een waarneming en nog geen probleem. Om er iets mee te kunnen, werk je de waarneming uit tot een probleem met vaste delen. Hier zie je één notitie van een test van Kluslijst, een programma voor klussen per dag. Klik op **Volgende** en zie hoe elke vraag een stuk van het probleem opbouwt.",
+    "intro": "De notulist schreef op wat hij zag en hoorde tijdens een test van Kluslijst. Dat is een waarneming, nog geen probleem. Klik op **Start** en **Volgende** en zie hoe elke vraag een stuk van het probleem opbouwt.",
     "begrippen": [
       {
         "term": "Waarneming",
@@ -65,7 +65,7 @@
       },
       {
         "term": "Ernst",
-        "uitleg": "Een cijfer van 1 tot 4 voor hoe erg een probleem is, waarbij 4 het ergst is. Je bepaalt het met drie vragen: hoe vaak komt het voor, hoe erg is het, en kan de gebruiker het omzeilen?"
+        "uitleg": "Een cijfer van 1 tot 4 voor hoe erg een probleem is; 4 is het ergst. Je bepaalt het met drie vragen: hoe vaak, hoe erg, en kan de gebruiker het omzeilen?"
       }
     ],
     "opdrachten": [
@@ -79,21 +79,21 @@
       },
       {
         "vraag": "Waarom krijgt het probleem ernst 2 en geen 4?",
-        "antwoord": "Het komt elke keer voor dat iemand een klus toevoegt, maar het veroorzaakt weinig schade en je kunt het niet goed controleren. Het programma stopt er niet door."
+        "antwoord": "Het komt bij elke klus voor, maar de schade is klein: je kunt een verkeerde dag kiezen, en het programma stopt niet. Omzeilen gaat niet goed, want ook de lijst toont een getal."
       },
       {
         "vraag": "Wat is een goede verbetering, en waarom?",
         "antwoord": "Vraag naar ma, di, wo, do, vr, za of zo en toon de naam in de lijst. De gebruiker hoeft dan niet te raden welke dag 1 is."
       }
     ],
-    "kern": "Een notitie is een waarneming. Je maakt er een probleem van door op te schrijven wat de gebruiker deed, verwachtte en zag gebeuren, en door een vuistregel en een ernst erbij te zetten."
+    "kern": "Een notitie is een waarneming. Je maakt er een probleem van met wat de gebruiker deed, verwachtte en zag gebeuren, plus een vuistregel en een ernst."
   },
   {
     "component": "Sorteer",
     "dia": 15,
     "slug": "problemen-kiezen-binnen-de-tijd",
     "titel": "Problemen kiezen binnen de tijd",
-    "intro": "Na een gebruikerstest heb je meer problemen dan tijd. Dan kies je: eerst de ergste, en daarna wat nog in de beschikbare tijd past. Wat je niet oplost, schrijf je op als bekend gebrek, zodat het niet vergeten wordt. Je ziet vijf problemen uit een test met drie testers. Elk probleem heeft een ernst van 1 tot 4 en een aantal minuten om het te herstellen. De groep heeft 25 minuten. Klik op **Volgende** en kijk hoe de volgorde en de keuze ontstaan.",
+    "intro": "Vijf problemen uit een test met drie testers, elk met een ernst en het aantal minuten om het te herstellen. De groep heeft 25 minuten. Klik op **Start** en **Volgende** en kijk welke problemen de groep oplost.",
     "begrippen": [
       {
         "term": "Ernst",

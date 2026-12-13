@@ -298,7 +298,7 @@ Heeft minder dan 80% het goed, doe dan de lus samen op het bord, zin voor zin ui
 - Havo: opdracht 1, 2a en 2b
 - Vwo: opdracht 1 en 2
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -310,7 +310,7 @@ Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 3 en 2c voor havo zijn huiswerk) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 3, 2c en 2d zijn voor havo huiswerk) en klaar (opdracht 5).
 Opdracht 1 op papier (3 min). Opdracht 2 heeft een computer nodig, start-up telt mee.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe weet je dat je lus klopt?".
 -->

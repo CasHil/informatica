@@ -2,38 +2,36 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle gegevens op dit werkblad zijn verzonnen.
+Hoeveel van de 1000 scholen in de regio gebruiken de leerhulp-app?
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Aantal scholen (van de 1000 in de regio) dat de leerhulp-app gebruikt:
-
-| jaar | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| Jaar | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
-| scholen | 6 | 12 | 25 | 48 | 90 | 160 |
+| Scholen | 6 | 12 | 25 | 48 | 90 | 160 |
 
-## Opdracht 1: drie lijnen (huiswerk)
+## Opdracht 1: reken drie lijnen door (huiswerk)
 
-Lineair: elk jaar 70 erbij. Exponentieel: elk jaar 1,93 keer zoveel. Verzadiging: er is een grens van 400 en de lijn vlakt af.
+- **Lineair:** elk jaar komen er 70 bij.
+- **Exponentieel:** elk jaar 1,93 keer zoveel.
+- **Verzadiging:** de lijn vlakt af naar een grens van 400.
 
-**a.** Hoeveel scholen zijn het in 2031 volgens de lineaire lijn? En volgens de exponentiële (afronden op een geheel getal)?
+**a.** Hoeveel scholen zijn het in 2031 volgens de lineaire lijn? En volgens de exponentiële? Rond af op een heel getal.
 
-**b.** De verzadigingslijn geeft in 2031 ongeveer 389. Welke van de drie lijnen kan niet kloppen, en waarom?
+**b.** De verzadigingslijn geeft in 2031 ongeveer 389. Welke van de drie lijnen kan niet kloppen? Waarom niet?
 
-**c.** Noem bij elke lijn één ding dat waar moet zijn in de wereld (de aanname) om de lijn te laten kloppen.
+**c.** Wat moet er in de wereld waar zijn om elke lijn te laten kloppen? Schrijf bij elke lijn één aanname.
 
-## Opdracht 2: vier werelden voor een bezorgrobot
+## Opdracht 2: bedenk vier werelden voor een bezorgrobot
 
-Een bezorgrobot rijdt op de stoep en brengt pakketten rond. De robot is verzonnen.
+Stel: een bezorgrobot rijdt over de stoep en brengt pakketten rond. Maak **a**, of maak **b** als je een uitdaging wilt.
 
-**Basis.** De twee onzekerheden zijn gegeven: **(1)** Mogen robots op alle stoepen of alleen op aangewezen routes? **(2)** Blijven robots veilig rond kinderen en fietsers, of gebeuren er veel ongelukken? Vul het schema in. Geef elke wereld een naam en noem een winnaar en een verliezer.
+**a.** De twee onzekerheden zijn gegeven. **1** Mogen robots op alle stoepen, of alleen op aangewezen routes? **2** Blijven robots veilig rond kinderen en fietsers, of gebeuren er veel ongelukken? Vul het schema in. Geef elke wereld een naam en noem een winnaar en een verliezer.
 
 | | Robots veilig | Veel ongelukken |
 | --- | --- | --- |
 | **Overal op de stoep** | naam: ........ wint: ........ verliest: ........ | naam: ........ wint: ........ verliest: ........ |
 | **Alleen aangewezen routes** | naam: ........ wint: ........ verliest: ........ | naam: ........ wint: ........ verliest: ........ |
 
-**Verdieping.** Kies zelf twee onzekerheden uit deze vijf. Schrijf bij elke kandidaat of hij onzeker is (ja of nee) en of de invloed groot is (ja of nee). Vul daarna het schema in zoals bij de basis.
+**b.** Kies zelf twee onzekerheden uit deze vijf. Schrijf bij elke kandidaat of hij onzeker is (ja of nee) en of hij veel invloed heeft (ja of nee). Vul daarna een schema in zoals bij a.
 
 - (a) Wat een robot kost
 - (b) Of gemeenten de stoep openstellen
@@ -41,11 +39,11 @@ Een bezorgrobot rijdt op de stoep en brengt pakketten rond. De robot is verzonne
 - (d) Hoeveel pakketten mensen online bestellen
 - (e) De kleur van de robot
 
-## Opdracht 3: de kans op een scenario
+## Opdracht 3: reken de kans op een scenario uit
 
-Scenario "Robots overal". Elke kans geldt als de vorige schakel gebeurt. De percentages zijn schattingen.
+Het scenario "Robots overal" heeft vier schakels. Elke kans geldt als de schakel ervoor gebeurd is. De percentages zijn schattingen.
 
-| schakel | kans |
+| Schakel | Kans |
 | --- | --- |
 | 1 Gemeenten openen de stoep | 70% |
 | 2 Robots zijn goedkoper dan een bezorger | 60% |
@@ -56,13 +54,22 @@ Scenario "Robots overal". Elke kans geldt als de vorige schakel gebeurt. De perc
 
 **b.** Wat is de zwakste schakel? Wat gebeurt er met de kans als je schakel 4 weglaat? Is het verhaal dan sterk?
 
-**c.** Bedenk een signaal dat dit scenario ("Robots overal") scheidt van "Alleen aangewezen routes". Geef een getal of gebeurtenis, een plek en een moment.
+**c.** (verdieping) Bedenk een signaal dat "Robots overal" scheidt van "Alleen aangewezen routes": het komt in het ene scenario voor en in het andere niet. Geef een getal of gebeurtenis, een plek en een moment.
 
-## Opdracht 4: een onderbouwing schrijven (extra)
+## Opdracht 4: schrijf een onderbouwing (extra)
 
-Kies een van je vier werelden uit opdracht 2. Schrijf zes zinnen: (1) de naam, (2) de twee aannames, (3) de schakels met kansen, (4) de kans op het geheel, (5) de zwakste schakel, (6) je scheidende signaal.
+Kies een van je vier werelden uit opdracht 2. Schrijf zes zinnen:
 
-## Opdracht 5: Python (verdieping, huiswerk, computer)
+1. de naam;
+2. de twee aannames;
+3. de schakels met hun kansen;
+4. de kans op het hele verhaal;
+5. de zwakste schakel;
+6. een signaal dat dit scenario scheidt van een ander.
+
+## Opdracht 5: reken het na met Python (verdieping, huiswerk)
+
+Je hebt een computer met Python nodig.
 
 ```python
 import math
@@ -81,8 +88,8 @@ for p in [0.9, 0.8, 0.7, 0.9]:
 print(round(kans * 100))
 ```
 
-**a.** (traceren) Voorspel de uitvoer van de laatste regel (de kans) zonder de code uit te voeren.
+**a.** Voorspel zonder de code uit te voeren wat de laatste regel afdrukt (de kans).
 
-**b.** (uitleggen) Voer uit en schrijf de uitvoer op. Welke regel in de uitvoer is onmogelijk, en waarom?
+**b.** Voer de code uit en schrijf de uitvoer op. Welk getal in de uitvoer is onmogelijk, en waarom?
 
-**c.** (schrijven) Verander de lijst met kansen naar de schakels van opdracht 3 en voer uit. Wat is het resultaat?
+**c.** Zet in de lijst met kansen de schakels van opdracht 3 en voer de code opnieuw uit. Wat is de uitkomst?

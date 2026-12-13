@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "ontwerpkeuzes-tellen",
     "titel": "Ontwerpkeuzes tellen",
-    "intro": "Alles op het scherm van een app is door een ontwerper bedacht, tot de grootte van een knop toe. Dat zijn ontwerpkeuzes. Ook wat er niet staat, is een keuze. Als je een app wilt begrijpen, begin je met die keuzes te tellen. Dit is het beginscherm van Flitsfilm, een verzonnen app met korte filmpjes. Tel eerst zelf hoeveel keuzes je ziet. Klik daarna op **Volgende**: bij elke stap komt er een nummer bij een keuze, en rechts staat welke.",
+    "intro": "Alles op het scherm van een app is een ontwerpkeuze, en ook wat er niet staat is een keuze. Dit is het beginscherm van Flitsfilm, een app met korte filmpjes. Tel eerst zelf hoeveel keuzes je ziet en klik dan op **Volgende**: bij elke stap komt er een nummer bij een keuze.",
     "begrippen": [
       {
         "term": "Ontwerpkeuze",
@@ -32,7 +32,7 @@
     "dia": 9,
     "slug": "keuze-effect-en-voor-wie",
     "titel": "Keuze, effect en voor wie",
-    "intro": "Je kunt elke ontwerpkeuze ontleden in drie delen: wat is de keuze, wat doet die met de gebruiker (het effect) en voor wie is het goed? Zo zie je dat een keuze niet altijd voor de gebruiker is. Hier ontleed je één keuze van Flitsfilm, een verzonnen app met korte filmpjes. Voorspel elk deel voordat je op **Volgende** klikt.",
+    "intro": "Je ontleedt een ontwerpkeuze in drie delen: wat is de keuze, wat is het effect en voor wie is het goed? Hier ontleed je één keuze van Flitsfilm, een app met korte filmpjes. Voorspel elk deel voordat je op **Volgende** klikt.",
     "begrippen": [
       {
         "term": "Ontwerpkeuze",
@@ -70,7 +70,7 @@
     "dia": 12,
     "slug": "verwacht-effect-en-meetteken",
     "titel": "Verwacht effect en meetteken",
-    "intro": "Wat een ontwerpkeuze met mensen doet, weet je pas zeker als je het meet. Tot dan is het een verwachting. Je ontleedt het hartje met een teller bij een filmpje van Flitsfilm, een verzonnen app. Na de keuze, het effect en voor wie, komt er een vierde rij: het meetteken, waarmee je kunt controleren of je verwachting klopt. Klik op **Volgende** voor de volgende rij.",
+    "intro": "Wat een ontwerpkeuze doet, weet je pas zeker als je het meet; tot dan is het een verwachting. Je ontleedt het hartje met een teller bij een filmpje van Flitsfilm, met als vierde rij het meetteken: wat je telt om je verwachting te controleren. Klik op **Volgende** voor de volgende rij.",
     "begrippen": [
       {
         "term": "Meetteken",

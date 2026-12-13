@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "de-instructie-spring0",
     "titel": "De instructie SPRING0",
-    "intro": "Een machine voert instructies na elkaar uit. Met een sprong kan hij ergens anders verdergaan, en met een voorwaardelijke sprong kiest hij op grond van een getal. Dat doet **SPRING0 n**: als het werkvakje **A** nul is, wordt de teller n, en anders gaat de machine gewoon door. De tabel toont de tien instructies die de machine al kende. Klik op **Volgende** om de nieuwe instructie te zien.",
+    "intro": "Met een sprong gaat de machine ergens anders verder. **SPRING0 n** springt alleen als **A** nul is: dan wordt de teller n, en anders gaat de machine gewoon door. Klik op **Volgende** om de nieuwe instructie op de kaart te zien.",
     "begrippen": [
       {
         "term": "Teller",
@@ -24,9 +24,9 @@
       }
     ],
     "onderschriften": [
-      "De tien instructies die al bestonden. De teller wijst steeds de volgende instructie aan; met SPRING n verspring je naar cel n. Elke instructie is een getal: het eerste cijfer is de soort, de rest is het celnummer of het getal.",
+      "De tien instructies die de machine al kende. Met SPRING n gaat de machine verder in cel n. De laatste twee cijfers van een getal zijn de operand, wat ervoor staat is de opcode.",
       "De nieuwe instructie, SPRING0 n: als A nul is, wordt de teller n. Is A niet nul, dan gaat de machine gewoon naar de volgende cel. Zo kan een programma kiezen.",
-      "Het getal 1008 lees je als instructiesoort 10 en celnummer 08: `SPRING0 8`. Een lus kan hiermee stoppen als het aantal 0 is."
+      "1008 lees je als opcode 10 en operand 08: `SPRING0 8`. Hiermee kan een lus stoppen als het aantal 0 is."
     ],
     "opdrachten": [
       {
@@ -39,21 +39,21 @@
       },
       {
         "vraag": "Hoe schrijf je `SPRING0 12` als getal?",
-        "antwoord": "1012: soort 10 en celnummer 12."
+        "antwoord": "1012: opcode 10 en operand 12."
       }
     ],
-    "kern": "SPRING0 n springt alleen als A nul is. Daardoor kan een programma een keuze maken en een lus laten stoppen."
+    "kern": "SPRING0 n springt alleen als A nul is. Zo kan een programma kiezen en een lus laten stoppen."
   },
   {
     "component": "Machine",
     "dia": 5,
     "slug": "een-lus-die-nooit-stopt",
     "titel": "Een lus die nooit stopt",
-    "intro": "Een programma kan steeds hetzelfde stuk herhalen: een lus. Dit programma moet 2 keer 4 uitrekenen door steeds 4 bij de uitkomst op te tellen en het aantal met 1 te verlagen. Maar er zit een gat in: cel 1 doet niets, dus er is geen manier om te stoppen. Klik op **Volgende**: elke klik is één ronde. Bovenin zie je de **teller**, de instructie en A. Onder het plaatje staat wat er na elke ronde in **aantal** (cel 13) en **uitkomst** (cel 12) staat.",
+    "intro": "Dit programma moet 2 keer 4 uitrekenen door steeds 4 bij de uitkomst op te tellen en het aantal met 1 te verlagen. In cel 1 staat `TEL #0`, en dat doet niets: er is dus niets dat de lus laat stoppen. Elke klik op **Volgende** is één ronde; kijk naar **aantal** (cel 13) en **uitkomst** (cel 12).",
     "opdrachten": [
       {
         "vraag": "Na twee rondes is aantal 0, maar de lus gaat nog door. Hoe komt dat?",
-        "antwoord": "Niets in het programma kijkt of aantal 0 is. Cel 1 (`TEL #0`) doet niets. Het programma loopt dus verder door, en aantal wordt negatief."
+        "antwoord": "Niets in het programma kijkt of het aantal 0 is, want cel 1 (`TEL #0`) doet niets. De lus loopt door en het aantal wordt negatief."
       },
       {
         "vraag": "Welke instructie zou in cel 1 moeten staan om de lus te laten stoppen?",
@@ -65,7 +65,7 @@
       }
     ],
     "stappenMax": 5,
-    "kern": "Een lus heeft een test nodig die zegt wanneer hij stopt. Zonder test blijft het programma eindeloos herhalen.",
+    "kern": "Een lus heeft een test nodig die zegt wanneer hij stopt. Zonder test herhaalt het programma eindeloos.",
     "begrippen": [
       {
         "term": "Lus",
@@ -94,7 +94,7 @@
     "dia": 9,
     "slug": "een-lus-in-machinetaal",
     "titel": "Een lus in machinetaal",
-    "intro": "Hier rekent een lus 2 keer 4 uit: steeds 4 bij de uitkomst optellen en het aantal met 1 verlagen, tot het aantal 0 is. In cel 1 staat nu `SPRING0 8`: als A nul is, springt de teller naar cel 8 (`STOP`). Bovenaan zie je de **teller**, de **instructie** en **A**. Onder de cellen 12 tot en met 15 staan hun namen. Klik op **Volgende**: elke klik is één instructie. Onder het plaatje staat wat er gebeurt.",
+    "intro": "Nu staat in cel 1 `SPRING0 8`: als A nul is, springt de teller naar cel 8, waar `STOP` staat. De lus rekent 2 keer 4 uit. Elke klik op **Volgende** is één instructie.",
     "instellingen": {
       "toon": {
         "label": "Hoe zie je de instructies?",
@@ -120,11 +120,11 @@
         "antwoord": "De lus doet geen enkele ronde. `LAAD 13` zet 0 in A, `SPRING0 8` springt meteen naar STOP en de uitkomst blijft 0."
       },
       {
-        "vraag": "Wat is de uitkomst als je vooraf aantal 3 en getal 5 zou kiezen?",
+        "vraag": "Stel dat het aantal 3 is en het getal 5. Wat wordt de uitkomst?",
         "antwoord": "15: drie rondes, elke ronde komt er 5 bij."
       }
     ],
-    "kern": "Een lus telt af tot nul en springt dan weg met SPRING0. Elke ronde doet dezelfde instructies, met andere waarden in de cellen.",
+    "kern": "Een lus telt af tot nul en springt dan weg met SPRING0. Elke ronde voert dezelfde instructies uit, met andere getallen in de cellen.",
     "begrippen": [
       {
         "term": "Lus",
@@ -153,7 +153,7 @@
     "dia": 10,
     "slug": "de-vier-delen-van-een-lus",
     "titel": "De vier delen van een lus",
-    "intro": "Een lus bestaat uit vier delen: een **test** (moet het nog een keer?), **aftellen**, het eigenlijke **werk** en de sprong **terug** naar het begin. Links staat de lus in machinetaal, met links het celnummer en het getal van elke instructie. Rechts staat dezelfde lus in Python. Klik op **Volgende**: bij elke klik kleurt een deel in beide talen tegelijk. Onder het plaatje staat wat dat deel doet.",
+    "intro": "Een lus heeft vier delen: een **test** (nog een keer?), **aftellen**, het **werk** en de sprong **terug**. Links staat de lus in machinetaal, rechts dezelfde lus in Python. Bij elke klik op **Volgende** licht één deel op, in allebei tegelijk.",
     "opdrachten": [
       {
         "vraag": "Welke twee regels van de lus in machinetaal horen bij de ene Python-regel `while aantal != 0:`?",
@@ -161,14 +161,14 @@
       },
       {
         "vraag": "Wat is het enige deel dat je in Python niet ziet staan, en waarom?",
-        "antwoord": "Het deel terug. Een `while` springt vanzelf terug naar het begin, in machinetaal moet je dat zelf doen met `SPRING 0`."
+        "antwoord": "Het deel terug. Een `while` springt vanzelf terug naar het begin; in machinetaal doe je dat zelf met `SPRING 0`."
       },
       {
-        "vraag": "Welk deel doet het eigenlijke werk, en wat zou je veranderen om op te tellen met 7 in plaats van 4?",
+        "vraag": "Welk deel doet het werk? En wat verander je om steeds 7 op te tellen in plaats van 4?",
         "antwoord": "Het deel werk: `TEL 15` met cel 15 die 4 bevat. Zet je 7 in cel 15, dan telt de lus 7 op in elke ronde."
       }
     ],
-    "kern": "Elke lus heeft vier delen: test, aftellen, werk en terug. In machinetaal schrijf je ze allemaal uit, in Python zorgt `while` voor de test en de sprong terug.",
+    "kern": "Elke lus heeft vier delen: test, aftellen, werk en terug. In machinetaal schrijf je ze allemaal uit; in Python doet `while` de test en de sprong terug.",
     "begrippen": [
       {
         "term": "Lus",
@@ -184,7 +184,7 @@
       }
     ],
     "onderschriften": [
-      "Links dezelfde lus in machinetaal, rechts in Python. Cel 12 is de uitkomst, cel 13 is het aantal, cel 14 het getal 1 en cel 15 het getal dat steeds wordt opgeteld. Nog niets is gekleurd.",
+      "Links de lus in machinetaal, rechts in Python. Cel 12 is de uitkomst, cel 13 het aantal, cel 14 het getal 1 en cel 15 het getal dat steeds wordt opgeteld.",
       "Het deel **test**: `LAAD 13` haalt het aantal in A en `SPRING0 8` springt naar STOP als dat 0 is. In Python is dit de regel `while aantal != 0:`.",
       "Het deel **aftellen**: `AFTREK 14` haalt 1 van A af en `BEWAAR 13` zet het nieuwe aantal terug in cel 13. In Python: `aantal = aantal - 1`.",
       "Het deel **werk**: `LAAD 12`, `TEL 15` en `BEWAAR 12` tellen het getal bij de uitkomst op. In Python: `uitkomst = uitkomst + getal`.",
@@ -196,7 +196,7 @@
     "dia": 13,
     "slug": "een-programma-dat-zichzelf-overschrijft",
     "titel": "Een programma dat zichzelf overschrijft",
-    "intro": "Programma en gegevens staan in hetzelfde geheugen. Schrijft een instructie per ongeluk naar een cel van het programma, dan verandert het programma zelf. Dit is het productprogramma met één fout: de eerste `BEWAAR 12` is `BEWAAR 7` geworden. Klik op **Volgende** en volg het programma tot het misgaat. Let op de donkere cellen: dat is het programma. Onder het plaatje staat wat er gebeurt.",
+    "intro": "Dit is het productprogramma met één fout: in cel 6 staat `BEWAAR 7` in plaats van `BEWAAR 12`. De donkere cellen zijn het programma. Klik op **Volgende** en volg het programma tot het misgaat.",
     "opdrachten": [
       {
         "vraag": "Welke cel wordt overschreven, en welke instructie stond daar?",
@@ -208,7 +208,7 @@
       },
       {
         "vraag": "Hoe voorkom je zo'n fout in je eigen programma?",
-        "antwoord": "Controleer bij elke `BEWAAR n` dat n een cel is voor gegevens en niet een cel van het programma."
+        "antwoord": "Controleer bij elke `BEWAAR n` dat n een cel voor gegevens is, en geen cel van het programma."
       }
     ],
     "kern": "Programma en gegevens delen één geheugen. Schrijf je naar een cel van het programma, dan overschrijf je een instructie.",
@@ -236,7 +236,7 @@
     "dia": 12,
     "slug": "programma-en-gegevens-in-een-geheugen",
     "titel": "Programma en gegevens in één geheugen",
-    "intro": "In een computer staan het programma en de gegevens in hetzelfde geheugen. Het geheugen bestaat uit cellen met elk een nummer, het adres, en in elke cel staat een getal. Ook een instructie is een getal: de eerste cijfers zeggen wat de machine doet en de laatste twee zeggen met welke cel. Hier zie je het geheugen van een kleine oefenmachine met 20 cellen, met een programma dat 4 keer 2 uitrekent. De kleuren (zie de legenda) laten zien wat de programmeur in welke cel heeft gezet. Er is hier niets om op te klikken: kijk goed en doe de opdrachten.",
+    "intro": "Het programma en de gegevens staan in hetzelfde geheugen, en in elke cel staat een getal. De legenda laat zien wat de programmeur in welke cel heeft gezet. Hier hoef je niet te klikken: kijk goed en maak de opdrachten.",
     "begrippen": [
       {
         "term": "Instructie als getal",
@@ -258,10 +258,10 @@
       },
       {
         "vraag": "Cel 0 toont 113. Wat betekent dat?",
-        "antwoord": "LAAD 13: de machine haalt het getal uit cel 13 (het aantal) in de rekenplek A."
+        "antwoord": "`LAAD 13`: de machine haalt het getal uit cel 13 (het aantal) in A."
       },
       {
-        "vraag": "De machine kan een getal uit een gegevenscel ook als instructie lezen. Waarom is dat mogelijk?",
+        "vraag": "Waarom kan de machine een getal uit een gegevenscel ook als instructie lezen?",
         "antwoord": "Elke cel bevat gewoon een getal. De machine heeft geen apart soort cel voor instructies en voor gegevens. De programmeur bepaalt waar wat staat."
       },
       {

@@ -2,15 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 De vuistregelkaart staat op de achterkant. Je mag hem bij elke opdracht gebruiken.
 
-## Opdracht 1: sorteer de tien problemen (tijdens de les)
+## Opdracht 1: welke problemen lijken op elkaar?
 
-Dit zijn de problemen uit de drie voorbeelden van vorige les. Maak met je buurman of buurvrouw groepjes van problemen die op elkaar lijken. Je bepaalt zelf hoeveel groepjes. Geef elk groepje een naam.
+Dit zijn de problemen uit de drie voorbeelden van vorige les.
 
-| Letter | Probleem |
+| letter | probleem |
 | --- | --- |
 | A | Je tikt op Verzenden. Niets gebeurt. |
 | B | Twee gelijke kruisjes doen iets anders. |
@@ -23,7 +21,9 @@ Dit zijn de problemen uit de drie voorbeelden van vorige les. Maak met je buurma
 | I | Het formulier laat elke datum toe. |
 | J | Elke keer vier tikken, ook als expert. |
 
-Mijn groepjes (naam, en de letters die erbij horen):
+**a.** Maak met je buur groepjes van problemen die op elkaar lijken. Hoeveel groepjes, bepaal je zelf.
+
+**b.** Geef elk groepje een naam. Schrijf de naam en de letters op.
 
 1. ......................................................................
 2. ......................................................................
@@ -31,19 +31,19 @@ Mijn groepjes (naam, en de letters die erbij horen):
 4. ......................................................................
 5. ......................................................................
 
-## Opdracht 2: noteer tijdens de rondes
+## Opdracht 2: welke regel kiest de klas?
 
-Schrijf bij elk probleem het nummer van de vuistregel die de klas kiest. De letters zijn die van opdracht 1.
+Schrijf bij elk probleem van opdracht 1 het nummer van de vuistregel die de klas kiest.
 
-| Letter | A | B | C | D | E | F | G | H | I | J |
+| letter | A | B | C | D | E | F | G | H | I | J |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Regel | | | | | | | | | | |
+| regel | | | | | | | | | | |
 
-## Opdracht 3: zes nieuwe problemen (havo en vwo, in de les)
+## Opdracht 3: zes nieuwe problemen
 
-Schrijf bij elk probleem het nummer van de regel. Havo: schrijf er ook een korte reden bij. Vwo: het nummer is genoeg. Past een probleem ook onder een tweede regel, schrijf die er dan bij.
+Schrijf bij elk probleem het nummer van de regel. Past het ook onder een tweede regel? Schrijf die er dan bij. Op havo schrijf je er ook een korte reden bij.
 
-| Probleem | Regel | Reden (havo) |
+| probleem | regel | reden (havo) |
 | --- | --- | --- |
 | **a.** Een wasmachine toont na Start geen lampje en geeft geen geluid. Je weet niet of hij loopt. | | |
 | **b.** In een tekstverwerker wis je per ongeluk een zin. Er is geen knop om dat ongedaan te maken. | | |
@@ -52,29 +52,35 @@ Schrijf bij elk probleem het nummer van de regel. Havo: schrijf er ook een korte
 | **e.** Een routeplanner antwoordt: "Geen resultaat (code 404-B)". | | |
 | **f.** Een kantine-app vraagt je bestelnummer van gisteren, dat nergens meer te zien is. | | |
 
-## Opdracht 4: een eigen voorbeeld (havo in de les, vwo huiswerk)
+## Opdracht 4: bedenk een fout die je kunt voorkomen
 
-**a.** Bedenk een eigen voorbeeld bij regel 5 (Voorkom fouten): een ontwerp waar je makkelijk een fout kunt maken. Beschrijf het probleem in drie delen (wat deed ik, wat verwachtte ik, wat gebeurde er).
+**a.** Bedenk een ontwerp waarin je makkelijk een fout maakt (regel 5, Voorkom fouten). Beschrijf het probleem in drie delen: wat deed ik, wat verwachtte ik, wat gebeurde er?
 
 **b.** Bedenk een verbetering waardoor de fout niet meer kan, of waardoor het ontwerp eerst om bevestiging vraagt.
 
 **c.** Klaar? Bedenk bij probleem a en probleem e van opdracht 3 elk een verbetering in één zin.
 
-## Opdracht 5: twee regels botsen (vwo in de les, havo huiswerk)
+## Opdracht 5: als twee regels botsen (vwo)
 
-Een ontwerper zet bij elke actie een vraag: "Weet je het zeker?"
+Een ontwerper zet bij elke actie de vraag: "Weet je het zeker?"
 
-**a.** Welke regel volgt hij daarmee, en welke regel wordt er door geschaad? Gebruik nummers.
+**a.** Welke regel volgt hij daarmee? En welke regels komen daardoor in het gedrang? Gebruik de nummers.
 
-**b.** Je kiest voor twee situaties wel of geen vraag: (i) het verwijderen van je hele account, (ii) het openen van een bericht. Leg bij elk uit wat je kiest en waarom.
+**b.** Zet je die vraag bij het verwijderen van je hele account? Leg uit waarom.
 
-**c.** Noem een tweede paar regels dat kan botsen, met een voorbeeld.
+**c.** Zet je die vraag bij het openen van een bericht? Leg uit waarom.
 
-## Opdracht 6: zoek in je omgeving (huiswerk, ongeveer 10 minuten)
+**d.** Noem een ander paar regels dat kan botsen. Geef een voorbeeld.
 
-Kies een interface uit je omgeving: een automaat, een app, een website van school (geen merknamen nodig). Zoek drie problemen. Schrijf bij elk probleem in drie delen wat er gebeurt en noem de regel.
+## Opdracht 6: zoek drie problemen in je omgeving
 
-| Probleem in drie delen | Regel |
+Kies een interface uit je omgeving: een automaat, een app of de website van school.
+
+**a.** Zoek drie problemen. Beschrijf elk probleem in drie delen.
+
+**b.** Schrijf bij elk probleem de regel.
+
+| probleem in drie delen | regel |
 | --- | --- |
 | 1. | |
 | 2. | |

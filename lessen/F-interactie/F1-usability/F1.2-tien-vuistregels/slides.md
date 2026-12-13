@@ -226,18 +226,18 @@ Ik vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieu
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 3, dan havo 4 of vwo 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 6. Ik kijk mee.
+- Havo: opdracht 3 en 4
+- Vwo: opdracht 3 en 5
+- Vast? Kijk op de kaart, dan je buur, dan ik
+- Klaar? Begin aan opdracht 6
 
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 1 tot en met 3 goed gingen. Zo niet, doe dan eerst opdracht 3a en 3b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
-Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 1, 2 of 3 onder de balk zat, werkt eerst met mij aan opdracht 3a en 3b. Ik vraag "Hoe weet je dat het deze regel is en niet de regel ernaast?".
-Havo: opdracht 3a tot en met 3f (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3 (6 minuten, alleen het nummer) en opdracht 5 (6 minuten). Elk 1 minuut overgang. De rest is huiswerk.
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 1 tot en met 3 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 1, 2 of 3 onder de 80% bleef, werkt eerst met mij aan probleem a en b van opdracht 3. Ik vraag "Hoe weet je dat het deze regel is en niet de regel ernaast?".
+Havo: opdracht 3 met reden (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3, alleen het nummer (6 minuten), en opdracht 5 (6 minuten). Huiswerk: opdracht 6 voor iedereen, havo ook opdracht 5 en vwo ook opdracht 4.
 -->
 
 ---

@@ -3,7 +3,7 @@
     "component": "Opzegdemo",
     "slug": "opzeggen-moeilijk-maken",
     "titel": "Opzeggen moeilijk maken",
-    "intro": "Je meldt je in een paar tikken aan voor een abonnement. Opzeggen zou ook makkelijk moeten zijn. Maar sommige apps maken het opzeggen met opzet lang en lastig, zodat je blijft. Sportvos (verzonnen) is een app voor trainingen. Links zie je hoe je je aanmeldt, rechts hoe je opzegt. Boven elk scherm staat het aantal schermen tot nu toe. Klik op **Volgende**: eerst loopt het aanmelden, daarna het opzeggen. Let op wat elk scherm met je doet.",
+    "intro": "Sommige apps maken opzeggen met opzet lang en lastig, zodat je blijft. Bij de trainingsapp Sportvos zie je links het aanmelden en rechts het opzeggen, met boven elk scherm het aantal schermen tot nu toe. Klik op **Volgende** en let op wat elk scherm met je doet.",
     "begrippen": [
       {
         "term": "Abonnement",
@@ -52,7 +52,7 @@
     "component": "Hotelkaart",
     "slug": "valse-haast",
     "titel": "Valse haast",
-    "intro": "Op sommige sites staat een klok of de tekst Nog maar 1 kamer. Dat moet je haast geven. Soms klopt dat, soms is het verzonnen. Dit is de boekpagina van een verzonnen hotel op de site Reisbeer. Links zie je de pagina met Nog maar 1 kamer! en een klok. Rechts staan drie vragen die je jezelf kunt stellen. Ga met **Volgende** door de vragen. De vierde stap controleert of de haast echt is.",
+    "intro": "Een klok of de tekst Nog maar 1 kamer moet je haast geven, en dat klopt niet altijd. Links zie je de boekpagina van hotel Duinroos op de site Reisbeer, rechts drie vragen die je jezelf kunt stellen. Ga met **Volgende** door de vragen; de vierde stap controleert of de haast echt is.",
     "opdrachten": [
       {
         "vraag": "Kijk eerst naar de pagina. Wat voel je? Beantwoord dan de drie vragen met **Volgende**.",
@@ -60,7 +60,7 @@
       },
       {
         "vraag": "Stap 4: hoe weet je of de haast klopt?",
-        "antwoord": "Laad de pagina opnieuw. Staat de klok weer op 04:59, dan is de haast verzonnen. Het is dan geen aanbieding maar misleiding."
+        "antwoord": "Laad de pagina opnieuw. Staat de klok weer op 04:59, dan is de haast nep. Het is dan geen aanbieding maar misleiding."
       },
       {
         "vraag": "Waarom is stap 4 een extra controle die de eerste drie vragen niet geven?",
@@ -73,7 +73,7 @@
     "component": "Patronen",
     "slug": "misleidend-ontwerp",
     "titel": "Misleidend ontwerp",
-    "intro": "Misleidend ontwerp is ontwerp dat je een kant op duwt die goed is voor het bedrijf en niet voor jou. Je ziet het in drie soorten: moeite, druk en verstopt. Bij elke soort hoort één voorbeeld uit een verzonnen app en het effect op de gebruiker: wat die doet, voelt of denkt. Voorspel steeds het effect voordat je op **Volgende** klikt.",
+    "intro": "Misleidend ontwerp duwt je een kant op die goed is voor het bedrijf en niet voor jou. Er zijn drie soorten: moeite, druk en verstopt, elk met een voorbeeld en het effect op wat je doet, voelt of denkt. Voorspel steeds het effect voordat je op **Volgende** klikt.",
     "begrippen": [
       {
         "term": "Effect (doen, voelen, denken)",
@@ -101,7 +101,7 @@
     "slug": "trucs-bij-het-afrekenen",
     "titel": "Trucs bij het afrekenen",
     "stappen": 0,
-    "intro": "Sommige afrekenschermen zijn zo gemaakt dat je meer betaalt of meer weggeeft dan je wilde. Zulke trucs heten misleidend ontwerp (dark patterns). Hier zie je één afrekenscherm voor een concertkaartje met drie trucs. Zet ze met de vakjes bovenaan aan of uit en zie wat er verandert. Onder het scherm staat wat je echt betaalt. Het vakje voor de verzekering werkt zelf ook.",
+    "intro": "Sommige afrekenschermen laten je meer betalen dan je wilde; zulke trucs heten misleidend ontwerp (dark patterns). Dit afrekenscherm voor een concertkaartje heeft drie trucs die je met de vakjes bovenaan aan of uit zet. Onder het scherm staat wat je echt betaalt, en het vakje voor de verzekering werkt zelf ook.",
     "begrippen": [
       {
         "term": "Vooraf aangevinkt",

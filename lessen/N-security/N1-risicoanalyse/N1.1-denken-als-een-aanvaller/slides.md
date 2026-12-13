@@ -14,7 +14,7 @@ Security
 <!--
 Les N1.1, eerste les van keuzethema N. Vorige les in de kern: E2.3 (en F4.2 voor de mens). Volgende les: N1.2 (vertrouwelijk, kloppend, beschikbaar).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.1 (één per leerling), exit-tickets.
-Ik zeg bij de start: alles in dit thema is verzonnen en defensief. We leren wat er mis kan gaan om het te voorkomen.
+Ik zeg bij de start: alle systemen in dit thema zijn bedacht voor de les, en we werken defensief. We leren wat er mis kan gaan om het te voorkomen.
 -->
 
 ---
@@ -344,7 +344,7 @@ clicks: 5
 />
 
 <!--
-VOORDOEN (0:25 tot 0:31), hardop denken. Ik doe de aanvallersblik: drie vragen, steeds in dezelfde volgorde. Alles is verzonnen.
+VOORDOEN (0:25 tot 0:31), hardop denken. Ik doe de aanvallersblik: drie vragen, steeds in dezelfde volgorde. Het portaal is bedacht voor de les.
 Klik 1: "Eerst de buit. Wat is hier waardevol? De cijfers. En waar zit het? In de cijferlijst."
 Klik 2: "Wie wil dat hebben, en waarom? Een leerling die een hoger cijfer wil. Dat is mijn aanvaller en zijn motief."
 Klik 3: "Waar is de zwakste plek? Niet het portaal zelf. Docenten gebruiken overal hetzelfde wachtwoord. Als dat uitlekt, is dat een kwetsbaarheid, ook al is het portaal prima."
@@ -370,7 +370,7 @@ Hou je bordje omhoog. Ik loop langs.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 3. Werkblad opdracht 1.
-Ik doe: de eerste rij van de tabel op het bord (buit: de camerabeelden; aanvaller: een nieuwsgierige buurman, motief: nieuwsgierigheid; zwakke plek: een standaardwachtwoord dat niemand wijzigt).
+Ik doe: de eerste rij van de tabel, die al op het werkblad staat (buit: de camerabeelden; aanvaller: een nieuwsgierige buurman, motief: nieuwsgierigheid; zwakke plek: een standaardwachtwoord dat niemand wijzigt).
 Wij doen: rij 2, en de klas zegt wat ik moet invullen. Jij doet: alleen, op het wisbordje: één activum en één kwetsbaarheid van de deurbel (ca. 2 minuten).
 Dan klik ik: de bordjes gaan omhoog, ik loop langs en kies twee goede en één fout voorbeeld uit.
 Goed: activum = camerabeelden, wie er thuis is, het bellen zelf; kwetsbaarheid = een standaardwachtwoord, een app die beelden ongecodeerd verstuurt.
@@ -385,7 +385,7 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b (ingevuld voorbeeld) same
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -397,7 +397,7 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (kantine-app, 6 minuten) en 3 (oppervlak tellen en verkleinen, 4 minuten). Vwo: opdracht 2 (5 minuten) en 5 (afwegen, 5 minuten).
 Opdracht 4 (Python) is huiswerk voor iedereen.

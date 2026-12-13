@@ -1,34 +1,38 @@
 # Antwoorden O2.4: Twee versies vergelijken
 
-Alle toevalskansen zijn exact uitgerekend met de hypergeometrische verdeling (alle verdelingen van de geslaagden over A en B) en met `schudtest.py` gecontroleerd. De uitvoer van een leerling wijkt per run iets af: de schudtest met 1000 rondes heeft een spreiding van ongeveer 0,5 procentpunt rond de exacte waarde bij 2%, en ongeveer 1 procentpunt bij 10 tot 20%. Een uitvoer binnen 0,03 van het antwoord is goed als de conclusie hetzelfde is. Alle uitkomsten hieronder liggen ver van de grens van 5%.
+Alle toevalskansen zijn exact uitgerekend (hypergeometrische verdeling) en met de schudtest gecontroleerd. De uitvoer van een leerling wijkt per keer iets af. Een uitvoer binnen 0,03 van het antwoord is goed, als de conclusie hetzelfde is.
 
 ## Opdracht 1
 
-(T1) Eigen uitkomsten. Voor de klas verwacht je: ongeveer de helft van de tweetallen heeft B min A van +2 of meer of −2 of minder (48%), en ongeveer een kwart heeft +2 of meer (24%). Bij een kleine klas kan het afwijken; dat is het punt.
+**a.** (T1) Eigen uitkomsten.
+
+**b.** (T1) Verwacht: ongeveer een kwart van de tweetallen heeft +2 of meer (exact 23,8%), en ongeveer de helft een verschil van 2 of meer in een van beide richtingen (47,6%). In een kleine klas kan het afwijken.
 
 ## Opdracht 2
 
-(T1) | | per versie | A gelukt | B gelukt | B min A | toevalskans exact | uitvoer (verwacht) | conclusie |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2a | 30 | 18 | 26 | +8 | 1,95% | 0,01 tot 0,03 | Aangetoond: toeval geeft zo'n verschil in ongeveer 2% van de rondes. B scoort hoger. |
-| 2b | 30 | 18 | 22 | +4 | 20,6% | 0,18 tot 0,24 | Niet aangetoond: toeval geeft zo'n verschil in ongeveer 21% van de rondes. B kan beter zijn, maar de test laat het niet zien. |
-| 2c | 60 | 36 | 44 | +8 | 8,7% | 0,07 tot 0,11 | Niet aangetoond: toeval geeft zo'n verschil in ongeveer 9% van de rondes. |
+**a** tot en met **c.** (T1)
 
-**2d.** (T2) Meer gebruikers testen. 2c is 2b met dubbel zoveel gebruikers en hetzelfde verschil (60% tegenover 73%, ruim 13 procentpunt): de toevalskans daalt van 21% naar 9%, maar nog niet onder de 5%. Het verschil in 2a is veel groter (27 procentpunt) en geeft al bij 30 gebruikers 2%. Goed: "meer gebruikers testen" of "langer testen". Fout: "B live zetten omdat het hoger is" en "A en B zijn gelijk".
+| | per versie | A gelukt | B gelukt | B min A | toevalskans exact | uitvoer (verwacht) | conclusie |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| a | 30 | 18 | 26 | +8 | 1,95% | 0,01 tot 0,03 | Aangetoond: toeval geeft zo'n verschil in ongeveer 2% van de rondes. B scoort hoger. |
+| b | 30 | 18 | 22 | +4 | 20,6% | 0,18 tot 0,24 | Niet aangetoond: toeval geeft zo'n verschil in ongeveer 21% van de rondes. B kan beter zijn, maar de test laat het niet zien. |
+| c | 60 | 36 | 44 | +8 | 8,7% | 0,07 tot 0,11 | Niet aangetoond: toeval geeft zo'n verschil in ongeveer 9% van de rondes. |
+
+**d.** (T2) Meer gebruikers testen. 2c is 2b met dubbel zoveel gebruikers en hetzelfde verschil (60% tegenover 73%, ruim 13 procentpunt): de toevalskans daalt van 21% naar 9%, maar nog niet onder de 5%. Het verschil in 2a is veel groter (27 procentpunt) en geeft al bij 30 gebruikers 2%. Goed: "meer gebruikers testen" of "langer testen". Fout: "B live zetten omdat het hoger is" en "A en B zijn gelijk".
 
 Veelgemaakte fouten bij opdracht 2:
 
-- "B is bewezen beter" bij 2a. Te sterk: aangetoond is niet bewezen.
-- "Er is 98% kans dat B beter is" bij 2a (1,95% gelezen als 100% min 2%). De toevalskans is niet de kans dat B beter is.
-- "A en B zijn gelijk" bij 2b of 2c. Niet aangetoond is niet gelijk.
-- Bij 2c: "60 gebruikers is veel, dus het is aangetoond". De groepsgrootte alleen beslist niet; het gaat om de toevalskans.
-- `pot = random.shuffle(pot)` in een eigen versie: `pot` wordt `None`. Het bestand doet dit goed.
+- "B is bewezen beter" bij a. Te sterk: aangetoond is niet bewezen.
+- "Er is 98% kans dat B beter is" bij a (1,95% gelezen als 100% min 2%). De toevalskans is niet de kans dat B beter is.
+- "A en B zijn gelijk" bij b of c. Niet aangetoond is niet gelijk.
+- Bij c: "60 gebruikers is veel, dus het is aangetoond". De groepsgrootte alleen beslist niet; het gaat om de toevalskans.
+- `pot = random.shuffle(pot)` bij het overtypen: `pot` wordt `None`.
 
 ## Opdracht 3
 
-**a.** (T1) Een uitvoer van ongeveer 3 tot 10 van 200 (verwacht 4 tot 7). Drie runs geven bijvoorbeeld 6, 3 en 7.
+**a.** (T1) Meestal 1 tot 10 van 200, gemiddeld ongeveer 5. Drie keer draaien geeft bijvoorbeeld 5, 2 en 6. Eén keer draaien duurt minder dan een seconde.
 
-**b.** (I) Uit a volgt: ongeveer 2 tot 4% van de tests noemt B "aangetoond beter" terwijl er niets verschilt (exact ongeveer 2,7%, dus gemiddeld 5 van 200; de schudtest blijft meestal onder de afgesproken 5%, want hij springt in stapjes). Bij 20 gelijke knoppen is de kans dat minstens één knop zo'n vals alarm geeft ongeveer 1 minus 0,973 tot de macht 20, ongeveer 42%; met een uitvoer van 3 tot 7 van 200 komt een leerling op ongeveer 26% tot 51%. Goed antwoord: "gemiddeld ongeveer een halve knop, en een kans van ruim 4 op 10 dat er minstens één lijkt te winnen". Een leerling hoeft de macht niet uit te rekenen: "bijna 1 op 2" is goed.
+**b.** (I) Ongeveer 1 op 40 tests (exact 2,7%) noemt B aangetoond beter, terwijl er niets verschilt. Bij 20 knoppen is de kans op minstens één vals alarm ongeveer 1 − 0,973²⁰ ≈ 42%. Een leerling hoeft de macht niet uit te rekenen: "bijna 1 op 2" of "20 × 2,5% = ongeveer een halve knop" is goed.
 
 **c.** (I) De zin zegt te veel. Wie 20 keer probeert, vindt bijna zeker een toevalsverschil: de beste van 20 lijkt aangetoond, ook als alle 20 gelijk zijn. Goed: "meerdere keren proberen vergroot de kans op een toevalstreffer; test de gekozen knop daarna opnieuw met nieuwe gebruikers".
 
@@ -40,7 +44,7 @@ Let bij nakijken op drie dingen: staat er "niet aangetoond" met de getallen (21%
 
 ## Opdracht 5
 
-**a.** (T1) Toevalskans exact 2,1% (uitvoer ongeveer 0,02 tot 0,03; een run duurt ongeveer 2 seconden).
+**a.** (T1) Exact 2,1% (uitvoer ongeveer 0,01 tot 0,03; één keer draaien duurt ongeveer een seconde).
 
 **b.** (T1) Ja, aangetoond: toeval geeft zo'n verschil in ongeveer 2% van de rondes.
 
@@ -48,9 +52,9 @@ Let bij nakijken op drie dingen: staat er "niet aangetoond" met de getallen (21%
 
 ## Opdracht 6
 
-**a.** (T1) Voor 2a: vijf uitvoeren tussen ongeveer 0,01 en 0,03, bijvoorbeeld 0,022 0,023 0,024 0,015 0,019. De kleinste en grootste verschillen een paar duizendsten tot een procentpunt.
+**a.** (T1) Vijf uitkomsten tussen ongeveer 0,01 en 0,03, bijvoorbeeld 0,022, 0,023, 0,024, 0,015 en 0,019. Kleinste 0,015, grootste 0,024.
 
-**b.** (I) Met 100 rondes springt het getal meer (bijvoorbeeld 0,03 0,02 0,03 0,02 0,01, en soms 0,00 of 0,08). Met minder rondes is de schatting minder precies: je telt minder schudrondes, dus een enkele ronde telt zwaarder. Duizend rondes is veel nauwkeuriger dan honderd.
+**b.** (I) Verder uit elkaar, bijvoorbeeld 0,03, 0,02, 0,00, 0,01 en 0,04. Met minder rondes telt één ronde zwaarder, dus de schatting is minder precies.
 
 ## Exit-ticket
 

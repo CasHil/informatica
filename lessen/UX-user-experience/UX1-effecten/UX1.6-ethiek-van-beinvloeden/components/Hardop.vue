@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De hardoptoets: vijf verzonnen ontwerpen, één voor één. Klik 0 toont een scherm en de vraag
+ * De hardoptoets: vijf ontwerpen, één voor één. Klik 0 toont een scherm en de vraag
  * "werkt het nog als de maker het hardop zegt?". De volgende klik laat zien wat de maker dan zegt
  * en of het nog werkt. Onderaan staat een rij uitkomsten die groeit. Het beeld hangt alleen af van
  * het kliknummer. Zet `clicks: 9` op de slide.

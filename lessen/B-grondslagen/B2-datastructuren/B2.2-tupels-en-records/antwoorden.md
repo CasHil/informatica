@@ -37,7 +37,9 @@ boek = {"titel": "Het geheim van de oude klok", "auteur": "A. de Vries", "jaar":
 
 Over meerdere regels mag ook. Veelgemaakte fouten: een lijst met rechte haken (dan is er geen veldnaam), `False` als tekst (`"False"`) en een veldnaam zonder aanhalingstekens.
 
-**c.** (T1) `boek["jaar"]` vraagt het jaar op. `boek["uitgeleend"] = True` zet het veld op `True`. Veelgemaakte fout: `boek[2]` (een index bij een dictionary geeft een `KeyError`).
+**c.** (T1) `boek["jaar"]`, bijvoorbeeld in `print(boek["jaar"])`. Veelgemaakte fout: `boek[2]` (een index bij een dictionary geeft een `KeyError`).
+
+**d.** (T1) `boek["uitgeleend"] = True`.
 
 ## Opdracht 3
 
@@ -52,9 +54,13 @@ Over meerdere regels mag ook. Veelgemaakte fouten: een lijst met rechte haken (d
 
 De eerste `print` pakt de eerste waarde van het tupel. `breedte, lengte = plek` pakt beide uit; de tweede `print` geeft `lengte`. De derde geeft de klas, daarna wordt de klas veranderd en print Python de dictionary met de nieuwe klas.
 
-**b.** (T2) De laatste regel geeft `TypeError: 'tuple' object does not support item assignment`. Een tupel is een vaste groep: je kunt er geen waarde in veranderen. Een dictionary (een record) is wel te veranderen, dus `leerling["klas"] = "4b"` mag. Veelgemaakte fout: "omdat het ronde haken zijn" (de leerling noemt het teken, niet de eigenschap).
+**b.** (T1) `TypeError: 'tuple' object does not support item assignment`.
 
-**c.** (I) `leerling[1]` geeft `KeyError: 1`, want de dictionary heeft geen sleutel `1`; de sleutels zijn `"naam"`, `"klas"` en `"kluisnummer"`. `leerling["klas"]` is beter omdat je aan de veldnaam meteen ziet wat het is, en omdat de volgorde van de velden niet uitmaakt: bij een index gaat het mis zodra iemand de velden in een andere volgorde zet (slide 7, klik 4).
+**c.** (T2) Een tupel is een vaste groep: je kunt er geen waarde in veranderen. Een dictionary (een record) is wel te veranderen, dus `leerling["klas"] = "4b"` mag. Veelgemaakte fout: "omdat het ronde haken zijn" (de leerling noemt het teken, niet de eigenschap).
+
+**d.** (T2) `leerling[1]` geeft `KeyError: 1`, want de dictionary heeft geen sleutel `1`; de sleutels zijn `"naam"`, `"klas"` en `"kluisnummer"`.
+
+**e.** (I) Aan de veldnaam zie je meteen wat het is, en de volgorde van de velden maakt niet uit: bij een index gaat het mis zodra iemand de velden in een andere volgorde zet (slide 7, klik 4).
 
 ## Opdracht 4
 
@@ -62,7 +68,9 @@ De eerste `print` pakt de eerste waarde van het tupel. `breedte, lengte = plek` 
 
 **b.** (T2) Een record: vier waarden van verschillende soorten (tekst, datum, waar of onwaar, geheel getal), een vast aantal en elk een eigen betekenis. Veldnamen zoals `naam`, `geboortedatum`, `contributie_betaald` en `wedstrijden`. Veel leden samen zijn een rij van records.
 
-**c.** (I) Beide kan, als de reden klopt. Tupel: drie getallen in een vaste volgorde (rood, groen, blauw), net als een coördinaat; kort op te schrijven. Record: de veldnamen `rood`, `groen` en `blauw` voorkomen dat je de volgorde moet onthouden; je weet meteen wat 80 is. De kracht van het record is hier leesbaarheid, die van het tupel kortheid. Een antwoord "een rij" is geen goed antwoord: er zijn altijd precies drie waarden met elk een eigen betekenis (al zijn ze van hetzelfde soort). Een leerling die een rij kiest, haalt "hetzelfde soort" door elkaar met "veel van hetzelfde soort".
+**c.** (I) Tupel: drie getallen in een vaste volgorde (rood, groen, blauw), net als een coördinaat; kort op te schrijven. Record: de veldnamen `rood`, `groen` en `blauw` voorkomen dat je de volgorde moet onthouden; je weet meteen wat 80 is. De kracht van het record is hier leesbaarheid, die van het tupel kortheid.
+
+**d.** (I) Beide is goed, als de reden klopt. "Een rij" is geen goed antwoord: er zijn altijd precies drie waarden met elk een eigen betekenis (al zijn ze van hetzelfde soort). Een leerling die een rij kiest, haalt "hetzelfde soort" door elkaar met "veel van hetzelfde soort".
 
 ## Opdracht 5
 
@@ -89,7 +97,9 @@ def namen_in_klas(leerlingen, klas):
     return resultaat
 ```
 
-`namen_in_klas(leerlingen, "4a")` geeft `['Noor', 'Eva']`, en `namen_in_klas(leerlingen, "5c")` geeft `[]`: een lege lijst, want er is geen leerling in die klas. Veelgemaakte fout: `return` binnen de lus (dan komt er maar één naam terug).
+`namen_in_klas(leerlingen, "4a")` geeft `['Noor', 'Eva']`. Veelgemaakte fout: `return` binnen de lus (dan komt er maar één naam terug).
+
+**d.** (T2) `[]`: een lege lijst, want er is geen leerling in die klas.
 
 ## Opdracht 6
 
@@ -108,15 +118,23 @@ print(noor.klas)
 
 De uitvoer is `4a`.
 
-**b.** (T1) Een veldnaam is bij een klasse een attribuut: `self.klas` in `__init__` maakt het veld. Je vraagt het op met een punt: `noor.klas`. Het datatype staat er niet bij: Python bepaalt dat uit de waarde.
+**b.** (T1) Het attribuut: `self.klas` in `__init__` maakt het veld. Je vraagt het op met een punt: `noor.klas`. Het datatype staat er niet bij: Python bepaalt dat uit de waarde.
 
-**c.** (I) `noor.kals` geeft `AttributeError: 'Leerling' object has no attribute 'kals'`, en `leerling["kals"]` geeft `KeyError: 'kals'`. Beide stoppen het programma bij de typfout. De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en een klasse zegt vooraf welke velden een leerling heeft, terwijl een dictionary elk veld kan krijgen. Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.
+**c.** (T1) `AttributeError: 'Leerling' object has no attribute 'kals'`. Het programma stopt bij de typfout.
+
+**d.** (T1) `KeyError: 'kals'`. Ook dan stopt het programma.
+
+**e.** (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en een klasse zegt vooraf welke velden een leerling heeft, terwijl een dictionary elk veld kan krijgen. Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.
 
 ## Opdracht 7
 
-**a.** (T1) `52.37` en `4.89`: `amsterdam.breedte` is het eerste veld, `amsterdam[1]` de tweede waarde. Een `namedtuple` is een tupel waarvan je de plekken ook bij hun naam kunt noemen.
+**a.** (T1) `52.37` en `4.89`: `amsterdam.breedte` is het eerste veld, `amsterdam[1]` de tweede waarde.
 
-**b.** (I) `amsterdam.breedte = 53` geeft een `AttributeError`: het blijft een tupel, en dat kun je niet veranderen. Het is dus een record met veldnamen dat niet te veranderen is: een tupel met namen. De tekst van de melding verschilt per Python-versie. Het laat zien dat tupel en record geen gescheiden werelden zijn: het verschil zit in de namen en in de vraag of je het moet kunnen veranderen.
+**b.** (T1) Ja, als a goed was.
+
+**c.** (T1) Een `AttributeError`: het blijft een tupel, en dat kun je niet veranderen. De tekst van de melding verschilt per Python-versie.
+
+**d.** (I) Allebei: een record met veldnamen dat je niet kunt veranderen, een tupel met namen. Het laat zien dat tupel en record geen gescheiden werelden zijn: het verschil zit in de namen en in de vraag of je het moet kunnen veranderen.
 
 ## Exit-ticket
 

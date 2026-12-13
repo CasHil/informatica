@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "problemen-op-volgorde-zetten",
     "titel": "Problemen op volgorde zetten",
-    "intro": "Na een gebruikerstest heb je veel losse notities en weinig tijd. Je moet kiezen welk probleem je eerst oplost. Dat kan met een score: hoe erg is het probleem, en hoeveel testers hadden het? Vijf testers hebben de app Leenbox getest, een verzonnen app waarmee je spullen leent. Je ziet eerst twaalf losse notities. Met **Volgende** maak je er stap voor stap een lijst problemen van, met een score en een volgorde. Aan het eind zie je wat je als eerste aanpakt.",
+    "intro": "Vijf testers hebben de app Leenbox getest, waarmee je spullen leent. Je ziet twaalf losse notities. Met **Volgende** maak je er problemen van, met een score en een volgorde.",
     "begrippen": [
       {
         "term": "Ernst",
@@ -49,7 +49,7 @@
     "dia": 13,
     "slug": "een-bruikbaar-verbeterpunt",
     "titel": "Een bruikbaar verbeterpunt",
-    "intro": "Na een gebruikerstest schrijf je op wat er beter moet. Een zin als ‘maak de knop duidelijker’ helpt niemand, want je weet niet voor wie, wat er verandert en of het gelukt is. Een bruikbaar verbeterpunt heeft drie delen: het probleem met bewijs, de verandering en een controle. Het voorbeeld hoort bij een app waarin je iets reserveert. Klik op **Volgende** en bouw het verbeterpunt deel voor deel.",
+    "intro": "Een zin als ‘maak de knop duidelijker’ helpt niemand: je weet niet wat er verandert en of het gelukt is. Een bruikbaar verbeterpunt heeft drie delen: het probleem met bewijs, de verandering en een controle. Klik op **Volgende** en bouw het verbeterpunt deel voor deel.",
     "begrippen": [
       {
         "term": "Tester",

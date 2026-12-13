@@ -17,7 +17,7 @@
         "uitleg": "Een boom waarin je snel een waarde vindt, omdat bij elke stap de helft van de gegevens afvalt."
       }
     ],
-    "intro": "Bij elke datastructuur hoort een soort gegevens waar ze goed voor is. Hier zie je zes vormen van gegevens, elk met een plaatje en een zin. Bedenk bij elke vorm eerst welke datastructuur erbij past: tupel, record, rij, keten, boom of zoekboom. Klik daarna op **Volgende** om de namen te zien.",
+    "intro": "Hier zie je zes vormen van gegevens, elk met een plaatje en een zin. Bedenk bij elke vorm welke datastructuur erbij past: tupel, record, rij, keten, boom of zoekboom. Klik daarna op **Volgende** om de namen te zien.",
     "onderschriften": [
       "Zes vormen van gegevens, elk met een zin. Bedenk bij elk plaatje welke datastructuur past.",
       "De namen: een tupel voor een vast aantal gegevens op een vaste plek, een record voor één ding met benoemde gegevens, een rij voor veel dingen op volgorde, een keten voor veel dingen waar je vaak voorin iets bijzet, een boom voor mappen met mappen erin en een zoekboom voor veel gegevens waarin je snel zoekt."
@@ -64,7 +64,7 @@
         "uitleg": "De eenheid waarin we werk tellen: een vakje of knoop bekijken, een element verplaatsen, een knoop maken of een wijzer aanpassen is elk één stap."
       }
     ],
-    "intro": "Een computer kan gegevens op verschillende manieren bewaren, en elke manier is goed in andere dingen. Hier zie je hoeveel stappen vier bewerkingen kosten bij 10 000 elementen, in een rij, een keten en een boom. We tellen het ergste geval, behalve bij de boom: die is hier steeds in balans. Elke klik op **Volgende** vult één rij in. Voorspel eerst de drie getallen. \"Kan niet\" betekent dat de structuur die bewerking niet heeft.",
+    "intro": "Hier zie je hoeveel stappen vier bewerkingen kosten bij 10 000 elementen: het ergste geval voor de rij en de keten, en een boom in balans. Voorspel eerst de drie getallen en klik dan op **Volgende** om een rij in te vullen. \"Kan niet\" betekent dat de structuur die bewerking niet heeft.",
     "onderschriften": [
       "Vier bewerkingen, drie structuren, overal een vraagteken. Voorspel per rij de getallen.",
       "Zoeken op waarde: rij en keten moeten in het ergste geval alle 10 000 elementen langs. De boom vindt een waarde in hoogstens 14 stappen.",
@@ -116,7 +116,7 @@
         "uitleg": "De eenheid waarin we werk tellen: een vakje of knoop bekijken, een element verplaatsen, een knoop maken of een wijzer aanpassen is elk één stap."
       }
     ],
-    "intro": "Een programma doet meestal een mix van bewerkingen: bijvoorbeeld 1000 keer zoeken en 10 keer toevoegen. Bij elke klus tellen alle bewerkingen mee, en de structuur met de minste stappen in totaal wint. Bovenin staat de klus. Daaronder staan de rij, de keten en de boom. Bedenk eerst welke wint, klik dan op **Volgende** voor de totalen. Onder **Probeer zelf** kies je een andere klus.",
+    "intro": "Een programma doet meestal een mix van bewerkingen, bijvoorbeeld 1000 keer zoeken en 10 keer toevoegen. De structuur met de minste stappen in totaal wint. Bedenk eerst welke wint en klik dan op **Volgende**; onder **Probeer zelf** kies je een andere klus.",
     "onderschriften": [
       "De klus staat bovenin, met hoeveel keer elke bewerking voorkomt. Eerst voorspellen welke structuur het minst werk heeft.",
       "Het totaal aantal stappen per structuur. De winnaar is gekleurd. \"Kan niet\" betekent dat de structuur een bewerking uit de klus niet heeft."
@@ -180,7 +180,7 @@
         "uitleg": "Het nummer van een plek in een rij. Opvragen op index betekent: geef me het element op plek 5."
       }
     ],
-    "intro": "Wil je weten welke structuur het best past bij een klus, dan tel je de stappen van de hele klus: per bewerking het aantal keer maal de stappen per keer, en dan alles bij elkaar. Hier is de klus een nieuwsfeed: de nieuwste berichten komen steeds vooraan, en soms zoek je een bericht op index. Bij elke klik komt een deel van de som erbij, daarna de totalen en de winnaar. Reken zelf mee en klik dan op **Volgende**.",
+    "intro": "Hier is de klus een nieuwsfeed: de nieuwste berichten komen vooraan, en soms zoek je een bericht op index. Je telt per bewerking het aantal keer maal de stappen per keer, en dan alles bij elkaar. Reken zelf mee en klik dan op **Volgende**.",
     "onderschriften": [
       "De klus: 1000 keer voorin invoegen en 200 keer opvragen op index. Ga per structuur de stappen uitrekenen.",
       "Voorin invoegen, 1000 keer. Rij: 1000 × 10 001 = 10 001 000. Keten: 1000 × 2 = 2000. Een boom heeft geen voorkant: kan niet.",
@@ -203,7 +203,7 @@
       },
       {
         "vraag": "Stel: 1000 keer voorin invoegen en 1000 keer opvragen op index. Reken uit wat de rij en de keten dan kosten.",
-        "antwoord": "Rij: 1000 × 10 001 + 1000 × 1 = 10 002 000. Keten: 1000 × 2 + 1000 × 10 000 = 10 002 000. Precies gelijk. De winnaar hangt dus af van hoe vaak je elke bewerking doet."
+        "antwoord": "Rij: 1000 × 10 001 + 1000 × 1 = 10 002 000. Keten: 1000 × 2 + 1000 × 10 000 = 10 002 000. Precies gelijk: de winnaar hangt af van hoe vaak je elke bewerking doet."
       }
     ],
     "kern": "Je kiest een structuur door de stappen van je eigen mix van bewerkingen te tellen: aantal keer maal stappen per keer, bij elkaar opgeteld."

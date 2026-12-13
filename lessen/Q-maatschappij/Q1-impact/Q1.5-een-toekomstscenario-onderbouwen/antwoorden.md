@@ -2,7 +2,7 @@
 
 ## Ontdekking (slide 4)
 
-De drie lijnen (verzonnen gegevens, 1000 scholen in de regio):
+De drie lijnen (1000 scholen in de regio):
 
 | Lijn | Aanname | 2031 | 2036 |
 | --- | --- | --- | --- |
@@ -10,11 +10,11 @@ De drie lijnen (verzonnen gegevens, 1000 scholen in de regio):
 | Exponentieel | elk jaar 1,93 keer zoveel | 4267 | 113778 |
 | Verzadiging | er is een grens van 400 | 389 | 400 |
 
-De exponentiële lijn komt in 2028 boven de 1000 (595 in 2028, 1147 in 2029): er zijn maar 1000 scholen, dus de aanname botst op een grens.
+De exponentiële lijn komt in 2029 boven de 1000 (595 in 2028, 1147 in 2029). Er zijn maar 1000 scholen, dus de aanname botst op een grens.
 
 ## Opdracht 1
 
-**a.** (T1) Lineair: 160 + 70 · 5 = 510. Exponentieel: 160 · 1,93^5. De factor is (160 / 6)^(1/5) = 1,9284, de vijfde macht is 160 / 6 = 26,67, dus 160 · 26,67 = 4267 (met afgeronde 1,93 komt er iets anders uit, bijvoorbeeld 4300; goed als het ongeveer 4300 is).
+**a.** (T1) Lineair: 160 + 70 · 5 = 510. Exponentieel: 160 · 1,93^5. De factor is (160 / 6)^(1/5) = 1,9284, de vijfde macht is 160 / 6 = 26,67, dus 160 · 26,67 = 4267. Met de afgeronde 1,93 kom je op 4285; alles rond de 4300 is goed.
 
 **b.** (T2) De exponentiële: 4267 is meer dan 1000, het aantal scholen in de regio.
 
@@ -22,16 +22,16 @@ De exponentiële lijn komt in 2028 boven de 1000 (595 in 2028, 1147 in 2029): er
 
 ## Opdracht 2
 
-**Basis.** (T1) Voorbeeld, andere namen en winnaars zijn goed als ze bij de combinatie passen:
+**a.** (T1) Voorbeeld; andere namen en winnaars zijn goed als ze bij de combinatie passen:
 
 | | Robots veilig | Veel ongelukken |
 | --- | --- | --- |
 | **Overal op de stoep** | Stoepdienst. Wint: bezorgbedrijven en inwoners die weinig bewegen. Verliest: kleine winkels en voetgangers met weinig ruimte. | Gevaarlijke stoep. Wint: bedrijven die de robots verkopen. Verliest: kinderen en fietsers. |
 | **Alleen aangewezen routes** | Robot op de route. Wint: bewoners aan de route. Verliest: wie niet aan de route woont. | Bijna afgeschaft. Wint: wie de stoep nodig heeft. Verliest: de maker van de robot. |
 
-Let op dat de verliezer bij elke wereld een andere groep is dan de winnaar.
+De verliezer is in elke wereld een andere groep dan de winnaar.
 
-**Verdieping.** (I) Goede keuze: (b) en (c): beide onzeker en met grote invloed (b bepaalt waar robots mogen, c bepaalt of ze blijven). (a) is onzeker maar werkt via de andere twee. (d) is een lopende trend en dus niet echt onzeker. (e) heeft geen invloed. Ook goed: (a) in plaats van (b) of (c), met een goede reden.
+**b.** (I) Goede keuze: (b) en (c): beide onzeker en met grote invloed (b bepaalt waar robots mogen, c bepaalt of ze blijven). (a) is onzeker maar werkt via de andere twee. (d) is een lopende trend en dus niet echt onzeker. (e) heeft geen invloed. Ook goed: (a) in plaats van (b) of (c), met een goede reden.
 
 ## Opdracht 3
 
@@ -39,11 +39,11 @@ Let op dat de verliezer bij elke wereld een andere groep is dan de winnaar.
 
 **b.** (T2) De zwakste schakel is schakel 2 (60%). Zonder schakel 4: 0,7 · 0,6 · 0,8 = 0,336, ongeveer 34%. Het verhaal is nog steeds zwak: nog geen vier op de tien. Een schakel schrappen helpt een beetje, maar een zwakke schakel blijft de kans bepalen.
 
-**c.** (T2) Bijvoorbeeld: het aantal gemeenten dat de stoep voor robots openstelt, in 2030, in jullie provincie. Een goed signaal heeft een getal of gebeurtenis, een plek en een moment, en komt in één scenario voor en in het andere niet (aantal robots op de weg is niet scheidend, dat verschilt wel maar komt in beide voor).
+**c.** (T2) Bijvoorbeeld: het aantal gemeenten dat de stoep voor robots openstelt, in 2030, in jullie provincie. Een goed signaal heeft een getal of gebeurtenis, een plek en een moment, en komt in één scenario voor en in het andere niet (het aantal robots op straat scheidt niet: dat komt in beide voor).
 
 ## Opdracht 4
 
-(I) Beoordeel op: de naam en de twee aannames komen voor, de kansen zijn vermenigvuldigd (niet opgeteld of gemiddeld), de zwakste schakel is genoemd en het signaal heeft getal of gebeurtenis, plek en moment.
+(I) Kijk of de naam en de twee aannames erin staan, de kansen zijn vermenigvuldigd (niet opgeteld of gemiddeld), de zwakste schakel is genoemd en het signaal heeft getal of gebeurtenis, plek en moment.
 
 ## Opdracht 5
 

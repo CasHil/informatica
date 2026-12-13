@@ -3,7 +3,7 @@
     "component": "Bewijs",
     "slug": "een-ontwerpkeuze-onderbouwen",
     "titel": "Een ontwerpkeuze onderbouwen",
-    "intro": "Als je een ontwerpkeuze uitlegt, kun je dat sterk of zwak doen. Een sterke uitleg bevat dingen die de lezer kan nakijken: een regel uit de theorie, een test en wat je erna veranderde. Hier staan vier uitspraken over dezelfde knop, A tot en met D, door elkaar. Zet ze eerst zelf van sterkst naar zwakst. Klik dan op **Volgende**: de uitspraken schuiven op volgorde van sterkte.",
+    "intro": "Een sterke uitleg van een ontwerpkeuze bevat dingen die de lezer kan nakijken: een regel uit de theorie, een test en wat je erna veranderde. Hier staan vier uitspraken over dezelfde knop door elkaar. Zet ze zelf van sterkst naar zwakst en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Wet van Fitts",
@@ -40,7 +40,7 @@
     "dia": 6,
     "slug": "onderbouwing-in-vier-delen",
     "titel": "Onderbouwing in vier delen",
-    "intro": "Als je een ontwerpkeuze uitlegt, moet de lezer kunnen nakijken waarom hij goed is. Een korte onderbouwing heeft vier delen: de keuze, het model in je eigen woorden, de verwachting met de uitslag van de test, en wat dat betekent voor je ontwerp. Het voorbeeld is een app om een studieplek te reserveren. Klik op **Volgende** en lees steeds één deel erbij.",
+    "intro": "Een onderbouwing heeft vier delen: de keuze, het model in je eigen woorden, de verwachting met de uitslag van de test, en wat dat betekent voor je ontwerp. Het voorbeeld is een app om een studieplek te reserveren. Klik op **Volgende** en lees steeds één deel erbij.",
     "begrippen": [
       {
         "term": "Model",

@@ -1,4 +1,4 @@
-// Gegevens van volleybalclub Smash (verzonnen), zoals in H1.1 en H1.2, als tabellen.
+// Gegevens van volleybalclub Smash, zoals in H1.1 en H1.2, als tabellen.
 export const lid = {
   id: 'lid', naam: 'leden',
   kolommen: ['lid_id', 'naam', 'geboortejaar', 'woonplaats', 'team_id'],

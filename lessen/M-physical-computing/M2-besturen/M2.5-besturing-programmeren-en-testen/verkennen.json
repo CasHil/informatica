@@ -3,43 +3,43 @@
     "component": "Geheugen",
     "slug": "een-toestand-als-geheugen",
     "titel": "Een toestand als geheugen",
-    "intro": "Een besturing die alleen naar de laatste meting kijkt, gedraagt zich anders dan een besturing die onthoudt wat er daarvoor gebeurde. Dat onthouden heet een toestand. Hier komen zeven metingen van de kamertemperatuur na elkaar binnen. Links beslist de besturing alleen op de meting: de verwarming gaat aan onder 20 graden. Rechts heeft hij een toestand: hij gaat aan onder 19,5 graden en uit boven 20,5 graden. Ga met **Volgende** meting voor meting door de tabel.",
+    "intro": "Zeven metingen van de kamertemperatuur na elkaar. Links gaat de verwarming aan onder 20 graden. Rechts onthoudt de besturing een toestand: aan onder 19,5 graden, uit boven 20,5 graden. Ga met **Volgende** meting voor meting door de tabel.",
     "begrippen": [
       {
         "term": "Toestand",
-        "uitleg": "Wat een besturing onthoudt over wat er daarvoor gebeurde, bijvoorbeeld of de verwarming op dit moment aan of uit staat. Daardoor kan dezelfde meting een ander antwoord geven."
+        "uitleg": "Wat een besturing onthoudt, bijvoorbeeld of de verwarming nu aan of uit staat. Daardoor kan dezelfde meting een ander antwoord geven."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst bij meting 3 (20,2 graden): staat de verwarming links aan of uit? En rechts? Klik daarna.",
-        "antwoord": "Links is hij uit, want 20,2 is niet onder 20. Rechts blijft hij aan, want hij gaat pas uit boven 20,5. Hier verschillen de twee besturingen al."
+        "vraag": "Voorspel eerst: staat de verwarming bij meting 3 (20,2 graden) links aan of uit? En rechts? Ga daarna naar die stap.",
+        "antwoord": "Links uit, want 20,2 is niet onder 20. Rechts blijft hij aan, want hij gaat pas uit boven 20,5."
       },
       {
-        "vraag": "Kijk bij meting 6 (19,8 graden). Wat doet de verwarming links en rechts? Wat deed hij bij meting 2, ook 19,8?",
-        "antwoord": "Links is hij aan, rechts is hij uit. Bij meting 2 was het links en rechts aan. Dezelfde meting geeft rechts dus twee verschillende antwoorden."
+        "vraag": "Bij meting 2 en meting 6 is het allebei 19,8 graden. Wat doet de verwarming rechts bij die twee metingen?",
+        "antwoord": "Bij meting 2 staat hij aan, bij meting 6 uit. Dezelfde meting geeft rechts dus twee antwoorden. Links staat hij allebei de keren aan."
       },
       {
         "vraag": "Ga naar de laatste stap. Welke rijen zijn geel, en wat betekent dat?",
-        "antwoord": "Meting 3 (20,2) en meting 6 (19,8). In die rijen geven de twee besturingen een ander antwoord. Rechts hangt het antwoord af van wat er daarvoor was."
+        "antwoord": "Meting 3 en meting 6. Daar geven de twee besturingen een ander antwoord."
       },
       {
         "vraag": "Wat weet de besturing rechts wat de besturing links niet weet?",
         "antwoord": "Of de verwarming net aan of uit was. Dat is de toestand: het geheugen van de besturing."
       }
     ],
-    "kern": "Een toestand is het geheugen van de besturing. Met een toestand kan dezelfde meting een ander antwoord geven, afhankelijk van wat er daarvoor gebeurde."
+    "kern": "Een toestand is het geheugen van de besturing. Daardoor kan dezelfde meting een ander antwoord geven, afhankelijk van wat er eerder gebeurde."
   },
   {
     "component": "CodeSpoor",
     "dia": 7,
     "slug": "van-diagram-naar-programma",
     "titel": "Van diagram naar programma",
-    "intro": "Een toestandsdiagram laat zich vertalen naar een programma. Hier is dat een koelkastdeur met een alarm. De deur kan dicht zijn, open of in alarm. Is de deur 3 seconden open, dan gaat het alarm af, en zodra de deur weer dichtgaat is het systeem weer in de toestand dicht. De variabele `toestand` onthoudt in welke toestand het systeem zit. Links staat de code met de regel die nu draait, rechts de vakjes en de uitvoer. Ga met **Volgende** stap voor stap door een deur die opengaat en weer dichtgaat.",
+    "intro": "Een koelkastdeur met een alarm. Staat de deur 3 seconden open, dan gaat het alarm af; gaat de deur dicht, dan is het weer stil. Links staat de code met de regel die nu draait, rechts de variabelen en de uitvoer. Ga met **Volgende** stap voor stap door een deur die open- en weer dichtgaat.",
     "begrippen": [
       {
         "term": "Toestandsdiagram",
-        "uitleg": "Een tekening met cirkels voor de toestanden en pijlen voor de gebeurtenissen die het systeem van de ene toestand naar de andere brengen. Elke cirkel wordt een waarde van `toestand`, elke pijl een `if` of `elif`."
+        "uitleg": "Een tekening met cirkels voor de toestanden en pijlen tussen de toestanden. Elke cirkel wordt een waarde van `toestand`, elke pijl een `if` of `elif`."
       },
       {
         "term": "running_time()",
@@ -48,22 +48,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Hoe gaat het programma van \"dicht\" naar \"open\"? Welke regel past bij de pijl in het diagram?",
-        "antwoord": "Met `elif toestand == \"dicht\"`: de deur is open en de toestand was dicht. Dan wordt de toestand \"open\" en onthoudt het programma met `start` het moment waarop de deur openging."
+        "vraag": "Welke regel hoort bij de pijl van \"dicht\" naar \"open\"?",
+        "antwoord": "`elif toestand == \"dicht\"`, als de deur open is. De toestand wordt \"open\" en `start` onthoudt wanneer de deur openging."
       },
       {
-        "vraag": "Hoe weet het programma dat het alarm moet klinken? Wat geeft de berekening?",
-        "antwoord": "De klok (`running_time`) staat op 3500 en `start` was 500. 3500 min 500 is 3000, en dat is genoeg: de deur staat lang genoeg open. De toestand wordt \"alarm\"."
+        "vraag": "Waaraan ziet het programma dat het alarm moet klinken?",
+        "antwoord": "`running_time()` is 3500 en `start` is 500. 3500 − 500 = 3000, dus de deur staat lang genoeg open. De toestand wordt \"alarm\"."
       },
       {
         "vraag": "Wat is `pin1` in de toestanden dicht, open en alarm?",
-        "antwoord": "Bij dicht en open is `pin1` 0 (de zoemer is uit), bij alarm is `pin1` 1 (de zoemer is aan). Elke toestand heeft zijn eigen actie, die onderaan de ronde wordt uitgevoerd."
+        "antwoord": "Bij dicht en open is `pin1` 0: de zoemer is uit. Bij alarm is `pin1` 1: de zoemer is aan."
       },
       {
         "vraag": "Wat gebeurt er als de deur dichtgaat terwijl het alarm klinkt?",
-        "antwoord": "De eerste voorwaarde (`if not deur`) is waar, dus de toestand wordt weer \"dicht\" en de zoemer gaat uit. Dat werkt vanuit elke toestand."
+        "antwoord": "`if not deur` is waar, dus de toestand wordt weer \"dicht\" en de zoemer gaat uit. Dat werkt vanuit elke toestand."
       }
     ],
-    "kern": "Elke bol in het toestandsdiagram is een waarde van de variabele `toestand`, elke pijl is een `if` of `elif` met de voorwaarde van die pijl. De actie van de toestand komt onderaan de ronde."
+    "kern": "Elke cirkel in het diagram is een waarde van `toestand`, elke pijl een `if` of `elif` met de voorwaarde van die pijl. De actie van de toestand staat onderaan de lus."
   }
 ]

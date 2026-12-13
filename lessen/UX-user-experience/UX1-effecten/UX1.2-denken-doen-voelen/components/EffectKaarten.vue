@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Negen reacties op één melding van de verzonnen app Taaltik, in drie banen.
+ * Negen reacties op één melding van de app Taaltik, in drie banen.
  * Klik k (1 tot 9): kaart k verschijnt bovenaan; de klas voorspelt de baan.
  * Klik k + 1: kaart k staat in zijn baan. Klik 10: de laatste kaart staat in zijn baan.
  * Klik 11: de banen krijgen een naam (Denken, Doen, Voelen).

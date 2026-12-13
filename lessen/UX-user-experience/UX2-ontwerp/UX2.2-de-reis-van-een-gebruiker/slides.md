@@ -46,7 +46,7 @@ Noor is 16. Haar band is lek. Ze maakt online een afspraak bij een fietsenmaker.
 ONTDEKKEN (0:03 tot 0:07). Ik lees het scenario van Noor voor (werkblad opdracht 0, vijf zinnen: de lekke band, de werkplaats zoeken, het formulier met account en framenummer, de fiets brengen, de fiets ophalen). Ik zeg niets over stappen, dalpunten of reizen.
 Opdracht: "Zet bij elke zin een punt op de strook van je werkblad: hoe voelt Noor zich? Boven is blij, onderin is boos. Verbind de punten." Individueel, drie minuten, geen overleg. Wie klaar is, schrijft bij het laagste punt één woord waarom.
 Daarna vergelijkt de buur: waar liggen jullie lijnen anders, waar lijken ze op elkaar? Ik loop rond en luister naar het woord "account".
-Ik voorspel nog niets hardop. De volgende slide laat vier verzonnen lijnen zien.
+Ik voorspel nog niets hardop. De volgende slide laat vier voorbeeldlijnen zien.
 -->
 
 ---
@@ -59,10 +59,10 @@ clicks: 2
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Waar liggen de lijnen van de klas het dichtst bij elkaar?" De klas stemt met een opgestoken vinger op stap 1 tot en met 5.
-Klik 1: vier verzonnen lijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de gele band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
+Klik 1: vier voorbeeldlijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de gele band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
 De klas let op de stap waar de lijnen zakken; een leerling verklaart waarom ze op dezelfde plek zakken.
 Vragen die helpen zonder te verklappen: "Waarom zakken bijna alle lijnen op dezelfde plek?", "Wat staat in dat stukje van het scenario?", "Wat zou Noor liever hebben?"
-De lijnen zijn verzonnen. Mijn eigen klas heeft er andere; ik teken er één of twee op het bord als het kan.
+Dit zijn voorbeeldlijnen. Mijn eigen klas heeft er andere; ik teken er één of twee op het bord als het kan.
 -->
 
 ---
@@ -203,7 +203,7 @@ Valt het tegen, dan lopen we slide 11 klik 1 tot en met 3 samen na en vraag ik b
 
 # Samen: de reis van Daan
 
-Daan stuurt hockeykleding terug. Werkblad opdracht 1: ik doe stap 1, wij doen stap 2, jij doet stap 3.
+Daan stuurt hockeykleding terug. Werkblad opdracht 1a: ik doe stap 1, wij doen stap 2, jij doet stap 3.
 
 <Timer :minuten="7" />
 
@@ -223,7 +223,7 @@ Ik ga pas door als ongeveer 80% stap 3 goed heeft.
 
 - Havo: 2, 3, 4a. Vwo: ook 4b
 - Tweetal, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 5
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -238,7 +238,7 @@ Ik teken mijlpaal 1 af. Wat niet af is, is huiswerk.
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst opdracht 1 stap 4 samen en kort ik de tijd in tot 10 minuten.
 In tweetallen, met de persona en het scenario uit UX2.1 (drie tot vijf zinnen; bij minder dan vijf splitst het tweetal een zin of voegt de afloop toe). Wie ze niet heeft, gebruikt de reservekaart achterop het werkblad (Yara, een proefles bij een klimhal).
 Havo: opdracht 2, 3 en 4a in de les (stappen en tabel 6 minuten, lijn en dalpunt 3, idee 3, met 1 minuut overgang). Vwo: ook 4b, het effect en het meetteken.
-Ik zeg de zes punten: wat (de opdrachten per route), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 af, de rest is huiswerk) en klaar (opdracht 5). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik langs de leerlingen die twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Mijlpaal 1 (reis met dalpunt en ontwerpidee) teken ik af bij wie klaar is; de rest tekent af aan het begin van UX2.3.
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik teken mijlpaal 1 af, de rest is huiswerk) en klaar (opdracht 5). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik langs de leerlingen die twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Mijlpaal 1 (reis met dalpunt en ontwerpidee) teken ik af bij wie klaar is; de rest tekent af aan het begin van UX2.3.
 Huiswerk: wat niet af is, plus opdracht 5. Ongeveer 15 minuten.
 -->
 

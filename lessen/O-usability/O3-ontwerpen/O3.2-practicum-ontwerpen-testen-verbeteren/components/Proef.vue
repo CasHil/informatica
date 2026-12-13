@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een verzonnen test van het scherm van Studieplek (verzonnen app): drie ontwerpkeuzes, drie uitslagen.
+ * Een test van het scherm van Studieplek: drie ontwerpkeuzes, drie uitslagen.
  * Eerst alleen het scherm met de letters A, B en C (voorspellen), dan per klik de uitslag bij een keuze.
  * Het beeld hangt alleen af van het kliknummer (zet `clicks:` op 4).
  *

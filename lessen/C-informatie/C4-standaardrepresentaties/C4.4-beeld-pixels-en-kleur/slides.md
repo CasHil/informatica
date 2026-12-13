@@ -14,7 +14,6 @@ Pixels en kleur
 <!--
 Les C4.4. Vorige les: negatieve getallen en kommagetallen (C4.3). Volgende les: geluid, meten wat je hoort (C4.5).
 Klaarleggen: wisbordjes en stiften, werkblad C4.4 (één per leerling) en ruitjespapier of het raster op het werkblad, exit-tickets.
-Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 7, dat is huiswerk.
 -->
 
 ---
@@ -133,7 +132,7 @@ UITLEG stap 2 (0:13 tot 0:16). Eén nieuw idee: het aantal bits per pixel bepaal
 Klik 1: 1 bit, 2 tinten: licht en donker, zoals het gezichtje. Klik 2: 2 bits, 4 tinten: je ziet ringen. Klik 3: 3 bits, 8 tinten. Klik 4: 4 bits, 16 tinten: bijna glad. Klik 5: 8 bits, 256 tinten: je ziet geen stappen meer.
 Hardop denken bij klik 2: "Twee bits geven twee tot de macht twee is vier codes. Dus vier tinten. De bol heeft meer tinten nodig dan er zijn, dus de computer rondt af: ringen."
 Waarop de klas let: de ringen in de bol. Na klik 5 verklaart een leerling waarom meer bits de trap fijner maken.
-Bewust niet: kleuren in plaats van tinten. Dat is de volgende stap. Ook niet: kleurenpaletten (vwo, opdracht 6c).
+Bewust niet: kleuren in plaats van tinten. Dat is de volgende stap. Ook niet: kleurenpaletten (vwo, opdracht 6).
 -->
 
 ---
@@ -286,21 +285,21 @@ Klik 1 tot en met 4: ×2, ×4, ×8, ×16. Links rekent de computer de cirkel en 
 Bestandsgrootte: links ongeveer 250 bytes tekst, rechts 3 072 bytes voor 32 × 32 pixels (32 × 32 × 3). Vraag: "Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed wordt, en wat links?" Rechts 100 keer zo groot, links gelijk.
 Klik 4 laat zien wanneer je wat kiest: logo en tekening vector, foto bitmap. Een foto heeft geen vormen om te beschrijven.
 Bewust niet: SVG zelf schrijven, bestandsformaten (JPEG, PNG), Bézierkrommen.
-Loopt de les uit: sla deze slide over en geef opdracht 8 als huiswerk.
+Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3a, 3b, 4a, 5a
-- Vwo: 3b, 4a, 4b, 5a, 5b
+- Havo: 3a tot en met 3c, 4a, 5a
+- Vwo: 3b tot en met 3e, 4a, 4b, 5a, 5b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Havo opdracht 7, vwo opdracht 6. Ik kijk mee.
+Klaar? Havo opdracht 7, vwo opdracht 6.
 
 </div>
 
@@ -308,10 +307,9 @@ Klaar? Havo opdracht 7, vwo opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7 of 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, is huiswerk) en klaar (havo opdracht 7, vwo opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 4a.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: bits en bytes door elkaar halen, de bytes per pixel vergeten, en breedte en hoogte optellen in plaats van vermenigvuldigen.
-Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->
 
 ---

@@ -36,7 +36,7 @@ print(min(cijfers))       # 5
 print(sum(cijfers) / len(cijfers))   # 7.0
 ```
 
-**a.** (T1) 35, beide manieren. **b.** (T1) 5, beide manieren. **c.** (T2) 7.0. Dit is wat: je zegt niet hoe er opgeteld en geteld wordt.
+**a.** (T1) 35, beide manieren. **b.** (T1) 5, beide manieren. **c.** (T2) `sum(cijfers) / len(cijfers)` geeft 7.0. **d.** (T2) Wat: je zegt niet hoe er opgeteld en geteld wordt.
 
 Veelgemaakte fouten bij a: `totaal` niet vooraf op 0 zetten (`NameError`: `name 'totaal' is not defined`), of `totaal = cijfer` in de lus (het totaal wordt overschreven en wordt 9). Bij b: `kleinste = 0` als begin geeft 0, want geen cijfer is lager.
 

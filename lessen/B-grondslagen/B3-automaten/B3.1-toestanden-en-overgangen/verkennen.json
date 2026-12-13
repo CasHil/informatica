@@ -19,7 +19,7 @@
         "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
       }
     ],
-    "intro": "Veel machines onthouden maar één ding: in welke **toestand** ze zitten. Een draaihek, zoals bij een pretpark, heeft er twee: **dicht** en **open**. Een munt opent het hek en een duw sluit het weer. De pijlen laten zien welke invoer het hek van de ene toestand naar de andere brengt. De gele cirkel is de toestand van nu. Onderaan staat de invoer, met één symbool per stap. Ga met **Volgende** door de invoer en kijk waar de gele cirkel heen gaat.",
+    "intro": "Een draaihek heeft twee **toestanden**: **dicht** en **open**. Een munt opent het hek en een duw sluit het; de gele cirkel is de toestand van nu. Ga met **Volgende** door de invoer onderaan en kijk waar de cirkel heen gaat.",
     "onderschriften": [
       "Het hek is dicht: de gele cirkel staat bij dicht. Onderaan staat de invoer, twaalf keer munt of duw. Bij elke stap wordt één symbool gelezen.",
       "Munt: het hek is dicht en een munt opent het. Nu is het hek open.",
@@ -60,7 +60,7 @@
         "antwoord": "Als het hek dicht is, blijft het dicht. Als het open is, gaat het dicht. Wat een invoer doet, hangt dus af van de toestand."
       }
     ],
-    "kern": "Een toestand is wat een machine nodig heeft om te weten wat een volgende invoer doet. Het draaihek hoeft niet te tellen: het hoeft alleen te onthouden of het open of dicht is."
+    "kern": "Een toestand is wat een machine moet weten om te bepalen wat de volgende invoer doet. Het draaihek hoeft niet te tellen, alleen te onthouden of het open of dicht is."
   },
   {
     "component": "Automaat",
@@ -91,7 +91,7 @@
         "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
       }
     ],
-    "intro": "Een lamp met één schakelaar kan **uit**, **zacht** of **fel** branden. Dat zijn zijn drie **toestanden**. De schakelaar kent twee invoeren: **kort** drukken en **lang** drukken. Wat een druk doet, hangt af van de toestand waarin de lamp zit. De pijlen laten zien waar de lamp heen gaat, en de gele cirkel is de toestand van nu. Voorspel steeds de volgende toestand en klik dan op **Volgende**.",
+    "intro": "Een lamp met één schakelaar kan **uit**, **zacht** of **fel** branden, en je kunt **kort** of **lang** drukken. Wat een druk doet, hangt af van de toestand; de gele cirkel is de toestand van nu. Voorspel steeds de volgende toestand en klik dan op **Volgende**.",
     "onderschriften": [
       "De lamp is uit: de gele cirkel staat bij uit. Onderaan staat de invoer: kort, kort, lang, kort, kort.",
       "Kort: de lamp is uit en gaat zacht branden.",
@@ -122,7 +122,7 @@
       },
       {
         "vraag": "Wat is de kortste invoer die de lamp van uit naar fel brengt?",
-        "antwoord": "kort, kort: twee keer kort drukken."
+        "antwoord": "Twee keer kort drukken."
       }
     ],
     "kern": "Dezelfde invoer kan in een andere toestand iets anders doen. De toestand onthoudt precies genoeg uit het verleden om te weten wat een volgende invoer doet."
@@ -146,7 +146,7 @@
         "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
       }
     ],
-    "intro": "Een **toestand** vat samen wat een machine uit het verleden nog nodig heeft. Daarom maakt het niet uit hoe de machine in die toestand kwam: de toekomst is dan hetzelfde. Hier is een slot met drie toestanden: **leeg**, **half** en **open**. Je bedient het zelf met de knoppen **A** en **B**. Elke druk op een knop doet direct een stap, en de gele cirkel laat zien waar het slot nu zit. Met **Terug** en **Opnieuw** kun je opnieuw proberen.",
+    "intro": "Hier bedien je zelf een slot met de toestanden **leeg**, **half** en **open**, met de knoppen **A** en **B**. Elke druk is één stap; de gele cirkel laat zien waar het slot nu zit. Met **Terug** en **Opnieuw** begin je opnieuw.",
     "opdrachten": [
       {
         "vraag": "Druk achter elkaar op B, B, A. In welke toestand zit het slot?",

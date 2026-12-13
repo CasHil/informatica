@@ -4,64 +4,64 @@
     "dia": 9,
     "slug": "het-volgende-woord-kiezen",
     "titel": "Het volgende woord kiezen",
-    "intro": "Een taalmodel, de techniek achter chatbots, maakt een zin door steeds het volgende woord te kiezen. Het kijkt hoe vaak elk woord in een tekst op het laatste woord volgde. Hier is dat geteld in negen korte zinnen. Boven zie je de zin die wordt gebouwd, daaronder de telling voor het laatste woord. Klik op **Volgende** om het volgende woord te kiezen. Je kunt ook je eigen zin bouwen met de instelling hieronder.",
+    "intro": "Een taalmodel maakt een zin door steeds het volgende woord te kiezen. Het kijkt hoe vaak elk woord in negen korte zinnen op het laatste woord volgde. Klik op **Volgende** om het volgende woord te kiezen, of bouw je eigen zin bij **Probeer zelf**.",
     "begrippen": [
       {
         "term": "Taalmodel",
-        "uitleg": "Een programma dat een zin woord voor woord opbouwt. Het kiest elk volgend woord op basis van wat er in de teksten waarvan het leerde op dat woord volgde."
+        "uitleg": "Een programma dat een zin woord voor woord opbouwt. Het kiest elk volgend woord op basis van wat er in zijn trainingsdata op het vorige woord volgde."
       },
       {
         "term": "De negen zinnen",
-        "uitleg": "De tekst waarvan geteld is: de kat zit op de mat, de hond zit op de bank, de kat eet de vis, de hond eet het brood, de kat slaapt op de bank, de hond slaapt op de mat, het kind eet het brood, het kind zit op de bank, de kat zit op de mat."
+        "uitleg": "De tekst waarin geteld is: de kat zit op de mat, de hond zit op de bank, de kat eet de vis, de hond eet het brood, de kat slaapt op de bank, de hond slaapt op de mat, het kind eet het brood, het kind zit op de bank, de kat zit op de mat."
       }
     ],
     "onderschriften": [
       "De zin begint met **de**. Eronder staat wat er in de negen zinnen op **de** volgde: kat 4 keer, mat 3, hond 3, bank 3 en vis 1. In totaal 14 keer.",
-      "Gekozen: **kat**. Dat is het vaakst, maar het mag ook een ander woord zijn. Het model kijkt nu alleen nog naar het laatste woord. Na **kat** volgde zit 2 keer, eet 1 keer en slaapt 1 keer.",
-      "Gekozen: **slaapt**, ook al kwam het maar 1 keer voor van de 4. Na **slaapt** volgde altijd **op**: 2 van 2.",
+      "Gekozen: **kat**, het vaakste woord. Het model kijkt nu alleen nog naar het laatste woord. Na **kat** volgde zit 2 keer, eet 1 keer en slaapt 1 keer.",
+      "Gekozen: **slaapt**, ook al kwam het maar 1 van de 4 keer voor. Na **slaapt** volgde altijd **op**: 2 van 2.",
       "Gekozen: **op**. Na **op** volgde altijd **de**: 6 van 6. Het model heeft hier geen keuze.",
-      "Gekozen: **de**. De telling is weer dezelfde als bij het begin. Het model weet niet meer dat er al „de kat slaapt op” vooraf ging.",
+      "Gekozen: **de**. De telling is weer dezelfde als aan het begin. Het model weet niet meer dat er „de kat slaapt op” voor stond.",
       "Gekozen: **mat**, 3 van de 14 keer. Na **mat** volgde altijd het einde van de zin: 3 van 3.",
-      "Het einde. „De kat slaapt op de mat” staat nergens in de negen zinnen, dus het model heeft een nieuwe zin gebouwd. De kans daarop was 3 van 196, ongeveer 1,5 procent."
+      "Het einde. „De kat slaapt op de mat” staat nergens in de negen zinnen: het model heeft een nieuwe zin gebouwd. De kans daarop was 3 van 196, ongeveer 1,5 procent."
     ],
     "stappenMax": 11,
     "instellingen": {
       "pad": {
         "label": "De zin die wordt gebouwd",
-        "uitleg": "Woorden gescheiden door komma's, eindig met een punt. Kies elk volgend woord uit de tabel, bijvoorbeeld: de, hond, zit, op, de, bank, .",
+        "uitleg": "Woorden gescheiden door komma's, met een punt aan het eind. Kies elk woord uit de telling, bijvoorbeeld: de, hond, zit, op, de, bank, .",
         "max": 12
       }
     },
     "opdrachten": [
       {
-        "vraag": "Begin bij het woord **de**. Welke woorden volgden daarop, en hoe vaak? Wat is de kans op **kat**?",
-        "antwoord": "In totaal 14 keer: kat 4, mat 3, hond 3, bank 3 en vis 1. De kans op kat is 4 van 14."
+        "vraag": "Welke woorden volgden op **de**, en hoe vaak? Wat is de kans op **kat**?",
+        "antwoord": "Kat 4, mat 3, hond 3, bank 3 en vis 1: samen 14 keer. De kans op kat is 4 van 14."
       },
       {
-        "vraag": "Bouw met de instelling een zin die niet in de negen zinnen staat, bijvoorbeeld: de, hond, slaapt, op, de, bank, . Waarom kan dat?",
-        "antwoord": "De telling kijkt alleen naar het vorige woord, niet naar de hele zin. Elke stap is een woord dat ooit op dat woord volgde, en samen vormen ze een nieuwe zin."
+        "vraag": "Bouw bij **Probeer zelf** een zin die niet in de negen zinnen staat, bijvoorbeeld: de, hond, slaapt, op, de, bank, . Waarom kan dat?",
+        "antwoord": "De telling kijkt alleen naar het vorige woord, niet naar de hele zin. Elk woord volgde ooit op het vorige, en samen vormen ze een nieuwe zin."
       },
       {
-        "vraag": "Kies steeds het woord dat het vaakst volgt, beginnend bij **de**: kat, zit, op, de, … Wat gebeurt er met de zin?",
-        "antwoord": "De zin gaat in kringetjes: de kat zit op de kat zit op de kat zit op. Na op volgt altijd de (6 van 6), en na de volgt kat het vaakst, dus je komt steeds terug."
+        "vraag": "Kies steeds het woord dat het vaakst volgt, vanaf **de**. Wat gebeurt er met de zin?",
+        "antwoord": "Hij draait rondjes: de kat zit op de kat zit op de kat. Na op volgt altijd de, en na de volgt kat het vaakst."
       },
       {
         "vraag": "Kijk naar de telling na **op**. Hoeveel keuzes heeft het model daar?",
-        "antwoord": "Maar één: de, 6 van 6. De kans is dus 1, het model heeft geen keuze."
+        "antwoord": "Maar één: de, 6 van 6. Het model heeft daar geen keuze."
       },
       {
         "vraag": "Het model kiest woorden die vaak op elkaar volgden. Hoe kan het dan een mooie zin maken die niet waar is?",
-        "antwoord": "Het kijkt alleen naar wat waarschijnlijk volgt, niet naar wat waar is. Elke zin die klinkt als de tekst waar het van leerde, kan het bouwen."
+        "antwoord": "Het kijkt alleen naar wat waarschijnlijk volgt, niet naar wat waar is. Elke zin die klinkt als zijn trainingsdata, kan het bouwen."
       }
     ],
-    "kern": "Een taalmodel kiest het volgende woord uit een telling van wat er in de tekst op het laatste woord volgde. Zo komen er soepele zinnen uit, ook als ze niet waar zijn."
+    "kern": "Een taalmodel kiest het volgende woord uit een telling van wat er op het laatste woord volgde. Zo komen er soepele zinnen uit, ook als ze niet waar zijn."
   },
   {
     "component": "TokensTemperatuur",
     "slug": "tokens-en-temperatuur",
     "titel": "Tokens en temperatuur",
     "stappen": 3,
-    "intro": "Een taalmodel is een programma dat bij een stuk tekst uitrekent welk stukje er waarschijnlijk op volgt. Dat doet het in drie stappen: de tekst in stukjes knippen, die stukjes in getallen veranderen, en voor elk mogelijk volgend woord een kans uitrekenen. Klik op **Volgende** om de drie stappen te zien. Bij de laatste stap kun je met de schuif **Temperatuur** bepalen hoe gewaagd het model kiest en met **Trek een woord** laten kiezen.",
+    "intro": "Een taalmodel werkt in drie stappen: tekst in stukjes knippen, die stukjes in getallen veranderen en voor elk mogelijk volgend woord een kans uitrekenen. Klik op **Volgende** voor de drie stappen. Bij de laatste stap stel je met de schuif **Temperatuur** in hoe gewaagd het model kiest, en laat je het kiezen met **Trek een woord**.",
     "begrippen": [
       {
         "term": "Token",
@@ -69,17 +69,17 @@
       },
       {
         "term": "Temperatuur",
-        "uitleg": "Een instelling die bepaalt hoe voorzichtig het model kiest. Bij een lage temperatuur kiest het vrijwel altijd het meest waarschijnlijke woord, bij een hoge temperatuur worden de kansen gelijker."
+        "uitleg": "Een instelling die bepaalt hoe voorzichtig het model kiest. Bij een lage temperatuur kiest het bijna altijd het waarschijnlijkste woord, bij een hoge worden de kansen gelijker."
       },
       {
         "term": "Kans",
-        "uitleg": "Hoe groot de kans is dat dit woord als volgende wordt gekozen. Alle kansen samen zijn 100%."
+        "uitleg": "Hoe waarschijnlijk het is dat dit woord gekozen wordt. Alle kansen samen zijn 100%."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Hoeveel tokens zijn „De kat zit op de” en „kattenbak”? En welk nummer krijgt het eerste token?",
-        "antwoord": "„De kat zit op de” zijn 5 tokens, „kattenbak” zijn 3 tokens („ kat”, „ten”, „bak”). Het eerste token, „De”, krijgt in dit voorbeeld nummer 1000."
+        "vraag": "Uit hoeveel tokens bestaan „De kat zit op de” en „kattenbak”?",
+        "antwoord": "„De kat zit op de” is 5 tokens, „kattenbak” 3 („ kat”, „ten”, „bak”)."
       },
       {
         "vraag": "Zet de temperatuur op 0,2. Welke kans heeft „mat” en welke „bank”?",
@@ -87,13 +87,13 @@
       },
       {
         "vraag": "Trek tien keer een woord bij temperatuur 0,2 en daarna tien keer bij 2,0. Hoeveel verschillende woorden krijg je ongeveer?",
-        "antwoord": "Bij 0,2 vrijwel altijd één: „mat”. Bij 2,0 zijn de kansen veel gelijker (mat 35%, bank 23%, bal 16%, vloer 13%, maan 8%, auto 5%), dus je krijgt gemiddeld ongeveer vier verschillende woorden."
+        "antwoord": "Bij 0,2 bijna altijd hetzelfde woord: „mat”. Bij 2,0 zijn de kansen veel gelijker (mat 35%, bank 23%, bal 16%), dus krijg je meestal een stuk of vier verschillende woorden."
       },
       {
         "vraag": "Wanneer wil je een lage temperatuur, en wanneer een hoge?",
-        "antwoord": "Laag als je een betrouwbaar, voorspelbaar antwoord wilt, bijvoorbeeld een feit of een stuk code. Hoog als je variatie en verrassing wilt, bijvoorbeeld bij een gedicht of een verhaal. Een hoge temperatuur maakt het model ook slordiger."
+        "antwoord": "Laag als je een voorspelbaar antwoord wilt, zoals een feit of code. Hoog als je variatie wilt, zoals bij een gedicht. Een hoge temperatuur maakt het model ook slordiger."
       }
     ],
-    "kern": "Een taalmodel knipt tekst in tokens, rekent met hun nummers en geeft elk mogelijk volgend token een kans. De temperatuur bepaalt of het bijna altijd het meest waarschijnlijke kiest of juist meer variatie toelaat."
+    "kern": "Een taalmodel knipt tekst in tokens, rekent met hun nummers en geeft elk mogelijk volgend token een kans. De temperatuur bepaalt hoeveel variatie het toelaat."
   }
 ]

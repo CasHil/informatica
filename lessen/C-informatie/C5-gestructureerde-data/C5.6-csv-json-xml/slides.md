@@ -65,7 +65,7 @@ clicks: 3
 <VormenDrie />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op vraag d laten zien, dan klikken. Eén klik per vraag. De klas voorspelt eerst wat er oplicht.
+ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op opdracht 1e laten zien, dan klikken. Eén klik per vraag. De klas voorspelt eerst wat er oplicht.
 Zeg waarop de klas let: waar de waarde staat en hoe vaak het woord woonplaats terugkomt. Na klik 3 verklaart een leerling waarom Sam in CSV twee keer staat.
 Klik 1: Noors woonplaats staat in elk bestand op een andere manier: na een komma, tussen aanhalingstekens achter een naam, tussen tags.
 Klik 2: het woord woonplaats staat in CSV 1 keer (de kopregel), in JSON 2 keer (bij elke leerling) en in XML 4 keer (begin en eind, bij elke leerling). Dat is de prijs van een bestand dat zichzelf uitlegt. De bestandsgrootte van acht leerlingen zie je later: 175, 805 en 1235 bytes.
@@ -340,14 +340,14 @@ Minder dan 80% goed: de stappen van de lus op het bord: wat is rij, wat doet if,
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3, 4a, 4b
-- Vwo: 3, 5a, 5b
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: 3, 4a tot en met 4c
+- Vwo: 3, 5a tot en met 5d
+- Eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alleen, op papier. Klaar? Opdracht 6. Thuis: 4c of 5c.
+Alleen, op papier. Klaar? Opdracht 6. Thuis: 4d of 5e en 5f.
 
 </div>
 
@@ -355,10 +355,10 @@ Alleen, op papier. Klaar? Opdracht 6. Thuis: 4c of 5c.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders doe ik eerst 2c klassikaal op het bord en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan 4a (vwo: 3). Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Papier is de norm: opdracht 3, 4a, 4b en 5a, 5b zijn op papier. De computer is voor opdracht 6 en voor thuis.
-Havo: opdracht 3 (4 minuten), 4a (3 minuten) en 4b (3 minuten). Vwo: opdracht 3 (3 minuten), 5a (4 minuten) en 5b (4 minuten).
+Papier is de norm: opdracht 3, 4a tot en met 4c en 5a tot en met 5d zijn op papier. De computer is voor opdracht 6 en voor thuis.
+Havo: opdracht 3 (4 minuten), 4a (3 minuten), 4b en 4c (3 minuten). Vwo: opdracht 3 (3 minuten), 5a en 5b (4 minuten), 5c en 5d (4 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
 

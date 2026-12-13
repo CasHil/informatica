@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "wanneer-ziet-het-programma-de-knop",
     "titel": "Wanneer ziet het programma de knop",
-    "intro": "Een programma dat een lamp laat knipperen, moet ook op een noodstopknop letten. Als het programma lang slaapt, mist het de knop. Hier zie je de tijd van 0 tot 7 seconden. Bovenaan staat wanneer de knop wordt ingedrukt (drie keer, de middelste kort), daaronder de lamp en onderaan wat het programma doet. Je ziet programma 1: dat zet de lamp een halve seconde aan, slaapt, zet hem een halve seconde uit, slaapt, en kijkt dan pas of de knop is ingedrukt. Druk op **Volgende** en kijk welke drukken het programma ziet.",
+    "intro": "Bovenaan zie je wanneer de noodstopknop wordt ingedrukt, daaronder de lamp en onderaan wat het programma doet, van 0 tot 7 seconden. Programma 1 zet de lamp een halve seconde aan, slaapt, zet hem uit, slaapt en kijkt dan pas naar de knop. Druk op **Volgende** en kijk welke drukken het ziet.",
     "begrippen": [
       {
         "term": "Slapen",
@@ -38,7 +38,7 @@
     },
     "opdrachten": [
       {
-        "vraag": "Programma 1 slaapt tussen het knipperen. Voorspel eerst welke knopdrukken het ziet. Ga daarna naar de laatste stap.",
+        "vraag": "Voorspel welke knopdrukken programma 1 ziet. Ga daarna naar de laatste stap.",
         "antwoord": "De eerste druk wordt pas na 797 ms gezien, de tweede (een korte druk) wordt helemaal gemist, de derde na 793 ms. De lamp knippert perfect, maar de knop is bijna blind."
       },
       {
@@ -46,22 +46,22 @@
         "antwoord": "Na 7, 5 en 3 ms. Dit programma slaapt nooit lang: het kijkt elke 10 ms rond. Elke druk wordt gezien, ook de korte."
       },
       {
-        "vraag": "Kies programma **3**. Wat gaat er mis, en wanneer?",
-        "antwoord": "Dit programma wacht 750 ms op de sensor en slaapt dan. De eerste druk wordt pas na 567 ms gezien en de tweede wordt gemist. Tijdens het wachten is het blind. De derde druk valt buiten het wachten en wordt na 3 ms gezien."
+        "vraag": "Kies programma **3**. Welke drukken ziet het te laat of niet?",
+        "antwoord": "De eerste druk pas na 567 ms en de tweede helemaal niet: tijdens de 750 ms wachten op de sensor is het blind. De derde druk valt buiten het wachten en wordt na 3 ms gezien."
       },
       {
-        "vraag": "Kies programma **4**. Het meet ook, maar ziet toch alles. Hoe kan dat?",
+        "vraag": "Kies programma **4**. Het meet ook, maar ziet toch alles. Waardoor?",
         "antwoord": "Het wacht niet op de sensor maar onthoudt dat de meting loopt en kijkt intussen verder rond. Alle drie de drukken worden gezien, na 7, 5 en 3 ms."
       }
     ],
-    "kern": "Een programma dat lang slaapt of wacht, is blind. Laat het steeds kort rondkijken en wacht niet op een trage taak: dan zie je elke gebeurtenis op tijd."
+    "kern": "Een programma dat lang slaapt of wacht, is blind. Laat het steeds kort rondkijken en wacht niet op een trage taak."
   },
   {
     "component": "CodeSpoor",
     "dia": 8,
     "slug": "elke-taak-met-een-eigen-klok",
     "titel": "Elke taak met een eigen klok",
-    "intro": "Een programma dat twee dingen tegelijk moet doen, kan niet slapen om de lamp te laten knipperen, want dan mist het de knop. In plaats daarvan kijkt het steeds op de klok en onthoudt het per taak wanneer die voor het laatst aan de beurt was. Hier zie je zo'n lus met een lamp die om de 500 ms wisselt en een noodstopknop. Links staat de code met de regel die nu draait, rechts de waarden en de uitvoer. Druk op **Volgende** om ronde voor ronde mee te lopen.",
+    "intro": "Dit programma laat een lamp om de 500 ms wisselen en let op een noodstopknop, zonder lang te slapen. Het kijkt steeds op de klok en onthoudt per taak wanneer die voor het laatst aan de beurt was. Druk op **Volgende** om ronde voor ronde mee te lopen.",
     "begrippen": [
       {
         "term": "Klok",
@@ -82,25 +82,25 @@
         "antwoord": "490 min `laatste_knipper` (0) is 490, en dat is kleiner dan 500. De lamp is nog niet aan de beurt."
       },
       {
-        "vraag": "Wat gebeurt er als `nu` 500 is, en wat onthoudt het programma daarna?",
-        "antwoord": "500 min 0 is 500: dat is niet kleiner dan 500, dus de lamp wisselt. Daarna wordt `laatste_knipper` gelijk aan 500, zodat de volgende wissel weer 500 ms later komt."
+        "vraag": "Wat onthoudt het programma als `nu` 500 is?",
+        "antwoord": "`laatste_knipper` wordt 500. 500 min 0 is niet kleiner dan 500, dus de lamp wisselt, en de volgende wissel komt weer 500 ms later."
       },
       {
         "vraag": "Wanneer kijkt het programma naar de knop?",
-        "antwoord": "In elke ronde, na de klok-controle. De knop heeft geen periode: hij wordt steeds bekeken. In dezelfde ronde dat de knop wordt ingedrukt, volgt de noodstop."
+        "antwoord": "In elke ronde, na de klok-controle. De knop heeft geen periode, en de noodstop volgt in dezelfde ronde als de druk."
       },
       {
         "vraag": "Waarom is de `sleep(10)` onderaan geen probleem?",
         "antwoord": "10 ms is korter dan een knopdruk duurt. Een korte sleep is niet erg, een lange sleep wel."
       }
     ],
-    "kern": "Geef elke taak zijn eigen `laatste` en kijk elke ronde op de klok. Dan kun je meerdere dingen tegelijk doen zonder te slapen."
+    "kern": "Geef elke taak een eigen `laatste` en kijk elke ronde op de klok. Dan doe je meer dingen tegelijk zonder te slapen."
   },
   {
     "component": "MetingToestand",
     "slug": "een-trage-meting-als-toestand",
     "titel": "Een trage meting als toestand",
-    "intro": "Sommige sensoren zijn traag: deze heeft 750 ms nodig om te meten. Het programma wil daar niet op wachten, want dan is het blind. In plaats daarvan onthoudt het in welke toestand het zit: rust of bezig. Hieronder zie je die twee toestanden als cirkels, met pijlen die zeggen wanneer het programma van de ene naar de andere gaat. De gele cirkel is de toestand op dit moment. Druk op **Volgende** en lees steeds de zin onder het diagram.",
+    "intro": "Deze sensor heeft 750 ms nodig om te meten, en wachten maakt het programma blind. Daarom onthoudt het programma in welke toestand het zit: rust of bezig; de gele cirkel is de toestand van nu. Druk op **Volgende** en lees steeds de zin onder het diagram.",
     "begrippen": [
       {
         "term": "Toestand",
@@ -114,7 +114,7 @@
     "opdrachten": [
       {
         "vraag": "Wanneer gaat het programma van rust naar bezig?",
-        "antwoord": "Als er 2000 ms voorbij zijn sinds de vorige start. Dan start de meting en het programma onthoudt dat moment."
+        "antwoord": "Als er 2000 ms voorbij zijn sinds de vorige start. Het programma start de meting en onthoudt dat moment."
       },
       {
         "vraag": "Wat doet het programma in de toestand bezig?",
@@ -122,17 +122,17 @@
       },
       {
         "vraag": "Wanneer gaat het programma terug naar rust?",
-        "antwoord": "Zodra er 750 ms voorbij zijn sinds de start. Dan is de sensor klaar: het programma leest de meting en gaat terug naar rust."
+        "antwoord": "Zodra er 750 ms voorbij zijn sinds de start. Dan leest het programma de meting."
       }
     ],
-    "kern": "Een trage taak maak je met een toestand: start hem, ga door met andere dingen, en kom terug als de tijd voorbij is. Zo wacht je nergens op."
+    "kern": "Een trage taak knip je op met een toestand: start hem, ga door met andere dingen en kom terug als de tijd voorbij is."
   },
   {
     "component": "PollingInterrupt",
     "slug": "polling-en-interrupt",
     "titel": "Polling en interrupt",
     "stappen": 4,
-    "intro": "Een programma moet merken wanneer iemand op een knop drukt. Er zijn twee manieren. Bij **polling** kijkt het programma steeds even of de knop is ingedrukt. Bij een **interrupt** meldt de hardware de druk zelf, op het moment dat hij gebeurt. Hier zie je drie drukken op een knop en wat elke manier ermee doet. Klik op **Volgende** en vergelijk de rijen. Met de instelling kies je hoe vaak het programma kijkt.",
+    "intro": "Bij **polling** kijkt het programma steeds zelf of de knop is ingedrukt; bij een **interrupt** meldt de hardware de druk op het moment zelf. Klik op **Volgende** en vergelijk wat elke manier met drie knopdrukken doet. Met de instelling kies je hoe vaak het programma kijkt.",
     "begrippen": [
       {
         "term": "Polling",
@@ -160,22 +160,22 @@
     },
     "opdrachten": [
       {
-        "vraag": "Ga naar het resultaat van polling met 1 seconde tussen het kijken. Welke drukken mist het programma, en waarom?",
-        "antwoord": "Druk 1 (1,3 tot 1,5 s) en druk 3 (4,2 tot 4,3 s). Het programma keek om 1,0 s en 2,0 s, dus voor en na druk 1, en de knop was al los toen het weer keek. Druk 2 zag het pas om 3,0 s, 400 ms na het indrukken."
+        "vraag": "Ga naar het resultaat van polling met 1 seconde tussen het kijken. Welke drukken mist het programma?",
+        "antwoord": "Druk 1 (1,3 tot 1,5 s) en druk 3 (4,2 tot 4,3 s). Het programma keek om 1,0 en 2,0 s, voor en na druk 1, en bij druk 3 net zo. Druk 2 zag het pas om 3,0 s, 400 ms na het indrukken."
       },
       {
         "vraag": "Kies 0,25 seconde tussen het kijken. Mist het programma nog drukken?",
-        "antwoord": "Nee, bij 0,25 s ziet het alle drie, maar nog steeds te laat: druk 1 na 200 ms, druk 2 na 150 ms, druk 3 na 50 ms. Vaker kijken helpt, maar het programma kost meer werk en een snellere druk kan nog steeds gemist worden."
+        "antwoord": "Nee, het ziet alle drie, maar nog steeds te laat: na 200, 150 en 50 ms. Vaker kijken kost wel meer werk, en een nog kortere druk kan nog steeds gemist worden."
       },
       {
-        "vraag": "Wanneer reageert een interrupt op druk 3, en wat is daar anders dan bij polling?",
-        "antwoord": "Meteen, op 4,2 s. Bij polling met 1 s tussenpoos was de druk al voorbij voordat het programma keek en reageerde het helemaal niet."
+        "vraag": "Wanneer reageert een interrupt op druk 3?",
+        "antwoord": "Meteen, op 4,2 s. Bij polling met 1 s ertussen was de druk al voorbij voordat het programma keek."
       },
       {
         "vraag": "Waarom gebruik je voor een noodstopknop liever een interrupt dan polling?",
-        "antwoord": "Een noodstop mag nooit gemist worden of lang op zich laten wachten. Een interrupt reageert op het moment van de druk, ook als het programma net bezig is met iets anders."
+        "antwoord": "Een noodstop mag nooit gemist worden of lang op zich laten wachten. Een interrupt reageert op het moment van de druk, ook als het programma met iets anders bezig is."
       }
     ],
-    "kern": "Bij polling kijkt het programma zelf en mist het wat tussen twee keer kijken valt. Een interrupt onderbreekt het programma op het moment zelf, dus er gaat niets verloren."
+    "kern": "Bij polling mist het programma wat tussen twee keer kijken valt. Een interrupt onderbreekt het programma op het moment zelf, dus er gaat niets verloren."
   }
 ]

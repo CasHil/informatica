@@ -1,6 +1,6 @@
 # Antwoorden M2.6: Eindopdracht, een systeem dat een proces bestuurt
 
-Dit bestand bevat alles wat ik nodig heb om de eindopdracht te beoordelen. Alle uitkomsten zijn gedraaid met `materiaal/draai_scenarios.py` op de uitwerkingen van M2.5, met de `sim_microbit.py` van M1.1 en de `scenarios.py` van dit practicum (Python 3.13, op 7 december 2026 opnieuw gedraaid).
+Hier staat alles wat je nodig hebt om de eindopdracht te beoordelen. Alle uitkomsten komen uit `materiaal/draai_scenarios.py` met de uitwerkingen van M2.5 (opnieuw gedraaid op 13 december 2026).
 
 1. [De uitkomsten van de toets](#de-uitkomsten-van-de-toets) en wat leerlingen vaak tegenkomen
 2. [De controlemomenten en het exit-ticket](#de-controlemomenten-en-het-exit-ticket)
@@ -38,9 +38,9 @@ Wat leerlingen met een ander programma vaak zien, gedraaid:
 | K2 omschakelingen | scenario 0 en 1 | 21 en 7 | ja | geen |
 | K3 sensorfout | scenario 2 | 0,0 s | ja | de verwarming blijft uit tot de sensor weer bruikbaar is; een echte opstelling meldt dat nog niet aan een gebruiker |
 
-Die laatste kolom is wat "eerlijk" betekent: ook als alles groen is, kan de leerling zeggen wat het systeem niet doet.
+Die laatste kolom is wat "eerlijk" betekent: ook als alle eisen gehaald zijn, kan de leerling zeggen wat het systeem niet doet.
 
-**Als het proces een eis echt niet haalt.** Voorbeeld: een leerling kiest voor de kamer een eigen scenario met `buiten=0`. Dan is de verwarming te zwak om 20 graden te houden (bij 20 graden verliest de kamer meer warmte dan de verwarming levert). K1 kan dan niet gehaald worden, wat de ronde ook is. Dat is een goed gebrek om op te schrijven: de eis en het proces passen niet bij elkaar. Een leerling die dat zegt, laat zien dat hij het model begrijpt.
+**Als het proces een eis echt niet haalt.** Voorbeeld: een leerling kiest voor de kamer een eigen scenario met `buiten=0`. Dan is de verwarming te zwak om 20 graden te houden (bij 20 graden verliest de kamer meer warmte dan de verwarming levert). K1 kan dan niet gehaald worden, wat de ronde ook is. Dat is een goed gebrek om op te schrijven: de eis en het proces passen niet bij elkaar. Een leerling die dat zegt, begrijpt het model.
 
 ## Niveau per opdracht (RTTI)
 
@@ -50,7 +50,7 @@ Die laatste kolom is wat "eerlijk" betekent: ook als alles groen is, kan de leer
 | Stap 2, verbeteren | (T2) |
 | Stap 3, de eindbalans | (I) |
 | Stap 4, de proef voor de demo | (T2) |
-| Voor vwo, een eigen scenario | (I) |
+| Stap 5 (vwo), een eigen scenario | (I) |
 | Reflectieformulier, vraag 1 tot en met 4 | (I) |
 | Reflectieformulier, vraag 5 | (I) |
 
@@ -68,15 +68,15 @@ Die laatste kolom is wat "eerlijk" betekent: ook als alles groen is, kan de leer
 1. (T1) Eén verandering met de eis die viel en het getal erna, bijvoorbeeld "RONDE van 2000 naar 1500: S2 ging van 3900 naar 2400". (doel 2) Veelgemaakte foute antwoorden: twee veranderingen genoemd, of geen getal erbij ("het werkt nu").
 2. (I) Omdat een andere dag andere aankomsten, een andere buitentemperatuur of een storing kan hebben, waardoor een eis alsnog valt. (doel 1) Veelgemaakt fout antwoord: "het was toeval" zonder te zeggen wat er op een andere dag anders is.
 3. (T2) Een voorspelling met een getal en wat de toets zei. (doel 3) Veelgemaakt fout antwoord: een voorspelling zonder getal, of achteraf opgeschreven.
-4. Open vraag, geen label.
+4. Eigen antwoord.
 
 ## Het beoordelingsmodel
 
 Het practicum levert één cijfer per leerling op. Hoe zwaar dat cijfer meetelt, staat in het PTA van de school en niet hier.
 
-Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van elke leerling verwacht.
+Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je van elke leerling verwacht.
 
-| # | Onderdeel | Eindterm | Weging | Samen of alleen | Waar ik het zie |
+| # | Onderdeel | Eindterm | Weging | Samen of alleen | Waar je het ziet |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Eisen en model | M2, A1 | 15 | samen | werkblad M2.4, mijlpaal 1 |
 | 2 | Opstelling en ijking | M1, M2 | 10 | samen | werkblad M2.4, mijlpaal 2, het programma |
@@ -101,9 +101,9 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 | **7 De eigen besturing uitleggen** (15, alleen) | Kan aangewezen regels niet uitleggen | Zegt wat er staat, maar niet waarvoor het dient | Legt in eigen woorden uit wat een regel doet en waarom hij er staat, ook in code die de partner typte | Als 2, en voorspelt wat er gebeurt als de regel verandert of als de ronde of de grens verschuift |
 | **8 Demo en terugblik** (5, alleen) | Geen demo en geen reflectieformulier | Leest voor, of het formulier heeft alleen algemene zinnen | Doet een voorbereide proef met een voorspelling vooraf. Het formulier zegt wat werkt, wat niet en een verbeterpunt | Als 2, en de terugblik noemt een concreet moment en wat de leerling daardoor anders gaat doen; de tops en tips voor anderen zijn bruikbaar |
 
-**Havo en vwo.** Het model is hetzelfde; het verschil zit in de verwachting bij onderdeel 4 en 5. Havo: één ronde bepaald en de som uitgelegd; het ronde-onderzoek is geen eis. Vwo: een ronde-onderzoek met drie waarden, en bij onderdeel 5 een eigen scenario (werkblad, "Voor vwo") om op niveau 3 uit te komen. Een havoleerling die die extra's doet, mag niveau 3 halen.
+**Havo en vwo.** Het model is hetzelfde; het verschil zit in de verwachting bij onderdeel 4 en 5. Havo: één ronde bepaald en de som uitgelegd; het ronde-onderzoek is geen eis. Vwo: een ronde-onderzoek met drie waarden, en bij onderdeel 5 een eigen scenario (werkblad, stap 5) om op niveau 3 uit te komen. Een havoleerling die die extra's doet, mag niveau 3 halen.
 
-**Onderdeel 7** bepaal ik zo: het gemiddelde van de regelvragen bij mijlpaal 4 en 5, naar beneden afgerond. Reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt.
+**Onderdeel 7** bepaal je zo: het gemiddelde van de regelvragen bij mijlpaal 4 en 5, naar beneden afgerond. Reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt.
 
 ### Het cijfer berekenen
 
@@ -138,13 +138,13 @@ De grens voor een 5,5 ligt bij 50 punten.
 Het risico van werken in tweetallen is dat één leerling het werk doet en de ander het cijfer krijgt. De opzet vangt dat op vier plekken op:
 
 1. **De regelvragen** bij mijlpaal 4 (M2.5) en mijlpaal 5 (vandaag): elke leerling krijgt een eigen vraag, de ene over een regel die de ander typte.
-2. **Het logboek**: elke les schrijft elke leerling wat hij zelf deed en wat de partner deed. Twee logboeken die elkaar tegenspreken zijn een reden voor een vraag.
+2. **Het logboek**: elke les schrijft elke leerling op wat die zelf deed en wat de partner deed. Twee logboeken die elkaar tegenspreken zijn een reden voor een vraag.
 3. **De exit-tickets** van M2.4 tot en met M2.6: individueel, over de eigen besturing.
 4. **Het reflectieformulier**, vraag 2 en 3: de uitleg van een regel van de partner, en ieders beeld van de samenwerking.
 
 ### De lijst voor de regelvragen
 
-Eén regel per leerling. Ik vul hem in tijdens het aftekenen.
+Eén regel per leerling. Vul hem in tijdens het aftekenen.
 
 | Leerling | Tweetal | Mijlpaal 1 | Mijlpaal 2 | Mijlpaal 3 | Mijlpaal 4 | Regelvraag 1 (0 tot 3) | Mijlpaal 5 | Regelvraag 2 (0 tot 3) | Mijlpaal 6 | Gesprek nodig? |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -154,14 +154,14 @@ Voorbeelden van regelvragen voor vandaag, per soort (zie ook M2.5): rondleiding 
 
 ## De demoronde, het logboek en het reflectieformulier
 
-**De demoronde.** Twee tweetallen samen; elk laat in vier minuten een proef zien. Ik loop rond en luister mee en geef per leerling een niveau voor onderdeel 8:
+**De demoronde.** Twee tweetallen samen; elk laat in vier minuten een proef zien. Loop rond, luister mee en geef per leerling een niveau voor onderdeel 8:
 
 - Een voorspelling vooraf, met een getal: anders niveau 1.
 - Draaien en vergelijken met de toets; klopt het niet, dan een verklaring: niveau 2.
 - Beide partners aan het woord; de proef raakt een eis of een scenario dat ze zelf verbeterd hebben: niveau 3 kan.
 - Een goede top: "Jullie proef liet zien dat de kamer bij een sensorfout meteen uitgaat." Een goede tip: "Bij de storing duurde het even; ik had een kortere ronde verwacht." Niet bruikbaar: "leuk gedaan", "kan beter".
 
-**Het logboek en het mijlpalenoverzicht lezen.** Ik kijk naar: elke les ingevuld; "wat deed mijn partner" in beide logboeken hetzelfde verhaal; mijlpalen op tijd of met een afspraak; een moment waarop het tweetal bijstuurde (bijvoorbeeld: een deel van de testtabel werd huiswerk). Een logboek dat alleen "gewerkt aan programma" zegt, is niveau 1.
+**Het logboek en het mijlpalenoverzicht lezen.** Kijk naar: elke les ingevuld; "wat deed mijn partner" in beide logboeken hetzelfde verhaal; mijlpalen op tijd of met een afspraak; een moment waarop het tweetal bijstuurde (bijvoorbeeld: een deel van de testtabel werd huiswerk). Een logboek dat alleen "gewerkt aan programma" zegt, is niveau 1.
 
 **Het reflectieformulier lezen.**
 
@@ -185,4 +185,4 @@ Signalen die bij dit practicum passen (elk is een reden voor een vraag, geen bew
 - Twee tweetallen leveren dezelfde besturing in, met dezelfde namen en dezelfde fouten.
 - Een sprong tussen het programma van M2.5 en dat van M2.6 zonder bijgewerkte testtabel.
 
-**Het mondelinge gesprek** (vijf minuten, één leerling, het eigen programma open, de partner niet erbij): rondleiding, een regel, wat-als, een kleine verandering. De kleine verandering is de belangrijkste: wie het zelf bouwde, weet binnen een halve minuut welke regel hij moet veranderen. Hulpmiddelen die beweren te herkennen of een tekst door een AI is geschreven, gebruik ik niet als bewijs.
+**Het mondelinge gesprek** (vijf minuten, één leerling, het eigen programma open, de partner niet erbij): rondleiding, een regel, wat-als, een kleine verandering. De kleine verandering is de belangrijkste: wie het zelf bouwde, weet binnen een halve minuut welke regel er moet veranderen. Hulpmiddelen die beweren te herkennen of een tekst door een AI is geschreven, gelden niet als bewijs.

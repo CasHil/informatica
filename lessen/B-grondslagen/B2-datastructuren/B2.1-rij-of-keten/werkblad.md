@@ -2,15 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Zo tellen we stappen in deze les:
-
-- Een vakje of een knoop bekijken: **1 stap**.
-- Een element naar een ander vakje zetten (opschuiven of neerzetten): **1 stap**.
-- Een nieuwe knoop maken of een wijzer aanpassen: **1 stap**.
-
-De rij heeft altijd nog een leeg vakje achteraan. De keten heeft alleen een kop.
+> **Zo tel je stappen.** Een vakje of een knoop bekijken is 1 stap. Een element naar een ander vakje zetten (opschuiven of neerzetten) is 1 stap. Een nieuwe knoop maken of een wijzer aanpassen is 1 stap. De rij heeft altijd nog een leeg vakje achteraan; van de keten ken je alleen de kop.
 
 Bij opdracht 1 gebruik je deze twee manieren om dezelfde vijf namen te bewaren:
 
@@ -20,29 +12,29 @@ Bij opdracht 1 gebruik je deze twee manieren om dezelfde vijf namen te bewaren:
 
 Keten: `kop → Sam → Noor → Daan → Eva → Lars → ×`
 
-## Opdracht 1: samen tellen
+## Opdracht 1: tel de stappen
 
 **a.** Je vraagt het element met index 3 op (Eva). Hoeveel stappen?
 
 Rij: ........ Keten: ........
 
-**b.** Yara moet voorin. Hoeveel stappen? Teken de keten erna.
+**b.** Yara moet voorin. Hoeveel stappen? Teken ook de keten erna.
 
 Rij: ........ Keten: ........
 
-**c.** Mo moet achteraan, na Lars. Hoeveel stappen?
+**c.** Mo moet achteraan, na Lars. Hoeveel stappen? Zet bij de keten een streepje voor elke knoop die je bekijkt.
 
 Rij: ........ Keten: ........
 
-Zet bij de keten een streepje voor elke knoop die je bekijkt: ........
+**d.** Mo moet nu niet achteraan, maar na Eva komen, midden in de keten. Welke twee wijzers pas je aan, en in welke volgorde?
 
-**d.** (huiswerk) Mo moet na Eva komen, midden in de keten. Welke twee wijzers pas je aan, en in welke volgorde? Hoeveel stappen kost het in de rij en in de keten?
+**e.** Hoeveel stappen kost Mo na Eva in de rij en in de keten?
 
 Rij: ........ Keten: ........
 
 ## Opdracht 2: bij 1000 en bij 2000 namen
 
-**a.** Vul in hoeveel stappen het kost. Gebruik de telregels. Bij de rij is er nog genoeg ruimte achteraan.
+**a.** Vul in hoeveel stappen het kost. Bij de rij is er achteraan nog genoeg ruimte.
 
 | taak | rij, n = 1000 | rij, n = 2000 | keten, n = 1000 | keten, n = 2000 |
 | --- | --- | --- | --- | --- |
@@ -50,7 +42,7 @@ Rij: ........ Keten: ........
 | voorin invoegen | | | | |
 | achteraan toevoegen | | | | |
 
-**b.** Kijk per rij van de tabel wat er gebeurt als n twee keer zo groot wordt. Schrijf erbij: *blijft gelijk* of *twee keer zoveel*.
+**b.** Wat gebeurt er met het aantal stappen als n twee keer zo groot wordt? Schrijf *blijft gelijk* of *twee keer zoveel*.
 
 | taak | rij | keten |
 | --- | --- | --- |
@@ -58,9 +50,9 @@ Rij: ........ Keten: ........
 | voorin invoegen | | |
 | achteraan toevoegen | | |
 
-## Opdracht 3: kiezen
+## Opdracht 3: kies een rij of een keten
 
-Kies een rij of een keten. Schrijf er het aantal stappen bij dat je keuze verdedigt.
+Kies bij elke situatie een rij of een keten. Schrijf er het aantal stappen bij dat je keuze onderbouwt.
 
 **a.** Een muziekspeler bewaart 5000 nummers. De gebruiker springt vaak naar nummer 3000. Er komt zelden een nummer bij.
 
@@ -89,7 +81,7 @@ def pak(geheugen, kop, index):
     return geheugen[plek]["naam"]
 ```
 
-**a.** (traceren) Volg `pak(geheugen, kop, 3)` met een spoortabel. Wat geeft de functie terug?
+**a.** Volg `pak(geheugen, kop, 3)` in de tabel. Wat geeft de functie terug?
 
 | na lus | plek | naam in dat vakje |
 | --- | --- | --- |
@@ -98,42 +90,51 @@ def pak(geheugen, kop, index):
 | 2 | | |
 | 3 | | |
 
-Teken ook de keten met pijlen: in welke volgorde staan de namen?
+**b.** Teken de keten met pijlen. In welke volgorde staan de namen?
 
-**b.** (traceren en uitleggen, huiswerk)
+**c.** Met welke index geeft `pak(geheugen, kop, ...)` het woord `"Eva"`?
 
-1. Met welke derde parameter geeft `pak(geheugen, kop, ...)` het woord `"Eva"`?
-2. `pak(geheugen, kop, 5)` geeft een foutmelding. Volg de lus met de hand: welke waarde heeft `plek` na de vijfde keer? Leg uit waarom Python dan vastloopt. (Met een computer: draai het en schrijf de laatste regel van de foutmelding over.)
-3. Mo moet voorin. Python doet dit: `geheugen.append({"naam": "Mo", "volgende": 0})` en daarna `kop = 5`. Welke dictionaries in de lijst zijn nu veranderd? Hoeveel stappen kost dit (telregels)?
+**d.** `pak(geheugen, kop, 5)` geeft een foutmelding. Welke waarde heeft `plek` na de vijfde keer door de lus? Leg uit waarom het dan misgaat.
+
+**e.** Mo moet voorin. Python doet dit: `geheugen.append({"naam": "Mo", "volgende": 0})` en daarna `kop = 5`. Welke dictionaries in de lijst zijn veranderd? Hoeveel stappen kost dit?
 
 ## Opdracht 5: zelf schrijven (vwo)
 
 Je gebruikt `geheugen`, `kop` en `pak` uit opdracht 4.
 
-**a.** (schrijven) Schrijf een functie `voorin(geheugen, kop, naam)` die een nieuwe knoop voorin zet en de **nieuwe kop** teruggeeft. Test hem:
+**a.** Schrijf een functie `voorin(geheugen, kop, naam)` die een nieuwe knoop voorin zet en de **nieuwe kop** teruggeeft. Test hem zo:
 
 ```python
 kop = voorin(geheugen, kop, "Mo")
 print(pak(geheugen, kop, 0), pak(geheugen, kop, 1))
 ```
 
-**b.** (schrijven) Schrijf een functie `lengte(geheugen, kop)` die telt hoeveel knopen de keten heeft. Je weet het aantal niet vooraf, dus je gebruikt een `while`. Tip: `plek is not None` betekent "`plek` is niet `None`": er is nog een knoop. Hoeveel stappen (knopen bekijken) kost dat bij n knopen?
+**b.** Schrijf een functie `lengte(geheugen, kop)` die telt hoeveel knopen de keten heeft. Je weet het aantal niet vooraf, dus gebruik een `while`. `plek is not None` betekent: er is nog een knoop.
 
-**c.** (schrijven, extra, alleen als je klassen uit D1.26 kent) Bouw `kop → Sam → Noor → Daan` met een klasse `Knoop` die twee attributen heeft: `naam` en `volgende`. Schrijf `pak(kop, index)` zonder lijst `geheugen`. Wat is hier de wijzer?
+**c.** Hoeveel stappen kost `lengte` bij n knopen?
 
-## Opdracht 6: waarom `append` toch ongeveer één stap is (vwo, huiswerk)
+**d.** (extra) Ken je klassen? Bouw dan `kop → Sam → Noor → Daan` met een klasse `Knoop` met twee attributen: `naam` en `volgende`. Schrijf `pak(kop, index)` zonder de lijst `geheugen`. Wat is hier de wijzer?
 
-Een rij heeft een vast aantal vakjes. Wat als ze allemaal vol zijn? In deze opdracht lost de computer dat zo op: als de rij vol is, maakt hij een nieuwe rij met **twee keer zoveel vakjes** en kopieert alle elementen daarheen (1 stap per element). Daarna past het nieuwe element erin (1 stap).
+## Opdracht 6: waarom `append` toch ongeveer één stap is (vwo)
 
-**a.** Begin met een lege rij met 1 vakje. Voeg acht getallen toe. Maak een tabel: bij welke toevoeging moet er gekopieerd worden, en hoeveel elementen?
+Een rij heeft een vast aantal vakjes. Is de rij vol, dan maakt de computer een nieuwe rij met **twee keer zoveel vakjes** en kopieert alle elementen daarheen (1 stap per element). Daarna past het nieuwe element erin (1 stap).
 
-**b.** Hoeveel stappen zijn het in totaal voor 8 toevoegingen? En voor 16? Wat valt op als je het totaal deelt door het aantal toevoegingen?
+**a.** Begin met een lege rij met 1 vakje en voeg acht getallen toe. Vul de tabel in.
 
-**c.** Waarom kun je dan zeggen dat `append` "gemiddeld ongeveer een vast aantal stappen" kost, ook al is één keer kopiëren duur?
+| toevoeging | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| elementen kopiëren | | | | | | | | |
+| vakjes na afloop | | | | | | | | |
 
-## Opdracht 7: tijd meten (extra, met computer)
+**b.** Hoeveel stappen zijn het in totaal voor 8 toevoegingen? En voor 16?
 
-Hier meet je twee manieren om n getallen in een Python-lijst te zetten: achteraan met `append`, of voorin met `lijst.insert(0, x)` (dat zet `x` op index 0). `time.perf_counter()` geeft een tijd in seconden; het verschil tussen twee metingen is hoe lang het stuk ertussen duurde (B1.7).
+**c.** Deel bij b het totaal door het aantal toevoegingen. Wat valt op?
+
+**d.** Waarom kun je dan zeggen dat `append` "gemiddeld ongeveer een vast aantal stappen" kost, ook al is één keer kopiëren duur?
+
+## Opdracht 7: meet de tijd (extra)
+
+Dit programma zet n getallen in een Python-lijst: achteraan met `append`, of voorin met `lijst.insert(0, x)` (dat zet `x` op index 0). `time.perf_counter()` geeft een tijd in seconden.
 
 ```python
 import time
@@ -152,8 +153,8 @@ for n in (25_000, 50_000, 100_000):
     print(n, round(tijd(n, False), 4), round(tijd(n, True), 4))
 ```
 
-**a.** (traceren) Voorspel voor je het draait: wat gebeurt er met de tijd van `append` als n twee keer zo groot wordt? En met die van `insert(0, ...)`? Denk aan opdracht 2 en aan de verdubbelproef uit B1.7.
+**a.** Voorspel: wat gebeurt er met de tijd van `append` als n twee keer zo groot wordt? En met die van `insert(0, ...)`?
 
-**b.** Draai het programma. Klopt je voorspelling? Reken de verhouding tussen n = 50 000 en n = 100 000 uit.
+**b.** Voer het programma uit. Hoeveel keer zo lang duurt n = 100 000 als n = 50 000? Klopt je voorspelling?
 
-**c.** (uitleggen) Waarom is `insert(0, ...)` veel langzamer dan `append`, terwijl het dezelfde Python-lijst is?
+**c.** Waarom is `insert(0, ...)` veel langzamer dan `append`, terwijl het dezelfde Python-lijst is?

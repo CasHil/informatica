@@ -2,13 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle websites en adressen op dit blad zijn verzonnen of horen bij het voorbeelddomein example.com en example.nl. Een uitwisseling bestaat uit het verzoek van de browser (bovenaan) en het antwoord van de server (onderaan).
+De websites op dit blad zijn voorbeelden: example.com en example.nl.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: lees een uitwisseling
 
-## Opdracht 1: een uitwisseling lezen
+Bovenaan staat steeds het verzoek van de browser, daaronder het antwoord van de server.
 
-**a. (ik doe)**
+**a.** Vul in.
 
 ```text
 GET /nieuws.html HTTP/1.1
@@ -23,7 +23,7 @@ Content-Length: 2048
 
 Pad: ............................  Host: ............................  Statuscode: ............  Gelukt? ............
 
-**b. (wij doen)**
+**b.** Wat betekent de 3 aan het begin van de statuscode? En wat is de eerste regel van het volgende verzoek van de browser?
 
 ```text
 GET /oud.html HTTP/1.1
@@ -34,11 +34,11 @@ Location: http://www.example.nl/nieuw.html
 Content-Length: 0
 ```
 
-Wat betekent de 3 aan het begin van de code? ..................................................
+De 3 betekent: ..................................................
 
-Wat gaat de browser nu doen? Schrijf de eerste regel van het nieuwe verzoek op: ..................................................
+Het volgende verzoek: ..................................................
 
-**c. (jij doet)**
+**c.** Vul in.
 
 ```text
 GET /nieuws/spoort.html HTTP/1.1
@@ -50,13 +50,13 @@ Content-Type: text/html
 <h1>Pagina niet gevonden</h1>
 ```
 
-Welk pad vroeg de browser? ............................  Wie maakte de fout, de server of de vrager? ............................
+Pad: ............................  Wie maakte de fout, de server of de vrager? ............................
 
 Welke pagina bedoelde de gebruiker waarschijnlijk? ............................
 
-## Opdracht 2: een URL in delen
+## Opdracht 2: splits een URL in delen
 
-**a.** Zet elke URL in drie delen.
+**a.** Splits elke URL in drie delen.
 
 | URL | schema | host | pad |
 | --- | --- | --- | --- |
@@ -64,15 +64,17 @@ Welke pagina bedoelde de gebruiker waarschijnlijk? ............................
 | `http://example.com/` | | | |
 | `https://school.example.nl/rooster/klas4.html` | | | |
 
-**b.** Schrijf de twee eerste regels van het verzoek voor de eerste URL. Het verzoek begint met GET, dan het pad, dan HTTP/1.1. De tweede regel begint met Host:
+**b.** Schrijf de eerste twee regels van het verzoek voor de eerste URL.
+
+> **Zo begint een verzoek.** Regel 1: `GET`, dan het pad, dan `HTTP/1.1`. Regel 2: `Host:` en dan de host.
 
 Regel 1: ............................................
 
 Regel 2: ............................................
 
-## Opdracht 3: statuscodes
+## Opdracht 3: welke statuscode?
 
-Welke code hoort bij welke situatie? Kies uit 200, 301, 404 en 500.
+Schrijf bij elke situatie de statuscode. Kies uit 200, 301, 404 en 500.
 
 **a.** Je typt een pad waar geen pagina staat: ........
 
@@ -82,11 +84,11 @@ Welke code hoort bij welke situatie? Kies uit 200, 301, 404 en 500.
 
 **d.** Alles gaat goed: ........
 
-**e. (extra)** Een server geeft 503 terug. Bij welke groep hoort dat (2xx, 3xx, 4xx of 5xx), en wie heeft het probleem? ............................
+**e. (extra)** Een server geeft 503 terug. Wie heeft het probleem, de server of de vrager? ............................
 
-## Opdracht 4: een pagina laden (havo)
+## Opdracht 4: wat haalt de browser op? (havo)
 
-De ontwikkelaarstools van een browser laten alle verzoeken van één pagina zien. Dit overzicht is verzonnen. De kolommen zijn: methode, pad, statuscode.
+De ontwikkelaarstools van een browser laten alle verzoeken van één pagina zien. Per regel: de methode, het pad en de statuscode.
 
 ```text
 GET  /rooster.html   200
@@ -98,31 +100,37 @@ GET  /plaatje.jpg    404
 
 **a.** Hoeveel verzoeken zijn er voor deze ene pagina? ........
 
-**b.** Welk verzoek is mislukt, en wat betekent dat voor wat je ziet? ..................................................
+**b.** Welk verzoek is mislukt? Wat zie je daardoor op de pagina? ..................................................
 
-**c.** Welk verzoek moest als eerste, en waarom? ..................................................
+**c.** Welk verzoek moest als eerste? Waarom? ..................................................
 
-**d. (extra)** Welke verzoeken kon de browser pas doen nadat hij de HTML had gelezen? Leg uit.
+**d. (extra)** Welke verzoeken kon de browser pas doen nadat hij de HTML had gelezen? Waarom?
 
-## Opdracht 5: verder denken (vwo)
+## Opdracht 5: denk verder (vwo)
 
 **a.** In het verzoek staat een regel Host, terwijl het pakketje al het adres van de server draagt. Waarom is die regel toch nodig? Denk aan een server met meer dan één website.
 
 **b.** Waarom kan de browser de plaatjes niet tegelijk met de HTML opvragen?
 
-**c. (thuis)** Elk verzoek duurt 50 ms. Een pagina heeft één HTML-bestand en daarna 20 andere bestanden. Hoe lang duurt het laden als alles achter elkaar gaat? En als de browser steeds vijf bestanden tegelijk ophaalt? Reken alleen met de wachttijd van 50 ms per verzoek.
+**c.** Elk verzoek duurt 50 ms. Een pagina heeft één HTML-bestand en daarna 20 andere bestanden. Hoe lang duurt het laden als alles achter elkaar gaat? En als de browser na de HTML steeds vijf bestanden tegelijk ophaalt?
 
-## Opdracht 6: kijk zelf mee in je browser (extra, computer)
+## Opdracht 6: kijk mee in je browser (extra)
+
+Je hebt een computer nodig.
 
 1. Open example.com in je browser.
 2. Open de ontwikkelaarstools (meestal F12 of rechtermuisknop, Inspecteren) en kies het tabblad Netwerk.
 3. Laad de pagina opnieuw.
 
-Schrijf op: de statuscode van het eerste verzoek ........, het aantal verzoeken ........, en één kopregel van het antwoord ............................
+Vul in.
 
-## Opdracht 7: laat Python het verzoek sturen (extra, thuis)
+Statuscode van het eerste verzoek: ........  Aantal verzoeken: ........
 
-Voer dit programma uit (Python 3, geen extra pakket nodig). Het stuurt hetzelfde verzoek als op de slide en print het antwoord.
+Eén kopregel van het antwoord: ............................
+
+## Opdracht 7: laat Python het verzoek sturen (extra)
+
+Dit programma stuurt hetzelfde verzoek als de browser en print het antwoord. Je hebt een computer met internet nodig.
 
 ```python
 import http.client
@@ -136,11 +144,11 @@ for naam, waarde in antwoord.getheaders():
 print(antwoord.read().decode()[:200])
 ```
 
-**a.** Welke statuscode krijg je? Welke kopregels staan er?
+**a.** Voer het programma uit. Welke statuscode krijg je? Welke kopregels staan er?
 
-**b.** (traceren) Verander `"/"` in `"/bestaat-niet"`. Voorspel eerst welke statuscode je krijgt, en voer het dan uit.
+**b.** Verander `"/"` in `"/bestaat-niet"`. Welke statuscode verwacht je? Schrijf je voorspelling op en voer het programma daarna uit.
 
-**Geen internet of geblokkeerd?** Dan werkt het programma niet. Gebruik dan deze voorbeelduitvoer bij a. Het is een vereenvoudigd voorbeeld, niet echt gemeten: bij een echte uitvoer staan meer kopregels (bijvoorbeeld de datum) en kunnen de waarden anders zijn.
+> **Werkt het niet?** Zonder internet werkt het programma niet. Gebruik dan bij a deze ingekorte uitvoer. Een echte uitvoer heeft meer kopregels, en de waarden kunnen anders zijn.
 
 ```text
 200 OK

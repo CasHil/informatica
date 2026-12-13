@@ -14,7 +14,7 @@ Schetsen en prototypes
 <!--
 Les O3.1. Vorige les: O2.3 Van resultaten naar verbeterpunten. Volgende les: O3.2 Practicum: ontwerpen, testen, verbeteren.
 Klaarleggen: per leerling twee vellen papier (half A4 of A5) en een stift, werkblad O3.1, wisbordjes, briefjes voor het exit-ticket. Voor mijn demo: drie kaartjes (A6) met de schermen van slide 9, zelf getekend, plus een vierde met het scherm "Verlengen kan niet". Geen computers voor de leerlingen.
-Leenbox is de verzonnen app van O2.3.
+Leenbox is de app van O2.3.
 -->
 
 ---
@@ -276,8 +276,8 @@ Taak: een oplader voor morgen reserveren. Werkblad opdracht 2.
 <Timer :minuten="5" />
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:36). Ik doe, wij doen, jij doet. Doel 1 en 3. Werkblad opdracht 2 heeft vier lege telefoonkaders.
-Ik doe (1 minuut): scherm 1 op het bord: "Kies oplader" met drie rijen en een knop Reserveer. "Ik teken de gele rand om Reserveer: hier tikt de tester. Dan komt een pijl."
+BEGELEIDE INOEFENING (0:30 tot 0:36). Ik doe, wij doen, jij doet. Doel 1 en 3. Werkblad opdracht 2a heeft vier lege telefoonkaders.
+Ik doe (1 minuut): scherm 1 op het bord: "Kies oplader" met drie rijen en een knop Reserveer. "Ik teken een dikke rand om Reserveer: hier tikt de tester. Dan komt een pijl."
 Wij doen (2 minuten): scherm 2 "Bevestig" en scherm 3 "Gelukt" samen. De klas tekent mee; ik vraag per scherm: "Wat staat erop? Waar tik je?"
 Jij doet (2 minuten): scherm 4, zelfstandig. Welke toestand ontbreekt nog?
 Daarna controle 5, schrijven en laten zien zonder slide: "Hoeveel schermen heeft jouw prototype nu minstens?" Goed is 4: kies, bevestig, gelukt, mislukt. Wie 3 schrijft, vergat de toestand mislukt. Wie 2 schrijft, telt alleen begin en eind. Wie 5 of meer schrijft, krijgt de vraag "welke extra?"; goed als het een toestand is, zoals Bezig.
@@ -288,21 +288,21 @@ Heeft minder dan 80% het goed, dan tekenen we scherm 4 samen en pas daarna werkt
 
 # Aan het werk, op jouw route
 
-- Havo: 3a, 3b, 3c. Vwo: ook 4
+- Havo: opdracht 3. Vwo: ook 4
 - De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6. Ik kijk mee
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging. Anders doen we eerst scherm 4 samen en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, 3c met je buur, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, 3d met je buur, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
 Opdracht 3: een papieren prototype voor "Zeg een reservering af" met minstens vier schermen, dus ook de bevestiging en ongedaan maken (dat was probleem E in O2.3).
-Havo: 3a schermen tekenen (5 minuten), 3c testen met de buur (3 minuten), 2 minuten overgang.
-Vwo: 3a (4 minuten), 3c (3 minuten), 4: je schrijft bij twee ontwerpkeuzes op welk model van de modellenkaart (O1) erbij past, en wat je verwacht (3 minuten).
+Havo: 3a tot en met 3c (5 minuten), 3d testen met de buur (3 minuten), 2 minuten overgang.
+Vwo: 3a tot en met 3c (4 minuten), 3d (3 minuten), 4: je schrijft bij twee ontwerpkeuzes op welk model uit de tabel (O1) erbij past, en wat je verwacht (3 minuten).
 Huiswerk: havo opdracht 4 en 5 (ongeveer 14 minuten), vwo opdracht 5 en 6 (ongeveer 14 minuten).
-Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan scherm 4. Daarna vraag ik bij 3a "Wat is je volgende stap?" en bij 3c en 4 "Hoe controleer je dat?".
+Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan scherm 4. Daarna vraag ik bij 3a "Wat is je volgende stap?" en bij 3d en 4 "Hoe controleer je dat?".
 -->
 
 ---

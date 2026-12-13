@@ -41,7 +41,7 @@ Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen.
 
 Begin en eindig in A. Bezoek elke stad één keer. Je hebt twee minuten.
 
-<Kaart :breedte="460" />
+<Kaart :breedte="430" />
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Op het werkblad staan de kaart (opdracht 1) en de afstandstabel. Tweetallen of alleen.
@@ -275,7 +275,7 @@ clicks: 1
 CONTROLE 5 (0:34 tot 0:35), doel 1 en 2. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: C. 28 gedeeld door 30 is 0,93. Dit is een maximumprobleem, dus de vraag is: "hoeveel procent van het beste?" Bij de route was het "hoeveel procent langer?" Bij een ronde zoek je de kortste, bij een score de hoogste, dus kijk bij elk probleem welke kant beter is.
 Wie A kiest, geeft het verschil in punten (2) als percentage. Wie B kiest, rekent 2 gedeeld door 30 (7%): dat is hoeveel de uitkomst van het beste afwijkt, niet hoeveel procent van het beste je hebt. Wie D deelt 30 door 28.
-Heeft minder dan 80% het goed, dan doen we opdracht 3a samen voor het zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we opdracht 2d samen voor het zelfstandig werken.
 -->
 
 ---
@@ -285,11 +285,11 @@ Heeft minder dan 80% het goed, dan doen we opdracht 3a samen voor het zelfstandi
 - Havo: opdracht 3, 4 en 5
 - Vwo: opdracht 4, 5 en 6
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Twijfel je? Begin met opdracht 3. Klaar? Het volgende onderdeel, dan 7b. Ik kijk mee.
+Twijfel je? Begin met opdracht 3. Klaar? Maak opdracht 7b.
 
 </div>
 
@@ -297,7 +297,7 @@ Twijfel je? Begin met opdracht 3. Klaar? Het volgende onderdeel, dan 7b. Ik kijk
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 1, 3 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (het volgende onderdeel, dan 7b).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (het volgende onderdeel, dan 7b).
 Wie bij controle 1, 3 of 5 fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 (Python met rondes.py) is huiswerk: daar is een computer voor nodig.
 -->
 

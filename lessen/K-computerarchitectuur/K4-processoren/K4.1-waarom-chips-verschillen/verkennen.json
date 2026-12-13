@@ -4,15 +4,15 @@
     "dia": 5,
     "slug": "kernen-en-kloksnelheid",
     "titel": "Kernen en kloksnelheid",
-    "intro": "Een chip kan sneller worden door meer kernen te geven, of door een hogere kloksnelheid. Allebei kosten ze stroom, en elk apparaat kan maar een beperkt vermogen aan. Hier ontwerp je een chip: kies een apparaat, een taak, het aantal kernen en de kloksnelheid. Rechts zie je de tijd die de taak kost (één kern op 1 GHz doet de taak in tijd 100) en het vermogen. Een taak die goed te verdelen is, profiteert van veel kernen. Een taak die bijna alles na elkaar doet, niet. Probeer met **Toon de beste drie** welk ontwerp wint.",
+    "intro": "Ontwerp een chip: kies een apparaat, een taak, het aantal kernen en de kloksnelheid. Rechts zie je hoe lang de taak duurt (één kern op 1 GHz doet er 100 over) en hoeveel vermogen de chip gebruikt. Met **Toon de beste drie** zie je welk ontwerp wint.",
     "opdrachten": [
       {
         "vraag": "Kies **telefoon** met de taak **goed te verdelen**. Probeer 16 kernen op 1 GHz en daarna 2 kernen op 2 GHz. Welke is sneller?",
-        "antwoord": "16 kernen op 1 GHz: tijd ongeveer 16, vermogen 4 W. 2 kernen op 2 GHz is tijd ongeveer 28 bij 4 W. Beide passen binnen de 5 W van de telefoon, maar veel kernen wint bij deze taak."
+        "antwoord": "16 kernen op 1 GHz: tijd ongeveer 16, vermogen 4 W. 2 kernen op 2 GHz: tijd ongeveer 28, ook 4 W. Bij deze taak winnen veel kernen."
       },
       {
-        "vraag": "Houd de **telefoon**, maar kies nu de taak **bijna alles na elkaar**. Wat is nu het beste ontwerp (druk op **Toon de beste drie**)?",
-        "antwoord": "2 kernen op 2 GHz, tijd ongeveer 48. De extra kernen helpen weinig, want het meeste werk moet na elkaar. 16 kernen op 1 GHz geeft ongeveer 91. Hier is een hogere klok beter dan meer kernen."
+        "vraag": "Houd de **telefoon**, maar kies de taak **bijna alles na elkaar**. Wat is nu het beste ontwerp?",
+        "antwoord": "2 kernen op 2 GHz, tijd ongeveer 48. 16 kernen op 1 GHz geeft ongeveer 91, want het meeste werk moet na elkaar. Hier is een hogere klok beter dan meer kernen."
       },
       {
         "vraag": "Kies **laptop** en de taak **bijna alles na elkaar**. Wat is het beste ontwerp, en hoeveel vermogen gebruikt het?",
@@ -20,10 +20,10 @@
       },
       {
         "vraag": "Zet de klok van 1 op 2 GHz bij 1 kern. Hoeveel meer vermogen kost dat?",
-        "antwoord": "Het vermogen wordt 8 keer zo groot (van 0,25 naar 2 W), terwijl de taak maar twee keer zo snel klaar is. Daarom kost een hogere klok veel meer dan meer kernen."
+        "antwoord": "Het vermogen wordt 8 keer zo groot (van 0,25 naar 2 W), terwijl de taak maar twee keer zo snel klaar is. Een hogere klok kost dus veel meer dan een extra kern."
       }
     ],
-    "kern": "Welke chip het beste is hangt af van het apparaat en de taak. Meer kernen helpen alleen bij werk dat te verdelen is, en een hogere klok kost snel veel vermogen.",
+    "kern": "Welke chip het beste is, hangt af van het apparaat en de taak. Meer kernen helpen alleen bij werk dat te verdelen is, en een hogere klok kost snel veel vermogen.",
     "begrippen": [
       {
         "term": "Kern",
@@ -48,11 +48,11 @@
     "dia": 11,
     "slug": "wet-van-moore",
     "titel": "De wet van Moore",
-    "intro": "Een chip bestaat uit miljoenen piepkleine schakelaartjes: **transistors**. De poorten uit de schakelingen zijn ervan gemaakt. Sinds 1971 passen er steeds meer op één chip. De wet van Moore zegt: ongeveer elke twee jaar twee keer zoveel. Hier zie je acht chips tussen 1971 en 2022. Klik op **Volgende** om ze toe te voegen. De balk laat het aantal transistors zien. De streep erop laat zien waar de balk zou eindigen als het aantal vanaf 1971 elke twee jaar verdubbelde.",
+    "intro": "Een chip bestaat uit piepkleine schakelaars: **transistors**. De wet van Moore zegt dat er ongeveer elke twee jaar twee keer zoveel op een chip passen. Klik op **Volgende** om acht chips van 1971 tot 2022 toe te voegen; de streep op een balk laat zien waar hij zou eindigen bij precies elke twee jaar verdubbelen.",
     "opdrachten": [
       {
-        "vraag": "Voorspel: hoeveel keer zoveel transistors heeft de chip van 2022 dan de chip van 1971? Klik door tot het einde.",
-        "antwoord": "Ongeveer 35 miljoen keer zoveel: 80 miljard gedeeld door 2300. De balk is maar ongeveer 3 keer zo lang, doordat de schaal logaritmisch is."
+        "vraag": "Voorspel: hoeveel keer zoveel transistors heeft de chip van 2022 als die van 1971? Klik daarna door tot het einde.",
+        "antwoord": "Ongeveer 35 miljoen keer zoveel: 80 miljard gedeeld door 2300. De balk is maar ongeveer 3 keer zo lang, omdat de schaal logaritmisch is."
       },
       {
         "vraag": "Welke balken zijn bijna even lang als de streep, en welke blijven er een stuk onder?",
@@ -63,11 +63,11 @@
         "antwoord": "32 keer: vijf verdubbelingen, 2 × 2 × 2 × 2 × 2."
       },
       {
-        "vraag": "Waarom kun je een balk van 80 miljard en een balk van 2300 op één plaatje zetten?",
+        "vraag": "Hoe passen een balk van 80 miljard en een balk van 2300 op één plaatje?",
         "antwoord": "Op een logaritmische schaal stelt een even lang stuk steeds tien keer zoveel voor. Daardoor passen heel kleine en heel grote aantallen op één plaatje."
       }
     ],
-    "kern": "Het aantal transistors per chip verdubbelt ongeveer elke twee jaar. Dat is exponentiële groei, en daarom heb je een logaritmische schaal nodig om hem te tekenen.",
+    "kern": "Het aantal transistors per chip verdubbelt ongeveer elke twee jaar. Om zo'n snelle groei te tekenen, heb je een logaritmische schaal nodig.",
     "begrippen": [
       {
         "term": "Transistor",
@@ -79,7 +79,7 @@
       }
     ],
     "onderschriften": [
-      "Acht rijen, elk een jaar, voor een chip die we nog moeten laten zien. De schaal is logaritmisch: een even lang stuk betekent steeds tien keer zoveel. De streep op elke balk laat zien waar hij zou eindigen als het aantal elke twee jaar verdubbelt.",
+      "Acht rijen, één per jaar. De schaal is logaritmisch: een even lang stuk betekent steeds tien keer zoveel. De streep laat zien waar een balk zou eindigen bij elke twee jaar verdubbelen.",
       "1971: de eerste microprocessor heeft 2300 transistors. Dit is het beginpunt voor de verdubbelingen.",
       "1978: 29 duizend transistors, ongeveer 13 keer zoveel als in 1971. De streep staat bij 26 duizend: de werkelijkheid zit er dicht bij.",
       "1985: 275 duizend, ongeveer 120 keer zoveel als in 1971. De streep staat bij 294 duizend, dus bijna precies op de verdubbeling.",

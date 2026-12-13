@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Acht verzonnen beroepen met het deel van de uren dat een programma kan overnemen.
+ * Acht beroepen (voorbeeldgetallen) met het deel van de uren dat een programma kan overnemen.
  * Klik 0: de balken. Klik 1 tot en met 3: drempel 30, 50 en 70 procent, en hoeveel beroepen
  * "in gevaar" zijn. Klik 4: het gemiddelde deel van de uren. Het beeld hangt alleen af van het
  * kliknummer. Zet `clicks: 4` op de slide.

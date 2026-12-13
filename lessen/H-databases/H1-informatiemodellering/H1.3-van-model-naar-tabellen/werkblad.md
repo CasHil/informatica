@@ -2,10 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle clubs, personen en gegevens in dit werkblad zijn verzonnen.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 ## Opdracht 1: Smash in de database
 
 De club heeft deze drie tabellen. Van het team weet de club nog niet welk lid erin speelt.
@@ -29,17 +25,19 @@ De club heeft deze drie tabellen. Van het team weet de club nog niet welk lid er
 | 2 | Beachtoernooi |
 | 3 | Herfstcup |
 
-**a.** Sam speelt in Jeugd 16. Yara en Fenna spelen in Dames 1. Daan speelt in Heren 1. Wat schrijf je op, en in welke tabel, zodat je het later terugvindt?
+**a.** Sam speelt in Jeugd 16. Yara en Fenna spelen in Dames 1. Daan speelt in Heren 1. Schrijf op wat je bewaart en in welke tabel, zodat je het later terugvindt.
 
 .............................................................................................
 
-**b.** Yara doet mee aan alle drie de toernooien. Sam doet mee aan de Voorjaarscup. Daan doet mee aan de Voorjaarscup en de Herfstcup. Fenna doet aan geen enkel toernooi mee. Wat schrijf je op, en in welke tabel?
+**b.** Yara doet mee aan alle drie de toernooien. Sam doet mee aan de Voorjaarscup. Daan doet mee aan de Voorjaarscup en de Herfstcup. Fenna doet aan geen enkel toernooi mee. Schrijf op wat je bewaart en in welke tabel.
 
 .............................................................................................
 
-**c.** De club houdt ook bij of een inschrijving betaald is. Yara heeft voor de Voorjaarscup en het Beachtoernooi betaald, maar nog niet voor de Herfstcup. Waar schrijf je dat op?
+**c.** De club houdt ook bij of een inschrijving betaald is. Yara heeft voor de Voorjaarscup en het Beachtoernooi betaald, maar nog niet voor de Herfstcup. Schrijf op waar je dat bewaart.
 
 .............................................................................................
+
+> **Zo zet je een model om in tabellen.** Elk kader wordt een tabel, met de naam in het meervoud. Bij een één-op-veel-verband komt de verwijzing in de tabel aan de N-kant. Een veel-op-veel-verband wordt een tussentabel met twee verwijzingen en de gegevens die bij de combinatie horen.
 
 ## Opdracht 2: samen oefenen, de bieb van De Leeshoek
 
@@ -50,14 +48,14 @@ Afdeling (afdeling_id, naam)  1 --- bevat --- N  Boek (boek_id, titel)
 Boek (boek_id, titel)  N --- geleend door --- N  Lid (lid_id, naam)
 ```
 
-**a.** Zet de eerste lijn om in tabellen. Waar komt de verwijzing? Schrijf de kolommen van beide tabellen op en onderstreep de primaire sleutels.
+**a.** Zet de eerste lijn om in tabellen. Schrijf de kolommen van beide tabellen op, onderstreep de primaire sleutels en zet een pijl (→) bij de verwijzing.
 
 | tabel | kolommen |
 | --- | --- |
 | afdelingen | |
 | boeken | |
 
-**b.** Zet de tweede lijn om. Welke nieuwe tabel heb je nodig? Het gegeven "geleend op" (datum) hoort bij een uitlening. Schrijf de kolommen op.
+**b.** Zet de tweede lijn om in een nieuwe tabel, `uitleningen`. Het gegeven "geleend op" (een datum) hoort bij een uitlening. Schrijf de kolommen op.
 
 | tabel | kolommen |
 | --- | --- |
@@ -89,32 +87,28 @@ Lid  N --- volgt --- N  Les
 | | | | |
 | | | | |
 
-## Opdracht 4: tabellen terug lezen (havo in de les, vwo huiswerk)
+## Opdracht 4: tabellen terug lezen
 
-**a.** Er zijn twee tabellen: `boeken(boek_id, titel, schrijver_id)` en `schrijvers(schrijver_id, naam)`. Welk verband is dit? Zeg het in twee zinnen. Waar staat de N?
+**a.** Er zijn twee tabellen: `boeken(boek_id, titel, schrijver_id)` en `schrijvers(schrijver_id, naam)`. Welk verband is dit? Schrijf het op in twee zinnen.
 
-**b.** Er zijn drie tabellen: `leerlingen(leerling_id, naam)`, `vakken(vak_id, naam)` en `volgt(volgt_id, leerling_id, vak_id)`. Welk verband zit tussen leerlingen en vakken? Teken de lijn met de getallen.
+**b.** Bij welk kader staat de N in het diagram van opdracht a?
 
-**c.** Iemand bouwt voor Smash de tabel `teams(team_id, naam, lid_id)`. Waarom gaat dit mis? Gebruik het woord "cel".
+**c.** Er zijn drie tabellen: `leerlingen(leerling_id, naam)`, `vakken(vak_id, naam)` en `volgt(volgt_id, leerling_id, vak_id)`. Teken de lijn tussen Leerling en Vak, met de getallen.
 
-## Opdracht 5: sleutels in de tussentabel (vwo in de les)
+**d.** Iemand bouwt voor Smash de tabel `teams(team_id, naam, lid_id)`. Waarom gaat dit mis? Gebruik het woord "cel".
 
-**a.** In `inschrijvingen(inschrijving_id, lid_id, toernooi_id, betaald)` kan Yara twee rijen hebben voor dezelfde Voorjaarscup. Is dat erg? Wat zou je kunnen doen met `lid_id` en `toernooi_id` samen?
+## Opdracht 5: sleutels in de tussentabel (vwo)
 
-**b.** Een school wil bijhouden welke leerling welk vak volgt, zonder verdere gegevens. Heb je dan nog een tussentabel nodig? Leg uit.
+In `inschrijvingen(inschrijving_id, lid_id, toernooi_id, betaald)` kan Yara twee rijen hebben voor dezelfde Voorjaarscup.
 
-**c.** (Huiswerk.) Schrijf alle tabellen van Smash op: lid, team, trainer, toernooi en inschrijving. Gebruik het diagram van H1.1 en H1.2: lid N bij team 1, team N bij trainer 1, lid N bij toernooi N.
+**a.** Leg uit waarom dat een probleem is.
 
-## Opdracht 6: je eigen situatie (huiswerk)
+**b.** Wat zou je kunnen doen met `lid_id` en `toernooi_id` samen?
+
+**c.** Een school wil bijhouden welke leerling welk vak volgt, zonder verdere gegevens. Heb je dan nog een tussentabel nodig? Leg uit.
+
+**d.** Schrijf alle tabellen van Smash op: lid, team, trainer, toernooi en inschrijving. Gebruik het diagram van H1.1 en H1.2: lid N bij team 1, team N bij trainer 1, lid N bij toernooi N.
+
+## Opdracht 6: je eigen situatie
 
 Neem je ER-diagram uit H1.2 opdracht 6. Zet het om in tabellen: schrijf de kolommen op, onderstreep de primaire sleutels, zet een pijl bij elke verwijzing, en schrijf bij elke tabel twee voorbeeldrijen.
-
-## Exit-ticket
-
-Naam: ............................................
-
-1. Een klant plaatst veel bestellingen. Een bestelling hoort bij één klant. Teken de twee tabellen met hun kolommen. Waar staat de verwijzing?
-
-2. Een leerling volgt veel vakken en een vak heeft veel leerlingen. Welke tabellen heb je nodig?
-
-3. Wat snap je nog niet helemaal?

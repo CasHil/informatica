@@ -2,8 +2,6 @@
 
 ## Opdracht 1
 
-De tabellen staan op het werkblad. Een router leest alleen het begin van het adres (de eerste drie getallen).
-
 **a.** (T1) Naar 192.0.2.40: begin 192.0.2. A: geef door aan B. B: bezorgen. Route: **A, B** (2 routers).
 
 **b.** (T1) Naar 203.0.113.80: begin 203.0.113. A: C. C: D. D: bezorgen. Route: **A, C, D** (3 routers).
@@ -13,14 +11,14 @@ De tabellen staan op het werkblad. Een router leest alleen het begin van het adr
 **d.** (T2) C valt uit. A heeft voor 203.0.113 de reserveregel: B. B: D. D: bezorgen. Route: **A, B, D** (3 routers). Dat is een andere weg, maar even lang.
 
 Veelgemaakte fouten:
-- De leerling noemt Noor of de bezorger als router: een router geeft door, een laptop doet dat niet.
-- De leerling kijkt naar de laatste getallen (.9 of .80) in plaats van het begin: hij zoekt dan geen passende regel.
+- Noor als router tellen: een router geeft door, een laptop niet.
+- Naar de laatste getallen kijken (.9 of .80) in plaats van naar het begin: dan past geen enkele regel.
 
 ## Opdracht 2
 
 **a.** (T1)
 
-| Adres | Geldig? | Waarom niet? |
+| adres | geldig? | waarom niet? |
 | --- | --- | --- |
 | 192.0.2.255 | geldig | 255 is het grootste getal dat past |
 | 198.51.100.1.5 | niet geldig | vijf getallen in plaats van vier |
@@ -28,9 +26,9 @@ Veelgemaakte fouten:
 | 198.51.100.0 | geldig | 0 mag |
 | 192.0.2 | niet geldig | drie getallen in plaats van vier |
 
-**b.** (T1) 256 × 256 × 256 × 256 = 4 294 967 296, dus ruim **4 miljard** (afgerond op miljarden; precies 4,29 miljard). Hetzelfde getal is 2³².
+**b.** (T1) 256 × 256 × 256 × 256 = 4 294 967 296, dus ongeveer **4 miljard**. Hetzelfde getal is 2³².
 
-**c.** (R) Er zijn maar ruim 4 miljard IPv4-adressen en meer apparaten, daarom bestaat IPv6 met veel meer adressen.
+**c.** (R) Er zijn maar ruim 4 miljard IPv4-adressen en er zijn meer apparaten. IPv6 heeft veel meer adressen.
 
 Veelgemaakte fouten: 4 × 256 = 1024 (optellen in plaats van vermenigvuldigen); 256 × 256 = 65 536 (twee getallen in plaats van vier).
 
@@ -38,11 +36,11 @@ Veelgemaakte fouten: 4 × 256 = 1024 (optellen in plaats van vermenigvuldigen); 
 
 **a.** (T1) 203.0.113.9.
 
-**b.** (T2) mail.example.nl (omgekeerd opzoeken: eerst het adres, dan de naam in dezelfde rij).
+**b.** (T2) mail.example.nl (zoek het adres en lees de naam in dezelfde rij).
 
 **c.** (T2) "Niet gevonden": er is geen rij met die naam. DNS verzint geen adres.
 
-**d.** (I) R1 zoekt in zijn tabel op het begin van een adres, dus op getallen. Een naam heeft zo'n begin niet, dus R1 weet niet in welke regel hij moet kijken. De naam moet eerst met DNS in een adres worden omgezet.
+**d.** (I) Een router zoekt in zijn tabel op het begin van een adres, dus op getallen. Een naam heeft zo'n begin niet, dus de router vindt geen passende regel. De naam moet eerst met DNS in een adres worden omgezet.
 
 ## Opdracht 4
 
@@ -58,7 +56,7 @@ Veelgemaakte fouten: 4 × 256 = 1024 (optellen in plaats van vermenigvuldigen); 
 
 **a.** (T2) 2¹²⁸ ÷ 2³² = 2⁹⁶ keer zoveel, ongeveer **7,9 × 10²⁸** keer zoveel. (Controle: 2⁹⁶ = 79 228 162 514 264 337 593 543 950 336.)
 
-**b.** (I) Volgorde: wortelserver (1), server voor .nl (2), server van example.nl (3). In de lijst van het werkblad: de tweede regel is 1, de derde regel is 2, de eerste regel is 3. Samenvatting: vraag, doorverwijzing, vraag, doorverwijzing, antwoord.
+**b.** (I) Volgorde: wortelserver (1), server voor .nl (2), server van example.nl (3). Op het werkblad: ( 3 ), ( 1 ), ( 2 ), van boven naar beneden.
 
 **c.** (I) Bijvoorbeeld: één computer zou alle vragen van de wereld krijgen en overbelast raken; als hij uitvalt, werkt niets meer; één partij zou alle namen moeten beheren; ver weg betekent langzaam. (Twee redenen zijn genoeg.)
 
@@ -79,13 +77,13 @@ def geldig_ipv4(adres):
     return True
 ```
 
-Uitvoer voor de vijf adressen: `True`, `False`, `False`, `False`, `False`. Uitgevoerd met Python 3.13; de uitvoer is hetzelfde vanaf 3.11.
+Uitvoer voor de vijf adressen: `True`, `False`, `False`, `False`, `False`. Uitgevoerd met Python 3.15; de uitvoer is hetzelfde vanaf 3.11.
 
-Opmerking: deze functie laat ook "01.2.3.4" toe (voorloopnul); voor de les is dat geen probleem.
+Deze functie keurt ook "01.2.3.4" goed (een voorloopnul). Voor deze opdracht is dat goed genoeg.
 
 ## Exit-ticket
 
 1. (R) Er zijn maar ruim 4 miljard IPv4-adressen en er zijn meer apparaten dan adressen. (doel 1) Veelgemaakte antwoorden: "IPv6 is sneller" (een adres zegt niets over snelheid) en "de namen zijn op" (het gaat om adressen, niet om namen).
 2. (T1) DNS zet een naam om in een adres, bijvoorbeeld school.example.nl wordt 192.0.2.40. (doel 2) Veelgemaakte antwoorden: "DNS stuurt het pakketje door" (DNS bezorgt niets) en een voorbeeld zonder adres.
 3. (T1) Nee. Een router kent alleen zijn eigen tabel en geeft het pakketje door aan de volgende stap voor het begin van het adres. (doel 3) Veelgemaakte antwoorden: "ja, hij kent de weg naar de server" en "hij kijkt naar de laatste getallen".
-4. Eigen antwoord, geen label. Gebruik deze antwoorden voor de start van E1.8.
+4. Eigen antwoord, zonder label. Gebruik de antwoorden voor de start van E1.8.

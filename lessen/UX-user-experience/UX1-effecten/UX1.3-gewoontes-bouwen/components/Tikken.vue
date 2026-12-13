@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Twee verzonnen apps die beide 4 sterren geven in de eerste 12 tikken.
+ * Twee apps die beide 4 sterren geven in de eerste 12 tikken.
  * A (Dagster) geeft een ster bij tik 3, 6, 9 en 12: te voorspellen.
  * B (Verras) geeft een ster bij tik 2, 3, 9 en 11: niet te voorspellen.
  * Na tik 12 stopt het geven in allebei. Elke klik is één tik (klik 1 tot 20).

@@ -2,13 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: kies drie notities
 
-Leenbox en Kluis zijn verzonnen apps. De testers en hun uitslagen zijn verzonnen.
-
-## Opdracht 1: Leenbox, de eerste keuze
-
-Leenbox is een app van de mediatheek: je reserveert een oplader of kabel (taak 1), verlengt je lening (taak 2) en zegt een reservering af (taak 3). Vijf testers deden de test: Sam, Noor, Daan, Yara en Mo. De notulist schreef op wat hij zag en hoorde.
+Leenbox is een app van de mediatheek. Je reserveert er een oplader of kabel mee (taak 1), verlengt je lening (taak 2) en zegt een reservering af (taak 3). Vijf testers deden de test: Sam, Noor, Daan, Yara en Mo. De notulist schreef op wat hij zag en hoorde.
 
 | Nr | Notitie |
 | --- | --- |
@@ -25,17 +21,19 @@ Leenbox is een app van de mediatheek: je reserveert een oplader of kabel (taak 1
 | 11 | Mo, taak 3: tikt op Afzeggen bij de verkeerde reservering; die is meteen weg, zonder vraag |
 | 12 | Alle vijf: zoeken 2 tot 3 s naar het tabblad Mijn leningen (klein en lichtgrijs) |
 
-Jullie team heeft tijd voor drie verbeteringen. Kies drie notities om als eerste aan te pakken.
+**a.** Jullie team heeft tijd voor drie verbeteringen. Welke drie notities pak je als eerste aan?
 
-Gekozen notities: ........  ........  ........
+Notities: ........  ........  ........
 
-Waarom deze drie? ..............................................................................................
+**b.** Waarom kies je deze drie?
 
-..............................................................................................................................
+...............................................................................................
 
-## Opdracht 2: Kluis, de matrix (begeleide inoefening)
+...............................................................................................
 
-Kluis is een app waarmee je het slot van je schoolkluisje opent (taak 1) en een defect meldt (taak 2). Vier testers: Fenna, Ravi, Tess en Joris.
+## Opdracht 2: maak de matrix van Kluis
+
+Met de app Kluis open je het slot van je schoolkluisje (taak 1) en meld je een defect (taak 2). Vier testers deden de test: Fenna, Ravi, Tess en Joris.
 
 | Nr | Notitie |
 | --- | --- |
@@ -50,7 +48,7 @@ Kluis is een app waarmee je het slot van je schoolkluisje opent (taak 1) en een 
 | 9 | Joris, taak 2: ook "Fout 4" en een leeg formulier, hij begint opnieuw |
 | 10 | Ravi, taak 2: tikt op Verwijder bij Mijn kluis; de kluis is meteen losgekoppeld, zonder vraag |
 
-Notitie 1 tot en met 3 doen we samen. Maak per probleem een rij: zet een letter, een korte naam en een stip (●) bij elke tester die het probleem kreeg.
+**a.** Vul de matrix in. Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip (●) bij elke tester die het probleem kreeg. Notitie 1 tot en met 3 doe je samen met je docent.
 
 | Letter | Probleem (korte naam) | Fenna | Ravi | Tess | Joris | Aantal van 4 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -59,70 +57,83 @@ Notitie 1 tot en met 3 doen we samen. Maak per probleem een rij: zet een letter,
 | R | | | | | | |
 | S | | | | | | |
 
-Hoeveel testers kregen het probleem met de grijze knop Open? ........ van 4
+**b.** Hoeveel testers kregen het probleem met de grijze knop Open? ........ van 4
 
-## Opdracht 3: de volgorde (havo en vwo)
+## Opdracht 3: zet de problemen op volgorde
 
-Deze ernst geef ik je (havo). Vwo: bepaal eerst zelf de ernst met de drie vragen (hoe vaak, hoe erg, te omzeilen) en schrijf bij elk cijfer een korte reden. Ernst loopt van 1 (cosmetisch) tot 4 (ramp).
+> **Zo bepaal je de volgorde.** Score = ernst × aantal testers. De hoogste score pak je als eerste aan. Bij een gelijke score gaat de hoogste ernst voor. Een probleem met ernst 4 (een ramp) pak je altijd aan, ook als het maar één tester overkwam.
 
-| Letter | Probleem (invullen) | Testers | Ernst | Score (ernst x testers) | Plek in de volgorde |
+**a. (vwo)** Bepaal zelf de ernst van P, Q, R en S, van 1 (cosmetisch) tot 4 (ramp). Gebruik de drie vragen: hoe vaak, hoe erg, te omzeilen? Schrijf bij elk cijfer een korte reden.
+
+P: ...... ......................................................................................
+
+Q: ...... ......................................................................................
+
+R: ...... ......................................................................................
+
+S: ...... ......................................................................................
+
+**b.** Vul de tabel in. Havo gebruikt deze ernst: P = 3, Q = 3, R = 2, S = 4. Vwo gebruikt de ernst van vraag a.
+
+| Letter | Probleem | Testers | Ernst | Score | Plek in de volgorde |
 | --- | --- | --- | --- | --- | --- |
-| P | | | 3 | | |
-| Q | | | 3 | | |
-| R | | | 2 | | |
-| S | | | 4 | | |
+| P | | | | | |
+| Q | | | | | |
+| R | | | | | |
+| S | | | | | |
 
-Vwo, jouw eigen ernst met reden: P ...... , Q ...... , R ...... , S ......
+**c.** Het team heeft tijd voor twee verbeteringen. Welke twee staan bovenaan?
 
-Reden in korte zinnen: ..............................................................................................
+...............................................................................................
 
-..............................................................................................................................
+**d.** Welke problemen pak je uiteindelijk aan? Kijk ook naar de ernst.
 
-**a.** Het team heeft tijd voor twee verbeteringen. Welke pak je aan volgens de score?
+...............................................................................................
 
-**b.** Controleer de ramp: welk probleem heeft ernst 4, en wat doe je ermee? Welke verbeteringen pak je uiteindelijk aan?
+## Opdracht 4: schrijf een verbeterpunt
 
-## Opdracht 4: een verbeterpunt in drie delen
+> **Een verbeterpunt heeft drie delen.** Probleem en bewijs: wat zag je, en bij hoeveel testers? Verandering: wat ziet de gebruiker straks anders? Controle: welke taak, en welke uitkomst bij de volgende test?
 
 Schrijf een verbeterpunt voor het probleem dat bovenaan staat in jouw volgorde.
 
 | Deel | Jouw tekst |
 | --- | --- |
-| Probleem en bewijs (wat zag je, bij hoeveel van de testers?) | |
-| Verandering (wat ziet de gebruiker straks anders, iets wat je kunt tekenen?) | |
-| Controle (welke taak, welke uitkomst, bij de volgende test?) | |
+| Probleem en bewijs | |
+| Verandering | |
+| Controle | |
 
-Controleer: staat er een getal bij het bewijs, en kun je de controle uitvoeren en zien of hij gehaald is?
+Controleer: staat er een getal bij het bewijs? En kun je na de volgende test zien of de controle gehaald is?
 
-## Opdracht 5: wat mag je concluderen? (vwo: a in de les, b thuis; havo: a en b thuis; ongeveer 8 minuten)
+## Opdracht 5: wat mag je concluderen?
 
 **a.** Drie van de vier testers liepen tegen de grijze knop Open aan. Een collega schrijft: "75 procent van alle leerlingen heeft hier last van." Wat is er mis met die zin? Wat schrijf je wel?
 
-**b.** Probleem X heeft ernst 1 en vier van vier testers. Probleem Y heeft ernst 3 en één van vier testers. Reken de scores uit. Welk probleem komt volgens de score bovenaan? Vind je dat terecht? Leg uit, en zeg welke regel je zou toevoegen.
+...............................................................................................
 
-## Opdracht 6: Leenbox verder (huiswerk, ongeveer 10 minuten)
+...............................................................................................
 
-Schrijf in drie delen een verbeterpunt voor probleem B (de klok, taak 2 gelukt bij 2 van 5) en voor probleem E (afzeggen zonder vraag, 1 van 5). Gebruik het bewijs uit de notities van opdracht 1.
+**b.** Probleem X heeft ernst 1 en vier van de vier testers. Probleem Y heeft ernst 3 en één van de vier testers. Reken de scores uit. Welk probleem staat bovenaan?
 
-## Exit-ticket (op een los briefje)
+...............................................................................................
 
-Z: de zoekbalk van Leenbox vindt "Oplader" niet als je een hoofdletter typt. Sam en Yara tikten het opnieuw in, Noor, Daan en Mo hadden er geen last van. Ernst 2.
+**c.** Vind je die volgorde terecht? Leg uit welke regel je zou toevoegen.
 
-1. Teken de rij van Z in de matrix (vijf vakjes: Sam, Noor, Daan, Yara, Mo).
-2. Wat is de score van Z?
-3. Y heeft ernst 4 en één tester. Pak je Y aan? Zeg waarom.
-4. Schrijf een verbeterpunt voor Z in drie delen.
-5. Wat snap je nog niet helemaal?
+...............................................................................................
 
-<div style="page-break-before: always"></div>
+...............................................................................................
 
-## Kaart: van notities naar verbeterpunten
+## Opdracht 6: twee verbeterpunten voor Leenbox
 
-| Stap | Wat doe je | Hoe |
-| --- | --- | --- |
-| 1 | Notities ordenen tot problemen | Leg notities met dezelfde oorzaak bij elkaar en zet ze in een matrix: een rij per probleem, een stip per tester |
-| 2 | Tellen | Per rij: bij hoeveel testers? Schrijf "3 van 5", geen percentage |
-| 3 | Ernst | 1 tot 4 met de drie vragen: hoe vaak, hoe erg, te omzeilen |
-| 4 | Score en volgorde | Score is ernst keer testers. Bij gelijke score gaat de ernst voor |
-| 5 | Ramp controleren | Elk probleem met ernst 4 gaat mee, ook bij één tester |
-| 6 | Verbeterpunt | Probleem en bewijs, verandering, controle |
+Gebruik de notities van opdracht 1. Schrijf een verbeterpunt in drie delen voor:
+
+**a.** de klok bij taak 2 (notitie 7, 8 en 9);
+
+...............................................................................................
+
+...............................................................................................
+
+**b.** afzeggen zonder vraag (notitie 11).
+
+...............................................................................................
+
+...............................................................................................

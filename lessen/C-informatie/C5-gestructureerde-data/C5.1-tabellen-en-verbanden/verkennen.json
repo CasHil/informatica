@@ -10,12 +10,24 @@
         "uitleg": "Eén rij in de lijst. Hier hoort elke regel bij één cijfer dat een leerling voor een vak haalde."
       }
     ],
-    "intro": "Een school wil alle cijfers bewaren in één lange lijst. Op elke regel staat dan alles bij elkaar: de naam van de leerling, zijn woonplaats, het vak, de docent en het cijfer. Dat lijkt handig, maar dezelfde gegevens staan steeds opnieuw. Hier zie je zo'n lijst met 24 cijfers (in twee stukken naast elkaar). Klik op **Volgende**: eerst verhuist Sam, daarna stopt de docent van wiskunde. De gele cellen moeten dan allemaal veranderen.",
+    "intro": "Hier staan 24 cijfers in één lange lijst. Op elke regel staat alles: de leerling, de woonplaats, het vak, de docent en het cijfer. Klik op **Volgende**: eerst verhuist Sam, daarna stopt de docent wiskunde, en de cellen die je moet aanpassen lichten op.",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: hoeveel regels moet je aanpassen als Sam naar Bunnik verhuist? Klik daarna op **Volgende**.", "antwoord": "4 regels: Sam heeft vier cijfers, en bij elk staat zijn woonplaats." },
-      { "vraag": "Klik nog een keer: de docent van wiskunde wisselt. Hoeveel regels zijn dat? En hoeveel samen?", "antwoord": "10 regels voor de docent. Samen dus 14 aanpassingen in dezelfde lijst." },
-      { "vraag": "Wat gebeurt er als je één van die regels vergeet?", "antwoord": "Dan woont Sam in Zeist én in Bunnik: de lijst spreekt zichzelf tegen. Wat steeds opnieuw op elke regel staat, kan zo fout gaan." },
-      { "vraag": "Wat staat er steeds opnieuw in de lijst?", "antwoord": "De woonplaats van Sam bij elk van zijn cijfers, en de docent van wiskunde bij elk wiskundecijfer." }
+      {
+        "vraag": "Voorspel eerst: hoeveel regels moet je aanpassen als Sam naar Bunnik verhuist? Klik daarna op **Volgende**.",
+        "antwoord": "4 regels: Sam heeft vier cijfers, en bij elk cijfer staat de woonplaats."
+      },
+      {
+        "vraag": "Klik nog een keer: de docent van wiskunde wisselt. Hoeveel regels zijn dat? En hoeveel samen?",
+        "antwoord": "10 regels voor de docent. Samen dus 14 aanpassingen in dezelfde lijst."
+      },
+      {
+        "vraag": "Wat gebeurt er als je één van die regels vergeet?",
+        "antwoord": "Dan woont Sam in Zeist én in Bunnik: de lijst spreekt zichzelf tegen."
+      },
+      {
+        "vraag": "Wat staat er steeds opnieuw in de lijst?",
+        "antwoord": "De woonplaats van Sam bij elk van zijn cijfers, en de docent van wiskunde bij elk wiskundecijfer."
+      }
     ],
     "kern": "Als dezelfde gegevens op veel regels staan, moet je ze op veel plekken aanpassen. Vergeet je er één, dan klopt de lijst niet meer."
   },
@@ -34,11 +46,20 @@
         "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus `leerlingen[1]` is de tweede dictionary."
       }
     ],
-    "intro": "Een tabel is een rooster van gegevens: elke rij is één ding (hier een leerling) en elke kolom is één eigenschap (zoals de voornaam). Voor Python is dat niets nieuws. Links staat de tabel, rechts dezelfde gegevens als Python-lijst van dictionaries. Klik op **Volgende**: een rij, een kolom en een cel lichten op, in de tabel én in de code.",
+    "intro": "Links staat een tabel, rechts dezelfde gegevens als Python-lijst van dictionaries. Elke rij is één leerling, elke kolom één eigenschap. Klik op **Volgende**: een rij, een kolom en een cel lichten op, in de tabel en in de code.",
     "opdrachten": [
-      { "vraag": "Klik één keer. Welke rij licht op, en welke dictionary hoort erbij?", "antwoord": "De rij van Noor, de dictionary met index 1. Eén rij is één dictionary: één ding." },
-      { "vraag": "Klik nog een keer. Wat is een kolom in de code?", "antwoord": "Eén sleutel, bij elke dictionary: hier `\"voornaam\"`." },
-      { "vraag": "Klik nog een keer. Welke cel licht op, en hoe schrijf je die in Python?", "antwoord": "De cel op het kruispunt van de rij van Noor en de kolom voornaam: `leerlingen[1][\"voornaam\"]` is \"Noor\"." }
+      {
+        "vraag": "Klik één keer. Welke rij licht op, en welke dictionary hoort erbij?",
+        "antwoord": "De rij van Noor, de dictionary met index 1. Eén rij is één dictionary: één ding."
+      },
+      {
+        "vraag": "Klik nog een keer. Wat is een kolom in de code?",
+        "antwoord": "Eén sleutel, bij elke dictionary: hier `\"voornaam\"`."
+      },
+      {
+        "vraag": "Klik nog een keer. Welke cel licht op, en hoe schrijf je die in Python?",
+        "antwoord": "De cel op het kruispunt van de rij van Noor en de kolom voornaam: `leerlingen[1][\"voornaam\"]` is \"Noor\"."
+      }
     ],
     "kern": "Een tabel is een lijst van dictionaries, netjes onder elkaar gezet. Een rij is één dictionary, een kolom is één sleutel en een cel is één waarde."
   },
@@ -53,11 +74,20 @@
         "uitleg": "Een tabel heeft rijen (waarlangs je één ding leest, zoals een leerling) en kolommen (onder elkaar, één eigenschap voor alle rijen)."
       }
     ],
-    "intro": "Om één rij in een tabel aan te wijzen, heb je een kolom nodig waarin elke waarde maar één keer voorkomt. Zo'n kolom heet de **primaire sleutel**. Hier zie je de tabel leerlingen. Klik op **Volgende**: je bekijkt drie kolommen en kijkt of ze elke rij uniek maken.",
+    "intro": "Een **primaire sleutel** is een kolom waarin elke waarde maar één keer voorkomt. Klik op **Volgende**: je bekijkt drie kolommen van de tabel leerlingen en kijkt of ze elke rij anders maken.",
     "opdrachten": [
-      { "vraag": "Klik één keer. Waarom is leerling_id een goede sleutel?", "antwoord": "Elke waarde komt één keer voor: 1 tot en met 8. Met één nummer wijs je precies één rij aan." },
-      { "vraag": "Klik nog een keer. Hoe vaak komt 4H voor in de kolom klas?", "antwoord": "Vier keer: Sam, Daan, Milan en Ravi. Met de klas kun je de rijen niet van elkaar onderscheiden." },
-      { "vraag": "Klik nog een keer. Alle voornamen zijn nu verschillend. Waarom is voornaam toch geen goede sleutel?", "antwoord": "Er kan een tweede Sam komen. Dan klopt het niet meer. Daarom krijgt een tabel een nummer als sleutel." }
+      {
+        "vraag": "Klik één keer. Waarom is leerling_id een goede sleutel?",
+        "antwoord": "Elke waarde komt één keer voor: 1 tot en met 8. Met één nummer wijs je precies één rij aan."
+      },
+      {
+        "vraag": "Klik nog een keer. Hoe vaak komt 4H voor in de kolom klas?",
+        "antwoord": "Vier keer: Sam, Daan, Milan en Ravi. Met de klas kun je de rijen niet van elkaar onderscheiden."
+      },
+      {
+        "vraag": "Klik nog een keer. Alle voornamen zijn nu verschillend. Waarom is voornaam toch geen goede sleutel?",
+        "antwoord": "Er kan een tweede Sam komen. Dan klopt het niet meer. Daarom krijgt een tabel een nummer als sleutel."
+      }
     ],
     "kern": "Een primaire sleutel is een kolom met voor elke rij een andere waarde, meestal een nummer. Daarmee wijs je precies één rij aan."
   },
@@ -76,13 +106,28 @@
         "uitleg": "Een nummer in de ene tabel dat hoort bij de primaire sleutel van een rij in een andere tabel. Zo hoef je de gegevens van die rij niet te herhalen."
       }
     ],
-    "intro": "In plaats van alles in één lijst te zetten, kun je de gegevens verdelen over drie tabellen: leerlingen, vakken en cijfers. De tabel cijfers bevat geen naam, alleen nummers die verwijzen naar een rij in een andere tabel. Daardoor staat Sam maar één keer in je gegevens. Van de tabel cijfers zie je een stukje (8 van de 24 rijen). Klik op **Volgende** en volg het nummer naar de andere tabellen.",
+    "intro": "De tabel cijfers bevat geen namen, alleen nummers die verwijzen naar een rij in een andere tabel. Van cijfers zie je 8 van de 24 rijen. Klik op **Volgende** en volg het nummer naar de andere tabellen.",
     "opdrachten": [
-      { "vraag": "Klik één keer. Welke twee nummers staan er bij cijfer 1?", "antwoord": "leerling_id 1 en vak_id 1." },
-      { "vraag": "Klik nog twee keer. Van wie en voor welk vak is dit cijfer?", "antwoord": "Van Sam (leerling_id 1 in leerlingen), voor Wiskunde (vak_id 1 in vakken). Sam haalde een 6.5 voor Wiskunde." },
-      { "vraag": "Wie haalde cijfer 11, en voor welk vak? Zoek het zelf op in de drie tabellen.", "antwoord": "Cijfer 11 heeft leerling_id 4 en vak_id 3. Leerling 4 is Yara, vak 3 is Informatica: Yara haalde een 9.5 voor Informatica." },
-      { "vraag": "Wat doet de kolom leerling_id in de tabel cijfers, vergeleken met leerling_id in de tabel leerlingen?", "antwoord": "In leerlingen is het de primaire sleutel van de rij. In cijfers staat dezelfde waarde als verwijzing naar die rij." },
-      { "vraag": "Sam verhuist naar Bunnik. Op hoeveel plekken pas je dat nu aan, en waarom?", "antwoord": "Op één plek: de rij van Sam in leerlingen. De cijfers wijzen met het nummer naar die rij en hoeven niet te veranderen." }
+      {
+        "vraag": "Klik één keer. Welke twee nummers staan er bij cijfer 1?",
+        "antwoord": "leerling_id 1 en vak_id 1."
+      },
+      {
+        "vraag": "Klik nog twee keer. Van wie en voor welk vak is dit cijfer?",
+        "antwoord": "Van Sam (leerling_id 1 in leerlingen), voor Wiskunde (vak_id 1 in vakken). Sam haalde een 6.5 voor Wiskunde."
+      },
+      {
+        "vraag": "Wie haalde cijfer 11, en voor welk vak? Zoek het zelf op in de drie tabellen.",
+        "antwoord": "Cijfer 11 heeft leerling_id 4 en vak_id 3. Leerling 4 is Yara, vak 3 is Informatica: Yara haalde een 9.5 voor Informatica."
+      },
+      {
+        "vraag": "Wat doet de kolom leerling_id in de tabel cijfers, vergeleken met leerling_id in de tabel leerlingen?",
+        "antwoord": "In leerlingen is het de primaire sleutel van de rij. In cijfers staat dezelfde waarde als verwijzing naar die rij."
+      },
+      {
+        "vraag": "Sam verhuist naar Bunnik. Op hoeveel plekken pas je dat nu aan, en waarom?",
+        "antwoord": "Op één plek: de rij van Sam in leerlingen. De cijfers wijzen met het nummer naar die rij en hoeven niet te veranderen."
+      }
     ],
     "kern": "Een nummer in de ene tabel (een verwijzing) wijst naar de primaire sleutel van een rij in een andere tabel. Zo staat elk gegeven maar op één plek."
   }

@@ -2,13 +2,11 @@
 
 Namen van het tweetal: ............................................  Klas: ..............
 
-Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad: je kunt het later gebruiken.
+Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad, want je hebt het in UX2.2 nodig.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: Kies een app
 
-## Opdracht 1: kies een app
-
-Kies er één, of bedenk er zelf een en schrijf hem in één zin.
+Kies een van deze apps, of beschrijf een eigen idee in één zin.
 
 1. **Haltepraat**: laat zien wanneer je bus of trein komt, met vertraging en een alternatief.
 2. **Kookmaat**: samen koken en boodschappen verdelen in een huishouden.
@@ -18,24 +16,24 @@ Kies er één, of bedenk er zelf een en schrijf hem in één zin.
 
 Onze app: ..............................
 
-## Opdracht 2: twee vragen aan een echte gebruiker
+## Opdracht 2: Interview een gebruiker
 
-Stel deze twee vragen aan iemand die zo'n app gebruikt (havo: aan elkaar; vwo: aan een leerling van een ander tweetal). Schrijf de antwoorden in je eigen woorden op. Schrijf geen naam op.
+Stel deze twee vragen aan iemand die zo'n app gebruikt. Havo vraagt het aan elkaar, vwo aan een leerling van een ander tweetal. Schrijf de antwoorden in je eigen woorden op, zonder naam.
 
 1. Wanneer gebruik je zo'n app? ......................................................................
 2. Wat ergert je daaraan? ......................................................................
 
-## Opdracht 3: de persona
+## Opdracht 3: Maak een persona
 
-Verzin een persoon op basis van het antwoord bij opdracht 2. Vul in:
+Bedenk een persoon op basis van de antwoorden bij opdracht 2. Vul de tabel in.
 
 | Onderdeel | Jouw persona |
 | --- | --- |
-| Naam en leeftijd (verzonnen) | |
+| Naam en leeftijd (bedacht) | |
 | Doel in de app (een taak, geen "sporten") | |
 | Frustratie | |
 
-Zinsstarters als je niet verder komt: "... wil in de app ..." en "... ergert zich eraan dat ...".
+Kom je niet verder? Begin met "... wil in de app ..." en "... ergert zich eraan dat ...".
 
 Controleer:
 
@@ -43,9 +41,9 @@ Controleer:
 - Het doel is iets wat de persona in de app kan doen, en je kunt zien of het lukt.
 - De frustratie komt uit het gesprek bij opdracht 2.
 
-## Opdracht 4: het scenario
+## Opdracht 4: Schrijf een scenario
 
-Schrijf drie tot vijf zinnen over één taak van je persona, op één moment. Begin met een aanleiding en laat iets mislopen.
+Schrijf in drie tot vijf zinnen over één taak van je persona, op één moment. Begin met een aanleiding en laat iets mislopen.
 
 ......................................................................
 
@@ -60,24 +58,26 @@ Controleer:
 - Er gaat iets mis of kost moeite.
 - Er staan geen schermnamen of lijsten met functies in.
 
-## Opdracht 5: drie ontwerpbesluiten met "want" (huiswerk)
+## Opdracht 5: Schrijf drie ontwerpbesluiten (huiswerk)
 
-Schrijf drie dingen op die je app moet doen of laten. Elk ontwerpbesluit heeft een "want" dat naar je persona wijst. Voorbeeld voor Lars: "Direct melden, want Lars heeft haast."
+Schrijf drie dingen op die je app moet doen of laten. Geef elk ontwerpbesluit een "want" dat naar je persona wijst. Voorbeeld voor Lars: "Direct melden, want Lars heeft haast."
 
 1. ......................................................................
 2. ......................................................................
 3. ......................................................................
 
-## Opdracht 6: een tweede persona (vwo, huiswerk)
+## Opdracht 6: Maak een tweede persona (vwo)
 
-Verzin een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf het doel op en maak daarna een keuze: voor wie ontwerp je eerst? Leg in drie zinnen uit waarom.
+Dit is huiswerk.
 
-## Opdracht 7: de stereotypecheck (vwo, huiswerk)
+**a.** Bedenk een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf dat doel op.
 
-Kijk naar je persona. Schrijf bij elk onderdeel (leeftijd, doel, frustratie) of het uit het gesprek komt of dat je het zelf aannam. Wat zou je nog moeten vragen om de aannames te controleren?
+**b.** Kies voor wie je eerst ontwerpt. Leg in drie zinnen uit waarom.
 
-## Exit-ticket (op een apart briefje, ieder voor zich)
+## Opdracht 7: Controleer je persona op aannames (vwo)
 
-1. Maak een persona voor een bushalte-app: naam en leeftijd, doel en frustratie.
-2. Schrijf in drie zinnen een scenario voor die persona.
-3. Noem één ontwerpbesluit dat volgt uit je persona, met "want".
+Dit is huiswerk.
+
+**a.** Schrijf bij leeftijd, doel en frustratie of het uit het gesprek komt of dat je het zelf aannam.
+
+**b.** Schrijf op wat je nog moet vragen om je aannames te controleren.

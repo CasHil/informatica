@@ -98,7 +98,7 @@ Opmerkingen bij de ideeën:
 | 5 Dobbelspel | heeft `random` al | een lijst van spelers als dictionaries, en een record in een bestand |
 | 6 Tekstavontuur | toeval met `random`, of de afloop naar een bestand schrijven | de plekken als lijst van dictionaries, de afloop in een bestand |
 
-Voor havo is alleen schrijven naar een bestand genoeg; dat is D1.18. Een lijst van dictionaries teruglezen uit een bestand vraagt `split(";")`, en dat heeft alleen vwo gehad (D1.18, opdracht 6). De hulpkaart daarvoor staat op het werkblad van D1.24. Een havo-tweetal dat zijn gegevens wil teruglezen, kiest een lijst met teksten of krijgt van mij de hulpkaart met de afspraak dat beide leerlingen elke regel ervan kunnen uitleggen.
+Voor havo is alleen schrijven naar een bestand genoeg; dat is D1.18. Een lijst van dictionaries teruglezen uit een bestand vraagt `split(";")`, en dat heeft alleen vwo gehad (D1.18, opdracht 6). Hoe dat moet, staat op het werkblad van D1.24 onder "Gegevens bewaren in een bestand". Een havo-tweetal dat zijn gegevens wil teruglezen, kiest een lijst met teksten of gebruikt dat stuk, met de afspraak dat beide leerlingen elke regel ervan kunnen uitleggen.
 
 **Een eigen idee** keur ik goed als het met alleen tekst werkt, de kern in één les te bouwen is, en er een lijst of dictionary nodig is. Twijfel ik, dan vraag ik het tweetal de drie kern-eisen hardop te zeggen. Lukt dat niet binnen een minuut, dan kiezen ze uit het menu. Ideeën die ik afwijs: alles met plaatjes, geluid of internet, en spellen waarvan de regels niet in drie zinnen passen.
 

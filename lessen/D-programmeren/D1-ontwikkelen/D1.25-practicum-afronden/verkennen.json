@@ -4,15 +4,15 @@
     "dia": 3,
     "slug": "is-het-programma-af",
     "titel": "Een programma afronden",
-    "intro": "Een programma is niet af omdat alle tests goed zijn. Een test bewijst alleen iets over wat hij controleert. Hier zie je de eisen waaraan een programma moet voldoen, en bij elke eis de test die laat zien dat het klopt. K staat voor een eis uit de kern, U voor een uitbreiding. Klik op **Volgende** en kijk wat er gebeurt als je het programma één keer echt gebruikt.",
+    "intro": "Alle tests zijn goed. Is het programma dan af? Klik op **Volgende** en kijk wat er gebeurt als je het één keer echt gebruikt.",
     "begrippen": [
       {
         "term": "Eis",
-        "uitleg": "Iets wat het programma moet kunnen, zoals 'zegt hoeveel één persoon van mij heeft'. Bij elke eis hoort een test als bewijs."
+        "uitleg": "Iets wat het programma moet kunnen, zoals 'zegt hoeveel één persoon van mij heeft'. K is een eis uit de kern, U een uitbreiding."
       },
       {
         "term": "Bekend gebrek",
-        "uitleg": "Een fout die je niet meer herstelt, maar wel opschrijft en meldt, zodat de gebruiker ervan weet."
+        "uitleg": "Een fout die je niet meer herstelt, maar wel zelf meldt."
       }
     ],
     "opdrachten": [
@@ -25,14 +25,14 @@
         "antwoord": "Het scherm zegt 2, maar het moet 1 zijn: Noor heeft er nog maar één van mij."
       },
       {
-        "vraag": "Ga naar stap 2. Eis K3 is niet gehaald, terwijl test 2 en 3 goed zijn. Hoe kan dat?",
-        "antwoord": "Geen enkele test deed eerst afvinken en daarna tellen. De tests keken naar tellen en naar afvinken, maar nooit naar allebei achter elkaar."
+        "vraag": "Ga naar stap 2. Waarom vond geen enkele test deze fout?",
+        "antwoord": "Geen test deed eerst afvinken en daarna tellen. De tests keken naar elk van de twee apart."
       },
       {
-        "vraag": "Ga naar stap 3. Wat gebeurt er met het bewijs bij K3, en wat doe je als je geen tijd meer hebt?",
-        "antwoord": "Er komt een extra test bij (test 7), en alle tests worden opnieuw gedaan. Heb je geen tijd, dan meld je het als bekend gebrek."
+        "vraag": "Ga naar stap 3. Wat doe je als je geen tijd meer hebt om te herstellen?",
+        "antwoord": "Je meldt het als bekend gebrek. Met tijd herstel je het, schrijf je test 7 erbij en doe je alle tests opnieuw."
       }
     ],
-    "kern": "Goede tests betekenen niet dat het programma af is: je bewijs is zo goed als je tests. Gebruik het programma daarom ook één keer echt, en leg bij elke eis vast hoe je weet dat hij gehaald is."
+    "kern": "Tests bewijzen alleen wat ze controleren. Gebruik je programma daarom ook één keer echt."
   }
 ]

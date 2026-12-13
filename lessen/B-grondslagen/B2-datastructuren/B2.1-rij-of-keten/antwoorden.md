@@ -1,7 +1,5 @@
 # Antwoorden B2.1: Rij of keten
 
-Telregels: een vakje of knoop bekijken is 1 stap, een element naar een ander vakje zetten is 1 stap, een nieuwe knoop maken of een wijzer aanpassen is 1 stap.
-
 ## Opdracht 1
 
 **a.** (T1) Rij: **1** (je springt naar vakje 3). Keten: **4** (Sam, Noor, Daan, Eva bekijken).
@@ -16,7 +14,9 @@ De keten erna: `kop → Yara → Sam → Noor → Daan → Eva → Lars → ×`.
 
 Veelgemaakte fout: 2 bij de keten. De leerling vergeet dat je het einde eerst moet vinden, omdat je alleen de kop kent. Een antwoord van 5 of 6: de leerling bekijkt de knopen wel, maar vergeet de nieuwe knoop of de wijzer van Lars.
 
-**d.** (T2) Eerst de wijzer van de nieuwe knoop Mo naar Lars, daarna de wijzer van Eva naar Mo. Andersom ben je Lars kwijt (slide 13). Keten: **6** (Sam, Noor, Daan en Eva bekijken: 4, een nieuwe knoop met zijn wijzer naar Lars: 1, de wijzer van Eva aanpassen: 1). Rij: **2** (alleen Lars schuift een vakje op: 1, Mo in vakje 4 neerzetten: 1).
+**d.** (T2) Eerst de wijzer van de nieuwe knoop Mo naar Lars, daarna de wijzer van Eva naar Mo. Andersom ben je Lars kwijt (slide 13).
+
+**e.** (T2) Keten: **6** (Sam, Noor, Daan en Eva bekijken: 4, een nieuwe knoop met zijn wijzer naar Lars: 1, de wijzer van Eva aanpassen: 1). Rij: **2** (alleen Lars schuift een vakje op: 1, Mo in vakje 4 neerzetten: 1).
 
 ## Opdracht 2
 
@@ -65,15 +65,17 @@ Punten om op te letten: de leerling noemt stappen, en ziet dat bij 8 spelers het
 | 2 | 3 | Sam |
 | 3 | 1 | Daan |
 
-`pak(geheugen, kop, 3)` geeft **"Daan"** terug. De keten: `kop → Yara → Noor → Sam → Daan → Eva → ×`. Let op: Noor staat in vakje 4 van `geheugen`, maar is de tweede knoop in de keten.
+`pak(geheugen, kop, 3)` geeft **"Daan"** terug.
 
 Veelgemaakte fout: `"Sam"` (de leerling leest `geheugen[3]` direct) of `"Eva"` (de leerling loopt een lus te veel).
 
-**b.** (T2)
+**b.** (T1) `kop → Yara → Noor → Sam → Daan → Eva → ×`. Noor staat in vakje 4 van `geheugen`, maar is de tweede knoop in de keten.
 
-1. **4**. Vijf knopen, de laatste heeft index 4.
-2. Python geeft `TypeError: list indices must be integers or slices, not NoneType` (de laatste regel van de melding). Na vier keer `plek = geheugen[plek]["volgende"]` staat `plek` op vakje 2 (Eva). De vijfde keer geeft `geheugen[2]["volgende"]` de waarde `None`. Daarna probeert `geheugen[None]` een vakje te pakken met `None` als nummer. Dat kan niet. Er is geen vijfde knoop: de index is te groot voor de keten (hetzelfde als `IndexError` bij een lijst).
-3. Alleen het nieuwe vakje (index 5) is erbij gekomen. Geen enkele bestaande dictionary is veranderd. De waarde van `kop` is veranderd. Het kost 2 stappen: een nieuwe knoop maken (de `append`) en de kop aanpassen.
+**c.** (T1) **4**. Vijf knopen, de laatste heeft index 4.
+
+**d.** (T2) `None`. Na vier keer staat `plek` op vakje 2 (Eva), en de vijfde keer geeft `geheugen[2]["volgende"]` de waarde `None`. Daarna probeert `geheugen[None]` een vakje te pakken met `None` als nummer, en dat kan niet: er is geen vijfde knoop. Python geeft `TypeError: list indices must be integers or slices, not NoneType`.
+
+**e.** (T2) Alleen het nieuwe vakje (index 5) is erbij gekomen. Geen enkele bestaande dictionary is veranderd. De waarde van `kop` is veranderd. Het kost 2 stappen: een nieuwe knoop maken (de `append`) en de kop aanpassen.
 
 ## Opdracht 5
 
@@ -101,9 +103,11 @@ def lengte(geheugen, kop):
     return teller
 ```
 
-Bij de lijst uit opdracht 4 geeft dit 5 (en 6 na `voorin`). `while plek != None:` werkt ook; `is not None` is de gewone schrijfwijze in Python. Het kost n stappen: je moet elke knoop bekijken. Dat is de reden dat `len(lijst)` bij een rij één stap kost (Python onthoudt het aantal) en bij een keten n stappen.
+Bij de lijst uit opdracht 4 geeft dit 5 (en 6 na `voorin`). `while plek != None:` werkt ook; `is not None` is de gewone schrijfwijze in Python.
 
-**c.** (I) Eén mogelijkheid:
+**c.** (T2) n stappen: je moet elke knoop bekijken. Bij een Python-lijst kost `len(lijst)` één stap, want Python onthoudt het aantal.
+
+**d.** (I) Eén mogelijkheid:
 
 ```python
 class Knoop:
@@ -126,20 +130,18 @@ def pak(kop, index):
 
 **a.** (T1) Begin: 1 vakje, 0 elementen.
 
-| toevoeging | rij vol? | kopiëren | nieuwe grootte |
-| --- | --- | --- | --- |
-| 1 | nee | 0 | 1 |
-| 2 | ja (1 van 1) | 1 | 2 |
-| 3 | ja (2 van 2) | 2 | 4 |
-| 4 | nee | 0 | 4 |
-| 5 | ja (4 van 4) | 4 | 8 |
-| 6, 7, 8 | nee | 0 | 8 |
+| toevoeging | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| elementen kopiëren | 0 | 1 | 2 | 0 | 4 | 0 | 0 | 0 |
+| vakjes na afloop | 1 | 2 | 4 | 4 | 8 | 8 | 8 | 8 |
 
 Er wordt gekopieerd bij toevoeging 2, 3 en 5: 1 + 2 + 4 = **7** elementen.
 
-**b.** (T2) 8 toevoegingen: 8 neerzetten + 7 kopiëren = **15** stappen. 16 toevoegingen: er komt bij toevoeging 9 een kopieeractie van 8 bij: 7 + 8 = 15 kopieën, 16 + 15 = **31** stappen. Gedeeld door het aantal toevoegingen: 15 / 8 = 1,9 en 31 / 16 = 1,9: vrijwel hetzelfde, minder dan 2.
+**b.** (T2) 8 toevoegingen: 8 neerzetten + 7 kopiëren = **15** stappen. 16 toevoegingen: er komt bij toevoeging 9 een kopieeractie van 8 bij: 7 + 8 = 15 kopieën, 16 + 15 = **31** stappen. Gedeeld door het aantal toevoegingen: 15 / 8 = 1,9 en 31 / 16 = 1,9.
 
-**c.** (I) Het kopiëren wordt steeds zeldzamer: de rij wordt elke keer twee keer zo groot, dus er zijn steeds meer toevoegingen tot de volgende keer. Het totale aantal kopieën blijft kleiner dan twee keer n, dus gemiddeld per toevoeging minder dan 3 stappen (voor elke n, ook als je net na een verdubbeling stopt: bij 1025 toevoegingen zijn het 1025 + 2047 = 3072 stappen, minder dan 3 × 1025). Het gemiddelde per toevoeging groeit dus niet als n groter wordt. Daarom heet `append` "ongeveer één stap". Python maakt de rij in werkelijkheid telkens ongeveer een achtste groter in plaats van twee keer zo groot. Dan wordt er vaker gekopieerd, maar het gemiddelde per toevoeging blijft een vast getal: het idee is hetzelfde.
+**c.** (T2) Het gemiddelde is vrijwel hetzelfde: minder dan 2 stappen per toevoeging.
+
+**d.** (I) Het kopiëren wordt steeds zeldzamer: de rij wordt elke keer twee keer zo groot, dus er zijn steeds meer toevoegingen tot de volgende keer. Het totale aantal kopieën blijft kleiner dan twee keer n, dus gemiddeld per toevoeging minder dan 3 stappen (voor elke n, ook als je net na een verdubbeling stopt: bij 1025 toevoegingen zijn het 1025 + 2047 = 3072 stappen, minder dan 3 × 1025). Het gemiddelde per toevoeging groeit dus niet als n groter wordt. Daarom heet `append` "ongeveer één stap". Python maakt de rij in werkelijkheid telkens ongeveer een achtste groter in plaats van twee keer zo groot. Dan wordt er vaker gekopieerd, maar het gemiddelde per toevoeging blijft een vast getal: het idee is hetzelfde.
 
 ## Opdracht 7
 

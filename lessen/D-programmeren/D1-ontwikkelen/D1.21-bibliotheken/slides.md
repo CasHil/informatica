@@ -44,10 +44,10 @@ import random
 geheim = random.randint(1, 100)
 ```
 
-Werkblad, opdracht Ontdekken. Gebruik de kaart en werk met je buur.
+Werkblad opdracht 1. Gebruik de kaart en werk met je buur.
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). Werkblad, opdracht Ontdekken, in tweetallen, vier minuten. Niet op de computer.
+ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 1, in tweetallen, vier minuten. Niet op de computer.
 De leerlingen krijgen een kaart met acht functies uit random en math, en drie wensen. Het enige voorbeeld zijn de twee regels uit D1.9 op deze slide. Ik leg niets uit over import of de punt.
 Ik loop rond en kijk wat ze schrijven. Ik let op drie dingen: wie de naam van de bibliotheek weglaat (choice(namen)), wie bij de wortel import math vergeet (vraag d), en wie namen = random.shuffle(namen) schrijft. Die laatste verbeter ik niet: hij komt terug bij stap 3.
 -->
@@ -254,7 +254,7 @@ clicks: 1
 
 # Samen: van wens naar regel code
 
-Werkblad opdracht 1. Zoek op de kaart, lees wat erin en eruit gaat.
+Werkblad opdracht 2. Zoek op de kaart, lees wat erin en eruit gaat.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -263,33 +263,39 @@ Schrijf op je wisbordje de regel die een willekeurige naam uit <code>namen</code
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 1, met de kaart ernaast.
-1a doe ik voor op het bord (ik doe): een dobbelsteen. "Ik zoek op de kaart: een willekeurig heel getal. randint. Erin: de laagste en de hoogste. Eruit: een getal, dus ik vang het op."
-1b in tweetallen (wij doen): wat kan eruit komen? Ik bespreek math.sqrt(144): 12.0, een kommagetal.
-1c alleen (jij doet). Dan klikken: de regel op het wisbordje.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2, met de kaart ernaast.
+2a doe ik voor op het bord (ik doe): een dobbelsteen. "Ik zoek op de kaart: een willekeurig heel getal. randint. Erin: de laagste en de hoogste. Eruit: een getal, dus ik vang het op."
+2b in tweetallen (wij doen): wat kan eruit komen? Ik bespreek math.sqrt(144): 12.0, een kommagetal.
+2c alleen (jij doet). Dan klikken: de regel op het wisbordje.
 Goed: winnaar = random.choice(namen).
 Wie choice(namen) schrijft, vergeet de bibliotheek. Wie random.choice(namen) zonder winnaar = schrijft, gooit de uitkomst weg. Wie random.randint(namen) schrijft, heeft de kaart niet gelezen: randint wil twee getallen.
-Minder dan 80% goed: 1c samen op het bord, en opdracht 2a doe ik voor op het grote scherm.
+Minder dan 80% goed: 2c samen op het bord, en opdracht 3a doe ik voor op het grote scherm.
 -->
 
 ---
 
 # Nu jij: laat het toeval meedoen
 
-- Havo 2, 3. Vwo 2, 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 6
+- Havo: opdracht 3 en 4
+- Vwo: opdracht 3 en 6
+- Eerste twee minuten: alleen
+- Vast? Eerst je buur, dan ik
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Klaar? Opdracht 7.
+
+</div>
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 2 is op de computer: een loting bouwen met choice, randint en shuffle. Opdracht 3 (havo): vier kapotte programma's repareren, eerst de foutmelding lezen. Opdracht 5 (vwo): datetime, een tweede manier van importeren en een valkuil.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 3 is op de computer: een loting bouwen met choice, randint en shuffle. Opdracht 4 (havo): vier kapotte programma's repareren, eerst de foutmelding lezen. Opdracht 6 (vwo): datetime, een tweede manier van importeren en een valkuil.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik kijk bij iedereen naar de naam van het bestand: wie zijn bestand random.py noemt, krijgt een rare fout.
-Opdracht 4 is huiswerk voor iedereen.
+Opdracht 5 is huiswerk voor iedereen.
 -->
 
 ---

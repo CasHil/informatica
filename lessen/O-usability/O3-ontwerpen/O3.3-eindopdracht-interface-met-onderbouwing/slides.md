@@ -153,15 +153,15 @@ Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, 
 
 # Schrijf de onderbouwing van twee keuzes
 
-- Onderbouwing 1 en 2 op het werkblad
+- Opdracht 1: onderbouwing 1 en 2
 - De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Volgende keuze. Ik kijk mee
 
 <Timer :minuten="13" />
 
 <!--
-SCHRIJVEN 1 (0:15 tot 0:28). Zelfstandig schrijven. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
+SCHRIJVEN 1 (0:15 tot 0:28). Zelfstandig schrijven. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (opdracht 1, onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
 De leerlingen controleren zelf (op het werkblad): staat het model in eigen woorden, heeft de verwachting een getal, staat er wat de test liet zien (ook als hij niet klopt), en staat er wat het betekent?
 Havo: elke keuze vier zinnen. Vwo: ook bij elke keuze wat twee testers niet kunnen zeggen.
 Ik loop eerst langs de leerlingen die mijlpaal 3 of 4 nog niet hebben. Wie bij controle 1 onder de 80% zat, schrijft eerst met mij de eerste onderbouwing. Ik vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".

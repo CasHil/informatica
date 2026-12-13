@@ -3,7 +3,7 @@
     "component": "Proef",
     "slug": "een-ontwerpkeuze-testen",
     "titel": "Een ontwerpkeuze testen",
-    "intro": "Een ontwerper maakt keuzes: een kleine knop, een lang menu, een lichte kleur. Of een keuze goed is, merk je pas als je test. Het helpt om vooraf op te schrijven wat je verwacht, zodat de test je ook echt kan tegenspreken. Dit is het scherm van een verzonnen app, Studieplek, voor het reserveren van een studieplek. Het heeft drie ontwerpkeuzes: **A** een kleine knop in de hoek, **B** een menu met negen gelijke links en **C** een lichtgrijze datum. Schrijf eerst op welke het meeste problemen geeft en waarom. Klik dan op **Volgende** voor de uitslag van een test met vier testers.",
+    "intro": "Dit is een scherm van de app Studieplek, waarmee je een studieplek reserveert. Het heeft drie ontwerpkeuzes: **A** een kleine knop in de hoek, **B** een menu met negen gelijke links en **C** een lichtgrijze datum. Schrijf eerst op welke keuze de meeste problemen geeft en waarom, en klik dan op **Volgende** voor de uitslag van vier testers.",
     "begrippen": [
       {
         "term": "Ontwerpkeuze",
@@ -54,7 +54,7 @@
     "dia": 5,
     "slug": "ontwerpkeuze-en-verwachting",
     "titel": "Ontwerpkeuze en verwachting",
-    "intro": "Een ontwerper maakt keuzes, zoals een grotere knop. Een goede keuze heeft een reden en een verwachting die een test kan tegenspreken. De reden is een model: een regel uit de theorie die voorspelt wat de gebruiker doet. Hier is dat de wet van Fitts: een groot doel dat dichtbij ligt raak je sneller. Het voorbeeld is een app voor het reserveren van een studieplek. Klik op **Volgende** en bouw de keuze op uit drie delen.",
+    "intro": "Een goede ontwerpkeuze heeft een model als reden en een verwachting die een test kan tegenspreken. Hier is het model de wet van Fitts: een groot doel dichtbij raak je sneller. Klik op **Volgende** en bouw de keuze op uit drie delen.",
     "begrippen": [
       {
         "term": "Model",

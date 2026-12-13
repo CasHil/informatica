@@ -4,11 +4,9 @@ Naam: ............................................  Klas: ..............
 
 De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml` staan in de map van de les. Ze komen uit de schooldatabase van C5.1 tot en met C5.5. Op papier gebruik je de fragmenten hieronder.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: dezelfde gegevens, drie bestanden
 
-## Opdracht 1: dezelfde gegevens, drie bestanden (samen, 5 minuten)
-
-Hier staan twee leerlingen in drie bestanden. Het zijn dezelfde gegevens (de kolom `leerling_id` is hier weggelaten om ruimte te besparen).
+Hier staan twee leerlingen in drie bestanden, met dezelfde gegevens. De kolom `leerling_id` is weggelaten om ruimte te besparen.
 
 **Bestand 1**
 
@@ -52,15 +50,19 @@ Noor,4V,Utrecht
 </leerlingen>
 ```
 
-**a.** (traceren) Streep Noors woonplaats aan in alle drie de bestanden.
+**a.** Streep Noors woonplaats aan in alle drie de bestanden.
 
-**b.** (traceren) Hoe vaak staat het woord `woonplaats` in elk bestand? Bestand 1: ........ Bestand 2: ........ Bestand 3: ........
+**b.** Tel hoe vaak het woord `woonplaats` in elk bestand staat. Bestand 1: ........ Bestand 2: ........ Bestand 3: ........
 
-**c.** (uitleggen) Welk bestand vind je het makkelijkst te lezen, en welk is het kortst? Waarom?
+**c.** Welk bestand vind je het makkelijkst te lezen? Waarom?
 
 .......................................................................................................
 
-**d.** (schrijven) Sam heeft twee cijfers: Wiskunde 6,5 en Engels 7,0. Schrijf ze erbij, in alle drie de bestanden. Maak hiervoor de bestanden hieronder af.
+**d.** Welk bestand is het kortst? Waarom?
+
+.......................................................................................................
+
+**e.** Sam heeft twee cijfers: Wiskunde 6,5 en Engels 7,0. Maak de drie bestanden hieronder af, met die cijfers erbij.
 
 Bestand 1:
 
@@ -85,13 +87,13 @@ Bestand 3:
   <klas>4H</klas>
 ```
 
-**e.** (uitleggen) In welk bestand vond je d het lastigst? Waarom?
+**f.** Bij welk bestand vond je e het lastigst? Waarom?
 
 .......................................................................................................
 
-## Opdracht 2: lezen met Python (begeleid, 6 minuten)
+## Opdracht 2: lezen met Python
 
-**2a.** (ik doe, schrijven) Lees `leerlingen.csv` met `csv.DictReader` en print de voornaam van elke leerling.
+**a.** Lees `leerlingen.csv` met `csv.DictReader`. Maak het programma af zodat het de voornaam van elke leerling print.
 
 ```python
 import csv
@@ -100,7 +102,7 @@ with open("leerlingen.csv", encoding="utf-8") as bestand:
         print(.....................)
 ```
 
-**2b.** (wij doen, schrijven) Lees `cijfers.json` met `json.load` en print alle cijfers van Noor, elk op een nieuwe regel. Noor is de tweede leerling.
+**b.** Lees `cijfers.json` met `json.load`. Maak het programma af zodat het alle cijfers van Noor print, elk op een nieuwe regel. Noor is de tweede leerling.
 
 ```python
 import json
@@ -110,7 +112,7 @@ for c in ...........................:
     print(...........................)
 ```
 
-**2c.** (jij doet, traceren) Wat print dit programma? Schrijf eerst op wat je verwacht.
+**c.** Schrijf op wat dit programma print.
 
 ```python
 import csv
@@ -122,11 +124,11 @@ with open("cijfers.csv", encoding="utf-8") as bestand:
 print(totaal)
 ```
 
-Verwacht: ........
+Het programma print: ........
 
-## Opdracht 3: welke vorm kies je? (4 minuten, havo en vwo)
+## Opdracht 3: kies een vorm
 
-(uitleggen) Kies CSV, JSON of XML en zeg in één zin waarom.
+Kies bij elke situatie CSV, JSON of XML en zeg in één zin waarom.
 
 | situatie | vorm | waarom |
 | --- | --- | --- |
@@ -135,11 +137,9 @@ Verwacht: ........
 | **c.** Een sensor schrijft 100.000 metingen op, één rij per meting, en het bestand moet zo klein mogelijk zijn | | |
 | **d.** Een nieuwssite deelt artikelen (kop, tekst, auteur, een lijst labels) in een officieel afgesproken indeling | | |
 
-Vul in: ik kies bij **c** de vorm ........, want ........................................
-
 ## Opdracht 4: Python lezen en schrijven (havo)
 
-**4a.** (traceren, 3 minuten) Wat print dit programma? Gebruik `cijfers.json`.
+**a.** Schrijf op wat dit programma print. Gebruik `cijfers.json` en de tabel onderaan dit werkblad.
 
 ```python
 import json
@@ -152,11 +152,9 @@ for leerling in leerlingen:
 print(aantal)
 ```
 
-Het aantal cijfers per leerling staat in de tabel onderaan dit werkblad.
-
 Het programma print: ........
 
-**4b.** (traceren en schrijven, 3 minuten) Dit programma geeft een foutmelding.
+Dit programma geeft een foutmelding:
 
 ```python
 import csv
@@ -165,13 +163,19 @@ with open("leerlingen.csv", encoding="utf-8") as bestand:
         print(rij["leerling_id"] + 1)
 ```
 
-Welke melding verwacht je? ........................................ Schrijf de regel zo op dat het wel werkt: ........................................
+**b.** Welke melding verwacht je?
 
-**4c.** (schrijven, huiswerk, 15 minuten, computer) Schrijf een programma dat het gemiddelde van Noors cijfers uit `cijfers.json` print, afgerond op twee cijfers achter de komma.
+........................................................................................................
+
+**c.** Verbeter de laatste regel zodat het programma werkt.
+
+........................................................................................................
+
+**d.** Schrijf op de computer een programma dat het gemiddelde van Noors cijfers uit `cijfers.json` print, afgerond op twee cijfers achter de komma.
 
 ## Opdracht 5: vorm en bibliotheek (vwo)
 
-**5a.** (traceren, 4 minuten) XML lezen. Wat print dit programma? Gebruik `cijfers.xml`. Elk `<cijfers>` is een lijst; `len` telt de dingen erin.
+Elk `<cijfers>` in `cijfers.xml` is een lijst; `len` telt de dingen erin.
 
 ```python
 import xml.etree.ElementTree as ET
@@ -182,26 +186,40 @@ for leerling in boom.getroot():
     print(naam, aantal)
 ```
 
-Print de eerste twee regels op: ........................ Fenna heeft geen cijfers. Wat print het programma bij haar? ........
+**a.** Schrijf de eerste twee regels op die dit programma print.
 
-**5b.** (uitleggen, 4 minuten) Een spreadsheet in een Nederlandse instelling maakt van de komma een puntkomma, omdat de komma al het decimaalteken is. Het bestand ziet er dan zo uit:
+........................................................................................................
+
+**b.** Fenna heeft geen cijfers. Wat print het programma bij haar? ........
+
+Een spreadsheet met Nederlandse instellingen maakt van de komma een puntkomma, omdat de komma al het decimaalteken is:
 
 ```
 leerling_id;voornaam;klas;woonplaats
 1;Sam;4H;Zeist
 ```
 
-Je leest het met `csv.DictReader(bestand)` en print `rij["voornaam"]`. Wat gebeurt er? Welke aanpassing maakt het goed? (Tip: `DictReader` heeft een parameter `delimiter`.)
+**c.** Je leest dit bestand met `csv.DictReader(bestand)` en print `rij["voornaam"]`. Wat gebeurt er?
 
-.......................................................................................................
+........................................................................................................
 
-**5c.** (schrijven, huiswerk, 20 minuten, computer) Schrijf een programma dat `leerlingen.csv` leest en het resultaat met `json.dump(lijst, bestand, indent=2, ensure_ascii=False)` naar `leerlingen_uit.json` schrijft (het bestand open je met `"w"`). Kijk naar het bestand: wat is er veranderd aan `leerling_id` ten opzichte van `leerlingen.json`, en waarom?
+**d.** Welke aanpassing maakt het goed? Tip: `DictReader` heeft een parameter `delimiter`.
 
-## Opdracht 6: extra voor iedereen
+........................................................................................................
 
-(schrijven) Maak van `cijfers.csv` een JSON-bestand zoals `cijfers.json`: per leerling een lijst cijfers. Je hebt hiervoor een dictionary nodig die per `leerling_id` een lijst bijhoudt. Eerst op papier: hoe ziet de dictionary eruit na de eerste drie regels van `cijfers.csv`?
+**e.** Schrijf op de computer een programma dat `leerlingen.csv` leest en het resultaat met `json.dump(lijst, bestand, indent=2, ensure_ascii=False)` naar `leerlingen_uit.json` schrijft. Open het bestand met `"w"`.
 
-## Fragment: aantal cijfers per leerling (voor 4a)
+**f.** Wat is er in `leerlingen_uit.json` veranderd aan `leerling_id`, vergeleken met `leerlingen.json`? Waarom?
+
+## Opdracht 6: van CSV naar JSON (extra)
+
+Je maakt van `cijfers.csv` een JSON-bestand zoals `cijfers.json`: per leerling een lijst cijfers. Daarvoor heb je een dictionary nodig die per `leerling_id` een lijst bijhoudt.
+
+**a.** Schrijf op papier op hoe de dictionary eruitziet na de eerste drie cijfers uit `cijfers.csv`.
+
+**b.** Schrijf het programma.
+
+## Tabel: aantal cijfers per leerling (voor 4a)
 
 | leerling | klas | aantal cijfers |
 | --- | --- | --- |

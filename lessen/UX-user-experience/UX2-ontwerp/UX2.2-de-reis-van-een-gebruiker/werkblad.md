@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt in een tweetal. Opdracht 0 en 1 doen we samen met de klas.
+Je werkt in een tweetal. Opdracht 0 en 1 doe je samen met de klas. Daarna maakt havo opdracht 2, 3 en 4a in de les, en vwo ook 4b.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 0: Teken hoe Noor zich voelt
 
-## Opdracht 0: Noor en haar fiets
-
-Lees de vijf zinnen. Zet bij elke zin een punt in de strook: hoe voelt Noor zich? Verbind de punten.
+**a.** Lees de vijf zinnen. Zet bij elke zin een punt in de strook: hoe voelt Noor zich? Verbind de punten.
 
 1. Noor is 16. Op maandagochtend is haar band lek en over een uur begint school.
 2. Ze zoekt op haar telefoon een fietsenmaker in de buurt die woensdag open is.
@@ -24,11 +22,11 @@ Lees de vijf zinnen. Zet bij elke zin een punt in de strook: hoe voelt Noor zich
 | 2 | | | | | |
 | 1 boos | | | | | |
 
-Schrijf bij je laagste punt één woord waarom: ........................................
+**b.** Schrijf bij je laagste punt één woord waarom: ........................................
 
-## Opdracht 1: de reis van Daan (samen)
+## Opdracht 1: Vul de reis van Daan in
 
-Daan stuurt hockeykleding terug naar een webwinkel (verzonnen).
+Daan stuurt hockeykleding terug naar een webwinkel.
 
 1. Daan krijgt zijn hockeybroek en hij is te klein.
 2. Hij zoekt op de site hoe terugsturen werkt.
@@ -36,7 +34,9 @@ Daan stuurt hockeykleding terug naar een webwinkel (verzonnen).
 4. Hij brengt het pakket naar een afhaalpunt bij de supermarkt.
 5. Tien dagen later is er nog geen geld terug en hij hoort niets.
 
-Doet: wat een camera ziet. Denkt: wat hij in zijn hoofd zegt. Voelt: één woord. Cijfer: 1 (boos) tot 5 (blij).
+> **De vier rijen.** **Doet** is wat een camera ziet. **Denkt** is wat hij in zijn hoofd zegt. **Voelt** is één woord. **Cijfer** gaat van 1 (boos) tot 5 (blij).
+
+**a.** Vul de tabel in. Stap 1 en 2 doe je met de klas, stap 3 alleen, en daarna stap 4 en 5.
 
 | | 1 Broek past niet | 2 Retourregels zoeken | 3 Formulier invullen | 4 Pakket wegbrengen | 5 Wachten op geld |
 | --- | --- | --- | --- | --- | --- |
@@ -45,15 +45,13 @@ Doet: wat een camera ziet. Denkt: wat hij in zijn hoofd zegt. Voelt: één woord
 | **Voelt** | | | | | |
 | **Cijfer** | | | | | |
 
-Stap 1 doet de docent voor, stap 2 doen we samen, stap 3 doe je alleen. Daarna vul je stap 4 en 5 in.
+**b.** Schrijf het dalpunt en de oorzaak op. Dalpunt: stap ...... Oorzaak (uit de rij Denkt): ........................................
 
-Dalpunt: stap ...... Oorzaak (uit de rij Denkt): ........................................
+## Opdracht 2: Maak jullie eigen reis
 
-## Opdracht 2: jullie eigen reis
+Gebruik de persona en het scenario uit UX2.1. Heb je geen eigen persona, gebruik dan de reservekaart met Yara onderaan.
 
-Gebruik de persona en het scenario uit UX2.1. Geen eigen persona? Gebruik de reservekaart met Yara achterop.
-
-Knip het scenario in vijf stappen. Heeft je scenario minder dan vijf zinnen, splits dan een zin of voeg een stap toe, bijvoorbeeld de afloop. Schrijf boven elke kolom een korte naam.
+Knip het scenario in vijf stappen en vul de tabel in. Heeft je scenario minder dan vijf zinnen, splits dan een zin of voeg een stap toe, zoals de afloop. Schrijf boven elke kolom een korte naam.
 
 | | 1 ............ | 2 ............ | 3 ............ | 4 ............ | 5 ............ |
 | --- | --- | --- | --- | --- | --- |
@@ -62,9 +60,7 @@ Knip het scenario in vijf stappen. Heeft je scenario minder dan vijf zinnen, spl
 | **Voelt** | | | | | |
 | **Cijfer** | | | | | |
 
-Havo: opdracht 2, 3 en 4a in de les (ongeveer 11 minuten). Vwo: ook 4b.
-
-## Opdracht 3: de gevoelslijn
+## Opdracht 3: Teken de gevoelslijn
 
 Teken de cijfers van opdracht 2 als lijn.
 
@@ -76,45 +72,40 @@ Teken de cijfers van opdracht 2 als lijn.
 | 2 | | | | | |
 | 1 boos | | | | | |
 
-## Opdracht 4: van dalpunt naar ontwerpidee
+## Opdracht 4: Bedenk een ontwerpidee bij het dalpunt
 
-**a.** Het dalpunt is stap ...... De oorzaak (uit de rij Denkt) is: ........................................
+**a.** Schrijf het dalpunt, de oorzaak en je ontwerpidee op. Maak het idee zo concreet dat je het kunt tekenen.
 
-Mijn ontwerpidee, zo concreet dat je het kunt tekenen: ........................................
+Het dalpunt is stap ...... De oorzaak (uit de rij Denkt) is: ........................................
 
-**b.** (vwo in de les, havo thuis) Het effect van mijn idee is op: denken / doen / voelen (omcirkel er één of twee). Reden in één zin: ........................................
+Mijn ontwerpidee: ........................................
 
-Meetteken: dit zie of tel ik in een test: ........................................
+**b.** Omcirkel waarop je idee effect heeft: denken / doen / voelen. Schrijf er een reden en een meetteken bij. Vwo doet dit in de les, havo thuis. Zonder meetteken is een idee alleen een wens.
 
-Zonder meetteken is een idee alleen een wens.
+Reden in één zin: ........................................
+
+Meetteken, dit zie of tel ik in een test: ........................................
 
 **Mijlpaal 1** (docent): ........  De reis heeft vijf stappen met doet, denkt, voelt en cijfer. Het dalpunt en de oorzaak staan erbij. Er is een ontwerpidee.
 
-## Opdracht 5: huiswerk
+## Opdracht 5: Kies een vervolg (huiswerk)
 
-Kies één van deze twee.
+Kies a of b.
 
-**a.** Maak de reis van een tweede persona bij hetzelfde scenario, bijvoorbeeld iemand die de dienst al vaak gebruikt of iemand van 70. Waar zakt de lijn nu? Is het hetzelfde dalpunt?
+**a.** Maak de reis van een tweede persona bij hetzelfde scenario, bijvoorbeeld iemand die de dienst al vaak gebruikt, of iemand van 70. Schrijf op waar de lijn nu zakt, en of dat hetzelfde dalpunt is.
 
-**b.** Zoek een tweede dalpunt in je eigen reis (de op een na laagste stap) en bedenk daar ook een ontwerpidee met meetteken.
+**b.** Zoek een tweede dalpunt in je eigen reis: de op één na laagste stap. Bedenk daar ook een ontwerpidee met meetteken.
 
-## Opdracht 6: vwo, huiswerk
+## Opdracht 6: Kies welk idee je bouwt (vwo)
 
-Je hebt twee ontwerpideeën, voor twee dalpunten. Je kunt er maar één bouwen in UX2.3. Welke kies je? Geef twee redenen: hoe diep is het dalpunt, hoeveel van het scenario gaat erover, en kun je het in een prototype laten zien? Schrijf vier zinnen.
+Dit is huiswerk. Je hebt twee ontwerpideeën voor twee dalpunten, maar je kunt er in UX2.3 maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien.
 
 ## Reservekaart: Yara en de proefles
 
-Yara is 16 en wil een proefles in een klimhal. De site is verzonnen.
+Yara is 16 en wil een proefles in een klimhal.
 
 1. Yara wil iets nieuws proberen en zoekt op de site van een klimhal een proefles.
 2. Ze moet kiezen uit twaalf tijdstippen in een lange lijst. Je ziet niet welke vol zijn.
 3. Ze kiest een tijd en komt op een scherm dat om een betaling vraagt, zonder dat er staat wat de proefles kost.
 4. Ze betaalt via een link en komt op een leeg scherm, zonder bevestiging.
 5. Ze gaat naar de hal. De balie weet niets van haar reservering.
-
-## Exit-ticket (op een los briefje)
-
-1. In welke rij hoort: "ze klikt op Terug"?
-2. Gevoel per stap: 3, 1, 4, 2, 5. Waar is het dalpunt?
-3. Bedenk een ontwerpidee bij dat dalpunt, met een meetteken dat je in een test kunt zien.
-4. Wat snap je nog niet?

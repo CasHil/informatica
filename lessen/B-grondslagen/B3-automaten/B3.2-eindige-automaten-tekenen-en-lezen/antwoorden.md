@@ -18,9 +18,11 @@ Het hek begint dicht: duw, munt, munt, duw geeft dicht, open, open, dicht. Antwo
 
 ![De lamp](figuren/lamp.svg)
 
-**b.** (T1) 3 keer 2 is 6 overgangen. In de tekening: 1 + 1 + 1 + 1 + 2 = 6 labels. Wie bij fel twee aparte pijlen tekent, komt ook op 6.
+**b.** (T1) 3 keer 2 is 6 overgangen.
 
-**c.** (T1) Kort, kort, lang, kort: zacht, fel, uit, zacht. Antwoord: **zacht**.
+**c.** (T1) 1 + 1 + 1 + 1 + 2 = 6 labels: dat klopt. Wie bij fel twee aparte pijlen tekent, komt ook op 6.
+
+**d.** (T1) Kort, kort, lang, kort: zacht, fel, uit, zacht. Antwoord: **zacht**.
 
 Veelgemaakte fouten: de beginpijl vergeten; bij een lus de pijl niet in dezelfde cirkel laten terugkeren; bij fel maar één van de twee symbolen tekenen (dan is de tekening niet compleet).
 
@@ -42,11 +44,13 @@ Veelgemaakte fouten: de beginpijl vergeten; bij een lus de pijl niet in dezelfde
 
 ## Opdracht 3
 
-**a.** (T2) Tekening A: gezond heeft raak en genees; gewond heeft raak en genees; dood heeft alleen raak. Er ontbreekt een pijl voor **genees** bij dood (een lus bij dood met genees).
+**a.** (T2) Gezond: raak en genees. Gewond: raak en genees. Dood: alleen raak.
 
-**b.** (T2) Tekening B: gezond heeft twee pijlen voor raak (een naar gewond en een naar dood) en één voor genees. De tekening is niet eenduidig: bij raak in gezond weet je niet naar welke toestand je gaat. De pijl van gezond naar dood met raak moet weg.
+**b.** (T2) Een pijl voor **genees** bij dood (een lus bij dood met genees).
 
-**c.** (T1) 3 keer 2 is 6 overgangen. In A zie je er 5 (gezond 2, gewond 2, dood 1). In B zie je er 7 (gezond 3, gewond 2, dood 2).
+**c.** (T2) Tekening B: gezond heeft twee pijlen voor raak (een naar gewond en een naar dood) en één voor genees. De tekening is niet eenduidig: bij raak in gezond weet je niet naar welke toestand je gaat. De pijl van gezond naar dood met raak moet weg.
+
+**d.** (T1) 3 keer 2 is 6 overgangen. In A zie je er 5 (gezond 2, gewond 2, dood 1). In B zie je er 7 (gezond 3, gewond 2, dood 2).
 
 ## Opdracht 4 (vwo)
 
@@ -83,7 +87,11 @@ Veelgemaakte fout: 20 en 20 als "te veel" zien. Hier blijft de automaat gewoon k
 
 ## Opdracht 6
 
-(I) Eigen antwoord. Controleer: een beginpijl, per cirkel per symbool precies één overgang, en de gevolgde rij brengt beide lezers in dezelfde toestand.
+**a.** (T2) Eigen antwoord. Controleer dat elke toestand per symbool precies één uitkomst heeft.
+
+**b.** (I) Eigen antwoord. Controleer de beginpijl en per cirkel per symbool precies één overgang.
+
+**c.** (I) Als tabel en tekening kloppen, eindigen beide lezers in dezelfde toestand.
 
 ## Exit-ticket
 

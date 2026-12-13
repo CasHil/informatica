@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Vier mogelijke startschermen voor de verzonnen bibliotheek-app Leenhoek (A tot en
+ * Vier mogelijke startschermen voor de bibliotheek-app Leenhoek (A tot en
  * met D). Zonder klikken kiest de klas zelf. Klik 1 tot en met 3 laat een persoon
  * zien en markeert het scherm dat bij die persoon past; klik 4 laat zien dat D bij
  * niemand past. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 4` op de

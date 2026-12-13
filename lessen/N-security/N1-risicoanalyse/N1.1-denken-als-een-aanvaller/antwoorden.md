@@ -2,7 +2,9 @@
 
 ## Opdracht 0
 
-(T2) Open vraag. De kaart op slide 5 heeft negen plekken: 1 een zwak wachtwoord of gedeelde login (mens), 2 het inloggen, 3 de code van de app, 4 de verbinding, 5 de qr-code, 6 het slot zelf, 7 de database, 8 de camera, 9 de beheerder (mens). Goed werk noemt plekken, geen losse onderdelen: "de app" is te grof, "een fout in de code van de app" is goed. Het is geen fout als een leerling een plek noemt die niet op de kaart staat (bijvoorbeeld de stroom van het slot). Het hoort bij het aanvalsoppervlak.
+**a.** (T2) Open vraag. De kaart op slide 5 heeft negen plekken: 1 een zwak wachtwoord of gedeelde login (mens), 2 het inloggen, 3 de code van de app, 4 de verbinding, 5 de qr-code, 6 het slot zelf, 7 de database, 8 de camera, 9 de beheerder (mens). Goed werk noemt plekken, geen losse onderdelen: "de app" is te grof, "een fout in de code van de app" is goed. Het is geen fout als een leerling een plek noemt die niet op de kaart staat (bijvoorbeeld de stroom van het slot). Het hoort bij het aanvalsoppervlak.
+
+**b.** Open: de leerling vergelijkt de eigen lijst met de negen plekken van de kaart.
 
 ## Opdracht 1
 
@@ -57,7 +59,9 @@ def meeste_ingangen(systeem):
     return beste
 ```
 
-Bij `kantine` geeft hij `"app"` (3 ingangen). Bij een gelijke stand geeft hij het eerste onderdeel in de lijst, omdat `>` een gelijke lengte niet vervangt. Dat is een keuze: wie liever het laatste wil, gebruikt `>=`.
+Bij `kantine` geeft hij `"app"` (3 ingangen).
+
+**e.** (T2) Met de functie hierboven het eerste onderdeel in de lijst, omdat `>` een gelijke lengte niet vervangt. Dat is een keuze: wie liever het laatste wil, gebruikt `>=`.
 
 ## Opdracht 5
 

@@ -4,9 +4,7 @@ Naam: ............................................  Klas: ..............
 
 Je werkt voor het filmhuis. De bedrijfsleider stelt vragen in gewone woorden. Jij maakt er een precieze vraag en een query van, en je laat zien dat het antwoord klopt.
 
-De database is `filmhuis.sql`. Zet `filmhuis.sql` en `vraag.py` in één map en start `python3 vraag.py`, of plak `filmhuis.sql` in het gereedschap dat we eerder gebruikten. Typ een query, sluit af met een puntkomma en kijk naar het resultaat. Cijfers schrijf je in SQL met een punt (7.5).
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Zet `filmhuis.sql` en `vraag.py` in één map en start `python3 vraag.py`. Of plak `filmhuis.sql` in het programma in de browser dat je eerder gebruikte. Sluit een query af met een puntkomma. Cijfers schrijf je in SQL met een punt (7.5).
 
 ## De tabellen
 
@@ -22,31 +20,22 @@ Een voorstelling is een film in een zaal op een datum en tijd. Een kaartje is va
 
 Van een kaartje naar een film loop je via de voorstelling: `kaartjes`, `voorstellingen`, `films`.
 
-## Hulp: twee nieuwe woorden
+> **De vier vragen.** Stel jezelf bij elke vraag deze vier vragen, in elke volgorde:
+>
+> 1. Wat wil ik zien? (`SELECT`)
+> 2. Waar staat het? (`FROM`, `JOIN ... ON`)
+> 3. Welke rijen? (`WHERE`)
+> 4. Tellen of ordenen? (`GROUP BY`, `ORDER BY`)
+>
+> Daarna altijd: klopt het?
 
-Twee opdrachten hebben optellen of gemiddelde nodig. Dat staat niet in elke les, dus hier in één regel:
+> **Optellen en gemiddelde.** `SUM(kolom)` telt de waarden van een kolom op, per groep als je `GROUP BY` gebruikt. `AVG(kolom)` geeft het gemiddelde; `ROUND(AVG(kolom), 2)` rondt af op twee cijfers achter de komma. Voorbeeld: `SELECT SUM(prijs) FROM voorstellingen;` geeft de som van alle prijzen.
 
-- `SUM(kolom)` telt de waarden van een kolom op, per groep als je `GROUP BY` gebruikt.
-- `AVG(kolom)` geeft het gemiddelde. `ROUND(AVG(kolom), 2)` rondt af op twee cijfers achter de komma.
+## Opdracht 1: van vraag naar query
 
-Voorbeeld: `SELECT SUM(prijs) FROM voorstellingen;` geeft de som van alle prijzen.
+**1.1** Welke films zijn langer dan twee uur? Beantwoord de vier vragen en maak de query af. Toon de titel en de duur.
 
-## De vier vragen
-
-Bij elke vraag stel je jezelf deze vier vragen, in elke volgorde:
-
-1. Wat wil ik zien? (`SELECT`)
-2. Waar staat het? (`FROM`, `JOIN ... ON`)
-3. Welke rijen? (`WHERE`)
-4. Tellen of ordenen? (`GROUP BY`, `ORDER BY`)
-
-Daarna altijd: klopt het?
-
-## Opdracht 1: samen (begeleid)
-
-**1.1** (ik doe, schrijven) Welke films zijn langer dan twee uur? Toon de titel en de duur.
-
-Vier vragen: wat wil ik zien? ........ Waar staat het? ........ Welke rijen? ........ Tellen of ordenen? ........
+Wat wil ik zien? ........ Waar staat het? ........ Welke rijen? ........ Tellen of ordenen? ........
 
 ```sql
 SELECT ............................
@@ -54,53 +43,61 @@ FROM ............................
 WHERE ............................;
 ```
 
-**2.1** (wij doen, schrijven) Hoeveel voorstellingen heeft elke zaal? Toon de naam van de zaal en het aantal.
+**2.1** Hoeveel voorstellingen heeft elke zaal? Schrijf de query, met de naam van de zaal en het aantal.
 
 Welk woord staat na "per" of "elke"? ........ Dat komt bij `GROUP BY`.
 
-**2.2** (jij doet, schrijven) Welke datum, tijd en zaal hebben de voorstellingen van Pixelpret? Zet ze op volgorde van datum en tijd.
+.......................................................................................................
+
+**2.2** Welke datum, tijd en zaal hebben de voorstellingen van Pixelpret? Schrijf de query, op volgorde van datum en tijd.
 
 Welke tabellen heb je nodig? ........................ Hoeveel rijen verwacht je? ........
 
-Hoeveel rijen krijg je echt? ........
+.......................................................................................................
+
+Voer de query uit. Hoeveel rijen krijg je echt? ........
 
 ## Opdracht 2: kies drie vragen
 
-Kies **drie** vragen: één uit niveau 1, één uit niveau 2 en één uit niveau 3. Vwo kiest daarnaast **één** vraag uit niveau 4. Elke vraag lever je in op het inleverblad hieronder, met vier onderdelen: de precieze vraag, de query, de controle en het doel. Hoe je beoordeeld wordt, staat achterop.
+Kies **drie** vragen: één uit niveau 1, één uit niveau 2 en één uit niveau 3. Vwo kiest daarnaast **één** vraag uit niveau 4. Vul per vraag een inleverblad in: de precieze vraag, de query, de controle en het doel. De beoordeling staat achterop.
 
-Je mag zelf bedenken wat "de meeste" of "het beste" betekent, als je maar opschrijft wat je telt of middelt.
+Wat "de meeste" of "het beste" betekent, mag je zelf kiezen. Schrijf wel op wat je telt of middelt.
 
 ### Niveau 1: één tabel
 
-**1.2** (schrijven) Welke films zijn animatiefilms? Toon de titel en de duur, kortste film bovenaan.
+**1.2** Welke films zijn animatiefilms? Toon de titel en de duur, kortste film bovenaan.
 
-**1.3** (schrijven) Hoeveel klanten wonen in Zeist?
+**1.3** Hoeveel klanten wonen in Zeist?
 
 ### Niveau 2: een tabel tellen, of twee of drie tabellen koppelen
 
-**2.3** (schrijven) Hoeveel kaartjes zijn er verkocht voor voorstellingen in Zaal Groen?
+**2.3** Hoeveel kaartjes zijn er verkocht voor voorstellingen in Zaal Groen?
 
 ### Niveau 3: drie of meer tabellen
 
-**3.1** (schrijven) Welk genre trekt de meeste kaartjes? Toon per genre het aantal kaartjes, de meeste bovenaan.
+**3.1** Welk genre trekt de meeste kaartjes? Toon per genre het aantal kaartjes, de meeste bovenaan.
 
-**3.2** (schrijven en uitleggen) De bedrijfsleider denkt: "Utrecht is de woonplaats van de meeste klanten, dus daar komen de meeste kaartjes vandaan." Klopt dat? Zoek uit hoeveel klanten en hoeveel kaartjes elke woonplaats heeft. Zeg wat je ziet.
+**3.2** De bedrijfsleider denkt: "In Utrecht wonen de meeste klanten, dus daar komen de meeste kaartjes vandaan." Zoek uit hoeveel klanten en hoeveel kaartjes elke woonplaats heeft. Klopt wat de bedrijfsleider denkt?
 
 ### Niveau 4 (vwo): rijen die ontbreken
 
-**4.1** (schrijven en uitleggen) Welke film heeft nog geen voorstelling? Een gewone `JOIN` toont die film niet. Schrijf een query die hem wel vindt, en leg uit waarom een `JOIN` hem verliest. Tip: gebruik `LEFT JOIN`. Een rij zonder partner heeft in de kolommen van de andere tabel `NULL`; zoek die rijen met `WHERE kolom IS NULL`.
+**4.1** Welke film heeft nog geen voorstelling? Een gewone `JOIN` toont die film niet. Schrijf een query die hem wel vindt, en leg uit waarom een `JOIN` hem verliest.
 
-**4.2** (schrijven) Welke klanten hebben nog nooit een kaartje gekocht? Tip: zelfde idee als 4.1.
+Tip: gebruik `LEFT JOIN`. Een rij zonder partner heeft in de kolommen van de andere tabel `NULL`; zoek die rijen met `WHERE kolom IS NULL`.
 
-**4.3** (schrijven) Hoeveel kaartjes verkoopt elke film gemiddeld per voorstelling? Rond af op één cijfer achter de komma. Tip: het aantal kaartjes gedeeld door het aantal verschillende voorstellingen. `COUNT(DISTINCT kolom)` telt elke waarde één keer.
+**4.2** Welke klanten hebben nog nooit een kaartje gekocht? Tip: zelfde idee als 4.1.
+
+**4.3** Hoeveel kaartjes verkoopt elke film gemiddeld per voorstelling? Rond af op één cijfer achter de komma.
+
+Tip: het aantal kaartjes gedeeld door het aantal verschillende voorstellingen. `COUNT(DISTINCT kolom)` telt elke waarde één keer.
 
 ### Extra voor iedereen
 
-**5.1** (schrijven) "Welke film is het populairst?" Kies een opvatting (kaartjes, opbrengst of sterren) en schrijf er de query voor. Schrijf erbij wie dat antwoord wil weten.
+**5.1** "Welke film is het populairst?" Kies wat je meet (kaartjes, opbrengst of sterren) en schrijf er de query voor. Schrijf erbij wie dat antwoord wil weten.
 
 ## Opdracht 3: thuis afmaken
 
-Wat je in de les niet af hebt, maak je thuis af. Daarna controleer je alles nog een keer op de computer. Lever in op het moment dat de docent zegt.
+Maak thuis af wat in de les niet af is. Controleer daarna alles nog een keer op de computer en lever in wanneer je docent dat zegt.
 
 ## Inleverblad (één per vraag)
 

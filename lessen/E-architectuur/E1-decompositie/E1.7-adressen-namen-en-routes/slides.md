@@ -50,7 +50,7 @@ ONTDEKKEN (0:04 tot 0:12). Rollenspel met de zeven kaarten uit kaarten.md: Sam, 
 De rest van de klas kijkt en heeft een opdracht: "Wie wist de hele route? Schrijf het op."
 Ronde 1 (3 minuten): Sam krijgt het briefje "Stuur Hoi naar example.com", schrijft Aan: example.com en geeft het aan R1. R1 heeft alleen een tabel met adressen en kan niets met een naam. Ik laat het even vastlopen en vraag de klas: "Wat mist er?"
 Ik zeg zelf niet dat het een telefoonboek is. Ik wacht tot iemand het zegt en geef dan het boek aan de DNS-leerling.
-Het adres 203.0.113.80 is verzonnen (voorbeeldreeks): het echte example.com heeft een ander adres. Dat zeg ik één keer hardop.
+Het adres 203.0.113.80 is een voorbeeldadres: het echte example.com heeft een ander adres. Dat zeg ik één keer hardop.
 Ronde 2 (3 minuten): Sam vraagt het adres, schrijft Aan: 203.0.113.80 en het pakketje gaat van hand tot hand. Elke router leest alleen zijn tabel.
 Ronde 3 (1 minuut): R2 gaat zitten. Wat doet R1?
 Nabespreking (1 minuut): de kijkers zeggen wat ze zagen. Ik klik pas op de volgende slide als iemand zelf "niemand kende de hele route" heeft gezegd.
@@ -270,14 +270,14 @@ Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord. Pas daarna
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 2, 3, 4
-- Vwo: 2, 3, 5
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Havo: opdracht 2, 3 en 4
+- Vwo: opdracht 2, 3 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 1d of 6. Ik kijk mee.
+Klaar? Opdracht 1d of 6.
 
 </div>
 
@@ -285,9 +285,9 @@ Klaar? Opdracht 1d of 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 1d of 6).
+Ik zeg wat er op de slide staat en wijs de timer aan.
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
-Opdracht 6 is huiswerk voor wie in de les geen computer nodig had.
+Opdracht 6 is huiswerk (computer nodig).
 -->
 
 ---

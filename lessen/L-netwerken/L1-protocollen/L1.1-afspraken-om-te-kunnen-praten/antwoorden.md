@@ -2,11 +2,11 @@
 
 ## Ontdekken
 
-Er is geen goed antwoord op ronde 1: elk briefje is goed zolang je weet wat de schrijver bedoelde. Verwacht: veel leerlingen schrijven `3-4 4 Noor 19.30` of `4 3 4 1930`; de buurman leest 3 april of 4 maart, personen of datum. Ronde 2: de afspraak van de klas, bijvoorbeeld `naam;dag-maand;tijd;personen`, dus `Yara;5-6;12:15;2`. Elke vorm is goed, als iedereen dezelfde gebruikt.
+Ronde 1 heeft geen goed antwoord. Veel leerlingen schrijven iets als `3-4 4 Noor 19.30` of `4 3 4 1930`, en de buur leest 3 april of 4 maart, en haalt personen en datum door elkaar. Ronde 2: de afspraak van de klas, bijvoorbeeld `naam;dag-maand;tijd;personen`, dus `Yara;5-6;12:15;2`. Elke vorm is goed, als iedereen dezelfde gebruikt.
 
 ## Opdracht 1
 
-**a.** (R) Het voorbeeld van Sam, dat de klas samen bekijkt.
+**a.** (R) Het voorbeeld van Sam; niets in te vullen.
 
 **b.** (T1) Yara bestelt 5 appel. De prijs is 3 × 5 = 15.
 
@@ -19,9 +19,13 @@ Er is geen goed antwoord op ronde 1: elk briefje is goed zolang je weet wat de s
 | 5 | klant | `DAG` |
 | 6 | server | `DAG` |
 
-**c.** (T1) Daan: `HOI Daan`, `OK`, `BESTEL 4 kaas`, `OK 12`, `BESTEL 1 spek`, `OK 3`, `DAG`, `DAG`. Dat zijn **8 berichten**. Totaal 12 + 3 = **15 euro**.
+**c.** (T1) `HOI Daan`, `OK`, `BESTEL 4 kaas`, `OK 12`, `BESTEL 1 spek`, `OK 3`, `DAG`, `DAG`.
 
-Veelgemaakte fouten: de antwoorden van de server vergeten (dan tel je 4 berichten); `BESTEL 5 kaas` in één bericht (de afspraak geeft één soort per BESTEL); HOI zonder naam. Het totaal klopt ook als je alle stuks optelt: 4 + 1 = 5 stuks, 5 × 3 = 15 euro.
+**d.** (T1) **8** berichten.
+
+**e.** (T1) 12 + 3 = **15** euro. Ook goed: 5 stuks × 3 euro.
+
+Veelgemaakte fouten: de antwoorden van de server vergeten (dan tel je 4 berichten), kaas en spek in één `BESTEL` zetten (er past één soort in een bericht) en `HOI` zonder naam.
 
 ## Opdracht 2
 
@@ -40,24 +44,29 @@ Veelgemaakte fouten: `BESTEL 9 wafel` fout noemen ("9 is veel"); `HOI Noor Janse
 
 ## Opdracht 3
 
-**a.** (T1) Bericht **5** (`HOI Sam`). Regel: eerst `HOI`, en maar één keer. De server antwoordt dan terecht `FOUT volgorde`.
+**a.** (T1) Bericht **5** (`HOI Sam`).
 
-**b.** (T2) Berichten **1** en **7**. Bericht 1 komt voor `HOI`: eerst `HOI`. Bericht 7 komt na `DAG`: daarna mag er niets meer. De antwoorden van de server (2 en 8) kloppen, ze zijn zelf geen fout.
+**b.** (T1) Eerst komt `HOI`, en maar één keer. De server antwoordt dus terecht `FOUT volgorde`.
 
-**c.** (T2) Bericht 5 (klant): `BESTEL 1 kaas`. Bericht 6 (server): `OK 3`.
+**c.** (T2) Bericht **1** en **7**.
 
-Veelgemaakte fouten: bericht 3 of 4 aanwijzen omdat er een prijs in staat; bij b alleen bericht 7 zien (bericht 1 begint al fout); de server beschuldigen.
+**d.** (T2) Bericht 1 komt vóór `HOI`, maar eerst moet `HOI` komen. Bericht 7 komt na `DAG`, en daarna mag er niets meer. De antwoorden van de server (2 en 8) kloppen.
+
+**e.** (T2) Bericht 5 (klant): `BESTEL 1 kaas`. Bericht 6 (server): `OK 3`.
+
+Veelgemaakte fouten: bericht 3 of 4 aanwijzen omdat er een prijs in staat, bij c alleen bericht 7 zien (bericht 1 is ook fout) en de server de schuld geven.
 
 ## Opdracht 4
 
-(I) Er is geen vaste oplossing; controleer op deze punten: (1) minstens drie soorten berichten met een vaste vorm, (2) duidelijk wie begint en wanneer het stopt, (3) een voorbeeldgesprek dat de eigen regels volgt, (4) een formaatfout en een volgordefout die echt anders zijn.
+(I) Er is geen vaste oplossing. Let op vier dingen: (a) minstens drie berichten met een vaste vorm, (b) duidelijk wie begint en wanneer het stopt, (c) een voorbeeldgesprek dat de eigen regels volgt, (d en e) een formaatfout en een volgordefout die echt verschillen.
 
 Voorbeeld:
 
-- Formaat: de deurbel stuurt `BEL uur:minuut` (bijvoorbeeld `BEL 14:05`). De telefoon antwoordt `OPEN` of `NEE`. Na `OPEN` stuurt de deurbel `GEOPEND`. Opdrachten in hoofdletters, losse delen met een spatie.
-- Volgorde: de deurbel begint met `BEL`. De telefoon antwoordt `OPEN` of `NEE`. Na `OPEN` volgt `GEOPEND`; na `NEE` of `GEOPEND` is het gesprek voorbij.
-- Voorbeeldgesprek: `BEL 14:05`, `OPEN`, `GEOPEND`.
-- Formaatfout: `BEL middag` (het uur moet uur:minuut zijn). Volgordefout: `GEOPEND` als eerste bericht (de deurbel begint met `BEL`).
+- a. Formaat: de deurbel stuurt `BEL uur:minuut` (bijvoorbeeld `BEL 14:05`). De telefoon antwoordt `OPEN` of `NEE`. Na `OPEN` stuurt de deurbel `GEOPEND`. Opdrachten in hoofdletters, losse delen met een spatie.
+- b. Volgorde: de deurbel begint met `BEL`. De telefoon antwoordt `OPEN` of `NEE`. Na `OPEN` volgt `GEOPEND`; na `NEE` of `GEOPEND` is het gesprek voorbij.
+- c. Voorbeeldgesprek: `BEL 14:05`, `OPEN`, `GEOPEND`.
+- d. Formaatfout: `BEL middag` (de tijd moet uur:minuut zijn).
+- e. Volgordefout: `GEOPEND` als eerste bericht (de deurbel begint met `BEL`).
 
 Veelgemaakte fouten: alleen de berichten noemen en niet zeggen wie wanneer praat (dat is de volgorde); een voorbeeldgesprek dat de eigen regels schendt; twee fouten van hetzelfde soort.
 
@@ -65,7 +74,7 @@ Veelgemaakte fouten: alleen de berichten noemen en niet zeggen wie wanneer praat
 
 **a.** (T1)
 
-| aanroep | verwacht antwoord |
+| aanroep | antwoord |
 | --- | --- |
 | `antwoord("HOI Sam")` | `OK` |
 | `antwoord("BESTEL 4 kaas")` | `OK 12` |
@@ -75,16 +84,18 @@ Veelgemaakte fouten: alleen de berichten noemen en niet zeggen wie wanneer praat
 
 `"vier".isdigit()` is `False`, daarom `FOUT aantal`. Kleine letters zijn een andere opdracht dan `BESTEL`, dus de laatste `return` wordt gebruikt. `DAG nu` heeft twee delen, `DAG` hoort er één te hebben.
 
-**b.** (T2) Voeg toe vóór de laatste `return`:
+**b.** (T1) Zie a.
+
+**c.** (T2) Voeg toe vóór de laatste `return`:
 
 ```python
     if opdracht == "KAART" and len(delen) == 1:
         return "OK appel jam kaas spek"
 ```
 
-`antwoord("KAART")` geeft `OK appel jam kaas spek`, `antwoord("KAART nu")` geeft `FOUT bericht`.
+**d.** (T1) `antwoord("KAART")` geeft `OK appel jam kaas spek`, `antwoord("KAART nu")` geeft `FOUT bericht`.
 
-**c. (vwo)** (I)
+**e.** (vwo) (I)
 
 ```python
 def praat(gesprek, bericht):
@@ -102,19 +113,23 @@ def praat(gesprek, bericht):
     return antw
 ```
 
-Gesprek 3b met een lege lijst: `BESTEL 2 jam` geeft `FOUT volgorde`, `HOI Sam` geeft `OK`, `DAG` geeft `DAG`, daarna geeft `BESTEL 1 kaas` `FOUT volgorde`. Eerst controleren we het formaat, daarna de volgorde; de lijst onthoudt wat al gebeurd is. Uitgevoerd met `python3`: de uitvoer klopt met dit antwoord.
+Gesprek B met een lege lijst: `BESTEL 2 jam` geeft `FOUT volgorde`, `HOI Sam` geeft `OK`, `DAG` geeft `DAG` en daarna geeft `BESTEL 1 kaas` `FOUT volgorde`. De functie controleert eerst het formaat en dan de volgorde; de lijst onthoudt wat al gebeurd is. Uitgevoerd met `python3`.
 
 Veelgemaakte fouten: het bericht aan de lijst toevoegen vóór de controle, waardoor een foutief bericht de toestand verandert; `gesprek = []` binnen de functie zetten, zodat de functie niets onthoudt.
 
 ## Opdracht 6
 
-**a.** (T1) De server begint, met `220`. Bij BESTEL begint de klant. Elk protocol heeft zijn eigen volgorde.
+**a.** (T1) De server, met `220`.
 
-**b.** (T1) Een getal van drie cijfers (`220`, `250`, `354`, `221`) gevolgd door een korte tekst. Het getal is voor de computer, de tekst is voor mensen.
+**b.** (T1) Bij BESTEL begint de klant. Elk protocol heeft zijn eigen volgorde.
 
-**c.** (T2) De server weigert. In SMTP is dat een foutcode over de volgorde (503). Het is een fout in de volgorde, want het bericht zelf heeft een goed formaat. Bron: J. Klensin (2008), Simple Mail Transfer Protocol, RFC 5321 (sectie 4.2.2).
+**c.** (T1) Een getal van drie cijfers (`220`, `250`, `354`, `221`) gevolgd door een korte tekst. Het getal is voor de computer, de tekst is voor mensen.
 
-**d.** (I) Allebei volgen ze dezelfde openbare standaard (RFC 5321). Het merk of het bedrijf doet er niet toe.
+**d.** (T2) De server weigert, met foutcode 503: verkeerde volgorde van opdrachten. Bron: J. Klensin (2008), Simple Mail Transfer Protocol, RFC 5321 (sectie 4.2.2).
+
+**e.** (T2) In de volgorde: het bericht zelf heeft een goed formaat.
+
+**f.** (I) Allebei volgen ze dezelfde openbare standaard (RFC 5321). Het merk of het bedrijf doet er niet toe.
 
 ## Exit-ticket
 

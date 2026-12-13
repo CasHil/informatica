@@ -14,7 +14,7 @@ Eindproject, les 9: bouwronde 4
 <!--
 VOORAF. Les P.9. Vorige les: bouwronde 3 (P.8). Volgende les: testen met echte gebruikers (P.10).
 Klaarleggen: werkblad P.9 (één per leerling), het plan en bouwlogboek van elke groep uit P.8, wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
-Elke groep heeft een computer met het product. Het voorbeeld is de voorraadhulp voor Dewi uit P.7 en P.8 (verzonnen).
+Elke groep heeft een computer met het product. Het voorbeeld is de voorraadhulp voor Dewi uit P.7 en P.8.
 Vooraf maak ik de koppeling van de groepen voor de README-test (om 0:42), net als bij de demo's in P.7.
 -->
 
@@ -45,7 +45,7 @@ Schrijf een letter op.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). Ik zeg: het is het einde van bouwronde 4. Jullie leveren je map aan Dewi. Wat ziet ze?
-Slide 4 laat de map van de groep van Noor, Daan en Yara zien. Eerst voorspellen: iedereen schrijft een letter, A tot en met H: welk bestand start de voorraadhulp?
+Slide 4 laat de map van de groep van Eva, Tim en Mo zien. Eerst voorspellen: iedereen schrijft een letter, A tot en met H: welk bestand start de voorraadhulp?
 Bordjes omhoog; ik turf. Dan pas naar de volgende slide.
 De klas let op: wat weet de maker dat Dewi niet weet? Straks legt een leerling uit waarom niemand het kon raden.
 -->
@@ -278,7 +278,7 @@ VOORDOEN, hardop denken (0:13 tot 0:14). Ik loop de vier vragen langs, één per
 "Starten: de exacte regel. Ik kopieer hem uit mijn terminal. Staat hier een fout in, dan start niemand het."
 "De hoofdtaak, in haar woorden: een levering invoeren. Niet: functie levering gebruiken."
 "Wat het niet kan: de zoekfunctie, uit mijn laten-liggen-lijst van P.8. Eén zin, en wat Dewi dan doet: blader met kiezen 1. Zo is het een eerlijk product, geen kapot product."
-De beginzinnen van een README staan op het werkblad (deel C).
+De beginzinnen van een README staan op het werkblad (opdracht 4).
 -->
 
 ---
@@ -287,7 +287,7 @@ clicks: 1
 
 # Welke zin hoort in de README voor Dewi?
 
-<Keuze :opties="['De functie bestel gebruikt een lus', 'Daan en Yara vonden dit moeilijk', 'Typ in de map: python voorraadhulp.py', 'Alles staat in de code']" :goed="2" />
+<Keuze :opties="['De functie bestel gebruikt een lus', 'Tim en Mo vonden dit moeilijk', 'Typ in de map: python voorraadhulp.py', 'Alles staat in de code']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
@@ -308,10 +308,10 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 11: ik zeg de vier vra
 <Timer :minuten="7" />
 
 <!--
-ZELFSTANDIG WERKEN (0:15 tot 0:22). Ik zeg de zes punten, ze gelden voor de drie stukken van de werktijd: wat (deel A, B en C, per route), hoe (in de groep, de eerste twee minuten van elk stuk zonder hulp), hoe lang (de timer op de slide), hulp (eerst de hulpkaart, dan een groepslid, dan ik), het werk (ik teken af bij P.9a en P.9b, deel D en E zijn huiswerk) en klaar (de README van een andere groep lezen).
+ZELFSTANDIG WERKEN (0:15 tot 0:22). Ik zeg de zes punten, ze gelden voor de drie stukken van de werktijd: wat (opdracht 1 tot en met 5, per route), hoe (in de groep, de eerste twee minuten van elk stuk zonder hulp), hoe lang (de timer op de slide), hulp (eerst een groepslid, dan ik), het werk (ik teken af bij 9a en 9b; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Eerst twee minuten staand overleg, zoals in P.5 en P.8: wat is af, wat staat nog open, waar kan ik hulp bij gebruiken?
-Dan werkblad deel A: de schatting van elke taak uit P.8 tegen de werkelijke tijd uit het logboek, en de bevroren lijst: wat is af, wat is open, wat wordt een bekend gebrek.
-Ik teken de bevroren lijst af (mijlpaal P.9a): zie het lesplan. Ik kijk daarbij ook of de eisenlijst en de functiekaarten zijn bijgewerkt (huiswerk van P.8). Voor de vergelijking: kwam de factor 1,5 uit? Meestal blijft er een afwijking over, en dat is een leerpunt voor een volgend project.
+Dan werkblad opdracht 1 en 2: de schatting van elke taak uit P.8 tegen de werkelijke tijd uit het logboek, en de bevroren lijst: wat is af, wat is open, wat wordt een bekend gebrek.
+Ik teken de bevroren lijst af (mijlpaal 9a): zie het lesplan. Ik kijk daarbij ook of de eisenlijst en de functiekaarten zijn bijgewerkt (huiswerk van P.8). Voor de vergelijking: kwam de factor 1,5 uit? Meestal blijft er een afwijking over, en dat is een leerpunt voor een volgend project.
 Ik hoor vaak: "nog één kleine functie". Dan zeg ik: "Staat het op de lijst? Dan valt er iets af. Zo niet: idee voor later."
 -->
 
@@ -327,7 +327,7 @@ Ik hoor vaak: "nog één kleine functie". Dan zeg ik: "Staat het op de lijst? Da
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:22 tot 0:34). Werkblad deel B. De computers staan aan.
+ZELFSTANDIG WERKEN (0:22 tot 0:34). Werkblad opdracht 3. De computers staan aan.
 Eerst: staan de tests op groen? Zo niet, eerst de fout of de test herstellen; anders loopt de rest van de les niet.
 Dan opruimen met de vijf vragen van D1.20 op het werkblad: één stap, dan alle tests. Vwo ook: dubbele code naar een functie (D2.5), met tests vooraf.
 Bestanden: één programma, één bestand voor de tests, een map "oud" als je iets wilt bewaren. De rest weg of in oud.
@@ -348,10 +348,10 @@ Om 0:30 zeg ik: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Werkblad deel C.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Werkblad opdracht 4 en 5.
 Tot 0:42 schrijven de groepen. Om 0:42: de groepen wisselen. Een lid van een andere groep leest alleen de README en probeert het product te starten en de hoofdtaak te doen. De makers zwijgen en schrijven op wat niet lukt, zoals in P.7. Het product dat getest wordt, is de gedeelde versie (zoals in P.4 afgesproken), niet het bestand op de laptop van de maker: werkt het ook daar?
 Om 0:45 moet elke groep een lijst hebben met wat niet lukte, en een besluit: herstellen (in de README of in het product, als het een blokkerende fout is) of een bekend gebrek.
-Ik teken af (mijlpaal P.9b): zie het lesplan.
+Ik teken af (mijlpaal 9b): zie het lesplan.
 -->
 
 ---

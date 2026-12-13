@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 **Bewaar dit werkblad.** Je gebruikt het vier lessen en levert het in les 4 in, samen met je programma.
 
 ## De opdracht
 
-Je bouwt in vier lessen een eigen programma in Python. Je werkt in een tweetal aan één programma. Alleen werken mag alleen als je dat met je docent hebt afgesproken; de eisen zijn dan dezelfde. Het programma werkt met tekst: `input` en `print`.
+Je bouwt in vier lessen met z'n tweeën een eigen programma in Python. Het programma werkt met tekst: `input` en `print`. Alleen werken kan als je dat met je docent afspreekt; de eisen blijven dan hetzelfde.
 
 | Les | Wat je doet | Mijlpaal: dit laat je zien |
 | --- | --- | --- |
@@ -17,11 +15,11 @@ Je bouwt in vier lessen een eigen programma in Python. Je werkt in een tweetal a
 | 3 | Uitbreiden en opknappen | 4: één uitbreiding werkt en alle tests zijn opnieuw gedaan |
 | 4 | Afronden, presenteren en terugkijken | 5: ingeleverd en gedemonstreerd |
 
-**Zo werk je samen.** De **typer** typt. De **meelezer** leest het ontwerp voor, bedenkt de test en let op fouten. Na elke functie wissel je. Ieder typt minstens één functie van de kern. Aan het eind van elke les hebben jullie allebei het programma.
+> **Zo werk je samen.** De **typer** typt. De **meelezer** leest het ontwerp voor, bedenkt de test en let op fouten. Na elke functie wissel je. Ieder typt minstens één functie van de kern. Aan het eind van elke les hebben jullie allebei het programma.
 
 ## Basiseisen
 
-Elk programma, welk idee je ook kiest, voldoet aan deze eisen.
+Welk idee je ook kiest, je programma voldoet aan deze eisen.
 
 | | Havo | Vwo |
 | --- | --- | --- |
@@ -30,7 +28,7 @@ Elk programma, welk idee je ook kiest, voldoet aan deze eisen.
 | Gegevens | een lijst of een dictionary | een lijst van dictionaries |
 | Herhaling en keuze | een lus en een `if` | hetzelfde |
 | Extra | een tekstbestand of een bibliotheek (`random`, `math`) | een tekstbestand lezen of schrijven |
-| Uitbreidingen | minstens één | minstens twee |
+| Uitbreidingen | minstens één gebouwd | minstens twee gebouwd |
 | Leesbaar | de vijf vragen van D1.20 | hetzelfde |
 
 ## Zo word je beoordeeld
@@ -54,7 +52,7 @@ Elk programma, welk idee je ook kiest, voldoet aan deze eisen.
 
 ## Het menu
 
-Kies één idee, of bedenk een eigen idee. De uitleenlijst uit de les mag je niet kiezen.
+Kies één idee of bedenk zelf iets. De uitleenlijst uit de les mag je niet kiezen.
 
 | | Idee | Een kern zou kunnen zijn | Ideeën voor uitbreidingen |
 | --- | --- | --- | --- |
@@ -66,7 +64,7 @@ Kies één idee, of bedenk een eigen idee. De uitleenlijst uit de les mag je nie
 | 6 | **Tekstavontuur.** De speler kiest zijn weg door een verhaal. | drie plekken, op elke plek een keuze, een rugzak met voorwerpen, winnen of verliezen | levens of punten, toeval, meer plekken, de afloop bewaren |
 | 7 | **Eigen idee.** | drie eisen, in één les te bouwen | |
 
-Een eigen idee wordt goedgekeurd als het antwoord op alle drie de vragen ja is: Werkt het met alleen tekst? Is de kern in één les te bouwen? Heb je een lijst of een dictionary nodig?
+Een eigen idee wordt goedgekeurd als je drie keer ja zegt. Werkt het met alleen tekst? Is de kern in één les te bouwen? Heb je een lijst of een dictionary nodig?
 
 ## Stap 1: ons idee
 
@@ -87,7 +85,7 @@ Een eis begint met "Het programma" en je kunt hem testen. De **kern** is klein e
 | K3 | | |
 | K4 | | |
 
-**Uitbreidingen** (minstens twee, in de volgorde waarin je ze wilt bouwen)
+**Uitbreidingen** (schrijf er minstens twee op, in de volgorde waarin je ze wilt bouwen)
 
 | nr | Het programma … |
 | --- | --- |
@@ -117,7 +115,7 @@ Ons voorbeeld:
 
 ## Stap 4: de deeltaken
 
-Teken de boom. Bovenaan staat je programma. Daaronder de deeltaken; elke deeltaak begint met een werkwoord en doet één ding. Schrijf erbij welke deeltaak in het hoofdprogramma blijft.
+Teken de boom: bovenaan je programma, daaronder de deeltaken. Elke deeltaak begint met een werkwoord en doet één ding. Zet een sterretje bij de deeltaak die in het hoofdprogramma blijft.
 
 ```text
 
@@ -129,6 +127,8 @@ Teken de boom. Bovenaan staat je programma. Daaronder de deeltaken; elke deeltaa
 
 ## Stap 5: de functiekaarten
 
+Laat een functie alleen iets zien en komt er niets uit, schrijf dan bij "eruit": niets, laat zien.
+
 | naam van de functie | erin (parameters) | eruit (return) | bij welke eis? | wie typt hem? |
 | --- | --- | --- | --- | --- |
 | | | | | |
@@ -137,11 +137,9 @@ Teken de boom. Bovenaan staat je programma. Daaronder de deeltaken; elke deeltaa
 | | | | | |
 | | | | | |
 
-Komt er niets uit een functie omdat hij alleen iets laat zien, schrijf dan: niets, laat zien.
-
 ## Stap 6: het planningsblad
 
-Vul vandaag de kolom "ons plan" in. De andere kolommen vul je elke les aan het eind in.
+Vul vandaag de kolom "ons plan" in. De andere twee kolommen vul je aan het eind van elke les in.
 
 | Les | Mijlpaal | Ons plan: wat is af aan het eind van de les? | Echt af? | Zo niet: wat doen we, en wanneer? |
 | --- | --- | --- | --- | --- |
@@ -169,4 +167,6 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 ## Huiswerk
 
-Maak het ontwerp af (stap 3 tot en met 6). Schrijf bij elke kern-eis een test in de tabel van stap 2. Vwo: schrijf bij één kern-eis ook een randgeval op, bijvoorbeeld een lege lijst of een naam die niet voorkomt. Typen mag nog niet.
+Maak het ontwerp af (stap 3 tot en met 6) en schrijf bij elke kern-eis een test in de tabel van stap 2. Typen mag nog niet.
+
+Vwo: schrijf bij één kern-eis ook een randgeval op, bijvoorbeeld een lege lijst of een naam die niet voorkomt.

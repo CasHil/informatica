@@ -17,7 +17,7 @@
         "uitleg": "Eén keer doorsturen: iedereen die het bericht net zag, stuurt het (misschien) door naar zijn vier contacten."
       }
     ],
-    "intro": "Als iemand een bericht deelt, ziet een groep mensen het. Zij delen het weer, en zo gaat een bericht door een netwerk. Dat geldt ook voor een nepbericht en voor de correctie ervan. Je ziet 36 mensen in een cirkel (een verzonnen speelgoedmodel). Een nepbericht begint bij één persoon, en na drie rondes begint ook een correctie. Elke persoon kent vier anderen; van elke tien mensen sturen er acht het nepbericht door, maar slechts vier de correctie. Elke klik op **Volgende** is één ronde.",
+    "intro": "In een groep van 36 mensen plaatst iemand een nepbericht; drie rondes later komt een correctie. Klik op **Start** en daarna op **Volgende**: elke klik is één ronde. Kijk hoe ver het bericht en de correctie komen.",
     "stappen": 8,
     "onderschriften": [
       "36 mensen in een cirkel. Eén persoon plaatst een nepbericht (geel). De correctie bestaat nog niet.",
@@ -40,8 +40,8 @@
         "antwoord": "Na ronde 5 zien alle 36 mensen het bericht. De correctie heeft dan pas 11 mensen bereikt."
       },
       {
-        "vraag": "Hoe lang duurt het voordat iedereen ook de correctie ziet?",
-        "antwoord": "Na ronde 8 hebben 28 van de 36 de correctie gezien. Dat zijn nog niet alle mensen, terwijl het bericht al sinds ronde 5 bij iedereen is."
+        "vraag": "Heeft na ronde 8 iedereen de correctie gezien?",
+        "antwoord": "Nee: 28 van de 36. Het bericht is al sinds ronde 5 bij iedereen."
       },
       {
         "vraag": "Waarom haalt de correctie het bericht niet in, terwijl ze op dezelfde manier wordt gedeeld?",

@@ -1,8 +1,8 @@
 # Antwoorden D2.1: Code lezen
 
-Alle programma's zijn uitgevoerd met Python 3.11 en 3.13.
+Alle programma's zijn uitgevoerd met Python 3.11, 3.13 en 3.15.
 
-## Ontdekken
+## Opdracht 1
 
 **a.** Eigen antwoord. De meeste leerlingen schrijven 9: het programma lijkt op "het grootste zoeken" uit D1.14.
 
@@ -21,7 +21,7 @@ Alle programma's zijn uitgevoerd met Python 3.11 en 3.13.
 
 **d.** Voorbeeld van een goed antwoord: "De eerste keer zag ik een lus met `if g > t` en dacht ik: dit zoekt het grootste. De `else` heb ik niet gelezen. De tweede keer heb ik elke regel uitgevoerd." In ronde 3 en ronde 5 draait de `else`, en die telt 1 bij `t` op.
 
-## Opdracht 1
+## Opdracht 2
 
 **a.** (T1) Het programma begint op regel 10 (de regels 1 tot en met 8 zijn de definitie). In `g` gaat een lijst van zes getallen.
 
@@ -49,7 +49,7 @@ Veelgemaakte fouten:
 - Uitvoer 3: de stijgingen zijn geteld (`<` gelezen als `>`).
 - Bij d: "hij zoekt het kleinste getal" (het patroon herkend, niet gelezen) of "hij loopt door de lijst en verhoogt k" (de regels naverteld).
 
-## Opdracht 2
+## Opdracht 3
 
 **a.** (T1)
 
@@ -69,7 +69,7 @@ De vierde regel heeft alleen een "nee": de voorwaarde is niet meer waar (100 is 
 
 **d.** (I) De `else` met `saldo = saldo + 10`: in de oneven weken komt er 10 euro bij. Met 25 euro per week was het saldo na drie weken 115.
 
-## Opdracht 3
+## Opdracht 4
 
 **a.** (T1) Regel 14, waar `klas` zijn waarde krijgt. De regels 1 tot en met 12 zijn twee definities.
 
@@ -97,7 +97,7 @@ Sam heeft één onvoldoende (5.2): 1 is kleiner dan of gelijk aan 1, dus `True`.
 
 Veelgemaakte fout bij b: bij `is_geslaagd` "het aantal onvoldoendes" als uitkomst noemen. De functie telt ze wel, maar geeft het antwoord op een vraag terug: `onvoldoendes <= 1` is een vergelijking, en die levert `True` of `False` (D1.5).
 
-## Opdracht 4
+## Opdracht 5
 
 **a.** (T2)
 
@@ -120,29 +120,19 @@ De functie geeft `"aba"` terug.
 
 **e.** (T2) Bijvoorbeeld `zonder_herhaling`, `resultaat` en `vorige`.
 
-## Opdracht 5
+## Opdracht 6
 
-**a.** (T2) Functie `a`:
+**a.** (T2)
 
-| ronde | `x` | `x % 2 == 0`? | `n` |
+| ronde | `x` | `n` in `a` | `n` in `b` |
 | --- | --- | --- | --- |
-| start | | | 0 |
-| 1 | 3 | nee | 0 |
-| 2 | 8 | ja | 1 |
-| 3 | 6 | ja | 2 |
-| 4 | 5 | nee | 2 |
+| start | | 0 | 4 |
+| 1 | 3 | 0 | 3 |
+| 2 | 8 | 1 | 3 |
+| 3 | 6 | 2 | 3 |
+| 4 | 5 | 2 | 2 |
 
-Functie `b`:
-
-| ronde | `x` | `x % 2 == 1`? | `n` |
-| --- | --- | --- | --- |
-| start | | | 4 |
-| 1 | 3 | ja | 3 |
-| 2 | 8 | nee | 3 |
-| 3 | 6 | nee | 3 |
-| 4 | 5 | ja | 2 |
-
-Allebei geven ze 2 terug.
+Allebei geven ze 2 terug. `a` telt er 1 bij als `x % 2 == 0` (bij 8 en 6), `b` haalt er 1 af als `x % 2 == 1` (bij 3 en 5).
 
 **b.** (T2) `a` telt de even getallen. `b` begint bij het aantal getallen en haalt er voor elk oneven getal één af. Wat overblijft, is ook het aantal even getallen.
 
@@ -152,7 +142,7 @@ Allebei geven ze 2 terug.
 
 **e.** (I) Eigen antwoord met een reden. De meeste lezers kiezen `a`: de teller begint bij 0 en telt wat je zoekt, het patroon uit D1.14. Bij `b` moet je eerst bedenken waarom er iets af gaat.
 
-## Opdracht 6
+## Opdracht 7
 
 (I) Eigen werk. Let bij het nabespreken op twee dingen: heeft de buur een spoortabel gemaakt, en zegt de naam wat de functie doet (niet hoe)?
 

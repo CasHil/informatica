@@ -13,7 +13,7 @@ Presenteren en opleveren
 
 <!--
 Les P.11. Vorige les: P.10 Testen met echte gebruikers. Volgende les: P.12 Terugkijken.
-Klaarleggen: wisbordjes en stiften, werkblad P.11 (één per leerling, plus drie feedbackkaarten per leerling), exit-tickets, de plattegrond van de markt (tafels per groep, een tafel is een computer met het product), de plek waar de groepen opleveren, de lijst met per groep wie bij welke ronde blijft.
+Klaarleggen: wisbordjes en stiften, werkblad P.11 (één per leerling, met twee feedbackkaarten en de kaart voor de gebruiker), exit-tickets, de plattegrond van de markt (tafels per groep, een tafel is een computer met het product), de plek waar de groepen opleveren, de lijst met per groep wie bij welke ronde blijft.
 De beoordeling van het eindproject staat in P.1 (Beoordeling eindproject). Vandaag telt mee: Oplevering en presentatie.
 -->
 
@@ -272,7 +272,7 @@ Heeft minder dan 80% het goed, dan zet ik nog twee voorbeelden op het bord: top 
 <Timer :minuten="7" />
 
 <!--
-PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Begin pas als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten: wat (opdracht 2 en 3), hoe (in de groep, de eerste twee minuten schrijft iedereen zonder hulp), hoe lang (de timer, daarna twee rondes markt), hulp (hulpkaart, groepslid, ik), het werk (oplevering naar de afgesproken plek, ik kijk naar de pitch) en klaar (de pitch oefenen met de klok). Ik vraag "Hoe weet je dat dit Ria helpt beslissen?".
+PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Begin pas als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten: wat (opdracht 2 en 3), hoe (in de groep, de eerste twee minuten schrijft iedereen zonder hulp), hoe lang (de timer, daarna twee rondes markt), hulp (eerst een groepslid, dan ik), het werk (oplevering naar de afgesproken plek, ik kijk naar de pitch) en klaar (de pitch oefenen met de klok). Ik vraag "Hoe weet je dat dit Ria helpt beslissen?".
 Richttijd: drie minuten de vier delen schrijven, één minuut de proef kiezen en oefenen, één minuut verdelen, twee minuten het opleverdossier. Wie klaar is oefent de pitch met de klok.
 Ik loop langs de groepen: begint de pitch bij Ria en niet bij de code? Is de proef opgeschreven? Staat er een bekend gebrek?
 Is het opleverdossier van een groep leeg, dan is de oplevering de eerste prioriteit en mag de pitch korter.

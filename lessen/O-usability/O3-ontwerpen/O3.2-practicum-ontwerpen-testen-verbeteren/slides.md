@@ -15,7 +15,7 @@ Practicum in tweetallen
 Les O3.2, een practicumles. Vorige les: O3.1 Schetsen en prototypes. Volgende les: O3.3 Eindopdracht.
 Klaarleggen: werkblad O3.2 (één per leerling, het dossier), papier en stiften, kaartjes voor de schermen, wisbordjes, briefjes voor het exit-ticket. Een computer met `prototype.py` en `klikbaar.html` (uit deze map) voor wie een klikbaar prototype wil; papier is de standaard.
 Groepen van vier: twee tweetallen die elkaar testen. Bij een oneven aantal tweetallen speel ik zelf tester of maak ik één groep van zes (zie lesplan).
-De verzonnen apps in dit practicum zijn Studieplek, Broodkar, Roosterbord en Fietsklik.
+De apps in dit practicum zijn Studieplek, Broodkar, Roosterbord en Fietsklik.
 -->
 
 ---
@@ -46,12 +46,12 @@ clicks: 4
 <Proef />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Studieplek is een verzonnen app: je boekt een plek voor een uur in de mediatheek. Het scherm heeft drie ontwerpkeuzes: A een kleine knop in de hoek, B een menu met negen gelijke links, C een lichtgrijze datum.
+ONTDEKKEN (0:03 tot 0:06). Studieplek is een app waarmee je een plek voor een uur in de mediatheek boekt. Het scherm heeft drie ontwerpkeuzes: A een kleine knop in de hoek, B een menu met negen gelijke links, C een lichtgrijze datum.
 Vóór de eerste klik schrijft de klas A, B of C op het wisbordje, met één modelwoord als reden (Fitts, Hick, contrast, kleur, geheugen). Ik tel de verdeling op het bord.
-Klik 1, 2, 3: de uitslag van een verzonnen test met vier testers, per keuze met de ernst. Na elke klik vraag ik: "Wie had dit verwacht?" Handen omhoog.
+Klik 1, 2, 3: de uitslag van een test met vier testers, per keuze met de ernst. Na elke klik vraag ik: "Wie had dit verwacht?" Handen omhoog.
 Klik 4: "Wie een verwachting had, kon zien of die klopte. Maar niemand had hem opgeschreven. Dan kan iedereen achteraf zeggen dat hij het wist." Dat is het idee van vandaag: de verwachting staat vóór de test op papier.
 De klas let op wie een verwachting had en of daar een getal bij hoorde. Na klik 4 verklaart een leerling waarom niemand kon zien wie gelijk had.
-De getallen zijn verzonnen en dat zeg ik erbij. Ze laten niet zien dat Fitts klopt, alleen hoe je een verwachting toetst.
+Deze uitslag bewijst niet dat Fitts klopt; hij laat zien hoe je een verwachting toetst.
 -->
 
 ---
@@ -83,13 +83,13 @@ clicks: 3
 <Keuzeregel keuze="De knop Boek is groot en staat onderaan." model="Fitts: groot en dichtbij raak je sneller." verwachting="Minstens 2 van 2 testers tikken Boek de eerste keer goed." slecht="Gebruikers vinden het scherm fijn." />
 
 <!--
-UITLEG en VOORDOEN (0:07 tot 0:10). Eén nieuw idee: een ontwerpkeuze heeft drie delen: wat je koos, welk model van de modellenkaart (O1.1 tot en met O1.4) erbij past, en een verwachting die een test kan weerleggen.
+UITLEG en VOORDOEN (0:07 tot 0:10). Eén nieuw idee: een ontwerpkeuze heeft drie delen: wat je koos, welk model uit O1.1 tot en met O1.4 erbij past, en een verwachting die een test kan weerleggen.
 Klik 0: "Mijn keuze, bij Studieplek: de knop Boek wordt groot en komt onderaan."
 Klik 1: "Het model: Fitts uit O1.3. Groot en dichtbij raak je sneller."
 Klik 2: "Mijn verwachting: minstens twee van twee testers tikken Boek de eerste keer goed. Dat kan een test laten zien of niet. Als een tester ernaast tikt, klopt mijn verwachting niet en weet ik wat ik moet veranderen."
 Klik 3: "Een verwachting als 'Gebruikers vinden het fijn' kan een test nooit weerleggen. Zo'n zin helpt niemand."
 Verbinding: ik zeg hardop dat het model uit O1.3 de reden van de keuze is en dat de verwachting hoort bij de test die ze daarna doen: van model naar ontwerp naar test.
-Wat er niet bij komt: nieuwe modellen. De klas gebruikt de modellenkaart van O3.1.
+Wat er niet bij komt: nieuwe modellen. De klas gebruikt de modellen uit O3.1; ze staan ook achter op het werkblad.
 -->
 
 ---
@@ -129,7 +129,7 @@ Het dossier is het werkblad. Wat telt voor je cijfer, staat op de volgende slide
 - Fietsklik: een stalling vinden, met handschoenen
 
 <!--
-OPDRACHT (0:11, een halve minuut). Vier verzonnen opdrachten met elk één taak en één beperking. De beperking is de reden voor ontwerpkeuzes met een model: één hand en duim is Fitts, haast is Hick en werkgeheugen, zon is contrast, handschoenen zijn grote doelen.
+OPDRACHT (0:11, een halve minuut). Vier opdrachten met elk één taak en één beperking. De beperking is de reden voor ontwerpkeuzes met een model: één hand en duim is Fitts, haast is Hick en werkgeheugen, zon is contrast, handschoenen zijn grote doelen.
 Een eigen idee mag, als het één taak heeft voor een echte gebruiker in school en ik het eerst goedkeur; ik geef het antwoord vóór ze beginnen met tekenen.
 Tweetallen kiezen samen; een tweetal mag dezelfde opdracht als een ander tweetal in de groep kiezen. Drietallen sta ik niet toe: de derde kijkt dan toe.
 Werkblad: de volledige opdrachten staan op het werkblad, onder "Kies een opdracht".
@@ -154,14 +154,14 @@ Mijn keuze over AI-hulp bepaal ik vóór deze les (twee keuzes in de antwoorden 
 
 - Tweetal: taak, schermen, keuzes (blad 1)
 - De eerste twee minuten werk je zonder hulp
-- Vast? Hulpkaart, dan groep, dan ik
+- Vast? Eerst het andere tweetal, dan ik
 - Klaar? Test jezelf. Ik teken af
 
 <Timer :minuten="11" />
 
 <!--
 PRACTICUM: ONTWERP V1 (0:12 tot 0:23). Mijlpaal 1. Ik loop rond en luister; ik help niet met tekenen, ik vraag wel: "Wat verwacht je dat je tester doet?" en "Welk model hoort hierbij?".
-Ik zeg de zes punten: wat (blad 1: één taak in één zin zonder aanwijzing, minstens vier schermen ook Mislukt, drie keuzes met model en verwachting), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, het andere tweetal, ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (test je eigen taak alvast en schrijf op wat je verandert).
+Ik zeg de zes punten: wat (blad 1: één taak in één zin zonder aanwijzing, minstens vier schermen ook Mislukt, drie keuzes met model en verwachting), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het andere tweetal, dan ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (test je eigen taak alvast en schrijf op wat je verandert).
 Papier is de standaard. Wie een klikbaar prototype wil, pakt `klikbaar.html` of `prototype.py` van de map en verandert alleen de teksten; dat kost meer tijd en hoeft niet.
 Havo: 4 schermen, 3 keuzes. Vwo: 5 schermen of meer (met Bezig), 4 keuzes, en de ernst van elke verwachting als hij niet klopt (ramp of niet).
 Controle in de les: ik teken mijlpaal 1 af terwijl de eerste testronde loopt, en kijk per tweetal naar drie dingen: taak, schermen, verwachtingen.

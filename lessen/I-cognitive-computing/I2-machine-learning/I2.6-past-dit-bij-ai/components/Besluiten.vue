@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * 24 besluiten uit het verleden (verzonnen gegevens): wie mocht meedoen aan een
+ * 24 besluiten uit het verleden: wie mocht meedoen aan een
  * talentprogramma. Elk blokje is een leerling: wijk en gemiddeld cijfer, geel is toegelaten.
  * Eén klik per indeling; het beeld hangt alleen af van het kliknummer:
  *   0 door elkaar, 1 per wijk, 2 per cijfer (7 of hoger), 3 per wijk en cijfer samen.

@@ -40,7 +40,7 @@ Tweede vraag mondeling, uit D2.6: "Welke drie dingen staan in een opmerking waar
 <Pauzehap modus="live" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Pauzehap is een verzonnen bestel-app van een schoolkantine. Een leerling komt naar voren en doet de taak op het scherm dat de klas ziet. De klas kijkt mee en zegt nog niets. Ik leg uit: de app is bewust niet af.
+ONTDEKKEN (0:03 tot 0:06). Pauzehap is een bestel-app van een schoolkantine. Een leerling komt naar voren en doet de taak op het scherm dat de klas ziet. De klas kijkt mee en zegt nog niets. Ik leg uit: de app is bewust niet af.
 Wat er gebeurt: Voeg toe laat niets zien (Mand blijft 0 tot je de mand opent). Op het scherm Afhalen werkt alleen 10:25 met een dubbele punt; typt de leerling 10.25 dan staat er "Fout E-12" en is het veld leeg. Op Betalen staat alleen een knop; een tweede tik betaalt nog een keer ("Afgeschreven" loopt op).
 Ik laat de leerling gerust op Mand legen tikken en zeg er niets over.
 Doet de leerling alles goed (typt 10:25 meteen), dan vraag ik hem het nog een keer te proberen, "zoals iemand die haast heeft".
@@ -248,18 +248,18 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld voor het alleen w
 
 # Nu jij: beoordeel Pauzehap
 
-- Havo drie problemen, vwo vier, plus schets
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Rubric. Niet af? Huiswerk.
+- Havo: opdracht 2 (drie problemen), 3 en 4
+- Vwo: opdracht 2 (vier problemen), 3 en 4
+- Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 6. Niet af? Huiswerk.
 
 <Timer :minuten="15" />
 
 <!--
 ZELFSTANDIG WERKEN (0:29 tot 0:44). Begin pas als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet, doe dan eerst het eerste probleem van opdracht 2 samen met de klas en kort de tijd in tot 12 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik beoordeel het werkblad met de rubric; wat niet af is, is huiswerk) en klaar (rubric, of twee dingen die Pauzehap goed doet).
-Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Wie onder de balk zat, werkt eerst met mij aan het eerste probleem van opdracht 2. Ik vraag "Welke van de drie vragen bepaalt jouw cijfer?". Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), zelfcheck (1 minuut), overgang (1). Vwo: opdracht 2 met motivering bij de ernst (8 minuten), opdracht 3 (6), zelfcheck (1).
-Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot 5 problemen (ongeveer 8 minuten), vwo doet opdracht 5 (ongeveer 8 minuten). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Ik zeg erbij dat ik het werkblad beoordeel met de rubric van opdracht 4.
+Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan het eerste probleem van opdracht 2. Ik vraag "Welke van de drie vragen bepaalt jouw cijfer?". Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), opdracht 4 (1 minuut), overgang (1). Vwo: opdracht 2 met alle drie de vragen bij de ernst (8 minuten), opdracht 3 (6), opdracht 4 (1).
+Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot vijf problemen (ongeveer 8 minuten), vwo doet opdracht 5 (ongeveer 8 minuten). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
 -->
 
 ---

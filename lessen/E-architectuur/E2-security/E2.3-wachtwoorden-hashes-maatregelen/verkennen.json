@@ -3,26 +3,26 @@
     "component": "Inloggen",
     "slug": "wachtwoorden-en-hashes",
     "titel": "Wachtwoorden en hashes",
-    "intro": "Een goede site bewaart je wachtwoord niet zelf, maar een **hash** ervan: een soort vingerafdruk van het wachtwoord. Zo ligt er geen wachtwoord op straat als de database lekt. Hier logt Sam in. Je ziet de browser, de server en de database waarin de hash van Sams wachtwoord staat. Klik op **Volgende** en kijk hoe de server toch kan controleren of Sam het juiste wachtwoord typt.",
+    "intro": "Een goede site bewaart niet je wachtwoord, maar een **hash** ervan: een soort vingerafdruk. Hier logt Sam in; je ziet de browser, de server en de database. Klik op **Volgende** en kijk hoe de server toch controleert of Sam het goede wachtwoord typt.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wat bewaart de site, als hij het wachtwoord niet bewaart? Kijk bij stap 0 naar de database.",
+        "vraag": "Wat bewaart de site, als hij het wachtwoord niet bewaart? Voorspel het en kijk dan naar de database.",
         "antwoord": "De hash van het wachtwoord: 9ed1515819de. Het wachtwoord zelf staat er niet."
       },
       {
-        "vraag": "Klik naar stap 2. Wat doet de server met wat Sam typt?",
+        "vraag": "Ga naar stap 2. Wat doet de server met wat Sam typt?",
         "antwoord": "Hij maakt er een hash van, met dezelfde machine als toen Sam zijn wachtwoord koos: 9ed1515819de."
       },
       {
-        "vraag": "Klik naar stap 3. Waarom mag Sam naar binnen?",
+        "vraag": "Ga naar stap 3. Waarom mag Sam naar binnen?",
         "antwoord": "De hash die de server uitrekent is gelijk aan de hash in de database. De server hoefde het wachtwoord nergens te lezen."
       },
       {
-        "vraag": "Klik naar stap 4. Sam typt nu Pizza met een hoofdletter. Wat gebeurt er, en wat zegt dat over een hash?",
-        "antwoord": "Een andere hash (f12958816a49), dus geweigerd. Een kleine verandering in de invoer geeft een compleet andere hash."
+        "vraag": "Ga naar stap 4. Sam typt nu Pizza, met een hoofdletter. Wat gebeurt er?",
+        "antwoord": "Hij wordt geweigerd: de hash is anders (f12958816a49). Een kleine verandering geeft een heel andere hash."
       }
     ],
-    "kern": "De site bewaart de hash van je wachtwoord, niet het wachtwoord. Bij het inloggen maakt de server een hash van wat je typt en vergelijkt die met de opgeslagen hash. Lekt de database, dan ligt er geen wachtwoord op straat.",
+    "kern": "De site bewaart de hash van je wachtwoord, niet het wachtwoord. Bij het inloggen vergelijkt de server de hash van wat je typt met de opgeslagen hash.",
     "begrippen": [
       {
         "term": "Hash",
@@ -38,22 +38,22 @@
     "component": "Zout",
     "slug": "zout-bij-wachtwoorden",
     "titel": "Zout bij wachtwoorden",
-    "intro": "Dezelfde tekst geeft altijd dezelfde hash. Daardoor hebben twee gebruikers met hetzelfde wachtwoord ook dezelfde hash, en dat verraadt iets. Een oplossing is **zout**: willekeurige tekens die per gebruiker worden toegevoegd voordat de hash wordt uitgerekend. Hier kozen Sam en Daan allebei hetzelfde wachtwoord. Klik op **Volgende** en kijk wat het zout verandert.",
+    "intro": "Dezelfde tekst geeft altijd dezelfde hash, dus twee gebruikers met hetzelfde wachtwoord hebben ook dezelfde hash. Daar helpt **zout** tegen: een stukje tekst per gebruiker dat meedoet in de hash. Sam en Daan kozen hetzelfde wachtwoord; klik op **Volgende** en kijk wat het zout verandert.",
     "opdrachten": [
       {
-        "vraag": "Wat verraadt de gelijke hash bij stap 0, en waarom is dat een probleem?",
+        "vraag": "Wat verraadt de gelijke hash bij het begin?",
         "antwoord": "Dat Sam en Daan hetzelfde wachtwoord hebben. Wie het ene wachtwoord vindt, kent ook het andere."
       },
       {
-        "vraag": "Klik naar stap 2. Hebben Sam en Daan nog hetzelfde wachtwoord, en hoe zien hun hashes eruit?",
-        "antwoord": "Ja, nog steeds hetzelfde wachtwoord, maar de hashes zijn verschillend: 4f7a0d73d948 en 32b4b96fca7a. Dat komt door het zout dat in de hash meedoet."
+        "vraag": "Ga naar stap 2. Hoe zien de hashes van Sam en Daan er nu uit?",
+        "antwoord": "Verschillend: 4f7a0d73d948 en 32b4b96fca7a. Het wachtwoord is hetzelfde, maar het zout doet mee in de hash."
       },
       {
-        "vraag": "Klik naar stap 3. Staat het zout geheim of open in de database? Waarom is dat niet erg?",
-        "antwoord": "Open. Het zout hoeft niet geheim te zijn: het zorgt er alleen voor dat elke hash er anders uitziet."
+        "vraag": "Ga naar stap 3. Staat het zout geheim of open in de database?",
+        "antwoord": "Open. Dat is niet erg: het zout hoeft niet geheim te zijn, het maakt alleen elke hash anders."
       }
     ],
-    "kern": "Zout is een willekeurig stukje tekst per gebruiker. De hash wordt van zout plus wachtwoord gemaakt, zodat gelijke wachtwoorden toch verschillende hashes krijgen.",
+    "kern": "Zout is een stukje tekst per gebruiker dat meedoet in de hash. Zo krijgen gelijke wachtwoorden toch verschillende hashes.",
     "begrippen": [
       {
         "term": "Hash",
@@ -69,10 +69,10 @@
     "component": "Maatregelen",
     "slug": "beveiligingsmaatregelen-per-laag",
     "titel": "Beveiligingsmaatregelen per laag",
-    "intro": "Tegen de gevaren voor gegevens en computers bestaan maatregelen, en elke maatregel werkt op één laag van de computer. Je ziet vier maatregelen. Probeer eerst te bedenken op welke laag elk werkt. Klik daarna op **Volgende**: de maatregelen gaan naar hun laag, en bij de volgende klik zie je waartegen ze helpen.",
+    "intro": "Tegen elke bedreiging bestaat een maatregel, en elke maatregel werkt op één laag. Bedenk eerst zelf op welke laag elk van de vier maatregelen werkt. Klik daarna op **Volgende**: de maatregelen gaan naar hun laag, en daarna zie je waartegen ze helpen.",
     "opdrachten": [
       {
-        "vraag": "Zet in gedachten elk kaartje op een van de drie lagen. Klik dan op **Volgende** om te kijken.",
+        "vraag": "Op welke laag hoort elke maatregel? Voorspel het en klik dan op **Volgende**.",
         "antwoord": "Toepassingslaag: tweede stap bij het inloggen en updates. Logische laag: firewall. Fysieke laag: back-up."
       },
       {
@@ -80,11 +80,11 @@
         "antwoord": "Een geraden of gelekt wachtwoord. Heeft iemand je wachtwoord, dan is er nog een tweede bewijs nodig."
       },
       {
-        "vraag": "Waarom staat de back-up op de fysieke laag, terwijl hij geen zwakke plek dicht?",
-        "antwoord": "Een back-up is een kopie op een andere plek (hardware). Hij helpt je herstellen na verlies, een schijfcrash of een virus, maar voorkomt niets."
+        "vraag": "Een back-up dicht geen zwakke plek. Waarom staat hij toch op de fysieke laag?",
+        "antwoord": "Een back-up is een kopie op een andere plek: hardware. Hij helpt je herstellen, maar voorkomt niets."
       }
     ],
-    "kern": "Bij elk gevaar hoort een maatregel op een laag. Updates en een tweede stap werken in de toepassing, een firewall op de logische laag en een back-up op de fysieke laag.",
+    "kern": "Bij elke bedreiging hoort een maatregel op een laag. Updates en een tweede stap werken in de toepassing, een firewall op de logische laag en een back-up op de fysieke laag.",
     "begrippen": [
       {
         "term": "De drie lagen",
@@ -113,7 +113,7 @@
     "component": "Lawine",
     "slug": "het-lawine-effect-van-een-hash",
     "titel": "Het lawine-effect van een hash",
-    "intro": "Een **hash** is een vaste vingerafdruk van een tekst: dezelfde tekst geeft altijd dezelfde hash, maar uit de hash kun je de tekst niet terugrekenen. Een goede hash heeft ook het **lawine-effect**: verander je één teken, dan verandert ongeveer de helft van de hash, zodat er niets herkenbaars over is. Hier rekent het onderdeel de hash SHA-256 voor twee teksten uit en kleurt het wat verschilt. Typ zelf andere teksten of kies een voorbeeld.",
+    "intro": "Een **hash** is een vaste vingerafdruk van een tekst. Verander je één teken, dan verandert ongeveer de helft van de hash: het **lawine-effect**. Typ zelf twee teksten of kies een voorbeeld, en kijk hoeveel er verschilt.",
     "begrippen": [
       {
         "term": "SHA-256",
@@ -130,29 +130,29 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kies \"Eén letter anders\" (wachtwoord1 en wachtwoord2). Hoeveel bits en hoeveel hex-tekens verschillen?",
-        "antwoord": "131 van de 256 bits (ongeveer 51 procent) en 62 van de 64 hex-tekens, terwijl de teksten maar in één teken verschillen."
+        "vraag": "Kies **Eén letter anders**. Hoeveel bits en hoeveel hex-tekens verschillen?",
+        "antwoord": "131 van de 256 bits (ongeveer 51 procent) en 62 van de 64 hex-tekens. De teksten verschillen maar in één teken."
       },
       {
-        "vraag": "Kies \"Alleen een hoofdletter\" en \"Eén teken erbij\". Hoe groot is het verschil nu, vergeleken met de eerste?",
-        "antwoord": "Ook ongeveer de helft: 135 bits bij de hoofdletter en 123 bij het uitroepteken. Het maakt niet uit hoe klein de verandering is."
+        "vraag": "Kies **Alleen een hoofdletter** en daarna **Eén teken erbij**. Hoe groot is het verschil nu?",
+        "antwoord": "Ook ongeveer de helft: 135 bits bij de hoofdletter en 123 bij het uitroepteken. Hoe klein de verandering ook is, de hash verandert flink."
       },
       {
-        "vraag": "Kies \"Precies hetzelfde\". Wat zie je, en waarom is dat nodig om een wachtwoord te kunnen controleren?",
-        "antwoord": "Nul verschillen: dezelfde tekst geeft altijd dezelfde hash. Een website bewaart alleen de hash en vergelijkt die met de hash van wat je intypt."
+        "vraag": "Kies **Precies hetzelfde**. Waarom is wat je ziet nodig om een wachtwoord te controleren?",
+        "antwoord": "Er verschilt niets: dezelfde tekst geeft altijd dezelfde hash. Daarom kan een site de hash van wat je typt vergelijken met de opgeslagen hash."
       },
       {
-        "vraag": "Waarom is het een probleem als een hash bij bijna-gelijke teksten ook bijna gelijk zou zijn?",
-        "antwoord": "Dan zou je uit een hash kunnen afleiden dat het wachtwoord lijkt op een ander wachtwoord, en kun je gericht gokken. Door het lawine-effect geeft een hash niets prijs."
+        "vraag": "Waarom zou het een probleem zijn als bijna gelijke teksten een bijna gelijke hash gaven?",
+        "antwoord": "Dan zie je aan een hash dat het wachtwoord op een ander lijkt, en kun je gericht gokken. Door het lawine-effect verraadt een hash niets."
       }
     ],
-    "kern": "Een kleine verandering in de tekst verandert ongeveer de helft van de bits in de hash. Dezelfde tekst geeft altijd dezelfde hash, maar de hash verraadt niets over de tekst."
+    "kern": "Een kleine verandering in de tekst verandert ongeveer de helft van de hash. Dezelfde tekst geeft altijd dezelfde hash, maar de hash verraadt niets over de tekst."
   },
   {
     "component": "Gokken",
     "slug": "wachtwoordsterkte",
     "titel": "Wachtwoordsterkte",
-    "intro": "Een aanvaller kan een wachtwoord raden door alles te proberen: **brute force**. Het aantal mogelijkheden is het aantal soorten tekens, zoveel keer met zichzelf vermenigvuldigd als het wachtwoord lang is. Hoe lang dat duurt hangt af van hoeveel pogingen per seconde de aanvaller kan doen. Stel hieronder de lengte, de tekens en de snelheid in, en kijk wanneer een wachtwoord van zwak naar sterk gaat.",
+    "intro": "Een aanvaller kan een wachtwoord raden door alles te proberen. Stel de lengte, de soorten tekens en de snelheid in. Kijk wanneer een wachtwoord van zwak naar sterk gaat.",
     "begrippen": [
       {
         "term": "Brute force",
@@ -169,30 +169,30 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Laat de standaardinstelling staan: 8 kleine letters en een snelle hash. Hoeveel mogelijkheden zijn er en hoe lang duurt alles proberen?",
-        "antwoord": "26 tot de macht 8, dus ongeveer 2,1 × 10¹¹ (208 827 064 576) mogelijkheden. Bij 10 miljard pogingen per seconde duurt alles proberen 21 seconden."
+        "vraag": "Laat de standaard staan: 8 kleine letters en een snelle hash. Hoe lang duurt alles proberen?",
+        "antwoord": "21 seconden. Er zijn 26 tot de macht 8, ongeveer 2,1 × 10¹¹ mogelijkheden, en de computer probeert er 10 miljard per seconde."
       },
       {
-        "vraag": "Kies \"Ook leestekens\" bij lengte 8. Wat verandert er?",
+        "vraag": "Kies **Ook leestekens** bij lengte 8. Hoe lang duurt het nu?",
         "antwoord": "94 tot de macht 8 is ongeveer 6,1 × 10¹⁵ mogelijkheden: 7 dagen in plaats van 21 seconden. Meer soorten tekens helpt, maar een week is nog niet veilig."
       },
       {
-        "vraag": "Ga terug naar 8 kleine letters en maak het wachtwoord 1 teken langer, en dan 12 en 16 tekens. Hoe lang duurt het?",
-        "antwoord": "Elk teken extra maakt het aantal 26 keer zo groot. 9 tekens: 9 minuten. 12 tekens: 110 dagen. 16 tekens: ongeveer 138.000 jaar. Lengte werkt harder dan een andere soort tekens."
+        "vraag": "Ga terug naar kleine letters. Hoe lang duurt het bij 9, 12 en 16 tekens?",
+        "antwoord": "9 tekens: 9 minuten. 12 tekens: 110 dagen. 16 tekens: ongeveer 138.000 jaar. Elk teken extra maakt het 26 keer zo lang."
       },
       {
-        "vraag": "Kies bij 8 kleine letters \"Inloggen op een website\". Waarom is hetzelfde wachtwoord daar veel veiliger dan bij een gestolen database?",
-        "antwoord": "Een website laat maar ongeveer 10 pogingen per seconde toe: 662 jaar. Met een gestolen database probeert de aanvaller op zijn eigen computer zo snel hij kan: 21 seconden. Dat is dus ook waarom websites hashes goed moeten beschermen."
+        "vraag": "Kies bij 8 kleine letters **Inloggen op een website**. Waarom duurt het daar zoveel langer?",
+        "antwoord": "Een website laat maar ongeveer 10 pogingen per seconde toe: 662 jaar. Met een gestolen database probeert de aanvaller zo snel als zijn computer kan: 21 seconden."
       }
     ],
-    "kern": "Met elk teken extra wordt het aantal mogelijkheden zoveel keer zo groot als er soorten tekens zijn. Lengte maakt een wachtwoord het sterkst, en hoe snel er geprobeerd kan worden, bepaalt wat sterk genoeg is."
+    "kern": "Elk teken extra maakt het aantal mogelijkheden veel groter, dus lengte maakt een wachtwoord het sterkst. Hoe snel een aanvaller kan proberen, bepaalt wat sterk genoeg is."
   },
   {
     "component": "Tijdlijn",
     "slug": "vier-soorten-maatregelen",
     "stappen": 4,
     "titel": "Vier soorten maatregelen",
-    "intro": "Een maatregel tegen een digitaal gevaar werkt niet altijd op hetzelfde moment. Er zijn vier soorten: **preventie** (voorkomen), **detectie** (opmerken), **repressie** (stoppen en beperken) en **correctie** (herstellen). Je ziet een virus op een schoolcomputer dat binnenkomt via een onbekende usb-stick. De rode lijn is de schade. Klik op **Volgende** en kijk wanneer elke soort maatregel aan het werk gaat.",
+    "intro": "Een virus komt via een onbekende usb-stick op een schoolcomputer; de rode lijn is de schade. Er zijn vier soorten maatregelen: **preventie**, **detectie**, **repressie** en **correctie**. Klik op **Volgende** en kijk wanneer elke soort aan het werk gaat.",
     "begrippen": [
       {
         "term": "Virus",
@@ -209,7 +209,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Welke soort maatregel werkt voordat het virus er is, en welke soort pas nadat de schade er is?",
+        "vraag": "Welke soort maatregel werkt voordat het virus er is? En welke pas als de schade er al is?",
         "antwoord": "Preventie werkt vooraf. Correctie werkt pas achteraf, als de schade er al is."
       },
       {
@@ -221,7 +221,7 @@
         "antwoord": "Repressie stopt de schade en beperkt hem (de computer van het netwerk halen). Correctie maakt de schade ongedaan (een back-up terugzetten)."
       },
       {
-        "vraag": "Een school installeert elke week updates. Welke soort is dat?",
+        "vraag": "Een school installeert elke week updates. Welke soort maatregel is dat?",
         "antwoord": "Preventie: updates dichten fouten waar een virus misbruik van maakt, vóór er iets gebeurt."
       }
     ],

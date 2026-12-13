@@ -1,10 +1,12 @@
 # Antwoorden F2.1: Hoe techniek ons contact veranderde
 
-## Deel A
+## Opdracht 1 (T1)
 
-**A1.** (T1) Goed: brief, telegram, telefoon, sms, chat, videobellen. Alle volgordes zijn een prima gok. Verbazing hoort erbij: veel leerlingen zetten sms vóór de telefoon of videobellen vóór chat.
+Goed: brief, telegram, telefoon, sms, chat, videobellen. Alle volgordes zijn een prima gok. Verbazing hoort erbij: veel leerlingen zetten sms vóór de telefoon of videobellen vóór chat.
 
-**A2.** (T1) Cijfers per kaart (de kaart zelf geeft het antwoord):
+## Opdracht 2
+
+**a.** (T1) Cijfers per kaart (de kaart zelf geeft het antwoord):
 
 | Kaart | Snelheid | Bereik | Blijvendheid |
 | --- | --- | --- | --- |
@@ -21,7 +23,7 @@ De drie rijen hebben een eigen vorm:
 - Bereik: 1, 1, 1, 2, 3, 3. Hij groeit pas laat.
 - Blijvendheid: 2, 2, 1, 2, 3, 1. Hij gaat op en neer, omdat bellen live gebeurt en schrijven altijd iets achterlaat.
 
-Wat verbaasde je: eigen antwoord. Een goed antwoord noemt een concrete rij, bijvoorbeeld "dat snelheid na de telefoon gelijk blijft".
+**b.** Eigen antwoord. Een goed antwoord noemt een concrete rij, bijvoorbeeld "dat snelheid na de telefoon gelijk blijft".
 
 Veelgemaakte fouten:
 
@@ -30,11 +32,15 @@ Veelgemaakte fouten:
 - Chat bij blijvendheid op 2. Let op "ook op de computers van het bedrijf".
 - Videobellen bij blijvendheid op 3 omdat opnemen kan. Op de kaart staat "als niemand een opname start": niveau 1. Wie 3 wil geven, moet erbij zeggen dat het van mensen afhangt. Dat is ook een goed antwoord.
 
-## Deel B
+## Opdracht 3 (T1)
 
-**B1.** (T1) Snelheid 3, bereik 3, blijvendheid 3. Een eigen verschil is goed als het een gewoonte noemt, bijvoorbeeld: e-mail is formeler, je verwacht niet meteen antwoord, je schrijft een onderwerp erboven. Dat is wat mensen ervan maken (V). Dat een e-mail een onderwerpregel heeft, kan de techniek (K).
+**a.** Snelheid 3, bereik 3, blijvendheid 3.
 
-**B2.** (T1)
+**b.** Een eigen verschil is goed als het een gewoonte noemt, bijvoorbeeld: e-mail is formeler, je verwacht niet meteen antwoord, je schrijft een onderwerp erboven.
+
+**c.** Formeler schrijven en later antwoorden is wat mensen ervan maken (V). Dat een e-mail een onderwerpregel heeft, kan de techniek (K).
+
+## Opdracht 4 (T1)
 
 | Zin | K of V |
 | --- | --- |
@@ -46,28 +52,30 @@ Veelgemaakte fouten:
 
 Fout die je vaak ziet: "In een groepschat zeg je minder wat je echt denkt" als K. Vraag: "Kan de techniek dat laten zien, of moet je mensen vragen?"
 
-**B3.** (T2) Voorbeeldantwoorden, de cijfers kunnen met reden anders zijn.
+## Opdracht 5 (T2)
 
-- a. Verdwijnend bericht: snelheid 3 (binnen seconden bij de ander). Bereik 2 of 3 (één persoon of een groep, afhankelijk van waar je het stuurt). Blijvendheid: 1 als niemand een schermafbeelding maakt, 3 als iemand dat wel doet. Een goed antwoord noemt dat de ontvanger het kan bewaren. Gewoonte: mensen sturen sneller iets losjes omdat ze denken dat het weg is (V). Het is geen garantie.
-- b. Live-uitzending: snelheid 3. Bereik 3 (een groep, mogelijk heel groot). Blijvendheid 1 tijdens de uitzending, 3 als de opname wordt bewaard of doorgestuurd. Gewoonte: kijkers reageren tijdens het kijken (V). Dat reacties zichtbaar zijn voor de maker, is K.
+**a tot en met c.** Voorbeeldantwoorden; de cijfers kunnen met een reden anders zijn.
+
+- Verdwijnend bericht: snelheid 3 (binnen seconden bij de ander). Bereik 2 of 3 (één persoon of een groep, afhankelijk van waar je het stuurt). Blijvendheid: 1 als niemand een schermafbeelding maakt, 3 als iemand dat wel doet. Een goed antwoord noemt dat de ontvanger het kan bewaren. Gewoonte: mensen sturen sneller iets losjes omdat ze denken dat het weg is (V). Het is geen garantie.
+- Live-uitzending: snelheid 3. Bereik 3 (een groep, mogelijk heel groot). Blijvendheid 1 tijdens de uitzending, 3 als de opname wordt bewaard of doorgestuurd. Gewoonte: kijkers reageren tijdens het kijken (V). Dat reacties zichtbaar zijn voor de maker, is K.
 
 Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
 
-**B4 (vwo).** (I)
+**d.** (extra, I) Eigen antwoord. Een goed antwoord noemt een vraag die ontbreekt, bijvoorbeeld "Wie ziet het nog meer?", "Wat gebeurt er met wat ik stuur?" of "Kan ik het terughalen?". Een middel dat bij alle drie niveau 3 heeft, is bijvoorbeeld een openbaar bericht dat iedereen kan doorsturen.
 
-1. Bijvoorbeeld: hoeveel tijd jongeren met elkaar praten, bij een groep met en zonder smartphone, en op meerdere momenten (voor en na het krijgen van de telefoon). Ook: wat ze zelf zeggen en wat een logboek of meting laat zien.
-2. Bijvoorbeeld: leeftijd (oudere jongeren praten minder met ouders), andere vrije tijd, andere drukte, een verandering op school.
-3. Een klein verband zegt dat de twee samen voorkomen, maar weinig. Het zegt niet dat het een de oorzaak van het ander is, en het zegt niet dat het voor iedereen geldt. Zie ook lesplan, Materiaal: wat onderzoek hierover vindt, is omstreden.
+## Opdracht 6 (vwo, I)
 
-**B5.** (T2)
+**a.** Bijvoorbeeld: hoeveel tijd jongeren met elkaar praten, bij een groep met en zonder smartphone, en op meerdere momenten (voor en na het krijgen van de telefoon). Ook: wat ze zelf zeggen en wat een logboek of meting laat zien.
 
-a. Internetwinkelen: PU (mensen wilden meer keuze, lagere prijs en thuisbezorgd; Amazon en bol.com antwoordden daarop). Tablet: PS (bijna niemand vroeg erom; eerdere tablets mislukten; de vraag kwam na de iPad van 2010). Digitale fotografie: PU (mensen wilden meer foto's maken en ze meteen zien, zonder rolletje; zo noemt de SLO-handreiking het). Sms: PS (een bijzaak die telefoonbedrijven eerst vooral voor meldingen gebruikten; pas later groeide de vraag). Goed als een reden noemt of er vooraf een vraag was.
+**b.** Bijvoorbeeld: leeftijd (oudere jongeren praten minder met ouders), andere vrije tijd, andere drukte, een verandering op school.
 
-b. Voorbeelden. Cyberpesten: pesten gaat ook buiten school door, voor een groep, en een bericht blijft staan (techniek: chat heeft bereik 3 en blijvendheid 3); persoonlijke sfeer: thuis is geen veilige plek meer; dat mensen het doen is wat mensen ervan maken. Deeleconomie: je vertrouwt vreemden op basis van beoordelingen (Airbnb 2008); je kamer of auto is niet meer alleen van jou; dat het kan is techniek, dat mensen het doen is wat zij ervan maken. Internet of things: apparaten in huis sturen gegevens naar een bedrijf; wanneer je thuis bent of wat je zegt gaat het huis uit; dat het kan is techniek, wat een bedrijf ermee doet en of je het aanzet is wat mensen ervan maken.
+**c.** Een klein verband zegt dat de twee samen voorkomen, maar weinig. Het zegt niet dat het een de oorzaak van het ander is, en het zegt niet dat het voor iedereen geldt. Zie ook lesplan, Materiaal: wat onderzoek hierover vindt, is omstreden.
 
-## Deel C (I)
+## Opdracht 7 (T2)
 
-Eigen antwoord. Een goed antwoord noemt een vraag die ontbreekt, bijvoorbeeld "Wie ziet het nog meer?", "Wat gebeurt er met wat ik stuur?" of "Kan ik het terughalen?". Een middel dat bij alle drie niveau 3 heeft, is bijvoorbeeld een openbaar bericht dat iedereen kan doorsturen.
+**a en b.** Internetwinkelen: PU (mensen wilden meer keuze, lagere prijs en thuisbezorgd; Amazon en bol.com antwoordden daarop). Tablet: PS (bijna niemand vroeg erom; eerdere tablets mislukten; de vraag kwam na de iPad van 2010). Digitale fotografie: PU (mensen wilden meer foto's maken en ze meteen zien, zonder rolletje; zo noemt de SLO-handreiking het). Sms: PS (een bijzaak die telefoonbedrijven eerst vooral voor meldingen gebruikten; pas later groeide de vraag). Bij b is de reden goed als die noemt of er vooraf een vraag was.
+
+**c tot en met e.** Voorbeelden. Cyberpesten: pesten gaat ook buiten school door, voor een groep, en een bericht blijft staan (techniek: chat heeft bereik 3 en blijvendheid 3); persoonlijke sfeer: thuis is geen veilige plek meer; dat mensen het doen is wat mensen ervan maken. Deeleconomie: je vertrouwt vreemden op basis van beoordelingen (Airbnb 2008); je kamer of auto is niet meer alleen van jou; dat het kan is techniek, dat mensen het doen is wat zij ervan maken. Internet of things: apparaten in huis sturen gegevens naar een bedrijf; wanneer je thuis bent of wat je zegt gaat het huis uit; dat het kan is techniek, wat een bedrijf ermee doet en of je het aanzet is wat mensen ervan maken.
 
 ## Exit-ticket
 

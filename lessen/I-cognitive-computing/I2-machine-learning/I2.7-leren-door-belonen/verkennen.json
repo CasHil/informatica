@@ -3,11 +3,11 @@
     "component": "Automaten",
     "slug": "leren-van-beloningen",
     "titel": "Leren van beloningen",
-    "intro": "Soms weet niemand wat de beste keuze is. Je kunt dat alleen leren door te proberen en te kijken wat het oplevert. Hier zijn drie automaten, A, B en C. Elke keer dat je op **trek** drukt, geeft die automaat een munt of niets. Je hebt maar een beperkt aantal trekkingen en je wilt zoveel mogelijk munten. Niemand vertelt je welke automaat goed is. Zet eerst het aantal trekkingen op 9 en trek elke automaat 3 keer.",
+    "intro": "Drie automaten, A, B en C, geven bij elke trekking een munt of niets. Niemand vertelt je welke automaat goed is, en je wilt zoveel mogelijk munten. Druk op **trek** bij een automaat om te trekken.",
     "begrippen": [
       {
         "term": "Kans",
-        "uitleg": "Hoe vaak iets gemiddeld gebeurt. Een automaat met 70% kans geeft gemiddeld 7 keer een munt bij 10 trekkingen, maar niet elke keer precies."
+        "uitleg": "Hoe vaak iets gemiddeld gebeurt. Een automaat met 70% kans geeft gemiddeld 7 munten bij 10 trekkingen, maar niet elke keer precies 7."
       },
       {
         "term": "Beloning",
@@ -25,33 +25,33 @@
     },
     "opdrachten": [
       {
-        "vraag": "Zet het aantal trekkingen op 9 en trek elke automaat precies 3 keer, in de volgorde A, B, C, A, B, C, A, B, C. Welke lijkt het slechtst, en hoeveel munten heb je dan?",
-        "antwoord": "C: 1 munt, tegen 2 bij A en 2 bij B. Je hebt 5 munten. Vink dan **Toon de echte kansen** aan: C is juist de beste, met 70% kans op een munt."
+        "vraag": "Zet het aantal trekkingen op 9 en trek in de volgorde A, B, C, A, B, C, A, B, C. Welke automaat lijkt het slechtst?",
+        "antwoord": "C: 1 munt, tegen 2 bij A en 2 bij B. Vink nu **Toon de echte kansen** aan: C is juist de beste, met 70% kans op een munt."
       },
       {
         "vraag": "Wat leer je hieruit over een beslissing na weinig trekkingen?",
         "antwoord": "Met weinig trekkingen heb je geluk of pech: een automaat die goed is, kan toevallig weinig geven. Je schatting is dan nog onbetrouwbaar."
       },
       {
-        "vraag": "Klik op **Opnieuw, dezelfde automaten**, zet het aantal trekkingen op 30 en speel nog eens. Probeer eerst elke automaat een paar keer en kies daarna de beste. Hoeveel munten haal je?",
-        "antwoord": "De uitkomsten liggen vast. Alleen C trekken geeft in 30 trekkingen 20 munten, alleen B 16 en alleen A 8. Haal je meer dan 20, dan heb je slimmer gekozen dan altijd C."
+        "vraag": "Klik op **Opnieuw, dezelfde automaten** en zet het aantal trekkingen op 30. Probeer eerst elke automaat een paar keer en kies daarna de beste. Hoeveel munten haal je?",
+        "antwoord": "Alleen C trekken geeft 20 munten, alleen B 16 en alleen A 8. Haal je meer dan 20, dan heb je slimmer gekozen dan altijd C."
       },
       {
-        "vraag": "Klik op **Nieuwe automaten**. Wat is er veranderd, en wat zegt dat over het onthouden van een goede automaat?",
-        "antwoord": "De goede automaat is nu A (70%) in plaats van C. Je kunt dus niet onthouden welke goed is: je moet het steeds opnieuw uitproberen."
+        "vraag": "Klik op **Nieuwe automaten**. Welke automaat is nu de beste?",
+        "antwoord": "A (70%) in plaats van C. Je kunt dus niet onthouden welke goed is: je moet het steeds opnieuw uitproberen."
       }
     ],
-    "kern": "Je weet niet vooraf welke keuze beloning geeft. Je leert dat door te proberen, en met weinig trekkingen kun je je vergissen."
+    "kern": "Je weet vooraf niet welke keuze beloning geeft. Je leert het door te proberen, en met weinig trekkingen kun je je vergissen."
   },
   {
     "component": "SchattingSpoor",
     "slug": "een-schatting-bijstellen",
     "titel": "Een schatting bijstellen",
-    "intro": "Een systeem dat leert van beloningen houdt voor elke keuze een schatting bij: hoe groot is de kans op een munt? Hier zijn dat drie automaten, A, B en C. Alle schattingen beginnen op 0,50. Na elke trekking stelt het systeem de schatting van de getrokken automaat een beetje bij. Het verschil tussen de beloning (1 voor een munt, 0 voor niets) en de schatting heet de verrassing, en de schatting schuift een vijfde van de verrassing op. Klik op **Volgende** voor de volgende trekking en kijk naar de balken.",
+    "intro": "Het systeem houdt voor elke automaat een schatting bij: hoe groot is de kans op een munt? Na elke trekking schuift de schatting een vijfde op van de verrassing: beloning min schatting. Klik op **Volgende** en kijk naar de balken.",
     "begrippen": [
       {
         "term": "Schatting",
-        "uitleg": "Het getal dat het systeem denkt dat bij een automaat hoort: de verwachte beloning tussen 0 en 1. Hoe hoger, hoe beter de automaat lijkt."
+        "uitleg": "Wat het systeem denkt dat een automaat gemiddeld oplevert, tussen 0 en 1. Hoe hoger, hoe beter de automaat lijkt."
       },
       {
         "term": "Verrassing",
@@ -66,8 +66,8 @@
       "Trekking 4: C geeft weer niets. De verrassing is 0 − 0,40 = −0,40, de verandering −0,08. C wordt 0,32.",
       "Trekking 5: C geeft een munt. De schatting was 0,32, dus de verrassing is groot: 1 − 0,32 = 0,68. De verandering is 0,14 en C stijgt naar 0,46.",
       "Trekking 6: B geeft een munt. De verrassing is 1 − 0,40 = 0,60, de verandering 0,12. B wordt 0,52.",
-      "Trekking 7: C geeft weer een munt. De verrassing is 1 − 0,46 = 0,54, de verandering 0,11 (afgerond). C wordt 0,57.",
-      "Trekking 8: nog een munt voor C. De verrassing is 1 − 0,57 = 0,43 en de verandering 0,09. C wordt 0,66, nu de hoogste schatting. De stappen worden kleiner naarmate de schatting beter klopt."
+      "Trekking 7: C geeft weer een munt. De verrassing is 1 − 0,46 = 0,54, de verandering ongeveer 0,11. C wordt 0,57.",
+      "Trekking 8: nog een munt voor C. De verrassing is 1 − 0,57 = 0,43, de verandering 0,09. C wordt 0,66, de hoogste schatting. Hoe beter de schatting klopt, hoe kleiner de stappen."
     ],
     "stappenMax": 8,
     "instellingen": {
@@ -84,55 +84,55 @@
     },
     "opdrachten": [
       {
-        "vraag": "Trekking 1: automaat A geeft een munt. Reken de nieuwe schatting zelf uit. Verrassing = beloning min schatting, verandering = 0,2 maal verrassing.",
+        "vraag": "Trekking 1: A geeft een munt. Reken de nieuwe schatting zelf uit, voordat je klikt.",
         "antwoord": "Verrassing: 1 − 0,50 = 0,50. Verandering: 0,2 · 0,50 = 0,10. De nieuwe schatting is 0,50 + 0,10 = 0,60."
       },
       {
         "vraag": "Trekking 2 en 3 geven allebei niets (beloning 0). Wat gebeurt er met de schatting van B en van C?",
-        "antwoord": "Ze zakken van 0,50 naar 0,40: verrassing −0,50 en verandering −0,10. Een munt die uitblijft, schuift de schatting omlaag."
+        "antwoord": "Ze zakken van 0,50 naar 0,40: verrassing −0,50, verandering −0,10. Blijft een munt uit, dan zakt de schatting."
       },
       {
-        "vraag": "Klik naar het eind. Welke automaat heeft nu de hoogste schatting, en welke staat het laagst?",
-        "antwoord": "C heeft de hoogste schatting (0,66), dan A (0,60) en B (0,52). C begon met twee keer niets, maar kwam daarna terug met drie munten."
+        "vraag": "Klik naar het eind. Welke automaat heeft de hoogste schatting?",
+        "antwoord": "C, met 0,66. Daarna A (0,60) en B (0,52). C begon met twee keer niets, maar gaf daarna drie munten."
       },
       {
         "vraag": "Zet de stap op 1. Wat is dan de schatting na elke trekking?",
-        "antwoord": "Precies de laatste beloning: 1 of 0. Het systeem vergeet alles wat daarvoor kwam. Een kleine stap maakt de schatting rustiger en onthoudt meer."
+        "antwoord": "Precies de laatste beloning: 1 of 0. Het systeem vergeet alles wat ervoor kwam. Met een kleine stap blijft de schatting rustiger."
       }
     ],
-    "kern": "Na elke trekking vergelijkt het systeem de beloning met zijn schatting. Het verschil, de verrassing, bepaalt hoeveel de schatting opschuift."
+    "kern": "Na elke trekking vergelijkt het systeem de beloning met zijn schatting. Dat verschil, de verrassing, bepaalt hoe ver de schatting opschuift."
   },
   {
     "component": "VerkenCurve",
     "slug": "verkennen-en-benutten",
     "titel": "Verkennen en benutten",
-    "intro": "Een systeem dat leert van beloningen kan op twee manieren kiezen: altijd wat tot nu toe het beste lijkt (benutten), of soms iets anders proberen (verkennen). Hier vergelijk je drie manieren, steeds over 100 trekkingen met drie automaten die 30%, 50% en 70% kans op een munt geven. De lijnen laten zien hoeveel munten je na 0, 10, 20 en zo door trekkingen hebt. Klik op **Volgende** om een manier toe te voegen.",
+    "intro": "Benutten is altijd kiezen wat tot nu toe het beste lijkt, verkennen is soms iets anders proberen. Hier spelen drie systemen 100 trekkingen met automaten die 30%, 50% en 70% kans op een munt geven. Klik op **Volgende** om een systeem toe te voegen en vergelijk de munten.",
     "begrippen": [
       {
         "term": "Verkennen en benutten",
-        "uitleg": "Benutten is kiezen wat tot nu toe het beste lijkt. Verkennen is een andere keuze proberen, ook al lijkt die slechter, om te leren of er iets beters is."
+        "uitleg": "Benutten is kiezen wat tot nu toe het beste lijkt. Verkennen is iets anders proberen, ook al lijkt dat slechter, om te leren of er iets beters is."
       }
     ],
     "onderschriften": [
       "Een lege grafiek: horizontaal het aantal trekkingen (0 tot 100), verticaal het aantal munten.",
-      "Nooit verkennen: het systeem trekt altijd de automaat met de hoogste schatting en blijft bij de automaat waarmee het begon, die maar 30% kans geeft. Na 100 trekkingen 30 munten.",
+      "Nooit verkennen: het systeem trekt steeds de automaat met de hoogste schatting en blijft hangen bij de eerste, die maar 30% kans geeft. Na 100 trekkingen 30 munten.",
       "Soms verkennen: bij elke trekking 20% kans op een willekeurige automaat. Zo vindt het systeem de beste automaat. Na 100 trekkingen 57 munten.",
       "Alleen verkennen: elke keer willekeurig kiezen. Het systeem gebruikt niets van wat het leert. Na 100 trekkingen 52 munten in dit spel, gemiddeld 50."
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wie haalt meer munten, een systeem dat nooit iets anders probeert of een systeem dat soms (20%) iets anders probeert?",
-        "antwoord": "Soms verkennen wint met 57 munten, nooit verkennen komt maar op 30. Wie nooit iets anders probeert, kan vastzitten op de automaat die in het begin toevallig goed leek."
+        "vraag": "Wie haalt meer munten: een systeem dat nooit iets anders probeert, of een systeem dat in 20% van de trekkingen iets anders probeert? Voorspel eerst.",
+        "antwoord": "Soms verkennen wint met 57 munten tegen 30. Wie nooit iets anders probeert, blijft hangen bij de automaat waarmee hij begon."
       },
       {
         "vraag": "Een systeem dat alleen verkent, haalt 52 munten. Waarom is dat toch minder dan 57?",
-        "antwoord": "Het kiest altijd willekeurig en gebruikt nooit wat het geleerd heeft. Het haalt gemiddeld 50 munten: het gemiddelde van 30%, 50% en 70% van 100 trekkingen."
+        "antwoord": "Het kiest altijd willekeurig en gebruikt nooit wat het geleerd heeft. Gemiddeld haalt het 50 munten: het gemiddelde van 30%, 50% en 70%."
       },
       {
-        "vraag": "Welk deel van de tijd moet verkennen zijn, volgens deze grafiek?",
-        "antwoord": "Een beetje: soms verkennen werkt het best. Te weinig geeft vastlopen, te veel geeft geen winst uit wat je al weet."
+        "vraag": "Hoe vaak moet een systeem verkennen, volgens deze grafiek?",
+        "antwoord": "Soms. Nooit verkennen loopt vast, en altijd verkennen gebruikt niets van wat je al weet."
       }
     ],
-    "kern": "Een systeem moet soms iets proberen wat er niet beter uitziet, zodat het niet vastzit op een toevallige eerste goede keuze. Maar verkennen kost ook munten."
+    "kern": "Een systeem moet soms iets proberen wat er niet beter uitziet, anders blijft het hangen bij een toevallige eerste keuze. Maar verkennen kost ook munten."
   }
 ]

@@ -281,14 +281,14 @@ Minder dan 80% goed: 2c samen op het bord opbouwen voor ik de klas loslaat.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3a, 3b, 4a, 4b
-- Vwo: 3b, 3c, 5a, 5b
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: 3a tot en met 3c, 4a tot en met 4c
+- Vwo: 3b tot en met 3e, 5a tot en met 5c
+- Eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alleen, op papier. Klaar? Dan 4c of 5c. Ik kijk mee.
+Alleen, op papier. Klaar? Dan 4d of 5d.
 
 </div>
 
@@ -296,7 +296,7 @@ Alleen, op papier. Klaar? Dan 4c of 5c. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging. Anders doe ik eerst 2c klassikaal op het bord.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (4c of 5c).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (4d of 5d).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan 2c of 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat het aantal rijen klopt?".
 Op papier. Een computer opstarten kost zo drie minuten: dat is huiswerk, met de database van C5.1 tot en met C5.3.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.

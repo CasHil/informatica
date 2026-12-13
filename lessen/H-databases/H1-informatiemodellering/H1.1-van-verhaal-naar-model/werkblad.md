@@ -2,10 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle clubs, personen en gegevens in dit werkblad zijn verzonnen.
-
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 ## Het verhaal van Smash
 
 Volleybalclub Smash uit Zeist heeft acht leden in drie teams. Van elk lid bewaart de club de naam, het geboortejaar en de woonplaats.
@@ -24,9 +20,9 @@ Fenna doet aan geen enkel toernooi mee. De club houdt ook bij of een inschrijvin
 
 ## Opdracht 1: lijnen trekken
 
-Gebruik potlood.
+Trek de lijnen met potlood. Schrijf daarna naast elke naam hoeveel lijnen eruit gaan.
 
-**a.** Trek een lijn van elk lid naar zijn team. Schrijf onder elke naam hoeveel lijnen er uit gaan.
+**a.** Trek een lijn van elk lid naar zijn team.
 
 | lid | | team |
 | --- | --- | --- |
@@ -39,7 +35,7 @@ Gebruik potlood.
 | Daan | | |
 | Milan | | |
 
-**b.** Trek een lijn van elk team naar zijn trainer. Schrijf onder elke naam hoeveel lijnen er uit gaan.
+**b.** Trek een lijn van elk team naar zijn trainer.
 
 | team | | trainer |
 | --- | --- | --- |
@@ -47,7 +43,7 @@ Gebruik potlood.
 | Jeugd 16 | | Anouk |
 | Heren 1 | | |
 
-**c.** Alleen als je tijd hebt. Trek een lijn van elk lid naar de toernooien waaraan hij of zij meedoet. Tel weer de lijnen bij elke naam.
+**c.** Heb je tijd over? Trek dan een lijn van elk lid naar de toernooien waaraan het lid meedoet.
 
 | lid | | toernooi |
 | --- | --- | --- |
@@ -60,9 +56,13 @@ Gebruik potlood.
 | Daan | | |
 | Milan | | |
 
+> **Zo herken je een entiteit.** Een entiteit is een soort ding waar je gegevens van bewaart, zoals lid of team. Een attribuut is één gegeven over een entiteit, zoals het geboortejaar. Twijfel je, vraag dan: heeft het zelf gegevens?
+
+> **Zo bepaal je een verband.** Stel twee vragen: bij één A, hoeveel B? En bij één B, hoeveel A? Is het aan de ene kant één en aan de andere kant veel, dan is het verband één-op-veel. Is het aan beide kanten veel, dan is het veel-op-veel. Veel betekent: het kunnen er meer dan één zijn.
+
 ## Opdracht 2: samen oefenen
 
-Stel bij elk verband twee vragen: "bij één ..., hoeveel ...?" Vul de tabel in. Schrijf bij elk verband twee zinnen.
+Vul de tabel in. Stel bij elk paar de twee vragen.
 
 | | situatie | bij één eerste: hoeveel tweede? | bij één tweede: hoeveel eerste? | verband |
 | --- | --- | --- | --- | --- |
@@ -92,12 +92,14 @@ De Leeshoek is een bibliotheek. Leden lenen boeken. Van een lid bewaart de bieb 
 | | |
 | | |
 
-**c.** Bepaal bij elk paar het verband en zeg het in twee zinnen.
+**c.** Vul de tabel in: bepaal bij elk paar het verband.
 
 | paar | bij één eerste: hoeveel tweede? | bij één tweede: hoeveel eerste? | verband |
 | --- | --- | --- | --- |
 | lid en boek | | | |
 | boek en afdeling | | | |
+
+**d.** Schrijf elk verband op in twee zinnen.
 
 Lid en boek: ...............................................................................
 
@@ -107,9 +109,9 @@ Boek en afdeling: ..............................................................
 
 ...................................................................................................
 
-## Opdracht 4: vier korte situaties (havo in de les, vwo huiswerk)
+## Opdracht 4: vier korte situaties
 
-Bepaal het verband en zeg het in twee zinnen.
+Schrijf bij elke situatie het verband op, en zeg het in twee zinnen.
 
 **a.** Een auto heeft één eigenaar. Een eigenaar kan meerdere auto's hebben.
 
@@ -119,29 +121,21 @@ Bepaal het verband en zeg het in twee zinnen.
 
 **d.** Een school heeft meerdere klassen. Elke klas hoort bij één school.
 
-## Opdracht 5: attribuut of entiteit? (vwo in de les)
+## Opdracht 5: attribuut of entiteit? (vwo)
 
 Bij De Leeshoek bewaart de bieb nu bij elk boek de naam van de schrijver, als één gegeven.
 
 **a.** De bieb wil ook het land en het geboortejaar van elke schrijver bewaren. Moet "schrijver" nu een attribuut van boek blijven of een entiteit worden? Leg uit met de vraag "Heeft het zelf gegevens?"
 
-**b.** Bij het toernooi van Smash staat de plaats (Zeist). Wanneer zou je "plaats" een entiteit maken? Noem een voorbeeld van een gegeven dat je dan zou bewaren.
+**b.** Bij een toernooi van Smash staat de plaats (Zeist). Leg uit wanneer je "plaats" een entiteit zou maken.
 
-**c.** Als schrijver een entiteit wordt: welk verband heeft die met boek? Zeg het in twee zinnen. Er zijn boeken met meerdere schrijvers.
+**c.** Noem een gegeven over de plaats dat je dan zou bewaren.
 
-## Opdracht 6: een model van je eigen situatie (huiswerk)
+**d.** Stel dat schrijver een entiteit wordt. Welk verband heeft schrijver met boek? Zeg het in twee zinnen. Let op: er zijn boeken met meerdere schrijvers.
+
+## Opdracht 6: een model van je eigen situatie
 
 Kies een situatie die je kent: een app, je sportclub, je school, een webwinkel. Schrijf op:
 
 - minstens drie entiteiten, met bij elke entiteit twee of drie attributen;
 - bij twee paren entiteiten het verband (één-op-veel of veel-op-veel), in twee zinnen.
-
-## Exit-ticket
-
-Naam: ............................................
-
-1. Een webwinkel verkoopt producten aan klanten. Noem twee entiteiten en twee attributen van één ervan.
-
-2. Een klant koopt meerdere producten. Een product wordt door meerdere klanten gekocht. Welk verband is dat? Zeg het in twee zinnen.
-
-3. Wat snap je nog niet helemaal?

@@ -2,7 +2,7 @@
 /**
  * Twee onzekerheden, vier werelden. Klik 1 toont de assen, klik 2 tot en met 5 elk een scenario
  * met naam, winnaar en verliezer. Het beeld hangt alleen af van het kliknummer. Zet `clicks: 5` op de slide.
- * Verzonnen: een leerhulp-app voor elke leerling.
+ * Voorbeeld: een leerhulp-app voor elke leerling.
  */
 import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'

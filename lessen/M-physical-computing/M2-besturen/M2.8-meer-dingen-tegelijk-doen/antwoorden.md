@@ -12,9 +12,10 @@ Alle getallen komen uit de rapporten van `materiaal/` (`sim_microbit.py` van M1.
 | d | 1000 | 500 | ja | ja | 1000 |
 | e | 1010 | 10 | nee | nee | 1000 |
 
-- f. (T2) 1760 min 1000 is 760, dat is minstens 500: de lamp wisselt, één keer. De wissel die bij 1500 hoorde, komt 260 ms te laat. `laatste_knipper` wordt 1760, niet 1500: de volgende wissel is pas bij 2260.
+Rij a tot en met e: (T1).
 
-Niveau van a tot en met e: (T1).
+- f. (T2) Eén keer. 1760 min 1000 is 760, dat is minstens 500. De wissel die bij 1500 hoorde, komt 260 ms te laat.
+- g. (T2) 1760, niet 1500. De volgende wissel is dus pas bij 2260.
 
 Veelgemaakte fouten:
 
@@ -24,6 +25,8 @@ Veelgemaakte fouten:
 
 ## Opdracht 2
 
+a. (T1)
+
 | | taken_1_slaap | taken_2_klok | taken_3_trage_sensor |
 | --- | --- | --- | --- |
 | lamp: aantal wissels | 14 | 13 | 11 |
@@ -32,9 +35,10 @@ Veelgemaakte fouten:
 | knop 4105 tot 4200 ms | gemist | gezien na 5 ms (op tijd) | gemist |
 | knop 5207 tot 6400 ms | gezien na 793 ms (te laat) | gezien na 3 ms (op tijd) | gezien na 3 ms (op tijd) |
 
-- a. (T1) De druk van 4105 tot 4200 ms wordt door `taken_1_slaap.py` en `taken_3_trage_sensor.py` gemist. Bij taken_1 kijkt het programma maar één keer per seconde naar de knop (bij 4000 en 5000 ms); de druk valt tussen die twee blikken. Bij taken_3 zit het programma tussen 4000 en 4770 ms in `sleep(750)` en ziet het de druk van 100 ms niet.
-- b. (T2) Als de sensor meet (`sleep(750)`), blijft de lamp in dezelfde stand tot de meting klaar is. Daarna wisselt hij pas. Bijvoorbeeld rond 3780 en 4780 ms: 1000 ms ertussen.
-- c. (T2) In `taken_1_slaap.py` slaapt het programma 500 ms achter elkaar. In `taken_2_klok.py` kijkt het steeds op de klok (`running_time()`) en houdt het bij wanneer de lamp voor het laatst wisselde; de enige `sleep` is 10 ms.
+- b. (T1) `taken_1_slaap.py` en `taken_3_trage_sensor.py`.
+- c. (T2) Het programma kijkt het programma maar één keer per seconde naar de knop (bij 4000 en 5000 ms); de druk valt tussen die twee blikken. (Bij taken_3 zit het programma tussen 4000 en 4770 ms in `sleep(750)` en ziet het de druk van 100 ms ook niet.)
+- d. (T2) Als de sensor meet (`sleep(750)`), blijft de lamp in dezelfde stand tot de meting klaar is. Daarna wisselt hij pas. Bijvoorbeeld rond 3780 en 4780 ms: 1000 ms ertussen.
+- e. (T2) In `taken_1_slaap.py` slaapt het programma 500 ms achter elkaar. In `taken_2_klok.py` kijkt het steeds op de klok (`running_time()`) en houdt het bij wanneer de lamp voor het laatst wisselde; de enige `sleep` is 10 ms.
 
 ## Opdracht 3
 
@@ -48,9 +52,11 @@ a. (T2) Bovenaan: `PRINTEN = 3000` en `laatste_print = running_time()`. In de lu
 
 (Zet de `if` bijvoorbeeld voor `if button_a.is_pressed():`.)
 
-b. (T1) Er komt `3000` en `6000` te staan, daarna het rapport. De knop is ongewijzigd: 7, 5 en 3 ms.
+b. (T1) Er komt `3000` en `6000` te staan, daarna het rapport.
 
-c. (I) Het programma kijkt elke ronde naar de knop, ook als een andere taak aan de beurt is. De nieuwe taak (een print) duurt vrijwel niets, dus de ronde blijft kort. Alleen een taak die lang duurt, maakt de knop trager.
+c. (T1) De knop is ongewijzigd: gezien na 7, 5 en 3 ms, alle drie op tijd.
+
+d. (I) Het programma kijkt elke ronde naar de knop, ook als een andere taak aan de beurt is. De nieuwe taak (een print) duurt vrijwel niets, dus de ronde blijft kort. Alleen een taak die lang duurt, maakt de knop trager.
 
 ## Opdracht 4
 
@@ -64,11 +70,15 @@ c. (I) Het programma kijkt elke ronde naar de knop, ook als een andere taak aan 
 - b. (T1) Nee, net niet: 101 is meer dan 100.
 - c. (I) Twee mogelijkheden: de `sleep` korter maken (5 ms geeft 96 ms), of de schermtaak opknippen in twee stukken van 30 ms in verschillende rondes (langste ronde dan 1 + 30 + 30 + 10 = 71 ms). Ook de meting op een andere ronde plannen dan de schermtaak kan, maar dan moet je de rondes goed uitlijnen.
 - d. (I) Een noodstop moet altijd op tijd zijn, ook als alle taken in dezelfde ronde aan de beurt zijn. Een gemiddelde zegt niets over het slechtste geval, en dat is waar een deadline over gaat (M2.3).
-- e. (I) Met `laatste_knipper = nu` wisselt de lamp bij 510, 1020, 1530 ms: gemiddeld 510 ms ertussen, want het programma kijkt alleen elke 10 ms en bewaart de extra 5 ms niet. Met `laatste_knipper = laatste_knipper + KNIPPER` bij 510, 1010, 1520 ms en gemiddeld 505 ms: het gemiste stukje wordt meegenomen. Dat drift heet: de klok loopt steeds een beetje achter.
+- e. (I) 510 ms. De lamp wisselt bij 510, 1020 en 1530 ms, want het programma kijkt alleen elke 10 ms en bewaart de extra 5 ms niet. Dat heet drift: de klok loopt steeds een beetje achter.
+- f. (I) 505 ms. De lamp wisselt bij 510, 1010 en 1520 ms: het gemiste stukje wordt meegenomen.
 
-## Opdracht 6
+## Opdracht 6 (extra)
 
-(T1) Niet op een echte micro:bit geprobeerd (nakijken). Verwachting: bij `sleep(1000)` blijft de lamp een seconde in dezelfde stand en reageert knop A pas na hooguit een seconde of helemaal niet bij een korte druk. Bij `sleep(10)` reageert het noodstoplampje bij elke druk, ook een heel korte.
+Niet op een echte micro:bit geprobeerd (nakijken). Verwachting:
+
+- a. (T1) Bij `sleep(10)` gaat het noodstoplampje bij elke druk aan, ook bij een heel korte.
+- b. (T1) Bij `sleep(1000)` blijft de lamp een seconde in dezelfde stand. Knop A reageert pas na hooguit een seconde, of bij een korte druk helemaal niet.
 
 ## Exit-ticket
 

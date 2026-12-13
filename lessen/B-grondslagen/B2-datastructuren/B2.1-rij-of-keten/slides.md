@@ -218,7 +218,7 @@ Heeft minder dan 80% het goed, dan doe ik klik 5 en 6 nog één keer, nu in omge
 clicks: 2
 ---
 
-# In Python is een wijzer een vakjesnummer
+# In Python is een wijzer een nummer
 
 ```python {all|1-7|8-12}{lines:true}
 geheugen = [
@@ -240,7 +240,7 @@ UITLEG stap 2 (0:22 tot 0:25). Eén nieuw idee: hoe je een keten in Python namaa
 Klik 1 (regel 1 tot 7): "Sam staat in vakje 0, en zijn wijzer is 2. Kijk in vakje 2: Noor. Noor wijst naar 1: Daan. Daan wijst naar 3: Eva. Eva wijst naar None: het einde." Ik teken de pijlen mee op het bord. De volgorde in de keten is niet de volgorde in het geheugen.
 Klik 2 (regel 8 tot 12): "pak loopt index keer één wijzer langs. pak(geheugen, 0, 3) begint bij vakje 0, gaat naar 2, naar 1, naar 3. Daar staat Eva."
 Vraag mondeling: "Wat geeft pak(geheugen, 0, 2)?" Daan. Dit is geen controlemoment; het antwoord is Daan.
-Dit is een model, geen echte Python-keten: Python heeft zelf geen gekoppelde lijst. Voor vwo: wie D1.26 heeft gehad, kan dit ook als klasse Knoop (werkblad opdracht 5c).
+Dit is een model, geen echte Python-keten: Python heeft zelf geen gekoppelde lijst. Voor vwo: wie D1.26 heeft gehad, kan dit ook als klasse Knoop (werkblad opdracht 5d).
 -->
 
 ---
@@ -329,14 +329,14 @@ Heeft minder dan 80% het goed, dan schrijven we opdracht 1c samen op het bord ui
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4a
-- Vwo: opdracht 2, 3, 5a en 5b
+- Havo: opdracht 2, 3, 4a en 4b
+- Vwo: opdracht 2, 3, 5a, 5b en 5c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7. Ik kijk mee.
+Klaar? Maak opdracht 7.
 
 </div>
 
@@ -344,10 +344,10 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht, dan doe ik eerst opdracht 1c klassikaal en wordt opdracht 3 voor havo huiswerk.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a en 5b samen 5 minuten.
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 4b is huiswerk, voor vwo ook 4a en 6. Opdracht 5c is extra. Opdracht 7 heeft een computer nodig.
+Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a en 4b 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a tot en met 5c samen 5 minuten.
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 1d, 1e en 4c tot en met 4e zijn huiswerk, voor vwo ook 4a, 4b en 6. Opdracht 5d is extra. Opdracht 7 heeft een computer nodig.
 -->
 
 ---

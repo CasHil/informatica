@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /**
- * Kleine gegevens over één verzonnen klant (Mila) die samen een voorspelling geven
+ * Kleine gegevens over één klant (Mila) die samen een voorspelling geven
  * die geen van de gegevens alleen geeft. De voorspelling is: gaat Mila binnenkort
- * kamperen? Elk gegeven maakt dat een beetje waarschijnlijker. De kansen zijn verzonnen
+ * kamperen? Elk gegeven maakt dat een beetje waarschijnlijker. De kansen zijn een rekenvoorbeeld
  * en worden hier berekend: begin bij een gewone kans en vermenigvuldig de kansverhouding
  * (odds) met de factor van elk gegeven.
  *
@@ -46,7 +46,7 @@ const zin = computed(() => {
 <template>
   <div class="vs">
     <div class="vs-links">
-      <div class="vs-titel">Mila (verzonnen)</div>
+      <div class="vs-titel">Mila</div>
       <div class="vs-rij vs-kop"><span>Gegeven</span><span>Alleen</span></div>
       <div v-for="(g, i) in gegevens.slice(0, stap)" :key="g.tekst" class="vs-rij">
         <span>{{ g.tekst }}</span><span class="vs-alleen">{{ alleen[i] }}%</span>

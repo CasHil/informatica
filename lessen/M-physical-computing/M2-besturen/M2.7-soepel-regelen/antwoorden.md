@@ -4,6 +4,8 @@ Alle getallen komen uit `materiaal/regelaar.py` (KP gezet zoals bij de opdracht,
 
 ## Opdracht 1
 
+Rij a tot en met d: (T1). Rij e: (T2), want de verwarming kan niet koelen.
+
 | | meting | afwijking | 40 maal afwijking | vermogen |
 | --- | --- | --- | --- | --- |
 | a | 18 | 2 | 80 | 80 |
@@ -14,8 +16,6 @@ Alle getallen komen uit `materiaal/regelaar.py` (KP gezet zoals bij de opdracht,
 
 - f. (T1) Afwijking 1, maal 10 is 10 procent.
 - g. (T1) KP 40 vraagt 40 procent, KP 10 vraagt 10. Een grotere KP vraagt bij dezelfde afwijking meer vermogen.
-
-Niveau van a tot en met e: (T1), rij e (T2: de verwarming kan niet koelen).
 
 Veelgemaakte fouten:
 
@@ -35,8 +35,10 @@ Veelgemaakte fouten:
 
 - b. (T1) KP 400 (0,1). Een grotere KP geeft een kleinere afwijking.
 - c. (T1) KP 400 (hoogste 21,6).
-- d. (I) KP 400: de kamer schiet bijna net zoveel door als bij aan/uit (21,9) en het vermogen wisselt snel. Aan/uit is eigenlijk een proportionele regelaar met een heel grote KP: zodra de kamer iets onder 20 zit, vraagt hij al het maximum.
-- e. (I) Hoogste temperatuur hoogstens 21,0: KP 10 (18,0) en KP 40 (20,5) mogen, KP 100 (21,2) en KP 400 (21,6) niet. KP 40 is het nauwkeurigst van de twee: afwijking 0,6 tegen 2,3. Dat kost een blijvende afwijking van ruim een halve graad. De afweging: wie weinig doorschieten wil, krijgt een grotere blijvende afwijking.
+- d. (T1) KP 400 (21,6): de kamer schiet bijna net zoveel door als bij aan/uit (21,9) en het vermogen wisselt snel.
+- e. (I) Een heel grote KP. Zodra de kamer iets onder 20 zit, vraagt aan/uit al het maximum.
+- f. (I) KP 40. Hoogstens 21,0 mag bij KP 10 (18,0) en KP 40 (20,5), niet bij KP 100 (21,2) en KP 400 (21,6). Van die twee is KP 40 het nauwkeurigst: afwijking 0,6 tegen 2,3.
+- g. (I) Een blijvende afwijking van ruim een halve graad (0,6 tegen 0,1 bij KP 400). De afweging: wie weinig doorschieten wil, krijgt een grotere blijvende afwijking.
 
 ## Opdracht 3
 
@@ -50,13 +52,13 @@ a. (T1) De tabel:
 | 19,4 | 24 | 28,2 | koeler |
 | 20,0 | 0 | 30 | koeler |
 
-- b. (T1) Bij ongeveer 19,3 graden (vraag en nodig zijn dan gelijk). De blijvende afwijking is ongeveer 0,7 graden. In het programma (na 120 minuten) is het 19,30. Na 60 minuten is het 19,4, omdat de kamer er dan nog naartoe kruipt.
+- b. (T1) Vraag en nodig zijn ongeveer gelijk bij 19,3 graden, dus de blijvende afwijking is ongeveer 0,7 graden. In het programma (na 120 minuten) is het 19,30. Na 60 minuten is het 19,4, omdat de kamer er dan nog naartoe kruipt.
 - c. (I) Op 20 graden is de afwijking nul, dus vraagt de regelaar 0 procent. Maar de kamer verliest warmte (30 procent nodig), dus de temperatuur zakt. De regelaar vraagt alleen iets bij een afwijking, dus er blijft een afwijking nodig.
 
-Verdieping:
+Verdieping, de formule voor de afwijking:
 
 - d. (I) KP maal e = 3 maal (10 min e), dus KP e = 30 min 3e, dus e (KP + 3) = 30 en **e = 30 / (KP + 3)**. (De 30 is 3 maal het verschil tussen doel en buiten, 3 maal 10.)
-- e. (T2) KP 10: e = 30 / 13 = 2,3. In opdracht 2 was de afwijking 2,3.
+- e. (T2) KP 10: e = 30 / 13 = 2,3. Dat klopt met opdracht 2, waar de afwijking ook 2,3 was.
 - f. (T2) 30 / (KP + 3) is hoogstens 0,1 als KP + 3 minstens 300, dus KP minstens 297.
 - g. (I) Dan schiet de kamer door (KP 1000: hoogste 21,9, bijna als aan/uit) en schakelt het vermogen steeds tussen 0 en 100. Een afwijking van precies nul kan alleen bij een KP die oneindig groot is, en dat is aan/uit.
 
@@ -70,9 +72,12 @@ Veelgemaakte fout bij d: de leerling stelt vraag gelijk aan 3 maal (20 min 10) (
 
 Voor de docent: dit onderdeel heet het integrerende deel van een PI-regelaar (P van proportioneel, I van integreren). De leerlingen hoeven de naam niet te kennen.
 
-## Opdracht 5 (micro:bit)
+## Opdracht 5 (extra)
 
-Niet op een echte micro:bit geprobeerd (nakijken); op de computer met `sim_microbit.py` wel gedraaid. Uit de rekenregel in het bestand volgt na 60 minuten: KP 5, 10 en 20 staan onderaan (19 graden of lager), KP 40 en 100 een rij onder het middelste rijtje, KP 400 op het middelste rijtje. Doorschieten: bij KP 100 en 400 komt de bovenste rij even aan bod (21,2 en 21,6 graden), bij KP 40 de rij net boven het midden (20,5).
+Niet op een echte micro:bit geprobeerd (nakijken); op de computer met `sim_microbit.py` wel gedraaid.
+
+- a. (T1) KP 400 staat na 60 minuten op het middelste rijtje. KP 40 en 100 staan een rij eronder, KP 5, 10 en 20 onderaan (19 graden of lager).
+- b. (T1) Doorschieten: bij KP 100 en 400 komt de bovenste rij even aan bod (21,2 en 21,6 graden), bij KP 40 de rij net boven het midden (20,5).
 
 ## Exit-ticket
 

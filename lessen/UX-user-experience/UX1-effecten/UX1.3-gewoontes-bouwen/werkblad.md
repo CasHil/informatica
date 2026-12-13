@@ -2,22 +2,24 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: Vergelijk Dagster en Verras
 
-## Opdracht 1: Dagster en Verras (in de les)
+Op de slides zag je twee apps die sterren geven: Dagster (A) en Verras (B).
 
-**a.** Welke app is lastiger los te laten, A (Dagster) of B (Verras)? Mijn keuze: ........
+**a.** Kies welke app lastiger los te laten is. Mijn keuze: ........
 
-**b.** Na tik 12 geven beide apps geen ster meer. Hoeveel tikken zonder ster zou jij wachten voor je stopt?
+**b.** Na tik 12 geven beide apps geen ster meer. Schrijf op hoeveel tikken zonder ster jij zou wachten voor je stopt.
 
 | App | Mijn aantal tikken |
 | --- | --- |
 | A: Dagster | |
 | B: Verras | |
 
-**c.** Wat zie je als je de tikken terugkijkt? Waarom weet je in A sneller dat het voorbij is dan in B? ..................................................................................
+**c.** Kijk de tikken terug. Leg uit waarom je in A sneller weet dat het voorbij is dan in B.
 
-## Kaart: de haak
+..................................................................................
+
+> **De haak.** Een haak is een lus van vier delen die een gewoonte bouwt. Een beloning is **vast** (je weet wat en wanneer) of **variabel** (je weet het niet).
 
 | Deel | Vraag | Voorbeeld (Drinkie) |
 | --- | --- | --- |
@@ -26,11 +28,9 @@ Naam: ............................................  Klas: ..............
 | Beloning | Wat krijg je ervoor? | Een druppel vult het glas |
 | Investering | Wat stop je erin dat blijft? | Je reeks en je dagdoel |
 
-Een beloning is **vast** (je weet wat en wanneer) of **variabel** (je weet het niet).
+## Opdracht 2: Vind de haak in Leesvuur (havo)
 
-## Opdracht 2: Leesvuur (havo, 5 minuten)
-
-Leesvuur is een verzonnen app die je helpt elke dag te lezen. Welk deel van de haak is elke zin? Is een beloning vast of variabel?
+Leesvuur is een app die je helpt elke dag te lezen. Schrijf bij elke zin welk deel van de haak het is. Schrijf bij een beloning ook of die vast of variabel is.
 
 | Zin | Deel van de haak | Vast of variabel? |
 | --- | --- | --- |
@@ -41,15 +41,13 @@ Leesvuur is een verzonnen app die je helpt elke dag te lezen. Welk deel van de h
 | e. Na elke pagina verschijnt een groen vlammetje. | | |
 | f. Een vriend stuurt je een bericht: Heb je vandaag al gelezen? | | |
 
-## Opdracht 3: Jouw haak (havo en vwo, 7 minuten)
+## Opdracht 3: Ontwerp een haak
 
-Kies één gewoonte die een gebruiker **zelf wil**:
+**a.** Kies een gewoonte die een gebruiker **zelf wil**: elke dag tien minuten Engelse woorden oefenen, vaker bewegen, of eerder naar bed gaan.
 
-- elke dag tien minuten Engelse woorden oefenen
-- vaker bewegen
-- eerder naar bed gaan
+Naam van je app: .........................................
 
-Verzonnen app: ......................................... (geef hem een naam)
+**b.** Vul de vier delen van je haak in.
 
 | Deel | Wat gebeurt er? |
 | --- | --- |
@@ -58,23 +56,31 @@ Verzonnen app: ......................................... (geef hem een naam)
 | Beloning (vast of variabel?) | |
 | Investering | |
 
-Schrijf je verwacht effect op: *Ik verwacht dat* ................................................ *bij* ............................... *een gedragsmatig effect* (........................) *en een affectief effect* (........................) *geeft.*
+**c.** Schrijf je verwacht effect op.
 
-## Opdracht 4: Twee kanten, en een meting (vwo, 5 minuten; havo extra)
+*Ik verwacht dat* ................................................ *bij* ............................... *een gedragsmatig effect* (........................) *en een affectief effect* (........................) *geeft.*
 
-**a.** Fotoplek (zie de les) heeft een haak. Noem één effect dat een gebruiker zelf kan willen, en één effect dat hij misschien niet wil. Zeg er bij welke soort effect het is.
+## Opdracht 4: Weeg de haak van Fotoplek (vwo)
+
+**a.** Fotoplek uit de les heeft een haak. Noem een effect dat een gebruiker zelf kan willen en een effect dat hij misschien niet wil. Zet bij elk effect de soort.
 
 Willen: ..................................................................................
 
 Misschien niet willen: ..................................................................................
 
-**b.** Welke vraag zou je aan een gebruiker stellen om te weten of hij de gewoonte zelf wil? ..................................................................................
+**b.** Schrijf een vraag op waarmee je bij een gebruiker nagaat of hij de gewoonte zelf wil.
 
-**c.** Je meet na een week hoe vaak mensen de app per dag openen. Bewijst een hoog getal dat de haak werkt? Waarom wel of niet? (Denk aan toetsbaar uit F2.2.) ..................................................................................
+..................................................................................
 
-## Opdracht 5: Je eigen app (huiswerk, ongeveer 10 minuten)
+**c.** Je meet na een week hoe vaak mensen de app per dag openen. Leg uit of een hoog getal bewijst dat de haak werkt. Denk aan toetsbaar uit F2.2.
 
-Kies een app die je zelf vaak gebruikt. Vul de haak in.
+..................................................................................
+
+## Opdracht 5: Vind de haak in je eigen app (huiswerk)
+
+Kies een app die je vaak gebruikt.
+
+**a.** Vul de haak in.
 
 | Deel | Wat gebeurt er in de app? |
 | --- | --- |
@@ -83,4 +89,6 @@ Kies een app die je zelf vaak gebruikt. Vul de haak in.
 | Beloning (vast of variabel?) | |
 | Investering | |
 
-Wil je zelf deze gewoonte? Leg uit in twee zinnen: ..................................................................................
+**b.** Leg in twee zinnen uit of je deze gewoonte zelf wilt.
+
+..................................................................................

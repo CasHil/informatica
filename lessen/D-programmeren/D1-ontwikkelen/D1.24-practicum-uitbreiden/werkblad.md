@@ -2,28 +2,14 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Leg je werkbladen van D1.22 en D1.23 ernaast. Nog geen mijlpaal 3? Maak eerst de kern af en laat hem aftekenen.
 
-## Dit heb je nodig
-
-**Een uitbreiding bouw je in vier stappen.**
-
-1. **Kopie.** Bewaar wat werkt, en werk verder in een nieuw bestand met de les in de naam.
-2. **Eis en test.** Schrijf op wat erbij komt, en hoe je het test. Nog geen code.
-3. **Bouwen.** Eén uitbreiding tegelijk. Komt er een functie bij? Maak dan eerst een functiekaart en een voorlopige versie.
-4. **Alle tests opnieuw.** Niet alleen de nieuwe: iets nieuws kan iets ouds breken.
-
-**Een bruikbare melding** heeft drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde.
-
-**Opknappen** verandert de code, niet de uitvoer. De vijf vragen van D1.20:
-
-1. Kan ik bij elke naam zeggen wat het is, zonder de rest te lezen?
-2. Staat elk getal met een betekenis bovenaan als constante?
-3. Staat boven elke functie één zin die zegt wat hij doet?
-4. Is de volgorde `import`, constanten, functies, hoofdprogramma, met witregels?
-5. Geeft het programma nog dezelfde uitvoer?
+> **Een uitbreiding bouw je in vier stappen.**
+>
+> 1. **Kopie.** Bewaar wat werkt, en werk verder in een nieuw bestand met de les in de naam.
+> 2. **Eis en test.** Schrijf op wat erbij komt, en hoe je het test. Nog geen code.
+> 3. **Bouwen.** Eén uitbreiding tegelijk. Komt er een functie bij? Maak dan eerst een functiekaart en een voorlopige versie.
+> 4. **Alle tests opnieuw.** Niet alleen de nieuwe: iets nieuws kan iets ouds breken.
 
 ## Stap 1: de kopie
 
@@ -33,7 +19,7 @@ Het bestand waarin we vandaag verder werken: ...................................
 
 ## Stap 2: de eis en de test
 
-Kies de eerste uitbreiding van je lijst (werkblad D1.22, stap 2). Kies een kleine.
+Kies de eerste uitbreiding van je lijst (werkblad D1.22, stap 2), en liefst een kleine.
 
 | | Het programma … | Test: wat typ ik? | Verwacht |
 | --- | --- | --- | --- |
@@ -76,11 +62,11 @@ Afgetekend: ............
 
 ## Stap 5: test het programma van een ander tweetal
 
-Jij bent nu de tester. Je krijgt de eisenlijst van de makers, maar geen uitleg. Kijk niet in de code.
+Jij bent nu de tester. Je krijgt de eisenlijst van de makers, maar geen uitleg. Kijk niet in de code. Een bruikbare **melding** heeft drie delen: wat je deed, wat je verwachtte en wat er gebeurde.
 
-- Probeer elke eis van hun lijst.
-- Typ daarna wat zij niet bedoeld hebben: niets, een letter waar een getal moet, een heel groot getal, een naam met een hoofdletter op een andere plek.
-- Schrijf minstens twee meldingen (vwo: drie). Minstens één gaat over iets wat goed werkt.
+1. Probeer elke eis van hun lijst.
+2. Typ daarna wat zij niet bedoeld hebben: niets, een letter waar een getal moet, een heel groot getal, een naam met een hoofdletter op een andere plek.
+3. Schrijf minstens twee meldingen (vwo: drie). Minstens één gaat over iets wat goed werkt.
 
 Ik test het programma van: ............................................................
 
@@ -90,11 +76,11 @@ Ik test het programma van: .....................................................
 | | | |
 | | | |
 
-Na het testen splitsen jullie je. Eén van jullie blijft zitten en leest de meldingen voor aan de maker die terugkomt. De ander gaat terug naar jullie eigen programma en schrijft bij stap 6 op wat jullie testers vonden.
+Na het testen gaan jullie uit elkaar. De een blijft zitten en leest de meldingen voor aan een van de makers. De ander gaat terug naar jullie eigen programma, hoort daar wat jullie testers vonden en schrijft het bij stap 6.
 
 ## Stap 6: wat de testers bij ons vonden
 
-Schrijf op welke meldingen jullie hebben gekregen, en kies wat je ermee doet: herstellen, er een uitbreiding van maken, of laten (schrijf dan op waarom).
+Schrijf de meldingen op die jullie kregen. Kies bij elke melding: herstellen, er een uitbreiding van maken, of laten (schrijf dan op waarom).
 
 | melding van de testers | wat doen we ermee? |
 | --- | --- |
@@ -104,19 +90,19 @@ Schrijf op welke meldingen jullie hebben gekregen, en kies wat je ermee doet: he
 
 ## Stap 7: opknappen
 
-Loop de vijf vragen na. Verander één ding tegelijk en doe daarna je tests opnieuw. Zet een kruisje als het in orde is.
+**Opknappen** verandert de code, niet de uitvoer. Loop de vijf vragen van D1.20 na. Verander één ding tegelijk en doe daarna je tests opnieuw. Zet een kruisje als het in orde is.
 
-| vraag | in orde | dit hebben we veranderd |
+| de vijf vragen | in orde | dit hebben we veranderd |
 | --- | --- | --- |
-| 1 namen | | |
-| 2 constanten | | |
-| 3 één zin boven elke functie | | |
-| 4 volgorde en witregels | | |
-| 5 de uitvoer is gelijk gebleven: alle tests opnieuw gedaan | | |
+| 1. Kan ik bij elke naam zeggen wat het is, zonder de rest te lezen? | | |
+| 2. Staat elk getal met een betekenis bovenaan als constante? | | |
+| 3. Staat boven elke functie één zin die zegt wat hij doet? | | |
+| 4. Is de volgorde `import`, constanten, functies, hoofdprogramma, met witregels? | | |
+| 5. Geeft het programma nog dezelfde uitvoer? Alle tests opnieuw gedaan? | | |
 
-Haal ook weg wat alleen voor het testen was: de testregels met `print`. De proefgegevens mogen blijven als je programma zonder niets kan laten zien; zet er dan een regel commentaar boven.
+Haal ook de testregels met `print` weg. De proefgegevens mogen blijven als je programma zonder gegevens niets kan laten zien; zet er dan een regel commentaar boven.
 
-## Hulpkaart: gegevens bewaren in een bestand
+## Gegevens bewaren in een bestand
 
 **Een lijst met teksten** (havo en vwo, D1.18): elke tekst op een eigen regel.
 
@@ -164,4 +150,6 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 ## Huiswerk
 
-Verwerk de meldingen en maak het opknappen af (stap 6 en 7). Vwo: bouw de tweede uitbreiding, in dezelfde vier stappen. Kijk met de tabel "basiseisen" van D1.22 of je programma aan alle basiseisen voldoet. Stuur het programma naar je partner als je iets verandert.
+Verwerk de meldingen en maak het opknappen af (stap 6 en 7). Kijk met de basiseisen van D1.22 of je programma aan alles voldoet. Verander je iets, stuur het programma dan naar je partner.
+
+Vwo: bouw ook de tweede uitbreiding, in dezelfde vier stappen.

@@ -17,7 +17,7 @@
         "uitleg": "Het bedrag dat op een rekening staat."
       }
     ],
-    "intro": "In plaats van dat het hele programma aan elk gegeven kan komen, kun je gegevens in een object stoppen. Een bericht aan het object zegt wat er moet gebeuren, en het object beslist zelf of dat mag. Je ziet drie rekeningkaarten, elk met een eigen saldo. Elke keer gaat er één bericht naar één kaart, zoals storten of opnemen. Klik op **Volgende** en voorspel eerst wat de kaart doet.",
+    "intro": "Hier zie je drie rekeningkaarten, elk met een eigen saldo. Steeds gaat er één bericht naar één kaart, zoals storten of opnemen, en de kaart beslist zelf of dat mag. Klik op **Volgende** en voorspel eerst wat de kaart doet.",
     "onderschriften": [
       "Drie rekeningkaarten: sam met saldo 100, noor met 20 en daan met 0. Elk bericht gaat naar één kaart, en die kaart beslist zelf wat er met zijn saldo gebeurt.",
       "sam.storten(30): het bericht storten gaat naar de kaart van sam. Zijn saldo wordt 100 + 30 = 130.",
@@ -31,15 +31,15 @@
         "antwoord": "130."
       },
       {
-        "vraag": "Noor heeft saldo 20 en krijgt `noor.opnemen(50)`. Wat gebeurt er en waarom?",
-        "antwoord": "De kaart weigert: 50 is meer dan 20. Het saldo blijft 20. De kaart beschermt zijn eigen gegevens."
+        "vraag": "Noor heeft saldo 20 en krijgt `noor.opnemen(50)`. Wat doet de kaart?",
+        "antwoord": "Ze weigert, want 50 is meer dan 20. Het saldo blijft 20: de kaart beschermt haar eigen gegevens."
       },
       {
-        "vraag": "Daarna krijgt Noor `opnemen(15)`. En Sam krijgt `opnemen(130)`, precies zijn saldo. Wat worden de saldo's?",
+        "vraag": "Daarna krijgt Noor `opnemen(15)` en Sam `opnemen(130)`, precies zijn saldo. Wat worden de saldo's?",
         "antwoord": "Noor wordt 5, Sam wordt 0. Opnemen van precies het saldo mag, want 130 is niet meer dan 130."
       },
       {
-        "vraag": "Welke kaart verandert nooit? Wat zegt dat over berichten?",
+        "vraag": "Welke kaart verandert nooit?",
         "antwoord": "Daan, met saldo 0: er gaat geen bericht naartoe. Een bericht gaat naar één kaart, en alleen die kaart kan veranderen."
       }
     ],
@@ -72,10 +72,10 @@
         "uitleg": "De naam in de klasse voor het object waar je op dat moment mee werkt. Python vult het zelf in."
       }
     ],
-    "intro": "Een klasse is een mal, en een object is een kaart die met die mal is gemaakt. Elke kaart heeft eigen gegevens, de attributen. Links staat de code, rechts staan de objecten als kaarten. Klik op **Volgende** om te zien hoe `Rekening(\"Sam\", 100)` een lege kaart maakt en door `__init__` laat vullen.",
+    "intro": "Een klasse is een mal, en een object is een kaart die met die mal is gemaakt, met eigen gegevens: de attributen. Links staat de code, rechts staan de objecten als kaarten. Klik op **Volgende** om te zien hoe `Rekening(\"Sam\", 100)` een lege kaart maakt en door `__init__` laat vullen.",
     "opdrachten": [
       {
-        "vraag": "Klik tot de eerste kaart er is. Welke attributen heeft hij op dat moment, en welke komen er daarna bij?",
+        "vraag": "Klik tot de eerste kaart er is. Welke attributen komen er door `__init__` op?",
         "antwoord": "Eerst is de kaart leeg. Daarna zet `__init__` er eigenaar (\"Sam\") en saldo (100) op."
       },
       {
@@ -83,7 +83,7 @@
         "antwoord": "De eerste, self, vult Python zelf in: het is de nieuwe kaart. Daarna volgen eigenaar en saldo."
       },
       {
-        "vraag": "Hoeveel kaarten zijn er aan het eind, en wat zijn hun saldo's?",
+        "vraag": "Hoeveel kaarten zijn er aan het eind?",
         "antwoord": "Twee: sam met 100 en noor met 20. Eén mal, twee kaarten met elk eigen waarden."
       },
       {
@@ -91,7 +91,7 @@
         "antwoord": "20: eerst het object, dan een punt, dan de naam van het attribuut."
       }
     ],
-    "kern": "Een klasse is een mal. Elke keer dat je hem aanroept, maakt Python een nieuwe kaart en vult `__init__` die met eigen gegevens."
+    "kern": "Een klasse is een mal. Elke keer dat je hem aanroept, maakt Python een nieuwe kaart, en `__init__` vult die met eigen gegevens."
   },
   {
     "component": "ObjectSpoor",
@@ -194,15 +194,15 @@
         "uitleg": "De naam in de methode voor het object waar je hem op aanroept. Wat voor de punt staat, wordt self. Python vult het zelf in."
       }
     ],
-    "intro": "Een methode werkt altijd op één object: het object voor de punt. In de methode heet dat object `self`. Links staat de code, rechts staan de kaarten van twee rekeningen. Klik op **Volgende** en let op het gele kaartje **self**: aan welke kaart hangt het als `sam.storten(30)` wordt aangeroepen?",
+    "intro": "Een methode werkt altijd op één object: het object voor de punt, dat in de methode `self` heet. Links staat de code, rechts staan de kaarten van twee rekeningen. Klik op **Volgende** en let op aan welke kaart het gele kaartje **self** hangt.",
     "opdrachten": [
       {
         "vraag": "Bij `sam.storten(30)` staat er één getal tussen de haakjes, terwijl `storten` twee parameters heeft. Welke kaart krijgt self?",
         "antwoord": "De kaart van sam: wat voor de punt staat, wordt self. Python vult self zelf in."
       },
       {
-        "vraag": "Wat gebeurt er met het saldo van sam en van noor?",
-        "antwoord": "Het saldo van sam wordt 100 + 30 = 130. Het saldo van noor blijft 20."
+        "vraag": "Wat gebeurt er met het saldo van noor?",
+        "antwoord": "Niets: het blijft 20. Alleen het saldo van sam verandert, naar 100 + 30 = 130."
       },
       {
         "vraag": "Wat verdwijnt als de methode klaar is, en wat blijft?",
@@ -354,11 +354,11 @@
         "uitleg": "Het commando waarmee een functie een uitkomst teruggeeft aan de plek waar hij werd aangeroepen."
       }
     ],
-    "intro": "Het object kan zelf controleren of een opdracht mag. De methode `opnemen` kijkt naar het saldo van het object en beslist: lukt het of niet? Ze geeft **True** terug als het lukt en **False** als het niet mag. Links staat de code, rechts de kaart van een rekening. Klik op **Volgende** en let op wat er op de kaart gebeurt bij elke aanroep, en wat de methode teruggeeft.",
+    "intro": "De methode `opnemen` kijkt naar het saldo van het object en beslist zelf of een opname mag. Ze geeft **True** terug als het lukt en **False** als het niet mag. Klik op **Volgende** en let op de kaart en op wat de methode teruggeeft.",
     "opdrachten": [
       {
-        "vraag": "Noor heeft saldo 20. Wat geeft `noor.opnemen(50)` terug, en wat verandert er op de kaart?",
-        "antwoord": "False, en er verandert niets: 50 is meer dan 20. Het saldo blijft 20."
+        "vraag": "Noor heeft saldo 20. Wat geeft `noor.opnemen(50)` terug?",
+        "antwoord": "False, want 50 is meer dan 20. Er verandert niets: het saldo blijft 20."
       },
       {
         "vraag": "Wat doet `noor.opnemen(15)`?",
@@ -369,7 +369,7 @@
         "antwoord": "False, True en 5."
       },
       {
-        "vraag": "Hoeft het programma buiten de klasse de regel dat je niet meer opneemt dan je saldo te kennen?",
+        "vraag": "Moet het programma buiten de klasse weten dat je niet meer mag opnemen dan je saldo?",
         "antwoord": "Nee. De regel zit in de methode van het object. Het programma stuurt alleen het bericht."
       }
     ],

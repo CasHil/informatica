@@ -3,7 +3,7 @@
     "component": "Hagelsteen",
     "slug": "het-3n-plus-1-programma",
     "titel": "Het 3n+1-programma",
-    "intro": "Soms zie je pas wat een programma doet als je het uitvoert. Dit korte programma neemt een getal. Is het even, dan deelt het door 2. Is het oneven, dan doet het keer 3 plus 1. Dat herhaalt het tot het getal 1 wordt. De lijn toont alle getallen die onderweg langskomen, tegen het aantal stappen. De gele stip is het hoogste getal. Klik op **Volgende** voor een nieuw startgetal.",
+    "intro": "Dit programma neemt een getal. Is het even, dan deelt het door 2; is het oneven, dan doet het keer 3 plus 1. Dat herhaalt het tot het getal 1 is. De lijn toont alle getallen onderweg, de gele stip het hoogste. Klik op **Volgende** voor een nieuw startgetal.",
     "props": {
       "starts": [
         6,
@@ -15,23 +15,23 @@
     },
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: kost startgetal 7 meer of minder stappen dan startgetal 6? Klik daarna.",
-        "antwoord": "Meer: 6 kost 8 stappen en 7 kost 16 stappen, terwijl 7 maar 1 groter is."
+        "vraag": "Kost startgetal 7 meer of minder stappen dan 6? Voorspel eerst en klik dan.",
+        "antwoord": "Meer: 6 kost 8 stappen en 7 kost er 16, terwijl 7 maar 1 groter is."
       },
       {
-        "vraag": "Klik naar 27. Hoeveel stappen kost het, en hoe hoog komt het getal?",
-        "antwoord": "111 stappen, en het getal stijgt tot 9232 voordat het naar 1 zakt. Dat is aan 27 zelf niet te zien."
+        "vraag": "Klik naar 27. Hoeveel stappen kost het?",
+        "antwoord": "111 stappen. Onderweg stijgt het getal tot 9232, en dat zie je niet aan 27."
       },
       {
-        "vraag": "Klik naar 97 en 871. Staat het aantal stappen in verhouding tot het startgetal?",
-        "antwoord": "Nee. 97 is bijna vier keer zo groot als 27, maar kost maar 7 stappen meer (118 tegen 111). 871 is negen keer zo groot als 97 en kost 178 stappen. Het aantal stappen springt onregelmatig, er is geen simpele formule."
+        "vraag": "Klik naar 97 en 871. Kost een groter getal altijd meer stappen?",
+        "antwoord": "Nee, niet naar verhouding. 97 kost 118 stappen, maar 7 meer dan 27. 871 kost er 178. Er is geen eenvoudige formule."
       },
       {
         "vraag": "Stopt dit programma voor elk startgetal?",
-        "antwoord": "Dat weet niemand. Voor elk getal dat men heeft geprobeerd, komt het bij 1 uit, maar niemand heeft bewezen dat het altijd zo is. Een korte regel kan dus al onvoorspelbaar zijn."
+        "antwoord": "Dat weet niemand. Bij elk getal dat iemand probeerde, kwam het bij 1 uit, maar niemand heeft bewezen dat het altijd zo is."
       }
     ],
-    "kern": "Een programma van twee regels kan zich onvoorspelbaar gedragen. Of het altijd stopt, kun je niet zomaar van tevoren zien.",
+    "kern": "Een programma van een paar regels kan zich onvoorspelbaar gedragen. Of het altijd stopt, zie je niet zomaar van tevoren.",
     "begrippen": [
       {
         "term": "Stap",
@@ -43,34 +43,34 @@
     "component": "Tegenspreker",
     "slug": "het-stopprobleem",
     "titel": "Het stopprobleem",
-    "intro": "Kan een computer van elk programma van tevoren zeggen of het ooit stopt of eeuwig doorgaat? Dit bewijs laat zien dat dat niet kan. Je neemt aan dat een programma `stopt` bestaat dat dit wel kan, en bouwt daarmee een programma `dwars` dat `stopt` tegenspreekt. Je vraagt dan wat `stopt` zegt over `dwars(dwars)`. Klik op **Volgende** en volg beide mogelijke antwoorden, links ja en rechts nee.",
+    "intro": "Kan een programma van elk ander programma zeggen of het ooit stopt? Neem aan dat zo'n programma `stopt` bestaat, en bouw daarmee `dwars`, dat precies het tegenovergestelde doet. Klik op **Volgende** en volg beide antwoorden op de vraag of `dwars(dwars)` stopt: links ja, rechts nee.",
     "opdrachten": [
       {
-        "vraag": "Klik naar het ja-antwoord. Wat volgt er voor `dwars(dwars)`, en waarom is dat een probleem?",
-        "antwoord": "`dwars` voert de lus uit en gaat eeuwig door. Maar `stopt` zei dat hij stopt: een tegenspraak."
+        "vraag": "Klik naar het antwoord ja. Wat doet `dwars(dwars)` dan?",
+        "antwoord": "`dwars` gaat de lus in en gaat eeuwig door. Maar `stopt` zei dat hij stopt: een tegenspraak."
       },
       {
-        "vraag": "Klik naar het nee-antwoord. Wat volgt er nu voor `dwars(dwars)`?",
+        "vraag": "Klik naar het antwoord nee. Wat doet `dwars(dwars)` nu?",
         "antwoord": "`dwars` slaat de lus over en stopt meteen. Maar `stopt` zei dat hij eeuwig doorgaat: weer een tegenspraak."
       },
       {
-        "vraag": "Er zijn maar twee antwoorden en allebei lopen ze fout. Wat betekent dat voor `stopt`?",
-        "antwoord": "Zo'n programma kan niet bestaan. Het is niet dat niemand het nog heeft gevonden: het kan logisch niet."
+        "vraag": "Beide antwoorden lopen fout. Wat betekent dat voor `stopt`?",
+        "antwoord": "Zo'n programma kan niet bestaan. Niet omdat niemand het al gevonden heeft, maar omdat het logisch niet kan."
       },
       {
-        "vraag": "Waarom lukt dit bewijs niet als je `dwars` een ander programma als invoer geeft?",
-        "antwoord": "Dan is er geen tegenspraak: `stopt` kan gewoon een goed antwoord geven. De tegenspraak ontstaat alleen doordat `dwars` zichzelf als invoer krijgt en het tegenovergestelde doet van wat `stopt` zegt."
+        "vraag": "Waarom moet `dwars` zichzelf als invoer krijgen?",
+        "antwoord": "Bij een ander programma kan `stopt` gewoon goed antwoorden. De tegenspraak ontstaat alleen als `dwars` over zichzelf gaat en het tegenovergestelde doet van wat `stopt` zegt."
       }
     ],
-    "kern": "Als `stopt` zou bestaan, kun je een programma bouwen dat het tegenspreekt, wat je ook antwoordt. Daarom bestaat er geen programma dat van elk programma kan zeggen of het stopt.",
+    "kern": "Als `stopt` zou bestaan, kun je een programma bouwen dat hem altijd tegenspreekt. Daarom bestaat er geen programma dat van elk programma zegt of het stopt.",
     "begrippen": [
       {
         "term": "stopt",
-        "uitleg": "Een denkbeeldig programma dat van elk programma zegt: ja, dit stopt, of nee, dit gaat eeuwig door. Het bewijs laat zien dat het niet kan bestaan."
+        "uitleg": "Een programma dat van elk programma zou zeggen: ja, dit stopt, of nee, dit gaat eeuwig door. Het bewijs laat zien dat het niet kan bestaan."
       },
       {
         "term": "dwars",
-        "uitleg": "Een programma dat `stopt` gebruikt en dan het tegenovergestelde doet. Zegt `stopt` dat een programma stopt, dan gaat `dwars` eeuwig door in een lus. Zegt `stopt` dat het eeuwig doorgaat, dan stopt `dwars` meteen."
+        "uitleg": "Een programma dat `stopt` vraagt wat er gebeurt, en dan het tegenovergestelde doet: bij ja gaat het eeuwig door, bij nee stopt het meteen."
       },
       {
         "term": "Programma als invoer",
@@ -98,39 +98,39 @@
     "slug": "stopt-hij-wel",
     "titel": "Stoppen of eindeloos doorgaan",
     "stappen": 12,
-    "intro": "Een Turingmachine is een eenvoudig denkbeeldig rekenmachientje: hij leest een lint met symbolen, kijkt in een tabel met regels wat hij moet doen, schrijft iets, gaat een vakje opzij en neemt een nieuwe toestand aan. Dezelfde machine kan bij de ene invoer netjes stoppen en bij een andere eeuwig doorgaan. Hier krijgt één machine met vier regels twee invoeren, A en B. Klik op **Volgende** en volg beide linten stap voor stap.",
+    "intro": "Eén Turingmachine met vier regels krijgt twee invoeren, A en B. Bij de ene stopt hij, bij de andere gaat hij eeuwig door. Klik op **Volgende** en volg beide banden stap voor stap.",
     "begrippen": [
       {
-        "term": "Lint",
-        "uitleg": "De rij vakjes waarop de machine leest en schrijft. In elk vakje staat een symbool, bijvoorbeeld 1, 0 of leeg."
+        "term": "Band",
+        "uitleg": "De rij vakjes waarop de machine leest en schrijft. In elk vakje staat een symbool: 1, 0 of leeg."
       },
       {
         "term": "Toestand",
-        "uitleg": "Wat de machine onthoudt van wat hij net deed. De regels kijken zowel naar het symbool als naar de toestand."
+        "uitleg": "Wat de machine onthoudt tussen twee stappen. Welke regel hij gebruikt, hangt af van de toestand en het symbool onder de kop."
       },
       {
-        "term": "Stopt",
-        "uitleg": "De machine komt in de toestand stop en doet niets meer. Dat heet ook wel dat het programma ophoudt."
+        "term": "Stoppen",
+        "uitleg": "De machine komt in de toestand stop en doet niets meer."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: stopt machine A, en na hoeveel stappen? Kijk welke regel hij telkens gebruikt.",
-        "antwoord": "Ja, na 4 stappen. Drie keer een 1 (naar rechts), dan een leeg vakje: stop."
+        "vraag": "Stopt de machine bij invoer A? Voorspel eerst, en tel dan de stappen.",
+        "antwoord": "Ja, na 4 stappen: drie keer een 1 (naar rechts), dan een leeg vakje en stop."
       },
       {
-        "vraag": "Waarom stopt machine B niet? Welke twee regels blijven elkaar afwisselen?",
-        "antwoord": "Op de 0 gaat de machine terug naar links (toestand terug). Op de 1 daar gaat hij naar rechts en staat weer op de 0. Die twee regels herhalen eindeloos."
+        "vraag": "Welke twee regels wisselen elkaar steeds af bij invoer B?",
+        "antwoord": "Op de 0 gaat de machine naar links, in de toestand terug. Op de 1 daar gaat hij weer naar rechts en staat hij weer op de 0. Zo blijft het eeuwig doorgaan."
       },
       {
-        "vraag": "Na 12 stappen is machine B nog bezig. Kun je daaraan zien dat hij nooit meer stopt?",
-        "antwoord": "Niet zeker uit alleen kijken: misschien stopt hij bij stap 13. Hier zie je het wel omdat dezelfde situatie steeds terugkomt, maar dat patroon vinden lukt niet voor elk programma."
+        "vraag": "Na 12 stappen is de machine bij B nog bezig. Weet je daardoor zeker dat hij nooit stopt?",
+        "antwoord": "Niet door alleen te wachten: misschien stopt hij bij stap 13. Hier zie je dat dezelfde situatie steeds terugkomt, maar zo'n patroon vind je niet bij elk programma."
       },
       {
-        "vraag": "Zou een programma kunnen bestaan dat van elke machine en invoer vooraf zegt of hij stopt?",
-        "antwoord": "Nee: dat bewijst het stopprobleem. Voor deze kleine machine lukt het wel, maar niet in het algemeen."
+        "vraag": "Kan er een programma bestaan dat van elke machine en invoer zegt of hij stopt?",
+        "antwoord": "Nee, dat bewijst het stopprobleem. Bij deze kleine machine lukt het wel, maar niet bij elke machine."
       }
     ],
-    "kern": "Dezelfde machine kan bij de ene invoer stoppen en bij de andere eeuwig doorgaan. Alleen een machine uitvoeren vertelt je niet altijd of hij stopt."
+    "kern": "Dezelfde machine kan bij de ene invoer stoppen en bij de andere eeuwig doorgaan. Door alleen te wachten weet je niet altijd of hij stopt."
   }
 ]

@@ -14,7 +14,6 @@ Ethiek van beïnvloeden
 <!--
 Les UX1.6 (alleen vwo). Vorige les in het thema: UX1.5 Een bestaande app ontleden. Volgende: UX2.1 (hv-lessen).
 Klaarleggen: wisbordjes en stiften, werkblad UX1.6 (één per leerling), exit-tickets. Geen computer nodig.
-Alle apps, winkels en personen in de les zijn verzonnen (Dommel, Leerlijn, Kletsnet, Klikkoop, Fitrun, Klipklap).
 -->
 
 ---
@@ -43,7 +42,7 @@ layout: statement
 Ik laat vijf ontwerpen zien. Schrijf per ontwerp J of N.
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Alle apps zijn verzonnen. Werkvorm: bij elk ontwerp laat ik eerst het scherm zien. Ik vraag: "Stel, de maker zegt tegen de gebruiker hardop wat hij met dit ontwerp wil. Werkt het ontwerp dan nog?" Iedereen schrijft J of N op werkblad opdracht 1 en houdt het bordje op mijn teken tegelijk omhoog. Pas dan laat ik zien wat de maker zegt.
+ONTDEKKEN (0:03 tot 0:04). Werkvorm: bij elk ontwerp laat ik eerst het scherm zien. Ik vraag: "Stel, de maker zegt tegen de gebruiker hardop wat hij met dit ontwerp wil. Werkt het ontwerp dan nog?" Iedereen schrijft J of N op werkblad opdracht 1 en houdt het bordje op mijn teken tegelijk omhoog. Pas dan laat ik zien wat de maker zegt.
 Ik zeg nog niets over overtuigen of manipuleren.
 -->
 
@@ -250,7 +249,7 @@ Je wilt de pagina verlaten. Er staat: "Wacht! Wil je 10% korting? Ja, geef korti
 </Stagger>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34), doel 2. Werkblad opdracht 2. Pop-up van Klikkoop (verzonnen).
+BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34), doel 2. Werkblad opdracht 2. Pop-up van Klikkoop.
 Klik 1, ik doe: toets 1: hardop zakt ("ik laat je dom voelen als je nee zegt"). Toets 2: de korting helpt de gebruiker: slaagt.
 Klik 2, wij doen: toets 3: nee zeggen kost schaamte: zakt. Oordeel: twee zakken, manipuleren.
 Bij klik 3 doet de klas het alleen: iedereen schrijft op het wisbordje één zin die het doel (de klant blijft) houdt en de toetsen laat slagen. Op mijn teken gaan alle bordjes tegelijk omhoog.
@@ -291,10 +290,10 @@ Heeft minder dan 80% het goed, dan doe ik slide 15 opnieuw, met de vraag "wie he
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 3a, 3b, 3c en 4
-- Verdieping: opdracht 3b, 3c en 5
+- Basis: opdracht 3 en 4
+- Verdieping: opdracht 3b tot en met 3d, en 5
 - De eerste twee minuten geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -306,8 +305,8 @@ Opdracht 2c nog niet af? Maak die eerst af. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2c klassikaal en kort het zelfstandig werken in. Geen computer nodig; pen en werkblad.
-Ik zeg de zes punten: wat (de route; eerst 2c afmaken), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 alvast beginnen). Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 2c.
-Basis: lezen 1 minuut, 3a 1, 3b 2, 3c 2, opdracht 4 3 minuten = 9. Verdieping: lezen 1, 3b 2, 3c 2, opdracht 5a en 5b 4 minuten = 9. Rest en opdracht 6 zijn huiswerk (basis ongeveer 8 minuten, verdieping ongeveer 12).
+Ik zeg de zes punten: wat (de route; eerst 2c afmaken), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 alvast beginnen). Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 2c.
+Basis: lezen 1 minuut, 3a 1, 3b 2, 3c 2 (met 3d), opdracht 4 3 minuten = 9. Verdieping: lezen 1, 3b 2, 3c 2, opdracht 5a en 5b 4 minuten = 9. Rest en opdracht 6 zijn huiswerk (basis ongeveer 8 minuten, verdieping ongeveer 12).
 Ik loop rond en begin bij wie bij controle 3 of 4 twijfelde. Bij basis vraag ik: "Hoe controleer je dat je herontwerp geen nieuwe truc is?" Bij verdieping vraag ik: "Welke lens geeft het andere antwoord?"
 -->
 
@@ -323,7 +322,7 @@ Spaarpot verstopt "Account verwijderen" achter vijf menu's. Bij elke stap staat:
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Het ontwerp bij vraag 1 (verzonnen app Spaarpot): "Account verwijderen" staat verstopt achter vijf menu's, en bij elke stap vraagt de app "Weet je het zeker? Je verliest je spaardoelen." Volledige vragen: 1 Toets dit met de drie toetsen en geef het oordeel (doel 1). 2 Herontwerp het in één zin, zo dat de maker het doel (gebruikers houden) bijna houdt en de toetsen slagen (doel 2). 3 Dommel Slot staat standaard aan, voor eigen bestwil. Wie bepaalt wat goed is voor jou? Gebruik een lens uit F3.3 (doel 3). 4 Wat snap je nog niet helemaal?
+EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Het ontwerp bij vraag 1 (de app Spaarpot): "Account verwijderen" staat verstopt achter vijf menu's, en bij elke stap vraagt de app "Weet je het zeker? Je verliest je spaardoelen." Volledige vragen: 1 Toets dit met de drie toetsen en geef het oordeel (doel 1). 2 Herontwerp het in één zin, zo dat de maker het doel (gebruikers houden) bijna houdt en de toetsen slagen (doel 2). 3 Dommel Slot staat standaard aan, voor eigen bestwil. Wie bepaalt wat goed is voor jou? Gebruik een lens uit F3.3 (doel 3). 4 Wat snap je nog niet helemaal?
 Antwoorden: 1 hardop zakt (rekent erop dat je opgeeft), mijn doel zakt (jij wilde weg), uitweg zakt (vijf menu's), dus manipuleren. 2 bijvoorbeeld "Account verwijderen staat bij Instellingen, één bevestiging met wat je verliest." 3 de maker bepaalt het doel in jouw plaats; een lens met een reden, bijvoorbeeld rechten: jij beslist over je telefoon.
 Na de les noteer ik per antwoord het percentage. Bij vraag 2 kijk ik of de zin een eerlijke zin is zonder nieuwe truc.
 -->

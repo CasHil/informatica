@@ -56,9 +56,9 @@ Let op de randgevallen: Sam neemt precies zijn saldo op (150 is niet groter dan 
 
 ## Opdracht 3
 
-**a.** (T1) `UnboundLocalError: cannot access local variable 'saldo' where it is not associated with a value`. In een methode is `saldo` zonder `self.` een gewone naam in het kader van de methode. Die naam heeft nog geen waarde. Het saldo van het object is het attribuut `self.saldo`. Goed: `self.saldo = self.saldo + bedrag`.
+**a.** (T1) De foutmelding is `UnboundLocalError: cannot access local variable 'saldo' where it is not associated with a value`. In een methode is `saldo` zonder `self.` een gewone naam in het kader van de methode. Die naam heeft nog geen waarde. Het saldo van het object is het attribuut `self.saldo`. Goed: `self.saldo = self.saldo + bedrag`.
 
-**b.** (T1) `TypeError: Rekening.storten() takes 1 positional argument but 2 were given`. Python geeft twee waarden mee: het object voor de punt (`sam`) en 30. De methode heeft maar één parameter, `bedrag`. Goed: `def storten(self, bedrag):`.
+**b.** (T1) De foutmelding is `TypeError: Rekening.storten() takes 1 positional argument but 2 were given`. Python geeft twee waarden mee: het object voor de punt (`sam`) en 30. De methode heeft maar één parameter, `bedrag`. Goed: `def storten(self, bedrag):`.
 
 **c.** (T2) Neem een rekening met saldo 20 en `opnemen(20)`. Het hoort te lukken: je neemt precies je saldo op, `True`, saldo 0. Met `>=` wordt het geweigerd: `False`, en het saldo blijft 20. Het is een randgeval: de grens zelf.
 

@@ -12,195 +12,176 @@
 | **Volgende les** | geen: dit is de laatste les van het thema Computerarchitectuur |
 | **Voorkennis** | de oefenmachine, de instructiekaart, een programma schrijven met geheugenplan, tijdelijke cel en spoortabel (K3.1, K3.2: [lesplan K3.2](../../K3-machinetaal/K3.2-programmeren-in-machinetaal/lesplan.md)); de drie vragen grens, werk en instructies, en de afweging tussen instructies, cellen en chip (K4.1: [lesplan](../K4.1-waarom-chips-verschillen/lesplan.md)); waarheidstabellen, formules en de poorten AND, OR, NOT en XOR (K1.1, K1.2, K2.1, K2.2), de volledige opteller (K2.2) en de rekeneenheid (K2.4); gewone gevallen, randgevallen en een test vooraf opschrijven (D2.3); een functie met `if` schrijven en een `for`-lus gebruiken (D1.5, D1.8, D1.10) |
 
-**Aansluiting op de buren.** K1 en K2 zijn gelezen. De leerling kent AND, OR, NOT en XOR (K1.1, K2.1, K2.2), schrijft formules met hoofdletters (`(A AND B) OR C`), kan een schakeling doorrekenen en kent de halve en de volledige opteller met `Oin` en `Ouit` (K2.2) en de rekeneenheid (K2.4). Poorten staan in K2 als blokjes met de naam erin of met hun vorm; beide mogen op het schema. In de Python-controle gebruikt K2 de operatoren `&`, `|` en `^`; het sjabloon hier schrijft de poorten uit als functies (`AND`, `OR`, `NOT`, `XOR`), zodat het schema regel voor regel terug te vinden is. **Nieuw in deze les:** de **diepte** van een schakeling (het grootste aantal poorten dat een signaal achter elkaar passeert); K2 telt alleen poorten. Ik leg het woord één keer uit bij slide 10 en het staat op het werkblad. Voor twee getallen van twee bits heten de ingangen hier P1 P0 en Q1 Q0 (niet A en B, om niet te botsen met de opdrachtcodes A1, A2, A3). K3.1, K3.2 en K4.1 zijn gelezen en worden gebruikt zoals ze gebouwd zijn: de instructie `MAAL` heeft hier opcode 10, net als in K3.1. K3.3 en K4.3 (alleen vwo) zijn niet nodig. Welke simulator de school gebruikt, weet ik niet: het schema mag op papier. Het thema loopt hier af; er is geen volgende les.
+**Een eindopdracht.** Deze les is de start: de opdracht, het beoordelingsmodel, een voorbeeld van een test, en een plan dat je aftekent (mijlpaal 1). Het meeste werk gebeurt thuis. Het beoordelingsmodel met de niveaus staat in de [antwoorden](antwoorden.md); hoe zwaar het cijfer meetelt, staat in het PTA van de school.
 
-**Dit is een eindopdracht, en de tijdsverdeling wijkt af van het lesmodel.** De les zelf is een startles van 50 minuten: de opdracht, het beoordelingsmodel, een voorbeeld van een test en een plan dat ik aftekenen (mijlpaal 1), en het begin van het ontwerp. Het meeste werk gebeurt thuis. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat heb ik niet kunnen nakijken. Het beoordelingsmodel met de niveaus en het cijfer staat in de [antwoorden](antwoorden.md).
+**Nieuw woord:** de **diepte** van een schakeling, het grootste aantal poorten dat een signaal achter elkaar passeert. Leg het één keer uit op slide 10. De ingangen van twee getallen van twee bits heten P1 P0 en Q1 Q0, zodat ze niet botsen met de codes A1 tot en met A3.
 
 ## Leerdoelen
 
-Aan het eind van deze les kan de leerling:
+Aan het eind van de les kan de leerling:
 
-1. **noemen** waarop de eindopdracht wordt beoordeeld, en welke onderdelen het zwaarst tellen (onthouden). Je laat het zien door te zeggen welk onderdeel het zwaarst telt en hoeveel punten dat geeft;
-2. een opdracht **kiezen** (een schakeling of een machinetaalprogramma) en een plan maken met twee versies, mijlpalen en uren dat in de beschikbare tijd past (toepassen). Je laat het zien door een planblad in te vullen met de vier regels: opdracht, test vooraf, twee versies en uren;
-3. vooraf **opschrijven** wat hij test: bij een schakeling de volledige waarheidstabel, bij een programma testwaarden met zelf uitgerekende uitkomsten en een randgeval (toepassen). Je laat het zien door bij je eigen opdracht de eerste test met verwachte uitkomst op te schrijven.
+1. **noemen** waarop de eindopdracht beoordeeld wordt en welk onderdeel het zwaarst telt (onthouden). Je laat het zien door dat onderdeel en de punten te noemen.
+2. een opdracht **kiezen** en een plan maken met twee versies, mijlpalen en uren (toepassen). Je laat het zien met een ingevuld planblad.
+3. vooraf **opschrijven** wat je test: bij een schakeling de hele waarheidstabel, bij een programma testwaarden met zelf uitgerekende uitkomsten en een randgeval (toepassen). Je laat het zien met de eerste test van je eigen opdracht.
 
-Waarom dit ertoe doet: een ontwerp is pas af als iemand kan zien dat het klopt en waarom het zo is gemaakt. Wie vooraf opschrijft wat hij test, weet wanneer hij klaar is. En de afweging tussen twee versies (poorten, instructies, cellen) is hetzelfde type vraag als waarom chips verschillen (K4.1).
-
-De doelen komen op slide 5, na de vergelijking van twee verantwoordingen: de klas heeft dan zelf gezien wat een goede verantwoording heeft. De slide toont per doel het werkwoord en het criterium.
+De doelen komen pas op slide 5: de klas ziet eerst zelf wat een goede verantwoording heeft.
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over 910, wisbordjes | Schrijft een letter, steekt op |
-| 0:03 | Ontdekken | 3, 4 | Twee verantwoordingen van dezelfde schakeling | Opdracht 1 in tweetallen: wat kan een lezer controleren? |
-| 0:10 | Leerdoelen | 5 | Benoemt de doelen en het waarom | Luistert |
-| 0:11 | Uitleg stap 1 + controle 1 | 6, 7 | De zes opdrachten; wisbordvraag over de tabel | Schrijft, steekt op |
-| 0:15 | Uitleg stap 2 + controle 2 | 8, 9 | Het beoordelingsmodel in zeven onderdelen; wisbordvraag | Schrijft, steekt op |
-| 0:20 | Voordoen + controle 3 | 10, 11, 12 | Test elke rij van meerderheid van drie; het plan; wisbordvraag over testwaarden | Voorspelt, schrijft, steekt op |
-| 0:27 | Begeleide inoefening + controle 4 | 13, 14 | Schrijf en toon: opdracht en eerste test; de mijlpalen | Kiest, schrijft, toont; vult data in |
-| 0:33 | Zelfstandig werken | 15 | Loopt rond, tekent mijlpaal 1 af | Planblad, test vooraf, begin ontwerp |
-| 0:45 | Afsluiting | 16, 17 | Exit-ticket, terugblik op het thema | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag: er komt 910 op het scherm | Schrijft een letter op |
+| 0:03 | Ontdekken | 3 en 4 | Toont twee verantwoordingen | Werkblad opdracht 1 in tweetallen |
+| 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
+| 0:11 | Uitleg: de opdrachten | 6 en 7 | Toont de zes opdrachten, wisbordvraag | Schrijft een letter op |
+| 0:15 | Uitleg: de beoordeling | 8 en 9 | Toont de zeven onderdelen, wisbordvraag | Schrijft een letter op |
+| 0:20 | Voordoen | 10 tot 12 | Test meerderheid van drie rij voor rij, toont een plan | Voorspelt de uitgang |
+| 0:27 | Begeleide inoefening | 13 en 14 | Laat een opdracht en een eerste test kiezen, noemt de mijlpalen | Schrijft op het wisbordje |
+| 0:33 | Zelfstandig werken | 15 | Loopt rond, tekent mijlpaal 1 af | Planblad, test vooraf, versie 1 |
+| 0:45 | Afsluiting | 16 en 17 | Exit-ticket, terugblik op het thema | Vult het briefje in |
 
-De tijden tellen op tot 50 minuten: 3 + 7 + 1 + 4 + 5 + 7 + 6 + 12 + 5 = 50.
+Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, en de klas voorspelt bij elke klik.
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, met een gok van de klas bij elke klik.
-
-**Loopt de les uit:** de uitleg van het voorbeeld op slide 10 gaat sneller (alleen de rijen 011, 101 en 111 noemen; de rest klikken zonder hardop denken). Wie 0:33 niet haalt, krijgt het plan als huiswerk en tekent mijlpaal 1 de eerstvolgende ontmoeting af; ik blijf dan niet langer dan vijf minuten per leerling. Controle 2 en 3 en het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Noem op slide 10 alleen de rijen 011, 101 en 111 hardop en klik de rest door. Wie om 0:33 nog niet aan het plan begonnen is, maakt het thuis; teken mijlpaal 1 dan de volgende les af. Sla controle 2 en 3 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Eén ophaalvraag uit K3.2: op het scherm komt 910, je verwachtte 8. Wat doe je eerst? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 3 minuten.** Op het scherm komt 910, terwijl je 8 verwachtte. Wat doe je eerst? Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed antwoord: B (met de hand uitvoeren, kijken waar A afwijkt).
-- Wie A kiest, begint opnieuw zonder te weten wat er misging; de fout kan terugkomen.
-- Wie C kiest, geeft de machine de schuld; de machine deed precies wat er stond.
-- Wie D kiest, raadt.
-- Bij minder dan 80% goed: slide 13 van K3.2 nog eens (het hekje dat ontbrak).
-- Tweede vraag, mondeling, uit een eerdere unit (K2.1): "Wanneer is de uitgang van een AND-poort 1?" Goed antwoord: alleen als beide ingangen 1 zijn. Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Wie dit mist, rekent straks bij slide 10 niet goed mee; ik laat dan bij klik 4 de AND-poort van B en C nog eens aanwijzen.
-- Brugzin: "Vandaag begint je eindopdracht. Het gaat niet alleen om werken. Het gaat om kunnen laten zien dat het werkt."
+- Goed: B (met de hand uitvoeren en kijken waar A afwijkt).
+- A: begint opnieuw zonder te weten wat er misging.
+- C: geeft de machine de schuld.
+- D: raadt.
+
+Heeft minder dan 80% het goed, laat dan slide 13 van K3.2 nog eens zien. Vraag daarna mondeling: "Wanneer geeft een AND-poort een 1?" Alleen als beide ingangen 1 zijn (K2.1). Dat heb je nodig op slide 10.
 
 ## Uitleg in kleine stappen
 
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4 | Een goede verantwoording heeft getallen, een keuze en een reden (zelf ontdekt) | Geen beoordelingsmodel nog |
-| 1 | 6, 7 | Je kiest één van twee kanten en bouwt twee versies van hetzelfde ontwerp om ze te vergelijken | De volledige opdrachten (staan op het werkblad) |
-| 2 | 8, 9 | Het beoordelingsmodel: zeven onderdelen, honderd punten, niveau 0 tot en met 3 | De niveaubeschrijvingen (staan op het werkblad en in de antwoorden) |
-| 3 | 10, 11, 12 | Vooraf opschrijven wat je test, met uitkomsten die je zelf hebt uitgerekend, en het plan eromheen | Hoe je bouwt (dat is de thuisopdracht) |
+| 0 | 3 en 4 | Een goede verantwoording heeft getallen, een keuze en een reden | Het beoordelingsmodel |
+| 1 | 6 en 7 | Je kiest een kant en bouwt twee versies om te vergelijken | De details per opdracht (werkblad) |
+| 2 | 8 en 9 | Zeven onderdelen, 100 punten, niveau 0 tot en met 3 | De niveaubeschrijvingen (antwoorden) |
+| 3 | 10 tot 12 | Vooraf opschrijven wat je test, en een plan eromheen | Hoe je bouwt (thuis) |
 
-**Ontdekken (slide 3 en 4, 7 minuten).** De klas ziet twee verantwoordingen van dezelfde schakeling. Verantwoording 1: "Mijn schakeling werkt. Ik heb hem getest. Het was moeilijk, maar leuk." Verantwoording 2: "Versie 1 heeft 5 poorten, versie 2 heeft 4, even diep. Voor een chip kies ik versie 2: minder poorten kost minder energie."
+**Slides 3 en 4, 7 minuten.** Zeg niets over een beoordelingsmodel.
 
-1. Werkblad opdracht 1, in tweetallen, 4 minuten. Per verantwoording: wat kan een lezer hierin controleren, en wat niet? Welke geef je een hoger cijfer, en waarom?
-2. Ik zeg niets over een beoordelingsmodel. Ik loop rond en luister: "2 heeft getallen", "2 zegt waarom", "1 zegt alleen dat het werkt".
-3. Slide 4 (2 minuten): een leerling zegt wat hij ontdekte. Dan de zin: "Een goede verantwoording heeft getallen, een keuze en een reden." Dat zijn de dingen waarop je beoordeeld wordt.
-4. Brug naar K4.1: de drie vragen (grens, werk, instructies) pas je vandaag toe op je eigen ontwerp.
+1. Tweetallen maken werkblad opdracht 1, vier minuten. Loop rond en luister naar zinnen als "2 heeft getallen" en "1 zegt alleen dat het werkt".
+2. Slide 4: een leerling zegt wat het tweetal vond. Vat samen: "Een goede verantwoording heeft getallen, een keuze en een reden. Daarop word je beoordeeld."
+3. Koppel het aan K4.1: de drie vragen (grens, werk, instructies) pas je vandaag toe op je eigen ontwerp.
 
-**Verbinding:** op slide 4 zeg ik hoe de drie vragen van K4.1 terugkomen in de verantwoording (de vorige les en deze), en op slide 10 dat de test vooraf bij een schakeling en bij een machinetaalprogramma hetzelfde idee is (twee weergaven van hetzelfde).
+**Verbinding:** op slide 10 laat je zien dat een test vooraf bij een schakeling en bij een programma hetzelfde idee is.
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 5 minuten.** De schakeling meerderheid van drie, versie 1: drie AND-poorten en twee OR-poorten. Eén klik per rij van de waarheidstabel (000 tot en met 111). Voor de eerste klik leg ik uit wat ik heb gedaan: eerst de tabel opgeschreven, daarna de schakeling bedacht. De klas voorspelt bij elke klik de uitgang, let op welke AND-poort 1 geeft, en na klik 4 verklaart een leerling waarom de uitgang 1 is.
+**Slide 10, 5 minuten.** Meerderheid van drie, versie 1: drie AND-poorten en twee OR-poorten. Eén klik per rij van de tabel. De klas voorspelt bij elke klik de uitgang; na klik 4 legt een leerling uit waarom die 1 is.
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 0 | "Mijn specificatie: de uitgang is 1 als minstens twee van de drie ingangen 1 zijn. Voordat ik de schakeling bouwde, schreef ik de tabel op: uitgang 1 bij 011, 101, 110 en 111. De schakeling controleer ik tegen die tabel, rij voor rij." |
-| 1 | "000: geen ingang is 1. Alle AND-poorten geven 0, de uitgang is 0. Klopt." |
-| 2, 3 | "001 en 010: één ingang is 1. Geen enkele AND heeft twee enen. Uitgang 0. Klopt." |
-| 4 | "011: B en C zijn 1. De AND van B en C geeft 1, de OR-poorten geven 1: uitgang 1. Klopt met mijn tabel." |
-| 5 | "100: één ingang is 1, uitgang 0." |
-| 6, 7 | "101 en 110: weer twee enen, de AND van die twee geeft 1, de uitgang is 1." |
-| 8 | "111: alle AND-poorten geven 1, uitgang 1." |
+| 0 | "De uitgang moet 1 zijn als minstens twee ingangen 1 zijn. Vóór het bouwen schreef ik de tabel op: 1 bij 011, 101, 110 en 111. Nu controleer ik de schakeling rij voor rij." |
+| 1 | "000: alle AND-poorten geven 0. Uitgang 0. Klopt." |
+| 2 en 3 | "001 en 010: maar één 1. Geen AND heeft twee enen. Uitgang 0. Klopt." |
+| 4 | "011: de AND van B en C geeft 1, dus de OR-poorten ook. Uitgang 1. Klopt met mijn tabel." |
+| 5 | "100: één 1, uitgang 0." |
+| 6 en 7 | "101 en 110: twee enen, uitgang 1." |
+| 8 | "111: uitgang 1." |
 
-Daarna: "Acht rijen, acht keer klopt het. Met drie ingangen kan ik alle rijen testen, dus ik weet dat het klopt. Versie 2 heeft vier poorten: (A AND B) OR (C AND (A OR B)). Dezelfde tabel, andere schakeling. In mijn vergelijking: 5 tegen 4 poorten. En de diepte, dat is een nieuw woord: het grootste aantal poorten dat een signaal achter elkaar passeert. Bij versie 1 is dat AND, OR, OR: drie. Bij versie 2 OR, AND, OR: ook drie." Bij een machinetaalprogramma werkt het zo: testwaarden en uitkomsten vooraf. Dat doe ik voor door het programma regel voor regel na te lopen en de waarde van A na elke instructie hardop te noemen. Haakt een leerling af, dan doe ik dezelfde regel nog eens met één testwaarde en laat ik een leerling A noemen.
+Zeg daarna: "Acht rijen, en elke rij klopt. Versie 2 is (A AND B) OR (C AND (A OR B)): vier poorten, dezelfde tabel. De diepte is het grootste aantal poorten achter elkaar: bij allebei drie."
 
-**Slide 11, 2 minuten.** Mijn plan als planblad voor mijlpaal 1: opdracht, test vooraf, twee versies, uren. "Ik begin met de test, niet met het bouwen. Dan weet ik wanneer ik klaar ben. En ik plan twee versies, want dat is de vergelijking, en dat is 15 punten." Voor machinetaal laat ik dezelfde regel zien met B1: bij 1, 1, 1 komt 9; bij 0, 0, 0 komt 0; bij 2, 3, 4 komt 25; twee versies: een programma van 12 instructies en een van 10 met een tijdelijke cel.
+**Slide 11, 2 minuten.** Jouw planblad voor mijlpaal 1. "Ik begin met de test, niet met het bouwen. Dan weet ik wanneer ik klaar ben." Laat voor machinetaal B1 zien: 1, 1, 1 geeft 9; 0, 0, 0 geeft 0; 2, 3, 4 geeft 25. Twee versies: 12 instructies, en 10 met een tijdelijke cel.
 
 ## Begeleide inoefening en controle van begrip
 
-Vier controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Bij moment 1 tot en met 3 ga ik pas verder als ongeveer 80% het goed heeft. Bij een mondelinge vraag wacht ik minstens drie seconden en kies ik de leerling met een naamstokje. "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort; pas daarna gaat de klas zelfstandig werken.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Een schakeling met 4 ingangen: hoeveel rijen heeft de tabel? | C (16) | 3 | Bij 1, 2, 3 ingangen de rijen tellen (2, 4, 8): elke ingang verdubbelt |
+| 1 | 7 | Een schakeling met 4 ingangen: hoeveel rijen? | C (16) | 3 | Tel bij 1, 2 en 3 ingangen: 2, 4, 8 |
 | 2 | 9 | Welk onderdeel telt het zwaarst? | B (het ontwerp werkt, 25 punten) | 1 | Slide 8 nog eens, met de punten hardop |
-| 3 | 12 | Welke testwaarden voor 5 × x? | D (0, 1, 5, 20) | 3 | Nog een voorbeeld, nu 3 × x + 2 (testwaarden 0, 1, 5) |
-| 4 | 13 | Schrijf en toon: je opdracht en je eerste test met verwachte uitkomst | Een keuze plus een test met uitkomst die vooraf is uitgerekend | 2 en 3 | Ik loop langs de bordjes en vraag: "Hoe weet je dat de uitkomst klopt, voordat je het uitvoert?" |
-| Aftekenen | 15 | Mijlpaal 1: plan afgetekend | Zie hieronder | 2 | Plan is niet af: ik vraag welke van de vier regels ontbreekt |
+| 3 | 12 | Welke testwaarden kies je voor 5 × x? | D (0, 1, 5, 20) | 3 | Nog een voorbeeld: 3 × x + 2 |
+| 4 | 13 | Je opdracht en je eerste test met verwachte uitkomst | Een test met een vooraf uitgerekende uitkomst | 2 en 3 | Vraag: "Hoe weet je dat de uitkomst klopt, voordat je het uitvoert?" |
 
-Wat de foute antwoorden betekenen:
+Wat een fout antwoord betekent:
 
-- Moment 1, A (8): de leerling rekent met 3 ingangen. B (12): hij telt 4 × 3. D (4): hij telt de ingangen in plaats van de combinaties.
-- Moment 2, A (het plan): de leerling overschat het plan (15 punten). C (de verantwoording): de verantwoording is verdeeld over vergelijking (15) en apparaat (10). D (het gesprek): 10 punten, niet het zwaarst.
-- Moment 3, A (5, 5, 5): steeds hetzelfde testen; een fout in de vermenigvuldiging zie je niet. B (1, 2, 3): alleen kleine getallen, geen randgeval. C (100, 200): alleen grote getallen.
-- Moment 4: een testwaarde zonder verwachte uitkomst, of een uitkomst die uit het programma komt, is niet goed; dat is het ontwerp bewijzen met zichzelf.
+- Moment 1, A (8): rekent met drie ingangen. B (12): 4 × 3. D (4): telt de ingangen.
+- Moment 2, A: overschat het plan (15). C: de verantwoording is verdeeld over twee onderdelen. D: het gesprek is 10 punten.
+- Moment 3, A (5, 5, 5): steeds hetzelfde. B (1, 2, 3): geen randgeval. C (100, 200): alleen grote getallen.
+- Moment 4: een uitkomst die uit het programma komt, bewijst het ontwerp met zichzelf.
 
-**Ik doe, wij doen, jij doet.** Ik doe voor: de rijen van meerderheid van drie en het planblad (slide 10 en 11). Wij doen: iedereen kiest een opdracht en schrijft de eerste test op het wisbordje (slide 13). Jij doet: het planblad en de volledige test vooraf (slide 15).
+**Slides 13 en 14, 6 minuten.**
 
-**Mijlpaal 1 aftekenen (tijdens het zelfstandig werken).** Een plan krijgt mijn paraaf als het de vier regels heeft: opdracht, test vooraf (de tabel, of minstens vier testwaarden met een randgeval en zelf uitgerekende uitkomsten), twee versies, uren. Ik teken af bij het tweetal of de leerling zelf; wie alleen werkt, werkt alleen. Een plan zonder test vooraf krijgt geen paraaf: ik vraag eerst de eerste twee rijen of testwaarden. Afstemming van data voor mijlpaal 2, 3 en 4: zie slide 14; de school bepaalt de data en ze staan niet vooraf ingevuld.
+1. Iedereen kiest een opdracht en schrijft de eerste test met verwachte uitkomst op het wisbordje (moment 4).
+2. Slide 14: de mijlpalen. Laat de klas de data invullen die de school heeft vastgesteld.
+
+**Mijlpaal 1 aftekenen.** Een plan krijgt je paraaf als de vier regels er staan: opdracht, test vooraf, twee versies en uren. Zonder test vooraf geen paraaf: vraag eerst de eerste twee rijen of testwaarden.
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders eerst controle 3 klassikaal overdoen en de tijd inkorten.
+**Slide 15, 12 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe je controle 3 eerst samen over.
 
-De instructie staat ook op de slide en zegt zes dingen:
+De slide zegt wat de leerling doet: het planblad invullen, de test vooraf schrijven en beginnen aan versie 1. Dat mag alleen of in een tweetal. De eerste twee minuten werkt iedereen zonder hulp.
 
-- Wat: het planblad invullen, de test vooraf schrijven en beginnen met versie 1.
-- Hoe: alleen of in een tweetal. De eerste twee minuten werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: twaalf minuten, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik teken mijlpaal 1 af en kijk mee. Wat niet af is, maak je thuis.
-- Klaar: ga verder met versie 1.
+| Stap | Inhoud | Richttijd |
+| --- | --- | --- |
+| 1 | Planblad: opdracht, twee versies, uren | 4 minuten |
+| 2 | Test vooraf: de tabel, of vier testwaarden met uitkomsten | 4 minuten |
+| 3 | Begin aan versie 1: formule en schets, of geheugenplan | 4 minuten |
 
-| Stap | Soort | Inhoud | Richttijd |
-| --- | --- | --- | --- |
-| 1 | synthese | Planblad invullen (opdracht, twee versies, uren) | 4 minuten |
-| 2 | synthese | Test vooraf: de waarheidstabel of vier testwaarden met uitkomsten | 4 minuten |
-| 3 | synthese | Beginnen met versie 1: formule en eerste schets, of geheugenplan en de woorden | 4 minuten |
+Wie A2, A3 of B3 kiest, schrijft in de les de eerste 8 rijen of 3 testwaarden en maakt de rest thuis. Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan A1 of B1. Vraag tijdens het rondlopen: "Hoe weet je dat de uitkomst klopt?" en "Past dit in je uren?"
 
-Elke stap is een eigen ontwerp, dus synthese; de route (havo of vwo) zit in de keuze van de opdracht. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: "Hoe weet je dat de uitkomst klopt?" en "Past dit in je uren?". Wie bij controle 3 of 4 onder de balk zat, werkt de eerste minuten met mij aan de makkelijkste opdracht (A1 of B1) en de eerste test, en gaat daarna zelfstandig verder.
-
-Haalbaarheid: de tabel van A1 heeft 8 rijen en B1 vier testwaarden; dat past in 4 minuten. Opdracht A2, A3 en B3 hebben 16 rijen of veel uitkomsten; wie die kiest, schrijft in de les de eerste 8 rijen of 3 testwaarden en maakt de rest thuis. Computers zijn in de les niet nodig; thuis heeft elke leerling Python nodig voor de controle van de schakeling of `machine.py` voor het programma.
-
-**Thuis:** ongeveer 2 uur (havo) of 3 uur (vwo), verdeeld over de dagen tot de inleverdatum.
+**Thuis:** ongeveer 2 uur (havo) of 3 uur (vwo). Thuis heeft elke leerling Python nodig.
 
 | Onderdeel | Havo | Vwo |
 | --- | --- | --- |
 | Versie 1 bouwen | 50 minuten | 70 minuten |
-| Tests uitvoeren, afwijkingen onderzoeken | 20 minuten | 30 minuten |
+| Tests uitvoeren | 20 minuten | 30 minuten |
 | Tweede versie en vergelijking | 20 minuten | 35 minuten |
-| Eigen uitbreiding (vwo) | | 25 minuten |
-| Verantwoording schrijven | 25 minuten | 30 minuten |
+| Uitbreiding (vwo) | | 25 minuten |
+| Verantwoording | 25 minuten | 30 minuten |
 | Controle voor het inleveren | 5 minuten | 5 minuten |
-| Samen | 120 minuten | 195 minuten |
 
-Als de tijd te krap is: eerst versie 1 en de tests, dan de vergelijking; een eerlijke melding over wat niet af is, telt meer dan een verzonnen resultaat.
+Zeg erbij: "Is de tijd te krap, maak dan eerst versie 1 en de tests. Een eerlijke melding over wat niet af is, telt meer dan een mooi resultaat dat niet klopt."
 
 ## Afsluiting (exit-ticket)
 
-**Slide 16, 4 minuten.** Vier vragen op een briefje, naam erop, inleveren bij de deur:
+**Slide 16, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Welke opdracht kies je, en waarom die? (doel 2)
-2. Je eerste test: invoer en verwachte uitkomst. (doel 3)
-3. Wanneer is mijlpaal 2, en hoeveel uur thuis heb je ingepland? (doel 2)
+1. Welke opdracht kies je, en waarom? (doel 2)
+2. Wat is je eerste test: invoer en verwachte uitkomst? (doel 3)
+3. Wanneer is mijlpaal 2, en hoeveel uur heb je thuis ingepland? (doel 2)
 4. Wat snap je nog niet helemaal?
 
-Doel 1 (waarop je beoordeeld wordt) is gecontroleerd bij moment 2 en komt terug in de verantwoording. Goed bij vraag 2: een invoer met een uitkomst die niet uit het ontwerp komt, bijvoorbeeld "ingangen 1, 1, 0, uitgang 1" of "2, 3, 4, scherm 25". Ik lees de briefjes na de les: wie geen mijlpaal 2 weet, krijgt een herinnering; wie vraag 2 niet kan beantwoorden, praat ik in de eerste minuut van de volgende ontmoeting bij.
+Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met controle 3 en laat iedereen de eerste test opnieuw schrijven. Is vraag 3 zwak, zet de data van mijlpaal 2 tot en met 4 nog eens op het bord.
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: goed … %, fout … %. Vraag 2: goed … %, fout … %. Vraag 3: goed … %, fout … %. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende ontmoeting met controle 3 (testwaarden voor 5 × x) en laat ik iedereen zijn eerste test opnieuw schrijven. Is minder dan 80% goed bij vraag 3, dan zet ik de data van mijlpaal 2 tot en met 4 nog eens op het bord.
-
-**Slide 17, 1 minuut.** Terugblik op het thema in één adem: waar of onwaar met poorten (K1), schakelingen die rekenen en onthouden (K2), instructies die de processor volgt (K3), en waarom er zoveel soorten chips zijn (K4). Wat je nu bouwt, gebruikt alle vier.
+**Slide 17, 1 minuut.** Terugblik op het thema: waar of onwaar met poorten (K1), schakelingen die rekenen en onthouden (K2), instructies (K3), en waarom chips verschillen (K4). De eindopdracht gebruikt alle vier.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** kiest uit A1, A2, B1, B2. Twee versies van hetzelfde ontwerp (poorten, of instructies en cellen). De verantwoording is één pagina: de zes regels van het werkblad.
-- **Vwo:** kiest uit A2, A3, B2, B3 (A1 en B1 mogen als eigen uitbreiding voor wie ze overslaat). Naast de twee versies: diepte van de schakeling bepalen (poort-schakelingen) of een eigen nieuwe instructie toevoegen aan `machine.py` en de kortere versie vergelijken met klokslagen (machinetaal). De verantwoording is anderhalve pagina, met ook regel 7 (waar zou je anders kiezen).
-- **Sneller klaar (beide):** eigen opdracht (met mijn goedkeuring vóór mijlpaal 1), of een derde versie met het kortste of kleinste ontwerp dat je kunt bedenken.
-- **Meer steun nodig:** het planblad heeft per regel een beginzin; kies A1 of B1; maak eerst de tabel (A) of de eerste twee testwaarden (B) af voor je gaat bouwen.
+- **Havo:** kiest uit A1, A2, B1 en B2. Twee versies; de verantwoording heeft zes regels (één pagina).
+- **Vwo:** kiest uit A2, A3, B2 en B3. Daarnaast een derde versie: zonder XOR (schakeling) of met een eigen instructie in `machine.py` en klokslagen (programma). De verantwoording heeft ook regel 7.
+- **Sneller klaar:** een eigen opdracht (goedgekeurd vóór mijlpaal 1), of een derde versie die zo klein of kort mogelijk is.
+- **Meer steun nodig:** kies A1 of B1, en maak eerst de tabel of de eerste twee testwaarden af voordat je bouwt.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Test vooraf | test vooraf | Invoer met een uitkomst die je zelf uitrekent voordat je bouwt | Ingangen 1, 0, 1 geven 1 | Een uitkomst die je van het programma overneemt |
+| Test vooraf | test vooraf | Invoer met een uitkomst die je zelf uitrekent vóór het bouwen | Ingangen 1, 0, 1 geven 1 | Een uitkomst overgenomen van het programma |
 | Diepte | diepte | Het grootste aantal poorten dat een signaal achter elkaar passeert | AND, OR, OR: diepte drie | Het aantal poorten |
-| Verantwoording | verantwoording | Tekst met getallen, een keuze en een reden | "Versie 2 heeft 4 poorten, dus ik kies die voor een chip" | "Het was moeilijk, maar leuk" |
+| Verantwoording | verantwoording | Tekst met getallen, een keuze en een reden | "Versie 2 heeft 4 poorten, dus die kies ik voor een chip" | "Het was moeilijk, maar leuk" |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een test die slaagt, bewijst dat het klopt | "Ik heb één keer getest en het werkt" | Controle 1: bij een schakeling zijn het alle rijen | Slide 12: vier testwaarden met een randgeval; bij een schakeling alle rijen | Hypothese |
-| De verwachte uitkomst komt uit het programma | Test zonder eigen berekening vooraf | Voordoen op slide 10: de tabel bestaat vóór de schakeling | Slide 13: vooraf uitrekenen, dan pas uitvoeren | Hypothese |
-| Een verantwoording is een beschrijving van wat je deed | Tekst zonder getallen, keuze of reden | De ontdekking op slide 3 en 4 | Slide 3 en 4: getallen, een keuze, een reden | Hypothese |
-| Een korter programma is altijd beter | De tweede versie wordt "beter" genoemd zonder reden | De brug naar K4.1: korter kost iets | K4.1: korter kost iets (cellen, een ingewikkelder chip); noem wat | Hypothese |
-| Minder poorten is altijd beter | De diepte (hoeveel poorten achter elkaar) wordt vergeten | Op slide 10 beide versies tellen: poorten en diepte | Beide versies tellen: poorten en diepte; wat telt zwaarder hangt van het apparaat af | Hypothese |
+| Eén geslaagde test bewijst dat het klopt | "Ik heb het één keer getest" | Controle 1: bij een schakeling alle rijen | Slide 12: vier testwaarden met een randgeval | hypothese |
+| De verwachte uitkomst komt uit het programma | Een test zonder eigen berekening | Slide 10: de tabel bestaat vóór de schakeling | Eerst uitrekenen, dan pas uitvoeren | hypothese |
+| Een verantwoording beschrijft wat je deed | Tekst zonder getallen of reden | Slide 3 en 4 | Getallen, een keuze, een reden | hypothese |
+| Korter is altijd beter | "Versie 2 is beter" zonder reden | Koppel aan K4.1: korter kost iets | Noem wat het kost: cellen, een ingewikkelder chip | hypothese |
+| Minder poorten is altijd beter | Vergeet de diepte | Tel op slide 10 poorten en diepte | Wat zwaarder telt, hangt van het apparaat af | hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- K4.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met het opdrachtmenu, het planblad, de mijlpalen, de verantwoording, de beoordeling en de regels over eigen werk, en de [antwoorden](antwoorden.md) met het beoordelingsmodel, uitgewerkte voorbeelden van alle zes opdrachten en een sterke en een zwakke verantwoording.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling: opdrachten, planblad, mijlpalen, verantwoording, beoordeling en regels) en de [antwoorden](antwoorden.md) (beoordelingsmodel en uitgewerkte voorbeelden).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- `machine.py` in deze map (dient doel 3 bij de machinetaalopdrachten: testen met zelf uitgerekende uitkomsten): de oefenmachine uit K3.2 in gewoon Python, met 32 cellen in plaats van 20, en met een plek om eigen instructies toe te voegen (`EXTRA`). Elke leerling met een machinetaalopdracht heeft het nodig. Python 3.11 of nieuwer; de foutmeldingen van `machine.py` (bijvoorbeeld "cel 4 bevat 7: dat is geen instructie") zijn van het bestand zelf en hangen niet af van de Python-versie.
-- Het gesprek (mijlpaal 4) kost 5 minuten per leerling: bij een klas van 30 is dat ruim twee uur docenttijd. Plan het in de lessen na het inleveren.
-- Component `Meerderheid.vue` in `components/` (dient doel 3: de test vooraf, rij voor rij; klikgestuurd, 8 klikken; de schakeling meerderheid van drie met een draad per kleur).
-- Python voor de controle van een schakeling: een sjabloon staat op het werkblad (alleen `if`, `for` en een woordenboek; D1).
-- Hoe zwaar het cijfer meetelt en de data van de mijlpalen: PTA en schoolplanning (niet nakijkbaar vanuit deze bestanden).
+- `machine.py` in deze map: de oefenmachine van K3.2 met 32 cellen en een plek voor eigen instructies (`EXTRA`). Elke leerling met een machinetaalopdracht heeft het nodig. De meldingen komen uit het bestand zelf en hangen niet af van de Python-versie.
+- Het gesprek (mijlpaal 4) kost 5 minuten per leerling, bij een klas van 30 ruim twee uur. Plan het in de lessen na het inleveren.
+- Welke simulator de school heeft, maakt niet uit: het schema mag op papier.

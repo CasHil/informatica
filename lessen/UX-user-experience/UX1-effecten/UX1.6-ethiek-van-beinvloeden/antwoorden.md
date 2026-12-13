@@ -4,6 +4,8 @@ De toetsen en het oordeel zijn een hulpmiddel om te redeneren, geen rekenregel. 
 
 ## Opdracht 1
 
+**a.**
+
 | app | ontwerp | J of N |
 | --- | --- | --- |
 | Leerlijn | Een teller: "Reeks: 12 dagen" | J (T2) |
@@ -12,7 +14,7 @@ De toetsen en het oordeel zijn een hulpmiddel om te redeneren, geen rekenregel. 
 | Dommel | Om 21:00 "zoals je zelf instelde" | J (T2) |
 | Klikkoop | Vooraf aangevinkt vakje | N (T2, zie hieronder) |
 
-**Wat hebben de ontwerpen met N gemeen?** Ze werken alleen omdat de gebruiker het niet merkt of niet doorheeft: de kleine Nee, het gelogen getal, het vakje dat je over het hoofd ziet. Zeg je het hardop, dan val je door de mand.
+**b.** Ze werken alleen omdat de gebruiker het niet merkt of niet doorheeft: de kleine Nee, het gelogen getal, het vakje dat je over het hoofd ziet. Zeg je het hardop, dan val je door de mand.
 
 Bij het vooraf aangevinkte vakje kan de klas splitsen. N met reden: het werkt vooral bij wie het niet ziet; wie het weet, vinkt het vaak uit. J met reden ("veel mensen laten het toch staan") is een goede aanzet voor een gesprek, geen fout.
 
@@ -48,20 +50,20 @@ Fout: "haal de pop-up weg". Dat is geen herontwerp: het doel (de klant blijft ko
 | **b** (T2) Leerlijn, reeks bijna weg | wegen | ✓ | ✗ | ✓ | voelen (je wilt je reeks niet verliezen) |
 | **c** (T1) Strandbad+, opzeggen per telefoon | manipuleren | ✗ | ✗ | ✗ | doen (je zegt niet op) |
 
-**a.** De teller klopt, dus hij werkt ook als je weet dat hij klopt. Hij helpt je kiezen. Je kunt nee zeggen: niet boeken. Ook "doen" mag als effect (je boekt eerder), met als reden dat de informatie wel waar is.
+Bij **a**: de teller klopt, dus hij werkt ook als je weet dat hij klopt. Hij helpt je kiezen. Je kunt nee zeggen: niet boeken. Ook "doen" mag als effect (je boekt eerder), met als reden dat de informatie wel waar is.
 
-**b.** Eén zin: "De melding is zichtbaar en je kunt hem wegtikken, maar de reeks is een spelletje van de maker en jij kwam Spaans leren: toets 2 zakt." Een leerling die toets 2 laat slagen omdat hij zelf een reeks wil houden, krijgt het oordeel overtuigen en heeft het goed als hij dat zegt. Zonder zo'n reden: wegen. Vraag: "Wiens doel is die reeks?"
+**d, bij b.** "De melding is zichtbaar en je kunt hem wegtikken, maar de reeks is een spelletje van de maker en jij kwam Spaans leren: toets 2 zakt." Een leerling die toets 2 laat slagen omdat hij zelf een reeks wil houden, krijgt het oordeel overtuigen en heeft het goed als hij dat zegt. Zonder zo'n reden: wegen. Vraag: "Wiens doel is die reeks?"
 
-**c.** Eén zin: "De maker rekent erop dat je het opgeeft, je wilde opzeggen en dat lukt niet even makkelijk als aanmelden." Alle drie de toetsen zakken: manipuleren. Hardop gezegd: "Wij maken opzeggen lastig, zodat je blijft betalen." Dat werkt niet meer.
+**d, bij c.** "De maker rekent erop dat je het opgeeft, je wilde opzeggen en dat lukt niet even makkelijk als aanmelden." Alle drie de toetsen zakken: manipuleren. Hardop gezegd: "Wij maken opzeggen lastig, zodat je blijft betalen." Dat werkt niet meer.
 
 Veelgemaakte fouten:
 
 - Het oordeel overnemen van "voelt het slecht?" in plaats van de toetsen te doen. Vraag: "Welke toets zakt?"
 - Toets 2 verwarren met toets 1: "het is zichtbaar, dus het dient mij". Zichtbaar zegt niets over wiens doel het is (de verzendbalk, het autoplay).
 
-## Opdracht 4 (T2)
+## Opdracht 4
 
-Voorbeeld van een goed antwoord:
+(T2) Voorbeeld van een goed antwoord:
 
 1. Het doel van de maker is klanten houden.
 2. Ik kies: opzeggen kan in de app met één tik, met daarbij het aanbod "Pauzeer een maand voor 0 euro". Hardop gezegd werkt het nog, want de klant weet dat het aanbod een kans is om te blijven en kiest er vrij voor.
@@ -69,7 +71,7 @@ Voorbeeld van een goed antwoord:
 
 Controleer drie dingen: staat het doel van de maker erin; slaagt toets 1 echt (geen nieuwe truc); is opzeggen even makkelijk als aanmelden. Een zin als "ik maak het eerlijk" zonder wat er verandert, is te vaag: vraag "wat verandert er?"
 
-## Opdracht 5 (verdieping)
+## Opdracht 5
 
 **a.** (T2) Toets 1 slaagt: het slot staat bij het installeren op het scherm. Toets 3 slaagt grotendeels: uitzetten kost één tik, al gebeurt dat overdag en niet op het moment dat je het slot voelt. Toets 2 is het lastigst: de maker heeft besloten dat jij om 23:00 wilt stoppen, jij hebt het niet gekozen. Oordeel: wegen (één toets twijfelachtig). Goed als de leerling dat zegt met een reden.
 
@@ -85,9 +87,9 @@ Een mogelijke uitkomst: vraag bij installeren "Wil je Dommel Slot aanzetten, en 
 
 **c.** (I) Een goed antwoord kiest en onderbouwt. Voorbeeld: "Ik vraag het eerst, want anders beslis ik voor de gebruiker (recht). Tegenargument: de meeste mensen zetten het dan nooit aan, dus de winst in slaap gaat verloren." Fout: "Ik zet het aan, want het is voor hun eigen bestwil", zonder tegenargument. Vraag: "Wie heeft besloten dat dit goed voor hen is?"
 
-## Opdracht 6 (T2)
+## Opdracht 6
 
-Geen vast antwoord. Controle bij het volgende lesuur: staat er een ontwerpkeuze, zijn drie toetsen gedaan met een reden, en is een oordeel gegeven? Een voorbeeld: Kletsnet toont een rode stip bij elke nieuwe reactie, ook bij reclame. Hardop zakt, mijn doel zakt (jij wilde berichten lezen), uitweg slaagt: manipuleren; effect: doen.
+(T2) Geen vast antwoord. Controle bij het volgende lesuur: staat er een ontwerpkeuze, zijn drie toetsen gedaan met een reden, en is een oordeel gegeven? Een voorbeeld: Kletsnet toont een rode stip bij elke nieuwe reactie, ook bij reclame. Hardop zakt, mijn doel zakt (jij wilde berichten lezen), uitweg slaagt: manipuleren; effect: doen.
 
 ## Exit-ticket
 
@@ -96,9 +98,9 @@ Ontwerp: Spaarpot verstopt "Account verwijderen" achter vijf menu's, met bij elk
 1. (T1) Doel 1. Hardop zakt (de maker rekent erop dat je opgeeft), mijn doel zakt (jij wilde weg), uitweg zakt (vijf menu's). Oordeel: manipuleren. Veelgemaakt fout: "wegen" of "overtuigen" omdat "Weet je het zeker?" zichtbaar is, of alleen toets 3 laten zakken.
 2. (T2) Doel 2. Bijvoorbeeld: "Account verwijderen staat bij Instellingen, met één bevestiging die zegt wat je verliest." Let op: doel (gebruikers houden) is nog te zien, en er komt geen nieuwe truc in. Veelgemaakt fout: "haal de menu's weg" zonder bevestiging (doel weg), "maak de knop kleiner" of een nieuwe truc.
 3. (I) Doel 3. Het ontwerp zegt dat het goed is voor je. De maker bepaalt wat goed voor jou is, in plaats van dat jij het kiest. Een lens met een reden, bijvoorbeeld rechten: jij beslist over je eigen telefoon; of gevolgen: je slaapt beter, maar sommigen missen iets. Veelgemaakt fout: "het is goed bedoeld, dus ok" of een lens noemen zonder reden.
-4. Vrij (geen label).
+4. Eigen antwoord, zonder label.
 
-## Antwoorden op de controlevragen in de les
+## Bij de slides
 
 - Voorkennis (slide 2): B, "Kan ik nee zeggen zonder nadeel?"
 - Controle 1 (slide 8): C, de aanbiedingsklok die steeds opnieuw begint.

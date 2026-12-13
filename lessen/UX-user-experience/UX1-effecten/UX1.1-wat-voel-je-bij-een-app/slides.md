@@ -57,7 +57,7 @@ Ik zeg per les één zin en leg niets uit. Daarna naar de eerste vraag aan de kl
 Schrijf A of B op je wisbordje.
 
 <!--
-ONTDEKKEN (0:04 tot 0:06). Beide apps zijn verzonnen. Je reserveert een fiets voor morgen.
+ONTDEKKEN (0:04 tot 0:06). Met beide apps reserveer je een fiets voor morgen.
 Geef 20 seconden om te kijken, dan tegelijk omhoog. Ik tel de verdeling op het bord en zeg niets over het waarom.
 Er is geen goed antwoord. Vraag hooguit: "Wie twijfelt?"
 -->
@@ -73,7 +73,7 @@ Er is geen goed antwoord. Vraag hooguit: "Wie twijfelt?"
 | Foutmelding zegt wat te doen | ja | ja |
 
 <!--
-ONTDEKKEN (0:06 tot 0:07). Laat zien dat bruikbaarheid gelijk is (verzonnen testgegevens): beide apps scoren op de drie vragen van F1.1 even goed.
+ONTDEKKEN (0:06 tot 0:07). Laat zien dat bruikbaarheid gelijk is (testgegevens voor deze les): beide apps scoren op de drie vragen van F1.1 even goed.
 Vraag: "Als ze even goed werken, waarom koos de klas dan toch verschillend?" Laat ze het voelen zonder antwoord.
 Volgende slide: samen door de twee apps lopen.
 -->
@@ -221,7 +221,7 @@ clicks: 4
 ]" />
 
 <!--
-VOORDOEN, hardop denken (0:24 tot 0:28). Pot is een verzonnen spaarapp. Ik klik per denkstap.
+VOORDOEN, hardop denken (0:24 tot 0:28). Pot is een spaarapp. Ik klik per denkstap.
 Klik 1: "Eerst wat de ontwerper koos. Ik schrijf het op als een feit, zonder oordeel: confetti na elke storting."
 Klik 2: "Nu het effect: wat doet dit met mij? Ik voel me even beloond. Ik schrijf een gevoel op, geen oordeel als 'leuk' of 'stom'."
 Klik 3: "Bij wie? Bij Daan die net begint wel. Bij iemand die al jaren elke week spaart misschien niet. Het effect hangt dus af van de persoon."
@@ -242,7 +242,7 @@ clicks: 3
 ]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:32). Wij doen. Plantje is een verzonnen app voor kamerplanten.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:32). Wij doen. Plantje is een app voor kamerplanten.
 Voordat ik klik, let de klas op de woorden "rekent op jou". Iedereen schrijft het effect in één zin op het wisbordje en houdt het omhoog. Ik loop langs en kies twee verschillende antwoorden (schuldig, zorgzaam, geïrriteerd) om te laten zien dat het effect per persoon verschilt. Een leerling verklaart waarom.
 Klik 1 geeft het voorbeeldantwoord. Voor "bij wie" (klik 2) werken we op dezelfde manier, maar mondeling. Klik 3 geeft het verwacht effect.
 Schrijft iemand een oordeel op ("irritant", "leuk") in plaats van een gevoel, dan vraag ik: "Wat voel je dan precies?"
@@ -270,14 +270,14 @@ Ik laat ze pas zelfstandig werken als controle 3, 4 en 5 goed gingen.
 
 - Havo 2 en 3, vwo 3 en 4
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 5
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
 Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag bij opdracht 2 "Hoe weet je dat het over het gevoel gaat?" en bij opdracht 3 en 4 "Hoe controleer je dat?". Havo: opdracht 2 (3 minuten) en 3 (5 minuten). Vwo: opdracht 3 (5 minuten) en 4 (5 minuten).
 Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
 -->

@@ -149,7 +149,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:16 tot 0:17). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is B: het zegt wat gemeten is en wat niet. Zo heeft Sam wat hij nodig heeft om te beslissen.
-Wie A of C kiest, doet alsof drie metingen een bewijs zijn. Dan ga ik terug naar controle 4 van G2.4. Wie D kiest, vergeet dat een snellere computer bij zo'n probleem maar één extra stap oplevert (G2.4, stap 2c).
+Wie A of C kiest, doet alsof drie metingen een bewijs zijn. Dan ga ik terug naar controle 4 van G2.4. Wie D kiest, vergeet dat een snellere computer bij zo'n probleem maar een paar stappen extra oplevert (G2.4, stap 2f).
 Heeft minder dan 80% het goed, dan doe ik slide 6 klik 4 nog een keer en vraag ik: "Wat moet Daan nog weten voordat hij beslist?"
 -->
 
@@ -163,13 +163,13 @@ Heeft minder dan 80% het goed, dan doe ik slide 6 klik 4 nog een keer en vraag i
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eerste twee minuten: geen hulp. Vast? Hulpkaart, dan je buur, dan ik. Klaar? Inleverlijst.
+Eerste twee minuten: geen hulp. Vast? Eerst je buur, dan ik. Klaar? Loop de inleverlijst na.
 
 </div>
 
 <!--
 OPZET (0:17 tot 0:19). Ik begin pas als controle 1, 2 en 3 goed gingen.
-Ik zeg de zes punten: wat (de drie casussen, per route), hoe (alleen, je eigen advies, de eerste twee minuten zonder hulp), hoe lang (de timer, 25 minuten), hulp (hulpkaart, buur, ik), het werk (je levert het in en het telt mee voor het cijfer) en klaar (de inleverlijst nalopen).
+Ik zeg de zes punten: wat (de drie casussen, per route), hoe (alleen, je eigen advies, de eerste twee minuten zonder hulp), hoe lang (de timer, 25 minuten), hulp (eerst de buur, dan ik), het werk (je levert het in en het telt mee voor het cijfer) en klaar (de inleverlijst nalopen).
 Elke leerling schrijft zijn eigen advies; de meetkaart van het practicum is je gereedschap.
 Yara wil in 100 000 scores twee gelijke vinden (haalbaar). Sam wil elke ochtend de beste route langs 20 adressen (spoor A) of de beste lading van 50 pakketten (spoor B): dat reken je met je meetkaart. Noor wil een app die van elk programma zegt of het ooit stopt.
 Spoor A is de rondreis, spoor B het rugzakprobleem: hetzelfde spoor als in het practicum.
@@ -187,7 +187,7 @@ Het cijfer: dit advies telt samen met het practicum voor het cijfer van thema G.
 
 <!--
 OPZET (0:19 tot 0:20). Vier regels, ik lees ze voor en wijs naar het werkblad: daar staan de niveaus.
-Vierde regel: ik stel bij mijlpaal 4 of 5 een vraag aan elke leerling over zijn eigen advies ("Hoe kom je aan dit getal?", "Waarom is dit onmogelijk en niet te traag?"). Wat je niet kunt uitleggen, telt niet mee.
+Vierde regel: ik stel bij mijlpaal 4 of 5 een vraag aan elke leerling over het eigen advies ("Hoe kom je aan dit getal?", "Waarom is dit onmogelijk en niet te traag?"). Wat je niet kunt uitleggen, telt niet mee.
 Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je partner uit het practicum. Je schrijft je eigen advies. Of een AI-hulp mag, zeg ik hier (mijn keuze vooraf, zie de antwoorden).
 -->
 
@@ -201,7 +201,7 @@ Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je part
 
 <!--
 EINDOPDRACHT (0:20 tot 0:45). Ik zet de klok op 25 minuten en klik op start.
-Planning op het werkblad: 0:20 casus 1 (4 minuten), 0:24 casus 2 (10 minuten), 0:30 tot 0:34 mijlpaal 4 (bij casus 2), 0:34 casus 3 (7 minuten), 0:41 nalopen met de inleverlijst, 0:44 inleveren.
+Planning: 0:20 casus 1 (4 minuten), 0:24 casus 2 (10 minuten, met mijlpaal 4), 0:34 casus 3 (7 minuten), 0:41 nalopen met de inleverlijst, 0:44 inleveren.
 Mijlpaal 4: het advies heeft cijfers. Ik teken af bij casus 2, met één regelvraag aan elke leerling. Mijlpaal 5: ingeleverd, om 0:44.
 Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een getal met een eenheid?" 0:36 "Noor: wat kan er wél?" 0:41 "Inleverlijst. Staat bij elke casus een zin over wat je niet zeker weet?"
 Ik loop eerst langs leerlingen zonder meetkaart (reservekaart uit de antwoorden) en langs de leerlingen die bij controle 2 twijfelden. Wie bij controle 1 of 2 fout had, werkt de eerste minuten met mij aan casus 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan dit getal?".

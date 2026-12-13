@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Het beginscherm van de verzonnen app Flitsfilm (korte filmpjes). Zonder nummers
+ * Het beginscherm van de app Flitsfilm (korte filmpjes). Zonder nummers
  * telt de klas zelf de ontwerpkeuzes. Elke klik zet een nummer bij één keuze en toont
  * die keuze rechts. Twee keuzes (7 en 8) zijn dingen die er niet staan. Het beeld
  * hangt alleen af van het kliknummer. Zet `clicks: 8` op de slide en gebruik

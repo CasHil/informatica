@@ -1,6 +1,6 @@
 # Antwoorden O3.2: Practicum ontwerpen, testen, verbeteren
 
-Voor de docent: wat er bij elke mijlpaal moet liggen, een uitgewerkt dossier als voorbeeld, veelgemaakte fouten, en de antwoorden op de controlevragen en het exit-ticket. De apps (Studieplek, Broodkar, Roosterbord, Fietsklik) en de testuitslagen zijn verzonnen. Het beoordelingsmodel van het hele thema staat in de [antwoorden van O3.3](../O3.3-eindopdracht-interface-met-onderbouwing/antwoorden.md).
+Wat er bij elke mijlpaal moet liggen, een uitgewerkt dossier als voorbeeld, veelgemaakte fouten, en de antwoorden bij de slides en het exit-ticket. Het beoordelingsmodel van het hele thema staat in de [antwoorden van O3.3](../O3.3-eindopdracht-interface-met-onderbouwing/antwoorden.md).
 
 ## Zo loopt het practicum
 
@@ -44,7 +44,7 @@ Vragen bij mijlpaal 3 (een per leerling, ik kies): "Waarom staat dit probleem bo
 | "Morgen" in groot, donker lettertype | opvallen, contrast | Geen tester boekt de verkeerde dag | klopt: 2 van 2 boekten morgen |
 | Terug op dezelfde plek als Boek (vwo) | Fitts, consistentie | Beide testers vinden bij Mislukt de weg terug in één tik | niet getest: geen tester kreeg Mislukt |
 
-**Notulistblad (verzonnen uitslag):**
+**Notulistblad:**
 
 | Tester | Wat deed of zei de tester | Wat verwachtte hij | Zonder scherm |
 | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ Opmerking bij het voorbeeld: de verwachting bij keuze 1 klopte niet, en dat is e
 | Geen tester boekt de verkeerde dag | Het ziet er mooi uit |
 | De tester leest de datum zonder het scherm te kantelen (Roosterbord, zon) | Het werkt goed |
 
-## Controlevragen in de les (kort)
+## Bij de slides
 
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
@@ -102,4 +102,4 @@ X: ernst 3, bij 2 van 2 testers. Y: ernst 4, bij 1 van 2.
 1. (T2) Doel 1. **Hick:** hoe meer keuzes, hoe langer het kiezen duurt; met drie links kiest de gebruiker sneller. Verwachting, bijvoorbeeld: "Beide testers vinden Boek zonder te zoeken." Een model zonder verwachting, of een verwachting zonder getal, is half goed. Fout: "Gebruikers vinden het sneller" zonder getal (een mening).
 2. (T1) Doel 2. **Wat de tester deed en zei,** zonder oordeel, bijvoorbeeld: "Tikt drie keer op de titel, zegt: 'dit is raar'; verwachtte dat de titel een knop is." Eventueel de vraag "Wat verwachtte je?" achteraf. "Het scherm is raar" of "de tester snapt het niet" is een oordeel.
 3. (T1) Doel 3. **Beide aanpakken.** X: score 3 keer 2 is 6. Y: score 4 keer 1 is 4. X staat bovenaan; Y gaat mee omdat het een ramp is (ernst 4), ook al zag maar één van twee testers het. Wie Y laat liggen, behandelt de score als wet. Fout: X en Y optellen, of alleen X doen.
-4. Vrije vraag, geen label; noteer het percentage per antwoord op vraag 1 tot en met 3 (zie het lesplan).
+4. Eigen antwoord, zonder label.

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * De probleemmatrix van de test van Leenbox (verzonnen app): van twaalf notities naar een volgorde.
+ * De probleemmatrix van de test van Leenbox: van twaalf notities naar een volgorde.
  * Vijf toestanden. Het beeld hangt alleen af van `start` plus het kliknummer.
  *
  *   0  de twaalf notities

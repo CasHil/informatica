@@ -4,20 +4,20 @@
 
 (T1) Eén mogelijke tabel (andere lijsten van dezelfde soort zijn goed):
 
-| | soort | invoer | verwacht | vangt versie |
-| --- | --- | --- | --- | --- |
-| 1 | gewoon, al op volgorde | [2, 5, 9] | True | |
-| 2 | gewoon, door elkaar | [9, 2, 5] | False | |
-| 3 | leeg | [] | True | D |
-| 4 | één getal | [7] | True | |
-| 5 | met dubbele getallen, op volgorde | [4, 4, 7] | True | C |
-| 6 | alleen het laatste paar staat verkeerd | [1, 3, 2] | False | A |
+| | soort | invoer | verwacht |
+| --- | --- | --- | --- |
+| 1 | gewoon, al op volgorde | [2, 5, 9] | True |
+| 2 | gewoon, door elkaar | [9, 2, 5] | False |
+| 3 | leeg | [] | True |
+| 4 | één getal | [7] | True |
+| 5 | met dubbele getallen, op volgorde | [4, 4, 7] | True |
+| 6 | alleen het laatste paar staat verkeerd | [1, 3, 2] | False |
 
 **a.** (T1) Rij 6. Versie A loopt tot `range(len(lijst) - 2)`, dus het laatste paar wordt nooit vergeleken. Bij [1, 3, 2] geeft A `True`, het hoort `False` te zijn. Ook [5, 2] vangt A: bij twee getallen draait de lus nul keer en geeft A dus `True`.
 
 **b.** (T1) Rij 5. Versie C gebruikt `>=` in plaats van `>`, dus twee gelijke buren tellen als fout. [4, 4, 7] geeft `False`, het hoort `True` te zijn.
 
-**c.** (T1) Rij 3. Versie D begint met `lijst[0]`, en een lege lijst heeft geen plek 0: `IndexError`.
+**c.** (T1) Rij 3. Versie D begint met `lijst[0]`, en een lege lijst heeft geen index 0: `IndexError`.
 
 **d.** (I) Nee. Alle zes soorten slagen, maar er zijn oneindig veel lijsten. Je weet het pas zeker met een redenering (bijvoorbeeld: de lus vergelijkt elk buurpaar en stopt bij het eerste dat niet goed is).
 
@@ -25,9 +25,11 @@
 
 **a.** (T1) Tegenvoorbeeld [250]: verwacht 250, gekregen 100. Elke lijst met alleen getallen van 100 of hoger faalt. De fout zit in de startwaarde.
 
-**b.** (T2) Tegenvoorbeeld [5, 3, 1]: verwacht plek 2, gekregen plek 1. Het laatste getal wordt nooit bekeken (`range(1, len(lijst) - 1)`). Elke lijst waarvan het kleinste getal achteraan staat, faalt.
+**b.** (T2) Tegenvoorbeeld [5, 3, 1]: verwacht index 2, gekregen index 1. Het laatste getal wordt nooit bekeken (`range(1, len(lijst) - 1)`). Elke lijst waarvan het kleinste getal achteraan staat, faalt (behalve een lijst van één getal).
 
-**c.** (I) Geen tegenvoorbeeld te vinden, en de functie klopt ook. Maar "ik vind er geen" is geen bewijs. Een redenering is dat wel: `aantal` groeit met 1 precies als het bekeken getal groter is dan `grens`; na elk bekeken getal is `aantal` het aantal grotere getallen onder de bekeken getallen. Na het laatste getal zijn alle getallen bekeken. Dat is weer een zin die na elke ronde waar blijft.
+**c.** (T2) Geen gevonden. De functie klopt ook.
+
+**d.** (I) Nee. "Ik vind er geen" is geen bewijs. Een redenering is dat wel: na elk bekeken getal is `aantal` het aantal grotere getallen onder de bekeken getallen. Na het laatste getal zijn alle getallen bekeken. Dat is weer een zin die na elke ronde waar blijft.
 
 ## Opdracht 3
 
@@ -58,9 +60,13 @@ Na ronde 5 staan de 5 kleinste vooraan, dus het laatste getal (9) is het grootst
 | 3 | 3 4 1 5 2 |
 | 4 | 3 4 5 1 2 |
 
-Na ronde 1 klopt de zin (1 vooraan). In ronde 2 zoekt de functie de kleinste in de hele lijst: dat is weer de 1 op plek 0. Die wisselt met plek 1. Vooraan staat nu 3 1; het hadden 1 2 moeten zijn. De zin klopt voor het eerst niet meer in ronde 2. Eindresultaat: 3 4 5 1 2, niet gesorteerd.
+Eindresultaat: 3 4 5 1 2, niet gesorteerd.
 
-**b.** (T2) `sorteer_fout([1, 2, 3])` geeft [2, 1, 3]: faalt. `sorteer_fout([2, 1])` geeft [1, 2]: slaagt. De randlijst "al gesorteerd" vangt de fout. Een lijst van twee getallen heeft maar één ronde, en ronde 1 zoekt de kleinste vanaf plek 0, dus daar gaat het nog goed. Pas in ronde 2 gaat het mis.
+**b.** (T2) In ronde 2. Ronde 2 zoekt de kleinste in de hele lijst: weer de 1 op index 0. Die wisselt met index 1. Vooraan staat nu 3 1; het hadden 1 2 moeten zijn.
+
+**c.** (T1) `sorteer_fout([1, 2, 3])` geeft [2, 1, 3]: fout. `sorteer_fout([2, 1])` geeft [1, 2]: goed. De randlijst "al gesorteerd" vangt de fout.
+
+**d.** (T2) Een lijst van twee getallen heeft maar één ronde. Ronde 1 zoekt de kleinste vanaf index 0, en dat is ook goed. Pas in ronde 2 gaat het mis.
 
 ## Opdracht 5
 
@@ -74,21 +80,17 @@ Na ronde 1 klopt de zin (1 vooraan). In ronde 2 zoekt de functie de kleinste in 
 | 3 | 2 4 7 9 1 |
 | 4 | 1 2 4 7 9 |
 
-**b.** (I) Nee. Na ronde 1 moet de zin zeggen: de kleinste staat vooraan, dus 1. Maar vooraan staat 2; de 1 staat helemaal achteraan. Een zin die wel klopt: na ronde k staan de eerste k + 1 getallen van de oorspronkelijke rij op volgorde (na ronde 3: 2 4 7 9, de eerste vier getallen 7 2 9 4 op volgorde).
+**b.** (T2) Nee. Na ronde 1 zou de 1 vooraan moeten staan, maar vooraan staat 2; de 1 staat helemaal achteraan.
 
-**c.** (I) Vóór ronde 1 is het deel van één getal altijd op volgorde. In ronde k schuif je het nieuwe getal naar de goede plek in een deel dat al op volgorde is, dus het deel wordt een getal langer en blijft op volgorde. Na de laatste ronde is dat deel de hele rij.
+**c.** (I) Na ronde k staan de eerste k + 1 getallen van de beginrij vooraan, op volgorde. Na ronde 3: 2 4 7 9, de eerste vier getallen 7 2 9 4 op volgorde.
 
-**d.** (I) Het kleinste bedrag onder de 10 cent is 6: het algoritme geeft 4 + 1 + 1 (drie munten), het kan met 3 + 3 (twee munten). `munten.py` drukt af: `munten 4, 3, 1: fout bij 6`. Verderop gaat het weer mis, bijvoorbeeld bij 10 (4 + 4 + 1 + 1 tegenover 4 + 3 + 3). Voor de euromunten drukt het programma `euromunten, fouten tot en met 1000: []` af: geen enkele fout. Dat is geen bewijs: je hebt 1000 bedragen getest, niet alle. Het is wel een sterk argument, omdat je hier alle invoer tot een grens hebt getest. Een bewijs voor alle bedragen vraagt een redenering over de munten zelf (dat valt buiten deze les).
+**d.** (I) Vóór ronde 1 is het deel van één getal altijd op volgorde. In ronde k schuif je het nieuwe getal naar de goede plek in een deel dat al op volgorde is, dus het deel wordt een getal langer en blijft op volgorde. Na de laatste ronde is dat deel de hele rij.
+
+**e.** (T2) 6 cent: het algoritme geeft 4 + 1 + 1 (drie munten), het kan met 3 + 3 (twee munten). `munten.py` print ook `munten 4, 3, 1: fout bij 6`.
+
+**f.** (I) Het programma print `euromunten, fouten tot en met 1000: []`: geen enkele fout. Dat is geen bewijs: je hebt 1000 bedragen getest, niet alle. Wel een sterk argument, omdat alle bedragen tot een grens getest zijn. Een bewijs vraagt een redenering over de munten zelf; dat valt buiten deze les.
 
 ## Opdracht 6
-
-**a.** (T2) De zin blijft waar: `laag = midden` gooit niets weg wat het doel kan bevatten (midden zelf blijft meedoen). Maar het programma stopt niet altijd: bij zoeken naar 99 in de lijst van B1.3 blijven `laag` = 13 en `hoog` = 14 bestaan, midden is 13, en `laag` wordt weer 13.
-
-**b.** (I) Bij de goede versie valt `midden` zelf af (`laag = midden + 1` of `hoog = midden - 1`), dus er blijft minstens één plek minder over. Bij de foute versie blijft `midden` meedoen: als `hoog` = `laag` + 1 is midden gelijk aan `laag`, en `laag = midden` verandert niets.
-
-**c.** (T1) (1) Als het stopt, is het antwoord goed (de zin blijft waar). (2) Het stopt altijd (het aantal plekken wordt elke ronde kleiner). De foute versie voldoet niet aan (2).
-
-## Opdracht 7
 
 **a.** (T1) Bijvoorbeeld:
 
@@ -118,9 +120,11 @@ Elk getal krijgt nu een eigen plek: gelijke getallen worden op volgorde van voor
 
 Ook goed, en korter: laat de oorspronkelijke functie staan en zet vóór `uitkomst[plek] = getal` de regels `while uitkomst[plek] != 0:` en `plek = plek + 1` (is de plek bezet, schuif dan één op). Vraag de leerling die dit inlevert waarom het ook klopt als er een 0 in de lijst zelf staat: een 0 "bezet" zijn plek niet, maar de plekken die leeg blijven, staan al op 0. Dat is een redenering, geen test.
 
-**c.** (I) Uitvoer: `aantal fouten: 0`. (Nagelopen: alle lijsten tot en met lengte 6 met getallen 1 tot en met 5 geven de juiste uitvoer.) Dit is geen bewijs: 10 000 lijsten zijn niet alle lijsten, en de lijsten waren kort. Het is wel een sterke test, omdat dubbele getallen er vaak in zitten. Een bewijs is een redenering: elk getal krijgt een unieke plek van 0 tot n − 1, en de plekken zijn op volgorde van grootte.
+**c.** (T1) `aantal fouten: 0`. (Nagelopen: alle lijsten tot en met lengte 6 met getallen 1 tot en met 5 geven de juiste uitvoer.)
 
-## Opdracht 8
+**d.** (I) Nee: 10 000 lijsten zijn niet alle lijsten, en ze waren kort. Het is wel een sterke test, omdat er vaak dubbele getallen in zitten. Een bewijs is een redenering: elk getal krijgt een eigen index van 0 tot n − 1, op volgorde van grootte.
+
+## Opdracht 7
 
 **a.** (R)
 
@@ -133,9 +137,11 @@ Ook goed, en korter: laat de oorspronkelijke functie staan en zet vóór `uitkom
 
 De preconditie gaat over de invoer, vóór het algoritme; de postconditie over de uitkomst, erna.
 
-**b.** (T2) `grootste_getal([])` geeft `IndexError: list index out of range`, want `lijst[0]` bestaat niet. De preconditie "de lijst heeft minstens één getal" is geschonden. De fout zit bij degene die de functie aanroept: de functie belooft alleen iets als de preconditie klopt. Een goede programmeur controleert de preconditie of zegt in een opmerking dat de lijst niet leeg mag zijn. De functie zelf is niet fout.
+**b.** (T1) `IndexError: list index out of range`, want `lijst[0]` bestaat niet.
 
-**c.** (T2) Bijvoorbeeld:
+**c.** (T2) De preconditie "de lijst heeft minstens één getal". De fout zit bij wie de functie aanroept: de functie belooft alleen iets als de preconditie klopt.
+
+**d.** (T2) Bijvoorbeeld:
 
 ```python
 assert lijst == sorted(lijst)
@@ -145,7 +151,15 @@ assert (uitkomst == -1 and doel not in lijst) or (uitkomst != -1 and lijst[uitko
 
 Met de gegeven lijst en doel 27 slagen beide (de uitkomst is 4). Ook goed: de postconditie in twee `assert`-regels, of met `if`. Veelgemaakte fout: `assert uitkomst == 4`. Dat is een test voor één doel, geen postconditie. Een tweede fout: de preconditie na de aanroep controleren; dan is het te laat.
 
-**d.** (I) De uitkomsten: 35 geeft −1, 9 geeft 1, 21 geeft 2, 42 geeft 3, 4 geeft −1, 27 geeft −1 en 13 geeft −1. Voor 9, 21 en 42 is het antwoord goed (de plek in de lijst), voor 35, 4, 27 en 13 niet: de lijst bevat die getallen wel, maar het programma geeft −1. Een geschonden preconditie leidt dus niet altijd tot een fout: bij 9, 21 en 42 heeft het programma geluk. Een test die slaagt op zo'n lijst zegt niets, want de postconditie is alleen beloofd als de preconditie klopt. Daarom test je binair zoeken met gesorteerde lijsten, en controleer je (of documenteer je) de preconditie apart.
+**e.** (T2) 35 geeft −1, 9 geeft 1, 21 geeft 2, 42 geeft 3, 4 geeft −1, 27 geeft −1 en 13 geeft −1. Alleen bij 9, 21 en 42 is het antwoord goed.
+
+**f.** (I) Niets. De postconditie is alleen beloofd als de preconditie klopt; bij 9, 21 en 42 heeft het programma geluk. Test binair zoeken daarom met gesorteerde lijsten, en controleer de preconditie apart.
+
+**g.** (T2) Het programma stopt niet. Bij `laag` = 13 en `hoog` = 14 is `midden` 13, en `laag` wordt weer 13. De zin blijft wel waar: `laag = midden` gooit niets weg waar het doel kan staan.
+
+**h.** (I) Bij de goede versie valt `midden` zelf af (`laag = midden + 1` of `hoog = midden - 1`), dus er blijft minstens één index minder over. Bij de foute versie doet `midden` nog mee: als `hoog` = `laag` + 1, is `midden` gelijk aan `laag` en verandert `laag = midden` niets.
+
+**i.** (T1) (1) Als het stopt, is het antwoord goed (de zin blijft waar). (2) Het stopt altijd (het aantal indexen wordt elke ronde kleiner). De versie van g voldoet niet aan (2).
 
 ## Exit-ticket
 

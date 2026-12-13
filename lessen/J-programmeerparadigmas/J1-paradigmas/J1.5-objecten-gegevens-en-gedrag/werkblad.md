@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Een kaart is een rekening met een eigenaar en een saldo. In dit werkblad werk je met deze klasse. Je hebt hem ook op het scherm gezien.
+In dit werkblad werk je met de klasse `Rekening`: een rekening met een eigenaar en een saldo.
 
 ```python
 class Rekening:
@@ -22,13 +20,15 @@ class Rekening:
         return True
 ```
 
+> **Klasse en object.** Een **klasse** is de mal, een **object** is één ding dat met de mal is gemaakt, zoals `sam = Rekening("Sam", 100)`. `__init__` vult een nieuw object met zijn gegevens. In een methode is `self` het object dat voor de punt staat: bij `sam.storten(30)` is `self` het object `sam`.
+
 ## Ontdekken: wie mag aan de kaart komen?
 
 Noor heeft een kaart met saldo 20.
 
-**a.** (uitleggen) In ronde 1 pakte de docent de kaart af en schreef -30 op. Noem twee dingen die zo mis kunnen gaan bij een echte bank.
+**a.** In ronde 1 pakte de docent de kaart af en schreef -30 op. Noem twee dingen die zo mis kunnen gaan bij een echte bank.
 
-**b.** (uitleggen) In ronde 2 mocht de docent alleen iets tegen Noor roepen. Noor beslist zelf. Vul in wat er op haar kaart staat.
+**b.** In ronde 2 mocht de docent alleen iets tegen Noor roepen, en besliste Noor zelf. Vul in wat er op haar kaart staat.
 
 | bericht | mag het? | saldo daarna |
 | --- | --- | --- |
@@ -36,9 +36,9 @@ Noor heeft een kaart met saldo 20.
 | Noor, neem 80 op | | |
 | Noor, neem 15 op | | |
 
-**c.** (uitleggen) Wie weet bij ronde 2 het saldo van Noor, en wie beslist of een opname mag?
+**c.** Wie weet in ronde 2 het saldo van Noor, en wie beslist of een opname mag?
 
-## Opdracht 1: samen schrijven (Boek)
+## Opdracht 1: schrijf de klasse Boek
 
 Een bibliotheek wil boeken bijhouden. Een boek heeft een titel en onthoudt of het is uitgeleend. Een boek lenen lukt alleen als het niet al is uitgeleend.
 
@@ -52,11 +52,11 @@ class Boek:
         ........
 ```
 
-**a.** (schrijven) Vul `__init__` in. Een nieuw boek is niet uitgeleend.
+**a.** Vul `__init__` in. Een nieuw boek is niet uitgeleend.
 
-**b.** (schrijven) Schrijf de methode `uitlenen`. Als het boek al is uitgeleend, geeft hij `False` terug. Anders wordt `uitgeleend` waar en geeft hij `True` terug.
+**b.** Schrijf de methode `uitlenen`. Is het boek al uitgeleend, dan geeft hij `False` terug. Anders wordt `uitgeleend` `True` en geeft hij `True` terug.
 
-**c.** (traceren) Wat staat er op het scherm na dit programma? Schrijf eerst op, voordat je gaat kijken.
+**c.** Voorspel wat dit programma print.
 
 ```python
 b = Boek("Max")
@@ -65,7 +65,7 @@ print(b.uitlenen(), b.uitlenen())
 
 Antwoord: ........
 
-## Opdracht 2: kaarten volgen (traceren)
+## Opdracht 2: volg twee rekeningen
 
 Gebruik de klasse `Rekening` van het begin. Teken zo nodig twee kaarten naast elkaar.
 
@@ -79,7 +79,7 @@ sam.opnemen(150)
 noor.opnemen(35)
 ```
 
-Vul in na elke aanroep. Wat geeft de aanroep terug? Een methode die niets teruggeeft, laat je leeg.
+Vul na elke aanroep in wat hij teruggeeft en wat de saldo's zijn. Geeft een methode niets terug, laat dat vak dan leeg.
 
 | aanroep | geeft terug | saldo van sam | saldo van noor |
 | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Vul in na elke aanroep. Wat geeft de aanroep terug? Een methode die niets terugg
 
 ## Opdracht 3: zoek de fout
 
-**a.** (uitleggen) Dit programma geeft een foutmelding.
+**a.** Dit programma geeft een foutmelding.
 
 ```python
 class Rekening:
@@ -107,9 +107,9 @@ sam = Rekening("Sam", 100)
 sam.storten(30)
 ```
 
-Welke foutmelding krijg je? Wat is er mis met `saldo = saldo + bedrag`? Schrijf de goede regel op.
+Welke foutmelding krijg je, en wat is er mis met `saldo = saldo + bedrag`? Schrijf ook de goede regel op.
 
-**b.** (uitleggen) In deze klasse is `self` vergeten.
+**b.** In deze klasse is `self` vergeten.
 
 ```python
 class Rekening:
@@ -124,9 +124,9 @@ sam = Rekening("Sam", 100)
 sam.storten(30)
 ```
 
-Welke foutmelding krijg je? Hoeveel waarden geeft Python mee aan `storten`, en hoeveel parameters heeft de methode? Hoe maak je het goed?
+Welke foutmelding krijg je? Leg uit hoeveel waarden Python meegeeft aan `storten` en hoeveel parameters de methode heeft. Schrijf ook de goede regel op.
 
-**c.** (uitleggen, verdieping) Een klasgenoot schrijft `opnemen` zo:
+**c.** (verdieping) Een klasgenoot schrijft `opnemen` zo:
 
 ```python
 def opnemen(self, bedrag):
@@ -136,11 +136,11 @@ def opnemen(self, bedrag):
     return True
 ```
 
-Het programma lijkt te werken. Bedenk een aanroep waarbij het fout gaat: een rekening met saldo 20, en een bedrag. Wat zou er moeten gebeuren, en wat gebeurt er?
+Het programma lijkt te werken. Een rekening heeft saldo 20. Bij welk bedrag gaat `opnemen` fout? Schrijf op wat er zou moeten gebeuren en wat er gebeurt.
 
-## Opdracht 4: zelf typen (schrijven, computer)
+## Opdracht 4: typ en test de klasse Rekening
 
-Typ de klasse `Rekening` van het begin in je editor. Test met:
+Voor deze opdracht heb je een computer nodig. Typ de klasse `Rekening` van het begin in je editor. Schrijf eerst op wat je verwacht bij deze test, en vergelijk het dan met de uitvoer:
 
 ```python
 sam = Rekening("Sam", 100)
@@ -151,13 +151,11 @@ print(sam.opnemen(130))
 print(sam.saldo)
 ```
 
-Schrijf eerst op wat je verwacht en vergelijk dan met de uitvoer.
+## Opdracht 5: schrijf overboeken (verdieping)
 
-## Opdracht 5: overboeken (schrijven, verdieping)
+Een methode kan ook met een tweede object werken. Schrijf `overboeken(self, ander, bedrag)` in de klasse `Rekening`: het bedrag gaat van deze rekening (`self`) naar de rekening `ander`. Lukt het niet omdat het saldo te laag is, dan verandert niets en geeft de methode `False` terug. Anders geeft hij `True` terug. Tip: gebruik `opnemen` en `storten`; die kennen de regels al.
 
-Een methode kan ook met een tweede object werken. Schrijf `overboeken(self, ander, bedrag)` in de klasse `Rekening`: het bedrag gaat van deze rekening (`self`) naar de rekening `ander`. Lukt het niet omdat het saldo te laag is, dan verandert niets en geeft de methode `False` terug. Anders `True`. Hint: gebruik `opnemen` en `storten`, die kennen de regels al.
-
-Wat staat er na dit programma op het scherm?
+Voorspel daarna wat dit programma print.
 
 ```python
 sam = Rekening("Sam", 100)
@@ -168,19 +166,21 @@ print(sam.overboeken(noor, 100))
 print(sam.saldo, noor.saldo)
 ```
 
-## Opdracht 6: een eigen klasse ontwerpen (verdieping, computer)
+## Opdracht 6: ontwerp een thermostaat (verdieping)
+
+Voor deze opdracht heb je een computer nodig.
 
 Ontwerp de klasse `Thermostaat`. De thermostaat heeft een `instelling` (de gewenste temperatuur) die begint op 18. De methode `warmer` zet hem 1 omhoog, maar niet hoger dan 25. De methode `koeler` zet hem 1 omlaag, maar niet lager dan 10.
 
-**a.** (schrijven) Schrijf de klasse. Test met tien keer `warmer()` en daarna twintig keer `koeler()`. Wat zijn de instellingen na die twee reeksen?
+**a.** Schrijf de klasse. Test met tien keer `warmer()` en daarna twintig keer `koeler()`. Wat is de instelling na elke reeks?
 
-**b.** (traceren) Maak twee thermostaten. Roep bij één `warmer` aan. Wat is de instelling van de ander?
+**b.** Maak twee thermostaten en roep bij één `warmer` aan. Wat is de instelling van de ander?
 
-## Opdracht 7: sneller klaar (schrijven)
+## Opdracht 7: houd een geschiedenis bij (extra)
 
-Geef elke `Rekening` een lijst `geschiedenis`. In `__init__` begint hij leeg (`[]`). Bij elke geslaagde storting of opname komt er een tupel achteraan, bijvoorbeeld `("storten", 30)`. Wat staat er na het programma van opdracht 2 in de geschiedenis van `noor`?
+Geef elke `Rekening` een lijst `geschiedenis`. In `__init__` begint die leeg (`[]`). Bij elke gelukte storting of opname komt er een tupel achteraan, bijvoorbeeld `("storten", 30)`. Wat staat er na het programma van opdracht 2 in de geschiedenis van `noor`?
 
-## Vragen aan jezelf
+## Controleer jezelf
 
 - Kan ik bij een aanroep zeggen welk object `self` is?
 - Kan ik uitleggen wat `__init__` doet op het moment dat een object wordt gemaakt?

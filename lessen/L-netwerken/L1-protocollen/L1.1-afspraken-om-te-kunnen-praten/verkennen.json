@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "protocol-en-beurtvolgorde",
     "titel": "Protocol en beurtvolgorde",
-    "intro": "Een **protocol** is een afspraak over hoe computers met elkaar praten: hoe een bericht eruitziet en wie wanneer iets mag zeggen. Zonder die afspraak begrijpt de ander je niet. Hier bestelt een klant jam bij een server. Elk bericht is een pijl tussen twee lijnen, en boven de lijnen licht op wie nu aan de beurt is. Klik op **Volgende** voor het volgende bericht en bedenk eerst zelf wat er nu gezegd wordt.",
+    "intro": "Een **protocol** is een afspraak over hoe computers met elkaar praten: hoe een bericht eruitziet en wie wanneer iets mag zeggen. Hier bestelt een klant jam bij een server; elk bericht is een pijl, en boven de lijnen licht op wie aan de beurt is. Klik op **Volgende** voor het volgende bericht, en bedenk eerst zelf wat er gezegd wordt.",
     "begrippen": [
       {
         "term": "Klant en server",
@@ -49,7 +49,7 @@
     "dia": 13,
     "slug": "een-bericht-controleren",
     "titel": "Een bericht controleren",
-    "intro": "Een server moet precies weten wat een bericht betekent. Daarom controleert hij elk bericht regel voor regel tegen de afspraken van het protocol: elke regel is een vraag met ja of nee. Hier stuurt een klant het bericht `BESTEL drie spek` naar de server. Bovenaan staan de drie woorden. Klik op **Volgende** voor de volgende controle; de woorden waar het om gaat lichten op.",
+    "intro": "Een server controleert elk bericht tegen de regels van het protocol, en elke regel is een vraag met ja of nee. Hier stuurt een klant `BESTEL drie spek`; bovenaan staan de drie woorden. Klik op **Volgende** voor de volgende controle; de woorden waar het om gaat, lichten op.",
     "begrippen": [
       {
         "term": "Protocol",
@@ -81,14 +81,14 @@
         "antwoord": "`BESTEL 3 spek`: een cijfer in plaats van het woord `drie`. Het protocol vraagt een cijfer, ook al snapt een mens `drie` ook."
       }
     ],
-    "kern": "De server doet precies de controles van het protocol, en meer niet. Past het bericht er niet in, dan komt er een foutmelding: de computer raadt niet wat je bedoelde."
+    "kern": "De server doet precies de controles van het protocol, en meer niet. Past een bericht niet, dan volgt een foutmelding: de computer raadt niet wat je bedoelde."
   },
   {
     "component": "Gesprek",
     "dia": 16,
     "slug": "het-protocol-smtp",
     "titel": "Het protocol SMTP",
-    "intro": "Mailprogramma's sturen e-mail naar een mailserver met een protocol dat **SMTP** heet. Ook dat is een afspraak: welke berichten, in welke volgorde en wie begint. Je ziet het begin van zo'n gesprek tussen een mailprogramma (de klant) en een mailserver. De adressen zijn verzonnen. Klik op **Volgende** om bericht voor bericht te volgen en kijk waar de berichten van de server en van de klant op lijken.",
+    "intro": "Mailprogramma's sturen e-mail naar een mailserver met het protocol **SMTP**: ook een afspraak over welke berichten, in welke volgorde en wie begint. Je ziet het begin van zo'n gesprek tussen een mailprogramma (de klant) en een mailserver; de adressen zijn voorbeelden. Klik op **Volgende** om bericht voor bericht te volgen.",
     "begrippen": [
       {
         "term": "Mailserver",

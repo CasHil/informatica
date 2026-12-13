@@ -13,7 +13,7 @@ Tupel en record staan niet in de tabel: een gegeven opvragen kost 1 stap, toevoe
 
 ## Opdracht 1
 
-(T1)
+**a.** (T1)
 
 | Geval | Vorm | Vaakste bewerking | Structuur |
 | --- | --- | --- | --- |
@@ -21,9 +21,9 @@ Tupel en record staan niet in de tabel: een gegeven opvragen kost 1 stap, toevoe
 | Eén leerling | één ding, elk gegeven met een naam | een gegeven opvragen | Record |
 | Toernooi met 8 teams | veel dingen met een volgorde | doorlopen, niets toevoegen | Rij (8 is klein, volgorde telt) |
 
-Webwinkel: rij 20 000 × 10 000 = 200 000 000 stappen; zoekboom in balans 20 000 × 14 = 280 000 stappen.
+**b.** (T1) Rij: 20 000 × 10 000 = 200 000 000 stappen; zoekboom in balans 20 000 × 14 = 280 000 stappen.
 
-Leerling: een tupel kan ook, want het aantal gegevens ligt vast. Het record wint op elegantie: bij `leerling["cijfer"]` staat wat je opvraagt, bij een tupel moet je onthouden dat het cijfer op plek 2 staat. Beide goed als de leerling dat zegt.
+Bij de leerling kan een tupel ook, want het aantal gegevens ligt vast. Het record wint op elegantie: bij `leerling["cijfer"]` staat wat je opvraagt, bij een tupel moet je onthouden dat het cijfer op plek 2 staat. Beide goed als de leerling dat zegt.
 
 ## Opdracht 2
 
@@ -60,9 +60,15 @@ sam_tupel = ("Sam", "4a", 7)
 sam_record = {"naam": "Sam", "klas": "4a", "cijfer": 7}
 ```
 
-**b.** (I) Rij: `sam_rij[2]`. Tupel: `sam_tupel[2]`. Record: `sam_record["cijfer"]`. Het record laat het best zien wat de 7 is: de veldnaam staat erbij. Bij de rij en het tupel moet je onthouden dat het cijfer op plek 2 staat. Wisselt iemand de volgorde in de rij (klas en cijfer omgedraaid), dan wijst `[2]` naar de klas. Bij het record kan dat niet misgaan, want je vraagt op naam. Bij het tupel geeft `sam_tupel[2] = 8` een foutmelding (`TypeError`): een tupel kun je niet veranderen. Dat is handig voor gegevens die vast moeten blijven, zoals een plek op een kaart.
+**b.** (T1) Rij: `sam_rij[2]`. Tupel: `sam_tupel[2]`. Record: `sam_record["cijfer"]`.
 
-**c.** (T2)
+**c.** (I) Het record: de veldnaam staat erbij. Bij de rij en het tupel moet je onthouden dat het cijfer op plek 2 staat.
+
+**d.** (I) Dan geeft `sam_rij[2]` de klas in plaats van het cijfer. Bij het record kan dat niet misgaan, want je vraagt op naam.
+
+**e.** (I) Een foutmelding: `TypeError: 'tuple' object does not support item assignment`. Een tupel kun je niet veranderen. Dat is handig voor gegevens die vast moeten blijven, zoals een plek op een kaart.
+
+**f.** (T2)
 
 1. `top3 = ["Zomerlied", "Nachtrit", "Regenboog"]`: rij, want de volgorde is de rang.
 2. `plek = (4, 7)`: tupel, want altijd twee getallen op een vaste plek, die niet veranderen.
@@ -85,11 +91,17 @@ Boom, want een map bevat mappen. Elke knoop is een record met een naam en een ri
 
 ## Opdracht 5
 
-**a.** (T2) Gesorteerde rij: 1000 × 14 + 10 × 10 015 = 14 000 + 100 150 = 114 150. Scheve zoekboom: 1000 × 10 000 + 10 × 10 001 = 10 000 000 + 100 010 = 10 100 010. Op volgorde: boom in balans 14 150, gesorteerde rij 114 150, rij 10 000 010, keten 10 000 020, scheve boom 10 100 010. De scheve boom is de slechtste van allemaal: hij is een keten geworden, zoeken kost net zoveel als in een gewone rij en toevoegen kost zelfs meer. Bij de gesorteerde rij kost het toevoegen meer dan al het zoeken samen; de boom in balans is in allebei snel.
+**a.** (T2) Gesorteerde rij: 1000 × 14 + 10 × 10 015 = 14 000 + 100 150 = 114 150. Scheve zoekboom: 1000 × 10 000 + 10 × 10 001 = 10 000 000 + 100 010 = 10 100 010.
 
-**b.** (I) Gewone rij: z × 10 000 + t × 1. Gesorteerde rij: z × 14 + t × 10 015. De gesorteerde rij wint als 14z + 10 015t < 10 000z + t, dus als 10 014t < 9986z, dus als z groter is dan ongeveer 1,003 × t. Kort: de gesorteerde rij wint zodra je iets vaker zoekt dan toevoegt. Een leerling die "als je vaker zoekt dan toevoegt" schrijft, heeft het.
+**b.** (T2) Boom in balans 14 150, gesorteerde rij 114 150, rij 10 000 010, keten 10 000 020, scheve boom 10 100 010. De scheve boom is de slechtste van allemaal: hij is een keten geworden, zoeken kost net zoveel als in een gewone rij en toevoegen kost zelfs meer. Bij de gesorteerde rij kost het toevoegen meer dan al het zoeken samen; de boom in balans is in allebei snel.
 
-**c.** (I) De boom: 1 is de wortel, 2 hangt rechts van 1, 3 rechts van 2, 4 rechts van 3, 5 rechts van 4: een keten naar rechts. Zoeken naar de 5 kost 5 stappen: alle knopen. De zwakke plek van de zoekboom: hij is alleen snel als hij in balans is, en komt de invoer al gesorteerd binnen, dan wordt hij een keten en zoeken kost weer hoogstens n stappen (B2.3). Vermijden: de getallen in een gemengde volgorde invoegen (bijvoorbeeld 3, 1, 4, 2, 5), of de boom opnieuw in balans bouwen.
+**c.** (I) Gewone rij: z × 10 000 + t × 1. Gesorteerde rij: z × 14 + t × 10 015. De gesorteerde rij wint als 14z + 10 015t < 10 000z + t, dus als 10 014t < 9986z, dus als z groter is dan ongeveer 1,003 × t. Kort: de gesorteerde rij wint zodra je iets vaker zoekt dan toevoegt. Een leerling die "als je vaker zoekt dan toevoegt" schrijft, heeft het.
+
+**d.** (T1) 1 is de wortel, 2 hangt rechts van 1, 3 rechts van 2, 4 rechts van 3, 5 rechts van 4: een keten naar rechts.
+
+**e.** (T1) 5 stappen: alle knopen.
+
+**f.** (I) De zwakke plek van de zoekboom: hij is alleen snel als hij in balans is, en komt de invoer al gesorteerd binnen, dan wordt hij een keten en zoeken kost weer hoogstens n stappen (B2.3). Vermijden: de getallen in een gemengde volgorde invoegen (bijvoorbeeld 3, 1, 4, 2, 5), of de boom opnieuw in balans bouwen.
 
 ## Opdracht 6
 

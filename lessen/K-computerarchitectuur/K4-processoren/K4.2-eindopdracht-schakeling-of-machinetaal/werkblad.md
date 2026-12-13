@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Je kiest een **schakeling** (met poorten) of een **machinetaalprogramma** (voor de oefenmachine). Je bouwt twee versies van hetzelfde ontwerp, test ze en vergelijkt ze met getallen. In een verantwoording leg je uit welke versie je kiest, en voor welk apparaat.
 
-Je kiest één van twee kanten: een **schakeling** (met poorten) of een **machinetaalprogramma** (voor de oefenmachine). Je bouwt twee versies van hetzelfde ontwerp, test ze, vergelijkt ze met getallen en legt uit welke je kiest voor welk apparaat. Je levert in: het ontwerp, de tests, de vergelijking en een verantwoording.
+## Opdracht 1: vergelijk twee verantwoordingen
 
-## Opdracht 1: twee verantwoordingen (in de les, in tweetallen)
-
-Dezelfde schakeling, twee verantwoordingen.
+Werk samen met je buur. Twee leerlingen schreven een verantwoording bij dezelfde schakeling.
 
 *Verantwoording 1:* "Mijn schakeling werkt. Ik heb hem getest. Het was moeilijk, maar leuk."
 
@@ -22,13 +20,13 @@ Dezelfde schakeling, twee verantwoordingen.
 
 .................................................................................................
 
-**c.** Welke geef je een hoger cijfer, en waarom? Welke drie dingen heeft de ene wat de andere mist?
+**c.** Welke verantwoording geef je een hoger cijfer? Noem drie dingen die de andere mist.
 
 .................................................................................................
 
 ## De opdrachten
 
-Kies één opdracht. **Havo** kiest uit A1, A2, B1 en B2. **Vwo** kiest uit A2, A3, B2 en B3 en doet de uitbreiding bij het onderdeel "Twee versies". Een eigen idee mag, met mijn goedkeuring vóór mijlpaal 1.
+Kies één opdracht. **Havo** kiest uit A1, A2, B1 en B2. **Vwo** kiest uit A2, A3, B2 en B3 en doet de uitbreiding bij het onderdeel "Twee versies". Een eigen idee mag, als je docent het vóór mijlpaal 1 goedkeurt.
 
 ### Kant A: een schakeling
 
@@ -189,7 +187,7 @@ Zwakke argumenten ("het is mooier", "het was makkelijker") noem je niet als rede
 
 ## Waarop word je beoordeeld
 
-Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en met 3; niveau 2 is wat ik van iedereen verwacht.
+Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en met 3; niveau 2 is wat van iedereen verwacht wordt.
 
 | # | Onderdeel | Punten |
 | --- | --- | --- |
@@ -205,7 +203,7 @@ Cijfer = 1 + 9 × (punten : 100). Alles op niveau 2 is een 7,0. Hoe zwaar het ci
 
 ## Regels over eigen werk
 
-1. Hulp vragen om iets te begrijpen mag altijd: aan mij, een klasgenoot, de documentatie. Of daar ook een AI-hulp bij mag, zegt je docent.
+1. Hulp vragen om iets te begrijpen mag altijd: aan je docent, een klasgenoot of de documentatie. Of je daarbij een AI-hulp mag gebruiken, zegt je docent.
 2. Code, schema's en tekst van iemand anders of van een AI-hulp neem je niet over. Een kort stukje dat je hebt gevonden (hoogstens vijf regels) mag alleen met de bron in je logboek.
 3. In het gesprek leg je uit wat je hebt gebouwd. Wie dat kan, heeft het zelf gemaakt.
 

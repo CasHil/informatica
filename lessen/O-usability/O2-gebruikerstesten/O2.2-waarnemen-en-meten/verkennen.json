@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "afspreken-wat-je-meet",
     "titel": "Afspreken wat je meet",
-    "intro": "Bij een gebruikerstest noteer je cijfers, zoals hoe lang iemand over een taak doet en hoeveel fouten hij maakt. Dat lukt alleen als je vooraf afspreekt wanneer de klok start en stopt en wat een fout is. Hier test Yara een bibliotheek-app. De taak: het boek volgende week ophalen, gelukt binnen 2 minuten. Links komt bij elke stap een gebeurtenis bij, rechts loopt de klok mee. Bedenk zelf wanneer jij de klok zou starten en hoeveel fouten je telt. Ga met **Volgende** door de stappen. Bij de laatste stap zie je twee waarnemers met elk hun eigen regel.",
+    "intro": "Yara test een bibliotheek-app: het boek volgende week ophalen, gelukt binnen 2 minuten. Bij elke stap komt er een gebeurtenis bij en loopt de klok mee. Bedenk wanneer jij de klok start en stopt en hoeveel fouten je telt, en ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Waarnemer",
@@ -56,7 +56,7 @@
       },
       {
         "vraag": "Zet de grens op 125 seconden. Wat verandert er in de laatste stap? Waarom?",
-        "antwoord": "Nu is het voor A ook gelukt, want 125 seconden is niet langer dan 125. Een grens die net op de uitkomst ligt, laat zien hoe gevoelig de uitslag is voor wat je telt."
+        "antwoord": "Nu is het voor A ook gelukt, want 125 seconden is niet meer dan 125. De uitslag hangt dus sterk af van wat je telt."
       }
     ],
     "kern": "Een meting is een getal dat iedere waarnemer vindt. Dat lukt alleen als je vooraf afspreekt wanneer de klok start en stopt en wat een fout is."
@@ -66,7 +66,7 @@
     "dia": 12,
     "slug": "een-telblad-invullen",
     "titel": "Een telblad invullen",
-    "intro": "Een telblad is een kaartje waarop je tijdens een gebruikerstest noteert wat je meet: begin, einde, tijd en fouten. Met vaste regels vullen twee waarnemers hetzelfde telblad hetzelfde in. Hier doet Daan een taak: een nieuwe pas aanvragen, gelukt binnen 90 seconden. Rechts staat het telblad. De regels: start bij het neerleggen van de kaart, stop wanneer het scherm toont dat het gelukt is, en een fout is een foute keuze. Ga met **Volgende** door de stappen.",
+    "intro": "Daan vraagt een nieuwe pas aan, gelukt binnen 90 seconden. Rechts staat het telblad, met de regels: start bij het neerleggen van de kaart, stop als het scherm toont dat het gelukt is, en een fout is een foute keuze. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Waarnemer",
@@ -119,7 +119,7 @@
     "component": "SusRekenaar",
     "slug": "de-sus-score",
     "titel": "De SUS-score",
-    "intro": "De SUS is een vragenlijst waarmee je meet hoe tevreden iemand is over een app. De tester beantwoordt tien stellingen met een cijfer van 1 (helemaal oneens) tot 5 (helemaal eens). Daar maak je één score van 0 tot 100 van. Hier zie je de antwoorden van één tester. Schat eerst wat deze tester van de app vindt. Met **Volgende** reken je de score uit. Let op de stellingen in cursief: die draaien om.",
+    "intro": "Een tester beantwoordde tien stellingen met een cijfer van 1 (helemaal oneens) tot 5 (helemaal eens). Schat eerst wat deze tester van de app vindt, en reken daarna met **Volgende** de score uit. Let op de stellingen in cursief: die draaien om.",
     "begrippen": [
       {
         "term": "SUS",
@@ -155,6 +155,6 @@
         "antwoord": "De punten van de positieve stellingen zijn samen 15, die van de negatieve 14. Totaal 29. Maal 2,5 geeft 72,5, een score van 0 tot 100."
       }
     ],
-    "kern": "De SUS-score maakt van tien antwoorden één getal van 0 tot 100: tel de punten (bij negatieve stellingen omgedraaid) en vermenigvuldig met 2,5. Rond 68 is gemiddeld."
+    "kern": "De SUS-score maakt van tien antwoorden één getal van 0 tot 100: tel de punten op, bij negatieve stellingen omgedraaid, en doe het totaal maal 2,5. Rond 68 is gemiddeld."
   }
 ]
