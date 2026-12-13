@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt op een micro:bit of in de simulatie. Begin je programma met de regels uit `start.py`. Een ledje op pin1 is mooi, maar niet nodig: in de simulatie staat wat de pin doet in de uitvoer.
+> **Zo start je.** Werk op een micro:bit of in de simulatie, met de regels uit `start.py` bovenaan. Een ledje op pin1 is mooi, maar niet nodig: in de simulatie zie je in de uitvoer wat de pin doet.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-## Opdracht 1: de dimmer uitrekenen (traceren)
+## Opdracht 1: de dimmer uitrekenen
 
 De dimmer maakt de lamp feller als het donkerder wordt:
 
@@ -17,7 +15,7 @@ waarde = round(donker * 1023 / 255)
 pin1.write_analog(waarde)
 ```
 
-Vul de tabel in. De eerste rij is voorgedaan.
+**a.** Vul de tabel in. De eerste rij is voorgedaan.
 
 | licht | donker | waarde naar de pin |
 | --- | --- | --- |
@@ -26,25 +24,27 @@ Vul de tabel in. De eerste rij is voorgedaan.
 | 128 | | |
 | 255 | | |
 
-Wat zegt de tabel over de lamp bij licht 0 en licht 255?
+**b.** Wat doet de lamp bij licht 0, en wat bij licht 255?
 
 ......................................................
 
 ## Opdracht 2: aan, wachten, uit
 
-**a.** (schrijven) Schrijf een programma dat pin1 twee seconden aanzet en daarna uitzet.
+**a.** Schrijf een programma dat pin1 twee seconden aanzet en daarna uitzet.
 
-**b.** (schrijven) Laat pin1 drie keer knipperen: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus. Hoeveel regels `pin1.write_digital` komen er in de uitvoer van de simulatie?
+**b.** Laat pin1 drie keer knipperen: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus.
 
-......................................................
-
-**c.** (uitleggen) Wat gebeurt er als je het `sleep` tussen aan en uit weglaat? Waarom zie je dan niets?
+**c.** Hoeveel regels met `pin1` staan er in de uitvoer van de simulatie?
 
 ......................................................
 
-## Opdracht 3: percentage naar waarde
+**d.** Je haalt de `sleep` tussen aan en uit weg. Leg uit waarom je de lamp dan niet ziet branden.
 
-De formule is `waarde = round(procent * 1023 / 100)`.
+......................................................
+
+## Opdracht 3: van procent naar een waarde voor de pin
+
+> **Zo reken je om.** `waarde = round(procent * 1023 / 100)`
 
 **a.** Vul de tabel in.
 
@@ -52,37 +52,37 @@ De formule is `waarde = round(procent * 1023 / 100)`.
 | --- | --- | --- | --- | --- | --- | --- |
 | **waarde** | | | | | | |
 
-**b.** (schrijven) Schrijf een functie `procent_naar_waarde(procent)` die dit uitrekent. Controleer met je tabel.
+**b.** Schrijf een functie `procent_naar_waarde(procent)` die dit uitrekent. Controleer hem met je tabel.
 
 ## Opdracht 4: de dimmer als functie
 
-**a.** (schrijven) Schrijf een functie `dimmer(licht)` die de waarde voor de pin teruggeeft, met de formule van opdracht 1.
+**a.** Schrijf een functie `dimmer(licht)` die de waarde voor de pin teruggeeft. Gebruik de formule uit opdracht 1.
 
-**b.** (traceren) Roep hem aan voor deze waarden en schrijf op wat er uitkomt:
+**b.** Wat geeft je functie bij deze lichtwaarden?
 
 | licht | 0 | 100 | 128 | 255 |
 | --- | --- | --- | --- | --- |
 | **dimmer(licht)** | | | | |
 
-**c.** (schrijven) Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het (op de micro:bit: hand op het display, in de simulatie: verander `sim.wereld.licht`).
+**c.** Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het: leg op de micro:bit je hand op het display, of verander in de simulatie `sim.wereld.licht`.
 
-## Opdracht 5: een nachtlamp met drempel en helderheid (havo, huiswerk)
+## Opdracht 5: een nachtlamp (havo)
 
-Schrijf een programma voor een nachtlamp: als het licht kleiner is dan `DREMPEL` (60), gaat de lamp aan op 80 procent. Anders is hij uit. Gebruik `procent_naar_waarde` uit opdracht 3 of rekenen met de hand.
+Een nachtlamp gaat aan op 80 procent als het licht kleiner is dan 60. Anders is hij uit.
 
 **a.** Welke waarde gaat naar `write_analog` bij 80 procent?
 
 ......................................................
 
-**b.** (schrijven) Schrijf de functie `nachtlamp(licht)` die de waarde voor de pin teruggeeft (0 of de waarde uit a).
+**b.** Schrijf een functie `nachtlamp(licht)` die de waarde voor de pin teruggeeft: 0 of de waarde uit a.
 
-**c.** (traceren) Vul de tabel in.
+**c.** Vul de tabel in.
 
 | licht | 20 | 59 | 60 | 200 |
 | --- | --- | --- | --- | --- |
 | **nachtlamp(licht)** | | | | |
 
-## Opdracht 6: een lamp die langzaam aangaat (vwo, huiswerk)
+## Opdracht 6: een lamp die langzaam aangaat (vwo)
 
 ```python
 for waarde in range(0, 1024, 64):
@@ -90,22 +90,22 @@ for waarde in range(0, 1024, 64):
     sleep(100)
 ```
 
-**a.** (traceren) Hoeveel waarden loopt de lus door, en wat is de laatste waarde? Is dat de felste stand?
+**a.** Hoeveel waarden loopt de lus door? En wat is de laatste waarde?
 
 ......................................................
 
-**b.** (traceren) Hoeveel seconden duurt het aangaan?
+**b.** Hoeveel seconden duurt het aangaan?
 
 ......................................................
 
-**c.** (schrijven) Pas het programma aan zodat het aangaan ongeveer 3 seconden duurt, met hetzelfde aantal stappen. Welke waarde zet je bij `sleep`?
+**c.** Het aangaan moet ongeveer 3 seconden duren, met hetzelfde aantal stappen. Welk getal zet je bij `sleep`?
 
 ......................................................
 
-**d.** (schrijven) Pas de `range` aan zodat de lamp aan het eind op de felste stand staat (1023).
+**d.** Pas de `range` aan, zodat de lamp aan het eind op de felste stand staat (1023).
 
 ......................................................
 
-**e.** (uitleggen) Op `pin1.write_analog(512)` staat de pin op de helft van de spanning. Klopt dat? Leg uit in twee zinnen wat de pin wel doet.
+**e.** Iemand zegt: "Bij `write_analog(512)` staat de halve spanning op de pin." Leg uit wat de pin echt doet.
 
 ......................................................
