@@ -1,6 +1,6 @@
 # Antwoorden R2.3: Klopt het model?
 
-Alle getallen zijn met Python 3.13 uitgerekend (model in stapjes van één minuut, begin 90 graden, kamer 20 graden). De metingen zijn verzonnen (zie het lesplan, Materiaal). Afrondingen: afwijkingen op één decimaal, gemiddelden op één of twee decimalen.
+Alle getallen zijn nagerekend met Python 3.15 (model in stapjes van één minuut, begin 90 graden, kamer 20 graden). Afrondingen: afwijkingen op één decimaal, gemiddelden op één of twee decimalen.
 
 ## Opdracht 1
 
@@ -21,7 +21,7 @@ Veelgemaakte fouten: de afwijkingen met hun teken optellen (bij factor = 0,030 g
 ## Opdracht 2
 
 - **a.** (T1) factor = 0,025 (1,7 graden).
-- **b.** (T2) Tussen 0,020 en 0,030: dat zijn de buren van de laagste waarde (0,025). Links ervan is het slechter (6,1), rechts ook (2,0). Dus het beste ligt ertussen. Een leerling die "tussen 0,025 en 0,030" zegt, kijkt naar het kleine verschil tussen 1,7 en 2,1; dat is een goede gok (de computer vindt 0,027), maar uit de tabel alleen blijft 0,020 tot 0,030 het zekere antwoord.
+- **b.** (T2) Tussen 0,020 en 0,030: dat zijn de buren van de laagste waarde (0,025). Links ervan is het slechter (6,1), rechts ook (2,0). Dus het beste ligt ertussen. Een leerling die "tussen 0,025 en 0,030" zegt, kijkt naar het kleine verschil tussen 1,7 en 2,0; dat is een goede gok (de computer vindt 0,027), maar uit de tabel alleen blijft 0,020 tot 0,030 het zekere antwoord.
 - **c.** (T2) Een waarde tussen 0,025 en 0,030, bijvoorbeeld 0,027 of 0,028; goed als de leerling uitlegt dat daar de afwijking laag is en 0,030 maar iets slechter is dan 0,025. Met factor = 0,027 is de gemiddelde afwijking 0,57. Niet goed: 0,040 (waarden aan de verkeerde kant), of "0,025, want die is het laagst" zonder verder te zoeken.
 
 ## Opdracht 3
@@ -35,26 +35,26 @@ Veelgemaakte fouten: de afwijkingen met hun teken optellen (bij factor = 0,030 g
 De afwijkingen voor het glas met factor = 0,028 zijn 0,0 · +3,7 · +5,7 · +7,2 · +8,2 · +8,9 · +8,4 · +8,4 · +8,5 · +8,0 · +7,9 · +7,7 · +6,7 (gemiddelde afwijking 6,9 graden).
 
 - **a.** (T2) Alle afwijkingen zijn plus (op minuut 0 na, daar is het 0): het model zit steeds te hoog.
-- **b.** (I) Het glas koelt sneller af dan het model (met deze factor) denkt.
+- **b.** (I) Sneller: het model met factor = 0,028 zit steeds te hoog.
 - **c.** (I) Groter dan 0,028. Een grotere factor laat de temperatuur sneller dalen. De computer vindt factor = 0,039 met een gemiddelde afwijking van 0,3 graden.
 
 Als de formule goed is, hoort de factor bij de beker en de omstandigheden. Dat is dezelfde les als opdracht 3: de afwijking op metingen uit een andere situatie vertelt of het model daar nog geldt.
 
 ## Opdracht 5
 
-- **a.** (T1) De uitvoer van de lus is: 
+- **a.** (T1) De lus print:
+
 ```
 0.02 6.09
 0.025 1.67
 0.03 2.05
 0.035 5.14
 ```
-- **b.** (T1) Dit klopt met de tabel van opdracht 2 (6,1; 1,7; 2,0; 5,1; bij twee decimalen 6,09; 1,67; 2,05; 5,14).
-- **c.** (T1) `0.027 0.57`.
-- **d.** (T2) Met de glas-metingen is de beste factor 0,039 (gemiddelde afwijking 0,28), gevonden met de lus op slide 12 met `range(11, 60)`. Het bereik 0,030 tot 0,050 geeft hetzelfde.
-- **e.** (T2) Hangt af van de leerling. Een factor tussen 0,02 en 0,04 is realistisch voor thee in een mok. Een afwijking van meer dan 3 graden na afstellen betekent meestal een invoerfout (een meting in de verkeerde volgorde, of een andere kamertemperatuur dan 20).
 
-De slide met de lus (slide 12) geeft precies dit programma met de zoeklus:
+- **b.** (T1) Ja, dit klopt met de tabel van opdracht 2, maar nu op twee decimalen.
+- **c.** (T1) `0.027 0.57`: 0,57 graden.
+
+Wie de zoeklus van slide 12 onder het programma zet, krijgt dezelfde uitkomst:
 
 ```python
 beste_factor = 0.01
@@ -77,6 +77,11 @@ Uitvoer: `0.027 0.57`.
 - **c.** (I) Q heeft een uitschieter (4). De kwadraten maken die zichtbaar: 4 tegen 1. Een gemiddelde van afstanden laat het verschil niet zien.
 - **d.** (I) Bijvoorbeeld een brug, een medicijn of een vliegtuigvleugel: één grote afwijking kan dan gevaarlijk zijn, ook als alle andere punten kloppen.
 
+## Opdracht 7 (extra)
+
+- **a.** (T2) 0,039, met een gemiddelde afwijking van 0,28 graden (0,040 geeft 0,37).
+- **b.** (T2) Eigen antwoord. Een factor tussen 0,02 en 0,04 is realistisch voor thee in een mok. Een afwijking van meer dan 3 graden na afstellen wijst meestal op een invoerfout: een meting in de verkeerde volgorde, of een kamer die niet 20 graden is.
+
 ## De controlemomenten
 
 - **Slide 2 (ophaalvraag):** B (87,9). **Slide 8 (moment 1):** C. **Slide 10 (moment 2):** A, want (2 + 1 + 1 + 4 + 2) : 5 = 2. **Slide 14 (moment 3):** D. **Moment 4 (slide 16):** 2,2.
@@ -91,5 +96,5 @@ Uitvoer: `0.027 0.57`.
 ## Wat er achter de getallen zit (voor de docent)
 
 - De metingen zijn gemaakt als `20 + 70 e^(−0,024 t) − 5 (1 − e^(−0,15 t)) e^(−0,012 t)` plus een kleine toevallige afwijking tot ongeveer 0,7 graden, afgerond op een halve graad. Het model is een exponentiële afname, benaderd met stapjes van een minuut, en past daar bijna perfect bij (0,57 graden met factor = 0,027). Een model dat nooit een afwijking heeft, bestaat niet; dat is wat de leerlingen moeten zien.
-- De verzonnen metingen laten toevallig zien dat het model, met een stijve factor, in het begin iets te hoog en later iets te laag zit (zie de afwijkingen bij factor = 0,028: eerst +0,7, later tot −2,0). Dat is een patroon in de afwijkingen: het zegt dat het model iets mist. In deze les komt dat alleen voor bij het glas (opdracht 4).
+- De metingen laten toevallig zien dat het model, met een stijve factor, in het begin iets te hoog en later iets te laag zit (zie de afwijkingen bij factor = 0,028: eerst +0,7, later tot −2,0). Dat is een patroon in de afwijkingen: het zegt dat het model iets mist. In deze les komt dat alleen voor bij het glas (opdracht 4).
 - De glas-metingen zijn gemaakt met factor = 0,040 en kleine toevallige afwijkingen. Daarom ligt de beste factor (0,039) zo dicht bij 0,040.
