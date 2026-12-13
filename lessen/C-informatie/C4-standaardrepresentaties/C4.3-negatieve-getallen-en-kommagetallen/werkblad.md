@@ -2,21 +2,21 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo werkt een byte met min-teken.** De plekken zijn **-128**, 64, 32, 16, 8, 4, 2 en 1. Staat er vooraan een 1, dan telt -128 mee. Een negatief getal schrijf je in drie stappen: schrijf het getal zonder min-teken als byte, draai alle bits om en tel er 1 bij.
 
-## Deel 1: negatieve getallen in een byte
-
-In dit werkblad hebben alle bytes acht bits. De plekken zijn **-128**, 64, 32, 16, 8, 4, 2, 1. Staat er vooraan een 1, dan telt -128 mee.
-
-## Opdracht 1: samen lezen en schrijven
+## Opdracht 1: lees en schrijf een byte
 
 **a.** Welk getal is 11111110?
 
 **b.** Welk getal is 10110000?
 
-**c.** Schrijf -20 als byte. Doe het in drie stappen: 20 gewoon, alle bits omdraaien, er 1 bijtellen. Lees je antwoord terug.
+**c.** Schrijf -20 als byte.
 
-## Opdracht 2: omzetten (havo en vwo)
+20 als byte: ........  Omgedraaid: ........  Plus 1: ........
+
+**d.** Lees je antwoord bij c terug. Komt er -20 uit?
+
+## Opdracht 2: omzetten
 
 **a.** Welk getal is elke byte?
 
@@ -25,32 +25,38 @@ In dit werkblad hebben alle bytes acht bits. De plekken zijn **-128**, 64, 32, 1
 3. 11111111
 4. 11100111
 
-**b.** Schrijf als byte:
+**b.** Schrijf als byte.
 
-1. -1
-2. -9
-3. -100
-4. 100
+| getal | zonder min-teken | omgedraaid | plus 1 |
+| --- | --- | --- | --- |
+| -1 | | | |
+| -9 | | | |
+| -100 | | | |
+| 100 | | | |
 
-**c.** Wat is het kleinste en wat is het grootste getal dat in één byte past? Schrijf ze ook als bits.
+**c.** Wat is het kleinste getal dat in één byte past? En het grootste? Schrijf ze ook als bits.
 
-**d.** Een teller staat op 01111111 (127) en telt 1 op. Wat staat er daarna in de teller? Welk getal is dat? Wat is er met het getal gebeurd?
+**d.** Een teller staat op 01111111 (127) en telt 1 op. Welk getal staat er daarna in de teller?
 
-## Deel 2: kommagetallen
+## Opdracht 3: maak kommagetallen met kaarten
 
-## Opdracht 3: kommagetallen met kaarten
+> **Kaarten achter de komma.** Elke kaart is de helft van de kaart ervoor.
+>
+> | 1/2 | 1/4 | 1/8 | 1/16 | 1/32 | 1/64 | 1/128 | 1/256 |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 0,5 | 0,25 | 0,125 | 0,0625 | 0,03125 | 0,015625 | 0,0078125 | 0,00390625 |
 
-De kaarten hebben een half, een kwart, een achtste, een zestiende, enzovoort. Elke kaart is de helft van de kaart ervoor.
+**a.** Welke kaarten leg je open voor 0,75? En voor 0,625?
 
-**a.** Welke kaarten zet je open voor 0,75? En voor 0,625?
+**b.** Kom met deze acht kaarten zo dicht mogelijk bij 0,3. Welke waarde krijg je?
 
-**b.** Probeer 0,3 te maken met acht kaarten (tot en met 1/256). Welke waarde kom je het dichtst bij, en hoe groot is het verschil?
+**c.** Hoe groot is het verschil met 0,3?
 
-**c.** Waarom lukt 0,75 precies en 0,3 niet? Schrijf één zin.
+**d.** Leg in één zin uit waarom 0,75 wel precies lukt en 0,3 niet.
 
 ## Opdracht 4: wanneer past een getal precies? (havo)
 
-**a.** Welke van deze getallen kun je precies maken met kaarten van een half, kwart, achtste en zestiende (en kleiner)? Kruis aan.
+**a.** Kruis aan welke getallen je precies kunt maken met de kaarten.
 
 - [ ] 0,5
 - [ ] 0,2
@@ -59,13 +65,13 @@ De kaarten hebben een half, een kwart, een achtste, een zestiende, enzovoort. El
 - [ ] 0,625
 - [ ] 0,9
 
-**b.** Welke breuken zie je terug bij de getallen die wel passen? Kijk naar wat onder de streep staat als je er een breuk van maakt (0,375 is 3/8).
+**b.** Schrijf de getallen die wel passen als breuk, bijvoorbeeld 0,375 = 3/8. Wat valt op aan het getal onder de streep?
 
-**c.** (huiswerk) Welke kaarten zet je open om 0,6875 precies te maken? Gebruik de kaarten van een half tot en met een zestiende. Tip: 0,6875 is 11/16.
+**c.** Welke kaarten leg je open voor 0,6875? Dat is 11/16.
 
-## Opdracht 5: veilig vergelijken (havo en vwo)
+## Opdracht 5: kommagetallen veilig vergelijken
 
-**a.** (traceren) Voorspel zonder Python of het `True` of `False` is:
+**a.** Is elke regel `True` of `False`? Voorspel zonder Python.
 
 ```python
 print(0.5 + 0.25 == 0.75)
@@ -74,30 +80,55 @@ print(round(0.1 + 0.2, 2) == 0.3)
 print(abs(0.1 + 0.2 - 0.3) < 0.000001)   # alleen vwo
 ```
 
-`abs(x)` geeft x zonder min-teken, dus het verschil tussen twee getallen. De vierde regel kijkt of dat verschil heel klein is: een marge.
+`abs(x)` haalt het min-teken weg. De vierde regel kijkt dus of het verschil tussen de twee getallen heel klein is.
 
-**b.** (schrijven) Schrijf een regel Python die veilig controleert of `0.1 * 3` gelijk is aan `0.3`. (Vwo: schrijf ook een versie met een marge.)
+**b.** Schrijf een regel Python die met `round()` controleert of `0.1 * 3` gelijk is aan `0.3`.
 
-**c.** (uitleggen) Een webshop rekent met bedragen in euro's als kommagetal: 0.10 plus 0.20. Waarom kan dat misgaan? Wat is een beter idee? Geef een voorbeeld met centen.
+**c.** (vwo) Schrijf dezelfde controle met `abs()`.
 
-## Opdracht 6: waarom werkt dit? (vwo)
+**d.** Een webshop rekent bedragen in euro's als kommagetal: `0.10 + 0.20`. Leg uit waarom dat mis kan gaan.
 
-**a.** Laat zien dat 5 + (-5) gelijk is aan 0 in een byte. Tel 00000101 en 11111011 op en laat zien wat er met de negende bit gebeurt.
+**e.** Hoe kan de webshop beter rekenen? Geef een voorbeeld met centen.
 
-**b.** Leg uit waarom "alle bits omdraaien en er 1 bijtellen" altijd het getal met een min-teken geeft. Hint: n plus alle bits omgedraaid van n is 11111111, dat is 255.
+## Opdracht 6: waarom werkt het? (vwo)
 
-**c.** Hoe groot is het bereik van een getal met 16 bits met min-teken? En met 32 bits? Schrijf het als macht van 2.
+**a.** Tel 00000101 (5) en 11111011 (-5) onder elkaar op. Wat gebeurt er met de negende bit?
 
-**d.** Zet 0,1 om naar bits met herhaald verdubbelen. Verdubbel steeds het deel achter de komma; komt er een 1 of meer voor de komma, schrijf dan een 1 op en haal die 1 weg. Begin met 0,1: 0,2 (0), 0,4 (0), 0,8 (0), 1,6 (1), ... Doe tien stappen en zoek het patroon. (Reken met breuken of met een rekenmachine; let op afrondingen.)
+**b.** Leg uit waarom "alle bits omdraaien en er 1 bijtellen" altijd het getal met een min-teken geeft. Gebruik dit: n plus n met alle bits omgedraaid is 11111111, dat is 255.
 
-## Opdracht 7: Python laat het zien (huiswerk, computer nodig)
+**c.** Van welk getal tot welk getal loopt een getal met min-teken in 16 bits? En in 32 bits? Schrijf het met machten van 2.
 
-**a.** (uitleggen) Draai: `print(format(0.1, ".20f"))`, `print(format(0.5, ".20f"))` en `print(format(0.3, ".20f"))`. Welk getal is precies en welke niet? Hoe past dat bij opdracht 4a?
+**d.** Zet 0,1 om naar bits. Verdubbel steeds wat er achter de komma staat. Staat er daarna een 1 voor de komma, dan is de bit 1 en haal je die 1 weg. Anders is de bit 0. Vul de tabel in. Welk patroon zie je?
 
-**b.** (traceren) Voorspel en draai: `print(0.1 * 3)`, `print(1.1 + 2.2)` en `print(0.5 * 3)`.
+| stap | begin | verdubbeld | bit |
+| --- | --- | --- | --- |
+| 1 | 0,1 | 0,2 | 0 |
+| 2 | 0,2 | 0,4 | 0 |
+| 3 | 0,4 | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
+| 10 | | | |
 
-**c.** (schrijven) Schrijf een functie `bijna_gelijk(a, b)` die `True` teruggeeft als het verschil van a en b kleiner is dan 0.000001. Test met `0.1 + 0.2` en `0.3`.
+## Opdracht 7: controleer met Python
 
-## Opdracht 8: extra, een teller die omklapt
+**a.** Draai deze drie regels. Welk getal bewaart Python precies?
 
-Een spel bewaart de score in één byte met min-teken. De score begint op 120 en gaat per ronde 5 omhoog. Wat is de score na 1, 2 en 3 rondes? Wat gaat er mis? Wat zou je anders kunnen doen?
+```python
+print(format(0.1, ".20f"))
+print(format(0.5, ".20f"))
+print(format(0.3, ".20f"))
+```
+
+**b.** Voorspel wat deze regels printen. Draai ze daarna.
+
+```python
+print(0.1 * 3)
+print(1.1 + 2.2)
+print(0.5 * 3)
+```
+
+**c.** Schrijf een functie `bijna_gelijk(a, b)` die `True` teruggeeft als het verschil tussen a en b kleiner is dan 0.000001. Test hem met `0.1 + 0.2` en `0.3`.

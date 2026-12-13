@@ -333,10 +333,10 @@ True
 </div>
 
 <!--
-UITLEG stap 5 (0:32 tot 0:34). Eén nieuw idee: vergelijk kommagetallen nooit rechtstreeks met ==, rond eerst af. round(x, 2) rondt af op twee cijfers achter de komma. Wie D2.3 opdracht 6 deed, kent het; voor de rest is dit nieuw, dus ik leg het in één zin uit.
+UITLEG stap 5 (0:32 tot 0:34). Eén nieuw idee: vergelijk kommagetallen nooit rechtstreeks met ==, rond eerst af. round(x, 2) rondt af op twee cijfers achter de komma. Wie D2.3 opdracht 6 deed, kent het. Voor de rest is dit nieuw, dus ik leg het in één zin uit.
 Klik 1 en 2: afgerond is de som precies 0.3. Klik 3 en 4: de vergelijking is nu True. Zo werkte de test van gemiddelde(0.1, 0.2) in D2.3.
 Voor geld: reken in hele centen (integers), niet in euro's met komma: 10 cent + 20 cent is altijd precies 30 cent. Dat staat in opdracht 5.
-Bewust niet in de klas: een marge met abs(). Dat is een tweede manier, voor vwo in opdracht 5a, 5b en 7c.
+Bewust niet in de klas: een marge met abs(). Dat is een tweede manier, voor vwo in opdracht 5a, 5c en 7c.
 -->
 
 ---
@@ -358,13 +358,13 @@ Minder dan 80% goed: nog één keer slide 17, en samen een som kiezen (0.1 * 3 =
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, 4 en 5a
-- Vwo: opdracht 2b, 5 en 6a, 6b
+- Vwo: opdracht 2b, 5a tot en met 5c, 6a en 6b
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 8, of 7 thuis. Ik kijk mee.
+Klaar? Maak opdracht 5 af. Vwo ook 6c en 6d.
 
 </div>
 
@@ -372,7 +372,7 @@ Klaar? Opdracht 8, of 7 thuis. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 8, of 7 thuis).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, en opdracht 7, is huiswerk) en klaar (de rest van opdracht 5, vwo ook 6c en 6d).
 Wie bij controle 3, 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze elf minuten.
 -->
