@@ -2,57 +2,91 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Een **mentaal model** is het plaatje in je hoofd van hoe iets werkt. Het **ontwerpmodel** is hoe het echt werkt. **De interface** is wat je ziet en kunt doen. Een fout ontstaat vaak waar het mentale model en het ontwerpmodel van elkaar verschillen.
+> **Drie modellen.** Een **mentaal model** is het plaatje in je hoofd van hoe iets werkt. Het **ontwerpmodel** is hoe het echt werkt. **De interface** is wat je ziet en kunt doen. Een fout ontstaat vaak waar het mentale model en het ontwerpmodel botsen.
 
 ## Opdracht 1: de drie dozen invullen
 
-Bij elk voorbeeld staat hoe het echt werkt. Vul in: wat denkt de gebruiker (mentaal model), waar botst het, en wat zou je op het scherm veranderen zodat het model klopt.
+Bij elk voorbeeld staat hoe het echt werkt. Vul de drie regels eronder in.
 
-**a. Prullenbak (basis)**
-Op het verzonnen systeem Schilfer sleep je bestanden naar de prullenbak. Ze staan daar nog en je kunt ze terughalen. Dan kies je Leegmaken. Het prullenbak-icoon wordt een leeg icoon en er komt geen melding.
-- Ontwerpmodel: Leegmaken wist de bestanden definitief; ze zijn niet terug te halen.
-- Mentaal model van de gebruiker: ......................................................................
+**a.** Op het systeem Schilfer sleep je bestanden naar de prullenbak. Daar staan ze nog, en je kunt ze terughalen. Dan kies je Leegmaken. Het icoon van de prullenbak wordt leeg en er komt geen melding.
+
+- Ontwerpmodel: Leegmaken wist de bestanden voorgoed; je kunt ze niet terughalen.
+- Mentaal model (wat denkt de gebruiker?): ......................................................................
 - Waar botst het? ......................................................................
-- Verbetering van wat de interface laat zien: ......................................................................
+- Wat moet de interface anders laten zien? ......................................................................
 
-**b. Parkeer-app (basis)**
-In de verzonnen app ParkeerPlus tik je op Start en ziet een groen vinkje met "Parkeren gestart". Je rijdt weg. De app stopt niet vanzelf: je betaalt tot je zelf op Stop tikt.
+**b.** In de app ParkeerPlus tik je op Start en zie je een groen vinkje met "Parkeren gestart". Je rijdt weg. De app stopt niet vanzelf: je betaalt tot je zelf op Stop tikt.
+
 - Ontwerpmodel: je betaalt tot je op Stop tikt, ook als je al weg bent.
-- Mentaal model van de gebruiker: ......................................................................
+- Mentaal model (wat denkt de gebruiker?): ......................................................................
 - Waar botst het? ......................................................................
-- Verbetering van wat de interface laat zien: ......................................................................
+- Wat moet de interface anders laten zien? ......................................................................
 
-**c. Foto weghalen (verdieping)**
-In de verzonnen app Fotobrij veeg je een foto weg uit het overzicht. De foto verdwijnt uit het overzicht. De app maakt een kopie op een server; die kopie blijft staan.
+**c.** (verdieping) In de app Fotobrij veeg je een foto weg uit het overzicht. De foto verdwijnt uit het overzicht. De app heeft een kopie op een server gezet, en die kopie blijft staan.
+
 - Ontwerpmodel: wegvegen haalt de foto alleen uit het overzicht van de app.
-- Mentaal model van de gebruiker: ......................................................................
+- Mentaal model (wat denkt de gebruiker?): ......................................................................
 - Waar botst het? ......................................................................
-- Verbetering van wat de interface laat zien: ......................................................................
+- Wat moet de interface anders laten zien? ......................................................................
 
 ## Opdracht 2: een eigen voorbeeld
 
-Noem iets uit je eigen leven (een app, een apparaat, een knop) waarvan jij ooit iets verkeerd dacht. Vul de drie dozen in.
+Kies iets uit je eigen leven (een app, een apparaat of een knop) waarover je ooit iets verkeerds dacht. Vul de regels in.
 
 - Wat het is: ......................................................................
 - Mijn mentale model (wat ik dacht): ......................................................................
 - Het ontwerpmodel (hoe het echt werkt): ......................................................................
-- Wat het scherm of apparaat had kunnen laten zien: ......................................................................
+- Wat het scherm of apparaat had moeten laten zien: ......................................................................
 
-## Opdracht 3: waarom lijkt het model logisch? (verdieping)
+## Opdracht 3: waarom lijkt het kraanmodel logisch? (verdieping)
+
+Volgens het kraanmodel warmt de kamer sneller op als je de thermostaat hoger zet. Bij een gewone thermostaat klopt dat niet: de ketel staat aan of uit.
 
 **a.** Noem twee apparaten waarbij "meer is sneller of sterker" wel klopt.
 
-**b.** Waarom lijkt het kraanmodel van de thermostaat dan logisch? Schrijf het in één zin.
+**b.** Waarom lijkt het kraanmodel voor de thermostaat dan logisch? Schrijf het op in één zin.
 
-**c.** Noem twee dingen die een ontwerper op of aan een thermostaat kan zetten zodat niemand het kraanmodel krijgt.
+**c.** Noem twee dingen die een ontwerper op of bij een thermostaat kan zetten, zodat niemand het kraanmodel krijgt.
 
-## Opdracht 4: de thermostaat in Python (verdieping, huiswerk)
+## Opdracht 4: de thermostaat in Python (verdieping)
 
-Je gebruikt het bestand `thermostaat.py`. Het rekent per kwartier hoe lang het duurt voor de kamer 19 graden is (start 12 graden). Er zijn twee functies: `kwartieren_aan_uit` en `kwartieren_kraan`. De laatste regels laten de drie instellingen 20, 25 en 30 zien.
+Dit programma rekent per kwartier uit hoe lang het duurt voordat de kamer 19 graden is. Het doet dat voor allebei de modellen, bij de instellingen 20, 25 en 30.
 
-**a.** (traceren) Draai het programma. Schrijf de drie regels uitvoer op. Eerste getal: de instelling. Tweede getal: aantal kwartieren in het aan-uit-model. Derde getal: aantal kwartieren in het kraanmodel.
+```python
+# Hoe lang duurt het voor de kamer 19 graden of warmer is?
+# We rekenen per kwartier. De ketel zet bij vol vermogen 1 graad per kwartier erbij.
+START = 12      # temperatuur van de kamer in graden
+DOEL = 19       # zo warm moet de kamer zijn
+
+
+def kwartieren_aan_uit(instelling):
+    """Aan-uit-model: de ketel loopt op vol vermogen tot de kamer de instelling haalt."""
+    kamer = START
+    kwartieren = 0
+    while kamer < DOEL:
+        kamer = kamer + 1
+        kwartieren = kwartieren + 1
+    return kwartieren
+
+
+def kwartieren_kraan(instelling):
+    """Kraanmodel: hoe meer je de instelling boven de kamer zet, hoe meer warmte."""
+    kamer = START
+    kwartieren = 0
+    while kamer < DOEL:
+        erbij = (instelling - kamer) / 10
+        if erbij > 1:
+            erbij = 1
+        kamer = kamer + erbij
+        kwartieren = kwartieren + 1
+    return kwartieren
+
+
+for instelling in (20, 25, 30):
+    print(instelling, kwartieren_aan_uit(instelling), kwartieren_kraan(instelling))
+```
+
+**a.** Typ het programma over en draai het. Vul de tabel in met het aantal kwartieren.
 
 | instelling | aan-uit-model | kraanmodel |
 | --- | --- | --- |
@@ -60,22 +94,18 @@ Je gebruikt het bestand `thermostaat.py`. Het rekent per kwartier hoe lang het d
 | 25 | | |
 | 30 | | |
 
-**b.** (uitleggen) In `kwartieren_aan_uit` wordt de parameter `instelling` nergens gebruikt. Wat zegt dat over het aan-uit-model?
+**b.** In `kwartieren_aan_uit` wordt `instelling` nergens gebruikt. Wat zegt dat over het aan-uit-model?
 
-**c.** (uitleggen) Welk model hoort bij de grafiek van slide 6 van de les (de lijnen bij 20 en 30 zijn gelijk)? Leg uit met je tabel.
+**c.** In de les zag je een grafiek waarin de kamer bij instelling 20 en bij instelling 30 even snel warm wordt. Bij welk model past die grafiek? Leg het uit met je tabel.
 
-**d.** (traceren) In `kwartieren_kraan` staat `/ 10`. Verander dat in `/ 5`. Voorspel eerst wat er met de rij van het kraanmodel gebeurt, en draai dan. Wat klopt er van je voorspelling?
+**d.** In `kwartieren_kraan` staat `/ 10`. Je verandert dat in `/ 5`. Voorspel wat er gebeurt met de kolom van het kraanmodel.
 
-## Opdracht 5: vraag het aan iemand (sneller klaar, huiswerk basis)
+**e.** Verander `/ 10` in `/ 5` en draai het programma. Klopt je voorspelling?
 
-Vraag een huisgenoot of vriend: "De kamer is koud. Je wilt hem zo snel mogelijk warm. Zet je de thermostaat op de temperatuur die je wilt, of hoger?" Vraag door: "Waarom?"
+## Opdracht 5: vraag het iemand thuis
 
-**a.** Wat zei de persoon, en welk mentaal model past erbij?
+Vraag een huisgenoot of vriend: "De kamer is koud. Je wilt hem zo snel mogelijk warm. Zet je de thermostaat op de temperatuur die je wilt, of hoger?" Vraag daarna: "Waarom?"
 
-**b.** Klopt dat model voor de thermostaat bij jou thuis? Als je het niet weet: hoe zou je het kunnen uitzoeken?
+**a.** Wat zei die persoon? Welk mentaal model past daarbij?
 
-## Zelfcheck
-
-- Ik kan uitleggen wat een mentaal model is en een voorbeeld geven.
-- Ik kan in een voorbeeld aanwijzen waar het mentale model en het ontwerpmodel botsen.
-- Ik kan één verandering op het scherm noemen die het model van de gebruiker bijstuurt.
+**b.** Klopt dat model voor de thermostaat bij jou thuis? Weet je het niet, hoe kun je het uitzoeken?
