@@ -14,7 +14,7 @@ Tabel, document of graaf
 <!--
 Les H2.2. Vorige les: H2.1 Niet alles is een tabel (documenten en grafen). Volgende les: H2.3 Practicum: een database voor een echte situatie.
 Ik leg klaar: wisbordjes en stiften, kladpapier, werkblad H2.2 (één per leerling) en exit-tickets.
-Voor opdracht 5 (huiswerk) staat afweging.py in deze map. Ik zet het klaar in de leeromgeving.
+Voor opdracht 6 (huiswerk) staat afweging.py in deze map. Ik zet het klaar in de leeromgeving.
 Ik kijk eerst de briefjes van het exit-ticket van H2.1 door. Heeft minder dan 80% vraag 3 goed (welke vorm bij via via), dan doe ik na slide 2 nog één voorbeeld van een lijnenvraag.
 -->
 
@@ -147,7 +147,7 @@ UITLEG stap 2 (0:13 tot 0:15). Eén idee: een kopie in een document kost bij elk
 Ik loop de code regel voor regel na en zeg de waarden hardop: "boek is nu Het stille meer, i is 0, daar staat Eva Lind." Haakt een leerling af, dan schrijf ik de drie documenten op het bord en loop ik met mijn vinger langs de lus.
 Hardop: "Ik loop langs alle documenten. In elk document loop ik langs de auteurs. Staat daar Eva Lind? Dan vervang ik die. Vergeet ik een document, dan staat er in de ene Eva Lind en in de andere Eva Dekker. Is dat dezelfde persoon? De database weet het niet."
 Dit is de redundantie uit H1.4: hetzelfde feit op meer dan één plek. In de tabel staat het feit één keer: één cel, geen tegenspraak. Ik zeg het woord redundantie hardop, want de klas kent het.
-Ik zeg er eerlijk bij dat je in een document ook een verwijzing naar de auteur kunt zetten (een nummer). Dan heb je geen kopie meer, maar wel weer een koppeling, en lezen gaat langzamer. Dat is een afweging, geen fout. Vwo bekijkt dit in opdracht 3d.
+Ik zeg er eerlijk bij dat je in een document ook een verwijzing naar de auteur kunt zetten (een nummer). Dan heb je geen kopie meer, maar wel weer een koppeling, en lezen gaat langzamer. Dat is een afweging, geen fout. Vwo bekijkt dit in opdracht 3d en 3e.
 UPDATE komt er niet bij. In de tabel is het één cel. Hoe je dat in SQL schrijft, hoort niet bij dit thema. In `afweging.py` staat het al en de leerlingen voeren het alleen uit.
 -->
 
@@ -345,9 +345,9 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 samen met de klas voordat h
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3, dan 4
-- Vwo: opdracht 3a tot c, dan 5
+- Vwo: opdracht 3a tot en met 3c, dan 5
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? De drie vragen, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -359,9 +359,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de drie vragen in het kader, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3, 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je je reden?". Alles gaat op papier, dus een computer is niet nodig.
-Opdracht 6 (computer, afweging.py) is huiswerk, ongeveer 15 minuten.
+Huiswerk: havo opdracht 6a tot en met 6d, vwo 3d, 3e en 6, met de computer (afweging.py).
 Het lesplan zegt per opdracht hoeveel minuten ik reken.
 -->
 

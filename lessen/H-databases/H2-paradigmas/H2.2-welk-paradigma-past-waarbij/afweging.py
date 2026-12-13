@@ -1,7 +1,7 @@
 """Dezelfde boeken als documenten en als tabellen: wat kost een wijziging, wat kost lezen?
 
 Zet dit bestand in een map en start het (bijvoorbeeld in Thonny). Er is niets te installeren:
-sqlite3 zit bij Python. Alle namen en titels zijn verzonnen.
+sqlite3 zit bij Python.
 De tabellen leven alleen in het geheugen, dus je kunt niets kapotmaken.
 """
 import sqlite3
