@@ -161,7 +161,7 @@ SELECT ?x WHERE { ?x ex:woontIn ex:utrecht . }
 <Keuze :opties="['1', '2', '3', '5']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Doel 1. Gegevens: de vier regels op de slide (ook op werkblad opdracht 0). Goed: B, twee rijen (leerling12 en leerling7).
+CONTROLE 1 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Doel 1. Gegevens: de vier regels op de slide (ook in de tabel School op het werkblad). Goed: B, twee rijen (leerling12 en leerling7).
 Wie A kiest, telt alleen Sam of vergeet leerling7. Wie C kiest, telt Yara mee (die woont in Zeist, een andere plaats). Wie D kiest, telt alle leerlingen. Het patroon filtert, het geeft niet alles.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en lopen we alle feiten met woontIn langs.
 -->
@@ -259,7 +259,7 @@ Wat doet de query van net?
 <!--
 CONTROLE 4 (0:30 tot 0:31). De klas gebruikt de wisbordjes. Doel 3. Goed: C.
 Wie A of B kiest, denkt nog in tabellen. Dat is de JOIN uit C5.4, en hier is dat de gedeelde variabele. Wie D kiest, gaat uit van de naam, terwijl het adres telt.
-Ik zeg erbij dat dit alleen werkt als de bronnen dezelfde adressen gebruiken. Hebben ze dat niet afgesproken, dan heb je een extra feit nodig dat zegt dat twee adressen hetzelfde ding zijn (owl:sameAs uit H3.1 opdracht 5).
+Ik zeg erbij dat dit alleen werkt als de bronnen dezelfde adressen gebruiken. Hebben ze dat niet afgesproken, dan heb je een extra feit nodig dat zegt dat twee adressen hetzelfde ding zijn (owl:sameAs uit H3.1 opdracht 5b).
 Heeft minder dan 80% het goed, dan laat ik slide 13, klik 3, nog eens zien.
 -->
 
@@ -285,9 +285,9 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af en kort ik het z
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis: opdracht 2 en 3
-- Verdieping: opdracht 3 en 4
+- Verdieping: opdracht 3a, 3b en 4
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -299,7 +299,7 @@ Klaar? Opdracht 5 en 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 en 6 doe je thuis) en klaar (opdracht 5 en 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 en 6 doe je thuis) en klaar (opdracht 5 en 6).
 Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 5 en 6 zijn huiswerk (computer nodig).
 -->
 
