@@ -31,7 +31,7 @@ print(sam.opnemen(200), sam.saldo)
 <Keuze :opties="['True 130', 'False 100', 'False 130', 'False 230']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en opnemen. Hij staat op het bord of op de volgende slide in het werkblad.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en opnemen. Hij staat op het bord en bovenaan het werkblad.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is C: na storten is het saldo 130; opnemen(200) is meer dan 130, dus False en het saldo blijft 130. Wie A kiest, vergeet de controle. Wie B kiest, vergeet de storting. Wie D telt de 200 erbij.
 Vervolgvraag, mondeling: "Wie is self bij sam.opnemen(200)?" De kaart van sam.
@@ -317,14 +317,14 @@ Heeft minder dan 80% het goed, dan maken we 1b samen af op het bord en kort ik h
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: 2, 3a, 3b. Verdieping: 3c, 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
-- Ik kijk mee; opdracht 4 is huiswerk
+- Basisroute: opdracht 2, 3a en 3b
+- Verdiepingsroute: opdracht 3c en 5
+- Eerste twee minuten: geen hulp
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7.
+Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7.
 
 </div>
 
@@ -332,7 +332,7 @@ Klaar? Opdracht 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: opdracht 2 (4 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 3c (3 minuten) en 5 op papier (5 minuten). Wat niet af is, wordt huiswerk.
 Vaste vraag aan wie vastloopt: "Welke klasse zoekt Python eerst?" Over de aanpak vraag ik: "Hoe controleer je dat?"
