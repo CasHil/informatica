@@ -2,35 +2,13 @@
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
 
-Leg je feedbacklijst van P.7 (deel B en C) ernaast.
+Leg je feedbacklijst van P.7 ernaast. Opdracht 1, 2 en 4 doe je met je groep, opdracht 3 alleen.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: maak taken van jullie opmerkingen (groep)
 
-## Dit heb je nodig
+> **Zo ziet een taak eruit.** Een taak begint met een werkwoord, heeft één eigenaar, een schatting van hoogstens 12 minuten en een **klaar-als** dat een ander kan zien. Niet: "Het menu verbeteren." Wel: "Zet 'gekocht' in het menu. Klaar als het menu 'levering (gekocht)' toont."
 
-**Een taak** heeft een werkwoord, één eigenaar, een schatting van hoogstens 12 minuten en een **klaar-als** dat je kunt zien. Waarom 12? Keer 1,5 is dat 18 minuten, en dat past in de 20 bouwminuten van één lid.
-
-- Niet: "Het menu verbeteren."
-- Wel: "Zet 'gekocht' in het menu. Klaar als het menu 'levering (gekocht)' toont."
-
-**Capaciteit** = aantal personen keer 20 bouwminuten. Een groep van drie heeft 60 bouwminuten, een groep van vier 80.
-
-**Schatting keer 1,5.** We schatten bijna altijd te laag, want we vergeten testen, vastleggen en vastlopen. Rekenregel: schatting keer 1,5. Dit is een vuistregel, geen wet. In P.9 kijk je of hij klopt.
-
-**Reserve** = capaciteit min de som van de taken (keer 1,5). Houd reserve.
-
-**Een taak sluit je in vier stappen af:**
-
-1. Controleer het klaar-als.
-2. Doe alle tests opnieuw.
-3. Leg vast en deel (zoals in P.4).
-4. Vink af op het bord.
-
-Hoe dit meetelt voor je eindcijfer staat in het [beoordelingskader bij P.1](../P.1-een-kans-zien/antwoorden.md).
-
-## Deel A: van opmerking naar taak
-
-Neem de opmerkingen die jullie kozen in P.7 (deel C). Maak er taken van. Elke taak heeft een werkwoord en een klaar-als dat je kunt zien. Eén eigenaar per taak. Een taak van meer dan 12 minuten geschat knip je in twee.
+Maak van elke opmerking die jullie in P.7 kozen een taak. Is een taak meer dan 12 minuten, knip hem dan in twee.
 
 | Nr uit P.7 | Taak (begin met een werkwoord) | Klaar als | Eigenaar | Schatting (minuten) | Keer 1,5 |
 | --- | --- | --- | --- | --- | --- |
@@ -40,13 +18,17 @@ Neem de opmerkingen die jullie kozen in P.7 (deel C). Maak er taken van. Elke ta
 | | | | | | |
 | | | | | | |
 
-Beginzinnen als je vastzit: "Ik ga ...", "Klaar als ...", "Ik schat ... minuten".
+Vast? Begin met "Ik ga …", "Klaar als …" of "Ik schat … minuten".
 
-## Deel B: past het?
+## Opdracht 2: reken uit wat past (groep)
 
-Aantal leden: ........  Capaciteit: aantal leden keer 20 = ........ bouwminuten
+> **Zo reken je.** Elk lid heeft 20 bouwminuten. **Capaciteit** = aantal leden keer 20. We schatten bijna altijd te laag, want we vergeten testen, vastleggen en vastlopen. Reken daarom met de schatting keer 1,5. **Reserve** = capaciteit min de opgetelde taken.
 
-Tel de taken keer 1,5 op, in volgorde van belang, tot je erbij of erboven komt.
+**a.** Reken de capaciteit uit.
+
+Aantal leden: ........  Capaciteit: ........ keer 20 = ........ bouwminuten
+
+**b.** Tel de taken (keer 1,5) op, in volgorde van belang. Stop als je over de capaciteit gaat.
 
 | Taak | Keer 1,5 | Opgeteld | Past? |
 | --- | --- | --- | --- |
@@ -56,47 +38,64 @@ Tel de taken keer 1,5 op, in volgorde van belang, tot je erbij of erboven komt.
 | | | | |
 | | | | |
 
-Reserve: capaciteit min het laatste opgetelde getal dat past = ........ minuten.
+**c.** Hoeveel reserve houden jullie over? ........ minuten
 
-Vwo: welke taak moet eerst af voor een andere kan beginnen? Schrijf de volgorde op.
+**d.** (vwo) Welke taak moet af zijn voordat een andere kan beginnen? Schrijf de volgorde op.
 
 ............................................................................................................
 
-Aftekenen bij de docent (mijlpaal P.8a): elke taak heeft werkwoord, eigenaar en klaar-als; de som past; wat afvalt staat op de lijst met een reden.
+Steek je hand op: je docent tekent het plan af (mijlpaal 8a).
 
-## Deel C: bouwlogboek
+## Opdracht 3: bouw je taken, één tegelijk (alleen)
 
-Eén regel per taak. Sluit elke taak af in vier stappen. Noteer hoe lang het duurde.
+Sluit elke taak af in vier stappen:
 
-| Taak | Begonnen om | Af om | Echt duur (min) | Klaar-als gecontroleerd | Alle tests opnieuw | Vastgelegd en gedeeld | Afgevinkt |
+1. Controleer het klaar-als.
+2. Doe alle tests opnieuw.
+3. Leg vast en deel.
+4. Vink af op het bord.
+
+Houd per taak bij hoe lang het duurde en zet een vinkje bij elke stap.
+
+| Taak | Begonnen om | Af om | Duur (minuten) | Klaar-als | Alle tests | Vastgelegd en gedeeld | Afgevinkt |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | | |
 | | | | | | | | |
 | | | | | | | | |
 
-Vwo: schrijf bij elke taak vooraf één test op (wat typ ik, wat verwacht ik) voor je gaat bouwen.
+(vwo) Schrijf vóór je begint bij elke taak één test op: wat typ je in, en wat verwacht je?
 
-Aftekenen bij de docent (mijlpaal P.8b): één taak is klaar. Het klaar-als staat op het scherm, een oude test geeft nog hetzelfde, en je beantwoordt een vraag over je code.
+............................................................................................................
 
-## Deel D: wat we laten liggen
+Is een taak af? Steek je hand op: je docent tekent af (mijlpaal 8b) en stelt een vraag over je code.
 
-Wat in deel B niet paste, schrijf je hier op. Schrijf bij elke opmerking waarom, in woorden over de gebruiker. Dit worden de bekende gebreken in de README van P.9.
+## Opdracht 4: schrijf op wat jullie laten liggen (groep)
 
-| Wat we niet doen | Waarom niet | Wat de gebruiker dan doet |
+Schrijf op wat in opdracht 2 niet paste. Deze lijst komt in P.9 in de README, als bekende gebreken.
+
+| Wat we niet doen | Waarom niet (over de gebruiker) | Wat de gebruiker dan doet |
 | --- | --- | --- |
 | | | |
 | | | |
 
-Eén zin voor de gebruiker: "We bouwen ... niet, omdat ... Daarom kun je ..."
+Schrijf één zin voor de gebruiker: "We bouwen … niet, omdat … Daarom kun je …"
 
 ............................................................................................................
 
-## Deel E: huiswerk
+## Opdracht 5: schrijf het voor de gebruiker (extra)
 
-1. Maak de taken af die niet af zijn (havo ongeveer 15 minuten, vwo ongeveer 25 minuten). Sluit ze af in vier stappen. Vwo: noteer ook de werkelijke tijd per taak in deel C.
-2. Werk de eisenlijst en de functiekaarten bij (ongeveer 5 minuten, iedereen): een opmerking die een nieuwe eis is, komt erbij; een eis die je bouwde, krijgt een vinkje; wat je liet liggen, staat bij "nu niet" met een reden; een functiekaart die door een taak veranderde, pas je aan.
-3. Schrijf je logboekregel voor deze les (wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt).
+Schrijf zo'n zin voor de gebruiker ook voor de andere gebreken uit opdracht 4. Begin niet aan nieuwe functies: het plan is vol.
 
-## Extra: voor wie sneller klaar is
+............................................................................................................
 
-Maak van de laten-liggen-lijst een stukje tekst voor de gebruiker: wat het product niet kan, en wat ze dan doet. Eén zin per gebrek. Begin niet aan nieuwe functies: het plan is voor deze les vol.
+............................................................................................................
+
+## Huiswerk
+
+1. Maak je taken af en sluit ze af in vier stappen (havo ongeveer 15 minuten, vwo ongeveer 25 minuten). Vwo: vul bij opdracht 3 de echte duur van elke taak in.
+2. Werk de eisenlijst en de functiekaarten bij (ongeveer 5 minuten):
+   - een opmerking die een nieuwe eis is, komt erbij;
+   - een eis die je bouwde, krijgt een vinkje;
+   - wat je liet liggen, komt bij "nu niet", met een reden;
+   - een functiekaart die door een taak veranderde, pas je aan.
+3. Vul je logboek in: wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt?

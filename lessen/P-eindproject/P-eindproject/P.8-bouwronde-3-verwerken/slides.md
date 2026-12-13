@@ -14,7 +14,7 @@ Eindproject, les 8: bouwronde 3
 <!--
 VOORAF. Les P.8. Vorige les: demo en feedback (P.7). Volgende les: afmaken en opruimen (P.9).
 Klaarleggen: werkblad P.8 (één per leerling), de feedbacklijst van elke groep uit P.7, wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
-Elke groep heeft een computer met het product. Het voorbeeld in deze les is de voorraadhulp voor Dewi uit P.7 (verzonnen).
+Elke groep heeft een computer met het product. Het voorbeeld in deze les is de voorraadhulp voor Dewi uit P.7.
 Vooraf kijk ik de exit-tickets van P.7 na. Wie bij vraag 3 een keuze zonder reden schreef, spreek ik aan bij het plan.
 -->
 
@@ -221,16 +221,16 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en zeg ik de vier s
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Vast? Hulpkaart, dan buur, dan ik.
+Vast? Eerst je buur, dan ik.
 
 </div>
 
 <Timer :minuten="6" />
 
 <!--
-ZELFSTANDIG WERKEN, plan (0:15 tot 0:21). Werkblad deel A en B.
-Ik zeg de zes punten: wat (deel A en B, daarna bouwen met deel C), hoe (het plan samen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken het plan af) en klaar (de laten-liggen-lijst uitwerken).
-Wie bij controle 2 of 3 fout had, werkt eerst met mij aan deel A. Ik vraag "Hoe controleer je dat een ander dit klaar-als kan zien?" en "Hoe weet je dat deze schatting past?".
+ZELFSTANDIG WERKEN, plan (0:15 tot 0:21). Werkblad opdracht 1 en 2.
+Ik zeg de zes punten: wat (opdracht 1 en 2, daarna bouwen met opdracht 3), hoe (het plan samen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken het plan af) en klaar (opdracht 5).
+Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 1. Ik vraag "Hoe controleer je dat een ander dit klaar-als kan zien?" en "Hoe weet je dat deze schatting past?".
 Per taak: werkwoord, klaar-als, eigenaar, schatting, keer 1,5. Elk lid kiest eigen taken; samen tellen ze op.
 Capaciteit: aantal personen keer 20. Past het niet? Wat het laagste belang heeft, valt af.
 Ik teken het plan af (mijlpaal P.8a): zie het lesplan. Eerst bij groepen die bij de controles twijfelden.
@@ -256,9 +256,9 @@ Wie al weet dat hij iets van een ander nodig heeft (bijvoorbeeld een functie van
 
 # Bouw je taken, één tegelijk
 
-1. Deel C: bouwen en afsluiten
+1. Opdracht 3: bouwen en afsluiten
 2. Eerste twee minuten: geen hulp
-3. Vast? Hulpkaart, dan buur, dan ik
+3. Vast? Eerst je buur, dan ik
 4. Klaar? Hand omhoog
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -270,7 +270,7 @@ Eén taak per keer. Schrijf op hoe lang.
 <Timer :minuten="20" />
 
 <!--
-ZELFSTANDIG WERKEN, bouwen (0:23 tot 0:43). Werkblad deel C (bouwlogboek). Eén taak per keer, afsluiten in vier stappen, opschrijven hoe lang het duurde. De eerste twee minuten werkt iedereen zonder hulp. Klaar: de laten-liggen-lijst uitwerken. Het werk gebeurt op de computer. Opstarten hoeft niet meer, want de computers staan aan.
+ZELFSTANDIG WERKEN, bouwen (0:23 tot 0:43). Werkblad opdracht 3 (bouwlogboek). Eén taak per keer, afsluiten in vier stappen, opschrijven hoe lang het duurde. De eerste twee minuten werkt iedereen zonder hulp. Klaar: opdracht 5. Het werk gebeurt op de computer. Opstarten hoeft niet meer, want de computers staan aan.
 Ik loop rond, teken af (mijlpaal P.8b): per groep één taak die klaar is. Ik kijk naar het klaar-als en laat één oude test uitvoeren, en stel elk lid een vraag over zijn taak.
 Ik zie vaak twee taken tegelijk. Dan zeg ik: "Welke eerst? Zet de andere terug." Bij afvinken zonder tests vraag ik: "Wat zegt je logboek?"
 Om 0:33 zeg ik: "Halverwege. Ligt jullie plan nog goed? Past wat nog moet in de resterende tijd?"
@@ -287,7 +287,7 @@ Om 0:40 zeg ik: "Nog drie minuten. Maak de taak af waar je mee bezig bent; begin
 4. Leg vast en deel
 
 <!--
-BORD BIJWERKEN (0:43 tot 0:45). Elke groep: wat klaar is, afvinken. Wat niet af is: terug op de lijst, met wat er nog moet. Wat afvalt (laten liggen): één zin met reden voor de README van P.9, en één zin die je tegen Dewi kunt zeggen.
+BORD BIJWERKEN (0:43 tot 0:45). Werkblad opdracht 4. Elke groep: wat klaar is, afvinken. Wat niet af is: terug op de lijst, met wat er nog moet. Wat afvalt (laten liggen): één zin met reden voor de README van P.9, en één zin die je tegen Dewi kunt zeggen.
 Voorbeeld: "De zoekfunctie bouwen we niet: er staan nu 80 producten, en bladeren kost Dewi een halve minuut. Dat kunnen we in het plan voor later zetten."
 -->
 

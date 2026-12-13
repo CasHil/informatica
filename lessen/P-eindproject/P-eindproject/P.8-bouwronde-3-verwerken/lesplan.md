@@ -12,212 +12,195 @@
 | **Volgende les** | P.9 Bouwronde 4: afmaken en opruimen |
 | **Voorkennis** | de feedbacklijst met last, werk en een keuze van drie tot vijf opmerkingen (P.7); alle tests opnieuw na een verandering en een uitbreiding in vier stappen (D1.24); opknappen zonder dat de uitvoer verandert (D1.20); de eisenlijst en de functiekaarten van de groep (P.2, P.3); het takenbord, vastleggen en delen, de stand-up (P.4, P.5); de testtabel (P.6) |
 
-**Mijlpaal 8: feedback verwerkt.** Volgens de tabel in [Beoordeling eindproject (P.1)](../P.1-een-kans-zien/antwoorden.md#de-mijlpalen-per-les): de gekozen punten uit de feedbacklijst zijn gebouwd, de gekozen zou-moeten-eisen zijn gemaakt, en ontwerp en eisenlijst zijn bijgewerkt. De groep tekent af, de docent doet een steekproef. Er is geen tweede rubric. Deze les is bewijs voor onderdeel 2 (eisen, niveau 3: de lijst is bijgewerkt na de demo, met een reden), onderdeel 3 (ontwerp, niveau 3: bijgewerkt toen het product veranderde), onderdeel 4 (werking), onderdeel 6 (feedback verwerken) en onderdeel 8 (samenwerken). De mijlpaal is in de les in twee delen af te tekenen (8a het plan, 8b een taak klaar); het bijwerken van ontwerp en eisenlijst is het slot van de les en het huiswerk (deel E). De steekproef daarvoor doe ik in de eerste minuten van P.9.
+**Mijlpaal 8: feedback verwerkt** ([beoordeling eindproject, P.1](../P.1-een-kans-zien/antwoorden.md#de-mijlpalen-per-les)). De gekozen punten uit de feedbacklijst zijn gebouwd, en ontwerp en eisenlijst zijn bijgewerkt. In de les teken je twee delen af: 8a het plan en 8b een taak klaar. Het bijwerken van ontwerp en eisenlijst is huiswerk; doe daar de steekproef van in de eerste minuten van P.9. Deze les is bewijs voor onderdeel 2 (eisen), 3 (ontwerp), 4 (werking), 6 (feedback verwerken) en 8 (samenwerken).
 
-**Wat P.1 tot en met P.7 de groep hebben gegeven** (gelezen in de lesplannen en in de antwoorden van P.1):
+**Voor de les:** lees de beoordelingen van de groepsgenoten uit P.7 (opdracht 6). Zeggen twee leden dat een derde weinig deed, en bevestigen logboek en gedeelde versie dat, help die groep dan bij het plan het werk opnieuw te verdelen.
 
-- P.2: de eisenlijst met moet, zou moeten, kan en nu niet; bij "nu niet" staat een reden. Een opmerking uit de demo die blijft liggen, wordt vandaag "nu niet" met een reden, en een opmerking die een nieuwe eis is, komt erbij.
-- P.3: het ontwerp met functiekaarten. Verandert een functie door een taak, dan verandert de kaart mee.
-- P.4 en P.5: het takenbord (een kaart heeft één eigenaar, een klaar-als en een ronde; de rondes zijn P.5, P.6, P.8 en P.9), versiebeheer met vastleggen en delen, en de stand-up van twee minuten met drie vragen (vorige les, nu, blokkade).
-- P.6: de testtabel; alle tests opnieuw doen kent de groep dus.
-- P.7: de feedbacklijst met last, werk en een besluit (nu, later, laten), drie tot vijf gekozen opmerkingen en minstens één bewust gelaten opmerking; en de eerste beoordeling door groepsgenoten (deel E van P.7).
-
-Voor de les lees ik de beoordelingen van de groepsgenoten uit P.7. Zeggen twee leden van een groep dat een derde weinig deed, en bevestigen logboek en gedeelde versie dat, dan help ik die groep bij het plan met het herverdelen van het werk (zo staat het in P.1).
-
-Wat vervolgens van deze les afhangt: P.9 vraagt de groep schatting en werkelijk te vergelijken (het bouwlogboek van deel C) en de lijst van wat afvalt als bekende gebreken in de README te zetten (deel D). Beide staan in deze les.
+**Wat P.9 nodig heeft:** het bouwlogboek met schatting en echte duur (werkblad opdracht 3) en de lijst van wat blijft liggen (opdracht 4), die in de README de bekende gebreken wordt.
 
 ## Leerdoelen
 
 Aan het eind van deze les kan de leerling:
 
-1. een opmerking uit de demo **omzetten** in een taak die klein genoeg is (toepassen): een werkwoord, een schatting van hoogstens 12 minuten (keer 1,5 past dat in de 20 bouwminuten van één lid), één eigenaar en een klaar-als dat je kunt zien. Je laat het zien door in deel A een taak op te schrijven met die vier onderdelen (controle 1, mijlpaal 8a, exit-ticket vraag 1);
-2. **uitrekenen** hoeveel taken in de tijd van de groep passen (toepassen): capaciteit tegen schatting, met de schattingen keer 1,5, en kiezen wat afvalt, met een reden die over de gebruiker gaat. Je laat het zien door capaciteit, opgetelde taken en reserve uit te rekenen en op te schrijven wat afvalt (controle 2, deel B, exit-ticket vraag 2);
-3. een taak **afsluiten** in vier stappen (toepassen): klaar-als controleren, alle tests opnieuw, vastleggen en delen, afvinken. Je laat het zien door de vier stappen in volgorde te noemen en ze bij de eigen taak te doen (controle 3, deel C, exit-ticket vraag 3).
+1. een opmerking uit de demo **omzetten** in een taak (toepassen): een werkwoord, hoogstens 12 minuten, één eigenaar en een klaar-als dat je kunt zien. Je ziet het in controle 1, mijlpaal 8a en exit-ticket vraag 1;
+2. **uitrekenen** hoeveel taken in de tijd van de groep passen (toepassen): capaciteit tegen schatting keer 1,5, en kiezen wat afvalt met een reden over de gebruiker. Je ziet het in controle 2, werkblad opdracht 2 en exit-ticket vraag 2;
+3. een taak **afsluiten** in vier stappen (toepassen): klaar-als controleren, alle tests opnieuw, vastleggen en delen, afvinken. Je ziet het in controle 3, werkblad opdracht 3 en exit-ticket vraag 3.
 
-Waarom dit ertoe doet: een plan dat niet past, valt halverwege uit elkaar, en niemand weet dan nog wat af is. Een plan dat past, met een lijst van wat je bewust laat liggen, geeft rust en een eerlijk verhaal aan de gebruiker. In P.9 staan geen nieuwe functies meer op het programma: wat je nu niet kiest, komt er niet meer in.
+De doelen komen op slide 6, nadat de klas op slide 3 tot 5 zelf heeft gezien dat zeven taken niet in één les passen.
 
-De doelen komen op slide 6, na de ontdekking op slide 3 tot en met 5. Dat is een bewuste keuze: de leerlingen zien eerst zelf dat zeven taken niet in één les passen, daarna krijgt het plannen een naam. De slide toont per doel het werkwoord en het criterium.
+Dit is een projectles: ongeveer 15 minuten instructie, 6 minuten plannen, 2 minuten stand-up, 20 minuten bouwen, 2 minuten bord en 5 minuten afsluiting. Er komt geen nieuwe Python bij.
 
-**Dit is een projectles, en de tijdsverdeling wijkt af van het lesmodel.** Er komt geen nieuwe Python bij. Er zijn drie kleine ideeën: de taak met een klaar-als, capaciteit tegen schatting, en de vier stappen van afsluiten. De instructie duurt ongeveer 15 minuten: een opening van 7 minuten, dan drie korte stukken van 2, 2 en 1 minuut, elk gevolgd door een controle van 1 minuut. Daarna plannen de groepen 6 minuten, staat het team 2 minuten staand overleg, en bouwt elk lid 20 minuten. De laatste 2 minuten gaan naar het bord en het exit-ticket krijgt 5.
+Vaste woorden:
 
-Vaste woorden: een **taak** is een stuk werk met een werkwoord, een eigenaar en een **klaar-als**; het is dezelfde taak als de kaart op het takenbord van P.4, nu met een schatting. De **schatting** is het aantal minuten dat je denkt nodig te hebben, en hoogstens 12: keer 1,5 is dat 18, en dat past in de 20 bouwminuten van één lid. Wat groter is, knip je in twee. Een opmerking met werk "klein" (P.7, ongeveer 10 minuten) is één taak; "middel" of "groot" knip je. De **capaciteit** is het aantal bouwminuten dat de groep heeft: personen keer 20. De **reserve** is wat overblijft als de taken (keer 1,5) zijn opgeteld. Wat **afvalt** komt in de lijst "laten liggen": de **bekende gebreken** (term uit D1.25 en P.10), met een reden.
+- **Taak:** een kaart op het takenbord (P.4) met een werkwoord, één eigenaar, een schatting en een **klaar-als**.
+- **Schatting:** hoogstens 12 minuten. Keer 1,5 is dat 18, en dat past in de 20 bouwminuten van één lid. Werk "klein" uit P.7 is één taak; "middel" of "groot" knip je.
+- **Capaciteit:** personen keer 20 bouwminuten. **Reserve:** wat overblijft na de opgetelde taken (keer 1,5).
+- **Laten liggen:** wat afvalt, met een reden. In P.9 worden het de **bekende gebreken** (D1.25).
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over last en werk (P.7), wisbordjes | Schrijft een letter, steekt op |
-| 0:02 | Ontdekken | 3, 4, 5 | Zeven taken op een tijdlijn met een streep op 60 minuten | Voorspelt hoeveel passen, kijkt, zegt wat het betekent |
-| 0:06 | Leerdoelen | 6 | Benoemt de drie doelen en het waarom | Luistert |
-| 0:07 | Uitleg stap 1 en voordoen | 7, 8 | Een opmerking wordt een taak, hardop | Zegt mee: werkwoord, klaar-als, eigenaar |
-| 0:09 | Controle van begrip 1 | 9 | Wisbordvraag: welke taak is goed? | Schrijft, steekt op |
-| 0:10 | Uitleg stap 2 en voordoen | 10 | Capaciteit uitrekenen, schatting keer 1,5, wat afvalt | Rekent mee |
-| 0:12 | Controle van begrip 2 | 11 | Wisbordvraag: wat past in 80 minuten? | Schrijft, steekt op |
-| 0:13 | Uitleg stap 3 | 12 | De vier stappen van afsluiten | Zegt de volgorde |
-| 0:14 | Controle van begrip 3 | 13 | Wisbordvraag: je taak werkt, wat nu? | Schrijft, steekt op |
-| 0:15 | Zelfstandig werken: plan | 14 | Loopt rond, tekent het plan af | Maakt taken, schat, telt op, kiest wat afvalt |
-| 0:21 | Stand-up | 15 | Bewaakt de tijd | Zegt: wat is af, wat bouw ik nu, waar loop ik vast |
-| 0:23 | Zelfstandig werken: bouwen | 16 | Loopt rond, tekent af | Bouwt de taken, sluit af in vier stappen |
-| 0:43 | Bord bijwerken | 17 | Loopt rond | Vinkt af, schrijft laten-liggen met reden, legt vast |
-| 0:45 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult briefje in |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over last en werk | Schrijft een letter op |
+| 0:02 | Ontdekken | 3 tot 5 | Zeven taken op een tijdlijn, streep op 60 | Voorspelt hoeveel er passen |
+| 0:06 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
+| 0:07 | Uitleg en voordoen: de taak | 7 en 8 | Maakt hardop een taak van een opmerking | Zegt mee |
+| 0:09 | Controle 1 | 9 | Wisbordvraag | Schrijft een letter op |
+| 0:10 | Uitleg en voordoen: capaciteit | 10 | Rekent keer 1,5 en telt op | Rekent mee |
+| 0:12 | Controle 2 | 11 | Wisbordvraag | Schrijft een letter op |
+| 0:13 | Uitleg: afsluiten | 12 | De vier stappen | Zegt de volgorde |
+| 0:14 | Controle 3 | 13 | Wisbordvraag | Schrijft een letter op |
+| 0:15 | Plan | 14 | Loopt rond, tekent 8a af | Opdracht 1 en 2 |
+| 0:21 | Stand-up | 15 | Bewaakt de tijd | Drie vragen |
+| 0:23 | Bouwen | 16 | Loopt rond, tekent 8b af | Opdracht 3 |
+| 0:43 | Bord bijwerken | 17 | Loopt rond | Opdracht 4, vinkt af, legt vast |
+| 0:45 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is slide 10: 2 minuten, met daarna een wisbordvraag.
 
-Optelling: 2 + 4 + 1 + 2 + 1 + 2 + 1 + 1 + 1 + 6 + 2 + 20 + 2 + 4 + 1 = 50 minuten (ophaalvraag, ontdekken, doelen, drie korte stukken uitleg van 2, 2 en 1 minuut met telkens 1 minuut controle, plan, overleg, bouwen, bord, exit-ticket, vooruitblik).
-
-Loopt de les uit: controle 3 (slide 13) vervalt als eerste; ik zeg de vier stappen zelf nog een keer. Scheelt dat te weinig, dan wordt het plan korter: elke groep maakt taken voor één persoon af en rekent de rest thuis uit; het afvinken van het bord (slide 17) wordt huiswerk. Het bouwen kort ik niet in: het is het enige moment dat de groep dit in de les kan doen. Het exit-ticket sla ik nooit over.
+> **Loopt de les uit?** Sla controle 3 (slide 13) over en zeg de vier stappen zelf nog eens. Is dat niet genoeg, laat elke groep dan alleen de taken van één lid uitrekenen en de rest thuis; het bord bijwerken (slide 17) wordt dan huiswerk. Kort het bouwen en het exit-ticket nooit in.
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** Eén ophaalvraag uit P.7: Dewi kan haar hoofdtaak niet doen, de oplossing kost 5 minuten. Wat doe je? Iedereen schrijft een letter op het wisbordje en steekt op mijn teken tegelijk op.
+**Slide 2, 2 minuten.** "Dewi kan haar hoofdtaak niet doen. Herstellen duurt 5 minuten. Wat doe je?" Bordjes tegelijk omhoog.
 
-- Goed antwoord: A (doen). Veel last, weinig werk, en het blokkeert de hoofdtaak.
-- Wie B (plannen) kiest, kijkt alleen naar werk en ziet niet dat vijf minuten weinig is.
-- Wie C of D kiest, ziet de last niet. Vraag: "Kan Dewi haar taak doen?"
-- Vervolgvraag, mondeling: "Wat is de regel voor wat de hoofdtaak blokkeert?" Het gaat altijd eerst, ook als het werk groot is.
-- Tweede vraag, mondeling, uit D2.3 (een eerdere unit): "Wanneer schrijf je het verwachte antwoord van een test op: voor of na het uitvoeren? Waarom?" Ervoor: anders neem je het uit de code over. Dat heb ik straks nodig bij het klaar-als. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
-- Brug: "Je hebt een gekozen lijst uit P.7. Vandaag maak je er een plan van dat past."
+- Goed: A, doen. Veel last, weinig werk, en het blokkeert de hoofdtaak.
+- B: kijkt alleen naar het werk en vergeet dat vijf minuten weinig is.
+- C of D: ziet de last niet. Vraag: "Kan Dewi haar taak doen?"
+
+Vraag daarna mondeling, met een naamstokje: "Wanneer schrijf je het verwachte antwoord van een test op: voor of na het uitvoeren?" Ervoor, anders neem je het over uit de code. Dat heb je straks nodig bij het klaar-als.
 
 ## Uitleg in kleine stappen
 
-Elke stap brengt één nieuw idee. Tussen de stappen zit steeds iets wat de leerling doet.
-
-| Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
+| Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Er past niet alles in de tijd, dus je moet kiezen (zelf ontdekt) | Nog geen schatting keer 1,5, nog geen taakvorm |
-| 1 | 7, 8 | Een taak heeft een werkwoord, een eigenaar en een klaar-als dat je ziet | Geen sprints, geen planningsprogramma: het takenbord uit P.4 is genoeg |
-| 2 | 10 | Capaciteit (personen keer 20) tegen schatting keer 1,5, en wat afvalt | Geen punten, geen formules voor onzekerheid; de 1,5 is een vuistregel |
-| 3 | 12 | Een taak is pas af na vier stappen | Geen nieuwe regels voor versiebeheer: vastleggen en delen zoals in P.4 |
+| 0 | 3 tot 5 | Niet alles past in de tijd, dus je moet kiezen | De factor 1,5, de vorm van een taak |
+| 1 | 7 en 8 | Een taak heeft een werkwoord, een eigenaar en een klaar-als | Sprints, planningsprogramma's |
+| 2 | 10 | Capaciteit tegen schatting keer 1,5, en wat afvalt | Punten, formules; 1,5 is een vuistregel |
+| 3 | 12 | Een taak is pas af na vier stappen | Nieuwe regels voor versiebeheer |
 
-**Ontdekken (slide 3 tot en met 5, 4 minuten).**
+**Slides 3 tot 5, 4 minuten.** Zeg tot slide 5 niets over de factor 1,5.
 
-1. Slide 3 (1 minuut). Ik vertel: de groep van Eva, Tim en Mo heeft zeven taken van de feedbacklijst gemaakt, in volgorde van belang, met een schatting in minuten. Elk lid heeft vandaag 20 minuten om te bouwen, ze zijn met zijn drieën. Iedereen schrijft op het wisbordje: hoeveel taken passen? Bordjes omhoog; ik turf 1 tot 3, 4 of 5, 6 of 7.
-2. Slide 4 (2 minuten). De klas let op waar de balk de streep passeert. Elke klik legt de volgende taak achter de vorige, op een tijdlijn met een streep op 60 minuten. Bij klik 5 gaat de balk over de streep (de zoekfunctie, 40 minuten). Ik vraag wat ze zouden doen. Vier taken (34 minuten) passen volgens de schatting.
-3. Slide 5 (1 minuut). Een leerling verklaart in eigen woorden wat de balk liet zien. Dan: "Een plan zegt ook wat niet gebeurt."
+1. Slide 3: "Eva, Tim en Mo maakten zeven taken van hun feedbacklijst, met een schatting. Ze hebben elk 20 minuten om te bouwen." Iedereen schrijft op hoeveel taken passen. Turf 1 tot 3, 4 of 5, 6 of 7.
+2. Slide 4: elke klik legt een taak achter de vorige. Bij klik 5 gaat de zoekfunctie (40 minuten) over de streep. Vraag: "Wat zou je nu doen?" Volgens de schatting passen vier taken (34 minuten).
+3. Een leerling zegt wat de balk liet zien. Dan slide 5: "Een plan zegt ook wat niet gebeurt."
 
-**Verbinding:** op slide 8 koppel ik het klaar-als aan het verwachte antwoord van een test (D2.3 en P.6, een eerdere unit en de vorige les), en op slide 12 "alle tests opnieuw" aan D1.24.
+Helpende vragen: "Wat doe je met wat niet past?" en "Wie bepaalt wat afvalt?"
 
-Ik zeg tot slide 5 niets over de factor 1,5. Vragen die helpen: "Wat doe je met wat niet past?" en "Wie bepaalt wat afvalt?"
+**Verbinding:** het klaar-als is het verwachte antwoord van een test (D2.3, P.6); "alle tests opnieuw" komt uit D1.24.
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 1 minuut. Van opmerking naar taak.** Opmerking uit P.7: "Bij het resultaat zei Dewi: 15 wat? Voorstel: zet pakken erachter." Eén regel per klik:
+**Slide 8, 1 minuut.** De opmerking uit P.7: "Bij het resultaat zei Dewi: 15 wat? Voorstel: zet pakken erachter."
 
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
 | 1 | "Wat ga ik doen? Ik begin met een werkwoord: toon pakken achter het aantal. Niet: het resultaat verbeteren." |
-| 2 | "Wanneer is het af? Als op het scherm melk 15 pakken staat. Dat kan Tim ook zien. En de oude tests geven nog hetzelfde: dat hoort altijd bij klaar." |
-| 3 | "Wie doet het? Mo. Hoe lang? Ik schat 8 minuten: één regel in de functie die het resultaat toont, plus testen." |
+| 2 | "Wanneer is het af? Als er melk 15 pakken op het scherm staat. Dat kan Tim ook zien. En de oude tests geven nog hetzelfde." |
+| 3 | "Wie doet het? Mo. Ik schat 8 minuten: één regel in de functie die het resultaat toont, plus testen." |
 
-Slotzin: "Een oplossing zoeken zonder te weten wanneer ze klaar is, loopt altijd uit."
+Slotzin: "Wie niet weet wanneer iets klaar is, loopt altijd uit."
 
-Deze les toont geen code op een slide. Bij het bouwen loop ik bij een leerling die vastzit de code van de taak regel voor regel na en zeg ik de waarden hardop. Haakt hij af (kan een regel niet uitleggen), dan ga ik terug naar het klaar-als van de taak: wat moet er op het scherm staan?
+**Slide 10, 2 minuten.** De tijdlijn van slide 4, verder.
 
-**Slide 10, 2 minuten. Capaciteit en wat afvalt.** De tijdlijn van slide 4, nu met een klik per stap:
-
-| Klik | Wat ik zeg |
+| Klik | Wat je zegt |
 | --- | --- |
-| 0 | "Drie personen, 20 minuten bouwen: 3 keer 20 is 60. Dat is mijn capaciteit. Zeven taken, 138 minuten: dat past niet." |
-| 1 | "Wij schatten te laag: we vergeten testen, vastleggen, vastlopen. Een vuistregel: reken elke schatting keer 1,5. Geen wet, maar bijna altijd beter dan de schatting zelf. In P.9 kijken jullie of het klopt." |
-| 2 | "Nu tel ik op: 15, 30, 39, 51. Dat past, met 9 minuten reserve. De vijfde komt op 111, dat past niet. De zoekfunctie, de kleur en de mail vallen af. Dat schrijf ik op, met een reden, en ik zeg het aan Dewi." |
+| 0 | "Drie personen, 20 minuten: 3 keer 20 is 60. Dat is de capaciteit. Zeven taken, 138 minuten: dat past niet." |
+| 1 | "We schatten te laag: we vergeten testen, vastleggen en vastlopen. Vuistregel: reken elke schatting keer 1,5. In P.9 kijken jullie of dat klopt." |
+| 2 | "Optellen: 15, 30, 39, 51. Dat past, met 9 minuten reserve. De vijfde komt op 111. De zoekfunctie, de kleur en de mail vallen af. Dat schrijf ik op, met een reden." |
 
 Slotzin: "Reserve is niet verloren. Zonder reserve loopt één tegenvaller de hele les door."
 
-**Slide 12, 1 minuut. Een taak afsluiten.** "Het klaar-als staat op de kaart: ik kijk of het klopt. Dan alle tests, niet alleen de nieuwe: iets nieuws kan iets ouds breken (D1.24). Dan vastleggen, met een bericht dat zegt welke taak. Dan pas afvinken. Wie afvinkt zonder tests, schuift het probleem naar de volgende les."
+**Slide 12, 1 minuut.** "Eerst kijk ik of het klaar-als klopt. Dan alle tests, niet alleen de nieuwe: iets nieuws kan iets ouds breken. Dan vastleggen, met een bericht dat zegt welke taak. Pas dan vink ik af."
+
+Bij het bouwen loop je bij wie vastzit de code regel voor regel na en zeg je de waarden hardop. Haakt de leerling af, ga dan terug naar het klaar-als: wat moet er op het scherm staan?
 
 ## Begeleide inoefening en controle van begrip
 
-Drie controlemomenten waarbij iedereen antwoordt, naast de ophaalvraag op slide 2. Ik ga pas verder als ongeveer 80% het goed heeft. Bij elk moment antwoordt iedereen tegelijk op een wisbordje. Bij een mondelinge vraag wacht ik minstens drie seconden en geef ik de beurt willekeurig (naamstokjes). "Zijn er vragen?" is geen controlemoment. Zit de klas onder de 80%, dan volgen de actie uit de laatste kolom en een extra opgave van hetzelfde soort, vóór het zelfstandig werken.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
-| Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
+| Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Welke taak is goed opgeschreven? | B (toon pakken achter het resultaat, klaar als de uitvoer melk 15 pakken toont) | 1 | Slide 8 terug; bij elke optie de vraag: "Wanneer is dit klaar?" |
-| 2 | 11 | Drie bouwers van 20 minuten, vier taken geschat op 8, 12, 12 en 12. Wat past in 60? | C (de eerste drie: 12, 18 en 18 is 48; de vierde komt op 66) | 2 | Slide 10, klik 1 en 2; nog één rekenvoorbeeld op het bord |
-| 3 | 13 | Je taak werkt. Wat doe je nu? | D (alle tests opnieuw doen) | 3 | Slide 12 terug; de vier stappen hardop, een leerling zegt waarom de volgorde zo is |
-| Aftekenen | 14, 16 | Mijlpaal 8a (het plan) en 8b (een taak klaar) | Zie hieronder | 1, 2, 3 | Niet aftekenen; de groep komt later in de les terug of in P.9 |
+| 1 | 9 | Welke taak is goed opgeschreven? | B | 1 | Terug naar slide 8; vraag per optie: "Wanneer is dit klaar?" |
+| 2 | 11 | Taken 8, 12, 12, 12. Wat past in 60? | C (de eerste drie) | 2 | Slide 10, klik 1 en 2; nog een voorbeeld op het bord |
+| 3 | 13 | Je taak werkt. Wat doe je nu? | D (alle tests) | 3 | Terug naar slide 12; een leerling zegt waarom deze volgorde |
 
-**Ik doe, wij doen, jij doet.** De taak en de capaciteit doe ik voor met het voorbeeld van Dewi (slide 8 en 10). Het afsluiten doen we samen (slide 12 en controle 3). Daarna plant en bouwt elke groep voor het eigen product, met het werkblad als hulp.
+Wat een fout antwoord betekent:
 
-Wat de foute antwoorden betekenen:
+- Moment 1, A: te vaag, geen klaar-als. C: een wens. D: veel te groot.
+- Moment 2, D: rekent zonder keer 1,5 (44 lijkt te passen). B of A: rekent goed, maar neemt te weinig; de derde taak (18) past nog.
+- Moment 3, A: legt iets vast wat nog kan breken. B: de vorige taak is niet af. C: Dewi komt in P.10, niet midden in het bouwen.
 
-- Moment 1, antwoord A (het menu verbeteren): te vaag, geen klaar-als. Antwoord C (zorgen dat Dewi tevreden is): een wens, geen taak; hoe zie je dat? Antwoord D (alles opnieuw bouwen): veel te groot, niet in 20 minuten.
-- Moment 2, antwoord D (alle vier): de leerling rekent met de schatting zonder keer 1,5. 8 plus 12 plus 12 plus 12 is 44, dat past in 60; met keer 1,5 is het 66. Antwoord B (de eerste twee): rekent goed maar neemt te weinig; er blijft 30 minuten over en de derde taak (18) past er nog bij. Antwoord A (alleen de eerste): ook te weinig, er blijft 48 minuten over.
-- Moment 3, antwoord A (vastleggen): de leerling legt iets vast dat nog iets kan breken. Antwoord B (de volgende taak beginnen): de vorige is niet af. Antwoord C (aan Dewi laten zien): de gebruiker komt in P.10, niet middenin het bouwen.
+**Mijlpaal 8a, het plan (slide 14).** Teken af als:
 
-**Mijlpaal 8a: het plan.** Ik teken af tijdens het plan (slide 14). Ik kijk of:
+1. elke taak een werkwoord, een eigenaar en een klaar-als heeft, en hoogstens 12 minuten is;
+2. de taken keer 1,5 zijn opgeteld en niet boven de capaciteit komen;
+3. wat afvalt op de lijst staat, met een reden over de gebruiker.
 
-1. elke taak een werkwoord, een eigenaar en een klaar-als heeft dat je kunt zien, en niet meer dan 12 minuten geschat is (anders knippen);
-2. de schattingen keer 1,5 zijn gerekend en opgeteld, en de som niet boven de capaciteit uitkomt;
-3. wat afvalt op de lijst staat, met een reden die over de gebruiker gaat.
+**Mijlpaal 8b, een taak klaar (slide 16).**
 
-**Mijlpaal 8b: een taak klaar.** Het lid steekt de hand op. Ik doe drie dingen:
-
-1. Ik kijk naar het klaar-als van de taak op het bord en laat het zien op het scherm.
-2. Het lid voert één oude test uit die ik aanwijs.
-3. Ik stel een regelvraag over de code van de taak, naar keuze, en noteer het niveau (0 tot en met 3). Dit is de tweede regelvraag van het project (de eerste was bij mijlpaal 6, P.6 of P.7; de tweede telt voor mijlpaal 9). Elk lid krijgt hem in P.8 of P.9; wie hem niet krijgt, krijgt hem in P.9.
+1. Laat het klaar-als op het scherm zien.
+2. Laat één oude test uitvoeren die jij aanwijst.
+3. Stel een regelvraag over de code van de taak en noteer het niveau (0 tot en met 3). Dit is de tweede regelvraag van het project; wie hem vandaag niet krijgt, krijgt hem in P.9.
 
 ## Zelfstandig werken
 
-**Slide 14, 15 en 16, samen 28 minuten**: plan (6 minuten), stand-up (2) en bouwen (20). Begin pas als controle 2 en 3 goed gingen. Valt dat tegen, dan eerst een rekenvoorbeeld van de klas zelf op het bord.
+**Slides 14 tot 17, 30 minuten.** Begin pas als controle 2 en 3 goed gingen; zet anders eerst nog een rekenvoorbeeld op het bord. De eerste twee minuten van het plan en van het bouwen werkt iedereen zonder hulp. De computers staan al aan met het product open.
 
-De instructie telt mee in de minuten en staat ook op de slides 14 en 16. Ik zeg de zes punten:
+| Opdracht | Inhoud | Tijd | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | Van opmerking naar taak | 2 minuten | in de les | in de les |
+| 2 | Capaciteit, keer 1,5, optellen | 4 minuten | drie of vier taken | alle taken, met volgorde (2d) |
+| | Stand-up (slide 15) | 2 minuten | | |
+| 3 | Bouwen en afsluiten | 20 minuten | in de les | ook een test per taak vooraf |
+| 4 | Wat we laten liggen | 2 minuten | in de les | in de les |
+| 5 | Een zin per gebrek voor de gebruiker | | extra | extra |
 
-- Wat: het plan (deel A en B, 6 minuten), daarna het bouwen (deel C, 20 minuten) en deel D. Deel E is huiswerk.
-- Hoe: het plan maakt de groep samen, elk lid bouwt zijn eigen taken. De eerste twee minuten van het plan en van het bouwen werkt iedereen zonder hulp en loop ik alleen rond.
-- Hoe lang: zes minuten plan, twintig minuten bouwen, met de timer op de slide.
-- Hulp: eerst de hulpkaart op het werkblad, dan je buur, dan ik.
-- Het werk: ik teken het plan af (mijlpaal 8a) en een klare taak (mijlpaal 8b). Wat niet af komt, is huiswerk.
-- Klaar: de laten-liggen-lijst uitwerken tot een zin per gebrek voor Dewi (de extra opdracht), zonder nieuwe functies.
+Wie bij controle 2 of 3 fout zat, begint met jou aan opdracht 1, met de taak van Dewi als voorbeeld. Vraag bij opdracht 1 "Kan een ander dit klaar-als zien?" en bij opdracht 2 "Hoe weet je dat dit past?".
 
-| Stap op het werkblad | Soort | Inhoud | Richttijd | Havo | Vwo |
-| --- | --- | --- | --- | --- | --- |
-| A | synthese | Van de gekozen opmerkingen taken maken | 2 minuten | in de les | in de les |
-| B | vastzetting | Schatten, keer 1,5, optellen, afvallen | 4 minuten | drie of vier taken | alle taken, met afhankelijkheden |
-| C | synthese | Bouwen en afsluiten, bouwlogboek bijhouden | 20 minuten | in de les | in de les, plus een test per taak vooraf |
-| D | verdieping | Laten liggen opschrijven en in de eisenlijst bij "nu niet" zetten, met reden | 2 minuten | in de les | in de les |
-| E | vastzetting | Taken afmaken die niet af zijn; eisenlijst en functiekaarten bijwerken | huiswerk | 15 + 5 minuten | 25 + 5 minuten, met werkelijke tijd per taak |
-
-Wie bij controle 2 of 3 fout had, werkt de eerste minuten met mij aan deel A, de makkelijkste, met de taak van Dewi als voorbeeld, en gaat daarna met de groep verder. Tijdens het rondlopen geef ik opmerkingen over de aanpak, geen cijfer: bij deel A vraag ik "Hoe controleer je dat een ander dit klaar-als kan zien?", bij deel B "Hoe weet je dat deze schatting past?".
-
-Haalbaarheid: de computers staan aan en het programma staat open voordat de les begint; opstarten kost geen bouwminuten. Een taak van 15 minuten geschat is 22 minuten gerekend: dat past niet in de 20 minuten van één lid, en daarom is 12 minuten het maximum. (P.1 noemt "hoogstens 20 minuten" voor mijlpaal 8a; 12 is strenger en voldoet dus ook aan P.1.) Zo'n taak knippen de leden in twee, of ze verdelen hem. Een groep die na het plan nog 10 minuten reserve heeft, begint niet aan iets nieuws, maar legt de tests nog eens vast.
+Een taak van 15 minuten is keer 1,5 al 22 minuten: meer dan de 20 van één lid. Laat hem knippen. Heeft een groep na het plan nog 10 minuten reserve, laat die dan geen nieuwe functie beginnen.
 
 Tijdbewaking:
 
-- 0:21: "Plan klaar? Hand omhoog voor mijlpaal 8a."
-- 0:23: "Eén taak, één lid, begin. Computers open."
-- 0:33: "Halverwege. Past wat nog moet in de resterende tijd?"
+- 0:21: "Plan klaar? Hand omhoog voor het aftekenen."
+- 0:23: "Eén taak per lid. Begin."
+- 0:33: "Halverwege. Past wat nog moet in de tijd die over is?"
 - 0:40: "Nog drie minuten. Maak af waar je mee bezig bent; begin niets nieuws."
-- 0:43: "Bord bijwerken."
+- 0:43: "Werk het bord bij."
 
-Wat ik veel zie, en wat ik dan vraag:
+| Wat je ziet | Wat je vraagt |
+| --- | --- |
+| Een taak van meer dan 12 minuten | "Wat is de eerste helft, en wanneer is die af?" |
+| Geen reserve | "Tel op. Waar is jullie reserve?" |
+| Twee taken tegelijk | "Welke eerst? Zet de andere terug." |
+| Afvinken zonder tests | "Wat zegt je logboek bij 'alle tests'?" |
+| Iets bouwen wat niet in het plan staat | "Wat valt er dan af?" |
 
-- Een taak van meer dan 12 minuten geschat: "Knip hem in twee. Wat is de eerste helft, en wanneer is die af?"
-- Geen reserve: "Tel op. Waar is jouw reserve?"
-- Twee taken tegelijk: "Welke eerst? Zet de andere terug."
-- Afvinken zonder tests: "Wat zegt je logboek bij 'alle tests'?"
-- Een uitbreiding die niet in het plan staat: "Staat deze op je lijst? Zo niet, wat valt er dan af?"
+**Slide 17, 2 minuten.** Vink af wat klaar is, zet wat niet af is terug op de lijst, vul opdracht 4 in en leg vast. Voorbeeld voor opdracht 4: "De zoekfunctie bouwen we niet: er staan nu 80 producten, en bladeren kost Dewi een halve minuut."
 
-**Huiswerk:** de taken afmaken die niet af zijn (havo ongeveer 15 minuten, vwo ongeveer 25 minuten, met de werkelijke tijd per taak voor de vergelijking in P.9) en, voor iedereen ongeveer 5 minuten, de eisenlijst en de functiekaarten bijwerken: een opmerking die een nieuwe eis is, komt erbij; een gebouwde eis krijgt een vinkje; een functiekaart die door een taak veranderde, wordt aangepast. Het logboek van P.8 (drie vragen uit P.1) is ongeveer 3 minuten extra. Dit is het slot van mijlpaal 8; ik doe de steekproef in de eerste minuten van P.9.
+**Huiswerk:** taken afmaken (havo ongeveer 15 minuten, vwo ongeveer 25 minuten, met de echte duur per taak), de eisenlijst en de functiekaarten bijwerken (5 minuten) en het logboek (3 minuten).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Eerst bewaren en delen (vastleggen en delen zoals in P.4 en P.5), en de laten-liggen-lijst bij je groep. Dan vier vragen op een briefje, alleen, naam erop, inleveren bij de deur:
+**Slide 18, 4 minuten.** Eerst leggen de groepen vast en delen ze. Dan vier vragen op een briefje, alleen, met naam:
 
 1. Waaraan zie je dat een taak goed is? Noem drie dingen. (doel 1)
-2. Jullie hebben 3 leden van 20 bouwminuten. Taken geschat op 12, 10, 12 en 12 minuten. Passen ze alle vier? Reken het voor. (doel 2)
+2. Jullie zijn met drie, elk 20 bouwminuten. De taken zijn geschat op 12, 10, 12 en 12 minuten. Passen ze alle vier? Reken het voor. (doel 2)
 3. In welke vier stappen sluit je een taak af? (doel 3)
 4. Wat snap je nog niet?
 
-Na de les noteer ik per antwoord het percentage. Vraag 1: werkwoord, klein, klaar-als en eigenaar genoemd … %, minder dan drie van de vier … %. Vraag 2: met factor 1,5 goed … %, zonder de factor (alle vier passen) … %. Vraag 3: vier stappen in de goede volgorde … %, vastleggen voor de tests … %. Is minder dan 80% goed bij vraag 2, dan loop ik in P.9 bij het vergelijken van schatting en werkelijk (mijlpaal P.9a) eerst langs die groepen en vraag ik: "Waarom reken je keer 1,5?" Een goed antwoord op vraag 2: 18, 15, 18 en 18, opgeteld 18, 33, 51 en 69. Dat is meer dan 60, dus alle vier passen niet; de eerste drie (51) passen met 9 reserve, de vierde valt af (of wordt een zaak voor het huiswerk).
+Goed bij vraag 2: 18, 15, 18 en 18, opgeteld 69. Dat is meer dan 60; de eerste drie passen (51, met 9 reserve).
 
-Slide 19 is de vooruitblik op P.9: vanaf het begin van die les komen er geen nieuwe functies meer bij.
+Na de les: vraag 1 goed … %, vraag 2 goed … % (zonder de factor … %), vraag 3 in de goede volgorde … %. Heeft minder dan 80% vraag 2 goed, loop in P.9 bij het vergelijken van schatting en werkelijke tijd dan eerst langs die groepen: "Waarom reken je keer 1,5?"
+
+**Slide 19.** "Vanaf het begin van P.9 komen er geen nieuwe functies meer bij."
 
 ## Differentiatie havo/vwo
 
-- **Havo:** (soort: synthese en vastzetting) drie of vier taken met klaar-als, schatting, keer 1,5 en reserve. Het bouwlogboek bij elke taak: begonnen, af, alle tests opnieuw (ja of nee).
-- **Vwo:** (soort: synthese en verdieping) alle taken uit de feedbacklijst en de open zou-moeten-eisen, met afhankelijkheden (welke taak moet eerst af?). Bij elke taak één test vooraf, zoals bij D1.24 de uitbreiding in vier stappen. In het huiswerk de werkelijke tijd per taak, voor de vergelijking in P.9.
-- **Sneller klaar (beide):** de laten-liggen-lijst uitwerken tot een zin per gebrek voor Dewi (wat het product niet kan, en wat ze dan kan doen). Dat is het begin van de README in P.9.
-- **Meer steun nodig:** de werkbladregel met beginzinnen: "Ik ga ...", "Klaar als ...", "Ik schat ... minuten". De docent begint met de taak die de hoofdtaak het meest blokkeert.
+- **Havo:** drie of vier taken met klaar-als, schatting, keer 1,5 en reserve. In het bouwlogboek per taak de vier stappen.
+- **Vwo:** alle gekozen opmerkingen en open zou-moeten-eisen, met de volgorde (opdracht 2d). Per taak één test vooraf, zoals bij de uitbreiding in vier stappen van D1.24. Thuis de echte duur per taak, voor P.9.
+- **Sneller klaar:** opdracht 5. Dat is het begin van de README in P.9.
+- **Meer steun nodig:** de beginzinnen bij opdracht 1. Begin met de taak die de hoofdtaak het meest blokkeert.
 
 ## Misconcepties
 
@@ -229,20 +212,17 @@ Slide 19 is de vooruitblik op P.9: vanaf het begin van die les komen er geen nie
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een opmerking is een taak | Controle 1, antwoord A of C; de lijst heeft zinnen als "Dewi vroeg 15 wat" (deel A) | Slide 7: eerst zeggen dat een opmerking nog geen taak is | Slide 8: een taak begint met een werkwoord en heeft een klaar-als | Hypothese |
-| Mijn schatting klopt | Controle 2, antwoord D; exit-ticket vraag 2 zonder factor 1,5 | Slide 3 en 4 eerst laten voorspellen, zonder de factor | Slide 10; in P.9 vergelijken ze schatting en werkelijk | Hypothese |
-| Alles moet erin | Zeven taken voor 60 minuten (slide 3); een plan zonder lijst van wat afvalt (deel B) | Slide 4 en 5: eerst zelf zien dat het niet past | Slide 5: een plan zegt ook wat niet gebeurt | Hypothese |
-| Wat afvalt is mislukt | Een groep laat deel D leeg of verzwijgt wat ze niet doen | De zin op slide 5: laten is een keuze | De laten-liggen-lijst met reden; in P.9 komt hij in de README | Hypothese |
-| Klaar is klaar als het werkt | Controle 3, antwoord A; afvinken zonder alle tests (bouwlogboek) | Slide 12 zegt vooraf waarom de volgorde zo is | Controle 3 en slide 12; D1.24: iets nieuws kan iets ouds breken | Hypothese |
-| Reserve is verspilling | Een plan dat de 60 minuten helemaal vult (deel B) | Slide 10, klik 2: "reserve is niet verloren" | "Wat doe je als één taak tegenvalt?" | Hypothese |
+| Een opmerking is een taak | Moment 1, A of C; "Dewi vroeg 15 wat" in opdracht 1 | Slide 7: een opmerking is nog geen taak | Slide 8: werkwoord en klaar-als | Hypothese |
+| Mijn schatting klopt | Moment 2, D; exit-ticket vraag 2 zonder 1,5 | Slide 3 en 4 eerst zonder de factor | Slide 10; in P.9 vergelijken ze | Hypothese |
+| Alles moet erin | Zeven taken voor 60 minuten; geen lijst van wat afvalt | Slide 4: zelf zien dat het niet past | Slide 5: een plan zegt ook wat niet gebeurt | Hypothese |
+| Wat afvalt is mislukt | Opdracht 4 blijft leeg | Slide 5: laten is een keuze | De lijst met reden komt in de README van P.9 | Hypothese |
+| Klaar is klaar als het werkt | Moment 3, A; afvinken zonder tests | Slide 12: waarom deze volgorde | D1.24: iets nieuws kan iets ouds breken | Hypothese |
+| Reserve is verspilling | Een plan dat de 60 minuten helemaal vult | Slide 10, klik 2 | "Wat doe je als één taak tegenvalt?" | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- P.8` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling: opmerking naar taak (A), plan en capaciteit (B), bouwlogboek (C), laten liggen (D) en huiswerk (E).
-- [Antwoorden](antwoorden.md): het rekenvoorbeeld van slide 4 en 10, de gemaakte taken van Dewi, criteria voor mijlpaal P.8a en P.8b, voorbeeldantwoorden op het exit-ticket.
-- Een computer per leerling of per groep met het eigen product en de eigen code, open voor de les begint. De feedbacklijst en het takenbord van de groep.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
-- Slide 4 en 10 gebruiken het eigen onderdeel `Planbalk` (dient doel 2); slide 10 begint op stand 7 van slide 4. Slide 14, 15 en 16 hebben een `Timer`. Het beeld hangt alleen aan het kliknummer: vooruit, terug en direct naar de slide springen geven hetzelfde beeld. De voorraadhulp en de groep zijn verzonnen.
-- De vuistregel schatting keer 1,5 is een praktische regel, geen onderzochte wet: zeg dat tegen de klas. In P.9 vergelijken de groepen schatting en werkelijk.
-- Deze les toont geen foutmelding van Python op een slide.
+- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- Per leerling of groep een computer met het eigen product, al open voor de les begint. De feedbacklijst en het takenbord van de groep.
+- Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de regelvragen.
+- Slide 4 en 10 gebruiken `Planbalk`; slide 10 begint waar slide 4 eindigt. Slide 14, 15 en 16 hebben een timer.
+- Zeg tegen de klas dat keer 1,5 een vuistregel is, geen wet. In P.9 vergelijken de groepen schatting en werkelijke tijd.
