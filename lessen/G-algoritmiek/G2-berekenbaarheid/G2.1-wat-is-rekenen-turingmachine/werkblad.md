@@ -2,11 +2,9 @@
 
 Naam: ______________________  Klas: __________
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 ## De regelkaart
 
-`_` is een leeg vakje. `→` is een vakje naar rechts, `←` een vakje naar links. In `stop` is de machine klaar.
+Bij alle opdrachten gebruik je deze kaart. `_` is een leeg vakje, `→` is één vakje naar rechts en `←` één vakje naar links. In de toestand `stop` is de machine klaar.
 
 | toestand | leest | schrijft | ga | nieuwe toestand |
 | --- | --- | --- | --- | --- |
@@ -16,23 +14,25 @@ Naam: ______________________  Klas: __________
 | q1 | _ | _ | ← | q2 |
 | q2 | 1 | _ | → | stop |
 
-## Opdracht 0: jij bent de machine (in de les, tweetallen)
+> **Zo doe je één stap.** Zoek de rij met jouw toestand en het symbool onder de kop. Schrijf wat de rij zegt, schuif één vakje op en neem de nieuwe toestand. Je begint altijd in q0, met de kop op de eerste 1 links.
 
-Begin in toestand q0, met de kop op het eerste symbool (de eerste 1 links). Doe elke stap precies zoals de kaart zegt: zoek de rij met je toestand en het symbool onder je vinger, schrijf, schuif één vakje, en neem de nieuwe toestand. Streep door en schrijf eronder als je een symbool verandert.
+## Opdracht 1: jij bent de machine
+
+Doe het met je buur: één van jullie is de machine, de ander controleert. Streep een symbool door als je het verandert en schrijf het nieuwe eronder.
 
 | | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | _ | _ | 1 | 1 | 1 | + | 1 | 1 | _ | _ | _ |
 
-**0a.** Wat staat er op de strook als de machine in `stop` is?
+**a.** Wat staat er op de strook als de machine in `stop` is?
 
-**0b.** Hoeveel stappen deed je?
+**b.** Hoeveel stappen deed de machine?
 
-**0c.** Wat heeft de machine uitgerekend?
+**c.** Wat heeft de machine uitgerekend?
 
-## Opdracht 1: de spoortabel (in de les, ik doe, wij doen, jij doet)
+## Opdracht 2: de spoortabel van 1+11
 
-Strook 1+11. Begin in q0 op de eerste 1. Vul per stap een rij in. In de laatste kolom schrijf je de hele band (zonder de lege vakjes aan de randen).
+**a.** Vul per stap een rij in. Schrijf in de laatste kolom de hele band, zonder de lege vakjes aan de randen.
 
 | stap | toestand | de kop leest | schrijft | ga | nieuwe toestand | band daarna |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -43,11 +43,11 @@ Strook 1+11. Begin in q0 op de eerste 1. Vul per stap een rij in. In de laatste 
 | 5 | | | | | | |
 | 6 | | | | | | |
 
-**1b.** Wat staat er op de band na afloop? Hoeveel stappen?
+**b.** Wat staat er na afloop op de band?
 
-## Opdracht 2: nog een som
+## Opdracht 3: de spoortabel van 11+11
 
-Strook 11+11.
+**a.** Vul per stap een rij in.
 
 | stap | toestand | de kop leest | schrijft | ga | nieuwe toestand | band daarna |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -59,57 +59,57 @@ Strook 11+11.
 | 6 | | | | | | |
 | 7 | | | | | | |
 
-**2b.** Wat staat er op de band na afloop? Welke som is dat?
+**b.** Welke som heeft de machine uitgerekend?
 
-## Opdracht 3: stoppen of vastlopen?
+## Opdracht 4: stoppen of vastlopen?
 
-Gebruik de regelkaart. Schrijf stop of vast, na hoeveel stappen, en wat er op de band staat.
+De machine **stopt** als hij in `stop` komt. Hij **loopt vast** als er geen regel is voor zijn toestand en het symbool onder de kop.
 
-| Strook | stop of vast? | na hoeveel stappen? | band na afloop |
+**a.** Vul de tabel in.
+
+| strook | stop of vast? | na hoeveel stappen? | band na afloop |
 | --- | --- | --- | --- |
-| a  + | | | |
-| b  111 | | | |
-| c  1*1 | | | |
-| d  11+ | | | |
+| + | | | |
+| 111 | | | |
+| 1*1 | | | |
+| 11+ | | | |
 
-**3e.** Bij strook 111 loopt de machine vast. Welke regel zou je moeten toevoegen zodat hij bij 111 gewoon stopt zonder iets te veranderen? Schrijf de regel op in de vorm `toestand leest schrijft richting nieuwe-toestand`.
+**b.** Bij strook 111 loopt de machine vast. Schrijf een regel die je kunt toevoegen, zodat de machine bij 111 stopt zonder iets te veranderen. Gebruik de vorm `toestand leest schrijft richting nieuwe-toestand`.
 
-## Opdracht 4: dezelfde som op drie niveaus
+## Opdracht 5: dezelfde som op drie niveaus
 
-**4a.** Vul in voor de som 2 + 2.
+**a.** Vul de tabel in voor de som 2 + 2.
 
-| niveau | wat je opschrijft | werk voor 2 + 2 |
+| niveau | wat je opschrijft | hoeveel opdrachten of stappen? |
 | --- | --- | --- |
 | Python | | |
 | machinetaal (LAAD, TEL, BEWAAR, STOP; de getallen staan in cel 7 en 8) | | |
 | Turingmachine | | |
 
-**4b.** Je schrijft een programma dat rekeningen uitrekent. Welk niveau kies je en waarom?
+**b.** Je schrijft een programma dat rekeningen uitrekent. Welk niveau kies je? Leg uit waarom.
 
-**4c.** De Turingmachine is heel traag en onhandig. Waarom gebruiken wetenschappers hem toch als model voor rekenen?
+**c.** De Turingmachine is traag en onhandig. Waarom gebruiken wetenschappers hem toch als model voor rekenen?
 
-## Opdracht 5 (vwo): hoeveel stappen kost het?
+## Opdracht 6: hoeveel stappen kost het? (vwo)
 
-**5a.** Strook a + b (a enen, een plus, b enen). Controleer met de opdrachten 0, 1 en 2 dat het aantal stappen a + b + 3 is. Schrijf de drie controles op.
+Een strook a + b heeft a enen, een plus en b enen.
 
-**5b.** Hoeveel stappen kost 1000 + 1000? Hoe verandert het aantal stappen als a en b allebei twee keer zo groot worden? Welke groei (G1.1) is dit?
+**a.** Het aantal stappen is a + b + 3. Controleer dat met je antwoorden van opdracht 1, 2 en 3.
 
-**5c.** Een computer heeft geheugen waar hij direct bij elk vakje kan. De Turingmachine moet over de band lopen. Maakt dat uit voor wat je kunt uitrekenen? Maakt het uit voor het aantal stappen?
+**b.** Hoeveel stappen kost 1000 + 1000?
 
-## Opdracht 6 (huiswerk, met een computer): `turing.py`
+**c.** a en b worden allebei twee keer zo groot. Wat gebeurt er met het aantal stappen? Hoe heet die groei?
 
-Open `turing.py` (staat in de digitale leeromgeving). Het programma voert de machine van de les uit.
+**d.** Een computer kan meteen bij elk vakje in zijn geheugen. De Turingmachine moet over de band lopen. Maakt dat uit voor wat je kunt uitrekenen? En voor het aantal stappen?
 
-**6a.** (traceren) Draai het. Klopt de uitvoer met opdracht 0?
+## Opdracht 7: de machine in Python
 
-**6b.** (traceren) Verander de band onderaan in `["1", "1", "+", "1", "1", "1"]`. Voorspel eerst wat er uit komt, draai dan.
+Open `turing.py` uit de digitale leeromgeving. Het programma voert de machine van de regelkaart uit.
 
-**6c.** (traceren) Verander de band in `["1", "1", "1"]`. Voorspel eerst. Welke melding krijg je?
+**a.** Draai het programma. Klopt de uitvoer met opdracht 1?
 
-**6d.** (schrijven) Schrijf een tweede dictionary `omkeren` met regels voor een machine die elke 0 in een 1 verandert en elke 1 in een 0 en stopt bij het eerste lege vakje. Test hem op `["1", "0", "1", "1"]`.
+**b.** Verander de band onderaan in `["1", "1", "+", "1", "1", "1"]`. Voorspel eerst de uitvoer. Draai het programma daarna.
 
-## Exit-ticket (inleveren bij de deur)
+**c.** Verander de band in `["1", "1", "1"]`. Voorspel eerst. Welke melding krijg je?
 
-1. Strook 1+1: wat staat er na afloop op de band, na hoeveel stappen?
-2. Lees de regel `q1 1 1 → q1` in woorden. Wat gebeurt er als er geen regel past?
-3. Noem één verschil tussen `print(3 + 2)` en dezelfde som op de machine.
+**d.** Schrijf een tweede dictionary `omkeren` voor een machine die elke 0 in een 1 verandert en elke 1 in een 0, en stopt bij het eerste lege vakje. Test hem met `["1", "0", "1", "1"]`.
