@@ -1,10 +1,10 @@
 <script setup lang="ts">
 /**
- * De Lindewijk (verzonnen): tien auto's, een hoofdweg en een woonstraat. Een routeapp stuurt
+ * De Lindewijk: tien auto's, een hoofdweg en een woonstraat. Een routeapp stuurt
  * bestuurders met de app door de woonstraat zolang dat sneller is. Het beeld hangt alleen af van
  * het kliknummer (0 tot en met 4). Zet `clicks: 4` op de slide.
  *
- * Model (verzonnen getallen): hoofdweg = 10 + 2 x (auto's op de hoofdweg) minuten,
+ * Model: hoofdweg = 10 + 2 x (auto's op de hoofdweg) minuten,
  * woonstraat = 12 + (auto's in de woonstraat) minuten. Een bestuurder met de app kiest de snelste route.
  */
 import { computed } from 'vue'
