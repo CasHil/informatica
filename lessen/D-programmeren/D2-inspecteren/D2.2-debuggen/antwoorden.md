@@ -63,7 +63,9 @@ Gemiddelde: 3.0
 
 **d.** (T1) Bijvoorbeeld: "Regel 10 trekt de hele prijs van het duurste artikel af, want er staat `duurste` waar `korting` moet staan. Daardoor is het duurste artikel gratis."
 
-**e.** (T1) `    return totaal - korting`. Voor `[10, 30, 20]` print het programma nu `45.0`. Voor `[40, 10]`: totaal 50, het duurste is 40, de korting 20, dus `30.0`.
+**e.** (T1) `    return totaal - korting`
+
+**f.** (T1) Voor `[10, 30, 20]` print het programma nu `45.0`. Voor `[40, 10]`: totaal 50, het duurste is 40, de korting 20, dus `30.0`.
 
 Veelgemaakte fouten:
 
@@ -129,7 +131,9 @@ Veelgemaakte fouten:
 | de uitvoer zelf: `print(voldoendes, ...)` | 3 | 1 | `tel_voldoendes` geeft al het verkeerde getal. 1 van de 4 is wel 25 procent: `percentage` is goed |
 | `print(cijfer, aantal)` als eerste regel in de lus | vier regels: `7 0`, `4 1`, `8 1`, `6 2` | één regel: `7 0` | de lus doet maar één ronde |
 
-**c.** (T2) Vermoeden: "De functie stopt na het eerste cijfer, want `return` staat ingesprongen in de lus." Herstel: `return aantal` één stap terug, gelijk met `for`:
+**c.** (T2) Bijvoorbeeld: "De functie stopt na het eerste cijfer, want `return` staat ingesprongen in de lus."
+
+**d.** (T2) Zet `return aantal` één stap terug, gelijk met `for`:
 
 ```python
 def tel_voldoendes(cijfers):
@@ -140,16 +144,18 @@ def tel_voldoendes(cijfers):
     return aantal
 ```
 
-Opnieuw testen met `[7, 4, 8, 6]`: `3 voldoendes` en `75.0 procent`.
+Met `[7, 4, 8, 6]` print het programma nu `3 voldoendes` en `75.0 procent`.
 
-**d.** (I) Verwacht: een 5,5 is voldoende, dus 2 voldoendes. Gekregen: `1 voldoendes` en `33.33333333333333 procent`. De tweede fout: `cijfer > 5.5` moet `cijfer >= 5.5` zijn. Daarna: `2 voldoendes` en `66.66666666666666 procent`.
+**e.** (I) Verwacht: een 5,5 is voldoende, dus `2 voldoendes` en `66.66666666666666 procent`. Gekregen: `1 voldoendes` en `33.33333333333333 procent`.
 
-**e.** (I) In `[7, 4, 8, 6]` zit geen 5,5. Voor alle andere cijfers geven `>` en `>=` hetzelfde antwoord. De fout zit precies op de grens, en die was niet getest. Volgende les (D2.3) gaat over het kiezen van zulke invoer.
+**f.** (I) Regel 4: `cijfer > 5.5` moet `cijfer >= 5.5` zijn. Daarna: `2 voldoendes` en `66.66666666666666 procent`.
+
+**g.** (I) In `[7, 4, 8, 6]` zit geen 5,5. Voor alle andere cijfers geven `>` en `>=` hetzelfde antwoord. De fout zit precies op de grens, en die was niet getest. Volgende les (D2.3) gaat over het kiezen van zulke invoer.
 
 Veelgemaakte fouten:
 
 - Bij b meteen de code gaan lezen en niets printen. Het logboek is de opdracht.
-- Bij c ook de `>` veranderen "omdat die er verdacht uitziet". Eén ding tegelijk: anders weet je niet welke verandering hielp.
+- Bij d ook de `>` veranderen "omdat die er verdacht uitziet". Eén ding tegelijk: anders weet je niet welke verandering hielp.
 
 ## Opdracht 5
 

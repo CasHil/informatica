@@ -334,26 +334,26 @@ Heeft minder dan 80% het goed, dan lopen we de drie prints samen na op het bord 
 
 # Nu jij: zoek zelf de fout
 
-- Eerst 1d en 1e
+- Eerst 1d tot en met 1f
 - Havo: 2, dan 3a t/m 3d
 - Vwo: 3a t/m 3d, dan 4
 - Eerste twee minuten: geen hulp
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Vast? Hulpkaart, dan buur, dan ik. Klaar? Opdracht 6.
+Vast? Eerst je buur, dan ik. Klaar? Opdracht 6.
 
 </div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1d en 1e samen.
-Ik zeg de zes punten: wat (eerst 1d en 1e, dan de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan 1d en 1e), hoe (alleen, de eerste twee minuten zonder hulp, eerst voorspellen en dan uitvoeren), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1d tot en met 1f samen.
+Ik zeg de zes punten: wat (eerst 1d tot en met 1f, dan de route; wie bij controle 4 onder de balk bleef, werkt eerst met mij aan 1d tot en met 1f), hoe (alleen, de eerste twee minuten zonder hulp, eerst voorspellen en dan uitvoeren), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij controle 4 geen 10 hadden. Over de aanpak vraag ik: "Waarom zet je de print juist daar?"
 Wie mij roept met "hij doet het niet", krijgt drie vragen terug: "Welke soort fout? Wat verwachtte je? Waar heb je een print gezet?"
 Wie een fout herstelt door drie dingen tegelijk te veranderen: "Welke van de drie hielp?"
-Huiswerk: havo opdracht 3e en 3f en opdracht 4a tot en met 4c (computer). Vwo opdracht 3e en 3f, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
+Huiswerk: havo opdracht 3e en 3f en opdracht 4a tot en met 4d (computer). Vwo opdracht 3e en 3f, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
 -->
 
 ---
