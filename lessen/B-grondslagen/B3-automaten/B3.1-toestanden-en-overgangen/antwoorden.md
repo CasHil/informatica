@@ -67,7 +67,11 @@ Veelgemaakte fout: bij een B in `A` terugkeren naar `A` in plaats van naar `leeg
 
 ## Opdracht 6
 
-(I) Eigen antwoord. Controleer: elke toestand heeft voor elke invoer precies één uitkomst in de tabel, en de rij van vier invoeren is goed uitgerekend.
+**a.** (T1) Eigen antwoord: minstens drie toestanden en minstens één soort invoer.
+
+**b.** (I) Eigen antwoord. Controleer dat elke toestand voor elke invoer precies één uitkomst in de tabel heeft.
+
+**c.** (T2) Controleer dat de rij van vier invoeren goed is uitgerekend met de eigen tabel.
 
 ## Exit-ticket
 
