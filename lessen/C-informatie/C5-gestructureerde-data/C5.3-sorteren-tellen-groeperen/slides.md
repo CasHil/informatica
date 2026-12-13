@@ -15,7 +15,6 @@ Sorteren, tellen en groeperen
 Les C5.3. Vorige les: C5.2 (SELECT en WHERE). Volgende les: C5.4 (JOIN).
 Klaarleggen: wisbordjes en stiften, werkblad C5.3 (één per leerling, met de drie tabellen erop), exit-tickets.
 Computers: de leerlingen starten ze pas bij het zelfstandig werken (slide 16). Zet `vraag.py` en `schooldb.sql` vooraf in één map die de leerlingen kunnen openen, en test dat op een schoolcomputer.
-Alle namen en cijfers zijn verzonnen.
 -->
 
 ---
@@ -354,15 +353,15 @@ Heeft minder dan 80% het goed, doe dan nog één vraag samen: "De cijfers van va
 # Nu jij: werk alleen verder op het werkblad
 
 - Iedereen: opdracht 3, dan 4 (computer)
-- Havo 5a en 5b, vwo 6a en 6b
-- Eerst twee minuten zonder hulp
-- Hulp: kaart, buur, docent. Klaar: opdracht 7
+- Daarna havo: 5a en 5b / vwo: 6a en 6b
+- Eerste twee minuten zonder hulp
+- Vast? Eerst je buur, dan ik. Klaar: opdracht 7
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "De cijfers van vak 3, het hoogste bovenaan" klassikaal en werk korter.
-De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst de hulpkaart op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
+De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
 Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
 Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.

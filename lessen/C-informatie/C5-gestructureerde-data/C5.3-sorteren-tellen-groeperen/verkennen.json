@@ -14,7 +14,7 @@
         "uitleg": "Oplopend is van klein naar groot (of van A naar Z). Aflopend is andersom."
       }
     ],
-    "intro": "Een database geeft rijen terug in een volgorde die je niet zelf hebt gekozen. Met **ORDER BY** zeg je op welke kolom je ze wilt sorteren. Standaard is dat oplopend, van A naar Z of van klein naar groot. Je ziet de tabel leerlingen met een zoekopdracht eronder. Klik op **Volgende**: bij elke stap staat er een andere ORDER BY in de zoekopdracht en schuiven de rijen naar hun nieuwe plek.",
+    "intro": "Je ziet de tabel leerlingen met een zoekopdracht eronder. **ORDER BY** sorteert op een kolom, standaard oplopend. Klik op **Volgende** en kijk hoe de rijen naar hun nieuwe plek schuiven.",
     "opdrachten": [
       {
         "vraag": "Voorspel: wie staat bovenaan bij `ORDER BY voornaam`, en wie onderaan? Klik daarna op **Volgende**.",
@@ -46,7 +46,7 @@
         "uitleg": "Een cijfer lager dan 5,5."
       }
     ],
-    "intro": "Soms wil je niet de rijen zelf zien, maar alleen hoeveel het er zijn. Daarvoor is **COUNT(*)**: dat telt de rijen en geeft één getal terug. Je ziet de tabel cijfers (24 rijen) en de zoekopdracht eronder. Klik op **Volgende**: de zoekopdracht telt de rijen in plaats van ze te laten zien.",
+    "intro": "Je ziet de tabel cijfers (24 rijen) met een zoekopdracht eronder. **COUNT(*)** telt de rijen en geeft één getal terug. Klik op **Volgende** en kijk wat er van de rijen overblijft.",
     "opdrachten": [
       {
         "vraag": "Voorspel: hoeveel rijen geeft `SELECT COUNT(*) FROM cijfers`? Klik daarna op **Volgende**.",
@@ -78,7 +78,7 @@
         "uitleg": "Het nummer van een vak. In de tabel cijfers staat bij elk cijfer het nummer van het vak waarvoor het is (1 is wiskunde, 2 is Engels, 3 is informatica)."
       }
     ],
-    "intro": "Wil je niet het totaal tellen, maar per vak, per klas of per woonplaats? Dan gebruik je **GROUP BY**: de database maakt voor elke waarde in die kolom één groep en geeft per groep één resultaatrij. Je ziet de tabel cijfers (drie kolommen, in drie blokken) en de zoekopdracht eronder. Klik op **Volgende**: de rijen met dezelfde vak_id krijgen dezelfde kleur, komen bij elkaar te staan en worden één regel per groep.",
+    "intro": "Je ziet de tabel cijfers (drie kolommen) met een zoekopdracht eronder. **GROUP BY** maakt één groep per vak_id en geeft per groep één resultaatrij. Klik op **Volgende** en kijk hoe de rijen per kleur bij elkaar komen.",
     "opdrachten": [
       {
         "vraag": "Klik twee keer. Hoeveel groepen zie je? Hoeveel rijen zitten in elke groep?",
@@ -110,7 +110,7 @@
         "uitleg": "Geeft een kolom van het resultaat een eigen naam, bijvoorbeeld `COUNT(*) AS aantal`."
       }
     ],
-    "intro": "De vraag: hoeveel cijfers heeft elk vak, met het vak met de meeste cijfers bovenaan? Je bouwt de zoekopdracht in de volgorde van het denken: eerst de tabel, dan de groepen, dan wat je wilt zien, dan de volgorde. Je ziet de tabel cijfers (alleen vak_id en datum) en de zoekopdracht eronder. Klik op **Volgende**: aan het eind zie je ook een variant met een extra voorwaarde.",
+    "intro": "Je ziet de tabel cijfers en de vraag: hoeveel cijfers heeft elk vak, de meeste bovenaan? Je bouwt de zoekopdracht in de volgorde van het denken: tabel, groepen, wat je ziet, volgorde. Klik op **Volgende**; aan het eind komt er een voorwaarde bij.",
     "opdrachten": [
       {
         "vraag": "Klik naar stap 3. Hoeveel cijfers heeft elk vak?",
@@ -129,7 +129,7 @@
         "antwoord": "SELECT, FROM, WHERE, GROUP BY, ORDER BY."
       }
     ],
-    "kern": "Een zoekopdracht kiest eerst de rijen (WHERE), maakt dan groepen (GROUP BY) en zet het resultaat ten slotte in volgorde (ORDER BY)."
+    "kern": "Een zoekopdracht kiest eerst de rijen (WHERE), maakt dan groepen (GROUP BY) en zet het resultaat in volgorde (ORDER BY)."
   },
   {
     "component": "GroepRekenen",
@@ -145,7 +145,7 @@
         "uitleg": "Een functie die een hele groep waarden samenvouwt tot één getal, zoals het aantal (`COUNT`), het gemiddelde (`AVG`), het kleinste (`MIN`) of het grootste (`MAX`)."
       }
     ],
-    "intro": "Een tabel met cijfers heeft veel rijen, maar vaak wil je per vak één getal: hoeveel cijfers, wat is het gemiddelde, wat is de hoogste score. Daarvoor deel je de cijfers met **GROUP BY** in groepen en laat je een rekenfunctie elke groep samenvouwen tot één getal. Je ziet de 24 cijfers verdeeld over drie vakken. Klik op **Volgende** en kijk wat COUNT, AVG, MIN en MAX met dezelfde groepen doen.",
+    "intro": "Je ziet de 24 cijfers verdeeld over drie vakken. Een rekenfunctie maakt van elke groep één getal. Klik op **Volgende** en vergelijk wat COUNT, AVG, MIN en MAX met dezelfde groepen doen.",
     "stappen": 4,
     "opdrachten": [
       {
@@ -161,10 +161,10 @@
         "antwoord": "Wiskunde 10, Engels 6 en Informatica 8: samen 24, evenveel als de tabel rijen heeft."
       },
       {
-        "vraag": "Bij MAX zie je 9,0 bij twee vakken. Wat krijgt de uitkomst als twee cijfers in een groep dezelfde hoogste waarde hebben?",
+        "vraag": "Stel dat twee cijfers in één groep allebei het hoogste zijn. Wat geeft MAX dan?",
         "antwoord": "Nog steeds één getal. MAX geeft de hoogste waarde, niet het aantal keren dat hij voorkomt."
       }
     ],
-    "kern": "GROUP BY maakt groepen en een rekenfunctie als COUNT, AVG, MIN of MAX vouwt elke groep samen tot één getal."
+    "kern": "GROUP BY maakt groepen. Een rekenfunctie als COUNT, AVG, MIN of MAX maakt van elke groep één getal."
   }
 ]

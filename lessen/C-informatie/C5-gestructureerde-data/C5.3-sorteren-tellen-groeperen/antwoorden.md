@@ -44,7 +44,7 @@ ORDER BY voornaam DESC;
 
 Resultaat: Sam, Ravi, Milan, Daan. Veelgemaakte fouten: `ORDER BY` voor `WHERE` (`near "WHERE": syntax error`); `DESC` vergeten (Daan, Milan, Ravi, Sam); `klas = 4H` zonder aanhalingstekens.
 
-## Opdracht 3 en 4
+## Opdracht 3
 
 | | Zoekopdracht | Resultaat |
 | --- | --- | --- |
@@ -55,16 +55,18 @@ Resultaat: Sam, Ravi, Milan, Daan. Veelgemaakte fouten: `ORDER BY` voor `WHERE` 
 
 Bij 3d zeggen veel leerlingen "8 rijen". Fenna heeft geen cijfers, dus er is geen groep voor leerling_id 8. Dit hoort bij de ontdekking van slide 4 (vak 4) en komt terug bij C5.4 (JOIN).
 
-**Opdracht 4a** (T1): de voorspellingen uit 3a tot en met 3d kloppen met de resultaten hierboven.
+## Opdracht 4
 
-**Opdracht 4b** (I)
+**a.** (T1) De voorspellingen uit 3a tot en met 3d kloppen met de resultaten hierboven.
+
+**b.** (I)
 
 | Wat je typt | Wat je ziet |
 | --- | --- |
 | `SELECT vak_id, COUNT(*) FROM cijfers;` | Eén rij: `1  24`. Geen foutmelding |
 | `SELECT vak_id, COUNT(*) AS aantal FROM cijfers GROUP BY vak_id WHERE aantal > 5;` | `Fout: near "WHERE": syntax error` |
 
-Eerste: zonder `GROUP BY` telt `COUNT(*)` alle 24 rijen als één groep, en SQLite zet er een willekeurige `vak_id` naast (hier 1). Dat getal betekent niets. Andere databases geven hierbij een foutmelding. Regel: elke kolom in `SELECT` is de kolom waarop je groepeert, of een telling.
+**c.** (I) Eerste: zonder `GROUP BY` telt `COUNT(*)` alle 24 rijen als één groep, en SQLite zet er een willekeurige `vak_id` naast (hier 1). Dat getal betekent niets. Andere databases geven hierbij een foutmelding. Regel: elke kolom in `SELECT` is de kolom waarop je groepeert, of een telling.
 Tweede: `WHERE` hoort vóór `GROUP BY`; de volgorde van de delen ligt vast. (Filteren op een telling kan wel, met `HAVING`; dat staat niet in deze les.) De tekst van de melding kan per SQLite-versie iets verschillen.
 
 ## Opdracht 5 (havo)
@@ -101,9 +103,9 @@ GROUP BY leerling_id;
 | 5 | 1 |
 | 7 | 2 |
 
-De andere leerling_id's (1, 2, 4, 6 en 8) staan er niet bij: zij hebben geen onvoldoendes, dus er is geen rij van hen die de `WHERE` doorlaat en dus geen groep.
+**d.** (T2) De andere leerling_id's (1, 2, 4, 6 en 8) staan er niet bij: zij hebben geen onvoldoendes, dus er is geen rij van hen die de `WHERE` doorlaat en dus geen groep.
 
-**d.** (T1) `SELECT cijfer_id, cijfer FROM cijfers WHERE leerling_id = 3 ORDER BY cijfer DESC;` geeft vier rijen: (9, 7.0), (8, 6.0), (20, 6.0), (7, 4.5). De twee rijen met 6.0 mogen in de andere volgorde komen: gelijke waarden hebben geen vaste volgorde.
+**e.** (T1) `SELECT cijfer_id, cijfer FROM cijfers WHERE leerling_id = 3 ORDER BY cijfer DESC;` geeft vier rijen: (9, 7.0), (8, 6.0), (20, 6.0), (7, 4.5). De twee rijen met 6.0 mogen in de andere volgorde komen: gelijke waarden hebben geen vaste volgorde.
 
 ## Opdracht 6 (vwo)
 
@@ -125,9 +127,11 @@ GROUP BY vak_id;
 
 Afronden kan met `ROUND(AVG(cijfer), 1)`: 6.8, 6.6 en 7.3. Hetzelfde idee als `COUNT(*)`: een functie over een hele groep. Ook `MAX(cijfer)` en `MIN(cijfer)` werken zo (maximum per vak: 9.0, 9.0 en 9.5).
 
-**c.** (I) Resultaat: twee rijen, bijvoorbeeld `Sam 4` bij 4H en `Noor 4` bij 4V. Een groep bevat vier leerlingen en dus vier voornamen; welke de database toont is toevallig. Een kolom in `SELECT` die niet de groep is en geen telling, heeft geen betekenis. Andere databases weigeren de zoekopdracht.
+**c.** (T1) Twee rijen, bijvoorbeeld `Sam 4` bij 4H en `Noor 4` bij 4V.
 
-**d.** (I) `WHERE` gaat eerst: de rijen met een cijfer onder 5.5 blijven over (4 rijen). Daarna maakt `GROUP BY` groepen van die rijen: 3 groepen (vak 1, 2 en 3). Als je het omdraait (eerst groeperen, dan filteren) klopt de telling niet meer: dan tel je alle cijfers per vak. Daarom staat `WHERE` ook vóór `GROUP BY` in de zoekopdracht.
+**d.** (I) Een groep bevat vier leerlingen en dus vier voornamen; welke de database toont is toevallig. Een kolom in `SELECT` die niet de groep is en geen telling, heeft geen betekenis. Andere databases weigeren de zoekopdracht.
+
+**e.** (I) `WHERE` gaat eerst: de rijen met een cijfer onder 5.5 blijven over (4 rijen). Daarna maakt `GROUP BY` groepen van die rijen: 3 groepen (vak 1, 2 en 3). Als je het omdraait (eerst groeperen, dan filteren) klopt de telling niet meer: dan tel je alle cijfers per vak. Daarom staat `WHERE` ook vóór `GROUP BY` in de zoekopdracht.
 
 ## Opdracht 7
 
@@ -160,7 +164,9 @@ for cijfer in cijfers:
 print(aantallen)
 ```
 
-Uitvoer: `{1: 2, 2: 1, 3: 1}`. De `if cijfer["cijfer"] < 5.5` is de `WHERE`. De dictionary die per `vak_id` telt is de `GROUP BY` met `COUNT(*)`.
+Uitvoer: `{1: 2, 2: 1, 3: 1}`.
+
+**c.** (I) De `if cijfer["cijfer"] < 5.5` is de `WHERE`. De dictionary die per `vak_id` telt is de `GROUP BY` met `COUNT(*)`.
 
 ## Exit-ticket
 
