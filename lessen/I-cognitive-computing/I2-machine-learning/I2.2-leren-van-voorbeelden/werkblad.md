@@ -2,8 +2,6 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 ## Opdracht 1: teken de beste lijn
 
 Acht leerlingen vertelden hoeveel uur ze per week oefenden en welk cijfer ze haalden. Elke stip is één leerling.
@@ -14,21 +12,23 @@ Acht leerlingen vertelden hoeveel uur ze per week oefenden en welk cijfer ze haa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | cijfer | 3,5 | 4,5 | 4,0 | 6,0 | 6,5 | 6,0 | 8,0 | 8,5 |
 
-**a.** Teken met een liniaal de lijn die volgens jou het best past bij de stippen.
+**a.** Teken met een liniaal de lijn die volgens jou het best bij de stippen past.
 
 **b.** Een leerling oefent 5,5 uur. Welk cijfer voorspelt jouw lijn? ........
 
-**c.** Lees de twee knoppen van jouw lijn af. *a*: hoeveel stijgt je lijn per uur? *b*: welk cijfer geeft je lijn bij 0 uur?
+**c.** Lees de twee knoppen van jouw lijn af. *a* is hoeveel je lijn per uur stijgt. *b* is het cijfer dat je lijn geeft bij 0 uur.
 
 *a* = ........   *b* = ........
 
-## Opdracht 2: de fout van één lijn (samen)
+> **Zo reken je de fout van een lijn uit.** Reken per punt uit: lijn min echt. Kwadrateer dat verschil. Tel aan het eind alle kwadraten op.
 
-Model: voorspeld cijfer = 1 · uren + 1. Drie leerlingen: (1 uur, cijfer 2), (2 uur, cijfer 5), (3 uur, cijfer 5).
+## Opdracht 2: de fout van één lijn
 
-Recept per punt: **lijn min echt**, dan **kwadrateren**. Aan het eind tel je de kwadraten op.
+De lijn is: voorspeld cijfer = 1 · uren + 1. Drie leerlingen: (1 uur, cijfer 2), (2 uur, cijfer 5) en (3 uur, cijfer 5).
 
-| uur | lijn | echt | verschil (lijn min echt) | kwadraat |
+Vul de tabel in. De eerste rij staat er al.
+
+| uren | lijn | echt | verschil (lijn min echt) | kwadraat |
 | --- | --- | --- | --- | --- |
 | 1 | 2 | 2 | 0 | 0 |
 | 2 | | | | |
@@ -36,13 +36,13 @@ Recept per punt: **lijn min echt**, dan **kwadrateren**. Aan het eind tel je de 
 
 Totale fout: ........
 
-## Opdracht 3: welke lijn past beter? (havo en vwo)
+## Opdracht 3: welke lijn past beter?
 
-Vier leerlingen: (1 uur, cijfer 4), (2 uur, cijfer 5), (3 uur, cijfer 5), (4 uur, cijfer 8).
+Vier leerlingen: (1 uur, cijfer 4), (2 uur, cijfer 5), (3 uur, cijfer 5) en (4 uur, cijfer 8).
 
-**a.** Reken de fout van lijn A uit: voorspeld = 1 · uren + 3.
+**a.** Reken de fout uit van lijn A: voorspeld cijfer = 1 · uren + 3.
 
-| uur | lijn A | echt | verschil | kwadraat |
+| uren | lijn A | echt | verschil | kwadraat |
 | --- | --- | --- | --- | --- |
 | 1 | | 4 | | |
 | 2 | | 5 | | |
@@ -51,15 +51,22 @@ Vier leerlingen: (1 uur, cijfer 4), (2 uur, cijfer 5), (3 uur, cijfer 5), (4 uur
 
 Fout van lijn A: ........
 
-**b.** Reken de fout van lijn B uit: voorspeld = 1,5 · uren + 2. Maak zelf de tabel in je schrift.
+**b.** Reken de fout uit van lijn B: voorspeld cijfer = 1,5 · uren + 2.
+
+| uren | lijn B | echt | verschil | kwadraat |
+| --- | --- | --- | --- | --- |
+| 1 | | 4 | | |
+| 2 | | 5 | | |
+| 3 | | 5 | | |
+| 4 | | 8 | | |
 
 Fout van lijn B: ........
 
 **c.** Welke lijn past beter bij de vier leerlingen? Hoe zie je dat?
 
-## Opdracht 4: het getrainde model gebruiken (havo in de les, vwo huiswerk)
+## Opdracht 4: voorspellen met het getrainde model
 
-De computer trainde op alle acht leerlingen en vond: voorspeld cijfer = 0,7 · uren + 2,7.
+De computer trainde op alle acht leerlingen van opdracht 1 en vond: voorspeld cijfer = 0,7 · uren + 2,7.
 
 **a.** Vul de tabel in.
 
@@ -67,30 +74,37 @@ De computer trainde op alle acht leerlingen en vond: voorspeld cijfer = 0,7 · u
 | --- | --- | --- | --- | --- |
 | voorspeld cijfer | | | | |
 
-**b.** Bij 14 uur komt er iets raars uit. Wat? Waarom gaat het model hier mis?
+**b.** Bij 14 uur komt er een cijfer uit dat niet kan. Waarom gaat het model hier mis?
 
 **c.** Hoeveel uur moet je volgens het model oefenen voor een 7? Rond af op één decimaal.
 
-## Opdracht 5: waarom een kwadraat? (vwo in de les, havo extra)
+## Opdracht 5: waarom een kwadraat? (vwo)
 
-Drie leerlingen: (1 uur, cijfer 2), (2 uur, cijfer 2), (3 uur, cijfer 8). Twee lijnen:
+Drie leerlingen: (1 uur, cijfer 2), (2 uur, cijfer 2) en (3 uur, cijfer 8). Twee lijnen:
 
-- lijn P: voorspeld = 3 · uren − 1
-- lijn Q: voorspeld = 3 · uren − 2
+- lijn P: voorspeld cijfer = 3 · uren − 1
+- lijn Q: voorspeld cijfer = 3 · uren − 2
 
-**a.** Maak per lijn een rij verschillen (lijn min echt) voor de drie leerlingen.
+**a.** Vul de verschillen in (lijn min echt).
 
-**b.** Bereken per lijn de *som van de afstanden* (zonder teken, dus 3 en −3 tellen allebei als 3).
+| uren | 1 | 2 | 3 |
+| --- | --- | --- | --- |
+| verschil lijn P | | | |
+| verschil lijn Q | | | |
 
-**c.** Bereken per lijn de *fout met kwadraten*.
+**b.** Tel per lijn de afstanden op. Een afstand is het verschil zonder min: 3 en −3 tellen allebei als 3.
 
-**d.** Welke lijn wint bij b, en welke bij c? Leg in twee zinnen uit waarom ze verschillen.
+**c.** Reken per lijn de fout uit, met kwadraten.
 
-**e.** (huiswerk voor vwo) Bereken per lijn de som van de verschillen *met* teken. Waarom is dat een slechte maat?
+**d.** Welke lijn wint bij **b**? En welke bij **c**?
 
-## Opdracht 6: Python (huiswerk, computer nodig)
+**e.** Leg uit waarom de twee manieren een andere lijn kiezen.
 
-Voer dit programma uit. Het is de zoektocht uit de les.
+**f.** Tel per lijn de verschillen op, met min. Waarom is dat een slechte maat voor de fout?
+
+## Opdracht 6: de computer zoekt de beste lijn (extra)
+
+Dit programma probeert 1281 lijnen en onthoudt de lijn met de kleinste fout.
 
 ```python
 uren = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -119,10 +133,14 @@ print("beste b:", beste_b)
 print("fout:", round(beste_fout, 2))
 ```
 
-**a.** (traceren) Wat staat er na afloop op het scherm? Klopt het met de les?
+**a.** Voer het programma uit. Welke *a*, *b* en fout vindt het?
 
-**b.** (schrijven) Verander `uren` en `cijfers` in de gegevens van opdracht 3 (vier leerlingen). Wat zijn nu de beste *a* en *b*?
+**b.** Verander `uren` en `cijfers` in de gegevens van opdracht 3. Wat zijn nu de beste *a* en *b*?
 
-**c.** (uitleggen) Zet na de lus een regel `print("geprobeerd:", 21 * 61)`. Waarom is dat het goede aantal? Controleer het met een teller die je zelf in de binnenste lus optelt.
+**c.** Waarom probeert het programma 21 · 61 = 1281 lijnen?
 
-**d.** (Vwo, schrijven) Maak de stapjes tien keer zo klein: `range(0, 201)`, `range(0, 601)` en deel door 100. Wat verandert er aan *a*, *b* en de fout? Hoeveel lijnen probeert de computer nu? Vergelijk met `statistics.linear_regression(uren, cijfers)` (eerst `import statistics`).
+**d.** Controleer dat aantal: tel met een teller in de binnenste lus hoe vaak `fout` wordt uitgerekend.
+
+**e.** (vwo) Maak de stapjes tien keer zo klein: gebruik `range(0, 201)` en `range(0, 601)`, en deel door 100. Wat worden *a*, *b* en de fout? Hoeveel lijnen probeert de computer nu?
+
+**f.** (vwo) Zet `import statistics` bovenaan en print `statistics.linear_regression(uren, cijfers)`. Vergelijk de uitkomst met je antwoord bij **e**.
