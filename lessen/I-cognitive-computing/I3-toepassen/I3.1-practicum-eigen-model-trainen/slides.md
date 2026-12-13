@@ -183,13 +183,13 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3 en 4
 
 1. Werkblad stap 1 tot en met 4
 2. Tweetal: de eerste twee minuten geen hulp
-3. Vast? Hulpkaart, dan je buur, dan ik
+3. Vast? Eerst je buur, dan ik
 4. Klaar? Vraag mijn paraaf
 
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM DEEL 1 (0:17 tot 0:29). Ik zeg de zes punten: wat (werkblad stap 1 tot en met 4: open de bestanden, typ vier eigen tekeningen per letter erbij, schrijf voorspel, draai en laat je score zien), hoe (in het tweetal, bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, dan het andere tweetal, dan ik), het werk (ik teken mijlpalen af; wat niet af komt, is huiswerk) en klaar (paraaf vragen, stap 5 alvast). Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
+PRACTICUM DEEL 1 (0:17 tot 0:29). Ik zeg de zes punten: wat (werkblad stap 1 tot en met 4: open de bestanden, typ vier eigen tekeningen per letter erbij, schrijf voorspel, draai en laat je score zien), hoe (in het tweetal, bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het andere tweetal, dan ik), het werk (ik teken mijlpalen af; wat niet af komt, is huiswerk) en klaar (paraaf vragen, stap 5 alvast). Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
 Hulp bij voorspel: "Wat moet bij som komen voor vakje 0? En voor vakje 1? Hoeveel vakjes zijn er?" Dan: for i in range(AANTAL) en som = som + gewichten[i] * pixels[i].
 Een score van 50% op de trainingsdata betekent bijna altijd: voorspel is nog niet geschreven.
 Wie sneller klaar is: stap 5 alvast, bestand naar een ander tweetal sturen.
@@ -218,7 +218,7 @@ Daarna deel 2: bestand van de buren opslaan als test.txt.
 
 1. Werkblad stap 5 tot en met 8
 2. Wissel van bestuurder en navigator
-3. Vast? Hulpkaart, dan je buur, dan ik
+3. Vast? Eerst je buur, dan ik
 4. Klaar? Vraag mijn paraaf
 
 <Timer :minuten="12" />
