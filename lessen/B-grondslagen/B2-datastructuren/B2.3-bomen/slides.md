@@ -300,7 +300,9 @@ Voeg in deze volgorde in: 40, 20, 60, 10, 30, 50, 70
 
 - 1a Teken 40, 20 en 60
 - 1b Voeg 10 en 30 toe
-- 1c Voeg 50, 70, daarna 45 toe
+- 1c Voeg 50 en 70 toe
+- 1d Wortel en bladeren
+- 1e Voeg 45 toe
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -312,34 +314,34 @@ Voeg in deze volgorde in: 40, 20, 60, 10, 30, 50, 70
 BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Werkblad opdracht 1, kladpapier of het werkblad.
 1a, ik doe: 40 is de wortel. 20 is kleiner, dus links. 60 is groter, dus rechts. Ik teken het op het bord en zeg bij elke knoop links of rechts.
 1b, wij doen: 10 en 30 in tweetallen, twee minuten. 10 gaat links van 20, 30 gaat rechts van 20.
-1c, jij doet: 50 en 70 alleen. Daarna voegt iedereen 45 in. Op het wisbordje: waar komt 45? Antwoord: links van 50. 45 is groter dan 40, kleiner dan 60, kleiner dan 50. Drie knopen bekeken en één gemaakt: vier stappen.
+1c, jij doet: 50 en 70 alleen; 1d (wortel en bladeren) zegt de klas hardop. Daarna voegt iedereen 45 in (1e). Op het wisbordje: waar komt 45? Antwoord: links van 50. 45 is groter dan 40, kleiner dan 60, kleiner dan 50. Drie knopen bekeken en één gemaakt: vier stappen.
 Wie rechts van 50 schrijft, vergelijkt niet met 50. Wie links van 60 schrijft, stopt te vroeg.
-Heeft minder dan 80% het goed, dan doen we 1c samen op het bord en zegt de klas de route bij elke knoop.
+Heeft minder dan 80% het goed, dan doen we 1e samen op het bord en zegt de klas de route bij elke knoop.
 -->
 
 ---
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 6c
+- Havo: opdracht 2, 3, 4a, 4b en 4d
+- Vwo: opdracht 3, 4a, 4b, 4d en 6c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 5c. Ik kijk mee.
+Klaar? Maak opdracht 5c.
 
 </div>
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c).
-Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 3, het getal 45, waarvan de route in opdracht 1c al is voorgedaan. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gingen. Anders doe ik eerst opdracht 1e klassikaal.
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c).
+Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 3, het getal 45, waarvan de route in opdracht 1e al is voorgedaan. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: havo opdracht 2 duurt 3 minuten, opdracht 3 duurt 3 en opdracht 4 duurt 3. Vwo: opdracht 3 duurt 2 minuten, opdracht 4 duurt 3 en opdracht 6c duurt 4.
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 6c op papier af; testen is huiswerk. Opdracht 5, 6a en 6b zijn huiswerk, opdracht 7 is extra voor vwo (thuis, computer).
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 6c op papier af; testen (6d) is huiswerk. Opdracht 4c, 4e, 4f, 5, 6a en 6b zijn huiswerk, opdracht 7 is extra voor vwo (thuis, computer).
 -->
 
 ---

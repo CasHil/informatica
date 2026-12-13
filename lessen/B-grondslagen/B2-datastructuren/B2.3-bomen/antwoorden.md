@@ -20,9 +20,9 @@ De boom na 40, 20, 60, 10, 30, 50, 70:
 
 **c.** (T1) 50: groter dan 40 (rechts), kleiner dan 60 (links): links van 60. 70: groter dan 40 (rechts), groter dan 60 (rechts): rechts van 60.
 
-Wortel: **40**. Bladeren: **10, 30, 50 en 70**.
+**d.** (T1) Wortel: **40**. Bladeren: **10, 30, 50 en 70**.
 
-**45:** 45 is groter dan 40: rechts, naar 60. 45 is kleiner dan 60: links, naar 50. 45 is kleiner dan 50: links. Daar is niets: 45 komt **links van 50**. Drie knopen bekijken en één maken: **4 stappen**.
+**e.** (T1) 45 is groter dan 40: rechts, naar 60. 45 is kleiner dan 60: links, naar 50. 45 is kleiner dan 50: links. Daar is niets: 45 komt **links van 50**. Drie knopen bekijken en één maken: **4 stappen**.
 
 Veelgemaakte fouten: 45 rechts van 50 (de leerling vergelijkt niet met 50) of links van 60 (de leerling stopt te vroeg). Een leerling die 45 naast 40 zet, vergeet dat alles rechts van 40 groter dan 40 moet zijn, en dat 45 ook met 60 en 50 vergeleken moet worden.
 
@@ -49,11 +49,11 @@ Veelgemaakte fouten: 45 rechts van 50 (de leerling vergelijkt niet met 50) of li
 
 Uitleg: 1 + 2 + 4 = 7 (3 niveaus), 1 + 2 + 4 + 8 = 15 (4 niveaus), 31 = 1 + 2 + 4 + 8 + 16, en 1023 is 1 + 2 + 4 + … + 512 (10 niveaus). Bij elk volgend niveau verdubbelt het aantal knopen, en je bekijkt per niveau één knoop.
 
-15 en 4: binair zoeken in 15 getallen kost hoogstens 4 vergelijkingen (B1.3, ophaalvraag van deze les). De boom van binair zoeken heeft precies 4 niveaus bij 15 getallen. Vwo: dat is ⌊log₂ n⌋ + 1.
+**d.** (T2) Binair zoeken in 15 getallen kost hoogstens 4 vergelijkingen (B1.3, ophaalvraag van deze les). De boom van binair zoeken heeft precies 4 niveaus bij 15 getallen. Vwo: dat is ⌊log₂ n⌋ + 1.
 
 ## Opdracht 3
 
-(T1) Voeg achter elkaar 45, 5 en 65 in.
+**a.** (T1)
 
 | getal | route (40 links of rechts, dan …) | naast welke knoop komt het | stappen |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Uitleg: 1 + 2 + 4 = 7 (3 niveaus), 1 + 2 + 4 + 8 = 15 (4 niveaus), 31 = 1 + 2 + 
 | 5 | 40: links, 20: links, 10: links | links van 10 | 4 |
 | 65 | 40: rechts, 60: rechts, 70: links | links van 70 | 4 |
 
-Elk nieuw getal is een nieuw blad op niveau 4. In de boom bekijk je nu hoogstens **4** knopen. De boom is nog bijna in balans: bij 10 knopen hoort een boom in balans met 4 niveaus.
+**b.** (T1) **4** knopen: elk nieuw getal is een nieuw blad op niveau 4. De boom is nog bijna in balans: bij 10 knopen hoort een boom in balans met 4 niveaus.
 
 ## Opdracht 4
 
@@ -102,7 +102,9 @@ Uitleg: een getal dat op niveau k van de boom komt, kost k stappen (k − 1 beki
 
 **d.** (I) Een keten (B2.1): elke knoop heeft één wijzer naar de volgende. Zoeken in de scheve boom kost net zoveel stappen als in een keten.
 
-**e.** (I) Begin met het middelste getal (40), dan het midden van elke helft (20 en 60), dan de rest (10, 30, 50, 70). Dat is de volgorde waarin binair zoeken (B1.3) het midden steeds eerst bekijkt: de boom van binair zoeken is precies de boom in balans. Ook andere volgordes geven dezelfde boom, zolang 40 eerst komt, 20 vóór 10 en 30, en 60 vóór 50 en 70. Bijvoorbeeld 40, 60, 20, 70, 10, 50, 30.
+**e.** (T2) Begin met het middelste getal (40), dan het midden van elke helft (20 en 60), dan de rest (10, 30, 50, 70). Ook andere volgordes geven dezelfde boom, zolang 40 eerst komt, 20 vóór 10 en 30, en 60 vóór 50 en 70. Bijvoorbeeld 40, 60, 20, 70, 10, 50, 30.
+
+**f.** (I) Binair zoeken (B1.3) bekijkt steeds eerst het midden. De boom van binair zoeken is precies de boom in balans.
 
 ## Opdracht 5
 
@@ -162,18 +164,20 @@ def invoegen(boom, getal):
 
 Een oplossing met `return` op de plek van `klaar = True` is ook goed.
 
-Na `invoegen(boom, 45)` geeft `zoek(boom, 45)` `True`, en `boom["rechts"]["links"]["links"]["waarde"]` is `45`.
-
 Veelgemaakte fouten: `knoop = maak(getal, None, None)` (dan verandert alleen de variabele `knoop`, de boom niet: het naamkaartje hangt aan een nieuwe dictionary) en een lus die nooit stopt omdat `knoop` niet verder gaat of `klaar` nooit `True` wordt.
+
+**d.** (T1) `zoek(boom, 45)` geeft `True`, en `boom["rechts"]["links"]["links"]["waarde"]` is `45`.
 
 ## Opdracht 7
 
 **a.** (T2) `diepte(boom)` is **3** voor de boom van opdracht 6. Na `invoegen(boom, 45)` is het **4**: 45 komt op een vierde niveau.
 
-**b.** (I) De scheve boom geeft **7**. De diepte is het aantal niveaus, en dat is ook het grootste aantal knopen dat je bij zoeken bekijkt: 7, net zo veel als er knopen zijn. Bij de boom in balans met zeven knopen is het 3.
+**b.** (T1) **7**.
+
+**c.** (I) De diepte is het aantal niveaus, en dat is ook het grootste aantal knopen dat je bij zoeken bekijkt: 7, net zo veel als er knopen zijn. Bij de boom in balans met zeven knopen is het 3.
 
 ## Exit-ticket
 
 1. (T1) Doel 1. 5 is de wortel, 3 het linkerkind, 8 het rechterkind (3 en 8 zijn bladeren). De leerling schrijft de woorden wortel en blad erbij. Invoegvolgorde: 5; 3 < 5: links; 8 > 5: rechts. Veelgemaakte fouten: 3 als wortel (de leerling begint bij het kleinste getal), of 8 links van 5.
-2. (T1) Doel 2. 4 komt **rechts van 3**: 4 is kleiner dan 5 (links), groter dan 3 (rechts), en daar is niets. **3 stappen**: twee knopen bekijken (5 en 3) en één maken. Veelgemaakte fouten: 2 stappen (de knoop maken is vergeten) en links van 8 (bij de wortel de verkeerde kant op)., gaat bij de wortel de verkeerde kant op.
+2. (T1) Doel 2. 4 komt **rechts van 3**: 4 is kleiner dan 5 (links), groter dan 3 (rechts), en daar is niets. **3 stappen**: twee knopen bekijken (5 en 3) en één maken. Veelgemaakte fouten: 2 stappen (de knoop maken is vergeten) en links van 8 (bij de wortel de verkeerde kant op).
 3. (T2) Doel 3. **6** knopen. De getallen komen op volgorde, dus de boom is scheef: één keten van zes knopen. Veelgemaakte fouten: 3 (de leerling denkt dat een boom altijd snel is, een boom in balans) en 5 (de laatste knoop is niet meegeteld).
