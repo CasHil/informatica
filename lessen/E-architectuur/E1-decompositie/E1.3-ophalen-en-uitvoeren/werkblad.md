@@ -73,17 +73,17 @@ Werk samen met je buur. Een van jullie is de processor en schrijft op kladpapier
 
 **d.** Welk getal moet er in cel 8 staan, zodat er aan het eind 21 in cel 9 staat? ..........
 
-## Opdracht 4: schrijf zelf een programma
+## Opdracht 4: verbeter een programma en schrijf er een
 
 In cel 8 staat 12 en in cel 9 staat 5.
 
-**a.** Schrijf een programma in cel 0 tot en met 3 dat cel 8 min cel 9 uitrekent en de uitkomst in cel 10 bewaart. Het programma eindigt met STOP.
-
-cel 0: ..............  cel 1: ..............  cel 2: ..............  cel 3: ..............
-
-**b.** Kim wil cel 8 en cel 9 optellen en de uitkomst in cel 10 bewaren. Ze schrijft: cel 0 BEWAAR 10, cel 1 LAAD 8, cel 2 TEL 9, cel 3 STOP. Wat staat er aan het eind in cel 10? En wat moet Kim veranderen?
+**a.** Kim wil cel 8 en cel 9 optellen en de uitkomst in cel 10 bewaren. Ze schrijft: cel 0 BEWAAR 10, cel 1 LAAD 8, cel 2 TEL 9, cel 3 STOP. Wat staat er aan het eind in cel 10? En wat moet Kim veranderen?
 
 .................................................................................................
+
+**b.** Schrijf een programma in cel 0 tot en met 3 dat cel 8 min cel 9 uitrekent en de uitkomst in cel 10 bewaart. Het programma eindigt met STOP.
+
+cel 0: ..............  cel 1: ..............  cel 2: ..............  cel 3: ..............
 
 ## Opdracht 5: een lus (vwo)
 

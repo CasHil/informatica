@@ -88,6 +88,7 @@ Ik let op de schaal: elke lijn is 10 keer zoveel. De balk voor ontbinden lijkt l
 Klik 4: bij priemgetallen van 300 cijfers heb je 10 tot de macht 300 pogingen nodig. Een computer die een miljard pogingen per seconde doet, is dan nog 10 tot de macht 291 seconden bezig; het heelal is ongeveer 4 keer 10 tot de macht 17 seconden oud.
 Ik zeg eerlijk dat dit de simpelste manier van ontbinden is: delen tot het lukt. Er bestaan slimmere methoden (zeefmethoden) die veel sneller zijn, maar ook die kraken een n van 2048 bit niet. Daarom kiest men zulke grote n.
 Ik vraag aan de klas: "Wat zou je met zo'n eenrichtingsstraat kunnen bouwen?" Ik laat twee gokken komen. Ik zeg dan: het slot. "Dit is de som die N2.2 beloofde: de valdeur van een echt slot."
+CONTROLE 2b (mondeling, wisbordje ja of nee): "Is 47 × 53 = 2491 uitrekenen ook ontbinden?" Goed: nee, dat is vermenigvuldigen. Nieuw geval om af te sluiten: "Wat kost meer werk: 31 × 37 uitrekenen, of 1147 ontbinden in twee priemgetallen?" Ontbinden.
 -->
 
 ---
@@ -103,7 +104,7 @@ Zo zie je dat het slot van HTTPS rekenwerk is, geen magie.
 <!--
 LEERDOELEN (0:12 tot 0:13). Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom: in E2.2 was het slot een plaatje. Nu zien ze dat een computer het echt met getallen doet, en waarom het veilig is.
 Doel 1 controleer ik bij controle 5 en in het exit-ticket (vraag 1). Doel 2 bij controle 3 en 4 en in het exit-ticket (vraag 2). Doel 3 bij controle 6 en in het exit-ticket (vraag 3).
-Wat er bewust niet in zit: waarom de formule altijd klopt (het bewijs staat bij wiskunde, de stelling van Euler), hoe je grote priemgetallen vindt, en hoe je met RSA een lange tekst versleutelt.
+Wat er niet in zit: waarom de formule altijd klopt (het bewijs staat bij wiskunde, de stelling van Euler), hoe je grote priemgetallen vindt, en hoe je met RSA een lange tekst versleutelt.
 -->
 
 ---
@@ -126,6 +127,7 @@ Eerst laat ik ze voorspellen: bij elke rij schrijven ze op hun wisbordje wat eru
 Eerste rij hardop: "H is de achtste letter, dus m is 8. Acht tot de derde is 512. 512 gedeeld door 55: negen keer past erin, 495. Rest 17. De H wordt het getal 17."
 Python heeft hiervoor een kortere vorm die ik straks gebruik: pow(8, 3, 55). Hetzelfde antwoord, maar bij echte getallen veel sneller, omdat Python onderweg de rest neemt.
 n en e samen vormen het open slot. Iedereen mag ze kennen. Hoe je terugkomt, laat ik nog buiten beschouwing.
+Nieuw geval om af te sluiten, na controle 3: "Wat is 7 ** 3 % 55, de G?" 343 min 6 maal 55 is 13.
 -->
 
 ---
@@ -178,6 +180,7 @@ Ik loop de code regel voor regel na en zeg de waarden hardop. De klas let bij kl
 Voordat ik klik 6 doe, vraag ik: "Wat denken jullie dat er uitkomt?" Het antwoord is 8. Dan vraag ik waarom het niet gewoon een ander getal kan zijn. Dat is het wonder van RSA: d is zo gekozen. Hoe, zien we over een minuut.
 Na klik 6: "Waarom 17 tot de 27 niet gewoon met ** doen?" 17 tot de 27 heeft 34 cijfers. Bij echte getallen zijn dat er duizenden. pow neemt de rest onderweg, dus de getallen blijven klein.
 Ik zeg erbij: dit werkt voor elke m van 0 tot 54. Dat controleren we op het werkblad (opdracht 2, programma testen).
+Nieuw geval om af te sluiten: "Noor stuurde de G en kreeg 13. Sam ontsleutelt de 13 met d = 27 en n = 55. Wat komt eruit?" pow(13, 27, 55) is 7, de G.
 -->
 
 ---
@@ -234,6 +237,7 @@ Ik zeg bij klik 4: "Phi is (p min 1) maal (q min 1). Zonder p en q kun je phi ni
 Ik zeg bij klik 7: de lus zoekt het getal waarbij e maal d, rest bij phi, gelijk is aan 1. Waarom dat d werkt, is wiskunde (de stelling van Euler). Wij controleren het alleen met Python.
 Python heeft ook pow(e, -1, phi) dat meteen d geeft. Dat is een uitbreiding voor de verdiepingsroute.
 Eén regel over e: het mag geen deler gemeen hebben met phi. Met phi = 40 is e = 5 verboden (5 deelt 40), e = 3 mag.
+Nieuw geval om af te sluiten: "p = 3 en q = 19, e = 5. Wat zijn n en phi?" 57 en 36; d is 29, want 5 maal 29 is 145 en 145 min 4 maal 36 is 1.
 -->
 
 ---
@@ -252,6 +256,7 @@ Goed: A. Zonder p en q geen phi, zonder phi geen d. Hij moet n eerst ontbinden: 
 Wie B, C of D kiest, noemt iets wat de aanvaller al heeft. Ik vraag: "Staat dat in het open slot?" Ja. Het ontbrekende is het geheim.
 Heeft minder dan 80% het goed, dan bekijk ik slide 5 nog één keer, klik 3, en vraag ik: "Wat gebeurt er hier bij het ontbinden?"
 Doel 1 is hiermee gecontroleerd; het exit-ticket (vraag 1) vraagt het opnieuw.
+CONTROLE 5b (mondeling, wisbordje ja of nee): "p = 5 en q = 11. Is phi hetzelfde getal als n?" Goed: nee, n is 55 en phi is 40. Wie ja zegt, rekent phi als p maal q; ik laat n en phi apart opschrijven.
 -->
 
 ---

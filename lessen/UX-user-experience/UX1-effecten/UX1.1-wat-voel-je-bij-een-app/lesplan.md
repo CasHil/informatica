@@ -12,7 +12,7 @@
 | **Volgende les** | UX1.2 Denken, doen en voelen: drie soorten effect |
 | **Voorkennis** | de drie vragen van een gebruiker en dat een fout van veel gebruikers meestal een ontwerpfout is (F1.1); een effect dat je kunt toetsen is anders dan een mening (F2.2) |
 
-Dit is de eerste les van het thema. De eindtermen heten in curriculum.md P1 en P2; de lescodes beginnen met UX, omdat P al het eindproject is. Er is geen computer nodig.
+Dit is de eerste les van het thema. De eindtermen heten P1 en P2 in het examenprogramma; de lescodes beginnen met UX, omdat P al het eindproject is. Er is geen computer nodig.
 
 Je introduceert vier woorden: **gebruikerservaring**, **ontwerpkeuze**, **effect** en **verwacht effect**. Het gaat vandaag alleen om het gevoel, want dat benoemen leerlingen als eerste. Denken, doen en voelen als drie soorten effect komen pas in UX1.2.
 
@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 2. bij een scherm een ontwerpkeuze **aanwijzen** en het effect noemen: een gevoel, geen oordeel (controle 4 en 5, exit-ticket 2);
 3. bij een gewenst gevoel een ontwerpkeuze **kiezen** en die opschrijven als verwacht effect: "Ik verwacht dat … bij … een gevoel van … geeft" (controle 3, werkblad opdracht 3, exit-ticket 3).
 
-Waarom: alles wat je in een app ziet, heeft iemand gekozen. Wie dat ziet, begrijpt waarom een app hem iets laat voelen en kan zelf bewust ontwerpen.
+Waarom: alles wat je in een app ziet, heeft iemand gekozen. Wie dat ziet, begrijpt waarom een app hem iets laat voelen en kan zelf ontwerpen met een doel.
 
 De doelen komen pas op slide 8. Eerst ontdekken de leerlingen zelf dat even goede apps anders voelen.
 
@@ -102,11 +102,12 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 12 | Een bank-app wil rust en veiligheid uitstralen: welke keuze past? | D (rustige kleuren en kalme woorden) | 3 | Terug naar de boete: eerst het gevoel |
 | 4 | 14 | Plantje: schrijf het effect van de melding in één zin | Een passend gevoel (schuldig, verantwoordelijk, geamuseerd) | 2 | Nog een melding: "Je plant is vandaag blij" |
 | 5 | 15 | Welke zin noemt ontwerpkeuze én effect? | C | 2 | Opdracht 2 samen beginnen |
+| 5b | 15 | Mondeling, ja of nee op het wisbordje: "Iedereen wordt hier blij van", is dat een verwacht effect? | Nee: het is een zekerheid, niet getoetst en niet bij een groep | 2 | Terug naar slide 13: "ik verwacht dat … bij …" |
 
 **Slide 14, 4 minuten.** Plantje is een app voor kamerplanten. De melding zegt: "Je ficus heeft dorst en rekent op jou."
 
 1. Lees de ontwerpkeuze voor en laat de klas letten op "rekent op jou".
-2. Iedereen schrijft het effect in één zin. Kies twee verschillende antwoorden en vraag: "Hoe kan één melding twee effecten hebben?"
+2. Iedereen schrijft het effect in één zin. Help met een vraag: "Wat weet je nu al van de ontwerpkeuze en wat voel je dan?" Kies twee verschillende antwoorden en vraag: "Hoe kan één melding twee effecten hebben?"
 3. Klik verder voor bij wie en het verwacht effect.
 
 Wat foute antwoorden betekenen:
@@ -115,6 +116,7 @@ Wat foute antwoorden betekenen:
 - Moment 3, A, B of C: de leerling kiest iets leuks terwijl het doel rust is. Vraag: "Wat voel je als de app een grapje maakt terwijl je geld overmaakt?"
 - Moment 4, een oordeel als "irritant": vraag "Wat voel je dan precies?"
 - Moment 5: A is een oordeel, B alleen een keuze, D alleen een effect.
+- Moment 5b, ja: de leerling ziet een gevoel als garantie. Vraag: "Voor wie? En heb je het getoetst?"
 
 ## Zelfstandig werken
 
@@ -153,7 +155,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 ook hoe vaak er e
 
 - **Havo:** opdracht 2 en 3 in de les, opdracht 5 thuis.
 - **Vwo:** opdracht 3 en 4. In opdracht 4 heeft dezelfde keuze bij twee gebruikers een ander effect, en bedenkt de leerling hoe je dat toetst (F2.2). Zo bereid je het meten van effecten voor.
-- **Snel klaar:** havo doet opdracht 4. Of bedenk een app die bewust niet leuk wil zijn, zoals een bank of een alarm.
+- **Snel klaar:** havo doet opdracht 4. Of bedenk een app die niet leuk wil zijn, zoals een bank of een alarm.
 - **Meer steun:** begin samen aan opdracht 2 en gebruik bij opdracht 3 de zinsvorm op het werkblad.
 
 ## Misconcepties
@@ -177,9 +179,8 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX1.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 6, 13 en 14 hangen alleen af van het kliknummer; vooruit en terug klikken werkt.
+- Op slide 6, 13 en 14 klik je door de stappen heen; vooruit en terug klikken werkt.
 - Er zijn geen echte merken of personen gebruikt. De testgegevens op slide 5 horen bij de les.
 - Bron: de norm ISO 9241-210:2019 beschrijft user experience als de waarneming en reacties van een persoon door het gebruik of verwachte gebruik van een product (BCS, User Experience Foundations, hfst. 2, https://www.oreilly.com/library/view/user-experience-foundations/9781780173511/html/11_chapter02.xhtml, geraadpleegd 2026-12-08). In de les gebruik je die definitie alleen in eigen woorden.

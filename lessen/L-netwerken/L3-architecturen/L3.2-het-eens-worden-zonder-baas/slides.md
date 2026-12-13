@@ -89,9 +89,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na de kaartverkoop: de leerlingen hebben het idee dan al zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na de kaartverkoop: de leerlingen hebben het idee dan al zelf gevonden.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Ik noem de vakterm: dit heet consensus, het eens worden over één waarde zonder baas.
+Wisbordvraag (controle 1a): "Sam bekijkt de kaartverkoop op zijn telefoon. Is zijn telefoon een knoop, ja of nee?" Goed is nee: een knoop bewaart een kopie van de lijst, Sam vraagt alleen.
 Waarom dit ertoe doet: elke dienst met meer dan één server moet het eens worden over wat waar is. Daarom hebben ze een oneven aantal servers en vallen ze soms liever stil dan een fout te maken.
 Controle na afloop: doel 1 hoort bij controle 3 en vraag 1 van het exit-ticket, doel 2 bij controle 2 en 4, doel 3 bij controle 4 en vraag 3 van het exit-ticket.
 -->
@@ -127,6 +128,7 @@ clicks: 1
 CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog.
 9 // 2 + 1 = 5. A (4): de helft afgerond zonder plus 1. C (6): tweederde, niet meer dan de helft. D (9): "iedereen moet ja zeggen": veilig, maar dan valt de groep stil bij één uitvaller (komt op slide 11).
 Heeft minder dan 80% het goed, dan doe ik slide 7 nog eens, nu met n = 7 en n = 8 erbij.
+Wisbordvraag (controle 2b): "Is 2 van 4 knopen een meerderheid, ja of nee?" Goed is nee: een meerderheid is meer dan de helft, dus 3.
 -->
 
 ---
@@ -159,6 +161,7 @@ clicks: 1
 CONTROLE 3 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
 Goed is D. A: waar, maar het zegt niet waarom het werkt. B: bij drempel 2 verkoop je hem toch dubbel. C: een knoop liegt niet, hij zegt ja tegen de eerste en nee tegen de tweede.
 Heeft minder dan 80% het goed, dan doe ik slide 9, klik 3 en 4, en vraag ik: "Hoeveel knopen zijn er, hoeveel hebben ze samen nodig?"
+Wisbordvraag (controle 3b): "Een baas beslist voor alle vijf knopen. Is dat consensus, ja of nee?" Goed is nee: consensus is het eens worden zonder baas.
 Dit is doel 1.
 -->
 

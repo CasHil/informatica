@@ -127,7 +127,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:15 tot 0:16). Bewust na de duels: de klas heeft zelf gezien dat er geen beste structuur is.
+DOELEN (0:15 tot 0:16). Na de duels, want de klas heeft zelf gezien dat er geen beste structuur is.
 Per doel noem ik het werkwoord en hoe je het laat zien (het criterium): ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke app, elk spel en elke database kiest een structuur. Een verkeerde keuze maakt het programma traag of de code ingewikkeld. Dit is ook de vraag bij het kiezen van een representatie (C3). Het schoolexamen vraagt het zo: datastructuren vergelijken op elegantie en efficiëntie.
 Wat er niet bij komt: geheugengebruik en formele O-notatie.
@@ -159,9 +159,10 @@ clicks: 1
 <Keuze :opties="['Rij', 'Record', 'Boom', 'Tupel']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:19 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 1 en 1b (0:19 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: C. Een boek bevat hoofdstukken, een hoofdstuk bevat paragrafen, een paragraaf subparagrafen: een hiërarchie, dus een boom. Het boek is de wortel.
 Wie A kiest, ziet alleen de volgorde van de bladzijden en mist dat een hoofdstuk paragrafen bevat. Wie B kiest, denkt aan de velden van één boek (titel, schrijver), terwijl de vorm van de gegevens de hiërarchie is. Wie D kiest, denkt aan een vast aantal gegevens: een boek heeft er elke keer andere.
+CONTROLE 1b (wisbordje): "Is 'een boek met hoofdstukken en paragrafen' een bewerking? Ja of nee." Goed: nee, een bewerking is iets wat je met de gegevens doet; dit is de vorm van de gegevens.
 Minder dan 80% goed: terug naar slide 9 en bij elk plaatje de zin hardop zeggen.
 -->
 
@@ -194,9 +195,10 @@ Bij 10 000 elementen. Welke structuur wint, met hoeveel stappen?
 <Keuze :opties="['Rij, 3&nbsp;000&nbsp;330', 'Keten, 3&nbsp;000&nbsp;330', 'Rij, 300&nbsp;600', 'Keten, 300&nbsp;600']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:25). Doel 1. Wie wil, rekent op papier. Wisbordjes tegelijk omhoog.
+CONTROLE 2 en 2b (0:24 tot 0:25). Doel 1. Wie wil, rekent op papier. Wisbordjes tegelijk omhoog.
 Goed: D. Keten: 300 × 2 + 30 × 10 000 = 600 + 300 000 = 300 600. Rij: 300 × 10 001 + 30 × 1 = 3 000 300 + 30 = 3 000 330.
 Wie A kiest, heeft de totalen goed maar kiest het hoogste in plaats van het laagste. Wie B kiest, noemt de goede structuur met het totaal van de rij. Wie C kiest, rekent goed en noemt de verkeerde structuur.
+CONTROLE 2b (wisbordje): "Is 'zoeken op naam' een mix? Ja of nee." Goed: nee, zoeken is één bewerking; een mix zegt hoe vaak je elke bewerking doet.
 Minder dan 80% goed: reken beide kolommen samen op het bord uit, klik terug naar de vorige slide.
 -->
 
@@ -244,9 +246,10 @@ Welke keuze past?
 <Keuze :opties="['Boom, want zoeken is daar het snelst', 'Rij: 52 is klein en de volgorde zit erin', 'Keten, want voorin invoegen is snel', 'Record, want elke kaart heeft een kleur en een waarde']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 3. Wisbordjes tegelijk omhoog.
+CONTROLE 3 en 3b (0:28 tot 0:29). Doel 3. Wisbordjes tegelijk omhoog.
 Goed: B. Een kaartspel is een rij met een volgorde, en met 52 kaarten merk je het verschil in stappen niet.
 Wie A kiest, kiest altijd de snelste, ook bij een kleine n, en de volgorde gaat verloren. Wie C kiest, rekent met een bewerking die hier niet gebeurt. Wie D kiest, beschrijft één kaart (die is wel een record), maar het spel is veel van die kaarten op een rij.
+CONTROLE 3b (wisbordje): "Is de structuur met de minste stappen altijd de elegantste? Ja of nee." Goed: nee, elegant is passen bij de vorm, met korte code en weinig fouten; bij een kleine n beslist dat.
 Minder dan 80% goed: terug naar slide 13: hoeveel stappen scheelt het bij 2 namen?
 -->
 

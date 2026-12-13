@@ -12,7 +12,7 @@
 | **Volgende les** | P.10 Testen met echte gebruikers |
 | **Voorkennis** | de vijf vragen voor leesbare code en opknappen zonder dat de uitvoer verandert (D1.20); herschrijven in kleine stappen met de tests als vangnet, en een rode test: de laatste stap terugdraaien (D2.5); een bekend gebrek opschrijven (D1.25); de taken, het plan, de laten-liggen-lijst en het bouwlogboek met schatting en werkelijke tijd (P.8); de opdrachtkaart en een demo waarin de gebruiker bedient (P.7) |
 
-**Mijlpaal 9** ([beoordeling eindproject, P.1](../P.1-een-kans-zien/antwoorden.md)) teken je in twee delen af: 9a de bevroren lijst en 9b het product af. De bevroren lijst, de opgeruimde code en de README zijn bewijs voor de onderdelen over het product en de samenwerking.
+**Mijlpaal 9** teken je in twee delen af: 9a de bevroren lijst en 9b het product af. De bevroren lijst, de opgeruimde code en de README zijn bewijs voor de onderdelen over het product en de samenwerking.
 
 **Wat de groep heeft:** de eisenlijst en functiekaarten (P.2, P.3, bijgewerkt na P.8), versiebeheer en de stand-up (P.4, P.5), de testtabel (P.6), de opdrachtkaart (P.7), en het bouwlogboek met schatting en werkelijke tijd en de lijst van wat blijft liggen (P.8, werkblad opdracht 3 en 4). Wie in P.8 nog geen regelvraag kreeg, krijgt hem vandaag.
 
@@ -107,15 +107,23 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Je groepsgenoot bedenkt een leuke knop. Wat doe je? | D (idee voor later) | 1 | Slide 7 nog eens; nieuwe functie of blokkerende fout? |
+| 1b | 8 | Een fout die de hoofdtaak blokkeert. Is dat een bekend gebrek? (ja of nee) | Nee | 1 | Zeg: die herstel je. Een bekend gebrek blokkeert de hoofdtaak niet |
 | 2 | 10 | Na een opruimstap faalt een test. Wat doe je? | A (terugdraaien) | 2 | Slide 9, klik 2 en 3 |
+| 2b | 10 | Je vervangt `5` door `MINIMUM`. Is dat opruimen? (ja of nee) | Ja | 2 | Vraag: "Verandert wat het programma doet?" Nee, dus opruimen |
+| 2c | 10 | Je bouwt er een knop bij. Is dat opruimen? (ja of nee) | Nee | 2 | Zeg: opruimen verandert het gedrag niet, een knop wel |
 | 3 | 13 | Welke zin hoort in de README voor Dewi? | C (de startregel) | 3 | Slide 11; zeg per optie welke vraag hij beantwoordt |
+| 3b | 13 | De README legt elke functie uit. Is dat een goede README voor Dewi? (ja of nee) | Nee | 3 | Vraag: "Wie leest dit? Dewi?" Zij wil weten hoe ze het start |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet een blokkerende fout als iets wat je mag laten liggen.
 - Moment 1, A: onderschat het werk; elke functie kost testen en uitleg. B: een README die iets belooft wat er niet is. C: een belofte die je misschien niet waarmaakt. Vervolgvraag: "En als Dewi zonder die knop niet verder kan?" Dan is het een blokkerende fout, en die herstel je.
 - Moment 2, B of D: ziet de test als het probleem; bij opruimen is hij het bewijs. C: fouten stapelen zich op.
+- Moment 2b, nee: de leerling ziet een naam of constante als nieuw gedrag. Moment 2c, ja: hij ziet een knop als opruimen.
 - Moment 3, A: uitleg van code, voor ontwikkelaars. B: gaat over de makers. D: Dewi leest geen code.
+- Moment 3b, ja: de leerling ziet een README als uitleg van de code.
 
+**Wij doen, slide 10.** Doe samen een volgende opruimstap in het voorbeeld: boven de functie `verkoop` staat nog geen zin. De klas schrijft de zin op een wisbordje. Help met een vraag: "Wat doet `verkoop` in één zin?" Goed: bijvoorbeeld "Trekt het aantal af van de voorraad en meldt als een product bijna op is." Daarna ruimt elke groep zelf op (opdracht 3).
 **Mijlpaal 9a, de bevroren lijst (slide 14).** Teken af als:
 
 1. alle taken uit P.8 erop staan, met af of open, en de werkelijke tijd naast de schatting;
@@ -216,4 +224,4 @@ Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan:
 - Per groep een computer met het product open, en de gedeelde versie. Het plan en het bouwlogboek uit P.8.
 - De koppeling van de groepen voor de README-test, vooraf gemaakt.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, je lijst voor de regelvragen.
-- Slide 4 gebruikt `Mapkeuze`, slide 9 `Vangnet`. De code op slide 9 is uitgevoerd: alle tests slagen in elke stand behalve stand 2, waar `>` alle drie laat falen.
+- Slide 4 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Op slide 9 slagen alle tests in elke stand behalve stand 2, waar `>` alle drie laat falen.

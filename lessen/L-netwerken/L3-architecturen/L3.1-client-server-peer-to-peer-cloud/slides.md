@@ -89,6 +89,7 @@ build: words
 <!--
 ONTDEKKEN (0:11). De ontdekking in één zin: valt die ene computer uit, dan valt alles uit, en hij krijgt ook al het werk. Nu krijgt het een naam: zwakke schakel (in boeken en op internet vaak "single point of failure").
 Een leerling zegt in eigen woorden wat het voordeel van de andere indeling was en wat het nadeel zou kunnen zijn ("je moet eerst zoeken wie foto B heeft").
+Wisbordvraag (controle 1a): "Een van de vijf computers die foto's vraagt, valt uit. Is die de zwakke schakel, ja of nee?" Goed is nee: de zwakke schakel is de computer waar alles van afhangt, de server. Wie ja zegt, noemt elke uitval een zwakke schakel.
 -->
 
 ---
@@ -106,7 +107,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het spel: de klas heeft het verschil dan zelf gezien.
+DOELEN (0:11 tot 0:12). De doelen komen na het spel: de klas heeft het verschil dan zelf gezien.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna alles wat je op internet doet, is op een van deze manieren ingericht. Wie dat ziet, ziet ook waar het kan misgaan. Daar begint L4.1 mee.
 -->
@@ -161,6 +162,7 @@ CONTROLE 2 (0:15 tot 0:16). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: D. De clients hebben de gegevens niet: de server is de zwakke schakel.
 Wie A of B kiest, ziet de uitval als iets wat bij één persoon of groep hoort. Dan ga ik terug naar slide 5, ronde 1 en vraag ik: wie missen er foto's als de server uitvalt?
 Wie C kiest, denkt aan kopieën. Die bestaan, maar alleen als iemand ze maakt; dat komt bij de cloud terug.
+Wisbordvraag (controle 2b): "Is een server een soort apparaat, zoals een grote kast, ja of nee?" Goed is nee: een server is een rol. Elke computer die antwoordt, is server.
 Heeft minder dan 80% het goed, dan doe ik slide 5, ronde 1, nog een keer en laat ik een leerling de uitval voorspellen.
 -->
 
@@ -334,7 +336,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 1. Doel 3: voordeel bijvoorbeeld "extra servers bij drukte" of "geen eigen servers beheren"; nadeel "gegevens staan bij een ander" of "afhankelijk van de aanbieder".
 2. Doel 2: kan iedereen nog bij alle foto's? Ja, de andere kopie is er nog; pas als de twee computers met dezelfde foto beide uitvallen, is de foto weg.
 3. Doel 1: client-server; de gegevens staan op de server, de leerling is client.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één minuut FotoNet: ik laat één computer uitvallen en de klas voorspelt wat er gebeurt.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één minuut van de demo met de zes computers: ik laat één computer uitvallen en de klas voorspelt wat er gebeurt.
 -->
 
 ---

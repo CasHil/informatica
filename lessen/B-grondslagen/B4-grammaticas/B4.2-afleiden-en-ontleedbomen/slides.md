@@ -190,6 +190,7 @@ clicks: 1
 CONTROLE 1 (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog.
 Goed: A. Het meest linkse CIJFER wordt vervangen. Wie B kiest, vervangt een symbool dat er niet staat (er is geen CIJFER op die plek: daar staat TERM). Wie C kiest, vervangt iets aan het eind: dat kan niet met deze regel. Wie D kiest, doet drie stappen in één.
 Als meer dan een kwart een fout antwoord geeft: terug naar slide 8, klik 4 en 5 opnieuw, met de vraag "welk hoofdletterwoord staat het meest links?"
+CONTROLE 1b, doel 1, mondeling op een wisbordje: "Is de boom van 2+3*4 een afleiding, ja of nee?" Goed: nee. Een afleiding is een rij stappen, een boom is een plaatje. Wie ja zegt, denkt dat afleiding en ontleedboom hetzelfde zijn.
 -->
 
 ---
@@ -235,6 +236,7 @@ clicks: 1
 CONTROLE 2 (0:25 tot 0:27), doel 2. Wisbordjes. Ik laat ze de boom even schetsen als ze het niet zien.
 Goed: D. 2 * 5 hangt onder één TERM, dat is het diepste stuk. Wie A kiest, rekent van links naar rechts: terug naar slide 3. Wie B kiest, koppelt 4 en 5: dat zijn geen buren in de boom, want de 2 staat ertussen. Wie C kiest, noemt de wortel, niet het diepste stuk.
 Minder dan 80% goed: teken de boom van 4 + 2 * 5 op het bord en wijs hardop aan wat eerst wordt uitgerekend.
+CONTROLE 2b, doel 2, mondeling op een wisbordje: "De bladeren van een boom zijn van links naar rechts 3, plus, 5. Is het woord 5+3, ja of nee?" Goed: nee. De volgorde van de bladeren is de volgorde van het woord.
 -->
 
 ---
@@ -258,6 +260,7 @@ UITLEG stap 3 (0:27 tot 0:29). Eén nieuw idee: de omgekeerde richting. Tot nu t
 Voor `2 + * 3`: "Begin bij SOM. Er is een plus, dus TERM + SOM. TERM wordt CIJFER wordt 2. Dan blijft SOM over voor `* 3`. Maar elke SOM begint met een CIJFER, niet met een sterretje. Er is geen boom."
 "Als Python dit leest, zegt het: SyntaxError. Python kan geen boom maken."
 Vraag: "Hoe merkt de computer dat er geen boom is?" Hij probeert de regels uit; lukt dat niet, dan is het fout.
+Nieuw geval voor de klas: "Heeft 5* een boom?" Goed: nee, na het sterretje moet een TERM komen en die begint met een cijfer.
 -->
 
 ---
@@ -358,8 +361,8 @@ Wie bij controle 4 fout had, doet eerst met mij 5*6 op het bord. Daarna loop ik 
 3. Heeft 3+ een boom? Leg uit.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Antwoorden staan in het lesplan.
-Vraag 1: doel 1 (afleiden). Vraag 2: doel 2 (tekenen). Vraag 3: doel 3 (uitleggen).
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1: doel 1 (afleiden). Goed: SOM ⇒ TERM ⇒ CIJFER * TERM ⇒ 2 * TERM ⇒ 2 * CIJFER ⇒ 2 * 3. Vraag 2: doel 2 (tekenen). Goed: SOM met drie kinderen, TERM, plus en SOM, en de bladeren 2, plus, 3. Vraag 3: doel 3 (uitleggen). Goed: nee, na de plus moet een SOM komen en die begint met een cijfer.
 -->
 
 ---

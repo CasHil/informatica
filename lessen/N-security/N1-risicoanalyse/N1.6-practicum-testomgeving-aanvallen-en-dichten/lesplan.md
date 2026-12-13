@@ -20,7 +20,7 @@ N1.4 liet zien dat mensen een zwakke plek zijn: een pin van vier cijfers is zo'n
 
 De zes spelregels staan op het werkblad en kort op slide 3. Controleer bij M1 en M2 of er alleen het eigen `inloggen` wordt aangeroepen en geen netwerkmodule wordt geïmporteerd. Zegt een leerling "dan probeer ik het bij school", antwoord dan: "Dat is niet de opdracht, en zonder toestemming is het strafbaar. Wel kun je melden dat je een zwakke plek denkt te zien."
 
-**Wat bewust weg is:** elke andere aanvalstechniek, een netwerk of echte site, en de vraag hoe groot een risico is (dat deed N1.5). Het derde gat, pins als leesbare tekst, is alleen voor de verdieping.
+**Niet in deze les:** elke andere aanvalstechniek, een netwerk of echte site, en de vraag hoe groot een risico is (dat deed N1.5). Het derde gat, pins als leesbare tekst, is alleen voor de verdieping.
 
 ## Leerdoelen
 
@@ -46,7 +46,7 @@ Vaste woorden: **kluis** (het eigen testprogramma), **gat**, **probe** (code die
 | 0:03 | 2 | Spelregels | 3 | Leest de regels voor, noemt de wet | Luistert |
 | 0:05 | 2 | Spelregels controleren | 4 | Wisbordvraag (controle 2) | Schrijft, steekt op |
 | 0:07 | 2 | Ontdekken | 5 | Toont de eigen kluis waarvan alle tests slagen: "Is hij veilig?" | Bedenkt in tweetallen wat een aanvaller zou proberen |
-| 0:09 | 3 | Ontdekken | 6 | Bedient `PogingenTeller`: voorspellen, dan klikken | Schrijft een gok, ziet 4822 pogingen |
+| 0:09 | 3 | Ontdekken | 6 | Bedient de teller op de slide: voorspellen, dan klikken | Schrijft een gok, ziet 4822 pogingen |
 | 0:12 | 1 | Leerdoelen | 7 | Noemt de doelen en de aftekenmomenten | Luistert |
 | 0:13 | 7 | Bouwen (M1) | 8 | Voordoen, samen doen, zelf doen; tekent M1 af | Schrijft de kluis en drie tests |
 | 0:20 | 3 | Voordoen | 9 | Leest de code als een aanvaller, drie vragen | Kijkt, zegt de vragen mee |
@@ -110,13 +110,13 @@ Vraag dan: "Welke test zei dat dit kon?" (geen enkele) en "Is er een fout in de 
 
 Haakt een leerling af, laat hem dan voorspellen wat `inloggen("sam", "0000")` teruggeeft.
 
-**Slide 12, 2 minuten.** Loop de vier standen af; in het `Vangnet` zijn tests echt groen of rood getekend.
+**Slide 12, 2 minuten.** Loop de vier standen af; op de slide zijn de tests groen of rood getekend.
 
 | Klik | Wat je zegt |
 | --- | --- |
 | 0 | "Zo is mijn kluis nu. Alle drie de tests groen." |
 | 1 | "Gat 1: allebei dezelfde melding. Twee tests worden rood. Is mijn code fout? Nee, de eis is veranderd." |
-| 2 | "Ik pas de tests bewust aan de nieuwe eis aan, niet om ze te laten slagen. Weer groen." |
+| 2 | "Ik pas de tests aan de nieuwe eis aan, niet om ze te laten slagen. Weer groen." |
 | 3 | "Gat 2: een teller per naam, ook voor namen die niet bestaan. Anders verraadt 'Geblokkeerd' welke namen er zijn. En een nieuwe test, want deze eis ontbrak." |
 
 ## Begeleide inoefening en controle van begrip
@@ -128,12 +128,18 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | Controle 1 | 2 | Wat is een kwetsbaarheid? | B (een zwakke plek) | voorkennis | De vier woorden nog eens op het bord |
 | Controle 2 | 4 | Het inlogscherm van school telt geen pogingen. Wat doe je? | C (niet proberen, wel melden) | 1 | Nog één keer de regels; bij elk antwoord vragen: "mag ik dit op mijn eigen programma?" |
 | Controle 3 | 10 | Noors pin is 1590. Hoeveel pogingen? | A (1591) | 2 | 0000, 0001, 0002 samen tellen op het bord |
+| Controle 3b | 10 | Is een typefout in de code een gat? (ja of nee) | Nee, een gat is een eis die ontbrak | 2 | Vraag: "Doet elke regel wat hij moet?" Zeg: een gat is een zwakke plek, geen fout in de code |
+| Controle 3c | 10 | Is een programma dat een echte site aanvalt een probe? (ja of nee) | Nee | 1 en 2 | Herhaal: een probe roept alleen je eigen `inloggen` aan (spelregel 2) |
 | Controle 4 | 13 | Wat is het nadeel van blokkeren na drie pogingen? | C (een aanvaller kan Sam buitensluiten) | 3 | Klik 3 van slide 12 nog eens, met de vraag "wat kan iemand doen die alleen Sams naam kent?" |
+| Controle 4b | 14 | Na de teller draai je alleen de nieuwe test. Is dat een hertest? (ja of nee) | Nee, alle tests en alle probes | 3 | Slide 12: twee tests werden rood door een fix; herhaal wat een hertest is |
 
 Wat de foute antwoorden betekenen:
 
 - Controle 2: A denkt dat een goede bedoeling de wet opzijzet, B begint een aanval op een echt systeem, D laat een ander het risico lopen.
 - Controle 3: B vergeet dat tellen bij 1 begint, C denkt dat je alles moet proberen, D ziet niet dat de probe elke pin probeert.
+- Controle 3b, ja: de leerling denkt dat een gat een bug is.
+- Controle 3c, ja: de leerling denkt dat elke aanval een probe is, ook buiten het eigen programma.
+- Controle 4b, ja: de leerling denkt dat het genoeg is om alleen de nieuwe test te draaien.
 - Controle 4: A klopt misschien maar is niet de zwakte, B verwart de teller met de pin, D denkt dat een oplossing nooit een nadeel heeft.
 
 **Aftekenen.** Loop rond; elke leerling laat het scherm zien.
@@ -142,8 +148,38 @@ Wat de foute antwoorden betekenen:
 | --- | --- | --- | --- |
 | M1 | 0:20 | De kluis draait en de drie tests slagen zonder `AssertionError`; geen `import` van een netwerkmodule | Het voorbeeld op het werkblad overtypen; wie na 0:25 nog niet draait, gaat naast een buur zitten voor de probes |
 | M2 | 0:30 | Twee metingen opgeschreven: Noor na 1591 pogingen; sam en daan bestaan, eva en joep niet; de probes roepen alleen het eigen `inloggen` aan | Probe 1 opnieuw met jou erbij; controleer eerst de pin van Noor in de dictionary |
-| M3 | 0:42 | Alle vier de tests slagen; `raad_pin("noor")` geeft ("geblokkeerd na", 3); `bestaat` geeft True voor alle vier de namen | Eerst de tests laten slagen, pas dan de probes |
+| M3 | 0:42 | Alle vier de tests slagen (voorbeeld hieronder); `raad_pin("noor")` geeft ("geblokkeerd na", 3); `bestaat` geeft True voor alle vier de namen | Eerst de tests laten slagen, pas dan de probes |
 | M4 | 0:46 | Eén melding met drie delen: meting, wat een aanvaller kon, wat is gedaan en bewezen | Het voorbeeld uit de notities van slide 15 gebruiken als mal |
+
+**De kluis na het dichten (M3).** Zo ziet een goed bestand eruit:
+
+```python
+gebruikers = {"sam": "4821", "noor": "1590", "daan": "7305"}
+pogingen = {}
+
+
+def inloggen(naam, pin):
+    if naam not in pogingen:
+        pogingen[naam] = 0
+    if pogingen[naam] >= 3:
+        return "Geblokkeerd"
+    if naam in gebruikers and gebruikers[naam] == pin:
+        pogingen[naam] = 0
+        return "Welkom " + naam
+    pogingen[naam] = pogingen[naam] + 1
+    return "Naam of pin klopt niet"
+
+
+assert inloggen("sam", "4821") == "Welkom sam"
+assert inloggen("sam", "0000") == "Naam of pin klopt niet"
+assert inloggen("eva", "1234") == "Naam of pin klopt niet"
+inloggen("daan", "0000")
+inloggen("daan", "0001")
+inloggen("daan", "0002")
+assert inloggen("daan", "7305") == "Geblokkeerd"
+```
+
+Na de teller geeft `raad_pin("noor")` `('geblokkeerd na', 3)` en `bestaat` True voor alle namen. Maakt een leerling `pogingen` alleen aan voor namen in `gebruikers`, dan is gat 1 half open: bij `sam` staat de vierde keer "Geblokkeerd" en bij `eva` niet. Laat hem `inloggen` voor beide namen vier keer aanroepen en de antwoorden naast elkaar zetten.
 
 De tests lopen eerst en de probes daarna, in hetzelfde bestand. De tests raken Noor niet aan; wie Noor toch in een test zet, krijgt een andere uitkomst en start het programma opnieuw.
 
@@ -173,7 +209,19 @@ Wie bij controle 3 of M1 onder de 80% zat, begint met jou aan opdracht 1. Geef t
 
 **Huiswerk.** Basis ongeveer 16 minuten (5b en 7), verdieping ongeveer 28 minuten (5b, de rest van 6, en 7). De kluis en de meldingen worden een dag na de les ingeleverd.
 
-**Beoordeling.** Het beoordelingsmodel staat in de [antwoorden](antwoorden.md). Wie buiten de spelregels werkt, krijgt eerst een gesprek en nog geen cijfer. Of het practicum meetelt voor het schoolexamen, beslist de sectie in het PTA.
+**Beoordeling.** Of het practicum meetelt voor het schoolexamen, beslist de sectie in het PTA. Wie buiten de spelregels werkt (een echt account, een andere computer, een netwerkmodule), krijgt eerst een gesprek en nog geen cijfer. Zegt een leerling alleen dat hij het bij school wil proberen, dan is dat een gesprek en geen overtreding, zolang er niets is gedaan. Twee leerlingen met identieke bestanden leggen elk een regel van `inloggen` uit; wie dat niet kan, krijgt eerst een gesprek.
+
+De vijf onderdelen staan ook op het werkblad. Geef per onderdeel een niveau van 0 tot en met 3.
+
+| Onderdeel | Weging | 0 nog niet | 1 basis | 2 goed | 3 uitstekend |
+| --- | --- | --- | --- | --- | --- |
+| Kluis en tests (M1) | 15% | draait niet of geen tests | draait, één test | draait, drie tests slagen | ook een test voor een ongeldig geval, zoals de lege naam |
+| Gaten meten (M2) | 25% | geen meting | één gat benoemd | beide gaten met een meting (1591, de namen) | meting plus welke eigenschap het raakt |
+| Dichten en bewijzen (M3) | 25% | niets gedicht | één gat dicht | beide dicht, tests aangepast, hertest gedaan | ook gat 3 gedicht met een hash en zout |
+| Melding (M4) | 20% | ontbreekt of alleen "het was kapot" | twee van de drie delen | drie delen, met meting | drie delen, met nadeel en bewijs (de probe die nu stopt) |
+| Afweging (opdracht 4d, 4e en 7) | 15% | geen nadeel genoemd | nadeel genoemd (buitensluiten) | nadeel plus eigenschap (beschikbaarheid) | twee risico's met eigenschap, kans en gevolg, keuze en maatregel met prijs |
+
+Cijfer: per onderdeel het niveau gedeeld door 3, maal de weging. Tel de vijf op tot een totaal tussen 0 en 1. Cijfer = 1 + 9 × totaal, op één decimaal. Vijf keer niveau 2 geeft totaal 0,667 en cijfer 7,0.
 
 ## Afsluiting (exit-ticket)
 
@@ -213,15 +261,15 @@ Alleen vwo doet deze les; de routes hieronder zijn het verschil binnen de klas.
 | Na een fix hoef je niets opnieuw te testen | Draait alleen de probes of alleen de tests | Hertest als vaste vierde stap (opdracht 4) | Slide 12: twee tests werden rood; slide 14: tests én probes | Hypothese |
 | Blokkeren lost het volledig op | Antwoord D bij controle 4 | Na de fix vragen "wat kan een aanvaller nu?" | Een aanvaller kan Sam buitensluiten (beschikbaarheid) | Hypothese |
 | Een hash van een pin is veilig | Opdracht 6, meting | De meting laten voorspellen | Er zijn maar 10 000 pins; die hashes maak je in een fractie van een seconde | Hypothese |
-| De tests moeten altijd hetzelfde blijven | Past de tests niet aan na fix 1 | Slide 12 klik 1 laten voorspellen | Bij een veranderde eis pas je de tests bewust aan | Hypothese |
+| De tests moeten altijd hetzelfde blijven | Past de tests niet aan na fix 1 | Slide 12 klik 1 laten voorspellen | Bij een veranderde eis pas je de tests aan, met een reden | Hypothese |
 
 Controle 2 toetst de derde rij, controle 4 de zesde; de rest toets je met de aftekenmomenten.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- N1.6` vanuit `tooling/projects/informatica`). `PogingenTeller` (slide 6 en 14) dient doel 2 en 3, `Vangnet` (slide 5 en 12) doel 3, `Voorspel` (slide 11) doel 2. Elk beeld hangt alleen af van het kliknummer.
-- [Werkblad](werkblad.md), één per leerling, met kopieerbare codeblokken, en de [antwoorden](antwoorden.md) met alle code, de meldingen en het beoordelingsmodel.
+- De [dia's](slides.md). De teller op slide 6 en 14 dient doel 2 en 3, de testkaart op slide 5 en 12 doel 3, de voorspelrij op slide 11 doel 2.
+- Het [werkblad](werkblad.md), één per leerling, met kopieerbare codeblokken.
 - Wisbordjes, stiften, briefjes voor het exit-ticket en computers met Python 3.11 of nieuwer.
-- Je eigen kluis (de versie uit de antwoorden) klaar in de editor, voor slide 6 en 8.
+- Je eigen kluis (het voorbeeld uit opdracht 1 van het werkblad) klaar in de editor, voor slide 6 en 8.
 - Een test die niet slaagt geeft `AssertionError`; vanaf Python 3.11 staan er dakjes (`^^^^`) onder.
 - Bronnen: computervredebreuk, artikel 138ab Wetboek van Strafrecht (wetten.overheid.nl/BWBR0001854). Melden van een zwakke plek: NCSC, Kwetsbaarheid melden (CVD), https://www.ncsc.nl/onderwerpen/kwetsbaarheid-melden-cvd, geraadpleegd 2026-12-08. De tijden (0,007 seconde voor de probe, ongeveer 0,01 seconde voor 10 000 hashes) verschillen per computer.

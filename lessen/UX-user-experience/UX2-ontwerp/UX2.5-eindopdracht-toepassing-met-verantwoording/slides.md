@@ -14,7 +14,7 @@ Eindopdracht: een toepassing met verantwoording
 <!--
 Les UX2.5, de laatste van thema UX. Vorige les: UX2.4 Practicum. Hierna: geen vaste volgende les in het thema (UX1.6 en UX2.6 zijn vwo-lessen die los staan).
 Klaarleggen: de dossiers en bestanden van de leerlingen (UX2.2 tot en met UX2.4: reis, schermenlijst, v1, v2, testnotitie), werkblad UX2.5 (één per leerling: de verantwoording, de terugblik, het logboek en de rubric), wisbordjes, briefjes voor het exit-ticket, mijn lijst om af te tekenen en voor de korte gesprekjes.
-Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes in de antwoorden) en zeg dat bij slide 9.
+Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes staan in het lesplan) en zeg dat bij slide 9.
 -->
 
 ---
@@ -146,7 +146,7 @@ clicks: 1
 <!--
 BEOORDELING (0:13 tot 0:15). Ik klik één keer. Klik 0: wat jullie samen doen, 50 punten: persona en scenario (5), reis en dalpunt (10), prototype (20), test en bijsturen (15). Klik 1: wat je alleen doet, 50 punten: verantwoording van keuzes (20), effecten verklaren (15), terugblik en logboek (5), uitleg in gesprek (10).
 Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Het cijfer is 1 + 9 × (punten : 100). Alles op niveau 2 geeft een 7,0. De rubric staat achterop het werkblad.
-Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. Mijn keuze over AI-hulp zeg ik hier (twee keuzes staan in de antwoorden). Ik stel bij elke leerling twee korte vragen over een eigen keuze: één tijdens het schrijven en één bij het inleveren. Daaruit komt het onderdeel "Uitleg in gesprek".
+Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. Mijn keuze over AI-hulp zeg ik hier (twee keuzes staan in het lesplan). Ik stel bij elke leerling twee korte vragen over een eigen keuze: één tijdens het schrijven en één bij het inleveren. Daaruit komt het onderdeel "Uitleg in gesprek".
 -->
 
 ---
@@ -165,6 +165,7 @@ SCHRIJVEN 1 (0:15 tot 0:28). Alleen. Ik teken af (mijlpaal 3, 4 en 5 uit UX2.4) 
 Op het werkblad controleert elke leerling zelf: staat de keuze concreet, staat de persona met de stap uit de reis erbij, staat het effect (denken, doen of voelen) met een verwachting in een getal, en staat het bewijs uit mijn test (ook als de verwachting niet klopte) met wat het betekent?
 Havo en vwo: elke keuze vier delen. Vwo: bij verantwoording 4 ook een neveneffect.
 Ik loop eerst langs de leerlingen die mijlpaal 3, 4 of 5 nog niet hebben.
+Eerst wij doen, 2 minuten: de keuze "Er is een scherm voor mislukt". Iedereen schrijft op een wisbordje voor wie en waar het speelt en het effect. Ik help met een vraag: "Wat weet je nu al over Noor?" Goed: Noor bij stap 3, gevoelscijfer 1; effect op denken en voelen.
 Ik zeg de zes punten: wat (verantwoording 1 en 2), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, 13 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af en stel een vraag; aan het eind lever je alles in) en klaar (volgende keuze of de rubric). Wie bij controle 1 onder de 80% zat, werkt eerst met mij aan verantwoording 1. Ik vraag tijdens het rondlopen: "Hoe controleer je dat je bewijs bij je keuze past?"
 -->
 
@@ -195,6 +196,7 @@ Welk niveau bij Verantwoording?
 <!--
 CONTROLE 3 (0:29 tot 0:30). Doel 1. Wisbordjes, tegelijk omhoog. De rubric staat achterop het werkblad (onderdeel 5).
 Goed is B, niveau 1: er is een keuze, maar geen gebruiker en geen bewijs. Niveau 0 is voor alleen meningen ("mooi"). Niveau 2 vraagt voor wie en waar, het effect met een getal, en het bewijs uit je eigen test. Wie C of D kiest, leest "het is beter voor gebruikers" als een onderbouwing.
+Tweede vraag, op het wisbordje: "Een tekstlinkje dat een oudere gebruiker mist: is dat een neveneffect, ja of nee?" Goed: ja. Zegt iemand nee, dan vraag ik: "Wilde je dat effect, en voor wie pakt het anders uit?"
 Valt het tegen, dan lezen we samen niveau 1 en niveau 2 van onderdeel 5.
 Daarna de collegiale check.
 -->

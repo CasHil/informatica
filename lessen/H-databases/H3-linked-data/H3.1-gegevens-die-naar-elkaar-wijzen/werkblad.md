@@ -64,11 +64,17 @@ ex:leerling31 ex:woontIn ex:houten .
 
 ## Opdracht 3: schrijf Turtle
 
-Schrijf elk feit als één Turtle-regel. Gebruik `ex:` voor dingen en aanhalingstekens voor waarden. Vergeet de punt niet.
+Gebruik `ex:` voor dingen en aanhalingstekens voor waarden. Elke regel eindigt met een punt.
 
-**a.** leerling9 woont in Zeist.
+**a.** Deze regel zegt dat leerling9 in Houten woont. Pas hem aan, zodat leerling9 in Zeist woont.
+
+```turtle
+ex:leerling9 ex:woontIn ex:houten .
+```
 
 .........................................................................................................
+
+Schrijf elk feit hieronder als één Turtle-regel.
 
 **b.** De klas klas4b heet "4B".
 

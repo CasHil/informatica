@@ -106,6 +106,8 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | 3 | 11 | Pakketje 4 komt voor de tweede keer. Wat doet de ontvanger? | D (opnieuw bevestigen) | 1 | Slide 10, klik 6 tot 8 opnieuw |
 | 4 | 14 | Hoeveel van de 20 komen goed aan op wisselvallig? | 20 van 20 | 1 | Kijk of de ontvanger een `return` heeft |
 | 5 | 15 | Twee protocollen op "druk": welke kies je? | A (Q: even snel, zuiniger) | 2 | Vergelijk eerst goed aangekomen, dan het aantal berichten |
+| 6a | 16 | Venster 3: mag de zender in één ronde vier pakketjes sturen? (ja of nee) | Nee | 1 | Zeg: venster is het grootste aantal pakketjes per ronde, hier drie |
+| 6b | 16 | Time-out 3: de zender wacht één ronde zonder bevestiging. Stuurt hij nu opnieuw? (ja of nee) | Nee | 1 | Zeg: de zender wacht drie rondes, dan pas opnieuw sturen |
 
 **Slide 12 tot en met 15, 8 minuten, opdracht 1.** Op slide 12 typ je de ontvanger voor en typt de klas mee (2 minuten). Op slide 13 zegt de klas de volgorde van de zender (weghalen, klaar-check, sturen) en typ je mee (3 minuten); los nu opstartproblemen op, zoals bestanden in verschillende mappen. Op slide 14 draait iedereen `test_alles` (controle 4), en op slide 15 volgt controle 5.
 
@@ -114,12 +116,15 @@ Wat foute antwoorden betekenen:
 - Moment 2, A: denkt dat de nummers ontbreken, maar die staan er al. C: denkt dat sneller sturen helpt. D: vindt het kanaal te slecht, terwijl een protocol juist daartegen moet kunnen.
 - Moment 3, A: negeert het dubbele pakketje, dan wacht de zender eeuwig. B: denkt dat het woord twee keer in het bericht komt. C: wil alles weggooien.
 - Moment 4, 0 van 20 behalve op rustig: een functie geeft niets terug. `TypeError: 'NoneType' object is not iterable` betekent dat er een `return` mist.
+- Moment 6a, ja: haalt venster en het aantal plekken in een rij door elkaar.
+- Moment 6b, ja: ziet de time-out als een wachttijd van één ronde.
 - Moment 5, B: denkt dat meer berichten betrouwbaarder is. C: kijkt alleen naar goed aangekomen. D: wil meer testen, maar het verschil is groot genoeg.
 
 ## Zelfstandig werken
 
-**Slide 16, 15 minuten.** Begin pas als controle 4 en 5 goed gingen. Zo niet, doe opdracht 1c klassikaal en kort het zelfstandig werken in tot 10 minuten; opdracht 2d en 3 vervallen dan.
+**Slide 16, 15 minuten.** Begin pas als controle 4 en 5 goed gingen. Zo niet, doe opdracht 1c en 1d klassikaal en kort het zelfstandig werken in tot 10 minuten; opdracht 2d en 3 vervallen dan.
 
+- Voor de timer start (1 minuut): zeg "Het aantal pakketjes per ronde heet het venster" en stel controle 6a en 6b.
 - Wat: basis opdracht 2 en 3; verdieping opdracht 2 en 4. Klaar: opdracht 5.
 - Hoe: in vaste tweetallen. De bestuurder typt, de navigator denkt mee; ze wisselen elke vijf minuten.
 - Hulp: eerst je buur, dan de docent. De eerste twee minuten loop je alleen rond.
@@ -184,11 +189,10 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L1.5` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - In `materiaal/`: [kanaal.py](materiaal/kanaal.py) (de nabootsing, niet aanpassen) en [protocol.py](materiaal/protocol.py) (het beginbestand). Zet ze per leerling in dezelfde map. Python 3.11 of nieuwer, in elke editor.
 - Per tweetal: een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes. Wisbordjes en briefjes voor het exit-ticket.
 - De kanalen: **rustig** (niets kwijt), **wisselvallig** (30% van de pakketjes en bevestigingen kwijt), **druk** (20% kwijt, hoogstens vier pakketjes per ronde), **ver weg** (20% kwijt, en alles doet er een ronde langer over).
 - Een test gebruikt vaste dobbelzaden 1 tot en met 20, dus hetzelfde protocol geeft dezelfde getallen. Een andere goede oplossing mag een paar tienden afwijken.
 - Het model is sterk vereenvoudigd: vaste rondes, vast verlies, geen echte tijd. TCP doet hetzelfde, maar met een venster dat groeit en krimpt.
-- Slide 7 en 10 zijn klikbaar (`<Ronden>`); terugklikken werkt.
+- Slide 7 en 10 zijn klikbaar; terugklikken werkt.

@@ -116,7 +116,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Bewust na het spel: de klas heeft het idee zelf gevonden.
+DOELEN (0:12 tot 0:13). Ze komen na het spel: de klas heeft het idee zelf gevonden.
 Waarom dit ertoe doet: elke machine die meerdere dingen moet doen, van een wasmachine tot een auto, doet dat op een processor die steeds snel wisselt. Dit is de eerste stap naar dat idee.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria.
 Doel 1 controle ik in moment 3 en exit-ticket vraag 1. Doel 2 in moment 1 en 2, de spoortabel (werkblad opdracht 1) en vraag 2. Doel 3 in moment 4 en vraag 3.
@@ -168,7 +168,7 @@ Klik 3: "Ik kijk op de klok. Nu is het 490." Klik 4: "490 min 0 is 490. Dat is m
 Klik 7: "Nu is het 500." Klik 8: "500 min 0 is 500, niet minder dan 500. De lamp is aan de beurt." Klik 9 en 10: "Wissel de lamp en onthoud: laatste is nu 500."
 Klik 11 en 12: "Is de knop ingedrukt? Ja. Noodstop, in dezelfde ronde."
 Ik benadruk: de pauze van 10 ms is geen probleem, want die is korter dan wat de knop nodig heeft. Een sleep is niet verboden, een LANGE sleep is het probleem.
-Bewust nog niet: wat als een taak zelf lang duurt (stap 3), drift van de klok (alleen verdieping), meer dan twee taken (opdracht 3).
+Nog niet: wat als een taak zelf lang duurt (stap 3), drift van de klok (alleen verdieping), meer dan twee taken (opdracht 3).
 Ik loop de code regel voor regel na en noem de waarden hardop. Haakt iemand af, dan laat ik een leerling bij een nieuwe nu het verschil uitrekenen voordat ik klik. Verbinding: de code van één taak uit M2.3 is hier een lus met twee taken.
 wissel_lamp() en noodstop() staan hier als functie om de slide kort te houden. In de bestanden staan de paar regels zelf (display.set_pixel, pin1.write_digital); leerlingen kunnen ze als functie schrijven (D1.10).
 -->
@@ -202,6 +202,7 @@ De lamp wisselt om de 500 ms, er is een meting om de 2000 ms en de knop wordt el
 CONTROLE 2 (0:20 tot 0:22). Doel 2.
 Goed: B (2). Lamp en meting hebben een periode en dus een laatste-variabele. De knop wordt elke ronde bekeken en heeft geen periode.
 Wie A kiest, bedenkt één klok voor alles. Dat werkt niet: de lamp en de meting hebben een verschillend ritme. Wie C kiest, geeft de knop ook een klok. Dat is niet fout in de zin van "werkt niet", maar overbodig: elke ronde kijken is het snelst. Wie D telt `nu` mee.
+Mondeling erachteraan, met een naamstokje: "Eén ronde is de korte sleep plus alle taken. Is de sensortaak van 750 ms dan één ronde?" Goed: nee, een ronde is één keer langs alle taken met een korte sleep. Zegt iemand ja, dan laat ik de stappen van slide 8 (klik 3 tot en met 6) tellen.
 -->
 
 ---
@@ -281,7 +282,7 @@ UITLEG stap 3 en VOORDOEN (0:29 tot 0:31). Eén klik per stap. Dit is een toesta
 Klik 0: "Rust: het programma kijkt elke ronde of er weer gemeten moet worden." Klik 1: "2000 ms voorbij: ik start de meting en onthoud WANNEER." Klik 2: "Nu is de toestand bezig. Ik slaap niet: ik kijk verder naar lamp en knop."
 Klik 3: "Elke ronde vraag ik: zijn de 750 ms voorbij? Nee? Dan verder." Klik 4: "Ja: lees de meting, en terug naar rust."
 De leerlingen zeggen de twee zinnen "onthoud wanneer" en "kijk of het voorbij is" zelf.
-Daarna laat ik taken_4_toestand.py even op het scherm zien: dezelfde tijdlijn als taken_2, met sensor 750 ms. Bewust niet: meerdere trage sensoren, onderbrekingen (interrupts), en dat een echt systeem dit voor je regelt (een besturingssysteem). Dat valt buiten deze lessen.
+Daarna laat ik taken_4_toestand.py even op het scherm zien: dezelfde tijdlijn als taken_2, met sensor 750 ms. Niet erbij: meerdere trage sensoren, onderbrekingen (interrupts), en dat een echt systeem dit voor je regelt (een besturingssysteem). Dat valt buiten deze lessen.
 -->
 
 ---
@@ -299,6 +300,7 @@ CONTROLE 4 (0:31 tot 0:32). Doel 3, nu met een taak die rekent in plaats van sla
 Goed: B. De processor doet één ding tegelijk. Tijdens de 40 ms van taak A kijkt hij niet naar de knop. Wie net na het begin van taak A drukt, wacht bijna 40 ms: te laat voor 30 ms.
 Wie A kiest, denkt dat een taak een eigen processor heeft. Wie C kiest, denkt dat de sleep het probleem is: het is de rekentijd zelf. Wie D kiest, denkt dat was_pressed() dit oplost: het onthoudt dat er gedrukt is, maar de reactie blijft 40 ms te laat. Tegenvoorbeeld: een noodstop die 40 ms te laat komt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en het blok van 750 ms. Een rekenende taak is voor de processor net zo goed een blok.
+Mondeling erachteraan: "Is `sleep(750)` een toestand?" Goed: nee, `meting_bezig = True` is de toestand; `sleep(750)` blokkeert. Zegt iemand ja, dan terug naar slide 15: wat onthoudt het programma in "bezig"?
 -->
 
 ---
@@ -319,7 +321,7 @@ Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij dit programma hoor
 Eerst opdracht 1: de spoortabel van de lamp. Ik doe rij a (nu 490, laatste 0: nee), we doen rij b samen (nu 500), rij c tot en met e doen ze zelf. Na rij d schrijft iedereen het nieuwe laatste_knipper op het wisbordje en houdt het omhoog.
 Ik begin pas met zelfstandig werken als ongeveer 80% 1d goed heeft (laatste wordt 1000). Anders doe ik eerst 1d en 1e klassikaal.
 Eerst 1f en 1g (1 minuut). Basis: opdracht 2 (Python, 6 minuten met opstarten) en 3a (de drie stukjes code, 3 minuten); 3b tot en met 3d zijn huiswerk. Verdieping: opdracht 2 (4 minuten, rapport lezen) en beginnen aan opdracht 4 (de trage sensor met toestanden, 5 minuten); de rest van 4 en opdracht 5 (rekenen aan de rondetijd) zijn huiswerk.
-Zijn er geen computers? Dan staan voor opdracht 2 de rapporten in de antwoorden en de tijdlijnen in het deck (slide 5, 11, 14).
+Zijn er geen computers? Dan lees ik de rapporten van de drie programma's voor of schrijf ik ze op het bord, en gebruiken we de tijdlijnen op slide 5, 11 en 14.
 Is er een micro:bit? Dan is opdracht 6 (extra) taken_2_klok.py op het bordje.
 -->
 

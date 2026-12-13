@@ -107,13 +107,18 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Draait machinecode ook op een andere soort processor? | D (nee, opnieuw vertalen) | 1 | Slide 7 nog eens: "Voor welke processor?" |
+| 1b | 8 | Is `print(b)` machinecode? (ja of nee) | Nee | 1 | Slide 7: `print(b)` is Python; de kaartjes ernaast zijn machinecode |
 | 2 | 12 | Regel 3 heeft een fout. Wie ziet die vooraf? | A (de compiler) | 2 | Slide 9 nog eens; tel de regels die al waren uitgevoerd |
+| 2b | 12 | Is de Shell van Python een compiler? (ja of nee) | Nee | 2 | Slide 9: de Shell vertaalt een regel en voert hem meteen uit |
+| 2c | 12 | Vertaalt een interpreter een bestand dat al machinecode is? (ja of nee) | Nee | 2 | Herhaal: de interpreter vertaalt broncode, machinecode kan de processor zelf aan |
 | 3 | 14 | Wat doet Python met je tekst voordat regel 1 draait? | B (eerst alles vertalen) | 3 | De demo van slide 13 nog eens |
 | 4 | 16 | Wat laat `TOON 1` zien? | 6 | 1 en 2 | Doe regel 2 nog eens hardop |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: denkt dat machinecode overal werkt. C: een ander besturingssysteem vraagt ook iets anders, maar de processor komt eerst.
+- Moment 1b, ja: de leerling ziet Python als machinecode.
+- Moment 2b, ja: de leerling vindt dat "direct uitvoeren" bij een compiler hoort. 2c, ja: de leerling denkt dat een interpreter altijd vertaalt.
 - Moment 2, B: draait het om; de interpreter had regel 1 en 2 al uitgevoerd. D: denkt dat fouten pas bij het draaien zichtbaar zijn.
 - Moment 3, A: vergeet dat de bytecode nog uitgevoerd moet worden. D: denkt dat Python direct op de processor draait.
 - Moment 4, 5: toont cel 0, of vergeet `TEL #1`. 14: `TEL #4` in plaats van `AFTREK #4`.
@@ -121,7 +126,7 @@ Wat een fout antwoord betekent:
 **Slide 16, 5 minuten: werkblad opdracht 1a en 1b.**
 
 1. Doe regel 1 voor: "x = 9 - 4. LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal krijgt een hekje, de 0 is een celnummer."
-2. Regel 2 samen: de klas zegt de kaartjes, jij schrijft.
+2. Regel 2 samen: de klas zegt de kaartjes, jij schrijft. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Regel 3 en het uitvoeren alleen: wat laat `TOON 1` zien? Klik daarna het antwoord.
 4. Koppel terug naar doel 2: "Het programma draait 10 keer. Hoeveel regels vertaalt de interpreter? En de compiler?" (30 en 3)
 
@@ -186,6 +191,6 @@ Na de les: vraag 1 goed (de processor kent alleen machinecode) … %, "Python is
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Per drietal: het vertaalblad (staat bovenaan het werkblad), een geheugenblaadje met cel 0, cel 1 en een vakje A, strookjes papier en het programma van drie regels. In het spel is `a` cel 0 en `b` cel 1.
 - Voor de demo op slide 13: Python met de module `dis`, een bestand met drie regels en een bestand met `pritn`. Controleer vooraf dat Thonny de uitvoer van `dis.dis` goed laat zien.
-- Verschillen per Python-versie: `SyntaxError: '(' was never closed` en de suggestie `Did you mean: 'print'?` staan er vanaf 3.10. De uitvoer van `dis.dis` verschilt: 3.11 en 3.12 tonen een kolom met posities, 3.13 niet, en vanaf 3.14 heten twee instructies `LOAD_FAST_BORROW` en `LOAD_SMALL_INT`. Gecontroleerd met Python 3.11, 3.12 en 3.15 (13 december 2026).
+- Verschillen per Python-versie: `SyntaxError: '(' was never closed` en de suggestie `Did you mean: 'print'?` staan er vanaf 3.10. De uitvoer van `dis.dis` verschilt: 3.11 en 3.12 tonen een kolom met posities, 3.13 niet, en vanaf 3.14 heten twee instructies `LOAD_FAST_BORROW` en `LOAD_SMALL_INT`. De uitvoer is getest met Python 3.11, 3.12 en 3.15.
 - Feiten voor jou: C, C++ en Rust worden meestal naar machinecode gecompileerd; Java vertaalt naar bytecode voor de Java Virtual Machine; telefoons hebben meestal een ARM-processor, veel laptops een x86-64-processor (bronnen: docs.oracle.com, doc.rust-lang.org, thonny.org, geraadpleegd 8 december 2026).
-- Slide 7, 9, 10 en 13 hangen aan het kliknummer; terugklikken werkt.
+- Op slide 7, 9, 10 en 13 klik je per stap; terugklikken werkt ook.

@@ -12,7 +12,7 @@ layout: cover
 Wat doet techniek met wat we weten?
 
 <!--
-Les Q1.3. Vorige les: Q1.2 (werk en automatisering). Volgende les in het curriculum: Q1.4 (voorspellen). Deze les belooft daar niets van.
+Les Q1.3. Vorige les: Q1.2 (werk en automatisering). Volgende les: Q1.4 (voorspellen). Deze les belooft daar niets van.
 Klaarleggen: wisbordjes en stiften, werkblad Q1.3 (één per leerling), exit-tickets.
 Geen computer nodig.
 -->

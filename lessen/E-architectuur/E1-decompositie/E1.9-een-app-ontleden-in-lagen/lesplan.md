@@ -64,7 +64,7 @@ Vraag daarna: "En de browser?" (toepassingslaag). En: "Een functie roept een and
 
 **Slides 3 tot 5, 9 minuten.**
 
-1. Slide 3: elk tweetal krijgt de tien kaartjes uit [kaarten.md](kaarten.md), door elkaar. "Je tikt op Morgen in de rooster-app. Leg de kaartjes op volgorde." 5 minuten. Zeg niets over lagen.
+1. Slide 3: elk tweetal krijgt de tien [kaartjes](kaarten.md), door elkaar. "Je tikt op Morgen in de rooster-app. Leg de kaartjes op volgorde." 5 minuten. Zeg niets over lagen.
 2. Loop rond. Twijfel zit meestal bij de pakketjes en de server. Helpende vragen: "Wat moet eerst gebeuren?" en "Wie weet wat een rooster is?"
 3. Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 3: "Welke rij komt steeds terug?"
 4. Slide 5: een leerling zegt de ontdekking in eigen woorden: omlaag, over het netwerk, omhoog.
@@ -104,13 +104,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welk onderdeel hoort in de fysieke laag van de server? | D (de schijf) | 1 | Slide 7, klik 2: "Kan ik het aanraken?" |
+| 1b | 8 | Is de hele telefoon één onderdeel in de fysieke laag? (ja of nee) | Nee | 1 | Slide 7: een onderdeel heeft één taak, zoals de wifi-chip |
 | 2 | 10 | Wie geeft het verzoek door aan de wifi-chip? | B (het besturingssysteem) | 2 | Slide 9, klik 1, pijlen op het bord |
+| 2b | 10 | Is transport een van de drie lagen van deze les? (ja of nee) | Nee | 2 | Herhaal: de drie lagen zijn fysiek, logisch en toepassing; transport hoort bij het netwerk |
 | 3 | 12 | Rooster-app laadt niet, chat-app wel: waar zoek je? | A (rooster-app of rooster-server) | 3 | Nog een voorbeeld: alle apps stuk, wifi-icoon weg |
 | 4 | 14 | Welk onderdeel zit op de server, niet op de telefoon? | C (database met berichten) | 1 | Doe opdracht 1c samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: ziet de database als fysiek omdat er gegevens in staan. B of C: kiest een programma.
+- Moment 1b, ja: de leerling ziet een apparaat als één onderdeel.
+- Moment 2b, ja: de leerling mengt de lagen van E1.6 met de drie lagen.
 - Moment 2, A: slaat een laag over; een app kent geen chips. C: haalt server en telefoon door elkaar. D: het scherm geeft niets door.
 - Moment 3, B, C of D: zoekt onder de apps, terwijl die nog werken.
 - Moment 4, A, B of D: noemt een onderdeel van de telefoon.
@@ -118,7 +122,7 @@ Wat een fout antwoord betekent:
 **Slide 13, 6 minuten: werkblad opdracht 1.** Noor stuurt Sam het bericht Hoi.
 
 1. Doe 1a voor: "Wat ziet Noor? Het chatvenster. Dat zet ik in de toepassingslaag."
-2. Tweetallen doen 1b: de logische en de fysieke laag van de telefoon.
+2. Tweetallen doen 1b: de logische en de fysieke laag van de telefoon. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Iedereen doet 1c alleen: de server. Daarna moment 4 op het wisbordje.
 
 Wie snel klaar is, doet 1d.

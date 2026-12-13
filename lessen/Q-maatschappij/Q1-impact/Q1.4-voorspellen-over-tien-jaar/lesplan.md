@@ -103,17 +103,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Drone, online bestellen, winkelstraten: wat is het laatste gevolg? | A (vervolggevolg) | 1 | Nog één keten samen op het bord, bijvoorbeeld de smartphone |
+| 1b | 8 | "Pakjes komen sneller." Is dat een vervolggevolg van de drone? (ja of nee) | Nee | 1 | Vraag: "Komt het direct van de drone?" Dan is het een eerste gevolg |
 | 2 | 11 | Elk jaar meer proefroutes. Welk label past bij "over tien jaar meer"? | B (waarschijnlijk) | 2 | Terug naar slide 10; leg de labels opnieuw uit |
+| 2b | 11 | "De gemeente geeft het geld aan meer ritten uit." Is dat een aanname? (ja of nee) | Ja | 2 | Vraag: "Moet dit waar zijn, zodat het gevolg uitkomt?" |
+| 2c | 11 | "Dorpen krijgen vaker een bus." Is dat de aanname? (ja of nee) | Nee | 2 | Zeg: dat is het gevolg; de aanname staat na "als" |
 | 3 | 13 | Welk signaal toont dat mensen vaker online bestellen? | D (bezorgde pakjes per jaar) | 3 | Twee goede en twee slechte signalen op het bord |
-| 4 | 14 | Opdracht 1: keten, labels en signaal voor het vertaaloortje | Zie de antwoorden | 1, 2, 3 | Maak opdracht 1 samen af op het bord |
+| 3b | 13 | "Mensen vinden bezorgen fijn." Is dat een signaal? (ja of nee) | Nee | 3 | Vraag: "Welk getal, waar, wanneer?" Een signaal kun je tellen of zien |
+| 4 | 14 | Opdracht 1: keten, labels en signaal voor het vertaaloortje | Zie het voorbeeld onder de tabel | 1, 2, 3 | Maak opdracht 1 samen af op het bord |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet elk gevolg van de techniek als vervolggevolg. Moment 2b, nee: hij ziet de aanname niet als voorwaarde. Moment 2c, ja: hij verwart gevolg en aanname.
 - Moment 1, B: legt de pijl verkeerd. Vraag: "Komt het direct van de drone, of via wat mensen gaan doen?" C of D: aanname en signaal komen pas straks.
 - Moment 2, A: verwart "het gebeurt al" met "het blijft gebeuren". Vraag: "Wat kan het stoppen?" C: kan, als de leerling de aanname noemt, maar bij een lopende trend past waarschijnlijk beter. D: onmogelijk is geen label in deze les.
+- Moment 3b, ja: de leerling ziet een mening als signaal.
 - Moment 3, A: een mening is geen signaal. B: zegt niets over meer bestellen. C: te vaag; waar, en hoeveel?
 
-**Slide 14, 6 minuten: werkblad opdracht 1.** Tweetallen vullen opdracht 1 in (2 minuten). Laat twee signalen voorlezen; de klas controleert: getal of gebeurtenis, plek, moment? Maak een vaag signaal samen scherper. Begin het zelfstandig werken pas als ongeveer 80% een keten met label en signaal heeft.
+**Slide 14, 6 minuten: werkblad opdracht 1.** Doe eerst samen het eerste gevolg van het vertaaloortje op het bord. Help met een vraag: "Wat verandert er direct, zonder dat iemand iets beslist?" Tweetallen vullen dan de rest van opdracht 1 in (2 minuten). Laat twee signalen voorlezen; de klas controleert: getal of gebeurtenis, plek, moment? Maak een vaag signaal samen scherper. Begin het zelfstandig werken pas als ongeveer 80% een keten met label en signaal heeft.
+
+Voorbeeld voor opdracht 1: eerste gevolg "mensen kunnen overal praten zonder de taal te kennen" (zeker, als het oortje goed vertaalt); vervolggevolg 1 "minder mensen leren een vreemde taal" (mogelijk, het hangt af van wat mensen kiezen); vervolggevolg 2 "meer mensen werken en reizen in landen waar ze de taal niet spreken" (waarschijnlijk, het past bij wat mensen al doen). Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Slecht: "mensen leren minder talen" (geen getal, plek of moment).
+
+Bij opdracht 2 (de bussen) staan de labels op slide 10. De laatste regel, "over tien jaar rijden alle bussen zonder chauffeur", is mogelijk en eerder onwaarschijnlijk: alle regels, wegen en bedrijven moeten meedoen. Een leerling die "zeker" schrijft omdat het techniek is, heeft gevolg en keuzes door elkaar gehaald.
 
 ## Zelfstandig werken
 
@@ -171,9 +181,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal z
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q1.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, losse blaadjes voor slide 3, briefjes voor het exit-ticket.
-- Slide 5, 9 en 10 gebruiken het eigen onderdeel `GevolgenKeten` (doel 1 en 2). Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
+- Slide 5, 9 en 10 zijn interactief (doel 1 en 2). Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bronnen en feiten: de les gebruikt geen cijfers. De autoketen (buitenwijken, files, winkels langs de snelweg) is algemeen bekende geschiedenis; wie dat in de klas wil onderbouwen, vindt achtergrond bij het Kennisinstituut voor Mobiliteitsbeleid (kimnet.nl). Over zelfrijdende proefbussen in Nederland: de RDW keurde in 2025 de eerste zelfrijdende bus op de openbare weg goed (bron: RDW, Eerste zelfrijdende bus op de openbare weg in Nederland, https://www.rdw.nl/over-rdw/nieuws/2025/rdw-verleent-goedkeuring-aan-eerste-zelfrijdende-bus-op-de-openbare-weg-in-nederland, geraadpleegd 2026-12-07); de bus in de les is een voorbeeld.
-- Geen foutmeldingen in deze les; geen Python.

@@ -379,7 +379,7 @@ function lesPaginas(les) {
     ['werkblad', 'Werkblad', 'werkblad.md', `/les/${code}/werkblad/`],
     ...(config.antwoorden ? [['antwoorden', 'Antwoorden', 'antwoorden.md', `/les/${code}/antwoorden/`]] : []),
   ].filter(([, , bestand]) => existsSync(join(map, bestand)))
-  const extra = readdirSync(map).filter((n) => statSync(join(map, n)).isFile() && !/\.(md|vue)$/.test(n) && n !== 'verkennen.json' && !n.startsWith('.'))
+  const extra = readdirSync(map).filter((n) => statSync(join(map, n)).isFile() && !/\.(md|vue|ts)$/.test(n) && n !== 'verkennen.json' && !n.startsWith('.'))
   for (const n of extra) kopieer.set(`/les/${code}/${n}`, join(map, n))
   const heeftWerkblad = delen.some(([s]) => s === 'werkblad')
   const vis = visPerLes.get(code) ?? []

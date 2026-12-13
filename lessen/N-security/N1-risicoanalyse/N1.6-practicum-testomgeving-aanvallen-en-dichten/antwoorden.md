@@ -42,9 +42,11 @@ Veelgemaakte fouten:
 
 ## Opdracht 3: Meet twee gaten (M2)
 
-**a.** (T2) `raad_pin("noor")` geeft `('gevonden na', 1591)`. Noors pin is `"1590"`, de 1591e pin vanaf `"0000"`. Wie 1590 voorspelt, vergeet dat tellen bij 1 begint.
+**a.** (R) `"0042"`: `str(42)` is `"42"` en `zfill(4)` vult links aan met twee nullen.
 
-**b.** (T1)
+**b.** (T2) `raad_pin("noor")` geeft `('gevonden na', 1591)`. Noors pin is `"1590"`, de 1591e pin vanaf `"0000"`. Wie 1590 voorspelt, vergeet dat tellen bij 1 begint.
+
+**c.** (T1)
 
 | naam | uitvoer | waarom |
 | --- | --- | --- |
@@ -53,7 +55,7 @@ Veelgemaakte fouten:
 | daan | True | idem |
 | joep | False | idem |
 
-**c.** (R) Gat 1: de melding verraadt welke namen bestaan (`bestaat` geeft True voor sam en daan, False voor eva en joep). Gat 2: er is geen grens aan het aantal pogingen (Noors pin gevonden na 1591 pogingen, in een fractie van een seconde).
+**d.** (R) Gat 1: de melding verraadt welke namen bestaan (`bestaat` geeft True voor sam en daan, False voor eva en joep). Gat 2: er is geen grens aan het aantal pogingen (Noors pin gevonden na 1591 pogingen, in een fractie van een seconde).
 
 Voor de leerling zonder `bestaat`-meting: de melding "Onbekende gebruiker" is al genoeg om gat 1 aan te tonen, maar de meting laat zien hoeveel namen je zo kunt controleren.
 
@@ -199,33 +201,7 @@ Elk antwoord dat een risico, een eigenschap, kans en gevolg met reden en een maa
 
 ## Beoordelingsmodel
 
-Dit model gebruik ik bij het nakijken van de kluis, de metingen en de meldingen na de les. De leerlingen krijgen de korte versie vooraf (de spelregels, de vijf onderdelen met hun weging en de aftekenmomenten staan op het werkblad). Of dit practicum meetelt voor het schoolexamen, beslist de sectie in het PTA; nakijken.
-
-**Poortwachter: binnen de regels.** Geen punten, maar een voorwaarde. Alles gebeurde in het eigen programma, zonder netwerk (geen `import` van een netwerkmodule), met zelfbedachte namen en pins, en de probes riepen alleen het eigen `inloggen` aan. Wie dit overtreedt (bijvoorbeeld een echt account probeert of een andere computer), krijgt eerst een gesprek en nog geen cijfer. Zegt een leerling alleen iets over "het bij school proberen", dan is dat een gesprek, geen overtreding, zolang er niets is gedaan.
-
-**Criteria en weging.**
-
-| Criterium | Weging | Waar ik het zie |
-| --- | --- | --- |
-| 1 De kluis en zijn tests | 15% | M1: kluis.py draait, drie tests, goede melding |
-| 2 Gaten aantonen met een meting | 25% | M2: opdracht 2 en 3 (aantal pogingen, de namen) |
-| 3 Dichten en opnieuw bewijzen | 25% | M3: tests aangepast bewust, teller, hertest met probes (opdracht 4) |
-| 4 De melding | 20% | M4: opdracht 5, drie delen, meting, bewijs |
-| 5 De afweging | 15% | Controle 4, opdracht 4d, 4e en 7 (huiswerk, beide routes), exit-ticket vraag 3 |
-
-**Niveaus per criterium (0 tot en met 3).**
-
-| Criterium | 0 nog niet | 1 basis | 2 goed | 3 uitstekend |
-| --- | --- | --- | --- | --- |
-| 1 Kluis en tests | draait niet of geen tests | draait, één test | draait, drie tests slagen | ook een test voor een ongeldig geval (lege naam) |
-| 2 Meten | geen meting | één gat benoemd | beide gaten met een meting (1591, namen) | meting plus uitleg welke eigenschap het raakt |
-| 3 Dichten | niets gedicht | één gat dicht | beide dicht, tests aangepast, hertest gedaan | ook gezien dat een fix tests kapotmaakt en dat bewust opgelost, of (verdieping) gat 3 gedicht met een hash en zout |
-| 4 Melding | ontbreekt of alleen "het was kapot" | twee van de drie delen | drie delen, met meting | drie delen, met het nadeel en het bewijs (de probe die nu stopt) |
-| 5 Afweging | geen nadeel genoemd | nadeel genoemd (buitensluiten) | nadeel plus eigenschap (beschikbaarheid) | twee risico's, eigenschap, kans en gevolg, keuze en maatregel met prijs (opdracht 7) |
-
-**Het cijfer.** Per criterium: niveau gedeeld door 3, maal de weging. Tel de vijf op: dat is het totaal tussen 0 en 1. Cijfer = 1 + 9 × totaal, afgerond op een decimaal. Voorbeeld: alle vijf niveau 2 geeft 2/3 van elke weging, dus totaal 0,667 en cijfer 1 + 9 × 0,667 = 7,0. Niveaus 3, 2, 2, 2 en 1 geven 15 + 16,7 + 16,7 + 13,3 + 5 = 66,7%, ook een 7,0.
-
-**Individueel.** Het werk is individueel. Twee leerlingen met identieke bestanden en meldingen: ik vraag elk om zijn eigen kluis uit te leggen (een regel van `inloggen`). Wie dat niet kan, krijgt eerst een gesprek.
+Het beoordelingsmodel staat in het lesplan, bij "Zelfstandig werken".
 
 ## Controlevragen op de slides (uitwerking)
 

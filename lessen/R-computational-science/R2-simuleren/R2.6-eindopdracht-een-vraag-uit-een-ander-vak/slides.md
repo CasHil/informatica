@@ -114,6 +114,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:12 tot 0:14). Alle wisbordjes gaan tegelijk omhoog. Goed is C: alleen de plaats verandert, de rest blijft gelijk.
 Wie A kiest, verandert twee dingen en weet niet waardoor het komt (zie R2.4). Wie B kiest, heeft niets om mee te vergelijken. Wie D kiest, verandert het begin: dat is ook een instelling, en dan zijn er weer twee.
+Mondeling erachteraan: "Een tweetal draait eerst het programma en bedenkt dan wat het meet. Is dat een proefplan? Ja of nee?" Goed: nee, het plan staat er vóór de run. Wie ja zegt, ziet een plan als iets wat je achteraf opschrijft.
 Heeft minder dan 80% het goed, dan zet ik het konijnenvoorbeeld op het bord, met een kolom per instelling, en kruis ik aan wat verandert.
 -->
 
@@ -169,7 +170,7 @@ Niveau 1: "Op een groot eiland duurt het langer." (geen getallen, en het eiland 
 Niveau 2: "In dit model duurt het bij plaats 500, 1000 en 2000 12, 13 en 15 jaar."
 Niveau 3: hetzelfde, plus: "(groei 0,5, begin 20 konijnen, één run, jaar waarin het aantal 90% van de plaats haalt)." Vwo voegt toe welke aanname (R1.1) van het model de uitkomst kan vertekenen.
 Dit is hetzelfde als de drie delen van R2.4: in dit model, getallen, voorwaarden.
-Bij twee voorbeeldzinnen vraag ik: "Welk niveau is dit?" De klas houdt het goede aantal vingers omhoog.
+Bij twee voorbeeldzinnen vraag ik: "Welk niveau is dit?" De klas houdt het goede aantal vingers omhoog. Wie twijfelt, krijgt een vraag: "Wat weet je nu al over de drie delen?"
 -->
 
 ---
@@ -227,7 +228,7 @@ Dit staat ook op het werkblad, onder "Eigen werk".
 <!--
 PRACTICUM, deel 1 (0:27 tot 0:33). Ik zeg de zes punten: wat (opdracht 2: de vraag, het proefplan en de check of je model de vraag kan beantwoorden), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 3 af) en klaar (mijlpaal 3 laten aftekenen). Ieder voor zich op papier, op hetzelfde model als de partner. Elke leerling stelt een eigen vraag; partners stellen dus niet dezelfde vraag.
 Ik loop langs en teken mijlpaal 3 af: staat er een vraag met een getal om te meten, verandert één instelling, staat vast wat gelijk blijft, wordt het aantal herhalingen genoemd (bij toeval: minstens 20)?
-Haalt een leerling dat niet, dan geef ik één opmerking en gaat die verder. De voorbeeldvragen per model staan in de antwoorden; ik pak er een uit als een leerling vastzit.
+Haalt een leerling dat niet, dan geef ik één opmerking en gaat die verder. De voorbeeldvragen per model staan in het lesplan; ik pak er een uit als een leerling vastzit.
 -->
 
 ---

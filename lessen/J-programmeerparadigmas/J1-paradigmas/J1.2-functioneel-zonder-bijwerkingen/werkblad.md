@@ -18,9 +18,9 @@ print(aantal)
 print(namen)
 ```
 
-**a.** Teken het geheugen tijdens de aanroep: de rij vakjes en welke namen eraan hangen (`namen`, `lijst`, `naam`, `aantal`).
+**a.** Schrijf op wat het programma print.
 
-**b.** Schrijf op wat het programma print.
+**b.** Teken het geheugen tijdens de aanroep: de rij vakjes en welke namen eraan hangen (`namen`, `lijst`, `naam`, `aantal`). Controleer je antwoord bij a.
 
 **c.** Welke bijwerking heeft `voeg_toe`?
 

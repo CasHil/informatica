@@ -178,7 +178,7 @@ for ronde in range(1, 9):
         noor = noor + 1
 ```
 
-**e.** Voorspel wat de regel van ronde 3 afdrukt. ........................
+**e.** Voorspel wat de regel van ronde 3 afdrukt. Controleer dat daarna op de computer. ........................
 
 **f.** (vwo) Voeg een derde afzender toe: Yara, die met 5 begint.
 

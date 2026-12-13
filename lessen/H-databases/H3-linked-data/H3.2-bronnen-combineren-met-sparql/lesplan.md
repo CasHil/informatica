@@ -104,13 +104,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | `SELECT ?x WHERE { ?x ex:woontIn ex:utrecht . }`: hoeveel rijen? | B (2) | 1 | Slide 7: de feiten met `woontIn` een voor een langs |
+| 1b | 9 | Mondeling: is `ex:rijnoord ex:ligtIn ex:utrecht .` een patroon, ja of nee? | Nee (er is geen variabele) | 1 | Slide 5: "Een patroon is een feit met een gat" |
 | 2 | 11 | Twee patronen, club in Houten: hoeveel rijen? | A (1) | 1 | Slide 10, klik 2, nu met Houten |
+| 2b | 11 | Mondeling: is `ex:leerling7 ex:naam "Daan" .` een query, ja of nee? | Nee (een Turtle-regel, geen vraag) | 1 | Slide 8: `PREFIX`, `SELECT` en `WHERE` horen bij een query |
 | 3 | 12 | Welke variabele koppelt de twee patronen? | D (`?club`) | 3 | Slide 10, klik 3 |
+| 3b | 12 | Mondeling: is `ex:utrecht` een variabele, ja of nee? En `?club`? | Nee, en ja | 3 | Slide 7: een variabele begint met een vraagteken |
 | 4 | 14 | Een vierde bron gebruikt ook `ex:utrecht`. Wat doet de query? | C (passende feiten tellen vanzelf mee) | 3 | Slide 13, klik 3 |
-| 5 | 15 | Schrijf de patronen voor drie vragen | zie de antwoorden, opdracht 1 | 2 | Maak opdracht 1 klassikaal af; het zelfstandig werken wordt 3 minuten korter |
+| 5 | 15 | Schrijf de patronen voor drie vragen (opdracht 1) | 1a `?club ex:ligtIn ex:houten .`; 1b erbij `?leerling ex:speeltBij ?club .`; 1c Zwolle, `speeltBij` en `?leerling ex:naam ?naam .` | 2 | Maak opdracht 1 klassikaal af; het zelfstandig werken wordt 3 minuten korter |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet elke regel met `ex:` voor een patroon. Moment 2b, ja: de leerling houdt een Turtle-regel voor een vraag. Moment 3b, ja bij `ex:utrecht`: de leerling ziet een vast adres voor een variabele.
 - Moment 1, A: vergeet leerling7. C: telt Yara mee, maar Zeist is een andere plaats. D: telt alle leerlingen; een patroon filtert.
 - Moment 2, B: telt de club en de speler als twee rijen. C of D: denkt dat het tweede patroon het eerste niet beperkt.
 - Moment 3, A: kiest een variabele die maar op één plek staat. B: ziet geen verschil tussen variabele en predicaat. C: kiest een vast adres.
@@ -120,7 +124,7 @@ Wat een fout antwoord betekent:
 **Slide 15, 4 minuten, werkblad opdracht 1.**
 
 1. Schrijf 1a (clubs in Houten) op het bord.
-2. Schrijf 1b samen met de klas: twee patronen. Voer hem uit met `sparql.py` (uitkomst: leerling31).
+2. Maak 1b samen met de klas: voeg aan 1a het patroon voor de spelers toe. Voer hem uit met `sparql.py` (uitkomst: leerling31).
 3. Iedereen schrijft 1c alleen op het wisbordje (controle 5). Voer hem daarna uit (uitkomst: "Mees").
 
 ## Zelfstandig werken
@@ -183,11 +187,10 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er komt g
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H3.2` vanuit `tooling/projects/informatica`). Slide 7, 10 en 13 hebben een animatie die alleen van het kliknummer afhangt.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Slide 7, 10 en 13 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - In één map op de computer van de docent, en voor opdracht 5 en 6 ook bij de leerlingen: `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl`, `vraag.rq` en `naar_sql.py`. Alles werkt offline met Python 3.11 of nieuwer, zonder iets te installeren.
 - `sparql.py` is een kleine SPARQL-machine voor de les. Het kent `PREFIX`, `SELECT` (ook `DISTINCT` en `*`), patronen, `FILTER` met één vergelijking, `ORDER BY` en `LIMIT`; geen `OPTIONAL`, `UNION` of `GROUP BY`. De foutmeldingen wijken af van echte SPARQL-machines.
-- Wijzig je een `.ttl`-bestand, maak `components/data.ts` dan opnieuw; de rijen volgen de volgorde school, club, gemeente.
 - Opdracht 7 gebruikt Wikidata en is niet offline te controleren. Probeer de query zelf voordat je hem uitdeelt.
 - Bron: W3C, SPARQL 1.1 Query Language (2013).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

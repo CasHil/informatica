@@ -90,7 +90,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de leerlingen hebben het idee dan al zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het spel: de leerlingen hebben het idee dan al zelf gevonden.
 Waarom dit ertoe doet: een protocol bedenken is makkelijk. Een protocol dat het slechte weer overleeft is het echte werk. Zo snap je waarom echte protocollen, zoals TCP uit L1.2, bevestigingen, time-outs en vensters hebben.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Controle na afloop: doel 1 hoort bij controle 4, doel 2 bij controle 5 en doel 3 bij het exit-ticket.
@@ -294,10 +294,11 @@ Klaar? Opdracht 5. Ik teken af.
 <Timer :minuten="15" />
 
 <!--
-ZELFSTANDIG WERKEN (0:30 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1c klassikaal en kort ik de tijd in tot 10 minuten (opdracht 2d en 3 vervallen).
+ZELFSTANDIG WERKEN (0:30 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1c en 1d klassikaal en kort ik de tijd in tot 10 minuten (opdracht 2d en 3 vervallen).
 Mijlpaal 1 is 20 van 20 op wisselvallig, mijlpaal 2 is 20 van 20 op druk met minder dan 40 berichten, mijlpaal 3 is hetzelfde op ver weg, met time-out.
+Eerst twee wisbordvragen. Ik zeg: "Het aantal pakketjes per ronde heet het venster." Controle 6a: "Venster 3: mag de zender in één ronde vier pakketjes sturen, ja of nee?" Goed is nee. Controle 6b: "Time-out 3: de zender wacht één ronde zonder bevestiging. Stuurt hij nu opnieuw, ja of nee?" Goed is nee: hij wacht drie rondes.
 Ik zeg de zes punten: wat (de route en de mijlpalen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpalen af; huiswerk doe je thuis) en klaar (opdracht 5).
-Ik loop langs, begin bij leerlingen die bij controle 4 twijfelden, en teken af. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer: M1 (al klaar), M2 (druk 20 van 20 en minder dan 40 berichten), M3 (ver weg, verdieping).
+Ik loop langs, begin bij leerlingen die bij controle 4 twijfelden, en teken af. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1c en 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer: M1 (al klaar), M2 (druk 20 van 20 en minder dan 40 berichten), M3 (ver weg, verdieping).
 Over het venster zeg ik dat dit het aantal pakketjes per ronde is waar L1.4 over ging ("hoeveel de afzender per ronde stuurt"). Hint bij vastlopen op druk: de zender kan minder per ronde sturen met staat.get("venster", 99). De lus uit opdracht 2c laat zien welk venster het zuinigst is.
 Hint bij ver weg: hoe lang is een pakketje met zijn bevestiging onderweg? Dat is de time-out.
 Wie klaar is: opdracht 5. De rest is huiswerk (basis 12 minuten, verdieping 20 minuten).

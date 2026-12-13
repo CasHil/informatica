@@ -74,18 +74,20 @@ Andere goede antwoorden zijn welkom, als de omlaag-kolom iets echts noemt.
 
 **a.** (T1) Uitvoer: `87.6`.
 
-**b.** (T1) `print(round(uitval_in_uren(99.9), 2))` geeft `8.76`; `print(round(uitval_in_uren(99.99), 2))` geeft `0.88` (afgerond op twee decimalen). Dat klopt met opdracht 3 (0,876). Zonder `round` staat er een staartje door de manier waarop de computer decimale getallen bewaart (bijvoorbeeld 8.759999999999502).
+**b.** (T1) `uren_per_jaar` is 8760 en `(100 - percentage) / 100` is 0,01 (in Python `0.01`). Daaruit komt 8760 × 0,01 = 87,6.
 
-**c.** (T2)
+**c.** (T1) `print(round(uitval_in_uren(99.9), 2))` geeft `8.76`; `print(round(uitval_in_uren(99.99), 2))` geeft `0.88` (afgerond op twee decimalen). Dat klopt met opdracht 3 (0,876). Zonder `round` staat er een staartje door de manier waarop de computer decimale getallen bewaart (bijvoorbeeld 8.759999999999502).
+
+**d.** (T2)
 
 ```python
 def uitval_in_minuten(percentage):
     return uitval_in_uren(percentage) * 60
 ```
 
-**d.** (T1) Ongeveer 52,6 (zonder `round` staat er 52.56000000002689).
+**e.** (T1) Ongeveer 52,6 (zonder `round` staat er 52.56000000002689).
 
-**e.** (T2)
+**f.** (T2)
 
 ```python
 def haalbaar(percentage, max_uren):

@@ -116,14 +116,20 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Een wortel met twee kinderen die elk twee kinderen hebben: hoeveel bladeren? | C (4) | 1 | Slide 7 klik 3; een leerling wijst de bladeren aan |
+| 1b | 8 | Een knoop met één kind. Is dat een blad? (ja of nee) | Nee | 1 | Herhaal: een blad is een knoop zonder kinderen |
 | 2 | 10 | Zoek 11: hoeveel knopen bekijk je? | B (3) | 2 | Slide 9 opnieuw; de klas zegt bij elke knoop de kant |
 | 3 | 13 | Voeg 15 in: waar komt de nieuwe knoop? | C (links van 19) | 2 | Slide 12 klik 5 en 6; de klas zegt de route voor 15 |
+| 3b | 13 | 14 staat bovenaan, 7 rechts van 14 en 23 links van 14. Is dat een zoekboom? (ja of nee) | Nee | 2 | Herhaal: in een zoekboom staat links alles wat kleiner is en rechts alles wat groter is |
 | 4 | 15 | 1 tot en met 5 op volgorde ingevoegd: hoeveel knopen voor 5? | D (5) | 3 | Slide 14 tot klik 4; een leerling tekent de boom op het bord |
+| 4b | 15 | Je voegt 4, 2, 6, 1, 3, 5, 7 in. Is de boom in balans? (ja of nee) | Ja | 3 | Teken de boom samen: elk niveau is vol, dus in balans |
 | 5 | 17 | Opdracht 1e: waar komt 45? | links van 50, 4 stappen | 1, 2 | Opdracht 1e samen op het bord, met de route |
 
 Wat een fout antwoord betekent:
 
 - Moment 1: A (2) telt de kinderen van de wortel, B (3) de niveaus, D (7) alle knopen.
+- Moment 1b, ja: de leerling ziet een blad als het einde van een tak, ook als er nog een kind is.
+- Moment 3b, ja: de leerling kijkt niet of links kleiner en rechts groter is.
+- Moment 4b, nee: de leerling denkt dat alleen de volgorde 14, 7, 23, … een boom in balans geeft.
 - Moment 2: A (2) telt de kanten, C (4) loopt door na het vinden, D (7) zoekt lineair.
 - Moment 3: A of B (bij 11) gaat bij de wortel naar links, vaak met de gedachte dat 15 "dicht bij 14" moet. D (rechts van 19) vergelijkt niet met 19.
 - Moment 4: A of B denkt aan een boom in balans. C (4) mist de laatste knoop.
@@ -202,10 +208,9 @@ Noteer na de les per vraag het percentage goed. Antwoord 3 bij vraag 3 betekent:
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- B2.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket.
 - Geen computers in de les; thuis voor 6d en opdracht 7.
-- Slides 4, 7, 9, 12 en 14 tonen bij elk kliknummer hetzelfde beeld, ook als je terugklikt.
+- Slide 4, 7, 9, 12 en 14 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.
 - Slide 16: een boom in balans met 1023 knopen heeft 10 niveaus, binair zoeken in 1023 getallen kost hoogstens 10 vergelijkingen, en invoegen in de gesorteerde lijst kost 10 + 1023 + 1 = 1034 stappen. Wie het zoeken vergeet, komt op 1024.
 - Opdracht 5b: een zoekboom van 1000 getallen in willekeurige volgorde wordt ongeveer 22 niveaus diep (200 keer geprobeerd: 18 tot 31), ongeveer twee keer zo diep als een boom in balans.

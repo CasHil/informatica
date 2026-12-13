@@ -110,11 +110,21 @@ Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang dat d
 
 ## Opdracht 6: controleer een adres in Python (extra)
 
-Schrijf een functie `geldig_ipv4(adres)`. Die geeft `True` als de tekst een geldig IPv4-adres is, en anders `False`.
+Deze functie controleert alleen of er vier stukken zijn:
+
+```python
+def geldig_ipv4(adres):
+    delen = adres.split(".")
+    return len(delen) == 4
+```
 
 > **Handig in Python.** `adres.split(".")` maakt een lijst van de stukken tussen de punten. `deel.isdigit()` is `True` als een stuk alleen uit cijfers bestaat. `int(deel)` maakt er een getal van.
 
-Test je functie met deze vijf adressen:
+**a.** Wat geven `geldig_ipv4("192.0.2")` en `geldig_ipv4("203.0.113.256")`? Schrijf eerst je voorspelling op. Typ de functie daarna over en controleer.
+
+**b.** Pas de functie aan, zodat elk stuk uit cijfers bestaat en hoogstens 255 is. Een adres is dan alleen `True` als het een geldig IPv4-adres is.
+
+**c.** Test je functie met deze vijf adressen:
 
 | adres | verwacht | jouw uitvoer |
 | --- | --- | --- |

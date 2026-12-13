@@ -29,7 +29,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit L4.1: een tussenstation kan lezen, veranderen en tegenhouden.
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Wie A kiest, denkt aan lezen. Wie C kiest, denkt aan tegenhouden: het bericht komt wel aan, maar anders.
-Hadden veel briefjes van L4.1 vraag 1 fout, dan laat ik één minuut BriefReis (slide 5 van L4.1) zien voordat ik verder ga.
+Hadden veel briefjes van L4.1 vraag 1 fout, dan laat ik één minuut de animatie van slide 5 van L4.1 zien voordat ik verder ga.
 Vervolgvraag: "Welke aanval raakt de beschikbaarheid? En welke maatregel zou je daar bedenken?" Ik maak de overgang: "Vandaag drie maatregelen."
 Ophaalvraag uit een eerdere unit, mondeling (L2.1): "Hoeveel adressen heeft een netwerk met /24?" 256. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie 24 zegt, leest /24 als een aantal: ik zeg in één zin dat n het aantal vaste bits is. Opdracht 2e heeft dit nodig.
 -->
@@ -83,6 +83,7 @@ build: words
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin: regels over de koppen internet en transport (Van, Aan, poort), door de klas gevonden. Nu de naam: firewall (brandmuur). Kan een apparaat zijn, of software op je eigen computer (E2.3).
 Een leerling noemt de onderste regel: "al het andere blokkeren".
+Wisbordvraag (controle 1a): "Ziet een firewall of er een virus in het bericht zit, ja of nee?" Goed is nee: hij leest alleen de koppen. Wie ja zegt, ziet een firewall als virusscanner.
 -->
 
 ---

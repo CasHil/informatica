@@ -9,7 +9,7 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.8 Correctheid: klopt het altijd? |
-| **Volgende les** | havo: B2.1 Rij of keten (B1.10 is alleen vwo); vwo: B1.10 Groei vergelijken. Volgens de voorgestelde volgorde in curriculum.md sluit deze les leerjaar 4 af en vallen B1.10 en B2 in leerjaar 5 |
+| **Volgende les** | havo: B2.1 Rij of keten (B1.10 is alleen vwo); vwo: B1.10 Groei vergelijken. Deze les sluit leerjaar 4 af en B1.10 en B2 vallen in leerjaar 5 |
 | **Voorkennis** | een tegenvoorbeeld bewijst dat een algoritme fout is, en de zin die na elke ronde waar blijft (B1.8); een tabel stap voor stap bijhouden, spoortabel (D1.7, D2.1); vergelijken van twee getallen en optellen. Niets uit B2: de leerlingen hebben nog nooit een graaf gezien. Voor opdracht 6 (extra): dictionaries (D1.16) |
 
 Dit is de eerste keer dat de leerlingen een graaf zien. Leg de woorden uit op slide 8, in gewone taal: **knoop** (kruising of plaats), **kant** (weg tussen twee knopen), **buren**, **gewicht** (het getal bij een kant) en **afstand** (de kortste route vanaf het begin die je tot nu toe kent). Verder: **via** (de knoop waar je vandaan komt) en **vast** (de afstand is definitief). Noem de naam Dijkstra pas na de ontdekking.
@@ -104,14 +104,20 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Hoe lang is de route A, C, E, F? | B (12) | 3 | Wijs de kanten aan: 6 + 4 + 2 |
+| 1b | 9 | Een plattegrond van de stad, op schaal getekend. Is dat een graaf? (ja of nee) | Nee | 3 | Herhaal: een graaf heeft knopen, kanten en gewichten; een plattegrond heeft ook vorm en schaal |
 | 2 | 11 | Welke knoop zet je nu vast? (schrijf de naam) | C | 1 | Slide 10, klik 4: de regel hardop |
+| 2b | 11 | Na klik 1 heeft D afstand 7, via A. Ligt D vast? (ja of nee) | Nee | 1 | Herhaal: pas als D de kleinste afstand heeft van wat niet vastligt, ligt hij vast |
 | 3 | 12 | X vast met 5, kant 4, Y heeft 11. Wat wordt Y? | A (9) | 1 | Slide 10, klik 5: "Is het via mij korter?" |
+| 3b | 12 | X ligt vast met afstand 5 en de kant X–Y heeft gewicht 4. Is 4 de afstand van Y? (ja of nee) | Nee | 1 | Herhaal: de afstand telt alle kanten vanaf het begin, het gewicht is één kant |
 | 4 | 14 | P 4, Q 6, R 9: welke mag je vastzetten, en waarom? | C (P) | 2 | Slide 13: waar moet een kortere weg beginnen? |
 | 5 | 15 | Kaart 3: hoe ver is F van A? | 9 | 1 | Maak de tabel rij voor rij af op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (11): geeft de kortste route, niet de gevraagde. C of D: een gewicht verkeerd gelezen.
+- Moment 1b, ja: de leerling ziet een graaf als een plattegrond.
+- Moment 2b, ja: de leerling denkt dat een opgeschreven afstand definitief is.
+- Moment 3b, ja: de leerling haalt het gewicht van één kant door elkaar met de afstand.
 - Moment 2, B: al vast. D: de volgende in de tabel. E: het laatst bijgewerkt. F: het einddoel.
 - Moment 3, B (11): vergelijkt niet. C (4): alleen het gewicht. D (15): 11 + 4.
 - Moment 4, A of B: kiest op een bijzaak. D: denkt dat je eerst alles moet weten.
@@ -151,7 +157,7 @@ Wie bij moment 2, 3 of 5 fout had, begint met jou aan de eerste rondes van opdra
 
 Na de les: vraag 1 goed … %, vraag 2 met getallen … %, vraag 3 goed … %. Wie bij vraag 2 "het kost meer" schrijft zonder getallen, heeft het tegenvoorbeeld nog niet begrepen. Is een vraag onder de 80%, begin de volgende les dan met één wisbordvraag van dat soort.
 
-**Slide 18, 1 minuut.** Vooruitblik. Vwo: B1.10 rekent uit hoe snel het werk groeit als je alle routes probeert (opdracht 5 is de aanloop). Iedereen: daarna komen datastructuren (B2). Volgens de voorgestelde volgorde zit er een zomervakantie tussen, dus beloof niets voor "volgende week".
+**Slide 18, 1 minuut.** Vooruitblik. Vwo: B1.10 rekent uit hoe snel het werk groeit als je alle routes probeert (opdracht 5 is de aanloop). Iedereen: daarna komen datastructuren (B2). Er zit een zomervakantie tussen, dus beloof niets voor "volgende week".
 
 ## Differentiatie havo/vwo
 

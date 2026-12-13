@@ -73,7 +73,7 @@ Daarna, mondeling:
 
 **Slide 10, 5 minuten.** Dezelfde afleiding als op slide 8, nu met de boom ernaast. De gele knoop is het symbool dat net is vervangen. Vraag bij elke klik: "Welke knoop gaat open? Wat hangt eronder?" Na klik 8: "Lees de bladeren. Welk stuk hangt het diepst? Wat reken je dus eerst uit?"
 
-**Slide 12, 2 minuten.** Het woord `2 + * 3`: "SOM wordt TERM + SOM, TERM wordt 2. Dan moet SOM `* 3` worden. Maar elke SOM begint met een cijfer. Geen boom, dus geen woord: Python zegt SyntaxError."
+**Slide 12, 2 minuten.** Het woord `2 + * 3`: "SOM wordt TERM + SOM, TERM wordt 2. Dan moet SOM `* 3` worden. Maar elke SOM begint met een cijfer. Geen boom, dus geen woord: Python zegt SyntaxError." Vraag dan: "Heeft `5*` een boom?" Goed: nee, na het sterretje moet een TERM komen en die begint met een cijfer.
 
 **Slide 13, 2 minuten.** Laat de boom zien die Python zelf maakt. De klas voorspelt of hij op die van slide 10 lijkt. Leg niet uit wat `ast` is; het gaat om de vorm.
 
@@ -103,13 +103,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | In `CIJFER * TERM + SOM` pas je CIJFER → 5 toe. Wat volgt? | A (`5 * TERM + SOM`) | 1 | Slide 8, klik 4 en 5: "Wat staat het meest links?" |
+| 1b | 9 | Is de boom van 2+3*4 een afleiding? (ja of nee) | Nee | 1 | Zeg: een afleiding is een rij stappen, een boom is een plaatje |
 | 2 | 11 | Wat reken je eerst uit in de boom van 4+2*5? | D (2 * 5) | 2 | Teken de boom van 4+2*5 samen op het bord |
+| 2b | 11 | De bladeren van een boom zijn van links naar rechts 3, +, 5. Is het woord 5+3? (ja of nee) | Nee | 2 | Lees de bladeren van slide 10 nog eens hardop voor |
 | 3 | 14 | Voor welk woord maakt de Rekentaal geen boom? | A (`2+*3`) | 3 | Ontleed samen `2**3` |
 | 4 | 15 | Wat reken je eerst uit in 3*2+4? | 3 * 2, uitkomst 10 | 1 en 2 | Doe 5*6 op het bord (zie hieronder) |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: de leerling vervangt op de verkeerde plek. C: de leerling begint rechts. D: drie stappen in één.
+- Moment 1b, ja: de leerling denkt dat afleiding en ontleedboom hetzelfde zijn.
+- Moment 2b, ja: de leerling denkt dat de volgorde van de bladeren niet uitmaakt.
 - Moment 2, A: de leerling rekent van links naar rechts; terug naar slide 3. B: 4 en 5 zijn geen buren in de boom. C: de leerling noemt de wortel in plaats van het diepste stuk.
 - Moment 3, B: de leerling denkt dat één cijfer geen woord is. SOM → TERM → CIJFER → 5.
 - Moment 4, 2 + 4 (uitkomst 18): de leerling pakt twee getallen die in de boom geen buren zijn.
@@ -117,7 +121,7 @@ Wat een fout antwoord betekent:
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
 1. Jij doet het voor: de eerste drie stappen van 3*2+4 op het bord; ze staan ook op het werkblad.
-2. Samen: de tweetallen maken de afleiding af, tot stap 8.
+2. Samen: de tweetallen maken de afleiding af, tot stap 8. Help wie twijfelt met een vraag: "Wat weet je nu al?" of "Welk hoofdletterwoord staat het meest links?"
 3. Alleen: iedereen tekent de boom. Daarna moment 4 op het wisbordje.
 
 **Extra voorbeeld op het bord** voor wie het lastig vindt: leid 5*6 af (SOM ⇒ TERM ⇒ CIJFER * TERM ⇒ 5 * TERM ⇒ 5 * CIJFER ⇒ 5 * 6) en teken de boom. Vraag: "Waarom hangt er geen tweede SOM in?" Er is geen plusteken, dus SOM → TERM.

@@ -73,9 +73,9 @@ Vraag daarna mondeling: "Wat was het verbeterpunt voor de klok bij Verlengen?" (
 3. Slide 6, 3 minuten: opdracht 1c. Laat eerst voorspellen: "Vindt je buur nu meer of minder problemen?" De ontwerper tekent het scherm na de tik, de buur tikt opnieuw.
 4. Slide 7, 1 minuut: vingerstem. Wie vond bij c meer problemen? Schrijf op het bord: "volgend scherm", "toestand", "niet wat de ontwerper dacht".
 
-Helpende vragen: "Wat dacht je buur dat er zou gebeuren?" en "Wat tekende je pas toen hij erom vroeg?"
+Helpende vragen: "Wat dacht je buur dat er zou gebeuren?" en "Wat tekende je pas toen hij erom vroeg?" Sluit af met een nieuw geval: "Leenbox heeft ook een knop Terugbrengen. Welk scherm komt er na de tik?" (een scherm met een bevestiging, anders weet de buur niet of het gelukt is).
 
-**Slide 11, 3 minuten.** Laat per trede voorspellen welke vraag erbij past. Zeg bij trede 3: "Op papier schuif ik de schermen zelf, dus seconden meten klopt niet. Tikken tellen wel." Zeg tot slot: "Kies de laagste trede die je vraag beantwoordt."
+**Slide 11, 3 minuten.** Laat per trede voorspellen welke vraag erbij past. Zeg bij trede 3: "Op papier schuif ik de schermen zelf, dus seconden meten klopt niet. Tikken tellen wel." Zeg tot slot: "Kies de laagste trede die je vraag beantwoordt." Sluit af met een nieuw geval: "Je wilt weten of testers de knop Zeg af liever onderaan of bovenaan zien. Welke trede?" (papier: het gaat om de plek).
 
 **Slide 13, 3 minuten.** Laat eerst twee dingen opschrijven die bij Verleng kunnen gebeuren behalve dat het lukt.
 
@@ -86,7 +86,7 @@ Helpende vragen: "Wat dacht je buur dat er zou gebeuren?" en "Wat tekende je pas
 | 2 | "Gelukt: het scherm zegt wat er veranderd is." |
 | 3 | "Mislukt: iemand anders was je voor. Dit scherm vergeten de meeste ontwerpers." |
 
-Zeg erbij dat Mislukt hoort bij vuistregel 9 uit F1.2: help bij fouten, in gewone taal.
+Zeg erbij dat Mislukt hoort bij vuistregel 9 uit F1.2: help bij fouten, in gewone taal. Sluit af met een nieuw geval: "Je betaalt een schoolreisje in een app. Welke toestand zie je terwijl de betaling loopt?" (bezig).
 
 ## Voordoen (hardop denken)
 
@@ -98,6 +98,8 @@ Zeg erbij dat Mislukt hoort bij vuistregel 9 uit F1.2: help bij fouten, in gewon
 | 1 | "Ik tik op Verleng. Dan moet er een scherm komen met de nieuwe datum en een knop Bevestig. Ik teken de pijl." |
 | 2 | "Bevestig gaat naar scherm 3: Gelukt. Nu heb ik een pad voor één taak." |
 | 3 | "Elke knop heeft een pijl, ook Annuleer. Weet ik niet waar een knop heen gaat, dan mist er een scherm." |
+
+Sluit af met een nieuw geval: "Je tikt in een bibliotheek-app op Breng terug. Welk scherm hoort daarna, en waar tik je dan?" (een scherm Gelukt, met een knop naar de lijst).
 
 **Slide 15, 3 minuten.** Speel computer met een leerling als tester. Gebruik drie kaartjes met de schermen van slide 9 en een vierde: "Verlengen kan niet".
 
@@ -116,6 +118,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 12 | Je wilt de tijd van een taak meten. Welk prototype? | D (klikbaar op een scherm) | 2 | Slide 11, trede 3 en de vraag erbij |
 | 3 | 14 | Reserveer, Bevestig, Gelukt: wat mist? | A (de toestand Mislukt) | 3 | Slide 13, klik 3: "Wat als iemand je voor was?" |
 | 4 | 16 | De tester tikt op iets zonder scherm. Wat doe je? | C (niets laten gebeuren, opschrijven) | 1 | Herhaal de regels van slide 15 met een voorbeeld |
+| 4b | 16 | Is een klikbaar prototype in HTML ook een papieren prototype? (wisbord ja/nee) | Nee: bij een papieren prototype speel jij de computer | 1 | Laat de kaartjes van slide 15 nog eens zien: wie legt het scherm neer? |
 | 5 | 17 | Hoeveel schermen heeft het prototype minstens? (opdracht 2b) | 4 | 1 en 3 | Teken scherm 4 samen |
 
 Wat een fout antwoord betekent:
@@ -124,6 +127,7 @@ Wat een fout antwoord betekent:
 - Moment 2, B (papier): papier is goed voor plek en betekenis, niet voor seconden. C (echt gebouwd): te vroeg en te duur. A (schets): geen pad van schermen.
 - Moment 3, B: meer van hetzelfde. C: het beginscherm staat er al. D: hoort niet bij de taak.
 - Moment 4, A of B: de leerling legt uit of helpt, en bederft de test. D: verandert het prototype midden in de test.
+- Moment 4b: wie ja zegt, ziet niet dat het om de rol van de computer gaat: bij papier ben jij dat.
 - Moment 5, 3: vergat Mislukt. 2: telt alleen begin en eind. 5 of meer is goed als de leerling Bezig noemt.
 
 **Slide 17, 6 minuten: werkblad opdracht 2.** Een oplader voor morgen reserveren.

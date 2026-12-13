@@ -92,7 +92,9 @@ Eindresultaat: 3 4 5 1 2, niet gesorteerd.
 
 ## Opdracht 6
 
-**a.** (T1) Bijvoorbeeld:
+**a.** (T1) `[4, 0, 7]`. Het eerste getal 4 gaat naar plek 0, want er is geen kleiner getal. Het tweede getal 4 gaat ook naar plek 0 en overschrijft het eerste. Plek 1 blijft op 0 staan. De 7 staat op plek 2. Veelgemaakte fout: `[4, 4, 7]` voorspellen, omdat de rij al gesorteerd is.
+
+**b.** (T1) Bijvoorbeeld:
 
 ```python
 assert plaats_sorteer([3, 1, 3]) == [1, 3, 3]
@@ -102,7 +104,7 @@ assert plaats_sorteer([5, 5, 5]) == [5, 5, 5]
 
 Elk van de drie geeft een `AssertionError` met de oorspronkelijke functie (de uitvoer is [1, 3, 0], [4, 0, 7] en [5, 0, 0]). Het programma stopt bij de eerste `assert` die faalt: test ze dus één voor één, of zet de andere twee tijdelijk achter een `#`.
 
-**b.** (T2) Eén mogelijke oplossing:
+**c.** (T2) Eén mogelijke oplossing:
 
 ```python
 def plaats_sorteer(lijst):
@@ -120,9 +122,9 @@ Elk getal krijgt nu een eigen plek: gelijke getallen worden op volgorde van voor
 
 Ook goed, en korter: laat de oorspronkelijke functie staan en zet vóór `uitkomst[plek] = getal` de regels `while uitkomst[plek] != 0:` en `plek = plek + 1` (is de plek bezet, schuif dan één op). Vraag de leerling die dit inlevert waarom het ook klopt als er een 0 in de lijst zelf staat: een 0 "bezet" zijn plek niet, maar de plekken die leeg blijven, staan al op 0. Dat is een redenering, geen test.
 
-**c.** (T1) `aantal fouten: 0`. (Nagelopen: alle lijsten tot en met lengte 6 met getallen 1 tot en met 5 geven de juiste uitvoer.)
+**d.** (T1) `aantal fouten: 0`. (Nagelopen: alle lijsten tot en met lengte 6 met getallen 1 tot en met 5 geven de juiste uitvoer.)
 
-**d.** (I) Nee: 10 000 lijsten zijn niet alle lijsten, en ze waren kort. Het is wel een sterke test, omdat er vaak dubbele getallen in zitten. Een bewijs is een redenering: elk getal krijgt een eigen index van 0 tot n − 1, op volgorde van grootte.
+**e.** (I) Nee: 10 000 lijsten zijn niet alle lijsten, en ze waren kort. Het is wel een sterke test, omdat er vaak dubbele getallen in zitten. Een bewijs is een redenering: elk getal krijgt een eigen index van 0 tot n − 1, op volgorde van grootte.
 
 ## Opdracht 7
 

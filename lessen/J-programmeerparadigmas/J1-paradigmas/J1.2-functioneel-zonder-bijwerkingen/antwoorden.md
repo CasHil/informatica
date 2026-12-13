@@ -4,18 +4,18 @@ Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 
 ## Opdracht 1
 
-**a.** (T1) Tijdens de aanroep: één rij vakjes met `"Sam"`, `"Noor"` en `"Yara"`. Aan die rij hangen de kaartjes `namen` (hoofdprogramma) en tijdens de aanroep ook `lijst`. `naam` is een apart vakje met `"Yara"`. `aantal` is een apart vakje met 3.
-
-**b.** (T1)
+**a.** (T1)
 
 ```
 3
 ['Sam', 'Noor', 'Yara']
 ```
 
+**b.** (T1) Tijdens de aanroep: één rij vakjes met `"Sam"`, `"Noor"` en `"Yara"`. Aan die rij hangen de kaartjes `namen` (hoofdprogramma) en tijdens de aanroep ook `lijst`. `naam` is een apart vakje met `"Yara"`. `aantal` is een apart vakje met 3.
+
 **c.** (T1) Ja: de lijst `namen` van de aanroeper is veranderd. Dat is een bijwerking.
 
-Veelgemaakte fout: `['Sam', 'Noor']` als tweede regel. Dan denkt de leerling dat de functie een kopie van de lijst krijgt. Laat slide 4 nog eens zien.
+Veelgemaakte fout bij a: `['Sam', 'Noor']` als tweede regel. Dan denkt de leerling dat de functie een kopie van de lijst krijgt. Laat slide 4 nog eens zien.
 
 ## Opdracht 2
 

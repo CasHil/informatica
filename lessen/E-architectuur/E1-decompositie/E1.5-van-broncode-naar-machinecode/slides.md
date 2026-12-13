@@ -100,7 +100,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de leerlingen hebben beide manieren zelf gedaan.
+DOELEN (0:13 tot 0:14). De doelen komen na het spel: de leerlingen hebben beide manieren zelf gedaan.
 Waarom dit ertoe doet: elk programma dat je ooit schrijft of installeert, is eerst vertaald. Het verklaart waarom een app voor een iPhone niet op een Windows-laptop draait en waarom Python-programma's langzamer kunnen zijn dan spellen.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria voor het exit-ticket.
 Doel 1 controleer ik met controle 1, doel 2 met controle 2 en 4 en het exit-ticket, doel 3 met controle 3.
@@ -295,7 +295,7 @@ LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm st
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1a en 1b.
 Ik loop de code regel voor regel na en noem de waarden hardop; haakt iemand af, dan doe ik die regel nog eens met de kaartjes op het bord.
 Ik doe regel 1 hardop: "x = 9 - 4. Eerst LAAD #9, dan AFTREK #4, dan BEWAAR 0, want x is cel 0. Het getal 9 krijgt een hekje, de 0 is een celnummer."
-Wij doen regel 2: de klas zegt de kaartjes en ik schrijf ze op. Jij doet regel 3 en voert alles uit: wat staat er op het scherm? De klas schrijft het getal op het wisbordje, daarna klik ik (antwoord 6).
+Wij doen regel 2: de klas zegt de kaartjes en ik schrijf ze op. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?" Jij doet regel 3 en voert alles uit: wat staat er op het scherm? De klas schrijft het getal op het wisbordje, daarna klik ik (antwoord 6).
 Wie 5 schrijft, toont cel 0 (x is 5, y is 6) of vergeet TEL #1. Wie 1 schrijft, let niet op het verschil tussen LAAD 0 en LAAD #0.
 Daarna koppel ik terug naar doel 2: "Hoeveel keer had de interpreter vertaald als dit programma 10 keer draait? En de compiler?" (30 en 3). Ik ga verder als ongeveer 80% het goede getal heeft.
 Valt het tegen, dan doe ik regel 2 nog eens hardop en daarna pas opdracht 1c.

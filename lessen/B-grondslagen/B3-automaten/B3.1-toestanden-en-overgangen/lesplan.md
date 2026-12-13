@@ -92,13 +92,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welk woord is een invoer en geen toestand? (dicht, open, duw) | C (duw) | 1 | Slide 8: kolommen zijn invoer, rijen zijn toestanden; geef een voorbeeld met een lift |
+| 1b | 9 | Is "munt" een toestand van het draaihek? (ja of nee) | Nee | 1 | Herhaal: een toestand is wat het hek onthoudt, open of dicht; munt komt van buiten |
 | 2 | 12 | Lamp uit, invoer kort, kort, kort, lang, kort | B (zacht) | 2 | Nog één rij samen, met de vinger op de tabel |
+| 2b | 12 | Is "zacht" een overgang? (ja of nee) | Nee | 2 | Herhaal: een overgang is toestand plus invoer, en geeft de volgende toestand |
 | 3 | 14 | Kluis leeg, invoer B, A, A, B, A | D (open) | 2 | Opdracht 1b klassikaal opnieuw |
 | 4 | 16 | Twee rijen eindigen in half: wat doet een B daarna? | A (beide gaan open) | 3 | Slide 15 opnieuw, met dezelfde rijen en een B erachter |
 
 Wat een fout antwoord betekent:
 
 - Moment 1: A of B noemt iets wat het hek onthoudt, dus een toestand. D koppelt de woorden nog niet aan de tabel.
+- Moment 1b, ja: de leerling ziet elke invoer als iets wat de machine onthoudt.
+- Moment 2b, ja: de leerling noemt een toestand een overgang.
 - Moment 2: A vergeet de laatste invoer. C telt de drukken in plaats van de toestand te volgen. D (kapot): er is voor elk vakje een uitkomst.
 - Moment 3: B (half) stopt te vroeg of laat de B in half niets doen. A (leeg) zet bij elke B terug. C (kapot): er is voor elk vakje een uitkomst.
 - Moment 4: B, C of D denkt dat de geschiedenis nog meetelt. Dat is de misconceptie van deze les.
@@ -168,8 +172,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin d
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- B3.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Het onderdeel `Automaat` in `components/` (slide 6, 11 en 15) staat ook in B3.2 en B3.3. Slide 15 bedien je zelf, in het venster dat de klas ziet.
+- De automaat op slide 6, 11 en 15 komt ook terug in B3.2 en B3.3. Slide 15 bedien je zelf, in het venster dat de klas ziet.
 - Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten): een kaart met treinverbindingen A en B als toestandsdiagram, voor doel 1. Haal de PowerPoint en het werkblad van de site.

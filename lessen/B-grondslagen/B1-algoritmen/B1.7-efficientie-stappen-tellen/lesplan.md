@@ -112,13 +112,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Selection sort: 1000 getallen, ongeveer 500 000. Bij 2000? | C (2 000 000) | 2 | Slide 7, klik 1 en 4 |
+| 1b | 8 | Je telt de stappen van lineair zoeken bij één lijst van 500 getallen. Is dat een verdubbelproef? (ja of nee) | Nee | 2 | Herhaal: bij een verdubbelproef maak je n twee keer zo groot en kijk je wat het aantal stappen doet |
 | 2 | 10 | X: 50, 100, 200, 400 stappen. Hoe groeit X? | B (lineair) | 2 | Deel op het bord: 100 / 50, 200 / 100 |
+| 2b | 10 | Y doet 12, 13, 14 stappen bij n = 100, 200, 400. Groeit Y lineair? (ja of nee) | Nee | 2 | Herhaal: lineair is × 2 bij elke verdubbeling; er komt steeds één stap bij |
 | 3 | 11 | Opdracht 1: insertion sort bij n = 800 | Ongeveer 317 000 (300 000 tot 320 000) | 1 | Maak de rij samen, met pijlen × 4 |
+| 3b | 11 | Z doet 5, 10, 20 stappen bij n = 10, 20, 40. Groeit Z kwadratisch? (ja of nee) | Nee | 1 en 2 | Herhaal: kwadratisch is × 4 bij elke verdubbeling; hier is het × 2 |
 | 4 | 12 | K: 100, lineair. L: 30, kwadratisch. Wie minder bij n = 80? | A (K) | 3 | Verdubbel de twee rijen samen op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: denkt aan binair zoeken. B: denkt lineair; dit is de fout om te vangen. D: × 4 twee keer.
+- Moment 1b, ja: de leerling denkt dat een verdubbelproef het tellen van de stappen bij één n is.
+- Moment 2b, ja: de leerling ziet dat er iets bij komt en noemt dat lineair.
+- Moment 3b, ja: de leerling denkt dat elke groei die sneller is dan één erbij kwadratisch is.
 - Moment 2, C: kijkt naar de verschillen (+ 50, + 100) in plaats van te delen. A: ziet alleen dat er iets bij komt. D: denkt dat je een formule nodig hebt.
 - Moment 3, rond 39 600: × 2 in plaats van × 4. Rond 4953: + 1, zoals binair zoeken.
 - Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C of D: denkt dat het van de computer afhangt; terug naar slide 6.
@@ -144,7 +150,7 @@ De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op 
 | 6 | `verdubbelproef.py` uitvoeren, merge sort toevoegen | a thuis | thuis |
 | 7 | Seconden meten | extra | extra |
 
-Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 30 minuten. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2. Loop eerst langs wie bij moment 4 B koos, en vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4).
+Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 30 minuten. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2. Loop eerst langs wie bij moment 4 B koos, en vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 

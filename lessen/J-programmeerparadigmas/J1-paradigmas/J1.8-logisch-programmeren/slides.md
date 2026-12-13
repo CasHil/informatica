@@ -115,7 +115,7 @@ Klik 3: "ouder, noor, daan. Het eerste woord na ouder is noor, maar ik zoek sam.
 Bij klik 4 en 5 laat ik de klas "past of past niet?" roepen voor ouder(noor, fenna) en ouder(yara, mees).
 Klik 6 tot en met 8: "vrouw(noor): ander woord vooraan, andere vorm. Past niet." Hetzelfde voor de andere twee.
 Na klik 8 zeg ik: "De computer kijkt elk feit na, van boven naar beneden. Twee antwoorden." En niemand heeft gezegd hoe: dat is wat een vraag doet.
-Ik laat bewust weg: meer dan één variabele in een vraag (dat komt op de volgende slide).
+Meer dan één variabele in een vraag komt pas op de volgende slide.
 -->
 
 ---
@@ -130,6 +130,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes gaan tegelijk omhoog.
 Goed is B: alleen ouder(noor, daan) past, en daar staat noor op de plek van X.
 Wie A kiest, geeft de grootouder: twee schakels in plaats van één. Wie C kiest, zoekt de kinderen van Noor: het gat staat op de verkeerde plek. Wie D kiest, zoekt in de vrouw-feiten of ziet ouder(noor, daan) over het hoofd.
+Daarna controle 1b, mondeling op het wisbordje: "Is ouder(sam, X) een feit, ja of nee?" Nee: er zit een gat in, dus het is een vraag. Ja betekent dat feit en vraag door elkaar lopen.
 Heeft minder dan 80% het goed, dan laat ik slide 6 opnieuw zien, klik 3 en 4, en vraag ik bij elk feit hardop: "Welk woord staat op de plek van het gat?"
 -->
 
@@ -167,6 +168,7 @@ clicks: 1
 CONTROLE 2 (0:21 tot 0:22). Wisbordjes gaan tegelijk omhoog. Een dochter is een kind dat een vrouw is.
 Goed is D: K is een kind van Noor, en datzelfde K moet een vrouw zijn. Antwoord: K = fenna (Daan is geen vrouw in onze feiten, dus hij valt af).
 Wie A kiest, controleert of Noor zelf een vrouw is: de gedeelde variabele ontbreekt. Wie B kiest, draait ouder om: dat zijn de ouders van Noor. Wie C kiest, behandelt vrouw als een persoon.
+Daarna controle 2b, mondeling op het wisbordje: "Heeft Y in één antwoord twee verschillende waarden, ja of nee?" Nee: in één antwoord heeft Y overal dezelfde waarde. Ja betekent dat de leerling een variabele als een vakje ziet dat verandert.
 Heeft minder dan 80% het goed, dan teken ik op het bord de schakel: de K in het eerste doel en de K in het tweede doel zijn dezelfde. Daarna doe ik slide 8, klik 2, opnieuw.
 -->
 
@@ -194,7 +196,7 @@ Klik 1: "De feiten zijn een lijst van lijstjes, net als ouders op slide 2. Eerst
 Klik 2: "Een vraag is ook zo'n lijstje, maar met een hoofdletter op de plek van het gat. Dat noemen we een patroon."
 Klik 3: "Hoe herkent Python een variabele? Eerste letter van het woord. Is dat een hoofdletter, dan is die gelijk aan zijn eigen upper(). Bij sam: s is niet gelijk aan S. Bij X: X is gelijk aan X."
 Het woord patroon gebruik ik vanaf hier voor één doel (één lijstje met woorden). Een vraag bestaat uit een of meer patronen.
-Ik laat bewust weg: een echte Prolog kan ook ingewikkeldere termen (lijsten in feiten). Onze motor niet.
+Een echte Prolog kan ook ingewikkeldere termen (lijsten in feiten). Onze motor niet.
 -->
 
 ---
@@ -327,7 +329,7 @@ Hoeveel antwoorden? Schrijf het getal op je wisbordje.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:36). Werkblad opdracht 1.
 1a (ik doe): ouder(X, mees). Ik schrijf het op het bord, loop de feiten langs en zeg: "Alleen ouder(yara, mees) past. X is yara."
-1b (wij doen): ouder(noor, K), vrouw(K). Eerst het eerste doel: K is daan of fenna. Dan vrouw(daan): geen feit. vrouw(fenna): ja. K = fenna.
+1b (wij doen): ouder(noor, K), vrouw(K). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Eerst het eerste doel: K is daan of fenna. Dan vrouw(daan): geen feit. vrouw(fenna): ja. K = fenna.
 1c (jij doet): ouder(X, Y), vrouw(Y), alleen. Na ongeveer één minuut schrijft iedereen het aantal antwoorden op het wisbordje en houdt het tegelijk omhoog. Daarna klik ik: 3.
 Goed antwoord 3 (Sam-Noor, Sam-Yara, Noor-Fenna). Wie 5 schrijft, telt alle ouder-feiten en vergeet dat vrouw(Y) ook moet kloppen. Wie 8 schrijft, telt alle feiten. Wie 2 schrijft, vergeet Fenna of doet het tweede doel verkeerd.
 Heeft minder dan 80% het goed, dan doen we 1c nog één keer samen, doel voor doel op het bord, en kort ik het zelfstandig werken met vier minuten in.

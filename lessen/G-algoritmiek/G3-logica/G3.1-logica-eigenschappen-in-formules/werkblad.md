@@ -20,6 +20,8 @@ Schrijf bij elke zin de formule.
 | b. Is de lift overbelast, dan rijdt hij niet. | |
 | c. De lift rijdt alleen als de deur dicht is. | |
 
+Vast? Schrijf eerst op welke stellingen in de zin staan en geef ze een letter. Zoek dan het woord tussen de stellingen: en, of of als-dan.
+
 ## Opdracht 2: waarheidstabellen invullen (5 minuten)
 
 **a.** Vul de tabel in.
@@ -63,7 +65,7 @@ De eis is r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d bedoelen 
 
 ### Alle gevallen nalopen met Python
 
-**e.** Open `lift.py` en draai het. Het bestand loopt alle acht combinaties af en print elk tegenvoorbeeld van de eis. Schrijf op wat je ziet.
+**e.** Open `lift.py`. Het bestand loopt alle acht combinaties af en print elk tegenvoorbeeld van de eis. Schrijf eerst op hoeveel tegenvoorbeelden je verwacht. Draai het bestand en schrijf op wat je ziet.
 
 **f.** Verander `lift_rijdt` in het bestand zoals in d en draai het opnieuw. Schrijf op wat je nu ziet.
 

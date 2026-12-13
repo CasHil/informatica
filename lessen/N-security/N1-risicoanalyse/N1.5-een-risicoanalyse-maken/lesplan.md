@@ -109,13 +109,18 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 20 mensen, elk 5%: kans op minstens één misser? | C (64%) | voorkennis | De balken van N1.4 herhalen en 1 − 0,95^20 op het bord |
 | 2 | 10 | Kans 2, gevolg 3: hoeveel risico? | B (6) | 1 | Slide 5 klik 3 tonen en het getal in het vakje aanwijzen |
+| 2b | 10 | Is het risico kans plus gevolg, ja of nee? | Nee, kans maal gevolg | 1 | Slide 5 klik 3: kans 2 en gevolg 3 geven 6, niet 5 |
 | 3 | 12 | Welke reden past bij kans 3? | D (het gebeurt vaker dan eens per jaar) | 2 | De twee vragen op het bord: hoe vaak voor kans, hoe erg voor gevolg |
+| 3b | 12 | Een nepbericht kost veel geld als het lukt, maar komt één keer in tien jaar voor. Is dat kans 3? (ja of nee) | Nee, kans 1 | 2 | Vraag: "Gaat dit over hoe vaak of over hoe erg?" |
+| 3c | 12 | De maatregel kost 500 euro. Is dat het gevolg? (ja of nee) | Nee | 2 | Zeg: gevolg is hoe erg het is als het gebeurt; kosten horen bij de keuze |
 | 4 | 14 | Iemand wijzigt het wedstrijdschema (risico 2): wat past? | B (accepteren en bijhouden) | 3 | Slide 13 klik 4 en slide 5 naast elkaar |
 | 5 | 15 | Oud account van een vertrokken trainer: kans en gevolg? | C (kans 2, gevolg 3) | 1 en 2 | Opdracht 2b samen doen en nog één zorg op het bord |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 2: A (5) telt op, C (8) rekent 2 tot de macht 3, D (9) neemt het hoogste cijfer in het kwadraat.
+- Moment 2b, ja: de leerling telt kans en gevolg op.
+- Moment 3b, ja: de leerling verwart kans met gevolg. Moment 3c, ja: de leerling noemt wat de maatregel kost het gevolg.
 - Moment 3: A hoort bij gevolg 3, B bij kans 1, C gaat over kosten; die komen pas bij de keuze van de maatregel.
 - Moment 4: A is een zware maatregel voor een laag risico, C een verzekering die duurder is dan de schade, D stopt met iets nuttigs.
 - Moment 5: A of B onderschat het gevolg (kinderen), D mist het gevolg. Een stap verschil met een reden is goed.
@@ -146,7 +151,7 @@ Op de slide staat:
 
 Wie bij controle 4 of 5 onder de 80% zat, begint met jou aan opdracht 2b. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Welke vraag stel je jezelf eerst: hoe vaak of hoe erg?" of "Hoe controleer je dat?".
 
-**Huiswerk.** Havo: 3c, 4a (D tot en met F), 4c en 6, samen ongeveer 26 minuten. Vwo: 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 35 minuten. Weinig tijd: opdracht 6 alleen a en b, en 5d mag weg.
+**Huiswerk.** Havo: 3c, 4a (D tot en met F), 4c en 6, samen ongeveer 26 minuten. Vwo: 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 35 minuten. Weinig tijd: opdracht 6 alleen a tot en met c, en 5d mag weg.
 
 ## Afsluiting (exit-ticket)
 
@@ -189,9 +194,9 @@ Het exit-ticket toetst de eerste, tweede en vierde misconceptie.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- N1.5` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md).
+- Het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
-- `RisicoMatrix` (slide 5) dient doel 2, `Schaal` (slide 8) en `Voorspel` (slide 9) doel 1, `Vier` (slide 13) doel 3. Slide 5, 8, 11 en 13 kun je terugklikken.
+- De matrix op slide 5 dient doel 2, de schaal op slide 8 en de voorspelrijen op slide 9 doel 1, de vier keuzes op slide 13 doel 3. Slide 5, 8, 11 en 13 kun je terugklikken.
 - Python 3 voor opdracht 6 (thuis).
 - De ankers van de schaal (minder dan, ongeveer, vaker dan eens per jaar) zijn een afspraak voor een kleine club. Echte normen voor risicoanalyse komen niet aan bod; zoek ze na als je ze wilt noemen.

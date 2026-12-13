@@ -94,6 +94,7 @@ build: words
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, door de klas zelf gevonden. Een pakketje is niet van jou terwijl het onderweg is.
 Een leerling noemt de bijbehorende eigenschap bij elk van de drie (E2.1).
 L1.2 zei: een router leest alleen de koppen verbinding en internet. Ik zeg: "Dat is een afspraak (L1.1), geen slot. Een slecht station houdt zich er niet aan en kan ook de rest lezen."
+Wisbordvraag (controle 1a): "Kan ook de router van de bank een slecht station zijn, ja of nee?" Goed is ja: elk station onderweg kan lezen en veranderen.
 -->
 
 ---
@@ -167,6 +168,7 @@ Goed: B. De rest is meelezen en dus passief.
 Wie C kiest, denkt dat een kopie maken iets doet; het pakketje zelf blijft ongemoeid.
 Wie D kiest, vindt "kijken welke sites" actief omdat het gericht lijkt. Gericht is niet hetzelfde als iets veranderen.
 Heeft minder dan 80% het goed, ga dan terug naar slide 5, klik 1 en 2: wat merken Sam en de bank?
+Wisbordvraag (controle 2b): "Een bedrag onderweg veranderen: is dat passief, ja of nee?" Goed is nee: passief is alleen meelezen, het pakketje blijft ongemoeid.
 -->
 
 ---
@@ -228,6 +230,7 @@ clicks: 1
 CONTROLE 3 (0:20 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: D. Zonder afspraken (nog geen versleuteling, geen controle van de afzender) kan hij alles.
 Wie A of B kiest, ziet maar één van de drie. Dan ga ik terug naar slide 5.
+Wisbordvraag (controle 3b): "Een server is traag door drukte. Is dat een tussenman, ja of nee?" Goed is nee: een tussenman zit tussen twee partijen en speelt beide kanten.
 Wie C kiest, denkt direct aan versleuteling uit E2.2. Ik zeg: "Goed idee, dat is volgende les. Maar waar komt die sleutel vandaan? Als hij tussen jullie zit, geeft hij Noor zijn eigen sleutel." Ik laat dat even hangen.
 -->
 
@@ -262,6 +265,7 @@ CONTROLE 4 (0:25 tot 0:26). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: A. Nepverzoeken en echte verzoeken lijken op elkaar; per adres blokkeren raakt ook gewone klanten en kost veel werk.
 Wie B kiest, antwoordt over de wet, niet over de techniek. Wie C kiest, denkt aan één afzender (klik 2). Wie D haalt versleuteling erbij zonder dat het ertoe doet.
 Mondelinge vervolgvraag: "Waarom is een drukke actiedag moeilijk te onderscheiden van een aanval?" (de pakketjes zien er hetzelfde uit).
+Wisbordvraag (controle 4b): "Een server valt uit door een stroomstoring. Is dat platleggen, ja of nee?" Goed is nee: platleggen is nepverkeer, geen storing.
 -->
 
 ---
@@ -355,7 +359,7 @@ EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 1. Doel 1: lezen (vertrouwelijkheid, passief), veranderen (integriteit, actief), tegenhouden (beschikbaarheid, actief). Vervalsen mag als vierde.
 2. Doel 2: de afzender vult het zelf in, niemand onderweg controleert het.
 3. Doel 3: echte klanten en nepverzoeken zien er hetzelfde uit; bij veel afzenders is blokkeren per adres geen oplossing.
-Na de les noteer ik per antwoord het percentage. Is bij vraag 1 minder dan 80% goed, dan begin ik L4.2 met een minuut BriefReis. Is dat bij vraag 2 of 3, dan neem ik aan het begin van L4.2 een minuut om dat antwoord nog eens te zeggen.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 1 minder dan 80% goed, dan begin ik L4.2 met een minuut van de animatie op slide 5. Is dat bij vraag 2 of 3, dan neem ik aan het begin van L4.2 een minuut om dat antwoord nog eens te zeggen.
 -->
 
 ---

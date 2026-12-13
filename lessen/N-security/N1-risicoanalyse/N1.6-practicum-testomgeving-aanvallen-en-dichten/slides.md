@@ -14,7 +14,7 @@ Alleen in je eigen testomgeving
 <!--
 Les N1.6, alleen vwo, practicum. Havo slaat deze les over.
 Ik leg klaar: wisbordjes en stiften, werkblad N1.6 (één per leerling; de codeblokken moeten digitaal te kopiëren zijn), exit-tickets, computers met Python 3.11 of nieuwer, mijn eigen editor met de kluis klaar op het grote scherm.
-Deze les is een practicum en wijkt af van het lesmodel: korte instructie, veel zelf doen, vier aftekenmomenten (M1 tot en met M4). De tijden in de notities tellen op tot 50 minuten.
+Deze les is een practicum en wijkt af van de gewone lesopbouw: korte instructie, veel zelf doen, vier aftekenmomenten (M1 tot en met M4). De tijden in de notities tellen op tot 50 minuten.
 Alles wat vandaag gebeurt, gebeurt in een programma dat de leerlingen zelf schrijven, op hun eigen computer, zonder netwerk.
 -->
 
@@ -137,7 +137,7 @@ Zo oefen je als aanvaller zonder iemand schade te doen.
 LEERDOELEN (0:12 tot 0:13). Waarom: wie als aanvaller leert denken, bouwt beter. En je mag het alleen zo leren.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria.
 Doel 1 is gecontroleerd bij controle 2 en komt terug in het exit-ticket (vraag 1). Doel 2 controleer ik bij controle 3, bij M2 en in het exit-ticket (vraag 2). Doel 3 bij controle 4, bij M3 en in het exit-ticket (vraag 3).
-Wat er bewust niet in zit: andere aanvalstechnieken, werken met een netwerk of een echte site, en de vraag hoe groot het risico is (dat deed N1.5).
+Niet in deze les: andere aanvalstechnieken, werken met een netwerk of een echte site, en de vraag hoe groot het risico is (dat deed N1.5).
 De vier aftekenmomenten: M1 de kluis draait met tests, M2 twee gaten gemeten, M3 gedicht en opnieuw bewezen, M4 de melding.
 -->
 
@@ -224,6 +224,7 @@ De regel "geblokkeerd" doet nu nog niets; die is voor straks.
 Iedereen voorspelt: de klas schrijft, de bordjes gaan op mijn teken omhoog, dan klik ik. Daarna draaien ze de probe zelf met Noor en schrijven de uitkomst op het werkblad (opdracht 3).
 Goed: A. Pin 1590 is de 1591e pin vanaf 0000: 0000 is poging 1, dus 1590 is poging 1591.
 Wie B kiest, vergeet dat het tellen bij 1 begint (de index is 1590, de poging is 1591). Wie C kiest, denkt dat je alles moet proberen. Wie D kiest, ziet niet dat de probe elke pin probeert.
+CONTROLE 3b en 3c, mondeling op het wisbordje: "Is een typefout in de code een gat? Ja of nee." Goed: nee. Een gat is een zwakke plek, vaak een eis die ontbrak; elke regel doet wat hij moet. En: "Is een programma dat een echte site aanvalt een probe? Ja of nee." Goed: nee. Een probe roept alleen je eigen inloggen aan (spelregel 2).
 Heeft minder dan 80% het goed, dan tellen we samen 0000, 0001, 0002 op het bord: de derde poging heeft pin 0002.
 Eis aan de uitvoer: alle leerlingen halen ('gevonden na', 1591). Wie iets anders krijgt, kijkt eerst of de pin van noor 1590 is en of de tests nog slagen.
 -->
@@ -246,7 +247,7 @@ const rijenB = [
 <Voorspel :breed="360" :rijen="rijenB" />
 
 <!--
-PROBE 2 (0:27 tot 0:30). Doel 2. De probe: `def bestaat(naam): return inloggen(naam, "0000") != "Onbekende gebruiker"` (op het werkblad, opdracht 3b). Ze typen of kopiëren hem, voorspellen eerst met deze slide, draaien hem dan.
+PROBE 2 (0:27 tot 0:30). Doel 2. De probe: `def bestaat(naam): return inloggen(naam, "0000") != "Onbekende gebruiker"` (op het werkblad, opdracht 3c). Ze typen of kopiëren hem, voorspellen eerst met deze slide, draaien hem dan.
 Bij elke rij schrijven ze op het wisbordje True of False. Ik klik per rij.
 Ik zeg: "Jullie hebben geen pin gebruikt. Toch weet je nu wie er een account heeft. Welke eigenschap raakt dit?" (Vertrouwelijkheid: wie klant is, is geheim.)
 M2 aftekenen (ik loop rond): twee dingen gemeten en opgeschreven: het aantal pogingen bij Noor (1591) en de lijst met namen die bestaan (sam, daan: ja; eva, joep: nee).
@@ -296,7 +297,7 @@ const standenC = [
       { t: 'sam, foute pin:\n«Naam of pin klopt niet»', s: 'goed' },
       { t: 'eva, onbekend:\n«Naam of pin klopt niet»', s: 'goed' },
     ],
-    zeg: 'Ik pas de tests bewust aan de nieuwe eis aan.',
+    zeg: 'Ik pas de tests aan de nieuwe eis aan.',
   },
   {
     code: `«pogingen = {}»
@@ -328,7 +329,7 @@ def inloggen(naam, pin):
 
 <!--
 DICHTEN (0:30 tot 0:37). Eén klik per stand; de gele stukken zijn nieuw. Daarna werken de leerlingen in hun eigen kluis. Eerst twee minuten uitleg, dan vijf minuten zelf aan het werk, met deze slide aan.
-Klik 0: "Dit is mijn kluis. Alle tests groen." Klik 1: "Gat 1: allebei dezelfde melding. Kijk: twee tests worden rood. Is de code fout? Nee: de eis is veranderd. De oude tests beschreven het gat." Klik 2: "Ik pas de tests aan, bewust. Nu weer groen." Klik 3: "Gat 2: een teller per naam. Drie fouten, dan blokkeert hij. Ook een nieuwe test erbij, want die eis ontbrak."
+Klik 0: "Dit is mijn kluis. Alle tests groen." Klik 1: "Gat 1: allebei dezelfde melding. Kijk: twee tests worden rood. Is de code fout? Nee: de eis is veranderd. De oude tests beschreven het gat." Klik 2: "Ik pas de tests aan de nieuwe eis aan. Nu weer groen." Klik 3: "Gat 2: een teller per naam. Drie fouten, dan blokkeert hij. Ook een nieuwe test erbij, want die eis ontbrak."
 Ik let op bij klik 3: de teller wordt ook voor namen die niet bestaan bijgehouden. Anders zou "Geblokkeerd" verraden wie een account heeft. Ik vraag: "Waarom telt hij ook namen die niet bestaan?" Dat is het eerste gat dat terugkomt.
 Een dictionary kun je op zijn plaats veranderen, dus je hoeft er geen `global` voor te schrijven. Vraagt een leerling waarom, dan zeg ik dat je hem niet opnieuw maakt (D1.12).
 Tests hangen nu van de volgorde af, omdat het programma onthoudt hoeveel pogingen er waren. Daarom doet de test met daan als laatste en gebruiken de probes Noor.
@@ -364,6 +365,7 @@ HERTEST, M3 (0:39 tot 0:42). Ik bedien de slide met klikken. Links de kluis van 
 Klik 1: drie pogingen, allebei fout. Klik 2: links gaat het door, rechts "Geblokkeerd". Klik 3: links vindt de probe de pin na 4822 pogingen, rechts stopt hij na drie.
 In hun eigen programma: `raad_pin("noor")` geeft nu ("geblokkeerd na", 3) en `bestaat` geeft voor alle vier de namen True. Als ze dat zien, is het dicht.
 Verbinding: links het beeld van slide 6, rechts na de fix: dezelfde probe, voor en na. De klas let op het verschil in de teller; een leerling verklaart waarom de probe nu stopt.
+CONTROLE 4b, mondeling op het wisbordje: "Na de teller draai je alleen de nieuwe test. Is dat een hertest? Ja of nee." Goed: nee, een hertest is alle tests én alle probes opnieuw. Wie ja zegt, vergeet dat een fix iets anders kan breken: ik wijs terug naar de twee rode tests van slide 12.
 Regel voor elke fix: de tests opnieuw én de probes opnieuw. Wie dat vergeet, merkt niet dat een fix iets anders stuk maakt (zoals de tests van slide 12).
 M3 aftekenen: alle tests slagen, `raad_pin("noor")` geeft geblokkeerd na 3, en `bestaat` laat geen verschil meer zien.
 Geeft de probe iets anders, dan kijken we eerst of de teller bij Noor al hoger is dan 0 (de tests hebben Noor niet aangeraakt, de probe wel eerder; start het programma opnieuw).

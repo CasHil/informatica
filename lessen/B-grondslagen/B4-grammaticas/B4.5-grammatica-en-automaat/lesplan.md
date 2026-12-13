@@ -107,13 +107,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Wat wordt de regel A → bC? | B (pijl van A naar C met b) | 1 | Slide 3, klik 3 (`A → bB`); zeg de regel hardop |
+| 1b | 7 | In `S → aA`, `A → bA`, `A → ε`: is S een eindtoestand? (ja of nee) | Nee | 1 | Slide 6, klik 2: alleen de ε-regel maakt een eindtoestand |
 | 2 | 9 | Welke regel past niet in een automaat? | C (`S → aSb`) | 2 | Slide 8, klik 1: waar staat de S? |
+| 2b | 9 | Is `A → bA` een regel met nesten? (ja of nee) | Nee | 2 | Vraag: "Staat de nonterminal in het midden?" |
 | 3 | 11 | Welke taal heeft een grammatica nodig? | B (haakjes die kloppen) | 3 | Vraag per taal op slide 10: heeft het een grens? |
 | 4 | 12 | Schrijf de regels voor de pijlen uit T | `T → aS` en `T → bT` | 1 | Slide 6, klik 1; doe de twee regels samen, pijl voor pijl |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: verward met een ε-regel. C: de richting omgedraaid. D: de kleine letter b als toestand gezien; alleen hoofdletters zijn toestanden.
+- Moment 1b, ja: de leerling denkt dat de begintoestand altijd een eindtoestand is.
+- Moment 2b, ja: de leerling noemt elke regel met een nonterminal nesten.
 - Moment 2, A of D: niet gezien dat die regels een pijl of een lus worden. B: vergeten dat een ε-regel een eindtoestand wordt.
 - Moment 3, A: de postcode is lang, maar heeft een vaste vorm. C: even of oneven kan met twee toestanden (B3.3). D: een patroon lijkt te simpel, maar beschrijft juist de eenvoudige talen.
 - Moment 4: de richting omgedraaid (`T → Sa`) of de lus `T → bT` niet als regel herkend.
@@ -121,7 +125,7 @@ Wat een fout antwoord betekent:
 **Slide 12, 5 minuten: werkblad opdracht 1.** De even-a-automaat uit B3.3, nu met de toestanden S en T. De regels verschijnen bij de klik.
 
 1. Jij doet het voor (1a): "Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: `S → aT`." Klik 1.
-2. Samen (1b, moment 4): iedereen schrijft de regels voor de pijlen uit T op het wisbordje. Klik 2 en 3.
+2. Samen (1b, moment 4): iedereen schrijft de regels voor de pijlen uit T op het wisbordje. Help wie twijfelt met een vraag: "Wat weet je nu al?" Klik 2 en 3.
 3. Alleen (1c en 1d): `S → bS` en de regel voor de eindtoestand. Controleer met klik 4 en 5. Vraag: "Waarom is S een eindtoestand?" Het lege woord heeft nul a's, en dat is even.
 
 ## Zelfstandig werken
@@ -185,7 +189,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op een vergeten 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 1 staat in `afb/`.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 1 staat op het werkblad.
 - Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket.
 - Geen computer nodig.
-- Slide 10, klik 3 noemt de compiler. In de taalreferentie van Python (docs.python.org/3/reference/) beschrijft het hoofdstuk "Lexical analysis" de woorden en "Full Grammar specification" de opbouw. Die hoofdstuktitels zijn niet opnieuw gecontroleerd; kijk ze na voor je ze noemt.
+- Slide 10, klik 3 noemt de compiler. In de taalreferentie van Python (docs.python.org/3/reference/) beschrijft het hoofdstuk "Lexical analysis" de woorden en "Full Grammar specification" de opbouw. Kijk de hoofdstuktitels na voor je ze noemt.

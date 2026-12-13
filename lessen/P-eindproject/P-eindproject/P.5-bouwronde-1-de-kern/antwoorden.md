@@ -55,7 +55,20 @@ Mila 0%
 Joep 0%
 ```
 
-Het draait van begin tot eind; alleen `percentage` is nog voorlopig. De test uit opdracht 6 geeft dan:
+Het draait van begin tot eind; alleen `percentage` is nog voorlopig.
+
+a. (T1) Voorspelling en uitvoer zijn gelijk: `Mila 0%` en `Joep 0%`. Een leerling die `80%` voorspelt, ziet de voorlopige versie over het hoofd.
+
+b. (T1) Met `return 50` print `hoofd.py`:
+
+```
+Mila 50%
+Joep 50%
+```
+
+Beide spelers krijgen 50, want de voorlopige versie kijkt niet naar de speler. Dat is wat een voorlopige versie is: het scherm draait al, de berekening volgt later.
+
+c. (T2) Een eigen geraamte: elk onderdeel een bestand, `hoofd.py` draait zonder foutmelding en de voorlopige versies geven iets terug van de soort die de functiekaart belooft. De test uit opdracht 6 geeft dan:
 
 ```
 Traceback (most recent call last):

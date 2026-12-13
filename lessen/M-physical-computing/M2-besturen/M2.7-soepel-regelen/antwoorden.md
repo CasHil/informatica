@@ -33,7 +33,8 @@ Veelgemaakte fouten:
 | 100 | 21,2 | 19,3 | 0,4 |
 | 400 | 21,6 | 19,7 | 0,1 |
 
-- b. (T1) KP 400 (0,1). Een grotere KP geeft een kleinere afwijking.
+- a. (T2) De voorspelling is eigen werk; ze telt alleen als ze vooraf is opgeschreven.
+- b. (T1) KP 400 (0,1). Een grotere KP geeft een kleinere afwijking. Wie iets anders voorspelde, noemt dat de voorspelling niet klopte.
 - c. (T1) KP 400 (hoogste 21,6).
 - d. (T1) KP 400 (21,6): de kamer schiet bijna net zoveel door als bij aan/uit (21,9) en het vermogen wisselt snel.
 - e. (I) Een heel grote KP. Zodra de kamer iets onder 20 zit, vraagt aan/uit al het maximum.
@@ -90,6 +91,8 @@ Niet op een echte micro:bit geprobeerd (nakijken); op de computer met `sim_micro
 | Moment | Vraag | Goed |
 | --- | --- | --- |
 | 1 | Meting 19,5, KP 40: vermogen | D (20) |
+| 1a | Mondeling: afwijking 0,5, is dat een fout in het programma? | Nee, het verschil met het doel |
 | 2 | Meting 15, KP 40: vermogen | C (100) |
 | 3 | KP 10, op 19 graden is 27 nodig | A (hij daalt) |
+| 3a | Mondeling: start op 17 graden, afwijking 3: de blijvende afwijking? | Nee, die ligt bij vraag gelijk aan nodig (KP 40: 0,7) |
 | 4 | KP wordt 200 | B (kleinere afwijking, meer doorschieten) |

@@ -98,14 +98,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Hoeveel procent van Noors uren neemt de kassa over? | C (28%) | 1 | Slide 9 opnieuw met andere getallen: 6 van 24 uur is 25% |
+| 1b | 10 | Een collega helpt Noor met schappen vullen. Is dat automatisering? (ja of nee) | Nee | 1 | Vraag: "Doet een machine of programma het werk?" |
+| 1c | 10 | De kassa neemt 10 van de 12 scanuren over. Is het deel van de uren dan 10 van 12? (ja of nee) | Nee | 1 | Zeg: onderaan staan alle 36 uren van de baan, niet de 12 van één taak |
 | 2 | 12 | Noor zet 10 uur lang online bestellingen klaar. Welke uitkomst? | A (andere taken) | 2 | Slide 11 opnieuw, bij elke rij een zin over Noor |
 | 3 | 15 | "De helft van de banen verdwijnt." Wat vraag je eerst? | D (wat telt als verdwijnen?) | 3 | Slide 14, klik 1 tot en met 3: "Wat telde hier als in gevaar?" |
+| 3b | 15 | De drempel is 50%. Een beroep waarvan 40% van de uren kan, is in gevaar. Klopt dat? (ja of nee) | Nee | 3 | Vraag: "Is 40% minstens 50%?" De drempel is een ondergrens |
 | 4 | 16 | Welk deel van de uren neemt de uitleenpaal over? | 22% | 1 | Opdracht 2 nog eens klassikaal; maak het zelfstandig werken korter |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet elke hulp als automatisering. Moment 1c, ja: hij deelt door de uren van één taak in plaats van de hele baan.
 - Moment 1, A (10%): schrijft het aantal uren als procent. B (33%): rekent 12 van 36, de hele taak in plaats van wat de kassa overneemt. D (83%): deelt verkeerd (10 van 12). Vraag: "Welk getal staat bovenaan, welk onderaan?"
 - Moment 2, B: ziet alleen wat de kassa overneemt. C: verwart meer werk met groei van de winkel. D: denkt dat een baan niet kan veranderen zonder te verdwijnen.
+- Moment 3b, ja: de leerling ziet de drempel als een bovengrens.
 - Moment 3, A of B: een vraag naar de bron of de tijd; nuttig, maar de eerste vraag gaat over hoe er geteld is. C: vraagt wie het leest, niet wat het betekent.
 - Moment 4, 28%: gebruikt het getal van Noor. 10: uren in plaats van procenten. 78%: neemt de rest in plaats van het overgenomen deel.
 
@@ -124,6 +129,8 @@ Wat een fout antwoord betekent:
 | 6 | Een baan bij jou thuis | huiswerk | huiswerk | 10 minuten |
 
 Wie bij moment 3 of 4 twijfelde, begint met jou aan opdracht 4a. Vraag bij het rondlopen: "Hoe controleer je dat?" Vraag vwo ook: "Wie kiest wat er met de vrije uren gebeurt?"
+
+Goed bij opdracht 4a: drempel 30% geeft vier beroepen (67%), drempel 50% twee (33%), drempel 70% één (17%); het gemiddelde is 225 gedeeld door 6, ongeveer 38%. Bij 4c is "een derde" drempel 50%. Goed bij vwo opdracht 5a: 5 pakketten per uur, daarna 7,5, dus 50% hoger.
 
 **Huiswerk:** opdracht 6 (ongeveer 10 minuten, niet inleveren). Vwo ook 5c en de vwo-vraag van opdracht 6 (samen ongeveer 10 minuten).
 
@@ -165,10 +172,8 @@ Na de les: vraag 1 goed … % (75%, het deel van de taak … %), vraag 2 goed �
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q1.2` vanuit `tooling/projects/informatica`). Slide 6 (`components/Takenweek.vue`) en slide 14 (`components/Telwijze.vue`) zijn klik-aangedreven onderdelen: bedien ze in het venster dat de klas ziet. Slide 6 dient doel 1 en slide 14 doel 3.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3.
 - Wisbordjes, briefjes voor het exit-ticket, bord voor het turven, een rekenmachine per leerling.
-- Alle getallen op de slides en het werkblad zijn voorbeeldgetallen en nagerekend (zie de antwoorden), behalve de twee percentages op slide 13.
+- Alle getallen op de slides en het werkblad zijn voorbeeldgetallen, behalve de twee percentages op slide 13.
 - **Bronnen voor slide 13** (bron: Frey en Osborne, Technological Forecasting and Social Change 114 (2017), pp. 254–280, https://doi.org/10.1016/j.techfore.2016.08.019; Arntz, Gregory en Zierahn, OECD Working Paper 189 (2016), https://doi.org/10.1787/5jlz9h56dvq7-en; geraadpleegd 2026-12-07): een onderzoek van Carl Benedikt Frey en Michael Osborne, "The future of employment" (2013, later gepubliceerd in Technological Forecasting and Social Change), dat voor de Verenigde Staten op ongeveer 47% van de banen met een hoge kans op automatisering kwam; en een studie van Melanie Arntz, Terry Gregory en Ulrich Zierahn voor de OECD (2016), die uitging van taken binnen banen en voor 21 OECD-landen op gemiddeld ongeveer 9% kwam. Zeg "ongeveer": Frey en Osborne tellen een kans boven 0,7 als hoog risico; Arntz, Gregory en Zierahn tellen een kans boven 70% als hoog automatiseerbaar. De les werkt ook als je ze weglaat: de acht beroepen op slide 14 dragen het idee. Zet geen onderzoeker neer als fout: de onderzoeken beantwoorden een andere vraag.
 - **Echte banencijfers voor Nederland** (bijvoorbeeld van het CBS of het UWV) worden niet genoemd. Tip: zoek bij cbs.nl en uwv.nl als je een actueel getal wilt noemen en zet er bron en jaar bij.
-- **Python of Slidev:** niet van toepassing, de les heeft geen code.

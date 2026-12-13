@@ -92,7 +92,9 @@ Eén computer uit laat nooit een foto verdwijnen, omdat elke foto op twee comput
 
 **b.** (T1) De uitvoer staat bij a.
 
-**c.** (T2)
+**c.** (T2) Foto A staat dan op `comp1`, `comp2` en `comp4`. Zonder `comp1` en `comp4` staat A nog op `comp2`, dus de uitvoer is `[]`.
+
+**d.** (T2)
 
 ```python
 namen = ["comp1", "comp2", "comp3", "comp4", "comp5", "comp6"]
@@ -115,9 +117,9 @@ comp3 comp6 ['C']
 4
 ```
 
-**d.** (T1) Vier van de vijftien paren. Dat zijn precies de paren die dezelfde foto delen.
+**e.** (T1) Vier van de vijftien paren. Dat zijn precies de paren die dezelfde foto delen.
 
-**e.** (T2) `['A', 'B', 'C', 'D']`: als de server uitvalt, verdwijnt alles.
+**f.** (T2) `['A', 'B', 'C', 'D']`: als de server uitvalt, verdwijnt alles.
 
 ## Exit-ticket
 

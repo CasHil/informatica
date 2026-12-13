@@ -81,7 +81,7 @@ Veelgemaakte fouten: × 2 gebruiken bij insertion sort (39 600 bij n = 800), en 
 | 4000 | 4000 | 12 | 7 998 000 |
 | 4000 gedeeld door 2000 | 2 | 12 / 11 ≈ 1,09 (+ 1) | ≈ 4,00 |
 
-Deze getallen zijn bij elke uitvoering hetzelfde: lineair en binair zoeken zoeken een getal dat er niet in zit, en selection sort doet altijd evenveel vergelijkingen. Bij binair zoeken zegt het verschil meer dan de verhouding: steeds + 1.
+Deze getallen zijn bij elke uitvoering hetzelfde: lineair en binair zoeken zoeken een getal dat er niet in zit, en selection sort doet altijd evenveel vergelijkingen. Bij binair zoeken zegt het verschil meer dan de verhouding: steeds + 1. De voorspelling voor selection sort is ongeveer × 4: elke verdubbeling van n geeft bij kwadratische groei vier keer zoveel. Wie × 2 voorspelt, rekent nog lineair.
 
 **b.** (T1) De functie staat boven het hoofdprogramma, onder `selectie_sorteer`.
 

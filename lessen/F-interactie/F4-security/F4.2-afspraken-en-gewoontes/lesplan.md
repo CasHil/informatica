@@ -100,6 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 10 | Alleen Noor mag leden toevoegen. Welke afspraak? | C (minste rechten) | 1 | Slide 9: "Wie heeft welk recht?" |
 | 5 | 12 | Een lid klikte op een nepmail. Beste reactie? | D (bedanken, incidentplan volgen) | 1 en 2 | "Wat wil je dat iemand de volgende keer doet?" |
 | 6 | 15 | Welke afspraak is de beste voor het clubaccount? | A (manager, regelen op de eerste avond) | 2 en 3 | Loop bij elk antwoord de vier vragen langs |
+| 6b | 15 | Is "iedereen moet veilig zijn" een afspraak, ja of nee? | Nee (geen wie, wat, wanneer) | 3 | Vraag: "Wie doet wat, en wanneer?" Zet er naast: "Daan werkt elke eerste maandag alles bij" |
 | 7 | 16 | Elk tweetal laat zijn afspraak over meldingen zien | Wie, wat, wanneer, zonder straf | 3 | Doe nog één afspraak klassikaal |
 
 Wat een fout antwoord betekent:
@@ -110,6 +111,7 @@ Wat een fout antwoord betekent:
 - Moment 4, A: denkt aan "meer mensen", maar bij vierogen moeten er twee meedoen. B of D: kent de namen nog niet.
 - Moment 5, A: het lek wordt groter. B of C: straf op een melding betekent dat de volgende niet meldt.
 - Moment 6, B: een wens zonder wie en wanneer. C: een zware regel die de omweg uitlokt. D: makkelijk, maar niet veilig.
+- Moment 6b, ja: noemt een wens een afspraak. Een afspraak zegt wie wat doet en wanneer.
 - Moment 7, "meld alles", of geen tijd of persoon: niet concreet. Vraag: "Wie meldt wat aan wie, en wanneer?"
 
 **Slide 16, 4 minuten: opdracht 1.** Het voordoen was slide 14.

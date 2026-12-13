@@ -87,16 +87,18 @@ Let op bij leerlingen: de boekhouder van buiten krijgt alleen de boekhouding. Ba
 
 **b.** (T2) De klok begint na 24 uur weer bij 0: 03 − 22 = −19, en −19 % 24 = 5. Zonder `% 24` komt een negatief aantal uren.
 
-**c.** (T2)
+**c.** (T1) `dataverlies(6, 2)` geeft `20`: van 06:00 naar 02:00 de volgende nacht is 20 uur. Veelgemaakt: −4 (zonder `% 24`).
+
+**d.** (T2)
 
 ```python
 for storing in range(24):
     print(storing, dataverlies(2, storing))
 ```
 
-**d.** (T1) Het grootste dataverlies is **23** (storing om 01:00, vlak voor de back-up van 02:00). De storing om 02:00 geeft 0.
+**e.** (T1) Het grootste dataverlies is **23** (storing om 01:00, vlak voor de back-up van 02:00). De storing om 02:00 geeft 0.
 
-**e.** (vwo, T2) Grootste en gemiddelde dataverlies, back-up eerste keer om 02:00, storing 0 tot en met 23:
+**f.** (vwo, T2) Grootste en gemiddelde dataverlies, back-up eerste keer om 02:00, storing 0 tot en met 23:
 
 | interval | grootste | gemiddelde |
 | --- | --- | --- |
@@ -104,7 +106,7 @@ for storing in range(24):
 | 6 | 5 | 2,5 |
 | 1 | 0 | 0 |
 
-**f.** (vwo, I) Bij interval 1 in hele uren is het dataverlies 0 in deze meting; in het echt is het hoogstens een uur, want het model rekent alleen met hele uren. Het grootste verlies is steeds het interval min 1 (in hele uren), het gemiddelde ongeveer de helft daarvan. Vaker back-uppen verkleint het verlies recht evenredig met het interval.
+**g.** (vwo, I) Bij interval 1 in hele uren is het dataverlies 0 in deze meting; in het echt is het hoogstens een uur, want het model rekent alleen met hele uren. Het grootste verlies is steeds het interval min 1 (in hele uren), het gemiddelde ongeveer de helft daarvan. Vaker back-uppen verkleint het verlies recht evenredig met het interval.
 
 ## Opdracht 6: Kies maatregelen binnen een budget (extra)
 

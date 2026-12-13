@@ -61,9 +61,11 @@ Wat telt: elke plek een bruikbare aanvaller en een kloppende handeling; de leerl
 
 **b.** (T1) Zie a.
 
-**c.** (T2) Tot 150 nepverzoeken per seconde: 50 + 150 = 200, precies de capaciteit. Daarboven valt een deel weg. De lus met stappen van 10 laat 160 als eerste met verlies zien, dus 150 is de laatste waarbij niemand iets merkt. Controle met `aandeel(200, 50, 150)`: 1.0, en `aandeel(200, 50, 151)`: iets minder dan 1.
+**c.** (T2) De uitkomsten worden `1.0`, `0.08` en `0.04`. Met een dubbel zo grote server komt van de nepverzoeken en de echte klanten twee keer zo veel door, maar bij 5000 of 10000 nepverzoeken is dat nog altijd een klein deel.
 
-**d.** (I) Bijvoorbeeld: in het echt valt niets precies willekeurig weg; de server kan trager worden voor iedereen; echte klanten proberen het opnieuw (L1.3) en maken de volle rij nog voller (L1.4); en de functie zegt niets over wie de nepverzoeken zijn.
+**d.** (T2) Tot 150 nepverzoeken per seconde: 50 + 150 = 200, precies de capaciteit. Daarboven valt een deel weg. De lus met stappen van 10 laat 160 als eerste met verlies zien, dus 150 is de laatste waarbij niemand iets merkt. Controle met `aandeel(200, 50, 150)`: 1.0, en `aandeel(200, 50, 151)`: iets minder dan 1.
+
+**e.** (I) Bijvoorbeeld: in het echt valt niets precies willekeurig weg; de server kan trager worden voor iedereen; echte klanten proberen het opnieuw (L1.3) en maken de volle rij nog voller (L1.4); en de functie zegt niets over wie de nepverzoeken zijn.
 
 ## Exit-ticket
 

@@ -55,17 +55,19 @@ Veelgemaakte fouten: vooruit schuiven bij ontsleutelen; bij Z of A over de rand 
 
 ## Opdracht 5
 
-**a.** (T1) JHKHLP. **b.** (T1) `versleutel("JHKHLP", 23)` geeft GEHEIM (26 min 3 is 23).
+**a.** (T1) JHKHLP.
+
+**b.** (T2) In de nieuwe functie staat `ALFABET[(plek - sleutel) % 26]`: een min in plaats van een plus. `ontsleutel("JHKHLP", 3)` geeft GEHEIM. Veelgemaakte fout: de min vergeten, dan schuift de functie nog steeds vooruit.
 
 **c.** (T2) Bijvoorbeeld:
 
 ```python
 bericht = "FN INCCNW MN YANBNWCJCRN NNW MJP NNAMNA"
 for sleutel in range(1, 26):
-    print(sleutel, versleutel(bericht, 26 - sleutel))
+    print(sleutel, ontsleutel(bericht, sleutel))
 ```
 
-Bij sleutel 9 staat WE ZETTEN DE PRESENTATIE EEN DAG EERDER. De leerling ziet 25 regels in een fractie van een seconde. Veelgemaakte fout: `versleutel(bericht, sleutel)` zonder 26 min (dan loopt hij de verkeerde kant op: sleutel 17 geeft de goede tekst).
+Bij sleutel 9 staat WE ZETTEN DE PRESENTATIE EEN DAG EERDER. De leerling ziet 25 regels in een fractie van een seconde. Veelgemaakte fout: `versleutel(bericht, sleutel)` in plaats van `ontsleutel` (dan loopt hij de verkeerde kant op: sleutel 17 geeft de goede tekst).
 
 ## Opdracht 6
 

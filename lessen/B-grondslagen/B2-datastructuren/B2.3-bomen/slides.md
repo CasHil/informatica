@@ -65,7 +65,7 @@ ONTDEKKEN (0:06 tot 0:09). Ik vergelijk dit met wat de klas tekende. Elke klik i
 Klik 1: 14. Klik 2: 7 en 23. Klik 3: 3, 11, 19, 28. "Hoeveel vergelijkingen kost een getal in het ergste geval?" Drie, één per niveau.
 Klik 4: de route voor 19. 14, dan rechts naar 23, dan links naar 19. De klas zegt voor elke stap wat er gebeurt.
 Vraag: "Hoeveel routes zijn er naar 28?" Eén. Elk getal heeft precies één route van boven naar beneden.
-Ik zeg bewust nog niets over namen. Wel de vraag: "Kijk naar de tekening: hoe lijkt dit op een plant?" Een omgekeerde boom.
+Ik zeg nog niets over namen. Wel de vraag: "Kijk naar de tekening: hoe lijkt dit op een plant?" Een omgekeerde boom.
 -->
 
 ---
@@ -118,7 +118,7 @@ UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: de woorden bij een boom. Knoop k
 Klik 1: wortel. Klik 2: kinderen van 14 zijn 7 en 23. Ik zeg erbij: elke knoop heeft hoogstens twee kinderen, een linker en een rechter. Een lijn tussen een knoop en zijn kind heet een kant (soms tak).
 Klik 3: bladeren zijn de knopen zonder kinderen: 3, 11, 19 en 28. De kinderen van 7 zijn 3 en 11.
 Vraag: "Welke zijn de kinderen van 23?" 19 en 28. "Is 7 een blad?" Nee.
-Bewust nog niet: de woorden diepte of hoogte (ik zeg niveau), bomen met meer dan twee kinderen, het woord ouder. Mappen op je computer vormen ook een boom, maar dan met meer dan twee kinderen per knoop: dat noem ik hooguit in een zin.
+Nog niet aan bod: de woorden diepte of hoogte (ik zeg niveau), bomen met meer dan twee kinderen, het woord ouder. Mappen op je computer vormen ook een boom, maar dan met meer dan twee kinderen per knoop: dat noem ik hooguit in een zin.
 -->
 
 ---
@@ -132,9 +132,10 @@ Een wortel heeft twee kinderen. Elk kind heeft weer twee kinderen. Verder heeft 
 <Keuze :opties="['2', '3', '4', '7']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:13 tot 0:14), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:13 tot 0:14), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is C: de vier kleinkinderen zijn de bladeren. De wortel en zijn twee kinderen hebben kinderen, dus geen blad.
 Wie A kiest, telt de kinderen van de wortel. Wie B kiest, telt het aantal niveaus. Wie D kiest, telt alle knopen.
+CONTROLE 1b (wisbordje): "Een knoop met één kind. Is dat een blad? Ja of nee." Goed: nee, een blad is een knoop zonder kinderen.
 Heeft minder dan 80% het goed, dan doe ik slide 7, klik 3, opnieuw en laat ik een leerling de bladeren aanwijzen.
 -->
 
@@ -200,7 +201,7 @@ Klik 3 (regel 5 en 6): "Is dit het getal? Dan klaar: True."
 Klik 4 (regel 7 tot 10): "Te klein? Dan naar links. Anders naar rechts."
 Klik 5 (regel 11): "Als de lus stopt, was er geen knoop meer: het getal zit er niet in. False."
 Mondelinge vraag: "Wat doet zoek(boom, 20) bij de boom van slide 9?" Eerst 14 (rechts), dan 23 (links), dan 19 (rechts), dan None: False. Dit is geen controlemoment.
-Bewust nog niet: invoegen in code (vwo, werkblad opdracht 6c), recursie (vwo-extra, opdracht 7).
+Nog niet aan bod: invoegen in code (vwo, werkblad opdracht 6c), recursie (vwo-extra, opdracht 7).
 -->
 
 ---
@@ -231,9 +232,10 @@ clicks: 1
 <Keuze :opties="['Links van 11', 'Rechts van 11', 'Links van 19', 'Rechts van 19']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:25 tot 0:26), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 en 3b (0:25 tot 0:26), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: 15 is groter dan 14, dus rechts naar 23. 15 is kleiner dan 23, dus links naar 19. 15 is kleiner dan 19, dus links. Daar is niets: links van 19.
 Wie A of B kiest, gaat naar links: 15 is groter dan 14. Wie D kiest, vergeet bij 19 te vergelijken.
+CONTROLE 3b (wisbordje): "14 staat bovenaan, 7 rechts van 14 en 23 links van 14. Is dat een zoekboom? Ja of nee." Goed: nee, in een zoekboom staat links alles wat kleiner is en rechts alles wat groter is.
 Heeft minder dan 80% het goed, dan doe ik slide 12, klik 5 en 6, opnieuw en laat ik de klas de route voor 15 zeggen.
 -->
 
@@ -264,9 +266,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['2', '3', '4', '5']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 en 4b (0:29 tot 0:30), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: 1, 2, 3, 4, 5 geeft een scheve boom, een keten van vijf knopen. Om 5 te vinden bekijk je ze allemaal.
 Wie A of B kiest, denkt aan een boom in balans (3 niveaus voor 5 knopen). Wie C kiest, vergeet de laatste knoop.
+CONTROLE 4b (wisbordje): "Je voegt 4, 2, 6, 1, 3, 5, 7 in. Is de boom in balans? Ja of nee." Goed: ja, elk niveau is vol (4; 2 en 6; 1, 3, 5 en 7).
 Heeft minder dan 80% het goed, dan doe ik slide 14 opnieuw tot en met klik 4 en laat ik een leerling de boom op het bord tekenen.
 -->
 

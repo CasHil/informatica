@@ -180,7 +180,7 @@ def antwoord(bericht):
 | `antwoord("bestel 4 kaas")` | |
 | `antwoord("DAG nu")` | |
 
-**b.** Controleer je voorspellingen op de computer.
+**b.** Controleer je voorspellingen op de computer. Wijs bij elk antwoord dat anders is dan je voorspelling de regel aan die dat antwoord geeft.
 
 **c.** Voeg de opdracht `KAART` toe, zonder woorden erachter. De server antwoordt dan `OK appel jam kaas spek`.
 

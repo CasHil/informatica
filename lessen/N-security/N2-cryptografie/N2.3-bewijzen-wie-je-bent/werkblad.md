@@ -50,15 +50,19 @@ print(stempel(geheim, "Betaal Noor 50 euro"))
 
 **a.** Voorspel of de twee uitvoerregels gelijk zijn. Typ de code daarna over en schrijf de uitvoer op.
 
-**b.** Schrijf een functie `controleer(geheim, bericht, gegeven)` die `True` geeft als het gegeven stempel klopt, en anders `False`. Test hem met `"Betaal Noor 5 euro"` en het stempel dat je bij a vond, en daarna met `"Betaal Noor 500 euro"` en hetzelfde stempel.
+**b.** Welke tekst gaat in de hash bij `stempel(geheim, "Betaal Noor 5 euro")`?
 
-**c.** Eve kent het geheim niet, Noor wel. Maak met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`.
+**c.** Voeg een regel toe die het stempel voor `"Betaal Daan 5 euro"` print. Wat is er anders dan bij a, en waarom?
 
-**d.** Wat zegt c over wie een stempel kan maken?
+**d.** Schrijf een functie `controleer(geheim, bericht, gegeven)` die `True` geeft als het gegeven stempel klopt, en anders `False`. Test hem met `"Betaal Noor 5 euro"` en het stempel dat je bij a vond, en daarna met `"Betaal Noor 500 euro"` en hetzelfde stempel.
 
-**e.** (vwo) In de praktijk gebruikt men `hmac` in plaats van `hash(geheim + bericht)`. Voeg `import hmac` toe en reken `hmac.new(geheim.encode(), bericht.encode(), "sha256").hexdigest()[:8]` uit voor `"Betaal Noor 5 euro"`. Is dat hetzelfde stempel als bij a?
+**e.** Eve kent het geheim niet, Noor wel. Maak met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`.
 
-**f.** (vwo) Zoek op waarom `hmac` beter is.
+**f.** Wat zegt e over wie een stempel kan maken?
+
+**g.** (vwo) In de praktijk gebruikt men `hmac` in plaats van `hash(geheim + bericht)`. Voeg `import hmac` toe en reken `hmac.new(geheim.encode(), bericht.encode(), "sha256").hexdigest()[:8]` uit voor `"Betaal Noor 5 euro"`. Is dat hetzelfde stempel als bij a?
+
+**h.** (vwo) Zoek op waarom `hmac` beter is.
 
 ## Opdracht 3: Kijk een handtekening na
 

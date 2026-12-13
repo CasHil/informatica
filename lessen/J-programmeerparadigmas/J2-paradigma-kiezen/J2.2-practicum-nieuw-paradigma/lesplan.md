@@ -14,7 +14,7 @@
 
 **Aansluiting.** Uit J1.3 kent de klas `reduce` met een beginwaarde; de functionele route gebruikt het alleen in `beste`. Uit J1.5 kent ze `__init__`, `self`, attributen en methoden. Nieuw zijn een methode die een andere methode van hetzelfde object aanroept (`self.gemiddelde()`) en een klasse `Klas` met een lijst objecten; die staan als bouwsteen op het werkblad. `lambda`, `__str__`, `@property` en overerving komen niet voor.
 
-**Dit is een practicumles.** Er komt geen nieuwe stof bij: 18 minuten uitleg, 24 minuten werken. Er is geen cijfer; de mijlpalen zijn de voorwaarde om aan J2.3 te beginnen. Wie mijlpaal 3 niet haalt, begint wel aan J2.3, maar bespreekt eerst het plan met je. Het beoordelingsmodel van het eindwerk staat in de [antwoorden van J2.3](../J2.3-eindopdracht-bouwen-en-verantwoorden/antwoorden.md).
+**Dit is een practicumles.** Er komt geen nieuwe stof bij: 18 minuten uitleg, 24 minuten werken. Er is geen cijfer; de mijlpalen zijn de voorwaarde om aan J2.3 te beginnen. Wie mijlpaal 3 niet haalt, begint wel aan J2.3, maar bespreekt eerst het plan met je. Het beoordelingsmodel van het eindwerk staat in het lesplan van J2.3.
 
 ## Leerdoelen
 
@@ -36,7 +36,7 @@ De doelen komen op slide 5, na de ontdekking: de klas heeft dan zelf gezien dat 
 | 0:11 | Controle 1 | 7 | Wisbordvraag over de grens | Schrijft een letter op |
 | 0:13 | Voordoen | 8 | Zet `is_voldoende` om, met het vangnet | Voorspelt wat misgaat |
 | 0:18 | Controle 2 | 9 | Wisbordvraag over `self` | Schrijft een letter op |
-| 0:20 | Practicum, deel 1 | 10 | Loopt rond, tekent mijlpaal 1 af | Werkblad stap 1 tot en met 3 |
+| 0:20 | Practicum, deel 1 | 10 | Doet de eerste stap samen, loopt rond, tekent mijlpaal 1 af | Werkblad stap 1 tot en met 3 |
 | 0:30 | Controle 3 | 11 | Wisbordvraag: de uitvoer klopt niet meer | Handen van het toetsenbord |
 | 0:32 | Practicum, deel 2 | 12 | Loopt rond, tekent mijlpaal 2 en 3 af | Werkblad stap 4 en 5, dan 6 |
 | 0:46 | Afsluiting | 13 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -89,7 +89,9 @@ Haakt een leerling af, ga dan terug naar de laatste groene stand en vraag wat da
 
 ## Begeleide inoefening en controle van begrip
 
-Er is geen begeleide inoefening op papier; de leerlingen gaan na controle 2 aan het werk. Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft.
+**Wij doen, slide 10, de eerste 2 minuten van deel 1.** Na controle 2 doet de klas de eerste stap van het werkblad samen, op wisbordjes. Functioneel: wat wordt `gemiddelde` met `sum` en `len`? Objectgeoriënteerd: wat komt er in `__init__` van `Leerling`? Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Daarna werkt iedereen alleen.
+
+Bij de controlemomenten antwoordt iedereen tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
@@ -116,7 +118,7 @@ Bij mijlpaal 2 is goed: een functie zonder bijwerking met `map` of `filter`, of 
 
 ## Zelfstandig werken
 
-**Slides 10 en 12, 24 minuten** (10 en 14), met controle 3 ertussen. Begin pas als controle 1 en 2 goed gingen; doe anders eerst het voordoen opnieuw met de functionele route. De leerlingen werken alleen; hardop meedenken met de buur mag. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst de buur, dan jij.
+**Slides 10 en 12, 24 minuten** (10 en 14), met controle 3 ertussen. Begin pas als controle 1 en 2 goed gingen; doe anders eerst het voordoen opnieuw met de functionele route. De leerlingen werken alleen; hardop meedenken met de buur mag. Na het wij doen werkt iedereen twee minuten zonder hulp; daarna eerst de buur, dan jij.
 
 | Stap | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -178,9 +180,8 @@ Na de les: vraag 3 met reden … %, "beter" zonder reden … %. Is minder dan 80
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J2.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md) met beide routes.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - `startcode.py` in deze map (46 regels). Zet het vooraf op de computers; de code staat ook op het werkblad.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny). Reken drie minuten voor opstarten.
 - Wisbordjes en stiften, de klassenlijst voor de parafen, briefjes voor het exit-ticket.
-- Slide 6 gebruikt `Mijlpalen`, slide 8 `Vangnet`: geslaagde tests zijn groen, falende rood.
+- Slide 6 en 8 zijn interactief en werken met klikken: op slide 8 zijn geslaagde tests groen en falende rood. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

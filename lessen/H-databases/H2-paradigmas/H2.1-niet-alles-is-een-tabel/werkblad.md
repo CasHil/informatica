@@ -54,7 +54,11 @@ Wat geven deze uitdrukkingen? Geeft Python een foutmelding, schrijf dan de meldi
 | **f** | `"jaar" in film` | |
 | **g** | `film["jaar"]` | |
 
-**h.** Schrijf twee regels Python die `jaar` printen als het vakje er is, en anders niets doen.
+**h.** Deze regel geeft een foutmelding. Pas hem aan, zodat hij `jaar` alleen print als het vakje er is.
+
+```python
+print(film["jaar"])
+```
 
 .........................................................................................................
 
@@ -72,15 +76,13 @@ Vijf lezers. Deze paren zijn bevriend, in beide richtingen: Yara en Noor, Yara e
 | Sam | Het stille meer |
 | Lotte | Het stille meer, Tijd voor thee |
 
-**a.** Schrijf de vriendschappen op als dictionary van lijsten. Elke lezer krijgt een sleutel, en elke vriendschap staat bij allebei de lezers.
+**a.** Iemand begon de vriendschappen op te schrijven als dictionary van lijsten, maar is niet klaar. Elke lezer krijgt een sleutel, en elke vriendschap staat bij allebei de lezers. Maak de dictionary af.
 
 ```python
 vrienden = {
-
-
-
-
-
+    "Yara": ["Noor", "Milan"],
+    "Noor": ["Sam"],
+    "Milan": ["Lotte"],
 }
 ```
 

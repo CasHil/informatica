@@ -98,6 +98,8 @@ def pak(geheugen, kop, index):
 
 **e.** Mo moet voorin. Python doet dit: `geheugen.append({"naam": "Mo", "volgende": 0})` en daarna `kop = 5`. Welke dictionaries in de lijst zijn veranderd? Hoeveel stappen kost dit?
 
+**f.** Mo moet niet voorin, maar na Daan. Pas de code van e aan en schrijf de twee regels op die dat doen.
+
 ## Opdracht 5: zelf schrijven (vwo)
 
 Je gebruikt `geheugen`, `kop` en `pak` uit opdracht 4.

@@ -163,7 +163,7 @@ De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Merge sort op acht getallen | samen | samen |
 | 2 | verdieping | Samenvoegen met de hand; de gaten in `samenvoegen` | in de les | 2c en 2d in de les |
-| 3 | synthese | `samenvoegen` typen en testen met `assert` | huiswerk | huiswerk |
+| 3 | synthese | `samenvoegen` nalopen, typen, testen en aanpassen met `assert` | huiswerk | huiswerk |
 | 4 | verdieping | De recursieve functie | niet | 4a en 4b in de les, 4c tot en met 4e huiswerk, 4f extra |
 | 5 | verdieping | Vergelijkingen bij 16 getallen | extra | extra |
 

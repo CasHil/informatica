@@ -108,6 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Thermometer die jaren op een knoopcel werkt: wat telt het zwaarst? | C (energie) | 1 | Slide 9, klik 1: eerst de grens |
 | 2 | 14 | Alles gaat na elkaar en je verdubbelt de kernen. Wat gebeurt er? | D (bijna niets) | 1 en 2 | Ronde 3: 25 tegen 45,6 |
+| 2b | 14 | Zijn acht kernen hetzelfde als één kern met een acht keer zo hoge klok? (ja of nee) | Nee, acht kernen zijn acht processors naast elkaar | 1 en 2 | Slide 12: een hogere klok maakt één kern sneller en kost veel energie; slide 13: kernen werken naast elkaar |
 | 3 | 16 | Chip B heeft `MAAL`, chip A niet. Welke zin klopt? | A (korter, ingewikkelder chip) | 3 | De klokslagen op het bord: 6 tegen 5, en 6 tegen 7 |
 | 4 | 17 | Supercomputer voor weermodellen: welke chips? | B (veel kernen en grafische chips) | 1 | De drie vragen hardop bij de supercomputer |
 
@@ -115,13 +116,14 @@ Wat een fout antwoord betekent:
 
 - Moment 1, A (klok): denkt dat sneller altijd beter is. B (kernen): kernen helpen niet bij één klein werkje. D (geheugen): een thermometer heeft weinig geheugen nodig.
 - Moment 2, A (twee keer zo snel): denkt dat kernen altijd werk verdelen. B: verwart kernen met een tragere chip. C: denkt aan een fout.
+- Moment 2b, ja: de leerling ziet een kern niet als een processor en haalt kernen en klok door elkaar.
 - Moment 3, B (altijd sneller): vergeet dat `MAAL` langer duurt. C: draait het om. D: denkt dat een nieuwe instructie een oude vervangt.
 - Moment 4, A: denkt dat het werk niet te verdelen is. C: neemt de grens van een horloge. D: vergeet dat rekenen kernen vraagt.
 
 **Slide 17, 4 minuten: werkblad opdracht 2.**
 
 1. Jij hebt de deurbel al voorgedaan (slide 9).
-2. Samen de supercomputer: de grens is stroom en koeling, het werk is extreem goed te verdelen, dus heel veel kernen en vaak grafische chips.
+2. Samen de supercomputer: de grens is stroom en koeling, het werk is extreem goed te verdelen, dus heel veel kernen en vaak grafische chips. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Iedereen doet telefoon, server en thermostaat alleen. Daarna moment 4.
 
 ## Zelfstandig werken
@@ -179,11 +181,11 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de feitenkaart op de achterkant) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de feitenkaart op de achterkant.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - Slide 5 (de chipkiezer) bedien je zelf, in het venster dat de klas ziet.
-- **Feiten en bronnen (nakijken).** Getallen en jaartallen zijn afgerond en niet opnieuw nagekeken:
-  - Transistors per chip (slide 11): 1971 2300; 1978 29 duizend; 1985 275 duizend; 1993 3,1 miljoen; 2000 42 miljoen; 2006 291 miljoen; 2020 16 miljard; 2022 80 miljard. Nakijken bij Wikipedia "Transistor count" en fabrikanten; pas `Moore.vue` aan als een getal niet klopt.
+- **Feiten en bronnen (nakijken).** Getallen en jaartallen zijn afgerond:
+  - Transistors per chip (slide 11): 1971 2300; 1978 29 duizend; 1985 275 duizend; 1993 3,1 miljoen; 2000 42 miljoen; 2006 291 miljoen; 2020 16 miljard; 2022 80 miljard. Nakijken bij Wikipedia "Transistor count" en fabrikanten.
   - De wet van Moore: G. Moore, "Cramming more components onto integrated circuits", Electronics, 1965 (elk jaar), en 1975 (elke twee jaar).
   - Kloksnelheid: rond 2005 ongeveer 3,5 GHz, daarna nauwelijks hoger (turbo in 2024 tot 6,2 GHz). Bronnen: H. Sutter, "The Free Lunch Is Over", Dr. Dobb's Journal 30(3), maart 2005, https://www.cs.utexas.edu/~lin/cs380p/Free_Lunch.pdf; Intel, specificaties Core i9-14900KS, https://www.intel.com/content/www/us/en/products/sku/237504/specifications.html (geraadpleegd 8 december 2026). Wanneer de eerste pc-chips met twee kernen kwamen: nakijken.
   - Feitenkaart en supercomputer: nakijken bij fabrikanten en https://www.top500.org.

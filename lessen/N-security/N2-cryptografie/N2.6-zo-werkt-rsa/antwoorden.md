@@ -27,17 +27,19 @@ Veelgemaakte fouten: phi = 3 × 11 = 33 (dat is n); phi = (3 + 1) × (11 + 1); d
 
 **a.** (T1) `[17, 14]` (H = 8 geeft 17, I = 9 geeft 14). Slide 9 gaf 17 voor de H.
 
-**b.** (T1) `ontsleutel([31, 20, 15, 11])` geeft **ZOEK**.
+**b.** (T1) Ronde 2: letter I, m = **9**, `pow(9, 3, 55)` = **14** (729 min 13 × 55 is 14), `uit` is **[17, 14]**.
 
-**c.** (T1) **0**: voor geen enkele m gaat er iets mis.
+**c.** (T1) `ontsleutel([31, 20, 15, 11])` geeft **ZOEK**.
 
-**d.** (T1) **51**: bijna alles gaat mis.
+**d.** (T1) **0**: voor geen enkele m gaat er iets mis.
 
-**e.** (T2) Alleen een d met `e * d % phi == 1` werkt gegarandeerd. Een leerling die ook d = 7 probeert, ziet 0 fouten en heeft gelijk: bij n = 55 werkt elke d met `3 * d % 20 == 1`, omdat 20 het kleinste getal is dat zowel in 4 als in 10 past (de kleinste gemene veelvoud van p - 1 en q - 1). Dat is niet nodig voor de les. Zeg alleen: "de d uit phi werkt altijd; soms werkt ook een kleinere".
+**e.** (T1) **51**: bijna alles gaat mis.
 
-**f.** (T1) `versleutel("HALLO")` geeft `[17, 1, 23, 23, 20]`. Twee dezelfde letters geven twee dezelfde getallen.
+**f.** (T2) Alleen een d met `e * d % phi == 1` werkt gegarandeerd. Een leerling die ook d = 7 probeert, ziet 0 fouten en heeft gelijk: bij n = 55 werkt elke d met `3 * d % 20 == 1`, omdat 20 het kleinste getal is dat zowel in 4 als in 10 past (de kleinste gemene veelvoud van p - 1 en q - 1). Dat is niet nodig voor de les. Zeg alleen: "de d uit phi werkt altijd; soms werkt ook een kleinere".
 
-**g.** (I) Dat verraadt patronen: de aanvaller telt hoe vaak een getal voorkomt, zoals bij het Caesar-geheimschrift. Dat is een zwakte van letter voor letter versleutelen.
+**g.** (T1) `versleutel("HALLO")` geeft `[17, 1, 23, 23, 20]`. Twee dezelfde letters geven twee dezelfde getallen.
+
+**h.** (I) Dat verraadt patronen: de aanvaller telt hoe vaak een getal voorkomt, zoals bij het Caesar-geheimschrift. Dat is een zwakte van letter voor letter versleutelen.
 
 ## Opdracht 3: Maak je eigen sleutel
 

@@ -134,7 +134,7 @@ Wat een fout antwoord betekent:
 | 4 | Een conclusie in drie delen | in de les | in de les | 3 minuten |
 | 5a | Dezelfde percentages, meer kaartjes | extra | in de les | 4 minuten |
 | 5b tot en met d | De meldingen van datalekken | extra | huiswerk | 5 minuten |
-| 6 | Python: k meten, een eigen functie (d en e vwo) | huiswerk | huiswerk | 15 minuten |
+| 6 | Python: k meten, een functie aanpassen (d en e vwo) | huiswerk | huiswerk | 15 minuten |
 
 Wie bij moment 2 of 5 fout had, maakt eerst met jou opdracht 2c. Vraag bij het rondlopen: "Gaat je meting over het doel?" Wie thuis geen computer heeft, maakt 6a op papier.
 
@@ -177,10 +177,10 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de kaartjes achteraan) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaartjes achteraan).
 - De kaartjes A en B, uitgeknipt, half A en half B, in een bakje.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 4 en 8 gebruiken het onderdeel `Schudden`: bedien het in het venster dat de klas ziet. Vervang de voorbeeldgetallen (12 van 14 tegen 5 van 14) door die van de klas; ze blijven staan als je tussen slide 4 en 8 wisselt.
+- Slide 4 en 8 zijn de schudtest: bedien hem in het venster dat de klas ziet. Typ op slide 4 de getallen van de klas in (de voorbeeldgetallen zijn 12 van 14 tegen 5 van 14); ze blijven staan als je tussen slide 4 en 8 wisselt.
 - Thuis een computer met Python 3.11 of nieuwer voor opdracht 6.
 - **Bronnen en feiten** (alles hieronder is gecontroleerd tegen de bron, geraadpleegd 2026-12-07):
   - standaardinstellingen sturen gedrag: Eric Johnson en Daniel Goldstein, "Do Defaults Save Lives?", Science 302 (2003), over toestemming voor orgaandonatie in landen met opt-in en opt-out. (Science 302(5649), pp. 1338–1339; bron: Johnson en Goldstein, 2003, https://doi.org/10.1126/science.1091721, geraadpleegd 2026-12-07);

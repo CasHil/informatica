@@ -100,7 +100,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: een database bestaat langer dan elk programma dat er iets in zet. Staan de regels in de database, dan komen er geen foute rijen in, ook niet als een app een controle vergeet.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we bij controle 1 en 2, doel 2 bij controle 3 en 4, doel 3 in opdracht 5 en het exit-ticket.
@@ -123,7 +123,7 @@ UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: NOT NULL achter het type. Bij kl
 Klik 1: CREATE TABLE met `naam TEXT NOT NULL`. De tabel is gemaakt. Klik 2: INSERT met NULL (leeg) als naam: de database weigert: NOT NULL constraint failed: leden.naam. Klik 3: met een naam gaat het goed.
 Ik zeg: "NULL is het woord voor leeg: er staat niets, geen tekst en geen getal. Dat is iets anders dan een lege tekst."
 Laat je de kolom in de INSERT weg, dan is die ook leeg en weigert de database de rij.
-Standaardwaarden (DEFAULT) komen er bewust niet bij. Een eigenaardigheid van SQLite hoort bij de vwo-opdracht: een TEXT PRIMARY KEY accepteert toch NULL (opdracht 6a en 6b). Daarom staat in klassen NOT NULL achter klas.
+Standaardwaarden (DEFAULT) komen er niet bij. Een eigenaardigheid van SQLite hoort bij de vwo-opdracht: een TEXT PRIMARY KEY accepteert toch NULL (opdracht 6a en 6b). Daarom staat in klassen NOT NULL achter klas.
 -->
 
 ---
@@ -141,6 +141,7 @@ CONTROLE 1 (0:15 tot 0:16). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. Naam, type, dan de regel.
 Wie B kiest, zet de regel voorop. Wie C kiest, zet NOT NULL tussen naam en type. Wie D kiest, scheidt NOT NULL met een komma, alsof het een nieuwe kolom is.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, klik 1: "naam, type, regel." De klas zegt het mee.
+Controle 1b, mondeling: "In een rij is de naam niet ingevuld. Staat daar NULL, ja of nee? En bij de naam Sam?" Goed: ja, en nee. NULL betekent leeg: er staat niets. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -163,7 +164,7 @@ Verbinding: de weigering van het lid in klas 5X gaat over dezelfde rij die in de
 Klik 1: leden met `klas TEXT REFERENCES klassen(klas)`. Ik lees voor: "de klas in leden moet een klas zijn die in klassen staat." Klik 2: lid in klas 5X: weigering: FOREIGN KEY constraint failed. Klik 3: lid in 4H: goed.
 De officiële naam is vreemde sleutel (foreign key): een kolom die naar de primaire sleutel van een andere tabel wijst. In C5.1 heette dat een verwijzing.
 PRAGMA foreign_keys = ON: SQLite controleert verwijzingen uit zichzelf niet. Zonder dit commando accepteert de database elke verwijzing. bouw.py doet het voor jullie. Gebruik je een ander programma (bijvoorbeeld DB Browser), dan kan het daar uit staan en moet je het nakijken.
-ON DELETE CASCADE komt er bewust niet bij (wat er met rijen gebeurt als je de rij weggooit waar ze naar wijzen).
+ON DELETE CASCADE komt er niet bij (wat er met rijen gebeurt als je de rij weggooit waar ze naar wijzen).
 -->
 
 ---
@@ -199,7 +200,7 @@ import { volgorde } from './sql'
 UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: de volgorde. Waar een verwijzing naar wijst, moet er eerst zijn. Bij elke klik voorspelt de klas eerst: "Gaat dit goed?" De klas let op welke regel de database weigert. Een leerling legt uit waarom je de klas niet kunt weggooien zolang Sam erin zit.
 Klik 1: een lid in 4H toevoegen terwijl er nog geen klas 4H is: weigering. Klik 2: de klas toevoegen. Klik 3: nu kan het lid erin.
 Klik 4: de klas 4H weggooien terwijl Sam er nog in zit: weigering, FOREIGN KEY constraint failed. Ik zeg: "De regel werkt twee kanten op. Een verwijzing mag niet naar niets wijzen, en je mag niets weggooien waar nog naar gewezen wordt. Eerst het lid weg, dan de klas."
-DELETE als nieuwe opdracht komt er bewust niet bij (alleen de weigering telt vandaag).
+DELETE als nieuwe opdracht komt er niet bij (alleen de weigering telt vandaag).
 Ik teken de pijlen op het bord, zoals in H1.3: uitleningen wijst naar leden en boeken, leden wijst naar klassen. Je bouwt eerst de tabellen waar de pijlen naartoe wijzen: klassen en boeken, dan leden, dan uitleningen.
 -->
 
@@ -218,6 +219,7 @@ CONTROLE 3 (0:24 tot 0:25). Doel 2. De klas gebruikt de wisbordjes. Daarna klik 
 Goed: C. Het tweede getal is lid_id: lid 3 bestaat niet.
 Wie A, B of D kiest, kijkt niet naar de verwijzende kolommen. Ik vraag: "Welk getal is het lid_id en welk is het boek_id?"
 Heeft minder dan 80% het goed, dan zet ik de kolommen van uitleningen er hardop bij: (uitleen_id, lid_id, boek_id, datum).
+Controle 3b, mondeling: "Een app controleert dat de naam niet leeg is, maar naam heeft geen NOT NULL. Is dat een beperking van de database, ja of nee?" Goed: nee. Alleen een regel in CREATE TABLE is een beperking.
 -->
 
 ---
@@ -268,8 +270,8 @@ Heeft minder dan 80% het goed, dan zet ik de drie meldingen naast elkaar op het 
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen) en 3 (leden, alleen). Computers aan.
 Regel 1 (2 minuten): de klas start bouw.py, in de versie van deze les. `nieuw` gooit de H1.5-database weg.
-Regel 2 (wij doen, 2 minuten): ik typ en zeg hardop mee wat ik typ: CREATE TABLE klassen (klas TEXT NOT NULL PRIMARY KEY, mentor TEXT NOT NULL); En twee INSERTs: 4H Jansen en 4V De Wit. Daarna `tabellen`.
-Regel 3 (jij doet, 3 minuten): leden met lid_id (sleutel), naam (NOT NULL), klas (NOT NULL, REFERENCES klassen). Daarna drie rijen uit het werkblad (Sam 4H, Noor 4V, Daan 4H). Eén ervan is fout, zodat de klas de weigering leest.
+Regel 2 (wij doen, 3 minuten): ik typ en zeg hardop mee wat ik typ: CREATE TABLE klassen (klas TEXT NOT NULL PRIMARY KEY, mentor TEXT NOT NULL); En twee INSERTs: 4H Jansen en 4V De Wit. Daarna `tabellen`. Dan opdracht 2c en 2d: de klas voorspelt de melding op een wisbordje, ik typ hem, en de klas past de opdracht van 2c aan zodat hij wel lukt (2e).
+Regel 3 (jij doet, 2 minuten): leden met lid_id (sleutel), naam (NOT NULL), klas (NOT NULL, REFERENCES klassen). Daarna drie rijen uit het werkblad (Sam 4H, Noor 4V, Daan 4H). Eén ervan is fout, zodat de klas de weigering leest.
 Regel 4 (1 minuut): zonder `@rijen.sql`. Dat bestand is voor opdracht 5, wanneer alle tabellen er zijn.
 Is minder dan 80% van de leerlingen na 3 minuten bij `leden`? Dan laat ik regel 3 met de klas afmaken en kort ik het zelfstandig werken in.
 -->

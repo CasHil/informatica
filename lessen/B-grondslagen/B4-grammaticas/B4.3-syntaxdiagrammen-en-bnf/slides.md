@@ -142,6 +142,7 @@ clicks: 1
 CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog. Het diagram is bijna hetzelfde als het vorige, maar nu met een komma.
 Goed: A. Wie B kiest, ziet niet dat na elke komma weer een cijfer moet komen. Wie C kiest, begint met de lus. Wie D kiest, ziet het diagram als "cijfer, dan cijfer", terwijl er een komma tussen moet.
 Minder dan 80% goed: nog een keer de weg lopen met de klas, met mijn vinger op het scherm.
+CONTROLE 1b, doel 1, mondeling op een wisbordje: "Is een tekening met ja-nee-vragen een syntaxdiagram, ja of nee?" Goed: nee. In een syntaxdiagram kies je zelf de weg, en het diagram beschrijft alle woorden. Wie ja zegt, ziet het diagram als stroomschema.
 -->
 
 ---
@@ -224,6 +225,7 @@ clicks: 1
 CONTROLE 2 (0:22 tot 0:24), doel 2. Wisbordjes. Eerst lezen: x is a gevolgd door weer x, of alleen b.
 Goed: C. x ⇒ a x ⇒ a a x ⇒ a a b. Wie A kiest, zet de b in het midden; de b kan alleen als laatste. Wie B kiest, begint met b, maar dan is x al klaar. Wie D kiest, denkt dat b herhaald mag worden.
 Minder dan 80% goed: samen de afleiding van aab op het bord, regel voor regel.
+CONTROLE 2b en 2c, doel 2, mondeling op een wisbordje: "Is `<teken> ::= "+" | "-"` BNF, ja of nee?" Goed: ja. Wie nee zegt, denkt dat BNF iets anders is dan de pijlregel van B4.1. Dan: "Is dezelfde regel een lus, ja of nee?" Goed: nee, de regel noemt zichzelf niet. Wie ja zegt, ziet elke keuze als herhaling.
 -->
 
 ---
@@ -353,8 +355,8 @@ Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik 
 />
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Antwoorden staan in het lesplan.
-Vraag 1: doel 1 (maken). Vraag 2: doel 2 (omzetten). Vraag 3: doel 3 (beslissen).
+EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1: doel 1 (maken). Goed: de weg door het diagram, met de lus twee keer genomen. Vraag 2: doel 2 (omzetten). Goed: `<lijst> ::= <cijfer> | <cijfer> "," <lijst>`, of met `*`. Vraag 3: doel 3 (beslissen). Goed: nee, het begint met een nul, maar daarna staat een cijfer dat geen nul is.
 Het diagram op de slide is hetzelfde als bij controle 1.
 -->
 

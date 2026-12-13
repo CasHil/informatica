@@ -147,8 +147,12 @@ for zorg in zorgen:
 
 **a.** Voorspel de uitvoer. Typ de code daarna over en controleer.
 
-**b.** Voeg code toe die de zorg met het hoogste risico zoekt en de letter print. Begin met `hoogste = zorgen[0]` en loop door de lijst.
+**b.** Wat is `zorg["kans"]` en wat geeft `risico(zorg)` als `zorg` de eerste zorg van de lijst is?
 
-**c.** Maak een nieuwe lijst `hoog` met alleen de letters van de zorgen met klasse hoog (gebruik `append`). Print de lijst.
+**c.** Verander in de lijst de kans van zorg C van 1 in 3. Welke regel van de uitvoer verandert, en hoe?
 
-**d.** (extra) Voeg zorgen H, I en J uit opdracht 3 toe, met jouw cijfers. Klopt de volgorde met je lijst bij opdracht 3c?
+**d.** Voeg code toe die de zorg met het hoogste risico zoekt en de letter print. Begin met `hoogste = zorgen[0]` en loop door de lijst.
+
+**e.** Maak een nieuwe lijst `hoog` met alleen de letters van de zorgen met klasse hoog (gebruik `append`). Print de lijst.
+
+**f.** (extra) Voeg zorgen H, I en J uit opdracht 3 toe, met jouw cijfers. Klopt de volgorde met je lijst bij opdracht 3c?

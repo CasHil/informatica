@@ -38,13 +38,23 @@ De tabel `klassen` heeft de kolommen `klas` (tekst, de sleutel) en `mentor` (tek
 CREATE TABLE klassen (klas ........ PRIMARY KEY, mentor ........);
 ```
 
-**b.** Schrijf de opdrachten die de rijen (4H, Jansen) en (4V, De Wit) toevoegen.
+**b.** Iemand wil een rij toevoegen en typt dit:
+
+```sql
+INSERT INTO klassen VALUES ('4H', Jansen);
+```
+
+Voorspel eerst wat de computer meldt. Typ de opdracht daarna. Schrijf de opdracht op die wel werkt.
+
+.........................................................................................................
+
+**c.** Schrijf de opdrachten die de rijen (4H, Jansen) en (4V, De Wit) toevoegen.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**c.** Typ `tabellen`. Wat staat er achter `klassen`?
+**d.** Typ `tabellen`. Wat staat er achter `klassen`?
 
 .........................................................................................................
 

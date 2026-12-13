@@ -126,6 +126,7 @@ clicks: 1
 CONTROLE 1 (0:14 tot 0:15). Goed: D. 6 + 2 = 8.
 Wie A (18) kiest, rekent 3 keer 6 en ziet de overlap niet. Wie B (6) kiest, vergeet het vullen. Wie C (9) kiest, rekent 3 + 6: het vullen is 2, niet 3.
 Heeft minder dan 80% het goed, dan doe ik slide 7 opnieuw en tellen we: eerste instructie 3, daarna 1 erbij per instructie.
+CONTROLE 1b, mondeling op het wisbordje: "Is één klokslag hetzelfde als een hele instructie, ja of nee?" Nee: één klokslag is één stap, een instructie heeft er drie. Ja betekent dat de leerling n telt in plaats van n + 2.
 -->
 
 ---
@@ -216,7 +217,7 @@ SPRING 0 twee keer genomen, SPRING0 8 een keer: 3 sprongen.
 <!--
 BEGELEIDE INOEFENING (0:26 tot 0:32), werkblad opdracht 2.
 Ik doe (2 min): bij klik 1 en 2 vraag ik de klas welke sprongen genomen worden. Bij klik 3 zet ik de som op het bord en zegt de klas de getallen.
-Wij doen (2 min): 2a tot en met 2c samen opschrijven. Dan zetten we 2d aan: aantal 3, getal 7, 27 instructies.
+Wij doen (2 min): 2a tot en met 2c samen opschrijven. Dan zetten we 2d aan: aantal 3, getal 7, 27 instructies. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 Jij doet (2 min): je maakt 2d en 2e af. Daarna controle 4.
 -->
 

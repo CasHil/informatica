@@ -37,7 +37,7 @@ Woorden: **precieze vraag**, **controle** (een tweede manier om te zien dat het 
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:12 | Uitleg | 7, 8 | Het filmhuis en de vier vragen | Leest de verwijzingen |
 | 0:14 | Voordoen | 9 | Bouwt een query uit een vraag, hardop | Zegt de stappen mee |
-| 0:18 | Controle 1 en 2 | 10, 11 | Twee wisbordvragen | Schrijft, steekt op |
+| 0:18 | Controle 1 en 2 | 10, 11 | Twee wisbordvragen | Schrijft, houdt het bordje omhoog |
 | 0:22 | Begeleide inoefening en controle 3 | 12 | 1.1 voordoen, 2.1 samen, 2.2 alleen | Werkblad opdracht 1 |
 | 0:28 | Beoordeling | 13 | Legt het rubric uit | Luistert |
 | 0:29 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad opdracht 2 |
@@ -101,12 +101,16 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
+| 0 | 5 | Is "Welke film is het populairst?" een precieze vraag? (ja of nee) | Nee | 1 | Vraag: "Wat tel je dan, en uit welke tabel?" Zie de drie winnaars op slide 4 |
 | 1 | 10 | Je wilt bij elk kaartje de titel van de film: welke tabellen? | B (`kaartjes`, `voorstellingen` en `films`) | 2 | Slide 7 opnieuw; loop samen de route van kaartje naar zaal |
+| 1b | 10 | Is "het ziet er goed uit" een controle? (ja of nee) | Nee | 3 | Zeg: een controle is een tweede weg naar hetzelfde antwoord, zoals een som |
 | 2 | 11 | Per woonplaats het aantal klanten: wat komt er na `GROUP BY`? | C (`klanten.woonplaats`) | 2 | Onderstreep het woord na "per": dat is de kolom bij `GROUP BY` |
+| 2b | 11 | Is "om het te weten" een doel van een vraag? (ja of nee) | Nee | 3 | Vraag: "Wie gebruikt het antwoord, en waarvoor: terugvinden of samenvatten?" |
 | 3 | 12 | Hoeveel rijen geeft vraag 2.2 (Pixelpret, datum, tijd, zaal)? | B (9) | 2 | Bouw 2.2 samen op met de vier vragen |
 
 Wat de foute antwoorden betekenen:
 
+- Moment 0, ja: de leerling denkt dat één vraag één goed antwoord heeft. Moment 1b, ja: de leerling denkt dat een query die werkt ook klopt. Moment 2b, ja: de leerling denkt dat het doel er niet toe doet.
 - Moment 1. A: ziet een directe verbinding die niet bestaat. C of D: kijkt naar tabellen die niet op de route liggen.
 - Moment 2. A: zet bij `GROUP BY` wat je wilt weten, niet waarop je groepeert. B of D: groepeert op iets wat per klant anders is, dus overal 1.
 - Moment 3. A (3): telt de zalen. C (12): telt de films. D (56): vergeet de `WHERE`.
@@ -114,7 +118,7 @@ Wat de foute antwoorden betekenen:
 **Slide 12, 6 minuten: werkblad opdracht 1.** Laat de computers nu starten (map met `vraag.py` en `filmhuis.sql`).
 
 1. 1.1 (1 minuut): films langer dan twee uur. Stel de vier vragen hardop en schrijf de query op het bord. Antwoord: 4 rijen.
-2. 2.1 (2 minuten): hoeveel voorstellingen heeft elke zaal? De klas zegt de regels voor. Blauw 30, Groen 6, Rood 20, samen 56.
+2. 2.1 (2 minuten): hoeveel voorstellingen heeft elke zaal? De klas zegt de regels voor. Help wie twijfelt met een vraag: "Wat weet je nu al?" Blauw 30, Groen 6, Rood 20, samen 56.
 3. 2.2 (2 minuten): alleen. Dan het wisbordje: hoeveel rijen? (controle 3)
 
 ## Zelfstandig werken
@@ -178,11 +182,10 @@ Na de les: vraag 1 goed … %. Vraag 2: vier tabellen … %, minder … %. Vraag
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- C5.5` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) met het inleverblad en het rubric achterop, en de [antwoorden](antwoorden.md).
-- `filmhuis.sql`: de database (SQLite, 5 tabellen, 1946 rijen), gemaakt met `maak_filmhuis.py` (vaste seed). Draai het script alleen als je de gegevens wilt veranderen, en controleer dan alle getallen in de antwoorden.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het inleverblad en het rubric achterop.
+- `filmhuis.sql`: de database (SQLite, 5 tabellen, 1946 rijen).
 - `vraag.py`: de versie van C5.2 die `filmhuis.sql` laadt. `schooldb.sql`: de schooldatabase van C5.1, voor de ophaalvraag.
 - Computers met Python 3.8 of nieuwer (of een programma in de browser zoals sqliteonline.com); ze starten tijdens de begeleide inoefening.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er staan geen Python-foutmeldingen in de les en geen SQLite-meldingen op de slides. Alle queries zijn gecontroleerd met SQLite 3.53.
-- Slide 4 en 9 zijn klikanimaties: het beeld hangt alleen van het kliknummer af, dus terugklikken en springen werken.
+- Slide 4 en 9 zijn klikanimaties: je kunt terugklikken en naar de slide springen.

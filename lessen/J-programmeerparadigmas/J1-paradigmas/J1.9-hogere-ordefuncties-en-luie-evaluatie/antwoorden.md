@@ -34,7 +34,7 @@ Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (kwadraat voor
 
 **a.** (T1) Tien keer `reken`, voor 1 tot en met 10. Ook `groter_dan_50` draait tien keer; de uitkomst is `[64, 81, 100]`. Dit is de keten van slide 7.
 
-**b.** (T2)
+**b.** (T2) Aanpassing van `telwerk`: `n = 1` wordt `n = 2` en `n = n + 1` wordt `n = n + 2`.
 
 ```python
 def even():
@@ -63,7 +63,7 @@ def fibonacci():
 
 ## Opdracht 4
 
-**a.** (T2)
+**a.** (T2) Aanpassing van `groter_dan`: `>` wordt `<` en de naam verandert.
 
 ```python
 def kleiner_dan(grens):

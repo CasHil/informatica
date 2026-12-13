@@ -27,7 +27,7 @@ Een algoritme slaagde voor honderd tests. Schrijf de letter op je wisbordje.
 <Keuze :opties="['Het klopt voor alle andere invoer', 'Het is waarschijnlijk fout', 'Het is zeker fout', 'Je weet nog niets zeker']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.8: één tegenvoorbeeld is genoeg. Iedereen schrijft een letter op en steekt het bordje tegelijk omhoog. Daarna klik ik.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.8: één tegenvoorbeeld is genoeg. Iedereen schrijft een letter op en houdt het bordje tegelijk omhoog. Daarna klik ik.
 Goed is C. Wie D kiest, denkt aan geslaagde tests (die bewijzen niets), maar bij een tegenvoorbeeld is het wel bewezen. Wie A kiest, kijkt naar de honderd tests die slaagden. Wie B kiest, weet dat er iets mis is, maar ziet niet dat één tegenvoorbeeld al een bewijs is.
 Vervolgvraag: "Waarvoor gebruikt een routeplanner een algoritme?" Zo meteen zoeken we er zelf een.
 Tweede vraag mondeling, uit D1.7. Schrijf op het bord: x = 10, while x > 4: x = x - 3. "Welke waarde heeft x als de lus klaar is?" (vier). Wie zeven zegt, stopt na één ronde. Wie één zegt, trekt door tot onder de vier. Een tabel stap voor stap bijhouden heb ik straks nodig.
@@ -106,7 +106,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Bewust na de ontdekking. Waarom dit ertoe doet: routeplanners, het internet en de bezorger van een webwinkel zoeken de kortste route in zo'n kaart.
+DOELEN (0:13 tot 0:14). Na de ontdekking, zodat de doelen niets verklappen. Waarom dit ertoe doet: routeplanners, het internet en de bezorger van een webwinkel zoeken de kortste route in zo'n kaart.
 Doel 1 controleer ik bij controle 2, 3 en 5, doel 2 bij controle 4 en op het exit-ticket, doel 3 bij controle 1 en op het exit-ticket.
 -->
 
@@ -157,8 +157,9 @@ clicks: 1
 <Keuze :opties="['11', '12', '10', '13']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17), doel 3. Wisbordjes, tegelijk omhoog. Ik tel de gewichten op: 6 + 4 + 2 = 12.
+CONTROLE 1 en 1b (0:16 tot 0:17), doel 3. Wisbordjes, tegelijk omhoog. Ik tel de gewichten op: 6 + 4 + 2 = 12.
 Wie 11 kiest, geeft de kortste route in plaats van deze. Wie 10 of 13 kiest, rekent fout of leest een gewicht verkeerd: wijs de kanten één voor één aan.
+CONTROLE 1b (wisbordje): "Een plattegrond van de stad, op schaal getekend. Is dat een graaf? Ja of nee." Goed: nee, een graaf heeft knopen, kanten en gewichten; een plattegrond heeft ook vorm en schaal.
 Heeft minder dan 80% het goed, reken dan samen nog een route uit, bijvoorbeeld A, B, D, F (3 + 7 + 6 = 16).
 -->
 
@@ -209,9 +210,10 @@ table { margin-top: 2px; width: auto; }
 </style>
 
 <!--
-CONTROLE 2 (0:24 tot 0:26), doel 1. Wisbordjes, tegelijk omhoog. Geen meerkeuze: de knopen heten zelf A tot en met F, dus iedereen schrijft de naam van de knoop op. De tabel is de stand van de voordoen-slide na klik 3.
+CONTROLE 2 en 2b (0:24 tot 0:26), doel 1. Wisbordjes, tegelijk omhoog. Geen meerkeuze: de knopen heten zelf A tot en met F, dus iedereen schrijft de naam van de knoop op. De tabel is de stand van de voordoen-slide na klik 3.
 Goed is knoop C: 5 is de kleinste afstand van wat nog niet vastligt.
 Wie B schrijft, kiest een knoop die al vastligt. Wie D schrijft, pakt de volgende buur van A of leest de tabel van boven naar beneden zonder te vergelijken. Wie E schrijft, pakt de knoop die het laatst is bijgewerkt of die met de grootste afstand. Wie F schrijft, wil meteen naar het einddoel.
+CONTROLE 2b (wisbordje): "Na klik 1 heeft D afstand 7, via A. Ligt D vast? Ja of nee." Goed: nee, D ligt pas vast als hij de kleinste afstand heeft van wat nog niet vastligt.
 Heeft minder dan 80% het goed, ga dan op slide 10 terug naar klik 4 en zeg de regel hardop: kleinste afstand van wat nog niet vastligt.
 -->
 
@@ -226,8 +228,9 @@ De kant tussen X en Y heeft gewicht 4. Y heeft nu afstand 11.
 <Keuze :opties="['9', '11', '4', '15']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27), doel 1. Wisbordjes, tegelijk omhoog. Via X is het 5 + 4 = 9, dat is korter dan 11: Y wordt 9, via X.
+CONTROLE 3 en 3b (0:26 tot 0:27), doel 1. Wisbordjes, tegelijk omhoog. Via X is het 5 + 4 = 9, dat is korter dan 11: Y wordt 9, via X.
 Wie B kiest, vergeet te vergelijken. Wie C kiest, neemt alleen het gewicht. Wie D kiest, telt 11 + 4.
+CONTROLE 3b (wisbordje): "X ligt vast met afstand 5 en de kant X–Y heeft gewicht 4. Is 4 de afstand van Y? Ja of nee." Goed: nee, de afstand telt alle kanten vanaf het begin, het gewicht is één kant.
 Heeft minder dan 80% het goed, ga dan op slide 10 terug naar klik 5 en vraag: "is het via mij korter?"
 -->
 

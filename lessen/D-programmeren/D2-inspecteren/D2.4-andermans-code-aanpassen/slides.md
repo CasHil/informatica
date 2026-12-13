@@ -174,7 +174,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de puzzel: de leerlingen hebben dan zelf gezien dat de plek ertoe doet.
+DOELEN (0:10 tot 0:11). De doelen komen na de puzzel: de leerlingen hebben dan zelf gezien dat de plek ertoe doet.
 Waarom dit ertoe doet: bijna niemand begint met een leeg bestand. Je krijgt code van een klasgenoot, van internet, of van jezelf van een half jaar geleden. Wie verandert zonder te begrijpen, maakt iets stuk wat hij niet ziet.
 In het practicum deed je een uitbreiding in vier stappen: kopie, eis en test, bouwen, alle tests. Die blijven. Bij andermans code komen er twee stappen vóór: verkennen en de plek zoeken.
 -->
@@ -211,7 +211,7 @@ Klik 1: uitvoeren. Klik 2: waar begint het (D2.1, eerst kijken). De def-regels w
 Vóór klik 3: "Vul op je werkblad de kaart van totaal en van prijs in. Erin, eruit. Eén minuut." Werkblad, onderdeel Verkennen.
 Klik 3, 4 en 5: de kaarten. De klas zegt voor wat erin gaat en eruit komt, daarna klik ik.
 Na klik 5: "Ik heb nog geen enkele regel gespoord. Ik weet nu wat elk deel doet, nog niet hoe. Dat is genoeg om de weg te vinden."
-Bewust niet: het hele programma regel voor regel sporen.
+Niet in deze les: het hele programma regel voor regel sporen.
 -->
 
 ---
@@ -279,6 +279,7 @@ Goed is A: prijs maakt het bedrag van één persoon, en daar gaat de pas eraf (r
 Wie C kiest, zoekt de plek waar hij het resultaat ziet, niet waar het gemaakt wordt. Wie B kiest, denkt dat alles met geld in totaal zit: totaal telt alleen op. Wie D kiest, verwart de gegevens (wie heeft een pas) met de regel (wat een pas waard is).
 Vervolgvraag mondeling: "Welke regel in prijs?" Regel 8.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en samen vanaf de bon de aanroep volgen tot de functie die het bedrag maakt.
+CONTROLE 2b, wisbordje: "Maak de bon mooier. Is dat een wens die je kunt bouwen, ja of nee?" (nee: een wens is pas een eis als je hem kunt testen).
 -->
 
 ---
@@ -314,11 +315,11 @@ const standenT = [
 VOORDOEN, hardop denken (0:23 tot 0:27). Uitleg stap 3. Eén nieuw idee: de tests zijn je vangnet. De bestaande tests eerst, dan de nieuwe test uit de wens, dan één kleine verandering, dan alle tests opnieuw.
 Klik 0: "Eerst voer ik uit wat er al is. Gaat er straks iets mis, dan ligt het aan mij. En ik bewaar een kopie, zoals in het practicum."
 Vóór klik 1: "De wens zegt: vanaf 5 personen. Welke twee groepen test ik?" De rand, als paar: 4 en 5 (D2.3). De klas voorspelt welke test niet klopt en let op de lijst met tests; na klik 1 verklaart een leerling waarom die ene test rood is.
-Klik 1: vier en vijf zijn lijsten met vier en vijf volwassenen zonder pas (ze staan in de antwoorden). Vier keer 6 is 24. Vijf keer 6 is 30, min 3 is 27. Dat haal ik uit de wens, niet uit de code. De laatste klopt nog niet: ik weet nu dat mijn test een fout kan vinden.
+Klik 1: vier en vijf zijn lijsten met vier en vijf volwassenen zonder pas. Vier keer 6 is 24. Vijf keer 6 is 30, min 3 is 27. Dat haal ik uit de wens, niet uit de code. De laatste klopt nog niet: ik weet nu dat mijn test een fout kan vinden.
 Klik 2: de verandering, op regel 17 en 18. "De naam som zou ik zelf anders kiezen. Maar dat is een andere klus: opknappen doe ik niet tegelijk."
 Klik 3: alle tests opnieuw.
 Slotzin: "Zes stappen: verkennen, de plek zoeken, en dan de vier uit het practicum. Kopie, eis en test, bouwen, alle tests."
-Bewust niet: versiebeheer. De kopie is een bestand met een nieuwe naam.
+Niet in deze les: versiebeheer. De kopie is een bestand met een nieuwe naam.
 -->
 
 ---

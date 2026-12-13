@@ -37,7 +37,8 @@ Deze opdracht maak je thuis. Hier is een stukje van het bestand van Fietsklaar.
    - Geef het de naam `mislukt` en de titel "Die tijd is net weg".
    - Laat de knop Donderdag 10:00 in het scherm `tijd` wijzen naar `#mislukt`.
 6. Laat de knop in `mislukt` terugleiden naar `tijd`.
-7. Tik op Donderdag 10:00. Wat zie je? ........................
+7. Voorspel: wat zie je als je op Donderdag 10:00 tikt? ........................
+8. Tik op Donderdag 10:00. Wat zie je? ........................
 
 Gaat er iets mis? Vergelijk de naam van het scherm met de naam achter het hekje van de knop.
 

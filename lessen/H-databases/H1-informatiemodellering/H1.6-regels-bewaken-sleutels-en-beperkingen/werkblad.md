@@ -56,6 +56,10 @@ CREATE TABLE klassen (klas TEXT ........ PRIMARY KEY, mentor TEXT ........);
 
 .........................................................................................................
 
+**e.** Pas de opdracht van c aan, zodat hij wel lukt.
+
+.........................................................................................................
+
 ## Opdracht 3: maak zelf de tabel leden
 
 De tabel `leden` heeft de kolommen `lid_id` (heel getal, de sleutel), `naam` (tekst, niet leeg) en `klas` (tekst, niet leeg, moet in `klassen` staan).

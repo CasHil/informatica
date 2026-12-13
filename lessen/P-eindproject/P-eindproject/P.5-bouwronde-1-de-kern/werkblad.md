@@ -102,7 +102,17 @@ scherm.toon_percentages(gegevens.spelers)
 
 > **Een eigen bestand importeren.** Dat gaat net als bij `random`: `import logica`, en dan `logica.percentage(s)`. Het bestand `logica.py` staat in dezelfde map.
 
-Doe nu hetzelfde voor jullie eigen dunste lijn, met de functiekaarten uit P.3:
+Onderzoek eerst dit voorbeeld.
+
+**a.** Wat print `hoofd.py` met dit geraamte? Schrijf je voorspelling op. Typ de vier bestanden over en voer `hoofd.py` uit. Klopt het?
+
+...............................................................................................
+
+**b.** Verander in `logica.py` `return 0` in `return 50`. Wat print `hoofd.py` nu?
+
+...............................................................................................
+
+**c.** Maak nu hetzelfde voor jullie eigen dunste lijn, met de functiekaarten uit P.3:
 
 1. Maak per onderdeel een bestand. Geef elke functie een voorlopige versie die past bij de functiekaart.
 2. Voer `hoofd.py` uit. Draait het van begin tot eind? ........

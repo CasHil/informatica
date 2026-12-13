@@ -101,21 +101,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Alleen Aan en Van. Wat kan Yara niet? | A (de stukjes op volgorde zetten) | 1 | Slide 8 nog eens, klik 4 apart |
+| 1b | 9 | Is het hele bericht in één keer een pakketje? (ja of nee) | Nee | 1 | Slide 8: een pakketje is een stukje met een buitenkant |
 | 2 | 11 | Aangekomen: 4, 2, 1. Wat doet Yara? | D (stuk 3 opnieuw vragen) | 2 | Slide 10, klik 5 tot 9 nog eens |
+| 2b | 11 | Is Sam, die het bericht verstuurt, een router? (ja of nee) | Nee | 2 | Herhaal: een router geeft pakketjes door; Sam is de zender |
 | 3 | 14 | Welke laag knipt een bericht in genummerde stukjes? | B (transport) | 3 | Slide 13, klik 2 nog eens |
+| 3b | 14 | Is de fysieke laag van E1.1 een van de vier netwerklagen? (ja of nee) | Nee | 3 | Leg de twee indelingen naast elkaar: slide 13 naast de lagen van E1.1 |
 | 4 | 17 | Een pakketje gaat over wifi. Welke laag? | D (verbinding) | 3 | Doe situatie 5 en 6 samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: leest Van niet; Van staat er wel op. C: denkt aan geheimhouding. D: verwart aankomen met compleet zijn.
+- Moment 1b, ja: de leerling ziet het bericht als één geheel.
+- Moment 2b, ja: de leerling ziet elke deelnemer in het netwerk als router.
 - Moment 2, A: raadt; een gok kan fout zijn. B: leest door ondanks het gat (zie opdracht 2c). C: laat te veel opnieuw sturen.
+- Moment 3b, ja: de leerling mengt de twee indelingen in lagen.
 - Moment 3, A: denkt dat de app knipt. C: verwart stuknummers met adressen. D: denkt aan kabel of wifi.
 - Moment 4, B: denkt aan knippen en tellen. C: verwart de weg kiezen (internet) met één stap over wifi (verbinding).
 
 **Slides 16 en 17, 5 minuten: werkblad opdracht 1.**
 
 1. Doe situatie 1 voor: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
-2. Situatie 2 en 3 samen. Bij 3: "Aan en Van zet de laag internet erop."
+2. Situatie 2 en 3 samen. Bij 3: "Aan en Van zet de laag internet erop." Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Situatie 4 op het wisbordje (moment 4). Wie klaar is, doet situatie 5 en 6.
 
 ## Zelfstandig werken
@@ -180,5 +186,5 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. Bij minder dan zeven leerlingen doen tussenstations er twee.
 - Twee sets van vier strookjes ("Yara, kom vanavond", "om zeven uur", "eten bij mij", "ik kook pasta") en losse strookjes om op te schrijven.
-- Slide 8, 10, 12 en 13 hangen aan het kliknummer; terugklikken werkt.
+- Op slide 8, 10, 12 en 13 klik je per stap; terugklikken werkt ook.
 - Bron: R. Braden (1989), RFC 1122, sectie 1.1.3, https://www.rfc-editor.org/rfc/rfc1122 (geraadpleegd 8 december 2026). In sommige Nederlandse leermiddelen heet de laag verbinding "netwerktoegang". De vijf lagen van TCP/IP en de zeven van OSI komen uit de SLO-handreiking, subdomein E1.

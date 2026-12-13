@@ -16,7 +16,7 @@
 
 **Wat nieuw is.** E2.3 noemde de back-up als maatregel. Hier komt bij welke opzet een ramp echt overleeft (3-2-1 en een kopie die niet meeverandert), dat synchroniseren geen back-up is, hoeveel werk en tijd je kwijt bent, en wat een organisatie vooraf regelt: beleid met minste rechten en een geoefend draaiboek.
 
-**Wat bewust weg is.** Back-upsoftware en prijzen, de AVG-meldplicht in detail, normen (ISO 27001, NEN), verzekeringen en forensisch onderzoek. De vakwoorden RPO en RTO noem je alleen.
+**Niet in deze les.** Back-upsoftware en prijzen, de AVG-meldplicht in detail, normen (ISO 27001, NEN), verzekeringen en forensisch onderzoek. De vakwoorden RPO en RTO noem je alleen.
 
 ## Leerdoelen
 
@@ -70,7 +70,7 @@ Het langste stuk uitleg achter elkaar is 4 minuten (slide 9 en slide 11), steeds
 
 **Slide 3, 2 minuten.** Studio Lente is een fotostudio van één fotograaf. Zeg dat er vier opzetten en vijf rampen komen, en dat de klas bij elke ramp de nummers opschrijft van de opzetten die de foto's behouden. De foto's zijn het activum, elke ramp is een bedreiging (N1.1).
 
-**Slide 4, 5 minuten.** Lees in `BackupRamp` bij klik 0 de vier opzetten voor. Laat bij klik 1 tot en met 5 per ramp eerst de bordjes omhoog gaan en geef dan het antwoord; de eindstand is 0, 2, 3 en 5 van 5. Laat na elke ramp een leerling met een naamstokje uitleggen waarom een opzet het wel of niet haalt.
+**Slide 4, 5 minuten.** Lees op slide 4 bij klik 0 de vier opzetten voor. Laat bij klik 1 tot en met 5 per ramp eerst de bordjes omhoog gaan en geef dan het antwoord; de eindstand is 0, 2, 3 en 5 van 5. Laat na elke ramp een leerling met een naamstokje uitleggen waarom een opzet het wel of niet haalt.
 
 **Slide 5, 1 minuut.** "Kopieën, een andere plek, en één die niet meeverandert." Laat een leerling het in eigen woorden zeggen. Helpt het niet, vraag dan: "Wat heeft opzet 4 wat opzet 3 niet heeft?"
 
@@ -100,12 +100,15 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | 1 | 2 | Een back-up: wat doet hij? | B (herstelt na de schade) | voorkennis | Voorkomen, buiten houden, herstellen op het bord |
 | 2 | 8 | De cloudmap synchroniseert alles. Is dat een back-up? | D (nee, een gewiste of versleutelde map wordt ook bijgewerkt) | 1 | Slide 4, klik 3 en 4: wat gebeurde er met opzet 3? |
 | 3 | 10 | Back-up om 02:00, storing om 16:00: hoeveel uur kwijt? | B (14 uur) | 2 | Nog een voorbeeld: back-up 22:00, storing 03:00 (5 uur) |
+| 3b | 10 | Het systeem ligt 4 uur stil. Is dat het dataverlies? (ja of nee) | Nee, dat is de hersteltijd | 2 | Zeg: dataverlies is het werk sinds de laatste back-up; hersteltijd is hoe lang het stil ligt |
+| 3c | 10 | Je bent 14 uur werk kwijt. Is dat de hersteltijd? (ja of nee) | Nee, dat is het dataverlies | 2 | Slide 9, klik 2 en 3 apart noemen |
 | 4 | 12 | Account van een stagiair gehackt: welke maatregel helpt? | C (alleen de rechten die hij nodig heeft) | 3 | Slide 11, klik 1 en 3 naast elkaar |
 | 5 | 15 | Een draaiboek dat nooit is geoefend: wat gaat er mis? (schrijf en toon) | een ding dat pas bij het oefenen blijkt | 3 | Een brandoefening op school: wat leer je daarvan? |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 2: A ziet alleen de plek, B verwart een veilige plek met terug kunnen draaien, C weet niet wat synchroniseren is.
+- Moment 3b of 3c, ja: de leerling haalt dataverlies en hersteltijd door elkaar.
 - Moment 3: A rekent vanaf 14:00, C vanaf 00:00, D neemt de hele dag.
 - Moment 4: A beschermt een ander account, B verandert niets aan de rechten, D maakt het erger. Vraag na het goede antwoord: "Welke van de vier keuzes uit N1.5 is dit?" (verkleinen).
 - Moment 5: "niets" ziet niet dat een plan op papier nog niets bewijst; bij iets vaags vraag je "wat precies?".
@@ -137,7 +140,7 @@ Op de slide staat:
 
 Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Hoe controleer je dat?" bij opdracht 2 en 3, "Wat is je volgende stap?" bij opdracht 4.
 
-**Huiswerk.** Havo: opdracht 2c, 4d en 5, ongeveer 18 minuten. Vwo: daarnaast 4a tot en met 4c, de rest van 3c tot en met 3e en 5e en 5f, ongeveer 29 minuten. Weinig tijd: laat 5e, 5f en 4d vallen.
+**Huiswerk.** Havo: opdracht 2c, 4d en 5, ongeveer 18 minuten. Vwo: daarnaast 4a tot en met 4c, de rest van 3c tot en met 3e en 5f en 5g, ongeveer 29 minuten. Weinig tijd: laat 5f, 5g en 4d vallen.
 
 ## Afsluiting (exit-ticket)
 
@@ -155,7 +158,7 @@ Tel na de les per vraag hoeveel procent goed is. Is dat bij een vraag minder dan
 ## Differentiatie havo/vwo
 
 - **Havo:** opzetten beoordelen (opdracht 2a tot en met 2c), dataverlies en omzet uitrekenen (3a en 3b) en een rechtentabel maken (4a tot en met 4c), met de vier vragen bij een back-upschema.
-- **Vwo:** daarnaast de vier regels op een opzet toepassen (2d en 2e), twee schema's vergelijken met de verwachte schade uit N1.5 (3c tot en met 3e) en het model met een interval in Python (5e en 5f). De rechtentabel doet vwo thuis; doel 3 is al gecontroleerd bij controle 4 en 5.
+- **Vwo:** daarnaast de vier regels op een opzet toepassen (2d en 2e), twee schema's vergelijken met de verwachte schade uit N1.5 (3c tot en met 3e) en het model met een interval in Python (5f en 5g). De rechtentabel doet vwo thuis; doel 3 is al gecontroleerd bij controle 4 en 5.
 - **Sneller klaar:** opdracht 6, kiezen binnen een budget, met restrisico.
 - **Meer steun nodig:** opdracht 1 samen met jou, de vier vragen van slide 13, en opdracht 3a met de klok op een tekening.
 
@@ -180,11 +183,11 @@ Tel na de les per vraag hoeveel procent goed is. Is dat bij een vraag minder dan
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- N2.4` vanuit `tooling/projects/informatica`). `BackupRamp` (slide 4) dient doel 1, `Tijdlijn` (slide 9) doel 2 en `Rechten` (slide 11) doel 3; je kunt ze terugklikken.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). De animatie op slide 4 dient doel 1, die op slide 9 doel 2 en die op slide 11 doel 3; je kunt ze terugklikken.
+- Het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes, stiften, briefjes voor het exit-ticket en een rekenmachine.
 - Python voor opdracht 5 (thuis); in de les is geen computer nodig.
-- De organisaties, namen en bedragen zijn bedacht voor deze les en nagerekend met Python 3; de 50 euro per maand op slide 13 is een rekenvoorbeeld. De rampen zijn denkoefeningen op papier; niets wordt aangevallen of uitgeprobeerd.
+- De organisaties, namen en bedragen bestaan niet echt en zijn nagerekend met Python 3; de 50 euro per maand op slide 13 is een rekenvoorbeeld. De rampen zijn denkoefeningen op papier; niets wordt aangevallen of uitgeprobeerd.
 - De 3-2-1-regel is een bekende vuistregel met varianten, zoals een extra kopie die offline of onveranderbaar is (bron: CISA #StopRansomware, https://www.cisa.gov/stopransomware; NCSC, Back-ups, ncsc.nl/onderwerpen/back-ups; Peter Krogh (2005), The DAM Book; geraadpleegd 2026-12-08). Of een clouddienst oude versies bewaart, verschilt per dienst.
 - Een datalek met persoonsgegevens moet zo mogelijk binnen 72 uur bij de Autoriteit Persoonsgegevens worden gemeld, tenzij een risico voor personen onwaarschijnlijk is; dit staat alleen in de sprekersnotities (bron: AVG art. 33, https://eur-lex.europa.eu/eli/reg/2016/679/oj; autoriteitpersoonsgegevens.nl/themas/beveiliging/datalekken; geraadpleegd 2026-12-08).
 - Politie en NCSC raden af losgeld te betalen; de les gebruikt dat als redenering, niet als regel (bron: NCSC, Ransomware, https://www.ncsc.nl/onderwerpen/ransomware; politie.nl/onderwerpen/ransomware.html; geraadpleegd 2026-12-08).

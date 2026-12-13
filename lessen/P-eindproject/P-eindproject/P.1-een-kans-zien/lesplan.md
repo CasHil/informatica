@@ -28,7 +28,7 @@ Aan het eind van deze les kan de leerling:
 
 De doelen komen pas op slide 8, na de ontdekking. Zeg daar ook de korte versie van het project en je regel over AI-hulp: hulp om iets te begrijpen mag, code of een interview laten schrijven niet, en wat leerlingen overnemen staat in het logboek.
 
-Dit is een startles en wijkt af van het lesmodel: er komt geen Python bij. Het interview met de echte gebruiker is huiswerk, want de gebruiker zit niet in de klas.
+Dit is een startles en wijkt af van de gewone lesopbouw: er komt geen Python bij. Het interview met de echte gebruiker is huiswerk, want de gebruiker zit niet in de klas.
 
 ## Lesverloop in één oogopslag
 

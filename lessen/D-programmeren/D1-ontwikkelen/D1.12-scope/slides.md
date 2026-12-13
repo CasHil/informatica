@@ -171,7 +171,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de drie programma's: de leerlingen hebben de regel dan zelf gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na de drie programma's: de leerlingen hebben de regel dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: omdat elke functie zijn eigen vakjes heeft, kun je een functie gebruiken zonder te weten welke namen erin staan. Niets van binnen komt naar buiten. Zo kunnen tien mensen aan één programma werken zonder elkaars variabelen per ongeluk te veranderen.
 -->
@@ -237,6 +237,7 @@ Goed is A: de functie maakt een eigen vakje kleur in zijn kader. Dat verdwijnt. 
 Wie B kiest, denkt dat er maar één vakje kleur is. Terug naar de vorige slide, klik 4: twee vakjes.
 Wie C kiest, denkt dat de functie ook print. Wie D kiest, verwart dit met het programma met totaal: hier bestaat kleur wel in het hoofdprogramma.
 Heeft minder dan 80% het goed, dan spelen we dit programma op het bord na en tekent een leerling de twee kaders.
+CONTROLE 1b, wisbordje: "De functie zet `kleur = \"rood\"`. Is dit vakje `kleur` een globale variabele, ja of nee?" (nee: een lokale variabele, want het ligt in het kader van de functie). Wie ja zegt, noemt elk vakje met die naam globaal: wijs op het kader.
 -->
 
 ---
@@ -302,6 +303,7 @@ Goed is B: elke aanroep krijgt een nieuw, leeg kader. De teller van de vorige aa
 Wie A kiest, denkt dat het vakje teller blijft bestaan tussen de aanroepen. Dat is de misconceptie die ik hier wil vangen.
 Wie C kiest, print voor het optellen. Wie D kiest, denkt dat alleen het eindresultaat geprint wordt.
 Heeft minder dan 80% het goed, dan teken ik op het bord drie keer een kader en veeg ik het weer uit.
+CONTROLE 2b, wisbordje: "Bestaat het kader van `tel()` nog als de functie klaar is, ja of nee?" (nee: het kader verdwijnt met alles erin). Wie ja zegt, denkt dat het kader tot de volgende aanroep blijft: veeg het weer uit op het bord.
 -->
 
 ---

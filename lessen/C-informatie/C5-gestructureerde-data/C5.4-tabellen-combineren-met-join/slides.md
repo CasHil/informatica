@@ -103,7 +103,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Ze staan bewust na het zoeken met de hand: de klas heeft het idee zelf gevonden.
+DOELEN (0:11 tot 0:12). Ze staan na het zoeken met de hand: de klas heeft het idee zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: gegevens staan in een database verspreid over tabellen. Bijna elke vraag aan een database (een webwinkel, een school, een app) heeft er twee of meer nodig.
 Doel 3 laat zich het best zien met één verrassing straks: een leerling die in het resultaat ontbreekt.
@@ -130,7 +130,7 @@ Ik loop de query regel voor regel na en zeg de waarden hardop: leerling_id 3 in 
 Verbinding: de gele rijen van slide 4 en de ON-regel zijn twee weergaven van hetzelfde zoeken.
 Klik 3 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
 Klik 4 (regel 5): "WHERE doet wat het al deed: alleen de onvoldoendes."
-Bewust nog niet: de tweede JOIN (volgende stap) en wat er gebeurt met rijen zonder partner.
+Nog niet: de tweede JOIN (volgende stap) en wat er gebeurt met rijen zonder partner.
 -->
 
 ---
@@ -154,6 +154,7 @@ Goed: B. De verwijzing in cijfers is gelijk aan de primaire sleutel in leerlinge
 Wie A of C kiest, laat de sleutels los en vergelijkt kolommen die niets met elkaar te maken hebben. Terug naar de gele rijen van slide 4: "Waarmee zocht je Daan?"
 Wie D kiest, pakt twee sleutels van verschillende dingen: cijfer_id is het nummer van het cijfer, niet van de leerling. Vraag: "Welk nummer zegt wie het cijfer haalde?"
 Minder dan 80% goed: slide 4 nog eens, nu met de vraag "welke twee kolommen hebben dezelfde waarde in de gele rijen?"
+CONTROLE 1b en 1c op het wisbordje: "Is WHERE cijfers.cijfer < 5.5 de regel die zegt welke rijen bij elkaar horen, ja of nee?" Goed: nee, dat is WHERE en dat kiest rijen; de koppelregel staat na ON. Wie ja zegt, verwart WHERE met ON. Dan: "Verandert een JOIN de tabel cijfers, ja of nee?" Goed: nee, het resultaat is een antwoord en geen nieuwe tabel.
 -->
 
 ---
@@ -196,6 +197,7 @@ CONTROLE 2 (0:22 tot 0:23). Doel 1 en 2. Wisbordjes, dan klikken.
 Goed: C. Zelfde patroon als bij leerlingen: de verwijzing (vak_id in cijfers) gelijk aan de primaire sleutel (vak_id in vakken).
 Wie B kiest, vergelijkt een cijfer met een nummer. Beide kolommen zijn getallen, maar ze betekenen iets anders: dat vindt de database niet erg, de uitkomst is gewoon fout.
 Wie A of D kiest, snapt het idee van de sleutel niet. Terug naar slide 4, klik 3: "Welk getal in cijfers verwijst naar vakken?"
+CONTROLE 2b op het wisbordje: "Is Sam (leerling_id 1) de partner van het cijfer met leerling_id 3, ja of nee?" Goed: nee, de partner heeft dezelfde sleutelwaarde, en dat is Daan. Wie ja zegt, ziet elke rij als partner.
 -->
 
 ---
@@ -270,7 +272,7 @@ Welke docent, welk vak en welk cijfer hoort bij Ravi?
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 2.
 2a ik doe: de cijfers van Noor met de vaknaam. Ik schrijf de query op het bord en zeg de zinnen van slide 7 en 9 hardop.
-2b wij doen: Informatica-cijfers met voornaam, hoogste cijfer bovenaan. De klas zegt de regels voor; ik schrijf.
+2b wij doen: Informatica-cijfers met voornaam, hoogste cijfer bovenaan. De klas zegt de regels voor; ik schrijf. Help wie twijfelt met een vraag: "Wat weet je nu al?"
 2c jij doet: alleen, op papier, 2 minuten. Dan op het wisbordje: hoeveel rijen verwacht je? Dan klikken.
 Goed: B (3). Ravi heeft drie cijfers: Engels 4,0 en twee keer Informatica. Eén resultaatrij per cijfer.
 Wie 2 zegt, telt alleen de onvoldoendes of de vakken. Wie 8 zegt, telt de leerlingen of vergeet de ON-regel (zie opdracht 3b).

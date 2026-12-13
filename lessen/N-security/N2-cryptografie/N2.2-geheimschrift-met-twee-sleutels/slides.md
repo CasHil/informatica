@@ -135,6 +135,7 @@ clicks: 1
 CONTROLE 2 (0:14 tot 0:15). Doel 1. De bordjes gaan tegelijk omhoog.
 Goed: C. 100 × 99 = 9900, gedeeld door twee is 4950.
 Wie A kiest, telt de mensen, niet de tweetallen. Wie B kiest, denkt aan een sleutelpaar per persoon (twee sleutels). Wie D kiest, rekent 100 × 100 en vergeet dat je niet met jezelf praat en dat elk tweetal twee keer telt.
+CONTROLE 2b en 2c, doel 1, mondeling op het wisbordje: "Is een open slot met een eigen sleutel een gedeelde sleutel? Ja of nee." Goed: nee, een gedeelde sleutel hebben twee mensen allebei. En: "Zijn twee gedeelde sleutels samen een sleutelpaar? Ja of nee." Goed: nee, een sleutelpaar hoort bij één persoon.
 Heeft minder dan 80% het goed, dan tel ik de lijnen in de rij van 6 mensen nog een keer op het bord.
 -->
 
@@ -187,6 +188,7 @@ clicks: 1
 CONTROLE 3 (0:21 tot 0:23). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: A. Het slot is zoals de lijst: heen makkelijk, terug zonder het geheim heel veel werk.
 Wie B kiest, denkt dat ingewikkeld veilig is: bij Caesar (E2.2) bleek dat 25 sleutels niet genoeg waren. Veilig komt van het aantal stappen dat je nodig hebt, zoals bij de lijst: een miljoen stappen tegenover twintig. Wie C kiest, vergeet dat de meeluisteraar het slot wel ziet; dat is juist de afspraak. Wie D kiest, ziet niet dat de afspraak niet geheim hoeft te zijn.
+CONTROLE 3b, doel 2, mondeling op het wisbordje: "Een bewerking is heen én terug even lastig. Is dat een valdeur? Ja of nee." Goed: nee, bij een valdeur is heen makkelijk en terug heel moeilijk, behalve met het geheim.
 Heeft minder dan 80% het goed, dan laat ik slide 10 nog eens zien, klik 3 en klik 4 naast elkaar.
 -->
 
@@ -220,6 +222,7 @@ clicks: 1
 CONTROLE 4 (0:26 tot 0:28). Doel 3. De bordjes gaan tegelijk omhoog.
 Goed: D, hybride. Je kent de server niet (afspreken kan niet) en het bestand is groot (traag).
 Wie A kiest, let niet op de hoeveelheid. Wie B kiest, vergeet dat je met een vreemde niets kunt afspreken. Wie C kiest, vergeet de meeluisteraar van E2.1.
+CONTROLE 4b, doel 3, mondeling op het wisbordje: "Je stuurt alles met alleen een sleutelpaar. Is dat hybride? Ja of nee." Goed: nee, hybride is eerst een sleutelpaar om een sleutel af te spreken en daarna een gedeelde sleutel.
 Heeft minder dan 80% het goed, dan laat ik slide 12 zien, klik 1 en klik 2 naast elkaar, en zegt de klas het probleem van elke rij.
 -->
 

@@ -185,10 +185,12 @@ clicks: 1
 <Keuze :opties="['Een pijl van half naar open met A', 'Een pijl van leeg naar half met A', 'Een lus bij half met A', 'Niets, want er verandert niets']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 2, 2b en 2c (0:17 tot 0:18). Doel 1. Wisbordjes, tegelijk omhoog.
 Antwoord C: een lus is een overgang van een toestand naar zichzelf.
 Wie D kiest, denkt dat "geen verandering" geen pijl nodig heeft. Terug naar slide 7, klik 2: ook B in leeg is een lus.
 Wie A of B kiest, verwisselt van en naar of pakt de verkeerde rij: wijs de rij en de kolom in de tabel aan.
+CONTROLE 2b (wisbordje): "Een pijl van de ene cirkel naar een andere cirkel. Is dat een lus? Ja of nee." Goed: nee, een lus begint en eindigt bij dezelfde cirkel.
+CONTROLE 2c (wisbordje): "Is een cirkel een overgang? Ja of nee." Goed: nee, een overgang is een pijl, één vakje van de tabel.
 Minder dan 80% goed: nog één vakje samen tekenen (open, bij A).
 -->
 
@@ -249,9 +251,10 @@ clicks: 1
 <Keuze :opties="['uit', 'fel', 'zacht', 'geen pijl']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:22 tot 0:24). Doel 2, met een nieuw plaatje. Weg: uit, zacht, uit (lang), zacht, fel. Antwoord: fel.
+CONTROLE 3 en 3b (0:22 tot 0:24). Doel 2, met een nieuw plaatje. Weg: uit, zacht, uit (lang), zacht, fel. Antwoord: fel.
 Wie zacht kiest, mist de laatste kort. Wie uit kiest, leest bij zacht het label "lang" verkeerd of blijft bij de lus hangen.
 Wie "geen pijl" kiest, ziet over het hoofd dat elke toestand hier een pijl heeft voor kort en voor lang; wijs dat aan.
+CONTROLE 3b (wisbordje): "De cirkel die het meest links staat. Is dat de begintoestand? Ja of nee." Goed: nee, de pijl van nergens wijst de begintoestand aan, niet de plek.
 Minder dan 80% goed: nog één rij, nu met de vinger op het scherm.
 -->
 
@@ -326,9 +329,10 @@ clicks: 1
 <Keuze :opties="['Niets', 'Gezond: twee pijlen voor genees', 'Gewond: de pijl voor raak ontbreekt', 'Dood: de pijl voor genees ontbreekt']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:30). Doel 3. Tel per cirkel: gezond raak en genees, gewond raak en genees, dood alleen raak. Antwoord D.
+CONTROLE 4 en 4b (0:28 tot 0:30). Doel 3. Tel per cirkel: gezond raak en genees, gewond raak en genees, dood alleen raak. Antwoord D.
 Wie B kiest, telt de pijl genees van gewond naar gezond bij gezond mee: wijs alleen de pijlen aan die uit gezond vertrekken (raak en genees, elk één). Wie C kiest, ziet niet dat gewond zowel raak als genees heeft: tel per cirkel de pijlen die eruit gaan.
 Wie A kiest, vindt dat de spelfiguur toch dood blijft. Ook dan moet er een pijl zijn, anders weet de machine niet wat hij moet doen.
+CONTROLE 4b (wisbordje): "Drie toestanden en twee symbolen: is een tekening met vijf pijlen compleet? Ja of nee." Goed: nee, compleet is zes pijlen, per cirkel één per symbool.
 Minder dan 80% goed: tel samen de pijlen bij dood en daarna bij gewond.
 Ik ga alleen verder met het begeleid tekenen als dit goed gaat.
 -->
@@ -407,7 +411,7 @@ Opdracht 2 is voor vwo huiswerk.
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
-Antwoorden: 1 twee cirkels, uit (begin) en aan; pijlen met knop heen en terug; bij beide een lus met tik (doel 1). Zie de figuur in antwoorden.md.
+Antwoorden: 1 twee cirkels, uit (begin) en aan; pijlen met knop heen en terug; bij beide een lus met tik (doel 1).
 2 Twaalf (4 keer 3). Ik let op wie "een pijl per toestand" antwoordt (doel 3). 3 De pijl van nergens naar de begintoestand (doel 2: lezen begint bij de begintoestand).
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan teken ik aan het begin van de volgende les de lamp nog eens met de klas.
 -->

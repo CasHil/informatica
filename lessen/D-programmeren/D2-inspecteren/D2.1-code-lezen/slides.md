@@ -150,7 +150,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na het raadsel: de leerlingen hebben dan zelf gemerkt dat gokken op een patroon misgaat.
+DOELEN (0:10 tot 0:11). De doelen komen na het raadsel: de leerlingen hebben dan zelf gemerkt dat gokken op een patroon misgaat.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: je leest veel meer code dan je schrijft. Code van een klasgenoot, een voorbeeld van internet, je eigen programma van drie weken geleden. De rest van D2 (fouten zoeken, testen, aanpassen) begint steeds met lezen.
 -->
@@ -179,7 +179,7 @@ Klik 1: "Vraag 1: waar begint het? De regels met def slaat de computer op, hij v
 Klik 2: "Vraag 2: welke functies zijn er? korting: er gaat een prijs in, er komt een getal uit. Dat is de functiekaart uit D1.19, nu van andermans code."
 Klik 3: "toon: er gaat een bedrag in, er komt niets uit. Hij zet iets op het scherm."
 Klik 4: "Vraag 3: in welke volgorde? Regel 9, dan regel 10. Regel 10 heeft twee aanroepen. De binnenste eerst: korting, daarna toon." Uitvoer: Te betalen: 50.
-Bewust niet: ik reken de if nog niet na. Kijken is nog geen sporen.
+Niet in deze les: ik reken de if nog niet na. Kijken is nog geen sporen.
 -->
 
 ---
@@ -222,6 +222,7 @@ Wie A kiest, leest van boven naar beneden en voert de def-regels uit: terug naar
 Wie B kiest, weet dat def niet print, maar denkt dat functies vóór het hoofdprogramma draaien.
 Wie D kiest, vergeet de aanroep op regel 6: een functie kan een andere functie aanroepen.
 Heeft minder dan 80% het goed, dan wijs ik op deze slide samen met de klas de regels aan in de volgorde 8, 9, 5, 6, 2.
+CONTROLE 1b, wisbordje: "Is de regel def korting(prijs): een onderdeel van het hoofdprogramma, ja of nee?" (nee: een def slaat de functie alleen op; het hoofdprogramma zijn de regels die echt draaien).
 -->
 
 ---
@@ -350,6 +351,7 @@ CONTROLE 2 (0:25 tot 0:27), doel 2. Iedereen maakt een kleine spoortabel op het 
 Goed is B: v begint op 5. 5 is niet groter dan 5 (twee keer nee), 8 wel: n wordt 1.
 Wie C kiest, leest groter dan als groter of gelijk: de tweede 5 telt niet. Wie D kiest, telt de rondes. Wie A kiest, stopt na de eerste twee rondes of vergelijkt 8 met het verkeerde vakje.
 Heeft minder dan 80% het goed, dan vul ik de tabel voor [5, 5, 8] samen met de klas op het bord in voordat ik verder ga.
+CONTROLE 2b, wisbordje: "Is de uitvoer van f raden op het oog sporen, ja of nee?" (nee: sporen is elke ronde een regel in de spoortabel invullen).
 -->
 
 ---
@@ -410,6 +412,7 @@ Wie A kiest, herkent het patroon "kleinste zoeken" en leest wat hij verwacht: he
 Wie B kiest, ziet niet dat p elke ronde verandert: er is geen getal kleiner dan 3.
 Wie C kiest, vertelt de regels na. Dat is hoe, niet wat. Vraag: "Zou je met die zin een naam voor de functie kunnen bedenken?"
 Twee leerlingen lezen hun eigen naam voor g voor (1e), bijvoorbeeld tel_dalingen.
+CONTROLE 4b, wisbordje: "toon print een bedrag en geeft niets terug. Staat bij eruit op zijn functiekaart een getal, ja of nee?" (nee: niets; wat een functie print, komt niet terug).
 -->
 
 ---

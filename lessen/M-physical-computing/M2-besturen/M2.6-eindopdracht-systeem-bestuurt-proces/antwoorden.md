@@ -46,7 +46,7 @@ Die laatste kolom is wat "eerlijk" betekent: ook als alle eisen gehaald zijn, ka
 
 | Opdracht | Niveau |
 | --- | --- |
-| Stap 1, de toets op alle scenario's | (T1) |
+| Stap 1, voorspellen en de toets op alle scenario's | (T1) |
 | Stap 2, verbeteren | (T2) |
 | Stap 3, de eindbalans | (I) |
 | Stap 4, de proef voor de demo | (T2) |
@@ -59,6 +59,7 @@ Die laatste kolom is wat "eerlijk" betekent: ook als alle eisen gehaald zijn, ka
 | Moment | Slide | Goed | Fout betekent |
 | --- | --- | --- | --- |
 | Ophaalvraag | 2 | C (de sensor geeft opeens 0) | A: een verstoring van buiten, geen storing; B: een toegestane invoer; D: een instelling |
+| 0 (mondeling) | 4 | Nee: `RONDE = 2000` mist dag 2 | Ja: één goede dag is genoeg; wijs op de 3,9 s |
 | 1 | 9 | B (de eis en het zoekgebied bepalen) | A: wegwerpen wat werkt; C: de toets aanpassen; D: de eis verlagen om te passen |
 | 2 | 11 | D (een proef: voorspel, draai, vergelijk) | A: voorlezen; B: de besturing overslaan; C: iets nieuws bouwen |
 | 3 | 12 | A (het gebrek met eis, scenario en getal) | B: weglaten; C: vaag; D: de fout bij de toets zoeken |

@@ -207,6 +207,7 @@ Zijn doel is wel goed. Wat is het oordeel? Schrijf de letter op.
 <!--
 CONTROLE 3 (0:22 tot 0:23), doel 1. Goed: D. Twee toetsen zakken. Een goed doel maakt een truc niet eerlijk: dat is de kleine Nee-knop bij de bedtijdherinnering van Dommel (slide 4).
 Fout A of C: de leerling laat het doel de methode vrijpleiten. Ik vraag: "Zou je dit de gebruiker hardop durven zeggen?" Fout B: de leerling telt de zakkers niet; terug naar slide 11.
+Tweede vraag, op het wisbordje: "Een teller laat je echte aantal dagen zien. Overtuigen of manipuleren?" Goed: overtuigen, want geen toets zakt. Zegt iemand manipuleren, dan vraag ik: "Welke toets zakt hier?"
 Heeft minder dan 80% het goed, dan toetsen we slide 11 en de Nee-knop van Dommel samen.
 -->
 
@@ -254,6 +255,7 @@ Klik 1, ik doe: toets 1: hardop zakt ("ik laat je dom voelen als je nee zegt"). 
 Klik 2, wij doen: toets 3: nee zeggen kost schaamte: zakt. Oordeel: twee zakken, manipuleren.
 Bij klik 3 doet de klas het alleen: iedereen schrijft op het wisbordje één zin die het doel (de klant blijft) houdt en de toetsen laat slagen. Op mijn teken gaan alle bordjes tegelijk omhoog.
 Goede antwoorden: knoppen "Ja, geef korting" en "Nee, bedankt" even groot en even netjes; of een tekst zonder schaamte. Fout: "haal de pop-up weg" (doel kwijt) of "maak Nee kleiner" (toets 3 zakt nog). Bij een nieuwe truc ("de pop-up komt pas na 5 seconden") vraag ik: "Zeg het hardop. Werkt het nog?"
+Tweede vraag, op het wisbordje: "De pop-up weghalen: is dat een herontwerp, ja of nee?" Goed: nee, want het doel van Klikkoop valt weg. Zegt iemand ja, dan vraag ik: "Wat wil Klikkoop dan nog?"
 Ik tel: ongeveer 80% goede zinnen? Zo niet, opdracht 2c klassikaal op het bord.
 -->
 

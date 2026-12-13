@@ -108,7 +108,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking.
+DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: een model op papier is nog geen database. Met SQL maak je er een die vragen kan beantwoorden. Het is ook de controle op wat je in H1.4 hebt bedacht: komt dezelfde informatie uit je tabellen terug?
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en in het exit-ticket.
@@ -155,6 +155,7 @@ CONTROLE 1 (0:14 tot 0:15). Doel 1. Kolommen: klas (tekst, sleutel) en mentor (t
 Goed: C.
 Wie A kiest, vergeet de komma tussen de kolommen. Wie B kiest, vergeet het woord TABLE. Wie D kiest, zet het type vóór de naam van de kolom. Het moet eerst de naam zijn en dan het type (PRIMARY KEY volgt het type).
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, regel 2 en 3: "Naam, type. Naam, type." De klas zegt het hardop mee.
+Controle 1b, mondeling: "Is PRIMARY KEY een type, ja of nee? En TEXT?" Goed: nee, en ja. Het type zegt welke soort waarde in de kolom komt. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -177,7 +178,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: INSERT INTO met een lijst kolomm
 Klik 0, regel 1: "In welke tabel, en welke kolommen vul ik?" Klik 1, regel 2: "De waarden, in dezelfde volgorde: lid_id is 1, naam is 'Sam', klas is '4H'." Klik 2: alles.
 Ik zeg: "Tel het aantal kolommen op regel 1 en het aantal waarden op regel 2. Die moeten gelijk zijn."
 Tekst met enkele aanhalingstekens: in C5.2 zagen jullie dat al bij WHERE klas = '4H'. Het getal 1 staat zonder.
-Bewust niet erbij: meer rijen in één INSERT, UPDATE en DELETE (vwo-opdracht 6 laat UPDATE zien).
+Komt hier niet bij: meer rijen in één INSERT, UPDATE en DELETE (vwo-opdracht 6 laat UPDATE zien).
 -->
 
 ---
@@ -195,6 +196,7 @@ CONTROLE 2 (0:18 tot 0:19). Doel 2. De klas gebruikt de wisbordjes. Daarna klik 
 Goed: B.
 Wie A kiest, vergeet de aanhalingstekens om tekst. Wie C kiest, geeft twee waarden voor drie kolommen. Wie D kiest, vergeet het woord INTO.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9 en doen we de twee tellingen: "Drie kolommen, dus drie waarden."
+Controle 2b, mondeling: "Welke is een SQL-opdracht en welke een zoekopdracht: INSERT INTO leden of SELECT * FROM leden?" Goed: INSERT is een SQL-opdracht, SELECT een zoekopdracht. Een SQL-opdracht zet iets in de database, een zoekopdracht vraagt er iets uit.
 -->
 
 ---
@@ -271,7 +273,7 @@ Verbinding: dezelfde controle als in H1.4, nu met SQL, en dezelfde JOIN als in C
 Klik 0: leeg (de database met vier tabellen staat er, niet getoond). "In H1.4 vroegen jullie: kan ik bestelling 3 nog helemaal teruglezen? Nu doen we dat voor alle 10 uitleningen tegelijk."
 Klik 1: de query. De leerlingen schrijven hem niet zelf: het is een keten van JOINs zoals in C5.4, met één JOIN erbij. Ik lees hem voor: "van uitleningen, via lid_id naar leden, via klas naar klassen, via boek_id naar boeken."
 Klik 2: de uitkomst. "Tien rijen. Vergelijk met de lijst van H1.4: elke rij klopt." Ik wijs op Tim Ouwens bij nr 4 en op de mentor: Jansen, De Wit.
-Zelf zo'n query met vier tabellen bedenken hoort er bewust niet bij (de query staat op het werkblad).
+Zelf zo'n query met vier tabellen bedenken hoort er niet bij (de query staat op het werkblad).
 -->
 
 ---
@@ -302,9 +304,9 @@ Daarna zeg ik: "Vandaag controleren we dit met de query. In H1.6 zorgen we dat d
 4. Typ `@leden_rest.sql` en dan `tabellen`
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen) en 3 (leden, alleen). Computers aan.
+BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen, met een foute opdracht die ze herstellen) en 3 (leden, alleen). Computers aan.
 Regel 1 (2 minuten): bouw.py openen en starten. Wie al een bieb.db heeft, typt `nieuw`. Ik loop rond bij wie niet start.
-Regel 2 (wij doen, 2 minuten): ik typ op het scherm en zeg hardop mee, de klas typt: CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT); dan INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen'); en ('4V', 'De Wit'). Daarna `tabellen`: de klas ziet "klassen(klas TEXT (sleutel), mentor TEXT) 2 rijen".
+Regel 2 (wij doen, 3 minuten): ik typ op het scherm en zeg hardop mee, de klas typt: CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT); Dan typ ik de foute opdracht INSERT INTO klassen VALUES ('4H', Jansen); nadat de klas op een wisbordje heeft voorspeld wat de computer meldt (no such column: Jansen). De klas herstelt hem en typt dan INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen'); en ('4V', 'De Wit'). Daarna `tabellen`: de klas ziet "klassen(klas TEXT (sleutel), mentor TEXT) 2 rijen".
 Regel 3 (jij doet, 3 minuten): zelf CREATE TABLE leden en de rijen van Sam en Noor (lid_id 1 en 2). Gegevens staan op het werkblad. Krijgt iemand fouten, dan leest die de melding (slide 11).
 Regel 4: `@leden_rest.sql` voegt de andere drie leden toe. `tabellen` toont: leden met 5 rijen. Ter controle steekt de hand op wie 5 rijen heeft.
 Is minder dan 80% van de leerlingen na 3 minuten bij regel 4? Dan laat ik regel 3 met de klas afmaken en kort ik het zelfstandig werken in.

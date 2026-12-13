@@ -98,7 +98,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de getallenlijn: de leerlingen hebben dan zelf gevonden dat de fout op de grens zat.
+DOELEN (0:11 tot 0:12). De doelen komen na de getallenlijn: de leerlingen hebben dan zelf gevonden dat de fout op de grens zat.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een programma dat bij jouw ene voorbeeld werkt, is nog niet goed. Wie zijn tests slim kiest, vindt met acht tests meer fouten dan met tachtig willekeurige. En tests die je bewaart, kun je na elke verandering opnieuw uitvoeren.
 -->
@@ -119,7 +119,7 @@ Een testgeval is één invoer met de uitkomst die je verwacht. Dat ken je uit D1
 Gewoon: uit elk stuk van de getallenlijn één. Rand: bij elke grens twee, de waarde waar het omslaat en de buur aan de andere kant. Ongeldig: wat de eis verbiedt.
 "Hoeveel grenzen heeft oordeel?" Drie: bij 1, bij 5,5 en bij 10. Dat geeft zes randgevallen.
 In D1.23 was een randgeval "de gekste invoer die je kunt bedenken": een lege lijst, een naam die niet voorkomt. Vandaag wordt dat preciezer: de rand is de plek waar de uitkomst omslaat.
-Bewust niet in de uitleg: tekst waar een getal hoort ("vijf"). Dat is ook ongeldige invoer; hoe je die opvangt, staat in opdracht 5 van het werkblad.
+Niet in de uitleg: tekst waar een getal hoort ("vijf"). Dat is ook ongeldige invoer; hoe je die opvangt, staat in opdracht 5 van het werkblad.
 -->
 
 ---
@@ -192,6 +192,7 @@ Goed is D: de eis zegt wat eruit moet komen. De code zegt alleen wat eruit komt.
 Wie B kiest, test het programma met zichzelf: dan klopt elke test, ook met een fout erin. Wie A kiest, doet bijna hetzelfde: wie de code naleest, neemt de fout van de schrijver over.
 Vervolgvraag mondeling: "De test bij 65 klopt niet. Wat kan er dan fout zijn?" De functie, of mijn verwachting. Eerst de eis nog eens lezen.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 4 en 5 opnieuw.
+CONTROLE 2b, wisbordje: "oordeel(5.5), maar je weet niet wat eruit moet komen. Is dat een testgeval, ja of nee?" (nee: een testgeval is een invoer met de uitkomst die de eis geeft).
 -->
 
 ---
@@ -238,7 +239,7 @@ Vóór klik 1: "Regel 11 en 12 kloppen volgens mijn tabel. Wat gebeurt er bij re
 Dit is een melding van de soort uitvoeringsfout (D2.2), maar ik heb hem zelf besteld.
 Klik 2: "Ik herstel de functie en voer opnieuw uit. Nu komen alle drie de regels voorbij en zie ik alleen mijn eigen print." Zonder die print zie je bij succes helemaal niets.
 Het voordeel boven de tabel: deze tests bewaar ik, en na elke verandering voer ik ze in één keer opnieuw uit. In het practicum (D1.24) deed je na een uitbreiding alle tests met de hand opnieuw; dit is hetzelfde, maar de computer doet het.
-Bewust niet: een tekst achter de assert, testbibliotheken zoals pytest, en tests in een apart bestand.
+Niet in deze les: een tekst achter de assert, testbibliotheken zoals pytest, en tests in een apart bestand.
 -->
 
 ---
@@ -264,6 +265,7 @@ Goed is A: helft(8) is 4, de eerste bewering is waar en er gebeurt niets. helft(
 Wie B kiest, denkt dat assert nooit stopt. Wie C kiest, denkt dat assert de uitkomst print: assert print niets. Wie D kiest, denkt dat elke assert stopt, of rekent 8 // 2 verkeerd uit.
 Vervolgvraag mondeling: "Komt Klaar nog op het scherm?" Nee: na een assert die niet klopt, stopt het programma.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en de drie asserts daar hardop één voor één uitvoeren.
+CONTROLE 3b, wisbordje: "Is print(tarief(65)) een assert, ja of nee?" (nee: een print laat iets zien, een assert beweert dat iets waar is en stopt als het niet zo is).
 -->
 
 ---

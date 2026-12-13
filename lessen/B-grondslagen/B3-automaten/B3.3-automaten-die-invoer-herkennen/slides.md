@@ -206,9 +206,10 @@ clicks: 1
 <Keuze :opties="['Afgewezen: hij eindigt in oneven', 'Geaccepteerd: hij komt langs even', 'Geaccepteerd: hij begint in even', 'Hij zit vast']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:19 tot 0:21). Doel 1. Weg: a (oneven), b, b (oneven), a (even), a (oneven), b (oneven). Drie a's, dus afgewezen.
+CONTROLE 1 en 1b (0:19 tot 0:21). Doel 1. Weg: a (oneven), b, b (oneven), a (even), a (oneven), b (oneven). Drie a's, dus afgewezen.
 Wie B kiest, kijkt of hij tussendoor in even is: dat telt niet, alleen het eind. Wie C kiest, verwart begin en eind.
 Wie D kiest, ziet over het hoofd dat er in elke toestand een pijl is voor a en voor b.
+CONTROLE 1b (wisbordje): "Je komt tijdens het woord langs een eindtoestand, maar eindigt in een andere toestand. Accepteert hij het woord? Ja of nee." Goed: nee, alleen waar je eindigt telt, niet waar je langskomt.
 Minder dan 80% goed: nog een woord, nu in tweetallen, met de vinger.
 -->
 
@@ -251,9 +252,10 @@ clicks: 1
 <Keuze :opties="['Een even aantal a\'s', 'Woorden die op a eindigen', 'Een oneven aantal a\'s', 'Alle woorden']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:26). Doel 2. Ik verwijs naar het plaatje van slide 10, klik 1: de ring staat om oneven.
+CONTROLE 2 en 2b (0:24 tot 0:26). Doel 2. Ik verwijs naar het plaatje van slide 10, klik 1: de ring staat om oneven.
 Wie A kiest, kijkt naar de oude eindtoestand. Wie B kiest, denkt dat de laatste letter telt; vraag: "Waarom accepteert hij ab wel?" (ab heeft één a, een oneven aantal, maar eindigt op b).
 Wie D kiest, ziet niet dat de ring maar om één toestand zit.
+CONTROLE 2b (wisbordje): "Ring om oneven. Accepteert hij het lege woord? Ja of nee." Goed: nee, bij het lege woord blijf je in de begintoestand, en die heeft hier geen ring.
 Minder dan 80% goed: terug naar slide 10 en vijf woorden samen doen.
 -->
 
@@ -310,8 +312,9 @@ clicks: 1
 <Keuze :opties="['nul', 'een', 'meer', 'nul en meer']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:32 tot 0:34). Doel 3, zonder mijn hulp. De toestanden tellen de a's: nul, één, meer dan één. Woorden met precies één a eindigen in de toestand een.
+CONTROLE 3 en 3b (0:32 tot 0:34). Doel 3, zonder mijn hulp. De toestanden tellen de a's: nul, één, meer dan één. Woorden met precies één a eindigen in de toestand een.
 Wie A kiest, wil "geen a". Wie C kiest, wil "minstens twee a's". Wie D kiest, accepteert dan ook woorden als aa (twee a's, toestand meer), en die hebben niet precies één a.
+CONTROLE 3b (wisbordje): "Is een toestand een eindtoestand omdat je er tijdens het woord langs komt? Ja of nee." Goed: nee, een eindtoestand heeft een ring, en alleen het eind van het woord telt.
 Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eerst opdracht 1e klassikaal.
 -->
 

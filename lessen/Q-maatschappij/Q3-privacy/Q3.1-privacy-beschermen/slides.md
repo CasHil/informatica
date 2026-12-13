@@ -44,7 +44,7 @@ layout: default
 - Dan: onderzoeken of hij werkt
 
 <!--
-OVERZICHT van de unit (0:03). Dit is de voorstructurering, ongeveer een halve minuut. Ik lees de drie punten voor en zeg: "Vandaag kijken we wat je kunt doen tegen een lek en wat elke maatregel niet doet. Volgende les onderzoeken we of zo'n maatregel echt werkt."
+OVERZICHT van de unit (0:03). Dit duurt ongeveer een halve minuut. Ik lees de drie punten voor en zeg: "Vandaag kijken we wat je kunt doen tegen een lek en wat elke maatregel niet doet. Volgende les onderzoeken we of zo'n maatregel echt werkt."
 -->
 
 ---
@@ -167,6 +167,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 1 (0:14 tot 0:16), doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed is B: een regel verplicht de organisatie, met een boete. Wie A kiest, denkt dat alles met computers techniek is: hier is het een regel. Wie C kiest, denkt aan "mensen doen het": de club móét, dat is geen keuze. Wie D kiest, mist de vraag "wie voert het uit".
+Mondeling erachteraan: "De ledenlijst lekt via de groepsapp. Is dat een maatregel? Ja of nee?" Goed: nee, het lek is het probleem en een maatregel maakt het moeilijker. Wie ja zegt, ziet het probleem als een oplossing.
 Heeft minder dan 80% het goed, dan doe ik slide 8 opnieuw: bij elke rij vraag ik "Wie voert het uit?" en ik geef een nieuw voorbeeld: "De app versleutelt je bericht" (technisch).
 -->
 

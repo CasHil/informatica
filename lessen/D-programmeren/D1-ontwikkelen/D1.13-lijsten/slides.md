@@ -14,7 +14,7 @@ Lijsten
 <!--
 VOORAF. Les D1.13. Vorige les: wat een functie wel en niet kan zien (D1.12). Volgende les: door een lijst lopen (D1.14).
 Klaarleggen: wisbordjes en stiften, werkblad D1.13 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
-Uit D1.12, alleen als het daar nodig bleek: veel briefjes met 100 bij vraag 1 van het exit-ticket, dan begin ik met dat programma en de twee kaders op het bord (3 minuten, zie het lesplan). Is de vwo-instructie van D1.12 vervallen, dan zet ik het deck van D1.12 klaar op slide 17 voor het zelfstandig werken.
+Uit D1.12, alleen als het daar nodig bleek: veel briefjes met 100 bij vraag 1 van het exit-ticket, dan begin ik met dat programma en de twee kaders op het bord (3 minuten, zie het lesplan). Is de vwo-instructie van D1.12 vervallen, dan zet ik de dia's van D1.12 klaar op slide 17 voor het zelfstandig werken.
 -->
 
 ---
@@ -109,7 +109,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: de klas heeft "naam plus nummer" dan zelf bedacht.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de klas heeft "naam plus nummer" dan zelf bedacht.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna alle gegevens komen in rijen. De cijfers van een klas, de berichten in een chat, de nummers in een afspeellijst. Met een lijst bewaar je ze onder één naam, en met een index pak je er precies één uit.
 -->
@@ -142,7 +142,7 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:16). Eén nieuw idee: de in
 Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Bij elke regel met haken dezelfde twee vragen: "Hoeveel stappen opzij?" "Wat zit daar?"
 Voor klik 2: "Welk vakje is cijfers[0]?" Voor klik 3 zegt de klas het antwoord hardop. Voor klik 5: "Wat rekent de computer eerst uit?"
 Na klik 5: de indexen onder de vakjes zijn 0 1 2 3 4. Dat is precies range(5) van de ophaalvraag (verbinding met D1.8). De klas let op het aantal stappen; een leerling verklaart waarom cijfers[0] het eerste element is.
-Bewust nog niet: negatieve indexen en stukken uit een lijst.
+Nog niet: negatieve indexen en stukken uit een lijst.
 -->
 
 ---
@@ -163,6 +163,7 @@ CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog.
 Goed is B: index 2 is twee stappen vanaf het begin. kat is 0, hond is 1, vis is 2. In een lijst mag ook tekst zitten.
 Wie A kiest, telt vanaf 1. Dat is de fout die ik hier wil vangen. Wie C kiest, telt vanaf 1 en schuift daarna nog twee op, of gokt het eind. Wie D kiest, leest de 2 als een aantal: de eerste twee.
 Heeft minder dan 80% het goed, dan zet ik vier leerlingen voor de klas als lijst. Ik wijs de eerste aan: "Hoeveel stappen vanaf het begin?" Nul.
+CONTROLE 1b, wisbordje: "`cijfer1`, `cijfer2` en `cijfer3`: is dat een lijst, ja of nee?" (nee: drie losse variabelen met elk een eigen naam). CONTROLE 1c, wisbordje: "Is de hele lijst `[7, 5, 8]` een element van die lijst, ja of nee?" (nee: een element is één waarde in de lijst).
 -->
 
 ---
@@ -270,7 +271,7 @@ Nieuw is ook de schrijfwijze met de punt. Ik zeg het voor als een zin: "scores, 
 De klas voorspelt waar het nieuwe vakje komt en een leerling verklaart waarom daar.
 Voor klik 2: "Hoe lang is de lege lijst?" 0. Voor klik 3: "Waar komt de 30, en welke index krijgt hij?"
 Na klik 5: zo bouw je een lijst op als je vooraf niet weet wat erin komt, bijvoorbeeld met input in een lus (opdracht 4).
-Bewust nog niet: elementen weghalen of ertussen zetten, sorteren. Wie vraagt of scores[0] = 12 ook werkt bij een lege lijst: probeer het straks uit. Het geeft een IndexError, want vakje 0 bestaat nog niet.
+Nog niet: elementen weghalen of ertussen zetten, sorteren. Wie vraagt of scores[0] = 12 ook werkt bij een lege lijst: probeer het straks uit. Het geeft een IndexError, want vakje 0 bestaat nog niet.
 -->
 
 ---

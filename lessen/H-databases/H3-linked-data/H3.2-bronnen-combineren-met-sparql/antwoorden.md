@@ -14,7 +14,7 @@ Volgorde van de rijen in een uitkomst mag verschillen; kijk naar de inhoud. Alle
 
 **a.** `?club ex:ligtIn ex:houten .` (uitkomst: zwaluwen)
 
-**b.** `?club ex:ligtIn ex:houten .` en `?leerling ex:speeltBij ?club .` (uitkomst: leerling31)
+**b.** `?club ex:ligtIn ex:houten .` en `?leerling ex:speeltBij ?club .` (uitkomst: leerling31). Het patroon van a blijft staan; er komt er één bij.
 
 **c.** `?club ex:ligtIn ex:zwolle .`, `?leerling ex:speeltBij ?club .` en `?leerling ex:naam ?naam .` (uitkomst: "Mees")
 

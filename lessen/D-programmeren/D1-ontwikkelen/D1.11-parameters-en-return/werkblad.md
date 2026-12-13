@@ -34,7 +34,7 @@ def plus_drie(getal):
 | `plus_drie(10)` | |
 | `plus_drie(4) * 2` | |
 
-**b.** Schrijf een functie `kwadraat(x)` die `x` keer `x` teruggeeft.
+**b.** Pas de functie uit a aan tot `kwadraat(x)`. Die geeft `x` keer `x` terug. Schrijf de nieuwe functie op.
 
 ```python
 def ..........................
@@ -43,7 +43,12 @@ def ..........................
 
 **c.** Wat print `print(kwadraat(3) + kwadraat(4))`? ..........
 
-**d.** Schrijf een functie `gemiddelde(a, b)` die het gemiddelde van twee getallen teruggeeft.
+**d.** Pas deze functie aan tot `gemiddelde(a, b)`. Die geeft het gemiddelde van twee getallen terug. Schrijf de nieuwe functie op.
+
+```python
+def som(a, b):
+    return a + b
+```
 
 ```python
 def ..........................

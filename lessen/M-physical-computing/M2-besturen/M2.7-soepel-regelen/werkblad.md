@@ -26,7 +26,7 @@ KP is 40. Rij a is al ingevuld. Vul rij b tot en met e in.
 
 Open `materiaal/regelaar.py` in Thonny of een andere editor. Bovenaan staat `KP = 40`. Het programma tekent de kamer eerst met een aan/uit-regeling en daarna met jouw regelaar. Bij elk plaatje staan vier getallen.
 
-**a.** Zet `KP` op 10, 100 en 400 en draai het programma telkens. Vul de tabel in met de getallen onder het tweede plaatje (na `--- proportioneel`).
+**a.** Zet `KP` op 10, 100 en 400 en draai het programma telkens. Schrijf eerst op welke KP volgens jou de kleinste afwijking na 60 minuten geeft: ........ Draai dan en vul de tabel in met de getallen onder het tweede plaatje (na `--- proportioneel`).
 
 | KP | hoogste temperatuur | laagste na minuut 20 | afwijking na 60 minuten |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Open `materiaal/regelaar.py` in Thonny of een andere editor. Bovenaan staat `KP 
 | 100 | | | |
 | 400 | | | |
 
-**b.** Welke KP geeft de kleinste afwijking na 60 minuten? ........
+**b.** Welke KP geeft de kleinste afwijking na 60 minuten, en klopte je voorspelling? ........
 
 **c.** Welke KP schiet het verst door het doel heen? ........
 

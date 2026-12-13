@@ -126,4 +126,4 @@ def stap(a):
 dis.dis(stap)
 ```
 
-**b.** Maak een bestand met `print("een")`, `print("twee")` en `print("drie"`. Voer het uit. Maak van de laatste regel `pritn("drie")` en voer het opnieuw uit. Wat zie je de eerste en de tweede keer?
+**b.** Maak een bestand met `print("een")`, `print("twee")` en `print("drie"`. Schrijf eerst je voorspelling op: wat zie je als je het uitvoert? Voer het daarna uit. Maak van de laatste regel `pritn("drie")` en voer het opnieuw uit. Wat zie je nu?

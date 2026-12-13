@@ -84,6 +84,7 @@ build: words
 ONTDEKKEN (0:11). De ontdekking in één zin. CSV is een tabel (C5.1): rijen en kolommen, één waarde per cel. JSON en XML mogen in een ding weer een lijst of een ander ding zetten.
 Een leerling zegt na in eigen woorden: "In CSV moet Sam bij elk cijfer opnieuw staan; in JSON zit de lijst in Sam."
 Dit is ook waarom een database tabellen koppelt met sleutels (C5.1 en C5.4): een tabel is plat.
+CONTROLE 0 op het wisbordje: "Is Sam met een lijst cijfers erin plat, ja of nee?" Goed: nee, in een plat bestand heeft elke cel één waarde. Wie ja zegt, denkt dat een lijst in een cel past.
 -->
 
 ---
@@ -101,10 +102,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Ze staan bewust na het raadsel met de drie bestanden.
+DOELEN (0:11 tot 0:12). Ze staan na het raadsel met de drie bestanden.
 Waarom dit ertoe doet: gegevens zitten niet altijd in een database. Ze reizen als bestand: een export uit een spreadsheet, een antwoord van een website, een instellingenbestand. Wie ze kan lezen, kan ze gebruiken.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
-Doel 2 gaat over lezen met Python, doel 3 over kiezen. Bewust niet: XML lezen met Python (vwo, in het werkblad), schrijven van JSON en CSV (extra).
+Doel 2 gaat over lezen met Python, doel 3 over kiezen. Niet in deze les: XML lezen met Python (vwo, in het werkblad), schrijven van JSON en CSV (extra).
 -->
 
 ---
@@ -145,7 +146,7 @@ Klik 6: "Dit gaat acht keer. Kijk naar de aanhalingstekens: ook het nummer 1 is 
 Klik 7: "Index 1 is Noor. Sleutel woonplaats. Utrecht."
 Ik loop de code regel voor regel na en zeg de waarden hardop. Wie afhaakt, ziet eerst de dictionaries van D1.16 terug.
 Verbinding: de dictionary uit D1.16 is wat DictReader van elke regel maakt.
-Bewust niet: delimiter, csv.reader (lijsten zonder sleutels), schrijven.
+Niet in deze les: delimiter, csv.reader (lijsten zonder sleutels), schrijven.
 -->
 
 ---
@@ -168,6 +169,7 @@ Wie A kiest, ziet niet dat een CSV-waarde tekst is. Terug naar klik 6 van de vor
 Wie B kiest, denkt aan "1" en "1" aan elkaar plakken; dat gebeurt met + tussen twee teksten, niet tussen een tekst en een getal.
 Wie D kiest, denkt dat er niets verandert. Vraag: "Welk type is het getal in het bestand?"
 Minder dan 80% goed: input uit D1.3 erbij halen: input geeft ook altijd tekst en je moet int() gebruiken.
+CONTROLE 1b op het wisbordje: "Is {"voornaam": "Sam", "cijfers": [6.5, 7.0]} een regel uit een CSV-bestand, ja of nee?" Goed: nee, dat is JSON, met een lijst in een dictionary. Wie ja zegt, kent de vormen niet uit elkaar.
 -->
 
 ---
@@ -217,6 +219,7 @@ Goed: D (Engels). Index 2 is Daan, index 1 is zijn tweede cijfer: Engels, 6.0, e
 Wie A kiest, telt vanaf 1 of pakt het eerste cijfer (4.5, Wiskunde). Wie B kiest, pakt het derde cijfer.
 Wie C kiest, pakt de sleutel cijfer in plaats van vak: de leerling leest de laatste stap niet.
 Minder dan 80% goed: het pad hardop op het bord: [2] is Daan, ["cijfers"] is de lijst, [1] is het tweede cijfer, ["vak"] is het vak.
+CONTROLE 2b op het wisbordje: "Past een leerling met een lijst cijfers erin in JSON, ja of nee?" Goed: ja, een lijst mag in een dictionary staan. Wie nee zegt, ziet JSON als een tabel.
 -->
 
 ---
@@ -286,7 +289,7 @@ UITLEG stap 4 (0:24 tot 0:26). Eén nieuw idee: je kiest een vorm op grond van d
 Grootte: dezelfde acht leerlingen, de bestanden staan in de map. CSV is klein omdat de kolomnamen één keer staan. XML is groot omdat elke waarde een begin- en eindtag heeft (zie klik 2 van het raadsel).
 Typen: CSV en XML bewaren alles als tekst; JSON kent getallen, tekst, lijsten en ja/nee. Daarom geeft json.load meteen 8.5 en csv geen getal.
 Past bij: een spreadsheet leest CSV in rijen en kolommen (bij Nederlandse Excel-instellingen direct bij een puntkomma; een komma-CSV via Gegevens > Uit tekst/CSV); JSON stuurt een app en een server naar elkaar; XML staat in documenten en standaarden, bijvoorbeeld SVG-plaatjes en RSS-feeds. Dit is een vuistregel, geen wet: veel programma's lezen meerdere vormen. Bron: W3C, Scalable Vector Graphics (SVG) 2 (w3.org); RSS Advisory Board, RSS 2.0 Specification (rssboard.org).
-Bewust niet: databases tegenover bestanden vergelijken (de klas weet het uit C5.1: een database koppelt tabellen met sleutels); andere vormen zoals YAML.
+Niet in deze les: databases tegenover bestanden vergelijken (de klas weet het uit C5.1: een database koppelt tabellen met sleutels); andere vormen zoals YAML.
 -->
 
 ---
@@ -329,7 +332,7 @@ print(totaal)
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:33). Werkblad opdracht 2. Computers aan, map met de bestanden.
 2a ik doe (2 minuten): leerlingen.csv lezen en alle voornamen printen. Ik schrijf het programma van slide 7 op, met print(rij["voornaam"]) in de lus. Uitvoer: acht namen, Sam tot Fenna.
-2b wij doen (2 minuten): cijfers.json: alle cijfers van Noor printen. De klas zegt de regels voor: leerlingen[1]["cijfers"], dan een lus. Uitvoer: 8.5, 9.0, 7.5, 8.5.
+2b wij doen (2 minuten): cijfers.json: alle cijfers van Noor printen. Help wie twijfelt met een vraag: "Wat weet je nu al?" De klas zegt de regels voor: leerlingen[1]["cijfers"], dan een lus. Uitvoer: 8.5, 9.0, 7.5, 8.5.
 2c jij doet (2 minuten): dit programma op papier, 2 minuten. Dan op het wisbordje, dan klikken.
 Goed: C (39.5). Zes cijfers voor Engels: 7.0 + 9.0 + 6.0 + 5.5 + 8.0 + 4.0. float() maakt van de tekst een getal; zonder float zou + een fout geven.
 Wie 6 kiest, telt de cijfers voor Engels (6 stuks) in plaats van op te tellen. Wie 7.0 kiest, pakt alleen het eerste Engelse cijfer. Wie D kiest, denkt dat float niet mag: dat mag wel, en het is nodig.

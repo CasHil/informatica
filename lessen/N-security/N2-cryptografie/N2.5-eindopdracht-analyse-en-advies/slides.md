@@ -12,7 +12,7 @@ layout: cover
 Eindopdracht: analyse en advies voor een toepassing
 
 <!--
-Les N2.5, de eindopdracht die het thema Security afsluit. Vorige les: N2.4 (organisatie). Dit is een practicumles: de tijdsverdeling wijkt af van het lesmodel (zie lesplan).
+Les N2.5, de eindopdracht die het thema Security afsluit. Vorige les: N2.4 (organisatie). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
 Ik leg klaar: werkblad N2.5 met de scenariokaarten, wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, exit-tickets.
 -->
 
@@ -42,7 +42,7 @@ build: lines
 Welke zwakke plek is het grootste risico?
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Fietsdeel is een app die voor deze les is bedacht: je opent een fiets met je telefoon, betaalt via een betaaldienst, en vier medewerkers gebruiken een beheerportaal. De server staat bij een hostingbedrijf.
+ONTDEKKEN (0:03 tot 0:05). Fietsdeel bestaat niet echt. Het is een app waarmee je een fiets opent met je telefoon en betaalt via een betaaldienst; vier medewerkers gebruiken een beheerportaal. De server staat bij een hostingbedrijf.
 Ik zeg: "Ik laat zo zes zwakke plekken zien. Geef elke plek een soort en een score. Na de zesde voorspel je: welke soort staat bovenaan en waar staat de versleuteling? Schrijf het op." Dit is voorspellen. Er wordt niets aangevallen: het is een denkoefening op papier.
 -->
 
@@ -75,6 +75,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin. Een goed advies begint niet bij de techniek maar bij de hoogste score, en kiest dan de techniek of regel die daar past. Een leerling zegt: "Dus je kiest eerst wat het grootst is."
+Nieuw geval om af te sluiten: "Een kantine laat alle medewerkers overal hetzelfde wachtwoord gebruiken. Welke soort kwetsbaarheid is dat, en lost versleuteling dat op?" Mens; nee, het wachtwoord zelf is het gat.
 -->
 
 ---
@@ -124,7 +125,7 @@ Afspraken: "Het advies lever je in op de afgesproken plek. Wat je van anderen of
 
 <!--
 RUBRIC (0:12 tot 0:14). Totaal 100. Elk onderdeel heeft vier niveaus (0 tot 3); op het werkblad staat wat niveau 2 betekent. Ik loop niet alles langs: "Kijk naar de drie zwaarste: risicoanalyse, technische en organisatorische maatregelen."
-Het cijfer is 1 + 9 × (punten : 100). Het volledige model staat in het antwoordenbestand.
+Het cijfer is 1 + 9 × (punten : 100). Het volledige model heb ik bij me; wie het wil zien, vraagt erom.
 -->
 
 ---
@@ -169,6 +170,7 @@ Klik 2: "Technische maatregel: een passkey, uit N2.3. De server bewaart alleen h
 Klik 3: "Organisatorische maatregel, uit N2.4: minste rechten. Een beheerder krijgt alleen de rechten die hij nodig heeft, en elk kwartaal kijkt de eigenaar na wie nog rechten heeft. De grens: mensen omzeilen een regel die lastig is."
 Klik 4: "Restrisico: wat blijft er? Een beheerder met te veel rechten tijdelijk, of een kwijtgeraakte telefoon. Kans 1, gevolg 2, score 2: laag. Van de vier keuzes uit N1.5 was dit verkleinen, en wat overblijft accepteer ik, met een reden: het risico is laag. Het kost 50 euro per maand en een extra handeling bij het inloggen: dat noem ik, zodat Fietsdeel kan kiezen."
 Ik schrijf de rij bij elke klik in de tabel van het werkblad; de leerlingen zien mijn voorbeeld erbij.
+Wij doen, een nieuw geval: plek 4. "De server valt uit en de back-up laat zich niet terugzetten. Welke soort is dit, welke score, en welke organisatorische maatregel past?" Organisatie; kans 2, gevolg 3, score 6; een herstelproef elk half jaar, met als grens een ramp die het draaiboek niet noemt.
 -->
 
 ---
@@ -184,6 +186,7 @@ CONTROLE 2 (0:17 tot 0:18). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: C. Het hoogste niveau heeft een technische én een organisatorische maatregel, gekoppeld aan het risico, met een grens.
 Wie A kiest, noemt alleen een naam (niveau 1). Wie B kiest, noemt een maatregel zonder koppeling aan het risico. Wie D kiest, geeft geen keuze.
 Bij een fout antwoord laat ik de klas de rubric op het werkblad openslaan: maatregelen, niveau 1 tegenover niveau 3.
+CONTROLE 2b (mondeling, bordjes ja of nee): "Een passkey kost 50 euro per maand. Is dat de grens van de passkey?" Goed: nee. De grens is de aanval die nog doorkomt, zoals een kwijtgeraakte telefoon; kosten zijn een nadeel. Wie ja zegt, verwart grens met nadeel: ik vraag "welke aanval komt er nog doorheen?"
 -->
 
 ---

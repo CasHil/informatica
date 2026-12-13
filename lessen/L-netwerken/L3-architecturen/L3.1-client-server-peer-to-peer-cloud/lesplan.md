@@ -12,7 +12,7 @@
 | **Volgende les** | L4.1 Afluisteren, vervalsen en platleggen |
 | **Voorkennis** | client en server, verzoek en antwoord (E1.8); een pakketje reist via tussenstations (E1.6, E1.7); een protocol als afspraak over formaat en volgorde (L1.1); de poort die een programma kiest (L1.2); bevestiging en time-out (L1.3); een volle rij en capaciteit (L1.4); het adres dat een peer van de ander moet kennen (L2.1); een naam omzetten in een adres met een resolver (L2.2); de eigenschap beschikbaarheid en de bedreiging overbelasting (E2.1); dictionary (D1.16, alleen opdracht 6) |
 
-**Waar deze les op voortbouwt.** Client en server kent de klas uit E1.8. Noem steeds in één zin wat L1 en L2 erbij gaven: de resolver uit L2.2 is server voor je telefoon en client voor de wortelserver (een rol hoort bij een gesprek), de 20 verzoeken bij de server zijn de volle rij van L1.4, en een server is een programma dat op een poort wacht (L1.2). Bewust weg: hoe peers elkaar vinden, welke kopie klopt (L3.2, vwo), loadbalancing en namen van aanbieders.
+**Waar deze les op voortbouwt.** Client en server kent de klas uit E1.8. Noem steeds in één zin wat L1 en L2 erbij gaven: de resolver uit L2.2 is server voor je telefoon en client voor de wortelserver (een rol hoort bij een gesprek), de 20 verzoeken bij de server zijn de volle rij van L1.4, en een server is een programma dat op een poort wacht (L1.2). Niet in deze les: hoe peers elkaar vinden, welke kopie klopt (L3.2, vwo), loadbalancing en namen van aanbieders.
 
 ## Leerdoelen
 
@@ -67,10 +67,10 @@ Minder dan 80% goed? Herhaal verzoek en antwoord uit E1.8 in één minuut. Vraag
 **Slide 4 tot en met 6, 8 minuten.** Zeg tot slide 7 niets over client, server of peer.
 
 1. **Slide 4, 3 minuten.** Teken zes blokjes op het bord met de foto's A tot en met D. Tweetallen tekenen waar ze de foto's bewaren en wie aan wie vraagt. Laat één tekening zien met alles bij één computer en één met een stuk bij iedereen.
-2. **Slide 5, 5 minuten.** De demo `FotoNet`, in het venster dat de klas ziet. Bij "Alles op één computer" voorspelt de klas hoeveel computers foto's missen als de server uitvalt (5 van 5); de server krijgt 20 verzoeken, de volle rij van L1.4. Bij "Elk een stuk" zet je één computer uit: iedereen kan nog alles krijgen. Vraag dan welke twee computers samen een foto laten verdwijnen (1 en 4, 1 en 6, 2 en 5, 3 en 6).
-3. **Slide 6.** "Eén computer met alles is een zwakke schakel." Laat een leerling het voordeel van de andere indeling noemen, en een nadeel: je moet zoeken wie foto B heeft.
+2. **Slide 5, 5 minuten.** De demo met de zes computers, in het venster dat de klas ziet. Bij "Alles op één computer" voorspelt de klas hoeveel computers foto's missen als de server uitvalt (5 van 5); de server krijgt 20 verzoeken, de volle rij van L1.4. Bij "Elk een stuk" zet je één computer uit: iedereen kan nog alles krijgen. Vraag dan welke twee computers samen een foto laten verdwijnen (1 en 4, 1 en 6, 2 en 5, 3 en 6).
+3. **Slide 6.** "Eén computer met alles is een zwakke schakel." Laat een leerling het voordeel van de andere indeling noemen, en een nadeel: je moet zoeken wie foto B heeft. Vraag op het wisbordje: "Een van de vijf computers die foto's vraagt, valt uit. Is die de zwakke schakel, ja of nee?" Goed: nee, de server is het (controle 1a).
 
-**Slide 13.** De demo `CloudSchaal`: de klas let op de gele balk (te druk) en het aantal servers. Laat iemand uitleggen wat een huurder kan dat een koper niet kan.
+**Slide 13.** De demo met de servers: de klas let op de gele balk (te druk) en het aantal servers. Laat iemand uitleggen wat een huurder kan dat een koper niet kan.
 
 ## Voordoen (hardop denken)
 
@@ -91,13 +91,17 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Sam opent een site: wat is zijn telefoon? | C (client) | voorkennis | Verzoek en antwoord uit E1.8 |
+| 1a | 6 | Een van de computers die foto's vraagt, valt uit. Is die de zwakke schakel? (ja of nee) | Nee | 2 | Slide 5, ronde 1: wie missen er foto's als de server uitvalt? |
 | 2 | 9 | De server van school valt uit: wat gebeurt er? | D (niemand kan er nog bij) | 2 | Slide 5, ronde 1 opnieuw |
+| 2b | 9 | Is een server een soort apparaat, zoals een grote kast? (ja of nee) | Nee | 1 | Zeg: een server is een rol; elke computer die antwoordt, is server |
 | 3 | 11 | Welk systeem is peer-to-peer? | A (bestanden delen met elkaars computer) | 1 | Slide 8 en 10 naast elkaar |
 | 4 | 15 | Een school zet het rooster in de cloud: wat klopt? | B (gegevens op servers van de aanbieder) | 3 | Slide 13: wie bezit de servers? |
 | 5 | 16 | Twee telefoons sturen rechtstreeks een foto: welke vorm? | C (peer-to-peer) | 1 | Rij e en f van opdracht 1 samen doen |
 
 Wat foute antwoorden betekenen:
 
+- Moment 1a, ja: noemt elke computer die uitvalt een zwakke schakel.
+- Moment 2b, ja: ziet een server als soort apparaat in plaats van als rol.
 - Moment 2: A of B ziet uitval als iets van één persoon. C denkt dat er altijd kopieën zijn; die bestaan alleen als iemand ze maakt.
 - Moment 3: B, C of D ziet veel gebruikers en denkt aan peers. Vraag: "Waar staan de gegevens?"
 - Moment 4: A verwart de cloud met een eigen server, C leest "cloud" als "zonder server", D verwart veel computers met peer-to-peer.
@@ -135,7 +139,7 @@ Vraag bij opdracht 2 "Hoe controleer je dat?" en bij 3a en 4 "Wat is je volgende
 3. Is de mail van school client-server of peer-to-peer? Waarom? (doel 1; goed: client-server, de mail staat op de server)
 4. Wat snap je nog niet helemaal?
 
-Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één minuut `FotoNet`: zet één computer uit en laat de klas voorspellen.
+Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één minuut van de demo op slide 5: zet één computer uit en laat de klas voorspellen.
 
 **Slide 19.** "Als jij een ander wilt dwarszitten, welke computer kies je?" Dat pakt L4.1 op. Vwo doet eerst L3.2, met opdracht 4d als aanloop.
 
@@ -166,10 +170,9 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L3.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine.
 - Computers met Python voor opdracht 6; de code draait op elke Python 3.
-- Slide 5 en 10 gebruiken `FotoNet`; dat hangt niet aan het kliknummer, dus bedien het in het venster dat de klas ziet. Slide 13 gebruikt `CloudSchaal`; vooruit, terug en springen geven daar hetzelfde beeld.
+- Slide 5 en 10 zijn interactief: bedien ze in het venster dat de klas ziet. Slide 13 klik je gewoon door; terugklikken werkt.
 - De omschrijving van de cloud en de drie niveaus van opdracht 5 komen uit NIST, *The NIST Definition of Cloud Computing*, SP 800-145 (2011). De prijzen in opdracht 3 zijn voorbeelden, niet van een echte aanbieder.
 - "Bestanden delen met elkaars computer" is BitTorrent; noem de naam alleen als de klas er zelf mee komt.

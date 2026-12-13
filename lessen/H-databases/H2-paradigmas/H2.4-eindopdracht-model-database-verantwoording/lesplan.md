@@ -21,7 +21,7 @@
 | 3 | Vragen en foute rijen | thuis | de leerling, met bewijs |
 | 4 | De verantwoording | thuis | de leerling, met bewijs |
 
-**Vooraf beslissen.** Kies de inleverdatum (bijvoorbeeld zeven dagen na de les) en zet hem op het werkblad. Beslis ook of een AI-hulp mag; de twee keuzes staan in de antwoorden van D1.25. Je zegt beide bij slide 7.
+**Vooraf beslissen.** Kies de inleverdatum (bijvoorbeeld zeven dagen na de les) en zet hem op het werkblad. Beslis ook of een AI-hulp mag en waarvoor; dezelfde keuze maakte je bij D1.25 (Practicum afronden). Je zegt beide bij slide 7.
 
 **Nieuwe woorden.** **Afweging**: een tekst met vier delen. De **eis** komt uit de situatie, het **voordeel** en de **prijs** zeggen wat een paradigma voor die eis makkelijk en moeilijk maakt, en de **keuze** volgt daaruit.
 
@@ -49,7 +49,7 @@ Waarom dit ertoe doet: een opdrachtgever wil niet alleen een database, maar ook 
 | 0:34 | Mijlpaal 2 | 15 | Loopt `tabellen.sql` na | Schrijft de eerste tabellen |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, inleverdatum | Vult het briefje in |
 
-Een eindopdrachtles wijkt af van het lesmodel: 22 minuten instructie met drie controles, 24 minuten werken en 4 minuten exit-ticket. Het langste stuk uitleg achter elkaar is slide 7 tot en met 10: 9 minuten, onderbroken doordat de klas bij slide 9 en 10 meedoet.
+Een eindopdrachtles wijkt af van de gewone lesopbouw: 22 minuten instructie met drie controles, 24 minuten werken en 4 minuten exit-ticket. Het langste stuk uitleg achter elkaar is slide 7 tot en met 10: 9 minuten, onderbroken doordat de klas bij slide 9 en 10 meedoet.
 
 > **Loopt de les uit?** Sla controle 4 (slide 13) over en doe bij het voordoen alleen de eis en de prijs. Het werken wordt dan twee keer 11 minuten. Sla mijlpaal 1, de beoordeling en het exit-ticket nooit over.
 
@@ -97,6 +97,8 @@ Vraagt iemand naar andere databasesoorten, zeg dan: "Die mag je noemen als je ze
 
 Leg de link met H2.2: de eis komt uit vraag 1 en 2, de prijs uit vraag 2 en 3. Sluit af met: "Wie met de keuze begint, schrijft naar het antwoord toe."
 
+**Slide 11, wij doen (binnen de 3 minuten van controle 2 tot en met 4).** Voordat de klas de prijs kiest, schrijft ze samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger".
+
 ## Begeleide inoefening en controle van begrip
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft; anders volgt de actie uit de laatste kolom.
@@ -105,11 +107,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Welke uitleg overtuigt, A of B? | B | 2 | Niets: dit is de ontdekking |
 | 2 | 11 | Welke zin is de prijs? | C (een baan wijzigen betekent alle documenten aanpassen) | 2 | Slide 4: "Kost deze zin iets, of levert hij iets op?" |
+| 2b | 11 | Mondeling: is "Tabellen zijn handig" een eis, ja of nee? | Nee (een eis is een zin uit de situatie) | 2 | Slide 4: "Staat dit in de situatie of in het paradigma?" |
 | 3 | 12 | Welk niveau heeft "Ik kies tabellen, want die zijn makkelijk."? | B (niveau 1) | 3 | Lees de niveaus van onderdeel 5 voor; vraag wat er voor niveau 2 ontbreekt |
+| 3b | 12 | Mondeling: is "Ik kies tabellen, want die zijn makkelijk." een afweging, ja of nee? | Nee (er is geen eis en geen prijs) | 3 | Slide 4: de vier delen van uitleg B |
 | 4 | 13 | Welke vraag kan dit model niet aan? | C (welke adoptant nam een konijn) | 1 | Teken het pad van vraag C: er is geen verwijzing naar adoptanten |
 
 Wat een fout antwoord betekent:
 
+- Moment 2b, ja: de leerling ziet een kenmerk van het paradigma voor een eis. Moment 3b, ja: de leerling houdt een voordeel voor een afweging.
 - Moment 2, A: de eis. B: het voordeel. D: de keuze. De leerling houdt de delen nog niet uit elkaar.
 - Moment 3, A: ziet niet dat er wel iets staat. C of D: rekent een eis of prijs mee die er niet is.
 - Moment 4, A, B of D: doet de vragentest niet.
@@ -192,8 +197,8 @@ Na de les: vraag 1 goed … %, een tabel met alleen eigen gegevens … %. Vraag 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H2.4` vanuit `tooling/projects/informatica`). Slide 4 en 10 hebben een eigen animatie die alleen van het kliknummer afhangt.
-- [Werkblad](werkblad.md), één per leerling, met de regels, de planning, de zeven stappen, de beoordeling en de bijlage met vier situaties. De [antwoorden](antwoorden.md) geven per situatie een uitwerking, een voorbeeldafweging, de cijferformule, de voorwaarden en het gesprek over eigen werk.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de regels, de planning, de zeven stappen, de beoordeling en de bijlage met vier situaties.
+- Slide 4 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Per leerling een computer met Python 3.11 of nieuwer en `bouw.py` van H2.3. Het databasebestand heet daarin `cafe.db`; dat maakt voor het werk niet uit.
 - De meldingen komen uit SQLite 3.55; oudere versies kunnen andere woorden gebruiken.
 - Wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.

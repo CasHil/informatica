@@ -70,7 +70,7 @@ Vraag daarna mondeling (E1.6): "Een pakketje heeft een stuknummer. Waarvoor is d
 1. Deel per groepje een kanaalkaart, strookjes papier en voor Z het woord van ronde 1 uit (zie Materiaal).
 2. Ronde 1, 3 minuten: Z schrijft zes strookjes met nummer en letter, zoals `3 N`, en geeft ze één voor één aan K. K kijkt per strookje naar het volgende getal op de kaart: bij 1 of 2 legt K het weg, anders geeft K het aan O. O vult de tabel op het werkblad in. Het woord is daarna bijna nooit compleet; dat is de bedoeling.
 3. Ronde 2, 5 minuten: nieuw woord, de kaart loopt door. Nu mag O strookjes terugsturen, ook via K en met hetzelfde risico. Z en O spreken eerst 30 seconden af, zonder dat K het hoort. Kijk wat ze terugsturen: een letter, een lijstje, "ontvangen" per nummer.
-4. Slide 6, 2 minuten: vraag "Wie had het hele woord in ronde 1? En in ronde 2?", "Wat stuurde de ontvanger terug?" en "Wat deed de zender als er niets terugkwam?" Zet dan op het bord: **bevestiging**, **time-out** (een tijd wachten) en **opnieuw sturen**.
+4. Slide 6, 2 minuten: vraag "Wie had het hele woord in ronde 1? En in ronde 2?", "Wat stuurde de ontvanger terug?" en "Wat deed de zender als er niets terugkwam?" Zet dan op het bord: **bevestiging**, **time-out** (een tijd wachten) en **opnieuw sturen**. Vraag op het wisbordje: "De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?" Goed: nee (controle 1a).
 
 Helpt het, vraag dan: "Hoe weet Z dat er iets kwijt is?" of "Hoe lang wacht je?" Bedenkt een groepje "stuur stuk 3 opnieuw" (zoals in E1.6), vraag dan: "Hoe weet O dat het laatste stuk mist? En als die vraag zelf zoekraakt?"
 
@@ -102,19 +102,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
+| 1a | 6 | Het stuk is aangekomen. Is het stuk zelf een bevestiging? (ja of nee) | Nee | 1 | Zeg: de bevestiging is het bericht dat terugkomt, niet het stuk |
 | 1 | 9 | De zender hoort niets over stuk 4. Wat weet hij? | B (stuk 4 of de bevestiging is kwijt, of nog onderweg) | 1 | Slide 8, klik 3 en 4: wat ziet de zender precies? |
+| 1b | 9 | Stuurt de zender stuk 2 opnieuw voordat de time-out voorbij is? (ja of nee) | Nee | 1 | Slide 8, klik 3: eerst wachten, dan opnieuw sturen |
+| 1c | 9 | Stuk 2 is kwijt. Stuurt de zender het hele woord opnieuw? (ja of nee) | Nee | 1 | Slide 8, klik 4: alleen stuk 2 gaat opnieuw |
 | 2 | 11 | Stuk 5 komt twee keer aan. Wat doet de ontvanger? | C (weggooien en opnieuw bevestigen) | 1 | Slide 10, klik 6 en 7 |
 | 3 | 12 | Acht stukken; stuk 3 en de bevestiging van stuk 6 raken zoek. Hoeveel stukken verstuurt de zender? | A (10) | 2 | Slide 10, klik 5: wijs elk stuk aan en tel hardop |
 | 4 | 14 | TCP of UDP bij vier toepassingen | TCP, UDP, TCP, UDP | 3 | Nog één op het bord: een foto versturen (TCP) |
 
 Wat een fout antwoord betekent:
 
+- Moment 1a, ja: ziet het stuk en de terugmelding als hetzelfde.
+- Moment 1b, ja: ziet de time-out niet als wachttijd.
+- Moment 1c, ja: denkt dat opnieuw sturen het hele woord betreft.
 - Moment 1, A: denkt dat stilte altijd betekent dat het stuk kwijt is. C: bedenkt een oorzaak die er niet staat. D: ziet één kwijt stuk als een kapot net.
 - Moment 2, A: zet het stuk dubbel in het woord (KANAAAL). B: ziet niet dat de zender de bevestiging nodig heeft. D: haalt de volgorde van de stukken door elkaar.
 - Moment 3, B (9): telt maar één stuk opnieuw. C (8): telt alleen de eerste keer. D (12): telt twee extra per verlies.
 - Moment 4, TCP bij videobellen of een spel: denkt dat betrouwbaar altijd beter is. Een stukje beeld dat te laat komt, is niets meer waard.
 
 **Slides 8 tot 12.** Jij doet slide 8 en 10 voor. Bij controle 1 en 2 redeneert de klas wat zender en ontvanger kunnen weten. Controle 3 is een nieuw verhaal dat iedereen alleen telt.
+
+**Slide 15, voor de timer start.** Doe opdracht 1a samen. Vraag: "Wat weet je al? Welke stukken stuurde de zender twee keer?" Geef alleen een vraag als hulp. Daarna maakt iedereen opdracht 1 alleen.
 
 ## Zelfstandig werken
 
@@ -128,9 +136,9 @@ De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 
 | 2 | vastzetting | Een overdracht met dobbelstenen | in de les (4 min) | overslaan |
 | 3 | verdieping | TCP of UDP kiezen | in de les (3 min) | in de les (3 min) |
 | 4 | verdieping | Redeneren over time-out, dubbele stukken en stuknummers | huiswerk | in de les (5 min) |
-| 5 | synthese | Python: verlies simuleren | huiswerk, a tot en met e | huiswerk, a tot en met h |
+| 5 | synthese | Python: verlies simuleren | huiswerk, a tot en met g | huiswerk, a tot en met j |
 
-Huiswerk: havo ongeveer 15 minuten (opdracht 4 en 5a tot en met 5e), vwo ongeveer 20 minuten (opdracht 5). Opdracht 5 gebruikt `random`, `while` en een functie.
+Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5g), vwo ongeveer 25 minuten (opdracht 5). Opdracht 5 gebruikt `random`, `while` en een functie.
 
 Wie bij controle 1, 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Zeg bij opdracht 2 per worp hardop: "1 of 2 is kwijt."
 
@@ -149,8 +157,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 8 … %, 7 … %, 6 … %. Vraag 3: UDP 
 
 ## Differentiatie havo/vwo
 
-- **Havo:** het herstel volgen en tellen (opdracht 1 tot en met 3). Redeneren (4) en Python (5a tot en met 5e) zijn huiswerk.
-- **Vwo:** redeneren over het ontwerp: waarom een dubbel stuk toch bevestigd wordt en wat een te korte of te lange time-out doet (opdracht 4). In Python het verwachte aantal pogingen uitrekenen met 1 / (1 − kans)² (5f tot en met 5h); de formule staat op het werkblad.
+- **Havo:** het herstel volgen en tellen (opdracht 1 tot en met 3). Redeneren (4) en Python (5a tot en met 5g) zijn huiswerk.
+- **Vwo:** redeneren over het ontwerp: waarom een dubbel stuk toch bevestigd wordt en wat een te korte of te lange time-out doet (opdracht 4). In Python het verwachte aantal pogingen uitrekenen met 1 / (1 − kans)² (5h tot en met 5j); de formule staat op het werkblad.
 - **Sneller klaar:** opdracht 5.
 - **Meer steun nodig:** opdracht 1 samen, met de tijdlijn naast het blad.
 
@@ -172,7 +180,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 8 … %, 7 … %, 6 … %. Vraag 3: UDP 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling; bovenaan het spel) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; bovenaan het spel).
 - Wisbordjes en stiften, ongeveer 15 strookjes papier per groepje van drie, briefjes voor het exit-ticket.
 - Per groepje één kanaalkaart. Kopieer en knip. De getallen worden van links naar rechts gebruikt; de eerste zes zijn voor ronde 1, de rest voor ronde 2. Bij 1 of 2 raakt het strookje kwijt.
   - Kaart A (KANAAL, daarna ROUTER): 3 1 1 5 3 4 | 4 5 3 2 6 2 3 4 1 2 5 4 1 1 1 6 4 4 1 5 6 6 4 3. In ronde 1 zijn strookje 2 en 3 kwijt (K _ _ A A L).

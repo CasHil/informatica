@@ -32,7 +32,7 @@ Aantal antwoorden: **3** (X = sam, Y = noor; X = sam, Y = yara; X = noor, Y = fe
 
 ## Opdracht 2
 
-**a.** (T1) `ouder(sam, Y), ouder(Y, Z)`. Antwoorden: Z = daan (via Y = noor), Z = fenna (via Y = noor), Z = mees (via Y = yara).
+**a.** (T1) `ouder(sam, Y), ouder(Y, Z)`: in de vraag van 1c wordt `X` gelijk aan `sam` en `vrouw(Y)` wordt `ouder(Y, Z)`. Antwoorden: Z = daan (via Y = noor), Z = fenna (via Y = noor), Z = mees (via Y = yara).
 
 **b.** (T1) `ouder(M, daan), vrouw(M)`. Antwoord: M = noor. Ook goed: `vrouw(M), ouder(M, daan)`: de volgorde van de doelen maakt voor het antwoord niet uit.
 

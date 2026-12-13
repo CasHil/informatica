@@ -196,6 +196,7 @@ Wat is dit?
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is A. Wie B kiest, haalt de twee fouten door elkaar: een doodlopende knop is een knop die nergens heen leidt; hier is het een scherm waar niemand heen kan. Wie C kiest, ziet niet dat het scherm wel een naam heeft (betaald). Wie D kiest, ziet een scherm met een slechte uitkomst (mislukt) als fout in het pad; dat scherm is gewoon inhoud, het pad ernaartoe kan prima kloppen.
+Twee korte vragen erachteraan, ook op het wisbordje, ja of nee: "Een knop leidt naar tijd, en dat scherm bestaat. Doodlopende knop?" Goed: nee. "De schets met kaders en pijlen: is dat een schermenlijst?" Goed: nee, de lijst heeft per knop een rij. Bij ja vraag ik: "Bestaat dat scherm?" en "Hoeveel rijen heeft de schets?"
 Valt het tegen, dan zet ik slide 11 klik 1 en klik 2 naast elkaar en zeg ik het verschil hardop.
 -->
 
@@ -210,8 +211,8 @@ Werkblad opdracht 2. Stap 4 doe ik voor, stap 5 doen we samen, stap 6 doe je zel
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:34). Computers aan. Plan voor de eerste 2 minuten: bestand openen (dubbelklik), daarna rechtermuisknop, Openen met, Kladblok of TextEdit. Reken op opstartproblemen.
 Ik doe (2 minuten): ik verander de tekst "Afspraak maken" in "Plan een afspraak", sla op, ververs de browser. Hardop: "Alleen tussen > en <. Opslaan, F5."
-Wij doen (3 minuten): een scherm toevoegen. Kopieer het blok van id="klaar", plak het eronder, noem het id="mislukt", zet in de titel "Die tijd is net weg", en laat de knop Donderdag 10:00 naar #mislukt wijzen. Per stap de vraag: "Welke twee namen moeten gelijk zijn?"
-Jij doet (2 minuten): laat de knop Terug in het scherm mislukt naar tijd gaan. Dan CONTROLE 4. Iedereen schrijft op wat hij ziet na het tikken op Donderdag 10:00 (de titel van het scherm) en houdt het bordje omhoog. Goed: "Die tijd is net weg".
+Wij doen (3 minuten): een scherm toevoegen. Kopieer het blok van id="klaar", plak het eronder, noem het id="mislukt", zet in de titel "Die tijd is net weg", en laat de knop Donderdag 10:00 naar #mislukt wijzen. Per stap de vraag: "Welke twee namen moeten gelijk zijn?" Ik help met een vraag: "Wat weet je nu al over de naam van het scherm?"
+Jij doet (2 minuten): laat de knop Terug in het scherm mislukt naar tijd gaan. Eerst voorspelt iedereen wat er verschijnt als je op Donderdag 10:00 tikt. Dan CONTROLE 4. Iedereen schrijft op wat hij ziet na het tikken op Donderdag 10:00 (de titel van het scherm) en houdt het bordje omhoog. Goed: "Die tijd is net weg".
 Foute antwoorden: de oude titel of een leeg scherm betekent dat de naam niet gelijk is (spatie, hoofdletter, # vergeten). De leerlingen gebruiken padcheck nog niet; ze kijken eerst zelf naar de twee namen.
 Ik ga pas door als ongeveer 80% het werkend heeft. Anders lossen we samen één fout op het scherm op.
 Zonder computers doen de leerlingen dit op papier met kaartjes; zie het lesplan.

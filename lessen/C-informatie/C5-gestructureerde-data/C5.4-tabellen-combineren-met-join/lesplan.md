@@ -33,8 +33,8 @@ Woorden: **JOIN** (twee tabellen koppelen), **ON** (de regel die zegt welke rije
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over `WHERE` | Schrijft een letter op |
 | 0:03 | Ontdekken | 3, 4, 5 | Geeft vier onvoldoendes: wie en welk vak? | Zoekt in tweetallen de partners op papier |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:12 | Voordoen en controle 1 | 7, 8 | Bouwt de query met `JOIN` en `ON` op, hardop | Zegt mee, steekt op |
-| 0:19 | Uitleg stap 2 en controle 2 | 9, 10 | Nog een `JOIN`, zelfde patroon | Schrijft, steekt op |
+| 0:12 | Voordoen en controle 1 | 7, 8 | Bouwt de query met `JOIN` en `ON` op, hardop | Zegt mee, houdt het bordje omhoog |
+| 0:19 | Uitleg stap 2 en controle 2 | 9, 10 | Nog een `JOIN`, zelfde patroon | Schrijft, houdt het bordje omhoog |
 | 0:23 | Uitleg stap 3 en controle 3 | 11, 12, 13 | Laat een leerling verdwijnen; vwo krijgt `LEFT JOIN` | Voorspelt het aantal rijen |
 | 0:29 | Begeleide inoefening en controle 4 | 14 | 2a voordoen, 2b samen, 2c alleen | Werkblad opdracht 2 |
 | 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route, op papier |
@@ -105,13 +105,18 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Wat komt er na ON om cijfers en leerlingen te koppelen? | B (`cijfers.leerling_id = leerlingen.leerling_id`) | 2 | Slide 4 opnieuw: "Welke twee kolommen hebben dezelfde waarde in de gele rijen?" |
+| 1b | 8 | Is `WHERE cijfers.cijfer < 5.5` de regel die zegt welke rijen bij elkaar horen? (ja of nee) | Nee | 2 | Zeg: dat is `WHERE`, en dat kiest rijen; de koppelregel staat na `ON` |
+| 1c | 8 | Verandert een `JOIN` de tabel `cijfers`? (ja of nee) | Nee | 1 | Zeg: het resultaat is een antwoord, geen nieuwe tabel |
 | 2 | 10 | Wat is de ON-regel om de vaknaam bij elk cijfer te krijgen? | C (`cijfers.vak_id = vakken.vak_id`) | 1 en 2 | Slide 4, klik 3 (Ravi, Engels): "Welk getal in cijfers verwijst naar vakken?" |
+| 2b | 10 | Is Sam (leerling_id 1) de partner van het cijfer met leerling_id 3? (ja of nee) | Nee | 2 | Slide 4: "Welke rij heeft dezelfde sleutelwaarde?" |
 | 3 | 11 | Hoeveel rijen geeft de JOIN met GROUP BY, als er 8 leerlingen zijn? | A (7) | 3 | Laat Fenna opzoeken in `cijfers`: er is geen rij. Dan slide 12 |
 | 4 | 14 | Hoeveel rijen geeft opdracht 2c (de cijfers van Ravi, met docent en vak)? | B (3) | 1 en 3 | Bouw 2c samen op het bord op |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 1. A of C: vergelijkt kolommen die niets met elkaar te maken hebben. D: `cijfer_id` is het nummer van het cijfer, niet van de leerling.
+- Moment 1b, ja: de leerling verwart `WHERE` met `ON`. Moment 1c, ja: de leerling denkt dat een JOIN de tabellen verandert.
+- Moment 2b, ja: de leerling ziet elke rij met dezelfde soort getal als partner.
 - Moment 2. B: twee getallen die iets anders betekenen; de database klaagt niet, maar het antwoord is onzin. A of D: het idee van de sleutel mist.
 - Moment 3. B (8): kijkt naar `leerlingen` en negeert de JOIN. C (24): telt alle cijfers. D (4): telt de vakken.
 - Moment 4. 2: telt de onvoldoendes. 4: telt de vakken. 8: telt de leerlingen of vergeet de ON-regel (zie opdracht 3b).
@@ -119,7 +124,7 @@ Wat de foute antwoorden betekenen:
 **Slide 14, 6 minuten: werkblad opdracht 2.**
 
 1. 2a (1 minuut): schrijf de query voor de cijfers van Noor op het bord en zeg de zinnen van slide 7 en 9.
-2. 2b (2 minuten): de klas zegt de regels voor, jij schrijft. Eén leerling zegt welke twee kolommen na elke `ON` komen.
+2. 2b (2 minuten): de klas zegt de regels voor, jij schrijft. Help wie twijfelt met een vraag: "Wat weet je nu al?" Eén leerling zegt welke twee kolommen na elke `ON` komen.
 3. 2c en 2d (2 minuten): alleen, op papier. Dan het wisbordje: hoeveel rijen? Dan klik je (controle 4).
 
 ## Zelfstandig werken
@@ -185,9 +190,8 @@ Na de les: vraag 1 goed … %. Vraag 2: goed … %, "het koppelt de tabellen" �
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- C5.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de tabellen onderaan, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de tabellen onderaan.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - `schooldb.sql` is dezelfde database als bij C5.1; `vraag.py` is het programma uit C5.2 (opdracht 6).
-- De foutmelding `ambiguous column name: leerling_id` is de tekst van SQLite, vanaf de eerste versie 3; andere databases (MySQL, PostgreSQL) formuleren dit anders ("is ambiguous"), maar de oorzaak is gelijk. `vraag.py` vraagt Python 3.8 of nieuwer (`:=`). Er staan geen Python-foutmeldingen in de les, dus de cursus-baseline Python 3.11 geeft geen verschil. De SQLite-melding is gecontroleerd met SQLite 3.53; oudere versies kunnen andere woorden gebruiken voor sommige meldingen, maar bij deze melding niet.
-- Slide 4 is een klikanimatie: het beeld hangt alleen van het kliknummer af, dus terugklikken en springen werken.
+- De foutmelding `ambiguous column name: leerling_id` is de tekst van SQLite, vanaf de eerste versie 3; andere databases (MySQL, PostgreSQL) formuleren dit anders ("is ambiguous"), maar de oorzaak is gelijk. `vraag.py` vraagt Python 3.8 of nieuwer (`:=`). Er staan geen Python-foutmeldingen in de les. De SQLite-melding is gecontroleerd met SQLite 3.53; oudere versies kunnen andere woorden gebruiken voor sommige meldingen, maar bij deze melding niet.
+- Slide 4 is een klikanimatie: je kunt terugklikken en naar de slide springen.

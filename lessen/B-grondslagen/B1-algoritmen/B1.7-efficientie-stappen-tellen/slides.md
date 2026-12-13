@@ -129,10 +129,11 @@ Ongeveer hoeveel vergelijkingen? Schrijf de letter op je wisbordje.
 <Keuze :opties="['500 001', '1 000 000', '2 000 000', '4 000 000']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:21 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:21 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: × 4. Precies is het 1 999 000.
 Wie B kiest, denkt lineair: dit is de fout om te vangen. Terug naar de driehoek, klik 1 en 4.
 Wie A kiest, denkt aan binair zoeken. Wie D kiest, doet × 4 twee keer.
+CONTROLE 1b (wisbordje): "Je telt de stappen van lineair zoeken bij één lijst van 500 getallen. Is dat een verdubbelproef? Ja of nee." Goed: nee, bij een verdubbelproef maak je n twee keer zo groot en kijk je wat het aantal stappen doet.
 -->
 
 ---
@@ -164,9 +165,10 @@ Bij n = 10, 20, 40 en 80. Schrijf de letter op je wisbordje.
 <Keuze :opties="['zoals binair zoeken', 'lineair', 'kwadratisch', 'dat kun je niet zeggen']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:28 tot 0:30), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 en 2b (0:28 tot 0:30), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: elke verdubbeling van n geeft × 2.
 Wie C kiest, kijkt naar de verschillen (+50, +100, +200) in plaats van te delen. Wie A kiest, ziet alleen dat er steeds iets bij komt. Wie D kiest, denkt dat je een formule nodig hebt.
+CONTROLE 2b (wisbordje): "Y doet 12, 13, 14 stappen bij n = 100, 200, 400. Groeit Y lineair? Ja of nee." Goed: nee, lineair is × 2 bij elke verdubbeling, en hier komt steeds één stap bij.
 Heeft minder dan 80% het goed, deel dan op het bord: 100 / 50, 200 / 100.
 -->
 
@@ -191,10 +193,11 @@ Hoeveel stappen doet insertion sort in het ergste geval bij n = 800, ongeveer? S
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:30 tot 0:36), doel 1. Lineair zoeken doe ik voor op het bord: 100, 200, 400, 800.
+BEGELEIDE INOEFENING en CONTROLE 3 en 3b (0:30 tot 0:36), doel 1. Lineair zoeken doe ik voor op het bord: 100, 200, 400, 800.
 Binair zoeken in tweetallen: 7, 8, 9, 10. Insertion sort alleen: 4950, dan steeds × 4.
 Iedereen schrijft het eerst op het wisbordje. Daarna klik ik. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
 Wie rond 39 600 uitkomt, rekent × 2. Wie rond 4953 uitkomt, denkt aan binair zoeken.
+CONTROLE 3b (wisbordje): "Z doet 5, 10, 20 stappen bij n = 10, 20, 40. Groeit Z kwadratisch? Ja of nee." Goed: nee, kwadratisch is × 4 bij elke verdubbeling, en hier is het × 2.
 Heeft minder dan 80% het goed, maak dan de rij samen op het bord, met de pijlen × 4.
 -->
 

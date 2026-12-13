@@ -75,7 +75,11 @@ def kans_minstens_een(kans, aantal):
 
 **a.** (T1) `0.6415140775914581` (ongeveer 64%). Een globale schatting uit de balken van de les: tussen de 10 mensen (40%) en 50 mensen (92%), dus ongeveer 64% is plausibel.
 
-**b.** (T2)
+**b.** (T1) `niemand` is 0,95 × 0,95 = 0,9025 (in Python `0.9025`; de computer kan een staartje geven). De functie geeft dan 1 − 0,9025 = 0,0975, dus 9,75%. Veelgemaakt: 0,05 × 2 = 0,1.
+
+**c.** (T1) `print(kans_minstens_een(0.01, 600))` geeft ongeveer `0.9976`: 99,8%, dezelfde uitkomst als bij 1c.
+
+**d.** (T2)
 
 ```python
 for aantal in [1, 2, 5, 10, 20, 50, 100]:
@@ -84,7 +88,7 @@ for aantal in [1, 2, 5, 10, 20, 50, 100]:
 
 Uitvoer: `1 0.05`, `2 0.098`, `5 0.226`, `10 0.401`, `20 0.642`, `50 0.923`, `100 0.994`. Dat komt overeen met de balken (5,0%; 9,8%; 22,6%; 40,1%; 64,2%; 92,3%; 99,4%).
 
-**c.** (T2) Voorbeeld:
+**e.** (T2) Voorbeeld:
 
 ```python
 aantal = 1
@@ -95,7 +99,7 @@ print(aantal)
 
 Uitvoer: 14.
 
-**d.** (T2) Met `kans_minstens_een(0.01, aantal) < 0.9` komt er 230 uit (bij 229 is de kans 89,99%, bij 230 90,09%).
+**f.** (T2) Met `kans_minstens_een(0.01, aantal) < 0.9` komt er 230 uit (bij 229 is de kans 89,99%, bij 230 90,09%).
 
 ## Exit-ticket
 

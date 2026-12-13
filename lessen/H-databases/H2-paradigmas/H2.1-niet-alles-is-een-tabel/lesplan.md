@@ -109,13 +109,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Wat geeft `boek["auteurs"][1]`? | A (Lisa Mol) | 2 | Op het bord: `boek["reviews"][0]["lezer"]` (Noor) |
+| 1b | 9 | Mondeling: mag het ene boek een vakje hebben dat een ander boek niet heeft, ja of nee? | Ja (een document brengt zijn eigen vakjes mee) | 1 | Slide 5: drie kaartjes zonder lege vakjes |
 | 2 | 11 | Wat gebeurt er als je de `if` weglaat? | B (KeyError bij Sterrenkijken) | 2 | Slide 10: de lus met de hand voor Sterrenkijken |
+| 2b | 11 | Mondeling: is een kolom die elke rij moet hebben een vakje, ja of nee? | Nee (een vakje kan ontbreken, een kolom niet) | 2 | Slide 5: de vijf lege vakjes in de tabel |
 | 3 | 14 | Wat geeft `gelezen[vrienden["Lotte"][0]]`? | C (`['Sterrenkijken']`) | 1 en 2 | Slide 12, klik 2 en 3; de uitdrukking in twee stappen |
+| 3b | 14 | Mondeling: is "is bevriend met" tussen Sam en Noor een lijn, ja of nee? En de tekening van de graaf? | Ja, en nee | 1 | Slide 12: de lijn is zelf een gegeven |
 | 4 | 16 | Tabel, document of graaf, bij drie vragen | T, D, G | 3 | Slide 5 en 12 nog een keer |
-| 5 | 17 | Schrijf *Tijd voor thee* als document | zie antwoorden, opdracht 1 | 1 | Opdracht 2 samen, vóór het zelfstandig werken |
+| 5 | 17 | Schrijf *Tijd voor thee* als document | Een dictionary met titel, soort, `auteurs` als lijst, `paginas`, `jaar` en `reviews` als lijst met één dictionary | 1 | Opdracht 2 samen, vóór het zelfstandig werken |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, nee: de leerling denkt dat elk document dezelfde vakjes moet hebben. Moment 2b, ja: de leerling ziet een vakje voor een kolom. Moment 3b, omgekeerd: de leerling houdt de tekening voor de lijn.
 - Moment 1, B: telt vanaf 1. C: pakt de reviews. D: denkt dat index 1 niet bestaat.
 - Moment 2, A: denkt dat de lus zelf weet welk vakje er is. C: denkt dat een ontbrekend vakje 0 is. D: denkt dat Python de fout zelf vermijdt.
 - Moment 3, A: stopt na de eerste dictionary. B: leest `gelezen["Lotte"]`. D: ziet niet dat "Milan" een sleutel is in `gelezen`.
@@ -139,8 +143,8 @@ Wat een fout antwoord betekent:
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 2a tot en met 2g | Een document lezen | in de les | niet | 3 |
-| 2h | Eerst vragen of een vakje er is | thuis | niet | |
-| 3a tot en met 3c | De graaf van vijf lezers | in de les | in de les | 5 |
+| 2h | Een regel met een foutmelding herstellen | thuis | niet | |
+| 3a tot en met 3c | De graaf van vijf lezers: een begin afmaken, dan tips zoeken | in de les | in de les | 5 |
 | 3d | Vriend van een vriend | thuis | thuis | |
 | 4a en 4b | Welke vorm past? | niet | in de les | 3 |
 | 4c en 4d | Welke vorm past? | niet | thuis | |
@@ -190,7 +194,7 @@ Na de les: vraag 1 goed … %, `auteurs` zonder lijst … %. Vraag 2 goed … %,
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H2.1` vanuit `tooling/projects/informatica`). Slide 5 en 12 hebben een animatie die alleen van het kliknummer afhangt; bedien ze in het venster dat de klas ziet.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Slide 5 en 12 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, kladpapier of kaartjes (drie per tweetal), briefjes voor het exit-ticket.
 - Voor opdracht 5 (huiswerk): `leesclub.py` en `boeken.json` uit deze map, samen in één map, en Python 3.11 of nieuwer. `KeyError: 'paginas'` is in elke versie van Python 3 gelijk; de tekst van een `JSONDecodeError` (een vergeten komma bij 5b) verschilt per versie.

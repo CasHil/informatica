@@ -108,11 +108,9 @@ Conclusie: een sleutel mag je maar één keer gebruiken. Moderne versleuteling b
 
 **a.** (T1) `HIHO`. G plus 1 is H, E plus 4 is I, E plus 3 is H, N plus 1 is O.
 
-**b.** (T2) De functie slaat de spaties over. De uitvoer is `A 16`, `B 2`, `D 1`, `E 1`, `F 4`, `H 2`, `I 2`, `K 4`, `M 4`, `N 4`, `O 6`, `P 2`, `Q 7`, `R 4`, `T 5`, `U 5`, `V 1`, `W 25`, `X 12`, `Y 1`, `Z 3`. De letters die niet voorkomen worden overgeslagen door `if letter in telling:`.
+**b.** (T1) `schuif` is 1 (B staat op plek 1) en `letter` is 6 (G staat op plek 6). De uitkomst is `ALFABET[(6 + 1) % 26]`, dus H.
 
-**c.** (T1) W (25 keer), daarna A (16).
-
-**d.** (T2) Bijvoorbeeld:
+**c.** (T2) Bijvoorbeeld:
 
 ```python
 def ontsleutel(tekst, sleutelwoord):
@@ -127,7 +125,11 @@ def ontsleutel(tekst, sleutelwoord):
 
 `ontsleutel("HIHO", "BED")` geeft `GEEN`. Python geeft bij `%` een uitkomst van 0 tot 25, ook als het getal ervoor negatief is, dus er is geen extra stap nodig.
 
-**e.** (T1) `FIQFIQFIQ`, hetzelfde als opdracht 5c.
+**d.** (T2) De functie slaat de spaties over. De uitvoer is `A 16`, `B 2`, `D 1`, `E 1`, `F 4`, `H 2`, `I 2`, `K 4`, `M 4`, `N 4`, `O 6`, `P 2`, `Q 7`, `R 4`, `T 5`, `U 5`, `V 1`, `W 25`, `X 12`, `Y 1`, `Z 3`. De letters die niet voorkomen worden overgeslagen door `if letter in telling:`.
+
+**e.** (T1) W (25 keer), daarna A (16).
+
+**f.** (T1) `FIQFIQFIQ`, hetzelfde als opdracht 5c.
 
 ## Exit-ticket
 

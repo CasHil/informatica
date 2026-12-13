@@ -95,7 +95,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Bewust na de ontdekking.
+DOELEN (0:12 tot 0:13). Pas na de ontdekking.
 1) Bepalen of het computervredebreuk is: je laat het zien door bij een situatie toestemming en opzet te beoordelen.
 2) Uitleggen of iemand schade moet vergoeden (aansprakelijkheid): je laat het zien door de vier vragen bij een situatie te beantwoorden.
 3) Bij een gevonden gat de goede stappen kiezen: je laat het zien door te zeggen wat je wel en niet doet.
@@ -117,6 +117,7 @@ Goed: C. Versie 2 laat zien: zonder schade, zonder kopiëren, maar zonder toeste
 Wie A kiest, denkt dat schade nodig is. Schade is bij versie 4 iets extra's (gegevens wissen is een eigen feit, artikel 350a) en telt voor het betalen. Bron: Wetboek van Strafrecht, art. 350a.
 Wie B kiest, noemt boos worden, en dat zegt niets over de wet. Een slachtoffer hoeft zich niet eens bewust te zijn.
 Wie D kiest, vergeet dat kopiëren het ernstiger maakt, maar niet de reden is dat het strafbaar is.
+Mondeling erachteraan: "Noor ziet per toeval dat een site openstaat en meldt het. Is dat computervredebreuk? Ja of nee?" Goed: nee, ze is niet binnengedrongen en meldt het alleen. Wie ja zegt, denkt dat zien of melden al binnendringen is.
 Heeft minder dan 80% het goed, dan laat ik versie 2 en 3 opnieuw zien (slide 4, klik 5).
 -->
 
@@ -179,6 +180,7 @@ Goed: B. Er is schade, de fout is te verwijten en de schade komt ervan. Opzet is
 Wie A kiest, verwart strafrecht met aansprakelijkheid. Het strafrecht vraagt hier om opzet.
 Wie C kiest, vergeet dat schade betalen ook buiten het strafrecht kan.
 Wie D kiest, denkt dat een foutje nooit tot betalen leidt. Dan kijken we naar de vier vragen.
+Mondeling erachteraan: "Daan betaalt de bakker voor de verloren bestellingen. Is dat een straf van de staat? Ja of nee?" Goed: nee, het is schade vergoeden aan de ander. Wie ja zegt, denkt dat betalen een straf is.
 Heeft minder dan 80% het goed, dan doe ik de vier vragen op de vorige slide opnieuw en vraag ik: "Wat als er geen schade was?"
 -->
 
@@ -254,6 +256,7 @@ Situatie a: Noor ziet dat de site van de sportclub een gat heeft, meldt het en k
 Situatie b: Yara wist met Noors wachtwoord haar bestanden. Antwoord: allebei.
 Situatie c: Daans app heeft een fout, zonder opzet, en een klant mist geld. Antwoord: betalen, niet strafbaar.
 Bij de klik komt de opdracht. Twee tweetallen lezen voor, de klas zegt of de redenering klopt (toestemming, opzet, schade).
+Wie vastloopt, krijgt een vraag: "Wat weet je nu al over toestemming, opzet en schade?"
 Ik zeg: "Wie kan nu zelf zeggen of iets strafbaar is, betalen, of allebei? Hand omhoog." Pas bij ongeveer 80% start ik het zelfstandig werken.
 -->
 

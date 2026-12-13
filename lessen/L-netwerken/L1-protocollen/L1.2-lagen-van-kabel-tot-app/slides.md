@@ -55,7 +55,7 @@ Sam stuurt dit pakketje. Het gaat via **router-thuis** naar een server.
 ONTDEKKEN (0:04 tot 0:07). Het pakketje staat ook op het werkblad bij "Ontdekken". Ik zeg nog niets over lagen of koppen. De lagen heten pas na de ontdekking.
 Opdracht in tweetallen, 3 minuten, op het werkblad: (1) Welke regels heeft router-thuis nodig om het pakketje door te sturen? Zet een kruis. (2) Welke regel is anders als het pakketje daarna bij de volgende router is? (3) Welke regels zijn alleen voor de computers aan het eind, niet voor de routers?
 Ik loop rond en luister: tellen ze regel 4 mee voor de router? Zien ze dat regel 1 over een buur gaat, niet over de eindbestemming?
-Wat hier bewust nog niet aan bod komt: het woord kop, de namen van de lagen en wat poort betekent. Vraagt iemand wat een poort is, dan zeg ik "dat komt zo".
+Wat hier nog niet aan bod komt: het woord kop, de namen van de lagen en wat poort betekent. Vraagt iemand wat een poort is, dan zeg ik "dat komt zo".
 -->
 
 ---
@@ -105,6 +105,7 @@ build: words
 DE NAAM (0:12). Elke regel van het pakketje is de kop van één laag: regel 1 van verbinding, regel 2 van internet, regel 3 van transport, regel 4 is het bericht zelf (toepassing). In E1.6 heette dit de buitenkant van het pakketje en in E1.8 kopregels bij HTTP: dat is dezelfde gedachte, nu voor elke laag.
 Een laag leest alleen zijn eigen kop. Dat verklaart waarom een router de pagina niet hoeft te openen.
 Ik schrijf op het bord: verbinding, internet, transport, toepassing, van buiten naar binnen.
+Wisbordvraag (controle 1a): "Is regel 4, GET /over.html, een kop, ja of nee?" Goed is nee: het is het bericht zelf. Wie ja zegt, ziet het bericht ook als kop.
 -->
 
 ---
@@ -122,7 +123,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de leerlingen hebben net zelf bedacht wie wat leest.
+DOELEN (0:13 tot 0:14). De doelen komen na het spel: de leerlingen hebben net zelf bedacht wie wat leest.
 Waarom dit ertoe doet: wie dit snapt, ziet waarom één kapotte kabel de browser niet hoeft te veranderen, en waarom een router nooit je pagina leest.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en in het exit-ticket (vraag 1), doel 1 ook bij controle 3, doel 2 bij controle 2 en in het exit-ticket (vraag 2), doel 3 bij controle 4 en in het exit-ticket (vraag 3).
@@ -142,7 +143,7 @@ Klik 1, verbinding: "Wifi of kabel. De kop zegt van welke buur naar welke buur. 
 Klik 2, internet: "IP. De kop heeft Van en Aan, het adres van E1.7."
 Klik 3, transport: "TCP. De kop heeft poorten en het stuknummer. Wat die poorten zijn, zie je in stap 3. Wat TCP verder doet, komt in L1.3."
 Klik 4, toepassing: "HTTP. Daar zit het bericht zelf, bijvoorbeeld GET /over.html uit E1.8."
-Wat hier bewust nog niet aan bod komt: de zeven lagen van het OSI-model (alleen opdracht 6, vwo), en hoe TCP of IP precies werken.
+Wat hier nog niet aan bod komt: de zeven lagen van het OSI-model (alleen opdracht 6, vwo), en hoe TCP of IP precies werken.
 -->
 
 ---
@@ -157,6 +158,7 @@ clicks: 1
 CONTROLE 1 (0:17 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is C (internet). Wie A kiest, verwart het adres van de buur (verbinding) met het adres van de eindbestemming. Wie B kiest, ziet het adres als onderdeel van het bericht. Wie D kiest, haalt Aan en Van door elkaar met de poort.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 2 en 3. Ik wijs de rij aan en lees de kolom "De kop bevat" voor.
+Wisbordvraag (controle 1b): "Is een router een laag, ja of nee?" Goed is nee: een laag is een taak, geen apparaat. De laptop doet alle vier de lagen, de router twee.
 -->
 
 ---
@@ -209,7 +211,7 @@ Vóór klik 1 vraag ik: "Dit pakketje komt aan met poort 80. Welk programma krij
 Klik 1: poort 80 is het webprogramma. Klik 2: poort 25 is het mailprogramma. Klik 3: het antwoord gaat terug naar poort 50312, de browser van Sam: de browser heeft zelf ook een poort, anders weet de server niet waar het antwoord heen moet.
 Let op: ik bedoel hier geen USB-poort of stopcontact. Hier is een poort een nummer in de kop.
 Poort 80 (web), 25 (mail) en 53 (DNS) zijn vaste afspraken; poort 50312 kiest het besturingssysteem van Sam voor deze verbinding.
-Wat hier bewust niet aan bod komt: wat een firewall met poorten doet (L4.2).
+Wat hier niet aan bod komt: wat een firewall met poorten doet (L4.2).
 -->
 
 ---
@@ -226,6 +228,7 @@ Het stuk is bij de juiste computer. Welke kop zegt welk programma het krijgt?
 CONTROLE 3 (0:29 tot 0:31). Jij doet, doel 1 (wat de kop transport bevat). Wisbordjes, tegelijk omhoog.
 Goed is D (transport): de poort zit in de kop transport. Wie B kiest, denkt dat het adres ook het programma kiest: het adres kiest de computer, de poort het programma. Wie C kiest, denkt aan de poort van een kabel. Wie A kiest, denkt dat het bericht zelf het programma noemt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 12, klik 1 en 2: één adres, twee poorten.
+Wisbordvraag (controle 3b): "Een stuk komt aan met poort 25. Krijgt het webprogramma het, ja of nee?" Goed is nee: poort 25 is het mailprogramma.
 -->
 
 ---
@@ -277,10 +280,11 @@ Klaar? Opdracht 5 (computer). Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen.
+Eerst doen we regel 1 van opdracht 1a samen: "Wat staat er in regel 1?" De klas zet de laag op het wisbordje (goed: verbinding). Ik geef alleen een vraag als hulp.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Opdracht 1 voor iedereen (3 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (3 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Huiswerk: opdracht 5 (computer) voor allebei, havo a tot en met d; opdracht 6 voor vwo.
+Huiswerk: opdracht 5 (computer) voor allebei, havo a tot en met e; opdracht 6 voor vwo.
 -->
 
 ---

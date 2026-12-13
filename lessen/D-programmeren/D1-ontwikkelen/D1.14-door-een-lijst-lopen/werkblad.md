@@ -159,15 +159,20 @@ print(warmste)
 
 ## Opdracht 3: de temperaturen van een week
 
-Doe deze opdracht op de computer. Begin met deze lijst:
+Doe deze opdracht op de computer. Dit programma telt de temperaturen van een week op en print het totaal:
 
 ```python
 temperaturen = [17, 21, 19, 24, 26, 22, 18]
+
+totaal = 0
+for temperatuur in temperaturen:
+    totaal = totaal + temperatuur
+print(totaal)
 ```
 
 **a.** Reken de gemiddelde temperatuur eerst zelf uit, zodat je straks kunt controleren. ..........
 
-**b.** Laat het programma de gemiddelde temperatuur printen.
+**b.** Typ het programma over en pas het aan, zodat het de gemiddelde temperatuur print.
 
 **c.** Laat het programma ook printen op hoeveel dagen het warmer was dan 20 graden.
 

@@ -76,11 +76,11 @@ def past(patroon, tekst):
 
 ..................................................................................
 
-## Opdracht 4: schrijf patronen
+## Opdracht 4: pas een patroon aan en schrijf patronen
 
 Schrijf bij elke beschrijving een patroon. Test het met `past` als je een computer hebt.
 
-**a.** Een of meer keer `ha`, met eventueel een uitroepteken erachter: ha, haha!, hahaha.
+**a.** Dit patroon past bij ha, haha en hahaha: `(ha)+`. Pas het aan, zodat er eventueel een uitroepteken achter mag: ha, haha!, hahaha.
 
 ..............................
 

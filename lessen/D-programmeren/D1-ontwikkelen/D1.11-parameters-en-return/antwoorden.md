@@ -12,7 +12,7 @@ Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeke
 | `plus_drie(10)` | `13` |
 | `plus_drie(4) * 2` | `7 * 2`, en dat is `14` |
 
-**b.** (T1)
+**b.** (T1) Drie dingen veranderen: de naam, de parameter en de berekening.
 
 ```python
 def kwadraat(x):
@@ -23,7 +23,7 @@ Ook goed: `return x ** 2`.
 
 **c.** (T1) `25`. `print(kwadraat(3) + kwadraat(4))` wordt `print(9 + 16)`.
 
-**d.** (T1)
+**d.** (T1) Alleen de naam en de berekening veranderen: de twee parameters blijven.
 
 ```python
 def gemiddelde(a, b):

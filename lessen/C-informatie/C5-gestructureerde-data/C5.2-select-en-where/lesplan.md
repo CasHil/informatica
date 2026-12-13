@@ -33,10 +33,10 @@ Woorden: **zoekopdracht** (of **query**), **SQL**, **SELECT** (welke kolommen), 
 | 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit C5.1 | Schrijft een letter op het wisbordje |
 | 0:03 | Ontdekken | 3, 4 | Toont gemarkeerde cellen | Schrijft in tweetallen de vraag erbij |
 | 0:09 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:10 | Uitleg stap 1 en controle 1 | 6, 7 | `SELECT` en `FROM` | Schrijft, steekt op |
-| 0:14 | Uitleg stap 2 en controle 2 | 8, 9 | `WHERE` | Schrijft, steekt op |
+| 0:10 | Uitleg stap 1 en controle 1 | 6, 7 | `SELECT` en `FROM` | Schrijft, houdt het bordje omhoog |
+| 0:14 | Uitleg stap 2 en controle 2 | 8, 9 | `WHERE` | Schrijft, houdt het bordje omhoog |
 | 0:18 | Uitleg stap 3 en controle 3 | 10 | Vergelijken met getallen | Voorspelt het aantal rijen, wisbordje |
-| 0:20 | Uitleg stap 4 en controle 4 | 11, 12 | `AND` | Schrijft, steekt op |
+| 0:20 | Uitleg stap 4 en controle 4 | 11, 12 | `AND` | Schrijft, houdt het bordje omhoog |
 | 0:24 | Voordoen | 13 | Vertaalt hardop een vraag | Zegt de drie vragen mee |
 | 0:29 | Begeleide inoefening | 14 | Klikt wat de klas zegt | Werkblad opdracht 2a |
 | 0:32 | Controle 5 | 15 | Laat zelf schrijven | Werkblad opdracht 2b op het wisbordje |
@@ -106,7 +106,9 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welke zoekopdracht geeft alleen de woonplaatsen? | C (`SELECT woonplaats FROM leerlingen`) | 1 | Slide 6 klik 1 en 2 opnieuw; vraag bij A en B welke kolommen er komen |
+| 1b | 7 | Is de hele tabel `leerlingen` het resultaat van `SELECT voornaam FROM leerlingen`? (ja of nee) | Nee | 1 | Slide 6 klik 2: het resultaat heeft alleen de kolom voornaam |
 | 2 | 9 | Hoeveel rijen geeft `WHERE klas = '4V'`? | A (4) | 1 | Slide 8 klik 2: loop de rijen langs |
+| 2b | 9 | Is `voornaam` in `SELECT voornaam FROM leerlingen WHERE klas = '4V'` een voorwaarde? (ja of nee) | Nee | 1 | Zeg: de voorwaarde staat na `WHERE` |
 | 3 | 10 | Hoeveel rijen geeft `WHERE cijfer > 9`? | 1 (cijfer 11, 9.5) | 3 | Wijs cijfer 5 (9.0) en 15 (9.0) aan: verschil tussen `>` en `>=` |
 | 4 | 12 | Wat geeft `WHERE klas = '4V' AND woonplaats = 'Bunnik'`? | B (alleen Yara) | 3 | Slide 11 opnieuw; per leerling: 4V? Bunnik? Allebei? |
 | 5 | 15 | Schrijf: voornaam en klas van de leerlingen uit Utrecht in 4V | Zie hieronder | 2 | Nog een vraag samen met de drie vragen |
@@ -115,6 +117,7 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 Wat de foute antwoorden betekenen:
 
 - Moment 1. A: denkt dat de ster één kolom is. B: verkeerde tabel. D: zet `FROM` voor `SELECT`.
+- Moment 1b, ja: de leerling ziet het resultaat als de hele tabel. Moment 2b, ja: de leerling noemt elk stuk van de zoekopdracht een voorwaarde.
 - Moment 2. B (8): vergeet dat `WHERE` rijen weghaalt. C (3): leest de voorwaarde niet. D (0): denkt dat de aanhalingstekens fout zijn.
 - Moment 3. 3: telt de twee negens (9.0) mee en verwart `>` met `>=`.
 - Moment 4. A (Yara en Ravi): leest `AND` als "of". C: leest alleen de eerste voorwaarde. D (niemand): denkt dat geen rij aan beide voldoet.

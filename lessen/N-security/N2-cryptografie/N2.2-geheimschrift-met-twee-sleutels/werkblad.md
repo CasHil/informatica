@@ -140,11 +140,15 @@ print(aantal_sleutels(5))
 
 **a.** Voorspel de uitvoer. Typ de code daarna over en controleer.
 
-**b.** Schrijf een `for`-lus die voor 2 tot en met 10 mensen een regel print, zoals `5 mensen: 10 sleutels`.
+**b.** Wat is `n * (n - 1)` als `n` 5 is, en wat doet `// 2` daarna?
 
-**c.** Schrijf een `while`-lus die zoekt bij hoeveel mensen het aantal gedeelde sleutels voor het eerst groter is dan 1000.
+**c.** Verander de aanroep zodat het programma het aantal gedeelde sleutels voor 12 en voor 660 mensen print. Klopt dat met opdracht 2c en 1b?
 
-**d.** (vwo) Pas de lus aan voor het eerste aantal mensen met meer dan een miljoen gedeelde sleutels.
+**d.** Schrijf een `for`-lus die voor 2 tot en met 10 mensen een regel print, zoals `5 mensen: 10 sleutels`.
+
+**e.** Schrijf een `while`-lus die zoekt bij hoeveel mensen het aantal gedeelde sleutels voor het eerst groter is dan 1000.
+
+**f.** (vwo) Pas de lus aan voor het eerste aantal mensen met meer dan een miljoen gedeelde sleutels.
 
 ## Opdracht 6: Bouw de valdeur in Python (extra)
 

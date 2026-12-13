@@ -131,7 +131,7 @@ for rij in db.execute("SELECT voornaam FROM leerlingen"):
     print(rij)
 ```
 
-**a.** Voer je antwoorden van opdracht 2 tot en met 4 uit (vwo: ook 5).
+**a.** Voer je queries van opdracht 2 tot en met 4 uit (vwo: ook 5).
 
 **b.** Bij welke query klopte het aantal rijen niet met wat je verwachtte? Wat was het verschil?
 

@@ -10,7 +10,7 @@ Naam: ............................................  Klas: ..............
 
 Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, duwt het ontwerp je (ja of nee), en welke soort is het.
 
-**A. Pluspost.** Een nieuwsbriefscherm met twee knoppen: een grote groene "Ja, ik wil korting" en een grijze "Nee, ik betaal liever de volle prijs".
+**A. Pluspost (samen in de klas).** Een nieuwsbriefscherm met twee knoppen: een grote groene "Ja, ik wil korting" en een grijze "Nee, ik betaal liever de volle prijs".
 
 | wat wil de app | wat zou ik kiezen | duwt het ontwerp mij? | soort |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, duwt het ont
 
 | wat wil de app | wat zou ik kiezen | duwt het ontwerp mij? | soort |
 | --- | --- | --- | --- |
-| | | | |
+| dat je bestelt | | | |
 
 **C. Plaatje.** Een fotoapp. Aanmelden kost één tik. Je account verwijderen kan alleen met een brief aan het bedrijf.
 

@@ -108,7 +108,7 @@ Laat de klas daarna zeggen wat er gebeurt met `maal` en beginwaarde 1. Kan de kl
 
 ## Begeleide inoefening en controle van begrip
 
-**Slide 15, 4 minuten.** Ik doe: `list(map(len, namen))` met `namen = ["Sam", "Noor", "Yara"]` geeft `[3, 4, 4]`; ook `len` kun je doorgeven. Wij doen: moment 4, de regel samen opbouwen. Jij doet: werkblad opdracht 1.
+**Slide 15, 4 minuten.** Ik doe: `list(map(len, namen))` met `namen = ["Sam", "Noor", "Yara"]` geeft `[3, 4, 4]`; ook `len` kun je doorgeven. Wij doen: moment 4, de regel samen opbouwen. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet: werkblad opdracht 1.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -117,11 +117,13 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 | 1 | 9 | Welke aanroep geeft `dubbel` zelf door? | C (`pas_toe(l, dubbel)`) | 1 | Slide 8 nog eens: haakjes betekent uitvoeren |
 | 2 | 12 | Drie regels voorspellen | `[2, 4]`, `[2, 4]`, `[False]` | 2 | Terug naar slide 10 en 11: wat gaat erin, wat komt eruit? |
 | 3 | 14 | Wat geeft `reduce(maal, [1, 2, 3, 4], 1)`? | D (24) | 2 | Schrijf op het bord stand voor stand uit, zoals op slide 13 |
+| 3b | 14 | Komt er bij `reduce(plus, [3, 5], 0)` een lijst uit? (ja of nee) | Nee, één waarde (8) | 2 | Schrijf de stand voor stand op het bord, zoals op slide 13 |
 | 4 | 15 | Eén regel: alle voldoendes uit `cijfers` | `list(filter(voldoende, cijfers))` | 3 | Zet de drie bouwstenen op het bord: functie, lijst, `list` eromheen |
 
 - Moment 1, A of B: zet haakjes achter de functie. A geeft een `TypeError` (er ontbreekt een argument); bij B wordt 4 doorgegeven, en 4 is geen functie. Laat de foutmelding zien. D: tekst is geen functie.
 - Moment 2, derde regel `[]`: denkt dat `map` met een ja-nee-functie ook filtert.
 - Moment 3, A (10): telt op in plaats van te vermenigvuldigen. B (4): alleen het laatste getal. C (1): alleen de beginwaarde.
+- Moment 3b, ja: de leerling denkt dat `reduce` een lijst teruggeeft, zoals `map` en `filter`.
 - Moment 4, `filter(voldoende(cijfers))`: haakjes. Zonder `list` print Python `<filter object at ...>`; zeg alleen dat `list()` nodig is.
 
 ## Zelfstandig werken
@@ -137,8 +139,8 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Zes regels: de uitvoer voorspellen, op papier | in de les | in de les |
-| 2a, 2b | vastzetting | Voldoendes en cijfers ophogen in Python | in de les | in de les |
+| 1 | vastzetting | Zes regels: de uitvoer voorspellen, daarna controleren in Python | in de les | in de les |
+| 2a, 2b | vastzetting | Een regel aanpassen tot de voldoendes, en cijfers ophogen | in de les | in de les |
 | 2c | verdieping | Totaal met `reduce` | huiswerk | in de les |
 | 2d | synthese | Filter, map en reduce samen | huiswerk | huiswerk |
 | 3 | verdieping | Sinaasappelpers, zeef en weegschaal | huiswerk | niet |
@@ -180,16 +182,15 @@ Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbe
 | --- | --- | --- | --- | --- |
 | Je zet haakjes achter de functie die je doorgeeft | `map(dubbel(), lijst)`; moment 1, A of B | Slide 8: eerst voorspellen per rij | Zonder haakjes de functie, met haakjes de uitkomst; laat de `TypeError` zien | Hypothese |
 | `map` laat elementen vallen als de functie False geeft | Moment 2, derde regel | Zet slide 10 en 11 naast elkaar | Map zet om, filter houdt over | Hypothese |
-| `reduce` geeft een lijst | "Een lijst" bij moment 3 | Slide 13: de stand per klik | Eén stand, aan het eind één waarde | Hypothese |
+| `reduce` geeft een lijst | Moment 3b, ja | Slide 13: de stand per klik | Eén stand, aan het eind één waarde | Hypothese |
 | De volgorde van de argumenten doet er niet toe | `map(lijst, dubbel)` | Zeg steeds `pas_toe(lijst, bewerking)` in dezelfde volgorde | Bij `map` eerst de functie, dan de lijst; de foutmelding helpt | Hypothese |
 | `map` is altijd beter dan een lus | "De lus is slechter" | Noem opdracht 5 vooraf als vergelijking | Ze zeggen hetzelfde op een andere manier; kies wat het best leest (J2.1) | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) en [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 2.
+- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 1 en 2.
 - `reduce` staat in `functools`: `from functools import reduce`.
 - Foutmeldingen voor het gesprek (niet op de slides): `TypeError: 'int' object is not callable` als je `dubbel(2)` doorgeeft, en `TypeError: dubbel() missing 1 required positional argument: 'x'` bij `dubbel()`.
-- Slide 10, 11 en 13 gebruiken het onderdeel `BandSpoor` en werken met klikken; bedien ze in het venster dat de klas ziet.
+- Slide 10, 11 en 13 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

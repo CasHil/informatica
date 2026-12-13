@@ -103,7 +103,7 @@ UITLEG stap 1 (0:13 tot 0:15). Eerst vraag ik de klas: "Wat stond er op je klad?
 Dan geef ik de namen. Eén nieuw idee: de processor heeft twee dingen die hij zelf bijhoudt.
 "Het getal waarmee je rekent heet de accumulator, A. Het is een register, zoals A en B vorige les."
 "Het nummer van de cel waar je volgende opdracht staat heet de programmateller, ik zeg kortweg teller. Die springt niet uit zichzelf: de processor zet hem één verder."
-Ik zeg ook dat de teller een gewoon getal is dat naar een cel wijst, net als een adres. Bewust niet: hoe de teller in de processor is gebouwd.
+Ik zeg ook dat de teller een gewoon getal is dat naar een cel wijst, net als een adres. Nog niet: hoe de teller in de processor is gebouwd.
 -->
 
 ---
@@ -127,7 +127,7 @@ Klik 1: "Ophalen: jullie vroegen aan het geheugen: wat staat in cel 0? Dat antwo
 Klik 2: "Decoderen: wat staat er? LAAD 8. Dat betekent: A wordt de inhoud van cel 8. Eerst begrijpen, dan doen."
 Klik 3: "Uitvoeren: de inhoud van cel 8 naar A."
 Klik 4: "En dan weer van voren af aan, tot STOP. Dat is alles wat een processor doet: dit, heel veel keer per seconde."
-Bewust niet: hoe snel (klokfrequentie), meerdere kernen, en hoe het decoderen in de chip werkt.
+Nog niet: hoe snel (klokfrequentie), meerdere kernen, en hoe het decoderen in de chip werkt.
 -->
 
 ---
@@ -222,7 +222,7 @@ Ik doe de eerste drie voor, met een tabel op het bord (opdracht, teller na ophal
 "Teller 0: cel 0 is LAAD 7. Teller wordt 1. Cel 7 bevat 6. A is 6."
 "Teller 1: TEL 7. Teller wordt 2. 6 plus 6 is 12. A is 12."
 "Teller 2: SPRING 4. Teller wordt 3. En nu uitvoeren: SPRING zet de teller op 4. Dus de teller is 4, niet 3."
-Dan volgt CONTROLE 3 op de volgende slide. Wij doen en jij doet komen daarna (0:31 tot 0:34): ik klik na controle 3 terug naar deze slide, zodat het programma weer in beeld is. Wij doen BEWAAR 9 (de klas zegt wat er in cel 9 komt: 12), jij doet STOP alleen. Cel 3 (LAAD 8) komt nooit aan bod: de sprong sloeg hem over.
+Dan volgt CONTROLE 3 op de volgende slide. Wij doen en jij doet komen daarna (0:31 tot 0:34): ik klik na controle 3 terug naar deze slide, zodat het programma weer in beeld is. Wij doen BEWAAR 9 (de klas zegt wat er in cel 9 komt: 12; loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"), jij doet STOP alleen. Cel 3 (LAAD 8) komt nooit aan bod: de sprong sloeg hem over.
 Antwoord: A = 12, cel 9 = 12, teller 6 na STOP. Cel 8 (50) wordt nooit gelezen.
 -->
 
@@ -274,7 +274,8 @@ Klik 0: "Dit is de hele computer. Je kent de processor en het geheugen. Erbij ko
 Klik 1: "Kijk naar het geheugen: de opdrachten (donker) en de getallen (licht) staan in dezelfde rij cellen. Net als op jullie geheugenblad. Dat noemen we de Von Neumann-architectuur."
 Klik 2: "De besturing van de processor haalt de opdracht op." Dit is de ophaalstap van straks, nu met de naam van het onderdeel. Klik 3: "De rekeneenheid rekent met een getal uit hetzelfde geheugen." Klik 4: invoer en uitvoer lopen ook via de bus en het geheugen.
 Klik 5: de bus is er maar één: opdrachten en gegevens gaan om beurten. Dat heet de Von Neumann-bottleneck (knelpunt). Ik zeg alleen: "Dat is een reden dat processors een snel tussengeheugen hebben." Meer niet.
-Controlevraag, mondeling (naamstokje): "Waar staat het programma, en waar staan de getallen?" Goed: allebei in het werkgeheugen. Bewust niet: cache, meerdere bussen, Harvard-architectuur.
+Controlevraag, mondeling (naamstokje): "Waar staat het programma, en waar staan de getallen?" Goed: allebei in het werkgeheugen. Nog niet: cache, meerdere bussen, Harvard-architectuur.
+Nieuw geval: "Ik wil dat de machine 8 min 5 uitrekent in plaats van 7 plus 5. Wat verander ik, de machine of het geheugen?" Goed: alleen de inhoud van het geheugen. De machine blijft hetzelfde.
 -->
 
 ---

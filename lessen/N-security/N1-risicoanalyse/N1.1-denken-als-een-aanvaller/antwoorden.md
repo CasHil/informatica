@@ -42,11 +42,13 @@ Getest met Python 3.13 (de code werkt ook op 3.11): de uitvoer voor 4a is `6`. D
 
 **a.** (T1) Uitvoer: 6.
 
-**b.** (T1) `kantine[1]["ingangen"].append("saldo opwaarderen")` (of de lijst direct aanpassen in de code). Uitvoer: 7. Het oppervlak is gegroeid doordat er een ingang bij is gekomen.
+**b.** (T1) Na de eerste ronde is `totaal` 3, na de tweede 4 en na de derde 6. Veelgemaakt: 3, 1, 2 opschrijven (het aantal ingangen per onderdeel in plaats van het lopende totaal).
 
-**c.** (T1) `print(len(kantine[0]["ingangen"]))`. Uitvoer: 3.
+**c.** (T1) `kantine[1]["ingangen"].append("saldo opwaarderen")` (of de lijst direct aanpassen in de code). Uitvoer: 7. Het oppervlak is gegroeid doordat er een ingang bij is gekomen.
 
-**d.** (T2)
+**d.** (T1) `print(len(kantine[0]["ingangen"]))`. Uitvoer: 3.
+
+**e.** (T2)
 
 ```python
 def meeste_ingangen(systeem):
@@ -61,7 +63,7 @@ def meeste_ingangen(systeem):
 
 Bij `kantine` geeft hij `"app"` (3 ingangen).
 
-**e.** (T2) Met de functie hierboven het eerste onderdeel in de lijst, omdat `>` een gelijke lengte niet vervangt. Dat is een keuze: wie liever het laatste wil, gebruikt `>=`.
+**f.** (T2) Met de functie hierboven het eerste onderdeel in de lijst, omdat `>` een gelijke lengte niet vervangt. Dat is een keuze: wie liever het laatste wil, gebruikt `>=`.
 
 ## Opdracht 5
 

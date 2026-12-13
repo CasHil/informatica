@@ -192,11 +192,13 @@ def plaats_sorteer(lijst):
     return uitkomst
 ```
 
-**a.** Schrijf drie `assert`-regels die bij dit programma falen: één met `[3, 1, 3]`, één met een eigen lijst met dubbele getallen en één met een lijst waarin alle getallen gelijk zijn.
+**a.** Wat geeft `plaats_sorteer([4, 4, 7])` terug? Schrijf je voorspelling op. Voer de functie daarna uit en vergelijk.
 
-**b.** Repareer de functie. Tel bij elk getal ook de gelijke getallen die eerder in de lijst staan: gebruik `for i in range(len(lijst))` en `for j in range(len(lijst))`, en tel ook mee als `lijst[j] == lijst[i]` en `j < i`.
+**b.** Schrijf drie `assert`-regels die bij dit programma falen: één met `[3, 1, 3]`, één met een eigen lijst met dubbele getallen en één met een lijst waarin alle getallen gelijk zijn.
 
-**c.** Test je reparatie met dit programma. Het maakt 10 000 korte lijsten (0 tot en met 6 getallen van 1 tot en met 5) en vergelijkt jouw uitkomst met `sorted(lijst)`, een gesorteerde kopie. Wat print het?
+**c.** Repareer de functie. Tel bij elk getal ook de gelijke getallen die eerder in de lijst staan: gebruik `for i in range(len(lijst))` en `for j in range(len(lijst))`, en tel ook mee als `lijst[j] == lijst[i]` en `j < i`.
+
+**d.** Test je reparatie met dit programma. Het maakt 10 000 korte lijsten (0 tot en met 6 getallen van 1 tot en met 5) en vergelijkt jouw uitkomst met `sorted(lijst)`, een gesorteerde kopie. Wat print het?
 
 ```python
 import random
@@ -212,7 +214,7 @@ for test in range(10000):
 print("aantal fouten:", fouten)
 ```
 
-**d.** Is dit een bewijs dat je reparatie klopt? Leg uit waarom.
+**e.** Is dit een bewijs dat je reparatie klopt? Leg uit waarom.
 
 ## Opdracht 7: voorwaarde vooraf, garantie achteraf
 

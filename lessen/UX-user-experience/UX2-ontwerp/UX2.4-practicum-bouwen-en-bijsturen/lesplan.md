@@ -4,7 +4,7 @@
 | --- | --- |
 | **Code** | UX2.4 |
 | **Domein** | UX User experience (keuzethema), subdomein UX2 Ontwerp |
-| **Eindtermen** | P2 (gebruikersinteractie vormgeven, voor een eenvoudige toepassing implementeren en ontwerpbeslissingen verantwoorden), P1 (het verwachte effect van een ontwerpkeuze benoemen en met een test vergelijken). In curriculum.md heet het thema "P: User experience"; de lescodes beginnen met UX |
+| **Eindtermen** | P2 (gebruikersinteractie vormgeven, voor een eenvoudige toepassing implementeren en ontwerpbeslissingen verantwoorden), P1 (het verwachte effect van een ontwerpkeuze benoemen en met een test vergelijken). In het examenprogramma heet het thema "P: User experience"; de lescodes beginnen met UX |
 | **Niveau** | havo en vwo, met eigen basiseisen (havo: vijf schermen, één tester, één wijziging; vwo: zes schermen, twee testers, een afweging tussen twee problemen) |
 | **Duur** | 50 minuten; practicumles, de voorlaatste van het thema |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
@@ -12,7 +12,7 @@
 | **Volgende les** | UX2.5 Eindopdracht: een toepassing met verantwoording |
 | **Voorkennis** | het klikbare bestand met schermen, namen en knoppen, de schermenlijst en de twee controlevragen (UX2.3); de reis met dalpunt, ontwerpidee, effect en meetteken (UX2.2); persona en scenario (UX2.1); denken, doen en voelen als effect (UX1.2) |
 
-**Voor de les.** Elk tweetal heeft uit UX2.3 een schermenlijst die de twee controlevragen doorstaat (mijlpaal 2) en een eigen kopie van `klikbaar.html` met minstens drie schermen (vwo: vier). Wie het bestand kwijt is, bouwt opnieuw vanuit de schermenlijst en `klikbaar.html`. Maak vooraf groepen van vier: twee tweetallen die elkaar testen, liefst geen vrienden. Thema O is niet nodig. Alle voorbeelden gaan over Fietsklaar, de app van Noor uit UX2.2 en UX2.3. Noemde in UX2.3 meer dan een kwart bij exit-ticket vraag 2 iets anders dan "niets, de namen zijn niet gelijk", laat dan eerst slide 4 van UX2.3 nog eens zien.
+**Voor de les.** Elk tweetal heeft uit UX2.3 een schermenlijst die de twee controlevragen doorstaat (mijlpaal 2) en een eigen kopie van `klikbaar.html` met minstens drie schermen (vwo: vier). Wie het bestand kwijt is, bouwt opnieuw vanuit de schermenlijst en `klikbaar.html`. Maak vooraf groepen van vier: twee tweetallen die elkaar testen, liefst geen vrienden. Alle voorbeelden gaan over Fietsklaar, de app van Noor uit UX2.2 en UX2.3. Noemde in UX2.3 meer dan een kwart bij exit-ticket vraag 2 iets anders dan "niets, de namen zijn niet gelijk", laat dan eerst slide 4 van UX2.3 nog eens zien.
 
 **Afwijkende tijdsverdeling.** Dit is een practicumles. De ontdekking en de uitleg duren 15 minuten, daarna werken de tweetallen 28 minuten in drie blokken: bouwen (11), testen (9) en bijsturen (8). Het voordoen en de drie wisbordvragen vervangen de begeleide inoefening; het aftekenen is de controle tijdens het werk.
 
@@ -113,12 +113,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | De tester vraagt: waar moet ik tikken? | B (zwijgen en opschrijven) | 1 | Slide 6, klik 3: zijn vraag is een waarneming |
 | 2 | 9 | Twee wijzigingen, 4 tikken (was 6). Wat weet je? | D (niet welke hielp) | 3 | Slide 8, klik 1 en 2: één wijziging, één verschil |
+| 2b | 9 | "Het wordt beter": is dat een verwachting? (ja of nee) | Nee (er staat geen getal in) | 3 | Slide 8, klik 2: wat kan de test tegenspreken? |
 | 3 | 12 | Welke taak geef je de tester? | C (Maak een afspraak voor woensdag) | 1 | Herschrijf klassikaal de taak van een tweetal |
+
+**Wij doen.** Controle 2 is de opgave die de klas samen doet voordat de tweetallen zelf bijsturen. Help met een vraag, niet met het antwoord: "Wat weet je nu al over welke wijziging hielp?"
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of C: helpt; dan merk je nooit dat de knop niet te vinden is. D: een onduidelijke taak is een probleem van de taak, en dat noteer je.
+- Moment 1b, ja: de leerling telt elke tik als extra, ook de tik die nodig was.
 - Moment 2, A: neemt aan dat beide hielpen. B: legt de schuld bij de test. C: draait het getal om.
+- Moment 2b, ja: de leerling denkt dat een verwachting een mening mag zijn.
 - Moment 3, A: noemt de knop al. B: vraagt een mening. D: geeft de weg.
 
 ## Zelfstandig werken
@@ -144,6 +149,12 @@ Begin pas met blok A als controle 1 en 2 goed gingen; doe anders eerst slide 8 n
 | 7 Versie 2 testen | extra | wie klaar is | wie klaar is |
 
 Huiswerk havo: versie 2 en het logboek afmaken, ongeveer 10 minuten. Vwo: daarbij opdracht 6, samen ongeveer 20 minuten.
+
+### Wat je aftekent
+
+- **Mijlpaal 3:** het tweetal tikt de hele taak voor je, van `start` tot de bevestiging. Elke knop leidt naar een bestaand scherm, het scherm voor mislukt is bereikbaar en de kopie heet `v1`. Vwo heeft `padcheck.py` gedraaid.
+- **Mijlpaal 4:** de testnotitie heeft een rij per tik, wat de tester zocht zonder oordeel, wat hij letterlijk zei en een gevoelscijfer. De taak noemt geen knop, en de tester kende het prototype niet.
+- **Mijlpaal 5:** `v2` verschilt van `v1` op één plek, die past bij het probleem met de meeste extra tikken. De verwachting is een getal, zoals "4 tikken of minder", en het logboek is ingevuld.
 
 ## Afsluiting (exit-ticket)
 
@@ -185,8 +196,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %, vraag 4 g
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met een uitgewerkt voorbeeld en de checklists voor mijlpaal 3, 4 en 5.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Een computer per tweetal, de bestanden uit UX2.3 (`klikbaar.html`, `padcheck.py`) en een stick, gedeelde map of schoolcloud om ze te bewaren.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst met mijlpalen en de indeling in groepen van vier.
-- Slide 3, 6 en 8 (`Tikpad`) hangen alleen aan het kliknummer, net als slide 10 en 16 (`Planning`).
+- Slide 3, 6 en 8 zijn animaties: elke klik is één stap. Slide 10 en 16 tonen de route van UX2.2 tot en met UX2.5.
 - **Bronnen:** testen met een taak zonder aanwijzing, hardop denken en zwijgen is een gangbare werkwijze in gebruiksvriendelijkheidsonderzoek, bijvoorbeeld in Steve Krug, Rocket Surgery Made Easy (2010) (bron: Steve Krug, Rocket Surgery Made Easy: The Do-It-Yourself Guide to Finding and Fixing Usability Problems (New Riders, 2010), https://search.worldcat.org/title/Rocket-surgery-made-easy-:-the-do-it-yourself-guide-to-finding-and-fixing-usability-problems/oclc/499491845, geraadpleegd 2026-12-08). De test op slide 3 en 8 laat het idee zien; het is geen onderzoek.

@@ -16,7 +16,7 @@
 
 **Het voorbeeldproduct** is de aanwezigheidslijst voor Noor uit P.4. De dunste lijn is M1, het percentage aanwezig per speler, met twee proefspelers: Mila (8 van 10) en Joep (5 van 10). Het team: Sam, Yara, Daan en Lotte.
 
-**Het project.** Deze les levert mijlpaal 5 op, de kern draait ([beoordelingsmodel](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject)): het geraamte draait, de eerste moet-eis werkt en elke leerling typte een eigen onderdeel. Het afteken-punt hieronder is die mijlpaal.
+**Het project.** Deze les levert mijlpaal 5 op, de kern draait: het geraamte draait, de eerste moet-eis werkt en elke leerling typte een eigen onderdeel. Het afteken-punt hieronder is die mijlpaal.
 
 ## Leerdoelen
 
@@ -96,6 +96,8 @@ Slotzin: "Eerst een lijn die werkt, hoe dun ook. Daarna pas breed." Vraag bij kl
 
 **Slide 10, 1 minuut.** Doe een stand-up voor: "Vorige les: `percentage()` af en getest. Nu: `toon_percentages()`. Vast: ik wacht op de lijst van Yara." De planner houdt de tijd en zet blokkades op het bord.
 
+**Wij doen, slide 11.** Na moment 4 schrijft de klas samen de stand-up van Yara op het bord: zij maakte vorige les de proefspelers en bouwt nu de lijst voor `gegevens.py`. Help met een vraag: "Wat weet je al van Yara's werk?" Daarna schrijft elke leerling zijn eigen stand-up (opdracht 2).
+
 **Een eigen bestand importeren** staat op het werkblad bij opdracht 5. Zeg het alleen tegen groepen die erom vragen: "Je kent `import random`. Een eigen bestand werkt net zo: `import logica`, zonder `.py`, en het staat in dezelfde map."
 
 ## Begeleide inoefening en controle van begrip
@@ -106,14 +108,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2, 3 en 4 pas verder
 | --- | --- | --- | --- | --- | --- |
 | 1 | 4 | Kan Noor na ronde 1 iets proberen bij plan A? En bij B? | A nee, B ja | voorspelling | Klik 1 laat het zien |
 | 2 | 8 | Wat bouw je eerst in ronde 1? | B | 1 | Terug naar slide 4, klik 1 |
+| 2b | 8 | Alle schermen van het product bouwen: is dat de dunste lijn? (ja of nee) | Nee | 1 | Vraag: "Draait er dan al iets van begin tot eind?" |
+| 2c | 8 | `logica.py` is een leeg bestand. Is dat een voorlopige versie? (ja of nee) | Nee | 1 | Zeg: een voorlopige versie geeft iets terug, zoals altijd 0 |
 | 3 | 9 | Wanneer is de kern klaar? | C | 2 | Terug naar slide 7, klik 3 |
+| 3b | 9 | Alle functies zijn getypt, maar niemand voerde het criterium uit. Is de kern klaar? (ja of nee) | Nee | 2 | Terug naar slide 7, klik 3: Daan voert het uit |
 | 4 | 11 | Welk antwoord hoort in een stand-up? | D | 3 | Schrijf samen een stand-up voor één leerling |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, plan A "ja": de leerling ziet gegevens als iets wat Noor kan proberen.
 - Moment 2, A of C: hij bouwt een heel onderdeel. D: hij bouwt het bewaren (S1) voordat de kern werkt.
+- Moment 2b, ja: de leerling ziet breed bouwen als een lijn. Moment 2c, ja: hij ziet een leeg bestand als een voorlopige versie.
 - Moment 3, A: hij telt regels, geen resultaat. B: hij verwart af met mooi. D: het criterium beslist, niet de docent.
+- Moment 3b, ja: de leerling ziet getypt als klaar, en dat de bouwer zelf mag controleren.
 - Moment 4, A of B: geen informatie voor een ander. C: eerlijk, maar zonder wat af is en wat hem tegenhoudt.
 
 **Afteken-punt: de kern werkt (groep, rond 0:46 of begin P.6).**
@@ -134,7 +141,7 @@ Slaagt de kern niet, dan zoekt de groep het zoekgebied met de stappen van D2.2. 
 | 2 | Stand-up in de groep | 2 minuten | 1 |
 | 3 | De dunste lijn kiezen | 1 minuut | 1 |
 | 4 | Het delen opzetten | 3 minuten | 1 |
-| 5 | Het geraamte samen bouwen, vastleggen, delen | 8 minuten | 1 |
+| 5 | Het voorbeeld onderzoeken (a en b, 2 minuten), het eigen geraamte samen bouwen, vastleggen, delen | 8 minuten | 1 |
 | | Samenvoegen: iedereen deelt, één persoon haalt op en voert uit (slide 13) | 3 minuten | |
 | 6 | De eigen functie echt maken en testen | 10 minuten | 2 |
 | 7 | Een ander loopt het criterium na, afteken-punt | 4 minuten | 2 |
@@ -203,7 +210,7 @@ Slide 16: "P.6 begint met een stand-up, en dan krijgt elke eis een test."
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met het geraamte in vier bestanden en de uitvoer.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Het geraamte staat erop in vier bestanden.
 - Het takenbord en de planning van elke groep uit P.4.
 - **Zet het delen vooraf klaar**, op een van twee manieren:
   1. Een lege repository per groep bij een dienst die de school toestaat (school-GitLab, GitHub, een gedeelde map met git). Zet de adressen op het groepsblad. **Nakijken:** het schoolbeleid over accounts van leerlingen.

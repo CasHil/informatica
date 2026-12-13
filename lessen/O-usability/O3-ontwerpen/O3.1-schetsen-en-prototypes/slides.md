@@ -105,6 +105,7 @@ Tel de problemen van ronde 2 en ronde 3.
 ONTDEKKEN, de naam (0:12 tot 0:13). Vingerstem: wie vond in ronde 3 meer problemen dan in ronde 2? Wat voor problemen waren het? (De buur wist niet wat er na Verleng kwam. Er was geen scherm voor "al verlengd". Hij tikte naast de knop en er gebeurde niets.)
 Ik schrijf drie woorden op het bord: "volgend scherm", "toestand", "niet wat de ontwerper dacht".
 Ik zeg: "Een schets laat zien hoe het eruitziet. Pas als iemand kan tikken, zie je wat er gebeurt."
+Sluit af met een nieuw geval: "Leenbox heeft ook een knop Terugbrengen. Welk scherm komt er na de tik?" (een scherm met een bevestiging, anders weet de buur niet of het gelukt is).
 -->
 
 ---
@@ -144,6 +145,7 @@ Klik 2: "Bevestig leidt naar scherm 3: Gelukt. Nu heb ik een pad voor één taak
 Klik 3: "Elke knop heeft een pijl. Ook Annuleer. Als ik een knop teken en niet weet waar hij heen gaat, ontbreekt er een scherm."
 De klas let op de pijl bij elke knop: waar gaat een tik heen? Na klik 3 verklaart een leerling, door mij gekozen met een naamstokje, waarom het tweede scherm nodig is.
 Wat er niet bij komt: toestanden (slide 13) en soorten (slide 11).
+Sluit af met een nieuw geval: "Je tikt in een bibliotheek-app op Breng terug. Welk scherm hoort daarna, en waar tik je dan?" (een scherm Gelukt, met een knop naar de lijst).
 -->
 
 ---
@@ -177,6 +179,7 @@ Klik 3: "Klikbaar op een scherm, in HTML of Python. Een uur. Nu kun je meten: ho
 Klik 4: "Echt gebouwd. Dagen. Pas dan weet je hoe het met echte gegevens en een trage verbinding gaat. Maar een fout ontdekken kost hier meer."
 De klas let op de vraag die bij elke trede hoort en op de kosten. Na klik 4 verklaart een leerling waarom je niet altijd de hoogste trede kiest.
 Ik zeg hardop: "Ik kies de laagste trede die mijn vraag kan beantwoorden. Ik ga niet hoger dan nodig, want elke trede kost tijd en maakt het moeilijker om iets weg te gooien."
+Sluit af met een nieuw geval: "Je wilt weten of testers de knop Zeg af liever onderaan of bovenaan zien. Welke trede?" (papier: het gaat om de plek).
 -->
 
 ---
@@ -211,6 +214,7 @@ Klik 3: "Mislukt: iemand anders heeft de oplader gereserveerd. Dit scherm verget
 Ik zeg: de mislukte toestand is de plek waar de tien vuistregels uit F1.2 gebruikt worden: regel 9, help bij fouten, in gewone taal.
 De klas let op wat er op elk scherm verandert. Na klik 3 verklaart een leerling waarom Mislukt een eigen scherm nodig heeft.
 Wat er niet bij komt: de tien vuistregels herhalen.
+Sluit af met een nieuw geval: "Je betaalt een schoolreisje in een app. Welke toestand zie je terwijl de betaling loopt?" (bezig).
 -->
 
 ---
@@ -264,6 +268,7 @@ clicks: 1
 CONTROLE 4 (0:29 tot 0:30). Doel 1 (het prototype gebruiken). Wisbordjes, tegelijk omhoog.
 Goed is C: een tik zonder scherm is een waarneming. Wie A kiest, legt uit en verpest de test. Wie B helpt: dan merk je nooit dat de knop niet te vinden is. Wie D tekent halverwege een scherm: hij verandert het prototype tijdens de test, dus de tester ziet iets wat de volgende tester niet ziet.
 Valt het tegen, dan herhalen we de drie regels van slide 15 en bespreken we ze één voor één met een voorbeeld.
+CONTROLE 4b (mondeling, wisbordjes ja of nee): "Is een klikbaar prototype in HTML ook een papieren prototype?" Goed: nee. Bij een papieren prototype speel ik de computer. Wie ja zegt, ziet niet dat het om de rol van de computer gaat; ik laat de kaartjes van slide 15 nog eens zien.
 Daarna begeleide inoefening. De klas gaat pas zelf aan de slag als minstens 80% C had.
 -->
 

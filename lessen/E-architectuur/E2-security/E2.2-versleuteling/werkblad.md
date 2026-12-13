@@ -105,7 +105,7 @@ def versleutel(tekst, sleutel):
 
 **a.** Wat print `print(versleutel("GEHEIM", 3))`? Schrijf eerst je voorspelling op. Typ de code daarna over en controleer.
 
-**b.** Ontsleutelen is versleutelen met 26 min de sleutel. Ontsleutel `JHKHLP` (sleutel 3) met de functie.
+**b.** Ontsleutelen is terugschuiven. Maak een kopie van de functie met de naam `ontsleutel` en verander één teken in de regel met `% 26`. Ontsleutel daarmee `JHKHLP` (sleutel 3).
 
 **c.** Schrijf een `for`-lus die alle sleutels van 1 tot en met 25 probeert op `FN INCCNW MN YANBNWCJCRN NNW MJP NNAMNA`. Print bij elke sleutel de uitkomst. Bij welke sleutel staat er Nederlands?
 

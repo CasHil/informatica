@@ -29,7 +29,22 @@ Een pinautomaat is ook een computer. Schrijf bij elk onderdeel de laag: **F** (f
 | 5 | Besturingssysteem van de automaat | |
 | 6 | Scherm | |
 
-## Opdracht 3: de reis van een foto (havo)
+## Opdracht 3: welke laag verandert?
+
+**a.** Schrijf bij elke situatie welke laag verandert: fysiek, logisch of toepassing.
+
+| nr | situatie | laag |
+| --- | --- | --- |
+| 1 | Je installeert Spotify. | |
+| 2 | Je telefoon krijgt een nieuwe versie van Android. | |
+| 3 | Je stopt een extra geheugenkaart in je telefoon. | |
+| 4 | Je krijgt een nieuw scherm, omdat het oude kapot is. | |
+| 5 | Je installeert een nieuwe versie van Word. | |
+| 6 | Je installeert een nieuw stuurprogramma voor je muis. | |
+
+**b.** Bij situatie 1 veranderen de andere twee lagen niet. Waarom is dat handig?
+
+## Opdracht 4: de reis van een foto (havo)
 
 Je tikt in de camera-app op de knop om een foto te maken. Dit zijn de stappen, door elkaar:
 
@@ -54,21 +69,6 @@ Je tikt in de camera-app op de knop om een foto te maken. Dit zijn de stappen, d
 | 6 | | |
 
 **b.** Welke laag stuurt de camerasensor aan? En waarom doet de camera-app dat niet zelf?
-
-## Opdracht 4: welke laag verandert?
-
-**a.** Schrijf bij elke situatie welke laag verandert: fysiek, logisch of toepassing.
-
-| nr | situatie | laag |
-| --- | --- | --- |
-| 1 | Je installeert Spotify. | |
-| 2 | Je telefoon krijgt een nieuwe versie van Android. | |
-| 3 | Je stopt een extra geheugenkaart in je telefoon. | |
-| 4 | Je krijgt een nieuw scherm, omdat het oude kapot is. | |
-| 5 | Je installeert een nieuwe versie van Word. | |
-| 6 | Je installeert een nieuw stuurprogramma voor je muis. | |
-
-**b.** Bij situatie 1 veranderen de andere twee lagen niet. Waarom is dat handig?
 
 ## Opdracht 5: waarom lagen handig zijn (vwo)
 

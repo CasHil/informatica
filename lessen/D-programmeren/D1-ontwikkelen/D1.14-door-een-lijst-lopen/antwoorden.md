@@ -78,7 +78,9 @@ Labels: a tot en met d (T1).
 
 **a.** 21 (de som is 147, gedeeld door 7).
 
-b tot en met d, één mogelijke oplossing, met drie lussen:
+**b.** Alleen de laatste regel verandert: `print("Gemiddeld:", totaal / len(temperaturen))`. De lus blijft zoals hij is.
+
+c en d, één mogelijke oplossing (met b erbij), met drie lussen:
 
 ```python
 temperaturen = [17, 21, 19, 24, 26, 22, 18]

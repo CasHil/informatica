@@ -13,7 +13,7 @@ Eindopdracht thema G
 
 <!--
 Les G2.5, de laatste van thema G. Vorige les: het practicum (G2.4). Hierna niets meer in dit thema; vwo heeft nog G1.6 (P en NP) en G3.1 (logica) apart.
-Klaarleggen: het werkblad G2.5 (één per leerling), de meetkaart van G2.4 bij elke leerling (reserve-meetkaarten voor wie hem mist, in de antwoorden), wisbordjes en stiften, rekenmachines, mijn lijst voor de regelvragen, exit-tickets.
+Klaarleggen: het werkblad G2.5 (één per leerling), de meetkaart van G2.4 bij elke leerling (reserve-meetkaarten voor wie hem mist, in het lesplan), wisbordjes en stiften, rekenmachines, mijn lijst voor de regelvragen, exit-tickets.
 Dit is een eindopdracht: er is een cijfer. Ik zeg dat bij de opzet (slide 10). De uitleg duurt 17 minuten, het schrijven 25.
 -->
 
@@ -188,7 +188,7 @@ Het cijfer: dit advies telt samen met het practicum voor het cijfer van thema G.
 <!--
 OPZET (0:19 tot 0:20). Vier regels, ik lees ze voor en wijs naar het werkblad: daar staan de niveaus.
 Vierde regel: ik stel bij mijlpaal 4 of 5 een vraag aan elke leerling over het eigen advies ("Hoe kom je aan dit getal?", "Waarom is dit onmogelijk en niet te traag?"). Wat je niet kunt uitleggen, telt niet mee.
-Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je partner uit het practicum. Je schrijft je eigen advies. Of een AI-hulp mag, zeg ik hier (mijn keuze vooraf, zie de antwoorden).
+Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je partner uit het practicum. Je schrijft je eigen advies. Of een AI-hulp mag, zeg ik hier (mijn keuze vooraf, de afspraken staan in het lesplan).
 -->
 
 ---
@@ -204,7 +204,7 @@ EINDOPDRACHT (0:20 tot 0:45). Ik zet de klok op 25 minuten en klik op start.
 Planning: 0:20 casus 1 (4 minuten), 0:24 casus 2 (10 minuten, met mijlpaal 4), 0:34 casus 3 (7 minuten), 0:41 nalopen met de inleverlijst, 0:44 inleveren.
 Mijlpaal 4: het advies heeft cijfers. Ik teken af bij casus 2, met één regelvraag aan elke leerling. Mijlpaal 5: ingeleverd, om 0:44.
 Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een getal met een eenheid?" 0:36 "Noor: wat kan er wél?" 0:41 "Inleverlijst. Staat bij elke casus een zin over wat je niet zeker weet?"
-Ik loop eerst langs leerlingen zonder meetkaart (reservekaart uit de antwoorden) en langs de leerlingen die bij controle 2 twijfelden. Wie bij controle 1 of 2 fout had, werkt de eerste minuten met mij aan casus 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan dit getal?".
+Ik loop eerst langs leerlingen zonder meetkaart (reserve-meetkaart uit het lesplan) en langs de leerlingen die bij controle 2 twijfelden. Wie bij controle 1 of 2 fout had, werkt de eerste minuten met mij aan casus 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan dit getal?".
 -->
 
 ---

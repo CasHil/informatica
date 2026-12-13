@@ -100,7 +100,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na het spel: de leerlingen hebben de machine dan al zelf bediend.
+DOELEN (0:10 tot 0:11). De doelen komen na het spel: de leerlingen hebben de machine dan al zelf bediend.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een functie die iets meekrijgt en iets teruggeeft, kun je overal gebruiken. Je schrijft één keer hoe je iets uitrekent en gebruikt de uitkomst waar je wilt: in een som, in een if, in een andere functie.
 -->
@@ -135,7 +135,7 @@ UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: een parameter is een vakje van d
 Ik speel de computer, één klik per denkstap. Voor klik 3: "Waar blijft die Sam?" Voor klik 7: "Wat komt er nu op het scherm?"
 Twee woorden, na klik 4: de naam tussen de haakjes van de def heet een parameter (naam). De waarde tussen de haakjes van de aanroep heet een argument ("Sam"). Ezelsbrug: de parameter is het vakje, het argument is wat erin gaat.
 Dit is het antwoord op de vraag van het begin: één functie, en toch Sam en Noor.
-Bewust nog niet: iets teruggeven, en meer dan één parameter.
+Nog niet: iets teruggeven, en meer dan één parameter.
 -->
 
 ---
@@ -160,6 +160,7 @@ Goed is C: twee aanroepen, elk met een eigen argument.
 Wie A kiest, leest de parameter als tekst: woord is een vakje, er staan geen aanhalingstekens omheen. Dat is D1.2.
 Wie B kiest, stopt na de eerste aanroep. Wie D kiest, denkt dat de twee argumenten samen in één aanroep gaan.
 Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien, klik 2 tot en met 4. Bij elke klik zegt een leerling wat er in het vakje zit.
+CONTROLE 1b, wisbordje: "Is \"ha\" in herhaal(\"ha\") een parameter, ja of nee?" (nee: een argument; de parameter is woord). Wie ja zegt, wisselt het vakje en wat erin gaat om: klik op de vorige slide terug naar klik 3.
 -->
 
 ---
@@ -302,7 +303,7 @@ clicks: 2
 
 # Samen: bouw je eigen machines
 
-Werkblad opdracht 1. Eerst lezen, dan zelf een functie schrijven.
+Werkblad opdracht 1. Eerst lezen, dan een functie aanpassen.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
 
@@ -319,8 +320,8 @@ Opdracht 1f: en als er in je functie print staat in plaats van return?
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 en 6 (0:30 tot 0:36). Op papier.
 1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 7, 13 en 14.
-1b en 1c in tweetallen (wij doen): de functie kwadraat, en de uitkomst 25.
-1d tot en met 1f alleen (jij doet): de functie gemiddelde met twee parameters. Dan klikken en 1e op het wisbordje: 7.5.
+1b en 1c in tweetallen (wij doen): plus_drie wordt kwadraat, en de uitkomst 25.
+1d tot en met 1f alleen (jij doet): som(a, b) wordt gemiddelde met twee parameters. Dan klikken en 1e op het wisbordje: 7.5.
 Wie 10.5 schrijft, vergeet de haakjes: a + b / 2. Dat is D1.4. Wie None schrijft of twee regels, heeft print in de functie gezet.
 Ik loop bij 1d langs en kijk of er return staat en geen print.
 Heeft minder dan 80% het goed, dan doen we 1d en 1e samen op het bord. Pas daarna gaat de klas zelfstandig werken.

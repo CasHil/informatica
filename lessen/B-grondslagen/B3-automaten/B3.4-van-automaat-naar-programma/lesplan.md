@@ -122,14 +122,20 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Wat geeft `tabel["q1"]["b"]`? | C (q2) | 1 | Slide 7, klik 3; dan `tabel["q2"]["a"]` |
+| 1b | 8 | Is de hele `tabel` één laatje? (ja of nee) | Nee | 1 | Herhaal: een laatje hoort bij één toestand; de tabel heeft een laatje per toestand |
 | 2 | 10 | `accepteert("abb")` met de tabel van slide 7 | B (False) | 2 | Spoor van abb op het bord: q0, q1, q2, q0 |
+| 2b | 10 | Is de lijst `["q0", "q1", "q2"]` een overgangstabel? (ja of nee) | Nee | 1 | Herhaal: een tabel is een dictionary met per toestand een laatje met pijlen |
 | 3 | 12 | `accepteert("abb")` als het laatje van q2 leeg is | D (False) | 3 | Slide 11, klik 3 en 4, nu met abb |
+| 3b | 12 | q1 heeft een pijl met a naar q1 zelf. Is dat een ontbrekende pijl? (ja of nee) | Nee | 3 | Herhaal: een lus is een pijl; ontbrekend is als het symbool niet in het laatje staat |
 | 4 | 13 | Schrijf het laatje van q1 (even aantal a's) | `"q1": {"a": "q0", "b": "q1"}` | 1 | Lees samen het laatje van q0 af |
 | 5 | 14 | `accepteert("abaa")` (even aantal a's) | A (False) | 2 | Opdracht 1c klassikaal: q0, q1, q1, q0, q1 |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of B: verkeerd laatje of verkeerde sleutel. D: de leerling geeft de sleutel in plaats van de waarde.
+- Moment 1b, ja: de leerling ziet de tabel als het laatje van één toestand.
+- Moment 2b, ja: de leerling noemt elke lijst of rij een tabel.
+- Moment 3b, ja: de leerling ziet een lus als een pijl die ontbreekt.
 - Moment 2, A: de leerling stopt bij q2, maar het woord is nog niet op. C: de leerling denkt dat er een pijl ontbreekt. D: de leerling geeft de toestand terug in plaats van True of False.
 - Moment 3, B: de leerling ziet de laatste b niet. A: de leerling vergeet dat regel 4 en 5 dit opvangen.
 - Moment 4: aanhalingstekens vergeten of a en b omgedraaid. Toestanden en symbolen zijn teksten.
@@ -158,7 +164,7 @@ Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Even aantal a's: tabel en spoor (begeleid) | in de les | in de les |
-| 2 | Bevat ba: tabel schrijven en woorden volgen | in de les, 5 min. | in de les, 4 min. |
+| 2 | Bevat ba: tabel aanvullen en woorden volgen | in de les, 5 min. | in de les, 4 min. |
 | 3 | De functie intypen en draaien (computer) | in de les, 7 min. | in de les, 5 min. |
 | 4 | Een ontbrekende pijl en de KeyError (computer) | huiswerk | huiswerk |
 | 5 | Van tabel naar tekening; 100 b's | extra | in de les, 3 min. |

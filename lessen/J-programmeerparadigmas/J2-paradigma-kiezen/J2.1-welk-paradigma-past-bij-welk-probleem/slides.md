@@ -194,7 +194,7 @@ clicks: 3
 
 <!--
 UITLEG stap 2 (0:24 tot 0:26). Eén nieuw idee: een keuze krijg je pas verantwoord met een criterium.
-Bij elke klik geef ik een voorbeeld uit het deck: begrijpelijk (Sams lus leest van boven naar beneden, Noors functies lezen als een zin), wijzigbaar (de fles bij Daan: één klasse), testbaar (Noors met_korting kun je los uitproberen, zonder mand).
+Bij elke klik geef ik een voorbeeld uit J1.7: begrijpelijk (Sams lus leest van boven naar beneden, Noors functies lezen als een zin), wijzigbaar (de fles bij Daan: één klasse), testbaar (Noors met_korting kun je los uitproberen, zonder mand).
 Het zijn drie van meer criteria; snelheid en geheugen komen in G1 en K aan bod. Ik vertel dat er meer zijn.
 -->
 
@@ -263,7 +263,7 @@ Werkblad opdracht 2. Een app rekent elk uur de temperaturen van 100 sensoren om 
 3. Wat kost het?
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36). Werkblad opdracht 2. Ik doe de eerste zin (probleem in één zin: gegevens door een reeks bewerkingen, geen toestand). We doen de tweede in tweetallen (criterium). Jij doet de derde alleen.
+BEGELEIDE INOEFENING (0:31 tot 0:36). Werkblad opdracht 2. Ik doe de eerste zin (probleem in één zin: gegevens door een reeks bewerkingen, geen toestand). We doen de tweede in tweetallen (criterium). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet de derde alleen.
 CONTROLE 4: iedereen schrijft op het wisbordje het paradigma, het criterium en één nadeel; op mijn teken omhoog. Ik tel hoeveel leerlingen een nadeel noemen. 80% is genoeg.
 Goed: functioneel (de gegevens gaan door filter en map en een gemiddelde). Criterium: testbaar of begrijpelijk. Nadeel: bijvoorbeeld alleen geschikt als er geen toestand is, of voor wie map en filter niet kent.
 Ook goed als iemand imperatief kiest met een goede reden, bijvoorbeeld begrijpelijk voor wie de lus kent.

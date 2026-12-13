@@ -37,7 +37,7 @@ De doelen staan pas op slide 8. De klas vindt het patroon eerst zelf bij het kra
 | 0:00 | 3 | Voorkennis activeren en overzicht | 2, 3 | Ophaalvraag over Caesar (controle 1), een vraag over `%`, daarna het overzicht van de unit | Schrijft een letter, steekt op, luistert |
 | 0:03 | 3 | Ontdekken, deel 1 | 4 | Het gehusseld alfabet; de klas voorspelt het aantal sleutels | Schrijft een gok, zegt "veilig" of "niet veilig" |
 | 0:06 | 4 | Ontdekken, deel 2 | 5 | Het briefje projecteren, na 1 minuut de hint | Kraakt in tweetallen met opdracht 1 |
-| 0:10 | 3 | Ontdekken, deel 3 | 6 | Het kraken stap voor stap met `Kraken`, de klas zegt eerst de volgende letter | Zegt voor, vergelijkt met eigen poging |
+| 0:10 | 3 | Ontdekken, deel 3 | 6 | Het kraken stap voor stap met de kraakanimatie, de klas zegt eerst de volgende letter | Zegt voor, vergelijkt met eigen poging |
 | 0:13 | 1 | De naam | 7 | Zegt de zin, geeft de naam vaste vervanging | Zegt de zin mee |
 | 0:14 | 1 | Leerdoelen | 8 | Noemt de drie doelen en het waarom | Luistert |
 | 0:15 | 2 | Uitleg stap 1 | 9 | Balken: husselen verplaatst, maar de hoogtes blijven | Voorspelt, kijkt |
@@ -81,7 +81,7 @@ Het langste stuk uitleg achter elkaar is 7 minuten: slide 11 en 12, waarbij de k
 
 **Slide 5, 4 minuten.** Tweetallen kraken het briefje van opdracht 1. Klik na een minuut de hint "tel eerst hoe vaak elke letter voorkomt". Wie een letter vindt, schrijft hem op en zegt hem niet hardop.
 
-**Slide 6, 3 minuten.** In `Kraken` is elke klik één denkstap: de telling, W is E, A is N, XX is AA, ZWO is HET, KW en KXA zijn DE en DAN. Laat de klas steeds eerst de volgende stap zeggen. Zeg erbij: "We hebben geen enkele sleutel geprobeerd."
+**Slide 6, 3 minuten.** In de kraakanimatie op de slide is elke klik één denkstap: de telling, W is E, A is N, XX is AA, ZWO is HET, KW en KXA zijn DE en DAN. Laat de klas steeds eerst de volgende stap zeggen. Zeg erbij: "We hebben geen enkele sleutel geprobeerd."
 
 Laat bij elke demo (slide 4, 6, 9, 11, 12 en 14) eerst voorspellen, zeg waar de klas op let en laat daarna een leerling uitleggen wat er gebeurde. Op slide 14 koppel je het plaatje aan de balken van slide 9 en 12: hetzelfde patroon, in een andere vorm.
 
@@ -110,14 +110,19 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Waarom is Caesar met 25 sleutels niet veilig? | B (een computer probeert alle 25 meteen) | voorkennis | Slide 5 van E2.2 laten zien (de schijf); één voorbeeld op het bord |
 | 2 | 10 | Veel sleutels, maar een vaste vervanging: waarom kraakbaar? | C (de balken blijven even hoog, tellen verraadt de letters) | 1 | Terug naar slide 9, klik 0 en 1: "Welke balk staat bij E, en welke bij W?" |
+| 2b | 10 | BED versleutelt elke E van GEEN anders. Is dat een vaste vervanging? (ja of nee) | Nee | 1 | Herhaal: bij een vaste vervanging wordt elke letter altijd dezelfde andere letter; terug naar slide 9 |
 | 3 | 13 | Sleutelwoord BED: wat wordt KOM? | D (LSP) | 2 | De drie rijen opnieuw naast elkaar op het bord |
+| 3b | 13 | Is Caesar met sleutel 3 een sleutelwoord? (ja of nee) | Nee, het is één schuif voor alles | 2 | Zeg: een sleutelwoord geeft per letter een andere schuif, en herhaalt zich |
 | 4 | 15 | Elke kleur wordt steeds dezelfde andere kleur. Veilig? | A (nee, de vorm is nog te zien) | 3 | Terug naar slide 14, klik 1: "Wat zie je nog?" |
+| 4b | 15 | De sleutel is HERFST. Is dat een patroon in de versleutelde tekst? (ja of nee) | Nee, het patroon is wat de tekst verraadt | 1 en 3 | Zeg: patroon is hoe vaak een letter voorkomt, niet de sleutel; terug naar slide 9 |
 | 5 | 16 | Versleutel WAT met sleutelwoord BED | XEW | 2 | Nog één woord op het bord (KOM) |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 2: A denkt nog aan alles proberen, B vindt het alfabet te kort, D haalt kennen en verraden door elkaar.
+- Moment 2b, ja: de leerling ziet geen verschil tussen een vaste vervanging en een sleutelwoord. Moment 3b, ja: de leerling denkt dat elke schuifcode een sleutelwoord is.
 - Moment 3: A (LPN) gebruikt maar één schuif, B (JKJ) schuift terug, C (NSN) neemt het sleutelwoord in de verkeerde volgorde.
+- Moment 4b, ja: de leerling denkt dat het patroon de sleutel is.
 - Moment 4: B of C kijkt naar de kleuren zelf en niet naar het patroon, D haalt het aantal sleutels erbij.
 - Moment 5: XBU gebruikt één schuif, VWQ schuift terug, ZEU neemt het sleutelwoord in de verkeerde volgorde.
 
@@ -146,7 +151,7 @@ Op de slide staat:
 
 Wie controle 5 fout had, begint met jou aan opdracht 2a en 2b. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat is je volgende stap?" bij opdracht 2 en 3, "Hoe controleer je dat?" bij 4 en 5.
 
-**Huiswerk.** Havo: opdracht 6, ongeveer 15 minuten op de computer. Vwo: opdracht 4, 5a en 6, samen ongeveer 21 minuten. Wie opdracht 6 niet af krijgt, doet a tot en met c.
+**Huiswerk.** Havo: opdracht 6, ongeveer 15 minuten op de computer. Vwo: opdracht 4, 5a en 6, samen ongeveer 21 minuten. Wie opdracht 6 niet af krijgt, doet a tot en met c (voorspellen, onderzoeken en aanpassen).
 
 ## Afsluiting (exit-ticket)
 
@@ -187,10 +192,10 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 2: begin de
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- N2.1` vanuit `tooling/projects/informatica`). Slide 6, 9, 11, 12 en 14 kun je terugklikken.
-- [Werkblad](werkblad.md) met alfabetstrook, één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 6, 9, 11, 12 en 14 kun je terugklikken.
+- Het [werkblad](werkblad.md) met alfabetstrook, één per leerling.
 - Wisbordjes, stiften en briefjes voor het exit-ticket.
 - Python 3 voor opdracht 6 (thuis); in de les is geen computer nodig.
-- Het briefje en alle namen zijn bedacht voor deze les; er staan geen echte gegevens in.
+- Het briefje en alle namen bestaan niet echt; er staan geen echte gegevens in.
 - Feiten: 26! = 403 291 461 126 605 635 584 000 000, ongeveer 4,0 · 10^26; bij 10^12 sleutels per seconde is dat ongeveer 12,8 miljoen jaar (een rekenhulp, geen meting). Volgens Onze Taal is 18,91% van de letters in het Nederlands een e en 10,03% een n; in het korte briefje is E 22%. Vigenère is gekraakt met werk van Kasiski (1863) en Friedman (1920, gedrukt in 1922). ECB is de modus van AES waarbij gelijke blokken gelijke uitkomsten geven; CTR en GCM voorkomen dat. AES-sleutels zijn 128, 192 of 256 bit. Bronnen: NIST FIPS 197 (2001, herzien 2023), https://csrc.nist.gov/pubs/fips/197; NIST SP 800-38A en SP 800-38D; Onze Taal, Letterfrequentie in het Nederlands (onzetaal.nl/taalloket/letterfrequentie-in-het-nederlands); geraadpleegd 2026-12-08.
-- De slides gebruiken BED (3 letters) om de schuif te laten zien en HERFST (6 letters) voor de balken, omdat die dan zichtbaar vlak worden. De tellingen staan in `components/Balken.vue`.
+- De slides gebruiken BED (3 letters) om de schuif te laten zien en HERFST (6 letters) voor de balken, omdat die dan zichtbaar vlak worden.

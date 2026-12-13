@@ -99,13 +99,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welk datatype heeft het veld kluisnummer (214)? | B (geheel getal) | 2 | Slide 7 klik 2: zeg bij elk veld het datatype hardop |
+| 1b | 8 | Is `"7.4"`, met aanhalingstekens, een kommagetal? (ja of nee) | Nee | 2 | Herhaal: wat tussen aanhalingstekens staat, is tekst, ook als het op een getal lijkt |
 | 2 | 10 | Welke regel geeft de klas van Noor? | D (`leerling['klas']`) | 2 | Slide 9 klik 2 opnieuw; kleur de veldnaam tussen de haken |
+| 2b | 10 | Is `["Noor", "4a"]` een record? (ja of nee) | Nee | 2 | Herhaal: een record heeft veldnamen; hier moet je de index onthouden |
+| 2c | 10 | Is `("Noor", "4a", 214)` een rij? (ja of nee) | Nee | 1 | Herhaal: in een rij staan waarden van hetzelfde soort; dit is een tupel of record met verschillende soorten |
 | 3 | 13 | 1000 berichten met afzender, tekst en tijd: welke structuur? | A (een rij van records) | 3 | Slide 12: de drie vragen voor de berichten |
+| 3b | 13 | Is `[18, 21, 19]`, de temperaturen van drie dagen, een tupel? (ja of nee) | Nee | 1 | Herhaal: een tupel is een vaste groep; deze lijst kan groeien met een dag, dus het is een rij |
 | 4 | 14 | Vijf situaties: tupel, record of rij? | 1 tupel, 2 rij, 3 record, 4 tupel, 5 record | 1, 3 | De drie vragen hardop voor situatie 4 en 5 |
 
 Wat een fout antwoord betekent:
 
 - Moment 1: A (tekst) kijkt naar het nummer als label; zeg dat een telefoonnummer vaak tekst is omdat je er niet mee rekent, maar 214 hier een geheel getal. C (kommagetal) denkt aan "alle getallen". D haalt `aanwezig` en `kluisnummer` door elkaar.
+- Moment 1b, ja: de leerling kijkt naar het uiterlijk van de waarde en niet naar het datatype.
+- Moment 2b, ja: de leerling ziet elke groep waarden als een record.
+- Moment 2c, ja: de leerling noemt elke groep waarden een rij.
+- Moment 3b, ja: de leerling noemt elke lijst met haken een tupel.
 - Moment 2: A (`leerling[1]`) gebruikt een index bij een dictionary: `KeyError: 1`. B (`leerling.klas`) kent de punt van klassen (D1.26), maar die werkt hier niet. C haalt de haken door elkaar.
 - Moment 3: B (één record met 1000 velden) kan niets meer opzoeken. C of D bewaart één bericht, of mist de veldnamen.
 - Moment 4: "rij" bij 4 (robot) mist dat elke plek een eigen betekenis heeft (x, y). "tupel" bij 3 (leerling) mist de verschillende soorten waarden. "record" bij 2 (temperaturen) ziet de dagen als velden, maar het aantal verschilt per maand.
@@ -116,7 +124,7 @@ Wat een fout antwoord betekent:
 - Situatie 2 en 3, wij doen: in tweetallen, 2 minuten.
 - Situatie 4 en 5, jij doet: alleen, wisbordjes tegelijk omhoog (moment 4).
 
-De andere drie situaties staan op de visualisatiepagina `/vis/B2.2/tupel-record-of-rij-kiezen/`.
+De andere drie situaties staan in de visualisatie "Tupel, record of rij kiezen".
 
 ## Zelfstandig werken
 
@@ -183,10 +191,9 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 onder de 80%, laat da
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- B2.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Geen computers in de les. Opdracht 5c, 5d en 6 (vwo) en opdracht 7 kunnen thuis op de computer.
-- Onderdelen in `components/`: `TupelDoos` (slide 4), `RecordKaart` (slide 7) en `KiesStructuur` (slide 14). Slide 4 en 7 tonen bij elk kliknummer hetzelfde beeld. `KiesStructuur` bedien je in het venster dat de klas ziet, niet in de presentatorweergave; ga je van de slide af, dan begint de oefening opnieuw.
+- Slide 4 (de tupeldoos) en slide 7 (de recordkaart) zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld. Slide 14 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Ga je van de slide af, dan begint de oefening opnieuw.
 - `amsterdam.breedte = 53` (opdracht 7) geeft een `AttributeError` waarvan de tekst per Python-versie verschilt; de antwoorden noemen daarom alleen de soort fout.
 - Bron: `(52.37, 4.89)` is Amsterdam. Omgekeerd ligt de plek in de Indische Oceaan, voor de kust van Somalië.

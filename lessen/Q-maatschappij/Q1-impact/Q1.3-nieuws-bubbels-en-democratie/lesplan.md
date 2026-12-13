@@ -95,12 +95,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | De correctie bleef achter. Welke reden zit in het model? | A (ze begon later en minder mensen deelden haar) | 1 | Slide 6, klik 3 tot en met 5: "Wat verschilt tussen de twee?" |
+| 1b | 10 | Het nepbericht zelf. Is dat een correctie? (ja of nee) | Nee | 1 | Vraag: "Wat spreekt het tegen?" Een correctie spreekt een bericht tegen |
 | 2 | 12 | Mensen delen een bericht met één tik. Welke schakel? | C (verspreiden) | 2 | Slide 11 opnieuw, met een eigen voorbeeld bij elke schakel |
+| 2b | 12 | "Nieuws is tegenwoordig onbetrouwbaar." Is dat een schakel? (ja of nee) | Nee | 2 | Vraag: "Maken, verspreiden of controleren?" Een schakel is een stap in de reis |
 | 3 | 15 | Een platform verwijdert alles wat twijfelachtig is. Welk risico? | B (echte berichten verdwijnen ook) | 3 | Slide 14 opnieuw met een leerling die terecht kritiek schrijft |
+| 3b | 15 | "Een app maakt met één knop een nepfoto." Is dat een maatregel tegen nepnieuws? (ja of nee) | Nee | 3 | Zeg: een maatregel doet een school of platform tegen nepnieuws; dit is een effect van techniek |
 | 4 | 16 | Een factcheck komt pas na een dag. Welke schakel? | C (controleren) | 2 | Opdracht 2a klassikaal; maak het zelfstandig werken korter |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet elk bericht over hetzelfde onderwerp als een correctie. Moment 2b, ja: hij noemt een mening, geen stap. Moment 3b, ja: hij verwart een effect met een maatregel.
 - Moment 1, B: bedenkt een reden; in het model las iedereen wat hij zag. C: kijkt naar de inhoud; het model zegt niets over lengte. D: begrijpt de vraag niet. Vraag: "Staat dat in het model?"
 - Moment 2, A: kijkt naar het begin; het bericht bestaat al. B: denkt dat delen nakijken is. D: ziet de schakels niet.
 - Moment 3, A: draait het om; verwijderen vermindert juist nepberichten. C: een gevolg zonder verband. D: denkt dat verwijderen een correctie is. Vraag: "Wie verliest hier?"
@@ -162,10 +166,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (een verli
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q1.3` vanuit `tooling/projects/informatica`). Slide 6 gebruikt `components/Deelketen.vue`; het beeld hangt alleen aan het kliknummer.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Het model: 36 punten op een cirkel; elk punt kent de punten 3 en 8 stappen verderop, links en rechts. Het bericht begint bij punt 0, de correctie in ronde 3 bij punt 9. Punt u deelt het bericht door als (7u + 1) mod 10 < 8, en de correctie als (7u + 4) mod 10 < 4. De tellers (1, 5, 13, 25, 32, 36 en 0, 0, 0, 1, 5, 11, 17, 25, 28) zijn nagerekend met een script.
+- Het model: 36 punten op een cirkel; elk punt kent de punten 3 en 8 stappen verderop, links en rechts. Het bericht begint bij punt 0, de correctie in ronde 3 bij punt 9. Punt u deelt het bericht door als (7u + 1) mod 10 < 8, en de correctie als (7u + 4) mod 10 < 4. De tellers (1, 5, 13, 25, 32, 36 en 0, 0, 0, 1, 5, 11, 17, 25, 28) zijn nagerekend.
 - **Bronnen** (alleen in de sprekersnotities; de les werkt ook zonder):
   - Nieuwsgebruik in Nederland: Reuters Institute for the Study of Journalism, Digital News Report 2026 – Netherlands, https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/netherlands, geraadpleegd 2026-12-07.
   - Onjuist nieuws verspreidt zich verder en sneller dan juist nieuws, volgens één bekend onderzoek op Twitter (2006–2017): Vosoughi, Roy en Aral, The spread of true and false news online, Science 359(6380), 2018, pp. 1146–1151, https://doi.org/10.1126/science.aap9559. Zeg "één onderzoek vond".

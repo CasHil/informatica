@@ -95,13 +95,18 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welk woord kun je met dit diagram maken? | A (3,4,5) | 1 | Loop het diagram samen, met de vinger op het scherm |
+| 1b | 8 | Is een tekening met ja-nee-vragen een syntaxdiagram? (ja of nee) | Nee | 1 | Zeg: in een syntaxdiagram kies je zelf de weg |
 | 2 | 11 | Welk woord maakt `<x> ::= "a" <x> \| "b"`? | C (aab) | 2 | Leid aab samen af: x, a x, a a x, a a b |
+| 2b | 11 | Is `<teken> ::= "+" \| "-"` BNF? (ja of nee) | Ja | 2 | Laat zien: punthaken, `::=` en aanhalingstekens |
+| 2c | 11 | Is `<teken> ::= "+" \| "-"` een lus? (ja of nee) | Nee | 2 | Vraag: "Noemt de regel zichzelf?" |
 | 3 | 14 | Welk getal is geen decinteger? | D (007) | 3 | Slide 13: loop de weg voor 000 en 007 |
 | 4 | 15 | Ja of nee per woord van de minitaal | ja, nee, nee, ja | 1 en 3 | Opdracht 1 samen, per woord met de vinger op de regels |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B (`3,,4`): de leerling ziet niet dat na de komma weer een cijfer moet. C (`,3`): de leerling begint met de lus. D (`34`): de komma vergeten.
+- Moment 1b, ja: de leerling ziet het diagram als stroomschema.
+- Moment 2b, nee: de leerling denkt dat BNF iets anders is dan de pijlregel van B4.1. Moment 2c, ja: de leerling ziet elke keuze als herhaling.
 - Moment 2, A: de b staat altijd achteraan. B: na b is x af. D: de b wordt niet herhaald.
 - Moment 3, A (`700`): de leerling denkt dat een getal niet op nullen mag eindigen. B (`0`): de plus in `"0"+` vergeten; één nul mag. C (`000`): de leerling ziet niet dat `"0"+` ook meer nullen toestaat.
 - Moment 4: `a1=5` met ja: in deze minitaal heeft een naam alleen letters. `x=007` met ja: de regel voor niet_nul niet toegepast.
@@ -109,7 +114,7 @@ Wat een fout antwoord betekent:
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
 1. Jij doet het voor: `ab=42`. "De naam is a en b, twee letters. Dan het =. Dan het getal 42: niet_nul 4, cijfer 2."
-2. Samen: `x=007` in tweetallen. Een getal is 0, of een niet_nul met cijfers. 007 begint met 0, dus daarna mag niets meer komen.
+2. Samen: `x=007` in tweetallen. Help wie twijfelt met een vraag: "Wat weet je nu al?" Een getal is 0, of een niet_nul met cijfers. 007 begint met 0, dus daarna mag niets meer komen.
 3. Alleen: `a1=5` en `x=0`, ja of nee op het wisbordje (moment 4).
 
 ## Zelfstandig werken

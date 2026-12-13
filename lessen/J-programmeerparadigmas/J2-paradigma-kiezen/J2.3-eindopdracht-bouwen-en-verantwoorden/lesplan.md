@@ -12,7 +12,7 @@
 | **Volgende les** | geen: dit is de laatste les van het thema Programmeerparadigma's |
 | **Voorkennis** | de drie paradigma's en wat er verandert en waar de regel woont (J1.7); de drie vragen, de drie criteria begrijpelijk, wijzigbaar en testbaar, de keuzekaart en zwakke argumenten (J2.1); omzetten met het vangnet, mijlpalen, de vergelijking in vier zinnen en de wijzigingstest (J2.2); functioneel, objectgeoriënteerd en recursie (J1.2 tot en met J1.6); testen met gewone gevallen en randgevallen (D2.3, D1.9); lijst van dictionaries (D1.17) |
 
-**Dit is de startles van de eindopdracht.** In 50 minuten krijgt de klas de opdracht, de beoordeling en een plan dat je aftekent, en begint ze aan de code. Het meeste werk gebeurt thuis. Wie mijlpaal 3 van J2.2 niet haalde, bespreekt eerst met je wat er is omgezet, voordat je mijlpaal 1 aftekent. Hoe zwaar het cijfer meetelt, staat in het PTA van je school. Het beoordelingsmodel staat in de [antwoorden](antwoorden.md).
+**Dit is de startles van de eindopdracht.** In 50 minuten krijgt de klas de opdracht, de beoordeling en een plan dat je aftekent, en begint ze aan de code. Het meeste werk gebeurt thuis. Wie mijlpaal 3 van J2.2 niet haalde, bespreekt eerst met je wat er is omgezet, voordat je mijlpaal 1 aftekent. Hoe zwaar het cijfer meetelt, staat in het PTA van je school. Het beoordelingsmodel staat bij slide 9.
 
 ## Leerdoelen
 
@@ -52,7 +52,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 6 minuten.
 - Goed: A (het probleem). Een keuze zonder het probleem is een gok.
 - B, C of D: zoekt een stuk code, maar de vraag gaat over de redenering.
 
-Vraag daarna: "Wat is er nog meer zwak aan deze zin?" ("sneller" zonder meting). En: "Wat gebeurt er als `gemiddelde` uit J2.2 een lege lijst krijgt?" (`ZeroDivisionError`). Dat randgeval hoort straks in de tests. Was bij het exit-ticket van J2.2 vraag 3 minder dan 80% goed, laat dan eerst een vergelijking met reden uit de antwoorden van J2.2 zien.
+Vraag daarna: "Wat is er nog meer zwak aan deze zin?" ("sneller" zonder meting). En: "Wat gebeurt er als `gemiddelde` uit J2.2 een lege lijst krijgt?" (`ZeroDivisionError`). Dat randgeval hoort straks in de tests. Was bij het exit-ticket van J2.2 vraag 3 minder dan 80% goed, laat dan eerst een vergelijking met een criterium, een reden en een nadeel op het bord zien.
 
 ## Uitleg in kleine stappen
 
@@ -75,6 +75,22 @@ Zeg erbij: "Beide programma's werken even goed. Het verschil zit alleen in de ve
 **Slides 6 en 7, 3 minuten.** De drie onderdelen: de kern, een tweede versie, een verantwoording met tests. De regel: minstens één versie is functioneel of objectgeoriënteerd. Imperatief kan het best passen, als de tweede versie dat niet is. Bij de vijf problemen: het paradigma volgt uit de drie vragen; bij C en E zijn er twee verdedigbaar. Een eigen idee mag, na jouw goedkeuring.
 
 **Slide 9, 3 minuten.** Zeven onderdelen, samen 100 punten, elk op niveau 0 tot en met 3; niveau 2 is wat je van iedereen verwacht. Zeg: "Alles op niveau 2 is een 7,0." De afweging en de werking tellen het zwaarst. Noem ook het gesprek (onderdeel 7) en de regels over eigen werk; zeg of een AI-hulp mag.
+
+### Het beoordelingsmodel
+
+Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je van iedereen verwacht.
+
+| # | Onderdeel | Punten | Niveau 2 |
+| --- | --- | --- | --- |
+| 1 | Probleem en keuze | 15 | De drie vragen zijn toegepast op het eigen probleem en de keuze volgt uit een eigenschap van het probleem |
+| 2 | De afweging | 20 | Twee criteria met een reden, een echt nadeel en een alternatief |
+| 3 | Het programma werkt | 20 | Alle kerneisen werken in de gewone gevallen en de basiseisen van het niveau zijn gehaald |
+| 4 | Het paradigma echt gebruikt | 15 | De leerling wijst het kenmerk in de code aan |
+| 5 | Tests | 10 | Havo zes tests met één randgeval, vwo acht met twee; allemaal uitgevoerd, met de uitkomst erbij |
+| 6 | Vergelijking met de tweede versie | 10 | Dezelfde uitkomst en een verschil dat in de code te zien is; vwo ook de wijzigingstest |
+| 7 | Uitleg in het gesprek | 10 | De leerling legt in eigen woorden uit wat een regel doet en waarom hij er staat |
+
+Punten per onderdeel zijn het aantal punten maal het niveau, gedeeld door 3. Het cijfer is 1 + 9 × (totaal : 100). Alles op niveau 1 is een 4,0, alles op niveau 2 een 7,0 en alles op niveau 3 een 10,0. Een verantwoording zonder nadeel of alternatief haalt bij onderdeel 2 hoogstens niveau 1. Een klasse als doos met losse functies, of een `map` met een functie die print, haalt bij onderdeel 4 hoogstens niveau 1.
 
 ## Voordoen (hardop denken)
 
@@ -111,7 +127,7 @@ Wat een fout antwoord betekent:
 **Slide 13, 7 minuten: het planblad.**
 
 1. Regel 1 doe jij voor: een probleem kiezen.
-2. Regel 2 doet de klas samen, bij het probleem van één leerling.
+2. Regel 2 doet de klas samen, bij het probleem van één leerling. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. De rest vult iedereen alleen in. Dan gaan probleem, drie vragen en paradigma op het wisbordje: dat is moment 4.
 4. Loop langs, lees het planblad en teken mijlpaal 1 af.
 
@@ -181,9 +197,8 @@ Na de les: vraag 1 met een plan dat klopt … %, keuze zonder reden … %, uren 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J2.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling; de leerling bewaart het en levert het met het werk in. De [antwoorden](antwoorden.md) bevatten het beoordelingsmodel, een uitwerking per probleem, een sterke en een zwakke verantwoording, en de handleiding voor het gesprek.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling; de leerling bewaart het en levert het met het werk in.
 - Wisbordjes en stiften, de klassenlijst voor de parafen, briefjes voor het exit-ticket, de inleverdata.
 - Computers met Python 3.11 of nieuwer; thuis ook Python (bijvoorbeeld Thonny).
-- Slide 3 gebruikt `TweeVerantwoordingen`; het beeld hangt alleen aan het kliknummer.
+- Slide 3 is interactief en werkt met klikken. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De regels over eigen werk volgen D1.25; de regels van de school gaan vóór. Beslis vooraf of een AI-hulp mag.

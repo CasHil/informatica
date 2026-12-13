@@ -79,6 +79,8 @@ Daarna, mondeling:
 4. Slide 5, de regelmachine: laat voorspellen welke knop je indrukt. Maak `3+4`, dan `1+2+3`. "Kan de machine `34` maken?" Probeer het: nee. Een leerling legt uit waarom.
 5. Slide 6: nu de naam. Een grammatica is een stel regels dat woorden maakt; alle woorden samen vormen de taal.
 
+**Slides 8 en 9, 3 minuten.** Leg eerst de nonterminal uit en laat de klas hem meteen toepassen: "Wijs in `CIJFER → 7` de nonterminal aan." Goed: CIJFER. Leg dan de terminal uit: "En welke terminals staan in de regelmachine?" Goed: de cijfers 0 tot en met 9 en het plusteken.
+
 **Slide 13, 2 minuten.** De nonterminal staat nu ook rechts. "Elke keer dat ik deze regel kies, komt er een plus en een cijfer bij." Klik: `7`, `7+7`, `7+7+7`. "Twee regels, en toch oneindig veel woorden."
 
 **Slide 17, 3 minuten.** De klas zegt per getal ja of nee voordat je klikt. Typ daarna `007` echt in Python om de foutmelding te laten zien. "Python heeft een regelboek dat 007 niet toestaat. De echte regel schrijven we op in B4.3."
@@ -106,23 +108,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Welke symbolen in SOM → CIJFER + SOM zijn nonterminals? | A (SOM en CIJFER) | 2 | Slides 8 en 9: "Kun je dit nog vervangen?" |
+| 1b | 10 | Is het plusteken in SOM → CIJFER + SOM een terminal? (ja of nee) | Ja | 2 | Vraag: "Moet er nog iets voor in de plaats komen?" |
 | 2 | 12 | Je hebt 7 + SOM, je wilt 7+2. Welke regel nu? | D (SOM → CIJFER) | 1 | Bouw samen 5+1 |
 | 3 | 14 | Hoeveel woorden heeft de Somtaal? | C (oneindig veel) | 2 | Slide 5: maak een woord met tien cijfers |
+| 3b | 14 | Is een lijst met alle woorden van de Somtaal een grammatica? (ja of nee) | Nee | 2 | Zeg: een grammatica is een stel regels dat woorden maakt, geen lijst |
 | 4 | 15 | Een woord en een bijna-woord van de Stallingtaal | Letter A, B of C, dan twee cijfers | 1 | Opdracht 1 samen, stap voor stap |
 | 5 | 16 | Rij D en E erbij: welke regel verandert? | B (LETTER) | 3 | Opdracht 3a samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, C: de leerling ziet CIJFER rechts van de pijl niet als iets wat nog vervangen moet worden. B of D: terminal en nonterminal omgedraaid.
+- Moment 1b, nee: de leerling denkt dat alles rechts van de pijl nog vervangen moet worden.
 - Moment 2, A: de leerling wil nog een plus. B: er staat nog geen CIJFER om te vervangen.
 - Moment 3, A, B of D: de leerling stopt bij een vast aantal. Vraag: "Wat houdt me tegen om er nog een plus aan te hangen?"
+- Moment 3b, ja: de leerling ziet een grammatica als een lijst van woorden.
 - Moment 4: A7 (te kort), D12 (D is geen LETTER), 12A (verkeerde volgorde), AB1 (twee letters).
 - Moment 5, C: letters bij de cijfers; dan is D5E een woord. A of D: de leerling ziet de regels als één blok.
 
 **Slides 15 en 16, 7 minuten: werkblad opdracht 1.**
 
 1. Jij doet het voor: A07 op het bord (opdracht 1a).
-2. Samen: C99 in tweetallen (opdracht 1b).
+2. Samen: C99 in tweetallen (opdracht 1b). Help wie twijfelt met een vraag: "Wat weet je nu al?" of "Welk hoofdletterwoord staat het meest links?"
 3. Alleen: een woord en een bijna-woord op het wisbordje (opdracht 1c en 1d, moment 4). Daarna slide 16, moment 5.
 
 ## Zelfstandig werken
@@ -152,9 +158,9 @@ Huiswerk: havo de rest van opdracht 4 en 5, ongeveer 10 minuten; vwo de rest van
 
 **Slide 19, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Maak een woord met de Somtaal. Schrijf elke stap op. (doel 1)
-2. Wat is het verschil tussen een terminal en een nonterminal? (doel 2)
-3. Maak van de Somtaal een taal met ook het minteken. (doel 3; `SOM → CIJFER - SOM` erbij)
+1. Maak een woord met de Somtaal. Schrijf elke stap op. (doel 1; goed: elke stap met een regel, tot er alleen terminals staan)
+2. Wat is het verschil tussen een terminal en een nonterminal? (doel 2; goed: een nonterminal moet nog vervangen worden, een terminal blijft staan)
+3. Maak van de Somtaal een taal met ook het minteken. (doel 3; goed: `SOM → CIJFER - SOM` erbij)
 
 Noteer na de les per vraag het percentage goed. Let bij vraag 1 op afleidingen die stoppen terwijl er nog een hoofdletterwoord staat, en bij vraag 3 op `CIJFER → -`. Is vraag 1 onder de 80%, bouw dan aan het begin van B4.2 eerst samen een woord van de Somtaal.
 

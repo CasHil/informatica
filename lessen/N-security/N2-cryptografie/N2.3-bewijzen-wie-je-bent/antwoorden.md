@@ -12,7 +12,11 @@ Alle hashes en stempels zijn berekend met Python 3 (`hashlib.sha256`, `hmac`, ee
 
 **a.** (T1) Anders. Uitvoer: `aa129398` en `930ff23b`.
 
-**b.** (T2)
+**b.** (T1) De tekst `kersen-42Betaal Noor 5 euro`: het geheim en het bericht aan elkaar, zonder spatie ertussen. Daarvan wordt de hash genomen.
+
+**c.** (T1) `print(stempel(geheim, "Betaal Daan 5 euro"))` geeft `81c87dd5`. Heel anders dan `aa129398`: één ander woord in het bericht geeft een totaal andere hash.
+
+**d.** (T2)
 
 ```python
 def controleer(geheim, bericht, gegeven):
@@ -24,13 +28,13 @@ print(controleer(geheim, "Betaal Noor 500 euro", "aa129398"))
 
 Uitvoer: `True` en `False`. Elke vorm met `return` en een vergelijking is goed.
 
-**c.** (T1) `stempel(geheim, "Betaal Noor 500 euro")` geeft `8d34d6fa`.
+**e.** (T1) `stempel(geheim, "Betaal Noor 500 euro")` geeft `8d34d6fa`.
 
-**d.** (T2) Wie het geheim kent, kan een geldig stempel maken. Noor kent het geheim om te kunnen controleren, en kan dus ook vervalsen. Daarom is een gedeeld geheim niet genoeg voor een handtekening: je wilt dat iedereen kan controleren en alleen Sam kan maken (twee sleutels).
+**f.** (T2) Wie het geheim kent, kan een geldig stempel maken. Noor kent het geheim om te kunnen controleren, en kan dus ook vervalsen. Daarom is een gedeeld geheim niet genoeg voor een handtekening: je wilt dat iedereen kan controleren en alleen Sam kan maken (twee sleutels).
 
-**e.** (vwo, T1) `hmac.new(geheim.encode(), "Betaal Noor 5 euro".encode(), "sha256").hexdigest()[:8]` geeft `86ba4d7c`, dus niet hetzelfde als `aa129398`.
+**g.** (vwo, T1) `hmac.new(geheim.encode(), "Betaal Noor 5 euro".encode(), "sha256").hexdigest()[:8]` geeft `86ba4d7c`, dus niet hetzelfde als `aa129398`.
 
-**f.** (vwo, I) Een HMAC is een bewezen manier om een hash en een geheim te combineren. Bij `hash(geheim + bericht)` kan bij sommige hashfuncties (waaronder SHA-256) iemand die het stempel kent, tekst achter het bericht plakken en een nieuw geldig stempel maken zonder het geheim te kennen (lengte-uitbreiding). De leerling hoeft de details niet te geven; "een HMAC is veiliger gebouwd" met een bron is genoeg. Bron: H. Krawczyk, M. Bellare & R. Canetti (1997), HMAC: Keyed-Hashing for Message Authentication, RFC 2104; NIST FIPS 198-1.
+**h.** (vwo, I) Een HMAC is een bewezen manier om een hash en een geheim te combineren. Bij `hash(geheim + bericht)` kan bij sommige hashfuncties (waaronder SHA-256) iemand die het stempel kent, tekst achter het bericht plakken en een nieuw geldig stempel maken zonder het geheim te kennen (lengte-uitbreiding). De leerling hoeft de details niet te geven; "een HMAC is veiliger gebouwd" met een bron is genoeg. Bron: H. Krawczyk, M. Bellare & R. Canetti (1997), HMAC: Keyed-Hashing for Message Authentication, RFC 2104; NIST FIPS 198-1.
 
 ## Opdracht 3: Kijk een handtekening na
 

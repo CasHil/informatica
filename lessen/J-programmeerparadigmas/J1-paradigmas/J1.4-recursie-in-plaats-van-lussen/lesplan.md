@@ -115,8 +115,8 @@ Zeg na klik 6: "Dit zijn de leerlingen die stonden te wachten." Zeg na klik 11: 
 **Slide 16, 5 minuten.** Werkblad opdracht 1, `aantal(lijst)`.
 
 - Ik doe 1a: "Hoeveel elementen heeft een lege lijst? Nul." Schrijf `return 0` op de puntjes.
-- Wij doen 1b in tweetallen: het eerste element telt 1 mee, de rest vraag je door: `1 + aantal(lijst[1:])`.
-- Jij doet 1c: de tabel voor `aantal([7, 7, 7])`, daarna het antwoord op het wisbordje.
+- Wij doen 1b in tweetallen: het eerste element telt 1 mee, de rest vraag je door: `1 + aantal(lijst[1:])`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
+- Jij doet 1c: schrijf eerst je voorspelling voor `aantal([7, 7, 7])` op, speel dan de tabel na en laat daarna het antwoord zien op het wisbordje.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -202,10 +202,9 @@ Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één rec
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Vier kaartjes met 3, 1, 4 en 2, een stoel en bordruimte voor het spel op slide 3.
 - Computers met Python, bijvoorbeeld met Thonny, voor opdracht 4 tot en met 7. Ontdekken en opdracht 1 tot en met 3 zijn op papier.
 - De foutmeldingen op slide 11 en 12 zijn die van Python 3.11 en nieuwer. Tot en met 3.10 staat er achter `RecursionError` soms nog iets als ` in comparison`. De grens is standaard 1000 kaders; in Thonny kan hij iets lager zijn.
-- Slide 4 (`RijSom`), slide 8 (`GeheugenSpoor`) en slide 14 (`Vertaal`) hangen alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
+- Slide 4, 8 en 14 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

@@ -65,7 +65,7 @@ Vraag daarna mondeling:
 1. Eerst aan wie bij het exit-ticket van D1.26 op vraag 2 vastliep: "Wat is self op het moment dat Python in raak is?" Het object van `noor`, het object voor de punt.
 2. Uit B1.2: "Een lijst heeft 500 namen. Hoeveel vergelijkingen kost lineair zoeken hoogstens?" 500. Het team loopt straks zijn spelers op dezelfde manier langs.
 
-Deze les bouwt op D1.26 (`Speler`, "Wie staat er voor de punt?", het gele kaartje `self`, de animatie `ObjectSpoor`), op het huiswerk van D1.26 (de klasse `Nummer`, opdracht 5 daar), op het naamkaartje uit D1.13 en D1.17, en op `leerlingen[1]["cijfer"]` uit D1.17.
+Deze les bouwt op D1.26 (`Speler`, "Wie staat er voor de punt?", het gele kaartje `self`), op het huiswerk van D1.26 (de klasse `Nummer`, opdracht 5 daar), op het naamkaartje uit D1.13 en D1.17, en op `leerlingen[1]["cijfer"]` uit D1.17.
 
 ## Uitleg in kleine stappen
 
@@ -147,19 +147,22 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Wat print `rood.spelers[2].naam`? | B (Yara) | 1 | Slide 6, klik 7; samen `rood.spelers[0].levens` lezen |
+| 1b | 7 | Na `rood.voeg_toe(noor)`: houdt Rood een kopie van Noor vast, ja of nee? | Nee | 1 | Slide 6, klik 5: de lijst houdt kaart 1 zelf vast |
 | 2 | 9 | Welke regel vraagt een speler of hij leeft? | C (`if speler.leeft():`) | 2 | Slide 8, klik 4 en 5: "Wie weet het antwoord?" |
 | 3 | 11 | Noor in Rood, drie keer geraakt: wat print `rood.aantal_levend()`? | A (0) | 3 | Slide 10, klik 4 en 5; één kaart en een lijst op het bord |
+| 3b | 11 | Twee spelers heten allebei Sam. Zijn dat één gedeeld object, ja of nee? | Nee | 3 | Slide 10, klik 4: gedeeld is één kaart op twee plekken |
 | 4 | 12 | Opdracht 2c: de drie getallen | `4 2 2` | 2 en 3 | 2c samen op het bord, zelfstandig werken korter |
 
 **Slide 12, 5 minuten: opdracht 2.**
 
-1. 2a samen: schrijf `totaal_levens` op het bord en denk hardop. "Wie weet hoeveel levens een speler heeft? De speler. Ik loop `self.spelers` langs en tel `speler.levens` op."
-2. 2b in tweetallen: `raak_iedereen` roept van elke speler `raak` aan. Eén tweetal leest voor. Wijs aan: het team verandert de levens niet zelf.
+1. 2a samen: pas `aantal_levend` op het bord aan tot `totaal_levens` en denk hardop. "Wie weet hoeveel levens een speler heeft? De speler. Ik loop `self.spelers` langs en tel `speler.levens` op."
+2. 2b in tweetallen: pas `aantal_levend` aan tot `raak_iedereen`. Die roept van elke speler `raak` aan. Eén tweetal leest voor. Wijs aan: het team verandert de levens niet zelf.
 3. 2c alleen, daarna de drie getallen op het wisbordje.
 
 Wat een fout antwoord betekent:
 
 - Moment 1: A (Daan) telt de indexen vanaf 1; C (Rood) stopt bij het team; D denkt dat twee punten niet mogen.
+- Moment 1b, ja: de leerling denkt dat `voeg_toe` een kopie maakt. Moment 3b, ja: de leerling denkt dat gelijke waarden één object maken.
 - Moment 2: A (`leeft(speler)`) is de losse functie van vóór D1.26 (`NameError`); B (`self.leeft()`) vraagt het aan het team zelf (`AttributeError`), de fout die deze vraag moet vangen; D (`Speler.leeft()`) vraagt het aan de mal.
 - Moment 3: B (1) denkt dat het team een kopie kreeg, de belangrijkste misconceptie van de les; C (3) haalt `aantal_levend` en `levens` door elkaar; D denkt dat `noor` niet meer mag.
 - Moment 4: `4 2 3` ziet `blauw.spelers[2]` als kopie; `5 2 3` slaat die regel over; `4 3 2` telt Yara met 0 levens mee.
@@ -238,6 +241,6 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Vier rolkaarten op A4 (drie keer Speler, één keer Team, tekst hierboven bij Uitleg in kleine stappen) en een stift per speler.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 5, 6c tot en met 6g en 7. Opdracht 1, 2, 3, 6a en 6b zijn op papier.
-- Het bestand `afspeellijst.py` met de klassen `Nummer` en `Afspeellijst` (antwoorden, opdracht 4).
-- Slide 6, 8 en 10 gebruiken het gedeelde onderdeel `ObjectSpoor`, hetzelfde als in D1.26. Het beeld hangt alleen aan het kliknummer.
-- De meldingen in het werkblad en de antwoorden zijn die van Python 3.11 en nieuwer; de laatste regel is in oudere versies van Python 3 gelijk.
+- Een bestand `afspeellijst.py` met de klassen `Nummer` en `Afspeellijst` van opdracht 3, klaargezet voor opdracht 4.
+- Slide 6, 8 en 10 zijn animaties zoals in D1.26. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
+- De meldingen in het werkblad zijn die van Python 3.11 en nieuwer; de laatste regel is in oudere versies van Python 3 gelijk.

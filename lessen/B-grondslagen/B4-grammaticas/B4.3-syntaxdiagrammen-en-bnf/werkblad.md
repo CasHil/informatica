@@ -113,7 +113,9 @@ Een taal voor sommen met haakjes. Een cijfer is 0 tot en met 9.
 
 Hiervoor heb je een computer met Python nodig, bijvoorbeeld Thonny.
 
-**a.** Typ deze toekenningen één voor één: `x=007`, `a1=5`, `x=0`, `ab=42`. Welke geven een SyntaxError? ..................
+**a.** Welke van deze toekenningen geven volgens jou een SyntaxError: `x=007`, `a1=5`, `x=0`, `ab=42`? Typ ze daarna één voor één en schrijf op welke het echt zijn.
+
+Verwachting: ..................  Uitkomst: ..................
 
 **b.** Noem twee dingen die Python wel toestaat en de minitaal niet.
 

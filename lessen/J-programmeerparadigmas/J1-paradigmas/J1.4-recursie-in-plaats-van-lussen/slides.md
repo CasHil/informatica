@@ -99,7 +99,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het spel: de klas heeft het idee dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: in een functioneel programma verandert niets, dus er is geen lus met een vakje dat verandert. Herhalen gaat dan met een functie die zichzelf aanroept. Talen als Haskell hebben geen for of while. In Python mag je allebei, en straks kies je zelf.
 -->
@@ -355,7 +355,7 @@ Wat geeft `aantal([7, 7, 7])`? Schrijf het getal op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Hoeveel elementen heeft een lege lijst? 0. Dat is het basisgeval." We doen 1b in tweetallen: wat telt dit kader zelf mee? Eén, het eerste element. Jij doet 1c: de tabel invullen voor aantal([7, 7, 7]), van boven naar beneden de vragen, van onder naar boven de antwoorden.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Hoeveel elementen heeft een lege lijst? 0. Dat is het basisgeval." We doen 1b in tweetallen: wat telt dit kader zelf mee? Eén, het eerste element. Jij doet 1c: eerst de voorspelling opschrijven, dan de tabel invullen voor aantal([7, 7, 7]), van boven naar beneden de vragen, van onder naar boven de antwoorden. Bij het wij doen help ik met een vraag, niet met het antwoord: "Wat weet je nu al?"
 Na de tabel schrijft de klas het antwoord op het wisbordje. Dan klik ik: 3.
 Wie 1 schrijft, telt alleen het eerste kader. Wie 4 schrijft, telt de lege lijst mee als element. Wie 7 schrijft, telt de waarden op in plaats van de elementen.
 Heeft minder dan 80% het goed, maak dan de tabel van opdracht 1c samen af op het bord en kort het zelfstandig werken in.

@@ -120,15 +120,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welke antwoorden geeft `ouder(X, daan)`? | B (X = noor) | 1 | Slide 6 vanaf klik 3: "Welk woord staat op de plek van het gat?" |
+| 1b | 7 | Is `ouder(sam, X)` een feit? (ja of nee) | Nee, het heeft een gat: het is een vraag | 1 | Slide 6, klik 1: een feit is waar, een vraag zoekt |
 | 2 | 9 | Welke vraag vindt de dochters van Noor? | D | 2 | Teken de schakel K op het bord, dan slide 8 klik 2 |
+| 2b | 9 | Heeft Y in één antwoord twee verschillende waarden? (ja of nee) | Nee, in één antwoord overal dezelfde waarde | 2 | Slide 8, klik 2 en 3: elk antwoord is een eigen ronde |
 | 3 | 12 | Wat geeft deze aanroep van `past` terug? | A (`{"X": "noor"}`) | 3 | Slide 11 vanaf klik 4 |
 | 4 | 14 | Hoeveel antwoorden geeft `vraag([["vrouw", "X"]])`? | C (3) | 3 | Slide 6, tel hoe vaak "past" staat |
 | 5 | 16 | Hoeveel antwoorden geeft `ouder(X, Y), vrouw(Y)`? | 3 | 1 en 2 | Maak 1c samen, doel voor doel |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet een gat niet als verschil tussen feit en vraag.
 - Moment 1, A (sam): geeft de grootouder. C: het gat staat op de verkeerde plek. D: `ouder(noor, daan)` over het hoofd gezien.
 - Moment 2, A: de gedeelde variabele ontbreekt. B: `ouder` omgedraaid. C: `vrouw` behandeld als persoon.
+- Moment 2b, ja: de leerling denkt dat een variabele van waarde verandert, zoals in Python.
 - Moment 3, B (`None`): denkt dat het patroon niet past. C (`{}`): vergeet dat X een waarde krijgt. D: het antwoord is een dictionary, geen lijst.
 - Moment 4, A (1): denkt dat de motor stopt bij het eerste antwoord. B (2): Fenna gemist. D (8): alle feiten geteld.
 - Moment 5, 5: alleen het eerste doel geteld. 8: alle feiten. 2: Fenna gemist.
@@ -136,7 +140,7 @@ Wat een fout antwoord betekent:
 **Slide 16, 4 minuten: werkblad opdracht 1.**
 
 - 1a doe jij voor: "Alleen ouder(yara, mees) past. X is yara."
-- 1b samen: eerst is K daan of fenna, dan blijft alleen fenna een vrouw.
+- 1b samen: eerst is K daan of fenna, dan blijft alleen fenna een vrouw. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - 1c alleen. Na een minuut het aantal antwoorden op het wisbordje: dat is moment 5.
 
 ## Zelfstandig werken
@@ -145,7 +149,7 @@ Wat een fout antwoord betekent:
 
 | Opdracht | Soort | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- | --- |
-| 2a, 2b | vastzetting | Vragen voor kleinkinderen en moeder | in de les | overslaan |
+| 2a, 2b | vastzetting | Een vraag aanpassen tot de kleinkinderen; een vraag voor de moeder schrijven | in de les | overslaan |
 | 2c | verdieping | Waarom `ouder(X, Y), ouder(Y, X)` niets geeft | in de les | in de les |
 | 3a | vastzetting | Vier vragen voorspellen en op de computer controleren | in de les | in de les |
 | 3b, 3c | synthese | Drie doelen; de functie `kleinkinderen_van` | huiswerk | huiswerk |
@@ -198,10 +202,9 @@ Na de les: vraag 2 goed … %, `ouder(X, Y), ouder(Z, daan)` … %, anders … %
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.8` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - [logica.py](logica.py): de motor (ongeveer 50 regels, alleen Python). Zet het bij de leerlingen klaar en open het in je eigen editor voor slide 13.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3 tot en met 6; mag ook thuis. Opdracht 4c noemt een `KeyError`; die melding is op alle versies gelijk.
-- Slide 6 en 8 (`VraagSpoor`) rekenen het spoor uit met hetzelfde zoekalgoritme als `logica.py`. Slide 3 en 4 gebruiken `FeitenKaarten`.
+- Slide 3, 4, 6 en 8 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Het spoor op slide 6 en 8 volgt hetzelfde zoekalgoritme als `logica.py`.
 - Achtergrond: echt Prolog (rond 1972) kan regels die regels aanroepen, lijsten in feiten en terugkeren bij een mislukte poging. Wie meer wil: SWI-Prolog (niet nodig voor deze les).

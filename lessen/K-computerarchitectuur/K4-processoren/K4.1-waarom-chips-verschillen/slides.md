@@ -234,6 +234,7 @@ clicks: 1
 CONTROLE 2 (0:23 tot 0:25). Doel 1 en 2. Wisbordjes, tegelijk omhoog.
 Goed: D. Een programma dat alles na elkaar doet, gebruikt één kern. De andere kernen wachten.
 Wie A kiest, denkt dat kernen altijd werk verdelen; ronde 3 liet het tegendeel zien. Wie B kiest, denkt dat meer kernen een tragere chip geven. Wie C kiest, denkt aan een fout; het programma draait gewoon.
+Daarna controle 2b, mondeling op het wisbordje: "Zijn acht kernen hetzelfde als één kern met een acht keer zo hoge klok, ja of nee?" Nee: acht kernen zijn acht processors naast elkaar, een hogere klok maakt één kern sneller. Ja betekent dat kern en klok door elkaar lopen.
 Heeft minder dan 80% het goed, dan doe ik ronde 3 van de ontdekking opnieuw in de chipkiezer: laptop, bijna alles na elkaar, 1 kern op 4 GHz tegen 8 kernen op 2 GHz (25 tegen 45,6).
 -->
 
@@ -310,7 +311,7 @@ clicks: 1
 <Keuze :opties="['Eén snelle kern', 'Heel veel kernen en grafische chips', 'Een chip van een horloge', 'Een chip met alleen veel geheugen']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:34). Werkblad opdracht 2 (de tabel met apparaten). Ik doe de eerste regel voor (deurbel, zie slide 9), wij doen de supercomputer samen: grens (stroom en koeling, miljoenen watts), werk (extreem goed te verdelen: veel cellen van de atmosfeer), keuze (heel veel kernen, vaak grafische chips). Jij doet de overige drie regels zelf.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:34). Werkblad opdracht 2 (de tabel met apparaten). Ik doe de eerste regel voor (deurbel, zie slide 9), wij doen de supercomputer samen, en ik help met een vraag, niet met het antwoord ("Wat weet je nu al?"): grens (stroom en koeling, miljoenen watts), werk (extreem goed te verdelen: veel cellen van de atmosfeer), keuze (heel veel kernen, vaak grafische chips). Jij doet de overige drie regels zelf.
 Goed (slide, wisbordje): B. Wie A kiest, kiest voor een taak die niet te verdelen is. Wie C kiest, neemt de grens van een horloge. Wie D vergeet dat rekenen ook kernen vraagt.
 Heeft minder dan 80% het goed, dan loop ik de drie vragen van slide 8 hardop door met de supercomputer, regel voor regel.
 -->

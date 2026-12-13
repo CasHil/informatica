@@ -103,7 +103,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na het spel: de klas heeft de aanpak dan zelf gevonden.
+DOELEN (0:10 tot 0:11). De doelen komen na het spel: de klas heeft de aanpak dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een lijst heb je om er iets mee te doen. Het gemiddelde van een klas, het aantal onvoldoendes, de hoogste score. Dat is altijd hetzelfde recept: één keer langs alle elementen, met een vakje om te onthouden.
 -->
@@ -161,6 +161,7 @@ CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog.
 Goed is A: de lusvariabele krijgt de elementen zelf, één per ronde, onder elkaar.
 Wie B kiest, denkt dat de lusvariabele de index is, zoals i bij range. Dat is de fout die ik hier wil vangen. Wie C kiest, denkt dat alleen de laatste ronde telt of dat de print buiten het blok staat. Wie D kiest, denkt dat getal de hele lijst is.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide. Bij klik 2, 4 en 6 wijst een leerling aan welk vakje van de lijst naar cijfer gaat.
+CONTROLE 1b, 1c en 1d, wisbordjes: "Is `cijfers` in `for cijfer in cijfers:` de lusvariabele, ja of nee?" (nee: de lijst; de lusvariabele is `cijfer`). "Is `print(cijfers[0])` door een lijst lopen, ja of nee?" (nee: één element, geen lus). "Hoeveel rondes doet `for getal in [3, 8, 5, 10]`?" (vier).
 -->
 
 ---

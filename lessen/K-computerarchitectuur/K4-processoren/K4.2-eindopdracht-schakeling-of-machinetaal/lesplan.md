@@ -12,7 +12,7 @@
 | **Volgende les** | geen: dit is de laatste les van het thema Computerarchitectuur |
 | **Voorkennis** | de oefenmachine, de instructiekaart, een programma schrijven met geheugenplan, tijdelijke cel en spoortabel (K3.1, K3.2: [lesplan K3.2](../../K3-machinetaal/K3.2-programmeren-in-machinetaal/lesplan.md)); de drie vragen grens, werk en instructies, en de afweging tussen instructies, cellen en chip (K4.1: [lesplan](../K4.1-waarom-chips-verschillen/lesplan.md)); waarheidstabellen, formules en de poorten AND, OR, NOT en XOR (K1.1, K1.2, K2.1, K2.2), de volledige opteller (K2.2) en de rekeneenheid (K2.4); gewone gevallen, randgevallen en een test vooraf opschrijven (D2.3); een functie met `if` schrijven en een `for`-lus gebruiken (D1.5, D1.8, D1.10) |
 
-**Een eindopdracht.** Deze les is de start: de opdracht, het beoordelingsmodel, een voorbeeld van een test, en een plan dat je aftekent (mijlpaal 1). Het meeste werk gebeurt thuis. Het beoordelingsmodel met de niveaus staat in de [antwoorden](antwoorden.md); hoe zwaar het cijfer meetelt, staat in het PTA van de school.
+**Een eindopdracht.** Deze les is de start: de opdracht, het beoordelingsmodel, een voorbeeld van een test, en een plan dat je aftekent (mijlpaal 1). Het meeste werk gebeurt thuis. Het beoordelingsmodel met de niveaus staat hieronder, onder Uitleg in kleine stappen; hoe zwaar het cijfer meetelt, staat in het PTA van de school.
 
 **Nieuw woord:** de **diepte** van een schakeling, het grootste aantal poorten dat een signaal achter elkaar passeert. Leg het één keer uit op slide 10. De ingangen van twee getallen van twee bits heten P1 P0 en Q1 Q0, zodat ze niet botsen met de codes A1 tot en met A3.
 
@@ -61,7 +61,7 @@ Heeft minder dan 80% het goed, laat dan slide 13 van K3.2 nog eens zien. Vraag d
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | Een goede verantwoording heeft getallen, een keuze en een reden | Het beoordelingsmodel |
 | 1 | 6 en 7 | Je kiest een kant en bouwt twee versies om te vergelijken | De details per opdracht (werkblad) |
-| 2 | 8 en 9 | Zeven onderdelen, 100 punten, niveau 0 tot en met 3 | De niveaubeschrijvingen (antwoorden) |
+| 2 | 8 en 9 | Zeven onderdelen, 100 punten, niveau 0 tot en met 3 | De niveaubeschrijvingen (je gebruikt ze bij het nakijken) |
 | 3 | 10 tot 12 | Vooraf opschrijven wat je test, en een plan eromheen | Hoe je bouwt (thuis) |
 
 **Slides 3 en 4, 7 minuten.** Zeg niets over een beoordelingsmodel.
@@ -71,6 +71,45 @@ Heeft minder dan 80% het goed, laat dan slide 13 van K3.2 nog eens zien. Vraag d
 3. Koppel het aan K4.1: de drie vragen (grens, werk, instructies) pas je vandaag toe op je eigen ontwerp.
 
 **Verbinding:** op slide 10 laat je zien dat een test vooraf bij een schakeling en bij een programma hetzelfde idee is.
+
+### Het beoordelingsmodel
+
+De eindopdracht levert één cijfer per leerling op, op basis van individueel werk. Er zijn zeven onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je van elke leerling verwacht.
+
+| # | Onderdeel | Eindterm | Weging | Waar ik het zie |
+| --- | --- | --- | --- | --- |
+| 1 | Plan en test vooraf | K2, K3, A1 | 15 | planblad (mijlpaal 1) |
+| 2 | Het ontwerp werkt | K2 of K3, K1 | 25 | het ontwerp, mijlpaal 2, de uitkomsten van de tests |
+| 3 | Tests | K2 of K3, A1 | 15 | de tabel of de testwaarden, de Python-controle |
+| 4 | Uitleg van de werking | K2 of K3 | 10 | de uitleg van één test (draden of spoortabel) |
+| 5 | Twee versies vergeleken | K4 | 15 | de vergelijkingstabel, verantwoording regel 2, 3 en 4 |
+| 6 | Apparaat en grens | K4 | 10 | verantwoording regel 5 (en 7 bij vwo) |
+| 7 | Uitleg in het gesprek | K2 of K3, K4 | 10 | het gesprek (mijlpaal 4) |
+| | **Totaal** | | **100** | |
+
+| Onderdeel | 0 Nog niet | 1 Begin | 2 Op niveau | 3 Sterk |
+| --- | --- | --- | --- | --- |
+| **1 Plan en test vooraf** (15) | Geen planblad, of geen opdracht gekozen | Opdracht en uren staan er, maar de test vooraf ontbreekt, of de verwachte uitkomsten komen uit het ontwerp | Planblad met de vier regels: opdracht, test vooraf (de volledige tabel, of minstens vier testwaarden met een randgeval) met zelf uitgerekende uitkomsten, twee versies, uren die kloppen | Als 2, en het plan is bijgesteld met een reden in het logboek, of noemt vooraf een risico en wat je daaraan doet |
+| **2 Het ontwerp werkt** (25) | Het ontwerp draait niet, of geen enkele test klopt | Het werkt voor een deel: de tabel klopt in minder dan alle rijen, of het programma klopt voor gewone gevallen maar niet voor het randgeval | Versie 1 klopt bij alle tests en voldoet aan de basiseisen van het niveau; versie 2 is geprobeerd en werkt | Als 2, en beide versies kloppen bij alle tests en zijn zuinig (geen overbodige poorten of instructies), of een extra eis is gehaald |
+| **3 Tests** (15) | Geen tests | Tests, maar niet alle rijen (A), of alleen gewone gevallen (B), of de uitkomsten zijn uit het ontwerp afgelezen | Schakeling: alle rijen, met de Python-controle. Programma: minstens vier testwaarden met een randgeval. De verwachting is vooraf uitgerekend; alle tests zijn uitgevoerd en de uitkomsten staan erbij; afwijkingen zijn verklaard | Als 2, en dezelfde tests lopen over beide versies, en bij een fout staat waar je zocht (zoekgebied) |
+| **4 Uitleg van de werking** (10) | Geen uitleg | Beschrijft wat het doet, maar niet hoe ("het telt op") | Schakeling: één ingangscombinatie gevolgd met de waarde op elke draad. Programma: een spoortabel van één test die klopt met `machine.py` | Als 2, en ook voor een tweede, lastiger geval (A: een rij waar twee AND-poorten tegelijk 1 geven; B: het randgeval) |
+| **5 Twee versies vergeleken** (15) | Geen tweede versie | Een tweede versie, maar de vergelijking heeft geen getallen | Tabel met getallen (A: poorten en diepte; B: instructies en cellen) en een conclusie die klopt met de getallen. Vwo: ook de derde versie | Als 2, en de conclusie noemt een situatie waarin de andere versie beter is (afweging) |
+| **6 Apparaat en grens** (10) | Geen koppeling aan een apparaat | Noemt een apparaat of een grens, maar legt geen verband met het ontwerp | Kiest een apparaat van de feitenkaart (K4.1), noemt de grens (energie, warmte, prijs) en past de keuze van versie daarbij, met een reden. Vwo: ook regel 7 | Als 2, en noemt een tweede apparaat waar de keuze andersom uitvalt, met reden |
+| **7 Uitleg in gesprek** (10) | Kan aangewezen poorten of instructies niet uitleggen | Zegt wat er staat, maar niet waarvoor het dient | Legt in eigen woorden uit wat een poort of instructie doet en waarom hij er staat, ook in het vergelijkingsstuk | Als 2, en voorspelt wat er gebeurt als een poort of instructie verandert of de invoer op de rand zit |
+
+Punten per onderdeel = weging × niveau : 3. Het cijfer = 1 + 9 × (totaal aantal punten : 100), afgerond op één decimaal.
+
+| Alles op niveau | Punten | Cijfer |
+| --- | --- | --- |
+| 1 | 33,3 | 4,0 |
+| 2 | 66,7 | 7,0 |
+| 3 | 100 | 10,0 |
+
+De grens voor een 5,5 ligt bij 50 punten.
+
+**Voorbeeld.** Een leerling krijgt voor onderdeel 1 tot en met 7 de niveaus 2, 3, 2, 2, 1, 2 en 2. Dat is 10 + 25 + 10 + 6,7 + 5 + 6,7 + 6,7 = 70,0 punten, dus een cijfer van 1 + 9 × 0,70 = 7,3. De vergelijking op niveau 1 trekt het cijfer omlaag, hoewel het ontwerp sterk is. Dat is bedoeld.
+
+**Onderdeel 7 en het gesprek.** Het niveau van onderdeel 7 is het gemiddelde van de twee vragen, naar beneden afgerond. Klopt de uitleg bij de tweede versie, dan geeft die de doorslag als het gemiddelde op een half uitkomt.
 
 ## Voordoen (hardop denken)
 
@@ -111,7 +150,8 @@ Wat een fout antwoord betekent:
 **Slides 13 en 14, 6 minuten.**
 
 1. Iedereen kiest een opdracht en schrijft de eerste test met verwachte uitkomst op het wisbordje (moment 4).
-2. Slide 14: de mijlpalen. Laat de klas de data invullen die de school heeft vastgesteld.
+2. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Bijvoorbeeld bij een testwaarde zonder uitkomst: "Hoe weet je dat de uitkomst klopt, voordat je het uitvoert?"
+3. Slide 14: de mijlpalen. Laat de klas de data invullen die de school heeft vastgesteld.
 
 **Mijlpaal 1 aftekenen.** Een plan krijgt je paraaf als de vier regels er staan: opdracht, test vooraf, twee versies en uren. Zonder test vooraf geen paraaf: vraag eerst de eerste twee rijen of testwaarden.
 
@@ -180,7 +220,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling: opdrachten, planblad, mijlpalen, verantwoording, beoordeling en regels) en de [antwoorden](antwoorden.md) (beoordelingsmodel en uitgewerkte voorbeelden).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling: opdrachten, planblad, mijlpalen, verantwoording, beoordeling en regels.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - `machine.py` in deze map: de oefenmachine van K3.2 met 32 cellen en een plek voor eigen instructies (`EXTRA`). Elke leerling met een machinetaalopdracht heeft het nodig. De meldingen komen uit het bestand zelf en hangen niet af van de Python-versie.
 - Het gesprek (mijlpaal 4) kost 5 minuten per leerling, bij een klas van 30 ruim twee uur. Plan het in de lessen na het inleveren.

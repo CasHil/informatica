@@ -180,6 +180,7 @@ UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de vorm van een regel en de eers
 Ik wijs: "Links van de pijl staat één nonterminal. Rechts staat waar het voor mag worden gezet." De pijl lees je als "wordt".
 "Een nonterminal is een plaatsvervanger: er moet nog iets voor in de plaats komen." Ik noem er twee uit de machine: SOM en CIJFER.
 Het streepje | in de machine betekent "of": SOM → CIJFER of SOM → CIJFER + SOM. Dat zijn twee regels in één regel.
+Daarna een nieuw geval: "Wijs in CIJFER → 7 de nonterminal aan." Goed: CIJFER. De klas zegt het hardop.
 Nog niet: eindsymbolen, startsymbool.
 -->
 
@@ -204,6 +205,7 @@ Het plusteken en de cijfers heten **terminals**. Ze zijn af.
 UITLEG stap 2 (0:14 tot 0:15). Eén nieuw idee: de tweede soort symbool.
 "Terminal" komt van "eindpunt": hier eindigt de afleiding. Een woord van de taal bestaat alleen uit terminals.
 Vraag: "Welke terminals staan in de machine?" De cijfers 0 tot en met 9 en het plusteken.
+Daarna een nieuw geval: "Welke terminals staan in CIJFER → 7?" Goed: alleen de 7.
 Handig voor de leerling: hoofdletters zijn nonterminals, de rest zijn terminals. In deze les houden we die afspraak aan.
 -->
 
@@ -219,6 +221,7 @@ clicks: 1
 CONTROLE 1 (0:15 tot 0:16), doel 2. Wisbordjes, tegelijk omhoog.
 Goed: A. Wie C kiest, vergeet CIJFER (rechts van de pijl kan ook een nonterminal staan). Wie B kiest, draait terminal en nonterminal om. Wie D kiest, telt alles wat rechts staat.
 Minder dan 80% goed: terug naar de twee slides ervoor, met de vraag "kun je dit nog vervangen?" bij elk symbool.
+CONTROLE 1b, doel 2, mondeling op een wisbordje: "Is het plusteken in SOM → CIJFER + SOM een terminal, ja of nee?" Goed: ja. Wie nee zegt, denkt dat alles rechts van de pijl nog vervangen moet worden. Vraag: "Moet er nog iets voor in de plaats komen?"
 -->
 
 ---
@@ -304,6 +307,7 @@ clicks: 1
 CONTROLE 3 (0:25 tot 0:26), uitleg stap 3 (een regel die zichzelf noemt). Wisbordjes.
 Goed: C. Wie A kiest, telt alleen de woorden met één cijfer. Wie B of D kiest, stopt bij twee of drie cijfers: vraag "wat houdt me tegen om er nog een plus aan te hangen?"
 Minder dan 80% goed: nog één keer klikken op slide 5 en een lang woord maken, bijvoorbeeld met tien cijfers.
+CONTROLE 3b, doel 2, mondeling op een wisbordje: "Is een lijst met alle woorden van de Somtaal een grammatica, ja of nee?" Goed: nee. Een grammatica is een stel regels dat woorden maakt, en zo'n lijst wordt nooit af. Wie ja zegt, ziet een grammatica als een lijst van woorden.
 -->
 
 ---
@@ -404,8 +408,8 @@ Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loo
 3. Maak van de Somtaal een taal met ook het minteken.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Antwoorden staan in het lesplan.
-Vraag 1: doel 1 (maken). Vraag 2: doel 2 (uitleggen). Vraag 3: doel 3 (aanpassen). Goed: er komt een regel bij, SOM → CIJFER - SOM. Wie alleen CIJFER → - schrijft, heeft de plek van het minteken niet in de regel gezet.
+EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
+Vraag 1: doel 1 (maken). Goed: elke stap met een regel, tot er alleen terminals staan. Vraag 2: doel 2 (uitleggen). Goed: een nonterminal moet nog vervangen worden, een terminal blijft staan. Vraag 3: doel 3 (aanpassen). Goed: er komt een regel bij, SOM → CIJFER - SOM. Wie alleen CIJFER → - schrijft, heeft de plek van het minteken niet in de regel gezet.
 -->
 
 ---

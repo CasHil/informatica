@@ -1,6 +1,6 @@
 # Antwoorden O3.2: Practicum ontwerpen, testen, verbeteren
 
-Wat er bij elke mijlpaal moet liggen, een uitgewerkt dossier als voorbeeld, veelgemaakte fouten, en de antwoorden bij de slides en het exit-ticket. Het beoordelingsmodel van het hele thema staat in de [antwoorden van O3.3](../O3.3-eindopdracht-interface-met-onderbouwing/antwoorden.md).
+Wat er bij elke mijlpaal moet liggen, een uitgewerkt dossier als voorbeeld, veelgemaakte fouten, en de antwoorden bij de slides en het exit-ticket. Het beoordelingsmodel van het hele thema staat in het lesplan van O3.3.
 
 ## Zo loopt het practicum
 

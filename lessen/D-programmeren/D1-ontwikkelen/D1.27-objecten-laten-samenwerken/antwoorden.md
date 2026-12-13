@@ -19,7 +19,7 @@ Het team roept dus van elke speler de methode `leeft()` aan. Na drie keer `daan.
 
 ## Opdracht 2
 
-**a.** (T1)
+**a.** (T1) Uit `aantal_levend` verdwijnt de `if` en de teller telt `speler.levens` op in plaats van 1.
 
 ```python
     def totaal_levens(self):
@@ -29,7 +29,7 @@ Het team roept dus van elke speler de methode `leeft()` aan. Na drie keer `daan.
         return totaal
 ```
 
-**b.** (T1)
+**b.** (T1) Uit `aantal_levend` verdwijnen de teller, de `if` en de `return`. In de lus roept het team `speler.raak()` aan.
 
 ```python
     def raak_iedereen(self):

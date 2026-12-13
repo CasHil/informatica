@@ -16,7 +16,7 @@
 
 **Wat nieuw is.** Met het sleutelpaar bewijs je van wie een bericht is (handtekening, de sleutels andersom), van wie een slot is (certificaat) en log je in zonder geheim te sturen (uitdaging en antwoord). De tweede stap van E2.3 komt alleen terug in opdracht 6.
 
-**Wat bewust weg is.** Hoe afsluiten en openen in getallen gaat (N2.6, vwo): hier is het een doosje, en dat zeg je eerlijk. Ook weg: de opmaak van een certificaat (X.509), intrekken in detail, de standaard WebAuthn en de wettelijke status van een elektronische handtekening. Het stempel met een gedeeld geheim (slide 5) is een vereenvoudigd model; in de praktijk gebruikt men HMAC.
+**Niet in deze les.** Hoe afsluiten en openen in getallen gaat (N2.6, vwo): hier is het een doosje, en dat zeg je eerlijk. Ook weg: de opmaak van een certificaat (X.509), intrekken in detail, de standaard WebAuthn en de wettelijke status van een elektronische handtekening. Het stempel met een gedeeld geheim (slide 5) is een vereenvoudigd model; in de praktijk gebruikt men HMAC.
 
 ## Leerdoelen
 
@@ -71,7 +71,7 @@ Het langste stuk uitleg achter elkaar is 6 minuten: het voordoen van de handteke
 
 **Slide 4, 4 minuten.** Iedereen schrijft "Geef Daan 5 euro" op een strookje, tekent eronder en ruilt. De ontvanger verandert het bedrag en houdt de handtekening; dat lukt, want de handtekening past bij elk bericht. Vraag: "Hoe maak je een handtekening die niet bij een ander bericht past?"
 
-**Slide 5, 3 minuten.** In `Stempel` is het stempel de hash van Sams geheim en het bericht samen. Laat bij elke klik voorspellen: het stempel klopt, Eve verandert het bericht en het klopt niet meer, Eve kan geen nieuw stempel maken, maar Noor, die het geheim ook kent, wel. Conclusie: "Wie kan controleren, kan ook maken."
+**Slide 5, 3 minuten.** In de animatie op slide 5 is het stempel de hash van Sams geheim en het bericht samen. Laat bij elke klik voorspellen: het stempel klopt, Eve verandert het bericht en het klopt niet meer, Eve kan geen nieuw stempel maken, maar Noor, die het geheim ook kent, wel. Conclusie: "Wie kan controleren, kan ook maken."
 
 **Slide 6, 1 minuut.** "Iedereen controleert, alleen Sam maakt." Laat een leerling zeggen: "Dat is het sleutelpaar, maar andersom."
 
@@ -104,14 +104,20 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Eén teken verandert in de tekst. Wat doet de hash? | C (totaal anders) | voorkennis | Twee bijna gelijke teksten met hun hash op het bord |
 | 2 | 9 | Wie maakt Sams handtekening, wie controleert hem? | A (maken: alleen Sam, controleren: iedereen) | 1 | Hangslot en handtekening naast elkaar tekenen; slide 8 klik 2 en 4 |
+| 2b | 9 | Is een plaatje van je naam onder een tekst een digitale handtekening? (ja of nee) | Nee | 1 | Terug naar slide 4: een plaatje kun je bij elk bericht zetten, een handtekening hangt van het bericht af |
 | 3 | 11 | Eve stuurt een slot met Sams naam. Wat controleert Noor? | B (of een vertrouwde partij naam en slot heeft ondertekend) | 2 | Slide 10 klik 1 en klik 3 naast elkaar |
+| 3b | 11 | Is Sams open slot zelf een certificaat? (ja of nee) | Nee | 2 | Zeg: een certificaat is de handtekening van een vertrouwde partij onder naam en slot |
+| 3c | 11 | Eve tekent haar eigen certificaat. Loopt de keten dan tot een partij in je apparaat? (ja of nee) | Nee | 2 | Slide 10 klik 3: er zit geen vertrouwde partij in de keten |
 | 4 | 13 | Inloggen met een sleutelpaar: wat bewaart de site? | D (alleen het open slot van Noor) | 3 | Slide 12 klik 0 en klik 3; vergelijk E2.3 (daar bewaarde de site een hash) |
+| 4b | 13 | Is inloggen met een wachtwoord uitdaging en antwoord? (ja of nee) | Nee | 3 | Slide 12 klik 1 tot en met 3: wat gaat er over de lijn? |
 | 5 | 15 | Twee situaties: welk middel? | 1 certificaat, 2 uitdaging en antwoord | 2 en 3 | Een geval samen: "een pdf van school, is hij veranderd?" (handtekening) |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 2: B verwisselt de sleutels (het hangslot van N2.2), C ziet niet dat iedereen moet kunnen controleren, D laat Eve ook tekenen.
+- Moment 3b, ja: de leerling denkt dat het slot zelf zijn eigenaar bewijst. Moment 3c, ja: de leerling vertrouwt een keten zonder vertrouwde partij.
 - Moment 3: A of C kijkt naar het slot zelf, maar een slot bewijst zijn eigenaar niet; D vergeet Eve.
+- Moment 2b, ja: de leerling denkt dat een handtekening een plaatje is dat je kunt kopiëren. Moment 4b, ja: de leerling denkt dat een wachtwoord ook zo werkt.
 - Moment 4: A of B denkt nog aan inloggen met een wachtwoord (E2.3); C vergeet dat de private sleutel het apparaat nooit verlaat.
 - Moment 5: "handtekening" bij 1 is half goed, want de vraag van wie een slot is heet certificaat; "wachtwoord" bij 2 gaat over de lijn.
 
@@ -141,7 +147,7 @@ Op de slide staat:
 
 Wie controle 4 of 5 fout had, begint met jou aan opdracht 3a. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat is je volgende stap?" bij opdracht 3, "Hoe controleer je dat?" bij opdracht 4.
 
-**Huiswerk.** Havo: opdracht 2a tot en met 2d en 5a en 5b, samen ongeveer 24 minuten op de computer. Vwo ook 2e, 2f, 5c en 5d, ongeveer 32 minuten. Opdracht 6 is extra.
+**Huiswerk.** Havo: opdracht 2a tot en met 2f en 5a en 5b, samen ongeveer 24 minuten op de computer. Vwo ook 2g, 2h, 5c en 5d, ongeveer 32 minuten. Opdracht 6 is extra.
 
 ## Afsluiting (exit-ticket)
 
@@ -158,8 +164,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1: begin de
 
 ## Differentiatie havo/vwo
 
-- **Havo:** hashes vergelijken (opdracht 3), de keten volgen (4a, 4b en 4e) en met de drie vragen het middel kiezen (opdracht 1). Thuis het stempel (2a tot en met 2d) en de uitdaging (5a en 5b) in Python.
-- **Vwo:** daarnaast een gestolen sleutel van een tussenpartij (4c en 4d, met kans laag en gevolg hoog uit N1), `hmac` (2e en 2f) en waarom een sleutelpaar de server niets laat bewaren dat een lek erger maakt (5c en 5d).
+- **Havo:** hashes vergelijken (opdracht 3), de keten volgen (4a, 4b en 4e) en met de drie vragen het middel kiezen (opdracht 1). Thuis het stempel (2a tot en met 2f) en de uitdaging (5a en 5b) in Python.
+- **Vwo:** daarnaast een gestolen sleutel van een tussenpartij (4c en 4d, met kans laag en gevolg hoog uit N1), `hmac` (2g en 2h) en waarom een sleutelpaar de server niets laat bewaren dat een lek erger maakt (5c en 5d).
 - **Sneller klaar:** opdracht 6, drie manieren van inloggen vergelijken.
 - **Meer steun nodig:** de drie vragen bij elke situatie, en opdracht 3a samen met jou, met de hashes naast elkaar.
 
@@ -184,13 +190,13 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1: begin de
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- N2.3` vanuit `tooling/projects/informatica`). `Stempel` (slide 5) dient de ontdekking, `Ondertekenen` (slide 8) doel 1, `Keten` (slide 10) doel 2 en `Uitdaging` (slide 12) doel 3; je kunt ze terugklikken.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). De animatie op slide 5 dient de ontdekking, die op slide 8 doel 1, die op slide 10 doel 2 en die op slide 12 doel 3; je kunt ze terugklikken.
+- Het [werkblad](werkblad.md), één per leerling.
 - Strookjes papier voor slide 4, wisbordjes, stiften en briefjes voor het exit-ticket.
 - Python voor opdracht 2 en 5 (thuis); in de les is geen computer nodig.
-- Alle hashes (8 tekens) en stempels zijn berekend met Python 3. De namen, sites, bedragen, het geheim `kersen-42` en de uitdagingen zijn bedacht voor deze les; sites eindigen op `.example`, dat voor voorbeelden is gereserveerd (RFC 2606). Echte hashes zijn langer dan 8 tekens.
+- Alle hashes (8 tekens) en stempels zijn berekend met Python 3. De namen, sites, bedragen, het geheim `kersen-42` en de uitdagingen bestaan niet echt; sites eindigen op `.example`, dat voor voorbeelden is gereserveerd (RFC 2606). Echte hashes zijn langer dan 8 tekens.
 - Het stempel `hash(geheim + bericht)` is een model; in de praktijk gebruikt men HMAC, omdat aan elkaar plakken bij sommige hashfuncties kwetsbaar is (bron: RFC 2104, https://www.rfc-editor.org/rfc/rfc2104; NIST FIPS 198-1; Python-documentatie hmac, https://docs.python.org/3/library/hmac.html; geraadpleegd 2026-12-08).
 - Slide 8 toont afsluiten en openen als doosje; echte handtekeningen gebruiken bijvoorbeeld RSA (N2.6) of elliptische krommen.
 - Passkeys bouwen op FIDO2: WebAuthn van W3C en CTAP van de FIDO Alliance. De vereenvoudiging op slide 12 klopt in de kern (bron: W3C, Web Authentication Level 3, https://www.w3.org/TR/webauthn-3/; fidoalliance.org; geraadpleegd 2026-12-08).
-- De lijst van vertrouwde partijen zit in je browser of besturingssysteem. In 2011 werd een Nederlandse certificaatpartij (DigiNotar) gehackt en uit die lijsten gehaald; het deck noemt geen naam (bron: Onderzoeksraad voor Veiligheid (2012), Het DigiNotar-incident, https://www.onderzoeksraad.nl/uploads/items-docs/1094/Rapport_Diginotar_NL_web_def_20062012.pdf; Mozilla MFSA 2011-34/35; geraadpleegd 2026-12-08).
+- De lijst van vertrouwde partijen zit in je browser of besturingssysteem. In 2011 werd een Nederlandse certificaatpartij (DigiNotar) gehackt en uit die lijsten gehaald; de dia's noemen geen naam (bron: Onderzoeksraad voor Veiligheid (2012), Het DigiNotar-incident, https://www.onderzoeksraad.nl/uploads/items-docs/1094/Rapport_Diginotar_NL_web_def_20062012.pdf; Mozilla MFSA 2011-34/35; geraadpleegd 2026-12-08).
 - Achtergrond als een leerling ernaar vraagt: in de EU regelt eIDAS de status van elektronische handtekeningen; alleen een gekwalificeerde is gelijkwaardig aan een handgeschreven handtekening (Verordening (EU) nr. 910/2014, gewijzigd door (EU) 2024/1183, https://eur-lex.europa.eu/eli/reg/2024/1183/oj; geraadpleegd 2026-12-08).

@@ -48,9 +48,9 @@ Veelgemaakte fouten: bij stap 3 teller 3 na uitvoeren (de sprong vergeten); bij 
 
 ## Opdracht 4
 
-**a.** (T2) cel 0: LAAD 8, cel 1: AFTREK 9, cel 2: BEWAAR 10, cel 3: STOP. Cel 10 wordt 7.
+**a.** (I) 0. BEWAAR 10 staat vooraan, toen A nog 0 was. Daarna rekent de machine 12 + 5 = 17 uit, maar die uitkomst wordt niet bewaard. Kim moet BEWAAR 10 na TEL 9 zetten: LAAD 8, TEL 9, BEWAAR 10, STOP. Dan komt er 17 in cel 10.
 
-**b.** (I) 0. BEWAAR 10 staat vooraan, toen A nog 0 was. Daarna rekent de machine 12 + 5 = 17 uit, maar die uitkomst wordt niet bewaard. Kim moet BEWAAR 10 na TEL 9 zetten: LAAD 8, TEL 9, BEWAAR 10, STOP. Dan komt er 17 in cel 10.
+**b.** (T2) cel 0: LAAD 8, cel 1: AFTREK 9, cel 2: BEWAAR 10, cel 3: STOP. Cel 10 wordt 7. Dit is Kims verbeterde programma met AFTREK in plaats van TEL.
 
 ## Opdracht 5
 

@@ -136,6 +136,7 @@ CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: C. De woonplaats staat in leerlingen, en SELECT noemt alleen de kolom woonplaats.
 Wie A kiest, denkt dat de ster één kolom is: het zijn alle kolommen. Wie B kiest, kiest de verkeerde tabel (woonplaats staat niet in vakken). Wie D kiest, zet FROM voor SELECT: de volgorde ligt vast.
 Heeft minder dan 80% het goed, laat dan slide 6 nog eens zien, klik 1 en 2, en vraag bij A en B: "Welke kolommen komen er dan?"
+CONTROLE 1b op het wisbordje: "Is de hele tabel leerlingen het resultaat van SELECT voornaam FROM leerlingen, ja of nee?" Goed: nee, het resultaat heeft alleen de kolom voornaam. Wie ja zegt, ziet het resultaat als de hele tabel.
 -->
 
 ---
@@ -186,6 +187,7 @@ CONTROLE 2 (0:17 tot 0:18). Doel 1. Tabel leerlingen op het werkblad. Wisbordjes
 Goed: A (4): Noor, Yara, Lotte en Fenna zitten in 4V.
 Wie B kiest, vergeet dat WHERE rijen weghaalt. Wie C kiest, telt de rijen van Zeist of 4H (leest de voorwaarde niet). Wie D kiest, denkt dat '4V' niet bestaat of dat de aanhalingstekens een fout zijn.
 Heeft minder dan 80% het goed, laat dan slide 8 klik 2 zien en loop de rijen van leerlingen één voor één langs: klopt de voorwaarde?
+CONTROLE 2b op het wisbordje: "Is voornaam in SELECT voornaam FROM leerlingen WHERE klas = '4V' een voorwaarde, ja of nee?" Goed: nee, de voorwaarde staat na WHERE. Wie ja zegt, noemt elk stuk van de zoekopdracht een voorwaarde.
 -->
 
 ---

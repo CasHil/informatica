@@ -33,10 +33,10 @@ Woorden: **CSV**, **kopregel** (de eerste regel met de kolomnamen), **JSON**, **
 | 0:00 | Voorkennis activeren | 2 | Neemt het practicum in, ophaalvraag over `strip()` | Schrijft een letter op |
 | 0:04 | Ontdekken | 3, 4, 5 | Drie bestanden met dezelfde gegevens, dan de klikanimatie | Werkblad opdracht 1 in tweetallen |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:12 | Voordoen en controle 1 | 7, 8 | CSV lezen met `DictReader`, hardop | Zegt mee, steekt op |
-| 0:17 | Uitleg stap 2 en controle 2 | 9, 10 | JSON lezen met `json.load` | Zegt het pad hardop, steekt op |
-| 0:21 | Uitleg stap 3 en controle 3 | 11, 12 | XML: begintag, eindtag, inhoud | Leest, steekt op |
-| 0:24 | Uitleg stap 4 en controle 4 | 13, 14 | Vergelijkt de vormen | Kiest, steekt op |
+| 0:12 | Voordoen en controle 1 | 7, 8 | CSV lezen met `DictReader`, hardop | Zegt mee, houdt het bordje omhoog |
+| 0:17 | Uitleg stap 2 en controle 2 | 9, 10 | JSON lezen met `json.load` | Zegt het pad hardop, houdt het bordje omhoog |
+| 0:21 | Uitleg stap 3 en controle 3 | 11, 12 | XML: begintag, eindtag, inhoud | Leest, houdt het bordje omhoog |
+| 0:24 | Uitleg stap 4 en controle 4 | 13, 14 | Vergelijkt de vormen | Kiest, houdt het bordje omhoog |
 | 0:27 | Begeleide inoefening en controle 5 | 15 | 2a voordoen, 2b samen, 2c alleen | Werkblad opdracht 2 |
 | 0:33 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route, op papier |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -107,14 +107,18 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
+| 0 | 5 | Is Sam met een lijst cijfers erin plat? (ja of nee) | Nee | 1 | Slide 4, klik 3: waar past de lijst in het CSV-bestand? |
 | 1 | 8 | `leerlingen[0]["leerling_id"] + 1` na `DictReader`: wat gebeurt er? | C (`TypeError`) | 2 | Slide 7, klik 6; `input` uit D1.3 geeft ook altijd tekst |
+| 1b | 8 | Is `{"voornaam": "Sam", "cijfers": [6.5, 7.0]}` een regel uit een CSV-bestand? (ja of nee) | Nee | 1 | Zeg: dat is JSON, met een lijst in een dictionary |
 | 2 | 10 | `leerlingen[2]["cijfers"][1]["vak"]` bij Daan | D (Engels) | 2 | Schrijf het pad stap voor stap op het bord |
+| 2b | 10 | Past een leerling met een lijst cijfers erin in JSON? (ja of nee) | Ja | 1 | Slide 9, klik 3: een lijst in een dictionary |
 | 3 | 12 | Het tweede cijfer van Ravi in een stuk XML | B (Informatica 6.0) | 1 | Slide 11, klik 3; één voorbeeld met Fenna (geen cijfers) |
 | 4 | 14 | De klaslijst openen in een spreadsheet: welke vorm? | A (CSV) | 3 | Slide 4, klik 3, en de tabel van slide 13 |
 | 5 | 15 | Wat print het programma dat Engelse cijfers optelt? | C (39.5) | 2 | De lus op het bord: wat is `rij`, wat doet `if`, wat doet `float` |
 
 Wat de foute antwoorden betekenen:
 
+- Moment 0, ja: de leerling denkt dat een lijst in een cel past. Moment 1b, ja: de leerling kent de vormen niet uit elkaar. Moment 2b, nee: de leerling ziet JSON als een tabel.
 - Moment 1. A (2): ziet niet dat een CSV-waarde tekst is. B (11): denkt dat Python "1" en 1 aan elkaar plakt. D (1): denkt dat er niets verandert.
 - Moment 2. A of B: telt vanaf 1 of pakt het verkeerde cijfer. C (6.0): pakt `cijfer` in plaats van `vak`.
 - Moment 3. A of C: het eerste of laatste cijfer. D: Ravi heeft geen Wiskunde.
@@ -124,7 +128,7 @@ Wat de foute antwoorden betekenen:
 **Slide 15, 6 minuten: werkblad opdracht 2.** Computers aan, met de map met de bestanden.
 
 1. 2a (2 minuten): lees `leerlingen.csv` en print alle voornamen. Uitvoer: acht namen, Sam tot en met Fenna.
-2. 2b (2 minuten): de klas zegt de regels voor om de cijfers van Noor uit `cijfers.json` te printen. Uitvoer: 8.5, 9.0, 7.5, 8.5.
+2. 2b (2 minuten): de klas zegt de regels voor om de cijfers van Noor uit `cijfers.json` te printen. Help wie twijfelt met een vraag: "Wat weet je nu al?" Uitvoer: 8.5, 9.0, 7.5, 8.5.
 3. 2c (2 minuten): alleen, op papier. Dan het wisbordje (moment 5).
 
 ## Zelfstandig werken
@@ -190,12 +194,11 @@ Na de les: vraag 1: XML, 4H … %, HTML … %, anders … %. Vraag 2: tekst … 
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- C5.6` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
-- De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml`. `maak_bestanden.py` maakt ze uit `schooldb.sql` (de schooldatabase van C5.1). Zet ze in één map op de computers.
-- Python 3.8 of nieuwer met de ingebouwde bibliotheken `csv`, `json` en `xml.etree.ElementTree`. `ET.indent` in `maak_bestanden.py` vraagt Python 3.9 of nieuwer; de les zelf niet.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml`, uit de schooldatabase van C5.1. Zet ze in één map op de computers.
+- Python 3.8 of nieuwer met de ingebouwde bibliotheken `csv`, `json` en `xml.etree.ElementTree`.
 - De foutmelding `TypeError: can only concatenate str (not "int") to str` is gelijk in Python 3.8 en nieuwer.
 - SVG en RSS (slide 13) zijn XML-toepassingen, en Excel gebruikt bij Nederlandse regio-instellingen een puntkomma als scheidingsteken (opdracht 5c). Excel opent een CSV alleen direct in aparte kolommen als het scheidingsteken overeenkomt met de regio-instelling; een komma-CSV belandt bij direct openen in Nederlandse Excel vaak in één kolom en moet dan via Gegevens > Uit tekst/CSV worden geïmporteerd (bron: Microsoft Support, Import or export text (.txt or .csv) files; W3C SVG 2 (w3.org); RSS Advisory Board, RSS 2.0 Specification (rssboard.org), https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba, geraadpleegd 2026-12-08).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Op slide 4 en in opdracht 1 is de kolom `leerling_id` weggelaten om ruimte te besparen; de bestanden hebben hem wel.
-- Slide 4 is een klikanimatie: het beeld hangt alleen van het kliknummer af, dus terugklikken en springen werken.
+- Slide 4 is een klikanimatie: je kunt terugklikken en naar de slide springen.

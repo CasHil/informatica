@@ -24,7 +24,7 @@ Veelgemaakte fout bij c: de waarde "Mees" vergeten (dan vijf), of klas4a twee ke
 
 ## Opdracht 3
 
-**a.** `ex:leerling9 ex:woontIn ex:zeist .`
+**a.** `ex:leerling9 ex:woontIn ex:zeist .` Alleen het object verandert; onderwerp en predicaat blijven staan.
 
 **b.** `ex:klas4b ex:naam "4B" .`
 

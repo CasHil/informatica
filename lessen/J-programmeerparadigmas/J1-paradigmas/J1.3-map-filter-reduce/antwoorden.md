@@ -42,7 +42,7 @@ print(reduce(plus, cijfers, 0))           # 32
 print(reduce(plus, map(verhoog, filter(voldoende, cijfers)), 0))   # 26
 ```
 
-**a.** (T1) `[8, 9, 6]`. **b.** (T1) `[5, 9, 6, 10, 7]`. **c.** (T1) 32. **d.** (T2) Eerst de voldoendes `[8, 9, 6]`, dan elk +1 geeft `[9, 10, 7]`, dan het totaal 26.
+**a.** (T1) `[8, 9, 6]`. De regel van 1b wordt `print(list(filter(voldoende, cijfers)))`: `even` wordt `voldoende` en de lijst wordt `cijfers`. **b.** (T1) `[5, 9, 6, 10, 7]`. **c.** (T1) 32. **d.** (T2) Eerst de voldoendes `[8, 9, 6]`, dan elk +1 geeft `[9, 10, 7]`, dan het totaal 26.
 
 Veelgemaakte fouten: `filter(voldoende(cijfers))` (haakjes: er wordt een functie aangeroepen met een lijst, `TypeError`), de argumenten omdraaien (`filter(cijfers, voldoende)`: foutmelding), en `reduce` zonder `from functools import reduce` (`NameError: name 'reduce' is not defined`). In de laatste regel mag `list(...)` ontbreken: `reduce` accepteert de uitkomst van `map` en `filter` direct.
 
@@ -66,7 +66,7 @@ print(reduce(lambda a, b: a + b, cijfers, 0))                   # 32
 print(reduce(lambda a, b: a if a > b else b, [4, 9, 2]))   # 9
 ```
 
-In deze opgave staat bewust geen beginwaarde: dan begint `reduce` met het eerste element (dat staat in de hint). Een leerling die er wel een geeft (bijvoorbeeld 0) heeft ook gelijk bij positieve getallen.
+In deze opgave staat geen beginwaarde: dan begint `reduce` met het eerste element (dat staat in de hint). Een leerling die er wel een geeft (bijvoorbeeld 0) heeft ook gelijk bij positieve getallen.
 
 **c.** (I) Bijvoorbeeld: een `def` heeft een naam die vertelt wat hij doet, en je kunt hem op meer plekken gebruiken; een `def` kan meerdere regels hebben, een `lambda` maar één expressie; een `def` is makkelijker te testen.
 

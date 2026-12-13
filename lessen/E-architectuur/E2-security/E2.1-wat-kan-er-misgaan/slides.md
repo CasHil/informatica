@@ -95,7 +95,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het sorteren: de klas heeft de drie eigenschappen dan zelf gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na het sorteren: de klas heeft de drie eigenschappen dan zelf gevonden.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: je kunt niets beveiligen als je niet weet wat er mis kan gaan. Elke maatregel in de volgende lessen is een antwoord op een van deze gevallen.
 -->
@@ -119,7 +119,7 @@ clicks: 4
 UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de eigenschappen. Bij de eerste drie klikken hoort één eigenschap, met het kaartje van net erbij: "Welk kaartje was dit?"
 Klik 4, onloochenbaarheid: "Je kunt niet ontkennen dat je iets hebt gedaan of verstuurd." Voorbeeld: een bestelling of betaling met een digitale handtekening: later kan niemand zeggen dat hij het niet was. Een gewone handtekening onder een contract werkt hetzelfde. Hoe zo'n digitale handtekening werkt, komt in E2.2 bij de private sleutel. De gevallen en wisbordvragen van deze les gaan over de eerste drie; onloochenbaarheid is er één keer bij (opdracht 6 op het werkblad).
 Ik noem de afkorting BIV (Beschikbaarheid, Integriteit, Vertrouwelijkheid) alleen als ezelsbruggetje; ze hoeven hem niet te kennen.
-Bewust nog niet: hoe je ze beschermt. Dat komt in E2.2 en E2.3.
+Nog niet: hoe je ze beschermt. Dat komt in E2.2 en E2.3.
 -->
 
 ---
@@ -194,6 +194,7 @@ clicks: 4
 <!--
 UITLEG stap 3 (0:23 tot 0:24). Eén nieuw idee: de bedreigingen hebben namen. Bij elke klik wijs ik het kaartje van slide 9 aan.
 Klik 1: een schijfcrash is een kapotte harde schijf of SSD: de gegevens zijn weg (beschikbaarheid). Klik 2: afluisteren is meelezen met pakketjes onderweg; het vakwoord is onderscheppen. Klik 3: bij een DDoS-aanval (distributed denial of service) sturen heel veel computers tegelijk nepverkeer, zodat de site niet meer bereikbaar is. Overbelasting kan ook door drukte die niemand bedoeld heeft. Klik 4: bij SQL-injectie typt een aanvaller in een invulvak geen naam maar een stukje SQL-code, en de database voert dat uit: de fout zit in de app die invoer niet controleert. Alleen de naam, geen techniek; SQL zelf is domein C.
+Nieuw geval, op de wisbordjes: "In de trein ziet iemand op de open wifi welke sites jij opent. Welke van de vier namen past?" Goed: afluisteren of onderscheppen, logische laag.
 Malware komt nog niet aan bod. Dat is de volgende slide, omdat malware in meer dan één vakje past.
 -->
 
@@ -260,7 +261,7 @@ Een schadelijk programma versleutelt alle bestanden van de bibliotheek.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:26 tot 0:32). Ik doe het eerste geval voor op het bord en zeg hardop: "Wat is er mis? Kan niemand erbij: beschikbaarheid. Waar zit de zwakke plek? De stroom is hardware: fysieke laag."
-Tweede geval doen we samen: de klas zegt het antwoord en ik schrijf het op. Antwoord: integriteit, toepassingslaag.
+Tweede geval doen we samen: de klas zegt het antwoord en ik schrijf het op. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?" Antwoord: integriteit, toepassingslaag.
 Het derde geval doen de leerlingen alleen (jij doet): ze schrijven twee woorden op het wisbordje, eigenschap en laag, en houden het tegelijk omhoog. Antwoord: beschikbaarheid, logische laag (malware in het besturingssysteem).
 Wie fysieke laag schrijft, vergeet dat de computers zelf heel zijn: het programma is het probleem. Wie vertrouwelijkheid schrijft, vergeet dat de daders niet meelezen maar buitensluiten.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1 nog een keer met een ander geval uit het werkblad (opdracht 2, geval G). Pas daarna werken ze zelfstandig.

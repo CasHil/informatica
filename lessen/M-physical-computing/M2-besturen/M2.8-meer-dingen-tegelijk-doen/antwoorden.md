@@ -35,10 +35,11 @@ a. (T1)
 | knop 4105 tot 4200 ms | gemist | gezien na 5 ms (op tijd) | gemist |
 | knop 5207 tot 6400 ms | gezien na 793 ms (te laat) | gezien na 3 ms (op tijd) | gezien na 3 ms (op tijd) |
 
-- b. (T1) `taken_1_slaap.py` en `taken_3_trage_sensor.py`.
+- b. (T1) `taken_1_slaap.py` en `taken_3_trage_sensor.py`. De voorspelling bij a is eigen werk en telt alleen als ze vooraf is opgeschreven.
 - c. (T2) Het programma kijkt het programma maar één keer per seconde naar de knop (bij 4000 en 5000 ms); de druk valt tussen die twee blikken. (Bij taken_3 zit het programma tussen 4000 en 4770 ms in `sleep(750)` en ziet het de druk van 100 ms ook niet.)
 - d. (T2) Als de sensor meet (`sleep(750)`), blijft de lamp in dezelfde stand tot de meting klaar is. Daarna wisselt hij pas. Bijvoorbeeld rond 3780 en 4780 ms: 1000 ms ertussen.
 - e. (T2) In `taken_1_slaap.py` slaapt het programma 500 ms achter elkaar. In `taken_2_klok.py` kijkt het steeds op de klok (`running_time()`) en houdt het bij wanneer de lamp voor het laatst wisselde; de enige `sleep` is 10 ms.
+- f. (T2) 27 wissels, elke 250 ms; de knop blijft op tijd (gezien na 7, 5 en 3 ms). De lamp verandert, de knop niet: elke taak heeft een eigen klok.
 
 ## Opdracht 3
 
@@ -92,6 +93,8 @@ Niet op een echte micro:bit geprobeerd (nakijken). Verwachting:
 | --- | --- | --- |
 | 0 | sleep(1000), druk van 0,2 seconde | C (misschien helemaal niet) |
 | 1 | nu 1340, laatste_knipper 800 | A (lamp wisselt, laatste wordt 1340) |
+| 1a | mondeling: sensortaak van 750 ms, is dat één ronde? | nee (een ronde gaat langs alle taken) |
 | 2 | hoeveel laatste-variabelen | B (2) |
 | 3 | één keer per seconde bekeken | D (1000 ms) |
+| 4a | mondeling: is `sleep(750)` een toestand? | nee (`meting_bezig = True` is de toestand) |
 | 4 | taak A rekent 40 ms | B (nee, de knop wacht) |

@@ -107,7 +107,7 @@ clicks: 3
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: een ontleding heeft drie delen. Ik klik per deel.
 Ik zeg de zin erbij: "Omdat ..., daardoor ...". Voorbeeld: "Omdat de video vanzelf doorgaat, hoef ik niets te doen om te blijven kijken."
 Denken, doen en voelen kennen ze uit UX1.2 (de camera-toets helpt): denken (wat je ziet, onthoudt of begrijpt), doen (wat je tikt of nalaat), voelen (wat het met je gevoel doet).
-Bewust nog niet: hoe zeker je bent van een effect (stap 3).
+Nog niet: hoe zeker je bent van een effect (stap 3).
 -->
 
 ---
@@ -125,7 +125,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na de ontdekking: de klas heeft het idee dat alles een keuze is dan zelf gevonden. De slide toont per doel het werkwoord en het criterium.
+DOELEN (0:14 tot 0:15). De doelen komen na de ontdekking: de klas heeft het idee dat alles een keuze is dan zelf gevonden. De slide toont per doel het werkwoord en het criterium.
 Waarom dit ertoe doet: eindterm P1 vraagt dat je de relatie tussen ontwerpkeuzes en effecten uitlegt. Wie een app kan ontleden, kan uitleggen waarom hij werkt zoals hij werkt, en kan het beter doen in UX2.
 -->
 
@@ -215,6 +215,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 4 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: B.
 Wie A kiest, vergeet dat logisch geen bewijs is. Wie C kiest, zet een stempel zonder meting. Wie D kiest, laat een bruikbare gok vallen: een verwachting mag, als je het zo noemt.
+Tweede vraag, ook op het wisbordje: "Wat mensen ervan vinden: is dat een meetteken, ja of nee?" Goed: nee, want je telt niet wat ze doen maar wat ze zeggen. Zegt iemand ja, dan vraag ik: "Kun je dat tellen?"
 Heeft minder dan 80% het goed, dan klik ik slide 12, klik 2 en 4 nog eens door en zegt de klas de zin "ik verwacht" hardop.
 -->
 

@@ -96,6 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 2, 3 en 5 overleggen 
 | 2 | 10 | "De video start vanzelf": welk effect? | C (doen) | 2 | Terug naar slide 9, klik 2 |
 | 3 | 11 | "Er staat nergens een klok": welk effect? | A (denken) | 2 | Deel 6 van opdracht 1b samen invullen |
 | 4 | 13 | "De teller maakt dat mensen langer kijken": wat is beter? | B ("Ik verwacht dat ..." met wat je zou tellen) | 3 | Slide 12 nog eens, "ik verwacht" laten zeggen |
+| 4b | 13 | "Wat mensen ervan vinden": is dat een meetteken? (ja of nee) | Nee (je telt wat ze doen, niet wat ze zeggen) | 3 | Terug naar slide 12, klik 4: wat zie of tel je? |
 | 5 | 14 | Het rode bolletje: welk effect, en voor wie? | Doen of voelen met "omdat, daardoor"; de app wint, jij alleen als de melding nuttig is | 2 | De drie delen onder elkaar op het bord |
 
 **Slide 14, 4 minuten.** Dit is opdracht 1a. Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed.
@@ -106,6 +107,7 @@ Wat foute antwoorden betekenen:
 - Moment 2, A: de leerling kijkt naar wat je ziet, niet naar wat je moet doen. B: het gevoel komt pas daarna.
 - Moment 3, B: doorkijken kan een gevolg zijn, maar eerst weet je niet hoe lang je kijkt. Dat is denken.
 - Moment 4, A: logisch is geen bewijs. C is een stempel zonder meting. D gooit een bruikbare verwachting weg.
+- Moment 4b, ja: de leerling denkt dat een mening een meting is. Vraag: "Kun je dat tellen?"
 
 ## Zelfstandig werken
 
@@ -167,7 +169,7 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX1.5` vanuit `tooling/projects/informatica`). Slide 4, 9, 12 en 14 hangen alleen af van het kliknummer.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 4, 9, 12 en 14 zijn animaties: elke klik is één stap.
+- Het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. De effecten zijn steeds "verwacht"; het verdienmodel van aandacht komt uit F2.2.

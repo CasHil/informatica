@@ -78,7 +78,7 @@ Had minder dan 80% vraag 2 van het exit-ticket van E1.2 goed, doe dan eerst op h
 
 **Slide 7, 2 minuten.** Vraag bij elke klik wat de klas in het spel deed. Ophalen: de opdracht lezen en de teller één verder zetten. Decoderen: begrijpen wat er staat. Uitvoeren: het doen. "En dan begint hij opnieuw."
 
-**Slide 15, 2 minuten.** Eén idee per klik: het programma en de getallen staan in dezelfde cellen, de besturing haalt de opdracht op, de rekeneenheid rekent, invoer en uitvoer lopen ook via de bus. Op de laatste klik: "Er is maar één bus, dus opdrachten en getallen moeten op elkaar wachten." Dat heet de Von Neumann-bottleneck. Vraag: "Waar staat het programma, en waar de getallen?"
+**Slide 15, 2 minuten.** Eén idee per klik: het programma en de getallen staan in dezelfde cellen, de besturing haalt de opdracht op, de rekeneenheid rekent, invoer en uitvoer lopen ook via de bus. Op de laatste klik: "Er is maar één bus, dus opdrachten en getallen moeten op elkaar wachten." Dat heet de Von Neumann-bottleneck. Vraag: "Waar staat het programma, en waar de getallen?" Pas het daarna toe op een nieuw geval: "Ik wil dat de machine 8 min 5 uitrekent in plaats van 7 plus 5. Wat verander ik, de machine of het geheugen?" Goed: alleen de inhoud van het geheugen.
 
 ## Voordoen (hardop denken)
 
@@ -106,13 +106,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Wat is de goede volgorde? | D (ophalen, decoderen, uitvoeren) | 1 | Laat per stap een leerling zeggen wat hij in het spel deed |
+| 1b | 9 | Is het getal 7 in cel 8 een opdracht? (ja of nee) | Nee | 1 | Vraag: "Wat doet de machine als de teller bij cel 8 komt?" Herhaal: een opdracht staat in het programma |
 | 2 | 11 | AFTREK 10 staat in cel 2. Teller na ophalen? | A (3) | 1 en 2 | Klik 7 en 8 van slide 10 nog eens |
+| 2b | 11 | Na LAAD 8 is A gelijk aan 7. Is cel 8 dan ook A? (ja of nee) | Nee | 2 | Herhaal: A zit in de processor, cel 8 in het geheugen |
 | 3 | 13 | Na SPRING 4: welke cel wordt opgehaald? | C (cel 4) | 3 | Teken de teller op het bord: 2, 3, 4 |
 | 4 | 14 | Wat staat er na afloop in cel 9? | A (12) | 2 en 3 | Maak opdracht 2 samen af |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of C: uitvoeren of decoderen vóór ophalen. Vraag: "Wat voer je uit als je de opdracht nog niet hebt?"
+- Moment 1b, ja: de leerling ziet geen verschil tussen opdrachten en getallen.
+- Moment 2b, ja: de leerling verwart het rekenvakje met een cel in het geheugen.
 - Moment 2, B (2): de teller blijft staan tot de opdracht klaar is. C (10): het adres uit de opdracht als teller. D (12): A als teller.
 - Moment 3, A (cel 3): de sprong vergeten. B (cel 5): één te veel geteld. D (cel 2): naar de SPRING zelf.
 - Moment 4, B (50): niet gesprongen. C (6): TEL 7 vergeten. D (0): BEWAAR niet uitgevoerd.
@@ -121,7 +125,7 @@ Wat een fout antwoord betekent:
 
 1. Doe de eerste drie opdrachten voor, met de tabel op het bord. Bij SPRING 4: "De teller wordt bij het ophalen 3. Uitvoeren: SPRING zet de teller op 4. Na uitvoeren is de teller dus 4, niet 3."
 2. Moment 3 op slide 13, daarna terug naar slide 12.
-3. BEWAAR 9 samen: de klas zegt wat je opschrijft.
+3. BEWAAR 9 samen: de klas zegt wat je opschrijft. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 4. STOP en vraag b en c alleen. Daarna moment 4.
 
 ## Zelfstandig werken
@@ -135,7 +139,7 @@ De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste
 | 1 | Speel de processor | samen | samen |
 | 2 | Een programma met een sprong | samen | samen |
 | 3 | Drie keer optellen | in de les | overslaan |
-| 4 | Zelf een programma schrijven, een fout vinden | in de les | in de les |
+| 4 | Een fout vinden, zelf een programma schrijven | in de les | in de les |
 | 5 | Een lus, opdrachten en getallen in één geheugen | extra | in de les |
 | 6 | De machine in Python | huiswerk | huiswerk |
 | 7 | Hoe een computer is gebouwd | extra | extra |
@@ -180,8 +184,8 @@ Na de les: vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Wie 4 schrijft, ver
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de geheugenbladen achteraan) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de geheugenbladen achteraan).
 - Kladpapier per tweetal, wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 10 en 15 hangen aan het kliknummer; terugklikken werkt.
+- Op slide 10 en 15 klik je per stap; terugklikken werkt ook.
 - De namen LAAD, TEL, AFTREK, BEWAAR, SPRING en STOP komen niet van een bestaande processor. Echte processors hebben veel meer opdrachten, maar halen op, decoderen en voeren uit op dezelfde manier.
 - Geen computer nodig in de les. Opdracht 6 (huiswerk) vraagt Python, bijvoorbeeld Thonny.

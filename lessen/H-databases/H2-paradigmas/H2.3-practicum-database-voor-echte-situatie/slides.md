@@ -71,6 +71,7 @@ Dat is de vragentest. Een pad dat stopt, is een gat in het model.
 ONTDEKKEN, de naam (0:08 tot 0:09). De vragentest: voor je iets bouwt, pak je de vragen die de database moet beantwoorden en volg je elk pad door het model. Stopt een pad, dan mist er een verwijzing of een kolom.
 Waarom: een gat vind je op papier in een minuut. Staan de tabellen er al en zitten er rijen in, dan kost herstellen veel meer.
 SQL komt nog niet aan bod. Eerst het model.
+Controle 1b, mondeling: "Je kijkt of de rijen kloppen in een gevulde database. Is dat een vragentest, ja of nee?" Goed: nee, want de vragentest doe je voordat je bouwt.
 -->
 
 ---
@@ -88,7 +89,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
+DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: bouw je een database zonder test, dan merk je pas dat hij iets niet aankan als iemand een vraag stelt. Vandaag doe je het in de goede volgorde: eerst vragen, dan model, dan bouwen, dan bewijzen.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we bij controle 3 en bij mijlpaal 1. Doel 2 bij controle 4 en mijlpaal 2 en 3. Doel 3 bij controle 2 en in het exit-ticket.
@@ -163,8 +164,8 @@ Klik 4: "Nu pas het SELECT, bovenaan. Ik weet nu welke tabellen er zijn en kan k
 Klik 5: de uitkomst. "Vijf bestellingen, vijf regels. Klopt: Noor bestelde twee keer hummus."
 Ik lees de SELECT regel voor regel hardop voor en zeg bij elke JOIN welke tabel en welke kolommen ik pak. Haakt een leerling af, dan teken ik het pad op het bord met pijlen en laat ik die leerling de volgende regel zeggen.
 Verbinding: het pad van de kantine (de tekening) naast de SELECT: een regel per stap van het pad.
-Ik zeg het patroon: "Een pad met n tabellen heeft n min 1 JOINs."
-LEFT JOIN en subvragen komen er bewust niet bij. Tellen (COUNT, GROUP BY) komt in het practicum bij vraag 1, uit C5.3.
+Ik zeg het patroon: "Een pad met n tabellen heeft n min 1 JOINs." Daarna past de klas zelf de SELECT aan, zodat de datum van de bestelling ook verschijnt (werkblad opdracht 2c). De FROM en de JOINs blijven gelijk.
+LEFT JOIN en subvragen komen er niet bij. Tellen (COUNT, GROUP BY) komt in het practicum bij vraag 1, uit C5.3.
 -->
 
 ---
@@ -182,6 +183,7 @@ CONTROLE 2 (0:16 tot 0:17). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is C: drie. Een JOIN per stap van het pad, en vier tabellen hebben drie stappen ertussen.
 Wie D kiest, telt de tabellen. Wie B kiest, telt alleen de tabellen na de eerste twee. Wie A kiest, denkt dat alles in één JOIN kan.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 3, en tellen we hardop mee: "FROM, dan een JOIN per stap".
+Wij doen: de klas schrijft samen op het wisbordje de eerste regel van dit pad. Ik vraag: "Welke tabel heeft de verwijzingen?" Goed: FROM reparaties, de tabel in het midden.
 -->
 
 ---

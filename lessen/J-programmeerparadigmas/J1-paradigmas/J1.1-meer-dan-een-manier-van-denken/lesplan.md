@@ -144,12 +144,12 @@ Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 15 minuten. Opdracht 2 heeft ee
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje, met naam, inleveren bij de deur:
 
-1. Wat is een paradigma? Eén zin. (doel 1)
-2. `kleinste = min(getallen)`: zegt dit hoe of wat? Leg uit. (doel 2)
-3. Schrijf op twee manieren hoeveel getallen er in `getallen` zitten: met een lus en zonder lus. (doel 3)
+1. Wat is een paradigma? Eén zin. (doel 1; een manier van denken over programma's, geen programmeertaal)
+2. `kleinste = min(getallen)`: zegt dit hoe of wat? Leg uit. (doel 2; wat, want de taal bedenkt hoe)
+3. Schrijf op twee manieren hoeveel getallen er in `getallen` zitten: met een lus en zonder lus. (doel 3; een teller in een `for`-lus, en `len(getallen)`)
 4. Wat snap je nog niet helemaal?
 
-Sorteer de briefjes na de les. Is minder dan 80% goed bij vraag 1, begin J1.2 dan met: "Een paradigma is een manier van denken, geen taal." Is minder dan 80% goed bij vraag 2 of 3, begin J1.2 met één extra regel hoe of wat op het bord.
+Na de les: vraag 1 goed … %, "een programmeertaal" … %. Vraag 2 goed … %, "hoe, want er staat `=`" … %. Vraag 3 goed … %, teller niet op 0 … %. Is minder dan 80% goed bij vraag 1, begin J1.2 dan met: "Een paradigma is een manier van denken, geen taal." Is minder dan 80% goed bij vraag 2 of 3, begin J1.2 met één extra regel hoe of wat op het bord.
 
 **Slide 18, 1 minuut.** Vooruitblik: volgende les een paradigma waarin een functie nooit iets verandert.
 
@@ -182,4 +182,4 @@ Leerboeken delen de paradigma's niet allemaal hetzelfde in. Deze les volgt de ga
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, papier voor de robotopdracht, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 2.
-- Slide 6 en 9 bouwen het beeld stap voor stap op.
+- Slide 6 en 9 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

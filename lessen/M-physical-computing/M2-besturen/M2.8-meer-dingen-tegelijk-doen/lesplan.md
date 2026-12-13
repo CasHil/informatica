@@ -44,7 +44,7 @@ De doelen komen pas op slide 7, na het spel: de klas bedenkt eerst zelf "kijk st
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 6 minuten, waarin de klas vanaf klik 7 meezegt.
 
-> **Loopt de les uit?** Sla slide 4 en de tweede ronde van het spel over; opdracht 3 en 5 worden huiswerk. Zonder computers lezen de leerlingen bij opdracht 2 de rapporten in de antwoorden en de tijdlijnen in het deck. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 4 en de tweede ronde van het spel over; opdracht 3 en 5 worden huiswerk. Zonder computers lezen de leerlingen bij opdracht 2 de rapporten van de drie programma's (zie Materiaal) en de tijdlijnen op slide 5, 11 en 14. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -111,15 +111,19 @@ Bij elk moment antwoordt iedereen tegelijk op het wisbordje, en je gaat pas verd
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | nu 1340, laatste_knipper 800, KNIPPER 500 | A (lamp wisselt, laatste wordt 1340) | 2 | Slide 8, klik 7 tot en met 10 met deze getallen |
+| 1a | 9 | Mondeling: één ronde is 10 ms korte sleep plus de taken. Is de sensortaak van 750 ms één ronde? | Nee, een ronde is één keer langs alle taken met een korte sleep | 2 | Slide 8: tel de stappen van één ronde bij klik 3 tot en met 6 |
 | 2 | 10 | Hoeveel laatste-variabelen: lamp om de 500 ms, meting om de 2000 ms, knop elke ronde | B (2) | 2 | Per taak vragen: heeft hij een periode? |
 | 3 | 12 | Knop één keer per seconde bekeken: hoe lang moet je drukken? | D (1000 ms) | 1 | Slide 5: waar valt de druk tussen de blikken? |
+| 4a | 15 | Mondeling: is `sleep(750)` een toestand? | Nee, `meting_bezig = True` is de toestand; `sleep(750)` blokkeert | 3 | Slide 15: wat onthoudt het programma in "bezig"? |
 | 4 | 16 | Taak A rekent 40 ms, kan de knop binnen 30 ms reageren? | B (nee, de knop wacht) | 3 | Slide 14: een rekentaak is net zo goed een blok |
 
 Wat de foute antwoorden zeggen:
 
 - Moment 1, B: het verschil fout uitgerekend of met 1340 vergeleken. C: `laatste_knipper` niet bijgewerkt, dan wisselt de lamp elke ronde. D: twee periodes gezien, maar 540 is maar iets meer dan één.
+- Moment 1a, ja: rekent de trage taak mee als ronde; een ronde gaat langs alle taken.
 - Moment 2, A: één klok voor alles. C: de knop een klok gegeven, terwijl hij elke ronde bekeken wordt. D: `nu` meegeteld.
 - Moment 3, A of B: de leerling denkt dat een druk altijd gezien wordt. C: het slechtste geval gemist, want de druk kan precies tussen twee blikken vallen.
+- Moment 4a, ja: ziet de wachttijd als toestand; een toestand onthoudt, een sleep blokkeert.
 - Moment 4, A: elke taak een eigen processor. C: de sleep gezien als het probleem, terwijl de rekentijd zelf een blok is. D: `was_pressed()` onthoudt de druk, maar de reactie blijft te laat.
 
 **Slide 17, 4 minuten: werkblad opdracht 1, de spoortabel van de lamp.**
@@ -142,7 +146,7 @@ Wat de foute antwoorden zeggen:
 | --- | --- | --- | --- | --- |
 | 1f, 1g | Een ronde die te laat komt | in de les | in de les | 1 |
 | 2a tot en met 2c | Drie programma's draaien en de rapporten lezen | in de les | in de les | 6 (basis), 4 (verdieping) |
-| 2d, 2e | Uitleggen wat de programma's verschilt | in de les | huiswerk | 1 |
+| 2d tot en met 2f | Uitleggen wat de programma's verschilt, KNIPPER veranderen | in de les | huiswerk | 1 |
 | 3a | Een derde taak toevoegen: de drie stukjes code | in de les | huiswerk | 3 |
 | 3b tot en met 3d | Draaien en uitleggen | huiswerk | huiswerk | 5 |
 | 4 (verdieping) | De trage sensor met een toestand | niet | 5 in de les, rest huiswerk | 15 |
@@ -193,10 +197,21 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- M2.8` vanuit `tooling/projects/informatica`). Slide 5, 11 en 14 hebben klikken; bedien ze in het venster dat de klas ziet.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 5, 11 en 14 hebben klikken; bedien ze in het venster dat de klas ziet.
+- Het [werkblad](werkblad.md), één per leerling.
+- De rapporten (7000 ms) van opdracht 2, voor als er geen computers zijn en om na te kijken:
+
+    | | taken_1_slaap | taken_2_klok | taken_3_trage_sensor |
+    | --- | --- | --- | --- |
+    | lamp: aantal wissels | 14 | 13 | 11 |
+    | lamp: tijd tussen twee wissels | 500 tot 500 ms | 500 tot 500 ms | 500 tot 1000 ms |
+    | knop 2203 tot 3200 ms | gezien na 797 ms (te laat) | gezien na 7 ms (op tijd) | gezien na 567 ms (te laat) |
+    | knop 4105 tot 4200 ms | gemist | gezien na 5 ms (op tijd) | gemist |
+    | knop 5207 tot 6400 ms | gezien na 793 ms (te laat) | gezien na 3 ms (op tijd) | gezien na 3 ms (op tijd) |
+
+    Met `KNIPPER = 250` in `taken_2_klok.py` wisselt de lamp 27 keer, elke 250 ms, en de knop blijft op tijd (7, 5 en 3 ms).
 - Wisbordjes, stiften en briefjes voor het exit-ticket.
-- `materiaal/`: `sim_microbit.py` (gelijk aan die van M1.1; gebruik niet de oudere versie uit M2.3), `taken_wereld.py` met de lamp, de trage sensor, de pomp en de knop, en de programma's `taken_1_slaap.py` tot en met `taken_4_toestand.py`. Ze draaien met Python 3.11 of nieuwer, bijvoorbeeld in Thonny, met alles in dezelfde map; het rapport komt na 7 seconden. Alle getallen in het deck en de antwoorden komen hieruit.
+- `materiaal/`: `sim_microbit.py` (gelijk aan die van M1.1; gebruik niet de oudere versie uit M2.3), `taken_wereld.py` met de lamp, de trage sensor, de pomp en de knop, en de programma's `taken_1_slaap.py` tot en met `taken_4_toestand.py`. Ze draaien met Python 3.11 of nieuwer, bijvoorbeeld in Thonny, met alles in dezelfde map; het rapport komt na 7 seconden. Alle getallen in de dia's en op het werkblad komen hieruit.
 - Let op: in de simulatie loopt de klok alleen bij `sleep()`, dus een lus zonder `sleep` blijft hangen.
 - Een micro:bit, alleen voor opdracht 6. De programma's proberen eerst `from microbit import *`; linksboven knippert de lamp, rechtsonder gaat een lampje aan bij knop A. Ze zijn niet op een echt bordje getest.
 - Een echte temperatuursensor kan 750 ms nodig hebben: de DS18B20 doet er bij de hoogste resolutie ongeveer zo lang over. In de simulatie is de sensor alleen een getal.

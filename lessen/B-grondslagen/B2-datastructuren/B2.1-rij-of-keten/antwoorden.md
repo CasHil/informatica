@@ -77,6 +77,15 @@ Veelgemaakte fout: `"Sam"` (de leerling leest `geheugen[3]` direct) of `"Eva"` (
 
 **e.** (T2) Alleen het nieuwe vakje (index 5) is erbij gekomen. Geen enkele bestaande dictionary is veranderd. De waarde van `kop` is veranderd. Het kost 2 stappen: een nieuwe knoop maken (de `append`) en de kop aanpassen.
 
+**f.** (T2) Mo komt na Daan (vakje 1) en voor Eva (vakje 2). Mo krijgt de wijzer van Daan, en daarna wijst Daan naar Mo:
+
+```python
+geheugen.append({"naam": "Mo", "volgende": 2})
+geheugen[1]["volgende"] = 5
+```
+
+De volgorde is belangrijk: eerst Mo naar Eva, dan Daan naar Mo. Andersom is Eva kwijt. De kop blijft 0. De keten is nu Yara, Noor, Sam, Daan, Mo, Eva.
+
 ## Opdracht 5
 
 **a.** (T2)

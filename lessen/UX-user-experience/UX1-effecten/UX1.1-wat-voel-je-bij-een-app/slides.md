@@ -43,7 +43,7 @@ Brug: "Een app kan alle drie de vragen goed beantwoorden en toch rot voelen. Daa
 - Tot slot: een app ontleden, ethiek
 
 <!--
-OVERZICHT (0:03 tot 0:04). Eén minuut. Dit is de voorstructurering: wat het thema oplevert en hoe de lessen samenhangen.
+OVERZICHT (0:03 tot 0:04). Eén minuut. Dit duurt ongeveer een halve minuut: wat het thema oplevert en hoe de lessen samenhangen.
 Elke les gaat over wat een ontwerpkeuze met een gebruiker doet. Vandaag het gevoel, daarna wat je denkt en doet, dan hoe een app je een gewoonte aanleert, dan hoe een ontwerp je kan misleiden, en tot slot ontleed je zelf een bestaande app en bespreken we of je zo mag beïnvloeden.
 Ik zeg per les één zin en leg niets uit. Daarna naar de eerste vraag aan de klas: welke app voelt prettiger?
 -->
@@ -122,7 +122,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:15 tot 0:16). Bewust na het ontdekken: de klas heeft het idee al zelf gevonden.
+DOELEN (0:15 tot 0:16). Pas na het ontdekken: de klas heeft het idee al zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: alles wat je in een app ziet, is door iemand gekozen. Wie dat ziet, snapt waarom een app jou iets laat voelen, en kan het zelf ontwerpen.
 -->
@@ -243,7 +243,7 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:32). Wij doen. Plantje is een app voor kamerplanten.
-Voordat ik klik, let de klas op de woorden "rekent op jou". Iedereen schrijft het effect in één zin op het wisbordje en houdt het omhoog. Ik loop langs en kies twee verschillende antwoorden (schuldig, zorgzaam, geïrriteerd) om te laten zien dat het effect per persoon verschilt. Een leerling verklaart waarom.
+Voordat ik klik, let de klas op de woorden "rekent op jou". Iedereen schrijft het effect in één zin op het wisbordje en houdt het omhoog. Als iemand vastzit, vraag ik: "Wat weet je nu al van de ontwerpkeuze en wat voel je dan?" Ik loop langs en kies twee verschillende antwoorden (schuldig, zorgzaam, geïrriteerd) om te laten zien dat het effect per persoon verschilt. Een leerling verklaart waarom.
 Klik 1 geeft het voorbeeldantwoord. Voor "bij wie" (klik 2) werken we op dezelfde manier, maar mondeling. Klik 3 geeft het verwacht effect.
 Schrijft iemand een oordeel op ("irritant", "leuk") in plaats van een gevoel, dan vraag ik: "Wat voel je dan precies?"
 Past bij minder dan 80% het effect niet bij de keuze, dan zet ik nog een melding op het bord ("Je plant is vandaag blij").
@@ -261,6 +261,7 @@ clicks: 1
 CONTROLE 5 (0:32 tot 0:33). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed: C. A is een oordeel zonder keuze of effect. B is alleen een keuze. D is alleen een effect.
 Heeft minder dan 80% het goed, dan beginnen we samen aan werkblad opdracht 2 voordat ik ze loslaat.
+Daarna een ja/nee-vraag op het wisbordje: "Iedereen wordt hier blij van", is dat een verwacht effect? Goed is nee: het is een zekerheid, niet getoetst en niet bij een groep. Zegt iemand ja, dan vraag ik: "Voor wie? En heb je het getoetst?"
 Ik laat ze pas zelfstandig werken als controle 3, 4 en 5 goed gingen.
 -->
 
@@ -293,7 +294,7 @@ Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 toetst doel 1, vraag 2 doel 2, vraag 3 doel 3.
-Antwoorden in antwoorden.md. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Bij vraag 2 is "de app is leuk" een oordeel, geen keuze met effect. Is minder dan 80% goed bij vraag 2, dan begin ik UX1.2 met drie zinnen op het bord die de klas sorteert op keuze, effect of oordeel.
+Goed bij 1: bruikbaarheid gaat over of het lukt, gebruikerservaring ook over wat het met je doet, met minstens één voorbeeld van een keuze (toon, kleur, vorm). Goed bij 2: een concrete keuze plus een gevoel, bijvoorbeeld de rode stip met een getal en "ik word onrustig tot ik hem weg heb". Goed bij 3: bijvoorbeeld rustige kleuren, kalme woorden of geen meldingen tijdens de sessie. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Bij vraag 2 is "de app is leuk" een oordeel, geen keuze met effect. Is minder dan 80% goed bij vraag 2, dan begin ik UX1.2 met drie zinnen op het bord die de klas sorteert op keuze, effect of oordeel.
 -->
 
 ---

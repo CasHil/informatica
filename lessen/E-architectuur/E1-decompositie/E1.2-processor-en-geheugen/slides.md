@@ -47,7 +47,7 @@ Ik ben het geheugen
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg de regels hardop, ze staan niet op de slide:
 "Jij mag alleen getallen opvragen bij mij. Ik zeg niet uit mezelf wat er in mijn kluisjes zit. Je hebt twee handen: in elke hand past één getal. Rekenen mag je zelf, in je hoofd of op papier. Schrijf je vragen aan mij op, in volgorde."
-Bewust nog geen woorden als adres, inhoud, lezen of schrijven. De leerlingen verzinnen hun eigen manier om te vragen.
+Nog geen woorden als adres, inhoud, lezen of schrijven. De leerlingen verzinnen hun eigen manier om te vragen.
 -->
 
 ---
@@ -75,7 +75,7 @@ Een leerling zegt in eigen woorden wat het geheugen deed en wat de processor dee
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: in het geheugen heet het nummer van een vakje het adres, en het getal erin de inhoud. Dit zijn jullie nummers van net.
 Koppel aan eerder werk: in D1.2 gaf Python een vakje een naam (x, score). Het geheugen zelf kent alleen nummers; Python houdt bij welke naam bij welk nummer hoort. Een lijst in D1.13 is hetzelfde idee: de index is het nummer van het vakje.
-Eén vakje bewaart één byte (C4.1): een getal van 0 tot en met 255. Grotere getallen gebruiken meer vakjes naast elkaar. Bewust niet: hoe dat precies gaat.
+Eén vakje bewaart één byte (C4.1): een getal van 0 tot en met 255. Grotere getallen gebruiken meer vakjes naast elkaar. Nog niet: hoe dat precies gaat.
 Ik zeg: "Het adres zeg ik tegen het geheugen. De inhoud krijg ik terug."
 -->
 
@@ -94,7 +94,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na het kluisjesspel.
+DOELEN (0:14 tot 0:15). De doelen komen na het kluisjesspel.
 Waarom dit ertoe doet: wie weet wat waar staat, snapt waarom een computer langzaam wordt als het werkgeheugen vol is, en waarom je werk kwijt kunt raken.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria voor het exit-ticket.
 Doel 1 komt terug bij controle 3 en in het exit-ticket, doel 2 bij controle 1, 2 en 4, doel 3 bij controle 3 en in het exit-ticket.
@@ -172,7 +172,7 @@ Klik 3: "Je typt een nieuwe alinea. Die staat alleen in het werkgeheugen, de ops
 Klik 4: "De stroom valt uit. Het werkgeheugen is leeg. Wat je niet had opgeslagen, is weg. In de opslag staat nog de oude versie."
 Woordgebruik: in de winkel heet de opslag vaak "geheugen" ("128 GB geheugen"). In dit vak zeggen we: werkgeheugen en opslag.
 De klas let op: welke kopie in het werkgeheugen staat en welke versie in de opslag. Na klik 4 verklaart een leerling waarom de nieuwe alinea weg is en de oude versie niet.
-Bewust niet: hoe een SSD of RAM-chip werkt, en de tussenvormen (cache). De opslag is trager dan het werkgeheugen; een getal noem ik niet.
+Nog niet: hoe een SSD of RAM-chip werkt, en de tussenvormen (cache). De opslag is trager dan het werkgeheugen; een getal noem ik niet.
 -->
 
 ---
@@ -213,7 +213,7 @@ Begin: adres 0 tot en met 7 bevat 4, 9, 2, 0, 8, 1, 5, 3.
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:34). Werkblad opdracht 2: een tabel met de opdrachten en kolommen A, B en wat er in het geheugen verandert.
 Ik doe de eerste twee: "LEES 1: adres 1 bevat 9, dus A is 9. LEES 2: adres 2 bevat 2, dus B is 2."
-Wij doen de volgende twee: de klas zegt A na regel 3 (11) en wat er in vakje 3 komt (11).
+Wij doen de volgende twee: de klas zegt A na regel 3 (11) en wat er in vakje 3 komt (11). Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet de laatste drie alleen. Daarna controle 4 op de volgende slide.
 Antwoord: A = 7, B = 4, geheugen na afloop 4, 9, 2, 11, 8, 1, 7, 3.
 -->
@@ -254,7 +254,7 @@ Klaar? Begin aan opdracht 6. Die maak je thuis af.
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk; a en c kunnen al op papier.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 4 minuten. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6 minuten.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten. Vwo: opdracht 4 ongeveer 4, opdracht 5 ongeveer 6 minuten.
 Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 -->
 

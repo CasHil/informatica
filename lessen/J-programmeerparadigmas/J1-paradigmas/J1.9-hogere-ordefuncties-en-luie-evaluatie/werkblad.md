@@ -69,13 +69,30 @@ Open `lui.py`.
 
 **a.** Zet in `kwadraat` de regel `print("reken", x)`. Draai `neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3)`. Hoe vaak staat er `reken` op het scherm?
 
-**b.** Schrijf met `yield` een luie reeks `even()` die 2, 4, 6, 8, ... geeft. Controleer met `neem(even(), 5)`.
+**b.** Dit is `telwerk` uit `lui.py`. Pas hem aan tot een luie reeks `even()` die 2, 4, 6, 8, ... geeft. Controleer met `neem(even(), 5)`.
+
+```python
+def telwerk():
+    n = 1
+    while True:
+        yield n
+        n = n + 1
+```
 
 **c.** Schrijf een luie reeks `fibonacci()` die 1, 1, 2, 3, 5, 8, ... geeft: elk getal is de som van de twee getallen ervoor. Je hebt drie variabelen nodig, bijvoorbeeld `a`, `b` en `volgende`. Controleer met `neem(fibonacci(), 8)`.
 
 ## Opdracht 4: functies die functies maken
 
-**a.** Schrijf `kleiner_dan(grens)`, die een functie teruggeeft. Voorspel daarna wat deze regel print, en controleer:
+**a.** Dit is `groter_dan` uit `lui.py`. Pas hem aan tot `kleiner_dan(grens)`.
+
+```python
+def groter_dan(grens):
+    def test(x):
+        return x > grens
+    return test
+```
+
+Voorspel daarna wat deze regel print, en controleer:
 
 ```python
 print(list(filter(kleiner_dan(4), [1, 5, 3, 8, 2])))

@@ -61,7 +61,7 @@ Vraag daarna mondeling, uit S.2: "`herhaal 3 keer: vooruit, draai links`. Hoevee
 | 3 | 11 | Bij twee parameters bepaalt de volgorde welk argument in welk vakje komt | Standaardwaarden, argumenten op naam |
 | 4 | 13 en 14 | `print` en `return` zijn twee verschillende uitgangen; zonder `return` komt er `None` terug | Functies die allebei doen |
 
-Bewust niet in deze les: waar de vakjes blijven na de aanroep, en of de functie bij de vakjes van het programma kan (D1.12). Op slide 7 en 9 is te zien dat het vakje na de aanroep weer weg is; noem dat in één zin.
+Niet in deze les: waar de vakjes blijven na de aanroep, en of de functie bij de vakjes van het programma kan (D1.12). Op slide 7 en 9 is te zien dat het vakje na de aanroep weer weg is; noem dat in één zin.
 
 **Slides 3 tot 5, 7 minuten.** Het raadspel haalt de machientjes uit de wiskundeles op.
 
@@ -129,6 +129,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | `herhaal(woord)` met twee aanroepen: wat komt er op het scherm? | C (ha ha en dan hi hi) | 1 | Slide 7, klik 2 tot en met 4; een leerling zegt wat er in het vakje zit |
+| 1b | 8 | Is `"ha"` in `herhaal("ha")` een parameter, ja of nee? | Nee | 1 | Slide 7, klik 3: de parameter is het vakje, het argument is wat erin gaat |
 | 2 | 10 | `print(plus_tien(5) * 2)` | A (30) | 2 | Schrijf de regel drie keer onder elkaar: met de aanroep, met 15, met 30 |
 | 3 | 12 | `print(verschil(3, 10))` | B (-7) | 1 | Slide 11, klik 2: welke waarde gaat in welk vakje? |
 | 4 | 13 | Een functie die print, en `resultaat = groet("Sam")` | C (Hoi Sam en dan None) | 3 | Slide 14 laat het zien; moment 6 controleert het opnieuw |
@@ -138,6 +139,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel. Wat een fout antwoord betekent:
 
 - Moment 1, A (woord woord): de parameter gelezen als tekst. Een naam zonder aanhalingstekens is een vakje (D1.2). B: gestopt na de eerste aanroep.
+- Moment 1b, ja: de leerling haalt het vakje en wat erin gaat door elkaar.
 - Moment 2, B (25): `x + 10` in de som geplakt en `5 + 10 * 2` uitgerekend. C (15): de rest van de regel vergeten.
 - Moment 3, A (7): niet op de volgorde gelet.
 - Moment 4, B (twee keer Hoi Sam): wat geprint is, wordt volgens de leerling ook teruggegeven. Dit is de belangrijkste misconceptie van de les.
@@ -220,5 +222,5 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 7. Opdracht 1, 2, 5 en 6 zijn op papier.
-- De `TypeError`-meldingen in de antwoorden (opdracht 1, 2e en 6b) zijn in alle versies van Python 3 gelijk. Op de slides staat geen foutmelding.
-- Slide 3 en 4 gebruiken `RaadMachine`, slide 9, 11 en 14 `Functiemachine` (beide in `components/`), slide 7 de gedeelde `CodeSpoor`. Alles hangt aan het kliknummer: terugklikken of naar een slide springen geeft hetzelfde beeld.
+- De `TypeError`-meldingen bij opdracht 1, 2e en 6b zijn in alle versies van Python 3 gelijk. Op de slides staat geen foutmelding.
+- Slide 3, 4, 9, 11 en 14 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.

@@ -121,7 +121,7 @@ def kleinste_groep(leden, velden):
 
 **c.** Welke kolom geeft in je tabel in haar eentje de grootste k? ........
 
-**d.** (vwo) Schrijf een functie `aantal_alleen(leden, velden)` die teruggeeft hoeveel groepen uit precies één lid bestaan. Test hem met `["jaar", "geslacht"]` en met `["jaar", "postcode"]`.
+**d.** (vwo) Pas een kopie van `kleinste_groep` aan en noem hem `aantal_alleen`. Hij geeft terug hoeveel groepen uit precies één lid bestaan: vervang de laatste regel door een lus over `groepen.values()` die die groepen telt. Test hem met `["jaar", "geslacht"]` en met `["jaar", "postcode"]`.
 
 **e.** (vwo) Wat valt op aan de twee uitkomsten van d? ........................................................
 

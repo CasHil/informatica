@@ -260,7 +260,8 @@ clicks: 5
 UITLEG DBMS (0:29 tot 0:31). Eén nieuw idee: ook in de logische laag zit software tussen een app en zijn gegevens: het DBMS (database management system). Dit is dezelfde gedachte als bij het besturingssysteem: de app praat niet zelf met de opslag.
 Klik 0: "Een webshop bewaart producten in een database." Klik 1: "De app vraagt het DBMS in SQL: geef naam en prijs van product 7." Klik 2: "Het DBMS controleert en zoekt uit waar het staat." Klik 3: "Het DBMS leest het bestand, via het besturingssysteem." Klik 4: "Antwoord terug: Trui, 49 euro." Klik 5: "Een tweede app gebruikt hetzelfde DBMS."
 Controlevraag, mondeling (naamstokje): "In welke laag zit het DBMS?" (logische laag). "Waarom zoekt de app niet zelf in de bestanden?" (dan moet elke app weten hoe de bestanden zijn opgebouwd, en twee apps kunnen elkaar in de weg zitten).
-Ik zeg erbij: de logische laag bevat het besturingssysteem, de vertalers (E1.5), het DBMS en het netwerk (E1.6). Bewust niet: hoe een DBMS intern werkt, SQL leren (dat is domein C).
+Ik zeg erbij: de logische laag bevat het besturingssysteem, de vertalers (E1.5), het DBMS en het netwerk (E1.6). Nog niet: hoe een DBMS intern werkt, SQL leren (dat is domein C).
+Nieuw geval, op de wisbordjes: "Een chat-app bewaart alle berichten in een database. In welke laag zit het DBMS dat ze opzoekt?" Goed: de logische laag.
 -->
 
 ---
@@ -275,7 +276,7 @@ Ik zeg erbij: de logische laag bevat het besturingssysteem, de vertalers (E1.5),
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 1.
 Ik doe situatie 1 en denk hardop: "Twee programma's, één processor: dat gaat over beurten. Dus processor."
-Wij doen situatie 2 en 3: de klas zegt het antwoord en ik schrijf het op het bord.
+Wij doen situatie 2 en 3: de klas zegt het antwoord en ik schrijf het op het bord. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet situatie 4 op het wisbordje. Daarna klik ik: het antwoord (Apparaten).
 Daarna doen de leerlingen alleen situatie 5 en 6. Ik ga verder als ongeveer 80% situatie 4 goed heeft.
 Valt het tegen, dan doe ik situatie 4 met de klas nog eens hardop en bedenken we één extra situatie.

@@ -116,13 +116,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | "Geen enkele test kijkt naar 0 euro per week." Welk criterium? | C (getest) | 1 | Slide 7: "waar kijk je?" bij elk criterium |
 | 2 | 10 | Welke opmerking kan Sem het best gebruiken? | A (regel 12, waarom 10, een constante) | 2 | Slide 4: de drie delen in C aanwijzen, dan in A |
+| 2b | 10 | Is "Goed gedaan!" een top, ja of nee? | Nee | 2 | Slide 9, klik 1: een top zegt precies wat de maker moet houden |
 | 3 | 12 | Je vindt een tip onnodig. Wat doe je? | C (niet overnemen, met een reden) | 3 | Slide 11, klik 2 |
+| 3b | 12 | Is de tip negeren een besluit, ja of nee? | Nee | 3 | Slide 11: overnemen, niet overnemen met een reden, of navragen |
 | 4 | 13 | Een tip bij getest voor `kan`, met de drie delen | Regel, wat ik merkte, en bijvoorbeeld `assert kan(100, 10) == True` | 2 | Drie bordjes op het bord; de klas wijst de delen aan |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: denkt aan wat het programma doet, maar de opmerking gaat over de tests. B of D: weet niet waar getest over gaat.
 - Moment 2, B: aardig, maar Sem weet niet wat hij moet houden. C: wel een regel, geen "wat ik merkte" en geen voorstel. D: gaat over Sem.
+- Moment 2b, ja: de leerling denkt dat een compliment zonder regel al een top is. Moment 3b, ja: de leerling denkt dat je een tip ook zonder reden mag laten liggen.
 - Moment 3, A: verdedigt zich. B: dan weet de beoordelaar niet of je de tip las. D: feedback is een advies; de maker beslist.
 - Moment 4: zonder regel of zonder "wat ik merkte", of een test voor `weken` in plaats van `kan`. Verwacht `kan(100, 10) == False`: spoor dan samen; 10 weken is `<= 10`.
 
@@ -202,5 +205,5 @@ Is minder dan 80% goed bij vraag 1, geef de briefjes volgende les terug en laat 
 - Computers met Python 3, met de ingeleverde versie van elk practicumprogramma (D1.25). Laat de tweetallen bij binnenkomst hun programma openen; daarna gaat het scherm omlaag tot slide 14.
 - De werkbladen van D1.25 met eisen en eindbalans, per tweetal klaargelegd naast de computer. Zonder eindbalans kan niemand "werkt" beoordelen.
 - De lijst wie wie beoordeelt, bij de deur: tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort; de laatste twee beoordelen 1 en 2. Bij vijf of minder tweetallen mag 1 ook 2 beoordelen.
-- Slide 3, 4, 9 en 11 gebruiken `Opmerkingen` uit `components/`; het beeld hangt alleen aan het kliknummer.
+- Slide 3, 4, 9 en 11 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - `weken(50, 0)` stopt niet vanzelf. Laat het alleen zien als je de stopknop of Ctrl+C klaar hebt. Alle code is uitgevoerd met Python 3.13 op 6 december 2026.

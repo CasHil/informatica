@@ -4,7 +4,7 @@
 | --- | --- |
 | **Code** | UX2.1 |
 | **Domein** | UX User experience (keuzethema), subdomein UX2 Ontwerp |
-| **Eindtermen** | P2 (gebruikersinteractie vormgeven en ontwerpbeslissingen verantwoorden). In curriculum.md heet het thema "P: User experience"; de lescodes beginnen met UX |
+| **Eindtermen** | P2 (gebruikersinteractie vormgeven en ontwerpbeslissingen verantwoorden). In het examenprogramma heet het thema "P: User experience"; de lescodes beginnen met UX |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
@@ -14,7 +14,7 @@
 
 Dit is de eerste les van UX2. UX1.5 eindigde met de vraag voor wie je ontwerpt; slide 6 pakt die op. Er is geen computer nodig.
 
-Op thema O reken je niet, want havo kiest maar één thema. Wat leerlingen over echte gebruikers nodig hebben, leren ze hier in twee vragen (slide 16).
+Wat leerlingen over echte gebruikers nodig hebben, leren ze hier in twee vragen (slide 16).
 
 Het tweetal bewaart de persona en het scenario van vandaag voor UX2.2. Daar knippen ze het scenario in vijf stappen. Wie niets afkreeg, gebruikt in UX2.2 de reservekaart (Yara).
 
@@ -120,7 +120,9 @@ Wat foute antwoorden betekenen:
 
 **Slide 18, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders doe je opdracht 1 en 2 eerst klassikaal. Elk tweetal krijgt één werkblad.
 
-Zeg:
+**Wij doen, 2 minuten.** Neem Bep van slide 5 (74, verlengt een boek op de tablet, haar bril ligt in een andere kamer). Iedereen schrijft op een wisbordje haar doel in de app en haar frustratie; bordjes tegelijk omhoog. Help met een vraag, niet met het antwoord: "Wat weet je nu al van Bep?" Goed: het doel is een boek verlengen voor de datum; de frustratie is te kleine letters en knoppen zonder bril.
+
+Zeg dan:
 
 1. "Maak in je tweetal opdracht 1 tot en met 4. Vwo stelt de vragen van opdracht 2 aan een ander tweetal."
 2. "De eerste twee minuten werk je zonder hulp. Vast? Eerst je buur, dan ik."
@@ -128,10 +130,10 @@ Zeg:
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 1 | Een app kiezen | in de les | in de les | 2 |
+| 1 | Een app kiezen | in de les | in de les | 1 |
 | 2 | Twee vragen aan een gebruiker | aan elkaar | aan een ander tweetal | 1 (vwo 2) |
 | 3 | De persona | in de les | in de les | 3 |
-| 4 | Het scenario | in de les | in de les | 5 (vwo 4) |
+| 4 | Het scenario | in de les | in de les | 4 (vwo 3) |
 | 5 | Drie ontwerpbesluiten met "want" | huiswerk | huiswerk | 5 |
 | 6, 7 | Een tweede persona en een controle op aannames | overslaan | huiswerk | 10 |
 
@@ -176,7 +178,7 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX2.1` vanuit `tooling/projects/informatica`). Slide 5, 9 en 12 hangen alleen af van het kliknummer.
-- [Werkblad](werkblad.md), één per tweetal, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 5, 9 en 12 zijn animaties: elke klik is één stap.
+- Het [werkblad](werkblad.md), één per tweetal.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Er zijn geen echte merken of personen gebruikt. Persona's en scenario's zijn gangbare ontwerpmethoden; de lesversie is bewust klein.
+- Er zijn geen echte merken of personen gebruikt. Persona's en scenario's zijn gangbare ontwerpmethoden; de lesversie is klein.

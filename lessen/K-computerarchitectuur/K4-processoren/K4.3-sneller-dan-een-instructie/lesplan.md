@@ -111,6 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Hoeveel klokslagen kosten 6 instructies met een pijplijn? | D (8) | 1 | Slide 7 opnieuw: de eerste kost 3, elke volgende 1 erbij: 3 + 5 |
+| 1b | 8 | Is één klokslag hetzelfde als een hele instructie? (ja of nee) | Nee, één klokslag is één stap van een instructie | 1 | Slide 7, klik 3: instructie 1 doet er drie klokslagen over |
 | 2 | 10 | Hoeveel klokslagen kost één genomen sprong extra? | A (2) | 2 | Slide 9, klik 4 en 5: tel de gele vakjes |
 | 3 | 12 | Vijf taken, vier kernen: hoeveel tijdvakken? | C (3) | 3 | Slide 11, klik 3: de keten A, C, E |
 | 4 | 14 | 7 keer 3 uit K3.3: hoeveel klokslagen? | B (37) | 1 en 2 | Loop opdracht 2d en 2e samen na: 27 instructies, 4 sprongen |
@@ -118,6 +119,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A (18): rekent 3 × 6 en ziet de overlap niet. B (6): vergeet het vullen. C (9): telt 3 + 6.
+- Moment 1b, ja: de leerling denkt dat een klokslag een hele instructie is en telt dan n in plaats van n + 2.
 - Moment 2, B (0): denkt dat de machine de sprong meteen weet. C (1): telt één instructie die wegvalt. D (3): telt de drie stappen van de sprong zelf.
 - Moment 3, A (1): denkt dat meer kernen alles tegelijk doen. B (2): vergeet dat E op C wacht. D (5): denkt dat meer kernen niets uitmaken.
 - Moment 4, A (27): vergeet vullen en sprongen. C (35): telt elke sprong één keer in plaats van twee. D (81): rekent zonder pijplijn.
@@ -125,7 +127,7 @@ Wat een fout antwoord betekent:
 **Slides 13 en 14, 7 minuten: werkblad opdracht 2.**
 
 1. Jij doet (2 minuten): "19 instructies. `SPRING 0` aan het eind van ronde 1 en 2: twee keer. `SPRING0 8` bij de laatste test: één keer. Dus 19 + 2 + 3 × 2 = 27. Zonder pijplijn 57." Laat de klas bij klik 1 en 2 de sprongen noemen.
-2. Samen (2 minuten): de klas schrijft 2a tot en met 2c op. Zet 2d samen aan: aantal 3, getal 7, 27 instructies, drie rondes.
+2. Samen (2 minuten): de klas schrijft 2a tot en met 2c op. Zet 2d samen aan: aantal 3, getal 7, 27 instructies, drie rondes. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Alleen (2 minuten): iedereen maakt 2d en 2e af. Daarna moment 4 op slide 14.
 
 ## Zelfstandig werken
@@ -190,5 +192,5 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie bij v
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis).
-- `components/Band.vue` tekent de schema's op slide 4, 5, 7 en 9 (`scenario="was"`, `"band"` en `"sprong"`); `components/Kernen.vue` tekent slide 11. Alles hangt aan het kliknummer, dus terugklikken werkt.
+- Slide 4, 5, 7, 9 en 11 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Het model is vereenvoudigd, net als de machine van E1.3: elke stap kost precies één klokslag, en een sprong kost twee klokslagen omdat de teller pas bij het uitvoeren verandert. Echte processors hebben meer stappen en slimmere manieren om te gokken. De les zegt niets over een bepaalde chip.

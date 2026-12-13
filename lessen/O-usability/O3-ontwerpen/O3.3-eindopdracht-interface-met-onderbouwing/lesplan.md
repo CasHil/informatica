@@ -9,16 +9,16 @@
 | **Duur** | 50 minuten; de laatste les van thema O, met huiswerk voor de les |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O3.2 Practicum: ontwerpen, testen, verbeteren |
-| **Volgende les** | geen vaste volgende les in het thema; de vwo-lessen O2.4 en O1.5 staan apart in curriculum.md en zijn niet nodig voor deze opdracht |
+| **Volgende les** | geen vaste volgende les in het thema; de vwo-lessen O2.4 en O1.5 zijn een aparte route en niet nodig voor deze opdracht |
 | **Voorkennis** | het dossier uit O3.2 (ontwerp, keuzetabel met model en verwachting, notulistblad, matrix, verbeterpunten, versie 2); de modellen van O1.1 tot en met O1.4 zoals de modellenkaart van O3.1 ze noemt (opvallen, groeperen, werkgeheugen, herkennen, aandacht, Fitts, Hick, kleur en contrast); de matrix, de score en de ramp en het verbeterpunt in drie delen (O2.3); schetsen, prototypes en toestanden (O3.1); "klopt niet" als bruikbare uitslag (O3.2) |
 
 Je gaat ervan uit dat O3.2 is gegeven. De leerlingen hebben hun dossier bij zich, met mijlpaal 1 en 2 afgetekend en blad 1 tot en met 3 grotendeels ingevuld. O1.5 en O2.4 hoeven niet.
 
 Dit is de eindopdracht van thema O. Er komt één nieuw idee bij: een onderbouwing heeft drie lagen (model, test en aanpassing). De rest van de les schrijven de leerlingen en teken jij af. Er is geen computer nodig.
 
-**De tijd wijkt af van het lesmodel.** De instructie met de uitleg van de beoordeling duurt 15 minuten. Daarna schrijven de leerlingen twee keer (13 en 10 minuten), met twee wisbordvragen en een collegiale check ertussen. Het voordoen op slide 6 en de drie wisbordvragen zijn de begeleide inoefening.
+**De tijd wijkt af van de gewone lesopbouw.** De instructie met de uitleg van de beoordeling duurt 15 minuten. Daarna schrijven de leerlingen twee keer (13 en 10 minuten), met twee wisbordvragen en een collegiale check ertussen. Het voordoen op slide 6 en de drie wisbordvragen zijn de begeleide inoefening.
 
-**De beoordeling.** Er zijn acht onderdelen, elk met een niveau van 0 tot en met 3. Het volledige model staat in de [antwoorden](antwoorden.md) en achterop het werkblad. Het PTA van de school bepaalt of het cijfer formatief of summatief is en hoe zwaar het telt.
+**De beoordeling.** Er zijn acht onderdelen, elk met een niveau van 0 tot en met 3. Het volledige model met de niveaus staat achterop het [werkblad](werkblad.md). Het PTA van de school bepaalt of het cijfer formatief of summatief is en hoe zwaar het telt.
 
 | # | Onderdeel | Weging | Samen of alleen |
 | --- | --- | --- | --- |
@@ -32,11 +32,11 @@ Dit is de eindopdracht van thema O. Er komt één nieuw idee bij: een onderbouwi
 | 8 | Uitleg in gesprek | 10 | alleen |
 | | Totaal | 100 | 50 samen, 50 alleen |
 
-Punten per onderdeel = weging x niveau : 3. Het cijfer is 1 + 9 x (punten : 100), afgerond op één decimaal. Alles op niveau 2 geeft een 7,0; een 5,5 ligt bij 50 punten.
+Punten per onderdeel = weging x niveau : 3. Het cijfer is 1 + 9 x (punten : 100), afgerond op één decimaal. Alles op niveau 2 geeft een 7,0, alles op niveau 1 een 4,0 en alles op niveau 3 een 10,0; een 5,5 ligt bij 50 punten. Onderdeel 8 is het gemiddelde van twee korte vragen (bij mijlpaal 3 in O3.2 en tijdens het schrijven in deze les), naar beneden afgerond; klopt alleen de tweede uitleg met het werkblad, dan geeft die de doorslag.
 
 **Aftekenen.** In 23 minuten schrijftijd teken je ongeveer twaalf leerlingen af, met één vraag per leerling. De rest doe je in de pauze of de volgende les, vóór het cijfer.
 
-**Eigen werk en AI-hulp.** Het ontwerp en de zinnen zijn van de leerling, en hulp staat in het logboek. Wie een keuze niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer voor dat onderdeel. Beslis vóór O3.2 wat voor AI-hulp mag (twee keuzes in de antwoorden) en zeg het bij slide 9 van beide lessen.
+**Eigen werk en AI-hulp.** Het ontwerp en de zinnen zijn van de leerling, en hulp staat in het logboek. Wie een keuze niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer voor dat onderdeel. Beslis vóór O3.2 wat voor AI-hulp mag en zeg het bij slide 9 van beide lessen. Keuze 1: geen AI-hulp bij het schrijven; een leerling mag AI alleen een model laten uitleggen (wat Fitts zegt), niet zinnen van de onderbouwing, de terugblik of de verbeterpunten laten schrijven. Keuze 2: AI-hulp als lezer; de leerling laat een zelf geschreven tekst nalezen en neemt geen zinnen over. In beide gevallen noemt het logboek het gebruik, en is het gesprek de controle.
 
 ## Leerdoelen
 
@@ -100,11 +100,11 @@ Gaf in O3.2 meer dan een kwart bij het exit-ticket een mening in plaats van een 
 2. Klik 1: de rijen schuiven op volgorde (B, D, A, C). Vraag: "Waarom staat C onderaan?" (Niemand kan het nakijken.)
 3. Klik 2 en slide 4: "Elke laag kan de lezer nakijken. Een onderbouwing heeft drie lagen: model, test en aanpassing."
 
-Vraag zonder voor te zeggen: "Wat kun je van deze uitspraak nakijken?" of "Wat voegt de test toe aan het model?"
+Vraag zonder voor te zeggen: "Wat kun je van deze uitspraak nakijken?" of "Wat voegt de test toe aan het model?" Sluit af met een nieuw geval: "Het menu heeft drie links, want ik vind negen te veel." Is dat een onderbouwing? (nee, een mening; er is geen model en geen test).
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 3 minuten.** Je onderbouwt één keuze uit Studieplek (de antwoorden van O3.2), met één klik per deel.
+**Slide 6, 3 minuten.** Je onderbouwt één keuze uit Studieplek (het voorbeeld uit O3.2), met één klik per deel.
 
 | Klik | Wat je zegt |
 | --- | --- |
@@ -114,6 +114,10 @@ Vraag zonder voor te zeggen: "Wat kun je van deze uitspraak nakijken?" of "Wat v
 | 3 | "Wat het betekent, het belangrijkste deel. Bij scherm 2 tikten beiden meteen op Boek, dus het model klopte voor de knoppen. De fout zat in scherm 1, waar de hele regel een knop leek. In versie 2 is alleen Kies een knop, en dat controleer ik bij de volgende test." |
 
 Zeg erbij dat precies dat laatste deel bij niveau 3 staat. Het model komt uit O1, de uitslag uit O2 en de keuze uit O3.
+
+**Wij doen.** Neem samen een nieuw geval: "De datum staat in donkergrijs, niet in lichtgrijs." Vraag per deel: welke keuze, welk model, welke verwachting? (kleur en contrast; "2 van 2 testers lezen de datum zonder te vragen"). Het voorbeeld Studieplek staat ook op het werkblad.
+
+**Slides 8 en 9.** Sluit af met een nieuw geval: "Je partner heeft de matrix gemaakt. Welk deel van het cijfer is voor jou alleen?" (onderdeel 5 tot en met 8, samen 50 punten).
 
 **Slide 14, 1 minuut.** Doe de terugblik voor (doel 3):
 
@@ -155,7 +159,7 @@ Zeg bij slide 10:
 
 Geef tijdens het rondlopen geen cijfer. Vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
 
-**Aftekenen.** Teken mijlpaal 3 en 4 af met de checklist uit de [antwoorden van O3.2](../O3.2-practicum-ontwerpen-testen-verbeteren/antwoorden.md). Stel daarna één vraag per leerling, in de volgorde van je lijst; de vragen staan in de antwoorden.
+**Aftekenen.** Mijlpaal 3: de matrix klopt, score en volgorde kloppen, de ramp gaat mee en de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat "klopt" of "klopt niet" met een reden. Stel daarna één vraag per leerling, in de volgorde van je lijst, aan elke leerling apart. Voorbeelden: "Waarom is dit zo ontworpen? Welk model past erbij? Wat klopte er niet in de test?" over een keuze van de partner, of "Wat zou er veranderen als de gebruiker een andere beperking had?" Kan iemand het niet, vraag dan door met "Wat staat er in je tabel bij verwachting?" zonder het antwoord te geven.
 
 Wat niet af is, is huiswerk: ongeveer 15 minuten voor havo en 20 voor vwo. De inleverdag bepaalt de school.
 
@@ -170,14 +174,14 @@ Wat niet af is, is huiswerk: ongeveer 15 minuten voor havo en 20 voor vwo. De in
 3. Noem iets wat twee testers niet bewijzen, en een volgende test die het wel doet. (Doel 3)
 4. Wat neem je mee uit thema O?
 
-Noteer na de les per vraag het percentage goed. Is vraag 1 bij minder dan 80% goed, bespreek dan in de gesprekken voor het cijfer eerst de uitgewerkte onderbouwing uit de antwoorden. Dit is de laatste les van thema O.
+Noteer na de les per vraag het percentage goed. Is vraag 1 bij minder dan 80% goed, bespreek dan in de gesprekken voor het cijfer eerst het voorbeeld Studieplek van het werkblad. Dit is de laatste les van thema O.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** drie onderbouwingen in vier delen, een terugblik met twee dingen die twee testers niet kunnen zeggen en één ding dat je anders zou doen.
 - **Vwo:** vier onderbouwingen, bij elke ook wat twee testers niet kunnen zeggen, en een terugblik met drie dingen en een volgende test (taak, aantal testers, wat je meet).
 - **Snel klaar:** test versie 2 met een nieuwe tester, of maak versie 2 klikbaar met `klikbaar.html` of `prototype.py` uit de map van O3.2.
-- **Meer steun:** geef de uitgewerkte onderbouwing uit de antwoorden en de zinsbeginnen "Ik koos … omdat …", "Het model zegt dat …", "Ik verwachtte …, de test liet zien …", "Daarom verander ik …".
+- **Meer steun:** wijs naar het voorbeeld Studieplek op het werkblad en geef de zinsbeginnen "Ik koos … omdat …", "Het model zegt dat …", "Ik verwachtte …, de test liet zien …", "Daarom verander ik …".
 
 ## Misconcepties
 
@@ -194,10 +198,8 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- O3.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de beoordeling achterop.
-- [Antwoorden](antwoorden.md) met het beoordelingsmodel, de berekening van het cijfer, een uitgewerkte onderbouwing, de regels over AI-hulp en de vragen voor het gesprek.
+- De [dia's](slides.md).
+- Het [werkblad](werkblad.md), één per leerling, met het voorbeeld Studieplek en de beoordeling achterop.
 - De dossiers uit O3.2, wisbordjes en stiften, briefjes voor het exit-ticket.
-- Eigen onderdelen: `Bewijs.vue` (vier uitspraken die op volgorde schuiven), `Onderbouwing.vue` (een onderbouwing, een klik per deel) en `Beoordeling.vue` (de acht onderdelen met weging). Ze hangen alleen aan het kliknummer.
 - Er zijn geen echte merken of personen gebruikt. De uitslagen dienen om het onderbouwen te oefenen, niet om Fitts, Hick of contrast te bewijzen.
-- Bronnen: de lessen O1.1 tot en met O1.4 voor de modellen, curriculum.md voor de eindtermen (O1, O2, O3). Het beoordelingsmodel volgt D1.25 en is geen vaste norm.
+- Bronnen: de lessen O1.1 tot en met O1.4 voor de modellen, het examenprogramma voor de eindtermen (O1, O2, O3). Het beoordelingsmodel volgt D1.25 en is geen vaste norm.

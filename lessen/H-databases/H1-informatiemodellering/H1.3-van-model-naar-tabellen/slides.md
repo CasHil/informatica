@@ -101,7 +101,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking.
+DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: een database kent alleen tabellen. Bouw je ze verkeerd op, dan krijg je cellen met meerdere waarden, lege kolommen of gegevens die niet kloppen. Dit is het bouwplan voor H1.5.
 Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en 4, alle drie in het exit-ticket.
 -->

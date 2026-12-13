@@ -126,7 +126,7 @@ Wat een fout antwoord betekent:
 **Slide 13, 6 minuten: werkblad opdracht 1.** De Bonusrekening.
 
 - 1a doe jij op het bord: "Een Bonusrekening is een Rekening, dus `class Bonusrekening(Rekening):`. Alleen `storten` is anders, dus alleen die schrijf ik."
-- 1b in tweetallen: `self.saldo = self.saldo + bedrag + bedrag // 10`.
+- 1b in tweetallen: `self.saldo = self.saldo + bedrag + bedrag // 10`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - 1c alleen, op het wisbordje; daarna klik je: 133. Dat is moment 4.
 
 ## Zelfstandig werken
@@ -186,10 +186,9 @@ Is minder dan 80% goed bij vraag 2, begin J1.7 dan met de tekening van een boven
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.6` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - De klasse `Rekening` van J1.5 op het bord, met regelnummers.
 - Computers met Python, bijvoorbeeld met Thonny, voor opdracht 4, 5 en 7. De rest is op papier.
 - De foutmeldingen in opdracht 3 (`TypeError: Betaalrekening() takes no arguments` en `AttributeError: 'SpaarKapot' object has no attribute 'saldo'`) zijn in elke versie van Python 3 vrijwel gelijk.
-- Slide 4 (`Kopieen`) en slide 7, 9 en 11 (`Zoekweg`) hangen alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
+- Slide 4, 7, 9 en 11 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

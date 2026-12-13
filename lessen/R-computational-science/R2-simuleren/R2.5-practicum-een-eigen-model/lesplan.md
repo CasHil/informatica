@@ -75,11 +75,11 @@ Bleek in het exit-ticket van R2.4 dat "in dit model" vaak ontbrak? Geef dan nu �
 
 **Slide 4, 3 minuten.** De modelkaart van het programma dat 55 gaf. Voor elke klik schrijven de tweetallen op wat er volgens hen op die regel komt. Na klik 5 legt een leerling uit waarom het controlefeit erbij hoort; dat is de regel die de meesten vergeten. Vraag daarna op het wisbordje: "Een leerling draait haar eigen programma, ziet 42 en schrijft dat op als controlefeit op de modelkaart. Is dat een geldig controlefeit, ja of nee?" (controle 1).
 
-**Slide 8, 2 minuten.** De vier bouwstappen zijn opdracht 4a tot en met 4d: één stap naast de handrekening, een lus van eerst drie stappen, alleen de uitvoer die je nodig hebt, en de uitvoer naast het controlefeit. Zeg bij elke klik wat je dan test.
+**Slide 8, 2 minuten.** De vier bouwstappen zijn opdracht 4a tot en met 4d: één stap naast de handrekening, een lus van eerst drie stappen, alleen de uitvoer die je nodig hebt, en de uitvoer naast het controlefeit. Zeg bij elke klik wat je dan test. Vraag daarna op het wisbordje: "Een tweetal laat de lus meteen honderd stappen draaien en krijgt 3000 als uitkomst. Bij welke bouwstap had het de fout eerder gezien?" Goed: stap 1 of 2, bij één stap of bij drie stappen naast de handrekening.
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 5 minuten.** Het valschermmodel, drie stappen. Reken elke stap eerst hardop met de hand en vergelijk dan met het getal in het vakje. Bij klik 4 en 6 rekent de klas mee op het wisbordje.
+**Slide 6, 5 minuten.** Het valschermmodel, drie stappen. Reken elke stap eerst hardop met de hand en vergelijk dan met het getal in het vakje. Bij klik 4 en 6 rekent de klas mee op het wisbordje. Help wie twijfelt met een vraag: "Wat weet je nu al?"
 
 | Klik | Wat je zegt |
 | --- | --- |
@@ -97,15 +97,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 4 | Een leerling schrijft de uitkomst 42 van haar eigen programma op als controlefeit. Geldig, ja of nee? | Nee | 1 | Zeg: een controlefeit weet je zonder het programma, zodat je de uitkomst kunt toetsen |
+| 1b | 4 | De Python-code van de springer: is dat de modelkaart, ja of nee? | Nee | 1 | Zeg: de kaart schrijf je vóór het programma; op slide 4 staat geen code |
 | 2 | 7 | Konijnen: aantal 20, groei 0,5, plaats 1000. Aantal na één jaar? | D: 29,8 | 2 | De regel in drie stukken op het bord: rem, toename, nieuw aantal |
 | 3 | 12 | Welk controlefeit past bij het konijnenmodel? | A: het aantal stopt bij de plaats | 1 | Nog een voorbeeld: sparen, met de formule als controlefeit |
+| 3b | 12 | Bij de konijnen: is "groei 0,5" de toestand, ja of nee? | Nee | 1 | Herhaal: de toestand is het getal dat elke stap verandert; groei is een instelling |
 | 4 | 14 | Handrekening 29,8, programma 30,0. Wat doe je? | C: beide nalopen | 2 | Handrekening en programma van de konijnen naast elkaar op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, ja: de leerling denkt dat een uitkomst van het eigen programma als controlefeit telt.
+- Moment 1b, ja: de leerling ziet de kaart als het programma.
 - Moment 2, A (30): laat de rem weg. B (10): geeft alleen de toename. C (20,2): rekent met 0,02 in plaats van 0,98.
 - Moment 3, B of D: vergeet de rem. C: denkt dat de konijnen uitsterven.
+- Moment 3b, ja: de leerling verwart toestand en instelling.
 - Moment 4, A: laat een fout zitten die later groter wordt. B: gooit de controle weg. D: past het programma aan tot het klopt.
 
 **Mijlpaal 1, tijdens deel 1.** Teken af als de toestand één getal is dat per stap verandert, de instellingen namen en getallen hebben, het controlefeit iets is wat je zonder het model weet, en de handrekening van twee stappen klopt. Ontbreekt er iets, geef dan één opmerking en kom terug.
@@ -116,7 +120,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 11 minuten: opdracht 4a en 4b, op de computer.** Opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na 4b. Zie je een lus van honderd stappen zonder eerst één stap, zeg dan: "Laat de lus eerst drie keer draaien. Klopt dat met je handrekening?" Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
 
-De eerste twee minuten van elk deel werkt het tweetal zonder hulp. Begin bij wie bij controle 2 of 3 fout zat; geef die het makkelijkste model, D (sparen). Vraag bij de handrekening "Hoe controleer je dat?" en bij het programma "Wat is je volgende stap?".
+De volgorde is eerst voorspellen met de hand (opdracht 3), dan de code draaien en vergelijken (4a), dan het skelet aanvullen en de lus laten draaien (4b), dan de uitvoer aanpassen (4c) en naast het controlefeit leggen (4d). De eerste twee minuten van elk deel werkt het tweetal zonder hulp. Begin bij wie bij controle 2 of 3 fout zat; geef die het makkelijkste model, D (sparen). Vraag bij de handrekening "Hoe controleer je dat?" en bij het programma "Wat is je volgende stap?".
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |

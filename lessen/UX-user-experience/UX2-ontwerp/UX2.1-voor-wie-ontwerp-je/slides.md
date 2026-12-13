@@ -113,7 +113,7 @@ clicks: 3
 UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: de persona. Ik klik per deel.
 Een persona is bedacht, maar gebouwd op wat je weet over echte gebruikers. Een naam helpt je aan één mens te denken in plaats van aan "gebruikers". Kies een naam die niet van iemand is die je kent.
 De frustratie is het belangrijkste deel: daar zit wat je kunt verbeteren.
-Bewust nog niet: het scenario (stap 2), en waar de persona vandaan komt (stap 4).
+Nog niet: het scenario (stap 2), en waar de persona vandaan komt (stap 4).
 -->
 
 ---
@@ -146,7 +146,7 @@ clicks: 3
 
 <!--
 VOORDOEN, hardop denken (0:14 tot 0:17). Zaalklaar is een app voor een sportclub waarmee je laat weten of je komt trainen.
-Klik 1: "Ik begin met een naam en leeftijd. Lars, 15. Verzonnen. Dit helpt me om aan één mens te denken, niet aan 'jongeren'."
+Klik 1: "Ik begin met een naam en leeftijd. Lars, 15. Dit helpt me om aan één mens te denken, niet aan 'jongeren'."
 Klik 2: "Dan het doel. Niet 'sporten', want daar kan ik niets mee. Het doel in de app: voor 18:00 laten weten of hij komt trainen. Dat kan ik meten: lukt het of niet."
 Klik 3: "En de frustratie: elke keer inloggen en zijn team zoeken tussen veertien teams. Hier zie ik wat ik kan verbeteren."
 De klas zegt de drie vragen mee: Wie is het? Wat wil hij? Wat gaat er mis?
@@ -185,7 +185,7 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: het scenario. Ik klik per regel.
 Een scenario is een kort verhaal over wat de persona wil doen, op één moment. Het begint met een aanleiding en eindigt met een afloop. Een lijst met functies ("Lars kan inloggen, zoeken en melden") is geen scenario.
-Bewust nog niet: de gevoelens van de persona per stap en een tekening: dat is voor later in dit thema.
+Nog niet: de gevoelens van de persona per stap en een tekening: dat komt later in dit thema.
 -->
 
 ---
@@ -240,7 +240,7 @@ clicks: 3
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: de persona gebruiken om te beslissen.
 Klik 1 en 2: twee besluiten voor Zaalklaar, elk met een omdat uit de persona. Ik vraag steeds: "Wat zou Lars doen?"
 Klik 3: dit is het verschil tussen "ik vind" en "hij heeft nodig". Een besluit dat je kunt uitleggen met de persona, is een ontwerpbesluit. Een besluit dat alleen "ik vind het mooi" als reden heeft, is smaak.
-Bewust nog niet: het uitwerken in schermen (volgende lessen in dit thema).
+Nog niet: het uitwerken in schermen (volgende lessen in dit thema).
 -->
 
 ---
@@ -307,6 +307,7 @@ Bewaar het werkblad voor UX2.2. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst opdracht 1 en 2 klassikaal en kort ik de tijd in.
 Per tweetal één werkblad (opdracht 1 tot en met 4; opdracht 5 tot en met 7 zijn huiswerk); iedereen maakt het exit-ticket zelf.
+Eerst wij doen, 2 minuten: Bep van slide 5. Iedereen schrijft op een wisbordje haar doel in de app en haar frustratie. Ik help met een vraag: "Wat weet je nu al van Bep?" Goed: een boek verlengen voor de datum; te kleine letters en knoppen zonder bril.
 Ik zeg de zes punten: wat (opdracht 1 tot en met 4), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; het werkblad bewaren voor UX2.2; opdracht 5 is huiswerk) en klaar (opdracht 5).
 Wie bij controle 3 of 4 fout had, werkt de eerste minuten met mij aan opdracht 3. Daarna loop ik langs de tweetallen die twijfelden en vraag ik: "Wie is dit? Wat wil hij of zij? Wat gaat er mis?" en "Hoe controleer je dat je persona uit het gesprek komt?"
 Ik zeg: bewaar het werkblad, want je persona en scenario kun je later gebruiken.

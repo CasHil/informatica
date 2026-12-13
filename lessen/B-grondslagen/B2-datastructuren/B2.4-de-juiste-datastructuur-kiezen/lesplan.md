@@ -97,7 +97,7 @@ Vraag na duel 3: "Welke structuur is nu de beste?" De klas zegt zelf dat het afh
 | 1 | "Voorin invoegen, 1000 keer. De rij schuift alles op en zet de nieuwe neer: 10 001, keer 1000 is 10 001 000. De keten maakt een knoop en past de kop aan: 2, keer 1000 is 2000. Een boom heeft geen voorkant: die valt af." |
 | 2 | "Opvragen op index, 200 keer. De rij springt erheen: 200. De keten loopt hoogstens 10 000 knopen langs: 2 000 000." |
 | 3 | "Optellen. Rij 10 001 200, keten 2 002 000." |
-| 4 | "De keten wint, maar maar vijf keer. Vraag ik 2000 keer op in plaats van 200, dan kost de keten 20 002 000 en wint de rij." |
+| 4 | "De keten wint, met ongeveer een factor vijf. Vraag ik 2000 keer op in plaats van 200, dan kost de keten 20 002 000 en wint de rij." |
 
 Zeg erbij: tellen wint van gokken, want de uitkomst kantelt als de mix verandert.
 
@@ -110,13 +110,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Welke structuur past bij een boek met hoofdstukken, paragrafen en subparagrafen? | C (boom) | 2 | Slide 9: zeg bij elk plaatje de zin hardop |
+| 1b | 10 | Is "een boek met hoofdstukken en paragrafen" een bewerking? (ja of nee) | Nee | 2 | Herhaal: een bewerking is iets wat je met de gegevens doet; dit is de vorm van de gegevens |
 | 2 | 12 | 300 keer voorin invoegen, 30 keer opvragen op index: wie wint? | D (keten, 300 600) | 1 | Reken beide kolommen samen uit op het bord |
+| 2b | 12 | Is "zoeken op naam" een mix? (ja of nee) | Nee | 1 | Herhaal: zoeken is één bewerking; een mix zegt hoe vaak je elke bewerking doet |
 | 3 | 14 | Kaartspel van 52 kaarten in vaste volgorde: welke keuze? | B (rij) | 3 | Slide 13: hoeveel stappen scheelt het bij twee gegevens? |
+| 3b | 14 | Is de structuur met de minste stappen altijd de elegantste? (ja of nee) | Nee | 3 | Herhaal: elegant is passen bij de vorm, met korte code en weinig fouten; bij een kleine n beslist dat |
 | 4 | 15 | Toernooi met 8 teams, één keer doorlopen: structuur en één woord waarom | rij: 8 is klein, de volgorde telt | 2, 3 | Doe nog één geval samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1: A ziet alleen de volgorde van de bladzijden. B denkt aan de velden van één boek. D denkt aan een vast aantal gegevens.
+- Moment 1b, ja: de leerling haalt de vorm van de gegevens en de bewerking door elkaar.
+- Moment 2b, ja: de leerling ziet een mix als één bewerking.
+- Moment 3b, ja: de leerling neemt elegant en snel voor hetzelfde.
 - Moment 2: A kiest het hoogste totaal. B zet het totaal van de rij bij de keten. C rekent goed maar noemt de verkeerde structuur. Wie 300 300 uitrekent, vergeet dat ook de kop wordt aangepast.
 - Moment 3: A kiest altijd de snelste, ook bij een kleine n. C rekent met een bewerking die hier niet voorkomt. D beschrijft één kaart (een record), niet het spel.
 - Moment 4: "boom" kiest de snelste ondanks de kleine n. "keten" kiest op voorin invoegen, maar er komt niets bij.
@@ -193,9 +199,8 @@ Noteer na de les per vraag het percentage goed. Wie vraag 1 fout heeft, maakt op
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- B2.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4f, thuis.
-- Slides 3 tot en met 6, 9 en 11 tonen bij elk kliknummer hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
+- Slide 3 tot en met 6, 9 en 11 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
 - De kostentabel telt stappen, geen seconden. Echte tijd hangt af van de computer en de Python-versie.

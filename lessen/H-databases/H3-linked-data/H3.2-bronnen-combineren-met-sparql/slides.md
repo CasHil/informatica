@@ -97,10 +97,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na de ontdekking.
+DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: gemeenten, musea en kennisbanken publiceren gegevens als triples. Met één vraag kun je gegevens uit verschillende bronnen bij elkaar halen, zonder dat iemand ze eerst in één tabel stopt.
-Gegevens toevoegen of wijzigen en alle uitbreidingen van SPARQL komen vandaag bewust niet aan bod.
+Gegevens toevoegen of wijzigen en alle uitbreidingen van SPARQL komen vandaag niet aan bod.
 -->
 
 ---
@@ -138,7 +138,7 @@ Klik 1 (regel 1): "PREFIX ex: is de afkorting voor het begin van het adres, zoal
 Klik 2 (regel 2): "SELECT: welke variabelen wil ik terug zien. Zoals de kolommen in SQL."
 Klik 3 (regel 3 tot 5): "WHERE: tussen de accolades staan de patronen. Zoals de voorwaarde in SQL."
 Klik 4 (regel 4): "Het patroon zelf, zoals je het net zag. Elk patroon sluit af met een punt."
-DISTINCT, FILTER, ORDER BY en LIMIT komen er bewust niet bij (werkblad, verdieping).
+DISTINCT, FILTER, ORDER BY en LIMIT komen er niet bij (werkblad, verdieping).
 -->
 
 ---
@@ -164,6 +164,7 @@ SELECT ?x WHERE { ?x ex:woontIn ex:utrecht . }
 CONTROLE 1 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Doel 1. Gegevens: de vier regels op de slide (ook in de tabel School op het werkblad). Goed: B, twee rijen (leerling12 en leerling7).
 Wie A kiest, telt alleen Sam of vergeet leerling7. Wie C kiest, telt Yara mee (die woont in Zeist, een andere plaats). Wie D kiest, telt alle leerlingen. Het patroon filtert, het geeft niet alles.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en lopen we alle feiten met woontIn langs.
+Controle 1b, mondeling: "Is ex:rijnoord ex:ligtIn ex:utrecht een patroon, ja of nee?" Goed: nee, want er is geen variabele. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -203,6 +204,7 @@ SELECT ?leerling ?club WHERE {
 CONTROLE 2 (0:25 tot 0:26). De klas gebruikt de wisbordjes. Doel 1. Goed: A, één rij (leerling31 bij zwaluwen).
 Wie B kiest, telt de club en de speler als twee rijen (zwaluwen en leerling31). Maar één rij is één manier om alle variabelen in te vullen. Wie C of D kiest, telt alle spelers (vier spelen ergens) en laat het tweede patroon het eerste niet beperken.
 Heeft minder dan 80% het goed, dan laat ik slide 10, klik 2, nog eens zien, nu met Houten in plaats van Utrecht.
+Controle 2b, mondeling: "Is ex:leerling7 ex:naam Daan een query, ja of nee?" Goed: nee, want dat is een Turtle-regel. Een query heeft PREFIX, SELECT en WHERE.
 -->
 
 ---
@@ -225,6 +227,7 @@ CONTROLE 3 (0:26 tot 0:27). De klas gebruikt de wisbordjes. Doel 3. Goed: D. ?cl
 Wie A kiest, kiest de variabele die maar op één plek staat. Wie B kiest, ziet geen verschil tussen variabele en predicaat. Wie C kiest, kiest een vast adres. Dat is een patroon met een vaste waarde, geen koppeling. (Gegevens van slide 3. De tabel heeft twee rijen.)
 Ik vraag door: "Waarom werkt het als beide bronnen ex:rijnoord schrijven?" (dezelfde adressen, zoals in H3.1).
 Heeft minder dan 80% het goed, dan laat ik slide 10, klik 3, nog eens zien.
+Controle 3b, mondeling: "Is ex:utrecht een variabele, ja of nee? En ?club?" Goed: nee, en ja. Een variabele begint met een vraagteken.
 -->
 
 ---

@@ -58,7 +58,11 @@ Elke keuze met een reden die een aantal, afspreken of hoeveelheid noemt, en een 
 
 **a.** (T1) `10`. (5 × 4 : 2.)
 
-**b.** (T1)
+**b.** (T1) `5 * 4` is 20, en `// 2` deelt dat door twee zonder rest: 10. Veelgemaakt: 20 (het delen vergeten).
+
+**c.** (T1) `print(aantal_sleutels(12))` geeft `66` en `print(aantal_sleutels(660))` geeft `217470`. Dat klopt met opdracht 2c en 1b.
+
+**d.** (T1)
 
 ```python
 for n in range(2, 11):
@@ -67,7 +71,7 @@ for n in range(2, 11):
 
 Uitvoer: `2 mensen: 1 sleutels`, `3 mensen: 3 sleutels`, `4 mensen: 6`, `5 mensen: 10`, `6 mensen: 15`, `7 mensen: 21`, `8 mensen: 28`, `9 mensen: 36`, `10 mensen: 45`. Elke vorm van de regel is goed.
 
-**c.** (T2)
+**e.** (T2)
 
 ```python
 n = 2
@@ -78,7 +82,7 @@ print(n)
 
 Uitvoer: `46` (46 mensen: 1035 sleutels; 45 mensen: 990).
 
-**d.** (vwo, T2) Met `<= 1000000`: `1415` (1415 mensen: 1 000 405 sleutels; 1414: 998 991). Het aantal mensen is dus klein: een school is al een miljoen sleutels.
+**f.** (vwo, T2) Met `<= 1000000`: `1415` (1415 mensen: 1 000 405 sleutels; 1414: 998 991). Het aantal mensen is dus klein: een school is al een miljoen sleutels.
 
 Veelgemaakte fouten: `/` in plaats van `//` (dan komt er een kommagetal, `10.0`); de lus begint bij 0 of 1 (dan klopt `n - 1` niet meer als aantal gesprekspartners); `>` in plaats van `<=` in de voorwaarde van de `while` (dan draait de lus niet).
 

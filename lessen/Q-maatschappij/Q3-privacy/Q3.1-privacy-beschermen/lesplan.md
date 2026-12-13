@@ -94,6 +94,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Lek melden binnen 72 uur, anders boete: welke soort? | B (juridisch) | 1 | Slide 8 opnieuw: "Wie voert het uit?" |
+| 1b | 9 | "De ledenlijst lekt via de groepsapp." Is dat een maatregel? (ja of nee) | Nee | 1 | Zeg: een maatregel maakt een lek moeilijker, het lek zelf is het probleem; slide 6 |
 | 2 | 11 | Wat is k in dit stukje van zes rijen? | A (1) | 2 | Tel samen op het bord: groepen van 2, 3 en 1 |
 | 3 | 12 | Wat kost grover maken? | C (minder vragen te beantwoorden) | 2 | Slide 10: de doorgestreepte vragen |
 | 4 | 15 | Regel: bewaar niets langer dan nodig. Wat is het gat? | D (werkt alleen met naleving en controle) | 3 | Slide 14, klik 2: "En als de club zich er niet aan houdt?" |
@@ -102,6 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A: denkt dat alles met computers techniek is. C: denkt aan "mensen doen het", maar de club moet.
+- Moment 1b, ja: de leerling ziet het probleem als een oplossing.
 - Moment 2, B: kijkt alleen naar de eerste rijen. C of D: telt de middelste of grootste groep. Zeg: "Zoek de rij die het meest alleen staat."
 - Moment 3, A: ziet de ruil niet. B of D: haalt er iets bij wat niet gebeurt.
 - Moment 4, A: verwart een gat met moeilijk te lezen. B: een regel versleutelt niets. C: denkt dat een regel werkt zodra hij bestaat.
@@ -169,7 +171,7 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 5, 10 en 13 gebruiken het onderdeel `Ledenlijst`. Het beeld hangt alleen aan het kliknummer.
+- Slide 5, 10 en 13 zijn animaties van de ledenlijst (ze dienen doel 2). Bedien ze in het venster dat de klas ziet.
 - Unplugged, als alternatief: [Geheimen delen](https://www.informaticaunplugged.nl/de-werkvormen/geheimen-delen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 10 minuten): het zakgeld van de klas optellen zonder dat iemand zijn bedrag noemt. Haal de bestanden van hun site.
 - **Bronnen en feiten** (alles hieronder is gecontroleerd tegen de bron, geraadpleegd 2026-12-07):
   - de AVG, Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (eur-lex.europa.eu), met artikel 5 (beginselen: niet meer dan nodig, niet langer bewaren dan nodig), 25 (gegevensbescherming door ontwerp en standaardinstellingen), 32 (beveiliging), 33 (melding van een datalek aan de toezichthouder binnen 72 uur), 83 (boetes: tot 10 miljoen euro of 2% van de wereldwijde jaaromzet bij overtreding van onder meer artikel 25, 32 en 33, tot 20 miljoen euro of 4% bij overtreding van onder meer artikel 5, het hoogste bedrag telt). Artikel 33 kent een uitzondering (geen melding als het lek waarschijnlijk geen risico geeft; melden "zonder onredelijke vertraging en zo mogelijk binnen 72 uur nadat de organisatie het lek heeft ontdekt") (bron: Verordening (EU) 2016/679, https://eur-lex.europa.eu/eli/reg/2016/679/oj, art. 5, 25, 32, 33, 83 en 99, en autoriteitpersoonsgegevens.nl, geraadpleegd 2026-12-07);

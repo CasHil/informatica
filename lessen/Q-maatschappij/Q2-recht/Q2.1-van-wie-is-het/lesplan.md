@@ -99,17 +99,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Noor tekent een stripfiguur. Van wie is de tekening? | A (van Noor, zodra ze hem maakt) | 1 | Nog één voorbeeld: een foto op je eigen telefoon |
 | 2 | 12 | Een foto met CC BY-NC: mag die in een reclame? | B (nee, NC is niet voor geld) | 2 | Nog een voorbeeld op het bord, bijvoorbeeld CC BY-SA |
+| 2b | 12 | Onder een foto op een site staat geen licentie. Heb je toestemming om hem te delen? (ja of nee) | Nee | 2 | Terug naar slide 11, klik 0: zonder licentie zijn alle rechten voorbehouden |
 | 3 | 14 | Je citeert drie zinnen uit een artikel. Wat moet erbij? | D (de naam van de schrijver en de bron) | 1 | Nog een voorbeeld, en terug naar situatie C van slide 4 |
-| 4 | 16 | Opdracht 1: de vermelding bij de foto van de hond, en mag je hem aanpassen? | Zie de antwoorden | 2, 3 | Maak opdracht 1 samen af op het bord |
+| 4 | 16 | Opdracht 1: de vermelding bij de foto van de hond, en mag je hem aanpassen? | Vier regels ("Hond aan zee", Sam Visser, voorbeeld.example/hond, CC BY-SA 4.0). Aanpassen mag, met vermelding en onder CC BY-SA | 2, 3 | Maak opdracht 1 samen af op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: denkt aan een merk of patent; voor auteursrecht bestaat geen register. C: denkt dat je eerst moet publiceren. D: de school is alleen eigenaar bij werk in dienst van de school.
+- Moment 2b, ja: de leerling denkt dat een foto zonder licentie vrij is.
 - Moment 2, A: kijkt alleen naar BY. C: denkt dat aanpassen de voorwaarde opheft; NC blijft gelden. D: verwart NC met ND.
 - Moment 3, A: denkt dat online vrij betekent. B: bij een kort citaat is toestemming niet nodig. C: een link alleen is geen vermelding.
 - Moment 4, "nee" bij aanpassen: verwart SA met ND.
 
-**Slide 16, 5 minuten: werkblad opdracht 1.** Iedereen schrijft de vermelding (1a). Twee tweetallen lezen voor; de klas controleert titel, maker, bron en licentie. Bij de klik volgt 1b: aanpassen en op je site zetten mag, want CC BY-SA staat dat toe. Je noemt de maker en zet je eigen versie onder CC BY-SA.
+**Slide 16, 5 minuten: werkblad opdracht 1.** Iedereen schrijft de vermelding (1a). Help wie vastloopt met een vraag: "Wat weet je nu al?" Twee tweetallen lezen voor; de klas controleert titel, maker, bron en licentie. Bij de klik volgt 1b: aanpassen en op je site zetten mag, want CC BY-SA staat dat toe. Je noemt de maker en zet je eigen versie onder CC BY-SA.
 
 ## Zelfstandig werken
 
@@ -166,10 +168,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (niet aanpassen … %), vraag 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q2.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, losse blaadjes voor slide 4 (doel 1: eerst zelf voorspellen wat mag), briefjes voor het exit-ticket.
-- Slide 5 en 11 gebruiken de eigen onderdelen `MagHet` (dient doel 1) en `LicentieTabel` (dient doel 2). Het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde.
+- Slide 5 (dient doel 1) en slide 11 (dient doel 2) zijn animaties. Bedien ze in het venster dat de klas ziet.
 - Bronnen, stand 7 december 2026. Dit is geen juridisch advies; de les geeft de hoofdregels.
   - Auteurswet (citeertitel sinds 2008; voorheen Auteurswet 1912), wetten.overheid.nl (BWBR0001886). Gebruikt: automatisch ontstaan en exclusieve rechten van verveelvoudigen en openbaar maken (artikel 1), werkgever (artikel 7), citaat (artikel 15a), kopie voor eigen gebruik (artikel 16b), duur 70 jaar na overlijden (artikel 37). Bevestigd uit de uitleg van het Auteursrechtinformatiepunt van de Universiteit Utrecht (uu.nl, bekeken 4 december 2026): automatisch ontstaan, 70 jaar na overlijden, exclusieve rechten, artikel 7, citeren met bron en niet om te verfraaien, kopie voor eigen gebruik niet doorgeven, een link is geen bronvermelding.
   - Creative Commons, creativecommons.org: licenties BY, SA, NC, ND en CC0, versie 4.0; aanbevolen vermelding titel, maker, bron, licentie.

@@ -102,19 +102,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | "Ik open de app meteen": welke soort effect? | D (gedragsmatig) | voorkennis | De camera-toets van UX1.2 herhalen |
 | 2 | 8 | Drinkie: "Een druppel vult het glas": welk deel? | C (beloning) | 1 | Slide 7 doorklikken met de vraag per deel |
+| 2b | 8 | Mondeling, ja of nee op het wisbordje: één losse melding van een app, is dat een haak? | Nee: een haak heeft alle vier de delen in een lus | 1 | Slide 7: tel de vier delen van Drinkie |
 | 3 | 10 | Welke beloning is variabel? | A (soms een verrassing, soms niet) | 2 | Terug naar slide 4, tik 12 |
 | 4 | 12 | Looptijd: bedenk een beloning of investering en zeg welk deel | Deel en idee passen | 1 en 3 | Nog een voorbeeld met een leer-app |
 | 5 | 13 | Looptijd: welke investering past? | B (je routes en records bewaren) | 3 | Vraag: "Blijft het als jij stopt?" |
 
 **Slide 12, 4 minuten.** Looptijd is een hardloop-app voor een gewoonte die de gebruiker zelf wil. Prikkel en actie staan al op de slide.
 
-1. Iedereen schrijft een beloning of een investering op het wisbordje, met het deel erbij.
+1. Iedereen schrijft een beloning of een investering op het wisbordje, met het deel erbij. Help met een vraag: "Wat weet je nu al van Drinkie en Fotoplek: wat krijg je en wat blijft?"
 2. Kies twee antwoorden en vraag: "Beloning of investering?" Een beloning krijg je nadat je gerend hebt; een investering blijft.
 3. Klik de voorbeelden. Eigen ideeën zijn goed als het deel klopt.
 
 Wat foute antwoorden betekenen:
 
 - Moment 2, A: de leerling kijkt naar wat eerst kwam. B: tikken deed je al. D: de druppel kost niets en blijft niet.
+- Moment 2b, ja: de leerling ziet de prikkel als de hele haak. Vraag: "Wat stop je erin dat blijft?"
 - Moment 3, B, C of D: voorspelbare beloningen. Vraag: "Weet je vooraf of je het krijgt?"
 - Moment 4 en 5, een beloning als investering: vraag "Blijft het als jij stopt?"
 
@@ -169,7 +171,7 @@ Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 of onzekerheid 
 | Misconceptie | Herkennen | Voorkomen | Herstellen |
 | --- | --- | --- | --- |
 | Een haak is altijd slecht | "Apps manipuleren je" | Slide 6: zeg dat je vandaag niet beantwoordt of het mag | Looptijd en Drinkie gebruiken dezelfde vier delen voor een gewenste gewoonte |
-| Variabel betekent kapot | "Dan werkt de app niet" | Slide 5: variabel is een keuze van de ontwerper | Een beloning die bewust wisselt |
+| Variabel betekent kapot | "Dan werkt de app niet" | Slide 5: variabel is een keuze van de ontwerper | Een beloning die door de ontwerper wisselt |
 | Een beloning is geld of een prijs | De leerling noemt alleen cadeaus | Slide 7: een druppel als beloning | Een druppel, een waterfeitje, een kaart met je route |
 | Investering is geld | Controle 5 | Slide 7: "Wat stop je erin dat blijft?" | Tijd, gegevens en vrienden |
 | Dit werkt bij iedereen | "Dan kun je iedereen verslaven" | Slide 9: zeg "ik verwacht" | Het werkt niet bij iedereen even sterk |
@@ -178,9 +180,8 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX1.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 4, 7, 11 en 12 hangen alleen af van het kliknummer; vooruit, terug en springen werkt.
+- Op slide 4, 7, 11 en 12 klik je door de stappen heen; vooruit en terug klikken werkt.
 - Er zijn geen echte merken of personen gebruikt. De stilteregel op slide 4 is een eenvoudig rekenmodel, geen onderzoeksuitkomst.
 - Bronnen: de vier delen van de haak komen uit Nir Eyal met Ryan Hoover, Hooked: How to Build Habit-Forming Products (Portfolio/Penguin, 2014), waar ze trigger, action, variable reward en investment heten. Het idee van variabele beloning komt uit Ferster en Skinner, Schedules of Reinforcement (1957), vooral onderzoek met dieren (WorldCat, https://search.worldcat.org/title/881418283, geraadpleegd 2026-12-08). Bij mensen verschilt het effect per persoon en situatie.

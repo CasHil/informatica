@@ -302,6 +302,7 @@ build: words
 <!--
 FUNCTIONEEL (0:30 tot 0:32). De naam: in het functionele paradigma bouw je programma's met zuivere functies. Je verandert niets, je maakt nieuwe waarden.
 Ik vergelijk het met J1.1: imperatief verandert de toestand stap voor stap. Python mag beide, zoals je net zag.
+Daarna stel ik controle 3b op het wisbordje: "Is som(kwadrateer(lijst)) functioneel, ja of nee? En een functie die de globale totaal ophoogt?" Ja, nee: die tweede heeft een bijwerking. Heeft minder dan 80% het goed, herhaal dan: functioneel is alleen zuivere functies.
 -->
 
 ---

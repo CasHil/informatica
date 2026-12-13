@@ -80,7 +80,7 @@ Vraag daarna: "Hoe kom je er dan achter?" Je moet zelf weten wat eruit hoort te 
 
 Kan de klas een rij niet voorzeggen, ga dan een klik terug en laat een leerling die rij uit de eis halen.
 
-**Slide 9, 7 minuten.** De eis van `tarief(leeftijd)` in vier regels; de code staat er expres niet bij. Stel jezelf steeds dezelfde drie vragen: "Welke stukken zijn er?", "Waar liggen de grenzen?" en "Wat mag niet?"
+**Slide 9, 7 minuten.** De eis van `tarief(leeftijd)` in vier regels; de code staat er niet bij. Stel jezelf steeds dezelfde drie vragen: "Welke stukken zijn er?", "Waar liggen de grenzen?" en "Wat mag niet?"
 
 | Klik | Wat je zegt |
 | --- | --- |
@@ -110,13 +110,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Gratis verzending vanaf 20 euro. Welke invoer is een randgeval? | B (20) | 1 | Slide 4, **Toon de grenzen**: samen de paren aanwijzen |
 | 2 | 10 | Waar haal je de kolom verwacht vandaan? | D (uit de eis) | 2 | Terug naar slide 9, klik 4 en 5 |
+| 2b | 10 | `oordeel(5.5)` zonder dat je weet wat eruit moet komen. Is dat een testgeval, ja of nee? | Nee | 2 | Slide 9: een testgeval heeft een verwacht uit de eis |
 | 3 | 12 | Wat gebeurt er als je dit uitvoert? | A (`AssertionError` op regel 5) | 3 | Slide 11: de asserts hardop één voor één uitvoeren |
+| 3b | 12 | Is `print(tarief(65))` een assert, ja of nee? | Nee | 3 | Slide 11: een assert beweert wat waar is en stopt als dat niet zo is |
 | 4 | 13 | Je twee randgevallen bij de bovenste grens, met verwacht | 10 voldoende, 10,5 (of 11) ongeldig | 1, 2 | Samen de paren aanwijzen voordat je de versies test |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of C: noemt een gewoon geval. D: noemt een ongeldige invoer.
 - Moment 2, A of B: haalt verwacht uit de code of het programma, en neemt zo de fout van de schrijver over.
+- Moment 2b, ja: de leerling vergeet dat een testgeval een verwachte uitkomst heeft. Moment 3b, ja: de leerling haalt print en assert door elkaar.
 - Moment 3, B: denkt dat `assert` nooit stopt. C: denkt dat `assert` iets print. D: denkt dat elke `assert` stopt, of rekent `8 // 2` fout.
 - Moment 4, 9 en 10: blijft aan één kant van de grens. Bij 10 "ongeldig": leest "boven de 10" als "vanaf 10", precies de fout van versie B.
 
@@ -187,6 +190,6 @@ Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het pa
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3 zijn handig bij opdracht 3 en 5, maar niet nodig in de les.
-- Slide 4 en 13 gebruiken `Grenslijn` uit `components/`. Die is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist.
-- Slide 9 gebruikt `TestTabel` uit dezelfde map; die hangt alleen aan het kliknummer.
+- Slide 4 en 13 zijn interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist.
+- Slide 9 is een animatie. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De foutmelding op slide 11 en in opdracht 3 is die van Python 3.11 en nieuwer (nagelopen met 3.11 en 3.13 op 6 december 2026). Op 3.10 en ouder ontbreken de dakjes onder de assert. Een `AssertionError` heeft geen tekst achter de naam; dat hoort zo.

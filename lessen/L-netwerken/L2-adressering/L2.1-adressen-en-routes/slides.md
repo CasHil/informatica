@@ -96,6 +96,7 @@ ONTDEKKEN (0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel,
 Dit heet CIDR-notatie. Ik noem het woord één keer, de leerlingen hoeven het niet te kennen.
 Je ziet het ook in je instellingen: het subnetmasker 255.255.255.0 is dezelfde streep als /24 (24 bits aan). Een andere schrijfwijze, hetzelfde idee. Dat komt terug als extra vraag in opdracht 2d.
 Wat E1.7 het begin noemde (drie getallen), is dus /24.
+Wisbordvraag (controle 1a): "Is /22 het aantal adressen in het netwerk, ja of nee?" Goed is nee: 22 is het aantal bits van het begin. Wie ja zegt, ziet de prefixlengte als een aantal adressen.
 -->
 
 ---
@@ -216,6 +217,7 @@ Dezelfde tabel: /0 naar R5, /8 naar R2, /16 naar R3, /24 (begin 10.4.8) naar R4.
 CONTROLE 3 (0:27 tot 0:28). Wisbordjes, dan klikken. Goed: A (R3). /0, /8 en /16 passen. De /24 met begin 10.4.8 past niet: het derde getal is 7.
 Wie C kiest (R4), ziet de 10.4. en vergeet het derde getal te vergelijken. Wie B kiest (R2), neemt de eerste regel die past in plaats van de langste. Wie D kiest (R5), neemt de standaardroute terwijl er een betere regel is.
 Heeft minder dan 80% het goed, dan klik ik slide 12 nog eens door met 10.4.200.9 en zeg ik bij elke regel hardop "past of past niet".
+Wisbordvraag (controle 3b): "Is 10.4.0.0/16 de standaardroute, ja of nee?" Goed is nee: de standaardroute is 0.0.0.0/0, de regel die op alles past.
 -->
 
 ---

@@ -39,7 +39,9 @@ Zonder de twee instellingen is dit precies de zender uit opdracht 1 (het venster
 
 **a.** (T1) `staat["binnen"][nummer] = tekst` (regel 4): hetzelfde nummer overschrijft zichzelf. En regel 5 bevestigt ook het tweede pakketje.
 
-**c.** (T1) Controle 4 is de rij wisselvallig.
+**c.** (T2) Op "ver weg": 78,4 berichten, zie de tabel bij d. Veelgemaakt: "druk" noemen, omdat dat kanaal het drukst klinkt. Op "ver weg" doet alles er een ronde langer over, dus de zender stuurt vaker opnieuw.
+
+**d.** (T1) Controle 4 is de rij wisselvallig.
 
 | Kanaal | goed aangekomen | rondes | verstuurd |
 | --- | --- | --- | --- |

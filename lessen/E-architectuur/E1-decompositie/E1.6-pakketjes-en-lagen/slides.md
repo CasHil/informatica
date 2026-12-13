@@ -255,7 +255,7 @@ clicks: 2
 <!--
 UITLEG stap 4 (0:29 tot 0:31). Eén nieuw idee: ons model met vier lagen is een vereenvoudiging. Het TCP/IP-model van het internet heeft vijf lagen en het OSI-model zeven. Het zijn dezelfde taken, anders verdeeld.
 Klik 0: "Dit zijn onze vier lagen." Klik 1: "TCP/IP heeft vijf lagen: de laag verbinding is in tweeën gesplitst. Datalink regelt de afspraken tussen twee buren, fysiek is de kabel of het radiosignaal zelf." Klik 2: "OSI heeft zeven lagen: de toepassing is in drieën gesplitst, en internet heet netwerk." Presentatie en sessie hoeven ze alleen te herkennen als namen.
-Vraag aan de klas (naamstokje): "In welke laag van TCP/IP zit het wifi-signaal?" (fysiek). Bewust niet: wat elke OSI-laag precies doet, protocollen per laag. Ik zeg erbij dat in dit blok vooral het idee telt: elke laag één klus.
+Vraag aan de klas (naamstokje): "In welke laag van TCP/IP zit het wifi-signaal?" (fysiek). Nog niet: wat elke OSI-laag precies doet, protocollen per laag. Ik zeg erbij dat in dit blok vooral het idee telt: elke laag één klus.
 -->
 
 ---
@@ -271,7 +271,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:32). Werkblad opdracht 1.
 Ik doe situatie 1, hardop: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
-Wij doen situatie 2 en 3: de klas zegt het antwoord en ik klik en schrijf. Bij situatie 3: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
+Wij doen situatie 2 en 3: de klas zegt het antwoord en ik klik en schrijf. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?" Bij situatie 3: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
 Jij doet situatie 4 op de volgende slide met een wisbordje (controle 4). Daarna situatie 5 en 6 alleen.
 -->
 

@@ -12,9 +12,9 @@ layout: cover
 Eindopdracht: een interface met onderbouwing
 
 <!--
-Les O3.3, de laatste van thema O. Vorige les: O3.2 Practicum. Hierna: geen vaste volgende les in het thema (de vwo-lessen O2.4 en O1.5 staan apart in curriculum.md).
+Les O3.3, de laatste van thema O. Vorige les: O3.2 Practicum. Hierna: geen vaste volgende les in het thema (de vwo-lessen O2.4 en O1.5 zijn een aparte route).
 Klaarleggen: de dossiers van de leerlingen (werkblad O3.2), werkblad O3.3 (één per leerling: de onderbouwing, de terugblik, het logboek en de rubric), wisbordjes, briefjes voor het exit-ticket, mijn lijst om af te tekenen en voor de korte gesprekjes.
-Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes in de antwoorden) en zeg dat bij slide 9.
+Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes, zie het lesplan) en zeg dat bij slide 9.
 -->
 
 ---
@@ -48,6 +48,7 @@ Klik 1: de rijen schuiven. Sterkst is B (model, test en aanpassing), dan D (mode
 Klik 2: "Elke laag kan de lezer nakijken. Een mening kan dat niet." Ik vraag: "Welke laag kost de ontwerper meer werk?" (de test).
 De klas let op welke laag je kunt nakijken. Een leerling, door mij gekozen met een naamstokje, verklaart waarom B bovenaan staat en C onderaan.
 Ik zeg niets over de woorden onderbouwing of dossier; die komen op de volgende slide.
+Nieuw geval om af te sluiten: "Het menu heeft drie links, want ik vind negen te veel." Is dat een onderbouwing? Nee, een mening: er is geen model en geen test.
 -->
 
 ---
@@ -97,12 +98,13 @@ clicks: 3
 ]" />
 
 <!--
-UITLEG STAP 1 en VOORDOEN (0:08 tot 0:11). Eén nieuw idee: een onderbouwing is een korte alinea in vier zinnen. Dit is het voordoen, hardop denken, met het voorbeeld Studieplek uit de antwoorden van O3.2.
+UITLEG STAP 1 en VOORDOEN (0:08 tot 0:11). Eén nieuw idee: een onderbouwing is een korte alinea in vier zinnen. Dit is het voordoen, hardop denken, met het voorbeeld Studieplek uit O3.2.
 Klik 0: "De keuze, zo concreet dat je hem kunt tekenen." (De keuze is waar het over gaat; de drie lagen zitten in de drie delen erna: model, test en aanpassing.)
 Klik 1: "Het model in eigen woorden. Niet alleen 'Fitts', maar wat Fitts voorspelt en waarom dat hier past. Als ik het niet in eigen woorden kan zeggen, snap ik het model nog niet."
 Klik 2: "De verwachting uit mijn tabel, en wat de test liet zien. Hier klopte hij niet. Dat schrijf ik gewoon op."
 Klik 3: "Wat het betekent. Dit is het belangrijkste deel: ik leg uit wat een niet-kloppende verwachting me vertelt. Hier: mijn model voorspelde de knoppen goed, maar de fout zat op scherm 1. En ik zeg wat ik daarom verander."
 Verbinding: ik zeg hardop dat de vier delen drie onderdelen samenbrengen: het model uit O1, de uitslag uit het onderzoek van O2, de keuze en versie 2 uit het ontwerp van O3.
+Wij doen, een nieuw geval: "De datum staat in donkergrijs, niet in lichtgrijs." Per deel: welke keuze, welk model, welke verwachting? Kleur en contrast; "2 van 2 testers lezen de datum zonder te vragen".
 Wat er niet bij komt: nieuwe modellen en statistiek (O2.4 voor vwo).
 -->
 
@@ -146,7 +148,8 @@ clicks: 1
 <!--
 BEOORDELING (0:14 tot 0:15). Eén klik. Klik 0: wat jullie samen doen, 50 punten: opdracht en ontwerp (15), prototype (10), testopzet en waarnemen (10), verbeterlijst (15). Klik 1: wat je alleen doet, 50 punten: onderbouwing (25), terugblik (10), uitleg in gesprek (10), proces en logboek (5).
 Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Het cijfer is 1 + 9 × (punten : 100). Alles op niveau 2 geeft een 7,0. Het volledige model staat achterop het werkblad.
-Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. (Mijn keuze over AI-hulp zeg ik hier; twee keuzes staan in de antwoorden.) Ik stel bij elke leerling twee korte vragen over een eigen keuze: één bij het aftekenen, één tijdens het schrijven. Daaruit komt onderdeel "Uitleg in gesprek".
+Eigen werk: ontwerp, notities en zinnen zijn van jullie. Mag je hulp gebruiken, dan noteer je in je logboek welke en waarvoor. (Mijn keuze over AI-hulp zeg ik hier; twee keuzes staan in het lesplan.) Ik stel bij elke leerling twee korte vragen over een eigen keuze: één bij het aftekenen, één tijdens het schrijven. Daaruit komt onderdeel "Uitleg in gesprek".
+Nieuw geval om af te sluiten: "Je partner heeft de matrix gemaakt. Welk deel van het cijfer is voor jou alleen?" Onderdeel 5 tot en met 8, samen 50 punten.
 -->
 
 ---

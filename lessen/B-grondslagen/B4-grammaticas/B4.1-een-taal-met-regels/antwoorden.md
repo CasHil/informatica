@@ -101,7 +101,7 @@ Veelgemaakte fout: C00 afkeuren omdat er "niets" staat. 0 is een CIJFER.
 
 ## Opdracht 7
 
-**a.** (T1) `0` geeft 0. `00` geeft 0. `07` geeft een SyntaxError. `70` geeft 70. `700` geeft 700. `4 2` geeft een SyntaxError.
+**a.** (T1) Voorspelling en uitkomst vergelijken: ja bij `0`, `00`, `70` en `700`; nee bij `07` en `4 2`. `0` geeft 0. `00` geeft 0. `07` geeft een SyntaxError. `70` geeft 70. `700` geeft 700. `4 2` geeft een SyntaxError.
 
 Foutmeldingen vanaf Python 3.11: bij `07` "leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers", bij `4 2` "invalid syntax" (soms met "Perhaps you forgot a comma?" erachter).
 

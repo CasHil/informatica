@@ -98,7 +98,7 @@ Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en 
 | | Opdracht | Jouw zoekopdracht | Voorspeld aantal rijen |
 | --- | --- | --- | --- |
 | a | Pas `SELECT voornaam FROM leerlingen WHERE woonplaats = 'Zeist';` aan: alle kolommen van de leerlingen uit Bunnik | | |
-| b | Verbeter `SELECT naam FROM vakken WHERE docent = Smit;` en pas hem aan: de naam en de docent van alle vakken | | |
+| b | Pas `SELECT naam FROM vakken WHERE docent = 'Smit';` aan: de naam en de docent van alle vakken | | |
 | c | Schrijf zelf: cijfer_id en cijfer van alle cijfers van leerling 7 | | |
 | d | Schrijf zelf: de voornamen van de leerlingen uit 4H die in Zeist wonen | | |
 

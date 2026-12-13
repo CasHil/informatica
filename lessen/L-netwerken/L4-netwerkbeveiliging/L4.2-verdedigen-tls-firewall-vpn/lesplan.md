@@ -14,7 +14,7 @@
 
 **Waar deze les op voortbouwt.** L1.2 gaf de koppen en de poort, en verwees voor de firewall naar deze les. Nieuw zijn de vaste nummers 443, 22 en 3389. Een firewallregel mag een heel netwerk noemen met /n (L2.1, opdracht 2e tot en met 2g), en het certificaat hoort bij de naam en niet bij het adres (L2.2, slide 9 klik 3).
 
-E2.2 en E2.3 noemden HTTPS, de firewall en de tweede stap al. Hier komt bij hoe een firewall met regels en volgorde beslist, wat het slotje naast versleutelen belooft, en wat een VPN wel en niet doet. Bewust weg: hoe TLS sleutels wisselt (alleen op hoofdlijnen in opdracht 6, vwo), inbraakdetectie, antivirus en zelf een firewall instellen.
+E2.2 en E2.3 noemden HTTPS, de firewall en de tweede stap al. Hier komt bij hoe een firewall met regels en volgorde beslist, wat het slotje naast versleutelen belooft, en wat een VPN wel en niet doet. Niet in deze les: hoe TLS sleutels wisselt (alleen op hoofdlijnen in opdracht 6, vwo), inbraakdetectie, antivirus en zelf een firewall instellen.
 
 ## Leerdoelen
 
@@ -53,7 +53,7 @@ Het langste stuk uitleg achter elkaar is slide 7 of slide 9: elk ongeveer 4 minu
 - A (vertrouwelijkheid): denkt aan lezen.
 - C (beschikbaarheid): denkt aan tegenhouden, maar het bericht komt wel aan, alleen anders.
 
-Ging vraag 1 van het L4.1-briefje vaak fout? Laat dan één minuut `BriefReis` zien (slide 5 van L4.1). Vraag daarna mondeling (L2.1): "Hoeveel adressen heeft een netwerk met /24?" Goed is 256; wie 24 zegt, leest /24 als een aantal. Dat heb je nodig bij opdracht 2e tot en met 2g.
+Ging vraag 1 van het L4.1-briefje vaak fout? Laat dan één minuut de animatie van slide 5 van L4.1 zien. Vraag daarna mondeling (L2.1): "Hoeveel adressen heeft een netwerk met /24?" Goed is 256; wie 24 zegt, leest /24 als een aantal. Dat heb je nodig bij opdracht 2e tot en met 2g.
 
 ## Uitleg in kleine stappen
 
@@ -68,7 +68,7 @@ Ging vraag 1 van het L4.1-briefje vaak fout? Laat dan één minuut `BriefReis` z
 
 1. **Slide 3, 1 minuut.** "Je bent de portier en leest alleen de koppen: Van, Aan en de poort." Vraag wat een poort ook alweer was (L1.2) en schrijf de vaste nummers op het bord: 443, 80, 22, 25 en 3389. Het gaat om de poorten van de server, niet om die van de browser.
 2. **Slide 4, 5 minuten.** Zes pakketjes en de wens van de school: iedereen mag de beveiligde site op, alleen 10.0.0.5 mag beheren, de rest niet. Tweetallen schrijven per pakketje toelaten of blokkeren op, en daarna de regels die ze gebruikten. Klik dan de besluiten een voor een, nadat de klas het wisbordje heeft laten zien.
-3. **Slide 5.** "Een firewall beslist met regels over de koppen." Laat een leerling de onderste regel noemen: al het andere blokkeren.
+3. **Slide 5.** "Een firewall beslist met regels over de koppen." Laat een leerling de onderste regel noemen: al het andere blokkeren. Vraag op het wisbordje: "Ziet een firewall of er een virus in het bericht zit, ja of nee?" Goed: nee, hij leest alleen de koppen (controle 1a).
 
 Bij slide 7 let de klas op de eerste regel die past; laat iemand uitleggen waarom pakketje 4 bij regel 3 uitkomt. Bij slide 9 zeg je dat het certificaat bij de naam hoort (L2.2); laat iemand uitleggen wat het slotje van een nepsite wel en niet zegt. Bij slide 11 let de klas op wie het verkeer nog kan lezen.
 
@@ -91,7 +91,8 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | Het bedrag verandert onderweg: welke eigenschap? | B (integriteit) | voorkennis | Eén minuut `BriefReis` uit L4.1 |
+| 1 | 2 | Het bedrag verandert onderweg: welke eigenschap? | B (integriteit) | voorkennis | Eén minuut de animatie van slide 5 uit L4.1 |
+| 1a | 5 | Ziet een firewall of er een virus in het bericht zit? (ja of nee) | Nee | 1 | Slide 5: de portier leest alleen Van en poort |
 | 2 | 8 | Beheerder 10.0.0.5, poort 22: wat doet deze firewall? | A (blokkeren) | 1 | Slide 7, pakketje 3: laat een leerling de volgorde omdraaien |
 | 3 | 10 | Slotje bij inlog-bank-sam.example: wat weet je zeker? | B (verbinding veilig, naam klopt met certificaat) | 2 | Slide 9, klik 4 |
 | 4 | 12 | VPN op café-wifi: wie ziet je sites? | D (de VPN-aanbieder) | 3 | Slide 11, klik 1 en 2 naast elkaar |
@@ -99,6 +100,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 
 Wat foute antwoorden betekenen:
 
+- Moment 1a, ja: ziet een firewall als virusscanner.
 - Moment 2: B zoekt de beste regel in plaats van de eerste. D denkt dat de preciezere regel voorgaat, maar alleen de volgorde telt. C: niet de server beslist, maar de firewall.
 - Moment 3: A leest het slotje als "echt". C of D: de verbinding is veilig, maar wat de site met je gegevens doet, is iets anders.
 - Moment 4: A kent het effect niet. B denkt dat een VPN anoniem maakt. C mist dat de VPN-server ertussen zit.
@@ -167,10 +169,9 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L4.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 5; de code draait op elke Python 3.
-- Slide 7, 9 en 11 gebruiken `FirewallSpoor`, `SlotBeeld` en `Tunnel`; vooruit, terug en springen geven hetzelfde beeld.
+- Slide 7, 9 en 11 zijn animaties; terugklikken werkt.
 - De adressen zijn voorbeeldadressen: 203.0.113.x, 198.51.100.x en 192.0.2.x zijn daarvoor gereserveerd (RFC 5737), 10.0.0.x is een intern bereik. De poorten 22, 80, 443 en 3389 zijn de gangbare nummers (IANA).
 - Bronnen voor de docent: RFC 8446 (TLS 1.3, 2018) en NIST SP 800-77 Rev. 1 (Guide to IPsec VPNs, 2020) (bron: https://csrc.nist.gov/pubs/sp/800/77/r1/final, geraadpleegd 2026-12-08). De leerlingtekst blijft op hoofdlijnen.

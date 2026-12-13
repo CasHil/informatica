@@ -72,7 +72,7 @@ Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakje
 
 ## Opdracht 7
 
-**a.** (T1) Alleen `x=007` (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`). `a1=5`, `x=0` en `ab=42` geven geen fout. De minitaal keurt `a1=5` wel af: Python staat meer toe.
+**a.** (T1) Verwachting en uitkomst vergelijken. Alleen `x=007` (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`). `a1=5`, `x=0` en `ab=42` geven geen fout. De minitaal keurt `a1=5` wel af: Python staat meer toe.
 
 **b.** (I) Twee van: cijfers in een naam (`a1`), spaties (`x = 5`), meer dan één nul (`00`), underscores in getallen (`1_000`).
 

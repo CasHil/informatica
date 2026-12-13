@@ -124,7 +124,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het kaartjesspel: de klas heeft het idee al zelf gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na het kaartjesspel: de klas heeft het idee al zelf gevonden.
 Waarom dit ertoe doet: bijna elke grote app gebruikt meer dan alleen tabellen. Wie meer dan één manier van bewaren kent, kan kiezen. Dat is de eindterm van dit deel: naast het relationele paradigma minstens één ander paradigma beschrijven en afwegen.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Een echte documentdatabase of graafdatabase installeren doen we vandaag niet. We laten alles in Python zien. Afwegen doen we volgende les.
@@ -169,6 +169,7 @@ CONTROLE 1 (0:16 tot 0:17). De klas heeft de dictionary nog in het hoofd; zo nod
 Eerst schrijft iedereen op, dan gaan de bordjes omhoog en dan klik ik. Goed is A: index 1 is het tweede element van de lijst auteurs.
 Wie B kiest, telt vanaf 1. Wie C kiest, pakt de reviews en weet dus niet welk vakje bij welke sleutel hoort. Wie D kiest, denkt dat index 1 niet bestaat. Dan ga ik terug naar de klik van de auteurs.
 Heeft minder dan 80% het goed, dan stel ik nog één vraag op het bord: boek["reviews"][0]["lezer"] (Noor).
+Controle 1b, mondeling: "Mag het ene boek een vakje hebben dat een ander boek niet heeft, ja of nee?" Goed: ja. Een document brengt zijn eigen vakjes mee. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -206,6 +207,7 @@ CONTROLE 2 (0:20 tot 0:21). Goed is B: zonder de if vraagt de lus naar boek["pag
 Wie A kiest, denkt dat de lus vanzelf weet welk vakje er is. Wie C kiest, denkt dat een ontbrekend vakje 0 is. Een leeg vakje in een tabel heet NULL (H1.6, bij NOT NULL) en is ook geen 0; in een document bestaat het vakje gewoon niet. Wie D kiest, denkt dat Python de fout zelf vermijdt.
 De melding is in alle versies van Python 3 gelijk: KeyError: 'paginas'.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en doen we de lus met de hand voor Sterrenkijken.
+Controle 2b, mondeling: "Is een kolom die elke rij moet hebben een vakje, ja of nee?" Goed: nee. Een vakje kan ontbreken, een kolom niet.
 -->
 
 ---
@@ -263,6 +265,7 @@ clicks: 1
 CONTROLE 3 (0:29 tot 0:30). Van binnen naar buiten: vrienden["Lotte"] is ["Milan"], daarvan index 0 is "Milan", gelezen["Milan"] is ["Sterrenkijken"].
 Wie A kiest, stopt na de eerste dictionary. Wie B kiest, leest gelezen["Lotte"] (Lotte las niets) en pakt dus de verkeerde persoon. Wie D kiest, denkt dat het niet past. Ik laat zien dat "Milan" de sleutel is in gelezen.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 12, klik 2 en 3, en schrijf ik de uitdrukking in twee stappen uit op het bord.
+Controle 3b, mondeling: "Is 'is bevriend met' tussen Sam en Noor een lijn, ja of nee? En de tekening van de graaf?" Goed: ja, en nee. De lijn is zelf een gegeven.
 -->
 
 ---

@@ -84,7 +84,7 @@ Veelgemaakte fouten: alleen de berichten noemen en niet zeggen wie wanneer praat
 
 `"vier".isdigit()` is `False`, daarom `FOUT aantal`. Kleine letters zijn een andere opdracht dan `BESTEL`, dus de laatste `return` wordt gebruikt. `DAG nu` heeft twee delen, `DAG` hoort er één te hebben.
 
-**b.** (T1) Zie a.
+**b.** (T1) Zie a. Wijst een leerling een verkeerde regel aan, loop dan het bericht samen langs: eerst de opdracht (`delen[0]`), dan het aantal `delen`, dan de controle van het cijfer.
 
 **c.** (T2) Voeg toe vóór de laatste `return`:
 

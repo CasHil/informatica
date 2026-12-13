@@ -95,7 +95,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft het idee zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het spel: de klas heeft het idee zelf gevonden.
 Waarom dit ertoe doet: een aan/uit-regeling is ruw en slijt de apparatuur. Bijna elke thermostaat, drone en cruisecontrol regelt soepeler, met precies dit idee.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria.
 Doel 1 controle ik in moment 1 en 2 en in exit-ticket vraag 1. Doel 2 in moment 3 en vraag 2. Doel 3 in moment 4 en vraag 3.
@@ -159,7 +159,7 @@ Klik 3: "De sensor meldt 17 graden." Klik 4: "Hoe ver zit ik onder het doel? 20 
 Klik 5: "Drie graden maal veertig procent is honderdtwintig procent." Klik 6 en 7: "Meer dan honderd kan een verwarming niet. Dus ik begrens het op honderd."
 Klik 8: "Onder nul kan ook niet, maar hier is het 100, dus dit gebeurt niet." Klik 9: "De regelaar vraagt vol vermogen."
 Nieuw ten opzichte van M2.2: regel geeft nu een vermogen van 0 tot 100 terug, niet 1 of 0. Ik zeg erbij: de afwijking is hier het verschil met het doel, geen Python-fout. Een kamer die al warmer is dan 20 geeft een negatieve afwijking en dus een negatief vermogen: dat begrenzen we op 0 (werkblad opdracht 1, rij e).
-Bewust nog niet: KP kiezen, en waar de temperatuur uiteindelijk blijft.
+Nog niet: KP kiezen, en waar de temperatuur uiteindelijk blijft.
 Ik loop de code regel voor regel na en noem de waarden hardop. Haakt iemand af, dan doet een leerling de stappen met meting 19,5 voordat ik verder klik. Verbinding: elke regel is een stap van de formule op het werkblad.
 -->
 
@@ -176,6 +176,7 @@ CONTROLE 1 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
 Goed: D. Afwijking 20 min 19,5 is 0,5; maal 40 is 20.
 Wie A kiest, vergat KP. Wie B kiest, trok de afwijking van KP af in plaats van te vermenigvuldigen. Wie C kiest, rekende met de meting (40 maal 19,5) in plaats van met de afwijking.
 Heeft minder dan 80% het goed, dan laat ik slide 8 nog eens zien en lopen we met de klas de code hardop door met meting 19,5.
+Mondeling erachteraan, met een naamstokje: "Meting 19,5, afwijking 0,5. Is dat een fout in het programma?" Goed: nee, het is het verschil met het doel. Zegt iemand ja, dan laat ik "doel min meting" hardop zeggen bij meting 17 en bij 19,5.
 -->
 
 ---
@@ -254,6 +255,7 @@ KP is 10 en de kamer is 19 graden. Wat doet de temperatuur?
 CONTROLE 3 (0:28 tot 0:29). Doel 2. Ik zeg erbij: "KP is 10 en de afwijking is 1 graad, dus de regelaar vraagt 10 procent. Voor het houden van 19 graden is 27 nodig."
 Goed: A. Hij vraagt 10 en er is 27 nodig: er verdwijnt meer warmte dan erbij komt, dus de kamer koelt af. Daardoor wordt de afwijking groter, dus de regelaar vraagt meer, tot vraag en nodig gelijk zijn: bij 17,7 graden.
 Wie B kiest, gaat ervan uit dat de verwarming aanstaat dus de temperatuur stijgt. Ik ga dan terug naar de balken en vraag: "Wat vraagt hij, en wat is nodig?" Wie C kiest, denkt dat 19 de rust is: het is rust alleen als vraag en nodig gelijk zijn.
+Mondeling erachteraan: "De kamer start op 17 graden, afwijking 3. Is dat de blijvende afwijking?" Goed: nee, blijvend is de afwijking waar vraag en nodig gelijk zijn (bij KP 40: 0,7). Zegt iemand ja, dan terug naar de balken van slide 13.
 -->
 
 ---
@@ -284,7 +286,7 @@ Ik zeg waarop de klas let: de hoogste temperatuur en de afwijking. Een leerling 
 Verbinding: aan/uit uit M2.2 is KP oneindig.
 Ik zeg: "Een kleine KP is soepel maar slordig. Een grote KP is nauwkeurig maar nerveus. Een goede regelaar zoekt een tussenweg."
 Ik vergelijk ook "aan/uit" met KP 400: ze lijken veel op elkaar. Aan/uit is KP oneindig.
-Bewust niet erbij: hoe je de blijvende afwijking toch wegwerkt (werkblad opdracht 4, extra).
+Niet erbij: hoe je de blijvende afwijking toch wegwerkt (werkblad opdracht 4, extra).
 De getallen zijn die na 60 minuten, net als in regelaar.py.
 -->
 

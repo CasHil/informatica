@@ -81,7 +81,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft zelf gezien dat de verdeling per systeem verschilt.
+DOELEN (0:11 tot 0:12). Deze komen na de ontdekking: de klas heeft zelf gezien dat de verdeling per systeem verschilt.
 Waarom dit ertoe doet: wie alles even zwaar neemt, geeft geld en moeite uit aan de verkeerde plek. En een maatregel die één eigenschap beschermt, kan een andere schaden.
 Per doel zeg ik het werkwoord en het criterium: kiezen (bij de webagenda een niveau met reden), noemen (bij een maatregel omhoog en omlaag), berekenen (de uitvaltijd bij 99,9% en 99,99%).
 Dit sluit aan op N1.1: een aanvaller wil een activum; vandaag kijken we welke eigenschap van dat activum het zwaarst telt.
@@ -117,6 +117,7 @@ CONTROLE 2 (0:14 tot 0:15), doel 1. De bordjes gaan tegelijk omhoog, dan klik ik
 Goed: C. Een melder die niet werkt als het brandt, is de ergste uitval. Er is niets geheims aan een alarm.
 Wie B kiest, vindt een vals alarm ook vervelend, maar dat is niet erger dan geen alarm. Ik vraag: "Wat is erger: één keer te veel of één keer te weinig?"
 Wie A kiest, krijgt de vraag: "Wie zou er iets willen weten van een alarm?"
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "Iemand zegt: geheim is hoog, want ik vind het belangrijk. Is dat een goede reden? Ja of nee." Goed: nee. Het belang is de schade bij uitval, geen voorkeur. Wie ja zegt, noemt een voorkeur: ik vraag "Wat gaat er mis als het uitvalt, en voor wie?"
 Heeft minder dan 80% het goed, dan bespreek ik nog één geval, de weer-app van slide 4, en laat ik de klas de reden zeggen.
 -->
 
@@ -236,6 +237,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 4 (0:25 tot 0:26), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
 Goed: B (8,76 uur). Wie A kiest, rekent 0,1% van 8,76 uur in plaats van van 8760 uur. Wie C kiest, neemt 1% in plaats van 0,1%. Wie D vergeet het percentage helemaal: 10% van het jaar.
+CONTROLE 4b, doel 3, mondeling op het wisbordje: "Is 99,9% het deel van het jaar dat de dienst uitvalt? Ja of nee." Goed: nee, het is het deel dat hij werkt. Wie ja zegt, verwart het percentage met de uitvaltijd: ik schrijf 99,9% werkt en 0,1% valt uit op het bord.
 Heeft minder dan 80% het goed, dan reken ik samen met de klas de rij op het bord uit: 100 min 99,9 is 0,1; 0,1% van 8760 is 8,76.
 -->
 

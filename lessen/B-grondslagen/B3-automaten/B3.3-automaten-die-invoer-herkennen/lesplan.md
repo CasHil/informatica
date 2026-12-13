@@ -96,12 +96,18 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Wat doet de automaat met abbaab? | A (afgewezen: eindigt in oneven) | 1 | Nog een woord in tweetallen, met de vinger |
+| 1b | 9 | Je komt tijdens het woord langs een eindtoestand, maar eindigt in een andere toestand. Accepteert hij het woord? (ja of nee) | Nee | 1 | Herhaal: alleen waar je eindigt telt, niet waar je langskomt |
 | 2 | 11 | Ring om oneven: welke woorden accepteert hij? | C (een oneven aantal a's) | 2 | Terug naar slide 10, vijf woorden samen |
+| 2b | 11 | Ring om oneven. Accepteert hij het lege woord? (ja of nee) | Nee | 2 | Herhaal: bij het lege woord blijf je in de begintoestand, en die heeft hier geen ring |
 | 3 | 13 | Precies één a: welke toestand krijgt de ring? | B (een) | 3 | Opdracht 1e klassikaal, dan opnieuw |
+| 3b | 13 | Is een toestand een eindtoestand omdat je er tijdens het woord langs komt? (ja of nee) | Nee | 3 | Herhaal: een eindtoestand heeft een ring, en alleen het eind van het woord telt |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: de leerling denkt dat langskomen in een eindtoestand telt. C: begin en eind verward. D: de leerling ziet niet dat elke toestand een pijl heeft voor a en voor b.
+- Moment 1b, ja: de leerling denkt dat langskomen in een eindtoestand telt.
+- Moment 2b, ja: de leerling denkt dat de begintoestand nooit een eindtoestand is, of dat een leeg woord altijd wordt afgewezen of altijd geaccepteerd.
+- Moment 3b, ja: de leerling ziet een eindtoestand als een plek op de weg.
 - Moment 2, A: de leerling kijkt naar de oude ring. B: de leerling denkt dat de laatste letter telt; vraag "Waarom accepteert hij ab?". D: de ring zit maar om één toestand.
 - Moment 3, A: de leerling leest "geen a". C: "minstens twee a's". D: accepteert ook aa.
 
@@ -109,7 +115,7 @@ Wat een fout antwoord betekent:
 
 1. Jij doet het voor: "Ik wil de woorden die op b eindigen. De ring moet om de toestand die zegt: het laatste was een b." Klik 1. Test aab (ja), aba (nee), het lege woord (nee).
 2. Samen: "Nu de woorden die niet op b eindigen." De klas zegt waar de ring heen moet. Klik 2. Test aab (nee) en het lege woord (ja).
-3. Alleen: opdracht 1e, de woorden die op a eindigen. Met de ring om niet b wordt ook het lege woord geaccepteerd, dus de regel klopt niet precies. De oplossing (een derde toestand) staat in de antwoorden.
+3. Alleen: opdracht 1e, de woorden die op a eindigen. Met de ring om niet b wordt ook het lege woord geaccepteerd, dus de regel klopt niet precies. De oplossing is een derde toestand: de begintoestand zonder ring, zodat het lege woord wordt afgewezen.
 
 ## Zelfstandig werken
 
@@ -170,6 +176,6 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak "eindigt
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) met de figuren (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met de figuren, één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 3 bedien je zelf met de knoppen a en b, in het venster dat de klas ziet, niet in de presentatorweergave.

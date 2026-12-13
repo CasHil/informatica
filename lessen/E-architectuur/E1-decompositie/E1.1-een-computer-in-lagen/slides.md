@@ -104,7 +104,7 @@ Jouw eigen Python-programma uit D1 hoort in de toepassingslaag. Thonny ook.
 Stuurprogramma: een klein programma dat weet hoe één onderdeel bediend wordt (ook wel driver).
 In het examenprogramma staan dezelfde drie lagen als fysiek, logisch en toepassingen. Wat erbij hoort: fysiek is werkgeheugen, processor, achtergrondgeheugen (opslag), rand- en netwerkapparaten en de verbindingen ertussen. Logisch is het besturingssysteem, de talen en compilers (E1.5), het DBMS en het netwerk (E1.4, E1.6). Toepassingen zijn toepassingsprogramma's, databases en webdiensten. Alleen noemen, uitleggen komt later.
 Ik zeg één zin: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerken. Die komen later; deze drie gebruiken we steeds."
-Bewust niet: wat een besturingssysteem precies doet (E1.4).
+Nog niet: wat een besturingssysteem precies doet (E1.4).
 -->
 
 ---
@@ -122,7 +122,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na de stapel: de leerlingen hebben de lagen net zelf gevonden.
+DOELEN (0:14 tot 0:15). De doelen komen na de stapel: de leerlingen hebben de lagen net zelf gevonden.
 Waarom dit ertoe doet: bij elk apparaat weet je daarmee waar je moet zoeken als iets niet werkt, en wat je moet vervangen om iets te verbeteren.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria voor het exit-ticket.
 Elk doel komt terug: doel 1 bij de wisbordvraag hierna, doel 2 bij de reis van Opslaan, doel 3 bij de snellere processor, alle drie in het exit-ticket.
@@ -180,6 +180,7 @@ Goed: B. Word vraagt, het besturingssysteem stuurt de chip aan.
 Wie A kiest, slaat de logische laag over. Dan ga ik terug naar de reis: "Waar ging de vraag naartoe na Word?"
 Wie C kiest, bedoelt de persoon. Jij zit boven de toepassingslaag en praat alleen met de app.
 Wie D kiest, verwart het scherm met de chip. Het scherm is een fysiek onderdeel, geen software.
+Nieuw geval, op de wisbordjes: "Je speelt een liedje af in Spotify. Welke laag zit tussen Spotify en de luidspreker?" Goed: de logische laag.
 Heeft minder dan 80% het goed, dan speel ik de reis nog één keer af en noemt de klas bij elke klik hardop de laag.
 -->
 
@@ -202,7 +203,7 @@ UITLEG stap 3 (0:25 tot 0:27). Eén nieuw idee: je kunt één laag vervangen zon
 Per klik zeg ik: "Wat verandert? Wat moet blijven werken?" Bij het nieuwe spel: alleen de toepassingslaag verandert; de telefoon zelf niet.
 Een vergelijking: je verwisselt je telefoonhoesje. De telefoon merkt het niet. Dat kan alleen omdat het hoesje en de telefoon een duidelijke afspraak hebben over de vorm.
 Zo kan één app op honderden verschillende telefoons draaien: de logische laag verbergt de verschillen. (Vwo, opdracht 5.)
-Bewust niet: wat er misgaat als de nieuwe laag niet aansluit op de oude (versies, compatibiliteit).
+Nog niet: wat er misgaat als de nieuwe laag niet aansluit op de oude (versies, compatibiliteit).
 -->
 
 ---
@@ -249,11 +250,11 @@ class: cols-2-slide
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 2. Ik doe, wij doen, jij doet.
 Ik doe nummer 1: "Een toetsenpaneel kan ik aanraken, dus fysieke laag." En nummer 2: "Een menu is een programma waar de klant mee werkt: toepassingslaag."
-Wij doen nummer 3 en 4: de klas zegt de laag, ik schrijf op het bord. Bij 3: "Het stuurprogramma is software die de kaartlezer aanstuurt, dus logische laag."
+Wij doen nummer 3 en 4: de klas zegt de laag, ik schrijf op het bord. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?" Bij 3: "Het stuurprogramma is software die de kaartlezer aanstuurt, dus logische laag."
 Jij doet 5 en 6 alleen.
 CONTROLE 4, schrijven en tonen: "Nummer 5, welke laag?" Goed: logische laag. En daarna nummer 3: logische laag. Wie bij 3 fysiek schrijft, ziet "kaartlezer" en "stuurprogramma van de kaartlezer" als hetzelfde.
 Antwoorden: 1 fysiek, 2 toepassing, 3 logisch, 4 fysiek, 5 logisch, 6 fysiek.
-Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdracht 3 klassikaal (de reis van de foto, stap 1 tot 3). Vwo ziet slide 9 nog eens en de klas noemt bij elke klik de laag.
+Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdracht 4 klassikaal (de reis van de foto, stap 1 tot 3). Vwo ziet slide 9 nog eens en de klas noemt bij elke klik de laag.
 -->
 
 ---
@@ -261,7 +262,7 @@ Hebben leerlingen nummer 3 en 5 voor minder dan 80% goed, dan begint havo opdrac
 # Nu jij: werk alleen verder
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 4 en 5
+- Vwo: opdracht 3 en 5
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
@@ -276,8 +277,8 @@ Klaar? Begin aan opdracht 6. Wat niet af is, maak je thuis.
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen (ongeveer 80%).
 Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk.
-Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5. Vwo: opdracht 4 ongeveer 4, opdracht 5 ongeveer 5.
+Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Ik vraag bij opdracht 4 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 kost ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 3 ongeveer 4, opdracht 5 ongeveer 5.
 Opdracht 6 is huiswerk. Alles is op papier, geen computer nodig.
 -->
 

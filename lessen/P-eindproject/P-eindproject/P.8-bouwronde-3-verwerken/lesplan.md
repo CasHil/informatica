@@ -12,7 +12,7 @@
 | **Volgende les** | P.9 Bouwronde 4: afmaken en opruimen |
 | **Voorkennis** | de feedbacklijst met last, werk en een keuze van drie tot vijf opmerkingen (P.7); alle tests opnieuw na een verandering en een uitbreiding in vier stappen (D1.24); opknappen zonder dat de uitvoer verandert (D1.20); de eisenlijst en de functiekaarten van de groep (P.2, P.3); het takenbord, vastleggen en delen, de stand-up (P.4, P.5); de testtabel (P.6) |
 
-**Mijlpaal 8: feedback verwerkt** ([beoordeling eindproject, P.1](../P.1-een-kans-zien/antwoorden.md#de-mijlpalen-per-les)). De gekozen punten uit de feedbacklijst zijn gebouwd, en ontwerp en eisenlijst zijn bijgewerkt. In de les teken je twee delen af: 8a het plan en 8b een taak klaar. Het bijwerken van ontwerp en eisenlijst is huiswerk; doe daar de steekproef van in de eerste minuten van P.9. Deze les is bewijs voor onderdeel 2 (eisen), 3 (ontwerp), 4 (werking), 6 (feedback verwerken) en 8 (samenwerken).
+**Mijlpaal 8: feedback verwerkt.** De gekozen punten uit de feedbacklijst zijn gebouwd, en ontwerp en eisenlijst zijn bijgewerkt. In de les teken je twee delen af: 8a het plan en 8b een taak klaar. Het bijwerken van ontwerp en eisenlijst is huiswerk; doe daar de steekproef van in de eerste minuten van P.9. Deze les is bewijs voor onderdeel 2 (eisen), 3 (ontwerp), 4 (werking), 6 (feedback verwerken) en 8 (samenwerken).
 
 **Voor de les:** lees de beoordelingen van de groepsgenoten uit P.7 (opdracht 6). Zeggen twee leden dat een derde weinig deed, en bevestigen logboek en gedeelde versie dat, help die groep dan bij het plan het werk opnieuw te verdelen.
 
@@ -122,14 +122,20 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welke taak is goed opgeschreven? | B | 1 | Terug naar slide 8; vraag per optie: "Wanneer is dit klaar?" |
+| 1b | 9 | "De uitvoer is beter." Is dat een klaar-als? (ja of nee) | Nee | 1 | Vraag: "Wat staat er dan op het scherm?" Een klaar-als is te zien |
 | 2 | 11 | Taken 8, 12, 12, 12. Wat past in 60? | C (de eerste drie) | 2 | Slide 10, klik 1 en 2; nog een voorbeeld op het bord |
+| 2b | 11 | Taken van 8, 12, 12 en 12 minuten. Is de capaciteit 44? (ja of nee) | Nee | 2 | Zeg: capaciteit is personen keer 20 (hier 60), niet de som van de schattingen |
 | 3 | 13 | Je taak werkt. Wat doe je nu? | D (alle tests) | 3 | Terug naar slide 12; een leerling zegt waarom deze volgorde |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: te vaag, geen klaar-als. C: een wens. D: veel te groot.
+- Moment 1b, ja: de leerling ziet een oordeel als iets wat je kunt controleren.
 - Moment 2, D: rekent zonder keer 1,5 (44 lijkt te passen). B of A: rekent goed, maar neemt te weinig; de derde taak (18) past nog.
+- Moment 2b, ja: de leerling verwart capaciteit met wat er te doen is.
 - Moment 3, A: legt iets vast wat nog kan breken. B: de vorige taak is niet af. C: Dewi komt in P.10, niet midden in het bouwen.
+
+**Wij doen, slide 14.** Voor de groepen beginnen, maakt de klas samen een taak van een opmerking uit het voorbeeld: "Dewi typte '3 pakken' en het programma stopte." De klas schrijft op een wisbordje het werkwoord en het klaar-als. Help met een vraag: "Wat zie Tim op het scherm als dit af is?" Goed: bijvoorbeeld "Laat '3 pakken' toe als invoer. Klaar als '3 pakken' hetzelfde geeft als '3'."
 
 **Mijlpaal 8a, het plan (slide 14).** Teken af als:
 
@@ -224,5 +230,5 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (zonder de factor … %), vraa
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per leerling of groep een computer met het eigen product, al open voor de les begint. De feedbacklijst en het takenbord van de groep.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de regelvragen.
-- Slide 4 en 10 gebruiken `Planbalk`; slide 10 begint waar slide 4 eindigt. Slide 14, 15 en 16 hebben een timer.
+- Slide 4 en 10 zijn interactief; slide 10 begint waar slide 4 eindigt. Slide 14, 15 en 16 hebben een timer. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Zeg tegen de klas dat keer 1,5 een vuistregel is, geen wet. In P.9 vergelijken de groepen schatting en werkelijke tijd.

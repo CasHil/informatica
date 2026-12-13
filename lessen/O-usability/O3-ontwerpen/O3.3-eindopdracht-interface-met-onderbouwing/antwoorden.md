@@ -72,7 +72,7 @@ Beide leerlingen kregen dezelfde punten voor het ontwerp en de test. Het verschi
 
 ## Een uitgewerkte onderbouwing
 
-(I) Voorbeeld bij het uitgewerkte dossier Studieplek uit [de antwoorden van O3.2](../O3.2-practicum-ontwerpen-testen-verbeteren/antwoorden.md). Voor niveau 2 (en 3 bij keuze 1 en 3).
+(I) Voorbeeld bij het uitgewerkte dossier Studieplek uit O3.2. Voor niveau 2 (en 3 bij keuze 1 en 3).
 
 **Keuze 1 (niveau 3).**
 
@@ -113,7 +113,7 @@ Waarom deze keuzes: de onderbouwing laat zien dat de leerling het model snapt en
 
 ## Het gesprek en het aftekenen
 
-**Mijlpalen aftekenen (begin O3.3, tijdens het schrijven).** Mijlpaal 3: de matrix klopt, de score en de volgorde kloppen, de ramp gaat mee, de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat "klopt" of "klopt niet" met een reden. Dat is mijlpaal 3 en 4 uit het lesplan van O3.2 (de checklist met veelgemaakte fouten staat in [de antwoorden van O3.2](../O3.2-practicum-ontwerpen-testen-verbeteren/antwoorden.md)).
+**Mijlpalen aftekenen (begin O3.3, tijdens het schrijven).** Mijlpaal 3: de matrix klopt, de score en de volgorde kloppen, de ramp gaat mee, de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat "klopt" of "klopt niet" met een reden. Dat is mijlpaal 3 en 4 uit het lesplan van O3.2 (de checklist met veelgemaakte fouten staat daar).
 
 **De twee korte vragen (onderdeel 8).** Ongeveer één minuut per vraag, aan elke leerling apart, nooit in aanwezigheid van de partner als die kan voorzeggen.
 

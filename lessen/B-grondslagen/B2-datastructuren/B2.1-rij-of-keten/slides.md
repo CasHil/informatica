@@ -157,7 +157,7 @@ clicks: 4
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: de bouwstenen van een keten. Bij elke klik één woord.
 Klik 1: een knoop is een naam met een wijzer. Klik 2: de wijzer wijst naar de volgende knoop. Klik 3: de kop is de enige plek die je kent: van daaruit begin je altijd.
 Klik 4: de laatste knoop heeft geen volgende. Dat tekenen we met een kruis. In Python heet dat None (D1.11).
-Bewust nog niet aan bod: verwijderen, dubbel gekoppelde ketens, de kop en de staart.
+Nog niet aan bod: verwijderen, dubbel gekoppelde ketens, de kop en de staart.
 -->
 
 ---
@@ -173,9 +173,10 @@ Je hebt alleen de kop. Schrijf de letter op je wisbordje.
 <Keuze :opties="['1', '3', '4', '5']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17), doel 1 en 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:16 tot 0:17), doel 1 en 2. Wisbordjes, tegelijk omhoog.
 Goed is C: Sam, Noor, Daan, Eva. Eva is de vierde knoop, dus vier knopen bekijken.
 Wie B kiest, telt de wijzers (drie) en vergeet de laatste knoop zelf te bekijken. Wie A kiest, denkt aan een rij: één sprong. Wie D kiest, loopt te ver: Lars hoef je niet te bekijken.
+CONTROLE 1b (wisbordje): "Namen op briefjes, en op elk briefje staat wie er daarna komt. Is dat een rij? Ja of nee." Goed: nee, in een rij liggen de elementen naast elkaar in vakjes; wijzers horen bij een keten.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en doe ik klik 2 tot en met 6 opnieuw, terwijl de klas hardop meetelt.
 -->
 
@@ -207,9 +208,10 @@ clicks: 1
 <Keuze :opties="['De rest van de keten is kwijt', 'Mila wijst naar Noor', 'Niets, de volgorde maakt niet uit', 'De kop wijst naar Mila']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:22), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 en 2b (0:21 tot 0:22), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: de wijzer van Noor was de enige plek die Daan kende. Als die wijst naar Mila voordat Mila naar Daan wijst, kan niemand Daan, Eva en Lars nog vinden.
 Wie C kiest, ziet de wijzers als losse dingen. Ik laat de klas het op papier proberen met één potlood.
+CONTROLE 2b (wisbordje): "Index 3 van een rij. Is dat een wijzer? Ja of nee." Goed: nee, een wijzer zegt welke knoop er na deze komt; een index is een plek in de rij.
 Wie B of D kiest, leest de vraag niet nauwkeurig: terug naar klik 5 en 6 van de vorige slide.
 Heeft minder dan 80% het goed, dan doe ik klik 5 en 6 nog één keer, nu in omgekeerde volgorde, en laat ik de klas zeggen wat er gebeurt.
 -->
@@ -290,10 +292,11 @@ clicks: 1
 <Keuze :opties="['Rij: opvragen is één stap', 'Keten: voorin invoegen is twee stappen', 'Allebei even duur', 'Keten: opvragen is één stap']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 en 4b (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. Een nieuw bericht voorin kost bij een rij 1001 stappen, bij een keten 2. De tien nieuwste lezen kost bij een keten 10 stappen.
 Wie A kiest, kijkt naar één taak (opvragen) en vergeet de andere taak die steeds terugkomt.
 Wie C kiest, telt niet na: laat de stappen van het invoegen uitschrijven. Wie D kiest, denkt dat je in een keten kunt springen: dat kan alleen in een rij (slide 7).
+CONTROLE 4b (wisbordje): "Een rij met een leeg vakje achteraan. Is dat een keten? Ja of nee." Goed: nee, een keten bestaat uit knopen met wijzers; een leeg vakje is ruimte in een rij.
 Een slimme leerling zegt: "Zet de nieuwste achteraan in de rij." Klopt: dan is append één stap. Zeg: "Slim: dan gebruik je de rij aan de kant waar hij snel is. Daar gaat de volgende les over."
 -->
 
@@ -347,7 +350,7 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gin
 Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a en 4b 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a tot en met 5c samen 5 minuten.
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 1d, 1e en 4c tot en met 4e zijn huiswerk, voor vwo ook 4a, 4b en 6. Opdracht 5d is extra. Opdracht 7 heeft een computer nodig.
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 1d, 1e en 4c tot en met 4f zijn huiswerk, voor vwo ook 4a, 4b en 6. Opdracht 5d is extra. Opdracht 7 heeft een computer nodig.
 -->
 
 ---

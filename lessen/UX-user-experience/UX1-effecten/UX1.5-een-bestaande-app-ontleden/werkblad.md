@@ -29,7 +29,7 @@ Stapjes is een wandelapp. Dit is het beginscherm, met acht delen:
 
 | deel | keuze in eigen woorden | effect, omdat ... daardoor ... | voor wie |
 | --- | --- | --- | --- |
-| 1 | | | |
+| 1 | een cirkel die bijna rond is | | |
 | 2 | | | |
 | 3 | | | |
 | 5 | | | |

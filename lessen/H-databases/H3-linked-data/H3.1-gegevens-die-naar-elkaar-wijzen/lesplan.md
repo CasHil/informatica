@@ -100,13 +100,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Wat is het predicaat in `leerling12 woontIn utrecht`? | C (woontIn) | 1 | Slide 8, klik 1 en 2; de klas stelt de drie vragen |
+| 1b | 9 | Mondeling: is `leerling12 woontIn` een triple, ja of nee? | Nee (er is geen object) | 1 | Slide 8: "Onderwerp, predicaat, object: drie delen" |
 | 2 | 11 | Welk deel is een waarde en geen ding? | A ("Sam") | 2 | Slide 10, klik 1: rechthoek tegenover afgeronde knoop |
 | 3 | 12 | Twee bronnen bedoelen dezelfde plaats. Wat doen ze? | B (hetzelfde adres gebruiken) | 2 | Slide 10, klik 2: twee pijlen naar `ex:utrecht` |
+| 3b | 12 | Mondeling: is de tekst "Utrecht" een adres, ja of nee? En `ex:utrecht`? | Nee, en ja | 2 | Slide 10: tekst tussen aanhalingstekens is een waarde |
 | 4 | 14 | Wat zegt `ex:leerling31 ex:woontIn ex:houten .`? | D (leerling31 woont in houten) | 3 | Lees samen `ex:rijnoord ex:ligtIn ex:utrecht .` op het bord |
 | 5 | 16 | Hoeveel knopen heeft je tekening van de vier triples? | C (5) | 1 en 3 | Maak opdracht 1 klassikaal af; daarna alleen opdracht 3 en 4 |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet een triple als elk stukje met een onderwerp. Moment 3b, ja bij "Utrecht": de leerling ziet geen verschil tussen tekst en adres.
 - Moment 1, A of B: noemt het onderwerp of het object. D: ziet de triple nog als één geheel.
 - Moment 2, B of C: ziet geen verschil tussen tekst en adres. D: denkt dat een predicaat geen adres heeft.
 - Moment 3, A: denkt nog aan de twee Sams. D: denkt dat de computer gokt; bij linked data spreek je juist af.
@@ -130,7 +133,7 @@ Wat een fout antwoord betekent:
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
 | --- | --- | --- | --- | --- |
 | 2 | Turtle lezen | in de les | niet | 3 |
-| 3 | Turtle schrijven | in de les | in de les | 3 |
+| 3 | Een Turtle-regel aanpassen en Turtle schrijven | in de les | in de les | 3 |
 | 4 | Dezelfde naam, hetzelfde ding? | in de les | in de les | 3 |
 | 5 | Puntkomma en `owl:sameAs` | niet | in de les | 4 |
 | 6 | Python: zoeken in triples | thuis | thuis | 15 |
@@ -177,8 +180,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H3.1` vanuit `tooling/projects/informatica`). Slide 5, 8 en 10 hebben een animatie die alleen van het kliknummer afhangt.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Slide 5, 8 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Voor opdracht 6 (huiswerk): een computer met Python.
 - De adressen met `http://example.org/` zijn voorbeeldadressen. Bronnen: W3C, OWL 2 Web Ontology Language, 2012 (`owl:sameAs`, met als namespace `http://www.w3.org/2002/07/owl#`), en W3C, Turtle, 2014 (de puntkomma).

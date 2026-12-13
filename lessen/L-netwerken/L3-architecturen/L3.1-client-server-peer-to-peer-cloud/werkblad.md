@@ -122,8 +122,10 @@ print(verloren(fotos, ["comp2", "comp3"]))
 
 **b.** Typ de code over en controleer je voorspelling.
 
-**c.** Schrijf een lus die alle paren computers langsloopt en afdrukt welke paren samen een foto laten verdwijnen. Tip: met `if a < b` neem je elk paar maar één keer.
+**c.** Zet foto A ook op `comp2`. Wat geeft `verloren(fotos, ["comp1", "comp4"])` nu?
 
-**d.** Hoeveel van de vijftien paren laten een foto verdwijnen? ........
+**d.** Schrijf een lus die alle paren computers langsloopt en afdrukt welke paren samen een foto laten verdwijnen. Tip: met `if a < b` neem je elk paar maar één keer.
 
-**e.** Maak een tweede dictionary `ster` waarin alle foto's alleen op `"server"` staan. Wat geeft `verloren(ster, ["server"])`? ........
+**e.** Hoeveel van de vijftien paren laten een foto verdwijnen? ........
+
+**f.** Maak een tweede dictionary `ster` waarin alle foto's alleen op `"server"` staan. Wat geeft `verloren(ster, ["server"])`? ........

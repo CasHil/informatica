@@ -122,18 +122,26 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Slaagt voor 1000 lijsten. Wat weet je? | C (het klopt voor deze 1000) | 2 | Slide 5: een druppel in de zee |
+| 1b | 8 | `grootste_getal([4, 9, 2])` geeft 9, en dat klopt. Is [4, 9, 2] een tegenvoorbeeld? (ja of nee) | Nee | 1 | Herhaal: een tegenvoorbeeld is een invoer waarbij het fout gaat, niet waarbij het slaagt |
 | 2 | 10 | Welke lijst ontmaskert `grootste_getal` (start op 0)? | B ([-4, -2, -9]) | 1 | Speel [-4, -2, -9] samen na |
+| 2b | 10 | Is een lijst van 1000 verschillende getallen een randlijst? (ja of nee) | Nee | 1 | Herhaal: een randlijst is een van de zes soorten, geen grote lijst |
 | 3 | 13 | 9 4 7 1 6 3: wat staat na ronde 3 vooraan? | D (1 3 4) | 3 | Slide 11, klik 6: vul de zin hardop in |
 | 4 | 14 | Foute versie op 5 3 4 1 2: in welke ronde gaat het mis? | C (ronde 2) | 3 | Vul ronde voor ronde de zin in |
+| 4b | 14 | Is "op 5 3 4 1 2 geeft deze functie 1 2 3 4 5" een invariant? (ja of nee) | Nee | 3 | Herhaal: een invariant is een zin die na elke ronde waar blijft, geen test op één lijst |
 | 5 | 15 | Wat is de preconditie van binair zoeken? | De lijst is gesorteerd | 1 | Klik 1 van slide 15 opnieuw |
+| 5b | 15 | Is "het programma stopt" de postconditie van binair zoeken? (ja of nee) | Nee | 1 | Herhaal: de postconditie zegt iets over de uitkomst, de plek of −1 |
 | 6 | 16 | Welke rij vangt versie A, C en D? | A: rij 6, C: rij 5, D: rij 3 | 1 | Schrijf `- 2` en `- 1` uit op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of D: veel tests zijn een bewijs. B: geslaagde tests ruimen alle fouten op.
+- Moment 1b, ja: de leerling denkt dat elke invoer een tegenvoorbeeld is, ook als het slaagt.
+- Moment 2b, ja: de leerling denkt dat een randlijst een grote of rare lijst is.
 - Moment 2, A of C: een gewone lijst. D: ziet niet dat 0 hier het goede antwoord is.
 - Moment 3, A: de eerste drie van de beginrij. B: de stand na ronde 1. C: de stand na ronde 2.
 - Moment 4, B: kijkt of de hele rij gesorteerd is in plaats van naar de zin. D: ziet de fout pas laat.
+- Moment 4b, ja: de leerling ziet een invariant als een test.
+- Moment 5b, ja: de leerling haalt een eis aan het programma (het stopt) door elkaar met de garantie over de uitkomst.
 - Moment 5, "het doel zit in de lijst": een wens, geen voorwaarde. "De uitkomst is de plek": de postconditie. "Het stopt": een eis uit B1.1.
 - Moment 6, een andere rij: de soort ontbreekt in de tabel, vaak "dubbele getallen" of "leeg".
 
@@ -148,7 +156,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 11 minuten.** Begin pas als moment 3 tot en met 6 goed gingen; anders doe je opdracht 3a klassikaal.
 
-De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier. Wie klaar is, maakt opdracht 6a en 6b.
+De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier. Wie klaar is, maakt opdracht 6a tot en met 6c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -180,7 +188,7 @@ Na de les: vraag 1 niet zeker … %, vraag 2 drie goede soorten … %, vraag 3 g
 
 - **Havo:** randlijsten kiezen en een tegenvoorbeeld vinden (opdracht 1 en 2), de zin invullen en de foute ronde aanwijzen (opdracht 3a en 4). De redenering in 3b is invullen.
 - **Vwo:** schrijft de redenering zelf (3b), vindt de zin bij insertion sort (5) en onderscheidt in opdracht 7g tot en met 7i "het antwoord klopt als het stopt" van "het stopt altijd".
-- **Sneller klaar:** opdracht 6a en 6b op papier; 6c en 6d thuis op de computer.
+- **Sneller klaar:** opdracht 6a tot en met 6c op papier; 6d en 6e thuis op de computer.
 - **Meer steun nodig:** laat je rij 1 van opdracht 1 op het bord staan, en vul bij 3a ronde 1 samen in.
 
 ## Misconcepties

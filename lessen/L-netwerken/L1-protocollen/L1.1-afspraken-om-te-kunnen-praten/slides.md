@@ -121,6 +121,7 @@ build: words
 <!--
 ONTDEKKEN, de naam (0:13). Dit is wat ze net zelf deden: welke gegevens, in welke volgorde, met welke tekens ertussen. Dat is het formaat van een bericht.
 Ik schrijf "formaat" op het bord, naast hun afspraak.
+Wisbordvraag (controle 1a): "Is 'eerst de naam, dan de datum' een afspraak over het formaat, ja of nee?" Goed is ja. Wie nee zegt, denkt dat formaat over de gegevens zelf gaat: ik wijs terug naar ronde 2, waar de klas de vorm koos.
 -->
 
 ---
@@ -138,7 +139,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na het spel: de leerlingen hebben net zelf gemerkt dat zonder afspraak niets werkt.
+DOELEN (0:14 tot 0:15). De doelen komen na het spel: de leerlingen hebben net zelf gemerkt dat zonder afspraak niets werkt.
 Waarom dit ertoe doet: elke app die iets over internet doet, praat via zo'n afspraak. Wie de afspraak kan lezen, kan zien waarom iets misgaat, en weet wat een slim apparaat nodig heeft om met een ander apparaat te praten.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en in het exit-ticket (vraag 1), doel 2 bij controle 2 en 3 en in het exit-ticket (vraag 2), doel 3 bij controle 4 en in het exit-ticket (vraag 3).
@@ -164,7 +165,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: ook de volgorde van de berichten
 Vóór elke klik vraag ik de klas: "Wie is aan de beurt? Wat zegt hij?" De gele naam boven de lijn laat zien wie aan de beurt is. De klas voorspelt, dan klik ik. De klas let op de gele naam en op wat afwijkt van de voorspelling. Na klik 2 verklaart een leerling waarom de klant niet meteen BESTEL kan sturen.
 Klik 1 tot en met 4: de klant begint met HOI en zijn naam, de server zegt OK, de klant bestelt twee jam, de server noemt de prijs. Klik 5 en 6: DAG en DAG.
 Vraag na klik 2: "Wat zou er gebeuren als de klant meteen BESTEL stuurt, zonder HOI?" Laat een paar leerlingen antwoorden; dit is de opmaat naar controle 1.
-Wat hier bewust nog niet aan bod komt: wat er gebeurt als een bericht niet of dubbel aankomt (L1.3) en hoe het bericht zelf door het net gaat (L1.2).
+Wat hier nog niet aan bod komt: wat er gebeurt als een bericht niet of dubbel aankomt (L1.3) en hoe het bericht zelf door het net gaat (L1.2).
 -->
 
 ---
@@ -194,6 +195,7 @@ CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is B. Het bericht zelf is volledig in orde (BESTEL, een cijfer, een soort): het formaat klopt. Maar het komt voor HOI: de volgorde klopt niet.
 Wie A kiest, kijkt alleen naar de vorm van het bericht en niet naar het moment. Wie C kiest, haalt de twee door elkaar. Wie D kiest, ziet de fout niet. Ik ga terug naar slide 9 (klik 3) en vraag: wanneer komt het bericht eigenlijk binnen?
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "HOI" met het cijfer 5 erachter in plaats van een naam. Is dat een formaatfout of een volgordefout? Daarna ga ik verder.
+Wisbordvraag (controle 1b): "Is het protocol BESTEL een programma, ja of nee?" Goed is nee: een protocol is de afspraak, een programma volgt die afspraak.
 -->
 
 ---
@@ -231,7 +233,7 @@ class: cols-2-slide
 UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: je kunt een protocol lezen als een lijst regels, en een bericht of gesprek ertegen controleren. Dit blijft op het scherm bij het voordoen en bij de volgende controles.
 Ik loop het kort door: links wat er in een bericht staat, rechts in welke volgorde. De server antwoordt altijd op het bericht dat de klant net stuurde.
 Ik vraag: "In welke volgorde controleer je een bericht?" Wij gaan van boven naar beneden door de regels.
-Wat hier bewust niet aan bod komt: een programma dat dit doet (dat is werkblad opdracht 5).
+Wat hier niet aan bod komt: een programma dat dit doet (dat is werkblad opdracht 5).
 -->
 
 ---
@@ -325,7 +327,7 @@ UITLEG stap 4 (0:30 tot 0:32). Eén nieuw idee: echte protocollen zijn hetzelfde
 Bij elke klik komt één bericht erbij. Let op: hier begint de server (220). Dat is een andere volgorde dan bij BESTEL: elk protocol heeft zijn eigen volgorde.
 Bij klik 4 vraag ik de klas: "Welk formaat heeft het bericht van de klant?" Een opdracht in hoofdletters, een dubbele punt, dan het adres tussen punthaken. Het getal 250 betekent dat het goed ging; je ziet statuscodes zoals in E1.8.
 Bij klik 7 vraag ik: "Wat denk je dat de klant nu stuurt?" De tekst van de mail zelf (DATA) en daarna sluit hij af (QUIT).
-Wat hier bewust niet aan bod komt: de rest van SMTP, de onderdelen van een mailadres, en versleuteling (E2.2, L4).
+Wat hier niet aan bod komt: de rest van SMTP, de onderdelen van een mailadres, en versleuteling (E2.2, L4).
 -->
 
 ---
@@ -352,6 +354,7 @@ clicks: 1
 CONTROLE 4 (0:33 tot 0:34). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed is A. Wie B kiest, denkt dat het merk ertoe doet. Ik laat zien dat Chrome, Firefox en Safari met dezelfde servers praten. Wie C kiest, geeft de router een taak die hij niet heeft. Wie D kiest, denkt dat een computer kan toveren: raden werkte niet in ronde 1.
 Heeft minder dan 80% het goed, dan vraag ik: "Wat gebeurde er in ronde 2 toen iedereen dezelfde vorm had?" Zo leg ik de brug naar de standaard.
+Wisbordvraag (controle 4b): "Een bedrijf houdt zijn protocol geheim. Is dat een standaard, ja of nee?" Goed is nee: een standaard mag iedereen lezen en volgen.
 -->
 
 ---

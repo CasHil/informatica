@@ -12,7 +12,7 @@ layout: cover
 Eindopdracht: een netwerk ontwerpen en beveiligen
 
 <!--
-Les L4.3, de eindopdracht die het thema Netwerken afsluit. Vorige les: L4.2 (verdedigen). Dit is een practicumles: de tijdsverdeling wijkt af van het lesmodel (zie lesplan).
+Les L4.3, de eindopdracht die het thema Netwerken afsluit. Vorige les: L4.2 (verdedigen). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
 Klaarleggen: werkblad L4.3 met de vier scenariokaarten, wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, exit-tickets.
 -->
 
@@ -125,7 +125,7 @@ Het afspraken-deel: "Het advies lever je in op de afgesproken plek. Wie wat gema
 
 <!--
 RUBRIC (0:11 tot 0:13). Totaal 100. Elk onderdeel heeft vier niveaus (0 tot 3); op het werkblad staat wat niveau 2 betekent. Ik loop niet alles langs: "Kijk naar de drie zwaarste: maatregelen, ontwerp en dreigingsanalyse."
-Het cijfer is 1 + 9 × (punten : 100). Het volledige model staat in het antwoordenbestand.
+Het cijfer is 1 + 9 × (punten : 100). De volledige tabel met de niveaus staat in het lesplan, onder Beoordeling.
 -->
 
 ---
@@ -193,6 +193,7 @@ CONTROLE 2 (0:16 tot 0:17). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: B. Een restrisico is wat blijft nadat je de maatregel hebt genomen, en het hoort bij de maatregel.
 Wie A kiest, vergeet de grens. Wie C kiest, noemt een nadeel, geen restrisico. Wie D kiest, weet niet meer wat poort 22 was. Dan ga ik terug naar L4.2, slide 4.
 Heeft minder dan 80% het goed, dan doe ik slide 9, klik 4 en 5, nog eens samen en zegt een leerling het verschil tussen grens en restrisico.
+Wisbordvraag (controle 2b): "Is 'de maatregel kost veel' een grens, ja of nee?" Goed is nee: een grens is wat de maatregel niet tegenhoudt. Wie ja zegt, haalt grens en kosten door elkaar.
 -->
 
 ---

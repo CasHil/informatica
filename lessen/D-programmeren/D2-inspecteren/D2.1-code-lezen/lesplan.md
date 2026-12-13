@@ -128,8 +128,11 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | In welke volgorde komen de woorden op het scherm? | C (hallo, start, klaar) | 1 | Samen de regels aanwijzen: 8, 9, 5, 6, 2 |
+| 1b | 9 | Is de regel `def korting(prijs):` een onderdeel van het hoofdprogramma, ja of nee? | Nee | 1 | Slide 8, klik 1: een `def` slaat de functie alleen op |
 | 2 | 12 | Wat geeft `f([5, 5, 8])` terug? | B (1) | 2 | De tabel voor `[5, 5, 8]` samen op het bord |
+| 2b | 12 | Is de uitvoer van `f` raden op het oog sporen, ja of nee? | Nee | 2 | Zeg: sporen is elke ronde een regel in de tabel invullen |
 | 3 | 13 | Opdracht 2c: wat print het programma met `g`? | 2 | 2 | Ronde 4 tot en met 6 samen; opdracht 3 wordt voor iedereen de eerste |
+| 4b | 14 | `toon` print een bedrag en geeft niets terug. Staat bij "eruit" op zijn functiekaart een getal, ja of nee? | Nee | 1 | Slide 8, klik 3: wat de functie print, komt niet terug |
 | 4 | 14 | Wat doet de functie `g`? | D (telt de getallen lager dan het vorige) | 3 | Slide 11: per kolom hardop lezen wat hij doet |
 
 **Slide 13, 6 minuten: opdracht 2.**
@@ -142,6 +145,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1: A leest van boven naar beneden en voert de `def`-regels uit; B denkt dat functies vóór het hoofdprogramma draaien; D ziet de aanroep op regel 6 niet.
+- Moment 1b, ja: de leerling denkt dat elke regel zonder inspringen bij het hoofdprogramma hoort. Moment 2b, ja: de leerling denkt dat sporen hetzelfde is als de uitvoer snel nalezen. Moment 4b, ja: de leerling haalt print en return door elkaar.
 - Moment 2: C (2) leest `>` als "groter of gelijk"; D (3) telt de rondes; A (0) vergelijkt met het verkeerde vakje.
 - Moment 3: 0 vergelijkt elke `x` met het eerste getal (`p = x` staat buiten de `if`); 3 telt de stijgingen.
 - Moment 4: A herkent "het kleinste zoeken", dezelfde valkuil als het raadsel; B ziet niet dat `p` verandert; C vertelt de regels na ("Kun je er een naam van maken?").
@@ -203,4 +207,4 @@ Wie wil, schrijft eronder wat hij nog niet snapt. Wie bij vraag 2 52 had, telde 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Geen computers nodig. Alle code draait op Python 3 (nagelopen met 3.11, 3.13 en 3.15); de les laat geen foutmeldingen zien.
-- Slide 5 en 10 gebruiken het onderdeel `SpoorTabel` uit `components/` van deze les. Het beeld hangt alleen aan het kliknummer.
+- Slide 5 en 10 zijn animaties van de spoortabel. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.

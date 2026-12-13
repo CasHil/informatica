@@ -16,14 +16,16 @@ Stap 1 en 2 mogen samen één stap zijn. Wie de soort waarde vergeet, krijgt bij
 
 **a.** `CREATE TABLE klassen (klas TEXT PRIMARY KEY, mentor TEXT);`
 
-**b.**
+**b.** De computer meldt `no such column: Jansen`: tekst zonder aanhalingstekens leest hij als een kolomnaam. De werkende opdracht: `INSERT INTO klassen VALUES ('4H', 'Jansen');`. Veelgemaakte fout: de aanhalingstekens om `'4H'` weghalen in plaats van ze om Jansen te zetten.
+
+**c.**
 
 ```sql
 INSERT INTO klassen (klas, mentor) VALUES ('4H', 'Jansen');
 INSERT INTO klassen (klas, mentor) VALUES ('4V', 'De Wit');
 ```
 
-**c.** `klassen(klas TEXT (sleutel), mentor TEXT)  2 rijen`
+**d.** `klassen(klas TEXT (sleutel), mentor TEXT)  2 rijen`
 
 ## Opdracht 3
 

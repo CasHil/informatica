@@ -171,10 +171,11 @@ clicks: 1
 <Keuze :opties="['Allebei hetzelfde: beide geaccepteerd of beide afgewezen', 'abba hoort erbij, baba niet', 'Dat hangt van de lengte af', 'Dat weet je niet zonder de tekening']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17), doel 1. Ik lees voor: "Een automaat die je niet kent, eindigt na abb en na bab in dezelfde toestand. Nu leest hij na allebei nog een a: abba en baba." Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 1 en 1b (0:16 tot 0:17), doel 1. Ik lees voor: "Een automaat die je niet kent, eindigt na abb en na bab in dezelfde toestand. Nu leest hij na allebei nog een a: abba en baba." Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: A. Na abb en bab zit de automaat in dezelfde toestand. Vanaf daar leest hij a en komt in precies dezelfde volgende toestand. Hij heeft geen manier om te weten wat er voor de toestand was.
 Wie B kiest, geeft de automaat geheugen dat hij niet heeft: hij zou een verschil moeten kennen tussen de twee woorden. Wie C kiest, denkt aan geheugen over de lengte: ook dat zit alleen in de toestand. Wie D kiest, heeft de redenering nog niet: die klopt voor elke automaat, ook zonder tekening.
 Minder dan 80% goed: slide 8 nog eens, en een nieuw voorbeeld met de even-a-automaat: na ab en na ba zit hij in q1. Wat gebeurt er met aba en baa? (Beide in q0, beide geaccepteerd.)
+CONTROLE 1b (wisbordje): "De even-a-automaat staat in q0, na aa en na bb. Weet hij nog welk van de twee hij las? Ja of nee." Goed: nee. In q0 staat alleen dat het aantal a's even is; de weg ernaartoe is weg. Wie ja zegt, geeft de toestand een geheugen dat hij niet heeft.
 -->
 
 ---
@@ -204,10 +205,12 @@ clicks: 1
 <Keuze :opties="['Alle zes eindigen apart', 'Minstens twee eindigen samen', 'Er is er precies één in q0', 'Twee zijn in een eindtoestand']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes. De voorvoegsels zijn het lege woord, a, aa, aaa, aaaa en aaaaa.
+CONTROLE 2, 2b en 2c (0:23 tot 0:25), doel 2. Wisbordjes. De voorvoegsels zijn het lege woord, a, aa, aaa, aaaa en aaaaa.
 Goed: B. Zes voorvoegsels, vijf toestanden: minstens twee delen er een. Meer weten we niet.
 Wie A kiest, telt de toestanden niet. Wie C kiest, kent het begin van de rij: alleen het lege woord eindigt zeker in q0, de rest kan overal komen. Wie D kiest, mengt er een idee uit de tekening van de les doorheen: de eindtoestand speelt in dit argument geen rol.
 Minder dan 80% goed: nog een keer klik 4 van slide 10, nu met tel hardop: "vier voorvoegsels, drie toestanden".
+CONTROLE 2b (wisbordje): "Is de staart b een voorvoegsel van aaab? Ja of nee." Goed: nee. Een voorvoegsel is het begin, hier a, aa of aaa; b is het stuk dat erachter komt. Wie ja zegt, verwart begin en staart.
+CONTROLE 2c (wisbordje): "Vijf voorvoegsels, zes toestanden. Moeten er twee in dezelfde toestand eindigen? Ja of nee." Goed: nee. Er zijn genoeg toestanden voor elk voorvoegsel een eigen; het argument werkt alleen als er meer voorvoegsels zijn dan toestanden.
 -->
 
 ---

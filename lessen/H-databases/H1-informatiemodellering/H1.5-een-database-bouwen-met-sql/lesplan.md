@@ -99,12 +99,15 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke opdracht maakt de tabel `klassen`? | C | 1 | Slide 7: "naam, type. Naam, type." De klas zegt mee |
+| 1b | 8 | Mondeling: is `PRIMARY KEY` een type, ja of nee? En `TEXT`? | Nee, en ja | 1 | Slide 7: "Het type zegt welke soort waarde er in de kolom komt" |
 | 2 | 10 | Welke `INSERT` klopt voor `boeken`? | B | 2 | Slide 9: "drie kolommen, dus drie waarden" |
+| 2b | 10 | Mondeling: welke is een SQL-opdracht en welke een zoekopdracht: `INSERT INTO leden ...` en `SELECT * FROM leden;`? | `INSERT` is een SQL-opdracht, `SELECT` een zoekopdracht | 2 | Zeg: "Een SQL-opdracht zet iets in de database, een zoekopdracht vraagt er iets uit" |
 | 3 | 12 | Wat betekent `no such table: boeken`? | D | 2 | Slide 11, klik 1 en 3: "table" of "columns"? |
 | 4 | 15 | De query geeft 9 rijen in plaats van 10. Wat is mis? | B | 3 | Slide 14: een JOIN houdt alleen rijen met een partner |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja bij `PRIMARY KEY`: de leerling ziet een regel voor een type. Moment 2b, omgekeerd: de leerling denkt dat een zoekopdracht ook iets toevoegt.
 - Moment 1: A vergeet de komma, B vergeet `TABLE`, D zet het type vóór de naam.
 - Moment 2: A vergeet de aanhalingstekens, C geeft twee waarden voor drie kolommen, D vergeet `INTO`.
 - Moment 3: A leest "table" niet (een kolom geeft `no such column`). B haalt er de andere melding bij. C vergeet dat tekst zonder aanhalingstekens als kolomnaam gelezen wordt.
@@ -113,10 +116,10 @@ Wat een fout antwoord betekent:
 **Slide 16, 8 minuten: werkblad opdracht 2 en 3.**
 
 1. Iedereen start `bouw.py` (2 minuten). Wie al een `bieb.db` heeft, typt `nieuw`.
-2. Samen (2 minuten): typ `klassen` op het scherm en zeg mee; de klas typt mee. Daarna `tabellen`.
-3. Alleen (4 minuten): `CREATE TABLE leden` en de rijen 1 en 2, dan `@leden_rest.sql` en `tabellen`. Laat de handen opsteken van wie 5 rijen heeft.
+2. Samen (3 minuten): typ `klassen` op het scherm en zeg mee; de klas typt mee. Doe dan de foute `INSERT` van opdracht 2b: de klas voorspelt de melding op een wisbordje, jij typt hem, de klas herstelt hem. Daarna de rijen en `tabellen`.
+3. Alleen (3 minuten): `CREATE TABLE leden` en de rijen 1 en 2, dan `@leden_rest.sql` en `tabellen`. Laat de handen opsteken van wie 5 rijen heeft.
 
-Is na 4 minuten minder dan 80% klaar, maak dan opdracht 3 samen af en kort het zelfstandig werken in.
+Is na 3 minuten minder dan 80% klaar, maak dan opdracht 3 samen af en kort het zelfstandig werken in.
 
 ## Zelfstandig werken
 
@@ -178,8 +181,8 @@ Doel 3 controleer je bij moment 4 en opdracht 5. Na de les: vraag 1 goed … %, 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H1.5` vanuit `tooling/projects/informatica`). Slide 4, 11, 13 en 14 gebruiken `SqlSpoor`, dat alleen aan het kliknummer hangt. De tabellen in die stappen komen uit echt uitgevoerde SQL (`sql.ts`, niet met de hand aanpassen).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Slide 4, 11, 13 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. De tabellen en meldingen erin komen uit echt uitgevoerde SQL.
 - Per leerling één map met `bouw.py`, `leden_rest.sql`, `boeken_rest.sql` en `uitleningen_rijen.sql`, en Python 3.8 of nieuwer (bijvoorbeeld Thonny). De database blijft bewaard in `bieb.db`; `nieuw` begint opnieuw. Test `bouw.py` vooraf op één schoolcomputer: het moet "Typ SQL" tonen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Foutmeldingen: de tekst is die van SQLite 3.53. Een oudere versie zegt bij een `INSERT` zonder kolomlijst bijvoorbeeld "table leden has 3 columns but 2 values were supplied". Er staan geen Python-foutmeldingen in de les.

@@ -134,7 +134,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na de ontdekking: de klas heeft het idee net zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de klas heeft het idee net zelf gevonden.
 Per doel staat een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: een database met dubbele gegevens spreekt zichzelf vroeg of laat tegen. Wie goed normaliseert, hoeft nooit op meer dan één plek iets te wijzigen. Het is ook de controle op je eigen model uit H1.1 tot en met H1.3.
 -->
@@ -154,7 +154,7 @@ Hetzelfde feit staat op meer dan één plek. Dat geeft drie fouten:
 <!--
 UITLEG stap 1 (0:13 tot 0:14). Eén nieuw woord: redundantie. De drie fouten kennen ze al van opdracht 1 a, b en c: ik wijs terug naar de letters.
 Ik zeg erbij: "In het boek heet zo'n fout een anomalie. Daar vraag ik niet naar."
-Gegevens die bewust dubbel staan, komen hier niet aan bod (werkblad opdracht 7).
+Gegevens die met opzet dubbel staan, komen hier niet aan bod (werkblad opdracht 7).
 -->
 
 ---
@@ -179,6 +179,7 @@ Wie A kiest, denkt dat wissen alleen dat ene kaartje raakt. Dan ga ik terug naar
 Wie C kiest, haalt door elkaar wat dubbel staat (Zee, Aarts) en wat maar één keer staat (Wolk, Bos).
 Wie D kiest, telt kaartjes. Dat kan nog steeds (3 rijen).
 Heeft minder dan 80% het goed, dan doe ik nog een voorbeeld op het bord: rij 1 wissen. Wat weet je dan niet meer? (Niets: Zee staat er nog twee keer.)
+Controle 1b, mondeling: "In cijfers staat leerling_id = 3 bij vier cijfers. Is dat redundantie, ja of nee?" Goed: nee, want het gegeven over de leerling staat één keer in leerlingen. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -233,7 +234,7 @@ layout: default
 <!--
 UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: de test met "de ... van de ...". Een "ding" is wat je in H1.1 een entiteit noemde: elke tabel hoort bij één entiteit. Ik doe het voor met de uitleenlijst van slide 3:
 "Waar gaat één rij over? Over een uitlening. De datum van de uitlening: klinkt goed. De mentor van de uitlening? Dat klinkt gek. Het is de mentor van de klas. Dus: eigen tabel, met de klas als sleutel."
-Dit is bewust geen theorie van afhankelijkheden: dat staat in opdracht 6 voor vwo.
+Hier komt geen theorie van afhankelijkheden: die staat in opdracht 6 voor vwo.
 Twijfelt de klas bij de test (de klas van de uitlening?), dan zeg ik: de klas hoort bij het lid, niet bij de uitlening. Dus ook een eigen tabel.
 -->
 
@@ -291,7 +292,7 @@ Klik 4: "De pizza van de bestelling. Klinkt goed. Blijft."
 Klik 5: "De prijs van de bestelling? Nee, de prijs van de pizza. Margherita staat drie keer met 9. Hoort ook ergens anders."
 Klik 6: "Dus drie dingen: bestelling, klant, pizza. Elk een eigen tabel. De klant krijgt zijn adres, de pizza zijn prijs, en de bestelling houdt klant en pizza als verwijzing."
 Klik 7: "Nu controleer ik: kan ik bestelling 3 nog helemaal teruglezen? Noor, pizza Salami. Adres uit klanten: Kerkstraat 4. Prijs uit pizzas: 11. Niets verloren, niets dubbel."
-Bij klik 7 laat ik de klas de controle meezeggen. Ik gebruik hier bewust geen nummers als sleutel voor klant en pizza en geen klanten met dezelfde naam. Vooraf zeg ik: "Hier is elke naam maar één keer te vinden. In het echt kies je een nummer, zoals in H1.2." De bieb krijgt het nummer op slide 5.
+Bij klik 7 laat ik de klas de controle meezeggen. Ik gebruik hier geen nummers als sleutel voor klant en pizza en geen klanten met dezelfde naam. Vooraf zeg ik: "Hier is elke naam maar één keer te vinden. In het echt kies je een nummer, zoals in H1.2." De bieb krijgt het nummer op slide 5.
 -->
 
 ---
@@ -335,6 +336,7 @@ Goed: C. Het adres hoort bij de bezoeker, de datum bij het concert, en het kaart
 A: het adres staat nog bij het kaartje: dubbel bij een bezoeker met meer kaartjes. B: de datum en het concert hangen aan de bezoeker.
 D: elke kolom heeft een plek, maar het kaartje wijst nergens meer naar, dus een kaart weet niet meer van wie hij is. Ik wijs op de controle: kan ik kaart 3 nog helemaal teruglezen?
 Heeft minder dan 80% het goed, dan doe ik opdracht 3a en 3b eerst met de klas en kort ik het zelfstandig werken in.
+Controle 4b, mondeling: "Ik haal de kolom mentor uit de uitleenlijst, zodat hij niet dubbel staat. Is dat normaliseren, ja of nee?" Goed: nee, want dan ben ik de mentor kwijt. Normaliseren is knippen in tabellen waarin niets verloren gaat.
 -->
 
 ---

@@ -71,7 +71,7 @@ Had een deel van de klas op het exit-ticket van L1.1 alleen "een afspraak" gesch
 1. Slide 3, 3 minuten: "Dit pakketje gaat via router-thuis naar een server." Tweetallen maken de ontdekvragen a, b en c op het werkblad. Luister of ze regel 4 meetellen voor de router.
 2. Slide 4, 2 minuten: welke regels heeft router-thuis nodig? Goed is D (regel 1 en 2). Dit is een voorspelling, geen controle.
 3. Slide 5, 3 minuten: drie rijen, één per klik. Vraag: "Waarom is regel 1 telkens anders en regel 2 niet?" (Een router kent alleen zijn buren.)
-4. Slide 6, 1 minuut: "Elke regel hoort bij één laag en heet de kop van die laag." Zet op het bord: verbinding, internet, transport, toepassing.
+4. Slide 6, 1 minuut: "Elke regel hoort bij één laag en heet de kop van die laag." Zet op het bord: verbinding, internet, transport, toepassing. Vraag op het wisbordje: "Is regel 4, `GET /over.html`, een kop, ja of nee?" Goed: nee, het is het bericht zelf (controle 1a).
 
 **Slides 12 en 14.** Laat de klas eerst voorspellen. Wijs aan waar ze op moeten letten: welk programma oplicht (slide 12) en welke rij geel wordt (slide 14). Laat daarna een leerling uitleggen waarom de browser ook een poort heeft, of waarom de browser niets merkt van een kabel.
 
@@ -99,19 +99,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
+| 1a | 6 | Is regel 4, `GET /over.html`, een kop? (ja of nee) | Nee | 1 | Zeg: een kop is een regel van een laag; regel 4 is het bericht zelf |
 | 1 | 9 | De kop zegt Van en Aan, bijvoorbeeld 192.0.2.10. Welke laag? | C (internet) | 1 | Slide 8, klik 2 en 3: wijs de rij aan en lees "de kop bevat" voor |
+| 1b | 9 | Is een router een laag? (ja of nee) | Nee | 1 | Zeg: een laag is een taak. De laptop doet er vier, de router twee |
 | 2 | 11 | Wat is bij de server nog hetzelfde als bij Sam? | B (internet, transport en het bericht) | 2 | Slide 10, klik 1 en 2, met de vinger op de rij verbinding |
 | 3 | 13 | Welke kop kiest het programma? | D (transport) | 1 | Slide 12, klik 1 en 2: één adres, twee poorten |
+| 3b | 13 | Een stuk komt aan met poort 25. Krijgt het webprogramma het? (ja of nee) | Nee | 1 | Slide 12, klik 2: poort 25 is het mailprogramma |
 | 4 | 15 | Wat past een app aan voor een kabel? | A (niets, de lagen eronder regelen het) | 3 | Slide 14: welke rij is geel? |
 
 Wat een fout antwoord betekent:
 
+- Moment 1a, ja: ziet het bericht zelf ook als kop.
+- Moment 1b, ja: ziet een laag als apart apparaat.
 - Moment 1, A: verwart het adres van de buur met dat van de eindbestemming. B: ziet het adres als deel van het bericht. D: haalt adres en poort door elkaar.
 - Moment 2, A: ziet niet dat de kop verbinding nieuw is; ga terug naar slide 10, klik 2. C: denkt dat alleen het bericht blijft. D: denkt dat een router alles opnieuw maakt.
 - Moment 3, A: denkt dat het bericht het programma noemt. B: het adres kiest de computer, de poort het programma. C: denkt aan de poort van een kabel of USB.
+- Moment 3b, ja: denkt dat het adres of het bericht het programma kiest.
 - Moment 4, B: denkt dat de app de verbinding kent. C: haalt poort en verbinding door elkaar. D: ziet de lagen niet als losse delen.
 
-De begeleide inoefening zit in de uitleg. Jij doet slide 10 voor; bij controle 2 redeneert de klas samen welke kop gelijk blijft. Controle 3 is een nieuwe situatie die iedereen alleen doet, en daarna opdracht 1 aan het begin van het zelfstandig werken.
+Jij doet slide 10 voor; bij controle 2 redeneert de klas samen welke kop gelijk blijft. Controle 3 is een nieuwe situatie die iedereen alleen doet.
+
+**Slide 16, voor de timer start.** Doe regel 1 van opdracht 1a samen. Vraag: "Wat staat er in regel 1?" De klas zet de laag op het wisbordje (goed: verbinding). Geef alleen een vraag als hulp, geen antwoord. Daarna maakt iedereen opdracht 1 alleen.
 
 ## Zelfstandig werken
 
@@ -125,10 +133,10 @@ De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 
 | 2 | vastzetting | Een reis langs drie routers | in de les (4 min) | overslaan |
 | 3 | vastzetting | Poorten: welk programma krijgt welk stuk | in de les (3 min) | in de les (3 min) |
 | 4 | verdieping | Redeneren over de lagen | huiswerk, extra | in de les (5 min) |
-| 5 | synthese | Python: inpakken en uitpakken | huiswerk, a tot en met d | huiswerk, a tot en met f |
+| 5 | synthese | Python: inpakken en uitpakken | huiswerk, a tot en met e | huiswerk, a tot en met g |
 | 6 | verdieping | Het model met zeven lagen | extra | huiswerk (5 min) |
 
-Huiswerk: havo ongeveer 15 minuten (opdracht 5a tot en met 5d), vwo ongeveer 20 minuten (opdracht 5 en 6). Opdracht 5 gebruikt alleen dictionaries, functies, `for` en `range`.
+Huiswerk: havo ongeveer 20 minuten (opdracht 5a tot en met 5e), vwo ongeveer 25 minuten (opdracht 5 en 6). Opdracht 5 gebruikt alleen dictionaries, functies, `for` en `range`.
 
 Wie bij controle 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
@@ -147,8 +155,8 @@ Na de les: vraag 1 goed … %, volgorde fout … %. Vraag 2: kop verbinding … 
 
 ## Differentiatie havo/vwo
 
-- **Havo:** de lagen en koppen benoemen en volgen (opdracht 1 tot en met 3). Python (5a tot en met 5d) is huiswerk.
-- **Vwo:** redeneren over het ontwerp van de lagen (opdracht 4), de reis in Python nabouwen met een lus (5e en 5f) en het OSI-model vergelijken (6).
+- **Havo:** de lagen en koppen benoemen en volgen (opdracht 1 tot en met 3). Python (5a tot en met 5e) is huiswerk.
+- **Vwo:** redeneren over het ontwerp van de lagen (opdracht 4), de reis in Python nabouwen met een lus (5f en 5g) en het OSI-model vergelijken (6).
 - **Sneller klaar:** opdracht 5 of 6.
 - **Meer steun nodig:** opdracht 1 samen met de tabel; doe 1c eerst voor.
 
@@ -171,7 +179,7 @@ Na de les: vraag 1 goed … %, volgorde fout … %. Vraag 2: kop verbinding … 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling; bovenaan het ontdekken) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; bovenaan het ontdekken).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 5 (thuis).
 - De IP-adressen komen uit 192.0.2.0/24 en 198.51.100.0/24, die voor voorbeelden zijn gereserveerd (J. Arkko, M. Cotton & L. Vegoda (2010), RFC 5737, https://www.rfc-editor.org/rfc/rfc5737, geraadpleegd 2026-12-08).

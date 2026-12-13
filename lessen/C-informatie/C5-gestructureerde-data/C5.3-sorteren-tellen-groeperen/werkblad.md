@@ -94,16 +94,16 @@ ORDER BY ..................................;
 
 ........................................................................................................
 
-## Opdracht 3: zoekopdrachten schrijven
+## Opdracht 3: zoekopdrachten aanpassen en schrijven
 
-Schrijf bij elke vraag de hele zoekopdracht op. Schrijf ook je voorspelling op.
+Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en d). Schrijf ook je voorspelling op.
 
-| | Vraag | Jouw zoekopdracht | Voorspelling |
+| | Opdracht | Jouw zoekopdracht | Voorspelling |
 | --- | --- | --- | --- |
-| a | cijfer_id en cijfer van alle cijfers voor Engels (vak_id 2), het laagste cijfer bovenaan | | Hoeveel rijen? Welk cijfer_id staat bovenaan? |
-| b | Hoeveel cijfers heeft leerling 7? | | Welk getal? |
-| c | Hoeveel leerlingen zitten er in elke klas? | | Hoeveel rijen? |
-| d | Hoeveel cijfers staan er per leerling_id in de tabel cijfers? | | Hoeveel rijen? Staat Fenna (leerling_id 8) erbij? |
+| a | Pas `SELECT cijfer_id, cijfer FROM cijfers WHERE vak_id = 2;` aan: het laagste cijfer bovenaan | | Hoeveel rijen? Welk cijfer_id staat bovenaan? |
+| b | Pas `SELECT cijfer FROM cijfers WHERE leerling_id = 7;` aan: hoeveel cijfers heeft leerling 7? | | Welk getal? |
+| c | Schrijf zelf: hoeveel leerlingen zitten er in elke klas? | | Hoeveel rijen? |
+| d | Schrijf zelf: hoeveel cijfers staan er per leerling_id in de tabel cijfers? | | Hoeveel rijen? Staat Fenna (leerling_id 8) erbij? |
 
 ## Opdracht 4: uitvoeren en controleren
 

@@ -109,17 +109,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Sam raadt een wachtwoord en leest chats: wat maakt het strafbaar? | C (binnendringen zonder toestemming) | 1 | Slide 4, klik 5: versie 2 en 3 nog eens |
+| 1b | 7 | Noor ziet per toeval dat een site openstaat en meldt het. Is dat computervredebreuk? (ja of nee) | Nee | 1 | Zeg: er is niet binnengedrongen, en melden is geen opzet; slide 4, klik 5 |
 | 2 | 10 | Daans webwinkel verliest bestellingen: wat is waar? | B (kan moeten betalen, ook zonder opzet) | 2 | Vier vragen opnieuw: "En als er geen schade was?" |
+| 2b | 10 | Daan betaalt de bakker voor de verloren bestellingen. Is dat een straf van de staat? (ja of nee) | Nee | 2 | Herhaal: twee sporen, straf van de staat of schade vergoeden aan de ander |
 | 3 | 13 | Je ziet een gat in de clubsite: wat doe je? | D (melden, niets kopiëren) | 3 | De vier stappen: "Wat gaat er mis als je dit overslaat?" |
-| 4 | 14 | Opdracht 1: drie situaties | Zie de antwoorden | 1, 2, 3 | Maak opdracht 1 samen af op het bord |
+| 4 | 14 | Opdracht 1: drie situaties | a geen van beide, b allebei, c betalen | 1, 2, 3 | Maak opdracht 1 samen af op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: denkt dat schade nodig is. B: boos worden zegt niets over de wet. D: kopiëren maakt het erger, maar is niet de reden.
+- Moment 1b, ja: de leerling denkt dat zien of melden al binnendringen is.
+- Moment 2b, ja: de leerling denkt dat betalen een straf is.
 - Moment 2, A: verwart strafrecht met aansprakelijkheid. C: vergeet dat je ook buiten het strafrecht kunt moeten betalen. D: ook een fout zonder opzet kan geld kosten.
 - Moment 3, A: doet meer dan nodig. B: openbaar maken helpt misbruik. C: zelf testen doet wat een aanvaller doet.
 
-**Slide 14, 6 minuten: werkblad opdracht 1.** Tweetallen schrijven per situatie strafbaar, betalen, allebei of geen van beide, met een reden. Twee tweetallen lezen voor; de klas controleert de reden op toestemming, opzet en schade.
+**Slide 14, 6 minuten: werkblad opdracht 1.** Tweetallen schrijven per situatie strafbaar, betalen, allebei of geen van beide, met een reden. Help wie vastloopt met een vraag: "Wat weet je nu al over toestemming, opzet en schade?" Twee tweetallen lezen voor; de klas controleert de reden op toestemming, opzet en schade.
 
 ## Zelfstandig werken
 
@@ -174,7 +178,7 @@ Na de les: vraag 1 goed … %. Vraag 2 alle vier … %, drie … %, minder … %
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, losse blaadjes voor slide 4, briefjes voor het exit-ticket.
-- Slide 4 gebruikt het onderdeel `VierVersies`. Vooruit, terug en springen geven hetzelfde beeld.
+- Slide 4 is een animatie met vier versies van dezelfde handeling (dient doel 1). Bedien hem in het venster dat de klas ziet.
 - Geen computer in de les; opdracht 6 is huiswerk op de computer.
 - Bronnen, stand 7 december 2026. Dit is geen juridisch advies; de les geeft hoofdregels.
   - Wetboek van Strafrecht, wetten.overheid.nl (BWBR0001854): artikel 138ab (computervredebreuk: wie opzettelijk en wederrechtelijk binnendringt in een geautomatiseerd werk). De tekst van lid 1 is bevestigd via de pagina van het Openbaar Ministerie (om.nl, wetsartikel computervredebreuk). Artikel 138b (belemmeren van gegevensverkeer) komt uit L4.1. Artikel 350a gaat over gegevens vernielen of onbruikbaar maken en artikel 326 over oplichting (bij een nepbericht om wachtwoorden te verzamelen) (bron: Wetboek van Strafrecht, art. 350a en 326, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-07). De les noemt ze alleen in de sprekersnotities, nooit op een slide.

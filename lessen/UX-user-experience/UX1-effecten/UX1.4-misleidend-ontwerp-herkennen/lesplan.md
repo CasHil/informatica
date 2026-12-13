@@ -78,6 +78,8 @@ Vaste woorden: **misleidend ontwerp** (in het Engels dark pattern), **de drie vr
 
 **Slide 13 en 15, 3 minuten.** Een echte deadline is informatie: het klopt en je kunt nee zeggen. Noem daarna artikel 25 als feit, met twee beperkingen: het gaat om onlineplatforms, en kleine bedrijven zijn uitgezonderd. De wet noemt geen lijst met patronen; daarom zijn de drie vragen nuttig.
 
+Laat de klas de regel meteen toepassen op een wisbordje: "Een webwinkel met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25, ja of nee?" Goed: nee. Zeg erbij dat de klok wel misleidend blijft; alleen deze wet geldt er niet voor. Antwoordt iemand ja, vraag dan: "Voor wie geldt artikel 25?"
+
 ## Voordoen (hardop denken)
 
 **Slide 8, 4 minuten.** Hotel Duinroos op de site Reisbeer. Vraag eerst een halve minuut: "Wat doet dit scherm met jou?" (Haast.) Klik daarna per denkstap.
@@ -111,17 +113,19 @@ Wat foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 14 minuten.** Begin pas als controle 2, 3 en 4 goed gingen. Anders doe je eerst opdracht 1A en 1B klassikaal.
+**Slide 16, 14 minuten.** Begin pas als controle 2, 3 en 4 goed gingen. Anders doe je eerst ook opdracht 1B klassikaal.
 
-Zeg:
+**Wij doen: opdracht 1A, 2 minuten.** Lees Pluspost voor. Stel de drie vragen één voor één; iedereen schrijft het antwoord op een wisbordje en de klas vergelijkt. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Goed: de app wil dat je je aanmeldt, jij wilt zonder schuldgevoel nee kunnen zeggen, het ontwerp duwt (de weigerknop beschaamt je), soort druk. De klas vult 1A daarna in op het werkblad.
 
-1. "Havo maakt opdracht 1, 2 en daarna 3. Vwo maakt opdracht 1, 2 en 4. Begin met 1A en 1B."
+Zeg dan:
+
+1. "Havo maakt opdracht 1, 2 en daarna 3. Vwo maakt opdracht 1, 2 en 4. Begin met 1B."
 2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
 3. "Klaar? Doe opdracht 5."
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 1 | Vier schermen testen | in de les | in de les, ook de tweede soort bij D | 6 (vwo 5) |
+| 1 | Vier schermen testen (A samen) | in de les | in de les, ook de tweede soort bij D | 6 (vwo 5) |
 | 2 | Eerlijk of misleidend: E en F | in de les | in de les, ook G | 4 (vwo 5) |
 | 3 | Het opzeggen bij Sportvos eerlijk maken | beginnen, rest thuis | thuis | 3 (vwo 0) |
 | 4 | Artikel 25 toepassen | overslaan | beginnen, rest thuis | vwo 3 |
@@ -170,8 +174,8 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX1.4` vanuit `tooling/projects/informatica`). Slide 4, 8 en 10 hangen alleen af van het kliknummer.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 4, 8 en 10 zijn animaties: elke klik is één stap.
+- Het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. Vergelijkbare patronen komen in echte apps voor; noem in de les geen merken als voorbeeld van misleiding.
 - Bron voor slide 15: Verordening (EU) 2022/2065 (Digital Services Act), artikel 25. Lid 1 verbiedt onlineplatforms om interfaces zo te ontwerpen dat ze gebruikers misleiden of manipuleren, of hun vrije en geïnformeerde keuze wezenlijk verstoren. Lid 2 sluit praktijken uit die al onder richtlijn 2005/29/EG of de AVG vallen; lid 3 onder c noemt opzeggen dat moeilijker is dan afnemen. Artikel 19 zondert micro- en kleine ondernemingen uit; de verordening geldt voor alle platforms vanaf 17 februari 2024 (artikel 93). In Nederland is de ACM de digitaledienstencoördinator, met de Uitvoeringswet vanaf 4 februari 2025 (Rijksoverheid, 3 februari 2025; https://streamlex.eu/articles/dsa-en-art-19/, geraadpleegd 2026-12-08). Over Nederlandse regels voor abonnementen zeg je in de les niets.

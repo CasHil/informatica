@@ -135,7 +135,15 @@ Wat een fout antwoord betekent:
 | 4 | Per invalshoek een feit met bron en jaar | huiswerk | huiswerk | havo 20, vwo 25 minuten |
 | 5 | Model en werkelijkheid | extra, alleen 5a | extra | 5 minuten |
 
-**Mijlpaal 1 aftekenen.** Loop rond en teken af als opdracht 3 af is. Stel één vraag: "Waarom deze kant?" De checklist staat in de antwoorden. Wie vastzit, begint met "Ik vind dat … omdat …". Vraag bij 3d: "Hoe kan een ander jouw reden nakijken?"
+**Mijlpaal 1 aftekenen.** Loop rond en teken af als alle vijf kloppen:
+
+1. Er is een stelling gekozen, met voor of tegen.
+2. Het aantal invalshoeken klopt (havo drie, vwo vier), elk is maatschappij, recht, privacy of cultuur.
+3. De kernvraag beantwoord je met het standpunt, niet alleen met ja of nee. Goed: "Maken aanbevelingen onze smaak armer, of vergroten ze juist de keus?" Niet goed: "Wat zijn aanbevelingen?"
+4. De bewering heeft een "want" dat een ander kan nakijken.
+5. De leerling zegt in één zin waarom voor of tegen.
+
+Stel één vraag: "Waarom deze kant?" Wie vastzit, begint met "Ik vind dat … omdat …". Een "want" dat alleen de mening herhaalt ("want het is slecht") krijgt de vraag: "Hoe kan een ander jouw reden nakijken?"
 
 ## Afsluiting (exit-ticket)
 
@@ -176,9 +184,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met de checklist voor mijlpaal 1.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst om mijlpaal 1 af te tekenen.
-- Slide 5 (`Hitlijst`) is interactief: bedien hem in het venster dat de klas ziet. Dezelfde wereld geeft altijd hetzelfde beeld. Slide 10 (`Lus`) hangt aan het kliknummer; slide 15 (`Planning`) staat stil.
+- Slide 5 (de hitlijst) is interactief en dient doel 2: bedien hem in het venster dat de klas ziet. Dezelfde wereld geeft altijd hetzelfde beeld. Slide 10 (de lus) bedien je met klikken; slide 15 (de route van de eindopdracht) staat stil.
 - Geen computer nodig.
 - **Bronnen en feiten** (alles hieronder is gecontroleerd tegen de bron, geraadpleegd 2026-12-07):
   - het model "populair wordt populairder": Matthew Salganik, Peter Dodds en Duncan Watts, "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market", Science 311 (2006), het zogeheten MusicLab-experiment (ruim 14.000 deelnemers, 48 onbekende nummers, gescheiden werelden) (bron: Salganik, Dodds en Watts (2006), Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market, Science 311(5762), pp. 854–856, https://doi.org/10.1126/science.1121066, geraadpleegd 2026-12-07);

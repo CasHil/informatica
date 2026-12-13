@@ -94,7 +94,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na de ontdekking: de klas heeft het idee dan zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de klas heeft het idee dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: zonder overerving kopieer je code en moet je elke verbetering op meerdere plekken doen. Met overerving kan een programma met allerlei soorten dingen werken zonder te weten welke soort het voor zich heeft. In J1.7 zie je wat dat oplevert.
 -->
@@ -308,7 +308,7 @@ Wat staat er op het scherm? Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:38). Werkblad opdracht 1. Een Bonusrekening krijgt bij elke storting 10 procent erbij, naar beneden afgerond op een heel getal (bedrag // 10).
-Ik doe 1a op het bord: de kop. "Een Bonusrekening is een Rekening: class Bonusrekening(Rekening)." We doen 1b in tweetallen: wat moet er op de puntjes? self.saldo + bedrag + bedrag // 10. Jij doet 1c: voorspellen. Eerst op het wisbordje, daarna klik ik: 133 (100 + 30 + 3).
+Ik doe 1a op het bord: de kop. "Een Bonusrekening is een Rekening: class Bonusrekening(Rekening)." We doen 1b in tweetallen: wat moet er op de puntjes? self.saldo + bedrag + bedrag // 10. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet 1c: voorspellen. Eerst op het wisbordje, daarna klik ik: 133 (100 + 30 + 3).
 Wie 130 schrijft, ziet niet dat de eigen storten van de subklasse wint. Wie 100 schrijft, ziet de storting niet. Wie 163 schrijft, telt de 10 procent van 100 in plaats van van 30.
 Heeft minder dan 80% het goed, dan maken we 1b samen af op het bord en kort ik het zelfstandig werken in.
 -->

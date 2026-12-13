@@ -43,7 +43,7 @@ def aantal(lijst):
 
 **b.** Vul het tweede stuk in. Tip: wat telt dit kader zelf mee, en wat vraag je door?
 
-**c.** Speel `aantal([7, 7, 7])` na. Vul eerst de vragen in van boven naar beneden, dan de antwoorden van onder naar boven.
+**c.** Wat geeft `aantal([7, 7, 7])`? Schrijf eerst je voorspelling op. Speel de aanroep daarna na: vul eerst de vragen in van boven naar beneden, dan de antwoorden van onder naar boven.
 
 | aanroep | is de lijst leeg? | wat is de rest? | antwoord van de buur | geeft terug |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ def aantal(lijst):
 | `aantal([7])` | | | | |
 | `aantal([])` | | | | |
 
-Wat geeft `aantal([7, 7, 7])`? ........
+Klopte je voorspelling? Het antwoord is: ........
 
 ## Opdracht 2: speel som en product na
 

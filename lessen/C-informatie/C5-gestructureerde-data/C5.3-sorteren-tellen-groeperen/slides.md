@@ -110,7 +110,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking.
+DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: bijna elke vraag in een bedrijf is een hoeveel-vraag: hoeveel bestellingen, hoeveel bezoekers, welke het meest. Dat is sorteren, tellen en groeperen.
 Per doel een werkwoord en hoe je het laat zien: sorteren door de zoekopdracht te schrijven en de bovenste rij te noemen, tellen door het getal en het aantal resultaatrijen te noemen, groeperen door te zeggen hoeveel resultaatrijen er komen.
 Doel 1 wordt gecontroleerd bij controle 1 en 4. Doel 2 bij controle 2 en in het exit-ticket. Doel 3 bij controle 3 en in het exit-ticket.
@@ -163,6 +163,7 @@ CONTROLE 1 (0:14 tot 0:16). Doel 1. Tabel cijfers op het werkblad: de cijfers va
 Goed: D (4.0). Zonder DESC is de volgorde oplopend, dus het laagste cijfer staat bovenaan.
 Wie A kiest, denkt dat de standaard aflopend is (hoogste eerst). Wie B kiest, ziet geen sortering: de leerling neemt het eerste cijfer uit de tabel (7.0). Wie C kiest, pakt een cijfer uit het midden van de rij.
 Heeft minder dan 80% het goed, laat dan slide 7 klik 1 en 2 nog eens zien en laat de leerlingen de zes cijfers zelf op volgorde schrijven.
+CONTROLE 1b op het wisbordje: "Haalt ORDER BY rijen uit het resultaat, ja of nee?" Goed: nee, ORDER BY zet alleen in een volgorde en WHERE kiest de rijen. Wie ja zegt, verwart sorteren met filteren.
 -->
 
 ---
@@ -262,6 +263,7 @@ CONTROLE 3 (0:22 tot 0:24). Doel 3. Tabel leerlingen op het werkblad: vier leerl
 Goed: C (2): één rij per klas: 4H met 4 en 4V met 4.
 Wie A kiest, denkt dat GROUP BY alle rijen laat staan (8). Wie B kiest, neemt het aantal per groep voor het aantal rijen. Wie D kiest, ziet de telling als totaal.
 Heeft minder dan 80% het goed, laat dan slide 11 klik 3 nog eens zien en laat per klas de leerlingen noemen die in de groep zitten.
+CONTROLE 3b op het wisbordje: "Komt bij GROUP BY vak_id ook vak 4 voor, dat geen cijfers heeft, ja of nee?" Goed: nee, zonder rijen is er geen groep. Wie ja zegt, denkt dat elke waarde een groep krijgt.
 -->
 
 ---
@@ -321,7 +323,7 @@ const stappen = [
 <!--
 BEGELEIDE INOEFENING, wij doen (0:29 tot 0:32). Werkblad opdracht 2a. De klas zegt, ik klik.
 Klik 1: "Welke tabel?" Klik 2: "Per welke kolom?" Klik 3: "Wat willen we zien?" De klas zegt de volgorde: SELECT, FROM, GROUP BY, ORDER BY.
-Vraag bij het resultaat: "Hoeveel groepen? Hoeveel leerlingen samen?" 3 groepen, 8 leerlingen: 2 + 3 + 3.
+Help wie twijfelt met een vraag: "Wat weet je nu al?" Vraag bij het resultaat: "Hoeveel groepen? Hoeveel leerlingen samen?" 3 groepen, 8 leerlingen: 2 + 3 + 3.
 Ik laat een leerling het woord ORDER BY woonplaats uitleggen: alfabetisch, dus Bunnik, Utrecht, Zeist.
 -->
 

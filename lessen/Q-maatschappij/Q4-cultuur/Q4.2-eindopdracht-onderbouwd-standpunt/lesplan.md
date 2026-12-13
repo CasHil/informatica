@@ -12,18 +12,20 @@
 | **Volgende les** | geen vaste volgende les in het thema |
 | **Voorkennis** | het dossier uit Q4.1 (stelling gekozen, invalshoeken, kernvraag, één bewering: mijlpaal 1; per invalshoek een feit met bron en jaar: mijlpaal 2); de vier invalshoeken uit Q1 tot en met Q4 (zie hieronder); een conclusie in drie delen ([Q3.2](../../Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel/lesplan.md)); een maatregel met zijn gat ([Q3.1](../../Q3-privacy/Q3.1-privacy-beschermen/lesplan.md)); drie vragen bij een effect op cultuur ([Q4.1](../Q4.1-kunst-muziek-en-games/lesplan.md)) |
 
-**Voor de les.** Dit is de laatste les van thema Q. Elke leerling heeft het werkblad van Q4.1 bij zich, met mijlpaal 1 afgetekend en het huiswerk (opdracht 4: per invalshoek een feit met bron en jaar). Beslis vóór de les welke AI-hulp mag (optie A of B in de [antwoorden](antwoorden.md)) en wat de inleverdag is. Geen computers nodig.
+**Voor de les.** Dit is de laatste les van thema Q. Elke leerling heeft het werkblad van Q4.1 bij zich, met mijlpaal 1 afgetekend en het huiswerk (opdracht 4: per invalshoek een feit met bron en jaar). Beslis vóór de les welke AI-hulp mag (optie A of B, zie "Eigen werk en AI-hulp" onder Zelfstandig werken) en wat de inleverdag is. Geen computers nodig.
 
 **Afwijkende tijdsverdeling.** Er komt maar één nieuw idee bij: een standpunt heeft vijf delen, elk met één vraag. De rest van de les is schrijven en aftekenen. Het voordoen op slide 7 en de drie wisbordvragen vervangen de begeleide inoefening.
 
 **De vier invalshoeken.** Onderdeel 2 van de rubric vraagt dat elk argument de vraag van zijn invalshoek beantwoordt. Die vragen staan in het tweede kader van het werkblad.
 
-| Invalshoek | Vraag van die invalshoek | Les |
-| --- | --- | --- |
-| Maatschappij (Q1) | Wie wint en wie verliest? Wat is het vervolgeffect ("dus")? | Q1.1, Q1.4 |
-| Recht (Q2) | Wat mag, is er toestemming, wie betaalt schade? | Q2.1, Q2.2 |
-| Privacy (Q3) | Welk gegeven, welke maatregel, wat is het gat? | Q3.1, Q3.2 |
-| Cultuur (Q4) | Wat komt erbij, wat verdwijnt, voor wie? | Q4.1 |
+| Invalshoek | Vraag van die invalshoek | Af (niveau 3) | Les |
+| --- | --- | --- | --- |
+| Maatschappij (Q1) | Wie wint en wie verliest? Wat is het vervolgeffect ("dus")? | Keten met "dus" tot een vervolgeffect, ook voor wie de techniek niet gebruikt | Q1.1, Q1.4 |
+| Recht (Q2) | Wat mag, is er toestemming, wie betaalt schade? | Toestemming van wie, onder welke voorwaarde; bij schade de vier vragen | Q2.1, Q2.2 |
+| Privacy (Q3) | Welk gegeven, welke maatregel, wat is het gat? | Maatregel met soort, wat hij tegenhoudt en het gat | Q3.1, Q3.2 |
+| Cultuur (Q4) | Wat komt erbij, wat verdwijnt, voor wie? | Wat erbij komt, wat verdwijnt én voor wie | Q4.1 |
+
+Een argument zonder de vraag van zijn invalshoek ("recht: dat is gewoon niet eerlijk") blijft op niveau 1, ook met een reden.
 
 **Beoordeling.** Zeven onderdelen, elk een niveau van 0 tot en met 3. Punten per onderdeel = weging x niveau : 3; cijfer = 1 + 9 x (punten : 100). Overal niveau 2 geeft een 7,0, en de grens voor een 5,5 ligt bij 50 punten.
 
@@ -37,7 +39,7 @@
 | 6 | Conclusie met zekerheid | Q3 | 10 |
 | 7 | Taal, opbouw en logboek | alle | 10 |
 
-Het volledige model, een uitgewerkt standpunt, de checklist voor de mijlpalen en de handleiding voor het gesprek staan in de [antwoorden](antwoorden.md). Het PTA van de school bepaalt of het cijfer formatief of summatief is en hoe zwaar het telt.
+De niveaus per onderdeel staan achterop het werkblad; niveau 0 betekent dat het onderdeel ontbreekt. Rekenvoorbeeld: niveau 2, 3, 2, 1, 2, 2 en 3 geven 6,7 + 25 + 13,3 + 5 + 6,7 + 6,7 + 10 = 73,4 punten, dus een 7,6. Het PTA van de school bepaalt of het cijfer formatief of summatief is en hoe zwaar het telt.
 
 **Planning en aftekenen.**
 
@@ -70,7 +72,7 @@ De doelen komen op slide 5, nadat de klas zelf heeft gevonden waarom standpunt B
 | 0:09 | Uitleg en voordoen | 6 en 7 | Vijf delen; één argument hardop | Zegt de volgende zin mee |
 | 0:15 | Controle 1 en 2 | 8 en 9 | Wat ontbreekt, wat is een feit | Schrijft een letter op |
 | 0:17 | Uitleg: beoordeling | 10 en 11 | Rubric en eigen werk, noemt de AI-keuze | Luistert, stelt vragen |
-| 0:20 | Zelfstandig werken 1 | 12 | Tekent mijlpaal 2 af | Opdracht 1 |
+| 0:20 | Zelfstandig werken 1 | 12 | Doet één argument samen, tekent mijlpaal 2 af | Schrijft mee op het wisbordje, dan opdracht 1 |
 | 0:31 | Controle 3 | 13 | Welk niveau? | Schrijft een letter op |
 | 0:32 | Collegiale check | 14 | Loopt rond | Opdracht 2 |
 | 0:36 | Zelfstandig werken 2 | 15 | Tekent af, stelt vragen | Opdracht 3 en 4 |
@@ -127,18 +129,23 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Drie argumenten, geen tegenargument: wat ontbreekt? | B (tegenargument en weerwoord) | 1 | Slide 6 opnieuw; laat de klas een weerwoord schrijven op een tegenargument van een leerling |
+| 1b | 8 | "Gamen is slecht." Is dat een argument? (ja of nee) | Nee | 1 | Zeg: een argument heeft een reden ("want") en een feit; slide 7 |
 | 2 | 9 | Welke zin is een feit dat een lezer kan nakijken? | D (de AVG, met datum en bron) | 2 | Vraag bij elke zin: "Waar kan ik dit nakijken, en uit welk jaar is het?" |
 | 3 | 13 | "Ik ben er zeker van, want iedereen vindt dat." Welk niveau? | B (niveau 1) | 3 | Lees samen niveau 1 en 2 van onderdeel 6 |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling denkt dat een stellige zin een argument is.
 - Moment 1, A of D: denkt aan de vorm. C: denkt dat meer meningen overtuigen.
 - Moment 2, A: "iedereen" is geen bron. B: "onderzoek" zonder welk of wanneer. C: een mening.
 - Moment 3, A: denkt dat zekerheid zonder reden niets waard is. C of D: vindt "zeker" genoeg.
 
 ## Zelfstandig werken
 
-**Slide 12, 11 minuten: opdracht 1.** Begin pas als controle 1 en 2 goed gingen; laat anders eerst de vijf delen zien met een eigen voorbeeld op het bord. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik." Loop intussen rond, teken mijlpaal 2 af en stel één vraag per leerling: "Welk feit hoort bij dit argument, en uit welk jaar is het?" Begin bij wie mijlpaal 1 laat had. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4.
+**Slide 12, 11 minuten: opdracht 1.** Begin pas als controle 1 en 2 goed gingen; laat anders eerst de vijf delen zien met een eigen voorbeeld op het bord.
+
+1. Doe twee minuten samen, bij de stelling over gamen in de pauze (slide 3): de klas schrijft op een wisbordje een tweede argument bij invalshoek recht, eerst de bewering met een reden ("…, want …"), dan een feit dat een ander kan nakijken. Help met een vraag: "Wat weet je nu al?"
+2. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik." Loop intussen rond, teken mijlpaal 2 af en stel één vraag per leerling: "Welk feit hoort bij dit argument, en uit welk jaar is het?" Begin bij wie mijlpaal 1 laat had. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4.
 
 **Slide 14, 4 minuten: opdracht 2.** Tweetallen wisselen hun werkblad. Een tip als "mooi" is geen tip: vraag "Wat mist er precies?"
 
@@ -154,6 +161,29 @@ Wat een fout antwoord betekent:
 | 4 | Logboek | ja | ja | 2 minuten |
 
 Wat niet af is, maakt de leerling thuis af: ongeveer 20 minuten (havo) of 30 minuten (vwo).
+
+### Mijlpalen aftekenen
+
+- **Mijlpaal 2** (ongeveer 30 seconden per leerling, tijdens het schrijven): staat er per invalshoek een feit met bron en jaar? Staat wat onzeker is als "nakijken:" erbij? Bestaat elke bron echt? Vraag: "Waar vond je dit, en kan een ander het ook vinden?"
+- **Mijlpaal 3** (bij het inleveren): staan alle vijf de delen erin met minstens een zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Wie niet af is, schrijft thuis door en vult mijlpaal 3 bij het inleveren aan.
+
+### Eigen werk en AI-hulp
+
+Drie regels voor iedereen, ze staan op slide 11: het standpunt en de zinnen zijn van de leerling; hulp staat in het logboek (wie of wat hielp, wat is overgenomen); wie een zin niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer voor dat onderdeel. Kies vóór de les één optie voor AI-hulp en noem die bij slide 11:
+
+- **Optie A: geen AI voor het schrijven.** AI mag geen zinnen schrijven. Het mag wel een bron zoeken, als de leerling de bron zelf opent en nakijkt. Dat staat in het logboek.
+- **Optie B: AI als sparringpartner.** AI mag een standpunt tegenspreken (om een tegenargument te vinden) en een zin nakijken op taal. De argumenten, de feiten en de conclusie komen van de leerling. Elke vraag aan het programma staat in het logboek.
+
+De rubric beoordeelt wat de leerling kan uitleggen en nakijken, niet hoeveel tekst er staat. Genoteerde hulp is minder erg dan verzwegen hulp.
+
+### Het gesprek (2 tot 3 minuten per leerling)
+
+1. "Lees je tweede argument voor en leg het in eigen woorden uit."
+2. "Waar kan ik het feit nakijken?" De leerling laat bron en jaar zien.
+3. "Wat is het sterkste tegenargument dat je niet hebt opgenomen?"
+4. "Welke zin heb je met hulp geschreven, en hoe zou je hem nu anders zeggen?"
+
+Kan de leerling vraag 1 en 2 goed uitleggen, dan is het eigen werk. Lukt dat niet, dan volgt een korte herkansing van dat onderdeel (een nieuw argument uit het dossier schrijven), met het niveau dat de nieuwe versie waard is. Een gesprek is geen straf. Schrijf kort op wat is besproken.
 
 ## Afsluiting (exit-ticket)
 
@@ -173,7 +203,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 - **Havo:** drie argumenten uit drie invalshoeken, een tegenargument met weerwoord, een maatregel met soort en gat, en een conclusie met zekerheid. Ongeveer 300 tot 400 woorden.
 - **Vwo:** vier argumenten uit vier invalshoeken, een feit bij het weerwoord, een onderzoeksplan bij de maatregel (opdracht 3b) en in de conclusie wat hij nog wil weten. Ongeveer 450 tot 550 woorden.
 - **Sneller klaar:** loop de rubric door en stuur één onderdeel een niveau omhoog. Havo: schrijf een tweede tegenargument.
-- **Meer steun nodig:** laat het uitgewerkte standpunt uit de antwoorden zien en wijs de zinsbeginnen op het werkblad aan.
+- **Meer steun nodig:** laat standpunt B (slide 4) en het argument van slide 7 nog eens zien, en wijs de zinsbeginnen op het werkblad aan.
 
 ## Misconcepties
 
@@ -196,9 +226,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de rubric achterop) en de [antwoorden](antwoorden.md), met het volledige beoordelingsmodel, een uitgewerkt standpunt, de checklist voor mijlpaal 2 en 3, de twee opties voor AI-hulp en de handleiding voor het gesprek.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de rubric achterop.
 - Het werkblad van Q4.1 van elke leerling (mijlpaal 1 en 2).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst om af te tekenen. Geen computers.
-- Slide 4 (`Standpunt`), slide 10 (`Beoordeling`) en slide 16 (`Planning`) hangen alleen aan het kliknummer. `Planning` is een kopie van die in Q4.1, met een andere stand.
-- Het beoordelingsmodel volgt dat van D1.25, O3.3 en UX2.5 en is geen vaste norm. Eindtermen: zie curriculum.md (thema Q, Q1 tot en met Q4).
+- Slide 4 (twee standpunten naast elkaar, dient doel 2), slide 10 (de rubric) en slide 16 (de planning van de eindopdracht) bedien je met klikken. Slide 4 bedien je in het venster dat de klas ziet.
+- Het beoordelingsmodel volgt dat van D1.25, O3.3 en UX2.5 en is geen vaste norm. Eindtermen: thema Q, Q1 tot en met Q4 van het examenprogramma.
 - **Bronnen:** de AVG (Verordening (EU) 2016/679) is van toepassing sinds 25 mei 2018 (bron: Verordening (EU) 2016/679, art. 99 lid 2, https://eur-lex.europa.eu/eli/reg/2016/679/oj, geraadpleegd 2026-12-07); het staat ook in F3.2. Het Berkenlaan College, de enquête van 2025 en "1 op 5 spelers" zijn een voorbeeld voor het schrijven, geen gegevens.

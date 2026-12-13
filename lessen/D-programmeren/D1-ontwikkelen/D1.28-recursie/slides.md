@@ -132,7 +132,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na het spel: de klas heeft het idee dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: veel dingen bevatten een kleinere versie van zichzelf. Een map met mappen erin, een reactie op een reactie, een doos in een doos. Met een lus alleen kom je daar niet doorheen. En wie recursie kan naspelen, snapt de stapel kaders echt.
 -->
@@ -197,6 +197,7 @@ Goed is C: de kaders met n is 4, 3, 2 en 1. Pas bij n is 1 komt er een antwoord 
 Wie A kiest, denkt dat een functie die zichzelf aanroept zijn eigen kader opnieuw gebruikt. Wie B kiest, heeft het aantal van de vorige slide onthouden. Wie D kiest, geeft de uitkomst in plaats van het aantal kaders.
 Vervolgvraag, mondeling: "En wat geeft blokjes(4)?" 10.
 Minder dan 80% goed: terug naar de vorige slide, klik 4 tot en met 6, en de stapel voor blokjes(4) samen op het bord tekenen.
+CONTROLE 1b, wisbordje: "plus_kwadraat roept kwadraat aan. Is plus_kwadraat een recursieve functie, ja of nee?" (nee: hij roept een andere functie aan, niet zichzelf).
 -->
 
 ---
@@ -284,6 +285,7 @@ Goed is A: er is een basisgeval, maar de stap loopt ervan weg. tel(3) vraagt tel
 Wie B kiest, leest wat de functie had moeten doen en ziet de plus niet. Wie C kiest, denkt dat een basisgeval altijd bereikt wordt. Wie D kiest, speelt één stap na en stopt.
 Vervolgvraag: "Welk teken moet anders?" De plus in n + 1 wordt een min. Dan geeft tel(3) 3.
 Minder dan 80% goed: tel(3) op het bord naspelen, drie kaders ver, met de vraag "Kom ik dichter bij 0?"
+CONTROLE 2b, wisbordje: "Is de regel return n + blokjes(n - 1) het basisgeval, ja of nee?" (nee: dat is de recursieve stap; het basisgeval is de regel waar de functie het antwoord meteen geeft).
 -->
 
 ---

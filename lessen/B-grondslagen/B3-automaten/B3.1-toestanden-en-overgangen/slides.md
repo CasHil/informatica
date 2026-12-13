@@ -144,7 +144,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de leerlingen hebben het idee dan al zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het spel: de leerlingen hebben het idee dan al zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controles en het exit-ticket op terug.
 Waarom dit ertoe doet: wasmachines, pinautomaten, verkeerslichten en spelletjes gedragen zich allemaal zo. Een machine die zijn toestand kent, hoeft niets anders te onthouden.
 -->
@@ -182,9 +182,10 @@ clicks: 1
 <Keuze :opties="['dicht', 'open', 'duw', 'geen van drie']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Doel 1: toestand en invoer uit elkaar houden.
+CONTROLE 1 en 1b (0:16 tot 0:17). Doel 1: toestand en invoer uit elkaar houden.
 Wie A of B kiest, noemt iets wat het hek onthoudt, en dat is een toestand. Terug naar slide 8: kolommen zijn invoer, rijen zijn toestand.
 Wie D kiest, heeft de woorden niet gekoppeld aan de tabel: wijs de kolomkop aan.
+CONTROLE 1b (wisbordje): "Is 'munt' een toestand van het draaihek? Ja of nee." Goed: nee, een toestand is wat het hek onthoudt, open of dicht; munt komt van buiten.
 Minder dan 80% goed: nog een voorbeeld, de lift (toestanden: verdieping 0, 1, 2; invoer: knop omhoog, knop omlaag).
 -->
 
@@ -252,10 +253,11 @@ clicks: 1
 <Keuze :opties="['uit', 'zacht', 'fel', 'kapot']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:24). Doel 2. De tabel staat op de slide.
+CONTROLE 2 en 2b (0:22 tot 0:24). Doel 2. De tabel staat op de slide.
 Weg: uit, zacht, fel, uit, uit, zacht. Antwoord: zacht.
 Wie uit kiest, stopt bij de lange druk of vergeet de laatste invoer. Wie fel kiest, telt de drukken (vijf) in plaats van de toestand te volgen.
 Wie kapot kiest: de tabel heeft voor elke toestand en invoer een uitkomst, er is nooit iets onbekend.
+CONTROLE 2b (wisbordje): "Is 'zacht' een overgang? Ja of nee." Goed: nee, een overgang is toestand plus invoer, en geeft de volgende toestand.
 Minder dan 80% goed: nog één rij samen, met de vinger op de tabel.
 -->
 

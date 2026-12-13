@@ -14,7 +14,7 @@ Model, database en verantwoording
 <!--
 Les H2.4, de eindopdracht die het thema Databases afsluit. Vorige les: H2.3 (practicum, repaircafé). Dit is de laatste les van thema H.
 Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (het bestand heet daar cafe.db; dat maakt niet uit), wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
-Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag (zie de antwoorden van D1.25, de twee keuzes). Ik zeg beide bij slide 7.
+Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag (dezelfde keuze als bij D1.25, Practicum afronden). Ik zeg beide bij slide 7.
 Dit is een individuele opdracht. De les is het begin: het model wordt afgetekend en de eerste tabellen staan. De rest doen de leerlingen thuis.
 -->
 
@@ -102,7 +102,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
+DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: dit is de afsluiting van het thema. Je laat zien dat je een database kunt maken én kunt zeggen waarom deze vorm past. Dat vraagt een opdrachtgever van je.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we bij controle 4 en mijlpaal 1. Doel 2 bij controle 2. Doel 3 bij controle 3. Alle drie in het exit-ticket.
@@ -119,7 +119,7 @@ Doel 1 controleren we bij controle 4 en mijlpaal 1. Doel 2 bij controle 2. Doel 
 
 <!--
 DE OPDRACHT (0:10 tot 0:12). Werkblad: de opdracht en de vier situatiekaarten (Padelclub, Dierenopvang, Schoolradio, Boekenruilkast). Een eigen situatie mag, als ik die vóór het einde van de les goedkeur: minstens drie entiteiten, één veel-op-veel verband met een tussentabel, drie vragen.
-De leerlingen werken alleen. Hulp vragen om iets te begrijpen mag altijd. Code van een ander nemen ze niet over en ze moeten elke regel kunnen uitleggen (regel 3 van het werkblad). Hier zeg ik ook of een AI-hulp mag en waarvoor (zie het lesplan).
+De leerlingen werken alleen. Hulp vragen om iets te begrijpen mag altijd. Code van een ander nemen ze niet over en ze moeten elke regel kunnen uitleggen (regel 3 van het werkblad). Hier zeg ik ook of een AI-hulp mag en waarvoor (zie het werkblad, regel 1).
 Inleveren doen ze op de afgesproken dag. Ze leveren in: model, tabellen.sql met rijen, de uitvoer van je vragen en foute rijen, en je verantwoording.
 -->
 
@@ -200,10 +200,11 @@ Een padelclub overweegt documenten in plaats van tabellen.
 <Keuze :opties="['Een reservering heeft altijd een speler en een baan.', 'Een document per speler is makkelijk te lezen.', 'Een baan wijzigen betekent alle documenten aanpassen.', 'Daarom kies ik tabellen.']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20). Doel 2. De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
+CONTROLE 2 (0:19 tot 0:20). Doel 2. Eerst wij doen: de klas schrijft samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Mijn hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger". Daarna houdt de klas de wisbordjes tegelijk omhoog bij de vraag op de slide. Daarna klik ik.
 Goed is C: een gegeven dat in veel documenten staat, moet je op veel plekken wijzigen. Dat is de prijs.
 A is de eis. B is het voordeel. D is de keuze.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en laat ik de klas de vier delen benoemen. Bij elke zin vraag ik: "Kost het iets of levert het iets op?"
+Controle 2b, mondeling: "Is 'Tabellen zijn handig' een eis, ja of nee?" Goed: nee, want een eis is een zin uit de situatie. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -222,6 +223,7 @@ De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed is B: één voordeel ("makkelijk"), geen eis uit de situatie, geen prijs. Wie A kiest, ziet over het hoofd dat er wel iets staat. Wie C kiest, zoekt de eis en de prijs niet. Wie D kiest, rekent de keuze mee.
 Een leerling zegt wat er nodig is voor niveau 2. Het antwoord: de eis en de prijs.
 Heeft minder dan 80% het goed, dan lees ik de niveaus van onderdeel 5 op het werkblad hardop voor.
+Controle 3b, mondeling: "Is 'Ik kies tabellen, want die zijn makkelijk' een afweging, ja of nee?" Goed: nee, want er is geen eis en geen prijs.
 -->
 
 ---

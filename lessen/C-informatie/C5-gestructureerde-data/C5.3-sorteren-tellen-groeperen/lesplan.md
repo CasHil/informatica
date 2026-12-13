@@ -33,9 +33,9 @@ Woorden: **ORDER BY**, **ASC** en **DESC** (oplopend en aflopend), **COUNT(\*)**
 | 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit C5.2 | Schrijft een letter op het wisbordje |
 | 0:03 | Ontdekken | 3, 4, 5 | Vraagt hoeveel cijfers elk vak heeft, laat de rijen schuiven | Telt in tweetallen, voorspelt, kijkt |
 | 0:10 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:11 | Uitleg stap 1 en controle 1 | 7, 8 | `ORDER BY` | Voorspelt de bovenste rij, steekt op |
-| 0:16 | Uitleg stap 2 en controle 2 | 9, 10 | `COUNT(*)` | Schrijft, steekt op |
-| 0:19 | Uitleg stap 3 en controle 3 | 11, 12 | `GROUP BY` | Schrijft, steekt op |
+| 0:11 | Uitleg stap 1 en controle 1 | 7, 8 | `ORDER BY` | Voorspelt de bovenste rij, houdt het bordje omhoog |
+| 0:16 | Uitleg stap 2 en controle 2 | 9, 10 | `COUNT(*)` | Schrijft, houdt het bordje omhoog |
+| 0:19 | Uitleg stap 3 en controle 3 | 11, 12 | `GROUP BY` | Schrijft, houdt het bordje omhoog |
 | 0:24 | Voordoen | 13 | De openingsvraag als zoekopdracht | Zegt de volgorde mee |
 | 0:29 | Begeleide inoefening | 14 | Klikt wat de klas zegt | Werkblad opdracht 2a |
 | 0:32 | Controle 4 | 15 | Laat zelf schrijven | Werkblad opdracht 2b op het wisbordje |
@@ -103,18 +103,22 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welk cijfer staat bovenaan bij `WHERE vak_id = 2 ORDER BY cijfer`? | D (4.0) | 1 | Slide 7 klik 1 en 2 opnieuw; laat de zes cijfers op volgorde schrijven |
+| 1b | 8 | Haalt `ORDER BY` rijen uit het resultaat? (ja of nee) | Nee | 1 | Zeg: `ORDER BY` zet alleen in een volgorde, `WHERE` kiest de rijen |
 | 2 | 10 | Wat geeft `SELECT COUNT(*) FROM cijfers WHERE vak_id = 1`? | B (één rij met 10) | 2 | Slide 9 opnieuw: "Hoeveel rijen heeft het resultaat zelf?" |
 | 3 | 12 | Hoeveel rijen geeft `SELECT klas, COUNT(*) ... GROUP BY klas`? | C (2) | 3 | Slide 11 klik 3 opnieuw; laat per klas de leerlingen noemen |
+| 3b | 12 | Komt bij `GROUP BY vak_id` ook vak 4 voor, dat geen cijfers heeft? (ja of nee) | Nee | 3 | Slide 4: "Waar is vak 4?" Zonder rijen is er geen groep |
 | 4 | 15 | Schrijf: voornamen uit 4H, van Z naar A | Zie hieronder | 1 | Samen: "de cijfers van vak 3, het hoogste bovenaan" |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 1. A (9.0): denkt dat de standaard aflopend is. B (7.0): neemt het eerste cijfer uit de tabel. C (8.0): vraag hoe de leerling de volgorde bepaalde.
+- Moment 1b, ja: de leerling verwart sorteren met filteren.
 - Moment 2. A: verwacht de rijen zelf. C (24): vergeet de `WHERE`. D (1): verwart het aantal resultaatrijen met het getal.
 - Moment 3. A (8): denkt dat `GROUP BY` alle rijen laat staan. B (4): neemt het aantal per groep. D (1): ziet de telling als totaal.
+- Moment 3b, ja: de leerling denkt dat elke waarde een groep krijgt, ook zonder rijen.
 - Moment 4, goed: `SELECT voornaam FROM leerlingen WHERE klas = '4H' ORDER BY voornaam DESC;` (Sam, Ravi, Milan, Daan). Fouten: `ORDER BY` voor `WHERE`, `DESC` vergeten, `4H` zonder aanhalingstekens.
 
-**Slide 14, 3 minuten: werkblad opdracht 2a.** De klas zegt de delen, jij klikt. Vraag bij het resultaat: "Hoeveel groepen? Hoeveel leerlingen samen?" Drie groepen, 2 + 3 + 3 = 8.
+**Slide 14, 3 minuten: werkblad opdracht 2a.** De klas zegt de delen, jij klikt. Help wie twijfelt met een vraag: "Wat weet je nu al?" Vraag bij het resultaat: "Hoeveel groepen? Hoeveel leerlingen samen?" Drie groepen, 2 + 3 + 3 = 8.
 
 **Slide 15, 3 minuten: werkblad opdracht 2b.** Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden. Op je teken tegelijk omhoog, dan klik je.
 
@@ -128,7 +132,7 @@ Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3 op 
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | Cijfers per vak tellen | samen | samen |
 | 2 | vastzetting | Twee vragen vertalen | samen | samen |
-| 3 | vastzetting | Vier zoekopdrachten schrijven en voorspellen | in de les | in de les |
+| 3 | vastzetting | Twee zoekopdrachten aanpassen, twee schrijven, en voorspellen | in de les | in de les |
 | 4 | vastzetting | Uitvoeren, vergelijken, twee fouten bekijken | in de les | in de les |
 | 5 | verdieping | Onvoldoendes per vak en per leerling, sorteren | a, b in de les; c tot en met e huiswerk | extra |
 | 6 | verdieping | Twee kolommen sorteren, gemiddelde, `WHERE` tegenover `GROUP BY` | niet | a, b in de les; c tot en met e huiswerk |
@@ -179,12 +183,11 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 3 rijen … %, 8 …
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- C5.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de drie tabellen erop, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de drie tabellen erop.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Computers voor het zelfstandig werken (of jouw scherm als terugvaloptie).
 - `schooldb.sql`: dezelfde schooldatabase als in C5.1 en C5.2, met `leerlingen` (8 rijen), `vakken` (4) en `cijfers` (24).
 - `vraag.py`: het programma uit C5.2. Zet het naast `schooldb.sql`, start het (bijvoorbeeld in Thonny) en typ een zoekopdracht achter `sql>`. Vraagt Python 3.8 of nieuwer.
 - Als alternatief kan een gratis hulpmiddel in de browser dienen, zoals sqliteonline.com of de SQLite-modus van DB Fiddle, of de gratis app DB Browser for SQLite: importeer of plak `schooldb.sql` en typ de zoekopdrachten. Nakijken: beschikbaarheid en bediening op de schoolcomputers; niets in deze les hangt van één hulpmiddel af.
-- `schooldata.py` (opdracht 7) leest een tabel als lijst van dictionaries; `schooldata.ts` is alleen voor de slides.
-- De slides gebruiken `TabelSpoor` (in `components/`): één klik per stap, rijen schuiven bij sorteren en krijgen een kleur bij groeperen. De cijfertabel op de slides toont drie van de vijf kolommen.
+- `schooldata.py` (opdracht 7) leest een tabel als lijst van dictionaries.
+- Op de dia's schuiven de rijen bij sorteren en krijgen ze een kleur bij groeperen: één klik per stap. De cijfertabel op de dia's toont drie van de vijf kolommen; de hele tabel staat op het werkblad.
 - Werkblad 4b: een zoekopdracht zonder `GROUP BY` geeft in SQLite toch een antwoord (andere databases weigeren hem), en `near "WHERE": syntax error`. De precieze tekst kan per SQLite-versie iets verschillen.

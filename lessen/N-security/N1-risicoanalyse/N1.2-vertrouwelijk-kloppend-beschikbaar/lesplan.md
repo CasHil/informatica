@@ -94,15 +94,19 @@ Bij elk moment antwoordt iedereen tegelijk op het wisbordje, en je gaat pas verd
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Cijfer 7 wordt stil een 4. Welke eigenschap? | B, integriteit | voorkennis | De drie woorden op het bord, elk met een voorbeeld uit E2.1 |
 | 2 | 7 | Brandmelder op school: welke eigenschap weegt het zwaarst? | C, beschikbaarheid | 1 | Nog een geval (de weer-app), met de reden erbij |
+| 2b | 7 | "Geheim is hoog, want ik vind het belangrijk." Is dat een goede reden? (ja of nee) | Nee | 1 | Vraag: "Wat gaat er mis als het uitvalt, en voor wie?" |
 | 3 | 9 | Bewaker bij het archief: wat gaat omhoog en omlaag? | A, geheim omhoog en bereikbaar omlaag | 2 | Nog een maatregel op het bord: een kopie op een andere plek |
 | 4 | 13 | Dienst belooft 99,9%: hoeveel uur per jaar uit de lucht? | B, 8,8 uur | 3 | Samen: 100 min 99,9 is 0,1, en 0,1% van 8760 |
+| 4b | 13 | Is 99,9% het deel van het jaar dat de dienst uitvalt? (ja of nee) | Nee, het is het deel dat hij werkt | 3 | Zeg: 99,9% werkt, 0,1% valt uit; schrijf beide op het bord |
 | 5 | 15 | Eigen maatregel voor het huisartsdossier | zie hieronder | 2 | Opdracht 1b samen doen |
 
 Wat de foute antwoorden zeggen:
 
 - Moment 2, B (integriteit): de leerling denkt aan een vals alarm; vraag "Wat is erger: één keer te veel of één keer te weinig?" A: vraag "Wie wil iets weten van een alarm?"
+- Moment 2b, ja: de leerling noemt een voorkeur in plaats van de schade bij uitval.
 - Moment 3, C (alles omhoog): de leerling denkt dat een maatregel gratis is; terug naar slide 8. B of D draait de eigenschappen om; vraag per eigenschap "Wie kan er nu wel of niet bij?"
 - Moment 4, A (0,9 uur): 0,1% van 8,76 in plaats van 8760. C: 1% in plaats van 0,1%. D: 10% van het jaar.
+- Moment 4b, ja: de leerling verwart het beschikbaarheidspercentage met de uitvaltijd.
 - Moment 5: een maatregel zonder prijs ("een goed wachtwoord"); vraag "Wat kost het?"
 
 **Slide 15, 5 minuten: werkblad opdracht 1, het dossier van de huisarts.**
@@ -127,7 +131,7 @@ Wat de foute antwoorden zeggen:
 | 2 | Vijf maatregelen: omhoog en omlaag | in de les | in de les | 5 (havo), 4 (vwo) |
 | 3a tot en met 3c | Uitvaltijd en de kosten van uitval | in de les | in de les | 6 (havo), 4 (vwo) |
 | 3d tot en met 3g (vwo) | Twee onderdelen na elkaar | overslaan | in de les | 3 |
-| 4 | De uitvaltijd in Python | huiswerk (a tot en met d) | huiswerk (a tot en met e) | 10 |
+| 4 | De uitvaltijd in Python voorspellen, onderzoeken en schrijven | huiswerk (a tot en met e) | huiswerk (a tot en met f) | 10 |
 | 5 (vwo) | Kloppend controleren met een hash | extra | huiswerk | 10 |
 | 6 (extra) | Een eigen systeem afwegen | extra | extra | 10 |
 
@@ -147,8 +151,8 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 
 ## Differentiatie havo/vwo
 
-- **Havo:** opdracht 2 en 3a tot en met 3c in de les, thuis opdracht 4a tot en met 4d. Het belang met een reden bepalen en de uitvaltijd met de hand uitrekenen.
-- **Vwo:** daarnaast opdracht 3d tot en met 3g (twee onderdelen na elkaar: de kansen vermenigvuldigen), thuis opdracht 4e en opdracht 5 (een hash laat zien dát iets veranderd is, niet door wie).
+- **Havo:** opdracht 2 en 3a tot en met 3c in de les, thuis opdracht 4a tot en met 4e. Het belang met een reden bepalen en de uitvaltijd met de hand uitrekenen.
+- **Vwo:** daarnaast opdracht 3d tot en met 3g (twee onderdelen na elkaar: de kansen vermenigvuldigen), thuis opdracht 4f en opdracht 5 (een hash laat zien dát iets veranderd is, niet door wie).
 - **Sneller klaar:** opdracht 6, een eigen systeem afwegen.
 - **Meer steun nodig:** opdracht 1b, waar de afwegingen half zijn ingevuld.
 
@@ -170,8 +174,8 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- N1.2` vanuit `tooling/projects/informatica`). Slide 4 bedien je zelf in het venster dat de klas ziet; slide 8, 11 en 14 gaan per klik, ook terug.
-- [Werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 4 bedien je zelf in het venster dat de klas ziet; slide 8, 11 en 14 gaan per klik, ook terug.
+- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan.
 - Wisbordjes en stiften.
 - Een computer met Python, thuis, voor opdracht 4 en 5.
 - Een jaar telt in deze les 365 × 24 = 8760 uur; schrikkeljaren tellen niet mee.

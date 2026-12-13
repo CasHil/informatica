@@ -68,7 +68,7 @@ Vraag daarna mondeling (L1.4): "Wat gebeurt er met een pakketje als de rij van e
 
 1. **Slide 3, 2 minuten.** "Het boek met alle namen staat niet op één computer. Waarom niet?" Laat twee antwoorden komen: te groot, te druk, valt uit, wie bepaalt wat erin staat. Noem in één zin de volle rij uit L1.4.
 2. **Slide 4, 5 minuten.** Vier loketten, elk met twee regels. Tweetallen schrijven vóór de eerste klik op in welke volgorde ze de loketten bezoeken voor `www.fietsclub.example`, en welk loket het adres geeft. Klik 1 tot 3 tonen de stappen; doe daarna `mail.fietsclub.example` zonder klikken.
-3. **Slide 5.** Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein.
+3. **Slide 5.** Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein. Vraag op het wisbordje: "Welk loket is de domeinserver van `bakkerij.example`?" Goed: U (controle 1a).
 
 ## Voordoen (hardop denken)
 
@@ -95,6 +95,9 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
+| 1a | 5 | Welk loket is de domeinserver van `bakkerij.example`? | U | 1 | Terug naar slide 4: welk loket kent `bakkerij`? |
+| 1b | 8 | Is jouw telefoon de resolver? (ja of nee) | Nee | 1 | Slide 7, klik 1: je vraagt de resolver, die zoekt voor je |
+| 1c | 8 | De wortelserver zegt: "vraag de .example-server". Is dat een verwijzing of een adres? | Verwijzing | 1 | Slide 7, klik 3: een adres staat in het geel |
 | 1 | 8 | In welke volgorde zoekt de resolver voor www.bakkerij.example? | C (wortelserver, .example-server, domeinserver) | 1 | Naam op het bord, met een pijl van rechts naar links |
 | 2 | 10 | De resolver weet www.fietsclub.example. Hoeveel berichten kost mail.fietsclub.example? | B (4) | 2 | Slide 11 klikken en laten tellen |
 | 3 | 13 | TTL 1 uur, adres verandert om 10:20, Noor vraagt om 10:50: welk adres? | A (het oude) | 3 | Slide 12 opnieuw, met een vraag bij elke klik |
@@ -102,6 +105,9 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 
 Wat foute antwoorden betekenen:
 
+- Moment 1a, T of R: pakt het loket van de naam die net aan bod kwam in plaats van die van `bakkerij`.
+- Moment 1b, ja: denkt dat de telefoon zelf zoekt.
+- Moment 1c, adres: ziet geen verschil tussen weten waar je moet zijn en het adres zelf.
 - Moment 1: A leest de naam van links naar rechts. B of D kent de wortel, maar zet de rest verkeerd.
 - Moment 2: A (2) denkt dat het dezelfde naam is. C (6) vraagt ook de .example-server nog. D (8) onthoudt niets.
 - Moment 3: B denkt dat de resolver een verandering meteen ziet. C denkt dat er na een verandering geen adres meer is. D denkt in twee stappen.
@@ -170,11 +176,10 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L2.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6. `naam.endswith(x)` is nieuw: het is waar als de naam op x eindigt.
-- Slide 4, 7, 9, 11 en 12 zijn klikbaar (`Loketten`, `DnsKetting`, `TtlLijn` in `components/`); terugklikken werkt.
+- Slide 4, 7, 9, 11 en 12 zijn klikbaar; terugklikken werkt.
 - Alle namen en adressen zijn voorbeelden: `.example` is gereserveerd voor voorbeelden (RFC 2606), en 203.0.113.x en 198.51.100.x zijn voorbeeldadressen (RFC 5737). DNS staat in RFC 1034 en RFC 1035 (bron: https://www.rfc-editor.org/info/rfc2606, geraadpleegd 2026-12-08).
 - Er zijn 13 adressen van wortelservers (a tot en met m), met achter elk veel machines over de hele wereld (bron: https://www.root-servers.org, geraadpleegd 2026-12-08). Eind Q3 2026 waren er 411,6 miljoen domeinnamen (bron: Verisign, The Domain Name Industry Brief Q3 2026, https://www.dnib.com, geraadpleegd 2026-12-08).
 - Het model is vereenvoudigd: een echte resolver controleert ook handtekeningen (DNSSEC), probeert meerdere servers, onthoudt ook dat een naam niet bestaat en gebruikt UDP (L1.3). Dat komt in deze les niet voor.

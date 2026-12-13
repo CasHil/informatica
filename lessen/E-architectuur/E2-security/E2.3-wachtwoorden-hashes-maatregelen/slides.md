@@ -122,9 +122,9 @@ Dezelfde tekst geeft dezelfde hash. Terugrekenen kan niet.
 
 <!--
 UITLEG stap 1 (0:11 tot 0:12). Eén nieuw idee: de naam hash en wat hij kan. De machine van de vorige slide is een hashfunctie. De uitkomst is de hash.
-Drie eigenschappen, elk te zien in de vorige slide: dezelfde invoer geeft dezelfde hash; een kleine verandering geeft een heel andere hash; je kunt niet terugrekenen van hash naar tekst. Dat laatste is bewust zo gebouwd.
+Drie eigenschappen, elk te zien in de vorige slide: dezelfde invoer geeft dezelfde hash; een kleine verandering geeft een heel andere hash; je kunt niet terugrekenen van hash naar tekst. Een hash is zo ontworpen dat terugrekenen niet kan.
 De hash die we gebruiken heet SHA-256, 64 tekens lang. De naam hoeven ze niet te onthouden.
-Bewust nog niet: hoe de machine vanbinnen werkt.
+Nog niet: hoe de machine vanbinnen werkt.
 -->
 
 ---
@@ -206,7 +206,7 @@ UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: zout. We gaan terug naar de gele
 Klik 1: "Elke gebruiker krijgt bij het kiezen van een wachtwoord een willekeurig stukje tekst, het zout."
 Klik 2: "De site maakt de hash van zout plus wachtwoord. Sam en Daan hebben nog steeds hetzelfde wachtwoord, maar een andere hash."
 Klik 3: "Het zout staat gewoon in de database. Het hoeft niet geheim te zijn: het zorgt ervoor dat elke hash er anders uitziet. Bij het inloggen plakt de site het zout van die gebruiker voor wat je typt, en doet dan hetzelfde als op slide 8."
-Bewust nog niet: peper, trage hashes (dat noem ik alleen bij vwo).
+Nog niet: peper, trage hashes (dat noem ik alleen bij vwo).
 -->
 
 ---
@@ -287,7 +287,7 @@ Back-up: een kopie op een ander apparaat of een andere plek, zodat je niet alles
 Klik 1: de kaartjes gaan op hun laag. Regel (zoals in E2.1): de laag is waar de zwakke plek zit. Updates: de fout zit in een app, dus toepassingslaag; zit hij in het besturingssysteem, dan is het de logische laag. Firewall filtert pakketjes: logische laag. Tweede stap: het inloggen is onderdeel van de app: toepassingslaag. Back-up is de uitzondering: hij dicht geen zwakke plek maar laat je herstellen; zijn laag is die van de kopie, hardware op een andere plek: fysieke laag. Die uitzondering zeg ik hardop.
 De klas voorspelt de laag per kaartje. Een leerling verklaart waarom de laag is waar de zwakke plek zit.
 Klik 2: tegen welke bedreiging helpt elk. Een firewall houdt nepverkeer deels tegen, maar tegen een echte overbelasting is meer nodig (meer servers).
-Bewust nog niet: VPN, antivirus, inbraakdetectie. Een bedreiging kan door meer dan één maatregel worden opgevangen.
+Nog niet: VPN, antivirus, inbraakdetectie. Een bedreiging kan door meer dan één maatregel worden opgevangen.
 -->
 
 ---
@@ -321,7 +321,7 @@ clicks: 4
 UITLEG stap 5 (0:32 tot 0:34). Eén nieuw idee: maatregelen zijn van vier soorten, naar het moment waarop ze werken. Ik laat het zien met één incident: een virus op een schoolcomputer, via een onbekende usb-stick.
 Klik 0: "Het virus komt binnen. De rode lijn is de schade." Klik 1: preventie, vooraf: updates installeren, geen onbekende usb-sticks gebruiken. Het doel is dat het niet gebeurt. Klik 2: detectie: de virusscanner slaat alarm. Detectie merkt het op, maar repareert niets. Klik 3: repressie: de computer van het netwerk halen. De schade loopt niet verder op. Klik 4: correctie: een back-up terugzetten. Nu is de schade weg.
 Vraag per klik (naamstokje): "Welke soort is dit, en waarom nu?" Koppel terug: updates en de tweede stap van de vorige slide zijn preventie; de back-up is correctie (de uitzondering van daarnet: hij dicht geen zwakke plek maar laat je herstellen); een firewall is meestal preventie, maar een firewall die alarm slaat is detectie.
-Bewust niet: inbraakdetectiesystemen, incidentenplannen, wie het wanneer doet.
+Nog niet: inbraakdetectiesystemen, incidentenplannen, wie het wanneer doet.
 -->
 
 ---
@@ -376,7 +376,7 @@ Water in de serverruimte.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:35 tot 0:38). Werkblad opdracht 1. Vooraf: "Pak je ideeën van het huiswerk. Wie had het al?" Wie het huiswerk niet heeft, werkt mee vanaf dit scherm.
 Ik doe: "Meekijken op open wifi. Wat is de zwakke plek? De pakketjes onderweg: logische laag. Welke maatregel? Versleutelen, HTTPS (E2.2)." Ik schrijf maatregel en laag op het bord.
-Wij doen: "Een virus versleutelt alle bestanden." De klas zegt het antwoord en ik schrijf het op. Antwoord: updates (de fout in het besturingssysteem dichten die het virus gebruikte: logische laag, zoals in E2.1) en een back-up (een kopie op een andere plek: fysieke laag). Eén bedreiging, twee maatregelen in twee lagen. Dat zeg ik expliciet.
+Wij doen: "Een virus versleutelt alle bestanden." De klas zegt het antwoord en ik schrijf het op. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?" Antwoord: updates (de fout in het besturingssysteem dichten die het virus gebruikte: logische laag, zoals in E2.1) en een back-up (een kopie op een andere plek: fysieke laag). Eén bedreiging, twee maatregelen in twee lagen. Dat zeg ik expliciet.
 Jij doet (CONTROLE 6): "Water in de serverruimte." De leerlingen schrijven twee woorden op het wisbordje, maatregel en laag, en houden het tegelijk omhoog. Antwoord: back-up op een andere plek, fysieke laag.
 Wie "updates" schrijft: updates repareren fouten, ze halen geen water uit de serverruimte. Wie "firewall" schrijft: pakketjes zijn hier niet het probleem.
 Heeft minder dan 80% het goed, dan doe ik nog een geval op het bord, bijvoorbeeld een gestolen laptop zonder schijfversleuteling (versleutelen, fysieke laag), voordat de klas zelfstandig gaat werken.

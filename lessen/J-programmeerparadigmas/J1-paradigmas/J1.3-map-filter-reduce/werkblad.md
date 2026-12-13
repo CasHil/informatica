@@ -20,9 +20,9 @@ def maal(a, b):
 
 > **Functie of uitkomst.** `dubbel` is de functie zelf, `dubbel(5)` is de uitkomst. Zet `list(...)` om `map` en `filter` heen, dan zie je de uitkomst als lijst.
 
-## Opdracht 1: voorspel de uitvoer
+## Opdracht 1: voorspel en controleer de uitvoer
 
-Schrijf op wat elke regel print.
+Schrijf op wat elke regel print. Typ de regels daarna over in Python en controleer je antwoorden.
 
 | | Regel | Uitvoer |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ def verhoog(cijfer):
     return cijfer + 1
 ```
 
-**a.** Schrijf een regel die een lijst met alleen de voldoendes geeft. Voorspel de uitkomst en controleer die.
+**a.** Pas de regel van opdracht 1b aan, zodat hij een lijst geeft met alleen de voldoendes uit `cijfers`. Voorspel de uitkomst en controleer die.
 
 **b.** Schrijf een regel die een lijst geeft waarin elk cijfer 1 hoger is. Gebruik `verhoog`.
 

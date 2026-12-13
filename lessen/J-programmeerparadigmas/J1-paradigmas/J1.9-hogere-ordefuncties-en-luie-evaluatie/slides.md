@@ -156,7 +156,7 @@ Klik 8: "8: kwadraat is 64. Groter dan 50: ja. Nu pas komt er iets uit: next 1 i
 Klik 9 en 10: "9: 81, klaar. 10: 100, klaar. Drie uitkomsten, tien keer kwadraat, tien keer groter_dan_50."
 Ik wijs naar de onderste regel: "Hadden we eerst alles uitgerekend, dan was dat bijna een miljoen keer." Daarom is lui rekenen zinvol.
 De klas let op hoe vaak er "nee" komt voordat er iets uitkomt. Een leerling verklaart waarom het geen miljoen aanroepen zijn. Ik loop de code regel voor regel na en zeg de waarden hardop.
-Ik laat bewust weg: de woorden iterator en generator; die komen op de volgende slide.
+De woorden iterator en generator komen pas op de volgende slide.
 -->
 
 ---
@@ -216,7 +216,7 @@ Klik 5 tot en met 7: "Het volgende next gaat verder ná de yield. n was 1, wordt
 Klik 8 tot en met 10: hetzelfde voor 3. Ik zeg: "while True zou eindeloos duren, maar dat geeft niets: de functie loopt alleen zolang iemand om het volgende vraagt. Dit is een oneindige reeks."
 In echt Python heet dit een generator. Ik zeg het woord één keer.
 De klas let op waar de functie staat na yield. Een leerling verklaart waarom n blijft staan.
-Ik laat bewust weg: send en yield from.
+Send en yield from komen hier niet aan bod.
 -->
 
 ---
@@ -283,7 +283,7 @@ Klik 4: "boven_50(30): 30 is niet groter dan 50, False."
 Klik 5: "boven_10(30): 30 is wel groter dan 10, True. Hetzelfde getal, andere machine, ander antwoord."
 Antwoord op de vraag van net: de functie neemt de waarde van grens mee. Zo'n functie met een meegenomen waarde heet in het Engels een closure; ik noem het woord één keer.
 De klas let op de grens in elke machine. Een leerling verklaart waarom dezelfde 30 twee antwoorden geeft.
-Ik laat bewust weg: nonlocal en het veranderen van de meegenomen waarde.
+Nonlocal en het veranderen van de meegenomen waarde komen hier niet aan bod.
 -->
 
 ---
@@ -315,6 +315,7 @@ build: words
 <!--
 UITLEG stap 4 (0:28 tot 0:29, kort). De naam. map en filter krijgen een functie: hogere-ordefunctie. groter_dan geeft een functie terug: ook hogere orde. Ik zeg: "Samen met lui rekenen kun je programma's bouwen als een keten van kleine stappen, zonder dat er iets verandert." Dat is het functionele paradigma uit J1.2 en J1.3.
 Ik ga één keer terug naar slide 7: "Waar zaten hogere-ordefuncties in de keten?" filter en map krijgen een functie. Nu kan groter_dan_50 vervangen worden door groter_dan(50): dezelfde keten, flexibeler.
+Daarna controle 3b, mondeling op het wisbordje: "Is kwadraat een hogere-ordefunctie, ja of nee?" Nee: kwadraat krijgt geen functie en geeft er geen terug. Ja betekent dat de leerling elke functie in de keten hogere orde noemt.
 -->
 
 ---
@@ -336,7 +337,7 @@ Schrijf de lijst die eruit komt op je wisbordje.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 1. De hulpfuncties maal, groter_dan, deelbaar_door en kwadraat staan in lui.py.
 1a (ik doe): neem(map(maal(3), telwerk()), 4). Ik zeg: "telwerk geeft 1, 2, 3, 4. maal(3) is een machine die met 3 vermenigvuldigt: 3, 6, 9, 12."
-1b (wij doen): neem(filter(groter_dan(5), telwerk()), 2). "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop." [6, 7]
+1b (wij doen): neem(filter(groter_dan(5), telwerk()), 2). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop." [6, 7]
 1c (jij doet): de regel op de slide, alleen. Eerst filter (deelbaar door 3: 3, 6, 9), dan kwadraat (9, 36, 81). Na ongeveer anderhalve minuut: de lijst op het wisbordje, tegelijk omhoog. Daarna klik ik: het antwoord.
 Goed antwoord [9, 36, 81]. Wie [3, 6, 9] schrijft, vergeet kwadraat. Wie [1, 4, 9] schrijft, past kwadraat toe vóór filter (volgorde: de binnenste keten werkt eerst). Wie [9, 36, 81, 144] schrijft, geeft vier getallen.
 Heeft minder dan 80% het goed, dan doen we 1c nog één keer samen, stap voor stap van binnen naar buiten, en kort ik het zelfstandig werken met drie minuten in.

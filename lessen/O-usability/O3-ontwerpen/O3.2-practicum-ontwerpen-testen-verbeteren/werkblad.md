@@ -43,6 +43,7 @@ Het model is een tip. Je mag ook andere modellen gebruiken uit de tabel achteraa
 
 | Scherm | Titel | Wat staat erop? | Tik op | Gaat naar scherm |
 | --- | --- | --- | --- | --- |
+| Voorbeeld (Studieplek) | Kies uur | Dagen en uren, "Morgen" in groot lettertype, een rij per uur met knop Kies | Kies bij 10 uur | 2 |
 | 1 | | | | |
 | 2 | | | | |
 | 3 | | | | |
@@ -53,6 +54,7 @@ Het model is een tip. Je mag ook andere modellen gebruiken uit de tabel achteraa
 
 | Ontwerpkeuze | Model | Verwachting (met een aantal) | Klopt het? (na de test) |
 | --- | --- | --- | --- |
+| Voorbeeld (Studieplek): Kies en Boek deze plek zijn brede knoppen | Fitts | 2 van 2 testers tikken bij elk scherm de eerste keer op de goede knop | klopt niet: bij scherm 1 tikten beide eerst op de regel "10 uur" |
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |
@@ -98,6 +100,7 @@ Handtekening tester 2: ..............................
 
 | Letter | Probleem (korte naam) | Tester 1 | Tester 2 | Aantal | Ernst (1 tot 4) | Score | Plek |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Voorbeeld (Studieplek) | Niet te zien welke plek vrij is | ● | | 1 van 2 | 3 | 3 | 1 |
 | A | | | | | | | |
 | B | | | | | | | |
 | C | | | | | | | |
@@ -107,11 +110,11 @@ Welk probleem heeft ernst 4? Dat pak je altijd aan. ..........................
 
 **Verbeterpunten.** Havo twee, vwo drie.
 
-| | Verbeterpunt 1 | Verbeterpunt 2 | Verbeterpunt 3 (vwo) |
-| --- | --- | --- | --- |
-| Probleem en bewijs | | | |
-| Verandering | | | |
-| Controle | | | |
+| | Voorbeeld (Studieplek) | Verbeterpunt 1 | Verbeterpunt 2 | Verbeterpunt 3 (vwo) |
+| --- | --- | --- | --- | --- |
+| Probleem en bewijs | 1 van 2 testers zocht 10 seconden naar een vrije plek; de plekken zagen er allemaal hetzelfde uit | | | |
+| Verandering | Vrije plekken krijgen een groene balk en het woord "vrij"; bezette plekken zijn grijs met "bezet" | | | |
+| Controle | Volgende test: 2 van 2 testers vinden binnen 5 seconden een vrije plek zonder te vragen | | | |
 
 **Versie 2.** Teken minstens één scherm opnieuw, of pas je klikbare prototype aan. Schrijf op wat je veranderde.
 

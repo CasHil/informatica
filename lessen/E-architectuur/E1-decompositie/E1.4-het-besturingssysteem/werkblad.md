@@ -96,7 +96,7 @@ print("Mijn procesnummer:", os.getpid())
 print("Aantal kernen:", os.cpu_count())
 ```
 
-**a.** Is het procesnummer de tweede keer hetzelfde? Wat zegt dat over hoe het besturingssysteem je programma ziet?
+**a.** Schrijf eerst je voorspelling op: is het procesnummer de tweede keer hetzelfde? Wat zegt het antwoord over hoe het besturingssysteem je programma ziet?
 
 **b.** Vergelijk het aantal kernen met het aantal processen uit opdracht 4. Wat valt je op?
 

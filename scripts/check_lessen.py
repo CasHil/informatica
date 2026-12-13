@@ -186,7 +186,12 @@ def check_intern(folder: Path, bad):
     for name in ("lesplan.md", "werkblad.md"):
         f = folder / name
         if f.is_file():
-            teksten += [(name, i, r) for i, r in enumerate(f.read_text(encoding="utf-8").splitlines(), 1)]
+            in_code = False
+            for i, r in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                if r.lstrip().startswith("```"):
+                    in_code = not in_code
+                elif not in_code:  # code blocks are lesson content (file names in examples are fine)
+                    teksten.append((name, i, r))
     slides = folder / "slides.md"
     if slides.is_file():
         tekst = slides.read_text(encoding="utf-8")

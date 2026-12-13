@@ -14,7 +14,7 @@ Eindopdracht: een onderbouwd standpunt
 <!--
 Les Q4.2, de laatste van thema Q. Vorige les: Q4.1 (kunst, muziek en games; stelling kiezen, mijlpaal 1). Hierna: geen vaste volgende les in het thema.
 Klaarleggen: de werkbladen van Q4.1 (met mijlpaal 1 afgetekend en het huiswerk, mijlpaal 2), werkblad Q4.2 (één per leerling: bouwplan, collegiale check, logboek, rubric), wisbordjes, briefjes voor het exit-ticket, mijn lijst om af te tekenen en voor de korte gesprekjes.
-Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes in de antwoorden) en zeg dat bij slide 11.
+Ik beslis vóór deze les wat voor AI-hulp mag (twee keuzes, zie het lesplan) en zeg dat bij slide 11.
 Dit is de eindopdracht van thema Q: de leerlingen verbinden wat ze in Q1 tot en met Q4 leerden in één standpunt. Het beoordelingsmodel geldt als formatief of summatief naar het PTA van de school.
 -->
 
@@ -152,6 +152,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 1 (0:15 tot 0:16), doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed is B. Wie A of D kiest, denkt aan vorm. Wie C kiest, denkt dat meer overtuigt; maar drie meningen zijn nog steeds meningen.
+Mondeling erachteraan: "'Gamen is slecht.' Is dat een argument? Ja of nee?" Goed: nee, er staat geen reden en geen feit bij. Wie ja zegt, denkt dat een stellige zin een argument is.
 Heeft minder dan 80% het goed, dan laat ik slide 6 opnieuw zien: wat is de vraag van elk deel? Ik neem een tegenargument van een medeleerling en laat de klas het weerwoord opschrijven.
 -->
 
@@ -183,7 +184,7 @@ clicks: 2
 <!--
 UITLEG stap 2: de opdracht en de beoordeling (0:17 tot 0:19). Eén nieuw idee: zeven onderdelen, elk met een niveau van 0 tot en met 3 en een weging die samen 100 punten maakt.
 Klik 0: de zeven onderdelen met hun weging: de grootste zijn argumenten (25) en feiten en bronnen (20). Klik 1: de vier niveaus. Klik 2: het cijfer: punten per onderdeel is weging x niveau : 3; het cijfer is 1 + 9 x punten : 100; overal niveau 2 geeft 7,0; de grens voor een 5,5 ligt bij 50 punten.
-De volledige rubric (de niveaus per onderdeel) staat op het werkblad (leerlingversie) en in de antwoorden (met de uitwerking en het gesprek). Bij onderdeel Argumenten per invalshoek (25) zeg ik: een argument gebruikt ook de vraag van zijn invalshoek. Maatschappij: wie wint of verliest en de keten met "dus" (Q1). Recht: wat mag en wie betaalt schade (Q2). Privacy: welke maatregel en wat is het gat (Q3). Cultuur: wat komt erbij, wat verdwijnt, voor wie (Q4). Die vragen staan op het werkblad.
+De volledige rubric (de niveaus per onderdeel) staat achterop het werkblad. Bij onderdeel Argumenten per invalshoek (25) zeg ik: een argument gebruikt ook de vraag van zijn invalshoek. Maatschappij: wie wint of verliest en de keten met "dus" (Q1). Recht: wat mag en wie betaalt schade (Q2). Privacy: welke maatregel en wat is het gat (Q3). Cultuur: wat komt erbij, wat verdwijnt, voor wie (Q4). Die vragen staan op het werkblad.
 Havo: drie argumenten uit drie invalshoeken; vwo: vier uit vier, en bij vwo een uitgewerkt tegenargument met weerwoord en bij de voorwaarde een onderzoeksplan (Q3.2).
 De eindopdracht dekt Q1 (effecten verklaren), Q2 (juridisch analyseren), Q3 (maatregel onderzoeken) en Q4 (cultuur). Het cijfer: het PTA van de school bepaalt de weging en of het formatief of summatief is.
 -->
@@ -203,7 +204,7 @@ clicks: 3
 </Stagger>
 
 <!--
-EIGEN WERK (0:19 tot 0:20). Drie regels; de volledige tekst en mijn twee keuzes over AI-hulp staan in de antwoorden. Ik zeg welke keuze ik heb gemaakt (A: geen AI voor het schrijven, alleen om een bron te zoeken die je zelf nakijkt; B: AI als sparringpartner voor een tegenargument en een taalcontrole, de argumenten, feiten en conclusie zijn van jou; elke vraag in het logboek) en ik zeg dat een gesprek geen straf is: het is een manier om te laten zien dat het van jou is.
+EIGEN WERK (0:19 tot 0:20). Drie regels; mijn twee keuzes over AI-hulp staan in het lesplan. Ik zeg welke keuze ik heb gemaakt (A: geen AI voor het schrijven, alleen om een bron te zoeken die je zelf nakijkt; B: AI als sparringpartner voor een tegenargument en een taalcontrole, de argumenten, feiten en conclusie zijn van jou; elke vraag in het logboek) en ik zeg dat een gesprek geen straf is: het is een manier om te laten zien dat het van jou is.
 Klik 1: eigen werk. Klik 2: logboek. Klik 3: gesprek. Daarna vraag ik: "Wat noteer je in het logboek? Wat deed ik zelf, welke hulp kreeg ik, wat veranderde mijn standpunt?"
 -->
 
@@ -224,6 +225,7 @@ Klaar? Loop de rubric door.
 SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1a tot en met c (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst je buur, dan ik. Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven, en het werkblad lever je aan het eind in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
 De leerlingen werken alleen. Ik controleer mijlpaal 2 (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar) en teken af. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4, en gebruikt dat feit later.
 Havo: standpunt, drie argumenten (elk bewering, reden, feit), tegenargument met weerwoord. Vwo: vier argumenten en een uitgewerkt tegenargument met weerwoord.
+Eerst twee minuten samen (wij doen): bij de stelling over gamen schrijft de klas op het wisbordje een tweede argument bij invalshoek recht: de bewering met een "want", dan een feit dat een ander kan nakijken. Wie twijfelt, krijgt een vraag: "Wat weet je nu al?" Daarna werkt iedereen alleen.
 Ik loop eerst langs de leerlingen die mijlpaal 1 niet of laat hadden. Ik stel per leerling één vraag: "Welk feit hoort bij dit argument, en uit welk jaar is het?"
 Bij 0:29 zeg ik: nog 2 minuten, schrijf je laatste zin af.
 -->

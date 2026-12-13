@@ -61,9 +61,16 @@ print(versleutel("HI"))
 
 Mijn voorspelling: ........................  Uitvoer: ........................
 
-**b.** Sam stuurt je dit bericht: `[31, 20, 15, 11]`. Ontsleutel het met het programma. Wat staat er?
+**b.** Volg de lus van `versleutel("HI")`. De eerste ronde staat erin. Vul de tweede ronde in.
 
-**c.** Test of het slot voor elk getal van 0 tot en met 54 terugkomt. Voeg dit toe en voer het uit:
+| ronde | letter | m | `pow(m, e, n)` | `uit` na deze ronde |
+| --- | --- | --- | --- | --- |
+| 1 | H | 8 | 17 | [17] |
+| 2 | I | | | |
+
+**c.** Sam stuurt je dit bericht: `[31, 20, 15, 11]`. Ontsleutel het met het programma. Wat staat er?
+
+**d.** Test of het slot voor elk getal van 0 tot en met 54 terugkomt. Voeg dit toe en voer het uit:
 
 ```python
 fouten = 0
@@ -76,13 +83,13 @@ print(fouten)
 
 Welk getal laat de test zien?
 
-**d.** Verander d in 26 en voer de test opnieuw uit. Welk getal laat hij nu zien?
+**e.** Verander d in 26 en voer de test opnieuw uit. Welk getal laat hij nu zien?
 
-**e.** Wat zeggen c en d over de keuze van d?
+**f.** Wat zeggen d en e over de keuze van d?
 
-**f.** Voer `print(versleutel("HALLO"))` uit. Wat valt je op bij de twee L's?
+**g.** Voer `print(versleutel("HALLO"))` uit. Wat valt je op bij de twee L's?
 
-**g.** Leg uit waarom dat handig is voor een aanvaller.
+**h.** Leg uit waarom dat handig is voor een aanvaller.
 
 ## Opdracht 3: Maak je eigen sleutel
 

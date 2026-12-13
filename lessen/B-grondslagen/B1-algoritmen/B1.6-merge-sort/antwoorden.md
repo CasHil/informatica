@@ -60,11 +60,28 @@ Ook goed: `i += 1` in plaats van `i = i + 1`.
 
 ## Opdracht 3
 
-**a.** (T1) De eerste twee zijn gewone gevallen (de tweede met rijen van ongelijke lengte). De derde is een randgeval: één rij is leeg.
+**a.** (T1)
 
-**b.** (T1) Met de functie uit 2c: `Alle tests geslaagd`.
+| ronde | `i` | `j` | vergelijking | gaat erachter |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 0 | 2 of 1? | 1 (rechts) |
+| 2 | 0 | 1 | 2 of 3? | 2 (links) |
+| 3 | 1 | 1 | 6 of 3? | 3 (rechts) |
+| 4 | 1 | 2 | 6 of 9? | 6 (links) |
 
-**c.** (T2) Bijvoorbeeld:
+Na ronde 4 is `links` op. De tweede lus onderaan doet niets, de derde zet de 9 erachter. De functie geeft `[1, 2, 3, 6, 9]` terug, na vier vergelijkingen.
+
+Veelgemaakte fouten: `i` en `j` na de ronde invullen in plaats van aan het begin; de 9 vergeten omdat die zonder vergelijken erachter gaat.
+
+**b.** (T1) De uitvoer is `[1, 2, 3, 6, 9]`, hetzelfde als bij a.
+
+**c.** (T1) De eerste twee zijn gewone gevallen (de tweede met rijen van ongelijke lengte). De derde is een randgeval: één rij is leeg.
+
+**d.** (T1) Met de functie uit 2c: `Alle tests geslaagd`.
+
+**e.** (I) Het programma stopt al bij de eerste test, met een `AssertionError` op die regel: de uitkomst is `[1, 2, 3, 4, 6]` in plaats van `[1, 2, 3, 4, 6, 9]`. Ook de derde test zou falen (uitkomst `[]`), maar die wordt niet meer bereikt.
+
+**f.** (T2) Bijvoorbeeld:
 
 ```python
 assert samenvoegen([7], []) == [7]
@@ -72,8 +89,6 @@ assert samenvoegen([2, 2], [2]) == [2, 2, 2]
 ```
 
 Beide slagen.
-
-**d.** (I) Het programma stopt al bij de eerste test, met een `AssertionError` op die regel: de uitkomst is `[1, 2, 3, 4, 6]` in plaats van `[1, 2, 3, 4, 6, 9]`. Ook de derde test zou falen (uitkomst `[]`), maar die wordt niet meer bereikt.
 
 ## Opdracht 4
 

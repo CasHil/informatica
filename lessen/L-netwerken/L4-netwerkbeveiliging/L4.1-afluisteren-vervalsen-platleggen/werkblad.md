@@ -84,6 +84,8 @@ print(round(aandeel(200, 50, 10000), 2))
 
 **b.** Typ de code over en controleer je voorspelling.
 
-**c.** Zoek uit tot hoeveel nepverzoeken per seconde de echte klanten niets merken. Gebruik een lus die `nep` in stappen van 10 laat oplopen, of redeneer het uit. ........
+**c.** Verander in de drie `print`-regels de capaciteit `200` in `400`. Wat verandert er aan de drie uitkomsten?
 
-**d.** Noem één ding dat deze functie niet laat zien over een echte aanval.
+**d.** Zoek uit tot hoeveel nepverzoeken per seconde de echte klanten niets merken. Gebruik een lus die `nep` in stappen van 10 laat oplopen, of redeneer het uit. ........
+
+**e.** Noem één ding dat deze functie niet laat zien over een echte aanval.

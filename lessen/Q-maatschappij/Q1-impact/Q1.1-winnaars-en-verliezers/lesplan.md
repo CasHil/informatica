@@ -69,7 +69,7 @@ Vraag daarna, met een naamstokje: "Een chat bewaart berichten voor altijd. Is da
 
 1. Slide 4, 1 minuut: "Tien bestuurders rijden elke ochtend dezelfde kant op. De hoofdweg staat vol: 30 minuten. De woonstraat ernaast is leeg, maar langer. Dan komt er een app die de snelste route zoekt."
 2. Slide 5, 2 minuten: "Een paar bestuurders krijgen de app. Wat gebeurt er?" Bordjes omhoog; turf de letters op het bord en zeg nog niet wat goed is. De meeste leerlingen kiezen A of C; in het model is B goed. De klas schrijft de letter bij opdracht 1a.
-3. Slide 6, 6 minuten: bedien de simulatie, ongeveer één klik per minuut. De klas vult bij elke klik de tabel van opdracht 1b in. Vraag bij klik 1: "Waarom wint ook wie geen app heeft?" (een auto minder op de hoofdweg). Vraag bij klik 3: "Waarom stopt het bij zes?" (de zevende zou 19 minuten doen in plaats van 18). Laat na klik 4 een leerling zeggen wie er verliest.
+3. Slide 6, 6 minuten: bedien de simulatie, ongeveer één klik per minuut. De klas vult bij elke klik de tabel van opdracht 1b in. Vraag bij klik 1: "Waarom wint ook wie geen app heeft?" (een auto minder op de hoofdweg). Vraag bij klik 3: "Waarom stopt het bij zes?" (de zevende zou 19 minuten doen in plaats van 18). Laat na klik 4 een leerling zeggen wie er verliest. De getallen van het model (reistijd met en zonder app): 0 apps 30 minuten; 1 app 13 en 28; 3 apps 15 en 24; 6 apps 18 en 18, met 6 auto's in de woonstraat.
 4. Slide 7, 1 minuut: "Verliezers gebruiken de techniek soms niet." De klas heeft het zelf gezien; nu krijgt het een naam.
 
 Zeg erbij: "Dit is een eenvoudig model. Het laat zien wat er kan gebeuren, niet wat er in een echte wijk gebeurt." Dat is het verschil tussen kan en vinden uit F2.1.
@@ -96,12 +96,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Wie is verliezer van de routeapp? | C (bewoners van de woonstraat) | 1 | Slide 9 opnieuw; vraag bij elke groep: "Gebruikt hij het, en wat merkt hij ervan?" |
+| 1b | 10 | Een bestuurder komt met de app sneller aan. Is hij een verliezer? (ja of nee) | Nee | 1 | Vraag: "Wat levert hij in?" Niets, hij wint tijd |
 | 2 | 12 | Welk effect was niet de bedoeling? | A (drukke woonstraten) | 2 | Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect) |
+| 2b | 12 | Een bestuurder komt met de routeapp sneller aan. Is dat een neveneffect? (ja of nee) | Nee | 2 | Vraag: "Waarvoor is de app gemaakt?" Dat is het bedoelde effect |
 | 3 | 14 | Meer auto's in de woonstraat. Wat volgt? | B (bewoners vinden het onveiliger) | 3 | Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik |
+| 3b | 14 | "Meer auto's. Minder geld bij de gemeente. Meer fietsen." Is dat een keten? (ja of nee) | Nee | 3 | Vraag: "Volgt dit uit het vorige?" Er staat geen "dus" tussen |
 | 4 | 16 | Noem één verliezer die niet op de deelstep rijdt | Voetgangers, mensen met een rolstoel, de gemeente | 1 | Maak opdracht 2a samen af met de vier vragen |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect. Moment 3b, ja: hij ziet een lijstje als een keten.
 - Moment 1, A: denkt dat winnaar en gebruiker hetzelfde zijn. B: kijkt alleen naar de reistijd. D: ziet geen kosten buiten de tijd. Vraag: "Wie hoort de auto's?"
 - Moment 2, B, C of D: noemt een bedoeld effect. Vraag: "Waarvoor is de app gemaakt?"
 - Moment 3, A: een gevolg uit een andere keten (geld). C: een oplossing in plaats van een gevolg. D: draait de richting om. Vraag: "Volgt het uit de vorige schakel?"
@@ -123,15 +127,17 @@ Wat een fout antwoord betekent:
 
 Wie bij moment 3 of 4 twijfelde, begint met jou aan opdracht 4. Vraag bij het rondlopen: "Hoe weet je dat schakel 3 uit schakel 2 volgt?" Geef opmerkingen over de aanpak, geen cijfer.
 
+Goed bij vwo opdracht 5: a woonstraat 16 en hoofdweg 22 minuten; b bij zes apps 18 en 18, een zevende doet 19 in de woonstraat en 18 op de hoofdweg, dus hij blijft; c het raadslid telt de bewoners niet mee, te meten bijvoorbeeld het aantal auto's per uur in de woonstraat; d een aanname die kan afwijken, bijvoorbeeld dat iedereen de snelste route kiest, en welk getal dan verandert.
+
 **Huiswerk:** opdracht 6 (ongeveer 10 minuten, niet inleveren). Vwo ook 5d en de vwo-vraag van opdracht 6 (samen ongeveer 10 minuten).
 
 ## Afsluiting (exit-ticket)
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje, alleen, met naam. Over een slimme videodeurbel: je ziet wie er aanbelt, en de bel filmt ook een stuk van de straat.
 
-1. Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1)
-2. Noem een bedoeld effect en een neveneffect. (doel 2)
-3. Schrijf een keten van drie schakels die een effect verklaart. (doel 3)
+1. Noem een winnaar en een verliezer die de deurbel niet gebruiken. (doel 1; goed: een voorbijganger die gefilmd wordt als verliezer, een buurman met minder inbraakrisico als winnaar)
+2. Noem een bedoeld effect en een neveneffect. (doel 2; bedoeld: zien wie er aanbelt of inbrekers afschrikken; neveneffect: buren en voorbijgangers worden gefilmd)
+3. Schrijf een keten van drie schakels die een effect verklaart. (doel 3; bijvoorbeeld: de bel filmt de straat, dus buren voelen zich bekeken, dus wantrouwen in de straat)
 
 Na de les: vraag 1 goed … % (alleen gebruikers genoemd … %), vraag 2 goed … %, vraag 3 goed … %. Is vraag 1 bij minder dan 80% goed, begin Q1.2 dan met één voorbeeld van een groep die de techniek niet gebruikt maar het wel merkt. Bij vraag 2 of 3: laat dan een neveneffect of een keten nog één keer op het bord zien.
 
@@ -163,7 +169,6 @@ Na de les: vraag 1 goed … % (alleen gebruikers genoemd … %), vraag 2 goed �
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- Q1.1` vanuit `tooling/projects/informatica`). Slide 6 gebruikt `components/Sluipverkeer.vue`; het beeld hangt alleen aan het kliknummer.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md) met alle getallen van het model, nagerekend.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - **Achtergrond, alleen als de klas ernaar vraagt:** navigatie-apps sturen in het echt verkeer door woonwijken (bron: Rijkswaterstaat, factsheet Beïnvloeden navigatiesystemen bij wegwerkzaamheden, https://www.rijkswaterstaat.nl/zakelijk/openbaar-bestuur/toolbox-slim-reizen/factsheets/beinvloeden-navigatiesystemen-bij-wegwerkzaamheden, geraadpleegd 2026-12-07). Noem een plaats of jaar alleen als je een recent bericht of gemeentelijk stuk hebt.

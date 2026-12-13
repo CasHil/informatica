@@ -115,7 +115,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: de leverancier kan de gemeente aanspreken, maar de burger klopt aan bij de gemeente. B: geeft het algoritme een eigen wil. D: legt het bij de burger.
 - Moment 4, B of C: heeft de briefvragen niet langs de situatie gelegd. D: ziet bezwaar niet als aparte waarborg.
 
-**Slide 14, 4 minuten: het echte geval.** Na elk feit schrijft iedereen welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg of C herstel.
+**Slide 14, 4 minuten: het echte geval.** Na elk feit schrijft iedereen welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg of C herstel. Help wie twijfelt met een vraag: "Wat weet je nu al over deze drie?"
 
 1. Nationaliteit telde mee: geen van drie. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Verwijs naar de proxy uit I2.6.
 2. Grote bedragen terugbetalen: C, herstel.
@@ -186,8 +186,8 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 4 (`Proefrit`) is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 7 (`Besluitlijn`) en slide 10 (`Brief`) hangen alleen aan het kliknummer.
-- Thuis een computer met Python 3.11 of nieuwer voor opdracht 4 en 6. De uitvoer van opdracht 4 staat in de antwoorden.
+- Slide 4 (de proefrit) is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 7 (de drie besluitlijnen) en slide 10 (de brief) bedien je met klikken.
+- Thuis een computer met Python 3.11 of nieuwer voor opdracht 4 en 6. De uitvoer van opdracht 4c is 60.7, 63.2, 64.6, 65.5 en 66.2 (één regel per ronde). Met 50 en 50 (opdracht 4d) is dat 53.6, 52.6, 52.1, 51.7 en 51.5.
 - **Bronnen en jaartallen (feiten over regelgeving en voorbeelden veranderen).** Niet alles hieronder is gecontroleerd in de bron; kijk het na vóór je het gebruikt.
   - Verordening (EU) 2016/679, de AVG: artikel 22 (geautomatiseerde individuele besluitvorming; lid 1 het recht, lid 2 de uitzonderingen, lid 3 de waarborgen) en artikel 15 lid 1 sub h (nuttige informatie over de onderliggende logica). Nakijken: de lidnummers op eur-lex.europa.eu.
   - Algemene wet bestuursrecht (Awb): artikel 3:46 (deugdelijke motivering), artikel 6:7 (bezwaartermijn zes weken). Nakijken op wetten.overheid.nl, en dat de termijn voor het besluit in jullie voorbeeld ook zes weken is.

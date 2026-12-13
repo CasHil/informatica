@@ -102,18 +102,22 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Afwijking na 1000 stappen is 1,4e-12. Na 10 000? | A (1,4e-10) | 1 | Terug naar slide 4, lees samen de exponenten af |
+| 1b | 8 | Een simulatie geeft 4,41 m en de meting is 4,9 m. Is dat de afwijking van vandaag? (ja of nee) | Nee | 1 | Zeg: vandaag meet je het verschil tussen een som en het getal dat het moet zijn |
 | 2 | 11 | Hoe vaak draait `while t < 0.8` met tijdstap 0,1? | C (9) | 2 | Terug naar slide 10, klik 8 |
+| 2b | 11 | Is één ronde van de lus hetzelfde als één seconde simulatietijd? (ja of nee) | Nee | 2 | Zeg: een ronde is één keer het blok; bij dt = 0,1 is dat een tiende seconde |
 | 3 | 14 | Welke lus telt bij elke grens goed? | B (`range(round(grens / dt))`) | 3 | Terug naar slide 13, noem de drie fouten |
 | 4 | 15 | Opdracht 1c: hoeveel ronden bij grens 0,5? | 5 | 2 | Opdracht 1c samen doen |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling verwart de fout van de tijdstap met de afrondfout.
 - Moment 1, B: rekent tien keer zoveel fout. C: denkt dat de fout gelijk blijft. D: rekent duizend keer zoveel. (De echte waarde is 1,6e-10.)
+- Moment 2b, ja: de leerling verwart rondes met seconden.
 - Moment 2, A (7): telt tot 0,7. B (8): rekent zoals op papier. D (10): neemt het antwoord van 1,0 over.
 - Moment 3, A: een ronde te veel bij 0,8. C: `int` kapt af en geeft 2 bij 0,3. D: `t` wordt nooit precies 1,0, dus de lus stopt niet.
 - Moment 4, 6: denkt dat het altijd een ronde te veel is. Bij 0,5 komt de som precies goed uit.
 
-**Slide 15, 5 minuten: werkblad opdracht 1.** Doe 1a (grens 0,8: 9 ronden) voor, terwijl de klas meezegt. 1b (grens 0,9: 10 ronden) doen ze in tweetallen, 1c (grens 0,5: 5 ronden) alleen. Laat het antwoord op 1c op het wisbordje zien (moment 4).
+**Slide 15, 5 minuten: werkblad opdracht 1.** Doe 1a (grens 0,8: 9 ronden) voor, terwijl de klas meezegt. 1b (grens 0,9: 10 ronden) doen ze in tweetallen, met een vraag als hulp: "Wat weet je nu al van ronde 8 en 9?" 1c (grens 0,5: 5 ronden) alleen. Laat het antwoord op 1c op het wisbordje zien (moment 4).
 
 ## Zelfstandig werken
 
@@ -170,8 +174,8 @@ Deze les is alleen voor vwo; havo slaat hem over.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De onderdelen `FoutSpoor` (slide 4 en 12) en `TijdLus` (slide 10) staan in `components/`.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 4, 10 en 12 zijn animaties: bedien ze in het venster dat de klas ziet.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer, bijvoorbeeld Thonny. De getallen zijn nagerekend met Python 3.15. Alleen `sum([0.1] * 10)` in opdracht 5a verschilt per versie: 1.0 vanaf 3.12, 0.9999999999999999 daarvoor. De lussen geven op elke versie hetzelfde.
-- De getallen op slide 4, 10 en 12 rekent JavaScript met dezelfde kommagetallen als Python; ze zijn naast Python gelegd en gelijk.
+- De getallen op slide 4, 10 en 12 zijn naast Python gelegd en gelijk.
 - Opdracht 4 gebruikt de bal van R1.3, zodat de leerlingen hun 4,41 m terugzien.

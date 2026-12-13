@@ -66,7 +66,7 @@ Vraag daarna mondeling: "Een byte heeft acht bits. Wat is het grootste getal dat
 | 4 | 13 en 14 | Een router leest het begin van het adres en geeft door | Hoe routers routes uitwisselen |
 | 5 | 15 | De route ligt niet vast: bij uitval geldt een andere regel | Hoe een router van de uitval hoort |
 
-**Slides 3 en 4, 8 minuten: het rollenspel.** Zeven leerlingen krijgen een rolkaart uit [kaarten.md](kaarten.md): Sam, DNS, R1, R2, R3, R4 en de server. De rest schrijft op: "Wie wist de hele route, en waarom (niet)?"
+**Slides 3 en 4, 8 minuten: het rollenspel.** Zeven leerlingen krijgen een van de [rolkaarten](kaarten.md): Sam, DNS, R1, R2, R3, R4 en de server. De rest schrijft op: "Wie wist de hele route, en waarom (niet)?"
 
 Zet de opstelling vóór de bel klaar: Sam vooraan links met DNS ernaast, dan R1, daarnaast R2 en R4 (boven en onder het pad), dan R3 en rechts de server.
 
@@ -113,23 +113,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welk adres kan geen IPv4-adres zijn? | B (198.51.100.256) | 1 | Slide 6, klik 2; twee foute adressen op het bord |
+| 1b | 7 | Is school.example.nl een IPv4-adres? (ja of nee) | Nee | 1 | Herhaal: een adres is vier getallen met punten; een naam is geen adres |
 | 2 | 10 | Waarom is IPv6 nodig? | D (te weinig IPv4-adressen) | 1 | Laat de klas het sommetje van slide 8 navertellen |
 | 3 | 12 | Welk adres geeft DNS voor school.example.nl? | C (192.0.2.40) | 2 | Zoek samen: eerst de naam, dan het adres in die rij |
+| 3b | 12 | Bezorgt DNS het pakketje bij de server? (ja of nee) | Nee | 2 | Herhaal: DNS geeft alleen een adres; de routers brengen het pakketje |
 | 4 | 14 | Pakketje voor 203.0.113.9 bij R2: waarheen? | A (R3) | 3 | Teken R2 met twee pijlen, onderstreep het begin |
+| 4b | 14 | Is de server een router? (ja of nee) | Nee | 3 | Herhaal: een router geeft door; de server is het eindpunt |
 | 5 | 16 | Van D naar 198.51.100.25: hoeveel routers? | B (3) | 3 | Doe opdracht 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A, C of D: denkt dat een kort getal of een rond getal niet mag. Alles van 0 tot en met 255 mag.
+- Moment 1b, ja: de leerling ziet een naam als een soort adres.
 - Moment 2, A: denkt dat een groter adres sneller is. B of C: haalt naam, adres en DNS door elkaar.
 - Moment 3, A: leest slordig. B of D: pakt de verkeerde rij.
+- Moment 3b, ja: de leerling denkt dat DNS het pakketje ook doorstuurt.
+- Moment 4b, ja: de leerling ziet elke computer in het netwerk als router.
 - Moment 4, B: volgt de eerste regel in plaats van de passende. C: denkt dat een router de server kent.
 - Moment 5, 2: vergeet router C. 4 of 5: telt de laptop of het bezorgen als router.
 
 **Slide 16, 4 minuten: werkblad opdracht 1.**
 
 1. Doe 1a voor op het bord: "Begin bij A. Het adres begint met 192.0.2. De tabel van A zegt: B. Bij B staat: bezorgen."
-2. Tweetallen doen 1b (A, C, D).
+2. Tweetallen doen 1b (A, C, D). Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Iedereen doet 1c alleen (D, C, A). Daarna moment 5 op het wisbordje.
 
 Wie snel klaar is, doet 1d.
@@ -147,7 +153,7 @@ De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De 
 | 3 | Zoek op met DNS | in de les | in de les |
 | 4 | Lees een traceroute | in de les | extra |
 | 5 | IPv6 narekenen, DNS in stappen | extra | in de les |
-| 6 | Python: `geldig_ipv4` | huiswerk | huiswerk |
+| 6 | Python: `geldig_ipv4` voorspellen en aanpassen | huiswerk | huiswerk |
 
 Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 kost thuis 15 tot 20 minuten met een computer.
 

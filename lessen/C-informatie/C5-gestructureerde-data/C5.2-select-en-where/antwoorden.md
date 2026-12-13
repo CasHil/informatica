@@ -53,7 +53,7 @@ WHERE woonplaats = 'Utrecht' AND klas = '4V';
 | c (T1) | `SELECT cijfer_id, cijfer FROM cijfers WHERE leerling_id = 7;` | 3 | (17, 4.0), (18, 6.0), (24, 5.0) |
 | d (T1) | `SELECT voornaam FROM leerlingen WHERE klas = '4H' AND woonplaats = 'Zeist';` | 2 | Sam en Milan |
 
-Bij 3b is er geen `WHERE`: alle rijen doen mee. Wie hier `WHERE` toevoegt, heeft de ontdekking van slide 3 niet onthouden (kolommen én rijen: rijen mag "alle" zijn).
+Bij 3b haal je de `WHERE` weg en voeg je een kolom toe: alle rijen doen mee. Wie hier `WHERE` toevoegt, heeft de ontdekking van slide 3 niet onthouden (kolommen én rijen: rijen mag "alle" zijn).
 
 **e.** (T1) De voorspellingen uit 3a tot en met 3d kloppen met de tabel hierboven.
 

@@ -72,7 +72,7 @@ clicks: 5
 <Stempel />
 
 <!--
-ONTDEKKEN (0:08 tot 0:11). Eerst laat ik de klas voorspellen, dan klik ik. Het stempel is de hash van het geheim van Sam en het bericht samen (kersen-42 is bedacht voor dit voorbeeld).
+ONTDEKKEN (0:08 tot 0:11). Eerst laat ik de klas voorspellen, dan klik ik. Het stempel is de hash van het geheim van Sam en het bericht samen (kersen-42 bestaat niet echt).
 Klik 0: "Sam rekent het stempel uit: de hash van zijn geheim en het bericht. aa129398."
 Klik 1: "Bank kent het geheim, rekent hetzelfde uit. Gelijk: het komt van Sam en niet veranderd."
 Klik 2: ik laat de klas voorspellen: "Eve verandert 'Noor 5' in 'Eve 500' en houdt het stempel. Wat rekent de bank uit?" Een andere hash: 9cfebdf8. Ongeldig.
@@ -149,6 +149,7 @@ CONTROLE 2 (0:19 tot 0:20). Doel 1. De bordjes gaan tegelijk omhoog.
 Goed: A. Maken met de private sleutel (alleen Sam), controleren met de publieke (iedereen).
 Wie B kiest, wisselt de sleutels om: dat was het hangslot van vorige les. Ik teken beide naast elkaar: hangslot, iedereen sluit, alleen Sam opent; handtekening, alleen Sam sluit, iedereen opent.
 Wie C kiest, ziet niet dat controleren door iedereen het doel is. Wie D kiest, ziet niet dat alleen de eigenaar mag maken (anders kan Eve ook tekenen).
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "Is een plaatje van je naam onder een tekst een digitale handtekening? Ja of nee." Goed: nee. Een plaatje kun je bij elk bericht zetten; een handtekening hangt van het bericht af (slide 4). Wie ja zegt, denkt aan een kopieerbare handtekening.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 2 en 4.
 -->
 
@@ -182,6 +183,7 @@ clicks: 1
 CONTROLE 3 (0:24 tot 0:25). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: B. Het certificaat is de handtekening van een vertrouwde partij onder naam en slot.
 Wie A of C kiest, kijkt naar het slot zelf; het slot bewijst zijn eigenaar niet. Wie D kiest, vergeet Eve: iedereen kan een slot maken met elke naam.
+CONTROLE 3b en 3c, doel 2, mondeling op het wisbordje: "Is Sams open slot zelf een certificaat? Ja of nee." Goed: nee, een certificaat is de handtekening van een vertrouwde partij onder naam en slot. En: "Eve tekent haar eigen certificaat. Loopt de keten dan tot een partij in je apparaat? Ja of nee." Goed: nee.
 Heeft minder dan 80% het goed, dan laat ik slide 10 zien, klik 1 en 3 naast elkaar.
 -->
 
@@ -216,6 +218,7 @@ clicks: 1
 CONTROLE 4 (0:28 tot 0:29). Doel 3. De bordjes gaan tegelijk omhoog.
 Goed: D. De site bewaart alleen het open slot.
 Wie A of B kiest, denkt nog aan inloggen met wachtwoord (E2.3). Wie C kiest, verwisselt de sleutels: de private sleutel verlaat het apparaat nooit.
+CONTROLE 4b, doel 3, mondeling op het wisbordje: "Is inloggen met een wachtwoord uitdaging en antwoord? Ja of nee." Goed: nee, bij een wachtwoord gaat het geheim zelf over de lijn.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 12, klik 0 en klik 3, en laat ik de klas zeggen wat er bewaard wordt.
 -->
 

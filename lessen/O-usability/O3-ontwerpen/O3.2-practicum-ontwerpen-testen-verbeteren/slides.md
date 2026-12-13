@@ -52,6 +52,7 @@ Klik 1, 2, 3: de uitslag van een test met vier testers, per keuze met de ernst. 
 Klik 4: "Wie een verwachting had, kon zien of die klopte. Maar niemand had hem opgeschreven. Dan kan iedereen achteraf zeggen dat hij het wist." Dat is het idee van vandaag: de verwachting staat vóór de test op papier.
 De klas let op wie een verwachting had en of daar een getal bij hoorde. Na klik 4 verklaart een leerling waarom niemand kon zien wie gelijk had.
 Deze uitslag bewijst niet dat Fitts klopt; hij laat zien hoe je een verwachting toetst.
+Nieuw geval om af te sluiten: "Een klasgenoot zegt: mijn menu is beter geworden. Wat vraag je hem?" Beter bij welke taak, bij hoeveel testers, welk getal.
 -->
 
 ---
@@ -89,6 +90,7 @@ Klik 1: "Het model: Fitts uit O1.3. Groot en dichtbij raak je sneller."
 Klik 2: "Mijn verwachting: minstens twee van twee testers tikken Boek de eerste keer goed. Dat kan een test laten zien of niet. Als een tester ernaast tikt, klopt mijn verwachting niet en weet ik wat ik moet veranderen."
 Klik 3: "Een verwachting als 'Gebruikers vinden het fijn' kan een test nooit weerleggen. Zo'n zin helpt niemand."
 Verbinding: ik zeg hardop dat het model uit O1.3 de reden van de keuze is en dat de verwachting hoort bij de test die ze daarna doen: van model naar ontwerp naar test.
+Wij doen: "De datum staat in donkergrijs, niet in lichtgrijs. Welk model, welke verwachting?" Kleur en contrast; "2 van 2 testers lezen de datum zonder te vragen".
 Wat er niet bij komt: nieuwe modellen. De klas gebruikt de modellen uit O3.1; ze staan ook achter op het werkblad.
 -->
 
@@ -104,6 +106,7 @@ clicks: 1
 CONTROLE 1 (0:09 tot 0:10; binnen de tijd van het voordoen, dat dus 2 minuten duurt). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is C: een aantal, een taak, een grens. Wie A, B of D kiest, schrijft een mening of een gevoel op: dat kan een test niet weerleggen. Ik vraag: "Welk getal kun je tellen?"
 Valt het tegen, dan bouwen we de drie zinnen op het bord om tot een telbare verwachting en gaat de klas daarna pas het practicum in.
+CONTROLE 1b (mondeling, wisbordjes ja of nee): "Je kiest een lichtgrijze datum omdat je dat mooi vindt. Is dat een ontwerpkeuze in deze les?" Goed: nee, er is geen model en geen verwachting.
 Vervolgvraag: "Schrijf een verwachting bij: het menu heeft drie links in plaats van negen." Voorbeeld: "Beide testers vinden Boek zonder te zoeken."
 -->
 
@@ -117,6 +120,7 @@ Vervolgvraag: "Schrijf een verwachting bij: het menu heeft drie links in plaats 
 PLANNING (0:10 tot 0:11, een halve minuut per slide voor 8 en 9). Ik loop de tijdlijn af. Mijlpaal 1: ontwerp v1 klaar, ik kijk mee en teken af terwijl jullie testen. Mijlpaal 2: twee tests gedaan, de testers tekenen het notulistblad. Mijlpaal 3: de verbeterlijst, ik teken af met één vraag aan beide leerlingen. Mijlpaal 4: versie 2 in het dossier; wat nog niet af is, maak je thuis af en ik teken het begin van O3.3 af.
 Wie sneller is, gaat door met het volgende blok; wie achterloopt, laat ik niet hangen: hij zegt het me bij mijlpaal 1.
 Het dossier is het werkblad. Wat telt voor je cijfer, staat op de volgende slide en in het lesplan van O3.3.
+CONTROLE 1c (mondeling, wisbordjes ja of nee): "Is het cijfer dat je aan het eind krijgt een mijlpaal?" Goed: nee, een mijlpaal is een moment tijdens het werk waarop je laat zien wat er ligt. Nieuw geval om af te sluiten: "Jullie testers hebben het notulistblad getekend, maar de matrix is nog leeg. Welke mijlpalen zijn gehaald?" Mijlpaal 1 en 2.
 -->
 
 ---
@@ -144,8 +148,8 @@ Werkblad: de volledige opdrachten staan op het werkblad, onder "Kies een opdrach
 - Eigen werk: hulp noteer je
 
 <!--
-BEOORDELING (0:11, een halve minuut). Ik zeg vier dingen. (1) Het prototype en de test zijn voor jullie samen, in O3.3 komt daar een onderbouwing bij die je alleen schrijft: dat is wat het cijfer individueel maakt. (2) Het volledige beoordelingsmodel (acht onderdelen, niveaus en weging) staat in het lesplan en in de antwoorden van O3.3, en op het werkblad van O3.3. (3) Eigen werk: schetsen, ontwerpkeuzes, notities en verbeterpunten zijn van jullie. Mag je een hulpmiddel gebruiken (bijvoorbeeld AI om een tekst te lezen), dan schrijf je op welk en waarvoor, in het logboek op het werkblad. (4) Als de docent een keuze in jouw ontwerp aanwijst, leg je hem uit.
-Mijn keuze over AI-hulp bepaal ik vóór deze les (twee keuzes in de antwoorden van O3.3) en zeg ik hier.
+BEOORDELING (0:11, een halve minuut). Ik zeg vier dingen. (1) Het prototype en de test zijn voor jullie samen, in O3.3 komt daar een onderbouwing bij die je alleen schrijft: dat is wat het cijfer individueel maakt. (2) Het volledige beoordelingsmodel (acht onderdelen, niveaus en weging) staat in het lesplan van O3.3 en op het werkblad van O3.3. (3) Eigen werk: schetsen, ontwerpkeuzes, notities en verbeterpunten zijn van jullie. Mag je een hulpmiddel gebruiken (bijvoorbeeld AI om een tekst te lezen), dan schrijf je op welk en waarvoor, in het logboek op het werkblad. (4) Als de docent een keuze in jouw ontwerp aanwijst, leg je hem uit.
+Mijn keuze over AI-hulp bepaal ik vóór deze les (twee keuzes, zie het lesplan van O3.3) en zeg ik hier.
 -->
 
 ---

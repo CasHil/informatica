@@ -12,7 +12,7 @@
 | **Volgende les** | geen; het eindproject is hiermee klaar en gaat naar het nakijken |
 | **Voorkennis** | belanghebbenden en waarden (F3.3), de drie ethische lenzen gevolgen, plichten en rechten, deugden (F3.3), een fout van het ontwerp is meestal niet de fout van de gebruiker (F1.1), de testers, de reactie van de gebruiker en het testrapport (P.10, P.11), terugkijken op een practicum met een concreet moment (D1.25) |
 
-**Mijlpaal 12: de terugblik** ([beoordeling eindproject, P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject)). Vandaag is bewijs voor onderdeel 10, terugblik (10%, alleen), en onderdeel 8, samenwerken en proces (10%, alleen). Niveau 2 vraagt wat werkte met een voorbeeld, wat het product voor de gebruiker doet, en een ethische vraag met wat de groep eraan deed. Niveau 3 vraagt ook een concreet moment en de ethische vraag van twee kanten; vwo voegt een dilemma en een vakgebied toe.
+**Mijlpaal 12: de terugblik.** Vandaag is bewijs voor onderdeel 10, terugblik (10%, alleen), en onderdeel 8, samenwerken en proces (10%, alleen). Niveau 2 vraagt wat werkte met een voorbeeld, wat het product voor de gebruiker doet, en een ethische vraag met wat de groep eraan deed. Niveau 3 vraagt ook een concreet moment en de ethische vraag van twee kanten; vwo voegt een dilemma en een vakgebied toe.
 
 **Groep en alleen.** Opdracht 2 en 3 doet de groep samen; dat is de groepsreflectie uit P.1. De terugblik (opdracht 4 tot en met 6) schrijft elke leerling zelf en levert die zelf in.
 
@@ -107,17 +107,24 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Wie telt mee in je tabel? | C (ook wie het niet gebruikt maar er last van heeft) | 1 | Een deurbel-app: wie wint, wie verliest? (de buurman die gefilmd wordt) |
+| 1b | 8 | Opa gebruikt Kluslijst niet, dus hij kan er niet door verliezen. Klopt dat? (ja of nee) | Nee | 1 | Vraag: "Kan opa de lijst zien?" Wie niet gebruikt, kan toch verliezen |
 | 2 | 10 | Opa heeft geen computer. Wat doe je eraan? | B (een afdruk van de lijst ophangen) | 1 | Een ander product: welk klein verlies kun je verkleinen? |
+| 2b | 10 | "We doen niets, het is maar een schoolproject." Is dat een maatregel? (ja of nee) | Nee | 1 | Vraag: "Wat als dit het echte product van Ria was?" |
 | 3 | 12 | Welke zin is een echt moment? | D (de zin met les 6 en wat je voortaan doet) | 2 | Twee zinnen op het bord: moment of niet? |
+| 3b | 12 | "Ik ga beter communiceren." Is dat een moment? (ja of nee) | Nee | 2 | Vraag: "Wanneer was dat? Wat deed je toen?" |
 | 4 | 14 | "Iedereen heeft recht op een maaltijd." Welke lens? | B (plichten en rechten) | 3 | Slide 13 nog eens: lees bij elke lens één zin voor en laat raden |
+| 4b | 14 | Pauzehap wordt de enige manier om te bestellen: sneller, maar niet voor iedereen. Is dat een dilemma? (ja of nee) | Ja | 3 | Vraag: "Welke twee goede dingen botsen?" Snelheid en voor iedereen |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling denkt dat alleen gebruikers winnen of verliezen. Moment 2b, ja: hij ziet niets doen als een maatregel.
 - Moment 1, A of D: telt alleen de gebruikers; ga terug naar de leerling zonder telefoon op slide 4. B: denkt dat de tabel over de makers gaat.
 - Moment 2, A: kijkt weg van de verliezer. C: legt het probleem bij opa; herinner aan F1.1, een fout van het ontwerp is meestal geen fout van de gebruiker. D: vindt dat het product bij elk verlies moet stoppen. Vraag: "Wie verliest dan?"
-- Moment 3, A, B of C: een algemene zin. Vraag: "Wanneer was dat? Wat deed je toen?"
+- Moment 3, A, B of C: een algemene zin. Vraag: "Wanneer was dat? Wat deed je toen?" Moment 3b, ja: dezelfde fout.
 - Moment 4, A: telt wie wint en verliest; hier gaat het om een recht. C: denkt aan wat een goed mens doet.
+- Moment 4b, nee: de leerling ziet geen botsing tussen twee goede dingen.
 
+**Wij doen, slide 12.** Na moment 3 maakt de klas samen een moment van "ik ga beter communiceren". Help met een vraag: "Wanneer was dat?" Goed: een les, wat er gebeurde, en wat je voortaan doet. Daarna schrijft elke leerling zelf (opdracht 4).
 **Slide 15, 2 minuten.** Vooral voor vwo; havo luistert mee. Een kleine test zegt iets, maar niet alles. Bij Kluslijst: de taken lukten bij drie testers, maar daaruit volgt niet dat gezinnen klussen eerlijker verdelen. Drie testers vinden ongeveer twee van de drie problemen (P.10, opdracht 5).
 
 ## Zelfstandig werken
@@ -145,6 +152,15 @@ Vraag bij het rondlopen: staat er iemand in de tabel die het product niet gebrui
 Vraag bij 4b en 4c: "Is dit een moment of een algemene zin?" Zeg niet wat ze moeten vinden; het cijfer komt achteraf, met het raamwerk van P.1.
 
 **Huiswerk:** de terugblik afmaken (havo ongeveer 10 minuten) en de tweede beoordeling van de groepsgenoten (5 minuten; een signaal voor jou, geen cijfer). Vwo maakt ook opdracht 5 en 6 (ongeveer 20 minuten). Spreek af wanneer de terugblik binnen moet; die zit niet in de repository, want hij is individueel.
+
+Wat je zoekt in een terugblik:
+
+- Een voorbeeld uit het eigen project en wat het product voor de gebruiker doet.
+- Een ethische vraag, van twee kanten bekeken, met wat de groep eraan deed.
+- Een moment met een handeling voor de volgende keer, bij proces en bij samenwerking.
+- Vwo: een dilemma met de drie lenzen, een eigen keuze met het sterkste tegenargument, en een vakgebied met wat de test niet bewijst.
+
+Voorbeeld voor het dilemma van Kluslijst (opdracht 5): de lijst toont een ranglijst van wie de meeste klussen deed. Gevolgen: motivatie tegenover schaamte. Plichten en rechten: een kind heeft recht op respect, niet op een publieke vergelijking. Deugden: een zorgzame ouder waardeert inzet en vergelijkt niet met een cijfer. De lenzen hoeven niet hetzelfde te zeggen. Bij opdracht 6: de taken lukten bij drie testers, maar daaruit volgt niet dat gezinnen eerlijker verdelen.
 
 ## Afsluiting (exit-ticket)
 
@@ -186,10 +202,9 @@ Na de les: vraag 1 persoon en maatregel … % (alleen een gebruiker … %), vraa
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- P.12` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling; de terugblik wordt ingeleverd. De [antwoorden](antwoorden.md) hebben de tabellen van Pauzehap en Kluslijst, voorbeeldterugblikken op drie niveaus, het dilemma met de drie lenzen en het vakgebied voor Kluslijst.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De terugblik wordt ingeleverd.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket en de blaadjes voor de tweede beoordeling door groepsgenoten (P.1).
 - Per leerling het logboek; per groep de reactie van de gebruiker of het testrapport.
-- Slide 4 en 9 gebruiken `WintVerliest.vue` (sets `pauzehap` en `kluslijst`), slide 11 `Moment.vue`. Het beeld hangt alleen aan het kliknummer.
+- Slide 4, 9 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bron voor "drie testers vinden ongeveer twee van de drie problemen": Nielsen en Landauer, "A mathematical model of the finding of usability problems", INTERCHI'93 (1993); zie P.10. Controleer titel en jaar voordat je de bron noemt.
 - De drie lenzen komen uit F3.3 (bron: Stanford Encyclopedia of Philosophy, Virtue Ethics, https://plato.stanford.edu/ENTRIES/ethics-virtue/, geraadpleegd 2026-12-08). Gebruik de termen van je eigen methode als die afwijken.

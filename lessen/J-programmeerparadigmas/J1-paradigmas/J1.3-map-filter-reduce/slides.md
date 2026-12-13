@@ -251,6 +251,7 @@ reduce(maal, [1, 2, 3, 4], 1)
 <!--
 CONTROLE 3 (0:31 tot 0:32). Wisbordjes gaan tegelijk omhoog. Antwoord D: 1, 2, 6, 24.
 A: telt op. B: alleen de laatste. C: alleen de beginwaarde. Heeft minder dan 80% het goed, schrijf dan de stand voor stand uit op het bord.
+Daarna controle 3b, mondeling op het wisbordje: "Komt er bij reduce(plus, [3, 5], 0) een lijst uit, ja of nee?" Nee: één waarde, 8. Ja betekent dat de leerling reduce met map en filter verwart; schrijf dan de stand voor stand uit.
 -->
 
 ---

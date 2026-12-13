@@ -42,7 +42,7 @@ Tweede vraag, mondeling, uit C2.1: "Een school bewaart gegevens van leerlingen. 
 
 <!--
 OVERZICHT (0:03 tot 0:04). Eerste les van de unit, dus eerst de lijn van het geheel.
-Ik zeg: "Aan het eind van deze zes lessen kun je een situatie omzetten in een model en een echte database bouwen. Het model komt eerst, want de tabellen volgen eruit." Vandaag is dat de eerste stap: entiteiten, attributen en verbanden. Ik kondig alleen aan wat in de lessen van deze unit staat.
+Ik zeg: "Aan het eind van deze zes lessen kun je een situatie omzetten in een model en een echte database bouwen. Het model komt eerst, want de tabellen volgen eruit." Vandaag is dat de eerste stap: entiteiten, attributen en verbanden.
 -->
 
 ---
@@ -138,7 +138,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking: de klas heeft zelf gevonden dat "horen bij elkaar" niet genoeg is.
+DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking: de klas heeft zelf gevonden dat "horen bij elkaar" niet genoeg is.
 Waarom dit ertoe doet: wie een database bouwt zonder plan, bouwt tabellen die later niet kloppen. Een verkeerd bepaald verband zit straks verkeerd in elke tabel.
 Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van de doelen: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 in rij c van opdracht 2 en in het exit-ticket.
 -->
@@ -176,6 +176,7 @@ clicks: 2
 
 <!--
 UITLEG stap 1b (0:15 tot 0:17). Eén nieuw idee: attribuut. Klik 1: bij Lid. Ik vraag de klas: "Welk gegeven van een lid staat in het verhaal?" Klik 2: de rest.
+Nieuw geval: "Noem een attribuut van trainer dat niet in het verhaal staat." Dan: "Is Joris een entiteit of een attribuut?"
 "Sam is geen attribuut van Lid. Sam is één lid, met als naam Sam."
 Welk attribuut een sleutel is, komt pas in H1.2.
 -->
@@ -193,6 +194,7 @@ CONTROLE 1 (0:17 tot 0:18), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: C. De andere drie zijn gegevens van een lid of team.
 Wie A, B of D kiest, noemt een gegeven. Ik vraag: "Heeft het zelf gegevens?" Een toernooi heeft naam, datum en plaats.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik per kader welke gegevens erin staan.
+Controle 5, mondeling: "Is geboortejaar een attribuut van lid, ja of nee? En Sam?" Goed: ja, en nee, want Sam is één lid. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---

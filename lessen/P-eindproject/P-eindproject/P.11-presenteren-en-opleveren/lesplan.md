@@ -12,7 +12,12 @@
 | **Volgende les** | P.12 Terugkijken: wat heb je gemaakt en wat doet het met mensen? |
 | **Voorkennis** | het testrapport met bekende gebreken (P.10), een demo met een voorbereide proef, de vier onderdelen en de eindbalans (D1.25), een product met eisenlijst en tests (P.2, P.5 tot en met P.9), de README met vier vragen (P.9), de repository van de groep (P.4, P.5) |
 
-**Mijlpaal 11: opgeleverd en gepresenteerd** ([beoordeling eindproject, P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject)). Vandaag is bewijs voor onderdeel 7, oplevering en presentatie, en voor het samenwerken per leerling (onderdeel 8). Niveau 2 vraagt een compleet opleverdossier en een pitch met probleem, gebruiker, proef en terugblik, waarin iedereen spreekt. Niveau 3 vraagt ook een reactie van de gebruiker en vragen beantwoorden zonder af te lezen; de vier criteria in de [antwoorden](antwoorden.md) werken dit onderdeel uit.
+**Mijlpaal 11: opgeleverd en gepresenteerd.** Vandaag is bewijs voor onderdeel 7, oplevering en presentatie, en voor het samenwerken per leerling (onderdeel 8). Niveau 2 vraagt een compleet opleverdossier en een pitch met probleem, gebruiker, proef en terugblik, waarin iedereen spreekt. Niveau 3 vraagt ook een reactie van de gebruiker en vragen beantwoorden zonder af te lezen. De vier criteria van de feedbackkaart (elk 0 tot 3):
+
+1. Gebruiker en probleem: na twee minuten kan een bezoeker in één zin zeggen voor wie het is en welk probleem het oplost.
+2. De proef: de voorbereide proef werkt en laat de taak van de gebruiker zien.
+3. Bewijs en eerlijkheid: een aantal testers en wat ze deden, plus de bekende gebreken.
+4. Iedereen spreekt en beantwoordt een vraag over zijn deel.
 
 **Het opleverdossier is geen nieuw werk.** Het is de repository van de groep (P.4, P.5): de README van P.9, bijgewerkt met de bekende gebreken uit het testrapport van P.10, plus een kop voor de volgende maker. Het product is bevroren sinds P.9.
 
@@ -109,18 +114,30 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | "Drie testers deden taak 1 zonder hulp." Welk deel? | D (bewijs uit de test) | 1 | Nog drie zinnen op het bord: welk deel? |
+| 1b | 8 | "Wij maakten Kluslijst met een while-lus." Is dat een pitch voor Ria? (ja of nee) | Nee | 1 | Vraag: "Wat weet Ria dan nog niet?" Voor wie het is en of het werkt |
 | 2 | 10 | Welk feit zeg je aan Ria? | B (drie testers kozen de dag zonder hulp) | 1 | Nog twee feiten; vraag hardop: helpt dit haar beslissen? |
-| 3 | 12 | Wat heeft Ria nodig om het zonder jou te gebruiken? | C (hoe ze het start, wat het kan en niet kan) | 2 | Loop samen de README van Kluslijst door (in de antwoorden) |
+| 2b | 10 | Je bedenkt tijdens de pitch wat je typt. Is dat een voorbereide proef? (ja of nee) | Nee | 1 | Zeg: een proef staat vooraf op papier, met de invoer in volgorde |
+| 3 | 12 | Wat heeft Ria nodig om het zonder jou te gebruiken? | C (hoe ze het start, wat het kan en niet kan) | 2 | Loop samen de README van Kluslijst door (zie hieronder) |
+| 3b | 12 | Je mailt alleen het programmabestand. Is dat een opleverdossier? (ja of nee) | Nee | 2 | Vraag: "Waar vindt Ria hoe ze het start? En de volgende maker de tests?" |
 | 4 | 14 | "Leuk gedaan." Is dat een top? | A (nee, een top zegt wat precies goed was) | 3 | Twee voorbeelden op het bord: top of niet? |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling vertelt wat hij gebouwd heeft, niet wat Ria wil weten. Moment 2b, ja: hij ziet bedenken tijdens de pitch als voorbereid.
 - Moment 1, B (laten zien): verwart bewijs met de demo. Laten zien doe je zelf; bewijs komt van een ander. A (voor wie): dat is het begin van de pitch.
 - Moment 2, A, C of D: vertelt wat de maker mooi vindt. Vraag: "Wat zou Ria daarmee doen?"
 - Moment 3, A (de code en de tests): haalt de gebruiker en de volgende maker door elkaar. D (een telefoonnummer): een vangnet, geen overdracht.
+- Moment 3b, ja: de leerling ziet opleveren als het bestand versturen.
 - Moment 4, B, C of D: schrijft een compliment. Een top zegt wat je zag en bij welk criterium; een tip zegt wat je anders had gedaan.
 
-Doe na moment 2 de vier delen voor Kluslijst samen op het bord, één zin per deel. Daarna doen de groepen het voor hun eigen product.
+Doe na moment 2 de vier delen voor Kluslijst samen op het bord, één zin per deel. Help met een vraag: "Wat wil Ria als eerste weten?" Daarna doen de groepen het voor hun eigen product. Goed is bijvoorbeeld:
+
+1. Voor wie, welk probleem: "Ria vergat steeds wie de was ophing en wanneer."
+2. Laat zien: "Kijk: ik typ `t`, de klus was ophangen, dag donderdag. Dan `l`: hij staat erop."
+3. Bewijs: "Drie testers deden dit zonder hulp. Na de test kies je de dag met ma tot zo."
+4. Wat het nog niet kan: "Het hele woord typen. Alleen de letter werkt."
+
+**De README van Kluslijst** (voor moment 3): "Kluslijst. Een lijst met klussen voor een gezin, per dag, met afvinken. Voor Ria en gezinnen zoals zij." Starten: `python3 kluslijst.py`. Wat kan het: een klus toevoegen (`t`, de naam, de dag ma tot zo), de lijst bekijken (`l`), een klus afvinken (`a` en het nummer). Wat kan het niet: je typt de letter, niet het hele woord, en het menu staat in één lange regel. Voor de volgende maker: de code staat in `kluslijst.py`, de tests draai je met `python3 test_kluslijst.py`.
 
 ## Zelfstandig werken
 
@@ -190,10 +207,10 @@ Na de les: vraag 1 begint bij de gebruiker … % ("wij hebben … gemaakt" … %
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- P.11` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met twee feedbackkaarten en de kaart voor de gebruiker; de [antwoorden](antwoorden.md) met de pitches en README van Kluslijst, de criteria per niveau en hoe je de markt bijhoudt.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met twee feedbackkaarten en de kaart voor de gebruiker.
+- Een lijstje om de markt bij te houden: per groep een regel met gebruiker, proef, bewijs, wie sprak, en of het opleverdossier compleet is.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Voor de markt: één tafel per groep met een computer waarop het product klaarstaat, een plattegrond, en per groep een lijst wie in welke ronde blijft.
 - De plek om op te leveren: de repository van de groep. Werkt een groep zonder repository (de terugvaloptie in P.5), dan levert ze één map in met het programma, de README, de tests, het testrapport en de verklaring over eigen werk en hulp.
-- Slide 4 en 9 gebruiken de onderdelen `Pitch.vue` en `ZegWeg.vue`; het beeld hangt alleen aan het kliknummer, dus vooruit, terug en springen geven hetzelfde beeld.
+- Slide 4 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De echte gebruiker kan niet altijd komen; dan geven de groepen de oplevering als huiswerk. Een gebruiker die komt, is bekend bij school (een ouder of docent).

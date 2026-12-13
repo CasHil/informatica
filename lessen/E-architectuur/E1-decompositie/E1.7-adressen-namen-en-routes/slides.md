@@ -13,7 +13,7 @@ Hoe vindt een pakketje zijn weg?
 
 <!--
 Les E1.7. Vorige les: pakketjes en lagen (E1.6). Volgende les: het web (E1.8).
-Klaarleggen: de rolkaarten uit kaarten.md (zeven rollen, afgedrukt), briefjes voor de pakketjes, wisbordjes, werkblad E1.7, exit-tickets.
+Klaarleggen: de rolkaarten (zeven rollen, afgedrukt), briefjes voor de pakketjes, wisbordjes, werkblad E1.7, exit-tickets.
 Vóór de bel geef ik zeven leerlingen een rol en zet ik de opstelling in het lokaal klaar (zie lesplan, Uitleg in kleine stappen).
 -->
 
@@ -46,7 +46,7 @@ clicks: 1
 Zeven van jullie spelen mee.
 
 <!--
-ONTDEKKEN (0:04 tot 0:12). Rollenspel met de zeven kaarten uit kaarten.md: Sam, DNS, R1, R2, R3, R4 en de server.
+ONTDEKKEN (0:04 tot 0:12). Rollenspel met de zeven rolkaarten: Sam, DNS, R1, R2, R3, R4 en de server.
 De rest van de klas kijkt en heeft een opdracht: "Wie wist de hele route? Schrijf het op."
 Ronde 1 (3 minuten): Sam krijgt het briefje "Stuur Hoi naar example.com", schrijft Aan: example.com en geeft het aan R1. R1 heeft alleen een tabel met adressen en kan niets met een naam. Ik laat het even vastlopen en vraag de klas: "Wat mist er?"
 Ik zeg zelf niet dat het een telefoonboek is. Ik wacht tot iemand het zegt en geef dan het boek aan de DNS-leerling.
@@ -145,7 +145,7 @@ Daarna vraag ik de klas: "Hoeveel mensen zijn er op aarde?" (ruim 8 miljard). En
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: een langer adres lost het tekort op.
 Dit is een IPv6-adres: acht groepen van vier hexadecimale tekens (zoals bij C4.2), nullen mag je weglaten met twee dubbele punten. Het voorbeeld hoort bij een voorbeeldreeks, net als de IPv4-voorbeelden.
 128 bits tegen 32 bits: 2^96 keer zoveel adressen, dus voor het aantal apparaten is er nooit meer een tekort. Ik noem dat getal niet: het gaat om het idee.
-Wat ik bewust niet doe: IPv6 uitleggen of laten omrekenen. Havo: het idee. Vwo: opdracht 5 van het werkblad rekent het na.
+Nog niet: IPv6 uitleggen of laten omrekenen. Havo: het idee. Vwo: opdracht 5 van het werkblad rekent het na.
 Ik noem dit feit: in 2011 deelde de wereldwijde beheerder (IANA) de laatste IPv4-blokken uit. Bron: NRO (3 februari 2011), Free Pool of IPv4 Address Space Depleted (nro.net).
 -->
 
@@ -175,7 +175,7 @@ clicks: 3
 UITLEG stap 3 (0:22 tot 0:26). Eén nieuw idee: DNS zet een naam om in een adres. Dat deed de leerling met het boek in het rollenspel.
 Klik 1: "Sam vraagt www.example.nl. Waar kijkt DNS?" In de tabel. Het adres komt terug.
 Klik 2: nog een keer opzoeken. Klik 3: shop.example.nl staat er niet in. "Wat antwoordt DNS dan?" Er is geen adres, dus een foutmelding. De naam zelf is niet fout, maar het boek kent hem niet.
-Bewust niet: dat er duizenden DNS-servers zijn en dat antwoorden worden onthouden. Dat is het vwo-extra in opdracht 5.
+Nog niet: dat er duizenden DNS-servers zijn en dat antwoorden worden onthouden. Dat is het vwo-extra in opdracht 5.
 -->
 
 ---
@@ -244,7 +244,7 @@ clicks: 4
 UITLEG stap 5 (0:32 tot 0:34). De klas voorspelt eerst: "Wat doet R1?" Iedereen zegt het tegen zijn buur. Daarna klik ik. De klas let op welke regel van de tabel R1 nu neemt. Na klik 4 verklaart een leerling waarom de route niet vastligt.
 Klik 1: "De tabel van R1 heeft een tweede regel voor 203.0.113: via R4." Klik 2 tot 4: R4, R3 en de server.
 "De route ligt niet vast. Elke router kiest steeds opnieuw de volgende stap. Daarom kan een pakketje een andere weg nemen als er iets stuk is."
-Ik zeg niet hoe routers elkaar op de hoogte houden van uitval. Dat laat ik bewust weg.
+Hoe routers elkaar op de hoogte houden van uitval, komt nog niet aan bod.
 -->
 
 ---
@@ -260,7 +260,7 @@ Opdracht 1c. Het antwoord gaat van D naar 198.51.100.25. Hoeveel routers?
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:38).
 Ik doe (1a): van A naar 192.0.2.40, op het bord, hardop. "Begin bij A. Het adres begint met 192.0.2. In de tabel van A staat: B. Bij B staat: bezorgen." Twee routers.
-Wij doen (1b): in tweetallen van A naar 203.0.113.80 (A, C, D).
+Wij doen (1b): in tweetallen van A naar 203.0.113.80 (A, C, D). Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet (1c): alleen, het antwoord gaat terug van D naar 198.51.100.25: D, C, A (drie routers, bij A staat: bezorgen bij Noor). Dan schrijven ze het op het wisbordje en klik ik: goed is B (3).
 Wie 4 kiest, telt de laptop of de bezorging als router. Wie 2 kiest, vergeet een router tussen D en A.
 Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord. Pas daarna werken ze zelfstandig.

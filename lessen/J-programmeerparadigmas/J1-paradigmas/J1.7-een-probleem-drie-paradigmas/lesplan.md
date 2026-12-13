@@ -106,7 +106,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 5 minuten: werkblad opdracht 2.**
 
-- 2a doe jij: "Welke regel is de voorwaarde? `len(naam) > 3`. Die krijgt de functie `is_lang`." Dan samen: de bewerking `naam.upper()` wordt `hoofdletters`.
+- 2a doe jij: "Welke regel is de voorwaarde? `len(naam) > 3`. Die krijgt de functie `is_lang`." Dan samen: de bewerking `naam.upper()` wordt `hoofdletters`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - 2b alleen: de `return`-regel op het wisbordje. Dat is moment 4.
 - 2c klassikaal: `uit` is weg.
 
@@ -164,8 +164,7 @@ Is minder dan 80% goed bij vraag 1, laat de klas aan het begin van J2.1 dan eers
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.7` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor het huiswerk (opdracht 3b, 5 en 6); in de les is alles op papier.
-- Slide 8 (`DrieWegen`) en slide 12 (`Vangnet`) hangen alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
+- Slide 8 en 12 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

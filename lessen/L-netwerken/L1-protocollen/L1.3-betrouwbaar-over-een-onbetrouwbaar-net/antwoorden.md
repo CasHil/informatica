@@ -76,7 +76,11 @@ Veelgemaakte fouten: "UDP is sneller" als enige reden (dat is waar, maar het gaa
 
 **c.** (T1) **6**.
 
-**d.** (T2)
+**d.** (T1) Zie a en c. Bij een andere uitkomst: kijk of `random.random() > kans` bij kans 0 altijd waar is.
+
+**e.** (T2) Zet na `pogingen += 1` de regel `print("poging", pogingen)`. Bij `stuur_stuk(0.5)` print de functie `poging 1`, soms `poging 2`, `poging 3` en meer, en geeft dan het aantal terug. De uitvoer verschilt per keer.
+
+**f.** (T2)
 
 ```python
 def gemiddeld(kans, stukken, herhalingen):
@@ -86,15 +90,15 @@ def gemiddeld(kans, stukken, herhalingen):
     return totaal / herhalingen
 ```
 
-**e.** (T2) Ongeveer 10,7; de uitkomsten liggen telkens tussen ongeveer 10,4 en 11,0. Ze verschillen per keer omdat `random` steeds andere getallen geeft; met `random.seed(1)` vooraf zijn ze steeds gelijk.
+**g.** (T2) Ongeveer 10,7; de uitkomsten liggen telkens tussen ongeveer 10,4 en 11,0. Ze verschillen per keer omdat `random` steeds andere getallen geeft; met `random.seed(1)` vooraf zijn ze steeds gelijk.
 
-**f.** (vwo) (T2) Per stuk 1 / (1 − 0,25)² = 1 / 0,5625 = 1,78. Voor zes stukken: 6 / 0,5625 = **10,67**.
+**h.** (vwo) (T2) Per stuk 1 / (1 − 0,25)² = 1 / 0,5625 = 1,78. Voor zes stukken: 6 / 0,5625 = **10,67**.
 
-**g.** (vwo) (I) Het klopt met e: de simulatie komt uit rond 10,7.
+**i.** (vwo) (I) Het klopt met g: de simulatie komt uit rond 10,7.
 
-**h.** (vwo) (T2) 1 / 0,25 = 4 per stuk, dus 6 × 4 = **24**. De reden voor het kwadraat: een poging slaagt alleen als het stuk én de bevestiging aankomen, dat is kans 0,75 × 0,75 = 0,5625.
+**j.** (vwo) (T2) 1 / 0,25 = 4 per stuk, dus 6 × 4 = **24**. De reden voor het kwadraat: een poging slaagt alleen als het stuk én de bevestiging aankomen, dat is kans 0,75 × 0,75 = 0,5625.
 
-Veelgemaakte fouten: `random.random() < kans` gebruiken (dan wordt de kans op aankomst omgedraaid); de `return` binnen de `while` vergeten; bij f het kwadraat vergeten (6 / 0,75 = 8).
+Veelgemaakte fouten: `random.random() < kans` gebruiken (dan wordt de kans op aankomst omgedraaid); de `return` binnen de `while` vergeten; bij h het kwadraat vergeten (6 / 0,75 = 8).
 
 ## Exit-ticket
 

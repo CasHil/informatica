@@ -10,6 +10,7 @@ Alle getallen zijn nagerekend met Python 3.15 (`random.seed(1)` bij model A). De
 - Slide 7 (controle 2): (T1) D (29,8). 1 min 20/1000 is 0,98; 0,5 keer 20 keer 0,98 is 9,8; 20 plus 9,8 is 29,8.
 - Slide 12 (controle 3): (T2) A (het aantal stopt bij de plaats).
 - Slide 14 (controle 4): (T2) C (beide nalopen, stap voor stap).
+- Mondeling na controle 1 (slide 4): (T1) nee, de code is niet de modelkaart. Na slide 8: (T2) stap 1 of 2 (één stap of drie stappen naast de handrekening). Na controle 3 (slide 12): (T1) nee, groei is een instelling; de toestand is het aantal konijnen.
 
 ## Exit-ticket
 

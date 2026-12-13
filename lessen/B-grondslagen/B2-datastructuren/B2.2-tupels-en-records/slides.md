@@ -103,7 +103,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft net zelf gemerkt dat je zonder namen moet raden.
+DOELEN (0:11 tot 0:12). Na de ontdekking, want de klas heeft net zelf gemerkt dat je zonder namen moet raden.
 Per doel een werkwoord en hoe je het laat zien: bij het eerste noem je bij vijf gegevens de soort en een reden; bij het tweede schrijf je een record met veldnamen en datatypes; bij het derde kies je een structuur en verdedig je die in één zin. Ik kom hier bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke app bewaart dingen die bij elkaar horen, zoals een leerling, een boek of een plek op de kaart. De manier waarop je ze opschrijft, bepaalt hoe makkelijk je programma te lezen is en hoe snel er iets misgaat. Eindterm B2: datastructuren vergelijken op elegantie en efficiëntie. Vandaag de elegantie: hoe duidelijk is de structuur?
 -->
@@ -135,10 +135,11 @@ clicks: 1
 <Keuze :opties="['tekst', 'geheel getal', 'kommagetal', 'waar of onwaar']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:16 tot 0:17), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: 214 is een geheel getal (`int`). Bij het veld "kluisnummer" op de vorige slide hoort dat type, omdat er geen komma in staat.
 Wie A kiest, kijkt naar het nummer als label en niet naar het type van de waarde. Zeg: "Een telefoonnummer bewaar je vaak als tekst, want je rekent er niet mee. Een kluisnummer van een kluis in de gang is hier een geheel getal. Beide kunnen; hier is het de keuze van de slide."
 Wie C kiest, ziet de komma niet: 214 heeft geen decimalen. Wie D kiest, haalt het veld uit de rij door elkaar: dat was `aanwezig`.
+CONTROLE 1b (wisbordje): "Is '7.4', met aanhalingstekens, een kommagetal? Ja of nee." Goed: nee, wat tussen aanhalingstekens staat, is tekst.
 Heeft minder dan 80% het goed, laat dan slide 7 klik 2 nog eens zien en laat de klas bij elk veld het datatype hardop zeggen.
 -->
 
@@ -168,7 +169,7 @@ UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: de schrijfwijze in Python. Ik lo
 Klik 1 (regel 1 tot 3): een tupel schrijf je met ronde haken. Je vraagt een waarde op met een index, `plek[0]` is 52.37. Regel 2 is nieuw: uitpakken. "`breedte, lengte = plek` zet de eerste waarde in `breedte` en de tweede in `lengte`. Dat kan alleen als het aantal klopt." Een tupel kun je niet veranderen: `plek[0] = 53.0` geeft een `TypeError` (werkblad opdracht 3).
 Klik 2 (regel 5 tot 7): een record is een dictionary. De veldnamen zijn de sleutels. "Bij een dictionary zeggen we sleutel, bij een record veldnaam: dezelfde naam voor hetzelfde ding, uit D1.16 of uit deze les." Opvragen met de naam, en veranderen met een toekenning: een record is wel te veranderen, een tupel niet.
 Klik 3 (regel 9 tot 11): een rij van records. Dit kennen ze uit D1.17 en B2.1: een lijst van dictionaries. `leerlingen[1]` pakt het tweede record, `["naam"]` daarbinnen het veld. "Eerst de index, dan de veldnaam."
-Bewust niet: `namedtuple` (extra, werkblad opdracht 7) en dictionaries met andere sleutels dan tekst.
+Niet aan bod: `namedtuple` (extra, werkblad opdracht 7) en dictionaries met andere sleutels dan tekst.
 Als een leerling afhaakt, schrijf ik de zin op het bord: "plek is een tupel, leerling is een record, leerlingen is een rij van records".
 -->
 
@@ -183,9 +184,11 @@ clicks: 1
 <Keuze :opties="['leerling[1]', 'leerling.klas', 'leerling(\'klas\')', 'leerling[\'klas\']']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:22), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2, 2b en 2c (0:21 tot 0:22), doel 1 en 2. Wisbordjes, tegelijk omhoog.
 Goed is D: een veld van een dictionary vraag je op met de veldnaam tussen vierkante haken.
 Wie A kiest, gebruikt een index. Dat werkt bij een tupel en een rij, niet bij een dictionary (KeyError: 1). Wie B kiest, schrijft de punt-notatie van een klasse: dat kent alleen wie D1.26 heeft gehad en werkt hier niet. Wie C kiest, behandelt het record als een functie: ronde haken zijn voor functies en tupels.
+CONTROLE 2b (wisbordje): "Is ['Noor', '4a'] een record? Ja of nee." Goed: nee, een record heeft veldnamen.
+CONTROLE 2c (wisbordje): "Is ('Noor', '4a', 214) een rij? Ja of nee." Goed: nee, in een rij staan waarden van hetzelfde soort.
 Heeft minder dan 80% het goed, laat dan slide 9 klik 2 nog eens zien en laat de klas de veldnaam in de haken inkleuren.
 -->
 
@@ -256,9 +259,10 @@ Welke structuur bewaart ze?
 <Keuze :opties="['Een rij van records', 'Eén record met 1000 velden', 'Eén tupel met afzender, tekst en tijd', 'Een rij zonder veldnamen']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 en 3b (0:26 tot 0:27), doel 1 en 3. Wisbordjes, tegelijk omhoog.
 Goed is A: elk bericht is een record (drie velden, verschillende soorten), en 1000 berichten van hetzelfde soort vormen samen een rij.
 Wie B kiest, maakt van de berichten één record: dat is voor één bericht, niet voor 1000, en met 1000 veldnamen kun je niets opzoeken. Wie C kiest, bewaart één bericht: de vraag gaat over alle. Wie D kiest, mist de veldnamen en moet onthouden welk getal wat is, precies de fout van de ontdekking.
+CONTROLE 3b (wisbordje): "Is [18, 21, 19], de temperaturen van drie dagen, een tupel? Ja of nee." Goed: nee, een tupel is een vaste groep; deze lijst kan groeien met een dag, dus het is een rij.
 Heeft minder dan 80% het goed, ga dan terug naar slide 12 en laat de klas de drie vragen voor de berichten beantwoorden.
 -->
 

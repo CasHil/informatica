@@ -87,7 +87,7 @@ Informatici schrijven de soort groei kort op: **O(log n)** voor groei zoals bina
 
 Open het bestand `verdubbelproef.py` dat je docent heeft klaargezet. Het telt de vergelijkingen van lineair zoeken, binair zoeken en selection sort bij 500, 1000, 2000 en 4000 getallen.
 
-**a.** Voer het programma uit en vul de tabel in. Reken in de laatste rij uit hoeveel keer zo groot de waarde bij 4000 is als bij 2000.
+**a.** Schrijf eerst op: hoeveel keer zo groot wordt het aantal vergelijkingen van selection sort als n van 2000 naar 4000 gaat? Voer dan het programma uit en vul de tabel in. Reken in de laatste rij uit hoeveel keer zo groot de waarde bij 4000 is als bij 2000. Klopt je voorspelling?
 
 | n | lineair | binair | selection sort |
 | --- | --- | --- | --- |

@@ -102,13 +102,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Na abb en bab dezelfde toestand; dan een a. Wat volgt? | A (allebei hetzelfde) | 1 | Slide 8; even-a-automaat: na ab en ba allebei q1 |
+| 1b | 9 | De even-a-automaat staat in q0, na aa en na bb. Weet hij nog welk van de twee hij las? Ja of nee. | Nee | 1 | Slide 8; zeg dat alleen q0 is bewaard, niet de weg ernaartoe |
 | 2 | 11 | Vijf toestanden, zes voorvoegsels: wat is zeker? | B (minstens twee samen) | 2 | Slide 10, klik 4 opnieuw, en tel mee |
+| 2b | 11 | Is de staart b een voorvoegsel van aaab? Ja of nee. | Nee | 2 | Slide 10; een voorvoegsel is het begin van het woord, de staart het stuk erachter |
+| 2c | 11 | Vijf voorvoegsels, zes toestanden: moeten twee voorvoegsels dezelfde toestand delen? Ja of nee. | Nee | 2 | Slide 10, klik 4: het argument werkt alleen met méér voorvoegsels dan toestanden |
 | 3 | 13 | Welke taal kan een eindige automaat niet? | C (haakjes die kloppen) | 3 | Slide 12: per taal "heeft het getal een grens?" |
 | 4 | 16 | Welke staart maakt (( goed en ((( fout? | D (`))`) | 2 | Opdracht 1b klassikaal, per staart beide woorden |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B of C: de leerling geeft de automaat geheugen buiten zijn toestand. D: de redenering is nog niet af; ze geldt voor elke automaat.
+- Moment 1b, ja: de leerling denkt dat de toestand de hele geschiedenis bewaart.
+- Moment 2b, ja: de leerling verwart voorvoegsel en staart.
+- Moment 2c, ja: de leerling denkt dat het argument altijd werkt. Zonder een voorvoegsel extra is er niets dubbel.
 - Moment 2, A: de toestanden niet meegeteld. C: de leerling denkt dat alleen het lege woord in q0 eindigt. D: eindtoestanden spelen in het argument geen rol.
 - Moment 3, D (precies 100 a's): de leerling denkt dat 100 te veel is. Dat is de belangrijkste misvatting: 101 toestanden is gewoon een grote automaat.
 - Moment 4, A (`)))`): maakt juist ((( goed en (( fout; het argument werkt zo ook, maar de vraag was andersom. B of C: met die staart is geen van beide goed.

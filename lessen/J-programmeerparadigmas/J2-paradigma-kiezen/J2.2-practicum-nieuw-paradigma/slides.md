@@ -14,7 +14,7 @@ Practicum: omzetten met een vangnet
 <!--
 Les J2.2, een practicumles. Vorige les: J2.1 Welk paradigma past bij welk probleem? Volgende les: J2.3 Eindopdracht.
 Klaarleggen: computers (of eigen laptops) met Python, het bestand startcode.py op het netwerk of een stick, werkblad J2.2 (één per leerling, met het vangnet erop), wisbordjes en stiften, exit-tickets, de lijst met paraaf-kolommen per leerling.
-Dit is een practicumles: de tijdsverdeling wijkt af van het lesmodel; er is minder uitleg en meer werken.
+Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw; er is minder uitleg en meer werken.
 -->
 
 ---
@@ -172,7 +172,7 @@ const standen = [
 VOORDOEN (0:13 tot 0:18). Bij elke stand hoort één klik. Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de laatste groene stand. Het vangnet blijft gelijk; de code verandert. De klas let op de kleur van het vangnet; een leerling verklaart de rode stand. Ik doe de objectgeoriënteerde route voor; de functionele route hebben jullie in J1.7 gezien (lus naar filter).
 Stand 0: "Dit is de oude functie. Ze krijgt een dictionary en kijkt naar leerling['cijfers']. Het vangnet is groen. Dat is mijn startpunt."
 Klik 1: "Stap 1: de gegevens krijgen een klasse. Alleen __init__: een Leerling heeft een naam en cijfers. De oude functie staat er nog naast. Het vangnet blijft groen: het gedrag is niet veranderd. Dit is de kleinste stap die ik kan zetten."
-Vóór klik 2 zeg ik: "Stap 2: de functie wordt een methode. Wat zet ik tussen de haakjes? self. En in plaats van leerling['cijfers']?" De klas antwoordt. Ik typ bewust gemiddelde(cijfers). Dan klik ik.
+Vóór klik 2 zeg ik: "Stap 2: de functie wordt een methode. Wat zet ik tussen de haakjes? self. En in plaats van leerling['cijfers']?" De klas antwoordt. Ik typ gemiddelde(cijfers), zonder self. Dan klik ik.
 Klik 2: "Rood, alles. NameError: cijfers bestaat hier niet. Ik ben self vergeten. Mijn vangnet zegt het meteen. Het zoekgebied is één regel."
 Klik 3: "self.cijfers. Groen. Nu heb ik één stuk omgezet. Het gedrag is gelijk. Zo ga ik verder: gemiddelde als methode, dan namen_voldoende in een klasse Klas."
 Ik behandel niet: @property, __str__ en overerving.
@@ -212,7 +212,8 @@ Ik teken mijlpaal 1 en 2 af.
 <Timer :minuten="10" />
 
 <!--
-PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3. Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 1 en 2 af; huiswerk doe je thuis) en klaar (door met deel 2). Wie bij controle 1, 2 of 3 onder de 80% zat, werkt eerst met mij aan stap 3. Ik vraag onderweg: "Hoe weet je dat deze stap het gedrag niet veranderde?" De computers moeten opstarten: ik reken 3 minuten voor opstarten, openen en vergelijken met het vangnet.
+PRACTICUM DEEL 1 (0:20 tot 0:30). 10 minuten. Werkblad stap 1 tot en met 3. Eerst doen we twee minuten de eerste stap samen (wij doen): op wisbordjes, functioneel de nieuwe gemiddelde met sum en len, objectgeoriënteerd de __init__ van Leerling. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?"
+Ik zeg de zes punten: wat (stap 1 tot en met 3), hoe (alleen, daarna twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 1 en 2 af; huiswerk doe je thuis) en klaar (door met deel 2). Wie bij controle 1, 2 of 3 onder de 80% zat, werkt eerst met mij aan stap 3. Ik vraag onderweg: "Hoe weet je dat deze stap het gedrag niet veranderde?" De computers moeten opstarten: ik reken 3 minuten voor opstarten, openen en vergelijken met het vangnet.
 Mijlpaal 1: ik loop langs en teken af: je route staat en de uitvoer van startcode.py klopt met het vangnet. Wie een afwijking heeft (ik zie vaak 5.5 of 5,5), kijkt eerst of hij de data goed heeft overgetypt.
 Mijlpaal 2 begint in dit deel: het eerste stuk omzetten. Functioneel: namen_voldoende met filter en map. Objectgeoriënteerd: de klasse Leerling met is_voldoende.
 Ik begin bij wie bij controle 1 of 2 twijfelde.

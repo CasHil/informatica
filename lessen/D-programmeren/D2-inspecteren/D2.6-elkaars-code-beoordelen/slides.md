@@ -258,6 +258,7 @@ CONTROLE 2 (0:21 tot 0:23), doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is A: waar, wat ik merkte, voorstel.
 Wie B kiest: aardig, maar Sem weet niet wat hij moet houden. Wie C kiest: wel een regel, maar geen "wat ik merkte" en geen voorstel. Wie D kiest: gaat over Sem, en "altijd" klopt nooit.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, laatste klik: de drie delen aanwijzen in C, en dan in A van deze slide.
+CONTROLE 2b, wisbordje: "Is Goed gedaan! een top, ja of nee?" (nee: een top zegt precies wat de maker moet houden, met een regel).
 -->
 
 ---
@@ -321,6 +322,7 @@ Goed is C: de maker beslist, en de reden laat zien dat je de tip gelezen hebt.
 Wie A kiest, verdedigt zich. Wat de beoordelaar merkte, is waar, ook als jij het anders bedoelde.
 Wie B kiest: dan weet de beoordelaar niet of je hem gelezen hebt. Wie D kiest: feedback is een advies, geen opdracht.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 2.
+CONTROLE 3b, wisbordje: "Is de tip negeren een besluit, ja of nee?" (nee: je kiest overnemen, niet overnemen met een reden, of navragen).
 -->
 
 ---

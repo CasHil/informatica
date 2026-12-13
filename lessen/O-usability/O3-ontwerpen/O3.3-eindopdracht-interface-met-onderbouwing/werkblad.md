@@ -24,7 +24,14 @@ Vandaag leg je uit waarom het ontwerp uit O3.2 werkt. Leg het dossier van O3.2 n
 
 ## 1 Onderbouw je ontwerpkeuzes
 
-Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4.
+Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4. Lees eerst het voorbeeld.
+
+| Voorbeeld (Studieplek) | |
+| --- | --- |
+| **De keuze** | De knoppen Kies en Boek deze plek zijn breed, over de hele breedte van het scherm. |
+| **Het model, in eigen woorden** | Fitts zegt dat mikken minder tijd kost als het doel groter is en dichterbij. Een knop over de hele breedte is een groot doel dat je niet snel mist. |
+| **Verwachting en uitslag** | Ik verwachtte dat 2 van 2 testers bij elk scherm de eerste keer op de goede knop zouden tikken. Dat klopte niet: bij scherm 1 tikten beide testers eerst op de regel "10 uur" in plaats van op Kies. Bij scherm 2 tikten beiden meteen op Boek. |
+| **Wat het betekent** | Het model voorspelde de knoppen goed, maar de fout zat op scherm 1, waar de hele regel een knop leek. De test zegt dus niets tegen Fitts, wel iets over de regel. In versie 2 is alleen Kies een knop. Dat controleer ik bij de volgende test: 2 van 2 tikken Kies de eerste keer. |
 
 | Onderbouwing 1 | |
 | --- | --- |

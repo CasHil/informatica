@@ -119,7 +119,7 @@ clicks: 3
 <!--
 DOELEN (0:10 tot 0:11). Waarom dit ertoe doet: wie opschrijft wat een programma moet doen, moet het zo opschrijven dat twee mensen hetzelfde lezen. Eisen aan pinautomaten, liften en vliegtuigen staan in formules, en met een formule kun je zoeken naar de invoer die de eis schendt.
 Per doel staan het werkwoord en hoe je het laat zien op de slide: omzetten (een formule opschrijven), bepalen (de onware rij aanwijzen) en vinden (een invoer opschrijven). Ik kom er bij de controlemomenten en het exit-ticket op terug.
-Dit doen we vandaag bewust niet: bewijzen dat een programma altijd klopt, en formules met "voor alle" en "er bestaat".
+Dit doen we vandaag niet: bewijzen dat een programma altijd klopt, en formules met "voor alle" en "er bestaat".
 -->
 
 ---
@@ -139,7 +139,8 @@ UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: de notatie. De betekenis ken je 
 Ik lees de tekens hardop voor. Een geheugensteun voor ∧ en ∨: ∧ lijkt op de A van "and" zonder streepje.
 Ik zeg: "¬ geldt voor wat er direct achter staat. ¬p ∧ q is dus (¬p) ∧ q. Wil je de hele som ontkennen, zet je haakjes: ¬(p ∧ q)."
 Voorrang: ¬ eerst, dan ∧, dan ∨. Bij twijfel haakjes. Dat is ook Python: and gaat voor or.
-Dit laat ik bewust weg: → (komt in stap 2) en regels om formules om te zetten.
+Dit laat ik weg: → (komt in stap 2) en regels om formules om te zetten.
+Nieuw geval om af te sluiten: "Wat is ¬p ∧ q als p onwaar is en q waar?" Waar: ¬p is waar.
 -->
 
 ---
@@ -233,7 +234,8 @@ UITLEG stap 2 vervolg (0:21 tot 0:23). Het teken → heet een implicatie; je lee
 Klik 1: de kolom p → q. Dezelfde rijen als net: alleen W, O is onwaar. Ik zeg: "Onwaar betekent: de belofte is gebroken."
 Klik 2: de kolom ¬p ∨ q: precies dezelfde waarden. "Niet p, of q" zegt hetzelfde als "als p, dan q". In Python schrijf je dus: not p or q.
 Klik 3: de gele rij, de enige onwaarde. "Als p onwaar is, is p → q waar. Dat voelt vreemd, maar het is de belofte: niets beloofd, niets gebroken."
-Dit laat ik bewust weg: de ommekeer q → p en de ontkenning van een implicatie (komt in het werkblad voor wie verder wil).
+Dit laat ik weg: de ommekeer q → p en de ontkenning van een implicatie (komt in het werkblad voor wie verder wil).
+Nieuw geval om af te sluiten: "Een lift is overbelast, en ik beloof: als de lift overbelast is, rijdt hij niet. Nu is hij leeg en rijdt hij. Is mijn belofte gebroken?" Nee: p is onwaar.
 -->
 
 ---
@@ -274,6 +276,7 @@ UITLEG stap 3 (0:24 tot 0:26). Eén nieuw idee: een eis is een formule over wat 
 Ik zeg: "g gaat over de invoer, m over de uitvoer. De eis zegt hoe die twee bij elkaar horen: als g, dan niet m."
 De klas leest eerst de functie. Ik vraag: "Zie je een probleem?" Ik verklap niets: na de tabel kijken ze opnieuw.
 Ik wijs erop dat m de uitvoer van de functie is, niet het woord "mag". "m waar" betekent dat de functie True teruggeeft.
+CONTROLE 6 (mondeling, wisbordje of hand): "Is 'een geblokkeerde pas mag nooit geld opnemen' een eis, ja of nee? En 'mag_opnemen(50, 20, True) geeft False'?" Goed: ja, en nee: dat is één testgeval. Wie dat omdraait, vraag ik: "Geldt dit voor elke pas en elk bedrag?" Een eis geldt voor elk gebruik.
 -->
 
 ---
@@ -325,6 +328,7 @@ Klik 1: or wordt and; nu slagen alle drie.
 Ik zeg: "De formule vertelt waar ik moet zoeken. Zonder de tabel had ik misschien alleen de twee andere tests gedaan, en niets gemerkt."
 Ik zeg erbij: "Met drie of vier ja-nee-vragen kun je alle gevallen doen. Dat kon bij sorteren niet."
 Regel 2 is de regel die verandert.
+Nieuw geval voor de volgende slide: een andere functie, `return not geblokkeerd`. Welke invoer schendt dezelfde eis?
 -->
 
 ---
@@ -380,7 +384,7 @@ d: deur dicht. o: overbelast. k: knop ingedrukt. r: lift rijdt.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:35). Werkblad opdracht 1.
 Zin 1 doe ik voor (ik doe): "Twee beweringen met 'en'. Knop is k. Niet overbelast is ¬o."
-Zin 2 doen we samen (wij doen): wat is p, wat is q? "Als overbelast, dan niet rijden": o → ¬r.
+Zin 2 doen we samen (wij doen): wat is p, wat is q? Wie twijfelt, help ik met een vraag: "Wat weet je nu al?" "Als overbelast, dan niet rijden": o → ¬r.
 Zin 3 doet de klas alleen (jij doet): iedereen schrijft het op en houdt het omhoog, daarna klik ik. Goed: r → d.
 Wie d → r schrijft, draait "alleen als" om. Ik vraag: "Mag de lift rijden als de deur dicht is?" Dat zegt de zin niet, alleen "niet als de deur open is".
 Heeft minder dan 80% zin 3 goed, dan bespreken we "alleen als" samen: r kan alleen waar zijn als d waar is.

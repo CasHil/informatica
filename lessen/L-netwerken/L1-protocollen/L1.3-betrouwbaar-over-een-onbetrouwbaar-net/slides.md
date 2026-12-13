@@ -95,6 +95,7 @@ build: words
 ONTDEKKEN, nabespreking en de naam (0:12 tot 0:15). Ik vraag eerst: "Wie had het hele woord in ronde 1? In ronde 2?" Handen omhoog. Dan vraag ik: "Wat stuurde de ontvanger terug?" Ik schrijf op het bord wat de groepjes noemen (een letter terug, een lijstje, "ontvangen").
 Ik vraag: "Wat deed de zender als er niets terugkwam?" Hij wachtte en stuurde daarna opnieuw. Ik zeg: "Dat wachten heet time-out. Dat laatste heet opnieuw sturen." Ik schrijf de drie woorden op het bord: bevestiging, time-out, opnieuw sturen.
 Ik vraag ook: "Hoe wist de zender of het stuk kwijt was of de bevestiging?" Hij wist het niet. Dat komt zo terug.
+Wisbordvraag (controle 1a): "De ontvanger heeft stuk 2 gekregen. Is het stuk zelf een bevestiging, ja of nee?" Goed is nee: de bevestiging is het bericht dat terugkomt. Wie ja zegt, ziet het stuk en de terugmelding als hetzelfde.
 Sturen leerlingen terug "stuur stuk 3 opnieuw" (zoals in E1.6)? Dat is prima, ik laat het toe. Dan vraag ik: "Hoe weet de ontvanger dat het laatste stuk mist? En als die vraag zelf zoekraakt?" De zender die bevestigingen wil zien, lost dat op.
 -->
 
@@ -113,7 +114,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:15 tot 0:16). De doelen komen bewust na het spel: de leerlingen hebben net zelf een bevestiging bedacht.
+DOELEN (0:15 tot 0:16). De doelen komen na het spel: de leerlingen hebben net zelf een bevestiging bedacht.
 Waarom dit ertoe doet: elke foto, elke pagina en elk bericht komt over een net dat dingen kwijtraakt. Wie weet hoe dat wordt hersteld, snapt ook waarom het soms even stilvalt.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1 en 2 en in het exit-ticket (vraag 1), doel 2 bij controle 3 en in het exit-ticket (vraag 2), doel 3 bij controle 4 en in het exit-ticket (vraag 3).
@@ -134,7 +135,7 @@ Klik 2: stuk 2 raakt kwijt. De ontvanger heeft vijf stukken en een gat.
 Klik 3: de ontvanger bevestigt de vijf stukken die hij heeft. Het gat blijft een gat.
 Klik 4: bij stuk 2 komt niets. De zender wacht een tijdje: dat is de time-out. Daarna stuurt hij alleen stuk 2 opnieuw.
 Klik 5: stuk 2 komt aan, de ontvanger bevestigt, het woord is compleet. Zeven stukken verstuurd, zes nodig.
-Wat hier bewust nog niet aan bod komt: wat er gebeurt als een bevestiging zoekraakt (volgende stap), hoe lang de time-out duurt en hoeveel stukken tegelijk onderweg mogen zijn (L1.4).
+Wat hier nog niet aan bod komt: wat er gebeurt als een bevestiging zoekraakt (volgende stap), hoe lang de time-out duurt en hoeveel stukken tegelijk onderweg mogen zijn (L1.4).
 -->
 
 ---
@@ -150,6 +151,7 @@ CONTROLE 1 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is B. Stilte is hetzelfde, of het stuk kwijt is of de bevestiging: de zender kan het niet zien. Het kan ook gewoon nog onderweg zijn. Daarom wacht de zender (time-out) en stuurt hij daarna opnieuw.
 Wie A kiest, denkt dat stilte altijd verlies van het stuk betekent. Wie C kiest, bedenkt een oorzaak die er niet in het verhaal staat. Wie D kiest, ziet één kwijt stuk als een kapot net.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 3 en 4 en vraag ik: wat ziet de zender precies?
+Twee wisbordvragen erachteraan. Controle 1b: "Stuurt de zender stuk 2 opnieuw voordat de time-out voorbij is, ja of nee?" Goed is nee: hij wacht eerst. Controle 1c: "Stuk 2 is kwijt. Stuurt de zender het hele woord opnieuw, ja of nee?" Goed is nee: alleen stuk 2.
 -->
 
 ---
@@ -238,7 +240,7 @@ class: cols-2-slide
 UITLEG stap 3 (0:29 tot 0:31). Eén nieuw idee: de laag transport heeft twee protocollen, en je kiest wat bij de toepassing past. TCP is wat we net zagen: bevestigen, wachten, opnieuw sturen. UDP stuurt en vergeet.
 Eerst links, dan na de klik rechts. Ik zeg: TCP is wat we net zagen (de brug naar slide 8); UDP lijkt op telefoneren. Vóór de klik vraag ik: "Zou je altijd TCP willen?" Een paar leerlingen antwoorden, dan klik ik.
 Ik vergelijk het met telefoneren tegenover een aangetekende brief: bij de brief weet je zeker dat het aankomt, bij een gesprek is een kwijt woord minder erg dan wachten.
-Wat hier bewust niet aan bod komt: hoe UDP of TCP verder is opgebouwd en wat de app doet met de gaten.
+Wat hier niet aan bod komt: hoe UDP of TCP verder is opgebouwd en wat de app doet met de gaten.
 -->
 
 ---
@@ -281,10 +283,11 @@ Klaar? Opdracht 5 (computer). Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen.
+Eerst doen we opdracht 1a samen: "Welk stuk kwam twee keer aan?" Ik help met vragen: "Wat weet je al? Welke stukken stuurde de zender twee keer?"
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Opdracht 1 voor iedereen (3 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (3 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
 Ik loop eerst langs de leerlingen die bij controle 1, 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Huiswerk: opdracht 5 (computer) voor allebei; havo doet a tot en met e, vwo alles.
+Huiswerk: opdracht 5 (computer) voor allebei; havo doet a tot en met g, vwo alles.
 -->
 
 ---

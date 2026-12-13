@@ -331,10 +331,10 @@ def lange_namen(namen):
 
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:35). Werkblad opdracht 2. Ik doe de eerste stap: "Welke regel is de voorwaarde? len(naam) > 3. Die krijgt een eigen functie."
-We doen de tweede (in tweetallen, op papier): welke regel is de bewerking? naam.upper().
+We doen de tweede (in tweetallen, op papier): welke regel is de bewerking? naam.upper(). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 Jij doet de derde: schrijf de functionele versie: list(map(hoofdletters, filter(is_lang, namen))).
 CONTROLE 4: na de derde stap schrijft iedereen de regel return ... op het wisbordje en laat hem zien. Ik tel wie het goed heeft; 80% is genoeg.
-Goed: return list(map(hoofdletters, filter(is_lang, namen))). Veelgemaakt: map en filter omgedraaid (eerst upper, dan lengte: werkt, maar het is een andere volgorde; zie antwoorden).
+Goed: return list(map(hoofdletters, filter(is_lang, namen))). Veelgemaakt: map en filter omgedraaid (eerst upper, dan lengte: werkt, maar het is een andere volgorde).
 Op de computer testen kan thuis.
 -->
 

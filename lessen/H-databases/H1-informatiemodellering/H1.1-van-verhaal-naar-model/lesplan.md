@@ -75,7 +75,7 @@ Vraag daarna, uit C2.1: "Noem één gegeven van een leerling, en zeg bij welk di
 
 **Slide 7, 1 minuut.** Lid en toernooi. Vraag eerst: "Wat verandert er?" Klik 2 (Yara: 3), klik 3 (Voorjaarscup: 4), klik 4 (Fenna: 0), klik 5: "Tel aan allebei de kanten: één of veel?" Een leerling zegt het in eigen woorden.
 
-**Slide 9 en 10, 3 minuten.** Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1).
+**Slide 9 en 10, 3 minuten.** Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1). Pas het meteen toe: de klas noemt een attribuut van trainer dat niet in het verhaal staat (zoals telefoonnummer) en zegt of "Joris" een entiteit of een attribuut is (controle 5).
 
 ## Voordoen (hardop denken)
 
@@ -171,7 +171,6 @@ Is minder dan 80% goed bij vraag 2, doe dan aan het begin van H1.2 één verband
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H1.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met het verhaal van Smash. [Antwoorden](antwoorden.md), met bovenaan de casus in vaste vorm voor de andere lessen van thema H.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het verhaal van Smash.
 - Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig.
-- Slide 6 en 7 (`Verbindingen`) en slide 9 en 10 (`ErDiagram`) hangen alleen aan het kliknummer.
+- Slide 6, 7, 9 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

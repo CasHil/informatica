@@ -171,12 +171,14 @@ def versleutel(tekst, sleutelwoord):
 
 **a.** Voorspel wat `print(versleutel("GEEN", "BED"))` geeft. Typ de code over en controleer.
 
-**b.** Roep `tel_letters` aan met het briefje van opdracht 1, als één tekst zonder regelovergang. Print alleen de letters die voorkomen, op alfabetische volgorde. Gebruik `for letter in ALFABET:` en `if letter in telling:`.
+**b.** Wat is `schuif` en wat is `letter` voor de eerste letter van `versleutel("GEEN", "BED")`? Welke letter komt eruit? ........
 
-**c.** Welke letter komt volgens je programma het vaakst voor?
+**c.** Maak van een kopie van `versleutel` de functie `ontsleutel(tekst, sleutelwoord)`. Je verandert maar één teken. Test hem met `ontsleutel("HIHO", "BED")`. ........
 
-**d.** Schrijf een functie `ontsleutel(tekst, sleutelwoord)`. Test hem met `ontsleutel("HIHO", "BED")`.
+**d.** Roep `tel_letters` aan met het briefje van opdracht 1, als één tekst zonder regelovergang. Print alleen de letters die voorkomen, op alfabetische volgorde. Gebruik `for letter in ALFABET:` en `if letter in telling:`. ........
 
-**e.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Klopt het met opdracht 5c?
+**e.** Welke letter komt volgens je programma het vaakst voor? ........
+
+**f.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Klopt het met opdracht 5c?
 
 Schrijf nooit een echt wachtwoord in je programma.

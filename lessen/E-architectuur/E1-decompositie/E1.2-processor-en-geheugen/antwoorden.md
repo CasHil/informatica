@@ -68,6 +68,8 @@ Zo verloopt het programma:
 
 **c.** (T2) 4 (in A) en 9 (in B), dus 13. B is nog 9, omdat na regel 2 niets meer in B wordt gezet: regel 5 vult A. Een LEES verandert alleen het vakje waar je naartoe leest.
 
+**d.** (T2) `LEES 3 naar B`. Dan blijft A = 15 (uit regel 3) staan en komt B = 4. Regel 6 telt dan 15 + 4 = 19 op, en regel 7 schrijft 19 naar adres 5. Veelgemaakte fout: `LEES 3 naar A` laten staan en regel 6 veranderen; dan blijft de 15 niet bewaard.
+
 ## Opdracht 5
 
 **a.** (T2)

@@ -80,6 +80,7 @@ build: words
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, met de tweede helft erbij: elk loket wijst het volgende aan. Nu geef ik de namen en koppel ik ze aan E1.7: loket P is de wortelserver (kent alleen de uiteinden, zoals .nl en .com). Loket R is de server van het topniveaudomein, hier .example, in het echt .nl. Loket T is de server van het domein zelf. Samen heet dit DNS: het is de hiërarchie, een boom van servers.
 In het echt zijn er 13 adressen voor wortelservers (letters a tot en met m), achter elk staan honderden machines verspreid over de wereld (nakijken op root-servers.org: de aantallen wisselen).
+Wisbordvraag (controle 1a): "Welk loket is de domeinserver van bakkerij.example?" Goed is U. Wie T of R zegt, kijkt naar de naam die net aan bod kwam.
 -->
 
 ---
@@ -132,6 +133,7 @@ Naam: www.bakkerij.example. De resolver weet nog niets.
 CONTROLE 1 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog, dan klikken. Goed: C. De resolver begint bij de wortelserver, dan de server van het topniveaudomein, dan de server van het domein.
 Wie A kiest, begint bij de naam (links) in plaats van het eind (rechts): dan ga ik terug naar slide 5, "van rechts naar links". Wie B kiest, kent de wortel maar slaat de volgorde over. Wie D kiest, leest de naam in de goede richting maar begint met het domein.
 Heeft minder dan 80% het goed, dan zet ik de naam op het bord en teken ik per stuk een pijl van rechts naar links.
+Twee wisbordvragen erachteraan. Controle 1b: "Is jouw telefoon de resolver, ja of nee?" Goed is nee: de resolver zoekt voor je. Controle 1c: "De wortelserver zegt: vraag de .example-server. Is dat een verwijzing of een adres?" Goed is verwijzing.
 -->
 
 ---

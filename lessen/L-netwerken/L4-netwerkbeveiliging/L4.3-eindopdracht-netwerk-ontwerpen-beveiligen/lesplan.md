@@ -16,7 +16,7 @@
 
 **Waar deze les op voortbouwt.** De route van een bezoeker (werkblad stap 6) gebruikt de koppen en de poort (L1.2), de langste passende regel (L2.1) en de resolver (L2.2). Drukte als bron van dreiging komt uit L1.4 en L4.1, de keuze van indeling uit L3.1 en, voor vwo, de meerderheid uit L3.2. "Laag" heeft twee betekenissen: de kolom Laag in de maatregelentabel gebruikt de lagen van E1 (fysiek, logisch, toepassing), stap 6 de netwerklagen van L1.2. Zeg dat bij stap 4 en stap 6 erbij.
 
-**Wat bewust weg is.** Echte systemen testen, scannen of aanvallen, ook niet "voor de oefening". Kosten tot op de euro, nieuwe maatregelen buiten E2, L4.1 en L4.2, en een presentatie voor de klas.
+**Wat niet in deze les zit.** Echte systemen testen, scannen of aanvallen, ook niet "voor de oefening". Kosten tot op de euro, nieuwe maatregelen buiten E2, L4.1 en L4.2, en een presentatie voor de klas.
 
 ## Leerdoelen
 
@@ -91,11 +91,13 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een firewall tegen meelezen op wifi: wat klopt niet? | A (hij dekt niet wat onderweg gebeurt) | voorkennis | De vier vragen opzeggen |
 | 2 | 10 | Welke zin is een goed restrisico? | B (een beheerder met een gelekt wachtwoord komt erin) | 3 | Slide 9, klik 4 en 5: verschil tussen grens en restrisico |
+| 2b | 10 | Is "de maatregel kost veel" een grens? (ja of nee) | Nee | 2 | Zeg: een grens is wat de maatregel niet tegenhoudt |
 | 3 | 11 | Welk antwoord scoort het hoogst bij maatregelen? | C (firewall op poort 22 voor vreemden, grens: gelekt wachtwoord) | 2 | Het beoordelingsmodel: niveau 1 tegenover niveau 3 |
 | 4 | 12 | Schrijf je eerste dreiging op in drie delen | Plek, wat de aanvaller doet, eigenschap die daarbij past | 1, 2 | Twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) |
 
 Wat foute antwoorden betekenen:
 
+- Moment 2b, ja: haalt grens en kosten door elkaar.
 - Moment 2: A vergeet de grens; vraag "Welke aanval komt er nog doorheen?" C noemt een nadeel (kosten) in plaats van wat overblijft. D kent poort 22 niet meer.
 - Moment 3: A noemt alleen de maatregel (niveau 1), B geeft een reden maar geen grens (niveau 2), D kiest niet.
 - Moment 4: de eigenschap past niet bij de handeling. Herhaal de tabel van L4.1: lezen is vertrouwelijkheid, veranderen en vervalsen zijn integriteit, tegenhouden is beschikbaarheid.
@@ -109,7 +111,7 @@ Je doet de rij voor Beweegwijs voor (slide 9). Samen doet de klas de eerste drei
 | M1 Ontwerp en eerste dreiging | 0:28 | Schema, keuze met reden, één dreiging compleet en de tweede begonnen | "Waarom deze indeling?" of "Welke eigenschap, passief of actief?" |
 | M2 Maatregelen met grens | 0:40 | Minstens drie dreigingen met maatregel en grens, restrisico begonnen | "Wat blijft er over?" of "Waarom deze en niet een andere?" |
 | M3 Ingeleverd | de datum die je aan het begin van de les noemt | Het complete advies op de afgesproken plek | Controle op je lijst |
-| M4 Uitleg | een moment dat je zelf kiest, twee minuten per leerling | Een rij uit het eigen advies, uitgelegd met de vier vragen | De regelvragen in de antwoorden |
+| M4 Uitleg | een moment dat je zelf kiest, twee minuten per leerling | Een rij uit het eigen advies, uitgelegd met de vier vragen | De vragen onder "Het gesprek" bij Beoordeling |
 
 Loopt een tweetal achter bij M1, zeg dan: "Eerst een schema en twee dreigingen; maatregelen komen daarna." Loopt het achter bij M2, laat het dan eerst drie complete rijen maken en de vierde thuis.
 
@@ -137,6 +139,34 @@ Loopt een tweetal achter bij M1, zeg dan: "Eerst een schema en twee dreigingen; 
 Vraag bij stap 3 "Wat is je volgende stap?" en bij stap 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** havo ongeveer 25 minuten, vwo ongeveer 35 minuten: restrisico, stap 6, opschonen en controleren. Het advies is af als de controlelijst van stap 7 helemaal is afgevinkt. Past dat niet in je jaarplan, plan dan een extra les om af te ronden.
 
 **Eigen werk en AI-hulp.** De afspraak: je kunt elke keuze in je advies zelf uitleggen. Wie hulp gebruikt van een AI, een boek of een klasgenoot, schrijft in stap 7 wat en waarvoor. Wie in het gesprek (M4) zijn eigen keuzes niet kan uitleggen, krijgt voor die onderdelen geen punten.
+
+### Beoordeling
+
+Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal (de formule van het practicum D1.25). Alle onderdelen op niveau 2 geeft 66,7 punten (7,0), alle niveau 1 geeft 4,0, alle niveau 3 geeft 10,0. Onderdeel 1 tot en met 6 krijgt het tweetal samen, onderdeel 7 elke leerling apart.
+
+| Onderdeel | Weging | Niveau 1 | Niveau 2 | Niveau 3 |
+| --- | --- | --- | --- | --- |
+| 1 Ontwerp en keuze | 20 | Schema met apparaten; keuze zonder reden | Duidelijk schema met verbindingen; keuze met een reden over gegevens of functies | Ook per onderdeel wie bewaart en wie doet wat; vergeleken met een andere indeling; zwakke schakel genoemd (vwo verplicht) |
+| 2 Dreigingsanalyse | 20 | Zonder plek of eigenschap, of minder dan drie | Minstens vier (vwo vijf), elk met plek, handeling, juiste eigenschap, passief of actief | Ook verschillende plekken en eigenschappen, en een dreiging uit de gekozen indeling |
+| 3 Maatregelen en grenzen | 25 | Zonder grens, of niet te koppelen aan een dreiging | Per dreiging een passende maatregel met laag en een concrete grens | Ook minstens drie soorten maatregelen en één maatregel afgewogen tegen een alternatief |
+| 4 Restrisico en afweging | 10 | Een nadeel of kostenpost | Een restrisico dat bij een maatregel hoort, en wat de organisatie ermee kan | Per maatregel, met een afweging tussen veiligheid en gemak of kosten, met keuze en reden |
+| 5 Netwerkkennis | 10 | Alleen client en server, of een grote fout (een router leest het hele bericht) | Route met naam en resolver, adres, koppen internet en transport (poort), routers en protocol, juist | Ook per stap de netwerklaag, en waar de eigen maatregelen aangrijpen |
+| 6 Verzorging en werkwijze | 5 | M3 te laat, of M1 en M2 gemist | Op tijd, leesbaar, hulp en bronnen vermeld | Ook controlelijst aangevinkt en een terugblik van één zin |
+| 7 Uitleg in het gesprek | 10 | Legt de keten uit met hulp | Legt één rij zelfstandig uit met de vier vragen | Ook antwoord op een "wat als"-vraag en noemt een grens die niet in het advies staat |
+
+Niveau 0 is ontbreekt of fout. Het model geldt voor havo en vwo; het verschil staat in niveau 2 (havo vier dreigingen en één restrisico, vwo vijf dreigingen en een afweging).
+
+**Het gesprek (M4), twee minuten per leerling.** De leerling kiest een rij die hij zelf maakte. Stel twee of drie van deze vragen:
+
+- "Waarom kies je deze indeling, en wat valt uit als de server uitvalt?"
+- "Waar zit de aanvaller in deze rij, en merk je dat hij er is?"
+- "Wat doet deze maatregel niet? Welke aanval komt er nog doorheen?"
+- "Wat gebeurt er als je deze maatregel weglaat?"
+- "Wat als de aanvaller zich aan de regels houdt, bijvoorbeeld een toegestane poort gebruikt?"
+- "Waarom deze maatregel en niet een andere?"
+- "Wat blijft er over, en wat kan de organisatie ermee?"
+
+Een goed gesprek: de leerling noemt de vier vragen uit de les, legt de grens uit met een voorbeeld en kan een "wat als" aan. Niveau 1: noemt maatregel en doel, maar de grens niet. Niveau 0: kan de eigen rij niet uitleggen. Wie zijn eigen keuzes niet kan uitleggen, krijgt voor die onderdelen geen punten. Dat geldt ook voor een advies dat een AI schreef.
 
 ## Afsluiting (exit-ticket)
 
@@ -179,9 +209,7 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L4.3` vanuit `tooling/projects/informatica`). Slide 4 gebruikt `BeweegwijsNet`, slide 7 `Verloop`; het beeld hangt alleen aan het kliknummer.
-- [Werkblad](werkblad.md), één per tweetal, en de [antwoorden](antwoorden.md) met een uitgewerkt voorbeeld, het volledige beoordelingsmodel, de berekening van het cijfer en de regelvragen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per tweetal. Slide 4 en 7 zijn animaties; terugklikken werkt.
 - Wisbordjes en stiften, je lijst voor aftekenen en regelvragen, briefjes voor het exit-ticket, en papier voor het schema.
 - Een plek om in te leveren (de elektronische leeromgeving of een gedeelde map), met de datum voor M3.
 - De organisaties in de scenario's zijn voorbeelden en lijken niet op een echte organisatie. Er wordt geen echt netwerk gebruikt of getest.
-- Het cijfer volgt de formule van het practicum D1.25: 1 + 9 × punten : 100.

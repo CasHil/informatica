@@ -95,7 +95,7 @@ clicks: 3
 UITLEG stap 1 (0:10 tot 0:12). Eén nieuw idee: de test. Per klik één vraag, ik pas hem hardop toe op Sportvos.
 1: de app wil dat je blijft. 2: ik zou weggaan, want ik wilde opzeggen. 3: ja, de moeite en de reeks werken me tegen.
 Nu krijgt het een naam: bij ja op vraag 3 is dit misleidend ontwerp. Het ontwerp gebruikt hoe mensen denken, doen en voelen om je iets te laten kiezen wat je anders niet had gekozen. Dat is een ontwerpkeuze (UX1.1) met een verwacht effect van de maker dat jij niet wilt: dat je blijft. In het Engels heet het ook wel dark pattern.
-Bewust nog niet: de soorten (komt straks) en de wet.
+Nog niet: de soorten (komen straks) en de wet.
 -->
 
 ---
@@ -164,7 +164,7 @@ UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: de indeling in drie soorten. Bij
 1: Moeite. Dat zagen we bij Sportvos: je geeft op omdat opzeggen te veel werk is. Hoofdeffect: doen.
 2: Druk. Dat zagen we bij Reisbeer: haast of schaamte. Hoofdeffect: voelen. Een knop als "Nee, ik wil niet slagen" werkt ook zo.
 3: Verstopt. Het staat er wel, maar je ziet het niet: het vinkje staat al aan, de kosten staan klein. Hoofdeffect: denken (aandacht en lezen).
-Ik zeg: een scherm kan twee soorten tegelijk hebben, en wij zoeken de sterkste. Over wetgeving begin ik bewust nog niet.
+Ik zeg: een scherm kan twee soorten tegelijk hebben, en wij zoeken de sterkste. Over wetgeving begin ik nog niet.
 -->
 
 ---
@@ -256,9 +256,10 @@ De Digital Services Act (EU, 2022), artikel 25. Het geldt voor onlineplatforms, 
 
 <!--
 UITLEG, de regel erbij (0:30 tot 0:31). Ik zeg het in één zin, als feit en niet als antwoord op de vraag wat jij ervan vindt.
-Bron: Verordening (EU) 2022/2065, artikel 25 (lid 1 en 3 nagelezen, december 2026). Lid 2: het geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Ik noem twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd. Lid 3 noemt zelf als voorbeeld: opzeggen moeilijker maken dan afnemen, zoals bij Sportvos. Nakijken: ingangsdatum (mijn informatie: 17 februari 2024) en de handhaving in Nederland.
+Bron: Verordening (EU) 2022/2065, artikel 25 (lid 1 en 3). Lid 2: het geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Ik noem twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd. Lid 3 noemt zelf als voorbeeld: opzeggen moeilijker maken dan afnemen, zoals bij Sportvos. Nakijken: ingangsdatum (mijn informatie: 17 februari 2024) en de handhaving in Nederland.
 Ik zeg erbij: de wet noemt geen lijst van patronen. Daarom zijn de drie vragen van vandaag nuttig: ze vragen naar het effect op jouw keuze.
 Voor vwo komt dit terug in opdracht 4.
+Ik laat het meteen toepassen: "Een webwinkel met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25?" Iedereen schrijft ja of nee. Goed: nee, kleine bedrijven zijn uitgezonderd. De klok blijft misleidend, alleen deze wet geldt er niet voor. Antwoordt iemand ja, dan vraag ik: "Voor wie geldt artikel 25?"
 -->
 
 ---
@@ -279,8 +280,9 @@ Klaar? Opdracht 5. Ik kijk mee.
 <Timer :minuten="14" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Gingen ze niet goed, doe dan opdracht 1A en 1B klassikaal.
-Ik zeg de zes punten: wat (de route; eerst 1A en 1B, dan 1C en 1D), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Gingen ze niet goed, doe dan ook opdracht 1B klassikaal.
+Eerst wij doen, 2 minuten: opdracht 1A samen. Ik stel de drie vragen een voor een, iedereen schrijft op een wisbordje, en ik help met een vraag: "Wat weet je nu al?" Goed: de app wil dat je je aanmeldt, jij wilt zonder schuldgevoel nee kunnen zeggen, het ontwerp duwt, soort druk.
+Ik zeg de zes punten: wat (de route; 1A hebben we gedaan, nu 1B, dan 1C en 1D), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1A. Ik loop eerst langs de leerlingen die bij een controle twijfelden, en vraag steeds: "Wat zeg je bij vraag 3 van de test?"
 Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer nodig.
 -->

@@ -44,7 +44,7 @@ De eis is alleen onwaar als de lift overbelast is en toch rijdt.
 
 **d.** `return deur_dicht and knop and not overbelast`. Bij `(False, False, True)` geeft dat `False`: de eis klopt. De andere combinaties blijven goed: de lift rijdt alleen als de deur dicht is.
 
-**e en f.** Eerste keer: `Tegenvoorbeeld: False False True`. Na de verbetering: geen uitvoer. **g.** Met drie ja-nee-invoeren zijn er maar 2³ = 8 gevallen. Dan kun je alle gevallen nalopen en niet alleen een paar tests doen; bij gewone getallen kan dat niet. (Het bestand `lift.py` bevat de eerste versie.)
+**e en f.** Voorspelling: één tegenvoorbeeld (zie b en c). Eerste keer: `Tegenvoorbeeld: False False True`. Na de verbetering: geen uitvoer. **g.** Met drie ja-nee-invoeren zijn er maar 2³ = 8 gevallen. Dan kun je alle gevallen nalopen en niet alleen een paar tests doen; bij gewone getallen kan dat niet. (Het bestand `lift.py` bevat de eerste versie.)
 
 ## Opdracht 4
 

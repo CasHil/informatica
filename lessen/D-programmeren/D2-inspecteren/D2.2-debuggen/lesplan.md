@@ -116,13 +116,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Het programma vraagt je leeftijd en stopt met een melding. Welke soort? | B (uitvoeringsfout) | 1 | Terug naar slide 7, de drie versies samen benoemen |
+| 1b | 8 | Een programma start en print `3.0` terwijl het `4.0` moest zijn. Is dat een uitvoeringsfout, ja of nee? | Nee | 1 | Slide 4, klik 3: een denkfout geeft geen melding |
 | 2 | 10 | Op welke regel ging dit programma stuk? | D (regel 4) | 2 | Terug naar slide 9, klik 1 en 2 |
 | 3 | 12 | De print halverwege klopt. Waar zit de fout? | C (onder de print) | 3 | Terug naar slide 11, klik 3 |
+| 3b | 12 | Is iets veranderen tot het werkt inperken, ja of nee? | Nee | 3 | Slide 11: inperken is met een print weten in welke helft de fout zit |
 | 4 | 13 | Op welke regel zit de fout in `korting_prijs`? | 10 | 3 | De drie prints samen nalopen en wegstrepen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: denkt dat elke melding een syntaxfout is. Vraag: "Is het programma begonnen?" C: let niet op het moment; een denkfout geeft geen melding.
+- Moment 1b, ja: de leerling denkt dat elke fout een melding geeft. Moment 3b, ja: de leerling haalt inperken en proberen door elkaar.
 - Moment 2, B (regel 6): leest van boven naar beneden en stopt bij het eerste regelnummer. A of C: heeft de melding niet gelezen.
 - Moment 3, A: draait de redenering om. D: vergeet dat de uitkomst nog steeds fout is.
 - Moment 4, 9: wijst de regel met het woord korting aan, maar die print klopte. 7 of 8: zoekt op gevoel.
@@ -192,7 +195,7 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet het programma van opdracht 4 zo mogelijk klaar.
-- Slide 9 (`FoutLezer`) en slide 11 (`FoutZoeker`) komen uit `components/` van deze les en hangen alleen aan het kliknummer.
+- Slide 9 en 11 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer (nagelopen met 3.11, 3.12 en 3.13 op 6 december 2026). Wat verschilt:
   - De streepjes en dakjes onder coderegels verschillen per versie; daarom zijn ze weggelaten uit de meldingen met meerdere blokken (slide 9, 10 en 15, opdracht 3).
   - Python 3.10 zet geen streepjes en dakjes onder een uitvoeringsfout.

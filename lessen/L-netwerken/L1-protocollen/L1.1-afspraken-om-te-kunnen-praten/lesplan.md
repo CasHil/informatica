@@ -12,7 +12,7 @@
 | **Volgende les** | L1.2 Lagen: van kabel tot app |
 | **Voorkennis** | HTTP als afspraak tussen browser en server, verzoek, antwoord en statuscode (E1.8); een pakketje met Aan, Van en stuknummer, en een router (E1.6, E1.7); een bericht splitsen met `split` (D1.15, alleen opdracht 5) |
 
-**Aansluiting.** E1.6 tot en met E1.8 spraken steeds van een "afspraak" en lieten het woord protocol bewust weg. Deze eerste les van keuzethema L voert de kernwoorden van het thema in: **formaat**, **volgorde**, **protocol** en **standaard**. E1.8 liet een HTTP-bericht lezen; deze les laat zien waarom zo'n bericht een vaste vorm en volgorde heeft. L1.2 laat zien dat een web-bericht meer dan één protocol gebruikt; noem dat alleen op de laatste slide. Verlies en opnieuw sturen komen pas in L1.3.
+**Aansluiting.** E1.6 tot en met E1.8 spraken steeds van een "afspraak"; het woord protocol viel daar nog niet. Deze eerste les van keuzethema L voert de kernwoorden van het thema in: **formaat**, **volgorde**, **protocol** en **standaard**. E1.8 liet een HTTP-bericht lezen; deze les laat zien waarom zo'n bericht een vaste vorm en volgorde heeft. L1.2 laat zien dat een web-bericht meer dan één protocol gebruikt; noem dat alleen op de laatste slide. Verlies en opnieuw sturen komen pas in L1.3.
 
 ## Leerdoelen
 
@@ -31,7 +31,7 @@ Waarom dit ertoe doet: elke app die iets over internet doet, praat volgens zo'n 
 | 0:00 | Voorkennis activeren | 2 en 3 | Wisbordvraag over HTTP, overzicht van de unit | Schrijft een letter op |
 | 0:04 | Ontdekken, ronde 1 | 4 en 5 | Laat een reservering op een briefje zetten | Schrijft kort op, leest het briefje van de buur |
 | 0:09 | Ontdekken, ronde 2 | 6 | Leidt de afspraak van de klas | Kiest mee, schrijft volgens de afspraak |
-| 0:13 | De naam: formaat | 7 | Noemt het woord | Schrijft het woord op |
+| 0:13 | De naam: formaat | 7 | Noemt het woord, stelt een wisbordvraag | Schrijft het woord op, antwoordt ja of nee |
 | 0:14 | Leerdoelen | 8 | Noemt de drie doelen | Luistert |
 | 0:15 | Uitleg: volgorde en protocol | 9 tot 11 | Laat het gesprek lopen, wisbordvraag | Voorspelt wie praat |
 | 0:20 | Uitleg en voordoen: controleren | 12 en 13 | Zet de regels neer, denkt hardop bij een bericht | Zegt mee |
@@ -71,7 +71,7 @@ Toon slide 3 een halve minuut: de unit gaat van protocollen (L1.1) via lagen (L1
 1. Slide 4, 3 minuten: de kaart toont Noor, 3 april, 19:30 uur, 4 personen. Iedereen schrijft dit in één minuut zo kort mogelijk op, alleen met cijfers en de naam. Dan schuift het werkblad naar de buur, die in één minuut het formulier invult zonder iets te vragen.
 2. Slide 5, 2 minuten: "Hoeveel buren vulden het goed in?" Schrijf twee of drie echte briefjes op het bord, met wat de buur las. Klik dan de drie vragen bij `3-4  4  Noor  19.30`. Bijna niemand heeft alles goed: de betekenis zat in het hoofd van de schrijver.
 3. Slide 6, 4 minuten: de klas spreekt in twee minuten één vorm af. Schrijf die op het bord met een voorbeeld, zoals `naam;dag-maand;tijd;personen`, dus `Noor;3-4;19:30;4`. Laat de klas elke keuze maken; elke vorm werkt als iedereen dezelfde kiest. Daarna het briefje voor Yara: een minuut schrijven, een minuut lezen.
-4. Slide 7, 1 minuut: "De buur is niet slimmer geworden. Jullie hebben de vorm van het bericht afgesproken. Die afspraak heet het formaat."
+4. Slide 7, 1 minuut: "De buur is niet slimmer geworden. Jullie hebben de vorm van het bericht afgesproken. Die afspraak heet het formaat." Vraag dan op het wisbordje: "Is 'eerst de naam, dan de datum' een afspraak over het formaat, ja of nee?" Goed: ja (controle 1a).
 
 Helpt het, vraag dan: "Wat wist jij dat je buur niet wist?" of "Welke keuze moest iedereen hetzelfde maken?"
 
@@ -100,16 +100,22 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
+| 1a | 7 | Is "eerst de naam, dan de datum" een afspraak over het formaat? (ja of nee) | Ja | 1 | Terug naar ronde 2: de klas koos de vorm van het bericht, niet de gegevens zelf |
 | 1 | 11 | Het eerste bericht is `BESTEL 2 jam`: welk deel is geschonden? | B (de volgorde) | 1 | Nog een voorbeeld: `HOI` met een cijfer in plaats van een naam. Formaat of volgorde? |
+| 1b | 11 | Is het protocol BESTEL een programma? (ja of nee) | Nee | 1 | Zeg: een protocol is de afspraak; een programma volgt die afspraak |
 | 2 | 14 | Vier berichten: geldig of fout? | geldig, fout, fout, geldig | 2 | Doe slide 13 opnieuw voor met `bestel 2 kaas` |
 | 3 | 15 | Welk bericht komt op het verkeerde moment? | D (bericht 5) | 2 | Slide 12, rechterkolom: volg de regels met je vinger |
 | 4 | 18 | Waarom kan elke browser met elke webserver praten? | A (dezelfde openbare afspraak) | 3 | Vraag: "Wat gebeurde er in ronde 2 toen iedereen dezelfde vorm had?" |
+| 4b | 18 | Een bedrijf houdt zijn protocol geheim. Is dat een standaard? (ja of nee) | Nee | 3 | Zeg: een standaard mag iedereen lezen en volgen, zoals een RFC |
 
 Wat een fout antwoord betekent:
 
+- Moment 1a, nee: denkt dat formaat over de gegevens zelf gaat, niet over de vorm.
+- Moment 1b, ja: ziet een protocol als een programma of apparaat.
 - Moment 1, A: kijkt alleen naar de vorm, niet naar het moment. Het bericht is in orde, het komt alleen te vroeg. C: haalt formaat en volgorde door elkaar. D: ziet de fout niet; ga terug naar slide 9, klik 3.
 - Moment 2, rij 2 "geldig": telt de delen niet; `BESTEL 3` heeft er twee. Rij 3 "geldig": let niet op hoofdletters. Rij 4 "fout": denkt dat 9 te veel is; lees "1 tot en met 9" samen.
 - Moment 3, B: denkt dat `DAG` te vroeg is, maar de klant mag weggaan wanneer hij wil. A of C: wijst de server aan, die alleen antwoordt.
+- Moment 4b, ja: denkt dat elk protocol een standaard is, ook als niemand het mag lezen.
 - Moment 4, B: denkt dat het merk ertoe doet; Chrome, Firefox en Safari praten met dezelfde servers. C: de router vertaalt niets (E1.7). D: raden werkte niet in ronde 1.
 
 **Slides 14 en 15, 5 minuten.** Slide 13 was het voordoen. Op slide 14 schrijft iedereen bij elk bericht "geldig" of "fout"; klik daarna en noem de reden. Op slide 15 zoekt iedereen alleen de fout in een heel gesprek.
@@ -172,7 +178,7 @@ Na de les: vraag 1 goed … %, alleen "een afspraak" … %. Vraag 2 goed … %, 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling; bovenaan het briefjesspel) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; bovenaan het briefjesspel).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 5 (thuis).
 - Bronnen: SMTP staat in RFC 5321 en HTTP in RFC 9110 (J. Klensin (2008), Simple Mail Transfer Protocol, RFC 5321; R. Fielding, M. Nottingham & J. Reschke (2022), HTTP Semantics, RFC 9110, https://www.rfc-editor.org/rfc/rfc5321, geraadpleegd 2026-12-08). De codes 220 (klaar), 250 (gelukt) en 503 (verkeerde volgorde) komen uit RFC 5321. Het mailgesprek op slide 16 is ingekort en gebruikt voorbeeldadressen onder example.nl en example.org.

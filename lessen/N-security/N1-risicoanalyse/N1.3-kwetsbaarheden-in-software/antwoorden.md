@@ -64,22 +64,22 @@ Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 
 
 ## Opdracht 4
 
-**a.** (T1) `bestel_veilig(2)` geeft 5.0, `bestel_veilig(0)` en `bestel_veilig(-3)` geven "ongeldig: kies 1 tot en met 10", `bestel_veilig("2")` geeft "ongeldig: geen heel getal". Dat klopt met slide 8.
+**a.** (T1) `bestel_veilig(2)` geeft 5.0, `bestel_veilig(0)` en `bestel_veilig(-3)` geven "ongeldig: kies 1 tot en met 10", `bestel_veilig("2")` geeft "ongeldig: geen heel getal". `bestel` geeft bij -3 en bij 0 gewoon een uitkomst (-7.5 en 0.0), `bestel_veilig` weigert ze.
 
-**b.** (T2) Bijvoorbeeld:
+**b.** (T1) `aantal > 4` in plaats van `aantal > 10`, met de melding "ongeldig: kies 1 tot en met 4". `bestel_veilig(5)` geeft dan "ongeldig: kies 1 tot en met 4".
+
+**c.** (T2) Bijvoorbeeld:
 
 ```python
 assert bestel_veilig(2) == 5.0
-assert bestel_veilig(10) == 25.0
-assert bestel_veilig(11) == "ongeldig: kies 1 tot en met 10"
-assert bestel_veilig(-3) == "ongeldig: kies 1 tot en met 10"
+assert bestel_veilig(4) == 10.0
+assert bestel_veilig(5) == "ongeldig: kies 1 tot en met 4"
+assert bestel_veilig(-3) == "ongeldig: kies 1 tot en met 4"
 ```
 
 Alle vier slagen. De melding in de laatste twee moet precies kloppen, anders slaagt de test niet.
 
-**c.** (T2) `aantal > 4` in plaats van `aantal > 10`, met de melding "kies 1 tot en met 4". Nieuwe randtests: 4 (geldig, 10.0) en 5 (ongeldig).
-
-**d.** (T2) De test voor 10 (`== 25.0`), want 10 is nu ongeldig: de rand verschuift van 10 naar 4.
+**d.** (T2) Alle tests behalve de gewone (`bestel_veilig(2)`): de randen verschuiven van 4 en 5 naar 6 en 7, en de melding noemt de grens, dus die verandert in de twee ongeldige tests ook.
 
 **e.** (T2)
 

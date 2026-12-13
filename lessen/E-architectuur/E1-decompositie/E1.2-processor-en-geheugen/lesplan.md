@@ -101,16 +101,20 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | LEES 3 geeft 7. Wat is die 3? | B (het adres) | 2 | "LEES 5 geeft 1. Wat is 5, wat is 1?" |
+| 1b | 7 | Is de 7 die je terugkrijgt een voorbeeld van een adres? (ja of nee) | Nee | 2 | Vraag: "Wat zei je tegen het geheugen, en wat kreeg je terug?" |
 | 2 | 9 | Wat staat na LEES 3 in vakje 3? | C (nog steeds 7) | 2 | Klik 1 en 2 van slide 8 nog eens |
 | 3 | 11 | De stroom valt uit. Wat ben je kwijt? | D (wat je niet had opgeslagen) | 1 en 3 | Terug naar slide 10, klik 3 |
+| 3b | 11 | Is de SSD van je laptop een voorbeeld van werkgeheugen? (ja of nee) | Nee | 1 | Herhaal: de SSD is opslag en onthoudt; werkgeheugen vergeet |
 | 4 | 13 | Wat staat op adres 6 na afloop? | A (7) | 2 | Maak de tabel samen af, regel voor regel |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: adres en inhoud omgedraaid. Terug naar slide 5: "Het nummer eronder is het adres."
+- Moment 1b, ja: de leerling ziet adres en inhoud als hetzelfde soort getal.
 - Moment 1, C: de leerling denkt dat er gerekend wordt. Het geheugen zoekt alleen een vakje.
 - Moment 2, A of B: de leerling denkt dat lezen het getal weghaalt. Alleen SCHRIJF overschrijft.
 - Moment 3, A: de leerling kent maar één soort geheugen. B: de leerling denkt dat ook de opslag leeg is. C: Word staat in de opslag en komt bij de volgende start terug.
+- Moment 3b, ja: de leerling noemt alles "geheugen" en ziet het verschil niet.
 - Moment 4, B (5): de laatste SCHRIJF vergeten. C (4): B genomen in plaats van A. D (11): de eerste SCHRIJF genomen.
 
 Vraag na moment 3 mondeling: "Welk onderdeel rekende, welk bewaarde tijdelijk, welk bewaarde blijvend?" (doel 1).
@@ -118,7 +122,7 @@ Vraag na moment 3 mondeling: "Welk onderdeel rekende, welk bewaarde tijdelijk, w
 **Slide 12, 5 minuten: werkblad opdracht 2.** Het programma staat op de slide.
 
 1. Doe regel 1 en 2 voor: "LEES 1: op adres 1 staat 9, dus A is 9. LEES 2: op adres 2 staat 2, dus B is 2."
-2. Regel 3 en 4 samen: de klas zegt A na regel 3 (11) en wat er op adres 3 komt (11).
+2. Regel 3 en 4 samen: de klas zegt A na regel 3 (11) en wat er op adres 3 komt (11). Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Regel 5 tot en met 7 alleen. Daarna moment 4.
 
 ## Zelfstandig werken
@@ -132,7 +136,7 @@ De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste
 | 1 | Jij bent de processor | samen | samen |
 | 2 | Een programma uitvoeren | samen | samen |
 | 3 | Welk onderdeel? | in de les | overslaan |
-| 4 | Een tweede programma uitvoeren | in de les | in de les |
+| 4 | Een tweede programma uitvoeren en aanpassen | in de les | in de les |
 | 5 | Twee getallen omwisselen, waarom niet alles snel | extra | in de les |
 | 6 | Het geheugen in Python | huiswerk | huiswerk |
 
@@ -170,7 +174,7 @@ Na de les: vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Wie 8 schrijft, mi
 | --- | --- | --- | --- | --- |
 | Het geheugen rekent mee | Moment 1, C | Zeg op slide 8 bij elke klik wie rekent | Slide 8: het geheugen bewaart, de processor rekent | hypothese |
 | Lezen haalt het getal weg | Moment 2, A of B | Laat voorspellen wat er na het lezen in vakje 3 staat | Slide 8, klik 2 | hypothese |
-| Adres en inhoud door elkaar | Moment 1, A; 4 bij exit-ticket vraag 2 | "Ik zeg een adres, ik krijg een inhoud" | De kluisjes: het nummer is het adres | hypothese |
+| Adres en inhoud door elkaar | Moment 1, A; moment 1b; 4 bij exit-ticket vraag 2 | "Ik zeg een adres, ik krijg een inhoud" | De kluisjes: het nummer is het adres | hypothese |
 | Geheugen is één ding | Moment 3, A of B | Zeg altijd werkgeheugen of opslag | Slide 10: het een vergeet, het ander onthoudt | hypothese |
 | Een programma draait vanuit de opslag | "Word werkt op de schijf" | Laat klik 1 van slide 10 voorspellen | Slide 10, klik 1: er gaat een kopie naar het werkgeheugen | hypothese |
 
@@ -178,5 +182,5 @@ Na de les: vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Wie 8 schrijft, mi
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- De kluisjes op slide 4 bedien je zelf; **Opnieuw** zet alles terug. Slide 8 en 10 hangen aan het kliknummer.
+- De kluisjes op slide 4 bedien je zelf; **Opnieuw** zet alles terug. Op slide 8 en 10 klik je per stap; terugklikken werkt ook.
 - Geen computer nodig in de les. Opdracht 6 (huiswerk) vraagt Python, bijvoorbeeld Thonny.

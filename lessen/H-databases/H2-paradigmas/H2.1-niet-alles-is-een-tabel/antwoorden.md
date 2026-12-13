@@ -43,6 +43,8 @@ if "jaar" in film:
     print(film["jaar"])
 ```
 
+**h** is een aanpasopdracht: de regel `print(film["jaar"])` geeft `KeyError: 'jaar'`; met de `if` ervoor print hij niets.
+
 Veelgemaakte fouten:
 
 - b: `Noor Bos` (telt vanaf 1) of een foutmelding.
@@ -64,7 +66,7 @@ vrienden = {
 }
 ```
 
-De volgorde in de lijsten mag anders. Veelgemaakte fout: elke vriendschap maar één keer opschrijven, dus Sam of Lotte ontbreekt als sleutel. Vraag: "Kun je van Sam zijn vrienden vinden?"
+Wat er nog bij moet: `"Yara"` in de lijsten van Noor en Milan, en de sleutels `"Sam"` (met `["Noor"]`) en `"Lotte"` (met `["Milan"]`). De volgorde in de lijsten mag anders. Veelgemaakte fout: elke vriendschap maar één keer opschrijven, dus Sam of Lotte ontbreekt als sleutel. Vraag: "Kun je van Sam zijn vrienden vinden?"
 
 **b.**
 

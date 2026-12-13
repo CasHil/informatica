@@ -70,7 +70,7 @@ Vraag daarna, uit C5.1: "Wat is één rij in de tabel `leerlingen`?" (één leer
 
 **Slide 5, 1 minuut.** "Een sleutel is een gegeven dat elk kaartje uniek maakt." In C5.1 heette dat de primaire sleutel.
 
-**Slide 8, 3 minuten.** Eén kader in drie klikken: de naam, de attributen, de streep onder de sleutel. Zeg: "Ik bedenk `lid_id`, want Sam komt drie keer voor."
+**Slide 8, 3 minuten.** Eén kader in drie klikken: de naam, de attributen, de streep onder de sleutel. Zeg: "Ik bedenk `lid_id`, want Sam komt drie keer voor." Pas het meteen toe: de klas zegt welke naam, welke attributen en welke sleutel het kader Boek krijgt.
 
 ## Voordoen (hardop denken)
 
@@ -169,7 +169,6 @@ Zet minder dan 80% de getallen goed, doe dan aan het begin van H1.3 één diagra
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H1.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, potloden en linialen, briefjes voor het exit-ticket.
-- Slide 4 (`SleutelTest`) en slide 8 tot en met 12 en 14 (`ErDiagram`) hangen alleen aan het kliknummer.
+- Slide 4, 8 tot en met 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

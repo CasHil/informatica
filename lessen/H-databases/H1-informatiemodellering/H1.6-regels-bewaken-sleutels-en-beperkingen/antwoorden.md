@@ -39,6 +39,8 @@ INSERT INTO klassen (klas, mentor) VALUES ('4V', 'De Wit');
 
 **d.** `NOT NULL constraint failed: klassen.klas`.
 
+**e.** Gebruik een klas die nog niet bestaat, bijvoorbeeld `INSERT INTO klassen (klas, mentor) VALUES ('5A', 'Bakker');`. Alleen de mentor aanpassen helpt niet: de klas moet anders zijn.
+
 ## Opdracht 3
 
 **a.**

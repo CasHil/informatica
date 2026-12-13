@@ -93,12 +93,15 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Een boek heeft altijd een titel. Welke kolomregel? | A (`titel TEXT NOT NULL`) | 1 | Slide 7: "naam, type, regel." De klas zegt mee |
+| 1b | 8 | Mondeling: in een rij is de naam niet ingevuld. Staat daar `NULL`, ja of nee? En bij de naam Sam? | Ja, en nee | 1 | Slide 7: "`NULL` betekent leeg: er staat niets" |
 | 2 | 10 | Welke kolommen van `uitleningen` krijgen `REFERENCES`? | D (`lid_id` en `boek_id`) | 1 | Kolommen met `_id` zijn verwijzingen, behalve de eigen sleutel |
 | 3 | 12 | Welke `INSERT` wordt geweigerd? | C (lid 3 bestaat niet) | 2 | Wijs in elke rij het `lid_id` aan |
+| 3b | 12 | Mondeling: een app controleert dat de naam niet leeg is, maar `naam` heeft geen `NOT NULL`. Is dat een beperking van de database, ja of nee? | Nee (alleen een regel in `CREATE TABLE` is een beperking) | 2 | Slide 5: "Regels horen in de database" |
 | 4 | 14 | `FOREIGN KEY constraint failed`: wat is mis? | B | 2 | De drie meldingen met hun regel op het bord |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b: nee bij de lege naam betekent dat de leerling `NULL` voor een woord houdt. Moment 3b, ja: de leerling denkt dat een controle in een app dezelfde bescherming geeft.
 - Moment 1: B zet de regel vooraan, C tussen naam en type, D scheidt hem met een komma af alsof het een nieuwe kolom is.
 - Moment 2: A of B kiest de datum of laat een verwijzing weg. C ziet de eigen sleutel als verwijzing: "Naar welke tabel zou `uitleen_id` verwijzen?"
 - Moment 3: A, B of D: de leerling kijkt niet naar `lid_id` en `boek_id`.
@@ -107,8 +110,8 @@ Wat een fout antwoord betekent:
 **Slide 15, 8 minuten: werkblad opdracht 2 en 3.**
 
 1. Iedereen start `bouw.py` van deze les en typt `nieuw` (2 minuten).
-2. Samen (2 minuten): typ `klassen` met regels en de twee rijen op het scherm; de klas typt mee. Daarna `tabellen`.
-3. Alleen (4 minuten): `leden` met regels, de drie rijen, en de twee foute rijen proberen.
+2. Samen (3 minuten): typ `klassen` met regels en de twee rijen op het scherm; de klas typt mee. De klas voorspelt de melding van opdracht 2c en 2d, jij typt ze, en de klas past de opdracht van 2c aan zodat hij wel lukt (2e).
+3. Alleen (3 minuten): `leden` met regels, de drie rijen, en de twee foute rijen proberen.
 
 `@rijen.sql` komt pas in opdracht 5, als alle tabellen er zijn.
 
@@ -172,8 +175,8 @@ Na de les: vraag 1 goed … %, `REFERENCES` vergeten … %. Vraag 2 goed … %, 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H1.6` vanuit `tooling/projects/informatica`). Slide 3, 7, 9, 11 en 13 gebruiken `SqlSpoor`, dat alleen aan het kliknummer hangt. De tabellen komen uit echt uitgevoerde SQL (`sql.ts`, niet met de hand aanpassen).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Slide 3, 7, 9, 11 en 13 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. De tabellen en meldingen erin komen uit echt uitgevoerde SQL.
 - Per leerling één map met `bouw.py` van deze les, `rijen.sql` en `bieb_zonder_regels.sql`, en Python 3.8 of nieuwer. Test vooraf op één schoolcomputer. Gebruik je DB Browser for SQLite of een online tool, controleer dan dat verwijzingen aanstaan (SQLite Foreign Key Support, https://www.sqlite.org/foreignkeys.html, geraadpleegd 8 december 2026).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - De meldingen zijn die van SQLite 3.53; een oudere versie kan andere woorden gebruiken. `NOT NULL` weigert `NULL`, niet de lege tekst `''` (SQLite, CREATE TABLE, https://www.sqlite.org/lang_createtable.html, geraadpleegd 8 december 2026). Het e-mailadres in opdracht 6c gebruikt een voorbeelddomein.

@@ -14,7 +14,7 @@ Security
 <!--
 Les N1.1, eerste les van keuzethema N. Vorige les in de kern: E2.3 (en F4.2 voor de mens). Volgende les: N1.2 (vertrouwelijk, kloppend, beschikbaar).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.1 (één per leerling), exit-tickets.
-Ik zeg bij de start: alle systemen in dit thema zijn bedacht voor de les, en we werken defensief. We leren wat er mis kan gaan om het te voorkomen.
+Ik zeg bij de start: alle systemen in dit thema bestaan niet echt, en we werken defensief. We leren wat er mis kan gaan om het te voorkomen.
 -->
 
 ---
@@ -147,7 +147,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Bewust na de ontdekking: de leerlingen hebben net zelf plekken en doelen gevonden.
+DOELEN (0:12 tot 0:13). Deze komen na de ontdekking: de leerlingen hebben net zelf plekken en doelen gevonden.
 Waarom dit ertoe doet: je kunt alleen beschermen wat je ziet. Wie de zwakke plekken van zijn eigen systeem niet kent, ontdekt ze pas als een ander ze vindt.
 Per doel zeg ik het werkwoord en het criterium: tellen (de ingangen van de kantine), aanwijzen (elk woord aan het goede deel van een geval hangen), toepassen (bij de deurbel een activum en een kwetsbaarheid noemen).
 Doel 3 zegt ook: dit doen we alleen op papier of met toestemming. Dat komt terug op de laatste slides en in het exit-ticket.
@@ -222,6 +222,7 @@ Goed: B (6). De lijst van de beheerpagina wordt twee lang, 3 + 1 + 2 = 6.
 Wie C kiest, ziet niet dat er een element weggaat. Wie A kiest, haalt een heel onderdeel weg in plaats van één ingang. Wie D telt er eentje bij.
 Heeft minder dan 80% het goed, dan tellen we samen de drie lijsten op het bord op.
 Ik vraag daarna: "Wat is het nadeel?" De beheerder moet naar de stalling toe. Kleiner oppervlak kost gemak.
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "De beheerpagina heeft een goed slot. Hoort ze nog bij het aanvalsoppervlak? Ja of nee." Goed: ja. Een plek is een deur, ook met een slot erop. Wie nee zegt, denkt dat het oppervlak alleen de fouten zijn: ik loop de negen plekken van slide 5 nog eens langs.
 -->
 
 ---
@@ -251,6 +252,7 @@ Zijn reden heet het motief: geld, nieuwsgierigheid, wraak of gemak.
 UITLEG stap 2, vervolg (0:19 tot 0:20). Eén nieuw begrip: de aanvaller. Het motief is gewoon het woord "waarom"; ik noem het zo omdat het in het examen zo staat, maar het is geen apart begrip: alleen de aanvaller is nieuw (op de slide staat motief daarom niet gemarkeerd).
 Terug naar slide 6: dief (geld, fiets), buurtbewoner (gemak), scholier (nieuwsgierigheid, trots), ex-medewerker (wraak). Ik wijs elke persoon aan.
 Ik zeg: "Een aanvaller is geen genie met een capuchon. Het kan een gebruiker zijn die iets wil wat niet mag."
+Nieuw geval, mondeling: "Een scholier laat de app voor de lol crashen. Wat is zijn motief?" Goed: plezier of nieuwsgierigheid.
 -->
 
 ---
@@ -316,6 +318,7 @@ CONTROLE 4 (0:24 tot 0:25), doel 2. De bordjes gaan tegelijk omhoog, dan klik ik
 Goed: D. Het slot (een onderdeel van het systeem) heeft een zwakke plek: het controleert te weinig.
 Wie C kiest, noemt wat ermee kan gebeuren: iemand maakt een code die met ST begint en zo binnenkomt. Dat is de bedreiging, de kwetsbaarheid is de zwakke controle.
 Wie A of B kiest: terug naar de vier woorden van slide 11 tot en met 15.
+CONTROLE 4b, doel 2, mondeling op het wisbordje: "De wifi van de stalling heeft geen wachtwoord. Is dat een bedreiging? Ja of nee." Goed: nee, dat is een kwetsbaarheid. Wie ja zegt, noemt een zwakke plek een bedreiging: ik vraag "Zit het in het systeem, of is het wat een aanvaller doet?"
 Heeft minder dan 80% het goed, dan zet ik nog één geval op het bord: "Het wachtwoord van de beheerpagina is welkom1". Kwetsbaarheid? (Ja, zwak wachtwoord.) Bedreiging? (Iemand raadt het en kijkt mee.)
 -->
 
@@ -344,7 +347,7 @@ clicks: 5
 />
 
 <!--
-VOORDOEN (0:25 tot 0:31), hardop denken. Ik doe de aanvallersblik: drie vragen, steeds in dezelfde volgorde. Het portaal is bedacht voor de les.
+VOORDOEN (0:25 tot 0:31), hardop denken. Ik doe de aanvallersblik: drie vragen, steeds in dezelfde volgorde. Het portaal bestaat niet echt.
 Klik 1: "Eerst de buit. Wat is hier waardevol? De cijfers. En waar zit het? In de cijferlijst."
 Klik 2: "Wie wil dat hebben, en waarom? Een leerling die een hoger cijfer wil. Dat is mijn aanvaller en zijn motief."
 Klik 3: "Waar is de zwakste plek? Niet het portaal zelf. Docenten gebruiken overal hetzelfde wachtwoord. Als dat uitlekt, is dat een kwetsbaarheid, ook al is het portaal prima."

@@ -114,13 +114,17 @@ print(beslis({"van": "10.0.0.6", "poort": 22}, regels))
 
 **a.** Voorspel wat de twee `print`-regels moeten afdrukken.
 
-**b.** Schrijf `beslis` en controleer je voorspelling.
+**b.** Draai `past({"van": "10.0.0.6", "poort": 22}, regels[1])`. Wat komt eruit? Welke regel van `past` geeft dat?
 
-**c.** Zet de laatste regel bovenaan in `regels` en draai opnieuw. Wat zie je? ........................
+**c.** Voeg een regel toe waarmee `10.0.0.6` op poort 22 mag. Draai `past` met die regel en `10.0.0.6`.
 
-**d.** Welk idee uit de les laat dit zien? ........................
+**d.** Schrijf `beslis` en controleer je voorspelling bij a.
 
-**e.** Voeg een regel toe die poort 25 voor iedereen toelaat. Leg uit waar je hem zet.
+**e.** Zet de laatste regel bovenaan in `regels` en draai opnieuw. Wat zie je? ........................
+
+**f.** Welk idee uit de les laat dit zien? ........................
+
+**g.** Voeg een regel toe die poort 25 voor iedereen toelaat. Leg uit waar je hem zet.
 
 ## Opdracht 6: leg uit waarom een certificaat helpt (vwo)
 

@@ -115,7 +115,7 @@ Wat een fout antwoord betekent:
 **Slide 14, 5 minuten: werkblad opdracht 2.**
 
 - De eerste zin doe jij voor: "Gegevens gaan door een reeks bewerkingen en er hoeft niets onthouden te worden."
-- Het criterium vullen de tweetallen samen in.
+- Het criterium vullen de tweetallen samen in. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - Het nadeel schrijft iedereen alleen op. Dan gaan paradigma, criterium en nadeel op het wisbordje: dat is moment 4. Tel hoeveel leerlingen een nadeel noemen.
 
 Imperatief is ook goed, als de reden klopt.
@@ -174,8 +174,7 @@ Na de les: vraag 2 met nadeel … %, zonder nadeel … %. Is minder dan 80% goed
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J2.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, de gesorteerde exit-tickets van J1.7.
 - Geen computers nodig; de les toont geen code.
-- Slide 4 gebruikt `Sorteer`; het beeld hangt alleen aan het kliknummer.
+- Slide 4 is interactief en werkt met klikken. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

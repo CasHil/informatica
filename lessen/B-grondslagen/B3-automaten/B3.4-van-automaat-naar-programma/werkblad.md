@@ -52,11 +52,11 @@ Deze automaat accepteert woorden waarin ergens `ba` staat. De begintoestand is q
 
 ![Automaat met q0, q1 en q2: ba levert een eindtoestand op](afb/bevat-ba.svg)
 
-**a.** Vul `tabel`, `begin` en `eind` in.
+**a.** Vul de laatjes van q1 en q2, `begin` en `eind` in. Het laatje van q0 staat er al.
 
 ```python
 tabel = {
-    ..........................................................,
+    "q0": {"a": "q0", "b": "q1"},
     ..........................................................,
     ..........................................................,
 }

@@ -78,18 +78,20 @@ GET /over.html
 80
 ```
 
-**b.** (T1) Uitgevoerd met `python3`: de uitvoer hierboven klopt.
+**b.** (T1) De uitvoer hierboven klopt. Bij een afwijking: `uitpakken` haalt drie keer `"inhoud"` open, en `p["inhoud"]["aan"]` leest de kop internet.
 
-**c.** (T2)
+**c.** (T2) Verander in `inpakken` `"poort_naar": 80` in `"poort_naar": 25`. De print geeft `25`.
+
+**d.** (T2)
 
 ```python
 def volgende_sprong(pakketje, van, naar):
     return {"van": van, "naar": naar, "inhoud": pakketje["inhoud"]}
 ```
 
-**d.** (T1) De test print `router-thuis`, `router-aanbieder` en `GET /over.html`.
+**e.** (T1) De test print `router-thuis`, `router-aanbieder` en `GET /over.html`.
 
-**e.** (vwo) (I)
+**f.** (vwo) (I)
 
 ```python
 route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]
@@ -108,7 +110,7 @@ router-aanbieder naar server 198.51.100.7
 
 De eerste sprong (laptop-Sam naar router-thuis) maakt `inpakken` al; daarom begint de lus bij 1.
 
-**f.** (vwo) (I) Het adres `aan` verandert niet: de kop internet wordt onderweg nooit vervangen.
+**g.** (vwo) (I) Het adres `aan` verandert niet: de kop internet wordt onderweg nooit vervangen.
 
 Veelgemaakte fouten: `pakketje["inhoud"]["van"]` gebruiken in plaats van `pakketje["van"]`; de nieuwe dictionary zonder `"inhoud"` maken; `range(len(route))` gebruiken en dan een `IndexError` krijgen.
 

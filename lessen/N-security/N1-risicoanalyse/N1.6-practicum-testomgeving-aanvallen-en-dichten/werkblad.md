@@ -79,11 +79,13 @@ def bestaat(naam):
 
 `str(getal).zfill(4)` vult links aan met nullen: 7 wordt `"0007"`.
 
-**a.** Voorspel wat `print(raad_pin("noor"))` laat zien. Draai het daarna.
+**a.** Wat geeft `str(42).zfill(4)`? ........
+
+**b.** Voorspel wat `print(raad_pin("noor"))` laat zien. Draai het daarna.
 
 Voorspelling: ........................  Uitvoer: ........................
 
-**b.** Voorspel wat `bestaat` geeft voor deze namen. Draai het daarna en vul de tabel in.
+**c.** Voorspel wat `bestaat` geeft voor deze namen. Draai het daarna en vul de tabel in.
 
 ```python
 for naam in ["sam", "eva", "daan", "joep"]:
@@ -97,7 +99,7 @@ for naam in ["sam", "eva", "daan", "joep"]:
 | daan | | |
 | joep | | |
 
-**c.** Schrijf de twee gaten op die je gemeten hebt, elk in één zin met je meting erbij.
+**d.** Schrijf de twee gaten op die je gemeten hebt, elk in één zin met je meting erbij.
 
 Gat 1: ............................................................
 

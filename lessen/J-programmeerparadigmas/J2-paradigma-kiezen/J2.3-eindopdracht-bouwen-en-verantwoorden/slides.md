@@ -14,7 +14,7 @@ Een eigen probleem, een gekozen paradigma
 <!--
 Les J2.3, startles van de eindopdracht en laatste les van het thema. Vorige les: J2.2 Practicum. Er is geen volgende les in dit thema.
 Klaarleggen: werkblad J2.3 (één per leerling: opdracht, menu met gegevens, planblad, sjabloon verantwoording, checklist), wisbordjes en stiften, exit-tickets, de klassenlijst met paraafkolommen, de inleverdata (vooraf vastgesteld; zie het lesplan).
-Dit is een startles voor een eindopdracht: de tijdsverdeling wijkt af van het lesmodel; het meeste werk gebeurt thuis.
+Dit is een startles voor een eindopdracht: de tijdsverdeling wijkt af van de gewone lesopbouw; het meeste werk gebeurt thuis.
 -->
 
 ---
@@ -31,7 +31,7 @@ Goed: A. Een keuze zonder het probleem is een gok: de zin zegt niet waar het pro
 Wie B, C of D kiest, zoekt een stuk code. De vraag gaat over de redenering: ook al staat er een klasse of een lus in, het probleem blijft ontbreken.
 Vervolgvraag: "Wat is er nog meer zwak aan deze zin?" "Sneller": zonder meting, en zonder reden. Dat is het zwakke argument uit J2.1.
 Tweede vraag, mondeling, uit D2.3: de functie gemiddelde uit J2.2 krijgt een lege lijst. Wat gebeurt er? Goed: ZeroDivisionError, want len is 0. Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dit is het randgeval dat straks in de tests hoort.
-Was bij het exit-ticket van J2.2 vraag 3 minder dan 80% goed? Dan laat ik hierna een vergelijking met reden uit de antwoorden van J2.2 zien.
+Was bij het exit-ticket van J2.2 vraag 3 minder dan 80% goed? Dan laat ik hierna een vergelijking met een criterium, een reden en een nadeel op het bord zien.
 Brugzin: "Vandaag begint jouw eindopdracht. Het gaat vooral om dit: een keuze kunnen verdedigen."
 -->
 
@@ -151,7 +151,7 @@ Heeft minder dan 80% het goed, dan lees ik de drie onderdelen op slide 6 nog een
 <!--
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: zeven onderdelen, samen 100 punten, elk met niveau 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht.
 Ik lees de zeven onderdelen op het werkblad in vier groepen. De afweging en de werking tellen het zwaarst (20 elk): er is geen goede verantwoording voor een programma dat niet werkt, en er is geen goed programma zonder dat je kunt zeggen waarom.
-Het cijfer is 1 + 9 × punten : 100. Alles op niveau 2 is een 7,0. Het beoordelingsmodel met de niveaus staat in de antwoorden voor mij en op het werkblad in korte vorm.
+Het cijfer is 1 + 9 × punten : 100. Alles op niveau 2 is een 7,0. Het beoordelingsmodel met de niveaus heb ik in het lesplan, en op het werkblad staat het in korte vorm.
 Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school.
 Het gesprek (5 minuten, met twee regelvragen) hoort bij onderdeel 7: ik vraag je uit te leggen wat je hebt gebouwd. Thuiswerk blijft van jou: hulp om iets te begrijpen mag, code van een ander overnemen niet.
 -->
@@ -243,7 +243,7 @@ Kies je probleem. Schrijf op:
 2. Je paradigma en één reden
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:37). Werkblad: planblad, regels 1 tot en met 3. Ik doe de eerste (het probleem uit het menu kiezen), we doen de tweede (de drie vragen, klassikaal bij het gekozen probleem van één leerling), jij doet de rest alleen.
+BEGELEIDE INOEFENING (0:30 tot 0:37). Werkblad: planblad, regels 1 tot en met 3. Ik doe de eerste (het probleem uit het menu kiezen), we doen de tweede (de drie vragen, klassikaal bij het gekozen probleem van één leerling), jij doet de rest alleen. Bij het wij doen help ik met een vraag, niet met het antwoord: "Wat weet je nu al?"
 CONTROLE 4: iedereen schrijft op het wisbordje de letter van het probleem, drie keer ja of nee, en het paradigma. Op mijn teken omhoog. Doel 1. 80% is genoeg; wie een ander paradigma kiest dan ik zou kiezen, zit niet per se fout. Dan vraag ik naar de reden.
 Noteert een leerling bij A "functioneel" zonder reden, dan vraag ik: "Welke van de drie vragen was ja?"
 Mijlpaal 1: ik loop langs, lees het planblad (probleem, drie vragen, keuze met reden, nadeel, alternatief, uren) en zet een paraaf. Wie J2.2 mijlpaal 3 niet haalde, komt voordat ik de paraaf zet eerst bij mij zitten: ik kijk wat hij heeft omgezet.

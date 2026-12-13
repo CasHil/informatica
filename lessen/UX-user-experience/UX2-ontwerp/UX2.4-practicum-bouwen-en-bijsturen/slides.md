@@ -117,6 +117,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:11 tot 0:12). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is B. Wie A of C kiest, helpt: dan merk je nooit dat de knop niet te vinden is. Wie D kiest, geeft de taak opnieuw; als de taak niet duidelijk is, is dat een probleem van de taak, niet van de tester. Dat noteer je ook.
+Tweede vraag, ook op het wisbordje: "Een tik op Afspraak maken, die nodig was: is dat een extra tik, ja of nee?" Goed: nee, want hij was nodig. Zegt iemand ja, dan vraag ik: "Kon de tester de taak doen zonder die tik?"
 Valt het tegen, dan herhaal ik slide 6 klik 3: de vraag van de tester is een waarneming.
 -->
 
@@ -151,6 +152,8 @@ Versie 1 had er 6. Wat weet je?
 <!--
 CONTROLE 2 (0:14 tot 0:15). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D. Wie A kiest, neemt aan dat beide hielpen: een van de twee kan ook niets doen of schaden. Wie B kiest, legt de schuld buiten het ontwerp. Wie C kiest, draait het getal om: 4 is minder dan 6.
+Dit doet de klas samen voordat de tweetallen zelf bijsturen. Ik help met een vraag: "Wat weet je nu al over welke wijziging hielp?"
+Tweede vraag, op het wisbordje: "'Het wordt beter': is dat een verwachting, ja of nee?" Goed: nee, er staat geen getal in. Zegt iemand ja, dan vraag ik: "Wat kan de test hiervan tegenspreken?"
 Valt het tegen, dan herhalen we slide 8 klik 1 en 2 samen: bij één wijziging ligt het verschil aan die ene wijziging.
 -->
 

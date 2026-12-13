@@ -55,7 +55,9 @@ Regel: ........
 
 **b.** Typ de zender over in `protocol.py`.
 
-**c.** Draai `test_alles(zender, ontvanger)` en vul de tabel in.
+**c.** Voorspel op welk kanaal de zender de meeste berichten verstuurt. ........
+
+**d.** Draai `test_alles(zender, ontvanger)` en vul de tabel in. Klopt je voorspelling?
 
 | Kanaal | goed aangekomen | rondes | verstuurd |
 | --- | --- | --- | --- |

@@ -110,7 +110,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking.
+DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: een tekening is de afspraak tussen de bouwer en de opdrachtgever. Als iedereen hem anders leest, bouw je het verkeerde.
 Per doel staan het werkwoord en hoe je het laat zien op de slide. Controle van de doelen: doel 1 bij controle 1, doel 3 bij controle 2 en 3, doel 2 bij wij doen, controle 4 en het exit-ticket.
 -->
@@ -153,6 +153,7 @@ Klik 1: "Entiteit Lid, een kader. De naam staat in enkelvoud: Lid, niet Leden. H
 Klik 2: "De attributen uit het verhaal: naam, geboortejaar. Ze staan onder elkaar."
 Klik 3: "De sleutel onderstreep ik. Ik verzin lid_id, want Sam komt drie keer voor."
 Klik 4: ik spreek de afspraak uit. De lijn tussen kaders komt pas op de volgende slide.
+Nieuw geval: "Welke naam, welke attributen en welke sleutel krijgt het kader Boek?" De klas antwoordt op het wisbordje; "Boeken" en "Het Achterhuis" zijn fout (soort, enkelvoud).
 -->
 
 ---

@@ -9,19 +9,19 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | N1.2 Vertrouwelijk, kloppend, beschikbaar |
-| **Volgende les** | N1.4 Kwetsbaarheden in mensen (titel in curriculum.md) |
-| **Voorkennis** | kwetsbaarheid, bedreiging en aanvaller (N1.1); de drie eigenschappen en wat uitval kost (N1.2, E2.1); `type()` en `int()` (D1.3); `in` bij een dictionary, `KeyError` en `if naam in ...` (D1.16); een bibliotheek importeren (D1.21); een tekst als rij tekens met `for` en `lower()` (D1.15), `or` (D1.6), een `for`-lus over een lijst (D1.14), een lijst en een dictionary samen gebruiken (D1.13, D1.16); gewoon, rand en ongeldig testgeval en `assert` (D2.3); bewust niet nodig: de lus over een dictionary (voor havo geen leerstof, D1.16) updates als maatregel (E2.3) |
+| **Volgende les** | N1.4 Kwetsbaarheden in mensen |
+| **Voorkennis** | kwetsbaarheid, bedreiging en aanvaller (N1.1); de drie eigenschappen en wat uitval kost (N1.2, E2.1); `type()` en `int()` (D1.3); `in` bij een dictionary, `KeyError` en `if naam in ...` (D1.16); een bibliotheek importeren (D1.21); een tekst als rij tekens met `for` en `lower()` (D1.15), `or` (D1.6), een `for`-lus over een lijst (D1.14), een lijst en een dictionary samen gebruiken (D1.13, D1.16); gewoon, rand en ongeldig testgeval en `assert` (D2.3); niet nodig: de lus over een dictionary (voor havo geen leerstof, D1.16) en updates als maatregel (E2.3) |
 
 N1.1 gaf het woord kwetsbaarheid; deze les laat zien waar die in code zit: op de plek waar een programma iets van buiten aanneemt zonder te kijken wat het is. De lijn door de les: **invoer is alles wat van buiten komt, en van buiten is nooit te vertrouwen.** De ongeldige testgevallen van D2.3 zijn de ingang: wie zijn code test met ongeldige invoer, doet wat een aanvaller zou doen, maar dan als maker.
 
-**Alleen defensief.** Alle code is een klein programma voor de eigen computer, bedacht voor de les. De injectie werkt in een speelgoedformaat (een tekst met een puntkomma) en is niet te gebruiken tegen een echt systeem. Zegt een leerling "dan probeer ik dit op de website van school", zeg dan: "Zonder toestemming is dat strafbaar. Wel kun je een zwakke plek melden."
+**Alleen defensief.** Alle code is een klein programma voor de eigen computer en bestaat niet echt. De injectie werkt in een speelgoedformaat (een tekst met een puntkomma) en is niet te gebruiken tegen een echt systeem. Zegt een leerling "dan probeer ik dit op de website van school", zeg dan: "Zonder toestemming is dat strafbaar. Wel kun je een zwakke plek melden."
 
 ## Leerdoelen
 
 Aan het eind van de les kan de leerling:
 
 1. bij een klein Python-programma een invoer **noemen** die het breekt of iets laat doen wat de maker niet bedoelde, en zeggen welke eigenschap daardoor geraakt wordt (toepassen). Je ziet het bij moment 5 en exit-vraag 1.
-2. een invoercontrole **schrijven** (type, bereik, toegestane tekens) en testen met gewone, rand- en ongeldige invoer (toepassen). Je ziet het bij moment 2 en 5 en werkblad opdracht 3 en 4b.
+2. een invoercontrole **schrijven** (type, bereik, toegestane tekens) en testen met gewone, rand- en ongeldige invoer (toepassen). Je ziet het bij moment 2 en 5 en werkblad opdracht 3 en 4c.
 3. **uitleggen** dat invoer nooit als opdracht gelezen mag worden (injectie) en dat je een bibliotheek met een bekende zwakke plek bijwerkt (begrijpen). Je ziet het bij moment 3 en 4 en exit-vraag 2.
 
 De doelen komen pas op slide 6: de klas heeft dan zelf gezien dat -3 het programma breekt, en doel 1 zou dat verklappen.
@@ -70,11 +70,11 @@ Overgang: "Bij testen zoek jij zelf de ongeldige invoer. Vandaag: wat als iemand
 
 **Slide 4, 3 minuten.** Per rij eerst voorspellen, dan klikken; de klas let op het saldo. Bij -3 is het moment: saldo min -7,5 is 17,5, dus het saldo gaat omhoog. Laat een leerling uitleggen waarom.
 
-**Slide 5, 1 minuut.** Een leerling zegt de ontdekking: het programma doet precies wat er staat, maar de maker bedacht niet dat iemand -3 zou typen. Pas daarna geef je de naam: het programma vertrouwt zijn invoer. Helpende vraag: "Wie heeft de fout gemaakt, de gebruiker of de maker?"
+**Slide 5, 1 minuut.** Een leerling zegt de ontdekking: het programma doet precies wat er staat, maar de maker bedacht niet dat iemand -3 zou typen. Pas daarna geef je de naam: het programma vertrouwt zijn invoer. Vraag dan: "Is de constante `PRIJS` in de code ook invoer?" Nee, die komt niet van buiten (moment 1b). Helpende vraag: "Wie heeft de fout gemaakt, de gebruiker of de maker?"
 
 **Slide 7 en 8, 4 minuten.** Zeg op slide 8 dat dezelfde invoer als op slide 4 nu met controle terugkomt, en dat de controle de eis uit D2.3 is, nu in code. De klas voorspelt per invoer wat de controle doet; een leerling legt uit waarom 2.5 broodjes wordt afgewezen. Loop `bestel_veilig(-3)` hardop na: "aantal is -3, het type klopt, maar -3 is kleiner dan 1, dus de functie geeft de melding terug."
 
-**Slide 10 tot en met 12, 5 minuten.** De profielregel `naam=Sam;rol=gast`. De klas voorspelt per naam wat `is_beheerder` geeft en let op de puntkomma; een leerling legt uit hoe de naam een opdracht werd. Op slide 12 krijgt dat de naam injectie.
+**Slide 10 tot en met 12, 5 minuten.** De profielregel `naam=Sam;rol=gast`. De klas voorspelt per naam wat `is_beheerder` geeft en let op de puntkomma; een leerling legt uit hoe de naam een opdracht werd. Op slide 12 krijgt dat de naam injectie. Vraag na slide 13: "Is een naam met een typfout, zoals `Saam`, injectie?" Nee, er wordt niets als opdracht gelezen (moment 3b).
 
 **Slide 14, 3 minuten.** Een lijst bibliotheken met versies, en een lijst met bekende zwakke versies. De klas voorspelt de uitvoer: welke bibliotheek moet worden bijgewerkt?
 
@@ -98,14 +98,20 @@ Bij elk moment antwoordt iedereen tegelijk op het wisbordje, en je gaat pas verd
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Je test met -3 broodjes: wat voor testgeval? | C, ongeldig | voorkennis | De drie soorten op het bord, met een getal erbij |
+| 1b | 5 | Is de constante `PRIJS` in de code invoer? (ja of nee) | Nee | 1 | Zeg: invoer komt van buiten het programma; `PRIJS` staat in de code |
 | 2 | 9 | Welke leeftijd wijst een goede controle af (0 tot en met 120)? | B (-4) | 2 | De eis op het bord, en per getal ja of nee |
+| 2b | 9 | Het programma rekent eerst en toont daarna een melding als het saldo negatief is. Is dat een invoercontrole? (ja of nee) | Nee | 2 | Zeg: een invoercontrole komt vóór het rekenen; loop slide 8 nog eens na |
 | 3 | 13 | Welke controle voorkomt injectie bij de naam? | A, alleen letters toestaan | 3 | Slide 11, derde rij: welk teken maakte de opdracht mogelijk? |
+| 3b | 13 | Is een naam met een typfout, zoals `Saam`, injectie? (ja of nee) | Nee | 3 | Vraag: "Wordt er iets als opdracht gelezen?"; slide 11, derde rij |
 | 4 | 15 | Een bibliotheek heeft een bekende zwakke plek: wat eerst? | D, updaten | 3 | Terug naar de lijst: welke versie is de zwakke? |
 | 5 | 17 | Korting: één invoer die breekt en de controle ervoor | zie hieronder | 1 en 2 | Opdracht 1b samen doen |
 
 Wat de foute antwoorden zeggen:
 
+- Moment 1b, ja: de leerling denkt dat alles in de code invoer is.
+- Moment 2b, ja: de leerling denkt dat een melding achteraf ook een controle is.
 - Moment 2, C of D (120 of 0): de rand gezien als fout; randgevallen horen erbij (D2.3). A: "afwijzen" verkeerd gelezen.
+- Moment 3b, ja: de leerling noemt elke vreemde invoer injectie.
 - Moment 3, B (het scherm mooier): de leerling denkt aan het uiterlijk. C of D: lengte of hoofdletters veranderen niets aan de opdracht.
 - Moment 4, A (wachten): wachten tot de schade er is. B: de reparatie bestaat al. C: weggooien helpt niet.
 - Moment 5, "een groot getal" zonder reden: vraag "Wat breekt er dan, en welke eigenschap raakt het?"
@@ -174,9 +180,9 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, begin N1.4
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- N1.3` vanuit `tooling/projects/informatica`). Slide 4, 8, 11 en 16 gaan per klik, ook terug.
-- [Werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 4, 8, 11 en 16 gaan per klik, ook terug.
+- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan.
 - Wisbordjes en stiften.
-- Een computer met Python 3.11 of nieuwer, thuis, voor opdracht 4 en 6. De foutmeldingen in de antwoorden zijn die van 3.11 en nieuwer.
+- Een computer met Python 3.11 of nieuwer, thuis, voor opdracht 4 en 6. De foutmeldingen in deze les zijn die van 3.11 en nieuwer.
 - Voor jou als achtergrond: binnendringen zonder toestemming is computervredebreuk (artikel 138ab Wetboek van Strafrecht). Een zwakke plek meld je bij het NCSC of volgens het meldbeleid van de organisatie. De lijst met bekende kwetsbaarheden waar slide 14 naar verwijst, heet CVE; de les noemt geen echte nummers of bibliotheken.
 - Bronnen, geraadpleegd 8 december 2026: [Wetboek van Strafrecht, artikel 138ab](https://wetten.overheid.nl/BWBR0001854), [NCSC, kwetsbaarheid melden](https://www.ncsc.nl/onderwerpen/kwetsbaarheid-melden-cvd) en [CVE Program](https://www.cve.org/About/Overview).

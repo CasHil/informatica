@@ -62,7 +62,9 @@ Veelgemaakte fouten: 4 × 256 = 1024 (optellen in plaats van vermenigvuldigen); 
 
 ## Opdracht 6
 
-(I) Eén mogelijke oplossing:
+**a.** (T1) `False` en `True`: "192.0.2" heeft drie stukken, maar "203.0.113.256" heeft er vier. De functie kijkt alleen naar het aantal stukken, dus 256 valt niet op. Dat laat zien wat er nog mist.
+
+**b.** (I) Eén mogelijke oplossing:
 
 ```python
 def geldig_ipv4(adres):
@@ -77,7 +79,7 @@ def geldig_ipv4(adres):
     return True
 ```
 
-Uitvoer voor de vijf adressen: `True`, `False`, `False`, `False`, `False`. Uitgevoerd met Python 3.15; de uitvoer is hetzelfde vanaf 3.11.
+**c.** (T2) Uitvoer voor de vijf adressen: `True`, `False`, `False`, `False`, `False`. Uitgevoerd met Python 3.15; de uitvoer is hetzelfde vanaf 3.11.
 
 Deze functie keurt ook "01.2.3.4" goed (een voorloopnul). Voor deze opdracht is dat goed genoeg.
 

@@ -29,7 +29,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D2.3: een randgeval is een paar, aan elke kant van de grens één.
-Iedereen schrijft een letter op en steekt het bordje op mijn teken tegelijk omhoog. Pas daarna klik ik.
+Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Wie C kiest, blijft aan één kant (beide gratis). Wie A of D kiest, noemt twee gewone waarden of twee uitersten.
 Vervolgvraag mondeling: "Waarom test je niet gewoon alle bedragen?" Dat is straks de vraag van de les.
 Tweede vraag mondeling, een traceervraag uit D1.14. Schrijf op het bord: plek = 0, for ander in [3, 1, 3]: if ander < 3: plek = plek + 1. "Welke waarde heeft plek hierna?" (één). Wie drie zegt, leest de if niet. Wie twee zegt, telt de gelijke 3 mee. Dezelfde regels komen op slide 7 terug.
@@ -99,7 +99,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). Bewust na het spel: de leerlingen hebben net zelf gemerkt dat testen niet genoeg is.
+DOELEN (0:09 tot 0:10). Na het spel, want de leerlingen hebben net zelf gemerkt dat testen niet genoeg is.
 Waarom dit ertoe doet: een algoritme dat in een pinautomaat, een vliegtuig of een medische app draait, moet voor elke invoer kloppen. Je kunt niet alles testen.
 Doel 1 controleer ik bij controle 2, 5 en 6, doel 2 bij controle 1, doel 3 bij controle 3 en 4 en in het exit-ticket.
 -->
@@ -160,11 +160,12 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Het klopt voor elke lijst', 'Er zit geen fout meer in', 'Het klopt voor deze 1000 lijsten', 'Het is bewezen']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:13 tot 0:14), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:13 tot 0:14), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: je weet alleen iets over de lijsten die je hebt getest.
 Wie A of D kiest, denkt dat veel tests samen een bewijs vormen. Terug naar slide 5: bij 20 getallen test je maar een heel klein deel.
 Wie B kiest, denkt dat geslaagde tests alle fouten opruimen. Jullie eerste zes lijsten slaagden ook en toch zat er een fout in.
 Vraag er mondeling achteraan: "En als één lijst faalt?" Dan weet je zeker dat het fout is. Dat heet een tegenvoorbeeld.
+CONTROLE 1b (wisbordje): "grootste_getal([4, 9, 2]) geeft 9, en dat klopt. Is [4, 9, 2] een tegenvoorbeeld? Ja of nee." Goed: nee, een tegenvoorbeeld is een invoer waarbij het fout gaat.
 Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien, met de lijsten zonder dubbele getallen.
 -->
 
@@ -197,7 +198,7 @@ UITLEG stap 2 (0:14 tot 0:16). Eén nieuw idee: lijsten hebben vaste randsoorten
 Per rij zegt of schrijft de klas de uitvoer, dan klik ik. Vraag: "Welke soort ving de fout?" Dubbele getallen, en allemaal gelijk.
 "Waren jullie eerste zes lijsten ook al van deze soorten?" Nee: allemaal door elkaar en verschillend.
 De lege lijst: wat is de uitkomst volgens de eis? Een lege lijst is al gesorteerd. Ik zeg dat met zoveel woorden: het is een keuze van de eis.
-Ik behandel bewust niet: tekst in de lijst, negatieve getallen of lijsten van miljoenen getallen.
+Ik laat buiten beschouwing: tekst in de lijst, negatieve getallen of lijsten van miljoenen getallen.
 -->
 
 ---
@@ -219,10 +220,11 @@ def grootste_getal(lijst):
 <Keuze :opties="['[3, 8, 5]', '[-4, -2, -9]', '[1, 2, 3]', '[0, 0, 0]']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:16 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog. Eis: geef het grootste getal van een lijst.
+CONTROLE 2 en 2b (0:16 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog. Eis: geef het grootste getal van een lijst.
 Goed is B: bij alleen negatieve getallen blijft grootste op 0 staan. De functie geeft 0, de eis wil -2.
 Wie A of C kiest, kiest een gewone lijst. Wie D kiest, ziet dat 0 de startwaarde is, maar bij [0, 0, 0] is 0 ook het goede antwoord: de fout blijft dan onzichtbaar.
 Hier bedenk ik de lijst vanuit de code (waar kan het misgaan?). Het verwachte antwoord haal ik nog steeds uit de eis, niet uit de code.
+CONTROLE 2b (wisbordje): "Is een lijst van 1000 verschillende getallen een randlijst? Ja of nee." Goed: nee, een randlijst is een van de zes soorten, geen grote lijst.
 Heeft minder dan 80% het goed, speel dan de startwaarde samen na met [-4, -2, -9].
 -->
 
@@ -304,12 +306,13 @@ ronde 3   3 4 1 5 2
 <Keuze :opties="['in geen enkele ronde', 'ronde 1', 'ronde 2', 'ronde 3']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:25 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog. De zin: na ronde k staan de k kleinste vooraan.
+CONTROLE 4 en 4b (0:25 tot 0:27), doel 3. Wisbordjes, tegelijk omhoog. De zin: na ronde k staan de k kleinste vooraan.
 Goed is C: na ronde 1 staat de 1 vooraan (klopt). Na ronde 2 moeten 1 en 2 vooraan staan, maar daar staan 3 en 1.
 Wie B kiest, kijkt of de rij gesorteerd is in plaats van de zin te controleren (na ronde 1 klopt de zin wel).
 Wie D kiest, ziet dat het erg fout is, maar niet dat de fout al in ronde 2 ontstond.
 Wie A kiest, snapt de zin nog niet: ga terug naar slide 11, klik 6.
 Dit is de fout uit werkblad opdracht 4: de kleinste wordt in de hele lijst gezocht in plaats van alleen in de rest. De zin laat zien wanneer het misgaat.
+CONTROLE 4b (wisbordje): "Is 'op 5 3 4 1 2 geeft deze functie 1 2 3 4 5' een invariant? Ja of nee." Goed: nee, een invariant is een zin die na elke ronde waar blijft, geen test op één lijst.
 Heeft minder dan 80% het goed, vul dan samen ronde voor ronde de zin in.
 -->
 
@@ -329,7 +332,8 @@ Klik 2 tot en met 5: de rondes. Links vindt het programma 27 in drie rondes op p
 Klik 6: de postconditie: wat het programma achteraf belooft. Voor binair zoeken: de uitkomst is de plek van het doel, of −1 als het doel er niet in staat. Ik laat het controleren als test: links staat op plek 4 echt 27 (klopt), rechts geeft het programma −1 terwijl 27 er wel in staat (klopt niet). Die controle is gewoon een test, zoals in de les: de verwachte uitkomst komt uit de eis.
 Wat de klas moet zien: de postconditie geldt alleen als de preconditie klopt. Rechts is de fout niet van binair zoeken maar van wie het aanroept met een lijst die niet gesorteerd is. Een kapotte voorwaarde vooraf is dus iets anders dan een tegenvoorbeeld: een tegenvoorbeeld mag alleen een invoer zijn die de voorwaarde wel haalt.
 Ik zeg erbij dat een programma bij een geschonden voorwaarde soms toch het goede antwoord geeft (zoek 9 rechts: gevonden op plek 1). Dat is geluk, geen garantie. Bewijzen dat het altijd klopt (vwo) valt buiten deze les.
-CONTROLE 5, doel 1. Wisbordjes, tegelijk omhoog: "Schrijf de preconditie van binair zoeken op, in een paar woorden." Goed: de lijst is gesorteerd. Wie "het doel zit in de lijst" schrijft, noemt een wens, geen voorwaarde: het programma mag ook −1 geven. Wie "de uitkomst is de plek" schrijft, noemt de postconditie. Daarna kiest een naamstokje een leerling voor de postconditie, en een tweede leerling herhaalt hem in eigen woorden. Heeft minder dan 80% het goed, laat dan klik 1 nog eens zien en vraag: "Wat moet waar zijn voordat het programma begint?" De vraag over wat er kapot gaat, staat ook in het exit-ticket.
+CONTROLE 5 en 5b, doel 1. Wisbordjes, tegelijk omhoog: "Schrijf de preconditie van binair zoeken op, in een paar woorden." Goed: de lijst is gesorteerd. Wie "het doel zit in de lijst" schrijft, noemt een wens, geen voorwaarde: het programma mag ook −1 geven. Wie "de uitkomst is de plek" schrijft, noemt de postconditie. Daarna kiest een naamstokje een leerling voor de postconditie, en een tweede leerling herhaalt hem in eigen woorden. Heeft minder dan 80% het goed, laat dan klik 1 nog eens zien en vraag: "Wat moet waar zijn voordat het programma begint?" De vraag over wat er kapot gaat, staat ook in het exit-ticket.
+CONTROLE 5b (wisbordje): "Is 'het programma stopt' de postconditie van binair zoeken? Ja of nee." Goed: nee, de postconditie zegt iets over de uitkomst: de plek of −1.
 -->
 
 ---
@@ -372,7 +376,7 @@ const standen = [
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:34), doel 1. Werkblad opdracht 1: de eis is "geen getal is kleiner dan het getal ervoor".
 Rij 1 vul ik op het bord in en de klas zegt mee (ik doe). Rij 2 en 3 in tweetallen (wij doen). Rij 4 tot en met 6 alleen (jij doet).
-Dan stel ik bij elke versie dezelfde vraag, voordat ik klik: "Welke rij van jouw tabel vangt deze versie? Schrijf het rijnummer op je wisbordje en steek op." Dan klik ik.
+Dan stel ik bij elke versie dezelfde vraag, voordat ik klik: "Welke rij van jouw tabel vangt deze versie? Schrijf het rijnummer op je wisbordje en houd het omhoog." Dan klik ik.
 Goed: versie A rij 6 (laatste paar verkeerd), versie C rij 5 (dubbele getallen), versie D rij 3 (leeg). Elke versie wordt door precies één rij gevangen.
 Klik 6: versie B klopt voor alle zes. "Betekent dat dat B altijd klopt?" Nee: dat weten we pas met een redenering. Dat oefent vwo in opdracht 5 en 7.
 Heeft een leerling bij versie C geen rij die hem vangt, dan ontbreekt de soort "dubbele getallen" in zijn tabel. Laat hem die nu toevoegen.
@@ -390,7 +394,7 @@ Heeft minder dan 80% versie A goed, schrijf dan het verschil tussen range(len(li
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 6a en 6b.
+Klaar? Maak opdracht 6a tot en met 6c.
 
 </div>
 
@@ -398,7 +402,7 @@ Klaar? Maak opdracht 6a en 6b.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4, 5 en 6 goed gingen. Alles gaat op papier; opdracht 6 voeren de leerlingen thuis op de computer uit.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6a en 6b op papier).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6a tot en met 6c op papier).
 Wie bij controle 3, 4, 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: opdracht 3b, 4c, 4d, 6 en 7a tot en met 7d (ongeveer 30 minuten). Vwo: opdracht 3a, 4, 5d, 6 en 7 (ongeveer 50 minuten); 5e en 5f zijn extra.
 -->

@@ -93,7 +93,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Bewust na het ontdekken. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
+DOELEN (0:13 tot 0:14). Pas na het ontdekken. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: veel apps zijn gebouwd om gewoontes te maken. Wie het patroon ziet, snapt waarom hij terugkomt, en kan het ook voor een goed doel gebruiken: water drinken, oefenen, bewegen.
 Vandaag bespreek ik niet of het mag of eerlijk is om gewoontes te bouwen waar de gebruiker niet om vroeg.
 -->
@@ -137,6 +137,7 @@ CONTROLE 2 (0:18 tot 0:19). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: C. Het is wat je krijgt nadat je getikt hebt.
 Wie A kiest, kijkt naar wat er eerst kwam (de melding). Wie B kiest, bedoelt "tikken": dat deed je al. Wie D kiest, ziet dat je er iets in stopt, maar de druppel kost niets: de investering is de reeks die je bewaart.
 Heeft minder dan 80% het goed, dan klik ik slide 7 nog eens door en stel ik bij elk deel de vraag.
+Daarna een ja/nee-vraag op het wisbordje: één losse melding van een app, is dat een haak? Goed is nee: een haak heeft alle vier de delen in een lus. Zegt iemand ja, dan vraag ik: "Wat stop je erin dat blijft?"
 -->
 
 ---
@@ -221,7 +222,7 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30). Wij doen. Looptijd is een hardloop-app. Dit is een gewoonte die de gebruiker zelf wil.
-Voordat ik klik, staan de prikkel en de actie er al. Iedereen schrijft op het wisbordje een beloning of een investering voor Looptijd en zet erbij welk deel het is. Daarna gaan de bordjes omhoog. Ik kies twee antwoorden en vraag: "Is dit een beloning of een investering?" (Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft.)
+Voordat ik klik, staan de prikkel en de actie er al. Iedereen schrijft op het wisbordje een beloning of een investering voor Looptijd en zet erbij welk deel het is. Als iemand vastzit, vraag ik: "Wat weet je nu al van Drinkie en Fotoplek: wat krijg je en wat blijft?" Daarna gaan de bordjes omhoog. Ik kies twee antwoorden en vraag: "Is dit een beloning of een investering?" (Beloning: je krijgt iets nadat je gerend hebt. Investering: je stopt er iets in dat blijft.)
 Klik 1, 2 en 3 geven het voorbeeld. Een leerling verklaart waarom het deel een beloning of een investering is. Eigen ideeën zijn goed als het deel klopt.
 Heeft minder dan 80% het deel goed, dan zet ik nog één voorbeeld op het bord (een leer-app), steeds met de vragen van slide 7.
 -->
@@ -270,7 +271,7 @@ Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2. Ti
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 toetst doel 1, vraag 2 doel 2, vraag 3 doel 3.
-Antwoorden in antwoorden.md. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Wie bij vraag 3 alle vier de delen heeft, heeft het idee. Is minder dan 80% goed bij vraag 3, dan klik ik aan het begin van de volgende les slide 7 van deze les nog eens door.
+Goed bij 1: prikkel (een melding), actie (tikken), beloning (een ster) en investering (je reeks, die blijft). Goed bij 2: omdat je niet weet wanneer de volgende beloning komt, kan elke tik de goede zijn: onzekerheid. Goed bij 3: alle vier de delen, een beloning die vast of variabel is, een gewoonte die de gebruiker zelf wil, en een verwacht effect met een gedragsmatig en een affectief effect. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Wie bij vraag 3 alle vier de delen heeft, heeft het idee. Is minder dan 80% goed bij vraag 3, dan klik ik aan het begin van de volgende les slide 7 van deze les nog eens door.
 -->
 
 ---

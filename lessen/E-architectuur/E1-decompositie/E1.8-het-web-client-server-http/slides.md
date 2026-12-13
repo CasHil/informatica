@@ -138,7 +138,7 @@ clicks: 5
 <!--
 UITLEG stap 1 (0:13 tot 0:17). Eén nieuw idee: de opbouw van verzoek en antwoord. Bij elke klik wijs ik één ding aan.
 Klik 1: "De browser stuurt een verzoek." Klik 2: "Drie dingen: GET is de methode, wat wil ik. /over.html is het pad, welke pagina. Host is de computer." Klik 3: "Het antwoord." Klik 4: "De eerste regel, de statusregel. 200 betekent gelukt." Klik 5: "Daaronder wat de server nog meer weet, en na de lege regel de pagina zelf."
-Bewust nog niet: andere methoden dan GET, cookies, wat de rest van de kopregels doet.
+Nog niet: andere methoden dan GET, cookies, wat de rest van de kopregels doet.
 Let op: /over.html is een voorbeeldpagina; op de vorige slide ging het om de voorpagina.
 -->
 
@@ -178,7 +178,7 @@ Klik 1: schema. "https" is de afspraak waarmee de browser praat. Dat de s voor v
 Klik 2: host, "www.example.nl". Dit is wat de browser bij DNS opzoekt (vorige les).
 Klik 3: pad, "/nieuws/sport.html". Dit staat achter GET in het verzoek.
 Ik koppel terug: host gaat naar DNS, pad gaat naar de server.
-Bewust niet: poorten, queryparameters, ankers.
+Nog niet: poorten, queryparameters, ankers.
 -->
 
 ---
@@ -214,7 +214,7 @@ clicks: 4
 <!--
 UITLEG stap 3 (0:23 tot 0:26). De klas voorspelt eerst: ik zeg een code, de klas zegt wat ze denkt dat het betekent en daarna klik ik. De klas let op het eerste cijfer van elke code. Een leerling verklaart waarom 404 een fout van de vrager is. Bij 404 weten bijna alle leerlingen het al.
 Eén nieuw idee: de statuscode in de eerste regel van het antwoord zegt of het gelukt is. Alleen de vier codes die ze vaak tegenkomen.
-Bewust niet: 403, 401, 502 en alle andere codes.
+Nog niet: 403, 401, 502 en alle andere codes.
 -->
 
 ---
@@ -304,7 +304,7 @@ Content-Type: text/html
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:38). Werkblad opdracht 1.
 Ik doe (1a, op het bord, hardop): een 200-uitwisseling. "Ik zoek de eerste regel van het verzoek: GET, het pad is /nieuws.html. Dan de host: www.example.nl. Het antwoord begint met 200: gelukt."
-Wij doen (1b, in tweetallen, 1,5 minuut): een 301 met een regel Location. Wat betekent 3, en waar gaat de browser nu naartoe?
+Wij doen (1b, in tweetallen, 1,5 minuut): een 301 met een regel Location. Wat betekent 3, en waar gaat de browser nu naartoe? Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet (1c, alleen, 1,5 minuut): deze 404. Daarna schrijven ze het op het wisbordje en klik ik: goed is B. Het pad bevat een typefout (spoort).
 Wie A kiest, leest 4xx als serverfout. Wie C kiest, haalt DNS erbij: dan was er geen antwoord gekomen, maar een foutmelding van de browser zelf. Wie D kiest, leest 404 als 301.
 Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord.

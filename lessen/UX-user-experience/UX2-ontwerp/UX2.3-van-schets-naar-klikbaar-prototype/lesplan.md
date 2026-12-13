@@ -4,7 +4,7 @@
 | --- | --- |
 | **Code** | UX2.3 |
 | **Domein** | UX User experience (keuzethema), subdomein UX2 Ontwerp |
-| **Eindtermen** | P2 (gebruikersinteractie vormgeven en voor een eenvoudige toepassing implementeren), P1 (een ontwerpkeuze koppelen aan een verwacht effect). In curriculum.md heet het thema "P: User experience"; de lescodes beginnen met UX |
+| **Eindtermen** | P2 (gebruikersinteractie vormgeven en voor een eenvoudige toepassing implementeren), P1 (een ontwerpkeuze koppelen aan een verwacht effect). In het examenprogramma heet het thema "P: User experience"; de lescodes beginnen met UX |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
@@ -12,7 +12,7 @@
 | **Volgende les** | UX2.4 Practicum: bouwen en bijsturen |
 | **Voorkennis** | de reis met dalpunt, oorzaak en ontwerpidee met effect en meetteken (UX2.2); persona en scenario (UX2.1); een tekstbestand bewaren en openen, en een bestand met code lezen (D1.18, D2.1) |
 
-**Voor de les.** Elk tweetal heeft uit UX2.2 een reis met dalpunt, oorzaak en ontwerpidee met effect en meetteken (mijlpaal 1). Het voorbeeld is het idee van Noor uit UX2.2 (afspraak zonder account), uitgewerkt als de app Fietsklaar in `klikbaar.html`. Thema O is niet nodig; wie O3.2 had, kent een bestand van dezelfde opzet en bouwt sneller.
+**Voor de les.** Elk tweetal heeft uit UX2.2 een reis met dalpunt, oorzaak en ontwerpidee met effect en meetteken (mijlpaal 1). Het voorbeeld is het idee van Noor uit UX2.2 (afspraak zonder account), uitgewerkt als de app Fietsklaar in `klikbaar.html`. Wie O3.2 had, kent een bestand van dezelfde opzet en bouwt sneller.
 
 **Wat leerlingen wel en niet leren.** Het prototype is een HTML-bestand dat in elke browser opent en in Kladblok of TextEdit te bewerken is. De leerlingen leren geen HTML: ze passen alleen teksten en namen aan. De kern is de schermenlijst met twee controlevragen; het bestand is het middel.
 
@@ -112,6 +112,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Welk deel is de naam van het scherm? | B (`id="tijd"`) | 2 | Slide 7, klik 1, opnieuw met het scherm gegevens |
 | 2 | 10 | `href="#betalen"`: welk scherm moet bestaan? | D (`id="betalen"`) | 2 | Slide 9, klik 1 en 2, samen opnieuw |
 | 3 | 12 | "betaald" bestaat, geen knop wijst ernaar. Wat is dit? | A (onbereikbaar scherm) | 3 | Zet slide 11, klik 1 en 2, naast elkaar |
+| 3b | 12 | Een knop leidt naar `tijd`, en dat scherm bestaat. Is dit een doodlopende knop? (ja of nee) | Nee | 3 | Zet slide 11, klik 1: bestaat het scherm waar de knop heen leidt? |
+| 3c | 12 | De schets met kaders en pijlen: is dat een schermenlijst? (ja of nee) | Nee (de lijst heeft per knop een rij) | 1 | Slide 11, klik 0: maak van één pijl één rij |
 | 4 | 13 | Wat zie je na een tik op Donderdag 10:00? | "Die tijd is net weg" | 1, 2 | Los samen één fout op: vergelijk de twee namen |
 
 Wat een fout antwoord betekent:
@@ -119,14 +121,16 @@ Wat een fout antwoord betekent:
 - Moment 1, A (`class="scherm"`): ziet het woord scherm. C (`href`): kiest het volgende scherm. D (de titel): denkt dat de titel de naam is.
 - Moment 2, A (`class`): kijkt naar het woord, niet naar de naam. B (de tekst): titels zijn geen naam. C: zet de knop op het scherm.
 - Moment 3, B: haalt doodlopend en onbereikbaar door elkaar. D: ziet een slechte uitkomst als een fout in het pad.
+- Moment 3b, ja: de leerling noemt elke knop doodlopend die niets doet voor hem. Vraag: "Bestaat dat scherm?"
+- Moment 3c, ja: de leerling denkt dat de schets al de lijst is.
 - Moment 4, de oude titel of een leeg scherm: de namen zijn niet gelijk (spatie, hoofdletter, hekje vergeten).
 
 **Slide 13, 9 minuten: werkblad opdracht 2.**
 
 1. Opstarten (2 minuten): open het bestand met een dubbelklik, daarna met Kladblok of TextEdit.
 2. Doe stap 4 voor (2 minuten): verander "Afspraak maken", sla op en ververs. Zeg: "Alleen tussen > en <. Opslaan, F5."
-3. Doe stap 5 samen (3 minuten): het scherm `mislukt`. Vraag bij elke stap: "Welke twee namen moeten gelijk zijn?"
-4. Stap 6 doet iedereen zelf (2 minuten). Stap 7 is controle 4: iedereen schrijft op wat hij ziet en steekt het bordje op.
+3. Doe stap 5 samen (3 minuten): het scherm `mislukt`. Vraag bij elke stap: "Welke twee namen moeten gelijk zijn?" Help met een vraag, niet met het antwoord: "Wat weet je nu al over de naam van het scherm?"
+4. Stap 6 doet iedereen zelf (2 minuten). Bij stap 7 voorspelt iedereen eerst wat er verschijnt; bij stap 8 tikt iedereen en schrijft op wat hij ziet. Dat is controle 4: iedereen steekt het bordje op.
 
 ## Zelfstandig werken
 
@@ -188,5 +192,5 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Noemt mee
 - Het bestand [klikbaar.html](klikbaar.html) (Fietsklaar, vier schermen) en het script [padcheck.py](padcheck.py) (Python 3, geen extra pakketten), op de computers of op een gedeelde schijf. Test vooraf op een schoolcomputer of je het bestand met Kladblok of TextEdit kunt openen en opslaan.
 - Een computer per tweetal vanaf 0:25. Zonder computers: kaartjes (A6) en stiften.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 3, 4, 7 en 9 (`Prototype`) en slide 11 (`Padcontrole`) hangen alleen aan het kliknummer. `Planning` (slide 16) is dezelfde als in de andere UX2-lessen.
+- Slide 3, 4, 7, 9 en 11 zijn animaties: elke klik is één stap. Slide 16 toont de route van UX2.2 tot en met UX2.5.
 - **Bronnen:** `:has()` in de stijl van het bestand werkt vanaf Chrome/Edge 105, Safari 15.4 (2022) en Firefox 121 (december 2023) (bron: web-features explorer: :has() (ook caniuse.com/css-has), https://web-platform-dx.github.io/web-features-explorer/features/has, geraadpleegd 2026-12-08). In een oudere browser verschijnt het eerste scherm niet vanzelf; open dan `klikbaar.html#start`. Het bestand is alleen in een recente Chromium getest: test het ook in de browsers van school. De schermenlijst en de twee controlevragen zijn een eigen vereenvoudiging voor deze les.

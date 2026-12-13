@@ -101,6 +101,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welk woord past niet bij `ab+c?` | C (ac) | 1 | Op het bord: past bij abc en abbb, niet bij a en abcc |
+| 1b | 8 | Beschrijft `ba+!?` meer dan één woord? (ja of nee) | Ja | 1 | Laat drie woorden zien die passen: ba, baa!, baaa |
+| 1c | 8 | Past haa bij `(ha)+`? (ja of nee) | Nee | 1 | Slide 7, klik 4: de haakjes maken van ha één groep |
 | 2 | 10 | Welk woord past bij `[0-9][a-c]+` | A (7abc) | 1 | Vertaal het patroon hardop: één cijfer, dan een of meer van a, b en c |
 | 3 | 12 | Wat geeft `past("[a-c]+", "abcd")`? | B (False) | 2 | Slide 11, klik 2 (janee) nog eens |
 | 4 | 15 | Welk patroon hoort bij de automaat van het begin? | C (`a+b+`) | 3 | Slide 13, klik 3; speel aab en abb na op de automaat |
@@ -109,6 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A (abb): de leerling denkt dat de c verplicht is. B of D: de vraag omgedraaid gelezen.
+- Moment 1b, nee: de leerling ziet een patroon als één woord. Moment 1c, ja: de leerling leest `(ha)+` als `ha+`.
 - Moment 2, B (77a): het patroon heeft één `[0-9]`, zonder plus. C: het cijfer vooraan gemist. D: d valt buiten a tot en met c.
 - Moment 3, A: de leerling kijkt alleen naar het begin. C: een woord dat niet past is geen fout. D: `is not None` vergeten.
 - Moment 4, A (`a*b*`): dan is q0 zelf een eindtoestand. B (`(ab)+`): de lussen staan op a en b apart. D (`a|b`): één teken.
@@ -117,7 +120,7 @@ Wat een fout antwoord betekent:
 **Slide 16, 5 minuten: werkblad opdracht 1.** Een postcode heeft vier cijfers (het eerste is geen 0), een spatie die mag ontbreken, en twee hoofdletters.
 
 1. Jij doet het voor: "Het eerste cijfer is geen nul, dus één teken uit 1 tot en met 9: `[1-9]`." Klik 1.
-2. Samen: iedereen schrijft het hele patroon op het wisbordje (moment 5). Klik 2 en 3.
+2. Samen: iedereen schrijft het hele patroon op het wisbordje (moment 5). Help wie twijfelt met een vraag: "Wat weet je nu al?" Klik 2 en 3.
 3. Alleen: opdracht 3b, bij het zelfstandig werken. De leerling test het patroon in Python.
 
 ## Zelfstandig werken
@@ -136,7 +139,7 @@ Op de slide staat:
 | 1 | Een patroon voor een postcode (begeleid) | in de les | in de les |
 | 2 | Past het woord? (papier) | in de les, 3 min. | thuis |
 | 3 | Test patronen in Python (computer) | in de les, 7 min. | in de les, 5 min. |
-| 4 | Schrijf patronen (computer) | thuis: a tot en met c | in de les: a tot en met c; d thuis; e extra |
+| 4 | Pas een patroon aan, schrijf patronen (computer) | thuis: a tot en met c | in de les: a tot en met c; d thuis; e extra |
 | 5 | Patroon en automaat (papier) | thuis: a en b | thuis |
 | 6 | Evenveel a's als b's | overslaan | extra |
 
@@ -182,8 +185,8 @@ Noteer na de les per vraag het percentage goed. Let op `ab+` of `a*b*` bij vraag
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 5c staat in `afb/`.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 5c staat op het werkblad.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer voor opdracht 3 en 4. `re.fullmatch` werkt in alle Python 3-versies hetzelfde.
 - Het raadspel op slide 4 bedien je in het venster dat de klas ziet, niet in de presentatorweergave. Het hangt niet aan het kliknummer. Het spel test in de browser (JavaScript); voor de tekens van deze les geeft dat dezelfde uitkomst als Python.
-- Postcode: in het echt worden de lettercombinaties SA, SD en SS niet gebruikt; het werkblad laat elke combinatie toe en zegt dat. Het patroon dat ze uitsluit staat in de antwoorden bij opdracht 1. Controleer de uitgesloten combinaties zelf bij PostNL; dat is hier niet gecontroleerd.
+- Postcode: in het echt worden de lettercombinaties SA, SD en SS niet gebruikt; het werkblad laat elke combinatie toe en zegt dat. Een patroon dat ze uitsluit is `[1-9][0-9][0-9][0-9] ?([A-RT-Z][A-Z]|S[BCE-RT-Z])`. Controleer de uitgesloten combinaties zelf bij PostNL.

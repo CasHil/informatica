@@ -115,13 +115,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke verandering is herschrijven? | C (`tk` heet voortaan `tel_kinderen`) | 1 | Slide 7: bij elke optie "verandert er een test?" |
+| 1b | 8 | De kindergrens gaat van 12 naar 13. Is dat herschrijven, ja of nee? | Nee | 1 | Slide 7: de wens verandert het gedrag, dus een test verandert mee |
 | 2 | 10 | `prijs` gebruikt nu `is_kind`. Wat doe je nu? | B (alle tests uitvoeren) | 3 | Slide 9, klik 3 en 4 |
+| 2b | 10 | Je laat drie plekken tegelijk `is_kind` aanroepen en voert daarna de tests uit. Is dat één stap, ja of nee? | Nee | 3 | Slide 9: één plek per stap, daarna alle tests |
 | 3 | 12 | Na je vierde stap mislukt een test. Wat eerst? | C (de laatste stap terugdraaien) | 3 | Slide 11, klik 1 |
 | 4 | 13 | Schrijf regel 37 op met `is_senior` | `elif is_senior(persoon["leeftijd"]):` | 2 | Slide 9, klik 4: wat wordt het argument? |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of D: ziet elke verandering als herschrijven. Vraag: "Moet er een test veranderen?" B: het programma doet iets nieuws, dus het gedrag verandert.
+- Moment 1b, ja: de leerling denkt dat elke verandering van de code herschrijven is. Moment 2b, ja: de leerling denkt dat een stap alles tegelijk mag aanraken.
 - Moment 2, A: wil drie plekken tegelijk. C: dan staat de vraag er weer twee keer. D: ziet tests als iets wat in de weg zit.
 - Moment 3, A: vergeet dat het vóór de laatste stap groen was. B: de test heeft gelijk. D: dan stapelen de fouten op.
 - Moment 4, `is_senior(persoon)`: dezelfde fout als op slide 11. `is_senior >= 65`: ziet de functie als een getal.
@@ -154,7 +157,7 @@ Loop eerst langs wie bij moment 4 `is_senior(persoon)` schreef. Vraag: "Was het 
 **Slide 15, 4 minuten.** Twee functies van een fietsverhuur met bijna dezelfde regels. Drie vragen op een briefje met naam, inleveren bij de deur.
 
 1. Welke verandering is herschrijven, en waarom? (a) De korting vanaf 7 dagen wordt 6 euro. (b) De bijna dubbele regels gaan naar één functie `huur(dagen, dagprijs)`. (doel 1: b, het gedrag en de tests blijven gelijk)
-2. Schrijf `huur(dagen, dagprijs)` en de nieuwe regel in `huur_fiets`. (doel 2: zie de antwoorden)
+2. Schrijf `huur(dagen, dagprijs)` en de nieuwe regel in `huur_fiets`. (doel 2: `huur` met `if dagen >= 7: return dagen * dagprijs - 5` en anders `return dagen * dagprijs`; in `huur_fiets` wordt het `return huur(dagen, 8)`)
 3. Drie stappen: `huur` maken, `huur_fiets` laten aanroepen, `huur_step` laten aanroepen. Wanneer voer je de tests uit? (doel 3: vóór de eerste stap en na elke stap)
 
 Is minder dan 80% goed bij vraag 3, begin D2.6 dan met de wisbordvraag: "Wanneer voer je de tests uit als je iets verandert?"
@@ -188,9 +191,9 @@ Is minder dan 80% goed bij vraag 3, begin D2.6 dan met de wisbordvraag: "Wanneer
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met de herschreven versie die dezelfde uitvoer geeft.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - [`zwembad2.py`](zwembad2.py): zet het klaar waar de leerlingen bestanden ophalen. Laat de leerlingen het bij binnenkomst openen; daarna gaat het scherm omlaag tot het zelfstandig werken.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3 voor opdracht 2.
-- Slide 4, 9, 11 en 13 gebruiken `Vangnet` (uit `addon/components/`); het beeld hangt alleen aan het kliknummer.
+- Slide 4, 9, 11 en 13 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De `TypeError` op slide 11 (`'<' not supported between instances of 'dict' and 'int'`) is in elke versie van Python 3 gelijk; vanaf 3.11 staan er dakjes onder (nagelopen met 3.13 op 6 december 2026).

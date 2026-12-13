@@ -170,7 +170,6 @@ Is minder dan 80% goed bij vraag 1, zet dan aan het begin van H1.4 één extra v
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H1.3` vanuit `tooling/projects/informatica`). De gegevens van de slides staan in `data.ts`.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig.
-- Slide 4, 7, 9 en 12 (`TabellenSpoor`) en slide 7, 9, 10, 11 en 14 (`ErDiagram`) hangen alleen aan het kliknummer.
+- Slide 4, 7, 9, 10, 11, 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

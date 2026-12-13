@@ -99,19 +99,22 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | "Pech! in plaats van Fout": wat is dat? | B (een ontwerpkeuze) | voorkennis | Terug naar "Elke ontwerpkeuze heeft een effect" |
 | 2 | 9 | Welke zin is een gedragsmatig effect? | D (Ik tik drie keer op Opnieuw) | 1 | Nog drie zinnen sorteren met de camera-toets |
+| 2b | 9 | Mondeling, ja of nee op het wisbordje: "Ik besluit te blijven", is dat doen? | Nee: een besluit zit in je hoofd, dus denken | 1 | Camera-toets: "Kan een camera een besluit filmen?" |
+| 2c | 9 | Mondeling, ja of nee: "Ik vind het stom", is dat voelen? | Nee: het is een oordeel, geen gevoel | 1 | "Wat voel je dan precies?" |
 | 3 | 11 | Ongerust, daarom open je de app: welke volgorde? | A (eerst voelen, dan doen) | 2 | Slide 10 doorklikken en bij elke pijl "daardoor" laten zeggen |
 | 4 | 12 | Schrijf een effect van de reeks van Woordje, met de soort | Zin en soort passen bij elkaar | 1 en 2 | Nog een melding: "Je hebt vandaag nog niet geoefend" |
 | 5 | 13 | Een leer-app wil dat je beter onthoudt: welke keuze? | C (een korte herhaling van de moeilijke woorden) | 3 | Opdracht 6 samen beginnen |
 
 **Slide 12, 4 minuten.** Woordje is een oefenapp. Na elke oefening staat er: "Je reeks is 5 dagen. Goed bezig!" Dit is opdracht 2 op het werkblad.
 
-1. Iedereen schrijft een effect met de soort op het wisbordje, bijvoorbeeld "Voelen: ik ben trots".
+1. Iedereen schrijft een effect met de soort op het wisbordje, bijvoorbeeld "Voelen: ik ben trots". Help met een vraag: "Wat weet je nu al: wat merk je, wat doe je, wat voel je?"
 2. Kies twee antwoorden van verschillende soort en vraag: "Welke volgt uit welke?"
 3. Klik de drie voorbeelden. Het gaat om de juiste soort bij de zin, niet om dezelfde zin.
 
 Wat foute antwoorden betekenen:
 
 - Moment 2, A of C: de leerling kiest iets in zijn hoofd. Vraag: "Kan een camera het filmen?" B is een gevoel: "Doe je opluchting of voel je het?"
+- Moment 2b, ja: de leerling ziet een besluit als gedrag. Vraag: "Wat filmt de camera: het besluit of wat je daarna doet?" Moment 2c, ja: de leerling ziet een oordeel als gevoel.
 - Moment 3, B: oorzaak en gevolg omgedraaid. C of D: de leerling ziet maar één soort.
 - Moment 4, een oordeel als "leuk": vraag "Wat voel je dan?"
 - Moment 5, A of D kiest een gevoel, B gedrag, terwijl de app onthouden wil. Vraag: "Welke soort effect wil de app hier?"
@@ -176,9 +179,8 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX1.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 5, 6, 8, 10 en 12 hangen alleen af van het kliknummer; vooruit, terug en springen werkt.
+- Op slide 5, 6, 8, 10 en 12 klik je door de stappen heen; vooruit en terug klikken werkt.
 - Er zijn geen echte merken of personen gebruikt.
 - Bron: eindterm 57 van subdomein P1 noemt "de verwachte cognitieve, gedragsmatige en affectieve veranderingen of ervaringen" (Staatscourant 2016, 52085, examenprogramma informatica havo/vwo, https://zoek.officielebekendmakingen.nl/stcrt-2016-52085.pdf, geraadpleegd 2026-12-08). De indeling volgt de gangbare indeling in de psychologie.

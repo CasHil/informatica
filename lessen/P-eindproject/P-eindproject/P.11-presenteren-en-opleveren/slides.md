@@ -219,7 +219,7 @@ clicks: 1
 CONTROLE 3 (0:18 tot 0:19). Wisbordjes, tegelijk omhoog.
 Goed: C. De code is voor de volgende maker (rechterkant), niet voor Ria. Een telefoonnummer is een vangnet, geen overdracht.
 Wie A kiest, zet de maker en de gebruiker door elkaar. Dan ga ik terug naar slide 11.
-Heeft minder dan 80% het goed, dan lopen we samen de README van Kluslijst door (werkblad opdracht 3, voorbeeld in antwoorden).
+Heeft minder dan 80% het goed, dan lopen we samen de README van Kluslijst door (werkblad opdracht 3; de README van Kluslijst staat in het lesplan).
 -->
 
 ---

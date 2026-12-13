@@ -126,7 +126,7 @@ De klas voorspelt per klik wat de regel wordt en let op wat links en rechts van 
 Verbinding: de regels en de tekening zijn twee weergaven van dezelfde automaat.
 Hardop denken: "Klik 1: A → aB. Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga. Een a lezen en dan B: een pijl van A naar B met a. Klik 2: A → ε. Er komt niets meer: het woord mag hier stoppen. Dus A is een eindtoestand. Klik 3: S is het startsymbool. Daar begint de afleiding, dus daar begint de automaat."
 Ik zeg erbij: alles wat de automaat leest, staat in de regels. Een regel die nog iets achter de nonterminal zet (zoals A → aBb) heeft geen pijl; dat komt in stap 2.
-Bewust nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een regel naar meerdere pijlen.
+Nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een regel naar meerdere pijlen.
 -->
 
 ---
@@ -142,6 +142,7 @@ CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
 Goed: B. Links van de pijl staat waar je vandaan komt (A), rechts wat je leest (b) en waar je heen gaat (C).
 Wie A kiest, verwart deze regel met een ε-regel: die maakt een eindtoestand, deze regel leest een b. Wie C kiest, draait de richting om. Wie D kiest, ziet b als toestand: kleine letters zijn symbolen, hoofdletters toestanden.
 Minder dan 80% goed: dan ga ik terug naar slide 3, klik 3 (A → bB) en zeg ik de regel hardop in woorden.
+CONTROLE 1b, doel 1, mondeling op een wisbordje: "In S → aA, A → bA, A → ε: is S een eindtoestand, ja of nee?" Goed: nee, alleen A heeft een ε-regel. Wie ja zegt, denkt dat de begintoestand altijd een eindtoestand is.
 -->
 
 ---
@@ -162,7 +163,7 @@ Klik 4: "Nu S → ε: S verdwijnt. Wat overblijft, is aaabbb."
 De klas let op waar S blijft staan en wat er links en rechts bij komt. Een leerling verklaart waarom elke a samen met een b komt.
 Daarna zeg ik het verband met B3.5 hardop: "De automaat kon dit niet: tellen zonder grens past niet in een eindig aantal toestanden. De grammatica hoeft niet te tellen. Het zit in de regel: elke a komt samen met een b. En je mag de regel zo vaak toepassen als je wilt: er is geen grens."
 Ik haal B4.1 op: "In opdracht 6 schreven jullie zelf S → a b | a S b. Dit is die regel; met S → ε hoort ook het lege woord erbij."
-Bewust nog niet erbij: de ontleedboom (B4.2), en een bewijs dat geen enkele automaat dit kan (dat hebben we in B3.5 gezien).
+Nog niet erbij: de ontleedboom (B4.2), en een bewijs dat geen enkele automaat dit kan (dat hebben we in B3.5 gezien).
 -->
 
 ---
@@ -178,6 +179,7 @@ CONTROLE 2 (0:23 tot 0:25), doel 2. Wisbordjes.
 Goed: C (S → aSb). Bij een pijl komt na het gelezen symbool precies één toestand. Hier staat S in het midden, met nog een b erachter: de automaat moet onthouden dat er nog een b moet komen, en dat zijn er onbegrensd veel. Dat kan een eindige automaat niet (B3.5). Ik zeg het precies: de regel kan geen pijl worden; dat er voor deze taal ook geen andere automaat is, weten we uit B3.5.
 Wie A of D kiest, ziet niet dat die regels pijlen worden (A → aB: pijl met a; S → bS: lus). Wie B kiest, vergeet dat een regel met ε wel in de automaat past: niet als pijl, maar als eindtoestand.
 Minder dan 80% goed: doe slide 8, klik 1 nog eens: "waar staat de S? In het midden, met een b erachter."
+CONTROLE 2b, doel 2, mondeling op een wisbordje: "Is A → bA een regel met nesten, ja of nee?" Goed: nee, de nonterminal staat achteraan. Wie ja zegt, noemt elke regel met een nonterminal nesten.
 -->
 
 ---
@@ -247,7 +249,7 @@ import { evenA, regelsEvenA } from './components/automaten'
 <!--
 BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar; de regels komen pas bij de klik.
 Ik doe: de pijl van S naar T met a. "Links van de pijl komt waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: S → aT." Klik 1.
-Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regels voor de pijlen uit T. Iedereen schrijft ze op het wisbordje en laat ze zien. Goed: T → aS en T → bT. Dan klik ik 2 en 3 (de pijlen verschijnen mee).
+Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regels voor de pijlen uit T. Help wie twijfelt met een vraag: "Wat weet je nu al?" Iedereen schrijft ze op het wisbordje en laat ze zien. Goed: T → aS en T → bT. Dan klik ik 2 en 3 (de pijlen verschijnen mee).
 Jij doet: de rest, S → bS en een regel voor de eindtoestand. Zij schrijven dat op het werkblad (opdracht 1c en 1d); ik controleer met klik 4 (S → bS) en klik 5 (S → ε, S wordt een eindtoestand). Vraag: "Waarom is S de eindtoestand?" Het lege woord heeft nul a's en dat is even.
 Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S → bS) niet als regel herkend. Minder dan 80% goed: ga terug naar slide 6, klik 1, en doe de twee regels samen pijl voor pijl; daarna schrijft de klas de regels voor S zelf.
 -->

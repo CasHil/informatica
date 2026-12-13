@@ -12,7 +12,15 @@
 | **Volgende les** | P.11 Presenteren en opleveren |
 | **Voorkennis** | de drie vragen voor de ernst en de schaal 1 tot 4 (F1.3), een probleem in drie delen met een vuistregel (F1.1, F1.2), alle tests opnieuw na een verandering en een bekend gebrek opschrijven (D1.24, D1.25), het eigen product met eisenlijst en ontwerp (P.1 tot en met P.3), de demo waarbij de gebruiker bedient en de makers zwijgen, met opdrachtkaart en haakmoment (P.7) |
 
-**Mijlpaal 10: het testrapport** ([beoordeling eindproject, P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject)). Het is bewijs voor onderdeel 6, gebruikerstest en feedback verwerken; de leeswijzer staat in de [antwoorden](antwoorden.md). De notulistbladen en het werkblad (opdracht 3 en 4) krijg je aan het eind van de les. Wat niet af is, zet de groep thuis als bestand `testrapport` in de repository; daar verwacht P.11 het ook.
+**Mijlpaal 10: het testrapport.** Het is bewijs voor onderdeel 6, gebruikerstest en feedback verwerken. Een goed rapport heeft:
+
+- twee tests met twee taken, op papier genoteerd met een tijd erbij, door iemand die niets zei;
+- waarnemingen zonder oordeel;
+- minstens 4 problemen (havo) of 5 (vwo), elk in drie delen met regel, ernst en het aantal testers, en een reden bij de ernst;
+- een volgorde die klopt met ernst en dan het aantal testers, en een keuze die past binnen 25 minuten;
+- een eerlijke zin over de testers: wie waren het, en wat mag je er wel en niet uit concluderen.
+
+De notulistbladen en het werkblad (opdracht 3 en 4) krijg je aan het eind van de les. Wat niet af is, zet de groep thuis als bestand `testrapport` in de repository; daar verwacht P.11 het ook.
 
 **Het product is bevroren** sinds P.9. De groep herstelt alleen wat de test laat zien en wat de hoofdtaak blokkeert. Wat een nieuwe functie vraagt, wordt een bekend gebrek.
 
@@ -116,17 +124,28 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Ria hangt vast bij de dag. Wat doe jij? | B (vragen en wachten) | 1 | Nog een situatie; doe voor wat de gespreksleider zegt |
 | 2 | 10 | Welke notitie is een waarneming? | D | 1, 2 | Drie notities op het bord: waarneming of oordeel? |
+| 2b | 10 | "Ria vindt de dag-vraag onduidelijk." Is dat een waarneming? (ja of nee) | Nee | 1, 2 | Vraag: "Wat zag of hoorde je?" Ria wachtte tien seconden en typte 4 |
 | 3 | 11 | Tekst bij Nummer, het programma stopt. Ernst? | C (3) | 2 | Loop de drie vragen nog eens langs |
+| 3b | 11 | Drie testers zagen een ander lettertype. Is de ernst daarom 4? (ja of nee) | Nee | 2 | Zeg: het aantal testers is geen ernst; vraag "Hoe erg is het?" |
+| 3c | 11 | "Ria is niet handig." Is dat een probleem in drie delen? (ja of nee) | Nee | 2 | Vraag: "Wat deed ze, wat verwachtte ze, wat gebeurde er?" |
 | 4 | 16 | X: drie testers, ernst 1. Y: één tester, ernst 3. Welke eerst? | A (Y) | 3 | Slide 15, klik 1: waarom D boven B staat |
+| 4b | 16 | Een probleem past niet in 25 minuten. Jullie laten het liggen en schrijven het op. Is dat een bekend gebrek? (ja of nee) | Ja | 3 | Zeg: een bekend gebrek schrijf je op, je verzwijgt het niet |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of C: helpt, en dan is de test geen test meer ("Wat leer je dan nog?"). D: geeft een oordeel in plaats van te vragen.
 - Moment 2, A: schrijft op wat hij denkt dat Ria denkt. B: een mening over het product. C: een oordeel over de tester.
+- Moment 2b, ja: de leerling ziet een oordeel als een waarneming.
 - Moment 3, D: vindt de foutmelding eng, maar de schade is niet blijvend. A of B: telt alleen hoe vaak.
+- Moment 3b, ja: de leerling telt het aantal testers als ernst. Moment 3c, ja: hij ziet een oordeel over de tester als probleem.
 - Moment 4, B: telt het aantal testers als ernst. D: wuift één tester weg.
+- Moment 4b, nee: de leerling ziet een bekend gebrek als iets om te verbergen.
 
 **Slide 12, 3 minuten: werkblad opdracht 2.** Doe notitie A samen op het bord; de leerlingen doen notitie B alleen. Kijk of er een oordeel in plaats van een waarneming staat. Wie "Ria weet niet hoe ze moet afvinken" schrijft, maakt van de waarneming een oordeel over Ria.
+
+- Goed bij notitie A: ze typte 7 terwijl er twee klussen waren; ze verwachtte een melding dat die klus niet bestaat; het programma stopte en de lijst was weg; regel 9 (help bij fouten) of 5 (voorkom fouten); ernst 3.
+- Goed bij notitie B: ze vinkte klus 1 af en keek met `l`; ze verwachtte een teken dat het gelukt was; er verscheen niets en de lijst toont de klus nog gewoon; regel 1 (laat zien wat er gebeurt); ernst 2, of 3 met een goede reden (je weet niet of het gelukt is, en de lijst toont het ook niet).
+- Veelgemaakt: "wat gebeurde er" bevat wat de gebruiker verwachtte, of de ernst heeft alleen het aantal gebruikers als reden.
 
 ## Zelfstandig werken
 
@@ -202,10 +221,10 @@ Na de les: vraag 1 goed … % (helpen of uitleggen … %), vraag 2 drie delen go
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, en opdracht 3 apart geprint als notulistblad) en de [antwoorden](antwoorden.md), met de code van Kluslijst.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print opdracht 3 apart als notulistblad.
 - De vuistregelkaart (F1.2) en de ernstschaal (F1.3) staan achteraan het werkblad.
 - Per groep een computer met het product klaar op de hoofdtaak, en twee testers.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Slide 4 (`Testrun`), 9 (`Notitie`) en 15 (`Sorteer`) hangen alleen aan het kliknummer.
+- Slide 4, 9 en 15 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Slide 4 toont een foutmelding. De laatste regel (`ValueError: invalid literal for int() with base 10: 'was ophangen'`) is in elke versie van Python 3 gelijk; de regels erboven verschillen vanaf 3.11, maar staan niet op de slide.
 - Bron voor opdracht 5: Jakob Nielsen en Thomas K. Landauer, "A mathematical model of the finding of usability problems", INTERCHI'93 (1993), met een gemiddelde kans van ongeveer 0,31 per tester (ook in Nielsens "Why You Only Need to Test with 5 Users", nngroup.com). Controleer titel en jaartal voor je ze in de klas noemt; 0,31 is een gemiddelde, geen natuurwet.

@@ -69,7 +69,7 @@ Heeft minder dan 80% het goed, toon dan één minuut L1.3 slide 8. Vraag daarna 
 1. Teken op het bord drie pijlen naar een router, twee pijlen eruit en een rij van zes plekken. Zeg de regel: "Eerst komen de pakketjes binnen. Wat niet in de rij past, valt weg. Daarna stuurt de router er twee door." Een tik is een klein tijdstapje, denk aan 10 milliseconden.
 2. Tweetallen voorspellen in 2 minuten op het wisbordje: hoe vol is de rij na zes tikken, en gaat er iets verloren?
 3. Slide 4: klik tik voor tik. Vraag vóór elke klik: "Hoe lang is de rij na deze tik?" Na klik 4: "Past tik 5 nog?" Na klik 8: "Wat merkt een gebruiker hiervan?" (Trager, en soms raakt iets kwijt.)
-4. Slide 5: de namen wachtrij, vertraging, verlies en capaciteit.
+4. Slide 5: de namen wachtrij, vertraging, verlies en capaciteit. Stel dan twee wisbordvragen (controle 1a en 1b): "Pakketje 5 moet nog wachten: vertraging of verlies?" (vertraging) en "De router stuurt 2 per tik door, de rij heeft 6 plekken. Is de capaciteit 6, ja of nee?" (nee).
 
 Helpt het, vraag dan: "Hoeveel komt erbij, hoeveel gaat eruit? Waar blijft het verschil?" Vraagt iemand naar twee afzenders: dan blijft de rij leeg. Dat komt terug in opdracht 2.
 
@@ -100,16 +100,22 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
+| 1a | 5 | Pakketje 5 staat in de rij en moet nog wachten. Vertraging of verlies? | Vertraging | 1 | Zeg: wachten is vertraging; verlies is weggevallen |
+| 1b | 5 | De router stuurt 2 per tik door en de rij heeft 6 plekken. Is de capaciteit 6? (ja of nee) | Nee | 1 | Zeg: capaciteit is per tik, plekken zijn de rij |
 | 1 | 7 | Vier pakketjes in de rij, de router stuurt er 2 per tik: hoe lang wacht pakketje 5? | C (2 tikken) | 1 | Teken het: 1 en 2 gaan in tik 1, 3 en 4 in tik 2, nummer 5 in tik 3 |
 | 2 | 9 | Rij 4 van 6, 5 binnen, 2 per tik: hoeveel vallen weg? | D (3) | 1 | Op het bord: rij 5 van 6 met 4 binnen (3 weg) |
+| 2b | 9 | Een pakketje valt weg omdat de rij vol is. Staat het nog in de wachtrij? (ja of nee) | Nee | 1 | Zeg: weggevallen is verlies, het staat niet meer in de rij |
 | 3 | 11 | Het net is vol en pakketjes vallen weg. Wat helpt? | C (minder sturen) | 2 | Slide 10, klik 6 tot 8: hoeveel komt er elke tik binnen? |
 | 4 | 14 | Sam stuurt 6 en er valt iets weg. Hoeveel de volgende ronde? | A (3) | 3 | Op het bord: Noor stuurt 9 met verlies (4) en 3 zonder verlies (4) |
 | 5 | 15 | Opdracht 1: hoeveel pakketjes vielen er in totaal weg? | 4 | 1 | Doe opdracht 1c klassikaal |
 
 Wat een fout antwoord betekent:
 
+- Moment 1a, verlies: haalt wachten en wegvallen door elkaar.
+- Moment 1b, ja: haalt capaciteit en plekken in de rij door elkaar.
 - Moment 1, A (0): denkt dat wie achter vier anderen staat niet wacht. B (1): telt een tik te weinig. D (4): telt pakketjes in plaats van tikken.
 - Moment 2, A of B: trekt het versturen af voordat de plekken geteld zijn. C: trekt de 2 af van de rij in plaats van van de plekken.
+- Moment 2b, ja: ziet een weggevallen pakketje als nog wachtend.
 - Moment 3, A: denkt dat opnieuw sturen het oplost. B of D: ziet de rij niet als het knelpunt.
 - Moment 4, B (6): blijft hetzelfde sturen. C (7): doet er één bij, zoals bij succes. D (12): haalt opnieuw sturen en halveren door elkaar.
 - Moment 5, 2 of 3: stopt na tik 2 of mist tik 3. 6 of 7: telt wat nog in de rij staat als weg.

@@ -117,7 +117,7 @@ SOM
 
 **a.** (T2) Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Het diepste stuk is 3 \* 2; dat klopt met de boom uit opdracht 1.
 
-**b.** (T1) `4**5` geeft 1024: dat is 4 tot de macht 5. `*4+5` geeft een SyntaxError. De tekst van de melding verschilt per Python-versie.
+**b.** (T1) Veel leerlingen verwachten bij `4**5` een SyntaxError, omdat de Rekentaal geen `**` kent. `4**5` geeft 1024: dat is 4 tot de macht 5. `*4+5` geeft een SyntaxError. De tekst van de melding verschilt per Python-versie.
 
 **c.** (I) De taal van Python is groter dan de Rekentaal: ze heeft meer regels, zoals een regel voor `**`.
 

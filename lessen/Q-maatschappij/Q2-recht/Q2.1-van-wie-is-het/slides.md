@@ -48,7 +48,7 @@ layout: default
 - Steeds: wie gaf toestemming?
 
 <!--
-OVERZICHT van de unit (0:03). Dit is de voorstructurering, ongeveer een halve minuut. Ik lees de vier punten voor en zeg: "Alle drie de lessen gaan over dezelfde vraag: wie gaf toestemming, en wie is verantwoordelijk?"
+OVERZICHT van de unit (0:03). Dit duurt ongeveer een halve minuut. Ik lees de vier punten voor en zeg: "Alle drie de lessen gaan over dezelfde vraag: wie gaf toestemming, en wie is verantwoordelijk?"
 Vandaag is de eerste les. Dit is geen juridisch advies, het zijn de hoofdregels.
 -->
 
@@ -113,7 +113,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na de ontdekking: jullie vonden de drie vragen zelf.
+DOELEN (0:11 tot 0:12). Pas na de ontdekking: jullie vonden de drie vragen zelf.
 1) Bepalen of iets mag: je laat het zien door bij een situatie de drie vragen te beantwoorden.
 2) Uitleggen wat een CC-licentie toestaat: je laat het zien door per bouwsteen te zeggen wat die toestaat of eist.
 3) De vermelding opschrijven: je laat het zien door titel, maker, bron en licentie op te schrijven.
@@ -197,6 +197,7 @@ Goed: B. Reclame voor een bedrijf is commercieel gebruik. NC sluit dat uit.
 Wie A kiest, kijkt alleen naar BY. Dan ga ik terug naar de rij CC BY-NC.
 Wie C kiest, denkt dat aanpassen de voorwaarde verandert. Dat is niet zo: NC blijft gelden.
 Wie D kiest, verwart NC met ND. Dan ga ik terug naar de bouwstenen.
+Mondeling erachteraan: "Onder een foto op een site staat geen licentie. Heb je toestemming om hem te delen? Ja of nee?" Goed: nee, zonder licentie zijn alle rechten voorbehouden. Wie ja zegt, denkt dat wat online staat vrij is. Dan ga ik terug naar de rij zonder licentie.
 Heeft minder dan 80% het goed, dan zet ik een tweede voorbeeld op het bord, bijvoorbeeld CC BY-SA.
 -->
 
@@ -227,7 +228,7 @@ Om te oefenen of te studeren. Niet doorgeven.
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: er zijn uitzonderingen. Beide zijn beperkt.
 Citeren: Auteurswet artikel 15a. Voorwaarden: het werk is al rechtmatig openbaar, het citaat hoort bij je eigen betoog, het is niet langer dan het doel rechtvaardigt, en je noemt de maker en de bron. Een citaat alleen om je werk mooier te maken, valt er niet onder.
 Kopie voor eigen gebruik: artikel 16b. Een kopie voor jezelf, zonder winstoogmerk, om te oefenen of te studeren. Doorgeven of online zetten mag niet. Voor software en digitale databanken geldt dit niet. De bron moet legaal zijn (Hof van Justitie 2014, ACI Adam).
-Ik zeg: "Meer uitzonderingen bestaan, bijvoorbeeld voor onderwijs en parodie. Die bespreken we niet." Dat zijn bewust weggelaten dingen.
+Ik zeg: "Meer uitzonderingen bestaan, bijvoorbeeld voor onderwijs en parodie. Die bespreken we niet."
 -->
 
 ---
@@ -283,7 +284,7 @@ Mag je hem aanpassen en op je site zetten? Welke voorwaarde komt erbij?
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ik doe (de kat), wij doen (de hond), jij doet (zo meteen).
-Eerst schrijft iedereen de vermelding in vier regels op het werkblad (opdracht 1a). Twee tweetallen lezen voor; de klas controleert titel, maker, bron, licentie.
+Eerst schrijft iedereen de vermelding in vier regels op het werkblad (opdracht 1a). Wie vastloopt, krijgt een vraag: "Wat weet je nu al?" Twee tweetallen lezen voor; de klas controleert titel, maker, bron, licentie.
 Bij de klik komt opdracht 1b. Antwoord: ja, aanpassen en gebruik op je site mag, want BY-SA staat dat toe. Voorwaarden: noem de maker en zet jouw aangepaste versie onder CC BY-SA.
 Wie "nee" zegt, verwart SA met ND. Dan ga ik terug naar de tabel.
 Ik zeg: "Wie kan nu zonder mij een vermelding schrijven en een licentie lezen? Hand omhoog." Pas bij ongeveer 80% start ik het zelfstandig werken.

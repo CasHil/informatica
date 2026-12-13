@@ -67,7 +67,7 @@ Een goed patroon geeft deze zes uitkomsten. Wijkt er een af, dan ligt het meesta
 
 ## Opdracht 4
 
-**a.** (T2) `(ha)+!?`
+**a.** (T2) `(ha)+!?`. Het uitroepteken met het vraagteken komt achter de groep, niet erin: `(ha!?)+` laat ook ha!ha toe.
 
 **b.** (T2) `[0-9][0-9]?:[0-5][0-9]`. Test: 9:05 en 12:30 passen; 9:5, 123:00, 12:60 en 12:3 niet.
 

@@ -49,7 +49,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7 of 9: 4 minuten
 **Wat er uit D1.12 kan liggen.** Alleen als het daar nodig bleek:
 
 - *Veel briefjes met 100 bij vraag 1 van het exit-ticket van D1.12.* Begin vóór slide 2 met dat programma op het bord (`def verander():` met `getal = 100`, daarna `getal = 7`, `verander()`, `print(getal)`). Teken twee kaders en speel de computer; veeg het kader uit als de functie klaar is. Dat kost drie minuten uit het zelfstandig werken: havo doet dan opdracht 4a tot en met 4c en neemt opdracht 3 mee als huiswerk, vwo doet 4a tot en met 4c en begint aan 6.
-- *De vwo-instructie van D1.12 (slide 17 daar) is vervallen.* Haal de vwo-groep aan het begin van het zelfstandig werken drie minuten bij het bord en doe de instructie met het deck van D1.12. Daarna maakt vwo hier alleen opdracht 4a tot en met 4c. Huiswerk vwo wordt dan: opdracht 6a tot en met 6e van D1.12 en van deze les opdracht 5 en 6; opdracht 7 vervalt voor hen. Samen ongeveer 35 minuten.
+- *De vwo-instructie van D1.12 (slide 17 daar) is vervallen.* Haal de vwo-groep aan het begin van het zelfstandig werken drie minuten bij het bord en doe de instructie met de dia's van D1.12. Daarna maakt vwo hier alleen opdracht 4a tot en met 4c. Huiswerk vwo wordt dan: opdracht 6a tot en met 6e van D1.12 en van deze les opdracht 5 en 6; opdracht 7 vervalt voor hen. Samen ongeveer 35 minuten.
 
 ## Voorkennis activeren
 
@@ -71,7 +71,7 @@ Vraag daarna mondeling, uit S.2: "Een vakje op het raster van de robot heette bi
 | 3 | 11 | Met `lijst[index] = waarde` overschrijf je een element | Twee namen voor één lijst (vwo, opdracht 6) |
 | 4 | 12 | Met `append()` komt er achteraan een element bij; je kunt met een lege lijst beginnen | `insert`, `remove`, `pop`, `sort` |
 
-Bewust niet in deze les: door een lijst lopen (D1.14), lijsten in lijsten (D1.17) en tekst als rij tekens (D1.15). In opdracht 4 doet een `for` met `range` drie keer `append`; dat is de lus van D1.8 en loopt niet over de lijst. Dat kopiëren bij lijsten anders werkt (beloofd in D1.2) en dat een functie de inhoud van een lijst wel kan veranderen (beloofd in D1.12), staat in opdracht 6 voor vwo.
+Niet in deze les: door een lijst lopen (D1.14), lijsten in lijsten (D1.17) en tekst als rij tekens (D1.15). In opdracht 4 doet een `for` met `range` drie keer `append`; dat is de lus van D1.8 en loopt niet over de lijst. Dat kopiëren bij lijsten anders werkt (beloofd in D1.2) en dat een functie de inhoud van een lijst wel kan veranderen (beloofd in D1.12), staat in opdracht 6 voor vwo.
 
 **Slides 3 tot 5, 8 minuten.**
 
@@ -130,6 +130,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | `dieren = ["kat", "hond", "vis", "muis"]`: wat print `dieren[2]`? | B (vis) | 1 | Vier leerlingen voor de klas als lijst: "Hoeveel stappen vanaf het begin?" |
+| 1b | 8 | `cijfer1`, `cijfer2` en `cijfer3`: is dat een lijst, ja of nee? | Nee | 1 | Zeg: een lijst is één naam voor een rij, dit zijn drie namen |
+| 1c | 8 | Is de hele lijst `[7, 5, 8]` een element van die lijst, ja of nee? | Nee | 1 | Wijs bij `[7, 5, 8]` één element aan: een element is één waarde |
 | 2 | 10 | Een lijst heeft 8 elementen. Welke index heeft het laatste? | A (7) | 2 | Slide 9, klik 3 en 4; schrijf de indexen onder een lijst van acht |
 | 3 | 13 | `rij = [4, 8]`, dan `append(3)` en `rij[0] = 10` | A ([10, 8, 3]) | 1 en 3 | Teken de lijst op het bord en werk die regel voor regel bij |
 | 4 | 14 | Werkblad 2c: de lijst die geprint wordt | [6, 2, 3, 3] | 1, 2 en 3 | 2c samen op het bord |
@@ -137,6 +139,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A (hond): telt vanaf 1. Dit moet deze vraag vangen. D: de 2 gelezen als een aantal.
+- Moment 1b, ja: de leerling ziet de nummers in de namen als een lijst. Moment 1c, ja: de leerling haalt de lijst en een element door elkaar.
 - Moment 2, B (8): de lengte gebruikt als laatste index. C (9): één erbij in plaats van eraf.
 - Moment 3, B ([4, 8, 3]): de toekenning overgeslagen. C: een toekenning voegt volgens de leerling een vakje toe. D: `append` zet het element vooraan.
 - Moment 4, `[6, 2, 3, 4]`: het vakje van `append` al meegeteld; de lengte wordt eerst bepaald. `[1, 2, 3, 3]`: regel 3 overgeslagen. `[4, 2, 3, 3]`: bij `rij[2]` het element met index 1 gepakt.
@@ -217,6 +220,6 @@ Na de les: vraag 1 b … %, a … %. Vraag 2 11 … %, 12 … %. Vraag 3 goed �
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2 en 3 zijn op papier.
-- `IndexError: list index out of range` (slide 9) is in elke versie van Python 3 gelijk. Vanaf Python 3.11 staat er boven de melding een regel met `~` en `^` onder de code; de slide toont alleen de laatste regel. Een toekenning buiten de lijst geeft `IndexError: list assignment index out of range` (zie de antwoorden, als iemand het vraagt bij slide 12).
-- Slide 7, 9, 11 en 12 gebruiken het gedeelde onderdeel `LijstSpoor`. Het beeld hangt aan het kliknummer. D1.14 en D1.15 gebruiken hetzelfde onderdeel.
-- Alleen als het uit D1.12 doorschuift: het deck van D1.12, klaargezet op slide 17.
+- `IndexError: list index out of range` (slide 9) is in elke versie van Python 3 gelijk. Vanaf Python 3.11 staat er boven de melding een regel met `~` en `^` onder de code; de slide toont alleen de laatste regel. Een toekenning buiten de lijst geeft `IndexError: list assignment index out of range` (als iemand het vraagt bij slide 12).
+- Slide 7, 9, 11 en 12 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
+- Alleen als het uit D1.12 doorschuift: de dia's van D1.12, klaargezet op slide 17.

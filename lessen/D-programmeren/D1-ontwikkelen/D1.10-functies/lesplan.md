@@ -115,7 +115,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Alleen een definitie en `print("Start")`: wat komt er op het scherm? | B (alleen Start) | 2 | Slide 8 laat het zien |
 | 2 | 8 | Is `refrein()` een definitie, ja of nee? | Nee | 1 | Wijs `def refrein():` en `refrein()` naast elkaar aan |
+| 2b | 8 | Drie `print`-regels onder elkaar, zonder `def` erboven. Is dat een functie, ja of nee? | Nee | 1 | Zeg: een functie heeft een naam en begint met `def` |
 | 3 | 9 | Roept `refrein` zonder haakjes de functie aan, ja of nee? | Nee | 1 | Wijs de haakjes bij regel 6 aan: zonder haakjes gebeurt er niets |
+| 3b | 9 | De aanroep staat op regel 6. Is regel 2, de eerste regel van het blok, de bladwijzer? (ja of nee) | Nee | 2 | Klik terug naar klik 3: de bladwijzer ligt bij de aanroep |
 | 4 | 10 | Twee functies, drie aanroepen: wat is de uitvoer? | B (pong ping pong) | 2 | Speel het op het bord na met een bladwijzer |
 | 5 | 11 | De aanroep staat boven de definitie | C (een foutmelding) | 1 en 2 | Slide 8, klik 1: wanneer kent Python de naam? |
 | 6 | 13 | Opdracht 2c: de uitvoer | tak tik tik tak | 2 | 2c samen op het bord |
@@ -125,6 +127,8 @@ Wat een fout antwoord betekent:
 - Moment 1, A (alles wordt geprint): Python voert volgens de leerling het blok uit bij het lezen. Dit kiezen de meeste leerlingen; ga niet in discussie, slide 8 laat het zien. C: de naam wordt geprint. D: regel 5 gemist.
 - Moment 2, ja: de leerling haalt definiëren (`def`) en aanroepen (`refrein()`) door elkaar.
 - Moment 3, ja: de leerling vergeet dat de haakjes bij de aanroep horen.
+- Moment 2b, ja: de leerling denkt dat elk blok code een functie is.
+- Moment 3b, ja: de leerling denkt dat de bladwijzer in het blok ligt en niet bij de aanroep.
 - Moment 4, A (ping pong): de blokken gelezen als uitvoer. C: de blokken uitgevoerd bij het lezen én bij de aanroepen. D: de volgorde van de definities gevolgd.
 - Moment 5, A (Hoi): Python leest volgens de leerling eerst het hele programma. B (niets): verwacht geen fout.
 - Moment 6, `tik tak tik tik tak`: blokken uitgevoerd bij het lezen. `tak tik tak`: de lus doet de aanroep twee keer.

@@ -144,7 +144,7 @@ for naam, waarde in antwoord.getheaders():
 print(antwoord.read().decode()[:200])
 ```
 
-**a.** Voer het programma uit. Welke statuscode krijg je? Welke kopregels staan er?
+**a.** Schrijf eerst je voorspelling op: welke statuscode krijg je? Voer het programma daarna uit. Welke kopregels staan er?
 
 **b.** Verander `"/"` in `"/bestaat-niet"`. Welke statuscode verwacht je? Schrijf je voorspelling op en voer het programma daarna uit.
 

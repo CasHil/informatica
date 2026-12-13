@@ -115,7 +115,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de drie kapotte programma's: de leerlingen hebben het verschil dan zelf gezien.
+DOELEN (0:10 tot 0:11). De doelen komen na de drie kapotte programma's: de leerlingen hebben het verschil dan zelf gezien.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk programma dat je schrijft heeft eerst fouten. In het practicum heb je gemerkt hoeveel tijd zoeken kost. Wie een vaste aanpak heeft, zoekt minuten in plaats van uren, en hoeft niet te wachten tot iemand komt helpen.
 -->
@@ -136,7 +136,7 @@ Syntaxfout: Python begrijpt een regel niet (dubbele punt, haakje, aanhalingsteke
 Uitvoeringsfout: de regels zijn goed Python, maar onderweg lukt iets niet: een naam die niet bestaat, delen door nul, een index die te groot is. Het programma stopt op die regel. In het Engels: runtime error.
 Denkfout: het programma doet precies wat er staat, maar dat is niet wat je bedoelde. Ook wel logische fout.
 Vraag: "Bij welke soort helpt Python je het meest? En het minst?"
-Bewust niet: geen lijst van alle foutnamen. De naam in de melding lees je af.
+Niet in deze les: geen lijst van alle foutnamen. De naam in de melding lees je af.
 -->
 
 ---
@@ -161,6 +161,7 @@ Goed is B: het programma is gestart (het stelde de vraag) en stopte onderweg, op
 Wie A kiest, denkt dat elke melding een syntaxfout is. Vraag: "Is het programma begonnen?"
 Wie C kiest, ziet dat de programmeur iets vergeten is (int), maar let niet op het moment. Een denkfout geeft geen melding.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en samen de drie versies van het werkblad een naam geven.
+CONTROLE 1b, wisbordje: "Een programma start en print 3.0 terwijl het 4.0 moest zijn. Is dat een uitvoeringsfout, ja of nee?" (nee: een denkfout; het programma doet wat er staat, en er komt geen melding).
 -->
 
 ---
@@ -285,7 +286,7 @@ Na klik 3: een leerling verklaart waarom de fout nu in regel 8 of 9 zit. "Hoevee
 Klik 5: een vermoeden is een zin met "want". Ik verander nog niets.
 Klik 6: één ding veranderen, niet drie tegelijk. Anders weet ik niet wat hielp.
 Klik 7: na de klik reken ik met de klas een tweede invoer na: [8, 2, 6, 10]. De 2 valt af, 8 + 6 + 10 = 24, gedeeld door 3 is 8.0. Het programma geeft ook 8.0.
-Bewust niet: de debugger van de editor met stap voor stap en onderbrekingspunten. Print werkt in elke editor.
+Niet in deze les: de debugger van de editor met stap voor stap en onderbrekingspunten. Print werkt in elke editor.
 -->
 
 ---
@@ -301,6 +302,7 @@ CONTROLE 3 (0:29 tot 0:31), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is C: alles tot de print is bewezen goed, dus de fout zit in wat daarna komt.
 Wie A kiest, draait de redenering om: terug naar de vorige slide, klik 3. Wie D kiest, vergeet dat de uitkomst van het hele programma nog steeds niet klopt.
 Vervolgvraag op het wisbordje: "En als de print NIET klopt?" Dan zit de fout erboven, en zet je de volgende print halverwege dat stuk.
+CONTROLE 3b, wisbordje: "Is iets veranderen tot het werkt inperken, ja of nee?" (nee: inperken is met een print weten in welke helft de fout zit).
 -->
 
 ---

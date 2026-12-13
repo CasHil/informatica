@@ -77,7 +77,7 @@ Zeg tot slide 6 niets over beurten of geheugenbeheer. Help met: "Waarom mocht Mu
 
 **Slides 8 en 10.** Laat bij slide 8 eerst voorspellen wie na Muziek aan de beurt is, en bij slide 10 wat het besturingssysteem doet als Spel in de vakjes van Chat schrijft. Zeg bij slide 8: "Een beurt duurt een paar milliseconden. Daarom lijkt het tegelijk."
 
-**Slide 16, 2 minuten.** Volg de vraag van de app: in SQL naar het DBMS, het DBMS zoekt in de bestanden en geeft het antwoord terug. Een tweede app gebruikt hetzelfde DBMS. Vraag: "In welke laag zit het DBMS?" (de logische laag). Zeg erbij dat de logische laag ook de vertalers (E1.5) en het netwerk (E1.6) bevat.
+**Slide 16, 2 minuten.** Volg de vraag van de app: in SQL naar het DBMS, het DBMS zoekt in de bestanden en geeft het antwoord terug. Een tweede app gebruikt hetzelfde DBMS. Vraag: "In welke laag zit het DBMS?" (de logische laag). Zeg erbij dat de logische laag ook de vertalers (E1.5) en het netwerk (E1.6) bevat. Pas het daarna toe op een nieuw geval: "Een chat-app bewaart alle berichten in een database. In welke laag zit het DBMS dat ze opzoekt?" (de logische laag).
 
 ## Voordoen (hardop denken)
 
@@ -100,22 +100,28 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Spel en muziek lopen tegelijk. Wat gebeurt er echt? | B (de processor wisselt razendsnel) | 1 | Slide 8, klik 1 tot 3; de klas zegt wie de processor heeft |
+| 1b | 9 | Muziek heeft één beurt gehad. Is Muziek nu helemaal uitgevoerd? (ja of nee) | Nee | 1 | Herhaal: een beurt is een stukje; het programma gaat bij de volgende beurt verder |
 | 2 | 11 | Spel schrijft in vakjes van Chat. Wat doet het besturingssysteem? | C (weigert en stopt Spel) | 2 | Laat ronde 2 in drie zinnen navertellen |
 | 3 | 14 | Je sluit een beamer aan. Welke taak? | D (apparaten aansturen) | 2 | Laat bij elke taak van slide 13 een eigen voorbeeld bedenken |
+| 3b | 14 | Is "een app starten" zelf een van de vier taken? (ja of nee) | Nee | 2 | Herhaal: bij het starten gebruikt het besturingssysteem de taken geheugen en bestanden |
 | 4 | 15 | In welke laag werkt het besturingssysteem? | B (logische laag) | 3 | Slide 12 nog eens, alleen de lagen noemen |
+| 4b | 15 | Is Word een besturingssysteem? (ja of nee) | Nee | 3 | Vraag: "Beheert Word de beurten en het geheugen?" Noem Windows, Android en Linux |
 | 5 | 17 | Situatie 4 (usb-stick): welke taak? | Apparaten | 2 | Doe situatie 4 hardop en bedenk samen een extra situatie |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: de leerling denkt dat één processor echt twee dingen tegelijk doet. C: verwart processor en geheugen. D: ziet het wisselen, maar niet hoe snel het gaat.
+- Moment 1b, ja: de leerling ziet een beurt als het hele programma.
 - Moment 2, A of B: ziet het besturingssysteem niet als bewaker. D: denkt dat één fout alles stillegt.
 - Moment 3, B of C: kijkt naar het beeld in plaats van naar wat er wordt aangesloten.
+- Moment 3b, ja: de leerling verwart wat de gebruiker doet met wat het besturingssysteem beheert.
 - Moment 4, A: denkt dat het besturingssysteem hardware is. C: verwart het met de apps.
+- Moment 4b, ja: de leerling verwart een app met het besturingssysteem.
 
 **Slide 17, 6 minuten: werkblad opdracht 1.**
 
 1. Doe situatie 1 voor: "Twee programma's, één processor: dat gaat over beurten. Dus Processor."
-2. Situatie 2 en 3 samen: de klas zegt het, jij schrijft.
+2. Situatie 2 en 3 samen: de klas zegt het, jij schrijft. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Situatie 4 op het wisbordje; klik daarna het antwoord. Wie klaar is, doet situatie 5 en 6.
 
 ## Zelfstandig werken
@@ -188,6 +194,6 @@ Na de les: vraag 1 goed (de processor wisselt van beurt) … %, "twee dingen teg
 | Tekst (T) | Zet T in vakje 4, daarna 5, daarna 6 | Zet T in mijn 1e, 2e en 3e vakje |
 | Beheerder | niet aanwezig | (1) Geef om de beurt één stap vrij: Muziek, Chat, Spel, Tekst. (2) Geef elk programma eigen vakjes: Muziek 1 tot 3, Chat 4 tot 6, Spel 7 tot 9, Tekst 10 tot 12. (3) Schrijft iemand in een vakje dat niet van hem is? Stop dat programma. |
 
-- Slide 8, 10 en 12 hangen aan het kliknummer; terugklikken werkt.
+- Op slide 8, 10 en 12 klik je per stap; terugklikken werkt ook.
 - Taakbeheer (opdracht 4) kan op schoolcomputers geblokkeerd zijn; dan doen leerlingen het thuis. Opdracht 6 vraagt Python, bijvoorbeeld Thonny.
 - Bron voor de duur van een beurt (enkele milliseconden, verschilt per systeem): Linux Kernel Documentation, EEVDF Scheduler, https://docs.kernel.org/scheduler/sched-eevdf.html, en Microsoft Learn, Scheduling (geraadpleegd 8 december 2026).

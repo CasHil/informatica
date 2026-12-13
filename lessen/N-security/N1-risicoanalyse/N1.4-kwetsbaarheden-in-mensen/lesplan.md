@@ -14,7 +14,7 @@
 
 N1.3 eindigde met de vraag "wat als de zwakke plek een mens is?"; dat is deze les. F4.1 leerde misleiding herkennen en F4.2 leerde dat de veilige weg de makkelijkste moet zijn. Nieuw zijn drie dingen: de kans dat in een groep minstens één persoon een misser maakt, drie soorten menselijke fouten (misleiding, vergissing, omweg) en een maatregel die bij de oorzaak past. N1.5 voegt het gevolg toe en maakt er een risico van; die les begint met dezelfde som als exit-vraag 1.
 
-**Alleen defensief.** De bakkerij, de namen en de berichten zijn bedacht voor de les. Leerlingen rekenen kansen uit, delen fouten in en kiezen maatregelen; ze schrijven nergens zelf een misleidend bericht. Zegt een leerling "dan stuur ik zo'n bericht naar een klasgenoot", zeg dan dat dat niet de opdracht is en dat zo'n bericht iemand echt schade kan doen.
+**Alleen defensief.** De bakkerij, de namen en de berichten bestaan niet echt. Leerlingen rekenen kansen uit, delen fouten in en kiezen maatregelen; ze schrijven nergens zelf een misleidend bericht. Zegt een leerling "dan stuur ik zo'n bericht naar een klasgenoot", zeg dan dat dat niet de opdracht is en dat zo'n bericht iemand echt schade kan doen.
 
 ## Leerdoelen
 
@@ -31,9 +31,9 @@ De doelen komen pas op slide 6: de klas ziet eerst zelf dat het grote bedrijf el
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Moment 1, een mondelinge vraag over `**` | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 tot 5 | Kans bij 100 mensen laten gokken, `Campagne` | Gokt, voorspelt per klik of het misgaat |
+| 0:03 | Ontdekken | 3 tot 5 | Kans bij 100 mensen laten gokken, de campagne op slide 4 | Gokt, voorspelt per klik of het misgaat |
 | 0:10 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:11 | Uitleg: de kans | 7 tot 10 | `KansBalk`, de som in Python, moment 2, training | Voorspelt per klik, rekent mee |
+| 0:11 | Uitleg: de kans | 7 tot 10 | De kansbalk, de som in Python, moment 2, training | Voorspelt per klik, rekent mee |
 | 0:19 | Uitleg: drie soorten | 11 en 12 | Drie soorten fouten en oorzaken, moment 3 | Koppelt voorbeelden aan soorten |
 | 0:23 | Voordoen | 13 en 14 | Denkt hardop bij Daan en de klantenlijst, moment 4 | Voorspelt de soort, zegt de vraag voor |
 | 0:29 | Begeleide inoefening | 15 | Ik doe, wij doen, jij doet, moment 5 | Werkblad opdracht 2a en 2b, wisbordje |
@@ -98,14 +98,18 @@ Bij elk moment antwoordt iedereen tegelijk op het wisbordje, en je gaat pas verd
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een bericht geeft haast. Wat is stap 1? | B (stoppen en niets aanklikken) | voorkennis | Stop, controleer, meld uit F4.1 hardop herhalen |
 | 2 | 9 | 10 mensen, elk 10% kans: minstens één? | C (65%) | 1 | De som op het bord, rij voor rij, met 0,9 |
+| 2b | 9 | Elke persoon heeft 5% kans. Is 5% de kans op minstens één misser in een groep van 20? (ja of nee) | Nee | 1 | Zeg: 5% geldt voor één persoon; reken de groep met de som van slide 8 |
 | 3 | 12 | Sam geeft zijn wachtwoord aan Yara: welke soort? | A (omweg) | 2 | Slide 11, klik 2: de drie oorzaken hardop lezen |
+| 3b | 12 | Sam deelt zijn wachtwoord met opzet om tijd te winnen. Is dat een vergissing? (ja of nee) | Nee, een omweg | 2 | Vraag: "Wilde Sam het goed doen, of wist hij dat het niet mocht?" |
 | 4 | 14 | De mail gaat naar de verkeerde: welke maatregel? | D (waarschuwing bij een extern adres) | 3 | Terug naar slide 13, klik 5, met de som van slide 10 erbij |
 | 5 | 15 | Wachtwoord op een geeltje: welke maatregel? | C (inloggen sneller maken) | 3 | Opdracht 2b samen, met de vraag "Waarom doet Sam dit?" |
 
 Wat de foute antwoorden zeggen:
 
 - Moment 2, A: de kans groeit niet met de groep. B: het antwoord op de omgekeerde vraag (niemand klikt, 35%). D: wel gezien dat het groot is, maar niet gerekend.
+- Moment 2b, ja: de leerling neemt de kans van één persoon voor de kans van de groep.
 - Moment 3, B: de leerling zoekt een aanvaller, maar niemand misleidt Sam. C: per ongeluk, terwijl Sam het met opzet deed om tijd te winnen.
+- Moment 3b, ja: de leerling noemt elke fout een vergissing, ook als iemand het weet en toch doet.
 - Moment 4, A: vertrouwen op opletten, wat de som weerlegt. B: verbieden wat nodig is, dan zoeken mensen een omweg. C: een schuldige zoeken, dan melden mensen geen fouten meer (F4.1).
 - Moment 5, A of B: vertrouwen op een regel of opletten. D: het symptoom opruimen; morgen hangt het er weer.
 
@@ -136,7 +140,7 @@ Wat de foute antwoorden zeggen:
 | 4c en 4d (vwo) | Waarom het model niet klopt | niet | huiswerk | 3 |
 | 5 | De kans in Python | huiswerk | huiswerk | 15 |
 
-De minuten in de les zijn inclusief 1 minuut om te beginnen. Huiswerk is voor havo ongeveer 18 minuten en voor vwo ongeveer 23; wie opdracht 5 niet af krijgt, doet a en b. Wie bij moment 4 of 5 fout zat, werkt de eerste minuten met jou aan opdracht 2b.
+De minuten in de les zijn inclusief 1 minuut om te beginnen. Huiswerk is voor havo ongeveer 18 minuten en voor vwo ongeveer 23; wie opdracht 5 niet af krijgt, doet a tot en met c. Wie bij moment 4 of 5 fout zat, werkt de eerste minuten met jou aan opdracht 2b.
 
 Geef feedback op de aanpak: bij opdracht 1 en 2 "Wat is je volgende stap?", bij 3 en 4 "Hoe controleer je dat?". Vwo-leerlingen die bij 4a vastlopen, beginnen bij de balken van slide 7: 14 en 45 liggen daartussen.
 
@@ -179,8 +183,8 @@ Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- N1.4` vanuit `tooling/projects/informatica`). Slide 4, 7, 11 en 13 gaan per klik, ook terug.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 4, 7, 11 en 13 gaan per klik, ook terug.
+- Het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes, stiften, briefjes voor het exit-ticket en rekenmachines; de telefoon blijft dicht.
 - Een computer met Python, thuis, voor opdracht 5.
-- De klikken in `Campagne` zijn vooraf getrokken met kans 5% en staan vast. De kansen per persoon (5%, 1%, 0,1%) zijn rekenvoorbeelden, geen metingen; cijfers over hoeveel inbraken door mensen komen, verschillen per bron en staan daarom niet in de les.
+- De klikken op slide 4 zijn vooraf getrokken met kans 5% en staan vast. De kansen per persoon (5%, 1%, 0,1%) zijn rekenvoorbeelden, geen metingen; cijfers over hoeveel inbraken door mensen komen, verschillen per bron en staan daarom niet in de les.

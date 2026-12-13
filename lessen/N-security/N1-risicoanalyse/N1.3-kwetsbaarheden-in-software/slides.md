@@ -12,9 +12,9 @@ layout: cover
 Als invoer niet is wat je dacht
 
 <!--
-Les N1.3. Vorige les: N1.2 (vertrouwelijk, kloppend, beschikbaar). Volgende les: N1.4 (kwetsbaarheden in mensen, titel in curriculum.md).
+Les N1.3. Vorige les: N1.2 (vertrouwelijk, kloppend, beschikbaar). Volgende les: N1.4 (kwetsbaarheden in mensen).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.3 (één per leerling), exit-tickets.
-Alle code in deze les is een klein programma, bedacht voor de les, voor op je eigen computer. Er komt niets bij wat je op een echt systeem zou proberen.
+Alle code in deze les is een klein programma voor op je eigen computer en bestaat niet echt. Er komt niets bij wat je op een echt systeem zou proberen.
 -->
 
 ---
@@ -93,6 +93,7 @@ Dat is een zwakke plek: een kwetsbaarheid in software.
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, net door een leerling gezegd. Nu de naam, in termen van N1.1: de kwetsbaarheid is dat de functie alles aanneemt. De bedreiging is wat een aanvaller ermee doet (saldo omhoog, het programma stoppen).
 Ik zeg: "Invoer is alles wat van buiten komt: wat iemand typt, een bestand, een waarde in een formulier, een bericht van een andere computer. Van buiten is nooit te vertrouwen."
+CONTROLE 1b, mondeling op het wisbordje: "Is de constante PRIJS in de code ook invoer? Ja of nee." Goed: nee, die komt niet van buiten. Wie ja zegt, denkt dat alles in de code invoer is.
 -->
 
 ---
@@ -110,9 +111,9 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de leerlingen hebben zelf gezien dat -3 het programma breekt.
+DOELEN (0:11 tot 0:12). Deze komen na de ontdekking: de leerlingen hebben zelf gezien dat -3 het programma breekt.
 Waarom dit ertoe doet: de meeste kwetsbaarheden in software zijn geen slimme trucs, maar plekken waar een maker niet nadacht over wat er kan binnenkomen. Wie dat leert zien, schrijft betere code en kan code van anderen beoordelen.
-Per doel zeg ik het werkwoord en het criterium: noemen (bij de korting een invoer die breekt), schrijven (bij de korting de controle en in opdracht 4b de tests), uitleggen (injectie in één zin en kiezen voor updaten).
+Per doel zeg ik het werkwoord en het criterium: noemen (bij de korting een invoer die breekt), schrijven (bij de korting de controle en in opdracht 4c de tests), uitleggen (injectie in één zin en kiezen voor updaten).
 Dit sluit aan op N1.1 (kwetsbaarheid en bedreiging) en op D2.3 (ongeldige testgevallen).
 -->
 
@@ -171,6 +172,7 @@ Eis: een leeftijd in hele jaren, van 0 tot en met 120. Schrijf de letter op.
 CONTROLE 2 (0:16 tot 0:17), doel 2. De bordjes gaan tegelijk omhoog, dan klik ik.
 Goed: B (-4). De andere drie zijn geldig: 0 en 120 zijn de randen, 15 is gewoon.
 Wie C of D kiest, ziet de rand als fout: terug naar D2.3, randgevallen horen erbij. Wie A kiest, leest "afwijzen" verkeerd.
+CONTROLE 2b, doel 2, mondeling op het wisbordje: "Het programma rekent eerst en toont daarna een melding als het saldo negatief is. Is dat een invoercontrole? Ja of nee." Goed: nee, een invoercontrole komt vóór het rekenen. Wie ja zegt, denkt dat een melding achteraf ook een controle is: ik loop slide 8 nog eens na.
 Heeft minder dan 80% het goed, dan schrijf ik de eis op het bord en zeggen we per getal "ja, geldig" of "nee".
 -->
 
@@ -195,7 +197,7 @@ print(is_beheerder(regel))
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee, deel 1: een profielregel bestaat uit een naam en een rol, gescheiden door een puntkomma. De rol is gast, tenzij de tekst "rol=beheerder" in de regel staat.
 Nieuw, maar klein: in werkt ook op tekst (en in het werkblad ook not in). "rol=beheerder" in regel is True als dat stuk ergens in de regel staat (zoals "Finn" in een dictionary in D1.16).
-De klas voorspelt: Sam geeft naam=Sam;rol=gast en False. Dit is een mini-systeem, bedacht voor de les; niet echt.
+De klas voorspelt: Sam geeft naam=Sam;rol=gast en False. Dit is een mini-systeem; het bestaat niet echt.
 -->
 
 ---
@@ -246,6 +248,7 @@ De naam mag nooit opdrachten bevatten. Schrijf de letter op.
 CONTROLE 3 (0:22 tot 0:23), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
 Goed: A. Als de naam alleen letters mag bevatten, kunnen er geen = en ; in. Een aanvaller kan er dan geen opdracht in verstoppen.
 Wie B kiest, denkt aan het uiterlijk. Wie C kiest, vergeet dat de lengte niets aan de opdracht verandert. Wie D kiest, vergeet dat hoofdletters rol=beheerder niet in iets anders veranderen (is_beheerder zoekt "rol=beheerder" in kleine letters, maar Sam;ROL=beheerder blijft dezelfde soort fout).
+CONTROLE 3b, doel 3, mondeling op het wisbordje: "Is een naam met een typfout, zoals Saam, injectie? Ja of nee." Goed: nee, er wordt niets als opdracht gelezen. Wie ja zegt, noemt elke vreemde invoer injectie.
 Heeft minder dan 80% het goed, dan bekijk ik nog één keer de derde rij van slide 11 en vraag ik "Welk teken heeft de opdracht mogelijk gemaakt?"
 -->
 
@@ -274,7 +277,7 @@ Uitvoer: <b>Update nodig: betaalkoppeling</b>
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: de zwakke plek zit niet alleen in je eigen regels. Elke bibliotheek (D1.21) die je gebruikt is andermans code, en daar kan een bekende kwetsbaarheid in zitten. Zulke bekende zwakke plekken worden openbaar gemeld, met de versie waarin ze zitten en de versie waarin ze zijn opgelost.
-Hier is het een mini-versie: twee dictionaries en een lijst met namen (de lus loopt over de lijst, niet over een dictionary: dat is nog geen havo-stof), namen en versies bedacht voor de les (een derde bibliotheek mag je er zelf bij bedenken). Plaatjes 2.1 is veilig, want de zwakke versie was 1.9. Betaalkoppeling 1.4 staat in de lijst: update nodig. 
+Hier is het een mini-versie: twee dictionaries en een lijst met namen (de lus loopt over de lijst, niet over een dictionary: dat is nog geen havo-stof), namen en versies zijn niet echt (een derde bibliotheek mag je er zelf bij bedenken). Plaatjes 2.1 is veilig, want de zwakke versie was 1.9. Betaalkoppeling 1.4 staat in de lijst: update nodig. 
 Ik zeg: "Je programma is zo sterk als zijn zwakste bibliotheek." Dit is ook de reden dat updates (E2.3) zo belangrijk zijn.
 Een echte lijst staat op cve.org; ik laat die hier niet zien (zie Materiaal).
 -->
@@ -343,7 +346,7 @@ Hou je bordje omhoog: één invoer die dit breekt, en de controle die je toevoeg
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 1 en 2. Werkblad opdracht 1. Een webshop, bedacht voor de les.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36), doel 1 en 2. Werkblad opdracht 1. Een webshop die niet echt bestaat.
 Ik doe: korting(40, 25) is 30.0, werkt. Ik stel mijn drie vragen: invoer komt binnen bij prijs en percentage; de code neemt aan dat het percentage tussen 0 en 100 ligt; als dat niet klopt, wordt de prijs negatief (korting(40, 150) is -20.0) of hoger dan het origineel (korting(40, -50) is 60.0).
 Wij doen: de controle erbij, en de klas zegt wat ik moet schrijven: if percentage < 0 or percentage > 100: return "ongeldig".
 Jij doet: op het wisbordje één andere invoer die ook breekt (de prijs negatief, of een tekst in plaats van een getal) en de controle ervoor (2 minuten).
@@ -404,5 +407,5 @@ layout: end
 Volgende les: kwetsbaarheden in mensen
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik op N1.4 (titel in curriculum.md: kwetsbaarheden in mensen). Een programma vertrouwt zijn invoer. Mensen vertrouwen ook: dat kennen we uit F4. Ik zeg dat expliciet: oefenen alleen op je eigen code, nooit op andermans systeem.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op N1.4 (kwetsbaarheden in mensen). Een programma vertrouwt zijn invoer. Mensen vertrouwen ook: dat kennen we uit F4. Ik zeg dat expliciet: oefenen alleen op je eigen code, nooit op andermans systeem.
 -->

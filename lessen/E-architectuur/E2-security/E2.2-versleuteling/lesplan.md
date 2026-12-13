@@ -107,23 +107,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Vreemde leest mee op open wifi: welke eigenschap? | C (vertrouwelijkheid) | voorkennis | Haal de kaartjes van E2.1 kort op |
 | 2 | 8 | Sleutel 4: wat wordt BAL? | A (FEP) | 1 | Nog één woord op het bord |
+| 2b | 8 | Is "schuif elke letter op" de sleutel? (ja of nee) | Nee | 1 | Herhaal: de methode is bekend; de sleutel is het getal, zoals 4 |
 | 3 | 11 | Wie heeft het sleutelprobleem? | C (jij en een webshop) | 2 | "Kun je de sleutel in de pauze afspreken?" |
 | 4 | 14 | Wat mag de meeluisteraar zien zonder dat het onveilig wordt? | B (het open slot) | 2 | Slide 12, klik 0; de klas zegt wat hij ziet |
+| 4b | 14 | Is het slot dat Noor krijgt de private sleutel van Sam? (ja of nee) | Nee | 2 | Slide 12: het slot is open voor iedereen, de private sleutel blijft bij Sam |
 | 5 | 16 | Open wifi, HTTPS: wat ziet de meeluisteraar? | D (alleen dat je met een server praat) | 3 | Slide 15, klik 0 naast klik 4 |
+| 5b | 16 | Betekent het slotje in de adresbalk dat de site te vertrouwen is? (ja of nee) | Nee | 3 | Herhaal: het slotje gaat over de verbinding; de site kan toch slecht zijn |
 | 6 | 17 | `OSQ REEV HI OERXMRI`, sleutel 4: de eerste twee woorden | KOM NAAR | 1 | Nog één woord op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 2, B (XWH): schuift terug in plaats van vooruit. C (CBM) is sleutel 1, D (EDO) sleutel 3.
+- Moment 2b, ja: de leerling ziet de methode als het geheim.
 - Moment 3, A of B: wie elkaar ziet, kan de sleutel gewoon afspreken. D: klopt pas na de volgende slides.
 - Moment 4, A: verwisselt publieke en private sleutel. C: het bericht zonder kistje is niet veilig. D: het slot is juist openbaar.
+- Moment 4b, ja: de leerling verwisselt publieke en private sleutel.
+- Moment 5b, ja: de leerling denkt dat HTTPS een goede site garandeert.
 - Moment 5, A of C: denkt dat de inhoud nog te zien is. B: de naam van de pagina hangt af van de uitvoering; houd het bij "dat je met een server praat".
 - Moment 6: schuift de verkeerde kant op of telt een letter mis.
 
 **Slide 17, 4 minuten: werkblad opdracht 1.**
 
 1. Doe 1a voor: "Ontsleutelen is terugschuiven. R min 5 is M, T min 5 is O." (MORGEN)
-2. 1b samen: de klas zegt de letters van JHKHLP.
+2. 1b samen: de klas zegt de letters van JHKHLP. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. 1c doet iedereen alleen: de eerste twee woorden op het wisbordje (moment 6).
 
 ## Zelfstandig werken
@@ -139,7 +145,7 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 4a en 4b. Een rek
 | 2 | Een briefje kraken (d extra) | in de les | overslaan |
 | 3 | HTTP en HTTPS | a tot en met c in de les, d huiswerk | huiswerk |
 | 4 | Een sleutel afspreken met getallen | overslaan | a en b in de les, c en d huiswerk |
-| 5 | De Caesar-code in Python | huiswerk | huiswerk |
+| 5 | De Caesar-code in Python: voorspellen, aanpassen, zelf schrijven | huiswerk | huiswerk |
 | 6 | Hoeveel sleutels? | extra | extra |
 
 Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 4) of "Hoe controleer je dat?" (opdracht 3). Huiswerk kost havo ongeveer 18 minuten en vwo ongeveer 30 minuten; opdracht 5 vraagt een computer.

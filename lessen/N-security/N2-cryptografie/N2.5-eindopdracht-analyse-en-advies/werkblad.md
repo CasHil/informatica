@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn bedacht voor deze opdracht. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
+Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties bestaan niet echt. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
 
 > **De vier vragen bij elke rij**
 >

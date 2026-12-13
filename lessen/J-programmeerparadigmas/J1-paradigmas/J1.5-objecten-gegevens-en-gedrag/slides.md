@@ -93,7 +93,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het spel: de klas heeft het idee dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elk groot programma is zo opgebouwd, van apps tot spellen. En je gebruikte het al: een lijst en een tekst zijn objecten met methoden.
 Vandaag schrijf je maar één klasse. De volgende les gaat over klassen die van elkaar afstammen.
@@ -157,6 +157,7 @@ const opties = [
 CONTROLE 1 (0:18 tot 0:20). Wisbordjes gaan tegelijk omhoog. Doel 1.
 Goed is A: de naam van de klasse met haakjes, en alleen de waarden die na self komen.
 Wie B kiest, telt de parameters van __init__: self vult Python zelf in. Wie C kiest, roept de maker zelf aan: je roept de klasse aan, Python roept __init__ aan. Wie D kiest, ziet een object nog als een dictionary.
+Daarna controle 1b, mondeling op het wisbordje: "Is sam de klasse, ja of nee?" Nee: sam is een object, de klasse is Rekening. Ja betekent dat klasse en object door elkaar lopen.
 Heeft minder dan 80% het goed, ga dan terug naar de vorige slide, klik 2 tot en met 6. Daarna schrijft iedereen de regel voor een rekening van Daan met saldo 0.
 -->
 
@@ -211,6 +212,7 @@ clicks: 1
 CONTROLE 2 (0:25 tot 0:27). Wisbordjes gaan tegelijk omhoog. Doel 1.
 Goed is C: het object voor de punt.
 Wie A kiest, haalt mal en kaart door elkaar. Wie B kiest, heeft onthouden wat er net gebeurde en leest de aanroep niet. Wie D kiest, denkt dat de haakjes bepalen wat er wordt meegegeven.
+Daarna controle 2b, mondeling op het wisbordje: "Is len(lijst) een methode, ja of nee?" Nee: er staat geen object voor de punt en er is geen self.
 Heeft minder dan 80% het goed, ga dan terug naar de vorige slide, klik 4 en 5. Een leerling loopt met een geel plakbriefje "self" naar de goede kaart op het bord.
 -->
 
@@ -327,6 +329,7 @@ Klik 1: kenmerk één. Het saldo (gegeven) en opnemen (gedrag) zitten samen in d
 Klik 2: kenmerk twee. Je zegt niet hoe het saldo verandert; je vraagt het object iets en het object beheert zijn eigen gegevens.
 Ik zeg eerlijk: Python dwingt dat niet af. Je kunt noor.saldo = -30 gewoon typen. In Python is "gebruik de methoden" een afspraak. Andere talen kunnen het afdwingen.
 Ik vergelijk het met J1.2: opnemen verandert de kaart, dat is een bijwerking. Een object is de plek waar toestand en de functies die haar veranderen bij elkaar blijven.
+Ik vraag: "Waar zie je beide kenmerken in de klasse Boek van opdracht 1?" Een leerling wijst titel en uitgeleend aan als de gegevens en uitlenen als het gedrag, samen in één klasse.
 Beide kenmerken komen terug in het exit-ticket (doel 3).
 -->
 
@@ -358,7 +361,7 @@ Wat staat er op het scherm? Schrijf het op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Een boek heeft een titel. Die komt van buiten, dus self.titel = titel. Een nieuw boek is niet uitgeleend: self.uitgeleend = False." We doen 1b in tweetallen: de methode uitlenen. Als het boek al is uitgeleend: return False. Anders: uitgeleend wordt True en return True. Jij doet 1c: alleen voorspellen.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Een boek heeft een titel. Die komt van buiten, dus self.titel = titel. Een nieuw boek is niet uitgeleend: self.uitgeleend = False." We doen 1b in tweetallen: de methode uitlenen. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Als het boek al is uitgeleend: return False. Anders: uitgeleend wordt True en return True. Jij doet 1c: alleen voorspellen.
 Na het voorspellen op het wisbordje klik ik: True False. De eerste keer lukt het, de tweede keer niet: het boek onthoudt zijn eigen toestand.
 Wie False False schrijft, ziet niet dat uitgeleend na de eerste keer True is. Wie True True schrijft, ziet de if niet. Wie "True" schrijft, leest alleen de eerste aanroep.
 Heeft minder dan 80% het goed, maak dan 1b samen af op het bord en kort het zelfstandig werken in.

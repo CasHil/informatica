@@ -119,7 +119,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het Eva-Lind-spel: de klas heeft het idee al zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het Eva-Lind-spel: de klas heeft het idee al zelf gevonden.
 Waarom dit ertoe doet: wie een database kiest, kiest ook wat makkelijk wordt en wat moeilijk. Wie de afweging kan maken, kiest niet uit gewoonte, maar op wat de toepassing het vaakst doet. Dat is de eindterm: naast het relationele paradigma minstens één ander paradigma beschrijven en afwegen.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Kosten, snelheid in milliseconden en namen van echte producten komen vandaag niet aan bod. We blijven bij de vraag "wat gebeurt het vaakst en wat gaat er mis?"
@@ -165,6 +165,7 @@ Goed is C: 39 documenten zeggen Eva Dekker, één zegt nog Eva Lind. Niemand zie
 Wie A kiest, denkt dat de computer de tegenspraak ziet. Een document is gewoon tekst, dus Python ziet geen fout. Wie B kiest, denkt dat de database zelf weet dat het dezelfde persoon is. Wie D kiest, ziet niet dat 39 wel goed zijn.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en vraag ik: "Op hoeveel plekken staat Eva in de tabel?" Daarna vraag ik opnieuw wat er gebeurt als je in 40 documenten er één mist.
 Doel 2 (tellen) en doel 1 (zwak punt van het document, sterk punt van de tabel) zijn hiermee gecontroleerd.
+Controle 1b, mondeling: "Eva Lind staat één keer in de tabel auteurs. Is dat een kopie, ja of nee?" Goed: nee. Controle 1c: "Twee personen heten allebei Eva Lind. Is dat een tegenspraak, ja of nee?" Goed: nee, want een tegenspraak is hetzelfde gegeven dat op twee plekken iets anders zegt. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -321,6 +322,7 @@ Goed: graaf (G), tabel (T), document (D). Het eerste: de route is een weg langs 
 Kiest iemand bij de tweede D, met als reden "een document is flexibel", dan vraag ik: "Wat gebeurt er als het saldo in twee documenten staat en één klopt niet?" Kiest iemand bij de eerste T, met als reden "je kunt ook koppelen", dan ga ik terug naar slide 12.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en lopen we de drie vragen bij de verkeerde situatie samen door.
 Doel 3 (kiezen met twee redenen) wordt hier gecontroleerd en komt terug bij controle 5.
+Controle 4b, mondeling: "Is Python een paradigma, ja of nee? En de graaf?" Goed: nee, en ja. Een paradigma is een manier om gegevens te ordenen, geen programmeertaal.
 -->
 
 ---

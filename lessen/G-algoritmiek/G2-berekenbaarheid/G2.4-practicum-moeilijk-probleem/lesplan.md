@@ -129,17 +129,17 @@ Foute antwoorden:
 - Hulp: eerst de buur, dan de docent.
 - Klaar: een vierde kaart of set meten.
 
-**Slide 14, 20 minuten.** Zet de klok op 20 minuten. Loop eerst langs wie bij controle 1 of 2 twijfelde.
+**Slide 14, 20 minuten.** Zet de klok op 20 minuten. Loop eerst langs wie bij controle 1 of 2 twijfelde. Vraag onderweg op aanpakniveau: "Hoe controleer je dat?"
 
-| Stap | Inhoud | Havo | Vwo | Minuten |
-| --- | --- | --- | --- | --- |
-| 1 | Meten, voorspellen voor de volgende n, controleren | in de les | in de les | 6 |
-| 2a en 2b | De grens van een minuut | in de les | in de les | 3 |
-| 2c | Hoe lang duren 15 steden of 40 voorwerpen? | in de les of thuis | in de les | 1 |
-| 3a tot en met 3d | De gulzige regel op drie kaarten, een oordeel | in de les | in de les | 6 |
-| 4 | De meetkaart invullen | in de les | in de les | 4 |
-| 2d tot en met 2f (vwo) | De grens van een dag met een `while`-lus | niet | thuis | 8 |
-| 3e en 3f (vwo) | Stappen van de gulzige regel tegenover alles proberen | niet | thuis | 5 |
+| Stap | Soort | Inhoud | Havo | Vwo | Minuten |
+| --- | --- | --- | --- | --- | --- |
+| 1 | vastzetting | Meten, voorspellen voor de volgende n, controleren | in de les | in de les | 6 |
+| 2a en 2b | vastzetting | De grens van een minuut | in de les | in de les | 3 |
+| 2c | verdieping | Hoe lang duren 15 steden of 40 voorwerpen? | in de les of thuis | in de les | 1 |
+| 3a tot en met 3d | vastzetting | De gulzige regel op drie kaarten, een oordeel | in de les | in de les | 6 |
+| 4 | synthese | De meetkaart invullen | in de les | in de les | 4 |
+| 2d tot en met 2f (vwo) | verdieping | De grens van een dag met een `while`-lus | niet | thuis | 8 |
+| 3e en 3f (vwo) | verdieping | Stappen van de gulzige regel tegenover alles proberen | niet | thuis | 5 |
 
 Het bestand draait in een paar seconden (`rondreis.py` met 10 steden ongeveer 2 seconden, `rugzak.py` met 20 voorwerpen ongeveer 3 seconden). Laat de computer draaien terwijl het tweetal rekent.
 

@@ -265,7 +265,7 @@ Welke ingangen of welke waarde test je eerst, en wat verwacht je?
 <div v-click style="font-size: 24px; margin-top: 14px; color: var(--c-moss)">Voorbeeld A1: ingangen 1, 0, 1, uitgang 1. Voorbeeld B1: 2, 3, 4, scherm 25.</div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:30). Wij doen: iedereen schrijft opdracht en eerste test met verwachte uitkomst op het wisbordje en houdt het omhoog. Ik loop langs de bordjes en vraag bij elke twijfel: "Hoe weet je dat de uitkomst klopt, voordat je het uitvoert?"
+BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:30). Wij doen: iedereen schrijft opdracht en eerste test met verwachte uitkomst op het wisbordje en houdt het omhoog. Ik help met een vraag, niet met het antwoord ("Wat weet je nu al?"). Ik loop langs de bordjes en vraag bij elke twijfel: "Hoe weet je dat de uitkomst klopt, voordat je het uitvoert?"
 Goed: een keuze plus een testwaarde (of ingangscombinatie) waarbij de verwachte uitkomst vooraf is uitgerekend. Fout: een testwaarde zonder verwachte uitkomst, of een uitkomst die uit het programma komt.
 Dan klik ik en komt het voorbeeld.
 Wie nog geen keuze heeft, kiest de eerste van zijn kolom: A1 of B1. Overstappen kan tot mijlpaal 2.

@@ -73,7 +73,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je maken met 8 bits?
 
 1. **Slide 4, 3 minuten.** De school heeft 600 apparaten, maar drie getallen als begin geven er 256. Tweetallen bedenken twee oplossingen. Verwacht: twee netwerken, of een begin van twee getallen (65 536 adressen). Vraag naar het nadeel en dan: "Kan het begin ook korter of langer zijn dan een heel getal?"
 2. **Slide 5, 5 minuten.** Het adres 10.4.8.77 als 32 bits; elke klik schuift de streep. /24 en /16 kennen ze. Vraag vóór klik 3: "De streep gaat van 24 naar 23. Hoeveel adressen?" (512). Daarna /22 (1 024, genoeg voor 600) en /21 (2 048).
-3. Laat een leerling de regel zeggen: één bit naar links verdubbelt het aantal. Op slide 6 krijgt de streep de naam /22. Zeg dat de drie getallen uit E1.7 hetzelfde zijn als /24.
+3. Laat een leerling de regel zeggen: één bit naar links verdubbelt het aantal. Op slide 6 krijgt de streep de naam /22. Zeg dat de drie getallen uit E1.7 hetzelfde zijn als /24. Vraag op het wisbordje: "Is /22 het aantal adressen in het netwerk, ja of nee?" Goed: nee, 22 is het aantal bits (controle 1a).
 
 **Slide 8 en 10.** Bij slide 8 let de klas op 32 min n; laat iemand uitleggen hoe hij bij /20 aan 4 096 kwam. Bij slide 10 let de klas op de gele getallen, de verschillen. Zeg erbij dat de router een nieuwe kop verbinding zet (L1.2) als de bestemming geen buur is.
 
@@ -103,17 +103,21 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
+| 1a | 6 | Is /22 het aantal adressen in het netwerk? (ja of nee) | Nee | 1 | Zeg: 22 is het aantal bits van het begin. Slide 5: de streep schuift |
 | 1 | 9 | Hoeveel adressen heeft een /28? | B (16) | 1 | Rijen van slide 8 hardop: hoeveel bits blijven over? |
 | 2 | 11 | Sam heeft 192.168.5.20/24. Welk adres is een buur? | C (192.168.5.200) | 2 | Slide 10 opnieuw, per getal vergelijken |
 | 3 | 13 | Pakketje voor 10.4.7.2: welke router? | A (R3) | 3 | Slide 12 opnieuw met 10.4.200.9 |
+| 3b | 13 | Is 10.4.0.0/16 de standaardroute? (ja of nee) | Nee | 3 | Zeg: de standaardroute is 0.0.0.0/0, de regel die op alles past |
 | 4 | 14 | 3000 apparaten: welke lengte? | C (/20) | 1 | Tabel van /24 tot /19 op het bord |
 | 5 | 15 | Naar welke router gaat 10.4.9.1? | R3 | 3 | Opdracht 1d klassikaal |
 
 Wat foute antwoorden betekenen:
 
+- Moment 1a, ja: ziet de prefixlengte als het aantal adressen.
 - Moment 1: A (4) is het aantal bits, C (28) is n, D (256) hoort bij /24.
 - Moment 2: A (192.168.6.20) lijkt gelijk, maar het derde getal verschilt. B of D: vergelijkt maar een deel van het netwerkdeel.
 - Moment 3: B (R2) neemt de eerste regel die past. C (R4) vergelijkt het derde getal niet. D (R5) kiest de standaardroute terwijl er een betere is.
+- Moment 3b, ja: denkt dat elke regel met een lange route de standaardroute is.
 - Moment 4: A (/19) past, maar is twee keer zo groot als nodig. B (/21, 2 048) en D (/22, 1 024) zijn te klein.
 - Moment 5: R4 vergelijkt het derde getal niet, R2 kiest de eerste die past, R1 kiest de standaardroute.
 
@@ -180,10 +184,9 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L2.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per tweetal.
 - Computers met Python 3.11 of nieuwer voor opdracht 6; de module `ipaddress` zit in Python zelf.
-- Slide 5, 10 en 12 zijn klikbaar (`Adresbalk`, `Buren`, `Routekiezer` in `components/`); terugklikken werkt. `Buren` en `Routekiezer` rekenen alleen met /8, /16 en /24.
+- Slide 5, 10 en 12 zijn klikbaar; terugklikken werkt. De animaties op slide 10 en 12 rekenen alleen met /8, /16 en /24.
 - De adressen zijn voorbeeldadressen: 192.0.2.x, 198.51.100.x en 203.0.113.x zijn voor documentatie (RFC 5737), 10.x.x.x en 192.168.x.x zijn privéadressen (RFC 1918). De notatie /n heet CIDR (RFC 4632; eerste versie RFC 1519, 1993) (bron: https://www.rfc-editor.org/rfc/rfc4632, geraadpleegd 2026-12-08).
 - Het eerste en het laatste adres van een netwerk zijn niet voor apparaten (bij n kleiner dan 31). Dat komt alleen in opdracht 5d.

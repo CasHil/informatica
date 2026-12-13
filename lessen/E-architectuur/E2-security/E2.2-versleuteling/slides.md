@@ -88,7 +88,7 @@ Hier was de sleutel 7. Je ontsleutelt met dezelfde. Dat heet symmetrische versle
 <!--
 UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de sleutel. Versleutelen is met de sleutel van gewoon naar onleesbaar, ontsleutelen is met dezelfde sleutel terug. Beide kanten gebruiken dezelfde sleutel: dat heet symmetrische versleuteling.
 Iedereen mag weten hoe de methode werkt. Alleen de sleutel moet geheim blijven.
-Bewust nog niet: waarom 25 sleutels te weinig zijn (komt bij slide 9).
+Nog niet: waarom 25 sleutels te weinig zijn (komt bij slide 9).
 -->
 
 ---
@@ -151,7 +151,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: hoe meer mogelijke sleutels, hoe
 Ik reken voor bij 2^56: 7,2 · 10^16 sleutels gedeeld door 10^12 per seconde is ongeveer 72 000 seconden, dat is 20 uur.
 2^128 is ongeveer 3,4 · 10^38 sleutels: 3,4 · 10^26 seconden, ongeveer 10^19 jaar. Het heelal is ongeveer 1,4 · 10^10 jaar oud: de duur is ongeveer 800 miljoen keer zo lang.
 Een computer van nu: DES was in 1998 met speciale hardware in minder dan drie dagen te kraken, daarom gebruiken we nu AES. Eén bit erbij verdubbelt het aantal sleutels.
-Bewust nog niet: hoe AES werkt.
+Nog niet: hoe AES werkt.
 De klas let op hoe de tijd groeit van rij tot rij. Een leerling verklaart waarom 2^128 zo veel langer duurt dan 2^56 (elke bit erbij verdubbelt het aantal sleutels).
 Is er weinig tijd, dan laat ik deze slide vervallen. Het werkblad bevat de rekenopdracht (opdracht 6), die dan voor iedereen huiswerk is.
 -->
@@ -201,7 +201,7 @@ Klik 2: "Noor stopt haar bericht in een kistje en klikt het slot dicht. Nu kan z
 Klik 3: "Het kistje reist. De meeluisteraar ziet het kistje, maar hij heeft Sams sleutel niet."
 Klik 4: "Sam gebruikt zijn sleutel. Alleen Sam kan het open maken."
 De klas let bij elke klik op wat de meeluisteraar ziet. Een leerling verklaart waarom het open slot de meeluisteraar niets oplevert.
-Bewust nog niet: hoe zo'n slot in een computer werkt (twee getallen die bij elkaar horen). Slide 19 laat vwo iets anders zien: een andere manier om zonder geheim kanaal een sleutel af te spreken.
+Nog niet: hoe zo'n slot in een computer werkt (twee getallen die bij elkaar horen). Slide 19 laat vwo iets anders zien: een andere manier om zonder geheim kanaal een sleutel af te spreken.
 -->
 
 ---
@@ -298,7 +298,7 @@ Werkblad opdracht 1. Sleutel 5, 3 en 4.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:33 tot 0:37). Ik doe: "Ontsleutelen is terug schuiven. R min 5 is M, T min 5 is O ... " Antwoord MORGEN. Hardop: "Ik schuif terug, want de sleutel is met vooruit schuiven gemaakt."
-Wij doen: GEHEIM wordt JHKHLP. De klas zegt de letters en ik schrijf ze op.
+Wij doen: GEHEIM wordt JHKHLP. De klas zegt de letters en ik schrijf ze op. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet (CONTROLE 6): de leerlingen schrijven de eerste twee woorden op het wisbordje en houden het tegelijk omhoog. Antwoord: KOM NAAR (DE KANTINE).
 Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter mis. Heeft minder dan 80% het goed, dan doe ik nog één woord op het bord voordat het zelfstandig werken begint.
 -->

@@ -12,7 +12,7 @@
 | **Volgende les** | geen: dit is de laatste les van het thema User experience |
 | **Voorkennis** | de schudtest, de toevalskans en "aangetoond of niet aangetoond" (O2.4); `random.shuffle` verandert de lijst zelf (D1.21); de drie soorten effect denken, doen en voelen (UX1.2); het Fitrun-voorbeeld (UX1.6) |
 
-**Voor de les.** Deze les is alleen voor vwo en rust op twee lessen. Uit O2.4 kent de klas de schudtest op nullen en enen, de toevalskans, de grens van 5% en de zinnen "aangetoond" en "niet aangetoond"; zonder O2.4 werkt deze les niet. Uit UX1.6 kent de klas Fitrun: een proefweek die stil een abonnement wordt, en het eerlijke herontwerp met een melding op dag 6. Was UX1.6 er niet, zeg dan bij slide 3 in één zin wat Fitrun is. Zet `schudscores.py` (deze map) en `schudtest.py` (map van O2.4) klaar in de digitale leeromgeving.
+**Voor de les.** Deze les is alleen voor vwo en rust op twee lessen. Uit O2.4 kent de klas de schudtest op nullen en enen, de toevalskans, de grens van 5% en de zinnen "aangetoond" en "niet aangetoond"; zonder O2.4 werkt deze les niet. Uit UX1.6 kent de klas Fitrun: een proefweek die stil een abonnement wordt, en het eerlijke herontwerp met een melding op dag 6. Was UX1.6 er niet, zeg dan bij slide 3 in één zin wat Fitrun is. Zet `schudscores.py` (bij deze les) en `schudtest.py` (van les O2.4) klaar in de digitale leeromgeving.
 
 **Wat nieuw is.** Drie dingen: een maat die past bij het effect (denken, doen, voelen uit UX1.2), een pot met cijfers in plaats van nullen en enen, en een besluit met een hoofdmaat en een tegenmaat. De uitleg van de schudtest zelf herhaal je niet. Gebruik niet de woorden "p-waarde" en "significant".
 
@@ -77,7 +77,7 @@ Stel met een naamstokje een tweede vraag, uit D1.21: "Wat doet `random.shuffle(p
 
 ## Voordoen (hardop denken)
 
-**Slides 11 en 12, 5 minuten.** De code van `schudscores.py`, één klik per stap. Herhaal steeds drie vragen: "Wat is het echte verschil? Wat doet toeval? Hoe vaak is toeval zo groot?"
+**Slides 11 en 12, 5 minuten.** De code van `schudscores.py`, één klik per stap. Loop de code regel voor regel na en zeg de waarden hardop. Herhaal steeds drie vragen: "Wat is het echte verschil? Wat doet toeval? Hoe vaak is toeval zo groot?"
 
 | Klik | Wat je zegt |
 | --- | --- |
@@ -98,6 +98,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Voelen mensen zich eerlijk behandeld? Welke maat? | C (cijfer 1 tot 5 op "eerlijk behandeld") | 1 | Slide 7 opnieuw: "Welk effect meet dit?" |
 | 2 | 10 | Wat doet de computer per ronde met de pot? | A (schudden, twee groepen, sommen vergelijken) | 2 | Zet slide 9 naast slide 9 van O2.4 |
 | 3 | 14 | Hoofdmaat beter, tegenmaat slechter. Wat doe je? | B (eerst wegen) | 3 | Slide 13, klik 1 en 3, opnieuw |
+| 3b | 14 | Abonnee na dag 8: is dat de hoofdmaat van Fitrun? (ja of nee) | Nee (dat is de snelle maat) | 3 | Slide 13, klik 1 en 2: welke maat meet het echte doel? |
+| 3c | 14 | Het cijfer na 30 dagen: is dat de tegenmaat? (ja of nee) | Ja | 3 | Slide 13, klik 3: wat mag niet slechter worden? |
 | 4 | 15 | Conclusie bij Dommel in één zin | Niet aangetoond, met het getal | 2 | Het reservevoorbeeld hieronder |
 
 Wat een fout antwoord betekent:
@@ -105,6 +107,7 @@ Wat een fout antwoord betekent:
 - Moment 1, A, B of D: leest een gevoel uit gedrag. Vraag: "Kun je uit een klik zien hoe iemand zich voelt?"
 - Moment 2, B of D: blijft bij nullen en enen. C: kiest de uitkomst vooraf.
 - Moment 3, A of D: laat één maat alleen beslissen. C: denkt dat meer rondes de uitslag veranderen.
+- Moment 3b, ja: de leerling kiest de maat die het eerst klaar is. 3c, nee: de leerling haalt tegenmaat en snelle maat door elkaar.
 - Moment 4, "gelijk", "15% kans dat B beter is" of "bewezen". Lees twee zinnen zonder naam voor en laat de klas het verschil horen.
 
 **Slide 15, 7 minuten: werkblad opdracht 2.**
@@ -170,8 +173,8 @@ Deze les is alleen voor vwo; havo verantwoordt ontwerpkeuzes met de test van UX2
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- `schudscores.py` (deze map) en `schudtest.py` (map van O2.4) in de digitale leeromgeving; overtypen kost ongeveer 4 minuten. Python 3.11 of nieuwer.
+- `schudscores.py` (bij deze les) en `schudtest.py` (van les O2.4) in de digitale leeromgeving; overtypen kost ongeveer 4 minuten. Python 3.11 of nieuwer.
 - Een computer per leerling vanaf 0:34, wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 4 (`Maten`) en slide 13 (`Besluit`) hangen alleen aan het kliknummer; bedien ze in het venster dat de klas ziet.
+- Slide 4 en 13 zijn animaties: elke klik is één stap. Bedien ze in het venster dat de klas ziet.
 - **Getallen:** de toevalskansen zijn exact uitgerekend (opdracht 2: 0,154 en 3a: 0,0109 met alle 184.756 indelingen; dag 60: 0,220 en dag 8: 0,00002 met de hypergeometrische verdeling) en gecontroleerd met 100.000 rondes. Een run van 1000 rondes wijkt ongeveer 0,01 af. De kans op minstens één vals alarm bij 20 maten is 1 min 0,95 tot de macht 20, ongeveer 0,64.
-- **Bronnen:** "hoofdmaat" en "tegenmaat" zijn leerlingtaal; in het vak heten ze vaak "primaire maat" en "guardrail metric" (bron: Kohavi, Tang en Xu, Trustworthy Online Controlled Experiments (Cambridge University Press, 2020), hfst. 21, https://cambridge.org/core/product/identifier/9781108653985%23CN-BP-21/type/BOOK_PART, geraadpleegd 2026-12-08). Tussentijds kijken bij een lopende test blijft buiten de les; daar is geen bron bij gezocht.
+- **Bronnen:** "hoofdmaat" en "tegenmaat" zijn leerlingtaal; in het vak heten ze vaak "primaire maat" en "guardrail metric" (bron: Kohavi, Tang en Xu, Trustworthy Online Controlled Experiments (Cambridge University Press, 2020), hfst. 21, https://cambridge.org/core/product/identifier/9781108653985%23CN-BP-21/type/BOOK_PART, geraadpleegd 2026-12-08). Tussentijds kijken bij een lopende test blijft buiten de les.

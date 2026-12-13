@@ -33,6 +33,8 @@ Uitkomst met de kantinegegevens van de slides: Sam kaas, Noor hummus, Sam ham, D
 
 **b.** Vier. Een pad met n tabellen heeft n min 1 `JOIN`s.
 
+**c.** `SELECT leerlingen.naam, broodjes.broodje, bestellingen.datum`. De `FROM` en de `JOIN`s blijven gelijk: de datum staat al in `bestellingen`. Veelgemaakte fout: een extra `JOIN` toevoegen.
+
 Veelgemaakte fouten:
 
 - `FROM leerlingen` als begin. Dat kan ook, maar het is niet het midden van het pad. Zeg: "Klopt. Kijk welke kolommen er in de `ON` komen."

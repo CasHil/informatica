@@ -103,13 +103,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | In 40 documenten staat Eva Lind, je past er 39 aan: wat is het gevolg? | C (één persoon heeft twee namen) | 1 en 2 | Slide 4 terug: wat gebeurt er als je er één mist? |
+| 1b | 9 | Mondeling: Eva Lind staat één keer in de tabel `auteurs`. Is dat een kopie, ja of nee? | Nee | 2 | Slide 4: in de tabel pas je één plek aan |
+| 1c | 9 | Mondeling: twee personen heten allebei Eva Lind. Is dat een tegenspraak, ja of nee? | Nee (een tegenspraak gaat over hetzelfde gegeven op twee plekken) | 2 | Slide 8: "Is dat dezelfde persoon?" |
 | 2 | 11 | Hoeveel van elk product per maand: welke vorm past het eerst? | A (tabel) | 1 | Slide 10 terug, de tabel voorlezen met de vraag erbij |
 | 3 | 13 | Waarom is "via via via" lastig in een tabel? | D (elke stap is een extra koppeling) | 1 | Slide 12 opnieuw: "Wat verandert er links?" |
 | 4 | 16 | Graaf, tabel of document bij drie situaties | G, T, D | 3 | Slide 14 terug, de drie vragen bij de foute situatie samen |
+| 4b | 16 | Mondeling: is Python een paradigma, ja of nee? En de graaf? | Nee, en ja | 1 | Slide 6: relationeel, document, graaf |
 | 5 | 17 | Abonnementen en betalingen: vorm en één woord als reden | tabel, met "tegenspraak" of "tellen" | 3 | Opdracht 2 samen, vóór het zelfstandig werken |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet elk gegeven als kopie. Moment 1c, ja: de leerling haalt een tegenspraak door elkaar met dezelfde naam. Moment 4b, ja bij Python: de leerling houdt een paradigma voor een programmeertaal.
 - Moment 1, A: denkt dat de computer de tegenspraak ziet. B: denkt dat de database weet dat het dezelfde persoon is. D: ziet niet dat 39 wel goed zijn.
 - Moment 2, B: kijkt naar één product in plaats van alle. C: ziet lijnen die er niet zijn. D: onthoudt "beide kunnen alles" en vergeet de laatste zin van slide 10.
 - Moment 3, A: denkt dat een tabel geen namen kan bewaren; het zoeken is het probleem. B: haalt "één waarde per cel" en "één kolom" door elkaar. C: vergeet dat SQL kan koppelen (C5.4).
@@ -184,7 +188,7 @@ Na de les: vraag 1 goed … %, een punt van de tabel genoemd … %. Vraag 2 goed
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H2.2` vanuit `tooling/projects/informatica`). Slide 4, 5 en 12 hebben een animatie die alleen van het kliknummer afhangt; vooruit, terug en springen geven hetzelfde beeld.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Slide 4, 5 en 12 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Voor opdracht 6 (huiswerk): `afweging.py` uit deze map en Python 3.11 of nieuwer; `sqlite3` zit bij Python. De leerlingen voeren het alleen uit en veranderen `OUD` en `NIEUW`. Er komt geen foutmelding in voor, dus er is geen verschil per versie.

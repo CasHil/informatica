@@ -140,11 +140,13 @@ print(dataverlies(22, 3))
 
 **b.** Leg uit waarom er `% 24` staat.
 
-**c.** Schrijf een `for`-lus die voor elk uur van de storing (0 tot en met 23) het dataverlies bij een back-up om 02:00 print.
+**c.** Pas de aanroepen aan: een back-up om 06:00 en een storing om 02:00 de volgende nacht. Wat is het dataverlies? ........
 
-**d.** Wat is het grootste dataverlies?
+**d.** Schrijf een `for`-lus die voor elk uur van de storing (0 tot en met 23) het dataverlies bij een back-up om 02:00 print.
 
-**e.** (vwo) Pas de functie aan voor een back-up elke `interval` uur, met de eerste om uur `begin`:
+**e.** Wat is het grootste dataverlies?
+
+**f.** (vwo) Pas de functie aan voor een back-up elke `interval` uur, met de eerste om uur `begin`:
 
 ```python
 def dataverlies_elke(interval, begin, storing):
@@ -153,7 +155,7 @@ def dataverlies_elke(interval, begin, storing):
 
 Bereken met een lijst of lus voor elk storingsuur 0 tot en met 23 het grootste en het gemiddelde dataverlies bij interval 24, 6 en 1 (`begin` is 2).
 
-**f.** (vwo) Wat valt je op aan de uitkomsten van e?
+**g.** (vwo) Wat valt je op aan de uitkomsten van f?
 
 ## Opdracht 6: Kies maatregelen binnen een budget (extra)
 

@@ -42,7 +42,7 @@ De doelen komen pas op slide 7: de klas vindt de lagen eerst zelf met de kaartje
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, en de klas noemt bij elke klik de laag.
 
-> **Loopt de les uit?** Laat op slide 11 alleen het spel en het werkgeheugen zien. Laat opdracht 3 (havo) of 5 (vwo) vervallen. Sla controle 2 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 11 alleen het spel en het werkgeheugen zien. Laat opdracht 4 (havo) of 5 (vwo) vervallen. Sla controle 2 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -100,7 +100,7 @@ Zeg erbij: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerk
 | 5 | "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag." |
 | 6 | "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt." |
 
-Vraag vanaf klik 3 steeds: "In welke laag zijn we nu?" Zeg bij klik 2 en 6: "Elke laag praat alleen met de laag onder zich en de laag boven zich." Laat na klik 6 een leerling uitleggen waarom Word nooit rechtstreeks met de chip praat.
+Vraag vanaf klik 3 steeds: "In welke laag zijn we nu?" Zeg bij klik 2 en 6: "Elke laag praat alleen met de laag onder zich en de laag boven zich." Laat na klik 6 een leerling uitleggen waarom Word nooit rechtstreeks met de chip praat. Pas de regel daarna toe op een nieuw geval, op de wisbordjes: "Je speelt een liedje af in Spotify. Welke laag zit tussen Spotify en de luidspreker?" Goed: de logische laag.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -109,41 +109,45 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | In welke laag zit de camera-app? | C (toepassingslaag) | 1 | Nog twee voorbeelden: Spotify, de accu |
+| 1b | 8 | Is Windows een voorbeeld van de fysieke laag? (ja of nee) | Nee | 1 | Vraag: "Kun je Windows aanraken?" Leg Windows naast de processor |
 | 2 | 10 | Welke software praat met de opslagchip? | B (het besturingssysteem) | 2 | Speel slide 9 nog eens; de klas noemt de laag |
+| 2b | 10 | Is WhatsApp een voorbeeld van de logische laag? (ja of nee) | Nee | 1 | Vraag: "Stuurt WhatsApp een onderdeel aan, of gebruikt de klant het?" |
 | 3 | 12 | Een snellere processor: welke laag verandert? | A (de fysieke laag) | 3 | Slide 11: "Wat blijft hetzelfde?" |
-| 4 | 13 | Pinautomaat nummer 5 en 3: welke laag? | Allebei logisch | 1 | Havo: begin opdracht 3 samen; vwo: slide 9 nog eens |
+| 4 | 13 | Pinautomaat nummer 5 en 3: welke laag? | Allebei logisch | 1 | Havo: begin opdracht 4 samen; vwo: slide 9 nog eens |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: de leerling verwart de camera (onderdeel) met de camera-app (programma).
 - Moment 1, B: de leerling rekent alle software tot de logische laag. Vraag: "Werkt de camera-app direct met de camera, of via iets anders?"
+- Moment 1b, ja: de leerling rekent alle onderdelen van de computer tot de fysieke laag, ook software.
 - Moment 2, A: de leerling slaat de logische laag over. Vraag: "Waar ging de vraag naartoe na Word?"
 - Moment 2, C of D: de gebruiker praat alleen met de app; het scherm is een onderdeel, geen software.
+- Moment 2b, ja: de leerling rekent alle software tot de logische laag.
 - Moment 3, D: de leerling denkt dat alles meeverandert. Vraag: "Moet je WhatsApp opnieuw installeren?"
 - Moment 4, F bij nummer 3: de leerling ziet "kaartlezer" en denkt aan het onderdeel.
 
 **Slide 13, 6 minuten: werkblad opdracht 2.** Een pinautomaat in lagen.
 
 1. Doe nummer 1 en 2 voor: "Een toetsenpaneel kan ik aanraken, dus fysiek." "Met het menu werkt de klant zelf: toepassing."
-2. Nummer 3 en 4 samen: de klas zegt de laag, jij schrijft op het bord.
+2. Nummer 3 en 4 samen: de klas zegt de laag, jij schrijft op het bord. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Nummer 5 en 6 alleen. Daarna moment 4 op het wisbordje.
 
 ## Zelfstandig werken
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Kaartjes in een stapel | samen | samen |
 | 2 | Pinautomaat in lagen | samen | samen |
-| 3 | De reis van een foto | in de les | overslaan |
-| 4 | Welke laag verandert? | in de les | in de les |
+| 3 | Welke laag verandert? | in de les | in de les |
+| 4 | De reis van een foto | in de les | overslaan |
 | 5 | Waarom lagen handig zijn | extra | in de les |
 | 6 | Een eigen apparaat in lagen | huiswerk | huiswerk |
 
-Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4).
+Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 4) of "Hoe controleer je dat?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
@@ -186,5 +190,5 @@ Na de les: vraag 2 goed … %, vraag 1 en 3 goed … %. Heeft minder dan 80% vra
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal twaalf kaartjes, geknipt uit het werkblad (reken op vijf minuten knippen).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
-- Slide 5 en 9 hangen aan het kliknummer; terugklikken werkt.
+- Op slide 5 en 9 klik je per stap; terugklikken werkt ook.
 - Bron voor de drie lagen: examenprogramma informatica havo/vwo, subdomein E1 (examenblad.nl, examenjaar 2026), en SLO, Handreiking schoolexamen informatica havo/vwo, subdomein E1, https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/ (geraadpleegd 8 december 2026).

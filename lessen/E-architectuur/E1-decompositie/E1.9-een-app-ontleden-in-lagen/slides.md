@@ -13,7 +13,7 @@ Alles uit E1 in één app
 
 <!--
 Les E1.9, de laatste les van E1. Vorige les: het web, client, server en HTTP (E1.8). Volgende les: wat kan er misgaan (E2.1).
-Klaarleggen: de tien kaartjes uit kaarten.md (één set per tweetal, vooraf geknipt en door elkaar), werkblad E1.9, wisbordjes, briefjes voor het exit-ticket.
+Klaarleggen: de tien kaartjes (één set per tweetal, vooraf geknipt en door elkaar), werkblad E1.9, wisbordjes, briefjes voor het exit-ticket.
 -->
 
 ---
@@ -42,7 +42,7 @@ Was bij vraag 2 van het exit-ticket van E1.8 minder dan 80% goed, dan vraag ik m
 Je tikt op Morgen in de rooster-app. Je werkt in tweetallen met tien kaartjes. Leg ze in de volgorde waarin het gebeurt.
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). Per tweetal één set kaartjes uit kaarten.md, door elkaar, met letters A tot en met J. Ze schrijven de volgorde van letters op een briefje.
+ONTDEKKEN (0:03 tot 0:08). Per tweetal één set kaartjes, door elkaar, met letters A tot en met J. Ze schrijven de volgorde van letters op een briefje.
 Ik zeg geen woord over lagen. Wie klaar is, vergelijkt met een ander tweetal.
 Ik loop rond en luister: waar twijfelen ze? Meestal bij wat er met de pakketjes gebeurt en bij de server. Vragen die helpen: "Wat moet er eerst gebeuren?" "Wie weet wat een rooster is?"
 Goede volgorde: F, C, H, A, J, D, B, I, E, G. Ik verklap niets: de volgende slide laat het zien.
@@ -136,7 +136,7 @@ clicks: 4
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: interactie. Wie praat met wie? De klas voorspelt eerst: "Praat de rooster-app rechtstreeks met de wifi-chip?" De klas let op wie met wie praat. Na klik 2 verklaart een leerling waarom de app de wifi-chip niet zelf bedient.
 Klik 1: "Op de telefoon vraagt elke laag alleen aan de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip. Het antwoord gaat omhoog." Klik 2: "Op de server precies zo."
 Klik 3: "Tussen de twee computers reizen de pakketjes als signalen over kabels en radio, via routers. Een router is zelf ook een computer met lagen; die laten we nu weg." Klik 4: "Toch praat elke laag in gedachten met zijn tegenhanger: de app met het server-programma in HTTP (de laag toepassing uit E1.6), het besturingssysteem met het besturingssysteem in IP-pakketjes (de laag internet). Dat zijn de afspraken van E1.7 en E1.8."
-Bewust niet: meer lagen of namen van protocollen.
+Nog niet: meer lagen of namen van protocollen.
 -->
 
 ---
@@ -169,7 +169,7 @@ clicks: 3
 UITLEG stap 3 (0:22 tot 0:25). Eén nieuw idee: bij een storing vraag je wat nog wel werkt. De klas voorspelt eerst per rij: "Welke laag is het?" Daarna klik ik. De klas let op wat er nog wel werkt. Een leerling verklaart waarom dat de laag aanwijst.
 Rij 1: de andere apps werken, dus het besturingssysteem en de telefoon zijn in orde: het zit in de app. Rij 2: je kunt het aanraken en het is kapot: fysiek. Rij 3: alles deed het, tot de update van het besturingssysteem: logisch.
 Ik redeneer hardop: "Als alle apps stuk zijn, kijk ik onder de apps. Als één app stuk is, kijk ik in die app."
-Bewust niet: storingen op de server of in het netwerk. Dat komt in de controle en op het werkblad.
+Nog niet: storingen op de server of in het netwerk. Dat komt in de controle en op het werkblad.
 -->
 
 ---
@@ -201,7 +201,7 @@ Noor stuurt Sam het bericht Hoi. Werkblad opdracht 1.
 <!--
 BEGELEIDE INOEFENING (0:26 tot 0:33). De ontleedkaart staat leeg op het werkblad: drie lagen, kolommen Telefoon en Server. Onderaan de lijst met onderdelen waaruit ze kiezen.
 Ik doe (1a, 1 minuut): de toepassingslaag van de telefoon. "Wat ziet Noor? Het chatvenster. Die zet ik in de toepassingslaag."
-Wij doen (1b, 2 minuten): in tweetallen de logische en de fysieke laag van de telefoon.
+Wij doen (1b, 2 minuten): in tweetallen de logische en de fysieke laag van de telefoon. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet (1c, 3 minuten): alleen de server, drie lagen. Dan controle 4 op de volgende slide.
 Een bericht van Noor naar Sam gaat via de server: de server bewaart het en stuurt het door naar Sams telefoon. Hoe de server dat precies doet laten we weg.
 -->

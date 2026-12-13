@@ -112,7 +112,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). Bewust na het ontdekken.
+DOELEN (0:14 tot 0:15). Pas na het ontdekken.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: wie een ontwerp beoordeelt of maakt, moet kunnen zeggen welk effect hij bedoelt: begrijpt de gebruiker iets, doet hij iets, of voelt hij iets? Zonder die woorden praat je langs elkaar heen.
 -->
@@ -150,6 +150,7 @@ CONTROLE 2 (0:18 tot 0:20). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed: D, de camera kan het zien. A en C zijn cognitief (snappen, onthouden), B is affectief.
 Kiest iemand A of C, dan vraag ik: "Zit het in je hoofd?" Kiest iemand B, dan vraag ik: "Is opluchting iets wat je doet of voelt?"
 Heeft minder dan 80% het goed, dan laat ik nog drie zinnen op het bord sorteren voordat ik ga voordoen.
+Daarna twee ja/nee-vragen op het wisbordje. "Ik besluit te blijven", is dat doen? Goed is nee: een besluit filmt geen camera, het zit in je hoofd (denken). "Ik vind het stom", is dat voelen? Goed is nee: het is een oordeel, geen gevoel. Zegt iemand ja, dan vraag ik: "Wat voel je dan precies?"
 -->
 
 ---
@@ -209,7 +210,7 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:29). Wij doen. Woordje is een oefenapp.
-Voordat ik klik, schrijft iedereen op het wisbordje één effect van de keuze en de soort, bijvoorbeeld "Denken: ik tel mijn dagen". Daarna gaan de bordjes omhoog. Ik kies twee antwoorden van verschillende soorten.
+Voordat ik klik, schrijft iedereen op het wisbordje één effect van de keuze en de soort, bijvoorbeeld "Denken: ik tel mijn dagen". Als iemand vastzit, vraag ik: "Wat weet je nu al: wat merk je, wat doe je, wat voel je?" Daarna gaan de bordjes omhoog. Ik kies twee antwoorden van verschillende soorten.
 Klik 1, 2 en 3 geven het voorbeeld. De klas let op de zin bij elke soort; een leerling verklaart welk effect uit welk volgt. Het gaat er niet om dat de zin hetzelfde is, maar dat de soort bij de zin past.
 Zet iemand een soort bij de verkeerde zin, dan pas ik de camera-toets toe. Schrijft iemand een oordeel ("leuk"), dan vraag ik: "Wat voel je dan?"
 Heeft minder dan 80% zin en soort goed, dan zet ik nog één melding op het bord ("Je hebt vandaag nog niet geoefend") en noemt de klas drie effecten.
@@ -260,7 +261,7 @@ Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Ti
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Vraag 1 toetst doel 1, vraag 2 doel 2, vraag 3 doel 3.
-Antwoorden in antwoorden.md. Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Wie bij vraag 2 zegt dat het gevoel het gedrag kan sturen, heeft het idee. Is minder dan 80% goed bij vraag 2, dan klik ik aan het begin van de volgende les slide 10 van deze les nog eens door.
+Goed bij 1: denken ("Ik snap dat mijn reeks weg is"), doen ("Ik open de app"), voelen ("Ik schrik"). Goed bij 2: twee effecten van verschillende soort met een verband, bijvoorbeeld "Ik schrik, daardoor open ik de app". Goed bij 3: een keuze zoals een voortgangsbalk of "nog 2 minuten", met "ik verwacht" en de soort (hier doen). Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Wie bij vraag 2 zegt dat het gevoel het gedrag kan sturen, heeft het idee. Is minder dan 80% goed bij vraag 2, dan klik ik aan het begin van de volgende les slide 10 van deze les nog eens door.
 -->
 
 ---

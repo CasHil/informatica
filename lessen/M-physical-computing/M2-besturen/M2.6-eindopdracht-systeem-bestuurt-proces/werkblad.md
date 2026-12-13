@@ -27,7 +27,7 @@ Is mijlpaal 4 nog niet af? Begin daarmee: je docent stelt je een vraag over een 
 
 ## Stap 1: de toets op alle scenario's
 
-Zet `draai_scenarios.py` in de map van je programma. Typ in het terminalvenster `python3 draai_scenarios.py` met de naam van je programma erachter, bijvoorbeeld `python3 draai_scenarios.py kamer.py`. Het script draait scenario 0 (de oefenronde), 1 (een andere dag) en 2 (de storing). Schrijf per eis de uitkomst op.
+Zet `draai_scenarios.py` in de map van je programma. Typ in het terminalvenster `python3 draai_scenarios.py` met de naam van je programma erachter, bijvoorbeeld `python3 draai_scenarios.py kamer.py`. Het script draait scenario 0 (de oefenronde), 1 (een andere dag) en 2 (de storing). Voorspel eerst: welk scenario haalt jouw besturing volgens jou niet, en bij welke eis? Schrijf het hier op: ............................................ Draai dan de toets en schrijf per eis de uitkomst op. Klopte je voorspelling?
 
 | scenario | eis | uitkomst | goed of fout |
 | --- | --- | --- | --- |

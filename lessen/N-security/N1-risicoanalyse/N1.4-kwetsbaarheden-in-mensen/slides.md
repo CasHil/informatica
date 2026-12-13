@@ -94,7 +94,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Bewust na de ontdekking: de klas heeft het effect gezien voordat het een naam krijgt.
+DOELEN (0:10 tot 0:11). Deze komen na de ontdekking: de klas heeft het effect gezien voordat het een naam krijgt.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een risicoanalyse (N1.5) begint bij de vraag hoe groot de kans is. Voor mensen is die kans nooit nul, en hoe groter de groep, hoe groter de kans. Wie dat snapt, bouwt systemen die een fout opvangen in plaats van er niet op te rekenen.
 Doel 1 controleer ik op slide 9, doel 2 op slide 12, doel 3 op slide 14 en 15.
@@ -140,7 +140,7 @@ UITLEG stap 1, de som (0:14 tot 0:16). Eerst laat ik de klas voorspellen: "Wat k
 De kans dat niemand klikt: 0,95 keer zichzelf, zoveel keer als er mensen zijn (D1.4: machtsverheffen met **).
 Rij 1: 0.95 ** 10 = 0,5987. Rij 2: één min dat is 0,4013, dus 40,1%: dezelfde 40% als op de balk. Rij 3: 99,4%.
 Waarom "één min": minstens één klikt is het tegenovergestelde van niemand klikt.
-Bewust niet: waarom de kansen mogen worden vermenigvuldigd (onafhankelijk). Dat komt bij vwo (opdracht 4c en 4d).
+Niet in deze les: waarom de kansen mogen worden vermenigvuldigd (onafhankelijk). Dat komt bij vwo (opdracht 4c en 4d).
 Verbinding: de balk van slide 7 en deze rijen zijn twee weergaven van dezelfde kans. Ik loop de code regel voor regel na en zeg de waarden hardop: "0.95 tot de macht 10 is 0,5987."
 -->
 
@@ -156,6 +156,7 @@ clicks: 1
 CONTROLE 2 (0:16 tot 0:17). Doel 1. De bordjes gaan tegelijk omhoog.
 0,9 ** 10 = 0,349 (niemand), dus 1 min 0,349 = 0,651: 65%.
 Wie A kiest, denkt dat de kans niet groeit met de groep. Wie B kiest, geeft het antwoord op de omgekeerde vraag (niemand maakt een misser). Wie D kiest, ziet dat het groot is maar rekent niet.
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "Elke persoon heeft 5% kans. Is 5% de kans op minstens één misser in een groep van 20? Ja of nee." Goed: nee, 5% geldt voor één persoon. Wie ja zegt, neemt de kans van één persoon voor de kans van de groep: ik wijs de som van slide 8 aan.
 Heeft minder dan 80% het goed, dan reken ik de som op het bord uit, rij voor rij, met 0,9 in plaats van 0,95.
 -->
 
@@ -195,10 +196,10 @@ clicks: 2
 
 <!--
 UITLEG stap 2 (0:19 tot 0:22). Eén nieuw idee: niet elke menselijke fout is hetzelfde. Eerst de namen (klik 0 is al zichtbaar), dan een voorbeeld, dan de oorzaak.
-Klik 1: "Welk voorbeeld bij welke soort?" De klas zegt het voordat ik klik (de voorbeelden staan al onder de juiste kop, ze zijn bewust zo gekozen). Klik 2: de oorzaak.
+Klik 1: "Welk voorbeeld bij welke soort?" De klas zegt het voordat ik klik (de voorbeelden staan al onder de juiste kop). Klik 2: de oorzaak.
 Misleiding is F4.1 (de aanvaller zet druk). Vergissing is nieuw: je wilt het goed doen. Omweg is F4.2 (de veilige weg is te lastig).
 Ik zeg: "Alle drie zijn menselijk. Geen van de drie is dom."
-Bewust niet: binnenstaanders met kwade bedoelingen en hoe een aanvaller iemand overhaalt.
+Niet in deze les: binnenstaanders met kwade bedoelingen en hoe een aanvaller iemand overhaalt.
 -->
 
 ---
@@ -215,6 +216,7 @@ Sam wil sneller de kassa openen.
 CONTROLE 3 (0:22 tot 0:23). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: A, omweg. Sam weet dat het niet mag en doet het toch, omdat de veilige weg (zelf inloggen) te langzaam is.
 Wie B kiest, zoekt een aanvaller: er is niemand die Sam misleidt. Wie C kiest, vindt dat het per ongeluk gebeurde: Sam deed het met opzet, om tijd te winnen.
+CONTROLE 3b, doel 2, mondeling op het wisbordje: "Sam deelt zijn wachtwoord met opzet om tijd te winnen. Is dat een vergissing? Ja of nee." Goed: nee, dat is een omweg. Wie ja zegt, noemt elke fout een vergissing: ik vraag "Wilde Sam het goed doen, of wist hij dat het niet mocht?"
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 2, en lees ik de drie oorzaken hardop voor.
 -->
 
@@ -239,7 +241,7 @@ Klik 2: "Dan de soort. Is er iemand die Daan misleidde? Nee. Deed hij het met op
 Klik 3: "Waarom ging het mis? Het is vrijdag 16:55: haast. En het mailprogramma vult een adres aan dat bijna lijkt op het goede. Dat is een oorzaak in het systeem, niet in Daan."
 Klik 4: "Welke maatregel past bij een vergissing? Een die de fout opvangt: een waarschuwing bij een extern adres, de mail een paar minuten vasthouden zodat je hem kunt terughalen, of een tweede paar ogen bij bijlagen met klantgegevens. Dat laatste is het vierogenprincipe uit F4.2."
 Klik 5: "Wat past niet? Alleen zeggen: let beter op. Terug naar de 100 mensen: ook als Daan één keer op de 1000 mails vergist, blijft er bij genoeg mails een fout. De maatregel moet de fout opvangen, niet verbieden."
-Ik zeg erbij: de bakkerij en de namen zijn bedacht voor de les.
+Ik zeg erbij: de bakkerij en de namen bestaan niet echt.
 -->
 
 ---

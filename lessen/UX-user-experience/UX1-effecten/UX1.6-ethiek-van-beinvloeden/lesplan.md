@@ -103,7 +103,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Welk ontwerp zakt voor toets 1? | C (een aanbiedingsklok die steeds opnieuw begint) | 1 | Slide 4, klik 1 en 2; laat de zin hardop zeggen |
 | 2 | 10 | Sam wil één boek van 18 euro; de balk zegt "nog 32 euro tot gratis verzending". Welke toets zakt? | B (toets 2) | 1 | Slide 9, klik 2; vraag "Wat kwam Sam doen?" |
 | 3 | 12 | Toets 1 en 3 zakken, het doel is goed. Oordeel? | D (manipuleren) | 1 | Slide 11 opnieuw, met de kleine Nee van Dommel |
+| 3b | 12 | Een teller laat je echte aantal dagen zien. Overtuigen of manipuleren? | Overtuigen | 1 | Slide 4, ontwerp 1: de teller werkt ook hardop |
 | 4 | 14 | Eén zin die het doel van Klikkoop houdt en de toetsen laat slagen | Gelijke knoppen of een tekst zonder schaamte | 2 | Opdracht 2c klassikaal op het bord |
+| 4b | 14 | "De pop-up weghalen": is dat een herontwerp van Klikkoop? (ja of nee) | Nee (het doel van de maker valt weg) | 2 | Zeg: "Wat wil Klikkoop dan nog?" en laat de zin opnieuw schrijven |
 | 5 | 16 | Dommel Slot staat standaard aan. Welke toets is het lastigst? | A (toets 2: wie bepaalt wat goed is voor jou?) | 3 | Slide 15; vraag "Wie heeft dat besloten?" |
 
 **Slide 14, 6 minuten.** Dit is opdracht 2. Klikkoop toont bij het weggaan: "Wacht! Wil je 10% korting?", met de knoppen "Ja, geef korting" en "Nee, ik hou niet van korting".
@@ -117,6 +119,8 @@ Wat foute antwoorden betekenen:
 - Moment 1: de leerling kiest iets zichtbaars. Laat de zin hardop zeggen: "Werkt het nog?"
 - Moment 2, A: zichtbaar is nog niet eerlijk. D: "het is gewoon een aanbod"; vraag wat Sam kwam doen. Had Sam toch al 50 euro nodig, dan slaagt de toets.
 - Moment 3, A of C: het doel pleit de methode niet vrij. Vraag: "Zou je dit hardop durven zeggen?"
+- Moment 3b, manipuleren: de leerling denkt dat alle beïnvloeding fout is. Vraag: "Welke toets zakt hier?" (geen enkele).
+- Moment 4b, ja: de leerling denkt dat eerlijk ontwerpen minder doen is. Het doel moet blijven.
 - Moment 4: "haal de pop-up weg" laat het doel vallen, "maak Nee kleiner" laat toets 3 zakken, en een nieuwe truc moet je opnieuw hardop toetsen.
 - Moment 5, B of C: toets 1 en 3 slagen hier juist. D: goede bedoelingen vervangen de toetsen niet.
 
@@ -188,10 +192,10 @@ Alle misconcepties zijn hypotheses uit de praktijk.
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- UX1.6` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md).
+- Het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- `Hardop.vue` (slide 4) en `Toetsen.vue` (slide 13) hangen alleen af van het kliknummer. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
+- Slide 4 en 13 zijn animaties: elke klik is één stap. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Er zijn geen echte merken of personen gebruikt.
 - De drie toetsen zijn een didactisch hulpmiddel, geen erkend model uit de ethiek of de wet. De hardoptoets ligt dicht bij de publiciteitstoets uit de ethiek; die naam noem je niet. Het woord "paternalisme" staat alleen in de notities van slide 15.
 - De lenzen komen uit F3.3. Over wetgeving zegt deze les niets; UX1.4 noemt artikel 25 van de Digital Services Act. Zeg niet als feit hoeveel mensen een vooraf aangevinkt vakje laten staan.

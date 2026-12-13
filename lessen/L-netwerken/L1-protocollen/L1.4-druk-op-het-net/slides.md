@@ -83,6 +83,7 @@ ONTDEKKEN (0:10). De ontdekking in één zin, net door een leerling gezegd. Nu d
 de rij heet wachtrij, het wachten heet vertraging, het weggevallen pakketje heet verlies, en het aantal dat de router per tik kan doorgeven heet capaciteit.
 Echte routers hebben veel grotere rijen en veel hogere snelheden, maar dezelfde regel: te veel aanbod, dan wachten en verlies.
 Wie ping kent: de tijd die ping meet, bestaat voor een groot deel uit wachten in rijen. Dat is vertraging.
+Twee wisbordvragen. Controle 1a: "Pakketje 5 staat in de rij en moet nog wachten. Is dat vertraging of verlies?" Goed is vertraging. Controle 1b: "De router stuurt 2 per tik door en de rij heeft 6 plekken. Is de capaciteit 6, ja of nee?" Goed is nee: de capaciteit is 2 per tik. Wie 6 zegt, haalt capaciteit en plekken in de rij door elkaar.
 -->
 
 ---
@@ -156,6 +157,7 @@ De rij heeft 4 van de 6 plekken bezet. Er komen 5 pakketjes binnen. De router st
 
 <!--
 CONTROLE 2 (0:19 tot 0:21). Wisbordjes, tegelijk omhoog, dan klikken. Goed: D (3). Er is plek voor 2 (6 min 4), dus 5 min 2 is 3 pakketjes weg. Het versturen komt pas daarna: dat telt niet mee voor de ruimte.
+Controle 2b, mondeling op het wisbordje: "Een pakketje valt weg omdat de rij vol is. Staat het nog in de wachtrij, ja of nee?" Goed is nee: het is verlies. Wie ja zegt, ziet weggevallen als nog wachten.
 Wie A kiest, telt het versturen al mee: "er gaan er 2 uit, dus past het". Dan ga ik terug naar de drie vragen: eerst binnen, dan wegvallen.
 Wie B kiest, telt het versturen ook al mee. Wie C kiest, noemt het aantal vrije plekken (2) in plaats van het aantal dat wegvalt. Ik laat ze eerst de plekken tellen en dan pas aftrekken.
 Heeft minder dan 80% het goed, dan doe ik een voorbeeld op het bord met rij 5 van 6 en 4 binnen (plek voor 1, dus 3 weg).

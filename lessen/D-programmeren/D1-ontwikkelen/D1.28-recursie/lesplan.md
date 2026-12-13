@@ -73,7 +73,7 @@ Spreek terwijl de klas schrijft kort de leerlingen die bij het exit-ticket van D
 
 Minder dan 80% goed: teken de twee kaders op het bord en loop regel 7, 5 en 2 na. Zonder de stapel is recursie niet te volgen.
 
-Deze les bouwt op D1.12 (kaders, bladwijzers, de stapel en `aftellen` uit opdracht 5d, die in opdracht 3a terugkomt), op D1.11 (de aanroep wordt vervangen door de waarde die terugkomt) en op de animatie `GeheugenSpoor` uit D1.10 tot en met D1.12.
+Deze les bouwt op D1.12 (kaders, bladwijzers, de stapel en `aftellen` uit opdracht 5d, die in opdracht 3a terugkomt), op D1.11 (de aanroep wordt vervangen door de waarde die terugkomt) en op de animaties met kaders uit D1.10 tot en met D1.12.
 
 ## Uitleg in kleine stappen
 
@@ -96,7 +96,7 @@ Niet in deze les: efficiëntie van recursie (B1.7), verdeel en heers (B1.6), de 
 
 Helpende vragen: "Wat heb je nodig om hoogte 10 te weten?" en "Wie in de rij kon antwoorden zonder te vragen?"
 
-**Verbinding:** op slide 8 zeg je bij elk kader welke leerling uit het spel het is; de animatie is dezelfde `GeheugenSpoor` als in D1.12.
+**Verbinding:** op slide 8 zeg je bij elk kader welke leerling uit het spel het is; de animatie is dezelfde als in D1.12.
 
 ## Voordoen (hardop denken)
 
@@ -133,7 +133,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | `blokjes(4)`: hoeveel kaders op het hoogste punt? | C (4) | 1 | Slide 8, klik 4 tot en met 6; de stapel voor `blokjes(4)` op het bord |
+| 1b | 9 | `plus_kwadraat` roept `kwadraat` aan. Is `plus_kwadraat` een recursieve functie, ja of nee? | Nee | 1 | Zeg: recursief is een functie die zichzelf aanroept |
 | 2 | 12 | `tel(n)` met stap `tel(n + 1)`: wat gebeurt er bij `tel(3)`? | A (een RecursionError) | 2 | `tel(3)` drie kaders ver naspelen: "Kom ik dichter bij 0?" |
+| 2b | 12 | Is `return n + blokjes(n - 1)` het basisgeval, ja of nee? | Nee | 2 | Slide 10: het basisgeval geeft het antwoord meteen |
 | 3 | 14 | Waar past recursie het best bij? | D (mappen met mappen erin) | 3 | Bij elke optie: "Zit er een kleinere versie van hetzelfde ding in?" |
 | 4 | 15 | Opdracht 2e: wat geeft `faculteit(5)`? | 120 | 1 | De tabel van 2d samen afmaken, zelfstandig werken korter |
 
@@ -146,6 +148,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1: A (1) denkt dat de functie zijn eigen kader opnieuw gebruikt en n overschrijft, de belangrijkste misconceptie van de les; B (3) onthoudt slide 8 in plaats van na te spelen; D (10) geeft de uitkomst.
+- Moment 1b, ja: de leerling noemt elke functie die een functie aanroept recursief. Moment 2b, ja: de leerling haalt basisgeval en stap door elkaar.
 - Moment 2: B (3) leest wat de functie had moeten doen; C (0) denkt dat een basisgeval altijd bereikt wordt; D (4) speelt één stap na en stopt.
 - Moment 3: A of C denkt dat recursie hoort bij alles waar je iets opbouwt (dat zijn de recepten van D1.14); B ziet recursie als een ander woord voor herhalen.
 - Moment 4: 15 telt op in plaats van te vermenigvuldigen; 24 is `faculteit(4)`; 20 is alleen 5 keer 4.
@@ -224,5 +227,5 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Vier vellen A4 met de getallen 4, 3, 2 en 1 voor het spel.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5, 6c tot en met 6f en 7d tot en met 7f. Opdracht 1 tot en met 4, 6a, 6b en 7a tot en met 7c zijn op papier.
-- Slide 8 gebruikt de gedeelde `GeheugenSpoor`, slide 3 en 5 het eigen onderdeel `Trap`. Het beeld hangt alleen aan het kliknummer.
+- Slide 3, 5 en 8 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De melding op slide 11 (`RecursionError: maximum recursion depth exceeded`) is die van Python 3.11 en nieuwer (nagelopen met 3.11 tot en met 3.13 en met 3.15). Tot en met 3.10 staat er soms nog iets achter, zoals ` in comparison`, en is de grootste n bij opdracht 5f 998 in plaats van 999. In Thonny kan de grens iets lager uitvallen.

@@ -34,6 +34,10 @@ def kan_besluiten(n, uitgevallen):
 | 2 | | | |
 | 3 | | | |
 
+**f.** Een klasgenoot zet in `meerderheid` alleen `return n // 2`. Pas jouw functie zo aan en draai `meerderheid(4)`.
+
+**g.** Draai nu `proef(4, 2)`. Hoe vaak is de kaart dubbel verkocht? Zet `meerderheid` daarna terug. ........
+
 ## Opdracht 2: zoek uit hoeveel knopen mogen uitvallen
 
 **a.** Schrijf een lus over `n` van 3 tot en met 9 die voor elke `n` de meerderheid print en het grootste aantal knopen dat mag uitvallen. Vul daarmee de tabel in.

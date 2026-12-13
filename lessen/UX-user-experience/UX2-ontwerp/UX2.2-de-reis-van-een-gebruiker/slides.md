@@ -126,6 +126,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
 Goed is B: sluiten en zoeken kun je zien. Wie A kiest, schrijft het gevoel in de rij Doet (ze is geïrriteerd, dat is wat ze voelt). Wie C kiest, haalt wat je ziet en wat ze denkt door elkaar. D is geen rij maar een punt op de lijn.
+Tweede vraag, op het wisbordje: "Een lijst met functies van de app: is dat een reis, ja of nee?" Goed: nee, een reis is het scenario in stappen. Zegt iemand ja, dan vraag ik: "Wat doet de persona in stap 1?"
 Valt het tegen, dan zeg ik de test "Kan een camera het zien?" Doen: ja. Denken en voelen: nee.
 -->
 
@@ -196,6 +197,7 @@ Dalpunt: Noor weet niet wat een framenummer is.
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is D: het pakt de oorzaak aan en heeft een meetteken (aantal tikken). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer terwijl Noor al niet wilde lezen; dat is moeilijk te meten.
+Tweede vraag, op het wisbordje: "'Ze vindt het fijner': is dat een meetteken, ja of nee?" Goed: nee, want je kunt het niet zien of tellen. Zegt iemand ja, dan vraag ik: "Wat zie je in de test?"
 Valt het tegen, dan lopen we slide 11 klik 1 tot en met 3 samen na en vraag ik bij A, B en C: "Wat zie je in de test als dit werkt?"
 -->
 
@@ -213,7 +215,7 @@ Ik doe (2 minuten): stap 1 op het bord. Hardop: "Doet: bekijkt de broek, hij pas
 Wij doen (2 minuten): stap 2. Ik vraag de klas per rij wat erin moet en schrijf op wat ik hoor.
 Jij doet (2 minuten): stap 3 alleen. Dan CONTROLE 4. Iedereen schrijft op het wisbordje alleen het cijfer van stap 3 en één woord voor het gevoel, en houdt het bordje omhoog. Goed: cijfer 2 en een woord als gefrustreerd of geërgerd (hij moet zijn bestelnummer zoeken in een mail van drie weken terug).
 Foute antwoorden: een cijfer van 4 of 5 betekent dat de leerling het gevoel haalt uit wat Daan doet (hij vult maar iets in) in plaats van uit wat hij denkt. Een woord als "formulier" is geen gevoel: dan vraag ik "en hoe voelt hij dat?"
-Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klassikaal (stap 5: Daan wacht en weet niet of het gelukt is; zie antwoorden).
+Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klassikaal (stap 5, cijfer 1: Daan wacht en weet niet of het pakket is aangekomen).
 Ik ga pas door als ongeveer 80% stap 3 goed heeft.
 -->
 

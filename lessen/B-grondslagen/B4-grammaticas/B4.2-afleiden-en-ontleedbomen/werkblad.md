@@ -143,7 +143,9 @@ print(ast.dump(ast.parse("3*2+4", mode="eval"), indent=2))
 
 Welk stuk hangt het diepst? Klopt dat met je boom uit opdracht 1? ..................
 
-**b.** Typ `4**5` en `*4+5` elk apart in de shell. Wat gebeurt er? ..................
+**b.** Wat verwacht je dat er gebeurt als je `4**5` en `*4+5` elk apart in de shell typt? Typ ze daarna en schrijf op wat er gebeurt.
+
+Verwachting: ..................  Uitkomst: ..................
 
 **c.** `4**5` hoort niet bij de Rekentaal. Wat zegt dat over de taal van Python?
 

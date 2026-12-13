@@ -244,6 +244,7 @@ Schrijf de letter op je wisbordje.
 <!--
 CONTROLE 3 (0:26 tot 0:27), doel 3. Goed: B. De tegenmaat is er om dit moment te herkennen: een winst op het doel die iets anders stukmaakt.
 Fout A of D: de leerling laat de uitkomst van de snelle maat winnen (dat was A bij Fitrun op dag 8). Fout C: de leerling denkt dat meer rondes de uitslag veranderen; de rondes verkleinen alleen de spreiding.
+Twee korte vragen erachteraan, ja of nee, op het wisbordje: "Abonnee na dag 8: is dat de hoofdmaat van Fitrun?" Goed: nee, dat is de snelle maat. "Het cijfer na 30 dagen: is dat de tegenmaat?" Goed: ja. Bij een fout antwoord vraag ik: "Welke maat meet het echte doel, en wat mag niet slechter worden?"
 Heeft minder dan 80% het goed, dan doe ik slide 13 klik 1 en 3 opnieuw en stel ik de vraag "wat mag niet slechter worden?"
 -->
 
@@ -318,5 +319,5 @@ layout: end
 Je kiest hem vóór je test
 
 <!--
-AFSLUITING (0:50). Eén slot: je kiest hoofdmaat en tegenmaat voordat je test, niet erna. Verdieping: opdracht 5 gaat hierover (kies je erna, dan vind je altijd wel een winnaar). Ik beloof geen slot in een volgende les.
+AFSLUITING (0:50). Eén slot: je kiest hoofdmaat en tegenmaat voordat je test, niet erna. Verdieping: opdracht 5 gaat hierover (kies je erna, dan vind je altijd wel een winnaar).
 -->

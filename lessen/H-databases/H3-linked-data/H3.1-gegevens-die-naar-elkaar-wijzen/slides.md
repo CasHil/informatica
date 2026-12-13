@@ -119,7 +119,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na de ontdekking.
+DOELEN (0:14 tot 0:15). De doelen komen na de ontdekking.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: het web is vol gegevens in losse bronnen, van scholen, gemeenten en winkels. Met een eigen adres per ding kan een computer ze aan elkaar knopen, zonder dat iemand ze eerst in één tabel stopt.
 -->
@@ -155,6 +155,7 @@ CONTROLE 1 (0:20 tot 0:21). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
 Wie A of B kiest, noemt onderwerp of object. Dan ga ik terug naar slide 8, klik 1, en stellen we samen de drie vragen.
 Wie D kiest, ziet de triple nog als één stuk. Ik laat die leerling de drie delen aanwijzen in de tekening.
 Heeft minder dan 80% het goed, dan laat ik slide 8, klik 1 en 2, nog eens zien en zegt de klas de zinnen.
+Controle 1b, mondeling: "Is leerling12 woontIn een triple, ja of nee?" Goed: nee, want er is geen object. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
 
 ---
@@ -203,6 +204,7 @@ Goed: B. Het adres maakt de koppeling, niet de naam.
 Wie A kiest, zit nog bij de eerste tekening van de les. Dan ga ik terug naar slide 5 (de twee Sams).
 Wie D kiest: bij linked data spreek je juist af, zodat de computer niet hoeft te gokken. Ik zeg erbij dat bronnen die toch verschillende adressen gebruiken, een extra feit nodig hebben dat zegt "dit is hetzelfde ding" (werkblad opdracht 5b, verdieping).
 Heeft minder dan 80% het goed, dan laat ik slide 10, klik 2, nog eens zien: de twee pijlen naar ex:utrecht.
+Controle 3b, mondeling: "Is de tekst Utrecht een adres, ja of nee? En ex:utrecht?" Goed: nee, en ja. Tekst tussen aanhalingstekens is een waarde.
 -->
 
 ---
@@ -225,7 +227,7 @@ Klik 1 (regel 1): "Deze regel zegt: ex: is een afkorting voor het begin van het 
 Ik loop de regels één voor één na en noem hardop welk deel onderwerp, predicaat en object is. Haken leerlingen af, dan teken ik de regel eerst als pijl op het bord.
 Klik 2 (regel 3): "Ik lees van links naar rechts: onderwerp leerling12, predicaat naam, object de waarde Sam. En een punt aan het eind."
 Klik 3 (regel 3 tot 5): "Dingen beginnen met ex:. Waarden staan tussen aanhalingstekens. Elke regel is één pijl uit de tekening."
-De puntkomma als verkorting (verdieping op het werkblad, opdracht 5), andere gegevenstypen dan tekst en andere schrijfwijzen zoals RDF/XML komen er bewust niet bij.
+De puntkomma als verkorting (verdieping op het werkblad, opdracht 5), andere gegevenstypen dan tekst en andere schrijfwijzen zoals RDF/XML komen er niet bij.
 -->
 
 ---

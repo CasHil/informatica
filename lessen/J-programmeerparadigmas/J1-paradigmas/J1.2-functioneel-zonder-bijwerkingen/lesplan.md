@@ -77,7 +77,7 @@ Lieten de briefjes van J1.1 zien dat veel leerlingen een paradigma voor een taal
 
 **Slide 10, 3 minuten.** Zuiver: zelfde invoer, zelfde uitkomst, geen bijwerking. Leg `random()` in één zin uit: het geeft elke keer een ander getal tussen 0 en 1.
 
-**Slide 14, 2 minuten.** Functioneel: een programma van alleen zuivere functies. Koppel het aan J1.1: imperatief verandert de toestand, functioneel maakt nieuwe waarden.
+**Slide 14, 2 minuten.** Functioneel: een programma van alleen zuivere functies. Koppel het aan J1.1: imperatief verandert de toestand, functioneel maakt nieuwe waarden. Stel daarna moment 3b: is `som(kwadrateer(lijst))` functioneel, en een functie die de globale `totaal` ophoogt?
 
 ## Voordoen (hardop denken)
 
@@ -96,7 +96,7 @@ Kan de klas niet zeggen aan welke rij `a` hangt, zet de klik dan terug en laat e
 
 ## Begeleide inoefening en controle van begrip
 
-**Slide 15, 4 minuten.** Ik doe: `met_extra` van slide 12. Wij doen: `voeg_toe`; de klas zegt de regel en jij schrijft hem op. Jij doet: iedereen schrijft moment 4 op papier.
+**Slide 15, 4 minuten.** Ik doe: `met_extra` van slide 12. Wij doen: `voeg_toe`; de klas zegt de regel en jij schrijft hem op. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet: iedereen schrijft moment 4 op papier.
 
 Iedereen antwoordt tegelijk op het wisbordje. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -105,11 +105,13 @@ Iedereen antwoordt tegelijk op het wisbordje. Wacht drie seconden en kies de beu
 | 1 | 9 | Welke functie heeft een bijwerking? | C (`l.append(1)`) | 1 | Slide 4 nog eens: wat gebeurt er met de rij van de aanroeper? |
 | 2 | 11 | Zuiver of niet, vijf functies | Z N N Z N | 2 | Vraag per functie: zelfde invoer, zelfde uitkomst? Verandert er iets buiten? |
 | 3 | 13 | Wat print `print(cijfers)` na `sorted(cijfers)`? | D (`[3, 1, 2]`) | 2 en 3 | Slide 12: `sorted` maakt een nieuwe lijst, net als `+` |
+| 3b | 14 | Is een programma van `som(kwadrateer(lijst))` functioneel? En een functie die de globale `totaal` ophoogt? (ja of nee) | Ja, nee | 1 | Herhaal: functioneel is alleen zuivere functies; een globale variabele veranderen is een bijwerking |
 | 4 | 15 | Schrijf `voeg_toe` zuiver | `return lijst + [naam]` | 3 | Doe slide 12 samen, met `voeg_toe` in plaats van `met_extra` |
 
 - Moment 1, B (`l + [1]`): denkt dat `+` de lijst verandert. A of D: vraag "Wat verandert er buiten de functie?"
 - Moment 2: `print(x)` als Z: er verandert niets in het geheugen, maar het scherm staat buiten de functie. `random()` als Z: er verandert niets, maar dezelfde aanroep geeft een andere uitkomst.
 - Moment 3, A: denkt dat `sorted` de lijst zelf sorteert. B (`None`): verwart `sorted` met `sort()`.
+- Moment 3b, ja bij de tweede: de leerling ziet een bijwerking niet als de functie niets print. Vraag: "Wat verandert er buiten de functie?"
 - Moment 4: `lijst.append(naam)` met `return lijst` verandert de oude lijst nog steeds. Laat de aanroeper `print(a)` doen.
 
 ## Zelfstandig werken
@@ -158,7 +160,7 @@ Is minder dan 80% goed bij vraag 2, begin J1.3 dan met één extra functie om zu
 | --- | --- | --- | --- | --- |
 | Bijwerking | bijwerking | Alles wat een functie doet buiten zijn `return` | `lijst.append(5)` op een meegegeven lijst | `return x + 1` |
 | Zuivere functie | zuivere functie | Zelfde invoer, zelfde uitkomst, geen bijwerking | `sorted(lijst)` | `random()` |
-| Functioneel | functioneel | Een programma van alleen zuivere functies | `som(kwadrateer(lijst))` | Een lus die `totaal` steeds verandert |
+| Functioneel | functioneel | Een programma van alleen zuivere functies | `som(kwadrateer(lijst))` | Een functie die de globale `totaal` ophoogt |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
@@ -170,8 +172,7 @@ Is minder dan 80% goed bij vraag 2, begin J1.3 dan met één extra functie om zu
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) en [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 3.
-- Slide 4 en 12 gebruiken het onderdeel `DeelLijst` en werken met klikken; bedien ze in het venster dat de klas ziet.
+- Slide 4 en 12 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

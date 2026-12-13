@@ -49,11 +49,11 @@ utrecht, houten en zeist liggen in provincieUtrecht. zwolle ligt in overijssel.
 
 ## Opdracht 1: schrijf patronen
 
-Schrijf de patronen op die bij de vraag horen. Zet een `?` voor wat je zoekt. Vraag a doe je samen met je docent.
+Schrijf de patronen op die bij de vraag horen. Zet een `?` voor wat je zoekt. Vraag a staat er al, en vraag b doe je samen met je docent.
 
 **a.** Welke clubs liggen in Houten? `?club ex:ligtIn ex:houten .`
 
-**b.** Wie speelt bij een club in Houten?
+**b.** Voeg een patroon toe aan a, zodat je ook ziet wie bij een club in Houten speelt.
 
 .........................................................................................................
 

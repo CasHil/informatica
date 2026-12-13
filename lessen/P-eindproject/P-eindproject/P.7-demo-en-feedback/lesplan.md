@@ -12,7 +12,7 @@
 | **Volgende les** | P.8 Bouwronde 3: verwerken wat de demo opleverde |
 | **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met acceptatiecriteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
 
-**Mijlpaal 7: demo en feedback** ([beoordeling eindproject, P.1](../P.1-een-kans-zien/antwoorden.md#de-mijlpalen-per-les)). De groep geeft een demo bij een andere groep (en bij de echte gebruiker als die er is) en maakt een feedbacklijst met last, werk, drie tot vijf keuzes en minstens één opmerking die blijft liggen. Dat is bewijs voor onderdeel 6 (gebruikerstest en feedback, samen) en onderdeel 8 (samenwerken, alleen). Na deze les vullen de leerlingen ook de eerste beoordeling van hun groepsgenoten in (werkblad opdracht 6).
+**Mijlpaal 7: demo en feedback.** De groep geeft een demo bij een andere groep (en bij de echte gebruiker als die er is) en maakt een feedbacklijst met last, werk, drie tot vijf keuzes en minstens één opmerking die blijft liggen. Dat is bewijs voor onderdeel 6 (gebruikerstest en feedback, samen) en onderdeel 8 (samenwerken, alleen). Na deze les vullen de leerlingen ook de eerste beoordeling van hun groepsgenoten in (werkblad opdracht 6).
 
 **Wat de groep nodig heeft:** een gedeelde versie waarin minstens de eerste moet-eis werkt (mijlpaal 5), en de opdrachtkaart (huiswerk van P.6, werkblad opdracht 1). Werkt alleen de kern, dan vervalt opdracht 2 op de kaart.
 
@@ -121,14 +121,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welke notitie kan de maker gebruiken? | B | 2 | Terug naar slide 8; zeg per optie welk deel ontbreekt |
+| 1b | 9 | Dewi vraagt: "15 wat?" Is dat een haakmoment? (ja of nee) | Ja | 2 | Vraag: "Twijfelt ze, doet ze iets verkeerds of heeft ze hulp nodig?" |
+| 1c | 9 | Een fout in de code die de gebruiker niet merkt. Is dat een haakmoment? (ja of nee) | Nee | 2 | Zeg: een haakmoment zie je aan de gebruiker, niet aan de code |
 | 2 | 10 | Dewi zit vast bij het menu. Wat doe je? | D (wachten, vragen) | 1 | Terug naar slide 7 |
+| 2b | 10 | "Open de bestellijst." Is dat een goede opdracht op de kaart? (ja of nee) | Nee | 1 | Zeg: een opdrachtkaart zegt wat Dewi wil, niet waar ze klikt |
 | 3 | 15 | De knop heet q. Waar hoort dit? | C (als er tijd is) | 3 | Terug naar slide 14; twee opmerkingen van de klas samen indelen |
+| 3b | 15 | Dewi zegt "15 wat?" en gaat dan door. Is de last 3? (ja of nee) | Nee (last 2, werk klein) | 3 | Vraag: "Kon ze de hoofdtaak doen?" Ja, dus geen 3 |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: legt de fout bij Dewi, zonder waar en voorstel. C: een oordeel. D: alleen een voorstel, en te groot.
+- Moment 1b, nee: de leerling ziet een vraag van de gebruiker niet als haken. Moment 1c, ja: hij zoekt de fout in de code, niet bij de gebruiker.
 - Moment 2, A, B of C: helpt te vroeg. Dan slaagt de gebruiker dankzij de maker en zie je niet wat er mis is.
+- Moment 2b, ja: de leerling beschrijft het scherm in plaats van de taak van de gebruiker.
 - Moment 3, A: overschat de last ("Kon Dewi haar taak doen?"). B of D: overschat het werk; een knoptekst veranderen kost twee minuten.
+- Moment 3b, ja: de leerling noemt elke ergernis last 3.
 
 **Slides 11 tot 13, 17 minuten: de demoronde.** Maak de paren groepen vooraf. Bij een oneven aantal laat één groep aan twee groepen zien (4 minuten bedienen per groep), of je kijkt zelf mee. Per ronde:
 
@@ -148,6 +155,8 @@ Bedienen doet de echte gebruiker als die er is. Anders bedient een leerling van 
 Ging de demo niet door, omdat er geen werkend product was? Teken dan niet af. De groep doet de demo in de eerste minuten van P.8.
 
 ## Zelfstandig werken
+
+**Wij doen, slide 15 naar 16.** Deel samen één opmerking van de klas in: "Dewi zegt '15 wat?' en gaat door." De klas zegt last en werk op wisbordjes. Help met een vraag: "Kan Dewi de hoofdtaak nog doen?" Goed: last 2, werk klein.
 
 **Slide 16, 13 minuten.** Begin pas als controle 3 goed ging. De eerste twee minuten werkt iedereen zonder hulp; jij loopt alleen rond.
 
@@ -226,4 +235,4 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 - Per groep een computer met het product. Werkt het product niet, gebruik dan de gedeelde versie van mijlpaal 5.
 - Een lijst met de echte gebruiker van elke groep, en of die er is (op school of via een beeldverbinding). Zeg vooraf tegen de groepen wie er bedient.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de vraag bij het aftekenen.
-- Slide 4 (`DemoLogboek`) en slide 14 (`Prioriteer`) hangen alleen aan het kliknummer.
+- Slide 4 en 14 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

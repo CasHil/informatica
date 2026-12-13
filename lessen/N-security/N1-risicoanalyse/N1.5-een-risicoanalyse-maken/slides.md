@@ -107,7 +107,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). Bewust na de ontdekking: de klas heeft zelf gemerkt dat de volgorde van hun stemmen niet overal klopt.
+DOELEN (0:14 tot 0:15). Deze komen na de ontdekking: de klas heeft zelf gemerkt dat de volgorde van hun stemmen niet overal klopt.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: een club of bedrijf heeft nooit geld voor alles. Een risicoanalyse laat zien wat je eerst aanpakt, en waarom, zodat het geen gokken is. Dit is wat een adviseur doet voor een organisatie.
 Doel 1 controleer ik op slide 10, doel 2 op slide 12 en 15, doel 3 op slide 14 en in het exit-ticket.
@@ -152,7 +152,7 @@ clicks: 4
 UITLEG stap 1, de som (0:17 tot 0:19). Eerst laat ik de klas voorspellen: "Wat komt er uit?" Dan klik ik.
 Rij 1: 3 maal 3 is 9. Rij 2: 2 maal 3 is 6. Rij 3 en 4: allebei 3, maar het zijn verschillende risico's: een kleine kans met een groot gevolg (C, de back-up) en een grote kans met een klein gevolg (F, het wifi-wachtwoord). Hetzelfde getal, andere aanpak (zie slide 13).
 De klassen (laag, midden, hoog) zijn een afspraak: 1 en 2 laag, 3 en 4 midden, 6 en 9 hoog (5, 7 en 8 komen niet voor met 1, 2 en 3).
-Bewust niet: kans als percentage. Dat komt bij vwo (opdracht 5).
+Niet in deze les: kans als percentage. Dat komt bij vwo (opdracht 5).
 De klas let op rij 3 en 4: hetzelfde getal. Een leerling verklaart waarom het toch verschillende risico's zijn.
 -->
 
@@ -168,6 +168,7 @@ clicks: 1
 CONTROLE 2 (0:19 tot 0:20). Doel 1. De bordjes gaan tegelijk omhoog.
 2 maal 3 is 6, hoog (B van de zwemclub, de laptop).
 Wie A kiest (5), telt op in plaats van vermenigvuldigen. Wie C kiest (8), maakt van 2 en 3 iets met 2 tot de macht 3: verwart machtsverheffen met maal. Wie D kiest (9), pakt het hoogste getal van de schaal en vermenigvuldigt het met zichzelf.
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "Is het risico kans plus gevolg? Ja of nee." Goed: nee, kans maal gevolg. Wie ja zegt, telt op: ik laat kans 2 en gevolg 3 zien, dat is 6 en geen 5.
 Heeft minder dan 80% het goed, dan laat ik de matrix van slide 5 zien bij klik 3 en wijs ik het getal in het vakje aan.
 -->
 
@@ -206,6 +207,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:25 tot 0:26). Doel 2 (scores verdedigen). De bordjes gaan tegelijk omhoog.
 Goed: D, de reden hoort bij de vraag "hoe vaak". Wie A kiest, geeft een reden voor gevolg 3 (verwart de twee vragen). Wie B kiest, geeft juist een reden voor kans 1. Wie C kiest, noemt een kostenreden: de kosten komen later, bij de keuze van de maatregel.
+CONTROLE 3b en 3c, doel 2, mondeling op het wisbordje: "Een nepbericht kost veel geld als het lukt, maar komt één keer in tien jaar voor. Is dat kans 3? Ja of nee." Goed: nee, kans 1: het gaat over hoe vaak. En: "De maatregel kost 500 euro. Is dat het gevolg? Ja of nee." Goed: nee, gevolg is hoe erg het is als het gebeurt.
 Heeft minder dan 80% het goed, dan zet ik de twee vragen op het bord: "Hoe vaak?" voor kans en "Hoe erg?" voor gevolg, met één voorbeeld bij elk.
 -->
 
@@ -221,7 +223,7 @@ clicks: 4
 UITLEG stap 2 (0:26 tot 0:29). Eén nieuw idee: er zijn vier keuzes, en verkleinen is er maar één van. Bij elke klik laat ik de klas eerst voorspellen: "Welk risico hoort hierbij?"
 Klik 1: verkleinen, bijvoorbeeld een back-up voor risico C. Verkleinen kost altijd iets (N1.2: een maatregel kan een andere eigenschap schaden). Klik 2: vermijden, bijvoorbeeld geen ledenlijst op losse laptops (risico B). Klik 3: overdragen, bijvoorbeeld een verzekering. Klik 4: accepteren, bijvoorbeeld het wedstrijdschema (risico D): de schade is klein, de maatregel zou meer kosten.
 Ik zeg: "Accepteren is geen vergeten, maar een keuze met een reden. Je schrijft hem op."
-Bewust nog niet: welke maatregelen precies (dat is N2).
+Nog niet in deze les: welke maatregelen precies (dat is N2).
 -->
 
 ---

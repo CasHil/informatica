@@ -55,7 +55,7 @@ Waar je op let:
 
 ## Opdracht 2 en 3: bugkaart en reparatie
 
-**Opdracht 2** (T1) en **opdracht 3** (T1).
+**Opdracht 2** (T1) en **opdracht 3** (T1). Bij opdracht 2 is de voorspelling goed als de leerling de test van een randgeval of een eis zonder code als rood noemt. In het voorbeeld is dat de test van Finn bij M1; de tests van M2 en M3 bestaan nog niet.
 
 Een goede bugkaart voor het voorbeeld:
 

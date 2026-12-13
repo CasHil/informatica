@@ -82,6 +82,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:10). De ontdekking in één zin: een vraag in gewone woorden is nog geen vraag voor een database. Je maakt hem eerst precies: wat tel of toon je, en waarvan?
+CONTROLE 0 op het wisbordje: "Is 'Welke film is het populairst?' een precieze vraag, ja of nee?" Goed: nee, de vraag zegt niet wat je telt. Wie ja zegt, denkt dat één vraag één goed antwoord heeft. Vraag: "Wat tel je dan, en uit welke tabel?"
 -->
 
 ---
@@ -103,7 +104,7 @@ DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de klas heeft het zelf
 Waarom dit ertoe doet: dit is wat het examenprogramma bij C5 vraagt: een informatiebehoefte vertalen in een zoekopdracht. In het echt komt een vraag nooit als query binnen.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket en het inleverblad op terug.
 Doel 3 heeft twee kanten: controleren, en zeggen wie het antwoord waarvoor gebruikt (C1: het doel van de gegevensverwerking).
-Bewust niet: HAVING, subqueries en LIKE. Wie het mist, krijgt het in een keuzethema (G, H).
+Niet in deze les: HAVING, subqueries en LIKE. Wie het mist, krijgt het in een keuzethema (G, H).
 -->
 
 ---
@@ -139,7 +140,7 @@ Daarna altijd: klopt het?
 <!--
 UITLEG stap 1 (0:13 tot 0:14). Eén nieuw idee: een vaste volgorde van vragen. Dit is geen nieuwe SQL: elke vraag hoort bij onderdelen die ze al kennen.
 "Waar staat het?" is de lastige: de gegevens zitten vaak in meer dan één tabel. Dan loop je langs de verwijzingen, zoals op de vorige slide.
-Bewust niet: alles in één keer goed krijgen. Je mag de vragen in elke volgorde stellen; ze helpen je om niets te vergeten.
+Niet nodig: alles in één keer goed krijgen. Je mag de vragen in elke volgorde stellen; ze helpen je om niets te vergeten.
 -->
 
 ---
@@ -178,6 +179,7 @@ Goed: B. Er is geen verwijzing van kaartjes naar films: je loopt via voorstellin
 Wie A kiest, ziet een directe verbinding die niet bestaat: terug naar de tabel met "verwijst naar" op slide 7.
 Wie C of D kiest, kijkt naar tabellen die niet op de route liggen. Vraag: "Waar staat de titel? Waar het kaartje?"
 Minder dan 80% goed: nog één route op het bord: van een kaartje naar de zaal.
+CONTROLE 1b op het wisbordje: "Is 'het ziet er goed uit' een controle, ja of nee?" Goed: nee, een controle is een tweede weg naar hetzelfde antwoord, zoals een som die moet kloppen. Wie ja zegt, denkt dat een query die werkt ook klopt.
 -->
 
 ---
@@ -196,6 +198,7 @@ Goed: C. "Per woonplaats" betekent: één rij per woonplaats, dus daarop groepee
 Wie A kiest, zet het getal bij GROUP BY: dat is wat je wilt weten, niet waar je op groepeert.
 Wie B of D kiest, groepeert op iets wat voor elke klant anders is: dan krijg je één rij per klant en staat er overal 1.
 Minder dan 80% goed: het woord "per" onderstrepen in de vraag: het woord na "per" is de kolom bij GROUP BY.
+CONTROLE 2b op het wisbordje: "Is 'om het te weten' een doel van een vraag, ja of nee?" Goed: nee, een doel zegt wie het antwoord gebruikt en waarvoor: terugvinden of samenvatten. Wie ja zegt, denkt dat het doel er niet toe doet.
 -->
 
 ---
@@ -211,7 +214,7 @@ Datum, tijd en zaal van elke voorstelling van Pixelpret.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:22 tot 0:28). Werkblad vraag 1.1, 2.1 en 2.2. Laat de computers nu starten: map met vraag.py en filmhuis.sql, zie Materiaal.
 1.1 ik doe (1 minuut): films langer dan twee uur. Ik stel de vier vragen hardop en schrijf de query op het bord.
-2.1 wij doen (2 minuten): hoeveel voorstellingen heeft elke zaal? De klas zegt de regels voor; het resultaat staat in antwoorden.md (Blauw 30, Groen 6, Rood 20).
+2.1 wij doen (2 minuten): hoeveel voorstellingen heeft elke zaal? Help wie twijfelt met een vraag: "Wat weet je nu al?" De klas zegt de regels voor; het resultaat is Blauw 30, Groen 6, Rood 20.
 2.2 jij doet (2 minuten): alleen, op papier of op de computer. Dan wisbordjes: hoeveel rijen? Dan klikken.
 Goed: B (9). Pixelpret heeft negen voorstellingen. Wie 3 zegt, telt de zalen; wie 12 zegt, de films; wie 56, alle voorstellingen: de WHERE ontbreekt.
 Minder dan 80% goed: 2.2 samen op het bord opbouwen met de vier vragen voor de klas losgaat.

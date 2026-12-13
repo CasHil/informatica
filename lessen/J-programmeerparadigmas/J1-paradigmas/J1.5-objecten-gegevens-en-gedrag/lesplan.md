@@ -77,7 +77,7 @@ Ronde 2: je mag alleen iets tegen de eigenaar roepen. "Noor, stort 30." Noor sch
 
 **Slide 11, 3 minuten.** Laat eerst voorspellen wat regel 13 en 14 printen. "`noor.opnemen(50)`: self is de kaart van Noor. Is 50 groter dan 20? Ja, dus `return False`, en er verandert niets." "`noor.opnemen(15)`: 15 is niet groter dan 20, dus het saldo wordt 5 en het object zegt True." Het programma buiten de klasse weet niet hoe `opnemen` beslist; het vraagt het alleen.
 
-**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: gegevens en methode zitten samen in één klasse. Klik 2: je vraagt het object iets, en het object beheert zijn eigen gegevens.
+**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: gegevens en methode zitten samen in één klasse. Klik 2: je vraagt het object iets, en het object beheert zijn eigen gegevens. Vraag dan: "Waar zie je beide kenmerken in de klasse `Boek` van opdracht 1?" Goed: `titel` en `uitgeleend` zijn de gegevens, `uitlenen` is het gedrag, en ze zitten in één klasse.
 
 Zeg er eerlijk bij dat Python dit niet afdwingt: `noor.saldo = -30` kun je gewoon typen; het is een afspraak. Koppel het aan J1.2: `opnemen` verandert de kaart, dus het heeft een bijwerking.
 
@@ -115,7 +115,7 @@ Weet de klas niet meer aan welke kaart `self` hangt, zet de klik dan terug en la
 **Slide 14, 5 minuten.** Werkblad opdracht 1, de klasse `Boek`.
 
 - Ik doe 1a: "De titel komt van buiten, dus `self.titel = titel`. Een nieuw boek is niet uitgeleend: `self.uitgeleend = False`."
-- Wij doen 1b in tweetallen: is het boek al uitgeleend, `return False`; anders `self.uitgeleend = True` en `return True`.
+- Wij doen 1b in tweetallen: is het boek al uitgeleend, `return False`; anders `self.uitgeleend = True` en `return True`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - Jij doet 1c: voorspel op het wisbordje wat `print(b.uitlenen(), b.uitlenen())` geeft.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
@@ -123,12 +123,16 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke regel maakt een rekening voor Yara met saldo 50? | A (`yara = Rekening("Yara", 50)`) | 1 | Slide 7, klik 2 tot en met 6 nog eens; laat iedereen de regel voor Daan met saldo 0 schrijven |
+| 1b | 8 | Is `sam` de klasse? (ja of nee) | Nee, `sam` is een object; de klasse is `Rekening` | 1 | Slide 7, klik 1 en 2: de mal en de kaart apart |
 | 2 | 10 | Python voert `noor.storten(10)` uit. Wat is `self`? | C (het object van noor) | 1 | Slide 9, klik 4 en 5; laat een leerling met een geel plakbriefje "self" naar de goede kaart lopen |
+| 2b | 10 | Is `len(lijst)` een methode? (ja of nee) | Nee, er staat geen object voor de punt en er is geen `self` | 1 | Slide 9, klik 4: een methode heeft een object voor de punt |
 | 3 | 12 | Twee rekeningen en `noor.opnemen(15)`: wat zijn `sam.saldo` en `noor.saldo`? | D (100 en 5) | 1 | Slide 11 nog eens en teken de twee kaarten op het bord |
 | 4 | 14 | Werkblad 1c: wat print `print(b.uitlenen(), b.uitlenen())`? | `True False` | 1 en 2 | Maak 1b samen af en kort het zelfstandig werken in |
 
 - Moment 1, B: telt `self` mee als argument. C: roept `__init__` zelf aan. D: ziet een object nog als dictionary.
+- Moment 1b, ja: de leerling haalt klasse en object door elkaar.
 - Moment 2, A: haalt mal en kaart door elkaar. B: onthield wat net gebeurde. D: denkt dat de haakjes bepalen wat `self` is.
+- Moment 2b, ja: de leerling noemt elke functie een methode.
 - Moment 3, A (85 en 5): denkt dat `self` alle rekeningen is. B: haalt 15 van Sam af. C: ziet niet dat de opname lukte.
 - Moment 4, `False False`: ziet niet dat `uitgeleend` na de eerste keer True is. `True True`: leest de `if` niet.
 
@@ -198,10 +202,9 @@ Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één ext
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.5` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, gele plakbriefjes.
 - Drie kaarten met een naam en een saldo (Sam 100, Noor 20, Daan 0) en een stift, voor het spel op slide 3.
 - Computers met Python, bijvoorbeeld met Thonny, voor opdracht 4, 6 en 7. De rest is op papier.
 - De foutmeldingen in opdracht 3 zijn die van Python 3.11 en nieuwer. Tot en met 3.10 staat bij de eerste `local variable 'saldo' referenced before assignment`; tot en met 3.9 staat bij de tweede `Rekening.` er niet voor.
-- Slide 4 (`Berichten`) en slide 7, 9 en 11 (`ObjectSpoor`) hangen alleen aan het kliknummer: vooruit, terug en springen geven hetzelfde beeld.
+- Slide 4, 7, 9 en 11 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

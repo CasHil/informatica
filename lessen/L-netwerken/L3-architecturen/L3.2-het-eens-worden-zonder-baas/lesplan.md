@@ -14,7 +14,7 @@
 
 **Waar deze les op voortbouwt.** L3.1 liet zien dat één computer met alles een zwakke schakel is; in opdracht 4d van L3.1 kreeg vwo al de vraag welke van twee kopieën klopt. Deze les geeft een derde regel: laat de meerderheid beslissen. Nieuw is het woord **knoop**: een computer in de groep die samen één lijst bewaart.
 
-Noem in één zin: in het echt merk je uitval doordat een bevestiging uitblijft (L1.3), knoop 3 in de kaartverkoop is traag omdat zijn antwoord in een rij staat (L1.4), en een onthouden DNS-antwoord is een kopie die kan verouderen (L2.2, bij opdracht 6). Bewust weg: hoe knopen berichten sturen, Paxos en Raft, verloren berichten en blockchain. Havo slaat deze les over en gaat van L3.1 naar L4.1.
+Noem in één zin: in het echt merk je uitval doordat een bevestiging uitblijft (L1.3), knoop 3 in de kaartverkoop is traag omdat zijn antwoord in een rij staat (L1.4), en een onthouden DNS-antwoord is een kopie die kan verouderen (L2.2, bij opdracht 6). Niet in deze les: hoe knopen berichten sturen, Paxos en Raft, verloren berichten en blockchain. Havo slaat deze les over en gaat van L3.1 naar L4.1.
 
 ## Leerdoelen
 
@@ -94,13 +94,19 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Eén server met de hele lijst valt uit. Wat is hij? | C (zwakke schakel) | voorkennis | Slide 6 van L3.1 |
+| 1a | 6 | Sam bekijkt de kaartverkoop op zijn telefoon. Is zijn telefoon een knoop? (ja of nee) | Nee | 1 | Zeg: een knoop bewaart een kopie van de lijst; Sam vraagt alleen |
 | 2 | 8 | 9 knopen: hoeveel ja's is een meerderheid? | B (5) | 2 | Slide 7 opnieuw, met 7 en 8 erbij |
+| 2b | 8 | Is 2 van 4 knopen een meerderheid? (ja of nee) | Nee | 2 | Slide 7: een meerderheid is meer dan de helft, dus 3 |
 | 3 | 10 | Waarom kunnen Sam en Noor niet allebei winnen? | D (hun meerderheden delen een knoop die één keer ja zegt) | 1 | Slide 9, klik 3 en 4 opnieuw |
+| 3b | 10 | Een baas beslist voor alle vijf knopen. Is dat consensus? (ja of nee) | Nee | 1 | Zeg: consensus is het eens worden zonder baas |
 | 4 | 12 | 6 knopen: hoeveel mogen er uitvallen? | A (2) | 2, 3 | Slide 11: tel de knopen na elke klik |
 | 5 | 15 | Hoeveel procent dubbel verkocht bij drempel 2, en bij drempel 3? | ongeveer 63% en 0% | 1 | Slide 4, klik 4 en 5 |
 
 Wat foute antwoorden betekenen:
 
+- Moment 1a, ja: ziet elke computer in het verhaal als knoop.
+- Moment 2b, ja: ziet precies de helft als meerderheid.
+- Moment 3b, ja: haalt consensus en besluiten door elkaar.
 - Moment 2: A (4) rondt de helft af zonder plus 1. C (6) neemt twee derde. D (9) laat iedereen ja zeggen: veilig, maar één uitvaller legt alles stil.
 - Moment 3: A (een van de twee is sneller) en B (er is maar één kaart) kloppen, maar verklaren niets. C (knopen mogen niet liegen): hier liegt geen knoop.
 - Moment 4: B (3) is precies de helft, niet meer. C (4) is de meerderheid zelf: vraag hoeveel er dan nog werken. D (1) is te voorzichtig.
@@ -168,10 +174,9 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L3.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - In `materiaal/`: [consensus.py](materiaal/consensus.py) (de simulaties `proef` en `pat_kans`, niet aanpassen) en [knopen.py](materiaal/knopen.py) (het beginbestand). Zet ze per leerling in dezelfde map; Python 3.11 of nieuwer.
 - Papier voor de puzzel op slide 5, wisbordjes en stiften, briefjes voor het exit-ticket.
 - De simulaties gebruiken een vast zaad (`zaad=1`) en 10000 runs, dus iedereen krijgt dezelfde getallen als het antwoordenblad.
 - Achtergrond: het idee van een meerderheid (quorum) zit in Paxos (Lamport) en Raft (Ongaro en Ousterhout). Raft laat knopen een willekeurige tijd wachten voor ze zich kandidaat stellen; dat is opdracht 5e. Het model laat verloren en vertraagde berichten weg.
-- Slide 4, 9 en 11 zijn klikbaar (`Kaartverkoop`, `Overlap`, `Uitval`); terugklikken werkt.
+- Slide 4, 9 en 11 zijn klikbaar; terugklikken werkt.

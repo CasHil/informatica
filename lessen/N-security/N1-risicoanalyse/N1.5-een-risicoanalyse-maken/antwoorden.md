@@ -113,7 +113,11 @@ E 6 hoog
 F 3 midden
 ```
 
-**b.** (T2)
+**b.** (T1) `zorg["kans"]` is 3, het getal bij de sleutel `"kans"` van de eerste dictionary (zorg A). `risico(zorg)` geeft 3 × 3 = 9. Veelgemaakt: 3 + 3 = 6.
+
+**c.** (T1) De regel van C wordt `C 9 hoog` in plaats van `C 3 midden`: 3 × 3 = 9 en 9 is minstens 6. De andere regels blijven gelijk.
+
+**d.** (T2)
 
 ```python
 hoogste = zorgen[0]
@@ -125,7 +129,7 @@ print(hoogste["letter"])
 
 Uitvoer: `A`. Bij `>=` in plaats van `>` zou het laatste van gelijke waarden winnen; hier is A het enige met 9, dus het maakt niet uit.
 
-**c.** (T2)
+**e.** (T2)
 
 ```python
 hoog = []
@@ -137,7 +141,7 @@ print(hoog)
 
 Uitvoer: `['A', 'B', 'E']`.
 
-**d.** (T2) Eigen werk; de volgorde moet kloppen met de cijfers die de leerling opgaf.
+**f.** (T2) Eigen werk; de volgorde moet kloppen met de cijfers die de leerling opgaf.
 
 ## Exit-ticket
 

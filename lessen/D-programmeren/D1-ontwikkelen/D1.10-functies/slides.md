@@ -150,6 +150,7 @@ Klik 1: "Ik lees def. Ik onthoud: de naam refrein hoort bij dit blok. Rechts zie
 De klas let op wanneer er iets op het scherm komt. Een leerling verklaart waarom refrein nog niets print.
 Klik 2: "Het blok sla ik over. Ik ga verder bij de eerste regel die weer tegen de kantlijn staat. Start."
 CONTROLE 2, wisbordje: "Is refrein() een definitie, ja of nee?" (nee: een definitie begint met def, refrein() is een aanroep).
+CONTROLE 2b, wisbordje: "Drie `print`-regels onder elkaar, zonder `def` erboven. Is dat een functie, ja of nee?" (nee: een functie heeft een naam en begint met def).
 Vraag: "Het refrein is nooit geprint. Wat moet ik doen om het wel te laten printen?" De naam noemen. Dat is de volgende stap.
 Nog niet: iets tussen de haakjes (D1.11), iets teruggeven (D1.11).
 -->
@@ -193,6 +194,7 @@ De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie kla
 Vanaf klik 8 noemt de klas de regelnummers voordat ik klik. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok klaar, terug naar de bladwijzer."
 Benoem: de haakjes horen erbij. Zonder haakjes gebeurt er niets.
 CONTROLE 3, wisbordje: "Roept refrein zonder haakjes de functie aan, ja of nee?" (nee: zonder haakjes gebeurt er niets).
+CONTROLE 3b, wisbordje: "De aanroep staat op regel 6. Is regel 2, de eerste regel van het blok, de bladwijzer, ja of nee?" (nee: de bladwijzer ligt bij de aanroep, regel 6).
 -->
 
 ---

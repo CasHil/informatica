@@ -47,6 +47,10 @@ JOIN ................ ON .............................. = ......................
 
 .........................................................................................................
 
+**c.** Pas de `SELECT` uit a aan, zodat hij ook de datum van de bestelling toont.
+
+.........................................................................................................
+
 ## Het verhaal: Repaircafé De Schroef
 
 Repaircafé De Schroef is elke eerste zaterdag van de maand open in een buurthuis. Bezoekers brengen kapotte spullen mee: een fiets, een lamp, een jas. Het café heeft drie tafels: Fietsen (in de Hal), Elektronica (in Zaal 1) en Kleding (in Zaal 2). Aan elke tafel zitten vrijwilligers. Een vrijwilliger zit altijd aan één tafel.

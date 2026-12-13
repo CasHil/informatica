@@ -12,7 +12,7 @@
 | **Volgende les** | B2.1 Rij of keten |
 | **Voorkennis** | stappen tellen en de verdubbelproef: bij n verdubbelen wordt het werk bij n² vier keer zo groot, bij binair zoeken komt er één stap bij (B1.7); de namen O(n), O(n²) en O(log n) als namen (B1.7); een kleiner algoritme kan een snellere computer verslaan (B1.3); het aantal routes in een ruitenketen verdubbelt per ruit (B1.9, opdracht 5); machten van 2 en 2¹⁰ ongeveer 1000 (wiskunde) |
 
-Deze les valt volgens de voorgestelde volgorde in leerjaar 5 en B1.7 in leerjaar 4: haal de verdubbelproef op slide 2 echt op. B1.9 kondigde aan dat deze les uitrekent hoe snel "alles proberen" groeit; dat is opdracht 6. Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c** en **grens n₀**. Noem exponentieel pas na de ontdekking.
+Deze les valt in leerjaar 5 en B1.7 in leerjaar 4: haal de verdubbelproef op slide 2 echt op. B1.9 kondigde aan dat deze les uitrekent hoe snel "alles proberen" groeit; dat is opdracht 6. Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c** en **grens n₀**. Noem exponentieel pas na de ontdekking.
 
 ## Leerdoelen
 
@@ -108,14 +108,20 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | 2ⁿ: n = 40 kost 18 minuten. Hoe lang n = 42? | A (73 minuten) | 1 | Slide 7, klik 1 en 2 |
+| 1b | 8 | Is n¹⁰ exponentieel? (ja of nee) | Nee | 1 | Herhaal: exponentieel is 2ⁿ, waar n in de macht staat; bij n¹⁰ staat n onderaan |
 | 2 | 10 | Welk algoritme groeit bij grote n het snelst? | B (2ⁿ) | 2 | Slide 9, klik 4: wat gebeurt er na n = 10? |
+| 2b | 10 | Is 2ⁿ polynomiaal? (ja of nee) | Nee | 2 | Herhaal: polynomiaal is een macht van n; bij 2ⁿ staat n in de macht |
 | 3 | 12 | 5n³ + 40n² + 100: welke O-notatie? | D (O(n³)) | 2 | Slide 11, klik 4 |
+| 3b | 12 | Bij n = 10 doet 3n² + 5n + 20 precies 370 stappen. Is 370 de O-notatie? (ja of nee) | Nee | 2 | Herhaal: de O-notatie noemt de groeiklasse, O(n²), geen aantal stappen |
 | 4 | 14 | P: 100n, Q: n². Wanneer heeft Q meer stappen? | A (200) | 3 | Schrijf n = 10, 50, 100, 200 uit op het bord |
 | 5 | 15 | Opdracht 1b: 1024 keer zo snel, tot welke n? | 50 | 1 | Slide 7: de rij 30, 31, 40, 50 |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B (20 minuten): lineair gedacht. C (37): één keer verdubbeld. D (146): te vaak verdubbeld.
+- Moment 1b, ja: de leerling noemt elke snelle groei exponentieel.
+- Moment 2b, ja: de leerling noemt alles met een macht polynomiaal.
+- Moment 3b, ja: de leerling ziet de O-notatie als een aantal stappen bij één n.
 - Moment 2, C (n¹⁰): kijkt naar kleine n. D: laat zich leiden door de factor 5000. A: kiest de grootste constante.
 - Moment 3, A: kiest de term met de grootste factor (40). B (O(n⁵)): telt de machten op. C: kiest de snelste groei die hij kent.
 - Moment 4, B (100): daar zijn ze gelijk. C of D: ziet niet dat Q bij kleine n minder heeft.
@@ -187,5 +193,5 @@ Deze les is alleen voor vwo; de differentiatie zit in de twee routes.
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`rugzak.py`](rugzak.py) voor opdracht 7 (extra), klaargezet in de digitale leeromgeving. De tijden hangen af van de computer: meet vooraf zelf n = 16 en pas 0,09 in opdracht 7a aan als het sterk afwijkt.
-- Slide 3, 4, 7, 9, 11 en 13 hangen alleen van het kliknummer af: vooruit en terug klikken geeft steeds hetzelfde beeld.
+- Slide 3, 4, 7, 9, 11 en 13 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.
 - Bron voor de leeftijd van het heelal (slide 7, opdracht 6d): ongeveer 13,8 miljard jaar, Planck Collaboration (2020), Planck 2018 results. VI. Cosmological parameters, Astronomy & Astrophysics 641, A6, https://doi.org/10.1051/0004-6361/201833910 (geraadpleegd 7 december 2026). 2¹⁰⁰ stappen zijn dan ongeveer 2900 keer de leeftijd van het heelal.

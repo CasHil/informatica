@@ -38,7 +38,7 @@ De doelen komen op slide 7, na het spel met het briefje: de klas bedenkt eerst z
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2, 3 | Ophaalvraag (controle 1), vraag over de time-out, overzicht | Schrijft een letter op |
-| 0:03 | Ontdekken | 4 tot 6 | Het briefje van Sam, daarna `BriefReis` | Bedenkt in tweetallen wat een slecht tussenstation kan |
+| 0:03 | Ontdekken | 4 tot 6 | Het briefje van Sam, daarna de animatie van de reis | Bedenkt in tweetallen wat een slecht tussenstation kan |
 | 0:11 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:12 | Uitleg: passief en actief, controle 2 | 8, 9 | Afluisteren laat geen spoor | Schrijft een letter op |
 | 0:16 | Uitleg: het Van en de tussenman, controle 3 | 10 tot 12 | Van is een bewering | Voorspelt bij elke klik |
@@ -76,8 +76,8 @@ Minder dan 80% goed? Noem de drie eigenschappen van E2.1 met één voorbeeld elk
 **Slide 4 tot en met 6, 8 minuten.** Zeg niets over aanvallen of eigenschappen tot slide 6.
 
 1. **Slide 4, 3 minuten.** "Sam stuurt een briefje naar de bank: maak 10 euro over aan Noor." Teken de route: Sam, wifi, router, router, bank. Tweetallen schrijven op wat een slecht tussenstation met het briefje kan doen.
-2. **Slide 5, 4 minuten.** `BriefReis`: klik 1 lezen, 2 veranderen, 3 vervalsen, 4 tegenhouden. Vraag bij elke klik wie dit had bedacht en welke eigenschap het raakt, voordat het woord verschijnt. Laat iemand uitleggen waarom tegenhouden op verlies lijkt.
-3. **Slide 6.** "Wie onderweg zit, kan lezen, veranderen en tegenhouden." Zet L1.2 ernaast: de router leest alleen de koppen, maar dat is een afspraak, geen slot.
+2. **Slide 5, 4 minuten.** De animatie van de reis: klik 1 lezen, 2 veranderen, 3 vervalsen, 4 tegenhouden. Vraag bij elke klik wie dit had bedacht en welke eigenschap het raakt, voordat het woord verschijnt. Laat iemand uitleggen waarom tegenhouden op verlies lijkt.
+3. **Slide 6.** "Wie onderweg zit, kan lezen, veranderen en tegenhouden." Zet L1.2 ernaast: de router leest alleen de koppen, maar dat is een afspraak, geen slot. Vraag op het wisbordje: "Kan ook de router van de bank zo'n slecht station zijn, ja of nee?" Goed: ja, elk station onderweg (controle 1a).
 
 Bij slide 11 let de klas op wie met wie praat; laat iemand uitleggen waarom Sam en de bank niets merken. Bij slide 13 let de klas op welke stippen wegvallen; laat iemand uitleggen waarom blokkeren bij klik 2 wel helpt en bij klik 3 niet.
 
@@ -101,13 +101,21 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Eén server met alles valt uit: welke eigenschap? | C (beschikbaarheid) | voorkennis | De drie eigenschappen met een voorbeeld |
+| 1a | 6 | Kan ook de router van de bank een slecht station zijn? (ja of nee) | Ja | 1 | Slide 4: de route heeft vijf stations, elk kan lezen en veranderen |
 | 2 | 9 | Welke aanval is actief? | B (een bedrag onderweg veranderen) | 1 | Slide 5, klik 1 en 2: wat merken Sam en de bank? |
+| 2b | 9 | Een bedrag onderweg veranderen: is dat passief? (ja of nee) | Nee | 1 | Slide 8: passief is alleen meelezen, het pakketje blijft ongemoeid |
 | 3 | 12 | Zonder afspraken: wat kan de tussenman? | D (lezen, veranderen en tegenhouden) | 2 | Slide 5 terug; een leerling noemt de drie |
+| 3b | 12 | Een server is traag door drukte. Is dat een tussenman? (ja of nee) | Nee | 2 | Slide 11: een tussenman zit tussen twee partijen en speelt beide kanten |
 | 4 | 14 | Nepverkeer van 1000 adressen: waarom helpt blokkeren niet? | A (je blokkeert ook echte klanten) | 3 | Slide 13, klik 3 |
+| 4b | 14 | Een server valt uit door een stroomstoring. Is dat platleggen? (ja of nee) | Nee | 3 | Slide 13: platleggen is nepverkeer, geen storing |
 | 5 | 16 | Nep-wifi met de naam van het café: wat raakt het? | C (vertrouwelijkheid en integriteit) | 1 | Rij d van opdracht 1 samen, met de vier vragen |
 
 Wat foute antwoorden betekenen:
 
+- Moment 1a, nee: denkt dat alleen de eerste router een risico is.
+- Moment 2b, ja: ziet veranderen als meelezen.
+- Moment 3b, ja: haalt een tussenman en een drukke server door elkaar.
+- Moment 4b, ja: ziet elke uitval als aanval.
 - Moment 2: A of D noemt gericht kijken actief, maar het gaat erom of het pakketje wordt aangeraakt. C: een kopie maken laat het pakketje ongemoeid.
 - Moment 3: A of B ziet maar één van de drie. C denkt aan versleutelen (E2.2); zeg: "Goed idee, dat is volgende les. Maar waar komt de sleutel vandaan als hij tussen jullie zit?"
 - Moment 4: B gaat over de wet, niet over de techniek. C denkt aan één afzender (slide 13, klik 2). D haalt versleutelen erbij.
@@ -144,7 +152,7 @@ Vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3a tot en met 3c "Hoe con
 3. Waarom lijkt een drukke dag op een aanval? (doel 3; goed: de pakketjes zien er hetzelfde uit, alleen de bedoeling verschilt)
 4. Wat snap je nog niet helemaal?
 
-Noteer na de les per vraag het percentage goed. Is minder dan 80% vraag 1 goed, begin L4.2 dan met één minuut `BriefReis`; bij vraag 2 of 3 herhaal je slide 10 of 13.
+Noteer na de les per vraag het percentage goed. Is minder dan 80% vraag 1 goed, begin L4.2 dan met één minuut van de animatie op slide 5; bij vraag 2 of 3 herhaal je slide 10 of 13.
 
 **Slide 19.** "Wat helpt tegen welke aanval?" Dat is L4.2.
 
@@ -177,9 +185,8 @@ Alle misconcepties zijn hypotheses, niet gemeten in de klas.
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- L4.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine voor opdracht 3.
 - Computers met Python voor opdracht 5; de code draait op elke Python 3.
-- Slide 5, 11 en 13 gebruiken `BriefReis`, `Tussenman` en `Overbelasting`; vooruit, terug en springen geven hetzelfde beeld.
+- Slide 5, 11 en 13 zijn animaties; terugklikken werkt.
 - Voor de docent (leerlingen oefenen dit nooit): binnendringen in een computer zonder toestemming is computervredebreuk (artikel 138ab Wetboek van Strafrecht), en de toegang belemmeren met grote hoeveelheden gegevens (DDoS) valt onder artikel 138b. Meer over aanvallen in Nederland staat op ncsc.nl (bron: https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-08).

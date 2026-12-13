@@ -75,7 +75,7 @@ Teken een object als een kaart met een nummer. Een lijst die objecten vasthoudt,
 
 Op papier.
 
-**a.** Samen op het bord: schrijf de methode `totaal_levens` van `Team`. Hij geeft terug hoeveel levens alle spelers van het team samen hebben.
+**a.** Samen op het bord: pas `aantal_levend` aan tot de methode `totaal_levens`. Die geeft terug hoeveel levens alle spelers van het team samen hebben.
 
 ............................................................
 
@@ -83,7 +83,7 @@ Op papier.
 
 ............................................................
 
-**b.** Met je buur: schrijf de methode `raak_iedereen` van `Team`. Hij zorgt dat elke speler van het team één keer geraakt wordt.
+**b.** Met je buur: pas `aantal_levend` aan tot de methode `raak_iedereen`. Die zorgt dat elke speler van het team één keer geraakt wordt.
 
 ............................................................
 

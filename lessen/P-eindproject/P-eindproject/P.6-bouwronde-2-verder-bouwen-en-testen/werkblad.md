@@ -38,15 +38,18 @@ assert logica.percentage(mila) == 80
 
 ## Opdracht 2: voer alle tests uit (groep)
 
-1. Haal op en voer `tests.py` uit.
-2. Vul de kolom Uitslag in: groen (geslaagd) of rood (niet geslaagd).
-3. Maak voor elke rode test een bugkaart (opdracht 3). Een eis zonder code is een taak op het bord, geen bug.
+1. Voorspel welke tests rood worden. Schrijf op welke: ........................................
+2. Haal op en voer `tests.py` uit. Klopte je voorspelling?
+3. Vul de kolom Uitslag in: groen (geslaagd) of rood (niet geslaagd).
+4. Maak voor elke rode test een bugkaart (opdracht 3). Een eis zonder code is een taak op het bord, geen bug.
 
 Welke eisen hadden vóór deze les geen enkele test? ........................................
 
 ## Opdracht 3: schrijf een bugkaart en herstel de bug (alleen)
 
-Vul de bugkaart in voor een rode test:
+> **Zo ziet een bugkaart eruit.** Ik deed: Finn toevoegen en de percentages tonen. Ik verwachtte: "nog geen training" bij Finn. Het gebeurde: het programma stopte met `ZeroDivisionError`. Eigenaar en ronde: Lotte, ronde 2.
+
+Vul de bugkaart in voor een rode test van jullie product:
 
 - Ik deed: ...................................................................................
 - Ik verwachtte: ............................................................................

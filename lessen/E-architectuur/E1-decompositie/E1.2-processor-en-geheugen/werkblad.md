@@ -98,6 +98,10 @@ Zo staat het geheugen aan het begin:
 
 **c.** Welke twee getallen telt de processor op in regel 6? En waarom staat er in B dan nog 9?
 
+**d.** Verander alleen regel 5, zodat er na afloop op adres 5 het getal 6 + 9 + 4 = 19 staat. Schrijf de nieuwe regel 5 op.
+
+.................................................................................................
+
 ## Opdracht 5: twee getallen omwisselen (vwo)
 
 **a.** Op adres 0 staat 3 en op adres 1 staat 8. Schrijf een programma dat de twee getallen omwisselt. Je mag A en B gebruiken.

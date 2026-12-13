@@ -57,7 +57,20 @@ def samenvoegen(links, rechts):
 
 ## Opdracht 3: samenvoegen testen
 
-Typ je functie uit opdracht 2c over op de computer. Zet er deze tests onder:
+**a.** Wat geeft `samenvoegen([2, 6], [1, 3, 9])` terug? Loop de functie uit opdracht 2c na en vul de tabel in. Elke rij is één ronde van de eerste lus.
+
+| ronde | `i` | `j` | vergelijking | gaat erachter |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 0 | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+
+Wat geeft de functie terug? ........................
+
+**b.** Typ je functie uit opdracht 2c over op de computer en print `samenvoegen([2, 6], [1, 3, 9])`. Klopt de uitvoer met je antwoord bij a?
+
+**c.** Zet deze tests onder je functie. Welke van de drie zijn gewone gevallen, en welke is een randgeval?
 
 ```python
 assert samenvoegen([1, 4, 6], [2, 3, 9]) == [1, 2, 3, 4, 6, 9]
@@ -66,13 +79,11 @@ assert samenvoegen([], [2, 5]) == [2, 5]
 print("Alle tests geslaagd")
 ```
 
-**a.** Welke van de drie tests zijn gewone gevallen, en welke is een randgeval?
+**d.** Voer het programma uit. Krijg je een `AssertionError`, zoek dan de fout in je functie.
 
-**b.** Voer het programma uit. Krijg je een `AssertionError`, zoek dan de fout in je functie.
+**e.** Haal de twee lussen onderaan weg en voer de tests opnieuw uit. Bij welke test stopt het programma? Klopt dat met je antwoord bij 2d?
 
-**c.** Schrijf zelf nog twee tests: één waarin `rechts` leeg is, en één met getallen die in allebei de rijen voorkomen (bijvoorbeeld `[2, 2]` en `[2]`).
-
-**d.** Haal de twee lussen onderaan even weg en voer de tests opnieuw uit. Bij welke test stopt het programma? Klopt dat met je antwoord bij 2d?
+**f.** Schrijf zelf nog twee tests: één waarin `rechts` leeg is, en één met getallen die in allebei de rijen voorkomen (bijvoorbeeld `[2, 2]` en `[2]`).
 
 ## Opdracht 4: merge sort met recursie (vwo)
 

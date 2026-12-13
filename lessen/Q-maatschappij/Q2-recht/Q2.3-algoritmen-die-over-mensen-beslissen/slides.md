@@ -117,7 +117,7 @@ Lijn 1: zonder mens, dus ja. Lijn 2: een medewerker die in 3 seconden akkoord kl
 Betekenisvol meebeslissen: de mens heeft de bevoegdheid om af te wijken, de informatie en de tijd. Ik zeg: "Als een mens in de praktijk altijd het systeem volgt, telt hij niet."
 Klik 4: AVG artikel 22, het recht om niet alleen aan een systeem te worden onderworpen als het besluit grote gevolgen heeft (rechtsgevolg of anderszins aanmerkelijk). Uitzonderingen (nodig voor een overeenkomst, toegestaan bij wet, uitdrukkelijke toestemming) komen alleen voor het vwo-werkblad terug; ik zeg ze hardop en zet ze niet op de slide.
 Verdieping (werkblad 1d): ook een score die een mens vrijwel altijd volgt, kan zelf een besluit zijn. Ik zeg de term "in beslissende mate" hier één keer, als samenvatting: het arrest zegt dat een derde "een beslissende rol speelt" (punt 50) en dat het besluit "hoofdzakelijk" van de score afhangt (punt 73). Bron: HvJ EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding).
-Bewust niet: wanneer een gevolg "aanmerkelijk" is (de rechter en de toezichthouder beslissen dat per geval), en de verschillen tussen overheid en bedrijf.
+Komt er niet bij: wanneer een gevolg "aanmerkelijk" is (de rechter en de toezichthouder beslissen dat per geval), en de verschillen tussen overheid en bedrijf.
 -->
 
 ---
@@ -261,6 +261,7 @@ Feit 1: nationaliteit als kenmerk: dat is geen waarborg maar de oorsprong van he
 Feit 2: grote bedragen terugbetalen: C, herstel. Wie ten onrechte getroffen wordt, moet het snel kunnen herstellen.
 Feit 3: geen duidelijke reden: B, uitleg.
 Feit 4: de commissie in 2020; de uitkomst was dat het besluit niet te verdedigen was. Ik noem niet meer dan op de slide staat; bij vragen verwijs ik naar de bron.
+Wie twijfelt, krijgt een vraag: "Wat weet je nu al over deze drie waarborgen?"
 Gevoeligheid: sommige leerlingen of hun ouders kunnen het geval kennen. Ik blijf bij de feiten en bij de waarborgen, niet bij de schuld van personen.
 -->
 

@@ -13,7 +13,7 @@ Practicum in drie lessen. Les 3: de toets en de demo
 
 <!--
 Les M2.6, de laatste van drie practicumlessen en de afsluiting van keuzethema M. Vorige les: de besturing programmeren en testen (M2.5). Er is geen volgende les in dit thema.
-Klaarleggen: werkblad M2.6 (één per leerling) en de werkbladen van M2.4 en M2.5 (ze hebben ze bij zich), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen (mijlpaal 4 en 5), de rubric in de antwoorden.
+Klaarleggen: werkblad M2.6 (één per leerling) en de werkbladen van M2.4 en M2.5 (ze hebben ze bij zich), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen (mijlpaal 4 en 5), de niveaus van de beoordeling uit het lesplan.
 Per tweetal één computer met Python 3.11 of nieuwer, met sim_microbit.py, scenarios.py en draai_scenarios.py (map materiaal van deze les) naast hun programma.
 Beslis vooraf wat er met de demoronde gebeurt: tweetal tegenover tweetal (dit lesplan) of voor de klas, en wanneer het dossier wordt ingeleverd.
 -->
@@ -63,6 +63,7 @@ layout: statement
 
 <!--
 ONTDEKKEN (0:09). De naam voor wat ze net zagen. Robuust: de eisen blijven gehaald als de omstandigheden anders zijn (een andere dag, een storing). Een toets op één dag laat dat niet zien: daarom draait de toets vandaag drie scenario's.
+CONTROLE 0, mondeling. Ik vraag: "De slagboom met RONDE 2000 haalt dag 1 en mist dag 2. Is die robuust?" Goed: nee, want hij mist een andere dag. Zegt iemand ja, dan wijs ik op de 3,9 seconde van dag 2.
 -->
 
 ---
@@ -202,6 +203,7 @@ Wie B kiest, laat het weg: dan is de balans niet eerlijk. Wie C kiest, is vaag: 
 
 <!--
 PRACTICUM (0:19 tot 0:36). Begin pas als controle 1 tot en met 3 goed gingen.
+Eerst doen we één rij van de eindbalans samen, voor de slagboom: S2, scenario 1, 3900 ms, ronde 2000 naar 1500, daarna 2400 ms. Ik vraag: "Welke kolom vul je nu in, en waarom met een getal?" Bij stap 1 voorspelt elk tweetal eerst welk scenario hun besturing niet haalt.
 Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het buurtweetal, dan ik), het werk (ik teken mijlpaal 5 af, de rest is huiswerk) en klaar (het logboek, daarna een tweede proef).
 Ik vraag naar de aanpak: "Hoe weet je dat deze verandering de fout verhielp?" en "Hoe controleer je dat dit getal klopt?".
 Ik loop langs. Eerst de tweetallen die mijlpaal 4 nog moeten afronden: regelvraag aan elke leerling. Dan mijlpaal 5 per tweetal: de toets is gedaan, één fout is verbeterd, de eindbalans is ingevuld.
@@ -221,7 +223,7 @@ Tijdcontrole: om 0:25 heeft elk tweetal de toets gedraaid; om 0:31 is de eindbal
 
 <!--
 DEMORONDE (0:36 tot 0:46). Twee tweetallen samen. Eerst tweetal A laat zijn proef zien (vier minuten), dan tweetal B (vier minuten), twee minuten om te wisselen en de tops en tips op te schrijven.
-Ik loop rond en luister mee. Per demo let ik op: een voorspelling vooraf, een proef die klopt of een goede verklaring als hij niet klopt, en beide partners aan het woord. Zie de antwoorden voor de criteria van onderdeel 8.
+Ik loop rond en luister mee. Per demo let ik op: een voorspelling vooraf, een proef die klopt of een goede verklaring als hij niet klopt, en beide partners aan het woord. Voor onderdeel 8 geldt: een voorspelling met een getal vooraf, draaien en vergelijken, en beide partners aan het woord.
 Een goede top: "Jullie proef liet meteen zien dat de boom bij dicht op elkaar volgende auto's niet te vroeg sluit." Een goede tip: "Bij de storing duurde het even voordat de verwarming uitging; ik had een kortere ronde verwacht." Niet bruikbaar: "leuk gedaan", "kan beter".
 -->
 

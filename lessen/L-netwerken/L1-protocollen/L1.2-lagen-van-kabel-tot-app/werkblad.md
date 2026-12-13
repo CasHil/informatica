@@ -137,15 +137,17 @@ print(p["inhoud"]["inhoud"]["poort_naar"])
 
 .................................................................................................
 
-**b.** Controleer je voorspelling op de computer.
+**b.** Controleer je voorspelling op de computer. Wijs bij elk antwoord dat anders is dan je voorspelling de regel in `inpakken` aan die dat antwoord maakt.
 
-**c.** Schrijf een functie `volgende_sprong(pakketje, van, naar)`. Die geeft een pakketje terug met een nieuwe kop verbinding (`van` en `naar`) en dezelfde inhoud.
+**c.** Pas `inpakken` aan: het pakketje gaat nu naar poort 25 (mail). Print daarna de poort met `print(p["inhoud"]["inhoud"]["poort_naar"])`.
 
-**d.** Test je functie met `q = volgende_sprong(p, "router-thuis", "router-aanbieder")`. Print `q["van"]`, `q["naar"]` en `uitpakken(q)`.
+**d.** Schrijf een functie `volgende_sprong(pakketje, van, naar)`. Die geeft een pakketje terug met een nieuwe kop verbinding (`van` en `naar`) en dezelfde inhoud.
 
-**e.** (vwo) De lijst `route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]` beschrijft de reis. Schrijf een `for`-lus die het pakketje van `inpakken` met `volgende_sprong` langs de route stuurt. Print bij elke sprong de kop verbinding en het adres `aan`.
+**e.** Test je functie met `q = volgende_sprong(p, "router-thuis", "router-aanbieder")`. Print `q["van"]`, `q["naar"]` en `uitpakken(q)`.
 
-**f.** (vwo) Wat valt je op aan het adres `aan`?
+**f.** (vwo) De lijst `route = ["laptop-Sam", "router-thuis", "router-aanbieder", "server"]` beschrijft de reis. Schrijf een `for`-lus die het pakketje van `inpakken` met `volgende_sprong` langs de route stuurt. Print bij elke sprong de kop verbinding en het adres `aan`.
+
+**g.** (vwo) Wat valt je op aan het adres `aan`?
 
 .................................................................................................
 

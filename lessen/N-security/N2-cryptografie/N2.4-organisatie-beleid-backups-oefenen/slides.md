@@ -44,7 +44,7 @@ clicks: 1
 Vier opzetten, vijf rampen. Welke opzet overleeft welke ramp?
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Studio Lente is een fotostudio van één fotograaf, bedacht voor deze les. Alle foto's staan op één laptop. Er zijn vier manieren om dat te beschermen (komt op de volgende slide).
+ONTDEKKEN (0:03 tot 0:05). Studio Lente is een fotostudio van één fotograaf en bestaat niet echt. Alle foto's staan op één laptop. Er zijn vier manieren om dat te beschermen (komt op de volgende slide).
 Het activum zijn de foto's, elke ramp is een bedreiging (N1.1). Ik zeg: "Ik laat zo vier opzetten zien en vijf rampen. Bij elke ramp schrijf je op je wisbordje de nummers van de opzetten die de foto's behouden." Dat is voorspellen. Geen aanval wordt uitgevoerd: het zijn rampen op papier.
 -->
 
@@ -181,6 +181,7 @@ clicks: 1
 CONTROLE 3 (0:19 tot 0:21). Doel 2. De bordjes gaan tegelijk omhoog.
 Goed: B. 16 min 2 is 14 uur.
 Wie A kiest, rekent van 14:00. Wie C kiest, rekent vanaf 00:00. Wie D kiest, neemt de hele dag.
+CONTROLE 3b en 3c, doel 2, mondeling op het wisbordje: "Het systeem ligt 4 uur stil. Is dat het dataverlies? Ja of nee." Goed: nee, dat is de hersteltijd. En: "Je bent 14 uur werk kwijt. Is dat de hersteltijd? Ja of nee." Goed: nee, dat is het dataverlies. Dataverlies is het werk sinds de laatste back-up; hersteltijd is hoe lang het stil ligt.
 Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: back-up om 22:00, storing om 03:00 (dat is 5 uur, over middernacht).
 -->
 
@@ -252,7 +253,7 @@ clicks: 4
 </style>
 
 <!--
-VOORDOEN (0:27 tot 0:30). Eén klik per denkstap, steeds dezelfde vier vragen. Webwinkel Bloem (bedacht voor deze les) is overdag open van 08:00 tot 22:00, gemiddeld 12 bestellingen per uur, ongeveer 30 euro per bestelling. Nu maakt de winkel één back-up per nacht.
+VOORDOEN (0:27 tot 0:30). Eén klik per denkstap, steeds dezelfde vier vragen. Webwinkel Bloem (bestaat niet echt) is overdag open van 08:00 tot 22:00, gemiddeld 12 bestellingen per uur, ongeveer 30 euro per bestelling. Nu maakt de winkel één back-up per nacht.
 Klik 1: "Eerst: wat mag ik kwijt? In het slechtste geval valt het uit vlak voor sluiting. Dan ben ik 14 uur open geweest sinds de back-up: 14 keer 12 is 168 bestellingen. Keer 30 euro: 5040 euro."
 Klik 2: "Hoe lang mag het stil? Elk uur stil is 12 bestellingen, 360 euro. Twee uur is 720 euro. Dat is mijn grens voor de hersteltijd."
 Klik 3: "Wat kost het? Elk uur een back-up kost 50 euro per maand extra, dat is 600 euro per jaar."

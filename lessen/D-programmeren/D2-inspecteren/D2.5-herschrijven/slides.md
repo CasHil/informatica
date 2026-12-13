@@ -168,6 +168,7 @@ Goed is C: een andere naam, op elke plek, en het programma doet hetzelfde. Geen 
 Wie A of D kiest, ziet elke verandering als herschrijven. Vraag: "Moet er een test veranderen?"
 Wie B kiest: het programma doet iets nieuws. Dat is een wens, ook al blijven de oude tests groen.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en bij elke optie samen "verandert er een test?"
+CONTROLE 1b, wisbordje: "De kindergrens gaat van 12 naar 13. Is dat herschrijven, ja of nee?" (nee: het gedrag verandert, dus dat is een wens en een test verandert mee).
 -->
 
 ---
@@ -251,6 +252,7 @@ CONTROLE 2 (0:23 tot 0:25), doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is B: na elke stap alle tests.
 Wie A kiest, wil tempo maken. Gaat het mis, dan weet je niet in welke van de drie regels. Wie C kiest: dan staat de vraag er weer twee keer. Wie D kiest, ziet tests als iets wat in de weg zit: bij herschrijven verander je geen test.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3 en 4, met bij elke klik "groen of rood?"
+CONTROLE 2b, wisbordje: "Je laat drie plekken tegelijk is_kind aanroepen en voert daarna de tests uit. Is dat één stap, ja of nee?" (nee: één plek per stap, daarna alle tests).
 -->
 
 ---
@@ -286,7 +288,7 @@ Vóór klik 1: "Waar zit de fout?" De klas zegt het: in de regel die ik net vera
 Klik 1: "Ik ga niet repareren in iets wat rood is. Ctrl+Z. Alles groen. Nu weet ik weer dat het werkt."
 Klik 2: "Dezelfde stap opnieuw, en beter kijken. p is een hele persoon, is_kind wil een leeftijd."
 Slotzin: "Kleine stappen zijn niet traag. Grote stappen zijn traag: dan zoek je een fout in alles tegelijk."
-Bewust niet: versiebeheer. Terug kan met Ctrl+Z of met de kopie.
+Niet in deze les: versiebeheer. Terug kan met Ctrl+Z of met de kopie.
 -->
 
 ---

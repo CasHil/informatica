@@ -16,7 +16,7 @@
 
 **Het voorbeeldproduct** is de aanwezigheidslijst voor Noor (P.4, P.5). De kern toont Mila 80% en Joep 50%. De ontdekking van vandaag is het randgeval dat P.5 liet liggen: Finn, een nieuwe speler zonder trainingen, waardoor `percentage` door nul deelt.
 
-**Het project.** Mijlpaal 6 is: alle moet-eisen werken en zijn getest, met een eerste regelvraag aan elke leerling ([beoordelingsmodel](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject)). Dat past niet helemaal in deze les. Het afteken-punt hieronder is het deel dat in de les kan; de rest maakt de groep thuis af, en je tekent de mijlpaal af in P.7 zodra een groep klaar is. Stel in deel 2 zoveel regelvragen als lukt.
+**Het project.** Mijlpaal 6 is: alle moet-eisen werken en zijn getest, met een eerste regelvraag aan elke leerling. Dat past niet helemaal in deze les. Het afteken-punt hieronder is het deel dat in de les kan; de rest maakt de groep thuis af, en je tekent de mijlpaal af in P.7 zodra een groep klaar is. Stel in deel 2 zoveel regelvragen als lukt.
 
 ## Leerdoelen
 
@@ -104,14 +104,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2, 3 en 4 pas verder
 | --- | --- | --- | --- | --- | --- |
 | 1 | 4 | Hoeveel criteria hebben een test? Welke wordt rood? | 2; Finn | voorspelling | Klik 3 laat het zien |
 | 2 | 8 | Welke test hoort bij "Finn toont nog geen training"? | C | 1 | Terug naar slide 4, klik 2 |
+| 2b | 8 | "Het scherm is mooi." Is dat een acceptatiecriterium? (ja of nee) | Nee | 1 | Vraag: "Hoe zie je dat het waar is?" Een criterium is te controleren |
+| 2c | 8 | `assert percentage(finn) == percentage(finn)`. Is dat een test? (ja of nee) | Nee | 1 | Vraag: "Waar komt het verwachte antwoord vandaan?" Uit het criterium |
 | 3 | 9 | Je hebt iets hersteld. Wat doe je daarna? | B (alle tests) | 2 | Terug naar slide 7, klik 2 |
 | 4 | 11 | Welke bugmelding is goed? | C | 3 | Vul samen de drie delen in |
+| 4b | 11 | "Percentage is stuk." Is dat een bugkaart? (ja of nee) | Nee | 3 | Vraag: "Wat deed je, wat verwachtte je, wat zag je?" Dat staat er niet |
 
 Wat een fout antwoord betekent:
 
 - Moment 2, A: test het gewone geval. B (`== 0`): bedenkt zelf de uitkomst; het criterium zegt `None`. D: een wens, geen test.
+- Moment 2b, ja: de leerling ziet een smaak als een criterium. Moment 2c, ja: hij laat de code haar eigen antwoord bepalen.
 - Moment 3, A of D: vertrouwt op de reparatie. C: test alleen wat hij herstelde en mist de tweede bug.
 - Moment 4, A of B: geen informatie om mee te beginnen. D: wijst een persoon aan in plaats van gedrag.
+- Moment 4b, ja: de leerling ziet een oordeel als een melding.
+
+**Wij doen, slide 12.** Vul samen de Finn-rij van het voorbeeld op het werkblad in: invoer en verwacht. Help met een vraag: "Wat zegt het criterium?" Daarna vult elke groep de eigen testtabel in (opdracht 1).
 
 **Afteken-punt (groep, rond 0:46).**
 
@@ -128,8 +135,8 @@ Een groep met een rode test, een bugkaart en een eigenaar tekent af; een groep z
 
 | Opdracht | Inhoud | Tijd | Deel |
 | --- | --- | --- | --- |
-| 1 | De testtabel | 5 minuten | 1 |
-| 2 | Alle tests uitvoeren, rood wordt een bugkaart | 4 minuten | 1 |
+| 1 | De testtabel (de Finn-rij doe je samen voor) | 5 minuten | 1 |
+| 2 | Voorspellen en alle tests uitvoeren, rood wordt een bugkaart | 4 minuten | 1 |
 | 3 | Eén rode test herstellen in vijf stappen | 3 minuten | 1 |
 | | Samenvoegen: vastleggen, delen, ophalen, alles uitvoeren (slide 13) | 2 minuten | |
 | 4 | De volgende moet-eis, test eerst | 10 minuten | 2 |
@@ -197,7 +204,7 @@ Slide 16: "Volgende les laten jullie een demo zien aan een andere groep."
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met `tests.py`, de uitvoer en de reparatie in vijf stappen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Het takenbord, de eisenlijst uit P.2 en het delen van versies zoals in P.5.
 - Python 3 op elke computer. De regel met `~~~^^^` onder een fout staat er pas vanaf Python 3.11; de laatste regel is in elke versie gelijk.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

@@ -103,26 +103,31 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Welke sleutel gebruikt Noor om Sam iets te sturen? | C (publieke sleutel van Sam) | voorkennis | Teken het hangslot uit E2.2 |
 | 2 | 10 | Sam krijgt zijn wachtwoord per mail. Wat zegt dat? | A (de site bewaart het wachtwoord zelf) | 1 | Slide 8, klik 3: "Waar haalt de server het wachtwoord vandaan?" |
+| 2b | 10 | Kun je een hash terugrekenen naar het wachtwoord? (ja of nee) | Nee | 1 | Slide 7: versleutelen kan terug, een hash niet |
 | 3 | 12 | Twee keer welkom, met zout. Wat staat er? | B (twee verschillende hashes) | 1 | Slide 11 opnieuw |
+| 3b | 12 | Is zout een tweede wachtwoord dat je moet onthouden? (ja of nee) | Nee | 1 | Slide 11, klik 3: het zout staat gewoon in de database |
 | 4 | 14 | Welk wachtwoord kost de meeste tijd? | D (12 kleine letters) | 2 | Vergelijk 9 kleine letters met 6 tekens uit 94 |
 | 5 | 16 | Een fout in de app toont andermans cijfers. Wat past? | C (een update) | 3 | Lees slide 15, klik 2 hardop |
+| 5b | 16 | Is "nooit je wachtwoord delen" een technische maatregel? (ja of nee) | Nee | 3 | Herhaal: dat is een gewoonte van de gebruiker; een maatregel zit in de techniek |
 | 6 | 19 | Water in de serverruimte: maatregel en laag | back-up, fysieke laag | 3 | Nog een geval: een gestolen laptop |
 
 Wat een fout antwoord betekent:
 
 - Moment 2, B: denkt dat je een hash kunt terugrekenen. C: ziet een hash als versleuteling. D: zout komt pas later.
+- Moment 2b, ja: de leerling ziet een hash als versleuteling. Moment 3b, ja: de leerling denkt dat zout iets is wat de gebruiker kiest.
 - Moment 3, A: denkt aan de situatie zonder zout. C: denkt dat zout de hash vervangt. D: ziet niet dat het zout per gebruiker verschilt.
 - Moment 4, C: denkt dat meer soorten tekens altijd wint. A of B: kijkt niet naar de lengte.
+- Moment 5b, ja: de leerling verwart gewoontes met maatregelen.
 - Moment 5, A: denkt dat een back-up een fout wegneemt. B: denkt dat de fout van buiten komt. D: de fout zit in de app, niet in het inloggen.
 - Moment 6, updates: die helpen niet tegen water. Firewall: pakketjes zijn hier niet het probleem.
 
 **Slide 19, 3 minuten: werkblad opdracht 1.** De klas pakt het huiswerk van E2.1 (opdracht 5) erbij.
 
 1. Doe het eerste geval voor: "Meekijken op open wifi. De zwakke plek: de pakketjes onderweg, logische laag. Maatregel: versleutelen, HTTPS."
-2. Het tweede geval samen: updates (logische laag) en een back-up (fysieke laag). Zeg: "Eén bedreiging, twee maatregelen in twee lagen."
+2. Het tweede geval samen: updates (logische laag) en een back-up (fysieke laag). Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Zeg: "Eén bedreiging, twee maatregelen in twee lagen."
 3. Het derde geval doet iedereen alleen op het wisbordje (moment 6).
 
-Vraag daarna (opdracht 1b): "Welk idee uit je huiswerk past bij een van deze maatregelen?"
+Vraag daarna (opdracht 1b): "Welk idee uit je huiswerk past bij een van deze maatregelen?" Stel ook één mondelinge vraag over de back-up: "Is een update een voorbeeld van een back-up?" (nee: een update dicht een fout, een back-up is een kopie waarmee je herstelt).
 
 ## Zelfstandig werken
 

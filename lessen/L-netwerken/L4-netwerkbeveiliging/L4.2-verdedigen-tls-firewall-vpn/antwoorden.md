@@ -74,13 +74,17 @@ def beslis(pakket, regels):
 
 **a.** (T1) `toelaten` en `blokkeren` (uitvoer gecontroleerd met Python 3).
 
-**b.** (T2) Zie de code hierboven.
+**b.** (T1) `False`. De eerste `if` in `past` geeft dat: de regel noemt `10.0.0.5`, het pakketje komt van `10.0.0.6`, dus `regel["van"] != pakket["van"]`.
 
-**c.** (T2) Elk pakketje geeft `blokkeren`.
+**c.** (T2) Bijvoorbeeld `{"actie": "toelaten", "van": "10.0.0.6", "poort": 22}`. `past` geeft dan `True`.
 
-**d.** (T2) De eerste regel die past, wint: de volgorde is alles. Draai het met de zes pakketjes van slide 4: allemaal blokkeren.
+**d.** (T2) Zie de code hierboven.
 
-**e.** (T2) Boven de laatste regel, bijvoorbeeld op plek 3: `{"actie": "toelaten", "van": "elk", "poort": 25}`. Eronder wordt hij nooit bereikt.
+**e.** (T2) Elk pakketje geeft `blokkeren`.
+
+**f.** (T2) De eerste regel die past, wint: de volgorde is alles. Draai het met de zes pakketjes van slide 4: allemaal blokkeren.
+
+**g.** (T2) Boven de laatste regel, bijvoorbeeld op plek 3: `{"actie": "toelaten", "van": "elk", "poort": 25}`. Eronder wordt hij nooit bereikt.
 
 ## Opdracht 6
 

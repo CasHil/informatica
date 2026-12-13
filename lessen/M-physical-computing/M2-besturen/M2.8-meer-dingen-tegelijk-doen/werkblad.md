@@ -26,7 +26,7 @@ Na rij e heeft het programma even iets anders te doen. Het kijkt pas weer bij `n
 
 ## Opdracht 2: drie programma's vergelijken
 
-**a.** Draai `taken_1_slaap.py`, `taken_2_klok.py` en `taken_3_trage_sensor.py`. Vul de tabel in met wat het rapport zegt.
+**a.** Schrijf eerst op welke van de drie programma's volgens jou de knopdruk van 4105 tot 4200 ms missen: ........ Draai dan `taken_1_slaap.py`, `taken_2_klok.py` en `taken_3_trage_sensor.py`. Vul de tabel in met wat het rapport zegt.
 
 | | taken_1_slaap | taken_2_klok | taken_3_trage_sensor |
 | --- | --- | --- | --- |
@@ -36,13 +36,15 @@ Na rij e heeft het programma even iets anders te doen. Het kijkt pas weer bij `n
 | knop 4105 tot 4200 ms | | | |
 | knop 5207 tot 6400 ms | | | |
 
-**b.** Welke programma's missen de knopdruk van 4105 tot 4200 ms? ........
+**b.** Welke programma's missen de knopdruk van 4105 tot 4200 ms, en klopte je voorspelling? ........
 
 **c.** Leg uit waarom `taken_1_slaap.py` die knopdruk mist. ........
 
 **d.** In `taken_3_trage_sensor.py` blijft de lamp soms 1000 ms in dezelfde stand. Leg uit waardoor. ........
 
 **e.** Beschrijf het belangrijkste verschil in de code tussen `taken_1_slaap.py` en `taken_2_klok.py`. ........
+
+**f.** Zet in `taken_2_klok.py` `KNIPPER` op 250 en draai het programma. Hoe vaak wisselt de lamp nu, en wat zegt het rapport over de knop? ........
 
 ## Opdracht 3: een taak toevoegen (basis)
 

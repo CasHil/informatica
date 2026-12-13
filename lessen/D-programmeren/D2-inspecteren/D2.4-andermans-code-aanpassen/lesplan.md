@@ -128,6 +128,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Wat komt er uit `bon(groep)`? | C (niets, hij print) | 1 | Slide 7, klik 3: zoek samen een `return` in `bon` |
 | 2 | 10 | Een pas geeft 2 euro korting. Welke functie verander je? | A (`prijs`) | 2 | Slide 9: volg samen de aanroep vanaf de bon |
+| 2b | 10 | "Maak de bon mooier." Is dat een wens die je kunt bouwen, ja of nee? | Nee | 2 | Zeg: een wens is pas een eis als je hem kunt testen |
 | 3 | 12 | De nieuwe test klopt, een oude niet meer. Wat doe je? | B (nalopen wat je verandering nog meer raakt) | 3 | Slide 4, klik 2: de nieuwe test klopte, en toch was het fout |
 | 4 | 13 | Na welke regel komen de seniorenregels? En de test voor een senior met pas? | na regel 6 (of 4); `prijs(70, True) == 4` | 2, 3 | Samen `prijs(70, True)` sporen met de regels onderaan |
 
@@ -135,6 +136,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, A of D: ziet tekst op het scherm als iets wat eruit komt (`print` tegenover `return`). B: heeft de kaart niet ingevuld.
 - Moment 2, C: zoekt waar het resultaat te zien is, niet waar het gemaakt wordt. B: denkt dat alles met geld in `totaal` zit. D: verwart wie een pas heeft met wat een pas waard is.
+- Moment 2b, ja: de leerling denkt dat elke wens meteen bouwbaar is, ook als je er geen test voor kunt schrijven.
 - Moment 3, A of D: ziet de oude test als het probleem. C: vindt de nieuwe test genoeg.
 - Moment 4, "na regel 8" of "na regel 10": doet de vorige verandering na. Verwacht 5 bij de senior met pas: de tweede zin van de wens niet gebruikt.
 
@@ -205,5 +207,5 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 - [`zwembad.py`](zwembad.py): zet het klaar waar de leerlingen bestanden ophalen. Laat de leerlingen bij binnenkomst de computer starten en `zwembad.py` openen; daarna gaat het scherm omlaag tot het zelfstandig werken.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3. Zonder computers kan opdracht 2 op papier, en opdracht 3 tot en met 5 ook.
-- Slide 4, 11 en 13 gebruiken `Vangnet` (uit `addon/components/`), slide 7 en 9 `Plattegrond` uit `components/`. Beide hangen alleen aan het kliknummer.
-- De enige foutmelding is een `AssertionError` (antwoorden, opdracht 2e), van Python 3.11 en nieuwer (nagelopen met 3.13 op 6 december 2026). Op 3.10 en ouder ontbreekt de regel met dakjes.
+- Slide 4, 7, 9, 11 en 13 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
+- De enige foutmelding is een `AssertionError` (opdracht 2e), van Python 3.11 en nieuwer (nagelopen met 3.13 op 6 december 2026). Op 3.10 en ouder ontbreekt de regel met dakjes.

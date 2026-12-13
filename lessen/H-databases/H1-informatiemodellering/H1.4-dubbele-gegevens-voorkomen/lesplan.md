@@ -63,7 +63,7 @@ Vraag daarna mondeling, uit C5.4: "Hoe zet je twee tabellen weer samen in een zo
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot en met 6 | Dubbele gegevens geven fouten; knip de lijst in tabellen over één ding | Namen |
-| 1 | 8 | Redundantie geeft drie fouten | Bewust dubbel (opdracht 7) |
+| 1 | 8 | Redundantie geeft drie fouten | Gegevens die met opzet dubbel staan (opdracht 7) |
 | 2 | 10 | Eén waarde per cel | Eerste normaalvorm (opdracht 6) |
 | 3 | 12 | Een kolom hoort bij het ding dat ze beschrijft | Pijlen (opdracht 6) |
 
@@ -110,15 +110,18 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Rij 3 wordt gewist. Wat weet je niet meer? | B (dat Wolk bestaat, en van wie) | 1 | Slide 4, klik 3; dan rij 1 wissen op het bord |
+| 1b | 9 | Mondeling: in `cijfers` staat `leerling_id = 3` bij vier cijfers. Is dat redundantie, ja of nee? | Nee (een verwijzing, het gegeven over de leerling staat één keer) | 1 | Vraag: "Staat hier een gegeven over de leerling, of alleen zijn nummer?" |
 | 2 | 11 | Hoe maak je van "tennis, judo" één waarde per cel? | D (Noor twee rijen) | 3 | Slide 10: "Hoe zoek je iedereen die judo doet?" |
 | 3 | 13 | Welke kolom hoort niet bij de reis? | A (land) | 2 | De test hardop bij alle vier de kolommen |
 | 4 | 16 | Welke tabellen horen bij de concertkaartjes? | C | 3 | Opdracht 3a en 3b klassikaal |
+| 4b | 16 | Mondeling: je haalt de kolom `mentor` uit de uitleenlijst zodat hij niet dubbel staat. Is dat normaliseren, ja of nee? | Nee (je raakt de mentor kwijt; de kolom krijgt een eigen tabel) | 3 | Terug naar slide 6: elke tabel gaat over één soort ding, er gaat niets verloren |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: de leerling denkt dat wissen alleen dat kaartje raakt. C: verwart wat dubbel staat (Zee) met wat één keer staat (Wolk). D: telt kaartjes.
 - Moment 2, A, B of C: het lijstje blijft in de cel staan. Vraag: "Staan er nu twee waarden in één cel?"
 - Moment 3, B of C: de leerling doet de test niet. D: denkt dat de sleutel er niet bij hoort.
+- Moment 1b, ja: de leerling denkt dat elke waarde die vaker voorkomt dubbel is. Moment 4b, ja: de leerling ziet weghalen voor splitsen aan.
 - Moment 4, A: het adres staat nog bij het kaartje. B: concert en datum hangen aan de bezoeker. D: het kaartje verwijst nergens meer naar. Vraag: "Kun je kaart 3 nog teruglezen?"
 
 **Slide 15, 3 minuten: werkblad opdracht 2a tot en met 2d.** De klas zegt de test, jij klikt. Klik 1: de trainer hoort bij de sport. Klik 2: twee tabellen; lees samen inschrijving 5 terug. Zegt een leerling dat Sam nog twee keer staat: "Klopt, en dat mag. In `inschrijvingen` is Sam een verwijzing, geen feit over Sam."
@@ -184,7 +187,6 @@ Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- H1.4` vanuit `tooling/projects/informatica`). De gegevens staan in `bieb.ts`; slide 3, 4, 5, 10, 14 en 15 gebruiken `SplitsSpoor`, dat alleen aan het kliknummer hangt.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig.
 - De namen eerste, tweede en derde normaalvorm (Codd, jaren 70) komen uit de databasetheorie; het examenprogramma zegt alleen "een informatiemodel opstellen". Kijk na welke woorden jouw schoolboek gebruikt.

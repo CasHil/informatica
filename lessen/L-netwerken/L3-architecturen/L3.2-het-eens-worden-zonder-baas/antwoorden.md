@@ -33,6 +33,10 @@ def kan_besluiten(n, uitgevallen):
 
 Controle 5: dubbel verkocht bij drempel 2 is ongeveer 63%, bij drempel 3 is het 0%.
 
+**f.** (T2) `meerderheid(4)` geeft nu 2: precies de helft. Twee groepen van 2 passen in 4 knopen, dus ze kunnen allebei winnen.
+
+**g.** (T2) Ongeveer 37% (37,1%): de kaart is dan vaak dubbel verkocht. De helft is geen meerderheid.
+
 Veelgemaakte fouten:
 
 - `return` vergeten: `TypeError: '>=' not supported between instances of 'int' and 'NoneType'` (zelfde tekst in alle versies vanaf Python 3.8).

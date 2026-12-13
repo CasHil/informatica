@@ -145,6 +145,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:15 tot 0:16). Doel 1. Alle wisbordjes gaan tegelijk omhoog. Goed is A: tien keer zoveel stappen, honderd keer zoveel fout. De echte waarde is 1,6 keer 10 tot de min 10.
 Wie B kiest, rekent tien keer zoveel fout. Wie C kiest, denkt dat de fout gelijk blijft. Wie D kiest, rekent duizend keer zoveel.
+Mondeling erachteraan: "Een simulatie geeft 4,41 m en de meting is 4,9 m. Is dat de afwijking van vandaag? Ja of nee?" Goed: nee, vandaag gaat het om het verschil tussen een som en het getal dat het moet zijn. Wie ja zegt, verwart de fout van de tijdstap met de afrondfout.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en lezen we samen de exponenten af: -16, -14, -12.
 -->
 
@@ -208,6 +209,7 @@ while t < 0.8:
 CONTROLE 2 (0:20 tot 0:21). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed is C, 9. Bij stap 8 is t 0.7999999999999999: kleiner dan 0,8, dus nog een ronde.
 Wie B kiest, rekent zoals op papier. Wie A telt tot 0,7. Wie D kiest, past het antwoord van 1,0 toe op 0,8.
 Ik vraag door: "Waarom is het bij 0.5 niet fout?" Stap 5 geeft precies 0.5. Soms klopt het, soms niet: je kunt er niet op bouwen.
+Mondeling erachteraan: "Is één ronde van de lus hetzelfde als één seconde simulatietijd? Ja of nee?" Goed: nee, een ronde is één keer het blok; bij tijdstap 0,1 is dat een tiende seconde. Wie ja zegt, verwart rondes met seconden.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10, klik 8.
 -->
 
@@ -273,7 +275,7 @@ Opdracht 1 op het werkblad. Hoe vaak draait `while t < grens` met tijdstap 0,1?
 | 0,5 | 5 | ? |
 
 <!--
-BEGELEIDE INOEFENING (0:25 tot 0:30) en CONTROLE 4. Opdracht 1. Op het werkblad staat de tabel met t na elke stap. 1a (grens 0,8: 9 ronden) doe ik voor, de klas zegt het mee. 1b (grens 0,9: 10 ronden) in tweetallen. 1c (grens 0,5: 5 ronden, klopt wel) alleen.
+BEGELEIDE INOEFENING (0:25 tot 0:30) en CONTROLE 4. Opdracht 1. Op het werkblad staat de tabel met t na elke stap. 1a (grens 0,8: 9 ronden) doe ik voor, de klas zegt het mee. 1b (grens 0,9: 10 ronden) in tweetallen; wie twijfelt, krijgt een vraag: "Wat weet je nu al van ronde 8 en 9?" 1c (grens 0,5: 5 ronden, klopt wel) alleen.
 Na 1c schrijft de klas het aantal ronden bij 0,5 op het wisbordje. Wie 6 schrijft, past de regel "altijd een te veel" toe. Dat klopt niet: soms is de som net goed.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfstandig werken in.
 -->

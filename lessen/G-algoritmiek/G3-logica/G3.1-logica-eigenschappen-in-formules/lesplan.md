@@ -65,6 +65,12 @@ Het langste stuk uitleg is stap 3 op slide 14 tot en met 16: 6 minuten, met een 
 | 2 | 11 en 12 | p → q is alleen onwaar als p waar is en q onwaar |
 | 3 | 14 tot en met 16 | Een eis is een formule, en de rij die hem schendt is een test |
 
+Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
+
+- Stap 1 (slide 8): "Wat is ¬p ∧ q als p onwaar is en q waar?" (waar: ¬p is waar).
+- Stap 2 (slide 12): "Een lift is overbelast, en je belooft: als de lift overbelast is, rijdt hij niet. Nu is hij leeg en rijdt hij. Is de belofte gebroken?" (nee: p is onwaar).
+- Stap 3 (slide 16): "Eén andere functie, `return not geblokkeerd`: welke invoer schendt dezelfde eis?" (dat is controle 4 op slide 18).
+
 **Slide 4, 3 minuten.** De regel "De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat", met vier situaties. In tweetallen beslissen ze per situatie open of dicht. Zeg niets over haakjes; bij situatie 3 (pas ongeldig, geen lesuur, alarm aan) verschillen de antwoorden.
 
 **Slide 5, 3 minuten.** De tabel met lezing A en B. Laat eerst voorspellen: "In hoeveel van de acht rijen verschillen ze?" (twee). Klik 3 maakt die rijen geel; vraag welke lezing je bij brand wilt.
@@ -119,7 +125,7 @@ Foute antwoorden:
 - Controle 5: d → r draait "alleen als" om.
 - Controle 6: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie "Een eis beschrijft wat het programma nu doet").
 
-**Slide 19, 3 minuten: werkblad opdracht 1.** Zin a doe je voor ("knop is k, niet overbelast is ¬o"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 5).
+**Slide 19, 3 minuten: werkblad opdracht 1.** Zin a doe je voor ("knop is k, niet overbelast is ¬o"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 5). Help wie twijfelt bij zin b met een vraag: "Wat weet je nu al?" (welke stellingen staan er, en welk woord staat ertussen?).
 
 ## Zelfstandig werken
 
@@ -143,6 +149,14 @@ Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan
 
 **Huiswerk.** Basis: opdracht 3e tot en met 3g, ongeveer 10 minuten. Verdieping: 3e tot en met 3g en opdracht 5, ongeveer 25 minuten.
 
+### Uitkomsten van het werkblad
+
+- **Opdracht 1.** a: k ∧ ¬o. b: o → ¬r. c: r → d. Veelgemaakt: bij c d → r (draait "alleen als" om), bij a ¬(k ∧ o) (de ontkenning gaat over de hele combinatie).
+- **Opdracht 2.** a: p ∧ ¬q geeft O, W, O, O; ¬p ∨ q geeft W, O, W, W; p → q geeft W, O, W, W (in de rijen WW, WO, OW, OO). b: ¬p ∨ q en p → q zijn gelijk; p ∧ ¬q is juist het omgekeerde. c: o → ¬r is alleen onwaar bij o waar en r waar. d: `not o or not r`.
+- **Opdracht 3.** a: r → d is onwaar als r waar is en d onwaar: de lift rijdt terwijl de deur niet dicht is. b en c: `(False, False, True)`: de functie geeft `True`, dus de lift rijdt met een open deur. Dit is het enige tegenvoorbeeld van de acht combinaties. d: `return deur_dicht and knop and not overbelast`; bij `(False, False, True)` geeft dat `False`. e: voorspelling één tegenvoorbeeld; het bestand print `Tegenvoorbeeld: False False True`. f: na de verbetering geen uitvoer. g: bij drie ja-nee-invoeren zijn er maar 2³ = 8 gevallen; dan kun je alle gevallen nalopen in plaats van een paar tests, wat bij gewone getallen niet kan.
+- **Opdracht 4.** a en b: ¬(p ∧ q) en ¬p ∨ ¬q zijn in alle vier de rijen gelijk (O, W, W, W); dat is de wet van De Morgan. c: `not a or not b`. d: p → q geeft W, O, W, W; q → p geeft W, W, O, W. e: de straat is nat door een sproeier of een schoonmaakwagen: p onwaar, q waar, dus p → q klopt en q → p niet.
+- **Opdracht 5.** a: eis 1 is onwaar in rij 1 en 3 van de tabel (o waar, r waar); eis 2 is onwaar in rij 2 en 6 (k waar, r onwaar); "beide" is waar in rij 4, 5, 7 en 8. b: o waar en k waar: de eisen spreken elkaar tegen (eis 1 wil niet rijden, eis 2 wil rijden). c en d: eis 2 wordt (k ∧ ¬o) → r; bij o waar is het linkerdeel onwaar, dus de eis is waar en het conflict is weg.
+
 ## Afsluiting (exit-ticket)
 
 **Slide 21, 4 minuten.** Drie vragen op een briefje met naam:
@@ -157,7 +171,7 @@ Is minder dan 80% goed bij vraag 2, begin de volgende les dan met de tabel van s
 
 ## Differentiatie havo/vwo
 
-- **Havo:** slaat deze les over (G3 is vwo-stof; zie curriculum.md).
+- **Havo:** slaat deze les over (G3 is vwo-stof in het examenprogramma).
 - **Vwo basis:** zinnen vertalen, tabellen invullen, een tegenvoorbeeld zoeken en de functie herstellen (opdracht 2 en 3).
 - **Vwo verdieping:** De Morgan en de omgekeerde implicatie (opdracht 4), en twee eisen die elkaar tegenspreken (opdracht 5).
 - **Meer steun nodig:** schrijf bij elke zin eerst de stellingen met hun letter op.
@@ -181,8 +195,7 @@ Is minder dan 80% goed bij vraag 2, begin de volgende les dan met de tabel van s
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- G3.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - [`lift.py`](lift.py) voor opdracht 3e tot en met 3g, thuis of op school met Python.
-- Slide 5, 9, 11, 12, 15 en 16 hangen aan het kliknummer: bedien ze in het venster dat de klas ziet. `components/FormuleTabel.vue` bouwt de waarheidstabellen kolom voor kolom op.
+- Slide 5, 9, 11, 12, 15 en 16 bouwen zich per klik op: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

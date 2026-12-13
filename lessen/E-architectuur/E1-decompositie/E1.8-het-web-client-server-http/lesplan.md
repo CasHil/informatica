@@ -97,15 +97,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke regel zegt welke pagina je wilt? | A (GET /over.html HTTP/1.1) | 2 | Slide 7, klik 2: laat de drie delen aanwijzen |
+| 1b | 8 | Is `HTTP/1.1 200 OK` een verzoek? (ja of nee) | Nee | 2 | Slide 7: een verzoek begint met GET, een antwoord met HTTP |
 | 2 | 10 | Welk deel van de URL zoekt DNS op? | C (www.example.nl) | 1 | Slide 9: "Wie krijgt dit, DNS of de server?" |
+| 2b | 10 | Is `www.example.nl` alleen al een URL? (ja of nee) | Nee | 1 | Slide 9: een URL heeft schema, host en pad |
 | 3 | 13 | Je typt een pad dat niet bestaat. Welke code? | D (404) | 2 | Slide 12: "Wie maakte de fout?" |
+| 3b | 13 | Is `Content-Length` een statuscode? (ja of nee) | Nee | 2 | Slide 11: de statuscode staat in de eerste regel van het antwoord |
 | 4 | 15 | HTML, stijlbestand, twee plaatjes: hoeveel verzoeken? | C (4) | 3 | Slide 14, klik 3, en samen tellen |
 | 5 | 16 | Wat zegt een 404 bij een typefout in het pad? | B (de server werkt, de pagina bestaat niet) | 2 | Doe opdracht 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling kijkt niet naar de eerste woorden van de regel.
 - Moment 1, B: haalt computer en pagina door elkaar. C: Accept is geen pagina. D: kijkt naar het antwoord.
+- Moment 2b, ja: de leerling ziet de naam van een computer als het hele adres.
 - Moment 2, B: denkt dat DNS het pad kent. A: haalt afspraak en computer door elkaar. D: kijkt naar de bestandsnaam.
+- Moment 3b, ja: de leerling verwart een kopregel met de statuscode.
 - Moment 3, C: denkt dat elke fout een serverfout is. Een 4 betekent: de vraag klopt niet.
 - Moment 4, A: denkt dat een pagina één verzoek is. B: vergeet de HTML. D: telt DNS mee.
 - Moment 5, A: leest 404 als serverfout. C: haalt DNS erbij; dan was er geen antwoord gekomen. D: leest 404 als 301.
@@ -113,7 +119,7 @@ Wat een fout antwoord betekent:
 **Slide 16, 4 minuten: werkblad opdracht 1.**
 
 1. Doe 1a voor op het bord: "Het pad is /nieuws.html, de host www.example.nl. Het antwoord begint met 200: gelukt."
-2. Tweetallen doen 1b: de 301 met een regel Location.
+2. Tweetallen doen 1b: de 301 met een regel Location. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Iedereen doet 1c alleen: de 404. Daarna moment 5 op het wisbordje.
 
 ## Zelfstandig werken
@@ -130,7 +136,7 @@ De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De 
 | 4 | Wat haalt de browser op? (d extra) | in de les | extra |
 | 5 | Host, volgorde, rekenen met tijd | extra | in de les, c huiswerk |
 | 6 | Kijk mee in je browser | huiswerk | huiswerk |
-| 7 | Python: het verzoek sturen | extra | huiswerk |
+| 7 | Python: het verzoek sturen en aanpassen | extra | huiswerk |
 
 Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 en 7 kosten thuis 10 en 15 minuten, met een computer.
 

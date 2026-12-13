@@ -85,7 +85,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het rollenspel: de klas heeft het vragen en het vasthouden dan zelf gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na het rollenspel: de klas heeft het vragen en het vasthouden dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: een groter programma bestaat nooit uit één klasse. Een spel heeft teams met spelers, een winkel een wagen met producten. Wie objecten kan laten samenwerken, kan een groot programma opbouwen uit kleine stukken die elk hun eigen werk doen.
 -->
@@ -156,6 +156,7 @@ CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1. De spelers zijn
 Goed is B: het team, zijn lijst, de kaart op index 2 (de derde), de naam op die kaart.
 Wie A kiest, telt de indexen vanaf 1. Wie C kiest, stopt bij het team en leest daar de naam. Wie D kiest, denkt dat twee punten achter elkaar niet mogen.
 Minder dan 80% goed: terug naar de vorige slide, klik 7, en samen rood.spelers[0].levens lezen in vier stappen.
+CONTROLE 1b, wisbordje: "Na rood.voeg_toe(noor): houdt rood een kopie van noor vast, ja of nee?" (nee: de kaart van noor zelf). Wie ja zegt, denkt dat voeg_toe een kopie maakt: terug naar de vorige slide, klik 5.
 -->
 
 ---
@@ -289,6 +290,7 @@ CONTROLE 3 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed is A: het team houdt de kaart van noor zelf vast. Na drie keer raak staat daar 0 levens, en het team vraagt het op het moment van de aanroep.
 Wie B kiest, denkt dat het team bij voeg_toe een kopie kreeg, met nog 3 levens. Wie C kiest, haalt aantal_levend en het attribuut levens door elkaar. Wie D kiest, denkt dat je noor niet meer mag gebruiken nu hij in een team zit.
 Minder dan 80% goed: terug naar de vorige slide, klik 4 en 5. Daarna teken ik dit programma op het bord: één kaart, een naamkaartje en een lijst die hem vasthoudt.
+CONTROLE 3b, wisbordje: "Twee spelers heten allebei Sam. Zijn dat één gedeeld object, ja of nee?" (nee: twee kaarten, elk met een eigen naamkaartje; gedeeld is één kaart op twee plekken).
 -->
 
 ---
@@ -299,8 +301,8 @@ clicks: 1
 
 Werkblad, opdracht 2.
 
-- 2a: `totaal_levens`, samen op het bord
-- 2b: `raak_iedereen`, met je buur
+- 2a: `aantal_levend` wordt `totaal_levens`, samen op het bord
+- 2b: `aantal_levend` wordt `raak_iedereen`, met je buur
 - 2c: voorspel de uitvoer, alleen
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -311,7 +313,7 @@ Schrijf de drie getallen van 2c op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe, wij doen, jij doet.
-2a schrijf ik op het bord, hardop: "Wie weet hoeveel levens een speler heeft? De speler. Ik loop de lijst van het team langs en tel van elke speler de levens op. Lezen mag met een punt: speler.levens."
+2a pas ik op het bord aan, hardop, vanuit aantal_levend: "Wie weet hoeveel levens een speler heeft? De speler. Ik loop de lijst van het team langs en tel van elke speler de levens op. Lezen mag met een punt: speler.levens."
 2b in tweetallen: raak_iedereen roept van elke speler raak aan. Eén tweetal leest voor. Het team verandert de levens niet zelf: het vraagt het aan de speler.
 2c alleen. Dan klikken: de drie getallen op het wisbordje. Goed: 4 2 2.
 Wie 4 2 3 schrijft, denkt dat blauw.spelers[2] een kopie van daan is. Wie 5 2 3 schrijft, heeft die regel overgeslagen. Wie 4 3 2 schrijft, telt Yara met 0 levens nog mee.

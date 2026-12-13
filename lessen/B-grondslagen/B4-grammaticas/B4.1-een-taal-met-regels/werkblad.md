@@ -148,16 +148,16 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 Hiervoor heb je een computer met Python nodig, bijvoorbeeld Thonny.
 
-**a.** Typ elk getal apart in de shell. Schrijf op wat er gebeurt.
+**a.** Schrijf eerst op of Python het getal toestaat. Typ het daarna in de shell en schrijf op wat er gebeurt.
 
-| je typt | wat er gebeurt |
-| --- | --- |
-| `0` | |
-| `00` | |
-| `07` | |
-| `70` | |
-| `700` | |
-| `4 2` | |
+| je typt | jouw voorspelling (ja of nee) | wat er gebeurt |
+| --- | --- | --- |
+| `0` | | |
+| `00` | | |
+| `07` | | |
+| `70` | | |
+| `700` | | |
+| `4 2` | | |
 
 **b.** Wat is volgens jou de regel van Python voor een getal? Schrijf het op in één zin.
 

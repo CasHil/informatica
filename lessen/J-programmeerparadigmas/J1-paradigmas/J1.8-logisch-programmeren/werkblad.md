@@ -41,7 +41,7 @@ Aantal antwoorden bij c: ........
 
 ## Opdracht 2: schrijf zelf een vraag
 
-**a.** Schrijf een vraag die alle kleinkinderen van Sam vindt. Schrijf ook de antwoorden op.
+**a.** Pas de vraag van opdracht 1c aan, zodat hij alle kleinkinderen van Sam vindt. Schrijf ook de antwoorden op.
 
 **b.** Schrijf een vraag die de moeder van Daan vindt. Een moeder is een ouder die een vrouw is.
 

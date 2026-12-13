@@ -12,7 +12,7 @@ layout: cover
 Van lineair tot exponentieel
 
 <!--
-Les B1.10, alleen vwo. Volgens de voorgestelde volgorde in leerjaar 5: B1.7 (stappen tellen) en B1.9 (de kortste route, met voor vwo opdracht 5 over het aantal routes) waren in leerjaar 4. Ik houd er dus rekening mee dat ik de verdubbelproef moet ophalen. Volgende les: B2.1.
+Les B1.10, alleen vwo. Deze les valt in leerjaar 5: B1.7 (stappen tellen) en B1.9 (de kortste route, met voor vwo opdracht 5 over het aantal routes) waren in leerjaar 4. Ik houd er dus rekening mee dat ik de verdubbelproef moet ophalen. Volgende les: B2.1.
 Klaarleggen: wisbordjes en stiften, werkblad B1.10 (één per leerling), exit-tickets, rekenmachines.
 -->
 
@@ -94,7 +94,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Bewust na de ontdekking. Waarom dit ertoe doet: dit is de taal waarin informatici zeggen of een algoritme bruikbaar is voor grote invoer. B1.7 gaf de namen O(n), O(n²) en O(log n); vandaag krijgen ze betekenis, en komt er een soort bij die alles verandert: exponentieel.
+DOELEN (0:12 tot 0:13). Na de ontdekking, zodat de doelen niets verklappen. Waarom dit ertoe doet: dit is de taal waarin informatici zeggen of een algoritme bruikbaar is voor grote invoer. B1.7 gaf de namen O(n), O(n²) en O(log n); vandaag krijgen ze betekenis, en komt er een soort bij die alles verandert: exponentieel.
 Doel 1 controleer ik bij controle 1, 5 en op het exit-ticket, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en op het exit-ticket.
 -->
 
@@ -125,9 +125,10 @@ Een algoritme met 2ⁿ stappen. Schrijf de letter op je wisbordje.
 <Keuze :opties="['73 minuten', '20 minuten', '37 minuten', '146 minuten']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:15 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: twee erbij is 2 × 2 = 4 keer zoveel: 18,3 × 4 = 73 minuten.
 Wie B kiest, telt 2 minuten erbij (lineair denken). Wie C kiest, verdubbelt één keer. Wie D kiest, verdubbelt drie keer in plaats van twee keer.
+CONTROLE 1b (wisbordje): "Is n¹⁰ exponentieel? Ja of nee." Goed: nee, bij 2ⁿ staat n in de macht, bij n¹⁰ staat n onderaan.
 Heeft minder dan 80% het goed, ga dan terug naar slide 7, klik 1 en 2: één erbij is twee keer zoveel.
 -->
 
@@ -159,9 +160,10 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['100n', '2ⁿ', 'n¹⁰', 'n³ + 5000n²']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:20 tot 0:21), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 en 2b (0:20 tot 0:21), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: elke macht van n verliest uiteindelijk van 2ⁿ, ook n¹⁰ (vanaf n = 59).
 Wie C kiest, ziet dat n¹⁰ bij kleine n hoog is, maar kijkt niet naar grote n. Wie D kiest, laat zich leiden door de grote factor 5000. Wie A kiest, kijkt naar het getal 100 en ziet niet dat 100n lineair is.
+CONTROLE 2b (wisbordje): "Is 2ⁿ polynomiaal? Ja of nee." Goed: nee, polynomiaal is een macht van n; bij 2ⁿ staat n in de macht.
 Heeft minder dan 80% het goed, ga dan terug naar slide 9, klik 4: "wat gebeurt er na n = 10?"
 -->
 
@@ -192,8 +194,9 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['O(n²)', 'O(n⁵)', 'O(2ⁿ)', 'O(n³)']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 en 3b (0:26 tot 0:27), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is D: de grootste term is 5n³, de 5 valt weg. Wie A kiest, neemt de term met de grootste factor (40). Wie B kiest, telt de machten bij elkaar op (3 + 2). Wie C kiest, noemt de snelste groei die hij kent, terwijl er geen 2ⁿ in de formule staat.
+CONTROLE 3b (wisbordje): "Bij n = 10 doet 3n² + 5n + 20 precies 370 stappen. Is 370 de O-notatie? Ja of nee." Goed: nee, de O-notatie noemt de groeiklasse, O(n²), geen aantal stappen.
 Heeft minder dan 80% het goed, ga dan terug naar slide 11, klik 4: wat blijft er over bij grote n?
 -->
 

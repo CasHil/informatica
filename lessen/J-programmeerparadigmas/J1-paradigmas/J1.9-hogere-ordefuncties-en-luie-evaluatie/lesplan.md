@@ -78,7 +78,7 @@ Helpende vragen: "Waarom staat dit hier al?" en "Wanneer draait `kwadraat`?"
 
 **Slide 12, 3 minuten.** Laat eerst voorspellen wat `boven_10(30)` geeft. Klik dan. Na klik 5: "Hetzelfde getal, een andere machine, een ander antwoord." Zeg het woord closure één keer.
 
-**Slide 14, 1 minuut.** `map` en `filter` krijgen een functie, `groter_dan` geeft er een: allebei hogere orde. Wijs terug naar slide 7: `groter_dan_50` kan nu `groter_dan(50)` worden.
+**Slide 14, 1 minuut.** `map` en `filter` krijgen een functie, `groter_dan` geeft er een: allebei hogere orde. Wijs terug naar slide 7: `groter_dan_50` kan nu `groter_dan(50)` worden. Stel dan moment 3b: is `kwadraat` een hogere-ordefunctie?
 
 ## Voordoen (hardop denken)
 
@@ -114,6 +114,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | `neem(reeks, 1)`: hoe vaak rekent `kwadraat`? | B (8) | 1 | Slide 7, klik 7 en 8: "Welk getal wacht nu?" |
 | 2 | 10 | Drie keer `next(t)`: wat print de laatste regel? | C (3) | 2 | Slide 9 vanaf klik 5: waar staat de functie nu? |
 | 3 | 13 | Wat print `boven_5(5), boven_5(9)`? | B (False True) | 3 | Slide 12: "Welke machine, welk getal?" Daarna `boven_10(10)` |
+| 3b | 14 | Is `kwadraat` een hogere-ordefunctie? (ja of nee) | Nee, hij krijgt geen functie en geeft er geen terug | 3 | Slide 12 en 14: een hogere-ordefunctie krijgt of geeft een functie |
 | 4 | 15 | Welke lijst geeft werkblad 1c? | `[9, 36, 81]` | 1 en 3 | Maak 1c samen, van binnen naar buiten |
 
 Wat een fout antwoord betekent:
@@ -121,12 +122,13 @@ Wat een fout antwoord betekent:
 - Moment 1, A (1): denkt dat één uitkomst één aanroep kost. C (10): onthoudt het getal van slide 7. D: denkt dat alles toch wordt uitgerekend.
 - Moment 2, A (1): denkt dat elke `next` opnieuw begint. Dit is de belangrijkste fout. B (2): telt de vorige aanroepen. D (4): geeft `n` na het ophogen.
 - Moment 3, A: leest "groter dan" als "groter of gelijk aan". D: draait de twee getallen om.
+- Moment 3b, ja: de leerling noemt elke functie die in een keten staat een hogere-ordefunctie.
 - Moment 4, `[3, 6, 9]`: kwadraat vergeten. `[1, 4, 9]`: kwadraat vóór het filter. `[9, 36, 81, 144]`: vier getallen.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
 - 1a doe jij voor: "telwerk geeft 1, 2, 3, 4. maal(3) is een machine die met 3 vermenigvuldigt: 3, 6, 9, 12."
-- 1b samen: "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop."
+- 1b samen: "Welke getallen zijn groter dan 5? 6 en 7. Twee uitkomsten, dus stop." Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - 1c alleen. Na anderhalve minuut de lijst op het wisbordje: dat is moment 4.
 
 ## Zelfstandig werken
@@ -138,8 +140,8 @@ Wat een fout antwoord betekent:
 | 2a, 2b | vastzetting | Aanroepen tellen; wat `print(map(...))` toont | in de les | overslaan |
 | 2c, 2d | verdieping | Een recept dat op is; `neem` tegenover `list` | in de les | in de les |
 | 3a | vastzetting | Tellen met `print` op de computer | in de les | overslaan |
-| 3b, 3c | synthese | `even()` en `fibonacci()` met `yield` | huiswerk | in de les |
-| 4a | synthese | `kleiner_dan(grens)` | huiswerk | huiswerk |
+| 3b, 3c | synthese | `telwerk` aanpassen tot `even()`, en `fibonacci()` met `yield` schrijven | huiswerk | in de les |
+| 4a | synthese | `groter_dan` aanpassen tot `kleiner_dan(grens)` | huiswerk | huiswerk |
 | 4b tot 4d | synthese | `na_elkaar(f, g)` | extra | huiswerk |
 | 5 | verdieping | Wanneer lui rekenen helpt; `StopIteration` | extra | huiswerk |
 | 6 | synthese | `priemgetallen()` | extra | extra |
@@ -189,9 +191,8 @@ Na de les: vraag 2 goed … %, `return` in plaats van `yield` … %, anders … 
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.9` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - [lui.py](lui.py) met de hulpfuncties van het werkblad. Zet het bij de leerlingen klaar.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 3 tot en met 6; mag ook thuis. `StopIteration` (opdracht 5b) is op alle versies gelijk; het adres in `<map object at 0x...>` (opdracht 2b) verschilt per computer.
-- Slide 4 en 9 gebruiken `CodeSpoor`, slide 7 `PijplijnSpoor` en slide 12 `FabriekSpoor`.
+- Slide 4, 7, 9 en 12 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

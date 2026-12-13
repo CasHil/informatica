@@ -66,7 +66,7 @@ Vraag daarna mondeling, uit S.2: "Je schreef `herhaal 4 keer:` met drie ingespro
 | 3 | 11 | Het grootste zoeken: onthoud het grootste tot nu toe, en begin met het eerste element | `max()`, `min()`, `sum()`; de index van het grootste (vwo, opdracht 4e) |
 | 4 | 13 en 14 | De lusvariabele is een los vakje; om de lijst te veranderen loop je over de indexen | `enumerate`, elementen weghalen tijdens het lopen |
 
-Bewust niet in deze les: `sum()`, `max()` en `min()` (vandaag gaat het om het recept erachter), lineair zoeken (B1.2) en, voor havo, een functie die een lijst verandert. Vwo doet dat laatste in opdracht 5, als vervolg op opdracht 6 van D1.13.
+Niet in deze les: `sum()`, `max()` en `min()` (vandaag gaat het om het recept erachter), lineair zoeken (B1.2) en, voor havo, een functie die een lijst verandert. Vwo doet dat laatste in opdracht 5, als vervolg op opdracht 6 van D1.13.
 
 **Slides 3 tot 5, 7 minuten.** Zeg tot slide 5 niets over lussen of lijsten: het spel is het programma, de klas is de computer.
 
@@ -139,6 +139,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | `for getal in getallen: print(getal)` met `[10, 20, 30]` | A (10 20 30) | 1 | Slide 7; een leerling wijst bij klik 2, 4 en 6 het element aan |
+| 1b | 8 | Is `cijfers` in `for cijfer in cijfers:` de lusvariabele, ja of nee? | Nee | 1 | Wijs op slide 7 het losse vakje `cijfer` aan: dat is de lusvariabele |
+| 1c | 8 | Is `print(cijfers[0])` door een lijst lopen, ja of nee? | Nee | 1 | Zeg: bij lopen komt elk element één keer langs |
+| 1d | 8 | Hoeveel rondes doet `for getal in [3, 8, 5, 10]`? | 4 | 1 | Speel de lus na: elke ronde krijgt `getal` één element |
 | 2 | 10 | Hoeveel van `[3, 8, 5, 10]` zijn groter dan 4? | A (3) | 2 | Spoortabel op het bord met `punt`, telt mee? en `aantal` |
 | 3 | 12 | Je zoekt het kleinste getal. Wat verander je? | A (het teken) | 2 | Het kaartspel nog één keer met "het kleinste" |
 | 4 | 15 | `for i in range(len(rij)): print(i, rij[i])`: de tweede regel | A (1 6) | 3 | De drie rondes op het bord, met de indexen onder de lijst |
@@ -147,6 +150,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, B (0 1 2): de lusvariabele is volgens de leerling de index. Dit moet deze vraag vangen. C (30): alleen de laatste ronde.
+- Moment 1b, ja: de leerling noemt de lijst de lusvariabele. Moment 1c, ja: de leerling denkt dat één element opvragen al lopen is. Moment 1d, 3 of 5: de leerling telt de elementen of rondes verkeerd.
 - Moment 2, B (4): de `if` niet gelezen. C (23): de elementen opgeteld in plaats van geteld. D (1): `aantal` begint volgens de leerling elke ronde opnieuw.
 - Moment 3, B: de startwaarde bepaalt volgens de leerling wat je vindt. D: Python begrijpt volgens de leerling de naam.
 - Moment 4, B (2 6): rondes geteld vanaf 1. C (6 6): `i` gezien als het element.
@@ -168,7 +172,7 @@ De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4. De eer
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Drie spoortabellen | samen | samen |
 | 2 | vastzetting | Vier lussen voorspellen, met in 2d tot en met 2f de verkeerde startwaarde | in de les | overslaan |
-| 3a tot c | vastzetting | Temperaturen van een week: gemiddelde en aantal warme dagen | in de les | in de les |
+| 3a tot c | vastzetting | Temperaturen van een week: een werkend programma aanpassen tot het gemiddelde, en het aantal warme dagen toevoegen | in de les | in de les |
 | 3d | vastzetting | De hoogste temperatuur | huiswerk | in de les |
 | 4a tot c | verdieping | Alle prijzen in de lijst 2 euro hoger | huiswerk | in de les |
 | 4d | verdieping | Een genummerde namenlijst | huiswerk | huiswerk |
@@ -228,6 +232,6 @@ Na de les: vraag 1 20 … %, 22 … %, 3 … %. Vraag 2 goed … %. Vraag 3 `ran
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften (ook voor het kaartspel), naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
-- In de antwoorden staat één `IndexError` (`list index out of range`); die is in elke versie van Python 3 gelijk.
-- Slide 3 en 4 gebruiken het onderdeel `Kaarten` uit `components/`, slide 7, 9, 11, 13 en 14 het gedeelde `LijstSpoor`. Het beeld hangt aan het kliknummer. Klik bij het kaartspel zelf en niet terug tijdens een ronde, anders ligt een oude kaart weer open.
+- De `IndexError` (`list index out of range`) bij opdracht 7e is in elke versie van Python 3 gelijk.
+- Slide 3, 4, 7, 9, 11, 13 en 14 zijn animaties. Bij het kaartspel klik je zelf en niet terug tijdens een ronde, anders ligt een oude kaart weer open. Bij de andere slides blijft het beeld hetzelfde als je terugklikt of naar een slide springt.
 - Unplugged, als alternatief: [Tellen met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/tellen-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 30 minuten). Uitvoerder en geheugen zoeken samen het minimum, maximum of gemiddelde; dient doel 2. Haal de bestanden van hun site.

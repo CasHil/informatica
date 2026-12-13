@@ -10,7 +10,7 @@ Veelgemaakte fouten bij c: "een scherm met de tekst Woensdag 16:00" (de knop is 
 
 ## Opdracht 2 (T1)
 
-Stap 7 (controle 4): na een tik op Donderdag 10:00 staat de titel "Die tijd is net weg". De nieuwe sectie moet er zo uitzien:
+Stap 7 (voorspelling): "Die tijd is net weg", als de namen gelijk zijn. Stap 8 (controle 4): na een tik op Donderdag 10:00 staat de titel "Die tijd is net weg". De nieuwe sectie moet er zo uitzien:
 
 ```
 <section class="scherm" id="mislukt">

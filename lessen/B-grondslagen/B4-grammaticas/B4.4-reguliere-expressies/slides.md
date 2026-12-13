@@ -122,7 +122,7 @@ UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: een teken ná een letter of groe
 Hardop denken: "In ba+!? slaat de plus op de a ervoor. Dus: een b, dan een of meer a's. Het vraagteken slaat op het uitroepteken ervoor: mag, hoeft niet."
 Voor elke klik voorspelt de klas bij welke woorden de rij past, en ze letten op wat het teken doet met het stuk ervoor. Na klik 3 verklaart een leerling het verschil tussen ster en plus.
 Klik 4: haakjes maken van een stuk één eenheid. In (ha)+ is ha de eenheid: ha, haha. Zonder haakjes is ha+ een h met daarna een of meer a's: ha, haa, haaa. Dat is wat ik net vroeg bij "Waarom past haa niet?".
-Bewust nog niet erbij: |, [ ] en Python. Die komen straks.
+Nog niet erbij: |, [ ] en Python. Die komen straks.
 -->
 
 ---
@@ -146,6 +146,7 @@ Goed: C (ac). Het patroon is: een a, een of meer b's, en eventueel een c. In ac 
 Het vraagteken hoort bij het patroon; het is niet het vraagteken van mijn vraag. Daarom staat het patroon apart.
 Wie A kiest, denkt dat de c verplicht is: het vraagteken slaat op de c, dus die mag ontbreken, en abb past. Wie B of D kiest, heeft de vraag omgedraaid gelezen (welk woord past wel).
 Minder dan 80% goed: nog twee voorbeelden op het bord: ab+c? past bij abc en abbb; past niet bij a en abcc.
+CONTROLE 1b en 1c, doel 1, mondeling op een wisbordje: "Beschrijft ba+!? meer dan één woord, ja of nee?" Goed: ja, ba, baa! en baaa passen. Wie nee zegt, ziet een patroon als één woord. Dan: "Past haa bij (ha)+, ja of nee?" Goed: nee, de haakjes maken van ha één groep. Wie ja zegt, leest (ha)+ als ha+.
 -->
 
 ---
@@ -230,7 +231,7 @@ UITLEG stap 3 (0:21 tot 0:25). Eén nieuw idee: re.fullmatch(patroon, tekst) kij
 Ik loop de functie regel voor regel na en noem de waarden hardop: patroon is `ba+!?`, tekst is `baa!`, fullmatch geeft iets terug, dus is not None is True. Haken leerlingen af, dan doe ik één voorbeeld nog eens met de waarden onder elkaar.
 Hardop denken: "import re haalt de bibliotheek erbij, zoals import random in D1.21. fullmatch: het hele woord moet passen, niet een stukje. Past het niet, dan komt er None terug, het niets van een functie zonder return (D1.11). is not None lees je als: er kwam wel iets terug."
 Eerst voorspellen, dan klikken. Klik 1: baa! past: b, a's, uitroepteken. True. Klik 2: janee past niet: ja of nee, niet allebei achter elkaar. False. Hier zeg ik: dat komt door "hele woord". Klik 3: 2025 past bij een of meer cijfers. True.
-Het patroon staat tussen aanhalingstekens; het is gewoon tekst. Er bestaat meer dan fullmatch, maar de andere varianten (zoeken in een tekst) laat ik bewust weg.
+Het patroon staat tussen aanhalingstekens; het is gewoon tekst. Er bestaat meer dan fullmatch, maar de andere varianten (zoeken in een tekst) laat ik weg.
 -->
 
 ---
@@ -357,7 +358,7 @@ Schrijf één patroon dat bij alle goede woorden past en bij geen enkel fout woo
 <!--
 BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Een Nederlandse postcode heeft vier cijfers (het eerste is geen 0), dan een spatie die vaak wegblijft, en twee hoofdletters. De combinaties SA, SD en SS worden niet gebruikt; onze versie laat elke combinatie van twee hoofdletters toe.
 Ik doe: het eerste deel. "Eerste cijfer: niet nul, dus [1-9]. Eén teken uit de rij, één keer." Klik 1.
-Wij doen, CONTROLE 5 (schrijf-en-laat-zien): de rest. Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en we kijken hoe iedereen het heeft aangepakt. Goed: [1-9][0-9][0-9][0-9] ?[A-Z][A-Z]. Let op de spatie met het vraagteken erachter: de spatie mag er zijn of niet.
+Wij doen, CONTROLE 5 (schrijf-en-laat-zien): de rest. Help wie twijfelt met een vraag: "Wat weet je nu al?" Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en we kijken hoe iedereen het heeft aangepakt. Goed: [1-9][0-9][0-9][0-9] ?[A-Z][A-Z]. Let op de spatie met het vraagteken erachter: de spatie mag er zijn of niet.
 Fouten: [A-z] in plaats van [A-Z]; spatie vergeten (dan past 1234 AB niet); [0-9]+ in plaats van drie keer [0-9] (dan past 12345 AB wel). Minder dan 80% goed: zet het patroon deel voor deel op het bord; daarna schrijft iedereen het opnieuw.
 Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het patroon testen in Python met alle woorden uit de lijst.
 -->

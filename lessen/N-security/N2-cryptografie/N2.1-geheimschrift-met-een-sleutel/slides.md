@@ -151,7 +151,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). Bewust na de ontdekking: de klas heeft het patroon zelf gevonden.
+DOELEN (0:14 tot 0:15). Deze komen na de ontdekking: de klas heeft het patroon zelf gevonden.
 Waarom dit ertoe doet: wie versleuteling kiest of beoordeelt, moet weten dat het aantal sleutels maar de helft van het verhaal is. De andere helft is het patroon. Dit is ook de reden dat je nooit zelf een geheimschrift bedenkt.
 Per doel staat het werkwoord en het criterium op de slide.
 Doel 1 controleer ik op slide 10, doel 2 op slide 13 en 16, doel 3 op slide 15 en in het exit-ticket.
@@ -185,6 +185,7 @@ CONTROLE 2 (0:17 tot 0:18). Doel 1. De bordjes gaan tegelijk omhoog.
 Goed: C. Wie A kiest, denkt nog steeds aan alles proberen; 4 · 10^26 sleutels is daar te veel voor, we hebben er geen één geprobeerd.
 Wie B kiest, denkt dat het aan het alfabet ligt: het alfabet is lang genoeg.
 Wie D kiest, verwart "kennen" met "verklappen": de balken verraden het zonder dat iemand iets weet.
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "BED versleutelt elke E van GEEN anders. Is dat een vaste vervanging? Ja of nee." Goed: nee. Bij een vaste vervanging wordt elke letter altijd dezelfde andere letter. Wie ja zegt, ziet geen verschil: ik wijs op slide 9 de hoogtes aan.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 0 en 1. Ik vraag: "Welke balk staat bij E, en welke bij W?"
 -->
 
@@ -236,6 +237,7 @@ CONTROLE 3 (0:25 tot 0:26). Doel 2, versleutelen. K+1 is L, O+4 is S, M+3 is P: 
 Wie A kiest, schuift alles met 1: de leerling gebruikt maar één letter van het sleutelwoord.
 Wie B kiest, schuift terug (ontsleutelen).
 Wie C kiest, zet het sleutelwoord in de verkeerde volgorde (DEB).
+CONTROLE 3b, doel 2, mondeling op het wisbordje: "Is Caesar met sleutel 3 een sleutelwoord? Ja of nee." Goed: nee, dat is één schuif voor alles. Een sleutelwoord geeft per letter een andere schuif en herhaalt zich.
 Heeft minder dan 80% het goed, dan zet ik nog een woord op het bord en zet ik de drie rijen opnieuw naast elkaar (tekst, sleutel, uitkomst).
 -->
 
@@ -268,6 +270,7 @@ clicks: 1
 CONTROLE 4 (0:29 tot 0:30). Doel 3. De bordjes gaan tegelijk omhoog.
 Goed: A. Wie B of C kiest, kijkt naar het aantal kleuren of naar de kleuren zelf, niet naar het patroon.
 Wie D kiest, haalt het aantal sleutels erbij: het kan ook zonder sleutel te kennen.
+CONTROLE 4b, doel 1 en 3, mondeling op het wisbordje: "De sleutel is HERFST. Is dat een patroon in de versleutelde tekst? Ja of nee." Goed: nee. Het patroon is wat de tekst verraadt, hoe vaak een letter voorkomt. Wie ja zegt, houdt het patroon voor de sleutel: ik ga terug naar slide 9.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14, klik 1. Ik vraag: "Wat zie je nog?"
 -->
 

@@ -110,8 +110,10 @@ Bij elk moment antwoordt iedereen tegelijk op het wisbordje, en je gaat pas verd
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Meting 19,5, KP 40: vermogen | D (20) | 1 | Slide 8 nog eens, de klas zegt de stappen hardop bij 19,5 |
+| 1a | 9 | Mondeling: de meting is 19,5 en je krijgt afwijking 0,5. Is dat een fout in het programma? | Nee, het verschil met het doel | 1 | Doel min meting hardop laten zeggen, bij 17 en bij 19,5 |
 | 2 | 10 | Meting 15, KP 40: vermogen | C (100) | 1 | Begrenzen op het bord met meting 16 |
 | 3 | 14 | KP 10, op 19 graden is 27 nodig: wat doet de kamer? | A (daalt) | 2 | Terug naar slide 13: "Wat vraagt hij, wat is nodig?" |
+| 3a | 14 | Mondeling: de kamer start op 17 graden, afwijking 3. Is dat de blijvende afwijking? | Nee, de blijvende afwijking is de afwijking waar vraag en nodig gelijk zijn (bij KP 40: 0,7) | 2 | Slide 13: "Waar zijn vraag en nodig gelijk?" |
 | 4 | 15 | KP wordt 200: wat gebeurt er? | B (kleinere afwijking, meer doorschieten) | 3 | Slide 16: eerst KP 40, dan KP 400 |
 
 Wat de foute antwoorden zeggen:
@@ -119,10 +121,12 @@ Wat de foute antwoorden zeggen:
 - Moment 1, A (0,5): KP vergeten, de leerling geeft de afwijking terug.
 - Moment 1, B (39,5): de afwijking van KP afgetrokken in plaats van vermenigvuldigd.
 - Moment 1, C (780): gerekend met de meting zelf (40 maal 19,5), niet met de afwijking.
+- Moment 1a, ja: leest afwijking als een fout; zeg: "Afwijking is hier doel min meting, het programma doet wat het moet."
 - Moment 2, B (40): KP overgenomen als vermogen.
 - Moment 2, D (200): begrenzen vergeten. Zeg: "Een verwarming kan geen 200 procent leveren."
 - Moment 3, B (stijgt): de leerling denkt "de verwarming is aan, dus het wordt warmer" en vergelijkt niet met wat nodig is.
 - Moment 3, C (blijft op 19): rust is er alleen als vraag en nodig gelijk zijn, en dat is hier bij 17,7.
+- Moment 3a, ja: noemt de afwijking aan het begin blijvend; blijvend is wat overblijft als vraag en nodig gelijk zijn.
 - Moment 4, A: de leerling denkt dat KP niets uitmaakt. C: omgedraaid. D: sterker verward met trager.
 
 **Slide 17, 4 minuten: werkblad opdracht 1, KP 40.**
@@ -194,10 +198,10 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- M2.7` vanuit `tooling/projects/informatica`). Slide 4 en 16 zijn interactief en hangen niet aan de klikken: bedien ze in het venster dat de klas ziet.
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md). Slide 4 en 16 zijn interactief en hangen niet aan de klikken: bedien ze in het venster dat de klas ziet.
+- Het [werkblad](werkblad.md), één per leerling. De uitkomsten van opdracht 2 (hoogste temperatuur, laagste na minuut 20, afwijking na 60 minuten) zijn: KP 10: 18,0, 17,3 en 2,3; KP 40: 20,5, 18,9 en 0,6; KP 100: 21,2, 19,3 en 0,4; KP 400: 21,6, 19,7 en 0,1. Aan/uit haalt 21,9. Bij KP 40 is de blijvende afwijking 0,7 (opdracht 3b), met KP 400 komt de kamer het dichtst bij 20 maar schiet hij het verst door.
 - Wisbordjes, stiften en briefjes voor het exit-ticket.
-- `materiaal/regelaar.py`: de nagebootste kamer met de regelaar, voor Python 3.11 of nieuwer (bijvoorbeeld Thonny). Alle getallen in het deck en de antwoorden komen hieruit. Hij rekent in hele minuten zonder `sleep` of pinnen, zodat de getallen niet verschuiven door afronding van een ruwe meting.
+- `materiaal/regelaar.py`: de nagebootste kamer met de regelaar, voor Python 3.11 of nieuwer (bijvoorbeeld Thonny). Alle getallen in de dia's en op het werkblad komen hieruit. Hij rekent in hele minuten zonder `sleep` of pinnen, zodat de getallen niet verschuiven door afronding van een ruwe meting.
 - `materiaal/microbit_kamer.py`: dezelfde kamer op een micro:bit, voor opdracht 5 en als demonstratie; er is geen sensor of verwarming nodig. Op de computer draait hij met `sim_microbit.py` uit `M1.1/materiaal/` in dezelfde map. Het bestand is niet op een echte micro:bit getest en gebruikt geen f-strings, omdat oudere MicroPython-versies die niet kennen.
 - De kamerparameters (buiten 10 graden, verlies 0,03 per graad verschil per minuut, verwarming 0,01 graad per procent, traagheid 0,1) zijn gekozen om de verschillen goed te laten zien; het is geen model van een echte kamer. Er zit geen ruis in de meting.
 - Een echte opstelling, alleen als je die wilt bouwen: een temperatuursensor zoals de TMP36 op pin 0 en een verwarmingselement of lampje via `pin1.write_analog(...)` (0 tot en met 1023). Sluit een verwarming nooit rechtstreeks op een pin aan, maar via een transistor of een module met eigen voeding.

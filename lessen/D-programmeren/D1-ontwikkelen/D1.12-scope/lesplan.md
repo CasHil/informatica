@@ -61,7 +61,7 @@ Vraag daarna mondeling, uit S.1: "Je schreef daar een toestand op, zoals `WK | B
 | 2 | 10 | Een parameter is ook een vakje in het kader: de waarde gaat erin, en de enige weg terug is `return` | Functies die functies aanroepen (vwo, slide 17) |
 | 3 | 12 en 13 | Naar buiten kijken kan, maar een toekenning in een functie maakt altijd een eigen vakje | `global` (alleen noemen); `UnboundLocalError` (vwo, opdracht 5) |
 
-Slide 14 vat de drie stappen samen. Bewust niet in deze les: lijsten als argument (komt bij de lijsten) en recursie (D1.28; vwo ziet in opdracht 6 één voorbeeld).
+Slide 14 vat de drie stappen samen. Niet in deze les: lijsten als argument (komt bij de lijsten) en recursie (D1.28; vwo ziet in opdracht 6 één voorbeeld).
 
 **Slides 3 tot 6, 8 minuten.**
 
@@ -124,14 +124,18 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | De functie zet `kleur` op "rood", buiten is het "blauw": wat wordt er geprint? | A (blauw) | 1 | Speel het programma na; een leerling tekent de twee kaders |
+| 1b | 9 | De functie zet `kleur = "rood"`. Is dat vakje `kleur` een globale variabele, ja of nee? | Nee, lokaal | 1 | Wijs het kader van de functie aan: het vakje ligt daarin |
 | 2 | 11 | `tel()` drie keer aanroepen: wat komt er op het scherm? | B (1 1 1) | 1 | Teken op het bord drie keer een kader en veeg het uit |
+| 2b | 11 | Bestaat het kader van `tel()` nog als de functie klaar is, ja of nee? | Nee | 1 | Veeg op het bord het kader uit |
 | 3 | 12 | De functie gebruikt `bonus` uit het hoofdprogramma: wat wordt er geprint? | A (15) | 3 | Slide 13 legt het direct uit; moment 4 controleert opnieuw |
 | 4 | 15 | Werkblad 2c: de uitvoer | 4 8 | 1 en 3 | 2c samen op het bord met kaders |
 
 Doel 2 controleer je in opdracht 4, waar je bij iedereen op het scherm meekijkt, en in het exit-ticket. Wat een fout antwoord betekent:
 
 - Moment 1, B (rood): er is volgens de leerling maar één vakje `kleur`. Terug naar slide 8, klik 4.
+- Moment 1b, ja: de leerling noemt elk vakje met dezelfde naam globaal, of denkt dat alles uit het hoofdprogramma komt.
 - Moment 2, A (1 2 3): het vakje `teller` blijft volgens de leerling bestaan tussen de aanroepen. Dit moet deze vraag vangen.
+- Moment 2b, ja: de leerling denkt dat het kader tot de volgende aanroep blijft bestaan.
 - Moment 3, D (een foutmelding): de leerling past de regel van stap 1 te streng toe. Goed gedacht; zeg dat erbij. Naar buiten kijken kan, van buiten naar binnen niet. B (10): een onbekende naam is volgens de leerling nul.
 - Moment 4, `8 16`: de functie verandert volgens de leerling het globale `getal`. `4 16`: de uitkomst van regel 6 blijft volgens de leerling ergens bewaard.
 
@@ -206,4 +210,4 @@ Na de les: vraag 1 goed … %, 100 … %. Vraag 2 `return` en opvangen … %, al
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 en 5. Opdracht 1, 2, 3, 6 en 7 zijn op papier.
 - De `NameError` is in elke versie van Python 3 gelijk. De `UnboundLocalError` van opdracht 5e luidt in Python 3.10 en ouder `local variable 'teller' referenced before assignment`.
-- Slide 8, 10 en 17 gebruiken het gedeelde onderdeel `GeheugenSpoor`: `CodeSpoor` met een tijdelijk kader per aanroep. Het beeld hangt aan het kliknummer. Slide 17 is alleen voor de vwo-groep; de klok van slide 16 is dan niet in beeld, dus houd de tijd zelf bij.
+- Slide 8, 10 en 17 zijn animaties met een tijdelijk kader per aanroep. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde. Slide 17 is alleen voor de vwo-groep; de klok van slide 16 is dan niet in beeld, dus houd de tijd zelf bij.

@@ -35,23 +35,6 @@ Veelgemaakte fout: nummer 3 als F, omdat er "kaartlezer" in staat. Het stuurprog
 
 **a.** (T1)
 
-| stap | letter | laag |
-| --- | --- | --- |
-| 1 | d | T |
-| 2 | b | T |
-| 3 | c | L |
-| 4 | a | F |
-| 5 | f | L |
-| 6 | e | T |
-
-Stap 2 is T: de app stelt de vraag. Wie L invult, ziet "vraagt het besturingssysteem" als iets wat het besturingssysteem doet. Wijs op wie de vraag stelt.
-
-**b.** (T2) De logische laag, via het stuurprogramma van de camera. De camera-app kent niet elke camera. Het besturingssysteem zorgt dat de app altijd op dezelfde manier om een foto kan vragen.
-
-## Opdracht 4
-
-**a.** (T1)
-
 | nr | situatie | laag |
 | --- | --- | --- |
 | 1 | Spotify installeren | toepassing |
@@ -64,6 +47,23 @@ Stap 2 is T: de app stelt de vraag. Wie L invult, ziet "vraagt het besturingssys
 Een sterke leerling merkt bij 4 misschien op dat een ander type scherm een nieuw stuurprogramma kan vragen; dan verandert ook de logische laag. Goed, maar niet nodig.
 
 **b.** (T2) Je hoeft je telefoon en je besturingssysteem niet te vervangen om een app te installeren.
+
+## Opdracht 4
+
+**a.** (T1)
+
+| stap | letter | laag |
+| --- | --- | --- |
+| 1 | d | T |
+| 2 | b | T |
+| 3 | c | L |
+| 4 | a | F |
+| 5 | f | L |
+| 6 | e | T |
+
+Stap 2 is T: de app stelt de vraag. Wie L invult, ziet "vraagt het besturingssysteem" als iets wat het besturingssysteem doet. Wijs op wie de vraag stelt.
+
+**b.** (T2) De logische laag, via het stuurprogramma van de camera. De camera-app kent niet elke camera. Het besturingssysteem zorgt dat de app altijd op dezelfde manier om een foto kan vragen.
 
 ## Opdracht 5
 

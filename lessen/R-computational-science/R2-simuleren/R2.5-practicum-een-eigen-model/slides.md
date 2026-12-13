@@ -67,6 +67,7 @@ clicks: 5
 ONTDEKKEN en CONTROLE 1 (0:06 tot 0:09). De modelkaart van het programma dat 55 m/s gaf. Het verschijnsel staat er al. Vóór elke klik schrijven de tweetallen op het wisbordje wat ze op die regel verwachten; ik loop langs en kies er één. De klas let erop of het antwoord past bij wat er verschijnt. Na klik 5 verklaart een leerling waarom de laatste regel erbij hoort.
 Bij klik 1: de toestand, het getal dat verandert. Bij klik 2: de modelregel. Bij klik 3: de instellingen g en c. Bij klik 4: het begin, de tijdstap van 1 seconde (R1.3) en hoe lang. Bij klik 5: het controlefeit. Die regel vergeten de meeste tweetallen; ik vraag dan: "Wat is dit en waarom staat het erbij?"
 Wisbordvraag (controle 1, doel 1): "Een leerling draait haar eigen programma, ziet 42 en schrijft dat op als controlefeit op de modelkaart. Is dat een geldig controlefeit, ja of nee?" Goed is nee: een controlefeit weet je zonder je programma.
+Mondeling erachteraan: "De Python-code van de springer: is dat de modelkaart? Ja of nee?" Goed: nee, de kaart schrijf je vóór het programma. Wie ja zegt, ziet de kaart als het programma.
 Ik zeg: "Vijf dingen op één kaart. Als je die kunt invullen, kun je het programma schrijven. Als je de laatste regel niet kunt invullen, weet je straks niet of je programma klopt."
 c is zo gekozen dat de eindsnelheid ongeveer 55 m/s is: de wortel uit 9,8 gedeeld door 0,0032 is 55,3.
 -->
@@ -121,7 +122,7 @@ const stappen = [
 
 <!--
 VOORDOEN, hardop denken (0:10 tot 0:15). Eén klik per denkstap. Het programma is het model van de modelkaart, drie stappen lang. Het is dezelfde indeling als bij het thee-model van R1.2; de lus is die van R1.3, met een tijdstap van 1 seconde.
-Ik loop de code regel voor regel na en noem de waarden hardop. Bij klik 4 en 6 rekent de klas mee op het wisbordje; ze letten erop of hun getal gelijk is aan het getal in het vakje, en een leerling verklaart waarom de winst per seconde kleiner wordt. Haakt iemand af, dan doe ik één stap nog eens op het bord. Ik zeg bij klik 4 en 6 eerst de handrekening hardop en vergelijk dan met het getal in het vakje:
+Ik loop de code regel voor regel na en noem de waarden hardop. Bij klik 4 en 6 rekent de klas mee op het wisbordje; ze letten erop of hun getal gelijk is aan het getal in het vakje, en een leerling verklaart waarom de winst per seconde kleiner wordt. Haakt iemand af, dan doe ik één stap nog eens op het bord. Wie twijfelt, krijgt een vraag: "Wat weet je nu al?" Ik zeg bij klik 4 en 6 eerst de handrekening hardop en vergelijk dan met het getal in het vakje:
 Bij klik 1 tot 3: "Eerst de toestand, dan de twee instellingen. Dat is de kaart."
 Bij klik 4: "Nieuwe snelheid is oude snelheid plus 9,8 min de luchtweerstand. De luchtweerstand is nul, want ik val nog niet. Dus 9,8."
 Bij klik 5: "En de print laat 1 en 9,8 zien. Dit klopt met mijn handrekening."
@@ -172,6 +173,7 @@ UITLEG stap 3 (0:17 tot 0:19). Eén nieuw idee: je bouwt in stappen en controlee
 2. "De lus. Eerst drie stappen: klopt het nog met mijn handrekening? Dan de hele duur. Ik kijk of het getal doet wat ik verwacht: stijgen, dalen of gelijk blijven."
 3. "De uitvoer. Print niet alle honderd stappen, maar bijvoorbeeld elke vijfde."
 4. "Het controlefeit. Ik leg de uitvoer ernaast en schrijf in mijn logboek of het klopt."
+Wisbordvraag: "Een tweetal laat de lus meteen honderd stappen draaien en krijgt 3000 als uitkomst. Bij welke bouwstap had het de fout eerder gezien?" Goed: stap 1 of 2, bij één stap of drie stappen naast de handrekening.
 Dit is opdracht 4a tot en met 4d op het werkblad. Dit komt niet in deze les: grafieken met een bibliotheek, en meerdere modellen tegelijk.
 -->
 
@@ -239,6 +241,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:23 tot 0:24). Alle wisbordjes gaan tegelijk omhoog. Goed is A: het model remt af als het aantal de plaats nadert, dus het aantal gaat naar 1000.
 Wie B of D kiest, vergeet de rem (1 min aantal gedeeld door plaats). Wie C kiest, denkt dat het uitsterft.
+Mondeling erachteraan: "Bij de konijnen: is groei 0,5 de toestand? Ja of nee?" Goed: nee, de toestand is het aantal konijnen; groei is een instelling. Wie ja zegt, verwart toestand en instelling.
 Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: sparen met bijstorten, met de formule als controlefeit.
 Daarna starten de tweetallen. Wie nog geen model heeft gekozen, kiest nu.
 -->

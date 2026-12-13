@@ -74,7 +74,7 @@ Zeg tot klik 2 niets over de drie eigenschappen. Helpende vragen: "Wat is er bes
 
 **Slide 7, 2 minuten.** Klik 4 is onloochenbaarheid: "Je kunt niet ontkennen dat je iets deed of verstuurde", zoals bij een bestelling met een digitale handtekening. Hoe dat werkt, komt in E2.2. De rest van de les gaat over de eerste drie.
 
-**Slides 11 tot 13, 3 minuten.** Geef de bedreigingen hun namen (slide 11). Zeg bij overbelasting dat het ook zonder aanvaller kan: een druk kaartverkoopmoment. Slide 13: phishing misleidt de mens, niet de machine.
+**Slides 11 tot 13, 3 minuten.** Geef de bedreigingen hun namen (slide 11). Zeg bij overbelasting dat het ook zonder aanvaller kan: een druk kaartverkoopmoment. Pas de namen daarna toe op een nieuw geval, op de wisbordjes: "In de trein ziet iemand op de open wifi welke sites jij opent. Welke van de vier namen past?" Goed: afluisteren of onderscheppen (logische laag). Slide 13: phishing misleidt de mens, niet de machine.
 
 ## Voordoen (hardop denken)
 
@@ -102,7 +102,11 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Scherm stuk: welke laag? | A (fysiek) | voorkennis | Telefoononderdelen in de lagen op het bord |
 | 2 | 8 | Leerling kopieert stiekem het toetsbestand: wat is geraakt? | B (vertrouwelijkheid) | 1 | Twee kaartjes van slide 5 als vraag |
+| 2b | 8 | Is een server die onbereikbaar is een voorbeeld van vertrouwelijkheid? (ja of nee) | Nee | 1 | Herhaal: vertrouwelijkheid gaat over wie het ziet; onbereikbaar is beschikbaarheid |
+| 2c | 8 | Een leerling kopieert het toetsbestand. Is de integriteit geraakt? (ja of nee) | Nee | 1 | Vraag: "Is het bestand veranderd?" Een kopie verandert niets |
+| 2d | 8 | Een vinder leest de klaslijst op een usb-stick. Is de beschikbaarheid geraakt? (ja of nee) | Nee | 1 | Vraag: "Kon de school er nog bij?" Ja, dus alleen vertrouwelijkheid |
 | 3 | 10 | Kat trekt de stekker uit de server: welke laag, welke eigenschap? | C (fysiek, beschikbaarheid) | 2 | Slide 9: "Wat raak je aan om het te herstellen?" |
+| 3b | 10 | Bij open wifi is de zwakke plek het signaal door de lucht. Ja of nee? | Nee | 2 | Herhaal: de zwakke plek is dat de pakketjes leesbaar zijn, dus de logische laag |
 | 4 | 12 | Virus kopieert, verandert en sluit buiten: wat is geraakt? | D (alle drie) | 3 | Laat per werkwoord de eigenschap noemen |
 | 4b | 13 | Nepmail vraagt je wachtwoord: wat is dit? | B (phishing) | 1 | Vraag: "Is er iets stuk aan de computer?" |
 | 5 | 14 | Derde geval van opdracht 1: eigenschap en laag | beschikbaarheid, logische laag | 1, 2, 3 | Doe geval G van opdracht 2 samen |
@@ -110,6 +114,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 2, A: "gestolen" voelt als "kwijt". Vraag: "Kan de docent het bestand nog openen?" D: kijkt niet per eigenschap.
+- Moment 2b, 2c of 2d, ja: de leerling noemt bij elk geval dezelfde eigenschap en kijkt niet naar wat er precies mis is.
+- Moment 3b, ja: de leerling zet de laag waar hij de schade ziet.
 - Moment 3, B: de pakketjes zijn niet het probleem. A: niemand ziet iets wat hij niet mag zien. D: de app is in orde.
 - Moment 4, A, B of C: leest één werkwoord. Elk werkwoord raakt een andere eigenschap.
 - Moment 4b, A: er is geen nepverkeer. C: denkt dat elke aanval met code werkt. D: kijkt naar hardware.
@@ -118,7 +124,7 @@ Wat een fout antwoord betekent:
 **Slide 14, 6 minuten: werkblad opdracht 1.**
 
 1. Doe het eerste geval voor: "Niemand kan erbij: beschikbaarheid. Stroom is hardware: fysieke laag."
-2. Het tweede geval samen; de klas zegt voor (integriteit, toepassingslaag).
+2. Het tweede geval samen; de klas zegt voor (integriteit, toepassingslaag). Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 3. Het derde geval doet iedereen alleen op het wisbordje (moment 5).
 
 ## Zelfstandig werken

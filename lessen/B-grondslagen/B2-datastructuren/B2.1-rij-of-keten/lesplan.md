@@ -103,13 +103,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 11 | Je hebt alleen de kop. Hoeveel knopen bekijk je om Eva te vinden? | C (4) | 1, 2 | Slide 7 opnieuw, de klas telt mee |
+| 1b | 11 | Namen op briefjes, en op elk briefje staat wie er daarna komt. Is dat een rij? (ja of nee) | Nee | 1 | Herhaal: in een rij liggen de elementen naast elkaar in vakjes; wijzers horen bij een keten |
 | 2 | 13 | Wat gaat mis als Noor eerst naar Mila wijst? | A (de rest van de keten is kwijt) | 1 | Slide 12, klik 5 en 6 andersom; de klas zegt wat er gebeurt |
+| 2b | 13 | Index 3 van een rij. Is dat een wijzer? (ja of nee) | Nee | 1 | Herhaal: een wijzer zegt welke knoop er na deze komt; een index is een plek in de rij |
 | 3 | 16 | Rij van 1000: voorin invoegen kost 1001 stappen. En bij 2000? | D (2001) | 2 | Rijen van 4 en 8 op het bord, tel de verplaatsingen |
 | 4 | 17 | 1000 berichten, nieuwste voorin, je leest de eerste tien: welke structuur? | B (keten, voorin is 2 stappen) | 3 | Schrijf per structuur beide taken uit: invoegen en lezen |
+| 4b | 17 | Een rij met een leeg vakje achteraan. Is dat een keten? (ja of nee) | Nee | 3 | Herhaal: een keten bestaat uit knopen met wijzers; een leeg vakje is gewoon ruimte in een rij |
 | 5 | 18 | Opdracht 1c: Mo achteraan | rij 1, keten 7 | 1, 2 | Opdracht 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling ziet een rij overal waar namen bij elkaar staan.
+- Moment 2b, ja: de leerling ziet een wijzer als een plaatsnummer.
+- Moment 4b, ja: de leerling noemt elke lijst met een staart een keten.
 - Moment 1: B (3) telt de wijzers in plaats van de knopen; A (1) denkt aan een rij; D (5) loopt door tot Lars.
 - Moment 2: C (de volgorde maakt niet uit) ziet de wijzers als losse dingen; laat het op papier proberen met één potlood. B of D: leest de vraag niet goed.
 - Moment 3: A (1002) denkt aan "één erbij" zoals bij binair zoeken. B (1001) denkt dat het gelijk blijft; dat geldt voor de keten. C (4002) denkt kwadratisch.
@@ -141,7 +147,7 @@ Op de slide staat:
 | 2 | Stappen bij n = 1000 en n = 2000 | in de les, 4 min. | in de les, 3 min. |
 | 3 | Kiezen in drie situaties | in de les, 3 min. | in de les, 2 min. |
 | 4a, 4b | `pak` volgen en de keten tekenen | in de les, 3 min. | huiswerk |
-| 4c tot en met 4e | Index van Eva, de foutmelding, Mo voorin | huiswerk | huiswerk |
+| 4c tot en met 4f | Index van Eva, de foutmelding, Mo voorin, Mo na Daan | huiswerk | huiswerk |
 | 5a tot en met 5c | `voorin` en `lengte` schrijven, stappen van `lengte` | overslaan | in de les, 5 min. |
 | 5d | De keten als klasse (D1.26) | overslaan | extra |
 | 6 | Waarom `append` gemiddeld een vast aantal stappen kost | overslaan | huiswerk |
@@ -187,10 +193,9 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goe
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- B2.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 7 en voor wie opdracht 4 en 5 wil uitproberen. `lijst.insert(0, x)` is nieuw; het werkblad legt het in één zin uit.
 - De foutmelding bij opdracht 4d is `TypeError: list indices must be integers or slices, not NoneType`. In Python 3.10 en ouder ontbreken alleen de `^^^^`-tekens in de traceback.
-- Slides 4, 6, 7, 10, 12 en 15 tonen bij elk kliknummer hetzelfde beeld, ook als je terugklikt of direct naar de slide springt.
+- Slide 4, 6, 7, 10, 12 en 15 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.
 - Bron: CPython maakt een vol geraakte lijst ongeveer een achtste groter, niet twee keer zo groot (`list_resize` in `Objects/listobject.c`). Opdracht 6 rekent met verdubbelen; het gemiddelde per `append` blijft in beide gevallen een vast getal.

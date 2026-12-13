@@ -125,19 +125,27 @@ De code van `punten.py` is alleen de drager van de versies; loop hem niet regel 
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2, 3 en 4 pas verder als ongeveer 80% het goed heeft; moment 1 is een voorspelling. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje. Er is geen aparte inoefening op papier: deel A is de inoefening.
 
+**Wij doen, slide 9 naar 10.** Na moment 2 bedenkt de klas samen de boodschap voor een nieuwe wijziging: je hebt `maximum` toegevoegd en het werkt. Help met een vraag: "Wat werkt er nu?" Schrijf de boodschap op het bord. Daarna kiest elke leerling zelf de boodschap voor stap 3.
+
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Wat blijft er over na drie keer opslaan? | B (alleen die van Daan) | voorspelling | Slide 4 laat het zien |
 | 2 | 9 | Welke boodschap helpt je over een week? | D ("Percentage per speler toont 80 bij 8 van 10") | 1 | Terug naar slide 8; verbeter samen "fix" |
+| 2b | 9 | Je slaat `punten.py` op in dezelfde map. Is dat een commit? (ja of nee) | Nee | 1 | Zeg: een commit staat in de geschiedenis, opslaan niet |
 | 3 | 12 | Commit drie maakt alles kapot. Wat doe je? | B (terugdraaien) | 2 | Terug naar slide 11, klik 3; een leerling doet stap 5 voor |
+| 3b | 12 | Een map met `def1`, `def2` en `def3` heet `def_definitief`. Is dat een geschiedenis? (ja of nee) | Nee | 2 | Vraag: "Welke werkt? Wat veranderde er?" Een geschiedenis zegt dat |
 | 4 | 15 | Welke taakkaart is goed? | C (`percentage(speler)`, eigenaar Lotte, klaar als 8 van 10 geeft 80) | 3 | Terug naar slide 14, klik 3 |
+| 4b | 15 | De eisenlijst van de groep hangt op de muur. Is dat een takenbord? (ja of nee) | Nee | 3 | Vraag: "Wie doet wat, en wanneer is het klaar?" Dat staat er niet |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: de leerling denkt dat de computer wijzigingen samenvoegt. C: hij denkt dat de eerste wint.
 - Moment 2, A of B: wat hij deed, niet wat het oplevert. C: weer kopienamen.
+- Moment 2b, ja: de leerling ziet opslaan en vastleggen als hetzelfde.
 - Moment 3, A: vergeet dat eerdere versies goed waren. C: gebruikt het systeem niet. D: wacht op een ander.
+- Moment 3b, ja: de leerling ziet een map met kopieën als versiebeheer.
 - Moment 4, A: "iedereen" is geen eigenaar. B: "het werkt" is niet te controleren. D: "mooi" is een smaak.
+- Moment 4b, ja: de leerling ziet een lijst met eisen als een plan.
 
 **Afteken-punt 1 (ieder voor zich, rond 0:26).** Een groepsgenoot tekent af: vier regels in de geschiedenis, waarvan één terugdraaiing, en `punten.py` print 10 en 3.3333333333333335. Jij doet steekproeven, eerst bij wie bij moment 2 twijfelde.
 
