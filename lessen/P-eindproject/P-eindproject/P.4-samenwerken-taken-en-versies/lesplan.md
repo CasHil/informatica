@@ -16,7 +16,7 @@
 
 **Het voorbeeldproduct** in P.4 tot en met P.6 is een aanwezigheidslijst voor Noor, een tweede programma voor dezelfde trainer. Zeg dat in de les, anders vragen leerlingen waarom de functies anders heten dan in P.3. De eisen: M1 het percentage aanwezig per speler tonen, M2 de aanwezigheid van een training invoeren, M3 een speler toevoegen, S1 bewaren in een bestand, C1 spelers onder de 50 procent markeren. Het team: Sam, Yara, Daan en Lotte.
 
-**Het project.** Deze les levert mijlpaal 4 op, plan en afspraken ([beoordelingsmodel](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject)):
+**Het project.** Deze les levert mijlpaal 4 op, plan en afspraken:
 
 - versiebeheer opgezet: afteken-punt 1, plus een lege repository per groep die je vooraf maakt;
 - taken per leerling: het takenbord, afteken-punt 2;
@@ -128,9 +128,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2, 3 en 4 pas verder
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Wat blijft er over na drie keer opslaan? | B (alleen die van Daan) | voorspelling | Slide 4 laat het zien |
-| 2 | 9 | Welke boodschap helpt je over een week? | D | 1 | Terug naar slide 8; verbeter samen "fix" |
+| 2 | 9 | Welke boodschap helpt je over een week? | D ("Percentage per speler toont 80 bij 8 van 10") | 1 | Terug naar slide 8; verbeter samen "fix" |
 | 3 | 12 | Commit drie maakt alles kapot. Wat doe je? | B (terugdraaien) | 2 | Terug naar slide 11, klik 3; een leerling doet stap 5 voor |
-| 4 | 15 | Welke taakkaart is goed? | C | 3 | Terug naar slide 14, klik 3 |
+| 4 | 15 | Welke taakkaart is goed? | C (`percentage(speler)`, eigenaar Lotte, klaar als 8 van 10 geeft 80) | 3 | Terug naar slide 14, klik 3 |
 
 Wat een fout antwoord betekent:
 
@@ -209,7 +209,7 @@ Slide 18: "In P.5 bouwen we de dunste lijn door het product en delen we de versi
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met de uitvoer van de oefenmap en een ingevuld bord.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Python op elke computer, en `punten_1.py` en `punten_2.py` in de gedeelde map.
 - Eén programma voor versiebeheer voor de hele klas: GitHub Desktop (knoppen), Visual Studio Code (paneel Source Control) of de terminal. Thonny heeft geen git.
 - **Nakijken:** de namen van knoppen verschillen per versie en taal. Probeer het vooraf op een schoolcomputer en vul de kolom met knoppen op het werkblad samen in. VS Code heeft geen knop om terug te draaien; gebruik dan `git revert --no-edit <id>` in de terminal. Kijk ook of git geïnstalleerd is en of GitHub Desktop zonder account werkt.

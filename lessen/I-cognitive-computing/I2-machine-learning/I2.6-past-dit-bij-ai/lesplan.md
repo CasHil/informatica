@@ -82,7 +82,7 @@ Helpende vragen: "Kan iemand de regel opschrijven?", "Hoe erg is één fout?" en
 3. Klik 2, per cijfer: 7 van 12 tegen 5 van 12.
 4. Klik 3, beide samen: met een 9 in wijk B (2 van 6) kom je minder vaak binnen dan met een 5 in wijk A (4 van 6).
 
-Zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat, en dat zijn besluiten van mensen." Noem de kolom "club" alvast: die komt in de volgende vraag terug.
+Zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat, en dat zijn besluiten van mensen." Stel daarna moment 2 op het wisbordje: "Een rekenfout in de code waardoor prijzen te hoog zijn: is dat een vooroordeel in de data, ja of nee?" (Nee: dat is een programmeerfout, geen patroon in de trainingsdata.) Noem de kolom "club" alvast: die komt in de volgende vraag terug.
 
 **Slide 11, 3 minuten.** De Europese AI-verordening deelt AI-systemen in vier klassen in. Hoe groter de gevolgen, hoe meer eisen, zoals toezicht van een mens. Vraag: "Waar valt de extra begeleiding van slide 7?" Hoog risico (onderwijs).
 
@@ -106,28 +106,30 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Een app controleert of een getal priem is. Wat past? | A (regels) | 1 | Slide 4, probleem 1 en 4: kun je de regel opschrijven? |
-| 2 | 10 | Je haalt de kolom "wijk" weg. Is het probleem weg? | B (nee, een andere kolom verraadt de wijk) | 2 | Werkblad opdracht 2c: de club geeft hetzelfde beeld |
-| 3 | 12 | Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? | D (een mens die nakijkt en herstelt) | 3 | Slide 11: wat staat bovenaan, en waarom? |
-| 4 | 13 | Casus 1b: regels, model of mens? | A (regels) | 1 | Doe 1b samen |
+| 2 | 9 | Een rekenfout in code maakt prijzen te hoog: vooroordeel in de data, ja of nee? | Nee | 2 | Slide 9: een vooroordeel zit in eerdere besluiten, niet in een bug |
+| 3 | 10 | Je haalt de kolom "wijk" weg. Is het probleem weg? | B (nee, een andere kolom verraadt de wijk) | 2 | Werkblad opdracht 2c: de club geeft hetzelfde beeld |
+| 4 | 12 | Een model helpt bij toeslagen en heeft meestal gelijk. Wat blijft nodig? | D (een mens die nakijkt en herstelt) | 3 | Slide 11: wat staat bovenaan, en waarom? |
+| 5 | 13 | Casus 1b: regels, model of mens? | A (regels) | 1 | Doe 1b samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: de leerling denkt dat AI altijd beter is. C: een regel is juist sneller, goedkoper en uit te leggen. D: de leerling snapt het probleem niet.
-- Moment 2, A: de leerling denkt dat een kolom weghalen de oorzaak weghaalt. C: de leerling denkt dat de data dan onbruikbaar zijn.
-- Moment 3, A: de leerling vergeet wie de andere 5% zijn. B: een model zonder fouten bestaat niet. C: dan is niemand verantwoordelijk.
-- Moment 4, B: de leerling denkt dat AI slimmer is dan een regel. Vraag door op de drie vragen.
+- Moment 2, Ja: de leerling noemt elke fout in een programma een vooroordeel, in plaats van een scheef patroon in de trainingsdata.
+- Moment 3, A: de leerling denkt dat een kolom weghalen de oorzaak weghaalt. C: de leerling denkt dat de data dan onbruikbaar zijn.
+- Moment 4, A: de leerling vergeet wie de andere 5% zijn. B: een model zonder fouten bestaat niet. C: dan is niemand verantwoordelijk.
+- Moment 5, B: de leerling denkt dat AI slimmer is dan een regel. Vraag door op de drie vragen.
 
-Zeg bij moment 3 dat ook 95% op de testdata niets zegt over eerlijkheid: testdata uit dezelfde oude besluiten meet alleen hoe goed het model die besluiten nadoet. Een kort voorbeeld zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij de kinderopvangtoeslag nationaliteit onrechtmatig gebruikte.
+Zeg bij moment 4 dat ook 95% op de testdata niets zegt over eerlijkheid: testdata uit dezelfde oude besluiten meet alleen hoe goed het model die besluiten nadoet. Een kort voorbeeld zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij de kinderopvangtoeslag nationaliteit onrechtmatig gebruikte.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
 1. De casus van slide 7 heb je al voorgedaan.
-2. Casus 1a samen: de klas noemt de drie antwoorden, jij schrijft ze op. Klik dan voor het antwoord.
-3. Casus 1b alleen. Daarna moment 4.
+2. Casus 1a doe je samen met de klas op wisbordjes. Help met een vraag ("Kun je de regel precies opschrijven?"), niet met het antwoord. Klik dan voor het antwoord.
+3. Casus 1b alleen. Daarna moment 5.
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Begin pas als moment 2 en 3 goed gingen; doe anders eerst casus 1b klassikaal.
+**Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst casus 1b klassikaal.
 
 De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 3 (vwo, computer), 4 en 5 zijn huiswerk.
 
@@ -140,7 +142,7 @@ De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vw
 | 5 | vastzetting | Vier systemen in een risicoklasse | huiswerk | huiswerk |
 | 6 | synthese | Een eigen probleem beoordelen | extra | extra |
 
-Wie bij moment 2 of 3 fout had, maakt eerst met jou casus 1b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1) of "Hoe controleer je dat je telling klopt?" (opdracht 2).
+Wie bij moment 3 of 4 fout had, maakt eerst met jou casus 1b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1) of "Hoe controleer je dat je telling klopt?" (opdracht 2).
 
 ## Afsluiting (exit-ticket)
 
@@ -175,17 +177,17 @@ Na de les: vraag 1, alle drie … %. Vraag 2: "een andere kolom verraadt de groe
 | AI is altijd beter dan regels | Moment 1, B of C | Stel eerst de vraag "Kun je de regel opschrijven?" | Slide 4, probleem 1 en 4: een regel is exact en uit te leggen | hypothese |
 | Een computer is neutraal | "Het is een machine, dus eerlijk" | Laat bij slide 9 eerst voorspellen | Slide 9: het model leert de besluiten van mensen | hypothese |
 | Het vooroordeel zit in het model zelf | "Het model is racistisch" | Zeg "het model telt wat in de data staat" | De data laten het verleden zien | hypothese |
-| Een kolom weghalen lost het op | Moment 2, A | Laat in opdracht 2 per wijk én per club tellen | Opdracht 2c: club geeft hetzelfde beeld | hypothese |
-| 95% goed is goed genoeg | Moment 3, A | Vraag bij elk percentage wie de rest is | "Wie zijn de andere 5%?" | hypothese |
+| Een kolom weghalen lost het op | Moment 3, A | Laat in opdracht 2 per wijk én per club tellen | Opdracht 2c: club geeft hetzelfde beeld | hypothese |
+| 95% goed is goed genoeg | Moment 4, A | Vraag bij elk percentage wie de rest is | "Wie zijn de andere 5%?" | hypothese |
 | Een mens die meekijkt, lost alles op | "Er kijkt toch iemand naar" | Zeg wat die mens moet kunnen | Alleen als die mens kan nakijken, herstellen en tijd heeft | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 3 (vwo, huiswerk).
 - De map `materiaal` van I3.1, om op slide 16 uit te delen.
-- Bronnen (regels en voorbeelden veranderen; deze lijst is uit eigen kennis opgesteld, zonder de bronnen te openen):
+- Bronnen (regels en voorbeelden veranderen):
   - Verordening (EU) 2024/1689, de AI-verordening: in werking sinds 1 augustus 2024. Verboden praktijken vanaf 2 februari 2025, regels voor algemene AI-modellen vanaf 2 augustus 2025, de meeste regels voor hoog risico vanaf 2 augustus 2026. Nakijken: de datums (eind 2025 lag er een voorstel om delen uit te stellen) en de stand in december 2026, op eur-lex.europa.eu en digital-strategy.ec.europa.eu.
   - De vier klassen op slide 11 komen uit de uitleg van de Europese Commissie; de voorbeelden zijn algemeen gehouden. Nakijken: of de voorbeelden nog kloppen.
   - Jeffrey Dastin, Reuters (2018): een selectiemodel voor sollicitaties van een groot techbedrijf benadeelde vrouwen, omdat het leerde van eerdere aannames; het bedrijf stopte ermee. Nakijken: de feiten. Noem het in de les "een groot techbedrijf".

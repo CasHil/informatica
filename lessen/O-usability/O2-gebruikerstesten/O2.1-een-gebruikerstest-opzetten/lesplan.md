@@ -84,7 +84,7 @@ Zeg tot slide 5 niets over scenario's of testvragen.
 2. Slide 9: maak per klik "Is de app goed?" concreter. Vraag bij elke klik: "Hoe zie je dat het ja is?" Slide 10 is moment 2.
 3. Slide 11: laat voorspellen wat klasgenoten als testers opleveren. Een leerling legt uit waarom klasgenoten vaker slagen dan de leden. Koppel het aan O1.4: bij 60-plussers zijn zien en bewegen vaker een beperking. Slide 12 is moment 3.
 
-**Slide 13, 2 minuten.** Laat bij elke zin van het draaiboek zeggen waarom die erin staat. Toestemming zit in de zin "Je mag altijd stoppen".
+**Slide 13, 2 minuten.** Laat bij elke zin van het draaiboek zeggen waarom die erin staat. Toestemming zit in de zin "Je mag altijd stoppen". Pas het toe op een nieuw geval: "Een tester twijfelt en kijkt jou aan tijdens de test. Welke zin uit het draaiboek helpt vooraf?" ("Ik test de app, niet jou.")
 
 ## Voordoen (hardop denken)
 
@@ -119,7 +119,7 @@ Wat een fout antwoord betekent:
 - Moment 4, B: de klasgenoot is niet de doelgroep; die tijd telt niet mee.
 - Moment 5, "Huur een fiets via de app": dat noemt een actie van het scherm. Vraag: "Wat wil je, en waarom nu?"
 
-**Slide 16, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft alleen, 2 minuten, op het wisbordje. Klik daarna het voorbeeld.
+**Slide 16, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft alleen, 2 minuten, op het wisbordje. Loopt iemand vast, help dan met een vraag ("Wat wil je bereiken, en waarom nu?"). Klik daarna het voorbeeld.
 
 ## Zelfstandig werken
 
@@ -176,7 +176,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Schreef minder dan 80% bij 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Vwo: een computer met Python voor opdracht 3c (thuis).
 - Er zijn geen echte merken of personen gebruikt (Leesplein, Fietsklik en de zes testers).

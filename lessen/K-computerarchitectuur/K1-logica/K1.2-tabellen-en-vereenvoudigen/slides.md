@@ -79,7 +79,7 @@ build: words
 
 <!--
 UITLEG stap 1 (0:11). Eén nieuw idee, net ontdekt: gelijke formules (ook wel equivalent). Ze hoeven er niet hetzelfde uit te zien, de uitkomst is voor alle standen dezelfde.
-Dat is ook de manier om het te bewijzen: een tabel. Bewust niet: regels om om te schrijven; dat komt zo.
+Dat is ook de manier om het te bewijzen: een tabel. Nog niet: regels om om te schrijven; dat komt zo.
 -->
 
 ---
@@ -99,7 +99,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). Per doel een werkwoord en hoe je het laat zien: maken (toepassen), bepalen (analyseren), vereenvoudigen (toepassen).
 Waarom dit ertoe doet: een kortere formule is een kleinere schakeling, met minder poorten en dus minder chip, stroom en rekentijd. Drie schakelaars is wat een optelschakeling nodig heeft (K2.2). En met een tabel kun je altijd controleren of een omgeschreven formule nog klopt.
-Bewust niet vandaag: schakelingen tekenen (K2.1) en alle regels van de Booleaanse algebra uit je hoofd leren: de regelkaart op het werkblad mag je gebruiken.
+Nog niet vandaag: schakelingen tekenen (K2.1) en alle regels van de Booleaanse algebra uit je hoofd leren: de regelkaart op het werkblad mag je gebruiken.
 -->
 
 ---
@@ -174,6 +174,7 @@ UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: twee gelijke paren van de ontdek
 Ik zeg hardop: "Het NOT gaat naar binnen, en AND wordt OR, OR wordt AND. De haakjes verdwijnen."
 Bij de klik: dubbele ontkenning. "Twee keer NOT heft zich op. Denk aan doos 3 van vorige les: zet er nog een doos 3 achter en de lamp draait twee keer om, dus hij staat weer zoals hij was."
 Ik zeg: "Deze regels hoef je niet te onthouden: je kunt ze altijd met een tabel controleren. Ze staan op de regelkaart."
+CONTROLE 3 (wisbordje): "Wordt NOT (A OR B) met De Morgan gelijk aan NOT A OR NOT B, ja of nee?" (Nee: OR wordt AND.)
 -->
 
 ---
@@ -196,6 +197,7 @@ Klik 1: "NOT gaat naar binnen. A AND NOT B wordt NOT A OR NOT NOT B. Let op: de 
 Klik 2: "NOT NOT B heft zich op, dus B. Klaar: NOT A OR B."
 Klik 3: "Klopt het? Ik controleer met een tabel. A AND NOT B is 0 0 1 0, dus NOT daarvan is 1 1 0 1. NOT A OR B is ook 1 1 0 1. Gelijk."
 Ik zeg: "Elke regel heeft een naam. Wie een stap niet kan benoemen, schrijft hem niet op."
+CONTROLE 4 (wisbordje): "Mag je bij vereenvoudigen een NOT weglaten zonder regel, ja of nee?" (Nee: bij elke stap hoort een regel van de kaart.)
 -->
 
 ---
@@ -207,7 +209,7 @@ clicks: 1
 <Keuze :opties="['NOT A AND NOT B', 'A OR NOT B', 'NOT A AND B', 'A AND NOT B']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:25 tot 0:27). Doel 3. Wisbordjes.
+CONTROLE 5 (0:25 tot 0:27). Doel 3. Wisbordjes.
 Goed: D. De Morgan: NOT NOT A AND NOT B, dubbele ontkenning: A AND NOT B.
 Wie A kiest, past De Morgan toe maar laat het NOT bij A staan (vergeet het dubbele NOT). Wie B kiest, verandert AND niet in OR (of andersom). Wie C kiest, draait de verkeerde variabele om.
 Heeft minder dan 80% het goed, dan werk ik stap voor stap op het bord, met de regelnamen erbij.
@@ -229,6 +231,7 @@ clicks: 3
 UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: er zijn meer regels, en elke regel bewijs je met een tabel. Deze heet opname: A AND (A OR B) is gelijk aan A.
 Eerst laat ik de klas voorspellen: "Wat denk je: komt er A uit?" Bij klik 1 en 2 verschijnen de kolommen, bij klik 3 kolom A. "Kolom 2 en 3 zijn gelijk: de regel klopt voor alle standen."
 Ik zeg: "Dit staat op de regelkaart, met nog een paar. Jullie hoeven ze niet te leren; je moet ze kunnen gebruiken en controleren."
+Wisbordvraag: "Zijn twee rijen controleren genoeg om te bewijzen dat een regel klopt, ja of nee?" (Nee: alle rijen moeten gelijk zijn.)
 Is de tijd krap, dan sla ik deze slide over; opdracht 4 vraagt hetzelfde.
 -->
 
@@ -249,7 +252,7 @@ Zet de korte formule op je wisbordje.
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:34). Ik doe, wij doen, jij doet.
 Ik doe (1 min): eerste stap op het bord: "NOT voor een haakje, dus De Morgan: NOT A AND NOT NOT B."
-Wij doen (1 min): de klas zegt de volgende stap: NOT NOT B is B. Dus NOT A AND B.
+Wij doen (1 min): ik vraag "Welke regel past op NOT NOT B?" en de klas zegt de volgende stap: NOT NOT B is B. Dus NOT A AND B.
 Jij doet (2 min): iedereen controleert het antwoord alleen met de tabel van opdracht 3b. Dan klik ik en houden ze het wisbordje met de korte formule omhoog.
 -->
 
@@ -262,7 +265,7 @@ clicks: 1
 <Keuze :opties="['A AND NOT B', 'NOT A AND B', 'NOT A OR B', 'A OR NOT B']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:36). Doel 3. Wisbordjes.
+CONTROLE 6 (0:34 tot 0:36). Doel 3. Wisbordjes.
 Goed: B (NOT A AND B). NOT (A OR NOT B) is NOT A AND NOT NOT B, dus NOT A AND B. Tabel: A OR NOT B is 1 0 1 1, daarvan NOT is 0 1 0 0; NOT A AND B is ook 0 1 0 0.
 Wie A kiest, draait de variabelen om. Wie C kiest, verandert OR niet in AND. Wie D kiest, verwijdert het buitenste NOT zonder meer.
 Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder, dan doen we opdracht 3 nog een keer klassikaal met een andere formule, NOT (NOT A AND B).
@@ -286,8 +289,8 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7). Wie bij controle 6 onder de 80% zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
 Havo: opdracht 2 (4 minuten, acht rijen met drie kolommen), 4 (3 minuten), 6a (3 minuten). Vwo: 5 (5 minuten, acht rijen met vier kolommen), 6a (2 minuten), 6c (3 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer).
 Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is).

@@ -43,7 +43,7 @@ Vaste woorden: **vuistregel** (in het vak: heuristiek), **regel 1 tot en met 10*
 
 Het langste stuk uitleg achter elkaar loopt van slide 4 tot en met 7: 7 minuten, met bij elke regel van het voordoen een vraag aan de klas.
 
-> **Loopt de les uit?** Doe ronde 3 zonder uitleg per regel (3 minuten in plaats van 5) en sla slide 13 over. Kort het zelfstandig werken in tot 10 minuten; opdracht 4 of 5 wordt dan huiswerk. Sla moment 4 en het exit-ticket niet over: ze toetsen doel 3.
+> **Loopt de les uit?** Doe ronde 3 zonder uitleg per regel (3 minuten in plaats van 5) en sla slide 13 over. Kort het zelfstandig werken in tot 10 minuten; opdracht 4 of 5 wordt dan huiswerk. Sla moment 5 en het exit-ticket niet over: ze toetsen doel 3.
 
 ## Voorkennis activeren
 
@@ -72,9 +72,9 @@ Schreef bij het exit-ticket van F1.1 een groot deel "de gebruiker", neem dan in 
 
 Bij de tien problemen hoort precies één regel per probleem: A=1, B=4, C=10, D=2, E=9, F=3, G=8, H=6, I=5, J=7. De leerlingen delen het vaak anders in, en dat mag.
 
-**Slide 6, 1 minuut.** "Een vuistregel is een etiket op een soort probleem. Je hoeft ze niet te kennen: de kaart staat achter op je werkblad."
+**Slide 6, 1 minuut.** "Een vuistregel is een etiket op een soort probleem. Je hoeft ze niet te kennen: de kaart staat achter op je werkblad." Sluit af met een wisbordvraag (moment 1): "Is 'ik vind dit scherm lelijk' het overtreden van een vuistregel, ja of nee?" (nee: smaak is geen overtreding; een formulier dat elke datum toelaat wel).
 
-**Slide 14, 1 minuut.** Twee goede regels kunnen elkaar tegenwerken. Dan kies je, met de gebruiker en de taak in gedachten.
+**Slide 14, 1 minuut.** Twee goede regels kunnen elkaar tegenwerken. Dan kies je, met de gebruiker en de taak in gedachten. Vraag op wisbordjes: "Mag je een vuistregel loslaten als een andere regel zwaarder weegt, ja of nee?" (ja: daarom is het een vuistregel en geen wet).
 
 ## Voordoen (hardop denken)
 
@@ -91,31 +91,33 @@ Zeg erbij dat de deur ook onder regel 4 (doe overal hetzelfde) kan vallen. Een p
 
 ## Begeleide inoefening en controle van begrip
 
-Ronde 2 (slide 9) doe je samen, ronde 3 (slide 11) doet de klas alleen. Bij elk probleem schrijft iedereen het regelnummer op het wisbordje voordat je klikt; in ronde 2 mogen tweetallen 10 seconden overleggen, in ronde 3 niet. De leerlingen noteren de nummers bij opdracht 2.
+Ronde 2 (slide 9) doe je samen, ronde 3 (slide 11) doet de klas alleen. Bij elk probleem schrijft iedereen het regelnummer op het wisbordje voordat je klikt; in ronde 2 mogen tweetallen 10 seconden overleggen, in ronde 3 niet. Twijfelt een tweetal, geef dan geen nummer maar vraag: "Gaat dit over wat je ziet, wat er gebeurt of wat je moet onthouden?" De leerlingen noteren de nummers bij opdracht 2.
 
 Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Wasmachine met een knop "Prog 7": welke regel? | B (taal van de gebruiker) | 1 | Een trein-app die vraagt naar je "origin station" |
-| 2 | 10 | Je kunt "min 1 broodje" bestellen: welke regel? | C (voorkom fouten) | 1 | Een datumveld dat 31 februari toelaat |
-| 3 | 12 | De terugknop zit steeds ergens anders: welke regel? | A (doe overal hetzelfde) | 1 | Een formulier waar Verzenden steeds ergens anders staat |
-| 4 | 15 | Hulp bij elk veld maakt alles druk: welke regels botsen? | B (8 en 10) | 3 | "Wat kies je, en waarom?" |
+| 1 | 6 | Is "ik vind dit scherm lelijk" het overtreden van een vuistregel, ja of nee? | Nee (smaak, geen overtreding) | 1 | Zet "lelijk" naast een formulier dat elke datum toelaat |
+| 2 | 8 | Wasmachine met een knop "Prog 7": welke regel? | B (taal van de gebruiker) | 1 | Een trein-app die vraagt naar je "origin station" |
+| 3 | 10 | Je kunt "min 1 broodje" bestellen: welke regel? | C (voorkom fouten) | 1 | Een datumveld dat 31 februari toelaat |
+| 4 | 12 | De terugknop zit steeds ergens anders: welke regel? | A (doe overal hetzelfde) | 1 | Een formulier waar Verzenden steeds ergens anders staat |
+| 5 | 15 | Hulp bij elk veld maakt alles druk: welke regels botsen? | B (8 en 10) | 3 | "Wat kies je, en waarom?" |
 
 De goede regels in de rondes: ronde 2 is 1, 3, 5 en 9; ronde 3 is 4, 6, 7 en 10.
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: kijkt naar de andere knoppen. C: er is nog geen fout gemaakt. D: er is nog niets ingedrukt.
-- Moment 2, D (help bij fouten): die melding komt pas na de fout. B: er is nog niets om terug te draaien.
-- Moment 3, C: een vaste plek helpt iedereen, niet alleen experts. B: het scherm is misschien rommelig, maar het probleem is dat de knop steeds verschuift.
+- Moment 1, ja: verwart smaak met een probleem voor de gebruiker. Een vuistregel gaat over of je je taak kunt doen, niet of iets mooi is.
+- Moment 2, A: kijkt naar de andere knoppen. C: er is nog geen fout gemaakt. D: er is nog niets ingedrukt.
+- Moment 3, D (help bij fouten): die melding komt pas na de fout. B: er is nog niets om terug te draaien.
+- Moment 4, C: een vaste plek helpt iedereen, niet alleen experts. B: het scherm is misschien rommelig, maar het probleem is dat de knop steeds verschuift.
 - Ronde 2, regel 5 en 9 verwisseld: 5 voorkomt de fout, 9 helpt als hij toch gebeurt. Vraag: "Welke van de twee had het formulier moeten doen?" (allebei)
 - Ronde 3, regel 1 of 8 bij de pictogrammen: kijkt naar wat op het scherm staat in plaats van naar wat je moet onthouden.
-- Moment 4, A, C of D: die regels helpen elkaar. Twee regels botsen pas als je de ene niet kunt volgen zonder de andere te schaden.
+- Moment 5, A, C of D: die regels helpen elkaar. Twee regels botsen pas als je de ene niet kunt volgen zonder de andere te schaden.
 
 ## Zelfstandig werken
 
-**Slide 16, 13 minuten.** Begin pas als moment 1, 2 en 3 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal. Er is geen computer nodig.
+**Slide 16, 13 minuten.** Begin pas als moment 2, 3 en 4 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal. Er is geen computer nodig.
 
 De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen.
 
@@ -128,7 +130,7 @@ De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste
 | 5 | Als twee regels botsen (vwo) | huiswerk | in de les |
 | 6 | Zoek drie problemen in je omgeving | huiswerk | huiswerk |
 
-Het huiswerk kost ongeveer 16 minuten. Wie bij moment 1, 2 of 3 fout had, maakt eerst met jou probleem a en b van opdracht 3. Vraag tijdens het rondlopen "Hoe weet je dat het deze regel is en niet de regel ernaast?" (opdracht 3) of "Voorkomt je verbetering de fout echt?" (opdracht 4).
+Het huiswerk kost ongeveer 16 minuten. Wie bij moment 2, 3 of 4 fout had, maakt eerst met jou probleem a en b van opdracht 3. Vraag tijdens het rondlopen "Hoe weet je dat het deze regel is en niet de regel ernaast?" (opdracht 3) of "Voorkomt je verbetering de fout echt?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -160,7 +162,7 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Elk probleem hoort bij precies één regel | Raakt gefrustreerd bij een grensgeval | Zeg bij de deur dat twee regels mogen (slide 7) | Een goede uitleg telt meer dan het juiste nummer | hypothese |
-| Vuistregels zijn wetten | Zegt "dit mag niet van de regels" | Leg het woord uit op slide 6 | Moment 4: twee goede regels kunnen botsen | hypothese |
+| Vuistregels zijn wetten | Zegt "dit mag niet van de regels" | Leg het woord uit op slide 6 | Moment 5: twee goede regels kunnen botsen | hypothese |
 | Je moet de tien uit je hoofd kennen | Schrijft ze over of raakt in paniek | Zeg op slide 6 en 13 dat de kaart erbij mag | Wat telt: bij een probleem de regel vinden | hypothese |
 | Regel 5 en regel 9 zijn hetzelfde | Verwisselt ze in ronde 2 | Vraag welke van de twee het formulier had moeten doen | 5 werkt vóór de fout, 9 erna | hypothese |
 | Regel 7 gaat over beginners | "Vier tikken is te veel" voor iedereen | Zeg in ronde 3 dat een beginner er geen last van heeft | Regel 7 is een snelle weg voor ervaren gebruikers | hypothese |
@@ -168,8 +170,8 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, dubbelzijdig met de vuistregelkaart achterop) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, dubbelzijdig met de vuistregelkaart achterop).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
-- Slide 3, 7, 9, 11 en 13 gebruiken twee eigen onderdelen (`Problemen.vue`, `Tien.vue`). Er staan geen echte merken of schermafbeeldingen van echte producten in.
+- De voorbeelden op slide 3, 7, 9, 11 en 13 bevatten geen echte merken of schermafbeeldingen van echte producten.
 - De Nederlandse namen op de kaart zijn eigen vertalingen. De nummering volgt Nielsen Norman Group: 1 zichtbaarheid van de systeemstatus, 2 aansluiting bij de echte wereld, 3 gebruikerscontrole en vrijheid, 4 consistentie en standaarden, 5 foutpreventie, 6 herkennen in plaats van onthouden, 7 flexibiliteit en efficiëntie, 8 esthetisch en minimalistisch ontwerp, 9 fouten herkennen en herstellen, 10 hulp en documentatie. Welke regel bij welk probleem uit de rondes hoort, is een keuze van deze les; sommige problemen passen ook onder een tweede regel.
 - Bron: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", Proceedings of ACM CHI'94 (Boston, april 1994), en "10 Usability Heuristics for User Interface Design", nngroup.com. De 249 problemen uit 11 projecten: Nielsen, "How I Developed the 10 Usability Heuristics", jakobnielsenphd.substack.com, geraadpleegd 7 december 2026.

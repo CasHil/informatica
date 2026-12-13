@@ -94,5 +94,6 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 | 2 (T1) | D (0,68) |
 | 3 (T1) | A (0,70) |
 | 4 (R) | B (de bol springt heen en weer en de fout groeit) |
-| 5 (T2) | C (hoe de fout verandert als b een beetje groter wordt) |
-| 6 (T2) | D (1 000 001) |
+| 5 (R) | 3 (één helling per knop) |
+| 6 (T2) | C (hoe de fout verandert als b een beetje groter wordt) |
+| 7 (T2) | D (1 000 001) |

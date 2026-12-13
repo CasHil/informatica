@@ -169,10 +169,11 @@ De foutmelding in Python 3.11 en 3.12: `AttributeError: partially initialized mo
 | Moment | Antwoord |
 | --- | --- |
 | Voorkennis (slide 2) | twee functies van Python zelf, zoals `print` en `input` |
-| 1 (slide 8) | B: `math.sqrt(16)`, uitkomst `4.0` |
-| 2 (slide 10) | D: 1 tot en met 6 |
-| 3 (slide 12) | B: `None` |
-| 4 (slide 13) | opdracht 2c: `winnaar = random.choice(namen)` |
+| 1 (slide 7) | Nee (`len` is ingebouwd, geen bibliotheek) |
+| 2 (slide 8) | B: `math.sqrt(16)`, uitkomst `4.0` |
+| 3 (slide 10) | D: 1 tot en met 6 |
+| 4 (slide 12) | B: `None` |
+| 5 (slide 13) | opdracht 2c: `winnaar = random.choice(namen)` |
 
 ## Exit-ticket
 

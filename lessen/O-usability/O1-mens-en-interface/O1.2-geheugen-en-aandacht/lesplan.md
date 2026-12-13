@@ -116,7 +116,7 @@ Wat een fout antwoord betekent:
 - Moment 4, B of C: de leerling denkt aan het oog of het scherm (O1.1). Aandacht is iets anders.
 - Moment 5, "meer uitleg erbij": dat verandert niets aan wat de gebruiker moet onthouden.
 
-**Slide 15, 3 minuten.** Op scherm 1 kies je een maat (S, M of L), op scherm 2 typ je de maat die je koos. Tweetallen schrijven op het wisbordje wat de gebruiker moet onthouden en hoe het beter kan. Laat twee bordjes zien en klik dan.
+**Slide 15, 3 minuten.** Op scherm 1 kies je een maat (S, M of L), op scherm 2 typ je de maat die je koos. Tweetallen schrijven op het wisbordje wat de gebruiker moet onthouden en hoe het beter kan. Loopt een tweetal vast, help dan met een vraag ("Welke informatie is op scherm 2 verdwenen?"). Laat twee bordjes zien en klik dan.
 
 ## Zelfstandig werken
 
@@ -173,7 +173,7 @@ Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft mind
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, papier per leerling (geheugenspel), briefjes voor het exit-ticket.
 - Slide 3, 8 en 11 zijn interactief of hebben een klok. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bronnen (de getallen zijn afgerond; geraadpleegd 8 december 2026):

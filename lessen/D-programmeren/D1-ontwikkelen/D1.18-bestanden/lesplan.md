@@ -33,10 +33,10 @@ Vaste woorden: het **geheugen** (tijdelijk) tegenover de **schijf** (blijvend), 
 | 0:10 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:11 | Voordoen: lezen | 7 | Speelt de computer | Voorspelt de uitvoer, zegt mee |
 | 0:15 | Voordoen: het regeleinde | 8 | Laat `\n` zien, haalt het weg met `strip()` | Zegt wat er in het vakje komt |
-| 0:19 | Controle 1 | 9 | Wisbordvraag | Schrijft een letter op |
+| 0:19 | Controle 3 | 9 | Wisbordvraag | Schrijft een letter op |
 | 0:21 | Voordoen: schrijven | 10 | Speelt de computer | Zegt wat er in het bestand komt |
 | 0:25 | Uitleg: `"w"` en `"a"` | 11 | Laat beide modi zien op hetzelfde bestand | Voorspelt, kijkt |
-| 0:28 | Controle 2 | 12 | Wisbordvraag | Schrijft een letter op |
+| 0:28 | Controle 5 | 12 | Wisbordvraag | Schrijft een letter op |
 | 0:30 | Begeleide inoefening | 13 | Doet 1a voor, laat dan los | Werkblad opdracht 1 |
 | 0:36 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -136,45 +136,49 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | `kleuren.txt` in een lijst lezen: wat print `len(kleuren), kleuren[1]`? | A (3 groen) | 2 | Speel het na op het bord, met een lijst die elke ronde groeit |
-| 2 | 12 | Met `"a"` achter rood: `write("groen")` en `write("blauw\n")`. Wat staat er in het bestand? | A (rood, groenblauw) | 3 | Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord |
-| 3 | 13 | Werkblad 1c: wat staat er in het bestand? | brood, thee | 2 en 3 | Doe 1c samen op het bord |
-
-Doel 1 controleer je in het exit-ticket, vraag 1.
+| 1 | 5 | Blijft een lijst in het geheugen bewaard als het programma stopt, ja of nee? | Nee | 1 | Ga terug naar slide 3, klik 5: het geheugen wordt leeg, een bestand op de schijf blijft |
+| 2 | 8 | Hoeveel tekens telt `"Sam\n"`? | 4 | 2 | Schrijf S, a, m en `\n` in vier vakjes op het bord |
+| 3 | 9 | `kleuren.txt` in een lijst lezen: wat print `len(kleuren), kleuren[1]`? | A (3 groen) | 2 | Speel het na op het bord, met een lijst die elke ronde groeit |
+| 4 | 11 | In `open("gasten.txt", "a")`: is `"gasten.txt"` de modus, ja of nee? | Nee | 3 | Wijs bestandsnaam en modus apart aan op slide 11 |
+| 5 | 12 | Met `"a"` achter rood: `write("groen")` en `write("blauw\n")`. Wat staat er in het bestand? | A (rood, groenblauw) | 3 | Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord |
+| 6 | 13 | Werkblad 1c: wat staat er in het bestand? | brood, thee | 2 en 3 | Doe 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (3 rood): telt vanaf 1. C (1 groen): denkt dat het hele bestand één element wordt. D (fout): denkt dat de lijst na het blok van `with` weg is; alleen het bestand gaat dicht.
-- Moment 2, B (drie regels): denkt dat `write` zelf een regeleinde zet. C (alleen groenblauw): verwart `"a"` met `"w"`. D (alles op één regel): vergeet dat er achter rood al `\n` stond.
-- Moment 3, zeven regels: denkt dat `"w"` erachter schrijft. Brood en melk: telt vanaf 1. `broodthee`: ziet de `+ "\n"` niet.
+- Moment 1, Ja: de leerling ziet het verschil niet tussen tijdelijk geheugen en een blijvend bestand op de schijf.
+- Moment 2, 3: de leerling telt `\n` niet mee als teken. 5: de leerling telt `\` en `n` als twee tekens.
+- Moment 3, B (3 rood): telt vanaf 1. C (1 groen): denkt dat het hele bestand één element wordt. D (fout): denkt dat de lijst na het blok van `with` weg is; alleen het bestand gaat dicht.
+- Moment 4, Ja: de leerling verwart de bestandsnaam met de modus (`"w"` of `"a"`).
+- Moment 5, B (drie regels): denkt dat `write` zelf een regeleinde zet. C (alleen groenblauw): verwart `"a"` met `"w"`. D (alles op één regel): vergeet dat er achter rood al `\n` stond.
+- Moment 6, zeven regels: denkt dat `"w"` erachter schrijft. Brood en melk: telt vanaf 1. `broodthee`: ziet de `+ "\n"` niet.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.** Op papier.
 
 - 1a speel jij de computer op het bord; de klas zegt voor.
-- 1b in tweetallen: de een schrijft en zegt wat hij doet, de ander let op fouten. Achter thee staat geen regeleinde.
-- 1c alleen. Daarna moment 3 op het wisbordje.
+- 1b in tweetallen: de een schrijft en zegt wat hij doet, de ander let op fouten. Help met een vraag ("Laat `"a"` staan wat er stond? Staat er achter elke tekst een `\n`?"), niet met het antwoord. Achter thee staat geen regeleinde.
+- 1c alleen. Daarna moment 6 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Begin pas als moment 2 en 3 goed gingen. Anders doe je 1c samen op het bord en kort je het zelfstandig werken in.
+**Slide 14, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je 1c samen op het bord en kort je het zelfstandig werken in.
 
 Zeg vooraf: "Bewaar je programma eerst in je eigen map. Het tekstbestand komt in dezelfde map."
 
 De slide zegt het al: havo maakt opdracht 2, dan 3a; vwo opdracht 3a, dan 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 1 | De boodschappenlijst (op papier) | samen | samen |
-| 2 | Een bestand maken, bekijken, `"w"` en `"a"` uitproberen | in de les | overslaan |
-| 3a en 3b | Een gastenboek dat onthoudt | in de les | in de les |
-| 3c en 3d | Nummers erbij, geen dubbele namen | huiswerk | overslaan |
-| 4 | Vijf vragen over een bestand (op papier) | huiswerk | huiswerk |
-| 5a tot 5c | Een highscore lezen en schrijven | overslaan | in de les |
-| 5d en 5e | Waarom `str()`, en waarom `"w"` | overslaan | huiswerk |
-| 6 | Een tabel inlezen als lijst van dictionaries | overslaan | huiswerk |
-| 7 | Een boodschappenlijst met een menu | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | De boodschappenlijst (op papier) | samen | samen |
+| 2 | vastzetting | Een bestand maken, bekijken, `"w"` en `"a"` uitproberen | in de les | overslaan |
+| 3a en 3b | vastzetting | Het gastenboek testen en aanpassen zodat het onthoudt | in de les | in de les |
+| 3c en 3d | verdieping | Nummers erbij, geen dubbele namen | huiswerk | overslaan |
+| 4 | vastzetting | Vijf vragen over een bestand (op papier) | huiswerk | huiswerk |
+| 5a tot 5c | verdieping | Een highscore lezen en schrijven | overslaan | in de les |
+| 5d en 5e | verdieping | Waarom `str()`, en waarom `"w"` | overslaan | huiswerk |
+| 6 | verdieping | Een tabel inlezen als lijst van dictionaries | overslaan | huiswerk |
+| 7 | synthese | Een boodschappenlijst met een menu | extra | extra |
 
-Huiswerk havo is ongeveer 25 minuten, vwo ongeveer 30 minuten. Wie bij moment 2 of 3 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 de lus fout had.
+Huiswerk havo is ongeveer 25 minuten, vwo ongeveer 30 minuten. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 de lus fout had.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 5). Wat je vaak ziet:
 
@@ -214,20 +218,20 @@ Na de les: vraag 1 goed … %. Vraag 2: `["kat", "hond"]` … %, met regeleinde 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een programma onthoudt zijn variabelen tot de volgende keer | Voorspelt Sam en Noor op slide 3 | Laat slide 3 eerst voorspellen | Slide 3, klik 5: het geheugen wordt leeg | hypothese |
-| `write` zet zelf een regeleinde | Moment 2, B; alles op één regel bij 2d | Vraag op slide 10 wat er gebeurt zonder `+ "\n"` | Slide 10, klik 4 | hypothese |
+| `write` zet zelf een regeleinde | Moment 5, B; alles op één regel bij 2d | Vraag op slide 10 wat er gebeurt zonder `+ "\n"` | Slide 10, klik 4 | hypothese |
 | `"w"` schrijft erbij | Voorspelling op slide 11; drie dieren in het exit-ticket | Laat slide 11 eerst voorspellen | Slide 11, klik 1: leeg bij het openen | hypothese |
-| Een regel is alleen de tekst die je ziet | Lege regels; `regel == "Sam"` is nooit waar | Verklaar op slide 8 de lege regels van slide 7 | Slide 8, klik 2; opdracht 4c en 4d | hypothese |
+| Een regel is alleen de tekst die je ziet | Moment 2; lege regels; `regel == "Sam"` is nooit waar | Verklaar op slide 8 de lege regels van slide 7 | Slide 8, klik 2; opdracht 4c en 4d | hypothese |
 | `strip()` verandert de variabele zelf | `regel.strip()` op een eigen regel | Sluit aan bij `lower()` uit D1.15 | Slide 8, klik 3: bewaar de nieuwe tekst | hypothese |
-| Na het blok van `with` zijn de gegevens weg | Moment 1, D | Zeg dat alleen het bestand dichtgaat | De lijst staat nog in het geheugen | hypothese |
+| Na het blok van `with` zijn de gegevens weg | Moment 3, D | Zeg dat alleen het bestand dichtgaat | De lijst staat nog in het geheugen | hypothese |
 | In een tekstbestand bewaar je getallen | `TypeError` bij `write(score)` | Zeg bij stap 3 dat `write` tekst wil | `str()` bij schrijven, `int()` bij lezen | hypothese |
 | Het tekstbestand staat "in het programma" | Vindt het bestand niet | Laat het programma eerst bewaren | Opdracht 2a: het bestand in de map openen | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Een computer met Python (bijvoorbeeld Thonny) per leerling voor opdracht 2, 3, 5, 6 en 7. Opdracht 1 en 4 zijn op papier.
 - Een teksteditor om een `.txt`-bestand te openen en te maken (Kladblok, Teksteditor of Thonny), geen Word.
 - Test vooraf op een leerlingcomputer waar het bestand terechtkomt: bewaar een programma in een map en laat het een bestand schrijven. In Thonny komt het in de map van het programma. Een programma dat niet bewaard is, schrijft naar een map die leerlingen niet terugvinden. In een Python-omgeving in de browser werken bestanden soms niet; gebruik dan een geïnstalleerde Python.
-- De foutmeldingen in de antwoorden zijn die van Python 3.11 en nieuwer. De laatste regel is in oudere versies gelijk; vanaf 3.11 staat er een extra regel met `~` en `^` onder.
+- De foutmeldingen in deze les zijn die van Python 3.11 en nieuwer. De laatste regel is in oudere versies gelijk; vanaf 3.11 staat er een extra regel met `~` en `^` onder.
 - Zonder `encoding="utf-8"` kiest Python op Windows een andere codering, en dan gaan é en ë mis als een bestand naar een andere computer gaat.

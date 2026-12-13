@@ -107,26 +107,32 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Robot op B2, kijkt omhoog: vooruit, draai rechts, vooruit. Waar eindigt hij? | A (C3) | 1 | Nog één vanaf A1; de klas schuift mee met een vinger |
+| 1b | 8 | Is "ga naar rechts" een opdracht die deze robot kent? (ja of nee) | Nee | 2 | Wijs op slide 6: draaien en lopen zijn twee opdrachten |
+| 1c | 8 | Is "ga naar de vlag" een stappenplan voor deze robot? (ja of nee) | Nee | 2 | Herhaal: een stappenplan heeft alleen opdrachten die de robot kent |
 | 2 | 9 | Komt de robot van Sam op de vlag? En waar eindigt hij? | Nee, A3 | 1 | Samen uitvoeren, na elke regel het vakje opschrijven |
 | 3 | 10 | Welke regel moet Sam verbeteren? | B (regel 3) | 2 | "Na welke regel kijkt de robot voor het eerst verkeerd?" |
 | 4 | 11 | Welke draai is nodig na drie keer vooruit? | rechts | 2 | Een leerling loopt de robot voor de klas |
 | 5 | 11 | Hoeveel opdrachten heeft jouw stappenplan? | 7 (8 is ook goed) | 2 | Opdracht 2a samen |
 | 6 | 12 | Welke figuur loopt de robot? | een vierkant | 1 | De regels in groepjes van drie doorklikken |
 | 7 | 14 | herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten? | D (6) | 3 | De zes opdrachten uitschrijven, met een haak om elke ronde |
+| 7b | 14 | Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met `herhaal`? (ja of nee) | Nee | 3 | Laat slide 13 nog eens zien: één keer schrijven, met `herhaal ... keer` erboven |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B (B4): slaat het draaien over. C (C4): denkt dat de robot bij een draai opschuift. D (C2): vergeet de eerste regel.
+- Moment 1b, ja: denkt dat draaien en lopen één opdracht zijn.
+- Moment 1c, ja: verwart een doel in gewone taal met een stappenplan van vaste opdrachten.
 - Moment 2, ja: leest wat Sam bedoelde in plaats van wat er staat. Precies de fout van het huisje.
 - Moment 3, C of D: wijst aan waar je het ziet misgaan, niet waar het misgaat.
 - Moment 4, links: kijkt vanuit zichzelf. Laat het werkblad een kwartslag draaien.
 - Moment 5, 6: de draai vergeten. 9 of meer: vier keer vooruit van rij 1 naar rij 4, of een omweg.
 - Moment 7, B (3): telt de rondes. A (2): leest de herhaling niet mee. C (5): telt op in plaats van te vermenigvuldigen.
+- Moment 7b, ja: verwart steeds opnieuw uitschrijven met een herhaling.
 
 **Slide 11, 6 minuten: opdracht 1.** De robot moet van A1 naar D4.
 
 1. Splits hardop ("eerst omhoog naar rij 4, dan draaien, dan naar kolom D") en schrijf het eerste stuk op het bord: drie keer `vooruit`.
-2. "Welke draai?" Iedereen schrijft links of rechts op: moment 4.
+2. "Welke draai?" Iedereen schrijft links of rechts op: moment 4. Help wie twijfelt met een vraag: "Waar kijkt de robot nu heen?"
 3. Iedereen schrijft het laatste stuk alleen (1b). Daarna ruilen de buren: de een leest voor, de ander is de robot (1c).
 4. Moment 5: het aantal opdrachten (1d). Tik een stappenplan van 7 in de demo, en daarna een van 8: "Allebei goed. Eén is korter."
 
@@ -186,7 +192,7 @@ Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in D1.1 naast iema
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier voor de zinnen bij het huisje, een bordstift voor jou als robot, briefjes voor het exit-ticket.
 - Slide 6 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: zet de projectie op zwart of ga met je rug naar het scherm staan.

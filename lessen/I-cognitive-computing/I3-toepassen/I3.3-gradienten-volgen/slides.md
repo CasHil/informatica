@@ -79,9 +79,9 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de klas heeft zelf gevonden hoe je stapt.
+DOELEN (0:13 tot 0:14). De doelen komen pas na het spel: de klas heeft zelf gevonden hoe je stapt.
 Waarom dit ertoe doet: elk groot model, ook een taalmodel, leert door steeds de helling te meten en een stukje omlaag te stappen. Wie dit snapt, ziet wat training is.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien. Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 bij controle 5 en 6. Alle drie komen terug in het exit-ticket.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 bij controle 5, 6 en 7. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -165,7 +165,7 @@ Stapgrootte 0,002. Rond a af op twee decimalen.
 <!--
 BEGELEIDE INOEFENING (0:23 tot 0:26). Werkblad opdracht 2, drie rijen, stapgrootte 0,002.
 Ik doe: rij 1 staat al in de tabel. Ik zeg hardop: "134,38 min 131,12 is 3,26. Gedeeld door 0,01 is 326. De helling is positief, dus omlaag: min 0,002 maal 326 is min 0,652. 1,50 min 0,652 is 0,85."
-Wij doen: rij 2. Eerst zegt de klas de getallen (verschil 0,61, helling 61, stap min 0,122), dan klik ik: nieuwe a is 0,73.
+Wij doen: rij 2 samen op wisbordjes; ik help met een vraag ("Is de helling positief of negatief, dus welke kant gaat a op?"), niet met het antwoord (verschil 0,61, helling 61, stap min 0,122). Dan klik ik: nieuwe a is 0,73.
 Jij doet: rij 3 alleen (1 minuut) op het werkblad. Dan door naar de volgende slide, CONTROLE 3.
 Ik let op het volgende: bij rij 1 is de helling positief en gaat a omlaag, bij rij 2 ook. Tijdens het rondlopen controleer ik of ze de stap met het juiste teken bij de oude a optellen.
 -->
@@ -244,6 +244,7 @@ Klik 1: de hellingen. "f is de fout hier. Dan de fout een stapje verder in a, en
 Klik 2: de stap. "Elke knop gaat tegen zijn eigen helling in, met dezelfde stapgrootte." Belangrijk: ik reken eerst beide hellingen uit en verander dan pas a en b. Wie dat omdraait, meet b bij een andere a.
 Uitkomst na 1000 rondes: a = 0,701, b = 2,719, fout 2,155. De eerste stap vanaf (0, 0) heeft helling min 480 voor a en min 94 voor b (opdracht 4).
 Een bewijs dat de gradiënt de steilste richting is, laat ik weg. Wie het wil weten: dat komt bij wiskunde, bij partiële afgeleiden.
+CONTROLE 5 (wisbordje): "Een model heeft drie knoppen. Hoeveel getallen zitten er in de gradiënt?" (Antwoord: 3, één helling per knop. Wie 1 schrijft, denkt aan één enkele helling in plaats van alle hellingen samen.)
 -->
 
 ---
@@ -255,7 +256,7 @@ clicks: 1
 <Keuze :opties="['De nieuwe waarde van b', 'De fout bij b = h', 'Hoe de fout verandert als b een beetje groter wordt', 'Hoeveel b nog moet veranderen']" :goed="2" />
 
 <!--
-CONTROLE 5 (0:35 tot 0:36). Iedereen houdt het wisbordje tegelijk omhoog. Doel 3.
+CONTROLE 6 (0:35 tot 0:36). Iedereen houdt het wisbordje tegelijk omhoog. Doel 3.
 Goed: C. Fout een stapje verder minus fout hier, gedeeld door het stapje: de helling van b.
 Wie A kiest, verwart de helling met de stap die erna komt (b = b min STAP maal helling). Wie B leest fout(a, b + h) als b = h. Wie D kiest, ziet de helling als de afstand tot de bodem: de helling zegt niets over hoe ver de bodem is.
 Heeft minder dan 80% het goed, dan lees ik de regel in drie stukken: "fout hier", "fout een stapje verder in b", "het verschil per stapje".
@@ -270,7 +271,7 @@ clicks: 1
 <Keuze :opties="['2', '3', '1000', '1 000 001']" :goed="3" />
 
 <!--
-CONTROLE 6 (0:36 tot 0:38). Iedereen houdt het wisbordje tegelijk omhoog. Doel 3.
+CONTROLE 7 (0:36 tot 0:38). Iedereen houdt het wisbordje tegelijk omhoog. Doel 3.
 Goed: D. Eén keer voor f en één keer extra voor elke knop. Bij twee knoppen is het 3, bij een miljoen knoppen 1 000 001.
 Wie A kiest, telt alleen de f en een enkele helling. Wie B kiest, denkt aan onze twee knoppen. Wie C kiest, vergeet dat elke knop een eigen meting nodig heeft.
 Uitleg na de controle. Alles proberen met negen knoppen en zeven standen is 7 tot de macht 9, ruim 40 miljoen (I2.3). Met meten kost een stap maar 10 keer fout(). Dat is veel beter dan alles proberen. Maar bij een miljoen knoppen kost elke stap een miljoen keer fout() en zijn er duizenden stappen nodig. Dat is nog steeds te veel. Echte netwerken rekenen alle hellingen tegelijk uit, achteruit door het netwerk: terugrekenen (backpropagation). Daar wordt de kettingregel uit de wiskunde voor gebruikt. De naam is genoeg.
@@ -289,7 +290,7 @@ Brug naar I3.1: het recept daar was gewicht min leersnelheid maal fout maal invo
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 6 met Python). Anders doe ik eerst opdracht 2 nog eens klassikaal.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 6 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 6 met Python). Anders doe ik eerst opdracht 2 nog eens klassikaal.
 Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 4 (4 minuten) en 5a, 5b (4 minuten); 5c en 5d zijn huiswerk. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
@@ -305,7 +306,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 <!--
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Verschil 5,30, gedeeld door 0,01 is helling 530. Positief, dus a omlaag (doel 1). 2. Stap is min 0,002 maal 530 is min 1,06. 2,00 min 1,06 is 0,94 (doel 2). 3. De stap springt over het dal heen en de fout wordt groter in plaats van kleiner; de bol vliegt weg (doel 2).
-Doel 3 is gecontroleerd met controle 5 en 6 en komt terug in opdracht 6. Ik schrijf op het bord een vierde regel: "Wat snap je nog niet?"
+Doel 3 is gecontroleerd met controle 5, 6 en 7 en komt terug in opdracht 6. Ik schrijf op het bord een vierde regel: "Wat snap je nog niet?"
 Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 1: wie 5,30 of 1,06 antwoordt, vergeet het delen door 0,01 of het minteken.
 -->
 

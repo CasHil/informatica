@@ -171,6 +171,8 @@ for a in [False, True]:
             print(int(a), int(b), int(c), int(lamp(a, b, c)))
 ```
 
-**a.** Voer het programma uit. Klopt de uitvoer met je tabel van opdracht 3?
+**a.** Voorspel de eerste twee regels die het programma print. Voer het programma daarna uit en vergelijk de uitvoer met je tabel van opdracht 3.
 
-**b.** Schrijf een functie voor schakeling 2 van opdracht 4, en print de vier regels.
+**b.** Pas het programma aan voor `NOT (A AND B)` uit opdracht 2a: haal `c` en de derde lus weg, en verander `poort2` in `not poort1`. Voer het uit en controleer de vier regels.
+
+**c.** Schrijf nu zelf een functie voor schakeling 2 van opdracht 4, en print de vier regels.

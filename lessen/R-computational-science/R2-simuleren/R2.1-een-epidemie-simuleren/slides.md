@@ -159,10 +159,11 @@ Waarom dit ertoe doet: met zo'n model onderzoeken wetenschappers ziektes, maar o
 </div>
 
 <!--
-UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: een model is toestanden plus modelregels voor een overgang (R1.2). Wat verandert is de toestand van een persoon; de regels blijven. De getallen 15% en 20% zijn instellingen (R1.1).
+UITLEG stap 1 en CONTROLE 1 (0:14 tot 0:17). Eén nieuw idee: een model is toestanden plus modelregels voor een overgang (R1.2). Wat verandert is de toestand van een persoon; de regels blijven. De getallen 15% en 20% zijn instellingen (R1.1).
 Ik wijs elke pijl aan: "Alleen een gezonde kan besmet worden, en alleen via een ontmoeting met een besmette. Alleen een besmette kan herstellen." Er is geen pijl terug.
 Dit heet het SIR-model (susceptible, infected, recovered), bedacht door Kermack en McKendrick in 1927 (zie lesplan, Materiaal). Ik gebruik de Nederlandse letters V, B en H; de Engelse zijn S, I en R.
-Dat doe ik bewust nog niet: een vierde toestand (besmet maar nog niet ziek), vaccineren, dood.
+Wisbordvraag (controle 1, doel 1): "Is CONTACTEN = 4 een toestand van dit model, ja of nee?" Goed is nee: dat is een instelling die vast blijft; alleen V, B en H zijn toestanden.
+Dat doe ik nog niet: een vierde toestand (besmet maar nog niet ziek), vaccineren, dood.
 -->
 
 ---
@@ -174,7 +175,7 @@ clicks: 1
 <Keuze :opties="['Hij wordt weer besmet', 'Hij raakt weer vatbaar', 'Hij besmet de ander', 'Er gebeurt niets: hij is immuun']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 2 (0:17 tot 0:18). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
 Goed: D. Wie A kiest, ziet geen pijl van H naar B. Ik wijs naar de slide. Wie C kiest, denkt dat hersteld besmettelijk blijft: alleen B besmet anderen.
 Heeft minder dan 80% het goed, dan ga ik terug naar het schema en wijs ik elke pijl aan.
 -->
@@ -240,7 +241,7 @@ clicks: 1
 <Keuze :opties="['Anders werkt random niet', 'Anders is de lijst te kort', 'Een net besmette zou vandaag al besmetten', 'Anders klopt de seed niet']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:29 tot 0:30). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 3 (0:29 tot 0:30). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed: C. Zonder kopie zou 3 uit het voorbeeld, die vandaag besmet raakt, in dezelfde ronde al mensen kunnen besmetten. Alle mensen veranderen tegelijk: dat hoort bij een dag.
 Wie A of D kiest, zoekt het bij random. Ik laat de voordoen-slide zien, waar de bovenste rij niet veranderde.
 Heeft minder dan 80% het goed, dan laat ik de slide met de twee rijen nog eens zien, klik 7.
@@ -268,10 +269,11 @@ besmet: 1, 2, 2, 2, 3, 5, 6, 7, 6, 7, 10, 11, 17, 22, 31, 26, ...
 </div>
 
 <!--
-UITLEG stap 3 (0:30 tot 0:33). Eén nieuw idee: de dag herhalen en per dag opschrijven hoeveel er besmet zijn. Dat is de lus uit R1.3: de toestand is de lijst, de modelregel is dag(), de tijdstap is één dag en staat vast.
+UITLEG stap 3 en CONTROLE 4 (0:30 tot 0:33). Eén nieuw idee: de dag herhalen en per dag opschrijven hoeveel er besmet zijn. Dat is de lus uit R1.3: de toestand is de lijst, de modelregel is dag(), de tijdstap is één dag en staat vast.
 ["V"] * AANTAL maakt een lijst met honderd keer "V". Dan wordt mens 0 besmet. count telt hoe vaak "B" voorkomt.
 Ik klik: de eerste zestien waarden van run 1 uit de grafiek (seed 5). Dat is het gele vlak van de eerste run die ze net zagen.
-Dat doe ik bewust nog niet: het gemiddelde of een grafiek tekenen (dat komt in R2.3 en R2.4).
+Wisbordvraag (controle 4, doel 3): "De computer rekent dag 14 van de epidemie door. Is dat een run, ja of nee?" Goed is nee: dat is één dag, een run is het hele model van dag 0 tot dag 50.
+Dat doe ik nog niet: het gemiddelde of een grafiek tekenen (dat komt in R2.3 en R2.4).
 -->
 
 ---
@@ -283,7 +285,7 @@ clicks: 1
 <Keuze :opties="['De eerste besmette herstelt, niemand erbij', 'Iedereen wordt besmet', 'De epidemie duurt langer', 'De eerste blijft altijd besmet']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:33 tot 0:35). Doel 2 en 3. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 5 (0:33 tot 0:35). Doel 2 en 3. Alle wisbordjes gaan tegelijk omhoog.
 Goed: A. Zonder kans op besmetting gaat de pijl van V naar B nooit af. De eerste herstelt na gemiddeld 5 dagen (kans 0,2 per dag): de epidemie is er niet.
 Wie B kiest, leest KANS als 100%. Wie D kiest, vergeet de kans op herstel.
 Brug: "Dit is een proef met het model. In R2.4 doen we er veel meer."
@@ -300,7 +302,7 @@ Ongeveer hoeveel runs komen niet op gang?
 <Keuze :opties="['0 tot 2', 'Ongeveer 20 tot 25', 'Ongeveer 50', 'Ongeveer 100']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:35 tot 0:37). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 6 (0:35 tot 0:37). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
 Goed: B. 4 van 20 is 1 op 5; over een groot aantal runs is het ongeveer een kwart (2000 runs van dit model gaven ongeveer 25% mislukt). Met 100 runs is het getal zelf niet vast: 18 of 30 kan ook.
 Wie A kiest, vergeet dat mislukken een vaste kans heeft: die 4 van 20 was geen geluk. Wie C kiest, vergelijkt met "munt opgooien".
 Ik zeg erbij: "Eén run zegt weinig. Twintig is beter. Met 1000 weet je het veel beter. Dat deden we met de stoplichten."
@@ -318,13 +320,14 @@ Ik zeg erbij: "Eén run zegt weinig. Twintig is beter. Met 1000 weet je het veel
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1 klassikaal.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 6 goed gingen; anders doe ik eerst heel opdracht 1 klassikaal.
+Eerst doen we persoon 1 van opdracht 1a samen op het wisbordje, met hulpvragen ("Wat is de toestand van persoon 3 gisteren?", "Is 0,35 kleiner dan 0,4?", "In welke rij schrijf je het resultaat?"). Daarna werken ze zelf verder.
 Het bestand epidemie.py staat klaar op de leeromgeving.
 Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
-Wie bij controle 3 of 4 een fout antwoord gaf, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 5 of 6 een fout antwoord gaf, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 1 is op papier: een dag nalopen met gegeven getallen, ook terwijl de computers opstarten (4 minuten). Opdracht 2: epidemie.py openen en draaien, mislukte runs tellen (5 minuten, met opstarten).
 Opdracht 3 en 4 zijn voor wie klaar is, anders huiswerk (ongeveer 10 minuten).
-Ik loop eerst langs wie bij controle 1 of 2 twijfelde.
+Ik loop eerst langs wie bij controle 2 of 3 twijfelde.
 -->
 
 ---

@@ -187,7 +187,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie bij v
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis).
 - `components/Band.vue` tekent de schema's op slide 4, 5, 7 en 9 (`scenario="was"`, `"band"` en `"sprong"`); `components/Kernen.vue` tekent slide 11. Alles hangt aan het kliknummer, dus terugklikken werkt.

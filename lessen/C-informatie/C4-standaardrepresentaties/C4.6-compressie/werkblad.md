@@ -137,7 +137,9 @@ print(stukken("........####............"))
 print(stukken("####....####....####...."))
 ```
 
-**b.** Schrijf een functie `terug(lijst)` die van de stukken weer de rij maakt. Test: `terug(stukken(rij)) == rij` moet `True` geven.
+**b.** Pas `stukken` op één regel aan zodat de telling begint bij zwart (`#`) in plaats van wit (`.`). Wat geeft `stukken("####....####....####....")` dan terug?
+
+**c.** Schrijf een functie `terug(lijst)` die van de stukken (beginnend met wit) weer de rij maakt. Test: `terug(stukken(rij)) == rij` moet `True` geven.
 
 ## Opdracht 7: kan alles kleiner? (vwo)
 

@@ -12,9 +12,9 @@ layout: cover
 Voor wie maak je wat?
 
 <!--
-Les P.1, eerste les van het eindproject (12 lessen). Vorige les: de laatste les van het kernprogramma (F4.2 is de laatste in curriculum.md). Volgende les: P.2 Eisen opstellen.
-Klaarleggen: de groepsindeling (groepen van 3 of 4) bij de deur, wisbordjes en stiften, het werkblad (één per leerling, de bladen 1 tot en met 3 één per groep), de drie gebruikerskaarten (antwoorden.md), exit-tickets.
-Het project en zijn beoordeling staan in antwoorden.md onder "Beoordeling eindproject". Lees dat vooraf; vandaag zeg ik er alleen de korte versie over (slide 8).
+Les P.1, eerste les van het eindproject (12 lessen). Vorige les: de laatste les van het kernprogramma (F4.2 Afspraken en gewoontes als beveiliging). Volgende les: P.2 Eisen opstellen.
+Klaarleggen: de groepsindeling (groepen van 3 of 4) bij de deur, wisbordjes en stiften, het werkblad (één per leerling, de bladen 1 tot en met 3 één per groep), de drie gebruikerskaarten (zie lesplan), exit-tickets.
+De korte versie van het project en de beoordeling staat op het werkblad; vandaag zeg ik die kort bij slide 8.
 -->
 
 ---
@@ -74,7 +74,7 @@ Ik zeg nog niets over wensen of verhalen.
 Per groep één vraag op een bordje. Ik kies vier.
 
 <!--
-ONTDEKKEN (0:05 tot 0:09). Ik speel Noor. De antwoorden staan in antwoorden.md (het Noor-script).
+ONTDEKKEN (0:05 tot 0:09). Ik speel Noor. Ik antwoord volgens het Noor-script uit het lesplan.
 Groepen schrijven één vraag. Ik lees er vier voor en antwoord precies volgens het script: op een wens-vraag een korte oplossing, op een verhaal-vraag een verhaal met feiten.
 Ik zet de vier vragen op het bord in twee kolommen, zonder de kolommen een naam te geven: "wat Noor wil" en "wat er gebeurde".
 Vraag aan de klas: "Welke vraag gaf je het meeste om mee te werken?" Ik laat ze het zelf zeggen.
@@ -123,11 +123,11 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Bewust na de ontdekking: de klas heeft het eerste doel al gevoeld.
+DOELEN (0:13 tot 0:14). Na de ontdekking: de klas heeft het eerste doel al gevoeld.
 Per doel een werkwoord en hoe je het laat zien: een verhaalvraag schrijven en een feit aanwijzen, de context op de kaart zetten, en een probleemstelling schrijven en toetsen. Daar kom ik bij de controles en het exit-ticket op terug.
 Waarom: de beste code lost het verkeerde probleem niet op. Wie eerst het juiste probleem vindt, bouwt later niets voor niets.
 Eén zin over het project: twaalf lessen, groepen van drie of vier, een echt product voor een echte gebruiker. Het cijfer: 70 procent samen, 30 procent voor jezelf. Alles staat op het werkblad.
-Ik zeg ook de keuze over AI-hulp, die ik vooraf heb gemaakt (zie antwoorden.md, Eigen werk en AI-hulp): hulp om iets te begrijpen mag, code of een interview laten schrijven niet, en wat je overneemt staat in je logboek.
+Ik zeg ook de regel over AI-hulp: hulp om iets te begrijpen mag, code of een interview laten schrijven niet, en wat je overneemt staat in je logboek.
 -->
 
 ---
@@ -274,7 +274,7 @@ Pen neer. Schrijf het ene feit op je wisbordje.
 <Timer :minuten="3" />
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:30). Ik doe: de voorbeeldregels van de vorige slide. Wij doen: samen de eerste vraag bedenken ("Vertel over de laatste keer dat de kantine ...", 1 minuut). Jij doet: groepen van 3 of 4, de docent deelt de gebruikerskaarten uit (antwoorden.md, onderaan). Bij vier leerlingen is de vierde de waarnemer en telt die de verhaalvragen.
+BEGELEIDE INOEFENING (0:24 tot 0:30). Ik doe: de voorbeeldregels van de vorige slide. Wij doen: samen de eerste vraag bedenken ("Vertel over de laatste keer dat de kantine ...", 1 minuut). Jij doet: groepen van 3 of 4, ik deel de gebruikerskaarten uit (zie lesplan). Bij vier leerlingen is de vierde de waarnemer en telt die de verhaalvragen. Stelt een groep een wensvraag, dan zeg ik de vraag niet voor maar vraag ik: "Naar welk concreet moment kun je vragen?"
 Na drie minuten klik ik: CONTROLE 3 op het wisbordje. Iedereen schrijft het ene feit uit het verhaal dat het probleem laat zien (bijvoorbeeld "12 minuten in de rij"). Een feit heeft een getal, een tijd of een naam. Een mening ("het is druk") is geen feit.
 Heeft minder dan 80% het goed, dan leest één groep het verhaal voor en zoekt de klas samen het feit.
 Daarna bespreken we twee minuten na: "Welke vraag gaf het beste verhaal?"
@@ -299,6 +299,7 @@ UITLEG stap 3a (0:30 tot 0:32). Eén nieuw idee: de context. Een product past al
 Voorbeeld Noor: betrokkenen: Noor, 14 ouders, de club. Woorden: afmelden, afgelast, "minimaal 8 spelers". Gegevens: naam, komt of komt niet, tijdstip van reageren (zoals de kaarten van C2.1).
 "Een woord dat jij niet kende, is een aanwijzing dat je iets niet weet. Vraag het. Gebruik daarna haar woord, niet het jouwe."
 Vwo: ook de vraag welk vak of welk onderzoek in deze context een rol speelt (werkblad, stap 3a, de vwo-regel van de contextkaart).
+Ik vraag aan de klas: "Noem één woord uit Noors wereld dat een buitenstaander misschien niet kent" (bijvoorbeeld 'afgelast' of 'minimaal 8').
 -->
 
 ---
@@ -350,6 +351,7 @@ clicks: 3
 UITLEG stap 3c (0:34 tot 0:35). Eén nieuw idee: een probleem is pas een kans voor dit project als het aan drie toetsen voldoet.
 "Bereikbaar: kun je hem de komende weken drie keer spreken? Software: past dit in een Python-programma op een laptop? Klein: is de kern in vier bouwronden klaar?" Noor: ja, ja, ja. Een bekende influencer: nee op de eerste.
 Dit zijn de toetsen van blad 1, stap 2. In het zelfstandig werken keur ik de keuze van elke groep hiermee goed.
+CONTROLE 4 (doel 3): ik vraag op wisbordjes: "Een groep kiest een groepslid als gebruiker. Mag dat, ja of nee?" Goed: nee, de gebruiker is een echt iemand buiten de groep die je drie keer kunt spreken. Onder de 80%: lees afspraak 1 en 2 op het werkblad samen voor.
 -->
 
 ---
@@ -361,7 +363,7 @@ clicks: 1
 <Keuze :opties="['Wij maken een app voor de bakkerij.', 'De bakkerij heeft een slecht systeem.', 'Een site met bestellen, chat en kaart.', 'Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen.']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:35 tot 0:36). Wisbordjes, tegelijk omhoog. Goed: D.
+CONTROLE 5 (0:35 tot 0:36). Wisbordjes, tegelijk omhoog. Goed: D.
 A en C bevatten alleen een oplossing, B is een mening zonder wie en zonder gevolg. D heeft wie, wat en gevolg.
 Wie B kiest: "Waar kun je het aan zien? Wat gaat er precies mis?"
 Minder dan 80% goed: samen zin A herschrijven met de vier delen.
@@ -385,7 +387,7 @@ Ik keur je gebruiker goed.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN, in de groep (0:36 tot 0:46). Begin pas als controle 2 en 4 goed gingen. Blad 1 en 2 van het werkblad.
+ZELFSTANDIG WERKEN, in de groep (0:36 tot 0:46). Begin pas als controle 2 en 5 goed gingen. Blad 1 en 2 van het werkblad.
 Ik zeg de zes punten: wat (blad 1 en 2: een gebruiker kiezen, contextkaart, probleemstelling, interviewplan), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik keur de gebruiker goed, wat niet af is, is huiswerk) en klaar (het interviewplan uitbreiden).
 Tijden: stap 1 en 2 samen 4 minuten, stap 3 drie minuten, stap 4 drie minuten. Wat niet af is, is huiswerk.
 Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, deel a). Drie vragen: kun je hem drie keer spreken? Is het een echt iemand buiten de groep? Past het probleem bij een programma?
@@ -402,7 +404,7 @@ Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, dee
 <!--
 EXIT-TICKET (0:46 tot 0:49). Alleen, op een briefje, naam en groep erop, inleveren bij de deur.
 Per vraag het doel: vraag 1 doel 3, vraag 2 doel 1, vraag 3 doel 2. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan).
-Antwoorden staan in antwoorden.md. Vraag 2 is goed als hij begint met "Vertel over de laatste keer ...". Vraag 1 is goed als de zin wie, situatie, wat en gevolg heeft en geen oplossing noemt. Vraag 3 is goed als de woorden echt uit de wereld van de gebruiker komen en niet uit informatica.
+Vraag 2 is goed als hij begint met "Vertel over de laatste keer ...". Vraag 1 is goed als de zin wie, situatie, wat en gevolg heeft en geen oplossing noemt. Vraag 3 is goed als de woorden echt uit de wereld van de gebruiker komen en niet uit informatica.
 -->
 
 ---

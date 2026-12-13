@@ -120,7 +120,7 @@ UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de meetregel. Bij elke klik hoor
 Start: bij het neerleggen van de kaart, want daarna begint de tester echt. Stop: als het scherm het zegt, dan hoeft de waarnemer niet te oordelen. Fout: een foute keuze telt, Terug niet, want Terug is een herstel.
 Ik zeg erbij: elke regel kan anders, als je hem maar vooraf kiest en voor elke tester gelijk toepast. Dat maakt de test herhaalbaar.
 Klik 4: met deze regels vindt iedere waarnemer 115 seconden en 2 fouten.
-Er komt bewust niet bij: filmen en terugkijken, twee waarnemers die uitkomsten vergelijken.
+Nog niet in deze stap: filmen en terugkijken, twee waarnemers die uitkomsten vergelijken.
 -->
 
 ---
@@ -157,7 +157,7 @@ De klas voorspelt de volgende rij en let op: doet hij het, of zegt hij het? Een 
 Eerste drie: wat de tester doet (gedrag). Vierde: wat de tester vindt (mening), met een vaste vraag omgezet in een getal.
 In het vak heten ze effectiviteit, efficiëntie en tevredenheid, uit de norm ISO 9241-11 (uitgave 2018). Bron: ISO 9241-11:2018, herziening van ISO 9241-11:1998. Ik noem het één keer en gebruik verder de woorden op de slide.
 Bij vijf testers rapporteer ik "4 van de 5" en niet "80 procent": bij vijf testers is één tester al 20 procent.
-Er komt bewust niet bij: gemiddelde en spreiding (vwo op het werkblad), vragenlijsten behalve SUS.
+Nog niet in deze stap: gemiddelde en spreiding (vwo op het werkblad), vragenlijsten behalve SUS.
 Gedrag tegenover mening: bij de eerste drie metingen kijk je naar wat de tester doet, bij tevredenheid naar wat hij zegt. Bij elke rij vraag ik: "Doet hij het, of zegt hij het?"
 -->
 
@@ -191,7 +191,7 @@ Eerst voorspellen: "Wat denk je dat deze tester van de app vindt?" Dan klik ik. 
 Klik 1: oneven stellingen (positief): punten = antwoord min 1. Klik 2: even stellingen (negatief, cursief): punten = 5 min antwoord. Waarom omdraaien? Een tester die overal 5 invult, krijgt dan geen hoge score. Zo werkt het niet als een tester steeds maar ja zegt.
 Klik 3: tel de punten bij elkaar: 29. Klik 4: maal 2,5, zodat het bereik 0 tot 100 is: 72,5.
 Ter vergelijking: een score rond 68 geldt in de literatuur als gemiddeld. Bron: Jeff Sauro, Measuring Usability with the System Usability Scale (SUS), measuringu.com/sus, geraadpleegd 2026-12-08. Eén tester zegt weinig, dus ik rapporteer het gemiddelde van de testers.
-Er komt bewust niet bij: waarom 2,5; de spreiding.
+Nog niet in deze stap: waarom 2,5; de spreiding.
 -->
 
 ---
@@ -276,7 +276,7 @@ Start: kaart neergelegd. Stop: scherm toont dat de pas is aangevraagd. Fout: een
 </div>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Klik 2: het voorbeeld.
+CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik 2: het voorbeeld.
 Ik let op drie dingen: staat het begin op een gebeurtenis (iets wat je ziet), niet op "als de tester begint"? Staat het einde op wat het scherm toont, niet op wat de tester zegt? Is de fout een tik, geen gevoel?
 Ik ga pas door naar het zelfstandig werken als ongeveer 80% regels heeft die twee waarnemers allebei kunnen toepassen. Anders verbeteren we twee regels samen op het bord.
 -->

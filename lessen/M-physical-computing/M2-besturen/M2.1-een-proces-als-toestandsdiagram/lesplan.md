@@ -19,7 +19,7 @@ M1.1 liet `was_pressed()` alleen aan vwo zien: leg het op slide 10 voor iedereen
 Aan het eind van de les kan de leerling:
 
 1. in de beschrijving van een proces de toestanden, gebeurtenissen en acties **aanwijzen** en er een toestandsdiagram of tabel van maken met hoogstens vijf toestanden (toepassen). Je laat het zien met de tabellen van opdracht 1 en 2.
-2. met een toestandsdiagram **voorspellen** in welke toestand het systeem eindigt na een reeks gebeurtenissen (toepassen). Je laat het zien op het wisbordje bij moment 2.
+2. met een toestandsdiagram **voorspellen** in welke toestand het systeem eindigt na een reeks gebeurtenissen (toepassen). Je laat het zien op het wisbordje bij moment 3.
 3. een toestandsdiagram **omzetten** in MicroPython: een variabele `toestand`, een `elif` per toestand, en per pijl een `if` (knop) of een `sleep` (tijd) (toepassen). Je laat het zien door aan te wijzen welke regels bij een cirkel en welke bij een pijl horen.
 
 De doelen komen pas op slide 6: de klas ziet eerst dat dezelfde lichten een ander antwoord op de knop geven.
@@ -32,7 +32,7 @@ De doelen komen pas op slide 6: de klas ziet eerst dat dezelfde lichten een ande
 | 0:03 | Overzicht | 3 | Wat de unit oplevert | Luistert |
 | 0:04 | Ontdekken | 4 en 5 | Speelt het voetgangerslicht af, laat elke stap voorspellen | Voorspelt, legt uit waarom de knop soms niets doet |
 | 0:13 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:14 | Uitleg: het diagram | 7 en 8 | Bouwt het diagram op, wisbordvraag | Zegt voor wat in de cirkel en op de pijl staat |
+| 0:14 | Uitleg: het diagram | 7 en 8 | Bouwt het diagram op, twee wisbordvragen | Zegt voor wat in de cirkel en op de pijl staat |
 | 0:19 | Uitleg: volgen | 9 | Wisbordvraag: een reeks volgen | Schrijft op |
 | 0:21 | Voordoen: de code | 10 en 11 | Zet het diagram om in code, denkt hardop | Zegt mee wat elke regel doet |
 | 0:28 | Controle | 12 en 13 | Twee wisbordvragen over de code | Schrijft op |
@@ -42,7 +42,7 @@ De doelen komen pas op slide 6: de klas ziet eerst dat dezelfde lichten een ande
 
 Het langste stuk uitleg achter elkaar is de code op slide 10 en 11: 7 minuten, en de laatste 3 zegt de klas zelf voor.
 
-> **Loopt de les uit?** Sla slide 9 over. Opdracht 3 wordt dan huiswerk. Sla moment 1, 3, 4 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 9 over. Opdracht 3 wordt dan huiswerk. Sla moment 1, 4, 5 en 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -105,30 +105,32 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Wat staat in een cirkel, en wat op een pijl? | B | 1 | Slide 7, klik 3: wijs elk onderdeel aan |
-| 2 | 9 | Begin in groen: knop, knop, 2 s, 5 s. Waar eindig je? | C (herstel) | 2 | Nog een reeks: knop, 2 s, knop, 5 s, 4 s, knop (oranje) |
-| 3 | 12 | Je voegt knipperen toe. Wat verander je? | A | 3 | Schrijf de nieuwe tak samen op het bord |
-| 4 | 13 | Regel 18 staat er niet. Wat gaat er mis? | B | 3 | Slide 11, klik 2, met de druk na 11 s erbij |
-| 5 | 14 | In knipperen druk je op de knop. Welke toestand volgt? | aan | 1, 2 | Opdracht 1 nog eens samen |
+| 2 | 8 | Mondeling: het autolicht staat op groen. Weet je dan zeker in welke toestand het systeem zit, ja of nee? | Nee | 1 | "Het kan groen of herstel zijn: het licht is de actie, niet de toestand" |
+| 3 | 9 | Begin in groen: knop, knop, 2 s, 5 s. Waar eindig je? | C (herstel) | 2 | Nog een reeks: knop, 2 s, knop, 5 s, 4 s, knop (oranje) |
+| 4 | 12 | Je voegt knipperen toe. Wat verander je? | A | 3 | Schrijf de nieuwe tak samen op het bord |
+| 5 | 13 | Regel 18 staat er niet. Wat gaat er mis? | B | 3 | Slide 11, klik 2, met de druk na 11 s erbij |
+| 6 | 14 | In knipperen druk je op de knop. Welke toestand volgt? | aan | 1, 2 | Opdracht 1 nog eens samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: omgedraaid. D: de leerling denkt dat tijd in de cirkel hoort; "na 2 s" is een gebeurtenis.
-- Moment 2, A: de tweede knop telt als stap, maar bij oranje staat geen pijl voor de knop. B: de 5 s vergeten. D: al terug naar groen (dat kost nog 4 s).
-- Moment 3, B: de oude pijl niet aangepast, dus knipperen komt nooit aan de beurt. C: een eigen lus per toestand.
-- Moment 4, A: de leerling ziet niet dat `was_pressed()` onthoudt.
-- Moment 5, "uit": de leerling denkt dat de knop de lamp uitzet. Lees de beschrijving nog eens.
+- Moment 2, Ja: de leerling denkt dat de toestand hetzelfde is als het licht dat je ziet.
+- Moment 3, A: de tweede knop telt als stap, maar bij oranje staat geen pijl voor de knop. B: de 5 s vergeten. D: al terug naar groen (dat kost nog 4 s).
+- Moment 4, B: de oude pijl niet aangepast, dus knipperen komt nooit aan de beurt. C: een eigen lus per toestand.
+- Moment 5, A: de leerling ziet niet dat `was_pressed()` onthoudt.
+- Moment 6, "uit": de leerling denkt dat de knop de lamp uitzet. Lees de beschrijving nog eens.
 
 **Slide 14, 5 minuten: werkblad opdracht 1.**
 
 1. Jij doet rij 1 hardop: "De lamp is uit. Er komt een knop. Dan wordt het aan."
-2. Wij doen rij 2: de klas zegt voor, jij schrijft; klik 1 toont het antwoord.
-3. Moment 5 op het wisbordje. Daarna tonen klik 2 en 3 de laatste twee rijen.
+2. Wij doen rij 2: de klas zegt voor, jij schrijft; klik 1 toont het antwoord. Vraag bij aarzeling: "Wat laat de lamp van toestand veranderen?"
+3. Moment 6 op het wisbordje. Daarna tonen klik 2 en 3 de laatste twee rijen.
 
 Zeg daarna: "Dit diagram klopt, maar met `sleep(25000)` lukt de code niet. Waarom niet? Onthoud die vraag." Het antwoord komt in M2.3.
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 3 tot en met 5 goed gingen. Anders doe je opdracht 1 eerst nog eens samen.
+**Slide 15, 11 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je opdracht 1 eerst nog eens samen.
 
 Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
 
@@ -172,18 +174,18 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een toestand is wat je ziet | "Het licht is hetzelfde, dus dezelfde reactie" | Eerst voorspellen, pas daarna het woord toestand | Slide 4, klik 5 en 7: dezelfde lichten, een ander antwoord | hypothese |
+| Een toestand is wat je ziet | Moment 2, Ja | Eerst voorspellen, pas daarna het woord toestand | Slide 4, klik 5 en 7: dezelfde lichten, een ander antwoord | hypothese |
 | Een ontbrekende pijl is een fout | De leerling tekent een pijl "knop, niets" | Zeg bij slide 7 dat het anders is dan in B3.4 | Geen pijl: het systeem blijft waar het is | hypothese |
 | De actie hoort bij de pijl | "Lamp aan" op een pijl | Zeg steeds: actie in de cirkel, gebeurtenis op de pijl | Slide 7, klik 2 | hypothese |
 | Tijd is geen gebeurtenis | Moment 1, D | Noem "na 2 s" als voorbeeld van een pijl | Na 2 s verandert er iets, dus het is een pijl | hypothese |
-| `was_pressed()` kijkt alleen naar nu | Moment 4, A | Leg `was_pressed()` uit op slide 10 | Opdracht 4c: zonder regel 18 wordt het te vroeg oranje | hypothese |
-| Elke toestand heeft een eigen lus | Moment 3, C | Slide 10: één lus, één variabele | Een tak per toestand, in één lus | hypothese |
+| `was_pressed()` kijkt alleen naar nu | Moment 5, A | Leg `was_pressed()` uit op slide 10 | Opdracht 4c: zonder regel 18 wordt het te vroeg oranje | hypothese |
+| Elke toestand heeft een eigen lus | Moment 4, C | Slide 10: één lus, één variabele | Een tak per toestand, in één lus | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- `materiaal/`: `sim_microbit.py` (gelijk aan dat van M1.1) en `oversteek.py` (het voetgangerslicht, opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De knop wordt in de simulatie na 3, 7, 11 en 15 seconden ingedrukt. Op een echte micro:bit kopieer je het programma vanaf `toestand = "groen"` en druk je zelf op knop A.
+- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1) en `oversteek.py` (het voetgangerslicht, opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De knop wordt in de simulatie na 3, 7, 11 en 15 seconden ingedrukt. Op een echte micro:bit kopieer je het programma vanaf `toestand = "groen"` en druk je zelf op knop A.
 - Slide 4 en 7 zijn klikgestuurd. Bedien ze in het venster dat de klas ziet.
 - `display.show` met één teken toont dat teken meteen; daarom één letter per licht (bron: BBC micro:bit MicroPython docs, Display, https://microbit-micropython.readthedocs.io/en/v2-docs/display.html, geraadpleegd 2026-12-07). `button_a.was_pressed()` is waar als de knop is ingedrukt sinds de vorige aanroep, en zet zich daarna terug (bron: BBC micro:bit MicroPython docs, Buttons, https://microbit-micropython.readthedocs.io/en/v2-docs/button.html, geraadpleegd 2026-12-07). De simulatie doet hetzelfde.
-- Python 3.11 of nieuwer. De slides tonen geen foutmeldingen, dus oudere versies maken geen verschil.
+- Computers met Python (voor opdracht 4 en 5).

@@ -212,7 +212,7 @@ Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan:
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per groep een computer met het product open, en de gedeelde versie. Het plan en het bouwlogboek uit P.8.
 - De koppeling van de groepen voor de README-test, vooraf gemaakt.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, je lijst voor de regelvragen.

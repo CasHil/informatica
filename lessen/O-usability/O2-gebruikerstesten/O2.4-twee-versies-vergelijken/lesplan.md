@@ -111,7 +111,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: de bekendste fout. De toevalskans is niet de kans dat B beter is. B: "bewezen" is te sterk. D: aangetoond zegt niets over hoe belangrijk het is.
 - Moment 4: kijk of er drie dingen in staan: aangetoond of niet, het getal, welke versie hoger scoort. Lees twee zinnen voor zonder naam.
 
-**Slide 17, 3 minuten.** Iedereen schrijft zelf een zin op het wisbordje; daarna klik je het voorbeeld.
+**Slide 17, 3 minuten.** Iedereen schrijft zelf een zin op het wisbordje; daarna klik je het voorbeeld. Loopt iemand vast, help dan met een vraag ("Is 0.043 kleiner of groter dan 0,05, en welk woord hoort daarbij?").
 
 ## Zelfstandig werken
 
@@ -169,12 +169,12 @@ Deze les is alleen voor vwo; havo gaat verder met O3.1. Een havoleerling die de 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal een dobbelsteen, wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python 3.11 of nieuwer per leerling. Zet `schudtest.py` en `valsalarm.py` klaar in de digitale leeromgeving; de code van allebei staat op het werkblad.
-- Slide 6, 9, 12 en 15 zijn klikgestuurd en gebruiken een vaste reeks, dus vooruit en terug klikken geeft hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
-- Nagerekend (13 december 2026): bij 10 gebruikers per versie en kans 2/3 verschilt het aantal geslaagden in 47,6% met 2 of meer, en is B in 23,8% minstens 2 hoger (binomiaal). Toevalskansen (hypergeometrisch): slide 15: 31,4%, 15,0%, 2,4% en 0,16%; werkblad: 2a 1,95%, 2b 20,6%, 2c 8,7%, opdracht 5 2,1%; vals alarm per test 2,7%.
+- Bedien slide 6, 9, 12 en 15 in het venster dat de klas ziet.
+- Exacte waarden ter referentie: bij 10 gebruikers per versie en kans 2/3 verschilt het aantal geslaagden in 47,6% met 2 of meer, en is B in 23,8% minstens 2 hoger (binomiaal). Toevalskansen (hypergeometrisch): slide 15: 31,4%, 15,0%, 2,4% en 0,16%; werkblad: 2a 1,95%, 2b 20,6%, 2c 8,7%, opdracht 5 2,1%; vals alarm per test 2,7%.
 - Bronnen (geraadpleegd 8 december 2026):
   - De schudtest is een permutatietoets; de toevalskans heet ook p-waarde. De grens van 0,05: R.A. Fisher (1925), *Statistical Methods for Research Workers*, en Cowles en Davis (1982), "On the Origins of the .05 Level of Statistical Significance", *American Psychologist* 37(5), 553–558, https://doi.org/10.1037/0003-066X.37.5.553.
-  - Greenland e.a. (2016), "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations", *European Journal of Epidemiology* (uit het geheugen, nakijken).
+  - Greenland e.a. (2016), "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations", *European Journal of Epidemiology* (nakijken).
   - Tussentijds kijken bij A/B-testen vergroot de kans op een vals alarm: Johari e.a. (2017), "Peeking at A/B Tests", ACM KDD '17, https://doi.org/10.1145/3097983.3097992, en Kohavi, Tang en Xu (2020), *Trustworthy Online Controlled Experiments*, Cambridge University Press.

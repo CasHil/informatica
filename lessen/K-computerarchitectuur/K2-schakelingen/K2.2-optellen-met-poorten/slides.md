@@ -106,7 +106,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: ze vonden zelf dat optellen uit twee poorten bestaat.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: ze vonden zelf dat optellen uit twee poorten bestaat.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke rekenopdracht van elke processor begint met deze poortjes. Wie ze snapt, ziet dat rekenen geen magie is.
 -->
@@ -153,6 +153,7 @@ clicks: 3
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: som is XOR, overdracht is AND, samen heet het een halve opteller.
 Bij elke klik laat ik de klas eerst voorspellen ("wat worden som en overdracht?"), dan klik ik. Ik zeg waarop de klas let: de draad die aan gaat. Een leerling legt uit waarom de overdracht bij 1 + 1 aan gaat.
 Bij klik 3: "Dezelfde tabel als net, maar nu als schakeling." Ik zeg dat "half" betekent: er is geen ingang voor een overdracht van rechts. Dat komt zo.
+CONTROLE 2 (wisbordje): "Heeft een halve opteller een ingang Oin voor de overdracht van rechts, ja of nee?" (Nee: een halve opteller heeft alleen A en B.)
 -->
 
 ---
@@ -164,7 +165,7 @@ clicks: 1
 <Keuze :opties="['som 1, overdracht 0', 'som 0, overdracht 1', 'som 1, overdracht 1', 'som 0, overdracht 0']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:16 tot 0:17). Doel 1. Wisbordjes, tegelijk omhoog.
 1 + 1 = 10, dus som 0 en overdracht 1. Wie A kiest, verwisselt som en overdracht.
 Wie C kiest, rekent 1 + 1 = 11: dat is 3.
 -->
@@ -250,7 +251,7 @@ clicks: 1
 <Keuze :opties="['Hij neemt de overdracht van de kolom ernaast mee', 'Hij telt drie getallen op', 'XOR heeft drie ingangen nodig', 'De derde ingang is een reserve']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:26 tot 0:27). Doel 2. Wisbordjes, tegelijk omhoog.
 De derde ingang is de overdracht die in de kolom van rechts is ontstaan. Wie B kiest, denkt dat er drie getallen worden opgeteld: het zijn twee getallen en één overdracht.
 Wie C kiest, haalt de poort en het blok door elkaar. Heeft minder dan 80% het goed, dan ga ik terug naar slide 10, de middelste kolom.
 -->
@@ -272,7 +273,7 @@ Opdracht 1 op je werkblad. Uitkomst: overdracht, dan som.
 <!--
 BEGELEIDE INOEFENING (0:27 tot 0:33). Werkblad opdracht 1, de acht rijen. Ik doe rij 2 van de tabel (0 + 0 + 1) op het bord met x, e, f, som en Ouit. Wij doen rij 4 (0 + 1 + 1) samen. Jij doet rij 6 en 8 alleen.
 Ik zeg hardop bij rij 2: "A XOR B is 0, A AND B is 0. Dan: 0 XOR Oin is 1, 0 AND Oin is 0. Ouit is 0 OR 0 is 0."
-Na ongeveer 4 minuten klik ik de uitkomsten van rij 2, 4 en 8 (Oin = 1). Rij 6 (1 + 0 + 1) klik ik bewust niet: die is de vraag van de volgende slide. Ik controleer vooral de rijen met Oin = 1: daar gaat het vaak fout.
+Na ongeveer 4 minuten klik ik de uitkomsten van rij 2, 4 en 8 (Oin = 1). Rij 6 (1 + 0 + 1) klik ik niet: die is de vraag van de volgende slide. Ik controleer vooral de rijen met Oin = 1: daar gaat het vaak fout.
 Een handige controle: tel de enen in A, B en Oin. Dat aantal is gelijk aan 2 keer de overdracht plus de som.
 -->
 
@@ -285,7 +286,7 @@ clicks: 1
 <Keuze :opties="['som 1, overdracht 0', 'som 1, overdracht 1', 'som 0, overdracht 0', 'som 0, overdracht 1']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:33 tot 0:34). Doel 3. Wisbordjes, tegelijk omhoog. Ik ga pas verder naar het zelfstandig werken als ongeveer 80% het goed heeft.
+CONTROLE 5 (0:33 tot 0:34). Doel 3. Wisbordjes, tegelijk omhoog. Ik ga pas verder naar het zelfstandig werken als ongeveer 80% het goed heeft.
 1 + 0 + 1 = 10: som 0, overdracht 1. Wie B kiest, telt 1 + 1 niet als 10. Wie A kiest, negeert de derde ingang.
 Heeft minder dan 80% het goed, dan doen we nog twee rijen van opdracht 1 samen en kort ik het zelfstandig werken in.
 -->
@@ -308,9 +309,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Huiswerk: 2c voor iedereen, 4b (Python) en 4c ook voor vwo. Opdracht 6 is vrijwillig.
 -->

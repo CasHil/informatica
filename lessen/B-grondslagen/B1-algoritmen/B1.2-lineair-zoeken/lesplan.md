@@ -90,7 +90,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 Op slide 9 voorspelt de klas eerst wat `lineair_zoeken([12, 7, 30], 9)` print. Zie het voordoen hieronder.
 
-**Slide 12, 2 minuten.** De klas zegt voor, jij klikt. Doel op plek 0: één vergelijking, het beste geval. Doel op plek p: p + 1. Doel achteraan of afwezig: n, het ergste geval. "Bij het ergste geval reken je met pech. Dan weet je zeker dat het nooit langer duurt."
+**Slide 12, 2 minuten.** De klas zegt voor, jij klikt. Doel op plek 0: één vergelijking, het beste geval. Doel op plek p: p + 1. Doel achteraan of afwezig: n, het ergste geval. "Bij het ergste geval reken je met pech. Dan weet je zeker dat het nooit langer duurt." Stel daarna op het wisbordje moment 3b: "Een rij heeft 20 getallen. Is 10 vergelijkingen, het gemiddelde, het ergste geval? Ja of nee." (nee, dat is 20).
 
 **Slide 13, 2 minuten.** Per regel eerst voorspellen, dan klikken. Vraag daarna: "Wat valt je op?" Twee keer zo lang is twee keer zoveel. "Dat heet lineair, en daar komt de naam vandaan."
 
@@ -131,21 +131,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | 63 staat op plek 4. Hoeveel vergelijkingen? | B (5) | 2 | Terug naar slide 6 en tel hardop mee |
+| 1b | 7 | Je begint in het midden van een rij kaarten. Is dat lineair zoeken? (ja of nee) | Nee | 1 | Herhaal: lineair zoeken gaat van plek 0 één voor één naar achteren |
+| 1c | 7 | Alleen het getal op plek 0 opvragen, zonder te kijken of het je doel is: is dat een vergelijking? (ja of nee) | Nee | 2 | Zeg: een vergelijking kijkt of het element gelijk is aan het doel |
 | 2 | 10 | Wat geeft `lineair_zoeken([5, 8, 5, 2], 5)` terug? | A (0) | 1 | "Wat doet `return` midden in de lus?" |
 | 3 | 11 | Opdracht 1c: uitvoer en aantal vergelijkingen | -1 en 10 | 1 en 2 | Doe 1c samen op het bord |
+| 3b | 12 | Een rij heeft 20 getallen. Is 10 (het gemiddelde) het ergste geval? (ja of nee) | Nee | 2 | Wijs op het derde punt van slide 12: ergste geval is 20 |
 | 4 | 14 | 300 namen kost hoogstens 300. En 900 namen? | C (900) | 3 | "Hoeveel keer zo lang? Dus hoeveel keer zoveel?" |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (4): de leerling telt de plek. C (10): de leerling denkt dat je na de vondst doorgaat. D (1): de leerling denkt dat je meteen naar plek 4 kunt.
+- Moment 1b, ja: de leerling verwart elk zoekplan met lineair zoeken.
+- Moment 1c, ja: de leerling ziet niet dat een vergelijking echt toetst of het element het doel is.
 - Moment 2, B (2): de lus loopt door en onthoudt de laatste vondst. C (`[0, 2]`): de functie verzamelt alle plekken; dat doet vwo in opdracht 4. D (-1): twee keer hetzelfde getal is een fout.
 - Moment 3, 9 vergelijkingen: de laatste plek niet meegeteld. Geen -1: de uitvoer vergeten.
+- Moment 3b, ja: de leerling verwart het ergste geval met het gemiddelde.
 - Moment 4, A of B: de leerling rekent niet met drie keer zo lang. D: 300 keer 300. Vraag: "Kijk je elke naam één keer of vaker?"
 
 **Slide 11, 5 minuten: werkblad opdracht 1.**
 
 - 1a (zoek 15) vul jij op het bord in; de klas zegt voor.
-- 1b (zoek 37) in tweetallen.
+- 1b (zoek 37) in tweetallen. Help wie vastloopt met een vraag: "Welke plek bekijk je nu?"
 - 1c (zoek 30) alleen. Daarna de uitvoer en het aantal op het wisbordje (moment 3).
 
 ## Zelfstandig werken
@@ -204,7 +210,7 @@ Na de les: vraag 1 goed … %, vraag 2: 1000 … %, 500 … %, anders … %. B1.
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Geen computers in de les. Opdracht 3c is huiswerk op de computer, met Python (bijvoorbeeld Thonny).
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Ronde 1 zoekt 58 (plek 11), ronde 2 zoekt 44 (zit er niet in), ronde 3 zoekt 8 (plek 3).

@@ -76,7 +76,7 @@ Veelgemaakte fout: de vijfde tester wegstrepen als "uitschieter".
 
 ## Opdracht 5
 
-**a.** (T2) Eén mogelijke oplossing, met **c** erbij:
+**a.** (T2) `0 % 2 == 0` (stelling 1, oneven) en `1 % 2 == 1` (stelling 2, even). Eén mogelijke oplossing, met **c** erbij:
 
 ```python
 def sus(antwoorden):

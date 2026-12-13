@@ -140,9 +140,11 @@ clicks: 4
 </RobotSpoor>
 
 <!--
-CONTROLE 1 (0:19 tot 0:21). Wisbordjes: de letter, tegelijk omhoog. Klik 1 laat het antwoord zien, klik 2 tot en met 4 voeren het stappenplan uit.
+CONTROLE 1, 1b en 1c (0:19 tot 0:21). Wisbordjes: de letter, tegelijk omhoog. Klik 1 laat het antwoord zien, klik 2 tot en met 4 voeren het stappenplan uit.
 A: B2, vooruit naar B3, draaien op de plek, vooruit naar C3.
 Wie B kiest, slaat het draaien over. Wie C kiest, denkt dat de robot bij draai rechts ook een vakje opschuift. Wie D kiest, draait eerst en vergeet de eerste regel.
+CONTROLE 1b (wisbordje): "Is 'ga naar rechts' een opdracht die deze robot kent? Ja of nee." Goed: nee, draaien en lopen zijn twee opdrachten.
+CONTROLE 1c (wisbordje): "Is 'ga naar de vlag' een stappenplan voor deze robot? Ja of nee." Goed: nee, een stappenplan bestaat alleen uit opdrachten die de robot kent.
 Minder dan 80% goed: nog één op het bord vanaf A1 (vooruit, vooruit, draai rechts, vooruit: B3), leerlingen schuiven mee met een vinger op het werkblad.
 -->
 
@@ -221,7 +223,7 @@ clicks: 4
 UITLEG stap 3 (0:34 tot 0:35). Eén nieuw idee: herhaling als afkorting. Eén klik per ronde.
 "herhaal 4 keer, en dan ingesprongen wat er herhaald wordt. De robot doet precies hetzelfde als net: twaalf opdrachten. Jij schrijft er vier regels voor."
 Het inspringen laat zien wat bij de herhaling hoort. Dat komt in Python precies zo terug.
-Ik zeg er bewust niet bij: herhalen tot iets waar is. Dat komt in D1.7. De herhaling van vandaag wordt in D1.8 een for-lus.
+Ik zeg er nog niet bij: herhalen tot iets waar is. Dat komt in D1.7. De herhaling van vandaag wordt in D1.8 een for-lus.
 -->
 
 ---
@@ -239,9 +241,10 @@ herhaal 3 keer:
 <Keuze :opties="['2', '3', '5', '6']" :goed="3" />
 
 <!--
-CONTROLE 7 (0:35 tot 0:37). Wisbordjes, tegelijk omhoog, dan klikken.
+CONTROLE 7 en 7b (0:35 tot 0:37). Wisbordjes, tegelijk omhoog, dan klikken.
 D: 3 rondes van 2 opdrachten is 6.
 Wie A kiest, leest de herhaling niet mee. Wie B kiest, telt de rondes in plaats van de opdrachten. Wie C kiest, telt op in plaats van te vermenigvuldigen.
+CONTROLE 7b (wisbordje): "Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met herhaal? Ja of nee." Goed: nee, een herhaling schrijf je één keer op met 'herhaal ... keer' erboven.
 Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er haken om per ronde.
 -->
 

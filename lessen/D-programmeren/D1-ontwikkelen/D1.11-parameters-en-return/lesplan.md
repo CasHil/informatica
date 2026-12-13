@@ -217,7 +217,7 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 7. Opdracht 1, 2, 5 en 6 zijn op papier.
 - De `TypeError`-meldingen in de antwoorden (opdracht 1, 2e en 6b) zijn in alle versies van Python 3 gelijk. Op de slides staat geen foutmelding.

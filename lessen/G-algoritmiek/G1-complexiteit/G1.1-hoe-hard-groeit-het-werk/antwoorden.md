@@ -117,10 +117,11 @@ Eén uitvoer (de tijden verschillen per computer):
 | Moment | Goed | Toelichting |
 | --- | --- | --- |
 | Ophaalvraag (slide 2) | C, 90 000 | 3² = 9 keer 10 000 |
-| 1 (slide 11) | B, 2ⁿ | alleen hier staat n in de macht |
-| 2 (slide 13) | C, exponentieel | 800 · 2ⁿ⁻¹⁰, elke n erbij is × 2 |
-| 3 (slide 15) | A, n = 46 | 18 minuten · 2⁶ is ongeveer 19,5 uur |
-| 4 (slide 16) | exponentieel, × 2 | opdracht 1b, 5 · 2ⁿ |
+| 1 (slide 9) | Nee | complexiteit is groei met n, niet seconden op één computer |
+| 2 (slide 11) | B, 2ⁿ | alleen hier staat n in de macht |
+| 3 (slide 13) | C, exponentieel | 800 · 2ⁿ⁻¹⁰, elke n erbij is × 2 |
+| 4 (slide 15) | A, n = 46 | 18 minuten · 2⁶ is ongeveer 19,5 uur |
+| 5 (slide 16) | exponentieel, × 2 | opdracht 1b, 5 · 2ⁿ |
 
 ## Exit-ticket
 

@@ -12,7 +12,7 @@ layout: cover
 Vind de problemen, geef ze een cijfer
 
 <!--
-Les F1.3. Vorige les: F1.2 Tien vuistregels voor een interface. Volgende les in de volgorde van curriculum.md: F2.1; die gaat over iets anders en leunt hier niet op.
+Les F1.3. Vorige les: F1.2 Tien vuistregels voor een interface. Volgende les: F2.1 Hoe techniek ons contact veranderde; die gaat over iets anders en leunt hier niet op.
 Klaarleggen: wisbordjes en stiften, werkblad F1.3 (één per leerling, met de plaat van Pauzehap erop en de vuistregelkaart van F1.2 achterop), briefjes voor het exit-ticket, de rubric (staat op het werkblad). Geen computers voor de leerlingen; ik bedien Pauzehap op het scherm dat de klas ziet.
 -->
 
@@ -40,7 +40,7 @@ Tweede vraag mondeling, uit D2.6: "Welke drie dingen staan in een opmerking waar
 <Pauzehap modus="live" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Pauzehap is een bestel-app van een schoolkantine. Een leerling komt naar voren en doet de taak op het scherm dat de klas ziet. De klas kijkt mee en zegt nog niets. Ik leg uit: de app is bewust niet af.
+ONTDEKKEN (0:03 tot 0:06). Pauzehap is een bestel-app van een schoolkantine. Een leerling komt naar voren en doet de taak op het scherm dat de klas ziet. De klas kijkt mee en zegt nog niets. Ik leg uit: de app is nog niet af.
 Wat er gebeurt: Voeg toe laat niets zien (Mand blijft 0 tot je de mand opent). Op het scherm Afhalen werkt alleen 10:25 met een dubbele punt; typt de leerling 10.25 dan staat er "Fout E-12" en is het veld leeg. Op Betalen staat alleen een knop; een tweede tik betaalt nog een keer ("Afgeschreven" loopt op).
 Ik laat de leerling gerust op Mand legen tikken en zeg er niets over.
 Doet de leerling alles goed (typt 10:25 meteen), dan vraag ik hem het nog een keer te proberen, "zoals iemand die haast heeft".
@@ -103,7 +103,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na het zoeken: jullie hebben zelf gezien dat een beoordelaar niet alles vindt en dat je niet weet welk probleem eerst moet.
+DOELEN (0:13 tot 0:14). De doelen komen na het zoeken: jullie hebben zelf gezien dat een beoordelaar niet alles vindt en dat je niet weet welk probleem eerst moet.
 Per doel een werkwoord en hoe je het laat zien: elk probleem in drie delen met een regelnummer opschrijven, bij elk probleem een cijfer met een reden opschrijven, en een schets met labels en de drie delen maken. Dat zijn de criteria voor het exit-ticket en de rubric.
 Waarom dit ertoe doet: een ontwerper heeft weinig tijd en geld. Een goede beoordeling zegt welk probleem er is, hoe erg het is en hoe het beter kan. Dat is het begin van een beter ontwerp. Je maakt aan het eind van de les een eigen beoordeling die ik nakijk met een rubric; die staat op het werkblad.
 -->
@@ -119,7 +119,7 @@ UITLEG stap 1 (0:14 tot 0:15). Eén nieuw idee: de werkwijze. Elke beoordelaar l
 Verbinding: de klacht in drie delen uit F1.1 en de tien regels uit F1.2 komen hier samen in één beoordeling.
 Ik zeg: "Een heuristiek is wat jullie vorige les vuistregel noemden. Een evaluatie is een beoordeling. Dus: een beoordeling met vuistregels. Jullie deden net precies dat, zonder de naam."
 Waarom alleen eerst: anders zeggen anderen wat jij vindt en vind je minder. Nielsen en Landauer rekenden uit dat een enkele beoordelaar maar een deel van de problemen vindt en dat enkele beoordelaars samen het meeste vinden. De getallen staan niet op de slides; zie Materiaal. Bron: Jakob Nielsen & Thomas K. Landauer (1993), A mathematical model of the finding of usability problems, Proceedings of INTERACT '93 and CHI '93.
-Bewust niet: formele rapporten, het aantal beoordelaars uitrekenen.
+Nog niet: formele rapporten, het aantal beoordelaars uitrekenen.
 -->
 
 ---
@@ -153,7 +153,7 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:16 tot 0:17). Eén nieuw idee: de ernst van een probleem bepaal je met drie vragen. Per klik één vraag. Koppel aan de woorden op het bord van slide 6: "dit gebeurt vaker" is vraag 1, "dit kost geld" is vraag 2, "dit kan je omzeilen" is vraag 3.
 Ik zeg: "Alle drie tellen. Iets wat altijd gebeurt maar niemand stoort, is niet ernstig. Iets wat bijna nooit gebeurt maar alles kapotmaakt, kan het wel zijn."
-Bewust niet: formules of een rekenregel; jullie wegen de drie vragen en kiezen een cijfer.
+Nog niet: formules of een rekenregel; jullie wegen de drie vragen en kiezen een cijfer.
 -->
 
 ---
@@ -175,6 +175,7 @@ clicks: 4
 UITLEG stap 3 (0:17 tot 0:18). Eén nieuw idee: de schaal. Per klik één cijfer. Ik geef bij elk cijfer één voorbeeld uit Pauzehap: 1: de reclamebalk. 2: Voeg toe laat niets zien (je kunt het later nog zien in de mand). 3: Mand legen zonder vraag. 4: dubbel betalen.
 Ik zeg: "Bij twijfel tussen twee cijfers kies je het hoogste en schrijf je waarom. Het gaat niet om het juiste getal, het gaat om de redenering."
 De schaal is een vereenvoudiging van de schaal van 0 tot 4 van Nielsen (0 = geen probleem). Zie Materiaal.
+Ik sluit af met een wisbordvraag: "Een kleine spelfout die iedereen ziet maar niemand stoort: 1 of 4?" (goed: 1; vaak is niet hetzelfde als erg).
 -->
 
 ---
@@ -206,7 +207,7 @@ clicks: 5
 <Ernst modus="oefen" :ids="[2, 4, 3]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 2, 3, 4 (0:21 tot 0:25). Doel 2. Per probleem: het probleem staat er (klik 0, 2, 4). Iedereen schrijft 1, 2, 3 of 4 op het wisbordje en houdt het tegelijk omhoog. Dan klik ik: de drie antwoorden en het cijfer verschijnen.
+BEGELEIDE INOEFENING en CONTROLE 2, 3, 4 (0:21 tot 0:25). Doel 2. Per probleem: het probleem staat er (klik 0, 2, 4). Iedereen schrijft 1, 2, 3 of 4 op het wisbordje en houdt het tegelijk omhoog. Twijfelt de klas, dan vraag ik: "Hoe vaak, hoe erg en kun je het omzeilen?" Dan klik ik: de drie antwoorden en het cijfer verschijnen.
 Controle 2, probleem Terug/Vorige: 1. Wie 2 kiest, ziet dat het "even stoort"; maar je vindt de knop toch, dus niets is erger. Wie 3 of 4 kiest, telt het aantal mensen dat het ziet als ernst.
 Controle 3, afspraak op een gesloten dag: 3. Wie 2 kiest, ziet de omweg maar niet dat de afspraak mislukt. Wie 4 kiest, overschat: er is geen schade, je plant opnieuw.
 Controle 4, rooster dat acht seconden laadt: 2. Wie 3 kiest, telt de frequentie te zwaar; er mislukt niets. Wie 1 kiest, vindt acht seconden niet storend; elke dag acht seconden bij elke leerling hindert wel.

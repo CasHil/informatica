@@ -110,7 +110,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: je vond zelf dat de schakeling onthoudt.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: je vond zelf dat de schakeling onthoudt.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk geheugen begint met een bit dat blijft. Registers in de processor, zoals de accumulator A uit E1.3, zijn acht van zulke flipflops naast elkaar.
 -->
@@ -140,6 +140,7 @@ UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de lus. Bedien deze slide in het
 De uitvoer van de bovenste poort gaat de onderste in, en andersom. De draden kruisen: elke poort leest de uitvoer van de ander.
 Ik zet S aan en weer uit: Q blijft 1. Ik zet R aan en weer uit: Q blijft 0. "Waar zit het geheugen?" In de lus: de twee poorten houden elkaar vast.
 Ik zeg dat een opteller geen lus heeft: daar loopt elke draad van links naar rechts.
+CONTROLE 1 (wisbordje): "Heeft een opteller uit K2.2 een lus, ja of nee?" (Nee: daar loopt elke draad van links naar rechts.)
 -->
 
 ---
@@ -151,7 +152,7 @@ clicks: 1
 <Keuze :opties="['0', '1', 'Dat weet je niet', 'Eerst 1, dan 0']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
 Q blijft 1: vasthouden. Wie C kiest, denkt dat de schakeling bij 0 en 0 geen vaste uitvoer heeft. Dan ga ik terug naar slide 4, klik 3.
 Wie A kiest, denkt dat 0 en 0 "uit" betekent. Wie D kiest, ziet een overgang die er niet is.
 -->
@@ -173,6 +174,7 @@ clicks: 1
 <!--
 UITLEG stap 2 (0:15 tot 0:17). Eén nieuw idee: de drie commando's. De waarheidstabel van een flipflop heeft een kolom die verwijst naar "wat het was". Dat is nieuw in deze tabel: tot nu toe kwam elke tabel zonder die kolom uit.
 Bij klik 1 verschijnt de verboden stand. Bij S = 1 en R = 1 zijn Q en niet Q allebei 0, en de flipflop is dan geen geheugen meer. Daarom doen we dat niet. Wat er gebeurt als je beide tegelijk loslaat, onderzoekt vwo in opdracht 5.
+CONTROLE 3 (wisbordje): "Is S = 1 en R = 1 een geldig commando voor een flipflop, ja of nee?" (Nee: dan worden Q en niet Q allebei 0.)
 -->
 
 ---
@@ -191,7 +193,7 @@ Schrijf alle vier op je wisbordje. Dan klikken.
 ]" :breed="220" />
 
 <!--
-CONTROLE 2 (0:17 tot 0:19). Doel 1. Iedereen schrijft vier keer 0 of 1 (of "1 1 0 0") en houdt het tegelijk omhoog. Daarna klik ik de uitkomsten één voor één.
+CONTROLE 4 (0:17 tot 0:19). Doel 1. Iedereen schrijft vier keer 0 of 1 (of "1 1 0 0") en houdt het tegelijk omhoog. Daarna klik ik de uitkomsten één voor één.
 Goed: 1, 1, 0, 0. Wie 1, 0, 0, 0 heeft, laat Q bij 0 en 0 terugvallen naar 0: dat is de misvatting "0 en 0 is uit".
 Wie 1, 1, 0, 1 heeft, kijkt niet naar wat er vóór de laatste stap gebeurde. Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien en loop ik de reeks stap voor stap door, met het oude Q ernaast.
 -->
@@ -243,7 +245,7 @@ clicks: 1
 <Keuze :opties="['Er zit een geheugenchip in', 'Er zit een klok in', 'S blijft op 1 staan', 'Elke poort leest de uitvoer van de ander']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:25 tot 0:26). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:25 tot 0:26). Doel 2. Wisbordjes, tegelijk omhoog.
 De uitvoer van elke poort is een ingang van de andere: de lus houdt de waarde vast. Wie A kiest, zoekt het geheugen buiten de schakeling: er zit niets anders in dan twee poorten.
 Wie C kiest, denkt dat de invoer de waarde vasthoudt: S en R staan juist op 0. Heeft minder dan 80% het goed, dan laat ik slide 11 klik 5 nog eens zien en laat ik een leerling de lus aanwijzen.
 -->
@@ -276,7 +278,7 @@ clicks: 1
 <Keuze :opties="['8', '9', '10', '300']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 6 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
 8 bits komen tot 255, dus 300 past er niet in. 9 bits geven 512 mogelijkheden (0 tot en met 511): genoeg. Wie A kiest, vergeet dat een byte niet verder komt dan 255.
 Wie C kiest, rondt naar boven af in tientallen. Wie D kiest, denkt dat elk getal een eigen flipflop krijgt. Heeft minder dan 80% het goed, dan laat ik slide 13 klik 3 zien en rekenen we samen 2 tot de macht 9 uit.
 -->
@@ -292,7 +294,7 @@ Schrijf de acht bits op je wisbordje, van links naar rechts.
 <Register :waarden="[0, 37]" :tekst="['Welke flipflops staan aan?', '37 = 32 + 4 + 1']" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 7 (0:30 tot 0:35). Werkblad opdracht 1.
 Ik doe 1a voor: "Q begint op 0. S = 1, R = 0: Q wordt 1. Dan S = 0, R = 0: Q blijft 1." Wij doen 1b samen. Jij doet 1c alleen.
 Daarna dit wisbordje: 37 in acht bits. Goed: 00100101. Wie 10100100 schrijft, heeft de gewichten omgedraaid (128 staat links, niet rechts).
 Eerst laat ik ze voorspellen, dan klik ik. Heeft minder dan 80% het goed, dan doen we opdracht 3a samen en kort ik het zelfstandig werken in.
@@ -316,9 +318,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 7 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 6 en 7 hebben papier nodig, geen computer. Wat niet af is, wordt huiswerk.
 -->

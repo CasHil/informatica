@@ -113,7 +113,7 @@ clicks: 3
 UITLEG stap 1 (0:11 tot 0:13). Eén nieuw idee: het scenario. Bij elke rij vraag ik eerst: "Wat staat in taak B dat niet in taak A staat?"
 De derde rij is de kern: gebruik niet de woorden van het scherm, anders zeg je waar de knop zit en test je alleen of de tester kan lezen.
 Het scenario in één zin: "Je wilt [doel], want [situatie]. Regel dat."
-Er komt bewust niet bij: meerdere taken, de volgorde van taken en de tijd die ze duren (komt in O2.2).
+Nog niet in deze stap: meerdere taken, de volgorde van taken en de tijd die ze duren (komt in O2.2).
 -->
 
 ---
@@ -143,7 +143,7 @@ clicks: 3
 UITLEG stap 2 (0:14 tot 0:17). Eén nieuw idee: de testvraag met criterium. Klik 0: "Is de app goed?" Vraag: "Hoe zie je dat het ja is? Wat is goed?" Er komt geen goed antwoord, en dat is het punt.
 Klik 1: wie en welke taak. Klik 2: wanneer is het gelukt: binnen 2 minuten. Klik 3: hoeveel: 4 van de 5 testers.
 Ik zeg: "Een vraag die je met een test kunt beantwoorden, heeft vooraf een grens waarbij het 'ja' of 'nee' wordt." Dat heet een succescriterium.
-Er komt bewust niet bij: wat je meet en hoe (tijd, fouten, vragenlijst): dat is O2.2.
+Nog niet in deze stap: wat je meet en hoe (tijd, fouten, vragenlijst): dat is O2.2.
 -->
 
 ---
@@ -176,7 +176,7 @@ Klik 0: de leden van de bibliotheek. Vraag: "Voor wie is de app?" (60 jaar en ou
 Klik 1: vijf klasgenoten. Vraag: "Wat leer je van hen?" Ze zijn jong, ze kennen apps, ze weten wat een knop is. Ze slagen vaker dan de echte leden. Plan B uit P.10 mag, maar dan noem je dat in het verslag.
 Klik 2: vijf leden uit de doelgroep die de app niet kennen. Waarom vijf? Eén zin: vijf testers vinden ongeveer vier van de vijf problemen (Nielsen en Landauer), en elke tester daarna vindt weinig nieuws. Vwo rekende dit in P.10 al uit; voor havo is dit nieuw. Eén zin over O1.4: bij 60-plussers zijn zien en bewegen vaker een beperking, ook daarom test je met hen.
 De klas voorspelt wat klasgenoten opleveren en let op de donkere stippen (wie slaagt waar). Een leerling verklaart waarom klasgenoten vaker slagen dan de leden.
-Er komt bewust niet bij: een steekproef trekken, statistiek over groepen (vwo, opdracht 3: een zeldzaam probleem).
+Nog niet in deze stap: een steekproef trekken, statistiek over groepen (vwo, opdracht 3: een zeldzaam probleem).
 -->
 
 ---
@@ -212,8 +212,8 @@ clicks: 4
 <!--
 UITLEG stap 3, vervolg (0:22 tot 0:24). Het draaiboek: de vier zinnen die je elke tester vooraf voorleest, in dezelfde woorden. Dat maakt de test eerlijk en de uitslag vergelijkbaar.
 Dit kennen ze grotendeels uit P.10: ik laat de leerlingen de inhoud zelf ophalen en leg niets opnieuw uit. Bij elke zin vraag ik: "Waar kennen we dit van?" Zin 1 en 2: de regels van P.10 (hardop denken, de tester is niet de proefpersoon die faalt). Zin 3 en 4: toestemming en privacy (P.10, F3.2): stoppen mag altijd, alleen een voornaam of nummer.
-Nieuw is alleen: je schrijft het vooraf op en leest het elke tester in dezelfde woorden voor. Dat maakt de uitslag vergelijkbaar. Een tester onder de 16 heeft ook toestemming van thuis nodig (P.10); bij een test op school gelden de regels van school (nakijken).
-Er komt bewust niet bij: filmen en opnemen, bewaartermijnen.
+Nieuw is alleen: je schrijft het vooraf op en leest het elke tester in dezelfde woorden voor. Dat maakt de uitslag vergelijkbaar. Een tester onder de 16 heeft ook toestemming van thuis nodig (P.10); bij een test op school gelden de regels van school (nakijken). Ik pas het toe op een nieuw geval: "Een tester twijfelt en kijkt jou aan tijdens de test. Welke zin uit het draaiboek helpt vooraf?" ("Ik test de app, niet jou.")
+Nog niet in deze stap: filmen en opnemen, bewaartermijnen.
 -->
 
 ---
@@ -271,7 +271,7 @@ Voorbeeld: Je gaat morgen vroeg met de trein en wilt dat er om acht uur een fiet
 </div>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Klik 2: het voorbeeld.
+CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat wil je bereiken, en waarom nu?"). Klik 2: het voorbeeld.
 Ik loop langs en controleer drie dingen: staat er een doel? Staat er een situatie? Staan er geen woorden als Huur, Reserveer of Menu?
 Veelvoorkomende fout: "Huur een fiets via de app." Dat noemt een actie van het scherm. Beter: wat wil je, en waarom nu.
 Ik ga pas door naar het zelfstandig werken als ongeveer 80% een taak zonder schermwoorden heeft. Anders verbeteren we twee taken samen op het bord.

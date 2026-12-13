@@ -202,7 +202,7 @@ Na de les: vraag 1 goed … %, 100 … %. Vraag 2 `return` en opvangen … %, al
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 en 5. Opdracht 1, 2, 3, 6 en 7 zijn op papier.
 - De `NameError` is in elke versie van Python 3 gelijk. De `UnboundLocalError` van opdracht 5e luidt in Python 3.10 en ouder `local variable 'teller' referenced before assignment`.

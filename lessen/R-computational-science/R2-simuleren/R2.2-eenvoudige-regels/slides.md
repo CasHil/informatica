@@ -116,7 +116,7 @@ clicks: 4
 <!--
 ONTDEKKEN (0:12 tot 0:14). Eén klik per getoonde generatie: 0, 10, 30, 60 en 100. De klas voorspelt eerst. Ik vraag: "Hoeveel cellen leven er na 100 generaties?" Iedereen schrijft een getal op.
 De klas let op hoe het aantal cellen verandert tijdens het groeien; een leerling zegt of het getal dat ze voorspelden te laag of te hoog was. Het patroon begint met vijf cellen en heet de R-pentomino. Na 10 generaties zijn er 11, na 30 27, na 60 79 en na 100 121. Het groeit en wordt rommelig.
-Op een oneindig rooster stopt de groei pas na 1103 generaties, bij 116 cellen (zelf nagerekend; zie lesplan, Materiaal). Hier is het rooster begrensd, maar tot generatie 100 raakt het de rand niet.
+Op een oneindig rooster stopt de groei pas na 1103 generaties, bij 116 cellen (zie lesplan, Materiaal). Hier is het rooster begrensd, maar tot generatie 100 raakt het de rand niet.
 -->
 
 ---
@@ -160,9 +160,9 @@ clicks: 5
 <BurenTeller />
 
 <!--
-VOORDOEN, hardop denken (0:16 tot 0:23). Het zweefvliegtuig in een rooster van 5 bij 5, generatie 0. Dikke donkere rand: de cel waar ik naar kijk. Gele rand: de acht buren. Ik zeg elke cel dezelfde vier zinnen: "Leeft deze cel?" "Hoeveel van de acht buren leven?" "Welke regel past?" "Wat wordt hij?"
+VOORDOEN, hardop denken en CONTROLE 2 (0:16 tot 0:23). Het zweefvliegtuig in een rooster van 5 bij 5, generatie 0. Dikke donkere rand: de cel waar ik naar kijk. Gele rand: de acht buren. Ik zeg elke cel dezelfde vier zinnen: "Leeft deze cel?" "Hoeveel van de acht buren leven?" "Welke regel past?" "Wat wordt hij?"
 Bij klik 0: "Dit is generatie 0. Alle cellen veranderen tegelijk, dus ik kijk steeds naar dit rooster, niet naar het nieuwe."
-Bij klik 1: "De cel bovenaan leeft. Buren: alleen de cel rechtsonder leeft. Dat is één. Te weinig, dus dood."
+Bij klik 1: "De cel bovenaan leeft. Buren: alleen de cel rechtsonder leeft. Dat is één. Te weinig, dus dood." Wisbordvraag (controle 2, doel 1): "Telt een levende cel zichzelf mee als buur, ja of nee?" Goed is nee: alleen de acht gele vakjes eromheen tellen mee.
 Bij klik 2: "Deze cel is dood. Ik tel de buren: drie levende. Precies drie, dus hij wordt levend."
 Bij klik 3: "Deze cel is dood. Ik tel vijf levende buren. Dat is niet precies drie. Een dode cel blijft dood."
 Bij klik 4: "Deze cel leeft, drie buren. Twee of drie is goed, dus hij blijft leven."
@@ -179,7 +179,7 @@ clicks: 1
 <Keuze :opties="['Hij wordt dood', 'Hij blijft levend', 'Hij blijft levend of wordt dood', 'Dat hangt van de rand af']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 3 (0:23 tot 0:24). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
 Goed: A. Levend blijft alleen bij 2 of 3 buren: bij 4 is het te vol. Wie B kiest, leest "meer buren is beter" of onthoudt alleen "3". Wie D kiest, haalt de rand erbij: ook de rand telt buren buiten het rooster als dood, maar dit gaat over vier buren.
 Heeft minder dan 80% het goed, dan neem ik de drie regels van slide 4 nog eens door en tekent de klas nu zelf een cel met 4 buren.
 -->
@@ -203,7 +203,7 @@ rooster = [[0, 1, 0],
 ]" :breed="260" />
 
 <!--
-CONTROLE 3 (0:24 tot 0:26). Doel 2. Het rooster in code is een lijst van rijen: elke rij is zelf een lijst. Eerst de rij, dan de kolom, allebei vanaf 0.
+CONTROLE 4 (0:24 tot 0:26). Doel 2. Het rooster in code is een lijst van rijen: elke rij is zelf een lijst. Eerst de rij, dan de kolom, allebei vanaf 0.
 Dit is nieuw: een lijst van lijsten is nog niet behandeld. Ik zeg eerst: "Het rooster is een lijst met lijsten erin. rooster[0] is de hele bovenste rij; met de tweede haak pak ik daar één cel uit." Het zijn de dubbele haken van D1.17 (leerlingen[1]["cijfer"]), nu met twee getallen: "eerst waar je moet zijn, dan wat je daar pakt". Per rij schrijven de leerlingen het antwoord op het wisbordje, daarna klik ik.
 Goed: 1, 1, 0. Wie rij en kolom verwisselt, krijgt 0, 0 en 0 (rooster[1][0], rooster[0][2], rooster[1][1]): de eerste twee verschillen. Wie vanaf 1 telt, leest een andere cel.
 Heeft minder dan 80% het goed, dan wijs ik nog drie cellen aan met een teken op het bord.
@@ -229,11 +229,12 @@ def volgende(rooster):
 ```
 
 <!--
-UITLEG stap 2 (0:26 tot 0:30). Eén nieuw idee: dit is het voorbeeld van de vorige slides in code. Het is dezelfde vorm als dag() uit R2.1: lees uit het oude rooster, schrijf in een nieuw rooster.
+UITLEG stap 2 en CONTROLE 5 (0:26 tot 0:30). Eén nieuw idee: dit is het voorbeeld van de vorige slides in code. Het is dezelfde vorm als dag() uit R2.1: lees uit het oude rooster, schrijf in een nieuw rooster.
 Bij klik 1: "Het nieuwe rooster begint helemaal dood. Alles wat ik niet op 1 zet, is dus dood: dat is regel 3, 'alle andere cellen zijn dood'."
 Bij klik 2: "De buitenste lus loopt over de rijen, de binnenste over de kolommen van die rij: samen komt elke cel één keer langs (een lus in een lus, ik lees hem alleen voor). Ik tel de buren, met de functie buren (die staat in leven.py; die telt de acht cellen om r en k en slaat cellen buiten het rooster over)."
 Bij klik 3: "Eerste regel: levend met 2 of 3 buren blijft levend." Bij klik 4: "Tweede regel: dood met precies 3 buren wordt levend." Bij klik 5: "En het nieuwe rooster is de volgende generatie."
-Dat doe ik bewust nog niet: hoe buren zelf werkt (leerlingen mogen het lezen in het bestand), en een oneindig rooster.
+Wisbordvraag (controle 5, doel 1): "Je werkt in een rooster van 5 bij 5 alleen de eerste rij bij. Is dat één generatie, ja of nee?" Goed is nee: bij één generatie veranderen alle cellen van het hele rooster tegelijk.
+Dat doe ik nog niet: hoe buren zelf werkt (leerlingen mogen het lezen in het bestand), en een oneindig rooster.
 -->
 
 ---
@@ -245,7 +246,7 @@ clicks: 1
 <Keuze :opties="['In regel 1', 'Het is toeval', 'Nergens: het komt uit het samenspel', 'In een aparte regel in de code']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:30 tot 0:32). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 6 (0:30 tot 0:32). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
 Goed: C. Wie A kiest, wijst een regel aan die over één cel gaat. Wie B kiest, haalt toeval erbij: er is hier geen toeval, dezelfde start geeft elke keer hetzelfde. Wie D kiest, zoekt een regel voor het patroon: die is er niet.
 Ik rond het woord emergent af: gedrag dat uit het samenspel van onderdelen komt en niet in de onderdelen zelf staat.
 Contrast met R2.1: de epidemie had toeval nodig om soms niet op gang te komen; dit rooster heeft geen toeval en doet toch iets verrassends.
@@ -276,12 +277,12 @@ Heeft minder dan 80% het goed, dan wijs ik de dode cel rechtsboven in de L aan (
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen; anders doe ik eerst de T van opdracht 1 klassikaal. Het bestand leven.py staat klaar op de leeromgeving.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3, 4 en 6 goed gingen; anders doe ik eerst de T van opdracht 1 klassikaal. Het bestand leven.py staat klaar op de leeromgeving.
 Ik zeg de zes punten: wat (opdracht 1b tot en met 1d en opdracht 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
-Wie bij controle 2, 3 of 4 een fout antwoord gaf, werkt eerst met mij aan de T van opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 3, 4 of 6 een fout antwoord gaf, werkt eerst met mij aan de T van opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 De T van opdracht 1 (3 minuten) is op papier en kan meteen, ook terwijl de computers opstarten. Opdracht 2 (6 minuten, de 2 minuten opstarten komen daar bovenop): leven.py draaien en een ander patroon kiezen.
 Opdracht 3 (havo) en 4 (vwo) zijn voor wie klaar is, anders huiswerk (ongeveer 12 minuten).
-Ik loop eerst langs wie bij controle 2 of 3 twijfelde.
+Ik loop eerst langs wie bij controle 3 of 4 twijfelde.
 -->
 
 ---

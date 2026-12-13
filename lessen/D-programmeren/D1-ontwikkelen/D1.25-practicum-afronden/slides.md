@@ -14,7 +14,7 @@ Practicum in vier lessen. Les 4: inleveren, demo en terugblik
 <!--
 VOORAF. Les D1.25, de laatste van vier practicumlessen. Vorige les: uitbreiden en opknappen (D1.24). Hierna: vwo D1.26 klassen en objecten, havo D2.1 code lezen.
 Klaarleggen: werkblad D1.25 (één per leerling), wisbordjes en stiften, mijn lijst voor de regelvragen, de indeling van de groepen voor de demoronde (drie tweetallen per groep).
-De inleverplek staat klaar. Het eindprogramma van de uitleenlijst (antwoorden) staat klaar in de editor op het grote scherm, voor slide 9.
+De inleverplek staat klaar. Het eindprogramma van de uitleenlijst staat klaar in de editor op het grote scherm, voor slide 9.
 De leerlingen hebben alle werkbladen bij zich en leveren ze aan het eind in.
 -->
 

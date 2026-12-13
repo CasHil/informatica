@@ -149,9 +149,9 @@ print(kans(besluiten, "wijk", "A"))
 
 **b.** Print ook `kans(besluiten, "club", "ja")` en `kans(besluiten, "club", "nee")`. Wat valt je op?
 
-**c.** Schrijf een functie `percentage(besluiten, kolom, waarde)`. Die deelt het aantal toegelaten door het totaal en rondt af op hele procenten met `round(...)`.
+**c.** Pas de `for`-lus uit `kans` aan zodat het programma telt hoeveel leerlingen uit wijk B met een cijfer van 7 of hoger zijn toegelaten, en hoeveel het er in totaal zijn.
 
-**d.** Tel hoeveel leerlingen uit wijk B met een cijfer van 7 of hoger zijn toegelaten, en hoeveel het er in totaal zijn. Schrijf de code op.
+**d.** Schrijf een functie `percentage(besluiten, kolom, waarde)`. Die roept `kans` aan, deelt het aantal toegelaten door het totaal en rondt af op hele procenten met `round(...)`.
 
 ## Opdracht 4: klopt dit over AI?
 

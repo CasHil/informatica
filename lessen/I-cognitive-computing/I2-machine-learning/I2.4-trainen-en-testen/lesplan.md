@@ -137,7 +137,7 @@ Wat een fout antwoord betekent:
 **Slide 13, 5 minuten: werkblad opdracht 2.**
 
 1. Model B doe jij voor: "Op de training perfect, op de test 2,1. Verschil 2,1. Dat is overfitten." Schrijf het op het bord.
-2. Model A samen: "Slecht op training én test, klein verschil. Dit model is te simpel."
+2. Model A doe je samen met de klas op wisbordjes. Help met een vraag ("Hoe groot is het verschil, en hoe groot zijn beide fouten?"), niet met het antwoord. (Slecht op training én test, klein verschil: te simpel.)
 3. Model C en D in tweetallen, 2 minuten. Daarna moment 4.
 
 ## Zelfstandig werken
@@ -195,7 +195,7 @@ Na de les: vraag 1 goed … %. Vraag 2: beide oplossingen … %, één … %, "l
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6 en 7 (mag thuis), zonder extra bibliotheken. Door `random.seed` krijgt iedereen dezelfde getallen.
 - De getallen op slide 11 en 14 zijn met Python berekend; opdracht 6 en 7 laten ze narekenen.

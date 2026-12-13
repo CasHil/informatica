@@ -27,8 +27,8 @@ Deel de tweetallen vooraf in en hang de lijst bij de deur. Alleen werken mag na 
 Aan het eind van de les kan de leerling:
 
 1. voor een proces meetbare eisen **opstellen**: elke eis heeft een getal, een grens en een moment, en één eis is een reactie-eis met een deadline (toepassen). Je laat het zien bij stap 1 en exit-ticket vraag 1.
-2. het proces **modelleren** met een toestandsdiagram met voorwaarden op de pijlen en een regelkring, en de grootste ronde uitrekenen (toepassen). Je laat het zien bij stap 2, moment 2 en exit-ticket vraag 2.
-3. een sensor **ijken** met twee metingen, of de tijd van de actuator opmeten (toepassen). Je laat het zien bij stap 3, moment 3 en exit-ticket vraag 3.
+2. het proces **modelleren** met een toestandsdiagram met voorwaarden op de pijlen en een regelkring, en de grootste ronde uitrekenen (toepassen). Je laat het zien bij stap 2, moment 2 en 3 en exit-ticket vraag 2.
+3. een sensor **ijken** met twee metingen, of de tijd van de actuator opmeten (toepassen). Je laat het zien bij stap 3, moment 4 en exit-ticket vraag 3.
 
 De doelen komen pas op slide 5: de klas ontdekt eerst zelf dat je een wens niet kunt testen en een eis wel.
 
@@ -41,8 +41,8 @@ De doelen komen pas op slide 5: de klas ontdekt eerst zelf dat je een wens niet 
 | 0:09 | Leerdoelen en route | 5 en 6 | Noemt de doelen, de mijlpalen, de rollen en de regels | Leest het werkblad mee |
 | 0:11 | Uitleg: meetbare eisen | 7 | Moment 1 | Schrijft op |
 | 0:13 | Voordoen: het model | 8 | Modelleert de koelkastdeur hardop | Zegt de volgende stap |
-| 0:18 | Controle van begrip | 9 | Moment 2 | Schrijft op |
-| 0:20 | Uitleg: ijken | 10 en 11 | Rekent voor, moment 3 | Rekent mee |
+| 0:18 | Controle van begrip | 9 | Moment 2 en 3, één pijl samen | Schrijft op |
+| 0:20 | Uitleg: ijken | 10 en 11 | Rekent voor, moment 4 | Rekent mee |
 | 0:22 | Practicum | 12 | Loopt langs, tekent mijlpaal 1 en 2 af | Stap 1, 2 en 3 in het tweetal |
 | 0:46 | Afsluiting | 13 en 14 | Exit-ticket, vooruitblik | Vult alleen een briefje in |
 
@@ -111,21 +111,28 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welke eis is meetbaar? | C (na 60 s hoogstens 2 s buiten 19 tot 21) | 1 | Een wens en een eis op het bord: wat is het getal? |
 | 2 | 9 | Wat hoort op de pijl van open naar alarm? | A (de deur staat 60 s open) | 2 | Samen de pijl van alarm naar dicht |
-| 3 | 11 | 15 graden geeft 300, 25 graden 700. Per graad? | C (40) | 3 | Twee kolommen op het bord, met het verschil |
+| 3 | 9 | Mondeling: een slagboom opent in 2000 ms, de deadline is 3500 ms. Mag de ronde 2000 ms zijn, ja of nee? | Nee | 2 | "2000 + 2000 = 4000 ms, te laat; de ronde is hoogstens deadline min actuator (1500 ms)" |
+| 4 | 11 | 15 graden geeft 300, 25 graden 700. Per graad? | C (40) | 3 | Twee kolommen op het bord, met het verschil |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A, B of D: de leerling noemt een wens. Vraag: "Welke test ga je doen?"
 - Moment 2, B of C: een actie; die hoort bij de toestand, niet bij de pijl. D: een ding, geen voorwaarde.
-- Moment 3, A: 400 gedeeld door 100. B: gedeeld door 5. D: één meting als factor.
+- Moment 3, Ja: de leerling neemt de tijd van de actuator als ronde.
+- Moment 4, A: 400 gedeeld door 100. B: gedeeld door 5. D: één meting als factor.
 
-Mijlpaal 1 en 2 teken je af tijdens het practicum, een halve minuut per tafel. De criteria staan in de [antwoorden](antwoorden.md). Wat je vandaag niet haalt, teken je af in M2.5.
+**Wij doen (slide 9, 1 minuut).** Na moment 2 bepaal je samen met de klas de pijl van `alarm` terug naar `dicht` op het bord. Vraag bij aarzeling: "Wat ziet de sensor op het moment dat de deur weer dichtgaat?"
+
+Mijlpaal 1 en 2 teken je af tijdens het practicum, een halve minuut per tafel. Wat je vandaag niet haalt, teken je af in M2.5.
+
+- **Mijlpaal 1 (model goedgekeurd):** minstens drie eisen met getal, grens en moment (waarvan één reactie-eis); een toestandsdiagram met voorwaarden op elke pijl (minstens drie toestanden en `fout` bij kamer en plantenbak, twee toestanden bij de slagboom); een volledige regelkring; de grootste ronde uitgerekend met deadline min actuator.
+- **Mijlpaal 2 (opstelling meet goed):** aansluiting ingevuld; tabel van `opstelling_test.py` overgenomen; ijkfactor 18 tot 22 per graad (kamer) of 9 tot 11 per procent (plantenbak), of 2000 ms (slagboom); antwoord bij stap 3d over ruis.
 
 ## Zelfstandig werken
 
-**Slide 12, 24 minuten.** Begin pas als moment 2 en 3 goed gingen. Anders doe je eerst een voorbeeld samen en duurt het practicum 20 minuten.
+**Slide 12, 24 minuten.** Begin pas als moment 2 tot en met 4 goed gingen. Anders doe je eerst een voorbeeld samen en duurt het practicum 20 minuten.
 
-De tweetallen doen stap 1, 2 en 3 voor hun eigen proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een ander tweetal, dan jij. Wie moment 2 of 3 fout had, begint met jou aan stap 1, met de koelkastdeur van slide 8 als voorbeeld.
+De tweetallen doen stap 1, 2 en 3 voor hun eigen proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een ander tweetal, dan jij. Wie moment 2, 3 of 4 fout had, begint met jou aan stap 1, met de koelkastdeur van slide 8 als voorbeeld.
 
 | Stap | Soort | Inhoud | Minuten |
 | --- | --- | --- | --- |
@@ -191,10 +198,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, ze bewaren het drie lessen) en de [antwoorden](antwoorden.md) met de criteria voor mijlpaal 1 en 2.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, ze bewaren het drie lessen).
 - De lijst met tweetallen bij de deur, wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen.
-- `materiaal/`: `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` (de werelden en de toets) en `opstelling_test.py` (de ijktest). Zet ze op een gedeelde plek. Python 3.11 of nieuwer en een editor zoals Thonny, één computer per tweetal.
+- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` (de werelden en de toets) en `opstelling_test.py` (de ijktest). Zet ze op een gedeelde plek. Python 3.11 of nieuwer en een editor zoals Thonny, één computer per tweetal.
 - Met hardware (hoeft niet): één micro:bit per tweetal, een potentiometer of temperatuursensor op pin0 en een LED met voorschakelweerstand op pin1. Schakel een verwarming, pomp of motor nooit rechtstreeks met een pin, maar met een transistor of relaismodule met eigen voeding. Een pin levert hoogstens 5 mA (bron: micro:bit developer documentation, Edge connector and pinout, https://tech.microbit.org/hardware/edgeconnector/, geraadpleegd 2026-12-07).
 - Gebruikte micro:bit-functies: `pin0.read_analog()` (0 tot 1023), `pin1.write_digital()`, `sleep(ms)` en `running_time()` (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/microbit.html, geraadpleegd 2026-12-07).
 - Slide 3 en 8 zijn klikgestuurd. Bedien ze in het venster dat de klas ziet. De getallen op slide 3 (21 en 115 keer schakelen) komen uit de nagebootste kamer van `scenarios.py`.
-- Python 3.11 of nieuwer. De les toont geen foutmeldingen, dus oudere versies maken geen verschil.

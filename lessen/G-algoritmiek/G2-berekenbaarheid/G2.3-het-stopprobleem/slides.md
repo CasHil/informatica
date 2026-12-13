@@ -90,7 +90,7 @@ clicks: 1
 ONTDEKKEN (0:10 tot 0:11). Voorspelling, geen controle van begrip. De klas gebruikt de wisbordjes.
 Goed: D. Dit programma heet het 3n+1-probleem (of het Collatz-vermoeden). Computers hebben het nagekeken voor een enorme hoeveelheid getallen (ruim 10 tot de macht 20), en elk getal kwam bij 1 uit. Maar bewezen is het niet, en niemand heeft een getal gevonden dat niet stopt. Bron: D. Barina, Improved verification limit for the convergence of the Collatz conjecture, J. Supercomputing 81, 810 (2025).
 Wie A kiest, kent de uitkomst van de computertests en denkt dat dat een bewijs is. Wie B kiest, verzint een tegenvoorbeeld dat er niet is. Wie C kiest, denkt dat de computer het antwoord bepaalt.
-Ik zeg: "Stel dat je een getal had waarop het programma na een uur nog bezig is. Wat weet je dan?" Ik laat de vraag hangen. Het antwoord komt bij controle 1.
+Ik zeg: "Stel dat je een getal had waarop het programma na een uur nog bezig is. Wat weet je dan?" Ik laat de vraag hangen. Het antwoord komt bij controle 2.
 -->
 
 ---
@@ -108,10 +108,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: jullie hebben de vraag zelf al gevoeld.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: jullie hebben de vraag zelf al gevoeld.
 Waarom dit ertoe doet: vandaag leer je iets wat geen enkele computer ooit kan, hoe snel of slim hij ook is. Dat is een van de mooiste uitkomsten van de informatica, en je kunt het zelf nareden. Het verklaart ook waarom er geen perfecte bugzoeker bestaat.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
-Doel 1 wordt gecontroleerd bij controle 1 en in het exit-ticket (vraag 1). Doel 2 bij controle 2 en 3 en in vraag 2. Doel 3 bij controle 4 en 5 en in vraag 3.
+Doel 1 wordt gecontroleerd bij controle 1 en 2 en in het exit-ticket (vraag 1). Doel 2 bij controle 3 en 4 en in vraag 2. Doel 3 bij controle 5 en 6 en in vraag 3.
 -->
 
 ---
@@ -129,7 +129,8 @@ Altijd een antwoord. Nooit "weet ik niet".
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de vraag precies maken. We zoeken een programma stopt dat voor elk programma en elke invoer na korte tijd zegt: True of False. Niet "misschien", niet "ik ben nog bezig".
 Ik zeg: "Zo'n programma zou een droom zijn: een bugzoeker die elke eeuwige lus vindt."
-Wat ik bewust niet laat zien: een echte stopt voor een bepaald soort programma's (zonder lus). Dat komt aan het eind.
+Wat ik niet laat zien: een echte stopt voor een bepaald soort programma's (zonder lus). Dat komt aan het eind.
+CONTROLE 1 (wisbordje, doel 1): "Is de vraag 'hoeveel stappen kost 3n+1 bij n = 6?' het stopprobleem, ja of nee?" Goed: nee, bij één getal reken je dat gewoon uit; het stopprobleem gaat over alle programma's en invoeren.
 -->
 
 ---
@@ -141,7 +142,7 @@ clicks: 1
 <Keuze :opties="['Het kost te veel stroom', 'Het werkt alleen voor Python', 'Na een uur nee zeggen kan fout zijn: hij stopt misschien later', 'Het zegt altijd ja']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:15), doel 1. Eerst schrijft de klas, dan gaan de bordjes omhoog en daarna klik ik. Het voorstel: draai het programma een uur, en zeg "nee" als het dan nog bezig is.
+CONTROLE 2 (0:14 tot 0:15), doel 1. Eerst schrijft de klas, dan gaan de bordjes omhoog en daarna klik ik. Het voorstel: draai het programma een uur, en zeg "nee" als het dan nog bezig is.
 Goed: C. Een programma dat na 61 minuten stopt, krijgt "nee", en dat is fout. Een uur wachten is geen bewijs; en ook geen jaar.
 Wie A kiest, vindt het een kwestie van tijd en geld. Wie B kiest, haalt de taal erbij. Wie D kiest, heeft de regel verkeerd om (het zegt "nee" als het nog bezig is).
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4: n = 27 duurde 111 stappen. Had je na 50 stappen "nee" gezegd, dan had je het mis gehad.
@@ -166,6 +167,7 @@ UITLEG stap 2 (0:15 tot 0:17). Eén nieuw idee: een programma mag een programma 
 Ik vraag: "Waar staat het programma dan?" In het bestand tel.py. De invoer is gewoon de tekst van dat bestand.
 Dit hebben we nodig voor het bewijs: straks geven we een programma zichzelf als invoer. Ik zeg nu nog niet waarom. Bij G2.1 en G2.2 stond de machine als regels op papier; die regels zijn ook tekst.
 Voor vwo, mondeling: Turing bouwde in 1936 een machine die een andere machine als tekst op de band leest en nadoet. Dat is de gedachte van een computer die programma's uitvoert.
+Toepassing op het wisbordje: "Kan een spellingscontrole zijn eigen broncode als tekst nakijken, ja of nee?" Goed: ja, want broncode is ook tekst.
 -->
 
 ---
@@ -201,7 +203,7 @@ clicks: 1
 <Keuze :opties="['Hij gaat eeuwig door', 'Hij stopt meteen', 'Hij loopt vast', 'Dat weet je niet']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 3 (0:19 tot 0:20), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: A. stopt zegt True: p stopt. Dan voert dwars de lus uit (`while True`) en gaat eeuwig door.
 Wie B kiest, leest het programma verkeerd: bij True komt de lus. Wie C kiest, haalt vastlopen en eeuwig doorgaan door elkaar (G2.2, opdracht 4). Wie D kiest, ziet niet dat dit uit het programma volgt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en lees ik de twee bijschriften nog eens, met een voorbeeld p erbij.
@@ -238,7 +240,7 @@ clicks: 1
 <Keuze :opties="['Hij gaat eeuwig door', 'Hij stopt meteen', 'Hij loopt vast', 'Dat hangt van de computer af']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:24 tot 0:25), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 4 (0:24 tot 0:25), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: B. stopt zegt "nee", dus (volgens het programma) slaat dwars de lus over en stopt meteen. Dan had stopt "ja" moeten zeggen: de tegenspraak van de rechterkolom.
 Wie A kiest, gelooft het antwoord van stopt (nee = eeuwig) en niet het programma dwars. Wie C kiest, haalt vastlopen erbij. Wie D kiest, denkt dat het van de machine afhangt: het hangt alleen af van het programma.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 12, doe ik klik 4 tot en met 6 nog een keer en zegt een leerling de stappen.
@@ -263,7 +265,7 @@ clicks: 3
 UITLEG stap 4 (0:25 tot 0:27). Eén nieuw idee: onberekenbaar. Een probleem is onberekenbaar als er geen enkel programma bestaat dat het voor alle invoer goed oplost, hoe lang je ook wacht.
 Het verschil met G1: het handelsreizigersprobleem is wel berekenbaar. Er is een programma (alles proberen), het is alleen te traag. Het stopprobleem is erger: er is geen programma. Dat blijft zo, ook als computers duizend keer sneller worden.
 Wat het niet zegt: dat niets over programma's te voorspellen is. Voor een programma zonder lus weet je dat het stopt, voor een programma met alleen `while True` ook. Het gaat om een programma dat voor alle programma's werkt. Zo zijn er veel gevallen waarin je het wel kunt zeggen.
-Wat ik bewust niet laat zien: andere onberekenbare problemen (ik zeg alleen dat er meer zijn, bijvoorbeeld of twee programma's hetzelfde doen).
+Wat ik niet laat zien: andere onberekenbare problemen (ik zeg alleen dat er meer zijn, bijvoorbeeld of twee programma's hetzelfde doen).
 -->
 
 ---
@@ -275,7 +277,7 @@ clicks: 1
 <Keuze :opties="['Nog niemand is slim genoeg', 'Het duurt te lang', 'Het werkt alleen op oude computers', 'Geen enkel programma kan het, ook later niet']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:28), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 5 (0:27 tot 0:28), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: D. Het bewijs sluit uit dat zo'n programma ooit bestaat.
 Wie A kiest, denkt dat het een kwestie van wachten op een slimme programmeur is. Wie B kiest, haalt onberekenbaar en te traag door elkaar (G1). Wie C kiest, denkt dat het aan de machine ligt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14: de laatste rij zegt "voor geen enkel programma". Ik vraag: "Wat is het verschil met de tweede rij?"
@@ -297,10 +299,10 @@ clicks: 3
 </table>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:32), doel 3. Per rij schrijft iedereen op het wisbordje M (makkelijk), T (te traag) of O (onmogelijk) en houdt het op mijn teken omhoog. Dan klik ik.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:28 tot 0:32), doel 3. Per rij schrijft iedereen op het wisbordje M (makkelijk), T (te traag) of O (onmogelijk) en houdt het op mijn teken omhoog. Dan klik ik.
 Ik doe rij 1 (hardop): "Staat er `while True`? Dat is zoeken in tekst. Ik hoef het programma niet uit te voeren. Makkelijk." Dit is het verschil tussen kijken naar wat er staat en uitrekenen wat het doet.
-Wij doen rij 2: de klas antwoordt: te traag (G1.3: bij 40 steden zijn er ongeveer 10^46 routes). Wie O kiest, haalt onberekenbaar en te traag door elkaar: er bestaat wel een programma.
-Jij doet rij 3: de klas antwoordt: onmogelijk. Wie T kiest, denkt dat het een kwestie van tijd is: een uur wachten is geen antwoord (controle 1).
+Wij doen rij 2 op het wisbordje; ik help met een vraag ("Bestaat er een programma dat het kan uitrekenen, of niet?"): te traag (G1.3: bij 40 steden zijn er ongeveer 10^46 routes). Wie O kiest, haalt onberekenbaar en te traag door elkaar: er bestaat wel een programma.
+Jij doet rij 3: de klas antwoordt: onmogelijk. Wie T kiest, denkt dat het een kwestie van tijd is: een uur wachten is geen antwoord (controle 2).
 Ik ga door als ongeveer 80% rij 2 en 3 goed heeft. Anders ga ik terug naar slide 14.
 -->
 
@@ -322,13 +324,13 @@ Klaar? Begin aan opdracht 7.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 5 en 6 goed gingen.
 Opdracht 2 (makkelijk, te traag of onmogelijk) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 3.
 Tijdsindeling, 12 minuten met opstarten: havo opdracht 3 vier minuten, opdracht 4 vier minuten, opdracht 5 drie minuten. Vwo: opdracht 3 drie minuten, opdracht 4 drie minuten, opdracht 6 vijf minuten. Alles op papier.
 Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 7).
 Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Welke aanname maak je hier?".
 Wat niet af is, is huiswerk (zie lesplan). Opdracht 7 (Python) is huiswerk en heeft een computer nodig.
-Gingen controle 4 en 5 slecht, dan doe ik opdracht 4 nog een keer klassikaal. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3.
+Gingen controle 5 en 6 slecht, dan doe ik opdracht 4 nog een keer klassikaal. Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3.
 -->
 
 ---

@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 
 1. de helling van de fout bij één knop **bepalen** met twee fouten (toepassen). Je laat het zien door de helling uit te rekenen en te zeggen naar welke kant de knop moet (controle 1, exit-ticket vraag 1).
 2. een stap tegen de helling in **uitrekenen**: nieuwe a is oude a min stapgrootte maal helling (toepassen). Je laat het zien met de nieuwe a (controle 2 en 3, exit-ticket vraag 2) en met wat er misgaat bij een te grote stapgrootte (controle 4, exit-ticket vraag 3).
-3. in de Python-code de regels **aanwijzen** waar de hellingen van a en b worden gemeten en gebruikt (begrijpen). Je laat het zien met de regel die de helling van b meet (controle 5) en het aantal aanroepen van `fout()` bij een miljoen knoppen (controle 6).
+3. in de Python-code de regels **aanwijzen** waar de hellingen van a en b worden gemeten en gebruikt (begrijpen). Je laat het zien met de regel die de helling van b meet (controle 6) en het aantal aanroepen van `fout()` bij een miljoen knoppen (controle 7).
 
 De doelen komen op slide 5, nadat de klas zelf heeft ontdekt dat een grote helling een grote stap vraagt.
 
@@ -45,7 +45,7 @@ De doelen komen op slide 5, nadat de klas zelf heeft ontdekt dat een grote helli
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten, met een voorspelling vooraf en een wisbordvraag erna.
 
-> **Loopt de les uit?** Sla slide 12 en 13 over en zeg alleen: "Een te grote stap springt over het dal." Opdracht 3 vervalt dan; dat scheelt 4 minuten. Of laat controle 6 (slide 16) vallen en vertel de uitleg in twee zinnen. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 en 13 over en zeg alleen: "Een te grote stap springt over het dal." Opdracht 3 vervalt dan; dat scheelt 4 minuten. Of laat controle 7 (slide 16) vallen en vertel de uitleg in twee zinnen. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -101,14 +101,14 @@ Laat een leerling uitleggen waarom de rechter wegspringt. Zeg: "Te klein is traa
 
 Benadruk dat de stap vanzelf kleiner wordt als de helling afneemt. Reken zoals op het werkblad: de helling op een geheel getal, a op twee decimalen.
 
-**Slide 14, 3 minuten.** Loop de code regel voor regel na en noem de waarden: "a is 0, b is 0, h is 0,001. Ronde 1: f is 299,00. helling_a is min 480, helling_b is min 94. a wordt 0,96, b wordt 0,19." Haakt de klas af, ga dan terug naar rij 1 van opdracht 2 en laat zien dat dezelfde drie stappen in de code staan.
+**Slide 14, 3 minuten.** Loop de code regel voor regel na en noem de waarden: "a is 0, b is 0, h is 0,001. Ronde 1: f is 299,00. helling_a is min 480, helling_b is min 94. a wordt 0,96, b wordt 0,19." Stel daarna moment 5 op het wisbordje: "Een model heeft drie knoppen. Hoeveel getallen zitten er in de gradiënt?" (3: één helling per knop.) Haakt de klas af, ga dan terug naar rij 1 van opdracht 2 en laat zien dat dezelfde drie stappen in de code staan.
 
 ## Begeleide inoefening en controle van begrip
 
 **Slides 10 tot 11, 5 minuten.** Werkblad opdracht 2, stapgrootte 0,002.
 
 - Ik doe: rij 1 staat al ingevuld. Zeg hardop: "134,38 min 131,12 is 3,26. Gedeeld door 0,01 is 326. Positief, dus omlaag: min 0,002 maal 326 is min 0,652. 1,50 min 0,652 is 0,85."
-- Wij doen: rij 2. De klas zegt voor: verschil 0,61, helling 61, stap −0,122, nieuwe a 0,73.
+- Wij doen: rij 2 samen op wisbordjes. Help met een vraag ("Is de helling positief of negatief, dus welke kant gaat a op?"), niet met het antwoord. (Verschil 0,61, helling 61, stap −0,122, nieuwe a 0,73.)
 - Jij doet: rij 3 alleen, in 1 minuut. Daarna controle 3.
 
 Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met een naamstokje.
@@ -119,19 +119,21 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 | 2 | 9 | Helling −53, stapgrootte 0,002, a = 0,57. Nieuwe a? | D (0,68) | 2 | Klik 2 van slide 8 nog eens, met de drie zinnen |
 | 3 | 11 | Rij 3 van opdracht 2: nieuwe a? | A (0,70) | 2 | Rij 3 samen op het bord |
 | 4 | 13 | Stapgrootte 0,006: wat zie je? | B (de bol springt heen en weer en de fout groeit) | 2 | Slide 12 nog eens, let op het rechter paneel |
-| 5 | 15 | Wat berekent `helling_b = (fout(a, b + h) - f) / h`? | C (hoe de fout verandert als b een beetje groter wordt) | 3 | Lees de regel in drie stukken |
-| 6 | 16 | Een miljoen knoppen: hoe vaak `fout()` per stap? | D (1 000 001) | 3 | De code nog eens: één keer f, en één keer extra per knop |
+| 5 | 14 | Een model heeft drie knoppen. Hoeveel getallen zitten er in de gradiënt? | 3 | 3 | Slide 14, klik 1: elke knop heeft zijn eigen helling |
+| 6 | 15 | Wat berekent `helling_b = (fout(a, b + h) - f) / h`? | C (hoe de fout verandert als b een beetje groter wordt) | 3 | Lees de regel in drie stukken |
+| 7 | 16 | Een miljoen knoppen: hoe vaak `fout()` per stap? | D (1 000 001) | 3 | De code nog eens: één keer f, en één keer extra per knop |
 
 - Moment 1, A: rekent goed, maar gaat met de helling mee. C: verkeerd teken. D: vergeet te delen door 0,01.
 - Moment 2, A (0,46): trekt de stap af in plaats van op te tellen. B (0,11): alleen de stap. C (0,57): niets uitgerekend.
 - Moment 3, B (0,76): verkeerd teken. C (0,73): de stap niet toegepast of de helling niet gedeeld. D (0,47): gedeeld door 0,001.
 - Moment 4, A: denkt dat een grotere stap altijd sneller is. C: beschrijft de kleine stapgrootte. D: ziet de beweging buiten beeld niet.
-- Moment 5, A: verwart de helling met de stap. B: leest `b + h` als `b = h`. D: denkt dat de helling de afstand tot de bodem is.
-- Moment 6, A of B: telt alleen de knoppen van vandaag. C: vergeet dat elke knop een eigen meting nodig heeft.
+- Moment 5, 1: de leerling denkt aan één enkele helling in plaats van alle hellingen samen.
+- Moment 6, A: verwart de helling met de stap. B: leest `b + h` als `b = h`. D: denkt dat de helling de afstand tot de bodem is.
+- Moment 7, A of B: telt alleen de knoppen van vandaag. C: vergeet dat elke knop een eigen meting nodig heeft.
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Begin pas als moment 3 en 5 goed gingen; doe anders eerst opdracht 2 nog eens klassikaal. Zeg de zes punten:
+**Slide 17, 8 minuten.** Begin pas als moment 3 en 6 goed gingen; doe anders eerst opdracht 2 nog eens klassikaal. Zeg de zes punten:
 
 1. Wat: basis opdracht 3 en 4, verdieping opdracht 4 en 5a, 5b.
 2. Hoe: alleen; de eerste twee minuten zonder hulp.
@@ -149,7 +151,7 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 | 6a tot en met 6c | synthese | Het programma uitvoeren en aanpassen | huiswerk, 20 minuten | huiswerk, 20 minuten |
 | 6d tot en met 6f | verdieping | Aanroepen tellen bij meer knoppen | niet | huiswerk, 15 minuten |
 
-Opdracht 1 tot en met 5 kunnen op papier; opdracht 6 heeft een computer met Python nodig. Begin bij wie twijfelde bij moment 3 of 5: werk de eerste minuten samen aan opdracht 3. Vraag bij opdracht 3 en 4: "Hoe controleer je dat je stap de goede kant op gaat?"
+Opdracht 1 tot en met 5 kunnen op papier; opdracht 6 heeft een computer met Python nodig. Begin bij wie twijfelde bij moment 3 of 6: werk de eerste minuten samen aan opdracht 3. Vraag bij opdracht 3 en 4: "Hoe controleer je dat je stap de goede kant op gaat?"
 
 ## Afsluiting (exit-ticket)
 
@@ -181,18 +183,17 @@ Sorteer de briefjes op vraag 1: wie 5,30 schrijft, deelt niet door 0,01; wie "om
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Je volgt de helling (bergop) | Moment 1, A; moment 3, B | Slide 8: steeds "min de stapgrootte maal de helling" | De fout moet kleiner, dus tegen de helling in; schets een helling omhoog | Hypothese |
-| De helling is de afstand tot de bodem | Moment 5, D | Slide 4: "hoe steiler", niet "hoe verder" | Slide 8, klik 3 en 4: helling −8 en 0 vlak bij de bodem | Hypothese |
+| De helling is de afstand tot de bodem | Moment 6, D | Slide 4: "hoe steiler", niet "hoe verder" | Slide 8, klik 3 en 4: helling −8 en 0 vlak bij de bodem | Hypothese |
 | Een grotere stap is altijd sneller | Moment 4, A | Slide 12: eerst voorspellen | Slide 12: de rechter bol springt weg | Hypothese |
 | Een kleiner stapje h is altijd beter | Vraagt waarom h niet nul is | Slide 6: 0,01 is een gekozen stapje | Opdracht 5b: 0,01 geeft 6,09, 0,001 geeft 6,009. Op papier rekent 0,01 prettiger, Python gebruikt 0,001 | Hypothese |
-| Gradiënt is iets nieuws en moeilijks | "Dat snap ik niet" bij slide 14 | Slide 14: eerst de twee hellingen, dan de naam | De gradiënt is hier gewoon het paar hellingen | Hypothese |
-| Meer knoppen kosten niet meer rekenwerk | Moment 6, A, B of C | Laat moment 6 eerst voorspellen | Slide 14: elke knop heeft een eigen meting nodig | Hypothese |
+| Gradiënt is iets nieuws en moeilijks | Moment 5, 1; "Dat snap ik niet" bij slide 14 | Slide 14: eerst de twee hellingen, dan de naam | De gradiënt is hier gewoon het paar hellingen | Hypothese |
+| Meer knoppen kosten niet meer rekenwerk | Moment 7, A, B of C | Laat moment 7 eerst voorspellen | Slide 14: elke knop heeft een eigen meting nodig | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- I3.3` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, rekenmachines (opdracht 2 tot en met 5), briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis mag ook). Er zijn geen extra bibliotheken nodig.
-- Slide 3 is interactief en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De kromme blijft verborgen tot "Toon het landschap".
+- Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De kromme blijft verborgen tot "Toon het landschap".
 - De getallen op slide 6, 8 en 12 zijn met Python berekend, afgerond zoals de klas rekent. De getallen van opdracht 6 komen uit het programma op het werkblad.
-- De uren en cijfers zijn bedacht en dezelfde als in I2.2.
+- De uren en cijfers zijn dezelfde als in I2.2.

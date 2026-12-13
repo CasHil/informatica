@@ -14,7 +14,7 @@ Gegevens representeren
 <!--
 Les C3.1. Vorige les: C2.1 Welke gegevens zitten er in deze situatie? Volgende les: C3.2 Representaties vergelijken.
 Klaarleggen: wisbordjes en stiften, werkblad C3.1 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
-Een computer is bij de les niet nodig. Voor wie wil proberen: Python met een lege .py.
+Een computer is bij de les niet nodig. Voor wie wil proberen: Python met een leeg Python-bestand.
 -->
 
 ---
@@ -122,6 +122,7 @@ clicks: 4
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: het woord representatie.
 Hardop: "Wat jullie net deden: dezelfde vier leerlingen in vier vormen. Elke vorm is een representatie van dezelfde situatie. Een lijst is een representatie, een dictionary, een lijst van dictionaries, en ook een tekstbestand."
 Zeg: "De gegevens veranderen niet. De vorm wel. En met de vorm veranderen twee dingen: wat erin past, en wat je er makkelijk uit haalt."
+CONTROLE 1 op het wisbordje: "Is {"Sam": 7.5} een kaart van Sam, ja of nee?" (Nee: een kaart zet elk gegeven van één ding bij een eigen sleutel.) Wie ja schrijft, vraag ik: "Welke sleutels staan er in {"Sam": 7.5}?"
 Niet in deze les: welke vorm sneller of mooier is. Dat doen we volgende les. Vandaag gaat het om wat een vorm bewaart.
 -->
 
@@ -136,7 +137,7 @@ Een liedje heeft titel, artiest en duur. Wat kun je hieruit niet meer halen?
 <Keuze :opties="['De titel', 'De artiest', 'De duur', 'Niets']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:19). Wisbordjes, tegelijk omhoog. Doel 2 (en een eerste blik op doel 1).
+CONTROLE 2 (0:16 tot 0:19). Wisbordjes, tegelijk omhoog. Doel 2 (en een eerste blik op doel 1).
 Goed: B. De dictionary heeft titel als sleutel en duur als waarde. Voor de artiest is nergens plaats.
 Wie A of C kiest, leest de dictionary verkeerd: vraag "Wat is de sleutel, wat de waarde?" Wie D kiest, denkt dat het verlies pas ontstaat bij het omzetten: het zit al in de vorm.
 Vervolg: "Hoe zou je de artiest wel bewaren?" Een lijst van dictionaries.
@@ -192,10 +193,10 @@ Kun je er de lijst met klassen weer van maken?
 <Keuze :opties="['Ja, met een lus', 'Ja, met len()', 'Alleen voor Sam', 'Nee, de klassen staan er niet in']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 3 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: D. De klassen zijn bij het omzetten weggelaten. Geen lus kan ze terughalen.
 Wie A kiest, ziet een lus als toverkunst: een lus verwerkt wat er is, hij maakt geen nieuwe gegevens. Wie B kiest: len() telt alleen. Wie C kiest, denkt dat Sam nog ergens een kaart heeft: nergens staat nog een kaart.
-Minder dan 80% goed: slide 8 terug en de vraag hardop: "Waar staat de klas van Sam?"
+Minder dan 80% goed: slide 9 terug en de vraag hardop: "Waar staat de klas van Sam?"
 -->
 
 ---
@@ -253,7 +254,7 @@ for kaart in leerlingen:
 <Keuze :opties="['De vier namen', 'De klas van elke leerling', 'Elke klas één keer', 'De vier cijfers']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:31). Leerlingen zijn de vier uit de eerste slide: Sam 4B, Noor 4A, Daan 4B, Yara 4A. Wisbordjes, tegelijk omhoog. Doel 3.
+CONTROLE 4 (0:29 tot 0:31). Leerlingen zijn de vier uit de eerste slide: Sam 4B, Noor 4A, Daan 4B, Yara 4A. Wisbordjes, tegelijk omhoog. Doel 3.
 Goed: B. De lijst heeft vier elementen: 4B, 4A, 4B, 4A. Een lijst houdt dubbele elementen.
 Wie A kiest, leest kaart["naam"] in plaats van kaart["klas"]. Wie C kiest, denkt dat een lijst dubbele waarden weglaat. Wie D kiest: cijfer in plaats van klas.
 Minder dan 80% goed: de lus hardop met de eerste twee kaarten, met een spoor op het bord.
@@ -278,7 +279,7 @@ Wie schreef Maanbrug? Welke boeken schreef Noor Smit?
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36). Werkblad opdracht 2.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Werkblad opdracht 2.
 Ik doe a voor: een lijst van dictionaries met titel, schrijver en jaar. Hardop: "Elk boek is een kaart. Drie sleutels: titel, schrijver, jaar."
 Wij doen b: de dictionary met de titel als sleutel en het jaar als waarde, de klas zegt wat erin komt.
 Jij doet c alleen: je bewaart alleen titel en jaar; welke vraag kun je niet meer beantwoorden? Wisbordje, tegelijk omhoog. Klik: "Wie schreef Maanbrug?" of "Welke boeken schreef Noor Smit?" Beide zijn goed.
@@ -298,7 +299,7 @@ Controle: de dictionary is {"Zomerwind": 2011, "Nachtvuur": 2019, "Maanbrug": 20
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
 Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Iedereen werkt op papier; typen kan thuis. Vwo maakt opdracht 4 thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.

@@ -82,6 +82,7 @@ build: words
 ONTDEKKEN (0:11). De naam. Eerder (G2.1) was een toestand alleen een naam in de kop. Nu weten ze waarvoor: hij onthoudt in welke fase van het plan je zit.
 Ik zeg erbij: de band onthoudt de rest. Zo hoeft de kop zelf bijna niets te onthouden.
 Ik verbind dit met B3: ook een eindige automaat onthoudt alleen zijn toestand. Het verschil komt later in de les: de kop kan schrijven en terug.
+CONTROLE 1 (wisbordje, doel 1): "Is 'de kop staat op vakje 3' een toestand van de machine, ja of nee?" Goed: nee, vakje 3 is de plek op de band; een toestand is de fase van je plan.
 -->
 
 ---
@@ -99,10 +100,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het spel: jullie hebben het idee van de fasen zelf gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na het spel: jullie hebben het idee van de fasen zelf gevonden.
 Waarom dit ertoe doet: elk programma in elke taal doet uiteindelijk zoiets. Wie een Turingmachine kan programmeren, begrijpt wat rekenen met alleen lezen, schrijven en stappen betekent. En vandaag leren jullie ook hoe je zo'n machine test: dat heb je nodig voor G2.3 en G2.4.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
-Doel 1 wordt gecontroleerd bij moment 4 en in het exit-ticket (vraag 1). Doel 2 bij moment 1, 2 en 4. Doel 3 bij moment 3 en in het exit-ticket (vraag 2).
+Doel 1 wordt gecontroleerd bij moment 1, 2 en 6 en in het exit-ticket (vraag 1). Doel 2 bij moment 3, 4 en 6. Doel 3 bij moment 5 en in het exit-ticket (vraag 2).
 -->
 
 ---
@@ -130,7 +131,8 @@ UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: per toestand en per symbool dat 
 Eerst twintig seconden notatie, uit G2.1: een regel zegt "in deze toestand, bij dit symbool: schrijf dit, ga die kant op, ga naar die toestand". `_` is een leeg vakje. `stop` is de eindtoestand.
 Ik denk hardop per klik, zie het lesplan. Eerst vraag ik steeds: "Welke fase is dit? Welk symbool kan hier staan?" Dan klik ik.
 Ik wijs erop dat toestand q0 drie symbolen kan tegenkomen (0, 1, leeg), dus drie regels. Toestand q1 ook. Zes regels in totaal: dat is "de tabel is compleet".
-Wat ik bewust nog niet laat zien: meerdere symbolen buiten 0, 1 en leeg, en een machine met meer dan twee toestanden.
+Wat ik nog niet laat zien: meerdere symbolen buiten 0, 1 en leeg, en een machine met meer dan twee toestanden.
+CONTROLE 2 (wisbordje, doel 1): "Een tabel voor 0, 1 en leeg heeft in q0 alleen regels voor 0 en 1. Is die tabel compleet, ja of nee?" Goed: nee, de regel voor een leeg vakje ontbreekt.
 -->
 
 ---
@@ -148,7 +150,7 @@ const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q
 <Keuze :opties="['Schrijf 0, ga links, blijf in q1', 'Schrijf 1, ga links, stop', 'Schrijf 0, ga rechts, naar q0', 'Geen regel: vastgelopen']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16). De klas houdt de wisbordjes tegelijk omhoog. Doel 2: een regel opzoeken en uitvoeren.
+CONTROLE 3 (0:15 tot 0:16). De klas houdt de wisbordjes tegelijk omhoog. Doel 2: een regel opzoeken en uitvoeren.
 Goed is B: rij q1, 0 in de tabel.
 Wie A kiest, leest de rij van q1 met een 1. Wie C kiest, haalt q1 en q0 door elkaar. Wie D kiest, ziet de rij niet. Dan laat ik een leerling de rij aanwijzen.
 Heeft minder dan 80% het goed, dan stel ik dezelfde vraag voor "q0 leest 1" en wijst een leerling de rij aan.
@@ -185,7 +187,7 @@ clicks: 1
 <Keuze :opties="['1000', '0000', 'Vastgelopen', '1110']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20). Doel 2: voorspellen met de tabel. Eerst schrijft de klas, daarna gaan de bordjes omhoog.
+CONTROLE 4 (0:19 tot 0:20). Doel 2: voorspellen met de tabel. Eerst schrijft de klas, daarna gaan de bordjes omhoog.
 Goed is A: de overdracht loopt door tot buiten het getal en de laatste regel schrijft een 1 in het lege vakje.
 Wie B kiest, vergeet de laatste regel (q1, leeg). Wie C kiest, denkt dat er geen regel is: de zesde regel is er juist voor dit geval. Wie D kiest, rekent 7 + 1 niet uit.
 De klas zegt waar de 1 komt (links van het getal) voordat ik de volgende slide laat zien.
@@ -227,7 +229,7 @@ const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q
 <Keuze :opties="['1011', '100', '10', '111']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:22 tot 0:24). Doel 3. De regel voor (q1, leeg) ontbreekt in deze tabel. Welke invoer laat de machine vastlopen?
+CONTROLE 5 (0:22 tot 0:24). Doel 3. De regel voor (q1, leeg) ontbreekt in deze tabel. Welke invoer laat de machine vastlopen?
 Goed is D (111): alleen als álle cijfers 1 zijn komt q1 bij een leeg vakje. Bij 1011, 100 en 10 stopt de overdracht eerder.
 Wie een andere keuze maakt, test een gewoon geval. Ik zeg: "Drie goede tests zeggen niets over de rand. Eén test op de rand wel."
 Ik noem ook welke soorten tests dit zijn: gewoon geval (1011), randgeval (111, een lege band). Dezelfde woorden als bij D2.3.
@@ -257,8 +259,8 @@ De klas dicteert, in deze volgorde:
   oneven 1 1 → even
   even _ E ← stop
   oneven _ N ← stop
-Daarna Speel af op 1101 (drie enen: N). Ik gebruik hier niet 1001: dat is de vraag van controle 4. Ik begin opnieuw met de knop Opnieuw.
-Jij doet (2 minuten): iedereen vult op het werkblad opdracht 2a aan en schrijft voor 1001 op het wisbordje wat de machine schrijft; dat is controle 4 op de volgende slide. Ik doe de eerste twee regels (2 minuten), de klas dicteert de rest (2 minuten).
+Daarna Speel af op 1101 (drie enen: N). Ik gebruik hier niet 1001: dat is de vraag van controle 6. Ik begin opnieuw met de knop Opnieuw.
+Jij doet (2 minuten): iedereen vult op het werkblad opdracht 2a aan en schrijft voor 1001 op het wisbordje wat de machine schrijft; dat is controle 6 op de volgende slide. Ik doe de eerste twee regels (2 minuten), de klas dicteert de rest (2 minuten).
 Ik controleer: elke toestand heeft nu drie regels (0, 1, leeg). Zes regels: de tabel is compleet.
 -->
 
@@ -277,7 +279,7 @@ const regels = ['even 0 0 → even', 'even 1 1 → oneven', 'even _ E ← stop',
 <Keuze :opties="['E achter de rij', 'N achter de rij', 'Hij schrijft niets', 'Hij loopt vast']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:30 tot 0:31). Doel 1 en 2. Tabel uit de vorige slide, nu compleet. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 6 (0:30 tot 0:31). Doel 1 en 2. Tabel uit de vorige slide, nu compleet. De klas houdt de wisbordjes tegelijk omhoog.
 1001 heeft twee enen, dus even: E. Goed is A.
 Wie B kiest, telt de nullen mee of kijkt alleen naar het laatste cijfer (dat is een 1). Ik laat zien dat de toestand de enen telt, niet het laatste cijfer.
 Wie C of D kiest, ziet de regel voor het lege vakje niet.
@@ -302,14 +304,14 @@ Klaar? Verzin zelf een machine en laat je buur hem testen.
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:44). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:31 tot 0:44). Begin pas als controle 6 goed ging.
 Opdracht 2 (de even-oneven-machine) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 3.
 Tijdsindeling, 13 minuten met opstarten (1 minuut): havo opdracht 3 vijf minuten, 4a tot en met 4e vijf minuten, 5a twee minuten. Vwo: 4a tot en met 4e vijf minuten, 6a tot en met 6c vier minuten, 7a drie minuten. Alles op papier.
 Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (zelf een machine verzinnen).
 Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "In welke fase zit je nu?".
 Wat niet af is, is huiswerk (zie lesplan).
-Gingen controle 3 en 4 slecht, dan doe ik opdracht 3 klassikaal. Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3.
-Ik loop eerst langs wie bij controle 3 en 4 twijfelde.
+Gingen controle 5 en 6 slecht, dan doe ik opdracht 3 klassikaal. Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3.
+Ik loop eerst langs wie bij controle 5 en 6 twijfelde.
 -->
 
 ---
@@ -324,7 +326,7 @@ Ik loop eerst langs wie bij controle 3 en 4 twijfelde.
 EXIT-TICKET (0:44 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoord 1: fase 1, naar rechts lopen tot het lege vakje (regels q0 1 1 → q0 en q0 _ _ ← q1); fase 2, een stap terug en de laatste 1 wissen (q1 1 _ → stop). (doel 1)
 Antwoord 2: een invoer waar een 0 in staat, bijvoorbeeld 101: de machine leest een 0 in q0 en heeft daar geen regel voor. Dat is een ontbrekende regel: een symbool dat de tabel niet kent. Een test met zo'n symbool vindt dat. (doel 3)
-Doel 2 is bij controle 1, 2 en 4 gecontroleerd.
+Doel 2 is bij controle 3, 4 en 6 gecontroleerd.
 Na de les noteer ik per vraag het percentage goed en fout. Ik sorteer de briefjes op vraag 1: wie hier geen fasen noemt, praat ik de volgende les even bij en laat ik hem de fasen van de plus-één-machine benoemen.
 -->
 

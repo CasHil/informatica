@@ -4,11 +4,13 @@
 
 | Moment | Goed antwoord | Toelichting |
 | --- | --- | --- |
-| 1 (slide 8) | B | Zonder de tweede stap is één gestolen wachtwoord genoeg. Een hash beschermt de opgeslagen wachtwoorden, niet het inloggen |
-| 2 (slide 10) | C | Minste rechten: alleen Noor heeft dit recht. Vierogen vraagt twee mensen voor één handeling |
-| 3 (slide 12) | D | Bedanken en het incidentplan volgen. Straf op een melding zorgt dat de volgende niet meldt |
-| 4 (slide 15) | A | Concreet, makkelijker dan de omweg, gesteund door techniek |
-| 5 (slide 16) | zie opdracht 1 | Moet wie, wat, wanneer en zonder straf bevatten |
+| 1 (slide 5) | Nee | Een wachtwoordmanager is een veilige én makkelijke weg; een geeltje is wel een omweg |
+| 2 (slide 7) | Nee | "Goed opletten" is een regel voor mensen; techniek is wat het systeem zelf doet, zoals automatische updates |
+| 3 (slide 8) | B | Zonder de tweede stap is één gestolen wachtwoord genoeg. Een hash beschermt de opgeslagen wachtwoorden, niet het inloggen |
+| 4 (slide 10) | C | Minste rechten: alleen Noor heeft dit recht. Vierogen vraagt twee mensen voor één handeling |
+| 5 (slide 12) | D | Bedanken en het incidentplan volgen. Straf op een melding zorgt dat de volgende niet meldt |
+| 6 (slide 15) | A | Concreet, makkelijker dan de omweg, gesteund door techniek |
+| 7 (slide 16) | zie opdracht 1 | Moet wie, wat, wanneer en zonder straf bevatten |
 
 ## Opdracht 1
 

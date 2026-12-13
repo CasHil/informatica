@@ -184,7 +184,7 @@ Deze les is alleen voor vwo; de differentiatie zit in de twee routes.
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`rugzak.py`](rugzak.py) voor opdracht 7 (extra), klaargezet in de digitale leeromgeving. De tijden hangen af van de computer: meet vooraf zelf n = 16 en pas 0,09 in opdracht 7a aan als het sterk afwijkt.
 - Slide 3, 4, 7, 9, 11 en 13 hangen alleen van het kliknummer af: vooruit en terug klikken geeft steeds hetzelfde beeld.

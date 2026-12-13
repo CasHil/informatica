@@ -104,7 +104,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom: een model rekent met getallen die je meet of schat. Wie weet welk getal er toe doet, weet waar nauwkeurig meten zich loont, en hoe zeker de uitkomst echt is.
-Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en in het exit-ticket.
+Elk doel komt terug: doel 1 bij controle 1, 2 en 6, doel 2 bij controle 3, 4 en 6, doel 3 bij controle 5 en in het exit-ticket.
 -->
 
 ---
@@ -129,10 +129,10 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" />
 
 <!--
-UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: het recept voor één meting. Eén klik per stap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 4 weer zien en ga ik een klik terug.
+UITLEG stap 1, VOORDOEN (hardop denken) en CONTROLE 1 (0:12 tot 0:17). Eén nieuw idee: het recept voor één meting. Eén klik per stap, de zinnen staan in het lesplan. Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt iemand af, dan laat ik de balk van slide 4 weer zien en ga ik een klik terug.
 Bij klik 2 zeg ik: "Ik verander maar één getal. Als ik er twee verander, weet ik niet meer wat welk effect deed."
 Bij klik 3 zeg ik: "Ik deel door de basis, niet door de nieuwe uitkomst. Het gaat om hoeveel het verandert ten opzichte van waar ik begon."
-Na klik 4 laat ik zien dat dit dezelfde 18,2 is als net in de grafiek.
+Na klik 4 laat ik zien dat dit dezelfde 18,2 is als net in de grafiek. Wisbordvraag (controle 1, doel 1): "Een model geeft met de gewone waarden 400, en met 10% hogere groei 460. Is 460 de basis, ja of nee?" Goed is nee: 400 is de basis, 460 is de uitkomst na de verandering.
 -->
 
 ---
@@ -144,7 +144,7 @@ clicks: 1
 <Keuze :opties="['15%', '30%', '30', '115%']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Doel 1. Alle wisbordjes gaan tegelijk omhoog. (230 min 200) gedeeld door 200, keer 100 is 15%.
+CONTROLE 2 (0:15 tot 0:17). Doel 1. Alle wisbordjes gaan tegelijk omhoog. (230 min 200) gedeeld door 200, keer 100 is 15%.
 Wie B kiest, vergeet te delen door de basis (30 is het verschil, geen percentage). Wie C schrijft het verschil op zonder procent. Wie D deelt de nieuwe uitkomst door de oude: 230 gedeeld door 200 is 1,15.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (100 naar 120) voordat ik verderga.
 -->
@@ -182,7 +182,7 @@ Je wilt het aantal algen na 12 dagen voorspellen.
 <Keuze :opties="['start', 'groei', 'maximum', 'maakt niet uit']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:18 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: B, groei, want die is op dag 12 het gevoeligst.
+CONTROLE 3 (0:18 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: B, groei, want die is op dag 12 het gevoeligst.
 Wie A kiest, denkt dat het beginstuk het meest telt, omdat het eerst komt. Wie C kiest, zoekt het "grootste" getal. Wie D denkt dat elke fout even zwaar telt: dan ga ik terug naar de grafiek van slide 4.
 Ik zeg erbij: dit geldt voor dag 12. Dat de dag ertoe doet, ontdekken we nu.
 -->
@@ -221,7 +221,7 @@ clicks: 1
 <Keuze :opties="['start', 'groei', 'maximum', 'alle drie even']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: C. Op dag 60 is de vijver vol, net als op dag 30 (uitkomst 1000, bij maximum 1100 wordt het 1100).
+CONTROLE 4 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Goed: C. Op dag 60 is de vijver vol, net als op dag 30 (uitkomst 1000, bij maximum 1100 wordt het 1100).
 Wie B kiest, plakt het antwoord van dag 12 vast aan de instelling. Dan ga ik terug naar slide 12. Wie D denkt dat alles even zwaar telt.
 Heeft minder dan 80% het goed, dan zet ik dag 5 en dag 30 naast elkaar (werkblad opdracht 2).
 -->
@@ -250,7 +250,7 @@ clicks: 1
 <Keuze :opties="['0 tot 1100', '1000 precies', '656 tot 1000', '900 tot 1100']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:28). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Goed: D. Op dag 30 is de uitkomst gelijk aan het maximum, dus het bereik is het bereik van de instelling.
+CONTROLE 5 (0:27 tot 0:28). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Goed: D. Op dag 30 is de uitkomst gelijk aan het maximum, dus het bereik is het bereik van de instelling.
 Wie B kiest, rekent met de beste schatting en geeft geen bereik. Wie C pakt het antwoord van dag 12. Wie A noemt een bereik dat alle tien uitkomsten omvat, wat niets zegt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14, klik 3.
 -->
@@ -269,8 +269,8 @@ Opdracht 1 op het werkblad: gebruikers per week, met telkens één instelling 10
 | vertrek +10% | 2974 | ? |
 
 <!--
-BEGELEIDE INOEFENING (0:28 tot 0:34) en CONTROLE 5. Opdracht 1 op het werkblad. 1a (start, 10,0%) doe ik voor op het bord, de klas zegt de stappen. 1b (groei: 20,7%) in tweetallen. 1c (vertrek: min 7,3%) alleen.
-Na 1c schrijft de klas op het wisbordje: het percentage van vertrek (min 7,3) en de rangorde (groei, start, vertrek). Dit is CONTROLE 5 voor doel 1 en 2.
+BEGELEIDE INOEFENING (0:28 tot 0:34) en CONTROLE 6. Opdracht 1 op het werkblad. 1a (start, 10,0%) doe ik voor op het bord, de klas zegt de stappen. 1b (groei: 20,7%) in tweetallen. 1c (vertrek: min 7,3%) alleen.
+Na 1c schrijft de klas op het wisbordje: het percentage van vertrek (min 7,3) en de rangorde (groei, start, vertrek). Dit is CONTROLE 6 voor doel 1 en 2.
 Wie het verschil deelt door de nieuwe uitkomst (2974) gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, is goed voor de rangorde, maar niet voor de richting.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1c samen en kort ik het zelfstandig werken in.
 -->
@@ -293,9 +293,9 @@ Opdracht 2 doe je met z'n tweeën. Klaar? Opdracht 6.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de rest alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, het opstarten van de computer telt mee), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (chaos) is huiswerk, maar mag ook in de les beginnen.
 -->
 

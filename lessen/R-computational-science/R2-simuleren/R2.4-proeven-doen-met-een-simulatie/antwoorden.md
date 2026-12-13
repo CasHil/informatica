@@ -92,7 +92,7 @@ Bij 70 te vaak, bij 75 net niet, bij 80 ruim binnen de grens. 5% van 400 is 20 r
 
 ## De controlemomenten
 
-- **Slide 2 (ophaalvraag):** C. **Slide 3:** D (niemand; twee van zes proeven met 5 runs). **Slide 8 (moment 1):** B. **Slide 10 (moment 2):** A (P en Q). **Slide 14 (moment 3):** C. **Slide 15 (moment 4):** zie opdracht 1b.
+- **Slide 2 (ophaalvraag):** C. **Slide 3:** D (niemand; twee van zes proeven met 5 runs). **Slide 7 (moment 1):** nee. **Slide 8 (moment 2):** B. **Slide 10 (moment 3):** A (P en Q). **Slide 14 (moment 4):** C. **Slide 15 (moment 5):** zie opdracht 1b.
 - De betekenis van foute antwoorden staat in het lesplan.
 
 ## Exit-ticket

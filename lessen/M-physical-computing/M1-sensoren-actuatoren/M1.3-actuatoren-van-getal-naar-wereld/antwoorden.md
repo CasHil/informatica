@@ -19,15 +19,11 @@ Veelgemaakte fout: 513 of 514, als de leerling met 128 rekent in plaats van met 
 
 ## Opdracht 2
 
-**a.** (T1)
+**a.** (T1) **2 regels**: `pin1: digitaal 1` bij 0 ms en `pin1: digitaal 0` bij 2000 ms.
 
-```python
-pin1.write_digital(1)
-sleep(2000)
-pin1.write_digital(0)
-```
+**b.** (T2) Aan en uit volgen elkaar dan meteen op; in de simulatie staan beide regels bij 0 ms. De lamp brandt zo kort dat je niets ziet. De `sleep` laat de lamp branden.
 
-**b.** (T1)
+**c.** (T1)
 
 ```python
 for i in range(3):
@@ -37,9 +33,7 @@ for i in range(3):
     sleep(500)
 ```
 
-**c.** (T1) **6 regels**: drie keer aan en drie keer uit, bij 0, 500, 1000, 1500, 2000 en 2500 ms. Uitgevoerd in de simulatie.
-
-**d.** (T2) Aan en uit volgen elkaar dan meteen op; in de simulatie staan beide regels bij dezelfde tijd. De lamp brandt zo kort dat je niets ziet. De `sleep` laat de lamp branden.
+**6 regels**: drie keer aan en drie keer uit, bij 0, 500, 1000, 1500, 2000 en 2500 ms. Uitgevoerd in de simulatie.
 
 ## Opdracht 3
 

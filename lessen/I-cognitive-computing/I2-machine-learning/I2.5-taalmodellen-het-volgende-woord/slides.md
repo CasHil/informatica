@@ -110,10 +110,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:12). Bewust na de ontdekking: ze hebben het idee zelf gevonden.
+DOELEN (0:10 tot 0:12). Pas na de ontdekking: ze hebben het idee zelf gevonden.
 Waarom dit ertoe doet: je gebruikt elke dag een chatbot of voorspeltekst. Wie weet wat die doet, weet ook wanneer je hem niet moet geloven.
 Per doel staat het werkwoord en hoe je het laat zien: maken (de tabel invullen), bouwen (de keten opschrijven), uitleggen (twee zinnen).
-Doel 1 controleer ik bij controle 1 en 4, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
+Doel 1 controleer ik bij controle 1 en 5, doel 2 bij controle 2, doel 3 bij controle 3 en 4 en in het exit-ticket.
 -->
 
 ---
@@ -196,6 +196,7 @@ Klik 1: de functie krijgt de lijst van alle woorden en het woord waar het om gaa
 wat_volgt(woorden, "de") geeft {'kat': 4, 'mat': 3, 'hond': 3, 'bank': 3, 'vis': 1}. Dat is de tabel van slide 5.
 Ik loop de code regel voor regel na met "de" en zeg de waarden hardop: de teller is leeg, het eerste "de" wordt gevolgd door "kat", dus kat wordt 1. Haakt iemand af, dan laat ik eerst de tabel van slide 5 weer zien en maak ik de teller op het bord stap voor stap na.
 Het hele programma met de tekst staat op het werkblad (opdracht 4).
+Nieuw voorbeeld voor de klas: "Wat geeft wat_volgt(woorden, 'op') terug?" ({'de': 6}.)
 -->
 
 ---
@@ -209,6 +210,7 @@ UITLEG stap 4 (0:26 tot 0:29). Het idee is hetzelfde: voorspel het volgende woor
 Het getal is een orde van grootte uit het GPT-3-artikel (Brown en anderen, 2020). Nieuwere modellen verschillen en hun grootte is vaak niet openbaar. Ik controleer een actueel getal voordat ik het noem.
 Het model is getraind op veel tekst: bij GPT-3 ongeveer 300 miljard tokens. De "voorbeelden" van het model zijn dus zinnen van mensen.
 Ik vraag: "Wat is hier het trainen, en wat is het testen?" Trainen: knoppen zetten op veel tekst (trainingsdata). Testen: het volgende woord voorspellen in tekst die het model nog niet zag (testdata).
+CONTROLE 3 (wisbordje): "Hoort een nieuw antwoord van een chatbot bij zijn trainingsdata, ja of nee?" (Antwoord: nee, dat antwoord bouwt het model zelf; de trainingsdata zijn de teksten waarvan het eerder leerde.)
 -->
 
 ---
@@ -222,7 +224,7 @@ Voorbeeld: "De hoogste berg van Nederland ligt in Zeeland."
 <Keuze :opties="['Het zocht het op in een database', 'Het voorspelt wat past, niet wat waar is', 'Het wil liegen', 'De telling bevat een rekenfout']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:31). Iedereen houdt het wisbordje tegelijk omhoog. Goed: B.
+CONTROLE 4 (0:29 tot 0:31). Iedereen houdt het wisbordje tegelijk omhoog. Goed: B.
 Wie A kiest, denkt aan een zoekmachine: een taalmodel bouwt de zin, het zoekt hem niet op. Wie C kiest, geeft het model een bedoeling. Wie D kiest, ziet over het hoofd dat de telling klopt: de telling meet wat past, niet wat waar is.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9. Ik vraag: "Waar in de zin controleerde het model of iets waar was?" Nergens.
 Voorbeeld uit de praktijk (2023): advocaten in een Amerikaanse rechtszaak haalden uitspraken aan die niet bestonden: een chatbot had ze bedacht. Ik controleer de feiten van tevoren (Mata tegen Avianca) en noem geen namen.
@@ -253,7 +255,7 @@ Antwoord: het 2 van 3, de 1 van 3. Vul daarna "slaapt" en "kind" zelf in.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Ik doe: de tabel van "het" voor (brood 2, kind 2; die staat ook in het kader op het werkblad). Wij doen: opdracht 1a, "eet" erbij. Op het wisbordje vraag ik: welke woorden volgen op eet en met welke kans?
+BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Ik doe: de tabel van "het" voor (brood 2, kind 2; die staat ook in het kader op het werkblad). Wij doen: opdracht 1a, "eet", samen op wisbordjes; ik help met een vraag ("In welke zinnen staat 'eet', en welk woord staat er direct achter?"), niet met het antwoord. Op het wisbordje vraag ik: welke woorden volgen op eet en met welke kans?
 Dan klik ik voor het antwoord. Wie "het 2 van 4" schrijft, telt "de kat eet de vis" of een andere zin mee. Wie voor "het" 1 van 3 schrijft, ziet maar één van twee zinnen.
 Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Heeft minder dan 80% het goed, dan doen we 1b samen en wordt het zelfstandig werken korter.
 -->
@@ -270,7 +272,7 @@ Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Heeft minder dan 80% het goed
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 en 3 kunnen op papier.
 Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tijd op is. Opdracht 6 (stellingen) is op papier.

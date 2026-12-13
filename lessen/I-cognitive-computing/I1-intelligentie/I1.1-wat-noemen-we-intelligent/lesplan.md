@@ -72,11 +72,11 @@ Zeg erbij: "Dit programma doet alleen wat de schrijver heeft bedacht. Onthoud da
 
 Helpende vragen: "Waarom denk je dat?" en "Wat deed je oordeel omslaan?"
 
-**Slide 9, 3 minuten.** Laat de klas bij elk systeem eerst voorspellen, en klik dan. Bij de rekenmachine, de deur en de thermostaat dekt één regel alles. Zeg erbij dat het schaakprogramma vooruit zoekt met regels van mensen: intelligent gedrag betekent dus niet dat een systeem leert.
+**Slide 9, 3 minuten.** Laat de klas bij elk systeem eerst voorspellen, en klik dan. Bij de rekenmachine, de deur en de thermostaat dekt één regel alles. Zeg erbij dat het schaakprogramma vooruit zoekt met regels van mensen: intelligent gedrag betekent dus niet dat een systeem leert. Pas de test daarna samen toe op een nieuw voorbeeld: "Een kassa scant een nieuwe streepjescode. Is de situatie nieuw?" (Nee, één regel zoekt de prijs in een lijst.)
 
 **Slide 11, 3 minuten.** Eerst links: "Wat is een voorbeeld uit het begin van de les?" (`groet` en P). Klik dan voor rechts. AI omschrijf je door het gedrag, niet door de techniek.
 
-**Slide 14, 2 minuten.** Cognitive computing is de naam van dit thema. Voorbeeld: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft. Zeg eerlijk dat "cognitive computing" en "AI" in de praktijk door elkaar lopen.
+**Slide 14, 2 minuten.** Cognitive computing is de naam van dit thema. Voorbeeld: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft. Zeg eerlijk dat "cognitive computing" en "AI" in de praktijk door elkaar lopen. Stel daarna moment 3 (wisbordje) over een nieuw voorbeeld: "Een app zet gesproken zinnen om in tekst door te leren van duizenden opnames. Is dat cognitive computing, ja of nee?" (Ja: het neemt waar en leert van data.)
 
 ## Voordoen (hardop denken)
 
@@ -99,26 +99,28 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Welk systeem laat het meeste intelligent gedrag zien? | C (schaakprogramma) | 1 | Slide 9 opnieuw: "voorzien of niet?" per rij |
 | 2 | 13 | Lift: vaste regels of AI? | A (vaste regels) | 2 | Nog een voorbeeld: een sluisdeur op een timer |
-| 3 | 15 | Welke omschrijving past bij cognitive computing? | D | 3 | Slide 14 opnieuw, de drie werkwoorden hardop |
-| 4 | 16 | Systeem 3 van opdracht 1: V of A? | V | 2 | Doe systeem 4 klassikaal |
+| 3 | 14 | Spraak-naar-tekst-app die leert van opnames: cognitive computing, ja of nee? | Ja | 3 | Loop de drie werkwoorden op slide 14 na |
+| 4 | 15 | Welke omschrijving past bij cognitive computing? | D | 3 | Slide 14 opnieuw, de drie werkwoorden hardop |
+| 5 | 16 | Systeem 3 van opdracht 1: V of A? | V | 2 | Doe systeem 4 klassikaal |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A, B of D: de leerling kijkt naar "slim lijken" en niet naar de test.
 - Moment 2, B: de leerling vindt "slim" en "AI" hetzelfde. C: automatisch is niet hetzelfde als nieuw.
-- Moment 3, A: snelheid wordt verward met intelligentie. B of C: de leerling denkt aan een gewoon programma.
-- Moment 4, A: de leerling ziet niet dat een lijstje van een mens vaste regels zijn. Vraag: "Wie schreef de regel?"
+- Moment 3, Nee: de leerling denkt dat cognitive computing alleen om robots of medische foto's gaat.
+- Moment 4, A: snelheid wordt verward met intelligentie. B of C: de leerling denkt aan een gewoon programma.
+- Moment 5, A: de leerling ziet niet dat een lijstje van een mens vaste regels zijn. Vraag: "Wie schreef de regel?"
 
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
 1. Systeem 1 (verkeerslicht) doe jij voor op het bord, met de drie vragen.
-2. Systeem 2 (stemassistent) in tweetallen.
-3. Systeem 3 (webwinkel) alleen. Klik dan voor moment 4.
+2. Systeem 2 (stemassistent) doe je samen met de klas op wisbordjes. Help met een vraag ("Wat is hier nieuw?"), niet met het antwoord.
+3. Systeem 3 (webwinkel) alleen. Klik dan voor moment 5.
 4. Systeem 4 bespreek je klassikaal.
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Begin pas als moment 1 tot 4 goed gingen.
+**Slide 17, 8 minuten.** Begin pas als moment 1 tot 5 goed gingen.
 
 De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
 
@@ -162,7 +164,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Slim is snel | Moment 3, A | Stel bij elk voorbeeld de test, noem geen snelheid | Een rekenmachine is snel en heeft vaste regels | hypothese |
+| Slim is snel | Moment 4, A | Stel bij elk voorbeeld de test, noem geen snelheid | Een rekenmachine is snel en heeft vaste regels | hypothese |
 | Een lang gesprek bewijst intelligentie | Eerste stemming over P | Eerst stemmen, dan de onverwachte vraag | Slide 5 | hypothese |
 | AI is een robot | Tekent een mensfiguur | Kies voorbeelden die alleen software zijn | AI is gedrag, een robot is een lichaam | hypothese |
 | Intelligent gedrag betekent leren | Noemt het schaakprogramma geen AI | Benoem op slide 9 gedrag zonder leren | Schaakprogramma: regels van mensen | hypothese |
@@ -170,7 +172,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 5 (mag thuis).
 - Het programma P (slide 6) is getest met Python 3 en geeft precies de antwoorden op slide 4 en 5. Het is een eenvoudige versie van ELIZA (1966). De nieuwe Python erin (`startswith`, `strip`, `zin[7:]`) legt het werkblad uit.

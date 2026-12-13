@@ -14,7 +14,7 @@
 
 **Aanname over de buren.** De groepen hebben het interview uit P.1 gedaan en brengen het interviewblad mee. Een groep zonder interview werkt vandaag met het reserveblad over Noor en doet het interview thuis. P.3 begint bij de eisenlijst.
 
-**Het project.** Deze les levert mijlpaal 2 op, de eisenlijst: onderdeel 2 van het [beoordelingsmodel](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject) (10 procent, samen). Lees de lijst buiten de les.
+**Het project.** Deze les levert mijlpaal 2 op, de eisenlijst (onderdeel 2 van het eindproject, 10 procent, samen). Lees de lijst buiten de les.
 
 ## Leerdoelen
 
@@ -114,7 +114,7 @@ Wat een fout antwoord betekent:
 
 **Slide 12, 6 minuten.**
 
-1. De groepen schrijven in vier minuten het criterium bij Yara's korting (bovenaan het werkblad).
+1. De groepen schrijven in vier minuten het criterium bij Yara's korting (bovenaan het werkblad). Twijfelt een groep, geef dan geen bedragen voor maar vraag: "Waar verandert de uitkomst, en welk bedrag ligt daar één cent onder?"
 2. Elke groep schrijft de twee bedragen op het wisbordje, voordat je de opties laat zien. Klik 1 toont de opties, klik 2 het antwoord: bij 19,99 betaalt de klant 19,99, bij 20,00 betaalt hij 18,00.
 3. Teken intussen mijlpaal 1 (deel b) af: lees de probleemstelling en kijk of het interviewblad twee verhalen met feiten heeft. Staat er een oplossing in de probleemstelling of zit de gebruiker in de groep, zeg dan wat er moet veranderen en kom later terug.
 
@@ -168,7 +168,7 @@ Slide 15: "Volgende les ontwerpen we wat jullie hebben besloten te maken."
 - **Havo:** vier tot zes moet-eisen, elk met een criterium en een grenstest of randgeval. Bij "nu niet" een reden.
 - **Vwo:** daarnaast bij elke moet-eis een test met een ongeldige invoer, en de lijst voorleggen aan de gebruiker. De vwo-vraag van de contextkaart (A6) kan een eis opleveren: "de meting is herhaalbaar" wordt "dezelfde invoer geeft dezelfde uitkomst".
 - **Sneller klaar:** criteria bij de zou-moeten-eisen, en een volgorde om te bouwen.
-- **Meer steun nodig:** leg Noors eisenlijst uit de antwoorden naast het eigen blad en begin met de eisen die beginnen met "Het programma toont …".
+- **Meer steun nodig:** zet één uitgewerkte moet-eis van Noor op het bord (bijvoorbeeld "Het programma meldt of er genoeg spelers zijn: bij 8 spelers Genoeg, bij 7 spelers Te weinig") en begin met de eisen die beginnen met "Het programma toont …".
 
 ## Misconcepties
 
@@ -190,7 +190,7 @@ Slide 15: "Volgende les ontwerpen we wat jullie hebben besloten te maken."
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met Noors eisenlijst als voorbeeld.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Het kansblad van P.1 van elke groep.
 - Wisbordjes en stiften, acht losse briefjes per leerling, briefjes voor het exit-ticket, een pen om af te tekenen.
 - Geen computers.

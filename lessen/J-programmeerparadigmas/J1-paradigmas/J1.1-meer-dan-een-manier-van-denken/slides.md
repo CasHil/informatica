@@ -126,9 +126,9 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: ze hebben het verschil net zelf gevonden.
+DOELEN (0:13 tot 0:14). De doelen komen pas na het spel: ze hebben het verschil net zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: wie meer manieren van denken kent, kiest bewust, en leest ook andermans programma's.
+Waarom dit ertoe doet: wie meer manieren van denken kent, kiest gericht, en leest ook andermans programma's.
 -->
 
 ---
@@ -239,6 +239,7 @@ Zo'n manier van denken heet een paradigma.
 UITLEG stap 3 (0:24 tot 0:27). Eén idee: paradigma is een manier van denken, geen programmeertaal. Python kan meerdere.
 Ik noem alleen de namen en de zin per paradigma. Elk krijgt een eigen les. Imperatief en objectgeoriënteerd zeggen vooral hoe, functioneel en logisch meer wat.
 Ik zeg erbij: de grens loopt geleidelijk, en boeken delen het niet allemaal hetzelfde in.
+CONTROLE 3 (wisbordje): "Is Python een paradigma, ja of nee?" (Antwoord: nee, Python is een programmeertaal; een paradigma is een manier van denken, en Python kan er meer dan één.)
 -->
 
 ---
@@ -256,8 +257,8 @@ clicks: 5
 ]" />
 
 <!--
-CONTROLE 3 en BEGELEIDE INOEFENING (0:27 tot 0:31). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (H W W H W). Daarna per klik één antwoord.
-Ik doe regel 1 voor: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Regel 2 en 3 samen, 4 en 5 alleen.
+CONTROLE 4 en BEGELEIDE INOEFENING (0:27 tot 0:31). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (H W W H W). Daarna per klik één antwoord.
+Ik doe regel 1 voor: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Regel 2 en 3 doen we samen op wisbordjes; ik help met een vraag ("Wie bedenkt de stappen?"), niet met het antwoord. Regel 4 en 5 doet iedereen alleen.
 Wie bij regel 3 "H" schrijft, ziet de toekenning. Ik vraag: "Wie bedenkt hoe je het grootste vindt?" Dat zegt het antwoord.
 Heeft minder dan 80% het goed, vraag dan per regel hardop: "Bepaal ik de stappen?"
 -->
@@ -286,7 +287,7 @@ grootste = max(cijfers)
 </div>
 
 <!--
-CONTROLE 4 en BEGELEIDE INOEFENING (0:31 tot 0:35). Iedereen schrijft beide manieren op papier en houdt het omhoog. Dan klik ik.
+CONTROLE 5 en BEGELEIDE INOEFENING (0:31 tot 0:35). Iedereen schrijft beide manieren op papier en houdt het omhoog. Dan klik ik.
 Lus: uitkomst 8. max: 8. Wie grootste = 0 begint, klopt hier, maar de vaste aanpak uit D1.14 is het eerste element.
 Heeft minder dan 80% het goed, doe dan de lus samen op het bord, zin voor zin uit slide 9.
 -->
@@ -309,7 +310,7 @@ Klaar? Opdracht 5. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 3, 2c en 2d zijn voor havo huiswerk) en klaar (opdracht 5).
 Opdracht 1 op papier (3 min). Opdracht 2 heeft een computer nodig, start-up telt mee.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe weet je dat je lus klopt?".
@@ -321,7 +322,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe
 
 1. Wat is een paradigma? Eén zin.
 2. Zegt <code>min(getallen)</code> hoe of wat?
-3. Tel de getallen van een lijst bij elkaar op, op twee manieren.
+3. Hoeveel getallen staan er in <code>getallen</code>? Op twee manieren.
 4. Wat snap je nog niet?
 
 <!--

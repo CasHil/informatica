@@ -129,10 +129,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: jullie hebben de machine zelf al gebruikt.
+DOELEN (0:12 tot 0:13). De doelen komen na het spel: jullie hebben de machine zelf al gebruikt.
 Waarom dit ertoe doet: dit is de kleinste computer die er bestaat. Alles wat je programma's doen, kan zo'n machine ook, alleen veel trager. Wie dit begrijpt, weet wat "rekenen" in de kern is, en kan straks vragen wat een computer niet kan.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
-Doel 1 wordt gecontroleerd bij controle 2 en 5 en in het exit-ticket (vraag 1). Doel 2 bij controle 1 en 3 en in vraag 2. Doel 3 bij controle 4 en in vraag 3.
+Doel 1 wordt gecontroleerd bij controle 4 en 7 en in het exit-ticket (vraag 1). Doel 2 bij controle 1, 2, 3 en 5 en in vraag 2. Doel 3 bij controle 6 en in vraag 3.
 -->
 
 ---
@@ -148,7 +148,9 @@ UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de vier onderdelen, met namen. E
 Eerst vraag ik per klik: "Wat noemden jullie dit in het spel?" (de strook, je vinger, de naam die je onthield, de kaart).
 Klik 1: band. "Een rij vakjes, aan twee kanten zonder einde." Klik 2: kop. "Staat op één vakje, leest, schrijft, stapt één vakje." Klik 3: toestand. "Een naam. Dat is alles wat de machine zelf onthoudt." Klik 4: regels. "Bij elke toestand en elk symbool één regel."
 Verbind met B3: "Een automaat had alleen toestanden. Nu komt er een band bij die je mag beschrijven, en een kop die twee kanten op kan."
-Wat ik bewust nog niet laat zien: waarom je meerdere toestanden nodig hebt (dat is de volgende les), en een machine met meer dan twee symbolen.
+Wat ik nog niet laat zien: waarom je meerdere toestanden nodig hebt (dat is de volgende les), en een machine met meer dan twee symbolen.
+CONTROLE 1 (wisbordje, doel 2): "Een automaat zonder band die alleen leest: is dat een Turingmachine, ja of nee?" Goed: nee, een Turingmachine heeft een band waarop de kop schrijft en twee kanten op schuift.
+CONTROLE 2 (wisbordje, doel 2): "De kop staat op vakje 3. Is 'vakje 3' de toestand van de machine, ja of nee?" Goed: nee, vakje 3 is de plek van de kop; de toestand is de naam die de machine onthoudt, zoals q1.
 -->
 
 ---
@@ -180,7 +182,7 @@ const regels = ['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q
 <Keuze :opties="['Schrijf 1, ga naar links, ga naar q2', 'Schrijf een leeg vakje, ga naar stop', 'Hij loopt vast', 'Schrijf 1, ga naar rechts, blijf in q1']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:19), doel 2. De klas houdt de wisbordjes tegelijk omhoog, daarna klik ik.
+CONTROLE 3 (0:18 tot 0:19), doel 2. De klas houdt de wisbordjes tegelijk omhoog, daarna klik ik.
 Goed: D. Rij 3 van de kaart: q1 1 1 → q1.
 Wie A kiest, leest de regel voor q1 en een leeg vakje. Wie B kiest, leest de regel voor q2. Wie C kiest, ziet de regel niet. Ik vraag: "Welke rij heeft q1 in de eerste kolom en 1 in de tweede?"
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en lees ik één regel hardop voor, kolom voor kolom.
@@ -215,7 +217,7 @@ clicks: 1
 <Keuze :opties="['Band 1+1, toestand q0', 'Band 111, toestand q1', 'Band 111, toestand q0', 'Band 11, toestand q2']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24), doel 1. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 4 (0:23 tot 0:24), doel 1. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: B. Stap 1: q0 leest 1, blijft q0. Stap 2: q0 leest +, schrijft 1, gaat naar q1. De band is 111.
 Wie A kiest, ziet het schrijven over het hoofd (de plus is nu een 1). Wie C kiest, vergeet de toestand te veranderen. Wie D kiest, springt te ver (q2 komt pas na het lege vakje).
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en doen we deze strook op het bord, stap voor stap, met de spoortabel.
@@ -244,7 +246,7 @@ clicks: 1
 <Keuze :opties="['Hij loopt vast na 4 stappen', 'Hij stopt na 4 stappen, uitkomst 1111', 'Hij loopt vast na 5 stappen', 'Hij rekent 1 + 111 en stopt']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 5 (0:26 tot 0:27), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: A. Vier keer q0 en een 1, dan een leeg vakje in q0: geen regel. Vast na vier stappen.
 Wie B kiest, denkt dat stoppen en vastlopen hetzelfde zijn. Wie C telt de mislukte poging als stap. Wie D denkt dat de machine zelf een plus verzint.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 14; het verschil tussen stop en vast staat in het bijschrift.
@@ -274,7 +276,7 @@ clicks: 1
 <Keuze :opties="['Een hoger niveau rekent iets anders uit', 'Op het laagste niveau zijn er meer en kleinere stappen', 'Op het laagste niveau kan de uitvoerder meer', 'Op het hoogste niveau zijn er meer stappen']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:30 tot 0:31), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 6 (0:30 tot 0:31), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: B. De uitkomst is hetzelfde, de stappen zijn kleiner en er zijn er meer.
 Wie A kiest, denkt dat een ander niveau een andere som is. Wie C kiest, verwart "kan meer" met "mag meer stappen zetten". Wie D draait het om.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 16 en vraag ik per rij: "Hoeveel stappen? Wat moet de uitvoerder kennen?"
@@ -289,7 +291,7 @@ clicks: 6
 <Turingmachine spoor band="1+11" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35), doel 1. Werkblad opdracht 2. Ik doe stap 1 en 2 (klik 1 en 2, hardop denken), wij doen stap 3 en 4 (de klas zegt wat er komt voordat ik klik), jij doet stap 5 en 6 (op het werkblad, daarna klik ik).
+BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:35), doel 1. Werkblad opdracht 2. Ik doe stap 1 en 2 (klik 1 en 2, hardop denken), wij doen stap 3 en 4 op het wisbordje met hulp als vraag ("In welke toestand zit je nu? Wat leest de kop?") voordat ik klik, jij doet stap 5 en 6 (op het werkblad, daarna klik ik).
 Vóór klik 5 en 6 schrijft iedereen op het wisbordje wat er na stap 6 op de band staat en in welke toestand de machine is: 111 en stop. Dan klik ik.
 Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 te wissen of de plus te vervangen. Wie "q2" schrijft, is één stap te vroeg. Heeft minder dan 80% het goed, dan maken we opdracht 2 samen af voor het zelfstandig werken.
 -->
@@ -312,9 +314,9 @@ Twijfel je? Begin met opdracht 3. Klaar? Begin aan opdracht 7.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 7 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (begin aan opdracht 7).
-Wie bij controle 2 of 5 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe houd je de toestand bij?" of "Hoe controleer je dat?". Opdracht 7 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
+Wie bij controle 4 of 7 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe houd je de toestand bij?" of "Hoe controleer je dat?". Opdracht 7 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
 -->
 
 ---

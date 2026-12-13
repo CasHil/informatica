@@ -33,7 +33,7 @@ Eigen voorbeeld. Goede voorbeelden: een tweede druk op een knop die niets extra 
 
 ## Opdracht 4
 
-**a.** 
+**a.** Eigen voorspelling, daarna vergelijken met de uitvoer: bij het aan-uit-model blijft het aantal steeds 7, bij het kraanmodel daalt het van 20 naar 7.
 
 | instelling | aan-uit-model | kraanmodel |
 | --- | --- | --- |

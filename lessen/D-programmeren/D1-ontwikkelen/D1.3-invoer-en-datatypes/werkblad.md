@@ -82,7 +82,28 @@ Schrijf bij elke waarde het type: `str`, `int` of `float`.
 | `"4.2"` | |
 | `input("Getal? ")` als de gebruiker 42 typt | |
 
-## Opdracht 3: hoe oud ben je volgend jaar?
+## Opdracht 3: spoor de fout op
+
+Yara krijgt bij een spel 10 bonuspunten. Dit programma moet het totaal uitrekenen:
+
+```python
+punten = input("Hoeveel punten heb je? ")
+bonus = 10
+totaal = punten + bonus
+print("Totaal:", totaal)
+```
+
+**a.** Voorspel wat er gebeurt als je 25 typt. Typ het programma daarna over, test het met 25 punten en schrijf op bij welke regel het stopt.
+
+**b.** Schrijf de laatste regel van de foutmelding over.
+
+**c.** Leg in één zin uit wat er mis is. Gebruik de woorden *tekst* en *getal*.
+
+**d.** Verbeter het programma. Wat komt er nu op het scherm bij 25 punten?
+
+**e.** Daan lost het anders op: hij verandert regel 2 in `bonus = "10"`. De foutmelding is weg. Wat komt er nu op het scherm bij 25 punten? Is het programma daarmee goed?
+
+## Opdracht 4: hoe oud ben je volgend jaar?
 
 Schrijf een programma dat eerst je naam vraagt en daarna je leeftijd. Daarna zegt het hoe oud je volgend jaar bent. Zo ziet het eruit bij Sam van 15:
 
@@ -100,27 +121,6 @@ Volgend jaar ben je 16
 **b.** Schrijf het programma en test het met je eigen naam en leeftijd.
 
 **c.** Test het nog een keer en typ bij de leeftijd `vijftien`. Schrijf de laatste regel van de foutmelding over.
-
-## Opdracht 4: spoor de fout op
-
-Yara krijgt bij een spel 10 bonuspunten. Dit programma moet het totaal uitrekenen:
-
-```python
-punten = input("Hoeveel punten heb je? ")
-bonus = 10
-totaal = punten + bonus
-print("Totaal:", totaal)
-```
-
-**a.** Typ het programma over en test het met 25 punten. Op welke regel stopt het?
-
-**b.** Schrijf de laatste regel van de foutmelding over.
-
-**c.** Leg in één zin uit wat er mis is. Gebruik de woorden *tekst* en *getal*.
-
-**d.** Verbeter het programma. Wat komt er nu op het scherm bij 25 punten?
-
-**e.** Daan lost het anders op: hij verandert regel 2 in `bonus = "10"`. De foutmelding is weg. Wat komt er nu op het scherm bij 25 punten? Is het programma daarmee goed?
 
 ## Opdracht 5: zoek de grenzen van int() en float() op (vwo)
 

@@ -133,7 +133,7 @@ print("beste b:", beste_b)
 print("fout:", round(beste_fout, 2))
 ```
 
-**a.** Voer het programma uit. Welke *a*, *b* en fout vindt het?
+**a.** Voorspel eerst welke *a*, *b* en fout het programma print. Voer het programma daarna uit en vergelijk.
 
 **b.** Verander `uren` en `cijfers` in de gegevens van opdracht 3. Wat zijn nu de beste *a* en *b*?
 

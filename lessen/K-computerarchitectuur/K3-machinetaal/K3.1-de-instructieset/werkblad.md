@@ -69,7 +69,9 @@ In het geheugen staat: cel 0 is 110, cel 1 is 211, cel 2 is 707, cel 3 is 412, c
 
 ## Opdracht 4: maak 5 × x zonder `MAAL`
 
-Cel 12 bevat een getal x. Je programma rekent 5 × x uit, bewaart het antwoord in cel 13, laat het zien en stopt. Het begint in cel 0.
+> **Uit de les: 3 × x** (x in cel 10, antwoord in cel 11): `LAAD 10`, `TEL 10`, `TEL 10`, `BEWAAR 11`, `TOON 11`, `STOP`.
+
+Pas dat programma aan voor 5 × x. Cel 12 bevat x. Je programma rekent 5 × x uit, bewaart het antwoord in cel 13, laat het zien en stopt. Het begint in cel 0.
 
 **a.** Schrijf het programma in woorden.
 

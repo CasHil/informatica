@@ -76,7 +76,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het geheugenspel: de klas heeft zelf gemerkt dat brokken ertoe doen.
+DOELEN (0:12 tot 0:13). De doelen komen pas na het geheugenspel: de klas heeft zelf gemerkt dat brokken ertoe doen.
 Waarom dit ertoe doet: een gebruiker heeft maar weinig ruimte in het hoofd. Een ontwerper die dat weet, laat het scherm het onthouden, niet de gebruiker.
 Per doel staan het werkwoord en het criterium op de slide. Het zijn de modellen van vandaag: het werkgeheugen en de aandacht, twee cognitieve modellen.
 -->
@@ -93,7 +93,7 @@ Meer past er niet, en wat erbij komt, duwt iets eruit.
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: het werkgeheugen, het deel van je geheugen dat je nu gebruikt, houdt maar een paar brokken vast.
 Het getal: ongeveer vier brokken (Cowan, 2001). Oudere bronnen noemen zeven plus of min twee (Miller, 1956). Het verschil komt in opdracht 5 voor vwo.
 Ik zeg erbij: het is een model. Het geeft een ordegrootte, geen exact getal; het hangt af van wat je onthoudt.
-Bewust niet: hoe het geheugen werkt (opslag, vergeten), wat langetermijngeheugen is.
+Nog niet in deze stap: hoe het geheugen werkt (opslag, vergeten), wat langetermijngeheugen is.
 -->
 
 ---
@@ -183,7 +183,7 @@ Je aandacht kan maar één ding tegelijk sturen.
 UITLEG stap 3 (0:26 tot 0:27). Naam: aandacht. Je aandacht is beperkt en gaat naar wat opvalt of wat je automatisch doet (lezen).
 Verbinding: koppel aan vorige les (O1.1): beweging en kleur trekken je blik. Vandaag: ze trekken ook je aandacht weg van je taak.
 Voorbeeld uit een interface: een melding die verschijnt terwijl je een formulier invult.
-Bewust niet: soorten aandacht (verdeeld, selectief).
+Nog niet in deze stap: soorten aandacht (verdeeld, selectief).
 -->
 
 ---
@@ -197,7 +197,7 @@ clicks: 1
 <!--
 CONTROLE 4 (0:27 tot 0:29, doel 3). Wisbordjes omhoog, en dan pas klik ik.
 Goed: A. B en C gaan over het oog en het scherm, niet over aandacht. D past niet bij meldingen.
-Wie D kiest: terug naar de Rijen-slide, waar lezen vanzelf ging.
+Wie D kiest: terug naar slide 11, waar lezen vanzelf ging.
 Heeft minder dan 80% het goed, dan bespreek ik één voorbeeld van een melding midden in een taak en stel ik de vraag opnieuw.
 -->
 
@@ -234,7 +234,7 @@ Je moet één brok onthouden. Beter: scherm 2 toont de gekozen maat zelf.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:37, doelen 2 en 3). Wij doen: schrijf op het wisbordje wat de gebruiker moet onthouden en hoe je het ontwerp verbetert. Op mijn teken tegelijk omhoog.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:37, doelen 2 en 3). Wij doen: schrijf op het wisbordje wat de gebruiker moet onthouden en hoe je het ontwerp verbetert. Loopt een tweetal vast, dan help ik met een vraag ("Welke informatie is op scherm 2 verdwenen?"). Op mijn teken tegelijk omhoog.
 Ik loop langs en kies twee bordjes. Dan klik: het antwoord.
 Goed: "de maat" (één brok) en een verbetering waarbij het scherm de keuze zelf toont of vooraf invult. Fout: "meer uitleg erbij zetten" (dat verandert niets aan het onthouden).
 Heeft minder dan 80% het goed, dan doe ik nog één stroom op het bord, bijvoorbeeld een bezorgtijd.

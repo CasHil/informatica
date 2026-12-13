@@ -161,7 +161,7 @@ print("keer getrokken:", aantal)
 print("schattingen:", [round(s, 2) for s in schatting])
 ```
 
-**a.** Voer het programma uit. Welke automaat is het vaakst getrokken? Leg uit waarom.
+**a.** Voorspel eerst welke automaat het vaakst getrokken wordt. Voer het programma daarna uit, vergelijk en leg uit waarom.
 
 **b.** Verander `speel(212)` in `speel(212, epsilon=0)`. Wat zie je nu bij `keer getrokken`?
 

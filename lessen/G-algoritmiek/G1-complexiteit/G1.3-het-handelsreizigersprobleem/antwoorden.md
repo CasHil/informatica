@@ -117,10 +117,11 @@ Eén uitvoer (de tijden verschillen per computer):
 | Moment | Goed | Toelichting |
 | --- | --- | --- |
 | Ophaalvraag (slide 2) | A, n = 100 | 100 · n = n² |
-| 1 (slide 8) | B, 360 | 6! / 2 |
-| 2 (slide 10) | C, nee, ongeveer 2 dagen | 177 844 s = 2,06 dagen |
-| 3 (slide 13) | D | nakijken is snel, maar een snelle methode om te vinden is onbekend |
-| 4 (slide 14) | 60; 2520; 20 160 | werkblad opdracht 1 |
+| 1 (slide 4) | Nee | een rondreis gaat langs alle steden én terug naar het begin |
+| 2 (slide 8) | B, 360 | 6! / 2 |
+| 3 (slide 10) | C, nee, ongeveer 2 dagen | 177 844 s = 2,06 dagen |
+| 4 (slide 13) | D | nakijken is snel, maar een snelle methode om te vinden is onbekend |
+| 5 (slide 14) | 60; 2520; 20 160 | werkblad opdracht 1 |
 
 ## Exit-ticket
 

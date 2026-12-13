@@ -175,7 +175,7 @@ Na de les: vraag 1 goed (de processor wisselt van beurt) … %, "twee dingen teg
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een bord met een raster van 12 genummerde vakjes (3 rijen van 4) en een stift voor de processor.
 - Spelkaartjes, afgedrukt of met de hand geschreven:

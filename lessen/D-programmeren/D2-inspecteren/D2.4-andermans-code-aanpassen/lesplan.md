@@ -201,7 +201,7 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - [`zwembad.py`](zwembad.py): zet het klaar waar de leerlingen bestanden ophalen. Laat de leerlingen bij binnenkomst de computer starten en `zwembad.py` openen; daarna gaat het scherm omlaag tot het zelfstandig werken.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3. Zonder computers kan opdracht 2 op papier, en opdracht 3 tot en met 5 ook.

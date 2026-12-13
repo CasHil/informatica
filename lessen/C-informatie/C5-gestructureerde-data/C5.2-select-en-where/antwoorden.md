@@ -108,16 +108,16 @@ SELECT voornaam FROM leerlingen WHERE woonplaats <> 'Zeist';
 
 ## Opdracht 5 (vwo)
 
-**a.** (T2) `SELECT voornaam FROM leerlingen WHERE klas = '4V' OR woonplaats = 'Bunnik';`: 5 rijen: Noor, Yara, Lotte, Ravi, Fenna. (Yara voldoet aan allebei en komt één keer voor.)
-
-**b.** (I)
+**a.** (I)
 
 | Zoekopdracht | Aantal | Voornamen |
 | --- | --- | --- |
 | zonder haakjes | 5 | Noor, Yara, Lotte, Ravi, Fenna |
 | met haakjes | 1 | Ravi |
 
-**c.** (I) Zonder haakjes gaat `AND` eerder dan `OR`: de zoekopdracht betekent "4V, of (Bunnik en Ravi)". Met haakjes: "(4V of Bunnik), en Ravi". Regel: `AND` bindt sterker dan `OR`; zet haakjes zodat het duidelijk is wat je bedoelt.
+**b.** (I) Zonder haakjes gaat `AND` eerder dan `OR`: de zoekopdracht betekent "4V, of (Bunnik en Ravi)". Met haakjes: "(4V of Bunnik), en Ravi". Regel: `AND` bindt sterker dan `OR`; zet haakjes zodat het duidelijk is wat je bedoelt.
+
+**c.** (T2) `SELECT voornaam FROM leerlingen WHERE klas = '4V' OR woonplaats = 'Bunnik';`: 5 rijen: Noor, Yara, Lotte, Ravi, Fenna. (Yara voldoet aan allebei en komt één keer voor.)
 
 **d.** (T2)
 
@@ -192,7 +192,7 @@ De vinkjes bij voornaam en klas bepalen de kolommen van `SELECT`. De twee voorwa
 
 **d.** (T2) `SELECT voornaam, klas FROM leerlingen WHERE leerling_id < 4;` Resultaat: Sam (4H), Noor (4V) en Daan (4H).
 
-**e.** (T3) Voorbeeld: een voordeel is dat je geen regels hoeft te onthouden en geen schrijffout in `SELECT` of `WHERE` kunt maken. Een nadeel is dat een formulier minder kan dan SQL en dat SQL overal werkt waar een database is. Elk redelijk antwoord met één voordeel en één nadeel is goed.
+**e.** (I) Voorbeeld: een voordeel is dat je geen regels hoeft te onthouden en geen schrijffout in `SELECT` of `WHERE` kunt maken. Een nadeel is dat een formulier minder kan dan SQL en dat SQL overal werkt waar een database is. Elk redelijk antwoord met één voordeel en één nadeel is goed.
 
 ## Exit-ticket
 

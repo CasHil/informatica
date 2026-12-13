@@ -74,9 +74,27 @@ for teken in zin:
 print("De letter", letter, "komt", aantal, "keer voor.")
 ```
 
-Bij `een kleine kikker` en `e` is het aantal 5. Bij `Een kleine kikker` is het 4: de hoofdletter `E` is een ander teken dan de kleine `e`. Opdracht 3c lost dat op.
+Bij `een kleine kikker` en `e` is het aantal 5. Bij `Een kleine kikker` is het 4: de hoofdletter `E` is een ander teken dan de kleine `e`. Opdracht 3b lost dat op.
 
 **b.** (T2)
+
+```python
+zin = input("Typ een zin: ")
+letter = input("Welke letter tel ik? ")
+zin = zin.lower()
+letter = letter.lower()
+aantal = 0
+for teken in zin:
+    if teken == letter:
+        aantal = aantal + 1
+print("De letter", letter, "komt", aantal, "keer voor.")
+```
+
+Bij `Een kleine kikker` en `e` is het aantal nu 5. Met alleen `zin = zin.lower()` gaat het bij de letter `E` mis: dan zoekt het programma een hoofdletter in een zin zonder hoofdletters en komt er 0 uit. Daarom ook `letter = letter.lower()`. Ook goed: `for teken in zin.lower():`, of in de `if` vergelijken met `teken.lower() == letter.lower()`.
+
+Veelgemaakte fout: `zin.lower()` op een eigen regel, zonder `zin =` ervoor. Dan maakt Python de nieuwe tekst en gooit hem weg; `zin` is niet veranderd en het aantal blijft 4. Dit is de fout van moment 5 (slide 13).
+
+**c.** (T2)
 
 ```python
 naam = input("Wat is je naam? ")
@@ -94,24 +112,6 @@ Uitvoer bij `Sam de Vries`: `Sam_de_Vries`.
 Wie de naam zelf probeert te veranderen, bijvoorbeeld met `naam[3] = "_"`, krijgt `TypeError: 'str' object does not support item assignment`. Wijs dan op slide 9.
 
 Veelgemaakte fouten: `nieuw = ""` in de lus (dan print het programma alleen `s`, het laatste teken), en de `else` vergeten (dan print het alleen de streepjes: `__`).
-
-**c.** (T2)
-
-```python
-zin = input("Typ een zin: ")
-letter = input("Welke letter tel ik? ")
-zin = zin.lower()
-letter = letter.lower()
-aantal = 0
-for teken in zin:
-    if teken == letter:
-        aantal = aantal + 1
-print("De letter", letter, "komt", aantal, "keer voor.")
-```
-
-Bij `Een kleine kikker` en `e` is het aantal nu 5. Met alleen `zin = zin.lower()` gaat het bij de letter `E` mis: dan zoekt het programma een hoofdletter in een zin zonder hoofdletters en komt er 0 uit. Daarom ook `letter = letter.lower()`. Ook goed: `for teken in zin.lower():`, of in de `if` vergelijken met `teken.lower() == letter.lower()`.
-
-Veelgemaakte fout: `zin.lower()` op een eigen regel, zonder `zin =` ervoor. Dan maakt Python de nieuwe tekst en gooit hem weg; `zin` is niet veranderd en het aantal blijft 4. Dit is de fout van moment 3 (slide 13).
 
 ## Opdracht 4
 

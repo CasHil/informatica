@@ -42,7 +42,7 @@ Veelgemaakte fout bij e: `Amsterdam`. De leerling behandelt de dictionary als ee
 
 ## Opdracht 3
 
-**a.** (T1) Eén mogelijke oplossing:
+**a.** (T1) Zonder aanpassing print het programma bij `tosti` `Dat kost 3.5 euro`, en stopt het bij `pizza` met `KeyError: 'pizza'`. Eén mogelijke oplossing na het aanpassen:
 
 ```python
 prijzen = {"cola": 2.5, "thee": 2.0, "tosti": 3.5}

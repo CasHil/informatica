@@ -130,7 +130,7 @@ clicks: 3
 
 <!--
 DOELEN (0:13). Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: voor elk programma dat met veel gegevens werkt, bepaalt de groei of het over een seconde klaar is of nooit. De komende lessen gaan over problemen waar dat echt misgaat.
-Controle: doel 1 bij controle 2 en 4, doel 2 bij controle 1 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
+Controle: doel 1 bij controle 3 en 5, doel 2 bij controle 1, 2 en het exit-ticket, doel 3 bij controle 4 en het exit-ticket.
 -->
 
 ---
@@ -146,6 +146,7 @@ UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: het woord complexiteit. Het is g
 Koppel aan de ontdekking: "Een algoritme dat alle paren langsloopt, doet n(n − 1)/2 stappen. Een algoritme dat alle teams langsloopt, doet 2ⁿ stappen. Dat zijn hun complexiteiten."
 Benoem: het gaat om het algoritme, niet om het probleem. Voor één probleem kunnen er snelle en trage algoritmen zijn (lineair en binair zoeken in B1.3). Of een probleem zelf moeilijk is, komt in G1.3.
 Ik neem het ergste geval, zoals in B1.2, want daar kun je op rekenen.
+CONTROLE 1 (wisbordje, doel 2): "Op mijn laptop duurt dit programma 3 seconden. Is dat de complexiteit, ja of nee?" Goed: nee. Complexiteit gaat over hoe het aantal stappen groeit met n, niet over seconden op één computer. Heeft minder dan 80% het goed, dan vraag ik: "Verandert dat getal op een snellere laptop? En de groei met n?"
 -->
 
 ---
@@ -188,7 +189,7 @@ clicks: 1
 <Keuze :opties="['n³', '2ⁿ', 'n(n − 1) / 2', '1000 n']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 2. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 2 (0:17 tot 0:18). Doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Alleen bij 2ⁿ staat n in de macht.
 A: n³ heeft een macht, maar n staat onderaan: polynomiaal. C: kwadratisch, ook polynomiaal. D: een grote factor maakt het niet exponentieel, het blijft lineair.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en vraag ik bij elke optie: "Waar staat n?"
@@ -223,7 +224,7 @@ Algoritme Q doet 800, 1600 en 3200 stappen bij n = 10, 11 en 12.
 <Keuze :opties="['Lineair', 'Kwadratisch', 'Exponentieel', 'Kubisch']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:25). Doel 1. De klas gebruikt de wisbordjes.
+CONTROLE 3 (0:24 tot 0:25). Doel 1. De klas gebruikt de wisbordjes.
 Goed: C. Elke n erbij is twee keer zoveel: proefje 2 met constante factor 2.
 A: de leerling ziet "twee keer zoveel" en denkt aan verdubbelen van n, niet aan één erbij. Vraag: "Wat is hier verdubbeld, n of de stappen?"
 B en D: de leerling raadt een polynomiale naam. Laat 800 × 2 × 2 × 2 doorrekenen tot n = 20.
@@ -258,7 +259,7 @@ Het 2ⁿ-algoritme duurt bij n = 40 achttien minuten.
 <Keuze :opties="['n = 46', 'n = 120', 'n = 41', 'n = 50']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:31). Doel 3. De klas gebruikt de wisbordjes. Een dag is 1440 minuten. Elke n erbij verdubbelt: 18, 36, 72, 144, 288, 576, 1152 (n = 46, ongeveer 19 uur; zonder afronden 19,5 uur), 2304 (n = 47, ruim een dag).
+CONTROLE 4 (0:30 tot 0:31). Doel 3. De klas gebruikt de wisbordjes. Een dag is 1440 minuten. Elke n erbij verdubbelt: 18, 36, 72, 144, 288, 576, 1152 (n = 46, ongeveer 19 uur; zonder afronden 19,5 uur), 2304 (n = 47, ruim een dag).
 Goed: A. Een leerling zegt de verdubbelrij hardop.
 B: de leerling rekent lineair: 18 minuten erbij per n. C: de leerling stopt na één verdubbeling. D: de leerling onthoudt dat n = 50 al 13 dagen is en kiest dat getal.
 Heeft minder dan 80% het goed, dan verdubbel ik de rij op het bord en begint het zelfstandig werken met opdracht 2a klassikaal.
@@ -281,7 +282,7 @@ Exponentieel: bij één n erbij verdubbelt het werk. Bij een dubbele n wordt het
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36). Werkblad opdracht 1. Het voorbeeld in het kader doe ik voor: "Ik deel 140 door 70 en 280 door 140: allebei 2. Eén erbij: 77 gedeeld door 70 is 1,1. Dus polynomiaal, zelfs lineair." 1a in tweetallen, 1b alleen.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Werkblad opdracht 1. Het voorbeeld in het kader doe ik voor: "Ik deel 140 door 70 en 280 door 140: allebei 2. Eén erbij: 77 gedeeld door 70 is 1,1. Dus polynomiaal, zelfs lineair." Daarna doen we de eerste factor van 1a samen op het wisbordje, met hulp als vraag ("Welke twee getallen deel je door elkaar voor n = 10 naar 20?"), dan de rest van 1a in tweetallen en 1b alleen.
 Na 1b, op het wisbordje, voordat ik klik: "Polynomiaal of exponentieel? En met welke factor groeit het van n = 10 naar n = 11?" Goed: exponentieel, × 2 (5 · 2ⁿ).
 Wie polynomiaal zegt, deelde 5 242 880 door 10 240 en zag niet dat de factor zelf groeit: ik ga terug naar slide 12, rij D. Wie × 1,1 zegt, kijkt naar het verschil en niet naar de factor.
 Heeft minder dan 80% het goed, dan doen we opdracht 1b nog een keer samen en wordt het zelfstandig werken korter (alleen opdracht 2a).
@@ -305,9 +306,9 @@ Klaar? Havo 3c, vwo 4d. De rest maak je thuis.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles gaat op papier, een rekenmachine mag.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles gaat op papier, een rekenmachine mag.
 Huiswerk is de rest: havo opdracht 2b tot en met 2d, 3c, 3d en 6; vwo 2b tot en met 2d, 4d, 4e, 5 en 6. Voor opdracht 6 is een computer nodig.
-Ik loop eerst langs wie bij controle 3 of 4 twijfelde: die werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Ik loop eerst langs wie bij controle 4 of 5 twijfelde: die werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---

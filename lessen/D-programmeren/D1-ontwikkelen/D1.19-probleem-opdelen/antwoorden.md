@@ -32,7 +32,7 @@ else:
     print("Niet over")
 ```
 
-Voor het wisbordje (moment 4): `gem = gemiddelde(cijfers)`.
+Voor het wisbordje (moment 5): `gem = gemiddelde(cijfers)`.
 
 Veelgemaakte fouten: `if is_over(gem, onvoldoendes) == "True":` (`True` is iets anders dan de tekst `"True"`: de vergelijking is altijd `False` en het programma zegt altijd "Niet over"), `if is_over:` (zonder haakjes en argumenten wordt de functie niet aangeroepen, en de voorwaarde is dan altijd waar).
 

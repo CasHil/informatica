@@ -12,11 +12,7 @@
 | **Volgende les** | B1.7 Efficiëntie: stappen tellen |
 | **Voorkennis** | selection sort en insertion sort, vergelijkingen tellen, selection sort doet op 8 getallen altijd 28 vergelijkingen (B1.4, B1.5); een lijst, een index, `len()` en `append()` (D1.13); `while` met een voorwaarde en een tellus met `i = i + 1` (D1.7); `and` (D1.6); functies met parameters en `return` (D1.10, D1.11); testen met `assert`, gewoon geval en randgeval (D2.3). Alleen vwo: recursie met basisgeval en recursieve stap (D1.28), een stuk uit een tekst met `woord[0:3]` (D1.15, opdracht 5) |
 
-**Aansluiting op B1.4 en B1.5.** Deze les leunt vooral op B1.5. Uit B1.4 gebruik ik alleen de naam selection sort (daar: sorteren door selectie), de woorden ronde, wissel en gesorteerd deel, en het idee dat je met kaarten op tafel sorteert. De kaartjes 1 tot en met 8 komen uit B1.5. Uit B1.5 komen ook het tellen van vergelijkingen, de 28 van selection sort op 8 getallen, en het beste en ergste geval bij sorteren.
-
-**Havo en recursie.** Recursie (D1.28) is alleen voor vwo. Daarom leer ik merge sort in de les als een **procedure** met kaarten en een animatie: splitsen tot rijtjes van één, dan steeds samenvoegen. De code in de les is alleen de samenvoegstap, met een `while`-lus en twee indexen; die kent iedereen. De recursieve functie staat in het werkblad, in de vwo-route (opdracht 4). In de les zeg ik er één zin over op slide 13.
-
-Woorden in deze les: **samenvoegen** (twee gesorteerde rijen worden één gesorteerde rij), **splitsen** (een rij in twee helften knippen), **merge sort**, in het Nederlands sorteren door samenvoegen (de naam van het algoritme; ik schrijf beide namen op het bord, zoals bij selection sort en insertion sort, en zeg daarna merge sort), **verdeel en heers** (de aanpak: knip een groot probleem in kleine stukken die je makkelijk oplost, en zet de oplossingen weer in elkaar). In de code heten de rijen `links`, `rechts` en `uitkomst`, en de indexen `i` en `j`. Dezelfde namen staan in de animatie. Ik zeg "plek" voor de plaats van een kaart; in de code is dat de index.
+Gebruik beide namen op het bord: **merge sort** (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor `samenvoegen`. De kaartjes 1 tot en met 8 komen uit B1.5.
 
 ## Leerdoelen
 
@@ -136,21 +132,25 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | 2 5 9 en 3 4 10 samenvoegen: hoeveel vergelijkingen? | D (5) | 1 | Doe het voor met kaarten, `i` en `j` hardop |
+| 1b | 7 | Je plakt 2 5 9 en 3 4 10 achter elkaar tot 2 5 9 3 4 10. Is dat samenvoegen? (ja of nee) | Nee | 1 | Herhaal: samenvoegen vergelijkt steeds de voorste twee getallen, zodat de uitkomst gesorteerd is |
 | 2 | 11 | 5 1 7 3 8 2 6 4: welke rijtjes van vier? | A (1 3 5 7 en 2 4 6 8) | 2 | Slide 10, klik 4 tot en met 9 |
+| 2b | 11 | Selection sort zoekt steeds het kleinste getal uit de hele rest. Is dat verdeel en heers? (ja of nee) | Nee | 2 | Herhaal: verdeel en heers knipt het probleem in stukjes en zet de oplossingen weer samen |
 | 3 | 12 | Opdracht 1: de twee rijtjes van vier | 3 9 14 21 en 2 7 11 18 | 1 en 2 | Doe de rijtjes van vier samen op het bord |
 | 4 | 14 | `links = [2, 5]`, `rechts = [3, 4]`, `i = 1`, `j = 0`. Wat doet de volgende ronde? | B (`append(3)`, `j` wordt 1) | 3 | Slide 13, één ronde met de animatie |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (3): alleen de keren geteld dat links kleiner was. B (6): de laatste kaart als vergelijking geteld. C (9): alles met alles vergeleken.
+- Moment 1b, ja: de leerling verwart achter elkaar plakken met gesorteerd samenvoegen.
 - Moment 2, B: gestopt na de paren. C: op waarde gesplitst in plaats van in het midden; dit is de belangrijkste fout. D: alleen gesplitst.
+- Moment 2b, ja: de leerling noemt elk sorteeralgoritme verdeel en heers.
 - Moment 3, 3 14 9 21: rijtjes achter elkaar geplakt in plaats van samengevoegd.
 - Moment 4, A: `links[i]` gelezen als het eerste getal. C: de verkeerde wijzer schuift door. D: beide fouten.
 
 **Slide 12, 6 minuten: werkblad opdracht 1.** Merge sort op 14 3 9 21 7 18 2 11.
 
 - Het splitsen en het eerste paar doe jij op het bord: "14 of 3? 3. Eén vergelijking."
-- De andere paren en het eerste rijtje van vier in tweetallen.
+- De andere paren en het eerste rijtje van vier in tweetallen. Help wie twijfelt met een vraag: "Welke twee voorste getallen vergelijk je nu?"
 - De rest alleen. Daarna de twee rijtjes van vier op het wisbordje (moment 3).
 
 ## Zelfstandig werken
@@ -207,7 +207,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, op waarde gesplitst … %, vr
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal de kaartjes 1 tot en met 8 uit B1.5.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 3 en 4 (huiswerk), bijvoorbeeld Thonny. Een mislukte `assert` geeft een `AssertionError`; vóór Python 3.11 ontbreken alleen de dakjes (`^^^^`) onder de regel.

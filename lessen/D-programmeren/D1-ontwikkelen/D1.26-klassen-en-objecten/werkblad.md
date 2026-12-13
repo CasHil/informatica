@@ -175,15 +175,24 @@ Wat zegt deze melding?
 
 ............................................................
 
-## Opdracht 4: schrijf een klasse Rekening
+## Opdracht 4: de klasse Rekening aanpassen en uitbreiden
 
 Op de computer.
 
-**a.** Schrijf een klasse `Rekening`. Een rekening heeft een `eigenaar`, die je meegeeft bij het maken, en een `saldo` dat begint op 0. Schrijf de methode `stort`, die een bedrag bij het saldo optelt. Test met deze regels; er moet `50` op het scherm komen.
+**a.** In de methode `stort` hieronder zit een fout. Voorspel eerst wat dit programma print. Typ het over, voer het uit en vergelijk. Pas `stort` daarna aan, zodat het nieuwe bedrag bij het saldo wordt opgeteld en het programma `50` print.
 
 ```python
+class Rekening:
+    def __init__(self, eigenaar):
+        self.eigenaar = eigenaar
+        self.saldo = 0
+
+    def stort(self, bedrag):
+        self.saldo = bedrag
+
 rekening = Rekening("Sam")
-rekening.stort(50)
+rekening.stort(30)
+rekening.stort(20)
 print(rekening.saldo)
 ```
 

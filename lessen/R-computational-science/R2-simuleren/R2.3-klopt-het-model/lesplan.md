@@ -31,20 +31,20 @@ De doelen komen pas op slide 5: de klas merkt eerst zelf dat je met je ogen niet
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over de afkoelregel, een mondelinge traceervraag | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Toont metingen en twee modellen: welk past beter? | Kiest A of B, bedenkt met een buur één getal |
 | 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:11 | Uitleg: afwijking | 6 en 7 | Afwijking, daarna gemiddelde afwijking met `abs` | Zegt het teken van een afwijking |
-| 0:14 | Controle van begrip | 8 | Wisbordvraag over plus en min | Schrijft een letter op |
+| 0:11 | Uitleg: afwijking | 6 en 7 | Afwijking, controle 1, gemiddelde afwijking met `abs` | Rekent op wisbordje |
+| 0:14 | Controle van begrip | 8 | Wisbordvraag over plus en min (controle 2) | Schrijft een letter op |
 | 0:15 | Voordoen | 9 | Denkt hardop bij de berekening in code | Zegt vanaf klik 6 het verschil voor |
-| 0:20 | Controle van begrip | 10 | Wisbordvraag: rekenen | Schrijft een letter op |
-| 0:22 | Uitleg: afstellen | 11 en 12 | Probeert factoren, toont de zoeklus | Voorspelt hoger of lager |
-| 0:26 | Uitleg: toetsen | 13 en 14 | Stelt af op de eerste metingen, toetst op de rest | Zegt welk getal hij meer vertrouwt |
+| 0:20 | Controle van begrip | 10 | Wisbordvraag: rekenen (controle 3) | Schrijft een letter op |
+| 0:22 | Uitleg: afstellen | 11 en 12 | Probeert factoren, controle 4, toont de zoeklus | Voorspelt, schrijft op |
+| 0:26 | Uitleg: toetsen | 13 en 14 | Stelt af op eerste metingen, toetst op rest, controle 5 | Zegt welk getal hij vertrouwt, schrijft op |
 | 0:29 | Uitleg: een ander glas | 15 | Dezelfde factor bij een glas | Voorspelt of het past |
-| 0:31 | Begeleide inoefening | 16 | Ik doe, wij doen, jij doet: opdracht 1 | Werkblad opdracht 1, wisbordje |
+| 0:31 | Begeleide inoefening | 16 | Ik doe, wij doen, jij doet: opdracht 1 | Werkblad opdracht 1, controle 6 |
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het afstellen en toetsen op slide 11 tot en met 13: 6 minuten, en de klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Sla slide 12 (de zoeklus) en slide 15 (het glas) over; opdracht 4 wordt dan huiswerk. Sla controle 3, controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 (de zoeklus) en slide 15 (het glas) over; opdracht 4 wordt dan huiswerk. Sla controle 5, controle 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -76,9 +76,9 @@ Zeg dan: "Dit is een model van afkoelende thee. Maar klopt het ook? Daar gaat de
 3. "Je hebt nu twaalf getallen per model. Hoe maak je daar één getal van?" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; "optellen" laat je even liggen.
 4. Klik 3: de gemiddelde afwijking. A 6,1, B 5,1. "B past beter. Kon je dat zien?" Nee: je hebt een getal nodig.
 
-**Slide 6 en 7, 3 minuten.** Vraag op slide 6: "Wat is de afwijking van B op minuut 20?" 54,3 min 60,0 is −5,7. Zeg op slide 7: "`abs` haalt het teken weg. Zo meteen zie je waarom."
+**Slide 6 en 7, 3 minuten.** Vraag op slide 6: "Wat is de afwijking van B op minuut 20?" 54,3 min 60,0 is −5,7. Vraag daarna op het wisbordje: "Bij een nieuw meetpunt geeft het model 45 graden en is de meting 48 graden. Wat is de afwijking?" (controle 1). Zeg op slide 7: "`abs` haalt het teken weg. Zo meteen zie je waarom."
 
-**Slide 11, 2 minuten.** Laat vóór klik 2 voorspellen: "Hoger of lager dan 6,1?" Vóór klik 3: "Hoger of lager dan 1,7?" De afwijking daalt en stijgt weer, dus het beste zit ertussen. Klik 5: factor 0,027 geeft 0,6. "Je kiest de factor zo dat het model bij de metingen past. Dat heet afstellen."
+**Slide 11, 2 minuten.** Laat vóór klik 2 voorspellen: "Hoger of lager dan 6,1?" Vóór klik 3: "Hoger of lager dan 1,7?" De afwijking daalt en stijgt weer, dus het beste zit ertussen. Klik 5: factor 0,027 geeft 0,6. "Je kiest de factor zo dat het model bij de metingen past. Dat heet afstellen." Vraag daarna op het wisbordje: "Je doet een nieuwe meting met een thermometer. Is dat afstellen, ja of nee?" (controle 4).
 
 **Slide 12, 2 minuten.** "Welke regel onthoudt de beste tot nu toe?" De `if`. Het is het patroon "kleinste zoeken" uit D1.14.
 
@@ -112,29 +112,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Afwijkingen +3, −3, +3, −3: past het model goed? | C (nee, steeds 3 ernaast) | 1 | Slide 7 nog eens; voorbeeld met +2 en −2 |
-| 2 | 10 | Afwijkingen −2, +1, −1, +4, +2: gemiddelde afwijking? | A (2) | 1 | De som stap voor stap op het bord |
-| 3 | 14 | Wanneer vertrouw je een afgesteld model? | D (ook klein op nieuwe metingen) | 3 | Slide 13: "Welk getal vertrouw je meer, 0,5 of 1,3?" |
-| 4 | 16 | Gemiddelde afwijking van factor 0,030 (opdracht 1b) | 2,2 | 1 en 2 | Opdracht 1 nog eens samen op het bord |
+| 1 | 6 | Model geeft 45 graden, meting is 48 graden. Wat is de afwijking? | −3 | 1 | Schrijf "model min meting" op het bord: 45 min 48 is −3 |
+| 2 | 8 | Afwijkingen +3, −3, +3, −3: past het model goed? | C (nee, steeds 3 ernaast) | 1 | Slide 7 nog eens; voorbeeld met +2 en −2 |
+| 3 | 10 | Afwijkingen −2, +1, −1, +4, +2: gemiddelde afwijking? | A (2) | 1 | De som stap voor stap op het bord |
+| 4 | 11 | Je doet een nieuwe meting met een thermometer. Is dat afstellen, ja of nee? | Nee | 2 | Zeg: afstellen is een instelling in het model kiezen, niet opnieuw meten |
+| 5 | 14 | Wanneer vertrouw je een afgesteld model? | D (ook klein op nieuwe metingen) | 3 | Slide 13: "Welk getal vertrouw je meer, 0,5 of 1,3?" |
+| 6 | 16 | Gemiddelde afwijking van factor 0,030 (opdracht 1b) | 2,2 | 1 en 2 | Opdracht 1 nog eens samen op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A of B: laat plus en min elkaar opheffen. D: haalt er een snelheid bij.
-- Moment 2, B (0,8): rekent met plus en min. C (10): vergeet te delen. D (4): pakt de grootste afwijking.
-- Moment 3, B of C: vertrouwt op metingen die het model al kende. A: "het draait" is niet "het klopt".
-- Moment 4, 0 of een klein getal: rekent met plus en min. 11,2: vergeet te delen. 3,2: pakt de grootste afwijking.
+- Moment 1, +3: draait model en meting om. 3 zonder teken: vergeet dat de afwijking een richting heeft.
+- Moment 2, A of B: laat plus en min elkaar opheffen. D: haalt er een snelheid bij.
+- Moment 3, B (0,8): rekent met plus en min. C (10): vergeet te delen. D (4): pakt de grootste afwijking.
+- Moment 4, ja: verwart nieuwe gegevens verzamelen met een instelling van het model kiezen.
+- Moment 5, B of C: vertrouwt op metingen die het model al kende. A: "het draait" is niet "het klopt".
+- Moment 6, 0 of een klein getal: rekent met plus en min. 11,2: vergeet te delen. 3,2: pakt de grootste afwijking.
 
 **Slide 16, 6 minuten: werkblad opdracht 1.**
 
 1. Ik doe: minuut 10 bij factor 0,025. "74,3 min 72,0 is +2,3. Zonder teken: 2,3."
 2. Wij doen: de rest van factor 0,025 en het gemiddelde. De klas zegt voor: 9,4 gedeeld door 5 is 1,9.
-3. Jij doet: factor 0,030, alleen. Daarna moment 4 op het wisbordje en klik: 2,2.
+3. Jij doet: factor 0,030, alleen. Daarna moment 6 op het wisbordje en klik: 2,2.
 
 Vraag tot slot: "Welk model past beter?" Factor 0,025.
 
 ## Zelfstandig werken
 
-**Slide 17, 9 minuten.** Begin pas als controle 3 en 4 goed gingen; maak anders eerst opdracht 1 samen af.
+**Slide 17, 9 minuten.** Begin pas als controle 5 en 6 goed gingen; maak anders eerst opdracht 1 samen af.
 
 Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdracht 4 of 7a. De eerste twee minuten werkt iedereen alleen.
 
@@ -150,7 +154,7 @@ Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdrach
 
 Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier.
 
-Loop eerst langs wie bij controle 2 of 4 twijfelde en doe met hen opdracht 2a. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij opdracht 4 "Wat is je volgende stap?".
+Loop eerst langs wie bij controle 3 of 6 twijfelde en doe met hen opdracht 2a. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij opdracht 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -181,7 +185,7 @@ Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit e
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Plus en min mogen elkaar opheffen | Moment 1, A of B; moment 2, B | Zeg op slide 6 dat het teken de richting is | Slide 8: "het zit steeds 3 ernaast" | hypothese |
+| Plus en min mogen elkaar opheffen | Moment 2, A of B; moment 3, B | Zeg op slide 6 dat het teken de richting is | Slide 8: "het zit steeds 3 ernaast" | hypothese |
 | Het model dat er het mooist uitziet, past het best | Kiest op het oog op slide 3 | Eerst laten kiezen, dan het getal tonen | Slide 4: 5,1 is minder dan 6,1 | hypothese |
 | Een kleine afwijking bewijst dat het model klopt | Opdracht 3c | Toon op slide 13 de metingen apart | Nieuwe metingen geven 1,3 | hypothese |
 | De beste factor geldt voor elke beker | "0,028 klopt toch gewoon" bij slide 15 | Laat eerst voorspellen | Voor het glas past 0,039 | hypothese |
@@ -190,8 +194,8 @@ Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit e
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Voor opdracht 5 en 7 (thuis): een computer met Python 3.11 of nieuwer (bijvoorbeeld Thonny). De getallen zijn nagerekend met Python 3.15; de code geeft geen foutmeldingen.
+- Voor opdracht 5 en 7 (thuis): een computer met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
 - De metingen zijn niet echt gemeten, maar voor deze les met een programma gemaakt: een afkoelende kop thee met een kleine extra afwijking, afgerond op een halve graad. Het glas koelt in dat programma sneller af. Wil je echte metingen, laat leerlingen dan thuis opdracht 7b doen.
-- Het model is de afkoelwet van Newton in stapjes van één minuut. De component `Afkoeling` (slide 3, 4, 11, 13 en 15) rekent met hetzelfde model.
+- Het model is de afkoelwet van Newton in stapjes van één minuut. De grafieken op slide 3, 4, 11, 13 en 15 rekenen met hetzelfde model.

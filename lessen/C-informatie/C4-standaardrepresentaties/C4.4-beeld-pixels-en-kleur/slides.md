@@ -97,7 +97,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Ze volgen bewust na het ontdekken: de leerlingen hebben pixel en breedte dan zelf gevonden.
+DOELEN (0:11 tot 0:12). Ze volgen na het ontdekken: de leerlingen hebben pixel en breedte dan zelf gevonden.
 Waarom dit ertoe doet: elk plaatje, elke foto en elk scherm is uiteindelijk een rij getallen. Wie dat weet, snapt waarom een foto van je telefoon zoveel ruimte kost, en waarom je scherm kleuren kan mengen.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we op slide 7 en in het exit-ticket, doel 2 op slide 9 en 12, doel 3 op slide 15, 16 en in het exit-ticket.
@@ -132,7 +132,7 @@ UITLEG stap 2 (0:13 tot 0:16). Eén nieuw idee: het aantal bits per pixel bepaal
 Klik 1: 1 bit, 2 tinten: licht en donker, zoals het gezichtje. Klik 2: 2 bits, 4 tinten: je ziet ringen. Klik 3: 3 bits, 8 tinten. Klik 4: 4 bits, 16 tinten: bijna glad. Klik 5: 8 bits, 256 tinten: je ziet geen stappen meer.
 Hardop denken bij klik 2: "Twee bits geven twee tot de macht twee is vier codes. Dus vier tinten. De bol heeft meer tinten nodig dan er zijn, dus de computer rondt af: ringen."
 Waarop de klas let: de ringen in de bol. Na klik 5 verklaart een leerling waarom meer bits de trap fijner maken.
-Bewust niet: kleuren in plaats van tinten. Dat is de volgende stap. Ook niet: kleurenpaletten (vwo, opdracht 6).
+Niet in deze les: kleuren in plaats van tinten. Dat is de volgende stap. Ook niet: kleurenpaletten (vwo, opdracht 6).
 -->
 
 ---
@@ -165,7 +165,7 @@ Veel leerlingen zeggen bruin, want zo werkt verf. Licht werkt andersom: hoe meer
 Klik 1: rood licht. Klik 2: groen erbij: waar ze overlappen is het geel. Klik 3: ook blauw: cyaan (groen en blauw), magenta (rood en blauw), in het midden wit. Klik 4: de namen. Geen licht is zwart.
 Hardop denken: "Eén lampje per kleur. Hoe sterker het lampje, hoe meer van die kleur. Alle drie vol aan geeft wit, alle drie uit geeft zwart."
 Waarop de klas let: waar de lichtvlakken over elkaar vallen. Na klik 4 verklaart een leerling waarom rood en groen samen geel geven.
-Bewust niet: waarom je oog juist drie soorten heeft, en mengen met verf.
+Niet in deze les: waarom je oog juist drie soorten heeft, en mengen met verf.
 -->
 
 ---
@@ -214,6 +214,7 @@ Klik 0: 4 bij 4, je ziet niets. Klik 1: 8 bij 8, dit is precies het gezichtje va
 Elke keer verdubbelen breedte en hoogte, dus het aantal pixels wordt vier keer zo groot. Zeg dit hardop, het komt terug in het rekenvoorbeeld.
 Waarop de klas let: hoe het gezichtje scherper wordt en hoeveel kleuren het houdt. Een leerling verklaart waarom 16 bij 16 vier keer zoveel pixels heeft als 8 bij 8.
 Let op: meer pixels is niet meer kleuren. Het gezichtje blijft twee kleuren. De resolutie en de kleurdiepte zijn twee aparte keuzes.
+CONTROLE 4 op het wisbordje: "Krijg je door een hogere resolutie ook meer kleuren, ja of nee?" (Nee: resolutie is het aantal pixels; het aantal kleuren hangt af van de kleurdiepte.) Wie ja schrijft, vraag ik: "Hoeveel kleuren heeft het gezichtje van 64 bij 64?"
 -->
 
 ---
@@ -243,7 +244,7 @@ Drie bytes per pixel. Schrijf de letter op je wisbordje.
 <Keuze :opties="['1 500', '15 000', '150 000', '5 150']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: 100 keer 50 is 5000 pixels, keer 3 is 15 000 bytes.
+CONTROLE 5 (0:29 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: 100 keer 50 is 5000 pixels, keer 3 is 15 000 bytes.
 Wie 1 500 kiest, heeft een nul te weinig (bijvoorbeeld 100 keer 15 in plaats van 100 keer 150). Wie 150 000 kiest, heeft een nul te veel. Wie 5 150 kiest, telt breedte en hoogte op in plaats van te vermenigvuldigen, en vergeet de bytes.
 Minder dan 80% goed: terug naar slide 14. De klas zegt de drie vragen mee en rekent samen 20 bij 10 uit.
 -->
@@ -265,7 +266,7 @@ clicks: 1
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:34). Werkblad opdracht 2.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:34). Werkblad opdracht 2.
 2a (ik doe): "Zwart-wit is één bit per pixel. 640 keer 480 is 307 200 pixels, dus 307 200 bits. Een byte is acht bits, dus gedeeld door 8: 38 400 bytes." 2b (wij doen, in tweetallen): 10 keer 10 is 100 pixels, keer 3 is 300 bytes. 2c (jij doet): alleen, wisbordje omhoog, dan klikken: 20 keer 10 is 200 pixels, keer 3 is 600 bytes.
 Wie 60 schrijft, vergeet de bytes per pixel of deelt door 10. Wie 200 schrijft, vergeet de bytes per pixel. Wie 30 schrijft, telt 20 plus 10.
 Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a.
@@ -284,7 +285,8 @@ VERBREDING (0:34 tot 0:36). Tot nu toe was een plaatje een raster van pixels (bi
 Klik 1 tot en met 4: ×2, ×4, ×8, ×16. Links rekent de computer de cirkel en de lijn opnieuw uit, dus de rand blijft scherp. Rechts zie je steeds minder pixels, elk een groot blok: er komt niets bij wat er niet was. Een leerling verklaart dat verschil.
 Bestandsgrootte: links ongeveer 250 bytes tekst, rechts 3 072 bytes voor 32 × 32 pixels (32 × 32 × 3). Vraag: "Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed wordt, en wat links?" Rechts 100 keer zo groot, links gelijk.
 Klik 4 laat zien wanneer je wat kiest: logo en tekening vector, foto bitmap. Een foto heeft geen vormen om te beschrijven.
-Bewust niet: SVG zelf schrijven, bestandsformaten (JPEG, PNG), Bézierkrommen.
+CONTROLE 7 op het wisbordje: "Is een vakantiefoto meestal een vector, ja of nee?" (Nee: een foto is een bitmap van pixels.) Wie ja schrijft, vraag ik: "Welke losse vormen zie je in een foto van een strand?"
+Niet in deze les: SVG zelf schrijven, bestandsformaten (JPEG, PNG), Bézierkrommen.
 Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 -->
 
@@ -306,9 +308,9 @@ Klaar? Havo opdracht 7, vwo opdracht 6.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 6 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, is huiswerk) en klaar (havo opdracht 7, vwo opdracht 6).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 4a.
+Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 4a.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: bits en bytes door elkaar halen, de bytes per pixel vergeten, en breedte en hoogte optellen in plaats van vermenigvuldigen.
 -->
 

@@ -31,7 +31,7 @@ De doelen komen pas op slide 7: de klas ontdekt eerst zelf dat elk apparaat iets
 | 0:00 | Voorkennis activeren | 2 en 3 | Wisbordvraag over `while True`, daarna het overzicht van het thema | Schrijft een letter op |
 | 0:04 | Ontdekken | 4 tot 6 | Schuifdeurvraag, twee kolommen op het bord, de keten klik voor klik | Schrijft per apparaat op wat het merkt en doet |
 | 0:11 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
-| 0:12 | Uitleg: drie namen | 8 tot 10 | De thermostaat, twee wisbordvragen | Schrijft op |
+| 0:12 | Uitleg: drie namen | 8 tot 10 | De thermostaat, drie wisbordvragen | Schrijft op |
 | 0:17 | Uitleg: de micro:bit | 11 en 12 | Sensoren en actuatoren op het bordje, een wisbordvraag | Voorspelt, schrijft op |
 | 0:22 | Voordoen | 13 en 14 | Denkt hardop bij het knopprogramma, bedient de simulatie | Voorspelt wat het display doet |
 | 0:28 | Begeleide inoefening | 15 en 16 | Wisbordvraag, daarna opdracht 1 samen opstarten | Schrijft opdracht 1 in tweetallen |
@@ -105,9 +105,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Een rookmelder piept. Wat is de actuator? | A (de zoemer) | 1 | Slide 8 nog eens, klik voor klik |
 | 2 | 10 | Welke is een sensor? | C (de knop van een lift) | 1 | Vraag per optie: "Merkt het iets of doet het iets?" |
-| 3 | 12 | Je wilt een ventilator laten draaien. Wat heb je nodig? | B (pinnen, via een driverbordje) | 2 | Slide 11 nog eens, klik 3 |
-| 4 | 15 | A en B tegelijk ingedrukt: wat zie je? | A (een blij gezicht) | 3 | Op het bord: B in en A los, daarna allebei |
-| 5 | 16 | Laat je buur zien dat knop A een blij gezicht geeft | Het programma werkt | 3 | Zoek samen de fout (zie hieronder) |
+| 3 | 10 | Mondeling: is de zoemer van een rookmelder de microcontroller, ja of nee? | Nee | 1 | "De zoemer doet iets (actuator); de chip ertussenin beslist (microcontroller)" |
+| 4 | 12 | Je wilt een ventilator laten draaien. Wat heb je nodig? | B (pinnen, via een driverbordje) | 2 | Slide 11 nog eens, klik 3 |
+| 5 | 15 | A en B tegelijk ingedrukt: wat zie je? | A (een blij gezicht) | 3 | Op het bord: B in en A los, daarna allebei |
+| 6 | 16 | Laat je buur zien dat knop A een blij gezicht geeft | Het programma werkt | 3 | Zoek samen de fout (zie hieronder) |
 
 Wat een fout antwoord betekent:
 
@@ -115,35 +116,36 @@ Wat een fout antwoord betekent:
 - Moment 1, C: voelen en doen lopen door elkaar. Vraag: "Maakt de sensor geluid?"
 - Moment 1, D: de leerling wijst de microcontroller aan. Die beslist, maar doet niets in de wereld.
 - Moment 2, A, B of D: de leerling wijst een actuator aan.
-- Moment 3, A: de leerling denkt dat de micro:bit zelf een motor heeft.
-- Moment 3, C: invoer en uitvoer lopen door elkaar.
-- Moment 4, B: de leerling leest van onder naar boven. C: de leerling denkt dat de computer niet kiest; een `if`-`elif`-`else` kiest altijd één tak.
-- Moment 5, het programma doet niets of altijd hetzelfde: meestal ontbreekt `()` achter `is_pressed`, een dubbele punt of de inspringing. Lees de foutmelding of het display samen.
+- Moment 3, Ja: de leerling haalt de microcontroller en de actuator door elkaar. De microcontroller beslist; de zoemer voert uit.
+- Moment 4, A: de leerling denkt dat de micro:bit zelf een motor heeft.
+- Moment 4, C: invoer en uitvoer lopen door elkaar.
+- Moment 5, B: de leerling leest van onder naar boven. C: de leerling denkt dat de computer niet kiest; een `if`-`elif`-`else` kiest altijd één tak.
+- Moment 6, het programma doet niets of altijd hetzelfde: meestal ontbreekt `()` achter `is_pressed`, een dubbele punt of de inspringing. Lees de foutmelding of het display samen.
 
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
 1. Jij doet het voor: open de editor. Op de micro:bit: python.microbit.org, verbinden, "Send to micro:bit" (nakijken). In de simulatie: Thonny met `start.py` en `sim_microbit.py` in dezelfde map.
-2. Eén tweetal doet stap 3 en 4 hardop voor; de klas leest mee.
-3. Alle tweetallen maken opdracht 1. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na vijf minuten wisselen ze.
-4. Moment 5: loop langs en tel hoeveel tweetallen een werkend programma hebben.
+2. Samen met de klas vul je de eerste twee rijen van de tabel in (1a). Vraag bij aarzeling: "Welke voorwaarde bekijkt de computer als eerste?" Eén tweetal doet stap 3 en 4 van de editor hardop voor; de klas leest mee.
+3. Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na vijf minuten wisselen ze.
+4. Moment 6: loop langs en tel hoeveel tweetallen een werkend programma hebben.
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten.
+**Slide 17, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten.
 
-Iedereen maakt opdracht 2 en 3; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2 is op papier, opdracht 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, maakt opdracht 3b. Opdracht 6 is huiswerk, samen met wat niet af is.
+Iedereen maakt opdracht 2 en 3; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, maakt opdracht 3b. Opdracht 6 is huiswerk, samen met wat niet af is.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Knop A en B | 5 | samen | samen |
-| 2 | vastzetting | Voorspellen wat het display toont | 3 | in de les | in de les |
-| 3a | vastzetting | Eigen programma, vier knopcombinaties testen | 5 | in de les | in de les |
+| 1 | vastzetting | Voorspellen en testen: knop A en B | 5 | samen | samen |
+| 2 | vastzetting | Onderzoeken en herstellen: zonder `else` | 3 | in de les | in de les |
+| 3a | vastzetting | Programma aanpassen en testen (`YES` en `NO`) | 5 | in de les | in de les |
 | 3b | synthese | Eigen gezicht met `set_pixel` | extra | wie klaar is | wie klaar is |
 | 4 | verdieping | Drie apparaten: sensor, besluit, actuator | 3 | in de les | huiswerk |
 | 5 | verdieping | `is_pressed` en `was_pressed` | 3 | overslaan | in de les |
 | 6 | synthese | Zelf een slim apparaat bedenken | 15 | huiswerk | huiswerk |
 
-Lukt het een tweetal na 3 minuten nog niet om de micro:bit te laten draaien, laat het dan in de simulatie werken. Ga eerst naar de tweetallen die bij moment 5 aarzelden; zij beginnen met jou aan opdracht 2. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
+Lukt het een tweetal na 3 minuten nog niet om de micro:bit te laten draaien, laat het dan in de simulatie werken. Ga eerst naar de tweetallen die bij moment 6 aarzelden; zij beginnen met jou aan opdracht 2. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
@@ -176,14 +178,14 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 | --- | --- | --- | --- | --- |
 | Een sensor is de oorzaak (de rook) of het hele apparaat | Moment 1, B | Noem op slide 8 steeds het onderdeel | "Welk onderdeel merkt het?" | hypothese |
 | Een knop is geen sensor | Aarzeling bij moment 2 | Zet de knop tussen echte actuatoren | De knop maakt van jouw druk een signaal | hypothese |
-| De micro:bit kan zelf een motor aandrijven | Moment 3, A | Slide 11, klik 3: de pinnen apart | Een motor gaat via de pinnen en een driverbordje | hypothese |
+| De micro:bit kan zelf een motor aandrijven | Moment 4, A | Slide 11, klik 3: de pinnen apart | Een motor gaat via de pinnen en een driverbordje | hypothese |
 | `is_pressed` zonder `()` werkt ook | Het display is altijd blij | De code van opdracht 1 laat `()` zien | Zonder haakjes roep je niets aan; de voorwaarde is altijd waar | hypothese |
-| Het display wordt vanzelf leeg | Opdracht 2b fout | Opdracht 2b: eerst zonder `else` voorspellen | Een lampje blijft aan tot het programma iets anders zegt | hypothese |
+| Het display wordt vanzelf leeg | Opdracht 2a fout | Opdracht 2a: eerst zonder `else` voorspellen | Een lampje blijft aan tot het programma iets anders zegt | hypothese |
 | De computer kijkt één keer en weet het dan | Programma zonder `while True` | Slide 5, klik 4: de pijl terug | De lus is het kijken | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Eén micro:bit met USB-kabel per tweetal. Test vooraf een kwartier met een echte micro:bit en de editor van de school.
 - [start.py](materiaal/start.py) en [sim_microbit.py](materiaal/sim_microbit.py) op het gedeelde station, zodat elk tweetal ook zonder micro:bit kan werken (zie hieronder).
@@ -200,7 +202,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 De simulatie heeft dezelfde namen als de echte micro:bit, zodat elke les ook zonder hardware kan.
 
-1. **Python-module `sim_microbit.py`** (in `materiaal/`). Leerlingen zetten `start.py` bovenaan hun programma:
+1. **Python-module `sim_microbit.py`**. Leerlingen zetten `start.py` bovenaan hun programma:
 
    ```python
    try:
@@ -223,6 +225,4 @@ De simulatie heeft dezelfde namen als de echte micro:bit, zodat elke les ook zon
    - `display.show` en `display.scroll` kosten in de simulatie geen tijd; op de micro:bit scrolt een tekst langzaam.
    - Alleen in de simulatie bestaan `sim`, `sim.wereld`, `sim.stop_na`, `sim.stil`, `sim.echte_tijd`, `sim.zet_wereld` en `button_a.script`. Zet ze achter `except ImportError`, anders breekt het programma op de micro:bit.
 
-2. **Vue-onderdeel `MicrobitSim`** (in `components/`) laat de klas op het scherm zien wat een programma doet. Het programma staat in de slide als JavaScript-functie van de invoer (`a`, `b`, `temperatuur`, `licht`, `pin0`) naar de uitvoer (`leds`, `pin1`, `zoemer`, `tekst`). M1.2 en M1.3 laden het uit deze map.
-
-De Python in deze les is uitgevoerd met de simulatie en `start.py` (Python 3.11+). Er staan geen foutmeldingen in, dus oudere versies maken geen verschil.
+2. **De simulatie in de dia's** (zoals op slide 14) laat de klas op het scherm zien wat een programma doet: je bedient een knop of schuifregelaar en ziet meteen wat de lampjes, pinnen of zoemer doen.

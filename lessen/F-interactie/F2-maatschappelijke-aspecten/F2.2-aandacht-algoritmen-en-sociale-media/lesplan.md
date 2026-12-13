@@ -77,6 +77,8 @@ Zeg bij slide 4 letterlijk: "Dit model neemt aan dat ophef iedereen langer vasth
 
 **Slides 13 en 14, 5 minuten.** Een filterbubbel is een claim: je kunt hem toetsen. Laat op slide 13 de klas een meting noemen. Slide 14 geeft onderzoek dat ervoor en ertegen pleit, even zwaar; zeg niet wie gelijk heeft.
 
+**Slide 10, 1 minuut.** De app is gratis, maar adverteerders betalen voor je aandacht. Sluit af met een wisbordvraag (moment 2): "Een app is gratis te downloaden. Heeft die app dan geen verdienmodel, ja of nee?" (nee: de app verdient aan advertenties).
+
 ## Voordoen (hardop denken)
 
 **Slide 11, 3 minuten.** Wat levert tien minuten langer kijken op? Rekenvoorbeeld: elke halve minuut een advertentie, 0,2 cent per advertentie. De klas zegt vóór elke klik het getal.
@@ -106,25 +108,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Je kijkt kort naar een bericht. Wat doet de feed? | B (laat er minder van zien) | 1 | Loop de lus van slide 8 door met een getal erbij |
-| 2 | 12 | Vijf minuten langer: wat verdient de app extra? | C (2 cent) | 1 | Nog een som: 3 minuten (6 advertenties, 1,2 cent) |
-| 3 | 15 | Welke zin kun je met onderzoek toetsen? | B (minder verschillende onderwerpen) | 2 | Sorteer twee zinnen: één te meten, één mening |
-| 4 | 17 | Standpunt: J, V of N | geen goed antwoord; tel | 3 | Kiest iedereen hetzelfde, verdedig dan de andere kant |
-| 5 | 18 | Welk argument pleit tegen optimaliseren op kijktijd? | D (jongeren overzien de gevolgen minder goed) | 3 | Sorteer samen kaart V1 en T1 |
+| 2 | 10 | Een app is gratis. Heeft die dan geen verdienmodel, ja of nee? | Nee (verdient aan advertenties) | 1 | Vergelijk met een gratis krant vol advertenties |
+| 3 | 12 | Vijf minuten langer: wat verdient de app extra? | C (2 cent) | 1 | Nog een som: 3 minuten (6 advertenties, 1,2 cent) |
+| 4 | 15 | Welke zin kun je met onderzoek toetsen? | B (minder verschillende onderwerpen) | 2 | Sorteer twee zinnen: één te meten, één mening |
+| 5 | 17 | Standpunt: J, V of N | geen goed antwoord; tel | 3 | Kiest iedereen hetzelfde, verdedig dan de andere kant |
+| 6 | 18 | Welk argument pleit tegen optimaliseren op kijktijd? | D (jongeren overzien de gevolgen minder goed) | 3 | Sorteer samen kaart V1 en T1 |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, C: draait de lus om. D: denkt aan het andere doel van slide 5. A: denkt dat het bericht wordt gewist.
-- Moment 2, A (1 cent): rekent 5 advertenties. B (10 cent): rekent 1 cent per advertentie. D (20 cent): rekent 100 advertenties.
-- Moment 3, C ("gevaarlijk"): zegt niet voor wie en hoe je dat meet. A of D: een mening of een norm.
-- Moment 5, A, B of C: argumenten ervoor. Vraag: "Wat zou de andere kant antwoorden?"
+- Moment 2, ja: denkt dat "gratis voor de gebruiker" betekent dat niemand betaalt. Vraag: "Wie betaalt dan voor de app?"
+- Moment 3, A (1 cent): rekent 5 advertenties. B (10 cent): rekent 1 cent per advertentie. D (20 cent): rekent 100 advertenties.
+- Moment 4, C ("gevaarlijk"): zegt niet voor wie en hoe je dat meet. A of D: een mening of een norm.
+- Moment 6, A, B of C: argumenten ervoor. Vraag: "Wat zou de andere kant antwoorden?"
 
-**Slide 17: de ethische vraag.** "Mag een app standaard je kijktijd optimaliseren?" Er is geen goed antwoord, en je zegt niet wat jij vindt. Je beoordeelt alleen de reden en of de leerling het sterkste argument van de andere kant kent.
+**Slide 17 en 18: samen oefenen.** "Mag een app standaard je kijktijd optimaliseren?" Er is geen goed antwoord, en je zegt niet wat jij vindt. Je beoordeelt alleen de reden en of de leerling het sterkste argument van de andere kant kent. Oefen na moment 6 samen één keer met kaart V1 en T1 op het bord; geef geen kant maar vraag: "Wat zou de andere kant hierop antwoorden?"
 
 Wat de wet zegt, noem je als feit en niet als antwoord. De Digital Services Act eist van de grootste platforms dat ze ook een feed aanbieden die niet op je profiel gebaseerd is (art. 38). Een keuze aanbieden is iets anders dan een standaard kiezen.
 
 ## Zelfstandig werken
 
-**Slide 19, 9 minuten.** Begin pas als moment 5 goed ging. Zo niet, sorteer dan eerst kaart V1 en T1 klassikaal en kort de tijd in. Er is geen computer nodig.
+**Slide 19, 9 minuten.** Begin pas als moment 6 goed ging. Zo niet, sorteer dan eerst kaart V1 en T1 klassikaal en kort de tijd in. Er is geen computer nodig.
 
 De slide zegt het al: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 2 en 4. De eerste twee minuten werkt iedereen alleen.
 
@@ -146,7 +150,7 @@ Het huiswerk kost ongeveer 4 minuten. Vraag bij elk standpunt: "Wat is het sterk
 2. Is een filterbubbel een feit? Hoe toets je dat? (doel 2)
 3. Wat is je standpunt nu, met een argument ervoor en ertegen? (doel 3)
 
-Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt dan bij moment 4 mag allebei. Na de les: vraag 1 lus en verdienmodel … %. Vraag 2 claim met meting … %, "een feit" … %. Vraag 3 met tegenargument … %. Heeft minder dan 80% vraag 2 goed, begin F3.1 dan met twee zinnen die de klas sorteert: één te meten, één mening.
+Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt dan bij moment 5 mag allebei. Na de les: vraag 1 lus en verdienmodel … %. Vraag 2 claim met meting … %, "een feit" … %. Vraag 3 met tegenargument … %. Heeft minder dan 80% vraag 2 goed, begin F3.1 dan met twee zinnen die de klas sorteert: één te meten, één mening.
 
 **Slide 21.** Vooruitblik: de app weet wat je kijkt, omdat hij het meet. Wat bedrijven nog meer van je weten, komt in F3.
 
@@ -162,7 +166,7 @@ Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Sturen op één getal | optimaliseren | Eén getal moet omhoog, de rest volgt | Optimaliseren op kijktijd | Weten wat je leuk vindt |
-| Waaraan de app verdient | verdienmodel | Hoe een app geld verdient | Adverteerders betalen per advertentie | De prijs van een abonnement |
+| Waaraan de app verdient | verdienmodel | Hoe een app geld verdient | Adverteerders betalen per advertentie | "Gratis, dus de app verdient niets" |
 | Een toetsbare bewering | claim | Een bewering die je met een meting kunt toetsen | "Wie veel scrolt, ziet minder onderwerpen" | "Een app hoort je niet te sturen" |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
@@ -177,10 +181,10 @@ Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) met de argumentkaarten (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met de argumentkaarten (één per leerling).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 4 en 5 gebruiken `<Feed>`. Bedien het in het venster dat de klas ziet, niet in de presentatorweergave. Zet na een sprong het doel eerst weer op de juiste knop.
-- Het model staat in `components/feedModel.js`: acht rondes, zes onderwerpen, vaste getallen. Het is geen model van een echt platform. Ook de bedragen in de som zijn rekenvoorbeelden. Er komen geen echte personen of platformnamen in de les.
+- Slide 4 en 5 tonen de interactieve feedsimulatie. Bedien die in het venster dat de klas ziet, niet in de presentatorweergave. Spring je direct naar slide 4 of 5, kies dan bovenaan eerst het juiste doel.
+- De simulatie gebruikt een eenvoudig model: acht rondes, zes onderwerpen, vaste getallen. Het is geen model van een echt platform. Ook de bedragen in de som zijn rekenvoorbeelden. Er komen geen echte personen of platformnamen in de les.
 - Echte platforms gebruiken meer signalen dan kijktijd (likes, delen, wie je volgt), en niet elke app verdient aan advertenties. Zeg dat als een leerling het inbrengt.
 - Bronnen (geraadpleegd 6 december 2026, nog niet in een primaire bron nagelopen; kijk ze na voordat je ze noemt):
   - Het woord filterbubbel komt van Eli Pariser (2011).

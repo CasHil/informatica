@@ -82,7 +82,7 @@ Veelgemaakte fouten: de plus niet vervangen door een 1, of de laatste 1 niet wis
 
 ## Opdracht 7
 
-**a.** `band na afloop: 11111__ na 8 stappen`. Dat klopt met opdracht 1. De twee lege vakjes (`_`) aan het eind zijn de gewiste 1 en het vakje dat erbij kwam toen de kop voorbij de band liep.
+**a.** Verwacht: `11111` na 8 stappen (opdracht 1). Uitvoer: `band na afloop: 11111__ na 8 stappen`. De twee lege vakjes (`_`) aan het eind zijn de gewiste 1 en het vakje dat erbij kwam toen de kop voorbij de band liep.
 
 **b.** 2 + 3: `band na afloop: 11111__ na 8 stappen`.
 

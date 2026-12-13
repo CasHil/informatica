@@ -91,7 +91,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11). Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: wie een algoritme kiest voor veel gegevens, kijkt eerst naar de groei. Een snellere computer of een slimme truc helpt veel minder dan een algoritme met een rustiger groei.
-Controle: doel 1 bij controle 1 en het exit-ticket, doel 2 bij controle 2, controle 4 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
+Controle: doel 1 bij controle 1, 2, 3 en het exit-ticket, doel 2 bij controle 4, controle 6 en het exit-ticket, doel 3 bij controle 5 en het exit-ticket.
 -->
 
 ---
@@ -117,6 +117,7 @@ Verband met merge sort (B1.6): de rij wordt in log₂ n lagen samengevoegd, en e
 Het getal blijft klein: een miljard halveren duurt maar dertig keer. Daarom groeit n log₂ n maar een beetje sneller dan n.
 Ik zeg waarop de klas let: hoe klein het getal blijft. Een leerling verklaart waarom een miljard maar dertig keer halveert.
 Wat er niet bij komt: logaritmes met andere grondtallen en het rekenen met log (vwo: werkblad opdracht 5).
+CONTROLE 1 (wisbordje, doel 1): "Is log₂ 16 gelijk aan 8, ja of nee?" Goed: nee, het is 4 (16, 8, 4, 2, 1). Wie ja zegt, deelt door 2 in plaats van te halveren. Onder de 80% halveer ik 16 samen op het bord.
 -->
 
 ---
@@ -134,6 +135,7 @@ Koppel aan de algoritmen: binair zoeken is log₂ n, lineair zoeken is n, merge 
 Alles tot en met n³ is polynomiaal (G1.1); 2ⁿ is exponentieel. Er bestaat nog een snellere groei dan 2ⁿ; die zien we in G1.3.
 Een leerling verklaart waarom de balk van 2ⁿ niet meer op de pagina past.
 Verbinding: elke groeiklasse koppel ik aan een algoritme dat ze kennen.
+CONTROLE 2 (wisbordje, doel 1): "Mijn programma duurt 0,4 seconden. Is dat een groeiklasse, ja of nee?" Goed: nee, een groeiklasse zegt hoe het werk groeit als n groter wordt, niet hoe lang één run duurt.
 -->
 
 ---
@@ -145,7 +147,7 @@ clicks: 1
 <Keuze :opties="['n, n², log₂ n, 2ⁿ', 'n², n, 2ⁿ, log₂ n', 'log₂ n, n, n², 2ⁿ', 'n, log₂ n, 2ⁿ, n²']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 3 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: C. log₂ n is de langzaamste groei, 2ⁿ de snelste.
 A: de leerling zet n² vóór log₂ n. Ik wijs naar de ladder: de balk van log₂ n blijft het kortst. B: de leerling zet 2ⁿ en log₂ n op de verkeerde plek, vaak omdat "log" onbekend voelt. D: de leerling zet 2ⁿ vóór n²: bij n = 4 zijn ze gelijk (16), maar bij n = 100 niet.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en vraag ik per klasse: "Hoeveel cijfers heeft het getal bij n = 1000?"
@@ -186,7 +188,7 @@ clicks: 1
 <Keuze :opties="['100', '10 000', '1 000 000', '1000']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). Doel 2. De klas gebruikt de wisbordjes.
+CONTROLE 4 (0:22 tot 0:23). Doel 2. De klas gebruikt de wisbordjes.
 Goed: B. 10 000 × 10 000 × 10 000 = 10¹². Controle: derdemachtswortel van 10¹² is 10 000.
 A: de leerling deelt 10¹² door 10¹⁰ of rekent verkeerd. C: de leerling gebruikt de wortel (n²) in plaats van de derdemachtswortel. D: het antwoord bij 10⁹ stappen, de leerling past het niet aan.
 Heeft minder dan 80% het goed, dan doe ik het nog een keer op het bord: eerst n³ = 10⁹ geeft 1000. Nu zijn er 1000 keer zoveel stappen, dus n wordt 10 keer zoveel, want 10 × 10 × 10 = 1000.
@@ -215,6 +217,7 @@ UITLEG stap 2 (0:23 tot 0:25). Dezelfde vraag, maar nu met 10¹² stappen in een
 n: 1000 keer zoveel. n log n: ruim 700 keer zoveel. n²: 32 keer (31,6). n³: 10 keer. 2ⁿ: van 29 naar 39, dus 10 erbij.
 Ik zeg waarop de klas let: hoeveel groter n wordt. Hoe rustiger de groei, hoe meer een snellere computer oplevert. Een leerling verklaart waarom 2ⁿ er maar 10 bij krijgt. Bij 2ⁿ levert een computer die 1000 keer sneller is maar 10 erbij op, zoals in G1.1.
 Wat er niet bij komt: een formule voor de winst (vwo, werkblad opdracht 5).
+Toepassing op het wisbordje: "Een computer is 100 keer sneller. Hoeveel keer zo groot wordt n bij n²?" Goed: 10 keer, want √100 = 10.
 -->
 
 ---
@@ -244,7 +247,7 @@ P doet 50 · n² stappen. Q doet 2000 · n stappen.
 <Keuze :opties="['n = 20', 'n = 25', 'n = 400', 'n = 40']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 3. De klas gebruikt de wisbordjes. Rekenen: 50 · n² = 2000 · n geeft n = 2000 / 50 = 40. Controle: 50 · 1600 = 80 000 en 2000 · 40 = 80 000.
+CONTROLE 5 (0:28 tot 0:29). Doel 3. De klas gebruikt de wisbordjes. Rekenen: 50 · n² = 2000 · n geeft n = 2000 / 50 = 40. Controle: 50 · 1600 = 80 000 en 2000 · 40 = 80 000.
 Goed: D. Voor n > 40 is Q beter, voor n < 40 is P beter.
 A: de leerling deelt 2000 door 100 of rekent 50 / 2000. B: de leerling deelt 50 door 2. C: een nul te veel, bijvoorbeeld 2000 / 5.
 Heeft minder dan 80% het goed, dan vullen we samen de rij n = 10, 40, 100 in voor beide algoritmen en tellen we de stappen. Daarna maken ze opdracht 4a op papier.
@@ -263,9 +266,9 @@ Opdracht 1: het grootste n. Schrijf je antwoord op en laat het zien.
 - **c.** 2ⁿ stappen, hoogstens 10¹²
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 1. 1a doe ik voor, 1b doen we samen, 1c doet iedereen alleen. Antwoorden: 1000; 100 000; 39.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Werkblad opdracht 1. 1a doe ik voor, 1b doen we samen, 1c doet iedereen alleen. Antwoorden: 1000; 100 000; 39.
 Ik doe 1a: "n² is een miljoen, dus n is de wortel: 1000."
-Wij doen 1b: "n² is 10¹⁰: de wortel van 10¹⁰ is 10⁵, dus 100 000." Daarna schrijft iedereen het antwoord op 1c op het wisbordje en houdt het op mijn teken omhoog: 2ⁿ met 10¹² stappen. 2⁴⁰ = 1 099 511 627 776 is net te veel, dus 39. Goed: 39.
+Wij doen 1b op het wisbordje; ik help met een vraag ("Welk getal keer zichzelf is 10¹⁰?") en zeg pas daarna: "100 000." Daarna schrijft iedereen het antwoord op 1c op het wisbordje en houdt het op mijn teken omhoog: 2ⁿ met 10¹² stappen. 2⁴⁰ = 1 099 511 627 776 is net te veel, dus 39. Goed: 39.
 Wie 40 zegt, neemt 2⁴⁰ als "ongeveer 10¹²", maar dat ligt net erboven. Wie 12 of 100 zegt, deelt of neemt de macht van 10. Wie 10⁶ zegt, gebruikt n² in plaats van 2ⁿ.
 Heeft minder dan 80% het goed, dan doen we opdracht 1c nog een keer, nu met de verdubbelrij 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰. Het zelfstandig werken wordt dan korter (alleen opdracht 2).
 -->
@@ -290,7 +293,7 @@ Klaar? Havo 3c, vwo 5d. De rest maak je thuis.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46, 12 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+ZELFSTANDIG WERKEN (0:34 tot 0:46, 12 minuten). Begin pas als controle 5 en 6 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag. Ik loop eerst langs de leerlingen die bij controle 5 of 6 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk is de rest: havo opdracht 3c, 3d, 4c en 6; vwo opdracht 4c, 5d tot en met 5f en 6. Voor opdracht 6 is een computer nodig.
 -->
 

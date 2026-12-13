@@ -64,7 +64,7 @@ Tweede vraag, mondeling (B1.2): "Je zoekt een getal dat niet in een lijst van 50
 | 2 | 11 | Declaratief: jij zegt wat, de taal bedenkt hoe | Geen SQL of andere declaratieve talen |
 | 3 | 13 | Een paradigma is een manier van denken; er zijn er meer dan twee | Geen uitleg van functioneel, objectgeoriënteerd en logisch: die krijgen elk een eigen les |
 
-`min`, `max`, `sum` en `sorted` zijn nieuw; D1.14 liet ze bewust weg. Zeg bij elk in één zin wat het doet voordat je er een vraag over stelt.
+`min`, `max`, `sum` en `sorted` zijn nieuw; in D1.14 komen ze nog niet voor. Zeg bij elk in één zin wat het doet voordat je er een vraag over stelt.
 
 **Slide 4, 3 minuten.** Tweetallen schrijven de stappen voor een domme robot die de laagste van zes prijzen zoekt (14, 9, 21, 6, 17, 11). De robot ziet één prijs tegelijk en kan één getal onthouden. Daarna wisselen tweetallen van papier en voeren de stappen van de ander uit op een nieuwe rij (8, 3, 12, 5, 9, 4; goed: 3).
 
@@ -78,7 +78,7 @@ Zo merken ze dat precies zeggen hoe moeilijk is: een onduidelijke stap loopt vas
 
 **Slide 11, 3 minuten.** Laat voorspellen wat `min(prijzen)` geeft en laat dan zien dat dezelfde lus als op slide 9 erachter zit. Jij schrijft hem alleen niet meer zelf.
 
-**Slide 13, 3 minuten.** Een paradigma is een manier van denken over programma's, geen taal: Python kan er meer dan één. Noem de vier namen met één zin per paradigma. Zeg erbij dat de grens tussen hoe en wat geleidelijk is.
+**Slide 13, 3 minuten.** Een paradigma is een manier van denken over programma's, geen taal: Python kan er meer dan één. Noem de vier namen met één zin per paradigma. Zeg erbij dat de grens tussen hoe en wat geleidelijk is. Stel daarna moment 3 op het wisbordje: "Is Python een paradigma, ja of nee?" (Nee: Python is een taal, een paradigma is een manier van denken.)
 
 ## Voordoen (hardop denken)
 
@@ -100,7 +100,7 @@ Zeg na klik 9: "Alle vakjes samen op een bepaald moment heten de toestand van he
 
 ## Begeleide inoefening en controle van begrip
 
-**Slides 14 tot 15, 8 minuten.** Op slide 14 doe je regel 1 voor: "Ik bepaal de stappen zelf: lus en print. Dus hoe." Regel 2 en 3 doen jullie samen, regel 4 en 5 doet iedereen alleen. Op slide 15 doe je niets voor: iedereen schrijft beide manieren op papier.
+**Slides 14 tot 15, 8 minuten.** Op slide 14 doe je regel 1 voor: "Ik bepaal de stappen zelf: lus en print. Dus hoe." Regel 2 en 3 doe je samen met de klas op wisbordjes; help met een vraag ("Wie bedenkt de stappen?"), niet met het antwoord. Regel 4 en 5 doet iedereen alleen. Op slide 15 schrijft iedereen beide manieren op papier.
 
 Iedereen antwoordt tegelijk op het wisbordje. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -108,17 +108,19 @@ Iedereen antwoordt tegelijk op het wisbordje. Wacht drie seconden en kies de beu
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Hoe vaak krijgt `laagste` in de lus een nieuwe waarde? | B (2) | 1 | Slide 9 nog eens; let alleen op `laagste` |
 | 2 | 12 | Welke regel zegt alleen wat je wilt? | D (`sorted`) | 2 | Terug naar slide 11: "Zie je een stap die jij moet bedenken?" |
-| 3 | 14 | Hoe of wat, vijf regels | H W W H W | 2 | Vraag per regel hardop: "Bepaal ik de stappen?" |
-| 4 | 15 | Het grootste cijfer van `[7, 5, 8]` op twee manieren | Een lus en `max(cijfers)` | 3 | Schrijf de lus samen op het bord, zin voor zin zoals op slide 9 |
+| 3 | 13 | Is Python een paradigma, ja of nee? | Nee | 1 | Slide 13: Python is een taal; in Python kun je op meer manieren denken |
+| 4 | 14 | Hoe of wat, vijf regels | H W W H W | 2 | Vraag per regel hardop: "Bepaal ik de stappen?" |
+| 5 | 15 | Het grootste cijfer van `[7, 5, 8]` op twee manieren | Een lus en `max(cijfers)` | 3 | Schrijf de lus samen op het bord, zin voor zin zoals op slide 9 |
 
 - Moment 1, D (6): telt elke ronde, ook als `laagste` gelijk blijft. C (4): telt rondes in plaats van veranderingen. A (1): mist 9 of 6.
 - Moment 2, A of C: een regel die een vakje een waarde geeft is een stap, dus hoe. B: `for` is een stap in een lus.
-- Moment 3: wie `grootste = max(cijfers)` als H ziet, kijkt naar de `=`. Vraag: "Wie bedenkt hoe je het grootste vindt?"
-- Moment 4: wie `grootste = 0` als begin neemt, klopt hier, maar de vaste aanpak uit D1.14 is `cijfers[0]`.
+- Moment 3, Ja: de leerling verwart een programmeertaal met een manier van denken.
+- Moment 4: wie `grootste = max(cijfers)` als H ziet, kijkt naar de `=`. Vraag: "Wie bedenkt hoe je het grootste vindt?"
+- Moment 5: wie `grootste = 0` als begin neemt, klopt hier, maar de vaste aanpak uit D1.14 is `cijfers[0]`.
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; bespreek anders eerst de regels van slide 14 verder. Zeg de zes punten:
+**Slide 16, 10 minuten.** Begin pas als moment 4 en 5 goed gingen; bespreek anders eerst de regels van slide 14 verder. Zeg de zes punten:
 
 1. Wat: havo opdracht 1, 2a en 2b; vwo opdracht 1 en 2.
 2. Hoe: alleen; de eerste twee minuten zonder hulp.
@@ -136,7 +138,7 @@ Iedereen antwoordt tegelijk op het wisbordje. Wacht drie seconden en kies de beu
 | 4 | verdieping | Voor- en nadelen van een verborgen hoe | niet | huiswerk |
 | 5 | synthese | Een lus in een functie zetten | extra | extra |
 
-Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 15 minuten. Opdracht 2 heeft een computer nodig; zonder computer schrijft de leerling de code op papier. Begin bij wie fout zat bij moment 3 of 4 en vraag: "Waar zie je dat?" of "Hoe weet je dat je lus klopt?"
+Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 15 minuten. Opdracht 2 heeft een computer nodig; zonder computer schrijft de leerling de code op papier. Begin bij wie fout zat bij moment 4 of 5 en vraag: "Waar zie je dat?" of "Hoe weet je dat je lus klopt?"
 
 ## Afsluiting (exit-ticket)
 
@@ -169,16 +171,15 @@ Sorteer de briefjes na de les. Is minder dan 80% goed bij vraag 1, begin J1.2 da
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Declaratief betekent dat er geen stappen zijn | "min() doet het gewoon" | Slide 11: eerst voorspellen, dan de lus erachter laten zien | De lus is er nog, jij schrijft hem alleen niet | Hypothese |
-| Een paradigma is een programmeertaal | Exit-ticket vraag 1 | Slide 13: "Python kan meer dan één paradigma" | Begin J1.2 met "Een paradigma is een manier van denken, geen taal" | Hypothese |
-| `x = min(l)` is imperatief, want er staat `=` | Moment 3, regel 3 | Vraag steeds: "Wie bedenkt de stappen?" | De `=` bewaart alleen het antwoord; de grens is geleidelijk | Hypothese |
+| Een paradigma is een programmeertaal | Moment 3, Ja; exit-ticket vraag 1 | Slide 13: "Python kan meer dan één paradigma" | Begin J1.2 met "Een paradigma is een manier van denken, geen taal" | Hypothese |
+| `x = min(l)` is imperatief, want er staat `=` | Moment 4, regel 3 | Vraag steeds: "Wie bedenkt de stappen?" | De `=` bewaart alleen het antwoord; de grens is geleidelijk | Hypothese |
 | Declaratief is altijd beter | Opdracht 4 | Slide 13: de grens is geleidelijk | Opdracht 4b: soms wil je kunnen ingrijpen in de stappen | Hypothese |
 
 Leerboeken delen de paradigma's niet allemaal hetzelfde in. Deze les volgt de gangbare tweedeling: imperatief (met objectgeoriënteerd) tegenover declaratief (functioneel en logisch) (bron: Examenprogramma informatica havo/vwo (examenblad.nl), subdomein J; H.C. Cunningham, Exploring Languages with Interpreters and Functional Programming, h. 2, https://examenblad.nl/2021/vwo/documenten/examenprogramma-informatica-havo-vwo, geraadpleegd 2026-12-08).
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- J1.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) en [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, papier voor de robotopdracht, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 2.
-- Slide 6 en 9 werken met klikken; bedien ze in het venster dat de klas ziet.
+- Slide 6 en 9 bouwen het beeld stap voor stap op.

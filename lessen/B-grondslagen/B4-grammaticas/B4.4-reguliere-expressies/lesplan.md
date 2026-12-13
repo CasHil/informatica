@@ -182,7 +182,7 @@ Noteer na de les per vraag het percentage goed. Let op `ab+` of `a*b*` bij vraag
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md). De tekening bij opdracht 5c staat in `afb/`.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 5c staat in `afb/`.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer voor opdracht 3 en 4. `re.fullmatch` werkt in alle Python 3-versies hetzelfde.
 - Het raadspel op slide 4 bedien je in het venster dat de klas ziet, niet in de presentatorweergave. Het hangt niet aan het kliknummer. Het spel test in de browser (JavaScript); voor de tekens van deze les geeft dat dezelfde uitkomst als Python.

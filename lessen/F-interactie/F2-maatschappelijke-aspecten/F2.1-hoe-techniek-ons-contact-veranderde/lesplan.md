@@ -75,11 +75,11 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 20: 3 minuten, wa
 
 Zeg de uitkomst niet; slide 8 tot 13 onthullen de rijen. Helpende vragen: "Wat staat er op de kaart waar je dat uit haalt?" en "Wat verandert er als de ander niet thuis is?" De klas ontdekt meestal zelf dat het "bij de telefoon wegvalt"; neem dat woord over.
 
-**Slides 8 tot 13, 9 minuten.** Per vraag één onthulling en één wisbordvraag. Snelheid stijgt en stopt na de telefoon. Bereik blijft lang gelijk en stijgt pas bij sms en chat. Blijvendheid gaat op en neer.
+**Slides 8 tot 13, 9 minuten.** Per vraag één onthulling en één wisbordvraag. Snelheid stijgt en stopt na de telefoon; vraag op slide 8 op wisbordjes: "Je stuurt een chatbericht en de ander antwoordt pas na drie uur. Is de snelheid niveau 2 of 3?" (3: het gaat om wanneer de ander het heeft, niet om het antwoord). Bereik blijft lang gelijk en stijgt pas bij sms en chat. Blijvendheid gaat op en neer.
 
 **Slide 14, 2 minuten.** Een gelezen-vinkje is techniek (kan); dat je dan meteen moet antwoorden, vinden mensen (vinden).
 
-**Slides 16 tot 19, 6 minuten.** Pull: de vraag was er eerst. Push: de techniek was er eerst. Vraag steeds: "Vroeg iemand er vooraf om?" Bij slide 18 en 19 noemt de klas per ontwikkeling wat er verandert voor de omgang en voor de persoonlijke sfeer.
+**Slides 16 tot 19, 6 minuten.** Pull: de vraag was er eerst. Push: de techniek was er eerst. Vraag steeds: "Vroeg iemand er vooraf om?" Bij slide 18 en 19 noemt de klas per ontwikkeling wat er verandert voor de omgang en voor de persoonlijke sfeer. Sluit slide 19 af met één wisbordvraag: "Een slimme deurbel filmt ook de stoep: is dat wat de techniek kan, of wat mensen vinden?" (kan; of het mag of gewenst is, is vinden).
 
 ## Voordoen (hardop denken)
 
@@ -102,10 +102,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 11 | Welk middel had eerst een groep als ontvanger? | C (chat) | 1 | Noem bij elk niveau van bereik een voorbeeld |
 | 3 | 13 | Welke twee middelen laten niets achter? | A (telefoon en videobellen) | 1 | Lees de laatste regel van kaart 3 en 4 |
 | 4 | 15 | Welke zin zegt alleen wat de techniek kan? | D (groepschat, dertig lezers) | 3 | Sorteer twee zinnen op het bord |
-| 6 | 17 | Pull of push, per uitvinding | Zie [antwoorden](antwoorden.md) | 4 | Videobellen in 2020 (pull): "Was er eerst een vraag?" |
+| 6 | 17 | Pull of push, per uitvinding | Pull: digitale fotografie, internetwinkelen, deeleconomie. Push: sms, tablet, slimme speaker | 4 | Videobellen in 2020 (pull): "Was er eerst een vraag?" |
 | 5 | 21 | E-mail: drie cijfers | 3, 3, 3 | 2 | Voicemail voordoen met de drie vragen |
 
-**Slide 21, 4 minuten.** Tweetallen overleggen een minuut over e-mail; daarna schrijft iedereen alleen drie cijfers op. Vraag na de klik: "Toch voelt e-mail anders dan chat. Waarom?" Het antwoord gaat over gewoontes, niet over techniek.
+**Slide 21, 4 minuten.** Tweetallen overleggen een minuut over e-mail; daarna schrijft iedereen alleen drie cijfers op. Twijfelt een tweetal, geef dan geen cijfer maar vraag: "Wat zegt opdracht 3 over hoe lang het duurt, wie je bereikt en wat er overblijft?" Vraag na de klik: "Toch voelt e-mail anders dan chat. Waarom?" Het antwoord gaat over gewoontes, niet over techniek.
 
 Wat een fout antwoord betekent:
 
@@ -174,9 +174,9 @@ Doel 4 toets je met moment 6 en opdracht 7. Na de les: vraag 1 goed … %. Vraag
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Eén geknipte set kaarten per tweetal (de kaarten van het werkblad), wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 5, 8, 10 en 12 gebruiken `<Tijdlijn>`, slide 17 `<PullPush>` en slide 19 `<SlimmeWoning>`. Het beeld hangt af van het kliknummer; bij pull en push kiezen leerlingen met knoppen.
+- Slide 5, 8, 10, 12 en 19 hebben een stap-voor-stap-animatie; op slide 17 kiezen leerlingen per uitvinding pull of push. Bedien slide 17 in het venster dat de klas ziet, niet in de presentatorweergave.
 - Jaartallen (geraadpleegd 6 december 2026, niet allemaal in een primaire bron nagelopen): telegraaf vanaf ongeveer 1840, telefoon 1876, eerste sms 3 december 1992, e-mail 1971, chat voor gewone gebruikers rond 1996, videobellen rond 2003 en grootschalig sinds 2020. Ze staan op de slides als volgorde en orde van grootte; zeg dat ook tegen de klas. Nog na te kijken: de start van het telegraaf- en telefoonnet in Nederland.
 - Pull en push, deeleconomie, internet of things en cyberpesten: SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd 12 december 2026. Pull of push per uitvinding is een keuze van deze les; de grens is niet scherp. Jaartallen: digitale camera 1975 (niet in een primaire bron nagelopen), Amazon 1995, bol.com 1999, Airbnb 2008, iPad 2010, slimme speaker 2014.
 - Opdracht 6: wetenschappers zijn het niet eens over wat smartphones met jongeren doen. Een overzichtsonderzoek uit 2019 vond een klein verband tussen schermgebruik en welzijn; andere auteurs (2024) zien een grote invloed. Kijk de titels en conclusies na voordat je ze noemt, en breng het als een open vraag, niet als feit.

@@ -25,7 +25,7 @@
 **Voor de les.**
 
 1. Deel de tweetallen in, op ongeveer gelijk tempo, en hang de lijst bij de deur. Bij een oneven aantal werkt één leerling alleen, met dezelfde eisen. Geen drietallen: de derde kijkt dan toe.
-2. Beslis of de leerlingen een AI-hulp mogen gebruiken. De twee keuzes, het hele beoordelingsmodel en de handleiding voor het gesprek staan in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md).
+2. Beslis of de leerlingen een AI-hulp mogen gebruiken (helemaal niet, of alleen voor uitleg zonder code over te nemen). De weging staat op het werkblad; meer over de beoordeling en het gesprek staat in het lesplan van D1.25.
 
 Zeventig procent van het cijfer is voor het tweetal samen. Dertig procent is individueel: twee regelvragen bij mijlpaal 3 en 4 (één over code die de ander typte), het logboek en de demo. Wie zijn code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer.
 
@@ -154,7 +154,7 @@ Wat een fout antwoord betekent:
 | 5 | Een functiekaart per functie | 5 minuten | 2 |
 | 6 | De planning en de afspraken | 3 minuten | 2 |
 
-De tijd is krap: wat niet af is, is huiswerk. Wie bij moment 2 of 3 fout had, begint met jou aan stap 2, met het ingevulde blad van de uitleenlijst (in de antwoorden) ernaast. Wie klaar is, schrijft bij elke uitbreiding alvast een eis en een test.
+De tijd is krap: wat niet af is, is huiswerk. Wie bij moment 2 of 3 fout had, begint met jou aan stap 2, met het ontwerpblad van de uitleenlijst op slide 7 ernaast. Wie klaar is, schrijft bij elke uitbreiding alvast een eis en een test.
 
 Houd de tijd in de gaten:
 
@@ -211,7 +211,7 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling; ze bewaren het vier lessen en leveren het in met het programma) en de [antwoorden](antwoorden.md) met het ingevulde ontwerp van de uitleenlijst, voorbeelden per idee en de criteria voor mijlpaal 1.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze bewaren het vier lessen en leveren het in met het programma).
 - De lijst met tweetallen bij de deur.
 - Wisbordjes en stiften (bij slide 3 één per tweetal), naamstokjes, briefjes voor het exit-ticket, een pen om af te tekenen.
 - Geen computers. De kaart van `random` en `math` uit D1.21 mag erbij.

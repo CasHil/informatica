@@ -80,7 +80,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het kaartspel: de leerlingen hebben insertion sort al zelf bedacht. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
+DOELEN (0:11 tot 0:12). De doelen komen na het kaartspel: de leerlingen hebben insertion sort al zelf bedacht. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 Waarom dit ertoe doet: "welk sorteeralgoritme is het snelst?" heeft geen vast antwoord. Het hangt af van wat je sorteert. Wie telt in plaats van gokt, kan dat zelf uitzoeken.
 -->
 
@@ -111,11 +111,13 @@ Insertion sort. Schrijf de letter op je wisbordje.
 <Keuze :opties="['3 6 8 2 5 4', '2 3 8 6 5 4', '2 3 6 8 5 4', '2 3 4 5 6 8']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog. Daarna klik ik.
+CONTROLE 1, 1b en 1c (0:18 tot 0:20), doel 1. Wisbordjes, tegelijk omhoog. Daarna klik ik.
 Goed is C. Ronde 1: 3 6 8 2 5 4. Ronde 2: de 8 ligt goed. Ronde 3: de 2 zakt helemaal naar voren.
 Wie A kiest, telt de rondes verkeerd: ronde 1 pakt de tweede kaart.
 Wie B kiest, doet selection sort: "Pak je het kleinste, of de volgende?"
 Wie D kiest, sorteert alles in één keer.
+CONTROLE 1b (wisbordje): "Is 4 groter dan 7? Het antwoord is nee. Telt dat toch als één vergelijking? Ja of nee." Goed: ja, elke keer dat je twee getallen bekijkt, telt als vergelijking.
+CONTROLE 1c (wisbordje): "Een kaart ligt al goed en blijft liggen. Telt dat als een wissel? Ja of nee." Goed: nee, een wissel is alleen als twee kaarten echt van plek ruilen.
 Heeft minder dan 80% het goed, dan doen we ronde 1 tot en met 3 samen met kaartjes vooraan in de klas.
 -->
 
@@ -199,11 +201,12 @@ De nieuwe naam komt achteraan. Schrijf de letter op je wisbordje.
 <Keuze :opties="['selection sort', 'insertion sort', 'even snel', 'hangt af van de naam']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:32 tot 0:34), doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 en 3b (0:32 tot 0:34), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. Insertion sort: alle oude namen liggen meteen goed, één vergelijking per ronde. Alleen de nieuwe naam zakt een stuk. Samen hoogstens 1999. Selection sort: meer dan 500 000.
 Wie A kiest, onthoudt dat selection sort weinig wissels doet, maar hier is het zoeken het werk.
 Wie C kiest, denkt dat het werk alleen van de lengte afhangt: terug naar de tabel.
 Wie D kiest, heeft half gelijk: hoe ver de naam zakt, hangt van de naam af. Maar insertion sort is altijd sneller.
+CONTROLE 3b (wisbordje): "Voor insertion sort staat een rij door elkaar. Is dat het ergste geval? Ja of nee." Goed: nee, de omgekeerde rij is het ergste geval (28 vergelijkingen tegen 18).
 -->
 
 ---

@@ -19,17 +19,22 @@ Schrijf achter elke regel **H** (hoe) of **W** (wat). Schrijf er kort bij waarom
 
 ## Opdracht 2: los het op twee manieren op
 
-Gebruik deze lijst:
+Gebruik dit programma:
 
 ```python
 cijfers = [7, 5, 8, 6, 9]
+
+totaal = 0
+for cijfer in cijfers:
+    totaal = totaal + cijfer
+print(totaal)
 ```
 
-**a.** Bereken het totaal van de cijfers op twee manieren: eerst met een `for`-lus en een vakje `totaal` (zoals in D1.14), daarna met `sum()`. Voorspel eerst de uitkomst en controleer die dan met beide programma's.
+**a.** Voorspel eerst wat dit programma print, voer het uit en vergelijk. Voeg daarna één regel met `sum()` toe die hetzelfde getal print.
 
-**b.** Zoek het kleinste cijfer op twee manieren: eerst met een lus en een vakje `kleinste`, daarna met `min()`.
+**b.** Pas de lus aan zodat hij het kleinste cijfer zoekt (met `kleinste = cijfers[0]`). Voeg ook één regel met `min()` toe die hetzelfde getal print.
 
-**c.** Bereken het gemiddelde in één regel, met alleen `sum()` en `len()`.
+**c.** Schrijf één regel die het gemiddelde berekent, met alleen `sum()` en `len()`.
 
 **d.** Is je regel bij c hoe of wat? Leg uit.
 

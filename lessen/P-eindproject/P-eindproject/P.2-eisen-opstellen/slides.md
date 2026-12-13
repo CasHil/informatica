@@ -14,7 +14,7 @@ Wat moet het product kunnen?
 <!--
 Les P.2, tweede les van het eindproject. Vorige les: P.1 Een kans zien. Volgende les: P.3 Ontwerpen voor je bouwt.
 Klaarleggen: wisbordjes en stiften, het werkblad van P.1 (kansblad, blad 1 tot en met 3) en dat van P.2, losse briefjes (acht per leerling), exit-tickets.
-Het beoordelingsmodel staat in de antwoorden van P.1 onder "Beoordeling eindproject". Deze les hoort bij mijlpaal 2 (de eisenlijst).
+Deze les hoort bij mijlpaal 2 (de eisenlijst, 10 procent van het cijfer, samen).
 Aftekenen: de groepen leggen het kansblad open op tafel; ik teken mijlpaal 1 (deel b) af tijdens slide 12 (zie het lesplan).
 -->
 
@@ -90,7 +90,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft het sorteren net zelf gedaan.
+DOELEN (0:11 tot 0:12). Na de ontdekking: de klas heeft het sorteren net zelf gedaan.
 Per doel een werkwoord en hoe je het laat zien: wensen sorteren en zeggen waarom, een criterium met twee bedragen op de grens schrijven, en zeggen welke eis welk deel van de probleemstelling oplost.
 Waarom: je hebt vier bouwronden. Wie alles wil, is niet klaar. Wie weet wat moet, bouwt dat eerst.
 Eén zin over het project: dit is mijlpaal 2, de eisenlijst. Hij telt voor 10 procent van het cijfer, voor de hele groep.
@@ -224,7 +224,7 @@ Schrijf in je groep het criterium. Welke twee bedragen test je?
 <Timer :minuten="4" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:24 tot 0:30). Ik doe: Noors criterium op de vorige slides. Wij doen: samen de eis uitspreken ("het programma geeft 10% korting vanaf 20 euro"). Jij doet: elke groep schrijft Als-dan bij twee bedragen, vier minuten.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:24 tot 0:30). Ik doe: Noors criterium op de vorige slides. Wij doen: samen de eis uitspreken ("het programma geeft 10% korting vanaf 20 euro"). Jij doet: elke groep schrijft Als-dan bij twee bedragen, vier minuten. Twijfelt een groep, dan geef ik geen bedragen voor maar vraag ik: "Waar verandert de uitkomst, en welk bedrag ligt daar één cent onder?"
 Terwijl de groepen schrijven, loop ik langs en teken mijlpaal 1 (deel b) af: ik lees de probleemstelling en kijk of het interviewblad twee verhalen met feiten heeft. Wat ik niet haal, teken ik af tijdens het zelfstandig werken.
 Na vier minuten: elke groep schrijft de twee bedragen op het wisbordje (de opties staan nog niet op het scherm), bordjes omhoog. Klik 1 toont de vier opties, klik 2 het goede antwoord. Goed: 19,99 en 20,00. Bij 19,99 betaal je 19,99 (geen korting); bij 20,00 betaal je 18,00.
 Wie B of C kiest, test ver van de grens. Wie D kiest, test niet net eronder: dan mis je de fout dat de korting al bij 19,99 begint. Heeft minder dan 80% het goed, dan geef ik nog een voorbeeld op het bord (vanaf 5 flesjes een mandje gratis: 4 en 5).
@@ -265,7 +265,7 @@ Groepen zonder eigen interview doen het reserveblad (Noor).
 3. Lost je moet-lijst het probleem op?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Iedereen werkt alleen, op een briefje met naam en groep, en levert het in bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Antwoorden en wat ik zoek staan in de antwoorden.
+EXIT-TICKET (0:45 tot 0:49). Iedereen werkt alleen, op een briefje met naam en groep, en levert het in bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Vraag 1 goed: een moet-eis met "zonder dit blijft het probleem staan". Vraag 2 goed: invoer, uitkomst en grenstest. Vraag 3 goed: koppeling aan de probleemstelling.
 Ik leg de briefjes per groep naast elkaar: noemen twee groepsleden een andere moet-eis of zijn ze het oneens over wat het probleem oplost, dan loop ik daar eerst langs in P.3.
 -->
 

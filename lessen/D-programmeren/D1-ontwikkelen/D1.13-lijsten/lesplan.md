@@ -214,7 +214,7 @@ Na de les: vraag 1 b … %, a … %. Vraag 2 11 … %, 12 … %. Vraag 3 goed �
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2 en 3 zijn op papier.
 - `IndexError: list index out of range` (slide 9) is in elke versie van Python 3 gelijk. Vanaf Python 3.11 staat er boven de melding een regel met `~` en `^` onder de code; de slide toont alleen de laatste regel. Een toekenning buiten de lijst geeft `IndexError: list assignment index out of range` (zie de antwoorden, als iemand het vraagt bij slide 12).

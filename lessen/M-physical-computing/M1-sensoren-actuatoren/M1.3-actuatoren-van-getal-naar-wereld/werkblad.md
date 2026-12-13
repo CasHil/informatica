@@ -30,15 +30,23 @@ pin1.write_analog(waarde)
 
 ## Opdracht 2: aan, wachten, uit
 
-**a.** Schrijf een programma dat pin1 twee seconden aanzet en daarna uitzet.
+Dit programma zet pin1 twee seconden aan en daarna weer uit:
 
-**b.** Laat pin1 drie keer knipperen: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus.
+```python
+pin1.write_digital(1)
+sleep(2000)
+pin1.write_digital(0)
+```
 
-**c.** Hoeveel regels met `pin1` staan er in de uitvoer van de simulatie?
+**a.** Voorspel eerst: hoeveel regels met `pin1` staan er in de uitvoer van de simulatie, en op welke tijd? Voer het programma uit en vergelijk.
 
 ......................................................
 
-**d.** Je haalt de `sleep` tussen aan en uit weg. Leg uit waarom je de lamp dan niet ziet branden.
+**b.** Haal `sleep(2000)` weg en voer het programma opnieuw uit. Leg uit waarom je een echt lampje dan niet ziet branden.
+
+......................................................
+
+**c.** Pas het programma aan zodat pin1 drie keer knippert: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus. Hoeveel regels met `pin1` staan er nu in de uitvoer?
 
 ......................................................
 

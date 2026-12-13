@@ -52,7 +52,7 @@ Brug: "Dit recept, één keer langs en een vakje om te onthouden, gebruik je van
 <Galgje />
 
 <!--
-ONTDEKKEN (0:03 tot 0:09). Galgje. Bedien deze slide in het venster dat de klas ziet; hij hangt niet aan het kliknummer.
+ONTDEKKEN (0:03 tot 0:09). Galgje. Bedien deze slide in het venster dat de klas ziet.
 Ronde 1 (banaan, 3 minuten). Leerlingen noemen om de beurt een letter, ik klik hem aan. Zodra de a valt en op drie plekken verschijnt, stop ik even.
 Wisbordje, een voorspelling: "Het woord heeft zes vakjes. Iemand raadt de a. Hoeveel vakjes moet de computer bekijken om alle a's te vinden?" Ik verwacht 3 en 6. Ik zeg nog niet wat goed is.
 Ronde 2 (Nieuw woord, 2 minuten, twee of drie letters is genoeg). Ik zet "Toon hoe de computer zoekt" aan. Nu loopt er bij elke letter een wijzer langs alle vakjes, en onder de vakjes staan nummers. De klas let op de wijzer en de teller; een leerling verklaart hoeveel vakjes de computer bekijkt. "Wat doet de computer bij elk vakje?" Vergelijken. "Slaat hij vakjes over?" Nee, ook niet na een treffer: er kan er nog een komen.
@@ -88,7 +88,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na het spel: de klas heeft dan zelf gezien dat een woord een rij vakjes is.
+DOELEN (0:10 tot 0:11). De doelen komen na het spel: de klas heeft dan zelf gezien dat een woord een rij vakjes is.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna alles wat een gebruiker intypt, is tekst. Een naam, een wachtwoord, een zoekopdracht, een bericht. Wil je controleren of een wachtwoord een cijfer bevat, of een woord omdraaien, of streepjes tonen bij galgje, dan moet je bij de losse tekens kunnen.
 -->
@@ -203,6 +203,7 @@ UITLEG stap 3 (0:20 tot 0:22). Eerst voorspellen, hardop: "Bij een lijst mocht d
 De klas let op de melding; een leerling verklaart wat er niet kan. Dan klikken: een TypeError op regel 2. Ik lees de melding van achter naar voren: item assignment, een toekenning aan één vakje. Does not support: dat kan niet. 'str' object: bij een tekst.
 Eén nieuw idee: een tekst kun je lezen, niet veranderen. Dat is het grote verschil met een lijst.
 "Maar ik heb toch vaak een andere tekst in een variabele gestopt?" Ja: naam = "Sam" en daarna naam = "Noor" mag. Dan krijgt het vakje naam een heel nieuwe tekst. Een stukje van een bestaande tekst vervangen kan niet.
+Wisbordje: "Bij naam = \"Sam\": mag naam[0] = \"K\"? (Nee, TypeError.) En mag naam = \"Kam\"? (Ja, dan krijgt naam een nieuwe tekst.)"
 "Hoe maak je dan baas van kaas?" Je bouwt een nieuwe tekst. Volgende slide.
 -->
 
@@ -241,7 +242,7 @@ UITLEG stap 4 en VOORDOEN, hardop denken (0:22 tot 0:26). Eén nieuw idee: je ku
 Zo maakt galgje het rijtje met streepjes. Ik speel de computer, per teken één klik, de zinnen staan in het lesplan.
 De lege tekst is voor tekst wat 0 is voor een totaal. Verbinding met D1.8: beeld = beeld + teken is totaal = totaal + cijfer met tekst: eerst rechts plakken, dan links bewaren. Plakken met + kennen ze uit D1.3.
 Bij elk teken dezelfde twee vragen, de klas zegt mee vanaf het tweede: "Is dat de geraden letter?" "Wat plak ik erachter?"
-Voor klik 3: "Waar begin ik mee?" Voor klik 5: "Wat staat er na deze ronde in beeld?"
+Voor klik 3: "Waar begin ik mee?" CONTROLE 2 (wisbordje): "Is \" \" een lege tekst, ja of nee?" Goed: nee, een spatie is een teken (lengte 1); alleen \"\" is leeg. Voor klik 5: "Wat staat er na deze ronde in beeld?"
 Na klik 8: kijk naar het vakje woord. Daar staat nog steeds kaas. beeld is een andere, nieuwe tekst.
 -->
 
@@ -262,7 +263,7 @@ print(nieuw)
 <Keuze :opties="['h!o!i!', 'hoi!', 'i!', '!!!']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:26 tot 0:28). Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:26 tot 0:28). Wisbordjes, tegelijk omhoog.
 Goed is A: elke ronde komen er twee tekens achter: het teken en een uitroepteken. Na ronde 1 h!, na ronde 2 h!o!, na ronde 3 h!o!i!
 Wie B kiest, plakt het uitroepteken één keer, alsof het na de lus staat. Wie C kiest, denkt dat nieuw elke ronde opnieuw begint: alleen de laatste ronde blijft over. Wie D kiest, vergeet het teken zelf.
 Heeft minder dan 80% het goed, dan maak ik op het bord een spoortabel met de kolommen teken en nieuw.
@@ -291,8 +292,9 @@ De punt kennen ze van scores.append(12) uit D1.13: eerst de waarde, dan een punt
 Per rij: eerst schrijven, omhoog, dan de klik. Rij 1 en 2 zijn een gok met het Engels erbij. Het gaat om rij 3: "Ik heb net upper en lower aangeroepen. Wat zit er nu in naam?" Nog steeds Sam.
 Waarom? Een tekst kun je niet veranderen, dat zagen jullie net bij de TypeError. Een methode kan dat ook niet. Hij doet wat jullie op de vorige slides deden: door de tekst lopen en een nieuwe opbouwen. Die nieuwe tekst geeft hij terug.
 Wil je de nieuwe tekst houden, dan bewaar je hem: klein = naam.lower(), of naam = naam.lower(). Het verschil met append: append verandert de lijst en geeft niets terug.
-Waar je dit voor gebruikt: "Een" en "een" gelijk maken voor je gaat tellen of vergelijken (opdracht 3c).
-Bewust niet: de andere methoden van tekst. Deze twee zijn genoeg om te weten hoe een methode werkt.
+Waar je dit voor gebruikt: "Een" en "een" gelijk maken voor je gaat tellen of vergelijken (opdracht 3b).
+CONTROLE 4 (wisbordje): "Is len(naam) een methode, ja of nee?" Goed: nee, een methode roep je aan met een punt achter een waarde, zoals naam.lower().
+Andere methoden van tekst laat ik weg: deze twee zijn genoeg om te weten hoe een methode werkt.
 -->
 
 ---
@@ -310,7 +312,7 @@ print(naam)
 <Keuze :opties="['SAM', 'Sam', 'sam', 'Een TypeError']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog.
 Goed is B: regel 2 maakt een nieuwe tekst SAM, maar niemand bewaart of print hem. In naam zit nog steeds Sam.
 Wie A kiest, denkt dat de methode de tekst zelf verandert, zoals append een lijst verandert. Dat is de fout die ik hier wil vangen. Wie C kiest, haalt upper en lower door elkaar en maakt dezelfde fout. Wie D kiest, heeft onthouden dat veranderen niet mag en denkt dat de methode daarom een fout geeft.
 Vervolgvraag mondeling: "Welke regel moet anders om SAM te printen?" naam = naam.upper(), of print(naam.upper()).
@@ -332,7 +334,7 @@ Opdracht 1c: schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Op papier.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:32 tot 0:37). Op papier.
 1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): na elk teken een streepje. Uitvoer l-e-s-
 1b in tweetallen (wij doen): het teken komt nu vóór wat er al was. Uitvoer door: het woord rood staat achterstevoren.
 1c alleen (jij doet): galgje met het woord appel en de letter p. Dan klikken en op het wisbordje: de uitvoer. Goed: _pp__
@@ -352,11 +354,11 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 6 goed ging.
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Dit gaat vaak mis: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), proberen een teken te veranderen met naam[3] = "_", en bij 3c zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren.
+Dit gaat vaak mis: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), bij 3b zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren, en bij 3c proberen een teken te veranderen met naam[3] = "_".
 Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4c, 5 en 6, en 4a en 4b als die niet af zijn.
 -->
 

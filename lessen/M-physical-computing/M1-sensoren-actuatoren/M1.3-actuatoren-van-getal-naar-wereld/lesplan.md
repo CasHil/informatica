@@ -32,8 +32,8 @@ De doelen komen pas op slide 6: de klas ontdekt eerst dat heel snel aan en uit e
 | 0:04 | Ontdekken | 3 tot 5 | "Hoe maak je een lamp half zo fel?", daarna de demo | Bedenkt een idee, voorspelt, kijkt |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:12 | Uitleg: aan en uit | 7 en 8 | `write_digital`, wisbordvraag | Schrijft op |
-| 0:16 | Uitleg: tussen aan en uit | 9 en 10 | `write_analog` en de schaal 0 tot 1023, wisbordvraag | Voorspelt, schrijft op |
-| 0:22 | Voordoen: de dimmer | 11 tot 13 | Simulatie, hardop rekenen, wisbordvraag | Voorspelt, rekent mee |
+| 0:16 | Uitleg: tussen aan en uit | 9 en 10 | `write_analog` en de schaal 0 tot 1023, twee wisbordvragen | Voorspelt, schrijft op |
+| 0:22 | Voordoen: de dimmer | 11 tot 13 | Simulatie, hardop rekenen, twee wisbordvragen | Voorspelt, rekent mee |
 | 0:30 | Begeleide inoefening | 14 | Bouwt de dimmer, laat de waarde voorspellen | Werkblad opdracht 1 |
 | 0:36 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -51,7 +51,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, me
 
 Wie dit niet kan nalopen, rekent straks ook de dimmer niet goed om: doe op slide 12 eerst één rekenstap extra op het bord. Daarna mondeling:
 
-- "Welke getallen geeft `range(3)`?" 0, 1 en 2. Wie 1, 2 en 3 zegt, telt nog vanaf 1; dat speelt bij opdracht 2b.
+- "Welke getallen geeft `range(3)`?" 0, 1 en 2. Wie 1, 2 en 3 zegt, telt nog vanaf 1; dat speelt bij opdracht 2c.
 - "En andersom: ik wil 75 procent. Welk getal is dat?" Laat de klas gokken. Dat is de les van vandaag.
 
 ## Uitleg in kleine stappen
@@ -100,39 +100,43 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | De lamp moet 2 seconden branden. Welke volgorde? | D (aan, wacht 2 s, uit) | 1 | Slide 7 klik voor klik |
 | 2 | 10 | De lamp moet op 75% branden. Welke waarde? | B (767) | 2 | Slide 9: reken 25% en 50% samen na |
-| 3 | 13 | Het licht is 255. Wat gaat naar de pin? | A (0) | 3 | Slide 12, klik 2, met 255 en 0 |
-| 4 | 14 | Het licht is 128. Welke waarde gaat naar de pin? | 509 | 3 | Reken de vier regels samen uit op het bord |
+| 3 | 10 | Mondeling: zet `write_analog(512)` de halve spanning op de pin, ja of nee? | Nee | 2 | Slide 4 nog eens: de pin staat steeds helemaal aan of uit, de helft van de tijd |
+| 4 | 13 | Het licht is 255. Wat gaat naar de pin? | A (0) | 3 | Slide 12, klik 2, met 255 en 0 |
+| 5 | 13 | Mondeling: een lamp die bij licht onder 100 helemaal aan gaat en anders uit, is dat een dimmer, ja of nee? | Nee | 3 | "Dat is aan of uit met een drempel; een dimmer rekent de sensorwaarde om naar tussenstanden" |
+| 6 | 14 | Het licht is 128. Welke waarde gaat naar de pin? | 509 | 3 | Reken de vier regels samen uit op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: aan en meteen uit; het wachten hoort ertussen. B: eerst wachten, dan aan en meteen uit. C: begint met uit.
 - Moment 2, A (75): het percentage als waarde. Vraag: "Wat is het maximum?" C (750): de leerling denkt dat 1000 het maximum is. D (1023): dat is 100 procent.
-- Moment 3, D (1023): de richting is omgedraaid. B (255): het licht is doorgeschreven. C (818): de getallen van de vorige slide.
-- Moment 4, 513 of 514: gerekend met 128 in plaats van 127. 512: het midden genomen zonder te rekenen.
+- Moment 3, Ja: de leerling denkt dat `write_analog` de spanning verlaagt in plaats van snel te schakelen.
+- Moment 4, D (1023): de richting is omgedraaid. B (255): het licht is doorgeschreven. C (818): de getallen van de vorige slide.
+- Moment 5, Ja: de leerling haalt een drempel (aan/uit) en een dimmer (tussenstanden) door elkaar.
+- Moment 6, 513 of 514: gerekend met 128 in plaats van 127. 512: het midden genomen zonder te rekenen.
 
 **Slide 14, 6 minuten: werkblad opdracht 1.**
 
 1. Jij doet het voor: zet de vier regels van slide 12 in een `while True`-lus met `sleep(200)` en start het programma. Zonder ledje op pin1 voeg je `print(waarde)` toe; in de simulatie staat de waarde al in de uitvoer.
-2. Eén tweetal noemt een lichtwaarde en voorspelt de uitkomst; de klas rekent mee.
-3. Moment 4: iedereen rekent de waarde bij licht 128 uit en houdt het wisbordje omhoog.
+2. Samen met de klas: één tweetal noemt een lichtwaarde en voorspelt de uitkomst; de klas rekent mee. Vraag bij aarzeling: "Hoeveel is 255 min het licht?"
+3. Moment 6: iedereen rekent de waarde bij licht 128 uit en houdt het wisbordje omhoog.
 4. Daarna maakt iedereen opdracht 1.
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe je opdracht 1 eerst samen.
+**Slide 15, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je opdracht 1 eerst samen.
 
 Iedereen maakt opdracht 1 tot en met 4. Thuis maakt havo opdracht 5 en vwo opdracht 6; wie klaar is, begint daar al aan. Opdracht 2 en 4c test je met je buur op de micro:bit of in de simulatie. De eerste twee minuten werkt iedereen zonder hulp.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
 | 1 | vastzetting | De dimmer bij vier lichtwaarden | 2 | in de les | in de les |
-| 2 | vastzetting | Aan, wachten, uit, en drie keer knipperen | 3 | in de les | in de les |
+| 2 | vastzetting | Voorspellen, onderzoeken en aanpassen: knipperen | 3 | in de les | in de les |
 | 3 | vastzetting | Van procent naar een waarde, met een functie | 2 | in de les | in de les |
 | 4 | synthese | De dimmer als functie | 3 | in de les | in de les |
 | 5 | verdieping | Een nachtlamp met drempel en helderheid | 10 | huiswerk | extra |
 | 6 | verdieping | Een lamp die langzaam aangaat, met `range` | 13 | extra | huiswerk |
 
-Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 3 of 4 fout zat, begint met jou aan opdracht 1. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 3) of "Hoe controleer je dat?" (opdracht 2 en 4).
+Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 4 of 6 fout zat, begint met jou aan opdracht 1. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 3) of "Hoe controleer je dat?" (opdracht 2 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -163,18 +167,18 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `write_analog` geeft een lagere spanning | "Hij staat op de helft" | Slide 4: eerst voorspellen, dan Vertraagd | De pin is steeds helemaal aan of uit; alleen het gemiddelde ligt ertussen | hypothese |
+| `write_analog` geeft een lagere spanning | Moment 3, Ja | Slide 4: eerst voorspellen, dan Vertraagd | De pin is steeds helemaal aan of uit; alleen het gemiddelde ligt ertussen | hypothese |
 | De waarde is het percentage | Moment 2, A | Slide 9: percentages naast waarden | Het maximum is 1023, niet 100 | hypothese |
 | Een pin vergeet zijn stand | Het programma zet aan en nooit uit | Zeg op slide 7 dat een pin zijn stand onthoudt | `write_digital(0)` is nodig | hypothese |
-| De sensorwaarde mag direct naar de pin | Moment 3, B | Slide 11: eerst voorspellen | Twee schalen, 0 tot 255 en 0 tot 1023; de formule maakt ze gelijk | hypothese |
+| De sensorwaarde mag direct naar de pin | Moment 4, B | Slide 11: eerst voorspellen | Twee schalen, 0 tot 255 en 0 tot 1023; de formule maakt ze gelijk | hypothese |
 | Een motor mag direct op een pin | Vraag bij het bouwen | Zeg het op slide 7 | Een pin geeft te weinig stroom; gebruik een driverbordje | hypothese |
-| Meer licht geeft een fellere lamp | Moment 3, D | Slide 11: "Het wordt donker. Wat moet de lamp doen?" | Bij de dimmer is het omgekeerd: 255 min het licht | hypothese |
+| Meer licht geeft een fellere lamp | Moment 4, D | Slide 11: "Het wordt donker. Wat moet de lamp doen?" | Bij de dimmer is het omgekeerd: 255 min het licht | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit `materiaal/` van M1.1. Een ledje met voorschakelweerstand en krokodillenklemmen op pin1 en GND is een mooi extra, maar niet nodig.
-- Slide 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 11 laadt `MicrobitSim.vue` uit de map van M1.1.
+- Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1. Een ledje met voorschakelweerstand en krokodillenklemmen op pin1 en GND is een mooi extra, maar niet nodig.
+- Slide 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - `write_digital` en `write_analog` (0 tot en met 1023), en de standaardperiode van 20 ms; `pin1.set_analog_period(1)` geeft een rustiger ledje. Welke weerstand bij het ledje van de school past, staat hier niet; een motor of grote lamp gaat altijd via een driverbordje of transistor (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en tech.microbit.org, Edge connector, geraadpleegd 2026-12-07).
-- Python 3.11 of nieuwer. De les toont geen foutmeldingen, dus oudere versies maken geen verschil.
+- Computers met Python (of python.microbit.org).

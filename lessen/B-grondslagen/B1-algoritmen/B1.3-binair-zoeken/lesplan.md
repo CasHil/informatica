@@ -117,24 +117,30 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Kan binair zoeken op een rij die door elkaar staat? | Nee | 2 | Loop de rechterkolom van slide 7 samen na |
+| 1b | 7 | Je loopt een gesorteerde lijst van begin tot eind één voor één langs. Is dat binair zoeken? (ja of nee) | Nee | 1 | Zeg: dat is lineair zoeken; bij binair zoeken valt elke stap de helft af |
 | 2 | 9 | `laag` = 0, `hoog` = 9. Wat is `midden`? | A (4) | 1 | Nog een voorbeeld: `laag` = 5, `hoog` = 8 |
+| 2b | 9 | Op plek 0 staat 2 en op plek 9 staat 90. Is `midden` gelijk aan 46? (ja of nee) | Nee | 1 | Herhaal: `midden` is een index (plek 4), niet het gemiddelde van de getallen |
 | 3 | 10 | Op `midden` staat 20, je zoekt 35. Wat verandert? | B (`laag` = `midden` + 1) | 1 | Terug naar slide 8, klik 2 en 3 |
 | 4 | 12 | `laag`, `hoog`, `midden` in ronde 3, en het aantal vergelijkingen | 4, 6, 5 en 3 | 1 | Zoek samen 90 op het bord |
 | 5 | 14 | Lijst twee keer zo lang: hoeveel erbij? | A (1) | 3 | Terug naar slide 13: vergelijk 1000 en 1 miljoen |
+| 5b | 14 | Je vindt het getal in ronde 1. Is 1 vergelijking het ergste geval? (ja of nee) | Nee | 3 | Herhaal: het ergste geval is het grootste aantal vergelijkingen dat je ooit nodig hebt |
 
 Wat een fout antwoord betekent:
 
+- Moment 1b, ja: de leerling denkt dat zoeken in een gesorteerde lijst automatisch binair zoeken is.
 - Moment 2, B (4,5): de leerling ziet niet dat een index een heel getal is.
 - Moment 2, C (5): de leerling rondt af naar boven. `//` rondt altijd naar beneden af.
+- Moment 2b, ja: de leerling neemt het gemiddelde van de getallen in plaats van de indexen.
 - Moment 3, A: de richting klopt, maar het midden doet nog mee. Werkblad opdracht 4 laat zien dat de lus dan blijft hangen.
 - Moment 3, C of D: de richting is omgedraaid.
 - Moment 4, 4 vergelijkingen: de leerling zoekt door na de vondst. 2: de laatste ronde is niet meegeteld.
 - Moment 5, C: de leerling denkt nog lineair.
+- Moment 5b, ja: de leerling verwart het beste geval met het ergste geval.
 
 **Slide 12, 5 minuten: werkblad opdracht 1.** Zoek 23.
 
 - Ronde 1 vul jij op het bord in; de klas zegt voor.
-- Ronde 2 in tweetallen.
+- Ronde 2 in tweetallen. Help wie twijfelt met een vraag: "Welke helft valt af?"
 - Ronde 3 alleen. Daarna moment 4 op het wisbordje.
 
 ## Zelfstandig werken
@@ -192,7 +198,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 7 … %, 6 … %, 50 … %, 100 … %, a
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 5 en 7 (mag ook thuis).
 - Slide 4 en 13 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

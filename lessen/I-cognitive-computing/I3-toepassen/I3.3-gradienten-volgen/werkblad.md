@@ -138,7 +138,7 @@ a, b = daal(0.002, 1000)
 print(round(a, 3), round(b, 3), round(fout(a, b), 3))
 ```
 
-**a.** Voer het programma uit. Schrijf *a*, *b* en de fout op. Vergelijk ze met de beste lijn uit I2.2: *a* = 0,70, *b* = 2,71, fout 2,15.
+**a.** Voorspel eerst rond welke *a*, *b* en fout het programma uitkomt. Voer het daarna uit en vergelijk ze met de beste lijn uit I2.2: *a* = 0,70, *b* = 2,71, fout 2,15.
 
 **b.** Verander `0.002` in `0.0005` en daarna in `0.005`. Wat gebeurt er met de fout? Verklaar dat met wat je in opdracht 3 zag.
 

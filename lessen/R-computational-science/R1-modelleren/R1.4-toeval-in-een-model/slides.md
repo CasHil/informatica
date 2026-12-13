@@ -150,7 +150,7 @@ random.random() < 0.25   # in 25% van de gevallen waar
 
 <!--
 UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: random.random() geeft een getal van 0 tot 1, alle getallen even waarschijnlijk. Het geel is het stuk onder 0,25: een kwart van de balk, dus een kwart van de gevallen.
-Dat doe ik bewust nog niet: hoe de computer dat getal maakt (komt bij stap 3), en andere functies uit random.
+Dat doe ik nog niet: hoe de computer dat getal maakt (komt bij stap 3), en andere functies uit random.
 Kans 1/3 schrijf je als 1 / 3: Python rekent dat uit, je hoeft het niet af te ronden.
 -->
 
@@ -226,10 +226,11 @@ print(totaal / 1000)
 <div v-click style="margin-top: 14px; font-size: 40px; font-weight: 900; color: var(--c-forest)">1.689</div>
 
 <!--
-UITLEG stap 2 (0:27 tot 0:30). Eén nieuw idee: een model herhalen en het gemiddelde nemen. Het is de totaaltelling uit D1.8, met rit() erin.
+UITLEG stap 2 en CONTROLE 3 (0:27 tot 0:30). Eén nieuw idee: een model herhalen en het gemiddelde nemen. Het is de totaaltelling uit D1.8, met rit() erin.
 Ik zeg: "rit() geeft elke keer iets anders. Duizend keer optellen en delen door duizend: het gemiddelde." (random.seed(3) komt nu nog als gegeven regel: dat is stap 3.)
 Ik klik: de uitvoer. Bij een andere seed komt iets als 1.66 of 1.71 uit, nooit precies 1,667. Vijf lichten, een derde kans op rood: 5 maal een derde is 1,67. Dat is de verwachting van dit model.
-Dat doe ik bewust nog niet: hoe zeker het gemiddelde is (spreiding).
+Wisbordvraag (controle 3, doel 2): "Een weermodel met toeval draait één keer en geeft 12 mm regen. Is 12 mm het gemiddelde van het model, ja of nee?" Goed is nee: dat is één uitkomst, voor het gemiddelde herhaal je het model.
+Dat doe ik nog niet: hoe zeker het gemiddelde is (spreiding).
 -->
 
 ---
@@ -243,9 +244,9 @@ Er zijn vijf lichten en de kans op rood is 1/3.
 <Keuze :opties="['1,7', '3,3', '5', 'Precies 2']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:31). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 4 (0:30 tot 0:31). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed: A. 5 lichten maal een derde is ongeveer 1,7. Wie B kiest, rekent 10 lichten. Wie C kiest, denkt dat elk licht rood is. Wie D kiest, verwacht een rond getal bij toeval: het gemiddelde zit er dichtbij, maar is bijna nooit precies 2.
-Heeft minder dan 80% het goed, dan ga ik terug naar de balk (RitSpoor): een derde van de vijf lichten.
+Heeft minder dan 80% het goed, dan ga ik terug naar de balk op slide 10: een derde van de vijf lichten.
 -->
 
 ---
@@ -265,7 +266,7 @@ clicks: 4
 UITLEG stap 3 (0:31 tot 0:34). Eén nieuw idee: random.seed. De getallen zijn voorbeelden van vier ritten; op elke computer komen zonder seed andere uit.
 Per rij zeg ik: "Voorspel de tweede start." Bij klik 1 en 2 zie je zonder seed twee verschillende reeksen. Bij klik 3 en 4 zie je met random.seed(7) boven in het programma twee keer dezelfde reeks.
 "De computer maakt zijn getallen met een formule. Het startgetal heet seed. Dezelfde seed, dezelfde getallen: het lijkt toeval, maar je kunt het herhalen." Wanneer gebruik je het? Bij testen, bij het zoeken naar fouten en om een resultaat aan een ander te laten zien.
-Dat doe ik bewust nog niet: hoe de formule werkt.
+Dat doe ik nog niet: hoe de formule werkt.
 -->
 
 ---
@@ -279,8 +280,8 @@ Wat klopt?
 <Keuze :opties="['Twee keer andere uitkomsten', 'Alleen de eerste keer toeval', 'Twee keer dezelfde uitkomsten', 'Nu is er geen toeval meer']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:35). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
-Goed: C. Wie A kiest, denkt dat toeval altijd verandert. Dan ga ik terug naar de Voorspel-slide. Wie D kiest, verwart herhaalbaar met voorspelbaar: de uitkomsten blijven niet te voorspellen zonder te draaien; ze zijn alleen herhaalbaar.
+CONTROLE 5 (0:34 tot 0:35). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
+Goed: C. Wie A kiest, denkt dat toeval altijd verandert. Dan ga ik terug naar slide 15. Wie D kiest, verwart herhaalbaar met voorspelbaar: de uitkomsten blijven niet te voorspellen zonder te draaien; ze zijn alleen herhaalbaar.
 Ik maak de brug naar het zelfstandig werken: "Straks draai je het programma met verschillende seeds."
 -->
 
@@ -302,9 +303,10 @@ Opdracht 2 doe je met z'n tweeën: de bestuurder typt, de navigator denkt mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; anders doe ik eerst opdracht 1 klassikaal.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 en 5 goed gingen; anders doe ik eerst heel opdracht 1 klassikaal.
+Eerst doen we licht 1 en 2 van opdracht 1a samen op het wisbordje, met hulpvragen ("Wat is de grens voor rood?", "Is 0,52 kleiner dan 0,3?"). Daarna werken ze zelf verder.
 Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (opdracht 1 alleen, opdracht 2 in het tweetal dat ik heb samengesteld, bestuurder en navigator wisselen na drie minuten; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 3, vwo opdracht 4, daarna opdracht 5).
-Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 1.
+Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1.
 De computer starten kost een minuut of twee. Opdracht 1 is op papier en kan meteen. Opdracht 2 heeft Python nodig.
 Opdracht 1 en 2 passen in de tijd (4 plus 6 minuten, met 2 minuten opstarten erbij; de timer staat op 11). Opdracht 3 (havo, 6 minuten) en 4 (vwo, 8 minuten) zijn voor wie klaar is of huiswerk.
 Ik loop eerst langs wie bij controle 1 of 2 twijfelde en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".

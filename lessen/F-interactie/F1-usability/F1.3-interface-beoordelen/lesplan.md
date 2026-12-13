@@ -68,7 +68,7 @@ Vroegen de exit-tickets van F1.2 om extra aandacht voor regel 5 en 9, gebruik da
 
 **Slides 3 tot 6, 10 minuten.**
 
-1. Slide 3, 3 minuten: een leerling doet de taak in Pauzehap op het scherm dat de klas ziet. Zeg dat de app bewust niet af is, en zeg niets over wat er misgaat. Doet de leerling alles meteen goed, laat het dan nog eens doen "zoals iemand die haast heeft".
+1. Slide 3, 3 minuten: een leerling doet de taak in Pauzehap op het scherm dat de klas ziet. Zeg dat de app nog niet af is, en zeg niets over wat er misgaat. Doet de leerling alles meteen goed, laat het dan nog eens doen "zoals iemand die haast heeft".
 2. Slide 4, 3 minuten: iedereen zoekt alleen problemen op de plaat (opdracht 1). Laat daarna met de vingers aangeven hoeveel: 1 of 2, 3 of 4, 5 of meer.
 3. Slide 5, 3 minuten: laat eerst voorspellen hoeveel problemen het zijn. Vraag na elke klik "Wie had deze?" Bij de laatste: "Acht. Wie vond ze allemaal?" Niemand: één beoordelaar mist veel.
 4. Slide 6, 1 minuut: tweetallen kiezen twee van de acht die eerst moeten. De klas is het niet eens. Schrijf hun redenen op het bord ("komt vaak voor", "kost geld"); ze komen terug op slide 10.
@@ -77,7 +77,7 @@ De acht problemen, met de regel: 1 Voeg toe geeft geen teken (1), 2 namen als M-
 
 **Slide 8, 1 minuut.** De klacht in drie delen uit F1.1 en de regels uit F1.2 komen nu samen in één beoordeling.
 
-**Slides 10 en 11, 2 minuten.** Koppel de redenen op het bord aan de drie vragen. Daarna de schaal: 1 cosmetisch, 2 klein, 3 groot, 4 ramp.
+**Slides 10 en 11, 2 minuten.** Koppel de redenen op het bord aan de drie vragen. Daarna de schaal: 1 cosmetisch, 2 klein, 3 groot, 4 ramp. Sluit af met een wisbordvraag: "Een kleine spelfout die iedereen ziet maar niemand stoort: 1 of 4?" (1: vaak is niet hetzelfde als erg).
 
 ## Voordoen (hardop denken)
 
@@ -107,7 +107,7 @@ De acht problemen, met de regel: 1 Voeg toe geeft geen teken (1), 2 namen als M-
 
 ## Begeleide inoefening en controle van begrip
 
-Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Bij twijfel tussen twee cijfers is een cijfer verschil goed, als de leerling de drie vragen noemt.
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Bij twijfel tussen twee cijfers is een cijfer verschil goed, als de leerling de drie vragen noemt. Twijfelt de klas op slide 13, geef dan geen cijfer maar vraag: "Hoe vaak, hoe erg en kun je het omzeilen?"
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
@@ -182,9 +182,9 @@ Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) met de plaat [pauzehap.svg](pauzehap.svg) en de rubric (één per leerling, op A4 in zwart-wit leesbaar) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met de plaat [pauzehap.svg](pauzehap.svg) en de rubric (één per leerling, op A4 in zwart-wit leesbaar).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
-- Pauzehap is geen echte app; er staan geen echte merken of schermafbeeldingen van echte producten in. Verandert er iets in `Pauzehap.vue`, pas dan ook `pauzehap.svg` aan.
+- Pauzehap is geen echte app; er staan geen echte merken of schermafbeeldingen van echte producten in.
 - De rubric en het cijfer zijn een voorstel. Het examenprogramma (examenblad.nl) noemt bij F1 "evalueren met heuristieken"; hoe je dat beoordeelt, kiest de school.
 - Bronnen: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", CHI '94 (1994); Nielsen en Mack (red.), Usability Inspection Methods (Wiley, 1994); Nielsen en Landauer, "A mathematical model of the finding of usability problems", INTERCHI '93 (1993). De ernstschaal van Nielsen loopt van 0 tot 4; deze les begint bij 1, omdat iets wat geen probleem is niet op de lijst komt. https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/, geraadpleegd 8 december 2026.

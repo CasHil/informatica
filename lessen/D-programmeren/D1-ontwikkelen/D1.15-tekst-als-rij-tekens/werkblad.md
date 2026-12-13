@@ -127,20 +127,24 @@ zin = "Hoi Sam!"
 
 Doe dit op de computer.
 
-**a.** Maak dit programma af. Het telt hoe vaak de letter in de zin voorkomt en print dat aantal.
+**a.** Dit programma telt hoe vaak de letter `e` in een zin voorkomt. Voorspel eerst wat het print bij `een kleine kikker` en bij `Een kleine kikker`. Voer het programma daarna uit. Wat valt je op?
 
 ```python
 zin = input("Typ een zin: ")
-letter = input("Welke letter tel ik? ")
+aantal = 0
+for teken in zin:
+    if teken == "e":
+        aantal = aantal + 1
+print("Aantal keer e:", aantal)
 ```
 
-Test met de zin `een kleine kikker` en de letter `e`. Test daarna met `Een kleine kikker`. Wat valt je op?
-
-**b.** In een gebruikersnaam mogen geen spaties staan. Schrijf een programma dat een naam vraagt en een nieuwe tekst opbouwt waarin elke spatie een laag streepje (`_`) is. Bij `Sam de Vries` print het `Sam_de_Vries`.
+Pas het programma nu aan, zodat het zelf vraagt welke letter het moet tellen (`letter = input("Welke letter tel ik? ")`).
 
 > **Zo werkt `.lower()`.** `zin.lower()` geeft een nieuwe tekst in kleine letters terug. `zin` zelf verandert niet. Wil je de nieuwe tekst houden, schrijf dan `zin = zin.lower()`.
 
-**c.** Verbeter je programma van a met `.lower()`. Bij `Een kleine kikker` en de letter `e` moet er nu 5 uitkomen. Werkt het ook als je de hoofdletter `E` als letter intypt? Zo niet, verbeter het.
+**b.** Verbeter je programma van a met `.lower()`. Bij `Een kleine kikker` en de letter `e` moet er nu 5 uitkomen. Werkt het ook als je de hoofdletter `E` als letter intypt? Zo niet, verbeter het.
+
+**c.** In een gebruikersnaam mogen geen spaties staan. Schrijf een programma dat een naam vraagt en een nieuwe tekst opbouwt waarin elke spatie een laag streepje (`_`) is. Bij `Sam de Vries` print het `Sam_de_Vries`.
 
 ## Opdracht 4: cijfers optellen en een woord omkeren
 

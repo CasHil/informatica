@@ -77,7 +77,7 @@ Vraag: "Klopt je voorspelling? Wat kost meer: smaller of verder?" Een leerling l
 
 **Slides 9 en 10, 3 minuten.** Zet W op 10 mm en D op 120 mm: moeilijk. Zet dan **Doel aan de rand** aan. Zeg: "De cursor stopt aan de rand. Je kunt niet te ver schieten, dus het doel is heel breed." Een knop met een strookje ruimte tot de rand wint niets. Slide 10 is moment 3.
 
-**Slides 11 tot 13, 5 minuten.** Vraag eerst: "Bij twee opties is de balk 0,35 seconde. Hoe hoog wordt hij bij vier?" Klik de balken: elke verdubbeling kost 0,15 seconde erbij. Koppel het aan B1.3: "log2(n) is het aantal ja-neevragen om uit n opties te kiezen." Zeg erbij dat de wet geldt voor opties die je kent; een lange onbekende lijst moet je afzoeken. Slide 13 is moment 4.
+**Slides 11 tot 13, 5 minuten.** Vraag eerst: "Bij twee opties is de balk 0,35 seconde. Hoe hoog wordt hij bij vier?" Klik de balken: elke verdubbeling kost 0,15 seconde erbij. Koppel het aan B1.3: "log2(n) is het aantal ja-neevragen om uit n opties te kiezen." Zeg erbij dat de wet geldt voor opties die je kent; een lange onbekende lijst moet je afzoeken. Slide 13 is moment 4; pas het daarna toe op één concreet geval: "Een menu gaat van 8 naar 16 opties. Hoeveel tijd komt er ongeveer bij?" (0,15 s.)
 
 ## Voordoen (hardop denken)
 
@@ -113,7 +113,7 @@ Wat een fout antwoord betekent:
 - Moment 4, A: de leerling denkt dat twee keer zoveel opties twee keer zoveel tijd kosten.
 - Moment 5, 1: de leerling kijkt naar de volgorde of de naam, niet naar D : W.
 
-**Slide 15, 4 minuten.** Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis. Tweetallen schrijven "1" of "2" en één zin met D : W. Goed: 2 (vwo: ID 1,22 tegen 3,75). Vraag daarna: "Hoe verbeter je ontwerp 1?"
+**Slide 15, 4 minuten.** Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis. Tweetallen schrijven "1" of "2" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag ("Wat is hier D en wat is W?"). Goed: 2 (vwo: ID 1,22 tegen 3,75). Vraag daarna: "Hoe verbeter je ontwerp 1?"
 
 ## Zelfstandig werken
 
@@ -170,7 +170,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - [Tikbladen](tikbladen.svg): vier borden op A4 liggend, één per tweetal. Print op 100%, niet "passend maken". Zonder printer tekenen tweetallen de borden met een liniaal (reken dan een minuut extra).
 - Wisbordjes en stiften, pennen, een klok of stopwatch, rekenmachines en briefjes voor het exit-ticket.
 - Slide 4, 7 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

@@ -94,7 +94,9 @@ Bij elke stap is de keuze eenduidig; er is geen gelijkspel.
 
 **a.** (T1) `[8, 4, 12]` en `[0, 4, 4, 4, 4, 4, 4]`.
 
-**b.** (T2) Een mogelijke oplossing:
+**b.** (T1) Verander `kleur = "."` in `kleur = "#"`. Dan geeft `stukken("####....####....####....")` de lijst `[4, 4, 4, 4, 4, 4]` terug (geen 0 meer vooraan).
+
+**c.** (T2) Een mogelijke oplossing:
 
 ```python
 def terug(lijst):

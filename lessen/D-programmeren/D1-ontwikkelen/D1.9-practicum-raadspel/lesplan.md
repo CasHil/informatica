@@ -67,7 +67,7 @@ Ging vraag 4 van het exit-ticket van D1.8 slecht, of is slide 15 daar vervallen,
 | 2 | 7 en 8 | Klein beginnen: fase 1 heeft geen lus. Elke eis wordt een stukje code, en elk stukje test je meteen | Hoe `import` en `random` werken (D1.21) |
 | 3 | 11 tot 13 | Per fase: plan, bouwen, testen, aftekenen. Een test heeft een invoer en een verwachte uitkomst | Functies, `break`, controle van de invoer |
 
-Bewust niet in deze les: `def` (D1.10), de halveertactiek (komt terug in B1.3) en foute invoer (wie letters typt, krijgt een ValueError; dat mag vandaag).
+Niet in deze les: `def` (D1.10), de halveertactiek (komt terug in B1.3) en foute invoer (wie letters typt, krijgt een ValueError; dat mag vandaag).
 
 **Slides 3 en 4, 5 minuten.**
 
@@ -75,7 +75,7 @@ Bewust niet in deze les: `def` (D1.10), de halveertactiek (komt terug in B1.3) e
 2. Slide 4: "Dit spel ga je bouwen. Wat moet het programma allemaal kunnen? Schrijf met je buur drie dingen op. Begin elke zin met: Het programma …" Eén wisbordje per tweetal, anderhalve minuut.
 3. Schrijf op het bord wat je ziet: kiest een getal, vraagt een gok, zegt hoger of lager, gaat door tot het goed is, telt de pogingen.
 4. Vraag: "Wat doet het programma maar één keer? Wat steeds opnieuw?"
-5. Nu pas de naam: dit zijn eisen. Een eis zegt wat het programma moet kunnen, niet hoe de code eruitziet. Zet een streep in de lijst: erboven fase 1, eronder fase 2 en 3.
+5. Nu pas de naam: dit zijn eisen. Een eis zegt wat het programma moet kunnen, niet hoe de code eruitziet. Stel moment 2 op het wisbordje: "Is `while gok != geheim:` een eis, ja of nee?" (nee). Zet daarna een streep in de lijst: erboven fase 1, eronder fase 2 en 3.
 
 **Verbinding:** op slide 8 hoort bij elk stuk code een eis van slide 7 en een blokje van het schema van slide 6.
 
@@ -114,7 +114,7 @@ Zeg daarna: "Hoe weet ik of het klopt als ik het geheim niet ken? Tijdens het bo
 | 4 | 7 en 8 | "De gok is te laag: elif. Ik typ iets onder het spiekgetal: Hoger." |
 | 5 | 9 en 10 | "Niet te hoog en niet te laag? Dan is hij goed: else. Ik typ het spiekgetal: Goed geraden." |
 
-Sluit af met: "Drie tests, voor elke tak één. Fase 1 werkt en ik bewaar hem. Gaat fase 2 stuk, dan zit de fout in het nieuwe stuk." Haakt iemand af, zet slide 8 dan terug en laat een leerling zeggen welke tak nu draait. De regel met `while` doe je niet voor: die stond op slide 2.
+Sluit af met: "Drie tests, voor elke tak één. Fase 1 werkt en ik bewaar hem. Gaat fase 2 stuk, dan zit de fout in het nieuwe stuk." Stel moment 3 op het wisbordje: "Is 'ik heb het gespeeld en het werkte' een goede test, ja of nee?" (nee: een test noemt een invoer en de verwachte uitkomst). Haakt iemand af, zet slide 8 dan terug en laat een leerling zeggen welke tak nu draait. De regel met `while` doe je niet voor: die stond op slide 2.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -123,15 +123,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 4 | Drie dingen die het programma moet kunnen | Zinnen die zeggen wat, niet hoe | 1 | Geen norm: dit is het begin van de eisen |
-| 2 | 9 | Geheim 37, gok 50. Wat zegt het programma? | B (Lager) | 2 | Slide 8 terug, de drie tests hardop |
-| 3 | 10 | Fase 2: welke regels komen in de lus? | C (4 tot en met 10) | 2 | Slide 6, klik 5. Niemand typt voor dit goed gaat |
-| 4 | 12 | Fase 3: waar zet je `pogingen = 0`? | A (boven de lus) | 2 | Spoortabel op het bord met `gok` en `pogingen` |
+| 2 | 4 | Is `while gok != geheim:` een eis, ja of nee? | Nee | 1 | Vergelijk op het bord met een zin die begint met "Het programma …" |
+| 3 | 8 | Is "ik heb het gespeeld en het werkte" een goede test, ja of nee? | Nee | 3 | Wijs de kolommen van de testtabel op het werkblad aan: invoer en verwacht |
+| 4 | 9 | Geheim 37, gok 50. Wat zegt het programma? | B (Lager) | 2 | Slide 8 terug, de drie tests hardop |
+| 5 | 10 | Fase 2: welke regels komen in de lus? | C (4 tot en met 10) | 2 | Slide 6, klik 5. Niemand typt voor dit goed gaat |
+| 6 | 12 | Fase 3: waar zet je `pogingen = 0`? | A (boven de lus) | 2 | Spoortabel op het bord met `gok` en `pogingen` |
 
 Wat een fout antwoord betekent:
 
-- Moment 2, A (Hoger): leest de melding als oordeel over de gok. Herhaal de afspraak: de melding zegt waar het geheim zit. D (niets): denkt dat er zonder lus niets gebeurt.
-- Moment 3, A (3 tot 10): elke ronde een nieuw geheim, het spel is niet te winnen. B (alleen 4): geen aanwijzing meer. D (5 tot 10): de gok verandert nooit, een oneindige lus.
-- Moment 4, B (bovenaan in de lus): de teller begint elke ronde opnieuw, zoals `totaal = 0` in het blok (D1.8, opdracht 4d). C (onderaan in de lus) en D (onder de lus): een NameError, want het vakje bestaat nog niet als er 1 bij moet.
+- Moment 2, ja: de leerling verwart een eis (wat het programma doet) met code (hoe je het bouwt).
+- Moment 3, ja: de leerling denkt dat één keer spelen genoeg is. Een test noemt de invoer én de verwachte uitkomst, voor elke tak één.
+- Moment 4, A (Hoger): leest de melding als oordeel over de gok. Herhaal de afspraak: de melding zegt waar het geheim zit. D (niets): denkt dat er zonder lus niets gebeurt.
+- Moment 5, A (3 tot 10): elke ronde een nieuw geheim, het spel is niet te winnen. B (alleen 4): geen aanwijzing meer. D (5 tot 10): de gok verandert nooit, een oneindige lus.
+- Moment 6, B (bovenaan in de lus): de teller begint elke ronde opnieuw, zoals `totaal = 0` in het blok (D1.8, opdracht 4d). C (onderaan in de lus) en D (onder de lus): een NameError, want het vakje bestaat nog niet als er 1 bij moet.
+
+Formuleer na moment 5 samen met de klas het plan van fase 1 op het bord (drie zinnen voor op het werkblad). Help met een vraag ("Wat doet het programma als eerste?") in plaats van het voor te zeggen. Daarna begint het practicum.
 
 **Het aftekenen.** De leerling steekt een hand op als een fase klaar is. Je doet drie dingen:
 
@@ -151,7 +157,7 @@ Fase 1 mag een buur aftekenen die zelf fase 1 door jou afgetekend heeft. Fase 2 
 
 ## Zelfstandig werken
 
-**Slides 11 tot 13, 23 minuten**, met de wisbordvraag van slide 12 ertussen. Begin pas als moment 3 goed ging. Wie daarna nog twijfelt, bouwt fase 1 de eerste minuten met jou, met slide 8 erbij.
+**Slides 11 tot 13, 23 minuten**, met de wisbordvraag van slide 12 ertussen. Begin pas als moment 5 goed ging. Wie daarna nog twijfelt, bouwt fase 1 de eerste minuten met jou, met slide 8 erbij.
 
 Slide 11 geeft de route: fase 1, 2 en 3. De eerste twee minuten werkt iedereen alleen. Slide 13: havo tot en met fase 3, vwo tot en met fase 4. Wie in een tweetal werkt aan één computer: wie niet typt, leest het plan voor en bedenkt de test, en per fase wissel je. Bij het aftekenen kies jij wie antwoordt.
 
@@ -191,7 +197,7 @@ Geef geen code; wijs naar het plan of stel een vraag. Veel gezien:
 
 Let bij vraag 1 op twee dingen: is de eis te testen (er staat een getal in, niet "bijna"), en heeft de test een invoer én een verwachte uitkomst?
 
-Huiswerk: het spel afmaken tot en met de eigen fase (havo 3, vwo 4) en de terugblik. Havo ongeveer 15 minuten, vwo ongeveer 25. Fase 5 en de uitbreidingen zijn vrijwillig. Inleveren: het programma en het werkblad. Het beoordelingsmodel staat in de [antwoorden](antwoorden.md).
+Huiswerk: het spel afmaken tot en met de eigen fase (havo 3, vwo 4) en de terugblik. Havo ongeveer 15 minuten, vwo ongeveer 25. Fase 5 en de uitbreidingen zijn vrijwillig. Inleveren: het programma en het werkblad. Beoordeel op plan, eisen, werking, testen, leesbaarheid en uitleg bij het aftekenen.
 
 Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te testen … %. Vraag 2 goed … %. Vraag 3 fase 3 of hoger … %, fase 2 … %, fase 1 of niets … %. Wie fase 2 niet haalde, krijgt de oplossing van fase 2 mee en maakt er thuis een spoortabel bij (geheim 37, gokken 50, 25 en 37). Loop in D1.10 tijdens het zelfstandig werken eerst bij die leerlingen langs. Heeft minder dan 80% vraag 1 goed, bespreek dan de beste eis met test klassikaal.
 
@@ -215,19 +221,19 @@ Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te te
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Alles wat bij het spel hoort, moet in de lus | A bij moment 3; `randint` in het blok | Laat op slide 6 voorspellen waar de pijl heen gaat | Slide 6: wat één keer, wat steeds opnieuw? | hypothese |
+| Alles wat bij het spel hoort, moet in de lus | A bij moment 5; `randint` in het blok | Laat op slide 6 voorspellen waar de pijl heen gaat | Slide 6: wat één keer, wat steeds opnieuw? | hypothese |
 | Een vakje hoeft pas te bestaan als je het vult | NameError bij `while gok != geheim:` | Planvraag 2c vóór het typen | De vraag wordt al vóór de eerste gok gesteld | hypothese |
 | De voorwaarde zegt wanneer de lus stopt | `while gok == geheim:`; D op slide 2 | Lees de regel op slide 2 hardop | "Zolang … ga ik door" | hypothese |
-| "Lager" betekent dat mijn gok te laag is | A bij moment 2 | Zeg de afspraak op slide 7 | De melding zegt waar het geheim zit | hypothese |
-| Als het één keer werkt, werkt het | Test alleen de goede gok | De testtabel vóór het aftekenen | Voor elke tak één test | hypothese |
+| "Lager" betekent dat mijn gok te laag is | A bij moment 4 | Zeg de afspraak op slide 7 | De melding zegt waar het geheim zit | hypothese |
+| Als het één keer werkt, werkt het | Ja bij moment 3; test alleen de goede gok | De testtabel vóór het aftekenen | Voor elke tak één test | hypothese |
 | De teller hoort bij de goede gok | `pogingen + 1` in de `else` | Planvraag 3b vóór het typen | Spoortabel met drie gokken | hypothese |
 | `and` en `or` maken hier niets uit (fase 4) | Na een goede gok vraagt het spel door | Planvraag 4a vóór het typen | Lees de voorwaarde hardop voor "geraden bij poging 3" | hypothese |
 | Eerst alles typen, dan testen gaat sneller | Tientallen regels zonder één keer uitvoeren | Teken per fase af | Terugblik, vraag b | hypothese |
-| Een eis is een stukje code | Schrijft `while gok != geheim` als eis | Het voorbeeld van slide 7 | Een eis begint met "Het programma …" | hypothese |
+| Een eis is een stukje code | Ja bij moment 2; schrijft `while gok != geheim` als eis | Het voorbeeld van slide 7 | Een eis begint met "Het programma …" | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md) met een oplossing per fase, de aftekenvragen en het beoordelingsmodel.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Een computer met Python per leerling (bijvoorbeeld Thonny), of per tweetal. Controleer vooraf dat leerlingen een bestand kunnen bewaren.
 - Het spel (de oplossing van fase 3) klaar in de editor op het grote scherm, voor slide 3.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen.

@@ -92,7 +92,7 @@ clicks: 3
 DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de leerlingen hebben net gezien dat vijf runs te weinig zijn.
 Waarom dit ertoe doet: wie met toeval werkt en een simulatie te weinig keer draait, kan alles beweren. Onderzoekers draaien vaak, veranderen één ding tegelijk en zeggen alleen wat hun model laat zien.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien: dat zijn de criteria.
-Doel 1 controleer ik bij CONTROLE 1 en in het exit-ticket, doel 2 bij CONTROLE 2 en in het exit-ticket, doel 3 bij CONTROLE 3 en 4 en in het exit-ticket.
+Doel 1 controleer ik bij CONTROLE 1 en 2 en in het exit-ticket, doel 2 bij CONTROLE 3 en in het exit-ticket, doel 3 bij CONTROLE 4 en 5 en in het exit-ticket.
 -->
 
 ---
@@ -122,9 +122,10 @@ gemiddelde, kleinste, grootste, op_gang = proef(0, 100)
 `69.65  1  100  74`
 
 <!--
-UITLEG stap 1, vervolg (0:13 tot 0:14). proef(gevaccineerd, herhalingen) draait een_run zo vaak en geeft vier getallen terug: het gemiddelde aantal ziek geweest, de kleinste en de grootste uitkomst, en in hoeveel runs de epidemie op gang kwam (10 of meer ziek geweest).
+UITLEG stap 1, vervolg en CONTROLE 1 (0:13 tot 0:14). proef(gevaccineerd, herhalingen) draait een_run zo vaak en geeft vier getallen terug: het gemiddelde aantal ziek geweest, de kleinste en de grootste uitkomst, en in hoeveel runs de epidemie op gang kwam (10 of meer ziek geweest).
 De getallen hier komen van mijn reeks (seed 1, zie het lesplan; het gemiddelde is exact 69,65); op de computers van de leerlingen staan andere getallen, in dezelfde buurt, tenzij ze seed=1 meegeven.
 Ik vraag: "Wat zegt kleinste = 1?" In een run was alleen de eerste zieke ziek. "En 74?" In 74 van de 100 runs kwam de epidemie op gang.
+Wisbordvraag (controle 1, doel 1): "Je draait een_run(0) één keer en krijgt 92 zieken. Is dat een proef, ja of nee?" Goed is nee: dat is één run, een proef is een reeks runs met dezelfde instellingen.
 Ik lees de regel van links naar rechts met de waarden hardop: links vier namen voor vier getallen, rechts de functie met twee getallen. Haakt een leerling af, dan ga ik terug naar slide 6 en wijs ik het gemiddelde aan.
 We kijken niet in de code van proef en een_run: de leerlingen kennen een_run uit R2.1; proef staat op het werkblad.
 -->
@@ -138,7 +139,7 @@ clicks: 1
 <Keuze :opties="['Alleen het gemiddelde', 'Gemiddelde, kleinste, grootste en hoe vaak op gang', 'Alleen de grootste uitkomst', 'De uitkomst van run 1']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:15). Alle wisbordjes gaan tegelijk omhoog. Goed is B.
+CONTROLE 2 (0:14 tot 0:15). Alle wisbordjes gaan tegelijk omhoog. Goed is B.
 Wie A kiest, verbergt de twee groepen: dan ga ik terug naar slide 6. Wie C kiest, laat zien wat maximaal kan gebeuren, niet wat meestal gebeurt. Wie D kiest, doet wat Sam deed.
 Heeft minder dan 80% het goed, dan laat ik slide 6 nog eens zien met de vraag "welk getal laat zien dat er twee groepen zijn?"
 -->
@@ -163,7 +164,7 @@ Komt dat door het vaccin of door minder contacten?
 <!--
 UITLEG stap 2 (0:15 tot 0:17). Eén nieuw idee: verander één ding per keer. Proef P en Q verschillen op twee plekken. Het gemiddelde zakt van 69,7 naar 4,5, maar je weet niet waardoor. (Beide met 100 runs en seed 1: proef(0, 100) en proef(40, 100, contacten=2); in 100 runs zit nog toeval.)
 Bij klik 1 komt de vraag. Twee leerlingen zeggen het: "Dat weet je niet." Ik zeg: "Een eerlijke proef verandert één instelling en houdt de rest gelijk. Alleen dan kun je het verschil aan die instelling toeschrijven."
-Het woord "variabele" laat ik bewust weg: "instelling" kennen ze uit R1.1.
+Het woord "variabele" laat ik weg: "instelling" kennen ze uit R1.1.
 -->
 
 ---
@@ -182,7 +183,7 @@ clicks: 1
 <Keuze :opties="['P en Q', 'P en R', 'Q en S', 'R en S']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:17 tot 0:19). Alle wisbordjes gaan tegelijk omhoog. Goed is A: bij P en Q verschilt alleen het aantal gevaccineerden.
+CONTROLE 3 (0:17 tot 0:19). Alle wisbordjes gaan tegelijk omhoog. Goed is A: bij P en Q verschilt alleen het aantal gevaccineerden.
 Wie B kiest, vergelijkt twee proeven die ook in contacten verschillen. Wie C of D kiest, vergelijkt proeven die in twee of drie instellingen verschillen.
 Bij elk verkeerd antwoord vraag ik: "Welke instellingen verschillen?" De klas telt ze.
 Heeft minder dan 80% het goed, dan zet ik de tabel op het bord, met een kleur per instelling die verschilt.
@@ -256,7 +257,7 @@ clicks: 1
 <Keuze :opties="['Vaccineren van 60% voorkomt elke epidemie', 'De simulatie bewijst dat vaccineren in het echt werkt', 'In dit model kwam de epidemie bij 60 gevaccineerden in 21 van 100 runs op gang', 'Meer vaccineren is altijd beter']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:30). Alle wisbordjes gaan tegelijk omhoog. Goed is C: getallen, binnen het model.
+CONTROLE 4 (0:29 tot 0:30). Alle wisbordjes gaan tegelijk omhoog. Goed is C: getallen, binnen het model.
 Wie A kiest, vergeet de 21 van 100 runs: er was wel degelijk een epidemie. Wie B kiest, springt van model naar echt. Wie D kiest, trekt een regel uit vijf punten.
 Heeft minder dan 80% het goed, dan laat ik slide 13 nog eens zien en leg ik elke optie langs de drie delen.
 -->
@@ -279,8 +280,8 @@ In dit model groeit het gemiddeld aantal ziek geweest van 6,8 naar 95,8 als de k
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Werkblad opdracht 1. Ik doe: is dit een eerlijke proef? (1a: alleen de kans verandert; de rest gelijk, 100 runs.) Wij doen: een conclusie met de drie delen op het bord. Jij doet: de conclusie voor de kleinste en de grootste kans, zelf op je wisbordje.
-CONTROLE 4: iedereen schrijft één zin op het wisbordje en houdt het bordje tegelijk omhoog. Ik loop langs en controleer drie dingen: "in dit model", getallen, voorwaarden. Na klik 1 laat ik de zin zien die ik zelf zou schrijven.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Werkblad opdracht 1. Ik doe: is dit een eerlijke proef? (1a: alleen de kans verandert; de rest gelijk, 100 runs.) Wij doen: een conclusie met de drie delen op het bord. Jij doet: de conclusie voor de kleinste en de grootste kans, zelf op je wisbordje.
+CONTROLE 5: iedereen schrijft één zin op het wisbordje en houdt het bordje tegelijk omhoog. Ik loop langs en controleer drie dingen: "in dit model", getallen, voorwaarden. Na klik 1 laat ik de zin zien die ik zelf zou schrijven.
 Veelgemaakte fouten: "de ziekte is gevaarlijker" (het model telt alleen hoeveel mensen ziek zijn geweest, niet hoe erg), geen getallen, geen voorwaarden. Heeft minder dan 80% het goed, dan doen we opdracht 1c samen.
 -->
 
@@ -296,11 +297,11 @@ Veelgemaakte fouten: "de ziekte is gevaarlijker" (het model telt alleen hoeveel 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1c samen en pas daarna de computer. Ze openen epidemie.py en typen de proef van opdracht 2 onderaan.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c samen en pas daarna de computer. Ze openen epidemie.py en typen de proef van opdracht 2 onderaan.
 Ik zeg de zes punten: wat (opdracht 2, vwo ook opdracht 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 5).
-Wie bij controle 3 of 4 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat dit een eerlijke proef is?" of "Wat is je volgende stap?".
-Tijd: ongeveer 3 minuten opstarten (bestand openen, draaien), 2 minuten proef draaien, 2 minuten tabel, 3 minuten conclusie. Wie geen computer heeft, werkt opdracht 1 en 2a tot en met 2c op papier met de uitkomsten in de antwoorden en begint thuis met de computer.
-Ik loop eerst langs wie bij controle 2 of 4 twijfelde. Opdracht 4 en 5 zijn huiswerk, voor vwo ook opdracht 6.
+Wie bij controle 4 of 5 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat dit een eerlijke proef is?" of "Wat is je volgende stap?".
+Tijd: ongeveer 3 minuten opstarten (bestand openen, draaien), 2 minuten proef draaien, 2 minuten tabel, 3 minuten conclusie. Wie geen computer heeft, werkt opdracht 1 en 2a tot en met 2c op papier met de uitkomsten uit het lesplan en begint thuis met de computer.
+Ik loop eerst langs wie bij controle 3 of 5 twijfelde. Opdracht 4 en 5 zijn huiswerk, voor vwo ook opdracht 6.
 -->
 
 ---

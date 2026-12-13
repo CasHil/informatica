@@ -106,7 +106,7 @@
       },
       {
         "vraag": "Wat ziet het programma van het signaal tussen twee metingen?",
-        "antwoord": "Alles: wat de spanning daar doet, blijft onzichtbaar. Meet je te zelden, dan kan een snelle piek er dwars doorheen glippen."
+        "antwoord": "Niets: wat de spanning daar doet, blijft onzichtbaar. Meet je te zelden, dan kan een snelle piek er dwars doorheen glippen."
       }
     ],
     "kern": "Een computer bewaart een vloeiende spanning als heel getal: hij meet op vaste momenten en rondt elke meting af. Daarbij gaat altijd een klein stukje verloren."

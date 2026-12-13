@@ -12,7 +12,7 @@ layout: cover
 Mensen en techniek samen
 
 <!--
-Les F4.2. Vorige les: F4.1 (social engineering). Daarna volgt in de kaart het eindproject (P.1); deze les bouwt daar niet op voor.
+Les F4.2. Vorige les: F4.1 (social engineering). Daarna volgt het eindproject (P.1); deze les bouwt daar niet op voort.
 Klaarleggen: wisbordjes en stiften, werkblad F4.2 (één per leerling), exit-tickets.
 Vooraf: kijk bij de exit-tickets van F4.1 (vraag 2) of de klas "stop, controleer, meld" nog kent.
 -->
@@ -72,6 +72,7 @@ build: words
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Een regel die tegen onze natuur ingaat (gemak, haast, vergeten), verliest.
 Een goede afspraak maakt het veilige pad het gemakkelijke pad, en laat de techniek het zware werk doen.
+CONTROLE 1 (doel 2): ik vraag op wisbordjes: "Is het gebruiken van een wachtwoordmanager een omweg, ja of nee?" Goed: nee, het is een veilige én makkelijke weg; een geeltje is wel een omweg. Onder de 80%: zet de wachtwoordmanager op slide 4 naast het geeltje.
 -->
 
 ---
@@ -109,6 +110,7 @@ Klik 1: wachtwoordmanager en tweestapsverificatie. De techniek doet de stap; de 
 Klik 2: updatebeleid. Een update dicht een bekend gat; de afspraak zorgt dat hij gedaan wordt.
 Koppel aan E2.3: de tweede stap en updates horen bij de toepassingslaag (voor een besturingssysteem: de logische laag), een back-up bij de fysieke laag.
 Wat er niet bij komt: hoe je zo'n afspraak schrijft. Dat komt bij slide 13.
+CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Is de regel 'iedereen moet goed opletten' een technische maatregel, ja of nee?" Goed: nee, dat is een regel voor mensen; automatische updates zijn wel techniek. Onder de 80%: zet "automatische updates" naast "goed opletten".
 -->
 
 ---
@@ -120,7 +122,7 @@ clicks: 1
 <Keuze :opties="['De wachtwoorden worden hashes', 'Eén gestolen wachtwoord is genoeg', 'De site wordt trager', 'De updates stoppen']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 3 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Wie A kiest, haalt twee dingen door elkaar: een hash beschermt de opgeslagen wachtwoorden, niet het inloggen.
 Wie C of D kiest, ziet de verbinding tussen afspraak en techniek niet. Terug naar slide 7, klik 1.
 Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld, nu met updates: "wat gebeurt er als niemand updatet?"
@@ -149,7 +151,7 @@ clicks: 1
 <Keuze :opties="['Vierogenprincipe', 'Incidentplan', 'Minste rechten', 'Updatebeleid']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:20 tot 0:21). Doel 1. De klas gebruikt de wisbordjes.
+CONTROLE 4 (0:20 tot 0:21). Doel 1. De klas gebruikt de wisbordjes.
 Goed: C. Wie A kiest, ziet "meer dan één persoon", maar hier heeft één persoon een recht en de rest niet. Bij vierogen moeten twee mensen tekenen.
 Wie B of D kiest, kent de namen van de afspraken nog niet. Terug naar slide 9 en laat de klas de afspraak in eigen woorden zeggen.
 Heeft minder dan 80% het goed, dan zeg ik: "Wie heeft welk recht?" Dat helpt bij het onderscheid met vierogen.
@@ -178,7 +180,7 @@ clicks: 1
 <Keuze :opties="['Niets doen, het valt vast mee', 'De naam noemen in de groepsapp', 'Het lid de toegang ontzeggen', 'Bedanken en het incidentplan volgen']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:24 tot 0:25). Doel 1 en 2. De klas gebruikt de wisbordjes. Ik vraag: "Wat is de beste reactie van de club?"
+CONTROLE 5 (0:24 tot 0:25). Doel 1 en 2. De klas gebruikt de wisbordjes. Ik vraag: "Wat is de beste reactie van de club?"
 Goed: D. Wie A kiest, maakt het lek groter. Wie B of C kiest, straft de melding: de volgende meldt niet.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 1. Ik vraag: "Wat wil je dat iemand de volgende keer doet?"
 -->
@@ -239,7 +241,7 @@ clicks: 1
 <Keuze :opties="['Het clubwachtwoord staat in de manager, nieuwe leden regelen dat op hun eerste avond', 'Iedereen kiest een sterk wachtwoord', 'Elke week een nieuw wachtwoord', 'Het wachtwoord hangt op het prikbord']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30). Doel 2 en 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 6 (0:29 tot 0:30). Doel 2 en 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. Het is concreet (wie, wat, wanneer), makkelijk, gesteund door techniek en dwingt niemand tot een omweg.
 Wie B kiest, kiest een wens zonder wie, wat en wanneer. Wie C kiest, kiest een zware regel die de omweg uitlokt (slide 4). Wie D kiest, heeft het makkelijk gemaakt, maar niet veilig.
 Heeft minder dan 80% het goed, dan loop ik de vier vragen van slide 13 bij elk antwoord door.
@@ -254,8 +256,8 @@ Werkblad opdracht 1. Schrijf in tweetallen één afspraak. Welke van de vier vra
 <Timer :minuten="3" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:34). Ik doe het voor bij slide 14. Daarna doen we het samen: in tweetallen schrijven ze één afspraak over meldingen voor de Fotoclub (wat meld je, aan wie, hoe snel, wat gebeurt er daarna).
-Na 3 minuten houdt elk tweetal de afspraak omhoog op het wisbordje (CONTROLE 5: schrijf-en-toon). Ik loop de rij langs en kijk: wie, wat, wanneer, zonder straf? Ik lees er twee hardop voor en vraag de klas: "Welke van de vier vragen ontbreekt?"
+BEGELEIDE INOEFENING en CONTROLE 7 (0:30 tot 0:34). Ik doe het voor bij slide 14. Daarna doen we het samen: in tweetallen schrijven ze één afspraak over meldingen voor de Fotoclub (wat meld je, aan wie, hoe snel, wat gebeurt er daarna). Twijfelt een tweetal, dan geef ik geen tekst voor maar vraag ik: "Wie meldt wat aan wie, en wanneer?"
+Na 3 minuten houdt elk tweetal de afspraak omhoog op het wisbordje (CONTROLE 7: schrijf-en-toon). Ik loop de rij langs en kijk: wie, wat, wanneer, zonder straf? Ik lees er twee hardop voor en vraag de klas: "Welke van de vier vragen ontbreekt?"
 Goed: een afspraak als "Wie iets raars ziet (mail, bericht, telefoon), meldt het dezelfde dag bij de voorzitter; de voorzitter zegt dank en straft niet."
 Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Heeft minder dan 80% het goed, dan doe ik nog één afspraak klassikaal, met de vier vragen.
 -->
@@ -272,11 +274,11 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Heef
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 6 en 7 goed gingen.
 Havo kiest vijf van de zes afspraken uit de les, schrijft per afspraak wie, wat en wanneer en noteert de techniek. Ongeveer twee minuten per afspraak, plus een minuut opstarten.
 Vwo: dezelfde vijf, zonder zinsbouw, en daarna 2c en 2d: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
 Ik zeg de zes punten: wat (havo opdracht 2a en 2b met zinsbouw, vwo 2a tot en met 2d), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; opdracht 3 en 4 zijn huiswerk) en klaar (opdracht 5).
-Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan één afspraak van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat met de vier vragen?".
+Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan één afspraak van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat met de vier vragen?".
 -->
 
 ---
@@ -303,5 +305,5 @@ Dat was het domein Interactie
 
 <!--
 AFSLUITING (0:49). Techniek zonder afspraken wordt omzeild, afspraken zonder techniek worden vergeten. Een club die beide heeft, hangt niet af van één klik of één persoon.
-Geen vooruitblik op een volgende les: de kaart noemt daarna het eindproject (P.1), en daar bouwt deze les niets op voor.
+Geen vooruitblik op een volgende les: hierna begint het eindproject (P.1), en dat bouwt hier niet op voort.
 -->

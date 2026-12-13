@@ -38,7 +38,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst met het wisselraadsel dat 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9 en 10: 6 minuten, met meerekenen.
 
-> **Loopt de les uit?** Sla de test met x = 5 op slide 10 en de speeltuin op slide 15 over. Kort het zelfstandig werken in tot opdracht 3 en 5a; de rest is huiswerk. Sla controle 1 tot en met 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla de test met x = 5 op slide 10 en de speeltuin op slide 15 over. Kort het zelfstandig werken in tot opdracht 3a en 4; de rest is huiswerk. Sla controle 3, 5, 6 en 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -67,7 +67,7 @@ Heeft minder dan 80% het goed, doe dan twee omzettingen op het bord met de kaart
 3. Vraag: "Waar ging de 7 heen? Welke instructie maakte hem kwijt?" Gebruikte een tweetal al een derde cel, laat dat tweetal uitleggen waarom.
 4. Slide 5: "A houdt maar één getal vast."
 
-**Slide 13, 2 minuten.** Eerst controle 3 op slide 12, dan de klikken. "`LAAD 5`: cel 5 is leeg, dus A is 0. `TEL 3`: in cel 3 staat 910, want daar staat `TOON 10`. A wordt 910." Zeg erbij: "Ziet een getal er raar uit, kijk dan of het een instructie is." Een fout zoek je zo: voer met de hand uit, schrijf per instructie A op en kijk waar A voor het eerst anders is dan je verwachtte.
+**Slide 13, 2 minuten.** Eerst controle 6 op slide 12, dan de klikken. "`LAAD 5`: cel 5 is leeg, dus A is 0. `TEL 3`: in cel 3 staat 910, want daar staat `TOON 10`. A wordt 910." Zeg erbij: "Ziet een getal er raar uit, kijk dan of het een instructie is." Een fout zoek je zo: voer met de hand uit, schrijf per instructie A op en kijk waar A voor het eerst anders is dan je verwachtte. Vraag op het wisbordje: "In een programma staat `TEL 5`, terwijl je het getal 5 wilt optellen. Wat moet er staan?" (`TEL #5`).
 
 **Verbinding:** op slide 13 is het vergeten hekje dezelfde fout als 206 tegenover 706 in K3.1. Op slide 9 ga je van formule via woorden naar instructies.
 
@@ -86,13 +86,13 @@ Heeft minder dan 80% het goed, doe dan twee omzettingen op het bord met de kaart
 | 6 | "`BEWAAR 11`: cel 11 is 7." |
 | 7 | "`STOP`." |
 
-Sluit af met de regel: "Voordat ik een cel overschrijf, kijk ik of de oude inhoud nog ergens anders staat."
+Sluit af met de regel: "Voordat ik een cel overschrijf, kijk ik of de oude inhoud nog ergens anders staat." Sluit af met moment 1 (tijdelijke cel) en moment 2 (overschrijven) op het wisbordje.
 
 **Slides 9 en 10, 6 minuten.** Een bestelling: 3 per kaartje plus 2 reserveringskosten. Schrijf niet meteen instructies op.
 
 1. "Eerst het plan. Het aantal kaartjes x zet ik in cel 10, de uitkomst in cel 11."
 2. "De formule is 3 keer x plus 2. Er is geen `MAAL`, dus ik laad x en tel twee keer x erbij. Dan 2 erbij: dat is een getal, dus met een hekje."
-3. "Nu pas de instructies: `LAAD 10`, `TEL 10`, `TEL 10`, `TEL #2`, `BEWAAR 11`, `TOON 11`, `STOP`."
+3. "Nu pas de instructies: `LAAD 10`, `TEL 10`, `TEL 10`, `TEL #2`, `BEWAAR 11`, `TOON 11`, `STOP`." Sluit slide 9 af met moment 4 op het wisbordje (geheugenplan).
 4. Slide 10: "Ik test met een getal waarvan ik het antwoord weet: x is 5, dus 17." Klik: 5, 10, 15, 17.
 
 ## Begeleide inoefening en controle van begrip
@@ -101,44 +101,50 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Waarom mislukte het eerste programma? | C (de 7 werd overschreven) | 2 | Slide 7, klik 1 tot 4; de klas zegt waar de 7 staat |
-| 2 | 11 | Cel 10 bevat 6. Wat komt er op het scherm? | B (20) | 1 | Voer het programma met x = 6 uit op het bord |
-| 3 | 12 | `LAAD 5`, `TEL 3`, `BEWAAR 10`, `TOON 10`, `STOP`: wat komt er op het scherm? | D (910) | 3 | Leg het nog niet uit; slide 13 laat het zien |
-| 4 | 14 | Hoeveel instructies heeft het programma van opdracht 2? | 10 | 1 | Tel samen: laden, drie keer `TEL 10`, drie keer `TEL 11`, bewaren, tonen, stoppen |
+| 1 | 7 | Is cel 11 (de cel met de uitkomst) een tijdelijke cel? | Nee | 2 | Wijs cel 12 aan: een tijdelijke cel bewaart alleen een getal tussendoor |
+| 2 | 7 | Overschrijft `LAAD 10` de inhoud van cel 10? | Nee | 2 | Wijs op slide 7 aan: `LAAD` leest alleen; alleen `BEWAAR` overschrijft een cel |
+| 3 | 8 | Waarom mislukte het eerste programma? | C (de 7 werd overschreven) | 2 | Slide 7, klik 1 tot 4; de klas zegt waar de 7 staat |
+| 4 | 9 | Is een lijst instructies al een geheugenplan? | Nee | 1 | Wijs de tabel op slide 9 aan: eerst leg je vast welk getal in welke cel staat |
+| 5 | 11 | Cel 10 bevat 6. Wat komt er op het scherm? | B (20) | 1 | Voer het programma met x = 6 uit op het bord |
+| 6 | 12 | `LAAD 5`, `TEL 3`, `BEWAAR 10`, `TOON 10`, `STOP`: wat komt er op het scherm? | D (910) | 3 | Leg het nog niet uit; slide 13 laat het zien |
+| 7 | 14 | Hoeveel instructies heeft het programma van opdracht 2? | 10 | 1 | Tel samen: laden, drie keer `TEL 10`, drie keer `TEL 11`, bewaren, tonen, stoppen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: geeft de machine de schuld. B: denkt dat A geen 7 kan vasthouden. D: zoekt de fout bij het laden in plaats van bij het bewaren.
-- Moment 2, A (18): de 2 vergeten. C (14): maar één keer x erbij. D (8): 6 + 2.
-- Moment 3, A (8): leest wat de schrijver bedoelde. B (5) of C (3): kijkt naar één instructie.
-- Moment 4, 8 of 9: te weinig `TEL`. 11: telt een instructie dubbel.
+- Moment 1, Ja: ziet nog geen verschil tussen een tijdelijke cel en de uitkomstcel.
+- Moment 2, Ja: denkt dat `LAAD` de cel leegmaakt of verandert.
+- Moment 3, A: geeft de machine de schuld. B: denkt dat A geen 7 kan vasthouden. D: zoekt de fout bij het laden in plaats van bij het bewaren.
+- Moment 4, Ja: haalt het voorbereidende plan en de instructies door elkaar.
+- Moment 5, A (18): de 2 vergeten. C (14): maar één keer x erbij. D (8): 6 + 2.
+- Moment 6, A (8): leest wat de schrijver bedoelde. B (5) of C (3): kijkt naar één instructie.
+- Moment 7, 8 of 9: te weinig `TEL`. 11: telt een instructie dubbel.
 
 **Slides 14 en 15, 6 minuten: werkblad opdracht 2.**
 
 1. Jij doet het plan voor (2a): "4k + 3p. Ik laad k en tel drie keer k erbij, dat is 4k. Dan drie keer p erbij. Bewaren, tonen, stoppen."
-2. Samen de instructies voor 4k: de klas zegt `LAAD 10` en drie keer `TEL 10`.
-3. Iedereen schrijft de rest alleen op papier. Daarna moment 4 op het wisbordje.
+2. Samen de instructies voor 4k: vraag "Welke instructie zet k eerst in A, en hoe vaak tel je k erbij?" De klas zegt `LAAD 10` en drie keer `TEL 10`.
+3. Iedereen schrijft de rest alleen op papier. Daarna moment 7 op het wisbordje.
 4. Slide 15: het programma staat al in de speeltuin, met k = 2 en p = 3. De klas voorspelt 17; klik dan op **Draai**.
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders maak je eerst opdracht 2 samen af en houd je minder tijd over. In de les is geen computer nodig.
+**Slide 16, 12 minuten.** Begin pas als controle 6 en 7 goed gingen. Anders maak je eerst opdracht 2 samen af en houd je minder tijd over. In de les is geen computer nodig.
 
-De route staat op de slide: havo maakt opdracht 3, 4, 5a en 5b, vwo opdracht 3, 5 en 7. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo opdracht 7, vwo opdracht 4.
+De route staat op de slide: havo maakt opdracht 3a, 3b, 4 en 5, vwo opdracht 3, 4 en 7. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo opdracht 7, vwo opdracht 5.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | Twee getallen omwisselen | samen | samen |
 | 2 | vastzetting | Kaartjes en popcorn | samen | samen |
-| 3 | verdieping | Drie getallen doorschuiven | in de les | in de les |
-| 4 | vastzetting | Celsius naar Fahrenheit | in de les | huiswerk |
-| 5 | verdieping | Drie programma's met een fout | a en b | a tot en met c |
+| 3 | verdieping | Drie programma's met een fout | a en b | a tot en met c |
+| 4 | verdieping | Drie getallen doorschuiven | in de les | in de les |
+| 5 | vastzetting | Celsius naar Fahrenheit | in de les | huiswerk |
 | 6 | verdieping | De machine in Python | huiswerk | huiswerk |
 | 7 | synthese | Wisselen zonder tijdelijke cel | extra | in de les |
 
 Huiswerk: opdracht 6 (computer, ongeveer 15 minuten met opstarten), plus wat niet af is. De code gebruikt alleen wat in D1 aan bod kwam; de leerling hoeft `machine.py` niet te lezen.
 
-Wie bij controle 3 of 4 onder de 80% zat, doet eerst met jou opdracht 3, met het plan al ingevuld (cel 13 is de tijdelijke cel). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5: voer uit en schrijf per instructie A op).
+Wie bij controle 6 of 7 onder de 80% zat, doet eerst met jou opdracht 4, met het plan al ingevuld (cel 13 is de tijdelijke cel). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 4 en 5) of "Hoe controleer je dat?" (opdracht 3: voer uit en schrijf per instructie A op).
 
 ## Afsluiting (exit-ticket)
 
@@ -155,10 +161,10 @@ Na de les: vraag 1: tijdelijke cel … %, geen derde cel … %. Vraag 2 goed …
 
 ## Differentiatie havo/vwo
 
-- **Havo:** een plan maken en programma's van acht tot tien instructies schrijven (opdracht 2, 3 en 4), en twee fouten vinden (5a en 5b).
-- **Vwo:** dezelfde kern, sneller. In 5c: wanneer werkt een programma zonder `STOP` toevallig? In opdracht 7: wisselen zonder tijdelijke cel, met één cel minder maar meer instructies. Die afweging komt terug in K4.1.
+- **Havo:** fouten opsporen (3a en 3b), een plan maken en programma's van acht tot tien instructies schrijven (opdracht 2, 4 en 5).
+- **Vwo:** dezelfde kern, sneller. In 3c: wanneer werkt een programma zonder `STOP` toevallig? In opdracht 7: wisselen zonder tijdelijke cel, met één cel minder maar meer instructies. Die afweging komt terug in K4.1.
 - **Sneller klaar:** opdracht 6c.
-- **Meer steun nodig:** opdracht 3 met het plan al ingevuld; de leerling schrijft alleen de instructies.
+- **Meer steun nodig:** opdracht 4 met het plan al ingevuld; de leerling schrijft alleen de instructies.
 
 ## Misconcepties
 
@@ -173,13 +179,13 @@ Na de les: vraag 1: tijdelijke cel … %, geen derde cel … %. Vraag 2 goed …
 | `BEWAAR` kopieert, dus de oude inhoud blijft ook | Het eerste wisselprogramma | Laat op slide 4 eerst voorspellen | Slide 4: draai en kijk naar cel 10 en 11 | hypothese |
 | A onthoudt de oude waarde | "A had toch nog de 7" | Zeg op slide 7 bij elke klik wat A is | Elke `LAAD` geeft A een nieuw getal | hypothese |
 | Je schrijft zonder plan van boven naar beneden | Begint meteen met instructies | Begin het voordoen met het plan (slide 9) | Slide 9: eerst het plan | hypothese |
-| `LAAD 5` is het getal 5 | Moment 3, A | Laat op slide 13 eerst voorspellen | Slide 13: 910; het hekje maakt het verschil | hypothese |
-| Een programma stopt vanzelf | Opdracht 5c: "dit werkt toch?" | Elk voorbeeld eindigt met `STOP` | Een lege cel is 0, dus `STOP`; met een getal erin gaat het mis | hypothese |
+| `LAAD 5` is het getal 5 | Moment 6, A | Laat op slide 13 eerst voorspellen | Slide 13: 910; het hekje maakt het verschil | hypothese |
+| Een programma stopt vanzelf | Opdracht 3c: "dit werkt toch?" | Elk voorbeeld eindigt met `STOP` | Een lege cel is 0, dus `STOP`; met een getal erin gaat het mis | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de instructiekaart op de achterkant) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de instructiekaart op de achterkant).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 15 hebben een speeltuin: typ een programma, geef beginwaarden, klik op **Laad** en dan op **Stap** of **Draai**. Bedien hem in het venster dat de klas ziet.
-- `machine.py` in deze map, voor opdracht 6 en K4.2. Zet het bestand waar leerlingen het kunnen ophalen. De meldingen (zoals "cel 4 bevat 7: dat is geen instructie") komen uit het bestand zelf; alleen de opmaak van de traceback verschilt per Python-versie.
+- `machine.py` (bij de bestanden van deze les), voor opdracht 6 en K4.2. Zet het bestand waar leerlingen het kunnen ophalen. De meldingen (zoals "cel 4 bevat 7: dat is geen instructie") komen uit het bestand zelf; alleen de opmaak van de traceback verschilt per Python-versie.
 - De machine is geen bestaande processor.

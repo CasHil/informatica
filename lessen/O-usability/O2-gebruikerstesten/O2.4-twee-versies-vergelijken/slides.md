@@ -64,7 +64,7 @@ Versie A en B zijn precies hetzelfde. Elk 10 gebruikers, bij ongeveer 2 van de 3
 <!--
 ONTDEKKEN (0:04 tot 0:06). Dit is een voorspelling, geen controle: ik leg niets uit.
 Ik tel de handen per letter en schrijf de aantallen op het bord; die vergelijken we straks met wat de klas zelf vindt.
-De goede letter (C) verklap ik nog niet: deze slide heeft bewust geen klik die het antwoord toont. Ik noem het pas na de dobbelstenen, op slide 6.
+De goede letter (C) verklap ik nog niet: deze slide toont het antwoord nog niet. Ik noem het pas na de dobbelstenen, op slide 6.
 -->
 
 ---
@@ -132,9 +132,9 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na het dobbelspel: jullie hebben het idee van doel 1 al zelf gevonden.
+DOELEN (0:14 tot 0:15). De doelen komen pas na het dobbelspel: jullie hebben het idee van doel 1 al zelf gevonden.
 Waarom dit ertoe doet: een ontwerpteam beslist op zo'n test of een nieuwe versie live gaat. Wie een toevalsverschil voor winst houdt, bouwt iets om dat niets oplevert. Wie een echte winst wegstopt, laat iets liggen.
-Wat er bewust niet bij komt: formules, de woorden p-waarde en t-toets, en wanneer je meer dan twee versies vergelijkt.
+Nog niet in deze stap: formules, de woorden p-waarde en t-toets, en wanneer je meer dan twee versies vergelijkt.
 -->
 
 ---
@@ -235,7 +235,7 @@ UITLEG stap 2 (0:25 tot 0:27). Eén nieuw idee: wat de toevalskans toelaat.
 Klik 1: "Aangetoond: bij deze groepen is toeval een slechte verklaring. Je zegt: B scoort hoger, en dat is niet alleen toeval."
 Klik 2: "Niet aangetoond: we weten het niet. B kan beter zijn, maar de test is te klein om het te zien. Dat is iets anders dan: gelijk."
 Vergelijking: een rechter die zegt "niet bewezen" zegt niet "onschuldig".
-Bewust niet: waarom precies 5% (afspraak, het bepaalt wel hoeveel valse alarmen je krijgt; verdieping opdracht 3), en het woord "significant".
+Nog niet in deze stap: waarom precies 5% (afspraak, het bepaalt wel hoeveel valse alarmen je krijgt; verdieping opdracht 3), en het woord "significant".
 -->
 
 ---
@@ -266,7 +266,7 @@ Overal 60% tegenover 80%: hetzelfde verschil van 20 procentpunt. Voor elke rij i
 De klas let op het getal in de rij; een leerling verklaart waarom de kans daalt terwijl het verschil gelijk blijft.
 De klas voorspelt eerst: klik 0 laat 10 per versie zien (31%). Ik vraag: "Wat gebeurt er bij 50 per versie?" De klas schrijft het op, dan komt klik 2. En bij 100? Dan klik 3.
 Conclusie hardop: "Het verschil is niet groter geworden. Maar toeval haalt zo'n verschil in een grote groep zelden. Meer gebruikers is geen grotere winst: het is meer zekerheid."
-Bewust niet: hoeveel gebruikers je nodig hebt (dat hangt af van de kleinste winst die je wilt zien).
+Nog niet in deze stap: hoeveel gebruikers je nodig hebt (dat hangt af van de kleinste winst die je wilt zien).
 -->
 
 ---
@@ -299,7 +299,7 @@ Aangetoond: toeval geeft zo'n verschil in 4,3% van de rondes. B scoort hoger.
 </div>
 
 <!--
-CONTROLE 4 (0:32 tot 0:35). De klas schrijft en laat het zien op het wisbordje. Dit is "jij doet": iedereen schrijft zelf een zin, daarna kijkt de buur mee.
+CONTROLE 4 (0:32 tot 0:35). De klas schrijft en laat het zien op het wisbordje. Dit is "jij doet": iedereen schrijft zelf een zin, daarna kijkt de buur mee. Loopt iemand vast, dan help ik met een vraag ("Is 0.043 kleiner of groter dan 0,05, en welk woord hoort daarbij?").
 Ik loop langs en kijk of er drie dingen in staan: aangetoond of niet, het getal, en wie hoger scoort. Eerst schrijft de klas, dan pas klik ik.
 Veelgemaakt: "B is bewezen beter" (te sterk), "er is 4,3% kans dat B beter is" (verkeerd gelezen). Ik lees twee zinnen voor zonder naam.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (20 per versie, uitvoer 0.12) voordat de klas zelfstandig werkt.

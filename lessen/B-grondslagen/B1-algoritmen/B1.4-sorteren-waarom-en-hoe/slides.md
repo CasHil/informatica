@@ -82,7 +82,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartjesspel. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
+DOELEN (0:12 tot 0:13). De doelen komen na het kaartjesspel. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 "Waarom? Binair zoeken is enorm snel, maar alleen als de lijst gesorteerd is. Je contacten, je bestanden en de producten in een webwinkel worden voortdurend gesorteerd. Vandaag leren we een manier om dat te doen, en wanneer het de moeite waard is."
 -->
 
@@ -115,10 +115,11 @@ clicks: 1
 <Keuze :opties="['1, 5, 2, 8, 9, 3', '2, 5, 8, 1, 9, 3', '1, 2, 8, 5, 9, 3', '1, 2, 3, 5, 8, 9']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:19 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:19 tot 0:21). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is C: de kleinste is 1, op plek 3. Wissel met plek 0: de 5 gaat naar plek 3.
 Wie A kiest, schuift alles op in plaats van te wisselen. Dat is een andere manier van sorteren.
 Wie B kiest, ruilt de eerste twee buren. Wie D kiest, sorteert alles in één keer.
+CONTROLE 1b (wisbordje): "Hoort plek 1 (de 2) na ronde 1 al bij het gesorteerde deel? Ja of nee." Goed: nee, na ronde 1 ligt alleen plek 0 vast in het gesorteerde deel.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 tot en met 7.
 -->
 

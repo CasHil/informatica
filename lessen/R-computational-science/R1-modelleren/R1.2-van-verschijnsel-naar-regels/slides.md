@@ -96,7 +96,7 @@ clicks: 3
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking: de klas heeft net zelf een regel uit metingen gehaald.
 Waarom dit ertoe doet: elk model in dit thema, van een epidemie tot een weermodel, begint met een regel die iemand uit metingen of uit natuurwetten heeft gehaald.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Controle: doel 1 bij controle 5, doel 2 bij controle 1, 2 en 4, doel 3 bij controle 3. Alle drie staan ze in het exit-ticket.
+Controle: doel 1 bij controle 6, doel 2 bij controle 1, 2, 3 en 5, doel 3 bij controle 4. Alle drie staan ze in het exit-ticket.
 -->
 
 ---
@@ -108,9 +108,10 @@ clicks: 1
 <RegelDelen fase="toestand" />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:15). Eén nieuw woord: toestand. Eerst laat ik de regel zonder kleur zien. Ik vraag: "Welk getal in deze regel verandert na elke stap?" Dan klik ik.
+UITLEG stap 1 en CONTROLE 1 (0:13 tot 0:15). Eén nieuw woord: toestand. Eerst laat ik de regel zonder kleur zien. Ik vraag: "Welk getal in deze regel verandert na elke stap?" Dan klik ik.
 De temperatuur is de toestand: het getal dat je bijhoudt. In R1.1 was dat het aantal vissen.
 De regel zelf is code: temp = temp - factor * (temp - kamer). Ik lees hem voor als zin: "De nieuwe temperatuur is de oude temperatuur, min de factor keer het verschil met de kamer."
+Wisbordvraag (controle 1, doel 2): "Een fles water loopt leeg door een gaatje. Is de grootte van het gaatje de toestand, ja of nee?" Goed is nee: het gaatje blijft gelijk, de hoeveelheid water in de fles is de toestand.
 Dat doe ik hier niet: meer dan één toestand tegelijk (dat komt in R1.3).
 -->
 
@@ -140,7 +141,7 @@ De kamer is 20 graden en de factor is 0,1.
 <Keuze :opties="['0,1', '4', '2', '20']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:19). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 2 (0:17 tot 0:19). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed is C: de daling is factor keer het verschil, 0,1 keer (40 min 20) is 2. Het nieuwe getal is dan 38.
 Wie A kiest, geeft alleen de factor. Wie B kiest, rekent 10% van 40: de factor hoort bij het verschil met de kamer, niet bij de temperatuur. Wie D kiest, geeft het verschil zelf.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, zeg ik de regel nog een keer als zin en reken ik één voorbeeld op het bord uit met een kopje van 30 graden (daling 1).
@@ -155,9 +156,9 @@ clicks: 1
 <Keuze :opties="['De factor wordt groter', 'De kamer wordt kouder', 'De modelregel wordt een andere som', 'De begintemperatuur wordt lager']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog, daarna klik ik.
+CONTROLE 3 (0:19 tot 0:20). Doel 2. Alle wisbordjes gaan tegelijk omhoog, daarna klik ik.
 Goed is A: dezelfde modelregel, een andere instelling. De dunne mok geeft warmte sneller af, dus een grotere factor.
-Wie B kiest, verwart de kamer met de mok. Wie C kiest, past het model aan in plaats van de instelling: R1.1, controle 2. Wie D kiest, past het begin aan, maar dat verandert de snelheid niet.
+Wie B kiest, verwart de kamer met de mok. Wie C kiest, past het model aan in plaats van de instelling (zie R1.1). Wie D kiest, past het begin aan, maar dat verandert de snelheid niet.
 Daarna op slide 11 zien we het effect.
 -->
 
@@ -218,7 +219,7 @@ UITLEG stap 4 (0:22 tot 0:26). Doel 3. Eén klik per denkstap; ik zeg de zin op 
 Bij klik 1 tot 3: de toestand en de twee instellingen, drie vakjes. Bij klik 4: de lus, stap 1. Bij klik 5: de modelregel, dezelfde zin als net. Bij klik 6: de uitvoer, 5 minuten en 74 graden.
 Bij klik 7: tweede stap, 68,6 in het geheugen. Bij klik 8: de rest in één keer. Het geheugen toont 51.89: Python bewaart meer cijfers.
 Dan ga ik terug naar slide 3 en vraag ik: "Wie had 52 voorspeld?" De meting is 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.
-Dat doe ik bewust niet: de stapgrootte veranderen (R1.3), het afrondverschil van kommagetallen uitleggen (C4.3: 0.1 is niet precies in bits; round() ruimt de uitvoer op).
+Dat doe ik nog niet: de stapgrootte veranderen (R1.3), het afrondverschil van kommagetallen uitleggen (C4.3: 0.1 is niet precies in bits; round() ruimt de uitvoer op).
 -->
 
 ---
@@ -232,7 +233,7 @@ clicks: 1
 <Keuze :opties="['30', '40', '50', '20']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Het gaat alleen om de regel temp = temp - factor * (temp - kamer).
+CONTROLE 4 (0:26 tot 0:27). Doel 3. Alle wisbordjes gaan tegelijk omhoog. Het gaat alleen om de regel temp = temp - factor * (temp - kamer).
 Goed is B: 60 min 0,5 keer 40 is 40. Wie A kiest, deelt 60 door 2: de factor hoort bij het verschil, niet bij de temperatuur. Wie C kiest, trekt 0,5 keer 20 af in plaats van 0,5 keer 40: het verschil is 60 min 20, niet 20. Wie D kiest, geeft de daling (20) in plaats van het nieuwe getal.
 Heeft minder dan 80% het goed, dan reken ik de som in drie stappen op het bord uit: verschil, daling, nieuw getal.
 -->
@@ -248,7 +249,7 @@ Welke modelregel past?
 <Keuze :opties="['water = water - 0.1', 'water = 0.1 * water', 'water = water - 10', 'water = water - 0.1 * water']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:29). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Nieuw verschijnsel, dezelfde bouw: de daling hangt af van de toestand zelf (er is geen kamer).
+CONTROLE 5 (0:27 tot 0:29). Doel 2. Alle wisbordjes gaan tegelijk omhoog. Nieuw verschijnsel, dezelfde bouw: de daling hangt af van de toestand zelf (er is geen kamer).
 Goed is D: elke minuut gaat 10% van wat erin zit weg. De toestand is het water.
 Wie A kiest, trekt 0,1 liter af: een vaste hoeveelheid, niet 10%. Wie B kiest, houdt alleen 10% over: dan is 90% weg. Wie C kiest, trekt 10 liter af, ook een vaste hoeveelheid.
 Ik vraag erbij: "Wat is hier de toestand, wat is de instelling?" Het water, en de 0,1.
@@ -270,7 +271,7 @@ Begin 70 graden, kamer 20 graden. Gemeten: 70, 60, 52, 46, 41.
 ]" :breed="300" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Doel 1. Werkblad opdracht 1: de tabel invullen.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Doel 1. Werkblad opdracht 1: de tabel invullen.
 Ik doe: stap 1. "70 naar 60: daling 10. Verschil met de kamer vóór de stap: 70 min 20 is 50. 10 gedeeld door 50 is 0,20." Dan klik ik (klik 1).
 Wij doen: stap 2 in tweetallen. 60 naar 52: daling 8, verschil 40, dat is 0,20. Bij klik 2.
 Jij doet: stap 3 alleen. 52 naar 46: daling 6, verschil 32. Iedereen zet het getal op het wisbordje en houdt het tegelijk omhoog (6 : 32 = 0,1875, afgerond 0,19). Bij klik 3. Alles tussen 0,18 en 0,20 is goed.
@@ -297,9 +298,9 @@ Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: havo 3d en 5, vwo 3, 4 en 5.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 voor ongeveer 80% goed ging; anders maak ik eerst opdracht 1 af en doe ik 2a klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 6 voor ongeveer 80% goed ging; anders maak ik eerst opdracht 1 af en doe ik 2a klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo opdracht 3 en 4.
+Wie bij controle 6 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo opdracht 3 en 4.
 Wie klaar is, doet opdracht 6.
 -->
 

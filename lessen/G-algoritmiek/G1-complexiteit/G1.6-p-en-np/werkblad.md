@@ -65,7 +65,7 @@ Je zoekt een groep met een bepaalde som uit n getallen. Eén voorstel controlere
 
 Open `som.py` uit de digitale leeromgeving. Het bestand bevat de functies `controleer` en `alles_proberen`.
 
-**a.** Draai het bestand. Wat staat er in de eerste twee regels van de uitvoer?
+**a.** Lees regels 27 tot en met 33. Wat verwacht je in de eerste twee regels van de uitvoer? Draai daarna het bestand en vergelijk met je voorspelling.
 
 **b.** Daaronder staan de tijden voor 12, 14, 16 en 18 getallen. Vul de tabel in.
 

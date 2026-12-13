@@ -64,8 +64,9 @@ clicks: 5
 <Modelkaart />
 
 <!--
-ONTDEKKEN (0:06 tot 0:09). De modelkaart van het programma dat 55 m/s gaf. Het verschijnsel staat er al. Vóór elke klik schrijven de tweetallen op het wisbordje wat ze op die regel verwachten; ik loop langs en kies er één. De klas let erop of het antwoord past bij wat er verschijnt. Na klik 5 verklaart een leerling waarom de laatste regel erbij hoort.
+ONTDEKKEN en CONTROLE 1 (0:06 tot 0:09). De modelkaart van het programma dat 55 m/s gaf. Het verschijnsel staat er al. Vóór elke klik schrijven de tweetallen op het wisbordje wat ze op die regel verwachten; ik loop langs en kies er één. De klas let erop of het antwoord past bij wat er verschijnt. Na klik 5 verklaart een leerling waarom de laatste regel erbij hoort.
 Bij klik 1: de toestand, het getal dat verandert. Bij klik 2: de modelregel. Bij klik 3: de instellingen g en c. Bij klik 4: het begin, de tijdstap van 1 seconde (R1.3) en hoe lang. Bij klik 5: het controlefeit. Die regel vergeten de meeste tweetallen; ik vraag dan: "Wat is dit en waarom staat het erbij?"
+Wisbordvraag (controle 1, doel 1): "Een leerling draait haar eigen programma, ziet 42 en schrijft dat op als controlefeit op de modelkaart. Is dat een geldig controlefeit, ja of nee?" Goed is nee: een controlefeit weet je zonder je programma.
 Ik zeg: "Vijf dingen op één kaart. Als je die kunt invullen, kun je het programma schrijven. Als je de laatste regel niet kunt invullen, weet je straks niet of je programma klopt."
 c is zo gekozen dat de eindsnelheid ongeveer 55 m/s is: de wortel uit 9,8 gedeeld door 0,0032 is 55,3.
 -->
@@ -87,7 +88,7 @@ clicks: 3
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking: de leerlingen hebben net zelf het controlefeit gevonden.
 Waarom dit ertoe doet: wie een model bouwt zonder kaart en zonder controle, weet na een uur niet of het klopt. Wie dat wel doet, kan er in R2.6 een vraag mee beantwoorden.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien. Doel 1 controleer ik bij CONTROLE 2 en bij mijlpaal 1, doel 2 bij CONTROLE 1 en 3 en bij mijlpaal 2, doel 3 in het exit-ticket.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Doel 1 controleer ik bij CONTROLE 1 en 3 en bij mijlpaal 1, doel 2 bij CONTROLE 2 en 4 en bij mijlpaal 2, doel 3 in het exit-ticket.
 -->
 
 ---
@@ -145,7 +146,7 @@ Groei 0,5. Plaats voor 1000 konijnen.
 <Keuze :opties="['30', '10', '20,2', '29,8']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Alle wisbordjes gaan tegelijk omhoog. Goed is D: 1 min 20 gedeeld door 1000 is 0,98; 0,5 keer 20 keer 0,98 is 9,8; 20 plus 9,8 is 29,8.
+CONTROLE 2 (0:15 tot 0:17). Alle wisbordjes gaan tegelijk omhoog. Goed is D: 1 min 20 gedeeld door 1000 is 0,98; 0,5 keer 20 keer 0,98 is 9,8; 20 plus 9,8 is 29,8.
 Wie A kiest, laat de rem (1 min aantal gedeeld door plaats) weg: 20 plus 10. Wie B kiest, geeft alleen de toename zonder het begin. Wie C kiest, rekent 0,5 keer 20 keer 0,02: de rem verkeerd om.
 Heeft minder dan 80% het goed, dan schrijf ik de regel in drie stukken op het bord: de rem, de toename, het nieuwe aantal.
 -->
@@ -202,7 +203,7 @@ De inleverdatum van het verslag bepaal ik en zeg ik nu: [invullen vóór de les;
 
 <!--
 BEOORDELING (0:20 tot 0:21). Zeven onderdelen, samen 100. Het model en de controle bouw je samen met je partner (35 procent, voor beiden gelijk). Vraag, proeven, conclusie, verslag en gesprek doe je alleen, op hetzelfde model (65 procent). Elke leerling stelt dus een eigen vraag en schrijft een eigen verslag.
-De niveaus per onderdeel en de regels over eigen werk staan op het werkblad (korte versie); de volledige rubric staat in de antwoorden van R2.6. De leerlingen zien nu al waar ze op beoordeeld worden.
+De niveaus per onderdeel en de regels over eigen werk staan op het werkblad (korte versie) en bij R2.6. De leerlingen zien nu al waar ze op beoordeeld worden.
 Cijfer: 1 plus 9 keer (punten gedeeld door 100), zie R2.6.
 Wie de eigen code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer. Dat is de afspraak.
 -->
@@ -221,7 +222,7 @@ Wie de eigen code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfe
 | F | Eigen idee, ik keur het goed | |
 
 <!--
-MENU (0:21 tot 0:23). Zes keuzes; de details staan op het werkblad en in de antwoorden (kaart, controlefeit, mogelijke vragen).
+MENU (0:21 tot 0:23). Zes keuzes; de details staan op het werkblad.
 Havo en vwo hetzelfde menu; het verschil zit in de eisen. A en E hebben toeval (A) of een terugkerend moment (E); B, C en D zijn voorspelbaar en het makkelijkst. Ik zeg: "Kies niet het moeilijkste; kies er een waar je een vraag over wilt stellen."
 Eigen idee: het verschijnsel moet één toestand hebben die per stap verandert, uit een ander vak komen en een controlefeit hebben. Ik keur dat tijdens deel 1 goed.
 Wie dit uit de lessen kent: de epidemie van R2.1 mag niet; die is al gebouwd.
@@ -236,7 +237,7 @@ clicks: 1
 <Keuze :opties="['Het aantal stopt bij de plaats op het eiland', 'Het aantal stijgt voor altijd', 'Het aantal wordt nul', 'Het aantal verdubbelt elk jaar']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24). Alle wisbordjes gaan tegelijk omhoog. Goed is A: het model remt af als het aantal de plaats nadert, dus het aantal gaat naar 1000.
+CONTROLE 3 (0:23 tot 0:24). Alle wisbordjes gaan tegelijk omhoog. Goed is A: het model remt af als het aantal de plaats nadert, dus het aantal gaat naar 1000.
 Wie B of D kiest, vergeet de rem (1 min aantal gedeeld door plaats). Wie C kiest, denkt dat het uitsterft.
 Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: sparen met bijstorten, met de formule als controlefeit.
 Daarna starten de tweetallen. Wie nog geen model heeft gekozen, kiest nu.
@@ -269,7 +270,7 @@ clicks: 1
 <Keuze :opties="['Dichtbij genoeg', 'De handrekening negeren', 'Reken beide na, stap voor stap', 'Het getal in het programma aanpassen']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:34 tot 0:35). Alle wisbordjes gaan tegelijk omhoog. Goed is C: het verschil heeft een oorzaak, en die zoek je eerst. In dit voorbeeld ontbreekt de rem: 20 plus 0,5 keer 20 is 30.
+CONTROLE 4 (0:34 tot 0:35). Alle wisbordjes gaan tegelijk omhoog. Goed is C: het verschil heeft een oorzaak, en die zoek je eerst. In dit voorbeeld ontbreekt de rem: 20 plus 0,5 keer 20 is 30.
 Wie A kiest, laat een fout zitten die later groter wordt. Wie B kiest, gooit het controlemiddel weg. Wie D kiest, past het programma aan tot het klopt, en leert niets.
 Heeft minder dan 80% het goed, dan zet ik het konijnenvoorbeeld op het bord: de handrekening en het programma naast elkaar.
 Daarna gaan de computers aan.

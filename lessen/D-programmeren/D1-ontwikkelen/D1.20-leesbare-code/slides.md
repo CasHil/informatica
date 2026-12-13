@@ -95,7 +95,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de twee programma's: de leerlingen hebben het verschil dan zelf gevoeld.
+DOELEN (0:10 tot 0:11). De doelen komen na de twee programma's: de leerlingen hebben het verschil dan zelf gevoeld.
 Waarom dit ertoe doet: over twee lessen begint het practicum. Je werkt vier lessen aan één programma, en iemand anders moet het kunnen lezen en beoordelen. Na een week ben je zelf ook "iemand anders".
 -->
 
@@ -293,7 +293,7 @@ def f(p, n):
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Voorbeelden van goede antwoorden staan in het antwoordblad.
+Goed: 1) bijvoorbeeld bereken_prijs_met_btw(prijs, aantal) (doel 1); 2) nee, het herhaalt de code (doel 2); 3) constanten, functies, hoofdprogramma (doel 3).
 Wie bij vraag 1 ook een constante voor 1.21 noemt, krijgt een compliment.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan zet ik aan het begin van de volgende les, voordat die begint, één voorbeeld van overbodig en één van nuttig commentaar op het bord. Wie het commentaar nuttig vindt, krijgt het briefje terug met één vraag erop: "Wat weet je door dit commentaar dat je niet aan de code zag?"
 -->

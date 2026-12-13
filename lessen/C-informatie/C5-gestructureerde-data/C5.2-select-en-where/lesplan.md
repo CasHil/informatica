@@ -35,12 +35,12 @@ Woorden: **zoekopdracht** (of **query**), **SQL**, **SELECT** (welke kolommen), 
 | 0:09 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:10 | Uitleg stap 1 en controle 1 | 6, 7 | `SELECT` en `FROM` | Schrijft, steekt op |
 | 0:14 | Uitleg stap 2 en controle 2 | 8, 9 | `WHERE` | Schrijft, steekt op |
-| 0:18 | Uitleg stap 3 | 10 | Vergelijken met getallen | Voorspelt het aantal rijen |
-| 0:20 | Uitleg stap 4 en controle 3 | 11, 12 | `AND` | Schrijft, steekt op |
+| 0:18 | Uitleg stap 3 en controle 3 | 10 | Vergelijken met getallen | Voorspelt het aantal rijen, wisbordje |
+| 0:20 | Uitleg stap 4 en controle 4 | 11, 12 | `AND` | Schrijft, steekt op |
 | 0:24 | Voordoen | 13 | Vertaalt hardop een vraag | Zegt de drie vragen mee |
 | 0:29 | Begeleide inoefening | 14 | Klikt wat de klas zegt | Werkblad opdracht 2a |
-| 0:32 | Controle 4 | 15 | Laat zelf schrijven | Werkblad opdracht 2b op het wisbordje |
-| 0:35 | Query by Example | 16 | Toont formulier en SQL naast elkaar | Voorspelt de SQL |
+| 0:32 | Controle 5 | 15 | Laat zelf schrijven | Werkblad opdracht 2b op het wisbordje |
+| 0:35 | Query by Example en controle 6 | 16 | Toont formulier en SQL naast elkaar | Voorspelt de SQL, wisbordje |
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -80,7 +80,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 3. Klik 2 en 3: eerst alleen de kolommen, dan alleen de rijen. Vraag: "Uit hoeveel delen bestaat de vraag?"
 4. Slide 4: een leerling zegt de ontdekking in eigen woorden: elke vraag kiest kolommen én rijen.
 
-**Slides 6 tot 12.** Bij slide 10 en 11 voorspelt de klas eerst welke rijen geel blijven. Een leerling legt uit waarom een getal geen aanhalingstekens krijgt (slide 10) en waarom Fenna afvalt (slide 11).
+**Slides 6 tot 12.** Bij slide 10 en 11 voorspelt de klas eerst welke rijen geel blijven. Een leerling legt uit waarom een getal geen aanhalingstekens krijgt (slide 10) en waarom Fenna afvalt (slide 11). Sluit slide 10 af met moment 3 op het wisbordje: "Hoeveel rijen geeft `WHERE cijfer > 9`?" (Eén: cijfer 11 met 9.5; 9.0 telt niet mee bij `>`.)
 
 **Verbinding:** op slide 6 en 8 worden de twee delen uit de ontdekking `SELECT` en `WHERE`. Op slide 16 zijn formulier en SQL twee weergaven van dezelfde vraag.
 
@@ -107,25 +107,29 @@ Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welke zoekopdracht geeft alleen de woonplaatsen? | C (`SELECT woonplaats FROM leerlingen`) | 1 | Slide 6 klik 1 en 2 opnieuw; vraag bij A en B welke kolommen er komen |
 | 2 | 9 | Hoeveel rijen geeft `WHERE klas = '4V'`? | A (4) | 1 | Slide 8 klik 2: loop de rijen langs |
-| 3 | 12 | Wat geeft `WHERE klas = '4V' AND woonplaats = 'Bunnik'`? | B (alleen Yara) | 3 | Slide 11 opnieuw; per leerling: 4V? Bunnik? Allebei? |
-| 4 | 15 | Schrijf: voornaam en klas van de leerlingen uit Utrecht in 4V | Zie hieronder | 2 | Nog een vraag samen met de drie vragen |
+| 3 | 10 | Hoeveel rijen geeft `WHERE cijfer > 9`? | 1 (cijfer 11, 9.5) | 3 | Wijs cijfer 5 (9.0) en 15 (9.0) aan: verschil tussen `>` en `>=` |
+| 4 | 12 | Wat geeft `WHERE klas = '4V' AND woonplaats = 'Bunnik'`? | B (alleen Yara) | 3 | Slide 11 opnieuw; per leerling: 4V? Bunnik? Allebei? |
+| 5 | 15 | Schrijf: voornaam en klas van de leerlingen uit Utrecht in 4V | Zie hieronder | 2 | Nog een vraag samen met de drie vragen |
+| 6 | 16 | Filtert een formulier ook op een kolom waarvan het vinkje uit staat, ja of nee? | Ja | 1 | Laat op slide 16 klik 3 zien: woonplaats staat niet aangevinkt maar filtert wel |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 1. A: denkt dat de ster één kolom is. B: verkeerde tabel. D: zet `FROM` voor `SELECT`.
 - Moment 2. B (8): vergeet dat `WHERE` rijen weghaalt. C (3): leest de voorwaarde niet. D (0): denkt dat de aanhalingstekens fout zijn.
-- Moment 3. A (Yara en Ravi): leest `AND` als "of". C: leest alleen de eerste voorwaarde. D (niemand): denkt dat geen rij aan beide voldoet.
-- Moment 4, goed: `SELECT voornaam, klas FROM leerlingen WHERE woonplaats = 'Utrecht' AND klas = '4V'` (Noor en Lotte). Fouten: `SELECT *`, `OR`, `Utrecht` zonder aanhalingstekens, `==`, twee keer `WHERE`.
+- Moment 3. 3: telt de twee negens (9.0) mee en verwart `>` met `>=`.
+- Moment 4. A (Yara en Ravi): leest `AND` als "of". C: leest alleen de eerste voorwaarde. D (niemand): denkt dat geen rij aan beide voldoet.
+- Moment 5, goed: `SELECT voornaam, klas FROM leerlingen WHERE woonplaats = 'Utrecht' AND klas = '4V'` (Noor en Lotte). Fouten: `SELECT *`, `OR`, `Utrecht` zonder aanhalingstekens, `==`, twee keer `WHERE`.
+- Moment 6. Nee: denkt dat de kolom in `WHERE` ook in `SELECT` moet staan.
 
 **Slide 14, 3 minuten: werkblad opdracht 2a.** De klas zegt de drie vragen, jij klikt. Een leerling noemt het teken: `<`, niet `<=`, want 5.5 is een voldoende. Vraag bij het resultaat welk vak twee keer voorkomt (Wiskunde).
 
-**Slide 15, 3 minuten: werkblad opdracht 2b.** Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden. Op je teken tegelijk omhoog, dan klik je.
+**Slide 15, 3 minuten: werkblad opdracht 2b.** Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden. Op je teken tegelijk omhoog, dan klik je (moment 5).
 
-**Slide 16, 2 minuten.** Laat bij een formulier eerst de SQL voorspellen en klik dan. Na klik 4 mogen leerlingen zelf in de voorwaardevakken typen.
+**Slide 16, 2 minuten.** Laat bij een formulier eerst de SQL voorspellen en klik dan. Sluit af met moment 6 op het wisbordje. Na klik 4 mogen leerlingen zelf in de voorwaardevakken typen.
 
 ## Zelfstandig werken
 
-**Slide 17, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Zo niet, vertaal eerst samen "voornaam van de leerlingen uit 4H die in Zeist wonen".
+**Slide 17, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, vertaal eerst samen "voornaam van de leerlingen uit 4H die in Zeist wonen".
 
 Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a tot en met 3d op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: iedereen opdracht 3, daarna havo 4a en 4b, vwo 5a tot en met 5c. Wie klaar is, maakt opdracht 6.
 
@@ -133,13 +137,13 @@ Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a to
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | De vraag bij een markering | samen | samen |
 | 2 | vastzetting | Twee vragen vertalen | samen | samen |
-| 3 | vastzetting | Vier zoekopdrachten schrijven, voorspellen, uitvoeren; drie fouten bekijken | in de les | in de les |
+| 3 | vastzetting | Zoekopdrachten aanpassen, verbeteren, schrijven, uitvoeren en fouten bekijken | in de les | in de les |
 | 4 | verdieping | Eigen zoekopdrachten met getallen, een datum en `<>` | a, b in de les; rest huiswerk | extra |
-| 5 | verdieping | `OR` en haakjes | niet | a tot en met c in de les; d, e huiswerk |
+| 5 | verdieping | `OR` en haakjes voorspellen, onderzoeken, aanpassen en schrijven | niet | a tot en met c in de les; d, e huiswerk |
 | 6 | synthese | Dezelfde vraag als Python-lus | a huiswerk | huiswerk |
 | 7 | verbreding | Query by Example | extra | extra |
 
-Wie bij moment 3 of 4 fout zat, maakt eerst 3a samen met jou. Vraag bij het rondlopen: "Hoe controleer je dat je zoekopdracht klopt?" Is er geen computer, doe 3e tot en met 3g dan klassikaal op het scherm.
+Wie bij moment 4 of 5 fout zat, maakt eerst 3a samen met jou. Vraag bij het rondlopen: "Hoe controleer je dat je zoekopdracht klopt?" Is er geen computer, doe 3e tot en met 3g dan klassikaal op het scherm.
 
 **Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (5d, 5e en 6a tot en met 6d).
 
@@ -177,22 +181,21 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 2 … %, 3 … %, an
 | --- | --- | --- | --- | --- |
 | `SELECT *` kiest één kolom, of rijen | Moment 1, A | Vraag bij slide 6 klik 3 eerst welke kolommen de ster kiest | Slide 6 klik 3: de ster kiest alle kolommen | hypothese |
 | `WHERE` kiest kolommen, `SELECT` rijen | Draait ze om in het exit-ticket | Laat bij slide 3 kolommen en rijen apart benoemen | "Welke kolommen? Welke rijen?" met de tabel erbij | hypothese |
-| `AND` geeft meer rijen | Moment 3, A | Laat bij slide 11 voorspellen welke rij afvalt | Slide 11 klik 2: Fenna valt af. Meer voorwaarden, minder rijen | hypothese |
+| `AND` geeft meer rijen | Moment 4, A | Laat bij slide 11 voorspellen welke rij afvalt | Slide 11 klik 2: Fenna valt af. Meer voorwaarden, minder rijen | hypothese |
 | Tekst zonder aanhalingstekens, of een getal met | `no such column: Zeist` | Vraag bij slide 10 waarom 5.5 geen aanhalingstekens krijgt | "Tekst is geen getal." De computer zoekt een kolom met die naam | hypothese |
-| `==` uit Python in SQL | Moment 4 | Zeg bij slide 8 dat SQL één `=` gebruikt | SQLite slikt `==`, andere databases niet | hypothese |
-| De kolom in `WHERE` moet ook in `SELECT` | Voegt `woonplaats` toe | Slide 8: de `WHERE`-kolom staat niet in `SELECT` | Slide 8 klik 3: het klopt zonder woonplaats | hypothese |
+| `==` uit Python in SQL | Moment 5 | Zeg bij slide 8 dat SQL één `=` gebruikt | SQLite slikt `==`, andere databases niet | hypothese |
+| De kolom in `WHERE` moet ook in `SELECT` | Moment 6, nee; voegt `woonplaats` toe | Slide 8: de `WHERE`-kolom staat niet in `SELECT` | Slide 8 klik 3: het klopt zonder woonplaats | hypothese |
 | Hoofdletters maken niet uit | `'zeist'` geeft 0 rijen | Laat voorspellen wat `'zeist'` geeft | Tekst is hoofdlettergevoelig; werkblad 3f | hypothese |
 | Dubbele aanhalingstekens kunnen ook | `"Zeist"` werkt in SQLite | Doe alleen enkele aanhalingstekens voor | In andere databases is `"..."` een kolomnaam | hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- C5.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de drie tabellen erop, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de drie tabellen erop.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Computers voor het zelfstandig werken (of jouw scherm als terugvaloptie).
 - `schooldb.sql`: dezelfde schooldatabase als in C5.1, met `leerlingen` (8 rijen), `vakken` (4) en `cijfers` (24).
 - `vraag.py`: zet het naast `schooldb.sql`, start het (bijvoorbeeld in Thonny) en typ een zoekopdracht achter `sql>`. Elke start is een verse database, dus er gaat niets stuk. Vraagt Python 3.8 of nieuwer.
 - Als alternatief kan een gratis hulpmiddel in de browser dienen, zoals sqliteonline.com of de SQLite-modus van DB Fiddle: plak `schooldb.sql` in het venster, druk op Run en typ daarna de zoekopdrachten. Ook de gratis app DB Browser for SQLite kan het bestand importeren. Nakijken: beschikbaarheid en bediening op de schoolcomputers; niets in deze les hangt van één hulpmiddel af.
-- `schooldata.py` (opdracht 6) leest een tabel als lijst van dictionaries; `schooldata.ts` is alleen voor de slides.
-- Slide 16 gebruikt `QueryByExample` (klik 0 tot en met 4: vijf voorbeelden). Dezelfde component staat op de website onder Zelf proberen. Bedien hem in het venster dat de klas ziet.
-- De slides gebruiken `TabelSpoor` (in `components/`): één klik per stap. De cijfertabel op de slides toont drie van de vijf kolommen.
+- `schooldata.py` (opdracht 6) leest een tabel als lijst van dictionaries.
+- Slide 16 is interactief (vijf voorbeelden, en je kunt zelf een voorwaarde typen). Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
+- De cijfertabel op de dia's toont drie van de vijf kolommen; de hele tabel staat op het werkblad.
 - Werkblad 3f geeft twee SQLite-meldingen: `near "SELEKT": syntax error` en `no such column: Zeist`. De precieze tekst kan per SQLite-versie iets verschillen.

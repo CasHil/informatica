@@ -12,9 +12,9 @@
 | **Volgende les** | P.4 Samenwerken: taken, planning en versiebeheer |
 | **Voorkennis** | de eisenlijst uit P.2 (moet-eisen met criteria); een kaart per ding en een lijst van dictionaries (C2.1, D1.16, D1.17); de functiekaart: naam, erin, eruit (D1.19); `print` tegenover `return` (D1.11); bestanden lezen en schrijven met `open` (D1.18); de drie vragen van een interface: wat kan ik hier doen, wat gebeurt er nu, wat als ik iets fout doe (F1.1); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
-**Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 met vier tot zes moet-eisen. Een groep zonder eisenlijst ontwerpt vandaag met Noors lijst uit de antwoorden van P.2. E1.1 heeft de drie lagen behandeld. P.4 verdeelt de taken met dit ontwerp.
+**Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 met vier tot zes moet-eisen. Een groep zonder eisenlijst ontwerpt vandaag met Noors vier moet-eisen uit P.2 (reacties invoeren, tonen wie komt, melden of er genoeg spelers zijn, bewaren in een bestand). E1.1 heeft de drie lagen behandeld. P.4 verdeelt de taken met dit ontwerp.
 
-**Het project.** Deze les levert mijlpaal 3 op, het ontwerp: onderdeel 3 van het [beoordelingsmodel](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject) (10 procent, samen). Lees het buiten de les en geef schriftelijk terugkoppeling.
+**Het project.** Deze les levert mijlpaal 3 op, het ontwerp (onderdeel 3 van het eindproject, 10 procent, samen). Lees het buiten de les en geef schriftelijk terugkoppeling.
 
 ## Leerdoelen
 
@@ -109,7 +109,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welke kaart kan Daan gebruiken zonder de code? | C | 1 | Terug naar slide 4, klik 3: welk woord maakte het verschil? |
+| 1 | 8 | Welke kaart kan Daan gebruiken zonder de code? | C (`tel_komers(spelers)` geeft een getal, bijvoorbeeld 2) | 1 | Terug naar slide 4, klik 3: welk woord maakte het verschil? |
 | 2 | 10 | Je kiest 2 en er gebeurt niets. Welke vraag ontbreekt? | B (wat gebeurt er nu?) | 2 | Na een naam invoeren komt geen bevestiging: welke vraag? |
 | 3 | 12 | De groep voegt een functie toe. Welke laag verandert? | A (toepassingslaag) | 3 | Noor krijgt een andere laptop: welke lagen? (de onderste twee) |
 | 4 | 13 | Een aanroep van de functie van de buren, met uitkomst | Argument en uitkomst van het goede soort | 1 | Herschrijf samen de kaart van `genoeg_spelers` |
@@ -124,7 +124,7 @@ Wat een fout antwoord betekent:
 **Slide 13, 5 minuten.**
 
 1. Wij doen: vul samen de kaart van `genoeg_spelers` in (bovenaan het werkblad). Voorbeeld: `genoeg_spelers(8, 8)` geeft `True`.
-2. Jij doet: elke groep schrijft de kaart van één eigen functie, met voorbeeld, en geeft hem aan de buurgroep.
+2. Jij doet: elke groep schrijft de kaart van één eigen functie, met voorbeeld, en geeft hem aan de buurgroep. Twijfelt een groep, geef dan geen voorbeeld voor maar vraag: "Welke aanroep typt een ander, en wat komt er precies terug?"
 3. De buren schrijven een aanroep en de uitkomst op het wisbordje, zonder iets te vragen. Bordjes tegelijk omhoog: moment 4.
 
 ## Zelfstandig werken
@@ -177,7 +177,7 @@ Slide 16: "Hoe verdelen jullie het werk dat in dit ontwerp staat?"
 - **Havo:** gegevens, twee schetsen, kaarten met voorbeeld voor alle moet-eisen en het lagenplaatje.
 - **Vwo:** daarnaast twee structuren voor de gegevens met een keuze, een randgeval per kaart en drie situaties bij de lagen (een andere laptop, een nieuwe functie, een bestand op een USB-stick).
 - **Sneller klaar:** kaarten bij de zou-moeten-eisen en het hoofdprogramma in woorden.
-- **Meer steun nodig:** leg het ontwerp van Noor uit de antwoorden naast het eigen blad.
+- **Meer steun nodig:** zet de voorbeeldkaart van `tel_komers` (slide 7) en het schetsvoorbeeld (slide 9) op het bord naast het eigen blad.
 
 ## Misconcepties
 
@@ -200,7 +200,7 @@ Slide 16: "Hoe verdelen jullie het werk dat in dit ontwerp staat?"
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md), met het ontwerp van Noor als voorbeeld.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - De eisenlijst en het kansblad van elke groep.
 - Wisbordjes en stiften, één A3-vel per groep (schetsen en lagen), briefjes voor het exit-ticket.
 - Geen computers.

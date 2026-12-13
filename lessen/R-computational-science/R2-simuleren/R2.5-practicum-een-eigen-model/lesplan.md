@@ -32,23 +32,23 @@ De doelen komen op slide 5, nadat de klas heeft gemerkt dat je 55 m/s herkent zo
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag: welk woord is de toestand? | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 | Drie uitkomsten van een val van 30 seconden | Kiest welke kan kloppen en zegt hoe die dat wist |
-| 0:06 | Ontdekken | 4 | De modelkaart, vijf klikken | Schrijft per regel op wat erop komt |
+| 0:06 | Ontdekken | 4 | De modelkaart, vijf klikken, controle 1 | Schrijft per regel op wat erop komt, schrijft op |
 | 0:09 | Leerdoelen | 5 | Noemt de doelen | Luistert |
 | 0:10 | Voordoen | 6 | Twee stappen met de hand, dan het programma | Rekent mee en vergelijkt |
-| 0:15 | Controle van begrip | 7 | Konijnen na één jaar | Rekent, schrijft een letter op |
+| 0:15 | Controle van begrip | 7 | Konijnen na één jaar (controle 2) | Rekent, schrijft een letter op |
 | 0:17 | Uitleg | 8 | De vier bouwstappen | Luistert, zegt wat er getest wordt |
 | 0:19 | Planning | 9 | De route met vijf mijlpalen | Leest mee |
 | 0:20 | Beoordeling | 10 | Zeven onderdelen en de punten | Stelt vragen |
 | 0:21 | Menu | 11 | Zes modellen, A tot F | Kiest met de partner |
-| 0:23 | Controle van begrip | 12 | Controlefeit bij de konijnen | Schrijft een letter op |
+| 0:23 | Controle van begrip | 12 | Controlefeit bij de konijnen (controle 3) | Schrijft een letter op |
 | 0:24 | Practicum deel 1 | 13 | Loopt rond, tekent mijlpaal 1 af | Opdracht 1 tot en met 3 op papier |
-| 0:34 | Controle van begrip | 14 | Handrekening en programma verschillen | Schrijft een letter op |
+| 0:34 | Controle van begrip | 14 | Handrekening en programma verschillen (controle 4) | Schrijft een letter op |
 | 0:35 | Practicum deel 2 | 15 | Loopt rond, begint bij wie twijfelde | Opdracht 4a en 4b op de computer |
 | 0:46 | Afsluiting | 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 6: 5 minuten, en de klas rekent mee.
 
-> **Loopt de les uit?** Sla slide 8 over en noem de vier bouwstappen bij het voordoen (2 minuten). Noem bij slide 10 alleen de punten (1 minuut). Sla de drie controles, het aftekenen van mijlpaal 1 en het exit-ticket nooit over; deel 2 wordt dan deels huiswerk.
+> **Loopt de les uit?** Sla slide 8 over en noem de vier bouwstappen bij het voordoen (2 minuten). Noem bij slide 10 alleen de punten (1 minuut). Sla de controles, het aftekenen van mijlpaal 1 en het exit-ticket nooit over; deel 2 wordt dan deels huiswerk.
 
 ## Voorkennis activeren
 
@@ -73,7 +73,7 @@ Bleek in het exit-ticket van R2.4 dat "in dit model" vaak ontbrak? Geef dan nu �
 
 **Slide 3, 3 minuten.** Drie programma's geven na 30 seconden vallen 294, 55 en 3 m/s. Goed: B, 55 m/s (ongeveer 200 km/u). Vraag: "Hoe wist je dat? Het programma wist het niet." Dat is een controlefeit, zoals de metingen van R2.3, maar dan van voordat je bouwt. Vertel daarna dat 294 uit een programma zonder luchtweerstand komt (9,8 maal 30): een aanname die te veel weglaat. 3 komt uit een programma met een veel te grote luchtweerstand.
 
-**Slide 4, 3 minuten.** De modelkaart van het programma dat 55 gaf. Voor elke klik schrijven de tweetallen op wat er volgens hen op die regel komt. Na klik 5 legt een leerling uit waarom het controlefeit erbij hoort; dat is de regel die de meesten vergeten.
+**Slide 4, 3 minuten.** De modelkaart van het programma dat 55 gaf. Voor elke klik schrijven de tweetallen op wat er volgens hen op die regel komt. Na klik 5 legt een leerling uit waarom het controlefeit erbij hoort; dat is de regel die de meesten vergeten. Vraag daarna op het wisbordje: "Een leerling draait haar eigen programma, ziet 42 en schrijft dat op als controlefeit op de modelkaart. Is dat een geldig controlefeit, ja of nee?" (controle 1).
 
 **Slide 8, 2 minuten.** De vier bouwstappen zijn opdracht 4a tot en met 4d: één stap naast de handrekening, een lus van eerst drie stappen, alleen de uitvoer die je nodig hebt, en de uitvoer naast het controlefeit. Zeg bij elke klik wat je dan test.
 
@@ -88,7 +88,7 @@ Bleek in het exit-ticket van R2.4 dat "in dit model" vaak ontbrak? Geef dan nu �
 | 6 | "0,0032 keer 9,8 keer 9,8 is ongeveer 0,31. 9,8 min 0,31 is 9,49. Erbij: 19,29." |
 | 8 en 9 | "Elke seconde wint hij minder, want de luchtweerstand groeit. Dit moet naar 55 gaan." |
 
-Sluit af met: "Twee stappen op papier, dan het programma. Verschillen ze, dan zoek ik eerst waarom." Haakt iemand af, doe dan één stap nog eens op het bord in drie delen: oude snelheid, luchtweerstand, nieuwe snelheid. De getallen: 9,8, 19,3 en 27,9 (antwoorden, model C).
+Sluit af met: "Twee stappen op papier, dan het programma. Verschillen ze, dan zoek ik eerst waarom." Haakt iemand af, doe dan één stap nog eens op het bord in drie delen: oude snelheid, luchtweerstand, nieuwe snelheid. De getallen: 9,8, 19,3 en 27,9.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -96,15 +96,17 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Konijnen: aantal 20, groei 0,5, plaats 1000. Aantal na één jaar? | D: 29,8 | 2 | De regel in drie stukken op het bord: rem, toename, nieuw aantal |
-| 2 | 12 | Welk controlefeit past bij het konijnenmodel? | A: het aantal stopt bij de plaats | 1 | Nog een voorbeeld: sparen, met de formule als controlefeit |
-| 3 | 14 | Handrekening 29,8, programma 30,0. Wat doe je? | C: beide nalopen | 2 | Handrekening en programma van de konijnen naast elkaar op het bord |
+| 1 | 4 | Een leerling schrijft de uitkomst 42 van haar eigen programma op als controlefeit. Geldig, ja of nee? | Nee | 1 | Zeg: een controlefeit weet je zonder het programma, zodat je de uitkomst kunt toetsen |
+| 2 | 7 | Konijnen: aantal 20, groei 0,5, plaats 1000. Aantal na één jaar? | D: 29,8 | 2 | De regel in drie stukken op het bord: rem, toename, nieuw aantal |
+| 3 | 12 | Welk controlefeit past bij het konijnenmodel? | A: het aantal stopt bij de plaats | 1 | Nog een voorbeeld: sparen, met de formule als controlefeit |
+| 4 | 14 | Handrekening 29,8, programma 30,0. Wat doe je? | C: beide nalopen | 2 | Handrekening en programma van de konijnen naast elkaar op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (30): laat de rem weg. B (10): geeft alleen de toename. C (20,2): rekent met 0,02 in plaats van 0,98.
-- Moment 2, B of D: vergeet de rem. C: denkt dat de konijnen uitsterven.
-- Moment 3, A: laat een fout zitten die later groter wordt. B: gooit de controle weg. D: past het programma aan tot het klopt.
+- Moment 1, ja: de leerling denkt dat een uitkomst van het eigen programma als controlefeit telt.
+- Moment 2, A (30): laat de rem weg. B (10): geeft alleen de toename. C (20,2): rekent met 0,02 in plaats van 0,98.
+- Moment 3, B of D: vergeet de rem. C: denkt dat de konijnen uitsterven.
+- Moment 4, A: laat een fout zitten die later groter wordt. B: gooit de controle weg. D: past het programma aan tot het klopt.
 
 **Mijlpaal 1, tijdens deel 1.** Teken af als de toestand één getal is dat per stap verandert, de instellingen namen en getallen hebben, het controlefeit iets is wat je zonder het model weet, en de handrekening van twee stappen klopt. Ontbreekt er iets, geef dan één opmerking en kom terug.
 
@@ -114,7 +116,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 11 minuten: opdracht 4a en 4b, op de computer.** Opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na 4b. Zie je een lus van honderd stappen zonder eerst één stap, zeg dan: "Laat de lus eerst drie keer draaien. Klopt dat met je handrekening?" Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
 
-De eerste twee minuten van elk deel werkt het tweetal zonder hulp. Begin bij wie bij controle 1 of 2 fout zat; geef die het makkelijkste model, D (sparen). Vraag bij de handrekening "Hoe controleer je dat?" en bij het programma "Wat is je volgende stap?".
+De eerste twee minuten van elk deel werkt het tweetal zonder hulp. Begin bij wie bij controle 2 of 3 fout zat; geef die het makkelijkste model, D (sparen). Vraag bij de handrekening "Hoe controleer je dat?" en bij het programma "Wat is je volgende stap?".
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -143,7 +145,7 @@ Vooruitblik (laatste minuut): "Aan het begin van de volgende les laat je zien da
 ## Differentiatie havo/vwo
 
 - **Havo:** model B, C of D, met één controlefeit en het skelet van het werkblad.
-- **Vwo:** model A of E, of een eigen idee (F). Twee controlefeiten en een aanname op de kaart. Bij model C ook testen of een tijdstap van 0,1 seconde dezelfde eindsnelheid geeft (antwoorden).
+- **Vwo:** model A of E, of een eigen idee (F). Twee controlefeiten en een aanname op de kaart. Bij model C ook testen of een tijdstap van 0,1 seconde dezelfde eindsnelheid geeft (55,3 m/s).
 - **Sneller klaar:** opdracht 5.
 - **Meer steun nodig:** model D (sparen): de handrekening is eenvoudig en het controlefeit is een bekende formule.
 
@@ -159,14 +161,13 @@ Vooruitblik (laatste minuut): "Aan het begin van de volgende les laat je zien da
 | --- | --- | --- | --- | --- |
 | Toestand en instelling zijn hetzelfde | A of B op slide 2 | Vraag steeds welk getal verandert | "Welk getal verandert elke ronde?" | hypothese |
 | Het programma is goed als het draait | Geen handrekening op papier | Slide 3: eerst zeggen wat kan kloppen | 294 draait ook zonder fout | hypothese |
-| Een klein verschil met de handrekening is goed genoeg | A bij controle 3 | Slide 6: handrekening naast het programma | Het verschil heeft een oorzaak; zoek die eerst | hypothese |
-| Een controlefeit is een uitkomst van het programma | "Het programma geeft 55" in het exit-ticket | Slide 3: het feit kwam niet uit het programma | Een controlefeit weet je zonder het programma | hypothese |
+| Een klein verschil met de handrekening is goed genoeg | A bij controle 4 | Slide 6: handrekening naast het programma | Het verschil heeft een oorzaak; zoek die eerst | hypothese |
+| Een controlefeit is een uitkomst van het programma | Moment 1, ja; "Het programma geeft 55" in het exit-ticket | Slide 3: het feit kwam niet uit het programma | Een controlefeit weet je zonder het programma | hypothese |
 | Alles in één keer bouwen is sneller | Een lus van honderd stappen zonder eerst één stap | Slide 8: controleer na elke stap | Eerst één stap, dan de lus | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, bewaren tot en met R2.6) en de [antwoorden](antwoorden.md), met per model een ingevulde kaart, werkende code en nagerekende getallen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (bewaren tot en met R2.6).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen. Computers vanaf 0:35, met een Python-editor zoals Thonny. Alleen de standaardbibliotheek is nodig.
 - Bepaal vóór de les de inleverdatum van het verslag, bijvoorbeeld vijf schooldagen na R2.6. Je noemt hem bij slide 9 en de leerlingen schrijven hem op het werkblad.
 - Een springer zonder open scherm haalt ongeveer 55 m/s, zo'n 200 km/u (The Physics Factbook, "Speed of a Skydiver (Terminal Velocity)", https://hypertextbook.com/facts/1998/JianHuang.shtml, geraadpleegd 2026-12-08). De modelwaarden g = 9,8 en c = 0,0032 zijn gekozen, niet gemeten. Model E is een vereenvoudiging en geen medisch advies.
-- De getallen op de slides zijn nagerekend met Python 3.15 en staan ook in de antwoorden.

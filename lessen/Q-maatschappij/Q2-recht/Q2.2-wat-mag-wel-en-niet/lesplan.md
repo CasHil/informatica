@@ -172,7 +172,7 @@ Na de les: vraag 1 goed … %. Vraag 2 alle vier … %, drie … %, minder … %
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, losse blaadjes voor slide 4, briefjes voor het exit-ticket.
 - Slide 4 gebruikt het onderdeel `VierVersies`. Vooruit, terug en springen geven hetzelfde beeld.
 - Geen computer in de les; opdracht 6 is huiswerk op de computer.

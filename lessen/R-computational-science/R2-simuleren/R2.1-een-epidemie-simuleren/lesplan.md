@@ -32,17 +32,17 @@ De doelen komen pas op slide 9: de klas ziet eerst zelf dat dezelfde regels soms
 | 0:04 | Overzicht van de unit | 4 | Zegt hoe de lessen van R2 samenhangen | Luistert |
 | 0:05 | Ontdekken | 5 tot 8 | Leest de regels, laat voorspellen, klikt door de runs | Voorspelt, zegt wat opvalt |
 | 0:13 | Leerdoelen | 9 | Noemt de drie doelen | Luistert |
-| 0:14 | Uitleg: toestanden | 10 en 11 | Wijst de pijlen aan, controle 1 | Schrijft een letter op |
+| 0:14 | Uitleg: toestanden | 10 en 11 | Wijst de pijlen aan, controle 1 en 2 | Schrijft op |
 | 0:18 | Voordoen | 12 | Denkt hardop bij één dag | Zegt mee vanaf klik 4 |
-| 0:26 | Uitleg: de code | 13 en 14 | Koppelt de code aan slide 12, controle 2 | Wijst regels aan, schrijft op |
-| 0:30 | Uitleg: de lus | 15 | Laat de dagen herhalen | Vergelijkt met de grafiek |
-| 0:33 | Controle van begrip | 16 en 17 | Twee wisbordvragen | Schrijft een letter op |
-| 0:37 | Zelfstandig werken | 18 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
+| 0:26 | Uitleg: de code | 13 en 14 | Koppelt de code aan slide 12, controle 3 | Wijst regels aan, schrijft op |
+| 0:30 | Uitleg: de lus | 15 | Laat de dagen herhalen, controle 4 | Vergelijkt met de grafiek, schrijft op |
+| 0:33 | Controle van begrip | 16 en 17 | Twee wisbordvragen (controle 5 en 6) | Schrijft een letter op |
+| 0:37 | Zelfstandig werken | 18 | Doet persoon 1 van opdracht 1a samen, loopt rond | Werkblad, eigen route |
 | 0:46 | Afsluiting | 19 en 20 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 8 minuten, en de klas zegt vanaf klik 4 mee.
 
-> **Loopt de les uit?** Sla op slide 7 klik 2 en 3 over (ga van één run naar twintig) en schrap controle 4. Opdracht 2c, 3 en 4 worden dan huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla op slide 7 klik 2 en 3 over (ga van één run naar twintig) en schrap controle 6. Opdracht 2c, 3 en 4 worden dan huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -74,6 +74,8 @@ Daarna mondeling: "`totaal = 0`, dan `for i in range(4): totaal = totaal + i`. W
 
 Zeg op slide 8: "Dit is het idee uit R1.4: één run zegt weinig."
 
+**Slide 10, 3 minuten.** Wijs de drie toestanden (V, B, H) en de pijlen aan. Vraag daarna op het wisbordje: "Is `CONTACTEN = 4` een toestand van dit model, ja of nee?" (controle 1).
+
 ## Voordoen (hardop denken)
 
 **Slide 12, 8 minuten.** Acht mensen, twee ontmoetingen per besmette, `KANS = 0.5`, `HERSTEL = 0.2`. Zeg bij elke ontmoeting dezelfde drie zinnen:
@@ -97,7 +99,7 @@ Vanaf klik 4 zegt de klas de drie zinnen mee.
 
 **Slide 13, 3 minuten.** Vraag bij elke gemarkeerde regel: "Welke klik van de vorige slide is dit?" Zeg de waarden hardop. Bij klik 3: "`random.randrange(AANTAL)` kiest een nummer van 0 tot en met 99. Staat links van `and` iets onwaars, dan kijkt Python rechts niet meer. Daarom gooit hij niet bij een hersteld persoon." Haakt iemand af, ga dan terug naar slide 12.
 
-**Slide 15, 3 minuten.** "`["V"] * AANTAL` maakt een lijst met honderd keer V. `count` telt de B's." Klik: de eerste zestien waarden zijn die van de eerste run op slide 7.
+**Slide 15, 3 minuten.** "`["V"] * AANTAL` maakt een lijst met honderd keer V. `count` telt de B's." Klik: de eerste zestien waarden zijn die van de eerste run op slide 7. Vraag daarna op het wisbordje: "De computer rekent dag 14 van de epidemie door. Is dat een run, ja of nee?" (controle 4).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -105,21 +107,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 11 | Hersteld ontmoet besmette: wat gebeurt er? | D (niets) | 1 | Terug naar slide 10, wijs elke pijl aan |
-| 2 | 14 | Waarom werkt de code in een kopie? | C | 2 | Slide 12, klik 7: de bovenste rij veranderde niet |
-| 3 | 16 | `KANS` staat op 0. Wat zie je? | A | 1 en 3 | Wijs de pijl van V naar B nog eens aan |
-| 4 | 17 | 4 van 20 runs niet op gang. Bij 100 runs? | B (20 tot 25) | 3 | Terug naar de twintig runs op slide 7 |
+| 1 | 10 | Is `CONTACTEN = 4` een toestand van dit model, ja of nee? | Nee | 1 | Zeg: `CONTACTEN` is een instelling die vast blijft; een toestand (V, B of H) verandert tijdens de run |
+| 2 | 11 | Hersteld ontmoet besmette: wat gebeurt er? | D (niets) | 1 | Terug naar slide 10, wijs elke pijl aan |
+| 3 | 14 | Waarom werkt de code in een kopie? | C | 2 | Slide 12, klik 7: de bovenste rij veranderde niet |
+| 4 | 15 | De computer rekent dag 14 van de epidemie door. Is dat een run, ja of nee? | Nee | 3 | Zeg: dag 14 is één stap; een run is het hele model van dag 0 tot dag 50 |
+| 5 | 16 | `KANS` staat op 0. Wat zie je? | A | 1 en 3 | Wijs de pijl van V naar B nog eens aan |
+| 6 | 17 | 4 van 20 runs niet op gang. Bij 100 runs? | B (20 tot 25) | 3 | Terug naar de twintig runs op slide 7 |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: ziet niet dat er geen pijl terug is. C: denkt dat een hersteld persoon besmettelijk blijft.
-- Moment 2, A of D: zoekt het bij `random` of de seed. Het gaat erom dat iedereen tegelijk verandert.
-- Moment 3, B: leest `KANS` als 100%. D: vergeet de kans op herstel.
-- Moment 4, A: denkt dat 4 van 20 toeval was. C: denkt aan munt opgooien. Over 2000 runs komt ongeveer een kwart niet op gang; bij 100 runs kan 18 of 30 ook.
+- Moment 1, ja: de leerling haalt een vaste instelling (`CONTACTEN`) en een veranderende toestand (V, B of H) door elkaar.
+- Moment 2, A: ziet niet dat er geen pijl terug is. C: denkt dat een hersteld persoon besmettelijk blijft.
+- Moment 3, A of D: zoekt het bij `random` of de seed. Het gaat erom dat iedereen tegelijk verandert.
+- Moment 4, ja: de leerling verwart één dag met een hele run van 50 dagen.
+- Moment 5, B: leest `KANS` als 100%. D: vergeet de kans op herstel.
+- Moment 6, A: denkt dat 4 van 20 toeval was. C: denkt aan munt opgooien. Over 2000 runs komt ongeveer een kwart niet op gang; bij 100 runs kan 18 of 30 ook.
+
+**Samen oefenen vóór het zelfstandig werken (werkblad opdracht 1a).** Doe persoon 1 van opdracht 1a samen op het wisbordje voordat de klas zelf verdergaat. Geef hulp als vraag: "Wat is de toestand van persoon 3 gisteren?", "Is 0,35 kleiner dan 0,4?", "In welke rij schrijf je het resultaat?". Daarna maken de leerlingen persoon 4 en de rest van opdracht 1 zelf af.
 
 ## Zelfstandig werken
 
-**Slide 18, 9 minuten.** Begin pas als controle 3 en 4 goed gingen; doe anders eerst opdracht 1 klassikaal. Opdracht 1 is op papier, dus leerlingen beginnen terwijl de computer opstart.
+**Slide 18, 9 minuten.** Begin pas als controle 5 en 6 goed gingen; doe anders eerst heel opdracht 1 klassikaal. Opdracht 1 is op papier, dus leerlingen beginnen terwijl de computer opstart.
 
 Iedereen maakt opdracht 1 en 2. Wie klaar is: havo opdracht 3, vwo opdracht 4, daarna opdracht 5. De eerste twee minuten werkt iedereen alleen.
 
@@ -131,7 +139,7 @@ Iedereen maakt opdracht 1 en 2. Wie klaar is: havo opdracht 3, vwo opdracht 4, d
 | 4 | R₀ uitrekenen en vergelijken met de runs | extra | in de les of huiswerk (12 min) |
 | 5 | Langer besmet | extra | extra |
 
-Werk de eerste minuten met wie bij controle 3 of 4 fout zat aan opdracht 1. Vraag tijdens het rondlopen bij opdracht 1 "Hoe weet je dat je die worp goed gebruikt hebt?" en bij opdracht 2 en 3 "Wat is je volgende stap?".
+Werk de eerste minuten met wie bij controle 5 of 6 fout zat aan opdracht 1. Vraag tijdens het rondlopen bij opdracht 1 "Hoe weet je dat je die worp goed gebruikt hebt?" en bij opdracht 2 en 3 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -164,17 +172,17 @@ Na de les: vraag 2: niets … %, besmet … %, anders … %. Vraag 3: toeval en 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Dezelfde regels geven altijd dezelfde uitkomst | Verbaasd bij de vijfde run (slide 7) | Eerst laten voorspellen (slide 6) | Slide 7, klik 4: vier van twintig | hypothese |
-| Een hersteld persoon kan weer besmet worden | Moment 1, A | Wijs elke pijl aan: er is geen pijl terug | Het schema op slide 10 | hypothese |
-| Mensen veranderen één voor één | Moment 2, A of D; opdracht 1d | Zeg op slide 12 steeds dat je uit de bovenste rij leest | Slide 12: de bovenste rij blijft staan | hypothese |
+| Een hersteld persoon kan weer besmet worden | Moment 2, A | Wijs elke pijl aan: er is geen pijl terug | Het schema op slide 10 | hypothese |
+| Mensen veranderen één voor één | Moment 3, A of D; opdracht 1d | Zeg op slide 12 steeds dat je uit de bovenste rij leest | Slide 12: de bovenste rij blijft staan | hypothese |
 | Het model voorspelt wat er echt gebeurt | "Dus zoveel mensen worden ziek" | Zeg op slide 5 dat de getallen bij geen echte ziekte horen | R2.3 vergelijkt een model met metingen | hypothese |
 | Een gemiddelde zegt wat elke run doet | Opdracht 4d | Zeg bij R₀ steeds "gemiddeld" | Eén run is één rit, het gemiddelde is de hele klas (R1.4) | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Het bestand [epidemie.py](epidemie.py) op de leeromgeving; overtypen kost te veel tijd. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
-- De getallen in de antwoorden zijn nagerekend met Python 3.15. `random.random()` geeft bij dezelfde seed altijd dezelfde reeks, maar `random.randrange` heeft die garantie niet (Python-documentatie, module random, "Notes on Reproducibility", geraadpleegd 8 december 2026). Op een heel andere versie kunnen de getallen dus iets afwijken; de conclusie blijft.
-- `EpidemieCurves` (slide 7) gebruikt dit model met `random.seed(5)` en twintig runs achter elkaar; de eerste run heeft een piek van 33 mensen op dag 17 en 95 mensen ziek geweest. `DagSpoor` (slide 12) gebruikt `random.seed(59)`.
+- `random.random()` geeft bij dezelfde seed altijd dezelfde reeks, maar `random.randrange` kan per Python-versie iets afwijken (Python-documentatie, module random, "Notes on Reproducibility", geraadpleegd 8 december 2026); de conclusie blijft.
+- De grafiek op slide 7 gebruikt dit model met `random.seed(5)` en twintig runs achter elkaar; de eerste run heeft een piek van 33 mensen op dag 17 en 95 mensen ziek geweest. Het voorbeeld op slide 12 gebruikt `random.seed(59)`.
 - Het SIR-model komt van Kermack en McKendrick: "A Contribution to the Mathematical Theory of Epidemics", Proc. R. Soc. Lond. A 115 (772), 700-721, 1927, doi:10.1098/rspa.1927.0118, https://math.unm.edu/~sulsky/mathcamp/KermackMcKendrick1927.pdf (geraadpleegd 8 december 2026). De getallen (4 ontmoetingen, 15% besmetting, 20% herstel) horen bij geen echte ziekte.
 - R₀ in opdracht 4 volgt het RIVM: H. Heesterbeek, Infectieziekten-Bulletin 4(2), 1993, https://rivm.nl/sites/default/files/2018-11/1993_02.pdf (geraadpleegd 8 december 2026). Er staan geen waarden van echte ziektes bij; laat een leerling die ernaar vraagt het zelf opzoeken.

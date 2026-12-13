@@ -76,7 +76,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het groeperen: jullie hebben zelf een eigen indeling gemaakt voordat je mijn indeling zag.
+DOELEN (0:11 tot 0:12). De doelen komen na het groeperen: jullie hebben zelf een eigen indeling gemaakt voordat je mijn indeling zag.
 Per doel een werkwoord en hoe je het laat zien: het regelnummer opschrijven, een voorbeeld bij regel 5 met verbetering opschrijven, en in twee zinnen zeggen dat regels kunnen botsen. Dat zijn de criteria voor het exit-ticket.
 Waarom dit ertoe doet: in F1.3 beoordelen jullie een complete interface. Met tien namen kun je problemen zoeken, noteren en met elkaar bespreken. Zonder namen blijft het bij "het is raar".
 -->
@@ -92,6 +92,7 @@ UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de regel is een etiket op een so
 Verbinding: de tien problemen van slide 3 zijn die van F1.1; de drie vragen worden zo de tien regels.
 Ik zeg: "We lopen de tien in drie rondes langs, steeds met een voorbeeld dat jullie al kennen. Ronde 1 doe ik voor, ronde 2 doen we samen, ronde 3 doen jullie. Per regel eerst het probleem: noem de regel als je hem weet. Dan de naam."
 Op het werkblad staat de vuistregelkaart; de nummers zijn die van Nielsen.
+CONTROLE 1 (doel 1): ik vraag op wisbordjes: "Is 'ik vind dit scherm lelijk' het overtreden van een vuistregel, ja of nee?" Goed: nee, dat is smaak; een formulier dat elke datum toelaat overtreedt wel een vuistregel. Onder de 80%: zet "lelijk" naast het formulier.
 -->
 
 ---
@@ -109,7 +110,7 @@ Klik 2: regel 2, Spreek de taal van de gebruiker. "Taal is hier niet alleen woor
 Klik 3: "Er staat wel een bordje 'duwen'. Maar het is klein en tussen vier stickers. Wat belangrijk is, verdwijnt tussen wat onbelangrijk is. Dit is een ander soort probleem dan het handvat: niet 'het zegt iets verkeerds', maar 'er staat te veel'."
 Klik 4: regel 8, Houd het eenvoudig. "Eenvoudig is niet minder kunnen. Het is alles weglaten wat niet helpt, zodat wat wel helpt opvalt."
 Ik zeg erbij: de deur past ook bij een andere regel, "Doe overal hetzelfde" (alle deuren met een staaf gaan naar je toe). Een probleem mag twee regels hebben als je de keuze kunt uitleggen.
-Bewust niet: de vakwoorden affordance en signifier; die vallen buiten deze les.
+Nog niet: de vakwoorden affordance en signifier; die vallen buiten deze les.
 -->
 
 ---
@@ -121,7 +122,7 @@ clicks: 1
 <Keuze :opties="['Doe overal hetzelfde', 'Spreek de taal van de gebruiker', 'Voorkom fouten', 'Laat zien wat er gebeurt']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog. Pas daarna klik ik.
+CONTROLE 2 (0:16 tot 0:17). Doel 1. De klas houdt de wisbordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: "Prog 7" is een woord van de maker, niet van de gebruiker. Wie A kiest, kijkt naar andere knoppen; vraag of die er hetzelfde uitzien. Wie C kiest, denkt aan een fout die nog niet gemaakt is. Wie D kiest, ziet geen actie: er is nog niets gedrukt.
 Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een trein-app die vraagt om je "origin station".
 -->
@@ -135,7 +136,7 @@ clicks: 8
 <Tien groep="formulier" />
 
 <!--
-BEGELEIDE INOEFENING (0:17 tot 0:22). Dit doen we samen. Bij de eerste klik van elke regel (het probleem) schrijft iedereen het nummer van de regel op het wisbordje, de tweetallen overleggen 10 seconden, daarna op mijn teken omhoog. Dan klik ik: nummer en naam.
+BEGELEIDE INOEFENING (0:17 tot 0:22). Dit doen we samen. Bij de eerste klik van elke regel (het probleem) schrijft iedereen het nummer van de regel op het wisbordje, de tweetallen overleggen 10 seconden, daarna op mijn teken omhoog. Twijfelt een tweetal, dan vraag ik: "Gaat dit over wat je ziet, wat er gebeurt of wat je moet onthouden?" Dan klik ik: nummer en naam.
 Probleem 1 (drie seconden niets): regel 1. Probleem 2 (Wissen wist alles): regel 3. Probleem 3 (elke datum mag): regel 5. Probleem 4 ("Fout 17"): regel 9.
 Het verschil tussen 5 en 9: 5 gaat over de fout voorkomen, 9 over wat je zegt als hij toch gemaakt is. Ik vraag: "Welke van de twee had het formulier moeten doen? Allebei."
 Verwarren veel leerlingen 3 en 5, dan zeg ik: bij 3 kun je terug na een fout, bij 5 komt de fout niet eens voor.
@@ -150,7 +151,7 @@ clicks: 1
 <Keuze :opties="['Laat zien wat er gebeurt', 'Laat de gebruiker de baas zijn', 'Voorkom fouten', 'Help bij fouten']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 3 (0:22 tot 0:23). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is C: de app had "min 1" niet moeten toelaten. Wie D kiest, denkt aan de melding achteraf; die komt pas als de fout al is gemaakt. Wie B kiest, denkt aan terug kunnen; hier is er nog niets gedaan om terug te draaien.
 Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een datumveld dat 31 februari toelaat.
 -->
@@ -179,7 +180,7 @@ clicks: 1
 <Keuze :opties="['Doe overal hetzelfde', 'Houd het eenvoudig', 'Wees snel voor experts', 'Geef hulp waar het nodig is']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 4 (0:28 tot 0:29). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is A. Wie C kiest, denkt dat de knop op een vaste plek een sneltoets is; het gaat om voorspelbaarheid voor iedereen. Wie B kiest, ziet dat het scherm rommelig kan zijn, maar het probleem is dat dezelfde knop steeds anders staat.
 Heeft minder dan 80% het goed, dan vergelijk ik met het formulier: Verzenden zit in elk formulier links.
 -->
@@ -204,7 +205,7 @@ Een vraag bij elke actie voorkomt fouten. Maar experts worden er traag van.
 <!--
 UITLEG stap 2 (0:30 tot 0:31). Eén nieuw idee: vuistregels zijn hulpmiddelen. Ze helpen problemen te vinden, ze beslissen niet.
 Ik zeg: "Een bevestigingsvraag bij elke actie volgt regel 5. Maar experts willen snel zijn, regel 7. Dan kies jij, met de gebruiker en de taak in je hoofd: bij verwijderen een vraag, bij openen niet."
-Een vuistregel is een regel die in de meeste gevallen klopt. Een wet klopt altijd. Daarom heet het vuistregel.
+Een vuistregel is een regel die in de meeste gevallen klopt. Een wet klopt altijd. Daarom heet het vuistregel. Ik vraag op wisbordjes: "Mag je een vuistregel loslaten als een andere regel zwaarder weegt, ja of nee?" (goed: ja).
 -->
 
 ---
@@ -216,7 +217,7 @@ clicks: 1
 <Keuze :opties="['Voorkom fouten en Help bij fouten', 'Houd het eenvoudig en Geef hulp waar het nodig is', 'Laat zien wat er gebeurt en Doe overal hetzelfde', 'Spreek de taal van de gebruiker en Laat herkennen, niet onthouden']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:31 tot 0:32). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 5 (0:31 tot 0:32). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is B: regel 8 (eenvoudig) botst met regel 10 (hulp). Wie A kiest, ziet geen botsing: die twee regels helpen elkaar (voorkomen en herstellen). Wie C of D kiest, kiest twee regels die samen horen.
 Kiezen veel leerlingen A, dan laat ik zien dat voorkomen en herstellen elkaar helpen. Twee regels botsen pas als je aan de ene niet kunt voldoen zonder de andere te schaden, terwijl ze allebei goed bedoeld zijn.
 Ik vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieuwkomer heeft de hulp nodig.
@@ -234,9 +235,9 @@ Ik vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieu
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 1 tot en met 3 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal.
+ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal.
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 1, 2 of 3 onder de 80% bleef, werkt eerst met mij aan probleem a en b van opdracht 3. Ik vraag "Hoe weet je dat het deze regel is en niet de regel ernaast?".
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de 80% bleef, werkt eerst met mij aan probleem a en b van opdracht 3. Ik vraag "Hoe weet je dat het deze regel is en niet de regel ernaast?".
 Havo: opdracht 3 met reden (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3, alleen het nummer (6 minuten), en opdracht 5 (6 minuten). Huiswerk: opdracht 6 voor iedereen, havo ook opdracht 5 en vwo ook opdracht 4.
 -->
 

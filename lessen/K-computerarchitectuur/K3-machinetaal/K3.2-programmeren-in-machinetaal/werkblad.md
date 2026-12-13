@@ -59,39 +59,7 @@ Een bioscoopkaartje kost 4 en een portie popcorn kost 3. Cel 10 bevat het aantal
 
 **d.** Test je programma met k = 2 en p = 3. Reken eerst zelf uit wat er op het scherm moet komen. ..........
 
-## Opdracht 3: schuif drie getallen door
-
-Cel 10 bevat a, cel 11 bevat b en cel 12 bevat c. Na afloop bevat cel 10 de oude b, cel 11 de oude c en cel 12 de oude a. Gebruik cel 13 als tijdelijke cel.
-
-**a.** Schrijf het programma.
-
-| cel | instructie |
-| --- | --- |
-| 0 | |
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
-| 7 | |
-| 8 | |
-
-**b.** Test je programma met a = 1, b = 2 en c = 3. Wat staat er na afloop in de cellen?
-
-cel 10: ..........   cel 11: ..........   cel 12: ..........   cel 13: ..........
-
-## Opdracht 4: reken Celsius om naar Fahrenheit
-
-Een vuistregel: Fahrenheit is ongeveer 2 × Celsius + 30. Celsius staat in cel 10. De uitkomst komt in cel 11 en op het scherm.
-
-**a.** Schrijf het programma.
-
-.................................................................................................
-
-**b.** Cel 10 bevat 20. Reken eerst zelf uit wat er op het scherm moet komen. Klopt je programma? ..........
-
-## Opdracht 5: zoek de fout
+## Opdracht 3: zoek de fout
 
 Bij elk programma staat wat het moest doen. Voer het met de hand uit en vul de tabel in.
 
@@ -119,6 +87,38 @@ Er staat geen `STOP`, en toch werkt het. Waarom? En wat gebeurt er als cel 4 voo
 
 .................................................................................................
 
+## Opdracht 4: schuif drie getallen door
+
+Cel 10 bevat a, cel 11 bevat b en cel 12 bevat c. Na afloop bevat cel 10 de oude b, cel 11 de oude c en cel 12 de oude a. Gebruik cel 13 als tijdelijke cel.
+
+**a.** Schrijf het programma.
+
+| cel | instructie |
+| --- | --- |
+| 0 | |
+| 1 | |
+| 2 | |
+| 3 | |
+| 4 | |
+| 5 | |
+| 6 | |
+| 7 | |
+| 8 | |
+
+**b.** Test je programma met a = 1, b = 2 en c = 3. Wat staat er na afloop in de cellen?
+
+cel 10: ..........   cel 11: ..........   cel 12: ..........   cel 13: ..........
+
+## Opdracht 5: reken Celsius om naar Fahrenheit
+
+Een vuistregel: Fahrenheit is ongeveer 2 × Celsius + 30. Celsius staat in cel 10. De uitkomst komt in cel 11 en op het scherm.
+
+**a.** Schrijf het programma.
+
+.................................................................................................
+
+**b.** Cel 10 bevat 20. Reken eerst zelf uit wat er op het scherm moet komen. Klopt je programma? ..........
+
 ## Opdracht 6: de machine in Python
 
 Hiervoor heb je een computer met Python nodig. Zet `machine.py` in dezelfde map als je programma. Een programma schrijf je als tekst tussen drie aanhalingstekens; de beginwaarden van de cellen geef je als woordenboek.
@@ -138,7 +138,7 @@ STOP
 draai(wissel, {10: 7, 11: 2}, spoor=True)
 ```
 
-**a.** Voer het programma uit. Bij welke stap in de tabel staat de 7 voor het eerst in cel 12? ..........
+**a.** Voorspel eerst wat de tabel na stap 2 laat zien. Voer het programma daarna uit: bij welke stap staat de 7 voor het eerst in cel 12? ..........
 
 **b.** Verander `wissel` in het programma `LAAD 11`, `BEWAAR 10`, `LAAD 10`, `BEWAAR 11`, `STOP` en voer het uit. Wat staat er na afloop in cel 10 en cel 11?
 

@@ -68,7 +68,12 @@ Vraag daarna mondeling: "Wat geeft `sum([30, 45]) / len([30, 45])` terug?" (37.5
 3. De klas groepeert stappen die op elkaar lijken.
 4. Slide 4: per klik één vak. Vraag: "Welke stappen van het bord horen hier?" Blijft leren leeg, vraag dan: "Hoe weet de auto dat het een fietser is?"
 
-**Slides 6 tot 11, 10 minuten.** Eén proces per slide, met een wisbordvraag na leren (slide 8) en na handelen (slide 11). Zeg bij slide 7 dat leren verandert wat het systeem weet, en bij slide 10 dat handelen pas het uitvoeren is.
+**Slides 6 tot 11, 10 minuten.** Eén proces per slide, met na elke slide een nieuw voorbeeld voor de klas:
+
+- Slide 6 (waarnemen): stel moment 1 op het wisbordje over een microfoon die geluid omzet in woorden (ja: een ruw signaal wordt bruikbaar).
+- Slide 7 (leren): zeg dat leren verandert wat het systeem weet; daarna moment 2 (slide 8).
+- Slide 9 (redeneren): vraag mondeling naar een schaakprogramma dat drie zetten vergelijkt en kiest (redeneren).
+- Slide 10 (handelen): zeg dat handelen pas het uitvoeren is, en vraag mondeling naar een slagboom die omhooggaat (handelen); daarna moment 3 (slide 11).
 
 ## Voordoen (hardop denken)
 
@@ -92,27 +97,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Spamfilter wordt beter als jij berichten aanwijst: welk proces? | B (leren) | 2 | Slide 7: leren verandert wat het systeem weet |
-| 2 | 11 | Navigatie-app vindt een kortere route: welk proces? | C (redeneren) | 2 | Nog een voorbeeld op het bord |
-| 3 | 14 | Sensor meet 10 graden te hoog: wat gaat mis? | D (alles erna) | 3 | Slide 13, klik 1 en 3 opnieuw met 28,5 graden |
-| 4 | 15 | "Het bericht gaat naar de spammap": welk proces? | handelen | 1 en 2 | Vul handelen van opdracht 1 klassikaal in |
+| 1 | 6 | Microfoon zet geluid om in woorden: waarnemen, ja of nee? | Ja | 2 | Vergelijk op slide 6 het sensorgetal met het geluidssignaal |
+| 2 | 8 | Spamfilter wordt beter als jij berichten aanwijst: welk proces? | B (leren) | 2 | Slide 7: leren verandert wat het systeem weet |
+| 3 | 11 | Navigatie-app vindt een kortere route: welk proces? | C (redeneren) | 2 | Nog een voorbeeld op het bord |
+| 4 | 14 | Sensor meet 10 graden te hoog: wat gaat mis? | D (alles erna) | 3 | Slide 13, klik 1 en 3 opnieuw met 28,5 graden |
+| 5 | 15 | "Het bericht gaat naar de spammap": welk proces? | handelen | 1 en 2 | Vul handelen van opdracht 1 klassikaal in |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: de leerling kijkt naar het lezen van het bericht. C: de leerling denkt dat beslissen hetzelfde is als beter worden.
-- Moment 2, D: de leerling ziet de uitkomst als handelen. A: waarnemen en vergelijken lopen door elkaar.
-- Moment 3, B: de leerling ziet de fout alleen waar hij ontstaat. A: de leerling denkt dat de lus de fout herstelt, maar de ketel blijft uit, dus de sensor ziet niets anders.
-- Moment 4, redeneren: besluit en uitvoering lopen door elkaar.
+- Moment 1, Nee: de leerling denkt dat waarnemen alleen kijken met een camera is.
+- Moment 2, A: de leerling kijkt naar het lezen van het bericht. C: de leerling denkt dat beslissen hetzelfde is als beter worden.
+- Moment 3, D: de leerling ziet de uitkomst als handelen. A: waarnemen en vergelijken lopen door elkaar.
+- Moment 4, B: de leerling ziet de fout alleen waar hij ontstaat. A: de leerling denkt dat de lus de fout herstelt, maar de ketel blijft uit, dus de sensor ziet niets anders.
+- Moment 5, redeneren: besluit en uitvoering lopen door elkaar.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.** Het spamfilter in vier processen.
 
 1. Waarnemen doe jij voor op het bord: het filter leest de woorden van het bericht.
-2. Leren doen de leerlingen in tweetallen.
-3. Redeneren en handelen doet iedereen alleen. Klik dan voor moment 4.
+2. Leren doe je samen met de klas op wisbordjes. Help met een vraag ("Wat verandert er als jij spamberichten aanwijst?"), niet met het antwoord.
+3. Redeneren en handelen doet iedereen alleen. Klik dan voor moment 5.
 
 ## Zelfstandig werken
 
-**Slide 16, 7 minuten.** Begin pas als moment 1 tot 4 goed gingen.
+**Slide 16, 7 minuten.** Begin pas als moment 1 tot 5 goed gingen.
 
 De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
 
@@ -156,15 +163,15 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Leren is hetzelfde als beslissen | Moment 1, C | Zeg bij slide 7 dat leren verandert wat het systeem weet | Slide 7 opnieuw | hypothese |
-| Elke uitkomst is handelen | Moment 2, D | Zeg bij slide 10 dat handelen pas het uitvoeren is | Handelen is uitvoeren in de wereld | hypothese |
+| Leren is hetzelfde als beslissen | Moment 2, C | Zeg bij slide 7 dat leren verandert wat het systeem weet | Slide 7 opnieuw | hypothese |
+| Elke uitkomst is handelen | Moment 3, D | Zeg bij slide 10 dat handelen pas het uitvoeren is | Handelen is uitvoeren in de wereld | hypothese |
 | Elk systeem heeft alle vier de processen | Zoekt een proces dat er niet is | Noem ook systemen met twee of drie processen | Een lift neemt alleen waar en handelt | hypothese |
-| De lus herstelt fouten | Moment 3, A | Laat voorspellen wat de sensor daarna meet | Opdracht 4: de ketel blijft uit | hypothese |
-| Waarnemen is kijken | Noemt alleen camera's | Laat op slide 6 ook een sensorgetal zien | Een sensor levert ook een getal | hypothese |
+| De lus herstelt fouten | Moment 4, A | Laat voorspellen wat de sensor daarna meet | Opdracht 4: de ketel blijft uit | hypothese |
+| Waarnemen is kijken | Moment 1, Nee | Laat op slide 6 ook een sensorgetal zien | Een sensor of microfoon levert ook een signaal | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 5 (mag thuis).
 - De thermostaatcode is getest met Python 3: gemiddelde 42.0, "uit" bij 10 minuten en "aan" bij 15; met een extra dag van 90 minuten gemiddelde 50.0 en "uit" bij 15.

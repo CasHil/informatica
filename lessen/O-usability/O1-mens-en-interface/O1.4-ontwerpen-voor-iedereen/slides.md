@@ -14,7 +14,7 @@ Kleur, contrast en wie het nodig heeft
 <!--
 Les O1.4. Vorige les: O1.3 Mikken en kiezen (Fitts en Hick). Volgende les: O2.1 Een gebruikerstest opzetten.
 Klaarleggen: wisbordjes en stiften, werkblad O1.4 (één per leerling), exit-tickets.
-Open het deck in het venster dat de klas ziet: slide 3 gebruikt kleurfilters en heeft een goede projector nodig.
+Open de dia's in het venster dat de klas ziet: slide 3 gebruikt kleurfilters en heeft een goede projector nodig.
 -->
 
 ---
@@ -50,7 +50,7 @@ Klik 2: grijstinten, zoals een zwart-wit print of een scherm in fel zonlicht. Op
 Klik 3: dezelfde grijstinten, maar nu staan er tekst en een vorm bij de kleur. Wie kan het nu wel zien?
 De klas let op wat er tussen klik 0 en klik 1 verandert; een leerling (naamstokje) verklaart waarom het bord ineens een gok is.
 Vragen die helpen: "Wat veranderde er tussen klik 0 en klik 1?" "Wat stond er op het bord behalve kleur?" (niets: alleen kleur).
-Ik zeg nog niet "kleurenblind" of "contrast": eerst laten merken dat de informatie verdween. Bij klik 2 hebben rood en groen bewust dezelfde grijswaarde: ook in grijstinten is het dan een gok.
+Ik zeg nog niet "kleurenblind" of "contrast": eerst laten merken dat de informatie verdween. Bij klik 2 hebben rood en groen precies dezelfde grijswaarde: ook in grijstinten is het dan een gok.
 -->
 
 ---
@@ -100,7 +100,7 @@ Klik 0: twee lampjes. De klas let op welk lampje bij L of bij M het grootst is; 
 Klik 1: de hersenen vergelijken L en M. Bij rood is L groter, bij groen is M groter. Dat verschil is "rood" tegenover "groen".
 Klik 2: zonder M blijft alleen L over. Beide lampjes geven hier 70. Het verschil is weg.
 Ik zeg eerlijk dat de getallen zijn gekozen om het idee te laten zien. In het echt werkt het bij de meeste mensen met rood-groenkleurenblindheid niet zo zwart-wit: een soort kegeltje werkt anders of niet.
-Er komt bewust niet bij: andere vormen van kleurenblindheid, hoe de hersenen de signalen verwerken.
+Nog niet in deze stap: andere vormen van kleurenblindheid, hoe de hersenen de signalen verwerken.
 -->
 
 ---
@@ -138,7 +138,7 @@ Klik 1 tot 4 onthult de verhouding van A tot D. De verhouding is de helderheid v
 Klik 5 zet de grens erbij: 4,5 tegen 1 voor gewone tekst, 3 tegen 1 voor grote tekst (vanaf 24 px of 18,7 px vet). Bron: WCAG 2.2, W3C, 2023.
 "C is net goed: 4,54. Maar die kleur op een crèmeachtergrond is 3,96: de achtergrond telt mee."
 In Nederland moeten overheidswebsites en -apps aan WCAG voldoen (zie het lesplan voor de bron).
-Er komt bewust niet bij: de formule zelf (vwo doet die op het werkblad), contrast van knoppen en pictogrammen (3 tegen 1).
+Nog niet in deze stap: de formule zelf (vwo doet die op het werkblad), contrast van knoppen en pictogrammen (3 tegen 1).
 -->
 
 ---
@@ -175,7 +175,7 @@ UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een beperking is niet alleen van
 Eerst voorspellen: "Wie van jullie heeft in de afgelopen week één van de vier rechterkolommen meegemaakt?" Handen. De klas let op de kolom "Nu even"; een leerling (naamstokje) verklaart waarom dit ook voor jou geldt.
 Bij elke klik hoort één rij. Ik zeg de vier groepen hardop: zien, horen, bewegen, denken. Bij denken: je werkgeheugen is klein (O1.2), bij haast is het nog kleiner.
 Bron voor de indeling (altijd, tijdelijk, situatie): Microsoft Inclusive Design Toolkit, 2016. Bron: Microsoft Design (2016), Inclusive 101 Guidebook, Persona Spectrum, p. 42, https://inclusive.microsoft.design/, geraadpleegd 2026-12-08. Let op: in dat schema staan alleen aanraken, zien, horen en spreken; "denken" voegde Microsoft later toe.
-Er komt bewust niet bij: namen van aandoeningen of wat je wel of niet mag zeggen over mensen; houd het bij wat het ontwerp kan doen.
+Nog niet in deze stap: namen van aandoeningen of wat je wel of niet mag zeggen over mensen; houd het bij wat het ontwerp kan doen.
 -->
 
 ---
@@ -269,7 +269,7 @@ Schrijf per geval op je wisbordje: zien, horen, bewegen of denken, en één aanp
 </div>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Eerst klik ik: de leerlingen schrijven per geval de groep en een aanpassing op, zelfstandig, 2 minuten. Op mijn teken tegelijk omhoog (dit is de controle voor het zelfstandig werken).
+CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Eerst klik ik: de leerlingen schrijven per geval de groep en een aanpassing op, zelfstandig, 2 minuten. Loopt iemand vast, dan help ik met een vraag ("Wat mist de gebruiker hier precies?"). Op mijn teken tegelijk omhoog (dit is de controle voor het zelfstandig werken).
 Met klik 2 toon ik de antwoorden. Meerdere aanpassingen zijn goed, zolang de groep klopt.
 Wie bij 3 "horen" schrijft, kijkt naar het soort informatie (een lijn) en niet naar wie het niet ziet.
 Ik ga pas door naar het zelfstandig werken als ongeveer 80% de groep en de aanpassing goed heeft. Anders los ik geval 3 samen met de klas op.

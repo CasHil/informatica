@@ -197,7 +197,7 @@ Is minder dan 80% goed bij vraag 1, geef de briefjes volgende les terug en laat 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3, met de ingeleverde versie van elk practicumprogramma (D1.25). Laat de tweetallen bij binnenkomst hun programma openen; daarna gaat het scherm omlaag tot slide 14.
 - De werkbladen van D1.25 met eisen en eindbalans, per tweetal klaargelegd naast de computer. Zonder eindbalans kan niemand "werkt" beoordelen.

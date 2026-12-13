@@ -112,29 +112,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | a = 0,5 en b = 2: cijfer bij 6 uur? | C (5) | 3 | Nog een voorbeeld: a = 2, b = 1, 3 uur geeft 7 |
-| 2 | 10 | Vlakke lijn, verschillen samen 0. Goede lijn? | B (nee, plus en min heffen elkaar op) | 1 | Slide 9, klik 3: het verschil is negatief |
-| 3 | 11 | Fout van y = x + 1 bij drie punten (opdracht 2) | C (5) | 1 | Punt 3 samen op het bord |
-| 4 | 15 | Hoe vaak roept de zoekcode `fout(a, b)` aan? | D (1281) | 3 | Loop de eerste twee waarden van a uit op het bord |
-| 5 | 16 | a = 0,7 en b = 2,7: cijfer bij 6 uur? | A (6,9) | 3 | Slide 8: eerst a keer uren, dan b erbij |
+| 1 | 7 | Zijn de acht stippen in de grafiek het model, ja of nee? | Nee | 2 | Wijs op slide 7 aan: stippen zijn voorbeelden, de lijn is het model |
+| 2 | 7 | Is het aantal uren een knop van het model, ja of nee? | Nee | 2 | Wijs *a* en *b* aan als knoppen, uren als invoer |
+| 3 | 8 | a = 0,5 en b = 2: cijfer bij 6 uur? | C (5) | 3 | Nog een voorbeeld: a = 2, b = 1, 3 uur geeft 7 |
+| 4 | 10 | Vlakke lijn, verschillen samen 0. Goede lijn? | B (nee, plus en min heffen elkaar op) | 1 | Slide 9, klik 3: het verschil is negatief |
+| 5 | 11 | Fout van y = x + 1 bij drie punten (opdracht 2) | C (5) | 1 | Punt 3 samen op het bord |
+| 6 | 15 | Hoe vaak roept de zoekcode `fout(a, b)` aan? | D (1281) | 3 | Loop de eerste twee waarden van a uit op het bord |
+| 7 | 16 | a = 0,7 en b = 2,7: cijfer bij 6 uur? | A (6,9) | 3 | Slide 8: eerst a keer uren, dan b erbij |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, D (8): *a* vergeten. B (3,5): met 3 uur gerekend.
-- Moment 2, A: de leerling vertrouwt het getal 0 blind. C: de lijn ligt in het midden, maar dat maakt hem niet goed.
-- Moment 3, A (−3) of B (3): niet gekwadrateerd. D (9): eerst opgeteld, daarna gekwadrateerd.
-- Moment 4, C (82): 21 + 61, twee lussen na elkaar gezien in plaats van in elkaar. A of B: maar één lus gezien.
-- Moment 5, B (4,2): *b* vergeten. C (8,7): *a* vergeten. D (1,9): *a* en *b* vermenigvuldigd.
+- Moment 1, Ja: de leerling haalt de voorbeelden en het model door elkaar.
+- Moment 2, Ja: de leerling verwart de invoer (uren) met de knoppen (*a* en *b*) die tijdens het trainen veranderen.
+- Moment 3, D (8): *a* vergeten. B (3,5): met 3 uur gerekend.
+- Moment 4, A: de leerling vertrouwt het getal 0 blind. C: de lijn ligt in het midden, maar dat maakt hem niet goed.
+- Moment 5, A (−3) of B (3): niet gekwadrateerd. D (9): eerst opgeteld, daarna gekwadrateerd.
+- Moment 6, C (82): 21 + 61, twee lussen na elkaar gezien in plaats van in elkaar. A of B: maar één lus gezien.
+- Moment 7, B (4,2): *b* vergeten. C (8,7): *a* vergeten. D (1,9): *a* en *b* vermenigvuldigd.
 
 **Slide 11, 5 minuten: werkblad opdracht 2.**
 
 1. Punt 1 staat al in de tabel. Zeg hardop: "Lijn min echt is 2 min 2, nul. Kwadraat nul."
-2. Punt 2 samen: de klas zegt voor. 3 min 5 is min 2, kwadraat 4.
-3. Punt 3 alleen (1 minuut), dan de totale fout op het wisbordje (moment 3).
+2. Punt 2 doe je samen met de klas op wisbordjes. Help met een vraag ("Wat zegt de lijn bij 2 uur, en wat was het echte cijfer?"), niet met het antwoord. (3 min 5 is min 2, kwadraat 4.)
+3. Punt 3 alleen (1 minuut), dan de totale fout op het wisbordje (moment 5).
 
 ## Zelfstandig werken
 
-**Slide 17, 9 minuten.** Begin pas als moment 3 en 4 goed gingen.
+**Slide 17, 9 minuten.** Begin pas als moment 5 en 6 goed gingen.
 
 De slide zegt het al: havo maakt opdracht 3 en dan 4, vwo opdracht 3 en dan 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, is huiswerk.
 
@@ -179,15 +183,15 @@ Na de les: vraag 1: 2 … %, 0 … %, anders … %. Vraag 2 goed … %. Vraag 3:
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De computer begrijpt het verband | Noemt de computer slim | Zeg "hij probeert", niet "hij snapt" | Slide 12: 1281 keer een fout uitrekenen | hypothese |
-| De verschillen optellen is genoeg | Moment 2, A, of −3 bij moment 3 | Herhaal: lijn min echt, kwadraat, optellen | Slide 10: som 0, maar fout 22,875 | hypothese |
+| De verschillen optellen is genoeg | Moment 4, A, of −3 bij moment 5 | Herhaal: lijn min echt, kwadraat, optellen | Slide 10: som 0, maar fout 22,875 | hypothese |
 | De beste lijn gaat door alle punten | Tekent een zigzag bij opdracht 1 | Laat eerst tekenen en vergelijken | Geen rechte lijn raakt alle acht stippen | hypothese |
 | Meer decimalen geeft een veel betere lijn | Vraagt waarom de computer niet fijner zoekt | Noem het aantal lijnen (1281) | Opdracht 6e: 2,1600 tegen 2,1552, voor honderd keer zoveel werk | hypothese |
-| Het model geldt voor elk aantal uren | Vult bij 14 uur 12,5 in zonder bezwaar | Zeg bij moment 5 dat het model alleen 1 tot 8 uur kent | Opdracht 4b | hypothese |
+| Het model geldt voor elk aantal uren | Vult bij 14 uur 12,5 in zonder bezwaar | Zeg bij moment 7 dat het model alleen 1 tot 8 uur kent | Opdracht 4b | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) met het raster `raster.svg` (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met het raster `raster.svg` (één per leerling).
 - Wisbordjes en stiften, linialen, briefjes voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 6 (mag thuis). Opdracht 6f gebruikt `statistics.linear_regression`, dat bestaat vanaf Python 3.10.
-- Slide 4 is interactief en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
+- Slide 4 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De uren en cijfers komen niet van echte leerlingen.

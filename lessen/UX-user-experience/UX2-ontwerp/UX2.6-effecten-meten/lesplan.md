@@ -169,7 +169,7 @@ Deze les is alleen voor vwo; havo verantwoordt ontwerpkeuzes met de test van UX2
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - `schudscores.py` (deze map) en `schudtest.py` (map van O2.4) in de digitale leeromgeving; overtypen kost ongeveer 4 minuten. Python 3.11 of nieuwer.
 - Een computer per leerling vanaf 0:34, wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 (`Maten`) en slide 13 (`Besluit`) hangen alleen aan het kliknummer; bedien ze in het venster dat de klas ziet.

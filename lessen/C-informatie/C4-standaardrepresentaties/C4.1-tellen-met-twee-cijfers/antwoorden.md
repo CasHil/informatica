@@ -124,9 +124,9 @@ Uitvoer: `100101` en `True`. Elke rest komt vóór de bits die er al staan, omda
 
 **a.** (T2) 19 = X + IX = XIX. IX is 10 − 1 = 9: een kleiner teken vóór een groter teken trek je af.
 
-**b.** (T3) Nee. Een X is altijd 10. Alleen of je optelt of aftrekt hangt van de volgorde af: XI is 10 + 1, IX is 10 − 1. In 14 en 41 verandert de waarde van de 1 wel met de plek. Dat is het verschil tussen een plekstelsel en een stelsel met vaste tekenwaarden.
+**b.** (I) Nee. Een X is altijd 10. Alleen of je optelt of aftrekt hangt van de volgorde af: XI is 10 + 1, IX is 10 − 1. In 14 en 41 verandert de waarde van de 1 wel met de plek. Dat is het verschil tussen een plekstelsel en een stelsel met vaste tekenwaarden.
 
-**c.** (T3) Twee van deze redenen: binair heeft maar twee tekens, en dat past bij een schakelaar die aan of uit staat; rekenen gaat met vaste regels per plek; Romeins heeft zeven soorten tekens, geen 0 en lastige rekenregels.
+**c.** (I) Twee van deze redenen: binair heeft maar twee tekens, en dat past bij een schakelaar die aan of uit staat; rekenen gaat met vaste regels per plek; Romeins heeft zeven soorten tekens, geen 0 en lastige rekenregels.
 
 ## Exit-ticket
 

@@ -200,7 +200,7 @@ Wie wil, schrijft eronder wat hij nog niet snapt. Wie bij vraag 2 52 had, telde 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Geen computers nodig. Alle code draait op Python 3 (nagelopen met 3.11, 3.13 en 3.15); de les laat geen foutmeldingen zien.
 - Slide 5 en 10 gebruiken het onderdeel `SpoorTabel` uit `components/` van deze les. Het beeld hangt alleen aan het kliknummer.

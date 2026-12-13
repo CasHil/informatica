@@ -96,7 +96,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na de puzzel: de klas heeft zelf gemerkt dat één neuron XOR niet aankan.
+DOELEN (0:12 tot 0:13). De doelen komen pas na de puzzel: de klas heeft zelf gemerkt dat één neuron XOR niet aankan.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk neuraal netwerk, van een spamfilter tot een taalmodel, is opgebouwd uit precies dit soort neuronen. Als je er één snapt, snap je ze allemaal: alleen het aantal verschilt.
 -->
@@ -208,7 +208,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING (0:25 tot 0:30). Werkblad opdracht 3: een nieuw netwerk met andere gewichten. Invoer 0 en 0.
 Ik doe: drie kliks voor invoer 0 en 0. Klik 1: h1: 1 · 0 + 1 · 0 + (−1) = −1, niet groter dan 0: uitvoer 0. Klik 2: h2: (−1) · 0 + (−1) · 0 + 1 = 1, groter dan 0: uitvoer 1. Klik 3: uit: 1 · 0 + 1 · 1 + 0 = 1: uitvoer 1. Ik zet de rij in de tabel op het bord: 0, 0 geeft 1.
-Wij doen: invoer 0 en 1. Ik laat de klas h1, h2 en uit hardop uitrekenen en schrijf op: 0, 1 geeft 0.
+Wij doen: invoer 0 en 1 samen op wisbordjes; ik help met een vraag ("Welke invoer krijgt het laatste neuron?"), niet met het antwoord. Ik schrijf op: 0, 1 geeft 0.
 Jij doet: de invoeren (1, 0) en (1, 1) alleen, op het werkblad (twee minuten). Controle: 1, 0 geeft 0 en 1, 1 geeft 1.
 Dan vraag ik: "Wat doet dit netwerk?" (controle 4, volgende slide).
 -->
@@ -292,6 +292,7 @@ Elke knop kan een waarde van −3 tot en met 3 hebben.
 UITLEG (0:35 tot 0:37). Ik laat de klas voorspellen: "Eén neuron heeft 3 knoppen, elk 7 waarden: 343 standen, dat deed Python in een seconde. Dit netwerk heeft 9 knoppen. Hoeveel standen?" De klas mag gokken: tienduizend? een miljoen? De klas let op het aantal knoppen in de exponent. Dan klik ik: 40 miljoen. Een leerling legt uit waarom het zo snel groeit.
 Tel samen: h1 heeft w1, w2 en b (3), h2 ook (3), het laatste neuron ook (3): 9.
 "In I2.2 probeerden we 1281 lijnen: dat ging. Hier 40 miljoen, en echte netwerken hebben miljoenen knoppen. Alles proberen kan niet meer. Er is een slimmere manier nodig om de knoppen te vinden." Dat is het begin van de volgende les: trainen.
+CONTROLE 6 (wisbordje): "Hoort invoer x1 bij de knoppen van een neuron, ja of nee?" (Nee: x1 en x2 zijn invoeren; alleen de gewichten en de bias zijn knoppen.) Nieuw voorbeeld voor de klas: "Een neuron heeft drie invoeren. Hoeveel knoppen heeft het?" (4: drie gewichten en één bias.)
 -->
 
 ---

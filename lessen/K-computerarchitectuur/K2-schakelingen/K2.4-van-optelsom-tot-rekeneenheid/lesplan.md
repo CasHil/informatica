@@ -43,7 +43,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat aftrekken geen ni
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 5 minuten, met een voorspelling voor elke klik.
 
-> **Loopt de les uit?** Laat eerst klik 4 en 5 van slide 13 vallen (de nul-vlag; sla dan ook slide 14 over) en doe slide 7 in twee kolommen per klik. Kort daarna het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 1, controle 3 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat eerst klik 4 en 5 van slide 13 vallen (de nul-vlag; sla dan ook slide 14 over) en doe slide 7 in twee kolommen per klik. Kort daarna het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 2, controle 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -73,7 +73,7 @@ Daarna twee vragen, mondeling:
 1. Slide 3: vraag eerst "Hoeveel schakelingen heeft een processor voor TEL en AFTREK: één of twee?" Schrijf de gokken op het bord.
 2. Tweetallen rekenen 0101 min 0011 op papier, 3 minuten. Loop rond zonder de oplossing te geven.
 3. Slide 4: een tweetal vertelt hoe ze het deden. Klik dan de vier rijen; de klas zegt voor elke klik wat eruit komt.
-4. Slide 5: de naam rekeneenheid. "Eén schakeling doet TEL en AFTREK." Kijk terug naar de gokken.
+4. Slide 5: de naam rekeneenheid. "Eén schakeling doet TEL en AFTREK." Kijk terug naar de gokken en sluit af met moment 1 op het wisbordje (rekeneenheid).
 
 Helpende vragen: "Wat is 5 min 3 als je er een optelling van maakt?" en "Wat weet je over -3?"
 
@@ -87,7 +87,7 @@ Helpende vragen: "Wat is 5 min 3 als je er een optelling van maakt?" en "Wat wee
 2. Klik 4: "6 min 6 geeft 0000. De nul-vlag gaat aan." Zo vergelijkt een processor twee getallen.
 3. Klik 5: bij TEL is de uitkomst niet nul, dus de vlag gaat uit.
 
-Zeg erbij dat een echte processor meer bewerkingen en meer vlaggen heeft.
+Zeg erbij dat een echte processor meer bewerkingen en meer vlaggen heeft. Sluit af met moment 5 op het wisbordje (opdrachtcode).
 
 **Verbinding:** op slide 4 en 9 koppel je aftrekken aan het omdraaien uit C4.3. Op slide 7 koppel je de vier optellers aan de volledige opteller uit K2.2.
 
@@ -112,29 +112,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | 0110 + 0111 in vier bits | A (1101) | 1 | Kolom voor kolom op het bord, overdrachten erboven |
-| 2 | 10 | Je trekt 0010 af: wat gaat in B en Oin? | C (1101, Oin 1) | 2 | Slide 9 nog eens |
-| 3 | 12 | 0101 min 0010 in vier bits | D (0011) | 2 | Nog een voorbeeld op het bord: 7 min 4 |
-| 4 | 14 | AFTREK met A = B = 0100 | A (0000, nul-vlag 1) | 3 | Slide 13, klik 4 nog eens |
-| 5 | 15 | De vier uitkomsten voor A = 0111, B = 0010 | 1001, 0101, 0010, 0111 | 1, 2, 3 | Opdracht 1b samen |
+| 1 | 5 | Is een schakeling die alleen kan optellen een rekeneenheid? | Nee | 2 | Wijs slide 5 aan: een rekeneenheid doet meerdere bewerkingen |
+| 2 | 8 | 0110 + 0111 in vier bits | A (1101) | 1 | Kolom voor kolom op het bord, overdrachten erboven |
+| 3 | 10 | Je trekt 0010 af: wat gaat in B en Oin? | C (1101, Oin 1) | 2 | Slide 9 nog eens |
+| 4 | 12 | 0101 min 0010 in vier bits | D (0011) | 2 | Nog een voorbeeld op het bord: 7 min 4 |
+| 5 | 13 | Is de opdrachtcode `01` de uitkomst van de som? | Nee | 3 | Wijs de code en de uitgang aan: de code kiest alleen welke uitkomst naar buiten gaat |
+| 6 | 14 | AFTREK met A = B = 0100 | A (0000, nul-vlag 1) | 3 | Slide 13, klik 4 nog eens |
+| 7 | 15 | De vier uitkomsten voor A = 0111, B = 0010 | 1001, 0101, 0010, 0111 | 1, 2, 3 | Opdracht 1b samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (1001): de overdracht van kolom 2 naar 3 kwijt. C (0001): geen overdrachten doorgegeven.
-- Moment 2, A: denkt aan optellen. B: de 1 vergeten. D: de 1 bij het getal opgeteld in plaats van in Oin.
-- Moment 3, A (0111): opgeteld. B (10011): de vijfde bit niet weggelaten. C (0101): niets afgetrokken.
-- Moment 4, B: weet niet dat de vlag dan 1 is. C: opgeteld. D: geeft A terug.
-- Moment 5: AND en OR als getal uitgerekend in plaats van per plek.
+- Moment 1, Ja: ziet nog geen verschil tussen één losse opteller en een rekeneenheid.
+- Moment 2, B (1001): de overdracht van kolom 2 naar 3 kwijt. C (0001): geen overdrachten doorgegeven.
+- Moment 3, A: denkt aan optellen. B: de 1 vergeten. D: de 1 bij het getal opgeteld in plaats van in Oin.
+- Moment 4, A (0111): opgeteld. B (10011): de vijfde bit niet weggelaten. C (0101): niets afgetrokken.
+- Moment 5, Ja: verwart de stuurcode met het rekenresultaat.
+- Moment 6, B: weet niet dat de vlag dan 1 is. C: opgeteld. D: geeft A terug.
+- Moment 7: AND en OR als getal uitgerekend in plaats van per plek.
 
 **Slide 15, 6 minuten: werkblad opdracht 1a.**
 
 1. Jij doet TEL voor: "1 plus 0 is 1, 1 plus 1 is 10, 1 plus 0 plus 1 is 10, 0 plus 0 plus 1 is 1. Dat is 1001."
-2. Samen AFTREK: 0010 omdraaien is 1101, Oin is 1. Uitkomst 0101.
-3. Iedereen doet AND en OR alleen, per plek. Daarna moment 5: alle vier de uitkomsten op het wisbordje.
+2. Samen AFTREK: vraag "Wat wordt B na het omdraaien, en wat wordt Oin?" (1101 en 1). Uitkomst 0101.
+3. Iedereen doet AND en OR alleen, per plek. Daarna moment 7: alle vier de uitkomsten op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 16, 11 minuten.** Begin pas als moment 5 goed ging. Ging het niet goed, doe dan eerst opdracht 1b samen en houd 7 minuten over.
+**Slide 16, 11 minuten.** Begin pas als moment 7 goed ging. Ging het niet goed, doe dan eerst opdracht 1b samen en houd 7 minuten over.
 
 De route staat op de slide: havo maakt opdracht 1b, 2, 3 en 4, vwo opdracht 3, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
@@ -150,7 +154,7 @@ De route staat op de slide: havo maakt opdracht 1b, 2, 3 en 4, vwo opdracht 3, 5
 
 Opdracht 1 tot en met 6 kan op papier. Wat niet af is, is huiswerk, samen met opdracht 7 (computer, ongeveer 12 minuten).
 
-Wie bij moment 5 onder de 80% zat, doet eerst met jou opdracht 1b (havo) of 3a (vwo). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1, 2 en 6) of "Hoe controleer je dat?" (opdracht 3, 4 en 5). Een uitkomst controleren kan door de som decimaal na te rekenen.
+Wie bij moment 7 onder de 80% zat, doet eerst met jou opdracht 1b (havo) of 3a (vwo). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1, 2 en 6) of "Hoe controleer je dat?" (opdracht 3, 4 en 5). Een uitkomst controleren kan door de som decimaal na te rekenen.
 
 ## Afsluiting (exit-ticket)
 
@@ -182,15 +186,15 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: allebei goed … %, 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Aftrekken heeft een eigen schakeling nodig | Gok "twee" bij slide 3 | Laat eerst gokken | Slide 4: 5 min 3 is 5 plus -3 | hypothese |
-| Bij aftrekken tel je 1 bij B op | Moment 2, D | Zeg op slide 9: "de 1 gaat in Oin" | De 1 gaat als overdracht in kolom 1 | hypothese |
-| De vijfde bit hoort bij de uitkomst | Moment 3, B | Zeg op slide 11 dat hij wegvalt | Vier bits: de vijfde valt weg (C4.3) | hypothese |
+| Bij aftrekken tel je 1 bij B op | Moment 3, D | Zeg op slide 9: "de 1 gaat in Oin" | De 1 gaat als overdracht in kolom 1 | hypothese |
+| De vijfde bit hoort bij de uitkomst | Moment 4, B | Zeg op slide 11 dat hij wegvalt | Vier bits: de vijfde valt weg (C4.3) | hypothese |
 | De rekeneenheid kiest eerst en rekent dan | "Hij rekent alleen wat nodig is" | Laat op slide 13 alle vier de uitkomsten zien | Alle vier worden uitgerekend, de code kiest | hypothese |
-| De nul-vlag is de uitkomst | Moment 4, B | Zeg "de vlag is één bit" | 1 als de uitkomst nul is | hypothese |
+| De nul-vlag is de uitkomst | Moment 6, B | Zeg "de vlag is één bit" | 1 als de uitkomst nul is | hypothese |
 | De poorten werken één voor één | "Welke kolom rekent eerst?" | Zeg dat alle poorten tegelijk werken | Alleen de overdracht moet wachten (opdracht 6) | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 7 (mag thuis).
 - Echte processors hebben meer registers en snellere optellers dan hier ("lookahead carry"). Bronnen: Intel, IA-32 Intel Architecture Software Developer's Manual, Vol. 1 (2005), https://srl.cs.jhu.edu/manuals/25366516.pdf; G. Shute, University of Minnesota Duluth, Lookahead Carry, https://www.d.umn.edu/~gshute/logic/lookahead-carry.html (allebei geraadpleegd 8 december 2026).

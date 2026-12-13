@@ -111,7 +111,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: de leerlingen hebben de dictionary dan zelf al op hun bordje geschreven.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de leerlingen hebben de dictionary dan zelf al op hun bordje geschreven.
 Waarom dit ertoe doet: heel veel gegevens zoek je op naam op, niet op index. De prijs van een product, het nummer van een contact, de punten van een speler. Met een dictionary kan dat in één stap, en de naam en de waarde raken nooit uit elkaar.
 -->
 
@@ -141,7 +141,8 @@ Klik 0: de schrijfwijze. Ik wijs aan: accolades, sleutel, dubbele punt, waarde, 
 Klik 1 en 2: opzoeken. Bij elke opzoeking twee vragen hardop: "Welke sleutel staat er tussen de haken?" "Wat zit er in dat laatje?"
 Klik 3: de klas zegt de uitkomst voordat ik klik.
 Vergelijk met de lijst: namen[2] zoekt met een index, cijfers["Daan"] zoekt met een sleutel. De haken zijn dezelfde.
-Bewust nog niet: iets veranderen. Dat is de volgende stap.
+CONTROLE 1 (wisbordje): "Is [6.5, 8.0, 5.5] een dictionary, ja of nee?" Goed: nee, dat is een lijst (rechte haken, geen sleutels); een dictionary heeft accolades en paren van sleutel en waarde.
+Iets veranderen komt in de volgende stap.
 -->
 
 ---
@@ -158,7 +159,7 @@ print(prijzen["thee"])
 <Keuze :opties="['2.0', 'thee', '2.5', 'Een foutmelding']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 2 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is A: de sleutel is thee, de waarde die erbij hoort is 2.0.
 Wie B kiest, denkt dat je de sleutel terugkrijgt. Wie C kiest, pakt de eerste waarde en kijkt niet naar de sleutel.
 Wie D kiest, verwacht een getal tussen de haken, zoals bij een lijst.
@@ -194,7 +195,7 @@ Klik 0: de klas voorspelt en let op wat er met de laatjes gebeurt. Klik 1 en 2: 
 Voor klik 3: "En als de sleutel er niet is?" Laat ze gokken: een fout, of een nieuw laatje. Klik 3 en 4: een nieuw paar.
 Klik 5: opzoeken werkt meteen.
 Dezelfde regel als bij een vakje (D1.2): eerst rechts uitrekenen, dan bewaren. Alleen is het vakje nu een laatje met een sleutel.
-Bewust nog niet: een paar weghalen. Dat staat op het werkblad bij opdracht 7.
+Een paar weghalen komt hier niet aan bod; dat staat op het werkblad bij opdracht 7.
 -->
 
 ---
@@ -212,7 +213,7 @@ speler["punten"] = 10
 <Keuze :opties="['3 paren, levens is 2', '4 paren, twee keer levens', '3 paren, levens is 5', 'Een foutmelding']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 3 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is A: levens bestond al en wordt 2, punten is nieuw. Samen naam, levens en punten.
 Wie B kiest, denkt dat een toekenning altijd een paar toevoegt. Een sleutel komt maar één keer voor.
 Wie C kiest, telt 3 en 2 op: er staat geen plus, de oude waarde verdwijnt.
@@ -271,7 +272,7 @@ else:
 <Keuze :opties="['onbekend', '0', 'KeyError', 'Daan']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
+CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed is A: de sleutel Daan zit er niet in, de voorwaarde is False, dus het blok onder else.
 Wie C kiest, ziet niet dat regel 3 wordt overgeslagen: de vraag met in voorkomt de fout juist.
 Wie B kiest, denkt dat een sleutel die er niet is de waarde 0 heeft. Wie D kiest, leest de voorwaarde als een opdracht om Daan te printen.
@@ -298,7 +299,7 @@ Opdracht 1c: schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Op papier.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Op papier.
 1a: ik teken de laatjes op het bord en vul in, en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen). Bij elke regel de vraag: "Bestaat de sleutel al?"
 1b: in tweetallen (wij doen). Let op de regel met appel: eerst rechts uitrekenen (12 - 1), dan bewaren.
 1c: alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer.
@@ -325,11 +326,11 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen.
 Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: ronde haken in plaats van rechte, de aanhalingstekens om de sleutel vergeten (dan zoekt Python een variabele: NameError), en een hoofdletter die niet klopt.
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 20 minuten: 3c tot en met 3e, en 4. Huiswerk vwo, ongeveer 25 minuten: 4, 5c en 6.
 -->
 

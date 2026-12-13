@@ -19,8 +19,8 @@
 Aan het eind van de les kan de leerling:
 
 1. een gebeurtenis met een gegeven kans in Python **schrijven** met `random.random() < kans` (toepassen). Je laat het zien bij controle 1 en 2 en exit-ticket vraag 1.
-2. **uitleggen** waarom je een model met toeval vaak herhaalt en het gemiddelde neemt (begrijpen). Je laat het zien bij controle 3 en exit-ticket vraag 2.
-3. in eigen woorden **uitleggen** wat `random.seed` doet en wanneer je het gebruikt (begrijpen). Je laat het zien bij controle 4 en exit-ticket vraag 3.
+2. **uitleggen** waarom je een model met toeval vaak herhaalt en het gemiddelde neemt (begrijpen). Je laat het zien bij controle 3 en 4 en exit-ticket vraag 2.
+3. in eigen woorden **uitleggen** wat `random.seed` doet en wanneer je het gebruikt (begrijpen). Je laat het zien bij controle 5 en exit-ticket vraag 3.
 
 De doelen komen pas op slide 8: de klas ontdekt eerst zelf dat één rit niets zegt en veel ritten wel.
 
@@ -36,9 +36,9 @@ De doelen komen pas op slide 8: de klas ontdekt eerst zelf dat één rit niets z
 | 0:15 | Uitleg: een kans in code | 9 | `random.random() < kans` met de balk | Zegt de kans bij een regel |
 | 0:17 | Voordoen | 10 | Denkt hardop bij vijf stoplichten | Zegt mee vanaf licht 3 |
 | 0:24 | Controle van begrip | 11 en 12 | Wisbordvraag, zelf een regel schrijven | Controle 1 en 2 |
-| 0:27 | Uitleg: herhalen | 13 en 14 | Totaal en gemiddelde, wisbordvraag | Controle 3 |
-| 0:31 | Uitleg: seed | 15 en 16 | `random.seed`, wisbordvraag | Voorspelt, controle 4 |
-| 0:35 | Zelfstandig werken | 17 | Loopt rond | Werkblad, eigen route |
+| 0:27 | Uitleg: herhalen | 13 en 14 | Totaal en gemiddelde, wisbordvragen | Controle 3 en 4 |
+| 0:31 | Uitleg: seed | 15 en 16 | `random.seed`, wisbordvraag | Voorspelt, controle 5 |
+| 0:35 | Zelfstandig werken | 17 | Doet opdracht 1a samen voor, loopt daarna rond | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 7 minuten, en de klas zegt vanaf licht 3 mee.
@@ -75,7 +75,7 @@ Brug: "De bal viel elke keer hetzelfde. Maar een fietser bij een stoplicht? Vand
 
 Helpende vragen: "Wat blijft er bij elke klik hetzelfde?" en "Welke balk beweegt het minst?"
 
-**Slide 13, 3 minuten.** "Hoe kom ik van één rit aan een gemiddelde? Net als de totaaltelling van D1.8: optellen en delen door het aantal. Alleen is elke uitkomst nu een rit." Bij de uitvoer: "Vijf keer een derde is 1,67. De computer vindt ongeveer hetzelfde, zonder dat ik dat heb ingetypt."
+**Slide 13, 3 minuten.** "Hoe kom ik van één rit aan een gemiddelde? Net als de totaaltelling van D1.8: optellen en delen door het aantal. Alleen is elke uitkomst nu een rit." Bij de uitvoer: "Vijf keer een derde is 1,67. De computer vindt ongeveer hetzelfde, zonder dat ik dat heb ingetypt." Vraag daarna op het wisbordje: "Een weermodel met toeval draait één keer en geeft 12 mm regen. Is 12 mm het gemiddelde van het model, ja of nee?" (controle 3).
 
 **Slide 15, 3 minuten.** Laat per rij voorspellen. Zonder seed komen er twee verschillende reeksen, met `random.seed(7)` twee keer dezelfde. "Dezelfde seed, dezelfde getallen. Dat gebruik je bij testen, bij fouten zoeken en om een ander je resultaat te laten nakijken."
 
@@ -97,25 +97,29 @@ Zeg erbij: "Het rode stuk is een derde van de balk, dus een derde van de lichten
 
 ## Begeleide inoefening en controle van begrip
 
-Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje. Het voordoen op slide 10 is "ik doe", controle 2 "wij doen", controle 3 en 4 en het werkblad "jij doet".
+Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 11 | Welke regel geeft 25% kans? | D (`random.random() < 0.25`) | 1 | Teken de balk van slide 9: welk stuk is dat? |
 | 2 | 12 | Schrijf de regel voor 7 van de 10 keer | `random.random() < 0.7` | 1 | Doe werkblad opdracht 1d samen |
-| 3 | 14 | Het gemiddelde van 1000 ritten wordt ongeveer …? | A (1,7) | 2 | Terug naar slide 10: een derde van vijf lichten |
-| 4 | 16 | `random.seed(5)` bovenaan, twee keer draaien. Wat klopt? | C (twee keer hetzelfde) | 3 | Terug naar slide 15 |
+| 3 | 13 | Een weermodel met toeval draait één keer en geeft 12 mm regen. Is 12 mm het gemiddelde, ja of nee? | Nee | 2 | Zeg opnieuw: één run is toeval, een gemiddelde maak je uit veel runs |
+| 4 | 14 | Het gemiddelde van 1000 ritten wordt ongeveer …? | A (1,7) | 2 | Terug naar slide 10: een derde van vijf lichten |
+| 5 | 16 | `random.seed(5)` bovenaan, twee keer draaien. Wat klopt? | C (twee keer hetzelfde) | 3 | Terug naar slide 15 |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (`< 25`): de kans in procenten; `random.random()` is nooit groter dan 1, dus dit is altijd waar. B (`> 0.25`): omgedraaid, 75% kans. C (`== 0.25`): een getal is bijna nooit precies 0,25.
 - Moment 2, `> 0.7`: omgedraaid, 30% kans. `70`: dezelfde fout als A.
-- Moment 3, B (3,3): rekent met 10 lichten. C (5): elk licht rood. D (precies 2): verwacht een rond getal.
-- Moment 4, A: denkt dat toeval altijd verandert. D: herhaalbaar is niet hetzelfde als voorspelbaar.
+- Moment 3, ja: de leerling ziet één enkele simulatie-uitkomst aan voor het gemiddelde.
+- Moment 4, B (3,3): rekent met 10 lichten. C (5): elk licht rood. D (precies 2): verwacht een rond getal.
+- Moment 5, A: denkt dat toeval altijd verandert. D: herhaalbaar is niet hetzelfde als voorspelbaar.
+
+**Samen oefenen vóór het zelfstandig werken (werkblad opdracht 1a).** Doe licht 1 en 2 van opdracht 1a samen op het wisbordje voordat de klas zelf verdergaat. Geef hulp als vraag: "Wat is de grens voor rood?", "Is 0,52 kleiner dan 0,3?". Daarna maken de leerlingen licht 3 en 4 en de rest van opdracht 1 alleen af.
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten, waarvan 2 voor het opstarten van de computer.** Begin pas als controle 3 en 4 goed gingen; doe anders eerst opdracht 1 klassikaal.
+**Slide 17, 11 minuten, waarvan 2 voor het opstarten van de computer.** Begin pas als controle 4 en 5 goed gingen; doe anders eerst heel opdracht 1 klassikaal.
 
 Iedereen maakt opdracht 1 (op papier, alleen, terwijl de computers opstarten) en opdracht 2 (in tweetallen die jij samenstelt). De bestuurder typt en zegt hardop wat hij doet, de navigator denkt mee; na drie minuten wisselen ze. Wie klaar is: havo opdracht 3, vwo opdracht 4, daarna opdracht 5.
 
@@ -161,16 +165,16 @@ Na de les: vraag 1: `< 0.2` … %, `> 0.2` … %, anders … %. Vraag 2: nee …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een simulatie met toeval geeft één antwoord | "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: de eerste rit ligt ver van het gemiddelde | hypothese |
-| Bij toeval valt niets te zeggen | "Dat weet je niet" bij controle 3 | Eerst voorspellen, dan de balken rustig zien worden | Slide 6 en controle 3 | hypothese |
+| Een simulatie met toeval geeft één antwoord | Moment 3, ja; "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: de eerste rit ligt ver van het gemiddelde | hypothese |
+| Bij toeval valt niets te zeggen | "Dat weet je niet" bij controle 4 | Eerst voorspellen, dan de balken rustig zien worden | Slide 6 en controle 4 | hypothese |
 | De kans in procenten in de code | Moment 1, A | Slide 9: de balk loopt van 0 tot 1 | Teken de balk | hypothese |
 | `>` en `<` omdraaien | Moment 1, B | Zeg bij elk licht "kleiner dan een derde" | Het rode stuk begint bij 0 | hypothese |
-| Met een seed is het geen toeval meer | Moment 4, D | Laat op slide 15 eerst voorspellen | Zelfde seed, zelfde getallen; zonder te draaien weet je ze niet | hypothese |
+| Met een seed is het geen toeval meer | Moment 5, D | Laat op slide 15 eerst voorspellen | Zelfde seed, zelfde getallen; zonder te draaien weet je ze niet | hypothese |
 | De ene seed is "beter" dan de andere | Zoekt een seed die 1,67 geeft (opdracht 2c) | Vraag wat de uitkomsten samen zeggen | Elke seed geeft een iets andere uitkomst | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Dobbelstenen (een per tweetal) of een dobbelsteenapp; zonder dobbelsteen de rij cijfers op het werkblad.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 2 tot en met 5.

@@ -164,6 +164,48 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
                 if not (md.parent / target.split("#")[0]).exists():
                     bad(f"{md.name}:{lineno}: link naar '{target}' bestaat niet")
 
+    check_intern(folder, bad)
+
+
+# Teachers and students see the lesson plan, the worksheet, the visualisation texts and the
+# speaker notes (presenter mode), but never the repository. So nothing in them may point at
+# files, components, commands or the way the lessons were made (Casper, 13 December 2026).
+# Material files that teachers download (bouw.py, kaarten.pdf) are fine; Markdown link targets
+# are rewritten by the site and are fine too.
+INTERN_RE = re.compile(
+    r"\b[\w-]+\.(md|vue|ts|mjs|css)\b|components/|tooling/|scripts/|npm run|\bnpx\b|"
+    r"curriculum\.md|\bin het curriculum\b|eigen kennis|zonder de bronnen te openen|"
+    r"\bCasper\b|\bClaude\b(?! Shannon)|\bSonnet\b|\bagent(en)?\b|helderheidsronde|didactiekronde|taalronde|"
+    r"\b(deck|Slidev|kiek|check_lessen|verkennen\.json|clicks)\b",
+    re.I,
+)
+
+
+def check_intern(folder: Path, bad):
+    teksten = []
+    for name in ("lesplan.md", "werkblad.md"):
+        f = folder / name
+        if f.is_file():
+            teksten += [(name, i, r) for i, r in enumerate(f.read_text(encoding="utf-8").splitlines(), 1)]
+    slides = folder / "slides.md"
+    if slides.is_file():
+        tekst = slides.read_text(encoding="utf-8")
+        for m in re.finditer(r"<!--(.*?)-->", tekst, re.S):
+            start = tekst.count("\n", 0, m.start()) + 1
+            teksten += [("slides.md (notities)", start + i, r) for i, r in enumerate(m.group(1).splitlines())]
+    verk = folder / "verkennen.json"
+    if verk.is_file():
+        teksten += [("verkennen.json", i, r) for i, r in enumerate(verk.read_text(encoding="utf-8").splitlines(), 1)
+                    if not re.match(r'\s*"(component|slug|dia|props|stappen|stappenMax)"', r)]
+    for name, i, regel in teksten:
+        if regel.startswith("| **Gemaakt door**"):
+            continue
+        zichtbaar = re.sub(r"\]\([^)]*\)", "]", regel)  # link targets
+        zichtbaar = re.sub(r"https?://\S+", "", zichtbaar)
+        m = INTERN_RE.search(zichtbaar)
+        if m:
+            bad(f"{name}:{i}: interne verwijzing '{m.group(0)}' (leerling en docent zien de repository niet)")
+
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 VERKENNEN_VELDEN = {"component", "dia", "slug", "titel", "intro", "props", "stappen", "stappenMax",

@@ -175,6 +175,7 @@ Wat gebeurt er met het gewicht van een zwart vakje?
 CONTROLE 1 (0:16 tot 0:17). Iedereen houdt het wisbordje tegelijk omhoog. Goed: A. Min 0,1 keer min 0,9 keer 1 is plus 0,09.
 Wie B kiest, kijkt naar de richting van de fout in plaats van de bijstelling: het model zat te laag, dus het gewicht moet omhoog. Wie C kiest, denkt dat een bijstelling alleen bij een kleine fout hoort. Wie D kiest, denkt dat een gewicht na een fout wordt gewist.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 3 en 4.
+Daarna één nieuw geval samen op wisbordjes: het doel is L (0), het model zegt 0,8, het vakje is zwart. Welke kant gaat het gewicht op? Ik help met een vraag ("Is de fout positief of negatief?"), niet met het antwoord (fout +0,8, bijstelling −0,08: omlaag).
 -->
 
 ---

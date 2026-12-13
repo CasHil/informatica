@@ -91,7 +91,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de leerlingen hebben het idee dan al zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het spel: de leerlingen hebben het idee dan al zelf gevonden.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke zoekfunctie in een app, database of zoekmachine gebruikt dit idee.
 -->
@@ -130,6 +130,7 @@ Je zoekt 23. Je kijkt in het midden en ziet 14.
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de voorwaarde.
 Voor de klik, CONTROLE 1 op het wisbordje: "Kan binair zoeken op een rij die door elkaar staat? Ja of nee, en één woord waarom."
 Dan klik ik: rechts kan 23 overal staan, zowel links als rechts van 14.
+CONTROLE 1b (wisbordje): "Je loopt een gesorteerde lijst van begin tot eind één voor één langs. Is dat binair zoeken? Ja of nee." Goed: nee, dat is lineair zoeken; bij binair zoeken valt elke stap de helft af.
 Vraag: "Waar gebruik jij dit al?" Woordenboek, contactenlijst, bladzijde zoeken in een boek.
 -->
 
@@ -157,9 +158,10 @@ clicks: 1
 <Keuze :opties="['4', '4,5', '5', '9']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog.
+CONTROLE 2 en 2b (0:22 tot 0:23). Wisbordjes, tegelijk omhoog.
 (0 + 9) // 2 = 4. Een index is altijd een heel getal, en // rondt altijd naar beneden af.
 Wie C kiest, rondt 4,5 naar boven af.
+CONTROLE 2b (wisbordje): "Op plek 0 staat 2 en op plek 9 staat 90. Is midden gelijk aan 46? Ja of nee." Goed: nee, midden is de index 4, niet het gemiddelde van de getallen.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (laag = 5, hoog = 8) voordat ik verderga.
 -->
 
@@ -250,9 +252,10 @@ clicks: 1
 <Keuze :opties="['1', '2', 'Twee keer zoveel', 'De helft erbij']" :goed="0" />
 
 <!--
-CONTROLE 5 (0:36 tot 0:37). Eén extra halvering brengt de dubbele lijst terug naar de oude lengte.
+CONTROLE 5 en 5b (0:36 tot 0:37). Eén extra halvering brengt de dubbele lijst terug naar de oude lengte.
 Wie C kiest, denkt nog lineair. Dan ga ik terug naar de balken en vergelijken we 1000 met 1 miljoen.
 Wie B kiest, ziet dat het weinig is, maar koppelt verdubbelen nog niet aan één extra halvering.
+CONTROLE 5b (wisbordje): "Je vindt het getal in ronde 1. Is 1 vergelijking het ergste geval? Ja of nee." Goed: nee, het ergste geval is het grootste aantal vergelijkingen dat je ooit nodig hebt.
 -->
 
 ---

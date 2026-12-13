@@ -41,7 +41,7 @@ for ronde in range(RONDES):
 print("toevalskans:", vaker / RONDES)
 ```
 
-Draai het programma één keer voor elke rij en vul de rij in. Schrijf als conclusie één zin met "aangetoond" of "niet aangetoond", de toevalskans en welke versie hoger scoort.
+Draai het programma eerst zonder iets te veranderen en controleer of de uitvoer rond 0,15 uitkomt. Verander daarna voor elke rij de drie getallen bovenaan, draai het programma en vul de rij in. Schrijf als conclusie één zin met "aangetoond" of "niet aangetoond", de toevalskans en welke versie hoger scoort.
 
 | | per versie | A gelukt | B gelukt | B min A | toevalskans | conclusie in één zin |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ for test in range(TESTS):
 print("vals alarm:", alarm, "van", TESTS)
 ```
 
-**a.** Draai het programma drie keer. Schrijf de drie uitkomsten op: ........ ........ ........ (van 200)
+**a.** Voorspel eerst hoeveel van de 200 tests een vals alarm geven bij een grens van 0,05. Draai het programma daarna drie keer en vergelijk: ........ ........ ........ (van 200)
 
 **b.** Een team test 20 nieuwe knoppen, elk tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop aangetoond beter lijkt? Schat het met je uitkomsten bij a.
 

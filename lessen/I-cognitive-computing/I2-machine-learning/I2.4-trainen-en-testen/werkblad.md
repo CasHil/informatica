@@ -142,7 +142,7 @@ for n in [2, 4, 8, 16, 32, 64]:
     print(n, round(f_train, 2), round(f_test, 2))
 ```
 
-**a.** Voer het programma uit. Bij welke *n* is de testfout het grootst? Wat is dan de trainingsfout?
+**a.** Voorspel eerst bij welke *n* de testfout het grootst is en hoe klein de trainingsfout daar is. Voer het programma daarna uit en controleer.
 
 **b.** Meestal is de testfout groter dan de trainingsfout. Bij *n* = 8 is het andersom. Hoe kan dat?
 

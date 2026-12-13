@@ -90,10 +90,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
+DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: bijna elke app vraagt zo aan een database om gegevens. Wie de vraag goed vertaalt, krijgt precies de gegevens die hij wil, niet te veel en niet te weinig.
 Per doel een werkwoord en hoe je het laat zien: aanwijzen door tabel, kolommen en rijen te benoemen, vertalen door de hele zoekopdracht te schrijven, voorspellen door de rijen op te schrijven en daarna uit te voeren.
-Doel 1 wordt gecontroleerd bij controle 1 en 2. Doel 3 bij controle 3 en bij opdracht 3 van het werkblad. Doel 2 bij controle 4 en in het exit-ticket.
+Doel 1 wordt gecontroleerd bij controle 1, 2 en 6. Doel 3 bij controle 3, 4 en bij opdracht 3 van het werkblad. Doel 2 bij controle 5 en in het exit-ticket.
 -->
 
 ---
@@ -211,6 +211,7 @@ Klik 0: "cijfer < 5.5: de onvoldoendes. Hoeveel? Tel de gele rijen." Voorspel ee
 Regel om op te schrijven: tekst tussen enkele aanhalingstekens, getallen zonder. Vraag: "Waarom 'Zeist' met aanhalingstekens en 5.5 zonder?" Tekst is geen getal.
 De tabel cijfers heeft vijf kolommen; hier zie je er drie (leerling_id en datum vallen weg om ruimte te maken). De cijfers hebben een punt als decimaalteken, geen komma.
 De klas let op de gele rijen. Een leerling verklaart waarom een getal geen aanhalingstekens krijgt.
+CONTROLE 3 op het wisbordje: "Hoeveel rijen geeft WHERE cijfer > 9?" (1 rij: cijfer 11 met 9.5; wie 3 schrijft, telt de twee negens mee.)
 Niet erbij: AND, OR, NOT, LIKE, BETWEEN.
 -->
 
@@ -255,7 +256,7 @@ WHERE klas = '4V' AND woonplaats = 'Bunnik';
 <Keuze :opties="['Yara en Ravi', 'Alleen Yara', 'Noor, Yara, Lotte en Fenna', 'Niemand']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:23 tot 0:24). Doel 3: voorspellen wat een zoekopdracht oplevert. Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:23 tot 0:24). Doel 3: voorspellen wat een zoekopdracht oplevert. Wisbordjes, tegelijk omhoog.
 Goed: B. Yara zit in 4V en woont in Bunnik. Ravi woont in Bunnik maar zit in 4H.
 Wie A kiest, leest AND als "of": alle leerlingen uit Bunnik. Wie C kiest, leest alleen de eerste voorwaarde (alle 4V). Wie D kiest, denkt dat er geen rij aan beide voldoet.
 Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien en laat per leerling uit de tabel zeggen: zit hij in 4V? Woont hij in Bunnik? Zijn beide ja, dan telt hij mee.
@@ -341,7 +342,7 @@ const stappen = [
 <TabelSpoor :tabel="leerlingen" :stappen="stappen" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:35). Doel 2: een vraag vertalen. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken gaan alle bordjes tegelijk omhoog. Dan klik ik.
+CONTROLE 5 (0:32 tot 0:35). Doel 2: een vraag vertalen. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken gaan alle bordjes tegelijk omhoog. Dan klik ik.
 Goed: SELECT voornaam, klas FROM leerlingen WHERE woonplaats = 'Utrecht' AND klas = '4V'. Resultaat: Noor en Lotte. Het mag in één regel, volgorde van de voorwaarden mag wisselen.
 Fouten: SELECT * (te veel kolommen), WHERE ... OR (verkeerd woord), woonplaats = Utrecht zonder aanhalingstekens, == in plaats van =, de voorwaarden in twee WHERE's, FROM weg of in de verkeerde volgorde.
 Heeft minder dan 80% het goed, doe dan nog één vraag samen met de drie vragen (tabel, rijen, kolommen): "Voornaam van de leerlingen uit 4H die in Zeist wonen." Pas daarna begint het zelfstandig werken.
@@ -359,7 +360,8 @@ clicks: 4
 VERBREDING (0:35 tot 0:37). Query by Example (QBE): de vraag stellen door een formulier in te vullen in plaats van SQL te typen. Eerst voorspellen: "Ik vul Zeist in onder woonplaats. Welke SQL hoort daarbij?" Dan klikken.
 Klik 1: een voorwaarde per kolom wordt een WHERE. Klik 2: twee voorwaarden in twee kolommen worden AND. Klik 3: de vinkjes bepalen de kolommen van SELECT; verborgen kolommen blijven meedoen in de voorwaarde (dat is de misconceptie uit de tabel). Klik 4: een vergelijkingsteken vóór een getal, > 3.
 Een leerling verklaart: welke rij blijft over, en hoe zie je dat in de SQL? Laat daarna twee leerlingen zelf een voorwaarde typen, bijvoorbeeld klas 4V en woonplaats Utrecht, en de SQL voorspellen.
-Bewust niet: OR-rijen in het formulier, meer dan één tabel, kolommen sorteren.
+CONTROLE 6 op het wisbordje: "Filtert het formulier ook op een kolom waarvan het vinkje uit staat, ja of nee?" (Ja: klik 3 laat zien dat woonplaats wel filtert zonder in SELECT te staan.)
+Niet in deze les: OR-rijen in het formulier, meer dan één tabel, kolommen sorteren.
 Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 -->
 
@@ -375,12 +377,12 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
 De instructie zeg ik hardop: wat (opdracht 3 voor iedereen; daarna havo 4a en 4b, vwo 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (eerst je buur, dan ik) en klaar (opdracht 6).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met 3a tot en met 3d op papier." Opstarten kost zo'n 3 minuten.
 Tijdsindeling: 3a tot en met 3d vijf minuten op papier, 3e tot en met 3g vier minuten op de computer.
 Valt de computer uit: 3e tot en met 3g doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
-Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je zoekopdracht klopt?" Wat niet af is, is huiswerk.
+Ik loop eerst langs de leerlingen die bij controle 5 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je zoekopdracht klopt?" Wat niet af is, is huiswerk.
 -->
 
 ---

@@ -190,7 +190,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "nee, alleen de volg
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - De [rolkaarten](kaarten.md): zeven kaarten afgedrukt, en drie lege pakketjes per ronde (briefjes met Aan, Van en Boodschap).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers alleen voor opdracht 6 (huiswerk). De functie geeft dezelfde uitvoer op Python 3.11 en nieuwer.

@@ -39,9 +39,9 @@ De doelen komen pas op slide 8: de klas ontdekt eerst zelf dat een instructie ee
 | 0:34 | Zelfstandig werken | 18 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:45 | Afsluiting | 19 en 20 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 13: hoogstens 7 minuten, met controle 3 erbij. Vanaf klik 3 zegt de klas de opcode en de operand.
+Het langste stuk uitleg achter elkaar is het voordoen op slide 13: hoogstens 7 minuten, met controle 6 erbij. Vanaf klik 3 zegt de klas de opcode en de operand.
 
-> **Loopt de les uit?** Laat de mondelinge vraag over K2.4 en opdracht 1d weg, en bespreek op slide 6 maar één antwoord. Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 3 en 5. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de mondelinge vraag over K2.4 en opdracht 1d weg, en bespreek op slide 6 maar één antwoord. Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 3 en 5. Sla controle 3, 4, 6, 7 en 8 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -70,7 +70,9 @@ Heeft minder dan 80% het goed, doe dan één voorbeeld op het bord (A is 2, cel 
 1. Slide 4: het programma uit E1.3 in woorden (7 + 5 − 3). "Zo schrijven wij het op."
 2. Slide 5: dezelfde cellen als getallen. Zeg alleen: "Een geheugen kent geen woorden, alleen getallen." Tweetallen maken werkblad opdracht 1, zes minuten. Wie c af heeft, doet d.
 3. Slide 6: een leerling zegt welk deel van het getal wat betekent. Klik: de woorden komen eronder. Wie 1c goed had, heeft een programma uitgevoerd zonder woorden.
-4. Slide 7: "Een instructie is een getal." Geef de namen: machinetaal, instructie, instructieset.
+4. Slide 7: "Een instructie is een getal." Geef de namen: machinetaal, instructie, instructieset. Sluit af met moment 1 op het wisbordje (instructie).
+
+**Slide 9, 2 minuten.** Splitst 209 in opcode (2) en operand (09) en sluit af met moment 2 op het wisbordje (opcode).
 
 Helpende vragen: "Wat hebben 108 en 209 gemeen?", "Wat is anders aan 310 en 411?" en "Waarom is `STOP` gewoon 0?"
 
@@ -92,7 +94,7 @@ Helpende vragen: "Wat hebben 108 en 209 gemeen?", "Wat is anders aan 310 en 411?
 | 5 | "Teller 4: 910. Opcode 9, `TOON`. Cel 10 komt op het scherm: 6." |
 | 6 | "Teller 5: 0. Dat is `STOP`." |
 
-Vanaf klik 3 zegt de klas de opcode en de operand. Haakt iemand af, ga dan terug naar de kaart op slide 11 en doe die ene instructie op het bord.
+Vanaf klik 3 zegt de klas de opcode en de operand. Haakt iemand af, ga dan terug naar de kaart op slide 11 en doe die ene instructie op het bord. Sluit af met moment 5 op het wisbordje (operand).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -100,29 +102,35 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | `TEL 14` als getal? | C (214) | 1 | Slide 9, klik 2: 209 en 214 naast elkaar |
-| 2 | 12 | Wat betekent 706? | B (`TEL #6`) | 1 | 206 en 706 naast elkaar: wat wordt A? |
-| 3 | 14 | 608, 707, 411, 0: wat staat in cel 11? | D (15) | 3 | Per instructie samen uitschrijven |
-| 4 | 16 | 5 × x zonder `MAAL`: hoe vaak `TEL`? | A (4) | 2 | 3 × x en 4 × x uitschrijven |
-| 5 | 17 | `LAAD #12`, 905, `AFTREK 3`, 412 omzetten | 612, `TOON 5`, 303, `BEWAAR 12` | 1 | Nog twee omzettingen op het bord |
+| 1 | 7 | Is een heel programma van zes regels één instructie? | Nee | 1 | Zeg: één regel zoals `TEL 14` is een instructie; samen zijn ze een programma |
+| 2 | 9 | Is de `09` in `209` de opcode? | Nee | 1 | Wijs slide 9 aan: het eerste cijfer (2) is de opcode, `09` is de operand |
+| 3 | 10 | `TEL 14` als getal? | C (214) | 1 | Slide 9, klik 2: 209 en 214 naast elkaar |
+| 4 | 12 | Wat betekent 706? | B (`TEL #6`) | 1 | 206 en 706 naast elkaar: wat wordt A? |
+| 5 | 13 | Is de uitkomst 6 in cel 10 de operand van `410`? | Nee | 1 | Wijs `410` aan: `10` (het celnummer) is de operand, niet de uitkomst |
+| 6 | 14 | 608, 707, 411, 0: wat staat in cel 11? | D (15) | 3 | Per instructie samen uitschrijven |
+| 7 | 16 | 5 × x zonder `MAAL`: hoe vaak `TEL`? | A (4) | 2 | 3 × x en 4 × x uitschrijven |
+| 8 | 17 | `LAAD #12`, 905, `AFTREK 3`, 412 omzetten | 612, `TOON 5`, 303, `BEWAAR 12` | 1 | Nog twee omzettingen op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (142): operand voor opcode. B (314): kent de kaart nog niet. D (2014): denkt dat de operand drie cijfers heeft.
-- Moment 2, A (`TEL 6`): hekje vergeten. C: haalt opcode 6 en 7 door elkaar. D (`TEL 706`): splitst niet.
-- Moment 3, A (8): stopt na één instructie. B (7): neemt de laatste operand. C (11): neemt het celnummer in plaats van de inhoud.
-- Moment 4, B (5): telt `LAAD` niet mee als eerste x. D (6): telt `LAAD` en `BEWAAR` mee.
-- Moment 5: 112 (hekje vergeten), 33 of 3 (operand niet in twee cijfers), `TOON 905` (splitst niet).
+- Moment 1, Ja: haalt één instructie en een heel programma door elkaar.
+- Moment 2, Ja: verwart opcode en operand.
+- Moment 3, A (142): operand voor opcode. B (314): kent de kaart nog niet. D (2014): denkt dat de operand drie cijfers heeft.
+- Moment 4, A (`TEL 6`): hekje vergeten. C: haalt opcode 6 en 7 door elkaar. D (`TEL 706`): splitst niet.
+- Moment 5, Ja: verwart het celnummer (de operand) met de waarde die erin komt.
+- Moment 6, A (8): stopt na één instructie. B (7): neemt de laatste operand. C (11): neemt het celnummer in plaats van de inhoud.
+- Moment 7, B (5): telt `LAAD` niet mee als eerste x. D (6): telt `LAAD` en `BEWAAR` mee.
+- Moment 8: 112 (hekje vergeten), 33 of 3 (operand niet in twee cijfers), `TOON 905` (splitst niet).
 
 **Slide 17, 4 minuten: werkblad opdracht 2a tot en met d.**
 
 1. Jij doet a voor: "Hekje, dus opcode 6. Operand 12. Dat is 612."
-2. Samen b (905): de klas zegt opcode en operand.
+2. Samen b (905): vraag "Wat is het eerste cijfer, en wat zeggen de laatste twee?" De klas zegt opcode en operand.
 3. Iedereen doet c en d alleen op het wisbordje. Klik daarna de antwoorden.
 
 ## Zelfstandig werken
 
-**Slide 18, 11 minuten.** Begin pas als controle 3, 4 en 5 goed gingen. Anders doe je eerst opdracht 2e en 2f samen en houd je minder tijd over. Alles kan op papier.
+**Slide 18, 11 minuten.** Begin pas als controle 6, 7 en 8 goed gingen. Anders doe je eerst opdracht 2e en 2f samen en houd je minder tijd over. Alles kan op papier.
 
 De route staat op de slide: havo maakt opdracht 2e, 2f, 3 en 4, vwo opdracht 3, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
@@ -135,7 +143,7 @@ De route staat op de slide: havo maakt opdracht 2e, 2f, 3 en 4, vwo opdracht 3, 
 | 5 | verdieping | Een instructie `MAAL` erbij | extra | in de les |
 | 6 | synthese | 10 × x in hoogstens 10 instructies | extra | extra |
 
-Wat niet af is, is huiswerk (ongeveer 10 minuten). Wie bij controle 3, 4 of 5 onder de 80% zat, doet eerst met jou opdracht 2e. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4: probeer x is 3).
+Wat niet af is, is huiswerk (ongeveer 10 minuten). Wie bij controle 6, 7 of 8 onder de 80% zat, doet eerst met jou opdracht 2e. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4: probeer x is 3).
 
 ## Afsluiting (exit-ticket)
 
@@ -169,12 +177,12 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 12 … %, 9 of 3 …
 | --- | --- | --- | --- | --- |
 | De processor leest woorden als `LAAD` | "De processor snapt LAAD" | Eerst alleen de getallen tonen (slide 5) | In het geheugen staan alleen getallen | hypothese |
 | Instructies en gegevens staan apart | Zoekt de instructies "ergens anders" | Zeg op slide 13 waar de teller wijst | Hetzelfde geheugen; de teller wijst de instructie aan | hypothese |
-| `LAAD 8` en `LAAD #8` zijn hetzelfde | Moment 2, A | Zet op slide 11 108 en 608 naast elkaar | 108 en 608: wat wordt A? | hypothese |
-| De operand mag één cijfer hebben | 33 of 3 bij moment 5 | Slide 9 toont de operand als 09 | De operand heeft altijd twee cijfers | hypothese |
+| `LAAD 8` en `LAAD #8` zijn hetzelfde | Moment 4, A | Zet op slide 11 108 en 608 naast elkaar | 108 en 608: wat wordt A? | hypothese |
+| De operand mag één cijfer hebben | 33 of 3 bij moment 8 | Slide 9 toont de operand als 09 | De operand heeft altijd twee cijfers | hypothese |
 | Wat niet op de kaart staat, kan niet | "Deze machine kan niet vermenigvuldigen" | Laat op slide 15 eerst voorspellen | Met `TEL` bouw je 3 × x | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de instructiekaart op de achterkant) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de instructiekaart op de achterkant).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Echte instructiesets hebben veel meer instructies, andere codes en meestal bytes in plaats van decimale getallen.

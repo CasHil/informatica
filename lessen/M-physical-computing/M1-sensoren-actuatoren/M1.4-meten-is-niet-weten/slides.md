@@ -118,7 +118,7 @@ clicks: 1
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de spreiding, een getal voor de grootte van de ruis.
 Dezelfde tien metingen, nu allemaal zichtbaar. Ik vraag: "Wat is de grootste? Wat is de kleinste?" (207 en 201.)
 Klik: de spreiding is de grootste min de kleinste, hier 6. Meer ruis betekent meer spreiding.
-Bewust niet erbij: standaardafwijking. Spreiding is genoeg om ruis te vergelijken.
+Wat er nog niet bij komt: standaardafwijking. Spreiding is genoeg om ruis te vergelijken.
 -->
 
 ---
@@ -152,8 +152,8 @@ Klik 1: 12 losse metingen, spreiding 10 (de gele streep is de echte waarde, 204)
 Klik 2: 12 gemiddelden van 4 metingen. De stippen liggen dichter bij elkaar, spreiding 4,5.
 Klik 3: gemiddelden van 16. Spreiding 2,4. Vwo: "vier keer zoveel metingen, ongeveer de helft van de ruis". Havo: alleen "meer metingen, minder ruis".
 De klas let op de spreiding per rij en op de tijd per rij: 10, 40 en 160 ms. Na klik 3 verklaart een leerling wat het middelen kost. Die kosten komen in controle 2 terug.
-De getallen zijn de eerste twaalf uitkomsten van materiaal/meten.py: wie opdracht 4 draait, ziet dezelfde 10,0, 4,5 en 2,4.
-Bewust niet erbij: een bewegend gemiddelde of de mediaan.
+De getallen zijn de eerste twaalf uitkomsten van meten.py: wie opdracht 4 draait, ziet dezelfde 10,0, 4,5 en 2,4.
+Wat er nog niet bij komt: een bewegend gemiddelde of de mediaan.
 -->
 
 ---
@@ -237,7 +237,7 @@ Klik 1: ijswater is 0 graden. De sensor geeft gemiddeld 140. (Gemiddeld: denk aa
 Klik 2: water van 40 graden, gemeten met een goede thermometer. De sensor geeft 268.
 Klik 3: de rechte lijn door beide punten. Dat is een aanname: de sensor reageert overal even sterk. Vwo komt daarop terug in opdracht 6 (huiswerk).
 Klik 4: de sensor geeft 236. Ik vraag eerst: "Hoeveel graden? Schrijf het op." (30.) Dan klik ik.
-Bewust niet erbij: een formule. Die komt op de volgende slide, uit dezelfde stappen.
+Wat er nog niet bij komt: een formule. Die komt op de volgende slide, uit dezelfde stappen.
 -->
 
 ---
@@ -323,7 +323,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:33 tot 0:38). Werkblad opdracht 1.
 Ik doe 188 op het bord, hardop: "188 min 140 is 48. 48 keer 40 is 1920, gedeeld door 128 is 15."
-Wij doen 220: leerlingen zeggen de stappen voor, ik schrijf. Ik klik pas als ze het antwoord op het wisbordje hebben.
+Wij doen 220: leerlingen zeggen de stappen voor, ik schrijf. Bij aarzeling vraag ik: "Welk getal haal je er eerst af?" Ik klik pas als ze het antwoord op het wisbordje hebben.
 Jij doet 252: iedereen werkt alleen, schrijft het antwoord op het wisbordje en houdt het op mijn teken tegelijk omhoog. Klik 3 toont 35. Wie een ander antwoord heeft, laat zien welke stap misging.
 Heeft minder dan 80% 252 goed, dan doe ik eerst nog een voorbeeld samen op het bord: ruw 156 (5 graden).
 -->

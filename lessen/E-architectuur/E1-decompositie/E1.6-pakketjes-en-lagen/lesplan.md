@@ -176,7 +176,7 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. Bij minder dan zeven leerlingen doen tussenstations er twee.
 - Twee sets van vier strookjes ("Yara, kom vanavond", "om zeven uur", "eten bij mij", "ik kook pasta") en losse strookjes om op te schrijven.

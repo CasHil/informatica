@@ -31,7 +31,7 @@ Werk je in de simulatie? Zet dan deze drie regels in `start.py`, onder `except I
 
 laagste getal: ........  hoogste getal: ........
 
-**b.** Kies een drempel voor een nachtlamp, ergens tussen die twee getallen.
+**b.** Kies een drempel voor een nachtlamp, ergens tussen die twee getallen. Pas `DREMPEL` in het programma aan en controleer of het hartje nu op het juiste moment aangaat.
 
 drempel: ........
 
@@ -83,7 +83,14 @@ Vul de tabel in. Digitaal betekent twee waarden, analoog meer dan twee.
 
 ........
 
-**c.** Schrijf een functie `naar_procent(waarde, maximum)` die `round(waarde * 100 / maximum)` teruggeeft. Wat geven deze drie aanroepen?
+**c.** Deze functie werkt alleen voor een maximum van 1023:
+
+```python
+def naar_procent(waarde):
+    return round(waarde * 100 / 1023)
+```
+
+Pas de functie aan naar `naar_procent(waarde, maximum)`, zodat hij voor elk maximum werkt. Test hem met deze drie aanroepen en schrijf de uitkomsten op:
 
 - `naar_procent(512, 1023)`: ........
 - `naar_procent(128, 255)`: ........

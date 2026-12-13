@@ -2,33 +2,9 @@
 
 ## Opdracht 1
 
-(T1)
-
-```python
-while True:
-    if button_a.is_pressed():
-        display.show(Image.HAPPY)
-    elif button_b.is_pressed():
-        display.show(Image.SAD)
-    else:
-        display.clear()
-    sleep(100)
-```
-
-In de simulatie met de standaardregels van `start.py` (A in van 500 tot 900 ms en van 1500 tot 1900 ms, B in van 1500 tot 2500 ms): leeg bij 0 ms, blij bij 500, leeg bij 900, blij bij 1500, verdrietig bij 1900, leeg bij 2500.
-
-Veelgemaakte fouten:
-
-- `button_a.is_pressed` zonder `()`: de voorwaarde is altijd waar, dus het display toont steeds het blije gezicht. Het is een functie; je moet hem aanroepen.
-- Een tweede `if` voor B in plaats van `elif`: de `else` hoort dan alleen bij die tweede `if`. Bij A alleen verschijnt het blije gezicht en wordt het display meteen weer leeg. Je ziet het flikkeren of niets.
-- Geen `:` achter `else` of geen inspringing: een foutmelding bij het starten.
-- `sleep(100)` vergeten: het programma werkt, de micro:bit rekent alleen sneller dan nodig. Geen fout.
-
-## Opdracht 2
-
 **a.** (T1)
 
-| situatie | display |
+| situatie | voorspelling |
 | --- | --- |
 | A los, B los | leeg |
 | A ingedrukt, B los | blij |
@@ -37,9 +13,29 @@ Veelgemaakte fouten:
 
 Bij A en B tegelijk wint de eerste voorwaarde die waar is, dus A. De `elif` wordt overgeslagen.
 
-**b.** (T2) Het blije gezicht blijft staan. Het programma zegt nergens dat het display leeg moet, en een lampje blijft aan tot het programma iets anders zegt. In de simulatie verschijnt `display: HAPPY` bij 500 ms en daarna niets meer.
+**b.** (T1) In de simulatie met de standaardregels van `start.py` (A in van 500 tot 900 ms en van 1500 tot 1900 ms, B in van 1500 tot 2500 ms): leeg bij 0 ms, blij bij 500, leeg bij 900, blij bij 1500, verdrietig bij 1900, leeg bij 2500.
 
-**c.** (T2) Een `else:` met `display.clear()` eronder, even ver ingesprongen als de `if`.
+Veelgemaakte fouten bij het overtypen:
+
+- `button_a.is_pressed` zonder `()`: de voorwaarde is altijd waar, dus het display toont steeds het blije gezicht. Het is een functie; je moet hem aanroepen.
+- Een tweede `if` voor B in plaats van `elif`: de `else` hoort dan alleen bij die tweede `if`. Bij A alleen verschijnt het blije gezicht en wordt het display meteen weer leeg. Je ziet het flikkeren of niets.
+- Geen `:` achter `else` of geen inspringing: een foutmelding bij het starten.
+- `sleep(100)` vergeten: het programma werkt, de micro:bit rekent alleen sneller dan nodig. Geen fout.
+
+## Opdracht 2
+
+**a.** (T2) Het blije gezicht blijft staan. Het programma zegt nergens dat het display leeg moet, en een lampje blijft aan tot het programma iets anders zegt. In de simulatie verschijnt `display: HAPPY` bij 500 ms en daarna niets meer.
+
+**b.** (T2) Een `else:` met `display.clear()` eronder, even ver ingesprongen als de `if`:
+
+```python
+while True:
+    if button_a.is_pressed():
+        display.show(Image.HAPPY)
+    else:
+        display.clear()
+    sleep(100)
+```
 
 ## Opdracht 3
 

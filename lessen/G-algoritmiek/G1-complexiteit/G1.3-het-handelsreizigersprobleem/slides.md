@@ -74,7 +74,8 @@ clicks: 5
 <Keuzes :n="5" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Eén klik per plek. Bij elke klik zeg ik: "Je staat in A. Hoeveel keuzes heb je voor de eerste stad erna?" De klas schrijft een getal op het wisbordje. Dan klik ik.
+ONTDEKKEN (0:07 tot 0:10). CONTROLE 1 (wisbordje, doel 1): voordat ik klik, vraag ik: "Is A, C, B, E, D (zonder terug naar A) een rondreis langs vijf steden, ja of nee?" Goed: nee, een rondreis gaat langs alle steden én terug naar het begin. Wie ja zegt, vergeet de terugweg naar A.
+Eén klik per plek. Bij elke klik zeg ik: "Je staat in A. Hoeveel keuzes heb je voor de eerste stad erna?" De klas schrijft een getal op het wisbordje. Dan klik ik.
 Klik 1: vier keuzes (B, C, D of E). Klik 2: drie (één stad is al geweest). Klik 3: twee. Klik 4: één. Het product 4 · 3 · 2 · 1 is 24. Klik 5: maar een rondreis en dezelfde rondreis achterstevoren zijn dezelfde ronde, dus delen we door 2: twaalf rondreizen.
 Vergelijk met wat de leerlingen noteerden: "Had je er twaalf? Welke ontbraken er?" Wie 24 had, telde heen en terug dubbel (A C B E D en A D E B C).
 Ik zeg waarop de klas let: hoe het aantal keuzes per plek kleiner wordt. Een leerling verklaart waarom ik door 2 deel.
@@ -113,7 +114,7 @@ clicks: 3
 
 <!--
 DOELEN (0:13). Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug. Waarom dit ertoe doet: veel echte problemen lijken op dit probleem: bezorgroutes, het boren van gaten in een printplaat, het plannen van een tour. Weten dat een probleem moeilijk is, scheelt maanden zoeken naar een snelle methode die er niet is.
-Controle: doel 1 bij controle 1 en 4, doel 2 bij controle 2 en het exit-ticket, doel 3 bij controle 3 en het exit-ticket.
+Controle: doel 1 bij controle 1, 2 en 5, doel 2 bij controle 3 en het exit-ticket, doel 3 bij controle 4 en het exit-ticket.
 -->
 
 ---
@@ -151,7 +152,7 @@ clicks: 1
 <Keuze :opties="['49', '360', '720', '5040']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 2 (0:17 tot 0:18). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. (7 − 1)! / 2 = 720 / 2 = 360.
 A: de leerling rekent 7 · 7. C: de leerling vergeet te delen door 2. D: de leerling neemt 7! in plaats van 6!, dus vergeet dat A vastligt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en vraag ik: "Hoeveel keuzes heb je voor de eerste stad erna? Wat is het product? Waardoor deel je?"
@@ -187,7 +188,7 @@ Er zijn 1,8 · 10¹⁴ rondreizen. De computer bekijkt er 10⁹ per seconde.
 <Keuze :opties="['Ja, ongeveer een uur', 'Ja, ongeveer 12 uur', 'Nee, ongeveer 2 dagen', 'Nee, ongeveer 2 jaar']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24). Doel 2. De klas gebruikt de wisbordjes. Een dag is 8,64 · 10¹³ stappen.
+CONTROLE 3 (0:23 tot 0:24). Doel 2. De klas gebruikt de wisbordjes. Een dag is 8,64 · 10¹³ stappen.
 Goed: C. 1,78 · 10¹⁴ rondreizen gedeeld door 10⁹ is 177 844 seconden, ongeveer 2,06 dagen. De grens ligt dus bij 17 steden (ruim 2,9 uur).
 A en B: de leerling verwart 10¹⁴ met 10¹³ of rekent in minuten in plaats van seconden. D: de leerling onthoudt dat 20 steden twee jaar duurt (slide 5) en kiest dat.
 Heeft minder dan 80% het goed, dan delen we samen op het bord eerst door 10⁹ (aantal seconden) en dan door 86 400 (aantal dagen).
@@ -233,7 +234,7 @@ clicks: 1
 <Keuze :opties="['Nakijken kost net zoveel als vinden', 'Bewezen: er is geen snelle methode', 'Een snellere computer lost het op', 'Nakijken is snel, maar een snelle methode om te vinden is onbekend']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:30). Doel 3. De klas gebruikt de wisbordjes.
+CONTROLE 4 (0:29 tot 0:30). Doel 3. De klas gebruikt de wisbordjes.
 Goed: D. Nakijken is n optellingen, en een methode die voor elke invoer snel vindt, is onbekend.
 A: de leerling verwart nakijken met alles proberen. B: de leerling denkt dat onbekend hetzelfde is als onmogelijk bewezen. C: de leerling denkt dat de computer het probleem is. Ik verwijs naar slide 5 en G1.2: een computer die 1000 keer sneller is, geeft maar enkele steden extra.
 Heeft minder dan 80% het goed, dan laat ik slide 11 opnieuw zien: eerst alleen "nakijken" en dan "vinden", met de getallen 20 en 6 · 10¹⁶ naast elkaar.
@@ -252,7 +253,7 @@ Schrijf het antwoord op en laat het zien.
 3. 9 steden
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Werkblad opdracht 1. Ik doe 1a: "Zes steden. A ligt vast, vijf keuzes erna: 5 · 4 · 3 · 2 · 1 = 120, delen door 2: 60." Wij doen 1b in tweetallen: acht steden: 7! = 5040, gedeeld door 2: 2520. Jij doet 1c alleen: negen steden.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1. Ik doe 1a: "Zes steden. A ligt vast, vijf keuzes erna: 5 · 4 · 3 · 2 · 1 = 120, delen door 2: 60." Wij doen 1b samen op het wisbordje (acht steden): ik help met een vraag ("A ligt vast. Hoeveel keuzes heb je voor de eerste stad erna?") en kom pas daarna uit op 7! / 2 = 2520. Jij doet 1c alleen: negen steden.
 Na 1c schrijft iedereen het antwoord op het wisbordje en houdt het op mijn teken omhoog. Goed: 20 160 (8! = 40 320, gedeeld door 2).
 Wie 40 320 zegt, vergeet de deling door 2. Wie 362 880 zegt, neemt 9! in plaats van 8! en vergeet dat A vastligt. Ook fout: 81 (9²) of 18.
 Heeft minder dan 80% het goed, dan doen we 1c nog een keer klassikaal met de keuzes 8, 7, 6, 5, 4, 3, 2, 1. Het zelfstandig werken wordt dan korter: alleen opdracht 2a en 3.
@@ -278,7 +279,7 @@ Klaar? Havo 4b, vwo 5c. De rest maak je thuis.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Begin pas als controle 3 en 4 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+ZELFSTANDIG WERKEN (0:35 tot 0:46, 11 minuten). Begin pas als controle 4 en 5 goed gingen. Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag. De waarden van de faculteiten staan op het werkblad. Ik loop eerst langs de leerlingen die bij controle 4 of 5 twijfelden; wie onder de balk zat, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk is de rest: havo opdracht 2b, 3e, 4b, 4c en 6; vwo opdracht 2b, 3e, 5c tot en met 5f en 6. Voor opdracht 6 is een computer nodig.
 -->
 

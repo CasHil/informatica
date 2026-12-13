@@ -95,6 +95,7 @@ Klik 1: één kaart als dictionary. De sleutels zijn de eigenschappen: naam, kla
 Voor klik 2: "Nu heb je er vier. Of dertig. Hoe bewaar je veel waarden onder één naam?" Een lijst.
 Klik 2: de stapel is een lijst, en elk element is een dictionary. Tussen de haken mag je op een nieuwe regel verdergaan; dat leest prettiger.
 Ik wijs aan: de rechte haken van de lijst, de accolades van elke kaart, de komma's tussen de kaarten.
+CONTROLE 1 (wisbordje): "Is [6.5, 8.0, 5.5] een lijst van dictionaries, ja of nee?" Goed: nee, dat is een lijst met getallen; bij een lijst van dictionaries is elk element een dictionary.
 -->
 
 ---
@@ -125,7 +126,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking: de leerlingen hebben de drie vragen dan al met de hand beantwoord.
+DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: de leerlingen hebben de drie vragen dan al met de hand beantwoord.
 Waarom dit ertoe doet: een lijst met dingen die elk een paar eigenschappen hebben, is de vorm van bijna alle gegevens. Wie dit kan lezen en doorlopen, kan met echte gegevens werken. Het is ook de vorm van een tabel: elke kaart is een rij, elke sleutel een kolom.
 -->
 
@@ -163,6 +164,7 @@ Klik 1: leerlingen[1] is een hele dictionary. Als ik die zou printen, kreeg ik d
 Klik 2 en 3: op die ene kaart zoek ik op zoals vorige les.
 Klik 4: de klas zegt de twee antwoorden voordat ik klik. Klik 5: Yara.
 Vraag: "Hoe vraag je het cijfer op de derde kaart op?" leerlingen[2]["cijfer"]. De derde kaart staat op index 2.
+CONTROLE 2 (wisbordje): "Is leerlingen[1] een losse waarde of een hele kaart?" Goed: een hele kaart (zonder tweede paar haken krijg je de hele dictionary).
 -->
 
 ---
@@ -183,7 +185,7 @@ print(films[1]["titel"])
 <Keuze :opties="['Nachttrein', 'Zeewind', '2022', 'Een foutmelding']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 3 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is A. Welke kaart? Index 1, de tweede film. Welke sleutel? titel.
 Wie B kiest, telt vanaf 1. Wie C kiest, pakt de goede kaart maar de verkeerde sleutel.
 Wie D kiest, denkt dat twee paar haken achter elkaar niet kan.
@@ -233,7 +235,8 @@ Klik 1: de wijzer leerling staat boven de kaart. Er is geen index nodig: de lus 
 Vanaf klik 6 zegt de klas mee. Klik 7 tot en met 10 gaan vlot.
 Klik 11: for stelt geen vraag. De kaarten zijn op, dus de lus is klaar.
 Let op de naam: leerlingen (meervoud) is de lijst, leerling (enkelvoud) is één kaart. Die gewoonte neem ik over in alle voorbeelden.
-Bewust nog niet: iets veranderen op een kaart. Dat is de volgende stap.
+CONTROLE 4 (wisbordje): "Is leerling in for leerling in leerlingen: een index of een kaart?" Goed: een kaart (de lus pakt elke ronde een hele dictionary, geen index).
+Iets veranderen op een kaart komt in de volgende stap.
 -->
 
 ---
@@ -270,7 +273,7 @@ Yara  4B    7.0
 <Keuze :opties="['2', '4', '12.0', 'Sam Daan']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:26). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 5 (0:24 tot 0:26). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is A: de lus gaat vier kaarten langs, twee keer is de klas 4A, dus twee keer komt er 1 bij. Dit is het telrecept uit D1.14.
 Wie B kiest, telt alle kaarten en ziet de if niet. Wie C kiest, telt de cijfers van 4A op: er staat + 1, niet + leerling["cijfer"].
 Wie D kiest, denkt dat de lus namen print zoals op de vorige slide. De enige print staat buiten de lus.
@@ -313,7 +316,7 @@ Klik 0: de klas voorspelt en let op welke kaart er verandert. Klik 1 en 2: weer 
 Klik 3: eerst de kaart maken. Ik benadruk: dezelfde drie sleutels, precies zo gespeld. Anders vindt de lus van net deze kaart niet.
 Klik 4: append is van de lijst, niet van de dictionary. Klik 5: len telt kaarten, niet gegevens.
 Vraag: "Wat is leerlingen[4]["naam"]?" Tess.
-Bewust nog niet: een kaart weghalen, en sorteren.
+Een kaart weghalen en sorteren komen hier nog niet aan bod.
 -->
 
 ---
@@ -335,7 +338,7 @@ Nu op je wisbordje: de regel die de kaart `nieuw` achteraan in de lijst zet.
 </div>
 
 <!--
-CONTROLE 3 (0:29 tot 0:31). Wisbordjes, tegelijk omhoog. Doel 3 (en doel 1). Twee delen: veranderen en toevoegen.
+CONTROLE 6 (0:29 tot 0:31). Wisbordjes, tegelijk omhoog. Doel 3 (en doel 1). Twee delen: veranderen en toevoegen.
 Deel 1, klik 1. Goed is A: eerst de kaart op index 1, dan de sleutel cijfer.
 Wie B kiest, draait de volgorde om. De lijst heeft indexen, geen sleutels: dit geeft een TypeError.
 Wie C kiest, telt vanaf 1: dat is de derde leerling.
@@ -367,7 +370,7 @@ Opdracht 2c: schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die bovenaan het werkblad staat (vier kaarten, Daan heeft 5.5).
+BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die bovenaan het werkblad staat (vier kaarten, Daan heeft 5.5).
 2a: drie expressies. Ik doe de eerste op het bord met de twee vragen, en de klas doet de andere twee hardop mee (ik doe, jullie helpen). Bij leerlingen[2] zonder tweede haken: dat is de hele kaart.
 2b: de lus met cijfer >= 7, in tweetallen (wij doen). Uitvoer: Noor 4B en Yara 4B.
 2c is het programma op deze slide: alleen (jij doet). Dit is vraag 1c van het ontdekken. Dan klikken en op het wisbordje: de uitvoer.
@@ -394,11 +397,11 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 2 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 5 en 7 goed gingen.
 Opdracht 3 en 5a zijn op papier. Opdracht 4 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: een komma vergeten tussen twee kaarten, een sleutel anders gespeld dan in de lijst (KeyError), en leerlingen["naam"] in de lus in plaats van leerling["naam"] (TypeError).
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
-Wie bij controle 2 of 4 fout had, werkt eerst met mij aan opdracht 3a of 4a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 5 of 7 fout had, werkt eerst met mij aan opdracht 3a of 4a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 20 minuten: 4c tot en met 4f. Huiswerk vwo, ongeveer 30 minuten: 4d tot en met 4f, 5c tot en met 5e, en 6.
 -->
 

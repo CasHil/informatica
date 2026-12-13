@@ -96,7 +96,7 @@ clicks: 3
 DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de leerlingen hebben net zelf gemerkt dat het oog niet genoeg is.
 Waarom dit ertoe doet: een model is pas bruikbaar als je weet hoe ver je het mag geloven. Dat is het verschil tussen een mooi plaatje en een antwoord.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien: dat zijn de criteria.
-Doel 1 controleer ik bij CONTROLE 1 en 2 en bij opdracht 1, doel 2 bij opdracht 2 en in het exit-ticket, doel 3 bij CONTROLE 3 en in het exit-ticket.
+Doel 1 controleer ik bij CONTROLE 1, 2, 3 en 6, doel 2 bij CONTROLE 4, opdracht 2 en in het exit-ticket, doel 3 bij CONTROLE 5 en in het exit-ticket.
 -->
 
 ---
@@ -110,8 +110,9 @@ Model A, minuut 20.
 Bij plus zit het model te hoog, bij min te laag.
 
 <!--
-UITLEG stap 1 (0:11 tot 0:12). Eén nieuw idee: de afwijking van één meetpunt. Ik wijs terug naar de getallen bij het streepje op de vorige slide.
+UITLEG stap 1 en CONTROLE 1 (0:11 tot 0:12). Eén nieuw idee: de afwijking van één meetpunt. Ik wijs terug naar de getallen bij het streepje op de vorige slide.
 Ik vraag: "Wat is de afwijking van B in minuut 20?" Antwoord: 54,3 min 60,0 is min 5,7. De klas legt het teken uit.
+Wisbordvraag (controle 1, doel 1): "Bij een nieuw meetpunt geeft het model 45 graden en is de meting 48 graden. Wat is de afwijking?" Goed is −3. Wie +3 schrijft, draait model en meting om; wie 3 schrijft, mist de richting.
 Het teken zegt de richting. Dat komt zo meteen nog van pas.
 -->
 
@@ -127,7 +128,7 @@ Zonder plus of min. Tel op. Deel door het aantal.
 
 <!--
 UITLEG stap 2 (0:12 tot 0:14). Eén nieuw idee: de gemiddelde afwijking. Elke afwijking telt als afstand: abs haalt het teken weg.
-Waarom geen teken? Ik zeg: "Straks laat ik zien wat er gebeurt als plus en min elkaar opheffen." Dat is meteen CONTROLE 1.
+Waarom geen teken? Ik zeg: "Straks laat ik zien wat er gebeurt als plus en min elkaar opheffen." Dat is meteen CONTROLE 2.
 Python: abs(-3) is 3. Dit is nieuw voor de klas; één voorbeeld is genoeg.
 -->
 
@@ -140,7 +141,7 @@ clicks: 1
 <Keuze :opties="['Ja, de som is 0', 'Ja, het gemiddelde is 0', 'Nee, het zit steeds 3 ernaast', 'Nee, het model rekent te snel']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:15). Alle wisbordjes gaan tegelijk omhoog. Goed is C: elke afwijking is 3 graden, de gemiddelde afwijking is 3.
+CONTROLE 2 (0:14 tot 0:15). Alle wisbordjes gaan tegelijk omhoog. Goed is C: elke afwijking is 3 graden, de gemiddelde afwijking is 3.
 Wie A of B kiest, laat plus en min elkaar opheffen. Dan ga ik terug naar slide 7: abs haalt het teken weg.
 Wie D kiest, maakt van een afwijking een snelheid. Ik vraag welk getal hij bedoelt.
 Heeft minder dan 80% het goed, dan reken ik één voorbeeld op het bord uit met +2 en -2, en bereken ik de gemiddelde afwijking.
@@ -194,8 +195,8 @@ clicks: 1
 <Keuze :opties="['2', '0,8', '10', '4']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:20 tot 0:22). Alle wisbordjes gaan tegelijk omhoog. Goed is A: (2 + 1 + 1 + 4 + 2) gedeeld door 5 is 2.
-Wie B kiest, rekent met plus en min: 4 gedeeld door 5 is 0,8. Dan ga ik terug naar CONTROLE 1.
+CONTROLE 3 (0:20 tot 0:22). Alle wisbordjes gaan tegelijk omhoog. Goed is A: (2 + 1 + 1 + 4 + 2) gedeeld door 5 is 2.
+Wie B kiest, rekent met plus en min: 4 gedeeld door 5 is 0,8. Dan ga ik terug naar CONTROLE 2.
 Wie C kiest, vergeet te delen door het aantal. Wie D kiest, pakt de grootste afwijking.
 Heeft minder dan 80% het goed, dan reken ik de som stap voor stap op het bord uit, met abs per getal.
 -->
@@ -216,10 +217,11 @@ clicks: 5
 ]" />
 
 <!--
-UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: afstellen. Elke klik is één proef met een andere factor; onder de grafiek staat de gemiddelde afwijking.
+UITLEG stap 3 en CONTROLE 4 (0:22 tot 0:24). Eén nieuw idee: afstellen. Elke klik is één proef met een andere factor; onder de grafiek staat de gemiddelde afwijking.
 Vóór klik 2 (factor = 0,025) laat ik de klas voorspellen: "Hoger of lager dan 6,1?" Bij klik 3 (0,030) stel ik dezelfde vraag, nu ten opzichte van 1,7. De afwijking daalt en stijgt weer: het beste zit ertussen.
 De klas let op het getal onder de grafiek; een leerling verklaart waarom de afwijking eerst daalt en dan weer stijgt.
 Bij klik 5 zie je factor = 0,027, met 0,6 graden afwijking: de lijn gaat bijna door alle punten. Ik zeg: "De factor is een instelling. Je kiest hem zo dat het model bij de metingen past. Dat heet afstellen."
+Wisbordvraag (controle 4, doel 2): "Je doet een nieuwe meting met een thermometer. Is dat afstellen, ja of nee?" Goed is nee: dat is meten, afstellen is een instelling in het model kiezen.
 -->
 
 ---
@@ -276,7 +278,7 @@ clicks: 1
 <Keuze :opties="['Als de computer geen foutmelding geeft', 'Als de afwijking klein is op de metingen van het afstellen', 'Als de lijn mooi door alle punten gaat', 'Als de afwijking ook klein is op nieuwe metingen']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Alle wisbordjes gaan tegelijk omhoog. Goed is D.
+CONTROLE 5 (0:28 tot 0:29). Alle wisbordjes gaan tegelijk omhoog. Goed is D.
 Wie B of C kiest, vertrouwt op wat het model al kende: dan ga ik terug naar de laatste klik van de vorige slide (0,5 en 1,3).
 Wie A kiest, verwart "het draait" met "het klopt": een programma zonder fout kan toch iets verkeerds uitrekenen.
 Heeft minder dan 80% het goed, dan speel ik de vorige slide nog eens af en vraag ik welk getal je meer vertrouwt.
@@ -322,7 +324,7 @@ Gemiddelde afwijking: 0,025 geeft 1,9. 0,030 geeft 2,2.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Werkblad opdracht 1. Ik doe: afwijking van minuut 10 bij factor = 0,025 (74,3 min 72,0 is +2,3). Wij doen: de rest van factor = 0,025 en het gemiddelde, de klas zegt het mee. Jij doet: factor = 0,030, alleen.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:37). Werkblad opdracht 1. Ik doe: afwijking van minuut 10 bij factor = 0,025 (74,3 min 72,0 is +2,3). Wij doen: de rest van factor = 0,025 en het gemiddelde, de klas zegt het mee. Jij doet: factor = 0,030, alleen.
 Na het werken schrijft iedereen de gemiddelde afwijking van factor = 0,030 op één decimaal op het wisbordje. Daarna klik ik: 2,2 (11,2 gedeeld door 5). 0,025 geeft 1,9 (9,4 gedeeld door 5).
 Wie 0,0 of een klein getal schrijft, rekent met plus en min. Wie 11,2 schrijft, vergat te delen. Heeft minder dan 80% het goed, dan doen we opdracht 1 nog een keer samen, met factor = 0,030 op het bord.
 -->
@@ -339,11 +341,11 @@ Wie 0,0 of een klein getal schrijft, rekent met plus en min. Wie 11,2 schrijft, 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders maak ik eerst opdracht 1 samen af en kort ik de tijd in.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Anders maak ik eerst opdracht 1 samen af en kort ik de tijd in.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 of 7a).
-Wie bij controle 3 of 4 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 5 of 6 een fout antwoord gaf, werkt eerst met mij aan opdracht 2a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo: opdracht 2 en 3 (samen ongeveer 8 minuten). Vwo: opdracht 2, 3 en 4a (ongeveer 9 minuten). Opdracht 5 (computer) en 6 zijn huiswerk.
-Ik loop eerst langs wie bij controle 2 of 4 twijfelde.
+Ik loop eerst langs wie bij controle 3 of 6 twijfelde.
 -->
 
 ---

@@ -220,7 +220,7 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Vier vellen A4 met de getallen 4, 3, 2 en 1 voor het spel.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5, 6c tot en met 6f en 7d tot en met 7f. Opdracht 1 tot en met 4, 6a, 6b en 7a tot en met 7c zijn op papier.

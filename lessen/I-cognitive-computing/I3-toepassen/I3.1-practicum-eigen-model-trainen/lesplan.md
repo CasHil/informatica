@@ -101,6 +101,9 @@ Slotzin: "Kijk, vergelijk met het goede antwoord, schuif een stukje op. Duizend 
 | 2 | 12 | 100% op de eigen tekeningen, 60% op die van een ander tweetal. Wat zegt dat? | C (overfit op de eigen tekeningen) | 2 | Terug naar slide 2: wat meet je als je test op dezelfde voorbeelden? |
 
 - Controle 1, B (omlaag): de leerling kijkt naar het teken van de fout, niet naar de richting van de bijstelling. C: de leerling denkt dat alleen een kleine fout iets bijstelt. D: de leerling denkt dat een gewicht na een fout wordt gewist.
+
+Doe daarna één nieuw geval samen op wisbordjes voordat het practicum begint: het doel is L (0), het model zegt 0,8, een vakje is zwart. Welke kant gaat het gewicht op? Help met een vraag ("Is de fout positief of negatief?"), niet met het antwoord. (Fout +0,8, bijstelling −0,08: het gewicht gaat omlaag.)
+
 - Controle 2, A: de leerling leest alleen de eerste score. B: de leerling zoekt de fout in de code. D: kan kloppen, maar laat eerst zien welke tekeningen fout gaan.
 
 **Aftekenen.** Loop één keer rond, in de volgorde waarin de handen omhoog gaan. Zet een paraaf op de mijlpalenlijst van het werkblad.
@@ -191,12 +194,10 @@ Sorteer de formulieren na de les op vraag 2. Heeft minder dan 80% die goed, begi
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- I3.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md) en [antwoorden](antwoorden.md): stappen, mijlpalenlijst, logboek, reflectieformulier en de verwarringstabel.
-- Map [`materiaal/`](materiaal/leer.py): `leer.py` (met een gat in `voorspel`), `leer_compleet.py` (de uitwerking), `voorbeelden.txt` (zes startvoorbeelden) en `test_voorbeeld.txt` (twaalf tekeningen als reservetest). Geef de leerlingen `leer.py` en `voorbeelden.txt`; houd de rest achter.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (stappen, mijlpalenlijst, logboek, reflectieformulier en verwarringstabel), één per tweetal.
+- Bestanden bij deze les: [`leer.py`](materiaal/leer.py) (met een gat in `voorspel`), `voorbeelden.txt` (zes startvoorbeelden) en `test_voorbeeld.txt` (twaalf tekeningen als reservetest). Geef de leerlingen `leer.py` en `voorbeelden.txt`; houd `test_voorbeeld.txt` achter als reserve.
 - Een computer met Python 3.11 of nieuwer per tweetal, met Thonny of een andere editor. Er zijn geen extra bibliotheken nodig.
 - Wisbordjes en stiften, papier met een leeg raster van 5 bij 5 (slide 4) en je eigen mijlpalenlijst.
 - Een manier om bestanden uit te wisselen: schoolmail, een gedeelde map of een USB-stick. Is er niets, dan typen de tweetallen elkaars tekeningen over; dat kost twee minuten extra.
-- Slide 5 gebruikt het onderdeel `Gewichtenkaart`. De getallen komen uit een echte run van `leer.py` met `voorbeelden.txt`.
+- De gewichten op slide 5 komen uit een echte run van `leer.py` met `voorbeelden.txt`.
 - `leer.py` meldt zelf drie fouten in het Nederlands: een verkeerde tekening, maar één letter in het bestand, of een ontbrekend bestand.
-- Niet te controleren: hoe tweetallen op jouw school bestanden uitwisselen.

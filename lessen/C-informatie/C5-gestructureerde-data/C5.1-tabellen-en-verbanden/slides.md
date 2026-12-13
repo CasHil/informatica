@@ -146,7 +146,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking.
+DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking.
 Per doel een werkwoord en hoe je het laat zien: aanwijzen op de tabel, uitleggen in een zin, opzoeken bij een cijfer. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elke app en website bewaart zijn gegevens zo, in tabellen die naar elkaar wijzen. Wie dat leest, kan er straks vragen aan stellen.
 -->
@@ -264,6 +264,7 @@ Klik 2: "Ik zoek leerling_id 1 op in de tabel leerlingen, in de kolom met de pri
 Klik 3: "Hetzelfde met vak_id 1 in vakken: Wiskunde. Het cijfer is van Sam, voor Wiskunde."
 Zeg het woord: leerling_id in cijfers is een verwijzing. De waarde verwijst naar de primaire sleutel in een andere tabel. Officiële naam: refererende sleutel (alleen noemen, niet toetsen).
 Drie stappen die ik elke keer zeg: nummer pakken, in de andere tabel de sleutel zoeken, de rij lezen.
+CONTROLE 3 op het wisbordje: "Is cijfer_id in de tabel cijfers een verwijzing naar een andere tabel, ja of nee?" (Nee: cijfer_id is de primaire sleutel van cijfers; leerling_id en vak_id zijn de verwijzingen.) Wie ja schrijft, vraag ik: "Naar welke andere tabel zou cijfer_id wijzen?"
 -->
 
 ---
@@ -277,7 +278,7 @@ leerling_id is 7 en vak_id is 2. Zoek ze op in je werkblad.
 <Keuze :opties="['Ravi en Informatica', 'Noor en Engels', 'Ravi en Engels', 'Ravi en Wiskunde']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:27 tot 0:29). Doel 3. Iedereen zoekt op het werkblad, schrijft de letter, tegelijk omhoog.
+CONTROLE 4 (0:27 tot 0:29). Doel 3. Iedereen zoekt op het werkblad, schrijft de letter, tegelijk omhoog.
 Goed: C (Ravi en Engels). leerling_id 7 is Ravi; vak_id 2 is Engels.
 Wie A kiest, zoekt vak_id 3 in plaats van 2 (verkeerde rij in vakken). Wie B kiest, zoekt het vak_id (2) op in leerlingen in plaats van het leerling_id (7): Noor. Wie D kiest, zoekt vak_id 1 op (verkeerde rij in vakken).
 Heeft minder dan 80% het goed, laat dan slide 13 nog eens zien, nu met cijfer 17, en laat de klas de stappen voorzeggen.
@@ -305,7 +306,7 @@ const stappen = [
 <Verband :leerlingen="leerlingen" :vakken="vakken" :cijfers="cijfers" :zie="zie" :stappen="stappen" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Werkblad opdracht 2.
 Wij doen: klik 1, de klas zegt de drie stappen (nummer pakken, sleutel zoeken, rij lezen). Klik 2 en 3 onthullen.
 Jij doet: klik 4, iedereen zoekt cijfer 24 alleen. Op het wisbordje: wie en welk vak. Tegelijk omhoog. Dan klik 5.
 Goed: Ravi, Informatica (5.0). Wie Ravi en Engels schrijft, zoekt bij vak_id 2 (leest cijfer 17 nog); wie een ander getal opschrijft, kijkt naar de verkeerde rij.
@@ -324,9 +325,9 @@ Heeft minder dan 80% het goed, doe dan eerst nog één cijfer samen (cijfer 6) v
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst cijfer 6 en 13 klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst cijfer 6 en 13 klassikaal.
 De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3 of 4 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat de nummers kloppen?"
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat de nummers kloppen?"
 Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3, 4a tot en met 4c en 5a, 5b (7 minuten).
 Opdracht 4d (havo) en 5c (vwo) zijn huiswerk. Opdracht 6 is extra en heeft een computer nodig.
 -->

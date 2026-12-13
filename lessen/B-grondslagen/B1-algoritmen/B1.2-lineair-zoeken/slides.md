@@ -77,7 +77,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het kaartspel. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
+DOELEN (0:12 tot 0:13). De doelen komen na het kaartspel. Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 Waarom: zoeken is wat een computer het vaakst doet. Lineair zoeken werkt altijd, ook als de lijst door elkaar staat. Door vergelijkingen te tellen meet je voor het eerst hoeveel werk een algoritme doet. Dat getal heb je volgende les nodig.
 -->
 
@@ -109,10 +109,12 @@ clicks: 1
 <Keuze :opties="['4', '5', '10', '1']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:20). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 1, 1b en 1c (0:18 tot 0:20). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is B: plek 0, 1, 2, 3 en 4 zijn vijf vergelijkingen.
 Wie A kiest, telt de plek. De plekken beginnen bij 0, dus het zijn er één meer.
 Wie C kiest, denkt dat lineair zoeken na de vondst doorloopt. Wie D kiest, denkt dat je direct naar plek 4 kunt kijken.
+CONTROLE 1b (wisbordje): "Je begint in het midden van een rij kaarten. Is dat lineair zoeken? Ja of nee." Goed: nee, lineair zoeken gaat van plek 0 één voor één naar achteren.
+CONTROLE 1c (wisbordje): "Alleen het getal op plek 0 opvragen, zonder te kijken of het je doel is: is dat een vergelijking? Ja of nee." Goed: nee, een vergelijking kijkt of het element gelijk is aan het doel.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 1 tot en met 5, en tellen we hardop mee.
 -->
 
@@ -238,10 +240,11 @@ clicks: 3
 <p class="les-bijschrift">n is het aantal elementen in de lijst.</p>
 
 <!--
-UITLEG stap 3 (0:32 tot 0:34). De klas zegt het antwoord voordat ik klik.
+UITLEG stap 3 en CONTROLE 3b (0:32 tot 0:34). De klas zegt het antwoord voordat ik klik.
 Klik 2: op plek 6 dus 7, zoals bij de wijzer.
 Klik 3: "Bij het ergste geval reken je met pech. Dan weet je zeker dat het nooit langer duurt."
-Het gemiddelde geval bespreek ik bewust niet (vwo, opdracht 5).
+CONTROLE 3b (wisbordje): "Een rij heeft 20 getallen. Is 10 vergelijkingen, het gemiddelde, het ergste geval? Ja of nee." Goed: nee, het ergste geval is 20 (doel achteraan of er niet in).
+Het gemiddelde geval bespreek ik nog niet (vwo, opdracht 5).
 -->
 
 ---

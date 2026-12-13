@@ -19,8 +19,8 @@
 Aan het eind van de les kan de leerling:
 
 1. in eigen woorden **uitleggen** wat een model is en een aanname van een gegeven model **noemen** (begrijpen). Je laat het zien op het exit-ticket.
-2. een simulatie (een lus die een model laat draaien) **narekenen** (toepassen). Je laat het zien door bij controle 4 het aantal vissen na jaar 3 op te schrijven.
-3. **aanwijzen** welke instelling je verandert om een wat-als-vraag te beantwoorden (toepassen). Je laat het zien bij controle 2 en werkblad opdracht 3.
+2. een simulatie (een lus die een model laat draaien) **narekenen** (toepassen). Je laat het zien door bij controle 7 het aantal vissen na jaar 3 op te schrijven.
+3. **aanwijzen** welke instelling je verandert om een wat-als-vraag te beantwoorden (toepassen). Je laat het zien bij controle 5 en werkblad opdracht 3.
 
 De doelen komen pas op slide 9: de klas rekent eerst zelf met een model, en hoort daarna pas het woord.
 
@@ -30,11 +30,11 @@ De doelen komen pas op slide 9: de klas rekent eerst zelf met een model, en hoor
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 en 3 | Wisbordvraag over een lus, dan het overzicht | Schrijft een letter op |
 | 0:03 | Ontdekken | 4 en 5 | Vijvervraag, dan jaar voor jaar | Stemt ja of nee, rekent drie jaren in tweetallen |
-| 0:11 | Begrippen | 6 tot 8 | Vraagt wat de som wegliet, geeft model en aanname | Noemt wat ontbrak |
+| 0:11 | Begrippen | 6 tot 8 | Vraagt wat de som wegliet, geeft model en aanname | Noemt wat ontbrak, controle 1 en 2 |
 | 0:15 | Leerdoelen | 9 | Noemt de drie doelen | Luistert |
-| 0:16 | Voordoen | 10 tot 12 | Denkt hardop bij de lus, geeft het woord simulatie | Zegt mee, controle 1 |
-| 0:24 | Uitleg: instellingen | 13 tot 16 | Instelling, controle 2, wat-als-demo, controle 3 | Voorspelt, schrijft op |
-| 0:31 | Begeleide inoefening | 17 | Ik doe, wij doen, jij doet | Werkblad opdracht 1, controle 4 |
+| 0:16 | Voordoen | 10 tot 12 | Denkt hardop bij de lus, geeft het woord simulatie | Zegt mee, controle 3 en 4 |
+| 0:24 | Uitleg: instellingen | 13 tot 16 | Instelling, controle 5, wat-als-demo, controle 6 | Voorspelt, schrijft op |
+| 0:31 | Begeleide inoefening | 17 | Ik doe, wij doen, jij doet | Werkblad opdracht 1, controle 7 |
 | 0:36 | Zelfstandig werken | 18 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:45 | Afsluiting | 19 en 20 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -75,7 +75,7 @@ Heeft minder dan 80% slide 2 goed, doe de drie rondes dan eerst als spoortabel o
 
 Helpende vragen: "Waar begin je bij het volgende jaar?" en "Welke som is steeds hetzelfde?"
 
-**Slides 6 tot 8, 4 minuten.** Vraag eerst: "Wat uit de echte vijver zat niet in onze som?" Tweetallen, één minuut. Haal drie of vier antwoorden op (jonge vissen, roofvissen, voer, weer) en klik dan de vier aannames in. Slide 7 geeft het woord model, slide 8 het woord aanname.
+**Slides 6 tot 8, 4 minuten.** Vraag eerst: "Wat uit de echte vijver zat niet in onze som?" Tweetallen, één minuut. Haal drie of vier antwoorden op (jonge vissen, roofvissen, voer, weer) en klik dan de vier aannames in. Slide 7 geeft het woord model; vraag op het wisbordje: "Is een plattegrond van school een model, ja of nee?" (controle 1). Slide 8 geeft het woord aanname; vraag op het wisbordje: "In een rekenmodel voor een busrit neem je aan dat elk stoplicht op groen staat. Is de reistijd van 12 minuten een aanname, ja of nee?" (controle 2).
 
 **Slide 15, 3 minuten.** Begin met vangst 40: de lijn zakt naar nul.
 
@@ -109,7 +109,7 @@ Helpende vragen: "Waar begin je bij het volgende jaar?" en "Welke som is steeds 
 
 Vraag na klik 12: "Welke regel is steeds hetzelfde, en welk getal steeds anders?" Regel 6, en vissen. Zeg bij klik 13 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van.
 
-**Slide 11, 1 minuut.** Het woord simulatie. "Waarom zou je nabouwen? In het echt duurt het te lang, is het te duur of kun je het niet terugdraaien. En je probeert snel veel varianten." Zeg erbij: een simulatie is zo goed als haar aannames.
+**Slide 11, 1 minuut.** Het woord simulatie. "Waarom zou je nabouwen? In het echt duurt het te lang, is het te duur of kun je het niet terugdraaien. En je probeert snel veel varianten." Zeg erbij: een simulatie is zo goed als haar aannames. Vraag op het wisbordje: "Een dokter test een nieuw medicijn op echte patiënten. Is dat een simulatie, ja of nee?" (controle 3).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -117,28 +117,34 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 12 | Welke regel is de stap van één jaar? | B (regel 6) | 2 | Slide 10, klik 5 tot 8: welke regel doet de som? |
-| 2 | 14 | We vangen 30 per jaar. Welke regel verander je? | A (regel 3) | 3 | Slide 10, klik 3 en 6: waar komt 40 vandaan? |
-| 3 | 16 | Bij vangst 20 komen er 2017 vissen. Wat is er mis? | B (altijd ruimte) | 1 | Terug naar slide 6: welke aanname speelt mee? |
-| 4 | 17 | Vijver B: vissen na jaar 3 | 233 (233,1 mag ook) | 2 | Jaar 3 samen: groei, optellen, aftrekken |
+| 1 | 7 | Is een plattegrond van school een model, ja of nee? | Ja | 1 | Zeg dat een model ook een tekening of som is, niet alleen een maquette |
+| 2 | 8 | Busritmodel: elk stoplicht groen, reistijd 12 minuten. Is 12 minuten een aanname, ja of nee? | Nee | 1 | Noem het verschil: een aanname kies je vooraf, 12 minuten is een uitkomst |
+| 3 | 11 | Een dokter test een medicijn op echte patiënten. Is dat een simulatie, ja of nee? | Nee | 2 | Zet echt proberen naast het programma op slide 10 |
+| 4 | 12 | Welke regel is de stap van één jaar? | B (regel 6) | 2 | Slide 10, klik 5 tot 8: welke regel doet de som? |
+| 5 | 14 | We vangen 30 per jaar. Welke regel verander je? | A (regel 3) | 3 | Slide 10, klik 3 en 6: waar komt 40 vandaan? |
+| 6 | 16 | Bij vangst 20 komen er 2017 vissen. Wat is er mis? | B (altijd ruimte) | 1 | Terug naar slide 6: welke aanname speelt mee? |
+| 7 | 17 | Vijver B: vissen na jaar 3 | 233 (233,1 mag ook) | 2 | Jaar 3 samen: groei, optellen, aftrekken |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (regel 5): de leerling wijst de lus aan, niet de stap. C (regel 7): de jaarteller. D (regel 8): de uitvoer, die rekent niets.
-- Moment 2, C (regel 6): de leerling past het model aan in plaats van de instelling. B (regel 4): verwarring met de jaarteller.
-- Moment 3, A: de leerling geeft de computer de schuld. "Hij doet precies wat wij zeggen. Is de uitkomst gek, kijk dan naar de aannames."
-- Moment 3, C of D: de leerling zoekt de fout in de instelling; het model heeft geen grens.
-- Moment 4, 230 of 231: de groei is over 200 berekend in plaats van over 221. 243: de vangst is vergeten.
+- Moment 1, nee: de leerling denkt dat een model een schaalmodel of computerprogramma moet zijn.
+- Moment 2, ja: de leerling haalt een aanname en een uitkomst door elkaar.
+- Moment 3, ja: de leerling noemt elke proef een simulatie, ook in de echte wereld.
+- Moment 4, A (regel 5): de leerling wijst de lus aan, niet de stap. C (regel 7): de jaarteller. D (regel 8): de uitvoer, die rekent niets.
+- Moment 5, C (regel 6): de leerling past het model aan in plaats van de instelling. B (regel 4): verwarring met de jaarteller.
+- Moment 6, A: de leerling geeft de computer de schuld. "Hij doet precies wat wij zeggen. Is de uitkomst gek, kijk dan naar de aannames."
+- Moment 6, C of D: de leerling zoekt de fout in de instelling; het model heeft geen grens.
+- Moment 7, 230 of 231: de groei is over 200 berekend in plaats van over 221. 243: de vangst is vergeten.
 
 **Slide 17, 5 minuten: werkblad opdracht 1.** Vijver B: 200 vissen, groei 0,1, vangst 10.
 
 - Jaar 1 doe jij op het bord: "200 plus 0,1 keer 200 is 220, min 10 is 210."
 - Jaar 2 in tweetallen, dan klassikaal: 210 + 21 − 10 = 221.
-- Jaar 3 alleen, op het wisbordje: moment 4.
+- Jaar 3 alleen, op het wisbordje: moment 7.
 
 ## Zelfstandig werken
 
-**Slide 18, 9 minuten.** Begin pas als moment 4 goed ging; doe anders eerst jaar 4 van opdracht 1 klassikaal. Alles in de les gaat op papier.
+**Slide 18, 9 minuten.** Begin pas als moment 7 goed ging; doe anders eerst jaar 4 van opdracht 1 klassikaal. Alles in de les gaat op papier.
 
 De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten).
 
@@ -187,17 +193,17 @@ Na de les: vraag 1 goed … %. Vraag 2: 110 … %, 150 … % (vangst vergeten), 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een model is een maquette | "Een kleine versie" (exit-ticket, vraag 1) | Eerst rekenen, dan pas het woord (slides 4 tot 7) | Slide 7: een model kan een som zijn | hypothese |
-| Wat de computer uitrekent, is waar | Moment 3, A; −15 of 2017 zonder vraag geloven | Vraag bij jaar 8: "Wat betekent −15?" | De computer rekent de aannames door, niet de werkelijkheid | hypothese |
+| Een model is een maquette | Moment 1, nee; "Een kleine versie" (exit-ticket, vraag 1) | Eerst rekenen, dan pas het woord (slides 4 tot 7) | Slide 7: een model kan een som of tekening zijn | hypothese |
+| Wat de computer uitrekent, is waar | Moment 6, A; −15 of 2017 zonder vraag geloven | Vraag bij jaar 8: "Wat betekent −15?" | De computer rekent de aannames door, niet de werkelijkheid | hypothese |
 | Een simulatie voorspelt de toekomst | "Dan weten we hoeveel vissen er zijn" | Zeg op slide 11: zo goed als de aannames | "Het zegt wat er gebeurt als de aannames kloppen" | hypothese |
-| De instelling is het model | Moment 2, C | Slide 13: instellingen bovenaan, de stap in regel 6 | Het model (regel 6) blijft, de instelling verandert | hypothese |
-| De groei hoort bij het beginaantal | Moment 4, 230 | Slide 10, klik 6: het nieuwe getal komt uit het oude | De groei hoort bij het getal van dat jaar | hypothese |
+| De instelling is het model | Moment 5, C | Slide 13: instellingen bovenaan, de stap in regel 6 | Het model (regel 6) blijft, de instelling verandert | hypothese |
+| De groei hoort bij het beginaantal | Moment 7, 230 | Slide 10, klik 6: het nieuwe getal komt uit het oude | De groei hoort bij het getal van dat jaar | hypothese |
 | `round` verandert het getal in het geheugen | Denkt dat er 140 staat, niet 140.0 | Slide 10, klik 13 | Alleen de uitvoer wordt afgerond | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6; mag thuis. De uitvoer is nagerekend met Python 3.13.
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6; mag thuis.
 - De getallen van de vijver en de kassa zijn bedoeld om mee te rekenen; het zijn geen metingen.
 - Slide 15 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

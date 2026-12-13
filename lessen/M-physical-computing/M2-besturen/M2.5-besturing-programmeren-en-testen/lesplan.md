@@ -41,15 +41,15 @@ De doelen komen pas op slide 5: de klas ontdekt eerst zelf dat een besturing iet
 | 0:03 | Ontdekken | 3 en 4 | Zeven metingen, laat voorspellen, geeft de naam | Voorspelt aan of uit |
 | 0:09 | Leerdoelen en route | 5 en 6 | Noemt de doelen en de route | Luistert |
 | 0:11 | Voordoen | 7 | Zet het diagram van de koelkastdeur om in code | Zegt de volgende stap |
-| 0:17 | Controle van begrip | 8 | Moment 1 | Schrijft op |
-| 0:19 | Uitleg: testen | 9 en 10 | Testsoorten, moment 2 | Voorspelt per rij |
-| 0:23 | Uitleg: inperken | 11 en 12 | Eén ding tegelijk, moment 3 | Voorspelt |
+| 0:17 | Controle van begrip | 8 | Moment 1 en 2 | Schrijft op |
+| 0:19 | Uitleg: testen | 9 en 10 | Testsoorten, moment 3 | Voorspelt per rij |
+| 0:23 | Uitleg: inperken | 11 en 12 | Eén ding tegelijk, moment 4 | Voorspelt |
 | 0:27 | Practicum | 13 | Loopt langs, tekent mijlpaal 4 af | Stap 1, 2 en 3 in het tweetal |
 | 0:46 | Afsluiting | 14 en 15 | Exit-ticket, vooruitblik | Vult alleen een briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, en de klas zegt de volgende stap mee.
 
-> **Loopt de les uit?** Doe op slide 7 klik 7 tot en met 9 in één keer en klik 10 tot en met 13 in twee zinnen. Laat op slide 9 alleen de eerste en de derde rij zien. Stap 3 wordt dan huiswerk. Sla moment 1 en 2, mijlpaal 3 en het exit-ticket nooit over.
+> **Loopt de les uit?** Doe op slide 7 klik 7 tot en met 9 in één keer en klik 10 tot en met 13 in twee zinnen. Laat op slide 9 alleen de eerste en de derde rij zien. Stap 3 wordt dan huiswerk. Sla moment 1 en 3, mijlpaal 3 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -115,22 +115,24 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Toestand open, start 500, tijd 2500, deur open. Toestand na deze ronde? | C (open) | 1 | Slide 7, klik 7 en 8, de ronde op het bord |
-| 2 | 10 | Welke test is een randgeval bij een alarm na 3000 ms? | B (precies 3000 ms) | 2 | Per optie: waar zit dit ten opzichte van de grens? |
-| 3 | 12 | De toets zegt fout en je verandert twee dingen tegelijk. Wat is het probleem? | D (je weet niet wat hielp) | 3 | Slide 11 nog eens |
+| 2 | 8 | Mondeling: de thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee? | Nee | 1 | "19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit" |
+| 3 | 10 | Welke test is een randgeval bij een alarm na 3000 ms? | B (precies 3000 ms) | 2 | Per optie: waar zit dit ten opzichte van de grens? |
+| 4 | 12 | De toets zegt fout en je verandert twee dingen tegelijk. Wat is het probleem? | D (je weet niet wat hielp) | 3 | Slide 11 nog eens |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: 2500 vergeleken met 3000 zonder `start` eraf te halen. A: `if not deur` verkeerd gelezen. D: verward met de kamer.
-- Moment 2, A of D: een gewoon geval. C: een ongeldig geval.
-- Moment 3, A: snelheid gezien als winst. B of C: de fout buiten de eigen aanpassing gezocht.
+- Moment 2, Ja: de leerling verwart de sensorwaarde met de variabele `toestand`.
+- Moment 3, A of D: een gewoon geval. C: een ongeldig geval.
+- Moment 4, A: snelheid gezien als winst. B of C: de fout buiten de eigen aanpassing gezocht.
 
-Het practicum is de inoefening: jij deed de omzetting voor op slide 7, het testen en inperken deed de klas samen op slide 9 en 11, en nu doet elk tweetal het voor het eigen proces.
+Het practicum is de inoefening: jij deed de omzetting voor op slide 7, het testen en inperken deed de klas samen op slide 9 en 11, en nu doet elk tweetal het voor het eigen proces. Vraag bij aarzeling tijdens stap 1b: "Van welke toestand vertrekt deze pijl, en wat moet de sensor dan zien?"
 
 ## Zelfstandig werken
 
-**Slide 13, 19 minuten.** Begin pas als moment 2 en 3 goed gingen. Anders doe je eerst een voorbeeld samen en duurt het practicum 15 minuten.
+**Slide 13, 19 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe je eerst een voorbeeld samen en duurt het practicum 15 minuten.
 
-De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 2 of 3 fout had, begint met jou aan stap 1b, pijl voor pijl.
+De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 3 of 4 fout had, begint met jou aan stap 1b, pijl voor pijl.
 
 | Stap | Soort | Inhoud | Minuten |
 | --- | --- | --- | --- |
@@ -141,7 +143,14 @@ De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twe
 | 3 | verdieping | Eén fout inperken | 3 |
 | 4 (vwo) | verdieping | De ronde onderzoeken | huiswerk |
 
-Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Mijlpaal 4 teken jij af, een halve minuut per tweetal: de testtabel, `SCENARIO = 2`, en een regelvraag aan elke leerling over een regel die de ander typte. De soorten regelvragen staan in de [antwoorden](antwoorden.md). Wat je vandaag niet haalt, doe je aan het begin van M2.6.
+Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Mijlpaal 4 teken jij af, een halve minuut per tweetal: minstens zes tests (alle soorten, verwachting vooraf), `SCENARIO = 2` gedraaid, en een regelvraag aan elke leerling over een regel die de ander typte:
+
+- **Rondleiding:** "Wijs de regel aan die hoort bij de pijl van aan naar uit."
+- **Een regel:** "Wat doet deze `elif`, en wat zit er dan in `toestand`?"
+- **Wat als:** "Wat gebeurt er met de toets als `BOVEN` gelijk is aan `ONDER`? Voorspel, dan starten."
+- **Kleine verandering:** "Laat de verwarming boven 25 graden altijd uitgaan. Waar zet je die regel?"
+
+Wat je vandaag niet haalt, doe je aan het begin van M2.6.
 
 Bewaak de tijd:
 
@@ -194,15 +203,14 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 | De toestand hoort binnen de lus | `toestand = "uit"` als eerste regel van de lus | Zeg op slide 7 dat de toestand vóór de lus begint | Eén keer vóór de lus | hypothese |
 | Een test is een poging die lukt | De verwachting wordt achteraf ingevuld | De kolom verwachting staat vóór uitkomst | Een verschil is een gevonden fout | hypothese |
 | Eén goede run bewijst dat het klopt | "Het werkt, dus de eis is goed" | `SCENARIO = 2` verplicht in de testtabel | Slagboom met ronde 2000: scenario 0 goed, scenario 1 fout | hypothese |
-| Alles tegelijk veranderen gaat sneller | Twee wijzigingen na één fout; moment 3, A tot en met C | Slide 11 eerst laten voorspellen | Slide 11 en 12 | hypothese |
+| Alles tegelijk veranderen gaat sneller | Twee wijzigingen na één fout; moment 4, A tot en met C | Slide 11 eerst laten voorspellen | Slide 11 en 12 | hypothese |
 | De sensorfout doet er niet toe | De toestand `fout` ontbreekt | Het ongeldige geval in de testtabel | 150 s verwarming aan zonder sensor | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`; `style.css` maakt de code op slide 7 iets kleiner, zodat hij naast het geheugen past), het [werkblad](werkblad.md) naast dat van M2.4, en de [antwoorden](antwoorden.md) met uitwerkingen, uitkomsten van de toets en regelvragen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) naast dat van M2.4.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de regelvragen.
-- `materiaal/`: `sjabloon_kamer.py`, `sjabloon_plantenbak.py` en `sjabloon_slagboom.py` voor de leerlingen; `oplossing_kamer.py`, `oplossing_plantenbak.py` en `oplossing_slagboom.py` voor jou. De leerlingen hebben ook `sim_microbit.py` en `scenarios.py` uit `materiaal/` van M2.4 nodig, in dezelfde map.
+- Bestanden bij deze les: `sjabloon_kamer.py`, `sjabloon_plantenbak.py` en `sjabloon_slagboom.py` voor de leerlingen; `oplossing_kamer.py`, `oplossing_plantenbak.py` en `oplossing_slagboom.py` voor jou. De leerlingen hebben ook `sim_microbit.py` en `scenarios.py` uit M2.4 nodig, in dezelfde map.
 - Eén computer per tweetal met Python 3.11 of nieuwer en een editor zoals Thonny.
 - Het programma werkt zonder aanpassing op een echte micro:bit; de toets van de simulatie ontbreekt dan, dus het tweetal test met eigen metingen (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07).
 - Slide 3 en 7 zijn klikgestuurd. Bedien ze in het venster dat de klas ziet.
-- Python 3.11 of nieuwer. De les toont geen foutmeldingen, dus oudere versies maken geen verschil.

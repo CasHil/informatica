@@ -117,8 +117,8 @@ def sus(antwoorden):
     return totaal * 2.5
 ```
 
-**a.** Maak de functie af. Let op: plek 0 hoort bij stelling 1.
+**a.** Voorspel eerst wat `plek % 2` geeft voor `plek = 0` en `plek = 1`, en bij welk stellingnummer elke plek hoort. Maak daarna de functie `sus` af.
 
-**b.** Test je functie met de antwoorden van Noor en Daan uit opdracht 3. Krijg je dezelfde scores?
+**b.** Draai en test je functie met de antwoorden van Noor en Daan uit opdracht 3. Krijg je dezelfde scores?
 
 **c.** Schrijf een functie `gemiddelde_sus(lijst_met_testers)`. Die krijgt een lijst met de antwoorden van meerdere testers en geeft de gemiddelde score terug. Tip: `sum(scores)` telt de getallen in een lijst op.

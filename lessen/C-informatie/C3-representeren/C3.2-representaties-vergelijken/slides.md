@@ -173,7 +173,7 @@ clicks: 1
 <!--
 CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed: A. Het nummer is voor elke leerling anders.
-Wie B kiest, krijgt het probleem van de eerste slide terug. Wie C kiest: twee leerlingen in 4B overschrijven elkaar. Wie D kiest: gelijke cijfers komen vaak voor.
+Wie B kiest, krijgt het probleem van slide 3 terug. Wie C kiest: twee leerlingen in 4B overschrijven elkaar. Wie D kiest: gelijke cijfers komen vaak voor.
 Minder dan 80% goed: de vraag "is hij voor elk ding anders?" nog twee keer, met de vier leerlingen van C3.1.
 -->
 
@@ -191,7 +191,9 @@ clicks: 4
 ]" />
 
 <!--
-UITLEG stap 2 en voordoen (0:20 tot 0:25). Eén nieuw idee: het aantal bekeken kaarten. Per rij eerst voorspellen, dan klikken.
+UITLEG stap 2 en voordoen (0:20 tot 0:25). Eén nieuw idee: het aantal bekeken kaarten.
+Eerst CONTROLE 2 op het wisbordje: "Is een hele lijst van 10 leerlingen één kaart, ja of nee?" (Nee: elke leerling is een eigen kaart; de lijst bevat 10 kaarten.) Wie ja schrijft, vraag ik: "Hoeveel leerlingen staan er in die lijst?"
+Per rij eerst voorspellen, dan klikken.
 Hardop bij rij 1: "Een lus langs 10 kaarten. De leerling die ik zoek, staat als laatste. Ik bekijk elke kaart: 10."
 Bij rij 2: "Tweehonderd keer zoveel kaarten, tweehonderd keer zoveel werk. De lus groeit met de lijst mee."
 Bij rij 3 en 4: "Ik pak het laatje met de sleutel. Eén. En bij 2000? Ook één."
@@ -210,7 +212,7 @@ Hoeveel kaarten bekijkt de lus?
 <Keuze :opties="['1', '1000', '2000', '4000']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 3 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: C. De lus loopt langs alle kaarten tot en met de laatste.
 Wie A kiest, denkt aan de dictionary. Wie B kiest, neemt het gemiddelde (de helft). Het ergste geval is de laatste kaart. Wie D kiest, telt dubbel.
 Minder dan 80% goed: slide 5, de klik op "een school", en de vraag: "Hoeveel kaarten bekijkt de lus daar?"
@@ -249,7 +251,7 @@ Duizenden keer per seconde. Welke vorm?
 <Keuze :opties="['Een tekstbestand', 'Een dictionary met de productcode als sleutel', 'Een lijst van dictionaries', 'Twee lijsten']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog. Doel 3.
+CONTROLE 4 (0:30 tot 0:32). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed: B. Eén gegeven (de prijs), opzoeken op een sleutel, vaak.
 Wie C kiest, heeft een vorm die kan, maar die bij veel producten traag wordt: elke zoekvraag loopt langs alle kaarten. Vraag: "Hoeveel kaarten bekijkt de lus bij een miljoen producten?"
 Wie A kiest, heeft de gegevens veilig, maar elke vraag moet het bestand opnieuw lezen en in stukken knippen. Wie D kiest: twee lijsten die op elkaar moeten blijven passen, zoals in D1.16.
@@ -273,7 +275,7 @@ a lijst, b dictionary, c lijst van dictionaries
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:37). Werkblad opdracht 2: bij elke situatie de vorm en een reden uit de drie vragen.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Werkblad opdracht 2: bij elke situatie de vorm en een reden uit de drie vragen.
 Ik doe a voor: "Vraag 1: één gegeven per ding, een titel. Een volgorde: een lijst. Dubbele nummers? Mogen. Een dictionary kan dat niet, want twee dezelfde titels overschrijven elkaar."
 Wij doen b: de klas zegt de drie vragen mee. Dictionary, want opzoeken op naam.
 Jij doet c alleen. Wisbordje: één vorm, tegelijk omhoog. Klik. Goed: lijst van dictionaries (drie gegevens per ding, en alle kaarten doorlopen).
@@ -292,7 +294,7 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
 Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5a tot en met c ongeveer 7 minuten. Alles op papier. Wat niet af is: huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.

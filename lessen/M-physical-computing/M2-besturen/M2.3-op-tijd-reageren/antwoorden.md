@@ -84,5 +84,6 @@ Veelgemaakte fouten: de motortijd als sleep nemen (150 of 100), de motortijd ver
 | Ophaalvraag | 2 | B (2 keer) | A: 500 als aantal gelezen; C: 500 gedeeld door 1000 |
 | 1 | 7 | C (4000 ms) | A: de deadline genoemd; B: de begintijd niet afgetrokken |
 | 2 | 9 | A (2500 ms) | B: de actuatortijd als sleep; C: het vorige voorbeeld overgenomen; D: de actuator vergeten |
-| 3 | 11 | D (50) | C: niet gedeeld; A: seconden geteld |
-| 4 | 12 | B (450 ms) | A: de motortijd als sleep; C: de motor vergeten; D: opgeteld |
+| 3 | 9 | Nee | Ja: de actuatortijd meegeteld bij de ronde |
+| 4 | 11 | D (50) | C: niet gedeeld; A: seconden geteld |
+| 5 | 12 | B (450 ms) | A: de motortijd als sleep; C: de motor vergeten; D: opgeteld |

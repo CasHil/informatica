@@ -73,11 +73,14 @@ Veelgemaakte fout: `TEL #7` lezen als `TEL 7`. Cel 7 is leeg (0), dus dan blijft
 | Moment | Goed antwoord |
 | --- | --- |
 | Ophaalvraag (slide 2) | A: A wordt 9 |
-| Controle 1 (slide 10) | C: 214 |
-| Controle 2 (slide 12) | B: `TEL #6` |
-| Controle 3 (slide 14) | D: 15 |
-| Controle 4 (slide 16) | A: 4 |
-| Controle 5 (slide 17) | 612, `TOON 5`, 303, `BEWAAR 12` |
+| Controle 1 (slide 7) | Nee |
+| Controle 2 (slide 9) | Nee |
+| Controle 3 (slide 10) | C: 214 |
+| Controle 4 (slide 12) | B: `TEL #6` |
+| Controle 5 (slide 13) | Nee |
+| Controle 6 (slide 14) | D: 15 |
+| Controle 7 (slide 16) | A: 4 |
+| Controle 8 (slide 17) | 612, `TOON 5`, 303, `BEWAAR 12` |
 
 **Exit-ticket**
 

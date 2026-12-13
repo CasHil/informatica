@@ -56,7 +56,7 @@ else:
 
 Doe dit op de computer. `is_over` komt pas in opdracht 3.
 
-**a.** Typ dit geraamte over en voer het uit. Wat komt er op het scherm?
+**a.** Voorspel eerst wat dit geraamte op het scherm zet. Typ het daarna over, voer het uit en vergelijk.
 
 ```python
 def gemiddelde(cijfers):

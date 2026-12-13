@@ -77,7 +77,7 @@ clicks: 3
 <!--
 DOELEN (0:12 tot 0:13). Ik laat dit pas na de ontdekking zien, zodat de vier namen niet vooraf verklapt worden.
 Waarom dit ertoe doet: als je later zelf een systeem bouwt, bouw je deze vier delen. Weet je waar het misgaat, dan weet je waar je moet zoeken.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria. Doel 1 komt terug in het exit-ticket, doel 2 bij controle 1 en 2, doel 3 bij controle 3.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria. Doel 1 komt terug in het exit-ticket, doel 2 bij controle 1, 2 en 3, doel 3 bij controle 4.
 -->
 
 ---
@@ -98,7 +98,8 @@ Thermostaat: sensor `1850` wordt `18.5` graden.
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: waarnemen is signalen uit de wereld omzetten in iets waarmee je kunt werken.
 Ik vraag vooraf: "Wat is het verschil tussen 1850 en 18,5 graden?" Antwoord: de eerste is een signaal, de tweede heeft betekenis.
 Bij een camera geldt hetzelfde: miljoenen pixelwaarden worden "een fietser, 12 meter voor ons".
-Dat doe ik bewust nog niet: hoe herkennen werkt. Een neuraal netwerk (I2.3) is daar de basis voor, maar pixels herkennen werken we niet uit. Hier gaat het alleen om een signaal dat betekenis krijgt.
+Ik behandel nu nog niet hoe herkennen werkt. Een neuraal netwerk (I2.3) is daar de basis voor, maar pixels herkennen werken we niet uit. Hier gaat het alleen om een signaal dat betekenis krijgt.
+CONTROLE 1 (wisbordje), nieuw voorbeeld: "Een microfoon zet geluid om in woorden. Is dat waarnemen, ja of nee?" (Antwoord: ja, een ruw signaal wordt bruikbaar. Wie nee schrijft, denkt dat waarnemen alleen kijken met een camera is.)
 -->
 
 ---
@@ -119,7 +120,7 @@ Thermostaat: de laatste vijf dagen was je gemiddeld om 42 minuten na vijf uur th
 UITLEG stap 2 (0:15 tot 0:17). Eén nieuw idee: leren is kennis opbouwen uit ervaring. Het systeem krijgt geen regel, maar haalt die zelf uit de gegevens.
 Ik vraag vooraf: "Wie schreef de tijd 17:42 in het programma?" Niemand: het rekende die tijd uit met de laatste vijf dagen.
 Leren kan vooraf (de foto-app is getraind; vooraf leren heet trainen, die naam komt in I2.2 terug) of tijdens het gebruik (het spamfilter wordt beter als jij berichten aanwijst).
-Dat doe ik bewust nog niet: hoe leren precies gaat. Dat komt in I2.1 en verder. Hier alleen het gemiddelde als eenvoudigste vorm.
+Ik behandel nu nog niet hoe leren precies gaat. Dat komt in I2.1 en verder. Hier alleen het gemiddelde als eenvoudigste vorm.
 -->
 
 ---
@@ -133,7 +134,7 @@ Welk proces is dat?
 <Keuze :opties="['Waarnemen', 'Leren', 'Redeneren', 'Handelen']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 2. Iedereen antwoordt op het wisbordje. Antwoord: B.
+CONTROLE 2 (0:17 tot 0:18). Doel 2. Iedereen antwoordt op het wisbordje. Antwoord: B.
 Wie A kiest, kijkt naar het lezen van het bericht. Wie C kiest, denkt dat een besluit nemen verbeteren is. Het filter verbetert wat het weet.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en lees ik de zin "met meer ervaring gedraagt het zich anders" voor.
 -->
@@ -157,6 +158,7 @@ UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: redeneren combineert wat je ziet
 Ik vraag vooraf: "Wat moet de thermostaat weten voordat hij de ketel aanzet?" Het is te koud én hij weet dat jij om 17:42 komt. Twee dingen samen.
 Opwarmen duurt 30 minuten, dus aan vanaf 17:12.
 Ik zeg: "In het echt is het vaak onzeker: een kans dat het een fietser is." Ik noem het alleen. Rekenen met kansen komt in I2.5.
+Nieuw voorbeeld voor de klas: "Een schaakprogramma vergelijkt drie zetten en kiest de beste. Welk proces is dat?" (Redeneren.)
 -->
 
 ---
@@ -177,6 +179,7 @@ Daarna kijkt het systeem opnieuw. Zo ontstaat een lus.
 UITLEG stap 4 (0:20 tot 0:22). Eén nieuw idee: handelen verandert iets in de wereld, en daardoor verandert wat het systeem de volgende keer waarneemt.
 Ik vraag: "Wat neemt de thermostaat daarna waar?" Een warmere kamer. De lus sluit.
 Zonder handelen is er alleen een advies. Bij cognitive computing (I1.1) doet vaak een mens dat: het systeem adviseert, de arts handelt.
+Nieuw voorbeeld voor de klas: "De slagboom gaat omhoog. Welk proces is dat?" (Handelen: iets in de wereld verandert.)
 -->
 
 ---
@@ -190,7 +193,7 @@ Welk proces is dat?
 <Keuze :opties="['Waarnemen', 'Leren', 'Redeneren', 'Handelen']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). Doel 2. Iedereen antwoordt op het wisbordje. Antwoord: C.
+CONTROLE 3 (0:22 tot 0:23). Doel 2. Iedereen antwoordt op het wisbordje. Antwoord: C.
 Het besluit volgt uit de gegevens: dat is redeneren. Wie D kiest, ziet de uitkomst, maar handelen is pas het sturen of tonen van de route.
 Wie A kiest, ziet het lezen van de wegdata als het besluit. De app vergelijkt de routes, en dat is redeneren.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (de lift uit I1.1 redeneert niet: hij heeft geen keuze).
@@ -248,7 +251,7 @@ clicks: 1
 <Keuze :opties="['Niets, het systeem herstelt dat zelf', 'Alleen het waarnemen', 'Alleen het handelen', 'Alles erna, want elke stap bouwt op de vorige']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:33). Doel 3. Iedereen antwoordt op het wisbordje. Antwoord: D.
+CONTROLE 4 (0:30 tot 0:33). Doel 3. Iedereen antwoordt op het wisbordje. Antwoord: D.
 Een verkeerd getal bij waarnemen: de thermostaat denkt dat het 28,5 graden is. Redeneren geeft "uit", handelen laat de ketel uit. Het gedrag is fout, ook al klopt de rest.
 Wie B kiest, ziet de fout alleen op de plek waar hij ontstaat. Wie A kiest, denkt dat de lus fouten rechtzet. Dat gebeurt alleen als er iets verandert in wat het systeem waarneemt. Hier zet de ketel uit, dus de kamer blijft koud en de sensor blijft dezelfde fout geven.
 Heeft minder dan 80% het goed, dan laat ik slide 13 nog één keer zien, klik 1 en 3, met 28,5 graden erin.
@@ -270,8 +273,8 @@ Alleen: welk proces is "het bericht gaat naar de spammap"? Schrijf het op je wis
 
 <!--
 BEGELEIDE INOEFENING (0:33 tot 0:38). Opdracht 1: het spamfilter, vier vakken invullen.
-Waarnemen doe ik voor op het bord (het lezen van de woorden). Leren doen we samen in tweetallen. Redeneren doet iedereen alleen. Dan klik ik en vraag ik op het wisbordje: welk proces is "naar de spammap"? Antwoord: handelen.
-CONTROLE 4 (0:37): wie dit kan, mag door naar zelfstandig werken.
+Waarnemen doe ik voor op het bord (het lezen van de woorden). Leren doen we samen op wisbordjes; ik help met een vraag ("Wat verandert er als jij spamberichten aanwijst?"), niet met het antwoord. Redeneren doet iedereen alleen. Dan klik ik en vraag ik op het wisbordje: welk proces is "naar de spammap"? Antwoord: handelen.
+CONTROLE 5 (0:37): wie dit kan, mag door naar zelfstandig werken.
 Heeft minder dan 80% het goed, dan doe ik handelen van opdracht 1 klassikaal en vullen we de laatste vakken samen in voordat ik de klas loslaat.
 -->
 
@@ -293,9 +296,9 @@ Klaar? Opdracht 5. Ik kijk mee.
 <Timer :minuten="7" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:45). Begin pas als controle 1 tot 4 goed gingen.
+ZELFSTANDIG WERKEN (0:38 tot 0:45). Begin pas als controle 1 tot 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
-Wie bij controle 1 tot 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 1 tot 5 onder de 80% zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a tot en met 4c (3 min); 4d is huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
 -->
 

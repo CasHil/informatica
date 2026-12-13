@@ -86,7 +86,7 @@ for instelling in (20, 25, 30):
     print(instelling, kwartieren_aan_uit(instelling), kwartieren_kraan(instelling))
 ```
 
-**a.** Typ het programma over en draai het. Vul de tabel in met het aantal kwartieren.
+**a.** Voorspel eerst voor instelling 20 en 30 of beide functies hetzelfde aantal kwartieren geven. Draai daarna het programma en vul de tabel in.
 
 | instelling | aan-uit-model | kraanmodel |
 | --- | --- | --- |

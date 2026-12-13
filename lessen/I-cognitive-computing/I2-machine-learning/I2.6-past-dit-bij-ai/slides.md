@@ -94,7 +94,7 @@ clicks: 3
 
 <!--
 DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: je gaat zelf een model trainen en er een toepassing mee bouwen. Wie eerst kan beoordelen of AI past, kiest beter en kan het verantwoorden.
-Per doel staat het werkwoord en hoe je het laat zien (een reden, twee zinnen). Doel 1 controleer ik bij controle 1 en 4, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en in het exit-ticket.
+Per doel staat het werkwoord en hoe je het laat zien (een reden, twee zinnen). Doel 1 controleer ik bij controle 1 en 5, doel 2 bij controle 2 en 3 en in het exit-ticket, doel 3 bij controle 4 en in het exit-ticket.
 -->
 
 ---
@@ -143,6 +143,7 @@ clicks: 3
 UITLEG stap 2 (0:18 tot 0:23). 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling met een wijk en een gemiddeld cijfer, en geel betekent toegelaten.
 Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit waarom een 9 in wijk B minder kans heeft dan een 5 in wijk A. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Een leerling met een 9 in wijk B (2 van 6) wordt minder vaak toegelaten dan een 5 in wijk A (4 van 6).
 Ik zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat. Die trainingsdata zijn de besluiten van mensen." Dat is het nieuwe idee: een model neemt het verleden over. Verwijzing naar I2.4: Daan uit I2.4 nam het toeval in zijn voorbeelden over; hier neemt het model de oneerlijkheid in zijn voorbeelden over.
+CONTROLE 2 (wisbordje): "Een rekenfout in de code maakt prijzen te hoog. Is dat een vooroordeel in de data, ja of nee?" (Antwoord: nee, dat is een programmeerfout; een vooroordeel komt uit een scheef patroon in eerdere besluiten.)
 Er is ook een kolom "club" (sportclub). Die komt in de volgende vraag terug.
 -->
 
@@ -155,7 +156,7 @@ clicks: 1
 <Keuze :opties="['Ja, dan ziet het model de wijk niet', 'Nee, een andere kolom verraadt de wijk', 'Nee, het model werkt dan niet meer', 'Alleen bij hoge cijfers']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25). Iedereen antwoordt op het wisbordje. Goed: B. In de tabel hebben 20 van de 24 leerlingen een club die past bij hun wijk (A: bijna allemaal ja, B: bijna allemaal nee). Wie in een club zit, is vaker toegelaten: 9 van 12 tegen 3 van 12, precies als bij de wijk.
+CONTROLE 3 (0:23 tot 0:25). Iedereen antwoordt op het wisbordje. Goed: B. In de tabel hebben 20 van de 24 leerlingen een club die past bij hun wijk (A: bijna allemaal ja, B: bijna allemaal nee). Wie in een club zit, is vaker toegelaten: 9 van 12 tegen 3 van 12, precies als bij de wijk.
 Zo'n kolom heet een proxy: een kolom die een andere kolom verraadt. Het model vindt die kolom zelf.
 Wie A kiest, denkt dat een kolom weghalen de oorzaak wegneemt. Wie C kiest, denkt dat de data dan onbruikbaar zijn. Heeft minder dan 80% het goed, dan kijken we samen naar de tabel van "club" op het werkblad (opdracht 2c).
 -->
@@ -186,7 +187,7 @@ Het helpt bij besluiten over toeslagen.
 <Keuze :opties="['Niets, 95% is genoeg', 'Een model zonder fouten', 'Een model dat zelf beslist', 'Een mens die nakijkt en herstelt']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Iedereen antwoordt op het wisbordje. Goed: D. Ik vraag erbij: "Wie zijn de overige 5%?"
+CONTROLE 4 (0:28 tot 0:30). Iedereen antwoordt op het wisbordje. Goed: D. Ik vraag erbij: "Wie zijn de overige 5%?"
 Wie A kiest, vergeet wie er geraakt wordt. Wie B kiest, wil iets wat niet bestaat. Wie C kiest, laat niemand verantwoordelijk.
 Ik wijs erop dat ook 95% op de testdata (I2.4) niets bewijst over eerlijkheid. Testdata uit dezelfde oude besluiten meet alleen of het model die besluiten goed nabootst, ook de oneerlijke.
 Een voorbeeld voor de klas, kort en zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij kinderopvangtoeslag nationaliteit onrechtmatig gebruikte. Ik controleer de formulering van tevoren. Het punt voor de les: de gevolgen waren groot, en de uitkomst was moeilijk na te kijken en te herstellen.
@@ -208,7 +209,7 @@ Regel: nee, geen vaste regel. Voorbeelden: ja, veel. Verkeerde uitkomst: klein. 
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: casus van slide 7. Wij doen: casus 1a hierboven. De klas noemt de drie antwoorden en ik schrijf ze op.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik doe: casus van slide 7. Wij doen: casus 1a hierboven samen op wisbordjes; ik help met een vraag ("Kun je de regel precies opschrijven?"), niet met het antwoord.
 Jij doet: casus 1b alleen (werkblad). Daarna op het wisbordje A, B of C: "regels, model of mens".
 Dan klik ik voor het antwoord op 1a. Heeft minder dan 80% het goed op het wisbordje, dan doen we casus 1b samen.
 -->
@@ -225,7 +226,7 @@ Dan klik ik voor het antwoord op 1a. Heeft minder dan 80% het goed op het wisbor
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2 en 3 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 5 zijn huiswerk), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1 en 2 kunnen op papier. Opdracht 3 vraagt een computer: huiswerk voor vwo, extra voor havo.
 -->

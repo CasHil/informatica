@@ -8,7 +8,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | geen directe voorganger: B1 begint in de tweede helft van leerjaar 4, na D2 (zie de voorgestelde volgorde in curriculum.md). De leerlingen hebben heel domein D gehad |
+| **Vorige les** | geen directe voorganger: B1 begint in de tweede helft van leerjaar 4, na D2. De leerlingen hebben heel domein D gehad |
 | **Volgende les** | B1.2 Lineair zoeken |
 | **Voorkennis** | het stappenplan van de robot: alleen opdrachten die hij kent, op één manier uit te voeren, van boven naar beneden, `herhaal ... keer` (S.2); `while` en een spoortabel (D1.7); lijsten met een index en `append()` (D1.13); functies met parameters en `return` (D1.10, D1.11); sporen (D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
@@ -140,25 +140,31 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Shampoofles: wat gebeurt er? | C (je houdt nooit op) | 1 | "Waar staat wanneer je stopt?" |
+| 1b | 9 | Zijn de munten in de la de invoer van het wisselgeld-algoritme? (ja of nee) | Nee | 1 | "Welk getal verschilt per klant?" (het bedrag is de invoer) |
 | 2 | 11 | Welke munten bij 75 cent? | A (50, 20, 5) | 2 | Terug naar slide 10, klik 2 tot en met 4 |
 | 3 | 12 | Opdracht 1: de uitvoer bij 190 cent | 100, 50, 20, 20 | 2 | Maak de tabel samen af op het bord |
+| 3b | 12 | Als je alleen "100, 50, 20, 20" opschrijft, is dat een spoortabel? (ja of nee) | Nee | 2 | Wijs op de kolommen: een spoortabel toont elke stap en tussenwaarde |
 | 4 | 13 | Welke eis ontbreekt bij Sams plan? Bij welk bedrag gaat het mis? | B, met elk bedrag behalve 85 | 1 | Voer Sams plan uit voor 140 |
 | 5 | 16 | Welke regel hoort bij "neem de volgende munt"? | D (regel 10) | 3 | Slide 14 en 15 nog een keer |
+| 5b | 16 | Is `while bedrag > 0:` pseudocode? (ja of nee) | Nee | 3 | Zet slide 14 naast 15: pseudocode is voor mensen, dit is Python |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of B: de leerling bedenkt zelf een einde. D: klopt ook, maar het grootste probleem is dat er nergens staat wanneer je stopt.
+- Moment 1b, ja: de leerling verwart wat vast in het algoritme staat met de invoer.
 - Moment 2, B: na 50 meteen de volgende munt. C: niet bij de grootste munt begonnen. D: een munt die niet in de la ligt.
 - Moment 3, 100, 50, 20, 10: de leerling probeert 20 maar één keer. Een 200 in de uitvoer: niet gekeken of de munt past.
+- Moment 3b, ja: de leerling verwart het eindantwoord met een spoortabel.
 - Moment 4, A: het plan is juist heel precies, alleen voor één bedrag. C: het stopt wel. D, of het bedrag 85: de leerling test alleen met het voorbeeld.
 - Moment 5, A (regel 4): dat is stap 1. B (regel 6): de vraag of de munt past. C (regel 8): het aftrekken.
+- Moment 5b, ja: de leerling verwart pseudocode met echte code in Python.
 
 Vraag na moment 5 mondeling: "En welke regel van de pseudocode, en welke vorm?" Goed: `i ← i + 1` en de rechthoek op de nee-tak.
 
 **Slides 12 en 13, 5 minuten: werkblad opdracht 1.** Het wisselgeld voor 190 cent in een spoortabel.
 
 - Regel 1 en 2 vul jij op het bord in; de klas zegt voor.
-- Regel 3 en 4 in tweetallen.
+- Regel 3 en 4 in tweetallen. Help wie vastloopt met een vraag: "Welke munt heb je nog vast?"
 - De rest alleen. Daarna de uitvoer op het wisbordje (moment 3).
 - Direct daarna Sams plan op slide 13 (moment 4).
 
@@ -219,7 +225,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier voor de stappenplannen (slide 5), briefjes voor het exit-ticket.
 - Geen computers in de les. Opdracht 4d en 6 zijn huiswerk op de computer, met Python (bijvoorbeeld Thonny).
 - De flowchart op slide 14 gebruikt vier vormen van ISO 5807. Pseudocode heeft geen vaste norm; zeg dat ook tegen de klas.

@@ -181,7 +181,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak "te groo
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket.
 - Bedien slide 4, 5 en 10 in het venster dat de klas ziet, niet in de presentatorweergave.
 - Thuis: Python 3.11 of nieuwer voor opdracht 5 en 6, bijvoorbeeld met Thonny.

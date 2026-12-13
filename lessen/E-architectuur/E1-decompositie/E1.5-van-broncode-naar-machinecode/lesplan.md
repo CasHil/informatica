@@ -182,7 +182,7 @@ Na de les: vraag 1 goed (de processor kent alleen machinecode) … %, "Python is
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Per drietal: het vertaalblad (staat bovenaan het werkblad), een geheugenblaadje met cel 0, cel 1 en een vakje A, strookjes papier en het programma van drie regels. In het spel is `a` cel 0 en `b` cel 1.
 - Voor de demo op slide 13: Python met de module `dis`, een bestand met drie regels en een bestand met `pritn`. Controleer vooraf dat Thonny de uitvoer van `dis.dis` goed laat zien.

@@ -77,7 +77,7 @@ Vraag daarna: "Wat gebeurt er vandaag al met jouw gegevens zonder dat je iets ty
 
 Zeg tot slide 6 niets over profielen. Helpende vragen: "Welke gegevens samen vertellen dit?" en "Wat zou je zonder de nachtkolom niet weten?"
 
-**Slides 13 en 14, 4 minuten.** "Waar is Daan elke nacht?" De nachtplek is zijn huisadres, ook als er alleen een nummer bij staat.
+**Slides 13 en 14, 4 minuten.** "Waar is Daan elke nacht?" De nachtplek is zijn huisadres, ook als er alleen een nummer bij staat. Vraag na moment 3 ook op wisbordjes (moment 4): "Een lijst met alleen het totaal aantal bezoekers per dag op het station: is dat anoniem, ja of nee?" (ja: niemand kan dat aan één persoon koppelen).
 
 **Slides 15 tot 17, 5 minuten.** Vraag vóór elke klik op slide 15: "Hoeveel kopers van een tent vindt de computer?" Op slide 16 stijgt de kans bij Mila per gegeven: 17, 56, 72 en 88%. Een voorspelling is geen zekerheid: 88% is ook 12% fout.
 
@@ -101,26 +101,28 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 9 | Welke uitspraak over Daan is een profiel? | B (vrijdagavond waarschijnlijk niet thuis) | 1 | Slide 5, klik 3: staat dit ergens letterlijk? |
 | 2 | 12 | Wat kan een onbekende met "vrijdagavond ver weg"? | D (zien wanneer het huis leeg is) | 2 | Slide 11: "Wat kan deze persoon met precies deze regel?" |
 | 3 | 14 | Nummer 4827, alleen plekken met tijden: wie is het? | A (te vinden via de nachtplek) | 3 | Iemand die elke werkdag om 8:00 bij dezelfde school is |
-| 4 | 17 | Welk gegeven is ongestructureerd? | B (een foto) | 4 | Een spraakbericht en een tabel met adressen |
-| 5 | 18 | Welke conclusie over Yara is het minst zeker? | 3 (glutenvrij brood) | 1 | Opdracht 2 nog eens klassikaal |
+| 4 | 14 | Het totaal aantal bezoekers per dag op het station: is dat anoniem, ja of nee? | Ja (niet te koppelen aan één persoon) | 3 | Zet één totaalcijfer naast de lijst met plekken en tijden |
+| 5 | 17 | Welk gegeven is ongestructureerd? | B (een foto) | 4 | Een spraakbericht en een tabel met adressen |
+| 6 | 18 | Welke conclusie over Yara is het minst zeker? | 3 (glutenvrij brood) | 1 | Opdracht 2 nog eens klassikaal |
 
 **Slide 18, 4 minuten: opdracht 2.**
 
 1. Doe regel 1 (station) voor op het bord, met de drie zinnen.
-2. Tweetallen doen regel 2 (bibliotheek); bespreek die klassikaal.
-3. Iedereen doet regel 3 (supermarkt) alleen. Daarna moment 5.
+2. Tweetallen doen regel 2 (bibliotheek); bespreek die klassikaal. Twijfelt een tweetal, geef dan geen conclusie maar vraag: "Welke drie zinnen gebruiken we, en hoeveel bewijs heb je?"
+3. Iedereen doet regel 3 (supermarkt) alleen. Daarna moment 6.
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A, C of D: wijst een los gegeven aan dat letterlijk in een laag staat.
 - Moment 2, A: een onschuldig gevolg; de vraag ging over een risico. B of C: haalt gegevens erbij die niet op de kaart staan.
 - Moment 3, B: denkt dat "geen naam" hetzelfde is als anoniem. C of D: denkt aan wie erbij mag, niet aan wat erin staat.
-- Moment 4, A of D: denkt dat alles op een computer gestructureerd is. Het gaat om de vorm.
-- Moment 5, 1 of 2: noemt iets onzeker omdat hij het niet kan controleren. Een vaste tijd op elke werkdag is juist veel bewijs.
+- Moment 4, nee: denkt dat geen enkel gegeven anoniem kan zijn. Eén totaalcijfer over duizenden mensen wijst naar niemand terug.
+- Moment 5, A of D: denkt dat alles op een computer gestructureerd is. Het gaat om de vorm.
+- Moment 6, 1 of 2: noemt iets onzeker omdat hij het niet kan controleren. Een vaste tijd op elke werkdag is juist veel bewijs.
 
 ## Zelfstandig werken
 
-**Slide 19, 6 minuten.** Begin pas als moment 3 en 5 goed gingen. Zo niet, doe dan eerst opdracht 2 klassikaal en kort de tijd in.
+**Slide 19, 6 minuten.** Begin pas als moment 3 en 6 goed gingen. Zo niet, doe dan eerst opdracht 2 klassikaal en kort de tijd in.
 
 De slide zegt het al: havo maakt opdracht 2 af en doet 3a, vwo maakt opdracht 2 af en doet 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
@@ -133,7 +135,7 @@ De slide zegt het al: havo maakt opdracht 2 af en doet 3a, vwo maakt opdracht 2 
 | 5 | Jouw sporen | huiswerk | huiswerk, ook c |
 | 6 | Tabel of tekst, en een voorspelling | huiswerk | huiswerk |
 
-Het huiswerk kost havo ongeveer 20 minuten, vwo ongeveer 25. Wie bij moment 3 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4).
+Het huiswerk kost havo ongeveer 20 minuten, vwo ongeveer 25. Wie bij moment 3 of 6 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -144,7 +146,7 @@ Het huiswerk kost havo ongeveer 20 minuten, vwo ongeveer 25. Wie bij moment 3 of
 3. Waarom is een nummer zonder naam niet altijd anoniem? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Doel 4 toets je bij moment 4 en in opdracht 6. Na de les: per vraag goed … %. Let bij vraag 3 op "geen naam, dus anoniem". Heeft minder dan 80% vraag 3 goed, begin F3.2 dan met het voorbeeld van de school en het sportveld.
+Doel 4 toets je bij moment 5 en in opdracht 6. Na de les: per vraag goed … %. Let bij vraag 3 op "geen naam, dus anoniem". Heeft minder dan 80% vraag 3 goed, begin F3.2 dan met het voorbeeld van de school en het sportveld.
 
 **Slide 21.** Vooruitblik: mag een bedrijf dit allemaal zomaar? Dat is F3.2.
 
@@ -169,15 +171,15 @@ Doel 4 toets je bij moment 4 en in opdracht 6. Na de les: per vraag goed … %. 
 | Een conclusie uit gegevens is een feit | Alles "zeker" bij opdracht 2 | Vraag bij elke conclusie "hoe zeker?" (slide 10) | Zien, dus, hoe zeker | hypothese |
 | "Geen naam, dus anoniem" | Moment 3, B | "Waar is Daan elke nacht?" (slide 13) | Opdracht 4: een paar plekken wijzen één nummer aan | hypothese; zie De Montjoye e.a. (2013) |
 | "Ik heb niets te verbergen" | Zegt dit bij de afsluiting | Vraag bij elke ontvanger wat die ermee kan (slide 11) | "Wie mag weten wanneer jouw huis leeg is?" | hypothese |
-| Alles op een computer is gestructureerd | Moment 4, A of D | Vraag bij slide 15 wat een computer met een foto kan tellen | Slide 15, klik 1: de feiten staan er, maar niet in kolommen | hypothese |
+| Alles op een computer is gestructureerd | Moment 5, A of D | Vraag bij slide 15 wat een computer met een foto kan tellen | Slide 15, klik 1: de feiten staan er, maar niet in kolommen | hypothese |
 | Alleen wat je typt is een gegeven | Noemt alleen formulieren | De vraag naar gegevens zonder typen (slide 2) | Opdracht 5 | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
-- Slide 5 (`DataLagen.vue`), 15 (`DataSoorten.vue`) en 16 (`Voorspeller.vue`) hangen af van het kliknummer. Bedien ze in het venster dat de klas ziet.
-- De kansen in `Voorspeller.vue` zijn een rekenvoorbeeld: begin bij 5% (odds 0,05/0,95) en vermenigvuldig de odds per gegeven met 4, 6, 2 en 3. Dat geeft 17, 56, 72 en 88%.
+- Slide 5, 15 en 16 tonen een stap-voor-stap-animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
+- De kansen op slide 16 zijn een rekenvoorbeeld: begin bij 5% (odds 0,05/0,95) en vermenigvuldig de odds per gegeven met 4, 6, 2 en 3. Dat geeft 17, 56, 72 en 88%.
 - De personen (Daan, Yara, Noor, Mila) en plaatsen (Oostwijk, het Lindehof) bestaan niet echt.
 - Achtergrond bij stap 3 (alleen in de sprekersnotities): ongeveer 95% van 1,5 miljoen mensen is uniek herkenbaar aan vier plekken met tijden. De Montjoye, Hidalgo, Verleysen en Blondel, "Unique in the Crowd: The privacy bounds of human mobility", Scientific Reports 3, 1376 (2013), https://doi.org/10.1038/srep01376, geraadpleegd 8 december 2026.
 - Wat F3 omvat (privacy, big data, gestructureerde en ongestructureerde gegevens, gedrag voorspellen): SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd 12 december 2026.

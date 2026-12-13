@@ -179,7 +179,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - De [kaartjes](kaarten.md): één set van tien per tweetal, geknipt en geschud.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Computers zijn niet nodig.
 - Slide 4, 7, 9 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

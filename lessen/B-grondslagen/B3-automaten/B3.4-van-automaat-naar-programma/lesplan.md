@@ -203,6 +203,6 @@ Doel 2 is al gecontroleerd bij moment 2 en 5. Noteer na de les per vraag het per
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer voor opdracht 3, 4 en 6, bijvoorbeeld met Thonny. De `KeyError` in opdracht 4 heeft vanaf 3.11 een regel met `~` en `^` die aanwijst waar het misgaat; oudere versies laten die weg.

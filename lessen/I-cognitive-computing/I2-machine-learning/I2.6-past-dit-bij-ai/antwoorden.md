@@ -57,17 +57,7 @@ Veelgemaakte fouten: alleen "AI" of "geen AI" zonder de drie vragen; bij b een m
 
 **b.** (T1) `(9, 12)` en `(3, 12)`: precies hetzelfde als bij de wijk. De kolom club verraadt de wijk.
 
-**c.** (T2)
-
-```python
-def percentage(besluiten, kolom, waarde):
-    toegelaten, totaal = kans(besluiten, kolom, waarde)
-    return round(100 * toegelaten / totaal)
-```
-
-`percentage(besluiten, "wijk", "B")` geeft 25 en `percentage(besluiten, "club", "ja")` geeft 75.
-
-**d.** (I) Eén mogelijke oplossing:
+**c.** (T2) Eén mogelijke aanpassing van de lus:
 
 ```python
 totaal = 0
@@ -81,6 +71,16 @@ print(toegelaten, totaal)
 ```
 
 Uitvoer: `2 6`. Een eigen functie met twee kolommen en twee waarden is ook goed.
+
+**d.** (I)
+
+```python
+def percentage(besluiten, kolom, waarde):
+    toegelaten, totaal = kans(besluiten, kolom, waarde)
+    return round(100 * toegelaten / totaal)
+```
+
+`percentage(besluiten, "wijk", "B")` geeft 25 en `percentage(besluiten, "club", "ja")` geeft 75.
 
 ## Opdracht 4
 
@@ -108,7 +108,7 @@ Eigen antwoord. Let erop dat de leerling alle drie de vragen beantwoordt en bij 
 
 ## Wisbordvragen en exit-ticket
 
-- Voorkennis: C. Controle 1: A. Controle 2: B. Controle 3: D. Controle 4: opdracht 1b is A, regels (of de reden die de leerling geeft op de drie vragen).
+- Voorkennis: C. Controle 1: A. Controle 2: nee (een rekenfout is een programmeerfout, geen vooroordeel in de data). Controle 3: B. Controle 4: D. Controle 5: opdracht 1b is A, regels (of de reden die de leerling geeft op de drie vragen).
 - Exit-ticket 1 (R, doel 1): regel opschrijven; veel goede voorbeelden; wat een verkeerde uitkomst kost. Veelgemaakte fouten: "is het slim, is het snel, is het goedkoop" (de leerling noemt eigenschappen van AI in plaats van de drie vragen) en de derde vraag vergeten.
 - Exit-ticket 2 (I, doel 2): de besluiten van vroeger waren al oneerlijk, en een andere kolom (zoals club) verraadt de groep. Veelgemaakte fouten: "het model is racistisch", "de computer discrimineert zelf" en "haal de kolom weg, dan is het opgelost".
 - Exit-ticket 3 (I, doel 3): bij grote gevolgen moet je een fout kunnen zien en herstellen; anders raken mensen de dupe zonder dat iemand verantwoordelijk is.

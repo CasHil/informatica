@@ -184,7 +184,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Noemt mee
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Het bestand [klikbaar.html](klikbaar.html) (Fietsklaar, vier schermen) en het script [padcheck.py](padcheck.py) (Python 3, geen extra pakketten), op de computers of op een gedeelde schijf. Test vooraf op een schoolcomputer of je het bestand met Kladblok of TextEdit kunt openen en opslaan.
 - Een computer per tweetal vanaf 0:25. Zonder computers: kaartjes (A6) en stiften.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

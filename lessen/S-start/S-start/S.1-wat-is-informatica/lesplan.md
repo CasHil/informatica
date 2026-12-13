@@ -71,7 +71,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 1. Slide 4 (4 minuten): vertel het raadsel en wijs de vier regels aan. Tweetallen scheuren een blaadje in vier stukjes met B, W, G en K, met een pen als rivier. "Schuif en tel je overtochten."
 2. Verklap niets. Wie vastzit, krijgt één vraag: "Mag de boer ook iets terug meenemen?"
-3. Slide 5 (4 minuten): één tweetal dicteert, jij klikt in de rivierdemo. Laat eerst bewust een fout toe ("eerst de wolf"), zodat de klas de melding ziet. Daarna de oplossing van 7 overtochten, en als er tijd is de tweede.
+3. Slide 5 (4 minuten): één tweetal dicteert, jij klikt in de rivierdemo. Laat eerst een fout toe ("eerst de wolf"), zodat de klas de melding ziet. Daarna de oplossing van 7 overtochten, en als er tijd is de tweede.
 4. Slide 6 (1 minuut): "Jullie vonden 7. Niemand vond 5. Bewijst dat dat 5 niet kan?" Laat twee leerlingen een idee noemen, maar geef nog geen antwoord; dat komt op slide 13.
 
 **Slides 8 en 9, 4 minuten.** B, W, G en K zijn de boer, de wolf, de geit en de kool, en de streep is de rivier. De boot teken je niet: die ligt waar de boer is. Zeg wat je weglaat: "De kleur van de boot telt niet, het weer telt niet. Alleen wie waar staat." Staat er aan een kant niemand, dan schrijf je een streepje.
@@ -97,24 +97,30 @@ Na klik 2 legt een leerling uit waarom drie van de vier overtochten niet veilig 
 
 ## Begeleide inoefening en controle van begrip
 
-Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het goed heeft; anders doe je wat in de laatste kolom staat, plus één opgave van dezelfde soort.
+Iedereen antwoordt tegelijk op het wisbordje. Ga pas verder als ongeveer 80% het goed heeft; anders doe je wat in de laatste kolom staat, plus één opgave van dezelfde soort. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Schrijf de toestand op nadat de boer alleen is teruggevaren | `BWK \| G` | 1 | Nog één samen: "de boer brengt de wolf weg" (`K \| BWG`) |
+| 1b | 8 | Hoort de kleur van de boot bij de toestand? (ja of nee) | Nee | 1 | Zeg: alleen wat voor de regels telt, staat in de toestand |
 | 2 | 9 | Welke toestand is niet veilig? | C (`WG \| BK`) | 1 | Twee toestanden op het bord (`GK \| BW`, `BGK \| W`), per rij bespreken |
 | 3 | 11 | Bij `K \| BWG`: welke overtocht terug is niet veilig? | A (boer alleen) | 2 | De drie overtochten op het bord uitschrijven |
+| 3b | 11 | De boer staat links. Is "alleen de wolf naar rechts" een overtocht? (ja of nee) | Nee | 1 | Terug naar de regel op slide 4: alleen de boer kan varen |
 | 4 | 12 | Hoeveel toestanden heeft jouw kaart? | 10 | 2 | De kaart op slide 13 samen nalopen, zelfstandig werken inkorten |
 | 5 | 13 | Kan het in minder dan 7 overtochten? | Nee | 2 | Laat wie "ja" zegt een kortere route aanwijzen op de kaart |
+| 5b | 13 | Is een tekening van de rivier met de boot een kaart van de puzzel? (ja of nee) | Nee | 2 | Wijs het verschil aan: de kaart toont alle veilige toestanden en overtochten |
 | 6 | 14 | Moet de computer de puzzel snappen om de vier stappen te volgen? | Nee | 3 | "Bij welke stap moet je nadenken?" Loop de stappen samen na |
 
 Wat de foute antwoorden betekenen:
 
 - Moment 1, `WK | BG`: schrijft de oude toestand op en voert de overtocht niet uit.
+- Moment 1b, ja: neemt details mee die voor de regels niet uitmaken.
 - Moment 2. D (`BWG | K`): ziet wolf en geit samen en vergeet dat de boer erbij staat. A (`WK | BG`): denkt dat de wolf de kool eet; terug naar de regels op slide 4.
 - Moment 3. D: kijkt alleen naar de kant waar de boer aankomt. Zeg: "Kijk naar de kant waar de boer wegging." B of C: denkt dat teruggaan niet mag.
+- Moment 3b, ja: vergeet dat de boer altijd moet meevaren.
 - Moment 4. 8 of 9: een tak vergeten, meestal de onderste. Meer dan 10: een toestand dubbel getekend, of een onveilige laten staan.
 - Moment 5, ja: denkt dat slimmer zoeken nog iets oplevert. De kaart laat alle mogelijkheden zien.
+- Moment 5b, ja: verwart een plaatje van één moment met een kaart van alle toestanden en overtochten.
 - Moment 6, ja: denkt dat een computer inzicht nodig heeft.
 
 **Slide 12, 6 minuten: werkblad opdracht 1.** Het begin van de kaart staat op het werkblad.
@@ -179,8 +185,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Schrijven
 
 ## Materiaal
 
-- Deck: `slides.md` (`npm run les -- S.1` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier om in vier stukjes te scheuren, briefjes voor het exit-ticket. Geen computers voor de leerlingen.
-- Slide 5 is interactief en hangt niet aan het kliknummer. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
-- Bron van de puzzel: het klassieke raadsel van de boer, de wolf, de geit en de kool. De kaart van toestanden is nagerekend met een eigen script (10 veilige toestanden, 2 kortste oplossingen van 7 overtochten).
+- Slide 5 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
+- Bron van de puzzel: het klassieke raadsel van de boer, de wolf, de geit en de kool (10 veilige toestanden, 2 kortste oplossingen van 7 overtochten).

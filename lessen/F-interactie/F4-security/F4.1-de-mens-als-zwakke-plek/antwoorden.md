@@ -73,10 +73,12 @@ Goed is: wat, wanneer, kanaal, wat je deed. Fout is: "iemand heeft mij proberen 
 
 | Moment | Goed |
 | --- | --- |
-| 1 (beloning) | B |
-| 2 (rector) | C |
-| 3 (Sam) | A |
-| 4 (bericht 7) | vertrouwdheid, angst en haast; eerste stap stop |
+| 1 (social engineering) | Nee (dat richt zich op de techniek, niet op de mens) |
+| 2 (beloning) | B |
+| 3 (controleren via een andere weg) | Nee (je gebruikt het bericht zelf; open zelf de app of bel een nummer dat je al had) |
+| 4 (rector) | C |
+| 5 (Sam) | A |
+| 6 (bericht 7) | vertrouwdheid, angst en haast; eerste stap stop |
 
 Exit-ticket (bericht: "Hoi, met de helpdesk. Je account is gehackt. Geef me nu je wachtwoord, dan herstel ik het."):
 

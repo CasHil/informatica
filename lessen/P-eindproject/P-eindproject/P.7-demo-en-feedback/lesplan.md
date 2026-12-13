@@ -220,7 +220,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - De paren groepen en wie in ronde 1 laat zien, op het bord.
 - De opdrachtkaart van elke groep (huiswerk van P.6). Controleer aan het begin of elke groep er een heeft; zo niet, schrijf hem tijdens slide 11 samen uit het criterium.
 - Per groep een computer met het product. Werkt het product niet, gebruik dan de gedeelde versie van mijlpaal 5.

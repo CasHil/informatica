@@ -18,9 +18,9 @@
 
 Aan het eind van de les kan de leerling:
 
-1. **voorspellen** wat er gebeurt als de tijdstap tien keer kleiner wordt: tien keer zoveel stappen en een ongeveer tien keer kleinere fout (toepassen). Je laat het zien bij controle 1 en exit-ticket vraag 1.
-2. een simulatie met twee toestanden (plaats en snelheid) twee tot vier rondes **narekenen**, met de waarden van het begin van de stap (toepassen). Je laat het zien bij controle 2, 3 en 5 en exit-ticket vraag 2.
-3. in een Python-lus de tijdstap **aanpassen** via het aantal stappen (toepassen). Je laat het zien bij controle 4 en exit-ticket vraag 3.
+1. **voorspellen** wat er gebeurt als de tijdstap tien keer kleiner wordt: tien keer zoveel stappen en een ongeveer tien keer kleinere fout (toepassen). Je laat het zien bij controle 3 en exit-ticket vraag 1.
+2. een simulatie met twee toestanden (plaats en snelheid) twee tot vier rondes **narekenen**, met de waarden van het begin van de stap (toepassen). Je laat het zien bij controle 5, 6 en 8 en exit-ticket vraag 2.
+3. in een Python-lus de tijdstap **aanpassen** via het aantal stappen (toepassen). Je laat het zien bij controle 7 en exit-ticket vraag 3.
 
 De doelen komen pas op slide 6: de klas ziet eerst zelf dat de tijdstap het antwoord verandert.
 
@@ -29,19 +29,19 @@ De doelen komen pas op slide 6: de klas ziet eerst zelf dat de tijdstap het antw
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over de modelregel van de thee | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 tot 5 | Regels van de bal, stappen van 1 en 0,5 s, de demo | Rekent in tweetallen, voorspelt |
+| 0:03 | Ontdekken | 3 tot 5 | Regels van de bal, stappen van 1 en 0,5 s, de demo | Rekent in tweetallen, voorspelt, controle 1 |
 | 0:13 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:14 | Uitleg: wat kost een kleinere stap | 7 en 8 | Rij voor rij voorspellen, controle 1 | Voorspelt, schrijft op |
-| 0:18 | Voordoen | 9 en 10 | Denkt hardop bij de lus, controle 2 | Zegt mee vanaf klik 6 |
-| 0:24 | Uitleg: de volgorde | 11 en 12 | Zegt de regel, controle 3 | Schrijft op |
-| 0:27 | Controle van begrip | 13 | De tijdstap aanpassen in code | Schrijft op |
-| 0:29 | Begeleide inoefening | 14 | Ik doe, wij doen, jij doet | Werkblad opdracht 1c, controle 5 |
+| 0:14 | Uitleg: wat kost een kleinere stap | 7 en 8 | Rij voor rij voorspellen, controle 2 en 3 | Voorspelt, schrijft op |
+| 0:18 | Voordoen | 9 en 10 | Denkt hardop bij de lus, controle 4 en 5 | Zegt mee vanaf klik 6 |
+| 0:24 | Uitleg: de volgorde | 11 en 12 | Zegt de regel, controle 6 | Schrijft op |
+| 0:27 | Controle van begrip | 13 | De tijdstap aanpassen in code (controle 7) | Schrijft op |
+| 0:29 | Begeleide inoefening | 14 | Ik doe, wij doen, jij doet | Werkblad opdracht 1c, controle 8 |
 | 0:34 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:45 | Afsluiting | 16 en 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 5 minuten, en de klas zegt vanaf klik 6 mee.
 
-> **Loopt de les uit?** Laat in de demo (slide 4) alleen 1, 2 en 10 stappen zien, sla slide 7 over (zeg de tien-keer-regel mondeling) en kort het zelfstandig werken in tot 7 minuten met alleen opdracht 2. Sla controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat in de demo (slide 4) alleen 1, 2 en 10 stappen zien, sla slide 7 over (zeg de tien-keer-regel mondeling) en kort het zelfstandig werken in tot 7 minuten met alleen opdracht 2. Sla controle 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -70,11 +70,11 @@ Heeft minder dan 80% het goed, reken de som dan eerst in drie stappen voor op he
 1. Slide 3: lees de regels voor. Tweetallen rekenen hoe ver de bal in 1 seconde valt, met stappen van 1 seconde en van 0,5 seconde (werkblad opdracht 1a). Verwacht: 0 meter en 2,45 meter. "0 meter? Dat kan niet!"
 2. Slide 4: klik 1 en 2 stappen; de klas zegt wat ze zelf hadden. Laat 10 stappen voorspellen op het wisbordje (4,41), dan 100 stappen (4,85).
 3. Vraag: "Wat valt je op?" Hoe kleiner de stap, hoe dichter bij de gele lijn van 4,9. "Komen we er ooit precies op?" Nee; je kiest een stap die goed genoeg is.
-4. Slide 5 geeft het woord tijdstap.
+4. Slide 5 geeft het woord tijdstap. Vraag op het wisbordje: "Een simulatie van 1 minuut draait in 60 rondes. Is 60 de tijdstap, ja of nee?" (controle 1).
 
 Helpende vragen: "Waarom valt de bal in de eerste stap niets?" (de snelheid is nog 0) en "Wat verandert er als je de stap halveert?"
 
-**Slide 7, 2 minuten.** Laat rij voor rij voorspellen: 10, 100, 1000 stappen. Zeg: "Dit is de verdubbelproef van B1.7, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk."
+**Slide 7, 2 minuten.** Laat rij voor rij voorspellen: 10, 100, 1000 stappen. Zeg: "Dit is de verdubbelproef van B1.7, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk." Vraag op het wisbordje: "Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?" (controle 2).
 
 **Slide 11, 2 minuten.** De regel in één zin: "In één stap reken je met de waarden van het begin van de stap. Daarom eerst de plaats, dan de snelheid." Slide 12 laat zien wat er gebeurt als je de regels omdraait.
 
@@ -97,7 +97,7 @@ Helpende vragen: "Waarom valt de bal in de eerste stap niets?" (de snelheid is n
 | 11 | 8 | "Dan de nieuwe snelheid: 4,9 plus 4,9 is 9,8." |
 | 12 | 9 | "Gevallen na 1 seconde: 2,45 meter. Dat zagen we ook in de demo." |
 
-Vraag bij klik 7: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude. Haakt iemand af, laat dan de tabel van slide 3 zien en ga een klik terug.
+Vraag bij klik 7: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude. Vraag na klik 5 op het wisbordje: "Is `g` een toestand van dit model, ja of nee?" (controle 4). Haakt iemand af, laat dan de tabel van slide 3 zien en ga een klik terug.
 
 Zeg bij klik 3 ook waarom je `1 / stappen` uitrekent en niet steeds 0,1 bij de tijd optelt: kommagetallen zijn een benadering (C4.3), en dan stopt de lus soms een ronde te laat.
 
@@ -107,29 +107,35 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Tijdstap 100 keer kleiner: hoeveel stappen? | A (100 keer zoveel) | 1 | Slide 7: leg 10 en 100 stappen naast elkaar |
-| 2 | 10 | Na ronde 2: plaats en snelheid? | B (2,45 en 9,8) | 2 | Slide 9, klik 6 tot 11, met twee vakjes hardop |
-| 3 | 12 | Regels omgedraaid, `stappen = 1`: wat print het? | C (9.8) | 2 | Samen doorrekenen met de vakjes plaats en snelheid |
-| 4 | 13 | Welke regel verander je voor stappen van 0,001 s? | D (`stappen = 1000`) | 3 | Slide 9, klik 2 en 3: waar komt de tijdstap vandaan? |
-| 5 | 14 | Maan, 4 stappen: plaats na stap 3? | 0,3 | 2 | Stap 3 samen in een tabel: stap, plaats, snelheid |
+| 1 | 5 | Een simulatie van 1 minuut draait in 60 rondes. Is 60 de tijdstap, ja of nee? | Nee | 1 | Zeg: 60 is het aantal stappen, de tijdstap is 1 seconde |
+| 2 | 7 | Een weermodel voorspelt 18 graden, de meting is 20 graden. Is 20 graden de fout, ja of nee? | Nee | 1 | Reken het verschil uit: 20 min 18 is 2 graden, dát is de fout |
+| 3 | 8 | Tijdstap 100 keer kleiner: hoeveel stappen? | A (100 keer zoveel) | 1 | Slide 7: leg 10 en 100 stappen naast elkaar |
+| 4 | 9 | Is `g = 9.8` een toestand van dit model, ja of nee? | Nee | 2 | Wijs op slide 9 aan welke twee getallen elke ronde veranderen |
+| 5 | 10 | Na ronde 2: plaats en snelheid? | B (2,45 en 9,8) | 2 | Slide 9, klik 6 tot 11, met twee vakjes hardop |
+| 6 | 12 | Regels omgedraaid, `stappen = 1`: wat print het? | C (9.8) | 2 | Samen doorrekenen met de vakjes plaats en snelheid |
+| 7 | 13 | Welke regel verander je voor stappen van 0,001 s? | D (`stappen = 1000`) | 3 | Slide 9, klik 2 en 3: waar komt de tijdstap vandaan? |
+| 8 | 14 | Maan, 4 stappen: plaats na stap 3? | 0,3 | 2 | Stap 3 samen in een tabel: stap, plaats, snelheid |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (10 keer): de leerling denkt aan de fout, niet aan het aantal stappen. C (2 keer): verdubbelen in plaats van vermenigvuldigen. D (100 erbij): optellen in plaats van vermenigvuldigen.
-- Moment 2, A (0 en 4,9): de waarden na ronde 1. C (4,9 en 9,8): de plaats met de nieuwe snelheid gerekend. D (2,45 en 4,9): de snelheid van ronde 1.
-- Moment 3, A (0): de leerling rekent met het gewone programma. B (4.9): het gemiddelde, maar de computer middelt niet. D (19.6): de snelheid twee keer geteld.
-- Moment 4, A (`dt = 0.001`): de lus draait dan nog steeds 10 keer. B: de zwaartekracht verandert. C: `range` wil een geheel getal en geeft een `TypeError`.
-- Moment 5, 0,4 of 0,6: de nieuwe snelheid voor de plaats gebruikt. 1,2: de snelheid in plaats van de plaats.
+- Moment 1, ja: de leerling haalt het aantal stappen en de grootte van één stap door elkaar.
+- Moment 2, ja: de leerling noemt de echte meting de fout, niet het verschil tussen model en meting.
+- Moment 3, B (10 keer): de leerling denkt aan de fout, niet aan het aantal stappen. C (2 keer): verdubbelen in plaats van vermenigvuldigen. D (100 erbij): optellen in plaats van vermenigvuldigen.
+- Moment 4, ja: de leerling haalt een vaste instelling (`g`) en een toestand die elke ronde verandert door elkaar.
+- Moment 5, A (0 en 4,9): de waarden na ronde 1. C (4,9 en 9,8): de plaats met de nieuwe snelheid gerekend. D (2,45 en 4,9): de snelheid van ronde 1.
+- Moment 6, A (0): de leerling rekent met het gewone programma. B (4.9): het gemiddelde, maar de computer middelt niet. D (19.6): de snelheid twee keer geteld.
+- Moment 7, A (`dt = 0.001`): de lus draait dan nog steeds 10 keer. B: de zwaartekracht verandert. C: `range` wil een geheel getal en geeft een `TypeError`.
+- Moment 8, 0,4 of 0,6: de nieuwe snelheid voor de plaats gebruikt. 1,2: de snelheid in plaats van de plaats.
 
 **Slide 14, 5 minuten: werkblad opdracht 1c.** Een bal op de maan: `g = 1.6`, 4 stappen van 0,25 seconde. De snelheid wordt elke stap 0,4 groter.
 
 - Stap 1 doe jij: "Plaats: oude snelheid 0 keer 0,25 is 0. Dan de snelheid: 0 plus 0,4."
 - Stap 2 in tweetallen: plaats 0 plus 0,4 keer 0,25 is 0,1. Snelheid 0,8.
-- Stap 3 alleen, op het wisbordje: moment 5. Plaats 0,1 plus 0,8 keer 0,25 is 0,3.
+- Stap 3 alleen, op het wisbordje: moment 8. Plaats 0,1 plus 0,8 keer 0,25 is 0,3.
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 5 goed ging; doe anders eerst stap 4 van opdracht 1c klassikaal. Alles in de les gaat op papier met een rekenmachine.
+**Slide 15, 11 minuten.** Begin pas als moment 8 goed ging; doe anders eerst stap 4 van opdracht 1c klassikaal. Alles in de les gaat op papier met een rekenmachine.
 
 De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 6.
 
@@ -179,14 +185,14 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,4 … %, 0,8 … % (de snelheid), 1,2 
 | De computer rekent precies | Verbaasd over 0 meter (slide 3) | Laat voorspellen voor je de uitkomst toont | De uitkomst hangt af van de tijdstap | hypothese |
 | Een kleinere stap is altijd beter | Kiest een miljoen stappen "voor de zekerheid" | Noem op slide 7 de kosten | Goed genoeg is een keuze | hypothese |
 | Een kleinere stap maakt de fout nul | Verwacht precies 4,9 (slide 4) | Vraag: "Klopt het ooit precies?" | De fout wordt kleiner, niet nul | hypothese |
-| De volgorde in de lus maakt niet uit | Moment 2, C; moment 3, A | Vraag bij klik 7: "De oude of de nieuwe snelheid?" | Slide 12: omgedraaid geeft 9,8 in plaats van 0 | hypothese |
-| Alleen `dt` aanpassen | Moment 4, A | Slide 9, klik 2 en 3: de tijdstap volgt uit het aantal stappen | Het aantal stappen bepaalt hoe vaak de lus draait | hypothese |
+| De volgorde in de lus maakt niet uit | Moment 5, C; moment 6, A | Vraag bij klik 7: "De oude of de nieuwe snelheid?" | Slide 12: omgedraaid geeft 9,8 in plaats van 0 | hypothese |
+| Alleen `dt` aanpassen | Moment 7, A | Slide 9, klik 2 en 3: de tijdstap volgt uit het aantal stappen | Het aantal stappen bepaalt hoe vaak de lus draait | hypothese |
 | Tijd optellen met `tijd + 0.1` is veilig | Schrijft `while tijd < 1` | Zeg bij slide 9 waarom `1 / stappen` | Tel stappen; een kommagetal is een benadering (C4.3) | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per leerling.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6; mag thuis. De uitvoer is nagerekend met Python 3.13. Slide 13, antwoord C, noemt `TypeError: 'float' object cannot be interpreted as an integer` (Python 3.11 en nieuwer; oudere versies geven vrijwel dezelfde tekst).
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6; mag thuis. Slide 13, antwoord C, noemt `TypeError: 'float' object cannot be interpreted as an integer` (Python 3.11 en nieuwer; oudere versies geven vrijwel dezelfde tekst).
 - De valversnelling is ongeveer 9,81 m/s² op aarde en 1,62 m/s² op de maan; de les rekent met 9,8 en 1,6, als gegeven.
 - Slide 4 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

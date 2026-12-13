@@ -98,7 +98,7 @@ Helpende vragen: "Waarom mag 139 niet?" en "Welke lengte is het lastigst voor he
 | 6 | "Wat is de vraag? Is 120 groter dan of gelijk aan 140?" |
 | 7 | "False. Python slaat het hele blok over en gaat verder bij regel 5." |
 
-Laat voor klik 3 en 7 voorspellen: links of rechts in het diagram? Vraag na klik 7: "Hoe weet Python waar het blok ophoudt?" (aan de inspringing).
+Laat voor klik 3 en 7 voorspellen: links of rechts in het diagram? Vraag na klik 7: "Hoe weet Python waar het blok ophoudt?" (aan de inspringing). Sluit af met moment 3 op het wisbordje: "Is `print("Stap maar in!")` de voorwaarde, ja of nee?" (nee: de voorwaarde is `lengte >= 140` achter `if`; de `print` hoort bij het blok eronder).
 
 **Slide 12, 4 minuten.** Hetzelfde poortje met `else`. Wijs aan: `else` staat recht onder `if`, heeft geen voorwaarde en wel een dubbele punt. Vanaf klik 2 zegt de klas de drie vragen mee.
 
@@ -121,29 +121,31 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | `150 >= 140`, `120 >= 140`, `140 > 140`, `7 != 5` | True, False, False, True | 1 | `140 >= 140` en `140 > 140` onder elkaar op het bord |
 | 2 | 9 | In `leeftijd` zit 15. Wat is `leeftijd == 16`? | D (`False`) | 1 | Op het bord: wat is `punten == 10`, en wat zit er daarna in `punten`? |
-| 3 | 11 | Je typt 120, regel 4 springt niet in | B (twee regels) | 2 | Terug naar slide 10, klik 5 tot 7 |
-| 4 | 13 | Je typt 50, de voorwaarde is `punten > 50` | B (verloren en klaar) | 1 en 2 | Teken het diagram van slide 12 voor dit programma |
-| 5 | 14 | Opdracht 1c bij invoer 10 | `Level omhoog!` en `Je hebt 0 punten` | 2 | 1c samen op het bord |
+| 3 | 10 | Is `print("Stap maar in!")` de voorwaarde, ja of nee? | Nee | 2 | Wijs op slide 10 aan: `lengte >= 140` is de voorwaarde, de ingesprongen regels zijn het blok |
+| 4 | 11 | Je typt 120, regel 4 springt niet in | B (twee regels) | 2 | Terug naar slide 10, klik 5 tot 7 |
+| 5 | 13 | Je typt 50, de voorwaarde is `punten > 50` | B (verloren en klaar) | 1 en 2 | Teken het diagram van slide 12 voor dit programma |
+| 6 | 14 | Opdracht 1c bij invoer 10 | `Level omhoog!` en `Je hebt 0 punten` | 2 | 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, rij 3 True: `>` gelezen als `>=`. Rij 4 False: `!=` gelezen als "is gelijk aan".
 - Moment 2, B (`16`): `==` gelezen als `=`. A (`15`): de leerling denkt dat een vergelijking de waarde teruggeeft. C (`True`): niet in het vakje gekeken.
-- Moment 3, A: de leerling leest wat het programma bedoelt, niet wat er staat. C: de `if` slaat volgens hem niets over. D: bij False stopt het programma.
-- Moment 4, A: `>` gelezen als `>=`. C: beide blokken draaien. D: regel 6 hoort volgens hem bij de `else`.
-- Moment 5, `Je hebt 10 punten`: `>=` gelezen als `>`, of regel 4 overgeslagen. Alleen `Level omhoog!`: regel 5 hoort volgens hem bij de `if`.
+- Moment 3, ja: de leerling verwart de voorwaarde achter `if` met het blok dat eronder draait.
+- Moment 4, A: de leerling leest wat het programma bedoelt, niet wat er staat. C: de `if` slaat volgens hem niets over. D: bij False stopt het programma.
+- Moment 5, A: `>` gelezen als `>=`. C: beide blokken draaien. D: regel 6 hoort volgens hem bij de `else`.
+- Moment 6, `Je hebt 10 punten`: `>=` gelezen als `>`, of regel 4 overgeslagen. Alleen `Level omhoog!`: regel 5 hoort volgens hem bij de `if`.
 
 **Slide 14, 6 minuten: werkblad opdracht 1.**
 
 1. Rij a (invoer 8) vul je in op het bord; de klas zegt voor. Reken de voorwaarde in twee stappen uit: "8 % 2 is 0. Dan staat er 0 == 0. Dat is True."
-2. Rij b (invoer 7) in tweetallen: de een zegt welke regels draaien, de ander schrijft.
-3. 1c alleen. Daarna de uitvoer bij invoer 10 op het wisbordje (moment 5).
+2. Rij b (invoer 7) in tweetallen: de een zegt welke regels draaien, de ander schrijft. Vraag bij wie twijfelt: "Wat is `7 % 2`?"
+3. 1c alleen. Daarna de uitvoer bij invoer 10 op het wisbordje (moment 6).
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je 1c klassikaal en maakt iedereen alleen opdracht 3.
+**Slide 15, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je 1c klassikaal en maakt iedereen alleen opdracht 3.
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 4 of 5 lastig vond, begint met 3. Opdracht 2 is op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6 (ongeveer 20 minuten), vwo doet 5d, 5e en 6 (ongeveer 15 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 op papier en vult de tabel met de hand in.
+De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6 (ongeveer 20 minuten), vwo doet 5d, 5e en 6 (ongeveer 15 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 op papier en vult de tabel met de hand in.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -154,7 +156,7 @@ De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie momen
 | 6 | synthese | Korting vanaf 50 euro | huiswerk | huiswerk |
 | 7 | synthese | Het grootste van twee getallen | extra | extra |
 
-Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 4 of 5 fout had, begint met jou aan opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1: welke regel, welk woord? Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien:
+Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 5 of 6 fout had, begint met jou aan opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1: welke regel, welk woord? Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien:
 
 - de dubbele punt vergeten (`SyntaxError: expected ':'`);
 - `=` waar `==` moet (Python vraagt zelf of je `==` bedoelde);
@@ -167,7 +169,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 4 of 5 fout had, be
 
 1. True of False: `7 != 7` en `5 <= 5`? (doel 1, False en True)
 2. Je typt 12. Wat print het programma? (doel 2, `klein` en `klaar`)
-3. Schrijf zelf: onder 0 graden "Het vriest", anders "Geen vorst". (doel 3, zie de [antwoorden](antwoorden.md))
+3. Schrijf zelf: onder 0 graden "Het vriest", anders "Geen vorst". (doel 3, bijvoorbeeld `if temperatuur < 0:` met `print("Het vriest")` en `else:` met `print("Geen vorst")`, met inspringing)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %, `7 != 7` True … %. Vraag 2 goed … %, `groot` … %. Vraag 3 werkt … %, dubbele punt of inspringing vergeten … %. Heeft minder dan 80% vraag 2 goed, teken dan het diagram van slide 12 bij de ophaalvraag van D1.6.
@@ -192,10 +194,10 @@ Na de les: vraag 1 goed … %, `7 != 7` True … %. Vraag 2 goed … %, `groot` 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | `=` en `==` zijn hetzelfde | B bij moment 2; typt `if x = 5:` | Zeg op slide 8: één teken bewaart, twee vragen | Slide 8 | hypothese |
-| `>` telt de grens mee | Rij 3 bij moment 1; A bij moment 4 | Het poortje met 140 vóór de uitleg | 140 mag alleen erin als er `>=` staat | hypothese |
-| Wat bij de `if` hoort, zie je aan de betekenis | A bij moment 3 | Wijs op slide 10 de inspringing aan vóór de eerste klik | Slide 11: Python kijkt alleen naar de inspringing | hypothese |
-| Bij False stopt het programma | D bij moment 3 | Laat op slide 10 links of rechts voorspellen | Slide 10, klik 7: Python gaat verder bij regel 5 | hypothese |
-| Na het if-blok draait ook het else-blok | C bij moment 4 | Zeg op slide 12: "er draait altijd precies één" | Slide 12 | hypothese |
+| `>` telt de grens mee | Rij 3 bij moment 1; A bij moment 5 | Het poortje met 140 vóór de uitleg | 140 mag alleen erin als er `>=` staat | hypothese |
+| Wat bij de `if` hoort, zie je aan de betekenis | A bij moment 4 | Wijs op slide 10 de inspringing aan vóór de eerste klik | Slide 11: Python kijkt alleen naar de inspringing | hypothese |
+| Bij False stopt het programma | D bij moment 4 | Laat op slide 10 links of rechts voorspellen | Slide 10, klik 7: Python gaat verder bij regel 5 | hypothese |
+| Na het if-blok draait ook het else-blok | C bij moment 5 | Zeg op slide 12: "er draait altijd precies één" | Slide 12 | hypothese |
 | `else` heeft een voorwaarde nodig | Schrijft `else lengte < 140:` | Wijs op slide 12 `else` zonder voorwaarde aan | `else` betekent "in alle andere gevallen" | hypothese |
 | Een vergelijking verandert het vakje | Denkt dat `leeftijd == 16` de leeftijd op 16 zet | Slide 9: "na de vergelijking verandert er niets" | Moment 2, de vervolgvraag | hypothese |
 | `True` is tekst | Schrijft `"True"` of `true` | Laat True op slide 7 met hoofdletter en zonder aanhalingstekens zien | True en False zijn eigen waarden | hypothese |
@@ -203,7 +205,7 @@ Na de les: vraag 1 goed … %, `7 != 7` True … %. Vraag 2 goed … %, `groot` 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer voor opdracht 3, 6 en 7.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer. Python 3.9 en ouder zegt bij een vergeten dubbele punt en bij `=` in een voorwaarde alleen `SyntaxError: invalid syntax`, en bij de inspringing `IndentationError: expected an indented block` zonder het regelnummer van de `else`. De TypeError van opdracht 5b is in alle versies gelijk.

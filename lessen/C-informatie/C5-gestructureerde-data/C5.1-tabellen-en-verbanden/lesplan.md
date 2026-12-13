@@ -87,7 +87,7 @@ Op slide 9 zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is
 | 2 | "Ik zoek leerling_id 1 op in de tabel leerlingen, in de kolom met de primaire sleutel. Daar staat het één keer: Sam." |
 | 3 | "Hetzelfde voor vak_id 1 in vakken: Wiskunde. Het cijfer is van Sam, voor Wiskunde." |
 
-Zeg daarna de regel, en laat de klas hem één keer meezeggen: "Nummer pakken, het nummer zoeken in de primaire sleutel van de andere tabel, de rij lezen." Pas hier noem je het woord verwijzing. Haakt iemand af, doe dan cijfer 17 voor met de klas als koor.
+Zeg daarna de regel, en laat de klas hem één keer meezeggen: "Nummer pakken, het nummer zoeken in de primaire sleutel van de andere tabel, de rij lezen." Pas hier noem je het woord verwijzing. Sluit af met moment 3 op het wisbordje: "Is `cijfer_id` in de tabel `cijfers` een verwijzing naar een andere tabel, ja of nee?" (Nee: `cijfer_id` is de primaire sleutel van `cijfers`; `leerling_id` en `vak_id` zijn de verwijzingen.) Haakt iemand af, doe dan cijfer 17 voor met de klas als koor.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -97,23 +97,25 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | leerlingen heeft 8 rijen en 4 kolommen: hoeveel waarden? | D (32) | 1 | Teken een rooster van 2 bij 3 op het bord |
 | 2 | 12 | Waarom is leerling_id in cijfers geen primaire sleutel? | A (Sam heeft meer cijfers) | 1 | Slide 11, klik 2 en 3: welke waarden zijn dubbel? |
-| 3 | 14 | Cijfer 17: leerling_id 7, vak_id 2. Wie en welk vak? | C (Ravi, Engels) | 3 | Slide 13 opnieuw met cijfer 17 |
-| 4 | 15 | Cijfer 24: wie en welk vak? | Ravi, Informatica | 3 | Zoek samen cijfer 6 op |
+| 3 | 13 | Is `cijfer_id` in `cijfers` een verwijzing, ja of nee? | Nee | 3 | Wijs de drie kolommen van `cijfers` aan: één primaire sleutel, twee verwijzingen |
+| 4 | 14 | Cijfer 17: leerling_id 7, vak_id 2. Wie en welk vak? | C (Ravi, Engels) | 3 | Slide 13 opnieuw met cijfer 17 |
+| 5 | 15 | Cijfer 24: wie en welk vak? | Ravi, Informatica | 3 | Zoek samen cijfer 6 op |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of B: het aantal rijen of kolommen genoemd. C (12): opgeteld in plaats van vermenigvuldigd.
 - Moment 2, B: denkt dat elk getal een sleutel kan zijn. C: zoekt een naam. D: vraag wat "sleutel" betekent.
-- Moment 3, A of D: de verkeerde rij in vakken. B (Noor): het vak_id opgezocht in leerlingen.
-- Moment 4, Ravi en Engels: bij cijfer 17 gekeken. Een andere naam: de verkeerde rij in cijfers.
+- Moment 3, ja: de leerling ziet elk id-nummer als een verwijzing. Vraag: "Naar welke andere tabel zou `cijfer_id` wijzen?"
+- Moment 4, A of D: de verkeerde rij in vakken. B (Noor): het vak_id opgezocht in leerlingen.
+- Moment 5, Ravi en Engels: bij cijfer 17 gekeken. Een andere naam: de verkeerde rij in cijfers.
 
 Doel 2 controleer je in werkblad opdracht 1c en in het exit-ticket, want de redenering heeft een zin nodig.
 
-**Slide 15, 5 minuten: werkblad opdracht 2.** Cijfer 1 staat al ingevuld. Cijfer 11 doe je samen: de klas zegt de drie stappen, jij klikt. Cijfer 24 doet iedereen alleen, daarna moment 4 op het wisbordje.
+**Slide 15, 5 minuten: werkblad opdracht 2.** Cijfer 1 staat al ingevuld. Cijfer 11 doe je samen: de klas zegt de drie stappen, jij klikt. Vraag wie twijfelt: "Welk nummer pak je eerst, en in welke tabel zoek je dat op?" Cijfer 24 doet iedereen alleen, daarna moment 5 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten, op papier.** Begin pas als moment 3 en 4 goed gingen. Anders doe je eerst cijfer 6 en 13 klassikaal.
+**Slide 16, 12 minuten, op papier.** Begin pas als moment 4 en 5 goed gingen. Anders doe je eerst cijfer 6 en 13 klassikaal.
 
 De slide zegt het al: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 3, 4a tot en met 4c, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 (computer nodig). Wat niet af is, is huiswerk.
 
@@ -126,7 +128,7 @@ De slide zegt het al: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 3,
 | 5 | Wat gaat er mis? | overslaan | a en b in de les, c huiswerk |
 | 6 | Opzoeken met Python | extra | extra |
 
-Wie bij moment 3 of 4 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag "Hoe controleer je dat de nummers kloppen?" of "Wat is je volgende stap?".
+Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag "Hoe controleer je dat de nummers kloppen?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -159,15 +161,15 @@ Na de les: per vraag goed … %. Heeft minder dan 80% vraag 3 goed, laat de klas
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een primaire sleutel is een naam | Kiest voornaam of titel | Laat bij slide 11 voorspellen: wat als er een tweede Sam komt? | Slide 11, klik 3 | hypothese |
-| Een verwijzing is hetzelfde als een primaire sleutel | Moment 2, B | Vraag bij slide 13 steeds "in welke tabel?" | leerling_id komt in cijfers vaker voor, in leerlingen één keer | hypothese |
+| Een verwijzing is hetzelfde als een primaire sleutel | Moment 2, B; moment 3, ja | Vraag bij slide 13 steeds "in welke tabel?" | leerling_id komt in cijfers vaker voor, in leerlingen één keer | hypothese |
 | Het cijfer_id opzoeken in leerlingen | Fout bij opdracht 2, cijfer 24 | De drie stappen hardop op slide 13 | "Welk nummer in de rij wijst naar leerlingen?" | hypothese |
 | Alles in één lijst is makkelijker | Zegt het bij de ontdekking | Laat eerst zelf regels tellen | Slide 5: 14 aanpassingen tegen 2 | hypothese |
 | Een rij waar niets naar verwijst, mag niet | Vraagt of Fenna een fout is | Opdracht 3c | Fenna heeft nog geen cijfers, dat mag | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. In de les is geen computer nodig.
-- Voor opdracht 6: `schooldb.sql` (de schooldatabase in SQLite: `leerlingen` 8 rijen, `vakken` 4 rijen, `cijfers` 24 rijen) en `schooldata.py` (leest een tabel als lijst van dictionaries), allebei in deze map. Er staan geen echte leerlingen in.
+- Voor opdracht 6: `schooldb.sql` (de schooldatabase in SQLite: `leerlingen` 8 rijen, `vakken` 4 rijen, `cijfers` 24 rijen) en `schooldata.py` (leest een tabel als lijst van dictionaries), allebei bij de bestanden van deze les. Er staan geen echte leerlingen in.
 - Op de slides staat een deel van de cijfertabel (8 van de 24 rijen); de hele tabel staat op het werkblad.
 - Wie later met een programma in de browser wil werken: sqliteonline.com of de gratis app DB Browser for SQLite (bron: DB Browser for SQLite (sqlitebrowser.org); SQLite Online (sqliteonline.com), https://sqlitebrowser.org/, geraadpleegd 2026-12-08). Controleer vooraf of ze op de schoolcomputers werken; niets in deze les hangt ervan af.

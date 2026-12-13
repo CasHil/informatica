@@ -88,7 +88,7 @@ clicks: 3
 
 <!--
 DOELEN (0:10 tot 0:12). Waarom dit ertoe doet: wie alleen "het werkt" zegt, geeft anderen een mooier beeld dan de werkelijkheid. Beoordelen is het deel van het vak waar je het verschil maakt.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien. Doel 1 controleer ik bij controle 1 en mijlpaal 1, doel 2 bij controle 2 en het exit-ticket, doel 3 bij het planblad en het exit-ticket.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Doel 1 controleer ik bij controle 1 en 2 en mijlpaal 1, doel 2 bij controle 3 en het exit-ticket, doel 3 bij het planblad en het exit-ticket.
 -->
 
 ---
@@ -161,6 +161,7 @@ Klik 1: "Kan ik de regel opschrijven? Nee, een woord als 'training' hoort bij sp
 Klik 2: "Ik schrijf zelf twintig berichten en haal er twintig van een ander tweetal bij voor de test. Mijn berichten zijn allemaal van mij: een zwak punt, dat moet in het verslag."
 Klik 3: "Ik test op mijn eigen berichten (trainingsdata) en op die van het andere tweetal (testdata). Ik verwacht dat de tweede score lager is. Bij elke fout kijk ik welke woorden het model verleidden."
 Klik 4: "Als het model niet zeker is, zegt het weet ik niet en kijkt een mens. En ik noem wie het model benadeelt: berichten met veel typefouten of in een andere taal."
+CONTROLE 2 (wisbordje): "Het model geeft zekerheid 0,55. Geeft de toepassing een vast antwoord, of zegt hij 'weet ik niet zeker'?" (Antwoord: weet ik niet zeker, zodat een mens kijkt; wie een vast antwoord kiest, ziet twijfel als een mislukking.)
 -->
 
 ---
@@ -175,7 +176,7 @@ Klik 4: "Als het model niet zeker is, zegt het weet ik niet en kijkt een mens. E
 | Proces en uitleg | 15 |
 
 <!--
-UITLEG stap 3 (0:22 tot 0:25). Het beoordelingsmodel staat op het werkblad en in mijn antwoorden: acht onderdelen met vier niveaus, 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Deze vier groepen zijn de samenvatting: 100 punten.
+UITLEG stap 3 (0:22 tot 0:25). De eisen staan op het werkblad; de beoordeling werkt met acht onderdelen op vier niveaus, 0 tot en met 3. Niveau 2 is wat ik van iedereen verwacht. Deze vier groepen zijn de samenvatting: 100 punten.
 Ik zeg: "De helft van de punten gaat niet over of het werkt. Het gaat over wat je weet over wat het niet kan." Hoe zwaar de opdracht meetelt voor het schoolexamen, staat in het PTA.
 Proces en uitleg zijn individueel: ik stel ieder een paar vragen over de eigen code.
 -->
@@ -189,7 +190,7 @@ clicks: 1
 <Keuze :opties="['De score per groep apart', 'Niets, een computer is neutraal', 'De totaalscore', 'Het aantal rondes']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27). Iedereen houdt het wisbordje tegelijk omhoog. Goed: A.
+CONTROLE 3 (0:25 tot 0:27). Iedereen houdt het wisbordje tegelijk omhoog. Goed: A.
 Wie B kiest, vergeet dat een model de data van mensen overneemt (I2.6). Wie C kiest, vergeet dat een totaalscore een groep kan verbergen die slecht scoort. Wie D kiest, kiest iets wat niets zegt over eerlijkheid.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 3 en 4: wie benadeelt het model?
 -->
@@ -206,7 +207,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 3 en 4: wie be
 <Timer :minuten="6" />
 
 <!--
-BEGELEIDE INOEFENING (0:27 tot 0:33). Planblad op het werkblad. Ik loop rond en teken mijlpaal 1 af: (1) de drie vragen, met als antwoord model of mens met hulp, geen regels; (2) een plan om andermans data voor de test te krijgen; (3) een grens; (4) een planning die in de uren past.
+BEGELEIDE INOEFENING (0:27 tot 0:33). Eerst doen we één voorbeeld voor route A (twee letters herkennen) samen op wisbordjes: waar komen de testdata vandaan, en wanneer zegt het programma "weet ik niet zeker"? Ik help met een vraag ("Van wie krijg je tekeningen die het model nog niet zag?"), niet met het antwoord. Daarna vult elk tweetal het planblad op het werkblad in. Ik loop rond en teken mijlpaal 1 af: (1) de drie vragen, met als antwoord model of mens met hulp, geen regels; (2) een plan om andermans data voor de test te krijgen; (3) een grens; (4) een planning die in de uren past.
 Een tweetal dat nog niet kan kiezen, wijs ik op de twee voorbeelden op het bord (route A en B). Is een plan nog niet goed, dan zeg ik wat ontbreekt en kom ik terug.
 -->
 
@@ -222,7 +223,7 @@ Een tweetal dat nog niet kan kiezen, wijs ik op de twee voorbeelden op het bord 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:44). Begin pas als controle 2 goed ging. Ik zeg de zes punten: wat (data maken, de bestanden uit de map materiaal openen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af komt, is thuiswerk) en klaar (train je model). Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
+ZELFSTANDIG WERKEN (0:33 tot 0:44). Begin pas als controle 3 goed ging. Ik zeg de zes punten: wat (data maken, de bestanden uit de map materiaal openen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af komt, is thuiswerk) en klaar (train je model). Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
 Wat niet af komt, is thuiswerk: havo ongeveer drie uur, vwo ongeveer vier uur (zie lesplan). Ik maak bij het planblad meteen een afspraak over de inlevermomenten.
 -->
 

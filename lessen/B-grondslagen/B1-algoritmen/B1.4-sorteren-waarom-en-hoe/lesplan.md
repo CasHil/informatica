@@ -131,6 +131,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | `5 2 8 1 9 3`: de rij na ronde 1? | C (1 2 8 5 9 3) | 2 | Terug naar slide 6, klik 1 tot en met 7 |
+| 1b | 7 | Hoort plek 1 (de 2) na ronde 1 al bij het gesorteerde deel? (ja of nee) | Nee | 2 | Wijs op de grenslijn van slide 6: na ronde 1 ligt alleen plek 0 vast |
 | 2 | 8 | Hoeveel rondes voor acht kaarten? | B (7) | 2 | Slide 6, klik 14 tot en met 16 |
 | 3 | 9 | Opdracht 1: de rij na ronde 3 | 8 12 16 41 27 33 | 2 | Maak opdracht 1 samen af op het bord |
 | 4 | 12 | Welke regels wisselen twee kaarten? | D (regel 4 tot en met 6) | 3 | De wisselpuzzel van D1.2 op het bord |
@@ -139,6 +140,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, A: de leerling schuift op in plaats van te wisselen. B: de eerste twee buren geruild. D: alles in één keer gesorteerd.
+- Moment 1b, ja: de leerling denkt dat een kaart die toevallig goed lijkt al bij het gesorteerde deel hoort.
 - Moment 2, A (8): de laatste kaart met zichzelf vergeleken. C (4): gedacht aan halveren. D (28): vergelijkingen geteld in plaats van rondes.
 - Moment 3, `8 12 33 41 27 16`: een ronde te weinig. `8 12 16 27 33 41`: in het hoofd doorgesorteerd. Een kaart weg of dubbel: overschreven in plaats van gewisseld.
 - Moment 4, A: de lus over de rondes. B: het zoeken van de kleinste. C: maar één van de drie regels; zonder regel 4 en 6 ben je een kaart kwijt.
@@ -147,7 +149,7 @@ Wat een fout antwoord betekent:
 **Slide 9, 5 minuten: werkblad opdracht 1.** Sorteer `41 16 33 8 27 12`.
 
 - Ronde 1 doe jij op het bord; de klas zegt voor. 8 op plek 3, wissel met plek 0.
-- Ronde 2 in tweetallen.
+- Ronde 2 in tweetallen. Help wie twijfelt met een vraag: "Waar begint het ongesorteerde deel nu?"
 - Ronde 3 tot en met 5 alleen. Daarna de rij na ronde 3 op het wisbordje (moment 3).
 
 ## Zelfstandig werken
@@ -207,7 +209,7 @@ Doel 3 zag je bij moment 4. Na de les: vraag 1 goed … %, `1 6 4 7 3` … %, `1
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal acht kaartjes: 61, 18, 4, 37, 12, 29, 85 en 50. Ze staan onderaan het werkblad; knip ze vooraf uit, want knippen in de les kost te veel tijd.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Geen computers in de les. Opdracht 4 (vwo) is huiswerk op de computer, met Python (bijvoorbeeld Thonny).

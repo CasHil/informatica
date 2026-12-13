@@ -34,10 +34,10 @@ De doelen komen op slide 8, na de puzzel: de klas heeft dan zelf gemerkt dat con
 | 0:03 | Ontdekken | 3 en 4 | Puzzel: een groep met som 267, daarna Daans groep | Zoekt in tweetallen, rekent na |
 | 0:08 | Ontdekken | 5 tot 7 | De tabel per klik, wisbordvraag, de ontdekking | Voorspelt, rekent |
 | 0:12 | Leerdoelen | 8 | Noemt de drie doelen | Luistert |
-| 0:13 | Uitleg: controleren | 9 en 10 | De controle als lus, controle 1 | Schrijft een letter op |
-| 0:17 | Uitleg: P en NP | 11 en 12 | De cirkels, controle 2 | Voorspelt, schrijft op |
-| 0:23 | Begeleide inoefening | 13 en 14 | Vier rijen: P, NP of ?; controle 3 en 4 | Schrijft per rij op |
-| 0:30 | Uitleg: de open vraag | 15 en 16 | P = NP, controle 5 | Schrijft een letter op |
+| 0:13 | Uitleg: controleren | 9 en 10 | De controle als lus, controle 1 en 2 | Schrijft op |
+| 0:17 | Uitleg: P en NP | 11 en 12 | De cirkels, controle 3 | Voorspelt, schrijft op |
+| 0:23 | Begeleide inoefening | 13 en 14 | Vier rijen: P, NP of ?; controle 4 en 5 | Schrijft per rij op |
+| 0:30 | Uitleg: de open vraag | 15 en 16 | P = NP, controle 6 | Schrijft een letter op |
 | 0:34 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -84,6 +84,8 @@ Schrijf 2³⁰ ≈ 1 miljard op het bord; je hebt het zo nodig. Vraag daarna mon
 | 2 | "Aan het eind vergelijk ik de som met het doel. Dat is alles." |
 | 3 | "Er zit geen lus in een lus. Twee keer zo veel getallen is twee keer zo veel werk. Dat is lineair, dus polynomiaal." |
 
+Stel op slide 9 meteen moment 1 op het wisbordje: "Is de som 267 een voorstel bij deze puzzel, ja of nee?" (Nee: 267 is het doel; het voorstel is Daans groep getallen.)
+
 **Slide 11, 4 minuten.** Vraag voor elke klik: "Wat komt er in deze cirkel?"
 
 | Klik | Wat je zegt |
@@ -102,19 +104,21 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Twee keer zoveel getallen: hoeveel meer controlewerk? | A (twee keer) | 1 | Terug naar slide 9, klik 3: één lus |
-| 2 | 12 | Hoe controleer je een route van minder dan 900 km? | C (afstanden optellen) | 1 | Terug naar slide 11, klik 1: wat is het voorstel? |
-| 3 | 13 | P, NP of ?, vier rijen | P, NP, NP, ? | 2 | Werkblad opdracht 1, de tweede regel samen |
-| 4 | 14 | Een probleem zit in P. Zit het ook in NP? | B (ja) | 2 | Zeg hardop: "Ik los het zelf op en vergelijk." |
-| 5 | 16 | Wat zou P = NP betekenen? | D (wat je snel controleert, vind je ook snel) | 3 | Slide 11 zonder klikken: welke cirkel verdwijnt? |
+| 1 | 9 | Is de som 267 een voorstel bij deze puzzel, ja of nee? | Nee | 1 | Wijs `keuze` en `doel` aan op slide 9: de groep is het voorstel, 267 is het doel |
+| 2 | 10 | Twee keer zoveel getallen: hoeveel meer controlewerk? | A (twee keer) | 1 | Terug naar slide 9, klik 3: één lus |
+| 3 | 12 | Hoe controleer je een route van minder dan 900 km? | C (afstanden optellen) | 1 | Terug naar slide 11, klik 1: wat is het voorstel? |
+| 4 | 13 | P, NP of ?, vier rijen | P, NP, NP, ? | 2 | Werkblad opdracht 1, de tweede regel samen |
+| 5 | 14 | Een probleem zit in P. Zit het ook in NP? | B (ja) | 2 | Zeg hardop: "Ik los het zelf op en vergelijk." |
+| 6 | 16 | Wat zou P = NP betekenen? | D (wat je snel controleert, vind je ook snel) | 3 | Slide 11 zonder klikken: welke cirkel verdwijnt? |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B: de leerling denkt aan alles proberen. Vraag: "Over welke van de twee gaat de vraag?" C: ziet niet dat de lus langs alle getallen gaat. D: ziet een lus in een lus die er niet is.
-- Moment 2, A: haalt vinden en controleren door elkaar. Vraag: "Moest Daan voor jouw controle alle andere groepen proberen?"
-- Moment 3, rij 4 met NP: kijkt niet naar de vorm van de vraag. Rij 1 met NP is niet fout, maar vraag naar het kleinste hokje.
-- Moment 4, A: ziet P en NP als twee losse hokjes. C of D: "polynomiaal" gaat over de groei bij grote n.
-- Moment 5, C: zegt het omgekeerde. A of B: denkt aan snellere computers.
+- Moment 1, Ja: de leerling verwart het voorstel (de mogelijke oplossing) met het doel of de eis.
+- Moment 2, B: de leerling denkt aan alles proberen. Vraag: "Over welke van de twee gaat de vraag?" C: ziet niet dat de lus langs alle getallen gaat. D: ziet een lus in een lus die er niet is.
+- Moment 3, A: haalt vinden en controleren door elkaar. Vraag: "Moest Daan voor jouw controle alle andere groepen proberen?"
+- Moment 4, rij 4 met NP: kijkt niet naar de vorm van de vraag. Rij 1 met NP is niet fout, maar vraag naar het kleinste hokje.
+- Moment 5, A: ziet P en NP als twee losse hokjes. C of D: "polynomiaal" gaat over de groei bij grote n.
+- Moment 6, C: zegt het omgekeerde. A of B: denkt aan snellere computers.
 
 **Slide 13, 5 minuten.** Per rij schrijft iedereen P, NP of ? op, daarna klik je.
 
@@ -124,7 +128,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Begin pas als moment 3 tot en met 5 goed gingen. Anders doe je eerst opdracht 1 klassikaal en wordt het zelfstandig werken vier minuten korter.
+**Slide 17, 12 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je eerst opdracht 1 klassikaal en wordt het zelfstandig werken vier minuten korter.
 
 De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3a tot en met 3c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route.
 
@@ -138,7 +142,7 @@ De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en d
 
 Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3d, 4 en 5 (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig.
 
-Wie bij moment 3, 4 of 5 fout had, vult eerst met jou de tweede regel van opdracht 1 in. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1 en 2) of "Wat is je volgende stap?" (opdracht 3).
+Wie bij moment 4, 5 of 6 fout had, vult eerst met jou de tweede regel van opdracht 1 in. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1 en 2) of "Wat is je volgende stap?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
@@ -170,18 +174,18 @@ Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, N
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| NP betekent "niet polynomiaal" of "heel moeilijk" | Moment 3; exit-ticket vraag 2 | Zeg het op slide 11 nadrukkelijk | NP is "snel te controleren", P ligt erbinnen | hypothese |
-| P en NP zijn twee losse hokjes | Moment 4, A | Slide 11: P ligt binnen NP | De cirkels nog eens | hypothese |
-| Controleren en vinden zijn hetzelfde werk | Moment 2, A | Slide 4: Daans groep natellen | Daan hoeft niet alle groepen te proberen | hypothese |
-| "Kortste rondreis" is een NP-vraag | Moment 3, rij 4 met NP | Slide 11: de vraag is "minder dan 900 km?" | De ja-nee-vorm "is er een rondreis onder k?" | hypothese |
+| NP betekent "niet polynomiaal" of "heel moeilijk" | Moment 4; exit-ticket vraag 2 | Zeg het op slide 11 nadrukkelijk | NP is "snel te controleren", P ligt erbinnen | hypothese |
+| P en NP zijn twee losse hokjes | Moment 5, A | Slide 11: P ligt binnen NP | De cirkels nog eens | hypothese |
+| Controleren en vinden zijn hetzelfde werk | Moment 3, A | Slide 4: Daans groep natellen | Daan hoeft niet alle groepen te proberen | hypothese |
+| "Kortste rondreis" is een NP-vraag | Moment 4, rij 4 met NP | Slide 11: de vraag is "minder dan 900 km?" | De ja-nee-vorm "is er een rondreis onder k?" | hypothese |
 | Niemand kent een snelle methode, dus die bestaat niet | "Het is bewezen dat het niet kan" | Slide 11, klik 3 | Slide 15: de vraag staat open | hypothese |
-| Een snellere computer lost het op | Moment 5, A | Slide 6: 60 getallen kosten 36 jaar | Tien getallen erbij is 1000 keer zoveel | hypothese |
+| Een snellere computer lost het op | Moment 6, A | Slide 6: 60 getallen kosten 36 jaar | Tien getallen erbij is 1000 keer zoveel | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Papier met de twaalf getallen van de puzzel, wisbordjes en stiften, briefjes voor het exit-ticket.
 - [`som.py`](som.py) in de digitale leeromgeving voor opdracht 4; computers met Python (mag thuis).
-- Slide 3, 4, 5 en 11 hangen aan het kliknummer: bedien ze in het venster dat de klas ziet.
+- Bedien de animaties op slide 5 en 11 in het venster dat de klas ziet.
 - De open vraag P = NP staat sinds 2000 op de lijst van zeven Millenniumproblemen van het Clay Mathematics Institute, met een prijs van een miljoen dollar, en is nog open (bron: Clay Mathematics Institute, Millennium Problems, https://www.claymath.org/millennium-problems, geraadpleegd 2026-12-08).
 - Opdracht 5f: factoriseren (als beslisvraag) zit in NP, maar het is niet bekend of het in P zit (bron: W. Gasarch, Very few problems are in NP intersect coNP but not known to be in P, Computational Complexity blog, 2024, https://blog.computationalcomplexity.org/2024/09/very-few-problems-are-in-np-intersect.html, geraadpleegd 2026-12-08).

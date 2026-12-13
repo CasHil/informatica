@@ -112,7 +112,7 @@ Veelgemaakte fout: (255, 0, 255) als groen lezen. Het middelste getal is groen, 
 
 **a.** (T2) De vector. De computer rekent de cirkel en de lijn voor elke grootte opnieuw uit. Een bitmap heeft een vast aantal pixels en wordt bij vergroten blokkerig.
 
-**b.** (T3) Bitmap. Een foto heeft geen duidelijke vormen met een rand en één kleur, maar miljoenen kleine kleurverschillen. Die kun je niet als vormen beschrijven, dus je bewaart de kleur van elke pixel.
+**b.** (I) Bitmap. Een foto heeft geen duidelijke vormen met een rand en één kleur, maar miljoenen kleine kleurverschillen. Die kun je niet als vormen beschrijven, dus je bewaart de kleur van elke pixel.
 
 ## Exit-ticket
 

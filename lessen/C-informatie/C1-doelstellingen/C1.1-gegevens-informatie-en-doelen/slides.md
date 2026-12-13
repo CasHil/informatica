@@ -135,6 +135,7 @@ Noor kocht om 10:15 thee voor 1,20.
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: gegevens tegenover informatie.
 Hardop: "Links staat een rij uit de kantine. Dat zijn gegevens: feiten zonder vraag. Noor had een vraag: wat kocht ik om 10:15? Het antwoord op haar vraag is informatie."
 Zeg erbij: dezelfde rij kan voor de ene persoon informatie zijn en voor een ander niets betekenen. Informatie hangt af van wie de vraag stelt.
+Nieuw voorbeeld op het wisbordje: "Op het bord staat 19 graden. Is dat een gegeven of informatie?" (Gegeven: er is nog geen vraag.)
 Wat er nog niet bij komt: hoe je gegevens ordent of opslaat. Dat komt in de lessen hierna.
 -->
 
@@ -174,6 +175,7 @@ clicks: 4
 UITLEG stap 2 (0:17 tot 0:19). Eén klik per doel. Koppel elk doel aan een persoon van de ontdekking:
 boekhouder (bewaren), Noor (terugvinden), beheerder (samenvatten), kassa (besturen).
 Zeg: "Bij elk doel hoort een vraag van iemand. Het resultaat is dan informatie."
+CONTROLE 2 op het wisbordje: "Is 17 graden een doel, ja of nee?" (Nee: dat is een gegeven; het doel is wat je ermee doet.) Wie ja schrijft, vraag ik: "Welk werkwoord gebeurt er bij 17 graden?"
 Niet in deze les: waar de gegevens staan en hoe ze over een netwerk gaan. Dat hoort bij andere domeinen.
 -->
 
@@ -208,7 +210,7 @@ Welk doel is dat?
 <Keuze :opties="['Bewaren', 'Terugvinden', 'Besturen', 'Samenvatten']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 3 (0:22 tot 0:23). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: D. De app telt stappen bij elkaar en laat een totaal zien.
 Wie A kiest, denkt aan het opslaan van de stappen: dat gebeurt ook, maar de zin gaat over het tonen van het totaal.
 Wie B kiest, denkt aan opzoeken van één dag. Wie C kiest: er gebeurt niets automatisch door het totaal.
@@ -251,7 +253,7 @@ clicks: 1
 </div>
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). Schrijf op je wisbordje drie woorden, voor zin 1, 2 en 3. Op mijn teken tegelijk omhoog. Doel 3.
+CONTROLE 4 (0:26 tot 0:27). Schrijf op je wisbordje drie woorden, voor zin 1, 2 en 3. Op mijn teken tegelijk omhoog. Doel 3.
 Goed: bewaren, samenvatten, besturen. Klik dan.
 Wie bij zin 2 "terugvinden" schrijft, verwart een totaal met het opzoeken van één rij. Vraag: "Zoekt de app één rit, of telt hij ze allemaal?"
 Wie bij zin 3 "bewaren" schrijft, ziet de vol-melding niet als actie. Vraag: "Wie opent het hek?"
@@ -266,7 +268,7 @@ Minder dan 80% goed: zin voor zin hardop met de drie vragen, voor ik de klas laa
 - c en d doe je alleen, daarna wisbordje
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:32). Werkblad opdracht 2: vier zinnen, bij elke zin het doel.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:32). Werkblad opdracht 2: vier zinnen, bij elke zin het doel.
 Ik doe a (De bieb bewaart wie welk boek leent): drie vragen hardop, doel bewaren.
 Wij doen b (Je zoekt het chatbericht van gisteren): klas zegt de drie vragen mee, doel terugvinden.
 Jij doet c (De app toont je uren per week) en d (Het zonnescherm sluit bij harde wind) alleen. Wisbordje: twee woorden, tegelijk omhoog.
@@ -285,7 +287,7 @@ Goed: c samenvatten, d besturen. Verder als ongeveer 80% het goed heeft. Anders 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 ongeveer 7 minuten. Vwo maakt opdracht 4 en 5e thuis. Wat niet af is, is huiswerk.

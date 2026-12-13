@@ -124,6 +124,7 @@ clicks: 1
 UITLEG stap 1, snelheid (0:14 tot 0:16). Eén nieuw idee: snelheid is hoe lang het duurt voor de ander het heeft.
 Vóór de klik vraag ik: "Hoe zag jullie rij snelheid eruit?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
 Ik zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Sneller dan seconden kan contact niet worden."
+Wisbordvraag: "Je stuurt een chatbericht en de ander antwoordt pas na drie uur. Is de snelheid niveau 2 of 3?" (goed: 3; het gaat om wanneer de ander het heeft, niet om het antwoord).
 Wat er niet bij komt: waarom de telefoon live is en sms niet. Dat zit in blijvendheid.
 -->
 
@@ -307,6 +308,7 @@ clicks: 7
 <!--
 UITLEG stap 6, vervolg: het internet of things (0:30 tot 0:32). Klik 1 tot en met 5: een apparaat erbij en wat het doorgeeft. Klik 6: samen een beeld van het huishouden. Klik 7: wie het kan zien.
 Ik vraag voor elke klik: "Wat weet het bedrijf nu over dit huis?" en bij klik 7: "Wie kiest wat er gebeurt met deze gegevens?" Wat het apparaat kan is techniek; of je het aanzet is een keuze.
+Wisbordvraag na klik 7: "Een slimme deurbel filmt ook de stoep: is dat wat de techniek kan, of wat mensen vinden?" (goed: kan; of het mag of gewenst is, is vinden).
 Wat er niet bij komt: wat een bedrijf met die gegevens mag (F3.2, de AVG).
 -->
 
@@ -353,7 +355,7 @@ Schrijf drie cijfers op je wisbordje: snelheid, bereik, blijvendheid.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:35 tot 0:39). Eerst overleggen de tweetallen een minuut, daarna schrijven ze de cijfers op het wisbordje.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:35 tot 0:39). Eerst overleggen de tweetallen een minuut, daarna schrijven ze de cijfers op het wisbordje. Twijfelt een tweetal, dan vraag ik: "Wat zegt opdracht 3 over hoe lang het duurt, wie je bereikt en wat er overblijft?"
 Goed: 3, 3, 3 (seconden tot minuten, naar een adres dat bij een persoon hoort, bij een groep kan het ook, bewaard bij jou, de ander en de aanbieder).
 Wie 2 bij snelheid schrijft, denkt aan wachten op antwoord: het bericht is er wel in seconden.
 Wie 1 bij bereik schrijft, denkt aan een adres als een huisadres. Een e-mailadres hoort bij een persoon.

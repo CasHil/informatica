@@ -40,7 +40,7 @@ Zeg tot slide 7 "vorm", daarna "representatie". Het woord "tabel" is geen vakter
 
 Het langste stuk uitleg achter elkaar is het voordoen van de lus op slide 11: 4 minuten, met één klik per denkstap.
 
-> **Loopt de les uit?** Laat de voorspelling bij moment 3 weg. Laat bij het zelfstandig werken alleen opdracht 3 maken; opdracht 4 wordt huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de voorspelling bij moment 4 weg. Laat bij het zelfstandig werken alleen opdracht 3 maken; opdracht 4 wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -73,7 +73,7 @@ Daarna mondeling, uit C1.1: "De app slaat elke rit op. Welk doel is dat?" Beware
 
 Helpende vragen: "Wat gebeurt er met de klas in vorm 1?" en "Welke vorm zou je kiezen voor een schoolagenda?"
 
-**Slide 7, 3 minuten.** Zeg: "Dezelfde vier leerlingen in vier vormen. Elke vorm is een representatie. De gegevens veranderen niet, de vorm wel. En met de vorm verandert wat erin past."
+**Slide 7, 3 minuten.** Zeg: "Dezelfde vier leerlingen in vier vormen. Elke vorm is een representatie. De gegevens veranderen niet, de vorm wel. En met de vorm verandert wat erin past." Sluit af met moment 1 op het wisbordje: "Is `{"Sam": 7.5}` een kaart van Sam, ja of nee?" (Nee: een kaart zet elk gegeven van één ding bij een eigen sleutel.)
 
 **Slide 9, 4 minuten.** Links: "Van de kaart van Sam bewaar ik alleen naam en cijfer." Klik 1: "En nu terug. Wat was zijn klas? Ik weet het niet." Klik 2: "Wat je weglaat, krijg je niet terug. Kies je een armere vorm, dan kies je dat je die gegevens niet meer nodig hebt."
 
@@ -98,28 +98,30 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Liedjes als `{"Zomer": 3.2, "Regen": 2.8}`: wat is weg? | B (de artiest) | 2 | Nog een voorbeeld: vorm 2 van slide 4 heeft geen klas |
-| 2 | 10 | Kun je de klassen terugmaken uit naam en cijfer? | D (nee) | 2 | Terug naar slide 9: "Waar staat de klas van Sam?" |
-| 3 | 12 | Wat staat er in `klassen` na de lus? | B (de klas van elke leerling) | 3 | Loop de lus met twee kaarten na op het bord |
-| 4 | 13 | Opdracht 2c | "Wie schreef Maanbrug?" of "Welke boeken schreef Noor Smit?" | 1 en 2 | Doe opdracht 2b nog eens samen |
+| 1 | 7 | Is `{"Sam": 7.5}` een kaart van Sam, ja of nee? | Nee | 1 | Zet vorm 2 en vorm 3 van slide 4 naast elkaar |
+| 2 | 8 | Liedjes als `{"Zomer": 3.2, "Regen": 2.8}`: wat is weg? | B (de artiest) | 2 | Nog een voorbeeld: vorm 2 van slide 4 heeft geen klas |
+| 3 | 10 | Kun je de klassen terugmaken uit naam en cijfer? | D (nee) | 2 | Terug naar slide 9: "Waar staat de klas van Sam?" |
+| 4 | 12 | Wat staat er in `klassen` na de lus? | B (de klas van elke leerling) | 3 | Loop de lus met twee kaarten na op het bord |
+| 5 | 13 | Opdracht 2c | "Wie schreef Maanbrug?" of "Welke boeken schreef Noor Smit?" | 1 en 2 | Doe opdracht 2b nog eens samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A of C: de leerling leest de dictionary verkeerd. Vraag: "Wat is de sleutel, wat de waarde?"
-- Moment 1, D: de leerling denkt dat er pas bij het omzetten iets verdwijnt. Het zit al in de vorm.
-- Moment 2, A: de leerling denkt dat een lus nieuwe gegevens maakt. B: `len()` telt alleen. C: de leerling denkt dat de kaart van Sam nog ergens is.
-- Moment 3, A of D: de leerling leest `kaart["naam"]` of `kaart["cijfer"]` in plaats van `kaart["klas"]`.
-- Moment 3, C: de leerling denkt dat een lijst dubbele waarden weglaat. Het is `['4B', '4A', '4B', '4A']`.
+- Moment 1, ja: de leerling noemt elke dictionary een kaart. Vraag: "Welke sleutels staan er in `{"Sam": 7.5}`?"
+- Moment 2, A of C: de leerling leest de dictionary verkeerd. Vraag: "Wat is de sleutel, wat de waarde?"
+- Moment 2, D: de leerling denkt dat er pas bij het omzetten iets verdwijnt. Het zit al in de vorm.
+- Moment 3, A: de leerling denkt dat een lus nieuwe gegevens maakt. B: `len()` telt alleen. C: de leerling denkt dat de kaart van Sam nog ergens is.
+- Moment 4, A of D: de leerling leest `kaart["naam"]` of `kaart["cijfer"]` in plaats van `kaart["klas"]`.
+- Moment 4, C: de leerling denkt dat een lijst dubbele waarden weglaat. Het is `['4B', '4A', '4B', '4A']`.
 
 **Slide 13, 5 minuten: werkblad opdracht 2.**
 
 - Doe a voor: "Elk boek is een kaart, met drie sleutels: titel, schrijver en jaar."
-- Doe b samen: de klas zegt wat er in de dictionary komt.
-- De klas doet c alleen. Daarna moment 4, en dan klik je.
+- Doe b samen: de klas zegt wat er in de dictionary komt. Vraag bij twijfel: "Wat wordt de sleutel, en wat de waarde?"
+- De klas doet c alleen. Daarna moment 5, en dan klik je.
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Begin pas als moment 4 goed ging. Iedereen werkt op papier; de eerste twee minuten alleen. Loop eerst langs wie bij de wisbordjes twijfelde.
+**Slide 14, 10 minuten.** Begin pas als moment 5 goed ging. Iedereen werkt op papier; de eerste twee minuten alleen. Loop eerst langs wie bij de wisbordjes twijfelde.
 
 | Opdracht | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -160,13 +162,13 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De vorm maakt niet uit | Opdracht 1: overal ja | Slide 4: eerst zelf invullen | "Wat gebeurt er met de klas?" | hypothese |
-| Omzetten laat alles heel | Moment 2, C; exit-ticket vraag 3 | Slide 9: zeg hardop dat de klas wegvalt | "Waar staat de klas van Sam?" | hypothese |
-| Een lus haalt weggelaten gegevens terug | Moment 2, A | Slide 11: de lus verwerkt wat er staat | Een lus maakt geen gegevens bij | hypothese |
-| Een lijst laat dubbele waarden weg | Moment 3, C | Slide 12: eerst voorspellen | Vier ronden, vier elementen | hypothese |
+| Omzetten laat alles heel | Moment 3, C; exit-ticket vraag 3 | Slide 9: zeg hardop dat de klas wegvalt | "Waar staat de klas van Sam?" | hypothese |
+| Een lus haalt weggelaten gegevens terug | Moment 3, A | Slide 11: de lus verwerkt wat er staat | Een lus maakt geen gegevens bij | hypothese |
+| Een lijst laat dubbele waarden weg | Moment 4, C | Slide 12: eerst voorspellen | Vier ronden, vier elementen | hypothese |
 | Een tekstbestand telt niet als vorm | Opdracht 1: vorm 4 overgeslagen | Slide 4: vorm 4 staat ernaast | Het bewaart alles, maar als tekst | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
 - Python toont een dictionary met enkele aanhalingstekens (`{'Sam': 7.5}`). Zeg dat bij slide 11.

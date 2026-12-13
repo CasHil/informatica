@@ -14,7 +14,7 @@ Practicum in drie lessen. Les 1: model en opstelling
 <!--
 Les M2.4, de eerste van drie practicumlessen (M2.4, M2.5, M2.6). Vorige les: op tijd reageren (M2.3). Volgende les: de besturing programmeren en testen (M2.5).
 Klaarleggen: werkblad M2.4 (één per leerling, ze bewaren het drie lessen), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met tweetallen (vooraf gemaakt, bij de deur).
-Per tweetal één computer met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny), met de map materiaal van deze les: sim_microbit.py, scenarios.py en opstelling_test.py in één map.
+Per tweetal één computer met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny), met sim_microbit.py, scenarios.py en opstelling_test.py in één map.
 Wie een echte micro:bit heeft, mag hem gebruiken; elke stap werkt ook zonder.
 -->
 
@@ -81,7 +81,7 @@ clicks: 3
 <!--
 DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking, zodat de doelen de ontdekking niet verklappen.
 Waarom dit ertoe doet: een besturing bouw je pas als je weet wat goed is (de eisen) en hoe het proces zich gedraagt (het model). Wie meteen gaat programmeren, weet na een uur niet of het werkt. Over drie lessen laat je zien dat jouw systeem de eisen haalt.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien: opstellen (stap 1 en exit-ticket 1), modelleren (controle 2 en mijlpaal 1) en ijken (controle 3 en mijlpaal 2). Bij het exit-ticket kom ik erop terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien: opstellen (stap 1 en exit-ticket 1), modelleren (controle 2 en 3 en mijlpaal 1) en ijken (controle 4 en mijlpaal 2). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -150,6 +150,8 @@ CONTROLE 2 (0:18 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Goed is
 Wie B of C kiest, schrijft op wat er gebeurt in de toestand alarm (de actie, de zoemer). Dat hoort bij de toestand, niet bij de overgang.
 Wie D kiest, noemt een ding en geen voorwaarde.
 Heeft minder dan 80% het goed, dan doen we samen een tweede pijl, bijvoorbeeld alarm naar dicht, en vraag ik: "Wat ziet de sensor?"
+Wij doen: we bepalen samen de pijl van alarm terug naar dicht op het bord; bij aarzeling vraag ik: "Wat ziet de sensor op het moment dat de deur weer dichtgaat?"
+CONTROLE 3 (mondeling op wisbordjes, doel 2): "Een slagboom opent in 2000 ms en de deadline is 3500 ms. Mag de ronde 2000 ms zijn, ja of nee?" Goed: nee. 2000 + 2000 = 4000 ms, te laat; de ronde is hoogstens deadline min actuator (1500 ms).
 -->
 
 ---
@@ -175,7 +177,7 @@ Hoeveel sensorwaarde hoort bij één graad?
 <Keuze :opties="['4', '80', '40', '700']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:21 tot 0:22). De klas houdt de wisbordjes tegelijk omhoog. Goed is C: (700 min 300) gedeeld door (25 min 15) is 400 gedeeld door 10 is 40.
+CONTROLE 4 (0:21 tot 0:22). De klas houdt de wisbordjes tegelijk omhoog. Goed is C: (700 min 300) gedeeld door (25 min 15) is 400 gedeeld door 10 is 40.
 Wie A (4) kiest, deelt 400 door 100: het verschil in sensorwaarde, maar niet door het gradenverschil. Wie B (80) kiest, deelt door 5 in plaats van 10. Wie D (700) kiest, neemt één meting als factor.
 Vervolgvraag: "Welke sensorwaarde hoort bij 20 graden?" 300 + 5 maal 40 is 500.
 Heeft minder dan 80% het goed, dan zet ik op het bord twee kolommen, graden en sensor, met het verschil per kolom.
@@ -200,10 +202,10 @@ Ik loop langs en teken af.
 <Timer :minuten="24" />
 
 <!--
-PRACTICUM (0:22 tot 0:46). Begin pas als controle 2 en 3 goed gingen. Gingen ze niet goed, dan doe ik eerst een voorbeeld klassikaal.
+PRACTICUM (0:22 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, dan doe ik eerst een voorbeeld klassikaal.
 Ik zeg de zes punten: wat (stap 1, 2 en 3 voor het eigen proces), hoe (in het tweetal, typer en meelezer, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik loop langs en teken mijlpaal 1 en 2 af; wat niet af is, is huiswerk) en klaar (logboek en testverwachting).
-Wie bij controle 2 of 3 fout had, werkt eerst met mij aan stap 1 met het ingevulde blad van de koelkastdeur. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (de criteria staan in de antwoorden); mijlpaal 2 aan het eind of in M2.5.
+Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan stap 1 met het ingevulde blad van de koelkastdeur. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
+Ik loop langs elk tweetal. Mijlpaal 1 teken ik af tijdens stap 3 (criteria in het lesplan); mijlpaal 2 aan het eind of in M2.5.
 Tijdcontrole: om 0:28 heeft elk tweetal een proces en eisen; om 0:36 werkt elk tweetal aan het model of aan stap 3; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
 

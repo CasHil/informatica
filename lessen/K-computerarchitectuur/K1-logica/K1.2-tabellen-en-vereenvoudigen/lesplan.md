@@ -42,7 +42,7 @@ De doelen komen pas op slide 6, na het zoeken naar paren: de klas ontdekt eerst 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, en de klas voorspelt elke kolom.
 
-> **Loopt de les uit?** Sla slide 13 over, want opdracht 4 vraagt hetzelfde. Kort het zelfstandig werken in tot opdracht 4 of 6a. Sla controle 1, 3 en 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 13 over, want opdracht 4 vraagt hetzelfde. Kort het zelfstandig werken in tot opdracht 4 of 6a. Sla controle 1, 5 en 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -72,9 +72,9 @@ Vraag daarna mondeling: "Je telt binair: 010, 011. Wat komt daarna?" Goed is `10
 
 Helpende vragen: "Zien ze er hetzelfde uit?" en "In welke rij weet je zeker dat ze verschillen?"
 
-**Slide 10, 2 minuten.** Wijs terug naar de paren a en d, b en f van slide 4. Zeg hardop: "Het NOT gaat naar binnen, en AND wordt OR."
+**Slide 10, 2 minuten.** Wijs terug naar de paren a en d, b en f van slide 4. Zeg hardop: "Het NOT gaat naar binnen, en AND wordt OR." Sluit af met moment 3 op het wisbordje (De Morgan).
 
-**Slide 13, 3 minuten.** De klas voorspelt de kolom van `A AND (A OR B)` en vergelijkt hem met A.
+**Slide 13, 3 minuten.** De klas voorspelt de kolom van `A AND (A OR B)` en vergelijkt hem met A. Vraag daarna op het wisbordje: "Zijn twee rijen controleren genoeg om te bewijzen dat een regel klopt, ja of nee?" (Nee: alle rijen moeten gelijk zijn.)
 
 **Verbinding:** op slide 8 koppel je de rijen aan binair tellen uit C4.1. Op slide 10 wijs je terug naar de paren uit opdracht 1.
 
@@ -98,7 +98,7 @@ Helpende vragen: "Zien ze er hetzelfde uit?" en "In welke rij weet je zeker dat 
 | 2 | "NOT NOT B is gewoon B. Er staat nu NOT A OR B." |
 | 3 | "Klopt het? NOT (A AND NOT B) is 1 1 0 1, en NOT A OR B ook." |
 
-Zeg erbij: "Elke stap heeft een regel. Kun je een stap niet benoemen, schrijf hem dan niet op."
+Zeg erbij: "Elke stap heeft een regel. Kun je een stap niet benoemen, schrijf hem dan niet op." Sluit af met moment 4 op het wisbordje (vereenvoudigen).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -108,25 +108,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Zijn `NOT (A AND B)` en `NOT A AND NOT B` gelijk? | C (nee, rij 01 en 10) | 2 | Leg de twee kolommen naast elkaar |
 | 2 | 9 | Rijen bij vier variabelen | A (16) | 1 | Laat de acht rijen zien en verdubbel samen |
-| 3 | 12 | `NOT (NOT A OR B)` omgeschreven | D (`A AND NOT B`) | 3 | Doe het stap voor stap op het bord, met regels |
-| 4 | 15 | `NOT (A OR NOT B)` korter | B (`NOT A AND B`) | 3 | Opdracht 3 klassikaal met `NOT (NOT A AND B)` |
+| 3 | 10 | Wordt `NOT (A OR B)` met De Morgan gelijk aan `NOT A OR NOT B`? | Nee | 3 | Wijs op slide 10 aan: het NOT gaat naar binnen én OR wordt AND |
+| 4 | 11 | Mag je bij vereenvoudigen een NOT weglaten zonder regel? | Nee | 3 | Wijs de kolom Regel aan: bij elke stap hoort een regel van de kaart |
+| 5 | 12 | `NOT (NOT A OR B)` omgeschreven | D (`A AND NOT B`) | 3 | Doe het stap voor stap op het bord, met regels |
+| 6 | 15 | `NOT (A OR NOT B)` korter | B (`NOT A AND B`) | 3 | Opdracht 3 klassikaal met `NOT (NOT A AND B)` |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: oordeelt op het uiterlijk. B of D: kijkt naar de rijen die wel gelijk zijn. Zeg: "Eén rij anders is genoeg."
 - Moment 2, B (8): telt twee op in plaats van te verdubbelen. C (12): telt vier op.
-- Moment 3, A: de dubbele ontkenning vergeten. B: AND niet omgewisseld. C: de verkeerde variabele omgedraaid.
-- Moment 4, A: variabelen verwisseld. C: AND niet omgewisseld. D: het NOT weggehaald zonder regel.
+- Moment 3, Ja: vergeet AND en OR om te wisselen bij De Morgan.
+- Moment 4, Ja: ziet vereenvoudigen als gokken in plaats van omschrijven met regels.
+- Moment 5, A: de dubbele ontkenning vergeten. B: AND niet omgewisseld. C: de verkeerde variabele omgedraaid.
+- Moment 6, A: variabelen verwisseld. C: AND niet omgewisseld. D: het NOT weggehaald zonder regel.
 
 **Slides 14 en 15, 6 minuten: werkblad opdracht 3.**
 
 1. Jij doet de eerste stap op het bord: "NOT voor een haakje, dus De Morgan: NOT A AND NOT NOT B."
-2. De klas zegt de volgende stap: NOT NOT B is B, dus `NOT A AND B`.
-3. Iedereen vult alleen de tabel van 3b in. Daarna moment 4 op het wisbordje.
+2. Samen: vraag "Welke regel past op NOT NOT B?" De klas zegt de volgende stap: NOT NOT B is B, dus `NOT A AND B`.
+3. Iedereen vult alleen de tabel van 3b in. Daarna moment 6 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Begin pas als moment 4 goed ging.
+**Slide 16, 10 minuten.** Begin pas als moment 6 goed ging.
 
 De route staat op de slide: havo maakt opdracht 2, 4 en 6a, vwo opdracht 5, 6a en 6c. De eerste twee minuten werkt iedereen alleen. De regelkaart op het werkblad mag iedereen gebruiken. Wie klaar is, maakt opdracht 7.
 
@@ -144,7 +148,7 @@ De route staat op de slide: havo maakt opdracht 2, 4 en 6a, vwo opdracht 5, 6a e
 
 Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is). Opdracht 7 vraagt een computer met Python.
 
-Wie bij moment 4 onder de balk zat, doet eerst met jou opdracht 3 nog een keer. Vraag tijdens het rondlopen: "Hoe controleer je je tabel?" (opdracht 2, 4 en 5) of "Hoe weet je dat je korte formule klopt?" (opdracht 6).
+Wie bij moment 6 onder de balk zat, doet eerst met jou opdracht 3 nog een keer. Vraag tijdens het rondlopen: "Hoe controleer je je tabel?" (opdracht 2, 4 en 5) of "Hoe weet je dat je korte formule klopt?" (opdracht 6).
 
 ## Afsluiting (exit-ticket)
 
@@ -177,13 +181,13 @@ Na de les: vraag 1: 32 … %, 10 … %, 25 … %, anders … %. Vraag 2: ja met 
 | --- | --- | --- | --- | --- |
 | Formules die er anders uitzien, doen iets anders | Moment 1, A | Opdracht 1 vóór het woord "gelijk" | De paren a en d, b en f, c en e | hypothese |
 | Eén rij gelijk is genoeg | Moment 1, B of D | "Eén rij anders is genoeg" (slide 7) | Leg de kolommen naast elkaar | hypothese |
-| Bij De Morgan blijft de operator hetzelfde | Moment 3, A of B | Zeg op slide 10 hardop: "AND wordt OR" | Slide 4: a en b hebben verschillende kolommen | hypothese |
+| Bij De Morgan blijft de operator hetzelfde | Moment 3 of 5, B | Zeg op slide 10 hardop: "AND wordt OR" | Slide 4: a en b hebben verschillende kolommen | hypothese |
 | Drie variabelen geven zes rijen | Moment 2, of zes rijen op het werkblad | Laat het aantal rijen voorspellen (slide 8) | Elke variabele verdubbelt de rijen | hypothese |
 | Een paar rijen is genoeg als bewijs | Vult maar twee rijen in | Slide 13: altijd alle rijen | Een bewijs heeft alle rijen | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de regelkaart) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de regelkaart).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 7 (mag thuis).
 - "De Morgan" is de gangbare naam voor deze regels. Of het schoolexamen de naam eist: nakijken: bij de eigen sectie.

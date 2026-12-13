@@ -98,10 +98,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). Ze volgen bewust na het ontdekken.
+DOELEN (0:10 tot 0:11). Ze volgen na het ontdekken.
 Waarom dit ertoe doet: elke foto, elk liedje en elke film die je verstuurt of streamt is gecomprimeerd. Wie weet hoe, snapt waarom een plaatje korrelig wordt en waarom een zip van een werkstuk nooit een letter mag verliezen.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
-Doel 1 controleren we met wisbordjes op slide 7, 8 en 9. Doel 2 op slide 13 en 14. Doel 3 op slide 17 en in het exit-ticket.
+Doel 1 controleren we met wisbordjes op slide 7, 8 en 9. Doel 2 op slide 13 en 14. Doel 3 op slide 15, 17 en in het exit-ticket.
 -->
 
 ---
@@ -272,6 +272,7 @@ Eerst "niet": 288 stukken, 3744 bits: 163%. Run-length maakt het plaatje groter,
 Vraag voor ik klik: "Wat gebeurt er als ik alle waarden afrond op stappen van 32?" Laat ze voorspellen. Klik 32: 49 stukken, 637 bits, 28%. De lucht is een paar vlakken geworden.
 Vraag: "Zie je verschil?" Ja, het is bandvormig. Klik 64 (27%), 128 (10%): wanneer wordt het te veel? Zoek met de klas het punt waar het niet meer mooi is.
 Zeg: JPEG doet dit ook: eerst afronden, dan korte codes en stukken tellen. Het afgeronde plaatje is niet terug te krijgen.
+CONTROLE 6 op het wisbordje: "Krijg je het origineel precies terug uit een jpg of mp3, ja of nee?" (Nee: bij compressie met verlies is wat weg is echt weg.) Wie ja schrijft, vraag ik: "Hoe weet de computer welke grijswaarde 112 eerst was?"
 -->
 
 ---
@@ -302,7 +303,7 @@ clicks: 1
 <Keuze :opties="['Een vakantiefoto', 'Muziek voor onderweg', 'Een filmpje op je telefoon', 'Je werkstuk als tekstbestand']" :goed="3" />
 
 <!--
-CONTROLE 6 (0:34 tot 0:35). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: een tekstbestand moet na het uitpakken precies hetzelfde zijn. Eén veranderde letter kan een woord, of in een programma een hele regel, kapotmaken.
+CONTROLE 7 (0:34 tot 0:35). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: een tekstbestand moet na het uitpakken precies hetzelfde zijn. Eén veranderde letter kan een woord, of in een programma een hele regel, kapotmaken.
 Wie A, B of C kiest, denkt dat alles wat groot is verlies mag hebben. Vraag: "Merk je één pixel of één toon die iets anders is?" Nee. Dat is het verschil: bij plaatjes en geluid is er een oog en een oor als rechter.
 Namen: zonder verlies (lossless) en met verlies (lossy). Zonder verlies: zip, png, flac. Met verlies: jpeg, mp3, filmpjes. (Dat laatste: bijna alle streaming.)
 Minder dan 80% goed: nog drie voorbeelden: een zip met je programmeercode (zonder), een foto op Instagram (met), een bankafschrift als pdf (zonder).
@@ -326,9 +327,9 @@ Opdracht 1 lastig? Begin met 1d. Klaar? Opdracht 6.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3, 5 en 6 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3, 5 en 7 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, is huiswerk) en klaar (opdracht 6, als de computer er staat).
-Wie bij controle 3, 5 of 6 fout had, werkt eerst met mij aan opdracht 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 3, 5 of 7 fout had, werkt eerst met mij aan opdracht 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Havo: opdracht 2a tot en met 2c (3 min), 3a tot en met 3c (4 min), 4a (3 min). Vwo: eerst één minuut aan het bord voor de vwo-leerlingen: de vier aantallen 5, 2, 1, 1 samenvoegen tot 2, 4, 9 en de codes aflezen (A 0, B 10, C 110, D 111). Daarna opdracht 3a tot en met 3c (3 min) en 5a tot en met 5d (6 min). De rest is huiswerk (havo 2d, 2e en 4b tot en met 4e, vwo 3d, 3e, 4, 5e en 7), opdracht 6 (Python) is extra. De computer opstarten kost te veel van deze tien minuten.
 -->

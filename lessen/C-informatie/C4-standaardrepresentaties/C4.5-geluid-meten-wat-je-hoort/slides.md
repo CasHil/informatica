@@ -12,7 +12,7 @@ layout: cover
 Samples en bitdiepte
 
 <!--
-Les C4.5. Vorige les: beeld, pixels en kleur (C4.4). Volgende les in curriculum.md: compressie (C4.6); die komt in deze les niet voor.
+Les C4.5. Vorige les: beeld, pixels en kleur (C4.4). Volgende les: compressie (C4.6); die komt in deze les niet voor.
 Klaarleggen: wisbordjes en stiften, werkblad C4.5 (één per leerling), ruitjespapier, liniaal of potlood, exit-tickets.
 Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 6, dat is huiswerk.
 -->
@@ -109,7 +109,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). Ze volgen bewust na het ontdekken: de leerlingen hebben de samples dan zelf gevonden.
+DOELEN (0:13 tot 0:14). Ze volgen na het ontdekken: de leerlingen hebben de samples dan zelf gevonden.
 Waarom dit ertoe doet: elk liedje, elk spraakbericht en elke film heeft geluid als rij getallen. Wie dat weet, snapt waarom opnames van een telefoon dof klinken, waarom een cd zoveel ruimte kost en waarom je niet altijd nauwkeuriger kunt meten.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we op slide 8 en 10 en in het exit-ticket, doel 2 op slide 12, 15 en in het exit-ticket, doel 3 op slide 14 en in het exit-ticket.
@@ -144,7 +144,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: elke meting is een getal, en dat
 Klik 1: 1 bit, 2 niveaus: alleen hoog of laag. Klik 2: 2 bits, 4 niveaus: een grove trap. Klik 3: 3 bits, 8 niveaus. Klik 4: 4 bits, 16 niveaus: de trap volgt de golf bijna. Een cd gebruikt 16 bits: 65 536 niveaus.
 Hardop denken bij klik 2: "Twee bits geven vier codes. De hoogte van elke meting moet op een van vier plekken. Een meting ertussen wordt afgerond naar de dichtstbijzijnde. Dat afronden hoor je als ruis."
 Waarop de klas let: hoe grof de trap is. Na klik 4 verklaart een leerling waarom meer bits een fijnere trap geven.
-Bewust niet: hoe hard het geluid is (de amplitude), signaal-ruisverhouding en dithering.
+Niet in deze les: hoe hard het geluid is (de amplitude), signaal-ruisverhouding en dithering.
 -->
 
 ---
@@ -210,7 +210,7 @@ UITLEG stap 4 (0:24 tot 0:27). Eén nieuw idee: meet je te weinig, dan klopt het
 Klik 1: 32 samples per seconde: 4 per golf, de toon klopt. Klik 2: 20 samples per seconde: de golven zijn onregelmatig maar je ziet er nog 8. Klik 3: 12 samples per seconde: er lijken maar 4 golven. Klik 4: 10 samples per seconde: er lijken 2 golven. Een trager geluid dat er niet was.
 Waarop de klas let: hoeveel golven ze zien. Na klik 4 verklaart een leerling waarom er een trager geluid lijkt te zijn.
 Klik 2 laat zien dat meer dan twee samples per golf de toonhoogte nog goed houdt (2,5 per golf), ook al is de vorm ruw. Regel om te onthouden: meet meer dan twee keer per golf, dus meer dan twee keer de hoogste frequentie. Mensen horen tot ongeveer 20 000 Hz. Twee keer 20 000 is 40 000. Daarom is 44 100 Hz voor een cd genoeg: iets meer dan 40 000. Een telefoon meet 8 000 keer per seconde, dus alleen tonen tot 4 000 Hz komen goed mee. Daarom klinkt een telefoon dof.
-Bewust niet: de naam aliasing, het bewijs van de regel, filters voor het meten.
+Niet in deze les: de naam aliasing, het bewijs van de regel, filters voor het meten.
 -->
 
 ---
@@ -264,7 +264,8 @@ clicks: 4
 VERBREDING (0:32 tot 0:34). Vorige les was een plaatje een raster van pixels of een beschrijving van vormen. Voor geluid bestaan beide ook. Voorspel eerst: "Welke van de twee kost de meeste bytes: een notenbalk met vier noten, of een opname van die vier noten?" Dan klikken.
 Klik 0: notenschrift. Per noot staat hoe hoog en hoe lang, niet hoe het klinkt. Klik op Luister: dit is hoe een computer de beschrijving afspeelt. Klik 1: de golf die de noten maken; de hoogste noot trilt twee keer zo snel als de laagste. Klik 2: een opname meet die golf, elke stip is een sample; een echte opname meet 44 100 keer per seconde.
 Klik 3: wat elk bewaart en kwijtraakt. Een leerling verklaart: kun je uit het notenschrift horen wie speelt? Kun je uit de opname zo de noten lezen? Klik 4: het notenschrift is 8 gegevens, de opname 220 500 bytes.
-Bewust niet: noten leren lezen, MIDI, compressie (volgende les).
+CONTROLE 6 op het wisbordje: "Kun je een blaffende hond opslaan als notenschrift, ja of nee?" (Nee: notenschrift bewaart losse noten, een opname meet elke golf.) Wie ja schrijft, vraag ik: "Welke noot op de balk is een blaf?"
+Niet in deze les: noten leren lezen, MIDI, compressie (volgende les).
 Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 -->
 
@@ -318,5 +319,5 @@ layout: end
 Een minuut cd-geluid is 10,6 MB
 
 <!--
-AFSLUITING (0:48 tot 0:50). Vooruitblik. Een minuut cd-geluid is ruim 10 MB; een liedje van vier minuten is dus ruim 40 MB. Maar een liedje op je telefoon is vaak 4 of 5 MB. Vraag: "Hoe kan dat?" Ik laat een paar gokken horen zonder commentaar. In curriculum.md heet de volgende les over dit onderwerp compressie (C4.6); ik leg het hier niet uit.
+AFSLUITING (0:48 tot 0:50). Vooruitblik. Een minuut cd-geluid is ruim 10 MB; een liedje van vier minuten is dus ruim 40 MB. Maar een liedje op je telefoon is vaak 4 of 5 MB. Vraag: "Hoe kan dat?" Ik laat een paar gokken horen zonder commentaar. De volgende les gaat over compressie (C4.6); ik leg het hier niet uit.
 -->

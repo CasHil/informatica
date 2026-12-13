@@ -107,9 +107,9 @@ def haalt_aa(tekst, achtergrond, groot=False):
     # maak af: geef True als het contrast minstens 4,5 is (3 bij grote tekst)
 ```
 
-**a.** Maak de drie functies af.
+**a.** Voorspel eerst wat `int("#767676"[1:3], 16)` en `lineair(255)` teruggeven. Voer daarna de bovenste functie uit en vergelijk met je voorspelling.
 
-**b.** Test je code met `contrast("#767676", "#FFFFFF")` en `contrast("#000000", "#FFFFFF")`. Wat moet eruit komen? Kijk bij opdracht 2.
+**b.** Maak de drie functies `helderheid`, `contrast` en `haalt_aa` af. Test je code met `contrast("#767676", "#FFFFFF")` en `contrast("#000000", "#FFFFFF")`, en controleer met opdracht 2.
 
 **c.** Schrijf een lus die alle grijzen van `#000000` tot en met `#FFFFFF` afloopt (R = G = B van 0 tot en met 255). Print het lichtste grijs dat op wit nog 4,5 : 1 haalt.
 

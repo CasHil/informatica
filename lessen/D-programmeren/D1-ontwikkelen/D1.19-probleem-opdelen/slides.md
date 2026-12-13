@@ -79,6 +79,7 @@ layout: statement
 <!--
 ONTDEKKEN (0:11). De zin van de leerlingen. Nu de namen: dit heet opdelen, en elk stuk is een deeltaak.
 Link met D1.9: daar bouwde je het raadspel in fasen. Dat was opdelen in de tijd. Vandaag delen we het programma zelf op.
+CONTROLE 1 (wisbordje): "Is 'maak een variabele score' een goede deeltaak, ja of nee?" Goed: nee, dat is één regel code; een deeltaak is een klus zoals 'bepaal het oordeel'.
 -->
 
 ---
@@ -96,7 +97,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het opdelen van de quiz: de leerlingen hebben het dan al één keer zelf gedaan.
+DOELEN (0:11 tot 0:12). De doelen komen na het opdelen van de quiz: de leerlingen hebben het dan al één keer zelf gedaan.
 Waarom dit ertoe doet: over drie lessen bouw je vier lessen lang een eigen programma. Dat is te groot om in één keer te overzien. Wie kan opdelen, weet altijd wat de volgende kleine stap is.
 -->
 
@@ -125,7 +126,7 @@ clicks: 1
 <Keuze :opties="['De score en het aantal vragen', 'De lijst met vragen', 'Het antwoord van de speler', 'Niets']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog. De boom is nu uit beeld: de leerling moet zelf bedenken wat de functie nodig heeft.
+CONTROLE 2 (0:15 tot 0:16). Wisbordjes, tegelijk omhoog. De boom is nu uit beeld: de leerling moet zelf bedenken wat de functie nodig heeft.
 Goed is A: voor "Alles goed" moet de functie weten hoeveel vragen er waren.
 Wie B kiest, geeft meer mee dan nodig: de functie hoeft de vragen niet te kennen. Wie C kiest, haalt geef_oordeel en stel_vraag door elkaar. Wie D kiest, denkt dat de functie zelf bij het vakje score kan. Terug naar D1.12: gegevens gaan erin via de parameters.
 Vervolgvraag mondeling: "En wat komt eruit?" Een tekst. "Print de functie die tekst zelf?" Nee: hij geeft hem terug.
@@ -157,7 +158,7 @@ clicks: 1
 <Keuze :opties="['<code>return &quot;nog niet af&quot;</code>', '<code>print(&quot;nog niet af&quot;)</code>', '<code>return</code>', 'Het blok leeg laten']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:23). Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:21 tot 0:23). Wisbordjes, tegelijk omhoog.
 Goed is A: een voorlopige versie geeft iets terug van de soort die de kaart belooft. Hier een tekst.
 Wie B kiest, haalt print en return door elkaar (D1.11): de functie geeft dan None terug, en het hoofdprogramma print None.
 Wie C kiest: een kale return geeft ook None terug.
@@ -191,7 +192,7 @@ clicks: 1
 <Keuze :opties="['Alle functies afmaken, dan testen', 'Eén functie afmaken en los testen', 'De voorlopige versies weghalen', 'Het hoofdprogramma opnieuw schrijven']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:27 tot 0:28). Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:27 tot 0:28). Wisbordjes, tegelijk omhoog.
 Goed is B. Wie A kiest, bouwt weer alles in één keer: bij een fout weet je dan niet in welke functie hij zit.
 Wie C kiest: dan kent Python de namen niet meer en krijg je de NameError terug. Wie D kiest: het hoofdprogramma is juist klaar.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en laat ik klik 1 en 2 opnieuw zien.
@@ -212,7 +213,7 @@ Schrijf op je wisbordje de regel die <code>gemiddelde</code> aanroept.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Werkblad opdracht 1.
 1a, de boom: de eerste deeltaak vul ik op het bord in en de klas zegt wat ik moet opschrijven (ik doe). De andere twee in tweetallen (wij doen). Bordjes omhoog met de drie deeltaken: reken het gemiddelde uit, tel de onvoldoendes, bepaal of Sam over is. Andere woorden zijn goed als elke deeltaak één ding doet.
 1b, de kaarten: gemiddelde samen, de andere twee in tweetallen.
 1c, het hoofdprogramma: alleen (jij doet). Dan klikken: de regel op het wisbordje.
@@ -239,11 +240,11 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 5 goed ging.
 Opdracht 2 is op de computer: het geraamte overtypen, uitvoeren, dan één functie tegelijk afmaken en testen.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie alles tegelijk typt en pas aan het eind uitvoert: "Wanneer heb je voor het laatst uitgevoerd?"
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
-Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag bij het rondlopen "Hoe controleer je dat?".
+Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag bij het rondlopen "Hoe controleer je dat?".
 Opdracht 3 is huiswerk voor iedereen. Vwo maakt ook opdracht 5 thuis.
 -->
 
@@ -260,7 +261,7 @@ Een programma telt een boodschappenlijst op en zegt of je genoeg geld hebt.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Voorbeelden van goede antwoorden staan in het antwoordblad.
+Goed: 1) bijvoorbeeld tel de prijzen op, vergelijk met je geld, toon de uitslag (doel 1); 2) bijvoorbeeld tel_op met lijst prijzen erin en totaal eruit (doel 2); 3) dan draait het hoofdprogramma meteen en kun je één functie tegelijk afmaken en testen (doel 3).
 Na de les noteer ik per antwoord het percentage. Wie bij "eruit" een print noemt in plaats van een waarde, haal ik aan het begin van D1.20 erbij: die les opent met de functiekaart. Heeft minder dan 80% vraag 2 goed, dan let ik bij die ophaalvraag extra op deze leerlingen.
 -->
 

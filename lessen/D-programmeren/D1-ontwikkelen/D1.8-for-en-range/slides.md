@@ -135,7 +135,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking: de leerlingen hebben dan zelf gezien dat range drie regels vervangt.
+DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking: de leerlingen hebben dan zelf gezien dat range drie regels vervangt.
 Waarom dit ertoe doet: de meeste lussen weten vooraf hoe vaak ze moeten lopen: tien vragen, twaalf maanden, elke leerling van de klas. Daarvoor is for korter en veiliger. En met een totaal in een lus tel je scores op en reken je gemiddelden uit.
 -->
 
@@ -189,7 +189,7 @@ clicks: 6
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: range(start, stop). Hetzelfde plaatje, de dichte stip schuift op.
 Eerst voorspellen op het wisbordje: "Welke getallen levert range(2, 7)?" Dan klikken.
 Klik 1 tot en met 5: 2, 3, 4, 5, 6. Klik 6: 7 is de stop en doet niet mee. De klas let op de dichte stip en het open rondje. Een leerling verklaart waarom 7 niet meedoet.
-"Hoe schrijf je 1 tot en met 10?" range(1, 11). De stop is altijd één verder dan het laatste getal dat je wilt.
+Op het wisbordje: "Hoe schrijf je 1 tot en met 10 met range?" (range(1, 11)). De stop is altijd één verder dan het laatste getal dat je wilt.
 "Hoeveel getallen levert range(2, 7)?" 5: stop min start.
 -->
 
@@ -206,7 +206,7 @@ UITLEG stap 3 (0:18 tot 0:21). Eén nieuw idee: range(start, stop, stap). De boo
 Eerst voorspellen op het wisbordje: "Welke getallen levert range(1, 10, 3)?" Dan klikken.
 Klik 1, 2, 3: 1, 4, 7. Klik 4: het volgende zou 10 zijn, en dat is de stop. De klas let op de boogjes. Een leerling verklaart waarom de 10 ontbreekt.
 Ik wijs terug naar vorige les: start, voorwaarde, stap. Het zijn dezelfde drie onderdelen, nu op één regel.
-Bewust nog niet: een negatieve stap (aftellen). Die staat in opdracht 6 voor vwo. Vraagt iemand ernaar, dan laat ik het op de slide na de volgende zien.
+Nog niet: een negatieve stap (aftellen). Die staat in opdracht 6 voor vwo. Vraagt iemand ernaar, dan laat ik het op de slide na de volgende zien.
 -->
 
 ---
@@ -233,12 +233,12 @@ Op de volgende slide stel ik de antwoorden in en laat ik zien wat ze opleveren.
 <Getallenlijn vrij :start="2" :stop="8" :stap="2" :tot="20" />
 
 <!--
-CONTROLE 3, vervolg (0:23 tot 0:24). Bedien deze slide in het venster dat de klas ziet. Hij hangt niet aan het kliknummer.
+CONTROLE 3, vervolg (0:23 tot 0:24). Bedien deze slide in het venster dat de klas ziet.
 De knoppen min en plus veranderen start, stop en stap. Na elke verandering zijn de getallen weer verborgen: eerst voorspellen, dan Volgende of Alles.
 Hij staat klaar op antwoord A van net: range(2, 8, 2). Klik Alles: 2, 4, 6. Zet de stop op 10: nu doet de 8 mee.
 Als er tijd is: "Welke range levert 4, 8, 12, 16?" Laat een leerling het zeggen, stel het in. (Bijvoorbeeld range(4, 17, 4); met stop 16 valt de 16 af.) De lijn loopt tot 20: kies geen voorbeeld met een stop boven de 20.
 Vwo, als iemand ernaar vraagt: stap -1 met start 10 en stop 0 telt af van 10 naar 1.
-Heeft minder dan 80% het goed bij de vorige slide, dan doe ik hier twee extra voorbeelden doen voordat ik verder ga.
+Heeft minder dan 80% het goed bij de vorige slide, dan doe ik hier twee extra voorbeelden voordat ik verder ga.
 -->
 
 ---

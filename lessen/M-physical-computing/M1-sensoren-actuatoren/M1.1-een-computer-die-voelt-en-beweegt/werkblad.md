@@ -4,27 +4,7 @@ Naam: ............................................  Klas: ..............
 
 > **Zo start je.** Werk op een micro:bit of in de simulatie. Zet de regels uit `start.py` bovenaan je programma. Dan werkt hetzelfde programma op allebei.
 
-## Opdracht 1: knop A en knop B
-
-Schrijf een programma dat steeds opnieuw kijkt naar de knoppen:
-
-- knop A ingedrukt: toon `Image.HAPPY`
-- anders, knop B ingedrukt: toon `Image.SAD`
-- anders: maak het display leeg
-
-Je mag zo beginnen:
-
-```python
-while True:
-    if button_a.is_pressed():
-        display.show(Image.HAPPY)
-    ...
-    sleep(100)
-```
-
-Laat je buur zien dat het werkt. Zet een kruisje als je buur het gezien heeft: [ ]
-
-## Opdracht 2: wat staat er op het display?
+## Opdracht 1: voorspel en test knop A en knop B
 
 ```python
 while True:
@@ -37,16 +17,20 @@ while True:
     sleep(100)
 ```
 
-**a.** Wat zie je op het display? Schrijf in elke rij: leeg, blij of verdrietig.
+**a.** Voorspel wat je op het display ziet. Schrijf in elke rij: leeg, blij of verdrietig.
 
-| situatie | display |
+| situatie | voorspelling |
 | --- | --- |
 | A los, B los | |
 | A ingedrukt, B los | |
 | A los, B ingedrukt | |
 | A ingedrukt, B ingedrukt | |
 
-**b.** Dit programma heeft geen `else`. Je drukt A in en laat hem weer los. Wat staat er op het display nadat je hebt losgelaten?
+**b.** Typ het programma in de editor (met `start.py` erboven), voer het uit en vergelijk de uitkomst met je tabel. Laat je buur zien dat knop A een blij gezicht geeft. Zet een kruisje als je buur het gezien heeft: [ ]
+
+## Opdracht 2: wat gebeurt er zonder `else`?
+
+Dit programma heeft geen `else`. Je drukt A in en laat hem weer los.
 
 ```python
 while True:
@@ -55,15 +39,17 @@ while True:
     sleep(100)
 ```
 
-......................................................
-
-**c.** Wat moet je toevoegen, zodat het display weer leeg wordt als je loslaat?
+**a.** Wat staat er op het display nadat je hebt losgelaten? Leg kort uit waarom.
 
 ......................................................
 
-## Opdracht 3: je eigen programma
+**b.** Herstel het programma zodat het display weer leeg wordt als je loslaat. Voer je oplossing uit en controleer het.
 
-**a.** Schrijf een programma dat bij knop A `Image.YES` toont, bij knop B `Image.NO`, en anders het display leegmaakt. Test alle vier de knopcombinaties en schrijf op wat je ziet.
+......................................................
+
+## Opdracht 3: pas het programma aan
+
+**a.** Pas je programma uit opdracht 1 aan zodat het bij knop A `Image.YES` toont, bij knop B `Image.NO`, en anders het display leegmaakt. Test alle vier de knopcombinaties en schrijf op wat je ziet.
 
 | A | B | wat zie je? |
 | --- | --- | --- |
@@ -72,7 +58,7 @@ while True:
 | los | in | |
 | in | in | |
 
-**b.** Klaar met a? Teken dan je eigen gezicht met `display.set_pixel(x, y, 9)`. Teken het eerst op papier in een rooster van 5 bij 5.
+**b.** Klaar met a? Schrijf een eigen programma dat jouw gezicht tekent met `display.set_pixel(x, y, 9)` zodra je op een knop drukt. Teken het eerst op papier in een rooster van 5 bij 5.
 
 > **Zo werkt `set_pixel`.** `x` is de kolom, van links naar rechts (0 tot en met 4). `y` is de rij, van boven naar beneden (0 tot en met 4). 9 is de felste stand.
 

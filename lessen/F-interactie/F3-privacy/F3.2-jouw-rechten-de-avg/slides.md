@@ -246,6 +246,7 @@ De toezichthouder in Nederland. Bij een klacht onderzoekt zij het.
 <!--
 UITLEG stap 5 (0:25 tot 0:26). Kort. De AP (autoriteitpersoonsgegevens.nl) houdt toezicht, behandelt klachten en kan boetes opleggen. Je kunt ook naar de rechter. De AP heeft een voorbeeldbrief voor een inzageverzoek (jongeren van 12 tot 16 jaar mogen zelf een inzageverzoek indienen, net als hun wettelijk vertegenwoordiger; onder de 12 via de wettelijk vertegenwoordiger en vanaf 16 volledig zelfstandig). Bron: Autoriteit Persoonsgegevens, Voorbeeldbrief inzage; privacyrechten van kinderen.
 Ik zeg niet te veel: de boetes (voor de zwaarste overtredingen tot 20 miljoen euro of 4% van de wereldwijde jaaromzet, het hoogste van de twee, art. 83 lid 5 AVG) kunnen genoemd worden voor wie vraagt. Bron: Verordening (EU) 2016/679 (AVG), art. 83 lid 5.
+Wisbordvraag: "Een bedrijf reageert na zes weken niet en stuurde geen bericht over verlenging. Waar kun je een klacht indienen?" (goed: Autoriteit Persoonsgegevens).
 -->
 
 ---
@@ -311,7 +312,7 @@ Schrijf op je wisbordje de eerste zin van het onderdeel "Wat wil ik".
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36), doel 3. Ik doe de aanhef en het onderwerp voor op het bord. Daarna doen we "wie ik ben" samen en schrijft iedereen "wat wil ik" alleen.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36), doel 3. Ik doe de aanhef en het onderwerp voor op het bord. Daarna doen we "wie ik ben" samen en schrijft iedereen "wat wil ik" alleen. Twijfelt iemand, dan geef ik geen zin voor maar vraag ik: "Wat moet het bedrijf weten om Noors gegevens te vinden, en welke vragen staan in het kader?"
 Na het alleen schrijven op het wisbordje: de eerste zin van "wat wil ik". Ik loop langs en kijk of een kopie en minstens twee van de vragen erin staan: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan.
 Een fout is: alleen "wat hebt u van mij?", zonder kopie of vragen. Dan krijgt Noor mogelijk een kaal bestand. Een andere fout is: geen artikel of onderwerp. Dat is minder erg, het bedrijf begrijpt het toch.
 Heeft minder dan 80% het goed, dan doe ik opdracht 4b klassikaal.

@@ -33,17 +33,17 @@ Vaste woorden: een **klasse** is de mal ("mal" is het beeld, "klasse" de vakterm
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:12 | Uitleg stap 1 | 7 | Zet het programma naast dezelfde klasse | Zegt welke regels bij elkaar horen |
 | 0:15 | Uitleg stap 2 en voordoen | 8 | Speelt de computer: een object maken | Voorspelt de tweede kaart |
-| 0:19 | Controle 1 | 9 | Wisbordvraag | Schrijft een letter op |
+| 0:19 | Controle 1 en 2 | 9 | Twee wisbordvragen | Schrijft op |
 | 0:21 | Uitleg stap 3 en voordoen | 10 | Speelt de computer: een methode aanroepen | Zegt bij elke aanroep wie `self` is |
-| 0:25 | Controle 2 | 11 | Wisbordvraag | Schrijft een letter op |
-| 0:27 | Uitleg stap 4 en controle 3 | 12 | Wisbordvraag over twee objecten | Schrijft een letter op |
+| 0:25 | Controle 3 | 11 | Wisbordvraag | Schrijft een letter op |
+| 0:27 | Uitleg stap 4 en controle 4 | 12 | Wisbordvraag over twee objecten | Schrijft een letter op |
 | 0:30 | Begeleide inoefening | 13 | Schrijft 2a op het bord | Opdracht 2 |
 | 0:36 | Zelfstandig werken | 14 | Loopt rond, begint bij de twijfelaars | Eigen route, deels op de computer |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 7 minuten: slide 7 en 8 samen, met bij elke klik een vraag aan de klas.
 
-> **Loopt de les uit?** Klik op slide 7 klik 3 en 4 door met "dit komt zo". Is dat niet genoeg, geef dan `genees` (2b) kant-en-klaar op het bord. Daarna kort je het zelfstandig werken in tot zeven minuten; 4b en 6a tot en met 6d worden dan huiswerk. Sla slide 10 en 11, controle 3 en het exit-ticket nooit over: D1.27 rekent erop dat de leerlingen weten wat `self` is.
+> **Loopt de les uit?** Klik op slide 7 klik 3 en 4 door met "dit komt zo". Is dat niet genoeg, geef dan `genees` (2b) kant-en-klaar op het bord. Daarna kort je het zelfstandig werken in tot zeven minuten; 4b en 6a tot en met 6d worden dan huiswerk. Sla slide 10 en 11, controle 4 en het exit-ticket nooit over: D1.27 rekent erop dat de leerlingen weten wat `self` is.
 
 ## Voorkennis activeren
 
@@ -142,44 +142,46 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Welke regel maakt een speler Sam? | A (`sam = Speler("Sam")`) | 1 | Slide 8, klik 2 tot en met 6; iedereen schrijft de regel voor Yara |
-| 2 | 11 | Bij `daan.raak()`: wat is `self`? | C (het object van daan) | 2 | Slide 10, klik 4 en 5; een leerling plakt het briefje "self" op de goede kaart |
-| 3 | 12 | Twee spelers Sam; `a.raak()`; wat print `b.levens`? | D (3) | 3 | Twee kaarten op het bord, regel voor regel |
-| 4 | 13 | Opdracht 2c: de eerste regel van de uitvoer | `6 2` | 2 en 3 | 2c samen op het bord, zelfstandig werken korter |
+| 1 | 8 | Is `Speler` een klasse of een object? En `noor`? | `Speler` is een klasse, `noor` een object | 1 | Wijs op slide 8 de mal (`class Speler`) naast de kaart (`noor`) aan |
+| 2 | 9 | Welke regel maakt een speler Sam? | A (`sam = Speler("Sam")`) | 1 | Slide 8, klik 2 tot en met 6; iedereen schrijft de regel voor Yara |
+| 3 | 11 | Bij `daan.raak()`: wat is `self`? | C (het object van daan) | 2 | Slide 10, klik 4 en 5; een leerling plakt het briefje "self" op de goede kaart |
+| 4 | 12 | Twee spelers Sam; `a.raak()`; wat print `b.levens`? | D (3) | 3 | Twee kaarten op het bord, regel voor regel |
+| 5 | 13 | Opdracht 2c: de eerste regel van de uitvoer | `6 2` | 2 en 3 | 2c samen op het bord, zelfstandig werken korter |
 
-Na moment 3 zeg je de regel: "Elke keer dat je de klasse aanroept, komt er een nieuwe kaart met eigen attributen."
+Na moment 4 zeg je de regel: "Elke keer dat je de klasse aanroept, komt er een nieuwe kaart met eigen attributen."
 
 **Slide 13, 6 minuten: opdracht 2.**
 
 1. 2a samen: schrijf `leeft` op het bord en denk hardop. "Ingesprongen onder class. De eerste parameter is altijd self. Eruit komt True of False: `return self.levens > 0`."
-2. 2b in tweetallen: `genees(self, aantal)`. Eén tweetal leest voor. Wijs aan: self vooraan, de eigen parameter erachter, en bij `noor.genees(5)` geef je alleen de 5 mee.
-3. 2c alleen, daarna de eerste regel van de uitvoer op het wisbordje.
+2. 2b in tweetallen: `genees(self, aantal)`. Help met een vraag ("Welke parameter staat altijd vooraan? Van welke speler zijn de levens?"), niet met het antwoord. Eén tweetal leest voor. Wijs aan: self vooraan, de eigen parameter erachter, en bij `noor.genees(5)` geef je alleen de 5 mee.
+3. 2c alleen, daarna de eerste regel van de uitvoer op het wisbordje (moment 5).
 
 Wat een fout antwoord betekent:
 
-- Moment 1: B telt de parameters van `__init__` (self vult Python zelf in); C roept de maker zelf aan (je roept de klasse aan); D ziet een object nog als dictionary.
-- Moment 2: A haalt mal en kaart door elkaar; B leest de aanroep niet ("Wie staat er voor de punt?"); D denkt dat lege haakjes betekenen dat er niets meegaat.
-- Moment 3: A denkt dat dezelfde waarde hetzelfde object betekent; B denkt dat een naam maar één keer mag; C haalt een attribuut lezen en een methode zonder `return` door elkaar.
-- Moment 4: `6 3` vergeet dat `daan.raak()` een andere kaart raakt; `5 2` leest `genees` als toekenning; `4 2` is de 5 kwijt.
+- Moment 1: haalt mal (`class Speler`) en kaart (`noor`) door elkaar.
+- Moment 2: B telt de parameters van `__init__` (self vult Python zelf in); C roept de maker zelf aan (je roept de klasse aan); D ziet een object nog als dictionary.
+- Moment 3: A haalt mal en kaart door elkaar; B leest de aanroep niet ("Wie staat er voor de punt?"); D denkt dat lege haakjes betekenen dat er niets meegaat.
+- Moment 4: A denkt dat dezelfde waarde hetzelfde object betekent; B denkt dat een naam maar één keer mag; C haalt een attribuut lezen en een methode zonder `return` door elkaar.
+- Moment 5: `6 3` vergeet dat `daan.raak()` een andere kaart raakt; `5 2` leest `genees` als toekenning; `4 2` is de 5 kwijt.
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Begin pas als moment 2 en 4 goed gingen. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wijs de basisroute aan wie bij moment 2 of 4 twijfelde; de rest kiest zelf.
+**Slide 14, 10 minuten.** Begin pas als moment 3 en 5 goed gingen. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wijs de basisroute aan wie bij moment 3 of 5 twijfelde; de rest kiest zelf.
 
-| Opdracht | Inhoud | Basisroute | Verdiepingsroute |
-| --- | --- | --- | --- |
-| 3 | De klasse `Huisdier` lezen, op papier | in de les (5 min) | overslaan |
-| 4a | `Rekening` met `stort`, op de computer | in de les (5 min) | in de les |
-| 4b | `neem_op`: opnemen met een regel | huiswerk | in de les (samen met 4a 7 min) |
-| 4c en 4d | Een tweede rekening en `overzicht` | huiswerk | huiswerk |
-| 5 | Een klasse `Nummer` en een lijst met objecten | huiswerk | huiswerk |
-| 6a tot en met 6d | Een methode bewaakt een regel | overslaan | in de les (3 min) |
-| 6e tot en met 6i | Een tikfout in een attribuut, en `__str__` | overslaan | huiswerk |
-| 7 | Een speler met een rugzak | extra | extra |
+| Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
+| --- | --- | --- | --- | --- |
+| 3 | vastzetting | De klasse `Huisdier` lezen, op papier | in de les (5 min) | overslaan |
+| 4a | vastzetting | `Rekening` uitvoeren en de fout in `stort` herstellen | in de les (5 min) | in de les |
+| 4b | verdieping | `neem_op`: opnemen met een regel | huiswerk | in de les (samen met 4a 7 min) |
+| 4c en 4d | verdieping | Een tweede rekening en `overzicht` | huiswerk | huiswerk |
+| 5 | synthese | Een klasse `Nummer` en een lijst met objecten | huiswerk | huiswerk |
+| 6a tot en met 6d | verdieping | Een methode bewaakt een regel | overslaan | in de les (3 min) |
+| 6e tot en met 6i | verdieping | Een tikfout in een attribuut, en `__str__` | overslaan | huiswerk |
+| 7 | synthese | Een speler met een rugzak | extra | extra |
 
 Huiswerk: basisroute ongeveer 30 minuten, verdiepingsroute ongeveer 35 minuten, op de computer. Wat van de eigen route in de les niet af is, komt erbij. Opdracht 5 heeft iedereen nodig: D1.27 begint bij een lijst met objecten.
 
-Wie bij moment 2 of 4 twijfelde, werkt de eerste minuten met jou aan opdracht 3. Vraag bij opdracht 3 en 4a "Wat is je volgende stap?", bij 4b en 6 "Hoe controleer je dat?".
+Wie bij moment 3 of 5 twijfelde, werkt de eerste minuten met jou aan opdracht 3. Vraag bij opdracht 3 en 4a "Wat is je volgende stap?", bij 4b en 6 "Hoe controleer je dat?".
 
 Wat je vaak ziet:
 
@@ -220,19 +222,18 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De klasse is zelf een speler | `Speler.raak()`; moment 2, A | Zeg "klasse" voor de mal en "object" voor een kaart | Slide 8, klik 1: na `class` is er nog geen kaart | hypothese |
-| `self` moet je zelf meegeven | Moment 1, B; `noor.raak(noor)` | Slide 8, klik 3: Python vult `self` in | Slide 10, klik 4: het object voor de punt | hypothese |
-| `self` is een vast object, of alle objecten | Moment 2, B; "alle honden" | "Wie staat er voor de punt?" bij elke aanroep | Het gele briefje dat per aanroep verhuist | hypothese |
+| De klasse is zelf een speler | `Speler.raak()`; moment 1 en moment 3, A | Zeg "klasse" voor de mal en "object" voor een kaart | Slide 8, klik 1: na `class` is er nog geen kaart | hypothese |
+| `self` moet je zelf meegeven | Moment 2, B; `noor.raak(noor)` | Slide 8, klik 3: Python vult `self` in | Slide 10, klik 4: het object voor de punt | hypothese |
+| `self` is een vast object, of alle objecten | Moment 3, B; "alle honden" | "Wie staat er voor de punt?" bij elke aanroep | Het gele briefje dat per aanroep verhuist | hypothese |
 | Een attribuut kan zonder `self.` | `levens = levens - 1`; `UnboundLocalError` | Slide 10, klik 5: "de levens op de kaart van self" | "Van welke speler?" Zonder `self.` is het een tijdelijk vakje (D1.12) | hypothese |
-| Dezelfde waarden betekent hetzelfde object | Moment 3, A | Slide 10, klik 5: de kaart van daan blijft | Slide 12: twee kaarten, twee naamkaartjes | hypothese |
-| `__init__` roep je zelf aan | Moment 1, C; `noor.__init__("Noor")` | Slide 8: Python roept `__init__` aan | Slide 8, klik 2 en 3 | hypothese |
+| Dezelfde waarden betekent hetzelfde object | Moment 4, A | Slide 10, klik 5: de kaart van daan blijft | Slide 12: twee kaarten, twee naamkaartjes | hypothese |
+| `__init__` roep je zelf aan | Moment 2, C; `noor.__init__("Noor")` | Slide 8: Python roept `__init__` aan | Slide 8, klik 2 en 3 | hypothese |
 | Een klasse beschermt tegen elke fout | Denkt dat een tikfout in een attribuut een melding geeft | Slide 8, klik 5: alleen dat elke speler compleet begint | Opdracht 6e tot en met 6g | hypothese |
-| Een object is een dictionary met een andere naam | `noor["levens"]`; moment 1, D | Slide 7: dezelfde kaart, mét eigen methoden | Slide 7: andere schrijfwijze, eigen methoden | hypothese |
+| Een object is een dictionary met een andere naam | `noor["levens"]`; moment 2, D | Slide 7: dezelfde kaart, mét eigen methoden | Slide 7: andere schrijfwijze, eigen methoden | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, een paar gele plakbriefjes met "self" erop.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1 tot en met 3 zijn op papier.
-- Slide 7 gebruikt het eigen onderdeel `Vertaal`, slide 8 en 10 het gedeelde onderdeel `ObjectSpoor` (ook in D1.27). Het beeld hangt alleen aan het kliknummer.
 - De `KeyError: 'levens'` op slide 4 is in elke versie van Python 3 gelijk. De andere meldingen zijn die van Python 3.11 en nieuwer. Tot en met 3.9 ontbreekt de naam van de klasse (`__init__() missing …` in plaats van `Huisdier.__init__() missing …`).

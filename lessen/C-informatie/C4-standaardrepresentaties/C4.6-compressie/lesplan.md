@@ -79,7 +79,7 @@ Daarna twee vragen, mondeling:
 
 **Slides 10 en 11, 4 minuten.** Tweetallen, anderhalve minuut: "Bedenk codes van nullen en enen waarmee dit bericht in minder dan 48 bits past." Laat een tweetal voorlezen, bijvoorbeeld zon 0, wolk 1, regen 01. Slide 11: "Wat betekent 0 1 nu? Zon, wolk, of regen?" Daarom mag geen code het begin van een andere zijn.
 
-**Slide 15, 3 minuten.** Bedien de knoppen in het venster dat de klas ziet. Laat bij elke knop voorspellen of het plaatje kleiner wordt en of je het verschil ziet. Zeg: "De afgeronde waarden zijn weg. Je krijgt het origineel nooit meer terug."
+**Slide 15, 3 minuten.** Bedien de knoppen in het venster dat de klas ziet. Laat bij elke knop voorspellen of het plaatje kleiner wordt en of je het verschil ziet. Zeg: "De afgeronde waarden zijn weg. Je krijgt het origineel nooit meer terug." Sluit af met moment 6 op het wisbordje: "Krijg je het origineel precies terug uit een jpg of mp3, ja of nee?" (Nee: bij compressie met verlies is wat weg is echt weg.)
 
 **Slide 16, 2 minuten.** Haal het cd-getal uit C4.5 terug. Een mp3 is ongeveer elf keer kleiner, en je merkt het verschil nauwelijks.
 
@@ -116,7 +116,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 9 | Rij c als stukken | 6 10 6 2 | 1 | Op het bord: `..####..####..####......` |
 | 4 | 13 | Lees 110010 met de boom | A (regen, zon, wolk) | 2 | Slide 12 opnieuw met 110010 |
 | 5 | 14 | 14 zon, 6 wolk, 3 regen, 1 storm: hoeveel bits? | B (38) | 2 | Reken samen wolk uit (6 × 2), de rest zelf |
-| 6 | 17 | Welk bestand mag niet met verlies? | D (je werkstuk als tekst) | 3 | Nog drie voorbeelden: code, foto, rekenblad |
+| 6 | 15 | Krijg je het origineel precies terug uit een jpg of mp3, ja of nee? | Nee | 3 | Zet run-length (zonder verlies) naast afronden op slide 15 (met verlies) |
+| 7 | 17 | Welk bestand mag niet met verlies? | D (je werkstuk als tekst) | 3 | Nog drie voorbeelden: code, foto, rekenblad |
 
 Wat een fout antwoord betekent:
 
@@ -125,13 +126,14 @@ Wat een fout antwoord betekent:
 - Moment 3, 6 10 6: het laatste stuk vergeten; controleer of het optelt tot 24.
 - Moment 4, B: van rechts naar links gelezen. C: te vroeg gestopt of regen en storm verward. D: niet gezien dat 0 al een blad is.
 - Moment 5, A (24): elk uur één bit. C (36): storm één bit gegeven. D (48): nog de vaste code.
-- Moment 6, A, B of C: denkt dat alles wat groot is verlies mag hebben. Vraag: "Merk je één letter die anders is?"
+- Moment 6, ja: de leerling denkt dat je verlies kunt terugdraaien. Vraag: "Hoe weet de computer welke grijswaarde 112 eerst was?"
+- Moment 7, A, B of C: denkt dat alles wat groot is verlies mag hebben. Vraag: "Merk je één letter die anders is?"
 
 **Slide 9, 4 minuten: werkblad opdracht 1.** Rij a doe je voor, rij b doe je samen ("Met welke kleur begint de rij?"), rij c doet iedereen alleen op het wisbordje (moment 3).
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Begin pas als moment 3, 5 en 6 goed gingen. Anders doe je eerst 1d klassikaal.
+**Slide 18, 10 minuten.** Begin pas als moment 3, 5 en 7 goed gingen. Anders doe je eerst 1d klassikaal.
 
 De slide zegt het al: havo maakt 2a tot en met 2c, 3a tot en met 3c en 4a, vwo 3a tot en met 3c en 5a tot en met 5d. Wie opdracht 1 lastig vond, begint met 1d. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, is huiswerk.
 
@@ -147,7 +149,7 @@ Doe voor vwo bij de start één minuut voor aan het bord hoe je een boom bouwt: 
 | 6 | Run-length in Python | extra | extra |
 | 7 | Kan alles kleiner? | overslaan | huiswerk |
 
-Wie bij moment 3, 5 of 6 fout zat, begint met jou aan 1d. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Wie bij moment 3, 5 of 7 fout zat, begint met jou aan 1d. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -182,13 +184,13 @@ Na de les: per vraag goed … %. Let bij vraag 1 op 6 12 6 (begin met wit verget
 | Compressie maakt altijd kleiner | Moment 2, A of C | Laat het dambord voorspellen | Slide 8: 1470 bits tegen 288 | hypothese |
 | Het eerste getal is zwart | Moment 1, A | Noem steeds "begin met wit" | Rij b, waar het eerste getal 0 is | hypothese |
 | Een kortere code is altijd beter | Geeft zon 0, wolk 1, regen 01 | Laat de klas zelf codes bedenken (slide 10) | Slide 11: 0 1 kan twee dingen zijn | hypothese |
-| Een jpg of mp3 kun je terugzetten | "Dan zet ik het weer groter" | Zeg bij elke compressie of het met of zonder verlies is | Slide 15: het afgeronde is weg | hypothese |
+| Een jpg of mp3 kun je terugzetten | Moment 6, ja | Zeg bij elke compressie of het met of zonder verlies is | Slide 15: het afgeronde is weg | hypothese |
 | Met verlies is slecht | "Dat is toch kwijt" | Vraag eerst of je het verschil merkt | Slide 16: je merkt het niet, en het is elf keer kleiner | hypothese |
 | Zippen maakt elk bestand kleiner | Vraagt waarom een jpg niet kleiner wordt | Noem het dambord als tegenvoorbeeld | Opdracht 7: niet alles kan kleiner | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier met een rooster van 24 bij 12 hokjes voor slide 3, briefjes voor het exit-ticket.
 - Slide 15 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Computers met Python voor opdracht 6 (mag thuis).

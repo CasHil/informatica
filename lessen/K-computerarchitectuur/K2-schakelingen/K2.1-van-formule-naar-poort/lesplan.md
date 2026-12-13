@@ -42,7 +42,7 @@ De doelen komen pas op slide 6, na de stroomkringen: de klas ziet eerst zelf dat
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, met een voorspelvraag vooraf.
 
-> **Loopt de les uit?** Doe de tweede stroomkring (slide 5) in één minuut: de klas zegt OR zonder tabel. Kort het zelfstandig werken in tot opdracht 3 en 5a tot en met 5c, en laat opdracht 6 vallen. Sla controle 1, 3 en 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Doe de tweede stroomkring (slide 5) in één minuut: de klas zegt OR zonder tabel. Kort het zelfstandig werken in tot opdracht 3 en 5a tot en met 5c, en laat opdracht 6 vallen. Sla controle 2, 6 en 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -73,7 +73,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je met drie bits mak
 
 Zeg erbij: "Een NOT kun je niet maken met een gewone schakelaar. Daar is de poort voor."
 
-**Slides 7 en 8, 3 minuten.** Een poort is een schakelaar die door stroom wordt bediend. Laat op slide 8 eerst voorspellen wat het rondje betekent (omdraaien).
+**Slides 7 en 8, 3 minuten.** Een poort is een schakelaar die door stroom wordt bediend. Sluit slide 7 af met moment 1 op het wisbordje (poort). Laat op slide 8 eerst voorspellen wat het rondje betekent (omdraaien).
 
 **Verbinding:** op slide 4 en 5 koppel je serie en parallel aan AND en OR uit K1.1. Op slide 12 en 13 zet je formule en schakeling naast elkaar: twee manieren om hetzelfde op te schrijven.
 
@@ -88,7 +88,7 @@ Zeg erbij: "Een NOT kun je niet maken met een gewone schakelaar. Daar is de poor
 | 2 | "De NOT heeft alleen C nodig. C is 1, de NOT draait om: 0." |
 | 3 | "Nu kan de AND: 1 en 0. Dat geeft 0. De lamp blijft uit." |
 
-Zeg erbij: "Een poort reken je pas uit als al zijn ingangen bekend zijn. Dus van links naar rechts."
+Zeg erbij: "Een poort reken je pas uit als al zijn ingangen bekend zijn. Dus van links naar rechts." Sluit af met moment 3 op het wisbordje (doorrekenen).
 
 **Slide 12, 4 minuten.** `(A AND B) OR NOT C` bouwen. Laat eerst voorspellen hoeveel poorten er komen.
 
@@ -99,7 +99,7 @@ Zeg erbij: "Een poort reken je pas uit als al zijn ingangen bekend zijn. Dus van
 | 2 | "NOT C: een NOT-poort met C." |
 | 3 | "Wat blijft over? De OR tussen die twee. Hij krijgt hun uitgangen, en daarna komt de lamp." |
 
-Zeg erbij: "Je bouwt van binnen naar buiten. De laatste operator is de laatste poort voor de lamp."
+Zeg erbij: "Je bouwt van binnen naar buiten. De laatste operator is de laatste poort voor de lamp." Sluit af met moment 5 op het wisbordje (schakeling).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -107,27 +107,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Hoe heet de poort met een gebogen rug? | C (OR) | 1 | Slide 8 nog eens, eerst laten raden |
-| 2 | 11 | A = 1, B = 0, C = 0: wat staat op de draden? | A (OR 1, NOT 1, lamp aan) | 2 | Reken samen alles 0 door |
-| 3 | 13 | Welke formule hoort bij deze schakeling? | B (`(A AND NOT B) OR C`) | 3 | Schrijf samen per poort een stukje formule |
-| 4 | 15 | Hoeveel poorten heeft `(A OR B) AND (NOT A OR NOT B)`? | C (5) | 3 | Doe 2c klassikaal, met genummerde poorten |
+| 1 | 7 | Is een schakelaar die je met je hand omzet een poort? | Nee | 1 | Zeg: een poort wordt bediend door stroom uit een andere poort |
+| 2 | 9 | Hoe heet de poort met een gebogen rug? | C (OR) | 1 | Slide 8 nog eens, eerst laten raden |
+| 3 | 10 | Schrijf je bij het doorrekenen van een schakeling de formule korter? | Nee | 2 | Wijs de draden aan: doorrekenen bepaalt per draad of er 1 of 0 staat |
+| 4 | 11 | A = 1, B = 0, C = 0: wat staat op de draden? | A (OR 1, NOT 1, lamp aan) | 2 | Reken samen alles 0 door |
+| 5 | 12 | Is één losse poort zonder draden of schakelaars een schakeling? | Nee | 3 | Wijs slide 12 aan: een schakeling verbindt schakelaars, poorten en lamp |
+| 6 | 13 | Welke formule hoort bij deze schakeling? | B (`(A AND NOT B) OR C`) | 3 | Schrijf samen per poort een stukje formule |
+| 7 | 15 | Hoeveel poorten heeft `(A OR B) AND (NOT A OR NOT B)`? | C (5) | 3 | Doe 2c klassikaal, met genummerde poorten |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: gebogen en rechte rug verwisseld. B: ziet een rondje dat er niet is. D: vormen en namen nog niet gekoppeld.
-- Moment 2, B: de NOT niet omgedraaid. C: OR(1, 0) als 0 gerekend (de OR-fout uit K1.1). D: alles fout.
-- Moment 3, A: een NOT om een OR die er niet is. C: de OR te ver naar binnen. D: de NOT om de hele AND.
-- Moment 4, A (3): telt haakjes of letters. B (4): telt de twee NOT's als één. D (6): telt de lamp mee.
+- Moment 1, Ja: ziet nog geen verschil tussen een handmatige schakelaar en een poort.
+- Moment 2, A: gebogen en rechte rug verwisseld. B: ziet een rondje dat er niet is. D: vormen en namen nog niet gekoppeld.
+- Moment 3, Ja: haalt doorrekenen (waarden bepalen) en vereenvoudigen (K1.2) door elkaar.
+- Moment 4, B: de NOT niet omgedraaid. C: OR(1, 0) als 0 gerekend (de OR-fout uit K1.1). D: alles fout.
+- Moment 5, Ja: ziet een los onderdeel al als een volledige schakeling.
+- Moment 6, A: een NOT om een OR die er niet is. C: de OR te ver naar binnen. D: de NOT om de hele AND.
+- Moment 7, A (3): telt haakjes of letters. B (4): telt de twee NOT's als één. D (6): telt de lamp mee.
 
 **Slide 14, 4 minuten: werkblad opdracht 2.**
 
 1. Jij doet 2a voor op het bord: een AND-poort met een NOT erachter. "Eén operator, één poort."
-2. Samen 2b: de klas zegt waar elke poort komt.
+2. Samen 2b: vraag "Welke poort teken je het eerst?" De klas zegt waar elke poort komt.
 3. Iedereen tekent 2c alleen. Klik daarna: de schakeling verschijnt en je kunt de schakelaars aanklikken. Test A = 1, B = 0, C = 1 (lamp uit) en A = 1, B = 0, C = 0 (lamp aan).
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Begin pas als moment 4 goed ging.
+**Slide 16, 12 minuten.** Begin pas als moment 7 goed ging.
 
 De route staat op de slide: havo maakt opdracht 3, 4a tot en met 4c en 5a tot en met 5c, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
@@ -145,7 +151,7 @@ De route staat op de slide: havo maakt opdracht 3, 4a tot en met 4c en 5a tot en
 
 Huiswerk: havo ongeveer 20 minuten (4d tot en met 4f en 7), vwo ongeveer 15 minuten (7 en wat nog niet af is). Opdracht 7 vraagt een computer met Python.
 
-Wie bij moment 4 onder de balk zat, doet eerst met jou opdracht 3 (havo) of 4a (vwo). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5 en 6).
+Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 3 (havo) of 4a (vwo). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5 en 6).
 
 ## Afsluiting (exit-ticket)
 
@@ -155,7 +161,7 @@ Wie bij moment 4 onder de balk zat, doet eerst met jou opdracht 3 (havo) of 4a (
 2. Teken `NOT A OR B` als schakeling. (doel 3, antwoord: een NOT-poort op A, daarna een OR-poort met die uitgang en B)
 3. Wat snap je nog niet helemaal?
 
-Doel 2 controleer je bij moment 2 en in opdracht 3. Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 2 goed, begin K2.2 dan met één schakeling doorrekenen.
+Doel 2 controleer je bij moment 4 en in opdracht 3. Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 2 goed, begin K2.2 dan met één schakeling doorrekenen.
 
 **Slide 18.** Vooruitblik: met poorten kun je rekenen. Hoe tel je twee bits op?
 
@@ -178,13 +184,13 @@ Doel 2 controleer je bij moment 2 en in opdracht 3. Na de les: vraag 1 goed … 
 | --- | --- | --- | --- | --- |
 | Het rondje is een soort verbinding | Tekent een NOT zonder rondje (exit-ticket) | Laat voorspellen wat het rondje doet (slide 8) | Het rondje betekent omdraaien | hypothese |
 | Een poort rekent al zonder alle ingangen | Rekent de AND uit vóór de OR (slide 10) | Vraag steeds: "Zijn alle ingangen bekend?" | Pas uitrekenen als alle ingangen bekend zijn | hypothese |
-| Eén letter, één poort | Moment 4, A of D | Zeg: letters zijn schakelaars, operatoren poorten | Eén operator, één poort | hypothese |
+| Eén letter, één poort | Moment 7, A of D | Zeg: letters zijn schakelaars, operatoren poorten | Eén operator, één poort | hypothese |
 | Parallel is AND, serie is OR | Opdracht 1 omgedraaid | Eerst voorspellen, dan testen (slide 4 en 5) | In serie moet de stroom door allebei | hypothese |
 | Een draad kan 1 en 0 tegelijk zijn | Twee waarden op één draad (opdracht 3) | Geel is 1, blauw is 0 | Eén waarde per draad per stand | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, ruitjespapier, briefjes voor het exit-ticket.
 - Slide 4, 5 en 14 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Met **Wis** begin je opnieuw.
 - Een computer met Python voor opdracht 7 (mag thuis).

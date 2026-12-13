@@ -12,13 +12,13 @@
 | **Volgende les** | Vwo: D1.26 Klassen en objecten. Havo gaat verder met D2.1 Code lezen: voorspel de uitvoer |
 | **Voorkennis** | het eigen programma met kern, uitbreiding en tests (D1.23, D1.24); de eigen eisenlijst (D1.22); alle tests opnieuw na een verandering, en een melding in drie delen (D1.24); de functiekaart: naam, erin, eruit (D1.19) |
 
-De opzet van het practicum staat in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md). Het beoordelingsmodel, de handleiding voor eigen werk en AI-hulp en de lijst voor de regelvragen staan in de [antwoorden](antwoorden.md) van deze les.
+De opzet van het practicum en de weging van de acht onderdelen (70% samen, 30% alleen) staan in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md) en op het werkblad van D1.22. Geef elk onderdeel niveau 0 tot en met 3; kan een leerling de eigen code niet uitleggen, houd dan eerst een kort gesprek van vijf minuten over de code.
 
 **Voor de les.**
 
 1. Zet de inleverplek klaar (de elektronische leeromgeving of een gedeelde map) en spreek af welke bestanden erin moeten: het eindprogramma, de kopieën per les en eventueel het tekstbestand.
 2. Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's.
-3. Zet het eindprogramma van de uitleenlijst (antwoorden) klaar in de editor, voor slide 9.
+3. Zet het eindprogramma van de uitleenlijst klaar in de editor, voor slide 9.
 
 ## Leerdoelen
 
@@ -208,14 +208,13 @@ Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijke
 | Een demo is de code voorlezen | Moment 3, A; scrolt door het bestand | Slide 9: de vier onderdelen | Eerst wat het doet, dan één functie | hypothese |
 | Je laat alleen zien wat goed ging | Slaat onderdeel 4 over | Noem in je eigen demo wat niet werkt | Dat laat zien dat je je programma kent | hypothese |
 | Terugkijken is zeggen dat het leuk was | "Volgende keer beter plannen" | Reflectievraag 4 vraagt een moment | Wat gebeurde er, wat deed je, wat doe je nu anders? | hypothese |
-| Mijn partner snapt dat stuk, dus ik niet | Kan de functie van de partner niet uitleggen | De afspraak van les 1 | Zo nodig het gesprek uit de antwoorden | hypothese |
+| Mijn partner snapt dat stuk, dus ik niet | Kan de functie van de partner niet uitleggen | De afspraak van les 1 | Houd een kort mondeling gesprek over de code | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md) met de eindbalans en het eindprogramma van de uitleenlijst, het beoordelingsmodel, de lijst voor de regelvragen en de handleiding voor eigen werk en AI-hulp.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Een computer met Python per tweetal; alle werkbladen van D1.22 tot en met D1.24.
 - De inleverplek en de groepsindeling voor de demoronde.
 - Het eindprogramma van de uitleenlijst in de editor, voor slide 9.
 - Wisbordjes en stiften, naamstokjes, je lijst voor de regelvragen.
-- Slide 3 gebruikt het onderdeel `Eindbalans`, slide 6 het gedeelde onderdeel `Route`. Het beeld hangt alleen aan het kliknummer.
 - In je demo noem je de `ValueError` bij een letter waar een nummer moet: `ValueError: invalid literal for int() with base 10: 'x'`, in elke versie van Python 3 gelijk.

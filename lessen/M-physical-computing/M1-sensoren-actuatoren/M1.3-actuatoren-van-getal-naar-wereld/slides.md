@@ -35,7 +35,7 @@ VOORKENNIS (0:00 tot 0:04). Ophalen uit M1.2: omrekenen van de ruwe waarde naar 
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: C. 767 * 100 / 1023 = 74,98, afgerond 75. Wie B kiest, neemt het midden van de schaal.
 Wie dit niet kan nalopen, rekent straks de dimmer ook niet goed om: bij het voordoen doe ik dan eerst één rekenstap extra op het bord.
-Vraag mondeling, uit D1.8: "Welke getallen geeft range(3)?" (0, 1 en 2). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dat heb ik bij opdracht 2b nodig.
+Vraag mondeling, uit D1.8: "Welke getallen geeft range(3)?" (0, 1 en 2). Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Dat heb ik bij opdracht 2c nodig.
 Vervolgvraag mondeling: "En andersom: de sensor is een lamp, ik wil 75 procent. Welk getal zou dat zijn?" Ik laat de klas gokken. Dat is de les van vandaag, de andere kant op.
 -->
 
@@ -96,7 +96,7 @@ clicks: 3
 DOELEN (0:11 tot 0:12). Ik noem ze na de ontdekking.
 Waarom dit ertoe doet: een computer kent alleen getallen. Om iets in de wereld te laten gebeuren, zet je een getal om in licht, geluid of beweging. Dat is de andere helft van de keten van M1.1.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria; ik kom er bij het exit-ticket op terug.
-Doel 1 wordt gecontroleerd bij controle 1, doel 2 bij controle 2 en in het exit-ticket, doel 3 bij controle 3 en 4. Alle drie zitten ook in het exit-ticket.
+Doel 1 wordt gecontroleerd bij controle 1, doel 2 bij controle 2 en 3 en in het exit-ticket, doel 3 bij controle 4, 5 en 6. Alle drie zitten ook in het exit-ticket.
 -->
 
 ---
@@ -182,6 +182,7 @@ CONTROLE 2 (0:20 tot 0:22). Doel 2.
 Goed: B. 75 * 1023 / 100 = 767,25, afgerond 767.
 Wie A kiest, schrijft het percentage zelf als waarde: dat is 7 procent van de schaal. Wie C kiest, denkt dat 1000 het maximum is. Wie D kiest, neemt het maximum.
 Heeft minder dan 80% het goed, dan laat ik slide 9 nog een keer zien en rekenen we 25% en 50% samen na.
+CONTROLE 3 (mondeling op wisbordjes, doel 2): "Zet write_analog(512) de halve spanning op de pin, ja of nee?" Goed: nee. De pin staat steeds helemaal aan of uit, de helft van de tijd (de inschakelduur).
 -->
 
 ---
@@ -243,10 +244,11 @@ clicks: 1
 <Keuze :opties="['0', '255', '818', '1023']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:30). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 4 (0:29 tot 0:30). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. donker = 255 - 255 = 0, dus waarde = 0: de lamp is uit bij het felste licht.
 Wie D kiest, draait de richting om (licht is 0). Wie B kiest, schrijft het licht door zonder om te rekenen. Wie C kiest, rekent met 51 van de vorige slide.
 Heeft minder dan 80% het goed, dan laat ik slide 12 nog eens zien, bij klik 2, met de getallen 255 en 0.
+CONTROLE 5 (mondeling op wisbordjes, doel 3): "Een lamp die bij licht onder 100 helemaal aan gaat en anders uit: is dat een dimmer, ja of nee?" Goed: nee. Dat is aan of uit met een drempel; een dimmer rekent de sensorwaarde om naar tussenstanden.
 -->
 
 ---
@@ -278,8 +280,8 @@ Schrijf het getal op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik zet de vier regels van slide 12 in een while True-lus met sleep(200) en start hem. Op de micro:bit: ledje op pin1 als dat aangesloten is; anders zie je alleen de waarde in de uitvoer als je print(waarde) toevoegt. In de simulatie staat er een regel in de uitvoer: "pin1: analoog 818 van 1023 (80%)".
-Wij doen: één tweetal bedenkt een licht en voorspelt de waarde. Jij doet: iedereen schrijft de waarde bij licht 128 op het wisbordje en houdt het op mijn teken omhoog.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36). Ik doe: ik zet de vier regels van slide 12 in een while True-lus met sleep(200) en start hem. Op de micro:bit: ledje op pin1 als dat aangesloten is; anders zie je alleen de waarde in de uitvoer als je print(waarde) toevoegt. In de simulatie staat er een regel in de uitvoer: "pin1: analoog 818 van 1023 (80%)".
+Wij doen: één tweetal bedenkt een licht en voorspelt de waarde; bij aarzeling vraag ik: "Hoeveel is 255 min het licht?" Jij doet: iedereen schrijft de waarde bij licht 128 op het wisbordje en houdt het op mijn teken omhoog.
 Goed: 509. donker = 255 - 128 = 127, 127 * 1023 / 255 = 509,49, afgerond 509. Wie 513 of 514 schrijft, rekent met 128 in plaats van 127: de min is verkeerd gelezen. Wie 512 schrijft, neemt het midden van de pinschaal en rekent niet om.
 Ik ga pas verder als ongeveer 80% het goed heeft.
 -->
@@ -302,10 +304,10 @@ Klaar? Maak opdracht 5 of 6. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
 Tijdsindeling: opdracht 1 (waarde berekenen, op papier) 2 minuten; opdracht 2 (aan, wacht, uit; programmeren) 3 minuten; opdracht 3 (percentages naar waarden, rekenen) 2 minuten; opdracht 4 (de dimmer als functie, Python) 3 minuten; opdracht 5 en 6 zijn huiswerk of extra.
 Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
-Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1.
+Wie bij controle 4 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 1.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 

@@ -82,7 +82,7 @@ Een bedrijf belooft: "Onze tool controleert van elk programma of er een eeuwige 
 
 ## Opdracht 7: 3n+1 in Python
 
-**a.** Schrijf een functie `stappen(n)` die het 3n+1-programma uitvoert en het aantal stappen teruggeeft. Controleer: `stappen(6)` moet 8 zijn en `stappen(27)` moet 111 zijn.
+**a.** Pas de 3n+1-code uit opdracht 1 aan tot een functie `stappen(n)` die het aantal stappen teruggeeft. Controleer: `stappen(6)` moet 8 zijn en `stappen(27)` moet 111 zijn.
 
 **b.** Zoek met een lus het getal van 1 tot en met 99 met de meeste stappen. Welk getal is het, en hoeveel stappen kost het?
 

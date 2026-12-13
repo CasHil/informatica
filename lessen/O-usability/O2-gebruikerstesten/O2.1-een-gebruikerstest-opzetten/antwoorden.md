@@ -43,7 +43,7 @@ Veelgemaakte fouten: "klasgenoten" als doelgroep; een vraag zonder criterium ("W
 
 **b.** Vijf testers vinden de grote, makkelijke problemen bijna zeker, maar een zeldzaam probleem missen ze vaker wel dan niet. Ook goed: 31% is een gemiddelde uit andere projecten, en de formule gaat ervan uit dat testers elkaar niet beïnvloeden.
 
-**c.**
+**c.** Het voorbeeldprogramma print `0.31 5` (net als in de tabel: bij 5 testers is de kans 84%, dus minstens 0,8). Aangepast met een `for`-lus:
 
 ```python
 for p in (0.5, 0.31, 0.1, 0.05):

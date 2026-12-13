@@ -14,14 +14,14 @@
 
 **Aansluiting op de buurlessen.** Gebruik de woorden van I2.2 tot en met I2.4 en I3.1: *model*, *knoppen* (gewichten en bias), *trainen*, *trainingsdata*, *testdata* en *overfitten*. De drie vragen komen uit I2.6. Slide 2 haalt de scores op trainingsdata en testdata uit I3.1 terug; in het verslag heet de testdata ook "andermans data".
 
-Dit is een eindopdracht. De les is een startles: de opdracht, de beoordeling, een plan dat je aftekent en het begin van de data. De rest gebeurt thuis. Hoe zwaar de opdracht meetelt, staat in het PTA van de school; het beoordelingsmodel staat in de [antwoorden](antwoorden.md).
+Dit is een eindopdracht. De les is een startles: de opdracht, de beoordeling, een plan dat je aftekent en het begin van de data. De rest gebeurt thuis. Hoe zwaar de opdracht meetelt, staat in het PTA van de school; het beoordelingsmodel werkt met vier groepen (slide 11) en niveaus 0 tot en met 3 per onderdeel.
 
 ## Leerdoelen
 
 Aan het eind van de les kan de leerling:
 
 1. met de drie vragen uit I2.6 een probleem **kiezen** dat bij een eigen model past (toepassen). Je laat het zien met de drie vragen en een plan in vier regels (controle 1 en mijlpaal 1).
-2. **benoemen** wat er in een verslag over een model moet staan: een eerlijke test, verklaarde fouten, de herkomst van de data en een grens (onthouden). Je laat het zien met het juiste bewijs bij "het model is eerlijk" (controle 2) en twee onderdelen buiten de score (exit-ticket).
+2. **benoemen** wat er in een verslag over een model moet staan: een eerlijke test, verklaarde fouten, de herkomst van de data en een grens (onthouden). Je laat het zien met het juiste bewijs bij "het model is eerlijk" (controle 3) en twee onderdelen buiten de score (exit-ticket).
 3. een **planning** maken met mijlpalen die in de beschikbare uren past (toepassen). Je laat het zien met de planning op het planblad en een schatting van de uren op het exit-ticket.
 
 De doelen komen op slide 6, nadat de klas twee verslagen heeft vergeleken.
@@ -66,7 +66,7 @@ Brugzin: "Vandaag begint je eindopdracht. Het gaat vooral om dit: laten zien wat
 | 0 | 3 tot 5 | Een goed verslag laat zien wat niet werkt (zelf ontdekt) | Nog geen beoordelingsmodel |
 | 1 | 7 en 8 | De opdracht: een toepassing met een eigen model, in twee routes, met "weet ik niet zeker" | Geen nieuw soort model: het is dat van I3.1 |
 | 2 | 10 | Een plan in vier regels | Geen planning per uur; die staat op het werkblad |
-| 3 | 11 | De beoordeling in vier groepen, met gewicht | Geen niveaus per onderdeel; die staan in de antwoorden |
+| 3 | 11 | De beoordeling in vier groepen, met gewicht | Geen uitgewerkte niveaus per onderdeel |
 
 **Slide 3, 1 minuut.** "Twee tweetallen trainden hetzelfde model en schreven allebei een verslag. Welk verslag is beter? Zeg straks waarom."
 
@@ -91,7 +91,7 @@ Bij elke klik verschijnt de naam van een onderdeel: eerlijke test, fouten verkla
 | 3 | "Test: de score op mijn eigen berichten én op die van het andere tweetal. Ik verwacht dat de tweede lager is. Bij elke fout kijk ik welke woorden het model de verkeerde kant op duwden." |
 | 4 | "Grens: twijfelt het model, dan zegt het 'weet ik niet' en kijkt een mens. En wie benadeelt het model? Berichten in een andere taal, of met veel typefouten." |
 
-Slotzin: "Vier regels, en ik weet wat ik ga bouwen, testen en opschrijven." Haakt de klas af, stel de drie vragen dan nog eens bij een tweede voorbeeld.
+Slotzin: "Vier regels, en ik weet wat ik ga bouwen, testen en opschrijven." Stel daarna moment 2 op het wisbordje: "Het model geeft zekerheid 0,55. Geeft de toepassing een vast antwoord, of zegt hij 'weet ik niet zeker'?" (Weet ik niet zeker, zodat een mens kijkt.) Haakt de klas af, stel de drie vragen dan nog eens bij een tweede voorbeeld.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -100,12 +100,14 @@ Slotzin: "Vier regels, en ik weet wat ik ga bouwen, testen en opschrijven." Haak
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welk plan past volgens de drie vragen? | C (berichten sorteren op onderwerp) | 1 | Loop de drie vragen bij elk antwoord langs: kun je de regel opschrijven? |
-| 2 | 12 | "Het model is eerlijk." Welk bewijs hoort erbij? | A (de score per groep apart) | 2 | Terug naar slide 4, klik 3 en 4: wie benadeelt het model? |
+| 2 | 10 | Het model geeft zekerheid 0,55. Vast antwoord of "weet ik niet zeker"? | Weet ik niet zeker | 1 | Slide 10, klik 4: bij twijfel kijkt een mens |
+| 3 | 12 | "Het model is eerlijk." Welk bewijs hoort erbij? | A (de score per groep apart) | 2 | Terug naar slide 4, klik 3 en 4: wie benadeelt het model? |
 
 - Controle 1, A en D (btw, tafels): daarvoor bestaat een vaste regel. B (een boete): grote gevolgen, dus een mens beslist (I2.6).
-- Controle 2, B: de leerling vergeet dat een model de data van mensen overneemt. C: een totaalscore kan een groep verbergen die slecht scoort. D: het aantal rondes zegt niets over eerlijkheid.
+- Controle 2, vast antwoord: de leerling denkt dat twijfel toegeven betekent dat het model mislukt is.
+- Controle 3, B: de leerling vergeet dat een model de data van mensen overneemt. C: een totaalscore kan een groep verbergen die slecht scoort. D: het aantal rondes zegt niets over eerlijkheid.
 
-**Slide 13, 6 minuten.** Elk tweetal maakt het planblad op het werkblad. Loop rond en teken mijlpaal 1 af als je vier dingen ziet:
+**Slide 13, 6 minuten.** Doe eerst één voorbeeld voor route A (twee letters herkennen) samen met de klas op wisbordjes: waar komen de testdata vandaan, en wanneer zegt het programma "weet ik niet zeker"? Help met een vraag ("Van wie krijg je tekeningen die het model nog niet zag?"), niet met het antwoord. Daarna maakt elk tweetal het planblad op het werkblad. Loop rond en teken mijlpaal 1 af als je vier dingen ziet:
 
 1. De drie vragen zijn beantwoord, met als uitkomst "model" of "mens met hulp van een model".
 2. Er is een plan om testdata van een ander tweetal te krijgen.
@@ -123,11 +125,11 @@ Klopt het plan niet, zeg dan wat ontbreekt en kom terug.
 | 3 Getest | Score op eigen en andermans data, minstens één fout verklaard | Inlevermoment 2 |
 | 4 Ingeleverd en besproken | Verslag, programma, data en logboek, plus een gesprek van 5 minuten | Inleverdatum |
 
-Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na deze les. De inlevermomenten kunnen digitaal en kosten dan geen les. Het gesprek over de eigen code voer je met elke leerling apart; zie de antwoorden.
+Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na deze les. De inlevermomenten kunnen digitaal en kosten dan geen les. Het gesprek over de eigen code (vijf minuten) voer je met elke leerling apart: wijs twee regels aan (één eigen regel en één van de partner of met hulp) en vraag wat die regel doet, waarom hij er staat en wat er gebeurt als je hem verandert.
 
 ## Zelfstandig werken
 
-**Slide 14, 11 minuten.** Begin pas als controle 2 goed ging. Zeg de zes punten:
+**Slide 14, 11 minuten.** Begin pas als controle 3 goed ging. Zeg de zes punten:
 
 1. Wat: maak het planblad af en begin met je data.
 2. Hoe: in het tweetal; de eerste twee minuten zonder hulp.
@@ -146,7 +148,7 @@ Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na 
 
 Samen is dat thuis ongeveer 3 uur voor havo en 4 uur voor vwo, voor een tweetal dat het werk verdeelt. Wie in I3.1 een werkend model maakte, kan meteen aan de toepassing.
 
-Begin bij wie onder de 80% zat bij controle 1 of 2: werk de eerste minuten samen aan het planblad. Geef bij het rondlopen opmerkingen over de aanpak, geen cijfer.
+Begin bij wie onder de 80% zat bij controle 1, 2 of 3: werk de eerste minuten samen aan het planblad. Geef bij het rondlopen opmerkingen over de aanpak, geen cijfer.
 
 Wat je vaak ziet:
 
@@ -186,19 +188,17 @@ Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan d
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een hoge score is een goed model | Slide 2, A; een verslag met alleen "98%" | Slide 2: welke score meld je? | Slide 4: de test op andermans data en de verklaarde fouten | Hypothese |
-| Een computer is neutraal, dus mijn model ook | Controle 2, B; "het model is eerlijk" zonder bewijs | De drie vragen uit I2.6 | Controle 2: de score per groep apart | Hypothese |
+| Een computer is neutraal, dus mijn model ook | Controle 3, B; "het model is eerlijk" zonder bewijs | De drie vragen uit I2.6 | Controle 3: de score per groep apart | Hypothese |
 | Een verslag laat zien dat het werkt | Een verslag zonder fouten of grenzen | Slide 3 en 4: de klas kiest zelf tussen twee verslagen | Slide 4: B is beter, want het laat zien wat niet werkt | Hypothese |
 | Meer functies is beter | Een plan met drie routes tegelijk | Slide 8: kies één route | Eén route en één goed verslag | Hypothese |
-| "Weet ik niet" betekent dat het model mislukt is | Haalt "weet ik niet zeker" weg | Slide 10, klik 4: de grens hoort in het plan | Een toepassing die weet wanneer een mens moet kijken, is beter | Hypothese |
+| "Weet ik niet" betekent dat het model mislukt is | Controle 2, vast antwoord; haalt "weet ik niet zeker" weg | Slide 10, klik 4: de grens hoort in het plan | Een toepassing die weet wanneer een mens moet kijken, is beter | Hypothese |
 | Hulp van een chatbot is altijd fout of altijd goed | Plakt code zonder die te begrijpen | Het logboek: hulp noemen | De regelvragen in het gesprek | Hypothese |
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- I3.2` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md): routes, planblad, mijlpalen, eisen, verslagsjabloon, regels voor hulp van een chatbot, controlelijst en logboek. [Antwoorden](antwoorden.md): beoordelingsmodel, gesprek, voorbeeldverslag en de antwoorden op de wisbordvragen.
-- Map [`materiaal/`](materiaal/model.py): `model.py` (een model voor elke lijst getallen met doel 0 of 1), `tekst.py` (berichten omzetten in getallen), `herken_tekening.py` en `herken_bericht.py` (voorbeeldtoepassingen met "weet ik niet zeker"), en `berichten_voorbeeld.txt` en `berichten_test.txt` (bedachte berichten over sport en school). Route A gebruikt ook `leer.py` en `voorbeelden.txt` uit I3.1.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (routes, planblad, mijlpalen, eisen, verslagsjabloon, regels voor hulp van een chatbot, controlelijst en logboek), één per tweetal.
+- Bestanden bij deze les: [`model.py`](materiaal/model.py) (een model voor elke lijst getallen met doel 0 of 1), `tekst.py` (berichten omzetten in getallen), `herken_tekening.py` en `herken_bericht.py` (voorbeeldtoepassingen met "weet ik niet zeker"), en `berichten_voorbeeld.txt` en `berichten_test.txt` (berichten over sport en school). Route A gebruikt ook `leer.py` en `voorbeelden.txt` uit I3.1.
 - Een computer met Python 3.11 of nieuwer per tweetal. Er zijn geen extra bibliotheken nodig.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Slide 4 gebruikt het onderdeel `Verslagen`.
-- De percentages op de slides (95%, 70%, 98%, 71%) zijn voorbeelden. De scores in het voorbeeldverslag zijn gemeten: 24 van 24 op de trainingsdata en 11 van 12 op de testdata, met 40 woorden.
-- Niet te controleren: hoe de school de inlevermomenten en de gesprekken inplant, en hoe zwaar de eindopdracht meetelt (PTA). Vraag het na bij de sectie.
+- De percentages op de dia's (95%, 70%, 98%, 71%) zijn voorbeelden.
+- Stem de inlevermomenten, gesprekken en weging voor het schoolexamen (PTA) vooraf af met de sectie.

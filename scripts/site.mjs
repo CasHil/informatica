@@ -198,7 +198,7 @@ function siteLink(href, env) {
   const doel = resolve(dirname(env.bestand), decodeURI(padDeel))
   if (!doel.startsWith(root + sep)) return null
   const rel = posixPad(relative(root, doel))
-  const vast = { 'curriculum.md': '/#domeinen', 'lesmodel.md': '/lesmodel/norm/', 'zo-werken-de-lessen.md': '/lesmodel/', 'bronnen.md': '/bronnen/', 'README.md': '/' }
+  const vast = { 'curriculum.md': '/#domeinen', 'zo-werken-de-lessen.md': '/lesmodel/', 'bronnen.md': '/bronnen/', 'README.md': '/' }
   if (vast[rel]) return vast[rel] + (vast[rel].includes('#') ? '' : frag)
   if (!rel.startsWith('lessen/')) return null
   let map = doel
@@ -525,8 +525,8 @@ function voorpagina() {
 <section class="blok over">
 <h2>Over deze lessen</h2>
 <p>Elke les duurt 50 minuten en volgt hetzelfde <a href="/lesmodel/">lesmodel</a>: leerlingen ontdekken eerst zelf het idee, daarna volgt uitleg in kleine stappen, met controle van begrip op wisbordjes. Het lesplan zegt per fase wat je doet en wat een fout antwoord betekent.</p>
-<p>De lessen zijn gemaakt met hulp van AI (Claude). Bovenaan elk lesplan staat welk model de les bouwde en nakeek.${config.nakijken === 'markeer' ? ' Feiten die nog niet met een bron zijn gecontroleerd, zijn gemarkeerd.' : ''}${config.antwoorden ? '' : ' De antwoorden staan niet op deze site, zodat je de werkbladen ook als huiswerk kunt geven.'} Werkvormen van anderen, zoals Informatica Unplugged, staan bij <a href="/bronnen/">Bronnen</a>.</p>
-<p>In een deck ga je met het pijltje naar rechts naar de volgende stap. Met <kbd>o</kbd> zie je alle dia's, en de presentatorweergave met notities open je via het menu linksonder.</p>
+<p>De lessen zijn gemaakt met hulp van AI.${config.nakijken === 'markeer' ? ' Feiten die nog niet met een bron zijn gecontroleerd, zijn gemarkeerd.' : ''}${config.antwoorden ? '' : ' De antwoorden staan niet op deze site, zodat je de werkbladen ook als huiswerk kunt geven.'} Werkvormen van anderen, zoals Informatica Unplugged, staan bij <a href="/bronnen/">Bronnen</a>.</p>
+<p>In de dia's ga je met het pijltje naar rechts naar de volgende stap. Met <kbd>o</kbd> zie je alle dia's, en de presentatorweergave met notities open je via het menu linksonder.</p>
 </section>`
   schrijf('/', pagina({ titel: `${config.titel}: alle lessen`, beschrijving: `${volgorde.length} lessen informatica voor havo en vwo, met decks, lesplannen en werkbladen.`, klasse: 'home', inhoud }))
 
@@ -549,8 +549,8 @@ ${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>
   }
 
   // /lesmodel/ explains to teachers why a lesson is built the way it is; the norm that lesson
-  // writers follow (lesmodel.md) is one level deeper. The first heading and paragraph of the
-  // explanation go into the panel.
+  // writers follow (lesmodel.md) is internal and not published. The first heading and paragraph
+  // of the explanation go into the panel.
   {
     const bestand = join(root, 'zo-werken-de-lessen.md')
     // The figure is our own SVG (scripts/lesgolf.svg); Markdown only lets safe tags through.
@@ -564,7 +564,7 @@ ${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>
       inhoud: `<section class="paneel"><p class="pad"><a href="/">Alle lessen</a></p><h1>${kop}</h1><p class="lead">${lead}</p></section>\n<article class="tekst uitleg">${rest}</article>`,
     }))
   }
-  for (const [bestand, pad, titel] of [['lesmodel.md', '/lesmodel/norm/', 'Lesmodel: de norm'], ['bronnen.md', '/bronnen/', 'Bronnen']]) {
+  for (const [bestand, pad, titel] of [['bronnen.md', '/bronnen/', 'Bronnen']]) {
     const tekst = readFileSync(join(root, bestand), 'utf8')
     schrijf(pad, pagina({ titel: `${titel} | ${config.titel}`, inhoud: `<article class="tekst los">${render(tekst, join(root, bestand))}</article>` }))
   }
@@ -595,10 +595,10 @@ function stijl() {
   for (const g of [300, 700, 900]) copyFileSync(diaFont.bestand(g), join(uit, 'fonts', `${anker(diaFont.familie)}-${g}.woff2`))
   writeFileSync(join(uit, 'site.css'), `${faces.join('\n')}\n${readFileSync(join(root, 'scripts', 'site.css'), 'utf8')}`)
   // The visualisations lived at /vis/ until 12 December 2026; old links keep working.
-  writeFileSync(join(uit, '_redirects'), '/vis /visualisaties/ 301\n/vis/* /visualisaties/:splat 301\n')
+  writeFileSync(join(uit, '_redirects'), '/vis /visualisaties/ 301\n/vis/* /visualisaties/:splat 301\n/lesmodel/norm/ /lesmodel/ 301\n')
   writeFileSync(join(uit, '_headers'), `/dia/*/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n`)
   writeFileSync(join(uit, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.domein}/sitemap.xml\n`)
-  const urls = ['/', '/lesmodel/', '/lesmodel/norm/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/visualisaties/', ...visAlle.map(visPad)] : [])]
+  const urls = ['/', '/lesmodel/', '/bronnen/', ...domeinen.map((d) => `/domein/${d.slug}/`), ...volgorde.flatMap((c) => [`/les/${c}/`, `/les/${c}/werkblad/`]), ...(visAlle.length ? ['/visualisaties/', ...visAlle.map(visPad)] : [])]
   writeFileSync(join(uit, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${config.domein}${u}</loc></url>`).join('\n')}\n</urlset>\n`)
 }
 

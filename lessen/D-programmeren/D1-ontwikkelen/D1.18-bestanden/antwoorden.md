@@ -69,7 +69,7 @@ Veelgemaakte fout: `print(regel)` zonder `strip()`. Dan staat er een lege regel 
 
 ## Opdracht 3
 
-**a.** (T2) Eén mogelijke oplossing:
+**a.** (T2) Met `"w"` wist het programma elke keer het bestand, dus bij de tweede keer staat alleen `Noor` in `gasten.txt`. Aangepaste oplossing met `"a"`:
 
 ```python
 naam = input("Wie ben jij? ")
@@ -255,7 +255,7 @@ with open("cijfers.txt", "a", encoding="utf-8") as bestand:
 
 Bij de tweede keer uitvoeren leest het programma vijf leerlingen en is het gemiddelde 6.9 (34.5 gedeeld door 5). Let op: elke keer uitvoeren zet Tess er nog een keer achter. Dat is wat `"a"` doet.
 
-Valkuil: staat er in `cijfers.txt` geen regeleinde achter de laatste regel (de leerling drukte in de teksteditor niet op Enter na `Yara;4B;7.0`), dan komt Tess achter Yara op dezelfde regel: `Yara;4B;7.0Tess;4A;7.5`. De tweede keer uitvoeren stopt dan met `ValueError: could not convert string to float: '7.0Tess'`. Het werkblad waarschuwt hiervoor. Het is dezelfde fout als bij moment 2: `"a"` schrijft precies achter het laatste teken. Herstellen: het bestand openen in de teksteditor en de regel op de goede plaats splitsen.
+Valkuil: staat er in `cijfers.txt` geen regeleinde achter de laatste regel (de leerling drukte in de teksteditor niet op Enter na `Yara;4B;7.0`), dan komt Tess achter Yara op dezelfde regel: `Yara;4B;7.0Tess;4A;7.5`. De tweede keer uitvoeren stopt dan met `ValueError: could not convert string to float: '7.0Tess'`. Het werkblad waarschuwt hiervoor. Het is dezelfde fout als bij moment 5: `"a"` schrijft precies achter het laatste teken. Herstellen: het bestand openen in de teksteditor en de regel op de goede plaats splitsen.
 
 **e.** (I) Een spatie kan ook in een gegeven zelf voorkomen, bijvoorbeeld in een naam als "Anne Fleur" of "Van Dijk". `split(" ")` zou die naam in twee stukken knippen, en dan staat de klas op de verkeerde plek. Een puntkomma komt in namen, klassen en cijfers niet voor.
 

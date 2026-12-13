@@ -63,11 +63,13 @@ Veelgemaakte fouten: 2 · 50 = 100 of 50² = 2500 in plaats van 2⁵⁰.
 
 ## Opdracht 6
 
-**a.** (T1) De tijden hangen af van de computer. Eén meting: 0,001 s, 0,003 s, 0,014 s, 0,063 s en 0,28 s. Een schoolcomputer is vaak twee tot drie keer trager. Kijk vooral naar 14 voorwerpen en meer.
+**a.** (T1) 2¹⁸ = 262 144 rugzakken. Twee voorwerpen erbij is 2 · 2 = 4 keer zoveel rugzakken, dus ongeveer 4 keer zoveel tijd (iets meer, want elke rugzak heeft ook twee voorwerpen extra om na te kijken).
 
-**b.** (T2) Ongeveer 4 tot 5 keer zoveel. Twee voorwerpen erbij is 2 · 2 = 4 keer zoveel rugzakken, en elke rugzak kost iets meer werk.
+**b.** (T1) De tijden hangen af van de computer. Eén meting: 0,001 s, 0,003 s, 0,014 s, 0,063 s en 0,28 s. Een schoolcomputer is vaak twee tot drie keer trager. Kijk vooral naar 14 voorwerpen en meer.
 
-**c.** (T2) Van 18 naar 24 is drie keer "twee erbij": ongeveer 4³ = 64 keer zoveel tijd. Bij 0,28 seconde voor 18 voorwerpen is dat ongeveer 18 seconden; op een tragere computer ongeveer een minuut. Wie 2 · 6 = 12 keer zegt, rekent lineair: laat 20 en 22 voorwerpen uitrekenen.
+**c.** (T2) Ongeveer 4 tot 5 keer zoveel. Twee voorwerpen erbij is 2 · 2 = 4 keer zoveel rugzakken, en elke rugzak kost iets meer werk.
+
+**d.** (T2) Van 18 naar 24 is drie keer "twee erbij": ongeveer 4³ = 64 keer zoveel tijd. Bij 0,28 seconde voor 18 voorwerpen is dat ongeveer 18 seconden; op een tragere computer ongeveer een minuut. Wie 2 · 6 = 12 keer zegt, rekent lineair: laat 20 en 22 voorwerpen uitrekenen.
 
 ## Exit-ticket
 
@@ -75,10 +77,11 @@ Veelgemaakte fouten: 2 · 50 = 100 of 50² = 2500 in plaats van 2⁵⁰.
 2. (T1) 3¹⁰ = 59 049 (doel 2). Veelgemaakte antwoorden: 30 (10 × 3) en 100 (10²): keer drie met plus drie of een macht verward.
 3. (T2) Kleuren: de kinderen zijn knopen, een ruzie is een kant, de teams zijn kleuren (doel 3). Veelgemaakte antwoorden: rugzak ("verdelen over"), of geen van beide.
 
-## Controlemomenten in het deck (voor de docent)
+## Controlemomenten (slides)
 
-- Moment 1 (slide 8): 4 + 3 + 2 + 1 + 2 = 12 kg, dus antwoord B.
-- Moment 2 (slide 9): 2²⁰ = 1 048 576, ruim een miljoen, antwoord D.
-- Moment 3 (slide 11): alleen kant A-H botst, antwoord C.
-- Moment 4 (slide 14): klussen met dezelfde medewerker (kant), tijdvakken: kleuren, antwoord B.
-- Moment 5 (slide 16): rugzak, geen, kleuren.
+- Moment 1 (slide 7): Nee, de lijst voorwerpen is de kandidaat en 30 is de waarde.
+- Moment 2 (slide 8): 4 + 3 + 2 + 1 + 2 = 12 kg, dus antwoord B.
+- Moment 3 (slide 9): 2²⁰ = 1 048 576, ruim een miljoen, antwoord D.
+- Moment 4 (slide 11): alleen kant A-H botst, antwoord C.
+- Moment 5 (slide 14): klussen met dezelfde medewerker (kant), tijdvakken: kleuren, antwoord B.
+- Moment 6 (slide 16): rugzak, geen, kleuren.

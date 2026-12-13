@@ -43,7 +43,7 @@ De doelen komen pas op slide 5: de klas ontdekt eerst zelf dat 11111111 als -1 w
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten, en de klas zegt de stappen mee. Het tempo is hoog, vooral bij de overstap op 0:23.
 
-> **Loopt de les uit?** Sla slide 10 over (het bereik komt terug in opdracht 2c) en slide 15. Kort het zelfstandig werken in tot opdracht 2 en 5a. Sla moment 3, 4 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 10 over (het bereik komt terug in opdracht 2c) en slide 15. Kort het zelfstandig werken in tot opdracht 2 en 5a. Sla moment 4, 5 en 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -80,6 +80,8 @@ Ging vraag 2 van het exit-ticket van C4.2 slecht, zet dan eerst samen één hexg
 4. Slide 4 geeft het een naam: twee-complement. Zeg dat het voor elke lengte werkt.
 
 Helpende vragen: "Wat staat er na 11111110?" en "Wat moet 11111111 plus 1 geven?"
+
+**Slide 10, 2 minuten.** Laat de klas voorspellen wat er na 127 komt en klik tot -127. Sluit af met moment 3 op het wisbordje: "Geeft 100 plus 50 in een byte met min-teken overloop, ja of nee?" (Ja: 150 is groter dan 127; 100 plus 5 past nog wel.)
 
 **Slides 12 en 13, 5 minuten.**
 
@@ -126,26 +128,28 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welk getal is 11110000? | B (-16) | 1 | Slide 6 opnieuw met 11110000 |
 | 2 | 9 | Hoe schrijf je -6 als byte? | A (11111010) | 1 | Op het bord: -3 (11111101), teruglezen |
-| 3 | 11 | Schrijf -20 als byte | 11101100 | 1 | Op het bord: -9; daarna alleen opdracht 2 |
-| 4 | 16 | Waarom is `0.1 + 0.2` niet precies `0.3`? | C | 2 | Slide 14 opnieuw, klik 3 tot en met 6 |
-| 5 | 18 | Welke vergelijking is veilig? | B (`round`) | 3 | Slide 17 opnieuw, dan samen `0.1 * 3 == 0.3` |
+| 3 | 10 | Geeft 100 plus 50 in een byte met min-teken overloop, ja of nee? | Ja | 1 | Wijs op slide 10 aan dat het bereik bij 127 stopt |
+| 4 | 11 | Schrijf -20 als byte | 11101100 | 1 | Op het bord: -9; daarna alleen opdracht 2 |
+| 5 | 16 | Waarom is `0.1 + 0.2` niet precies `0.3`? | C | 2 | Slide 14 opnieuw, klik 3 tot en met 6 |
+| 6 | 18 | Welke vergelijking is veilig? | B (`round`) | 3 | Slide 17 opnieuw, dan samen `0.1 * 3 == 0.3` |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (240): gelezen als gewoon getal. C (-112): de eerste bit als min-teken, de rest gewoon gelezen. D (-15): een rekenfout.
-- Moment 2 en 3: B of 11101011 is omgedraaid zonder de 1 erbij. C of 10010100 is alleen een 1 vooraan gezet. D of 00010100 is het min-teken vergeten.
-- Moment 4, A: "Python heeft een bug." B: Python bewaart wel kommagetallen, maar sommige bij benadering. D: groot en klein verward met precies.
-- Moment 5, A: rechtstreeks vergelijken geeft False. C: `int` maakt er 0 van. D: het verschil is ongeveer 5,6 · 10⁻¹⁷, niet 0.
+- Moment 2 en 4: B of 11101011 is omgedraaid zonder de 1 erbij. C of 10010100 is alleen een 1 vooraan gezet. D of 00010100 is het min-teken vergeten.
+- Moment 3, nee: de leerling denkt aan het bereik tot 255 van een gewoon getal. Vraag: "Wat is het grootste positieve getal in een byte met min-teken?"
+- Moment 5, A: "Python heeft een bug." B: Python bewaart wel kommagetallen, maar sommige bij benadering. D: groot en klein verward met precies.
+- Moment 6, A: rechtstreeks vergelijken geeft False. C: `int` maakt er 0 van. D: het verschil is ongeveer 5,6 · 10⁻¹⁷, niet 0.
 
 **Slide 11, 3 minuten: werkblad opdracht 1.**
 
 - 1a (11111110) doe je op het bord; de klas zegt mee. Antwoord -2.
-- 1b (10110000) in tweetallen. Antwoord -80.
-- 1c en 1d alleen, daarna moment 3 op het wisbordje. Antwoord 11101100.
+- 1b (10110000) in tweetallen. Vraag wie vastloopt: "Welke plek staat helemaal links, en telt die mee?" Antwoord -80.
+- 1c en 1d alleen, daarna moment 4 op het wisbordje. Antwoord 11101100.
 
 ## Zelfstandig werken
 
-**Slide 19, 11 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Ging het niet goed, doe dan eerst 1c klassikaal en laat iedereen alleen opdracht 2 maken.
+**Slide 19, 11 minuten.** Begin pas als moment 4, 5 en 6 goed gingen. Ging het niet goed, doe dan eerst 1c klassikaal en laat iedereen alleen opdracht 2 maken.
 
 De slide zegt het al: havo maakt opdracht 2, 4 en 5a, vwo opdracht 2b, 5a tot en met 5c, 6a en 6b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de rest van opdracht 5 (vwo ook 6c en 6d). Wat niet af is, en opdracht 7, is huiswerk (computer nodig).
 
@@ -159,7 +163,7 @@ De slide zegt het al: havo maakt opdracht 2, 4 en 5a, vwo opdracht 2b, 5a tot en
 | 6 | Waarom het recept werkt, 16 en 32 bits, 0,1 in bits | overslaan | 6a en 6b in de les, rest huiswerk |
 | 7 | Python: `format`, `bijna_gelijk` | huiswerk | huiswerk |
 
-Wie bij moment 3, 4 of 5 fout zat, begint met jou aan opdracht 2a. Loop daarna eerst langs wie twijfelde. Vraag "Hoe controleer je dat?" (opdracht 2: teruglezen) of "Wat is je volgende stap?" (opdracht 4 en 5). Wat je veel ziet: het min-teken vergeten, en omdraaien zonder de 1 erbij.
+Wie bij moment 4, 5 of 6 fout zat, begint met jou aan opdracht 2a. Loop daarna eerst langs wie twijfelde. Vraag "Hoe controleer je dat?" (opdracht 2: teruglezen) of "Wat is je volgende stap?" (opdracht 4 en 5). Wat je veel ziet: het min-teken vergeten, en omdraaien zonder de 1 erbij.
 
 ## Afsluiting (exit-ticket)
 
@@ -192,15 +196,15 @@ Na de les: vraag 1 goed … %. Vraag 2: 11110111 … %, 11110110 … %, anders �
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De eerste bit is alleen een min-teken | Moment 1, C (-112) | Noem op slide 6 elke plek met zijn waarde | De eerste plek telt -128, de rest gewoon | hypothese |
-| Omdraaien is genoeg | Moment 2, B; moment 3, 11101011 | Zeg het recept altijd in drie stappen | Slide 8, klik 2; laat 5 + (-5) zien | hypothese |
-| Een byte past op elk getal | Opdracht 2d: "128" | Laat op slide 10 eerst voorspellen | Na 127 komt -128 | hypothese |
-| De computer rekent fout met kommagetallen | Moment 4, A | Verklaar slide 12 nog niet | Slide 14 en 15: vast aantal bits, afkappen | hypothese |
+| Omdraaien is genoeg | Moment 2, B; moment 4, 11101011 | Zeg het recept altijd in drie stappen | Slide 8, klik 2; laat 5 + (-5) zien | hypothese |
+| Een byte past op elk getal | Moment 3, nee; opdracht 2d: "128" | Laat op slide 10 eerst voorspellen | Na 127 komt -128 | hypothese |
+| De computer rekent fout met kommagetallen | Moment 5, A | Verklaar slide 12 nog niet | Slide 14 en 15: vast aantal bits, afkappen | hypothese |
 | Kleine getallen passen altijd precies | "0,3 is toch klein" bij slide 13 | Laat eerst 0,75 en 0,625 maken | Alleen breuken met een macht van 2 onder de streep passen | hypothese |
-| `==` is genoeg bij kommagetallen | Moment 5, A | Toon op slide 17 de vergelijking pas na het afronden | Eerst afronden | hypothese |
+| `==` is genoeg bij kommagetallen | Moment 6, A | Toon op slide 17 de vergelijking pas na het afronden | Eerst afronden | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor de voorspelling op slide 12 en het exit-ticket.
 - Computers met Python voor opdracht 7 (mag thuis). De uitvoer `0.30000000000000004` en `0.10000000000000000555` is hetzelfde in elke Python 3 op een gewone computer.
 - Slide 13 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

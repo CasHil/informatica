@@ -173,7 +173,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 2 op een regel zon
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python, op het scherm dat de klas ziet, om bij slide 13 `007`, `700` en `000` in te typen.
 - Bron: de regel voor `decinteger` is vereenvoudigd uit de Python Language Reference, "Lexical analysis", "Integer literals" (https://docs.python.org/3/reference/lexical_analysis.html#integer-literals, geraadpleegd 7 december 2026). De echte regel staat ook underscores toe en zet de nullen apart in `zerointeger`. De vereenvoudigde regel is met Python getoetst voor alle rijtjes cijfers tot lengte 4: geen verschillen.

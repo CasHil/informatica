@@ -41,7 +41,7 @@ De doelen komen pas op slide 6, na de dozen: de klas vindt de drie regels eerst 
 
 Het langste stuk uitleg achter elkaar is slide 7 tot 9: 4 minuten, met een klik per tabel en de klas die meezegt.
 
-> **Loopt de les uit?** Laat de klas de tabel van doos 3 samen invullen en sla slide 12 (haakjes) over. Kort het zelfstandig werken in tot opdracht 3 en 5. Sla controle 1, 3 en 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de klas de tabel van doos 3 samen invullen en sla slide 12 (haakjes) over. Kort het zelfstandig werken in tot opdracht 3 en 5. Sla controle 2, 6 en 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -75,7 +75,7 @@ Vraag daarna mondeling: "Hoeveel bits heeft een lamp die aan of uit kan zijn?" G
 
 Helpende vragen: "Bij welke stand brandt de lamp?" en "Welke doos laat de lamp het vaakst branden?"
 
-**Slides 7 tot 9, 4 minuten.** Elke klik toont de kolom van één doos. Zeg bij slide 7: "Let op de volgorde 00, 01, 10, 11. Dat is binair tellen, zoals in C4.1." Wijs bij slide 8 naar de laatste rij: "Allebei 1, en toch 1."
+**Slides 7 tot 9, 4 minuten.** Elke klik toont de kolom van één doos. Zeg bij slide 7: "Let op de volgorde 00, 01, 10, 11. Dat is binair tellen, zoals in C4.1." Laat de klas op het wisbordje antwoorden op moment 1 (waarheidstabel) en vraag: "Regen is 1 en jas is 0. Wat geeft regen AND jas?" (0). Wijs bij slide 8 naar de laatste rij: "Allebei 1, en toch 1." Vraag op het wisbordje: "Kaartje is 0 en pas is 1. Wat geeft kaartje OR pas?" (1). Vraag bij slide 9 op het wisbordje: "Deur open is 1. Wat geeft NOT deur open?" (0).
 
 **Verbinding:** op slide 7 koppel je AND aan `and` uit slide 2 (D1.6). Op slide 14 wijs je rij 3 aan: dat is de som van slide 11.
 
@@ -90,6 +90,8 @@ Helpende vragen: "Bij welke stand brandt de lamp?" en "Welke doos laat de lamp h
 | 2 | "Wat reken ik eerst? NOT hoort alleen bij B, en NOT gaat voor AND. NOT 0 is 1. Nu staat er 1 AND 1." |
 | 3 | "1 AND 1 is 1. De uitkomst is 1." |
 
+Sluit slide 11 af met moment 3 op het wisbordje (wel of geen formule).
+
 **Slide 12, 2 minuten.** `NOT (A OR B)` met A = 0 en B = 1, met dezelfde zinnen. Bij klik 2: "Er staan haakjes, dus daar begin ik. 0 OR 1 is 1. Pas daarna het NOT." Zeg erbij: "Zonder haakjes hoort NOT alleen bij A."
 
 **Slide 14, 4 minuten.** De tabel van `A AND NOT B`. Laat de klas elke kolom voorspellen voordat je klikt.
@@ -99,34 +101,42 @@ Helpende vragen: "Bij welke stand brandt de lamp?" en "Welke doos laat de lamp h
 | 1 | "Ik begin met het deel dat voorgaat: NOT B. B is 0 in rij 1 en 3, dus daar staat een 1." |
 | 2 | "Nu de AND van A en de kolom hiernaast. Alleen in rij 3 zijn ze allebei 1." |
 
+Sluit slide 14 af met moment 5 op het wisbordje (wat is een tussenkolom).
+
 ## Begeleide inoefening en controle van begrip
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | A OR B bij A = 1 en B = 1 | A (1) | 1 | Loop de laatste rij van de OR-tabel samen na |
-| 2 | 13 | NOT A OR B bij A = 0 en B = 1 | D (1) | 2 | Nog een voorbeeld: `NOT A AND B` bij A = 1, B = 0 |
-| 3 | 15 | Laatste kolom van NOT A OR B | C (1 1 0 1) | 3 | Doe samen kolom NOT A, dan de OR |
-| 4 | 17 | Laatste kolom van NOT (A OR B) | D (1 0 0 0) | 2 en 3 | Doe opdracht 2b klassikaal |
+| 1 | 7 | Je schrijft alleen de stand op waarbij de lamp brandt. Is dat een waarheidstabel? | Nee | 1 | Wijs op slide 7 alle vier de rijen aan: elke stand hoort erbij |
+| 2 | 10 | A OR B bij A = 1 en B = 1 | A (1) | 1 | Loop de laatste rij van de OR-tabel samen na |
+| 3 | 11 | Is `A + B` een formule met AND, OR en NOT? | Nee | 2 | Zet `A + B` naast `A AND NOT B`: hier reken je alleen met AND, OR en NOT |
+| 4 | 13 | NOT A OR B bij A = 0 en B = 1 | D (1) | 2 | Nog een voorbeeld: `NOT A AND B` bij A = 1, B = 0 |
+| 5 | 14 | Is de laatste kolom van een tabel een tussenkolom? | Nee | 3 | Wijs `NOT B` en de laatste kolom aan: een tussenkolom is één tussenstap |
+| 6 | 15 | Laatste kolom van NOT A OR B | C (1 1 0 1) | 3 | Doe samen kolom NOT A, dan de OR |
+| 7 | 17 | Laatste kolom van NOT (A OR B) | D (1 0 0 0) | 2 en 3 | Doe opdracht 2b klassikaal |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (0): de leerling leest OR als "het een of het ander, niet allebei".
-- Moment 2, B: de leerling zet haakjes om `A OR B`. NOT geldt alleen voor wat er direct achter staat.
-- Moment 2, A: OR gelezen als AND. C: de leerling denkt dat NOT 0 gelijk is aan 0.
-- Moment 3, A: alleen de tussenkolom NOT A. B: kolom B. D: de hele formule omgedraaid.
-- Moment 4, A: het NOT vergeten. B: NOT (A AND B) gerekend. C: AND in plaats van OR.
+- Moment 1, Ja: de leerling denkt dat een waarheidstabel alleen de 1-gevallen toont.
+- Moment 2, B (0): de leerling leest OR als "het een of het ander, niet allebei".
+- Moment 3, Ja: de leerling ziet `+` als onderdeel van dezelfde rekentaal met 1 en 0.
+- Moment 4, B: de leerling zet haakjes om `A OR B`. NOT geldt alleen voor wat er direct achter staat.
+- Moment 4, A: OR gelezen als AND. C: de leerling denkt dat NOT 0 gelijk is aan 0.
+- Moment 5, Ja: de leerling haalt een tussenstap en de einduitkomst door elkaar.
+- Moment 6, A: alleen de tussenkolom NOT A. B: kolom B. D: de hele formule omgedraaid.
+- Moment 7, A: het NOT vergeten. B: NOT (A AND B) gerekend. C: AND in plaats van OR.
 
 **Slides 16 en 17, 5 minuten: werkblad opdracht 2.**
 
 1. Jij doet 2a voor: kolom NOT B op het bord, de klas zegt voor. "Eerst de tussenstap, dan de OR."
-2. Samen: de laatste kolom van 2a, rij voor rij (1 0 1 1).
-3. Iedereen maakt 2b alleen. Daarna moment 4 op het wisbordje.
+2. Samen: de laatste kolom van 2a, rij voor rij (1 0 1 1). Vraag bij twijfel: "Welke twee kolommen kijk je nu na?"
+3. Iedereen maakt 2b alleen. Daarna moment 7 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 18, 10 minuten.** Begin pas als moment 4 goed ging.
+**Slide 18, 10 minuten.** Begin pas als moment 7 goed ging.
 
 De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, vwo opdracht 3c, 3d, 4c, 4d en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 of 7.
 
@@ -143,7 +153,7 @@ De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, v
 
 Huiswerk: havo ongeveer 15 minuten (4c, 4d en 6), vwo ongeveer 12 minuten (6 en wat nog niet af is). Opdracht 6 vraagt een computer met Python.
 
-Wie bij moment 4 onder de balk zat, doet eerst met jou opdracht 2b. Vraag tijdens het rondlopen: "Welke operator reken je eerst, en waarom?" (opdracht 3) of "Hoe controleer je je tabel?" (opdracht 4).
+Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 2b. Vraag tijdens het rondlopen: "Welke operator reken je eerst, en waarom?" (opdracht 3) of "Hoe controleer je je tabel?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -174,15 +184,15 @@ Na de les: vraag 1 beide goed … %, één goed … %, fout … %. Vraag 2: 0 �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| OR is "het een of het ander, niet allebei" | Moment 1, B | De klas vult de OR-doos zelf in (slide 5) | De laatste rij van de OR-tabel; `or` in Python | hypothese |
-| NOT geldt voor alles wat erna komt | Moment 2, B | "NOT hoort alleen bij B" (slide 11) | `NOT A OR B` naast `NOT (A OR B)` (slide 12) | hypothese |
+| OR is "het een of het ander, niet allebei" | Moment 2, B | De klas vult de OR-doos zelf in (slide 5) | De laatste rij van de OR-tabel; `or` in Python | hypothese |
+| NOT geldt voor alles wat erna komt | Moment 4, B | "NOT hoort alleen bij B" (slide 11) | `NOT A OR B` naast `NOT (A OR B)` (slide 12) | hypothese |
 | AND en OR zijn hetzelfde | Verwisselt de kolommen | Eerst de regel van de doos, dan de naam | "Wanneer brandt hij alleen bij 1 1?" | hypothese |
 | Een tabel kan zonder tussenkolom | Rekenfouten in langere formules | Elke tussenstap een eigen kolom (slide 14) | Slide 14 nog eens | hypothese |
 | 1 is een getal, niet "waar" | Rekent 1 + 1 = 2 | Slide 7: 1 betekent aan, of waar | Een bit is 1 of 0, zoals True en False | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 5 (de dozen) is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Met **Wis** begin je opnieuw.
 - Een computer met Python voor opdracht 6 (mag thuis).

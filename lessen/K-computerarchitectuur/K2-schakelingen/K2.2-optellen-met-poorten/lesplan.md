@@ -42,7 +42,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat optellen uit een 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 7 minuten, met een voorspelvraag voor elke klik.
 
-> **Loopt de les uit?** Laat klik 4 en 5 van slide 11 vallen en doe alleen 1 + 1 + 1. Kort het zelfstandig werken in tot opdracht 1 en 2 (havo) of 1, 2b en 4a (vwo). Sla controle 3 en 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat klik 4 en 5 van slide 11 vallen en doe alleen 1 + 1 + 1. Kort het zelfstandig werken in tot opdracht 1 en 2 (havo) of 1, 2b en 4a (vwo). Sla controle 4 en 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -70,7 +70,7 @@ Vraag daarna mondeling: "Wat geeft A OR B als A = 1 en B = 1?" Goed is 1. Dat he
 3. Helpende vraag: "In welke rij verschilt rechts van OR?"
 4. Slide 5: de naam XOR, de "exclusieve of": 1 als de bits verschillen. Een leerling zegt het in eigen woorden.
 
-**Slide 8, 3 minuten.** Laat bij elke klik eerst som en overdracht voorspellen. Een leerling legt uit waarom de overdracht alleen bij 1 + 1 aan gaat. Zeg: "Half betekent: er is nog geen ingang voor de overdracht van rechts."
+**Slide 8, 3 minuten.** Laat bij elke klik eerst som en overdracht voorspellen. Een leerling legt uit waarom de overdracht alleen bij 1 + 1 aan gaat. Zeg: "Half betekent: er is nog geen ingang voor de overdracht van rechts." Sluit af met moment 2 op het wisbordje (halve opteller).
 
 **Slide 10, 2 minuten.** Wijs de middelste kolom aan: 1 + 0 + de overdracht. "Kan de halve opteller dit?" Nee, hij heeft maar twee ingangen.
 
@@ -98,27 +98,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Welke invoer geeft bij XOR een 1? | C (A = 1 en B = 0) | 1 | Slide 4 rij voor rij: "Zijn ze verschillend?" |
-| 2 | 9 | A = 1 en B = 1: wat komt eruit? | B (som 0, overdracht 1) | 1 | Slide 3: 1 + 1 is twee, binair 10 |
-| 3 | 12 | Waarom drie ingangen? | A (overdracht van de kolom ernaast) | 2 | Slide 10: de middelste kolom |
-| 4 | 14 | A = 1, B = 0, Oin = 1: wat komt eruit? | D (som 0, overdracht 1) | 3 | Reken 1 + 0 + 1 samen door, draad voor draad |
+| 2 | 8 | Heeft een halve opteller een ingang `Oin` voor de overdracht van rechts? | Nee | 1 | Wijs slide 8 aan: een halve opteller heeft alleen A en B |
+| 3 | 9 | A = 1 en B = 1: wat komt eruit? | B (som 0, overdracht 1) | 1 | Slide 3: 1 + 1 is twee, binair 10 |
+| 4 | 12 | Waarom drie ingangen? | A (overdracht van de kolom ernaast) | 2 | Slide 10: de middelste kolom |
+| 5 | 14 | A = 1, B = 0, Oin = 1: wat komt eruit? | D (som 0, overdracht 1) | 3 | Reken 1 + 0 + 1 samen door, draad voor draad |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: XOR verward met OR. A: kijkt naar "gelijk" in plaats van "verschillend". D: naam en regel niet gekoppeld.
-- Moment 2, A: som en overdracht verwisseld, of 1 + 1 = 1. C: 1 + 1 = 11 (drie). D: 1 + 1 levert niets op.
-- Moment 3, B: denkt aan drie getallen; het zijn twee getallen en één overdracht. C: poort en blok door elkaar. D: ziet de ingang als overbodig.
-- Moment 4, A: `Oin` genegeerd. B: 1 + 1 niet als 10 gerekend.
+- Moment 2, Ja: verwart halve opteller met een opteller die ook een overdracht van rechts meeneemt.
+- Moment 3, A: som en overdracht verwisseld, of 1 + 1 = 1. C: 1 + 1 = 11 (drie). D: 1 + 1 levert niets op.
+- Moment 4, B: denkt aan drie getallen; het zijn twee getallen en één overdracht. C: poort en blok door elkaar. D: ziet de ingang als overbodig.
+- Moment 5, A: `Oin` genegeerd. B: 1 + 1 niet als 10 gerekend.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
 1. Jij doet rij 2 (0 + 0 + 1) op het bord: eerst x en e, dan f, som en Ouit.
 2. Samen rij 4 (0 + 1 + 1): "Wat is de volgende draad?"
 3. Iedereen doet rij 6 en 8 alleen. De controle uit het kader helpt: tel de enen.
-4. Klik na ongeveer 4 minuten de uitkomsten van rij 2, 4 en 8. Rij 6 klik je niet: die is moment 4.
+4. Klik na ongeveer 4 minuten de uitkomsten van rij 2, 4 en 8. Rij 6 klik je niet: die is moment 5.
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Begin pas als moment 4 goed ging. Ging het niet goed, doe dan rij 5 tot en met 8 samen en houd 8 minuten over.
+**Slide 15, 12 minuten.** Begin pas als moment 5 goed ging. Ging het niet goed, doe dan rij 5 tot en met 8 samen en houd 8 minuten over.
 
 De route staat op de slide: havo maakt opdracht 1, 2a, 2b en 3, vwo opdracht 1, 2b, 4a en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
@@ -136,7 +138,7 @@ De route staat op de slide: havo maakt opdracht 1, 2a, 2b en 3, vwo opdracht 1, 
 
 Huiswerk: havo ongeveer 5 minuten (2c), vwo ongeveer 17 minuten (2c, 4b en 4c). Opdracht 4b vraagt een computer met Python.
 
-Wie bij moment 4 onder de balk zat, doet eerst met jou rij 1, 3, 5 en 7 van opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 5; tel de enen).
+Wie bij moment 5 onder de balk zat, doet eerst met jou rij 1, 3, 5 en 7 van opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 5; tel de enen).
 
 ## Afsluiting (exit-ticket)
 
@@ -168,14 +170,14 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 som 1 en Ouit 1 … %
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | XOR is hetzelfde als OR | Moment 1, B | Vergelijk rij voor rij (slide 4) | Bij 1 en 1 geeft XOR 0 en OR 1 | hypothese |
-| 1 + 1 = 11 | Moment 2, C | Zeg hardop: "Twee is binair 10" | Slide 3: 1 + 1 is twee, binair 10 | hypothese |
-| Een volledige opteller telt drie getallen op | Moment 3, B | Zeg: twee getallen en één overdracht | Slide 10: de middelste kolom | hypothese |
+| 1 + 1 = 11 | Moment 3, C | Zeg hardop: "Twee is binair 10" | Slide 3: 1 + 1 is twee, binair 10 | hypothese |
+| Een volledige opteller telt drie getallen op | Moment 4, B | Zeg: twee getallen en één overdracht | Slide 10: de middelste kolom | hypothese |
 | De overdracht verdwijnt aan het eind | Laat Ouit weg (exit-ticket vraag 3) | Vraag bij elke uitkomst: "En de overdracht?" | Opdracht 2: Ouit hoort bij de uitkomst | hypothese |
 | Poorten rekenen een voor een | Vraagt "wie rekent eerst?" | Zeg dat alle poorten tegelijk werken | Het signaal moet alleen even door de rij (K2.4) | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4b (mag thuis).
 - Slide 8 en 11 tekenen de poorten in dezelfde vorm als K2.1, met de naam erin. Een draad met een 1 is dik en donker, een draad met een 0 dun en lichtpaars.

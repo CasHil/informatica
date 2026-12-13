@@ -110,7 +110,7 @@ class Rekening:
             print("Te weinig saldo")
 ```
 
-De uitvoer van de test bij a is `50`. De uitvoer van de test bij b:
+De foute versie print `20` (de tweede storting overschrijft de eerste in plaats van erbij te tellen). Met `self.saldo = self.saldo + bedrag` is de uitvoer van de test bij a `50`. De uitvoer van de test bij b:
 
 ```text
 30

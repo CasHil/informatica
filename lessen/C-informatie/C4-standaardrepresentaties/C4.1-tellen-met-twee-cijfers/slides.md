@@ -123,7 +123,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze volgen bewust na het kaartenspel: de leerlingen hebben het idee dan al zelf gevonden. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
+DOELEN (0:12 tot 0:13). Ze volgen na het kaartenspel: de leerlingen hebben het idee dan al zelf gevonden. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: alles op een computer is uiteindelijk een rij van deze nullen en enen: getallen, tekst, beeld, geluid. Wie weet hoe getallen erin staan, snapt de rest van dit blok.
 Doel 1 en 2 controleren we met wisbordjes op slide 10 en 12 en op het werkblad. Doel 3 op slide 14 en in het exit-ticket.
 -->
@@ -205,7 +205,8 @@ clicks: 7
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: het aantal getallen bij n bits is 2 tot de macht n (2 ** n, uit D1.4). Eerst voorspellen: "Met 4 bits zijn het er 16. Hoeveel met 8?" Dan klikken.
 Klik per klik wijs ik op de gele rij: 2, 4, 8, 16 ... De klas let op die rij en een leerling verklaart waarom elke extra bit het aantal verdubbelt. Het grootste getal is steeds één minder dan het aantal, want 0 telt mee.
 Bij 8 bits: 256 getallen, van 0 tot en met 255. Acht bits samen heten een byte. Dit is de eenheid waarin computers geheugen tellen.
-Bewust niet: kilobyte, megabyte en gigabyte, en niet waarom het er acht zijn.
+CONTROLE 3 op het wisbordje: "Is 1011 een byte, ja of nee?" (Nee: dat zijn vier bits; een byte heeft acht bits.) Wie ja schrijft, vraag ik: "Hoeveel bits telt een byte?"
+Niet in deze les: kilobyte, megabyte en gigabyte, en niet waarom het er acht zijn.
 -->
 
 ---
@@ -217,7 +218,7 @@ clicks: 1
 <Keuze :opties="['64', '36', '12', '128']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: 2 tot de macht 6 is 64.
+CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: 2 tot de macht 6 is 64.
 Wie 36 kiest, rekent 6 keer 6 (6 ** 2): de macht omgedraaid. Wie 12 kiest, rekent 6 keer 2. Wie 128 kiest, rekent 2 tot de macht 7: één bit te veel.
 Vervolgvraag: "En het grootste getal?" 63, niet 64. Dat komt terug in het exit-ticket (255 in plaats van 256).
 Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de gele rij loopt van 2 tot 128.
@@ -239,7 +240,7 @@ clicks: 3
 UITLEG hulpmiddel (0:29 tot 0:31). Geen nieuw idee, een controlemiddel. Eerst voorspellen, dan klikken. De klas zegt wat eruit komt voor bin(13): ze kennen het antwoord van slide 11. Ik zeg waarop ze letten: de 0b ervoor. Een leerling verklaart waarom int("1101", 2) 13 geeft. Ik loop de regels na en noem de waarden hardop.
 bin() geeft een tekst met 0b ervoor. int("1101", 2) leest een tekst als binair getal en geeft een gewoon getal. Het getal tussen aanhalingstekens is dus tekst, net als bij input().
 Gebruik: reken eerst met de hand, controleer dan met Python. Python rekent niet voor jou.
-Bewust niet: hex() en 0b in je eigen programma.
+Niet in deze les: hex() en 0b in je eigen programma.
 -->
 
 ---
@@ -257,7 +258,7 @@ Opdracht 2 op je werkblad. Bij 37 schrijf je op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Werkblad opdracht 2.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 2.
 2a (6): ik doe het op het bord, de klas zegt het mee: 4 past, 2 past, 1 niet: 110. 2b (19): in tweetallen, vijf kaarten: 16 past, 8 niet, 4 niet, 2 en 1 wel: 10011. 2c (37): alleen, zes kaarten: 32, 16, 8, 4, 2, 1.
 Na 2c: wisbordje omhoog. Dan klikken: 100101. Wie 10101 schrijft, laat een 0 weg: dat zijn vijf cijfers voor zes kaarten (en het is 21). Wie 100100 schrijft, laat de laatste 1 vallen terwijl er nog 1 bij moest (dat is 36).
 Wie 37 niet haalt, loopt nu vast bij het zelfstandig werken: samen 2c nog eens uitschrijven, met de rest erbij.
@@ -276,7 +277,8 @@ clicks: 3
 VERBREDING (0:37 tot 0:38). Eerst voorspellen: "Is XIV een binair getal? Wat is het verschil met 1110?" Dan klikken.
 Klik 1: bij decimaal en binair bepaalt de plek wat een teken waard is. Dat is het idee van vandaag, ook bij 14. Klik 2: Romeins telt tekens op en trekt soms af (IV is 5 min 1). Daar maakt de plek bijna niets uit: X is altijd 10. Klik 3: waarom een computer binair kiest: twee standen per plek, een nul, en vaste regels om te rekenen.
 Een leerling verklaart: wat is de X in XIV waard, en wat is de 1 in 14 waard? Neem het getal 99 of 255 met de schuifbalk als er tijd is.
-Bewust niet: rekenregels van Romeinse getallen, getallen boven 255 (zie ook de pagina op de website).
+CONTROLE 6 op het wisbordje: "Bepaalt bij Romeinse getallen de plek de waarde van elk teken, ja of nee?" (Nee: een X is altijd 10.) Wie ja schrijft, vraag ik: "Hoeveel is de X waard in IX en in XI?"
+Niet in deze les: rekenregels van Romeinse getallen en getallen boven 255.
 Loopt de les uit: sla deze slide over.
 -->
 
@@ -298,9 +300,9 @@ Klaar? Opdracht 7, of 5 op de computer. Ik kijk mee.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, of 5 op de computer).
-Wie bij controle 4 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->
 

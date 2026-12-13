@@ -98,7 +98,7 @@ DE ROUTE (0:08 tot 0:10). Uitleg stap 1. Dit plaatje komt elke les terug.
 Je werkt in een tweetal aan één programma. De typer typt, de meelezer leest het ontwerp voor en bedenkt de test. Per functie wissel je.
 Bij elke mijlpaal laat je iets zien. Vandaag: mijlpaal 1, het ontwerp. Zonder mijlpaal 1 begint les 2 niet.
 Het programma en het werkblad lever je in les 4 in voor een cijfer. Hoe ik beoordeel, staat op het werkblad. Het belangrijkste: je moet elke regel van je programma kunnen uitleggen.
-Hier zeg ik ook of een AI-hulp mag, en waarvoor (mijn keuze: zie de antwoorden van D1.25). De drie regels over eigen werk staan op het werkblad.
+Hier zeg ik ook of een AI-hulp mag, en waarvoor (helemaal niet, of alleen voor uitleg zonder code over te nemen). De drie regels over eigen werk staan op het werkblad.
 Vragen over het cijfer beantwoord ik straks aan tafel, niet nu.
 -->
 

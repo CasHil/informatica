@@ -186,7 +186,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %, eigenscha
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine voor vwo.
 - Opdracht 5 vraagt een computer met Python (thuis).
 - Slide 5, 12, 15 en 19 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

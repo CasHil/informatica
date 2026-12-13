@@ -185,7 +185,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op een vergeten 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md). De tekening bij opdracht 1 staat in `afb/`.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 1 staat in `afb/`.
 - Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket.
 - Geen computer nodig.
 - Slide 10, klik 3 noemt de compiler. In de taalreferentie van Python (docs.python.org/3/reference/) beschrijft het hoofdstuk "Lexical analysis" de woorden en "Full Grammar specification" de opbouw. Die hoofdstuktitels zijn niet opnieuw gecontroleerd; kijk ze na voor je ze noemt.

@@ -153,7 +153,7 @@ De eerste `V` van het knipperen geeft geen nieuwe regel, want het display toonde
 ## Controlevragen en exit-ticket
 
 - Slide 2: A (open).
-- Moment 1: B. Moment 2: C (herstel). Moment 3: A. Moment 4: B. Moment 5: aan.
+- Moment 1: B. Moment 2: Nee. Moment 3: C (herstel). Moment 4: A. Moment 5: B. Moment 6: aan.
 
 Exit-ticket:
 

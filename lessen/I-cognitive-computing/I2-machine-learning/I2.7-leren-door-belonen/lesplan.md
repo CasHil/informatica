@@ -12,7 +12,7 @@
 | **Volgende les** | I3.3 Onder de motorkap: gradiënten volgen |
 | **Voorkennis** | het model met knoppen, de fout en leren als stapjes bijstellen (I2.2, I2.4); trainen met een lus waarin een proef alleen blijft als hij beter is (I2.4); `for`, `if`, lijsten en functies met `return` (D1.8, D1.13, D1.11); `random.randint` en `random.uniform` uit de bibliotheek `random` (D1.21, I2.4); `random.random()` is nieuw en wordt op slide 15 in één zin uitgelegd |
 
-Woorden in deze les: **beloning** (een getal dat het systeem na een keuze krijgt), **schatting** (wat het systeem denkt dat een keuze gemiddeld oplevert, tussen 0 en 1), **verrassing** (beloning min schatting), **verkennen** (een keuze proberen terwijl een andere er beter uitziet) en **benutten** (de keuze met de hoogste schatting nemen). Agent, omgeving, actie, Q-waarde, epsilon-greedy en discount komen niet voor. De 0,9 in opdracht 5 krijgt geen naam: "een beloning die later komt, telt iets minder."
+Woorden in deze les: **beloning** (een getal dat het systeem na een keuze krijgt), **schatting** (wat het systeem denkt dat een keuze gemiddeld oplevert, tussen 0 en 1), **verrassing** (beloning min schatting), **verkennen** (een keuze proberen terwijl een andere er beter uitziet) en **benutten** (de keuze met de hoogste schatting nemen). Engelse vaktaal zoals omgeving, actie, Q-waarde, epsilon-greedy en discount komt niet voor. De 0,9 in opdracht 5 krijgt geen naam: "een beloning die later komt, telt iets minder."
 
 I3.3 haalt de stap uit deze les op in de ophaalvraag.
 
@@ -64,7 +64,7 @@ Vraag daarna mondeling:
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 5 | Je leert van beloning, niet van een goed antwoord | Schatting, verkennen |
-| 1 | 7 en 8 | Twee manieren van leren: voorbeelden met het goede antwoord, of alleen een beloning | Agent, omgeving, actie |
+| 1 | 7 en 8 | Twee manieren van leren: voorbeelden met het goede antwoord, of alleen een beloning | Engelse vaktaal (omgeving, actie) |
 | 2 | 9 en 10 | Een schatting per keuze, die een vijfde van de verrassing opschuift | Een formule met symbolen |
 | 3 | 13 en 14 | Soms verkennen: alleen de beste kiezen loopt vast | Hoe je de beste kans op verkennen berekent |
 | 4 | 15 en 16 | Dezelfde stappen in Python | Een beloning die later komt (alleen opdracht 5) |
@@ -137,7 +137,7 @@ Wat een fout antwoord betekent:
 **Slide 11, 5 minuten: werkblad opdracht 2.** Automaat D, schatting 0,50: munt, munt, niets.
 
 1. Trekking 1 doe jij voor; die staat al in de tabel.
-2. Trekking 2 samen: de klas zegt voor (0,60, verrassing 0,40, verandering 0,08), jij klikt: 0,68.
+2. Trekking 2 doe je samen met de klas op wisbordjes. Help met een vraag ("Wat was de schatting, en hoe groot is dus de verrassing?"), niet met het antwoord. (0,60, verrassing 0,40, verandering 0,08; jij klikt: 0,68.)
 3. Trekking 3 alleen, 1 minuut. Daarna moment 3.
 
 ## Zelfstandig werken
@@ -194,8 +194,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,44 … %, 0,50 of 1,00 … % (stapje v
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6 (mag thuis), zonder extra bibliotheken. `random.seed(212)` geeft iedereen dezelfde getallen.
-- Slide 4 is interactief en hangt niet aan het kliknummer: bedien hem in het venster dat de klas ziet. De uitkomsten van de automaten liggen vast (twee sets van 30 per automaat), zodat de les herhaalbaar is. Merkt een leerling dat, zeg dan: "Het zijn vaste toevalsgetallen, net als met `random.seed`."
+- Slide 4 is interactief. Bedien hem in het venster dat de klas ziet. De uitkomsten van de automaten liggen vast (twee sets van 30 per automaat), zodat de les herhaalbaar is. Merkt een leerling dat, zeg dan: "Het zijn vaste toevalsgetallen, net als met `random.seed`."
 - De getallen op slide 9 en 13 zijn met Python berekend. De lijnen op slide 13 komen uit `speel(212, epsilon=...)` van opdracht 6, de gemiddelden (30, 57 en 50) uit 1000 keer spelen (opdracht 6d).

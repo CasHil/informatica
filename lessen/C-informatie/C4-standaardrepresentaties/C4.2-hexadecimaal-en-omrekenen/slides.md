@@ -114,7 +114,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze volgen bewust na het ontdekken: de leerlingen hebben het kortschrift dan zelf gevonden.
+DOELEN (0:12 tot 0:13). Ze volgen na het ontdekken: de leerlingen hebben het kortschrift dan zelf gevonden.
 Waarom dit ertoe doet: hex is de schrijfwijze van de informatica voor wat in een computer zit. Kleurcodes, adressen en bestanden in de volgende lessen laten je hex zien. Wie het niet leest, ziet alleen een muur van tekens. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we met wisbordjes op slide 9 en 11, doel 2 op slide 14 en 16, doel 3 op slide 16 en in het exit-ticket.
 -->
@@ -131,7 +131,7 @@ clicks: 2
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: de zestien tekens en wat ze waard zijn. Eerst voorspellen: "Wat is 0111?" (7). Klik 1: de eerste tien tekens zijn gewoon de cijfers.
 Klik 2: de letters. Ik leg uit: A is 10, B is 11, C is 12, D is 13, E is 14, F is 15. F is dus het grootste teken, vier enen: 1111.
 Benoem dat de kolom decimaal hier hetzelfde is als in C4.1: 1011 is 8 + 2 + 1 is 11, en 11 is B. Je hoeft de tabel niet uit je hoofd te leren: je kunt elk groepje met de kaarten van 8, 4, 2, 1 uitrekenen.
-Bewust niet: kleine letters (a tot en met f mag ook, de waarde is gelijk).
+Niet in deze les: kleine letters (a tot en met f mag ook, de waarde is gelijk).
 -->
 
 ---
@@ -162,6 +162,7 @@ Klik 1: "Ik zet een streep in het midden: twee groepjes van vier. Vanaf rechts b
 Klik 2: "Eerste groepje: 1011. Open zijn 8, 2 en 1. Dat is 11. Welk teken is 11? B."
 Klik 3: "Tweede groepje: 1100. Open zijn 8 en 4. Dat is 12. Welk teken is 12? C. Dus 10111100 is BC."
 Vanaf klik 3 zegt de klas de drie vragen mee. Ik benoem dat een byte altijd twee hextekens is: 8 bits, twee groepjes.
+CONTROLE 2 op het wisbordje: "Is BC een ander getal dan 10111100, ja of nee?" (Nee: hetzelfde getal, korter geschreven.) Wie ja schrijft, vraag ik: "Welk decimaal getal zijn ze allebei?"
 -->
 
 ---
@@ -173,7 +174,7 @@ clicks: 1
 <Keuze :opties="['00111111', '11110011', '00011111', '00110001']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:23). Doel 1: de andere kant op. Wisbordjes, tegelijk omhoog. Daarna klikken: 3 is 0011 en F is 1111, dus 00111111.
+CONTROLE 3 (0:21 tot 0:23). Doel 1: de andere kant op. Wisbordjes, tegelijk omhoog. Daarna klikken: 3 is 0011 en F is 1111, dus 00111111.
 Wie 11110011 kiest, zet de groepjes in de verkeerde volgorde (F eerst). Wie 00011111 kiest, schrijft 3 als 0001: alleen de laagste kaart is open, de kaart van 2 vergeten. Wie 00110001 kiest, leest F als 1.
 Hint: elk teken wordt apart vier bits. 3 is 2 + 1, dus 0011. F is 15, dus alle vier open.
 Minder dan 80% goed: nog één voorbeeld op het bord, A5 naar bits (1010 0101), de klas zegt het mee.
@@ -191,7 +192,7 @@ clicks: 4
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: bij twee hextekens telt het linkse zestien keer. Voorspel eerst: "Is 3F groter of kleiner dan 3 plus F?" Ik zeg waarop de klas let: het zestien keer. Een leerling verklaart daarna waarom het linkse teken zwaarder telt.
 Hardop denken, één klik per stap. Klik 1: "Net als bij 3407: de plek links is meer waard. Hier is dat 16 keer, want een groepje heeft 16 mogelijkheden." Klik 2: "3 is 3 en F is 15." Klik 3: "3 keer 16 is 48. 15 keer 1 is 15." Klik 4: "48 plus 15 is 63."
 Controle via bits: 3F is 0011 1111 is 32 + 16 + 8 + 4 + 2 + 1 = 63. Het klopt.
-Bewust niet: drie of meer hextekens (vwo, opdracht 6).
+Niet in deze les: drie of meer hextekens (vwo, opdracht 6).
 -->
 
 ---
@@ -217,7 +218,7 @@ clicks: 1
 <Keuze :opties="['105', '165', '15', '255']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: A is 10, 10 keer 16 is 160, plus 5 is 165.
+CONTROLE 4 (0:28 tot 0:29). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: A is 10, 10 keer 16 is 160, plus 5 is 165.
 Wie 105 kiest, schrijft A als 10 en zet de 5 erachter (10 en 5 achter elkaar): de plek links is 16 keer, niet 10 keer. Wie 15 kiest, telt A + 5. Wie 255 kiest, denkt dat alles met een letter FF is.
 Minder dan 80% goed: terug naar slide 12, klik 1 tot en met 4 met A5.
 -->
@@ -233,6 +234,7 @@ UITLEG stap 4 (0:29 tot 0:33). Eén nieuw idee: een kleurcode is #RRGGBB: drie b
 De 24 bits van het begin van de les waren deze code: 1F1D52. Laat de klas zien dat de kleur op het scherm de donkerblauwe kleur van de slides is.
 Voorspel eerst: "Wat is #FFFFFF?" Ik zeg waarop de klas let: de drie waarden naast de kleur. Typ het of klik op wit: alles op 255. "En #000000?" Zwart. Daarna typ ik #F2B705 (zonnebloem): F2 is 242 rood, B7 is 183 groen, 05 is 5 blauw.
 Vraag: "Waarom is hex hier handig?" Een byte is altijd precies twee tekens, dus een kleurcode is altijd zes tekens lang. In decimaal wisselt de lengte (0 tot 255). Een leerling verklaart dit in eigen woorden.
+CONTROLE 5 op het wisbordje: "Is #3C7A0 een geldige kleurcode, ja of nee?" (Nee: een kleurcode heeft altijd zes tekens, twee per byte.) Wie ja schrijft, vraag ik: "Hoeveel hextekens heeft één byte?"
 Dit is een invoerveld: tikken werkt in het venster dat de klas ziet.
 -->
 
@@ -257,11 +259,11 @@ Opdracht 2. Bij 2b en 2c schrijf je op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 en 5 (0:33 tot 0:38). Werkblad opdracht 2.
+BEGELEIDE INOEFENING en CONTROLE 6 en 7 (0:33 tot 0:38). Werkblad opdracht 2.
 2a (10110011 naar hex): ik doe het op het bord, de klas zegt het mee: 1011 is 11 is B, 0011 is 3. B3.
-2b (90 naar hex, wij doen): in tweetallen, dan CONTROLE 4 op het wisbordje, daarna klik 1: 90 // 16 is 5, 90 % 16 is 10, en 10 is A. Dus 5A. Wie A5 schrijft, zet de tekens in de verkeerde volgorde. Wie 90 schrijft, heeft niets omgezet. Wie 5 10 schrijft, vergeet dat 10 één teken moet worden.
-2c (jij doet): #3C7A00, hoeveel groen? Alleen. CONTROLE 5 op het wisbordje, daarna klik 2: de middelste twee tekens zijn 7A: 7 keer 16 is 112, plus 10 is 122. Wie 3C noemt, kijkt naar het rode deel. Wie 7 noemt, leest alleen het eerste teken van het paar.
-Minder dan 80% goed bij controle 4 of 5: samen nog één voorbeeld op het bord (A0 naar decimaal, en het groene deel van #0C1F40) en het zelfstandig werken beperken tot opdracht 3a, 3b en 4.
+2b (90 naar hex, wij doen): in tweetallen, dan CONTROLE 6 op het wisbordje, daarna klik 1: 90 // 16 is 5, 90 % 16 is 10, en 10 is A. Dus 5A. Wie A5 schrijft, zet de tekens in de verkeerde volgorde. Wie 90 schrijft, heeft niets omgezet. Wie 5 10 schrijft, vergeet dat 10 één teken moet worden.
+2c (jij doet): #3C7A00, hoeveel groen? Alleen. CONTROLE 7 op het wisbordje, daarna klik 2: de middelste twee tekens zijn 7A: 7 keer 16 is 112, plus 10 is 122. Wie 3C noemt, kijkt naar het rode deel. Wie 7 noemt, leest alleen het eerste teken van het paar.
+Minder dan 80% goed bij controle 6 of 7: samen nog één voorbeeld op het bord (A0 naar decimaal, en het groene deel van #0C1F40) en het zelfstandig werken beperken tot opdracht 3a, 3b en 4.
 -->
 
 ---
@@ -282,9 +284,9 @@ Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 6 en 7 goed gingen.
 Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, of 5 op de computer).
-Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
 -->
 

@@ -71,11 +71,11 @@ Vraag daarna: "Een bedrijf mag iets omdat het een reden heeft. Is het dan ook go
 1. Slide 3: "Het Lindehof wil een slimme deur. Bij elke stap schrijf je J of N bij opdracht 1a. Eerst schrijven, dan kijken."
 2. Slide 4: per klik komt er een trede bij. Iedereen houdt J of N omhoog, en jij zet per trede een staafje voor de N's op het bord. Ongeveer een minuut per trede.
 3. Geen discussie tot alle vijf er staan. Vraag dan: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, een andere grens. Hoe kan dat?"
-4. Slide 5: "Dit is een dilemma: twee goede dingen botsen." Het woord komt pas nu.
+4. Slide 5: "Dit is een dilemma: twee goede dingen botsen." Het woord komt pas nu. Sluit af met een wisbordvraag (moment 1): "Is 'Welk artikel in de AVG gaat over inzage?' een dilemma, ja of nee?" (nee: daar is één goed antwoord op; bij een dilemma botsen twee goede dingen).
 
 Helpende vraag: "Wat won de school hier? Wat leverde jij in?"
 
-**Slide 7, 2 minuten.** Laat eerst voorspellen: "Wie heeft er belang bij de gezichtsdeur?" Klik dan per rij. Zeg erbij dat ook de leerling veiligheid kan willen.
+**Slide 7, 2 minuten.** Laat eerst voorspellen: "Wie heeft er belang bij de gezichtsdeur?" Klik dan per rij. Zeg erbij dat ook de leerling veiligheid kan willen. Vraag op wisbordjes (moment 2): "Is iemand die nooit bij het Lindehof komt een belanghebbende bij de gezichtsdeur, ja of nee?" (nee: die wint of levert niets in).
 
 **Slide 11, 2 minuten.** Koppel "nee kunnen zeggen" aan de vrije toestemming uit F3.2. Een voorwaarde maakt het dilemma kleiner; hij is geen nee.
 
@@ -102,33 +102,37 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Ouders willen weten dat je er bent. Welke waarde? | B (zorg) | 1 | Slide 7: "Wat wil deze persoon, en waarom?" |
-| 2 | 10 | Welke zin is een argument tegen de gezichtsdeur? | D (een gelekt gezicht kun je niet vervangen) | 2 | Slide 9, klik 4: bewering plus reden |
-| 3 | 12 | Een pasje kan ook. Welke vraag hoort daarbij? | A (kan het minder ingrijpend?) | 2 | Slide 11, met het pasje bij klik 2 |
-| 4 | 14 | "Het mag niet, want je hebt recht op je gezicht." Welke lens? | B (plichten en rechten) | 3 | Slide 13: per lens een voorbeeldzin laten raden |
-| 5 | 16 | Klantgegevens gebruiken voor eigen reclame? | B (nee, alleen voor het doel) | 4 | Lees regel 5 voor; nieuw voorbeeld: een ziekenhuisadministratie |
-| 6 | 17 | Eén voorwaarde voor de locatie-app | Zie hieronder | 2 | Opdracht 3c klassikaal |
+| 1 | 5 | Is "Welk artikel in de AVG gaat over inzage?" een dilemma, ja of nee? | Nee (één goed antwoord) | 1 | Zet een feitenvraag naast de gezichtsdeur |
+| 2 | 7 | Is iemand die nooit bij het Lindehof komt een belanghebbende, ja of nee? | Nee (wint of levert niets in) | 1 | Vergelijk met de vier rijen van slide 7 |
+| 3 | 8 | Ouders willen weten dat je er bent. Welke waarde? | B (zorg) | 1 | Slide 7: "Wat wil deze persoon, en waarom?" |
+| 4 | 10 | Welke zin is een argument tegen de gezichtsdeur? | D (een gelekt gezicht kun je niet vervangen) | 2 | Slide 9, klik 4: bewering plus reden |
+| 5 | 12 | Een pasje kan ook. Welke vraag hoort daarbij? | A (kan het minder ingrijpend?) | 2 | Slide 11, met het pasje bij klik 2 |
+| 6 | 14 | "Het mag niet, want je hebt recht op je gezicht." Welke lens? | B (plichten en rechten) | 3 | Slide 13: per lens een voorbeeldzin laten raden |
+| 7 | 16 | Klantgegevens gebruiken voor eigen reclame? | B (nee, alleen voor het doel) | 4 | Lees regel 5 voor; nieuw voorbeeld: een ziekenhuisadministratie |
+| 8 | 17 | Eén voorwaarde voor de locatie-app | Zie hieronder | 2 | Opdracht 3c klassikaal |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A of D: de leerling noemt de waarde van de leerling, niet van de ouder. C: denkt dat alles om geld draait.
-- Moment 2, A of B: een mening of gevoel zonder reden. C: een argument voor, geen tegen. Vraag: "Waarom?"
-- Moment 3, B, C of D: een vraag die niets met de ingreep te maken heeft.
-- Moment 4, A: kijkt naar uitkomsten, maar de zin noemt een recht. C: denkt dat een recht een eigenschap is.
-- Moment 5, A of C: ziet geen verschil tussen kunnen en mogen. D: "niemand merkt het"; vraag: "Zou je het ook doen als de klant meekeek?"
-- Moment 6, "het mag niet" of "ouders betalen": dat is stoppen, geen voorwaarde.
+- Moment 1, ja: noemt elke moeilijke vraag een dilemma. Bij een dilemma botsen twee goede waarden.
+- Moment 2, ja: noemt iedereen een belanghebbende. Alleen wie iets wint of inlevert, is belanghebbende.
+- Moment 3, A of D: de leerling noemt de waarde van de leerling, niet van de ouder. C: denkt dat alles om geld draait.
+- Moment 4, A of B: een mening of gevoel zonder reden. C: een argument voor, geen tegen. Vraag: "Waarom?"
+- Moment 5, B, C of D: een vraag die niets met de ingreep te maken heeft.
+- Moment 6, A: kijkt naar uitkomsten, maar de zin noemt een recht. C: denkt dat een recht een eigenschap is.
+- Moment 7, A of C: ziet geen verschil tussen kunnen en mogen. D: "niemand merkt het"; vraag: "Zou je het ook doen als de klant meekeek?"
+- Moment 8, "het mag niet" of "ouders betalen": dat is stoppen, geen voorwaarde.
 
 **Slide 17, 6 minuten: opdracht 3.** De schoolapp deelt je locatie met mentor en ouders, van 7:30 tot 17:00.
 
 1. Doe 3a voor: de belanghebbenden en hun waarden, met de drie zinnen.
-2. Tweetallen doen 3b; bespreek het daarna klassikaal.
-3. Iedereen doet 3c en 3d alleen. Daarna moment 6: de voorwaarde op het wisbordje.
+2. Tweetallen doen 3b; bespreek het daarna klassikaal. Twijfelt een tweetal, geef dan geen argument voor maar vraag: "Welke belanghebbende kies je, en wat zet je achter 'want'?"
+3. Iedereen doet 3c en 3d alleen. Daarna moment 8: de voorwaarde op het wisbordje.
 
 Goede voorwaarden: alleen op het schoolterrein, alleen in schooltijd, de leerling kan het uitzetten, gegevens na 24 uur wissen, alleen met toestemming van de leerling.
 
 ## Zelfstandig werken
 
-**Slide 18, 9 minuten.** Begin pas als moment 3 en 6 goed gingen. Zo niet, doe dan eerst opdracht 3c klassikaal en kort de tijd in.
+**Slide 18, 9 minuten.** Begin pas als moment 5 en 8 goed gingen. Zo niet, doe dan eerst opdracht 3c klassikaal en kort de tijd in.
 
 De slide zegt het al: iedereen maakt eerst opdracht 3 af, daarna havo opdracht 2 en 4, vwo opdracht 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
@@ -142,7 +146,7 @@ De slide zegt het al: iedereen maakt eerst opdracht 3 af, daarna havo opdracht 2
 | 6 | Betalen met je gezicht | huiswerk | huiswerk, ook d |
 | 7 | Een beroepscode | huiswerk | huiswerk |
 
-Het huiswerk kost havo ongeveer 15 minuten, vwo ongeveer 25. Wie bij moment 3 of 6 fout had, maakt eerst met jou opdracht 3c. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Waar staat de reden bij je argument?" (opdracht 4 en 5). Vraag vwo: "Welke lens geeft een ander antwoord?"
+Het huiswerk kost havo ongeveer 15 minuten, vwo ongeveer 25. Wie bij moment 5 of 8 fout had, maakt eerst met jou opdracht 3c. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Waar staat de reden bij je argument?" (opdracht 4 en 5). Vraag vwo: "Welke lens geeft een ander antwoord?"
 
 ## Afsluiting (exit-ticket)
 
@@ -153,13 +157,13 @@ Het huiswerk kost havo ongeveer 15 minuten, vwo ongeveer 25. Wie bij moment 3 of
 3. Wat kies je, waarom, en wat is het sterkste tegenargument? Vwo: welke lens gebruik je? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Doel 4 toets je bij moment 5 en in opdracht 7. Na de les: per vraag goed … %. Let bij vraag 2 op de reden. Heeft minder dan 80% vraag 2 goed, oefen dan "bewering, want reden" in de eerste minuut van F4.1.
+Doel 4 toets je bij moment 7 en in opdracht 7. Na de les: per vraag goed … %. Let bij vraag 2 op de reden. Heeft minder dan 80% vraag 2 goed, oefen dan "bewering, want reden" in de eerste minuut van F4.1.
 
 **Slide 20.** Vooruitblik: wat als niet de school maar iemand anders je gegevens wil? Dat is F4.1.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** belanghebbenden, waarden, argumenten, voorwaarden en een eigen keuze met het sterkste tegenargument (opdracht 2 tot en met 4). De lenzen herkennen ze alleen (moment 4).
+- **Havo:** belanghebbenden, waarden, argumenten, voorwaarden en een eigen keuze met het sterkste tegenargument (opdracht 2 tot en met 4). De lenzen herkennen ze alleen (moment 6).
 - **Vwo:** opdracht 5 past de drie lenzen toe op één maatregel en laat zien dat de uitkomsten kunnen verschillen. In 5e analyseert de leerling het eigen handelen als bouwer (A4).
 - **Sneller klaar:** begin alvast aan opdracht 6.
 - **Meer steun nodig:** doe opdracht 3 klassikaal; de drie zinnen staan in het kader boven opdracht 2.
@@ -176,16 +180,16 @@ Doel 4 toets je bij moment 5 en in opdracht 7. Na de les: per vraag goed … %. 
 | --- | --- | --- | --- | --- |
 | Een dilemma heeft één goed antwoord | "Wat is nu het juiste?" | Geef bij slide 4 geen oordeel | De klas stopt op verschillende treden; een keuze moet onderbouwd zijn | hypothese |
 | Wat volgens de wet mag, is ook goed | "Het mag toch?" | De vraag bij slide 2 | Opdracht 5d: "Mag het, en is het goed?" | hypothese |
-| Een mening is een argument | Moment 2, A of B | Zeg bij het voordoen steeds "want" | Vraag "Waarom?" tot er een reden staat | hypothese |
+| Een mening is een argument | Moment 4, A of B | Zeg bij het voordoen steeds "want" | Vraag "Waarom?" tot er een reden staat | hypothese |
 | Privacy is altijd tegen, veiligheid altijd voor | Alle tegenargumenten gaan over privacy | Vraag bij slide 7 of de leerling ook veiligheid wil | Een slimme deur beschermt ook jou | hypothese |
 | De drie lenzen geven altijd hetzelfde antwoord | Vwo schrijft drie keer "nee" | Geef bij slide 13 per lens een voorbeeld dat ja kan opleveren | Opdracht 5b | hypothese |
-| Een voorwaarde is hetzelfde als weigeren | "Het mag niet" bij moment 6 | Zeg bij slide 11 dat je ook voorwaarden kunt stellen | Een voorwaarde maakt het kleiner, hij stopt het niet | hypothese |
+| Een voorwaarde is hetzelfde als weigeren | "Het mag niet" bij moment 8 | Zeg bij slide 11 dat je ook voorwaarden kunt stellen | Een voorwaarde maakt het kleiner, hij stopt het niet | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een bord voor de staafjes. Er is geen computer nodig.
-- Slide 4 (`Trap.vue`) hangt af van het kliknummer. Bedien hem in het venster dat de klas ziet.
+- Slide 4 heeft een stap-voor-stap-animatie. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De school (het Lindehof), het systeem en de personen bestaan niet echt; er staat geen echt incident in.
 - De drie lenzen zijn standaardbegrippen uit de ethiek. De namen van de stromingen (gevolgenethiek, plichtethiek, deugdethiek) staan alleen in de notities. Gebruik de termen van je eigen methode als die afwijken.
 - **nakijken** voor je het zegt (de les werkt ook zonder; het staat alleen in de notities):

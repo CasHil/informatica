@@ -44,7 +44,7 @@ De doelen komen pas op slide 6: de klas merkt eerst zelf dat je alle rugzakken m
 
 Het langste stuk uitleg achter elkaar is het voordoen van het kleuren op slide 10: 5 minuten, en de klas zegt bij elke knoop mee.
 
-> **Loopt de les uit?** Sla slide 12 over en zeg: "Bij drie kleuren is het keer drie per knoop." Opdracht 4b doet dan het werk. Het zelfstandig werken wordt 8 minuten: alleen opdracht 2 en 3. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 over en zeg: "Bij drie kleuren is het keer drie per knoop." Opdracht 4b doet dan het werk. Het zelfstandig werken wordt 8 minuten: alleen opdracht 2 en 3. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -75,9 +75,9 @@ Ging het mis, reken dan 2, 4, 8, 16 op het bord. Vraag daarna: "Welk probleem ui
 
 **Slides 12 tot 15, 7 minuten.**
 
-1. Slide 12: laat per klik voorspellen. Vraag: "Waarom keer drie?"
+1. Slide 12: laat per klik voorspellen. Vraag: "Waarom keer drie?" Laat de klas daarna op het wisbordje toepassen op een nieuw geval: "Vier knopen met drie kleuren: hoeveel kleuringen zijn dat?" (81, want 3⁴ = 81.)
 2. Slide 13: laat eerst gokken hoeveel tijdsloten nodig zijn. Zeg dan: "Een toets is een knoop, een leerling met twee toetsen is een kant, een tijdslot is een kleur."
-3. Slide 14: controle 4.
+3. Slide 14: controle 5.
 4. Slide 15: "Veel kandidaten, en elke kandidaat is snel na te kijken. Dat hebben rugzak, kleuren en de handelsreiziger gemeen."
 
 ## Voordoen (hardop denken)
@@ -90,7 +90,7 @@ Ging het mis, reken dan 2, 4, 8, 16 op het bord. Vraag daarna: "Welk probleem ui
 | 1 | "Ik loop één keer langs alle voorwerpen. Neem ik het mee? Dan tel ik de kilo's en de punten erbij. Acht voorwerpen, acht stappen." |
 | 2 | "Dan één vraag: is het te zwaar? Ja: min 1. Nee: de punten." |
 
-Zeg de waarden van `gewicht` en `waarde` na elk voorwerp hardop. Zeg daarna: "Nakijken is snel, ook bij 1000 voorwerpen. De beste vinden is het probleem."
+Zeg de waarden van `gewicht` en `waarde` na elk voorwerp hardop. Zeg daarna: "Nakijken is snel, ook bij 1000 voorwerpen. De beste vinden is het probleem." Stel meteen moment 1 op het wisbordje: "Is '30 punten' een kandidaat van het rugzakprobleem, ja of nee?" (Nee: de keuze van voorwerpen is de kandidaat, 30 is de waarde.)
 
 **Slide 10, 5 minuten: kleuren.** Laat de klas eerst twee minuten werkblad opdracht 1a doen in tweetallen. Stel bij elke knoop dezelfde twee vragen: "Welke buren hebben al een kleur? Welke kleur is nog over?"
 
@@ -102,7 +102,7 @@ Zeg de waarden van `gewicht` en `waarde` na elk voorwerp hardop. Zeg daarna: "Na
 | 7 | "C ligt alleen naast A. Kleur 1 of 3 mag; ik kies 1." |
 | 8 | "H ligt naast A en C. Alleen 3. Klaar: nul botsingen." |
 
-Vraag daarna opdracht 1b: "Kan het met twee kleuren?" Nee: A, B en D zijn elkaars buur. Opdracht 1c (figuur 2) hoort bij controle 3 op slide 11.
+Vraag daarna opdracht 1b: "Kan het met twee kleuren?" Nee: A, B en D zijn elkaars buur. Opdracht 1c (figuur 2) hoort bij controle 4 op slide 11.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -110,30 +110,32 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Past tent, eten, waterfles, regenjas, boek in 10 kg? | B (nee, 12 kg) | 1 | Tel samen voorwerp voor voorwerp |
-| 2 | 9 | Twintig voorwerpen: hoeveel rugzakken? | D (ongeveer een miljoen) | 2 | Slide 5: elk voorwerp verdubbelt |
-| 3 | 11 | Klopt deze kleuring? | C (één botsing, A en H) | 1 | Kijk elke kant na: 12 kanten, 12 stappen |
-| 4 | 14 | 15 klussen in 4 tijdvakken: welk probleem? | B (kleuren) | 3 | Slide 13: wat zijn de knopen en de kanten? |
-| 5 | 16 | R, K of G bij drie situaties | R, G, K | 3 | Doe werkblad opdracht 2a samen |
+| 1 | 7 | Is "30 punten" een kandidaat van het rugzakprobleem, ja of nee? | Nee | 1 | Wijs op `keuze`: de lijst voorwerpen is de kandidaat, 30 is de waarde |
+| 2 | 8 | Past tent, eten, waterfles, regenjas, boek in 10 kg? | B (nee, 12 kg) | 1 | Tel samen voorwerp voor voorwerp |
+| 3 | 9 | Twintig voorwerpen: hoeveel rugzakken? | D (ongeveer een miljoen) | 2 | Slide 5: elk voorwerp verdubbelt |
+| 4 | 11 | Klopt deze kleuring? | C (één botsing, A en H) | 1 | Kijk elke kant na: 12 kanten, 12 stappen |
+| 5 | 14 | 15 klussen in 4 tijdvakken: welk probleem? | B (kleuren) | 3 | Slide 13: wat zijn de knopen en de kanten? |
+| 6 | 16 | R, K of G bij drie situaties | R, G, K | 3 | Doe werkblad opdracht 2a samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A, C of D: een rekenfout of een vergeten voorwerp.
-- Moment 2, A: 2 · 20. B: 20 · 20. C: 2³⁰ onthouden.
-- Moment 3, D ("dat zie je pas na alles proberen"): de leerling denkt dat nakijken even moeilijk is als vinden. Dat is de kern van de les.
-- Moment 4, A: ziet "verdelen" en denkt aan een rugzak. Vraag: "Is er een gewicht of een waarde?"
-- Moment 5, situatie 2 niet G: verwart "veel gegevens" met moeilijk. Vraag: "Hoe zoek je in een gesorteerde lijst?"
+- Moment 1, Ja: de leerling verwart een kandidaat (de gekozen voorwerpen) met de uitkomst of waarde ervan.
+- Moment 2, A, C of D: een rekenfout of een vergeten voorwerp.
+- Moment 3, A: 2 · 20. B: 20 · 20. C: 2³⁰ onthouden.
+- Moment 4, D ("dat zie je pas na alles proberen"): de leerling denkt dat nakijken even moeilijk is als vinden. Dat is de kern van de les.
+- Moment 5, A: ziet "verdelen" en denkt aan een rugzak. Vraag: "Is er een gewicht of een waarde?"
+- Moment 6, situatie 2 niet G: verwart "veel gegevens" met moeilijk. Vraag: "Hoe zoek je in een gesorteerde lijst?"
 
-**Slide 16, 3 minuten.** Doe situatie 1 voor ("een maximum en een waarde: rugzak"). Situatie 2 en 3 doet iedereen op het wisbordje.
+**Slide 16, 3 minuten.** Doe situatie 1 voor ("een maximum en een waarde: rugzak"). Doe situatie 2 samen op het wisbordje, met hulp als vraag ("Is er een maximumgewicht, of botsen er dingen? Of kennen we al een snelle manier?"). Situatie 3 doet iedereen alleen op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Een rekenmachine mag.
+**Slide 17, 11 minuten.** Begin pas als moment 4, 5 en 6 goed gingen. Een rekenmachine mag.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Knopen kleuren | samen in de les | samen in de les |
-| 2 | Rugzak, kleuren of geen van beide | in de les | alleen als moment 5 tegenviel |
+| 2 | Rugzak, kleuren of geen van beide | in de les | alleen als moment 6 tegenviel |
 | 3a tot en met 3d | Een rugzak nakijken | in de les | in de les |
 | 3e en 3f | Een rooster nakijken | in de les | niet |
 | 4a tot en met 4d | Aantal kandidaten en tijd | in de les | in de les |
@@ -141,7 +143,7 @@ Wat een fout antwoord betekent:
 | 5 | Waarom 2ⁿ, en helpt een vaste factor? | extra | in de les |
 | 6 | Python: de tijd meten | huiswerk | huiswerk |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 3, 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 4, 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 
 ## Afsluiting (exit-ticket)
 
@@ -172,16 +174,16 @@ Na de les: vraag 1 goed … %, vraag 2: 59 049 … %, 30 … %, 100 … %, vraag
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Moeilijk te vinden is ook moeilijk na te kijken | Moment 3, D | Laat op slide 7 eerst zien dat nakijken n stappen kost | Eén keer langs alle kanten: 12 stappen | hypothese |
-| Veel gegevens betekent een moeilijk probleem | Moment 5 | Slide 16 heeft bewust een zoekvraag | "Moet je alle kandidaten proberen?" | hypothese |
+| Moeilijk te vinden is ook moeilijk na te kijken | Moment 4, D | Laat op slide 7 eerst zien dat nakijken n stappen kost | Eén keer langs alle kanten: 12 stappen | hypothese |
+| Veel gegevens betekent een moeilijk probleem | Moment 6 | Slide 16 heeft ook een zoekvraag | "Moet je alle kandidaten proberen?" | hypothese |
 | Het duurste voorwerp hoort in de beste rugzak | Pakt de tent (slide 3) | Zeg op slide 3 niets over een aanpak | Slide 4: de tent zit er niet in | hypothese |
-| Alles proberen is n · n of 2 · n | Moment 2, A of B | Laat slide 5 eerst voorspellen | Elk voorwerp verdubbelt | hypothese |
+| Alles proberen is n · n of 2 · n | Moment 3, A of B | Laat slide 5 eerst voorspellen | Elk voorwerp verdubbelt | hypothese |
 | Een vaste factor lost het op | Opdracht 5b: "slim proberen helpt" | Slide 12 laat zien dat 40 knopen eeuwen duren | Opdracht 5c: 128 jaar blijft onhaalbaar | hypothese |
-| Een rooster is iets anders dan kleuren | Moment 4 | Laat op slide 13 eerst gokken | Toetsen worden knopen, tijdsloten kleuren | hypothese |
+| Een rooster is iets anders dan kleuren | Moment 5 | Laat op slide 13 eerst gokken | Toetsen worden knopen, tijdsloten kleuren | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) met [figuur 1](figuur-1.svg) en [figuur 2](figuur-2.svg) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met [figuur 1](figuur-1.svg) en [figuur 2](figuur-2.svg) (één per leerling).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`rugzak.py`](rugzak.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait in een paar seconden in elke Python 3-omgeving.
 - Slide 4 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

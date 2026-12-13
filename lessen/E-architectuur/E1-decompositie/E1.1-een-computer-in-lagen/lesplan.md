@@ -183,7 +183,7 @@ Na de les: vraag 2 goed … %, vraag 1 en 3 goed … %. Heeft minder dan 80% vra
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal twaalf kaartjes, geknipt uit het werkblad (reken op vijf minuten knippen).
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
 - Slide 5 en 9 hangen aan het kliknummer; terugklikken werkt.

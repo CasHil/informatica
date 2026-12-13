@@ -179,7 +179,7 @@ Na de les: vraag 1 goed … %, vraag 2 met getallen … %, vraag 3 goed … %. W
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, potlood en gum (de tabel wordt doorgestreept).
 - [`kortste_route.py`](kortste_route.py) voor opdracht 6 (extra), klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny.
 - Kaart 3 staat op slide 15, kaart 4 op slide 16, de kaart van het exit-ticket op slide 17. Het werkblad geeft kaart 3 en 4 ook als lijst van kanten.

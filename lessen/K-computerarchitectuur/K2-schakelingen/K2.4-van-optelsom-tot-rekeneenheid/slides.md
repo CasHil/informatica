@@ -76,6 +76,7 @@ build: words
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking krijgt een naam: de rekeneenheid, in het Engels ALU (arithmetic logic unit). Eén schakeling doet TEL en AFTREK uit E1.3.
 Ik vraag: "Wat moet er dan veranderen als we aftrekken in plaats van optellen?" Ik wacht tot iemand zegt: B omdraaien en de 1.
+CONTROLE 1 (wisbordje): "Is een schakeling die alleen kan optellen een rekeneenheid, ja of nee?" (Nee: een rekeneenheid doet meerdere bewerkingen.)
 -->
 
 ---
@@ -93,7 +94,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking: je vond zelf dat één schakeling kan optellen en aftrekken.
+DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: je vond zelf dat één schakeling kan optellen en aftrekken.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke opdracht TEL, AFTREK en vergelijken, en bijna elke sprong die je in E1.3 zag, heeft zo'n rekeneenheid nodig. Wie dit snapt, ziet dat een processor niets "weet", maar schakelt.
 -->
@@ -122,7 +123,7 @@ clicks: 1
 <Keuze :opties="['1101', '1001', '0001', '1111']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog.
 6 + 7 = 13 = 1101. Wie B kiest (1001), is de overdracht van kolom 2 naar kolom 3 kwijtgeraakt. Wie C kiest, rekent 0110 + 0111 zonder overdrachten door te geven.
 Wie D kiest, telt alle enen. Heeft minder dan 80% het goed, dan doe ik het kolom voor kolom op het bord, met de overdrachten boven de kolommen.
 -->
@@ -150,7 +151,7 @@ clicks: 1
 <Keuze :opties="['0010 en Oin 0', '1101 en Oin 0', '1101 en Oin 1', '1110 en Oin 1']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:17 tot 0:18). Doel 2. Wisbordjes, tegelijk omhoog.
 0010 omdraaien geeft 1101, en Oin is 1. Wie B kiest, vergeet de 1 erbij. Wie D kiest, telt de 1 bij het getal op in plaats van bij de eerste kolom.
 Wie A kiest, denkt aan optellen. Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien en noem ik de aftrek-lijn een schakelaar.
 -->
@@ -183,7 +184,7 @@ clicks: 1
 <Keuze :opties="['0111', '10011', '0101', '0011']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:23 tot 0:24). Doel 2. Wisbordjes, tegelijk omhoog. Rekenen mag op het bordje.
+CONTROLE 4 (0:23 tot 0:24). Doel 2. Wisbordjes, tegelijk omhoog. Rekenen mag op het bordje.
 0010 omdraaien is 1101, met Oin 1: 0101 + 1101 + 1 = 10011, vijfde bit weg: 0011. Wie A kiest, heeft opgeteld (5 + 2 = 7). Wie B kiest (10011), vergeet de vijfde bit weg te laten.
 Wie C kiest, laat A staan en trekt niets af. Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (7 - 4).
 -->
@@ -208,6 +209,7 @@ UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: de rekeneenheid rekent alles teg
 Klik 0: "A is 5, B is 3. Code 00 is TEL: 1000." Klik 1: "Code 01 is AFTREK: 0010." Klik 2: AND op elke plek apart: 0001. Klik 3: OR op elke plek: 0111. Alle vier rijen zijn steeds uitgerekend; de code kiest er één. Voor elke klik voorspelt de klas welke uitkomst naar buiten gaat; een leerling legt uit waarom de code alleen kiest.
 Klik 4: "6 min 6 geeft 0000. De nul-vlag gaat aan: de uitkomst was nul." Een processor vergelijkt zo twee getallen: trek ze af en kijk of de nul-vlag aan staat. Ik verwijs naar K3.3 (alleen vwo): daar springt de machine als A nul is; de nul-vlag is wat zo'n sprong mogelijk maakt. K3.1 en K3.2 gebruiken geen vlag. Klik 5: bij optellen is de uitkomst niet nul, dus de vlag gaat weer uit. AND en OR nemen elke plek apart (K1).
 Ik zeg erbij dat een echte processor meer bewerkingen heeft en meer vlaggen (bijvoorbeeld voor overloop of negatief).
+CONTROLE 5 (wisbordje): "Is de opdrachtcode 01 de uitkomst van de som, ja of nee?" (Nee: de code kiest alleen welke uitkomst naar buiten gaat.)
 -->
 
 ---
@@ -219,7 +221,7 @@ clicks: 1
 <Keuze :opties="['0000, nul-vlag 1', '0000, nul-vlag 0', '1000, nul-vlag 0', '0100, nul-vlag 0']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog.
+CONTROLE 6 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog.
 4 min 4 is 0: de uitkomst is 0000, dus de nul-vlag is 1. Wie B kiest, weet dat de uitkomst 0000 is, maar niet dat de vlag dan aan gaat.
 Wie C kiest, telt op (4 + 4 = 8). Wie D kiest, geeft A terug. Heeft minder dan 80% het goed, dan laat ik slide 13, klik 4 nog eens zien.
 -->
@@ -240,9 +242,9 @@ Opdracht 1a op je werkblad, met A = 0111 en B = 0010. Ik doe TEL.
 ]" :breed="260" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:35). Werkblad opdracht 1a.
-Ik doe TEL voor: "0111 plus 0010. Kolom voor kolom: 1 + 0 = 1, 1 + 1 = 10, 1 + 0 + 1 = 10, 0 + 0 + 1 = 1. Dat is 1001." Wij doen AFTREK samen: 0010 omdraaien is 1101, Oin 1. Jij doet AND en OR alleen: elke plek apart.
-Na ongeveer 4 minuten schrijft iedereen alle vier uitkomsten op het wisbordje. Dan klik ik. Voor controle 5 moeten alle vier goed zijn.
+BEGELEIDE INOEFENING en CONTROLE 7 (0:29 tot 0:35). Werkblad opdracht 1a.
+Ik doe TEL voor: "0111 plus 0010. Kolom voor kolom: 1 + 0 = 1, 1 + 1 = 10, 1 + 0 + 1 = 10, 0 + 0 + 1 = 1. Dat is 1001." Wij doen AFTREK samen: ik vraag "Wat wordt B na het omdraaien, en wat wordt Oin?" (1101 en 1). Jij doet AND en OR alleen: elke plek apart.
+Na ongeveer 4 minuten schrijft iedereen alle vier uitkomsten op het wisbordje. Dan klik ik. Voor controle 7 moeten alle vier goed zijn.
 Heeft minder dan 80% het goed, dan doen we opdracht 1b samen en kort ik het zelfstandig werken in.
 -->
 
@@ -264,9 +266,9 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 7 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, wordt huiswerk) en klaar (opdracht 7).
-Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan opdracht 1b (havo) of 3a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 1b (havo) of 3a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Alles kan op papier. Wat niet af is, wordt huiswerk.
 -->

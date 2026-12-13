@@ -14,7 +14,7 @@ Hoe snel moet een besturing zijn?
 <!--
 Les M2.3. Vorige les: de regelkring (M2.2). Volgende les: M2.4, practicum modelleren en de opstelling bouwen.
 Klaarleggen: wisbordjes en stiften, een groene kaart (A4), werkblad M2.3 (één per leerling), exit-tickets.
-Computers: voor opdracht 3, 4d en 6 van het werkblad. Zet sim_microbit.py, scenarios.py en slagboom_les.py (map materiaal) klaar op een gedeelde plek.
+Computers: voor opdracht 3, 4d en 6 van het werkblad. Zet sim_microbit.py, scenarios.py en slagboom_les.py klaar op een gedeelde plek.
 -->
 
 ---
@@ -107,7 +107,7 @@ clicks: 3
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na het spel, zodat ze het idee zelf al gevonden hebben.
 Waarom dit ertoe doet: een slagboom, een airbag, een liftdeur en een robotarm hebben allemaal een tijd waarbinnen het moet gebeuren. Een besturing die te laat is, is net zo fout als een besturing die niets doet.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien: uitrekenen (opdracht 1d en 2, exit-ticket 1), berekenen (controle 2 en 4, exit-ticket 2) en schrijven (exit-ticket 3). Bij het exit-ticket kom ik erop terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien: uitrekenen (opdracht 1d en 2, exit-ticket 1), berekenen (controle 2 en 5, exit-ticket 2) en schrijven (exit-ticket 3). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -166,6 +166,7 @@ Goed is A: 4500 min 2000 is 2500.
 Wie B kiest, haalt de tijd van de boom en de sleep door elkaar: 2000 is de actuator, niet de sleep.
 Wie C kiest, neemt het antwoord van het vorige voorbeeld over (3500 min 2000). Ik vraag dan welke deadline hier staat. Wie D kiest, vergeet de boom helemaal.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 2, en doen we dit voorbeeld samen.
+CONTROLE 3 (mondeling op wisbordjes, doel 1): "De motor van de boom heeft 2000 ms nodig. Hoort die 2000 ms bij de ronde, ja of nee?" Goed: nee. Een ronde is alleen één keer door de lus (sleep plus rekentijd); de actuator komt daar nog bovenop.
 -->
 
 ---
@@ -205,7 +206,7 @@ while True:
 <Keuze :opties="['5', '10', '500', '50']" :goed="3" />
 
 <!--
-UITLEG stap 4 en CONTROLE 3 (0:26 tot 0:28). running_time() geeft het aantal milliseconden sinds het starten. De lus draait steeds, en elke ronde controleert hij of er 5000 ms voorbij zijn.
+UITLEG stap 4 en CONTROLE 4 (0:26 tot 0:28). running_time() geeft het aantal milliseconden sinds het starten. De lus draait steeds, en elke ronde controleert hij of er 5000 ms voorbij zijn.
 Ik loop de code regel voor regel na en noem de waarden hardop: "laatste is 0, nu is het 100, het verschil is 100, dat is kleiner dan 5000." Haakt een leerling af, dan tel ik op het bord de rondes van 100 ms tot 5000 met hem door.
 Hardop: "laatste onthoudt wanneer ik voor het laatst meldde. Elke ronde reken ik uit: hoe lang geleden was dat? Is het 5000 of meer, dan meld ik en onthoud ik het nieuwe tijdstip."
 Voordat ik klik, vraag ik: "Hoe vaak controleert de lus de auto tussen twee meldingen?" Goed is D: 5000 gedeeld door 100 is 50.
@@ -226,8 +227,8 @@ Binnen 600 ms moet de deur stilstaan. De motor stopt 150 ms nadat het programma 
 <Keuze :opties="['150 ms', '450 ms', '600 ms', '750 ms']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Werkblad opdracht 1: eerst de liftdeur samen, dan de robotarm alleen.
-Ik doe, wij doen, jij doet. Ik deed de slagboom. Nu doen we de lift samen: de klas zegt de stappen, ik schrijf ze op het bord: deadline, minus actuator, is de grootste sleep.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Werkblad opdracht 1: eerst de liftdeur samen, dan de robotarm alleen.
+Ik doe, wij doen, jij doet. Ik deed de slagboom. Nu doen we de lift samen: de klas zegt de stappen, ik schrijf ze op het bord: deadline, minus actuator, is de grootste sleep. Bij aarzeling vraag ik: "Welke tijd gaat er altijd eerst vanaf?"
 De klas houdt de wisbordjes tegelijk omhoog. Goed is B: 600 min 150 is 450.
 Wie A kiest, neemt de tijd van de motor als sleep. Wie C kiest, vergeet de motor. Wie D telt erbij op in plaats van af.
 Dan klik ik en maken we 1a en 1b af: welke van sleep 1000, 500, 400, 100 voldoen? (400 en 100; 500 is te lang.)
@@ -247,7 +248,7 @@ Heeft minder dan 80% 1c goed, dan geef ik nog één voorbeeld op het bord voor h
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 1c en 1d klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 1c en 1d klassikaal.
 Ik zeg de route: havo 2, 3a, 4a en 4b; vwo 2, 3a en 5a. Vond je opdracht 1 lastig, dan begin je bij mij. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst je buur, dan ik.
 Opdracht 3 heeft een computer nodig met sim_microbit.py, scenarios.py en slagboom_les.py in één map. De klas begint op papier met opdracht 2 en start de computer daarna. Zonder computer start ik het programma op het scherm.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".

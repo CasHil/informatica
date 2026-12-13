@@ -1,6 +1,6 @@
 # Antwoorden O1.4: Ontwerpen voor iedereen
 
-Alle getallen zijn nagerekend met de Python-code van opdracht 4.
+Alle getallen zijn nagerekend met de Python-code van opdracht 5.
 
 ## Opdracht 1
 
@@ -62,7 +62,9 @@ Veelgemaakte fout: een aanpassing die alleen de kleur verandert, zoals een felle
 
 ## Opdracht 5 (vwo)
 
-**a.**
+**a.** `int("#767676"[1:3], 16)` geeft `118` (hetzelfde getal als bij opdracht 3b), en `lineair(255)` geeft `1.0`.
+
+**b.**
 
 ```python
 def lineair(c):
@@ -87,7 +89,7 @@ def haalt_aa(tekst, achtergrond, groot=False):
     return contrast(tekst, achtergrond) >= grens
 ```
 
-**b.** `contrast("#767676", "#FFFFFF")` geeft ongeveer 4.54, `contrast("#000000", "#FFFFFF")` geeft 21.0.
+Uitvoer: `contrast("#767676", "#FFFFFF")` geeft ongeveer `4.54`, `contrast("#000000", "#FFFFFF")` geeft `21.0`.
 
 **c.**
 

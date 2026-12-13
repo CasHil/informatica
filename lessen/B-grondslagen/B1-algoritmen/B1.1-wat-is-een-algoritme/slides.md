@@ -117,7 +117,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het wisselgeld: de klas heeft de eisen dan al zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het wisselgeld: de klas heeft de eisen dan al zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: ik kom er bij de controle en het exit-ticket op terug.
 Waarom: "het algoritme" van een app hoor je elke dag. Een algoritme is geen geheim apparaat maar een stappenplan dat altijd werkt. Heel B1 gaat over algoritmen: zoeken, sorteren, en bewijzen dat ze kloppen en snel zijn.
 -->
@@ -157,10 +157,11 @@ Je doet precies wat er op de shampoofles staat.
 <Keuze :opties="['Je wast je haar één keer', 'Je wast je haar twee keer', 'Je houdt nooit op', 'Je kunt niet beginnen']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 1 en 1b (0:15 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is C. Vraag: "Welke eis ontbreekt?" Het stopt niet.
 Wie A of B kiest, bedenkt zelf een einde. Dat doet de robot nooit.
 Wie D kiest, zoekt een andere fout ("wat is inwrijven?"). Dat klopt, maar het grootste probleem is dat nergens staat wanneer je stopt.
+CONTROLE 1b (wisbordje): "Zijn de munten in de la de invoer van het wisselgeld-algoritme? Ja of nee." Goed: nee, de munten liggen vast; het bedrag dat de klant terugkrijgt is de invoer.
 Heeft minder dan 80% het goed, dan vraag ik: "Waar staat wanneer je ophoudt?" Ik vergelijk het met stap 2 van het wisselgeld, zo meteen.
 -->
 
@@ -213,9 +214,10 @@ Schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:24 tot 0:27). De tabel heeft de kolommen van het voordoen: nog terug, munt in de hand, past hij?, gegeven. Regel 1 en 2 vul ik op het bord in, de klas zegt voor. Regel 3 en 4 in tweetallen, de rest alleen.
+BEGELEIDE INOEFENING en CONTROLE 3 en 3b (0:24 tot 0:27). De tabel heeft de kolommen van het voordoen: nog terug, munt in de hand, past hij?, gegeven. Regel 1 en 2 vul ik op het bord in, de klas zegt voor. Regel 3 en 4 in tweetallen, de rest alleen.
 Klik: de uitvoer op het wisbordje. Goed: 100, 50, 20, 20.
 Wie 100, 50, 20, 10 schrijft, probeert 20 maar één keer. Wie 200 heeft, vergelijkt niet of de munt past.
+CONTROLE 3b (wisbordje): "Als je alleen 100, 50, 20, 20 opschrijft, is dat een spoortabel? Ja of nee." Goed: nee, een spoortabel laat elke stap en tussenwaarde zien.
 Heeft minder dan 80% het goed, dan maken we de tabel samen af en kort ik het zelfstandig werken in.
 -->
 
@@ -320,9 +322,10 @@ def wisselgeld(bedrag):
 </style>
 
 <!--
-CONTROLE 5 (0:34 tot 0:36). Doel 3. Wisbordjes, tegelijk omhoog. Daarna dezelfde vraag voor de pseudocode en de flowchart, mondeling: "En welke regel van de pseudocode? En welke vorm in de flowchart?" Goed: `i ← i + 1` en de rechthoek naast de ruit, op de nee-tak. Een leerling wijst het aan op de vorige slide (klik 0).
+CONTROLE 5 en 5b (0:34 tot 0:36). Doel 3. Wisbordjes, tegelijk omhoog. Daarna dezelfde vraag voor de pseudocode en de flowchart, mondeling: "En welke regel van de pseudocode? En welke vorm in de flowchart?" Goed: `i ← i + 1` en de rechthoek naast de ruit, op de nee-tak. Een leerling wijst het aan op de vorige slide (klik 0).
 Goed is D: i = i + 1, de volgende index in de lijst.
 Wie A kiest, wijst stap 1 aan (i = 0, de grootste munt). Wie B kiest, de vraag of hij past. Wie C kiest, het aftrekken.
+CONTROLE 5b (wisbordje): "Is 'while bedrag > 0:' pseudocode? Ja of nee." Goed: nee, dat is Python; pseudocode gebruikt gewone woorden zonder regels van een programmeertaal.
 Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien en zegt de klas bij elke groep regels de stap.
 -->
 

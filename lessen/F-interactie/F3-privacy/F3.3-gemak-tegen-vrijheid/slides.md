@@ -12,7 +12,7 @@ layout: cover
 Een dilemma
 
 <!--
-Les F3.3. Vorige les: F3.2 (de AVG). Volgende les in het curriculum: F4.1 (de mens als zwakke plek).
+Les F3.3. Vorige les: F3.2 (de AVG). Volgende les: F4.1 (de mens als zwakke plek).
 Klaarleggen: wisbordjes en stiften, werkblad F3.3 (één per leerling), exit-tickets, bord voor staafjes.
 Geen computer nodig.
 -->
@@ -76,6 +76,7 @@ Veiligheid en gemak tegen privacy en vrijheid.
 <!--
 ONTDEKKEN (0:11 tot 0:12). Het woord "dilemma" komt nu. De ontdekking in één zin: bij dezelfde feiten stopt de een eerder dan de ander, en toch heeft niemand slechte bedoelingen. Dat is wat een dilemma is.
 Ik zeg: "Vandaag leer je er netjes over redeneren. Zo'n keuze maken jullie straks als burger, en misschien als bouwer."
+CONTROLE 1 (doel 1): ik vraag op wisbordjes: "Is 'Welk artikel in de AVG gaat over inzage?' een dilemma, ja of nee?" Goed: nee, daar is één goed antwoord op; bij een dilemma botsen twee goede waarden. Onder de 80%: zet die feitenvraag naast de gezichtsdeur.
 -->
 
 ---
@@ -127,6 +128,7 @@ UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: een belanghebbende is iemand die
 Klik 1: de school. Klik 2: de leerling. Klik 3: de ouders. Klik 4: de leverancier.
 Het kan ook anders: de leerling wil misschien ook veiligheid (een slimme deur beschermt ook jou). Een waarde hoort niet vast bij één persoon.
 Wat er niet bij komt: een volledige lijst waarden of belanghebbenden.
+CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Is iemand die nooit bij het Lindehof komt een belanghebbende bij de gezichtsdeur, ja of nee?" Goed: nee, die wint of levert niets in. Onder de 80%: vergelijk met de vier rijen hierboven.
 -->
 
 ---
@@ -140,7 +142,7 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Privacy', 'Zorg', 'Winst', 'Vrijheid']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 3 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B (zorg, zoals op slide 7). Ouders willen weten dat hun kind veilig is aangekomen.
 Wie A kiest, noemt wat de leerling inlevert, niet wat de ouder wil. Wie C kiest, denkt dat alles om geld draait. Wie D kiest, noemt de waarde van de leerling.
 Heeft minder dan 80% het goed, dan laat ik slide 7 nog eens zien en vraag ik bij elke rij: "wat wil deze persoon, en waarom?"
@@ -187,7 +189,7 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Ik vind het gewoon niks', 'Het is nieuw en dus eng', 'Alle scholen doen het', 'Een gelekt gezicht kun je niet vervangen']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:22), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 4 (0:21 tot 0:22), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: D. Het is een bewering met een reden: het risico blijft.
 Wie A kiest, geeft een mening zonder reden. Wie B kiest, noemt een gevoel ("eng"), geen reden. Wie C kiest, geeft een argument voor, geen tegen (en "iedereen doet het" is zwak).
 Ik vraag bij A tot C: "Waarom?" en blijf vragen tot er een reden staat.
@@ -228,7 +230,7 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Kan het minder ingrijpend?', 'Is het goedkoper?', 'Wie heeft het bedacht?', 'Is het nieuw?']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:24 tot 0:26), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 5 (0:24 tot 0:26), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. Een pasje bereikt hetzelfde doel met minder gegevens.
 Wie B, C of D kiest, stelt een vraag die niets met de ingreep zelf te maken heeft (prijs, bedenker, nieuw).
 Heeft minder dan 80% het goed, dan laat ik slide 11 nog eens zien, met het pasje als voorbeeld bij klik 2.
@@ -249,7 +251,7 @@ clicks: 3
 </Stagger>
 
 <!--
-UITLEG stap 4 (0:26 tot 0:27). Eén nieuw idee: dezelfde keuze kun je met drie vragen bekijken. Dit is de ethische analyse (A4). Havo ziet de lenzen en benoemt ze bij controle 4; vwo past ze toe bij opdracht 5.
+UITLEG stap 4 (0:26 tot 0:27). Eén nieuw idee: dezelfde keuze kun je met drie vragen bekijken. Dit is de ethische analyse (A4). Havo ziet de lenzen en benoemt ze bij controle 6; vwo past ze toe bij opdracht 5.
 Klik 1: gevolgen. "Tel wat er gebeurt: wie wint, wie verliest, hoeveel." Voorbeeld: de deur bespaart pasjes, maar iedereen laat zijn gezicht achter.
 Klik 2: plichten en rechten. "Er is een regel of recht, ook als het niet handig is." Voorbeeld: je hebt recht op je privéleven; de school heeft een zorgplicht.
 Klik 3: deugden. "Wat zou een eerlijk, zorgzaam, verstandig mens doen?" Voorbeeld: een school die je vertrouwt, filmt je niet in elke gang.
@@ -268,7 +270,7 @@ Welke lens is dit? Schrijf de letter op je wisbordje.
 <Keuze :opties="['Gevolgen', 'Plichten en rechten', 'Deugden', 'Geen van de drie']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:27 tot 0:28), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 6 (0:27 tot 0:28), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Er wordt een recht genoemd, geen uitkomst of eigenschap.
 Wie A kiest, kijkt naar uitkomsten; die worden hier niet genoemd. Wie C kiest, denkt dat een recht een eigenschap van een mens is. Wie D kiest, begrijpt de zin niet: ik lees hem voor.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 13: ik lees bij elke lens één voorbeeldzin voor en de klas raadt welke het is.
@@ -294,7 +296,7 @@ UITLEG stap 5 (0:28 tot 0:29). Eén nieuw idee: wie beroepsmatig met ICT werkt, 
 Voorbeeld: de Gedragscode van de Vereniging Register Informatici (VRI), versie 2021. Een Register Informaticus onderschrijft vijf algemene uitgangspunten (deskundigheid, betrouwbaarheid, zorgvuldigheid, professionele onafhankelijkheid en collegialiteit) en tien gedragsregels. Een klacht kan bij de tuchtrechtinstantie van de VRI komen.
 Klik 1: gedragsregel 5 ("De RI dient de gegevens die in het kader van de opdracht verkregen zijn vertrouwelijk te behandelen en deze alleen te gebruiken voor het doel waarvoor ze verstrekt zijn"). Klik 2: gedragsregel 8 (niet meewerken aan informatiesystemen waarvan de toepassing volgens een vooropgezette bedoeling personen, instellingen of het algemeen belang schaadt of strijdig is met het recht). Klik 3: gedragsregel 2 (zich bewust zijn van de gevolgen voor de samenleving).
 Ik koppel aan de gezichtsdeur: de leverancier ziet de gezichten; "alleen voor het doel waarvoor ze verstrekt zijn" lijkt op wat de AVG over doelbinding zegt (F3.2). Een code is geen wet: ze bindt wie haar onderschrijft, en laat ruimte voor een eigen afweging (de code zegt zelf dat bij een conflict een zorgvuldige afweging nodig is).
-Bron: Gedragscode VRI, Vereniging Register voor Informatici, versie 2021 (vri.nl, pdf van 21 april 2021), geraadpleegd op 12 december 2026. De citaten zijn letterlijk; de rest is eigen samenvatting.
+Bron: Gedragscode VRI, Vereniging Register voor Informatici, versie 2021 (vri.nl, pdf van 21 april 2021), geraadpleegd op 12 december 2026.
 Wat er niet bij komt: alle tien de regels.
 -->
 
@@ -309,7 +311,7 @@ Je bouwt een webshop en ziet de klantgegevens. Mag je er reclame mee sturen voor
 <Keuze :opties="['Ja, ze liggen toch voor het grijpen', 'Nee: je gebruikt ze alleen voor het doel waarvoor ze zijn gegeven', 'Ja, als de reclame gratis is', 'Alleen als niemand het merkt']" :goed="1" />
 
 <!--
-CONTROLE 5 (0:29 tot 0:30), doel 4. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 7 (0:29 tot 0:30), doel 4. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Gedragsregel 5 van de VRI-code: gegevens uit de opdracht alleen gebruiken voor het doel waarvoor ze zijn verstrekt.
 Wie A of C kiest, ziet geen verschil tussen kunnen en mogen. Wie D kiest, hoort bij "niemand merkt het": de code zegt dat je handelen toetsbaar moet zijn (regel 6). Ik vraag: "Zou je het ook doen als de klant meekeek?"
 Heeft minder dan 80% het goed, dan lees ik regel 5 voor en doen we de vraag nog een keer met een andere situatie (een ziekenhuisadministratie).
@@ -330,8 +332,8 @@ Schrijf één voorwaarde op je wisbordje die het dilemma kleiner maakt.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36), doel 2. Ik doe 3a voor met de drie zinnen: de belanghebbenden (leerling, ouders, mentor) en hun waarden (vrijheid en privacy; zorg; zorg en overzicht). Daarna doen we 3b: één argument voor en één tegen, in tweetallen en daarna klassikaal. Iedereen doet 3c en 3d alleen.
-Controle 6: de voorwaarde op het wisbordje, dan klikken voor de vraag. Goede antwoorden: "alleen op het schoolterrein", "alleen in schooltijd", "de leerling kan het uitzetten", "gegevens na 24 uur wissen", "alleen met toestemming van de leerling".
+BEGELEIDE INOEFENING en CONTROLE 8 (0:30 tot 0:36), doel 2. Ik doe 3a voor met de drie zinnen: de belanghebbenden (leerling, ouders, mentor) en hun waarden (vrijheid en privacy; zorg; zorg en overzicht). Daarna doen we 3b: één argument voor en één tegen, in tweetallen en daarna klassikaal. Twijfelt een tweetal, dan geef ik geen argument voor maar vraag ik: "Welke belanghebbende kies je, en wat zet je achter 'want'?" Iedereen doet 3c en 3d alleen.
+Controle 8: de voorwaarde op het wisbordje, dan klikken voor de vraag. Goede antwoorden: "alleen op het schoolterrein", "alleen in schooltijd", "de leerling kan het uitzetten", "gegevens na 24 uur wissen", "alleen met toestemming van de leerling".
 Dit is geen voorwaarde: "het mag niet" of "ouders betalen". Ik vraag: "Welke van de drie vragen van slide 11 beantwoordt jouw voorwaarde?"
 Heeft minder dan 80% het goed, dan doe ik opdracht 3c klassikaal.
 -->
@@ -348,10 +350,10 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3c klassikaal.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 6 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 5 en 8 goed gingen. Anders eerst opdracht 3c klassikaal en korter zelfstandig werken.
 Havo: opdracht 2 (3 min), opdracht 4 (5 min). Vwo: 5a tot en met 5c (8 min). Opdracht 5d, 5e, 6 en 7 zijn huiswerk.
 Ik zeg de zes punten: wat (eerst opdracht 3 afmaken, dan de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; 5d, 5e, 6 en 7 zijn huiswerk) en klaar (begin alvast aan opdracht 6).
-Wie bij controle 3 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 3c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat je argument een reden heeft?". Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
+Wie bij controle 5 of 8 onder de 80% bleef, werkt eerst met mij aan opdracht 3c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat je argument een reden heeft?". Bij vwo vraag ik: "Welke lens geeft het andere antwoord?"
 -->
 
 ---

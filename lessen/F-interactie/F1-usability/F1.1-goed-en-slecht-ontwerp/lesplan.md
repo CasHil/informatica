@@ -8,7 +8,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E2.3 Wachtwoorden, hashes en andere technische maatregelen (de laatste les van domein E in de volgorde van curriculum.md) |
+| **Vorige les** | E2.3 Wachtwoorden, hashes en andere technische maatregelen (de laatste les van domein E) |
 | **Volgende les** | F1.2 Tien vuistregels voor een interface |
 | **Voorkennis** | `int(input())` en de fout bij tekst die geen getal is (D1.3); een melding van een fout in drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde (D1.24, herhaald in D2.6) |
 
@@ -74,9 +74,9 @@ Vraag daarna, nog zonder antwoord: "Wie heeft hier de fout gemaakt: de gebruiker
 
 Helpende vragen: "Wat dacht je dat er zou gebeuren?", "Waar zag je dat aan?" en "Wat zou je anders willen zien?"
 
-**Slide 9, 3 minuten.** "De meesten van jullie trokken. Niet omdat jullie dom zijn, maar omdat het handvat zegt: trek." Haal de vraag van slide 2 terug: het programma zei niet wat het wilde, en dat was een keuze van de maker. Eén leerling die het fout doet, is toeval; bijna iedereen is het ontwerp.
+**Slide 9, 3 minuten.** "De meesten van jullie trokken. Niet omdat jullie dom zijn, maar omdat het handvat zegt: trek." Haal de vraag van slide 2 terug: het programma zei niet wat het wilde, en dat was een keuze van de maker. Eén leerling die het fout doet, is toeval; bijna iedereen is het ontwerp. Sluit af met een wisbordvraag (moment 1): "Is een bordje met 'duwen' een uitnodiging van de vorm, ja of nee?" (nee: het bordje is uitleg, een duwplaat is wel een uitnodiging).
 
-**Slide 11, 2 minuten.** Noem bij elke vraag een voorbeeld uit de les: de deur, Verzenden zonder reactie en Wissen zonder terug. "Dit is een ruwe indeling. In F1.2 krijgt elk probleem een scherpere naam."
+**Slide 11, 2 minuten.** Noem bij elke vraag een voorbeeld uit de les: de deur, Verzenden zonder reactie en Wissen zonder terug. "Dit is een ruwe indeling. In F1.2 krijgt elk probleem een scherpere naam." Vraag aan de klas op wisbordjes: "Je ziet een knop zonder tekst. Welke vraag stel je: 1, 2 of 3?" (1).
 
 **Slide 15, 1 minuut.** De klacht in drie delen ken je uit D1.24, nu over een ontwerp: "Ik tikte op Verzenden. Ik verwachtte een bericht. Er gebeurde drie seconden niets." Een klacht beschrijft wat er gebeurde; "het is slecht" is een mening.
 
@@ -97,22 +97,26 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Iedereen trekt aan een duwdeur. Wat zegt dat? | C (verkeerd signaal) | 2 | Terug naar slide 6, "Betere deur" |
-| 2 | 13 | Vier klachten sorteren | 3, 1, 2 (of 1 met uitleg), 3 | 3 | Twee klachten uit het formulier samen |
-| 3 | 14 | Geen bevestiging na betalen: welke vraag? | B (Wat gebeurt er nu?) | 3 | Een liftknop die niet oplicht |
-| 4 | 16 | Welke klacht kan een ontwerper gebruiken? | D (drie delen) | 1 | Maak samen van klacht C drie delen |
+| 1 | 9 | Is een bordje met "duwen" een uitnodiging van de vorm, ja of nee? | Nee (uitleg, geen vorm) | 2 | Zet de duwplaat (slide 6) naast het bordje |
+| 2 | 10 | Iedereen trekt aan een duwdeur. Wat zegt dat? | C (verkeerd signaal) | 2 | Terug naar slide 6, "Betere deur" |
+| 3 | 13 | Vier klachten sorteren | 3, 1, 2 (of 1 met uitleg), 3 | 3 | Twee klachten uit het formulier samen |
+| 4 | 14 | Geen bevestiging na betalen: welke vraag? | B (Wat gebeurt er nu?) | 3 | Een liftknop die niet oplicht |
+| 5 | 16 | Welke klacht kan een ontwerper gebruiken? | D (drie delen) | 1 | Maak samen van klacht C drie delen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: legt de schuld bij de gebruiker. Vraag: "Hoe vaak moet het gebeuren voor het geen toeval meer is?" B: ziet niet dat het patroon het bewijs is. D: vindt dat de gebruiker zich moet aanpassen.
-- Moment 2, klacht 3 met 2: ziet dat er iets gebeurt, maar de vraag is of je terug kunt. Klacht 4 met 3: denkt aan de prullenbak (klacht 5).
-- Moment 2, klacht 5: een grensgeval; bespreek het 30 seconden. Kolom 1 is goed als de leerling uitlegt dat het pictogram niet zegt wat het doet.
-- Moment 3, A: noemt het een fout, maar er ging niets mis; er werd alleen niets getoond. C: kijkt naar wat er vóór de actie stond.
-- Moment 4, A, B of C: een smaak of mening. Vraag: "Wat zou de ontwerper dan veranderen?"
+- Moment 1, ja: verwart een geschreven aanwijzing met de vorm zelf. Vraag: "Zou je zonder het bordje weten wat je moet doen?"
+- Moment 2, A: legt de schuld bij de gebruiker. Vraag: "Hoe vaak moet het gebeuren voor het geen toeval meer is?" B: ziet niet dat het patroon het bewijs is. D: vindt dat de gebruiker zich moet aanpassen.
+- Moment 3, klacht 3 met 2: ziet dat er iets gebeurt, maar de vraag is of je terug kunt. Klacht 4 met 3: denkt aan de prullenbak (klacht 5).
+- Moment 3, klacht 5: een grensgeval; bespreek het 30 seconden. Kolom 1 is goed als de leerling uitlegt dat het pictogram niet zegt wat het doet.
+- Moment 4, A: noemt het een fout, maar er ging niets mis; er werd alleen niets getoond. C: kijkt naar wat er vóór de actie stond.
+- Moment 5, A, B of C: een smaak of mening. Vraag: "Wat zou de ontwerper dan veranderen?"
+
+**Slide 13, 4 minuten: samen oefenen.** Sorteer de vier klachten één voor één met wisbordjes. Twijfelt de klas, geef dan geen kolom maar vraag: "Komt het probleem vóór of na jouw actie?"
 
 ## Zelfstandig werken
 
-**Slide 17, 14 minuten.** Begin pas als moment 2, 3 en 4 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in. Er is geen computer nodig.
+**Slide 17, 14 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in. Er is geen computer nodig.
 
 De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen.
 
@@ -124,7 +128,7 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste
 | 4 | Waarom een goed ontwerp werkt (vwo) | extra | in de les |
 | 5 | Zelf een slecht ontwerp zoeken | huiswerk | huiswerk |
 
-Huiswerk havo: ongeveer 10 minuten. Huiswerk vwo: ongeveer 18 minuten. Wie bij moment 2, 3 of 4 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk havo: ongeveer 10 minuten. Huiswerk vwo: ongeveer 18 minuten. Wie bij moment 3, 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -157,13 +161,13 @@ Na de les: vraag 1 alle drie de delen … %. Vraag 2 "het ontwerp" … %, "de ge
 | --- | --- | --- | --- | --- |
 | "Dat ligt aan mij, ik ben er niet handig in" | Zegt "ik snap het niet" in plaats van wat er gebeurde | Laat eerst de deur kiezen (slide 6) | Slide 9: als bijna iedereen trekt, ligt het aan de deur | Norman (zie Materiaal) |
 | Slecht ontwerp is lelijk ontwerp | Klachten als "het is lelijk" | Laat klachten in drie delen schrijven (slide 15) | Een mooi scherm kan verwarrend zijn, een lelijk scherm duidelijk | hypothese |
-| Een goede gebruiker leest de handleiding | Moment 1, D | Vraag bij de deur wie een handleiding las | "Wie las de handleiding van een deur?" | hypothese |
+| Een goede gebruiker leest de handleiding | Moment 2, D | Vraag bij de deur wie een handleiding las | "Wie las de handleiding van een deur?" | hypothese |
 | Elke klacht hoort bij precies één vraag | Raakt gefrustreerd bij klacht 5 | Zeg vooraf dat het een ruwe indeling is (slide 11) | Een grensgeval mag twee antwoorden hebben | hypothese |
 | Een ontwerp is af als het werkt | Zegt "het werkt toch?" | Vraag bij de deur of opengaan genoeg is | De deur ging open, maar niet zoals je verwachtte | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
 - Slide 4, 5 en 6 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Laat de knop "Docent: de verborgen regel" bij het formulier alleen zien als de klas er niet uitkomt.
 - De drie voorbeelden gebruiken geen echte merken of schermafbeeldingen van echte producten.

@@ -81,7 +81,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:08 tot 0:09). Ze volgen bewust na het ontdekken. Doel 2: vanaf slide 12 gaat het over kommagetallen; ik verklap het resultaat niet.
+DOELEN (0:08 tot 0:09). Ze volgen na het ontdekken. Doel 2: vanaf slide 12 gaat het over kommagetallen; ik verklap het resultaat niet.
 Waarom dit ertoe doet: een computer rekent met bits, en wie niet weet hoe negatieve getallen en kommagetallen erin staan, snapt niet waarom een teller kan omklappen of waarom 0.1 + 0.2 niet precies 0.3 is. Dat laatste beloofde ik in D1.4 en D2.3: vandaag leg ik het uit. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we met wisbordjes op slide 7, 9 en 11. Doel 2 op slide 16 en in het exit-ticket. Doel 3 op slide 18 en in het exit-ticket.
 -->
@@ -159,7 +159,8 @@ UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: een byte heeft een bereik: -128 
 Klik 1 en 2: 126, 127. Klik 3: 10000000. De bit vooraan is 1, dus negatief: -128. De teller klapt om, net zoals bij de kilometerteller.
 Klik 4: -127. Dit heet overloop (overflow) en komt echt voor: een score of teller die plots negatief wordt.
 Het bereik van n bits is -2 tot de macht (n-1) tot en met 2 tot de macht (n-1) min 1. Voor 8 bits: -128 tot en met 127. (Havo: onthoud -128 tot 127.)
-Bewust niet: waarom de formule zo is, en andere manieren om negatieve getallen op te slaan.
+CONTROLE 3 op het wisbordje: "Geeft 100 plus 50 in een byte met min-teken overloop, ja of nee?" (Ja: 150 is groter dan 127; 100 plus 5 past nog wel.) Wie nee schrijft, vraag ik: "Wat is het grootste positieve getal in een byte met min-teken?"
+Niet in deze les: waarom de formule zo is, en andere manieren om negatieve getallen op te slaan.
 -->
 
 ---
@@ -177,7 +178,7 @@ Opdracht 1. Bij 1c schrijf je op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:20 tot 0:23). Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:20 tot 0:23). Werkblad opdracht 1.
 1a (11111110): ik doe het op het bord, de klas zegt het mee: -128 + 64 + 32 + 16 + 8 + 4 + 2 = -2. 1b (10110000): in tweetallen: -128 + 32 + 16 = -80. 1c (-20): alleen, dan wisbordje omhoog, dan klikken: 11101100.
 Wie 11101011 schrijft, vergeet de 1 erbij te tellen. Wie 10010100 schrijft, zet alleen een min-bit voor 20 (00010100 met 1 vooraan). Wie 00010100 schrijft, vergeet het min-teken.
 Minder dan 80% goed: nog één voorbeeld op het bord, -9 (00001001, 11110110, 11110111), en maak het zelfstandig werken korter: opdracht 1 en 2 alleen.
@@ -292,7 +293,7 @@ clicks: 1
 <Keuze :opties="['Python heeft een rekenfout', 'De computer rekent alleen met hele getallen', '0,1 is in bits eindeloos en wordt afgekapt', '0.1 en 0.2 zijn te klein om op te tellen']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:31 tot 0:32). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: C.
+CONTROLE 5 (0:31 tot 0:32). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: C.
 Wie A kiest, denkt dat Python een bug heeft: de computer doet precies wat is afgesproken, met een vast aantal bits. Wie B kiest, vergeet dat Python wel kommagetallen bewaart, maar sommige alleen bij benadering. Wie D kiest, verwart groot en klein met precies.
 Vraag erbij: "Welk kommagetal is wel precies?" 0.5 en 0.75: halven en kwarten.
 Minder dan 80% goed: slide 14 nog één keer, klik 3 tot en met 6.
@@ -336,7 +337,7 @@ True
 UITLEG stap 5 (0:32 tot 0:34). Eén nieuw idee: vergelijk kommagetallen nooit rechtstreeks met ==, rond eerst af. round(x, 2) rondt af op twee cijfers achter de komma. Wie D2.3 opdracht 6 deed, kent het. Voor de rest is dit nieuw, dus ik leg het in één zin uit.
 Klik 1 en 2: afgerond is de som precies 0.3. Klik 3 en 4: de vergelijking is nu True. Zo werkte de test van gemiddelde(0.1, 0.2) in D2.3.
 Voor geld: reken in hele centen (integers), niet in euro's met komma: 10 cent + 20 cent is altijd precies 30 cent. Dat staat in opdracht 5.
-Bewust niet in de klas: een marge met abs(). Dat is een tweede manier, voor vwo in opdracht 5a, 5c en 7c.
+Niet in de klas: een marge met abs(). Dat is een tweede manier, voor vwo in opdracht 5a, 5c en 7c.
 -->
 
 ---
@@ -348,7 +349,7 @@ clicks: 1
 <Keuze :opties="['0.1 + 0.2 == 0.3', 'round(0.1 + 0.2, 2) == 0.3', 'int(0.1 + 0.2) == 0.3', '0.1 + 0.2 - 0.3 == 0']" :goed="1" />
 
 <!--
-CONTROLE 5 (0:34 tot 0:35). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: round(..., 2) == 0.3 is True.
+CONTROLE 6 (0:34 tot 0:35). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: round(..., 2) == 0.3 is True.
 Wie A kiest, vergelijkt rechtstreeks: dat is False. Wie C kiest, rondt af op een heel getal: int(0.3) is 0, en 0 is niet 0.3. Wie D kiest, trekt eerst af en vergelijkt met 0: het verschil is 5.55e-17, niet precies 0. Het probleem blijft hetzelfde.
 Minder dan 80% goed: nog één keer slide 17, en samen een som kiezen (0.1 * 3 == 0.3) en veilig vergelijken.
 -->
@@ -371,9 +372,9 @@ Klaar? Maak opdracht 5 af. Vwo ook 6c en 6d.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4, 5 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, en opdracht 7, is huiswerk) en klaar (de rest van opdracht 5, vwo ook 6c en 6d).
-Wie bij controle 3, 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Wie bij controle 4, 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze elf minuten.
 -->
 

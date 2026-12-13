@@ -63,7 +63,17 @@ Ziet één tester een probleem met kans p, dan vinden n testers het met kans 1 �
 
 ...............................................................................................
 
-**c.** Schrijf een Python-programma met een `while`-lus. Het print voor p = 0,5, 0,31, 0,1 en 0,05 hoeveel testers je minstens nodig hebt om het probleem met een kans van minstens 0,8 te vinden. Begin bij n = 1 en tel op tot het lukt.
+**c.** Dit Python-programma zoekt hoeveel testers je minstens nodig hebt om een probleem met kans `p` met een kans van minstens 0,8 te vinden:
+
+```python
+p = 0.31
+n = 1
+while 1 - (1 - p) ** n < 0.8:
+    n = n + 1
+print(p, n)
+```
+
+Voorspel eerst wat dit programma print, en draai het om te controleren. Pas het daarna aan met een `for`-lus zodat het hetzelfde print voor `p = 0.5`, `0.31`, `0.1` en `0.05`.
 
 ## Opdracht 4: een proefronde thuis
 

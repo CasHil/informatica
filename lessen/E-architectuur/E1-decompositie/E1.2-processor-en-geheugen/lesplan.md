@@ -176,7 +176,7 @@ Na de les: vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Wie 8 schrijft, mi
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - De kluisjes op slide 4 bedien je zelf; **Opnieuw** zet alles terug. Slide 8 en 10 hangen aan het kliknummer.
 - Geen computer nodig in de les. Opdracht 6 (huiswerk) vraagt Python, bijvoorbeeld Thonny.

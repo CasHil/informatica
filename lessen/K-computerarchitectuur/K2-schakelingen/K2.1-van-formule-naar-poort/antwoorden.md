@@ -79,7 +79,7 @@ Veelgemaakte fout: serie en parallel omdraaien.
 
 ## Opdracht 7
 
-**a.** (T1) Ja. De uitvoer is:
+**a.** (T1) De eerste twee regels zijn `0 0 0 1` en `0 0 1 0`. De volledige uitvoer is:
 
 ```
 0 0 0 1
@@ -94,7 +94,22 @@ Veelgemaakte fout: serie en parallel omdraaien.
 
 De laatste kolom is 1 0 1 0 1 0 1 1, net als in opdracht 3.
 
-**b.** (T2) Bijvoorbeeld:
+**b.** (T2)
+
+```python
+def lamp(a, b):
+    poort1 = a and b
+    poort2 = not poort1
+    return poort2
+
+for a in [False, True]:
+    for b in [False, True]:
+        print(int(a), int(b), int(lamp(a, b)))
+```
+
+Uitvoer: `0 0 1`, `0 1 1`, `1 0 1`, `1 1 0`.
+
+**c.** (T2) Bijvoorbeeld:
 
 ```python
 def lamp(a, b):

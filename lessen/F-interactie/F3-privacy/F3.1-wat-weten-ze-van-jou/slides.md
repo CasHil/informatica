@@ -12,7 +12,7 @@ layout: cover
 Losse gegevens, één profiel
 
 <!--
-Les F3.1. Vorige les in het curriculum: F2.2 (aandacht, algoritmen en sociale media). Volgende les: F3.2 (de AVG).
+Les F3.1. Vorige les: F2.2 (aandacht, algoritmen en sociale media). Volgende les: F3.2 (de AVG).
 Klaarleggen: wisbordjes en stiften, werkblad F3.1 (één per leerling), exit-tickets.
 Geen computer nodig. Er komen geen echte personen in deze les.
 -->
@@ -138,7 +138,7 @@ CONTROLE 1 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Het staat in geen enkel gegeven, het volgt uit "vrijdagavond ver weg" bij elkaar met de vorige weken.
 Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Ik vraag: "Staat dit ergens letterlijk?"
 Wie D kiest, wijst een los gegeven aan: het staat letterlijk in het rooster.
-Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier bewust niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
+Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
 Heeft minder dan 80% het goed, dan ga ik terug naar de gele regels op slide 5 (klik 3).
 -->
 
@@ -238,9 +238,10 @@ Het bedrijf heeft geen naam opgeslagen. Schrijf de letter op.
 <!--
 CONTROLE 3 (0:28 tot 0:30), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. De nachtplek is bijna altijd het huisadres, en dat wijst naar een persoon of huishouden.
-Wie B kiest, denkt dat "geen naam" hetzelfde is als "anoniem". Terug naar de DataLagen: waar was Daan elke nacht?
+Wie B kiest, denkt dat "geen naam" hetzelfde is als "anoniem". Terug naar de lagen van Daan op slide 5: waar was Daan elke nacht?
 Wie C of D kiest, haalt beveiliging of politie erbij: dat gaat over wie erbij mag, niet over wat er in zit.
 Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld op het bord: iemand die elke werkdag 8:00 bij de ene school en 16:00 bij het ene sportveld is.
+CONTROLE 4 (doel 3): ik vraag op wisbordjes: "Een lijst met alleen het totaal aantal bezoekers per dag op het station: is dat anoniem, ja of nee?" Goed: ja, niemand kan één totaalcijfer aan een persoon koppelen. Onder de 80%: zet dat totaalcijfer naast de lijst met plekken en tijden.
 -->
 
 ---
@@ -267,8 +268,8 @@ clicks: 4
 
 <!--
 UITLEG stap 4, vervolg (0:32 tot 0:34). Big data: heel veel gegevens van beide soorten bij elkaar, van heel veel mensen, met genoeg rekenkracht om er verbanden in te vinden. Een bedrijf voorspelt zo (koop)gedrag.
-Klik 1 tot 4: een gegeven over Mila erbij. Elk gegeven alleen geeft een lage kans (10 tot 24%), samen 88%. De getallen zijn een rekenvoorbeeld en worden in het onderdeel berekend: begin bij 5% en vermenigvuldig de odds met de factor van elk gegeven (4, 6, 2 en 3).
-Ik koppel aan de DataLagen van Daan: zelfde idee als profiel, nu automatisch, voor miljoenen klanten tegelijk, en gericht op wat je gaat kopen of doen. Voorspelling is geen zekerheid: 88% is ook 12% fout.
+Klik 1 tot 4: een gegeven over Mila erbij. Elk gegeven alleen geeft een lage kans (10 tot 24%), samen 88%. De getallen zijn een rekenvoorbeeld: begin bij 5% en vermenigvuldig de odds met de factor van elk gegeven (4, 6, 2 en 3).
+Ik koppel aan de lagen van Daan op slide 5: zelfde idee als profiel, nu automatisch, voor miljoenen klanten tegelijk, en gericht op wat je gaat kopen of doen. Voorspelling is geen zekerheid: 88% is ook 12% fout.
 -->
 
 ---
@@ -282,7 +283,7 @@ Schrijf de letter op je wisbordje.
 <Keuze :opties="['Een kolom leeftijd in een tabel', 'Een foto die je deelt', 'Het aantal bezoekers per dag', 'Een postcode in een formulier']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:35), doel 4. De klas houdt de wisbordjes tegelijk omhoog. Goed: B. Een foto heeft geen vaste kolommen. De andere drie staan in een vaste vorm.
+CONTROLE 5 (0:34 tot 0:35), doel 4. De klas houdt de wisbordjes tegelijk omhoog. Goed: B. Een foto heeft geen vaste kolommen. De andere drie staan in een vaste vorm.
 Wie A of D kiest, denkt dat alles wat op een computer staat gestructureerd is. Heeft minder dan 80% het goed, dan zet ik nog twee voorbeelden op het bord: een spraakbericht en een tabel met adressen.
 -->
 
@@ -305,9 +306,9 @@ Welke conclusie is het minst zeker? Schrijf op: 1, 2 of 3.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:35 tot 0:39), doel 1. Ik doe de eerste regel voor op het bord met de drie zinnen (zien, dus, hoe zeker). Daarna doen we de tweede in tweetallen en maakt iedereen de derde alleen.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:35 tot 0:39), doel 1. Ik doe de eerste regel voor op het bord met de drie zinnen (zien, dus, hoe zeker). Daarna doen we de tweede in tweetallen (twijfelt een tweetal, dan vraag ik: "Welke drie zinnen gebruiken we, en hoeveel bewijs heb je?") en maakt iedereen de derde alleen.
 Verwacht bij 1: elke werkdag op station Noord, dus onderweg naar school of werk, vrij zeker. Bij 2: leert of werkt daar, minder zeker (kan ook een vriendin zijn). Bij 3: iemand in huis eet glutenvrij, een gok; het hoeft Yara zelf niet te zijn. Ook gevoelig: gezondheid.
-Controle 5: na ronde 3, op het wisbordje 1, 2 of 3 (de minst zekere). Daarna klik ik voor de vraag. Goed: 3.
+Controle 6: na ronde 3, op het wisbordje 1, 2 of 3 (de minst zekere). Daarna klik ik voor de vraag. Goed: 3.
 Wie 1 of 2 kiest, noemt iets onzeker omdat hij het niet kan controleren, niet omdat het weinig bewijs heeft: een vaste tijd op een werkdag is juist veel bewijs. Bij 2: een bezoek is niet hetzelfde als wonen of werken, goed gezien; ik vraag door naar wat er dan wel zeker is.
 Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, met de drie zinnen.
 -->
@@ -324,9 +325,9 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, me
 <Timer :minuten="6" />
 
 <!--
-ZELFSTANDIG WERKEN (0:39 tot 0:45). Begin pas als controle 5 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
+ZELFSTANDIG WERKEN (0:39 tot 0:45). Begin pas als controle 6 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Niemand levert iets in.
-Wie bij controle 3 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 3 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk: opdracht 5 en 6 voor iedereen; havo ook 3b en 3c, vwo ook 4d en 4e.
 -->
 

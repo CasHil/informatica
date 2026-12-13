@@ -81,7 +81,7 @@ Goed: 12. Loop de rondes hardop na: 0, 3, 7, 12. Wie 5 noemt, kijkt alleen naar 
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 5 minuten.** De klas voorspelt elke rij, daarna klik je.
+**Slide 10, 5 minuten.** Stel eerst moment 2 op het wisbordje: "Is een hele lijst van 10 leerlingen één kaart, ja of nee?" (Nee: elke leerling is een eigen kaart; de lijst bevat 10 kaarten.) Daarna voorspelt de klas elke rij, en klik je.
 
 | Rij | Wat je zegt |
 | --- | --- |
@@ -105,27 +105,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Twee leerlingen heten Sam. Wat wordt de sleutel? | A (leerlingnummer) | 1 | "Is hij voor elk ding anders?" bij nog twee sleutels |
-| 2 | 11 | De laatste van 2000 kaarten: hoeveel bekijkt de lus? | C (2000) | 2 | Terug naar slide 5, de school |
-| 3 | 13 | Een webshop zoekt de prijs bij een productcode. Welke vorm? | B (dictionary) | 3 | De drie vragen nog eens op deze situatie |
-| 4 | 14 | Opdracht 2c | lijst van dictionaries | 3 | Doe 2c samen |
+| 2 | 10 | Is een hele lijst van 10 leerlingen één kaart, ja of nee? | Nee | 2 | Wijs aan: één kaart is één leerling, een lijst heeft 10 kaarten |
+| 3 | 11 | De laatste van 2000 kaarten: hoeveel bekijkt de lus? | C (2000) | 2 | Terug naar slide 5, de school |
+| 4 | 13 | Een webshop zoekt de prijs bij een productcode. Welke vorm? | B (dictionary) | 3 | De drie vragen nog eens op deze situatie |
+| 5 | 14 | Opdracht 2c | lijst van dictionaries | 3 | Doe 2c samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B: het probleem van slide 3 komt terug. C: twee leerlingen in 4B overschrijven elkaar. D: gelijke cijfers komen vaak voor.
-- Moment 2, A: de leerling denkt aan de dictionary. B: de leerling neemt de helft; vraag naar de laatste kaart. D: dubbel geteld.
-- Moment 3, C: dat kan, maar het wordt traag. Vraag: "Hoeveel kaarten bekijkt de lus bij een miljoen producten?"
-- Moment 3, A: elke vraag moet het hele bestand opnieuw lezen. D: twee lijsten moeten steeds op elkaar passen.
-- Moment 4, dictionary: de leerling ziet de drie gegevens per ding niet.
+- Moment 2, ja: de leerling verwart één kaart met de hele lijst. Vraag: "Hoeveel leerlingen staan er in die lijst?"
+- Moment 3, A: de leerling denkt aan de dictionary. B: de leerling neemt de helft; vraag naar de laatste kaart. D: dubbel geteld.
+- Moment 4, C: dat kan, maar het wordt traag. Vraag: "Hoeveel kaarten bekijkt de lus bij een miljoen producten?"
+- Moment 4, A: elke vraag moet het hele bestand opnieuw lezen. D: twee lijsten moeten steeds op elkaar passen.
+- Moment 5, dictionary: de leerling ziet de drie gegevens per ding niet.
 
 **Slide 14, 5 minuten: werkblad opdracht 2.**
 
 - Doe a voor: "Eén gegeven per ding, en de volgorde telt: een lijst. Twee dezelfde titels mogen; in een dictionary overschrijven ze elkaar."
-- Doe b samen: de klas zegt de drie vragen mee. Dictionary, want je zoekt op naam. Zeg erbij dat een naam dubbel kan zijn.
-- De klas doet c alleen. Daarna moment 4, en dan klik je.
+- Doe b samen: de klas zegt de drie vragen mee. Vraag bij twijfel: "Welke van de drie vragen geeft hier de doorslag?" Dictionary, want je zoekt op naam. Zeg erbij dat een naam dubbel kan zijn.
+- De klas doet c alleen. Daarna moment 5, en dan klik je.
 
 ## Zelfstandig werken
 
-**Slide 15, 9 minuten.** Begin pas als moment 4 goed ging. Iedereen werkt op papier; de eerste twee minuten alleen. Loop eerst langs wie bij de wisbordjes twijfelde.
+**Slide 15, 9 minuten.** Begin pas als moment 5 goed ging. Iedereen werkt op papier; de eerste twee minuten alleen. Loop eerst langs wie bij de wisbordjes twijfelde.
 
 | Opdracht | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -167,13 +169,13 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een dubbele sleutel geeft een foutmelding | Slide 3, D | Slide 3: eerst voorspellen | Slide 4: de waarde wordt zonder melding overschreven | hypothese |
-| Een dictionary kan alles wat een lijst van dictionaries kan | Moment 4, dictionary | Slide 12: vraag 1 eerst | "Heeft elk ding meer gegevens?" | hypothese |
-| De lus bekijkt de helft | Moment 2, B | Slide 10: zoek steeds de laatste | De laatste kaart is wat je zeker weet | hypothese |
+| Een dictionary kan alles wat een lijst van dictionaries kan | Moment 5, dictionary | Slide 12: vraag 1 eerst | "Heeft elk ding meer gegevens?" | hypothese |
+| De lus bekijkt de helft | Moment 3, B | Slide 10: zoek steeds de laatste | De laatste kaart is wat je zeker weet | hypothese |
 | Opzoeken kost in elke vorm even veel | Slide 5: twee gelijke getallen | Slide 5: eerst voorspellen | De dictionary blijft op 1 | hypothese |
 | De snelste vorm is altijd de beste | Opdracht 2a of 4a: dictionary | Slide 12: het tegenvoorbeeld | Een dictionary heeft één waarde per sleutel | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
 - Voor jezelf: op een gewone computer met Python 3.13 doet een lus langs een miljoen kaarten er ongeveer 50 milliseconden over, een dictionary een paar microseconden. Het hangt van de computer af; daarom staat er "ongeveer".

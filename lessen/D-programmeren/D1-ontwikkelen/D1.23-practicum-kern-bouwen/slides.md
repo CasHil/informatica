@@ -14,7 +14,7 @@ Practicum in vier lessen. Les 2: de kern bouwen en testen
 <!--
 VOORAF. Les D1.23, de tweede van vier practicumlessen. Vorige les: idee, eisen en ontwerp (D1.22). Volgende les: uitbreiden en opknappen (D1.24).
 Klaarleggen: werkblad D1.23 (één per leerling), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen. De leerlingen hebben hun werkblad van D1.22 bij zich.
-Eén computer met Python per tweetal (bijvoorbeeld Thonny). Het geraamte van de uitleenlijst (antwoorden) staat klaar in de editor op het grote scherm.
+Eén computer met Python per tweetal (bijvoorbeeld Thonny). Het geraamte van de uitleenlijst staat klaar in de editor op het grote scherm.
 -->
 
 ---
@@ -70,7 +70,7 @@ clicks: 3
 
 <!--
 DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: je eigen programma is groter dan alles wat je tot nu toe bouwde, en er is geen antwoordblad. Wie na elke functie test, zoekt een fout in zes regels en niet in dertig. Dat bepaalt of je kern vandaag af komt.
+Waarom dit ertoe doet: je eigen programma is groter dan alles wat je tot nu toe bouwde, en er is geen uitwerking om mee te vergelijken. Wie na elke functie test, zoekt een fout in zes regels en niet in dertig. Dat bepaalt of je kern vandaag af komt.
 -->
 
 ---
@@ -102,6 +102,9 @@ VOORDOEN, hardop denken (0:08 tot 0:09.30). Uitleg stap 1. Eerst in de editor: m
 Dan de slide. "Voor toon_lijst heb ik spullen in de lijst nodig. Moet ik die bij elke test opnieuw intypen? Daar heb ik geen zin in. Ik zet een vaste lijst in mijn programma: proefgegevens."
 "Ik kies ze slim. Noor heeft twee spullen, Daan één, en Sam staat er niet in. Dan kan ik drie dingen testen zonder iets te typen."
 De proefgegevens staan in het hoofdprogramma, boven het menu.
+Ik vraag een leerling: "Welke proefgegevens zijn handig bij een cijferoverzicht?" (bijvoorbeeld een voldoende en een onvoldoende).
+CONTROLE 2 (wisbordje): "Zijn in een geraamte alle functies al af, ja of nee?" Goed: nee, ze hebben voorlopige versies zodat het programma wel al draait.
+CONTROLE 3 (wisbordje): "Zijn proefgegevens voor de gebruiker of voor het testen?" Goed: voor het testen (vaste gegevens in je code zodat je niet steeds hoeft te typen).
 -->
 
 ---
@@ -130,7 +133,7 @@ clicks: 1
 <Keuze :opties="['<code>gemiddelde([6, 8])</code>', '<code>gemiddelde([7, 7, 7])</code>', '<code>gemiddelde([])</code>', '<code>gemiddelde([5, 9])</code>']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:14 tot 0:15.30). Wisbordjes, tegelijk omhoog. De functie gemiddelde(cijfers) geeft het gemiddelde van een lijst cijfers.
+CONTROLE 4 (0:14 tot 0:15.30). Wisbordjes, tegelijk omhoog. De functie gemiddelde(cijfers) geeft het gemiddelde van een lijst cijfers.
 Goed is C: de lege lijst zit op de rand van wat kan.
 Wie A, B of D kiest, ziet een randgeval als "een andere invoer". Dat zijn alle drie gewone gevallen.
 Vervolgvraag: "Wat gebeurt er bij gemiddelde([])?" Delen door 0: een ZeroDivisionError. Dat wil je weten voordat je gebruiker het ontdekt.
@@ -146,7 +149,7 @@ clicks: 1
 <Keuze :opties="['In de vierde functie', 'In het hoofdprogramma', 'In de eerste functie', 'Van boven naar beneden']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:15.30 tot 0:17). Wisbordjes, tegelijk omhoog. Drie functies waren af en getest. De vierde is net getypt.
+CONTROLE 5 (0:15.30 tot 0:17). Wisbordjes, tegelijk omhoog. Drie functies waren af en getest. De vierde is net getypt.
 Goed is A: dat is het zoekgebied.
 Wie B kiest, zoekt waar hij de fout ziet. Wie C kiest, zoekt waar het programma begint. Wie D kiest, doet wat Finn deed.
 Vervolgvraag: "En als het daar niet zit?" Dan in de regel die de vierde functie aanroept.
@@ -182,7 +185,7 @@ clicks: 1
 <Keuze :opties="['De moeilijkste', 'Een die je los kunt testen', 'De langste', 'Het maakt niet uit']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:30 tot 0:32). Handen van het toetsenbord. Wisbordjes, tegelijk omhoog.
+CONTROLE 6 (0:30 tot 0:32). Handen van het toetsenbord. Wisbordjes, tegelijk omhoog.
 Goed is B: zoals geef_oordeel in D1.19. Je weet meteen of hij werkt, en vaak heeft een andere functie hem nodig.
 Wie A kiest, zit lang zonder iets wat werkt. Wie C of D kiest: de volgorde maakt uit.
 Vervolgvraag: "Wat schrijf je op voordat je uitvoert?" De tests: een gewoon geval en een randgeval.
@@ -203,7 +206,7 @@ Minder dan 80% goed: D1.19 ophalen. geef_oordeel kon je testen met getallen waar
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad stap 4 en 5: eerst de tests opschrijven, één functie afmaken, los testen, dan het hele programma. Na elke functie wisselen typer en meelezer.
 Ik zeg de zes punten opnieuw: wat, hoe (de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 3 af) en klaar (hand omhoog; wie wacht, schrijft de eis en de test van de eerste uitbreiding).
-Mijlpaal 3: ik kijk naar de tests op het werkblad, laat er twee uitvoeren, en stel elk van de twee een regelvraag over een functie die de ander typte. De vragen staan in de antwoorden.
+Mijlpaal 3: ik kijk naar de tests op het werkblad, laat er twee uitvoeren, en stel elk van de twee een regelvraag over een functie die de ander typte (bijvoorbeeld: "Wat doet deze regel?", "Waar komt deze waarde vandaan?" of "Wat gebeurt er op de rand?").
 Veel gezien: testen door het menu door te klikken. "Welke uitkomst had je vooraf opgeschreven?"
 Een fout na veel nieuwe regels: "Wanneer werkte het voor het laatst? Wat kwam er sindsdien bij?"
 Ik geef geen code. Ik wijs naar de functiekaart of naar de test.

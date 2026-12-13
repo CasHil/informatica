@@ -99,7 +99,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft de kern net zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen pas na het spel: de klas heeft de kern net zelf gevonden.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elke app die iets "leert", van aanbevelingen tot spraakherkenning, doet dit in het groot: knoppen zoeken waarbij de fout klein is. Als je dit snapt, is de rest geen magie meer.
 -->
@@ -118,6 +118,8 @@ UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de lijn als model met twee knopp
 "Dit is ons model: een regeltje dat uit uren een cijfer maakt. De computer kent a en b niet vooraf. Dat zijn de knoppen waaraan we draaien." Dit kennen ze uit wiskunde: y = ax + b.
 Hier nog niets over fout of leren. Het gaat alleen om dit: met a en b kun je voor elke waarde van uren een voorspelling maken.
 Voorbeeld hardop: a = 0,5 en b = 2. Voor 4 uur: 0,5 maal 4 is 2, plus 2 is 4.
+CONTROLE 1 (wisbordje): "Zijn de acht stippen in de grafiek het model, ja of nee?" (Nee: de stippen zijn voorbeelden, de lijn is het model.)
+CONTROLE 2 (wisbordje): "Is het aantal uren een knop van het model, ja of nee?" (Nee: a en b zijn de knoppen, uren is de invoer.)
 -->
 
 ---
@@ -129,7 +131,7 @@ clicks: 1
 <Keuze :opties="['2,5', '3,5', '5', '8']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:16). Iedereen houdt het wisbordje tegelijk omhoog.
+CONTROLE 3 (0:15 tot 0:16). Iedereen houdt het wisbordje tegelijk omhoog.
 Goed: C. 0,5 maal 6 is 3, plus 2 is 5.
 Wie D kiest, vergeet a en telt alleen 6 + 2. Wie B kiest, rekent met 3 uur in plaats van 6.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (a = 2, b = 1, voor 3 uur: 7) voordat ik verderga.
@@ -173,7 +175,7 @@ clicks: 1
 </style>
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). Waarom kwadrateren we? Ik vraag eerst: "Als ik de verschillen gewoon optel, krijg ik hier 0. Is dit een goede lijn?"
+CONTROLE 4 (0:22 tot 0:23). Waarom kwadrateren we? Ik vraag eerst: "Als ik de verschillen gewoon optel, krijg ik hier 0. Is dit een goede lijn?"
 Goed: B. De punten boven de lijn tellen min, de punten eronder tellen plus, en samen is het nul. Een kwadraat is nooit negatief, dus alle afwijkingen tellen mee, en grote missers wegen zwaarder.
 Wie A kiest, vertrouwt het getal blind. Wie C kiest, ziet wel dat de lijn in het midden ligt, maar niet dat een som van 0 niets zegt over de fout. Wie D kiest, verwart het met de vorm van de lijn: het gaat om het optellen, niet om schuin of vlak.
 Ik zeg erbij: de fout van deze vlakke lijn is 22,875, veel groter dan 7,0.
@@ -196,9 +198,9 @@ Lijn: voorspeld = 1 · uren + 1
 <Keuze :opties="['−3', '3', '5', '9']" :goed="2" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Werkblad opdracht 2: drie punten, één lijn.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:23 tot 0:28). Werkblad opdracht 2: drie punten, één lijn.
 Ik doe: punt 1 staat er al, ik zeg hardop: "Lijn min echt is 2 min 2, nul. Kwadraat nul."
-Wij doen: punt 2 samen: 3 min 5 is min 2, kwadraat 4. De klas zegt de getallen hardop voordat ik ze opschrijf.
+Wij doen: punt 2 samen op wisbordjes; ik help met een vraag ("Wat zegt de lijn bij 2 uur, en wat was het echte cijfer?"), niet met het antwoord (3 min 5 is min 2, kwadraat 4).
 Jij doet: punt 3 alleen op je werkblad (één minuut). Dan schrijft iedereen de totale fout op het wisbordje en daarna klik ik.
 Goed: C (0 + 4 + 1 = 5). Wie −3 kiest, telt de verschillen op zonder te kwadrateren (0, −2, −1). Wie 3 kiest, telt de afstanden op zonder te kwadrateren. Wie 9 kiest, kwadrateert het totaal van de verschillen: (−3) in het kwadraat.
 Heeft minder dan 80% het goed, dan doe ik punt 3 samen op het bord en kort ik opdracht 3 van het werkblad in.
@@ -284,7 +286,7 @@ clicks: 1
 <Keuze :opties="['21', '61', '82', '1281']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:35). Iedereen antwoordt op het wisbordje. Goed: D. De binnenste lus draait 61 keer voor elk van de 21 waarden van a: 21 maal 61 is 1281.
+CONTROLE 6 (0:34 tot 0:35). Iedereen antwoordt op het wisbordje. Goed: D. De binnenste lus draait 61 keer voor elk van de 21 waarden van a: 21 maal 61 is 1281.
 Wie C kiest, telt 21 + 61 op: de lussen staan in elkaar, niet achter elkaar. Wie A of B kiest, ziet maar één lus.
 Dit is ook het antwoord op "wat is trainen": 1281 keer een fout uitrekenen en de beste onthouden (doel 2).
 Heeft minder dan 80% het goed, dan loop ik de eerste twee waarden van a op het bord door (a10 = 0: 61 keer b10, a10 = 1: 61 keer b10).
@@ -301,7 +303,7 @@ clicks: 1
 <Keuze :opties="['6,9', '4,2', '8,7', '1,9']" :goed="0" />
 
 <!--
-CONTROLE 5 (0:35 tot 0:37). Het getrainde model gebruiken (doel 3). Goed: A. 0,7 maal 6 is 4,2, plus 2,7 is 6,9.
+CONTROLE 7 (0:35 tot 0:37). Het getrainde model gebruiken (doel 3). Goed: A. 0,7 maal 6 is 4,2, plus 2,7 is 6,9.
 Wie B kiest, vergeet b. Wie C kiest, vergeet a (6 plus 2,7). Wie D kiest, vermenigvuldigt 0,7 met 2,7.
 Ik waarschuw mondeling: bij 14 uur geeft het model 12,5. Dat is geen cijfer meer: het model kent alleen uren tussen 1 en 8.
 -->
@@ -324,7 +326,7 @@ Klaar? Opdracht 6. Ik kijk mee.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 3a klassikaal.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Anders doe ik eerst opdracht 3a klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.

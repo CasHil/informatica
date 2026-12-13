@@ -20,10 +20,11 @@ Een antwoord als "het is verwarrend" is nog geen klacht. Vraag: "Wat deed je, wa
 
 | Moment | Goed antwoord |
 | --- | --- |
-| 1 (slide 9) | C, het ontwerp geeft het verkeerde signaal |
-| 2 (slide 12) | Klacht 3 (Wissen): kolom 3. Klacht 4 (welk pictogram wat doet): kolom 1. Klacht 5 (prullenbak archiveert): kolom 2, of kolom 1 met de uitleg dat het pictogram niet zegt wat het doet. Klacht 6 (datum die niet kan): kolom 3 |
-| 3 (slide 13) | B, Wat gebeurt er nu? |
-| 4 (slide 15) | D |
+| 1 (slide 9) | Nee, een bordje is uitleg; een duwplaat is een uitnodiging van de vorm |
+| 2 (slide 10) | C, het ontwerp geeft het verkeerde signaal |
+| 3 (slide 13) | Klacht 3 (Wissen): kolom 3. Klacht 4 (welk pictogram wat doet): kolom 1. Klacht 5 (prullenbak archiveert): kolom 2, of kolom 1 met de uitleg dat het pictogram niet zegt wat het doet. Klacht 6 (datum die niet kan): kolom 3 |
+| 4 (slide 14) | B, Wat gebeurt er nu? |
+| 5 (slide 16) | D |
 
 ## Opdracht 2
 

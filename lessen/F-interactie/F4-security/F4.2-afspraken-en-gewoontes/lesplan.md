@@ -42,7 +42,7 @@ De doelen komen pas op slide 6: de klas vindt de kernzin van slide 5 eerst zelf,
 
 Het langste stuk uitleg achter elkaar is slide 13 en 14: 4 minuten, en de klas zegt de vier vragen mee.
 
-> **Loopt de les uit?** Sla slide 3 over en noem de drie regels bij slide 4 in één zin. Laat bij opdracht 2 vier afspraken schrijven in plaats van vijf. Doe moment 2 en 3 mondeling. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 3 over en noem de drie regels bij slide 4 in één zin. Laat bij opdracht 2 vier afspraken schrijven in plaats van vijf. Doe moment 4 en 5 mondeling. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -68,11 +68,11 @@ Wie niets uit E2 kan noemen: tweede stap en updates komen op slide 7 terug. Kijk
 
 1. Slide 3: lees de situatie voor. Een schoolclub deelt één account, en de voorzitter bedacht drie regels. Iedereen schrijft op hoeveel van de acht leden dit na een half jaar nog volgen (0 tot 8). Vraag: "Wat doet iemand die het niet volhoudt?" Geef nog niets weg.
 2. Slide 4, vijf klikken. Klik 1: de weg volgens de regel, zes stappen. Klik 2: de omweg met het geeltje, drie stappen. Laat de klas vóór klik 3 stemmen: regel of geeltje? Klik 3: de omweg wint. Klik 4 en 5: de wachtwoordmanager, twee stappen; veilig is nu ook het makkelijkst.
-3. Slide 5: "De veilige weg moet de makkelijkste zijn." Zeg niet dat leden lui zijn: mensen zijn gewoon mensen.
+3. Slide 5: "De veilige weg moet de makkelijkste zijn." Zeg niet dat leden lui zijn: mensen zijn gewoon mensen. Sluit af met een wisbordvraag (moment 1): "Is het gebruiken van een wachtwoordmanager een omweg, ja of nee?" (nee: het is een veilige én makkelijke weg; een geeltje is wel een omweg).
 
 Helpende vragen: "Wat zou jij doen als je haast hebt?" en "Hoeveel stappen kost dit?"
 
-**Slides 7, 9 en 11, elk 3 minuten.** Lees links de afspraak voor en laat de klas de techniek voorspellen. Klik dan, en laat een leerling uitleggen wat er misgaat zonder de afspraak. Koppel op slide 11 "zonder straf" aan de schaamte uit F4.1.
+**Slides 7, 9 en 11, elk 3 minuten.** Lees links de afspraak voor en laat de klas de techniek voorspellen. Klik dan, en laat een leerling uitleggen wat er misgaat zonder de afspraak. Sluit slide 7 af met een wisbordvraag (moment 2): "Is de regel 'iedereen moet goed opletten' een technische maatregel, ja of nee?" (nee: dat is een regel voor mensen; automatische updates zijn wel techniek). Koppel op slide 11 "zonder straf" aan de schaamte uit F4.1.
 
 ## Voordoen (hardop denken)
 
@@ -86,7 +86,7 @@ Helpende vragen: "Wat zou jij doen als je haast hebt?" en "Hoeveel stappen kost 
 | 3 | "Welke techniek steunt het? Tweestapsverificatie. Die zet de club dus ook aan." |
 | 4 | "En als iemand het kwijtraakt of op een nepmail klikt? Dan meldt hij het bij de penningmeester, zonder straf." |
 
-Zeg daarna de hele afspraak in één keer, en ga door naar moment 4.
+Zeg daarna de hele afspraak in één keer, en ga door naar moment 6.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -94,30 +94,34 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Iedereen zet tweestapsverificatie uit. Wat gebeurt er? | B (één gestolen wachtwoord is genoeg) | 1 | "Wat als niemand updatet?" |
-| 2 | 10 | Alleen Noor mag leden toevoegen. Welke afspraak? | C (minste rechten) | 1 | Slide 9: "Wie heeft welk recht?" |
-| 3 | 12 | Een lid klikte op een nepmail. Beste reactie? | D (bedanken, incidentplan volgen) | 1 en 2 | "Wat wil je dat iemand de volgende keer doet?" |
-| 4 | 15 | Welke afspraak is de beste voor het clubaccount? | A (manager, regelen op de eerste avond) | 2 en 3 | Loop bij elk antwoord de vier vragen langs |
-| 5 | 16 | Elk tweetal laat zijn afspraak over meldingen zien | Wie, wat, wanneer, zonder straf | 3 | Doe nog één afspraak klassikaal |
+| 1 | 5 | Is een wachtwoordmanager gebruiken een omweg, ja of nee? | Nee (veilige én makkelijke weg) | 2 | Zet de wachtwoordmanager op slide 4 naast het geeltje |
+| 2 | 7 | Is de regel "iedereen moet goed opletten" een technische maatregel, ja of nee? | Nee (regel voor mensen, geen techniek) | 1 | Zet "automatische updates" naast "goed opletten" |
+| 3 | 8 | Iedereen zet tweestapsverificatie uit. Wat gebeurt er? | B (één gestolen wachtwoord is genoeg) | 1 | "Wat als niemand updatet?" |
+| 4 | 10 | Alleen Noor mag leden toevoegen. Welke afspraak? | C (minste rechten) | 1 | Slide 9: "Wie heeft welk recht?" |
+| 5 | 12 | Een lid klikte op een nepmail. Beste reactie? | D (bedanken, incidentplan volgen) | 1 en 2 | "Wat wil je dat iemand de volgende keer doet?" |
+| 6 | 15 | Welke afspraak is de beste voor het clubaccount? | A (manager, regelen op de eerste avond) | 2 en 3 | Loop bij elk antwoord de vier vragen langs |
+| 7 | 16 | Elk tweetal laat zijn afspraak over meldingen zien | Wie, wat, wanneer, zonder straf | 3 | Doe nog één afspraak klassikaal |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: haalt dingen door elkaar; een hash beschermt opgeslagen wachtwoorden, niet het inloggen. C of D: ziet de band tussen afspraak en techniek niet.
-- Moment 2, A: denkt aan "meer mensen", maar bij vierogen moeten er twee meedoen. B of D: kent de namen nog niet.
-- Moment 3, A: het lek wordt groter. B of C: straf op een melding betekent dat de volgende niet meldt.
-- Moment 4, B: een wens zonder wie en wanneer. C: een zware regel die de omweg uitlokt. D: makkelijk, maar niet veilig.
-- Moment 5, "meld alles", of geen tijd of persoon: niet concreet. Vraag: "Wie meldt wat aan wie, en wanneer?"
+- Moment 1, ja: noemt elke kortere weg een omweg. Een omweg gaat om een regel heen en maakt het onveilig.
+- Moment 2, ja: haalt afspraak en techniek door elkaar. Techniek is wat het systeem zelf doet.
+- Moment 3, A: haalt dingen door elkaar; een hash beschermt opgeslagen wachtwoorden, niet het inloggen. C of D: ziet de band tussen afspraak en techniek niet.
+- Moment 4, A: denkt aan "meer mensen", maar bij vierogen moeten er twee meedoen. B of D: kent de namen nog niet.
+- Moment 5, A: het lek wordt groter. B of C: straf op een melding betekent dat de volgende niet meldt.
+- Moment 6, B: een wens zonder wie en wanneer. C: een zware regel die de omweg uitlokt. D: makkelijk, maar niet veilig.
+- Moment 7, "meld alles", of geen tijd of persoon: niet concreet. Vraag: "Wie meldt wat aan wie, en wanneer?"
 
 **Slide 16, 4 minuten: opdracht 1.** Het voordoen was slide 14.
 
-1. Tweetallen schrijven één afspraak over meldingen voor de Fotoclub (3 minuten, timer op de slide).
-2. Elk tweetal houdt de afspraak omhoog: moment 5. Lees er twee hardop voor; de klas zegt welke vraag ontbreekt (1b).
+1. Tweetallen schrijven één afspraak over meldingen voor de Fotoclub (3 minuten, timer op de slide). Twijfelt een tweetal, geef dan geen tekst voor maar vraag: "Wie meldt wat aan wie, en wanneer?"
+2. Elk tweetal houdt de afspraak omhoog: moment 7. Lees er twee hardop voor; de klas zegt welke vraag ontbreekt (1b).
 
 Goed voorbeeld: "Wie iets raars ziet, meldt het dezelfde dag bij de voorzitter. De voorzitter zegt dank en straft niet."
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, doe dan eerst één afspraak van opdracht 2 klassikaal en kort de tijd in.
+**Slide 17, 11 minuten.** Begin pas als moment 6 en 7 goed gingen. Zo niet, doe dan eerst één afspraak van opdracht 2 klassikaal en kort de tijd in.
 
 De slide zegt het al: havo maakt 2a en 2b met de zinsbouw, vwo 2a tot en met 2d in eigen woorden. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
@@ -129,7 +133,7 @@ De slide zegt het al: havo maakt 2a en 2b met de zinsbouw, vwo 2a tot en met 2d 
 | 4 | Drie slechte afspraken verbeteren | a huiswerk | a tot en met c huiswerk |
 | 5 | Een incidentplan in vijf regels (extra) | wie klaar is | wie klaar is |
 
-Het huiswerk kost havo ongeveer 15 minuten, vwo ongeveer 20. Wie bij moment 4 of 5 fout had, schrijft eerst met jou één afspraak van opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (2a) of "Hoe controleer je dat met de vier vragen?" (2b tot en met 2d).
+Het huiswerk kost havo ongeveer 15 minuten, vwo ongeveer 20. Wie bij moment 6 of 7 fout had, schrijft eerst met jou één afspraak van opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (2a) of "Hoe controleer je dat met de vier vragen?" (2b tot en met 2d).
 
 ## Afsluiting (exit-ticket)
 
@@ -163,14 +167,14 @@ Na de les: per vraag goed … %. Let bij vraag 3 op afspraken die meer dan één
 | Een strengere regel is veiliger | "Langer wachtwoord, vaker wisselen"; exit-ticket vraag 2 | Laat op slide 4 de stappen per weg tellen | Slide 4: de omweg wint | NIST SP 800-63B-4 (zie Materiaal) |
 | Afspraken zijn genoeg, techniek is overbodig | "We spreken af dat iedereen oplet" | Laat bij elke afspraak de techniek voorspellen | Slide 7: zonder de tweede stap is één wachtwoord genoeg | hypothese |
 | Techniek is genoeg, afspraken zijn overbodig | "Zet gewoon tweestapsverificatie aan" | Vraag bij elke techniek wie hem aanzet | Wie zet hem aan bij nieuwe leden? | hypothese |
-| Wie een fout meldt, moet gestraft worden | Moment 3, B of C | Noem op slide 11 "zonder straf" als afspraak | Straf leidt tot zwijgen, en zwijgen helpt de aanvaller | hypothese |
-| Vierogen en minste rechten zijn hetzelfde | Moment 2, A | Vraag op slide 9 hoeveel mensen er nodig zijn | Vierogen: twee mensen doen mee. Minste rechten: ieder heeft alleen wat nodig is | hypothese |
-| "Iedereen moet veilig zijn" is een afspraak | Moment 4, B | Laat bij slide 13 de vier vragen lezen | Wie, wat, wanneer, en welke techniek? | hypothese |
+| Wie een fout meldt, moet gestraft worden | Moment 5, B of C | Noem op slide 11 "zonder straf" als afspraak | Straf leidt tot zwijgen, en zwijgen helpt de aanvaller | hypothese |
+| Vierogen en minste rechten zijn hetzelfde | Moment 4, A | Vraag op slide 9 hoeveel mensen er nodig zijn | Vierogen: twee mensen doen mee. Minste rechten: ieder heeft alleen wat nodig is | hypothese |
+| "Iedereen moet veilig zijn" is een afspraak | Moment 6, B | Laat bij slide 13 de vier vragen lezen | Wie, wat, wanneer, en welke techniek? | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
-- Slide 4 (`MinsteWeerstand.vue`) en slides 7, 9 en 11 (`Koppel.vue`) hangen af van het kliknummer. De zes afspraken met hun technieken staan in `components/koppels.ts`; het label "Techniek uit E2" of "Techniek (nieuw)" volgt uit `uitE2`.
+- Slide 4, 7, 9 en 11 hebben een stap-voor-stap-animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De Fotoclub en de leden bestaan niet echt. Er komen geen echte organisaties of wachtwoorden in voor.
 - Over wachtwoorden verplicht wisselen (slide 3, 4 en exit-ticket vraag 2): NIST en het NCSC raden af om wisselen zonder reden te verplichten, omdat het omwegen oplevert. Bronnen: NIST SP 800-63B-4, Digital Identity Guidelines (2025), https://pages.nist.gov/800-63-4/sp800-63b.html; NCSC, Authenticatie, een eerste kennismaking (ncsc.nl); geraadpleegd 8 december 2026.

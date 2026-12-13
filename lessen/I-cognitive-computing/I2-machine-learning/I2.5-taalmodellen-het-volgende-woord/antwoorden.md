@@ -94,8 +94,9 @@ Rekenen "klopt half" goed bij de eerste stelling als de leerling de zoekfunctie 
 - Voorkennis: D (het model is overfit).
 - Controle 1: C (3 van 14).
 - Controle 2: A (de zin herhaalt zich).
-- Controle 3: B (het voorspelt wat past, niet wat waar is).
-- Controle 4: na eet: het 2 van 3, de 1 van 3.
+- Controle 3: nee (een nieuw antwoord is uitvoer, geen trainingsdata).
+- Controle 4: B (het voorspelt wat past, niet wat waar is).
+- Controle 5: na eet: het 2 van 3, de 1 van 3.
 - Exit-ticket 1 (T1, doel 1): 1 van 2. Veelgemaakt: 1 van 4 of 1 van 14 (door een ander totaal gedeeld).
 - Exit-ticket 2 (T2, doel 2): dezelfde woorden herhalen zich. Veelgemaakt: "de zin eindigt snel" of "de zin wordt lang zonder herhaling".
 - Exit-ticket 3 (I, doel 3): het model voorspelt wat bij zo'n antwoord past. Een bron die echt klinkt, past, en het model controleert niet of hij bestaat. Fout: "het model liegt" (een bedoeling) of "het zocht de bron op" (opzoeken).

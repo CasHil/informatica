@@ -94,7 +94,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na de ontdekking: de klas heeft net zelf gezien dat Daan misgaat.
+DOELEN (0:13 tot 0:14). De doelen komen pas na de ontdekking: de klas heeft net zelf gezien dat Daan misgaat.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk systeem dat leert kan zo misgaan, van een foto-herkenner tot een taalmodel. Wie dit snapt, kan beoordelen of je een uitkomst kunt vertrouwen. En: de trainingslus is hoe de knoppen van echte netwerken worden gezet.
 -->
@@ -219,7 +219,7 @@ Schrijf de letter op je wisbordje.
 <!--
 BEGELEIDE INOEFENING (0:26 tot 0:31). Werkblad opdracht 2: vier modellen, de gemiddelde fout per voorbeeld.
 Ik doe: model B. "Op de training perfect, op de test 2,1. Verschil 2,1. Dat is overfitten." Ik schrijf bij B op het bord: overfit.
-Wij doen: model A. Samen zeggen we: "Slecht op training én test, verschil klein. Dit model is te simpel." Ik schrijf op: te simpel.
+Wij doen: model A samen op wisbordjes; ik help met een vraag ("Hoe groot is het verschil, en hoe groot zijn beide fouten?"), niet met het antwoord. Samen komen we uit op: slecht op training én test, verschil klein, dus te simpel. Ik schrijf op: te simpel.
 Jij doet: model C en D in tweetallen (twee minuten) op het werkblad. C: training 0,4, test 1,5: verschil 1,1: een beetje overfit. D: 0,6 tegen 0,7: klein verschil, lage fout: goed.
 Dan CONTROLE 4: iedereen schrijft de letter van het model dat ze kiezen. Goed: D. Wie B kiest, kijkt alleen naar de trainingsfout. Wie A kiest, kijkt naar het kleine verschil maar niet naar hoe groot de fout is. Wie C kiest, ziet de kloof niet.
 Heeft minder dan 80% het goed, dan rekenen we de verschillen samen uit en kiezen we daarna op laagste testfout.

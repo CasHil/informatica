@@ -31,18 +31,18 @@ De doelen komen op slide 6, nadat de klas de quiz zelf heeft opgedeeld. Het woor
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over een uitkomst bewaren | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 tot 5 | Vraagt "bouw een quiz", laat de boom groeien | Schrijft in tweetallen klussen op |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:12 | Uitleg: functiekaart, controle 1 | 7 en 8 | Maakt van elke deeltaak een kaart | Zegt wat erin en eruit gaat |
+| 0:12 | Uitleg: functiekaart, controle 2 | 7 en 8 | Maakt van elke deeltaak een kaart | Zegt wat erin en eruit gaat |
 | 0:16 | Voordoen: hoofdprogramma | 9 | Schrijft het hoofdprogramma, geeft voorlopige versies | Voorspelt wat er gebeurt |
-| 0:21 | Controle 2 | 10 | Wisbordvraag | Schrijft een letter op |
+| 0:21 | Controle 3 | 10 | Wisbordvraag | Schrijft een letter op |
 | 0:23 | Voordoen: één functie | 11 | Maakt één functie af en test hem los | Zegt wat nog voorlopig is |
-| 0:27 | Controle 3 | 12 | Wisbordvraag | Schrijft een letter op |
+| 0:27 | Controle 4 | 12 | Wisbordvraag | Schrijft een letter op |
 | 0:28 | Begeleide inoefening | 13 | Doet de eerste deeltaak voor, laat dan los | Werkblad opdracht 1 |
 | 0:34 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, op de computer |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 5 minuten (slide 9), met een voorspelling erin.
 
-> **Loopt de les uit?** Sla op slide 11 klik 3 over (`stel_vraag` los testen). Is dat niet genoeg, dan wordt opdracht 2c huiswerk. Sla controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla op slide 11 klik 3 over (`stel_vraag` los testen). Is dat niet genoeg, dan wordt opdracht 2c huiswerk. Sla controle 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -115,41 +115,43 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Wat gaat er in `geef_oordeel`? | A (de score en het aantal vragen) | 2 | Lees samen de kaart op slide 7 |
-| 2 | 10 | Welke voorlopige versie van `geef_oordeel` klopt? | A (`return "nog niet af"`) | 3 | Typ versie B in en voer uit: de klas ziet `None` |
-| 3 | 12 | Het geraamte draait. Wat doe je nu? | B (één functie afmaken en los testen) | 3 | Slide 11, klik 1 en 2 opnieuw |
-| 4 | 13 | Werkblad 1: de drie deeltaken, en de regel die `gemiddelde` aanroept | drie deeltaken met een werkwoord; `gem = gemiddelde(cijfers)` | 1, 2 en 3 | Doe 1c samen op het bord |
+| 1 | 5 | Is "maak een variabele score" een goede deeltaak, ja of nee? | Nee | 1 | Zet "maak een variabele score" naast "bepaal het oordeel": een deeltaak is een klus, geen regel code |
+| 2 | 8 | Wat gaat er in `geef_oordeel`? | A (de score en het aantal vragen) | 2 | Lees samen de kaart op slide 7 |
+| 3 | 10 | Welke voorlopige versie van `geef_oordeel` klopt? | A (`return "nog niet af"`) | 3 | Typ versie B in en voer uit: de klas ziet `None` |
+| 4 | 12 | Het geraamte draait. Wat doe je nu? | B (één functie afmaken en los testen) | 3 | Slide 11, klik 1 en 2 opnieuw |
+| 5 | 13 | Werkblad 1: de drie deeltaken, en de regel die `gemiddelde` aanroept | drie deeltaken met een werkwoord; `gem = gemiddelde(cijfers)` | 1, 2 en 3 | Doe 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (de lijst met vragen): geeft de functie meer dan hij nodig heeft. C: haalt `geef_oordeel` en `stel_vraag` door elkaar. D (niets): denkt dat de functie zelf bij `score` kan; gegevens gaan erin via de parameters.
-- Moment 2, B: `print` en `return` door elkaar; de functie geeft `None` terug. C: een kale `return` geeft ook `None`. D: na `def` moet een ingesprongen blok komen.
-- Moment 3, A: bouwt weer alles in één keer, en weet bij een fout niet waar die zit. C: zonder voorlopige versies komt de `NameError` terug.
-- Moment 4, "maak het rapport" is het hele probleem, geen deeltaak. "Reken uit en print" zijn twee dingen: laat de leerling het woord "en" aanwijzen. `gemiddelde(cijfers)` zonder toekenning gooit de uitkomst weg.
+- Moment 1, Ja: de leerling denkt dat een deeltaak één regel code is in plaats van een herkenbare klus.
+- Moment 2, B (de lijst met vragen): geeft de functie meer dan hij nodig heeft. C: haalt `geef_oordeel` en `stel_vraag` door elkaar. D (niets): denkt dat de functie zelf bij `score` kan; gegevens gaan erin via de parameters.
+- Moment 3, B: `print` en `return` door elkaar; de functie geeft `None` terug. C: een kale `return` geeft ook `None`. D: na `def` moet een ingesprongen blok komen.
+- Moment 4, A: bouwt weer alles in één keer, en weet bij een fout niet waar die zit. C: zonder voorlopige versies komt de `NameError` terug.
+- Moment 5, "maak het rapport" is het hele probleem, geen deeltaak. "Reken uit en print" zijn twee dingen: laat de leerling het woord "en" aanwijzen. `gemiddelde(cijfers)` zonder toekenning gooit de uitkomst weg.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
 - 1a: vul de eerste deeltaak ("reken het gemiddelde uit") in op het bord; de klas zegt voor. De andere twee in tweetallen.
-- 1b: `gemiddelde` samen, de andere twee in tweetallen. De een schrijft en zegt wat hij doet, de ander let op fouten.
-- 1c alleen. Daarna moment 4 op het wisbordje.
+- 1b: `gemiddelde` samen, de andere twee in tweetallen. De een schrijft en zegt wat hij doet, de ander let op fouten. Help met een vraag ("Wat heeft deze functie nodig, en wat geeft hij terug?"), niet met het antwoord.
+- 1c alleen. Daarna moment 5 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 14, 12 minuten.** Begin pas als moment 4 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en wordt 2c huiswerk.
+**Slide 14, 12 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en wordt 2c huiswerk.
 
 De slide zegt het al: havo maakt opdracht 2, vwo opdracht 2 en dan 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 1 | Het cijferrapport opdelen (op papier) | samen | samen |
-| 2 | Het rapport bouwen: geraamte, dan één functie tegelijk | in de les | in de les |
-| 3 | `is_over` toevoegen en testen | huiswerk | huiswerk |
-| 4a tot 4d | Een wachtwoordtest opdelen (op papier) | extra | in de les |
-| 4e en 4f | De wachtwoordtest bouwen | extra | extra |
-| 5 | Wat maakt een deeltaak goed? | overslaan | huiswerk |
-| 6 | De quiz uit de les bouwen | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | Het cijferrapport opdelen (op papier) | samen | samen |
+| 2 | vastzetting | Het rapport bouwen: geraamte, dan één functie tegelijk | in de les | in de les |
+| 3 | verdieping | `is_over` toevoegen en testen | huiswerk | huiswerk |
+| 4a tot 4d | verdieping | Een wachtwoordtest opdelen (op papier) | extra | in de les |
+| 4e en 4f | synthese | De wachtwoordtest bouwen | extra | extra |
+| 5 | verdieping | Wat maakt een deeltaak goed? | overslaan | huiswerk |
+| 6 | synthese | De quiz uit de les bouwen | extra | extra |
 
-Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten. De leerlingen kijken het huiswerk zelf na met de antwoorden. Wie bij moment 4 fout had, maakt eerst met jou opdracht 2a.
+Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a.
 
 Vraag tijdens het rondlopen "Wanneer heb je voor het laatst uitgevoerd?" en "Hoe controleer je dat?" (opdracht 2), of "Wat is je volgende stap?" (opdracht 4). Let op:
 
@@ -188,17 +190,17 @@ Na de les: vraag 1 goed … %. Vraag 2: erin en eruit goed … %, `print` bij er
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Je typt door tot het af is | Voert pas aan het eind uit | Laat op slide 9 zien dat het geraamte meteen draait | "Wanneer heb je voor het laatst uitgevoerd?" | hypothese |
-| Een deeltaak is een regel code | "Maak een variabele score" | Laat elke deeltaak met een werkwoord beginnen | "Welke klus hoort hierbij?" | hypothese |
+| Een deeltaak is een regel code | Moment 1; "Maak een variabele score" | Laat elke deeltaak met een werkwoord beginnen | "Welke klus hoort hierbij?" | hypothese |
 | Er is één goede opdeling | Gumt de eigen boom uit | Zeg op slide 4 dat verschillen goed zijn | Elke deeltaak doet één ding: dat is de eis | hypothese |
-| Een voorlopige versie mag alles zijn | Moment 2, B of C; `None` op het scherm | Lees eerst de kaart: wat komt eruit? | De kaart bepaalt wat de voorlopige versie teruggeeft | hypothese |
+| Een voorlopige versie mag alles zijn | Moment 3, B of C; `None` op het scherm | Lees eerst de kaart: wat komt eruit? | De kaart bepaalt wat de voorlopige versie teruggeeft | hypothese |
 | Je test een functie met het hele programma | Slaat de losse test over | Noem op slide 11 eerst de verwachte uitkomst | Slide 11, klik 1 | hypothese |
 | De uitkomst van een functie is vanzelf beschikbaar | `gemiddelde(cijfers)` zonder toekenning | De ophaalvraag op slide 2 | Terug naar slide 2 | hypothese |
 | Alles moet een functie worden | Een functie voor één `print` | Noem de vuistregel op slide 7 | Eén of twee regels mogen in het hoofdprogramma | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften (bij het ontdekken één per tweetal), naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 2, 3 en 6. Opdracht 1, 4a tot 4d en 5 zijn op papier.
-- De `NameError` op slide 9 is in elke versie van Python 3 gelijk. De `IndentationError` bij controle 2 (D) heet vanaf 3.11 `expected an indented block after function definition on line 1`, in oudere versies `expected an indented block`.
-- Op slide 9 en 11 staat `vragen = [...]`. De volledige lijst staat in de antwoorden bij opdracht 6.
+- De `NameError` op slide 9 is in elke versie van Python 3 gelijk. De `IndentationError` bij controle 3 (D) heet vanaf 3.11 `expected an indented block after function definition on line 1`, in oudere versies `expected an indented block`.
+- Op slide 9 en 11 staat `vragen = [...]`. De volledige lijst staat op het werkblad bij opdracht 6.

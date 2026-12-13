@@ -114,7 +114,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de puzzel: de leerlingen hebben // en % dan al zelf nodig gehad.
+DOELEN (0:11 tot 0:12). De doelen komen na de puzzel: de leerlingen hebben // en % dan al zelf nodig gehad.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: elk programma rekent. Een prijs met korting, een score, de tijd die nog over is. Python rekent precies volgens vaste regels. Wie die regels kent, schrijft sommen die doen wat hij bedoelt.
 -->
@@ -157,7 +157,7 @@ Per rij: de klas schrijft de voorspelling op, omhoog, dan klikken.
 De verrassing zit in rij 2: 6 / 2 is 3.0, niet 3. Vraag: "Welk type is 3.0?" Een float, dat weten ze uit D1.3.
 Regel om te onthouden: / geeft altijd een float, ook als het precies uitkomt. // geeft bij hele getallen een int.
 Had minder dan 80% rij 2 goed? Dan één extra som op het wisbordje voordat ik doorga: wat print print(10 / 5)? Goed is 2.0, met een punt.
-Bewust nog niet: negatieve getallen bij // en %, delen door nul.
+Nog niet: negatieve getallen bij // en %, delen door nul.
 -->
 
 ---
@@ -275,6 +275,7 @@ Klik 1 en 2: Python kijkt eerst in het vakje en zet de waarde op de plek van de 
 Klik 3 en 4: dan rekent hij de som uit tot er één waarde over is.
 Klik 5: nu pas gaat die waarde het vakje in. In het vakje zit 3, niet de som.
 Verbinding: dit zagen we al bij x = x + 1 in D1.2: eerst rechts uitrekenen. Het geldt overal waar een expressie staat, ook tussen de haakjes van print().
+CONTROLE 5, wisbordje: "Is print(uren) een expressie, ja of nee?" (nee: een expressie zoals minuten % 60 rekent Python uit tot één waarde, print zet iets op het scherm).
 -->
 
 ---
@@ -294,7 +295,7 @@ Opdracht 1d: schrijf de uitkomst op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Op papier.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:36). Op papier.
 1a (20 - 4 * 3) schrijf ik op het bord uit, de klas zegt voor. 1b en 1c in tweetallen. 1d alleen: dat is de som op deze slide.
 Dan klikken en op het wisbordje: de uitkomst van 1d. Goed: 3.0 (eerst 2 ** 3 = 8, dan 8 / 4 = 2.0, dan 1 + 2.0).
 Wie 3 schrijft, vergeet dat / een kommagetal geeft. Wie 6.75 schrijft, rekent van links naar rechts. Wie 2.5 schrijft, leest ** als keer.
@@ -319,9 +320,9 @@ Klaar? Opdracht 7 of 5e. Thuis: 6.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 5e).
-Wie bij controle 4 of 5 fout had, begint met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Wie bij controle 4 of 6 fout had, begint met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 is op de computer: het programma van de filmmarathon. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: / gebruiken waar // moet, en int() vergeten bij de invoer.
 Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b tot en met 5d. Opdracht 6 is voor iedereen. Opdracht 7 en 5e zijn extra.

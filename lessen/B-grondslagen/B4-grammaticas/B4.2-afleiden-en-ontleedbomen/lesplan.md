@@ -183,7 +183,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op overgeslagen 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier voor slide 4, briefjes voor het exit-ticket.
 - Een computer met Python, op het scherm dat de klas ziet, voor slide 13. `ast.dump(..., indent=2)` werkt vanaf Python 3.9; de weergave kan per versie iets verschillen.
 - De Rekentaal heeft geen aftrekken of delen. Aftrekken staat alleen in opdracht 5, om dubbelzinnigheid te laten zien.

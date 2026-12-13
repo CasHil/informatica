@@ -89,15 +89,22 @@ print("Klaar")
 
 Doe dit op de computer.
 
-**a.** Schrijf een programma dat:
+**a.** Dit gastenboek moet elke naam bewaren in `gasten.txt` en daarna alle gasten printen. Voorspel wat er gebeurt als je het twee keer uitvoert, eerst met `Sam` en daarna met `Noor`. Voer het programma uit en vergelijk.
 
-1. vraagt wie je bent;
-2. die naam achter in het bestand `gasten.txt` schrijft;
-3. het hele bestand leest en alle gasten onder elkaar op het scherm zet.
+```python
+naam = input("Wie ben jij? ")
+with open("gasten.txt", "w", encoding="utf-8") as bestand:
+    bestand.write(naam + "\n")
 
-Voer het drie keer uit, met drie verschillende namen.
+print("Het gastenboek:")
+with open("gasten.txt", encoding="utf-8") as bestand:
+    for regel in bestand:
+        print(regel.strip())
+```
 
-**b.** Welke modus heb je bij stap 2 nodig? Waarom?
+Pas het programma aan zodat het gastenboek alle namen onthoudt, en voer het drie keer uit met drie verschillende namen.
+
+**b.** Welke modus had je nodig om het op te lossen? Waarom?
 
 **c.** Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn. Gebruik een teller die elke ronde 1 groter wordt.
 

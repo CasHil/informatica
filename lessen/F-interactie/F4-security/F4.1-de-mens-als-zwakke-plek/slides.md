@@ -188,6 +188,7 @@ build: words
 UITLEG stap 1 (0:15 tot 0:17). Eén nieuw idee: de aanvaller richt zich op de mens, niet op de techniek.
 "Een aanvaller kan een slot proberen te kraken. Of hij kan jou vragen de deur open te doen. Wat kost minder moeite?"
 De vijf hefbomen uit de matrix: haast, autoriteit, angst, beloning, vertrouwdheid. Elke hefboom hoort bij een gevoel. Het gevoel is waar jij op let.
+CONTROLE 1 (doel 1): ik vraag op wisbordjes: "Een programma probeert automatisch duizend wachtwoorden per seconde. Is dat social engineering, ja of nee?" Goed: nee, dat richt zich op de techniek, niet op de mens. Onder de 80%: zet de beller van de bank naast een wachtwoordkraker.
 -->
 
 ---
@@ -199,7 +200,7 @@ clicks: 1
 <Keuze :opties="['Angst', 'Beloning', 'Autoriteit', 'Vertrouwdheid']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 2 (0:17 tot 0:18). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B (beloning). Wie A kiest, denkt aan het dreigement dat vaak volgt; dat is een andere zin.
 Wie C of D kiest, leest te veel in de afzender in plaats van in de zin zelf. Heeft minder dan 80% het goed, dan noem ik nog twee zinnen ("Dit is de directeur", "Ik ben het, je oma") en laat ik per zin de hefboom kiezen.
 -->
@@ -224,6 +225,7 @@ Stop: niet klikken, niet terugbellen op het nummer in het bericht, geen code, ge
 Controleer: zelf de site of app openen, de persoon bellen op een nummer dat je al had, of het aan iemand vragen.
 Meld: aan je mentor of ICT-beheer op school, thuis aan een ouder. Wat er misgaat als je het niet meldt, zie je zo.
 Wat er niet bij komt: techniek zoals filters en een spamfilter. Die houden de aanvaller niet tegen; hier gaat het om jou.
+CONTROLE 3 (doel 2): ik vraag op wisbordjes: "Je klikt op de link in de mail om te kijken of de site er echt uitziet. Is dat controleren via een andere weg, ja of nee?" Goed: nee, je gebruikt het bericht zelf; open zelf de app of bel een nummer dat je al had. Onder de 80%: zet "zelf de app openen" naast "op de link klikken".
 -->
 
 ---
@@ -253,7 +255,7 @@ clicks: 1
 <Keuze :opties="['Snel doen, want het is de rector', 'Doorsturen naar vrienden', 'Bellen of op school vragen, en melden', 'Negeren en niemand iets vertellen']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:26). Doel 2. De klas gebruikt de wisbordjes.
+CONTROLE 4 (0:25 tot 0:26). Doel 2. De klas gebruikt de wisbordjes.
 Goed: C (controleer via een andere weg en meld). Wie A kiest, gaat mee in de hefboom autoriteit en haast.
 Wie B kiest, verspreidt het zonder te controleren. Wie D kiest, stopt wel, maar meldt niet: de volgende krijgt hetzelfde bericht.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 15, de drie woorden. Een leerling zegt ze in eigen woorden.
@@ -282,7 +284,7 @@ clicks: 1
 <Keuze :opties="['Zeggen en het wachtwoord wijzigen', 'Wachten of er iets gebeurt', 'Het bericht verwijderen en zwijgen', 'Een ander de schuld geven']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 3. De klas gebruikt de wisbordjes.
+CONTROLE 5 (0:28 tot 0:29). Doel 3. De klas gebruikt de wisbordjes.
 Goed: A. Wie B of C kiest, laat de aanvaller tijd: ik leg uit dat schaamte het enige is wat de aanvaller helpt.
 Wie D kiest, maakt het erger: een melding hoort over wat er gebeurde, niet over wie schuld heeft.
 Heeft minder dan 80% het goed, dan vraag ik waarom "zwijgen" voor de aanvaller een cadeau is. Daarna doe ik de vraag opnieuw met een andere uitkomst.
@@ -297,10 +299,10 @@ clicks: 1
 <Berichtkaart :nr="7" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Werkblad opdracht 2.
 Ik doe (1 min): ik lees het bericht hardop voor en vraag: "Wat voel ik?" Dan zeggen we de drie woorden.
-Samen (2 min): in tweetallen schrijven ze op het werkblad bij opdracht 2: welke hefbomen en wat doe je.
-Alleen (1 min): CONTROLE 4 op het wisbordje, tegelijk omhoog: iedereen schrijft de hefbomen (kort, gescheiden door komma's) en één woord voor je eerste stap.
+Samen (2 min): in tweetallen schrijven ze op het werkblad bij opdracht 2: welke hefbomen en wat doe je. Twijfelt een tweetal, dan geef ik geen hefboom voor maar vraag ik: "Welk gevoel roept deze zin op, en hoe check je dit zonder op de link te klikken?"
+Alleen (1 min): CONTROLE 6 op het wisbordje, tegelijk omhoog: iedereen schrijft de hefbomen (kort, gescheiden door komma's) en één woord voor je eerste stap.
 Goed: vertrouwdheid, angst en haast; eerste stap: stop (of controleer via Daan zelf, op school of via bellen).
 Dan klik ik: het oordeel (nep) en de aanwijzingen. Wie "autoriteit" schrijft, verwart het met vertrouwdheid: een vriend heeft geen titel, wel jouw vertrouwen.
 Heeft minder dan 80% het goed, dan doen we opdracht 3a samen, voordat ze zelfstandig werken.
@@ -318,9 +320,9 @@ Heeft minder dan 80% het goed, dan doen we opdracht 3a samen, voordat ze zelfsta
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
 Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo opdracht 3a, 4 en 5a tot en met 5c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; vwo maakt 5d en 5e thuis, opdracht 6 is huiswerk voor iedereen, ongeveer 10 minuten, computer niet nodig) en klaar (begin alvast aan opdracht 6).
-Wie bij controle 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Loopt de les uit, dan wordt opdracht 5 helemaal huiswerk.
 -->
 

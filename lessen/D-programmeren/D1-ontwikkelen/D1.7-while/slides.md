@@ -118,7 +118,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking: de leerlingen hebben de zin met "herhaal zolang" dan al zelf gemaakt.
+DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de leerlingen hebben de zin met "herhaal zolang" dan al zelf gemaakt.
 Waarom dit ertoe doet: een computer kan duizend keer hetzelfde doen zonder fouten. Met een lus typ jij de stap één keer en zeg je erbij tot wanneer. Bijna elk programma hierna heeft een lus: een spel dat doorgaat tot je af bent, een app die wacht op een bericht.
 -->
 
@@ -160,6 +160,7 @@ Bij elke terugkeer dezelfde drie zinnen: "Ik ben terug bij de vraag. Wat zit er 
 Klik 10: teller is 0, maar de lus stopt pas als de vraag opnieuw gesteld is.
 Klik 12: de vraag is één keer vaker gesteld dan het blok is uitgevoerd.
 Woorden: lus, voorwaarde (de vraag), ronde (één keer het blok). Net als bij if: dubbele punt en inspringen.
+CONTROLE 2, wisbordje: "Telt de laatste vraag (0 > 0, niet waar) mee als ronde, ja of nee?" (nee: bij niet waar draait het blok niet).
 -->
 
 ---
@@ -178,7 +179,7 @@ while n < 4:
 <Keuze :opties="['1 2 3', '1 2 3 4', '0 1 2 3', '1 1 1 en verder']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. De getallen komen onder elkaar, dat laat ik hier weg.
+CONTROLE 3 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog. De getallen komen onder elkaar, dat laat ik hier weg.
 Goed is A. Bij n = 4 is 4 < 4 niet waar, dus 4 wordt niet geprint.
 Wie B kiest, leest < als "tot en met". Wie C kiest, begint altijd bij 0 en kijkt niet naar regel 1.
 Wie D kiest, ziet regel 4 niet als deel van het blok.
@@ -209,6 +210,7 @@ Klik 1, de start: zonder deze regel bestaat het vakje niet (NameError).
 Klik 2, de voorwaarde: zolang het antwoord ja is, ga ik door. Niet: wanneer ik stop.
 Klik 3, de stap: deze regel zorgt dat het antwoord ooit nee wordt. "Wat als ik hem vergeet?" Laat ze gokken. Dat zien we over twee slides.
 Vraag: "Hoe laat je hem optellen van 1 tot en met 5?" Start 1, voorwaarde teller <= 5, stap teller + 1.
+CONTROLE 4, wisbordje: "Is een lus die om een wachtwoord blijft vragen een tellus, ja of nee?" (nee: een tellus telt met start, voorwaarde en vaste stap).
 -->
 
 ---
@@ -227,7 +229,7 @@ while ......:
 <Keuze :opties="['getal < 10', 'getal <= 10', 'getal == 10', 'getal > 10']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog.
 Goed is B. Bij getal = 10 moet de vraag nog ja opleveren, anders ontbreekt de 10.
 Wie A kiest, mist de laatste ronde: die lus print 2 tot en met 8. Tip: reken altijd de laatste ronde na.
 Wie C kiest, schrijft op wanneer de lus moet stoppen. Bij de start is 2 == 10 niet waar: de lus doet niets.
@@ -285,7 +287,7 @@ while x > 0:
 <Keuze :opties="['Het telt af van 10 naar 1', 'Het print één keer 10', 'Het stopt nooit', 'Het print niets']" :goed="2" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
+CONTROLE 6 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
 Goed is C. Er is wel een stap, maar hij gaat de verkeerde kant op: 10, 11, 12. x komt nooit bij 0.
 Wie A kiest, leest wat de schrijver bedoelde, niet wat er staat. Wie B kiest, denkt aan if.
 Heeft minder dan 80% het goed, dan doe ik drie rondes op het bord. "Komt x ooit bij 0?"
@@ -314,10 +316,11 @@ Wat print het programma? Schrijf het getal op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Werkblad opdracht 1: de spoortabel. Dat woord is nieuw: een tabel waarin je het spoor van de computer bijhoudt, per ronde één regel.
+BEGELEIDE INOEFENING en CONTROLE 7 en 8 (0:30 tot 0:36). Werkblad opdracht 1: de spoortabel. Dat woord is nieuw: een tabel waarin je het spoor van de computer bijhoudt, per ronde één regel.
+CONTROLE 7, wisbordje: "Staat in een spoortabel alleen wat er op het scherm komt, ja of nee?" (nee: ook de voorwaarde en de vakjes na elke ronde).
 Ronde 1 vul ik op het bord in, de klas zegt voor. Ronde 2 in tweetallen. Ronde 3 en verder alleen.
 Ik zeg weer de drie zinnen: "Ik ben bij de vraag. Wat zit er in saldo? Is het nog waar?"
-Dan klikken, wisbordje: wat print het programma? Goed: 4 (saldo wordt 65, 80, 95, 110).
+Dan klikken, CONTROLE 8 op het wisbordje: wat print het programma? Goed: 4 (saldo wordt 65, 80, 95, 110).
 Wie 3 schrijft, stopt bij 95 of telt de laatste ronde niet. Wie 5 schrijft, telt de vraag die nee oplevert mee. Wie 110 schrijft, geeft het saldo.
 Verschil met de tellus: hier weet je vooraf niet hoeveel rondes het worden. De lus stopt als er iets gebeurt.
 Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik het zelfstandig werken in.
@@ -335,9 +338,9 @@ Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik h
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 en 8 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 6 of 8 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de stap staat niet ingesprongen (oneindige lus), de dubbele punt ontbreekt.
 Wie in een oneindige lus zit: eerst zelf laten stoppen. Dan: "Welke regel moet het antwoord op de vraag veranderen? Wordt die regel uitgevoerd?"

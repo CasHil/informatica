@@ -14,7 +14,7 @@ Practicum: lussen en keuzes in één spel
 <!--
 VOORAF. Les D1.9, een practicum. Vorige les: for en range (D1.8). Volgende les: functies (D1.10).
 Klaarleggen: wisbordjes en stiften, werkblad D1.9 (één per leerling), briefjes voor het exit-ticket, een pen om af te tekenen.
-Iedere leerling een computer met Python (bijvoorbeeld Thonny). Zet het eindspel (antwoorden, fase 3) klaar in de editor op het grote scherm, met de code uit beeld.
+Iedere leerling een computer met Python (bijvoorbeeld Thonny). Zet het eindspel (fase 3: raden met een teller voor de pogingen) klaar in de editor op het grote scherm, met de code uit beeld.
 -->
 
 ---
@@ -63,6 +63,7 @@ ONTDEKKEN (0:05 tot 0:08). Tweetallen, één wisbordje, anderhalve minuut. CONTR
 Bordjes omhoog. Ik verzamel op het bord wat ik zie: kiest een getal, vraagt een gok, zegt hoger of lager, gaat door tot het goed is, telt de pogingen.
 Doorvragen: "Wat doet het programma maar één keer? Wat doet het steeds opnieuw?"
 Nu de naam: wat jullie net opschreven, heet een eis. Een eis zegt wat het programma moet kunnen, niet hoe de code eruitziet.
+CONTROLE 2, wisbordje: "Is while gok != geheim: een eis, ja of nee?" (nee: een eis zegt in gewone woorden wat het programma moet kunnen, geen code).
 Ik zet een streep in de lijst op het bord: boven de streep is fase 1, eronder fase 2 en 3.
 -->
 
@@ -153,6 +154,7 @@ Klik 3: "Eis 3. Ik begin met één geval: de gok is te hoog. Dan is het geheim l
 Klik 4: "Tweede geval: te laag." Uitvoeren met een gok eronder.
 Klik 5: "Wat blijft er over als het niet hoger en niet lager is? Gelijk. Daar hoef ik geen voorwaarde voor te schrijven: else." Uitvoeren met het spiekgetal zelf.
 "Drie tests, voor elke tak één. Nu weet ik dat fase 1 werkt. Pas nu ga ik verder."
+CONTROLE 3, wisbordje: "Is 'ik heb het gespeeld en het werkte' een goede test, ja of nee?" (nee: een test noemt een invoer en de verwachte uitkomst).
 -->
 
 ---
@@ -164,7 +166,7 @@ clicks: 1
 <Keuze :opties="['Hoger', 'Lager', 'Goed geraden!', 'Niets']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog.
 Goed is B: 50 > 37 is waar, dus de eerste tak. Het geheim is lager dan de gok.
 Wie A kiest, leest de melding als oordeel over de gok ("je zit hoger"). Afspraak nog een keer zeggen: de melding zegt waar het geheim zit.
 Wie D kiest, denkt dat er pas na een lus iets gebeurt.
@@ -206,13 +208,14 @@ else:
 </style>
 
 <!--
-CONTROLE 3 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Dit is het plan voor fase 2, nog zonder code.
+CONTROLE 5 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Dit is het plan voor fase 2, nog zonder code.
 Goed is C: vragen en vergelijken worden herhaald.
 Wie A kiest, kiest elke ronde een nieuw geheim getal: dan is het spel niet te winnen. Terug naar het schema: "Kies een geheim getal" staat boven de pijl terug.
 Wie B kiest, herhaalt alleen het vragen: de speler krijgt geen Hoger of Lager.
 Wie D kiest, vraagt nooit opnieuw: de gok verandert niet, dus een oneindige lus (D1.7).
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 6, klik 5. Dit moet goed gaan voor ik ze loslaat.
 De regel met while geef ik niet: die stond op slide 2.
+Daarna formuleren we samen het plan van fase 1 in drie zinnen op het bord (voor op het werkblad). Ik help met een vraag ("Wat doet het programma als eerste?") in plaats van het voor te zeggen.
 -->
 
 ---
@@ -229,8 +232,8 @@ De regel met while geef ik niet: die stond op slide 2.
 <!--
 PRACTICUM, deel 1 (0:20 tot 0:32). Werkblad. Per fase: eerst het plan in woorden, dan typen, dan testen, dan aftekenen.
 Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (laat aftekenen, ga door).
-Ik teken af aan de tafel. De leerling laat de tests zien en beantwoordt één vraag van mij (de aftekenvragen staan in de antwoorden).
-Ik loop eerst langs de leerlingen die bij controle 3 fout zaten. Wie nog onder de balk zit, bouwt fase 1 met mij. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik teken af aan de tafel. De leerling laat de tests zien en beantwoordt één vraag van mij (de aftekenvragen staan in het lesplan).
+Ik loop eerst langs de leerlingen die bij controle 5 fout zaten. Wie nog onder de balk zit, bouwt fase 1 met mij. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wie vastloopt in fase 1, mag slide 8 zien: fase 1 is voorgedaan. Ik zet hem niet standaard terug.
 Veel gezien in fase 2: gok bestaat nog niet als de while de vraag stelt (NameError), en de input staat niet in het blok (oneindige lus: stopknop).
 Om 0:26 moet iedereen fase 1 af hebben. Wie daar nog niet is, help ik eerst.
@@ -245,7 +248,7 @@ clicks: 1
 <Keuze :opties="['Boven de lus', 'In de lus, bovenaan', 'In de lus, onderaan', 'Onder de lus']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:34). Handen van het toetsenbord. Wisbordjes, tegelijk omhoog.
+CONTROLE 6 (0:32 tot 0:34). Handen van het toetsenbord. Wisbordjes, tegelijk omhoog.
 Goed is A: de startwaarde hoort vóór de lus, net als totaal = 0 in D1.8.
 Wie B kiest, zet de teller elke ronde terug op 0: het programma zegt dan altijd "in 1 pogingen".
 Wie C kiest, heeft hetzelfde idee, maar het loopt eerder mis: in de eerste ronde moet er 1 bij een vakje dat nog niet bestaat (NameError).

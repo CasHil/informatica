@@ -22,7 +22,7 @@
 | G2.5 | De eindopdracht: een advies schrijven | 4: het advies heeft cijfers | docent, met een regelvraag |
 | | | 5: het advies is ingeleverd | docent |
 
-Het beoordelingsmodel van beide lessen staat in de [antwoorden van G2.5](../G2.5-eindopdracht-haalbaar/antwoorden.md). Aan het eind van de les levert de leerling het werkblad in (mijlpaal 1 en 2 afgetekend); de meetkaart neemt de leerling mee naar G2.5.
+Het beoordelingsmodel van beide lessen hoort bij G2.5. Aan het eind van de les levert de leerling het werkblad in (mijlpaal 1 en 2 afgetekend); de meetkaart neemt de leerling mee naar G2.5.
 
 **Nieuwe woorden.** **Meetkaart**: de samenvatting van wat je gemeten en berekend hebt. **Factor**: hoeveel keer zoveel tijd één stap erbij kost. **Grens**: de grootste n waarvoor alles proberen binnen een minuut klaar is. **Doorrekenen**: met de factor een tijd voorspellen die je niet afwacht. **Kwaliteit**, **kandidaat** en **alles proberen** kennen ze uit G1.4 en G1.5.
 
@@ -88,7 +88,7 @@ Vraag daarna mondeling: "Welke getallen krijgt i in `for i in range(5, 9)`?" (5,
 
 **Slide 8, 2 minuten.** Haalbaar is geen gevoel maar een getal. Wijs de gele lijn aan: 24 voorwerpen, 52 seconden; 25 voorwerpen is 104 seconden, te veel. Laat ook de controle zien: 20 voorwerpen duurde echt 2,9 seconden, voorspeld was 2,7.
 
-**Slide 10, 2 minuten.** Kaart B samen: 10 meer dan de beste, 10 : 50 = 20%. Bij de rondreis wil je een laag percentage (procent langer), bij de rugzak een hoog (procent van het beste). Dit zijn voorbeeldgetallen, niet die van de bestanden.
+**Slide 10, 2 minuten.** Doe kaart B samen op het wisbordje, met hulp als vraag ("Wat is het verschil, en waardoor deel je?"): 10 meer dan de beste, 10 : 50 = 20%. Bij de rondreis wil je een laag percentage (procent langer), bij de rugzak een hoog (procent van het beste). Dit zijn voorbeeldgetallen, niet die van de bestanden.
 
 ## Voordoen (hardop denken)
 
@@ -115,7 +115,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Foute antwoorden:
 
-- Controle 1: A deelt in plaats van te vermenigvuldigen, C rekent één stap, D rekent te veel stappen.
+- Controle 1: A deelt in plaats van te vermenigvuldigen, C rekent één stap, D rekent te veel stappen. Geef bij twijfel hulp als vraag: "Wat is de factor per twee voorwerpen? Hoeveel stappen zijn het van 16 naar 20?"
 - Controle 2: A neemt een veilig getal, B neemt de eerste tijd boven een minuut, C heeft de tijden niet bekeken.
 - Controle 3: B geeft het verschil, C rekent 60 : 72, D rekent 72 : 60 zonder er 100 af te halen.
 - Controle 4: A en B concluderen uit één meting, D ook, de andere kant op.
@@ -145,7 +145,7 @@ Het bestand draait in een paar seconden (`rondreis.py` met 10 steden ongeveer 2 
 
 Tijdbewaking: 0:30 "Heb je voorspeld voordat je mat?" 0:36 "Wie is bij stap 3?" 0:41 "Nog vier minuten. Vul je meetkaart in, ook als niet alles af is."
 
-**Mijlpaal 2.** Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: "Wat betekent 0 procent bij deze kaart?", "Waarom meet je op drie kaarten?" of "Wat verandert er als je computer twee keer zo snel is?" (de grens schuift hoogstens één op). Noteer het antwoord op de lijst in de antwoorden.
+**Mijlpaal 2.** Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: "Wat betekent 0 procent bij deze kaart?", "Waarom meet je op drie kaarten?" of "Wat verandert er als je computer twee keer zo snel is?" (de grens schuift hoogstens één op). Noteer het antwoord per leerling op je aftekenlijst.
 
 **Huiswerk.** Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten.
 
@@ -181,9 +181,8 @@ Wie bij vraag 1 "4 minuten" of "15 minuten" schrijft, telt op in plaats van te v
 
 ## Materiaal
 
-- Deck: `slides.md` in deze map (`npm run les -- G2.4` vanuit `tooling/projects/informatica`).
-- [Werkblad](werkblad.md), één per leerling, met de meetkaart op de laatste bladzijde. [Antwoorden](antwoorden.md), met de lijst voor de regelvragen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de meetkaart op de laatste bladzijde.
 - [`rondreis.py`](rondreis.py) (spoor A) en [`rugzak.py`](rugzak.py) (spoor B), vooraf op de computers of in de leeromgeving. Python 3.8 of nieuwer.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines. Computers aan voor de les begint.
-- De tijden op slide 3 en 6 zijn gemeten op een laptop. Een schoolcomputer is vaak twee tot drie keer trager; de factoren blijven. Wil je de tijden van de klas laten zien, draai de bestanden dan vooraf op een schoolcomputer en pas de tijden aan in `components/MeetVoorspel.vue`.
-- De klok op slide 14 bedien je in het venster dat de klas ziet. `Mijlpalen.vue` staat ook in de map van G2.5.
+- De tijden op slide 3 en 6 zijn gemeten op een laptop. Een schoolcomputer is vaak twee tot drie keer trager; de factoren blijven gelijk.
+- De klok op slide 14 bedien je in het venster dat de klas ziet, niet in de presentatorweergave.

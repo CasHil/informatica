@@ -122,7 +122,7 @@ clicks: 3
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na de ontdekking, want de ontdekking was doel 1 in het klein.
 Per doel staan het werkwoord en het criterium op de slide. Waarom dit ertoe doet: gebruikers maken fouten die op het eerste gezicht dom lijken, maar logisch zijn voor hun model. Wie dat ziet, ontwerpt een scherm dat het model bijstuurt in plaats van de gebruiker de schuld te geven.
-Wat er bewust niet bij komt: de geschiedenis van het begrip, onderzoek met echte testers, en het verschil tussen een metafoor en een model.
+Nog niet in deze stap: de geschiedenis van het begrip, onderzoek met echte testers, en het verschil tussen een metafoor en een model.
 -->
 
 ---
@@ -178,7 +178,7 @@ Klik 1: "In het midden de interface: wat de gebruiker ziet en kan doen. Dat is a
 Klik 2: "Rechts het mentale model: wat de gebruiker denkt. De gebruiker bouwt het uit wat hij ziet, en uit wat hij van andere dingen kent: een kraan, een gaspedaal."
 Klik 3: "De fout zit hier: links en rechts verschillen. Dat is niet dom van de gebruiker. De knop lijkt een kraan."
 Klik 4 bewaar ik voor de volgende slide, maar de klas mag ook voorspellen: "Wat zou jij op de knop zetten?" Dan klik ik en toont de slide het antwoord. De klas let op wat er op het scherm verandert, en een leerling verklaart waarom dat het model bijstuurt.
-Bewust niet: wie de schuld heeft, de woorden "systeembeeld" en "gebruikersmodel" van Norman (die staan in Materiaal).
+Nog niet in deze stap: wie de schuld heeft, de woorden "systeembeeld" en "gebruikersmodel" van Norman (die staan in Materiaal).
 -->
 
 ---
@@ -206,8 +206,8 @@ build: words
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: de interface is het enige wat de ontwerper aan de gebruiker kan laten zien, dus daarmee stuur je het model.
 "De ontwerper staat niet naast de gebruiker. Alleen de interface praat." Ik vraag: "Wat deed de nieuwe knop op slide 11 klik 4?" Een lampje met aan of uit, en de temperaturen. De toestand wordt zichtbaar. Verbinding: dat is regel 1 van F1.2.
-Welke twee dingen kun je altijd tonen? De toestand (wat is het nu) en het antwoord op een handeling (wat deed mijn tik).
-Bewust niet: een heel ontwerp maken (O3.1); we verbeteren één ding op een scherm.
+Welke twee dingen kun je altijd tonen? De toestand (wat is het nu) en het antwoord op een handeling (wat deed mijn tik). Ik pas het toe op een tweede geval: "Een webwinkel heeft een knop Bestellen zonder melding erna. Wat moet het scherm laten zien?" (bijvoorbeeld "Bestelling ontvangen" met een bestelnummer).
+Nog niet in deze stap: een heel ontwerp maken (O3.1); we verbeteren één ding op een scherm.
 -->
 
 ---
@@ -265,7 +265,7 @@ Daan denkt: vaker drukken is dringender. De lift telt een druk als één oproep.
 </div>
 
 <!--
-CONTROLE 4 (0:30 tot 0:33). De klas schrijft op het wisbordje en laat het zien. Dit is "jij doet". Eerst schrijft de klas, en pas daarna klik ik.
+CONTROLE 4 (0:30 tot 0:33). De klas schrijft op het wisbordje en laat het zien. Dit is "jij doet". Eerst schrijft de klas, en pas daarna klik ik. Loopt iemand vast, dan help ik met een vraag ("Wat denkt Daan dat er gebeurt na elke extra druk?").
 Goed: een mentaal model in één zin ("meer drukken is dringender of sneller", als een gaspedaal), en een verbetering die de interface verandert (de knop licht op na de eerste druk; of een bericht "de lift is onderweg").
 Fout: "Daan moet beter weten" (geen verbetering), "een grotere knop" (verandert niets aan het model).
 Ik lees twee zinnen voor zonder naam. Bij de meeste liften telt een extra druk niet mee; controleer het voor de lift van de school. Bron: KONE, Top 6 elevator myths debunked, https://www.kone.com/en/stories/top-6-elevator-myths-debunked.aspx, geraadpleegd 2026-12-08.

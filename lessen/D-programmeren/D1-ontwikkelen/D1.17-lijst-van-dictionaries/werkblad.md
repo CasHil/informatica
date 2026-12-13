@@ -119,7 +119,14 @@ Dat betekent: tussen de haken van een lijst hoort een heel getal, geen tekst. Sc
 
 Doe dit op de computer. Begin met de lijst `nummers` van opdracht 3.
 
-**a.** Schrijf een lus die van elk nummer de titel en de artiest print, bijvoorbeeld `Zomerregen van De Lantaarns`.
+**a.** Zet deze lus onder de lijst `nummers`. Voorspel wat hij print, voer het programma uit en vergelijk.
+
+```python
+for nummer in nummers:
+    print(nummer["titel"])
+```
+
+Pas de lus nu aan, zodat hij van elk nummer de titel én de artiest print, bijvoorbeeld `Zomerregen van De Lantaarns`.
 
 **b.** Schrijf een tweede lus die alleen de titels print van de nummers van De Lantaarns.
 

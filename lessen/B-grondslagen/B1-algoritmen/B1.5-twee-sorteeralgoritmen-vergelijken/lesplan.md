@@ -12,16 +12,7 @@
 | **Volgende les** | B1.6 Verdeel en heers: merge sort |
 | **Voorkennis** | selection sort (sorteren door selectie) met de hand: in elke ronde het kleinste getal van het ongesorteerde deel zoeken en het naar voren wisselen (B1.4); een vergelijking tellen als maat voor het werk, en het beste en het ergste geval bij lineair zoeken (B1.2, B1.3). Alleen voor de Python-opdracht (huiswerk): een lijst, een index en `len()` (D1.13), `for` met `range(start, stop, stap)` (D1.8), `while` met `and` en `not` (D1.6, D1.7), twee waarden teruggeven met `return a, b` (B1.3, opdracht 4c), `random.shuffle` verandert de lijst zelf (D1.21) |
 
-**Aansluiting op B1.4.** Nagekeken in het lesplan en het werkblad van B1.4:
-
-1. B1.4 noemt het algoritme **sorteren door selectie (selection sort)** en zet beide namen op het bord. Ik zeg vanaf nu selection sort, en noem de Nederlandse naam bij de ophaalvraag en op het werkblad. Het nieuwe algoritme krijgt op dezelfde manier twee namen: **insertion sort (sorteren door invoegen)**.
-2. De werkwijze uit B1.4: in elke **ronde** zoek je het kleinste getal in het **ongesorteerde deel** en **wissel** je het met het eerste getal van dat deel. Het **gesorteerde deel** groeit van links naar rechts. Een rij van n getallen heeft n − 1 rondes. Ook het woord **plek** voor de index komt uit B1.4.
-3. B1.4 heeft het totale aantal vergelijkingen van selection sort niet geteld (dat laat B1.4 bewust over aan later in B1). Het tellen doe ik in deze les voor; de ophaalvraag gaat alleen over de werkwijze.
-4. Een wissel tel ik alleen als er echt twee kaarten van plek ruilen, net als B1.4 (slide 6: "wisselen met zichzelf hoeft niet"; werkblad opdracht 2b). Op een gesorteerde rij doet selection sort dus 0 wissels.
-5. B1.4 heeft de functies `plek_van_kleinste` en `sorteer` laten zien, maar alleen vwo heeft ze in de les gespoord. Het programma in opdracht 5 is daarom gegeven en wordt alleen uitgevoerd.
-6. De kaartjes van B1.4 hebben andere getallen (61, 18, 4, …). Voor deze les en B1.6 maak ik per tweetal een nieuw setje met 1 tot en met 8: met kleine getallen zie je sneller waar een kaart hoort.
-
-Woorden in deze les: **insertion sort**, sorteren door invoegen (nieuw), **vergelijking** (twee getallen bekijken: welke is groter?), **wissel** (twee kaarten ruilen van plek), **ronde**, **gesorteerd deel**, **beste geval** en **ergste geval** (allebei uit B1.2, daar voor lineair zoeken; nieuw is dat je ze hier bij sorteren gebruikt: de rij waarop het algoritme het minste of het meeste werk heeft). Ik zeg "plek" voor de plaats van een kaart in de rij; in code heet dat de index, zoals in D1.13 en B1.3. Elke kaart is in de animaties een staaf: hoe groter het getal, hoe hoger de staaf.
+Gebruik beide namen: **selection sort** (sorteren door selectie, uit B1.4) en **insertion sort** (sorteren door invoegen). Tel een wissel alleen als er echt twee kaarten van plek ruilen; op een gesorteerde rij doet selection sort dus 0 wissels. Voor deze les en B1.6 gebruik je per tweetal kaartjes met 1 tot en met 8.
 
 ## Leerdoelen
 
@@ -130,21 +121,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | 6 3 8 2 5 4: de rij na ronde 3 van insertion sort? | C (2 3 6 8 5 4) | 1 | Doe ronde 1 tot en met 3 met kaartjes voor de klas |
+| 1b | 7 | Is 4 groter dan 7? Het antwoord is nee. Telt dat toch als één vergelijking? (ja of nee) | Ja | 2 | Herhaal: elke keer dat je twee getallen bekijkt, telt als vergelijking |
+| 1c | 7 | Een kaart ligt al goed en blijft liggen. Telt dat als een wissel? (ja of nee) | Nee | 2 | Zeg: een wissel is alleen als twee kaarten echt van plek ruilen |
 | 2 | 10 | Selection sort op 6 gesorteerde getallen: hoeveel vergelijkingen? | A (15) | 2 | Schrijf 5 + 4 + 3 + 2 + 1 uit op het bord |
 | 3 | 12 | 1000 gesorteerde namen, achteraan één erbij. Welk algoritme is het snelst? | B (insertion sort) | 3 | Terug naar slide 11: welke rij lijkt hierop? |
+| 3b | 12 | Voor insertion sort staat een rij door elkaar. Is dat het ergste geval? (ja of nee) | Nee | 3 | Wijs op slide 11: de omgekeerde rij is het ergste geval (28 tegen 18) |
 | 4 | 13 | Opdracht 1: totaal aantal vergelijkingen en wissels | 12 en 9 | 1 en 2 | Ronde 4 en 5 samen op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: ronde 1 pakt de tweede kaart, niet de eerste. B: dat is selection sort; vraag: "Pak je het kleinste, of de volgende?" D: alles in één keer gesorteerd.
+- Moment 1b, nee: de leerling denkt dat een "nee" niet telt als vergelijking.
+- Moment 1c, ja: de leerling telt een kaart die blijft liggen mee als wissel.
 - Moment 2, B (5) of C (0): de leerling denkt dat elk algoritme merkt dat de rij klaar is. D (36): alles met alles vergeleken.
 - Moment 3, A: de leerling onthoudt dat selection sort weinig wisselt, maar hier is zoeken het werk. C: de leerling denkt dat het werk alleen van de lengte afhangt. D: half goed; het werk hangt van de naam af, maar is altijd minder dan bij selection sort.
+- Moment 3b, ja: de leerling denkt dat een rij door elkaar het meeste werk geeft.
 - Moment 4, 11 vergelijkingen: een "nee" niet geteld. 10 of 8 wissels: een wissel in ronde 5 vergeten.
 
 **Slide 13, 5 minuten: werkblad opdracht 1.** Insertion sort op 4 7 2 9 5 1.
 
 - Ronde 1 doe jij voor: "Ik pak de 7. Is 4 groter? Nee. Eén vergelijking, nul wissels."
-- Ronde 2 en 3 in tweetallen.
+- Ronde 2 en 3 in tweetallen. Help wie twijfelt met een vraag: "Is de buur links groter?"
 - Ronde 4 en 5 alleen. Daarna het totaal op het wisbordje (moment 4).
 
 ## Zelfstandig werken
@@ -202,7 +199,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 met reden … %, "eve
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per tweetal een stapel kaartjes 1 tot en met 8. Bewaar ze: B1.6 gebruikt dezelfde stapels.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Het programma [`sorteertellen.py`](sorteertellen.py) voor opdracht 5, vooraf klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny.

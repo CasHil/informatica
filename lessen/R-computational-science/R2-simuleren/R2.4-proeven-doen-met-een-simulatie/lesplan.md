@@ -31,21 +31,21 @@ De doelen komen pas op slide 5: de klas ziet eerst dat twee proeven van vijf run
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over één run, een mondelinge traceervraag | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Twee proeven van 5 runs, daarna 5, 100 en 500 runs | Kiest wie een fout maakte, voorspelt |
 | 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:11 | Uitleg: meer dan het gemiddelde | 6 en 7 | De verdeling van 100 runs, de functie `proef` | Voorspelt het gemiddelde |
-| 0:14 | Controle van begrip | 8 | Wisbordvraag: wat schrijf je op? | Schrijft een letter op |
+| 0:11 | Uitleg: meer dan het gemiddelde | 6 en 7 | De verdeling van 100 runs, de functie `proef`, controle 1 | Voorspelt het gemiddelde, schrijft op |
+| 0:14 | Controle van begrip | 8 | Wisbordvraag: wat schrijf je op? (controle 2) | Schrijft een letter op |
 | 0:15 | Uitleg: één ding tegelijk | 9 | Twee dingen tegelijk veranderd | Zegt dat je niet weet waardoor |
-| 0:17 | Controle van begrip | 10 | Welke twee proeven vergelijk je? | Schrijft een letter op |
+| 0:17 | Controle van begrip | 10 | Welke twee proeven vergelijk je? (controle 3) | Schrijft een letter op |
 | 0:19 | Voordoen | 11 | Maakt hardop het plan van een proef | Zegt mee |
 | 0:24 | De uitkomsten | 12 | Onthult de uitkomsten rij voor rij | Voorspelt elk getal |
 | 0:27 | Uitleg: de conclusie | 13 | De drie delen van een conclusie | Maakt samen de zin |
-| 0:29 | Controle van begrip | 14 | Welke conclusie mag je trekken? | Schrijft een letter op |
-| 0:30 | Begeleide inoefening | 15 | Ik doe, wij doen, jij doet: opdracht 1 | Schrijft een conclusie op het wisbordje |
+| 0:29 | Controle van begrip | 14 | Welke conclusie mag je trekken? (controle 4) | Schrijft een letter op |
+| 0:30 | Begeleide inoefening | 15 | Ik doe, wij doen, jij doet: opdracht 1 (controle 5) | Schrijft een conclusie op het wisbordje |
 | 0:36 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelde | Werkblad opdracht 2 op de computer |
 | 0:46 | Afsluiting | 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen met de uitkomsten op slide 11 tot en met 13: 10 minuten, en de klas zegt steeds mee of voorspelt.
 
-> **Loopt de les uit?** Sla slide 7 (de functie `proef`) en slide 12 (de uitkomsten rij voor rij) over; noem de uitkomsten bij slide 13. Opdracht 2 wordt dan deels huiswerk. Sla controle 3, controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 7 (de functie `proef`) en slide 12 (de uitkomsten rij voor rij) over; noem de uitkomsten bij slide 13. Opdracht 2 wordt dan deels huiswerk. Sla controle 4, controle 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -78,7 +78,7 @@ Zeg dan: "Dus je draait vaker. Maar hoe vaak? En wat doe je met al die runs?"
 
 **Slide 6, 2 minuten.** Honderd runs zonder vaccinatie, per tiental. Laat eerst het gemiddelde voorspellen. Klik: 76,3, in een lege kolom. "In 19 runs kwam de epidemie niet op gang, in 81 werd bijna iedereen ziek. Het gemiddelde past bij geen enkele run."
 
-**Slide 7, 1 minuut.** Lees de regel van links naar rechts: links vier namen, rechts de functie. Noem de waarden: 69,65, 1, 100 en 74. "Wat zegt kleinste = 1? En 74?"
+**Slide 7, 1 minuut.** Lees de regel van links naar rechts: links vier namen, rechts de functie. Noem de waarden: 69,65, 1, 100 en 74. "Wat zegt kleinste = 1? En 74?" Vraag daarna op het wisbordje: "Je draait `een_run(0)` één keer en krijgt 92 zieken. Is dat een proef, ja of nee?" (controle 1).
 
 **Slide 9, 2 minuten.** P en Q verschillen in twee instellingen. Klik: "Komt dat door het vaccin of door minder contacten?" "Dat weet je niet. Een eerlijke proef verandert één instelling en houdt de rest gelijk."
 
@@ -106,27 +106,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Je hebt 100 runs. Wat schrijf je op? | B | 1 | Slide 6: welk getal laat de twee groepen zien? |
-| 2 | 10 | Welke twee proeven laten het effect van vaccineren zien? | A (P en Q) | 2 | Tabel op het bord, omcirkel wat verschilt |
-| 3 | 14 | Welke conclusie mag je trekken? | C | 3 | Slide 13: leg elke optie langs de drie delen |
-| 4 | 15 | Eén zin als conclusie bij de tabel met de kans | Zin met de drie delen | 3 | Opdracht 1c samen |
+| 1 | 7 | Je draait `een_run(0)` één keer en krijgt 92 zieken. Is dat een proef, ja of nee? | Nee | 1 | Zeg: één keer draaien is een run; een proef is een reeks runs (`proef(0, 100)`) |
+| 2 | 8 | Je hebt 100 runs. Wat schrijf je op? | B | 1 | Slide 6: welk getal laat de twee groepen zien? |
+| 3 | 10 | Welke twee proeven laten het effect van vaccineren zien? | A (P en Q) | 2 | Tabel op het bord, omcirkel wat verschilt |
+| 4 | 14 | Welke conclusie mag je trekken? | C | 3 | Slide 13: leg elke optie langs de drie delen |
+| 5 | 15 | Eén zin als conclusie bij de tabel met de kans | Zin met de drie delen | 3 | Opdracht 1c samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: verbergt de twee groepen. C: laat zien wat maximaal kan, niet wat meestal gebeurt. D: doet wat Sam deed.
-- Moment 2, B (P en R): die verschillen ook in contacten. C of D: verschillen in twee of meer instellingen.
-- Moment 3, A: te sterk, in 21 runs kwam het wel op gang. B: springt van model naar echt. D: een regel uit vijf punten.
-- Moment 4: ontbreekt "in dit model", vraag dan: "Over welke wereld praat je?" Ontbreken de voorwaarden: "Hoe vaak draaiden we, en wat bleef gelijk?"
+- Moment 1, ja: de leerling verwart één run met een hele proef van veel runs.
+- Moment 2, A: verbergt de twee groepen. C: laat zien wat maximaal kan, niet wat meestal gebeurt. D: doet wat Sam deed.
+- Moment 3, B (P en R): die verschillen ook in contacten. C of D: verschillen in twee of meer instellingen.
+- Moment 4, A: te sterk, in 21 runs kwam het wel op gang. B: springt van model naar echt. D: een regel uit vijf punten.
+- Moment 5: ontbreekt "in dit model", vraag dan: "Over welke wereld praat je?" Ontbreken de voorwaarden: "Hoe vaak draaiden we, en wat bleef gelijk?"
 
 **Slide 15, 6 minuten: werkblad opdracht 1.**
 
 1. Ik doe: opdracht 1a. "Alleen de kans verandert, de rest blijft gelijk, 100 runs. Eerlijk."
 2. Wij doen: de conclusie met de drie delen op het bord.
-3. Jij doet: iedereen schrijft een zin voor de kleinste en de grootste kans op het wisbordje (moment 4). Klik daarna voor de voorbeeldzin.
+3. Jij doet: iedereen schrijft een zin voor de kleinste en de grootste kans op het wisbordje (moment 5). Klik daarna voor de voorbeeldzin.
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 1c samen.
+**Slide 16, 10 minuten.** Begin pas als moment 4 en 5 goed gingen; doe anders eerst opdracht 1c samen.
 
 Iedereen maakt opdracht 2, vwo ook opdracht 3. Wie klaar is, begint aan opdracht 4 of 5. De eerste twee minuten werkt iedereen alleen.
 
@@ -139,9 +141,9 @@ Iedereen maakt opdracht 2, vwo ook opdracht 3. Wie klaar is, begint aan opdracht
 | 5 | Een onderzoeksvraag met 400 runs | huiswerk | huiswerk |
 | 6 | Een regel zoeken (het basisgetal) | niet | huiswerk |
 
-Huiswerk: havo ongeveer 25 minuten, vwo ongeveer 35 minuten. Wie niet kan draaien, maakt opdracht 2b en 2c met de uitkomsten uit de antwoorden en draait thuis.
+Huiswerk: havo ongeveer 25 minuten, vwo ongeveer 35 minuten. Wie niet kan draaien, maakt opdracht 2b en 2c met deze uitkomsten (contacten: gemiddelde / kleinste / grootste / op gang) en draait thuis: 1: 3,2 / 1 / 31 / 8; 2: 22,2 / 1 / 83 / 45; 3: 52,4 / 1 / 96 / 62; 4: 69,7 / 1 / 100 / 74; 5: 81,8 / 1 / 100 / 84.
 
-Werk de eerste minuten met wie bij moment 3 of 4 fout zat aan opdracht 2a. Vraag bij opdracht 2 "Hoe controleer je dat dit een eerlijke proef is?" en bij opdracht 4 en 5 "Wat is je volgende stap?".
+Werk de eerste minuten met wie bij moment 4 of 5 fout zat aan opdracht 2a. Vraag bij opdracht 2 "Hoe controleer je dat dit een eerlijke proef is?" en bij opdracht 4 en 5 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -173,16 +175,16 @@ Vooruitblik: "Volgende les bouw je een eigen model van iets uit een ander vak. D
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Vijf runs is genoeg | Exit-ticket vraag 1 | Laat op slide 4 eerst voorspellen | Slide 4: van 1,2 tot 28,0 | hypothese |
-| Het gemiddelde vat de proef samen | Moment 1, A | Vraag bij elke proef naar de kleinste en de grootste uitkomst | Slide 6: 76,3 past bij geen enkele run | hypothese |
-| Twee instellingen tegelijk veranderen is handig | Moment 2, B, C of D | Vraag bij elke tabel welke instellingen verschillen | Slide 9: "het vaccin of de contacten?" | hypothese |
-| Een simulatie bewijst wat er echt gebeurt | Moment 3, B | Laat elke conclusie beginnen met "in dit model" | Slide 13 | hypothese |
+| Het gemiddelde vat de proef samen | Moment 2, A | Vraag bij elke proef naar de kleinste en de grootste uitkomst | Slide 6: 76,3 past bij geen enkele run | hypothese |
+| Twee instellingen tegelijk veranderen is handig | Moment 3, B, C of D | Vraag bij elke tabel welke instellingen verschillen | Slide 9: "het vaccin of de contacten?" | hypothese |
+| Een simulatie bewijst wat er echt gebeurt | Moment 4, B | Laat elke conclusie beginnen met "in dit model" | Slide 13 | hypothese |
 | Een seed kiezen is eerlijk meten | `seed=1` in elke proef | Zeg dat een seed is om te controleren | Opdracht 2d | hypothese |
 | Meer runs maakt het model juister | "500 is altijd beter" | Zeg op slide 4 dat het gemiddelde rustiger wordt | Het model blijft het model | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Het bestand `epidemie.py` in deze map, op de leeromgeving. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) vanaf 0:36. Een proef van 500 runs duurt minder dan een seconde. De getallen zijn nagerekend met Python 3.15; de code geeft geen foutmeldingen.
-- De getallen op de slides komen uit dit programma: slide 3 en 4 uit `proef(40, n, seed=z)`, slide 6 uit `random.seed(3)` en honderd keer `een_run(0)`, slide 7, 9, 12 en 15 uit `proef(...)` met `seed=1`. Verander je `epidemie.py`, kijk dan de slides en antwoorden opnieuw na.
+- Het bestand `epidemie.py` in deze map, op de leeromgeving. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) vanaf 0:36. Een proef van 500 runs duurt minder dan een seconde.
+- De getallen op de dia's komen uit dit programma: slide 3 en 4 uit `proef(40, n, seed=z)`, slide 6 uit `random.seed(3)` en honderd keer `een_run(0)`, slide 7, 9, 12 en 15 uit `proef(...)` met `seed=1`. Verander je `epidemie.py`, dan kunnen die getallen afwijken.
 - Het model is een sterke vereenvoudiging: geen leeftijden of groepen, en iedereen ontmoet iedereen even vaak. De getallen zeggen niets over echte ziektes.

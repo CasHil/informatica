@@ -111,7 +111,7 @@ clicks: 3
 DOELEN (0:12 tot 0:13). Ze hebben het effect van het doel gezien; nu komen de namen en de vragen.
 Waarom dit ertoe doet: bijna iedereen in de klas gebruikt dagelijks een feed. Wie weet wat hij optimaliseert, weet wat hij ziet.
 Per doel een werkwoord en hoe je het laat zien: opschrijven wat er in de feed verandert en waaraan de app verdient, bij een uitspraak zeggen of je hem kunt meten en wat dan, en een standpunt opschrijven met een argument ervoor en ertegen. Dat zijn de criteria voor het exit-ticket.
-Doel 1: controle 1 en 2. Doel 2: controle 3. Doel 3: controle 4 en 5 en het exit-ticket. Alle drie komen terug in het exit-ticket.
+Doel 1: controle 1, 2 en 3. Doel 2: controle 4. Doel 3: controle 5 en 6 en het exit-ticket. Alle drie komen terug in het exit-ticket.
 -->
 
 ---
@@ -163,6 +163,7 @@ build: words
 UITLEG stap 2 (0:17 tot 0:18). Eén nieuw idee: waarom kijktijd het doel is.
 De app is gratis voor jou. Adverteerders betalen voor elke advertentie die jij ziet. Meer tijd in de app is meer advertenties. Dit heet een verdienmodel.
 Ik zeg erbij: dit is geen geheim en niet "slecht" op zichzelf: kranten en televisie werkten ook zo. Het nieuwe is hoeveel en hoe precies de app kan sturen.
+CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Een app is gratis te downloaden. Heeft die app dan geen verdienmodel, ja of nee?" Goed: nee, de app verdient aan advertenties. Wie ja kiest, denkt dat gratis betekent dat niemand betaalt. Onder de 80%: vergelijk met een gratis krant vol advertenties.
 -->
 
 ---
@@ -198,7 +199,7 @@ clicks: 1
 <Keuze :opties="['1 cent', '10 cent', '2 cent', '20 cent']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Dezelfde getallen: elke 30 seconden een advertentie, 0,2 cent. Per gebruiker per dag.
+CONTROLE 3 (0:21 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Dezelfde getallen: elke 30 seconden een advertentie, 0,2 cent. Per gebruiker per dag.
 Goed: C. 5 minuten is 10 advertenties, 10 keer 0,2 is 2 cent.
 Wie A kiest, rekent 5 advertenties (één per minuut) in plaats van 10. Wie B kiest, rekent 1 cent per advertentie in plaats van 0,2.
 Wie D kiest, rekent 100 advertenties. Terug naar klik 3 en de rij nog eens hardop rekenen.
@@ -265,7 +266,7 @@ clicks: 1
 <Keuze :opties="['Een feed hoort eerlijk te zijn.', 'Wie veel scrolt, ziet minder verschillende onderwerpen.', 'Filterbubbels zijn gevaarlijk.', 'Een app hoort je niet te sturen.']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
+CONTROLE 4 (0:28 tot 0:30). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: B. Die zin kun je meten: tel de onderwerpen die mensen zien en vergelijk. Of hij waar is, is dan een andere vraag.
 A, C en D zijn meningen: "hoort", "gevaarlijk". Daar kan een onderzoeker geen getal bij zetten zonder eerst te zeggen wat "eerlijk" of "gevaarlijk" betekent.
 Wie C kiest, ziet een bewering over de wereld. Ik vraag: "Wat is gevaarlijk? Voor wie? Hoe meet je dat?"
@@ -303,7 +304,7 @@ Ik zeg erbij: ik heb geen goed antwoord. Een goed standpunt noemt het beste argu
 Er is geen goed antwoord. Zet je standpunt op je wisbordje: ja, ja onder voorwaarden, of nee.
 
 <!--
-CONTROLE 4, A4 standpunt vooraf (0:33 tot 0:35). Iedereen schrijft J, V (ja onder voorwaarden) of N, op mijn teken tegelijk omhoog. Ik tel zonder te oordelen. Ik zeg niet welk standpunt ik heb.
+CONTROLE 5, A4 standpunt vooraf (0:33 tot 0:35). Iedereen schrijft J, V (ja onder voorwaarden) of N, op mijn teken tegelijk omhoog. Ik tel zonder te oordelen. Ik zeg niet welk standpunt ik heb.
 Ik vraag één leerling per standpunt: "Wat is je belangrijkste reden?" Dat zijn nog geen argumenten van het werkblad.
 Ik zeg: aan het eind van de les schrijf je je standpunt opnieuw op. Het mag veranderen of gelijk blijven. Het gaat om je reden.
 Wat de wet nu zegt: artikel 38 van de Europese Digital Services Act eist van de grootste platforms dat ze een feed aanbieden die niet op je profiel is gebaseerd. Ik noem het als feit, niet als antwoord. Bron: Verordening (EU) 2022/2065 (Digitaledienstenverordening / DSA), art. 38.
@@ -318,10 +319,10 @@ clicks: 1
 <Keuze :opties="['Gebruikers kiezen zelf welke app ze installeren.', 'De app is gratis door de advertenties.', 'Kijktijd laat zien wat mensen leuk vinden.', 'Jongeren kunnen de gevolgen minder goed overzien.']" :goed="3" />
 
 <!--
-CONTROLE 5 (0:35 tot 0:36). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik. Dit controleert of ze een argument bij de goede kant kunnen zetten, niet welk standpunt goed is.
+CONTROLE 6 (0:35 tot 0:36). De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik. Dit controleert of ze een argument bij de goede kant kunnen zetten, niet welk standpunt goed is.
 Goed: D. A, B en C pleiten voor (de gebruiker kiest zelf, de app is gratis, kijktijd laat zien wat mensen willen). C is zelf ook een betwiste claim: kijktijd laat soms juist zien wat je vasthoudt en niet wat je wilt.
 Wie C kiest, ziet dat het een betwiste bewering is, maar leest haar als kritiek. Ik vraag: "Wie zegt dit, en wat zou de andere kant antwoorden?"
-Heeft minder dan 80% het goed, dan sorteren we de werkbladkaarten V1 en T1 samen (voor of tegen?), voordat ze zelf aan de slag gaan.
+Heeft minder dan 80% het goed, dan sorteren we de werkbladkaarten V1 en T1 samen (voor of tegen?), voordat ze zelf aan de slag gaan. Daarna oefen ik kort samen één voorbeeld van opdracht 2 met V1 en T1; ik vraag: "Wat zou de andere kant hierop antwoorden?"
 -->
 
 ---
@@ -336,8 +337,8 @@ Heeft minder dan 80% het goed, dan sorteren we de werkbladkaarten V1 en T1 samen
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Wie bij controle 5 onder de 80% bleef, sorteert eerst met mij de kaarten V1 en T1.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 6 goed ging.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Wie bij controle 6 onder de 80% bleef, sorteert eerst met mij de kaarten V1 en T1.
 Havo: 1 minuut beginnen, opdracht 1 (2 minuten), 2 (2 minuten), 3 (4 minuten). Vwo: opdracht 1 en 2 samen 4 minuten, opdracht 4 (5 minuten); opdracht 3 is huiswerk (4 minuten).
 Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de andere kant?" Ik beoordeel niet de keuze, wel de reden. Bij opdracht 3 vraag ik: "Meet je echt wat de uitspraak zegt?".
 -->

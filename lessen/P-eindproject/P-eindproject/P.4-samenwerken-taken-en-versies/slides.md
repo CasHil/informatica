@@ -302,7 +302,7 @@ EXIT-TICKET (0:46 tot 0:50). Iedereen werkt alleen, op een briefje met naam, en 
 3) Eén taak, één eigenaar met naam, en een klaar-als dat een ander kan controleren.
 4) Dat sorteer ik na de les.
 Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan).
-Huiswerk: het bord voor ronde 3 en 4 en de planning afmaken (ongeveer tien minuten), wat niet af is van deel A, en een logboekregel (twee minuten). Vwo: ook A7 en deel E.
+Huiswerk: het bord voor ronde 3 en 4 en de planning afmaken (ongeveer tien minuten), wat niet af is van deel A, en een logboekregel (twee minuten). Vwo: ook de extra opdracht bij deel A en deel E.
 -->
 
 ---

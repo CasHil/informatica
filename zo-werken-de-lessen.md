@@ -84,8 +84,6 @@ Leerlingen programmeren in tweetallen met vaste rollen: de bestuurder typt, de n
 
 Voor elke les is eerst uitgezocht welke begrippen nieuw of lastig zijn. Het lesplan heeft per begrip de vaste term, een zin uitleg, een voorbeeld en iets wat er geen voorbeeld van is. Daaronder staan de bekende misconcepties: hoe je ze herkent, hoe je ze voorkomt en hoe je ze herstelt. Waar geen bron voor is, staat "hypothese".
 
-Wil je zelf een les schrijven of nalopen? In [de norm voor de lessen](lesmodel.md) staan alle regels en de checklist.
-
 ## Verder lezen
 
 - Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32(3).

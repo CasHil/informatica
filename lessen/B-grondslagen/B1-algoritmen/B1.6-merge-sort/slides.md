@@ -125,9 +125,10 @@ Samenvoegen tot één gesorteerde rij. Schrijf de letter op je wisbordje.
 <Keuze :opties="['3', '6', '9', '5']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
+CONTROLE 1 en 1b (0:15 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is D: 2 of 3, 5 of 3, 5 of 4, 5 of 10, 9 of 10. Dan is links op en gaat 10 erachter.
 Wie B kiest, telt de laatste kaart mee. Wie C kiest, vergelijkt alles met alles (3 × 3). Wie A kiest, stopt te vroeg.
+CONTROLE 1b (wisbordje): "Je plakt 2 5 9 en 3 4 10 achter elkaar tot 2 5 9 3 4 10. Is dat samenvoegen? Ja of nee." Goed: nee, samenvoegen vergelijkt steeds de voorste twee getallen zodat de uitkomst gesorteerd is.
 Heeft minder dan 80% het goed, dan doen we het samen met de kaarten van een tweetal vooraan en zeggen we i en j hardop.
 -->
 
@@ -183,10 +184,11 @@ Merge sort, na de tweede samenvoegronde. Schrijf de letter op je wisbordje.
 <Keuze :opties="['1 3 5 7 en 2 4 6 8', '1 5 3 7 en 2 8 4 6', '1 2 3 4 en 5 6 7 8', '5 1 7 3 en 8 2 6 4']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:26 tot 0:28), doel 2. Wisbordjes, tegelijk omhoog.
+CONTROLE 2 en 2b (0:26 tot 0:28), doel 2. Wisbordjes, tegelijk omhoog.
 Goed is A. Splitsen op plek: 5 1 7 3 en 8 2 6 4. Paren: 1 5, 3 7, 2 8, 4 6. Rijtjes van vier: 1 3 5 7 en 2 4 6 8.
 Wie C kiest, verdeelt op waarde: klein links, groot rechts. Splitsen kijkt niet naar de getallen. Op deze fout let ik het meest.
 Wie B kiest, stopt na de paren. Wie D kiest, splitst alleen.
+CONTROLE 2b (wisbordje): "Selection sort zoekt steeds het kleinste getal uit de hele rest. Is dat verdeel en heers? Ja of nee." Goed: nee, verdeel en heers knipt het probleem in kleine stukjes en zet de oplossingen weer samen.
 Heeft minder dan 80% het goed, dan doe ik slide 10, klik 4 tot en met 9, opnieuw en zegt de klas het antwoord voordat ik klik.
 -->
 

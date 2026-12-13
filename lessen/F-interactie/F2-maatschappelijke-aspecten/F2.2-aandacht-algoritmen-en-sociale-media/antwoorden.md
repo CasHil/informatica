@@ -9,10 +9,11 @@ De vraag in deze les heeft geen goed antwoord. Beoordeel redenen, geen kanten.
 | Voorkennis | C (chat) |
 | Voorspellen, slide 3 | D (ongeveer een kwart: 26%) |
 | Controle 1 | B (de feed laat er minder van zien) |
-| Controle 2 | C (2 cent: 5 minuten is 10 advertenties, 10 keer 0,2 is 2 cent) |
-| Controle 3 | B (wie veel scrolt, ziet minder verschillende onderwerpen) |
-| Controle 4 | geen goed antwoord |
-| Controle 5 | D (jongeren kunnen de gevolgen minder goed overzien) |
+| Controle 2 | Nee (een gratis app verdient aan advertenties) |
+| Controle 3 | C (2 cent: 5 minuten is 10 advertenties, 10 keer 0,2 is 2 cent) |
+| Controle 4 | B (wie veel scrolt, ziet minder verschillende onderwerpen) |
+| Controle 5 | geen goed antwoord |
+| Controle 6 | D (jongeren kunnen de gevolgen minder goed overzien) |
 
 Simulatie (zelf nagerekend): doel kijktijd, interesses Muziek en Koken, na 8 rondes: Ophef 63%, Muziek en Koken elk 13%, passend bij de keuze 26%, kijktijd 25 seconden. Doel keuze: passend 98%, kijktijd 20 seconden. Bij ronde 0 is elk onderwerp 17%, passend 33%.
 

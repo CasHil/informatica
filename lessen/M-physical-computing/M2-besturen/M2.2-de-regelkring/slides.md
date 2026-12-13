@@ -83,7 +83,7 @@ clicks: 3
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking, zodat de klas het verschil tussen een vast schema en meten zelf heeft gezien.
 Waarom dit ertoe doet: bijna elke automatische besturing is zo gebouwd: thermostaten, cruisecontrol, een koelkast. Wie de kring begrijpt, kan hem bouwen en weet waarom hij soms schommelt.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien: aanwijzen (controle 1 en 4), voorspellen (controle 2 en 5) en verklaren (controle 3). Bij het exit-ticket kom ik erop terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien: aanwijzen (controle 1, 2 en 5), voorspellen (controle 3 en 6) en verklaren (controle 4). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -100,7 +100,7 @@ Klik 1: de kamer, het proces dat we willen sturen. Klik 2: de thermometer is de 
 Klik 3: de regelaar beslist. Hij vergelijkt het getal met het doel, 20, en kiest wat er moet gebeuren. Het doel komt van buiten: een mens kiest het.
 Klik 4: de verwarming is de actuator. Hij doet wat de regelaar kiest. Daardoor verandert de kamer.
 Klik 5: de kring is rond. Wat de verwarming doet, meet de sensor weer. Ik zeg: "Dit is het verschil met plan 1: plan 1 had geen pijl terug."
-Bewust niet erbij: wat er gebeurt als de sensor ruist of de actuator traag is (slide 10 raakt het even).
+Wat er nog niet bij komt: wat er gebeurt als de sensor ruist of de actuator traag is (slide 10 raakt het even).
 -->
 
 ---
@@ -118,6 +118,7 @@ Wie A kiest, denkt dat de actuator het ziet: de verwarming doet alleen wat de re
 Wie C kiest, slaat de sensor over: de regelaar kijkt niet in de kamer, alleen naar het getal van de sensor.
 Wie D kiest, ziet niet dat de kamer koud wordt zonder dat iemand het doel verandert. Ik ga dan terug naar slide 3, klik 2 en 3: de kring merkt het.
 Heeft minder dan 80% het goed, dan laat ik slide 6 nog eens zien en volg ik de pijlen met mijn vinger.
+CONTROLE 2 (mondeling op wisbordjes, doel 1): "Een tuinlamp gaat met een klok om 18:00 aan en om 23:00 uit. Is dat een regelkring, ja of nee?" Goed: nee. De klok meet het licht niet: er is geen terugkoppeling naar een sensor.
 -->
 
 ---
@@ -169,8 +170,8 @@ const rijen = [
 <Voorspel :rijen="rijen" :breed="230" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25), doel 2. Voor elke klik schrijft iedereen het antwoord op het wisbordje en houdt het tegelijk omhoog.
-Klik 1 en 2: 1. Klik 3: 0. Dit is de lastige: bij precies 20 is de temperatuur niet kleiner dan het doel, dus uit. Ik neem de grens bewust op in de vraag.
+CONTROLE 3 (0:23 tot 0:25), doel 2. Voor elke klik schrijft iedereen het antwoord op het wisbordje en houdt het tegelijk omhoog.
+Klik 1 en 2: 1. Klik 3: 0. Dit is de lastige: bij precies 20 is de temperatuur niet kleiner dan het doel, dus uit. De grens zit juist in de vraag.
 Klik 4: 0.
 Wie bij regel(20.0) 1 schrijft, leest `<` als "kleiner of gelijk". Ik laat het zien met regel 4: 20.0 < 20 is False.
 Heeft minder dan 80% het goed, dan geef ik één rij extra op het bord: regel(20.1) en regel(19.99).
@@ -190,7 +191,7 @@ Klik 1: de temperatuur stijgt, zakt door het doel heen en schommelt dan. De stro
 Klik 2: de hoogste temperatuur is 21,9, bijna 2 graden te warm. Ik vraag: "Waarom gaat het door het doel heen?" Antwoord: de verwarming staat bij 20 uit, maar hij is nog warm en de kamer warmt nog even door. De verwarming reageert traag.
 Klik 3: de verwarming is 7 keer aan of uit gezet in een uur. Ik zeg: "Een echte verwarmingsketel hoort dit niet te doen. Dat is vervelend en het kan beter. Vwo-leerlingen werken dat later uit (M2.7). Nu is dit goed genoeg."
 De klas let op de top van de curve en op de strook van de verwarming. Een leerling verklaart waarom de temperatuur door het doel gaat.
-Bewust niet erbij: hysterese en proportionele regeling.
+Wat er nog niet bij komt: hysterese en proportionele regeling.
 -->
 
 ---
@@ -202,7 +203,7 @@ clicks: 1
 <Keuze :opties="['De temperatuur blijft precies op 20', 'De regelaar is kapot als het boven 20 komt', 'De temperatuur schommelt om het doel, dat hoort erbij', 'De verwarming staat de hele tijd aan']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 4 (0:28 tot 0:29), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: C. De regelaar doet precies wat zijn code zegt; de traagheid van de verwarming zorgt voor het schommelen.
 Wie A kiest, verwacht een rechte lijn. Ik ga dan terug naar slide 10, klik 1.
 Wie B kiest, denkt dat de regelaar een fout maakt: hij gaat uit bij 20, maar de verwarming heeft nog warmte over. De fout zit niet in de code.
@@ -219,7 +220,7 @@ clicks: 1
 <Keuze :opties="['Het doel', 'De code van regel', 'Hoe vaak je meet', 'Niets: de verwarming staat vanzelf vaker aan']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30), doel 1. De klas houdt de wisbordjes tegelijk omhoog. Ik verwijs terug naar slide 3, klik 3.
+CONTROLE 5 (0:29 tot 0:30), doel 1. De klas houdt de wisbordjes tegelijk omhoog. Ik verwijs terug naar slide 3, klik 3.
 Goed: D. De kring merkt de kou via de sensor. De regelaar hoeft de oorzaak niet te kennen: hij ziet alleen dat de kamer kouder is dan het doel.
 Wie A kiest, verwart doel en verstoring: het doel is wat we willen, de kou is wat de kamer afkoelt.
 Wie B of C kiest, wil iets bijstellen wat niet kapot is.
@@ -245,12 +246,12 @@ def regel(temperatuur):
 <Keuze :opties="['0, koelen uit', '1, koelen aan', '5', '7,2']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1. De code staat er al; de leerlingen vullen op papier eerst de lege plekken in voordat ik klik.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Werkblad opdracht 1. De code staat er al; de leerlingen vullen op papier eerst de lege plekken in voordat ik klik.
 Ik doe: "Een koelkast moet koud blijven, dus de regeling draait om. Bij een verwarming stond hier kleiner dan, bij een koelkast groter dan: koelen als het warmer is dan het doel." Ik schrijf DOEL en het teken op het bord.
-Wij doen: de klas zegt welke getallen er moeten staan (1 voor koelen aan, 0 voor uit) en waarom.
-Jij doet: bij CONTROLE 5 schrijft iedereen het antwoord op het wisbordje: meting 7,2. Goed: B (1, koelen aan): 7,2 is warmer dan 5. Daarna werkblad opdracht 1b: de tabel met vier metingen.
+Wij doen: de klas zegt welke getallen er moeten staan (1 voor koelen aan, 0 voor uit) en waarom; bij aarzeling vraag ik: "Wanneer moet de koeling aan: als het warmer of kouder is dan 5?"
+Jij doet: bij CONTROLE 6 schrijft iedereen het antwoord op het wisbordje: meting 7,2. Goed: B (1, koelen aan): 7,2 is warmer dan 5. Daarna werkblad opdracht 1b: de tabel met vier metingen.
 Wie A kiest, draait de vergelijking om. Wie C of D kiest, geeft een getal uit de vraag: de functie geeft alleen 1 of 0 terug.
-Heeft minder dan 80% controle 5 goed, dan doe ik opdracht 1b samen met de klas voordat ze zelfstandig werken.
+Heeft minder dan 80% controle 6 goed, dan doe ik opdracht 1b samen met de klas voordat ze zelfstandig werken.
 -->
 
 ---
@@ -265,7 +266,7 @@ Heeft minder dan 80% controle 5 goed, dan doe ik opdracht 1b samen met de klas v
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als moment 3 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als moment 4 tot en met 6 goed gingen.
 Ik zeg de route: havo 2a, 2b en 3a; vwo 2a tot en met 2c en 3a. Vond je opdracht 1b lastig, dan begin je bij mij.
 De eerste twee minuten werkt iedereen zonder hulp. Daarna: eerst je buur, dan ik.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".

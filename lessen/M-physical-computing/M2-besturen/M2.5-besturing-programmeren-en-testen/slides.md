@@ -14,7 +14,7 @@ Practicum in drie lessen. Les 2: programmeren en testen
 <!--
 Les M2.5, de tweede van drie practicumlessen. Vorige les: eisen, model en opstelling (M2.4). Volgende les: afronden en laten zien (M2.6).
 Klaarleggen: werkblad M2.5 (één per leerling) en het werkblad van M2.4 (ze hebben het bij zich), wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
-Eén computer met Python 3.11 of nieuwer per tweetal. In de map van elk tweetal: sim_microbit.py en scenarios.py (map materiaal van M2.4) en het sjabloon van hun proces (map materiaal van deze les).
+Eén computer met Python 3.11 of nieuwer per tweetal. In de map van elk tweetal: sim_microbit.py en scenarios.py uit M2.4 en het sjabloon van hun proces uit deze les.
 -->
 
 ---
@@ -166,7 +166,8 @@ De deur is nog open. Wat is de toestand na deze ronde?
 <!--
 CONTROLE 1 (0:17 tot 0:19). De klas houdt de wisbordjes tegelijk omhoog. Goed is C: 2500 min 500 is 2000, minder dan 3000. De eerste voorwaarde (deur dicht) geldt niet, de tweede (toestand dicht) ook niet, de derde (3000 ms voorbij) nog niet. De toestand blijft open.
 Wie B kiest, rekent niet of vergelijkt 2500 met 3000 zonder start af te trekken. Wie A kiest, leest "if not deur" verkeerd. Wie D kiest, verwart deze besturing met die van de kamer.
-Heeft minder dan 80% het goed, dan ga ik terug naar de CodeSpoor, klik 7 en 8, en doe ik deze ronde op het bord.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, klik 7 en 8, en doe ik deze ronde op het bord.
+CONTROLE 2 (mondeling op wisbordjes, doel 1): "De thermometer meet 19,8 graden. Is 19,8 de toestand van de besturing, ja of nee?" Goed: nee. 19,8 is de meting van de sensor; de toestand is wat de besturing onthoudt, zoals aan of uit.
 -->
 
 ---
@@ -199,7 +200,7 @@ clicks: 1
 <Keuze :opties="['De deur 1 s open', 'De deur precies 3000 ms open', 'De sensor geeft 7', 'De deur 10 s open']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Goed is B: precies op de grens.
+CONTROLE 3 (0:22 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Goed is B: precies op de grens.
 Wie A of D kiest, noemt een gewoon geval. Wie C kiest, noemt een ongeldig geval: de waarde is niet toegestaan.
 Vervolgvraag: "Wat is het randgeval voor jullie proces?" Kamer: ronde 5000 of 6000 (K1 valt dan); plantenbak: ronde 6000 (pompbeurt van 12 s); slagboom: ronde 1500 of 2000 (deadline).
 Heeft minder dan 80% het goed, dan vraag ik bij elke optie: "Waar zit dit tegenover de grens?"
@@ -223,7 +224,7 @@ Stand 0: de toets zegt FOUT bij K2: 115 keer schakelen (het rapport staat onder 
 Voor klik 1 zeg ik: "Ik verander alleen BOVEN naar 20,5. Wat verwachten jullie? Beter of slechter?" Klik: 57. Beter. Ik zeg waarop de klas let: het getal bij K2. Een leerling verklaart waarom één verandering tegelijk laat zien wat die deed.
 Voor klik 2 zeg ik: "Nu ook ONDER." Klik: 21. Goed.
 Ik zeg: "Als ik beide tegelijk had veranderd, wist ik niet dat BOVEN al 58 keer schakelen bespaarde en ONDER de rest. Ik zou niet weten wat ik moet onthouden voor het volgende proces."
-De getallen komen uit scenarios.py, scenario 0 van de kamer (gedraaid; zie de antwoorden).
+De getallen komen uit scenarios.py, scenario 0 van de kamer.
 -->
 
 ---
@@ -237,7 +238,7 @@ Wat is het probleem?
 <Keuze :opties="['Het gaat sneller', 'De toets rekent anders', 'De simulatie vertraagt', 'Je weet niet welke aanpassing hielp']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). De klas houdt de wisbordjes tegelijk omhoog. Goed is D.
+CONTROLE 4 (0:26 tot 0:27). De klas houdt de wisbordjes tegelijk omhoog. Goed is D.
 Wie A kiest, ziet snelheid als winst. Wie B of C kiest, zoekt de fout buiten de eigen aanpassing.
 Heeft minder dan 80% het goed, dan laat ik slide 11 nog een keer zien en vraag ik wat ze bij klik 2 hadden gemist als ze beide tegelijk veranderd hadden.
 -->
@@ -254,10 +255,10 @@ Heeft minder dan 80% het goed, dan laat ik slide 11 nog een keer zien en vraag i
 <Timer :minuten="19" />
 
 <!--
-PRACTICUM (0:27 tot 0:46). Begin pas als controle 2 en 3 goed gingen. Zo niet, dan doe ik eerst één voorbeeld klassikaal.
+PRACTICUM (0:27 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Zo niet, dan doe ik eerst één voorbeeld klassikaal.
 Ik zeg de zes punten: wat (stap 1, 2 en 3 met het eigen sjabloon), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het buurtweetal, dan ik), het werk (mijlpaal 3 door het buurtweetal, mijlpaal 4 door mij, de rest is huiswerk) en klaar (het logboek; vwo doet ook stap 4, de ronde onderzoeken).
-Ik loop rond met vragen over de aanpak: "Hoe weet je dat deze regel bij die pijl hoort?" en "Hoe controleer je dat?".
-Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; de vragen staan in de antwoorden).
+Ik loop rond met vragen over de aanpak: "Van welke toestand vertrekt deze pijl, en wat moet de sensor dan zien?" en "Hoe controleer je dat?".
+Mijlpaal 3 tekent een buurtweetal af; mijlpaal 4 teken ik af (ik stel elke leerling een regelvraag; zie lesplan).
 Tijdcontrole: om 0:34 heeft elk tweetal het sjabloon ingevuld en draait scenario 0; om 0:40 begint elk tweetal aan de testtabel; om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 -->
 

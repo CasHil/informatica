@@ -40,7 +40,7 @@ De doelen komen pas op slide 8, na het kaartenspel: de klas vindt eerst zelf dat
 
 Het langste stuk uitleg achter elkaar is het omzetten van 13 op slide 11: 4 minuten, en de klas zegt de zin mee.
 
-> **Loopt de les uit?** Sla slide 15 (Python) en slide 17 (Romeins) over, en laat 2b vervallen. Laat bij het zelfstandig werken alleen opdracht 3a en 3b maken. Sla moment 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 15 (Python) en slide 17 (Romeins) over, en laat 2b vervallen. Laat bij het zelfstandig werken alleen opdracht 3a en 3b maken. Sla moment 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -71,11 +71,11 @@ Vraag daarna: "Waarom is elke plek tien keer zoveel als de plek rechts ervan?" O
 3. Slide 6, 3 minuten: de klas zegt wat ze vond, jij legt de kaarten. Controleer samen: "Kan 11 ook zonder de 8?" Laat dan voorspellen hoeveel getallen er met een vijfde kaart zijn, en klik op **Kaart erbij**: 32.
 4. Slide 7, 1 minuut: geef de namen bit, binair en decimaal.
 
-**Slide 13, 3 minuten.** Vraag eerst: "Met 4 bits zijn het er 16. Hoeveel met 8?" Klik daarna. Wijs bij elke klik naar de rij: 2, 4, 8, 16, tot 256. Zeg bij klik 7: "Acht bits heet een byte. Dat zijn 256 getallen, van 0 tot en met 255, want 0 telt mee."
+**Slide 13, 3 minuten.** Vraag eerst: "Met 4 bits zijn het er 16. Hoeveel met 8?" Klik daarna. Wijs bij elke klik naar de rij: 2, 4, 8, 16, tot 256. Zeg bij klik 7: "Acht bits heet een byte. Dat zijn 256 getallen, van 0 tot en met 255, want 0 telt mee." Sluit af met moment 3 op het wisbordje: "Is `1011` een byte, ja of nee?" (Nee: dat zijn vier bits; een byte heeft acht bits.)
 
 **Slide 15, 2 minuten.** Geen nieuw idee, een controle. De klas voorspelt de uitvoer van `bin(13)`; ze kennen 13 van slide 11. Zeg: "Reken eerst zelf, controleer daarna met Python."
 
-**Slide 17, 1 minuut.** Vraag: "Wat is de X in XIV waard, en wat de 1 in 14?" Klik daarna door. Een X is altijd 10; de waarde van de 1 hangt van de plek af.
+**Slide 17, 1 minuut.** Vraag: "Wat is de X in XIV waard, en wat de 1 in 14?" Klik daarna door. Een X is altijd 10; de waarde van de 1 hangt van de plek af. Sluit af met moment 6 op het wisbordje: "Bepaalt bij Romeinse getallen de plek de waarde van elk teken, ja of nee?" (Nee: een X is altijd 10.)
 
 ## Voordoen (hardop denken)
 
@@ -109,25 +109,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Welk getal is 1101? | C (13) | 1 | Slide 9 nog eens met 1101 |
 | 2 | 12 | Welk binair getal is 22? | B (10110) | 2 | Zet 19 samen om op het bord |
-| 3 | 14 | Hoeveel getallen met 6 bits? | A (64) | 3 | Terug naar slide 13, klik 6 en 7 |
-| 4 | 16 | Zet 37 om naar binair | 100101 | 2 | Doe 2c samen; daarna alleen opdracht 3a en 3b |
+| 3 | 13 | Is `1011` een byte, ja of nee? | Nee | 3 | Tel de bits van `1011` en vergelijk met acht bits op slide 13 |
+| 4 | 14 | Hoeveel getallen met 6 bits? | A (64) | 3 | Terug naar slide 13, klik 6 en 7 |
+| 5 | 16 | Zet 37 om naar binair | 100101 | 2 | Doe 2c samen; daarna alleen opdracht 3a en 3b |
+| 6 | 17 | Bepaalt bij Romeins de plek de waarde van elk teken, ja of nee? | Nee | 1 | Zet XIV naast 14: X is altijd 10, de 1 in 14 is 10 en in 41 is hij 1 |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (3): de leerling telt de enen. B (11): van rechts naar links gelezen. D (1101): gelezen als gewoon getal.
 - Moment 2, A (10101 = 21): de laatste 1 op de verkeerde plek. C (11010 = 26): de 8 open in plaats van de 4. D (01101 = 13): achterstevoren.
-- Moment 3, B (36): 6 keer 6. C (12): 6 keer 2. D (128): een bit te veel.
-- Moment 4, 10101: een nul vergeten. 100100: de laatste 1 vergeten.
+- Moment 3, ja: de leerling noemt elke bitreeks een byte of verwart bit en byte. Vraag: "Hoeveel bits telt een byte?"
+- Moment 4, B (36): 6 keer 6. C (12): 6 keer 2. D (128): een bit te veel.
+- Moment 5, 10101: een nul vergeten. 100100: de laatste 1 vergeten.
+- Moment 6, ja: de leerling denkt dat elk talstelsel een plekstelsel is. Vraag: "Hoeveel is de X waard in IX en in XI?"
 
 **Slide 16, 6 minuten: werkblad opdracht 2.**
 
 - Doe 2a (6) voor op het bord; de klas zegt mee.
-- Doe 2b (19) samen in tweetallen.
-- De klas doet 2c (37) alleen. Daarna moment 4, en dan klik je.
+- Doe 2b (19) samen in tweetallen. Vraag wie vastloopt: "Welke kaart is de grootste die in 19 past?"
+- De klas doet 2c (37) alleen. Daarna moment 5, en dan klik je.
 
 ## Zelfstandig werken
 
-**Slide 18, 8 minuten.** Begin pas als moment 4 goed ging. De eerste twee minuten werkt iedereen alleen; loop eerst langs wie bij de wisbordjes twijfelde.
+**Slide 18, 8 minuten.** Begin pas als moment 5 goed ging. De eerste twee minuten werkt iedereen alleen; loop eerst langs wie bij de wisbordjes twijfelde.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -179,7 +183,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Als je wilt: vier A4-bladen met 1, 2, 4 en 8 grote stippen, om voor de klas vast te houden.
 - Slide 4 en 6 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

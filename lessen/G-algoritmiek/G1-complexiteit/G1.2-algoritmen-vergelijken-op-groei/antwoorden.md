@@ -97,10 +97,12 @@ Eén uitvoer (merge sort verschilt per lijst een beetje, selection sort is altij
 | Moment | Goed | Toelichting |
 | --- | --- | --- |
 | Ophaalvraag (slide 2) | A | n in de macht, één erbij is × 2 |
-| 1 (slide 9) | C, log₂ n, n, n², 2ⁿ | langzaam naar snel groeiend |
-| 2 (slide 11) | B, 10 000 | n³ = 10¹² |
-| 3 (slide 14) | D, n = 40 | 50 · n² = 2000 · n |
-| 4 (slide 15) | 1000; 100 000; 39 | werkblad opdracht 1 |
+| 1 (slide 7) | Nee | log₂ 16 = 4 (vier keer halveren), niet 16 / 2 |
+| 2 (slide 8) | Nee | 0,4 seconden is een meettijd, geen groeiklasse |
+| 3 (slide 9) | C, log₂ n, n, n², 2ⁿ | langzaam naar snel groeiend |
+| 4 (slide 11) | B, 10 000 | n³ = 10¹² |
+| 5 (slide 14) | D, n = 40 | 50 · n² = 2000 · n |
+| 6 (slide 15) | 1000; 100 000; 39 | werkblad opdracht 1 |
 
 ## Exit-ticket
 

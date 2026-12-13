@@ -88,7 +88,7 @@ Tel hardop de seconden en zet per ronde de tijd op het bord. Ronde 1 tot en met 
 
 **Slides 11 tot 13, 6 minuten.** Laat de klas vóór elke klik bij de stippen voorspellen. Zeg: "Let op wat verandert. De stippen zelf blijven hetzelfde, alleen afstand en kleur veranderen." Na elke klik legt een leerling uit waarom de groepen veranderen. Op slide 12 voorspelt de klas bij welk veld het label hoort. Koppel het aan F1.1: "Toen zagen we dát het misging, nu weet je waarom." Slide 13 is moment 4.
 
-**Slide 14, 1 minuut.** Zeg: "Een model is een vereenvoudigd plaatje waarmee je voorspelt." Klik 1: het oog is een biologisch model. Klik 2: opvallen en groeperen zijn cognitieve modellen. Zeg erbij: "Een model voorspelt wat meestal gebeurt, niet wat iedereen altijd doet."
+**Slide 14, 1 minuut.** Zeg: "Een model is een vereenvoudigd plaatje waarmee je voorspelt." Klik 1: het oog is een biologisch model. Klik 2: opvallen en groeperen zijn cognitieve modellen. Zeg erbij: "Een model voorspelt wat meestal gebeurt, niet wat iedereen altijd doet." Stel daarna moment 5 op het wisbordje: "Iemand meet precies waar één leerling gisteren op een webshop keek. Is die meting een model: ja of nee?"
 
 ## Voordoen (hardop denken)
 
@@ -114,7 +114,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 7 | Welke zoektaak blijft snel met honderd elementen? | C (geel rondje tussen donkerblauwe) | 2 | Terug naar ronde 5 van het spel |
 | 3 | 10 | Wat doet je oog bij een regel tekst? | B (springt, staat stil) | 1 | Herhaal **Speel blik af** en de duimtest |
 | 4 | 13 | Een label staat tussen twee velden. Wat doe je? | D (dichter bij eigen veld) | 3 | Terug naar de stippen, klik 1 en 2 |
-| 5 | 16 | Drie veranderingen voor de pagina | Kleur of grootte, én afstand | 2 en 3 | Doe klassikaal een tweede pagina op het bord |
+| 5 | 14 | Iemand meet waar één leerling op een webshop keek. Is die meting een model? | Nee (één meting, geen vereenvoudigd plaatje) | 1 en 2 | Herhaal de definitie op slide 14 en vergelijk met het oogmodel |
+| 6 | 16 | Drie veranderingen voor de pagina | Kleur of grootte, én afstand | 2 en 3 | Doe klassikaal een tweede pagina op het bord |
 
 Wat een fout antwoord betekent:
 
@@ -123,13 +124,14 @@ Wat een fout antwoord betekent:
 - Moment 3, A: de leerling voelt de blik als glijden. Het brein maakt er één beeld van.
 - Moment 3, D: de leerling denkt dat de hele regel scherp is. Doe de duimtest opnieuw.
 - Moment 4, A of B: de leerling denkt dat het label moet opvallen. Opvallen is iets anders dan bij elkaar horen.
-- Moment 5, alleen "kleuren toevoegen": vraag welk ene element de kleur krijgt.
+- Moment 5, Ja: de leerling verwart een losse meting (de werkelijkheid zelf) met een model waarmee je voorspelt.
+- Moment 6, alleen "kleuren toevoegen": vraag welk ene element de kleur krijgt.
 
-**Slide 16, 3 minuten.** De pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje. Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen.
+**Slide 16, 3 minuten.** De pagina is alles even groot, even grijs en even ver uit elkaar. Tweetallen schrijven drie veranderingen op het wisbordje. Loopt een tweetal vast, help dan met een vraag ("Wat moet de bezoeker als eerste zien?", "Welke twee dingen horen bij elkaar?"). Laat twee bordjes zien en klik dan: de verbeterde pagina, met dezelfde elementen.
 
 ## Zelfstandig werken
 
-**Slide 17, 9 minuten.** Begin pas als moment 3 tot en met 5 goed gingen. Zo niet, doe opdracht 2 dan eerst klassikaal.
+**Slide 17, 9 minuten.** Begin pas als moment 3 tot en met 6 goed gingen. Zo niet, doe opdracht 2 dan eerst klassikaal.
 
 De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Wat niet af is, en opdracht 1, maken ze thuis (samen ongeveer 15 minuten).
 
@@ -143,7 +145,7 @@ De slide noemt de route: havo maakt opdracht 2, 4 en 5, vwo opdracht 2, 3, 4 en 
 | 6 | Als alles opvalt: een grens van het model | overslaan | in de les |
 | 7 | Je eigen app voorspellen en testen | extra | extra |
 
-Wie bij moment 3, 4 of 5 fout had, doet opdracht 2 eerst met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 tot en met 4) of "Hoe controleer je dat?" (opdracht 5 en 6). Wie moment 2 lastig vond, begint met opdracht 1.
+Wie bij moment 3, 4 of 6 fout had, doet opdracht 2 eerst met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 tot en met 4) of "Hoe controleer je dat?" (opdracht 5 en 6). Wie moment 2 lastig vond, begint met opdracht 1.
 
 ## Afsluiting (exit-ticket)
 
@@ -177,13 +179,13 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 | --- | --- | --- | --- | --- |
 | Je ziet het hele scherm scherp | "Ik zie toch alles" | Duimtest vóór de blikdemo (slide 8) | Blikdemo: de rest is wazig, je merkt het niet | hypothese |
 | De blik glijdt over de tekst | Moment 3, A | **Speel blik af** vóór de vraag (slide 9) | **Speel blik af**: sprongen, geen glijden | hypothese |
-| Alles kleur geven helpt | Moment 5 | "Als alles opvalt, valt niets op" (slide 7) | Vraag welk ene element de kleur krijgt | hypothese |
+| Alles kleur geven helpt | Moment 6 | "Als alles opvalt, valt niets op" (slide 7) | Vraag welk ene element de kleur krijgt | hypothese |
 | Opvallen is hetzelfde als bij elkaar horen | Moment 4, A of B | Eerst voorspellen bij de stippen (slide 11) | De stippen veranderden niet, alleen de afstand | hypothese |
 | Een model voorspelt wat iedereen doet | Opmerking bij slide 15 | Zeg dat het een voorspelling is, geen meting | Een model voorspelt wat meestal gebeurt | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een liniaal per leerling. Vwo: een rekenmachine voor opdracht 3.
 - Slide 4 (zoekspel) en slide 9 (blikdemo) zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Er zijn geen echte merken gebruikt (Fietsdorp, Sportclub Noord).

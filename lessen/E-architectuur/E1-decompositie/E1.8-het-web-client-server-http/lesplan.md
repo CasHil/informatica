@@ -173,7 +173,7 @@ Na de les: vraag 1 goed … %. Vraag 2: "de vrager" … %, "de server" … %, an
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Liever live: een computer met de ontwikkelaarstools van een browser (F12, tabblad Netwerk) of het Python-programma uit opdracht 7. Probeer het vóór de les één keer: de kopregels van example.com kunnen anders zijn dan op de slides. Zeg dan: "De afspraak is hetzelfde, de details wisselen."
 - Zonder internet: slide 3 en 4 en het kader bij opdracht 7 tonen een ingekort voorbeeld (voorpagina "Example Domain", 1256 bytes). Dat is niet gemeten; het echte antwoord heeft meer kopregels.

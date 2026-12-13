@@ -221,7 +221,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (zonder de factor … %), vraa
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per leerling of groep een computer met het eigen product, al open voor de les begint. De feedbacklijst en het takenbord van de groep.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de regelvragen.
 - Slide 4 en 10 gebruiken `Planbalk`; slide 10 begint waar slide 4 eindigt. Slide 14, 15 en 16 hebben een timer.

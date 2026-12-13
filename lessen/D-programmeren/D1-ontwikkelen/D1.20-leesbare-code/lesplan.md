@@ -141,7 +141,7 @@ Wat een fout antwoord betekent:
 **Slide 15, 6 minuten: werkblad opdracht 1.**
 
 1. 1a: doe `l` voor op het bord. "Bij de aanroep zie ik `g(p)`, en `p` is een lijst met getallen die met 18 vergeleken worden. Leeftijden. Een lijst krijgt een meervoud: `leeftijden`." Vraag bij `i`: "Hoe heette de lusvariabele bij de lijst `leerlingen`?"
-2. `i`, `n` en `p` in tweetallen: de een schrijft en zegt wat hij doet, de ander let op fouten.
+2. `i`, `n` en `p` in tweetallen: de een schrijft en zegt wat hij doet, de ander let op fouten. Help met een vraag ("Waar krijgt dit vakje zijn waarde? Wat zit erin?"), niet met het antwoord.
 3. 1b alleen, daarna moment 5 op het wisbordje.
 4. 1c tot en met 1e alleen. Vraag twee leerlingen naar hun constante. Wat niet af is, gaat mee naar het zelfstandig werken.
 
@@ -149,16 +149,16 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 12 minuten.** Begin pas als moment 5 goed ging. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 1 | Een telprogramma opknappen (op papier) | samen | samen |
-| 2 | Zes commentaarregels beoordelen (op papier) | in de les | overslaan |
-| 3 | De fietsverhuur opknappen; uitvoer blijft 21 en 53 | a tot c in de les, d en e thuis | in de les |
-| 4 | Docstring, namen voor `True`/`False`, constanten | overslaan | a tot c in de les, d en e thuis |
-| 5 | De quiz uit D1.19 opknappen | huiswerk | huiswerk |
-| 6 | Het eigen cijferrapport van D1.19 | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | Een telprogramma opknappen (op papier) | samen | samen |
+| 2 | vastzetting | Zes commentaarregels beoordelen (op papier) | in de les | overslaan |
+| 3 | vastzetting | De fietsverhuur opknappen; uitvoer blijft 21 en 53 | a tot c in de les, d en e thuis | in de les |
+| 4 | verdieping | Docstring, namen voor `True`/`False`, constanten | overslaan | a tot c in de les, d en e thuis |
+| 5 | verdieping | De quiz uit D1.19 opknappen | huiswerk | huiswerk |
+| 6 | synthese | Het eigen cijferrapport van D1.19 | extra | extra |
 
-Huiswerk is voor havo en vwo ongeveer 25 minuten; de leerlingen kijken het zelf na met de antwoorden. Wie bij moment 5 fout had, begint met jou aan havo 2a of vwo 3a.
+Huiswerk is voor havo en vwo ongeveer 25 minuten; laat leerlingen controleren dat de uitvoer na elke verandering gelijk blijft. Wie bij moment 5 fout had, begint met jou aan havo 2a of vwo 3a.
 
 Vraag tijdens het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4). Let op:
 
@@ -206,8 +206,8 @@ Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket. De exit-tickets van D1.19 (vraag 2) voor de ophaalvraag.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 6. Opdracht 1, 2 en 5 zijn op papier; 5d mag op de computer.
 - Wie bij opdracht 3 een naam op één plek vergeet, krijgt vanaf Python 3.11 `NameError: name 'd' is not defined. Did you mean: 'id'?`. De suggestie slaat hier nergens op. Oudere versies geven geen suggestie.
-- Slide 3, 4, 7, 9, 11 en 13 tonen hetzelfde programma in zes standen, met geel wat in die stap is veranderd. Beide versies staan in de antwoorden; voer ze na slide 5 allebei uit met invoer 12 als je wilt laten zien dat de uitvoer gelijk is.
+- Slide 3, 4, 7, 9, 11 en 13 tonen hetzelfde programma in zes standen, met geel wat in die stap is veranderd. Voer beide versies eventueel live uit met invoer 12 om te laten zien dat de uitvoer gelijk is.

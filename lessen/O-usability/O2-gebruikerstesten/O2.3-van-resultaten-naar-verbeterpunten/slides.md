@@ -240,7 +240,7 @@ BEGELEIDE INOEFENING (0:27 tot 0:33). Ik doe, wij doen, jij doet. Doel 1.
 Werkblad opdracht 2a: de app Kluis opent je schoolkluisje. Tien notities van vier testers (Fenna, Ravi, Tess, Joris). De matrix is leeg.
 Ik doe: notitie 1 (Fenna zoekt 40 s: de Open-knop is grijs) op het bord: "Dit is een probleem: de Open-knop ziet er uitgeschakeld uit. Ik maak rij P en zet een stip bij Fenna."
 Wij doen: notitie 2 en 3 samen: dezelfde rij, stippen bij Ravi en Joris.
-Jij doet: notities 4 tot en met 10 zelfstandig, vier minuten. Daarna CONTROLE 5, schrijven en laten zien, zonder slide: "Schrijf: hoeveel van de vier testers liepen tegen de grijze Open-knop aan?" Goed is 3. Wie 1 schrijft, telt notities in plaats van testers. Wie 4 schrijft, telt ook R (kluisnummer) mee. Heeft minder dan 80% het goed, dan lopen we rij P samen na en pas daarna volgt het zelfstandig werken.
+Jij doet: notities 4 tot en met 10 zelfstandig, vier minuten. Loopt iemand vast, dan help ik met een vraag ("Heeft deze notitie dezelfde oorzaak als een rij die je al hebt, of een nieuwe?"). Daarna CONTROLE 5, schrijven en laten zien, zonder slide: "Schrijf: hoeveel van de vier testers liepen tegen de grijze Open-knop aan?" Goed is 3. Wie 1 schrijft, telt notities in plaats van testers. Wie 4 schrijft, telt ook R (kluisnummer) mee. Heeft minder dan 80% het goed, dan lopen we rij P samen na en pas daarna volgt het zelfstandig werken.
 -->
 
 ---

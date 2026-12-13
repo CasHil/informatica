@@ -49,20 +49,6 @@ Veelgemaakte fouten: `LAAD 10` vergeten (dan begint A op 0 en krijg je 3k + 3p),
 
 ## Opdracht 3
 
-**a.** (T2) Met cel 13 als tijdelijke cel (9 instructies):
-
-`LAAD 10`, `BEWAAR 13`, `LAAD 11`, `BEWAAR 10`, `LAAD 12`, `BEWAAR 11`, `LAAD 13`, `BEWAAR 12`, `STOP`
-
-**b.** (T1) Cel 10 is 2, cel 11 is 3, cel 12 is 1, cel 13 is 1. Wie de tijdelijke cel niet gebruikt, verliest de oude a: dezelfde fout als in opdracht 1.
-
-## Opdracht 4
-
-**a.** (T1) `LAAD 10`, `TEL 10`, `TEL #30`, `BEWAAR 11`, `TOON 11`, `STOP`. 30 is een getal, dus met een hekje. Met `TEL 30` meldt de machine "cel 30 bestaat niet".
-
-**b.** (T1) 2 × 20 + 30 = **70**.
-
-## Opdracht 5
-
 **a.** (T2)
 
 | op het scherm | foute instructie | zo moet die instructie zijn |
@@ -80,6 +66,20 @@ Cel 5 is leeg (het programma staat in cel 0 tot en met 4), dus `TEL 5` telt 0 op
 Cel 11 is nog leeg (0). Goed is `LAAD 10`, `TEL 10`, `TEL 10`, `BEWAAR 11`, `TOON 11`, `STOP`: 12.
 
 **c.** (I) Het programma toont 9. Het werkt omdat cel 4 leeg is: 0, en 0 is `STOP`. Bevat cel 4 een 7, dan meldt de machine "cel 4 bevat 7: dat is geen instructie". Een programma zonder `STOP` werkt dus alleen toevallig.
+
+## Opdracht 4
+
+**a.** (T2) Met cel 13 als tijdelijke cel (9 instructies):
+
+`LAAD 10`, `BEWAAR 13`, `LAAD 11`, `BEWAAR 10`, `LAAD 12`, `BEWAAR 11`, `LAAD 13`, `BEWAAR 12`, `STOP`
+
+**b.** (T1) Cel 10 is 2, cel 11 is 3, cel 12 is 1, cel 13 is 1. Wie de tijdelijke cel niet gebruikt, verliest de oude a: dezelfde fout als in opdracht 1.
+
+## Opdracht 5
+
+**a.** (T1) `LAAD 10`, `TEL 10`, `TEL #30`, `BEWAAR 11`, `TOON 11`, `STOP`. 30 is een getal, dus met een hekje. Met `TEL 30` meldt de machine "cel 30 bestaat niet".
+
+**b.** (T1) 2 × 20 + 30 = **70**.
 
 ## Opdracht 6
 
@@ -134,10 +134,13 @@ Eén cel minder kost twee instructies meer. Wat zwaarder weegt, hangt van de sit
 | Moment | Goed antwoord |
 | --- | --- |
 | Slide 2 | A: `BEWAAR 12` |
-| Controle 1 (slide 8) | C: de 7 werd overschreven voordat hij bewaard was |
-| Controle 2 (slide 11) | B: 20 |
-| Controle 3 (slide 12) | D: 910 |
-| Controle 4 (slide 14) | 10 instructies |
+| Controle 1 (slide 7) | Nee |
+| Controle 2 (slide 7) | Nee |
+| Controle 3 (slide 8) | C: de 7 werd overschreven voordat hij bewaard was |
+| Controle 4 (slide 9) | Nee |
+| Controle 5 (slide 11) | B: 20 |
+| Controle 6 (slide 12) | D: 910 |
+| Controle 7 (slide 14) | 10 instructies |
 
 **Exit-ticket**
 

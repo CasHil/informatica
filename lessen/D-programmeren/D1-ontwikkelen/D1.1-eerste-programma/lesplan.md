@@ -80,7 +80,7 @@ Helpende vragen: "Wat denk je dat print betekent?" en "Wie bepaalt de volgorde: 
 
 **Slide 12, 2 minuten.** In regel 2 ontbreekt een aanhalingsteken: wat gebeurt er? Dit is een voorspelvraag, geen controle; de meesten kiezen A of C. Goed is D. Zeg: "Python leest eerst het hele programma door. Klopt er één teken niet, dan begint hij niet eens."
 
-**Slide 15, 2 minuten.** Eerst op het wisbordje: "Hoeveel regels komen er op het scherm?" (2). Dit is moment 4. Klik dan door.
+**Slide 15, 2 minuten.** Eerst op het wisbordje: "Hoeveel regels komen er op het scherm?" (2). Dit is moment 5. Klik dan door en leg uit dat alles na `#` commentaar is. Sluit af met een nieuw voorbeeld op het wisbordje: "Wat komt er op het scherm bij `print("A") # print("B")`?" (alleen `A`).
 
 **Verbinding:** zeg op slide 5 en 6 dat de stroken een stappenplan zijn zoals in S.2, en dat de computer de robot is.
 
@@ -94,7 +94,7 @@ Helpende vragen: "Wat denk je dat print betekent?" en "Wie bepaalt de volgorde: 
 | 2 | "Regel 1 is klaar. Ik ga één regel omlaag. Weer print, dus een nieuwe regel op het scherm." |
 | 3 | "Eén omlaag, hetzelfde werk. Daarna is er geen regel meer, dus ik stop." |
 
-Geef daarna de woorden: programma, opdracht, uitvoeren, uitvoer. Tekst tussen aanhalingstekens heet in Python een string; zeg zelf gewoon "tekst".
+Geef daarna de woorden: programma, opdracht, uitvoeren, uitvoer. Tekst tussen aanhalingstekens heet in Python een string; zeg zelf gewoon "tekst". Stel daarna moment 1 op het wisbordje: "Is het plan 'zet Hoi op het scherm' in je hoofd al een programma, ja of nee?" (nee).
 
 **Slide 13, 2 minuten.** Lees de foutmelding in drie stappen, één klik per stap:
 
@@ -112,28 +112,30 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | `print("Doei")`, `print("Hoi")`: wat komt er op het scherm? | B | 1 | Nog een voorbeeld op het bord: `print("A")`, `print("B")` |
-| 2 | 11 | `print("Dag", "Yara", "!")` | A (`Dag Yara !`) | 1 | Terug naar slide 10, klik 1 |
-| 3 | 14 | Welke regel, wat ontbreekt? | regel 3, haakje sluiten | 3 | Terug naar slide 13, de drie stappen hardop |
-| 4 | 15 | Hoeveel regels uitvoer? | 2 | 1 | Klik 3 nog eens: het hekje wint van `print` |
-| 5 | 16 | Welk regelnummer stond in jouw melding bij 2b? | 2 | 2 en 3 | Doe 2a nog eens voor, tweetallen achter één computer |
+| 1 | 8 | Is 'zet Hoi op het scherm' in je hoofd een programma, ja of nee? | Nee | 1 | Vergelijk een idee in je hoofd met de uitgeschreven regels van slide 8 |
+| 2 | 9 | `print("Doei")`, `print("Hoi")`: wat komt er op het scherm? | B | 1 | Nog een voorbeeld op het bord: `print("A")`, `print("B")` |
+| 3 | 11 | `print("Dag", "Yara", "!")` | A (`Dag Yara !`) | 1 | Terug naar slide 10, klik 1 |
+| 4 | 14 | Welke regel, wat ontbreekt? | regel 3, haakje sluiten | 3 | Terug naar slide 13, de drie stappen hardop |
+| 5 | 15 | Hoeveel regels uitvoer? | 2 | 1 | Klik 3 nog eens: het hekje wint van `print` |
+| 6 | 16 | Welk regelnummer stond in jouw melding bij 2b? | 2 | 2 en 3 | Doe 2a nog eens voor, tweetallen achter één computer |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: de leerling denkt dat de computer er iets logisch van maakt. C: de aanhalingstekens horen er volgens hem bij. D: hij weet niet dat elke `print` op een nieuwe regel begint.
-- Moment 2, B: de spatie van de komma vergeten. C: de komma hoort er volgens hem bij. Vraag: "Staat de komma binnen of buiten de aanhalingstekens?"
-- Moment 3, regel 4: de leerling kijkt naar de code, niet naar de melding. "Aanhalingsteken": hij leest de laatste regel niet.
-- Moment 4, 3 of 4: de leerling denkt dat `print` altijd wordt uitgevoerd.
+- Moment 1, ja: de leerling verwart een idee met uitgeschreven opdrachten die een computer stap voor stap kan uitvoeren.
+- Moment 2, A: de leerling denkt dat de computer er iets logisch van maakt. C: de aanhalingstekens horen er volgens hem bij. D: hij weet niet dat elke `print` op een nieuwe regel begint.
+- Moment 3, B: de spatie van de komma vergeten. C: de komma hoort er volgens hem bij. Vraag: "Staat de komma binnen of buiten de aanhalingstekens?"
+- Moment 4, regel 4: de leerling kijkt naar de code, niet naar de melding. "Aanhalingsteken": hij leest de laatste regel niet.
+- Moment 5, 3 of 4: de leerling denkt dat `print` altijd wordt uitgevoerd.
 
 **Slide 16, 5 minuten: werkblad opdracht 2.** Nu gaan de computers open.
 
 1. Doe de vier stappen voor op het grote scherm: editor openen, typen, bewaren, uitvoeren (in Thonny: de groene knop of F5).
-2. Iedereen typt 2a over en voert uit. Wie uitvoer ziet, steekt een duim op en helpt de buur. Wacht tot je bijna alle duimen ziet.
-3. Iedereen doet 2b tot en met 2d alleen. Daarna moment 5.
+2. Iedereen typt 2a over en voert uit. Wie uitvoer ziet, steekt een duim op en helpt de buur. Loopt iemand vast, vraag dan: "Bij welke van de vier stappen ben je?" Wacht tot je bijna alle duimen ziet.
+3. Iedereen doet 2b tot en met 2d alleen. Daarna moment 6.
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Begin pas als moment 3 en 5 goed gingen. Eerst voorspellen op papier, dan typen.
+**Slide 17, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Eerst voorspellen op papier, dan typen.
 
 De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is.
 
@@ -147,7 +149,7 @@ De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4
 | 6 | synthese | Een eigen programma: een visitekaartje | huiswerk | beginnen, thuis afmaken |
 | 7 | verdieping | Rekenen, aanhalingstekens in tekst, een lege regel | extra | extra |
 
-Wie bij moment 3 of 5 fout had, doet eerst met jou het voorbeeld hieronder. Help bij een foutmelding niet meteen, maar vraag: "Welk regelnummer staat er? Wat zegt de laatste regel?" Over de aanpak: "Hoe weet je dat je voorspelling klopt, voordat je typt?"
+Wie bij moment 4 of 6 fout had, doet eerst met jou het voorbeeld hieronder. Help bij een foutmelding niet meteen, maar vraag: "Welk regelnummer staat er? Wat zegt de laatste regel?" Over de aanpak: "Hoe weet je dat je voorspelling klopt, voordat je typt?"
 
 Voorbeeld op het bord: haal het laatste haakje van regel 1 van `eerste.py` weg. Python meldt `line 1` en `SyntaxError: '(' was never closed`: het haakje is nooit gesloten. Lees de melding samen in drie stappen en herstel.
 
@@ -180,16 +182,16 @@ Na de les: vraag 1 goed … %, `Doei` erbij … %, `Totmorgen` … %, anders …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De computer begrijpt wat je bedoelt | A bij de voorkennisvraag of moment 1 | Eerst de foute volgorde uitvoeren (slide 5) | De stroken in de foute volgorde: geen foutmelding | Pea (1986), "Language-independent conceptual bugs in novice programming" |
-| Aanhalingstekens horen bij de tekst | Opdracht 1b; C bij moment 1 | Zeg bij elke klik dat ze niet op het scherm komen | Slide 8, klik 1 | hypothese |
-| De komma in `print` komt op het scherm | C bij moment 2 | Laat slide 10 eerst voorspellen | "Binnen of buiten de aanhalingstekens?" Opdracht 3c | hypothese |
+| De computer begrijpt wat je bedoelt | A bij de voorkennisvraag of moment 2 | Eerst de foute volgorde uitvoeren (slide 5) | De stroken in de foute volgorde: geen foutmelding | Pea (1986), "Language-independent conceptual bugs in novice programming" |
+| Aanhalingstekens horen bij de tekst | Opdracht 1b; C bij moment 2 | Zeg bij elke klik dat ze niet op het scherm komen | Slide 8, klik 1 | hypothese |
+| De komma in `print` komt op het scherm | C bij moment 3 | Laat slide 10 eerst voorspellen | "Binnen of buiten de aanhalingstekens?" Opdracht 3c | hypothese |
 | Bij een fout voert de computer de rest wel uit | A of C op slide 12 | De voorspelling op slide 12 vóór de uitleg | Opdracht 2d: het scherm blijft leeg | hypothese |
 | Een foutmelding betekent dat ik het niet kan | Wist alles, of roept meteen om hulp | Zeg dat elke programmeur ze krijgt | De drie stappen: regelnummer, pijltje, laatste regel | hypothese |
 | Hoofdletters maken niet uit (`Print`) | Krijgt een `NameError` | Typ en benoem `print` met kleine letter | Opdracht 5f; Python let op hoofdletters | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python 3 per leerling of tweetal vanaf slide 16. Controleer vooraf of de editor start en of leerlingen een bestand kunnen bewaren.
 - Slide 5 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

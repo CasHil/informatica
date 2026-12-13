@@ -92,12 +92,14 @@ Een rooster voor zes toetsen. Sam maakt wi, na en sk. Noor maakt wi en ec. Daan 
 
 Open `rugzak.py` uit de digitale leeromgeving. Het programma probeert alle rugzakken en meet de tijd.
 
-**a.** Draai het programma en vul de tijden in.
+**a.** Voorspel eerst: hoeveel rugzakken probeert het programma bij 18 voorwerpen? En hoeveel keer zoveel tijd kosten twee voorwerpen erbij, denk je?
+
+**b.** Draai het programma en vul de tijden in.
 
 | voorwerpen | 10 | 12 | 14 | 16 | 18 |
 | --- | --- | --- | --- | --- | --- |
 | seconden | | | | | |
 
-**b.** Hoeveel keer zoveel tijd kosten twee voorwerpen erbij, ongeveer?
+**c.** Hoeveel keer zoveel tijd kosten twee voorwerpen erbij, ongeveer? Klopt dat met je voorspelling?
 
-**c.** Schat hoe lang het programma over 24 voorwerpen doet. Draai het niet: reken het uit.
+**d.** Schat hoe lang het programma over 24 voorwerpen doet. Draai het niet: reken het uit.

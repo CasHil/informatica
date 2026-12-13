@@ -184,7 +184,7 @@ Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het pa
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3 zijn handig bij opdracht 3 en 5, maar niet nodig in de les.
 - Slide 4 en 13 gebruiken `Grenslijn` uit `components/`. Die is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist.

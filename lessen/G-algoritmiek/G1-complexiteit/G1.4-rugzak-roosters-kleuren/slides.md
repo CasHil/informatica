@@ -116,7 +116,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het rugzakspel: de klas heeft het idee zelf gevonden.
+DOELEN (0:12 tot 0:13). De doelen komen na het rugzakspel: de klas heeft het idee zelf gevonden.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Daar kom ik bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: roosters, routes en planningen zijn bijna altijd van dit type. Wie het herkent, weet dat er geen kant-en-klare snelle truc is en kiest een andere aanpak (volgende les).
 Het woord kandidaat: elke rugzak die je zou kunnen kiezen, is een kandidaat.
@@ -145,6 +145,7 @@ Ik denk hardop, per klik:
 Klik 1 (regel 4 tot 7): "Ik loop één keer langs alle voorwerpen. Bij elk vraag ik: neem ik het mee? Zo ja, dan tel ik de kilo's en de punten erbij. Acht voorwerpen, acht keer kijken. Dat zijn n stappen."
 Klik 2 (regel 8 tot 10): "Dan één vraag: is het te zwaar? Ja: min 1, de rugzak telt niet. Nee: dan geef ik de punten terug."
 Voorbeeld: keuze = [0, 1, 0, 1, 1, 1, 1, 0] geeft 30. Ik zeg erbij: nakijken is dus snel, ook bij 1000 voorwerpen (1000 stappen). Het probleem is het zoeken van de beste.
+CONTROLE 1 (wisbordje, doel 1): "Is '30 punten' een kandidaat van het rugzakprobleem, ja of nee?" Goed: nee, de lijst met gekozen voorwerpen is de kandidaat en 30 is de waarde ervan.
 -->
 
 ---
@@ -156,7 +157,7 @@ clicks: 1
 <Keuze :opties="['Ja, hij weegt 10 kg', 'Nee, hij weegt 12 kg', 'Ja, hij weegt 9 kg', 'Nee, hij weegt 11 kg']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog, daarna klik ik.
+CONTROLE 2 (0:16 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog, daarna klik ik.
 Goed: B. 4 + 3 + 2 + 1 + 2 = 12 kg, dus te zwaar. De functie geeft -1.
 Wie A of C kiest, rekent verkeerd of vergeet een voorwerp: dan rekenen we samen na, voorwerp voor voorwerp.
 Wie D kiest, vergeet één voorwerp. Heeft minder dan 80% het goed, dan doen we nog één kandidaat samen (slaapzak, kookset, eten, boek: 10 kg, 23 punten).
@@ -172,7 +173,7 @@ clicks: 1
 <Keuze :opties="['40', '400', 'Ongeveer een miljard', 'Ongeveer een miljoen']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:17 tot 0:18), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 3 (0:17 tot 0:18), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: D. 2²⁰ = 1 048 576, ruim een miljoen. Het stond op slide 5.
 Wie A kiest, telt 2 × 20 (verdubbelen en optellen verward). Wie B kiest, rekent 20 × 20. Wie C kiest, heeft 2³⁰ onthouden: bij 30 voorwerpen is het ruim een miljard.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 5 en doe ik drie klikken: elk voorwerp verdubbelt.
@@ -205,7 +206,7 @@ clicks: 1
 <Keuze :opties="['Ja, die klopt', 'Nee, er zijn twee botsingen', 'Nee, er is één botsing', 'Dat zie je pas na alles proberen']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:23 tot 0:24), doel 1. De klas gebruikt de wisbordjes, daarna klik ik. De tekening toont de botsing pas na de klik: de klas moet hem zelf vinden.
+CONTROLE 4 (0:23 tot 0:24), doel 1. De klas gebruikt de wisbordjes, daarna klik ik. De tekening toont de botsing pas na de klik: de klas moet hem zelf vinden.
 Goed: C. A en H zijn buren en hebben allebei kleur 2. De andere elf kanten zijn goed.
 Wie D kiest, denkt dat nakijken even moeilijk is als zoeken: dat is precies de misvatting. Nakijken is één keer langs alle kanten (12 stappen).
 Wie A kiest, kijkt niet bij elke kant. Wie B kiest, telt een kant dubbel.
@@ -224,6 +225,7 @@ UITLEG stap 2, vervolg (0:24 tot 0:26). De klas voorspelt, daarna klik ik. Het p
 Klik 4: onze puzzel met 8 knopen heeft 6561 kleuringen, waarvan er maar 12 goed zijn (twee verschillende, elk met de kleuren op 6 manieren verwisseld). Ik vraag: "Hoe vind je er een goede tussen?"
 De klas let op wat het getal doet bij elke knoop erbij; een leerling verklaart waarom het keer drie gaat.
 Klik 5 tot 7: bij 20 knopen duurt het drie seconden, bij 30 knopen ruim twee dagen en bij 40 knopen bijna vier eeuwen. Dezelfde les als bij de rugzak: nakijken is snel, alles proberen niet.
+Toepassing op het wisbordje: "Vier knopen met drie kleuren: hoeveel kleuringen zijn dat?" Goed: 81, want 3⁴ = 81.
 -->
 
 ---
@@ -253,7 +255,7 @@ Een bedrijf plant 15 klussen in 4 tijdvakken. Een medewerker kan niet twee kluss
 <Keuze :opties="['Rugzak', 'Kleuren', 'Kortste route', 'Sorteren']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:29 tot 0:30), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
+CONTROLE 5 (0:29 tot 0:30), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: B. Klussen zijn knopen, twee klussen met dezelfde medewerker krijgen een kant, tijdvakken zijn kleuren.
 Wie A kiest, ziet "verdelen over" en denkt aan een rugzak. Ik vraag: "Is er iets dat niet past?" (er is geen gewicht of waarde).
 Wie C of D kiest, zoekt een bekend algoritme. Dan ga ik terug naar slide 13.
@@ -282,7 +284,7 @@ clicks: 3
 3. Vergaderingen plannen, niemand in twee tegelijk <span v-click="3" style="background: var(--c-sunflower); border-radius: 6px; padding: 0 0.25em; font-weight: 700">kleuren</span>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:34), doel 3. Per situatie schrijft iedereen R (rugzak), K (kleuren) of G (geen) op het wisbordje en houdt het tegelijk omhoog. Ik doe één situatie per keer en klik dan voor het antwoord.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:31 tot 0:34), doel 3. Situatie 1 doe ik voor ("een maximum en een waarde: rugzak"). Situatie 2 doen we samen op het wisbordje, met hulp als vraag ("Is er een maximumgewicht, of botsen er dingen? Of kennen we al een snelle manier?"). Situatie 3 doet iedereen alleen op het wisbordje. Ik klik na elke situatie voor het antwoord.
 Klik 1: rugzak (een maximum en een waarde). Klik 2: geen, dit is zoeken en dat is snel (B1.3). Klik 3: kleuren (vergaderingen zijn knopen, twee vergaderingen met dezelfde persoon een kant).
 Wie bij 2 iets anders schrijft, haalt "moeilijk" en "veel mogelijkheden" door elkaar. Ik vraag: "Hoe zoek je in een gesorteerde lijst?" (halveren).
 Heeft minder dan 80% het goed, dan doen we werkblad opdracht 2a samen voor het zelfstandig werken.
@@ -306,9 +308,9 @@ Klaar? Opdracht 4e. Opdracht 6 maak je thuis.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4, 5 en 6 goed gingen.
 Ik zeg wat er op de slide staat en wijs de timer aan. Alles op papier, een rekenmachine mag.
-Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 4, 5 of 6 fout had, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk: opdracht 4e als die niet af is, en opdracht 6 (Python, daar is een computer voor nodig).
 -->
 

@@ -43,7 +43,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat dezelfde invoer e
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 6 minuten, met een voorspelvraag voor klik 2, 3 en 5.
 
-> **Loopt de les uit?** Laat klik 5 van slide 4 vallen en stop het voordoen op slide 11 na klik 3. Kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 1 en 3 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat klik 5 van slide 4 vallen en stop het voordoen op slide 11 na klik 3. Kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 2 en 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -73,7 +73,9 @@ Heeft minder dan 80% het goed, reken dan 1 + 1 + 1 op het bord door, draad voor 
 
 Helpende vragen: "Wat is er anders aan het derde moment?" en "Wat gebeurde er daarvoor?"
 
-**Slide 7, 2 minuten.** Klik op S en R in het venster dat de klas ziet. Een leerling wijst de draad aan die van de ene poort terug naar de andere loopt.
+**Slide 7, 2 minuten.** Klik op S en R in het venster dat de klas ziet. Een leerling wijst de draad aan die van de ene poort terug naar de andere loopt. Sluit af met moment 1 op het wisbordje (lus).
+
+**Slide 9, 2 minuten.** Laat de tabel met de drie commando's zien en sluit na de klik af met moment 3 op het wisbordje (commando).
 
 **Verbinding:** op slide 7 zet je de lus tegenover de opteller van K2.2, waar elke draad van links naar rechts loopt. Op slide 13 koppel je de acht flipflops aan de byte en de gewichten uit C4.1.
 
@@ -96,29 +98,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Q is 1, S en R worden 0: wat wordt Q? | B (1) | 1 | Slide 4, klik 3 nog eens |
-| 2 | 10 | Q begint op 0: Q na vier stappen | 1, 1, 0, 0 | 1 | Slide 9, met de oude Q ernaast |
-| 3 | 12 | Waarom onthoudt een flipflop? | D (elke poort leest de uitvoer van de ander) | 2 | Slide 11, klik 5; een leerling wijst de lus aan |
-| 4 | 14 | Hoeveel flipflops minstens voor 300? | B (9) | 3 | Slide 13: reken 2 tot de macht 9 uit |
-| 5 | 15 | Het getal 37 in acht flipflops | 00100101 | 3 | Doe opdracht 3a samen |
+| 1 | 7 | Heeft een opteller uit K2.2 een lus? | Nee | 2 | Wijs slide 7 aan: in een opteller lopen alle draden van links naar rechts |
+| 2 | 8 | Q is 1, S en R worden 0: wat wordt Q? | B (1) | 1 | Slide 4, klik 3 nog eens |
+| 3 | 9 | Is S = 1 en R = 1 een geldig commando voor een flipflop? | Nee | 1 | Wijs het bijschrift onder slide 9 aan: dan worden Q en niet Q allebei 0 |
+| 4 | 10 | Q begint op 0: Q na vier stappen | 1, 1, 0, 0 | 1 | Slide 9, met de oude Q ernaast |
+| 5 | 12 | Waarom onthoudt een flipflop? | D (elke poort leest de uitvoer van de ander) | 2 | Slide 11, klik 5; een leerling wijst de lus aan |
+| 6 | 14 | Hoeveel flipflops minstens voor 300? | B (9) | 3 | Slide 13: reken 2 tot de macht 9 uit |
+| 7 | 15 | Het getal 37 in acht flipflops | 00100101 | 3 | Doe opdracht 3a samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (0): de leerling denkt dat 0 en 0 "uit" is. C: ziet de oude Q niet als deel van de invoer.
-- Moment 2, 1 0 0 0: dezelfde fout als moment 1, A. 1 1 0 1: kijkt bij de laatste stap niet naar wat ervoor gebeurde.
-- Moment 3, A: zoekt een geheugen buiten de schakeling. B of C: denkt aan een klok of een ingang die aan blijft.
-- Moment 4, A (8): vergeet dat een byte maar tot 255 komt. D (300): elk getal een eigen flipflop.
-- Moment 5, 10100100: de gewichten omgedraaid. 00101001: 32 + 8 + 1 in plaats van 32 + 4 + 1.
+- Moment 1, Ja: ziet nog niet wat een lus onderscheidt van een gewone schakeling.
+- Moment 2, A (0): de leerling denkt dat 0 en 0 "uit" is. C: ziet de oude Q niet als deel van de invoer.
+- Moment 3, Ja: denkt dat elke combinatie van S en R een commando is.
+- Moment 4, 1 0 0 0: dezelfde fout als moment 2, A. 1 1 0 1: kijkt bij de laatste stap niet naar wat ervoor gebeurde.
+- Moment 5, A: zoekt een geheugen buiten de schakeling. B of C: denkt aan een klok of een ingang die aan blijft.
+- Moment 6, A (8): vergeet dat een byte maar tot 255 komt. D (300): elk getal een eigen flipflop.
+- Moment 7, 10100100: de gewichten omgedraaid. 00101001: 32 + 8 + 1 in plaats van 32 + 4 + 1.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
 1. Jij doet 1a voor: "Q begint op 0. S = 1: instellen, Q wordt 1. Dan 0 en 0: vasthouden, Q blijft 1."
 2. Samen 1b: "Wat is het commando? En wat was Q?"
-3. Iedereen doet 1c alleen. Daarna moment 5: het getal 37 op het wisbordje.
+3. Iedereen doet 1c alleen. Daarna moment 7: het getal 37 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 16, 11 minuten.** Begin pas als moment 5 goed ging. Ging het niet goed, doe dan eerst opdracht 3a samen en houd 7 minuten over.
+**Slide 16, 11 minuten.** Begin pas als moment 7 goed ging. Ging het niet goed, doe dan eerst opdracht 3a samen en houd 7 minuten over.
 
 De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 5 en 6. Wie 1c nog niet af heeft, maakt die eerst af. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
@@ -134,7 +140,7 @@ De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 5 en 
 
 Huiswerk: havo ongeveer 10 minuten (opdracht 7 en wat niet af is), vwo ongeveer 8 minuten (3b, 3d en 7). Alles kan op papier.
 
-Wie bij moment 5 onder de balk zat, doet eerst met jou opdracht 3a. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 3) of "Hoe controleer je dat?" (opdracht 2 en 4).
+Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 3a. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 3) of "Hoe controleer je dat?" (opdracht 2 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -165,15 +171,15 @@ Na de les: vraag 1: 1 … %, 0 … %. Vraag 2: goed … %, "er zit een geheugen 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| S = 0 en R = 0 zet Q uit | Moment 1, A; moment 2, 1 0 0 0 | Laat op slide 4 eerst voorspellen | Slide 4, klik 3: dezelfde invoer, andere Q | hypothese |
-| Er zit "iets" in dat onthoudt | Moment 3, A | Wijs op slide 7 de lus aan | Elke poort gebruikt de uitvoer van de andere | hypothese |
+| S = 0 en R = 0 zet Q uit | Moment 2, A; moment 4, 1 0 0 0 | Laat op slide 4 eerst voorspellen | Slide 4, klik 3: dezelfde invoer, andere Q | hypothese |
+| Er zit "iets" in dat onthoudt | Moment 5, A | Wijs op slide 7 de lus aan | Elke poort gebruikt de uitvoer van de andere | hypothese |
 | Een schakeling kijkt alleen naar de invoer van nu | Zegt ja op slide 3 | Stel de vraag van slide 3 vóór de flipflop | De uitvoer hangt ook af van de oude Q | hypothese |
-| Een geheugen is één groot onderdeel | Moment 3, A | Eerst één bit, dan pas een byte | Slide 13: een byte is acht cellen | hypothese |
+| Een geheugen is één groot onderdeel | Moment 5, A | Eerst één bit, dan pas een byte | Slide 13: een byte is acht cellen | hypothese |
 | Het werkgeheugen bestaat uit deze flipflops | Zegt dit bij opdracht 7 | Noem registers en cache als voorbeeld | Het werkgeheugen gebruikt een andere techniek | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 7 is interactief. Klik op S en R in het venster dat de klas ziet, niet in de presentatorweergave.
 - Een SR-latch van twee NOR-poorten is een standaardschakeling; S = R = 1 is de verboden stand. Werkgeheugen (DRAM) bewaart een bit in een condensator die steeds ververst wordt (University of Texas at Austin, CS350c, DRAM Notes, https://www.cs.utexas.edu/~hunt/class/2016-spring/cs350c/lectures/DRAMNotes.pdf, geraadpleegd 8 december 2026). Dat registers en cache flipflops gebruiken: nakijken in een boek over computerarchitectuur.

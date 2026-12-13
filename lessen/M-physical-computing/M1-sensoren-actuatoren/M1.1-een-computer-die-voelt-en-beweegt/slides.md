@@ -37,7 +37,7 @@ Goed: B. `True` is altijd waar, dus de lus stopt nooit; je stopt hem zelf (D1.7)
 Wie A of C kiest, kan een lus nog niet nalopen: bij het voordoen neem ik dan extra tijd voor while True.
 Wie D kiest, denkt dat de computer zelf op een klik wacht. Dat is precies wat we straks nodig hebben: een lus die blijft kijken.
 Vervolgvraag mondeling: "Welk woord gebruik je om te kiezen tussen twee dingen?" (if/else, D1.5). Dat gebruiken we vandaag ook.
-Tweede vraag mondeling, uit D1.6, met de code op het bord: x = 7, if x > 10: print("a"), elif x > 5: print("b"), else: print("c"). "Wat print dit?" (b). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie "b en c" zegt, ziet elif nog niet als één keten; dat heb ik bij controle 4 nodig.
+Tweede vraag mondeling, uit D1.6, met de code op het bord: x = 7, if x > 10: print("a"), elif x > 5: print("b"), else: print("c"). "Wat print dit?" (b). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie "b en c" zegt, ziet elif nog niet als één keten; dat heb ik bij controle 5 nodig.
 -->
 
 ---
@@ -115,7 +115,7 @@ clicks: 3
 DOELEN (0:11 tot 0:12). Ik noem ze na de ontdekking, zodat die niet verklapt wordt.
 Waarom dit ertoe doet: bijna elk apparaat om je heen heeft dit: een auto, een wasmachine, een slimme lamp. Dit thema leert je zulke systemen bouwen en besturen.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria; ik kom er bij het exit-ticket op terug.
-Doel 1 wordt gecontroleerd bij controle 1 en 2, doel 2 bij controle 3, doel 3 bij controle 4 en 5 en in het exit-ticket.
+Doel 1 wordt gecontroleerd bij controle 1, 2 en 3, doel 2 bij controle 4, doel 3 bij controle 5 en 6 en in het exit-ticket.
 -->
 
 ---
@@ -129,7 +129,7 @@ clicks: 5
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: drie namen. Eerst laat ik de klas de thermostaat uitleggen (klik 1 tot 4).
 Klik 5: de namen. Sensor: merkt iets in de wereld en maakt er een signaal van. Microcontroller: een kleine computer die beslist. Actuator: doet iets in de wereld.
-Wat er bewust niet bij komt: hoe een sensor dat doet (M1.2) en hoe een actuator dat doet (M1.3).
+Wat er nog niet bij komt: hoe een sensor dat doet (M1.2) en hoe een actuator dat doet (M1.3).
 Ik zeg: "Een sensor voelt, een actuator beweegt (of licht op, of piept). Daartussen zit een computer."
 -->
 
@@ -162,6 +162,7 @@ CONTROLE 2 (0:15 tot 0:17). Doel 1.
 Goed: C. Een knop voelt dat jij drukt. De rest doet iets: licht, beweging, geluid.
 Wie A, B of D kiest, wijst een actuator aan. Ik vraag: "Wat doet het in de wereld?" Dan zien ze dat het iets doet en niets voelt.
 Een knop vinden leerlingen vaak vreemd als sensor: "Hij is toch gewoon een knop?" Hij maakt van jouw druk een signaal, dus hij is een sensor.
+CONTROLE 3 (mondeling op wisbordjes, doel 1): "Is de zoemer van een rookmelder de microcontroller, ja of nee?" Goed: nee. Wie ja schrijft, haalt microcontroller en actuator door elkaar: de zoemer doet iets (actuator), de chip ertussenin beslist (microcontroller).
 -->
 
 ---
@@ -178,7 +179,7 @@ Eerst voorspelt de klas welke sensoren erop zitten. De klas let op wat er per kl
 Licht meet de micro:bit met de lampjes zelf. Bron: BBC micro:bit MicroPython docs, Display (display.read_light_level).
 De v1 heeft geen luidspreker, geen microfoon en geen aanraakgevoelig logo. Die zitten alleen op de v2.
 De pinnen zijn bedoeld voor wat je zelf aansluit. Daar komt M1.3 op terug.
-Wat er bewust niet bij komt: hoe je ze programmeert, behalve de knop en de lampjes.
+Wat er nog niet bij komt: hoe je ze programmeert, behalve de knop en de lampjes.
 -->
 
 ---
@@ -190,7 +191,7 @@ clicks: 1
 <Keuze :opties="['Alleen de micro:bit', 'Ventilator op de pinnen, via een driverbordje', 'Een knop erbij', 'Niets, hij draait vanzelf']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:20 tot 0:22). Doel 2.
+CONTROLE 4 (0:20 tot 0:22). Doel 2.
 Goed: B. De ventilator is een actuator die je zelf aansluit op de pinnen. Een pin kan een motor niet direct voeden: daar hoort een driverbordje tussen. Bron: micro:bit developer documentation, Edge connector and pinout.
 Wie A kiest, denkt dat de micro:bit zelf een motor heeft. Alleen de lampjes en de luidspreker zitten erop.
 Wie C kiest, verwart invoer met uitvoer: een knop voelt, een ventilator beweegt.
@@ -241,7 +242,7 @@ const programma = (inv) => ({ leds: inv.a ? HAPPY : Array(25).fill(0) })
 
 <!--
 VOORDOEN (vervolg). Bedien deze slide in het venster dat de klas ziet. Dit is de simulatie: dezelfde programma-uitleg, zonder micro:bit.
-Eerst voorspelt de klas: "Wat zie ik als ik A indruk?" De klas let op het display bij A in en bij A uit. Dan zet ik A aan en weer uit. Een leerling verklaart waarom het display leeg wordt bij loslaten (de else). De simulatie onthoudt niets; de echte micro:bit ook niet, tenzij het programma het zegt (zie werkblad, opdracht 2b).
+Eerst voorspelt de klas: "Wat zie ik als ik A indruk?" De klas let op het display bij A in en bij A uit. Dan zet ik A aan en weer uit. Een leerling verklaart waarom het display leeg wordt bij loslaten (de else). De simulatie onthoudt niets; de echte micro:bit ook niet, tenzij het programma het zegt (zie werkblad, opdracht 2a).
 Ik zeg: "Ik doe nu niets met een knop. Ik zet de invoer, het programma beslist, de uitvoer volgt."
 -->
 
@@ -263,7 +264,7 @@ else:
 <Keuze :opties="['Een blij gezicht', 'Een verdrietig gezicht', 'Beide na elkaar', 'Niets']" :goed="0" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:30). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 5 (0:28 tot 0:30). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. De computer loopt van boven naar beneden, de eerste voorwaarde die waar is wordt uitgevoerd, en de rest van de if-elif-else wordt overgeslagen (D1.6).
 Wie B kiest, leest van onder naar boven of denkt dat B belangrijker is.
 Wie C kiest, denkt dat de computer niet kiest. Een if-elif-else kiest altijd één tak.
@@ -292,7 +293,7 @@ class: cols-2-slide
 
 **Jij doet**
 
-Werkblad, opdracht 1: knop A geeft een blij gezicht, knop B een verdrietig gezicht, anders blijft het leeg.
+Werkblad, opdracht 1: voorspel eerst wat het display toont, start het programma en vergelijk.
 
 Laat het zien aan je buur.
 
@@ -301,8 +302,8 @@ Laat het zien aan je buur.
 
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:35). Ik doe: ik doe op het bord de eerste twee stappen met de editor voor (micro:bit: open python.microbit.org, verbind, "Send to micro:bit"; simulatie: Thonny of een andere editor met start.py en sim_microbit.py in dezelfde map).
-Wij doen: ik laat één tweetal hardop stap 3 en 4 voordoen. Jij doet: alle tweetallen maken opdracht 1.
-CONTROLE 5 (einde): "Laat je buur zien dat A een blij gezicht geeft." Ik loop langs de tweetallen en tel bij hoeveel het werkt. Ik ga pas naar zelfstandig werken als ongeveer 80% het doet. Anders zoek ik eerst met de rest samen de fout (meestal: inspringing of een ontbrekende dubbele punt).
+Wij doen: samen vullen we de eerste twee rijen van opdracht 1a in; bij aarzeling vraag ik: "Welke voorwaarde bekijkt de computer als eerste?" Daarna doet één tweetal stap 3 en 4 hardop voor. Jij doet: alle tweetallen maken opdracht 1 af (eerst voorspellen, dan starten en vergelijken).
+CONTROLE 6 (einde): "Laat je buur zien dat A een blij gezicht geeft." Ik loop langs de tweetallen en tel bij hoeveel het werkt. Ik ga pas naar zelfstandig werken als ongeveer 80% het doet. Anders zoek ik eerst met de rest samen de fout (meestal: inspringing of een ontbrekende dubbele punt).
 -->
 
 ---
@@ -323,11 +324,11 @@ Klaar? Maak opdracht 3b. Ik kijk mee.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
-Tijdsindeling: opdracht 2 (voorspellen, op papier) 3 minuten; opdracht 3 (eigen programma, hardware of simulatie) 5 minuten; opdracht 4 (havo, keten tekenen) 3 minuten of opdracht 5 (vwo) 3 minuten. Opdracht 6 is huiswerk.
-Ik zeg de zes punten: wat (opdracht 2 en 3, daarna havo 4 of vwo 5), hoe (opdracht 2 alleen op papier, opdracht 3 in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 6 en wat niet af is doe je thuis) en klaar (opdracht 3b, een eigen gezicht).
-Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2.
-Ik loop eerst langs de tweetallen die bij controle 5 aarzelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 6 goed ging.
+Tijdsindeling: opdracht 2 (onderzoeken en herstellen zonder else) 3 minuten; opdracht 3 (programma aanpassen, hardware of simulatie) 5 minuten; opdracht 4 (havo, keten tekenen) 3 minuten of opdracht 5 (vwo) 3 minuten. Opdracht 6 is huiswerk.
+Ik zeg de zes punten: wat (opdracht 2 en 3, daarna havo 4 of vwo 5), hoe (opdracht 2a alleen op papier, opdracht 2b en 3 in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 6 en wat niet af is doe je thuis) en klaar (opdracht 3b, een eigen gezicht).
+Wie bij controle 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2.
+Ik loop eerst langs de tweetallen die bij controle 6 aarzelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---

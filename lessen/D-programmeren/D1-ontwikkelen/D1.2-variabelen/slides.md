@@ -164,6 +164,7 @@ Klik 2: "print(score). Geen aanhalingstekens, dus score is geen tekst maar een n
 Klik 3: "Weer score =. Het vakje bestaat al, ik maak geen tweede. Ik stop er 25 in. De 10 is weg, voorgoed."
 Klik 4: "Dezelfde regel als regel 2, andere uitvoer. Het hangt af van wat er op dat moment in het vakje zit."
 Woorden: variabele, waarde, toekennen. Een getal schrijf je zonder aanhalingstekens.
+CONTROLE 1, wisbordje: "Is "score" met aanhalingstekens een variabele, ja of nee?" (nee: met aanhalingstekens is het tekst, geen naam van een vakje).
 -->
 
 ---
@@ -194,6 +195,7 @@ Klik 1: "a = 5. Vakje a, daar gaat 5 in."
 Klik 2: "b = a. Ik begin altijd rechts van de =. Daar staat a. Ik kijk in vakje a: daar zit 5. Dan pas ga ik naar links: ik maak vakje b en stop die 5 erin. Er loopt geen draadje tussen de vakjes. b heeft zijn eigen 5."
 Klik 3: "a = 7. Rechts staat 7. Links staat a. In vakje a gaat 7, de 5 is daar weg. Vakje b? Daar staat niets over in deze regel. Dat blijft dus zoals het was."
 Klik 4: "Ik kijk in a: 7. Ik kijk in b: 5."
+CONTROLE 2, wisbordje: "In a = 5: wat is de waarde, a of 5?" (5: a is de naam van het vakje, 5 is de waarde erin).
 -->
 
 ---
@@ -212,7 +214,7 @@ print(eerste, tweede)
 <Keuze :opties="['Noor Sam', 'Noor Noor', 'Sam Sam', 'Sam Noor']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Hetzelfde idee als net, nu met tekst als waarde.
+CONTROLE 3 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Hetzelfde idee als net, nu met tekst als waarde.
 Goed: A.
 B: de leerling denkt nog dat tweede meeverandert met eerste. Terug naar slide 9, klik 2 en 3.
 C: de leerling denkt dat de eerste waarde blijft. Terug naar slide 8, klik 3.
@@ -245,6 +247,7 @@ Voor klik 2: "Bij wiskunde is dit onzin: een getal is nooit gelijk aan zichzelf 
 Klik 2: "Ik lees het teken = als wordt: punten wordt punten plus 1. Dezelfde volgorde als altijd. Eerst rechts: ik kijk in het vakje punten, daar zit 10. 10 plus 1 is 11. Dan pas links: 11 gaat in het vakje punten. De 10 is weg."
 Klik 3: "print laat 11 zien."
 Vanaf nu zeggen we in de klas hardop "wordt" als we een = zien.
+CONTROLE 4, wisbordje: "Is print(punten) een toekenning, ja of nee?" (nee: print kijkt alleen in het vakje; alleen een regel met = kent een waarde toe).
 Wat er niet bij komt: ander rekenwerk dan plus 1 (D1.4).
 -->
 
@@ -264,7 +267,7 @@ print(beurt)
 <Keuze :opties="['1', '2', '3', 'Een foutmelding']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25). Wisbordjes. Goed: C.
+CONTROLE 5 (0:23 tot 0:25). Wisbordjes. Goed: C.
 D: de leerling leest = nog als "is gelijk aan" en vindt de regel onmogelijk. Laat hem regel 2 hardop lezen met "wordt".
 B: de leerling denkt dat regel 3 niets nieuws doet, of dat rechts de oude 1 nog staat. Vakje tekenen: na regel 2 zit er 2 in.
 A: de leerling denkt dat de eerste waarde blijft.
@@ -316,7 +319,7 @@ clicks: 1
 <Keuze :opties="['speler1', 'aantal_punten', '1e_speler', 'Score']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:27 tot 0:29). Wisbordjes. Goed: C, een naam mag niet met een cijfer beginnen.
+CONTROLE 6 (0:27 tot 0:29). Wisbordjes. Goed: C, een naam mag niet met een cijfer beginnen.
 D: mag wel, maar volgens onze afspraak schrijven we score. Vraag: "Is Score hetzelfde vakje als score?" (nee)
 A of B: de leerling denkt dat cijfers of het lage streepje nergens mogen.
 Vervolg mondeling: "Verzin een goede naam voor het aantal doelpunten." (doelpunten, aantal_doelpunten)
@@ -345,7 +348,7 @@ Uitvoer: `0 3 5`
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2: per regel de waarde van elke variabele in de tabel.
+BEGELEIDE INOEFENING en CONTROLE 7 (0:29 tot 0:34). Werkblad opdracht 2: per regel de waarde van elke variabele in de tabel.
 Ik doe: regel 1 en 2 vul ik op het bord in, hardop. "munten wordt 4. levens bestaat nog niet, daar zet ik een streepje."
 Wij doen: regel 3 en 4 in tweetallen. Ik vraag een tweetal naar regel 4: "Wat staat er rechts? Wat zit daar op dit moment in?"
 Jij doet: regel 5 en 6 alleen. Dan op het wisbordje: wat komt er op het scherm? Tegelijk omhoog, dan klikken.
@@ -371,10 +374,10 @@ Lastig? Begin met 3a. Klaar? Begin aan opdracht 6.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:43). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:43). Begin pas als controle 7 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Opdracht 3 en 4 zijn op papier. Wie wil controleren, typt het programma daarna over en voert het uit (startroutine uit D1.1).
-Ik loop eerst langs de leerlingen die bij controle 1 of 4 fout zaten. Ik laat ze vakjes tekenen en hardop "wordt" zeggen. Wie onder de balk zat, werkt eerst met mij aan opdracht 3a. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Ik loop eerst langs de leerlingen die bij controle 3 of 7 fout zaten. Ik laat ze vakjes tekenen en hardop "wordt" zeggen. Wie onder de balk zat, werkt eerst met mij aan opdracht 3a. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 6 (eigen programma op de computer) is huiswerk voor wie er in de les niet aan toekomt.
 -->
 

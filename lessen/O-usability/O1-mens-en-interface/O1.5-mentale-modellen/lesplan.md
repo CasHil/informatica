@@ -8,8 +8,8 @@
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O2.4 Twee versies vergelijken (curriculum.md zet O1.5 als laatste les van het thema; er is niets uit O2.4 nodig) |
-| **Volgende les** | geen vaste volgende les: O1.5 is de laatste les van thema O in curriculum.md |
+| **Vorige les** | O2.4 Twee versies vergelijken (er is niets uit O2.4 nodig) |
+| **Volgende les** | geen vaste volgende les: O1.5 is de laatste les van thema O |
 | **Voorkennis** | een model is een vereenvoudigd plaatje waarmee je iets voorspelt (O1.1); de tien vuistregels, vooral regel 1 (F1.2) en het beoordelen van een interface (F1.3); alleen voor opdracht 4: `if` en `while` (D1.5, D1.7) en functies met `return` (D1.10, D1.11) |
 
 Een mentaal model is een cognitief model (O1.1): het zit in het hoofd van de gebruiker. Zeg dat één keer, bij slide 7. In de les is geen computer nodig.
@@ -76,7 +76,7 @@ De grafiek is vereenvoudigd: de ketel zet 4 graden per uur erbij, zonder warmtev
 
 **Slide 11, 4 minuten.** De drie dozen met de thermostaat. Laat de klas bij elke klik zeggen welke twee dozen botsen. Klik 4, de nieuwe knop, bewaar je voor slide 13. Slide 12 is moment 2.
 
-**Slide 13, 2 minuten.** Zeg: "De ontwerper kan de gebruiker niets uitleggen. Alleen de interface praat." Vraag: "Wat moet er op de nieuwe thermostaatknop staan?" Koppel het antwoord aan regel 1.
+**Slide 13, 2 minuten.** Zeg: "De ontwerper kan de gebruiker niets uitleggen. Alleen de interface praat." Vraag: "Wat moet er op de nieuwe thermostaatknop staan?" Koppel het antwoord aan regel 1. Pas het toe op een tweede geval: "Een webwinkel heeft een knop Bestellen zonder melding erna. Wat moet het scherm laten zien?" (bijvoorbeeld "Bestelling ontvangen" met bestelnummer).
 
 ## Voordoen (hardop denken)
 
@@ -108,7 +108,7 @@ Wat een fout antwoord betekent:
 - Moment 1, A of B: beide modellen voorspellen die waarneming. D: een mening meet niets.
 - Moment 2, D: dat is het foute mentale model zelf. B of C: de leerling zoekt de oorzaak buiten het model.
 - Moment 3, C: niemand leest een handleiding voor een sleepactie. A of D: een andere vorm, dezelfde botsing.
-- Moment 4: goed is een mentaal model in één zin ("vaker drukken is dringender") en een verbetering aan wat de knop laat zien (de knop licht op, "de lift komt eraan"). Fout: "Daan moet het beter weten" en "een grotere knop". Lees twee zinnen voor zonder naam.
+- Moment 4: goed is een mentaal model in één zin ("vaker drukken is dringender") en een verbetering aan wat de knop laat zien (de knop licht op, "de lift komt eraan"). Fout: "Daan moet het beter weten" en "een grotere knop". Loopt iemand vast, help dan met een vraag ("Wat denkt Daan dat er gebeurt na elke extra druk?"). Lees twee zinnen voor zonder naam.
 
 ## Zelfstandig werken
 
@@ -166,7 +166,7 @@ Deze les is alleen voor vwo. Een havoleerling die de les wil volgen, doet de bas
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - `thermostaat.py` voor opdracht 4. Het staat ook op het werkblad; zet het op de elektronische leeromgeving, dan hoeft niemand het over te typen.
 - Er zijn geen echte merken gebruikt (Schilfer, ParkeerPlus, Fotobrij).

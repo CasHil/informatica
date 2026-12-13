@@ -55,29 +55,13 @@ Veelgemaakte fouten:
 
 ## Opdracht 3
 
-**a.** (T1)
+**a.** (T2) Er gebeurt niets, ook geen foutmelding. `groet` zonder haakjes is alleen de naam, geen aanroep. Verbetering: `groet()`.
 
-```python
-def lijn():
-    print("----------")
+**b.** (T2) `NameError: name 'groet' is not defined`. Python leest van boven naar beneden en kent de naam op regel 1 nog niet. Verbetering: de definitie boven de aanroep zetten.
 
-lijn()
-print("Welkom")
-lijn()
-print("Menu")
-lijn()
-```
+**c.** (T2) `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`.
 
-**b.** (T1) Op één plek: de regel in de functie.
-
-```python
-def lijn():
-    print("**********")
-```
-
-**c.** (T1) Drie plekken.
-
-Veelgemaakte fouten: `lijn` zonder haakjes (er gebeurt niets, en er komt geen foutmelding), de dubbele punt na `def lijn()` vergeten (`SyntaxError`), het blok niet ingesprongen (`IndentationError`).
+**d.** (T2) Er gebeurt niets. De functie is gedefinieerd, maar wordt nergens aangeroepen. Verbetering: onderaan, tegen de kantlijn, `groet()` toevoegen.
 
 ## Opdracht 4
 
@@ -117,13 +101,29 @@ Of met `for i in range(3, 0, -1): print(i)`, als de leerling `range` met drie ge
 
 ## Opdracht 5
 
-**a.** (T2) Er gebeurt niets, ook geen foutmelding. `groet` zonder haakjes is alleen de naam, geen aanroep. Verbetering: `groet()`.
+**a.** (T1)
 
-**b.** (T2) `NameError: name 'groet' is not defined`. Python leest van boven naar beneden en kent de naam op regel 1 nog niet. Verbetering: de definitie boven de aanroep zetten.
+```python
+def lijn():
+    print("----------")
 
-**c.** (T2) `IndentationError: expected an indented block after function definition on line 1`. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor `print("Hoi")`.
+lijn()
+print("Welkom")
+lijn()
+print("Menu")
+lijn()
+```
 
-**d.** (T2) Er gebeurt niets. De functie is gedefinieerd, maar wordt nergens aangeroepen. Verbetering: onderaan, tegen de kantlijn, `groet()` toevoegen.
+**b.** (T1) Op één plek: de regel in de functie.
+
+```python
+def lijn():
+    print("**********")
+```
+
+**c.** (T1) Drie plekken.
+
+Veelgemaakte fouten: `lijn` zonder haakjes (er gebeurt niets, en er komt geen foutmelding), de dubbele punt na `def lijn()` vergeten (`SyntaxError`), het blok niet ingesprongen (`IndentationError`).
 
 ## Opdracht 6
 

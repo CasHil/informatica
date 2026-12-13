@@ -36,16 +36,16 @@ Vaste woorden: **tekst** (het Engelse string noem je één keer, bij `str`), **t
 | 0:16 | Voordoen: tellen | 8 | Speelt de computer | Zegt mee: "Is dat een a?" |
 | 0:20 | Uitleg: niet veranderen | 9 | Laat voorspellen, toont de `TypeError` | Voorspelt, leest de melding mee |
 | 0:22 | Voordoen: opbouwen | 10 | Speelt de computer | Zegt mee wat erachter komt |
-| 0:26 | Controle 2 | 11 | Wisbordvraag | Schrijft een letter op |
+| 0:26 | Controle 3 | 11 | Wisbordvraag | Schrijft een letter op |
 | 0:28 | Uitleg: methoden | 12 | Laat `upper()` en `lower()` voorspellen | Schrijft elke voorspelling op |
-| 0:30 | Controle 3 | 13 | Wisbordvraag | Schrijft een letter op |
+| 0:30 | Controle 5 | 13 | Wisbordvraag | Schrijft een letter op |
 | 0:32 | Begeleide inoefening | 14 | Doet 1a voor, laat dan los | Werkblad opdracht 1 |
 | 0:37 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8 of 10: 4 minuten, en de klas zegt mee.
 
-> **Loopt de les uit?** Speel op slide 3 maar één ronde en zet **Toon hoe de computer zoekt** halverwege aan. Is dat niet genoeg, laat dan opdracht 1b vallen. Sla slide 9, 10 en 12, controle 2 en 3 en het exit-ticket nooit over: D1.16 en D1.18 rekenen erop.
+> **Loopt de les uit?** Speel op slide 3 maar één ronde en zet **Toon hoe de computer zoekt** halverwege aan. Is dat niet genoeg, laat dan opdracht 1b vallen. Sla slide 9, 10 en 12, controle 3 en 5 en het exit-ticket nooit over: D1.16 en D1.18 rekenen erop.
 
 ## Voorkennis activeren
 
@@ -112,7 +112,8 @@ Vanaf klik 5 zegt de klas mee. Wijs daarna op `teken == "a"`: "Zonder aanhalings
 1. Vraag: "Bij een lijst mocht dit. Wat print dit programma?" De meesten zeggen baas.
 2. Klik. "Een TypeError op regel 2. Item assignment: een toekenning aan één vakje. Dat kan niet bij een tekst."
 3. "`naam = "Noor"` mag wel. Dan krijgt het vakje een heel nieuwe tekst. Eén teken vervangen kan niet."
-4. "Hoe maak je dan baas van kaas? Je bouwt een nieuwe tekst."
+4. Wisbordje: "Bij `naam = "Sam"`: mag `naam[0] = "K"`? (Nee, TypeError.) En mag `naam = "Kam"`? (Ja, dan krijgt `naam` een nieuwe tekst.)"
+5. "Hoe maak je dan baas van kaas? Je bouwt een nieuwe tekst."
 
 **Slide 10, 4 minuten.** Zo maakt galgje de streepjes. Je vaste vragen: "Is dat de geraden letter?" en "Wat plak ik erachter?"
 
@@ -141,50 +142,54 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | `len("Noor Bakker")` | B (11) | 1 | Schrijf de naam in vakjes op het bord |
-| 2 | 11 | `nieuw = nieuw + teken + "!"` over `"hoi"` | A (h!o!i!) | 2 | Spoortabel op het bord: `teken` en `nieuw` |
-| 3 | 13 | `naam.upper()` op een eigen regel, dan `print(naam)` | B (Sam) | 3 | Terug naar slide 12, rij 3 |
-| 4 | 14 | Werkblad 1c: de uitvoer | `_pp__` | 2 | Doe 1c samen op het bord |
+| 2 | 10 | Is `" "` een lege tekst, ja of nee? | Nee | 2 | Zet `" "` (1 vakje) naast `""` (0 vakjes) op het bord |
+| 3 | 11 | `nieuw = nieuw + teken + "!"` over `"hoi"` | A (h!o!i!) | 2 | Spoortabel op het bord: `teken` en `nieuw` |
+| 4 | 12 | Is `len(naam)` een methode, ja of nee? | Nee | 3 | Zet `len(naam)` naast `naam.lower()` en `scores.append(12)` |
+| 5 | 13 | `naam.upper()` op een eigen regel, dan `print(naam)` | B (Sam) | 3 | Terug naar slide 12, rij 3 |
+| 6 | 14 | Werkblad 1c: de uitvoer | `_pp__` | 2 | Doe 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (10): de spatie niet meegeteld. C (2): woorden geteld. D (12): te ver geteld.
-- Moment 2, B (hoi!): het uitroepteken maar één keer geplakt. C (i!): `nieuw` begint elke ronde opnieuw. D (!!!): het teken vergeten.
-- Moment 3, A (SAM): de methode verandert de tekst zelf, zoals `append` een lijst. C (sam): dezelfde fout. D (TypeError): "veranderen mag niet" te ver doorgetrokken.
-- Moment 4, `_p___`: gestopt na de eerste treffer. `pp`: de `else` vergeten. `appel`: denkt dat het woord zelf geprint wordt.
+- Moment 2, Ja: de leerling ziet een spatie niet als teken. `" "` heeft lengte 1; alleen `""` is een lege tekst.
+- Moment 3, B (hoi!): het uitroepteken maar één keer geplakt. C (i!): `nieuw` begint elke ronde opnieuw. D (!!!): het teken vergeten.
+- Moment 4, Ja: de leerling ziet het verschil niet tussen een functie en een methode met een punt achter een waarde.
+- Moment 5, A (SAM): de methode verandert de tekst zelf, zoals `append` een lijst. C (sam): dezelfde fout. D (TypeError): "veranderen mag niet" te ver doorgetrokken.
+- Moment 6, `_p___`: gestopt na de eerste treffer. `pp`: de `else` vergeten. `appel`: denkt dat het woord zelf geprint wordt.
 
 **Slide 14, 5 minuten: werkblad opdracht 1.**
 
 - 1a vul jij op het bord in; de klas zegt voor.
-- 1b in tweetallen. Het teken komt nu vóór wat er al was.
-- 1c alleen. Daarna moment 4 op het wisbordje.
+- 1b in tweetallen. Het teken komt nu vóór wat er al was. Help met een vraag ("Wat staat er eerst rechts van de `=`?"), niet met het antwoord.
+- 1c alleen. Daarna moment 6 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 15, 9 minuten.** Begin pas als moment 4 goed ging. Anders doe je 1c samen op het bord, maakt iedereen opdracht 2 en wordt opdracht 3 huiswerk.
+**Slide 15, 9 minuten.** Begin pas als moment 6 goed ging. Anders doe je 1c samen op het bord, maakt iedereen opdracht 2 en wordt opdracht 3 huiswerk.
 
 De slide zegt het al: havo maakt opdracht 2 en 3a, vwo opdracht 3 en daarna 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 1 | Spoortabellen: een nieuwe tekst opbouwen | samen | samen |
-| 2 | Index, `len`, de spatie, een `IndexError` (op papier) | in de les | overslaan |
-| 3a | Tellen hoe vaak een letter voorkomt | in de les | in de les |
-| 3b | Spaties vervangen door `_` | huiswerk | in de les |
-| 3c | Het tellen verbeteren met `.lower()` | huiswerk | in de les |
-| 4a en 4b | De cijfers van een getal optellen | huiswerk | in de les of huiswerk |
-| 4c | Palindroom | overslaan | huiswerk |
-| 5 | Een stuk uit een tekst: `woord[0:3]` | overslaan | huiswerk |
-| 6 | Geheimtaal | huiswerk | huiswerk |
-| 7 | Het hele spel galgje | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | Spoortabellen: een nieuwe tekst opbouwen | samen | samen |
+| 2 | vastzetting | Index, `len`, de spatie, een `IndexError` (op papier) | in de les | overslaan |
+| 3a | vastzetting | Telprogramma uitvoeren en aanpassen voor een gekozen letter | in de les | in de les |
+| 3b | vastzetting | Het telprogramma aanpassen met `.lower()` | huiswerk | in de les |
+| 3c | verdieping | Spaties vervangen door `_` | huiswerk | in de les |
+| 4a en 4b | verdieping | De cijfers van een getal optellen | huiswerk | in de les of huiswerk |
+| 4c | verdieping | Palindroom | overslaan | huiswerk |
+| 5 | verdieping | Een stuk uit een tekst: `woord[0:3]` | overslaan | huiswerk |
+| 6 | verdieping | Geheimtaal | huiswerk | huiswerk |
+| 7 | synthese | Het hele spel galgje | extra | extra |
 
-Het huiswerk kost ongeveer 30 minuten op de computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2.
+Het huiswerk kost ongeveer 30 minuten op de computer. Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2.
 
-Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3a) of "Wat is je volgende stap?" (3b en 4). Wat je vaak ziet:
+Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3a) of "Wat is je volgende stap?" (3b, 3c en 4). Wat je vaak ziet:
 
 - De lege tekst staat in de lus: dan blijft alleen het laatste teken over.
 - `teken == a` zonder aanhalingstekens: een `NameError`.
-- Bij 3b een teken vervangen met `naam[3] = "_"`. Vraag: "Welke melding kreeg je? Wat zei slide 9?"
-- Bij 3c `zin.lower()` op een eigen regel. Vraag: "Waar is de nieuwe tekst gebleven?"
+- Bij 3b `zin.lower()` op een eigen regel. Vraag: "Waar is de nieuwe tekst gebleven?"
+- Bij 3c een teken vervangen met `naam[3] = "_"`. Vraag: "Welke melding kreeg je? Wat zei slide 9?"
 
 ## Afsluiting (exit-ticket)
 
@@ -218,18 +223,18 @@ Na de les: vraag 1 goed … %. Vraag 2: `ppeenn` … %, `pen` … %, `nn` … %,
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | Een spatie telt niet mee | Moment 1, A | Teken op slide 6 de spatie als eigen vakje | Schrijf de tekst in vakjes | hypothese |
-| Een tekst verander je zoals een lijst | Voorspelt baas op slide 9; `naam[i] = "_"` bij 3b | Laat slide 9 eerst voorspellen | Slide 9: de `TypeError` | hypothese |
+| Een tekst verander je zoals een lijst | Voorspelt baas op slide 9; `naam[i] = "_"` bij 3c | Laat slide 9 eerst voorspellen | Slide 9: de `TypeError` | hypothese |
 | Een variabele met tekst krijgt nooit een nieuwe waarde | Durft `beeld = beeld + teken` niet te schrijven | Zeg op slide 9 het verschil tussen nieuwe tekst en teken vervangen | Het vakje krijgt een nieuwe tekst | hypothese |
-| De lege tekst hoort in de lus | Alleen het laatste teken; moment 2, C | Noem de lege tekst de 0 van een totaal | Slide 10, klik 3: één keer, vóór de lus | hypothese |
-| Een methode verandert de tekst zelf | Moment 3, A; `zin.lower()` los bij 3c | Laat slide 12 rij 3 voorspellen | Bewaar de nieuwe tekst | hypothese |
+| De lege tekst hoort in de lus | Alleen het laatste teken; moment 3, C | Noem de lege tekst de 0 van een totaal | Slide 10, klik 3: één keer, vóór de lus | hypothese |
+| Een methode verandert de tekst zelf | Moment 5, A; `zin.lower()` los bij 3b | Laat slide 12 rij 3 voorspellen | Bewaar de nieuwe tekst | hypothese |
 | `teken == a` vergelijkt met de letter a | `NameError` | Wijs op slide 8 de aanhalingstekens aan | Zonder aanhalingstekens is `a` een variabele | hypothese |
 | Het teken `"2"` is het getal 2 | `TypeError` of `2025` bij 4a | Vraag bij 4a naar het type van een teken | `int(teken)` maakt er een getal van | hypothese |
 | De computer weet meteen waar een letter staat | Voorspelt 3 bij galgje | Laat eerst voorspellen op slide 3 | **Toon hoe de computer zoekt** | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
-- Slide 3 (`Galgje`) is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De woorden zijn banaan, sleutel, programma en kikker; wie de slide verlaat, begint weer bij banaan.
+- Slide 3 (het spel galgje) is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De woorden zijn banaan, sleutel, programma en kikker; wie de slide verlaat, begint weer bij banaan.
 - De foutmeldingen in deze les zijn in elke versie van Python 3 gelijk. Vanaf 3.11 staat er een extra regel met `~` en `^` onder het stuk code waar het misging.

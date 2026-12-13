@@ -165,7 +165,7 @@ Rondreis: (gulzig min beste) : beste × 100. Rugzak: gulzig : beste × 100.
 
 <!--
 UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: de kwaliteit meet je op meer dan één kaart. De formule kennen ze uit G1.5; ik haal hem alleen op.
-Ik laat een voorbeeld uitrekenen: kaart B: 10 meer dan de beste, 10 gedeeld door 50 is 20%. Ik zeg: "Procent langer: het verschil gedeeld door de beste, nooit door de lange."
+Ik doe kaart B samen op het wisbordje en help met een vraag ("Wat is het verschil, en waardoor deel je?"): 10 meer dan de beste, 10 gedeeld door 50 is 20%. Ik zeg: "Procent langer: het verschil gedeeld door de beste, nooit door de lange."
 Spoor B (rugzak): daar is groter beter. Gulzig 55, beste 58: 55 : 58 × 100 is 95% van het beste. Ik zeg: "Rondreis wil laag, rugzak wil hoog: bij de rondreis kijk je naar procent langer, bij de rugzak naar procent van het beste."
 Dit zijn mijn eigen voorbeeldgetallen, niet die van het bestand. De leerlingen rekenen straks hun eigen kaarten uit.
 -->

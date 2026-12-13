@@ -81,12 +81,12 @@ Zeg de hele les "keten" voor `if`, `elif` en `else` samen, "blok" voor de ingesp
 
 Stelt een leerling voor de tweede vraag strenger te maken ("12 of ouder en jonger dan 18"), schrijf dat dan op het bord. Op slide 10 kom je erop terug: dat is `and`.
 
-**Slide 9, 3 minuten.** De eerste twee vragen zijn omgewisseld. Laat eerst op het wisbordje schrijven wat een kind van 8 betaalt (moment 2), klik dan. Vervolgvraag: "Voor welke leeftijd komt de munt in het bakje van 5 euro?" Voor geen enkele. Vuistregel: "Zet de strengste vraag bovenaan."
+**Slide 9, 3 minuten.** De eerste twee vragen zijn omgewisseld. Laat eerst op het wisbordje schrijven wat een kind van 8 betaalt (moment 2), klik dan. Vervolgvraag: "Voor welke leeftijd komt de munt in het bakje van 5 euro?" Voor geen enkele. Vuistregel: "Zet de strengste vraag bovenaan." Pas hem meteen toe op het wisbordje: "Als `cijfer >= 5.5` boven `cijfer >= 8` staat, wat print `9` dan?" (`voldoende`, dus `>= 8` moet bovenaan).
 
 **Slides 10 en 11, 6 minuten.** Elke slide heeft vier rijen, één per bezoeker of klant.
 
 1. Slide 10: "Je mag naar binnen als je 16 of ouder bent en een kaartje hebt." Per rij schrijft iedereen ja of nee, dan klik je (moment 3).
-2. Vraag na rij 4: "Wanneer is het antwoord ja?" Alleen als allebei ja zijn. Klik 5: dat heet `and`.
+2. Vraag na rij 4: "Wanneer is het antwoord ja?" Alleen als allebei ja zijn. Klik 5: dat heet `and`. Pas het meteen toe op het wisbordje: "Een leerling is 16 en heeft geen kaartje: `True` of `False`?" (`False`).
 3. Slide 11: "Je krijgt korting met een schoolpas of met een kortingsbon." Rij 1 is de belangrijkste: wie allebei heeft, krijgt ook korting (moment 4).
 4. Vraag na rij 4: "Wanneer is het antwoord nee?" Alleen als allebei nee zijn. Klik 5: dat heet `or`.
 
@@ -124,7 +124,7 @@ Vanaf klik 5 zegt de klas de twee vragen mee, en voor de laatste klik van elke m
 | 3 | "Eerst links: 17 is groter dan of gelijk aan 16, True. Dan rechts: is 'nee' gelijk aan 'ja'? False. True and False is False." |
 | 4 | "De hele voorwaarde is False, dus het blok onder else draait: 'Helaas.'" |
 
-Schrijf bij klik 3 `True and False` op het bord en daaronder `False`. Zeg erbij: "Ik schrijf niet `leeftijd >= 16 and "ja"`. Links en rechts van and staat een hele vergelijking."
+Schrijf bij klik 3 `True and False` op het bord en daaronder `False`. Zeg erbij: "Ik schrijf niet `leeftijd >= 16 and "ja"`. Links en rechts van and staat een hele vergelijking." Sluit af met moment 5 op het wisbordje: "Is `leeftijd >= 16 and "ja"` een goede voorwaarde, ja of nee?" (nee).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -136,8 +136,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 9 | Vragen omgewisseld: wat betaalt een kind van 8? | 8 euro | 1 | Klik 1 tot 3 opnieuw: welke vraag wordt nooit gesteld? |
 | 3 | 10 | Vier bezoekers: mag hij naar binnen? | ja, nee, nee, nee | 2 | Lees de regel voor met nadruk op "en" |
 | 4 | 11 | Vier klanten: krijgt hij korting? | ja, ja, ja, nee | 2 | Beide tabellen naast elkaar op het bord |
-| 5 | 13 | In `x` zit 7. Welke voorwaarde is True? | B (`x > 5 or x > 10`) | 2 | Schrijf onder elke vergelijking van A en B True of False |
-| 6 | 14 | Opdracht 1d bij zaterdag en 19 | `gesloten` | 2 | 1d samen op het bord |
+| 5 | 12 | Is `leeftijd >= 16 and "ja"` een goede voorwaarde, ja of nee? | Nee | 3 | Zet `kaartje == "ja"` eronder: links en rechts moet een hele vergelijking staan |
+| 6 | 13 | In `x` zit 7. Welke voorwaarde is True? | B (`x > 5 or x > 10`) | 2 | Schrijf onder elke vergelijking van A en B True of False |
+| 7 | 14 | Opdracht 1d bij zaterdag en 19 | `gesloten` | 2 | 1d samen op het bord |
 
 Wat een fout antwoord betekent:
 
@@ -145,18 +146,19 @@ Wat een fout antwoord betekent:
 - Moment 2, 5 euro: de leerling zoekt de vraag die het best past. Python neemt de eerste die True is.
 - Moment 3, ja bij rij 2 of 3: "en" gelezen als "of".
 - Moment 4, nee bij rij 1: "of" gelezen als "het een of het ander, niet allebei".
-- Moment 5, A: alleen links gekeken. C: alleen rechts gekeken. D: de tekens omgedraaid gelezen.
-- Moment 6, `open`: `or` gelezen als `and`.
+- Moment 5, ja: de leerling denkt dat een losse waarde genoeg is rechts van `and` of `or`. Aan beide kanten moet een hele vergelijking staan.
+- Moment 6, A: alleen links gekeken. C: alleen rechts gekeken. D: de tekens omgedraaid gelezen.
+- Moment 7, `open`: `or` gelezen als `and`.
 
 **Slide 14, 5 minuten: werkblad opdracht 1.** Per vraag schrijft de leerling True, False of "niet gesteld".
 
 1. Rij a (invoer 20) vul jij op het bord in; de klas zegt voor: False, False, True, stoppen. Uitvoer: `lekker`.
-2. Rij b en c (5 en 25) in tweetallen. Bij 5 is de derde vraag niet gesteld; bij 25 zijn alle drie False.
-3. 1d alleen, eerst de rij met zaterdag en 19. Daarna de uitvoer op het wisbordje (moment 6). De andere twee rijen komen bij het zelfstandig werken.
+2. Rij b en c (5 en 25) in tweetallen. Bij 5 is de derde vraag niet gesteld; bij 25 zijn alle drie False. Vraag bij wie twijfelt: "Welke vraag was al True?"
+3. 1d alleen, eerst de rij met zaterdag en 19. Daarna de uitvoer op het wisbordje (moment 7). De andere twee rijen komen bij het zelfstandig werken.
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je 1d klassikaal en maakt iedereen alleen opdracht 3a en 3b.
+**Slide 15, 10 minuten.** Begin pas als moment 6 en 7 goed gingen. Anders doe je 1d klassikaal en maakt iedereen alleen opdracht 3a en 3b.
 
 De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedereen vult eerst de laatste twee rijen van 1d in. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 4 en daarna 6. Opdracht 3 en 4a zijn op de computer.
 
@@ -172,7 +174,7 @@ De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedere
 
 Huiswerk: havo maakt 3c, 3d, 4 en 5 (ongeveer 25 minuten), vwo 4, 6 en 7 (ongeveer 30 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier. Zet bij het begin van D1.7 de antwoorden van opdracht 5 op het bord; de leerlingen kijken zelf na.
 
-Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 5 of 6 fout had, begint met jou aan 3a. Vraag "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Veel gezien:
+Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 of 7 fout had, begint met jou aan 3a. Vraag "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Veel gezien:
 
 - `elif` of `else` laten inspringen;
 - een voorwaarde achter `else` zetten, of `else if` typen;
@@ -213,15 +215,15 @@ Na de les: vraag 1 `goud` … %, `zilver` of beide … %. Vraag 2 goed … %, an
 | Python kiest de vraag die het best past | 5 euro bij moment 2 | Zeg vaak "de eerste True" | Slide 9: de rest wordt niet gesteld | hypothese |
 | `else` draait altijd aan het eind | D bij moment 1 | Slide 7, munt 8: het else-blok doet niet mee | Slide 7, munt 8 | hypothese |
 | "of" betekent: niet allebei | Nee bij rij 1 van moment 4 | Laat rij 1 van slide 11 eerst voorspellen | Slide 11: allebei telt ook | hypothese |
-| Bij `and` is één True genoeg | Ja bij rij 2 of 3 van moment 3; A bij moment 5 | Lees de regel voor met nadruk op "en" | Slide 10: één nee houdt je buiten | hypothese |
-| Je hoeft de variabele maar één keer te noemen | `dag == "zaterdag" or "zondag"` | Zeg op slide 12: links en rechts een hele vergelijking | Opdracht 4b | hypothese |
+| Bij `and` is één True genoeg | Ja bij rij 2 of 3 van moment 3; A bij moment 6 | Lees de regel voor met nadruk op "en" | Slide 10: één nee houdt je buiten | hypothese |
+| Je hoeft de variabele maar één keer te noemen | Ja bij moment 5; `dag == "zaterdag" or "zondag"` | Zeg op slide 12: links en rechts een hele vergelijking | Opdracht 4b | hypothese |
 | Achter `else` hoort een voorwaarde | `else leeftijd >= 18:` | Zeg op slide 7: `else` heeft geen eigen vraag | `else` is alles wat overblijft | hypothese |
 | Na `elif` moet je de vorige vraag herhalen | `elif leeftijd >= 12 and leeftijd < 18:` | Slide 7, klik 7 | Niet fout, wel dubbel | hypothese |
 | `else if` werkt ook | Een SyntaxError | Laat `elif` als één woord typen bij 3a | In Python is het één woord | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer voor opdracht 3, 4 en 6.
 - Wie `else if` typt of een voorwaarde achter `else` zet, krijgt in Python 3.10 en nieuwer `SyntaxError: expected ':'`, in oudere versies `SyntaxError: invalid syntax`.

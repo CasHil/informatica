@@ -204,7 +204,7 @@ Na de les: vraag 1 niet zeker … %, vraag 2 drie goede soorten … %, vraag 3 g
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6 (thuis) en [`munten.py`](munten.py) voor opdracht 5f (vwo, extra), klaargezet in de digitale leeromgeving.
 - Slide 4 is interactief: bedien hem in het venster dat de klas ziet. Ga je van de slide af, dan zijn de tests gewist. Getallen van 1 tot en met 99, hoogstens 8 per lijst.

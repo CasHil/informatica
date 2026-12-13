@@ -98,7 +98,7 @@ nummers = [
 ]
 ```
 
-**a.** (T1)
+**a.** (T1) Eerst print de lus alleen de vier titels (`Zomerregen`, `Nachtbus`, `Stil water`, `Op de fiets`). Na het aanpassen:
 
 ```python
 for nummer in nummers:

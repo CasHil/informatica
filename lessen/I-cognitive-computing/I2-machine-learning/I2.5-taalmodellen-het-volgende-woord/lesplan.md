@@ -77,7 +77,7 @@ Vraag daarna mondeling:
 3. Slide 5, 1 minuut: vergelijk met de telling (kat 4, bank 3, hond 3, mat 3, vis 1; samen 14). Vraag: "Is dit een regel of een telling?"
 4. Slide 6, 1 minuut: nu pas de naam taalmodel. "De tabel is het model, de negen zinnen zijn de trainingsdata, het tellen is het trainen."
 
-**Slide 12, 3 minuten.** "Het idee is hetzelfde: voorspel het volgende stukje tekst. Maar de tabel is een neuraal netwerk geworden, dat veel woorden tegelijk leest." De knoppen worden getraind, niet geteld. Vraag: "Wat is hier trainen, en wat testen?"
+**Slide 12, 3 minuten.** "Het idee is hetzelfde: voorspel het volgende stukje tekst. Maar de tabel is een neuraal netwerk geworden, dat veel woorden tegelijk leest." De knoppen worden getraind, niet geteld. Vraag: "Wat is hier trainen, en wat testen?" Stel daarna moment 3 op het wisbordje: "Hoort het antwoord dat een chatbot jou geeft bij zijn trainingsdata, ja of nee?" (Nee: dat bouwt het model zelf.)
 
 **Slide 14, 1 minuut.** "Een taalmodel is goed in wat past. Wat het zegt, controleer je zelf."
 
@@ -99,7 +99,7 @@ Vraag daarna mondeling:
 
 Sluit af met: "Zo werkt een taalmodel: kijk wat er op het laatste woord volgde, kies een woord, en herhaal."
 
-**Slide 11, 3 minuten.** Loop de functie regel voor regel na met `wat_volgt(woorden, "de")` en zeg de waarden hardop: "De teller is leeg. Het eerste woord is 'de', dus ik pak het woord erna: 'kat'. Kat staat nog niet in de teller, dus die wordt 0 en dan 1." Vraag bij elke klik: "Welke stap van de tabel is dit?" Haakt iemand af, ga dan terug naar slide 5 en doe de teller op het bord na.
+**Slide 11, 3 minuten.** Loop de functie regel voor regel na met `wat_volgt(woorden, "de")` en zeg de waarden hardop: "De teller is leeg. Het eerste woord is 'de', dus ik pak het woord erna: 'kat'. Kat staat nog niet in de teller, dus die wordt 0 en dan 1." Vraag bij elke klik: "Welke stap van de tabel is dit?" Haakt iemand af, ga dan terug naar slide 5 en doe de teller op het bord na. Vraag daarna klassikaal naar een nieuw woord: "Wat geeft `wat_volgt(woorden, 'op')` terug?" (`{'de': 6}`.)
 
 ## Begeleide inoefening en controle van begrip
 
@@ -109,25 +109,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Hoe groot is de kans op "mat" na "de"? | C (3 van 14) | 1 | Slide 5: een leerling leest de balk van "mat" voor |
 | 2 | 10 | Je kiest steeds het vaakste woord, vanaf "de". Wat gebeurt er? | A (de zin herhaalt zich) | 2 | Schrijf samen uit: de kat zit op de kat zit op de |
-| 3 | 13 | Waarom schrijft een model soms onzin? | B (het voorspelt wat past, niet wat waar is) | 3 | Slide 9: "Waar controleerde het model of iets waar was?" |
-| 4 | 15 | Wat volgt er op "eet", en met welke kans? | het 2 van 3, de 1 van 3 | 1 | Doe opdracht 1b samen |
+| 3 | 12 | Hoort een nieuw antwoord van een chatbot bij zijn trainingsdata, ja of nee? | Nee | 3 | Slide 6: trainingsdata zijn de teksten vóór het gebruiken, niet de uitvoer |
+| 4 | 13 | Waarom schrijft een model soms onzin? | B (het voorspelt wat past, niet wat waar is) | 3 | Slide 9: "Waar controleerde het model of iets waar was?" |
+| 5 | 15 | Wat volgt er op "eet", en met welke kans? | het 2 van 3, de 1 van 3 | 1 | Doe opdracht 1b samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (2 van 14): "mat" verkeerd geteld. B (3 van 9): gedeeld door het aantal zinnen. D (1 van 5): gedeeld door het aantal verschillende woorden.
 - Moment 2, B: de leerling denkt dat het model een eind kiest. C of D: de leerling denkt dat het model iets nieuws verzint; zonder toeval komt steeds dezelfde zin.
-- Moment 3, A: dat is een zoekmachine. C: het model heeft geen bedoeling. D: de telling klopt, maar meet wat past.
-- Moment 4, "het 2 van 4": een andere zin meegeteld. "het 1 van 3": maar één van de twee zinnen gezien.
+- Moment 3, Ja: de leerling haalt trainingsdata (de teksten waarvan het model leerde) en uitvoer (de nieuw gebouwde zin) door elkaar.
+- Moment 4, A: dat is een zoekmachine. C: het model heeft geen bedoeling. D: de telling klopt, maar meet wat past.
+- Moment 5, "het 2 van 4": een andere zin meegeteld. "het 1 van 3": maar één van de twee zinnen gezien.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
 1. "Het" doe jij voor (brood 2, kind 2: kans 2 van 4); het staat ook in het kader op het werkblad.
-2. Opdracht 1a, "eet", samen. Daarna moment 4.
+2. Opdracht 1a, "eet", doe je samen met de klas op wisbordjes. Help met een vraag ("In welke zinnen staat 'eet', en welk woord staat er direct achter?"), niet met het antwoord. Daarna moment 5.
 3. Opdracht 1b, "slaapt" en "kind", alleen.
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 1b klassikaal.
+**Slide 16, 9 minuten.** Begin pas als moment 4 en 5 goed gingen; doe anders eerst opdracht 1b klassikaal.
 
 De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 4 is huiswerk (computer nodig, ongeveer 15 minuten); wat verder niet af is, ook.
 
@@ -140,7 +142,7 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eer
 | 5 | verdieping | Twee woorden als context | extra | in de les of huiswerk |
 | 6 | synthese | Stellingen over chatbots | extra | huiswerk |
 
-Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Vraag tijdens het rondlopen "Hoe controleer je dat de kansen kloppen?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
+Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1b. Vraag tijdens het rondlopen "Hoe controleer je dat de kansen kloppen?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
@@ -172,7 +174,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "voorspelt" of "past
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een taalmodel zoekt het antwoord op | Moment 3, A | Zeg op slide 6 dat de tabel een telling is, geen archief | Slide 9: het model bouwt een zin die nergens stond | hypothese |
+| Een taalmodel zoekt het antwoord op | Moment 4, A | Zeg op slide 6 dat de tabel een telling is, geen archief | Slide 9: het model bouwt een zin die nergens stond | hypothese |
 | Een taalmodel weet wat het zegt | "Het snapt mijn vraag" | Zeg op slide 9 dat het model alleen het laatste woord ziet | Slide 9, klik 4: na "op de" is de tabel weer dezelfde | hypothese |
 | Een taalmodel liegt | "liegt" in exit-vraag 3 | Zeg "voorspellen", niet "liegen" | Liegen vraagt een bedoeling; het model voorspelt wat past | hypothese |
 | Een model kiest altijd het waarschijnlijkste woord | Moment 2, B, C of D | Laat op slide 10 eerst voorspellen | Slide 10: dan komt steeds dezelfde zin | hypothese |
@@ -181,11 +183,11 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "voorspelt" of "past
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 4 (huiswerk).
-- Slide 5 en 9 tonen de telling met de component `Volgwoord`; het beeld hangt alleen af van het kliknummer.
-- Bronnen (feiten over taalmodellen veranderen snel; deze lijst is uit eigen kennis opgesteld, zonder de bronnen te openen):
+- Slide 5 en 9 bouwen de telling en het kiezen van de woorden stap voor stap op.
+- Bronnen (feiten over taalmodellen veranderen snel):
   - Claude Shannon, "A Mathematical Theory of Communication" (1948): bouwde Engelse tekst door woordparen te tellen. Nakijken: de bladzijde en het voorbeeld.
   - Vaswani en anderen, "Attention Is All You Need" (2017): de transformer, de bouw van de meeste taalmodellen sinds ongeveer 2018.
   - Brown en anderen, "Language Models are Few-Shot Learners" (2020): GPT-3 met 175 miljard gewichten, getraind op ongeveer 300 miljard tokens. Nakijken: de getallen in het artikel, en wat je in 2026 over nieuwere modellen kunt zeggen.

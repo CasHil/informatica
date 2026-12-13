@@ -19,7 +19,7 @@
 Aan het eind van de les kan de leerling:
 
 1. de slechtste reactietijd van een lus met een sleep **uitrekenen** (ronde plus de tijd van de actuator) en zeggen of die een deadline haalt (toepassen). Je laat het zien met de sommen bij opdracht 1d en 2 en exit-ticket vraag 1.
-2. bij een deadline de grootste sleep **berekenen** die de deadline zeker haalt (toepassen). Je laat het zien bij moment 2 en 4 en exit-ticket vraag 2.
+2. bij een deadline de grootste sleep **berekenen** die de deadline zeker haalt (toepassen). Je laat het zien bij moment 2 en 5 en exit-ticket vraag 2.
 3. met `running_time()` een regel **schrijven** die iets op vaste tijden laat gebeuren zonder de lus stil te zetten (toepassen). Je laat het zien bij exit-ticket vraag 3.
 
 De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat een lange sleep blind maakt.
@@ -34,9 +34,9 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat een lange sleep b
 | 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg: de deadline | 7 | Moment 1 | Schrijft op |
 | 0:16 | Voordoen: de grootste sleep | 8 | Denkt hardop bij het budget | Rekent mee |
-| 0:21 | Controle van begrip | 9 | Moment 2 | Schrijft op |
+| 0:21 | Controle van begrip | 9 | Moment 2 en 3 | Schrijft op |
 | 0:23 | Uitleg: blind tijdens een sleep | 10 | Laat voorspellen, klikt door | Voorspelt, kijkt |
-| 0:26 | Uitleg: de klok | 11 | Loopt de code langs, moment 3 | Schrijft op |
+| 0:26 | Uitleg: de klok | 11 | Loopt de code langs, moment 4 | Schrijft op |
 | 0:28 | Begeleide inoefening | 12 | Liftdeur samen, robotarm alleen | Werkblad opdracht 1 |
 | 0:34 | Zelfstandig werken | 13 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 14 en 15 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -111,25 +111,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Auto op 4000 ms, boom open op 8000 ms. Reactietijd? | C (4000 ms) | 1 | Tijdlijn op het bord: de afstand tussen twee streepjes |
 | 2 | 9 | Boom 2000 ms, deadline 4500 ms. Grootste sleep? | A (2500 ms) | 2 | Slide 8, klik 2, en dit voorbeeld samen |
-| 3 | 11 | Meet elke 100 ms, meldt elke 5 s. Hoe vaak meet hij ertussen? | D (50) | 3 | Op het bord: 10 rondes per seconde, 5 seconden |
-| 4 | 12 | Liftdeur: deadline 600 ms, motor 150 ms. Grootste sleep? | B (450 ms) | 1, 2 | Nog een voorbeeld op het bord |
+| 3 | 9 | Mondeling: de motor van de boom heeft 2000 ms nodig. Hoort die 2000 ms bij de ronde, ja of nee? | Nee | 1 | "Een ronde is alleen één keer door de lus (sleep plus rekentijd); de actuator komt daar nog bovenop" |
+| 4 | 11 | Meet elke 100 ms, meldt elke 5 s. Hoe vaak meet hij ertussen? | D (50) | 3 | Op het bord: 10 rondes per seconde, 5 seconden |
+| 5 | 12 | Liftdeur: deadline 600 ms, motor 150 ms. Grootste sleep? | B (450 ms) | 1, 2 | Nog een voorbeeld op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: de leerling noemt de deadline. B: hij leest de eindtijd af zonder de begintijd eraf te halen.
 - Moment 2, B: de tijd van de boom als sleep. C: het vorige voorbeeld (3500 − 2000) overgenomen. D: de boom vergeten.
-- Moment 3, C: niet gedeeld. A: seconden geteld in plaats van rondes.
-- Moment 4, A: de motortijd als sleep. C: de motor vergeten. D: opgeteld in plaats van afgetrokken.
+- Moment 3, Ja: de leerling telt de actuatortijd mee bij de ronde. Wijs op het bord: reactietijd = ronde + actuator.
+- Moment 4, C: niet gedeeld. A: seconden geteld in plaats van rondes.
+- Moment 5, A: de motortijd als sleep. C: de motor vergeten. D: opgeteld in plaats van afgetrokken.
 
 **Slide 12, 6 minuten: werkblad opdracht 1.**
 
 1. Jij deed de slagboom al op slide 8.
-2. Wij doen de liftdeur: de klas zegt de stappen, jij schrijft op het bord "deadline min actuator is de grootste sleep". Daarna moment 4 en opdracht 1a en 1b.
+2. Wij doen de liftdeur: de klas zegt de stappen, jij schrijft op het bord "deadline min actuator is de grootste sleep". Vraag bij aarzeling: "Welke tijd gaat er altijd eerst vanaf?" Daarna moment 5 en opdracht 1a en 1b.
 3. Jij doet: opdracht 1c en 1d (de robotarm) alleen, 2 minuten. Antwoord: 200 ms.
 
 ## Zelfstandig werken
 
-**Slide 13, 12 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe je opdracht 1c en 1d eerst samen en werkt de klas 8 minuten aan opdracht 2 en 3a.
+**Slide 13, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je opdracht 1c en 1d eerst samen en werkt de klas 8 minuten aan opdracht 2 en 3a.
 
 Havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm.
 
@@ -179,18 +181,17 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 | --- | --- | --- | --- | --- |
 | Een snelle processor lost het op | "Dan zet ik de sleep op nul" | Het spel van slide 3 vóór de getallen | Slide 8: de boom heeft altijd 2000 ms nodig | hypothese |
 | Als de run goed ging, voldoet het | "Bij mij was het 2700, dus goed" | Zeg op slide 8 dat je met het slechtste geval rekent | Slide 8, klik 4; opdracht 3b | hypothese |
-| De sleep is de reactietijd | Moment 4, A | Laat "ronde + actuator" op het bord staan | De actuator heeft ook tijd nodig | hypothese |
+| De sleep is de reactietijd | Moment 5, A | Laat "ronde + actuator" op het bord staan | De actuator heeft ook tijd nodig | hypothese |
 | `sleep` is onschuldig: het programma wacht gewoon | `sleep(5000)` in een bewakingslus | Laat slide 10 eerst voorspellen | Slide 10: de lus is 5 s blind | hypothese |
 | Met `==` kijk je of de klok op 5000 staat | `if running_time() == 5000` | Lees `>=` voor als "5000 of meer" | Een ronde kan er overheen springen | hypothese |
 | Een korte gebeurtenis zie je altijd | Opdracht 6a | Ronde 1 van het spel: de kaart was al weg | Opdracht 6: `was_pressed` | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, een groene A4-kaart voor het spel, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer en een editor zoals Thonny, voor opdracht 3, 4d en 6. Zet `materiaal/sim_microbit.py` (gelijk aan dat van M1.1), `materiaal/scenarios.py` en `materiaal/slagboom_les.py` op een gedeelde plek. Zonder computers kan opdracht 3 klassikaal.
+- Computers met Python 3.11 of nieuwer en een editor zoals Thonny, voor opdracht 3, 4d en 6. Zet `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` en `slagboom_les.py` op een gedeelde plek. Zonder computers kan opdracht 3 klassikaal.
 - Met een echte micro:bit (hoeft niet): `slagboom_les.py` werkt zonder aanpassing. Een LED met voorschakelweerstand tussen pin1 en GND is de boom, een drukknop tussen 3V en pin0 de auto (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07).
 - Gebruikte micro:bit-functies: `sleep(ms)`, `running_time()` (ms sinds het opstarten), `read_digital()`, `write_digital()`, `is_pressed()` en `was_pressed()` (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/microbit.html, geraadpleegd 2026-12-07).
 - Voor wie verder wil: op een echte micro:bit wachten `display.show("ok")` en `display.scroll()` tot de tekst klaar is, tenzij je `wait=False` meegeeft. Ook dat houdt de lus op. De simulatie laat dat niet zien (bron: BBC micro:bit MicroPython docs, Display, https://microbit-micropython.readthedocs.io/en/v2-docs/display.html, geraadpleegd 2026-12-07).
 - Slide 4, 8 en 10 zijn klikgestuurd. Bedien ze in het venster dat de klas ziet. De tijden op slide 4 zijn dezelfde als die van `scenarios.py`.
-- Python 3.11 of nieuwer. De les toont geen foutmeldingen, dus oudere versies maken geen verschil.

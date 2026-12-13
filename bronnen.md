@@ -1,6 +1,6 @@
 # Bronnen buiten deze lessen
 
-Externe lesmaterialen die bij lessen uit `curriculum.md` passen. Elke les die hier staat, noemt het materiaal ook onder "Materiaal" in het lesplan. Het materiaal zelf staat niet in deze repository: haal het van de site en houd je aan de licentie (NC = niet-commercieel, SA = deel onder dezelfde licentie).
+Lesmaterialen van anderen die bij deze lessen passen. Elke les die hier staat, noemt het materiaal ook onder "Materiaal" in het lesplan. Haal het materiaal van de site van de makers en houd je aan de licentie (NC = niet-commercieel, SA = deel onder dezelfde licentie).
 
 ## Informatica Unplugged
 
@@ -30,7 +30,7 @@ Alle zeventien werkvormen hebben een les. Zeeslag, Sorteren met kaarten en Noodd
 
 [ieni.org](https://ieni.org/) is de site van Vakvereniging i&i, de vakvereniging voor informatica en digitale geletterdheid. Zelf heeft de site geen lessen. De pagina "Leermateriaal" verwijst naar [keuzethemas.nl](https://keuzethemas.nl/): één module per keuzethema van het examenprogramma 2019, met bronnen in [github.com/ieni/keuzethemas](https://github.com/ieni/keuzethemas) (die repository heeft geen LICENSE-bestand). Bekeken op 7 december 2026.
 
-Gebruik deze modules als achtergrond, extra oefenstof of eindopdracht bij het thema met dezelfde letter in `curriculum.md` (UX heet daar P).
+Gebruik deze modules als achtergrond, extra oefenstof of eindopdracht bij het keuzethema met dezelfde letter. Het thema dat hier UX heet, heet bij keuzethemas.nl P.
 
 | Thema | Module | Onderwerp | Niveau | Waar | Licentie |
 |---|---|---|---|---|---|

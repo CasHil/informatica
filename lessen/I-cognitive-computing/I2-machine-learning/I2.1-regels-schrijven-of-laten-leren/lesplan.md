@@ -71,6 +71,8 @@ Vraag daarna mondeling: "Welke vraag stelden we om te beoordelen of gedrag intel
 
 Helpende vragen: "En als spammers een nieuw woord kiezen?" en "Wie moet je regel dan aanpassen?"
 
+**Slide 8, 2 minuten.** Vraag links: "Wat hebben jullie net gedaan?" (een regel geschreven). Klik voor rechts. Pas het verschil daarna toe op een nieuw voorbeeld: "Een muziek-app beveelt nummers aan op basis van wat jij eerder luisterde. Regel of leren?" (Leren: het gebruikt eerdere voorbeelden.)
+
 **Slide 9, 4 minuten.** Zeg dat de score precies is wat de klas net zei: "Ik zie het vaak in spam." Laat bij elke klik voorspellen welke balken bewegen.
 
 **Slide 11, 2 minuten.** Loop de code regel voor regel na, met de waarden hardop. Bij "gratis prijs claim nu" met punt 1: "Regel 6: `scores.get("gratis", 0)` is 0, plus 1 is 1." Bij `beoordeel`: "Een onbekend woord geeft 0." Zeg in één zin dat `split()` een tekst in woorden knipt. Haakt iemand af, ga dan terug naar slide 9 en wijs aan wat `woord` is.
@@ -113,7 +115,7 @@ Wat een fout antwoord betekent:
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
 1. "Win" en "gratis" doe jij voor op het bord.
-2. "Kom" en "morgen" in tweetallen.
+2. "Kom" en "morgen" doe je samen met de klas op wisbordjes. Help met een vraag ("In welke berichten staat 'kom', en met welk punt?"), niet met het antwoord.
 3. "Koffie" alleen. Doe daarna samen 1b ("klik hier voor prijs", som 3).
 4. Klik voor moment 4 (opdracht 1c).
 
@@ -170,8 +172,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %.
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 5 (mag thuis).
-- De code `leer` en `beoordeel` is getest met Python 3 en geeft de getallen uit het deck: nu 3, klik 3, hier 3; de zes nieuwe berichten 6, −5, −1, 8, 2 en 3; "ik ben nu thuis" 2, en met twee gewone voorbeelden erbij −1.
+- De code `leer` en `beoordeel` is getest met Python 3 en geeft de getallen uit de dia's: nu 3, klik 3, hier 3; de zes nieuwe berichten 6, −5, −1, 8, 2 en 3; "ik ben nu thuis" 2, en met twee gewone voorbeelden erbij −1.
 - Dit is de eenvoudigste vorm van leren uit voorbeelden: tellen. Echte spamfilters rekenen met kansen (naïeve Bayes). Zeg dat als iemand ernaar vraagt.

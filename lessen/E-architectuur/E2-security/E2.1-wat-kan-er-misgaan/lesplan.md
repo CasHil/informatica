@@ -178,7 +178,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, laag fout … %, eigenschap f
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
 - Slide 5 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De gevallen gebruiken geen echte bedrijven, personen of gegevens.

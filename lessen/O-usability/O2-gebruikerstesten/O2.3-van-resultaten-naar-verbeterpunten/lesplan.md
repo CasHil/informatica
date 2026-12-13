@@ -9,7 +9,7 @@
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O2.2 Waarnemen en meten |
-| **Volgende les** | O3.1 Schetsen en prototypes (vwo: O2.4 komt later in het thema, zie curriculum.md) |
+| **Volgende les** | O3.1 Schetsen en prototypes (vwo: O2.4 Twee versies vergelijken komt later in het thema) |
 | **Voorkennis** | de ernstschaal 1 tot 4 met de drie vragen hoe vaak, hoe erg, te omzeilen (F1.3), een probleem in drie delen met een vuistregel (F1.1, F1.2), tester, taak, hardop denken, waarneming, bekend gebrek en "eerst op ernst, dan op het aantal testers" (P.10) |
 
 De twaalf notities van Leenbox zijn de opmerkingen van het telblad uit O2.2. O3.1 gaat verder met de verbeterpunten voor Leenbox uit opdracht 6 (de klok krijgt het woord "Verleng"; controle 5 van 5 binnen 20 seconden): verander die antwoorden niet zonder O3.1 mee te nemen. Opdracht 5 is de aanloop naar O2.4 (vwo). De leerlingen hebben geen computer nodig.
@@ -131,7 +131,7 @@ Wat een fout antwoord betekent:
 
 1. Ik doe: notitie 1 op het bord. "De knop Open ziet er uitgeschakeld uit. Ik maak rij P en zet een stip bij Fenna."
 2. Wij doen: notitie 2 en 3 samen, stippen bij Ravi en Joris.
-3. Jij doet: notitie 4 tot en met 10 alleen, 4 minuten.
+3. Jij doet: notitie 4 tot en met 10 alleen, 4 minuten. Loopt iemand vast, help dan met een vraag ("Heeft deze notitie dezelfde oorzaak als een rij die je al hebt, of een nieuwe?").
 4. Daarna moment 5 (opdracht 2b) op het wisbordje.
 
 ## Zelfstandig werken
@@ -167,7 +167,7 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 - **Havo:** de ernst is gegeven. Ordenen, de score, de ramp en één verbeterpunt (opdracht 3 en 4).
 - **Vwo:** bepaalt de ernst zelf met een reden (3a), en onderzoekt in opdracht 5 wat je bij vier testers mag concluderen. Dat is de aanloop naar O2.4.
 - **Sneller klaar:** opdracht 6.
-- **Meer steun nodig:** vul bij opdracht 2 rij P samen in (zie de antwoorden). Bij opdracht 4 staan de drie delen in een kader.
+- **Meer steun nodig:** vul bij opdracht 2 rij P samen in (stippen bij Fenna, Ravi en Joris, 3 van 4). Bij opdracht 4 staan de drie delen in een kader.
 
 ## Misconcepties
 
@@ -189,8 +189,8 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computers.
-- Slide 7, 9 en 11 tonen dezelfde matrix in de volgende stap; ze hangen alleen aan het kliknummer.
+- Slide 7, 9 en 11 bouwen stap voor stap dezelfde matrix verder op.
 - Er zijn geen echte merken of personen gebruikt (Leenbox, Kluis en de testers).
 - Bronnen (geraadpleegd 8 december 2026): Jakob Nielsen (1994), "Severity Ratings for Usability Problems", https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/, en Nielsen (2000), "Why You Only Need to Test with 5 Users", nngroup.com. De score ernst × aantal testers is een eenvoudige rekenregel van deze les, geen vaste methode uit de vakliteratuur.

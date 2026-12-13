@@ -234,7 +234,7 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Vier rolkaarten op A4 (drie keer Speler, één keer Team, tekst hierboven bij Uitleg in kleine stappen) en een stift per speler.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 5, 6c tot en met 6g en 7. Opdracht 1, 2, 3, 6a en 6b zijn op papier.

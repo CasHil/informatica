@@ -98,46 +98,7 @@ Uitvoer:
 
 Uitvoer:
 
-## Opdracht 3: geef een lijn een naam (havo)
-
-**a.** Schrijf op de computer een functie `lijn()` die een streep van tien streepjes print: `----------`. Gebruik de functie in een programma dat dit laat zien:
-
-```text
-----------
-Welkom
-----------
-Menu
-----------
-```
-
-**b.** De streep moet van sterretjes worden: `**********`. Pas je programma aan en test het. Op hoeveel plekken moest je iets veranderen?
-
-**c.** Hoeveel plekken waren het geweest zonder functie?
-
-## Opdracht 4: haal het kopieerwerk weg
-
-```python
-print("Ronde 1")
-print("3")
-print("2")
-print("1")
-print("Start!")
-print("Ronde 2")
-print("3")
-print("2")
-print("1")
-print("Start!")
-```
-
-**a.** Welke regels staan er twee keer in? Zet er een streep naast.
-
-**b.** Herschrijf het programma op de computer met een functie `aftellen()`. De uitvoer blijft precies gelijk. Uit hoeveel regels bestaat je programma nu?
-
-**c.** Voeg een ronde 3 toe. Hoeveel regels kost dat?
-
-**d.** (vwo) In de functie staan drie regels die op elkaar lijken. Vervang ze door een lus; de aanroepen blijven gelijk. Wat merkt de rest van het programma van deze verandering?
-
-## Opdracht 5: wat gaat hier mis?
+## Opdracht 3: wat gaat hier mis?
 
 Bij elk programma wil de maker dat er `Hoi` op het scherm komt. Schrijf op wat er in plaats daarvan gebeurt. Schrijf daaronder het verbeterde programma.
 
@@ -174,6 +135,45 @@ groet()
 def groet():
     print("Hoi")
 ```
+
+## Opdracht 4: haal het kopieerwerk weg
+
+```python
+print("Ronde 1")
+print("3")
+print("2")
+print("1")
+print("Start!")
+print("Ronde 2")
+print("3")
+print("2")
+print("1")
+print("Start!")
+```
+
+**a.** Welke regels staan er twee keer in? Zet er een streep naast.
+
+**b.** Herschrijf het programma op de computer met een functie `aftellen()`. De uitvoer blijft precies gelijk. Uit hoeveel regels bestaat je programma nu?
+
+**c.** Voeg een ronde 3 toe. Hoeveel regels kost dat?
+
+**d.** (vwo) In de functie staan drie regels die op elkaar lijken. Vervang ze door een lus; de aanroepen blijven gelijk. Wat merkt de rest van het programma van deze verandering?
+
+## Opdracht 5: geef een lijn een naam (havo)
+
+**a.** Schrijf op de computer een functie `lijn()` die een streep van tien streepjes print: `----------`. Gebruik de functie in een programma dat dit laat zien:
+
+```text
+----------
+Welkom
+----------
+Menu
+----------
+```
+
+**b.** De streep moet van sterretjes worden: `**********`. Pas je programma aan en test het. Op hoeveel plekken moest je iets veranderen?
+
+**c.** Hoeveel plekken waren het geweest zonder functie?
 
 ## Opdracht 6: een functie die een functie aanroept (vwo)
 

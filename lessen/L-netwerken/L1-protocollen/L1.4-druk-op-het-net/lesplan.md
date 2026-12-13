@@ -178,7 +178,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, "opnieuw sturen helpt wel" �
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis).
 - Over het woord venster: echt TCP noemt het aantal onbevestigde pakketjes dat tegelijk onderweg mag zijn het venster. In de les heet dat "hoeveel pakketjes de afzender per ronde stuurt".

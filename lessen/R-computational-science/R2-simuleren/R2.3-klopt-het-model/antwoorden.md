@@ -84,7 +84,7 @@ Uitvoer: `0.027 0.57`.
 
 ## De controlemomenten
 
-- **Slide 2 (ophaalvraag):** B (87,9). **Slide 8 (moment 1):** C. **Slide 10 (moment 2):** A, want (2 + 1 + 1 + 4 + 2) : 5 = 2. **Slide 14 (moment 3):** D. **Moment 4 (slide 16):** 2,2.
+- **Slide 2 (ophaalvraag):** B (87,9). **Slide 6 (moment 1):** −3. **Slide 8 (moment 2):** C. **Slide 10 (moment 3):** A, want (2 + 1 + 1 + 4 + 2) : 5 = 2. **Slide 11 (moment 4):** nee. **Slide 14 (moment 5):** D. **Moment 6 (slide 16):** 2,2.
 - De betekenis van foute antwoorden staat in het lesplan.
 
 ## Exit-ticket

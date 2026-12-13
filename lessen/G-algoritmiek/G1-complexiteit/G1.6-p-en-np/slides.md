@@ -81,7 +81,7 @@ De klas let op het getal in de kolom alles proberen, tegenover controleren; een 
 Ik vraag eerst: "Elk getal zit er wel of niet in. Hoeveel groepen zijn er bij 12 getallen?" Ze rekenen met wat ze net deden (2^30).
 Klik 1: 4096. Klik 2: 20 getallen geven ruim een miljoen. Klik 3: 30 getallen, ruim een miljard.
 Ik zeg: "Controleren groeit met n. Alles proberen groeit met 2ⁿ." Eén voorstel nakijken is dus altijd klein werk.
-Ik bedien de klikken zelf; het beeld hangt af van het kliknummer.
+Ik klik stap voor stap door in het venster dat de klas ziet.
 -->
 
 ---
@@ -158,7 +158,8 @@ De lijst keuze zegt per getal True (in de groep) of False. Voor Daan: [False, Fa
 Klik 1, hardop: "Ik loop langs elk van de twaalf getallen. Zit het in de groep? Dan tel ik het erbij. Twaalf keer kijken, hoogstens twaalf keer optellen."
 Klik 2: "Aan het eind vergelijk ik met het doel. Dat is alles."
 Klik 3: "Er zit geen lus in een lus. Verdubbel ik de lijst, dan verdubbelt mijn werk. Dat is lineair, dus polynomiaal."
-Ik laat bewust weg hoe je alle keuze-lijsten maakt. Dat staat in werkblad opdracht 4.
+Ik laat weg hoe je alle keuze-lijsten maakt. Dat staat in werkblad opdracht 4.
+CONTROLE 1 (wisbordje, doel 1): "Is de som 267 een voorstel bij deze puzzel, ja of nee?" Goed: nee, 267 is het doel; het voorstel is Daans groep getallen.
 -->
 
 ---
@@ -170,7 +171,7 @@ clicks: 1
 <Keuze :opties="['Ongeveer twee keer zoveel werk', 'Ongeveer 4096 keer zoveel werk', 'Hetzelfde werk', 'Het werk wordt kwadratisch']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
+CONTROLE 2 (0:16 tot 0:17). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
 Goed: A. De lus gaat langs twee keer zoveel getallen, dus twee keer zoveel stappen.
 Wie B kiest, bedoelt "alles proberen" (12 naar 24 getallen: 4096 keer zoveel groepen). Ik vraag: "Over welke van de twee gaat deze vraag?"
 Wie C kiest, denkt dat controleren niet van de lengte afhangt. Dan ga ik terug naar slide 9.
@@ -192,7 +193,7 @@ Klik 1, hardop: "Dit is NP. Problemen waarbij ik een voorstel in polynomiale tij
 Klik 2: "En dit is P. Problemen die ik ook in polynomiale tijd kan oplossen. Sorteren, de kortste route. Waarom ligt P in NP? Als ik het zelf snel kan oplossen, kan ik elk voorstel ook snel controleren: ik los het zelf op en vergelijk."
 Klik 3: "Het stuk van NP dat buiten P ligt. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat het niet bestaat."
 Ik zeg nadrukkelijk: NP betekent niet 'niet polynomiaal'. NP betekent: een voorstel is snel te controleren. De N staat voor 'nondeterministic', de naam komt van een machinemodel (G2).
-Ik laat bewust weg: NP-volledig, en problemen waar het antwoord geen ja of nee is.
+Ik laat weg: NP-volledig, en problemen waar het antwoord geen ja of nee is.
 -->
 
 ---
@@ -204,7 +205,7 @@ clicks: 1
 <Keuze :opties="['Alle andere routes ook rekenen', 'Het aantal steden tellen', 'Elke stad een keer langs, afstanden optellen', 'De langste afstand schrappen']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
+CONTROLE 3 (0:21 tot 0:23). De klas houdt de wisbordjes tegelijk omhoog. Doel 1.
 Goed: C. Het voorstel is de route zelf. Afvinken en optellen kost n stappen.
 Wie A kiest, haalt controleren en vinden door elkaar: alle andere routes heb je alleen nodig bij zoeken. Ik vraag: "Moet Daan voor mijn controle alle andere groepen proberen?"
 Wie B of D kiest, ziet niet wat bij een voorstel hoort: een volledige route met lengte. Dan ga ik terug naar slide 11, klik 1.
@@ -224,7 +225,7 @@ clicks: 4
 ]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:23 tot 0:28). Doel 2. Per rij schrijft iedereen eerst "P of NP" op het wisbordje; daarna klik ik.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:23 tot 0:28). Doel 2. Per rij schrijft iedereen eerst "P of NP" op het wisbordje; daarna klik ik.
 De klas let op wat het voorstel is en of ik het snel kan controleren; een leerling verklaart waarom de uitkomst klopt.
 Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
 Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
@@ -242,7 +243,7 @@ clicks: 1
 <Keuze :opties="['Nee, P en NP sluiten elkaar uit', 'Ja: wat je snel vindt, controleer je snel', 'Alleen als er een voorstel is', 'Alleen bij kleine n']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:28 tot 0:30). De klas houdt de wisbordjes tegelijk omhoog. Doel 2.
+CONTROLE 5 (0:28 tot 0:30). De klas houdt de wisbordjes tegelijk omhoog. Doel 2.
 Goed: B. Je vindt de oplossing zelf en vergelijkt. P ligt binnen NP, zoals op slide 11.
 Wie A kiest, leest P en NP als twee losse hokjes. Dan ga ik terug naar de cirkel op slide 11.
 Wie C kiest, ziet niet dat je een voorstel ook zelf kunt maken. Wie D kiest, haalt n erbij: "polynomiaal" gaat over groei bij grote n.
@@ -274,7 +275,7 @@ clicks: 1
 <Keuze :opties="['Computers worden sneller', 'Snel controleren is soms onmogelijk', 'Handelsreiziger heeft geen snelle methode', 'Wat je snel controleert, vind je ook snel']" :goed="3" />
 
 <!--
-CONTROLE 5 (0:33 tot 0:34). De klas houdt de wisbordjes tegelijk omhoog. Doel 3.
+CONTROLE 6 (0:33 tot 0:34). De klas houdt de wisbordjes tegelijk omhoog. Doel 3.
 Goed: D. P = NP betekent dat de twee cirkels van slide 11 samenvallen.
 Wie C kiest, zegt het omgekeerde: dat zou betekenen dat P niet gelijk is aan NP, en ook dat is niet bewezen.
 Wie A of B kiest, haalt snelheid van computers of de definitie van NP erbij: terug naar slide 11.
@@ -300,10 +301,10 @@ Klaar? De opdracht van de andere route. Ik kijk mee.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 tot en met 6 goed gingen.
 Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3a tot en met 3c (6 minuten).
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (de opdracht van de andere route).
-Opdracht 3d, 4 (Python) en 5 zijn huiswerk. Wie bij controle 3, 4 of 5 fout had, vult eerst met mij de tweede regel van opdracht 1 in. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 3d, 4 (Python) en 5 zijn huiswerk. Wie bij controle 4, 5 of 6 fout had, vult eerst met mij de tweede regel van opdracht 1 in. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---

@@ -125,7 +125,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het ontdekken: de klas heeft de maker en de gedeelde parameter dan zelf gevonden.
+DOELEN (0:11 tot 0:12). De doelen komen na het ontdekken: de klas heeft de maker en de gedeelde parameter dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
 Waarom dit ertoe doet: in het practicum had bijna iedereen dingen met eigenschappen en losse functies. In een groter programma raakt dat uit elkaar. Een klasse zet gegevens en functies op één plek. En alles met een punt (append, lower, write) blijkt zo te werken.
 -->
@@ -213,6 +213,7 @@ Klik 3: ik geef één waarde mee en er zijn twee parameters. self vult Python ze
 Voor klik 7: "Wat komt er nu bij?" Eerst voorspellen, dan klikken. Waar de klas op let: aan welke kaart hangt self? Na klik 8 verklaart een leerling waarom daan een eigen kaart krijgt.
 Na klik 6: __init__ geeft niets terug. Python maakt de kaart en geeft hem zelf af.
 Woorden: de kaart is een object, een regel op de kaart een attribuut.
+CONTROLE 1 (wisbordje): "Is Speler een klasse of een object? En noor?" Goed: Speler is een klasse (de mal), noor is een object (een kaart).
 -->
 
 ---
@@ -234,7 +235,7 @@ const opties = [
 <Keuze :opties="opties" :goed="0" />
 
 <!--
-CONTROLE 1 (0:19 tot 0:21). Wisbordjes, tegelijk omhoog. Doel 1.
+CONTROLE 2 (0:19 tot 0:21). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is A: de naam van de klasse met haakjes, en alleen de waarden die na self komen.
 Wie B kiest, telt de parameters van __init__: self vult Python zelf in. Wie C kiest, roept de maker zelf aan: je roept de klasse aan, Python roept __init__ aan. Wie D kiest, ziet een object nog als een dictionary.
 Minder dan 80% goed: terug naar de vorige slide, klik 2 tot en met 6. Daarna schrijft iedereen de regel voor een speler Yara.
@@ -289,7 +290,7 @@ clicks: 1
 <Keuze :opties="['De klasse Speler', 'Het object van noor', 'Het object van daan', 'Niets: de haakjes zijn leeg']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 3 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is C: het object voor de punt.
 Wie A kiest, haalt mal en kaart door elkaar. Wie B kiest, heeft onthouden wat er net gebeurde en leest de aanroep niet. Wie D kiest, denkt dat lege haakjes betekenen dat er niets wordt meegegeven.
 Minder dan 80% goed: terug naar de vorige slide, klik 4 en 5. Een leerling loopt met een geel plakbriefje "self" naar de goede kaart op het bord.
@@ -311,7 +312,7 @@ print(b.levens)
 <Keuze :opties="['2', 'Een foutmelding', 'None', '3']" :goed="3" />
 
 <!--
-UITLEG stap 4 en CONTROLE 3 (0:27 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3. Eén nieuw idee: elk object heeft zijn eigen attributen.
+UITLEG stap 4 en CONTROLE 4 (0:27 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3. Eén nieuw idee: elk object heeft zijn eigen attributen.
 Goed is D: twee keer Speler met haakjes is twee kaarten. Dat op allebei Sam staat, maakt ze niet hetzelfde object.
 Wie A kiest, denkt dat dezelfde waarde hetzelfde object betekent. Wie B kiest, denkt dat een naam maar één keer mag. Wie C kiest, haalt een attribuut lezen en een methode zonder return door elkaar.
 Na de klik zeg ik de regel: elke keer dat je de klasse aanroept, komt er een nieuwe kaart met eigen attributen.
@@ -337,7 +338,7 @@ Schrijf de eerste regel van de uitvoer van 2c op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe, wij doen, jij doet.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik doe, wij doen, jij doet.
 2a schrijf ik op het bord, hardop: "Een methode staat ingesprongen onder class. De eerste parameter is altijd self. Wat moet eruit komen? True of False. return self.levens > 0."
 2b in tweetallen: genees(self, aantal). Eén tweetal leest voor. self vooraan, de eigen parameter erachter. Bij noor.genees(5) geef je alleen de 5 mee.
 2c alleen. Dan klikken: de eerste regel van de uitvoer op het wisbordje. Goed: 6 2.
@@ -363,9 +364,9 @@ Klaar? Opdracht 7.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 2 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Opdracht 3 is op papier, opdracht 4 en 6 op de computer. Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 3 is op papier, opdracht 4 en 6 op de computer. Wie bij controle 3 of 5 twijfelde, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: self vergeten als eerste parameter, saldo zonder self. ervoor, __init__ met één streepje, een methode die niet is ingesprongen onder class. Mijn vraag: "Van welke rekening is dit saldo?"
 Huiswerk: basisroute 4b tot en met 4d en opdracht 5 (ongeveer 30 minuten), verdiepingsroute 4c, 4d, opdracht 5 en 6e tot en met 6i (ongeveer 35 minuten). Opdracht 5 heeft iedereen nodig voor D1.27.
 -->

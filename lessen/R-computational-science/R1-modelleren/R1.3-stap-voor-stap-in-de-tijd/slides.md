@@ -72,8 +72,9 @@ build: words
 # Een kleinere <Marker>tijdstap</Marker> geeft een beter antwoord
 
 <!--
-BEGRIPPEN (0:12 tot 0:13). De ontdekking in één woord: de stap in de tijd heet de tijdstap. In het thee-model was de tijdstap 5 minuten, in de bal 1, 0,5 of 0,1 seconde.
+BEGRIPPEN en CONTROLE 1 (0:12 tot 0:13). De ontdekking in één woord: de stap in de tijd heet de tijdstap. In het thee-model was de tijdstap 5 minuten, in de bal 1, 0,5 of 0,1 seconde.
 "Niet de natuur kiest de tijdstap, dat doe jij als je het model bouwt. De tijdstap is een instelling (R1.1)."
+Wisbordvraag (controle 1, doel 1): "Een simulatie van 1 minuut draait in 60 rondes. Is 60 de tijdstap, ja of nee?" Goed is nee: 60 is het aantal stappen, de tijdstap is 1 seconde.
 -->
 
 ---
@@ -94,7 +95,7 @@ clicks: 3
 DOELEN (0:13 tot 0:14). De doelen komen na de ontdekking: de klas heeft zelf gezien dat de tijdstap het antwoord verandert.
 Waarom dit ertoe doet: weermodellen, ziektemodellen en spelfysica rekenen allemaal in tijdstappen. Een te grote stap geeft een fout antwoord, een te kleine kost te veel rekentijd.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 5, doel 3 bij controle 4. Alle drie staan ze in het exit-ticket.
+Controle: doel 1 bij controle 1, 2 en 3, doel 2 bij controle 4, 5, 6 en 8, doel 3 bij controle 7. Alle drie staan ze in het exit-ticket.
 -->
 
 ---
@@ -119,12 +120,13 @@ De echte afstand is 4,9 meter.
 </style>
 
 <!--
-UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: wat een kleinere tijdstap kost en oplevert. Per rij voorspelt de klas eerst, daarna klik ik.
+UITLEG stap 1 en CONTROLE 2 (0:14 tot 0:17). Eén nieuw idee: wat een kleinere tijdstap kost en oplevert. Per rij voorspelt de klas eerst, daarna klik ik.
 Rij 1: tijdstap 1 s, een stap, de bal valt 0 meter: de fout is 4,9. Bij rij 2 vraag ik: "Wat is de fout bij 10 stappen?" 4,9 min 4,41 is 0,49. Rij 3: bij 100 stappen 4,9 min 4,851 is 0,049.
 Het patroon: de tijdstap wordt tien keer kleiner, het aantal stappen tien keer groter en de fout ongeveer tien keer kleiner.
 De klas let hierop: de kolom met het aantal stappen. Een leerling verklaart wat er met de fout gebeurt.
 Ik koppel dit aan B1.7: "Dit is een verdubbelproef: maak n tien keer zo groot en kijk wat het aantal stappen doet." Het aantal stappen is lineair in 1 gedeeld door de tijdstap.
-Dat doe ik bewust niet: waarom de fout precies zo groeit (vwo doet dat in opdracht 4 van het werkblad).
+Wisbordvraag (controle 2, doel 1): "Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?" Goed is nee: 2 graden is de fout, 20 graden is de meting.
+Dat doe ik nog niet: waarom de fout precies zo groeit (vwo doet dat in opdracht 4 van het werkblad).
 -->
 
 ---
@@ -136,7 +138,7 @@ clicks: 1
 <Keuze :opties="['100 keer zoveel', '10 keer zoveel', '2 keer zoveel', 'Er komen 100 stappen bij']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:18). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 3 (0:17 tot 0:18). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
 Goed is A: tijdstap 1 s geeft 1 stap, tijdstap 0,01 s geeft 100 stappen. Honderd keer zoveel.
 Wie B kiest, rekent met de fout in plaats van met het aantal stappen. Wie C kiest, denkt dat het aantal stappen met de wortel groeit. Wie D kiest, telt erbij op in plaats van te vermenigvuldigen.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en leg ik rij 2 en 3 naast elkaar: 10 stappen en 100 stappen.
@@ -187,8 +189,8 @@ const stappen = [
 </script>
 
 <!--
-UITLEG stap 2 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Ik loop de code regel voor regel na en zeg de waarden van plaats en snelheid hardop. Haakt iemand af, dan laat ik de tabel van slide 3 weer zien en ga ik een klik terug. Twee toestanden: plaats en snelheid.
-Bij klik 1 tot 3: de instellingen, de tijdstap volgt uit het aantal stappen. Bij klik 4 en 5: de twee toestanden. Bij klik 6 tot 8: ronde 1. Bij klik 9 tot 11: ronde 2. Bij klik 12: de uitvoer.
+UITLEG stap 2 en CONTROLE 4 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Ik loop de code regel voor regel na en zeg de waarden van plaats en snelheid hardop. Haakt iemand af, dan laat ik de tabel van slide 3 weer zien en ga ik een klik terug. Twee toestanden: plaats en snelheid.
+Bij klik 1 tot 3: de instellingen, de tijdstap volgt uit het aantal stappen. Bij klik 4 en 5: de twee toestanden. Wisbordvraag na klik 5 (controle 4, doel 2): "Is g = 9.8 een toestand van dit model, ja of nee?" Goed is nee: g blijft gelijk, alleen plaats en snelheid veranderen elke ronde. Bij klik 6 tot 8: ronde 1. Bij klik 9 tot 11: ronde 2. Bij klik 12: de uitvoer.
 Bij klik 7 vraag ik: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude, die van het begin van de stap.
 Waarom dt = 1 / stappen en niet steeds 0.1 optellen: kommagetallen zijn niet precies (C4.3), na tien keer 0.1 optellen is het resultaat niet precies 1. Zo vermijden we dat.
 In Python staat in het geheugen 2.45 en print(round(plaats, 2)) toont 2.45. Bij 10 stappen komt 4.410000000000001 uit; round maakt er 4.41 van.
@@ -203,7 +205,7 @@ clicks: 1
 <Keuze :opties="['0 en 4,9', '2,45 en 9,8', '4,9 en 9,8', '2,45 en 4,9']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 5 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed is B: plaats 2,45 en snelheid 9,8.
 Wie A kiest, geeft de waarden na ronde 1 (plaats 0, snelheid 4,9). Wie C kiest, rekent de plaats met de nieuwe snelheid (9,8 maal 0,5 is 4,9 erbij): de volgorde is verkeerd. Wie D kiest, heeft de snelheid van ronde 1 genomen.
 Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien, klik 6 tot en met 11, en zeg ik de twee vakjes hardop.
@@ -258,7 +260,7 @@ print(round(plaats, 2))
 </style>
 
 <!--
-CONTROLE 3 (0:26 tot 0:27). Doel 2. De twee regels in de lus zijn omgedraaid. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 6 (0:26 tot 0:27). Doel 2. De twee regels in de lus zijn omgedraaid. Alle wisbordjes gaan tegelijk omhoog.
 Goed is C: de snelheid wordt eerst 9,8 en dan valt de bal 9,8 maal 1 is 9,8 meter. De echte afstand is 4,9: het gewone programma geeft 0 (te laag), dit geeft 9,8 (te hoog).
 Wie A kiest, rekent met het gewone programma. Wie B kiest, rekent het gemiddelde: dat is precies goed, maar de computer middelt niet. Wie D kiest, telt de snelheid twee keer.
 Heeft minder dan 80% het goed, dan reken ik het samen door met de twee vakjes plaats en snelheid.
@@ -300,7 +302,7 @@ print(round(plaats, 2))
 </style>
 
 <!--
-CONTROLE 4 (0:27 tot 0:29). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 7 (0:27 tot 0:29). Doel 3. Alle wisbordjes gaan tegelijk omhoog.
 Goed is D: 1000 stappen van 0,001 seconde. Dan volgt dt = 1 gedeeld door 1000 vanzelf uit regel 3.
 Wie A kiest, past alleen de tijdstap aan: de lus blijft 10 keer draaien en de bal valt maar 0,01 seconde. Wie B kiest, verandert de zwaartekracht. Wie C kiest, krijgt een foutmelding: range wil een geheel getal. (Python 3.11+: TypeError: 'float' object cannot be interpreted as an integer.)
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 2 en 3, en vraag ik: waar komt de tijdstap vandaan?
@@ -322,11 +324,11 @@ clicks: 3
 ]" :breed="340" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Doel 2. Werkblad opdracht 1c: de tabel voor de maan.
+BEGELEIDE INOEFENING en CONTROLE 8 (0:29 tot 0:34). Doel 2. Werkblad opdracht 1c: de tabel voor de maan.
 Snelheid na elke stap: 0,4, 0,8, 1,2, 1,6 (elke stap erbij: 1,6 keer 0,25 is 0,4).
 Ik doe: stap 1. "Plaats: oude snelheid 0 keer 0,25 is 0. Daarna de snelheid: 0 plus 0,4." Dan klik ik (klik 1).
 Wij doen: stap 2 in tweetallen. Plaats is 0 plus 0,4 keer 0,25 is 0,1. Snelheid 0,8. Dan klik ik (klik 2).
-Jij doet: stap 3 alleen. Plaats is 0,1 plus 0,8 keer 0,25 is 0,3. Snelheid 1,2. Iedereen zet het getal op het wisbordje en houdt het tegelijk omhoog (CONTROLE 5). Dan klik ik (klik 3).
+Jij doet: stap 3 alleen. Plaats is 0,1 plus 0,8 keer 0,25 is 0,3. Snelheid 1,2. Iedereen zet het getal op het wisbordje en houdt het tegelijk omhoog (CONTROLE 8). Dan klik ik (klik 3).
 Veelgemaakte fouten: 0,4 of 0,6 (de leerling gebruikt de nieuwe snelheid voor de plaats: 0,1 + 1,2 maal 0,25 is 0,4), 1,2 (de snelheid in plaats van de plaats).
 Heeft minder dan 80% het goed, dan doe ik stap 3 klassikaal, met een tabel met vier kolommen (stap, plaats, snelheid).
 Eindresultaat na stap 4: 0,6 meter. Echt: 0,8. Dezelfde fout als op de aarde.
@@ -350,9 +352,9 @@ Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: opdracht 5, vwo ook 3 en 4b.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 8 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
+Wie bij controle 8 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
 Wie klaar is, doet opdracht 6.
 -->
 

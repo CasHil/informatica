@@ -74,7 +74,9 @@ Vraag daarna, uit F3.2: "Een bedrijf heeft een reden nodig om je gegevens te geb
 
 Helpende vragen: "Wat doet dit bericht met je hoofd?" en "Wat wil de afzender dat jij nu doet?"
 
-**Slide 13, 2 minuten.** "Een aanvaller kan een slot proberen te kraken. Of hij vraagt jou de deur open te doen. Wat kost minder moeite?"
+**Slide 13, 2 minuten.** "Een aanvaller kan een slot proberen te kraken. Of hij vraagt jou de deur open te doen. Wat kost minder moeite?" Sluit af met een wisbordvraag (moment 1): "Een programma probeert automatisch duizend wachtwoorden per seconde. Is dat social engineering, ja of nee?" (nee: dat richt zich op de techniek, niet op de mens).
+
+**Slide 15, 2 minuten.** Drie stappen: stop, controleer via een andere weg, meld. Vraag op wisbordjes (moment 3): "Je klikt op de link in de mail om te kijken of de site er echt uitziet. Is dat controleren via een andere weg, ja of nee?" (nee: je gebruikt het bericht zelf; open zelf de app of bel een nummer dat je al had).
 
 **Slide 18, 2 minuten.** "Stel, je klikte. Veel mensen zeggen dan niets, omdat ze zich schamen. Dan is de aanvaller de enige die het weet." Een snelle melding houdt de schade klein.
 
@@ -98,27 +100,31 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 14 | "Doe mee en win een nieuwe telefoon!" Welke hefboom? | B (beloning) | 1 | Nog twee zinnen: "Dit is de directeur", "Ik ben het, je oma" |
-| 2 | 17 | Chat van "de rector": koop snel cadeaukaarten. Wat nu? | C (bellen of op school vragen, en melden) | 2 | Slide 15; een leerling zegt de drie woorden in eigen woorden |
-| 3 | 19 | Sam klikte op een nepbericht. Wat is nu slim? | A (zeggen en het wachtwoord wijzigen) | 3 | "Voor wie is zwijgen een cadeau?" |
-| 4 | 20 | Bericht 7: welke hefbomen, en wat is je eerste stap? | Vertrouwdheid, angst, haast; stop | 1 en 2 | Opdracht 3a samen |
+| 1 | 13 | Een programma raadt automatisch wachtwoorden. Is dat social engineering, ja of nee? | Nee (techniek, niet de mens) | 1 | Zet de beller van de bank naast een wachtwoordkraker |
+| 2 | 14 | "Doe mee en win een nieuwe telefoon!" Welke hefboom? | B (beloning) | 1 | Nog twee zinnen: "Dit is de directeur", "Ik ben het, je oma" |
+| 3 | 15 | Op de link klikken om te kijken of de site echt lijkt: is dat controleren via een andere weg, ja of nee? | Nee (je gebruikt het bericht zelf) | 2 | Zet "zelf de app openen" naast "op de link klikken" |
+| 4 | 17 | Chat van "de rector": koop snel cadeaukaarten. Wat nu? | C (bellen of op school vragen, en melden) | 2 | Slide 15; een leerling zegt de drie woorden in eigen woorden |
+| 5 | 19 | Sam klikte op een nepbericht. Wat is nu slim? | A (zeggen en het wachtwoord wijzigen) | 3 | "Voor wie is zwijgen een cadeau?" |
+| 6 | 20 | Bericht 7: welke hefbomen, en wat is je eerste stap? | Vertrouwdheid, angst, haast; stop | 1 en 2 | Opdracht 3a samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (angst): denkt aan het dreigement dat vaak volgt; wijs op de zin zelf. C of D: kijkt naar de afzender in plaats van naar de zin.
-- Moment 2, A: gaat mee in autoriteit en haast; bespreek het kort. B: verspreidt het zonder te controleren. D: stopt wel, maar meldt niet.
-- Moment 3, B of C: geeft de aanvaller tijd. D: zoekt een schuldige; een melding gaat over wat er gebeurde.
-- Moment 4, "autoriteit": een vriend heeft geen titel, wel jouw vertrouwen. Dat is vertrouwdheid.
+- Moment 1, ja: noemt elke hack social engineering. Social engineering werkt altijd via het overhalen van een mens.
+- Moment 2, A (angst): denkt aan het dreigement dat vaak volgt; wijs op de zin zelf. C of D: kijkt naar de afzender in plaats van naar de zin.
+- Moment 3, ja: denkt dat kijken geen kwaad kan. Een andere weg betekent nooit via de link of het nummer in het bericht.
+- Moment 4, A: gaat mee in autoriteit en haast; bespreek het kort. B: verspreidt het zonder te controleren. D: stopt wel, maar meldt niet.
+- Moment 5, B of C: geeft de aanvaller tijd. D: zoekt een schuldige; een melding gaat over wat er gebeurde.
+- Moment 6, "autoriteit": een vriend heeft geen titel, wel jouw vertrouwen. Dat is vertrouwdheid.
 
 **Slide 20, 5 minuten: opdracht 2.**
 
 1. Lees bericht 7 hardop voor en vraag: "Wat voel ik?" Zeg samen de drie woorden.
-2. Tweetallen vullen de tabel van opdracht 2 in (2 minuten).
-3. Iedereen schrijft alleen de hefbomen en de eerste stap op het wisbordje: moment 4. Klik dan voor het oordeel.
+2. Tweetallen vullen de tabel van opdracht 2 in (2 minuten). Twijfelt een tweetal, geef dan geen hefboom voor maar vraag: "Welk gevoel roept deze zin op, en hoe check je dit zonder op de link te klikken?"
+3. Iedereen schrijft alleen de hefbomen en de eerste stap op het wisbordje: moment 6. Klik dan voor het oordeel.
 
 ## Zelfstandig werken
 
-**Slide 21, 11 minuten.** Begin pas als moment 3 en 4 goed gingen. Zo niet, doe dan eerst opdracht 3a klassikaal en kort de tijd in.
+**Slide 21, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Zo niet, doe dan eerst opdracht 3a klassikaal en kort de tijd in.
 
 De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3a, 4 en 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
@@ -131,7 +137,7 @@ De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3a, 4 en 5a tot e
 | 5 | Waarom trappen mensen erin? (vwo) | overslaan | a tot en met c in de les, d en e huiswerk |
 | 6 | Vraag het thuis | huiswerk | huiswerk |
 
-Het huiswerk kost havo ongeveer 10 minuten, vwo ongeveer 15. Opdracht 3b (een echt bericht) hoort bij de havobasis, omdat "alles is nep" ook een fout is. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 3a. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Het huiswerk kost havo ongeveer 10 minuten, vwo ongeveer 15. Opdracht 3b (een echt bericht) hoort bij de havobasis, omdat "alles is nep" ook een fout is. Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 3a. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -166,14 +172,14 @@ Na de les: per vraag goed … %. Let bij vraag 2 op antwoorden zonder "controlee
 | Een bericht met een link is altijd nep | N bij bericht 2 of 4 | Vraag bij elk bericht: "Verwachtte ik dit?" | Bericht 2: Yara vroeg er zelf om | hypothese |
 | Een echt bericht heeft nooit haast | De lege ring verbaast | Laat bij de matrix eerst voorspellen | Klik 6: druk is een alarm, geen bewijs | hypothese |
 | Het gaat altijd om geld | Noemt alleen betaalverzoeken | Gebruik bericht 7 in de oefening | Een klik of een gegeven is vaak de eerste stap | hypothese |
-| Als ik niet klik, hoef ik niets te melden | Moment 2, D | Noem "meld" als aparte stap (slide 16) | De volgende ontvanger krijgt hetzelfde bericht | hypothese |
+| Als ik niet klik, hoef ik niets te melden | Moment 4, D | Noem "meld" als aparte stap (slide 16) | De volgende ontvanger krijgt hetzelfde bericht | hypothese |
 | Het overkomt alleen ouderen | "Dat overkomt mijn opa" | Gebruik berichten aan een leerling | Bericht 1, 2, 4 en 7 gaan naar Yara | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met alle berichten als tekst) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met alle berichten als tekst).
 - Wisbordjes en stiften, briefjes voor het exit-ticket met het helpdeskbericht erop. Er is geen computer nodig.
 - Slides 5 tot 10 en 16 zijn tikbaar: een leerling mag een stukje aanwijzen. Bedien ze in het venster dat de klas ziet.
-- De berichten staan in `components/berichten.ts`; de kaart en de matrix lezen allebei uit dat bestand. De adressen eindigen op example.nl en er komt geen echte organisatie of persoon in voor.
+- De adressen in de berichten eindigen op example.nl en er komt geen echte organisatie of persoon in voor.
 - Meldkanalen buiten school: de eigen bank en de Fraudehelpdesk (https://www.fraudehelpdesk.nl/fraude-melden/, geraadpleegd 8 december 2026). Noem geen meldroute van een specifieke bank.
 - "Een echte bankmedewerker vraagt nooit om een code" (bericht 5) is de standaardboodschap van Nederlandse banken (Veilig Bankieren, https://www.veiligbankieren.nl/fraude/bankhelpdeskfraude/, geraadpleegd 8 december 2026).

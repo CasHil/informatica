@@ -185,6 +185,7 @@ UITLEG stap 2 en voordoen (0:19 tot 0:23). Eén nieuw idee: bij elk gegeven vraa
 Per klik een kaart. Zeg hardop bij elk gegeven: "Daan: de naam van de leerling. Boek 207: het nummer van het boek. Gescheurd: hoort dat bij Daan? Nee. Bij de uitlening? Nee, het boek was ook gescheurd bij iemand anders. Dus bij het boek."
 Klik 3: "Maandag en vrijdag horen bij de uitlening. En de uitlening wijst naar wie en welk boek, zodat je weet bij wie en bij welk boek ze horen."
 Elk gegeven in de tekst heeft nu een kaart: de stippellijnen zijn weg. Dat is mijn controle: staat er nog een stippellijn, dan heb ik iets gemist.
+CONTROLE 2 op het wisbordje: "Is één rij met Daan, boek 207 en maandag één kaart, ja of nee?" (Nee: dat zijn gegevens van drie verschillende dingen; elke kaart hoort bij één ding.) Wie ja schrijft, vraag ik: "Welke drie dingen staan er in die ene rij?"
 Niet in deze les: hoe je de verwijzing "wie: Daan" precies opslaat.
 -->
 
@@ -199,7 +200,7 @@ Niet bij de uitlening.
 <Keuze :opties="['Uitleendatum', 'Titel', 'Terugbrengdatum', 'Naam van de lener']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 3 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: B. De titel verandert niet als iemand anders het boek leent.
 Wie A of C kiest, plakt een gegeven van de gebeurtenis op het voorwerp. Test: "Als Sam het boek morgen leent, blijft dit dan hetzelfde?"
 Wie D kiest, plakt iets van de persoon op het boek.
@@ -240,7 +241,7 @@ Welke twee gegevens heb je nodig?
 <Keuze :opties="['Fietsnummer en soort schade', 'Naam van de lener en klas', 'Tijd van uitlenen en terugbrengen', 'Klas en soort schade']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
+CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed: A. Welke fiets, en wat is er kapot.
 Wie B of C kiest, kijkt niet naar het doel maar naar wat er in de situatie staat. Vraag: "Welke vraag beantwoordt de beheerder met dit gegeven?"
 Wie D kiest, heeft de helft goed: de klas hoort bij de lener, niet bij de schade.
@@ -263,7 +264,7 @@ clicks: 2
   :nodigAt="2" doel="Welke zalen zijn vrijdag om 14:00 bezet?" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Werkblad opdracht 2. Het antwoord staat verborgen tot de klik.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 2. Het antwoord staat verborgen tot de klik.
 Ik doe stap 1 voor: "Welke dingen staan erin? Yara, zaal 2 en de reservering."
 Wij doen stap 2: de klas zegt bij elk gegeven bij welk ding het hoort. Het bedrag? Bij de reservering.
 Jij doet stap 3 alleen: welke gegevens heb je nodig voor het doel "Welke zalen zijn vrijdag om 14:00 bezet?". Wisbordje: schrijf twee gegevens. Tegelijk omhoog.
@@ -283,7 +284,7 @@ Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
 Tijdsindeling: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 6 minuten, opdracht 5 ongeveer 8 minuten. Vwo maakt 3c, 3d, opdracht 4 en 5d thuis.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is: huiswerk.

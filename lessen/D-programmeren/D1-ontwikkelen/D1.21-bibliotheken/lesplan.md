@@ -31,9 +31,9 @@ De doelen komen op slide 6, nadat de leerlingen zelf drie onbekende functies heb
 | 0:00 | Voorkennis activeren | 2 | Vraagt naar functies die je niet zelf schreef | Schrijft er twee op |
 | 0:03 | Ontdekken | 3 tot 5 | Geeft drie wensen en de kaart, onthult per wens | Schrijft in tweetallen de regels (opdracht 1) |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:12 | Uitleg: importeren, controle 1 | 7 en 8 | Speelt de computer met en zonder `import` | Voorspelt de foutmelding |
-| 0:19 | Uitleg: documentatie, controle 2 | 9 en 10 | Leest echte documentatie als functiekaart | Vertaalt mee |
-| 0:24 | Uitleg: niets terug, controle 3 | 11 en 12 | Laat zien dat `shuffle` de lijst zelf verandert | Voorspelt het vakje |
+| 0:12 | Uitleg: importeren, controle 1 en 2 | 7 en 8 | Speelt de computer met en zonder `import` | Voorspelt de foutmelding |
+| 0:19 | Uitleg: documentatie, controle 3 | 9 en 10 | Leest echte documentatie als functiekaart | Vertaalt mee |
+| 0:24 | Uitleg: niets terug, controle 4 | 11 en 12 | Laat zien dat `shuffle` de lijst zelf verandert | Voorspelt het vakje |
 | 0:29 | Begeleide inoefening | 13 | Doet 2a voor, laat dan los | Werkblad opdracht 2 |
 | 0:34 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, op de computer |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -122,40 +122,42 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Bovenaan staat `import math`. Welke regel werkt? | B (`math.sqrt(16)`) | 1 | Slide 7, klik 3; lees `random.choice(namen)` samen |
-| 2 | 10 | Wat kan `random.randint(1, 6)` geven? | D (1 tot en met 6) | 2 | Slide 9: "including both end points"; `randint(0, 2)` op het bord |
-| 3 | 12 | Wat print het programma met `namen = random.shuffle(namen)`? | B (`None`) | 3 | Slide 11; op het bord: geeft iets terug of verandert iets |
-| 4 | 13 | Werkblad 2c: zet een willekeurige naam uit `namen` in `winnaar` | `winnaar = random.choice(namen)` | 1 en 2 | 2c samen; doe 3a voor op het grote scherm |
+| 1 | 7 | Heb je voor `len()` een `import` nodig, ja of nee? | Nee | 1 | Wijs op slide 7 aan wat al op tafel ligt (`print`, `input`, `len`) en wat in de kast staat (`random`, `math`) |
+| 2 | 8 | Bovenaan staat `import math`. Welke regel werkt? | B (`math.sqrt(16)`) | 1 | Slide 7, klik 3; lees `random.choice(namen)` samen |
+| 3 | 10 | Wat kan `random.randint(1, 6)` geven? | D (1 tot en met 6) | 2 | Slide 9: "including both end points"; `randint(0, 2)` op het bord |
+| 4 | 12 | Wat print het programma met `namen = random.shuffle(namen)`? | B (`None`) | 3 | Slide 11; op het bord: geeft iets terug of verandert iets |
+| 5 | 13 | Werkblad 2c: zet een willekeurige naam uit `namen` in `winnaar` | `winnaar = random.choice(namen)` | 1 en 2 | 2c samen; doe 3a voor op het grote scherm |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (`sqrt(16)`): denkt dat `import` alle functies los op tafel legt. C: ziet `math` als functie. D: volgorde omgedraaid.
-- Moment 2, B (1 tot en met 5): past de regel van `range` toe; dit is de fout die de vraag moet vangen. A of C: denkt dat tellen bij 0 begint.
-- Moment 3, A (de geschudde namen): behandelt `shuffle` als `choice`. C: denkt dat er niets gebeurt. D: Python geeft geen fout, en daarom is deze fout lastig te vinden.
-- Moment 4: `choice(namen)` vergeet de bibliotheek; zonder `winnaar =` gaat de uitkomst verloren; `random.randint(namen)` is de kaart niet gelezen; `random.choice` zonder haakjes roept niets aan.
+- Moment 1, Ja: de leerling ziet het verschil niet tussen ingebouwde functies van Python en functies uit een bibliotheek.
+- Moment 2, A (`sqrt(16)`): denkt dat `import` alle functies los op tafel legt. C: ziet `math` als functie. D: volgorde omgedraaid.
+- Moment 3, B (1 tot en met 5): past de regel van `range` toe; dit is de fout die de vraag moet vangen. A of C: denkt dat tellen bij 0 begint.
+- Moment 4, A (de geschudde namen): behandelt `shuffle` als `choice`. C: denkt dat er niets gebeurt. D: Python geeft geen fout, en daarom is deze fout lastig te vinden.
+- Moment 5: `choice(namen)` vergeet de bibliotheek; zonder `winnaar =` gaat de uitkomst verloren; `random.randint(namen)` is de kaart niet gelezen; `random.choice` zonder haakjes roept niets aan.
 
 **Slide 13, 5 minuten: werkblad opdracht 2.**
 
 1. 2a doe je voor: "Ik zoek op de kaart een willekeurig heel getal: `randint`. Erin: de laagste en de hoogste. Eruit: een getal, dus ik vang het op: `worp = random.randint(1, 6)`."
-2. 2b in tweetallen. Bespreek `math.sqrt(144)`: 12.0, een kommagetal.
-3. 2c alleen, daarna moment 4 op het wisbordje.
+2. 2b in tweetallen. Help met een vraag ("Wat staat er op de kaart bij eruit?"), niet met het antwoord. Bespreek `math.sqrt(144)`: 12.0, een kommagetal.
+3. 2c alleen, daarna moment 5 op het wisbordje.
 4. 2d mondeling.
 
 ## Zelfstandig werken
 
-**Slide 14, 12 minuten.** Begin pas als moment 4 goed ging. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+**Slide 14, 12 minuten.** Begin pas als moment 5 goed ging. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 1 | Drie wensen (op papier) | samen | samen |
-| 2 | Van wens naar regel code (op papier) | samen | samen |
-| 3 | Een loting bouwen; testen met toeval | in de les | in de les |
-| 4 | Vier kapotte programma's: eerst de foutmelding lezen | a en b in de les, c en d thuis | overslaan |
-| 5 | Een dobbelspel met functie, constante en vaste opbouw | huiswerk | huiswerk |
-| 6 | `datetime`, `from ... import`, een bestand `random.py`, `help()` | overslaan | a tot c in de les, d tot f thuis |
-| 7 | De quiz van D1.19 met geschudde vragen | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | demo | Drie wensen (op papier) | samen | samen |
+| 2 | vastzetting | Van wens naar regel code (op papier) | samen | samen |
+| 3 | vastzetting | Een loting bouwen; testen met toeval | in de les | in de les |
+| 4 | vastzetting | Vier kapotte programma's: eerst de foutmelding lezen | a en b in de les, c en d thuis | overslaan |
+| 5 | verdieping | Een dobbelspel met functie, constante en vaste opbouw | huiswerk | huiswerk |
+| 6 | verdieping | `datetime`, `from ... import`, een bestand `random.py`, `help()` | overslaan | a tot c in de les, d tot f thuis |
+| 7 | synthese | De quiz van D1.19 met geschudde vragen | extra | extra |
 
-Huiswerk is voor havo ongeveer 25 minuten, voor vwo ongeveer 30 minuten; de leerlingen kijken het zelf na met de antwoorden. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 3a.
+Huiswerk is voor havo ongeveer 25 minuten, voor vwo ongeveer 30 minuten; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4). Let op:
 
@@ -193,10 +195,10 @@ Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Na `import math` kun je `sqrt(16)` schrijven | Moment 1, A; `name 'sqrt' is not defined` | Zeg bij elke aanroep: eerst de bibliotheek, dan de punt | Slide 7, klik 2 en 3 | hypothese |
+| Na `import math` kun je `sqrt(16)` schrijven | Moment 2, A; `name 'sqrt' is not defined` | Zeg bij elke aanroep: eerst de bibliotheek, dan de punt | Slide 7, klik 2 en 3 | hypothese |
 | Elke bibliotheek moet je downloaden | Zoekt "random installeren" | Slide 7: de standaardbibliotheek zit bij Python | Slide 7, klik 5 | hypothese |
-| `randint(1, 6)` stopt vóór de 6 | Moment 2, B | Lees op slide 9 "including both end points" samen | Twee functies, twee afspraken: lees het | hypothese |
-| Elke functie geeft iets terug | `namen = random.shuffle(namen)`; moment 3, A | Lees bij elke functie eerst "eruit" | Slide 11 | hypothese |
+| `randint(1, 6)` stopt vóór de 6 | Moment 3, B | Lees op slide 9 "including both end points" samen | Twee functies, twee afspraken: lees het | hypothese |
+| Elke functie geeft iets terug | `namen = random.shuffle(namen)`; moment 4, A | Lees bij elke functie eerst "eruit" | Slide 11 | hypothese |
 | Steeds andere uitvoer is een fout | "Mijn programma is kapot" | Slide 7, klik 5 | Opdracht 3d: wat kun je wel controleren? | hypothese |
 | `math.pi` is een functie | `math.pi()` en `'float' object is not callable` | Op de kaart: geen haakjes | De kaart | hypothese |
 | Je bestand mag heten als de bibliotheek | Bestand `random.py`, een `AttributeError` | Schrijf bij opdracht 3 `loting.py` voor | Andere bestandsnaam; vwo verklaart het in 6d | hypothese |
@@ -204,7 +206,7 @@ Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`).
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - Uitvoer met toeval is op de slides een voorbeeld (een worp van 4, de volgorde Daan, Sam, Noor). Bij echt uitvoeren is het elke keer anders.

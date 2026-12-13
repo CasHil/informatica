@@ -189,7 +189,7 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet het programma van opdracht 4 zo mogelijk klaar.
 - Slide 9 (`FoutLezer`) en slide 11 (`FoutZoeker`) komen uit `components/` van deze les en hangen alleen aan het kliknummer.

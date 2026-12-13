@@ -14,7 +14,7 @@ Wat spreek je af voor je typt?
 <!--
 Les P.3, derde les van het eindproject. Vorige les: P.2 Eisen opstellen. Volgende les: P.4 Samenwerken: taken, planning en versiebeheer.
 Klaarleggen: wisbordjes en stiften, de eisenlijst van elke groep (mijlpaal 2), het werkblad (één per leerling, de bladen één per groep), A3-papier of grote vellen voor de schetsen en het lagenplaatje, exit-tickets.
-Het beoordelingsmodel staat in de antwoorden van P.1 onder "Beoordeling eindproject". Deze les is mijlpaal 3 (het ontwerp) en onderdeel 3 (ontwerp, 10 procent, samen).
+Deze les is mijlpaal 3 (het ontwerp, onderdeel 3 van het eindproject, 10 procent, samen).
 -->
 
 ---
@@ -93,7 +93,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Bewust na de ontdekking: de klas heeft net zelf gezien waarom een afspraak nodig is.
+DOELEN (0:11 tot 0:12). Na de ontdekking: de klas heeft net zelf gezien waarom een afspraak nodig is.
 Per doel een werkwoord en hoe je het laat zien: een kaart waar de buurgroep een aanroep van kan maken, een schets met de drie vragen beantwoord, en de laag noemen die verandert.
 Waarom dit ertoe doet: drie of vier mensen bouwen straks tegelijk aan één programma. Zonder ontwerp gaat het mis op de plek waar hun werk samenkomt, en die plek zie je pas als alles klaar is.
 Eén zin over het project: dit is mijlpaal 3, het ontwerp. Het telt voor 10 procent van het cijfer, voor de hele groep.
@@ -252,7 +252,7 @@ Wat typ je, en wat komt eruit? Schrijf het op je wisbordje.
 <Timer :minuten="5" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:32). Ik doe: de kaart van tel_komers, slide 7. Wij doen: samen de kaart van genoeg_spelers (erin: een getal en een minimum; eruit: waar of niet waar; voorbeeld: genoeg_spelers(8, 8) geeft True). Jij doet: elke groep schrijft op papier de kaart van één functie uit de eigen eisenlijst met een voorbeeld, en ruilt met de buurgroep.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:32). Ik doe: de kaart van tel_komers, slide 7. Wij doen: samen de kaart van genoeg_spelers (erin: een getal en een minimum; eruit: waar of niet waar; voorbeeld: genoeg_spelers(8, 8) geeft True). Jij doet: elke groep schrijft op papier de kaart van één functie uit de eigen eisenlijst met een voorbeeld, en ruilt met de buurgroep. Twijfelt een groep, dan geef ik geen voorbeeld voor maar vraag ik: "Welke aanroep typt een ander, en wat komt er precies terug?"
 De buurgroep schrijft een aanroep op het wisbordje en wat eruit komt, zonder de schrijvers iets te vragen. Daarna kijken de schrijvers: klopt het? Een kaart waaruit niemand een aanroep kan maken, heeft geen goed voorbeeld.
 Alle bordjes tegelijk omhoog: CONTROLE 4. Goed: een aanroep met een argument van het goede soort en een uitkomst van het goede soort, passend bij de kaart.
 Heeft minder dan 80% het goed, dan schrijven we de kaart van genoeg_spelers samen opnieuw, met een voorbeeld.
@@ -292,7 +292,7 @@ Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrij
 3. Welke laag verandert bij een nieuwe laptop?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Iedereen werkt alleen, op een briefje met naam en groep, en levert het in bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Antwoorden staan in de antwoorden.
+EXIT-TICKET (0:45 tot 0:49). Iedereen werkt alleen, op een briefje met naam en groep, en levert het in bij de deur. Per vraag het doel: vraag 1 doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vraag het percentage goed en fout (zie het lesplan). Vraag 1 goed: naam, erin en eruit met soort, en voorbeeld met uitkomst. Vraag 2 goed: tekst die zegt wat mis is en wat wel kan. Vraag 3 goed: fysieke laag (en evt. logische laag), niet de toepassingslaag.
 Ik leg de briefjes per groep naast elkaar: schrijven twee leerlingen van één groep een kaart die niet bij elkaar past, dan weet ik welke afspraak nog niet is gemaakt.
 -->
 

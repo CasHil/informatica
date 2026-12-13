@@ -91,7 +91,7 @@ Je speelt drie keer de computer: links de code, rechts de vakjes, onder het sche
 | 3 | "Het vakje bestaat al. Ik stop er 25 in. De 10 is weg, voorgoed." |
 | 4 | "Dezelfde regel als regel 2, andere uitvoer. Het hangt af van wat er nu in het vakje zit." |
 
-Geef daarna de woorden: variabele, waarde, toekennen.
+Geef daarna de woorden: variabele, waarde, toekennen. Sluit af met moment 1 op het wisbordje: "Is `"score"` met aanhalingstekens een variabele, ja of nee?" (nee).
 
 **Slide 9, 3 minuten.** Vraag voor klik 2: "Wat komt er in het vakje b: de letter a of een getal?"
 
@@ -102,6 +102,8 @@ Geef daarna de woorden: variabele, waarde, toekennen.
 | 3 | "In a gaat 7. Over b staat niets in deze regel, dus b blijft 5." |
 | 4 | "Ik kijk in a: 7. In b: 5. Op het scherm komt 7 5." |
 
+Stel daarna moment 2 op het wisbordje: "In `a = 5`: wat is de waarde, `a` of `5`?" (`5`).
+
 **Slide 11, 3 minuten.** Vraag voor klik 2: "Bij wiskunde is punten = punten + 1 onzin. Is dit dan een fout?" Laat stemmen met de hand.
 
 | Klik | Wat je zegt |
@@ -110,7 +112,7 @@ Geef daarna de woorden: variabele, waarde, toekennen.
 | 2 | "Ik lees = als wordt: punten wordt punten plus 1. Eerst rechts: 10 plus 1 is 11. Dan links: 11 gaat in punten." |
 | 3 | "print laat zien wat er nu in het vakje zit: 11." |
 
-Zeg vanaf nu bij elke `=` hardop "wordt".
+Zeg vanaf nu bij elke `=` hardop "wordt". Stel moment 4 op het wisbordje: "Is `print(punten)` een toekenning, ja of nee?" (nee).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -118,29 +120,35 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | `eerste` en `tweede` met Sam en Noor | A (`Noor Sam`) | 1 en 2 | Twee vakjes op het bord, een leerling vult ze in |
-| 2 | 12 | `beurt` twee keer plus 1 | C (3) | 1 en 2 | Regel 2 hardop lezen met "wordt" |
-| 3 | 14 | Welke naam mag niet? | C (`1e_speler`) | 3 | De regels van slide 13 langs elk antwoord |
-| 4 | 15 | Uitvoer van opdracht 2 | `0 3 5` | 1 | Opdracht 3a klassikaal op het bord |
+| 1 | 8 | Is `"score"` met aanhalingstekens een variabele, ja of nee? | Nee | 1 | Vergelijk `print("score")` met `print(score)` op het bord |
+| 2 | 9 | In `a = 5`: wat is de waarde, `a` of `5`? | `5` | 1 | Wijs op het vakje op slide 9: `a` is het etiket, `5` zit erin |
+| 3 | 10 | `eerste` en `tweede` met Sam en Noor | A (`Noor Sam`) | 1 en 2 | Twee vakjes op het bord, een leerling vult ze in |
+| 4 | 11 | Is `print(punten)` een toekenning, ja of nee? | Nee | 2 | Wijs `=` aan: alleen een regel met `=` kent een waarde toe |
+| 5 | 12 | `beurt` twee keer plus 1 | C (3) | 1 en 2 | Regel 2 hardop lezen met "wordt" |
+| 6 | 14 | Welke naam mag niet? | C (`1e_speler`) | 3 | De regels van slide 13 langs elk antwoord |
+| 7 | 15 | Uitvoer van opdracht 2 | `0 3 5` | 1 | Opdracht 3a klassikaal op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (`Noor Noor`): `tweede` zit volgens de leerling vast aan `eerste`. Terug naar slide 9, klik 2 en 3. C (`Sam Sam`): de eerste waarde blijft. Terug naar slide 8, klik 3.
-- Moment 2, D (foutmelding): de leerling leest `=` als "is gelijk aan". B (2): bij regel 3 de oude waarde 1 gepakt.
-- Moment 3, D (`Score`): mag wel, maar is een ander vakje dan `score`. A of B: de leerling denkt dat cijfers of `_` nergens mogen.
-- Moment 4, `0 3 0`: `bonus` verandert mee met `munten`. `5 3 5`: regel 5 overgeslagen. `0 3 4`: bij regel 4 de oude waarde van `munten` gepakt.
+- Moment 1, ja: de leerling verwart de naam van een vakje met tekst tussen aanhalingstekens.
+- Moment 2, `a`: de leerling verwart de naam van het vakje met de inhoud.
+- Moment 3, B (`Noor Noor`): `tweede` zit volgens de leerling vast aan `eerste`. Terug naar slide 9, klik 2 en 3. C (`Sam Sam`): de eerste waarde blijft. Terug naar slide 8, klik 3.
+- Moment 4, ja: de leerling denkt dat elke regel met een variabelenaam iets verandert. `print` kijkt alleen in het vakje.
+- Moment 5, D (foutmelding): de leerling leest `=` als "is gelijk aan". B (2): bij regel 3 de oude waarde 1 gepakt.
+- Moment 6, D (`Score`): mag wel, maar is een ander vakje dan `score`. A of B: de leerling denkt dat cijfers of `_` nergens mogen.
+- Moment 7, `0 3 0`: `bonus` verandert mee met `munten`. `5 3 5`: regel 5 overgeslagen. `0 3 4`: bij regel 4 de oude waarde van `munten` gepakt.
 
 **Slide 15, 5 minuten: werkblad opdracht 2.**
 
 1. Vul regel 1 en 2 hardop in op het bord: "munten wordt 4. levens bestaat nog niet, daar zet ik een streepje."
 2. Regel 3 en 4 in tweetallen: de een zegt hardop wat er gebeurt, de ander schrijft. Vraag een tweetal: "Wat staat er rechts? Wat zit daar nu in?"
-3. Regel 5 en 6 alleen. Daarna de uitvoer op het wisbordje (moment 4).
+3. Regel 5 en 6 alleen. Daarna de uitvoer op het wisbordje (moment 7).
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Begin pas als moment 4 goed ging. Anders doe je eerst opdracht 3a klassikaal en vervalt de wisselpuzzel.
+**Slide 16, 9 minuten.** Begin pas als moment 7 goed ging. Anders doe je eerst opdracht 3a klassikaal en vervalt de wisselpuzzel.
 
-De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 4 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig.
+De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -154,7 +162,7 @@ De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 
 | 5e | verdieping | Drie waarden doorschuiven | extra | extra |
 | 6 | synthese | Een eigen programma op de computer | huiswerk | huiswerk |
 
-Loop eerst langs wie bij moment 1 of 4 fout had: laat vakjes tekenen en hardop "wordt" zeggen. Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Loop eerst langs wie bij moment 3 of 7 fout had: laat vakjes tekenen en hardop "wordt" zeggen. Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 
 **Slide 17, 3 minuten: de wisselpuzzel.** Havo ziet hem nu voor het eerst. Jij bedient de slide, de klas zegt de regels.
 
@@ -192,17 +200,17 @@ Na de les: vraag 1 `9 2` … %, `9 9` … %, `2 2` … %, anders … %. Vraag 2 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `b = a` koppelt `b` aan `a` | 7 in voorspelronde 3, B bij moment 1, `9 9` op het exit-ticket | Voorspelronde 3 vóór de uitleg | Slide 9, klik 2 en 3: "Er loopt geen draadje." | Du Boulay (1986), "Some difficulties of learning to program" |
-| `=` betekent "is gelijk aan" | D bij moment 2; schrijft `5 = aantal` | Lees vanaf slide 11 elke `=` als "wordt" | Opdracht 5a | Du Boulay (1986), "Some difficulties of learning to program" |
+| `b = a` koppelt `b` aan `a` | 7 in voorspelronde 3, B bij moment 3, `9 9` op het exit-ticket | Voorspelronde 3 vóór de uitleg | Slide 9, klik 2 en 3: "Er loopt geen draadje." | Du Boulay (1986), "Some difficulties of learning to program" |
+| `=` betekent "is gelijk aan" | D bij moment 5; schrijft `5 = aantal` | Lees vanaf slide 11 elke `=` als "wordt" | Opdracht 5a | Du Boulay (1986), "Some difficulties of learning to program" |
 | De computer leest een toekenning van links naar rechts | Weet niet wat er bij `b = a` in `b` komt | De twee vaste zinnen op slide 8 en 9 | Eerst rechts, dan links | hypothese |
 | Een variabele onthoudt zijn oude waarden | Verwacht dat wisselen in twee regels lukt | "De 10 is weg, voorgoed" (slide 8) | Slide 8, klik 3; de wisselpuzzel | hypothese |
 | `print("score")` en `print(score)` doen hetzelfde | A bij voorspelronde 1; fout bij opdracht 3c | Slide 8, klik 2 | Met aanhalingstekens tekst, zonder een naam | hypothese |
 | De computer begrijpt de naam | Verwacht een fout bij `leeftijd = "Yara"` | Twee programma's naast elkaar (slide 13) | Voor de computer zijn `x` en `leeftijd` gelijk | Pea (1986), "Language-independent conceptual bugs in novice programming" |
-| Hoofdletters maken niet uit | `NameError` bij `Score` en `score` | Slide 13 | Moment 3, antwoord D bespreken | hypothese |
+| Hoofdletters maken niet uit | `NameError` bij `Score` en `score` | Slide 13 | Moment 6, antwoord D bespreken | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3 alleen voor opdracht 6 (huiswerk, of in de les voor wie klaar is). In Thonny laat het venster "Variables" de vakjes zien.
 - Slide 17 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

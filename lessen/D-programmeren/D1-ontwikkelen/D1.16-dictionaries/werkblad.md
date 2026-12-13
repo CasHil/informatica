@@ -108,14 +108,15 @@ print(hoofdsteden[0])
 
 ## Opdracht 3: de kantine
 
-Doe dit op de computer. Begin met deze twee regels:
+Doe dit op de computer. Dit programma zoekt een prijs op:
 
 ```python
 prijzen = {"cola": 2.5, "thee": 2.0, "tosti": 3.5}
 keuze = input("Wat wil je bestellen? ")
+print("Dat kost", prijzen[keuze], "euro")
 ```
 
-**a.** Maak het programma af. Staat de keuze op de kaart, dan print het programma de prijs, bijvoorbeeld `Dat kost 3.5 euro`. Staat de keuze er niet op, dan print het `Dat hebben we niet`. Test met `tosti` en met `pizza`.
+**a.** Voorspel wat het programma doet bij `tosti` en bij `pizza`. Voer het programma uit en vergelijk. Pas het daarna aan met `if keuze in prijzen:`, zodat het bij `pizza` niet stopt met een foutmelding maar `Dat hebben we niet` print.
 
 **b.** De kantine verkoopt voortaan ook soep voor 3.0 euro, en de tosti wordt 4.0 euro. Regel dat met twee nieuwe regels direct onder regel 1. Verander regel 1 zelf niet. Test met `soep` en met `tosti`.
 

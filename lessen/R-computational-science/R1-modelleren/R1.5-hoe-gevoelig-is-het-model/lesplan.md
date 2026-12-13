@@ -18,9 +18,9 @@
 
 Aan het eind van de les kan de leerling:
 
-1. de gevoeligheid van een model voor één instelling **uitrekenen**: de instelling 10% veranderen, het model opnieuw draaien en het verschil in procenten uitdrukken (toepassen). Je laat het zien bij controle 1 en 5 en exit-ticket vraag 1.
-2. **aanwijzen** welke instelling op een gegeven moment het gevoeligst is (toepassen). Je laat het zien bij controle 2 en 3 en exit-ticket vraag 2.
-3. een uitkomst als bereik **opschrijven** als een instelling onzeker is, zoals "tussen 525 en 775" (toepassen). Je laat het zien bij controle 4 en exit-ticket vraag 3.
+1. de gevoeligheid van een model voor één instelling **uitrekenen**: de instelling 10% veranderen, het model opnieuw draaien en het verschil in procenten uitdrukken (toepassen). Je laat het zien bij controle 1, 2 en 6 en exit-ticket vraag 1.
+2. **aanwijzen** welke instelling op een gegeven moment het gevoeligst is (toepassen). Je laat het zien bij controle 3 en 4 en exit-ticket vraag 2.
+3. een uitkomst als bereik **opschrijven** als een instelling onzeker is, zoals "tussen 525 en 775" (toepassen). Je laat het zien bij controle 5 en exit-ticket vraag 3.
 
 De doelen komen pas op slide 6: de klas ziet eerst zelf dat niet elke 10% even zwaar telt.
 
@@ -31,17 +31,17 @@ De doelen komen pas op slide 6: de klas ziet eerst zelf dat niet elke 10% even z
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over een lus | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 tot 5 | Geeft het algenmodel, bedient de grafiek | Stemt, noemt een percentage |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:12 | Voordoen | 7 en 8 | Doet één meting voor, controle 1 | Zegt mee, schrijft op |
-| 0:17 | Uitleg: volgorde van invloed | 9 en 10 | Zet drie percentages op volgorde, controle 2 | Schrijft een letter op |
-| 0:20 | Uitleg: het moment telt | 11 tot 13 | Laat gokken, toont dag 30, controle 3 | Gokt, schrijft op |
-| 0:24 | Uitleg: een bereik | 14 en 15 | Draait het model twee keer, controle 4 | Voorspelt, schrijft op |
-| 0:28 | Begeleide inoefening | 16 | Ik doe, wij doen, jij doet | Werkblad opdracht 1, controle 5 |
+| 0:12 | Voordoen | 7 en 8 | Doet één meting voor, controle 1 en 2 | Zegt mee, schrijft op |
+| 0:17 | Uitleg: volgorde van invloed | 9 en 10 | Zet drie percentages op volgorde, controle 3 | Schrijft een letter op |
+| 0:20 | Uitleg: het moment telt | 11 tot 13 | Laat gokken, toont dag 30, controle 4 | Gokt, schrijft op |
+| 0:24 | Uitleg: een bereik | 14 en 15 | Draait het model twee keer, controle 5 | Voorspelt, schrijft op |
+| 0:28 | Begeleide inoefening | 16 | Ik doe, wij doen, jij doet | Werkblad opdracht 1, controle 6 |
 | 0:34 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 5 minuten, en de klas zegt de drie stappen zelf.
 
-> **Loopt de les uit?** Sla slide 11 (de gok voor dag 30) over; de klas ontdekt dag 30 dan in opdracht 2. Laat iedereen in het zelfstandig werken alleen opdracht 2 maken. Sla controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 11 (de gok voor dag 30) over; de klas ontdekt dag 30 dan in opdracht 2. Laat iedereen in het zelfstandig werken alleen opdracht 2 maken. Sla controle 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -91,7 +91,7 @@ Helpende vragen: "Waarom is de uitkomst bij start niet ook 10% hoger?" en "Wat v
 | 3 | "Hoeveel meer is het? Het verschil delen door de basis, keer 100. Door de basis, want ik vergelijk met waar ik begon." |
 | 4 | "Afgerond op één decimaal: 18,2. Groei 10% hoger geeft 18,2% meer algen." |
 
-Laat de klas daarna de drie stappen zelf zeggen: verander één ding, draai opnieuw, deel het verschil door de basis. Haakt iemand af, laat dan de balk van slide 4 zien en ga een klik terug.
+Laat de klas daarna de drie stappen zelf zeggen: verander één ding, draai opnieuw, deel het verschil door de basis. Vraag op het wisbordje: "Een model geeft met de gewone waarden 400, en met 10% hogere groei 460. Is 460 de basis, ja of nee?" (controle 1). Haakt iemand af, laat dan de balk van slide 4 zien en ga een klik terug.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -99,31 +99,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Groei van 200 naar 230: hoeveel procent? | A (15%) | 1 | Voorbeeld op het bord: van 100 naar 120 |
-| 2 | 10 | Eén instelling nauwkeuriger meten voor dag 12? | B (groei) | 2 | Terug naar slide 4, klik 4 |
-| 3 | 13 | Voorspelling voor dag 60: wat meet je goed? | C (maximum) | 2 | Zet dag 5 en dag 30 naast elkaar |
-| 4 | 15 | Maximum 900 tot 1100: bereik op dag 30? | D (900 tot 1100) | 3 | Slide 14, terug tot klik 3 |
-| 5 | 16 | Opdracht 1c: percentage van vertrek, en de volgorde | −7,3%; groei, start, vertrek | 1 en 2 | Doe opdracht 1c samen |
+| 1 | 7 | Gewone waarden geven 400, 10% hogere groei geeft 460. Is 460 de basis, ja of nee? | Nee | 1 | Zeg: de basis is altijd de uitkomst met de onveranderde waarden (400) |
+| 2 | 8 | Groei van 200 naar 230: hoeveel procent? | A (15%) | 1 | Voorbeeld op het bord: van 100 naar 120 |
+| 3 | 10 | Eén instelling nauwkeuriger meten voor dag 12? | B (groei) | 2 | Terug naar slide 4, klik 4 |
+| 4 | 13 | Voorspelling voor dag 60: wat meet je goed? | C (maximum) | 2 | Zet dag 5 en dag 30 naast elkaar |
+| 5 | 15 | Maximum 900 tot 1100: bereik op dag 30? | D (900 tot 1100) | 3 | Slide 14, terug tot klik 3 |
+| 6 | 16 | Opdracht 1c: percentage van vertrek, en de volgorde | −7,3%; groei, start, vertrek | 1 en 2 | Doe opdracht 1c samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (30%): niet door de basis gedeeld. C (30): het verschil in plaats van een percentage. D (115%): nieuw gedeeld door oud.
-- Moment 2, A (start): denkt dat het begin het meest telt omdat het eerst komt. C (maximum): kiest het grootste getal. D: denkt dat elke fout even zwaar telt.
-- Moment 3, B (groei): neemt het antwoord van dag 12 over. D: alles even zwaar.
-- Moment 4, A (0 tot 1100): een bereik dat niets zegt. B (precies 1000): geen bereik. C (656 tot 1000): rekent met dag 12.
-- Moment 5: wie deelt door 2974 gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, heeft de volgorde goed maar de richting niet.
+- Moment 1, ja: de leerling verwart de basis met de nieuwe uitkomst na het veranderen van een instelling.
+- Moment 2, B (30%): niet door de basis gedeeld. C (30): het verschil in plaats van een percentage. D (115%): nieuw gedeeld door oud.
+- Moment 3, A (start): denkt dat het begin het meest telt omdat het eerst komt. C (maximum): kiest het grootste getal. D: denkt dat elke fout even zwaar telt.
+- Moment 4, B (groei): neemt het antwoord van dag 12 over. D: alles even zwaar.
+- Moment 5, A (0 tot 1100): een bereik dat niets zegt. B (precies 1000): geen bereik. C (656 tot 1000): rekent met dag 12.
+- Moment 6: wie deelt door 2974 gebruikt de verkeerde basis. Wie 7,3 zonder min-teken schrijft, heeft de volgorde goed maar de richting niet.
 
 **Slide 16, 6 minuten: werkblad opdracht 1.** Het model van een app, met dezelfde aanpak.
 
 - 1a doe jij voor op het bord (start: 10,0%); de klas zegt de stappen.
 - 1b in tweetallen (groei: 20,7%).
-- 1c alleen (vertrek: −7,3%). Daarna op het wisbordje het percentage en de volgorde: moment 5.
+- 1c alleen (vertrek: −7,3%). Daarna op het wisbordje het percentage en de volgorde: moment 6.
 
 Zeg erbij: het min-teken zegt de richting, de grootte zegt de gevoeligheid.
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Begin pas als moment 4 en 5 goed gingen; doe anders eerst opdracht 1c klassikaal.
+**Slide 17, 12 minuten.** Begin pas als moment 5 en 6 goed gingen; doe anders eerst opdracht 1c klassikaal.
 
 De slide geeft de route: basis maakt opdracht 2 en 3, verdieping opdracht 2, 4 en 5. Opdracht 2 doen leerlingen in tweetallen die jij samenstelt: de bestuurder typt en zegt hardop wat hij doet, de navigator denkt mee; na drie minuten wisselen ze. De rest maken ze alleen. Wie klaar is, begint aan opdracht 6.
 
@@ -172,15 +174,15 @@ Deze les is alleen voor vwo. Binnen vwo zijn er twee routes:
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | 10% fout in een instelling geeft 10% fout in de uitkomst | Gokt bij elke klik op slide 4 10% | Laat vóór elke klik een percentage noemen | Slide 4: 4,3%, 18,2% en 5,1% naast elkaar | hypothese |
-| De gevoeligste instelling is dat altijd | Moment 3, B | Laat op slide 11 eerst voorspellen | Slide 12: op dag 30 telt alleen het maximum | hypothese |
-| Delen door de nieuwe uitkomst | Moment 1, D | Slide 7, klik 3: "vergeleken met waar ik begon" | Noem eerst de basis | hypothese |
-| Eén getal is het antwoord | Moment 4, B; exit-ticket vraag 3 | Slide 14: "Eén getal doet alsof je meer weet dan je weet" | Draai het model twee keer | hypothese |
+| De gevoeligste instelling is dat altijd | Moment 4, B | Laat op slide 11 eerst voorspellen | Slide 12: op dag 30 telt alleen het maximum | hypothese |
+| Delen door de nieuwe uitkomst | Moment 1, ja; moment 2, D | Slide 7, klik 3: "vergeleken met waar ik begon" | Noem eerst de basis | hypothese |
+| Eén getal is het antwoord | Moment 5, B; exit-ticket vraag 3 | Slide 14: "Eén getal doet alsof je meer weet dan je weet" | Draai het model twee keer | hypothese |
 | Een min-teken betekent minder gevoelig | Volgorde op teken in plaats van grootte (opdracht 1d) | Slide 9: de grootte telt, het teken is de richting | "Groei 10% lager geeft 19,9% minder: even gevoelig" | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 2 tot en met 6. De getallen zijn nagerekend met Python 3.13; de code geeft geen foutmeldingen.
+- Computers met Python (bijvoorbeeld Thonny) voor opdracht 2 tot en met 6.
 - Het algenmodel en het app-model zijn bedoeld om mee te rekenen; het zijn geen metingen.
-- Slide 4 en 12 rekenen hetzelfde model door in JavaScript en geven dezelfde uitkomsten als Python.
+- Slide 4 en 12 tonen hetzelfde algenmodel als opdracht 2.

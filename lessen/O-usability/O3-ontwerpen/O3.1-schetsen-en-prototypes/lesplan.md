@@ -130,7 +130,7 @@ Wat een fout antwoord betekent:
 
 1. Ik doe, 1 minuut: scherm 1 op het bord, met een dikke rand om Reserveer en een pijl.
 2. Wij doen, 2 minuten: scherm 2 (Bevestig) en 3 (Gelukt). Vraag per scherm: "Wat staat erop? Waar tik je?"
-3. Jij doet, 2 minuten: scherm 4 alleen. Welke toestand mist nog?
+3. Jij doet, 2 minuten: scherm 4 alleen. Welke toestand mist nog? Loopt iemand vast, help dan met een vraag ("Wat kan er misgaan op het moment dat de tester op Bevestig tikt?").
 4. Moment 5, 1 minuut.
 
 ## Zelfstandig werken
@@ -166,7 +166,7 @@ Vooruitblik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: sc
 - **Havo:** een papieren prototype met minstens vier schermen, de tabel en één test met de buur (opdracht 3). Opdracht 4 is huiswerk.
 - **Vwo:** hetzelfde in iets minder tijd, en opdracht 4 in de les: twee keuzes met een model en een verwachting. Dat bereidt de onderbouwing van O3.3 voor.
 - **Sneller klaar:** opdracht 6.
-- **Meer steun nodig:** teken scherm 1 van opdracht 3 samen en vul die rij van de tabel in (zie de antwoorden). Vraag per scherm: "Waar tikt de tester? Waar gaat hij heen?"
+- **Meer steun nodig:** teken scherm 1 van opdracht 3 samen en vul die rij van de tabel in (titel "Mijn reserveringen", knop "Zeg af" naar scherm 2). Vraag per scherm: "Waar tikt de tester? Waar gaat hij heen?"
 
 ## Misconcepties
 
@@ -186,7 +186,7 @@ Vooruitblik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: sc
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Per leerling twee vellen papier (half A4 of A5) en een stift. Wisbordjes, briefjes voor het exit-ticket. Geen computers.
 - Voor jouw demo op slide 15: vier kaartjes (A6), zelf getekend: de drie schermen van slide 9 en "Verlengen kan niet".
 - Er zijn geen echte merken of personen gebruikt.

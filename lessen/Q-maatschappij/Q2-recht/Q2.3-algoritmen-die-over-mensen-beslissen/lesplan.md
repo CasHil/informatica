@@ -184,7 +184,7 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 (`Proefrit`) is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 7 (`Besluitlijn`) en slide 10 (`Brief`) hangen alleen aan het kliknummer.
 - Thuis een computer met Python 3.11 of nieuwer voor opdracht 4 en 6. De uitvoer van opdracht 4 staat in de antwoorden.

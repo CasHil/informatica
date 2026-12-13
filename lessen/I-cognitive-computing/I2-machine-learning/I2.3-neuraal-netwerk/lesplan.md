@@ -78,7 +78,7 @@ Helpende vragen: "Wat doet b?" en "Wat gebeurt er met de som als w1 groter wordt
 
 **Slide 15, 3 minuten.** Loop de code regel voor regel na bij `netwerk(1, 0)`, met de waarden hardop: "h1: 1 keer 1 plus 1 keer 0 plus 0 is 1, groter dan nul: 1. h2: 1 plus 0 min 1 is 0: niet groter dan nul, dus 0. Het laatste neuron krijgt 1 en 0: uitvoer 1." Vraag bij elke regel welk neuron van slide 11 het is. Haakt iemand af, ga dan terug naar slide 11.
 
-**Slide 17, 2 minuten.** Laat eerst voorspellen hoeveel knopstanden het netwerk heeft. Tel hardop: 3 + 3 + 3 = 9 knoppen.
+**Slide 17, 2 minuten.** Laat eerst voorspellen hoeveel knopstanden het netwerk heeft. Tel hardop: 3 + 3 + 3 = 9 knoppen. Stel daarna moment 6 op het wisbordje ("Hoort invoer `x1` bij de knoppen van een neuron, ja of nee?") en pas het tellen toe op een nieuw voorbeeld: "Een neuron heeft drie invoeren. Hoeveel knoppen heeft het?" (4: drie gewichten en één bias.)
 
 ## Voordoen (hardop denken)
 
@@ -109,6 +109,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 12 | Wat is de invoer van het laatste neuron? | B (h1 en h2) | 3 | Slide 11, klik 3: wijs de pijlen aan |
 | 4 | 14 | Wanneer geeft het netwerk 1 (opdracht 3)? | A (als x1 en x2 gelijk zijn) | 3 | Vul de tabel samen in op het bord |
 | 5 | 16 | Wat is `h2 = neuron(x1, x2, 1, 1, -1)`? | C (een neuron dat EN rekent) | 3 | Laat elk argument van `neuron` benoemen |
+| 6 | 17 | Hoort invoer `x1` bij de knoppen van een neuron, ja of nee? | Nee | 3 | Wijs op slide 5 het verschil aan: `x1`, `x2` zijn invoeren; `w1`, `w2`, `b` zijn knoppen |
 
 Wat een fout antwoord betekent:
 
@@ -117,11 +118,12 @@ Wat een fout antwoord betekent:
 - Moment 3, A: de lagen niet gezien. C: h2 vergeten. D: bias verward met invoer.
 - Moment 4, D: alleen naar de eerste rij gekeken. C: verward met OF.
 - Moment 5, A: h2 verward met h1. B: h2 verward met het laatste neuron.
+- Moment 6, Ja: de leerling haalt de invoeren door elkaar met de gewichten en de bias waaraan het netwerk draait.
 
 **Slides 13 en 14, 6 minuten: werkblad opdracht 3.** Een nieuw netwerk (h1: 1, 1, −1; h2: −1, −1, 1; uit: 1, 1, 0).
 
 1. Rij (0, 0) doe jij voor met drie klikken; die rij staat al op het werkblad.
-2. Rij (0, 1) samen: de klas zegt h1, h2 en uit voor (0, 0, 0).
+2. Rij (0, 1) doe je samen met de klas op wisbordjes. Help met een vraag ("Welke invoer krijgt het laatste neuron?"), niet met het antwoord. (h1 = 0, h2 = 0, uit = 0.)
 3. Rij (1, 0) en (1, 1) alleen, 2 minuten. Daarna moment 4.
 
 ## Zelfstandig werken
@@ -178,7 +180,7 @@ Na de les: vraag 1: 0 … %, −1 … %, anders … %. Vraag 2 goed … %. Vraag
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 6 (mag thuis); er zijn geen extra bibliotheken nodig.
-- Slide 3, 4 en 9 zijn interactief en hangen niet aan het kliknummer. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
+- Slide 3, 4 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

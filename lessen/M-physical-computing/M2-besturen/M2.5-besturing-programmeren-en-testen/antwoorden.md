@@ -145,8 +145,9 @@ Niveaus voor de regelvraag (0 tot 3): 0 kan het niet; 1 leest voor; 2 legt uit w
 | --- | --- | --- | --- |
 | Ophaalvraag | 2 | A (21,5) | B: vermenigvuldigd; C: omrekening vergeten; D: de factor zelf |
 | 1 | 8 | C (open) | B: niet gerekend of start niet afgetrokken; A: "if not deur" verkeerd gelezen; D: verwart met de kamer |
-| 2 | 10 | B (precies 3000 ms) | A, D: gewoon geval; C: ongeldig geval |
-| 3 | 12 | D (je weet niet welke aanpassing hielp) | A: snelheid als winst; B, C: de fout buiten de eigen aanpassing gezocht |
+| 2 | 8 | Nee | Ja: sensorwaarde en variabele `toestand` door elkaar gehaald |
+| 3 | 10 | B (precies 3000 ms) | A, D: gewoon geval; C: ongeldig geval |
+| 4 | 12 | D (je weet niet welke aanpassing hielp) | A: snelheid als winst; B, C: de fout buiten de eigen aanpassing gezocht |
 
 ## Het exit-ticket
 

@@ -68,7 +68,11 @@ Veelgemaakte fout: "Daan klinkt harder". De bitdiepte bepaalt niet het volume.
 
 ## Opdracht 6
 
-**a.** (T2)
+**a.** (T1) 17 regels: `0 2`, `1 4`, `2 3`, `3 1`, `4 -2`, `5 -4`, `6 -3`, `7 -1`, `8 2`, `9 4`, `10 3`, `11 1`, `12 -2`, `13 -4`, `14 -3`, `15 -1`, `16 2`. Dat is lijst C.
+
+**b.** (T1) Met `range(0, 17, 2)` krijg je **lijst B** (2, 3, -2, -3, 2, 3, -2, -3, 2). Met `range(0, 17, 4)` krijg je **lijst A** (2, -2, 2, -2, 2). Hoe groter de stap, hoe minder vaak je meet.
+
+**c.** (T2)
 
 ```python
 def geluidgrootte(frequentie, bytes_per_sample, kanalen, seconden):
@@ -78,10 +82,6 @@ print(geluidgrootte(44100, 2, 2, 60))
 ```
 
 Uitvoer: `10584000`.
-
-**b.** (T1) 17 regels: `0 2`, `1 4`, `2 3`, `3 1`, `4 -2`, `5 -4`, `6 -3`, `7 -1`, `8 2`, `9 4`, `10 3`, `11 1`, `12 -2`, `13 -4`, `14 -3`, `15 -1`, `16 2`. Dat is lijst C.
-
-**c.** (T1) Met `range(0, 17, 2)` krijg je **lijst B** (2, 3, -2, -3, 2, 3, -2, -3, 2). Met `range(0, 17, 4)` krijg je **lijst A** (2, -2, 2, -2, 2). Hoe groter de stap, hoe minder vaak je meet.
 
 **d.** (T2) (vwo)
 
@@ -103,7 +103,7 @@ Uitvoer: `1.333333333333333` en `4.0`. Met 2 bits liggen de niveaus op -4, -1,33
 
 **b.** (T1) 44 100 × 2 × 1 × 2,5 = **220 500 bytes**. Veelgemaakte fout: 88 200 (de 2,5 seconden vergeten).
 
-**c.** (T3) Een opname. Blaffen is geen reeks noten met een toonhoogte en een lengte, dus notenschrift kan het niet beschrijven. Een opname meet de golf, welk geluid het ook is.
+**c.** (I) Een opname. Blaffen is geen reeks noten met een toonhoogte en een lengte, dus notenschrift kan het niet beschrijven. Een opname meet de golf, welk geluid het ook is.
 
 ## Exit-ticket
 

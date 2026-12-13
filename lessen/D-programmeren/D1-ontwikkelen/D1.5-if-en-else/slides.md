@@ -108,7 +108,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na het poortje: de leerlingen hebben dan zelf al gekozen op een vraag.
+DOELEN (0:10 tot 0:11). De doelen komen na het poortje: de leerlingen hebben dan zelf al gekozen op een vraag.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elk programma kiest. Klopt het wachtwoord? Is er nog saldo? Heb je het level gehaald? Zonder keuzes doet een programma voor iedereen hetzelfde.
 -->
@@ -134,7 +134,7 @@ Rij 3 is de valkuil: > betekent groter dan. 140 is niet groter dan 140. Vergelij
 Rij 4: != lees je als "is niet gelijk aan". 7 is niet gelijk aan 5, dus dat is waar.
 De tekens <= en < werken net zo, die staan op het werkblad. Het is-gelijk-teken komt op de volgende slide.
 Heeft minder dan 80% rij 3 goed, zet dan op het bord 140 >= 140 en 140 > 140 onder elkaar en laat de klas de uitkomst zeggen.
-Bewust nog niet: het type heet bool. Die naam noem ik één keer, meer niet.
+Nog niet: het type heet bool. Die naam noem ik één keer, meer niet.
 -->
 
 ---
@@ -219,6 +219,7 @@ Ik wijs eerst drie dingen aan in de code: het woord if, de dubbele punt aan het 
 Klik 1 tot en met 4: ik typ 150. De hardop-denkzinnen staan in het lesplan. Voor klik 3 voorspelt de klas: links of rechts?
 Klik 5 tot en met 7: ik typ 120. Voor klik 7 vraag ik: "Welke regels slaat Python over?" Regel 3 en 4. "Hoe weet Python waar het blok ophoudt?" Regel 5 springt niet meer in.
 Vier spaties is de afspraak. In Thonny en de meeste editors komen ze vanzelf na de dubbele punt.
+CONTROLE 3, wisbordje: "Is print("Stap maar in!") de voorwaarde, ja of nee?" (nee: de voorwaarde is lengte >= 140 achter if, de print hoort bij het blok eronder).
 -->
 
 ---
@@ -238,7 +239,7 @@ print("Volgende bezoeker.")
 <Keuze :opties="['alleen Volgende bezoeker.', 'Veel plezier. en Volgende bezoeker.', 'alle drie de regels', 'niets']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog. Let op: dit is niet hetzelfde programma als net. Regel 4 springt niet meer in.
+CONTROLE 4 (0:20 tot 0:22). Wisbordjes, tegelijk omhoog. Let op: dit is niet hetzelfde programma als net. Regel 4 springt niet meer in.
 Goed is B. Alleen regel 3 hoort bij de if. Regel 4 en 5 draaien altijd. Een bezoeker van 120 krijgt dus "Veel plezier." zonder dat hij in mag stappen.
 Wie A kiest, leest wat het programma bedoelt en niet wat er staat. De inspringing beslist, niet de betekenis van de tekst.
 Wie C kiest, denkt dat de if niets overslaat. Wie D kiest, denkt dat bij False het hele programma stopt.
@@ -294,7 +295,7 @@ print("klaar")
 <Keuze :opties="['gewonnen en klaar', 'verloren en klaar', 'gewonnen, verloren en klaar', 'alleen verloren']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:26 tot 0:28). Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:26 tot 0:28). Wisbordjes, tegelijk omhoog.
 Goed is B: 50 > 50 is False, dus het blok onder else draait. Regel 6 springt niet in en draait altijd.
 Wie A kiest, leest > als >=. Terug naar de rij 140 > 140.
 Wie C kiest, denkt dat beide blokken draaien. Er draait er altijd precies één.
@@ -326,7 +327,7 @@ Opdracht 1c: schrijf de uitvoer bij invoer 10 op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Op papier.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:28 tot 0:34). Op papier.
 1a (invoer 8) vul ik op het bord in, de klas zegt voor. Ik reken de voorwaarde in stappen uit: 8 % 2 is 0, en 0 == 0 is True.
 1b (invoer 7) in tweetallen. 1c is een ander programma, dat staat op het werkblad: alleen.
 Dan klikken en op het wisbordje: de uitvoer van 1c bij invoer 10. Goed: "Level omhoog!" en daaronder "Je hebt 0 punten".
@@ -352,9 +353,9 @@ Klaar? Opdracht 7. Thuis: 6.
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 4 of 5 fout had, begint met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Wie bij controle 5 of 6 fout had, begint met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 is op de computer: het poortje van de achtbaan. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de dubbele punt vergeten, = typen waar == moet, else laten inspringen, int() vergeten bij de invoer.
 Huiswerk havo: opdracht 4 afmaken en opdracht 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 5d, 5e en 6, ongeveer 15 minuten.

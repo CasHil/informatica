@@ -114,7 +114,7 @@ De rugzak mag 10 kilo wegen. Voorwerp X weegt 6 kilo en is 10 punten waard. Y en
 
 Open `rondes.py` uit de digitale leeromgeving. Het programma maakt de gulzige route vanaf A, probeert alle rondes en vergelijkt de twee.
 
-**a.** Draai het programma. Klopt de uitkomst met wat je in de les zag?
+**a.** Lees regels 66 tot en met 70. Welke drie getallen verwacht je op het scherm? Draai daarna het programma en vergelijk met je voorspelling.
 
 **b.** Zet onderaan een lus `for begin in steden:` die vanaf elke stad de gulzige route maakt en de lengte print. Welke beginstad geeft de kortste ronde?
 

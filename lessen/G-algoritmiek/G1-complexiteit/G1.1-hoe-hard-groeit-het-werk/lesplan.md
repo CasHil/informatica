@@ -51,7 +51,7 @@ De doelen komen pas op slide 8: de klas ziet eerst zelf dat het ene werk rustig 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 6 minuten, en de klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Laat op slide 6 alleen n = 30 voorspellen en klik op slide 14 alleen n = 40, 50 en 60. Het zelfstandig werken wordt dan 7 minuten: alleen opdracht 2a. Sla controle 1 tot en met 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 6 alleen n = 30 voorspellen en klik op slide 14 alleen n = 40, 50 en 60. Het zelfstandig werken wordt dan 7 minuten: alleen opdracht 2a. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -84,7 +84,7 @@ Vraag daarna mondeling: "Binair zoeken heeft bij 1000 getallen hoogstens 10 verg
 
 Helpende vragen: "Wat gebeurt er met het getal als er één speler bij komt?" en "Hoe weet je dat je geen team mist?"
 
-**Slides 9 en 10, 3 minuten.** Zeg: "Een algoritme dat alle paren langsloopt, doet n(n − 1)/2 stappen. Een algoritme dat alle teams langsloopt, doet 2ⁿ stappen." Benadruk dat het om het algoritme gaat, niet om het probleem.
+**Slides 9 en 10, 3 minuten.** Zeg: "Een algoritme dat alle paren langsloopt, doet n(n − 1)/2 stappen. Een algoritme dat alle teams langsloopt, doet 2ⁿ stappen." Benadruk dat het om het algoritme gaat, niet om het probleem. Stel op slide 9 meteen moment 1 op het wisbordje: "Op mijn laptop duurt dit programma 3 seconden. Is dat de complexiteit, ja of nee?" (Nee: complexiteit gaat over hoe het aantal stappen groeit met n, niet over seconden op één computer.)
 
 **Slide 14, 5 minuten.** De computer doet een miljard stappen per seconde; de gele lijn is één dag. Vraag bij elke klik: "Welke balk haalt de lijn?" Verbind het met slide 6: n = 30 teams, één per seconde, duurt 34 jaar.
 
@@ -107,27 +107,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 11 | Welke teller is exponentieel? | B (2ⁿ) | 2 | Terug naar slide 10; vraag per optie "waar staat n?" |
-| 2 | 13 | 800, 1600, 3200 stappen bij n = 10, 11, 12 | C (exponentieel) | 1 | Slide 12, klik 2; reken door tot n = 20 |
-| 3 | 15 | 2ⁿ duurt bij n = 40 achttien minuten. Tot welke n binnen een dag? | A (n = 46) | 3 | Verdubbel 18, 36, 72 … samen op het bord |
-| 4 | 16 | Opdracht 1b: welke groei, en welke factor van n = 10 naar 11? | exponentieel, × 2 | 1 | Doe 1b samen; zelfstandig werken wordt korter |
+| 1 | 9 | "Op mijn laptop duurt dit programma 3 seconden." Is dat de complexiteit, ja of nee? | Nee | 2 | Vraag: "Verandert dat getal op een snellere laptop? En de groei met n?" |
+| 2 | 11 | Welke teller is exponentieel? | B (2ⁿ) | 2 | Terug naar slide 10; vraag per optie "waar staat n?" |
+| 3 | 13 | 800, 1600, 3200 stappen bij n = 10, 11, 12 | C (exponentieel) | 1 | Slide 12, klik 2; reken door tot n = 20 |
+| 4 | 15 | 2ⁿ duurt bij n = 40 achttien minuten. Tot welke n binnen een dag? | A (n = 46) | 3 | Verdubbel 18, 36, 72 … samen op het bord |
+| 5 | 16 | Opdracht 1b: welke groei, en welke factor van n = 10 naar 11? | exponentieel, × 2 | 1 | Doe 1b samen; zelfstandig werken wordt korter |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A of C: de leerling ziet een macht, maar kijkt niet waar n staat. D: een grote factor maakt het niet exponentieel.
-- Moment 2, A: de leerling ziet "twee keer zoveel" en denkt aan n verdubbelen. Vraag: "Wat is hier verdubbeld, n of de stappen?"
-- Moment 3, B (120): de leerling telt 18 minuten op per n. C (41): stopt na één verdubbeling. D (50): rekent niet.
-- Moment 4, polynomiaal: de leerling ziet niet dat de factor bij verdubbelen zelf groeit. × 1,1: de leerling kijkt naar het verschil.
+- Moment 1, Ja: de leerling verwart rekentijd op één computer met hoe het aantal stappen groeit met n.
+- Moment 2, A of C: de leerling ziet een macht, maar kijkt niet waar n staat. D: een grote factor maakt het niet exponentieel.
+- Moment 3, A: de leerling ziet "twee keer zoveel" en denkt aan n verdubbelen. Vraag: "Wat is hier verdubbeld, n of de stappen?"
+- Moment 4, B (120): de leerling telt 18 minuten op per n. C (41): stopt na één verdubbeling. D (50): rekent niet.
+- Moment 5, polynomiaal: de leerling ziet niet dat de factor bij verdubbelen zelf groeit. × 1,1: de leerling kijkt naar het verschil.
 
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
 1. Doe het voorbeeld in het kader voor: "Ik deel 140 door 70 en 280 door 140: allebei 2. Eén erbij: 77 gedeeld door 70 is 1,1. Dus polynomiaal."
-2. Opdracht 1a in tweetallen.
-3. Opdracht 1b alleen. Daarna moment 4 op het wisbordje, en pas dan klik je.
+2. Doe de eerste factor van opdracht 1a samen op het wisbordje. Geef hulp als vraag: "Welke twee getallen deel je door elkaar voor n = 10 naar 20?" Daarna de rest van 1a in tweetallen.
+3. Opdracht 1b alleen. Daarna moment 5 op het wisbordje, en pas dan klik je.
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Een rekenmachine mag.
+**Slide 17, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Een rekenmachine mag.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -140,7 +142,7 @@ Wat een fout antwoord betekent:
 | 5 | Exponentieel met grondtal 1,01 | extra | huiswerk |
 | 6 | Python: teams tellen en de tijd meten | huiswerk | huiswerk |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 3 of 4 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -172,16 +174,16 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, "heel snel" of "heel groot" �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een grote factor maakt het exponentieel (1000n) | Moment 1, D | Vraag bij elke optie "waar staat n?" | Verdubbel n: 1000n wordt maar twee keer zoveel | hypothese |
+| Een grote factor maakt het exponentieel (1000n) | Moment 2, D | Vraag bij elke optie "waar staat n?" | Verdubbel n: 1000n wordt maar twee keer zoveel | hypothese |
 | Exponentieel is gewoon heel snel groeien | "Het groeit heel hard" op het exit-ticket | Noem het woord altijd met "n in de macht" | Vraag waar n staat; proefje 2 | hypothese |
-| Elke n erbij telt een vast aantal op | Moment 3, B | Laat eerst voorspellen op slide 6 | De verdubbelrij op het bord | Wagenaar en Sagaria (1975), Perception & Psychophysics 18 |
+| Elke n erbij telt een vast aantal op | Moment 4, B | Laat eerst voorspellen op slide 6 | De verdubbelrij op het bord | Wagenaar en Sagaria (1975), Perception & Psychophysics 18 |
 | Een snellere computer lost het op | Bij slide 14 | Laat de tijdmuur zien voor de snellere computer ter sprake komt | 1000 keer sneller is maar 10 erbij (opdracht 3c) | hypothese |
 | Een klein getal in de tabel is een snel algoritme | Opdracht 2c | Vraag bij elke tabel "en bij grotere n?" | Verdubbel door tot de getallen elkaar inhalen | hypothese |
 | Een traag algoritme betekent een moeilijk probleem | "Teams tellen is een moeilijk probleem" | Zeg steeds "dit algoritme" | G1.3 gaat over problemen zonder snelle aanpak | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`teams.py`](teams.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait in een paar seconden in elke Python 3-omgeving, zonder foutmelding. Bij n = 25 of hoger loopt het geheugen vol.
 - 10⁹ stappen per seconde is een rekenafspraak; een gewone computer doet er ongeveer 10⁸ tot 10⁹. De leeftijd van het heelal (13,8 miljard jaar) komt van Planck Collaboration, Planck 2018 results VI, A&A 641, A6 (2020), arXiv:1807.06209, geraadpleegd 8 december 2026.

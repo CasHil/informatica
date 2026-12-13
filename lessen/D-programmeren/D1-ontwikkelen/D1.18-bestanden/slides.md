@@ -109,6 +109,7 @@ build: words
 ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin. Nu de naam: de plek die blijft, heet een bestand. Het staat op de schijf van de computer, niet in het geheugen van het programma.
 Leerlingen kennen bestanden al: hun programma's zelf zijn bestanden, en foto's en documenten ook. Vandaag maakt en leest hun programma zelf een bestand.
 Wij gebruiken tekstbestanden: bestanden met alleen letters, cijfers en leestekens, regel onder regel. Je kunt ze openen met Kladblok of een andere teksteditor.
+CONTROLE 1 (wisbordje): "Blijft een lijst in het geheugen bewaard als het programma stopt, ja of nee?" Goed: nee, het geheugen wordt leeg; alleen een bestand op de schijf blijft.
 -->
 
 ---
@@ -126,7 +127,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:10 tot 0:11). De doelen komen bewust na de ontdekking: de leerlingen hebben dan zelf bedacht dat een programma moet opschrijven en teruglezen.
+DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: de leerlingen hebben dan zelf bedacht dat een programma moet opschrijven en teruglezen.
 Waarom dit ertoe doet: elk programma dat iets moet onthouden, gebruikt bestanden. Een highscore, je instellingen, een boodschappenlijst, de cijferlijst van vorige les. Zonder bestand begint elk programma elke keer bij nul.
 -->
 
@@ -163,7 +164,7 @@ Voor klik 2: iedereen schrijft op het wisbordje wat er op het scherm komt. Dit i
 Klik 2 tot en met 7: per ronde één regel van het bestand. De klas zegt de regel voordat ik klik.
 Na klik 3 vraag ik: "Wat is er anders dan je voorspelde?" De lege regels. Ik leg het nog niet uit: "Onthoud die lege regels. Daar is de volgende slide voor."
 Klik 8: with is een blok, net als if en for. Na het blok is het bestand dicht. Je hoeft het niet zelf te sluiten.
-Bewust nog niet: schrijven, en wat er gebeurt als het bestand niet bestaat (vwo, opdracht 5).
+Schrijven en wat er gebeurt als het bestand niet bestaat (vwo, opdracht 5), komen later.
 -->
 
 ---
@@ -203,6 +204,7 @@ Dan de verklaring: print zet zelf ook een Enter achter wat hij print. Eén uit h
 Klik 3: strip is een methode van tekst, net als lower en upper uit D1.15. Hij verandert regel niet, maar geeft een nieuwe tekst terug. Ik vraag de klas: "Waarom staat er naam = voor?" Omdat je de nieuwe tekst anders kwijt bent.
 Klik 5 tot en met 10: de klas zegt bij elke klik wat er in het vakje komt. Dit gaat vlot.
 Dit patroon gebruik je bijna altijd bij lezen: regel.strip().
+CONTROLE 2 (wisbordje): "Hoeveel tekens telt \"Sam\\n\"?" Goed: 4 (S, a, m en het regeleinde \n als één teken).
 -->
 
 ---
@@ -224,7 +226,7 @@ print(len(kleuren), kleuren[1])
 <Keuze :opties="['3 groen', '3 rood', '1 groen', 'Een foutmelding']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:19 tot 0:21). Wisbordjes, tegelijk omhoog. Doel 2.
+CONTROLE 3 (0:19 tot 0:21). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is A: de lus leest drie regels, elke regel gaat zonder regeleinde in de lijst. Op index 1 staat groen.
 Dit is het patroon om een bestand in een lijst te zetten: lege lijst, lus, append met strip.
 Wie B kiest, telt vanaf 1. Wie C kiest, denkt dat het hele bestand één element wordt.
@@ -261,9 +263,9 @@ UITLEG stap 3 en VOORDOEN, hardop denken (0:21 tot 0:25). Eén nieuw idee: met d
 Dit is de eerste helft van het antwoord op de highscore-vraag: opschrijven voordat het stopt.
 Klik 1: de lijst staat in het geheugen. Klik 2: het tweede argument van open is de modus. Zonder modus lees je, met "w" schrijf je.
 Voor klik 4 vraag ik: "Wat zit er in naam? Wat schrijf ik dus in het bestand?" Sam en het regeleinde. De plus plakt twee teksten aan elkaar (D1.3).
-Na klik 4: "Wat gebeurt er als ik + "\n" vergeet?" Dan komt Noor er direct achter: SamNoor op één regel. Dat komt terug bij controle 2.
+Na klik 4: "Wat gebeurt er als ik + "\n" vergeet?" Dan komt Noor er direct achter: SamNoor op één regel. Dat komt terug bij controle 5.
 Klik 7: er komt niets op het scherm. write schrijft naar het bestand, print naar het scherm.
-Bewust nog niet: getallen schrijven. write wil tekst; een getal moet eerst door str(). Dat staat op het werkblad bij opdracht 5c.
+Getallen schrijven komt later: write wil tekst; een getal moet eerst door str(). Dat staat op het werkblad bij opdracht 5c.
 -->
 
 ---
@@ -297,6 +299,7 @@ Klik 1 en 2: het bestand is leeg zodra het opengaat. Alleen Daan blijft over.
 Klik 3: terug naar het begin, nu met "a". Klik 4 en 5: Daan komt erachter.
 Wanneer welke? "w" als je programma de hele lijst in het geheugen heeft en alles opnieuw opschrijft. "a" als je er alleen iets bij wilt zetten.
 Waarschuwing die ik hardop geef: met "w" ben je de oude inhoud kwijt, zonder waarschuwing en zonder prullenbak.
+CONTROLE 4 (wisbordje): "In open(\"gasten.txt\", \"a\"): is \"gasten.txt\" de modus, ja of nee?" Goed: nee, dat is de bestandsnaam; \"a\" is de modus.
 -->
 
 ---
@@ -320,7 +323,7 @@ with open("kleuren.txt", "a", encoding="utf-8") as bestand:
 <Keuze :opties="[klein('Twee regels: rood, groenblauw'), klein('Drie regels: rood, groen, blauw'), klein('Eén regel: groenblauw'), klein('Eén regel: roodgroenblauw')]" :goed="0" />
 
 <!--
-CONTROLE 2 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
+CONTROLE 5 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
 Goed is A. "a" laat rood staan. Achter groen staat geen \n, dus blauw komt er direct achter op dezelfde regel.
 Wie B kiest, denkt dat write net als print zelf een regeleinde zet.
 Wie C kiest, verwart "a" met "w": dan was rood weg geweest.
@@ -349,7 +352,7 @@ Opdracht 1c: schrijf op je wisbordje wat er nu in het bestand staat.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:30 tot 0:36). Op papier.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36). Op papier.
 1a: lezen en printen met een streepje ervoor. Ik speel de computer op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen). Uitvoer: drie regels, zonder lege regels ertussen.
 1b: twee keer write met "a", in tweetallen (wij doen). Het bestand heeft daarna vijf regels. Achter thee staat geen regeleinde.
 1c: alleen (jij doet). Het programma leest het bestand van 1b in een lijst en schrijft met "w" twee elementen terug. Dan klikken en op het wisbordje: de inhoud van het bestand.
@@ -376,12 +379,12 @@ Klaar? Opdracht 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 2 en 3 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 5 en 6 goed gingen.
 Alles is op de computer. Eerst zeggen: "Bewaar je programma in je eigen map voordat je het start. Het tekstbestand komt in dezelfde map."
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden, en langs wie bij het exit-ticket van D1.17 de lus fout had.
 Dit gaat vaak mis: het programma niet bewaard (het tekstbestand staat dan ergens anders), de dubbele punt achter de regel met with vergeten, het regeleinde vergeten, en schrijven naar een bestand dat is geopend om te lezen.
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
-Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Huiswerk havo, ongeveer 25 minuten: 3a en 3b afmaken, 3c, 3d en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5d, 5e en 6.
 -->
 

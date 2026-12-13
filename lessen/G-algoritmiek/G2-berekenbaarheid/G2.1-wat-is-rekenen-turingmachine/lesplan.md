@@ -35,17 +35,17 @@ De doelen komen op slide 8: de klas heeft de machine dan zelf al uitgevoerd.
 | 0:00 | Voorkennis activeren | 2 en 3 | Wisbordvraag over een overgangstabel, overzicht van de unit | Schrijft een letter op |
 | 0:03 | Ontdekken | 4 tot 7 | Regelkaart en strook 111+11, daarna de uitkomst | Is de machine, voorspelt 11+1 |
 | 0:12 | Leerdoelen | 8 | Noemt de drie doelen | Luistert |
-| 0:13 | Uitleg: onderdelen en regels | 9 tot 11 | Vier onderdelen, een regel lezen, controle 1 | Zegt wat het in het spel was |
-| 0:19 | Voordoen | 12 en 13 | 11+1 met de spoortabel, controle 2 | Schrijft mee |
-| 0:24 | Uitleg: vastlopen | 14 en 15 | Strook 111, controle 3 | Voorspelt |
-| 0:27 | Uitleg: drie niveaus | 16 en 17 | Dezelfde som drie keer, controle 4 | Zegt wat de uitvoerder moet kennen |
+| 0:13 | Uitleg: onderdelen en regels | 9 tot 11 | Vier onderdelen, een regel lezen, controle 1 tot en met 3 | Zegt wat het in het spel was, wisbordje |
+| 0:19 | Voordoen | 12 en 13 | 11+1 met de spoortabel, controle 4 | Schrijft mee |
+| 0:24 | Uitleg: vastlopen | 14 en 15 | Strook 111, controle 5 | Voorspelt |
+| 0:27 | Uitleg: drie niveaus | 16 en 17 | Dezelfde som drie keer, controle 6 | Zegt wat de uitvoerder moet kennen |
 | 0:31 | Begeleide inoefening | 18 | Strook 1+11: jij, samen, alleen | Werkblad opdracht 2 |
 | 0:35 | Zelfstandig werken | 19 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:45 | Afsluiting | 20 en 21 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten, en de klas schrijft mee in de spoortabel.
 
-> **Loopt de les uit?** Laat op slide 16 alleen klik 1 en 3 zien en doe controle 4 mondeling. Sla klik 3 op slide 14 over. Kort het zelfstandig werken in tot 7 minuten: havo opdracht 3 en 4, vwo opdracht 4 en 6a. Sla controle 1, 2, 3 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 16 alleen klik 1 en 3 zien en doe controle 6 mondeling. Sla klik 3 op slide 14 over. Kort het zelfstandig werken in tot 7 minuten: havo opdracht 3 en 4, vwo opdracht 4 en 6a. Sla controle 1 tot en met 5, controle 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -75,7 +75,7 @@ Vraag daarna mondeling: "Wat kan zo'n automaat niet?" Je verwacht: schrijven, te
 3. Slide 6, 1 minuut: voorspel 11+1 (goed: C, 111). Dit is een voorspelling, geen controle.
 4. Slide 7, 1 minuut: "Hij begrijpt niets. Toch rekent hij." Laat het even stil.
 
-**Slide 9, 3 minuten.** Vraag bij elke klik: "Hoe heette dit in het spel?" (de strook, je vinger, de naam die je onthield, de kaart). Zeg bij de band dat die aan twee kanten geen einde heeft. Koppel aan B3: "Een automaat had alleen toestanden. Nu komt er een band bij waarop je mag schrijven, en een kop die twee kanten op kan."
+**Slide 9, 3 minuten.** Vraag bij elke klik: "Hoe heette dit in het spel?" (de strook, je vinger, de naam die je onthield, de kaart). Zeg bij de band dat die aan twee kanten geen einde heeft. Koppel aan B3: "Een automaat had alleen toestanden. Nu komt er een band bij waarop je mag schrijven, en een kop die twee kanten op kan." Sluit slide 9 af met moment 1 en 2 op het wisbordje: "Een automaat zonder band die alleen leest: is dat een Turingmachine, ja of nee?" (nee) en "De kop staat op vakje 3. Is 'vakje 3' de toestand, ja of nee?" (nee, dat is de plek van de kop).
 
 **Slide 10, 2 minuten.** Laat de klas bij elke klik voorspellen welk deel van de regel komt. Zeg erbij: "`_` is een leeg vakje; dat kun je ook lezen en schrijven. In `stop` is de machine klaar."
 
@@ -114,29 +114,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 11 | In q1 leest de kop een 1. Wat nu? | D (schrijf 1, rechts, blijf in q1) | 2 | Terug naar slide 10, lees één regel kolom voor kolom |
-| 2 | 13 | Strook 1+1: band en toestand na twee stappen | B (111, q1) | 1 | Deze strook samen op het bord, met de spoortabel |
-| 3 | 15 | Strook 1111: wat doet de machine? | A (vast na 4 stappen) | 2 | Terug naar slide 14: stop is klaar, vast is geen regel |
-| 4 | 17 | Welke uitspraak over de niveaus klopt? | B (meer en kleinere stappen) | 3 | Terug naar slide 16: hoeveel stappen, wat moet de uitvoerder kennen? |
-| 5 | 18 | Strook 1+11: band en toestand na stap 6 | 111 en stop | 1 | Maak opdracht 2 samen af |
+| 1 | 9 | Een automaat zonder band die alleen leest: is dat een Turingmachine, ja of nee? | Nee | 2 | Wijs band en kop op slide 9 aan: schrijven en twee kanten op schuiven horen erbij |
+| 2 | 9 | De kop staat op vakje 3. Is "vakje 3" de toestand van de machine, ja of nee? | Nee | 2 | Wijs op slide 9 het verschil tussen de plek van de kop en de naam `q0` |
+| 3 | 11 | In q1 leest de kop een 1. Wat nu? | D (schrijf 1, rechts, blijf in q1) | 2 | Terug naar slide 10, lees één regel kolom voor kolom |
+| 4 | 13 | Strook 1+1: band en toestand na twee stappen | B (111, q1) | 1 | Deze strook samen op het bord, met de spoortabel |
+| 5 | 15 | Strook 1111: wat doet de machine? | A (vast na 4 stappen) | 2 | Terug naar slide 14: stop is klaar, vast is geen regel |
+| 6 | 17 | Welke uitspraak over de niveaus klopt? | B (meer en kleinere stappen) | 3 | Terug naar slide 16: hoeveel stappen, wat moet de uitvoerder kennen? |
+| 7 | 18 | Strook 1+11: band en toestand na stap 6 | 111 en stop | 1 | Maak opdracht 2 samen af |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: de leerling leest de regel voor q1 en een leeg vakje. B: de regel voor q2. C: vindt de rij niet. Vraag: "Welke rij begint met q1 en 1?"
-- Moment 2, A: vergeet dat de plus een 1 wordt. C: vergeet de nieuwe toestand. D: springt te ver.
-- Moment 3, B: denkt dat stoppen en vastlopen hetzelfde zijn. C: telt de mislukte poging als stap.
-- Moment 4, A: denkt dat een ander niveau een andere som is. D: draait het om.
-- Moment 5, 11 of 1111: de laatste 1 niet gewist of de plus niet vervangen. q2: één stap te vroeg.
+- Moment 1, Ja: de leerling ziet geen verschil tussen een eindige automaat en een Turingmachine.
+- Moment 2, Ja: de leerling verwart de toestand met de plek van de kop op de band.
+- Moment 3, A: de leerling leest de regel voor q1 en een leeg vakje. B: de regel voor q2. C: vindt de rij niet. Vraag: "Welke rij begint met q1 en 1?"
+- Moment 4, A: vergeet dat de plus een 1 wordt. C: vergeet de nieuwe toestand. D: springt te ver.
+- Moment 5, B: denkt dat stoppen en vastlopen hetzelfde zijn. C: telt de mislukte poging als stap.
+- Moment 6, A: denkt dat een ander niveau een andere som is. D: draait het om.
+- Moment 7, 11 of 1111: de laatste 1 niet gewist of de plus niet vervangen. q2: één stap te vroeg.
 
 **Slide 18, 4 minuten: werkblad opdracht 2.**
 
 1. Stap 1 en 2 doe jij, hardop.
-2. Stap 3 en 4 zegt de klas voor voordat je klikt.
-3. Stap 5 en 6 doet iedereen alleen op het werkblad. Vóór klik 5 schrijft iedereen op het wisbordje wat er na stap 6 op de band staat en in welke toestand de machine is (moment 5).
+2. Stap 3 en 4 doet de klas samen met jou op het wisbordje voordat je klikt; geef hulp als vraag ("In welke toestand zit je nu? Wat leest de kop?"), niet als antwoord.
+3. Stap 5 en 6 doet iedereen alleen op het werkblad. Vóór klik 5 schrijft iedereen op het wisbordje wat er na stap 6 op de band staat en in welke toestand de machine is (moment 7).
 
 ## Zelfstandig werken
 
-**Slide 19, 10 minuten.** Begin pas als moment 2 en 5 goed gingen. Ging dat slecht, doe opdracht 2 dan nog een keer klassikaal en laat iedereen alleen opdracht 3 maken.
+**Slide 19, 10 minuten.** Begin pas als moment 4 en 7 goed gingen. Ging dat slecht, doe opdracht 2 dan nog een keer klassikaal en laat iedereen alleen opdracht 3 maken.
 
 De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 7 is huiswerk (computer nodig, ongeveer 15 minuten); 7d is extra.
 
@@ -150,7 +154,7 @@ De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De 
 | 6 | Hoeveel stappen: a + b + 3 | niet | a tot en met c in de les, d huiswerk |
 | 7 | De machine in Python (`turing.py`) | huiswerk | huiswerk |
 
-Wie bij moment 2 of 5 fout had, begint met jou aan opdracht 3 en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe houd je de toestand bij?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Wie bij moment 4 of 7 fout had, begint met jou aan opdracht 3 en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe houd je de toestand bij?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -182,18 +186,16 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: over wat de uitvoerd
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De machine weet dat hij optelt | "Hij telt de enen op" | Zeg "optellen" pas na slide 5 | Slide 7: in de regels staan alleen symbolen | hypothese |
-| De toestand is de plek van de kop | "q1 is vakje 3" | Vraag bij elke stap naar toestand én vinger (slide 12) | Slide 9: de kop heeft een plek, de machine een toestand | hypothese |
-| Stoppen is hetzelfde als vastlopen | Moment 3, B | Zeg op slide 10 dat `stop` betekent: klaar | Slide 14: stop is klaar, vast is geen regel | hypothese |
+| De toestand is de plek van de kop | Moment 2, Ja ("q1 is vakje 3") | Vraag bij elke stap naar toestand én vinger (slide 12) | Slide 9: de kop heeft een plek, de machine een toestand | hypothese |
+| Stoppen is hetzelfde als vastlopen | Moment 5, B | Zeg op slide 10 dat `stop` betekent: klaar | Slide 14: stop is klaar, vast is geen regel | hypothese |
 | De band heeft een einde | Vraagt wat er naast de strook staat | Zeg op slide 9 dat de band geen einde heeft | Naast de strook staan lege vakjes | hypothese |
 | Een leeg vakje is geen symbool | Vindt geen regel bij `_` (opdracht 4) | Zeg op slide 10 dat je `_` leest en schrijft | Er kan een regel voor `_` staan | hypothese |
-| Python en de machine rekenen iets anders uit | Moment 4, A | Laat op slide 16 eerst de uitkomsten noemen | Alle drie geven 5; de stappen verschillen | hypothese |
+| Python en de machine rekenen iets anders uit | Moment 6, A | Laat op slide 16 eerst de uitkomsten noemen | Alle drie geven 5; de stappen verschillen | hypothese |
 | Een Turingmachine is een apparaat | Vraagt waar je er een koopt | Noem hem steeds een model | Je voert hem uit op papier of in een programma | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) met de regelkaart (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met de regelkaart (één per leerling).
 - Wisbordjes en stiften, potloden en gummen, briefjes voor het exit-ticket.
 - [`turing.py`](turing.py) in de digitale leeromgeving voor opdracht 7. Het gebruikt alleen dictionaries, lijsten, `while` en `if`.
-- `components/Turingmachine.vue` is een kopie van de simulator van G2.2, met een spoortabel erbij (de optie `spoor`).
-- Slide 5, 12, 14 en 18 hangen alleen aan het kliknummer.
 - Feiten: de Turingmachine komt uit A.M. Turing, On computable numbers (Proc. London Math. Soc., series 2, 42, 1936-37, 230-265). De stelling van Church en Turing is een these, geen bewezen stelling; sinds 1936 is er geen tegenvoorbeeld gevonden (bron: B.J. Copeland, The Church-Turing Thesis, Stanford Encyclopedia of Philosophy, https://plato.stanford.edu/archives/spr2006/entries/church-turing/, geraadpleegd 2026-12-08).

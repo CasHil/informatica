@@ -34,17 +34,17 @@ De doelen komen pas op slide 10: de klas ziet eerst zelf dat een patroon beweegt
 | 0:09 | Ontdekken: het zweefvliegtuig | 6 en 7 | Laat voorspellen, klikt vier generaties door | Voorspelt, kijkt |
 | 0:12 | Ontdekken: groei | 8 en 9 | Vijf cellen worden er 121 | Voorspelt een getal |
 | 0:15 | Leerdoelen | 10 | Noemt de drie doelen | Luistert |
-| 0:16 | Voordoen | 11 | Denkt hardop bij vier cellen | Zegt mee vanaf klik 3 |
-| 0:23 | Controle van begrip | 12 en 13 | Twee wisbordvragen | Schrijft op |
-| 0:26 | Uitleg: de code | 14 | Loopt `volgende` door | Wijst regels aan |
-| 0:30 | Controle van begrip | 15 | Wisbordvraag over emergent gedrag | Schrijft een letter op |
+| 0:16 | Voordoen | 11 | Denkt hardop bij vier cellen, controle 2 | Zegt mee vanaf klik 3, schrijft op |
+| 0:23 | Controle van begrip | 12 en 13 | Twee wisbordvragen (controle 3 en 4) | Schrijft op |
+| 0:26 | Uitleg: de code | 14 | Loopt `volgende` door, controle 5 | Wijst regels aan, schrijft op |
+| 0:30 | Controle van begrip | 15 | Wisbordvraag over emergent gedrag (controle 6) | Schrijft een letter op |
 | 0:32 | Begeleide inoefening | 16 | Doet de eerste cel van opdracht 1a voor | Opdracht 1a in tweetallen |
 | 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 7 minuten, en de klas zegt vanaf klik 3 mee.
 
-> **Loopt de les uit?** Sla slide 8 (de groei) en controle 3 (slide 13) over. Opdracht 2d tot en met 2f worden dan huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 8 (de groei) en controle 4 (slide 13) over. Opdracht 2d tot en met 2f worden dan huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -83,7 +83,7 @@ Daarna mondeling: "`leerlingen = [{"naam": "Mo", "cijfer": 6}, {"naam": "Eva", "
 3. Klik 3 en 4: de eerste en de tweede regel. Zeg bij `n = buren(rooster, r, k)`: "Voor rij 1, kolom 2 is dat 3."
 4. Klik 5: "Het nieuwe rooster is de volgende generatie."
 
-Zeg over `buren` alleen dat hij de acht cellen om `r` en `k` telt en cellen buiten het rooster overslaat.
+Zeg over `buren` alleen dat hij de acht cellen om `r` en `k` telt en cellen buiten het rooster overslaat. Vraag aan het eind van slide 14 op het wisbordje: "Je werkt in een rooster van 5 bij 5 alleen de eerste rij bij. Is dat één generatie, ja of nee?" (controle 5).
 
 ## Voordoen (hardop denken)
 
@@ -103,7 +103,7 @@ Zeg over `buren` alleen dat hij de acht cellen om `r` en `k` telt en cellen buit
 | 4 | "Deze cel leeft, met drie buren. Twee of drie is goed, dus hij blijft levend." |
 | 5 | "Zo doe ik alle 25 cellen. Dit is de nieuwe generatie." Wijs aan welke cellen doodgingen en welke erbij kwamen. |
 
-Vanaf klik 3 zegt de klas de vier zinnen mee.
+Vanaf klik 3 zegt de klas de vier zinnen mee. Vraag na klik 1 op het wisbordje: "Telt een levende cel zichzelf mee als buur, ja of nee?" (controle 2).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -112,16 +112,20 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 5 | Teken de volgende generatie van drie cellen in een rij | Drie cellen onder elkaar | 1 | Cel voor cel samen, zoals op slide 11 |
-| 2 | 12 | Levend, 4 levende buren: wat wordt hij? | A (dood) | 1 | De drie regels van slide 4 nog eens |
-| 3 | 13 | `rooster[0][1]`, `rooster[2][0]`, `rooster[1][1]` | 1, 1 en 0 | 2 | Wijs drie cellen aan op het bord |
-| 4 | 15 | Waar staat dat het zweefvliegtuig beweegt? | C (nergens) | 3 | Terug naar slide 7: geen regel voor bewegen |
+| 2 | 11 | Telt een levende cel zichzelf mee als buur, ja of nee? | Nee | 1 | Wijs op slide 11 de acht gele buurvakjes aan: het midden telt niet mee |
+| 3 | 12 | Levend, 4 levende buren: wat wordt hij? | A (dood) | 1 | De drie regels van slide 4 nog eens |
+| 4 | 13 | `rooster[0][1]`, `rooster[2][0]`, `rooster[1][1]` | 1, 1 en 0 | 2 | Wijs drie cellen aan op het bord |
+| 5 | 14 | Je werkt alleen de eerste rij van een rooster bij. Is dat één generatie, ja of nee? | Nee | 1 | Zeg: in één generatie veranderen alle cellen van het hele rooster tegelijk |
+| 6 | 15 | Waar staat dat het zweefvliegtuig beweegt? | C (nergens) | 3 | Terug naar slide 7: geen regel voor bewegen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, meer dan drie cellen: laat levende cellen altijd leven. Minder dan drie: mist de nieuwe cellen boven en onder het midden.
-- Moment 2, B: onthoudt alleen "3", of denkt "meer buren is beter". D: haalt de rand erbij.
-- Moment 3, 0, 0 en 0: rij en kolom verwisseld. Iets anders: telt vanaf 1.
-- Moment 4, A: wijst een regel voor één cel aan. B: denkt aan toeval; dit model heeft geen toeval.
+- Moment 2, ja: de leerling telt de cel zelf mee en krijgt telkens één buur te veel.
+- Moment 3, B: onthoudt alleen "3", of denkt "meer buren is beter". D: haalt de rand erbij.
+- Moment 4, 0, 0 en 0: rij en kolom verwisseld. Iets anders: telt vanaf 1.
+- Moment 5, ja: de leerling denkt dat een paar cellen bijwerken al een generatie is.
+- Moment 6, A: wijst een regel voor één cel aan. B: denkt aan toeval; dit model heeft geen toeval.
 
 **Slide 16, 3 minuten: werkblad opdracht 1a.** De L van drie cellen, op het bord in een rooster van 6 bij 6.
 
@@ -133,7 +137,7 @@ Onder de 80%: wijs de dode cel in rij 1, kolom 2 aan. Die heeft drie levende bur
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als controle 2 tot en met 4 goed gingen; doe anders eerst de T van opdracht 1 klassikaal. De T is op papier, dus leerlingen beginnen terwijl de computer opstart.
+**Slide 17, 11 minuten.** Begin pas als controle 3, 4 en 6 goed gingen; doe anders eerst de T van opdracht 1 klassikaal. De T is op papier, dus leerlingen beginnen terwijl de computer opstart.
 
 Iedereen maakt opdracht 1b tot en met 1d en opdracht 2. Wie klaar is: havo opdracht 3, vwo opdracht 4, daarna opdracht 5. De eerste twee minuten werkt iedereen alleen.
 
@@ -146,7 +150,7 @@ Iedereen maakt opdracht 1b tot en met 1d en opdracht 2. Wie klaar is: havo opdra
 | 4 | De R-pentomino, geen toeval | extra | in de les of huiswerk (12 min) |
 | 5 | Een regel veranderen | extra | extra |
 
-Werk de eerste minuten met wie bij controle 2, 3 of 4 fout zat aan de T. Vraag tijdens het rondlopen bij opdracht 1 en 2 "Hoe controleer je dat?" en bij opdracht 3 en 4 "Wat is je volgende stap?".
+Werk de eerste minuten met wie bij controle 3, 4 of 6 fout zat aan de T. Vraag tijdens het rondlopen bij opdracht 1 en 2 "Hoe controleer je dat?" en bij opdracht 3 en 4 "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -178,18 +182,18 @@ Na de les: vraag 1: dood … %, blijft levend … %. Vraag 2: goed … %, verwis
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Er is een regel voor bewegen | Moment 4, A of D | Zeg op slide 4 dat de regels over één cel gaan | Slide 7: de cellen bewegen niet, de vorm wel | hypothese |
+| Er is een regel voor bewegen | Moment 6, A of D | Zeg op slide 4 dat de regels over één cel gaan | Slide 7: de cellen bewegen niet, de vorm wel | hypothese |
 | Levende cellen blijven altijd leven | Moment 1, meer dan drie cellen | Lees regel 3 hardop voor | "Alle andere cellen zijn dood" | hypothese |
-| Meer buren is beter | Moment 2, B | Noem bij elke cel de regel, niet alleen het getal 3 | Bij 4 buren is het te vol | hypothese |
+| Meer buren is beter | Moment 3, B | Noem bij elke cel de regel, niet alleen het getal 3 | Bij 4 buren is het te vol | hypothese |
 | Een cel kijkt al naar het nieuwe rooster | Opdracht 1: het patroon schuift scheef | Zeg op slide 11 steeds dat je naar generatie 0 kijkt | De kopie van R2.1 | hypothese |
-| Er zit toeval in | Moment 4, B | Zeg op slide 4 dat dezelfde start altijd hetzelfde geeft | Opdracht 4b | hypothese |
-| `rooster[r][k]`: eerst de kolom | Moment 3 | Eerst waar je moet zijn, dan wat je daar pakt | Het rooster is een lijst van rijen | hypothese |
+| Er zit toeval in | Moment 6, B | Zeg op slide 4 dat dezelfde start altijd hetzelfde geeft | Opdracht 4b | hypothese |
+| `rooster[r][k]`: eerst de kolom | Moment 4 | Eerst waar je moet zijn, dan wat je daar pakt | Het rooster is een lijst van rijen | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Op het bord een leeg rooster van 6 bij 6.
-- Het bestand [leven.py](leven.py) op de leeromgeving. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny). De getallen in de antwoorden zijn nagerekend met Python 3.15; de code geeft geen foutmeldingen.
-- `LifeSpoor` rekent met dezelfde drie regels en dezelfde dode rand als `leven.py` en geeft dezelfde getallen.
+- Het bestand [leven.py](leven.py) op de leeromgeving. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
+- De roosters op de dia's rekenen met dezelfde drie regels en dezelfde dode rand als `leven.py` en geven dezelfde getallen.
 - De regels zijn het "Spel van het leven" van John Conway: M. Gardner, "Mathematical Games: The fantastic combinations of John Conway's new solitaire game 'life'", Scientific American 223 (4), oktober 1970, blz. 120-123, https://www.ibiblio.org/lifepatterns/october1970.html (geraadpleegd 8 december 2026). De R-pentomino stopt op een rooster zonder rand na 1103 generaties, bij 116 cellen.
 - Voor de vwo-leerling die ernaar vraagt: het segregatiemodel van Schelling is een model uit de sociale wetenschap met eenvoudige regels per persoon (T. C. Schelling, "Dynamic Models of Segregation", Journal of Mathematical Sociology 1, 143-186, 1971, https://www.suz.uzh.ch/dam/jcr:00000000-68cb-72db-ffff-ffffff8071db/04.02%7B_%7Dschelling%7B_%7D71.pdf, geraadpleegd 8 december 2026).

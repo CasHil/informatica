@@ -13,7 +13,7 @@ Sprongen, lussen en het geheugen
 
 <!--
 Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.3 sneller dan één instructie tegelijk.
-Klaarleggen: wisbordjes en stiften, werkblad K3.3 (één per leerling, met de instructiekaart van K3.1 op de achterkant), exit-tickets. Voor het huiswerk: machine.py uit deze map in de leeromgeving.
+Klaarleggen: wisbordjes en stiften, werkblad K3.3 (één per leerling, met de instructiekaart van K3.1 op de achterkant), exit-tickets. Voor het huiswerk: machine.py in de leeromgeving.
 Dezelfde machine als in K3.1 en K3.2: 20 cellen, elke instructie is een getal.
 -->
 
@@ -91,7 +91,7 @@ clicks: 3
 
 <!--
 DOELEN (0:11 tot 0:12). Ze hebben zelf bedacht dat de machine een "soms springen" nodig heeft; nu krijgt het een naam.
-Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 1 en 4, doel 2 bij CONTROLE 2 en 4, doel 3 bij CONTROLE 3. Alle drie komen terug in het exit-ticket.
+Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 1, 2 en 6, doel 2 bij CONTROLE 3, 4 en 6, doel 3 bij CONTROLE 5. Alle drie komen terug in het exit-ticket.
 Waarom dit ertoe doet: while en for bestaan niet in de processor. Er is alleen een sprong die soms springt. En een programma en zijn gegevens staan in hetzelfde geheugen.
 -->
 
@@ -108,6 +108,7 @@ UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee. Dit is de kaart van K3.1. Klik 1
 Klik 2: het getal. Opcode 10 is nieuw, want 0 tot en met 9 zijn bezet. Dus 1008 is opcode 10, operand 08. Let op: niet opcode 1 (LAAD). De opcode is alles voor de laatste twee cijfers.
 Ik zeg erbij: SPRING0 kijkt alleen naar A en verandert A niet. Elke chip kiest zijn eigen getallen: de MAAL van K3.1 (opdracht 5) had op een andere chip ook opcode 10.
 Er zijn geen andere voorwaarden (zoals kleiner dan nul): dat komt alleen terug in opdracht 5e.
+CONTROLE 1 (wisbordje): "Is 500 (SPRING 0) een voorwaardelijke sprong, ja of nee?" (Nee: 500 springt altijd; alleen SPRING0 kijkt of A nul is.)
 -->
 
 ---
@@ -119,7 +120,7 @@ clicks: 1
 <Keuze :opties="['Cel 4', 'Cel 3', 'Cel 10', 'Cel 9']" :goed="3" />
 
 <!--
-CONTROLE 1 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:14 tot 0:15). Wisbordjes, tegelijk omhoog.
 Goed: D. 1009 is SPRING0 9 en A is nul, dus de teller wordt 9. Wie A (cel 4) kiest, leest 1009 als LAAD 9 of denkt dat bij nul niet gesprongen wordt. Wie B (cel 3) kiest, denkt dat de machine blijft staan. Wie C (cel 10) kiest, leest de opcode als celnummer.
 Daarna vraag ik mondeling: "En als A 5 was?" Cel 4. Heeft minder dan 80% het goed, dan laat ik slide 9 klik 2 en klik 18 naast elkaar zien.
 -->
@@ -157,6 +158,7 @@ UITLEG stap 2 (0:21 tot 0:23). Per klik één deel: test, aftellen, werk, terug.
 Ik vraag bij elke klik: "Welke regel in Python is dit?" Bij klik 4 zeg ik: het terugspringen staat niet in Python, want while doet dat zelf aan het einde van het blok.
 Welke instructie herhaalt? SPRING 0 (500). Welke stopt? SPRING0 8 (1008). Dit komt terug in het exit-ticket.
 Ik leg de verbinding: de vier delen staan naast de Python-regels van while uit D1.7.
+CONTROLE 3 (wisbordje): "Is een programma van negen instructies zonder SPRING terug een lus, ja of nee?" (Nee: zonder sprong terug herhaalt niets zich.)
 -->
 
 ---
@@ -168,7 +170,7 @@ clicks: 1
 <Keuze :opties="['5', '6', '1', '4']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:23 tot 0:24). Goed: A. 215 is TEL 15. Bij aantal 2 twee keer (slide 9), dus bij 5 vijf keer.
+CONTROLE 4 (0:23 tot 0:24). Goed: A. 215 is TEL 15. Bij aantal 2 twee keer (slide 9), dus bij 5 vijf keer.
 Wie B (6) kiest, telt de laatste test mee. Wie C kiest, ziet één ronde. Wie D kiest, telt er één te weinig.
 Heeft minder dan 80% het goed, dan doe ik slide 9 opnieuw en tellen we hoe vaak 215 voorbijkomt.
 -->
@@ -209,7 +211,7 @@ clicks: 1
 <Keuze :opties="['Cel 13', 'Cel 7', 'Cel 10', 'Cel 15']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:27 tot 0:28). Goed: C, cel 10 is vrij.
+CONTROLE 5 (0:27 tot 0:28). Goed: C, cel 10 is vrij.
 Cel 13 (A) bevat het aantal. Cel 7 (B) is een instructie: 500, SPRING 0. Cel 15 (D) bevat het getal 4 dat je nog nodig hebt.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en vraag ik: "Wat staat er in cel 7, en wat in cel 10?"
 -->
@@ -225,7 +227,7 @@ clicks: 3
 <!--
 BEGELEIDE INOEFENING (0:28 tot 0:34), werkblad opdracht 2. Cel 12 is de som (0), cel 13 is n (3), cel 14 is een (1). Cel 8 is STOP. De klas schrijft bij elke cel de instructie én het getal (kaart erbij).
 Ik doe (2 min): cel 0 en 1. "Een lus begint met de test. LAAD 13 is 113, SPRING0 8 is 1008. De test doet niets met A, dus A is nog steeds n." Klik 1 laat het zien.
-Wij doen (2 min): cel 2 en 3, het werk. "A is nog n. TEL 12 is 212: de som erbij. BEWAAR 12 is 412: terugzetten." De klas zegt het mee. Dan klik ik (klik 2).
+Wij doen (2 min): cel 2 en 3, het werk. Ik vraag: "Wat staat er nu nog in A, en welke instructie telt de som daarbij op?" (TEL 12 is 212, BEWAAR 12 is 412.) De klas zegt het mee. Dan klik ik (klik 2).
 Jij doet (2 min): cel 4 tot en met 7, het aftellen en het terugspringen. Dat kennen ze van slide 10. Wie het getal niet vindt, schrijft eerst de woorden en vult de getallen bij klik 3 in. Na twee minuten doe ik klik 3.
 -->
 
@@ -238,7 +240,7 @@ clicks: 1
 <Keuze :opties="['3', '6', '9', '0']" :goed="1" />
 
 <!--
-CONTROLE 4 (0:34 tot 0:35). Goed: B. 3 plus 2 plus 1 is 6.
+CONTROLE 6 (0:34 tot 0:35). Goed: B. 3 plus 2 plus 1 is 6.
 Wie A kiest, leest alleen de eerste ronde. Wie C kiest, rekent 3 keer 3. D is de beginwaarde van de som.
 Heeft minder dan 80% het goed, dan lopen we opdracht 2 samen na, ronde voor ronde, met aantal en som op het bord.
 -->
@@ -261,7 +263,7 @@ Klaar? Opdracht 6a. Huiswerk: 6. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
 Basis: opdracht 3 (5 min) en 4 (4 min). Verdieping: opdracht 4 (3 min) en 5 (6 min). Wat niet af is, wordt huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; opdracht 6 heeft een computer nodig.
 De instructie telt mee in de tien minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee. Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 3. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"

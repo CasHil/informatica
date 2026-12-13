@@ -125,7 +125,7 @@ print(lineair_zoeken(namen, "yara"))
 
 ## Opdracht 4: alle plekken (vwo)
 
-**a.** Schrijf op papier een functie `alle_plekken(lijst, doel)` die een lijst teruggeeft met alle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst.
+**a.** Pas `lineair_zoeken` op papier aan tot een functie `alle_plekken(lijst, doel)` die een lijst teruggeeft met alle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst.
 
 ```python
 print(alle_plekken(getallen, 8))     # [1, 4]

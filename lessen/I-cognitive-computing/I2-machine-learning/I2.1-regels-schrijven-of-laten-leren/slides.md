@@ -171,7 +171,8 @@ UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: twee manieren om gedrag te krijg
 Links, voor de klik, vraag ik: "Wat hebben jullie net gedaan?" Antwoord: een regel geschreven. Wie moet die aanpassen als spammers veranderen? Een mens.
 Rechts staat wat jullie bij de kernvraag bedachten ("ik zie het vaak in spam"): dat is tellen. Het programma doet het voor elk woord, in elk voorbeeld.
 Voorbeelden met het goede antwoord zijn nodig om te leren: zonder die labels weet het programma niet wat spam is.
-Dat doe ik bewust nog niet: hoe goed het leert en waarom het soms misgaat (I2.4). Hier alleen het idee.
+Ik behandel nu nog niet hoe goed het leert en waarom het soms misgaat (I2.4). Hier alleen het idee.
+Nieuw voorbeeld voor de klas: "Een muziek-app beveelt nummers aan op basis van wat jij eerder luisterde. Regel of leren?" (Leren: het gebruikt eerdere voorbeelden.)
 -->
 
 ---
@@ -321,7 +322,7 @@ Alleen: wat is de score van "gratis koffie"? Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING (0:32 tot 0:37). Opdracht 1 heeft vier korte voorbeelden (twee spam, twee gewoon). Bij elk woord hoort een score.
-Ik doe "win" en "gratis" voor op het bord (gratis: +1, +1, -1 is 1). De klas doet "kom" en "morgen" in tweetallen en "koffie" alleen.
+Ik doe "win" en "gratis" voor op het bord (gratis: +1, +1, -1 is 1). "Kom" en "morgen" doen we samen op wisbordjes; ik help met een vraag ("In welke berichten staat 'kom', en met welk punt?"), niet met het antwoord. "Koffie" doet iedereen alleen.
 Daarna doen we het bericht "klik hier voor prijs" samen (3). Dan klik ik en schrijft iedereen de score van "gratis koffie" op het wisbordje. Antwoord: 0 (gratis +1, koffie -1).
 CONTROLE 4 (0:36): wie dit kan, mag door naar zelfstandig werken. Bij score 0 vraag ik: "Spam of niet?" De grens is "groter dan 0", dus niet spam. Een andere grens geeft ander gedrag.
 Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af. Pas daarna laat ik de klas los.

@@ -120,7 +120,7 @@ Wat een fout antwoord betekent:
 - Moment 4, A: telt Terug mee, zoals waarnemer A. B: telt alleen Terug. D: telt niets, omdat Noor het zelf herstelde.
 - Moment 5, "start als de tester begint": dat ziet een tweede waarnemer niet. Beter: kaart neergelegd.
 
-**Slide 14, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft 2 minuten alleen op het wisbordje. Klik daarna het voorbeeld.
+**Slide 14, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft 2 minuten alleen op het wisbordje. Loopt iemand vast, help dan met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik daarna het voorbeeld.
 
 ## Zelfstandig werken
 
@@ -175,7 +175,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Vwo: een computer met Python voor opdracht 5 (thuis).
 - Bronnen (geraadpleegd 8 december 2026):

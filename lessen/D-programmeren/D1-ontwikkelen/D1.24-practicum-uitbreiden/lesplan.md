@@ -208,8 +208,8 @@ Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md) met de uitleenlijst met twee uitbreidingen, de fout van slide 3, een voorbeeld van opknappen, de criteria voor mijlpaal 4 en voorbeelden van meldingen.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Een computer met Python per tweetal. De werkbladen van D1.22 en D1.23.
 - De koppeling van de tweetallen voor de testronde.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, je lijst voor de regelvragen.
-- In de antwoorden staan een `KeyError`, een `IndexError` en een `ValueError`. Python 3.11 en nieuwer wijst met `~~~~^^^^^` aan waar het misging; oudere versies niet.
+- Bij fouten tijdens het uitbreiden (zoals een `KeyError`, `IndexError` of `ValueError`) wijst Python 3.11 en nieuwer met `~~~~^^^^^` aan waar het misging; oudere versies niet.

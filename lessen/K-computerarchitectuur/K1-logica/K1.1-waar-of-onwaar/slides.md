@@ -78,7 +78,7 @@ De klas voorspelt bij elke stand of de lamp brandt en let op de stand waarbij de
 </div>
 
 <!--
-ONTDEKKEN (0:04 tot 0:12). Bedien deze slide in het venster dat de klas ziet; de dozen zijn interactief en hangen niet aan het kliknummer.
+ONTDEKKEN (0:04 tot 0:12). Bedien deze slide in het venster dat de klas ziet; de dozen zijn interactief.
 Doos 1: de klas zegt welke stand ik moet proberen. Eerst laat ik ze gokken. Dan alle vier de standen, de leerlingen vullen opdracht 1 in. Vraag: "Wat valt je op? Wanneer brandt de lamp?" Een leerling zegt het in eigen woorden.
 Doos 2 op dezelfde manier. Ik vraag bij stand 1 1: "Brandt de lamp? Raar? Waarom raar?" Veel leerlingen verwachten uit. Ik laat het even staan: dat is de les.
 Doos 3: één schakelaar, twee standen. Vraag: "Wat doet deze doos?" (hij draait om).
@@ -102,10 +102,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Bewust na het spel: je hebt de drie regels net zelf gevonden.
+DOELEN (0:12 tot 0:13). Na het spel: je hebt de drie regels net zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien: uitleggen (begrijpen), uitrekenen (toepassen), opstellen (toepassen).
 Waarom dit ertoe doet: elke chip in een computer is opgebouwd uit schakelingen die precies zo rekenen. Met 1 en 0 en deze drie regels kun je alles uitrekenen wat een computer uitrekent. Vandaag het rekenen zelf, de schakelingen komen in K2.1.
-Bewust niet vandaag: formules vereenvoudigen en drie variabelen (K1.2), schakelingen tekenen (K2.1).
+Nog niet vandaag: formules vereenvoudigen en drie variabelen (K1.2), schakelingen tekenen (K2.1).
 -->
 
 ---
@@ -130,6 +130,8 @@ UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de tabel met alle standen heet e
 Eerst laat ik de vier rijen staan: "Dit zijn alle standen van A en B. Let op de volgorde: 00, 01, 10, 11. Dat telt op, zoals in C4.1."
 Bij de klik verschijnt de kolom van doos 1. "Dit is jullie tabel van net. Doos 1 heet AND: de uitkomst is alleen 1 als A én B 1 zijn."
 Ik koppel het aan Python: "and" in D1.6 werkt hetzelfde. True is 1, False is 0.
+CONTROLE 1 (wisbordje): "Je schrijft alleen de stand op waarbij de lamp brandt. Is dat een waarheidstabel, ja of nee?" (Nee: elke stand hoort erbij.)
+Daarna toepassen op het wisbordje: "Regen is 1 en jas is 0. Wat geeft regen AND jas?" (0.)
 -->
 
 ---
@@ -151,6 +153,7 @@ Doos 2 is een **OR**: 1 als A of B 1 is. Ook als ze allebei 1 zijn.
 UITLEG stap 2 (0:15 tot 0:16). Eén nieuw idee: OR.
 Bij de klik verschijnt de kolom van doos 2. Ik wijs naar de laatste rij: "Allebei 1, en de uitkomst is toch 1." In gewone taal betekent "of" vaak "het één of het ander, niet allebei". Hier niet: OR is 1 zodra minstens één van de twee 1 is.
 In Python werkt "or" zo. Ik zeg: "Een gewoon 'of' in een zin kan dus iets anders betekenen dan OR. Hier is het steeds het wiskundige 'of'."
+Toepassen op het wisbordje: "Kaartje is 0 en pas is 1. Wat geeft kaartje OR pas?" (1.)
 -->
 
 ---
@@ -172,6 +175,7 @@ Doos 3 is een **NOT**: 1 wordt 0 en 0 wordt 1. Hij heeft maar één invoer.
 UITLEG stap 3 (0:16 tot 0:17). Eén nieuw idee: NOT.
 Bij de klik verschijnt de kolom van doos 3. "NOT heeft één invoer, dus twee rijen. AND en OR hebben twee invoeren, dus vier rijen."
 Dit is het hele gereedschap voor vandaag: AND, OR, NOT. Straks combineren we ze.
+Toepassen op het wisbordje: "Deur open is 1. Wat geeft NOT deur open?" (0.)
 -->
 
 ---
@@ -183,7 +187,7 @@ clicks: 1
 <Keuze :opties="['1', '0', 'Dat kan niet', 'Dat hangt van de lamp af']" :goed="0" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:20). Doel 1. De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
+CONTROLE 2 (0:17 tot 0:20). Doel 1. De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed: A (1). OR is 1 zodra minstens één van de twee 1 is.
 Wie B kiest, leest OR als "het één of het ander, niet allebei" (de gewone-taal-betekenis). Ik ga terug naar de laatste rij van de OR-tabel.
 Wie C of D kiest, heeft het nog niet als tabel. Ik laat de OR-tabel nog eens zien.
@@ -212,7 +216,8 @@ Klik 1: "Eerst vul ik de waarden in. A wordt 1, B wordt 0."
 Klik 2: "Welke operator reken ik eerst? NOT hoort bij alleen B, dus NOT staat voor AND. NOT 0 is 1. Nu staat er 1 AND 1."
 Klik 3: "1 AND 1 is 1. De uitkomst is 1."
 De regel van voorrang: NOT eerst, dan AND, dan OR. Bij twijfel zet ik haakjes.
-Bewust niet: formules vereenvoudigen (K1.2).
+CONTROLE 3 (wisbordje): "Is A + B een formule met AND, OR en NOT, ja of nee?" (Nee: een formule gebruikt alleen AND, OR en NOT en geeft 1 of 0.)
+Nog niet vandaag: formules vereenvoudigen (K1.2).
 -->
 
 ---
@@ -245,7 +250,7 @@ clicks: 1
 <Keuze :opties="['1, want 0 AND 1 is 1', '0, want 0 OR 1 is 1 en NOT 1 is 0', '0, want NOT 0 is 0', '1, want NOT 0 is 1 en 1 OR 1 is 1']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:24 tot 0:25). Doel 2. Wisbordjes. Er staan geen haakjes: NOT geldt alleen voor A.
+CONTROLE 4 (0:24 tot 0:25). Doel 2. Wisbordjes. Er staan geen haakjes: NOT geldt alleen voor A.
 Goed: D (1). NOT 0 is 1, daarna 1 OR 1 is 1.
 Wie B kiest, zet de haakjes om A OR B (dat was de vorige slide): NOT gaat voor AND en OR en geldt dus alleen voor wat er direct achter staat.
 Wie A kiest, leest OR als AND. Wie C kiest, denkt dat NOT 0 gelijk is aan 0: terug naar de NOT-tabel.
@@ -265,6 +270,7 @@ VOORDOEN (0:25 tot 0:29). Doel 3. Eerst staan de vier rijen er, dan twee kolomme
 Klik 1 (NOT B): "Ik begin met het deel dat het eerst moet. NOT B: B is 0 in rij 1 en 3, dus daar wordt het 1." Laat de klas de kolom voorzeggen.
 Klik 2 (A AND NOT B): "Nu de AND: A en de kolom hiernaast. Alleen in rij 3 zijn ze allebei 1." Dit is de uitkomst die we net uitrekenden voor A = 1 en B = 0: rij 3.
 Ik zeg: "Een tabel is dus de formule uitgerekend voor alle standen tegelijk. Elke tussenstap is een eigen kolom, zodat je geen rekenfouten maakt."
+CONTROLE 5 (wisbordje): "Is de laatste kolom van een tabel een tussenkolom, ja of nee?" (Nee: een tussenkolom is één tussenstap, niet de einduitkomst.)
 -->
 
 ---
@@ -278,7 +284,7 @@ Rijen: 00, 01, 10, 11. Kies de laatste kolom.
 <Keuze :opties="['1 1 0 0', '0 1 0 1', '1 1 0 1', '0 0 1 0']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:31). Doel 3. Wisbordjes. Een leerling zou NOT A eerst als eigen kolom kunnen uitrekenen: 1 1 0 0, dan OR met B (0 1 0 1) geeft 1 1 0 1.
+CONTROLE 6 (0:29 tot 0:31). Doel 3. Wisbordjes. Een leerling zou NOT A eerst als eigen kolom kunnen uitrekenen: 1 1 0 0, dan OR met B (0 1 0 1) geeft 1 1 0 1.
 Goed: C. Wie A kiest, geeft alleen de tussenkolom NOT A. Wie B kiest, geeft kolom B zelf. Wie D kiest, ontkent de hele formule: dat is de uitkomst van NOT (NOT A OR B).
 Heeft minder dan 80% het goed, dan doen we samen eerst de kolom NOT A en daarna de OR, rij voor rij.
 -->
@@ -300,8 +306,8 @@ Zet de laatste kolom van de tweede formule op je wisbordje.
 <!--
 BEGELEIDE INOEFENING (0:31 tot 0:35). Ik doe, wij doen, jij doet.
 Ik doe (1 min): kolom NOT B van A OR NOT B op het bord en de klas zegt de waarden mee. Ik zeg hardop: "Tussenstap eerst, dan de OR."
-Wij doen (1 min): de laatste kolom, rij voor rij: 1 0 1 1.
-Jij doet (2 min): NOT (A OR B) alleen. Op de klik hierna: laatste kolom op het wisbordje, tegelijk omhoog (controle 4 op de volgende slide). Bij de klik staat de instructie.
+Wij doen (1 min): de laatste kolom, rij voor rij: 1 0 1 1. Bij twijfel vraag ik: "Welke twee kolommen kijk je nu na?"
+Jij doet (2 min): NOT (A OR B) alleen. Op de klik hierna: laatste kolom op het wisbordje, tegelijk omhoog (controle 7 op de volgende slide). Bij de klik staat de instructie.
 Ik loop rond en kijk of ze een kolom per tussenstap gebruiken en de rijen in de goede volgorde zetten.
 -->
 
@@ -316,7 +322,7 @@ Rijen: 00, 01, 10, 11.
 <Keuze :opties="['0 1 1 1', '1 1 1 0', '0 0 0 1', '1 0 0 0']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:35 tot 0:36). Doelen 2 en 3. Wisbordjes.
+CONTROLE 7 (0:35 tot 0:36). Doelen 2 en 3. Wisbordjes.
 Goed: D (1 0 0 0). A OR B is 0 1 1 1, daarna draait NOT alles om.
 Wie A kiest, vergeet het NOT: dat is gewoon A OR B. Wie B kiest, heeft het NOT in de haakjes gezet bij A en B afzonderlijk, of rekent NOT (A AND B): dat is 1 1 1 0. Dan ga ik terug naar de slide "Haakjes gaan voor".
 Wie C kiest, heeft AND gerekend (0 0 0 1) in plaats van OR. Bij die leerlingen loop ik de OR-tabel nog eens na.
@@ -341,8 +347,8 @@ Klaar? Opdracht 6 of 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 7 goed ging.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
 Havo: opdracht 3 (3 minuten), 4a en 4b (3 minuten), 5a tot en met 5c (3 minuten). Vwo: 3c en 3d (1 minuut), 4c en 4d (4 minuten), 5 (3 minuten); 7 (3 minuten) als er tijd over is.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer nodig).
 Wat niet af is, wordt huiswerk: havo ongeveer 15 minuten, vwo ongeveer 12 minuten.

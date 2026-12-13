@@ -186,7 +186,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op afleidingen d
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python, op het scherm dat de klas ziet, voor slide 17.
 - Slide 5 is interactief: bedien de regelmachine in het venster dat de klas ziet, niet in de presentatorweergave.

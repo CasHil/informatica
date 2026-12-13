@@ -61,6 +61,28 @@ Veelgemaakte fouten: `"42"` en `"4.2"` een getal noemen (kijk naar de aanhalings
 
 ## Opdracht 3
 
+**a.** (T1) Het programma stopt op regel 3 (`totaal = punten + bonus`) met een foutmelding.
+
+**b.** (T1)
+
+```text
+TypeError: can only concatenate str (not "int") to str
+```
+
+**c.** (T2) Voorbeeld van een goed antwoord: `punten` is tekst, want het komt van `input()`, en `bonus` is een getal. Tekst en een getal kun je niet bij elkaar optellen.
+
+**d.** (T1) Regel 1 wordt:
+
+```python
+punten = int(input("Hoeveel punten heb je? "))
+```
+
+Bij 25 punten komt er `Totaal: 35` op het scherm.
+
+**e.** (I) Er komt `Totaal: 2510` op het scherm. Nu zijn beide waarden tekst en plakt Python ze aan elkaar. De foutmelding is weg, maar het antwoord is fout. Een programma zonder foutmelding is nog geen goed programma: dit is lastiger te vinden dan een programma dat stopt.
+
+## Opdracht 4
+
 **a.** (T1) Alleen de leeftijd, want daar wil je mee rekenen. De naam is tekst en moet tekst blijven.
 
 **b.** (T1) Eén mogelijke oplossing:
@@ -84,28 +106,6 @@ ValueError: invalid literal for int() with base 10: 'vijftien'
 ```
 
 `int()` kan van deze tekst geen getal maken. Wat je daaraan doet, komt later (D1.5 en D2.3).
-
-## Opdracht 4
-
-**a.** (T1) Op regel 3 (`totaal = punten + bonus`).
-
-**b.** (T1)
-
-```text
-TypeError: can only concatenate str (not "int") to str
-```
-
-**c.** (T2) Voorbeeld van een goed antwoord: `punten` is tekst, want het komt van `input()`, en `bonus` is een getal. Tekst en een getal kun je niet bij elkaar optellen.
-
-**d.** (T1) Regel 1 wordt:
-
-```python
-punten = int(input("Hoeveel punten heb je? "))
-```
-
-Bij 25 punten komt er `Totaal: 35` op het scherm.
-
-**e.** (I) Er komt `Totaal: 2510` op het scherm. Nu zijn beide waarden tekst en plakt Python ze aan elkaar. De foutmelding is weg, maar het antwoord is fout. Een programma zonder foutmelding is nog geen goed programma: dit is lastiger te vinden dan een programma dat stopt.
 
 ## Opdracht 5
 
@@ -147,7 +147,7 @@ Met 2.50 en 1.25 komt er `Samen: 3.75` op het scherm.
 
 **c.** (T2) `Samen: 2.501.25`. Zonder `float()` zijn het twee teksten, en die worden aan elkaar geplakt.
 
-Let op: bij sommige bedragen laat een `float` een heel klein afrondverschil zien (probeer 0.1 en 0.2). Dat is geen fout van de leerling. Het komt in deze les bewust niet aan bod.
+Let op: bij sommige bedragen laat een `float` een heel klein afrondverschil zien (probeer 0.1 en 0.2). Dat is geen fout van de leerling. Het komt in deze les niet aan bod.
 
 ## Opdracht 7
 

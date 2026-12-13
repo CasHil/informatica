@@ -44,7 +44,7 @@ De doelen komen pas op slide 6: de klas telt eerst zelf de rondreizen en ziet de
 
 Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 9, en slide 11 en 12 samen. De klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Sla slide 12 over en zeg de zin bij controle 3. Klik op slide 5 alleen tot 20 steden. Het zelfstandig werken wordt dan 8 minuten: opdracht 2a en 3a tot en met 3d. Sla controle 1 tot en met 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 over en zeg de zin bij controle 4. Klik op slide 5 alleen tot 20 steden. Het zelfstandig werken wordt dan 8 minuten: opdracht 2a en 3a tot en met 3d. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -66,8 +66,8 @@ Onder de 80%: vul n = 10, 100 en 1000 in op het bord. Vraag daarna mondeling: "N
 
 **Slides 3 tot 5, 10 minuten.** Zeg tot slide 6 niets over n!.
 
-1. Slide 3, 4 minuten, werkblad opdracht 0 in tweetallen: "Zoek de kortste rondreis. Schrijf elke rondreis op die je probeert." Vraag daarna: "Hoe weet je dat je alle rondreizen hebt?"
-2. Slide 4, 3 minuten: per klik schrijft de klas het aantal keuzes op: 4, 3, 2, 1. Product 24, gedeeld door 2: 12. Vergelijk met wat de tweetallen vonden.
+1. Slide 3, 4 minuten, werkblad opdracht 0 in tweetallen: "Zoek de kortste rondreis. Schrijf elke rondreis op die je probeert." Goed: A, C, B, E, D, A met 32 km (er zijn 12 rondreizen). Vraag daarna: "Hoe weet je dat je alle rondreizen hebt?"
+2. Slide 4, 3 minuten: stel eerst moment 1 op het wisbordje ("Is A, C, B, E, D zonder terug naar A een rondreis, ja of nee?"). Per klik schrijft de klas het aantal keuzes op: 4, 3, 2, 1. Product 24, gedeeld door 2: 12. Vergelijk met wat de tweetallen vonden.
 3. Slide 5, 3 minuten: de klas voorspelt per klik de tijd. De sprong van 44 seconden (15 steden) naar bijna twee jaar (20 steden) verrast bijna iedereen.
 
 Helpende vragen: "Wat is hier anders dan bij 2ⁿ?" en "Waarom deel ik door 2?"
@@ -95,27 +95,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Hoeveel rondreizen bij 7 steden? | B (360) | 1 | Terug naar slide 4: keuzes, product, delen |
-| 2 | 10 | 18 steden (1,8 · 10¹⁴ rondreizen): een dag genoeg? | C (nee, ongeveer 2 dagen) | 2 | Eerst delen door 10⁹, dan door 86 400 |
-| 3 | 13 | Welke zin klopt? | D (nakijken snel, snelle methode om te vinden onbekend) | 3 | Slide 11 opnieuw: 20 tegen 6 · 10¹⁶ |
-| 4 | 14 | Opdracht 1c: 9 steden | 20 160 | 1 | Doe 1c samen met de keuzes 8, 7, …, 1 |
+| 1 | 4 | Is A, C, B, E, D (zonder terug naar A) een rondreis langs vijf steden, ja of nee? | Nee | 1 | Wijs op de kaart: hoeveel wegen heb je gereden, en ben je weer bij het begin? |
+| 2 | 8 | Hoeveel rondreizen bij 7 steden? | B (360) | 1 | Terug naar slide 4: keuzes, product, delen |
+| 3 | 10 | 18 steden (1,8 · 10¹⁴ rondreizen): een dag genoeg? | C (nee, ongeveer 2 dagen) | 2 | Eerst delen door 10⁹, dan door 86 400 |
+| 4 | 13 | Welke zin klopt? | D (nakijken snel, snelle methode om te vinden onbekend) | 3 | Slide 11 opnieuw: 20 tegen 6 · 10¹⁶ |
+| 5 | 14 | Opdracht 1c: 9 steden | 20 160 | 1 | Doe 1c samen met de keuzes 8, 7, …, 1 |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: rekent 7 · 7. C: vergeet te delen door 2. D: neemt 7! in plaats van 6!, dus vergeet dat A vastligt.
-- Moment 2, A of B: verwart 10¹⁴ met 10¹³ of rekent in minuten. D: onthoudt "20 steden is twee jaar".
-- Moment 3, A: verwart nakijken met alles proberen. B: onbekend is niet bewezen onmogelijk. C: denkt dat de computer het probleem is.
-- Moment 4: 40 320 (niet gedeeld), 362 880 (9! in plaats van 8!), 81 of 18.
+- Moment 1, Ja: de leerling vergeet dat een rondreis ook terugkeert naar de startstad.
+- Moment 2, A: rekent 7 · 7. C: vergeet te delen door 2. D: neemt 7! in plaats van 6!, dus vergeet dat A vastligt.
+- Moment 3, A of B: verwart 10¹⁴ met 10¹³ of rekent in minuten. D: onthoudt "20 steden is twee jaar".
+- Moment 4, A: verwart nakijken met alles proberen. B: onbekend is niet bewezen onmogelijk. C: denkt dat de computer het probleem is.
+- Moment 5: 40 320 (niet gedeeld), 362 880 (9! in plaats van 8!), 81 of 18.
 
 **Slide 14, 5 minuten: werkblad opdracht 1.**
 
 1. Doe 1a voor: "Zes steden. A ligt vast, dan vijf keuzes: 5 · 4 · 3 · 2 · 1 = 120. Gedeeld door 2: 60."
-2. 1b in tweetallen: 2520.
-3. 1c alleen, daarna moment 4 op het wisbordje.
+2. Doe 1b samen op het wisbordje (8 steden). Geef hulp als vraag ("A ligt vast. Hoeveel keuzes heb je voor de eerste stad erna?"), niet als antwoord (2520).
+3. 1c alleen, daarna moment 5 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 3 en 4 goed gingen. Een rekenmachine mag; de faculteiten staan op het werkblad.
+**Slide 15, 11 minuten.** Begin pas als moment 4 en 5 goed gingen. Een rekenmachine mag; de faculteiten staan op het werkblad.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -129,7 +131,7 @@ Wat een fout antwoord betekent:
 | 5c tot en met 5f | Nog steeds exponentieel; n! tegenover cⁿ | niet | klaar of huiswerk |
 | 6 | Python: alle rondreizen proberen | huiswerk | huiswerk |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 3 of 4 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -162,13 +164,13 @@ Na de les: vraag 1 goed … %, vraag 2 beide goed … %, vraag 3 met het verschi
 | --- | --- | --- | --- | --- |
 | Het aantal rondreizen is n! of n² | 720 of 49 bij 7 steden | Tel eerst de keuzes vanaf een vaste startstad (slide 4) | Terug naar slide 4 | hypothese |
 | Heen en terug zijn twee rondreizen | 24 in plaats van 12 bij 5 steden | Vraag: "Welke rondreis is dezelfde als deze?" | Schrijf één rondreis achterstevoren op | hypothese |
-| Moeilijk betekent onmogelijk | Moment 3, B | Zeg dat onbekend iets anders is dan bewezen onmogelijk | "Kleine gevallen kan het wel" | hypothese |
-| Een snellere computer lost het op | Moment 3, C | Laat slide 5 eerst voorspellen | 1000 keer sneller geeft 3 steden erbij (opdracht 4a) | hypothese |
-| Vinden is net zo makkelijk als nakijken | Moment 3, A | Doe nakijken en vinden apart voor op slide 11 | 20 optellingen tegen 6 · 10¹⁶ rondreizen | hypothese |
+| Moeilijk betekent onmogelijk | Moment 4, B | Zeg dat onbekend iets anders is dan bewezen onmogelijk | "Kleine gevallen kan het wel" | hypothese |
+| Een snellere computer lost het op | Moment 4, C | Laat slide 5 eerst voorspellen | 1000 keer sneller geeft 3 steden erbij (opdracht 4a) | hypothese |
+| Vinden is net zo makkelijk als nakijken | Moment 4, A | Doe nakijken en vinden apart voor op slide 11 | 20 optellingen tegen 6 · 10¹⁶ rondreizen | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling, met de afstanden voor slide 3) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de afstanden voor slide 3).
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`rondreis.py`](rondreis.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait zonder foutmelding in elke Python 3-versie. n = 11 duurt ongeveer tien seconden, n = 13 ongeveer twintig minuten.
 - Feiten: (n − 1)! / 2 geldt als de afstand heen en terug gelijk is. Held, M. en Karp, R.M. (1962), "A Dynamic Programming Approach to Sequencing Problems", J. SIAM 10(1), 196-210, doi:10.1137/0110015. De Concorde-oplosser loste een rondreis langs 85 900 steden op: W. Cook, https://math.uwaterloo.ca/tsp/pla85900/index.html. De leeftijd van het heelal komt van Planck Collaboration (2020), A&A 641, A6, arXiv:1807.06209. Alle drie geraadpleegd op 8 december 2026.

@@ -78,6 +78,8 @@ Helpende vragen: "Hoe wist je dat het geen 4 uur was?" en "Wat doe je met die la
 
 **Slides 9 en 11, 3 minuten.** Zeg bij `**` hardop: "2 keer 2 keer 2." Keer is altijd een sterretje.
 
+**Slide 15, 3 minuten.** Laat voorspellen wat er in `uren` komt en klik door. Sluit af met moment 5 op het wisbordje: "Is `print(uren)` een expressie, ja of nee?" (nee: een expressie zoals `minuten % 60` rekent Python uit tot één waarde, `print` zet iets op het scherm).
+
 **Verbinding:** koppel op slide 5 de balk aan `//` en `%`: dezelfde verdeling als plaatje en als code. Koppel op slide 15 de expressie aan `x = x + 1` uit D1.2: eerst rechts uitrekenen, dan bewaren.
 
 ## Voordoen (hardop denken)
@@ -120,26 +122,28 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | `7 / 2`, `6 / 2`, `7 // 2`, `7 % 2` | 3.5, 3.0, 3 en 1 | 1 | Extra: wat print `print(10 / 5)`? (`2.0`) |
 | 3 | 10 | `2 + 3 * 4`: 20 of 14? | 14 | 2 | De animatie laat het zien |
 | 4 | 14 | `10 - 4 / 2` | B (`8.0`) | 1 en 2 | Samen op het bord uitschrijven |
-| 5 | 16 | Opdracht 1d: `1 + 2 ** 3 / 4` | `3.0` | 1 en 2 | 1d samen op het bord |
+| 5 | 15 | Is `print(uren)` een expressie, ja of nee? | Nee | 2 | Zet `minuten % 60` en `print(uren)` naast elkaar: welke levert één waarde op? |
+| 6 | 16 | Opdracht 1d: `1 + 2 ** 3 / 4` | `3.0` | 1 en 2 | 1d samen op het bord |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B (3.4 en 0): gewoon gedeeld. C (2 en 3): de tekens omgewisseld. D (3 en 5): de rest is altijd kleiner dan het getal waardoor je deelt.
 - Moment 2, `3` bij `6 / 2`: goed gerekend, het type vergeten. `3.5` of `4` bij `7 // 2`: gewoon gedeeld of afgerond.
 - Moment 4, A (`3.0`): van links naar rechts. C (`8`): het kommagetal vergeten. D (`3`): beide fouten.
-- Moment 5, `3`: het kommagetal vergeten. `6.75`: van links naar rechts. `2.5`: `**` gelezen als keer.
+- Moment 5, ja: de leerling ziet elk stuk code als een expressie. Een expressie zoals `minuten % 60` levert één waarde op; `print` zet alleen iets op het scherm.
+- Moment 6, `3`: het kommagetal vergeten. `6.75`: van links naar rechts. `2.5`: `**` gelezen als keer.
 
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
 1. 1a schrijf je op het bord; de klas zegt voor.
-2. 1b en 1c in tweetallen: de een zegt welk stuk aan de beurt is, de ander schrijft.
-3. 1d alleen. Daarna de uitkomst op het wisbordje (moment 5).
+2. 1b en 1c in tweetallen: de een zegt welk stuk aan de beurt is, de ander schrijft. Vraag bij wie twijfelt: "Welk teken is het sterkst?"
+3. 1d alleen. Daarna de uitkomst op het wisbordje (moment 6).
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je 1d klassikaal en maakt iedereen alleen opdracht 3.
+**Slide 17, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je 1d klassikaal en maakt iedereen alleen opdracht 3.
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5a. Wie moment 4 of 5 lastig vond, begint met 3. Opdracht 2 en 4 zijn op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7 of 5e. Huiswerk: havo maakt 4 af en doet 6 (ongeveer een kwartier), vwo doet 5b tot en met 5d en 6 (ongeveer twintig minuten).
+De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5a. Wie moment 4 of 6 lastig vond, begint met 3. Opdracht 2 en 4 zijn op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7 of 5e. Huiswerk: havo maakt 4 af en doet 6 (ongeveer een kwartier), vwo doet 5b tot en met 5d en 6 (ongeveer twintig minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -151,7 +155,7 @@ De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5a. Wie mome
 | 6 | synthese | Pizzapunten verdelen, een fout in een gemiddelde | huiswerk | huiswerk |
 | 7 | verdieping | De korte schrijfwijze `+=` | extra | extra |
 
-Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 4 of 5 fout had, begint met jou aan opdracht 3. Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien: `/` waar `//` moet, en `int()` vergeten bij de invoer (een TypeError).
+Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 4 of 6 fout had, begint met jou aan opdracht 3. Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien: `/` waar `//` moet, en `int()` vergeten bij de invoer (een TypeError).
 
 ## Afsluiting (exit-ticket)
 
@@ -188,12 +192,12 @@ Na de les: vraag 1 goed … %, 14 en 14 … %. Vraag 2 goed … %, `3` … %. Vr
 | `%` heeft iets met procenten te maken | Rekent 60 procent van 200 uit | Eerst de balk (slide 5), dan het teken | Slide 5: het laatste stuk van de balk is de rest | hypothese |
 | `//` rondt af | Zegt dat `7 // 2` 4 is | Zeg bij `//` altijd "hoe vaak past het" | 2 past 3 keer in 7 | hypothese |
 | De rest is wat er achter de komma staat | Zegt dat `200 % 60` 33 is | Zeg bij `%` altijd "wat blijft over" | Teken de balk: wat blijft over in minuten? | hypothese |
-| `2 ** 3` is 2 keer 3 | Zegt 6 op slide 9; 2.5 bij moment 5 | Zeg hardop "2 keer 2 keer 2" | Slide 9 | hypothese |
+| `2 ** 3` is 2 keer 3 | Zegt 6 op slide 9; 2.5 bij moment 6 | Zeg hardop "2 keer 2 keer 2" | Slide 9 | hypothese |
 | In het vakje zit de som | Denkt dat `uren` meeverandert met `minuten` | "Eerst uitrekenen, dan bewaren" (slide 15) | Slide 15, klik 5: alleen de 3 gaat het vakje in | hypothese |
 | Keer mag je weglaten of als x schrijven | Typt `2x` of `2(3 + 4)` | Slide 9: keer is een sterretje | `2 * (3 + 4)` | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 3, 5b, 5e, 6 en 7.

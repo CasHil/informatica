@@ -18,9 +18,9 @@ De sensor in `kamer_wereld.py` is dezelfde als in M1.4: `graden = (ruw - 140) * 
 
 Aan het eind van de les kan de leerling:
 
-1. in een systeem de onderdelen van een regelkring **aanwijzen**: sensor, regelaar met doel, actuator en proces (begrijpen). Je laat het zien bij moment 1 en 4 en in het exit-ticket.
-2. **voorspellen** wat de aan/uit-regelaar `regel(temperatuur)` teruggeeft, 1 of 0, bij een gegeven meting (toepassen). Je laat het zien bij moment 2 en 5 en in het exit-ticket.
-3. **verklaren** waarom de temperatuur bij aan/uit regelen om het doel schommelt (begrijpen). Je laat het zien bij moment 3 en in het exit-ticket.
+1. in een systeem de onderdelen van een regelkring **aanwijzen**: sensor, regelaar met doel, actuator en proces (begrijpen). Je laat het zien bij moment 1, 2 en 5 en in het exit-ticket.
+2. **voorspellen** wat de aan/uit-regelaar `regel(temperatuur)` teruggeeft, 1 of 0, bij een gegeven meting (toepassen). Je laat het zien bij moment 3 en 6 en in het exit-ticket.
+3. **verklaren** waarom de temperatuur bij aan/uit regelen om het doel schommelt (begrijpen). Je laat het zien bij moment 4 en in het exit-ticket.
 
 De doelen komen pas op slide 5: de klas ziet eerst zelf dat een vast schema niet kijkt wat er gebeurt.
 
@@ -31,16 +31,16 @@ De doelen komen pas op slide 5: de klas ziet eerst zelf dat een vast schema niet
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over ijken, een mondelinge vraag over een functie | Schrijft een letter op |
 | 0:04 | Ontdekken | 3 en 4 | Twee plannen voor een kamer, laat elke stap voorspellen | Voorspelt waar de temperatuur eindigt |
 | 0:13 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:14 | Uitleg: de kring | 6 en 7 | Bouwt de kring op, moment 1 | Zegt het volgende onderdeel voor |
-| 0:19 | Voordoen: de regelaar | 8 en 9 | Denkt hardop bij de code, moment 2 | Schrijft per rij op wat `regel` geeft |
-| 0:25 | Uitleg: slingeren | 10 tot 12 | Laat voorspellen, toont de grafiek, moment 3 en 4 | Tekent een voorspelling, schrijft op |
+| 0:14 | Uitleg: de kring | 6 en 7 | Bouwt de kring op, moment 1 en 2 | Zegt het volgende onderdeel voor |
+| 0:19 | Voordoen: de regelaar | 8 en 9 | Denkt hardop bij de code, moment 3 | Schrijft per rij op wat `regel` geeft |
+| 0:25 | Uitleg: slingeren | 10 tot 12 | Laat voorspellen, toont de grafiek, moment 4 en 5 | Tekent een voorspelling, schrijft op |
 | 0:30 | Begeleide inoefening | 13 | Koelkast: ik doe, wij doen, jij doet | Werkblad opdracht 1 |
 | 0:35 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
-Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten. Daarna volgt meteen moment 2.
+Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten. Daarna volgt meteen moment 3.
 
-> **Loopt de les uit?** Sla moment 4 (slide 12) over; slide 3 klik 3 liet hetzelfde zien. Kort het zelfstandig werken in tot opdracht 2; opdracht 3 wordt huiswerk. Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla moment 5 (slide 12) over; slide 3 klik 3 liet hetzelfde zien. Kort het zelfstandig werken in tot opdracht 2; opdracht 3 wordt huiswerk. Sla moment 1, 3, 4 en 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -102,28 +102,30 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Het raam gaat open. Wat merkt de regelkring het eerst? | B (de thermometer) | 1 | Slide 6 nog eens, volg de pijlen met je vinger |
-| 2 | 9 | Wat geeft `regel` bij 17,0, 19,9, 20,0 en 23,5? | 1, 1, 0, 0 | 2 | Op het bord: `regel(20.1)` en `regel(19.99)` |
-| 3 | 11 | Welke zin klopt over de aan/uit-regelaar? | C (schommelt, dat hoort erbij) | 3 | Slide 10 nog eens, let op de strook |
-| 4 | 12 | Het wordt buiten kouder. Wat verander je? | D (niets) | 1 | Slide 3, klik 2 en 3 naast elkaar |
-| 5 | 13 | Koelkast, doel 5, meting 7,2. Wat geeft `regel`? | B (1, koelen aan) | 2 | Opdracht 1b samen |
+| 2 | 7 | Mondeling: een tuinlamp gaat met een klok om 18:00 aan en om 23:00 uit. Is dat een regelkring, ja of nee? | Nee | 1 | "De klok meet het licht niet: er is geen terugkoppeling naar een sensor" |
+| 3 | 9 | Wat geeft `regel` bij 17,0, 19,9, 20,0 en 23,5? | 1, 1, 0, 0 | 2 | Op het bord: `regel(20.1)` en `regel(19.99)` |
+| 4 | 11 | Welke zin klopt over de aan/uit-regelaar? | C (schommelt, dat hoort erbij) | 3 | Slide 10 nog eens, let op de strook |
+| 5 | 12 | Het wordt buiten kouder. Wat verander je? | D (niets) | 1 | Slide 3, klik 2 en 3 naast elkaar |
+| 6 | 13 | Koelkast, doel 5, meting 7,2. Wat geeft `regel`? | B (1, koelen aan) | 2 | Opdracht 1b samen |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A: de leerling denkt dat de actuator de verandering ziet. C: hij slaat de sensor over. D: hij ziet niet dat de kamer afkoelt terwijl het doel hetzelfde blijft.
-- Moment 2, 1 bij `regel(20.0)`: de leerling leest `<` als "kleiner dan of gelijk aan". Laat zien dat `20.0 < 20` `False` is.
-- Moment 3, A: de leerling verwacht een rechte lijn. B: hij denkt dat de code fout is, terwijl de verwarming traag is. D: hij heeft de strook niet gezien.
-- Moment 4, A: de leerling verwart doel en verstoring. B of C: hij wil iets aanpassen wat niet kapot is.
-- Moment 5, A: de vergelijking is omgedraaid. C of D: de leerling noemt een getal uit de vraag; de functie geeft alleen 1 of 0.
+- Moment 2, Ja: de leerling denkt dat elk automatisch apparaat een regelkring is. Wijs op slide 6: zonder pijl terug van proces naar sensor is het een vast schema.
+- Moment 3, 1 bij `regel(20.0)`: de leerling leest `<` als "kleiner dan of gelijk aan". Laat zien dat `20.0 < 20` `False` is.
+- Moment 4, A: de leerling verwacht een rechte lijn. B: hij denkt dat de code fout is, terwijl de verwarming traag is. D: hij heeft de strook niet gezien.
+- Moment 5, A: de leerling verwart doel en verstoring. B of C: hij wil iets aanpassen wat niet kapot is.
+- Moment 6, A: de vergelijking is omgedraaid. C of D: de leerling noemt een getal uit de vraag; de functie geeft alleen 1 of 0.
 
 **Slide 13, 5 minuten: werkblad opdracht 1.**
 
 1. Jij doet: "Een koelkast moet koud blijven, dus het teken draait om. Bij de verwarming stond kleiner dan, hier groter dan."
-2. Wij doen: de klas zegt welke getallen er op de lege plekken komen (1 voor koelen aan, 0 voor uit).
-3. Jij doet: moment 5 op het wisbordje, daarna de tabel van opdracht 1b.
+2. Wij doen: de klas zegt welke getallen er op de lege plekken komen (1 voor koelen aan, 0 voor uit). Vraag bij aarzeling: "Wanneer moet de koeling aan: als het warmer of kouder is dan 5?"
+3. Jij doet: moment 6 op het wisbordje, daarna de tabel van opdracht 1b.
 
 ## Zelfstandig werken
 
-**Slide 14, 11 minuten.** Begin pas als moment 3 tot en met 5 goed gingen. Anders doe je opdracht 1b eerst samen.
+**Slide 14, 11 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je opdracht 1b eerst samen.
 
 Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2c en 3a. Wie opdracht 1b lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
 
@@ -168,20 +170,20 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een regelaar moet weten waarom het koud is | Moment 4, A of B | Slide 3 laten voorspellen vóór plan 2 | Slide 3, klik 3: plan 2 ziet alleen de meting | hypothese |
+| Een regelaar moet weten waarom het koud is | Moment 5, A of B | Slide 3 laten voorspellen vóór plan 2 | Slide 3, klik 3: plan 2 ziet alleen de meting | hypothese |
 | De regelaar stuurt de sensor | Moment 1, C | Op slide 6 elke pijl benoemen | De pijl gaat van sensor naar regelaar | hypothese |
-| Aan/uit regelen houdt het precies op 20 | Moment 3, A | Op slide 10 eerst laten voorspellen | Slide 10: de curve gaat door het doel | hypothese |
-| Slingeren betekent een fout in de code | Moment 3, B | Zeg dat de code doet wat er staat | De traagheid zit in de verwarming | hypothese |
-| `<` en `<=` doen hetzelfde | Moment 2, 1 bij 20,0 | De grens staat bewust in de vraag | `20.0 < 20` is `False` | hypothese |
+| Aan/uit regelen houdt het precies op 20 | Moment 4, A | Op slide 10 eerst laten voorspellen | Slide 10: de curve gaat door het doel | hypothese |
+| Slingeren betekent een fout in de code | Moment 4, B | Zeg dat de code doet wat er staat | De traagheid zit in de verwarming | hypothese |
+| `<` en `<=` doen hetzelfde | Moment 3, 1 bij 20,0 | De grens zit in de vraag | `20.0 < 20` is `False` | hypothese |
 | Een vast schema is nooit goed | Opdracht 2c | Opdracht 2b toont kring én schema | Waar het voorspelbaar is, is een schema simpel en goedkoop | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- `materiaal/`: `sim_microbit.py` (gelijk aan dat van M1.1), `kamer_wereld.py` (de nagebootste kamer) en `regelkring.py` (opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De uitkomsten zijn bij elke run gelijk. Op een echte micro:bit kopieer je alleen het programma vanaf `DOEL = 20`.
+- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `kamer_wereld.py` (de nagebootste kamer) en `regelkring.py` (opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De uitkomsten zijn bij elke run gelijk. Op een echte micro:bit kopieer je alleen het programma vanaf `DOEL = 20`.
 - De kamer is een eenvoudig model, geen natuurkunde: traagheid 0,1 per minuut, afkoeling 0,03 per graad verschil per minuut, de verwarming geeft 0,01 graad per procent per minuut. Dezelfde regels staan in `regelaar.py` van M2.7.
 - Met hardware (mag, hoeft niet): een micro:bit met een temperatuursensor op pin0 (bijvoorbeeld een TMP36) en een verwarmingselement of lampje op pin1 via een transistor of relais, in een dichte doos. Geen netspanning aan de leerlingopstelling. IJk de sensor eerst zoals in M1.4.
 - `pin1.write_digital(1)` zet de pin op 3,3 V en een pin levert weinig stroom; een verwarming of lamp loopt dus via een transistor of module (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07).
 - Slide 3, 6 en 10 zijn klikgestuurd. Bedien ze in het venster dat de klas ziet.
-- Python 3.11 of nieuwer. De slides tonen geen foutmeldingen, dus oudere versies maken geen verschil.
+- Computers met Python (voor opdracht 4 en 5).

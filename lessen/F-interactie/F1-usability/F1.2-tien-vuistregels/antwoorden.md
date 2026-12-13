@@ -29,10 +29,11 @@ Grensgevallen: D past ook onder 4 (alle staaf-handvatten gaan naar je toe); E pa
 
 | Moment | Goed antwoord |
 | --- | --- |
-| 1 (slide 8) | B, Spreek de taal van de gebruiker. "Prog 7" is een woord van de maker. |
-| 2 (slide 10) | C, Voorkom fouten. De app had "min 1" niet moeten toelaten. |
-| 3 (slide 12) | A, Doe overal hetzelfde. Dezelfde knop staat steeds ergens anders. |
-| 4 (slide 15) | B, Houd het eenvoudig (8) en Geef hulp waar het nodig is (10). Hulp bij elk veld maakt het scherm druk. |
+| 1 (slide 6) | Nee, smaak is geen overtreding van een vuistregel. |
+| 2 (slide 8) | B, Spreek de taal van de gebruiker. "Prog 7" is een woord van de maker. |
+| 3 (slide 10) | C, Voorkom fouten. De app had "min 1" niet moeten toelaten. |
+| 4 (slide 12) | A, Doe overal hetzelfde. Dezelfde knop staat steeds ergens anders. |
+| 5 (slide 15) | B, Houd het eenvoudig (8) en Geef hulp waar het nodig is (10). Hulp bij elk veld maakt het scherm druk. |
 
 ## Opdracht 3
 

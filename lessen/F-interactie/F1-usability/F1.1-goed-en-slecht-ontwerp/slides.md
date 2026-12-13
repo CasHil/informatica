@@ -117,7 +117,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:14 tot 0:15). De doelen komen bewust na de voorbeelden: jullie hebben het zelf gezien voor het een naam krijgt.
+DOELEN (0:14 tot 0:15). De doelen komen na de voorbeelden: jullie hebben het zelf gezien voor het een naam krijgt.
 Per doel een werkwoord en hoe je het laat zien: een klacht opschrijven in drie delen, in twee zinnen uitleggen waarom het aan het ontwerp ligt, en elke klacht onder een van de drie vragen zetten. Dat zijn de criteria voor het exit-ticket.
 Waarom dit ertoe doet: iedereen gebruikt dagelijks tientallen ontwerpen, en bijna iedereen denkt dat een verwarrend scherm aan hemzelf ligt. Wie leert zien dat het aan het ontwerp ligt, kan het beter maken. Dat is het begin van de eindterm Usability: interfaces beoordelen en verbeteren. In de volgende twee lessen doen jullie dat met vaste regels.
 -->
@@ -132,8 +132,9 @@ Het handvat **nodigt uit** om te trekken. Dat is de <Marker>uitnodiging</Marker>
 UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: een gebruikersfout die vaak voorkomt is een ontwerpfout.
 Ik zeg: "De meeste van jullie trokken. Niet omdat jullie dom zijn, maar omdat de vorm van het handvat zegt: trek. Dat heet in het vak een affordance; in het Nederlands zeg ik uitnodiging: wat de vorm je uitnodigt te doen."
 Verbinding: terug naar slide 2 (van het programma naar de deur, het is dezelfde soort fout): "Wie maakte daar de fout? Het programma zei niet wat het wilde. Dat was een ontwerpkeuze van de maker."
-Wat er bewust niet bij komt: een precieze definitie van affordance of signifier; dat is vak voor het keuzethema Usability.
+Wat er nog niet bij komt: een precieze definitie van affordance of signifier; dat is stof voor het keuzethema Usability.
 Let op het woord "iedereen": als één leerling de deur verkeerd opent, is dat toeval. Als bijna iedereen het doet, is het het ontwerp.
+CONTROLE 1 (doel 2): ik vraag op wisbordjes: "Is een bordje met 'duwen' een uitnodiging van de vorm, ja of nee?" Goed: nee, het bordje is uitleg; een duwplaat is wel een uitnodiging. Wie ja kiest, verwart uitleg met vorm. Onder de 80%: zet de duwplaat (slide 6) naast het bordje.
 -->
 
 ---
@@ -145,7 +146,7 @@ clicks: 1
 <Keuze :opties="['Ze letten niet op', 'Dat is toeval', 'Het ontwerp geeft het verkeerde signaal', 'Ze moeten het leren']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:18 tot 0:19). Doel 2. De klas houdt de wisbordjes tegelijk omhoog. Pas daarna klik ik.
+CONTROLE 2 (0:18 tot 0:19). Doel 2. De klas houdt de wisbordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C. Wie A kiest, legt de schuld bij de gebruiker: vraag "Hoe vaak moet het gebeuren voor het toeval is?" Wie B kiest, ziet niet dat het patroon het bewijs is. Wie D kiest, vindt dat de gebruiker zich moet aanpassen: "Wie van jullie heeft geleerd hoe je een nieuwe deur opendoet voor je ertegenaan duwde?"
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 6 en laat ik "Betere deur" zien.
 -->
@@ -168,7 +169,8 @@ clicks: 3
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: drie vragen waaronder je elk probleem kunt sorteren.
 Per klik één vraag, steeds met een voorbeeld uit de les. Vraag 1: de deur (trekken of duwen?). Vraag 2: Verzenden en dan drie seconden niets. Vraag 3: Wissen zonder terug.
 Ik zeg: "Dit zijn mijn drie woorden voor wat jullie net zeiden. Het is een ruwe sortering. In F1.2 krijgt elk probleem een scherpere naam."
-Bewust niet: de tien vuistregels; die komen volgende les.
+Nog niet: de tien vuistregels; die komen volgende les.
+Ik sluit af met een wisbordvraag: "Je ziet een knop zonder tekst. Welke vraag stel je: 1, 2 of 3?" (goed: 1).
 -->
 
 ---
@@ -196,7 +198,7 @@ clicks: 8
 <Sorteer :van="2" :tot="6" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 2 (0:24 tot 0:28). Doel 3. Per klacht: de klacht verschijnt (eerste klik). Iedereen schrijft 1, 2 of 3 op het wisbordje en houdt het tegelijk omhoog. Dan klik ik: de klacht gaat naar zijn kolom.
+BEGELEIDE INOEFENING en CONTROLE 3 (0:24 tot 0:28). Doel 3. Per klacht: de klacht verschijnt (eerste klik). Iedereen schrijft 1, 2 of 3 op het wisbordje en houdt het tegelijk omhoog. Twijfelt de klas, dan vraag ik: "Komt het probleem vóór of na jouw actie?" Dan klik ik: de klacht gaat naar zijn kolom.
 Klacht 3 (Wissen wist alles): kolom 3. Wie 2 kiest, ziet dat er iets gebeurt, maar de vraag is of je terug kunt.
 Klacht 4 (welk pictogram wat doet): kolom 1. Wie 3 kiest, denkt aan de prullenbak die iets anders doet; dat is klacht 5.
 Klacht 5 (prullenbak archiveert): kolom 2. Je verwacht dat de notitie verdwijnt, maar er gebeurt iets anders. Dit is een grensgeval: bespreek 30 seconden. Een tweede goede lezing is kolom 1, omdat het pictogram niet zegt wat het doet. Ik sta dat toe als een leerling het uitlegt.
@@ -213,7 +215,7 @@ clicks: 1
 <Keuze :opties="['Wat als ik iets fout doe?', 'Wat gebeurt er nu?', 'Wat kan ik hier doen?']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:29). Doel 3, een nieuwe situatie. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 4 (0:28 tot 0:29). Doel 3, een nieuwe situatie. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is B: ik deed iets, en ik zie niet wat er gebeurde. Wie A kiest, denkt aan "maar ik weet niet of het gelukt is" als fout; er ging niets mis, er werd alleen niets getoond. Wie C kiest, kijkt naar wat er vóór de actie stond.
 Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: een lift waarvan het knopje niet oplicht na het indrukken.
 -->
@@ -228,7 +230,7 @@ Wat deed ik? Wat verwachtte ik? Wat gebeurde er?
 UITLEG stap 3 (0:29 tot 0:30). Eén nieuw idee, maar bekend: de melding in drie delen uit D1.24, nu over een ontwerp.
 Voorbeeld voor het bord: "Ik tikte op Verzenden. Ik verwachtte een bericht. Er gebeurde drie seconden niets, daarna Fout 17 en een leeg formulier."
 Het is een beschrijving van wat er gebeurt, geen oordeel ("het is slecht"). Dat is het verschil tussen je mening en een bevinding.
-Bewust niet: hoe ernstig een klacht is; dat komt in F1.3.
+Nog niet: hoe ernstig een klacht is; dat komt in F1.3.
 -->
 
 ---
@@ -240,7 +242,7 @@ clicks: 1
 <Keuze :opties="['Ik vind dit scherm lelijk en raar', 'Ik tikte op de prullenbak en het ging fout, dit is echt slecht', 'Ik snap het niet, het is te moeilijk voor mij', 'Ik tikte op de prullenbak, verwachtte dat de notitie weg was, maar hij stond in het Archief']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:30 tot 0:31). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 5 (0:30 tot 0:31). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is D: wat ik deed, verwachtte en kreeg. A is een smaak, B en C zeggen niet wat je deed, verwachtte en kreeg. Wie A, B of C kiest: vraag "Wat zou de ontwerper dan veranderen?"
 Heeft minder dan 80% het goed, dan maken we samen van klacht C een melding in drie delen, voordat ze zelfstandig werken.
 -->
@@ -257,9 +259,9 @@ Heeft minder dan 80% het goed, dan maken we samen van klacht C een melding in dr
 <Timer :minuten="14" />
 
 <!--
-ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in.
+ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in.
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
-Geen computer nodig. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat?".
+Geen computer nodig. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3, 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat?".
 Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2 (3 minuten) en 4 (9 minuten). Huiswerk: opdracht 5 voor iedereen, vwo ook opdracht 3.
 -->
 

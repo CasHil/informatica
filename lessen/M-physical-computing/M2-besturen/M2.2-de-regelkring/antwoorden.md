@@ -87,7 +87,7 @@ verwarming aan of uit gezet: 7 keer
 ## Controlevragen en exit-ticket
 
 - Slide 2: A (25 graden).
-- Moment 1: B (de thermometer). Moment 2: 1, 1, 0, 0. Moment 3: C. Moment 4: D. Moment 5: B (1, koelen aan).
+- Moment 1: B (de thermometer). Moment 2: Nee. Moment 3: 1, 1, 0, 0. Moment 4: C. Moment 5: D. Moment 6: B (1, koelen aan).
 - Exit-ticket:
   1. (R) Doel 1. Sensor, regelaar en actuator, en de terugkoppeling: wat de actuator doet, meet de sensor weer. Veelgemaakte fout: de onderdelen noemen zonder de terugkoppeling.
   2. (T1) Doel 2. `regel(19.9)` is 1, `regel(20.0)` is 0. Veelgemaakte fout: bij 20,0 het antwoord 1 (`<` gelezen als "kleiner dan of gelijk aan").

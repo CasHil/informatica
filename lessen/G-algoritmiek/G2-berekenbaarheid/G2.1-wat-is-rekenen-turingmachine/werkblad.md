@@ -106,7 +106,7 @@ Een strook a + b heeft a enen, een plus en b enen.
 
 Open `turing.py` uit de digitale leeromgeving. Het programma voert de machine van de regelkaart uit.
 
-**a.** Draai het programma. Klopt de uitvoer met opdracht 1?
+**a.** Lees de laatste twee regels van het bestand. Wat verwacht je op het scherm? Draai daarna het programma en vergelijk met opdracht 1.
 
 **b.** Verander de band onderaan in `["1", "1", "+", "1", "1", "1"]`. Voorspel eerst de uitvoer. Draai het programma daarna.
 

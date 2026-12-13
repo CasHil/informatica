@@ -32,11 +32,11 @@ Vaste woorden: **dictionary**, **sleutel**, **waarde**, **paar**. Op de slides i
 | 0:03 | Ontdekken | 3 tot 5 | Laat opzoeken in twee lijsten, laat één lijst verschuiven | Zoekt op, schrijft een betere manier op |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:12 | Voordoen: opzoeken | 7 | Laatjes: maken en opzoeken | Zegt de uitkomst voor de klik |
-| 0:16 | Controle 1 | 8 | Wisbordvraag | Schrijft een letter op |
+| 0:16 | Controle 2 | 8 | Wisbordvraag | Schrijft een letter op |
 | 0:18 | Voordoen: toekennen | 9 | Laatjes: veranderen en toevoegen | Voorspelt wat er gebeurt |
-| 0:22 | Controle 2 | 10 | Wisbordvraag | Schrijft een letter op |
+| 0:22 | Controle 3 | 10 | Wisbordvraag | Schrijft een letter op |
 | 0:24 | Voordoen: `KeyError` en `in` | 11 | Laatjes: een sleutel die niet bestaat | Voorspelt, kijkt |
-| 0:28 | Controle 3 | 12 | Wisbordvraag | Schrijft een letter op |
+| 0:28 | Controle 4 | 12 | Wisbordvraag | Schrijft een letter op |
 | 0:30 | Begeleide inoefening | 13 | Doet 1a voor, laat dan los | Werkblad opdracht 1 |
 | 0:36 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -116,45 +116,47 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Wat print `prijzen["thee"]`? | A (2.0) | 1 | Stel samen de twee vragen bij `prijzen["tosti"]` |
-| 2 | 10 | Hoe ziet `speler` eruit na twee toekenningen? | A (3 paren, levens is 2) | 2 | Slide 9, klik 1 tot en met 4 opnieuw |
-| 3 | 12 | `if "Daan" in punten:` met een `else`: wat komt er op het scherm? | A (onbekend) | 3 | Speel het programma na met laatjes op het bord |
-| 4 | 13 | Werkblad 1c: de uitvoer | `10 11` | 2 en 3 | Doe 1c samen op het bord |
+| 1 | 7 | Is `[6.5, 8.0, 5.5]` een dictionary, ja of nee? | Nee | 1 | Zet een lijst naast `cijfers` op het bord: rechte haken zonder sleutels tegenover accolades met paren |
+| 2 | 8 | Wat print `prijzen["thee"]`? | A (2.0) | 1 | Stel samen de twee vragen bij `prijzen["tosti"]` |
+| 3 | 10 | Hoe ziet `speler` eruit na twee toekenningen? | A (3 paren, levens is 2) | 2 | Slide 9, klik 1 tot en met 4 opnieuw |
+| 4 | 12 | `if "Daan" in punten:` met een `else`: wat komt er op het scherm? | A (onbekend) | 3 | Speel het programma na met laatjes op het bord |
+| 5 | 13 | Werkblad 1c: de uitvoer | `10 11` | 2 en 3 | Doe 1c samen op het bord |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B (thee): denkt dat je de sleutel terugkrijgt. C (2.5): pakt de eerste waarde. D (fout): verwacht een getal tussen de haken.
-- Moment 2, B (twee keer levens): denkt dat toekennen altijd een paar toevoegt. C (levens is 5): telt op. D (fout): denkt dat een nieuwe sleutel niet mag.
-- Moment 3, C (KeyError): ziet niet dat de opzoeking wordt overgeslagen. B (0): denkt dat een ontbrekende sleutel 0 is. D (Daan): leest de voorwaarde als een opdracht.
-- Moment 4, KeyError: leest `voorraad["peer"] = 10` als opzoeken. `10 12`: vergeet de verandering uit 1b. Alleen `10`: denkt dat de laatste regel bij het `else`-blok hoort.
+- Moment 1, Ja: de leerling ziet het verschil niet tussen een lijst (waarden op index) en een dictionary (paren van sleutel en waarde).
+- Moment 2, B (thee): denkt dat je de sleutel terugkrijgt. C (2.5): pakt de eerste waarde. D (fout): verwacht een getal tussen de haken.
+- Moment 3, B (twee keer levens): denkt dat toekennen altijd een paar toevoegt. C (levens is 5): telt op. D (fout): denkt dat een nieuwe sleutel niet mag.
+- Moment 4, C (KeyError): ziet niet dat de opzoeking wordt overgeslagen. B (0): denkt dat een ontbrekende sleutel 0 is. D (Daan): leest de voorwaarde als een opdracht.
+- Moment 5, KeyError: leest `voorraad["peer"] = 10` als opzoeken. `10 12`: vergeet de verandering uit 1b. Alleen `10`: denkt dat de laatste regel bij het `else`-blok hoort.
 
-Bij moment 2 beschrijft de dictionary voor het eerst één ding. Zeg: "De sleutels zijn hier de eigenschappen van één speler." D1.17 begint met deze speler.
+Bij moment 3 beschrijft de dictionary voor het eerst één ding. Zeg: "De sleutels zijn hier de eigenschappen van één speler." D1.17 begint met deze speler.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
 - 1a teken en vul jij in op het bord; de klas zegt voor. Vraag bij elke regel: "Bestaat de sleutel al?"
-- 1b in tweetallen: de een schrijft en zegt wat hij doet, de ander let op fouten. Bij `appel`: eerst rechts uitrekenen (12 - 1), dan bewaren.
-- 1c alleen. Daarna moment 4 op het wisbordje.
+- 1b in tweetallen: de een schrijft en zegt wat hij doet, de ander let op fouten. Help met een vraag ("Bestaat de sleutel al? Wat reken je eerst rechts uit?"), niet met het antwoord. Bij `appel`: eerst rechts uitrekenen (12 - 1), dan bewaren.
+- 1c alleen. Daarna moment 5 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe je 1c samen op het bord en kort je het zelfstandig werken in.
+**Slide 14, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je 1c samen op het bord en kort je het zelfstandig werken in.
 
 De slide zegt het al: havo maakt opdracht 2, dan 3a en 3b; vwo maakt opdracht 3, dan 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
-| Opdracht | Inhoud | Havo | Vwo |
-| --- | --- | --- | --- |
-| 1 | De voorraad bijhouden | samen | samen |
-| 2 | Vijf voorspellingen, met een `KeyError` door een hoofdletter | in de les | overslaan |
-| 3a en 3b | De kantine: een prijs opzoeken, een product toevoegen | in de les | in de les |
-| 3c tot 3e | Het totaal; hoofdletters opvangen met `.lower()` | huiswerk | in de les of huiswerk |
-| 4 | Lijst of dictionary kiezen | huiswerk | huiswerk |
-| 5a en 5b | Stemmen tellen met een dictionary | extra | in de les |
-| 5c | Waarom de `if` met `in` nodig is | extra | huiswerk |
-| 6 | Met `for` door een dictionary: gemiddelde en hoogste | overslaan | huiswerk |
-| 7 | Een overhoorprogramma | extra | extra |
+| Opdracht | Soort | Inhoud | Havo | Vwo |
+| --- | --- | --- | --- | --- |
+| 1 | vastzetting | De voorraad bijhouden | samen | samen |
+| 2 | vastzetting | Vijf voorspellingen, met een `KeyError` door een hoofdletter | in de les | overslaan |
+| 3a en 3b | vastzetting | De kantine: programma testen en aanpassen met `in`, een product toevoegen | in de les | in de les |
+| 3c tot 3e | verdieping | Het totaal; hoofdletters opvangen met `.lower()` | huiswerk | in de les of huiswerk |
+| 4 | verdieping | Lijst of dictionary kiezen | huiswerk | huiswerk |
+| 5a en 5b | verdieping | Stemmen tellen met een dictionary | extra | in de les |
+| 5c | verdieping | Waarom de `if` met `in` nodig is | extra | huiswerk |
+| 6 | verdieping | Met `for` door een dictionary: gemiddelde en hoogste | overslaan | huiswerk |
+| 7 | synthese | Een overhoorprogramma | extra | extra |
 
-Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 25 minuten. Wie bij moment 3 of 4 fout had, maakt eerst met jou havo 2a of vwo 3a.
+Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 25 minuten. Wie bij moment 4 of 5 fout had, maakt eerst met jou havo 2a of vwo 3a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3a) of "Hoe controleer je dat?" (3b en 5). Wat je vaak ziet:
 
@@ -193,17 +195,17 @@ Na de les: vraag 1 goed … %, twee keer Sam … %. Vraag 2: `KeyError` met `in`
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een dictionary heeft indexen | `cijfers[0]`; moment 1, D | Zet op slide 7 `namen[2]` naast `cijfers["Daan"]` | Op het laatje staat een sleutel, geen nummer; opdracht 2e | hypothese |
-| Je krijgt de sleutel terug | Moment 1, B | Stel bij elke opzoeking de twee vragen | "Welke sleutel? Wat zit erin?" | hypothese |
-| Toekennen voegt altijd een paar toe | Moment 2, B; twee keer Sam in het exit-ticket | Begin elke toekenning met "Bestaat de sleutel al?" | Slide 9, klik 1 en 2 | hypothese |
-| Een ontbrekende sleutel heeft de waarde 0 | Moment 3, B | Laat slide 11 eerst voorspellen | Slide 11, klik 2: een `KeyError` | hypothese |
+| Een dictionary heeft indexen | `cijfers[0]`; moment 2, D | Zet op slide 7 `namen[2]` naast `cijfers["Daan"]` | Op het laatje staat een sleutel, geen nummer; opdracht 2e | hypothese |
+| Je krijgt de sleutel terug | Moment 2, B | Stel bij elke opzoeking de twee vragen | "Welke sleutel? Wat zit erin?" | hypothese |
+| Toekennen voegt altijd een paar toe | Moment 3, B; twee keer Sam in het exit-ticket | Begin elke toekenning met "Bestaat de sleutel al?" | Slide 9, klik 1 en 2 | hypothese |
+| Een ontbrekende sleutel heeft de waarde 0 | Moment 4, B | Laat slide 11 eerst voorspellen | Slide 11, klik 2: een `KeyError` | hypothese |
 | Opzoeken maakt een sleutel aan | Voorspelt een nieuw laatje op slide 11 | Zeg het verschil tussen toekennen en opzoeken | Toekennen mag, opzoeken niet | hypothese |
 | `in` kijkt ook naar de waarden | "ja" bij opdracht 2d | Zeg bij `in` steeds "sleutel" | `in` leest alleen de labels op de laatjes | hypothese |
 | Hoofdletters maken niet uit | Opdracht 2c; `Cola` bij opdracht 3 | Laat 2c eerst voorspellen | Een sleutel moet teken voor teken gelijk zijn; opdracht 3e | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 5b, 6 en 7. Opdracht 1, 2, 4 en 5a zijn op papier.
 - De laatste regel van een `KeyError` is in elke versie van Python 3 gelijk. Vanaf 3.11 staat er een extra regel met `~` en `^` onder het stuk code waar het misging.

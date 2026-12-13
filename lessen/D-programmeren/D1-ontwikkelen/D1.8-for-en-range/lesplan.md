@@ -93,7 +93,7 @@ Op slide 7 zegt de klas elk getal hardop vóór je klikt. Op slide 9 en 10 schri
 | Slide | Wat je zegt bij de laatste klik |
 | --- | --- |
 | 7 | "Het volgende getal zou 5 zijn. Dat is de stop, het open rondje: die doet niet mee. Ik tel vijf stippen. Het getal tussen de haakjes is het aantal rondes." |
-| 9 | "Het volgende zou 7 zijn, weer de stop. Wil ik de 7 erbij, dan is de stop 8. Dus 1 tot en met 10 is range(1, 11)." |
+| 9 | "Het volgende zou 7 zijn, weer de stop. Wil ik de 7 erbij, dan is de stop 8." Vraag op het wisbordje: "Hoe schrijf je 1 tot en met 10 met `range`?" (`range(1, 11)`). |
 | 10 | "1, 4, 7. Het volgende zou 10 zijn, de stop. Start, stop en stap: dezelfde drie onderdelen als bij de tellus, nu op één regel." |
 
 **Slide 15, 2 minuten.** De regel: "Weet je vooraf hoe vaak? Dan for. Moet het doorgaan tot er iets gebeurt? Dan while." Daarna moment 5. Laat daarna drie keer kiezen met de hand (duim omhoog voor `for`, vuist voor `while`): de tafel van 7 printen (`for`), sparen tot je 100 euro hebt (`while`), tien sommen vragen (`for`).
@@ -149,7 +149,7 @@ Wat een fout antwoord betekent:
 **Slide 16, 4 minuten: werkblad opdracht 1.** Drie tellussen herschrijven als `for`.
 
 1. Lus a schrijf jij op het bord; de klas zegt voor.
-2. Lus b in tweetallen.
+2. Lus b in tweetallen. Vraag bij wie twijfelt: "Doet 10 nog mee bij `<= 10`?"
 3. Lus c alleen. Daarna de regel met `for` op het wisbordje (moment 6).
 
 ## Zelfstandig werken
@@ -220,7 +220,7 @@ Na de les: vraag 1 goed … %, 1 2 3 4 bij `range(4)` … %. Vraag 2 `range(1, 6
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4, 6 en 7.
 - Slide 12 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

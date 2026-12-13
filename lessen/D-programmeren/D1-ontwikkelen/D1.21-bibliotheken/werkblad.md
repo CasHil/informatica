@@ -92,7 +92,7 @@ print(namen)
 
 Doe dit op de computer. Noem je bestand `loting.py`, en nooit `random.py` of `math.py`.
 
-**a.** Typ dit programma over en voer het drie keer uit. Wat valt je op?
+**a.** Voorspel eerst wat dit programma kan printen. Typ het daarna over en voer het drie keer uit. Wat valt je op?
 
 ```python
 import random
@@ -238,7 +238,7 @@ Noem een voordeel en een nadeel van deze manier, vergeleken met `import random`.
 
 ## Opdracht 7: de quiz met geschudde vragen (extra)
 
-Pak de quiz van D1.19 (opdracht 6 van dat werkblad, of de versie in de antwoorden).
+Pak jouw quiz van D1.19 (opdracht 6 van dat werkblad).
 
 **a.** Zorg dat de vragen bij elke keer spelen in een andere volgorde komen. Je hebt twee regels nodig.
 

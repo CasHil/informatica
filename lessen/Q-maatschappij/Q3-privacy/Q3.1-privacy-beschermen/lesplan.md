@@ -167,7 +167,7 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 5, 10 en 13 gebruiken het onderdeel `Ledenlijst`. Het beeld hangt alleen aan het kliknummer.
 - Unplugged, als alternatief: [Geheimen delen](https://www.informaticaunplugged.nl/de-werkvormen/geheimen-delen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 10 minuten): het zakgeld van de klas optellen zonder dat iemand zijn bedrag noemt. Haal de bestanden van hun site.

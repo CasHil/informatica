@@ -95,7 +95,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de drie wensen: de leerlingen hebben dan al drie functies uit een bibliotheek gebruikt.
+DOELEN (0:11 tot 0:12). De doelen komen na de drie wensen: de leerlingen hebben dan al drie functies uit een bibliotheek gebruikt.
 Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: volgende les begint je eigen programma. Wil je een dobbelsteen, een willekeurige vraag of een wortel, dan hoef je die niet zelf te bouwen. Programmeurs zoeken eerst of iets al bestaat.
 -->
@@ -118,6 +118,7 @@ Klik 3: "Ik lees van links naar rechts. random: ga naar de bibliotheek. De punt:
 Klik 4: "De functie geeft een getal terug, net als een eigen functie met return. Ik vang het op in worp."
 Klik 5: "Deze keer 4. Voer ik het opnieuw uit, dan kan het iets anders zijn."
 De standaardbibliotheek krijg je bij Python. Er bestaan ook bibliotheken die je eerst moet installeren; die hebben we in het practicum niet nodig.
+CONTROLE 1 (wisbordje): "Heb je voor len() een import nodig, ja of nee?" Goed: nee, len() kent Python altijd; random en math zijn bibliotheken die je eerst importeert.
 -->
 
 ---
@@ -129,7 +130,7 @@ clicks: 1
 <Keuze :opties="['<code>sqrt(16)</code>', '<code>math.sqrt(16)</code>', '<code>math(sqrt(16))</code>', '<code>sqrt.math(16)</code>']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:17 tot 0:19). Wisbordjes, tegelijk omhoog.
 Goed is B: eerst de bibliotheek, dan de punt, dan de functie.
 Wie A kiest, denkt dat import de functies los op tafel legt. Python kent dan alleen de naam math: NameError: name 'sqrt' is not defined.
 Wie C kiest, ziet math als een functie. Wie D kiest, draait de volgorde om: je gaat eerst naar de bibliotheek en pakt daar de functie.
@@ -184,7 +185,7 @@ clicks: 1
 <Keuze :opties="['0 tot en met 5', '1 tot en met 5', '0 tot en met 6', '1 tot en met 6']" :goed="3" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:22 tot 0:24). Wisbordjes, tegelijk omhoog.
 Goed is D: de documentatie zegt dat beide grenzen meedoen.
 Wie B kiest, denkt aan range(1, 6): daar doet de 6 niet mee. Twee functies, twee afspraken. Daarom lees je de documentatie en gok je niet.
 Wie A of C kiest, denkt dat tellen altijd bij 0 begint.
@@ -241,7 +242,7 @@ print(namen)
 <Keuze :opties="['De namen, geschud', 'None', 'De namen, niet geschud', 'Een foutmelding']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:27 tot 0:29). Wisbordjes, tegelijk omhoog.
+CONTROLE 4 (0:27 tot 0:29). Wisbordjes, tegelijk omhoog.
 Goed is B. shuffle schudt de lijst en geeft None terug. Die None gaat door de = in het vakje namen. De geschudde lijst ben je kwijt.
 Wie A kiest, behandelt shuffle als choice: een functie die zijn uitkomst teruggeeft. Dat is de fout die ik bij het ontdekken al zag.
 Wie C kiest, denkt dat er niets gebeurt. Wie D kiest: Python vindt dit prima, dat maakt de fout zo lastig te vinden.
@@ -263,7 +264,7 @@ Schrijf op je wisbordje de regel die een willekeurige naam uit <code>namen</code
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Werkblad opdracht 2, met de kaart ernaast.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Werkblad opdracht 2, met de kaart ernaast.
 2a doe ik voor op het bord (ik doe): een dobbelsteen. "Ik zoek op de kaart: een willekeurig heel getal. randint. Erin: de laagste en de hoogste. Eruit: een getal, dus ik vang het op."
 2b in tweetallen (wij doen): wat kan eruit komen? Ik bespreek math.sqrt(144): 12.0, een kommagetal.
 2c alleen (jij doet). Dan klikken: de regel op het wisbordje.
@@ -290,9 +291,9 @@ Klaar? Opdracht 7.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 3 is op de computer: een loting bouwen met choice, randint en shuffle. Opdracht 4 (havo): vier kapotte programma's repareren, eerst de foutmelding lezen. Opdracht 6 (vwo): datetime, een tweede manier van importeren en een valkuil.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik kijk bij iedereen naar de naam van het bestand: wie zijn bestand random.py noemt, krijgt een rare fout.
 Opdracht 5 is huiswerk voor iedereen.

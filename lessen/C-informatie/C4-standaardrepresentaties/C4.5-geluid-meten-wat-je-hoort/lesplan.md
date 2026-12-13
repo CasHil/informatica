@@ -57,7 +57,7 @@ Ging vraag 4 van het exit-ticket van C4.4 slecht, reken die som dan op het bord 
 
 Daarna twee vragen, mondeling:
 
-- "Welke getallen geeft `range(0, 10, 4)`?" 0, 4 en 8. Dat heb je nodig bij opdracht 6c.
+- "Welke getallen geeft `range(0, 10, 4)`?" 0, 4 en 8. Dat heb je nodig bij opdracht 6b.
 - "Vorige les zetten we een plaatje in getallen. Wat zou je meten om geluid in getallen te zetten?" Laat het open.
 
 ## Uitleg in kleine stappen
@@ -108,6 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 12 | Bytes van 10 seconden telefoongeluid? | D (80 000) | 2 | Slide 11: schrijf de vier getallen op |
 | 4 | 14 | Welke samplefrequentie is te weinig voor 1 000 Hz? | C (1 500 Hz) | 3 | Slide 13, klik 3 en 4: tel samples per golf |
 | 5 | 15 | 22 050 Hz, 1 byte, stereo, 5 seconden? | 220 500 | 2 | Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a |
+| 6 | 16 | Kun je een blaffende hond opslaan als notenschrift, ja of nee? | Nee | 1 | Zet notenschrift (noten) en opname (samples van elke golf) naast elkaar |
 
 Wat een fout antwoord betekent:
 
@@ -116,14 +117,15 @@ Wat een fout antwoord betekent:
 - Moment 3, A (800 000): een nul te veel. B (8 080): opgeteld. C (640 000): met bits gerekend.
 - Moment 4, A of D: niet vergeleken met 2 × 1 000. B (8 000): het getal van de telefoon gepakt.
 - Moment 5, 110 250: het tweede kanaal vergeten. 44 100: de seconden vergeten. 441 000: 2 bytes gebruikt.
+- Moment 6, ja: de leerling denkt dat notenschrift het geluid zelf bewaart. Vraag: "Welke noot op de balk is een blaf?"
 
 **Slide 15, 4 minuten: werkblad opdracht 2.**
 
 - 2a doe je voor: "Vier getallen: 8 000 keer 1 keer 1 keer 60 is 480 000 bytes."
-- 2b in tweetallen: 882 000 bytes.
+- 2b in tweetallen. Vraag wie vastloopt: "Welke vier getallen vermenigvuldig je?" (882 000 bytes.)
 - 2c alleen, daarna moment 5 op het wisbordje: 220 500 bytes.
 
-**Slide 16, 2 minuten.** Vraag: "Wat bewaart het notenschrift, en wat de opname?" Zeg: "Notenschrift is voor geluid wat een vector is voor een plaatje. Een opname is een bitmap."
+**Slide 16, 2 minuten.** Vraag: "Wat bewaart het notenschrift, en wat de opname?" Zeg: "Notenschrift is voor geluid wat een vector is voor een plaatje. Een opname is een bitmap." Sluit af met moment 6 op het wisbordje: "Kun je een blaffende hond opslaan als notenschrift, ja of nee?" (Nee: notenschrift bewaart losse noten, een opname meet elke golf.)
 
 ## Zelfstandig werken
 
@@ -138,7 +140,7 @@ De slide zegt het al: havo maakt 2d, 3a, 4a, 4b en 5a, vwo 2e, 3a tot en met 3c,
 | 3 | Bitdiepte | a in de les, d huiswerk | a tot en met c in de les |
 | 4 | Hoe groot is geluid? | a en b in de les, e huiswerk | b en d in de les, c en e huiswerk |
 | 5 | Hoe vaak moet je meten? | a in de les, b, e en f huiswerk | b tot en met f huiswerk |
-| 6 | Python: grootte, lijst C, afronden | huiswerk | huiswerk |
+| 6 | Python: lijst C voorspellen, aanpassen, grootte, afronden | huiswerk | huiswerk |
 | 7 | Notenschrift of opname | extra | extra |
 
 Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld.
@@ -185,7 +187,7 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 8 000, 3 000 en 192 000. Hee
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Ruitjespapier en potloden voor opdracht 1.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6 (mag thuis). Er staan geen foutmeldingen in deze les.

@@ -45,7 +45,7 @@ De doelen komen pas op slide 6: de klas ziet eerst zelf dat merge sort in dezelf
 
 Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 10, en slide 12 en 13 samen. De klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Laat op slide 12 alleen n² en 2ⁿ zien en noem de rest. Sla op slide 4 de proeven met 44 000 en 30 miljoen over en zeg de uitkomst. Het zelfstandig werken wordt dan 10 minuten: opdracht 2 en 4. Sla controle 1 tot en met 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 12 alleen n² en 2ⁿ zien en noem de rest. Sla op slide 4 de proeven met 44 000 en 30 miljoen over en zeg de uitkomst. Het zelfstandig werken wordt dan 10 minuten: opdracht 2 en 4. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -73,9 +73,9 @@ Onder de 80%: doe de twee proefjes van G1.1 op het bord met n² en 2ⁿ. Vraag d
 2. Slide 4: zeven proeven. Zeg bij elke klik n; de klas steekt de duim omhoog als het in een seconde past. Wijs op de as: elk streepje is tien keer zoveel.
 3. Slide 5: 39 620 077 gedeeld door 44 721 is ongeveer 886. "Het verschil zit in de groei, niet in de computer."
 
-**Slides 7 en 8, 4 minuten.** Op slide 7 schrijft de klas bij elke klik een getal op. Leg uit: merge sort voegt samen in log₂ n lagen en elke laag bekijkt alle n getallen. Op slide 8 koppel je elke klasse aan een algoritme dat ze kennen: binair zoeken, lineair zoeken, merge sort, selection sort, alle teams (G1.1).
+**Slides 7 en 8, 4 minuten.** Op slide 7 schrijft de klas bij elke klik een getal op. Leg uit: merge sort voegt samen in log₂ n lagen en elke laag bekijkt alle n getallen. Sluit slide 7 af met moment 1: "Is log₂ 16 gelijk aan 8, ja of nee?" Op slide 8 koppel je elke klasse aan een algoritme dat ze kennen: binair zoeken, lineair zoeken, merge sort, selection sort, alle teams (G1.1). Sluit slide 8 af met moment 2: "Mijn programma duurt 0,4 seconden. Is dat een groeiklasse, ja of nee?"
 
-**Slide 12, 2 minuten.** Vraag bij elke klik: "Hoeveel groter wordt n?" n: 1000 keer, n log n: ruim 700 keer, n²: 32 keer, n³: 10 keer, 2ⁿ: maar 10 erbij.
+**Slide 12, 2 minuten.** Vraag bij elke klik: "Hoeveel groter wordt n?" n: 1000 keer, n log n: ruim 700 keer, n²: 32 keer, n³: 10 keer, 2ⁿ: maar 10 erbij. Laat de klas daarna op het wisbordje toepassen op een nieuw geval: "Een computer is 100 keer sneller. Hoeveel keer zo groot wordt n bij n²?" (10 keer, want √100 = 10.)
 
 **Slide 13, 3 minuten.** Vraag bij elke klik: "Wie heeft de minste stappen, X of Y?" Zeg daarna: "Y lijkt beter tot n = 1000. Kies je op een tabel met alleen kleine n, dan kies je verkeerd."
 
@@ -98,27 +98,31 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Welke rij groeit van langzaam naar snel? | C (log₂ n, n, n², 2ⁿ) | 1 | Terug naar slide 8: hoeveel cijfers bij n = 1000? |
-| 2 | 11 | n³ stappen, hoogstens 10¹²: grootste n? | B (10 000) | 2 | n³ = 10⁹ geeft 1000; 1000 keer zoveel stappen geeft 10 keer zo'n grote n |
-| 3 | 14 | Wanneer zijn 50 · n² en 2000 · n gelijk? | D (n = 40) | 3 | Vul samen n = 10, 40 en 100 in |
-| 4 | 15 | Opdracht 1c: 2ⁿ, hoogstens 10¹² | 39 | 2 | Doe 1c samen met 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰ |
+| 1 | 7 | Is log₂ 16 gelijk aan 8, ja of nee? | Nee (4) | 1 | Halveer 16 samen op het bord: 16, 8, 4, 2, 1 |
+| 2 | 8 | "Mijn programma duurt 0,4 seconden." Is dat een groeiklasse, ja of nee? | Nee | 1 | Vraag: "Zegt 0,4 seconden hoe het werk groeit als n groter wordt?" |
+| 3 | 9 | Welke rij groeit van langzaam naar snel? | C (log₂ n, n, n², 2ⁿ) | 1 | Terug naar slide 8: hoeveel cijfers bij n = 1000? |
+| 4 | 11 | n³ stappen, hoogstens 10¹²: grootste n? | B (10 000) | 2 | n³ = 10⁹ geeft 1000; 1000 keer zoveel stappen geeft 10 keer zo'n grote n |
+| 5 | 14 | Wanneer zijn 50 · n² en 2000 · n gelijk? | D (n = 40) | 3 | Vul samen n = 10, 40 en 100 in |
+| 6 | 15 | Opdracht 1c: 2ⁿ, hoogstens 10¹² | 39 | 2 | Doe 1c samen met 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰ |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: n² vóór log₂ n. B: log₂ n achteraan, omdat "log" onbekend voelt. D: 2ⁿ vóór n²; bij kleine n liggen ze dicht bij elkaar.
-- Moment 2, C: de leerling neemt de wortel. D: het antwoord bij 10⁹, niet aangepast.
-- Moment 3, A, B of C: een rekenfout bij het delen.
-- Moment 4, 40: afgerond. 12 of 100: kijkt naar de exponent van 10. 10⁶: neemt de wortel.
+- Moment 1, Ja: de leerling deelt door 2 in plaats van te tellen hoe vaak je kunt halveren.
+- Moment 2, Ja: de leerling verwart de meettijd van één run met een groeiklasse.
+- Moment 3, A: n² vóór log₂ n. B: log₂ n achteraan, omdat "log" onbekend voelt. D: 2ⁿ vóór n²; bij kleine n liggen ze dicht bij elkaar.
+- Moment 4, C: de leerling neemt de wortel. D: het antwoord bij 10⁹, niet aangepast.
+- Moment 5, A, B of C: een rekenfout bij het delen.
+- Moment 6, 40: afgerond. 12 of 100: kijkt naar de exponent van 10. 10⁶: neemt de wortel.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
 1. Doe 1a voor: "n² is een miljoen, dus n is de wortel: 1000."
-2. Doe 1b samen: "De wortel van 10¹⁰ is 10⁵, dus 100 000."
-3. 1c doet iedereen alleen, daarna moment 4 op het wisbordje.
+2. Doe 1b samen op het wisbordje. Geef hulp als vraag ("Welk getal keer zichzelf is 10¹⁰?"), niet als antwoord (100 000).
+3. 1c doet iedereen alleen, daarna moment 6 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 16, 12 minuten.** Begin pas als moment 3 en 4 goed gingen. Een rekenmachine mag.
+**Slide 16, 12 minuten.** Begin pas als moment 5 en 6 goed gingen. Een rekenmachine mag.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -131,7 +135,7 @@ Wat een fout antwoord betekent:
 | 5d tot en met 5f | Wat levert een snellere computer op? | niet | klaar of huiswerk |
 | 6 | Python: selection sort en merge sort tellen | huiswerk | huiswerk |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 3 of 4 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -164,13 +168,13 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 Q … %, P … %. Kie
 | --- | --- | --- | --- | --- |
 | n · log₂ n is bijna n² | Zet ze naast elkaar bij ordenen | Laat de ladder bij n = 1000 zien | 9966 tegen een miljoen | hypothese |
 | Kleine getallen in de tabel bepalen de keuze | Kiest P op het exit-ticket | Vraag bij elke tabel "en bij grotere n?" | Slide 13: reken door tot een miljoen | hypothese |
-| Bij elke macht de wortel nemen | Moment 2, C | Vraag "wat is het omgekeerde?" | Wat is het omgekeerde van n³? | hypothese |
-| 2ⁿ en n² liggen dicht bij elkaar | Moment 1, D | Zet altijd twee waarden van n naast elkaar | n = 20: 400 tegen ruim een miljoen | hypothese |
+| Bij elke macht de wortel nemen | Moment 4, C | Vraag "wat is het omgekeerde?" | Wat is het omgekeerde van n³? | hypothese |
+| 2ⁿ en n² liggen dicht bij elkaar | Moment 3, D | Zet altijd twee waarden van n naast elkaar | n = 20: 400 tegen ruim een miljoen | hypothese |
 | Een snellere computer is de oplossing | Bij slide 12 | Laat eerst voorspellen | 2ⁿ krijgt maar 10 erbij | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`sorteren.py`](sorteren.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait zonder foutmelding in elke Python 3-versie.
 - n · log₂ n is een bovengrens voor merge sort: bij 8 getallen 24, de echte telling in B1.6 is 17. Het aantal atomen in het heelal is een grove schatting van ongeveer 10⁸⁰ (schattingen van 10⁷⁸ tot 10⁸²): Universe Today, "How Many Atoms Are There in the Universe?", https://www.universetoday.com/36302/atoms-in-the-universe/, geraadpleegd 8 december 2026.

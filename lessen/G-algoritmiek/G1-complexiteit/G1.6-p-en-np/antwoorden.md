@@ -54,7 +54,7 @@ NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor
 
 ## Opdracht 4
 
-**a.** `Daan: True` en `Gevonden: [31, 49, 39, 78, 70] in 0.002 seconden`. De tijd verschilt per computer.
+**a.** Verwacht: `Daan: True` en Daans groep getallen. Uitvoer: `Daan: True` en `Gevonden: [31, 49, 39, 78, 70] in 0.002 seconden`. De tijd verschilt per computer.
 
 **b.** Een meting op een laptop: 12 getallen 0,003 s; 14 getallen 0,013 s; 16 getallen 0,061 s; 18 getallen 0,281 s. Op een andere computer kan het 3 tot 5 keer sneller of trager zijn; het gaat om de verhouding.
 

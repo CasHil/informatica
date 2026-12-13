@@ -142,6 +142,7 @@ Klik 1: "Ik ben de computer. Ik begin altijd bovenaan, bij regel 1. Er staat pri
 Klik 2: "Regel 1 is klaar. Ik kijk niet vooruit en niet terug, ik ga één regel omlaag. Weer print. Ik begin op een nieuwe regel op het scherm."
 Klik 3: "Eén omlaag. Hetzelfde werk. Daarna is er geen regel meer, dus ik stop."
 Nieuwe woorden, pas nu: programma, opdracht, uitvoeren, uitvoer. Tekst tussen aanhalingstekens heet in Python een string; ik zeg vandaag gewoon tekst.
+CONTROLE 1, wisbordje: "Is het plan 'zet Hoi op het scherm' in je hoofd al een programma, ja of nee?" (nee: een programma bestaat uit uitgeschreven opdrachten die een computer kan uitvoeren).
 -->
 
 ---
@@ -158,7 +159,7 @@ print("Hoi")
 <Keuze :opties="['Hoi<br>Doei', 'Doei<br>Hoi', '&quot;Doei&quot;<br>&quot;Hoi&quot;', 'Doei Hoi']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Goed: B.
+CONTROLE 2 (0:16 tot 0:18). Wisbordjes, tegelijk omhoog. Goed: B.
 A: de leerling denkt dat de computer er iets logisch van maakt. Terug naar de stroken: de foute volgorde gaf ook geen foutmelding.
 C: de leerling denkt dat de aanhalingstekens bij de tekst horen. Terug naar slide 8, klik 1.
 D: de leerling weet nog niet dat elke print op een nieuwe regel begint.
@@ -205,10 +206,10 @@ print("Dag", "Yara", "!")
 <Keuze :opties="['Dag Yara !', 'DagYara!', 'Dag, Yara, !', '&quot;Dag&quot; &quot;Yara&quot; &quot;!&quot;']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:20 tot 0:22). Wisbordjes. Goed: A, met een spatie voor het uitroepteken.
+CONTROLE 3 (0:20 tot 0:22). Wisbordjes. Goed: A, met een spatie voor het uitroepteken.
 B: de leerling vergeet dat de komma een spatie geeft.
 C: de leerling denkt dat de komma bij de tekst hoort. Vraag: "Staat de komma binnen of buiten de aanhalingstekens?"
-D: aanhalingstekens meegeprint, zie controle 1.
+D: aanhalingstekens meegeprint, zie controle 2.
 Vervolgvraag mondeling: "Hoe krijg je Dag Yara! zonder die spatie?" (zet het uitroepteken in de tekst: "Yara!")
 -->
 
@@ -289,7 +290,7 @@ Regel 3: het haakje sluiten ontbreekt.
 </div>
 
 <!--
-CONTROLE 3 (0:26 tot 0:28). Schrijf op je wisbordje: het regelnummer en het teken dat ontbreekt. Tegelijk omhoog, dan klikken.
+CONTROLE 4 (0:26 tot 0:28). Schrijf op je wisbordje: het regelnummer en het teken dat ontbreekt. Tegelijk omhoog, dan klikken.
 Goed: regel 3, een haakje sluiten.
 Wie regel 4 schrijft, kijkt naar de code en niet naar de melding: wijs "line 3" aan.
 Wie "aanhalingsteken" schrijft, leest de laatste regel niet: "( was never closed" gaat over een haakje.
@@ -322,7 +323,8 @@ const stappen3 = [
 UITLEG stap 4 (0:28 tot 0:30). Eén nieuw idee: commentaar. Alles na een # op die regel slaat de computer over.
 Eerst voorspellen op het wisbordje: "Hoeveel regels komen er op het scherm?" (2). Dan klikken.
 Waarvoor gebruik je het? Bovenaan zetten wat het programma doet en van wie het is. En een regel tijdelijk uitzetten zonder hem weg te gooien.
-CONTROLE 4 is deze voorspelling. Wie 3 of 4 schrijft, denkt dat print altijd wordt uitgevoerd. Klik 3 nog eens.
+CONTROLE 5 is deze voorspelling. Wie 3 of 4 schrijft, denkt dat print altijd wordt uitgevoerd. Klik 3 nog eens.
+Sluit af met een nieuw voorbeeld op het wisbordje: "Wat komt er op het scherm bij print("A") # print("B")?" (alleen A).
 -->
 
 ---
@@ -341,7 +343,7 @@ BEGELEIDE INOEFENING (0:30 tot 0:35). Nu gaan de computers open. De eerste drie 
 Ik doe (1 min): ik laat op het grote scherm de vier stappen zien in de editor van school (bijvoorbeeld Thonny: groene knop of F5). Ik wijs aan waar de code staat en waar de uitvoer komt.
 Wij doen (2 min): iedereen typt opdracht 2a over en voert uit. Wie uitvoer ziet, steekt een duim op. Ik wacht tot ik bijna alle duimen zie; wie klaar is, helpt de buur.
 Jij doet (2 min): opdracht 2b tot en met 2d. Haal zelf een aanhalingsteken weg, voer uit, lees de melding, herstel.
-CONTROLE 5, wisbordje: "Welk regelnummer stond in jouw foutmelding?" (2)
+CONTROLE 6, wisbordje: "Welk regelnummer stond in jouw foutmelding?" (2)
 Heeft minder dan 80% een werkend programma, dan doe ik 2a nog één keer voor en zet ik tweetallen achter één computer (bestuurder typt, navigator let op fouten).
 -->
 
@@ -363,10 +365,10 @@ Klaar? Maak opdracht 7.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 5 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Eerst voorspellen op papier, dan pas typen en uitvoeren.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden of nog geen werkend programma hadden. Wie bij controle 3 of 5 fout had, doet eerst met mij een voorbeeld op het bord: het laatste haakje van regel 1 weg, de melding lezen, herstellen.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden of nog geen werkend programma hadden. Wie bij controle 4 of 6 fout had, doet eerst met mij een voorbeeld op het bord: het laatste haakje van regel 1 weg, de melding lezen, herstellen.
 Bij een foutmelding help ik niet meteen. Ik vraag: "Welk regelnummer staat er? Wat zegt de laatste regel?" Over de aanpak vraag ik: "Hoe weet je dat je voorspelling klopt, voordat je typt?"
 Opdracht 6 (het visitekaartje) is voor havo huiswerk, vwo begint eraan in de les.
 -->

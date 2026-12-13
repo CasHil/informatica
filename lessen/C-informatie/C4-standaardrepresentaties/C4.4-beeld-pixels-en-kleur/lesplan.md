@@ -43,7 +43,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat je naast de bits 
 
 Het langste stuk uitleg achter elkaar is slide 13 en 14: 6 minuten, met voorspellingen van de klas erin. Het tempo is hoog tussen slide 8 en 15.
 
-> **Loopt de les uit?** Sla slide 17 over (opdracht 7 wordt huiswerk) en slide 13 (het komt terug in opdracht 5d). Kort het zelfstandig werken in tot opdracht 3a, 4a en 5a. Sla moment 1 tot en met 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 17 over (opdracht 7 wordt huiswerk) en slide 13 (het komt terug in opdracht 5d). Kort het zelfstandig werken in tot opdracht 3a, 4a en 5a. Sla moment 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -80,6 +80,8 @@ Helpende vragen: "Hoeveel bits staan er in één rij?" en "Wat moet je iemand ve
 
 **Slide 11.** Zeg dat de drie bytes dezelfde zijn als de kleurcode `#RRGGBB` uit C4.2.
 
+**Slide 13, 2 minuten.** Laat bij elke klik voorspellen hoeveel pixels het gezichtje krijgt. Sluit af met moment 4 op het wisbordje: "Krijg je door een hogere resolutie ook meer kleuren, ja of nee?" (Nee: resolutie is het aantal pixels; het aantal kleuren hangt af van de kleurdiepte.)
+
 ## Voordoen (hardop denken)
 
 **Slide 14, 4 minuten.** Een scherm van 1920 bij 1080 pixels met 3 bytes per pixel. De klas voorspelt eerst hoeveel MB het ongeveer is. Stel elke keer dezelfde drie vragen: "Hoeveel pixels? Hoeveel bytes per pixel? Pixels keer bytes."
@@ -101,28 +103,32 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Hoe hoog is een plaatje van 48 bits bij breedte 8? | A (6) | 1 | Slide 4, klik 1: tel rijen van 8 |
 | 2 | 9 | Hoeveel tinten geven 4 bits per pixel? | C (16) | 2 | Slide 8: tel 2, 4, 8, 16 |
 | 3 | 12 | Welke kleur is (200, 200, 200)? | D (lichtgrijs) | 2 | Slide 11, klik 4: alle drie gelijk is grijs |
-| 4 | 15 | Bytes van 100 bij 50 met 3 bytes per pixel? | B (15 000) | 3 | Reken samen 20 bij 10 uit |
-| 5 | 16 | Bytes van 20 bij 10 met 3 bytes per pixel? | 600 | 3 | Op het bord: 30 bij 10 (900); daarna alleen 3a, 4a en 5a |
+| 4 | 13 | Krijg je door een hogere resolutie ook meer kleuren, ja of nee? | Nee | 2 | Wijs op slide 13 aan dat het gezichtje twee kleuren houdt |
+| 5 | 15 | Bytes van 100 bij 50 met 3 bytes per pixel? | B (15 000) | 3 | Reken samen 20 bij 10 uit |
+| 6 | 16 | Bytes van 20 bij 10 met 3 bytes per pixel? | 600 | 3 | Op het bord: 30 bij 10 (900); daarna alleen 3a, 4a en 5a |
+| 7 | 17 | Is een vakantiefoto meestal een vector, ja of nee? | Nee | 3 | Leg nog eens uit: vormen zijn vector, pixels zijn bitmap |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, B (8): de leerling denkt dat een plaatje altijd vierkant is. C (5) of D (40): verkeerd gedeeld of afgetrokken.
 - Moment 2, A (4): de bits geteld in plaats van de tinten. B (8): 4 keer 2. D (64): 4 tot de macht 3.
 - Moment 3, A (wit): de leerling denkt dat 200 het maximum is. B (geel): rood en groen geven altijd geel. C: niet naar de drie getallen gekeken.
-- Moment 4, A (1 500) of C (150 000): een nul te weinig of te veel. D (5 150): opgeteld en de bytes per pixel vergeten.
-- Moment 5, 200 of 60: de bytes per pixel vergeten. 30: 20 plus 10.
+- Moment 4, ja: de leerling verwart resolutie met kleurdiepte. Vraag: "Hoeveel kleuren heeft het gezichtje van 64 bij 64?"
+- Moment 5, A (1 500) of C (150 000): een nul te weinig of te veel. D (5 150): opgeteld en de bytes per pixel vergeten.
+- Moment 6, 200 of 60: de bytes per pixel vergeten. 30: 20 plus 10.
+- Moment 7, ja: de leerling denkt dat vector altijd beter is. Vraag: "Welke losse vormen zie je in een foto van een strand?"
 
 **Slide 16, 4 minuten: werkblad opdracht 2.**
 
 - 2a doe je voor: "Zwart-wit is één bit per pixel, en een byte is acht bits. Dus eerst bits, dan delen door acht." 307 200 bits is 38 400 bytes.
-- 2b in tweetallen: 300 bytes.
-- 2c alleen, daarna moment 5 op het wisbordje: 600 bytes.
+- 2b in tweetallen. Vraag wie vastloopt: "Hoeveel pixels zijn er eerst?" (300 bytes.)
+- 2c alleen, daarna moment 6 op het wisbordje: 600 bytes.
 
-**Slide 17, 2 minuten.** Vraag: "Ik zoom in. Wat blijft scherp, links of rechts?" Klik daarna. Een leerling verklaart het verschil: links rekent de computer de vormen opnieuw uit, rechts worden de pixels blokken.
+**Slide 17, 2 minuten.** Vraag: "Ik zoom in. Wat blijft scherp, links of rechts?" Klik daarna. Een leerling verklaart het verschil: links rekent de computer de vormen opnieuw uit, rechts worden de pixels blokken. Sluit af met moment 7 op het wisbordje: "Is een vakantiefoto meestal een vector, ja of nee?" (Nee: een foto is een bitmap van pixels.)
 
 ## Zelfstandig werken
 
-**Slide 18, 8 minuten.** Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 3a, 4a en 5a.
+**Slide 18, 8 minuten.** Begin pas als moment 6 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 3a, 4a en 5a.
 
 De slide zegt het al: havo maakt 3a tot en met 3c, 4a en 5a, vwo 3b tot en met 3e, 4a, 4b, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo opdracht 7, vwo opdracht 6. Wat niet af is, is huiswerk.
 
@@ -136,7 +142,7 @@ De slide zegt het al: havo maakt 3a tot en met 3c, 4a en 5a, vwo 3b tot en met 3
 | 6 | Kleiner maken: kleurdiepte en palet | overslaan | klaar of huiswerk |
 | 7 | Vector of bitmap | klaar of huiswerk | klaar of huiswerk |
 
-Wie bij moment 4 of 5 fout zat, begint met jou aan 4a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5). Wat je veel ziet: bits en bytes door elkaar, de bytes per pixel vergeten, en breedte en hoogte optellen.
+Wie bij moment 5 of 6 fout zat, begint met jou aan 4a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5). Wat je veel ziet: bits en bytes door elkaar, de bytes per pixel vergeten, en breedte en hoogte optellen.
 
 ## Afsluiting (exit-ticket)
 
@@ -173,14 +179,14 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 300, 1 000 en 70. Heeft mind
 | De bits alleen zijn genoeg | Vindt bij 1c dat breedte 7 ook klopt | Laat eerst zelf tekenen met 8 en 7 | Slide 4, klik 3 en 4 | hypothese |
 | Een plaatje is altijd vierkant | Moment 1, B (8) | Noem ook een breedte die niet gelijk is aan de hoogte | 48 bits bij breedte 8 is 6 hoog | hypothese |
 | Rood plus groen licht is bruin | Zegt bruin bij slide 10 | Laat eerst voorspellen | Licht telt op: meer licht is lichter | hypothese |
-| Meer pixels is meer kleuren | Verwart resolutie en kleurdiepte | Noem ze twee aparte keuzes | Slide 13: het gezichtje blijft twee kleuren | hypothese |
+| Meer pixels is meer kleuren | Moment 4, ja | Noem ze twee aparte keuzes | Slide 13: het gezichtje blijft twee kleuren | hypothese |
 | Vergroten maakt altijd blokkerig | "Inzoomen op een logo wordt korrelig" | Laat bij slide 17 eerst voorspellen | Een vector rekent opnieuw uit | hypothese |
 | Bits en bytes zijn hetzelfde | 307 200 bij 2a | Zeg bij elke som of het bits of bytes zijn | Zwart-wit is bits: eerst delen door 8 | hypothese |
 | Een foto is altijd even groot | "Mijn foto is maar 3 MB" | Zeg bij elke grootte "zonder compressie" | Compressie komt in C4.6 | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md). Het werkblad heeft de roosters voor opdracht 1 en 3.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Het werkblad heeft de roosters voor opdracht 1 en 3.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 17 heeft een inzoomschuif. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
-- De kleuren in `Menglicht` en `Pixelbytes` zijn echte rood, groen en blauw licht. De andere visualisaties gebruiken de kleuren van de huisstijl.
+- De animaties op slide 10 en 11 tonen echte rood, groen en blauw licht. De andere beelden gebruiken de kleuren van de huisstijl.

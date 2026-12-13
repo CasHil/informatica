@@ -125,7 +125,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). De doelen komen bewust na de fout met de kaartjes: de leerlingen hebben dan zelf gezien waarom losse ifs niet genoeg zijn.
+DOELEN (0:09 tot 0:10). De doelen komen na de fout met de kaartjes: de leerlingen hebben dan zelf gezien waarom losse ifs niet genoeg zijn.
 Waarom dit ertoe doet: echte regels hebben bijna nooit maar twee uitkomsten of maar één voorwaarde. Een cijfer is onvoldoende, voldoende of goed. Je mag naar binnen als je oud genoeg bent en een kaartje hebt.
 -->
 
@@ -216,6 +216,7 @@ Goed: 8 euro. De eerste vraag (8 < 18) is al True. De vraag "is 8 < 12" wordt no
 Wie 5 euro schrijft, zoekt de vraag die het best past. Python zoekt niet de beste, maar de eerste die True is.
 Vervolgvraag: "Voor welke leeftijd komt de munt in het bakje van 5 euro?" Voor geen enkele: wie jonger is dan 12, is ook jonger dan 18. Dat blok kan nooit draaien.
 Vuistregel: zet de strengste vraag bovenaan.
+Pas hem meteen toe op het wisbordje: "Als cijfer >= 5.5 boven cijfer >= 8 staat, wat print 9 dan?" (voldoende, dus >= 8 moet bovenaan).
 -->
 
 ---
@@ -237,6 +238,7 @@ ONTDEKKEN en UITLEG stap 3, CONTROLE 3 (0:19 tot 0:22). Een nieuwe regel, met tw
 Vier bezoekers, één per rij. Per rij schrijft iedereen ja of nee op het wisbordje, tegelijk omhoog, dan klik ik.
 Na klik 4 vraag ik: "Wanneer is het antwoord ja?" Alleen als allebei ja zijn. Eén nee is genoeg om buiten te blijven.
 Klik 5: nu pas de naam. Het woord "en" uit de regel heet in Python and. Links en rechts van and staat een hele vergelijking.
+Pas het meteen toe op het wisbordje: "Een leerling is 16 en heeft geen kaartje: True of False?" (False).
 Heeft minder dan 80% rij 2 of 3 goed, dan lees ik de regel nog een keer voor, met nadruk op "en".
 -->
 
@@ -296,6 +298,7 @@ Bij klik 3 reken ik in drie stappen: eerst links, dan rechts, dan pas and. Ik sc
 De voorwaarde is één expressie. Python rekent hem uit tot één waarde, True of False, net als een som in D1.4. Daarna pas kiest de if.
 Let op de valkuil: je schrijft niet leeftijd >= 16 and "ja". Aan beide kanten moet een hele vergelijking staan.
 Vraag na klik 4: "Wat moet ik typen om wel binnen te komen?" 16 of hoger, en ja.
+CONTROLE 5, wisbordje: "Is leeftijd >= 16 and "ja" een goede voorwaarde, ja of nee?" (nee: rechts van and staat geen hele vergelijking, het moet kaartje == "ja" zijn).
 -->
 
 ---
@@ -307,7 +310,7 @@ clicks: 1
 <Keuze :opties="['<code>x &gt; 5 and x &gt; 10</code>', '<code>x &gt; 5 or x &gt; 10</code>', '<code>x &lt; 5 and x &lt; 10</code>', '<code>x &lt; 5 or x &gt; 10</code>']" :goed="1" />
 
 <!--
-CONTROLE 5 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
+CONTROLE 6 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
 Goed is B: links True, rechts False, en bij or is één True genoeg.
 A is True and False: dat is False. Wie A kiest, kijkt alleen naar de linkerkant.
 C is False and True: False. Wie C kiest, kijkt alleen naar de rechterkant.
@@ -340,7 +343,7 @@ Opdracht 1d, zaterdag en 19: schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Op papier. Per vraag schrijft de leerling True, False of niet gesteld.
+BEGELEIDE INOEFENING en CONTROLE 7 (0:30 tot 0:35). Op papier. Per vraag schrijft de leerling True, False of niet gesteld.
 1a (invoer 20) vul ik op het bord in, de klas zegt voor: False, False, True, en dan stoppen. Uitvoer: lekker.
 1b en 1c (invoer 5 en 25) in tweetallen. Bij 5 is de derde vraag niet gesteld.
 1d is een ander programma, met or. Dat doen ze alleen, eerst alleen de rij met zaterdag en 19. De andere twee rijen komen bij het zelfstandig werken.
@@ -361,10 +364,10 @@ Heeft minder dan 80% het goed, dan doen we 1d samen op het bord. Pas daarna werk
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 5 en 6 goed gingen.
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 6 en 7 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 6).
 Opdracht 3 is op de computer: het kaartjesprogramma repareren met elif. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 6 of 7 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: elif laten inspringen, een voorwaarde achter else zetten, en bij and of or maar aan één kant een vergelijking schrijven.
 Iedereen vult eerst de laatste twee rijen van opdracht 1d in.
 Huiswerk havo: 3c en 3d afmaken, opdracht 4 en 5, ongeveer 25 minuten. Huiswerk vwo: opdracht 4, 6 en 7, ongeveer 30 minuten.

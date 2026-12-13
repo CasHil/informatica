@@ -92,7 +92,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen bewust na het spel: de klas heeft zelf gemerkt dat sommige dingen opvallen en andere niet.
+DOELEN (0:12 tot 0:13). De doelen komen pas na het spel: de klas heeft zelf gemerkt dat sommige dingen opvallen en andere niet.
 Waarom dit ertoe doet: een ontwerper kan niet kiezen wat een gebruiker ziet. Hij kan wel voorspellen waar de blik heen gaat, en dat verbeteren.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug. Eerst opvallen (doel 2), dan het oog (doel 1), dan groeperen (doel 3). Doel 1 komt dus na doel 2 aan bod.
 -->
@@ -126,7 +126,7 @@ Steek je duim uit op armlengte. De breedte van je duim is ongeveer twee graden.
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: je ziet maar in een heel klein gebied scherp. Dat noemen we de fovea (het kuiltje in het netvlies, het vlies achterin je oog met lichtgevoelige cellen; één woord, mag je opschrijven).
 Ik doe het voor: duim uit, één oog dicht. Alleen wat achter je duim past, zie je echt scherp. De rest is wazig, ook al lijkt het niet zo.
 "Waarom merk je dat niet?" Omdat je ogen steeds springen en je brein de plaatjes plakt tot één beeld.
-Bewust niet: kegeltjes en staafjes. Dat is biologie die hier niet nodig is.
+Nog niet in deze stap: kegeltjes en staafjes. Dat is biologie die hier niet nodig is.
 -->
 
 ---
@@ -172,7 +172,7 @@ UITLEG stap 3 (0:23 tot 0:27). Eén nieuw idee: je brein groepeert wat dichtbij 
 Vóór elke klik laat ik de klas voorspellen: "Wat gebeurt er als ik de rijen dichter bij elkaar zet?" De klas let op wat er verandert: de stippen zelf niet, alleen afstand en kleur. Na elke klik verklaart een leerling (naamstokje) waarom de groepen veranderen.
 Klik 1: rijen. Klik 2: kolommen, zonder iets aan de stippen te veranderen. Klik 3: de afstand is weer gelijk, maar de kleur maakt de groepen.
 De stippen zelf zijn nooit veranderd, alleen de afstand en de kleur. Dat is de macht van een ontwerper.
-Bewust niet: de andere Gestalt-wetten (omsluiting, continuïteit).
+Nog niet in deze stap: de andere Gestalt-wetten (omsluiting, continuïteit).
 -->
 
 ---
@@ -218,9 +218,10 @@ clicks: 2
 </Stagger>
 
 <!--
-UITLEG stap 4, de woorden van thema O (0:29 tot 0:30). Eén nieuw idee: wat we vandaag deden heet een model. Een model is een vereenvoudigd plaatje van hoe iets werkt, waarmee je iets kunt voorspellen.
+UITLEG stap 4, de woorden van thema O (0:29 tot 0:30). CONTROLE 5. Eén nieuw idee: wat we vandaag deden heet een model. Een model is een vereenvoudigd plaatje van hoe iets werkt, waarmee je iets kunt voorspellen.
 Klik 1: biologisch model. Hoe het lichaam werkt, hier het oog (slides 8 tot en met 10; in O1.3 ook hand en oog bij Fitts). Klik 2: cognitief model. Opvallen en groeperen: hoe het brein informatie verwerkt (slides 5 en 11).
-Ik vraag er nu niet naar: de klas antwoordt hierop in het exit-ticket (vraag 4). Ik zeg: "Een model klopt niet altijd en niet voor iedereen. Het voorspelt wat meestal gebeurt." Dit komt terug in elke les van thema O.
+Ik zeg: "Een model klopt niet altijd en niet voor iedereen. Het voorspelt wat meestal gebeurt." Dit komt terug in elke les van thema O.
+Wisbordvraag: "Iemand meet precies waar één leerling gisteren op een webshop keek. Is die meting een model: ja of nee?" Goed: nee (dat is één echte meting, geen vereenvoudigd plaatje om mee te voorspellen). Wie ja kiest, verwart de werkelijkheid zelf met een model: herhaal de zin op de slide en vergelijk met het oogmodel.
 -->
 
 ---
@@ -252,8 +253,8 @@ clicks: 1
 <Webwinkel :beter="$clicks >= 1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:37). Wij doen: de pagina is "slecht": alles even groot, even grijs en even ver uit elkaar.
-Schrijf in tweetallen op het wisbordje drie veranderingen, bijvoorbeeld "knop geel en groot", "titel groter", "prijs bij de titel". Op mijn teken tegelijk omhoog.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:34 tot 0:37). Wij doen: de pagina is "slecht": alles even groot, even grijs en even ver uit elkaar.
+Schrijf in tweetallen op het wisbordje drie veranderingen, bijvoorbeeld "knop geel en groot", "titel groter", "prijs bij de titel". Loopt een tweetal vast, dan help ik met een vraag ("Wat moet de bezoeker als eerste zien?"). Op mijn teken tegelijk omhoog.
 Ik loop langs en kies twee bordjes die ik laat zien. Dan klik: de verbeterde pagina, met dezelfde elementen.
 Let op: goed als er een verandering in kleur of grootte bij zit én een verandering in afstand.
 Wie alleen "kleuren toevoegen" schrijft: "Als alles kleur heeft, valt niets op." Heeft minder dan 80% het goed, dan doe ik nog één pagina op het bord.
@@ -277,10 +278,10 @@ Klaar? Opdracht 7. Wat niet af is, maak je thuis.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 tot en met 6 goed gingen.
 Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
 Havo en vwo beginnen allebei met opdracht 2 (de duim). Havo daarna 4 (formulier) en 5 (aanmeldscherm). Vwo daarna 3 (rekenen met de hoek), 4 en 6.
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Wie controle 2 lastig vond, begint met opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 3, 4 of 6 fout had, werkt eerst met mij aan opdracht 2. Wie controle 2 lastig vond, begint met opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 1 en wat niet af is, zijn huiswerk. Opdracht 7 is extra.
 -->
 

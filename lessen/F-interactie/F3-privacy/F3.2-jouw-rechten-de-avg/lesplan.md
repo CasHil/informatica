@@ -79,7 +79,7 @@ Helpende vragen: "Wat wil je dat het bedrijf doet?" en "Welk woord past daarbij?
 
 **Slide 10, 2 minuten.** Schrijf "grondslag" op het bord. "Eerst de reden, dan pas de gegevens." Er zijn er zes; je laat er drie zien.
 
-**Slides 14 en 15, 3 minuten.** De vier stappen staan in de notities per klik. De AP is de toezichthouder; noem de boetes alleen als iemand ernaar vraagt.
+**Slides 14 en 15, 3 minuten.** De vier stappen staan in de notities per klik. De AP is de toezichthouder; noem de boetes alleen als iemand ernaar vraagt. Sluit slide 15 af met een wisbordvraag: "Een bedrijf reageert na zes weken niet en stuurde geen bericht over verlenging. Waar kun je een klacht indienen?" (Autoriteit Persoonsgegevens).
 
 ## Voordoen (hardop denken)
 
@@ -120,7 +120,7 @@ Wat een fout antwoord betekent:
 
 1. Doe het onderwerp voor op het bord.
 2. Schrijf "wie Noor is" (4a) samen met de klas.
-3. Iedereen schrijft "wat Noor vraagt" (4b) alleen. Daarna moment 6: de eerste zin op het wisbordje.
+3. Iedereen schrijft "wat Noor vraagt" (4b) alleen. Twijfelt iemand, geef dan geen zin voor maar vraag: "Wat moet het bedrijf weten om Noors gegevens te vinden, en welke vragen staan in het kader?" Daarna moment 6: de eerste zin op het wisbordje.
 
 ## Zelfstandig werken
 
@@ -177,9 +177,9 @@ Na de les: per vraag goed … %. Let bij vraag 2 op "toestemming" als enige antw
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
-- Slide 4 (`RechtenSpoor.vue`) hangt af van het kliknummer. Bedien hem in het venster dat de klas ziet.
+- Slide 4 heeft een stap-voor-stap-animatie. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Gebruikte artikelen van de AVG (Verordening (EU) 2016/679, sinds 25 mei 2018): art. 4 (persoonsgegeven), 6 (grondslagen), 7 en 8 (toestemming, kinderen), 9 (bijzondere categorieën), 12 (termijn), 15 tot 17, 20 en 21 (de rechten), 77 (klacht bij de toezichthouder). Verder de Uitvoeringswet AVG (art. 5) en autoriteitpersoonsgegevens.nl.
 - **nakijken** voor je het zegt:
   - de leeftijd voor toestemming in Nederland (16, UAVG art. 5; AVG art. 8 laat 13 tot 16 toe), en dat je vanaf 12 jaar toestemming zelf mag intrekken;

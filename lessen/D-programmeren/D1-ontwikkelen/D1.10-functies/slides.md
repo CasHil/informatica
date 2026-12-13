@@ -97,7 +97,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na het lied: de leerlingen hebben het probleem dan zelf gevoeld.
+DOELEN (0:11 tot 0:12). De doelen komen na het lied: de leerlingen hebben het probleem dan zelf gevoeld.
 Waarom dit ertoe doet: elk programma van meer dan een scherm bestaat uit functies. Je schrijft iets één keer, verbetert het op één plek, en de naam vertelt wat het doet.
 -->
 
@@ -149,8 +149,9 @@ UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: een functie definiëren is een r
 Klik 1: "Ik lees def. Ik onthoud: de naam refrein hoort bij dit blok. Rechts zie je dat ik de naam nu ken. Op het scherm komt niets."
 De klas let op wanneer er iets op het scherm komt. Een leerling verklaart waarom refrein nog niets print.
 Klik 2: "Het blok sla ik over. Ik ga verder bij de eerste regel die weer tegen de kantlijn staat. Start."
+CONTROLE 2, wisbordje: "Is refrein() een definitie, ja of nee?" (nee: een definitie begint met def, refrein() is een aanroep).
 Vraag: "Het refrein is nooit geprint. Wat moet ik doen om het wel te laten printen?" De naam noemen. Dat is de volgende stap.
-Bewust nog niet: iets tussen de haakjes (D1.11), iets teruggeven (D1.11).
+Nog niet: iets tussen de haakjes (D1.11), iets teruggeven (D1.11).
 -->
 
 ---
@@ -191,6 +192,7 @@ Ik speel de computer. Eén klik per denkstap, de zinnen staan in het lesplan. Vo
 De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is. De klas let op de bladwijzer. Een leerling verklaart waarom ik na het blok weer bij die regel uitkom.
 Vanaf klik 8 noemt de klas de regelnummers voordat ik klik. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok klaar, terug naar de bladwijzer."
 Benoem: de haakjes horen erbij. Zonder haakjes gebeurt er niets.
+CONTROLE 3, wisbordje: "Roept refrein zonder haakjes de functie aan, ja of nee?" (nee: zonder haakjes gebeurt er niets).
 -->
 
 ---
@@ -213,7 +215,7 @@ pong()
 <Keuze :opties="['ping pong', 'pong ping pong', 'ping pong pong ping pong', 'ping pong ping']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:21 tot 0:23). Wisbordjes, tegelijk omhoog. De woorden staan in het echt onder elkaar.
+CONTROLE 4 (0:21 tot 0:23). Wisbordjes, tegelijk omhoog. De woorden staan in het echt onder elkaar.
 Goed is B: de volgorde van de aanroepen telt, niet de volgorde van de def-blokken.
 Wie A kiest, leest de def-blokken als uitvoer en slaat de aanroepen over.
 Wie C kiest, voert de blokken uit bij het lezen en daarna nog eens bij de aanroepen: terug naar de vorige slide, klik 1.
@@ -237,7 +239,7 @@ def groet():
 <Keuze :opties="['Hoi', 'Niets', 'Een foutmelding', 'Twee keer Hoi']" :goed="2" />
 
 <!--
-CONTROLE 3 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog.
 Goed is C: NameError: name 'groet' is not defined. Python leest van boven naar beneden. Op regel 1 heeft hij de def nog niet gezien, dus hij kent de naam nog niet.
 Geen nieuw idee, wel een gevolg van stap 1: eerst onthouden, dan pas gebruiken. Net als bij een variabele.
 Wie A kiest, denkt dat Python eerst het hele programma doorleest. Afspraak voor nu: de def-blokken staan bovenaan, het hoofdprogramma eronder.
@@ -257,6 +259,7 @@ Voor klik 1: "Hoe ziet het lied eruit met een functie? Zeg het voor." Klik 1: he
 Klik 2: "tot het werkt!" staat nu op één plek. Eén regel aanpassen en alle drie de refreinen veranderen mee.
 Tweede winst: lees regel 6 tot en met 11 hardop voor. Het hoofdprogramma leest als de opbouw van het lied: couplet, refrein, couplet, refrein. Een goede naam vertelt wat het blok doet.
 Twee redenen dus: minder herhaling (en dus minder fouten), en beter leesbaar.
+Sluit af op het wisbordje: "In een spel komt hetzelfde menu vier keer voor. Op hoeveel plekken pas je een regel aan als het menu een functie is?" (één).
 -->
 
 ---
@@ -274,7 +277,7 @@ Opdracht 2c: schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Op papier.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:28 tot 0:34). Op papier.
 2a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 1, 4, 5, 2, 6, 7, 2, 8, 2.
 2b in tweetallen (wij doen): 1, 5, 8, 2, 3, 9, 10, 6.
 2c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 2c. Goed: tak tik tik tak.
@@ -286,7 +289,7 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3 en 4. Vwo: 4 en 6
+- Havo: 3 en 4. Vwo: 3, 4 en 6
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 7
@@ -294,13 +297,13 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 6 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Wie bij controle 6 fout had, werkt eerst met mij aan opdracht 2b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 4 is op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de haakjes vergeten bij de aanroep (er gebeurt dan niets), de dubbele punt vergeten na def, de aanroep per ongeluk ingesprongen zodat hij in het blok van de functie staat.
 In deze tijd teken ik ook de programma's uit D1.9 af die nog open staan.
-Opdracht 5 en 7 zijn huiswerk, samen ongeveer 25 minuten.
+Huiswerk: havo maakt opdracht 5 en 7, vwo maakt opdracht 6d, 6e en 7, samen ongeveer 20 minuten.
 -->
 
 ---

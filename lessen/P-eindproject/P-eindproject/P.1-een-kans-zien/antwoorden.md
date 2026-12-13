@@ -10,7 +10,8 @@ Onderaan staat de **Beoordeling eindproject**: het beoordelingsmodel voor alle t
 | 1 | 10 | Welke zin is een probleem, geen oplossing? | B: kinderen staan voor niets op het veld. A, C en D zijn iets wat je maakt of doet |
 | 2 | 13 | Welke vraag levert een verhaal op? | C: vertel over de laatste keer dat de kassa uitviel. A is een mening, B krijgt altijd ja, D is een wens |
 | 3 | 14 | Het ene feit uit het verhaal | Een getal, tijd of naam, bijvoorbeeld "12 minuten in de rij", "drie teams tegelijk", "23 fietsen buiten de rekken". Geen feit: "het is druk" |
-| 4 | 18 | Welke probleemstelling is bruikbaar? | D: Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. A en C zijn alleen een oplossing, B is een mening |
+| 4 | 17 | Groepslid als gebruiker, mag dat? | Nee: de gebruiker is een echt iemand buiten de groep die je drie keer kunt spreken |
+| 5 | 18 | Welke probleemstelling is bruikbaar? | D: Yara vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. A en C zijn alleen een oplossing, B is een mening |
 
 ## Het Noor-script
 

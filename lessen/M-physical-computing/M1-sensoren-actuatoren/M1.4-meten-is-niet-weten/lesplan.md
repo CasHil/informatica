@@ -126,7 +126,7 @@ Wat een fout antwoord betekent:
 **Slide 16, 5 minuten: werkblad opdracht 1.**
 
 1. Jij doet 188 hardop op het bord: "188 min 140 is 48. 48 keer 40 is 1920. Gedeeld door 128 is 15."
-2. Wij doen 220: de klas zegt de stappen voor, jij schrijft.
+2. Wij doen 220: de klas zegt de stappen voor, jij schrijft. Vraag bij aarzeling: "Welk getal haal je er eerst af?"
 3. Jij doet: iedereen rekent 252 alleen uit en houdt het wisbordje omhoog (moment 5).
 
 ## Zelfstandig werken
@@ -185,12 +185,12 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- `materiaal/`: `sim_microbit.py` (gelijk aan dat van M1.1), `sensor_wereld.py` (een nagebootste temperatuursensor met ruis die elke run dezelfde getallen geeft), `meten.py` (opdracht 4) en `ijken.py` (opdracht 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. Op een echte micro:bit wijken de getallen af, want echte ruis is willekeurig.
+- Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `sensor_wereld.py` (een nagebootste temperatuursensor met ruis die elke run dezelfde getallen geeft), `meten.py` (opdracht 4) en `ijken.py` (opdracht 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. Op een echte micro:bit wijken de getallen af, want echte ruis is willekeurig.
 - `round(x, 1)`, `max` en `min` staan in `meten.py` en `ijken.py`, maar zijn nog niet behandeld. De leerling hoeft ze alleen te lezen; het werkblad legt ze uit.
 - De les werkt zonder hardware. Met hardware: een micro:bit met een analoge temperatuursensor (bijvoorbeeld een TMP36) op pin0, en `print(pin0.read_analog())` in een lus met `sleep(100)`. Zonder sensor ruist `display.read_light_level()` bij een stilliggende micro:bit ook.
 - Een TMP36 geeft ongeveer 10 mV per graad en 500 mV bij 0 graden, bij 3,3 V dus ongeveer 155 plus 3,1 keer de temperatuur (bron: Analog Devices, TMP35/TMP36/TMP37 Datasheet, https://www.analog.com/media/en/technical-documentation/data-sheets/TMP35_36_37.pdf, geraadpleegd 2026-12-07). De nagebootste sensor (140 plus 3,2 keer de temperatuur) ligt daar dicht bij; een echte sensor geeft andere ijkpunten.
 - IJswater (veel ijs, vijf minuten roeren) is 0 graden met ongeveer 0,5 graad nauwkeurigheid (bron: NIST Special Publication 1088, https://doi.org/10.6028/NIST.SP.1088, geraadpleegd 2026-12-07). Neem als tweede ijkpunt kraanwater van hoogstens 45 graden, gemeten met een thermometer. Geen kokend water in de klas.
-- `pin0.read_analog()` geeft 0 tot en met 1023 (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07). De ingebouwde `temperature()` meet de chip en geeft vaak een paar graden te veel: een echt voorbeeld van een afwijking (niet zelf gemeten).
-- Python 3.11 of nieuwer. De slides tonen geen foutmeldingen, dus oudere versies maken geen verschil.
+- `pin0.read_analog()` geeft 0 tot en met 1023 (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07). De ingebouwde `temperature()` meet de chip en geeft vaak een paar graden te veel: een echt voorbeeld van een afwijking.
+- Computers met Python (voor opdracht 4 en 5).

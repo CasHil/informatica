@@ -88,7 +88,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13). De doelen komen bewust na de tikproef: de klas heeft zelf gemerkt wat afstand en grootte doen.
+DOELEN (0:13). De doelen komen pas na de tikproef: de klas heeft zelf gemerkt wat afstand en grootte doen.
 Waarom dit ertoe doet: een knop die te klein of te ver is, kost elke gebruiker elke keer tijd, en een menu met te veel opties kost elke keer bedenktijd. Dat telt op.
 Per doel staan het werkwoord en het criterium op de slide. Het derde doel gaat over een cognitief model: kiezen. De eerste twee doelen gaan over bewegen.
 -->
@@ -105,7 +105,7 @@ Voorspel eerst: "Als ik de breedte verdubbel, wat gebeurt er met de tijd?" Dan h
 Havo: kijk naar D : W. Een groter getal is een moeilijker doel. Dat is genoeg om te vergelijken.
 Vwo: de moeilijkheid ID = log2(D/W + 1) heeft de eenheid bit (bron: MacKenzie (1992), Human–Computer Interaction 7(1), 91–139, https://doi.org/10.1207/s15327051hci0701_3, geraadpleegd 2026-12-08). De voorbeeldtijd gebruikt a = 0,1 s en b = 0,12 s per bit; echte waarden hangen van het apparaat af.
 De tikproef: bord 1 heeft D : W = 2, bord 2 = 12, bord 3 = 6 en bord 4 = 36. Ik vergelijk dit met de klas: de volgorde klopt ongeveer.
-Bewust niet: de varianten van de formule en het meten van b.
+Nog niet in deze stap: de varianten van de formule en het meten van b.
 -->
 
 ---
@@ -137,7 +137,7 @@ UITLEG stap 2 (0:18 tot 0:20). Ik bedien deze slide in het venster dat de klas z
 Ik zet W op 10 mm en D op 120 mm en zeg: "Heel moeilijk." Dan zet ik "Doel aan de rand" aan: de cursor stopt aan de rand, dus je kunt niet te ver schieten. Het doel is in de bewegingsrichting als het ware heel breed.
 Voorbeelden: de menubalk bovenaan, de Start-knop in de hoek, een knop bovenin die tegen de rand zit. (Ik vraag leerlingen om eigen voorbeelden.)
 Dit werkt alleen als het doel echt tegen de rand zit, zonder lege strook. Een knop met 4 pixels ruimte erboven wint niets.
-Bewust niet: hoe schermranden op een telefoon (touch) werken; daar is het anders.
+Nog niet in deze stap: hoe schermranden op een telefoon (touch) werken; daar is het anders.
 -->
 
 ---
@@ -197,7 +197,7 @@ CONTROLE 4 (0:25 tot 0:26, doel 3). Wisbordjes omhoog, en dan pas klik ik.
 Goed: D. Wie A kiest, denkt lineair: twee keer zoveel opties, twee keer zoveel tijd. Terug naar de balken: 2 naar 4 en 32 naar 64 verschillen evenveel.
 Wie B kiest, ziet het kleine verschil niet: meer opties kost wel tijd.
 Wie C kiest, heeft het omgedraaid.
-Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord, van 8 naar 16 opties.
+Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord, van 8 naar 16 opties. Anders pas ik het kort concreet toe: "Een menu gaat van 8 naar 16 opties. Hoeveel tijd komt er ongeveer bij?" (0,15 s.)
 -->
 
 ---
@@ -235,7 +235,7 @@ Ontwerp 2: D : W is 1,3 tegenover 12,5.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35, doelen 1 en 2). Wij doen: op het wisbordje schrijven leerlingen "1" of "2" en één zin met D : W. Op mijn teken tegelijk omhoog.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35, doelen 1 en 2). Wij doen: op het wisbordje schrijven leerlingen "1" of "2" en één zin met D : W. Loopt een tweetal vast, dan help ik met een vraag ("Wat is hier D en wat is W?"). Op mijn teken tegelijk omhoog.
 Antwoord: 2 (D : W = 40 : 30 = 1,3 en 150 : 12 = 12,5). Vwo: ID = log2(2,33) = 1,22 tegenover log2(13,5) = 3,75.
 Wie "1" schrijft, kijkt naar de naam of de volgorde en niet naar D : W. Schrijft iemand "2" zonder reden, dan vraag ik om de verhouding.
 Daarna: "Hoe verbeter je Ontwerp 1?" Ik vraag een leerling: de knop breder maken, dichterbij zetten of allebei. Ik loop langs twee bordjes.

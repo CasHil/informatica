@@ -88,7 +88,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na het spel: de klas heeft het idee dan zelf gevonden.
+DOELEN (0:13 tot 0:14). De doelen komen pas na het spel: de klas heeft het idee dan zelf gevonden.
 Waarom dit ertoe doet: een robot die leert lopen, een computer die een spel leert winnen en een aanbeveling die zich aanpast aan wat je aanklikt: ze leren allemaal op deze manier.
 Per doel staat het werkwoord en hoe je het laat zien (twee zinnen, een getal, een reden en een regel code). Controle: doel 1 bij controle 1, doel 2 bij controle 2 en 3, doel 3 bij controle 4 en 5. Alle drie komen terug in het exit-ticket.
 -->
@@ -123,7 +123,7 @@ class: cols-2-slide
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: leren zonder goed antwoord. Links is bekend (I2.2 en I2.4). Eerst laat ik de klas links hardop uitspreken, dan klik ik.
 Ik zeg: "Bij de automaten kreeg je nooit te horen: 'trek B, dat is de beste'. Je kreeg een munt of niets, en moest zelf bedenken wat dat betekende."
-Ik laat de woorden agent, omgeving en actie bewust weg. Dat is vaktaal; de les werkt met "het systeem", "keuze" en "beloning".
+Ik laat Engelse vaktaal zoals omgeving en actie weg; de les werkt met "het systeem", "keuze" en "beloning".
 -->
 
 ---
@@ -196,7 +196,7 @@ clicks: 1
 <!--
 BEGELEIDE INOEFENING (0:24 tot 0:29). Werkblad opdracht 2, automaat D, begin 0,50. Drie trekkingen: munt, munt, niets.
 Ik doe: trekking 1 staat al in de tabel. Ik zeg hardop: "Ik dacht 0,5, kreeg 1: verrassing 0,5. Een vijfde is 0,1. Wordt 0,6."
-Wij doen: trekking 2. Eerst zegt de klas de getallen ("0,6 was de schatting, beloning 1, verrassing 0,4, verandering 0,08"), dan klik ik: 0,68.
+Wij doen: trekking 2 samen op wisbordjes; ik help met een vraag ("Wat was de schatting, en hoe groot is dus de verrassing?"), niet met het antwoord. Daarna klik ik: 0,68.
 Jij doet: trekking 3 alleen (1 minuut) op het werkblad. Dan door naar de volgende slide, CONTROLE 3.
 Let op: bij trekking 3 is de verrassing negatief (0 min 0,68). Ik loop rond en kijk of ze het minteken meenemen.
 -->

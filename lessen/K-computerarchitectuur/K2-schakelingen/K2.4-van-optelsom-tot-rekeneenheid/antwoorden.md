@@ -142,4 +142,4 @@ Er is geen vijfde bit: de overdracht uit kolom 4 is 0.
 
 ## Controlevragen op de slides
 
-Slide 2: -3 is 1101 (B). Controle 1: 0110 + 0111 = 1101 (A). Controle 2: 0010 omgedraaid is 1101, Oin 1 (C). Controle 3: 0101 min 0010 = 0011 (D). Controle 4: 0100 min 0100 = 0000, nul-vlag 1 (A). Controle 5: 1001, 0101, 0010, 0111.
+Slide 2: -3 is 1101 (B). Controle 1: nee. Controle 2: 0110 + 0111 = 1101 (A). Controle 3: 0010 omgedraaid is 1101, Oin 1 (C). Controle 4: 0101 min 0010 = 0011 (D). Controle 5: nee. Controle 6: 0100 min 0100 = 0000, nul-vlag 1 (A). Controle 7: 1001, 0101, 0010, 0111.

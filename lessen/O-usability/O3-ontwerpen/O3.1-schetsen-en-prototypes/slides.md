@@ -279,7 +279,7 @@ Taak: een oplader voor morgen reserveren. Werkblad opdracht 2.
 BEGELEIDE INOEFENING (0:30 tot 0:36). Ik doe, wij doen, jij doet. Doel 1 en 3. Werkblad opdracht 2a heeft vier lege telefoonkaders.
 Ik doe (1 minuut): scherm 1 op het bord: "Kies oplader" met drie rijen en een knop Reserveer. "Ik teken een dikke rand om Reserveer: hier tikt de tester. Dan komt een pijl."
 Wij doen (2 minuten): scherm 2 "Bevestig" en scherm 3 "Gelukt" samen. De klas tekent mee; ik vraag per scherm: "Wat staat erop? Waar tik je?"
-Jij doet (2 minuten): scherm 4, zelfstandig. Welke toestand ontbreekt nog?
+Jij doet (2 minuten): scherm 4, zelfstandig. Welke toestand ontbreekt nog? Loopt iemand vast, dan help ik met een vraag ("Wat kan er misgaan op het moment dat de tester op Bevestig tikt?").
 Daarna controle 5, schrijven en laten zien zonder slide: "Hoeveel schermen heeft jouw prototype nu minstens?" Goed is 4: kies, bevestig, gelukt, mislukt. Wie 3 schrijft, vergat de toestand mislukt. Wie 2 schrijft, telt alleen begin en eind. Wie 5 of meer schrijft, krijgt de vraag "welke extra?"; goed als het een toestand is, zoals Bezig.
 Heeft minder dan 80% het goed, dan tekenen we scherm 4 samen en pas daarna werkt de klas zelfstandig.
 -->

@@ -116,8 +116,9 @@ build: words
 # Een <Marker>model</Marker> laat bewust dingen weg
 
 <!--
-BEGRIPPEN (0:13 tot 0:14). De ontdekking in één zin: onze som was een model. Ik zeg het woord pas nu.
+BEGRIPPEN en CONTROLE 1 (0:13 tot 0:14). De ontdekking in één zin: onze som was een model. Ik zeg het woord pas nu.
 "Een model is een nagebouwd stukje werkelijkheid, met alleen wat nodig is voor je vraag. Onze vraag was: zijn er over 8 jaar nog vissen? Daarvoor hadden we groei en vangst nodig, geen vissoorten."
+Wisbordvraag (controle 1, doel 1): "Is een plattegrond van school een model, ja of nee?" Goed is ja: de plattegrond laat meubels en mensen weg en houdt alleen wat je nodig hebt om de weg te vinden. Wie nee zegt, denkt vaak aan een maquette of computerprogramma.
 -->
 
 ---
@@ -128,8 +129,9 @@ build: words
 # Wat je aanneemt, heet een <Marker>aanname</Marker>
 
 <!--
-BEGRIPPEN (0:14 tot 0:15). "Elk jaar precies 20% groei" is een aanname van ons model. Een model zonder aannames bestaat niet.
+BEGRIPPEN en CONTROLE 2 (0:14 tot 0:15). "Elk jaar precies 20% groei" is een aanname van ons model. Een model zonder aannames bestaat niet.
 Het gaat er niet om dat alle aannames waar zijn. Het gaat erom dat je weet welke je maakt, en of ze ertoe doen voor je vraag.
+Wisbordvraag (controle 2, doel 1): "In een rekenmodel voor een busrit neem je aan dat elk stoplicht op groen staat. Is de reistijd van 12 minuten een aanname, ja of nee?" Goed is nee: 12 minuten is een uitkomst, dat elk stoplicht op groen staat is de aanname.
 -->
 
 ---
@@ -147,10 +149,10 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:15 tot 0:16). De doelen komen bewust na de ontdekking: de klas heeft het idee van een model al zelf gebruikt.
+DOELEN (0:15 tot 0:16). De doelen komen na de ontdekking: de klas heeft het idee van een model al zelf gebruikt.
 Waarom dit ertoe doet: wetenschappers en bedrijven testen eerst op de computer wat ze niet zomaar in het echt kunnen proberen, zoals een vijver, een dijk of een ziekte.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
-Elk doel komt straks terug: doel 1 bij controle 3, doel 2 bij controle 1 en 4, doel 3 bij controle 2. Alle drie staan ze in het exit-ticket.
+Elk doel komt straks terug: doel 1 bij controle 1, 2 en 6, doel 2 bij controle 3, 4 en 7, doel 3 bij controle 5. Alle drie staan ze in het exit-ticket.
 -->
 
 ---
@@ -204,7 +206,7 @@ UITLEG stap 2: de simulatie (0:16 tot 0:22). Eén klik per denkstap. Ik zeg de z
 Bij klik 1 tot 4: vier vakjes, het begin en de instellingen. Bij klik 5 tot 8: de eerste ronde. Ik zeg: "Regel 6 is dezelfde som als net op papier."
 Bij klik 9 tot 12: de tweede ronde. Ik vraag: "Welke regel is steeds hetzelfde, welk getal steeds anders?" Regel 6, en vissen.
 Bij klik 13: de rest in één keer. De computer rekent 8 jaar in een oogwenk. In Python staat in het geheugen 140.0 (een kommagetal, D1.3); round() maakt er in de uitvoer 140 van. De -15 is de som die doorloopt: de vijver is leeg. Het geheugen toont op de slide -14.99; Python zelf bewaart meer cijfers.
-Wat ik bewust niet uitleg: waarom de lus bij 20 jaar stopt (veiligheid, zodat hij niet eindeloos draait) en hoe je er een grafiek van maakt.
+Wat ik nog niet uitleg: waarom de lus bij 20 jaar stopt (veiligheid, zodat hij niet eindeloos draait) en hoe je er een grafiek van maakt.
 -->
 
 ---
@@ -217,9 +219,10 @@ build: lines
 Zo probeer je wat je in het echt niet kunt proberen
 
 <!--
-BEGRIPPEN (0:22 tot 0:23). Het woord simulatie, nu de klas er een heeft gezien. Dit is het antwoord op de vraag van de les: waarom de werkelijkheid nabouwen?
+BEGRIPPEN en CONTROLE 3 (0:22 tot 0:23). Het woord simulatie, nu de klas er een heeft gezien. Dit is het antwoord op de vraag van de les: waarom de werkelijkheid nabouwen?
 Er zijn drie redenen, en de klas noemt ze: het duurt in het echt te lang (acht jaar), het is te duur of onomkeerbaar (de vijver leeg), je kunt veel varianten snel proberen.
 Een simulatie is geen bewijs dat het in het echt zo gaat: het is zo goed als de aannames. Hoe je dat toetst, komt later in dit thema aan bod, niet vandaag.
+Wisbordvraag (controle 3, doel 2): "Een dokter test een nieuw medicijn op echte patiënten. Is dat een simulatie, ja of nee?" Goed is nee: dat is testen in het echt, niet een model laten draaien.
 -->
 
 ---
@@ -257,7 +260,7 @@ while vissen > 0 and jaar < 20:
 </style>
 
 <!--
-CONTROLE 1 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 4 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
 Goed is B, regel 6: daar groeit en vangt de vijver, dat is het model in één regel.
 Wie A kiest, wijst de lus aan. Ik zeg: de lus herhaalt de stap, de stap zelf staat in regel 6.
 Wie C kiest, wijst de jaarteller aan. Die telt alleen mee.
@@ -288,7 +291,7 @@ clicks: 1
 <Keuze :opties="['Regel 3', 'Regel 4', 'Regel 6', 'Regel 8']" :goed="0" />
 
 <!--
-CONTROLE 2 (0:25 tot 0:26). Doel 3. Alle wisbordjes gaan tegelijk omhoog. De klas heeft de regelnummers van de vorige slide nog in het hoofd.
+CONTROLE 5 (0:25 tot 0:26). Doel 3. Alle wisbordjes gaan tegelijk omhoog. De klas heeft de regelnummers van de vorige slide nog in het hoofd.
 Goed is A: vangst = 30 staat in regel 3. De stap in regel 6 verandert niet, daar staat alleen de naam vangst.
 Wie C kiest, past het model aan in plaats van de instelling. Ik zeg: "Voor een andere vraag aan hetzelfde model verander je alleen de instelling."
 Wie B kiest, verwart de vangst met de jaarteller.
@@ -320,7 +323,7 @@ clicks: 1
 <Keuze :opties="['De computer rekent fout', 'Het model neemt aan dat er altijd ruimte is', 'Vangst 20 mag niet', '20 is een te klein getal']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:31). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
+CONTROLE 6 (0:29 tot 0:31). Doel 1. Alle wisbordjes gaan tegelijk omhoog.
 Goed is B: een aanname die niet klopt. De computer rekent precies uit wat wij hem vertellen; de fout zit in wat wij aannamen.
 Wie A kiest, geeft de computer de schuld. Ik zeg: "Hij doet precies wat de regel zegt. Als de uitkomst gek is, kijk je naar de aannames."
 Wie C of D kiest, zoekt de fout in de instelling. De instelling is niet fout: het model heeft geen grens.
@@ -347,7 +350,7 @@ vangst = 10
 ]" :breed="340" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:36). Doel 2. Werkblad opdracht 1: de spoortabel.
+BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:36). Doel 2. Werkblad opdracht 1: de spoortabel.
 Ik doe: jaar 1 op het bord. "200 plus 0,1 keer 200 is 20, dus 220, min 10 is 210." Dan klik ik (klik 1).
 Wij doen: jaar 2 eerst in tweetallen, daarna met de hele klas. 210 + 21 - 10 = 221. Dan klik ik (klik 2).
 Jij doet: jaar 3 alleen; iedereen schrijft het getal op het wisbordje en houdt het tegelijk omhoog. 221 + 22,1 - 10 = 233,1. Het programma print 233 (afgerond). Dan klik ik (klik 3).
@@ -373,9 +376,9 @@ Maak eerst opdracht 1 af. Klaar? Opdracht 7. Thuis: opdracht 5, vwo ook 6.
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 voor ongeveer 80% goed ging; anders doe ik eerst jaar 4 van opdracht 1 klassikaal.
+ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 7 voor ongeveer 80% goed ging; anders doe ik eerst jaar 4 van opdracht 1 klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 7). Tegen vwo zeg ik: "Eerst 2 en 3. Opdracht 4 als je tijd over hebt."
-Wie bij controle 4 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Opdracht 2 (de kassa) is op papier; geen computer nodig.
+Wie bij controle 7 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Opdracht 2 (de kassa) is op papier; geen computer nodig.
 Huiswerk: opdracht 5 (typen, draaien, drie proeven; ongeveer 15 minuten). Vwo: ook opdracht 6, ongeveer 15 minuten extra.
 Wie klaar is, doet opdracht 7.
 -->

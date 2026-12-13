@@ -225,7 +225,7 @@ Na de les: vraag 1 20 … %, 22 … %, 3 … %. Vraag 2 goed … %. Vraag 3 `ran
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften (ook voor het kaartspel), naamstokjes, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - In de antwoorden staat één `IndexError` (`list index out of range`); die is in elke versie van Python 3 gelijk.

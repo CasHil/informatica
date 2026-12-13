@@ -92,9 +92,7 @@ Je moet meer dan twee keer zo vaak per seconde meten als de hoogste toon, in her
 
 ## Opdracht 6: controleer met Python
 
-**a.** Schrijf een functie `geluidgrootte(frequentie, bytes_per_sample, kanalen, seconden)` die het aantal bytes teruggeeft. Test: `geluidgrootte(44100, 2, 2, 60)` moet 10584000 geven.
-
-**b.** Voorspel wat dit programma print. Draai het daarna.
+**a.** Voorspel wat dit programma print. Draai het daarna.
 
 ```python
 import math
@@ -104,7 +102,9 @@ for tijd in range(17):
     print(tijd, hoogte)
 ```
 
-**c.** Verander `range(17)` in `range(0, 17, 2)`. Welke lijst van opdracht 1 krijg je? En met `range(0, 17, 4)`?
+**b.** Verander `range(17)` in `range(0, 17, 2)`. Welke lijst van opdracht 1 krijg je? En met `range(0, 17, 4)`?
+
+**c.** Schrijf een functie `geluidgrootte(frequentie, bytes_per_sample, kanalen, seconden)` die het aantal bytes teruggeeft. Test: `geluidgrootte(44100, 2, 2, 60)` moet 10584000 geven.
 
 **d.** (vwo) Schrijf een functie `afronden(hoogte, bits)` die een hoogte tussen -4 en 4 afrondt op het dichtstbijzijnde van 2 ** bits niveaus. De niveaus liggen even ver uit elkaar, van -4 tot en met 4, met een afstand van `8 / (2 ** bits - 1)`. Test: `afronden(2.26, 2)` geeft ongeveer 1.33 en `afronden(2.26, 1)` geeft 4.0.
 

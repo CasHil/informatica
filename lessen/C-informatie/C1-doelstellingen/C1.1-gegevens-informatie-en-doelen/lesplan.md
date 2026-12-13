@@ -73,9 +73,9 @@ Daarna één vraag mondeling, uit S.1: "Je schreef de toestand van de puzzel op 
 
 Helpende vragen: "Heeft de beheerder alle rijen nodig? En Noor?" en "Wat is anders aan de kassa?" (die doet iets zonder dat een mens kijkt).
 
-**Slide 7, 3 minuten.** Zeg: "Links staat een rij uit de kantine. Dat zijn gegevens: feiten zonder vraag. Noor wil weten wat ze om 10:15 kocht. Het antwoord op haar vraag is informatie."
+**Slide 7, 3 minuten.** Zeg: "Links staat een rij uit de kantine. Dat zijn gegevens: feiten zonder vraag. Noor wil weten wat ze om 10:15 kocht. Het antwoord op haar vraag is informatie." Pas het direct toe op een nieuw voorbeeld: "Op het bord staat `19 graden`. Is dat een gegeven of informatie? Wisbordje." (Gegeven: er is nog geen vraag.)
 
-**Slide 9, 2 minuten.** Eén klik per doel. Koppel elk doel aan een persoon uit de kantine: de boekhouder bewaart, Noor vindt terug, de beheerder vat samen, de kassa bestuurt.
+**Slide 9, 2 minuten.** Eén klik per doel. Koppel elk doel aan een persoon uit de kantine: de boekhouder bewaart, Noor vindt terug, de beheerder vat samen, de kassa bestuurt. Sluit af met moment 2 op het wisbordje: "Is `17 graden` een doel, ja of nee?" (Nee: dat is een gegeven; het doel is wat je ermee doet.)
 
 ## Voordoen (hardop denken)
 
@@ -102,28 +102,30 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke regel is informatie voor Noor? | B (Thee, 1,20) | 1 | Nog een voorbeeld: "Kaas: 3 keer" voor de beheerder |
-| 2 | 11 | Een app toont je stappen per week. Welk doel? | D (samenvatten) | 2 | Nog één situatie hardop met de drie vragen |
-| 3 | 13 | Drie zinnen over een fietsenstalling | bewaren, samenvatten, besturen | 3 | Zin voor zin hardop, met het werkwoord |
-| 4 | 14 | Opdracht 2c en 2d | samenvatten, besturen | 2 | Bespreek c en d klassikaal |
+| 2 | 9 | Is `17 graden` een doel, ja of nee? | Nee | 2 | Zet gegeven (`17 graden`) en doel (besturen) naast elkaar |
+| 3 | 11 | Een app toont je stappen per week. Welk doel? | D (samenvatten) | 2 | Nog één situatie hardop met de drie vragen |
+| 4 | 13 | Drie zinnen over een fietsenstalling | bewaren, samenvatten, besturen | 3 | Zin voor zin hardop, met het werkwoord |
+| 5 | 14 | Opdracht 2c en 2d | samenvatten, besturen | 2 | Bespreek c en d klassikaal |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A of C: de leerling ziet een los gegeven als informatie. Vraag: "Wat weet Noor hierna dat ze eerst niet wist?"
 - Moment 1, D: de leerling denkt dat meer gegevens meer informatie is.
-- Moment 2, A: de leerling kiest een doel dat op de achtergrond ook gebeurt. Vraag: "Gaat de zin over opslaan of over het totaal?"
-- Moment 2, B: de leerling verwart een totaal met één dag opzoeken. Moment 2, C: de leerling denkt dat het totaal iets in gang zet.
-- Moment 3, zin 2 "terugvinden": vraag "Zoekt de app één rit op, of telt hij ze allemaal?"
-- Moment 3, zin 3 "bewaren": vraag "Wie opent het hek?"
+- Moment 2, ja: de leerling verwart het gegeven met wat je ermee doet. Vraag: "Welk werkwoord gebeurt er bij `17 graden`?"
+- Moment 3, A: de leerling kiest een doel dat op de achtergrond ook gebeurt. Vraag: "Gaat de zin over opslaan of over het totaal?"
+- Moment 3, B: de leerling verwart een totaal met één dag opzoeken. Moment 3, C: de leerling denkt dat het totaal iets in gang zet.
+- Moment 4, zin 2 "terugvinden": vraag "Zoekt de app één rit op, of telt hij ze allemaal?"
+- Moment 4, zin 3 "bewaren": vraag "Wie opent het hek?"
 
 **Slide 14, 5 minuten: werkblad opdracht 2.**
 
 - Doe a voor: stel de drie vragen hardop, het doel is bewaren.
 - Doe b samen: de klas zegt de drie vragen mee, het doel is terugvinden.
-- De klas doet c en d alleen. Daarna moment 4 op het wisbordje.
+- De klas doet c en d alleen. Daarna moment 5 op het wisbordje.
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Begin pas als moment 4 goed ging. De eerste twee minuten werkt iedereen alleen; loop eerst langs wie bij de wisbordjes twijfelde.
+**Slide 15, 12 minuten.** Begin pas als moment 5 goed ging. De eerste twee minuten werkt iedereen alleen; loop eerst langs wie bij de wisbordjes twijfelde.
 
 | Opdracht | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -169,9 +171,9 @@ Zeg steeds "gegevens", niet "data".
 | Meer gegevens is meer informatie | Moment 1, D | Noem steeds de vraag van iemand | Informatie hoort bij een vraag | hypothese |
 | Verwerken is altijd rekenen | Opdracht 2a en 2b | Slide 9: alle vier de doelen zijn verwerken | Ook bewaren is verwerken | hypothese |
 | Een situatie heeft één doel | Exit-ticket vraag 3: twee keer hetzelfde doel | Slide 12: de muziekapp | Elke zin een eigen doel | hypothese |
-| Besturen is alleen voor robots | Opdracht 2d en moment 3, zin 3 | De thermostaat op slide 10 | Het gegeven zet vanzelf iets in gang | hypothese |
+| Besturen is alleen voor robots | Opdracht 2d en moment 4, zin 3 | De thermostaat op slide 10 | Het gegeven zet vanzelf iets in gang | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.

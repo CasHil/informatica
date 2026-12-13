@@ -33,21 +33,21 @@ De doelen komen op slide 5, na het zoeken van een ronde: de klas heeft dan zelf 
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag: 50 voorwerpen alles proberen | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Twee minuten zoeken, daarna rondes intikken | Zoekt een korte ronde, noemt zijn regel |
 | 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:11 | Voordoen: gulzig | 6 | Eén klik per stad, geeft de namen | Voorspelt de volgende stad |
-| 0:16 | Controle 1 | 7 | Wisbordvraag | Schrijft een letter op |
+| 0:11 | Voordoen: gulzig | 6 | Eén klik per stad, geeft de namen, controle 1 | Voorspelt de volgende stad, wisbordje |
+| 0:16 | Controle 2 | 7 | Wisbordvraag | Schrijft een letter op |
 | 0:17 | Uitleg: de code | 8 | De regel als programma | Zegt wat elke regel doet |
-| 0:20 | Controle 2 | 9 | Wisbordvraag | Schrijft een letter op |
+| 0:20 | Controle 3 | 9 | Wisbordvraag | Schrijft een letter op |
 | 0:21 | Uitleg: kwaliteit | 10 | Alle 20 160 rondes, procent langer | Voorspelt waar 28,3 ligt |
-| 0:24 | Controle 3 | 11 | Wisbordvraag | Schrijft een letter op |
+| 0:24 | Controle 4 | 11 | Wisbordvraag | Schrijft een letter op |
 | 0:25 | Voordoen: kruisingen | 12 | Twee klikken per ruil | Wijst de kruising aan |
-| 0:30 | Controle 4 | 13 | Wisbordvraag | Schrijft een letter op |
-| 0:31 | Begeleide inoefening | 14 tot 16 | Rugzak met twee regels, controle 5 | Werkblad opdracht 2 |
+| 0:30 | Controle 5 | 13 | Wisbordvraag | Schrijft een letter op |
+| 0:31 | Begeleide inoefening | 14 tot 16 | Rugzak met twee regels, controle 6 | Werkblad opdracht 2 |
 | 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:45 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 6 of 12: 5 minuten, en de klas voorspelt voor elke klik.
 
-> **Loopt de les uit?** Sla slide 8 over en zeg: "Per stap loop je één keer langs alle steden." Zet bij controle 2 de som 19 × 20 op het bord. Kort het zelfstandig werken in tot 7 minuten: opdracht 3a tot en met 3c en 5a en 5b, de rest is huiswerk. Sla controle 1, 3, 4 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 8 over en zeg: "Per stap loop je één keer langs alle steden." Zet bij controle 3 de som 19 × 20 op het bord. Kort het zelfstandig werken in tot 7 minuten: opdracht 3a tot en met 3c en 5a en 5b, de rest is huiswerk. Sla controle 1, 2, 4, 5 en 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -102,7 +102,7 @@ Zeg erbij: "Bij 20 steden kun je niet alle rondes proberen. Dan vergelijk je met
 | 8 | "G naar E: 1,0." |
 | 9 | "Alles bezocht. Terug naar A: 5,7. Totaal 28,3." |
 
-Geef daarna de namen: "Een regel die steeds het beste van nu kiest en nooit terugkijkt, heet gulzig. Een regel die snel een goede oplossing geeft, zonder te beloven dat het de beste is, heet een heuristiek." Zeg erbij dat de beste ronde 21,8 was.
+Geef daarna de namen: "Een regel die steeds het beste van nu kiest en nooit terugkijkt, heet gulzig. Een regel die snel een goede oplossing geeft, zonder te beloven dat het de beste is, heet een heuristiek." Zeg erbij dat de beste ronde 21,8 was. Stel meteen moment 1 op het wisbordje: "Is 'alle 20 160 rondes proberen' een heuristiek, ja of nee?" (Nee: alles proberen geeft wel garantie op de beste, maar is niet snel.)
 
 **Slide 8, 3 minuten.** Loop de code per klik na en zeg de waarden van `kortste` en `beste` hardop: "Kortste is 1000, beste is leeg. Stad B op 4,1: dichterbij, dus kortste wordt 4,1." Vraag: "Hoeveel steden bekijk ik per stap?" Alle negen, en dat acht keer. Haakt iemand af, ga dan terug naar slide 6.
 
@@ -126,31 +126,33 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | In F, al bezocht A, C en B: waar gaat de regel heen? | B (I, op 3,0) | 1 | Terug naar slide 6, klik 4: "Mag ik hier nog heen?" |
-| 2 | 9 | 20 steden: hoeveel afstanden bekijkt de regel? | A (ongeveer 400) | 2 | Terug naar slide 8, tel de lus samen |
-| 3 | 11 | 28,3 tegenover 21,8: hoeveel procent langer? | D (30%) | 2 | De som op het bord: verschil gedeeld door de beste |
-| 4 | 13 | Je haalt een kruising weg: wat weet je zeker? | A (korter) | 3 | Terug naar slide 12, klik 1 en 2: lengte voor en na |
-| 5 | 16 | 28 van 30 punten: hoeveel procent van het beste? | C (93%) | 1 en 2 | Opdracht 2d samen |
+| 1 | 6 | Is "alle 20 160 rondes proberen" een heuristiek, ja of nee? | Nee | 1 | Zeg beide kenmerken opnieuw: snel, maar zonder garantie op de beste |
+| 2 | 7 | In F, al bezocht A, C en B: waar gaat de regel heen? | B (I, op 3,0) | 1 | Terug naar slide 6, klik 4: "Mag ik hier nog heen?" |
+| 3 | 9 | 20 steden: hoeveel afstanden bekijkt de regel? | A (ongeveer 400) | 2 | Terug naar slide 8, tel de lus samen |
+| 4 | 11 | 28,3 tegenover 21,8: hoeveel procent langer? | D (30%) | 2 | De som op het bord: verschil gedeeld door de beste |
+| 5 | 13 | Je haalt een kruising weg: wat weet je zeker? | A (korter) | 3 | Terug naar slide 12, klik 1 en 2: lengte voor en na |
+| 6 | 16 | 28 van 30 punten: hoeveel procent van het beste? | C (93%) | 1 en 2 | Opdracht 2d samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: de leerling kijkt niet of B al bezocht is. C: neemt de op één na dichtstbijzijnde.
-- Moment 2, B: telt maar één keer langs de steden. C of D: verwart n × n met exponentiële groei of met alles proberen.
-- Moment 3, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (130%), niet hoeveel langer.
-- Moment 4, B: denkt dat "geen kruising" "de beste" betekent. D: op slide 12 kwam er juist een nieuwe kruising bij.
-- Moment 5, A of B: rekent met het verschil van 2 punten. D: deelt andersom.
+- Moment 1, Ja: de leerling denkt dat elke aanpak voor een moeilijk probleem een heuristiek is.
+- Moment 2, A: de leerling kijkt niet of B al bezocht is. C: neemt de op één na dichtstbijzijnde.
+- Moment 3, B: telt maar één keer langs de steden. C of D: verwart n × n met exponentiële groei of met alles proberen.
+- Moment 4, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (130%), niet hoeveel langer.
+- Moment 5, B: denkt dat "geen kruising" "de beste" betekent. D: op slide 12 kwam er juist een nieuwe kruising bij.
+- Moment 6, A of B: rekent met het verschil van 2 punten. D: deelt andersom.
 
 **Slides 14 tot 16, 4 minuten: werkblad opdracht 2.**
 
 1. Slide 14, jij doet: de regel "meeste punten eerst". Tent, eten, slaapzak, en dan past niets meer: 24 punten, 80% van het beste. Vraag bij elk voorwerp: "Past het nog?"
-2. Slide 15, samen: de regel "meeste punten per kilo". De klas vult de kolom van opdracht 2a in en voorspelt wat erin gaat. Klik dan: camera, regenjas, waterfles, eten, kookset, 28 punten en 9 kilo.
-3. Slide 16, alleen: moment 5 op het wisbordje.
+2. Slide 15, samen: de regel "meeste punten per kilo". De klas vult de kolom van opdracht 2a in en voorspelt op het wisbordje welk voorwerp als eerste erin gaat; geef hulp als vraag ("Welk voorwerp geeft de meeste punten per kilo? Past het er nog bij?"). Klik dan: camera, regenjas, waterfles, eten, kookset, 28 punten en 9 kilo.
+3. Slide 16, alleen: moment 6 op het wisbordje.
 
 Zeg: "Dezelfde aanpak, een andere regel, een veel betere uitkomst. De keuze van de regel doet ertoe."
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Begin pas als moment 1, 3 en 5 goed gingen. Ging dat slecht, doe dan opdracht 3a klassikaal en laat iedereen alleen opdracht 3 maken.
+**Slide 17, 10 minuten.** Begin pas als moment 2, 4 en 6 goed gingen. Ging dat slecht, doe dan opdracht 3a klassikaal en laat iedereen alleen opdracht 3 maken.
 
 De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7b. Opdracht 7 is huiswerk (computer nodig, ongeveer 15 minuten).
 
@@ -164,7 +166,7 @@ De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De 
 | 6 | Wanneer gulzig misgaat; n × n tegenover alles proberen | niet | a tot en met d in de les, e huiswerk |
 | 7 | Python: de gulzige regel vanaf elke stad | huiswerk | huiswerk |
 
-Wie bij moment 1, 3 of 5 fout had, begint met jou aan opdracht 3a en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 3 en 4) of "Wat is je volgende stap?" (opdracht 5 en 6).
+Wie bij moment 2, 4 of 6 fout had, begint met jou aan opdracht 3a en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 3 en 4) of "Wat is je volgende stap?" (opdracht 5 en 6).
 
 ## Afsluiting (exit-ticket)
 
@@ -196,17 +198,17 @@ Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders �
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | De gulzige regel geeft de beste oplossing | "Dit is dus de beste ronde" | Noem op slide 6 dat de beste 21,8 is | Slide 10; opdracht 3d: 30,5 vanaf H | hypothese |
-| Een bezochte stad doet nog mee | Moment 1, A | Zeg bij elke klik "Welke steden heb ik nog niet?" | Wijs de bezochte steden op slide 6 aan | hypothese |
+| Een bezochte stad doet nog mee | Moment 2, A | Zeg bij elke klik "Welke steden heb ik nog niet?" | Wijs de bezochte steden op slide 6 aan | hypothese |
 | Een heuristiek is gokken | "Dat is gewoon gokken" | Slide 8: de regel bestaat uit duidelijke stappen | Alleen de garantie ontbreekt | hypothese |
-| Geen kruisingen betekent de beste route | Moment 4, B | Zeg op slide 12 dat de beste route toeval was | Opdracht 5e: 29% langer | hypothese |
-| Procent langer en procent van het beste door elkaar | Moment 3, C; moment 5, A of B | De som op het bord bij slide 10 | Vraag eerst: is groter of kleiner beter? | hypothese |
+| Geen kruisingen betekent de beste route | Moment 5, B | Zeg op slide 12 dat de beste route toeval was | Opdracht 5e: 29% langer | hypothese |
+| Procent langer en procent van het beste door elkaar | Moment 4, C; moment 6, A of B | De som op het bord bij slide 10 | Vraag eerst: is groter of kleiner beter? | hypothese |
 | Een snellere computer lost het op | "Gewoon een snellere computer" | Slide 2: tien erbij is 1000 keer zoveel | Slide 2 en 9 nog eens | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) met de [kaart](kaart.svg) en de afstandstabel (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met de [kaart](kaart.svg) en de afstandstabel (één per leerling).
 - [`rondes.py`](rondes.py) in de digitale leeromgeving voor opdracht 7. Het draait in een paar seconden in elke Python 3-omgeving.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - Slide 4 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
-- Alle getallen zijn met Python nagerekend: de beste ronde 21,8 uit alle 20 160, de gulzige route vanaf A 28,3, het gemiddelde 41,9, de ruilen op slide 12 (28,3, 24,3, 22,7, 21,8) en de route van opdracht 5 (30,5, 28,2, 28,1). 10⁹ stappen per seconde is de afspraak van G1.1.
+- De getallen op een rij: de beste ronde is 21,8 uit alle 20 160, de gulzige route vanaf A is 28,3, het gemiddelde is 41,9, de ruilen op slide 12 geven 28,3, 24,3, 22,7 en 21,8 en de route van opdracht 5 geeft 30,5, 28,2 en 28,1. 10⁹ stappen per seconde is de afspraak van G1.1.
 - Dat bezorgdiensten en roosters heuristieken gebruiken, noem je alleen mondeling en als "bijvoorbeeld". Nakijken: hiervoor is geen bron opgezocht.

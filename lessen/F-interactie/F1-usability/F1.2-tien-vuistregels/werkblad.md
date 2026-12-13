@@ -103,4 +103,4 @@ Naar de tien heuristieken van Jakob Nielsen (1994). De Nederlandse namen en voor
 | 7 | Wees snel voor experts | Een snelle weg voor wie het vaak doet: sneltoets, snelkoppeling | Elke keer vier tikken om een kopie te maken |
 | 8 | Houd het eenvoudig | Laat weg wat niet helpt, zodat wat wel helpt opvalt | Vier stickers rond het bordje "duwen" |
 | 9 | Help bij fouten | Zeg in gewone taal wat er mis is en wat je kunt doen | "Fout 17" |
-| 10 | Geef hulp waar het nodig is | Liefst nodig je geen hulp; zo wel: kort, doorzoekbaar, bij de taak | Hulp is een pdf van 212 pagina's |
+| 10 | Geef hulp waar het nodig is | Liefst heb je geen hulp nodig; zo wel: kort, doorzoekbaar, bij de taak | Hulp is een pdf van 212 pagina's |

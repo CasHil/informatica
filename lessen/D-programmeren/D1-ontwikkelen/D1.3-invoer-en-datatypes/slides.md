@@ -114,7 +114,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de proef: de leerlingen hebben het verschil tussen tekst en getal dan zelf gezien.
+DOELEN (0:11 tot 0:12). De doelen komen na de proef: de leerlingen hebben het verschil tussen tekst en getal dan zelf gezien.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: bijna elk programma krijgt gegevens van buiten, van een gebruiker, een bestand of een website. Die komen binnen als tekst. Wie het type niet kent, krijgt 1515 in plaats van 30.
 -->
@@ -136,7 +136,7 @@ UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de computer houdt bij elke waard
 str komt van string, een rij tekens. int van integer, heel getal. float is een kommagetal.
 Let op: Python schrijft een punt, geen komma: 1.75. En "15" met aanhalingstekens is tekst, ook al staan er cijfers in.
 15.0 is een float, ook al is het een heel getal: de punt maakt het verschil.
-Bewust nog niet: bool noem ik alleen als naam. Geen afrondfouten bij floats.
+Nog niet: bool noem ik alleen als naam. Geen afrondfouten bij floats.
 -->
 
 ---
@@ -162,6 +162,7 @@ const stappen = [
 UITLEG stap 2 (0:14 tot 0:16). Eerst voorspellen, dan klikken: bij elke regel zegt de klas hardop het type. Ik zeg waar ze op let: aanhalingstekens en de punt. Een leerling verklaart waarom 15 een int is en "15" een str.
 "class" in de uitvoer betekent hier gewoon: soort. Lees het als "het type is str".
 type() is je gereedschap als je twijfelt: zet print(type(leeftijd)) in je programma en je ziet wat er in het vakje zit.
+CONTROLE 1, wisbordje: "In leeftijd = 15: is leeftijd het type van de waarde, ja of nee?" (nee: leeftijd is de naam van de variabele, het type is int).
 -->
 
 ---
@@ -173,7 +174,7 @@ clicks: 1
 <Keuze :opties="['int', 'float', 'str', 'bool']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog.
+CONTROLE 2 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog.
 Goed is C: er staan aanhalingstekens omheen, dus het is tekst.
 Wie B kiest, kijkt naar wat erin staat en niet naar de aanhalingstekens. Vraag: "Waar zie je aan dat iets tekst is?"
 Heeft minder dan 80% het goed, laat dan drie waarden op het bord zien (4, "4", 4.0) en zeg samen het type erbij.
@@ -193,7 +194,7 @@ Proef 1 (klik 1): 5 + 3, twee getallen. Dat kenden we: 8.
 Proef 2 (klik 2 en 3): "5" + "3", twee teksten. Python plakt ze aan elkaar: "53". Dit is wat er net met 1515 gebeurde.
 Proef 3 (klik 4 en 5): "5" + 3, een tekst en een getal. Laat de klas kiezen: 8, "53" of iets anders? Python kiest niet en stopt met een TypeError.
 Het gevulde vakje is tekst, het open vakje een getal.
-Bewust nog niet: andere tekens dan +. Die komen in D1.4.
+Nog niet: andere tekens dan +. Die komen in D1.4.
 -->
 
 ---
@@ -205,7 +206,7 @@ clicks: 1
 <Keuze :opties="['4', '22', '2 2', 'een foutmelding']" :goed="1" />
 
 <!--
-CONTROLE 2 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
+CONTROLE 3 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
 Goed is B: twee teksten worden aan elkaar geplakt. print laat de aanhalingstekens niet zien.
 Wie A kiest, denkt dat Python de cijfers in de tekst herkent. Terug naar proef 2.
 Wie C kiest, denkt aan print met een komma: print("2", "2") geeft wel 2 2.
@@ -290,6 +291,7 @@ Python werkt van binnen naar buiten: eerst `input()`, dan `int()`.
 VOORDOEN (0:26 tot 0:27). Geen nieuw idee, alleen een kortere schrijfwijze. Zo staat het in bijna elk programma.
 Ik lees de regel van binnen naar buiten voor: "Vraag de leeftijd. Dat geeft tekst. Maak daar een heel getal van. Stop dat in het vakje leeftijd."
 Let op de twee haakjes aan het eind: één sluit input, één sluit int.
+CONTROLE 4, wisbordje: "Verandert y = int(x) het vakje x, ja of nee?" (nee: int() geeft een nieuwe waarde terug, in x blijft tekst zitten).
 -->
 
 ---
@@ -306,7 +308,7 @@ Let op de twee haakjes aan het eind: één sluit input, één sluit int.
 UITLEG stap 5 (0:27 tot 0:29). Hetzelfde idee als int(), nu in alle richtingen. De naam van het type is ook de naam van de omzetter.
 float() gebruik je als de gebruiker een kommagetal typt, zoals een prijs of een lengte. Met een punt: 2.50.
 str() maakt van een getal weer tekst. Dat heb je nodig als je een getal aan een tekst wilt plakken.
-Bewust nog niet: wat er gebeurt als de gebruiker "vijftien" typt (opdracht 3c en, voor vwo, opdracht 5).
+Nog niet: wat er gebeurt als de gebruiker "vijftien" typt (opdracht 4c en, voor vwo, opdracht 5).
 Loopt de les uit: alleen float() noemen. str() komt dan in opdracht 7.
 -->
 
@@ -321,7 +323,7 @@ clicks: 1
 <Keuze :opties="['int(prijs)', 'float(prijs)', 'str(prijs)', 'type(prijs)']" :goed="1" />
 
 <!--
-CONTROLE 3 (0:29 tot 0:30). Wisbordjes, tegelijk omhoog.
+CONTROLE 5 (0:29 tot 0:30). Wisbordjes, tegelijk omhoog.
 Goed is B: 2.50 is een kommagetal, dus float.
 Wie A kiest, weet dat er een getal moet komen maar let niet op de punt. int("2.50") geeft een foutmelding (ValueError).
 Wie C kiest, draait de richting om: prijs is al tekst.
@@ -352,7 +354,7 @@ Opdracht 1c: schrijf op je wisbordje wat dit programma print.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Op papier, nog geen computer.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36). Op papier, nog geen computer.
 1a doe ik voor op het bord met vakjes, de klas zegt voor. 1b in tweetallen. 1c alleen: dat is het programma op deze slide.
 Dan klikken en op het wisbordje: wat print 1c? Goed: 88 9.
 Wie 16 9 schrijft, denkt dat int(x) het vakje x zelf verandert. int(x) maakt een nieuwe waarde, die gaat in y. In x zit nog steeds "8".
@@ -378,9 +380,9 @@ Klaar? Opdracht 7. Thuis: opdracht 6.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; de laatste opdracht van je route en opdracht 6 doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 fout had, schrijft opdracht 3 eerst met mij in twee regels. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Wie bij controle 5 of 6 fout had, schrijft opdracht 4 eerst met mij in twee regels. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de tweede haak vergeten bij int(input("...")), en een komma typen in plaats van een punt.
 De laatste opdracht van je route hoeft niet af: havo maakt opdracht 4 thuis af, vwo opdracht 5. Opdracht 6 is huiswerk voor iedereen.

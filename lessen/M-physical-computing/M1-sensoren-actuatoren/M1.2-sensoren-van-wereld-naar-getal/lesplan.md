@@ -31,8 +31,8 @@ De doelen komen pas op slide 6: de klas ontdekt eerst dat er geen "goed getal" v
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over het knopprogramma, drie mondelinge vragen | Schrijft een letter op |
 | 0:04 | Ontdekken | 3 tot 5 | Een dag aan lichtmetingen, de schuif voor de grens | Schrijft een grens op, kijkt naar het gevolg |
 | 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:13 | Uitleg: de drempel | 7 en 8 | Denkt hardop bij de code, wisbordvraag | Voorspelt, schrijft op |
-| 0:18 | Uitleg: digitaal en analoog | 9 en 10 | Bereiken per sensor, wisbordvraag | Voorspelt het bereik |
+| 0:13 | Uitleg: de drempel | 7 en 8 | Denkt hardop bij de code, twee wisbordvragen | Voorspelt, schrijft op |
+| 0:18 | Uitleg: digitaal en analoog | 9 en 10 | Bereiken per sensor, twee wisbordvragen | Voorspelt het bereik |
 | 0:23 | Uitleg: omrekenen | 11 tot 13 | Schuif, hardop rekenen, wisbordvraag | Voorspelt, rekent mee |
 | 0:30 | Begeleide inoefening | 14 | Meet het licht voor, laat dan los | Werkblad opdracht 1 |
 | 0:36 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
@@ -113,44 +113,48 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | `DREMPEL` is 100, de sensor geeft 100. Brandt de lamp? | D (uit) | 2 | Nog twee voorbeelden: 99 en 101 |
-| 2 | 10 | Welk getal kan `pin0.read_digital()` niet geven? | C (512) | 1 | Slide 9, klik 2 en 4 |
-| 3 | 13 | De sensor geeft 256. Hoeveel procent ongeveer? | A (25%) | 3 | Slide 11, schuif naar 256 en 512 |
-| 4 | 14 | Welk getal geeft jouw sensor in het donker? | Een getal dicht bij 0 | 2, 3 | Samen het programma bekijken |
+| 2 | 8 | Mondeling: de sensor geeft 80, je grens staat op 100. Is 80 de drempel, ja of nee? | Nee | 2 | "80 is de meting van de sensor; 100 is de drempel die jij kiest" |
+| 3 | 10 | Welk getal kan `pin0.read_digital()` niet geven? | C (512) | 1 | Slide 9, klik 2 en 4 |
+| 4 | 10 | Mondeling: is knop A een analoge sensor, ja of nee? | Nee | 1 | "Een knop heeft maar twee waarden (digitaal); analoog heeft een heel bereik" |
+| 5 | 13 | De sensor geeft 256. Hoeveel procent ongeveer? | A (25%) | 3 | Slide 11, schuif naar 256 en 512 |
+| 6 | 14 | Welk getal geeft jouw sensor in het donker? | Een getal dicht bij 0 | 2, 3 | Samen het programma bekijken |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (aan): de leerling leest `<` als `<=`. Schrijf ze onder elkaar: twee verschillende vragen.
 - Moment 1, B: de leerling denkt dat de lamp zelf kiest. C: de leerling verwacht een fout bij een getal gelijk aan de drempel.
-- Moment 2, A of B: de leerling las de vraag omgedraaid. Lees hem hardop voor. D: digitaal en analoog lopen nog door elkaar.
-- Moment 3, B (10%): de leerling deelt door 10. Vraag: "Is 256 de helft van 1023?" (nee, een kwart).
-- Moment 3, C (50%): de leerling vergeet dat de schaal tot 1023 loopt. Teken de schaal op het bord en zet 256 erop.
-- Moment 3, D (256%): de leerling schrijft de waarde over. "Kan het meer dan 100 procent zijn?"
-- Moment 4, boven de 150 op de micro:bit: de hand dekt de lampjes niet af. Opnieuw meten.
+- Moment 2, Ja: de leerling haalt meetwaarde en drempel door elkaar. De sensor geeft een meting; jij kiest de drempel.
+- Moment 3, A of B: de leerling las de vraag omgedraaid. Lees hem hardop voor. D: digitaal en analoog lopen nog door elkaar.
+- Moment 4, Ja: de leerling denkt dat een knop analoog is. Wijs op slide 9: twee waarden is digitaal, een bereik is analoog.
+- Moment 5, B (10%): de leerling deelt door 10. Vraag: "Is 256 de helft van 1023?" (nee, een kwart).
+- Moment 5, C (50%): de leerling vergeet dat de schaal tot 1023 loopt. Teken de schaal op het bord en zet 256 erop.
+- Moment 5, D (256%): de leerling schrijft de waarde over. "Kan het meer dan 100 procent zijn?"
+- Moment 6, boven de 150 op de micro:bit: de hand dekt de lampjes niet af. Opnieuw meten.
 
 **Slide 14, 6 minuten: werkblad opdracht 1.**
 
 1. Jij doet het voor: zet `print(licht)` in het programma en laat zien waar de getallen verschijnen. Op de micro:bit is dat de seriële console van de editor (nakijken); in de simulatie de gewone uitvoer.
-2. Eén tweetal laat zijn getallen zien, zonder en met de hand op het display.
-3. Alle tweetallen meten en kiezen een drempel. De een typt, de ander let op fouten.
-4. Moment 4: iedereen schrijft het getal met de hand erop op het wisbordje. In de simulatie is dat het laagste getal (2).
+2. Samen met de klas: één tweetal laat zijn getallen zien, zonder en met de hand op het display. Kies samen een drempel ertussen; vraag bij aarzeling: "Welk getal ligt tussen donker en licht, en wanneer wil je dat de lamp aangaat?"
+3. Alle tweetallen meten, passen `DREMPEL` in het programma aan en testen opnieuw. De een typt, de ander let op fouten.
+4. Moment 6: iedereen schrijft het getal met de hand erop op het wisbordje. In de simulatie is dat het laagste getal (2).
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Anders doe je opdracht 4a eerst samen.
+**Slide 15, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je opdracht 4a eerst samen.
 
 Iedereen maakt opdracht 2 tot en met 5. Thuis maakt havo opdracht 6 en vwo opdracht 7; wie klaar is, begint daar al aan. De eerste twee minuten werkt iedereen zonder hulp.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Zelf licht meten en een drempel kiezen | 6 | samen | samen |
+| 1 | vastzetting | Zelf licht meten, `DREMPEL` aanpassen en testen | 6 | samen | samen |
 | 2 | vastzetting | De dag met drempel 100 en een eigen drempel | 3 | in de les | in de les |
 | 3 | vastzetting | Vijf sensoren: digitaal of analoog | 1 | in de les | in de les |
-| 4 | vastzetting | Omrekenen naar procent, met de hand en in Python | 3 | in de les | in de les |
+| 4 | vastzetting | Omrekenen naar procent, en functie aanpassen | 3 | in de les | in de les |
 | 5 | synthese | De functie `lamp_aan` en het randgeval | 3 | in de les | in de les |
 | 6 | verdieping | Graden uit een sensorwaarde | 10 | huiswerk | extra |
 | 7 | verdieping | Bits en de grootte van één stap | 10 | extra | huiswerk |
 
-Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 3 of 4 fout zat, begint met jou aan opdracht 2b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 5 of 6 fout zat, begint met jou aan opdracht 2b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -184,15 +188,15 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 | Er is één goed getal voor de grens | De leerling zoekt "het goede getal" | Slide 3 en 4: de klas kiest eerst zelf | Slide 4: zelfde getallen, andere grens, ander gedrag | hypothese |
 | `<` en `<=` doen hetzelfde | Moment 1, A | Moment 1 vraagt naar het getal gelijk aan de drempel | `<` en `<=` onder elkaar, met 100 als voorbeeld | hypothese |
 | Een sensor geeft altijd 0 tot 100 | De leerling denkt in procenten | Slide 9: elke sensor een eigen bereik | Daarom reken je om | hypothese |
-| Omrekenen is delen door 10 of 100 | Moment 3, B | Slide 11: eerst voorspellen bij 512 | Teken de schaal van 0 tot 1023 met 256 en 512 erop | hypothese |
+| Omrekenen is delen door 10 of 100 | Moment 5, B | Slide 11: eerst voorspellen bij 512 | Teken de schaal van 0 tot 1023 met 256 en 512 erop | hypothese |
 | De lichtsensor is een apart onderdeel | De leerling zoekt hem op het bord | Zeg bij slide 7 dat het display zelf licht meet | Het display meet licht met zijn lampjes | hypothese |
 | Een hoger getal is donkerder | De leerling verwart licht en donker | Slide 3: 0 is donker, 255 is fel | De richting is een afspraak van de sensor | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit `materiaal/` van M1.1. De afspraken over de simulatie staan in het lesplan van M1.1. Een draaiknop op pin0 is een mooi extra, maar niet nodig.
-- Slide 3, 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 11 laadt `MicrobitSim.vue` uit de map van M1.1.
+- Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1. De afspraken over de simulatie staan in het lesplan van M1.1. Een draaiknop op pin0 is een mooi extra, maar niet nodig.
+- Slide 3, 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Het bereik van `display.read_light_level()` (0 tot en met 255) en `pin0.read_analog()` (0 tot en met 1023) en de seriële console voor `print` (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en Python Editor user guide, geraadpleegd 2026-12-07). Flikkert het display als lamp en lichtsensor tegelijk, laat de leerling dan alleen `print(licht)` gebruiken.
-- Python 3.11 of nieuwer. De les toont geen foutmeldingen, dus oudere versies maken geen verschil.
+- Computers met Python (of python.microbit.org).

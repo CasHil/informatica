@@ -12,7 +12,7 @@
 | **Volgende les** | O2.1 Een gebruikerstest opzetten |
 | **Voorkennis** | de tien vuistregels, vooral regel 6 en 9 (F1.2); een kleur als drie getallen rood, groen en blauw (C4.4); een functie met `return` (D1.10 en D1.11, alleen voor opdracht 5) |
 
-Kegeltjes zijn nieuw: O1.1 liet ze bewust weg. Ging vraag 3 van het exit-ticket van O1.3 slecht, begin dan met één voorbeeld van Hick (een menu van 8 naar 16 opties) en neem die minuut van slide 2.
+Kegeltjes zijn nieuw: O1.1 liet ze nog weg. Ging vraag 3 van het exit-ticket van O1.3 slecht, begin dan met één voorbeeld van Hick (een menu van 8 naar 16 opties) en neem die minuut van slide 2.
 
 ## Leerdoelen
 
@@ -111,7 +111,7 @@ Wat een fout antwoord betekent:
 - Moment 4, A: groter lettertype betekent een grens van 3 : 1, maar 2,85 haalt ook die niet.
 - Moment 5, "horen" bij geval 3: de leerling kijkt naar de lijn, niet naar wie die niet kan zien.
 
-**Slide 15, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft per geval de groep en een aanpassing op het wisbordje, alleen, in 2 minuten.
+**Slide 15, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft per geval de groep en een aanpassing op het wisbordje, alleen, in 2 minuten. Loopt iemand vast, help dan met een vraag ("Wat mist de gebruiker hier precies: beeld, geluid, beweging of overzicht?").
 
 ## Zelfstandig werken
 
@@ -167,9 +167,9 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, en een goede projector: slide 3 en 8 hangen van kleur af.
-- Slide 3 gebruikt een kleurfilter. Laat het deck zien in het venster dat de klas ziet; in de presentatorweergave kan het filter ontbreken.
+- Slide 3 gebruikt een kleurfilter. Laat de dia's zien in het venster dat de klas ziet; in de presentatorweergave kan het filter ontbreken.
 - Vwo: een computer met Python voor opdracht 5 (mag thuis).
 - Bronnen (geraadpleegd 8 december 2026):
   - W3C, WCAG 2.2 (5 oktober 2023), https://www.w3.org/TR/WCAG22/: criterium 1.4.3 (4,5 : 1 en 3 : 1; groot is 18 pt of 14 pt vet, ongeveer 24 px en 18,7 px), 2.5.8 (doel minstens 24 bij 24 CSS-pixels), 1.4.1 en 1.4.11. De formule staat bij de definities (relative luminance, contrast ratio); oudere versies gebruiken 0,03928 in plaats van 0,04045, wat voor 8-bitsgetallen niets uitmaakt.

@@ -91,16 +91,16 @@ WHERE .............................;
 
 ........................................................................................................
 
-## Opdracht 3: zoekopdrachten schrijven en uitvoeren
+## Opdracht 3: zoekopdrachten aanpassen, schrijven en uitvoeren
 
-Schrijf bij elke vraag de hele zoekopdracht. Voorspel ook hoeveel rijen hij geeft.
+Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en d). Voorspel bij elke opdracht ook hoeveel rijen hij geeft.
 
-| | Vraag | Jouw zoekopdracht | Voorspeld aantal rijen |
+| | Opdracht | Jouw zoekopdracht | Voorspeld aantal rijen |
 | --- | --- | --- | --- |
-| a | Alle kolommen van de leerlingen uit Bunnik | | |
-| b | De naam en de docent van alle vakken | | |
-| c | cijfer_id en cijfer van alle cijfers van leerling 7 | | |
-| d | De voornamen van de leerlingen uit 4H die in Zeist wonen | | |
+| a | Pas `SELECT voornaam FROM leerlingen WHERE woonplaats = 'Zeist';` aan: alle kolommen van de leerlingen uit Bunnik | | |
+| b | Verbeter `SELECT naam FROM vakken WHERE docent = Smit;` en pas hem aan: de naam en de docent van alle vakken | | |
+| c | Schrijf zelf: cijfer_id en cijfer van alle cijfers van leerling 7 | | |
+| d | Schrijf zelf: de voornamen van de leerlingen uit 4H die in Zeist wonen | | |
 
 Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`).
 
@@ -132,9 +132,7 @@ Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`).
 
 Met `OR` is het genoeg dat één van de twee voorwaarden klopt.
 
-**a.** Schrijf een zoekopdracht voor: de voornamen van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
-
-**b.** Voorspel bij beide zoekopdrachten welke voornamen eruit komen. Voer ze daarna uit.
+**a.** Voorspel bij beide zoekopdrachten welke voornamen eruit komen. Voer ze daarna uit.
 
 ```sql
 SELECT voornaam FROM leerlingen
@@ -144,7 +142,9 @@ SELECT voornaam FROM leerlingen
 WHERE (klas = '4V' OR woonplaats = 'Bunnik') AND voornaam = 'Ravi';
 ```
 
-**c.** Wat doen de haakjes? Welke regel volgt hieruit?
+**b.** Wat doen de haakjes? Welke regel volgt hieruit?
+
+**c.** Pas de eerste zoekopdracht van a aan zodat hij de voornamen geeft van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
 
 **d.** Schrijf met haakjes een zoekopdracht voor: alle kolommen van de onvoldoendes (onder 5.5) voor Wiskunde (vak_id 1) of Informatica (vak_id 3). Hoeveel rijen geeft hij?
 
@@ -165,7 +165,7 @@ cijfers = lees_tabel("cijfers")
 
 **b.** Schrijf een lus die van alle cijfers onder 5.5 het cijfer_id en het cijfer print. Vergelijk met 2a.
 
-**c.** (vwo) Schrijf de tweede zoekopdracht van 5b (met haakjes) als lus in Python, met `and`, `or` en haakjes.
+**c.** (vwo) Schrijf de tweede zoekopdracht van 5a (met haakjes) als lus in Python, met `and`, `or` en haakjes.
 
 **d.** (vwo) Vul de tabel in.
 

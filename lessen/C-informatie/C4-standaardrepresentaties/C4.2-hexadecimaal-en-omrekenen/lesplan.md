@@ -41,7 +41,7 @@ Kleuren zijn hier alleen een context om hex te oefenen. Hoe een scherm kleuren m
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 4 minuten, en de klas zegt de drie vragen mee.
 
-> **Loopt de les uit?** Typ op slide 15 alleen #FF8000. Laat bij het zelfstandig werken alleen opdracht 3a en 3c maken; opdracht 4 wordt huiswerk. Sla moment 4 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Typ op slide 15 alleen #FF8000. Laat bij het zelfstandig werken alleen opdracht 3a en 3c maken; opdracht 4 wordt huiswerk. Sla moment 6 en 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -73,7 +73,7 @@ Vraag daarna mondeling: "Hoeveel groepjes van vier bits bestaan er?" (16) en "Wa
 
 Helpende vragen: "Waarom vier bits?" en "Wat gaat er mis bij 11511352?"
 
-**Slide 15, 4 minuten.** Vraag eerst: "Wat is #FFFFFF?" Typ het: alles op 255. Daarna #000000 (zwart) en #F2B705 (zonnebloem: 242, 183, 5). Zeg: "De 24 bits van het begin van de les zijn de kleurcode 1F1D52: de kleur van deze slides." Vraag: "Waarom is een kleurcode altijd zes tekens lang?"
+**Slide 15, 4 minuten.** Vraag eerst: "Wat is #FFFFFF?" Typ het: alles op 255. Daarna #000000 (zwart) en #F2B705 (zonnebloem: 242, 183, 5). Zeg: "De 24 bits van het begin van de les zijn de kleurcode 1F1D52: de kleur van deze slides." Vraag: "Waarom is een kleurcode altijd zes tekens lang?" Sluit af met moment 5 op het wisbordje: "Is `#3C7A0` een geldige kleurcode, ja of nee?" (Nee: een kleurcode heeft altijd zes tekens, twee per byte.)
 
 ## Voordoen (hardop denken)
 
@@ -85,7 +85,7 @@ Helpende vragen: "Waarom vier bits?" en "Wat gaat er mis bij 11511352?"
 | 2 | "1011: open zijn 8, 2 en 1. Dat is 11. Het teken is B." |
 | 3 | "1100: open zijn 8 en 4. Dat is 12, het teken C. Dus BC." |
 
-Vanaf klik 3 zegt de klas de drie vragen mee.
+Vanaf klik 3 zegt de klas de drie vragen mee. Sluit af met moment 2 op het wisbordje: "Is `BC` een ander getal dan `10111100`, ja of nee?" (Nee: hetzelfde getal, korter geschreven.)
 
 **Slide 12, 3 minuten.** 3F naar decimaal. Vraag eerst: "Is 3F groter of kleiner dan 3 plus F?"
 
@@ -114,28 +114,32 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Hoeveel is het teken E waard? | B (14) | 1 en 2 | Terug naar slide 8; tel vanaf tien hardop A tot F |
-| 2 | 11 | Welke bits horen bij 3F? | A (00111111) | 1 | Zet A5 samen om naar bits |
-| 3 | 14 | Zet A5 om naar decimaal | B (165) | 2 | Slide 12 nog eens met A5 |
-| 4 | 16 | Zet 90 om naar hex (opdracht 2b) | 5A | 2 | Schrijf `90 // 16` en `90 % 16` samen uit |
-| 5 | 16 | Hoeveel groen zit er in #3C7A00? (opdracht 2c) | 122 | 3 | Wijs het middelste paar aan, reken 7A uit |
+| 2 | 10 | Is `BC` een ander getal dan `10111100`, ja of nee? | Nee | 1 | Zet 188, `10111100` en `BC` naast elkaar op het bord |
+| 3 | 11 | Welke bits horen bij 3F? | A (00111111) | 1 | Zet A5 samen om naar bits |
+| 4 | 14 | Zet A5 om naar decimaal | B (165) | 2 | Slide 12 nog eens met A5 |
+| 5 | 15 | Is `#3C7A0` een geldige kleurcode, ja of nee? | Nee | 3 | Tel de tekens per kleur: rood, groen, blauw zijn elk twee tekens |
+| 6 | 16 | Zet 90 om naar hex (opdracht 2b) | 5A | 2 | Schrijf `90 // 16` en `90 % 16` samen uit |
+| 7 | 16 | Hoeveel groen zit er in #3C7A00? (opdracht 2c) | 122 | 3 | Wijs het middelste paar aan, reken 7A uit |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, A (5): de leerling begint bij A = 1. C (13) of D (15): een letter verschoven.
-- Moment 2, B: de groepjes omgedraaid. C: 3 als 0001 geschreven. D: F gelezen als 1.
-- Moment 3, A (105): de leerling zet 10 en 5 achter elkaar; links telt 16 keer, niet 10. C (15): A en 5 opgeteld. D (255): de leerling denkt dat een letter altijd FF is.
-- Moment 4, A5: omgedraaid. "5 10": 10 niet omgezet naar één teken.
-- Moment 5, 3C of 60: het rode deel. 7: alleen het eerste teken.
+- Moment 2, ja: de leerling denkt dat hex een ander soort getal is. Vraag: "Welk decimaal getal zijn ze allebei?"
+- Moment 3, B: de groepjes omgedraaid. C: 3 als 0001 geschreven. D: F gelezen als 1.
+- Moment 4, A (105): de leerling zet 10 en 5 achter elkaar; links telt 16 keer, niet 10. C (15): A en 5 opgeteld. D (255): de leerling denkt dat een letter altijd FF is.
+- Moment 5, ja: de leerling laat een nul vooraan weg. Vraag: "Hoeveel hextekens heeft één byte?"
+- Moment 6, A5: omgedraaid. "5 10": 10 niet omgezet naar één teken.
+- Moment 7, 3C of 60: het rode deel. 7: alleen het eerste teken.
 
 **Slide 16, 5 minuten: werkblad opdracht 2.**
 
 - Doe 2a voor op het bord: B3. De klas zegt mee.
-- Tweetallen doen 2b. Daarna moment 4, en klik 1.
-- De klas doet 2c alleen. Daarna moment 5, en klik 2.
+- Tweetallen doen 2b. Vraag wie vastloopt: "Hoe vaak past 16 in 90, en wat blijft er over?" Daarna moment 6, en klik 1.
+- De klas doet 2c alleen. Daarna moment 7, en klik 2.
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Begin pas als moment 4 en 5 goed gingen. De eerste twee minuten werkt iedereen alleen; loop eerst langs wie bij de wisbordjes twijfelde.
+**Slide 17, 8 minuten.** Begin pas als moment 6 en 7 goed gingen. De eerste twee minuten werkt iedereen alleen; loop eerst langs wie bij de wisbordjes twijfelde.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -177,16 +181,16 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Hex is een ander soort getal | "Is 1F hetzelfde als 31?" | Slide 6: dezelfde waarde, korter geschreven | Net als 1101 en 13 | hypothese |
-| De plek links telt tien keer | Moment 3, A | Slide 12: eerst voorspellen | Eén plek heeft zestien mogelijkheden | hypothese |
+| Hex is een ander soort getal | Moment 2, ja | Slide 6: dezelfde waarde, korter geschreven | Net als 1101 en 13 | hypothese |
+| De plek links telt tien keer | Moment 4, A | Slide 12: eerst voorspellen | Eén plek heeft zestien mogelijkheden | hypothese |
 | A is 1, B is 2 | Moment 1, A | Slide 8: eerst 0 tot en met 9 tellen | A is 10, want de cijfers zijn op | hypothese |
-| De volgorde van de tekens doet er niet toe | Moment 2, B | Het eerste teken is de eerste vier bits | Links blijft links | hypothese |
+| De volgorde van de tekens doet er niet toe | Moment 3, B | Het eerste teken is de eerste vier bits | Links blijft links | hypothese |
 | Hex is korter omdat het getal kleiner is | "Het getal wordt kleiner" | Zeg: de schrijfwijze is korter | Het getal blijft gelijk | hypothese |
-| De nul in 0F mag weg | F voor 0F | Een byte is altijd twee tekens | Een byte is altijd acht bits, twee tekens | hypothese |
+| De nul in 0F mag weg | Moment 5, ja; F voor 0F | Een byte is altijd twee tekens | Een byte is altijd acht bits, twee tekens | hypothese |
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 15 is interactief: je typt een kleurcode. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Python (bijvoorbeeld Thonny) voor opdracht 5, thuis.

@@ -73,7 +73,7 @@ Ruilt een leerling eerst het andere kruisende paar, dan komt er een andere tusse
 
 ## Opdracht 7
 
-**a.** Het programma print `gulzig: ACBFIHDGE 28.3`, `beste:  ACGEBFIHD 21.8` en `de gulzige route is 30 procent langer`. Dat klopt met de les.
+**a.** Verwacht uit de les: 28,3, 21,8 en 30 procent. Het programma print `gulzig: ACBFIHDGE 28.3`, `beste:  ACGEBFIHD 21.8` en `de gulzige route is 30 procent langer`. Dat klopt met de les.
 
 **b.** Bijvoorbeeld:
 

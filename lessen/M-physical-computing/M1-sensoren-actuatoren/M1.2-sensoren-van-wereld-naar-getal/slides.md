@@ -98,7 +98,7 @@ clicks: 3
 DOELEN (0:12 tot 0:13). Ik noem ze na de ontdekking.
 Waarom dit ertoe doet: een computer begrijpt alleen getallen. Elke sensor, van een thermostaat tot een telefoon, geeft er één. Wat je ermee doet, bepaal jij met een drempel en een omrekening.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria; ik kom er bij het exit-ticket op terug.
-Doel 1 wordt gecontroleerd bij controle 2, doel 2 bij controle 1 en 4, doel 3 bij controle 3 en 4. Alle drie zijn ook in het exit-ticket.
+Doel 1 wordt gecontroleerd bij controle 3 en 4, doel 2 bij controle 1, 2 en 6, doel 3 bij controle 5 en 6. Alle drie zijn ook in het exit-ticket.
 -->
 
 ---
@@ -150,6 +150,7 @@ Wie A kiest, leest < als "kleiner dan of gelijk aan". Ik schrijf op het bord: < 
 Wie B kiest, denkt dat de lamp zelf iets beslist. Het besluit staat in het programma.
 Wie C kiest, ziet geen fout: elk getal mag in een vergelijking. De uitkomst is waar of onwaar, en hier onwaar.
 Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld met 99 en 101 op het bord.
+CONTROLE 2 (mondeling op wisbordjes, doel 2): "De sensor geeft 80 en je hebt de grens op 100 gezet. Is 80 de drempel, ja of nee?" Goed: nee. Wie ja schrijft, haalt meetwaarde en drempel door elkaar: 80 is wat de sensor meet, 100 is de drempel die jij kiest.
 -->
 
 ---
@@ -191,10 +192,11 @@ clicks: 1
 <Keuze :opties="['0', '1', '512', 'Alle drie kunnen']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:22 tot 0:23). Doel 1.
+CONTROLE 3 (0:22 tot 0:23). Doel 1.
 Goed: C. Digitaal is 0 of 1. 512 hoort bij read_analog().
 Wie D kiest, ziet het verschil tussen digitaal en analoog nog niet. Dan ga ik terug naar slide 9, klik 2 en 4.
 Wie A of B kiest, heeft de vraag omgedraaid gelezen ("welk kan wel"). Ik lees de vraag dan hardop voor.
+CONTROLE 4 (mondeling op wisbordjes, doel 1): "Is knop A een analoge sensor, ja of nee?" Goed: nee. Een knop heeft maar twee waarden (digitaal); een analoge sensor geeft een heel bereik.
 -->
 
 ---
@@ -252,7 +254,7 @@ clicks: 1
 <Keuze :opties="['25%', '10%', '50%', '256%']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
+CONTROLE 5 (0:28 tot 0:30). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. 256 is een kwart van 1024 (net iets meer dan een kwart van 1023, zo'n 25,02 procent). round(256 * 100 / 1023) = 25.
 Wie B kiest, deelt door 10 (zoals "van 1023 naar 100"). Wie C kiest, ziet 256 als de helft van 512 en vergeet dat de schaal tot 1023 loopt: 256 is een kwart van de schaal.
 Wie D kiest, schrijft de waarde over zonder om te rekenen.
@@ -288,9 +290,9 @@ Schrijf op je wisbordje wat jouw sensor in het donker geeft.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:36). Ik doe: ik laat zien waar print(licht) staat en open de uitvoer (micro:bit: seriële console in de editor; simulatie: gewoon in de uitvoer). Bron: Micro:bit Educational Foundation, Python Editor user guide.
-Wij doen: één tweetal laat zijn getal zien met en zonder hand.
-Jij doet: iedereen meet en schrijft op het wisbordje: het getal met de hand erop. Op mijn teken houden ze het bordje omhoog. In de simulatie speelt de dag uit opdracht 1 af: dan schrijft iedereen het laagste getal uit de uitvoer op (2).
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:36). Ik doe: ik laat zien waar print(licht) staat en open de uitvoer (micro:bit: seriële console in de editor; simulatie: gewoon in de uitvoer). Bron: Micro:bit Educational Foundation, Python Editor user guide.
+Wij doen: één tweetal laat zijn getal zien met en zonder hand. Samen kiezen we een drempel ertussen; ik vraag: "Welk getal ligt ertussen, en wanneer wil je dat de lamp aangaat?"
+Jij doet: iedereen meet, past DREMPEL aan, test opnieuw en schrijft op het wisbordje: het getal met de hand erop. Op mijn teken houden ze het bordje omhoog. In de simulatie speelt de dag uit opdracht 1 af: dan schrijft iedereen het laagste getal uit de uitvoer op (2).
 Goed: een getal dicht bij 0 (in de simulatie: het getal dat de uitvoer geeft). Wie een getal boven de 150 heeft, houdt de hand niet voor de lampjes of de sensor werkt niet. Daarna kiezen ze een drempel en lopen we langs hun keuze.
 Ik ga pas verder als ongeveer 80% een bruikbaar getal heeft.
 -->
@@ -313,10 +315,10 @@ Klaar? Begin aan opdracht 6 of 7. Ik kijk mee.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
 Tijdsindeling: opdracht 2 (de dag met een drempel, papier) 3 minuten; opdracht 3 (digitaal of analoog) 1 minuut; opdracht 4 (omrekenen) 3 minuten; opdracht 5 (lamp_aan en het randgeval) 3 minuten. Opdracht 6 (havo, graden) en 7 (vwo, stapgrootte) zijn huiswerk.
 Ik zeg: opdracht 2 tot en met 5, alleen; de eerste twee minuten zonder hulp; vast, eerst je buur, dan ik; wat niet af is doe je thuis; klaar, dan begin je aan 6 of 7.
-Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2b.
+Wie bij controle 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2b.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 

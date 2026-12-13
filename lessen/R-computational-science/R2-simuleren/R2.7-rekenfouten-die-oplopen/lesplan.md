@@ -170,7 +170,7 @@ Deze les is alleen voor vwo; havo slaat hem over.
 
 ## Materiaal
 
-- Het deck (`slides.md`), het [werkblad](werkblad.md) (één per leerling) en de [antwoorden](antwoorden.md). De onderdelen `FoutSpoor` (slide 4 en 12) en `TijdLus` (slide 10) staan in `components/`.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De onderdelen `FoutSpoor` (slide 4 en 12) en `TijdLus` (slide 10) staan in `components/`.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer, bijvoorbeeld Thonny. De getallen zijn nagerekend met Python 3.15. Alleen `sum([0.1] * 10)` in opdracht 5a verschilt per versie: 1.0 vanaf 3.12, 0.9999999999999999 daarvoor. De lussen geven op elke versie hetzelfde.
 - De getallen op slide 4, 10 en 12 rekent JavaScript met dezelfde kommagetallen als Python; ze zijn naast Python gelegd en gelijk.

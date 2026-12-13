@@ -108,7 +108,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:13 tot 0:14). De doelen komen bewust na de puzzel: het woord "toestand" zegt nu iets. Per doel een werkwoord en hoe je het laat zien.
+DOELEN (0:13 tot 0:14). De doelen komen na de puzzel: het woord "toestand" zegt nu iets. Per doel een werkwoord en hoe je het laat zien.
 Waarom dit ertoe doet: informatica gaat niet over apparaten. Het gaat over een probleem zo precies beschrijven dat een machine die alleen stappen volgt het kan oplossen.
 -->
 
@@ -137,10 +137,11 @@ Schrijf op je wisbordje: de boer is alleen teruggevaren.
 </style>
 
 <!--
-UITLEG stap 1 en CONTROLE 1 (0:14 tot 0:16). Eén nieuw idee: de toestand. Vier letters en een streep, meer is er niet nodig.
+UITLEG stap 1 en CONTROLE 1 en 1b (0:14 tot 0:16). Eén nieuw idee: de toestand. Vier letters en een streep, meer is er niet nodig.
 B is de boer, W de wolf, G de geit, K de kool. De streep is de rivier. De boot hoef ik niet te tekenen: die is waar de boer is.
 "Alles wat voor de puzzel telt, staat hierin. De kleur van de boot niet, het weer niet."
 Klik: iedereen schrijft de toestand na "de boer vaart alleen terug" op het wisbordje. Goed: BWK | G. Wie WK | BG schrijft, heeft de overtocht niet uitgevoerd. De volgorde van de letters maakt niet uit, ik houd B, W, G, K aan.
+CONTROLE 1b (wisbordje): "Hoort de kleur van de boot bij de toestand? Ja of nee." Goed: nee. Alleen wat voor de regels telt, staat in de toestand.
 Staat er links niemand, dan schrijf ik een streepje: - | BWGK.
 -->
 
@@ -184,10 +185,11 @@ clicks: 1
 <Keuze :opties="['Boer alleen', 'Boer met wolf', 'Boer met geit', 'Alle drie veilig']" :goed="0" />
 
 <!--
-CONTROLE 3 (0:23 tot 0:25). De boer staat rechts met de wolf en de geit. Wisbordjes.
+CONTROLE 3 en 3b (0:23 tot 0:25). De boer staat rechts met de wolf en de geit. Wisbordjes.
 A: vaart hij alleen, dan blijven wolf en geit samen achter (BK | WG).
 B is veilig, maar brengt je terug naar BWK | G. C is veilig en nieuw: BGK | W.
 Wie D kiest, kijkt alleen naar de kant waar de boer aankomt. Zeg: "Kijk naar de kant waar de boer wegging."
+CONTROLE 3b (wisbordje): "De boer staat links. Is 'alleen de wolf naar rechts' een overtocht? Ja of nee." Goed: nee, alleen de boer kan varen.
 Minder dan 80% goed: de drie overtochten op het bord uitschrijven voor we naar het werkblad gaan.
 -->
 
@@ -227,6 +229,7 @@ Voor de eerste klik, CONTROLE 5 op het wisbordje: "Kan het in minder dan 7 overt
 Klik 1 en 2: de twee routes van 7. Klik 3: korter kan niet, want elke route gaat over minstens 7 lijnen.
 "Dit is het antwoord op de vraag van net. We hebben niet harder gezocht, we hebben het probleem anders getekend."
 Wie ja zegt: laat hem een kortere route aanwijzen op de kaart. Die is er niet.
+CONTROLE 5b (wisbordje): "Is een tekening van de rivier met de boot een kaart van de puzzel? Ja of nee." Goed: nee, een kaart toont alle veilige toestanden en overtochten.
 Ik zeg waarop de klas let: het aantal lijnen van elke route. Een leerling verklaart waarom korter dan 7 niet kan.
 -->
 

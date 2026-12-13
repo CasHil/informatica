@@ -137,7 +137,7 @@ clicks: 3
 <!--
 DOELEN (0:14 tot 0:15). Ik laat dit pas na de ontdekking zien, zodat het spel niets verklapt.
 Waarom dit ertoe doet: in dit keuzethema bouw je zelf iets met AI. Dan moet je weten wat het wel en niet kan, en wat je er eigenlijk mee bedoelt.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria. Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en in het exit-ticket.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien. Dat zijn de criteria. Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2, doel 3 bij controle 3 en 4 en in het exit-ticket.
 -->
 
 ---
@@ -153,6 +153,7 @@ UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: de test voor intelligent gedrag.
 Voor elke klik zegt de klas wat ze verwacht. Dan klik ik. Ik zeg waarop de klas let: is de situatie echt nieuw? Een leerling legt uit waarom het schaakprogramma wel en de rekenmachine niet met iets nieuws omgaat.
 Bij de rekenmachine, deur en thermostaat is er niets nieuws: één regel dekt alle gevallen. Bij het schaakprogramma is de stand echt nieuw, en toch kiest het een goede zet.
 Ik zeg erbij: het schaakprogramma zoekt vooruit met een slimme regel die een mens schreef. Intelligent gedrag betekent dus niet automatisch dat het systeem leert. Hoe het werkt is een andere vraag. Daarover gaat stap 2.
+Nieuw voorbeeld voor de klas: "Een kassa scant een nieuwe streepjescode. Is de situatie nieuw?" (Nee, één regel zoekt de prijs op in een lijst.)
 -->
 
 ---
@@ -197,7 +198,7 @@ Een systeem dat ook bij iets nieuws gedrag laat zien dat wij bij mensen intellig
 UITLEG stap 2 (0:20 tot 0:23). Eén nieuw idee: twee soorten systemen. Links het programma van het begin (groet en P), rechts de naam voor het andere: kunstmatige intelligentie, afgekort AI.
 Eerst links. Ik vraag: "Wat is een voorbeeld uit het begin van de les?" Dan klik ik voor rechts.
 Let op de omschrijving: AI wordt omschreven door het gedrag, niet door de techniek. Zo hoort P er niet bij: P laat dat gedrag niet zien. Het schaakprogramma van slide 9 wel: geen regel per stand, wel een algemene manier van vooruitzoeken.
-Dat doe ik bewust nog niet: hoe AI het doet (leren van voorbeelden, volgende les en I2.1).
+Ik behandel nu nog niet hoe AI het doet (leren van voorbeelden, volgende les en I2.1).
 -->
 
 ---
@@ -261,6 +262,7 @@ Er is geen vooraf geschreven regel voor elk geval. Het systeem gaat om met onzek
 UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: cognitive computing is de naam van dit thema. Het gaat om AI-systemen die waarnemen, leren van data en redeneren en anders werken dan programma's met vaste regels.
 Waarnemen, leren en redeneren werk ik hier nog niet uit: dat is de volgende les. Ik zeg dat: "Volgende week ontleden we die drie."
 Een voorbeeld dat de klas kent: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft.
+CONTROLE 3 (wisbordje), nieuw voorbeeld: "Een app zet gesproken zinnen om in tekst door te leren van duizenden opnames. Is dat cognitive computing, ja of nee?" (Antwoord: ja, het neemt waar en leert van data. Wie nee schrijft, denkt alleen aan robots of medische foto's.)
 Het examenprogramma definieert cognitive computing niet: I1 vraagt naar de processen voor intelligent gedrag en I2 naar de kenmerken en het verschil met traditionele digitale artefacten. In de praktijk lopen "cognitive computing" en "AI" door elkaar; dat zeg ik er eerlijk bij. Bron: Examenprogramma informatica havo/vwo (vanaf 2019), examenblad.nl; keuzethemas.nl/keuzemodule/cognitive-computing.
 -->
 
@@ -273,7 +275,7 @@ clicks: 1
 <Keuze :opties="['Een snelle computer', 'Een programma dat alleen rekent', 'Een rekenmachine met geheugen', 'Een systeem dat waarneemt, leert van data en redeneert']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:30 tot 0:32). Doel 3. Iedereen antwoordt op het wisbordje. Antwoord: D.
+CONTROLE 4 (0:30 tot 0:32). Doel 3. Iedereen antwoordt op het wisbordje. Antwoord: D.
 Wie A kiest, verwart snelheid met intelligentie. Wie B of C kiest, kijkt naar een traditioneel programma.
 Heeft minder dan 80% het goed, dan laat ik slide 14 nog één keer zien, met de drie werkwoorden hardop.
 -->
@@ -294,8 +296,8 @@ Systeem 3, alleen: vaste regels of AI? Schrijf V of A op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING (0:32 tot 0:37). Opdracht 1 heeft vier systemen en gebruikt de drie vragen uit de les.
-Systeem 1 (verkeerslicht op een timer) doe ik voor op het bord. Systeem 2 (stemassistent die nieuwe zinnen verstaat) doen we samen in tweetallen. Systeem 3 (een webwinkel met een lijstje dat een medewerker schreef: wie een tent koopt, ziet een slaapzak) doet iedereen alleen.
-Dan klik ik. Iedereen schrijft V (vaste regels) of A (AI) op het wisbordje. CONTROLE 4 (0:36): wie dit kan, mag door naar zelfstandig werken.
+Systeem 1 (verkeerslicht op een timer) doe ik voor op het bord. Systeem 2 (stemassistent die nieuwe zinnen verstaat) doen we samen op wisbordjes; ik help met een vraag ("Wat is hier nieuw?"), niet met het antwoord. Systeem 3 (een webwinkel met een lijstje dat een medewerker schreef: wie een tent koopt, ziet een slaapzak) doet iedereen alleen.
+Dan klik ik. Iedereen schrijft V (vaste regels) of A (AI) op het wisbordje. CONTROLE 5 (0:36): wie dit kan, mag door naar zelfstandig werken.
 Antwoord systeem 3: V. Ik zeg erbij: als het systeem zelf patronen zocht in wat klanten kochten, dan past het ook bij een nieuwe klant, en dan was het wel AI.
 Heeft minder dan 80% het goed, dan doe ik systeem 4 van opdracht 1 klassikaal voordat ik de klas loslaat.
 -->
@@ -318,9 +320,9 @@ Klaar? Opdracht 5. Ik kijk mee.
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 1 tot 4 goed gingen.
+ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 1 tot 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
-Wie bij controle 1 tot 4 onder de 80% zat, werkt eerst met mij aan opdracht 2a en b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Wie bij controle 1 tot 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a en b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Alles is op papier te doen. Opdracht 5 (computer) is huiswerk of extra. Havo: opdracht 2 (5 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (4 min), 4c en 4d zijn huiswerk.
 -->
 
