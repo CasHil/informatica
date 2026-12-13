@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Een werkweek van Noor in een supermarkt (verzonnen), als taken met uren. Klik 0: de week.
+ * Een werkweek van Noor in een supermarkt, als taken met uren. Klik 0: de week.
  * Klik 1: de zelfscankassa neemt 10 van de 12 uur scannen over. Klik 2: het deel van de week.
  * Het beeld hangt alleen af van het kliknummer. Zet `clicks: 2` op de slide.
  */

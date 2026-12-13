@@ -13,11 +13,11 @@
         "uitleg": "Werk dat een machine of programma overneemt van een mens."
       }
     ],
-    "intro": "Als een programma werk overneemt, verdwijnt dan een hele baan? Een baan is meestal een bundel taken, en een programma neemt vaak maar een deel ervan over. Noor werkt in een supermarkt (verzonnen). Je ziet haar taken met het aantal uren per week. Ga met **Volgende** en kijk wat er gebeurt als een zelfscankassa een taak overneemt.",
+    "intro": "Een baan bestaat uit taken: Noor werkt 36 uur per week in een supermarkt. Klik op **Start** en daarna op **Volgende**: een zelfscankassa neemt een taak over. Kijk hoeveel van haar week overblijft.",
     "stappen": 2,
     "onderschriften": [
       "Noors werkweek bestaat uit zes taken, samen 36 uur. De balken laten zien hoeveel uur elke taak kost. Producten scannen is de grootste taak: 12 uur.",
-      "Een zelfscankassa neemt 10 van de 12 uur scannen over. Het gele blok is kleiner geworden, nog 2 uur. De andere taken blijven hetzelfde.",
+      "Een zelfscankassa neemt 10 van de 12 uur scannen over. Het gele blok is kleiner geworden: nog 2 uur. De andere taken blijven hetzelfde.",
       "Samen: 10 van de 36 uur is ongeveer 28% van Noors week. De andere 26 uur blijven over, ruim 70%. Haar baan wordt kleiner maar verdwijnt niet."
     ],
     "opdrachten": [
@@ -42,30 +42,30 @@
     "titel": "Banen in gevaar tellen",
     "begrippen": [
       {
-        "term": "Grens",
-        "uitleg": "Het percentage vanaf wanneer je een beroep \"in gevaar\" noemt. Bij grens 30% telt een beroep mee als een programma minstens 30% van de uren kan overnemen."
+        "term": "Drempel",
+        "uitleg": "Het percentage vanaf wanneer je een beroep \"in gevaar\" noemt. Bij drempel 30% telt een beroep mee als een programma minstens 30% van de uren kan overnemen."
       },
       {
         "term": "Gemiddelde",
         "uitleg": "Alle waarden bij elkaar opgeteld, gedeeld door het aantal waarden."
       }
     ],
-    "intro": "Kranten melden soms dat een deel van de banen in gevaar is door computers. Maar wat telt als \"in gevaar\"? Dat hangt af van hoe je telt. Hier zie je acht beroepen (verzonnen) met per beroep het deel van de uren dat een programma kan overnemen. Met **Volgende** kies je steeds een andere grens voor \"in gevaar\" en tel je de gele balken.",
+    "intro": "Hoeveel banen zijn \"in gevaar\" door computers? Dat hangt af van hoe je telt. Klik op **Start** en daarna op **Volgende**: je kiest steeds een andere drempel en telt de gele balken van acht beroepen.",
     "stappen": 4,
     "onderschriften": [
-      "Acht beroepen met het deel van de uren dat een programma kan overnemen. De vraag is: hoeveel van de acht zijn in gevaar? Dat hangt af van de grens die je kiest.",
-      "Grens 30%: een beroep telt mee (geel) als minstens 30% van de uren overneembaar is. Dat zijn 4 van de 8 beroepen, dus 50%.",
-      "Grens 50%: alleen kassamedewerker, magazijnmedewerker en administratief medewerker. Dat zijn 3 van de 8, dus 37,5%.",
-      "Grens 70%: alleen de kassamedewerker blijft over. Dat is 1 van de 8, dus 12,5%.",
+      "Acht beroepen met het deel van de uren dat een programma kan overnemen. Hoeveel van de acht zijn in gevaar? Dat hangt af van de drempel die je kiest.",
+      "Drempel 30%: een beroep telt mee (geel) als minstens 30% van de uren overneembaar is. Dat zijn 4 van de 8 beroepen, dus 50%.",
+      "Drempel 50%: alleen kassamedewerker, magazijnmedewerker en administratief medewerker. Dat zijn 3 van de 8, dus 37,5%.",
+      "Drempel 70%: alleen de kassamedewerker blijft over. Dat is 1 van de 8, dus 12,5%.",
       "Nu tel je niet beroepen maar uren: gemiddeld kan 34% van alle uren worden overgenomen (33,75%). Weer een ander antwoord op dezelfde vraag."
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar stap 1, met grens 30%. Hoeveel van de acht beroepen zijn in gevaar?",
+        "vraag": "Kijk naar stap 1, met drempel 30%. Hoeveel van de acht beroepen zijn in gevaar?",
         "antwoord": "Vier: kassamedewerker, magazijnmedewerker, administratief medewerker en bezorger. Dat is de helft."
       },
       {
-        "vraag": "Verhoog de grens naar 50% (stap 2) en 70% (stap 3). Hoeveel beroepen blijven dan over?",
+        "vraag": "Verhoog de drempel naar 50% (stap 2) en 70% (stap 3). Hoeveel beroepen blijven er over?",
         "antwoord": "Bij 50% drie van de acht, bij 70% één van de acht (de kassamedewerker)."
       },
       {
@@ -73,8 +73,8 @@
         "antwoord": "Gemiddeld kan 34% van de uren worden overgenomen (33,75% om precies te zijn). Dat is weer een ander antwoord op dezelfde vraag."
       },
       {
-        "vraag": "Dezelfde gegevens geven dus een andere uitkomst, afhankelijk van hoe je telt. Wat moet je dus altijd erbij vragen als je een cijfer over \"banen in gevaar\" leest?",
-        "antwoord": "Hoe er geteld is: welke grens, en of het gaat om beroepen of om uren."
+        "vraag": "Dezelfde gegevens geven een andere uitkomst, afhankelijk van hoe je telt. Wat vraag je dus altijd bij een cijfer over \"banen in gevaar\"?",
+        "antwoord": "Hoe er geteld is: welke drempel, en of het gaat om beroepen of om uren."
       }
     ],
     "kern": "Dezelfde gegevens geven verschillende percentages als je anders telt. Vraag bij een cijfer altijd hoe het geteld is."
