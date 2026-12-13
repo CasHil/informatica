@@ -56,7 +56,7 @@ clicks: 8
 
 <Feed doel="tijd" />
 
-<p class="les-bijschrift">Verzonnen model. Aanname: berichten met ophef houden iedereen langer vast.</p>
+<p class="les-bijschrift">Een eenvoudig model. Aanname: berichten met ophef houden iedereen langer vast.</p>
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde van tien berichten.
@@ -171,7 +171,7 @@ clicks: 4
 
 # Hoeveel is tien minuten langer kijken waard?
 
-Verzonnen getallen: elke 30 seconden een advertentie, 0,2 cent per advertentie.
+Voorbeeldgetallen: elke 30 seconden een advertentie, 0,2 cent per advertentie.
 
 <Voorspel :breed="280" :rijen="[
   { code: '60 : 0,5', uit: '120', bij: 'advertenties per uur' },

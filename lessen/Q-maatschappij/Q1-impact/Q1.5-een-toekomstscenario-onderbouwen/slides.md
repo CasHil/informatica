@@ -44,7 +44,7 @@ layout: statement
 Een leerhulp-app. Hoeveel van de 1000 scholen gebruiken hem?
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Verzonnen cijfers: aantal scholen (van 1000 in de regio) dat de app gebruikt, 2021 tot en met 2026: 6, 12, 25, 48, 90, 160.
+ONTDEKKEN (0:03 tot 0:05). Voorbeeldcijfers: aantal scholen (van 1000 in de regio) dat de app gebruikt, 2021 tot en met 2026: 6, 12, 25, 48, 90, 160.
 Ik zet ze op het bord. Iedereen krijgt een blaadje en schrijft eerst een getal voor 2036 (een gok). Daarna tekent iedereen een lijn vanaf 2026. Dat duurt twee minuten en ze werken alleen. Ik zeg nog niets over methoden.
 Ik loop rond en kijk: zijn er lijnen die rechtdoor gaan, omhoog buigen of vlak worden?
 -->

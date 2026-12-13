@@ -118,7 +118,7 @@ clicks: 7
 <!--
 ONTDEKKEN (0:10 tot 0:13). Elke klik is één denkstap; de klas zegt eerst wat de volgende letter is. Eerst laat ik de klas voorspellen, dan klik ik.
 Klik 1: telling. Klik 2: W is de vaakste letter, dus E. Klik 3: A wordt N. Klik 4: XX is AA (NAAR, GAAN). Klik 5: ZWO staat twee keer, E in het midden: HET. Klik 6: KW en KXA: DE en DAN. Klik 7: de rest.
-Het hele briefje: WE ZIJN MORGEN OM HALF NEGEN BIJ DE FIETSENSTALLING DAN GAAN WE SAMEN NAAR HET MUSEUM NEEM JE PASJE MEE EN VERTEL HET NIET AAN DE ANDEREN. Verzonnen berichtje, geen echte afspraak.
+Het hele briefje: WE ZIJN MORGEN OM HALF NEGEN BIJ DE FIETSENSTALLING DAN GAAN WE SAMEN NAAR HET MUSEUM NEEM JE PASJE MEE EN VERTEL HET NIET AAN DE ANDEREN.
 De klas let op welke letter de telling verraadt; een leerling verklaart waarom W een E is.
 Ik benadruk dat we niets slims deden: 4 · 10^26 sleutels, en we hebben er geen één geprobeerd.
 Ik vraag: "Wat heb ik gebruikt als sleutel?" Niets. Alleen een telling.

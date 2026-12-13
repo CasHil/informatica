@@ -38,7 +38,7 @@ const menu = ['Home', 'Plekken', 'Kaart', 'Uren', 'Regels', 'Help', 'Over', 'Mai
         <b class="pf-e">{{ r.ernst }}</b>
       </div>
       <p class="pf-les" :class="{ 'is-aan': klik >= 4 }">De regel stond vooraf niet op papier. Daarom kon niemand zien wie gelijk had.</p>
-      <p class="pf-bijschrift" :class="{ 'is-aan': klik >= 1 }">Verzonnen test, vier testers. Het cijfer is de ernst (1 tot 4).</p>
+      <p class="pf-bijschrift" :class="{ 'is-aan': klik >= 1 }">Test met vier testers. Het cijfer is de ernst (1 tot 4).</p>
     </div>
   </div>
 </template>
