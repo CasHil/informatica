@@ -4,13 +4,11 @@ Naam: ............................................  Klas: ..............
 
 We gebruiken de schooldatabase (`schooldb.sql`) uit C5.1 tot en met C5.3. De drie tabellen staan onderaan dit werkblad, bij "Tabellen".
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Schrijf een cijfer met een komma op papier (6,5). In SQL typ je een punt (6.5).
 
-## Opdracht 1: zoek de partners (samen, 5 minuten)
+## Opdracht 1: zoek de partners
 
-Dit zijn de onvoldoendes (cijfers onder 5,5), uit de tabel `cijfers`:
+Dit zijn de onvoldoendes (cijfers onder 5,5) uit de tabel `cijfers`:
 
 | cijfer_id | leerling_id | vak_id | cijfer | voornaam | naam van het vak |
 | --- | --- | --- | --- | --- | --- |
@@ -19,17 +17,17 @@ Dit zijn de onvoldoendes (cijfers onder 5,5), uit de tabel `cijfers`:
 | 17 | 7 | 2 | 4,0 | | |
 | 24 | 7 | 3 | 5,0 | | |
 
-**a.** (traceren) Vul de laatste twee kolommen in. Gebruik de tabellen `leerlingen` en `vakken` onderaan.
+**a.** Vul de laatste twee kolommen in. Gebruik de tabellen `leerlingen` en `vakken` onderaan.
 
-**b.** (uitleggen) Ravi staat twee keer in je antwoord. Waarom is dat goed?
+**b.** Ravi staat twee keer in je antwoord. Leg uit waarom dat goed is.
 
-**c.** (uitleggen) Schrijf in één zin op hoe je de voornaam van het eerste cijfer vond.
+**c.** Schrijf in één zin op hoe je de voornaam bij het eerste cijfer vond.
 
-## Opdracht 2: samen een query schrijven (begeleid)
+## Opdracht 2: een query schrijven met JOIN
 
-Eén vraag per onderdeel. Het patroon is steeds hetzelfde: `FROM` met de tabel waar je start, dan per extra tabel een `JOIN ... ON`.
+Het patroon is steeds hetzelfde: `FROM` met de tabel waar je begint, dan per extra tabel een `JOIN ... ON`.
 
-**a.** (ik doe, schrijven) Welke cijfers heeft Noor? Toon de naam van het vak en het cijfer.
+**a.** Welke cijfers heeft Noor? Maak de query af, met de naam van het vak en het cijfer.
 
 ```sql
 SELECT vakken.naam, cijfers.cijfer
@@ -39,7 +37,7 @@ JOIN vakken ON ........................................
 WHERE ........................................;
 ```
 
-**b.** (wij doen, schrijven) Welke leerlingen hebben een cijfer voor Informatica? Toon de voornaam en het cijfer, met het hoogste cijfer bovenaan.
+**b.** Welke leerlingen hebben een cijfer voor Informatica? Maak de query af, met de voornaam en het cijfer en het hoogste cijfer bovenaan.
 
 ```sql
 SELECT ........................................
@@ -50,13 +48,15 @@ WHERE ........................................
 ORDER BY ........................................;
 ```
 
-**c.** (jij doet, schrijven) Welke docent, welk vak en welk cijfer hoort bij Ravi? Schrijf de hele query zelf op.
+**c.** Welke docent, welk vak en welk cijfer horen bij Ravi? Schrijf de hele query zelf op.
 
-Hoeveel rijen verwacht je? ........
+........................................................................................................
 
-## Opdracht 3: lezen, voorspellen, fouten opsporen (ongeveer 2 minuten per onderdeel)
+**d.** Hoeveel rijen verwacht je bij c? ........
 
-**a.** (traceren) Schrijf op wat deze query geeft. De volgorde van de rijen mag anders zijn. Gebruik de tabel `cijfers` onderaan.
+## Opdracht 3: lezen, voorspellen en fouten opsporen
+
+**a.** Schrijf op wat deze query geeft. De volgorde van de rijen mag anders zijn.
 
 ```sql
 SELECT leerlingen.voornaam, vakken.naam
@@ -66,7 +66,7 @@ JOIN vakken ON cijfers.vak_id = vakken.vak_id
 WHERE cijfers.cijfer >= 9;
 ```
 
-**b.** (traceren en uitleggen) Iemand vergeet de ON-regel:
+**b.** Iemand vergeet de ON-regel. Zonder ON combineert de database elke rij van `cijfers` met elke rij van `leerlingen`. Reken uit hoeveel rijen deze query geeft.
 
 ```sql
 SELECT leerlingen.voornaam, cijfers.cijfer
@@ -75,23 +75,31 @@ JOIN leerlingen
 WHERE cijfers.cijfer < 5.5;
 ```
 
-Zonder ON weet de database niet welke rijen bij elkaar horen. Hij combineert dan elke rij van `cijfers` met elke rij van `leerlingen`. Hoeveel rijen krijg je? Reken het uit.
+Hoeveel rijen: ........
 
-Hoeveel rijen: ........ Welke regel moet erbij?
+**c.** Welke regel moet er bij b bij?
 
-**c.** (uitleggen) Je typt `SELECT leerling_id, cijfers.cijfer FROM cijfers JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id` en krijgt de melding `ambiguous column name: leerling_id`. Wat betekent dat, en hoe los je het op?
+........................................................................................................
 
-## Opdracht 4: zelf schrijven (havo, ongeveer 7 minuten)
+**d.** Je typt `SELECT leerling_id, cijfers.cijfer FROM cijfers JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id` en krijgt de melding `ambiguous column name: leerling_id`. Leg uit wat dat betekent.
 
-**a.** (schrijven) Per vak: de naam van het vak en het aantal cijfers. Welk vak komt niet voor in je resultaat?
+**e.** Verbeter de query van d.
 
-**b.** (schrijven) Welke leerlingen uit Utrecht hebben een cijfer van 8 of hoger? Toon voornaam, vaknaam en cijfer.
+## Opdracht 4: zelf schrijven (havo)
 
-**c.** (schrijven, extra) Hoeveel onvoldoendes (onder 5,5) heeft elke docent gegeven? De docent met de meeste bovenaan.
+**a.** Schrijf een query: per vak de naam van het vak en het aantal cijfers.
 
-## Opdracht 5: LEFT JOIN (vwo, ongeveer 7 minuten)
+**b.** Welk vak komt niet voor in je resultaat van a?
 
-Voorbeeld (slide 13): het aantal cijfers per leerling, ook voor Fenna, die geen cijfers heeft. `LEFT JOIN` houdt alle rijen van de tabel links ervan, ook als ze geen partner hebben. De kolommen van `cijfers` zijn dan leeg. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom niet leeg is, dus Fenna krijgt 0.
+**c.** Schrijf een query: welke leerlingen uit Utrecht hebben een cijfer van 8 of hoger? Toon voornaam, vaknaam en cijfer.
+
+**d.** (extra) Schrijf een query: hoeveel onvoldoendes (onder 5,5) heeft elke docent gegeven? De docent met de meeste bovenaan.
+
+## Opdracht 5: LEFT JOIN (vwo)
+
+> **LEFT JOIN.** `LEFT JOIN` houdt alle rijen van de tabel links ervan, ook als ze geen partner hebben. De kolommen van de andere tabel zijn dan leeg. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom niet leeg is.
+
+Voorbeeld (slide 13): het aantal cijfers per leerling, ook voor Fenna, die geen cijfers heeft. Fenna krijgt 0.
 
 ```sql
 SELECT leerlingen.voornaam, COUNT(cijfers.cijfer_id) AS aantal
@@ -101,17 +109,19 @@ LEFT JOIN cijfers
 GROUP BY leerlingen.voornaam;
 ```
 
-**a.** (schrijven) Per vak: de naam van het vak en het aantal cijfers, ook voor een vak zonder cijfers. Schrijf de query met `LEFT JOIN` en `COUNT(cijfers.cijfer_id)`.
+**a.** Schrijf een query met `LEFT JOIN` en `COUNT(cijfers.cijfer_id)`: per vak de naam van het vak en het aantal cijfers, ook voor een vak zonder cijfers.
 
-**b.** (uitleggen) Wat geeft `COUNT(*)` bij Biologie als je het in 5a gebruikt in plaats van `COUNT(cijfers.cijfer_id)`? Leg uit waarom.
+**b.** Wat geeft `COUNT(*)` bij Biologie als je het in 5a gebruikt in plaats van `COUNT(cijfers.cijfer_id)`?
 
-**c.** (schrijven, extra) Welke leerlingen hebben nog geen cijfer voor Wiskunde? Tip: zet de voorwaarde voor het vak in de ON-regel met `AND`, en zoek de rijen waar `cijfers.cijfer_id IS NULL`.
+**c.** Leg uit waarom.
 
-## Opdracht 6: controleer op de computer (huiswerk, ongeveer 15 minuten)
+**d.** (extra) Schrijf een query: welke leerlingen hebben nog geen cijfer voor Wiskunde? Tip: zet de voorwaarde voor het vak met `AND` in de ON-regel, en zoek de rijen waar `cijfers.cijfer_id IS NULL`.
 
-Zet `schooldb.sql` en `vraag.py` in één map en start `python3 vraag.py` (zoals bij C5.2 en C5.3), of plak `schooldb.sql` in het gereedschap dat we bij C5.1 gebruikten. Typ een query, sluit af met een puntkomma en kijk naar het resultaat.
+## Opdracht 6: controleer op de computer
 
-Een query over meer regels mag: `vraag.py` wacht tot de puntkomma. In Python kan het ook zelf:
+Zet `schooldb.sql` en `vraag.py` in één map en start `python3 vraag.py`, zoals bij C5.2 en C5.3. Of plak `schooldb.sql` in het programma in de browser dat je bij C5.1 gebruikte. Een query over meer regels mag: `vraag.py` wacht tot de puntkomma.
+
+Je kunt het ook zelf in Python doen:
 
 ```python
 import sqlite3
@@ -121,7 +131,9 @@ for rij in db.execute("SELECT voornaam FROM leerlingen"):
     print(rij)
 ```
 
-Voer je antwoorden van opdracht 2 tot en met 4 (vwo: 5) uit. Klopt het aantal rijen met wat je verwachtte? Zo niet: wat was het verschil?
+**a.** Voer je antwoorden van opdracht 2 tot en met 4 uit (vwo: ook 5).
+
+**b.** Bij welke query klopte het aantal rijen niet met wat je verwachtte? Wat was het verschil?
 
 ## Tabellen
 

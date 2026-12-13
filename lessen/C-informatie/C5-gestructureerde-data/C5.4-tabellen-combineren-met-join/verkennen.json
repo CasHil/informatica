@@ -13,7 +13,7 @@
         "uitleg": "In leerlingen heeft elke rij een eigen nummer (leerling_id): de primaire sleutel. In cijfers staat zo'n nummer bij elk cijfer als verwijzing naar die leerling. Voor vakken werkt het hetzelfde met vak_id."
       }
     ],
-    "intro": "In een database staan gegevens verdeeld over tabellen. In de tabel cijfers staan alleen nummers, geen namen. Wil je weten wie een cijfer haalde en voor welk vak, dan moet je de tabellen combineren. Dat heet een **JOIN**: bij elke rij zoek je in de andere tabel de rij met hetzelfde nummer en zet je ze samen in één rij. Links staan de vier onvoldoendes uit cijfers met daaronder het resultaat, rechts de tabellen leerlingen en vakken. Klik op **Volgende** om cijfer voor cijfer de partners te zoeken.",
+    "intro": "Links staan de vier onvoldoendes uit cijfers, met alleen nummers. Rechts staan de tabellen leerlingen en vakken. Klik op **Volgende**: bij elk cijfer worden de partners met hetzelfde nummer geel en komen ze samen in één resultaatrij.",
     "stappen": 4,
     "onderschriften": [
       "Links de vier onvoldoendes uit cijfers, rechts de tabellen leerlingen en vakken. Het resultaat is nog leeg: daarin komen straks voornaam, vak en cijfer.",
@@ -33,14 +33,14 @@
       },
       {
         "vraag": "Ravi komt twee keer voor in het resultaat. Waarom?",
-        "antwoord": "Ravi heeft twee onvoldoendes in cijfers (cijfer 17 en 24). Voor elke rij uit cijfers zoek je opnieuw de partner, dus Ravi wordt twee keer geel."
+        "antwoord": "Ravi heeft twee onvoldoendes (cijfer 17 en 24). Bij elke rij uit cijfers zoek je opnieuw de partner, dus Ravi komt twee keer terug."
       },
       {
         "vraag": "Welk getal in cijfers zorgt ervoor dat je de juiste partner vindt?",
         "antwoord": "leerling_id en vak_id: het nummer dat in de andere tabel de primaire sleutel is."
       }
     ],
-    "kern": "Bij een JOIN zoek je bij elke rij van de ene tabel de rij met dezelfde sleutel in de andere tabel, en zet je ze samen in één resultaatrij."
+    "kern": "Een JOIN zoekt bij elke rij de rij met dezelfde sleutel in de andere tabel. Samen vormen ze één resultaatrij."
   },
   {
     "component": "JoinVerlies",
@@ -60,7 +60,7 @@
         "uitleg": "Een JOIN die alle rijen van de linkertabel houdt, ook als er geen partner is. De ontbrekende kolommen blijven dan leeg (`NULL`)."
       }
     ],
-    "intro": "Een gewone JOIN (ook wel inner join) houdt alleen rijen die in beide tabellen een partner hebben. Wie niets heeft om aan te koppelen, verdwijnt stilletjes uit het resultaat. Je ziet de tabellen leerlingen en vakken, met achter elke naam hoeveel cijfers er in de tabel cijfers naar verwijzen. Klik op **Volgende** en let op wie wegvalt.",
+    "intro": "Je ziet de tabellen leerlingen en vakken, met achter elke naam hoeveel cijfers ernaar verwijzen. Een gewone **JOIN** houdt alleen rijen met een partner. Klik op **Volgende** en let op wie wegvalt.",
     "stappen": 3,
     "opdrachten": [
       {
@@ -69,7 +69,7 @@
       },
       {
         "vraag": "Waarom valt Biologie weg, terwijl er geen enkel cijfer verdwijnt?",
-        "antwoord": "Alle 24 cijfers hebben een vak, dus ze houden hun partner. Biologie heeft zelf geen cijfers, en een JOIN begint bij de rijen met een partner. Daardoor ontbreekt alleen Biologie."
+        "antwoord": "Alle 24 cijfers hebben een vak, dus ze houden hun partner. Biologie heeft geen cijfers en dus geen partner. Een JOIN houdt alleen rijen met een partner."
       },
       {
         "vraag": "Je wilt een lijst van alle leerlingen met hun aantal cijfers, ook de leerling met 0. Welke JOIN heb je nodig?",

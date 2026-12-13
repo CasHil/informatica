@@ -78,7 +78,7 @@ WHERE leerlingen.voornaam = 'Ravi';
 | Visser | Informatica | 6,0 |
 | Visser | Informatica | 5,0 |
 
-3 rijen (controle 4: antwoord B). De tabel `leerlingen` is nodig voor de voorwaarde op de voornaam, ook al staat er geen kolom van `leerlingen` in `SELECT`.
+**d.** (T1) 3 rijen (controle 4: antwoord B). De tabel `leerlingen` is nodig voor de voorwaarde op de voornaam, ook al staat er geen kolom van `leerlingen` in `SELECT`.
 
 ## Opdracht 3
 
@@ -92,9 +92,13 @@ WHERE leerlingen.voornaam = 'Ravi';
 
 3 rijen, in elke volgorde. Cijfers van 9 of hoger zijn 9,0 (Noor, Engels), 9,5 (Yara, Informatica) en 9,0 (Lotte, Wiskunde). Fout: ook 8,5 meenemen (dan is `>=` met `>` verward, of 9 met 8,5).
 
-**b.** (T2) 32 rijen: 4 onvoldoendes keer 8 leerlingen. Elke onvoldoende staat dan achter elke voornaam, ook achter namen die niets met dat cijfer te maken hebben. De regel `ON cijfers.leerling_id = leerlingen.leerling_id` ontbreekt na `JOIN leerlingen`. Zonder `WHERE` zouden het er 24 keer 8 = 192 zijn. Let op: SQLite geeft hier geen foutmelding. Andere databases soms wel; dat is geen reden om de ON-regel weg te laten.
+**b.** (T2) 32 rijen: 4 onvoldoendes keer 8 leerlingen. Elke onvoldoende staat dan achter elke voornaam, ook achter namen die niets met dat cijfer te maken hebben. Zonder `WHERE` zouden het er 24 keer 8 = 192 zijn. Let op: SQLite geeft hier geen foutmelding. Andere databases soms wel; dat is geen reden om de ON-regel weg te laten.
 
-**c.** (T2) De kolom `leerling_id` bestaat in twee tabellen (`cijfers` en `leerlingen`), dus de database weet niet welke je bedoelt. Oplossing: zet de tabelnaam ervoor, `cijfers.leerling_id` of `leerlingen.leerling_id`. Het maakt hier niet uit welke, want de waarden zijn gelijk.
+**c.** (T1) De regel `ON cijfers.leerling_id = leerlingen.leerling_id` ontbreekt na `JOIN leerlingen`.
+
+**d.** (T2) De kolom `leerling_id` bestaat in twee tabellen (`cijfers` en `leerlingen`), dus de database weet niet welke je bedoelt.
+
+**e.** (T1) Zet de tabelnaam ervoor, `cijfers.leerling_id` of `leerlingen.leerling_id`. Het maakt hier niet uit welke, want de waarden zijn gelijk.
 
 ## Opdracht 4 (havo)
 
@@ -113,9 +117,9 @@ GROUP BY vakken.naam;
 | Informatica | 8 |
 | Wiskunde | 10 |
 
-Biologie komt niet voor: er is geen cijfer met `vak_id` 4, dus geen partner. De volgorde mag anders zijn.
+**b.** (T1) Biologie komt niet voor: er is geen cijfer met `vak_id` 4, dus geen partner. De volgorde mag anders zijn.
 
-**b.** (T2)
+**c.** (T2)
 
 ```sql
 SELECT leerlingen.voornaam, vakken.naam, cijfers.cijfer
@@ -136,7 +140,7 @@ WHERE leerlingen.woonplaats = 'Utrecht' AND cijfers.cijfer >= 8;
 
 6 rijen. De plaats Utrecht heeft Noor, Daan en Lotte; Daan heeft geen cijfer van 8 of hoger.
 
-**c.** (T2)
+**d.** (T2)
 
 ```sql
 SELECT vakken.docent, COUNT(*) AS aantal
@@ -175,9 +179,11 @@ GROUP BY vakken.naam;
 
 `vakken` staat links van `LEFT JOIN`, omdat je alle vakken wilt houden. Zet je `cijfers` links, dan houd je alle cijfers en verandert er niets.
 
-**b.** (I) Biologie krijgt 1 in plaats van 0. `LEFT JOIN` maakt voor Biologie toch een resultaatrij, met lege waarden in de kolommen van `cijfers`. `COUNT(*)` telt rijen, en die ene rij is er. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom een waarde heeft, en dat is hier nooit.
+**b.** (T1) Biologie krijgt 1 in plaats van 0.
 
-**c.** (I)
+**c.** (I) `LEFT JOIN` maakt voor Biologie toch een resultaatrij, met lege waarden in de kolommen van `cijfers`. `COUNT(*)` telt rijen, en die ene rij is er. `COUNT(cijfers.cijfer_id)` telt alleen rijen waar die kolom een waarde heeft, en dat is hier nooit.
+
+**d.** (I)
 
 ```sql
 SELECT leerlingen.voornaam
@@ -192,11 +198,13 @@ WHERE cijfers.cijfer_id IS NULL;
 | Ravi |
 | Fenna |
 
-2 rijen. Zet je `cijfers.vak_id = 1` in `WHERE` in plaats van in `ON`, dan krijg je geen enkele rij: `WHERE` filtert de rijen nadat de JOIN klaar is, en een rij zonder partner heeft geen `vak_id`. Verder dan dit gaat de les niet; de tip in de opgave is bewust gegeven.
+2 rijen. Zet je `cijfers.vak_id = 1` in `WHERE` in plaats van in `ON`, dan krijg je geen enkele rij: `WHERE` filtert de rijen nadat de JOIN klaar is, en een rij zonder partner heeft geen `vak_id`. Verder dan dit gaat de les niet; de tip in de opdracht is bewust gegeven.
 
-## Opdracht 6 (huiswerk)
+## Opdracht 6
 
-(T1) Controle van de aantallen: 2a 4 rijen, 2b 8, 2c 3, 3a 3, 3b 32, 4a 3, 4b 6, 4c 3, 5a 4, 5c 2. Een afwijkend aantal betekent meestal: een ON-regel met twee verkeerde kolommen, een vergeten ON-regel (te veel rijen) of een vergeten JOIN (een kolom die niet bestaat).
+**a.** (T1) Controle van de aantallen: 2a 4 rijen, 2b 8, 2c 3, 3a 3, 3b 32, 4a 3, 4c 6, 4d 3, 5a 4, 5d 2.
+
+**b.** (T1) Een afwijkend aantal betekent meestal: een ON-regel met twee verkeerde kolommen, een vergeten ON-regel (te veel rijen) of een vergeten JOIN (een kolom die niet bestaat).
 
 ## Exit-ticket
 
