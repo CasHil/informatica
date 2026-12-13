@@ -13,7 +13,7 @@ Kunst, muziek en games
 
 <!--
 Les Q4.1. Vorige les: Q3.2 (onderzoek: werkt deze maatregel?). Volgende les: Q4.2 (eindopdracht: een onderbouwd standpunt). Kern: F2.2 (aandacht en algoritmen).
-Klaarleggen: wisbordjes en stiften, werkblad Q4.1 (één per leerling, met de zes stellingen), exit-tickets, mijn lijst om mijlpaal 1 af te tekenen. Geen computer nodig. Alle nummers, apps en personen zijn verzonnen.
+Klaarleggen: wisbordjes en stiften, werkblad Q4.1 (één per leerling, met de zes stellingen), exit-tickets, mijn lijst om mijlpaal 1 af te tekenen. Geen computer nodig.
 Deze les opent het eindopdracht-traject van thema Q: in het laatste deel kiezen de leerlingen hun stelling (mijlpaal 1). Q4.2 sluit het thema af.
 -->
 
@@ -59,20 +59,20 @@ Hoeveel luisteraars denk je dat het populairste nummer krijgt?
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). De nummers bestaan niet. Veertig luisteraars kiezen na elkaar één nummer; alle acht zijn even goed. Eerst voorspellen, op het wisbordje, twee keer:
-Voorspelling 1: ze zien niet wat anderen kiezen. Hoeveel luisteraars (van de veertig) krijgt het populairste nummer? Een getal van 1 tot 40. Gemiddeld per nummer is het 5.
+Iedereen vult werkblad opdracht 1a en 1b in. Voorspelling 1: ze zien niet wat anderen kiezen. Hoeveel luisteraars (van de veertig) krijgt het populairste nummer? Een getal van 1 tot 40. Gemiddeld per nummer is het 5.
 Voorspelling 2: ze zien wel hoeveel luisteraars elk nummer al heeft. Hoeveel krijgt het populairste nummer dan?
 Ik tel de getallen op het bord (twee kolommen). Ik klik nog niet en zeg nog niets over de uitkomst.
 -->
 
 ---
 
-# Wat doen luisteraars als ze de tellers zien?
+# Wie wint als je de tellers ziet?
 
 <Hitlijst />
 
 <!--
 ONTDEKKEN (0:05 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het is een model: een luisteraar kiest een nummer, en bij "met zicht" is de kans op een nummer groter naarmate het al meer luisteraars heeft.
-Eerst de knop "Zonder te zien wat anderen kiezen": wereld 1 (het populairste nummer krijgt 7). "Nog een wereld": wereld 2 geeft 7, wereld 3 geeft 8. Geen nummer is duidelijk de baas. Ik vergelijk met de voorspellingen.
+Eerst de knop "Zonder te zien wat anderen kiezen": wereld 1 (het populairste nummer krijgt 7). "Nog een wereld": wereld 2 geeft 7, wereld 3 geeft 8. Geen nummer is duidelijk de baas. Ik vergelijk met de voorspellingen. Iedereen vult de tabel van opdracht 1c in.
 Dan "Met zicht op de tellers": wereld 1 (het populairste nummer krijgt 14, nummer 7), wereld 2 (15, nummer 3), wereld 3 (14, nummer 2). Elke wereld krijgt een andere winnaar, met veel meer luisteraars, en andere nummers krijgen niets.
 Vragen die helpen: "Welk nummer won? Was dat het beste? Waarom dit nummer en niet het andere?" en "Wat gebeurt er met nummer 6 in wereld 2?" (nul luisteraars).
 Mijn controle met python3: gemiddeld over 40.000 werelden krijgt de winnaar zonder zicht 8,4 luisteraars en met zicht 14,4. Het verschil tussen de winnaar en het gemiddelde (5) is dus ook zonder zicht al groot: toeval.
@@ -303,14 +303,14 @@ Loot boxes (stelling d): in Nederland en België is hier discussie en soms wetge
 
 - Opdracht 3: stelling, invalshoeken, kernvraag, bewering
 - Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Begin aan opdracht 4
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN, deel 2 (0:38 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 2c klassikaal en kort ik het zelfstandig werken in.
-Instructie, de zes punten (ik zeg het erbij): wat: opdracht 3, havo drie invalshoeken en vwo vier. Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: 8 minuten, met de timer. Hulp: eerst de hulpkaart, dan je buur, dan ik. Het werk: ik teken mijlpaal 1 af terwijl jullie werken. Klaar: begin aan opdracht 4.
+Instructie, de zes punten (ik zeg het erbij): wat: opdracht 3, havo drie invalshoeken en vwo vier. Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: 8 minuten, met de timer. Hulp: eerst je buur, dan ik. Het werk: ik teken mijlpaal 1 af terwijl jullie werken. Klaar: begin aan opdracht 4.
 Opdracht 3 op het werkblad. 8 minuten: stelling kiezen (1), standpunt voor of tegen (1), invalshoeken (2), kernvraag (2), eerste bewering met reden (2). Mijlpaal 1 teken ik af als alles erop staat. Ik loop langs wie klaar is en laat de bewering en de reden hardop voorlezen.
 Opdracht 4 is het huiswerk (mijlpaal 2): per invalshoek één feit met bron en jaar, ongeveer 20 minuten voor havo (drie invalshoeken) en ongeveer 25 voor vwo (vier). Bronnen: rijksoverheid.nl, autoriteitpersoonsgegevens.nl, een krant met datum. Wat niet af is, is huiswerk.
 -->

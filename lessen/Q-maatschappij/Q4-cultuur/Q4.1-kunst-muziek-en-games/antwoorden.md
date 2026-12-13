@@ -4,14 +4,16 @@ Bronnen: Salganik, Dodds en Watts, Science (2006); AVG art. 25 lid 2; rijksoverh
 
 ## Opdracht 1
 
-(T1) Verwachting van de leerlingen: bij de eerste voorspelling vaak 5 of 8 (wie weet dat het gemiddelde 5 is), bij de tweede vaak 10 tot 20. Het model (python3, vaste reeks, 40 luisteraars, 8 nummers):
+**a en b.** (T1) Eigen voorspelling. Vaak 5 of 8 bij a (het gemiddelde is 5) en 10 tot 20 bij b.
+
+**c.** (T1) Het model (python3, vaste reeks, 40 luisteraars, 8 nummers):
 
 | | Wereld 1 | Wereld 2 | Wereld 3 |
 | --- | --- | --- | --- |
 | Zonder zicht | nummer 7, 7 luisteraars | nummer 1, 7 luisteraars | nummer 6, 8 luisteraars |
 | Met zicht | nummer 7, 14 luisteraars | nummer 3, 15 luisteraars | nummer 2, 14 luisteraars |
 
-Gemiddeld over 40.000 werelden (python3): zonder zicht krijgt de winnaar 8,4 luisteraars, met zicht 14,4. Het verschil tussen de twee rijen: met zicht krijgt de winnaar bijna twee keer zoveel, en nummers kunnen nul luisteraars krijgen; bovendien is de winnaar elke wereld een ander nummer. Een goed antwoord noemt het verschil én zegt dat de nummers even goed zijn.
+**d.** (T2) Met zicht krijgt de winnaar bijna twee keer zoveel luisteraars, sommige nummers krijgen er geen, en elke wereld heeft een andere winnaar. Een goed antwoord noemt het verschil én zegt dat de nummers even goed zijn. Gemiddeld over 40.000 werelden (python3) krijgt de winnaar zonder zicht 8,4 luisteraars, met zicht 14,4.
 
 Controle (python3):
 
@@ -46,7 +48,7 @@ Een goed antwoord noemt een groep, geen "iedereen" of "mensen". Het is een afweg
 
 ## Opdracht 3: mijlpaal 1, checklist voor het aftekenen
 
-Labels: **a.** (T1) de stelling kiezen, **b.** (T1) de invalshoeken kiezen, **c.** (T2) de kernvraag, **d.** (T2) de bewering met een reden.
+Niveau: **a** en **b** (T1), **c** en **d** (T2).
 
 Teken af als alle vijf kloppen:
 
@@ -84,7 +86,7 @@ Wat telt als feit of mening: "Een nummer krijgt per stream weinig" is een beweri
 
 **a.** (I) Voorbeelden: kwaliteit en smaak spelen in het echt mee; mensen kiezen niet alleen op tellers (vrienden, een aanbeveling, een naam); er zijn meer dan acht nummers; mensen zijn niet na elkaar maar tegelijk; een lijst verandert in de tijd.
 
-**b. (vwo)** (I) Voorbeeld: doel: onderzoeken of tellers de keuze van luisteraars veranderen. Meting: hoeveel luisteraars het populairste nummer krijgt, en welk nummer dat is. Vergelijking: twee groepen luisteraars die willekeurig worden ingedeeld, de ene met zichtbare tellers en de andere zonder, met dezelfde nummers. Controle: vraag of de groepen willekeurig zijn ingedeeld (Q3.2) en wat de uitkomst niet bewijst (het was een groep van een bepaalde leeftijd).
+**b.** (I) Voorbeeld: doel: onderzoeken of tellers de keuze van luisteraars veranderen. Meting: hoeveel luisteraars het populairste nummer krijgt, en welk nummer dat is. Vergelijking: twee groepen luisteraars die willekeurig worden ingedeeld, de ene met zichtbare tellers en de andere zonder, met dezelfde nummers. Controle: vraag of de groepen willekeurig zijn ingedeeld (Q3.2) en wat de uitkomst niet bewijst (het was een groep van een bepaalde leeftijd).
 
 ## Het exit-ticket
 
