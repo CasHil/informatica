@@ -284,7 +284,7 @@ Bewust niet erbij: hoe je dit met sleep programmeert. Tijdens een sleep van 25 s
 - Havo: 2a, 2b, 3a
 - Vwo: 2a tot en met 2d
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -296,10 +296,10 @@ Ik kijk mee. Klaar? Maak opdracht 4 op de computer.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 tot en met 5 goed gingen.
-Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
+Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
 Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en 3a is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Leerlingen starten de computer pas op als ze klaar zijn met opdracht 2 en 3.
+Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en opdracht 3 is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Leerlingen starten de computer pas op als ze klaar zijn met opdracht 2 en 3.
 -->
 
 ---
