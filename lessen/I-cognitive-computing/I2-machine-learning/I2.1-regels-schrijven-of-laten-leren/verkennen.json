@@ -3,7 +3,7 @@
     "component": "Berichten",
     "slug": "spam-herkennen-met-regels",
     "titel": "Spam herkennen met regels",
-    "intro": "Een spamfilter beslist of een bericht ongewenst is. Je kunt daarvoor zelf een regel schrijven, bijvoorbeeld: staat er **gratis** in, dan is het spam. Hier zie je zes berichten met een vraagteken erachter. Klik op **Volgende** om bericht voor bericht het goede antwoord te zien, en kijk bij elk bericht of de regel **gratis** het goed had.",
+    "intro": "Een regel die je zelf schrijft: staat er **gratis** in, dan is het spam. Klik op **Volgende** en zie bij elk bericht het goede antwoord. Kijk of de regel het goed had.",
     "begrippen": [
       {
         "term": "Spam",
@@ -25,16 +25,16 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Neem de regel „staat er **gratis** in, dan is het spam”. Hoeveel van de zes berichten beoordeelt die regel fout?",
-        "antwoord": "Twee. Bericht 3 (gratis kaartjes voor het concert) is geen spam, maar de regel zegt van wel. Bericht 6 (je hebt een pakket gewonnen) is wel spam, maar het woord gratis staat er niet in."
+        "vraag": "Hoeveel van de zes berichten beoordeelt de regel fout?",
+        "antwoord": "Twee. Bericht 3 (gratis kaartjes voor het concert) is geen spam, maar de regel zegt van wel. Bericht 6 (je hebt een pakket gewonnen) is spam, maar er staat geen gratis in."
       },
       {
-        "vraag": "Pas de regel aan zodat bericht 3 goed gaat, bijvoorbeeld door „concert” uit te zonderen. Wat gebeurt er met de rest?",
-        "antwoord": "Elke aanpassing lost één bericht op en laat het volgende bericht weer fout gaan, bijvoorbeeld een spambericht over een concert. Een regel die voor alle berichten klopt, is bijna niet vol te houden."
+        "vraag": "Pas de regel aan zodat bericht 3 goed gaat, bijvoorbeeld door „concert” uit te zonderen. Wat gebeurt er dan met andere berichten?",
+        "antwoord": "Elke aanpassing lost één bericht op, maar een ander bericht gaat weer fout, bijvoorbeeld spam over een concert. Een regel die bij alle berichten klopt, is bijna niet te maken."
       },
       {
         "vraag": "Hoe zou je een programma zelf een regel kunnen laten vinden?",
-        "antwoord": "Geef het veel voorbeelden die al goed beoordeeld zijn, en laat het zelf tellen welke woorden bij spam horen."
+        "antwoord": "Geef het veel voorbeelden met het goede antwoord erbij, en laat het tellen welke woorden vaak in spam staan."
       }
     ],
     "kern": "Een regel die je zelf schrijft, gaat fout bij berichten die je niet voorzag. Daarom laat je een programma liever zelf leren uit voorbeelden."
@@ -43,7 +43,7 @@
     "component": "WoordScores",
     "slug": "woordscores-uit-voorbeelden",
     "titel": "Woordscores uit voorbeelden",
-    "intro": "Een programma kan zelf leren welke woorden bij spam horen door te tellen in voorbeelden. Elk woord krijgt een score die begint op 0. Een woord in een spambericht gaat 1 omhoog, een woord in een gewoon bericht gaat 1 omlaag. Een woord telt per bericht maar één keer. Klik op **Volgende** om voorbeeld voor voorbeeld te zien hoe de balken veranderen.",
+    "intro": "Elk woord begint met score 0. Een woord in een spambericht gaat 1 omhoog, een woord in een gewoon bericht 1 omlaag. Klik op **Volgende** en zie voorbeeld voor voorbeeld hoe de balken veranderen.",
     "begrippen": [
       {
         "term": "Voorbeeld",
@@ -55,7 +55,7 @@
       }
     ],
     "onderschriften": [
-      "Tien woorden die we volgen, allemaal op score 0. Er is nog geen voorbeeld bekeken.",
+      "Tien woorden, allemaal met score 0. Er is nog geen voorbeeld bekeken.",
       "Voorbeeld 1, „gratis prijs claim nu”, is spam. Deze vier woorden gaan van 0 naar 1.",
       "Voorbeeld 2, „win een gratis telefoon nu”, is spam. Gratis en nu gaan naar 2.",
       "Voorbeeld 3, „claim je prijs nu klik hier”, is spam. Claim en prijs gaan naar 2, nu naar 3 en klik, hier en je naar 1.",
@@ -69,30 +69,30 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: welke woorden gaan omhoog bij het eerste voorbeeld (gratis prijs claim nu)? Klik dan.",
-        "antwoord": "Alle vier de woorden: gratis, prijs, claim en nu gaan van 0 naar 1. Het is een spambericht."
+        "vraag": "Welke woorden gaan omhoog bij het eerste voorbeeld, „gratis prijs claim nu”? Voorspel het en klik dan.",
+        "antwoord": "Alle vier: gratis, prijs, claim en nu gaan van 0 naar 1, want het is spam."
       },
       {
-        "vraag": "Kijk naar de score van **gratis**. Die stijgt eerst naar 2 en zakt daarna naar 1. Bij welk voorbeeld zakt hij, en waarom?",
-        "antwoord": "Bij voorbeeld 7, „is de koffie gratis vandaag”. Dat is een gewoon bericht, dus elk woord erin gaat 1 omlaag, ook gratis."
+        "vraag": "De score van **gratis** stijgt eerst naar 2 en zakt daarna naar 1. Bij welk voorbeeld zakt hij?",
+        "antwoord": "Bij voorbeeld 7, „is de koffie gratis vandaag”. Dat is geen spam, dus elk woord erin gaat 1 omlaag, ook gratis."
       },
       {
         "vraag": "Klik naar het eind. Welke woorden hebben de hoogste score?",
-        "antwoord": "Nu, klik en hier, alle drie 3. Het programma kreeg nergens de regel „klik is verdacht”: het kwam uit de tien voorbeelden."
+        "antwoord": "Nu, klik en hier, alle drie met score 3. Niemand gaf het programma de regel „klik is verdacht”: het kwam uit de tien voorbeelden."
       },
       {
-        "vraag": "Welke score heeft **de** aan het eind? Wat zegt dat?",
-        "antwoord": "-3. Het komt in drie gewone berichten voor en in geen enkel spambericht, dus het wijst op geen spam."
+        "vraag": "Welke score heeft **de** aan het eind?",
+        "antwoord": "-3. Het staat in drie gewone berichten en in geen enkel spambericht, dus het wijst op geen spam."
       }
     ],
-    "kern": "Een programma leert zelf welke woorden bij spam horen door te tellen in voorbeelden: een spambericht telt +1 voor elk woord erin, een gewoon bericht -1."
+    "kern": "Een programma leert welke woorden bij spam horen door te tellen in voorbeelden. Een spambericht geeft elk woord erin +1, een gewoon bericht -1."
   },
   {
     "component": "Beoordeel",
     "dia": 13,
     "slug": "spam-beoordelen-met-scores",
     "titel": "Spam beoordelen met scores",
-    "intro": "Een programma dat woordscores heeft geleerd, beoordeelt een nieuw bericht door de scores van alle woorden op te tellen. Is de som groter dan 0, dan noemt het programma het bericht spam. Een hoge score betekent dat het woord vaak in spam stond, een negatieve score dat het vooral in gewone berichten stond. Klik op **Volgende** en tel mee. Op de laatste stap zie je wat er verandert als het programma van meer voorbeelden leerde.",
+    "intro": "Het programma telt de scores van alle woorden op. Is de som groter dan 0, dan noemt het het bericht spam. Klik op **Volgende** en tel mee.",
     "begrippen": [
       {
         "term": "Som",
@@ -100,28 +100,28 @@
       }
     ],
     "onderschriften": [
-      "Het bericht is „ik ben nu thuis”. Achter elk woord staat nog een vraagteken in plaats van zijn score. Het bericht is in werkelijkheid geen spam.",
-      "Ik heeft score 0. Het woord wijst niet naar spam en niet naar een gewoon bericht.",
-      "Ben heeft score -1. Het stond vaker in gewone berichten dan in spam.",
-      "Nu heeft score +3. In de voorbeelden stond het vooral in spamberichten.",
-      "Thuis heeft score 0, want het programma kent dit woord niet.",
+      "Het bericht is „ik ben nu thuis”, en het is geen spam. Achter elk woord staat nog een vraagteken.",
+      "Ik heeft score 0: het programma kent dit woord niet.",
+      "Ben heeft score -1: het stond in een gewoon bericht.",
+      "Nu heeft score +3: het stond vooral in spam.",
+      "Thuis heeft score 0: ook dit woord kent het programma niet.",
       "De som: 0 + -1 + 3 + 0 = 2.",
       "De som is groter dan 0, dus het programma zegt: spam.",
       "Maar het bericht is geen spam. Het besluit is fout, door de hoge score van nu.",
-      "Nu met twee voorbeelden meer. Ik en ben staan op -1, nu op +1 en thuis op 0. De som is -1 + -1 + 1 + 0 = -1, dus geen spam. Het besluit klopt nu."
+      "Nu met twee gewone voorbeelden erbij. Ik en ben staan op -1, nu op +1 en thuis op 0. De som is -1, dus geen spam: het besluit klopt."
     ],
     "opdrachten": [
       {
-        "vraag": "Het bericht is „ik ben nu thuis”. Reken de som uit met de eerste scores en zeg wat het programma besluit. Klopt dat?",
-        "antwoord": "0 + -1 + 3 + 0 = 2. Dat is groter dan 0, dus het programma zegt spam. Het bericht is geen spam, dus het besluit is fout."
+        "vraag": "Reken de som van „ik ben nu thuis” uit met de eerste scores. Wat besluit het programma?",
+        "antwoord": "0 + -1 + 3 + 0 = 2. Dat is groter dan 0, dus het zegt spam. Dat is fout."
       },
       {
         "vraag": "Welk woord veroorzaakt de fout?",
-        "antwoord": "Het woord **nu**, met +3. In de eerste voorbeelden stond het vooral in spamberichten. Met weinig voorbeelden leert het programma dus iets te simpels."
+        "antwoord": "Het woord **nu**, met +3. In de eerste voorbeelden stond het vooral in spam."
       },
       {
-        "vraag": "Klik op de laatste stap, met twee voorbeelden meer. Hoe verandert de som, en klopt het besluit nu?",
-        "antwoord": "Nu staat **nu** op +1, en ik en ben staan op -1. De som is -1 + -1 + 1 + 0 = -1, dus geen spam. Het besluit klopt nu."
+        "vraag": "Ga naar de laatste stap, met twee voorbeelden meer. Klopt het besluit nu?",
+        "antwoord": "Ja. **nu** staat op +1, ik en ben op -1. De som is -1 + -1 + 1 + 0 = -1, dus geen spam."
       }
     ],
     "kern": "Een programma beoordeelt een bericht door de scores van zijn woorden op te tellen. Met meer voorbeelden worden de scores beter en maakt het minder fouten."
@@ -131,7 +131,7 @@
     "slug": "beslisboom",
     "titel": "Beslisboom",
     "stappen": 5,
-    "intro": "Een beslisboom is een rij vragen waarop je met ja of nee antwoordt, tot je bij een antwoord uitkomt. De computer krijgt die vragen niet van een mens: hij zoekt ze zelf uit voorbeelden. Links zie je het logboek van tien dagen: wat voor weer het was en of Sam toen naar het strand ging. Rechts groeit de boom. Klik op **Volgende** en lees onder de boom wat er gebeurt.",
+    "intro": "Een beslisboom is een rij ja-nee-vragen die eindigt bij een antwoord. De computer zoekt die vragen zelf uit tien dagen in een logboek: het weer, en of Sam naar het strand ging. Klik op **Volgende** en lees onder de boom wat er gebeurt.",
     "begrippen": [
       {
         "term": "Blad",
@@ -144,22 +144,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: welke vraag stelt de computer als eerste, en waarom? Klik daarna op **Volgende**.",
-        "antwoord": "**Schijnt de zon?** Die vraag splitst de tien dagen in vijf dagen waarop Sam nooit naar het strand ging (dag 4, 5, 8, 9 en 10) en vijf dagen waarop hij 3 keer ging en 2 keer niet. **Is het warm?** geeft twee groepen waarvan er één 3 keer strand en 3 keer thuis bevat: dat scheidt minder goed."
+        "vraag": "Welke vraag stelt de computer als eerste? Voorspel het en klik dan op **Volgende**.",
+        "antwoord": "**Schijnt de zon?** Zonder zon ging Sam nooit (dag 4, 5, 8, 9 en 10); met zon 3 keer wel en 2 keer niet. Die vraag splitst de dagen beter dan **Is het warm?**."
       },
       {
         "vraag": "De boom stelt nergens de vraag **Waait het?**. Waarom niet?",
-        "antwoord": "Die vraag splitst niets af. Bij de vijf zonnige dagen is Sam bij wind 1 keer gegaan en 1 keer thuisgebleven (dag 2 en 7), zonder wind 2 keer gegaan en 1 keer thuisgebleven (dag 1, 3 en 6). Beide groepen blijven gemengd, dus de vraag helpt niet."
+        "antwoord": "Die vraag helpt niet. Op de zonnige dagen met wind ging Sam 1 keer wel en 1 keer niet; zonder wind 2 keer wel en 1 keer niet. Beide groepen blijven gemengd."
       },
       {
-        "vraag": "Ga naar het eind. Wat voorspelt de boom voor de nieuwe dag, en op welke dagen uit het logboek is dat antwoord gebaseerd?",
-        "antwoord": "Thuisblijven. Het blad „Thuisblijven” na zon en niet warm bevat dag 6 en 7, en op beide dagen bleef Sam thuis."
+        "vraag": "Ga naar het eind. Wat voorspelt de boom voor de nieuwe dag?",
+        "antwoord": "Thuisblijven. Dat blad (zon, niet warm) bevat dag 6 en 7, en op beide dagen bleef Sam thuis."
       },
       {
         "vraag": "Wat voorspelt de boom voor een dag zonder zon, maar wel warm?",
-        "antwoord": "Thuisblijven. Zonder zon eindigt elk pad in het blad met dag 4, 5, 8, 9 en 10. Daar ging Sam nooit naar het strand, en de boom vraagt dan niets meer."
+        "antwoord": "Thuisblijven. Zonder zon kom je in het blad met dag 4, 5, 8, 9 en 10, en daar ging Sam nooit."
       }
     ],
-    "kern": "Een beslisboom is een rij ja-nee-vragen die de computer zelf uit voorbeelden haalt: telkens de vraag die de voorbeelden het schoonst splitst. Een nieuw voorbeeld volgt de vragen tot een blad en krijgt het antwoord dat daar bij de meeste voorbeelden hoorde."
+    "kern": "Een beslisboom is een rij ja-nee-vragen die de computer zelf uit voorbeelden haalt: steeds de vraag die de voorbeelden het best splitst. Een nieuwe dag volgt de vragen en krijgt het antwoord van de meeste voorbeelden in zijn blad."
   }
 ]

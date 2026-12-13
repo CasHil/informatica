@@ -334,7 +334,7 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af. Pas daarna laat
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2 en 4
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -346,9 +346,9 @@ Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 1 tot 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
-Havo: opdracht 2 (6 min) en 3 (2 min). Vwo: opdracht 2 (5 min) en 4a (3 min); 4b en 4c zijn huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
+Havo: opdracht 2 (6 min) en 3 (2 min). Vwo: opdracht 2 (5 min) en 4a en 4b (3 min); 4c tot en met 4e zijn huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
 -->
 
 ---
