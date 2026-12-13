@@ -19,9 +19,11 @@ Dit is uitleg van hoofdregels, geen juridisch advies. Beoordeel op de redenering
 
 ## Opdracht 1
 
-1. (T1) **Geen van beide.** Ze deed niets zonder toestemming behalve toevallig zien en melden, en kopieerde niets. Geen garantie, maar dit is de goede manier.
-2. (T1) **Allebei.** Binnendringen zonder toestemming en gegevens wissen is strafbaar; de schade moet vergoed worden.
-3. (T1) **Betalen.** Geen opzet, dus niet strafbaar. Er is een fout (te verwijten als niet getest), schade en verband: Daan kan moeten betalen.
+**a.** (T1) **Geen van beide.** Noor zag het gat per toeval, meldde het en kopieerde niets. Dat is geen binnendringen. Een garantie is er niet, maar zo hoort het.
+
+**b.** (T1) **Allebei.** Binnendringen zonder toestemming en gegevens wissen is strafbaar; de schade moet vergoed worden.
+
+**c.** (T1) **Betalen.** Geen opzet, dus niet strafbaar. Er is een fout (te verwijten als Daan niet testte), schade en verband: Daan kan moeten betalen.
 
 ## Opdracht 2
 
@@ -42,7 +44,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 3
 
-(T1) De vier vragen.
+**a.** (T1)
 
 | Vraag | Antwoord |
 | --- | --- |
@@ -51,25 +53,29 @@ Veelgemaakte fouten:
 | Is er schade? | Een beetje: voortgang in een gratis spel; weinig geld |
 | Komt de schade hierdoor? | Ja |
 
-(T2) Conclusie: schade is klein en de app is gratis, dus de kans dat Noor moet betalen is klein. Een leerling die "moet betalen" schrijft en dat onderbouwt met de vier vragen, mag goed gerekend worden. Een leerling die "nee, want het is gratis" schrijft zonder de vier vragen niet.
+**b.** (T2) De schade is klein en de app is gratis, dus de kans dat Noor moet betalen is klein. Een leerling die "moet betalen" schrijft en dat onderbouwt met de vier vragen, is goed. "Nee, want het is gratis" zonder de vier vragen is fout.
 
 ## Opdracht 4
 
-**a.** (T2) Strafrecht: vanaf 12 jaar kan je vervolgd worden; vaak volgt een jeugdsanctie of Halt; sinds 1 juli 2024 valt ook computervredebreuk onder Halt, met toestemming van de officier van justitie en bij bekentenis. Schade: Sam is 15, dus hij is zelf aansprakelijk (artikel 6:164 BW) en zijn ouders ook, tenzij hun niet te verwijten valt dat ze het gedrag van Sam niet hebben belet (artikel 6:169 lid 2 BW). Bron: Burgerlijk Wetboek Boek 6, art. 164 en 169; Wetboek van Strafvordering, art. 486; Besluit aanwijzing Halt-feiten 2024 (Stb. 2024, 173).
+**a.** (T2) Ja. Vanaf 12 jaar kun je vervolgd worden; vaak volgt een jeugdsanctie of Halt. Sinds 1 juli 2024 valt ook computervredebreuk onder Halt, met toestemming van de officier van justitie en als de jongere bekent. Bron: Wetboek van Strafvordering, art. 486; Besluit aanwijzing Halt-feiten 2024 (Stb. 2024, 173).
 
-**b.** (T2) Bij 17 jaar: het jeugdstrafrecht is de hoofdregel tot 18 jaar (bij 16 en 17 kan de rechter het volwassenenstrafrecht toepassen, op grond van de ernst van het feit, de persoonlijkheid van de dader of de omstandigheden; artikel 77b Sr). Voor schade: vanaf 16 alleen jijzelf. Ouders niet meer. Bron: Wetboek van Strafrecht, art. 77b; Burgerlijk Wetboek Boek 6, art. 169.
+**b.** (T2) Sam is 15, dus hij moet zelf betalen (artikel 6:164 BW) en zijn ouders ook, tenzij hun niet te verwijten valt dat ze het niet hebben belet (artikel 6:169 lid 2 BW). Bron: Burgerlijk Wetboek Boek 6, art. 164 en 169.
+
+**c.** (T2) Het jeugdstrafrecht blijft de hoofdregel tot 18 jaar. Bij 16 en 17 kan de rechter het volwassenenstrafrecht toepassen, door de ernst van het feit, de persoon van de dader of de omstandigheden (artikel 77b Sr). De schade betaalt Sam vanaf 16 alleen zelf; zijn ouders niet meer. Bron: Wetboek van Strafrecht, art. 77b; Burgerlijk Wetboek Boek 6, art. 169.
 
 ## Opdracht 5
 
-(I) Open, bij a, b en c. Voorbeelden:
+(I) Open. Voorbeelden:
 
-- Voor: toestemming is de grens; als goede bedoelingen genoeg waren, kan iedereen zeggen dat hij het goed bedoelde.
-- Tegen: wie een gat meldt zonder schade, wordt anders behandeld dan iemand die misbruik maakt; als dat beide strafbaar blijft, durven mensen niet te melden.
-- Een sterke leerling noemt beide kanten en zegt waarom de ander een punt heeft.
+**a.** Toestemming is een duidelijke grens. Als een goede bedoeling genoeg was, kon iedereen zeggen dat hij het goed bedoelde.
+
+**b.** Wie een gat meldt zonder iets stuk te maken, is dan net zo strafbaar als iemand die misbruik maakt. Dan durven mensen een gat niet meer te melden.
+
+**c.** Een sterke leerling kiest een kant en zegt waarom de andere kant ook een punt heeft.
 
 ## Opdracht 6
 
-(T1) Open. Let op: is het een echte meldpagina? Staan er regels (niets kopiëren, melden, niet openbaar maken)? Geen echte gaten gemeld.
+(T1) Open. Let op: is het een echte meldpagina? Bij b horen regels als niets kopiëren, alleen melden en niets openbaar maken. Er is geen echt gat gemeld.
 
 ## Exit-ticket
 
