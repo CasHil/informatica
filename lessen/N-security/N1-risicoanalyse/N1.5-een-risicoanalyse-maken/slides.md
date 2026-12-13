@@ -41,7 +41,7 @@ Overgang: "Dat was de kans. Vandaag zetten we hem naast iets anders, en kiezen w
 <RisicoMatrix :vast="0" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). De verzonnen zwemclub De Dolfijn heeft geld voor twee maatregelen. Zes zorgen, A tot en met F. Ik lees ze hardop voor.
+ONTDEKKEN (0:03 tot 0:06). Zwemclub De Dolfijn heeft geld voor twee maatregelen. Zes zorgen, A tot en met F. Ik lees ze hardop voor.
 In tweetallen kiezen ze twee letters en schrijven die op het wisbordje. Op mijn teken tegelijk omhoog. Ik tel de stemmen op het bord (A tot en met F, streepjes).
 Verwacht: de stemmen zijn verdeeld. Ik vraag aan een tweetal dat C koos en een tweetal dat D koos: "Waarom die?" Ze geven redenen als "dit gebeurt vaak" of "dit zou erg zijn". Ik zeg nog niet dat het twee vragen zijn.
 Ik laat het bord met de stemmen staan voor slide 5.
@@ -266,7 +266,7 @@ Ik ga alleen verder als controle 5 goed ging.
 - Havo: 3, 4a (A tot en met C), 4b
 - Vwo: 3a, 3b, 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -278,7 +278,7 @@ Lastig? Begin met 3a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2b. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 5 min opdracht 3, 5 min opdracht 4a (zorg A tot en met C) en 4b. Vwo: 1 min opstarten, 4 min opdracht 3a en 3b, 6 min opdracht 5.
 -->

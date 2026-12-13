@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Zes zorgen van een verzonnen zwemclub in een risicomatrix. De fasen:
+ * Zes zorgen van een zwemclub in een risicomatrix. De fasen:
  *   0  de zes zorgen als lijst (de matrix is nog leeg en onzichtbaar)
  *   1  de bolletjes gaan naar de kolom van hun kans (alleen kans)
  *   2  ze gaan naar het vakje van kans en gevolg (de matrix)
