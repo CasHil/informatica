@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-opmerking-die-helpt",
     "titel": "Een opmerking die helpt",
-    "intro": "Als je andermans code beoordeelt, helpt niet elke opmerking de maker verder. Hier heeft Sem een programma geschreven dat uitrekent hoeveel weken het duurt om een bedrag te sparen. Drie klasgenoten geven een opmerking: A, B en C. Links staat de code van Sem, rechts de opmerkingen. Klik op **Volgende** en kijk bij elke opmerking wat Sem er mee kan.",
+    "intro": "Sem schreef een programma dat uitrekent hoeveel weken het duurt om een bedrag te sparen. Drie klasgenoten geven een opmerking: A, B en C. Klik op **Volgende** en kijk bij elke opmerking wat Sem ermee kan.",
     "begrippen": [
       {
         "term": "Een goede opmerking",
@@ -21,7 +21,7 @@
         "antwoord": "Welke namen? En het gaat over Sem, niet over de code. Daardoor gaat Sem zich verdedigen."
       },
       {
-        "vraag": "Ga naar stap 3. Wat kan Sem met opmerking C, en welke regels licht hij op in de code?",
+        "vraag": "Ga naar stap 3. Wat kan Sem met opmerking C? Welke regels lichten op?",
         "antwoord": "Hij weet precies waar hij moet kijken: regel 4 en 5, de variabelen `w` en `s`, en wat hij kan doen: ze een betere naam geven. Hij verandert meteen die regels."
       },
       {
@@ -36,7 +36,7 @@
     "dia": 9,
     "slug": "een-code-beoordelen",
     "titel": "Een code beoordelen",
-    "intro": "Een goede beoordeling bekijkt de code op drie punten: werkt hij, is hij leesbaar en is hij getest. Bij elk punt geef je een opmerking met waar je keek, wat je merkte en wat je voorstelt. Hier beoordeelt iemand het spaarprogramma van Sem, hardop. Klik op **Volgende** en kijk hoe elke opmerking is opgebouwd.",
+    "intro": "Iemand beoordeelt het spaarprogramma van Sem op drie criteria: werkt het, is het leesbaar en is het getest? Klik op **Volgende** en kijk hoe elke opmerking is opgebouwd.",
     "begrippen": [
       {
         "term": "Beoordelen op drie criteria",
@@ -65,7 +65,7 @@
         "antwoord": "100 en 101 euro: 100 is precies 10 weken (True), 101 is 11 weken (False). De test in het programma kijkt alleen naar een gewoon geval."
       }
     ],
-    "kern": "Je beoordeelt op werkt, leesbaar en getest. Elke opmerking zegt waar je keek, wat je merkte en wat zou helpen, en gaat over de code en nooit over de maker.",
+    "kern": "Je beoordeelt op werkt, leesbaar en getest. Elke opmerking zegt waar, wat je merkte en wat zou helpen, en gaat over de code, niet over de maker.",
     "props": {
       "stappen": [
         {
@@ -108,7 +108,7 @@
     "dia": 11,
     "slug": "tips-verwerken",
     "titel": "Tips verwerken",
-    "intro": "Krijg je tips op je code, dan beslis je zelf wat je ermee doet. Je kunt een tip overnemen, niet overnemen (met een reden die de ander kan lezen) of navragen als je hem niet snapt. Sem heeft drie tips gekregen op zijn spaarprogramma. Klik op **Volgende** en kijk wat hij per tip besluit.",
+    "intro": "Sem kreeg drie tips op zijn spaarprogramma. Bij elke tip kiest hij: overnemen, niet overnemen met een reden, of navragen. Klik op **Volgende** en kijk wat hij besluit.",
     "begrippen": [
       {
         "term": "Overnemen, niet overnemen of navragen",
@@ -129,7 +129,7 @@
         "antwoord": "Navragen: welke naam wordt bedoeld? Snap je een tip niet, dan vraag je het na."
       },
       {
-        "vraag": "Je vindt een tip onnodig. Leg je uit waarom het zo moet, laat je hem liggen, of schrijf je een reden op?",
+        "vraag": "Je vindt een tip onnodig. Wat doe je ermee?",
         "antwoord": "Je schrijft een reden op. Uitleggen is jezelf verdedigen, en liggen laten betekent dat de beoordelaar niet weet of je hem gelezen hebt."
       }
     ],

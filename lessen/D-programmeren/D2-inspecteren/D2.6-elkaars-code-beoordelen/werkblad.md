@@ -2,8 +2,6 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Je beoordeelt code op drie **criteria**:
 
 | criterium | de vraag | waar kijk je? |
@@ -12,13 +10,13 @@ Je beoordeelt code op drie **criteria**:
 | **leesbaar** | Kan een ander het lezen? Staat er iets dubbel? | Je leest de code: de vijf vragen van D1.20, en D2.5 |
 | **getest** | Staan er tests? Welke soorten: gewoon, rand, ongeldig? | Je leest de tests in de code en op de eindbalans (D2.3) |
 
-Een bruikbare opmerking heeft drie delen:
-
-1. **Waar**: de regel of de functie.
-2. **Wat ik merkte**: als gebruiker (wat ik deed, wat ik verwachtte, wat er gebeurde), als lezer of als tester.
-3. **Voorstel**: wat zou helpen? Bij een **top**: wat de makers moeten houden.
-
-Schrijf over de code, niet over de makers. "De naam `s` zegt niet wat erin zit", niet "je bent slordig".
+> **Zo schrijf je een opmerking.** Een bruikbare opmerking heeft drie delen:
+>
+> 1. **Waar**: de regel of de functie.
+> 2. **Wat ik merkte**: als gebruiker (wat ik deed, wat ik verwachtte, wat er gebeurde), als lezer of als tester.
+> 3. **Voorstel**: wat zou helpen? Bij een **top**: wat de makers moeten houden.
+>
+> Schrijf over de code, niet over de makers: "De naam `s` zegt niet wat erin zit", niet "je bent slordig".
 
 ## Het programma van Sem
 
@@ -44,7 +42,7 @@ Schrijf over de code, niet over de makers. "De naam `s` zegt niet wat erin zit",
 
 Het programma print `5 True`. De eisen: het programma zegt hoeveel weken je moet sparen voor een doel, en of dat binnen tien weken lukt.
 
-## Ontdekken: jij bent Sem
+## Ontdekken: welke opmerking helpt Sem?
 
 Drie klasgenoten schreven een opmerking bij het programma.
 
@@ -52,35 +50,35 @@ Drie klasgenoten schreven een opmerking bij het programma.
 - B: "Je bent echt slordig met namen."
 - C: "Regel 4 en 5: ik moest de hele lus lezen om te snappen dat `s` het gespaarde geld is. Misschien `gespaard`?"
 
-**a.** (uitleggen) Wat verander je als Sem bij elke opmerking? Schrijf een regelnummer, of een streep als je het niet weet.
+**a.** Stel dat jij Sem bent. Wat verander je bij elke opmerking? Schrijf een regelnummer, of een streep als je het niet weet.
 
 A: ............  B: ............  C: ............
 
-**b.** (uitleggen) Wat heeft opmerking C dat A en B niet hebben?
+**b.** Wat heeft opmerking C dat A en B niet hebben?
 
 ............................................................................................
 
-## Opdracht 1: samen, het programma van Sem beoordelen
+## Opdracht 1: beoordeel samen het programma van Sem
 
-**a.** (schrijven) Een top bij leesbaar. Die doen we samen.
-
-............................................................................................
-
-**b.** (schrijven) Een tip bij leesbaar over de functie `kan` (regel 11 tot en met 14). Met de drie delen.
+**a.** Schrijf een top bij leesbaar. Deze doet je docent voor.
 
 ............................................................................................
 
-............................................................................................
-
-**c.** (schrijven) Een tip bij getest over de functie `kan`. Met de drie delen. Schrijf hem ook op je wisbordje.
+**b.** Schrijf een tip bij leesbaar over de functie `kan` (regel 11 tot en met 14), met de drie delen.
 
 ............................................................................................
 
 ............................................................................................
 
-## Opdracht 2: het beoordelingsformulier (havo en vwo)
+**c.** Schrijf een tip bij getest over de functie `kan`, met de drie delen. Zet hem ook op je wisbordje.
 
-(schrijven) Jullie beoordelen samen het programma van een ander tweetal. Kijk op de lijst bij de deur welk programma. Schuif door naar die computer. Lees eerst hun eisen en eindbalans (het werkblad van D1.25 naast de computer).
+............................................................................................
+
+............................................................................................
+
+## Opdracht 2: beoordeel het programma van een ander tweetal
+
+Op de lijst bij de deur staat welk programma jullie samen beoordelen. Schuif door naar die computer. Lees eerst hun eisen en eindbalans: het werkblad van D1.25 naast de computer.
 
 | wat | tijd |
 | --- | --- |
@@ -106,9 +104,9 @@ Hulp, als je vastloopt: "Op regel … merkte ik dat … Misschien …?"
 
 Laat het formulier na tien minuten naast de computer liggen. Ga terug naar je eigen programma.
 
-## Opdracht 3: feedback ontvangen (havo en vwo)
+## Opdracht 3: lees de feedback op je eigen programma
 
-(uitleggen) Lees het formulier dat bij je eigen programma ligt. Eerst alles lezen. Leg niets uit aan de beoordelaars: zij schreven op wat zij merkten, en dat is waar, ook als jij het anders bedoelde.
+Lees eerst het hele formulier dat bij je eigen programma ligt. Leg niets uit aan de beoordelaars: zij schreven op wat zij merkten, en dat is waar, ook als jij het anders bedoelde.
 
 Kies bij elke tip een besluit: **overnemen**, **niet overnemen** (schrijf de reden op) of **navragen** (schrijf je vraag op).
 
@@ -121,30 +119,30 @@ Kies bij elke tip een besluit: **overnemen**, **niet overnemen** (schrijf de red
 
 Welke top verraste je? ............................................................
 
-## Opdracht 4: verwerken (huiswerk: havo één tip, vwo twee)
+## Opdracht 4: verwerk de tips
 
-(schrijven) Verwerk de tips die je overneemt. Vwo: één van de twee is herschrijven (D2.5).
+Verwerk de tips die je overneemt: havo één tip, vwo twee, waarvan één herschrijven is.
 
 1. Bewaar een kopie en voer alle tests uit.
 2. Is het een wens (het gedrag verandert)? Schrijf eerst de test erbij. Is het herschrijven? Dan blijven de tests gelijk.
-3. Eén stap, alle tests. Rood? Terug.
+3. Zet één stap en voer alle tests uit. Mislukt er een, draai de stap dan terug.
 
-| tip | wens of herschrijven? | wat ik veranderde | alle tests groen? |
+| tip | wens of herschrijven? | wat ik veranderde | slagen alle tests? |
 | --- | --- | --- | --- |
 | | | | |
 | | | | |
 
-## Opdracht 5: feedback op de feedback (vwo huiswerk; havo extra)
+## Opdracht 5: geef feedback op de feedback (vwo)
 
-(schrijven) Schrijf de beoordelaars één bericht van twee zinnen: welke opmerking hielp jullie het meest, en waarom? Gebruik zelf de drie delen.
-
-............................................................................................
+Schrijf de beoordelaars een bericht van twee zinnen: welke opmerking hielp jullie het meest, en waarom? Gebruik zelf de drie delen.
 
 ............................................................................................
 
-## Opdracht 6: extra, terugblik op D2
+............................................................................................
 
-(uitleggen) Schrijf bij elke les van D2 één ding dat je bij je eigen programma hebt gedaan of nu anders zou doen.
+## Opdracht 6: kijk terug op D2 (extra)
+
+Schrijf bij elke les van D2 één ding dat je bij je eigen programma hebt gedaan of nu anders zou doen.
 
 | les | wat ik ermee doe |
 | --- | --- |
@@ -155,6 +153,3 @@ Welke top verraste je? .........................................................
 | D2.5 herschrijven | |
 | D2.6 beoordelen | |
 
-## Exit-ticket
-
-Op het briefje dat je bij de deur inlevert.

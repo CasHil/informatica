@@ -352,14 +352,14 @@ Heeft minder dan 80% het goed, dan schrijf ik drie bordjes over op het bord en w
 
 - Beoordeel een ander tweetal; vwo ook opbouw
 - Samen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Formulier blijft liggen. Klaar? Opdracht 6
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN deel 1 (0:31 tot 0:41). Werkblad opdracht 2. Begin pas als controle 4 goed ging. Anders eerst één goede tip bij getest op het bord, de klas wijst de drie delen aan.
-Ik zeg de zes punten: wat (opdracht 2, per criterium één tip en minstens één top; vwo ook de opbouw), hoe (samen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten, daarna vier minuten voor opdracht 3), hulp (hulpkaart, buur, ik), het werk (het formulier blijft liggen en gaat naar de makers, zonder cijfer) en klaar (opdracht 6). Schuif twee computers door, zie de lijst.
+Ik zeg de zes punten: wat (opdracht 2, per criterium één tip en minstens één top; vwo ook de opbouw), hoe (samen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten, daarna vier minuten voor opdracht 3), hulp (buur, dan ik), het werk (het formulier blijft liggen en gaat naar de makers, zonder cijfer) en klaar (opdracht 6). Schuif twee computers door, zie de lijst.
 Wie bij controle 4 onder de balk bleef, schrijft eerst met mij één tip bij getest uit.
 Tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort (de lijst bij de deur). De eindbalans van D1.25 ligt naast elke computer.
 Werkt: gebruik twee eisen van de eindbalans, een rand en iets ongeldigs. Leesbaar: de vijf vragen, en is er iets dubbel? Getest: de tests in de code en op de eindbalans. Laatste twee minuten: opschrijven en nalezen.
