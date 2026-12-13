@@ -307,12 +307,12 @@ Heeft minder dan 80% het goed, doe dan 1d samen op het bord en laat daarna pas z
 
 - Havo: 2, 3 en 4
 - Vwo: 3, 4 en 5a
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7 of 8. Thuis: 6.
+Klaar? Opdracht 7 of 5e. Thuis: 6.
 
 </div>
 
@@ -320,11 +320,11 @@ Klaar? Opdracht 7 of 8. Thuis: 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 8).
-Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 6 doe je thuis) en klaar (opdracht 7 of 5e).
+Wie bij controle 4 of 5 fout had, begint met mij aan opdracht 3. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 is op de computer: het programma van de filmmarathon. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: / gebruiken waar // moet, en int() vergeten bij de invoer.
-Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b en 5c. Opdracht 6 is voor iedereen. Opdracht 7 en 8 zijn extra.
+Huiswerk: havo maakt opdracht 4 af, vwo opdracht 5b tot en met 5d. Opdracht 6 is voor iedereen. Opdracht 7 en 5e zijn extra.
 -->
 
 ---
