@@ -253,7 +253,7 @@ clicks: 1
 
 # Samen: schrijf in O-notatie
 
-Werkblad opdracht 1. Rij a doen we samen.
+Werkblad opdracht 1a. De eerste rij doen we samen.
 
 | stappen | O-notatie |
 | --- | --- |
@@ -268,8 +268,8 @@ Een algoritme met 2ⁿ stappen: n = 40 kost 18 minuten. De computer wordt 1024 k
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37), doel 1 en 2. Werkblad opdracht 1. Rij a op het bord (ik doe): grootste term 5n³, factor weg: O(n³). Rij b in tweetallen (wij doen): O(n²). Rij c alleen (jij doet): O(2ⁿ), want 2ⁿ wint van n⁵.
-Daarna klik ik en schrijft iedereen het antwoord op het wisbordje: 1024 keer sneller is 10 keer verdubbelen (2¹⁰ = 1024), dus 10 erbij: n = 50. Goed: 50.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37), doel 1 en 2. Werkblad opdracht 1. De eerste rij op het bord (ik doe): grootste term 5n³, factor weg: O(n³). De tweede rij in tweetallen (wij doen): O(n²). De derde rij alleen (jij doet): O(2ⁿ), want 2ⁿ wint van n⁵.
+Daarna klik ik en schrijft iedereen het antwoord op opdracht 1b op het wisbordje: 1024 keer sneller is 10 keer verdubbelen (2¹⁰ = 1024), dus 10 erbij: n = 50. Goed: 50.
 Wie 1024 × 40 schrijft, denkt lineair. Wie 41 of 42 schrijft, telt niet door: 1024 is tien verdubbelingen.
 Heeft minder dan 80% het goed, ga dan terug naar slide 7 en laat de rij 30, 31, 40, 50 zien.
 -->
@@ -281,11 +281,11 @@ Heeft minder dan 80% het goed, ga dan terug naar slide 7 en laat de rij 30, 31, 
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 3a, 4, 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 6. Ik kijk mee.
+Klaar? Maak opdracht 6.
 
 </div>
 
@@ -293,9 +293,9 @@ Klaar? Opdracht 6. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Ik begin pas als controle 3, 4 en 5 goed gingen. De klas werkt op papier en een rekenmachine mag.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a (basis) of 3a (verdieping). Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c, 5b en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
+Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c tot en met 4e, 5b en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
 -->
 
 ---

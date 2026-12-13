@@ -2,9 +2,9 @@
 
 ## Opdracht 1
 
-**a.** (T1) O(n³). **b.** (T1) O(n²). **c.** (T1) O(2ⁿ): elke macht van n verliest uiteindelijk van 2ⁿ.
+**a.** (T1) O(n³); O(n²); O(2ⁿ), want elke macht van n verliest uiteindelijk van 2ⁿ.
 
-**d.** (T2) 1024 keer sneller is tien keer verdubbelen van het budget (2¹⁰ = 1024), dus tien n erbij: **n = 50**. Controle: 2⁵⁰ stappen is ongeveer 1,13 · 10¹⁵; op een computer van 1024 · 10⁹ stappen per seconde is dat ongeveer 1100 seconden, ruim 18 minuten.
+**b.** (T2) 1024 keer sneller is tien keer verdubbelen van het budget (2¹⁰ = 1024), dus tien n erbij: **n = 50**. Controle: 2⁵⁰ stappen is ongeveer 1,13 · 10¹⁵; op een computer van 1024 · 10⁹ stappen per seconde is dat ongeveer 1100 seconden, ruim 18 minuten.
 
 ## Opdracht 2
 
@@ -18,7 +18,9 @@
 
 **b.** (T1) Eén miljoen keer sneller: 1,15 · 10⁹ / 10⁶ = ongeveer 1150 seconden, dus ongeveer 19 minuten.
 
-**c.** (T2) 2⁸⁰ is 2²⁰ ≈ 10⁶ keer zoveel als 2⁶⁰. Het voordeel van de snelle computer is weer weg: 1,2 · 10²⁴ / (10⁹ · 10⁶) = 1,2 · 10⁹ seconden, dus ongeveer 38 jaar. Bij n gaan er twintig bij: dat maakt het voordeel van een miljoen keer snellere computer weer ongedaan.
+**c.** (T2) 1,2 · 10²⁴ / (10⁹ · 10⁶) = 1,2 · 10⁹ seconden, dus ongeveer 38 jaar.
+
+**d.** (T2) 2⁸⁰ is 2²⁰ ≈ 10⁶ keer zoveel als 2⁶⁰. Twintig erbij bij n maakt het voordeel van een miljoen keer snellere computer dus weer ongedaan.
 
 ## Opdracht 3
 
@@ -30,7 +32,7 @@
 
 ## Opdracht 4
 
-**a.** (T1)
+**a.** (T1) Bij n = 8 en n = 9, niet bij n = 7.
 
 | n | 3n² + 5n + 20 | 4n² |
 | --- | --- | --- |
@@ -42,7 +44,11 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 **b.** (T2) n = 4: 3 · 16 + 20 + 20 = 88, en 5n² = 80: 88 > 80. n = 5: 75 + 25 + 20 = 120, en 5n² = 125: 120 ≤ 125. Dus vanaf n = 5 geldt het (n₀ = 5, c = 5).
 
-**c.** (I) n² is O(n³): neem c = 1, n₀ = 1: n² ≤ n³ voor n ≥ 1. n² is niet O(n): n² / n = n wordt willekeurig groot, dus geen vaste c werkt. Binair zoeken is ook O(n), want log n ≤ n; het is een bovengrens, maar niet de strakste. We schrijven O(log n) omdat het de kleinste passende klasse is en dus iets zegt over de echte groei.
+**c.** (I) Ja: neem c = 1 en n₀ = 1, want n² ≤ n³ voor n ≥ 1.
+
+**d.** (I) Nee: n² / n = n wordt willekeurig groot, dus geen vaste c werkt.
+
+**e.** (I) O is een bovengrens, en log n ≤ n, dus O(n) klopt ook. Maar O(log n) is de kleinste klasse die past, en zegt dus het meest over de echte groei.
 
 ## Opdracht 5
 
@@ -52,11 +58,13 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 ## Opdracht 6
 
-**a.** (T1) 2¹⁰ = 1024; 2²⁰ = 1 048 576; 2³⁰ = 1 073 741 824; 2⁴⁰ ≈ 1,1 · 10¹². Bij elk cadeau erbij kun je elke bestaande combinatie met of zonder dat cadeau maken, dus twee keer zoveel.
+**a.** (T1) 2¹⁰ = 1024; 2²⁰ = 1 048 576; 2³⁰ = 1 073 741 824; 2⁴⁰ ≈ 1,1 · 10¹².
 
-**b.** (T1) n = 40: ongeveer 1100 seconden, dus 18 minuten. n = 50: ongeveer 1,1 · 10⁶ seconden, dus ongeveer 13 dagen.
+**b.** (T2) Elke combinatie die er al was, kun je maken met of zonder het nieuwe cadeau. Dat zijn er dus twee keer zoveel.
 
-**c.** (I) Bij 100 cadeaus zijn het 2¹⁰⁰ combinaties: bijna 3000 keer de leeftijd van het heelal. Je zoekt een slimmer algoritme dat niet alle combinaties bekijkt (bijvoorbeeld door na te gaan welke combinaties je kunt overslaan). Voor dit soort problemen (rugzakprobleem) is een snel algoritme niet altijd bekend; dat komt terug in keuzethema G (les G1.6, P en NP), als de klas dat thema kiest.
+**c.** (T1) n = 40: ongeveer 1100 seconden, dus 18 minuten. n = 50: ongeveer 1,1 · 10⁶ seconden, dus ongeveer 13 dagen.
+
+**d.** (I) Bij 100 cadeaus zijn het 2¹⁰⁰ combinaties: op deze computer bijna 3000 keer de leeftijd van het heelal. Je zoekt een slimmer algoritme dat niet alle combinaties bekijkt (bijvoorbeeld door na te gaan welke combinaties je kunt overslaan). Voor dit soort problemen (rugzakprobleem) is een snel algoritme niet altijd bekend; dat komt terug in keuzethema G (les G1.6, P en NP), als de klas dat thema kiest.
 
 ## Opdracht 7
 
