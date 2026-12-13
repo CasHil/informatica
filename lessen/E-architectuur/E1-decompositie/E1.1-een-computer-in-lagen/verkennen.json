@@ -4,10 +4,10 @@
     "dia": 5,
     "slug": "drie-lagen-van-een-computer",
     "titel": "De drie lagen van een computer",
-    "intro": "Een computer of telefoon is te ingewikkeld om in één keer te begrijpen. Het helpt om de onderdelen in **lagen** te leggen: wat iets nodig heeft om te werken, ligt eronder. Je ziet twaalf kaartjes met onderdelen en programma's door elkaar. Vraag je bij elk kaartje af wat het nodig heeft om te werken. Klik daarna op **Volgende**: elke stap legt één laag neer, van onder naar boven.",
+    "intro": "Je ziet twaalf kaartjes met onderdelen en programma's door elkaar. Bedenk bij elk kaartje wat het nodig heeft om te werken. Klik daarna op **Volgende**: elke stap legt één laag neer, van onder naar boven.",
     "opdrachten": [
       {
-        "vraag": "Bedenk eerst voor jezelf: waarom ligt Windows onder WhatsApp en niet erboven? Klik daarna door tot het einde.",
+        "vraag": "Waarom ligt Windows onder WhatsApp? Bedenk het eerst zelf en klik daarna door tot het einde.",
         "antwoord": "WhatsApp heeft een besturingssysteem nodig om te draaien. Windows heeft WhatsApp niet nodig. Wat iets anders nodig heeft, ligt erboven."
       },
       {
@@ -53,10 +53,10 @@
     "component": "Lagenreis",
     "slug": "opslaan-door-de-lagen",
     "titel": "Opslaan door de lagen",
-    "intro": "Een computer bestaat uit drie lagen: onderdelen die je kunt aanraken (de **fysieke laag**), het besturingssysteem dat ze aanstuurt (de **logische laag**) en de programma's waar jij mee werkt (de **toepassingslaag**). Een programma praat nooit zelf met een onderdeel: het geeft zijn vraag door aan de laag eronder. Je typt hier een werkstuk in Word en klikt op Opslaan. De laag waar het nu gebeurt, kleurt donker. Klik op **Volgende** en let op de pijl: die laat zien welke kant de vraag of het antwoord op gaat.",
+    "intro": "Je typt een werkstuk in Word en klikt op Opslaan. De laag waar het nu gebeurt, kleurt donker. Klik op **Volgende** en volg de pijl.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: praat Word rechtstreeks met de opslagchip? Klik daarna op **Volgende** tot de opslagchip aan de beurt is.",
+        "vraag": "Praat Word rechtstreeks met de opslagchip? Voorspel het eerst en klik dan door tot de opslagchip aan de beurt is.",
         "antwoord": "Nee. Word geeft de vraag eerst aan het besturingssysteem (logische laag). Pas dat stuurt de opslagchip aan."
       },
       {
@@ -64,8 +64,8 @@
         "antwoord": "Stap 3: de opslagchip krijgt de bits. Stap 4: de opslagchip schrijft de bits."
       },
       {
-        "vraag": "Klik door tot het einde. In welke richting gaat de vraag, en in welke richting het antwoord?",
-        "antwoord": "De vraag gaat omlaag: van toepassing naar logische laag naar fysieke laag. Het antwoord ('gelukt') komt omhoog, laag voor laag, tot Word laat zien: opgeslagen."
+        "vraag": "Klik door tot het einde. Welke kant gaat de vraag op, en welke kant het antwoord?",
+        "antwoord": "De vraag gaat omlaag: van de toepassingslaag via de logische laag naar de fysieke laag. Het antwoord komt laag voor laag omhoog, tot Word laat zien: opgeslagen."
       },
       {
         "vraag": "Springt het antwoord ooit een laag over?",
