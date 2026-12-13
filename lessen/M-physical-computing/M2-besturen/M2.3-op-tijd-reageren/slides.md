@@ -107,7 +107,7 @@ clicks: 3
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen na het spel, zodat ze het idee zelf al gevonden hebben.
 Waarom dit ertoe doet: een slagboom, een airbag, een liftdeur en een robotarm hebben allemaal een tijd waarbinnen het moet gebeuren. Een besturing die te laat is, is net zo fout als een besturing die niets doet.
-Elk doel heeft een werkwoord en zegt hoe je het laat zien: uitrekenen (opdracht 1b en 2, exit-ticket 1), berekenen (controle 2 en 4, exit-ticket 2) en schrijven (exit-ticket 3). Bij het exit-ticket kom ik erop terug.
+Elk doel heeft een werkwoord en zegt hoe je het laat zien: uitrekenen (opdracht 1d en 2, exit-ticket 1), berekenen (controle 2 en 4, exit-ticket 2) en schrijven (exit-ticket 3). Bij het exit-ticket kom ik erop terug.
 -->
 
 ---
@@ -145,7 +145,7 @@ Klik 1: "Eerst wat ik niet kan veranderen. De boom heeft 2000 ms nodig om te ope
 Klik 2: "Wat overblijft is voor mijn sleep: 3500 min 2000 is 1500 ms. Waarom de hele sleep? De auto kan net na mijn blik aankomen. Dan wacht hij een hele sleep op de volgende blik. Dat is het slechtste geval."
 Klik 3: "Ik test sleep(1000). Slechtste geval: 1000 wachten op de blik en 2000 openen is 3000. Dat is minder dan 3500. Past."
 Klik 4: "Ik test sleep(2000). Slechtste geval 2000 plus 2000 is 4000. Dat is meer dan 3500. Past niet."
-Ik zeg erbij: "Ik reken met het slechtste geval. Een run waarin het toevallig goed gaat, bewijst niets." (Terug naar opdracht 3 op het werkblad.)
+Ik zeg erbij: "Ik reken met het slechtste geval. Een run waarin het toevallig goed gaat, bewijst niets." (Dat komt terug in opdracht 3b van het werkblad.)
 Ik zeg ook: "Met sleep bedoel ik de hele ronde. Rekent je programma 20 ms, dan is de ronde sleep plus 20." (Ronde = sleep plus rekentijd; de rekentijd is meestal klein.)
 Ik spreek de formule uit: de slechtste reactietijd is de ronde plus de tijd van de actuator, en die is hoogstens gelijk aan de deadline.
 -->
@@ -226,38 +226,32 @@ Binnen 600 ms moet de deur stilstaan. De motor stopt 150 ms nadat het programma 
 <Keuze :opties="['150 ms', '450 ms', '600 ms', '750 ms']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Werkblad opdracht 1a, daarna 1b.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Werkblad opdracht 1: eerst de liftdeur samen, dan de robotarm alleen.
 Ik doe, wij doen, jij doet. Ik deed de slagboom. Nu doen we de lift samen: de klas zegt de stappen, ik schrijf ze op het bord: deadline, minus actuator, is de grootste sleep.
 De klas houdt de wisbordjes tegelijk omhoog. Goed is B: 600 min 150 is 450.
 Wie A kiest, neemt de tijd van de motor als sleep. Wie C kiest, vergeet de motor. Wie D telt erbij op in plaats van af.
-Dan klik ik en maken we 1a af: welke van sleep 1000, 500, 400, 100 voldoen? (400 en 100; 500 is te lang.)
-Daarna 1b alleen (2 minuten): een robotarm, deadline 300, motor 100. Antwoord 200. Ik loop rond en kijk of ze 300 min 100 doen.
-Heeft minder dan 80% 1b goed, dan geef ik nog één voorbeeld op het bord voor het zelfstandig werken.
+Dan klik ik en maken we 1a en 1b af: welke van sleep 1000, 500, 400, 100 voldoen? (400 en 100; 500 is te lang.)
+Daarna 1c en 1d alleen (2 minuten): een robotarm, deadline 300, motor 100. Antwoord 200. Ik loop rond en kijk of ze 300 min 100 doen.
+Heeft minder dan 80% 1c goed, dan geef ik nog één voorbeeld op het bord voor het zelfstandig werken.
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2, 3a, 4a, 4b
-- Vwo: 2, 3a, 5a
+- Havo: opdracht 2, 3a, 4a en 4b
+- Vwo: opdracht 2, 3a en 5a
 - De eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik kijk mee. De rest is huiswerk. Klaar? Maak opdracht 6.
-
-</div>
+- De rest is huiswerk
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route: havo 2, 3a, 4a en 4b; vwo 2, 3a en 5a; vond je opdracht 1b lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; de rest is huiswerk) en klaar (opdracht 6). Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Opdracht 3 heeft een computer nodig met sim_microbit.py, scenarios.py en slagboom_les.py in één map. De klas begint op papier (opdracht 2) en start de computer in de tweede helft.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Zonder computer: ik draai de simulatie op het scherm voor opdracht 3a en de leerling noteert.
-Havo: 2a tot en met 2d (3 min), 3a (6 min), 4a en 4b (3 min). Vwo: 2a tot en met 2d, 3a, 5a. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 25).
+ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 1c en 1d klassikaal.
+Ik zeg de route: havo 2, 3a, 4a en 4b; vwo 2, 3a en 5a. Vond je opdracht 1 lastig, dan begin je bij mij. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst je buur, dan ik.
+Opdracht 3 heeft een computer nodig met sim_microbit.py, scenarios.py en slagboom_les.py in één map. De klas begint op papier met opdracht 2 en start de computer daarna. Zonder computer start ik het programma op het scherm.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".
+Wie klaar is, maakt opdracht 6. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 30).
 -->
 
 ---
