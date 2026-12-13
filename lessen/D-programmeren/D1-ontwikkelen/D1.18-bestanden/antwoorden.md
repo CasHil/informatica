@@ -1,13 +1,8 @@
 # Antwoorden D1.18: Bestanden lezen en schrijven
 
-Alle code is uitgevoerd met Python 3.13. Foutmeldingen zijn die van Python 3.11 en nieuwer.
+Alle code is uitgevoerd met Python 3.11 of nieuwer.
 
 In deze antwoorden staat `\n` voor het regeleinde, als het ertoe doet waar het precies staat.
-
-## Ontdekken (slide 3 en 4)
-
-- De eerste keer print het gastenboek `Gasten: ['Sam']`. De tweede keer `Gasten: ['Noor']`. Sam is weg: de lijst stond in het geheugen, dat wordt leeg als het programma stopt, en regel 1 maakt bij de start weer een lege lijst.
-- Op het wisbordje: vóór het stopt moet het spel de highscore opschrijven op een plek die blijft (een bestand). Bij de start moet het die plek teruglezen. "Opslaan" is goed als de leerling ook kan zeggen waar.
 
 ## Opdracht 1
 
@@ -54,11 +49,13 @@ Veelgemaakte fouten:
 
 Kan de leerling het bestand niet vinden, dan is het programma niet bewaard, of in een andere map bewaard dan gedacht.
 
-**b.** (T2) Na nog een keer uitvoeren met `"w"`: nog steeds 3 regels. `"w"` maakt het bestand eerst leeg en schrijft dan de drie hobby's opnieuw. Met `"a"`, twee keer uitgevoerd: 9 regels (3, dan 6, dan 9). `"a"` laat staan wat er staat en schrijft erachter.
+**b.** (T1) Nog steeds 3 regels. `"w"` maakt het bestand eerst leeg en schrijft dan de drie hobby's opnieuw.
 
-**c.** (T2) Eén regel: `voetbalgamentekenen`. `write` schrijft precies de tekens die je geeft. Zonder `\n` komt de volgende tekst er direct achter.
+**c.** (T2) 9 regels (3, dan 6, dan 9). `"a"` laat staan wat er staat en schrijft erachter; `"w"` begint steeds opnieuw.
 
-**d.** (T1)
+**d.** (T2) Eén regel: `voetbalgamentekenen`. `write` schrijft precies de tekens die je geeft. Zonder `\n` komt de volgende tekst er direct achter.
+
+**e.** (T1)
 
 ```python
 with open("hobbys.txt", encoding="utf-8") as bestand:
@@ -94,11 +91,11 @@ Noor
 Daan
 ```
 
-De modus is `"a"`: de namen van de vorige keren moeten blijven staan. Met `"w"` staat er steeds alleen de laatste naam in. `"a"` maakt het bestand ook aan als het nog niet bestaat, dus de eerste keer gaat het vanzelf goed.
+Let op: twee keer `with open`, eerst om te schrijven en daarna om te lezen. Lezen en schrijven in hetzelfde blok doen we niet.
 
-Punten om op te letten: twee keer `with open`, eerst om te schrijven en daarna om te lezen. Lezen en schrijven in hetzelfde blok doen we niet.
+**b.** (T1) `"a"`: de namen van de vorige keren moeten blijven staan. Met `"w"` staat er steeds alleen de laatste naam in. `"a"` maakt het bestand ook aan als het nog niet bestaat.
 
-**b.** (T2)
+**c.** (T2)
 
 ```python
 naam = input("Wie ben jij? ")
@@ -116,7 +113,7 @@ print("Er zijn", teller, "gasten.")
 
 `teller = 0` staat vóór de lus, zoals het totaal in D1.8. De teller staat na het blok van `with` nog gewoon in het geheugen.
 
-**c.** (I) Eén mogelijke oplossing:
+**d.** (I) Eén mogelijke oplossing:
 
 ```python
 naam = input("Wie ben jij? ")
@@ -145,9 +142,9 @@ print("Er zijn", teller, "gasten.")
 
 Zonder `strip()` bij het inlezen werkt `if naam in gasten` nooit: in de lijst staat dan `"Sam\n"`, en dat is een andere tekst dan `"Sam"`. Dit is de fout die bij deze opdracht het meest voorkomt.
 
-`in` kennen de leerlingen uit D1.16 als vraag of een sleutel in een dictionary zit. Bij een lijst vraagt het of iets een element is (tip 1).
+`in` kennen de leerlingen uit D1.16 bij een dictionary. Bij een lijst vraagt het of iets een element is.
 
-Zonder tip 2 geeft de eerste keer uitvoeren in een lege map: `FileNotFoundError: [Errno 2] No such file or directory: 'gasten.txt'`.
+Zonder de regels met `"a"` en `write("")` geeft de eerste keer uitvoeren in een lege map: `FileNotFoundError: [Errno 2] No such file or directory: 'gasten.txt'`.
 
 ## Opdracht 4
 
@@ -162,32 +159,32 @@ Precies: `eentwee\ndrie\n`. Achter `een` staat geen regeleinde.
 
 **b.** (T1) Eén regel: `vier`. `"w"` maakt het bestand elke keer eerst leeg. Twee keer uitvoeren geeft hetzelfde als één keer.
 
-**c.** (T2) `5 4`. In `regel` zit `"vier\n"`: vier letters en het regeleinde, samen vijf tekens. `strip()` haalt het regeleinde eraf: vier tekens.
+**c.** (T1) `5 4`.
 
-**d.** (T2) Het bestand is geopend zonder modus, dus om te lezen. Dan mag je er niet in schrijven. Oplossing: de modus erbij zetten, `"a"` om erachter te schrijven of `"w"` om opnieuw te beginnen.
+**d.** (T2) In `regel` zit `"vier\n"`: vier letters en het regeleinde, samen vijf tekens. `strip()` haalt het regeleinde eraf: vier tekens.
+
+**e.** (T2) Het bestand is geopend zonder modus, dus om te lezen. Dan mag je er niet in schrijven. Oplossing: de modus erbij zetten, `"a"` om erachter te schrijven of `"w"` om opnieuw te beginnen.
 
 ## Opdracht 5
 
 **a.** (T2)
 
-1. De laatste regel van de foutmelding:
+```text
+FileNotFoundError: [Errno 2] No such file or directory: 'highscore.txt'
+```
 
-   ```text
-   FileNotFoundError: [Errno 2] No such file or directory: 'highscore.txt'
-   ```
+Het bestand bestaat niet, en lezen uit een bestand dat niet bestaat, kan niet. Schrijven met `"w"` of `"a"` maakt het bestand aan; lezen niet.
 
-   Het bestand bestaat niet, en lezen uit een bestand dat niet bestaat, kan niet. Schrijven met `"w"` of `"a"` maakt het bestand aan; lezen niet.
+**b.** (T2)
 
-2. Het programma dat het bestand maakt:
+```python
+with open("highscore.txt", "w", encoding="utf-8") as bestand:
+    bestand.write("0\n")
+```
 
-   ```python
-   with open("highscore.txt", "w", encoding="utf-8") as bestand:
-       bestand.write("0\n")
-   ```
+Daarna print het programma van a `De highscore is 0`.
 
-   Daarna print het eerste programma `De highscore is 0`.
-
-**b.** (T2) Eén mogelijke oplossing:
+**c.** (T2) Eén mogelijke oplossing:
 
 ```python
 with open("highscore.txt", encoding="utf-8") as bestand:
@@ -208,17 +205,15 @@ Met de scores 12, 8 en 20 achter elkaar: eerst `De highscore is 0` en `Nieuw rec
 
 `int(regel.strip())` maakt van de tekst `"12"` het getal 12. (`int("12\n")` werkt toevallig ook, omdat `int` witruimte aan de randen negeert. We schrijven `strip()` toch, zodat het patroon bij lezen altijd hetzelfde is.)
 
-**c.** (I)
+**d.** (I) De foutmelding eindigt met:
 
-1. De foutmelding eindigt met:
+```text
+TypeError: write() argument must be str, not int
+```
 
-   ```text
-   TypeError: write() argument must be str, not int
-   ```
+Het bestand is daarna leeg: de oude highscore is weg. `"w"` maakte het bestand al leeg bij het openen, vóór de regel met `write` misging. De volgende keer doet de lus geen enkele ronde, krijgt `highscore` geen waarde en volgt een `NameError`.
 
-   Het bestand is daarna leeg: de oude highscore is weg. `"w"` heeft het bestand al leeg gemaakt bij het openen, vóór de regel met `write` misging. Bij de volgende keer uitvoeren doet de lus geen enkele ronde (er zijn geen regels), krijgt `highscore` geen waarde en volgt een `NameError`. De les: met `"w"` ben je de oude inhoud kwijt op het moment van openen.
-
-2. Er is maar één highscore, en de nieuwe vervangt de oude: `"w"`. Met `"a"` komen alle records onder elkaar in het bestand. De lus leest ze allemaal en bewaart steeds de laatste in `highscore`. Het programma laat dan toevallig toch het hoogste zien, want elk nieuw record is hoger dan het vorige. Maar het bestand groeit zonder reden, en het programma klopt alleen dankzij dat toeval.
+**e.** (I) Er is maar één highscore, en de nieuwe vervangt de oude: `"w"`. Met `"a"` komen alle records onder elkaar in het bestand. Het programma laat dan toevallig toch het hoogste zien (elk record is hoger dan het vorige), maar het bestand groeit zonder reden.
 
 ## Opdracht 6
 
@@ -260,7 +255,7 @@ with open("cijfers.txt", "a", encoding="utf-8") as bestand:
 
 Bij de tweede keer uitvoeren leest het programma vijf leerlingen en is het gemiddelde 6.9 (34.5 gedeeld door 5). Let op: elke keer uitvoeren zet Tess er nog een keer achter. Dat is wat `"a"` doet.
 
-Valkuil: staat er in `cijfers.txt` geen regeleinde achter de laatste regel (de leerling drukte in de teksteditor niet op Enter na `Yara;4B;7.0`), dan komt Tess achter Yara op dezelfde regel: `Yara;4B;7.0Tess;4A;7.5`. De tweede keer uitvoeren stopt dan met `ValueError: could not convert string to float: '7.0Tess'`. Het werkblad waarschuwt hiervoor. Het is dezelfde fout als bij moment 2 in de les: `"a"` schrijft precies achter het laatste teken. Herstellen: het bestand openen in de teksteditor en de regel op de goede plaats splitsen.
+Valkuil: staat er in `cijfers.txt` geen regeleinde achter de laatste regel (de leerling drukte in de teksteditor niet op Enter na `Yara;4B;7.0`), dan komt Tess achter Yara op dezelfde regel: `Yara;4B;7.0Tess;4A;7.5`. De tweede keer uitvoeren stopt dan met `ValueError: could not convert string to float: '7.0Tess'`. Het werkblad waarschuwt hiervoor. Het is dezelfde fout als bij moment 2: `"a"` schrijft precies achter het laatste teken. Herstellen: het bestand openen in de teksteditor en de regel op de goede plaats splitsen.
 
 **e.** (I) Een spatie kan ook in een gegeven zelf voorkomen, bijvoorbeeld in een naam als "Anne Fleur" of "Van Dijk". `split(" ")` zou die naam in twee stukken knippen, en dan staat de klas op de verkeerde plek. Een puntkomma komt in namen, klassen en cijfers niet voor.
 
@@ -302,7 +297,7 @@ print("Bewaard:", len(producten), "producten.")
 
 `schrijf_lijst` gebruikt `"w"`: het programma heeft de hele lijst in het geheugen en schrijft alles opnieuw op. Met `"a"` zouden de producten die er al stonden bij elke keer stoppen dubbel in het bestand komen.
 
-De twee regels met `"a"` in `lees_lijst` zorgen dat het bestand bestaat (tip 2 van opdracht 3c).
+De twee regels met `"a"` in `lees_lijst` zorgen dat het bestand bestaat, zoals in opdracht 3d.
 
 Dit is het hele patroon van de les in één programma: teruglezen bij de start, werken in het geheugen, opschrijven voor het stopt.
 

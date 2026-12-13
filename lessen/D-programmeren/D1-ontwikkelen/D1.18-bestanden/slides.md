@@ -63,7 +63,7 @@ const stappen = [
 ]
 </script>
 
-# Wat weet het gastenboek de tweede keer?
+# Wat weet het gastenboek nog?
 
 <BestandSpoor :code="code" :stappen="stappen" zonder-bestand />
 
@@ -263,7 +263,7 @@ Klik 1: de lijst staat in het geheugen. Klik 2: het tweede argument van open is 
 Voor klik 4 vraag ik: "Wat zit er in naam? Wat schrijf ik dus in het bestand?" Sam en het regeleinde. De plus plakt twee teksten aan elkaar (D1.3).
 Na klik 4: "Wat gebeurt er als ik + "\n" vergeet?" Dan komt Noor er direct achter: SamNoor op één regel. Dat komt terug bij controle 2.
 Klik 7: er komt niets op het scherm. write schrijft naar het bestand, print naar het scherm.
-Bewust nog niet: getallen schrijven. write wil tekst; een getal moet eerst door str(). Dat staat op het werkblad bij opdracht 5.
+Bewust nog niet: getallen schrijven. write wil tekst; een getal moet eerst door str(). Dat staat op het werkblad bij opdracht 5c.
 -->
 
 ---
@@ -363,9 +363,9 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord, met de lijst al
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a
-- Vwo: opdracht 3a, dan 5a en 5b
+- Vwo: opdracht 3a, dan 5a tot en met 5c
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -380,9 +380,9 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 2 en 3 goed gingen
 Alles is op de computer. Eerst zeggen: "Bewaar je programma in je eigen map voordat je het start. Het tekstbestand komt in dezelfde map."
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden, en langs wie bij het exit-ticket van D1.17 de lus fout had.
 Dit gaat vaak mis: het programma niet bewaard (het tekstbestand staat dan ergens anders), de dubbele punt achter de regel met with vergeten, het regeleinde vergeten, en schrijven naar een bestand dat is geopend om te lezen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Huiswerk havo, ongeveer 25 minuten: 3a afmaken, 3b, 3c en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5c en 6.
+Huiswerk havo, ongeveer 25 minuten: 3a en 3b afmaken, 3c, 3d en 4. Huiswerk vwo, ongeveer 30 minuten: 4, 5d, 5e en 6.
 -->
 
 ---
