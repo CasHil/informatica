@@ -14,7 +14,6 @@ Een bestaande app ontleden
 <!--
 Les UX1.5. Vorige les: misleidend ontwerp herkennen (UX1.4). Dit is de laatste les van UX1 voor havo; het thema gaat daarna over zelf ontwerpen (UX2). Vwo doet later nog UX1.6.
 Klaarleggen: wisbordjes en stiften, werkblad UX1.5 (één per leerling), exit-tickets.
-Alle apps in deze les zijn verzonnen: Flitsfilm (filmpjes) en Stapjes (wandelen).
 -->
 
 ---
@@ -42,7 +41,7 @@ Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag gaan we alle on
 <Ontleedscherm :zonder="true" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Flitsfilm is een verzonnen app met korte filmpjes. Dit is het beginscherm.
+ONTDEKKEN (0:03 tot 0:05). Flitsfilm is een app met korte filmpjes. Dit is het beginscherm.
 Eén minuut in stilte: iedereen schrijft op het wisbordje hoeveel ontwerpkeuzes hij telt. Een keuze is iets wat een ontwerper heeft besloten.
 Dan houdt iedereen het bordje tegelijk omhoog. Ik turf op het bord en zeg niet wat goed is. Ik vraag één leerling om één keuze te noemen.
 -->
@@ -232,7 +231,7 @@ clicks: 3
 ]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje (werkblad opdracht 1, "samen"). Daarna klik ik per deel.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje (werkblad opdracht 1a). Daarna klik ik per deel.
 Bij klik 2 zijn er twee goede antwoorden: doen (je tikt erop) en voelen (nieuwsgierigheid, onrust). Ik accepteer beide als de leerling een "omdat, daardoor" kan zeggen. Ik noem 'doen' hier het sterkste, want het bolletje vraagt om een tik.
 Controle 5 op het wisbordje: soort effect (doen of voelen). Schrijft iemand "denken", dan vraag ik wat de leerling hierdoor weet. Beide kanten zijn goed als er een reden bij staat.
 Heeft minder dan 80% het goed, dan laat ik stap 1 nog eens op het bord zien, met de zin "omdat, daardoor".
@@ -245,7 +244,7 @@ Heeft minder dan 80% het goed, dan laat ik stap 1 nog eens op het bord zien, met
 - Havo: opdracht 1 en 2
 - Vwo: opdracht 1 tot en met 3
 - De eerste twee minuten geen hulp
-- Vast? Hulpkaart, buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -257,7 +256,7 @@ Klaar? Opdracht 4. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen. Gingen ze niet goed, doe dan opdracht 1, deel 1 klassikaal.
-Ik zeg de zes punten: wat (de route; steeds keuze, effect, voor wie), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
+Ik zeg de zes punten: wat (de route; steeds keuze, effect, voor wie), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
 Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1, deel 1. Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik zeg: "Gebruik de vorm omdat, daardoor." en ik vraag "Hoe controleer je dat het effect bij de keuze past?"
 De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
 -->
@@ -285,5 +284,5 @@ layout: end
 Volgende les: voor wie ontwerp je?
 
 <!--
-AFSLUITING (0:49 tot 0:50). Vooruitblik: tot nu toe hebben we naar bestaande apps gekeken. Vanaf nu ontwerpen we zelf, voor een echte of verzonnen gebruiker. De volgende les begint met de vraag voor wie je ontwerpt.
+AFSLUITING (0:49 tot 0:50). Vooruitblik: tot nu toe hebben we naar bestaande apps gekeken. Vanaf nu ontwerpen we zelf, voor een echte of bedachte gebruiker. De volgende les begint met de vraag voor wie je ontwerpt.
 -->

@@ -4,13 +4,13 @@ Er zijn bij ontleden meer goede antwoorden. Kijk of de leerling de drie delen in
 
 ## Opdracht 1
 
-**Samen: deel 4, de rode melding.** (T1)
+**a.** (T1) Deel 4, de rode melding.
 
 | keuze | effect | voor wie |
 | --- | --- | --- |
 | Een rode melding dat Sam je heeft ingehaald | Omdat je wilt weten wie er voor staat, tik je erop (doen). Ook voelen: onrust of sportieve spanning. | De app: je komt terug. Jij: alleen als je er echt beter van wordt. |
 
-**Zelf (voorbeelden, andere goede antwoorden bestaan).**
+**b.** Voorbeelden; andere goede antwoorden bestaan.
 
 | deel | keuze | effect | voor wie |
 | --- | --- | --- | --- |
@@ -22,21 +22,21 @@ Er zijn bij ontleden meer goede antwoorden. Kijk of de leerling de drie delen in
 | 7 (T2) | Geen tekst over wat gezond is | Omdat er geen norm staat, ga je af op het getal 10.000 (denken). | De app: een eenvoudig doel; jij weet niet of het getal klopt voor jou |
 | 8 (T1) | Confetti bij het halen van het doel | Omdat je beloond wordt met een feest, voel je je goed en wil je het herhalen (voelen). | Allebei |
 
-## Opdracht 2 (T2)
+## Opdracht 2
 
-Geen vast antwoord. Goed is: een concreet deel, een veranderde versie, het effect dat verandert en wie er wint. Bijvoorbeeld: deel 6 verandert in "een rustdag per week die je reeks niet breekt": het effect (doen en voelen) verandert van "ook als ik ziek ben" naar "ik mag rusten"; jij wint, de app verliest wat dagelijkse terugkeer.
+(T2) Geen vast antwoord. Goed is: een concreet deel en een veranderde versie (a), het effect dat verandert (b) en wie er wint (c). Bijvoorbeeld: deel 6 verandert in "een rustdag per week die je reeks niet breekt": het effect (doen en voelen) verandert van "ook als ik ziek ben" naar "ik mag rusten"; jij wint, de app verliest wat dagelijkse terugkeer.
 
-## Opdracht 3 (vwo)
+## Opdracht 3
 
 **a.** (T1) Voorbeeld: "Ik verwacht dat mensen met een reeks vaker op een slechte dag toch lopen."
 
 **b.** (T2) Voorbeeld: tel hoeveel dagen per maand mensen lopen in twee groepen, een met een zichtbare reeks en een zonder. Goed is dat de leerling twee groepen noemt en iets telbaars.
 
-**c.** (I) Voorbeeld: iemand met een blessure. Voor haar verandert de reeks in een bron van stress (voelen) en kan het doorlopen lopen schadelijk zijn. Een leerling die ook noemt dat "iedereen anders reageert", heeft het punt van "verwacht" begrepen.
+**c.** (I) Voorbeeld: iemand met een blessure. Voor die persoon verandert de reeks in een bron van stress (voelen) en kan het doorlopen lopen schadelijk zijn. Een leerling die ook noemt dat "iedereen anders reageert", heeft het punt van "verwacht" begrepen.
 
-## Opdracht 4 (T2)
+## Opdracht 4
 
-Geen vast antwoord. Let op de drie delen en de vorm "omdat, daardoor".
+(T2) Geen vast antwoord. Let op de drie delen en de vorm "omdat, daardoor".
 
 ## Exit-ticket
 
