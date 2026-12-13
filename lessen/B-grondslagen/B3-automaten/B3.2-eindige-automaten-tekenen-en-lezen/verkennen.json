@@ -18,7 +18,7 @@
         "uitleg": "Wat er van buiten binnenkomt, symbool voor symbool, bijvoorbeeld een druk op knop A of knop B."
       }
     ],
-    "intro": "Een **automaat** is een tekening van een machine die maar een beperkt aantal dingen kan onthouden. Je tekent hem met drie soorten onderdelen: cirkels, pijlen en woorden bij de pijlen. Als voorbeeld zie je een draaihek, zoals bij een pretpark, dat open gaat met een munt en dicht gaat met een duw. Ga met **Volgende** door de stappen en kijk wat er bij elke stap bijkomt.",
+    "intro": "Een **automaat** teken je met cirkels, pijlen en woorden bij de pijlen. Het voorbeeld is een draaihek dat opengaat met een munt en dichtgaat met een duw. Ga met **Volgende** door de stappen en kijk wat er bij elke stap bijkomt.",
     "onderschriften": [
       "Nog niets getekend. We tekenen een draaihek: wat je ziet komt stap voor stap.",
       "Twee cirkels: **dicht** en **open**. Een cirkel is een toestand, een situatie waarin het hek kan zitten.",
@@ -32,7 +32,7 @@
       },
       {
         "vraag": "Wat komt er in de tweede stap bij, en wat betekent dat?",
-        "antwoord": "Pijlen tussen de cirkels. Een pijl is een overgang: hij laat zien naar welke toestand je gaat. Een pijl die in dezelfde cirkel terugkomt, betekent dat de toestand niet verandert."
+        "antwoord": "Pijlen tussen de cirkels. Een pijl is een overgang naar een andere toestand. Een pijl die in dezelfde cirkel terugkomt, betekent dat de toestand niet verandert."
       },
       {
         "vraag": "En in de derde stap? Waarom is een pijl zonder woord niet genoeg?",
@@ -68,7 +68,7 @@
         "uitleg": "Een pijl die uit een toestand komt en in dezelfde toestand terugkeert. De toestand verandert dan niet."
       }
     ],
-    "intro": "Een automaat kun je als tabel opschrijven en als tekening. Het slot heeft drie toestanden: **leeg**, **half** en **open**, en twee knoppen, **A** en **B**. Eerst A en dan B drukken opent het slot. De tabel is zo. In toestand leeg: A geeft half en B geeft leeg. In toestand half: A geeft half en B geeft open. In toestand open: A en B geven allebei open. Ga met **Volgende** door de stappen: bij elke klik zie je de pijlen die bij een rij van de tabel horen.",
+    "intro": "Het slot heeft de toestanden **leeg**, **half** en **open**, en de knoppen **A** en **B**; eerst A en dan B opent het. Hier zie je de tabel van het slot als tekening. Ga met **Volgende** door de stappen: bij elke klik verschijnen de pijlen van één rij van de tabel.",
     "onderschriften": [
       "De tabel heeft drie rijen: leeg, half en open. De tekening is nog leeg.",
       "Een cirkel voor elke rij van de tabel: leeg, half en open. De pijl van nergens naar leeg laat zien dat het slot in leeg begint.",
@@ -124,7 +124,7 @@
         "uitleg": "Wat er van buiten binnenkomt, symbool voor symbool, bijvoorbeeld een druk op knop A of knop B."
       }
     ],
-    "intro": "Een automaat lezen betekent: een invoer volgen met je vinger. Het slot heeft drie toestanden: **leeg**, **half** en **open**, en twee knoppen, **A** en **B**. Eerst A en dan B drukken opent het slot. Je begint in leeg. Onderaan staat een invoer, symbool voor symbool. Bij elk symbool volg je de pijl die bij de toestand van nu en dat symbool hoort. De gele cirkel is de toestand waar je nu bent. Ga met **Volgende** door de invoer.",
+    "intro": "Een automaat lezen is een invoer volgen met je vinger. Je begint in **leeg** en volgt bij elk symbool de pijl die bij de toestand van nu hoort; de gele cirkel is waar je nu bent. Ga met **Volgende** door de invoer.",
     "onderschriften": [
       "Het slot begint in leeg. De invoer is B, A, A, B. Je leest het eerste symbool, B.",
       "B: in leeg is er een lus met B. Het slot blijft in leeg.",
@@ -142,7 +142,7 @@
     "opdrachten": [
       {
         "vraag": "Loop B, A, A, B door. In welke toestand eindig je, en wat zijn de toestanden tussendoor?",
-        "antwoord": "Leeg, half, half en open. Je begint in leeg (B laat je daar), A brengt je naar half, de tweede A houdt je in half, en B brengt je naar open."
+        "antwoord": "Leeg, half, half en open. B laat je in leeg, A brengt je naar half, de tweede A houdt je daar, en B brengt je naar open."
       },
       {
         "vraag": "Zet de invoer op A, B. Welke toestand krijg je?",
@@ -185,7 +185,7 @@
         "uitleg": "Wat er van buiten binnenkomt, symbool voor symbool, bijvoorbeeld een druk op knop A of knop B."
       }
     ],
-    "intro": "Een goede automaat weet in elke toestand wat hij bij elk symbool moet doen. Hier is een slot met toestanden **leeg**, **half** en **open** en knoppen **A** en **B**, maar er is iets mis met de tekening. Onderaan staat de invoer A, B. Ga met **Volgende** door de invoer en kijk wat er gebeurt.",
+    "intro": "Hier is weer het slot met **leeg**, **half** en **open**, maar er is iets mis met de tekening. Ga met **Volgende** door de invoer A, B en kijk wat er gebeurt.",
     "onderschriften": [
       "Het slot begint in leeg. De invoer is A, B. Kijk goed welke pijlen er uit elke cirkel gaan.",
       "A: in leeg brengt A je naar half.",
@@ -205,7 +205,7 @@
       },
       {
         "vraag": "Welke pijl ontbreekt, en wat zou hij moeten doen?",
-        "antwoord": "De pijl van half naar open, met het label B. In het vorige slot opent B het slot als het half is."
+        "antwoord": "De pijl van half naar open, met het label B. In het goede slot opent B het slot als het half is."
       },
       {
         "vraag": "Zet de invoer op B, B, A. Gaat het dan wel goed, en waarom?",
