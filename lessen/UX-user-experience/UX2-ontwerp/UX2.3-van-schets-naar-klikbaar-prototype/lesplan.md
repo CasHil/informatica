@@ -177,14 +177,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Noemt mee
 | Doodlopende knop | doodlopende knop | Een knop die wijst naar een naam zonder scherm | Bevestig leidt naar `bevestigd`, het scherm heet `klaar` | Een knop naar een bestaand scherm |
 | Onbereikbaar scherm | onbereikbaar scherm | Een scherm waar geen knop naar wijst (behalve `start`) | Het scherm `klaar` zonder pijl ernaartoe | `mislukt` met een knop ernaartoe |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| De titel van een scherm is zijn naam | Moment 1, D | Slide 7: de naam staat achter `id=` | De titel mag alles zijn; de naam niet | Hypothese |
-| Hoofdletters en spaties maken niet uit | Moment 4: oude titel of leeg scherm | Slide 9, klik 1: precies hetzelfde | Vergelijk eerst zelf de twee namen | Hypothese |
-| Een scherm in het bestand is bereikbaar | Moment 3, B | Slide 11, klik 2 naast klik 1 | Waar geen knop naartoe wijst, komt niemand | Hypothese |
-| Een prototype moet alles kunnen | Een leerling bouwt een echt formulier | De schermenlijst bepaalt wat je bouwt | Alleen wat de tester moet doen | Hypothese |
-| Werkt het in de browser, dan klopt het ontwerp | "Het werkt, dus het is af" | Het meetteken in opdracht 3d | Werken is stap één; UX2.4 test of de tester het snapt | Hypothese |
-| Het script ziet alle fouten | Vwo vertrouwt padcheck blind | Laat opdracht 7d eerst voorspellen | Twee schermen die alleen naar elkaar wijzen, meldt het niet | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

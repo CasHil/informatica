@@ -90,7 +90,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking.
+DOELEN (0:11 tot 0:12). De doelen komen pas na de ontdekking.
 Doel 1: een tabel met wie wint, wie verliest, ook wie het niet gebruikt, en wat het product bewaart, plus een maatregel. Doel 2: product, proces en samenwerking, elk met een moment. Doel 3: de ethische vraag van twee kanten; vwo: met drie lenzen en een wetenschappelijke context.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: wie later iets bouwt dat andere mensen gebruiken, moet kunnen zeggen wie er wint en wie inlevert. En terugkijken met een moment maakt dat je het volgende project beter doet.

@@ -185,13 +185,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: over wat de uitvoerd
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De machine weet dat hij optelt | "Hij telt de enen op" | Zeg "optellen" pas na slide 5 | Slide 7: in de regels staan alleen symbolen | hypothese |
-| De toestand is de plek van de kop | Moment 2, Ja ("q1 is vakje 3") | Vraag bij elke stap naar toestand én vinger (slide 12) | Slide 9: de kop heeft een plek, de machine een toestand | hypothese |
-| Stoppen is hetzelfde als vastlopen | Moment 5, B | Zeg op slide 10 dat `stop` betekent: klaar | Slide 14: stop is klaar, vast is geen regel | hypothese |
-| De band heeft een einde | Vraagt wat er naast de strook staat | Zeg op slide 9 dat de band geen einde heeft | Naast de strook staan lege vakjes | hypothese |
-| Een leeg vakje is geen symbool | Vindt geen regel bij `_` (opdracht 4) | Zeg op slide 10 dat je `_` leest en schrijft | Er kan een regel voor `_` staan | hypothese |
-| Python en de machine rekenen iets anders uit | Moment 6, A | Laat op slide 16 eerst de uitkomsten noemen | Alle drie geven 5; de stappen verschillen | hypothese |
-| Een Turingmachine is een apparaat | Vraagt waar je er een koopt | Noem hem steeds een model | Je voert hem uit op papier of in een programma | hypothese |
+| De machine weet dat hij optelt (de machine begrijpt wat hij doet) | "Hij telt de enen op" | Zeg "optellen" pas na slide 5 | Slide 7: in de regels staan alleen symbolen | [Pea (1986)](https://doi.org/10.2190/689t-1r2a-x4w4-29j2), samenvatting (de "superbug": een verborgen verstand met interpretatievermogen); [Sorva (2012)](https://urn.fi/URN:ISBN:978-952-60-4626-6), sectie 5.4.2, p. 61–62 (leerlingen denken dat de computer afleidt wat de programmeur bedoelt) |
 
 ## Materiaal
 

@@ -163,15 +163,10 @@ Na de les: vraag 1 goed … %, `REFERENCES` vergeten … %. Vraag 2 goed … %, 
 | Een kolom die naar een andere tabel verwijst | verwijzing | Een kolom met `REFERENCES`; de waarde moet in de andere tabel staan | `lid_id` in `uitleningen` | De eigen sleutel `uitleen_id` |
 | Leeg | `NULL` | Er staat niets: geen tekst en geen getal | Een lid zonder naam | De lege tekst `''` |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| De database controleert alles zelf | "Maar dit is toch fout?" bij opdracht 1 | Alleen wat je als regel opschrijft, wordt bewaakt |
-| `REFERENCES` werkt altijd | Geen fout bij een verwijzing naar niets, in een ander programma | SQLite controleert verwijzingen alleen met `PRAGMA foreign_keys = ON` |
-| `NULL` is hetzelfde als `''` | Zet `''` waar `NULL` hoort | `NOT NULL` weigert `NULL`, niet `''` (zeg dit alleen als iemand het vraagt) |
-| Een rij weggooien mag altijd | "Het is mijn eigen boek" bij opdracht 5c | Zolang iets naar een rij verwijst, kan hij niet weg |
-| De volgorde maakt niet uit | Vult `uitleningen` vóór `leden` | Voor `INSERT` moet de rij waarnaar je verwijst er al zijn |
-| Een melding betekent "het is stuk" | "Het werkt niet" | Eén woord vertelt de regel: `UNIQUE`, `NOT NULL`, `FOREIGN KEY` |
-| `UNIQUE` en `PRIMARY KEY` zijn hetzelfde | Vwo-opdracht 6d | Eén primaire sleutel per tabel; `UNIQUE` kan op meer kolommen |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De database controleert alles zelf | "Maar dit is toch fout?" bij opdracht 1 | Ontdekken (slide 3 tot en met 5): de klas voorspelt of vijf rijen lukken en ziet dat drie foute rijen gewoon lukken | Alleen wat je als regel opschrijft, wordt bewaakt | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 4 (Ragonis en Ben-Ari, 2005) |
+| `NULL` is hetzelfde als `''` | Zet `''` waar `NULL` hoort | Slide 7: zeg dat `NULL` leeg betekent; moment 1b: staat er bij de naam Sam `NULL`? | `NOT NULL` weigert `NULL`, niet `''` (zeg dit alleen als iemand het vraagt) | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 4, nr. 45 |
 
 ## Materiaal
 

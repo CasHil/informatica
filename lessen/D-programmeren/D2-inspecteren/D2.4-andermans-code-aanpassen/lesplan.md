@@ -191,15 +191,7 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 | Waar de verandering komt | plek | De functie en de regel voor de nieuwe regels | `totaal`, na de lus en vóór de `return` | Waar je het resultaat ziet |
 | Wat het programma erbij moet kunnen | wens | Iets nieuws dat pas een eis is als je het kunt testen | Kinderen onder de 4 zijn gratis | "Maak het mooier" |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Eerst elke regel begrijpen | Spoort vanaf regel 1 en komt niet aan de wens toe | "Ik heb nog geen regel gespoord" (slide 7) | De functiekaarten zijn genoeg | hypothese |
-| De plek is waar ik het resultaat zie | Moment 2, C | De klas laten zeggen welke functie (slide 9) | Slide 9, klik 1 en 2: volg de aanroep | hypothese |
-| Nieuwe regels horen onderaan | A op slide 3; "na regel 10" bij moment 4 | De puzzel laten stemmen (slide 3) | "Wat doen de regels erna met `bedrag`?" | hypothese |
-| Mijn nieuwe test klopt, dus het is af | Moment 3, C | Eerst de bestaande tests (slide 11) | Slide 4, plek B: de peuter met pas krijgt geld toe | hypothese |
-| Een oude test die niet klopt, is verouderd | Moment 3, A of D | Een test verandert alleen met de eis | Opdracht 5: daar verandert de eis wel | hypothese |
-| Nu ik er toch ben, verbeter ik de rest | Hernoemt variabelen van Sam | Laat op slide 11 de naam `som` staan | Eén ding tegelijk; opknappen is D2.5 | hypothese |
-| Anders dan ik het zou doen, is fout | "Ik begin opnieuw" | De tests zeggen of het werkt (slide 7) | Smaak is geen fout | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

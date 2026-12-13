@@ -196,16 +196,10 @@ Noteer na de les per vraag het percentage goed, en bij vraag 4 welke tweetallen 
 | Grens | Wat een maatregel niet tegenhoudt | Een firewall houdt een gelekt wachtwoord niet tegen | Wat de maatregel kost |
 | Restrisico | Wat overblijft als de maatregel genomen is | Een beheerder kan zich vergissen | Een nadeel zoals de kosten |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Meer maatregelen is altijd beter | "Alles beveiligen" als advies | Controle 3: een goed advies kiest bij elke dreiging één maatregel met een grens |
-| Eén maatregel dekt alle dreigingen | Eén firewall voor alles | Vraag: "Welke aanval komt er nog doorheen?" |
-| Een restrisico is een nadeel | "Het kost veel"; controle 2, antwoord C | Een restrisico is wat overblijft; kosten horen bij de afweging |
-| Cloud betekent veilig | Cloud als maatregel | Cloud is een indeling (L3.1); de gegevens staan bij een ander, en dat is een nieuwe dreiging |
-| Peer-to-peer heeft geen zwakke schakel, dus is het veilig | Gekozen zonder dreiging | L4.1 opdracht 4: een peer kan een veranderde kopie doorgeven |
-| De dreiging is "hackers" | Geen plek en geen eigenschap; controle 4 fout | Vraag: "Waar zit hij, wat doet hij, welke eigenschap?" |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Eén maatregel dekt alle dreigingen | Eén firewall voor alles | Slide 2: de vier vragen opzeggen (dreiging, maatregel, wat dekt het, wat niet) | Vraag: "Welke aanval komt er nog doorheen?" | [Thompson e.a. (2018)](https://digitalcommons.kennesaw.edu/jcerp/vol2018/iss1/5), Discussion: satisficing |
+| De dreiging is "hackers" | Geen plek en geen eigenschap; controle 4 fout | Een dreiging heeft drie delen: plek, wat de aanvaller doet en eigenschap (slide 9 en controle 4) | Vraag: "Waar zit hij, wat doet hij, welke eigenschap?" | [Wu en Zappala (2018)](https://www.usenix.org/system/files/conference/soups2018/soups2018-wu.pdf), §3.3.3 (HTTPS) |
 
 ## Materiaal
 

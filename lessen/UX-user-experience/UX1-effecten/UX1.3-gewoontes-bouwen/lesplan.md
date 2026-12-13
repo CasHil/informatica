@@ -168,15 +168,7 @@ Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 of onzekerheid 
 | Variabele beloning | Een beloning waarvan je vooraf niet weet of en wanneer hij komt | Soms een verrassend waterfeitje | Elke dag een ster |
 | Investering | Wat je erin stopt en wat blijft als jij stopt | Je reeks, routes en records | Een confetti-animatie (een beloning) |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Een haak is altijd slecht | "Apps manipuleren je" | Slide 6: zeg dat je vandaag niet beantwoordt of het mag | Looptijd en Drinkie gebruiken dezelfde vier delen voor een gewenste gewoonte |
-| Variabel betekent kapot | "Dan werkt de app niet" | Slide 5: variabel is een keuze van de ontwerper | Een beloning die door de ontwerper wisselt |
-| Een beloning is geld of een prijs | De leerling noemt alleen cadeaus | Slide 7: een druppel als beloning | Een druppel, een waterfeitje, een kaart met je route |
-| Investering is geld | Controle 5 | Slide 7: "Wat stop je erin dat blijft?" | Tijd, gegevens en vrienden |
-| Dit werkt bij iedereen | "Dan kun je iedereen verslaven" | Slide 9: zeg "ik verwacht" | Het werkt niet bij iedereen even sterk |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

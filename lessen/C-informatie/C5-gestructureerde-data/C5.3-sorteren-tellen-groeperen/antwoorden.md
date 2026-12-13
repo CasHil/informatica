@@ -16,6 +16,19 @@ Alle zoekopdrachten zijn uitgevoerd met Python 3 (`sqlite3`, via `vraag.py`) op 
 
 ## Opdracht 2
 
+**Voorspel.** (T1) 4.0, 5.0, 6.0: de drie cijfers van leerling 7, van laag naar hoog. Veelgemaakte fout: 4.0, 6.0, 5.0 (de volgorde van de tabel aanhouden in plaats van sorteren).
+
+**Pas aan.** (T1)
+
+```sql
+SELECT cijfer
+FROM cijfers
+WHERE leerling_id = 7
+ORDER BY cijfer DESC;
+```
+
+Geeft 6.0, 5.0, 4.0. Veelgemaakte fouten: `DESC` voor `ORDER BY` of voor `WHERE`; `DESC` weglaten.
+
 **a.** (T1)
 
 ```sql

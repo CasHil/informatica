@@ -189,14 +189,7 @@ Slide 16: "Hoe verdelen jullie het werk dat in dit ontwerp staat?"
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een ontwerp is een mooi plaatje voor de docent | Een schets met kleuren | Slide 4: zonder afspraak gaat het mis | Het ontwerp is wat bouwers elkaar beloven | Hypothese |
-| Een kaart zonder voorbeeld is genoeg | Moment 1, A, B of D | Slide 7: het voorbeeld is de vierde klik | Moment 4: kunnen de buren er een aanroep van maken? | Hypothese |
-| `print` is wat eruit komt | "Eruit: print" | Slide 7: eruit zegt het soort | D1.11: print laat zien, return geeft terug | Hypothese |
-| Een schets toont alleen het geval dat goed gaat | Geen antwoord op de derde vraag | Slide 9: de derde vraag heeft een eigen klik | "Wat als ik 7 typ?" | Hypothese |
-| Python is het besturingssysteem | Moment 3, B | Slide 11 | Python voert ons programma uit, in de toepassingslaag | Hypothese |
-| Het bestand staat in ons programma | Bestand in de toepassingslaag | De gok op slide 11 | Slide 11, klik 4: het staat op de schijf | Hypothese |
-| Een laag kan met elke laag praten | Pijlen die een laag overslaan | Slide 11, klik 4 | Een laag praat alleen met zijn buren | Hypothese |
-| Alle moet-eisen in één grote functie | Eén kaart met "erin: alles" | Blad 9 | Eén deeltaak per functie (D1.19) | Hypothese |
+| Een schets toont alleen het geval dat goed gaat | Geen antwoord op de derde vraag | Slide 9: de derde vraag heeft een eigen klik | "Wat als ik 7 typ?" | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. II, slot |
 
 ## Materiaal
 

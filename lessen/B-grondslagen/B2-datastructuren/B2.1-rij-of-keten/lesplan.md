@@ -184,12 +184,7 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goe
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een keten is altijd sneller, want er schuift niets | Kiest bij opdracht 3 steeds de keten | Laat slide 7 eerst voorspellen | Slide 7: het vijfde element kost vijf stappen | hypothese |
-| In een keten kun je naar een index springen | A bij moment 1 | Zeg dat je alleen de kop kent (slide 10) | Slide 10 opnieuw | hypothese |
-| Je telt de wijzers in plaats van de knopen | B bij moment 1, keten 3 bij 1a | Lees de telregels hardop voor opdracht 1 | Een knoop bekijken is een stap | hypothese |
-| De volgorde van de wijzers maakt niet uit | C bij moment 2 | Zeg bij slide 12, klik 6: "let op de volgorde" | Op papier met één potlood | hypothese |
-| Invoegen in een keten kost altijd twee stappen | Zegt dit bij Mila na Noor | Slide 12: eerst zoeken, dan de wijzers | Alleen voorin is het twee | hypothese |
-| Het vakjesnummer is de plaats in de keten | Zegt dat Noor op plek 1 staat | Zeg "vakjesnummer", niet "plek" | Slide 14: Noor staat in vakje 2, maar is de tweede | hypothese |
+| In een keten kun je naar een index springen | A bij moment 1 | Zeg dat je alleen de kop kent (slide 10) | Slide 10 opnieuw | [Zingaro e.a. (2018)](https://doi.org/10.1145/3230977.3231005), §4.2.1 |
 
 ## Materiaal
 

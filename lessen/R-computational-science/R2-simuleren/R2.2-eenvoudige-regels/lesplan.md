@@ -182,12 +182,9 @@ Na de les: vraag 1: dood … %, blijft levend … %. Vraag 2: goed … %, verwis
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Er is een regel voor bewegen | Moment 6, A of D | Zeg op slide 4 dat de regels over één cel gaan | Slide 7: de cellen bewegen niet, de vorm wel | hypothese |
-| Levende cellen blijven altijd leven | Moment 1, meer dan drie cellen | Lees regel 3 hardop voor | "Alle andere cellen zijn dood" | hypothese |
-| Meer buren is beter | Moment 3, B | Noem bij elke cel de regel, niet alleen het getal 3 | Bij 4 buren is het te vol | hypothese |
-| Een cel kijkt al naar het nieuwe rooster | Opdracht 1: het patroon schuift scheef | Zeg op slide 11 steeds dat je naar generatie 0 kijkt | De kopie van R2.1 | hypothese |
-| Er zit toeval in | Moment 6, B | Zeg op slide 4 dat dezelfde start altijd hetzelfde geeft | Opdracht 4b | hypothese |
-| `rooster[r][k]`: eerst de kolom | Moment 4 | Eerst waar je moet zijn, dan wat je daar pakt | Het rooster is een lijst van rijen | hypothese |
+| Het patroon wordt door één regel of een leider bestuurd (er is een regel voor bewegen) | Moment 6, A of D | Zeg op slide 4 dat de regels over één cel gaan | Slide 7: de cellen bewegen niet, de vorm wel | [Resnick (1996)](https://doi.org/10.1207/s15327809jls0501_1), samenvatting; [Chi (2005)](https://doi.org/10.1207/s15327809jls1402_1), 'Centralized control' |
+| Cellen veranderen na elkaar in plaats van tegelijk (een cel kijkt al naar het nieuwe rooster) | Opdracht 1: het patroon schuift scheef | Zeg op slide 11 steeds dat je naar generatie 0 kijkt | De kopie van R2.1 | [Chi (2005)](https://doi.org/10.1207/s15327809jls1402_1), 'Sequential versus simultaneous interactions' |
+| `rooster[r][k]`: eerst de kolom | Moment 4 | Eerst waar je moet zijn, dan wat je daar pakt | Het rooster is een lijst van rijen | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 152 |
 
 ## Materiaal
 

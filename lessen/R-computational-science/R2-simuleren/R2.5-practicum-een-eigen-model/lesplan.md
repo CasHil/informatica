@@ -163,11 +163,7 @@ Vooruitblik (laatste minuut): "Aan het begin van de volgende les laat je zien da
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Toestand en instelling zijn hetzelfde | A of B op slide 2 | Vraag steeds welk getal verandert | "Welk getal verandert elke ronde?" | hypothese |
-| Het programma is goed als het draait | Geen handrekening op papier | Slide 3: eerst zeggen wat kan kloppen | 294 draait ook zonder fout | hypothese |
-| Een klein verschil met de handrekening is goed genoeg | A bij controle 4 | Slide 6: handrekening naast het programma | Het verschil heeft een oorzaak; zoek die eerst | hypothese |
-| Een controlefeit is een uitkomst van het programma | Moment 1, ja; "Het programma geeft 55" in het exit-ticket | Slide 3: het feit kwam niet uit het programma | Een controlefeit weet je zonder het programma | hypothese |
-| Alles in één keer bouwen is sneller | Een lus van honderd stappen zonder eerst één stap | Slide 8: controleer na elke stap | Eerst één stap, dan de lus | hypothese |
+| Het programma is goed als het draait en de uitkomst er redelijk uitziet (geen handrekening nodig) | Geen handrekening op papier | Slide 3: eerst zeggen wat kan kloppen | 294 draait ook zonder fout | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. IV-B, stelling 5, met cijfers van Kolikant (2005) |
 
 ## Materiaal
 

@@ -123,9 +123,10 @@ Wat de foute antwoorden betekenen:
 
 **Slide 14, 6 minuten: werkblad opdracht 2.**
 
-1. 2a (1 minuut): schrijf de query voor de cijfers van Noor op het bord en zeg de zinnen van slide 7 en 9.
-2. 2b (2 minuten): de klas zegt de regels voor, jij schrijft. Help wie twijfelt met een vraag: "Wat weet je nu al?" Eén leerling zegt welke twee kolommen na elke `ON` komen.
-3. 2c en 2d (2 minuten): alleen, op papier. Dan het wisbordje: hoeveel rijen? Dan klik je (controle 4).
+1. De voorspelvraag en de aanpasvraag (1 minuut, alleen op papier). Goed: Daan 4,5, Milan 5,0, Ravi 4,0 en Ravi 5,0; met `AND cijfers.datum > '2026-10-31'` blijft Ravi 5,0 over.
+2. 2a (1 minuut): schrijf de query voor de cijfers van Noor op het bord en zeg de zinnen van slide 7 en 9.
+3. 2b (2 minuten): de klas zegt de regels voor, jij schrijft. Help wie twijfelt met een vraag: "Wat weet je nu al?" Eén leerling zegt welke twee kolommen na elke `ON` komen.
+4. 2c en 2d (2 minuten): alleen, op papier. Dan het wisbordje: hoeveel rijen? Dan klik je (controle 4).
 
 ## Zelfstandig werken
 
@@ -181,12 +182,8 @@ Na de les: vraag 1 goed … %. Vraag 2: goed … %, "het koppelt de tabellen" �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een JOIN plakt twee tabellen "gewoon aan elkaar" | Moment 1, A of C | Eerst met de hand zoeken (slide 3 en 4) | Slide 4: de gele rijen delen een sleutelwaarde | hypothese |
-| Elke twee kolommen met getallen mogen na ON | Moment 2, B | Zeg bij elke ON-regel wat het getal betekent | "Wat betekent dit getal?" | hypothese |
-| Een JOIN verandert de tabellen | Vraagt of `cijfers` nu anders is | Zeg dat het resultaat een antwoord is, geen tabel | De tabellen blijven zoals ze waren | hypothese |
-| Alle rijen van `leerlingen` staan in een JOIN | Moment 3, B (8) | Laat slide 11 eerst voorspellen | Fenna opzoeken in `cijfers`; slide 12 | hypothese |
-| Zonder ON krijg je een foutmelding | Denkt dat een vergeten ON-regel meldt | Noem bij elke JOIN de ON-regel hardop | Opdracht 3b: SQLite geeft stilletjes 32 rijen | hypothese |
-| Eén resultaatrij per leerling | Verbaasd dat Ravi twee keer staat | Opdracht 1b: "Waarom staat Ravi twee keer?" | Eén resultaatrij per cijfer (slide 4) | hypothese |
+| Elke twee kolommen mogen na ON, ook als ze niets met elkaar te maken hebben | Moment 2, B | Zeg bij elke ON-regel wat het getal betekent | "Wat betekent dit getal?" | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 4, nr. 47 (en Miedema e.a. (2021), §4.4) |
+| Als je de ON-regel vergeet, koppelt de database zelf of meldt hij een fout | Denkt dat een vergeten ON-regel meldt | Noem bij elke JOIN de ON-regel hardop | Opdracht 3b: SQLite geeft stilletjes 32 rijen | [Miedema e.a. (2021)](https://doi.org/10.1145/3446871.3469759), §5.4 (deelnemer 9; en Taipalus e.a. (2018), tabel 4, nr. 48) |
 
 ## Materiaal
 

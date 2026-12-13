@@ -170,15 +170,7 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 | Router | router | Een tussenstation dat een pakketje aan een buur geeft | Station C in het spel | De zender of de ontvanger |
 | Netwerklaag | laag | Een van de vier lagen, elk met één klus | Transport knipt en telt | De fysieke laag van E1.1 |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een bericht reist als één geheel | Ronde 1 | Eerst het spel, dan de naam | Slide 10: vier pakketjes, vier wegen | hypothese |
-| Wat het eerst vertrekt, komt het eerst aan | Voorspelling bij slide 10 | Laat eerst voorspellen | Slide 10, klik 3: stuk 4 is er eerst | hypothese |
-| Bij verlies moet alles opnieuw | Moment 2, C | Zeg op slide 12 "alleen dat ene stuk" | Slide 12: alleen stuk 3 | hypothese |
-| Een ontbrekend stuk valt niet op | Moment 2, A of B | Laat het stuknummer zelf bedenken (ronde 2) | Opdracht 2c: de zin klopt niet meer | hypothese |
-| De netwerklagen zijn de lagen van E1.1 | Zet transport bij de logische laag en stopt | Noem de vier lagen eerst los | Leg ze naast elkaar (slide 13) | hypothese |
-| Internet en verbinding zijn hetzelfde | Moment 4, C | Laat per laag één klus opschrijven | Internet kiest de weg, verbinding brengt één stap verder | hypothese |
-| Elk tussenstation kent de hele weg | Vraag in de les | Een station geeft alleen aan een buur | Het kent alleen zijn buren (E1.7) | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -182,12 +182,9 @@ Na de les: vraag 1 goed … %, `Doei` erbij … %, `Totmorgen` … %, anders …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De computer begrijpt wat je bedoelt | A bij de voorkennisvraag of moment 2 | Eerst de foute volgorde uitvoeren (slide 5) | De stroken in de foute volgorde: geen foutmelding | Pea (1986), "Language-independent conceptual bugs in novice programming" |
-| Aanhalingstekens horen bij de tekst | Opdracht 1b; C bij moment 2 | Zeg bij elke klik dat ze niet op het scherm komen | Slide 8, klik 1 | hypothese |
-| De komma in `print` komt op het scherm | C bij moment 3 | Laat slide 10 eerst voorspellen | "Binnen of buiten de aanhalingstekens?" Opdracht 3c | hypothese |
-| Bij een fout voert de computer de rest wel uit | A of C op slide 12 | De voorspelling op slide 12 vóór de uitleg | Opdracht 2d: het scherm blijft leeg | hypothese |
-| Een foutmelding betekent dat ik het niet kan | Wist alles, of roept meteen om hulp | Zeg dat elke programmeur ze krijgt | De drie stappen: regelnummer, pijltje, laatste regel | hypothese |
-| Hoofdletters maken niet uit (`Print`) | Krijgt een `NameError` | Typ en benoem `print` met kleine letter | Opdracht 5f; Python let op hoofdletters | hypothese |
+| De computer begrijpt wat je bedoelt | A bij de voorkennisvraag of moment 2 | Eerst de foute volgorde uitvoeren (slide 5) | De stroken in de foute volgorde: geen foutmelding | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 1, 2 en 7 |
+| Aanhalingstekens in de code komen ook op het scherm | Opdracht 1b; C bij moment 2 | Zeg bij elke klik dat ze niet op het scherm komen | Slide 8, klik 1 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 158 |
+| Een foutmelding betekent dat ik het niet kan | Wist alles, of roept meteen om hulp | Zeg dat elke programmeur ze krijgt | De drie stappen: regelnummer, pijltje, laatste regel | [Gorson en O'Rourke (2020)](https://doi.org/10.1145/3372782.3406273), 13 programmeermomenten, o.a. syntaxfouten |
 
 ## Materiaal
 

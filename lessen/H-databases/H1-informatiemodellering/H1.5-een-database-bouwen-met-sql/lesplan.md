@@ -169,15 +169,11 @@ Doel 3 controleer je bij moment 4 en opdracht 5. Na de les: vraag 1 goed … %, 
 | De soort waarde in een kolom | type | `INTEGER`, `TEXT` of `REAL` | `naam TEXT` | `PRIMARY KEY`: een regel, geen type |
 | Wat de computer meldt bij een fout | foutmelding | Tekst die zegt welke tabel of kolom niet klopt | `no such table: boeken` | `Gedaan.` |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Het type dwingt altijd af wat erin mag | "Dan kan ik geen tekst in een getalkolom zetten" | Opdracht 6c: SQLite zet het er gewoon in. Echte regels komen in H1.6 |
-| `CREATE TABLE` vult de tabel | Verwacht rijen na klik 1 op slide 4 | De tabel is leeg; rijen komen met `INSERT INTO` |
-| Een komma na de laatste kolom mag | `near ")": syntax error` | Komma's staan tussen de kolommen |
-| Tekst zonder aanhalingstekens | `no such column` bij een `INSERT` | Tekst tussen enkele aanhalingstekens, een getal niet |
-| Een melding betekent "het programma is stuk" | "Het doet niets" | De melding noemt de tabel of kolom: kijk daar |
-| Als er geen fout komt, is alles goed | `Gedaan.` bij lid 9 (opdracht 5e) | Alleen de telling met JOIN laat het zien (controle 4) |
-| `UPDATE` zonder `WHERE` verandert één rij | Opdracht 6b | Zonder `WHERE` verandert elke rij; controleer met `SELECT` |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Het type dwingt altijd af wat erin mag | "Dan kan ik geen tekst in een getalkolom zetten" | Slide 7: eerst de naam van de kolom, dan het type; het type zegt welke soort waarde er in de kolom komt | Opdracht 6c: SQLite zet het er gewoon in. Echte regels komen in H1.6 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 4 (Ragonis en Ben-Ari, 2005) |
+| Tekst zonder aanhalingstekens | `no such column` bij een `INSERT` | Slide 9: tekst staat tussen enkele aanhalingstekens, een getal niet | Tekst tussen enkele aanhalingstekens, een getal niet | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 2, nr. 11 |
+| Als er geen fout komt, is alles goed | `Gedaan.` bij lid 9 (opdracht 5e) | Slide 14 en 15: de JOIN over vier tabellen (controle 4) | Alleen de telling met JOIN laat het zien (controle 4) | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), §4.1.5 en §4.3.1 |
 
 ## Materiaal
 

@@ -178,19 +178,13 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,44 … %, 0,50 of 1,00 … % (stapje v
 
 ## Misconcepties
 
+Voor deze les is geen onderzoek naar misconcepties gevonden.
+
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Beloning | beloning | Een getal dat het systeem na een keuze krijgt | Een munt (1) of niets (0) | Het goede antwoord vooraf |
 | Schatting | schatting | Wat het systeem denkt dat een keuze gemiddeld oplevert | 0,50 aan het begin | De beloning van één trekking |
 | Verkennen | verkennen | Een keuze proberen terwijl een andere er beter uitziet | Soms een willekeurige automaat | Altijd de hoogste schatting (dat is benutten) |
-
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Het systeem weet wat goed is | "Ik pak gewoon de beste" bij 1c | Zeg bij het spel niets over welke automaat goed is | Slide 5: je kreeg alleen munten | hypothese |
-| Eén goede trekking bewijst genoeg | Stopt na twee trekkingen met proberen | Bespreek op slide 4 wanneer iemand stopte | Slide 9, klik 8: C begon slecht en werd de beste | hypothese |
-| Verkennen is verlies | Moment 4, A of C | Laat op slide 13 eerst voorspellen | Slide 13: zonder verkennen 30 munten, met 57 | hypothese |
-| De schatting is het gemiddelde van alle trekkingen | Rekent in opdracht 3 alles opnieuw | Zeg steeds de vier zinnen: oude schatting, laatste beloning | Het recept gebruikt alleen de oude schatting en de laatste beloning | hypothese |
-| Meer verkennen is altijd beter | Kiest in opdracht 4 voor "altijd" | Laat slide 13, klik 3 zien | Opdracht 4c: altijd verkennen geeft gemiddeld 50 | hypothese |
 
 ## Materiaal
 

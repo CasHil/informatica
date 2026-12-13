@@ -155,12 +155,7 @@ Is minder dan 80% goed bij vraag 1, laat de klas aan het begin van J2.1 dan eers
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een paradigma is een taal | "Daan programmeert in een andere taal" | Zeg dat alle drie Python zijn (slide 3) | Het verschil zit in wat er verandert en waar de regel staat | Hypothese |
-| Functioneel betekent geen namen | Wil alle namen weghalen | Wijs op `met_korting` bij Noor | Namen mogen; iets buiten de functie veranderen niet | Hypothese |
-| Objectgeoriënteerd betekent geen lussen | "Daan heeft toch een lus?" | Laat Daans lus op het werkblad zien | De lus blijft; de kortingsregel verhuist naar het product | Hypothese |
-| Eén paradigma is altijd beter | "Functioneel is het mooist" | Geen oordeel tot slide 15 | Slide 14: elke aanpak verandert ergens anders (J2.1) | Hypothese |
-| Een programma heeft precies één paradigma | Wil één label per programma | Zeg "overheerst" (slide 10) | Daans lus is imperatief, binnen een klasse | Hypothese |
-| `filter` en `map` geven een lijst | `print(filter(...))` toont een vreemd object | Schrijf `list(...)` altijd mee | Zet `list(...)` eromheen, zoals in J1.3 | Hypothese |
+| Een functie kan niets buiten zichzelf veranderen | Ophaalvraag slide 2: kiest niet C | Ophaalvraag over bijwerkingen op slide 2 (uit J1.2) | Slide 2: C doet `lijst.append(x)`, dus er verandert iets buiten de functie | [Lu en Krishnamurthi (2024)](https://doi.org/10.1145/3649823), tabel 6 (CallsCopyStructs) |
 
 ## Materiaal
 

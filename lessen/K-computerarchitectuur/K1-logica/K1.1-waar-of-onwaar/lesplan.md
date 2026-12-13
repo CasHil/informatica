@@ -184,11 +184,7 @@ Na de les: vraag 1 beide goed … %, één goed … %, fout … %. Vraag 2: 0 �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| OR is "het een of het ander, niet allebei" | Moment 2, B | De klas vult de OR-doos zelf in (slide 5) | De laatste rij van de OR-tabel; `or` in Python | hypothese |
-| NOT geldt voor alles wat erna komt | Moment 4, B | "NOT hoort alleen bij B" (slide 11) | `NOT A OR B` naast `NOT (A OR B)` (slide 12) | hypothese |
-| AND en OR zijn hetzelfde | Verwisselt de kolommen | Eerst de regel van de doos, dan de naam | "Wanneer brandt hij alleen bij 1 1?" | hypothese |
-| Een tabel kan zonder tussenkolom | Rekenfouten in langere formules | Elke tussenstap een eigen kolom (slide 14) | Slide 14 nog eens | hypothese |
-| 1 is een getal, niet "waar" | Rekent 1 + 1 = 2 | Slide 7: 1 betekent aan, of waar | Een bit is 1 of 0, zoals True en False | hypothese |
+| Een lange formule rekenen we in één keer uit, zonder tussenstappen | Rekenfouten in langere formules; geen tussenkolom | Elke tussenstap een eigen kolom (slide 14) | Slide 14 nog eens | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.8 (cowboy composition) |
 
 ## Materiaal
 
@@ -196,4 +192,4 @@ Na de les: vraag 1 beide goed … %, één goed … %, fout … %. Vraag 2: 0 �
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 5 (de dozen) is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Met **Wis** begin je opnieuw.
 - Een computer met Python voor opdracht 6 (mag thuis).
-- De les schrijft AND, OR en NOT in woorden, zoals in Python. Welke symbolen (·, +, ¬) het schoolexamen verwacht: nakijken: bij de eigen sectie of de examenopdracht.
+- De les schrijft AND, OR en NOT in woorden, zoals in Python. Het schoolexamen stelt je eigen sectie op: spreek daar af of leerlingen ook de symbolen (·, +, ¬) moeten kennen.

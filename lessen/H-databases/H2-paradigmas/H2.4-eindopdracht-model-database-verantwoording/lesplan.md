@@ -43,15 +43,15 @@ Waarom dit ertoe doet: een opdrachtgever wil niet alleen een database, maar ook 
 | 0:03 | Ontdekken | 3 tot en met 5 | Twee uitleggen; de vier delen van B laten zoeken; dan de naam | Kiest, wijst de delen aan |
 | 0:09 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:10 | Opdracht, planning en beoordeling | 7 tot en met 9 | Legt uit wat er wordt gevraagd en hoe het wordt beoordeeld | Leest mee op het werkblad |
-| 0:15 | Voordoen | 10 | Schrijft hardop een afweging voor een graaf | Zegt mee |
-| 0:19 | Controle 2, 3 en 4 | 11 tot en met 13 | De prijs, het niveau, de vragentest | Schrijft een letter op |
+| 0:14 | Voordoen | 10 | Schrijft hardop een afweging voor een graaf | Zegt mee |
+| 0:18 | Controle 2, 3 en 4 | 11 tot en met 13 | Wij doen, de prijs, het niveau, de vragentest | Schrijft een letter op |
 | 0:22 | Mijlpaal 1 | 14 | Keurt situaties goed, tekent af | Kiest een situatie, tekent het model |
 | 0:34 | Mijlpaal 2 | 15 | Loopt `tabellen.sql` na | Schrijft de eerste tabellen |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, inleverdatum | Vult het briefje in |
 
-Een eindopdrachtles wijkt af van de gewone lesopbouw: 22 minuten instructie met drie controles, 24 minuten werken en 4 minuten exit-ticket. Het langste stuk uitleg achter elkaar is slide 7 tot en met 10: 9 minuten, onderbroken doordat de klas bij slide 9 en 10 meedoet.
+Een eindopdrachtles wijkt af van de gewone lesopbouw: 22 minuten instructie met drie controles, 24 minuten werken en 4 minuten exit-ticket. Het langste stuk uitleg achter elkaar is slide 7 tot en met 10: 8 minuten, onderbroken doordat de klas bij slide 9 en 10 meedoet.
 
-> **Loopt de les uit?** Sla controle 4 (slide 13) over en doe bij het voordoen alleen de eis en de prijs. Het werken wordt dan twee keer 11 minuten. Sla mijlpaal 1, de beoordeling en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla controle 4 (slide 13) over en doe bij het voordoen alleen de eis en de prijs. Je wint zo 2 minuten: het werken wordt dan twee keer 13 minuten. Sla mijlpaal 1, de beoordeling en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -82,7 +82,7 @@ Vraagt iemand naar andere databasesoorten, zeg dan: "Die mag je noemen als je ze
 
 **Slide 5, 1 minuut.** Noem nu pas het woord afweging. Zeg: "Dit vraagt de eindterm: een paradigma beschrijven én afwegen. Zonder prijs is het reclame."
 
-**Slide 7 tot en met 9, 5 minuten.** De opdracht, de vier mijlpalen en de beoordeling. Zeg de inleverdatum en of een AI-hulp mag. Lees de niveaus niet voor, maar noem één ding: de afweging telt even zwaar als de database.
+**Slide 7 tot en met 9, 4 minuten.** De opdracht, de vier mijlpalen en de beoordeling. Zeg de inleverdatum en of een AI-hulp mag. Lees de niveaus niet voor, maar noem één ding: de afweging telt even zwaar als de database.
 
 ## Voordoen (hardop denken)
 
@@ -97,7 +97,7 @@ Vraagt iemand naar andere databasesoorten, zeg dan: "Die mag je noemen als je ze
 
 Leg de link met H2.2: de eis komt uit vraag 1 en 2, de prijs uit vraag 2 en 3. Sluit af met: "Wie met de keuze begint, schrijft naar het antwoord toe."
 
-**Slide 11, wij doen (binnen de 3 minuten van controle 2 tot en met 4).** Voordat de klas de prijs kiest, schrijft ze samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger".
+**Slide 11, wij doen en controle 2 (2 minuten van de 4 voor controle 2 tot en met 4).** Slide 12 en 13 krijgen elk 1 minuut. Voordat de klas de prijs kiest, schrijft ze samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger".
 
 ## Begeleide inoefening en controle van begrip
 
@@ -160,7 +160,7 @@ Loop eerst langs wie bij H2.3 mijlpaal 3 niet haalde, en wie bij controle 3 of 4
 
 ## Afsluiting (exit-ticket)
 
-**Slide 16, 4 minuten.** Drie vragen op een briefje met naam:
+**Slide 16, 3 minuten.** Drie vragen op een briefje met naam:
 
 1. Welke tabel is jouw tussentabel, en waarom? (doel 1; de tabel met twee verwijzingen, bij een veel-op-veel verband)
 2. Schrijf de eis van je afweging. (doel 2; één zin uit de eigen situatie, geen kenmerk van het paradigma)
@@ -187,13 +187,7 @@ Na de les: vraag 1 goed … %, een tabel met alleen eigen gegevens … %. Vraag 
 | Wat de situatie nodig heeft | eis | Een zin uit de situatie over wat de database moet kunnen | "Het café telt per vrijwilliger" | "Tabellen zijn handig" |
 | Wat een paradigma voor deze eis lastiger maakt | prijs | Het nadeel van de keuze, voor deze situatie | Een baan wijzigen betekent alle documenten aanpassen | "Het is minder mooi" |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Een afweging is een lijstje voordelen | Geen prijs, "omdat het makkelijk is" (controle 3) | Slide 4: de prijs maakt van reclame een afweging |
-| Een ander paradigma is gewoon slechter | "Documenten zijn slecht" | Slechter waarvoor? Met een andere eis wint een ander paradigma |
-| De keuze komt eerst | De afweging begint met "ik kies" | Slide 10: eerst de eis, de keuze als laatste |
-| De afweging staat los van de database | De verantwoording noemt de eigen vragen niet | De eis komt uit de drie vragen van H2.2, voor jouw situatie |
-| Het model is af als de tekening er is | Geen paden bij de vragen | Mijlpaal 1 vraagt de vragentest (H2.3) |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

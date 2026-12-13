@@ -170,14 +170,7 @@ Na de les: vraag 1 goed (de processor wisselt van beurt) … %, "twee dingen teg
 | Beurt | beurt | De tijd dat één programma de processor heeft | Muziek heeft beurt 1 | Het hele programma |
 | Taak | taak | Een van de vier dingen die het besturingssysteem regelt | Geheugen verdelen | Een app starten |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Meer programma's open is meer processors aan het werk | Slide 2, B; moment 1, A | Laat voorspellen wie na Muziek aan de beurt is | Slide 8: één blok per beurt | hypothese |
-| Het besturingssysteem is hardware | Moment 4, A | Laat bij slide 12 per klik de laag noemen | Slide 12: het besturingssysteem beslist, de opslag doet | hypothese |
-| Een app werkt rechtstreeks met opslag en printer | Voorspelling bij slide 12 is "ja" | Ronde 1 zonder beheerder | "Wat als twee apps tegelijk naar dezelfde plek schrijven?" | hypothese |
-| Een crash van één app stopt de hele computer | Moment 2, D | Laat voorspellen wat er met Spel gebeurt | Slide 10, klik 4: Chat merkt niets | hypothese |
-| Windows is het besturingssysteem | Noemt alleen Windows | Noem steeds meer systemen | Ook Linux, macOS, Android en iOS | hypothese |
-| Meer kernen betekent dat alles tegelijk kan | Opdracht 5e | Zeg dat elke kern één ding tegelijk doet | Er zijn altijd meer programma's dan kernen | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

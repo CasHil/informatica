@@ -177,14 +177,7 @@ Na de les: vraag 1 goed … %, een punt van de tabel genoemd … %. Vraag 2 goed
 | Hetzelfde gegeven op meer dan één plek | kopie | Een gegeven dat je overal moet bijhouden | Eva Lind in twee documenten | Eva Lind één keer in de tabel `auteurs` |
 | Twee plekken die iets anders zeggen over hetzelfde | tegenspraak | Het gevolg van een vergeten kopie | Eén keer Eva Lind en één keer Eva Dekker | Twee personen met dezelfde naam |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Eén vorm is altijd het beste | "Tabellen zijn beter" of "documenten zijn modern" | Slide 4 en 5: de tabel wint bij wijzigen, het document bij lezen |
-| Een document kan niet tellen, een tabel kan geen eigen vakjes | C bij controle 2, of "dat kan niet" | Slide 10: het gaat om wat het makkelijkst is |
-| Kopieën zijn niet erg | D bij controle 1 | Slide 8: een vergeten kopie geeft een tegenspraak die niemand ziet |
-| Alles met getallen is een tabel | Kiest tabel bij elk gegeven met cijfers | Vraag 3: een verkeerde oventemperatuur is minder erg dan een verkeerd saldo |
-| Je kiest één vorm voor de hele app | "Kies je document, dan alles document" | Slide 15: één winkel, twee vormen |
-| Een graaf past altijd, want alles is verbonden | Kiest graaf bij controle 5 | Vraag 2: een betaling optellen heeft geen lijnen nodig |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

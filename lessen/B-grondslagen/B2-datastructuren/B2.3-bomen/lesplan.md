@@ -199,12 +199,8 @@ Noteer na de les per vraag het percentage goed. Antwoord 3 bij vraag 3 betekent:
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een zoekboom is altijd snel | A of B bij moment 4, 3 bij exit-vraag 3 | Laat op slide 14 eerst zelf tekenen | Slide 14: zeven knopen onder elkaar | hypothese |
-| Links van een knoop staat alleen zijn linkerkind | A of B bij moment 3 | Zeg op slide 9 dat links álles staat wat kleiner is | Slide 9: ook de kleinkinderen | hypothese |
-| De wortel is het kleinste of grootste getal | Zet 3 bovenaan | Zeg op slide 7 dat de wortel de bovenste knoop is | Slide 12: de wortel is het eerste getal dat je invoegt | hypothese |
-| Een knoop heeft altijd twee kinderen | Tekent bij 1c bladeren op twee niveaus | Zeg op slide 7 "hoogstens twee kinderen" | Slide 14: elke knoop heeft één kind | hypothese |
-| Invoegen kost één stap | Schrijft 1 stap bij opdracht 3 | Zeg op slide 12 "één bekeken, één gemaakt" | Slide 12: eerst zoeken, dan maken | hypothese |
-| Een boom en een keten hebben niets met elkaar te maken | Mist het verband bij opdracht 4d | Zeg op slide 5 dat ook een boom uit knopen bestaat | Slide 14: de scheve boom is een keten | hypothese |
+| Een zoekboom is altijd in balans, dus altijd snel | A of B bij moment 4, 3 bij exit-vraag 3 | Laat op slide 14 eerst zelf tekenen | Slide 14: zeven knopen onder elkaar | [Karpierz en Wolfman (2014)](https://doi.org/10.1145/2538862.2538902), §3.2 (DefaultBalanced) |
+| In een zoekboom hoeft een knoop alleen kleiner of groter te zijn dan zijn eigen kinderen | A of B bij moment 3 | Zeg op slide 9 dat links álles staat wat kleiner is | Slide 9: ook de kleinkinderen | [Karpierz en Wolfman (2014)](https://doi.org/10.1145/2538862.2538902), §3.2.1, over Fekete |
 
 ## Materiaal
 

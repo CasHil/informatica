@@ -187,12 +187,7 @@ Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan d
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een hoge score is een goed model | Slide 2, A; een verslag met alleen "98%" | Slide 2: welke score meld je? | Slide 4: de test op andermans data en de verklaarde fouten | Hypothese |
-| Een computer is neutraal, dus mijn model ook | Controle 3, B; "het model is eerlijk" zonder bewijs | De drie vragen uit I2.6 | Controle 3: de score per groep apart | Hypothese |
-| Een verslag laat zien dat het werkt | Een verslag zonder fouten of grenzen | Slide 3 en 4: de klas kiest zelf tussen twee verslagen | Slide 4: B is beter, want het laat zien wat niet werkt | Hypothese |
-| Meer functies is beter | Een plan met drie routes tegelijk | Slide 8: kies één route | Eén route en één goed verslag | Hypothese |
-| "Weet ik niet" betekent dat het model mislukt is | Controle 2, vast antwoord; haalt "weet ik niet zeker" weg | Slide 10, klik 4: de grens hoort in het plan | Een toepassing die weet wanneer een mens moet kijken, is beter | Hypothese |
-| Hulp van een chatbot is altijd fout of altijd goed | Plakt code zonder die te begrijpen | Het logboek: hulp noemen | De regelvragen in het gesprek | Hypothese |
+| Een hoge score op de eigen voorbeelden is een goed model | Slide 2, A; een verslag met alleen "98%" | Slide 2: welke score meld je? | Slide 4: de test op andermans data en de verklaarde fouten | [Valdenegro-Toro en Sabatelli (2022, preprint)](https://arxiv.org/abs/2209.03032), §3, tabel 1 |
 
 ## Materiaal
 

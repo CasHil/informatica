@@ -170,14 +170,10 @@ Wie bij vraag 1 "4 minuten" of "15 minuten" schrijft, telt op in plaats van te v
 
 ## Misconcepties
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Dubbel zoveel steden is dubbel zoveel tijd | Schat bij slide 3 voor 11 steden 3 seconden | De kolom "keer zoveel": elke stad erbij is veel meer dan twee keer zoveel |
-| Een voorspelling die niet precies klopt, is fout | "Het was 21 en niet 17" | Dezelfde orde van grootte is genoeg om te zien of iets haalbaar is |
-| Haalbaar is een gevoel | "Dat duurt niet lang" | De grens is een getal uit je eigen metingen |
-| Eén kaart bewijst dat de regel goed is | A of B bij controle 4 | Slide 10: kaart A 0%, kaart B 20% |
-| Procent langer en procent van het beste door elkaar | B of C bij controle 3 | Vraag eerst: wil ik een laag of een hoog getal? |
-| Een snellere computer lost het op | "Dan koop je een snellere laptop" | Een computer twee keer zo snel schuift de grens hoogstens één op |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Dubbel zoveel steden is dubbel zoveel tijd | Schat bij slide 3 voor 11 steden 3 seconden | Slide 3: de klas schrijft eerst een schatting voor 11 steden op | De kolom "keer zoveel": elke stad erbij is veel meer dan twee keer zoveel | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt sterk onderschat) |
+| Eén kaart bewijst dat de regel goed is | A of B bij controle 4 | Controle 4 (slide 12) vraagt of één kaart genoeg is | Slide 10: kaart A 0%, kaart B 20% | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (bewijs door onvolledig opsommen) |
 
 ## Materiaal
 

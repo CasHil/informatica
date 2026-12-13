@@ -183,14 +183,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: allebei goed … %, 
 | Opdrachtcode | opdrachtcode | Twee bits die kiezen welke uitkomst naar buiten gaat | 01 kiest AFTREK | De uitkomst zelf |
 | Nul-vlag | nul-vlag | Eén bit dat 1 is als de uitkomst 0000 is | AFTREK met A = B geeft 1 | De uitkomst 0000 zelf |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Aftrekken heeft een eigen schakeling nodig | Gok "twee" bij slide 3 | Laat eerst gokken | Slide 4: 5 min 3 is 5 plus -3 | hypothese |
-| Bij aftrekken tel je 1 bij B op | Moment 3, D | Zeg op slide 9: "de 1 gaat in Oin" | De 1 gaat als overdracht in kolom 1 | hypothese |
-| De vijfde bit hoort bij de uitkomst | Moment 4, B | Zeg op slide 11 dat hij wegvalt | Vier bits: de vijfde valt weg (C4.3) | hypothese |
-| De rekeneenheid kiest eerst en rekent dan | "Hij rekent alleen wat nodig is" | Laat op slide 13 alle vier de uitkomsten zien | Alle vier worden uitgerekend, de code kiest | hypothese |
-| De nul-vlag is de uitkomst | Moment 6, B | Zeg "de vlag is één bit" | 1 als de uitkomst nul is | hypothese |
-| De poorten werken één voor één | "Welke kolom rekent eerst?" | Zeg dat alle poorten tegelijk werken | Alleen de overdracht moet wachten (opdracht 6) | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

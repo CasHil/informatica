@@ -4,7 +4,11 @@ Alle patronen zijn met `re.fullmatch` in Python 3.15 getest en alle uitkomsten z
 
 ## Opdracht 1
 
-**a.** (T2) `[1-9][0-9][0-9][0-9] ?[A-Z][A-Z]`
+**a.** (T1) AB: ja. ABC: nee, want er staan drie letters, en het patroon vraagt er precies twee. ab: nee, want `[A-Z]` is alleen een hoofdletter. Veelgemaakte fout: ja bij ABC (denken dat er meer letters mogen).
+
+**b.** (T1) `[A-Z][A-Z]?`. Het vraagteken maakt de tweede letter nul of één keer: A en AB passen, ABC en ab niet. Veelgemaakte fout: `[A-Z]+` of `[A-Z]*`; dan past ook ABC.
+
+**c.** (T2) `[1-9][0-9][0-9][0-9] ?[A-Z][A-Z]`
 
 Veelgemaakte fouten:
 

@@ -177,11 +177,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Je ziet het hele scherm scherp | "Ik zie toch alles" | Duimtest vóór de blikdemo (slide 8) | Blikdemo: de rest is wazig, je merkt het niet | hypothese |
-| De blik glijdt over de tekst | Moment 3, A | **Speel blik af** vóór de vraag (slide 9) | **Speel blik af**: sprongen, geen glijden | hypothese |
-| Alles kleur geven helpt | Moment 6 | "Als alles opvalt, valt niets op" (slide 7) | Vraag welk ene element de kleur krijgt | hypothese |
-| Opvallen is hetzelfde als bij elkaar horen | Moment 4, A of B | Eerst voorspellen bij de stippen (slide 11) | De stippen veranderden niet, alleen de afstand | hypothese |
-| Een model voorspelt wat iedereen doet | Opmerking bij slide 15 | Zeg dat het een voorspelling is, geen meting | Een model voorspelt wat meestal gebeurt | hypothese |
+| Je ziet het hele scherm scherp en merkt zelf wel wat er verandert | "Ik zie toch alles" | Duimtest vóór de blikdemo (slide 8) | Blikdemo: de rest is wazig, je merkt het niet | [Levin e.a. (2000)](https://doi.org/10.1080/135062800394865), samenvatting |
 
 ## Materiaal
 

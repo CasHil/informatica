@@ -159,11 +159,9 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Kleurenblind is zwart-wit zien | "Die ziet alleen grijs" | Laat op slide 3, klik 1 zien dat er kleur blijft | Sommige kleuren worden hetzelfde, niet alle | hypothese |
-| Feller of donkerder maken helpt | Moment 1, A, C of D | Slide 6, klik 2: allebei 70 | Het verschil moet via tekst, vorm of plaats | hypothese |
-| Contrast is smaak | "Ik kan het best lezen" | Laat op slide 8 eerst kiezen, dan pas de getallen | #767676 haalt het op wit net, op crème niet | hypothese; de norm is WCAG 2.2 |
-| Toegankelijkheid is voor een kleine groep | "Dat zijn er maar een paar" | Handen omhoog bij "Nu even" (slide 10) | De kolom "Nu even" | hypothese |
-| Grote tekst mag alles | Moment 4, A | Noem op slide 8 beide grenzen | Groot is vanaf ongeveer 24 px, en dan nog 3 : 1 | hypothese; WCAG 2.2, criterium 1.4.3 |
+| Feller of donkerder maken helpt | Moment 1, A, C of D | Slide 6, klik 2: allebei 70 | Het verschil moet via tekst, vorm of plaats | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), criterium 1.4.1 |
+| Contrast is smaak | "Ik kan het best lezen" | Laat op slide 8 eerst kiezen, dan pas de getallen | #767676 haalt het op wit net, op crème niet | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), criterium 1.4.3 |
+| Grote tekst mag alles | Moment 4, A | Noem op slide 8 beide grenzen | Groot is vanaf ongeveer 24 px, en dan nog 3 : 1 | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), criterium 1.4.3 en definitie van large scale (text) in WCAG 2.2 |
 
 ## Materiaal
 

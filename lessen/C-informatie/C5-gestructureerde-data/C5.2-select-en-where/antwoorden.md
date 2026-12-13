@@ -12,6 +12,18 @@ Alle zoekopdrachten zijn uitgevoerd met Python 3 (`sqlite3`, via `vraag.py`) op 
 
 ## Opdracht 2
 
+**Voorspel.** (T1) Noor, Yara, Lotte en Fenna: 4 rijen. Veelgemaakte fout: 8 rijen (alle leerlingen, de `WHERE` niet gelezen) of de klas erbij zetten (de `SELECT` niet gelezen).
+
+**Pas aan.** (T1)
+
+```sql
+SELECT voornaam, woonplaats
+FROM leerlingen
+WHERE klas = '4H';
+```
+
+Geeft Sam (Zeist), Daan (Utrecht), Milan (Zeist) en Ravi (Bunnik): 4 rijen. Veelgemaakte fouten: `'4h'` of `4H` zonder aanhalingstekens; de kolom woonplaats vergeten.
+
 **a.** (T1)
 
 ```sql

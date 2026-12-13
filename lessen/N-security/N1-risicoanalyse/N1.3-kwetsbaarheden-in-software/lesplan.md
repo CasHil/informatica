@@ -172,11 +172,9 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, begin N1.4
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Als de code werkt, is hij veilig | "Bij mij werkt het" | Eerst laten voorspellen wat `bestel(-3)` geeft (slide 4) | Slide 4: de code werkte ook, met -3 | Hypothese |
-| Alleen domme fouten maken zwakke plekken | "Dat zou ik nooit doen" | Vragen wie de fout maakte (slide 4 en 5) | Slide 5: een programma doet precies wat er staat | Hypothese |
-| Een gebruiker typt alleen wat hij moet typen | "Niemand typt dat" (moment 2) | Bij elke invoer de ongeldige gevallen uit D2.3 noemen | Voordoen: ook de lege naam breekt het programma | Hypothese |
-| Een controle in de app is genoeg | Opdracht 5a | Vragen waar de app staat | De app staat bij de gebruiker: controleer ook op de server | Hypothese |
-| Aanvallers moeten slim zijn | "Dat is moeilijk" | De puntkomma-naam op slide 11 laten voorspellen | -3 intypen is niet moeilijk, een puntkomma in een naam ook niet | Hypothese |
+| Als de code werkt, is hij goed genoeg (en dus veilig) | "Bij mij werkt het" | Eerst laten voorspellen wat `bestel(-3)` geeft (slide 4) | Slide 4: de code werkte ook, met -3 | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), blz. 1–2 |
+| Een gebruiker typt alleen wat hij moet typen | "Niemand typt dat" (moment 2) | Bij elke invoer de ongeldige gevallen uit D2.3 noemen | Voordoen: ook de lege naam breekt het programma | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), blz. 2 |
+| Een controle in de app is genoeg | Opdracht 5a | Vragen waar de app staat | De app staat bij de gebruiker: controleer ook op de server | [Sherman e.a. (2017)](https://arxiv.org/abs/1706.05092), §3, blz. 4 |
 
 ## Materiaal
 

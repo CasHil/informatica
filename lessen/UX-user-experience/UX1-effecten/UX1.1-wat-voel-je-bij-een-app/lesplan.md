@@ -167,15 +167,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 ook hoe vaak er e
 | Effect | Wat een ontwerpkeuze met je doet: een gevoel of reactie | Je voelt je even beloond | "Leuk" of "irritant" (een oordeel) |
 | Verwacht effect | Het effect dat de ontwerper bij een groep verwacht, nog niet getoetst | "Ik verwacht dat beginners zich beloond voelen" | "Iedereen wordt hier blij van" |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Een goed ontwerp is een mooi ontwerp | De leerling noemt alleen kleur en plaatjes | Slide 5: eerst de bruikbaarheid vergelijken | Slide 11: wat past bij het doel? |
-| Een effect is een oordeel | Controle 4, exit-ticket 2 | Slide 6: vraag steeds "Wat voel je hierbij?" | "Wat voel je dan precies?" |
-| Bruikbaar betekent een goede gebruikerservaring | "Het werkt, dus het is goed" | Slide 5: Zadel en Rit werken even goed | Ze werken even goed en voelen toch anders |
-| Elke gebruiker voelt hetzelfde | Slide 13, klik 3, en opdracht 4 | Slide 14: zet twee antwoorden naast elkaar | Het effect hangt af van wie het ziet |
-| Een ontwerper kan een gevoel garanderen | "Dan maak je ze blij" | Zeg altijd "ik verwacht dat" | Je kunt een gevoel verwachten en toetsen, niet beloven |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

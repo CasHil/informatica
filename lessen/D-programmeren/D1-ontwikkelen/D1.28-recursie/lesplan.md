@@ -213,13 +213,9 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De functie begint opnieuw en de oude n is weg | Moment 1, A | Slide 8, klik 4: het kader met n is 3 wacht eronder | Slide 8, klik 4 tot en met 6; in het spel houdt elke leerling zijn eigen vel vast | hypothese |
-| Recursie is een lus: na de aanroep ga je terug naar boven | `3 2 1` bij opdracht 3b | Slide 8, klik 9: "Naar welk kader ga ik terug?" | Slide 8, klik 9 en 10; opdracht 3 | Kahney (1983), What do novice programmers know about recursion? (CHI '83) |
-| Het basisgeval is waar de functie begint | Noemt regel 2 en 3 "de eerste stap" (2a) | Opdracht 1e: wie kreeg de vraag als laatste? | Het spel: vel 1 kreeg de vraag als laatste en antwoordde als eerste | hypothese |
-| Met een basisgeval stopt het altijd | Moment 2, C; ziet bij 4b geen probleem | Slide 10, klik 2: n - 1 ligt dichter bij 1 | Speel na of de stap bij het basisgeval uitkomt | hypothese |
-| Een RecursionError is een eeuwige lus | "Het blijft doorgaan" (slide 11) | Slide 11: het verschil met `while` | De stapel raakt vol, Python stopt zelf | hypothese |
-| Recursie is altijd slimmer dan een lus | Kiest bij moment 3 een rij | Slide 13: lus en recursie naast elkaar | Opdracht 5e: `blokjes(2000)` lukt alleen met de lus | hypothese |
-| De functie moet de kleinere vraag zelf uitrekenen | Schrijft alles uit in de stap (5a, 6c) | Het spel: vertrouw het antwoord van je buur | "Wat doe jij met het antwoord van je buur?" | hypothese |
+| De functie begint opnieuw en de oude n is weg (één n voor alle aanroepen) | Moment 1, A | Slide 8, klik 4: het kader met n is 3 wacht eronder | Slide 8, klik 4 tot en met 6; in het spel houdt elke leerling zijn eigen vel vast | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 61; [Haberman en Averbuch (2002)](https://doi.org/10.1145/544414.544441), inleiding (Kahney: ‘copies model’ van experts tegenover ‘loop model’ van beginners) |
+| Recursie is een lus: na de aanroep ga je terug naar boven | `3 2 1` bij opdracht 3b | Slide 8, klik 9: "Naar welk kader ga ik terug?" | Slide 8, klik 9 en 10; opdracht 3 | [Hamouda e.a. (2017)](https://doi.org/10.1080/08993408.2017.1414728), §4.2.1, nr. 1 en 2 (backward flow) en §4.1 (confusion with loop structure); [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 61 |
+| Met een basisgeval stopt het altijd | Moment 2, C; ziet bij 4b geen probleem | Slide 10, klik 2: n - 1 ligt dichter bij 1 | Speel na of de stap bij het basisgeval uitkomt | [Hamouda e.a. (2017)](https://doi.org/10.1080/08993408.2017.1414728), §4.2.2, nr. 3 |
 
 ## Materiaal
 

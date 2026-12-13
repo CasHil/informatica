@@ -217,14 +217,13 @@ Na de les: vraag 1 16 … %, 8 … %. Vraag 2 goed … %, stap vergeten … %. V
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De lus stopt midden in het blok zodra de voorwaarde niet meer klopt | "Nu stopt hij" bij klik 10; 8 bij exit-ticket vraag 1 | Vraag bij klik 10: "Wordt de vraag nu gesteld?" | Slide 7, klik 10 en 11 | hypothese |
-| `while` is een `if` met een ander woord | B bij moment 6 | Laat voor klik 5 de regel voorspellen | Slide 7, klik 5: terug naar de vraag | hypothese |
-| De voorwaarde zegt wanneer de lus stopt | C bij moment 5 | Lees hardop: "zolang … ga ik door" | Reken de eerste ronde na | hypothese |
-| De computer snapt wat ik bedoel en stopt vanzelf | A bij moment 6 | Laat slide 11 eerst voorspellen | Slide 11: niemand verandert het vakje | Pea (1986), Language-independent conceptual "bugs" in novice programming, Journal of Educational Computing Research 2(1) (de "superbug") |
-| `<` en `<=` maken niets uit | A bij moment 5 | Reken altijd de laatste ronde na | Reken de laatste ronde met de hand na | hypothese |
-| De teller verandert vanzelf | Vergeet de stap | Slide 9, klik 3: wat als deze regel ontbreekt? | Slide 9, klik 3 | hypothese |
-| Een oneindige lus maakt de computer kapot | Schrikt, zet de computer uit | Zeg vooraf hoe je stopt | Laat zelf stoppen met de stopknop | hypothese |
-| Inspringen is alleen voor de netheid | De stap tegen de kantlijn (opdracht 4d) | Zeg op slide 7: alleen wat inspringt, wordt herhaald | Opdracht 4d | hypothese |
+| De lus stopt midden in het blok zodra de voorwaarde niet meer klopt | "Nu stopt hij" bij klik 10; 8 bij exit-ticket vraag 1 | Vraag bij klik 10: "Wordt de vraag nu gesteld?" | Slide 7, klik 10 en 11 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 33; [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (3)(b)(iv) |
+| `while` is een `if` met een ander woord | B bij moment 6 | Laat voor klik 5 de regel voorspellen | Slide 7, klik 5: terug naar de vraag | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (1)(b); [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 11, 'Mixed up of constructs (if and while)' |
+| De voorwaarde zegt wanneer de lus stopt | C bij moment 5 | Lees hardop: "zolang … ga ik door" | Reken de eerste ronde na | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(a)(ii) |
+| De computer snapt wat ik bedoel en stopt vanzelf | A bij moment 6 | Laat slide 11 eerst voorspellen | Slide 11: niemand verandert het vakje | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 1 en 2; [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(a)(i) |
+| `<` en `<=` maken niets uit | A bij moment 5 | Reken altijd de laatste ronde na | Reken de laatste ronde met de hand na | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(b)(i)(A) |
+| De teller verandert vanzelf | Vergeet de stap | Slide 9, klik 3: wat als deze regel ontbreekt? | Slide 9, klik 3 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 3 |
+| Inspringen is alleen voor de netheid | De stap tegen de kantlijn (opdracht 4d) | Zeg op slide 7: alleen wat inspringt, wordt herhaald | Opdracht 4d | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (2)(a)(ii); [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 30 |
 
 ## Materiaal
 

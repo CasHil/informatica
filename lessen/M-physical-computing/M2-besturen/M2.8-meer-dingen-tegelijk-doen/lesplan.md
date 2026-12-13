@@ -188,12 +188,7 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De computer doet echt twee dingen tegelijk | Zegt "die taak loopt ernaast" | Op slide 6 zeggen dat één processor snel wisselt | Slide 6: het lijkt alleen tegelijk | Hypothese |
-| Een sleep mag nooit | Haalt alle `sleep` weg | Op slide 8 zeggen dat een korte sleep prima is | Slide 8: het gaat om de lengte van de sleep | Hypothese |
-| `was_pressed()` lost alles op | D bij moment 0 of 4 | Het verschil met `is_pressed()` noemen bij moment 0 | Het onthoudt de druk, maar het programma reageert nog steeds te laat | Hypothese |
-| Een wachtende taak kost niets | Denkt dat een trage sensor "op de achtergrond" wacht | Slide 13 eerst laten voorspellen | Slide 14: wachten met sleep blokkeert, wachten met een toestand niet | Hypothese |
-| Als de gemiddelde ronde kort is, is het goed | Rekent met 11 ms in plaats van met de langste ronde | Bij opdracht 5 naar de langste ronde vragen | Opdracht 5d: een deadline geldt in het slechtste geval | Hypothese |
-| De lamp wisselt precies om de 500 ms | Ziet geen verschil tussen `laatste = nu` en `laatste += periode` | Opdracht 1f en 1g: de gemiste wissel wordt niet ingehaald | Opdracht 5e en 5f: de klok loopt stilletjes achter | Hypothese |
+| De computer doet echt twee dingen tegelijk | Zegt "die taak loopt ernaast" | Op slide 6 zeggen dat één processor snel wisselt | Slide 6: het lijkt alleen tegelijk | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 8 (Pea, 1986; "magical parallelism") |
 
 ## Materiaal
 

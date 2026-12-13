@@ -311,14 +311,9 @@ Het briefje telt niet mee voor het cijfer. Wie bij vraag 1 "te traag" schrijft, 
 
 ## Misconcepties
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Onmogelijk is hetzelfde als te traag | C bij de ophaalvraag, "te traag" bij exit-vraag 1 | Slide 3: situatie 2 en 3 naast elkaar. Een snellere computer schuift B een paar stappen op, C verandert niet |
-| Veel stappen is altijd te traag | Noemt Yara "te traag" | Situatie 4: veel paren, maar n × n groeit nog haalbaar |
-| Controleren is net zo moeilijk als het beste vinden | B bij controle 1 | G1.4: één kandidaat nakijken is makkelijk, de beste kiezen niet |
-| Drie metingen bewijzen dat de regel goed is | A of C bij controle 3 | G2.4, controle 4: een meting is geen garantie |
-| Een heuristiek is geen oplossing | "Dan is het dus niet opgelost" | Een heuristiek lost het op voor gebruik, alleen niet met de garantie dat het de beste is |
-| Het stopprobleem komt door een slecht programma | "Dat moet je beter schrijven" (casus 3) | Bewezen is dat geen enkel programma het kan |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Drie metingen bewijzen dat de regel goed is | A of C bij controle 3 | Controle 3 (slide 9) komt vóór de casussen | G2.4, controle 4: een meting is geen garantie | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (bewijs door onvolledig opsommen) |
 
 ## Materiaal
 

@@ -158,14 +158,11 @@ Zet minder dan 80% de getallen goed, doe dan aan het begin van H1.3 één diagra
 | Kader | kader | De tekening van één entiteit, met de naam in enkelvoud | Een kader "Lid" | Een kader "Leden" of "Sam" |
 | Lijn | lijn | De tekening van één verband, met een werkwoord en een 1 of N bij elk kader | Lid 1 speelt in Team N | Een lijn zonder werkwoord, of met een naam van een entiteit erop |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| De naam is een goede sleutel | Onderstreept de naam | "Kunnen twee dingen dezelfde naam hebben?" (de drie Sams) |
-| Een sleutel moet in het verhaal staan | "Dat staat niet in het verhaal" | Je mag een nummer bedenken; een database doet dat vaak zelf |
-| Het getal staat bij het kader waar je vandaan komt | B bij controle 2, A bij controle 4 | "Bij één lid, hoeveel teams?" Het antwoord staat bij Team |
-| Op de lijn staat de naam van een entiteit | "Lid" op de lijn | Een werkwoord: je moet de lijn als zin kunnen lezen |
-| Een kader in meervoud of voor één exemplaar | Kader "Leden" of "Sam" | Het kader is het soort, in enkelvoud |
-| "Betaald" hoort bij één kant | Zet "betaald" bij Lid | Het hoort bij lid en toernooi samen (H1.3) |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een naam wijst één exemplaar aan, dus de naam is een goede sleutel | Onderstreept de naam | Opdracht 1 (drie keer Sam): zeg niets over sleutels en laat de klas zelf een combinatie of een nummer proberen | "Kunnen twee dingen dezelfde naam hebben?" (de drie Sams) | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 en 72 (Holland e.a., 1997; Sajaniemi e.a., 2008) |
+| Het getal staat bij het kader waar je vandaan komt | B bij controle 2, A bij controle 4 | Slide 9: het getal staat bij het kader waar je naartoe kijkt, niet waar je vandaan komt | "Bij één lid, hoeveel teams?" Het antwoord staat bij Team | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 5 (§3.1) |
+| "Betaald" hoort bij één kant | Zet "betaald" bij Lid | Slide 17: lid en toernooi is veel-op-veel, en daar hoort "betaald" bij; dat lossen jullie op in H1.3 | Het hoort bij lid en toernooi samen (H1.3) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (§3.1) |
 
 ## Materiaal
 

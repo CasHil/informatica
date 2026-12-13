@@ -209,13 +209,8 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `print` en `return` zijn hetzelfde | B bij moment 4; `print` in de functie bij opdracht 1 | Laat slide 13 eerst voorspellen | Slide 14: twee uitgangen. Opdracht 2 en 6: met `None` kun je niet rekenen | hypothese |
-| `return` laat de waarde ook zien | Verwacht uitvoer bij opdracht 2a | Slide 9: het scherm blijft leeg tot de `print` in het programma | Loop opdracht 2a samen na | hypothese |
-| De parameter moet dezelfde naam hebben als de variabele die je meegeeft | Durft `oppervlakte` niet aan te roepen met andere namen of met getallen | Opdracht 3b: aanroepen met getallen | Slide 11: alleen de volgorde telt, de waarde gaat erin | hypothese |
-| De parameter is tekst | A bij moment 1, of `def f("x")` | Zeg bij slide 7: geen aanhalingstekens, dus een vakje | Terug naar D1.2 | hypothese |
-| De functie geeft een stuk som terug | B bij moment 2 | Laat bij slide 9 elke stap voorspellen | Slide 9, klik 3 en 4: eerst één waarde, dan terug | hypothese |
-| Na `return` gaat de functie verder | Verwacht bij opdracht 4b `groot` en `klein` | Laat 4b eerst voorspellen | Opdracht 4c tot en met 4f | hypothese |
-| Zonder `return` volgt een foutmelding of een lege tekst | A of D bij moment 4 | Laat slide 13 eerst voorspellen | `None` is een echte waarde die niets betekent; je kunt hem printen | hypothese |
+| De parameter moet dezelfde naam hebben als de variabele die je meegeeft | Durft `oppervlakte` niet aan te roepen met andere namen of met getallen | Opdracht 3b: aanroepen met getallen | Slide 11: alleen de volgorde telt, de waarde gaat erin | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 44 |
+| Na `return` gaat de functie verder | Verwacht bij opdracht 4b `groot` en `klein` | Laat 4b eerst voorspellen | Opdracht 4c tot en met 4f | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.3 U |
 
 ## Materiaal
 

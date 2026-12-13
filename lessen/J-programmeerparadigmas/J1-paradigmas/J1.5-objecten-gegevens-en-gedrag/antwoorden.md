@@ -22,14 +22,18 @@ Antwoord B: `scores` is de lijst waar `append` voor werkt. De methode is `append
 
 ## Opdracht 1
 
-**a.** (T1)
+**a.** (T1) `True` en `15`. Na `storten(5)` is het saldo 25. De opname van 10 is niet groter dan 25, dus hij lukt: het saldo wordt 15. Veelgemaakte fout: 20 als saldo (de storting vergeten).
+
+**b.** (T1) Elk bedrag boven 25 laat de opname mislukken, bijvoorbeeld `noor.opnemen(30)`. Dan print het programma `False` en `25`: het saldo verandert niet. Veelgemaakte fout: de `10` bij `storten` aanpassen of een bedrag kiezen dat niet boven het saldo ligt.
+
+**c.** (T1)
 
 ```python
 self.titel = titel
 self.uitgeleend = False
 ```
 
-**b.** (T1)
+**d.** (T1)
 
 ```python
 def uitlenen(self):
@@ -39,7 +43,7 @@ def uitlenen(self):
     return True
 ```
 
-**c.** (T1) `True False`. De eerste aanroep lukt en zet `uitgeleend` op `True`. De tweede aanroep ziet dat het boek al is uitgeleend. Veelgemaakte fouten: `True True` (de `if` niet gelezen), `False False` (niet gezien dat de eerste aanroep lukt), alleen `True` (maar één aanroep gelezen).
+**e.** (T1) `True False`. De eerste aanroep lukt en zet `uitgeleend` op `True`. De tweede aanroep ziet dat het boek al is uitgeleend. Veelgemaakte fouten: `True True` (de `if` niet gelezen), `False False` (niet gezien dat de eerste aanroep lukt), alleen `True` (maar één aanroep gelezen).
 
 ## Opdracht 2 (T1)
 

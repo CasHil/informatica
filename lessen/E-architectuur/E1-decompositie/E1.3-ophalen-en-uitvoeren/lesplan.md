@@ -176,11 +176,8 @@ Na de les: vraag 2: 8 … %, 4 … %, 9 … %, anders … %. Wie 4 schrijft, ver
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De processor "weet" het programma | "De computer snapt wat er moet gebeuren" | Het spel met een blad dat de processor niet ziet | Slide 10: voor elke opdracht gaat hij naar het geheugen | hypothese |
-| De teller blijft staan tot de opdracht klaar is | Moment 2, B | Laat bij elke klik de teller voorspellen | Slide 10, klik 4 | hypothese |
-| Het getal bij de opdracht is de teller | Moment 2, C | "Het getal bij LAAD zegt waar de gegevens staan" | De teller zegt waar de opdracht staat | hypothese |
-| Een sprong gaat naar de volgende cel | Moment 3, A of B | Doe de sprong voor met de teller op het bord | SPRING zet de teller op het getal in de opdracht | hypothese |
-| Opdrachten en gegevens staan apart | Zoekt de opdrachten "ergens anders" | Eén geheugenblad voor allebei | Slide 15: dezelfde cellen, de teller wijst de opdrachten aan | hypothese |
+| De processor "weet" het programma (er zit een slim brein in de computer) | "De computer snapt wat er moet gebeuren" | Het spel met een blad dat de processor niet ziet | Slide 10: voor elke opdracht gaat hij naar het geheugen | [Sorva (2012)](https://drlabratory.github.io/training-course/uploads/2012/08/sorva-thesis-1.pdf), §3.4, blz. 29, over Pea (1986) |
+| De teller na een sprong bijhouden gaat mis (een sprong gaat naar de volgende cel) | Moment 3, A of B | Doe de sprong voor met de teller op het bord | SPRING zet de teller op het getal in de opdracht | [Kyriakou e.a. (2023)](https://doi.org/10.15388/infedu.2023.16), §2.1 |
 
 ## Materiaal
 

@@ -197,14 +197,7 @@ Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wat getest is, blijft goed | Moment 1: "geen" of alleen 5 | Stel moment 1 vóór klik 1 | Slide 3, klik 1 | hypothese |
-| Alleen het veranderde stuk opnieuw testen | Voert één test uit | Slide 7, stap 4 | "Weet je zeker wat je verandering raakt?" | hypothese |
-| Een kopie is overbodig | Werkt verder in het bestand van les 2 | Slide 7, stap 1 | "Wat lever je in als het misgaat?" | hypothese |
-| Meer uitbreidingen tegelijk gaat sneller | Drie halve uitbreidingen | Slide 7, slotzin | Eén tegelijk; zet de rest terug | hypothese |
-| Opknappen is verbeteren | Herstelt fouten "bij het opknappen" | Slide 2 | Moment 4 | hypothese |
-| Een tester zegt waar de fout zit | Moment 3, D; leest de code | Slide 10 | De drie delen van een melding | hypothese |
-| Een melding is kritiek op mij | Makers gaan in discussie | Zeg dat ook wat goed werkt gemeld wordt | Meldingen tellen voor de tester, niet tegen de maker | hypothese |
-| `.lower()` verandert de tekst zelf | `wie.lower()` op een losse regel | Haal D1.15 op | Je krijgt een nieuwe tekst terug | hypothese |
+| `.lower()` verandert de tekst zelf, de uitkomst hoef je niet te bewaren | `wie.lower()` op een losse regel | Haal D1.15 op | Je krijgt een nieuwe tekst terug | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50; [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 38 |
 
 ## Materiaal
 

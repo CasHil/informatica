@@ -176,14 +176,7 @@ Na de les: vraag 1 goed (de processor kent alleen machinecode) … %, "Python is
 | Interpreter | interpreter | Vertaalt tijdens het draaien, elke keer opnieuw | Thonny voert Python uit | Een bestand dat al machinecode is |
 | Compiler | compiler | Vertaalt alle regels één keer vóór het draaien | Een spel voor twee miljoen telefoons | De Shell van Python |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| De processor snapt Python | Slide 2, A | Laat eerst de kaartjes van de processor zien | Slide 7: dezelfde regel met kaartjes erbij | hypothese |
-| Machinecode is overal gelijk | Moment 1, A | Vraag bij slide 7 "voor welke processor?" | Elke soort processor heeft eigen kaartjes | hypothese |
-| Python voert regel voor regel uit zonder vooraf te vertalen | Moment 3, C | Laat de demo eerst voorspellen | Het vergeten haakje houdt alles tegen | hypothese |
-| Gecompileerd is altijd beter | Kiest compiler bij opdracht 3, situatie 2 of 4 | Stel steeds de drie vragen | Bij één gebruiker die vaak aanpast, wint de interpreter | hypothese |
-| Een interpreter vertaalt niets | "Hij voert het gewoon uit" | Zet beide rondes naast elkaar | Slide 9: hij vertaalt op een ander moment | hypothese |
-| Een compiler zoekt alleen fouten | "De compiler controleert de code" | Vraag wat de compiler oplevert | Hij vertaalt; fouten vinden is een bijwerking | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -170,14 +170,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal z
 | Aanname | aanname | Wat waar moet zijn voor het gevolg; het stuk na "als" | De gemeente geeft het geld aan meer ritten uit | Het gevolg zelf |
 | Signaal | signaal | Een getal of gebeurtenis met een plek en een moment, waaraan je later ziet of het klopt | Het aantal bezorgde pakjes per jaar in de gemeente | "Mensen vinden bezorgen fijn" |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Voorspellen is hetzelfde als verklaren | Een keten zonder label of aanname | Zeg bij slide 6 dat de afloop nog niet bekend is | In Q1.1 kende je de afloop, nu niet; daarom label, aanname en signaal | Hypothese |
-| Een voorspelling is een gok | "Dat weet niemand" | Noem bij slide 10 bij elk label de aanname | Met een aanname en een signaal kun je er later van leren | Hypothese |
-| Het eerste gevolg is het hele effect | Ketens van één stap | Laat op slide 5 voorspellen voor de klik | Niemand bedoelde files | Hypothese |
-| Zeker betekent "ik vind het zeker" | Labels op gevoel | Laat op slide 10 het label eerst voorspellen en dan uitleggen | Zeker volgt direct uit de techniek of gebeurt al | Hypothese |
-| Alle gevolgen zijn slecht, of alle goed | Ketens met alleen winnaars of alleen verliezers | Vraag bij opdracht 4 per gevolg: voor wie? | Winnaar en verliezer uit Q1.1 | Hypothese |
-| Een signaal is een mening | "Mensen vinden het fijn" | Controle 3 voor het zelfstandig werken | Getal of gebeurtenis, plek, moment | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

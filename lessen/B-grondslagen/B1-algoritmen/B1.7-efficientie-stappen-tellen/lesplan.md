@@ -179,13 +179,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 K … %, L … %. Wie
 | Lineaire groei | lineair | Twee keer zo groot n, twee keer zoveel stappen | Lineair zoeken: 500, 1000, 2000 | Binair zoeken: één stap erbij |
 | Kwadratische groei | kwadratisch | Twee keer zo groot n, vier keer zoveel stappen | Selection sort: 4950, ongeveer 19 800 | Merge sort: iets meer dan × 2 |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Twee keer zoveel getallen is altijd twee keer zoveel werk | Moment 1, B | Raadsel op slide 3 | Slide 7: twee keer zo breed en zo hoog | hypothese |
-| Wie nu de kleinste getallen heeft, is het snelst | Moment 4, B; L op het exit-ticket | Moment 4 eerst laten voorspellen | Verdubbel tot de getallen elkaar inhalen | hypothese |
-| Een snellere computer lost het wel op | Bij slide 9 of opdracht 3 | Slide 6, Sam en Noor | Opdracht 3f: bijna 6 dagen | hypothese |
-| Groei zie je aan de verschillen | Moment 2, A of C | Altijd eerst delen | 100 / 50, 200 / 100 | hypothese |
-| Stappen en seconden zijn hetzelfde | "Het kost 28 seconden" | Zeg steeds "stappen" | Slide 6, Sam en Noor | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

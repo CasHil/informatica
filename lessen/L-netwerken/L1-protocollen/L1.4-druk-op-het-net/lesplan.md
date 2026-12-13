@@ -173,14 +173,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, "opnieuw sturen helpt wel" �
 | Verlies | verlies | Een pakketje dat wegvalt omdat de rij vol is | 3 pakketjes vallen weg | Een pakketje dat nog wacht |
 | Capaciteit | capaciteit | Het aantal pakketjes dat de router per tik doorgeeft | 2 per tik | Het aantal plekken in de rij |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Meer sturen maakt het sneller | Moment 3, B | Laat op slide 4 eerst voorspellen wat meer aanbod doet | Slide 10: meer erin, nog steeds twee eruit | hypothese |
-| Opnieuw sturen lost verlies op | Moment 3, A; exit-ticket vraag 2 | Vraag vóór klik 1 van slide 10 een voorspelling | Slide 10, klik 6 tot 8: het aanbod groeit mee | hypothese |
-| Wachten en verlies zijn hetzelfde | "Te druk", zonder onderscheid | Geef vertraging en verlies apart een naam (slide 5) | De tabel: eerst groeit de rij (vertraging), pas bij een volle rij valt er iets weg (verlies) | hypothese |
-| Een grotere rij lost het op | Opdracht 2g | Laat opdracht 2e eerst voorspellen | Het verlies komt later, maar de wachttijd wordt groter | hypothese |
-| Afzenders spreken onderling af hoeveel ze sturen | "Sam vraagt het aan Noor" | Zeg op slide 12 dat elke afzender alleen zijn eigen verlies ziet | Elke afzender volgt dezelfde regel op wat hij zelf merkt | hypothese |
-| Eén erbij en de helft is te langzaam | "Dan duurt het eeuwig" | Laat de zaagtand voorspellen (slide 13) | Slide 13: na een paar rondes zitten ze weer bijna op de capaciteit | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

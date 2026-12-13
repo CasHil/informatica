@@ -79,7 +79,22 @@ Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige le
 
 **c.** Klopt het totaal met het aantal rijen van de tabel cijfers?
 
-## Opdracht 2: van vraag naar zoekopdracht
+## Opdracht 2: voorspel, pas aan en schrijf een zoekopdracht
+
+**Voorspel.** Welke cijfers geeft deze zoekopdracht, en in welke volgorde?
+
+```sql
+SELECT cijfer
+FROM cijfers
+WHERE leerling_id = 7
+ORDER BY cijfer;
+```
+
+Cijfers: ........................................
+
+**Pas aan.** Pas de zoekopdracht aan, zodat het hoogste cijfer bovenaan staat.
+
+........................................................................................................
 
 **a.** Hoeveel leerlingen wonen er in elke woonplaats? Sorteer op woonplaats.
 

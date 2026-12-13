@@ -192,13 +192,10 @@ Na de les: vraag 1 persoon en maatregel … % (alleen een gebruiker … %), vraa
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wie verliest, gebruikt het product | Een tabel met alleen gebruikers; moment 1, A of D | Slide 3 en 4: eerst zelf bedenken | Slide 4, klik 3: de leerling zonder telefoon | Hypothese |
-| Ethiek is alleen voor grote bedrijven | "Er is geen ethisch probleem" | Slide 9: opa bij Kluslijst | Ook een klein product verandert iets voor mensen buiten de groep | Hypothese |
-| Een maatregel moet alles oplossen | "We kunnen het niet oplossen, dus niets"; moment 2, D | Slide 9, klik 5 | Een kleine maatregel, of een gebrek dat je opschrijft | Hypothese |
-| Terugkijken is zeggen wat leuk was | "Volgende keer beter plannen"; moment 3, A, B of C | Slide 11 | Wanneer, wat er gebeurde, wat je voortaan doet | Hypothese |
-| Een terugblik is een klacht over de groep | Namen met een oordeel | Slide 11: wat er gebeurde, niet wie het deed | Herschrijf als gebeurtenis en afspraak | Hypothese |
-| De drie lenzen geven hetzelfde antwoord | Vwo schrijft drie keer "nee" | Slide 13: elke lens stelt een andere vraag | Opdracht 5b: zoek een reden voor de andere keuze | Hypothese |
-| Mijn test bewijst dat het product werkt | "We hebben alles getest" | Slide 15, vraag 4 | Twee of drie testers zeggen iets, maar niet alles | Nielsen en Landauer (1993) |
+| Wie verliest, gebruikt het product | Een tabel met alleen gebruikers; moment 1, A of D | Slide 3 en 4: eerst zelf bedenken | Slide 4, klik 3: de leerling zonder telefoon | [Bellenguez e.a. (2026)](https://arxiv.org/abs/2512.13216), par. 'Requirements analysis' |
+| Ethiek hoeft niet mee te wegen bij een klein product | "Er is geen ethisch probleem" | Slide 9: opa bij Kluslijst | Ook een klein product verandert iets voor mensen buiten de groep | [Isaac e.a. (2023)](https://www.ijee.ie/1atestissues/Vol39-3/06_ijee4332.pdf), samenvatting |
+| Terugkijken is een voornemen opschrijven ('volgende keer beter plannen') zonder te zeggen waarom | "Volgende keer beter plannen"; moment 3, A, B of C | Slide 11 | Wanneer, wat er gebeurde, wat je voortaan doet | [Hundhausen e.a. (2024)](https://doi.org/10.1145/3639474.3640074), samenvatting |
+| Een test met twee of drie testers vindt alle problemen | "We hebben alles getest" | Slide 15, vraag 4 | Twee of drie testers zeggen iets, maar niet alles | [Schmettow (2012)](https://doi.org/10.1145/2133806.2133824), blz. 66 |
 
 ## Materiaal
 

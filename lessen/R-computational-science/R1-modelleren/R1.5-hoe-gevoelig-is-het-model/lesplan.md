@@ -173,11 +173,8 @@ Deze les is alleen voor vwo. Binnen vwo zijn er twee routes:
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| 10% fout in een instelling geeft 10% fout in de uitkomst | Gokt bij elke klik op slide 4 10% | Laat vóór elke klik een percentage noemen | Slide 4: 4,3%, 18,2% en 5,1% naast elkaar | hypothese |
-| De gevoeligste instelling is dat altijd | Moment 4, B | Laat op slide 11 eerst voorspellen | Slide 12: op dag 30 telt alleen het maximum | hypothese |
-| Delen door de nieuwe uitkomst | Moment 1, ja; moment 2, D | Slide 7, klik 3: "vergeleken met waar ik begon" | Noem eerst de basis | hypothese |
-| Eén getal is het antwoord | Moment 5, B; exit-ticket vraag 3 | Slide 14: "Eén getal doet alsof je meer weet dan je weet" | Draai het model twee keer | hypothese |
-| Een min-teken betekent minder gevoelig | Volgorde op teken in plaats van grootte (opdracht 1d) | Slide 9: de grootte telt, het teken is de richting | "Groei 10% lager geeft 19,9% minder: even gevoelig" | hypothese |
+| Het percentage rekenen vanaf de nieuwe uitkomst in plaats van vanaf de basis | Moment 1, ja; moment 2, D | Slide 7, klik 3: "vergeleken met waar ik begon" | Noem eerst de basis | [Cincinatus en Sheffet (2015)](https://doi.org/10.21890/ijres.75271), slot, 'Misconception: If the bigger number is bigger by 32% …' |
+| Eén getal is het antwoord | Moment 5, B; exit-ticket vraag 3 | Slide 14: "Eén getal doet alsof je meer weet dan je weet" | Draai het model twee keer | [Volkwyn (2005)](https://open.uct.ac.za/bitstreams/5f1612ec-a1ef-486e-a958-1812ac8d7157/download), hoofdstuk 1, 'point paradigm' en bespreking van Evangelinos e.a. (1998) |
 
 ## Materiaal
 

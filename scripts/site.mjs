@@ -137,7 +137,7 @@ const telNiveau = (rijen, letter) => rijen.filter((r) => r.niveau.split(' ')[0].
 
 // A note is "nakijken:" as a label. "Let op bij het nakijken:" (marking student work) and a
 // quoted "nakijken:" (lessons that teach students to mark doubt) are not notes.
-const NAKIJKEN = /\*\*nakijken:\*\*|(?<!het |["'“‘])\bnakijken:/g
+const NAKIJKEN = /\*\*nakijken:\*\*|(?<!het |kan |["'“‘])\bnakijken:/g
 // In Q4.2 students learn to write "nakijken:" themselves: those are the exercise, not claims.
 const OEFENING = new Set(['Q4.2'])
 function nakijkenHtml(md, code) {
@@ -525,7 +525,7 @@ function voorpagina() {
 <section class="blok over">
 <h2>Over deze lessen</h2>
 <p>Elke les duurt 50 minuten en volgt hetzelfde <a href="/lesmodel/">lesmodel</a>: leerlingen ontdekken eerst zelf het idee, daarna volgt uitleg in kleine stappen, met controle van begrip op wisbordjes. Het lesplan zegt per fase wat je doet en wat een fout antwoord betekent.</p>
-<p>De lessen zijn gemaakt met hulp van AI.${config.nakijken === 'markeer' ? ' Feiten die nog niet met een bron zijn gecontroleerd, zijn gemarkeerd.' : ''}${config.antwoorden ? '' : ' De antwoorden staan niet op deze site, zodat je de werkbladen ook als huiswerk kunt geven.'} Werkvormen van anderen, zoals Informatica Unplugged, staan bij <a href="/bronnen/">Bronnen</a>.</p>
+<p>De lessen zijn gemaakt met hulp van AI. Bij elke misconceptie in een lesplan staat het onderzoek waar ze vandaan komt.${config.antwoorden ? '' : ' De antwoorden staan niet op deze site, zodat je de werkbladen ook als huiswerk kunt geven.'} Werkvormen van anderen, zoals Informatica Unplugged, staan bij <a href="/bronnen/">Bronnen</a>.</p>
 <p>In de dia's ga je met het pijltje naar rechts naar de volgende stap. Met <kbd>o</kbd> zie je alle dia's, en de presentatorweergave met notities open je via het menu linksonder.</p>
 </section>`
   schrijf('/', pagina({ titel: `${config.titel}: alle lessen`, beschrijving: `${volgorde.length} lessen informatica voor havo en vwo, met decks, lesplannen en werkbladen.`, klasse: 'home', inhoud }))

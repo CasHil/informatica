@@ -174,12 +174,10 @@ Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een goede medewerker maakt geen fouten | 5% of 25% bij slide 3 | Eerst laten gokken, dan pas de som | Slide 4: acht keer dezelfde 5%, en het grote bedrijf gaat elke keer mis | Hypothese |
-| De kans bij 10 mensen is 10 keer de kans bij één | 100% of 50% bij moment 2 | Bij elke klik van de balk eerst laten gokken (slide 7) | Bij twee mensen is het 9,8% in plaats van 10% | Hypothese |
-| Fouten van mensen zijn domheid | "Dat zou mij niet gebeuren" | Op slide 5 vragen wie er dom is | De kans hoort bij de situatie (haast, vermoeidheid), niet bij domheid | Hypothese |
-| Strengere regels lossen een omweg op | B bij moment 4, opdracht 2d | Bij elke omweg eerst vragen waarom iemand het doet | Maak de veilige weg makkelijker | Hypothese |
-| Wie fouten bestraft, krijgt minder fouten | C bij moment 4 | Over de oorzaak praten, niet over schuld | Mensen melden dan geen fouten meer (F4.1) | Hypothese |
-| Training lost het op | A bij moment 4 | Slide 10 laten voorspellen voordat training ter sprake komt | Ook 1 op 1000 geeft bij 100 mensen nog 9,5% per bericht | Hypothese |
+| De kans dat in een groep minstens één persoon een misser maakt, is makkelijk verkeerd in te schatten (bijvoorbeeld 10 keer de kans bij één) | 100% of 50% bij moment 2 | Bij elke klik van de balk eerst laten gokken (slide 7) | Bij twee mensen is het 9,8% in plaats van 10% | [Kaplar e.a. (2021)](https://doi.org/10.1186/s40594-021-00279-y), taak 5 (R/W balls) en bespreking van de resultaten |
+| Onveilig gedrag komt doordat mensen dom of onvoorzichtig zijn | "Dat zou mij niet gebeuren" | Op slide 5 vragen wie er dom is | De kans hoort bij de situatie (haast, vermoeidheid), niet bij domheid | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 42 |
+| Strengere regels lossen een omweg op | B bij moment 4, opdracht 2d | Bij elke omweg eerst vragen waarom iemand het doet | Maak de veilige weg makkelijker | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 43 en 45 |
+| Wie fouten bestraft, krijgt minder fouten | C bij moment 4 | Over de oorzaak praten, niet over schuld | Mensen melden dan geen fouten meer (F4.1) | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 45 |
 
 ## Materiaal
 

@@ -311,7 +311,7 @@ clicks: 4
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1, 2 en 3. Werkblad opdracht 1.
-Ik doe, wij doen, jij doet: ik doe `ab=42` hardop op het bord (naam: a, b; dan =; dan getal: niet_nul 4, cijfer 2). Daarna doen de tweetallen `x=007` (wij doen). Dan schrijft iedereen bij elk woord alleen ja of nee op het wisbordje (jij doet), en ik klik per woord.
+Ik doe, wij doen, jij doet: ik doe `ab=42` hardop op het bord (naam: a, b; dan =; dan getal: niet_nul 4, cijfer 2). Daarna doen de tweetallen `x=007` (wij doen). Dan schrijft iedereen bij elk woord alleen ja of nee op het wisbordje (jij doet), en ik klik per woord. Daarna 1b, een minuut, samen: welke regel moet anders, zodat x=007 wel een woord is? De regel voor getal wordt: een of meer cijfers.
 De letters en cijfers zelf: letter is a tot en met z, cijfer is 0 tot en met 9, niet_nul is 1 tot en met 9.
 Wie bij a1=5 ja zegt, vergeet dat deze minitaal alleen letters in de naam heeft. In Python is a1 wel een naam: dat is werkblad opdracht 5. Python staat ook spaties toe (x = 5). Onze minitaal niet, om hem klein te houden.
 Minder dan 80% goed: opdracht 1 samen doen, per woord met de vinger op de regels.

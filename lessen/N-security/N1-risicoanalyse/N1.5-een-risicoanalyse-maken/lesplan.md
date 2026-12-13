@@ -183,14 +183,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1 of 2: rek
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een zorg is erger naarmate het gevolg groter is | Stemmen op C of A; "C is het ergst" | Eerst de stemmen (slide 3), dan de twee vragen | Slide 5: C heeft maar kans 1 | Hypothese |
-| Kans en gevolg tel je op | Moment 2, antwoord A (5) | Slide 9 eerst laten voorspellen | Opgeteld zou 1 en 3 gelijk zijn aan 2 en 2 | Hypothese |
-| Een score is een meting | "Welk cijfer is goed?" | Bij elk cijfer om een reden vragen (opdracht 1) | De reden telt; twee stappen verschil is een andere aanname | Hypothese |
-| Elk risico moet kleiner | Slide 14, antwoord A of D | Accepteren als vierde keuze noemen (slide 13) | Accepteren is een keuze met een reden | Hypothese |
-| Kleine kans mag je negeren | Zorg C: "dat gebeurt toch nooit" | Rij 3 van slide 9 laten voorspellen | C is midden, en een back-up is goedkoop | Hypothese |
-| Verwachte schade is wat je betaalt | Opdracht 5c: "dan is de premie te duur" | Zeggen dat de som een gemiddelde is | De club moet één brand kunnen overleven | Hypothese |
-
-Het exit-ticket toetst de eerste, tweede en vierde misconceptie.
+| Een score van 1 tot 3 is een meting waar je zomaar mee kunt rekenen | "Welk cijfer is goed?" | Bij elk cijfer om een reden vragen (opdracht 1) | De reden telt; twee stappen verschil is een andere aanname | [Krisper (2021)](https://arxiv.org/abs/2103.05440), blz. 2 |
 
 ## Materiaal
 

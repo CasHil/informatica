@@ -174,20 +174,13 @@ Sorteer de briefjes op vraag 1: wie 5,30 schrijft, deelt niet door 0,01; wie "om
 
 ## Misconcepties
 
+Voor deze les is geen onderzoek naar misconcepties gevonden.
+
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Hoeveel de fout verandert als een knop een stukje groter wordt | helling | Fout bij a plus 0,01 min fout bij a, gedeeld door 0,01 | Min 286 bij a = 0 | De afstand tot de bodem |
 | Het getal waarmee je de helling vermenigvuldigt | stapgrootte | Bepaalt hoe ver je per stap gaat | 0,002 | De helling zelf |
 | Alle hellingen samen, één per knop | gradiënt | Het paar hellingen van a en b | Min 480 en min 94 | Eén helling bij één knop |
-
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Je volgt de helling (bergop) | Moment 1, A; moment 3, B | Slide 8: steeds "min de stapgrootte maal de helling" | De fout moet kleiner, dus tegen de helling in; schets een helling omhoog | Hypothese |
-| De helling is de afstand tot de bodem | Moment 6, D | Slide 4: "hoe steiler", niet "hoe verder" | Slide 8, klik 3 en 4: helling −8 en 0 vlak bij de bodem | Hypothese |
-| Een grotere stap is altijd sneller | Moment 4, A | Slide 12: eerst voorspellen | Slide 12: de rechter bol springt weg | Hypothese |
-| Een kleiner stapje h is altijd beter | Vraagt waarom h niet nul is | Slide 6: 0,01 is een gekozen stapje | Opdracht 5b: 0,01 geeft 6,09, 0,001 geeft 6,009. Op papier rekent 0,01 prettiger, Python gebruikt 0,001 | Hypothese |
-| Gradiënt is iets nieuws en moeilijks | Moment 5, 1; "Dat snap ik niet" bij slide 14 | Slide 14: eerst de twee hellingen, dan de naam | De gradiënt is hier gewoon het paar hellingen | Hypothese |
-| Meer knoppen kosten niet meer rekenwerk | Moment 7, A, B of C | Laat moment 7 eerst voorspellen | Slide 14: elke knop heeft een eigen meting nodig | Hypothese |
 
 ## Materiaal
 

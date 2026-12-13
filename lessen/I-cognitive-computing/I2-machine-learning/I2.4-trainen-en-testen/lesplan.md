@@ -187,11 +187,8 @@ Na de les: vraag 1 goed … %. Vraag 2: beide oplossingen … %, één … %, "l
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een fout van 0 op de training is het best | Moment 4, B | Vraag bij elke tabel eerst naar de testfout | Slide 4, klik 2 en 5: Daan scoort 0 en verliest | hypothese |
-| Bij weinig data mag je de testdata meetrainen | Moment 3, B | Zeg bij slide 7 dat het model de test nooit ziet | Een toets met open boek meet niets | hypothese |
-| Meer data lost elke fout op | Zegt bij elke vraag "meer data" | Zeg bij slide 11 dat meer voorbeelden de kloof dichten | Daan blijft slecht met meer data | hypothese |
-| Trainen gaat door tot de fout nul is | Zegt "tot de fout nul is" | Noem bij slide 11 de ruis | Slide 11: de bodem ligt bij 0,33 | hypothese |
-| Een model dat beter scoort, begrijpt het beter | Zegt "Noor snapt het" | Zeg zelf "het model scoort", niet "het begrijpt" | Noor is een lijn met twee knoppen | hypothese |
+| Je beoordeelt een model aan de fout op de trainingsdata | Moment 4, B | Vraag bij elke tabel eerst naar de testfout | Slide 4, klik 2 en 5: Daan scoort 0 en verliest | [Valdenegro-Toro en Sabatelli (2022, preprint)](https://arxiv.org/abs/2209.03032), §3, tabel 1 |
+| Een model dat beter scoort, begrijpt het beter | Zegt "Noor snapt het" | Zeg zelf "het model scoort", niet "het begrijpt" | Noor is een lijn met twee knoppen | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
 
 ## Materiaal
 

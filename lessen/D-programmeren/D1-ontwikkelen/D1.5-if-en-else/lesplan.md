@@ -193,15 +193,13 @@ Na de les: vraag 1 goed … %, `7 != 7` True … %. Vraag 2 goed … %, `groot` 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `=` en `==` zijn hetzelfde | B bij moment 2; typt `if x = 5:` | Zeg op slide 8: één teken bewaart, twee vragen | Slide 8 | hypothese |
-| `>` telt de grens mee | Rij 3 bij moment 1; A bij moment 5 | Het poortje met 140 vóór de uitleg | 140 mag alleen erin als er `>=` staat | hypothese |
-| Wat bij de `if` hoort, zie je aan de betekenis | A bij moment 4 | Wijs op slide 10 de inspringing aan vóór de eerste klik | Slide 11: Python kijkt alleen naar de inspringing | hypothese |
-| Bij False stopt het programma | D bij moment 4 | Laat op slide 10 links of rechts voorspellen | Slide 10, klik 7: Python gaat verder bij regel 5 | hypothese |
-| Na het if-blok draait ook het else-blok | C bij moment 5 | Zeg op slide 12: "er draait altijd precies één" | Slide 12 | hypothese |
-| `else` heeft een voorwaarde nodig | Schrijft `else lengte < 140:` | Wijs op slide 12 `else` zonder voorwaarde aan | `else` betekent "in alle andere gevallen" | hypothese |
-| Een vergelijking verandert het vakje | Denkt dat `leeftijd == 16` de leeftijd op 16 zet | Slide 9: "na de vergelijking verandert er niets" | Moment 2, de vervolgvraag | hypothese |
-| `True` is tekst | Schrijft `"True"` of `true` | Laat True op slide 7 met hoofdletter en zonder aanhalingstekens zien | True en False zijn eigen waarden | hypothese |
-| Invoer kun je meteen met een getal vergelijken | Een TypeError bij `if input("...") >= 18:` | Laat bij de invoer altijd eerst `int()` typen | `input()` geeft tekst (D1.3) | hypothese |
+| `=` en `==` zijn hetzelfde | B bij moment 2; typt `if x = 5:` | Zeg op slide 8: één teken bewaart, twee vragen | Slide 8 | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.2 P; [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 6, '= vs ==' |
+| `>` telt de grens mee | Rij 3 bij moment 1; A bij moment 5 | Het poortje met 140 vóór de uitleg | 140 mag alleen erin als er `>=` staat | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(b)(i)(A), over `<` en `<=` |
+| Wat bij de `if` hoort, zie je aan de betekenis | A bij moment 4 | Wijs op slide 10 de inspringing aan vóór de eerste klik | Slide 11: Python kijkt alleen naar de inspringing | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.1 (2)(a) |
+| Bij False stopt het programma | D bij moment 4 | Laat op slide 10 links of rechts voorspellen | Slide 10, klik 7: Python gaat verder bij regel 5 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 26; [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.1 (3)(b)(ii) |
+| Na het if-blok draait ook het else-blok | C bij moment 5 | Zeg op slide 12: "er draait altijd precies één" | Slide 12 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 27; [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.1 (3)(c)(i) |
+| `else` heeft een voorwaarde nodig | Schrijft `else lengte < 140:` | Wijs op slide 12 `else` zonder voorwaarde aan | `else` betekent "in alle andere gevallen" | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.1 G |
+| Invoer kun je meteen met een getal vergelijken | Een TypeError bij `if input("...") >= 18:` | Laat bij de invoer altijd eerst `int()` typen | `input()` geeft tekst (D1.3) | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 160 |
 
 ## Materiaal
 

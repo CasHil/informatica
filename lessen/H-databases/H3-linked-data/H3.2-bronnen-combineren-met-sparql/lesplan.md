@@ -177,13 +177,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er komt g
 | Het gat | variabele | Een naam met een vraagteken die voor een waarde staat | `?club` | `ex:utrecht` |
 | Een vraag in SPARQL | query | `SELECT` en `WHERE` met een of meer patronen | `SELECT ?club WHERE { ?club ex:ligtIn ex:utrecht . }` | Een Turtle-regel |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Twee verschillende variabelen koppelen ook | `?club` en `?c` voor dezelfde club | Slide 10, klik 3: dezelfde variabele koppelt |
-| `PREFIX` schrijf je als `@prefix` | `@prefix ... .` in een query | Slide 8, klik 1: in SPARQL geen apenstaartje en geen punt |
-| De query moet de bron noemen | A bij controle 4 | Slide 13: de adressen doen het werk |
-| Een query geeft alles met die naam | D bij controle 1 | Een patroon filtert op de vaste delen (slide 7) |
-| De uitkomst wordt opgeslagen | Vraagt waar de uitkomst "staat" | De tabel is het antwoord; er wordt niets opgeslagen |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

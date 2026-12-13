@@ -177,13 +177,7 @@ Na de les: vraag 2 goed … %, vraag 1 en 3 goed … %. Heeft minder dan 80% vra
 | Logische laag | logische laag | De software die de onderdelen aanstuurt | Android, het stuurprogramma van de printer | WhatsApp |
 | Toepassingslaag | toepassingslaag | De programma's waar de gebruiker zelf mee werkt | WhatsApp, een eigen Python-programma | De accu |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Software is één blok | Geen verschil tussen Windows en WhatsApp | De stapel eerst zelf laten leggen | "Heeft WhatsApp Windows nodig, of andersom?" | hypothese |
-| Een app praat rechtstreeks met de hardware | Moment 2, A | Laat bij slide 9 eerst voorspellen | Slide 9: Word vraagt het besturingssysteem | hypothese |
-| Een app en zijn onderdeel zijn hetzelfde | Moment 1, A | Vraag steeds: kun je het aanraken? | Camera en camera-app naast elkaar op het bord | hypothese |
-| Een verandering in één laag verandert alles | Moment 3, D | Vraag bij slide 11 "wat blijft hetzelfde?" | Slide 11 nog eens | hypothese |
-| Lagen zijn plekken in de computer | Zoekt de logische laag "ergens in" het apparaat | Noem lagen een manier van beschrijven | Lagen zijn een manier van kijken, geen plek | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -184,14 +184,11 @@ Is minder dan 80% goed bij vraag 2, begin de volgende les dan met de tabel van s
 | Eis | eis | Een formule die moet gelden voor elk gebruik van het programma | "Een geblokkeerde pas mag nooit geld opnemen", als g → ¬m | Eén testgeval, zoals `mag_opnemen(50, 20, True)` geeft `False` |
 | Tegenvoorbeeld | tegenvoorbeeld | Een invoer waarbij de eis onwaar wordt | g waar en m waar: een geblokkeerde pas die toch geld krijgt | Een invoer waarbij de eis waar blijft, zoals (50, 20, False) |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| p → q is onwaar als p onwaar is | B bij controle 2 | De belofte: droog weer breekt niets (slide 12) |
-| "p alleen als q" is q → p | d → r bij controle 5 | "Mag de lift rijden als de deur dicht is? Dat zegt de zin niet." |
-| ¬ geldt voor de hele formule | ¬p ∧ q wordt ¬(p ∧ q) | ¬ geldt alleen voor wat er direct achter staat; zet haakjes |
-| "of" betekent "niet allebei" | p ∨ q onwaar als beide waar zijn | De rij W, W van p ∨ q (slide 8) |
-| Een eis beschrijft wat het programma nu doet | Haalt g en m door elkaar | g gaat over de invoer, m over de uitvoer (slide 14) |
-| Een paar tests bewijzen dat het klopt | "Ik heb drie tests gedaan, dus het is goed" | Slide 16: alleen de test uit de gele rij vond de fout |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| p → q is onwaar als p onwaar is (het geval "p onwaar" telt niet mee) | B bij controle 2 | Slide 11 tot en met 13: de belofte, en de klas voorspelt per rij | De belofte: droog weer breekt niets (slide 12) | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding: leerlingen en volwassenen vinden het moeilijk dat een implicatie het geval met onware aanleiding meetelt |
+| "p alleen als q" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) | d → r bij controle 5 | Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen | "Mag de lift rijden als de deur dicht is? Dat zegt de zin niet." | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig |
+| Een paar voorbeelden nalopen bewijst dat het klopt | "Ik heb drie tests gedaan, dus het is goed" | Slide 16: de klas voorspelt eerst wat `mag_opnemen` geeft | Slide 16: alleen de test uit de gele rij vond de fout | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (bewijs door onvolledig opsommen) |
 
 ## Materiaal
 

@@ -158,14 +158,7 @@ Na de les: vraag 1 goed … % (alleen gebruikers genoemd … %), vraag 2 goed �
 | Neveneffect | neveneffect | Een gevolg dat niet de bedoeling was | Een drukke woonstraat door de routeapp | Sneller aankomen met de routeapp |
 | Keten | keten | Oorzaak, effect en vervolgeffect, met "dus" ertussen | App wijst de woonstraat aan, dus meer auto's, dus bewoners vinden het onveilig | Drie losse effecten naast elkaar |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Alleen gebruikers winnen of verliezen | Moment 1, A of B; "de gebruiker" bij moment 4 | Slide 5 en 6: eerst voorspellen, dan de bewoners zien | Slide 6, klik 4: de bewoners gebruikten de app nooit | Hypothese |
-| Een neveneffect is altijd slecht | Een prettig gevolg heet toch "bedoeld" | Slide 11, klik 3 | Ook wie geen app heeft, wint tijd: een prettig neveneffect | Hypothese |
-| Een bedoeld effect is altijd goed | Alleen positieve effecten genoemd | Vraag bij slide 15: "Wat kost dit elders?" | Sneller aankomen kost elders rust | Hypothese |
-| Een neveneffect is de schuld van de maker | "Hij had het moeten weten" | Slide 11: niet de bedoeling is iets anders dan niet te voorzien | Voorspellen komt in Q1.4 | Hypothese |
-| Een keten is een lijstje effecten | Drie losse zinnen zonder "dus" | De klas zegt "dus" mee bij slide 13 | "Volgt schakel 3 uit schakel 2?" | Hypothese |
-| Als iedereen lijkt te winnen, is er geen verliezer | Opdracht 1c zonder bewoners | Slide 6, klik 4: de balans | De verliezer staat niet in de reistijden | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

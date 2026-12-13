@@ -162,11 +162,7 @@ Na de les: vraag 1 goed … %, vraag 2 beide goed … %, vraag 3 met het verschi
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het aantal rondreizen is n! of n² | 720 of 49 bij 7 steden | Tel eerst de keuzes vanaf een vaste startstad (slide 4) | Terug naar slide 4 | hypothese |
-| Heen en terug zijn twee rondreizen | 24 in plaats van 12 bij 5 steden | Vraag: "Welke rondreis is dezelfde als deze?" | Schrijf één rondreis achterstevoren op | hypothese |
-| Moeilijk betekent onmogelijk | Moment 4, B | Zeg dat onbekend iets anders is dan bewezen onmogelijk | "Kleine gevallen kan het wel" | hypothese |
-| Een snellere computer lost het op | Moment 4, C | Laat slide 5 eerst voorspellen | 1000 keer sneller geeft 3 steden erbij (opdracht 4a) | hypothese |
-| Vinden is net zo makkelijk als nakijken | Moment 4, A | Doe nakijken en vinden apart voor op slide 11 | 20 optellingen tegen 6 · 10¹⁶ rondreizen | hypothese |
+| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | Moment 4, C | Laat slide 5 eerst voorspellen | 1000 keer sneller geeft 3 steden erbij (opdracht 4a) | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
 
 ## Materiaal
 

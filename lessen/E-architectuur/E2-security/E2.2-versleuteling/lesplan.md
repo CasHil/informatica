@@ -74,6 +74,8 @@ Vraag daarna: "In welke laag zit het meekijken?" (logisch) en "Wat kun je doen z
 
 Helpende vragen: "Wat moest de juf weten?" (het getal, niet de methode) en "Hoeveel pogingen zijn er hoogstens?" (25).
 
+**Slide 9, 3 minuten.** Laat iedereen vóór de klik een gok opschrijven. Klik, reken 2^56 voor (ongeveer 20 uur) en vraag dan controle 2c: "Alle sleutels van 56 bit proberen duurt 20 uur. Hoe lang duurt dat bij 57 bit?" Goed: 40 uur.
+
 **Slide 13, 1 minuut.** Het open slot heet de publieke sleutel, Sams sleutel de private sleutel. Andersom werkt het ook: onderteken je met de private sleutel, dan kan iedereen met de publieke controleren dat jij het was. Dat is de digitale handtekening, en dat is onloochenbaarheid uit E2.1.
 
 **Slide 15, 3 minuten.** Vraag bij klik 0: "Wat ziet de meeluisteraar bij gewoon HTTP?" (alles, ook het wachtwoord). Zeg per klik:
@@ -108,6 +110,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 2 | Vreemde leest mee op open wifi: welke eigenschap? | C (vertrouwelijkheid) | voorkennis | Haal de kaartjes van E2.1 kort op |
 | 2 | 8 | Sleutel 4: wat wordt BAL? | A (FEP) | 1 | Nog één woord op het bord |
 | 2b | 8 | Is "schuif elke letter op" de sleutel? (ja of nee) | Nee | 1 | Herhaal: de methode is bekend; de sleutel is het getal, zoals 4 |
+| 2c | 9 | Alle sleutels van 56 bit proberen duurt 20 uur. Hoe lang duurt dat bij 57 bit? | 40 uur: één bit erbij verdubbelt het aantal sleutels | 1 | Slide 9, klik 1 en 2: de tijd groeit per rij met een factor; reken voor: 2^57 is 2 × 2^56 |
 | 3 | 11 | Wie heeft het sleutelprobleem? | C (jij en een webshop) | 2 | "Kun je de sleutel in de pauze afspreken?" |
 | 4 | 14 | Wat mag de meeluisteraar zien zonder dat het onveilig wordt? | B (het open slot) | 2 | Slide 12, klik 0; de klas zegt wat hij ziet |
 | 4b | 14 | Is het slot dat Noor krijgt de private sleutel van Sam? (ja of nee) | Nee | 2 | Slide 12: het slot is open voor iedereen, de private sleutel blijft bij Sam |
@@ -119,6 +122,7 @@ Wat een fout antwoord betekent:
 
 - Moment 2, B (XWH): schuift terug in plaats van vooruit. C (CBM) is sleutel 1, D (EDO) sleutel 3.
 - Moment 2b, ja: de leerling ziet de methode als het geheim.
+- Moment 2c, 21 uur: de leerling telt de extra bit erbij op in plaats van het aantal sleutels te verdubbelen. 20 uur: de leerling denkt dat één bit niets uitmaakt.
 - Moment 3, A of B: wie elkaar ziet, kan de sleutel gewoon afspreken. D: klopt pas na de volgende slides.
 - Moment 4, A: verwisselt publieke en private sleutel. C: het bericht zonder kistje is niet veilig. D: het slot is juist openbaar.
 - Moment 4b, ja: de leerling verwisselt publieke en private sleutel.
@@ -183,12 +187,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %, eigenscha
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De methode moet geheim blijven | "Dan weet iedereen hoe het werkt" | Slide 6: iedereen kent de methode | De buur las het briefje omdat hij de sleutel wist | hypothese |
-| Een ingewikkelde methode is veilig | Wil het alfabet door elkaar husselen | Slide 5: alle 25 proberen | "Hoeveel sleutels heeft husselen?" (slide 9) | hypothese |
-| Versleuteld betekent dat niemand ziet dat je communiceert | Moment 5, B | Vraag "wat ziet hij nog wel?" | Het pakketje gaat nog naar die server; alleen de inhoud is onleesbaar | hypothese |
-| De private sleutel mag je delen met wie je vertrouwt | Moment 4, A | Slide 13: de private sleutel verlaat Sam nooit | "Het slot is voor iedereen, de sleutel voor jou" | hypothese |
-| HTTPS beschermt je tegen een slechte site | Opmerking bij de afsluiting | Zeg bij slide 15 dat HTTPS over de verbinding gaat | De verbinding is vertrouwelijk, de site niet vanzelf goed | hypothese |
-| Versleutelen gebeurt in de logische laag | Opdracht 3b | Zeg bij slide 15 waar het gebeurt | De meeluisteraar zit in de logische laag; versleutelen gebeurt bij browser en server | hypothese |
+| De methode moet geheim blijven (de sleutel is de lijst met stappen) | "Dan weet iedereen hoe het werkt" | Slide 6: iedereen kent de methode | De buur las het briefje omdat hij de sleutel wist | [Wu en Zappala (2018)](https://www.usenix.org/system/files/conference/soups2018/soups2018-wu.pdf), §3.2.2, §4.1 en §6.1 |
+| HTTPS beschermt je tegen een slechte site | Opmerking bij de afsluiting | Zeg bij slide 15 dat HTTPS over de verbinding gaat | De verbinding is vertrouwelijk, de site niet vanzelf goed | [von Zezschwitz e.a. (2022)](https://research.google/pubs/it-builds-trust-with-the-customers-exploring-user-perceptions-of-the-padlock-icon-in-browser-ui/), samenvatting en §IV.A |
 
 ## Materiaal
 

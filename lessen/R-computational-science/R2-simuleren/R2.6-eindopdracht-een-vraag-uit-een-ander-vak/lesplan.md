@@ -210,11 +210,8 @@ Sluit het thema af (laatste minuut): "Jullie hebben een model gebouwd, getest en
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Dubbel zo groot is dubbel zo lang | A bij slide 4 | Eerst laten voorspellen | Slide 4: 12, 13, 15 jaar | hypothese |
-| Een vage vraag is genoeg | "Wat gebeurt er als ...?" op het werkblad | Slide 5: vraag steeds wat je meet | "Welk getal schrijf je op?" | hypothese |
-| Twee instellingen tegelijk veranderen | A bij controle 1 | Slide 8: "ik verander één ding" | Een kolom per instelling op het bord | hypothese |
-| Een model bewijst hoe het in het echt is | C bij controle 2 | Slide 9: "in dit model" | Laat de conclusie beginnen met "in dit model" | hypothese |
-| Hulp van een taalmodel is eigen werk | A of B bij controle 3 | "Eigen werk" op het werkblad en slide 12 | Opschrijven waarvoor je hulp had en de code kunnen uitleggen | hypothese |
+| Dubbel zo groot is dubbel zo lang (lineair denken) | A bij slide 4 | Eerst laten voorspellen | Slide 4: 12, 13, 15 jaar | [De Bock e.a. (2013)](https://doi.org/10.1007/s10763-013-9475-z), inleiding |
+| Twee instellingen tegelijk veranderen levert een bruikbare vergelijking op | A bij controle 1 | Slide 8: "ik verander één ding" | Een kolom per instelling op het bord | [Peteranderl en Edelsbrunner (2020)](https://doi.org/10.3389/fpsyg.2020.531565), inleiding, over 'understanding' van confounded vergelijkingen |
 
 ## Materiaal
 

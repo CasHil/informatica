@@ -174,12 +174,8 @@ Na de les: vraag 1 goed … %, vraag 2: 59 049 … %, 30 … %, 100 … %, vraag
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Moeilijk te vinden is ook moeilijk na te kijken | Moment 4, D | Laat op slide 7 eerst zien dat nakijken n stappen kost | Eén keer langs alle kanten: 12 stappen | hypothese |
-| Veel gegevens betekent een moeilijk probleem | Moment 6 | Slide 16 heeft ook een zoekvraag | "Moet je alle kandidaten proberen?" | hypothese |
-| Het duurste voorwerp hoort in de beste rugzak | Pakt de tent (slide 3) | Zeg op slide 3 niets over een aanpak | Slide 4: de tent zit er niet in | hypothese |
-| Alles proberen is n · n of 2 · n | Moment 3, A of B | Laat slide 5 eerst voorspellen | Elk voorwerp verdubbelt | hypothese |
-| Een vaste factor lost het op | Opdracht 5b: "slim proberen helpt" | Slide 12 laat zien dat 40 knopen eeuwen duren | Opdracht 5c: 128 jaar blijft onhaalbaar | hypothese |
-| Een rooster is iets anders dan kleuren | Moment 5 | Laat op slide 13 eerst gokken | Toetsen worden knopen, tijdsloten kleuren | hypothese |
+| Veel gegevens betekent een moeilijk probleem (hoe groter het probleem, hoe moeilijker) | Moment 6 | Slide 16 heeft ook een zoekvraag | "Moet je alle kandidaten proberen?" | [Gal-Ezer en Trakhtenbrot (2016)](https://doi.org/10.1080/08993408.2016.1171470), samenvatting (de regel 'hoe groter het probleem, hoe moeilijker') |
+| Alles proberen is n · n of 2 · n | Moment 3, A of B | Laat slide 5 eerst voorspellen | Elk voorwerp verdubbelt | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt sterk onderschat) |
 
 ## Materiaal
 

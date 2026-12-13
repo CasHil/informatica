@@ -172,14 +172,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … 
 | Laag | laag | Fysiek, logisch of toepassing | het besturingssysteem in de logische laag | de vier netwerklagen van E1.6 |
 | Interactie | praten met de buren | Een laag vraagt alleen de laag eronder of erboven | de app vraagt het besturingssysteem | de app bedient de wifi-chip zelf |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een app praat rechtstreeks met de hardware | Moment 2, A | Laat eerst voorspellen (slide 9) | Slide 9, klik 1 | hypothese |
-| Alles wat je niet ziet, is fysiek | Slide 2, A | Vraag bij elk onderdeel "kan ik het aanraken?" | Fysiek is wat je kunt aanraken | hypothese |
-| Een database is fysiek | Moment 1, A | Noem database en schijf apart (slide 7) | De database is software, de schijf het ding | hypothese |
-| De server is één ding | Zet "de server" in één cel | Laat de server apart zien (slide 7, klik 2) | Ook de server heeft drie lagen | hypothese |
-| Een storing zit altijd in de telefoon | Opdracht 3d | Zeg vooraf "wat werkt nog wel?" (slide 11) | Het kan ook het netwerk zijn | hypothese |
-| Bij een andere telefoon verandert de server | Opdracht 4c | Vraag eerst welke laag verandert | Alleen de app op de telefoon wordt opnieuw gebouwd | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

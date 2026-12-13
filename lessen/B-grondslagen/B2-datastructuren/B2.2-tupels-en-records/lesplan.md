@@ -180,14 +180,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 onder de 80%, laat da
 | Rij | rij, index | Veel waarden van hetzelfde soort, op te vragen met een index | `["Noor", "Daan", "Eva"]` | `("Noor", "4a", 214)` (verschillende soorten) |
 | Datatype | datatype | Het soort waarde | `7.4` is een kommagetal | `"7.4"` (dat is tekst) |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een tupel is een lijst met ronde haken | Zegt "een tupel is hetzelfde als een lijst" | Slide 4: vaste groep tegenover een rij die groeit | Slide 4 klik 3 en 4: de rij groeit, het tupel niet | hypothese |
-| Een record is een lijst van waarden | Schrijft `["Noor", "4a"]` (exit-ticket 2) | Slide 7: eerst komen de veldnamen erbij | Slide 7 klik 4: wissel de volgorde en vraag wat de index geeft | hypothese |
-| Alle gegevens van één ding horen in een rij | Kiest "rij" bij situatie 3 of 4 | Slide 12: de drie vragen, steeds in dezelfde volgorde | Slide 12 voor die situatie opnieuw | hypothese |
-| Een datatype is hetzelfde als een veldnaam | Zegt "het datatype van klas is klas" | Slide 7 klik 2: naam, waarde en datatype onder elkaar | Wijs de drie regels van het veld aan | hypothese |
-| Je vraagt een record op met een index | A bij moment 2 | Slide 9: bij een dictionary werkt alleen de veldnaam | Voer `leerling[1]` uit: `KeyError: 1` | hypothese |
-| Een rij van records is een record van records | "Een record" bij moment 3 of exit-ticket 3 | Slide 12: veel van hetzelfde soort is een rij | Opdracht 5a: eerst de index, dan de veldnaam | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

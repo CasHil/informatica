@@ -163,12 +163,8 @@ Na de les: vraag 1 goed … % (75%, het deel van de taak … %), vraag 2 goed �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een machine neemt een hele baan over | D bij slide 5; "de baan is weg" | Eerst voorspellen (slide 5), dan de week zien (slide 6) | Slide 6: 2 uur blijven; een baan is een bundel taken | Hypothese |
-| Het deel van de taak is het deel van de baan | 75% bij exit-ticket vraag 1; 33% bij moment 1 | De drie stappen steeds in dezelfde volgorde | Bovenaan de overgenomen uren, onderaan alle uren van de baan | Hypothese |
-| De machine bepaalt wat er met de vrije uren gebeurt | "Dan wordt ze ontslagen" | Laat bij slide 11 eerst gokken wat de winkel kan doen | Drie uitkomsten; wie beslist, en wat wil die persoon? | Hypothese |
-| Een percentage "banen in gevaar" is een feit | "Maar 47% staat toch in het onderzoek?" | Slide 13: is één onderzoek fout? | Slide 14: dezelfde gegevens, vier antwoorden | Hypothese |
-| Kan automatiseren betekent: wordt geautomatiseerd | "Het kan, dus het gebeurt" | De kan-of-vindenvraag op slide 2 | Kosten, wetten, vertrouwen en klanten bepalen of het gebeurt | Hypothese |
-| Techniek maakt altijd meer of altijd minder banen | Stellige uitspraken bij opdracht 5c | Slide 11: het is een keuze van mensen | Een uitspraak met "altijd" vraagt een meting: welke getallen heb je nodig? | Hypothese |
+| Een machine neemt een hele baan over | D bij slide 5; "de baan is weg" | Eerst voorspellen (slide 5), dan de week zien (slide 6) | Slide 6: 2 uur blijven; een baan is een bundel taken | [Arntz e.a. (2016)](https://doi.org/10.1787/5jlz9h56dvq7-en), samenvatting |
+| Een percentage "banen in gevaar" is een feit | "Maar 47% staat toch in het onderzoek?" | Slide 13: is één onderzoek fout? | Slide 14: dezelfde gegevens, vier antwoorden | [Arntz e.a. (2016)](https://doi.org/10.1787/5jlz9h56dvq7-en), samenvatting |
 
 ## Materiaal
 

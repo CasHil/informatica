@@ -199,13 +199,7 @@ Doel 2 is al gecontroleerd bij moment 2 en 5. Noteer na de les per vraag het per
 | Laatje | laatje | De dictionary van één toestand: symbool als sleutel, nieuwe toestand als waarde | `{"a": "q1", "b": "q0"}` | De hele tabel |
 | Ontbrekende pijl | ontbrekende pijl | Het symbool staat niet in het laatje: het woord is afgewezen | `"q2": {}` en het symbool b | Een lus |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| De lus beslist of het woord geaccepteerd is | Zet `return True` in de lus | Zeg bij elke klik: de lus houdt alleen de toestand bij | Slide 9, klik 11: pas na het laatste symbool | hypothese |
-| Sleutels zijn geen teksten | Aanhalingstekens ontbreken, `NameError` | Lees op slide 7 de aanhalingstekens mee | Slide 7: sleutels zijn teksten, zoals in D1.16 | hypothese |
-| Zonder pijl loopt het programma vast met een fout | Moment 3, A | Kondig de nieuwe afspraak aan | Slide 11: regel 4 en 5 voeren de afspraak uit | hypothese |
-| De tabel hoort bij de functie | Kopieert de hele functie voor een andere automaat | Zeg bij opdracht 3: alleen de gegevens veranderen | Opdracht 3c en 6 | hypothese |
-| De eindtoestand is de laatste toestand in de tekening | Schrijft `eind = ["q1"]` | Zeg bij slide 13 dat q0 hier de eindtoestand is | Opdracht 1: de eindtoestand is q0 | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

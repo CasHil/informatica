@@ -4,7 +4,7 @@ De woorden en de aantallen zijn nagelopen met een programma (reguliere expressie
 
 ## Opdracht 1
 
-(T1)
+**a.** (T1)
 
 | woord | ja of nee | wat klopt er niet? |
 | --- | --- | --- |
@@ -14,6 +14,8 @@ De woorden en de aantallen zijn nagelopen met een programma (reguliere expressie
 | x=0 | ja | het getal 0 |
 | =5 | nee | er is geen naam voor het gelijkteken |
 | abc=100 | ja | naam abc, getal 100 (niet_nul 1, daarna cijfers 0 en 0) |
+
+**b.** (T1) `<getal> ::= <cijfer>+` (of `<cijfer> <cijfer>*`). Een getal is dan één of meer cijfers, ook als het met een 0 begint. Dan horen `x=007`, `x=0` en `abc=100` er allemaal bij. Veelgemaakte fout: `"0"+` in plaats van `"0"` (`<getal> ::= "0"+ | <niet_nul> <cijfer>*`). Dat past bij 000, maar 007 wijst die regel nog steeds af.
 
 ## Opdracht 2
 

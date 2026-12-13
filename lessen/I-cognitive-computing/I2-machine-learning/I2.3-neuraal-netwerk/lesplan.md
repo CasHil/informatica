@@ -172,11 +172,7 @@ Na de les: vraag 1: 0 … %, −1 … %, anders … %. Vraag 2 goed … %. Vraag
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een neuron denkt of begrijpt iets | Zegt "het neuron weet dat …" | Zeg zelf "het telt op en vergelijkt" | Slide 7: optellen en vergelijken met 0 | hypothese |
-| Een som van 0 geeft uitvoer 1 | Uitvoer 1 bij som 0 | Vraag elke keer: "Is het groter dan nul?" | Slide 7 | hypothese |
-| Meer standen proberen lost XOR op | Moment 2, A | Zeg op slide 4 dat Python alle 343 standen probeerde | Slide 9: het vierkant en de lijn | hypothese |
-| Alle neuronen krijgen x1 en x2 | Moment 3, A | Wijs op slide 11 de pijlen aan | Slide 11, klik 3 | hypothese |
-| Een netwerk heeft gewoon "veel" knoppen | Vraagt niet hoeveel | Tel hardop: 3 + 3 + 3 | Slide 17 en opdracht 4 | hypothese |
+| Een neuron denkt of begrijpt iets | Zegt "het neuron weet dat …" | Zeg zelf "het telt op en vergelijkt" | Slide 7: optellen en vergelijken met 0 | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
 
 ## Materiaal
 

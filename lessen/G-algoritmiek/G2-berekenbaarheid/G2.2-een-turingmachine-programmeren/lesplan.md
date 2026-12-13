@@ -181,12 +181,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, een invoer zonder 0 … %. He
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De toestand is de plek van de kop | Moment 1, Ja ("q1 is vakje 3") | Slide 4: wat moest de kop onthouden? | De band weet waar je bent; de toestand is de fase | hypothese |
-| De machine weet dat hij optelt | "Hij telt eerst en rekent dan" | Noem elke stap als regel, nooit als "optellen" | In de regels staat geen getal | hypothese |
-| Eén regel per toestand is genoeg | Moment 2, Ja; opdracht 2a met alleen de regel voor 1 | Vraag op slide 7: welk symbool kan hier staan? | "Wat als er een 0 staat?" | hypothese |
-| De rand is net als de rest | Test alleen 1011 (moment 5) | Voer op slide 11 de rand uit | 111 gebruikt een regel die 1011 nooit gebruikt | hypothese |
-| Vastlopen en stoppen zijn hetzelfde | "Hij is klaar" bij een ontbrekende regel | Zeg bij elke uitvoering: stop is een regel, vast is geen regel | Terug naar G2.1, slide 14 | hypothese |
-| Een machine die nooit stopt, zie je niet op papier | Ziet de fout niet bij opdracht 4c | Laat eerst voorspellen | Voer 4c uit: de kop loopt eindeloos naar rechts | hypothese |
+| De machine weet dat hij optelt (de machine begrijpt wat hij doet) | "Hij telt eerst en rekent dan" | Noem elke stap als regel, nooit als "optellen" | In de regels staat geen getal | [Pea (1986)](https://doi.org/10.2190/689t-1r2a-x4w4-29j2), samenvatting (de "superbug"); [Sorva (2012)](https://urn.fi/URN:ISBN:978-952-60-4626-6), sectie 5.4.2, p. 61–62 |
 
 ## Materiaal
 

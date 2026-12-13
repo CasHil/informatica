@@ -165,6 +165,7 @@ def check_lesson(folder: Path, curriculum: str, problems: list):
                     bad(f"{md.name}:{lineno}: link naar '{target}' bestaat niet")
 
     check_intern(folder, bad)
+    check_misconcepties(folder, bad)
 
 
 # Teachers and students see the lesson plan, the worksheet, the visualisation texts and the
@@ -210,6 +211,44 @@ def check_intern(folder: Path, bad):
         m = INTERN_RE.search(zichtbaar)
         if m:
             bad(f"{name}:{i}: interne verwijzing '{m.group(0)}' (leerling en docent zien de repository niet)")
+
+
+MISC_KOP = ["Misconceptie", "Herkennen", "Voorkomen", "Herstellen", "Bron"]
+GEEN_ONDERZOEK = "Voor deze les is geen onderzoek naar misconcepties gevonden."
+
+
+def check_misconcepties(folder: Path, bad):
+    """Every misconception has a real, linked source (briefs/misconcepties-bronnen.md)."""
+    plan = folder / "lesplan.md"
+    if not plan.is_file():
+        return
+    tekst = plan.read_text(encoding="utf-8")
+    m = re.search(r"^## Misconcepties\n(.*?)(?=^## |\Z)", tekst, re.S | re.M)
+    if not m:
+        return
+    sectie = m.group(1)
+    if "hypothese" in sectie.lower():
+        bad("lesplan.md: misconcepties: 'hypothese' is geen bron; zoek een bron of haal de rij weg")
+    tabellen, kop = 0, None
+    for regel in sectie.splitlines():
+        if not regel.startswith("|"):
+            kop = None
+            continue
+        cellen = [c.strip() for c in regel.strip().strip("|").split("|")]
+        if kop is None:
+            kop = cellen
+            if kop and kop[0] == "Misconceptie":
+                tabellen += 1
+                if kop != MISC_KOP:
+                    bad(f"lesplan.md: misconcepties: kolommen moeten {' | '.join(MISC_KOP)} zijn")
+            continue
+        if kop[0] != "Misconceptie" or set(regel) <= set("|- "):
+            continue
+        bron = cellen[-1] if cellen else ""
+        if not re.search(r"\]\(https?://", bron):
+            bad(f"lesplan.md: misconcepties: '{cellen[0][:50]}' heeft geen bron met link")
+    if not tabellen and GEEN_ONDERZOEK not in sectie:
+        bad("lesplan.md: misconcepties: geen tabel en geen zin dat er geen onderzoek is gevonden")
 
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")

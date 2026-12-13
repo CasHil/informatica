@@ -187,14 +187,11 @@ Na de les: vraag 1 goed … %, 14 en 14 … %. Vraag 2 goed … %, `3` … %. Vr
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Python rekent van links naar rechts | Kiest 20 op slide 10; A bij moment 4 | Laat eerst kiezen tussen 20 en 14 | Slide 10 en 12: het sterkste teken eerst | hypothese |
-| `6 / 2` is 3 | Rij 2 op slide 8; C bij moment 4 | Laat slide 8 eerst voorspellen | `/` geeft altijd een kommagetal | hypothese |
-| `%` heeft iets met procenten te maken | Rekent 60 procent van 200 uit | Eerst de balk (slide 5), dan het teken | Slide 5: het laatste stuk van de balk is de rest | hypothese |
-| `//` rondt af | Zegt dat `7 // 2` 4 is | Zeg bij `//` altijd "hoe vaak past het" | 2 past 3 keer in 7 | hypothese |
-| De rest is wat er achter de komma staat | Zegt dat `200 % 60` 33 is | Zeg bij `%` altijd "wat blijft over" | Teken de balk: wat blijft over in minuten? | hypothese |
-| `2 ** 3` is 2 keer 3 | Zegt 6 op slide 9; 2.5 bij moment 6 | Zeg hardop "2 keer 2 keer 2" | Slide 9 | hypothese |
-| In het vakje zit de som | Denkt dat `uren` meeverandert met `minuten` | "Eerst uitrekenen, dan bewaren" (slide 15) | Slide 15, klik 5: alleen de 3 gaat het vakje in | hypothese |
-| Keer mag je weglaten of als x schrijven | Typt `2x` of `2(3 + 4)` | Slide 9: keer is een sterretje | `2 * (3 + 4)` | hypothese |
+| Python rekent van links naar rechts | Kiest 20 op slide 10; A bij moment 4 | Laat eerst kiezen tussen 20 en 14 | Slide 10 en 12: het sterkste teken eerst | [Bye e.a. (2024)](https://doi.org/10.5964/jnc.14103), samenvatting; [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 5, 'Misunderstanding of operator precedence' |
+| `6 / 2` is `3`, want een getal is een getal | Rij 2 op slide 8; C bij moment 4 | Laat slide 8 eerst voorspellen | `/` geeft altijd een kommagetal | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 155 |
+| `%` heeft iets met procenten te maken | Rekent 60 procent van 200 uit | Eerst de balk (slide 5), dan het teken | Slide 5: het laatste stuk van de balk is de rest | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.1 I |
+| In het vakje zit de som | Denkt dat `uren` meeverandert met `minuten` | "Eerst uitrekenen, dan bewaren" (slide 15) | Slide 15, klik 5: alleen de 3 gaat het vakje in | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 15; [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §5.3 en §5.4.2 |
+| Keer mag je weglaten of als x schrijven | Typt `2x` of `2(3 + 4)` | Slide 9: keer is een sterretje | `2 * (3 + 4)` | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.2 S |
 
 ## Materiaal
 

@@ -162,15 +162,7 @@ Noteer na de les per vraag het percentage goed. Antwoorden als "een meerderheid 
 | Meerderheid | Meer dan de helft van alle n knopen: n // 2 + 1 | 3 van 5, en 3 van 4 | 2 van 4 |
 | Consensus | Het eens worden over één waarde zonder baas | De groep besluit dat Sam de kaart heeft | Een baas die voor iedereen beslist |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Eén ja is genoeg | "Sam heeft het toch gevraagd" bij slide 4 | Slide 4, klik 3: dubbel verkocht |
-| De helft is een meerderheid | Controle 2, antwoord A | Slide 9, klik 2: twee helften passen naast elkaar |
-| De meerderheid telt alleen werkende knopen | `meerderheid(levend)` in `kan_besluiten` | Opdracht 4b en 4c: bij een breuk denken beide kanten dat ze winnen |
-| Meer knopen is altijd beter | Opdracht 2b | De tabel: 4 knopen verdragen één uitvaller, net als 3 |
-| Als niemand wint, is er iets stuk | Reactie bij slide 4, klik 6 | Liever geen besluit dan een fout besluit; er komt een nieuwe poging (opdracht 5) |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

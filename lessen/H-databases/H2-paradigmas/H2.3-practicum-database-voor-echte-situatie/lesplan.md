@@ -38,10 +38,10 @@ Waarom dit ertoe doet: een gat in het model vind je op papier in een minuut, in 
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Ophaalvraag over veel-op-veel (H1.3) | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Het kantinemodel en drie vragen | Voorspelt J of N, zegt wat ontbreekt |
-| 0:09 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:10 | Casus en route | 6 en 7 | De vragen van het café, de drie mijlpalen | Kiest in koor de vorm |
-| 0:12 | Voordoen | 8 | Bouwt hardop een `SELECT` uit een pad | Vult opdracht 2 in |
-| 0:16 | Controle 2 en 3 | 9 en 10 | Aantal `JOIN`s, de vragentest zonder plaatje | Schrijft een letter op |
+| 0:08 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
+| 0:09 | Casus en route | 6 en 7 | De vragen van het café, de drie mijlpalen | Kiest in koor de vorm |
+| 0:11 | Voordoen | 8 | Bouwt hardop een `SELECT` uit een pad | Vult opdracht 2 in |
+| 0:15 | Controle 2 en 3 | 9 en 10 | Aantal `JOIN`s, wij doen, de vragentest zonder plaatje | Schrijft een letter op |
 | 0:18 | Mijlpaal 1 | 11 | Loopt rond, tekent af, deelt het namenblad uit | Model op papier, vragentest |
 | 0:26 | Controle 4 | 12 | De volgorde van de rijen; computers aan | Schrijft een letter op |
 | 0:28 | Mijlpaal 2 | 13 | Helpt bij foutmeldingen | Schrijft `tabellen.sql`, laadt de rijen |
@@ -73,7 +73,7 @@ Er komt geen nieuwe SQL bij, wel twee nieuwe ideeën.
 
 Niet in deze les: andere paradigma's (die komen in de verantwoording van H2.4) en een eigen situatie kiezen (ook H2.4). Vraagt iemand "had dit niet in een document gekund?", zeg dan: "Schrijf het op. Volgende les is dat je verantwoording."
 
-**Slide 3, 5 minuten, werkblad opdracht 1.** "Daan heeft een model voor de kantine gemaakt. Kan het de drie vragen aan?" Bij elke vraag schrijft iedereen eerst J of N op het wisbordje; pas daarna klik je.
+**Slide 3, 4 minuten, werkblad opdracht 1.** "Daan heeft een model voor de kantine gemaakt. Kan het de drie vragen aan?" Bij elke vraag schrijft iedereen eerst J of N op het wisbordje; pas daarna klik je.
 
 1. Klik 1 en 2: vraag 1, het pad loopt van leerlingen naar bestellingen. Ja.
 2. Klik 3 en 4: vraag 2, het pad stopt bij het vraagteken. Nee.
@@ -102,7 +102,7 @@ Zegt iemand bij vraag 2 "het broodje staat toch in het model"? Het broodje wel, 
 
 Sluit af met: "Een pad met n tabellen heeft n min 1 `JOIN`s." De klas past daarna zelf de `SELECT` aan, zodat de datum van de bestelling ook verschijnt (opdracht 2c). Haakt iemand af, teken het pad dan met pijlen op het bord en laat die leerling de volgende regel zeggen.
 
-**Slide 9, wij doen, 1 minuut.** Na controle 2 schrijft de klas samen op het wisbordje de eerste regel van het pad met vier tabellen. Vraag: "Welke tabel heeft de verwijzingen?" Goed: `FROM reparaties`, de tabel in het midden.
+**Slides 9 en 10, 3 minuten.** Controle 2 op slide 9 (1 minuut), dan wij doen (1 minuut) en controle 3 en 3b op slide 10 (1 minuut). Bij wij doen schrijft de klas samen op het wisbordje de eerste regel van het pad met vier tabellen. Vraag: "Welke tabel heeft de verwijzingen?" Goed: `FROM reparaties`, de tabel in het midden.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -189,7 +189,7 @@ Loop eerst langs de tweetallen die bij controle 2, 3 of 4 een fout antwoord hadd
 
 ## Afsluiting (exit-ticket)
 
-**Slide 15, 4 minuten.** Drie vragen op een briefje met naam; ze staan ook op het werkblad.
+**Slide 15, 3 minuten.** Drie vragen op een briefje met naam; ze staan ook op het werkblad.
 
 1. Model `klanten`, `bestellingen`, `producten`, en de vraag "Welke klanten kochten een fietsbel?" Wat ontbreekt? (doel 1; de verwijzing `product_id` in `bestellingen`)
 2. In welke volgorde vul je de drie tabellen? (doel 2; `klanten` en `producten` eerst, `bestellingen` als laatste)
@@ -214,15 +214,7 @@ Na de les: vraag 1 goed … %, verwijzing in `klanten` … %. Vraag 2 goed … %
 | De tabellen die een vraag nodig heeft | pad | De tabellen in volgorde, met een verwijzing tussen elke twee | reparaties, vrijwilligers, tafels | Alle tabellen van het model |
 | Een tabel die twee andere koppelt | tussentabel | Een tabel met twee verwijzingen en de gegevens van de combinatie | `reparaties` tussen bezoekers en vrijwilligers | Een tabel met één verwijzing |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Je test een database pas als hij af is | "We kijken wel of het werkt" bij mijlpaal 1 | De kantine: een gat op papier kost een minuut |
-| Als de gegevens erin staan, kan het model de vraag aan | A of B bij controle 3 | Lopen de gegevens via verwijzingen naar elkaar? Het pad is de proef |
-| Elk feit mag in elke tabel | De tafel ook in `reparaties` | "Staat dit feit al ergens anders?" (H1.4) |
-| Je begint met `SELECT` | `SELECT *` en dan vastlopen | Begin bij `FROM` met de tabel met de verwijzingen |
-| Een melding betekent dat het stuk is | "Het werkt niet" bij een rij die moet mislukken | De melding is het bewijs dat de regel werkt |
-| Rijen laad je in elke volgorde | `FOREIGN KEY` bij `@rijen.sql` | Eerst waar naar gewezen wordt (H1.6) |
-| `rijen.sql` past altijd | "no such column" | Gebruik de namen van het namenblad; pas `tabellen.sql` aan |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

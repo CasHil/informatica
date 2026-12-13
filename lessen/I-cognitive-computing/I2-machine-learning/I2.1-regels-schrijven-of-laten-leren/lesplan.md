@@ -164,11 +164,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %.
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het programma begrijpt wat spam is | Zegt "het snapt het" | Zeg zelf "het telt", nooit "het weet" | Slide 9: het telt woorden | hypothese |
-| Leren betekent nooit fouten | Opdracht 3.3 | Sla de fout op slide 13 niet over | "Ik ben nu thuis" gaat fout | hypothese |
-| Een onbekend woord geeft een fout of −1 | Moment 3, C of D | Zeg bij "muziek" op slide 12: score 0 | `get(woord, 0)` geeft 0 | hypothese |
-| Bij leren hoeft niemand iets te doen | Moment 3, B zonder nuance | Zeg op slide 8 dat bij elk voorbeeld het goede antwoord staat | Iemand moet de voorbeelden labelen | hypothese |
-| Een som van 0 is spam | Opdracht 1c | Vraag bij moment 4: spam of niet? | De som moet groter zijn dan 0 | hypothese |
+| De computer snapt wat spam is | Zegt "het snapt het" | Zeg zelf "het telt", nooit "het weet" | Slide 9: het telt woorden | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
 
 ## Materiaal
 

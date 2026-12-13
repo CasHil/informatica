@@ -166,13 +166,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak "eindigt
 | Accepteren | accepteren | Het woord is op en je staat in een eindtoestand | baab met de ring om even | baaba met de ring om even |
 | Het lege woord | het lege woord | Geen symbolen, dus je blijft in de begintoestand | Geaccepteerd als de begintoestand een ring heeft | Het woord a |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Langskomen in een eindtoestand is genoeg | Moment 1, B | Zeg bij elk woord "Het woord is op. Waar sta ik?" | Slide 8: tussendoor in even, toch afgewezen | hypothese |
-| De begintoestand is nooit een eindtoestand | Zegt dat het lege woord altijd wordt afgewezen | Volg op slide 10 ook het lege woord | Slide 10: ring om even accepteert het lege woord | hypothese |
-| De laatste letter bepaalt alles | Moment 2, B | Zet bij slide 3 woorden met dezelfde laatste letter naast elkaar | "Waarom accepteert hij ab?" | hypothese |
-| De ring is een pijl of een stap | Tekent de ring als extra pijl | Slide 5: eerst zonder ring, dan de ring om een toestand | De ring hoort bij een toestand | hypothese |
-| Er is altijd precies één eindtoestand | Tekent altijd één dubbele cirkel | Vraag bij elke regel: welke toestanden horen bij ja? | Opdracht 4a: twee ringen (een en meer) | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

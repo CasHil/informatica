@@ -180,13 +180,7 @@ Vooruitblik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: sc
 | Toestand | toestand | Een uitkomst van een scherm: normaal, bezig, gelukt of mislukt | "Deze oplader is net gereserveerd" | Een knop of een kleur |
 | Papieren prototype | papieren prototype | Een prototype op papier waarbij jij de computer speelt | Kaartjes die je neerlegt als de tester tikt | Een klikbaar prototype in HTML |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een prototype is een nette schets | Moment 1, A | Laat eerst een ruwe schets uitproberen (slide 4 tot 7) | Slide 9: het gaat om het pad, niet om het uiterlijk | hypothese |
-| Hoger op de trap is beter | Kiest bij elke vraag "echt gebouwd" | Moment 2 vóór je de kosten noemt | Slide 11: de laagste trede die je vraag beantwoordt | hypothese |
-| Ontwerpen is tekenen | Tekent alleen het mooie scherm | Opdracht 1c: het scherm erna ontbreekt | Moment 3: de toestanden horen bij het ontwerp | hypothese |
-| Als de tester vastloopt, help ik | "Je moet op de grote knop tikken" | Zwijg zelf ook bij slide 5 | Moment 4: een tik zonder scherm is een waarneming | hypothese |
-| Op papier meet je seconden | Moment 2, B | Slide 11: je schuift zelf | Tikken tellen kan wel, seconden niet | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

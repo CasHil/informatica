@@ -166,11 +166,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 Q … %, P … %. Kie
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| n · log₂ n is bijna n² | Zet ze naast elkaar bij ordenen | Laat de ladder bij n = 1000 zien | 9966 tegen een miljoen | hypothese |
-| Kleine getallen in de tabel bepalen de keuze | Kiest P op het exit-ticket | Vraag bij elke tabel "en bij grotere n?" | Slide 13: reken door tot een miljoen | hypothese |
-| Bij elke macht de wortel nemen | Moment 4, C | Vraag "wat is het omgekeerde?" | Wat is het omgekeerde van n³? | hypothese |
-| 2ⁿ en n² liggen dicht bij elkaar | Moment 3, D | Zet altijd twee waarden van n naast elkaar | n = 20: 400 tegen ruim een miljoen | hypothese |
-| Een snellere computer is de oplossing | Bij slide 12 | Laat eerst voorspellen | 2ⁿ krijgt maar 10 erbij | hypothese |
+| 2ⁿ groeit ongeveer zoals n² | Moment 3, D | Zet altijd twee waarden van n naast elkaar | n = 20: 400 tegen ruim een miljoen | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt sterk onderschat) |
+| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | Bij slide 12 | Laat eerst voorspellen | 2ⁿ krijgt maar 10 erbij | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
 
 ## Materiaal
 

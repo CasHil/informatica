@@ -191,14 +191,8 @@ Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één rec
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De functie begint opnieuw en de oude lijst is weg | Moment 1, A; weet bij de terugkeer niet wat `lijst` daar is | Het spel: iedereen houdt zijn eigen kaartje vast | Slide 8, klik 4 tot en met 6: drie kaders, drie vakjes `lijst` | Hypothese |
-| De lege lijst heeft geen kader | Moment 1, A; basisgeval ontbreekt in opdracht 1 | De lege stoel op slide 4, klik 5 | Zonder die stoel weet niemand het antwoord | Hypothese |
-| Na de aanroep ga je terug naar boven, zoals bij een lus | Verwacht dat het antwoord al bij de eerste aanroep klaar is | Slide 8: "In welk kader ben ik?" | Slide 8, klik 9 en 10: het kader gaat verder bij zijn bladwijzer | Götschi, Sanders en Galpin (2003), "Mental models of recursion", SIGCSE |
-| Het basisgeval is altijd 0 | Moment 3, A; `product` geeft altijd 0 | Slide 14, klik 1: het basisgeval is de beginwaarde van de lus | Opdracht 3c | Hypothese |
-| Een `RecursionError` is een eeuwige lus | "Het loopt vast" | Slide 12 eerst laten voorspellen | De stapel raakt vol en Python stopt zelf met een melding | Hypothese |
-| Zonder basisgeval krijg je ook een `RecursionError` | Moment 2, B | Slide 11 en 12 na elkaar laten voorspellen | Slide 11: de lijst wordt wel leeg, en dan ontbreekt het eerste getal | Hypothese |
-| Recursie is sneller of slimmer dan een lus | "Recursie is beter" | Slide 14: de lus is in Python korter en sneller | Opdracht 6c: ook met een parameter loopt 2000 getallen tegen de grens | Hypothese |
-| `lijst[1:]` maakt de oude lijst korter | Verwacht dat de oude lijst verandert | Slide 7: eerst de oude lijst laten voorspellen | `lijst[1:]` geeft een nieuwe lijst; de oude blijft zoals hij was | Hypothese |
+| Een recursieve functie loopt als een lus: er is steeds maar één aanroep, en de vorige is weg | Moment 1, A; weet bij de terugkeer niet wat `lijst` daar is | Het spel: iedereen houdt zijn eigen kaartje vast | Slide 8, klik 4 tot en met 6: drie kaders, drie vakjes `lijst` | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 61 (lusmodel, naar Kahney, Götschi e.a. en anderen) |
+| Alleen de heenweg telt: wat een aanroep teruggeeft, speelt geen rol | Verwacht dat het antwoord al bij de eerste aanroep klaar is | Slide 8: "In welk kader ben ik?" | Slide 8, klik 9 en 10: het kader gaat verder bij zijn bladwijzer | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 55 (actief model, naar Götschi e.a., 2003) |
 
 ## Materiaal
 

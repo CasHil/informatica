@@ -307,10 +307,10 @@ Wat staat er op het scherm? Schrijf het getal op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:38). Werkblad opdracht 1. Een Bonusrekening krijgt bij elke storting 10 procent erbij, naar beneden afgerond op een heel getal (bedrag // 10).
-Ik doe 1a op het bord: de kop. "Een Bonusrekening is een Rekening: class Bonusrekening(Rekening)." We doen 1b in tweetallen: wat moet er op de puntjes? self.saldo + bedrag + bedrag // 10. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet 1c: voorspellen. Eerst op het wisbordje, daarna klik ik: 133 (100 + 30 + 3).
+BEGELEIDE INOEFENING en CONTROLE 4 (0:32 tot 0:38). Werkblad opdracht 1. Eerst doen de leerlingen 1a en 1b alleen, in een minuut: voorspellen wat de Betaalrekening van Noor bij opnemen(150) print (False en 20) en één getal in de klasse aanpassen zodat de opname lukt (de grens -100 wordt -130 of lager: True en -130). Daarna de Bonusrekening: die krijgt bij elke storting 10 procent erbij, naar beneden afgerond op een heel getal (bedrag // 10).
+Ik doe 1c op het bord: de kop. "Een Bonusrekening is een Rekening: class Bonusrekening(Rekening)." We doen 1d in tweetallen: wat moet er op de puntjes? self.saldo + bedrag + bedrag // 10. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet 1e: voorspellen. Eerst op het wisbordje, daarna klik ik: 133 (100 + 30 + 3).
 Wie 130 schrijft, ziet niet dat de eigen storten van de subklasse wint. Wie 100 schrijft, ziet de storting niet. Wie 163 schrijft, telt de 10 procent van 100 in plaats van van 30.
-Heeft minder dan 80% het goed, dan maken we 1b samen af op het bord en kort ik het zelfstandig werken in.
+Heeft minder dan 80% het goed, dan maken we 1d samen af op het bord en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -333,7 +333,7 @@ Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7.
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1b. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1d. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: opdracht 2 (4 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 3c (3 minuten) en 5 op papier (5 minuten). Wat niet af is, wordt huiswerk.
 Vaste vraag aan wie vastloopt: "Welke klasse zoekt Python eerst?" Over de aanpak vraag ik: "Hoe controleer je dat?"
 -->

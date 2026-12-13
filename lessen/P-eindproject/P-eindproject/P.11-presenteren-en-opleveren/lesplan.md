@@ -195,15 +195,7 @@ Na de les: vraag 1 begint bij de gebruiker … % ("wij hebben … gemaakt" … %
 | Opleverdossier | opleverdossier | De repository met het product, de README, de tests en het testrapport | De map van de groep met README, tests en testrapport | Alleen het programmabestand mailen |
 | Bekend gebrek | bekend gebrek | Een fout of ontbrekende functie die je kent en opschrijft (D1.25, P.10) | "Het hele woord typen geeft Onbekende keuze" | Een fout die je verzwijgt |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een pitch gaat over wat we gebouwd hebben | "Wij hebben een programma gemaakt met een lus" | Slide 3 en 4: eerst luisteren als Ria | Slide 4: na pitch 1 weet Ria nog niets | Hypothese |
-| Hoe meer techniek, hoe beter | Moment 2, A, C of D | Slide 9: "Helpt dit Ria beslissen?" | "Wat zou Ria daarmee doen?" Techniek komt bij vragen | Hypothese |
-| Gebreken verzwijg je | Deel 4 ontbreekt; A bij de ophaalvraag | Slide 2 en slide 7, deel 4 | Slide 9, klik 5: eerlijk kost tien seconden | Hypothese |
-| Een demo doe je live en vrij | De groep typt wat ze op dat moment bedenkt | Slide 7: deel 2 is een voorbereide proef | Schrijf de invoer vooraf op, zoals in D1.25 | Hypothese |
-| Opleveren is het bestand mailen | De map bevat alleen het programma | Slide 11: twee lezers | De gebruiker en de volgende maker | Hypothese |
-| Feedback is een compliment | Moment 4; "leuk gedaan" op de kaart | Slide 14, vóór de markt | Een top zegt wat je zag en bij welk criterium | Hypothese |
-| Eén groepslid presenteert, de rest kijkt | Eén leerling zegt alle delen | Opdracht 2c: de delen verdelen per ronde | Stel de leerling die zweeg een vraag | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

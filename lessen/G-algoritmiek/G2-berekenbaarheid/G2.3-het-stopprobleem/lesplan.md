@@ -170,15 +170,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed, met tegenspraak … %. Vraag 3 goed
 | Onberekenbaar | onberekenbaar | Er bestaat geen programma dat het voor alle invoer goed oplost | Het stopprobleem | De kortste route langs 40 steden |
 | Eeuwig doorgaan | eeuwig doorgaan | Nooit stoppen, omdat er steeds een stap is | `while True: pass` | Vastlopen (geen regel) |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Onberekenbaar is hetzelfde als te traag | Moment 5, B | Zet ze op slide 14 naast elkaar | Bij te traag bestaat er wel een programma | hypothese |
-| Het kan nu niet, later wel | Moment 5, A | Zeg dat het niet aan de programmeur ligt | Het bewijs sluit uit dat het ooit kan | hypothese |
-| Als je lang genoeg wacht, weet je het | Moment 2, A of D | Laat eerst voorspellen wat 27 kost (slide 4) | 27 kost 111 stappen; je weet nooit of de volgende stap de laatste is | hypothese |
-| Vastlopen en eeuwig doorgaan zijn hetzelfde | Moment 3 of 4, C | Sluit slide 2 af met het verschil | Vastlopen: geen regel. Eeuwig door: steeds een regel | hypothese |
-| Je kunt van geen enkel programma zeggen of het stopt | "Dan kan ik nooit iets weten" | Zeg op slide 14: het gaat om één programma voor alle programma's | Opdracht 3: bij kleine programma's lukt het wel | hypothese |
-| De fout zit in `dwars` | "Dwars is een slecht programma" | Zeg bij klik 7 dat de enige aanname is dat `stopt` bestaat | Dwars volgt direct uit `stopt` | hypothese |
-| 3n+1 bewijst het stopprobleem | "Het kan niet, want 3n+1 is niet te voorspellen" | Zeg op slide 5 dat 3n+1 een open vraag is | 3n+1 is de aanleiding; het bewijs is `dwars` | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

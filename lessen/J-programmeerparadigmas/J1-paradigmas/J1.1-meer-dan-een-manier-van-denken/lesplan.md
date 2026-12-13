@@ -170,10 +170,7 @@ Na de les: vraag 1 goed … %, "een programmeertaal" … %. Vraag 2 goed … %, 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Declaratief betekent dat er geen stappen zijn | "min() doet het gewoon" | Slide 11: eerst voorspellen, dan de lus erachter laten zien | De lus is er nog, jij schrijft hem alleen niet | Hypothese |
-| Een paradigma is een programmeertaal | Moment 3, Ja; exit-ticket vraag 1 | Slide 13: "Python kan meer dan één paradigma" | Begin J1.2 met "Een paradigma is een manier van denken, geen taal" | Hypothese |
-| `x = min(l)` is imperatief, want er staat `=` | Moment 4, regel 3 | Vraag steeds: "Wie bedenkt de stappen?" | De `=` bewaart alleen het antwoord; de grens is geleidelijk | Hypothese |
-| Declaratief is altijd beter | Opdracht 4 | Slide 13: de grens is geleidelijk | Opdracht 4b: soms wil je kunnen ingrijpen in de stappen | Hypothese |
+| Wie zegt wat hij wil, hoeft geen stappen te bedenken: de computer snapt wel wat je bedoelt | "min() doet het gewoon" | Slide 11: eerst voorspellen, dan de lus erachter laten zien | De lus is er nog, jij schrijft hem alleen niet | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 2 (Pea, 1986) |
 
 Leerboeken delen de paradigma's niet allemaal hetzelfde in. Deze les volgt de gangbare tweedeling: imperatief (met objectgeoriënteerd) tegenover declaratief (functioneel en logisch) (bron: Examenprogramma informatica havo/vwo (examenblad.nl), subdomein J; H.C. Cunningham, Exploring Languages with Interpreters and Functional Programming, h. 2, https://examenblad.nl/2021/vwo/documenten/examenprogramma-informatica-havo-vwo, geraadpleegd 2026-12-08).
 

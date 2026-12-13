@@ -158,15 +158,10 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goe
 | Zwakke schakel | Een computer die bij uitval alles laat uitvallen | De ene server met alle foto's | Een telefoon die uitvalt bij client-server |
 | Cloud | Client-server met servers van een ander, per uur gehuurd | Het rooster op servers van de aanbieder | Een netwerk zonder servers |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Een server is een soort apparaat | "Een server is zo'n grote kast" | Elke computer die antwoordt, is server; bij peer-to-peer is iedereen het |
-| De cloud is geen computer | Controle 4, antwoord C | "Er is altijd een computer die het doet: van de aanbieder" |
-| Peer-to-peer is veilig, want er is geen baas | "Niemand kan het platleggen" | Geen zwakke schakel, maar wie weet of een kopie klopt? Dat is L3.2 (vwo) |
-| Kopieën bestaan vanzelf | Controle 2, antwoord C | Iemand moet ze maken en bijhouden |
-| Meer computers is altijd peer-to-peer | Controle 4, antwoord D | Vraag: waar staan de gegevens, en wie beslist? |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een server is een soort apparaat, geen rol | "Een server is zo'n grote kast" | Stel op slide 12 steeds de vraag "Wie vraagt en wie antwoordt?" | Elke computer die antwoordt, is server; bij peer-to-peer is iedereen het | [San Martín e.a. (2025)](https://arxiv.org/abs/2508.16770), tabel 4, rij Application Layer |
+| Gegevens "in de cloud" staan niet op een computer (de cloud is geen computer) | Controle 4, antwoord C | Slide 13: de demo met de servers en de vraag wie ze bezit | "Er is altijd een computer die het doet: van de aanbieder" | [Brom e.a. (2023)](https://openjournals.ljmu.ac.uk/PATT40/article/view/1801), samenvatting van de poster, "Main results" |
 
 ## Materiaal
 

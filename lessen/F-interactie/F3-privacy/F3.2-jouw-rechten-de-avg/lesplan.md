@@ -169,11 +169,11 @@ Na de les: per vraag goed … %. Let bij vraag 2 op "toestemming" als enige antw
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Alles mag alleen met toestemming | Moment 3, A; exit-ticket vraag 2 | Zet op slide 10 de drie grondslagen naast elkaar | Toestemming is één grondslag van de zes | hypothese |
-| Een recht is absoluut | "Dan wissen ze alles" | Noem bij rij 3 van slide 4 de grenzen | Opdracht 5: de factuur blijft | hypothese |
-| Zonder naam geen persoonsgegeven | Zet een nummer op N in opdracht 2 | Noem op slide 8 nummer 4827 uit F3.1 | De nachtplek wijst naar een huisadres | hypothese |
-| De AVG geldt alleen voor grote bedrijven | Zegt dit bij de afsluiting | De sportclub bij moment 1 | Ook een sportclub of school valt eronder | hypothese |
-| Niets doen is toestemming | Moment 4, B of C | Vraag bij slide 13 wat een duidelijke handeling is | Is nee even makkelijk als ja? | hypothese |
+| Alles mag alleen met toestemming | Moment 3, A; exit-ticket vraag 2 | Zet op slide 10 de drie grondslagen naast elkaar | Toestemming is één grondslag van de zes | [Autoriteit Persoonsgegevens, Grondslagen AVG uitgelegd](https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/avg-algemeen/grondslagen-avg-uitgelegd): "De 6 grondslagen" |
+| Een recht is absoluut | "Dan wissen ze alles" | Noem bij rij 3 van slide 4 de grenzen | Opdracht 5: de factuur blijft | [Autoriteit Persoonsgegevens, Recht op gegevens verwijderen](https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/privacyrechten-avg/recht-op-gegevens-verwijderen): "het is niet altijd mogelijk om alle gegevens te verwijderen" |
+| Zonder naam geen persoonsgegeven | Zet een nummer op N in opdracht 2 | Noem op slide 8 nummer 4827 uit F3.1 | De nachtplek wijst naar een huisadres | [Autoriteit Persoonsgegevens, Wat zijn persoonsgegevens?](https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/privacy-en-persoonsgegevens/wat-zijn-persoonsgegevens): ook klant- of personeelsnummers en herleidbare (indirecte) gegevens vallen eronder |
+| De AVG geldt alleen voor grote bedrijven | Zegt dit bij de afsluiting | De sportclub bij moment 1 | Ook een sportclub of school valt eronder | [Autoriteit Persoonsgegevens, De AVG in het kort](https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/avg-algemeen/de-avg-in-het-kort): "De AVG geldt niet alleen voor grote bedrijven, maar ook voor kleine ondernemers" |
+| Niets doen is toestemming | Moment 4, B of C | Vraag bij slide 13 wat een duidelijke handeling is | Is nee even makkelijk als ja? | [Autoriteit Persoonsgegevens, Grondslag toestemming](https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/avg-algemeen/grondslag-toestemming): er moet een "duidelijke actieve handeling" zijn, vooraf aangevinkte vakjes zijn niet toegestaan |
 
 ## Materiaal
 

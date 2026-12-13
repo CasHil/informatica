@@ -165,12 +165,8 @@ Na de les: vraag 1: `< 0.2` … %, `> 0.2` … %, anders … %. Vraag 2: nee …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een simulatie met toeval geeft één antwoord | Moment 3, ja; "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: de eerste rit ligt ver van het gemiddelde | hypothese |
-| Bij toeval valt niets te zeggen | "Dat weet je niet" bij controle 4 | Eerst voorspellen, dan de balken rustig zien worden | Slide 6 en controle 4 | hypothese |
-| De kans in procenten in de code | Moment 1, A | Slide 9: de balk loopt van 0 tot 1 | Teken de balk | hypothese |
-| `>` en `<` omdraaien | Moment 1, B | Zeg bij elk licht "kleiner dan een derde" | Het rode stuk begint bij 0 | hypothese |
-| Met een seed is het geen toeval meer | Moment 5, D | Laat op slide 15 eerst voorspellen | Zelfde seed, zelfde getallen; zonder te draaien weet je ze niet | hypothese |
-| De ene seed is "beter" dan de andere | Zoekt een seed die 1,67 geeft (opdracht 2c) | Vraag wat de uitkomsten samen zeggen | Elke seed geeft een iets andere uitkomst | hypothese |
+| Een simulatie met toeval voorspelt één uitkomst (de volgende rit) | Moment 3, ja; "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: de eerste rit ligt ver van het gemiddelde | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), samenvatting, blz. 61 |
+| Als je de volgende uitkomst niet kunt voorspellen, valt er niets te zeggen | "Dat weet je niet" bij controle 4 | Eerst voorspellen, dan de balken rustig zien worden | Slide 6 en controle 4 | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), blz. 62 |
 
 ## Materiaal
 

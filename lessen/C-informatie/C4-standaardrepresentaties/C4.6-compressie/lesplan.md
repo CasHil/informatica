@@ -179,14 +179,7 @@ Na de les: per vraag goed … %. Let bij vraag 1 op 6 12 6 (begin met wit verget
 | Compressie zonder verlies | zonder verlies | Kleiner maken, en het origineel precies terugkrijgen | Run-length, de codeboom, zip | Een jpg |
 | Compressie met verlies | met verlies | Kleiner maken door informatie weg te laten die je nauwelijks mist | Een mp3 | Een zip van een werkstuk |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Compressie maakt altijd kleiner | Moment 2, A of C | Laat het dambord voorspellen | Slide 8: 1470 bits tegen 288 | hypothese |
-| Het eerste getal is zwart | Moment 1, A | Noem steeds "begin met wit" | Rij b, waar het eerste getal 0 is | hypothese |
-| Een kortere code is altijd beter | Geeft zon 0, wolk 1, regen 01 | Laat de klas zelf codes bedenken (slide 10) | Slide 11: 0 1 kan twee dingen zijn | hypothese |
-| Een jpg of mp3 kun je terugzetten | Moment 6, ja | Zeg bij elke compressie of het met of zonder verlies is | Slide 15: het afgeronde is weg | hypothese |
-| Met verlies is slecht | "Dat is toch kwijt" | Vraag eerst of je het verschil merkt | Slide 16: je merkt het niet, en het is elf keer kleiner | hypothese |
-| Zippen maakt elk bestand kleiner | Vraagt waarom een jpg niet kleiner wordt | Noem het dambord als tegenvoorbeeld | Opdracht 7: niet alles kan kleiner | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

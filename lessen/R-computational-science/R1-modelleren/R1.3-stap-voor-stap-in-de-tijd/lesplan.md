@@ -182,12 +182,9 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,4 … %, 0,8 … % (de snelheid), 1,2 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De computer rekent precies | Verbaasd over 0 meter (slide 3) | Laat voorspellen voor je de uitkomst toont | De uitkomst hangt af van de tijdstap | hypothese |
-| Een kleinere stap is altijd beter | Kiest een miljoen stappen "voor de zekerheid" | Noem op slide 7 de kosten | Goed genoeg is een keuze | hypothese |
-| Een kleinere stap maakt de fout nul | Verwacht precies 4,9 (slide 4) | Vraag: "Klopt het ooit precies?" | De fout wordt kleiner, niet nul | hypothese |
-| De volgorde in de lus maakt niet uit | Moment 5, C; moment 6, A | Vraag bij klik 7: "De oude of de nieuwe snelheid?" | Slide 12: omgedraaid geeft 9,8 in plaats van 0 | hypothese |
-| Alleen `dt` aanpassen | Moment 7, A | Slide 9, klik 2 en 3: de tijdstap volgt uit het aantal stappen | Het aantal stappen bepaalt hoe vaak de lus draait | hypothese |
-| Tijd optellen met `tijd + 0.1` is veilig | Schrijft `while tijd < 1` | Zeg bij slide 9 waarom `1 / stappen` | Tel stappen; een kommagetal is een benadering (C4.3) | hypothese |
+| De computer rekent precies en is onfeilbaar | Verbaasd over 0 meter (slide 3) | Laat voorspellen voor je de uitkomst toont | De uitkomst hangt af van de tijdstap | [Horváth en Verhoeff (2003)](https://doi.org/10.15388/infedu.2003.03), inleiding, citaat van Knuth |
+| De volgorde in de lus maakt niet uit | Moment 5, C; moment 6, A | Vraag bij klik 7: "De oude of de nieuwe snelheid?" | Slide 12: omgedraaid geeft 9,8 in plaats van 0 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 23 |
+| Een lus met een kommagetal als teller is veilig | Schrijft `while tijd < 1` | Zeg bij slide 9 waarom `1 / stappen` | Tel stappen; een kommagetal is een benadering (C4.3) | [Horváth en Verhoeff (2003)](https://doi.org/10.15388/infedu.2003.03), par. 4, voorbeeld 'Count down' |
 
 ## Materiaal
 

@@ -168,12 +168,7 @@ Na de les: per vraag goed … %. Let bij vraag 2 op antwoorden zonder "controlee
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wie erin trapt, is dom | "Ik zou hier nooit in trappen" | Vraag bij de ontdekking wie een bericht niet meteen herkende | Slide 18: het werkt via gevoel en haast | hypothese |
-| Een bericht met een link is altijd nep | N bij bericht 2 of 4 | Vraag bij elk bericht: "Verwachtte ik dit?" | Bericht 2: Yara vroeg er zelf om | hypothese |
-| Een echt bericht heeft nooit haast | De lege ring verbaast | Laat bij de matrix eerst voorspellen | Klik 6: druk is een alarm, geen bewijs | hypothese |
-| Het gaat altijd om geld | Noemt alleen betaalverzoeken | Gebruik bericht 7 in de oefening | Een klik of een gegeven is vaak de eerste stap | hypothese |
-| Als ik niet klik, hoef ik niets te melden | Moment 4, D | Noem "meld" als aparte stap (slide 16) | De volgende ontvanger krijgt hetzelfde bericht | hypothese |
-| Het overkomt alleen ouderen | "Dat overkomt mijn opa" | Gebruik berichten aan een leerling | Bericht 1, 2, 4 en 7 gaan naar Yara | hypothese |
+| Het overkomt alleen ouderen | "Dat overkomt mijn opa" | Gebruik berichten aan een leerling | Bericht 1, 2, 4 en 7 gaan naar Yara | [Sheng e.a. (2010)](https://doi.org/10.1145/1753326.1753383), samenvatting (18- tot 25-jarigen waren gevoeliger voor phishing dan andere leeftijdsgroepen) |
 
 ## Materiaal
 

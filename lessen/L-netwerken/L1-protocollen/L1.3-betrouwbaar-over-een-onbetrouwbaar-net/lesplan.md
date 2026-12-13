@@ -172,11 +172,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 8 … %, 7 … %, 6 … %. Vraag 3: UDP 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De zender weet dat er iets kwijt is | "Hij ziet toch dat het mist" | Laat ronde 2 spelen zonder in te grijpen | Controle 1: stilte is stilte, de zender ziet niets | hypothese |
-| Stilte betekent dat het stuk kwijt is | Moment 1, A | Laat bij slide 10, klik 3 voorspellen wat de zender ziet | Slide 10, klik 4: stuk 5 was wel aangekomen | hypothese |
-| De ontvanger moet een dubbel stuk negeren | Moment 2, B | Laat op slide 10 voorspellen wat de ontvanger doet | Slide 10, klik 6: anders stuurt de zender eindeloos opnieuw | hypothese |
-| Betrouwbaar is altijd beter | TCP bij videobellen | Vraag op slide 13: "Zou je altijd TCP willen?" | Een stukje beeld dat te laat komt, is niets meer waard | hypothese |
-| Opnieuw sturen kost niets | "Het is maar één stuk extra" | Laat het totaal tellen (controle 3) | Tel samen: acht stukken met twee verliezen worden er tien | hypothese |
+| Betrouwbaar is altijd beter | TCP bij videobellen | Vraag op slide 13: "Zou je altijd TCP willen?" | Een stukje beeld dat te laat komt, is niets meer waard | [San Martín e.a. (2025)](https://arxiv.org/abs/2508.16770), tabel 4, rij Transport Layer |
 
 ## Materiaal
 

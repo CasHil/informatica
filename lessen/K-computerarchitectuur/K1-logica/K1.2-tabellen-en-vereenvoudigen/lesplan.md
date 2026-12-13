@@ -179,15 +179,13 @@ Na de les: vraag 1: 32 … %, 10 … %, 25 … %, anders … %. Vraag 2: ja met 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Formules die er anders uitzien, doen iets anders | Moment 1, A | Opdracht 1 vóór het woord "gelijk" | De paren a en d, b en f, c en e | hypothese |
-| Eén rij gelijk is genoeg | Moment 1, B of D | "Eén rij anders is genoeg" (slide 7) | Leg de kolommen naast elkaar | hypothese |
-| Bij De Morgan blijft de operator hetzelfde | Moment 3 of 5, B | Zeg op slide 10 hardop: "AND wordt OR" | Slide 4: a en b hebben verschillende kolommen | hypothese |
-| Drie variabelen geven zes rijen | Moment 2, of zes rijen op het werkblad | Laat het aantal rijen voorspellen (slide 8) | Elke variabele verdubbelt de rijen | hypothese |
-| Een paar rijen is genoeg als bewijs | Vult maar twee rijen in | Slide 13: altijd alle rijen | Een bewijs heeft alle rijen | hypothese |
+| Eén rij gelijk is genoeg | Moment 1, B of D | "Eén rij anders is genoeg" (slide 7) | Leg de kolommen naast elkaar | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (proof by incomplete enumeration) |
+| Bij De Morgan blijft de operator hetzelfde | Moment 3 of 5, B | Zeg op slide 10 hardop: "AND wordt OR" | Slide 4: a en b hebben verschillende kolommen | [Longino (2006)](https://zilles.web.engr.illinois.edu/papers/digital_concepts.msthesis.pdf), §4.2.2 (Complement and DeMorgan's law) |
+| Een paar rijen is genoeg als bewijs | Vult maar twee rijen in | Slide 13: altijd alle rijen | Een bewijs heeft alle rijen | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (proof by incomplete enumeration) |
 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de regelkaart).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 7 (mag thuis).
-- "De Morgan" is de gangbare naam voor deze regels. Of het schoolexamen de naam eist: nakijken: bij de eigen sectie.
+- De regels heten naar Augustus De Morgan. Spreek met je sectie af of het schoolexamen de naam vraagt.

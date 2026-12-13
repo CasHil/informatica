@@ -176,11 +176,8 @@ Na de les: vraag 1: tijdelijke cel … %, geen derde cel … %. Vraag 2 goed …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `BEWAAR` kopieert, dus de oude inhoud blijft ook | Het eerste wisselprogramma | Laat op slide 4 eerst voorspellen | Slide 4: draai en kijk naar cel 10 en 11 | hypothese |
-| A onthoudt de oude waarde | "A had toch nog de 7" | Zeg op slide 7 bij elke klik wat A is | Elke `LAAD` geeft A een nieuw getal | hypothese |
-| Je schrijft zonder plan van boven naar beneden | Begint meteen met instructies | Begin het voordoen met het plan (slide 9) | Slide 9: eerst het plan | hypothese |
-| `LAAD 5` is het getal 5 | Moment 6, A | Laat op slide 13 eerst voorspellen | Slide 13: 910; het hekje maakt het verschil | hypothese |
-| Een programma stopt vanzelf | Opdracht 3c: "dit werkt toch?" | Elk voorbeeld eindigt met `STOP` | Een lege cel is 0, dus `STOP`; met een getal erin gaat het mis | hypothese |
+| Twee cellen wisselen kan zonder tijdelijke cel: opslaan werkt in twee richtingen | Het eerste wisselprogramma | Laat op slide 4 eerst voorspellen | Slide 4: draai en kijk naar cel 10 en 11 | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 12 (Sleeman e.a., 1986) |
+| A onthoudt de oude waarde | "A had toch nog de 7" | Zeg op slide 7 bij elke klik wat A is | Elke `LAAD` geeft A een nieuw getal | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 9 (du Boulay, 1986; Soloway e.a., 1982; Putnam e.a., 1986; Sleeman e.a., 1986; Doukakis e.a., 2007) |
 
 ## Materiaal
 

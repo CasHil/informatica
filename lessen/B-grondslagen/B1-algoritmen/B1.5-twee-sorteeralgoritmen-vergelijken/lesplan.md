@@ -189,13 +189,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 met reden … %, "eve
 | Wissel | wissel | Twee kaarten van plek ruilen | 7 > 2? Ja: wissel | Een kaart die al goed ligt |
 | Beste en ergste geval | beste geval, ergste geval | De rij waarop het algoritme het minste of het meeste werk heeft | Gesorteerd en omgekeerd bij insertion sort | Het gemiddelde |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Insertion sort en selection sort zijn hetzelfde | Moment 1, B | Laat het kaartspel eerst zonder naam doen | "Pak je het kleinste uit de rest, of de volgende?" | hypothese |
-| Een algoritme doet bij n getallen altijd evenveel werk | Moment 3, C; "even snel" op het exit-ticket | Laat slide 8 en 9 eerst voorspellen | Slide 8 en 9 naast elkaar: 7 tegen 28 | hypothese |
-| Een algoritme merkt vanzelf dat de rij klaar is | Moment 2, B of C | Zeg bij slide 8, klik 1 wat selection sort weet | Slide 8, klik 1 | hypothese |
-| Minder vergelijkingen is altijd beter | Insertion sort bij opdracht 3b | Noem de twee tellers apart | Opdracht 3b: wisselen is daar het dure werk | hypothese |
-| Een "nee" telt niet als vergelijking | 11 bij moment 4 | Tel bij ronde 1 de "nee" hardop mee | De vraag kost evenveel werk, wat het antwoord ook is | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

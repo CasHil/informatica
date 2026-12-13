@@ -112,7 +112,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Ik laat de doelen bewust na de ontdekking zien: de klas heeft net zelf een keten gemaakt.
+DOELEN (0:11 tot 0:12). Ik laat de doelen pas na de ontdekking zien: de klas heeft net zelf een keten gemaakt.
 1) Bij een techniek een eerste gevolg en minstens twee vervolggevolgen opschrijven.
 2) Per gevolg zeggen: zeker, waarschijnlijk of mogelijk, en welke aanname erachter zit.
 3) Bij een voorspelling een signaal bedenken waaraan je over een paar jaar ziet of hij klopt.

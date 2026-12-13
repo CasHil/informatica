@@ -185,12 +185,7 @@ Na de les: vraag 1: XML, 4H … %, HTML … %, anders … %. Vraag 2: tekst … 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wat eruitziet als een getal, is in een CSV een getal | Moment 1, A of B; `TypeError` bij optellen | Wijs bij slide 7 klik 6 de aanhalingstekens aan | `int()` en `float()` | hypothese |
-| JSON en XML zijn hetzelfde als een Python-lijst of dictionary | Schrijft `True` of `None` in JSON | Zeg dat het bestand tekst is | `json.load` doet de vertaling | hypothese |
-| De komma is altijd het scheidingsteken | Een Nederlandse spreadsheet schrijft een puntkomma | Zeg bij `DictReader` dat het teken in het bestand staat | Opdracht 5c en 5d (vwo); havo: kijk naar de kopregel | hypothese |
-| XML is hetzelfde als HTML | Zegt "HTML" bij het exit-ticket | Zeg bij slide 11 dat je de namen van de tags in XML zelf kiest | HTML heeft vaste tags voor een webpagina; in XML kies je tags voor je eigen gegevens | hypothese |
-| Eén vorm is altijd de beste | "JSON is altijd beter" | Laat de tabel van slide 13 met drie vragen gebruiken | Het hangt van het doel af | hypothese |
-| Een lijst kan in één CSV-cel | Zet alle cijfers met komma's in één cel | Laat opdracht 1e eerst zelf proberen | Dan breekt de scheiding; herhaal Sam of kies JSON (slide 4, klik 3) | hypothese |
+| Wat eruitziet als een getal, is in een CSV een getal | Moment 1, A of B; `TypeError` bij optellen | Wijs bij slide 7 klik 6 de aanhalingstekens aan | `int()` en `float()` | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 160 (du Boulay, 1986) |
 
 ## Materiaal
 

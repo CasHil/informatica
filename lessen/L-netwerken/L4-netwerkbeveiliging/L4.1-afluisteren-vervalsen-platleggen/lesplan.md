@@ -171,17 +171,7 @@ Noteer na de les per vraag het percentage goed. Is minder dan 80% vraag 1 goed, 
 | Tussenman | Een aanvaller tussen twee partijen die beide kanten speelt | Nep-wifi met de naam van het café | Een server die traag is door drukte |
 | Platleggen (DoS, DDoS) | Een server zoveel nepverzoeken sturen dat echte klanten wegvallen | 30 nepverzoeken naar een server die er 10 aankan | Een server die uitvalt door een stroomstoring |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Afluisteren merk je wel | "Dan is het toch langzamer" | Slide 8: passief, het pakketje komt gewoon aan |
-| Het Van klopt altijd | "Dan weet de bank toch dat het van Sam is" | Slide 10: laat voorspellen welk pakketje echt is |
-| Een tussenman breekt door een beveiliging | "Dan moet hij het wachtwoord kennen" | Slide 11: hij zit tussen jullie en speelt beide kanten |
-| Platleggen kan alleen met een groot netwerk | "Dan heb je veel computers nodig" | Slide 13, klik 3: vaak besmette apparaten van gewone mensen |
-| Het ene adres blokkeren lost het op | Controle 4, antwoord C | Slide 13: klik 2 en 3 naast elkaar |
-| Een router leest alleen de kop, dus het bericht is veilig | "Dan kan niemand het lezen" | Slide 6: dat is een afspraak, geen slot |
-| Een drukke dag is iets anders dan een aanval | Exit-ticket vraag 3 fout | De pakketjes zien er hetzelfde uit; alleen de bedoeling verschilt |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

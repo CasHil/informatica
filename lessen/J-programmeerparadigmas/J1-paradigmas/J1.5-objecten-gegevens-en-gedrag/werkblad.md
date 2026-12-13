@@ -38,7 +38,22 @@ Noor heeft een kaart met saldo 20.
 
 **c.** Wie weet in ronde 2 het saldo van Noor, en wie beslist of een opname mag?
 
-## Opdracht 1: schrijf de klasse Boek
+## Opdracht 1: voorspel, pas aan en schrijf de klasse Boek
+
+**a.** Voorspel wat dit programma print, met de klasse `Rekening` van het begin.
+
+```python
+noor = Rekening("Noor", 20)
+noor.storten(5)
+print(noor.opnemen(10))
+print(noor.saldo)
+```
+
+Antwoord: ........
+
+**b.** Verander één getal in het programma van a, zodat de opname mislukt. Wat print het programma dan?
+
+Antwoord: ........
 
 Een bibliotheek wil boeken bijhouden. Een boek heeft een titel en onthoudt of het is uitgeleend. Een boek lenen lukt alleen als het niet al is uitgeleend.
 
@@ -52,11 +67,11 @@ class Boek:
         ........
 ```
 
-**a.** Vul `__init__` in. Een nieuw boek is niet uitgeleend.
+**c.** Vul `__init__` in. Een nieuw boek is niet uitgeleend.
 
-**b.** Schrijf de methode `uitlenen`. Is het boek al uitgeleend, dan geeft hij `False` terug. Anders wordt `uitgeleend` `True` en geeft hij `True` terug.
+**d.** Schrijf de methode `uitlenen`. Is het boek al uitgeleend, dan geeft hij `False` terug. Anders wordt `uitgeleend` `True` en geeft hij `True` terug.
 
-**c.** Voorspel wat dit programma print.
+**e.** Voorspel wat dit programma print.
 
 ```python
 b = Boek("Max")

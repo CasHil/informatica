@@ -183,14 +183,7 @@ Vooruitblik: "Vandaag gaf het model steeds dezelfde uitkomst. Volgende les zit e
 | Gemiddelde afwijking | gemiddelde afwijking | Het gemiddelde van de afwijkingen zonder teken | 1,9 graden bij factor 0,025 | De som met plus en min |
 | Afstellen | afstellen | De instelling kiezen met de kleinste gemiddelde afwijking | Factor 0,027 | Een nieuwe meting doen |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Plus en min mogen elkaar opheffen | Moment 2, A of B; moment 3, B | Zeg op slide 6 dat het teken de richting is | Slide 8: "het zit steeds 3 ernaast" | hypothese |
-| Het model dat er het mooist uitziet, past het best | Kiest op het oog op slide 3 | Eerst laten kiezen, dan het getal tonen | Slide 4: 5,1 is minder dan 6,1 | hypothese |
-| Een kleine afwijking bewijst dat het model klopt | Opdracht 3c | Toon op slide 13 de metingen apart | Nieuwe metingen geven 1,3 | hypothese |
-| De beste factor geldt voor elke beker | "0,028 klopt toch gewoon" bij slide 15 | Laat eerst voorspellen | Voor het glas past 0,039 | hypothese |
-| Een model dat past, bewijst de natuurkunde | "Dus zo koelt thee af" | Zeg: dit model past bij deze metingen | "Hier past het, meer niet" | hypothese |
-| Afstellen is vals spelen | "Je kiest het zo dat het goed lijkt" | Zeg op slide 13 dat afstellen mag als je daarna toetst | Toets op metingen die je niet gebruikte | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

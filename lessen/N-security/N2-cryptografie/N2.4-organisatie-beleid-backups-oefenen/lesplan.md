@@ -172,14 +172,8 @@ Tel na de les per vraag hoeveel procent goed is. Is dat bij een vraag minder dan
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een cloudmap is een back-up | Moment 2, antwoord A of B | Eerst laten voorspellen wat er met opzet 3 gebeurt (slide 4) | Slide 4, opzet 3: wissen en ransomware gaan mee | Hypothese |
-| Een back-up op dezelfde plek is genoeg | Opzet 2 wordt gekozen | Per ramp vragen waar de kopie ligt | Slide 4, klik 1 en 5: dezelfde tas, hetzelfde kantoor | Hypothese |
-| Een back-up werkt, want hij is gemaakt | "We hebben een back-up" | Bij slide 14 vragen waarom stap D terugzetten is | Pas een herstelproef laat zien of het werkt | Hypothese |
-| Een back-up voorkomt de bedreiging | Moment 1, antwoord A | Voorkomen, buiten houden en herstellen naast elkaar zetten | Hij herstelt; voorkomen doen updates en minste rechten | Hypothese |
-| Beleid is een document in een la | "We hebben een beleid" | Bij elke regel vragen: wie, wat en wanneer | Een regel zegt wie, wat en wanneer, en je oefent hem | Hypothese |
-| Minste rechten is wantrouwen | "Dan vertrouw je ze niet" | Op slide 11 over het account praten, niet over de persoon | Het verkleint het gevolg als een account wordt gehackt | Hypothese |
-| Losgeld betalen lost het op | Opdracht 1a, keuze B | Op slide 14 vragen wat B garandeert | Geen garantie, het geld gaat naar de aanvaller, en die komt vaak terug | Hypothese |
-| Dataverlies en hersteltijd zijn hetzelfde | Exit-ticket vraag 2: 500 euro | Op slide 9 klik 2 en 3 apart noemen | Dataverlies is wat je kwijt bent, hersteltijd hoe lang het stil ligt | Hypothese |
+| Een cloudmap is een back-up | Moment 2, antwoord A of B | Eerst laten voorspellen wat er met opzet 3 gebeurt (slide 4) | Slide 4, opzet 3: wissen en ransomware gaan mee | [Wunder e.a. (2025)](https://doi.org/10.1145/3706598.3714202), §5.6, blz. 24 |
+| Een back-up werkt, want hij is gemaakt | "We hebben een back-up" | Bij slide 14 vragen waarom stap D terugzetten is | Pas een herstelproef laat zien of het werkt | [Wunder e.a. (2025)](https://doi.org/10.1145/3706598.3714202), §6.5, blz. 28 |
 
 ## Materiaal
 

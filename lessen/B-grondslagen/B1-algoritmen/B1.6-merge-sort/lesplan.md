@@ -197,13 +197,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, op waarde gesplitst … %, vr
 | Merge sort | merge sort (sorteren door samenvoegen) | Splitsen tot losse getallen, dan steeds samenvoegen | De ruit van slide 10 | Selection sort |
 | Verdeel en heers | verdeel en heers | Een probleem in stukjes knippen die vanzelf opgelost zijn, en de stukjes weer samenzetten | Merge sort | Alles in één keer oplossen |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Splitsen verdeelt op waarde | Moment 2, C; 1 3 en 5 7 op het exit-ticket | Zeg bij slide 10, klik 1 dat je in het midden knipt | Slide 10, klik 1 | hypothese |
-| Je moet elk getal met elk getal vergelijken | Moment 1, C | Laat bij het kaartspel alleen bovenste kaarten pakken | De bovenste kaart is genoeg | hypothese |
-| De laatste kaart kost ook een vergelijking | Moment 1, B | Zeg bij slide 6, klik 8 dat er niets meer te vergelijken is | Slide 6, klik 8 | hypothese |
-| Na de eerste lus is de functie klaar | Rest-lussen vergeten in opdracht 2c | Laat opdracht 2a met rijen van ongelijke lengte doen | De test met een lege lijst in opdracht 3 | hypothese |
-| Merge sort is altijd sneller | Zegt dat bij de afsluiting | Haal het beste geval uit B1.5 op | Op 8 gesorteerde getallen: insertion sort 7, merge sort 12 | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

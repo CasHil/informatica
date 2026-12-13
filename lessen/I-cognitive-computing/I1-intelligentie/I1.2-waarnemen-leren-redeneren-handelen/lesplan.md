@@ -154,20 +154,14 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Misconcepties
 
+Voor deze les is geen onderzoek naar misconcepties gevonden.
+
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Signalen bruikbaar maken | waarnemen | Ruwe signalen omzetten in iets bruikbaars | `1850` wordt 18,5 graden | Besluiten of de ketel aangaat |
 | Beter worden door ervaring | leren | Kennis halen uit voorbeelden, zodat het gedrag verandert | Het gemiddelde van de aankomsttijden | Een vaste regel van een mens |
 | Een besluit afleiden | redeneren | Uit wat het systeem ziet en weet een besluit afleiden | Koud en bijna tijd: ketel aan | De ketel echt aanzetten |
 | Iets doen in de wereld | handelen | Het besluit uitvoeren; daarna neemt het systeem opnieuw waar | De ketel gaat aan | Het besluit "aan" |
-
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Leren is hetzelfde als beslissen | Moment 2, C | Zeg bij slide 7 dat leren verandert wat het systeem weet | Slide 7 opnieuw | hypothese |
-| Elke uitkomst is handelen | Moment 3, D | Zeg bij slide 10 dat handelen pas het uitvoeren is | Handelen is uitvoeren in de wereld | hypothese |
-| Elk systeem heeft alle vier de processen | Zoekt een proces dat er niet is | Noem ook systemen met twee of drie processen | Een lift neemt alleen waar en handelt | hypothese |
-| De lus herstelt fouten | Moment 4, A | Laat voorspellen wat de sensor daarna meet | Opdracht 4: de ketel blijft uit | hypothese |
-| Waarnemen is kijken | Moment 1, Nee | Laat op slide 6 ook een sensorgetal zien | Een sensor of microfoon levert ook een signaal | hypothese |
 
 ## Materiaal
 

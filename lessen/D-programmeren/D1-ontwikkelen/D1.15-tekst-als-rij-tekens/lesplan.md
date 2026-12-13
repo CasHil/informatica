@@ -222,14 +222,10 @@ Na de les: vraag 1 goed … %. Vraag 2: `ppeenn` … %, `pen` … %, `nn` … %,
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een spatie telt niet mee | Moment 1, A | Teken op slide 6 de spatie als eigen vakje | Schrijf de tekst in vakjes | hypothese |
-| Een tekst verander je zoals een lijst | Voorspelt baas op slide 9; `naam[i] = "_"` bij 3c | Laat slide 9 eerst voorspellen | Slide 9: de `TypeError` | hypothese |
-| Een variabele met tekst krijgt nooit een nieuwe waarde | Durft `beeld = beeld + teken` niet te schrijven | Zeg op slide 9 het verschil tussen nieuwe tekst en teken vervangen | Het vakje krijgt een nieuwe tekst | hypothese |
-| De lege tekst hoort in de lus | Alleen het laatste teken; moment 3, C | Noem de lege tekst de 0 van een totaal | Slide 10, klik 3: één keer, vóór de lus | hypothese |
-| Een methode verandert de tekst zelf | Moment 5, A; `zin.lower()` los bij 3b | Laat slide 12 rij 3 voorspellen | Bewaar de nieuwe tekst | hypothese |
-| `teken == a` vergelijkt met de letter a | `NameError` | Wijs op slide 8 de aanhalingstekens aan | Zonder aanhalingstekens is `a` een variabele | hypothese |
-| Het teken `"2"` is het getal 2 | `TypeError` of `2025` bij 4a | Vraag bij 4a naar het type van een teken | `int(teken)` maakt er een getal van | hypothese |
-| De computer weet meteen waar een letter staat | Voorspelt 3 bij galgje | Laat eerst voorspellen op slide 3 | **Toon hoe de computer zoekt** | hypothese |
+| De lege tekst hoort in de lus | Alleen het laatste teken; moment 3, C | Noem de lege tekst de 0 van een totaal | Slide 10, klik 3: één keer, vóór de lus | [McCauley e.a. (2008)](https://doi.org/10.1080/08993400802114581), uittreksel, ‘What types of bugs occur?’ |
+| Een methode verandert de tekst zelf, de uitkomst hoef je niet te bewaren | Moment 5, A; `zin.lower()` los bij 3b | Laat slide 12 rij 3 voorspellen | Bewaar de nieuwe tekst | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50; [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 38 |
+| `teken == a` vergelijkt met de letter a | `NameError` | Wijs op slide 8 de aanhalingstekens aan | Zonder aanhalingstekens is `a` een variabele | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.1, fout H (missing or extra quotation marks) |
+| Het teken `"2"` is het getal 2 | `TypeError` of `2025` bij 4a | Vraag bij 4a naar het type van een teken | `int(teken)` maakt er een getal van | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 160 |
 
 ## Materiaal
 

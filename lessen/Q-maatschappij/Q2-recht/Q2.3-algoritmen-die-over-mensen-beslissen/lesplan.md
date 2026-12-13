@@ -175,12 +175,7 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een mens erbij maakt het menselijk | Moment 1, A of C | Vraag bij slide 7: "Kan die mens afwijken?" | Lijn 2: de stempel van 3 seconden | Hypothese |
-| Het algoritme is verantwoordelijk | Moment 3, B | Zeg steeds "de gemeente zet het in" | "Kun je een algoritme aanspreken?" | Hypothese |
-| De leverancier is verantwoordelijk | Moment 3, A | Vraag bij slide 12: "Wie stuurt de brief?" | In het contract wel, tegenover de burger niet | Hypothese |
-| Uitleg is een score of formule | Moment 2, A | Bouw de brief op slide 10 klik voor klik op | Feiten, zwaarte en een weg terug, geen broncode | Hypothese |
-| Een systeem mag nooit beslissen | "Dat mag helemaal niet" | Noem artikel 22 als recht met voorwaarden | Sommige besluiten mogen, met waarborgen | Hypothese |
-| Dit gaat alleen over de overheid | "Een bedrijf mag alles" | Opdracht 1a en 1d gaan over een webwinkel en een bank | Artikel 22 geldt ook voor bedrijven | Hypothese |
+| Een mens erbij maakt het menselijk | Moment 1, A of C | Vraag bij slide 7: "Kan die mens afwijken?" | Lijn 2: de stempel van 3 seconden | [Green (2022)](https://doi.org/10.1016/j.clsr.2022.105681), §4.2.1 en het gedeelte over automation bias |
 
 ## Materiaal
 

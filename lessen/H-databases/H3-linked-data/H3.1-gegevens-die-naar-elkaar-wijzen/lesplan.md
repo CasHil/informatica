@@ -170,13 +170,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 | De eigen naam van een ding | adres (URI) | Een afgesproken naam die één ding aanwijst | `ex:utrecht` | De tekst "Utrecht" |
 | Tekst of getal zonder adres | waarde | Een eindpunt van een pijl dat geen ding is | `"Sam"` | `ex:rijnoord` |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Gelijke naam is gelijk ding | Tekent één Sam | Slide 5: de twee Sams, net als twee rijen met een eigen `leerling_id` |
-| Een waarde is ook een ding met een adres | Laat de aanhalingstekens weg, of zet ze om een adres | Rechthoek tegenover afgeronde knoop (slide 10) |
-| Een predicaat is geen ding | D bij controle 2 | Ook een predicaat heeft een adres, zoals een kolomnaam steeds terugkomt |
-| De pijl wijst naar het onderwerp | A bij controle 4 | Lees van links naar rechts: onderwerp, predicaat, object |
-| Bronnen hoeven niet hetzelfde adres te gebruiken | A of D bij controle 3 | Slide 10, klik 2: twee pijlen naar `ex:utrecht` |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Gelijke naam is gelijk ding | Tekent één Sam | Slide 5: de tekening met één Sam en vraag "Is de Sam van de school de trainer?" | Slide 5: de twee Sams, net als twee rijen met een eigen `leerling_id` | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 (Holland e.a., 1997) |
 
 ## Materiaal
 

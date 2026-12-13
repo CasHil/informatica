@@ -167,12 +167,10 @@ Doel 4 toets je bij moment 5 en in opdracht 6. Na de les: per vraag goed … %. 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| "Het is maar een rooster, niet gevoelig" | Cijfer 1 bij elke laag | Zet de cijfers per laag naast elkaar (slide 5) | Slide 5, klik 3: de gele regels staan in geen enkele laag | hypothese |
-| Een conclusie uit gegevens is een feit | Alles "zeker" bij opdracht 2 | Vraag bij elke conclusie "hoe zeker?" (slide 10) | Zien, dus, hoe zeker | hypothese |
-| "Geen naam, dus anoniem" | Moment 3, B | "Waar is Daan elke nacht?" (slide 13) | Opdracht 4: een paar plekken wijzen één nummer aan | hypothese; zie De Montjoye e.a. (2013) |
-| "Ik heb niets te verbergen" | Zegt dit bij de afsluiting | Vraag bij elke ontvanger wat die ermee kan (slide 11) | "Wie mag weten wanneer jouw huis leeg is?" | hypothese |
-| Alles op een computer is gestructureerd | Moment 5, A of D | Vraag bij slide 15 wat een computer met een foto kan tellen | Slide 15, klik 1: de feiten staan er, maar niet in kolommen | hypothese |
-| Alleen wat je typt is een gegeven | Noemt alleen formulieren | De vraag naar gegevens zonder typen (slide 2) | Opdracht 5 | hypothese |
+| "Het is maar een rooster, niet gevoelig" (metagegevens zijn onschuldig) | Cijfer 1 bij elke laag | Zet de cijfers per laag naast elkaar (slide 5) | Slide 5, klik 3: de gele regels staan in geen enkele laag | [Mayer, Mutchler en Mitchell (2016)](https://doi.org/10.1073/pnas.1508081113), samenvatting (metagegevens van telefoons zijn herleidbaar en laten gevoelige conclusies toe) |
+| "Geen naam, dus anoniem" | Moment 3, B | "Waar is Daan elke nacht?" (slide 13) | Opdracht 4: een paar plekken wijzen één nummer aan | [De Montjoye e.a. (2013)](https://doi.org/10.1038/srep01376), samenvatting (vier plaats-tijdpunten identificeren 95% van de mensen) |
+| "Ik heb niets te verbergen" | Zegt dit bij de afsluiting | Vraag bij elke ontvanger wat die ermee kan (slide 11) | "Wie mag weten wanneer jouw huis leeg is?" | [Solove (2007)](https://papers.ssrn.com/abstract=998565), deel I en III (juridisch essay dat het argument beschrijft en weerlegt, geen onderzoek bij leerlingen) |
+| Alleen wat je typt is een gegeven | Noemt alleen formulieren | De vraag naar gegevens zonder typen (slide 2) | Opdracht 5 | [Autoriteit Persoonsgegevens, Wat zijn persoonsgegevens?](https://www.autoriteitpersoonsgegevens.nl/themas/basis-avg/privacy-en-persoonsgegevens/wat-zijn-persoonsgegevens): ook wat iemand op internet doet of koopt en camerabeelden zijn persoonsgegevens |
 
 ## Materiaal
 

@@ -194,13 +194,8 @@ Slide 16: "Volgende les laten jullie een demo zien aan een andere groep."
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Werkt het gewone geval, dan werkt de eis | Moment 2, A | Slide 4: voorspellen welke test rood wordt | De test van Finn | Hypothese |
-| De test haalt zijn antwoord uit de code | Moment 2, B; `assert f(x) == f(x)` | "Waar komt het antwoord vandaan?" | Het antwoord komt uit het criterium | Hypothese |
-| Na een reparatie telt alleen de rode test | Moment 3, C | Slide 7, klik 1 | Slide 7, klik 2: het scherm brak mee | Hypothese |
-| Een rode test is een mislukking | "We zijn niet klaar" | Het afteken-punt: rood met een kaart is goed | Een eis zonder test is erger | Hypothese |
-| Een bug herstel je stilletjes | Herstellen zonder kaart | Slide 10 | Zonder kaart weet de groep niet wat er verandert | Hypothese |
-| Een bug is de schuld van de eigenaar | Moment 4, D | De kaart beschrijft gedrag | Gedrag, geen persoon | Hypothese |
-| Alleen het onderdeel met de fout verandert | Het scherm vergeten | Slide 7, klik 1 | Kijk na elke reparatie naar elk onderdeel | Hypothese |
+| Werkt het gewone geval, dan werkt de eis | Moment 2, A | Slide 4: voorspellen welke test rood wordt | De test van Finn | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. V-B, 'Happy path testing' |
+| Een test bedenk je vanuit de code in plaats van vanuit het criterium | Moment 2, B; `assert f(x) == f(x)` | "Waar komt het antwoord vandaan?" | Het antwoord komt uit het criterium | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. VII-A |
 
 ## Materiaal
 

@@ -185,14 +185,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "nee, alleen de volg
 | DNS | DNS | Het telefoonboek dat een naam omzet in een adres | school.example.nl wordt 192.0.2.40 | Het pakketje bezorgen |
 | Router | router | Leest het begin van het adres en zoekt in zijn tabel de volgende stap | R2 in het rollenspel | Sam of de server |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een naam kan direct op het pakketje | Schrijft in het rollenspel Aan: example.com | Laat ronde 1 eerst vastlopen | R1 kan niets met een naam | hypothese |
-| Een router kent de hele route | Slide 2, B; moment 4, C | Kijkers noteren wie de route kende | R2 weet niet wie Sam is | hypothese |
-| De laatste getallen bepalen de route | Kijkt bij R2 naar .9 of .80 | Elke router dezelfde drie zinnen (slide 13) | Slide 13, klik 3: het begin is geel | hypothese |
-| DNS stuurt het pakketje door | Zegt "DNS bezorgt het" | DNS en routers door verschillende leerlingen laten spelen | DNS geeft alleen een adres | hypothese |
-| Het internet is één vaste lijn | Vindt een andere weg vreemd | Laat voorspellen wat R1 doet (slide 15) | Slide 15 en opdracht 1d | hypothese |
-| Een groter adres is sneller | Moment 2, A | Zeg dat een adres zegt waar, niet hoe snel | Een adres is een plaats, geen snelheid | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

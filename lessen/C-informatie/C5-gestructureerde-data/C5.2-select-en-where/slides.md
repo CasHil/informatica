@@ -319,7 +319,7 @@ const stappen = [
 <TabelSpoor :tabel="cijfers" :toon="['cijfer_id', 'vak_id', 'cijfer']" :blokken="4" :stappen="stappen" />
 
 <!--
-BEGELEIDE INOEFENING, wij doen (0:29 tot 0:32). Werkblad opdracht 2a. De klas zegt, ik klik.
+BEGELEIDE INOEFENING, wij doen (0:29 tot 0:32). Werkblad opdracht 2. Eerst een minuut alleen: de voorspelvraag (Noor, Yara, Lotte en Fenna, 4 rijen) en de aanpasvraag (voornaam en woonplaats van 4H). Dan 2a: de klas zegt, ik klik.
 Klik 1: de klas antwoordt: "Welke tabel?" Klik 2: "Welke rijen? Welke voorwaarde?" Laat een leerling het vergelijkteken zeggen (<, niet <=: 5.5 is een voldoende). Klik 3: "Welke kolommen?" Het resultaat staat er.
 De klas zegt de drie vragen mee: tabel, rijen, kolommen. Een leerling schrijft de zoekopdracht uit het hoofd op het bord, voor klik 3.
 Vraag bij het resultaat: "Welk vak komt twee keer voor?" Vak 1 (Wiskunde): twee onvoldoendes.

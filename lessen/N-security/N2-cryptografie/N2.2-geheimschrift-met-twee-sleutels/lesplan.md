@@ -184,12 +184,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 3: begin de
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een sleutelpaar is twee gedeelde sleutels | Moment 2, antwoord B | Bij slide 4 klik 5 zeggen: een paar hoort bij één persoon | Slide 4, klik 5: een paar hoort bij één persoon, het slot is openbaar | Hypothese |
-| Het open slot moet geheim blijven | Moment 1, antwoord A | Bij slide 2 laten zeggen wie het slot mag zien | Slide 10: de lijst op naam mag iedereen zien; terugzoeken blijft veel werk | Hypothese |
-| Ingewikkeld is veilig | Moment 3, antwoord B | Bij slide 10 het aantal stappen noemen, niet "ingewikkeld" | Veilig is: het aantal stappen dat de aanvaller nodig heeft (slide 10, klik 3) | Hypothese |
-| Een sleutelpaar is altijd beter | "Dan gebruik je altijd twee sleutels" | Slide 12 vóór de keuzes: eerst de snelheid | Een sleutelpaar is traag; bij twee mensen die elkaar kennen volstaat één sleutel (slide 15) | Hypothese |
-| Een sleutelpaar maakt alles veilig | "Dan is het klaar" | Bij elke keuze de grens hardop zeggen (slide 14) | Hoe weet je dat het slot van die persoon is? (N2.3) | Hypothese |
-| Het aantal gedeelde sleutels is n × n | Moment 2, antwoord D | Slide 7: eerst zes mensen tellen | Niet met jezelf, en elk tweetal telt één keer | Hypothese |
+| Een sleutelpaar is twee gedeelde sleutels | Moment 2, antwoord B | Bij slide 4 klik 5 zeggen: een paar hoort bij één persoon | Slide 4, klik 5: een paar hoort bij één persoon, het slot is openbaar | [Garcia en Modesti (2024)](https://arxiv.org/abs/2411.17926), §2.3, blz. 8; [Whitten en Tygar (1999)](https://www.andrew.cmu.edu/course/18-330/2022s/reading/Why_Johnny_Cant_Encrypt.pdf), testresultaten, onderdeel 'Figuring out the correct key to encrypt with' |
 
 ## Materiaal
 

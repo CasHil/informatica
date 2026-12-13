@@ -119,7 +119,9 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 5 minuten: werkblad opdracht 1.** Een postcode heeft vier cijfers (het eerste is geen 0), een spatie die mag ontbreken, en twee hoofdletters.
 
-1. Jij doet het voor: "Het eerste cijfer is geen nul, dus één teken uit 1 tot en met 9: `[1-9]`." Klik 1.
+Laat de klas eerst een minuut alleen 1a en 1b maken. Goed: AB ja, ABC nee, ab nee; en `[A-Z][A-Z]?`, zodat ook A past. Daarna:
+
+1. Jij doet 1c voor: "Het eerste cijfer is geen nul, dus één teken uit 1 tot en met 9: `[1-9]`." Klik 1.
 2. Samen: iedereen schrijft het hele patroon op het wisbordje (moment 5). Help wie twijfelt met een vraag: "Wat weet je nu al?" Klik 2 en 3.
 3. Alleen: opdracht 3b, bij het zelfstandig werken. De leerling test het patroon in Python.
 
@@ -174,14 +176,7 @@ Noteer na de les per vraag het percentage goed. Let op `ab+` of `a*b*` bij vraag
 | Past bij | past bij | Het hele woord voldoet aan het patroon | `ab*` past bij abb | `ab*` bij ba |
 | Groep | groep | Wat tussen haakjes staat en als één geheel telt | `(ha)+` | `ha+` |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| `ha+` en `(ha)+` zijn hetzelfde | Zegt dat haa past bij `(ha)+` | Slide 4: "Waarom past haa niet?" | Slide 7, klik 4: het teken slaat op wat er direct voor staat | hypothese |
-| `[0-9]` is een getal | Schrijft `[0-9]` voor twee cijfers | Slide 9: "één teken uit de rij" | Gebruik `+` voor meer tekens | hypothese |
-| `a\|b+` is a of b, herhaald | Fout bij een leesvraag met `\|` en `+` | Slide 9: `(ja\|nee)!?` met haakjes | Zonder haakjes is het `a` of `b+`; herhalen kan met `(a\|b)+` | hypothese |
-| Het patroon zoekt een stukje in de tekst | A bij moment 3 | Slide 11: "het hele woord" | Slide 11, klik 2 (janee) | hypothese |
-| `*` en `+` zijn hetzelfde | `ab+` op het exit-ticket | Slide 7: vraag naar het minimum | Slide 13: bij `+` is q0 geen eindtoestand | hypothese |
-| Het lege woord past nooit | Slaat het lege woord over | Opdracht 2: `(ab)+` en het lege woord | `a*` past bij het lege woord: q0 is dan een eindtoestand | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

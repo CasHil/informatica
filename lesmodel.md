@@ -76,7 +76,7 @@ De elf koppen blijven staan. De regels uit de didactiekronde (december 2026) hor
 
 **Begrippen.** Per kernbegrip van de les (nieuw of lastig) een rij: `Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld`. Hoogstens vier rijen.
 
-**Misconcepties.** Kolommen: `Misconceptie | Herkennen | Voorkomen | Herstellen | Bron`. "Herkennen" is een controlevraag of antwoord uit de les. "Bron" is een verwijzing of het woord "hypothese" als er geen bron is. Dan moet het exit-ticket of een controlemoment het toetsen.
+**Misconcepties.** Kolommen: `Misconceptie | Herkennen | Voorkomen | Herstellen | Bron`. "Herkennen" is een controlevraag of antwoord uit de les. "Bron" is een link naar onderzoek dat de misconceptie beschrijft (auteur en jaar). Zonder bron geen rij; zie `briefs/misconcepties-bronnen.md`.
 
 **Evaluatie na de les** (naar keuze, voor een les die ik zelf geef). Vul in na de les:
 
@@ -240,7 +240,7 @@ Zo breng je een bestaande les op één lijn met dit model. Voorbeeld: [B1.3](les
 10. **[W] Werkblad.** Vervangen door de helderheidsronde hieronder: geen hulpkaart en geen labels op het werkblad. Zet de opdrachten per constructie van traceren via uitleggen naar schrijven als dat zonder herschrijven kan.
 11. **[L, A] Exit-ticket.** Zet bij elke vraag het doel. Voeg in het lesplan een regel toe waarin ik na de les het percentage per antwoord noteer ("Goed … %, fout … %") en wat ik dan aan het begin van de volgende les doe. Beloof niets over de inhoud van de volgende les dat daar niet staat. Zet in `antwoorden.md` de veelgemaakte foute antwoorden bij de vraag.
 12. **[A] RTTI.** Zet achter elke opdrachtletter en elke exit-ticketvraag in `antwoorden.md` een label: (R), (T1), (T2) of (I). Een vraag als "Wat snap je nog niet?" krijgt geen label.
-13. **[L] Misconcepties.** Maak van de tabel `Misconceptie | Herkennen | Voorkomen | Herstellen | Bron`. De oude kolom "Wat helpt" wordt Herstellen. Verzin Voorkomen en Bron niet: een bron is een echte verwijzing of "hypothese". Voeg boven de tabel een tabel `Begrippen` toe voor de twee of drie kernbegrippen, met één vaste term per begrip. Controleer dat de slides en het werkblad die term gebruiken.
+13. **[L] Misconcepties.** Maak van de tabel `Misconceptie | Herkennen | Voorkomen | Herstellen | Bron`. De oude kolom "Wat helpt" wordt Herstellen. Verzin Voorkomen en Bron niet: een bron is een echte, geopende verwijzing; zonder bron gaat de rij eruit. Voeg boven de tabel een tabel `Begrippen` toe voor de twee of drie kernbegrippen, met één vaste term per begrip. Controleer dat de slides en het werkblad die term gebruiken.
 14. **[L] Materiaal.** Noem bij een spel of hulpmiddel het doel dat het dient (bijvoorbeeld "doel 3"). Een Unplugged-regel zegt dat al in "Gebruik": hooguit het doelnummer erbij.
 15. **[L, S] Eerste les van een unit:** voeg een overzichtsslide toe (de voorstructurering: wat de unit oplevert en hoe de lessen samenhangen, hoogstens vier punten) direct na de opener, met een regel in het lesplan. **Niet toevoegen** tenzij Casper erom vraagt: `### Klassenmanagement`, `### Evaluatie na de les` en keuze-routes met sterren.
 16. **Mag niet veranderen:** de inhoud van de les, code, antwoorden en getallen, het aantal klikken en de `clicks:`-waarden, de indices van `<Keuze>`, de tijden (behalve nodig voor punt 6) en de totale duur van 50 minuten. De rij "Gemaakt door" blijft gelijk.

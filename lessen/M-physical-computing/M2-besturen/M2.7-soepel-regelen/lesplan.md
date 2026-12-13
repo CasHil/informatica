@@ -190,11 +190,7 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een proportionele regeling haalt het doel precies | "Op 20" bij slide 11 | Eerst laten voorspellen op slide 11 | Slide 13: op 20 vraagt de regelaar 0 | Hypothese |
-| Meer vermogen is altijd beter | A of C bij moment 4 | Moment 4 eerst laten voorspellen | Slide 16: KP 400 schiet door en lijkt op aan/uit | Hypothese |
-| Afwijking is een fout in het programma | Zoekt een bug als de kamer onder 20 blijft | Op slide 8 zeggen wat afwijking hier betekent | Doel min meting hardop laten zeggen | Hypothese |
-| Het vermogen kan boven 100 of onder 0 | D bij moment 2, rij e blijft negatief | Klik 6 en 7 van slide 8 herhalen | Op het bord begrenzen: een verwarming kan niet koelen | Hypothese |
-| Aan/uit en proportioneel zijn totaal verschillend | Zegt dat aan/uit "geen regelaar" is | Slide 7 en 16 naast elkaar | Aan/uit is een proportionele regelaar met een oneindig grote KP | Hypothese |
+| Een hogere instelling (meer vermogen) verwarmt sneller en dus beter | A of C bij moment 4 | Moment 4 eerst laten voorspellen | Slide 16: KP 400 schiet door en lijkt op aan/uit | [Kempton (1986)](https://doi.org/10.1016/S0364-0213(86)80009-X), p. 81 (the valve theory; interview met Bill) |
 
 ## Materiaal
 

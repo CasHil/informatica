@@ -176,12 +176,7 @@ Na de les: vraag 1 goed … %, vraag 2 met getallen … %, vraag 3 goed … %. W
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Steeds de kortste kant geeft de kortste route | Kiest op slide 3 steeds de kleinste kant | Eerst zelf laten zoeken | Slide 4: 14 tegen 11; opdracht 2c: 27 tegen 12 | hypothese |
-| De dichtstbijzijnde is het dichtst bij de knoop die net vast kwam | Zet de buur met de kleinste kant vast | Zeg op slide 6 het verschil met slide 4 | De kleinste afstand in de tabel, niet het kleinste gewicht | hypothese |
-| Een opgeschreven afstand is definitief | Verbetert D niet bij klik 5 | Zeg bij klik 1 dat een afstand nog kan verbeteren | Pas als hij vastligt, is hij definitief | hypothese |
-| De route lees je van voor naar achter | Begint bij A en volgt via | Lees bij klik 11 hardop van achter naar voren | Via wijst terug: begin bij F | hypothese |
-| Een graaf is een plattegrond | "Het moet op schaal" | Gewichten als getal bij de kant (slide 8) | Een graaf zegt alleen wat verbonden is en wat het kost | hypothese |
-| Dijkstra werkt altijd | Zegt dit bij opdracht 3 | Zeg op slide 13 dat gewichten 0 of meer zijn | Met een negatief gewicht kan een omweg korter zijn | hypothese |
+| Steeds de kortste kant geeft de kortste route | Kiest op slide 3 steeds de kleinste kant | Eerst zelf laten zoeken | Slide 4: 14 tegen 11; opdracht 2c: 27 tegen 12 | [Ginat (2003)](https://www.tau.ac.il/~csedu/greedy_trap.pdf), §1 |
 
 ## Materiaal
 

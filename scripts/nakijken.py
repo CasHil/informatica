@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # "Let op bij het nakijken:" (marking work) and a quoted "nakijken:" are not notes; same rule as site.mjs.
 # In Q4.2 students learn to write "nakijken:" themselves: its notes are the exercise, not claims.
 OEFENING = {"Q4.2"}
-NOTE = re.compile(r"(?<!het )(?<![\"'“‘])\bnakijken:")
+NOTE = re.compile(r"(?<!het )(?<!kan )(?<![\"'“‘])\bnakijken:")
 
 
 def notes(domein=None):

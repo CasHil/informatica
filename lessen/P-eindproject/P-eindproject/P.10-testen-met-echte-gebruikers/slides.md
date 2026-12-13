@@ -95,7 +95,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). De doelen komen bewust na de ontdekking.
+DOELEN (0:11 tot 0:12). De doelen komen pas na de ontdekking.
 Doel 1: taken geven, hardop laten denken, zwijgen en noteren wat je ziet. Doel 2: drie delen, vuistregel en ernst. Doel 3: ordenen op ernst, kiezen binnen de tijd, de rest opschrijven als bekend gebrek.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Waarom dit ertoe doet: jullie product is bijna af. Wie nu pas ontdekt wat een echte gebruiker doet, kan nog iets verbeteren. Na P.11 is het te laat.

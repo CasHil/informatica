@@ -187,12 +187,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %, vraag 4 g
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De tester moet het snappen, dus help je | Moment 1, A of C | Laat op slide 6 eerst voorspellen | Een tester die vastloopt, levert gegevens op | Hypothese |
-| Je eigen tikken zijn de maat | Het tweetal test zichzelf | Slide 3: voorspellen voor een nieuwe tester | De maker kent de weg, een tester niet | Hypothese |
-| Een verwachting is een mening | "Het wordt beter" | Het voorbeeld met een getal op het werkblad | Slide 8, klik 2: een getal kan de test tegenspreken | Hypothese |
-| Twee wijzigingen tegelijk is sneller | Moment 2, A of C | Slide 8: eerst voorspellen | Eén wijziging, dan weet je welke hielp | Hypothese |
-| Een verwachting die niet klopt, is mislukt | De leerling past hem achteraf aan | Slide 8, klik 3: jouw verwachting klopte ook niet | De uitslag laat het volgende probleem zien | Hypothese |
-| Eén tester bewijst dat het werkt | "De tester kon het, dus het is goed" | Zeg op slide 6: een eerste signaal | Eén tester is geen bewijs | Hypothese |
+| Eén tester bewijst dat het werkt | "De tester kon het, dus het is goed" | Zeg op slide 6: een eerste signaal | Eén tester is geen bewijs | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, blz. 102; [Fischbein en Schnarch (1997)](http://www.jstor.org/stable/749665), blz. 102 |
 
 ## Materiaal
 

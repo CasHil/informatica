@@ -219,13 +219,8 @@ Na de les: vraag 1 20 … %, 22 … %, 3 … %. Vraag 2 goed … %. Vraag 3 `ran
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De lusvariabele is de index | B bij moment 1; schrijft `cijfers[cijfer]` | Vraag bij slide 7: "Een element of een index?" | Slide 7: `cijfer` krijgt het element | hypothese |
-| De lusvariabele veranderen verandert de lijst | Voorspelt `[8, 5]` op slide 13 | Laat slide 13 eerst voorspellen | Slide 13, klik 3: het losse vakje wordt 8, de lijst blijft 7 | hypothese |
-| De startwaarde hoort in de lus | Uitkomst 0 of 1; D bij moment 2 | Noem bij het kaartspel wanneer je de 0 opschrijft | "Wanneer schreef je de 0 op? Voor de eerste kaart, één keer" | hypothese |
-| Tellen en optellen zijn hetzelfde | C bij moment 2 | Stel bij slide 9 steeds de vraag "Telt dit element mee?" | Zet "hoeveel?" en "hoeveel samen?" naast elkaar op het bord | hypothese |
-| Het grootste zoeken begint altijd bij 0 | Opdracht 2d: vindt 0 bij negatieve getallen | Begin bij slide 11 met het eerste element | Slide 11, klik 2 | hypothese |
-| De print hoort in de lus | Elke ronde een regel uitvoer bij opdracht 3 | Zeg bij slide 9 dat de print buiten de lus staat | "Hoe vaak wil je het antwoord zien?" | hypothese |
-| `range(len(lijst))` levert de elementen | C bij moment 4 | Laat bij slide 14 voorspellen wat `range(2)` levert | Slide 14, klik 1 en 2: range levert indexen | hypothese |
+| De lusvariabele is de index | B bij moment 1; schrijft `cijfers[cijfer]` | Vraag bij slide 7: "Een element of een index?" | Slide 7: `cijfer` krijgt het element | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 153 |
+| De print hoort in de lus | Elke ronde een regel uitvoer bij opdracht 3 | Zeg bij slide 9 dat de print buiten de lus staat | "Hoe vaak wil je het antwoord zien?" | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 8, 'Unnecessary output statement within the loop' |
 
 ## Materiaal
 

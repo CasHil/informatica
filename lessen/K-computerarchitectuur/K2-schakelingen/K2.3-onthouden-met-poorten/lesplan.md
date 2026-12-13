@@ -171,11 +171,7 @@ Na de les: vraag 1: 1 … %, 0 … %. Vraag 2: goed … %, "er zit een geheugen 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| S = 0 en R = 0 zet Q uit | Moment 2, A; moment 4, 1 0 0 0 | Laat op slide 4 eerst voorspellen | Slide 4, klik 3: dezelfde invoer, andere Q | hypothese |
-| Er zit "iets" in dat onthoudt | Moment 5, A | Wijs op slide 7 de lus aan | Elke poort gebruikt de uitvoer van de andere | hypothese |
-| Een schakeling kijkt alleen naar de invoer van nu | Zegt ja op slide 3 | Stel de vraag van slide 3 vóór de flipflop | De uitvoer hangt ook af van de oude Q | hypothese |
-| Een geheugen is één groot onderdeel | Moment 5, A | Eerst één bit, dan pas een byte | Slide 13: een byte is acht cellen | hypothese |
-| Het werkgeheugen bestaat uit deze flipflops | Zegt dit bij opdracht 7 | Noem registers en cache als voorbeeld | Het werkgeheugen gebruikt een andere techniek | hypothese |
+| Een schakeling kijkt alleen naar de invoer van nu (een uitvoer is nooit zelf een invoer) | Zegt ja op slide 3 | Stel de vraag van slide 3 vóór de flipflop | De uitvoer hangt ook af van de oude Q | [Longino (2006)](https://zilles.web.engr.illinois.edu/papers/digital_concepts.msthesis.pdf), §4.2.6 (Latch identification) |
 
 ## Materiaal
 

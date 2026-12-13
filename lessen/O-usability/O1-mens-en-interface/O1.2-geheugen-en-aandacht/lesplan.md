@@ -165,11 +165,8 @@ Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft mind
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Je onthoudt letters, geen brokken | Moment 2, A | Rij 1 en rij 2 naast elkaar (slide 3) | Even lang, andere brokken | hypothese |
-| Zeven is de grens | "Zeven plus of min twee" | Noem op slide 6 allebei de getallen | Opdracht 5: zeven telt met herhalen | hypothese |
-| Een goede gebruiker onthoudt het gewoon | "Dan moet hij beter opletten" | Slide 14, klik 5 | Het ontwerp kan het onthouden overnemen | hypothese |
-| Aandacht is hetzelfde als het oog | Moment 4, B of C | Koppel op slide 12 aan O1.1 | Het oog bepaalt wat je ziet, aandacht wat je verwerkt | hypothese |
-| Meer uitleg op het scherm helpt altijd | Moment 5 | Vraag: "Wat moet de gebruiker vasthouden?" | Meer tekst is meer om vast te houden | hypothese |
+| Wat onverwacht in beeld komt, merk je altijd op | Moment 4, B of C | Koppel op slide 12 aan O1.1 | Het oog bepaalt wat je ziet, aandacht wat je verwerkt | [Simons en Chabris (2011)](https://doi.org/10.1371/journal.pone.0022757), samenvatting |
+| Meer uitleg op het scherm helpt altijd | Moment 5 | Vraag: "Wat moet de gebruiker vasthouden?" | Meer tekst is meer om vast te houden | [Fenesi en Kim (2014)](https://doi.org/10.3389/fpsyg.2014.00710), samenvatting |
 
 ## Materiaal
 

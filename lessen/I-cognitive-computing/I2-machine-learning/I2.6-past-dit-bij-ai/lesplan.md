@@ -174,12 +174,7 @@ Na de les: vraag 1, alle drie … %. Vraag 2: "een andere kolom verraadt de groe
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| AI is altijd beter dan regels | Moment 1, B of C | Stel eerst de vraag "Kun je de regel opschrijven?" | Slide 4, probleem 1 en 4: een regel is exact en uit te leggen | hypothese |
-| Een computer is neutraal | "Het is een machine, dus eerlijk" | Laat bij slide 9 eerst voorspellen | Slide 9: het model leert de besluiten van mensen | hypothese |
-| Het vooroordeel zit in het model zelf | "Het model is racistisch" | Zeg "het model telt wat in de data staat" | De data laten het verleden zien | hypothese |
-| Een kolom weghalen lost het op | Moment 3, A | Laat in opdracht 2 per wijk én per club tellen | Opdracht 2c: club geeft hetzelfde beeld | hypothese |
-| 95% goed is goed genoeg | Moment 4, A | Vraag bij elk percentage wie de rest is | "Wie zijn de andere 5%?" | hypothese |
-| Een mens die meekijkt, lost alles op | "Er kijkt toch iemand naar" | Zeg wat die mens moet kunnen | Alleen als die mens kan nakijken, herstellen en tijd heeft | hypothese |
+| Een kolom weghalen lost het op | Moment 3, A | Laat in opdracht 2 per wijk én per club tellen | Opdracht 2c: club geeft hetzelfde beeld | [Kleanthous e.a. (2021)](https://doi.org/10.1016/j.patter.2021.100380), resultaten, 'Consideration of fairness' |
 
 ## Materiaal
 

@@ -361,10 +361,10 @@ Wat staat er op het scherm? Schrijf het op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Ik doe 1a op het bord: "Een boek heeft een titel. Die komt van buiten, dus self.titel = titel. Een nieuw boek is niet uitgeleend: self.uitgeleend = False." We doen 1b in tweetallen: de methode uitlenen. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Als het boek al is uitgeleend: return False. Anders: uitgeleend wordt True en return True. Jij doet 1c: alleen voorspellen.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:34 tot 0:39). Werkblad opdracht 1. Eerst doen de leerlingen 1a en 1b alleen, in een minuut: voorspellen wat noor.opnemen(10) en het saldo geven (True en 15) en één getal aanpassen zodat de opname mislukt (een bedrag boven 25: False en 25). Dan doe ik 1c op het bord: "Een boek heeft een titel. Die komt van buiten, dus self.titel = titel. Een nieuw boek is niet uitgeleend: self.uitgeleend = False." We doen 1d in tweetallen: de methode uitlenen. Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?" Als het boek al is uitgeleend: return False. Anders: uitgeleend wordt True en return True. Jij doet 1e: alleen voorspellen.
 Na het voorspellen op het wisbordje klik ik: True False. De eerste keer lukt het, de tweede keer niet: het boek onthoudt zijn eigen toestand.
 Wie False False schrijft, ziet niet dat uitgeleend na de eerste keer True is. Wie True True schrijft, ziet de if niet. Wie "True" schrijft, leest alleen de eerste aanroep.
-Heeft minder dan 80% het goed, maak dan 1b samen af op het bord en kort het zelfstandig werken in.
+Heeft minder dan 80% het goed, maak dan 1d samen af op het bord en kort het zelfstandig werken in.
 -->
 
 ---

@@ -216,12 +216,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een algoritme is iets geheims van een computer | "Een recept is geen algoritme" | Begin met het wisselgeld op papier | De computer voert het alleen sneller uit | hypothese |
-| Een plan dat bij mijn voorbeeld werkt, is goed | Moment 4, D | Voer het plan uit met een tweede bedrag (slide 5) | "Welke invoer breekt het?" | hypothese |
-| Herhalen stopt vanzelf | Moment 1, A of B | Zeg dat de kassa nooit iets invult | Wijs stap 2 van het wisselgeld aan | hypothese |
-| Een algoritme en een programma zijn hetzelfde | "Het algoritme is de Python-code" | Eerst de eisen (slide 8), dan pas code | Slide 14 en 15: één algoritme, vier schrijfwijzen | hypothese |
-| Pseudocode kun je uitvoeren | "Typ de pseudocode maar in" | Zeg dat pseudocode voor mensen is | Zet slide 14 en 15 naast elkaar | hypothese |
-| Na een munt die past, ga je naar de volgende munt | 100, 50, 20, 10 bij 190 | Zeg bij klik 7 dat je de munt vasthoudt | Slide 10, klik 7 | hypothese |
+| Een plan dat bij mijn voorbeeld werkt, is goed | Moment 4, D | Voer het plan uit met een tweede bedrag (slide 5) | "Welke invoer breekt het?" | [Ginat (2003)](https://www.tau.ac.il/~csedu/greedy_trap.pdf), §1 |
+| Herhalen stopt vanzelf op het goede moment, ook zonder voorwaarde | Moment 1, A of B | Zeg dat de kassa nooit iets invult | Wijs stap 2 van het wisselgeld aan | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(a)(i) |
 
 ## Materiaal
 

@@ -166,15 +166,9 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 | Scenario | Een kort verhaal over wat de persona wil doen, op één moment | Lars fietst naar huis en wil zijn trainer laten weten dat hij niet komt | "Lars kan inloggen, zoeken en melden" |
 | Ontwerpbesluit | Een keuze met een "want" dat naar de persona wijst | Grote letters, want Bep legt haar bril vaak weg | Blauw, want ik vind blauw mooi |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Een persona is een doelgroep | Controle 1, antwoord A | Slide 9: één mens met een naam | Eén persoon met een doel en een frustratie |
-| Ik ontwerp wat ik zelf mooi vind | Controle 1 D, controle 3 B | Slide 4 en 5: eerst zelf kiezen, dan per persoon | Scherm D past bij niemand |
-| Een scenario is een lijst functies | Controle 2, antwoord A | Slide 11: de drie regels | "Wat gebeurt er, in welke volgorde?" |
-| Een persona is een gemiddelde gebruiker | Controle 4, antwoord C | Slide 16: eerst een echte gebruiker vragen | Een gemiddelde persoon bestaat niet |
-| Een persona zegt hoe een hele groep is | "Alle ouderen zien slecht" | Opdracht 2: antwoorden in eigen woorden | Eén persona zegt niets over een hele groep |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een persona zegt hoe een hele groep is | "Alle ouderen zien slecht" | Opdracht 2: antwoorden in eigen woorden | Eén persona zegt niets over een hele groep | [Turner en Turner (2011)](https://doi.org/10.1016/j.destud.2010.06.002), blz. 35; [Chapman en Milham (2006)](https://quantuxbook.com/papers/Chapman-Milham-Personas-HFES2006-0139-0330.pdf), blz. 2 |
 
 ## Materiaal
 

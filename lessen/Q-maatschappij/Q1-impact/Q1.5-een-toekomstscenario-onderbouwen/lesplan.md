@@ -164,12 +164,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (gemiddeld
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De gegevens van vroeger bepalen de toekomst | Eén lijn zonder aanname | Laat eerst zelf een lijn tekenen (slide 3) | Slide 4: drie lijnen door dezelfde punten | Hypothese |
-| Een scenario is een voorspelling | "Welk scenario klopt?" | Slide 7: "Een scenario is geen voorspelling" | Een scenario kan kloppen; je kijkt later welk het wordt | Hypothese |
-| Elke onzekerheid is bruikbaar | Moment 1, B of D | Vraag bij slide 7 eerst: "Wat weet ik al min of meer?" | Onzeker én veel invloed, anders geen scenario | Hypothese |
-| Een uitgebreid verhaal is aannemelijker | "Dit klinkt logisch" bij een lange keten | Laat op slide 9 eerst raden, dan klikken | De balk wordt bij elke schakel korter | Hypothese |
-| Kansen van schakels tel je op of middel je | Moment 4, A of D | Reken bij slide 9 het product hardop uit | Vermenigvuldigen: elke schakel moet gebeuren | Hypothese |
-| Het signaal telt alleen als het klopt | "Ik had gelijk of niet" | Zeg bij slide 11 waarvoor een signaal dient | Het signaal laat zien welk scenario het wordt | Hypothese |
+| Een uitgebreid verhaal is aannemelijker | "Dit klinkt logisch" bij een lange keten | Laat op slide 9 eerst raden, dan klikken | De balk wordt bij elke schakel korter | [Tversky en Kahneman (1983)](https://doi.org/10.1037/0033-295X.90.4.293), "Forecasts and Scenarios", pp. 307–308 |
 
 ## Materiaal
 

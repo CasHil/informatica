@@ -218,12 +218,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (zonder de factor … %), vraa
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een opmerking is een taak | Moment 1, A of C; "Dewi vroeg 15 wat" in opdracht 1 | Slide 7: een opmerking is nog geen taak | Slide 8: werkwoord en klaar-als | Hypothese |
-| Mijn schatting klopt | Moment 2, D; exit-ticket vraag 2 zonder 1,5 | Slide 3 en 4 eerst zonder de factor | Slide 10; in P.9 vergelijken ze | Hypothese |
-| Alles moet erin | Zeven taken voor 60 minuten; geen lijst van wat afvalt | Slide 4: zelf zien dat het niet past | Slide 5: een plan zegt ook wat niet gebeurt | Hypothese |
-| Wat afvalt is mislukt | Opdracht 4 blijft leeg | Slide 5: laten is een keuze | De lijst met reden komt in de README van P.9 | Hypothese |
-| Klaar is klaar als het werkt | Moment 3, A; afvinken zonder tests | Slide 12: waarom deze volgorde | D1.24: iets nieuws kan iets ouds breken | Hypothese |
-| Reserve is verspilling | Een plan dat de 60 minuten helemaal vult | Slide 10, klik 2 | "Wat doe je als één taak tegenvalt?" | Hypothese |
+| Mijn schatting klopt (studenten onderschatten hoe lang een taak duurt) | Moment 2, D; exit-ticket vraag 2 zonder 1,5 | Slide 3 en 4 eerst zonder de factor | Slide 10; in P.9 vergelijken ze | [Yu e.a. (2026)](https://arxiv.org/abs/2611.05143), par. 2.1 |
 
 ## Materiaal
 

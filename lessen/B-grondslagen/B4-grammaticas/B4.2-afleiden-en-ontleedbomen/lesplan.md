@@ -176,14 +176,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op overgeslagen 
 | Ontleedboom | ontleedboom | Een boom met een knoop per symbool; de bladeren geven het woord | De boom van 2+3*4 op slide 5 | Een rij tussenstanden |
 | Ontleden | ontleden | Van een woord een boom maken, of ontdekken dat dat niet kan | `2 + * 3`: geen boom | Een woord afleiden |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een ontleedboom is hetzelfde als de afleiding | Tekent de tussenstanden onder elkaar | Slide 10: afleiding en boom naast elkaar | Eén knoop per symbool, niet één rij per stap | hypothese |
-| De volgorde van de bladeren maakt niet uit | Zet terminals door elkaar | Slide 5: lees de bladeren van links naar rechts | De bladeren van links naar rechts geven het woord | hypothese |
-| Je rekent altijd van links naar rechts | Moment 2, A; 18 bij moment 4 | Slide 3: eerst voorspellen | Wat het diepst hangt, reken je eerst uit | hypothese |
-| Een woord zonder boom is "bijna goed" | Zegt dat 2+*3 bijna een woord is | Slide 12: geen boom, geen woord | Python geeft dan een SyntaxError | hypothese |
-| Een andere volgorde van afleiden geeft een andere boom | "Mag ik ook rechts beginnen?" | Zeg op slide 8 dat je links begint zodat ze kunnen volgen | Het mag; de boom blijft dezelfde, behalve bij een dubbelzinnige grammatica | hypothese |
-| Eén cijfer is geen woord | Moment 3, B | Slide 9: SOM mag een TERM zijn | SOM → TERM → CIJFER → 5 | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -20,7 +20,7 @@ Woorden in deze les: **overerving**, **bovenklasse** (de klasse waar je van erft
 
 Aan het eind van de les kan de leerling:
 
-1. een subklasse **schrijven** die van een bovenklasse erft en een methode overschrijft (toepassen). Je laat het zien door in opdracht 1 de kop en de regel in `storten` van een Bonusrekening in te vullen.
+1. een subklasse **schrijven** die van een bovenklasse erft en een methode overschrijft (toepassen). Je laat het zien door in opdracht 1 de kop en de regel in `storten` van een Bonusrekening in te vullen (1c en 1d).
 2. bij een aanroep **voorspellen** welke methode Python uitvoert (toepassen). Je laat het zien door de klasse te noemen waar Python de methode vindt.
 3. **uitleggen** wat polymorfie is (begrijpen). Je laat het zien in één zin, en door te zeggen waarom een lus niet verandert bij een nieuwe soort.
 
@@ -36,7 +36,7 @@ De doelen komen op slide 6, na de ontdekking: de klas ziet eerst zelf dat bijna 
 | 0:13 | Voordoen: erven | 7 en 8 | Speelt de computer bij een lege subklasse, wisbordvraag | Zegt waar Python zoekt |
 | 0:20 | Voordoen: overschrijven | 9 en 10 | Speelt de computer bij een eigen `opnemen`, wisbordvraag | Voorspelt welke `opnemen` het wordt |
 | 0:26 | Uitleg: polymorfie | 11 en 12 | Loopt de lus over drie soorten na, wisbordvraag | Voorspelt de uitvoer |
-| 0:32 | Begeleide inoefening | 13 | Werkblad 1a voor, 1b samen, 1c alleen | Werkblad opdracht 1 |
+| 0:32 | Begeleide inoefening | 13 | Werkblad 1a en 1b alleen, 1c voor, 1d samen, 1e alleen | Werkblad opdracht 1 |
 | 0:38 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route, op papier |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -114,7 +114,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Betaalrekening heeft geen eigen `storten`. Wat doet `noor.storten(10)`? | B (`storten` van Rekening) | 2 | Slide 7, klik 1 en 2; teken de zoekweg samen op het bord |
 | 2 | 10 | Daan heeft een Spaarrekening met saldo 200. Wat geeft `daan.opnemen(80)`? | D (False, Spaarrekening beslist) | 2 | Slide 9, klik 1 en 2, met "Welke klasse zoekt Python eerst?" |
 | 3 | 12 | Er komt een Jeugdrekening bij. Moet de lus veranderen? | A (nee) | 3 | Slide 11 nog eens; zet de lus naast een versie met `if` per soort |
-| 4 | 13 | Werkblad 1c: het saldo na de storting van 30 op een Bonusrekening met 100 | 133 | 1 en 2 | Maak 1b samen af en kort het zelfstandig werken in |
+| 4 | 13 | Werkblad 1e: het saldo na de storting van 30 op een Bonusrekening met 100 | 133 | 1 en 2 | Maak 1d samen af en kort het zelfstandig werken in |
 
 Wat een fout antwoord betekent:
 
@@ -125,9 +125,10 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 6 minuten: werkblad opdracht 1.** De Bonusrekening.
 
-- 1a doe jij op het bord: "Een Bonusrekening is een Rekening, dus `class Bonusrekening(Rekening):`. Alleen `storten` is anders, dus alleen die schrijf ik."
-- 1b in tweetallen: `self.saldo = self.saldo + bedrag + bedrag // 10`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
-- 1c alleen, op het wisbordje; daarna klik je: 133. Dat is moment 4.
+- 1a en 1b alleen, 1 minuut, op het wisbordje: voorspel wat de Betaalrekening van Noor bij `opnemen(150)` print en pas één getal aan zodat de opname lukt. Goed: `False` en 20; de grens -100 verlaag je naar -130 of lager, dan `True` en -130.
+- 1c doe jij op het bord: "Een Bonusrekening is een Rekening, dus `class Bonusrekening(Rekening):`. Alleen `storten` is anders, dus alleen die schrijf ik."
+- 1d in tweetallen: `self.saldo = self.saldo + bedrag + bedrag // 10`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
+- 1e alleen, op het wisbordje; daarna klik je: 133. Dat is moment 4.
 
 ## Zelfstandig werken
 
@@ -175,14 +176,8 @@ Is minder dan 80% goed bij vraag 2, begin J1.7 dan met de tekening van een boven
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een methode moet in de subklasse zelf staan | Moment 1, A | Laat eerst de lege subklasse zien (slide 7) | Slide 7: Python zoekt omhoog | Hypothese |
-| De bovenklasse wint altijd | Moment 2, A | Vraag steeds "Welke klasse zoekt Python eerst?" | Slide 9: de zoekweg begint bij de klasse van het object | Hypothese |
-| Overschrijven verandert de bovenklasse zelf | "Rekening is nu anders" bij slide 9 | Laat `sam.opnemen` eerst voorspellen | Slide 9, klik 2: Sam gebruikt de gewone methode | Hypothese |
-| Een typfout in de methodenaam geeft een foutmelding | Verwacht een fout bij opdracht 3b | Zeg dat een nieuwe naam een nieuwe methode is | Opdracht 3b: Python vindt `opnemen` in de bovenklasse | Hypothese |
-| Zusterklassen erven van elkaar | Moment 1, C | Teken alle klassen in één schema | Slide 7: beide hangen aan Rekening | Hypothese |
-| Polymorfie betekent veel verschillende methodenamen | "Veel soorten, veel namen" | De lus met één regel (slide 11) | Slide 11: juist dezelfde naam in alle soorten | Hypothese |
-| Overerving is altijd beter dan een `if` | Zegt dit bij de afsluiting | Laat opdracht 6 maken | Bij weinig soorten die niet veranderen kan een `if` korter zijn (J2.1) | Hypothese |
-| De `__init__` van de bovenklasse draait ook | Opdracht 3c is een raadsel | Laat 3c eerst voorspellen | Opdracht 5: roep de bovenklasse aan met `super()` | Hypothese |
+| Een methode moet in de subklasse zelf staan | Moment 1, A | Laat eerst de lege subklasse zien (slide 7) | Slide 7: Python zoekt omhoog | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 146 (Détienne, 1997) |
+| Methoden in verschillende klassen moeten een andere naam hebben | "Veel soorten, veel namen" | De lus met één regel (slide 11) | Slide 11: juist dezelfde naam in alle soorten | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 125 (Fleury, 2000; Ragonis en Ben-Ari, 2005) |
 
 ## Materiaal
 

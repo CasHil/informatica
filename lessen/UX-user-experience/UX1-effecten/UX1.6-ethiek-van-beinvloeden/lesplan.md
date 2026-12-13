@@ -179,16 +179,7 @@ Deze les is alleen voor vwo; havo slaat hem over. Voor eindterm P1 is UX1.2 tot 
 | Manipuleren | Beïnvloeden dat werkt omdat je het niet merkt, of dat tegen je doel ingaat | Opzeggen alleen in de winkel | Een herinnering die je zelf instelde |
 | Herontwerp | Hetzelfde doel van de maker, op een manier waarbij de toetsen slagen | Fitrun met een melding op dag 6 | De pop-up weghalen |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Beïnvloeden is altijd fout | "Een herinnering is ook manipuleren" | Slide 5: ook eerlijk ontwerp beïnvloedt | Slide 4, ontwerp 1 en 4 werken ook hardop |
-| Een goed doel pleit de methode vrij | Controle 3, A of C | Slide 13: het doel is niet fout, de methode wel | "Zou je dit hardop durven zeggen?" |
-| Zichtbaar is eerlijk | Controle 2, A | Slide 9: eerst toets 1, dan toets 2 | De autoplay is zichtbaar en dient toch de maker |
-| De toetsen tellen is een rekensom | "Eén toets, dus oké" | Slide 11: een hulpmiddel, geen natuurwet | Opdracht 5: wegen met lenzen |
-| Eerlijk ontwerpen is minder doen | Herontwerp: "haal het weg" | Slide 13, klik 5: het doel blijft | Controle 4: het doel van de maker blijft staan |
-| De ontwerper beslist wat goed is voor de gebruiker | Controle 5, D | Slide 15: vraag eerst meningen | "Wie heeft dat besloten?" |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

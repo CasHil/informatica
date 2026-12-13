@@ -173,11 +173,8 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een aanvaller is een genie met een capuchon | "Dat kan alleen een hacker" | Gewone personen aan plekken koppelen (slide 6) | Slide 6: een buurtbewoner die gratis wil stallen is ook een aanvaller | Hypothese |
-| Kwetsbaarheid en bedreiging zijn hetzelfde | C bij moment 4 | Elk woord op een eigen slide (14 en 15) | De deur zonder slot is er ook als er geen inbreker is | Hypothese |
-| Beveiligen is alleen techniek | Noemt alleen apparaten en code bij moment 5 | De mensen laten meetellen op de kaart (slide 5) | Slide 5: plek 1 en 9 zijn mensen | Hypothese |
-| Ik ben te onbelangrijk om aangevallen te worden | "Wie wil nou mijn gegevens?" | Het doel van de aanvaller laten bepalen waar hij kijkt (slide 6) | Een aanvaller zoekt het makkelijkste systeem, niet het belangrijkste | Hypothese |
-| Een plek op het oppervlak is een fout | "Dan maken we de app maar niet" | Op slide 8 zeggen dat een plek een deur is | Een plek is een deur; de vraag is of er een slot op zit | Hypothese |
+| Een aanvaller is een technisch genie | "Dat kan alleen een hacker" | Gewone personen aan plekken koppelen (slide 6) | Slide 6: een buurtbewoner die gratis wil stallen is ook een aanvaller | [Wash (2010)](http://www.rickwash.com/papers/rwash-homesec-soups10-final.pdf), §2.2.1 |
+| Ik ben te onbelangrijk om aangevallen te worden | "Wie wil nou mijn gegevens?" | Het doel van de aanvaller laten bepalen waar hij kijkt (slide 6) | Een aanvaller zoekt het makkelijkste systeem, niet het belangrijkste | [Wash (2010)](http://www.rickwash.com/papers/rwash-homesec-soups10-final.pdf), §2.2.3 |
 
 ## Materiaal
 

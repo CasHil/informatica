@@ -156,16 +156,11 @@ Noteer na de les per vraag het percentage goed. Is bij een vraag minder dan 80% 
 | Slotje (TLS) | Belooft drie dingen: versleuteld, niet veranderd, de naam klopt | `https://` met een certificaat op de naam van de bank | Een bewijs dat de site te vertrouwen is |
 | VPN | Een versleutelde tunnel naar een server van de VPN-aanbieder | Op café-wifi alles door de tunnel naar school | Een manier om anoniem te worden |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| De preciezere regel wint | Controle 2, antwoord D | Slide 7: de eerste die past, wint |
-| Een firewall ziet wat er in een pakketje zit | "Dan ziet hij toch dat het een virus is" | Hij leest alleen de koppen; bij HTTPS is de inhoud versleuteld |
-| Een slotje betekent dat de site te vertrouwen is | Controle 3, antwoord A | Slide 9, klik 4: een nepsite kan ook een slotje hebben |
-| Het certificaat hoort bij het adres | "De tussenman stuurt mij naar zijn adres" | Slide 9, klik 3: het certificaat hoort bij de naam |
-| Een VPN maakt je onzichtbaar | Controle 4, antwoord B | Slide 11, klik 2: het vertrouwen verschuift naar de aanbieder |
-| Eén maatregel lost alles op | "Ik zet een firewall en dan is het veilig" | De vierde vraag: wat dekt het niet? |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een slotje betekent dat de site te vertrouwen is | Controle 3, antwoord A | Zeg bij slide 9 dat het certificaat bij de naam hoort; laat iemand uitleggen wat het slotje van een nepsite wel en niet zegt | Slide 9, klik 4: een nepsite kan ook een slotje hebben | [von Zezschwitz e.a. (2022)](https://research.google/pubs/it-builds-trust-with-the-customers-exploring-user-perceptions-of-the-padlock-icon-in-browser-ui/), samenvatting en §IV.A: 89% had misconcepties; 74% dacht "the website is secure" |
+| Een VPN maakt je onzichtbaar | Controle 4, antwoord B | Bij slide 11 let de klas op wie het verkeer nog kan lezen | Slide 11, klik 2: het vertrouwen verschuift naar de aanbieder | [Story e.a. (2021)](https://doi.org/10.2478/popets-2021-0049), §4.7.1, thema Overconfidence |
+| Eén maatregel lost alles op | "Ik zet een firewall en dan is het veilig" | De vier vragen van slide 13: dreiging, maatregel, wat dekt het, wat niet | De vierde vraag: wat dekt het niet? | [Thompson e.a. (2018)](https://digitalcommons.kennesaw.edu/jcerp/vol2018/iss1/5), Discussion: satisficing |
 
 ## Materiaal
 

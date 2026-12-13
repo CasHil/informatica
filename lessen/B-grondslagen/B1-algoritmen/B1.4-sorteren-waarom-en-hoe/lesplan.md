@@ -198,14 +198,7 @@ Doel 3 zag je bij moment 4. Na de les: vraag 1 goed … %, `1 6 4 7 3` … %, `1
 | Wissel | wissel | Twee kaarten van plek ruilen, met een hulpvakje | Regel 4 tot en met 6 van `sorteer` | Een kaart overschrijven |
 | Gesorteerd deel | gesorteerd deel | De plekken links van de grenslijn, die niet meer veranderen | Plek 0 na ronde 1 | De hele rij na ronde 1 |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Je ziet in één keer welke de kleinste is | "Gewoon de kleinste pakken" | Vraag bij het nabespreken hoe een computer het doet | Slide 6, ronde 1: één kaart tegelijk | hypothese |
-| De kleinste moet steeds naar plek 0 | Plek 0 verandert steeds | "Waar begint het ongesorteerde deel?" | Wijs de grenslijn op slide 6 aan | hypothese |
-| Bij een wissel schuift de rest op | Moment 1, A | Zeg bij klik 7 dat de rest blijft liggen | Slide 6, klik 7 | hypothese |
-| Wisselen is overschrijven | Een kaart dubbel of weg | Haal de wisselpuzzel van D1.2 op | Zonder hulpvakje ben je er een kwijt | hypothese |
-| Je hebt n rondes nodig | Moment 2, A | Zeg bij klik 16 dat de laatste vanzelf goed ligt | Slide 6, klik 16 | hypothese |
-| Sorteren loont altijd | Moment 5, A of C | Laat slide 13 eerst voorspellen | Ronde 1 kost al evenveel als één keer zoeken | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

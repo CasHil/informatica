@@ -170,12 +170,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een regelaar moet weten waarom het koud is | Moment 5, A of B | Slide 3 laten voorspellen vóór plan 2 | Slide 3, klik 3: plan 2 ziet alleen de meting | hypothese |
-| De regelaar stuurt de sensor | Moment 1, C | Op slide 6 elke pijl benoemen | De pijl gaat van sensor naar regelaar | hypothese |
-| Aan/uit regelen houdt het precies op 20 | Moment 4, A | Op slide 10 eerst laten voorspellen | Slide 10: de curve gaat door het doel | hypothese |
-| Slingeren betekent een fout in de code | Moment 4, B | Zeg dat de code doet wat er staat | De traagheid zit in de verwarming | hypothese |
-| `<` en `<=` doen hetzelfde | Moment 3, 1 bij 20,0 | De grens zit in de vraag | `20.0 < 20` is `False` | hypothese |
-| Een vast schema is nooit goed | Opdracht 2c | Opdracht 2b toont kring én schema | Waar het voorspelbaar is, is een schema simpel en goedkoop | hypothese |
+| De sensor (of de actuator) is de regelaar | Moment 1, C | Op slide 6 elke pijl benoemen | De pijl gaat van sensor naar regelaar | [Mioduser e.a. (1996)](https://doi.org/10.1016/0747-5632(96)00014-3), p. 377 |
 
 ## Materiaal
 

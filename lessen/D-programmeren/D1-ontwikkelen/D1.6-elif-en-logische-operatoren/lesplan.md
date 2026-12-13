@@ -211,15 +211,11 @@ Na de les: vraag 1 `goud` … %, `zilver` of beide … %. Vraag 2 goed … %, an
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `elif` is hetzelfde als nog een `if` | B bij moment 1 | Eerst de losse ifs met de munt 8 (slide 4) | Slide 4 naast slide 7 | hypothese |
-| Python kiest de vraag die het best past | 5 euro bij moment 2 | Zeg vaak "de eerste True" | Slide 9: de rest wordt niet gesteld | hypothese |
-| `else` draait altijd aan het eind | D bij moment 1 | Slide 7, munt 8: het else-blok doet niet mee | Slide 7, munt 8 | hypothese |
-| "of" betekent: niet allebei | Nee bij rij 1 van moment 4 | Laat rij 1 van slide 11 eerst voorspellen | Slide 11: allebei telt ook | hypothese |
-| Bij `and` is één True genoeg | Ja bij rij 2 of 3 van moment 3; A bij moment 6 | Lees de regel voor met nadruk op "en" | Slide 10: één nee houdt je buiten | hypothese |
-| Je hoeft de variabele maar één keer te noemen | Ja bij moment 5; `dag == "zaterdag" or "zondag"` | Zeg op slide 12: links en rechts een hele vergelijking | Opdracht 4b | hypothese |
-| Achter `else` hoort een voorwaarde | `else leeftijd >= 18:` | Zeg op slide 7: `else` heeft geen eigen vraag | `else` is alles wat overblijft | hypothese |
-| Na `elif` moet je de vorige vraag herhalen | `elif leeftijd >= 12 and leeftijd < 18:` | Slide 7, klik 7 | Niet fout, wel dubbel | hypothese |
-| `else if` werkt ook | Een SyntaxError | Laat `elif` als één woord typen bij 3a | In Python is het één woord | hypothese |
+| `elif` is hetzelfde als nog een `if` | B bij moment 1 | Eerst de losse ifs met de munt 8 (slide 4) | Slide 4 naast slide 7 | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.1 (1)(b)(i); [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 7, 'Using multiple "if" flow structure instead of "if-else"' |
+| Python kiest de vraag die het best past | 5 euro bij moment 2 | Zeg vaak "de eerste True" | Slide 9: de rest wordt niet gesteld | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.1 (1)(a)(ii) |
+| `else` draait altijd aan het eind | D bij moment 1 | Slide 7, munt 8: het else-blok doet niet mee | Slide 7, munt 8 | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.1 (3)(c)(i); [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 27 |
+| Je hoeft de variabele maar één keer te noemen | Ja bij moment 5; `dag == "zaterdag" or "zondag"` | Zeg op slide 12: links en rechts een hele vergelijking | Opdracht 4b | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.1 J en tabel in §6.2.1 |
+| Achter `else` hoort een voorwaarde | `else leeftijd >= 18:` | Zeg op slide 7: `else` heeft geen eigen vraag | `else` is alles wat overblijft | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.1 G |
 
 ## Materiaal
 

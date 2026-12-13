@@ -173,11 +173,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Meer kernen is altijd sneller | Moment 2, A | Laat ronde 2 en 3 eerst voorspellen | Ronde 3: de andere kernen wachten | hypothese |
-| Een hogere klok is altijd beter | Moment 1, A | Laat op slide 12 eerst raden | Een dubbele klok kost acht keer zoveel energie | hypothese |
-| Een telefoonchip is een slechte pc-chip | "Een telefoon is gewoon langzamer" | Ronde 1 en 2 met de telefoon van 5 W | Een telefoonchip is gemaakt voor andere grenzen | hypothese |
-| Meer instructies is altijd beter | Moment 3, B | Tel op slide 15 de klokslagen mee | Korter programma, ingewikkelder chip | hypothese |
-| De wet van Moore is een natuurwet | "Moore zegt dat het zo moet" | Zeg op slide 11 dat het een waarneming is | De industrie maakte het vijftig jaar waar; het kan stoppen | hypothese |
+| Meer kernen is altijd sneller | Moment 2, A | Laat ronde 2 en 3 eerst voorspellen | Ronde 3: de andere kernen wachten | [Rague (2010)](https://collections.lib.utah.edu/dl_files/86/f1/86f1865c926167424512a02a643a525ea18af3dd.pdf), hoofdstuk over de Perceptions of Parallelism Survey, kenmerk 2 ("An emphasis on processing time") |
 
 ## Materiaal
 

@@ -196,13 +196,11 @@ Na de les: vraag 1 goed … %, 100 … %. Vraag 2 `return` en opvangen … %, al
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een naam is in het hele programma hetzelfde vakje | Voorspelt `Buiten: 16`; B bij moment 1 | Laat slide 3 tot en met 5 eerst voorspellen | Slide 8, klik 4: twee vakjes met dezelfde naam | hypothese |
-| Wat de functie uitrekent, is daarna gewoon beschikbaar | Voorspelt 7 bij programma 1b; `NameError` bij opdracht 4 | Laat bij slide 4 de 7 zoeken | Slide 8, klik 6: het kader verdwijnt, de weg naar buiten is `return` | hypothese |
-| Een parameter is hetzelfde vakje als de variabele die je meegeeft | Voorspelt 11 bij programma 1c; `2 1` bij opdracht 2b | Slide 10, klik 4: "het vakje of de waarde?" | Slide 10, klik 4: de waarde gaat erin | hypothese |
-| `return` is genoeg om de waarde buiten te hebben | Opdracht 4e en 7a: wel `return`, geen toekenning bij de aanroep | Noem bij slide 10 "eerst rechts, dan links van de `=`" | Slide 10, klik 7 en 8 | hypothese |
-| Lokale vakjes blijven bestaan tot de volgende aanroep | A bij moment 2 | Zeg bij slide 8 dat het kader verdwijnt | Elke aanroep begint met een leeg kader | hypothese |
-| Een functie kan niets van buiten zien | D bij moment 3 | Laat slide 12 eerst voorspellen | Slide 12: eerst het eigen kader, dan het hoofdprogramma, maar alleen kijken | hypothese |
-| Met `global` is het probleem opgelost | Gebruikt `global` overal | Slide 13: zeg dat wij het niet gebruiken, en waarom | Opdracht 5d: aan de aanroep zie je dan niet wat de functie doet | hypothese |
+| Een naam is in het hele programma hetzelfde vakje | Voorspelt `Buiten: 16`; B bij moment 1 | Laat slide 3 tot en met 5 eerst voorspellen | Slide 8, klik 4: twee vakjes met dezelfde naam | [Becker e.a. (2019)](https://doi.org/10.1145/3287324.3293860), samenvatting; [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 44 |
+| Een parameter is hetzelfde vakje als de variabele die je meegeeft | Voorspelt 11 bij programma 1c; `2 1` bij opdracht 2b | Slide 10, klik 4: "het vakje of de waarde?" | Slide 10, klik 4: de waarde gaat erin | [Becker e.a. (2019)](https://doi.org/10.1145/3287324.3293860), samenvatting; [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 45 en 53 |
+| `return` is genoeg om de waarde buiten te hebben | Opdracht 4e en 7a: wel `return`, geen toekenning bij de aanroep | Noem bij slide 10 "eerst rechts, dan links van de `=`" | Slide 10, klik 7 en 8 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 38; [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 10, 'Return ignored' |
+| Lokale vakjes blijven bestaan tot de volgende aanroep | A bij moment 2 | Zeg bij slide 8 dat het kader verdwijnt | Elke aanroep begint met een leeg kader | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 5 |
+| Een functie kan niets van buiten zien | D bij moment 3 | Laat slide 12 eerst voorspellen | Slide 12: eerst het eigen kader, dan het hoofdprogramma, maar alleen kijken | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 48 |
 
 ## Materiaal
 

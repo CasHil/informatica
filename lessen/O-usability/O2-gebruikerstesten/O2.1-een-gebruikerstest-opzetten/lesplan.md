@@ -165,14 +165,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Schreef minder dan 80% bij 
 | Wanneer het gelukt is | succescriterium | Het deel van de testvraag waarop je vooraf ja of nee kunt zeggen | "Binnen 2 minuten, bij 4 van de 5" | "Goed genoeg" |
 | Een test van de test | proefronde | Eén persoon doet het plan vooraf; die uitkomst telt niet mee | Een klasgenoot probeert de taak en de zinnen | De eerste van de vijf echte testers |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een taak is een opdracht om een knop te vinden | Moment 1, A of B; "Tik op Houd vast" | Laat slide 4 voorspellen | Taak A gaf 6 van 6 en zegt niets | hypothese |
-| Als iedereen slaagt, is de app goed | "6 van 6, dus klaar" (slide 4) | Laat eerst voorspellen, dan taak B | De taak was te makkelijk | hypothese |
-| Een testvraag mag vaag zijn | Moment 2, D; vraag 2 zonder tijd of aantal | Slide 9: "Hoe zie je dat het ja is?" | Wijs de vier delen aan | hypothese |
-| Klasgenoten testen is prima | Moment 3, A | Laat slide 11 voorspellen | Plan B mag, maar zeg het in het verslag | hypothese |
-| De proefronde telt mee | Moment 4, B | Slide 14, klik 5 | De proefronde test de test | hypothese |
-| Toestemming is alleen een formulier | Vraag 3 zonder zin uit het draaiboek | Slide 13: toestemming als zin | De tester weet wat je doet en mag stoppen | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

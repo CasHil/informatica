@@ -159,14 +159,10 @@ Is minder dan 80% goed bij vraag 1, zet dan aan het begin van H1.4 één extra v
 | Verwijzing | verwijzing | Een kolom met de sleutel van een rij in een andere tabel | `trainer_id` in `teams` | De naam van de trainer in `teams` |
 | Tussentabel | tussentabel | Een tabel waarin elke rij één combinatie van twee dingen is | `inschrijvingen` met `lid_id`, `toernooi_id` en betaald | Een kolom `toernooi_1`, `toernooi_2` in `leden` |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| De verwijzing komt aan de 1-kant | A bij controle 2, `lid_id` in `teams` | "Past dit in één cel?" Dames 1 heeft drie leden |
-| Veel-op-veel kan met een kolom per toernooi | `toernooi_1`, `toernooi_2` | Slide 4, klik 2: bijna alles blijft leeg |
-| Het gegeven van de combinatie hoort bij één kant | "betaald" bij lid | "Voor welk toernooi?" Het hoort bij de inschrijving |
-| De tussentabel is een rommelbak | Weet niet waarom die nodig is | Elke rij is één feit: dit lid doet mee aan dit toernooi |
-| De sleutel verdwijnt bij het omzetten | Een tabel zonder primaire sleutel | De onderstreepte sleutel uit het kader wordt de primaire sleutel |
-| De verwijzing is een naam | "Jeugd 16" in `leden` | Gebruik het nummer: namen kunnen dubbel zijn |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De verwijzing komt aan de 1-kant | A bij controle 2, `lid_id` in `teams` | Slide 9: vraag bij elke stap "Past dit in één cel?" | "Past dit in één cel?" Dames 1 heeft drie leden | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 4 (§3.1, voorbeeld Manage) |
+| Het gegeven van de combinatie hoort bij één kant | "betaald" bij lid | Slide 4, klik 3 en 4: waar zet je "betaald"? Een derde tabel met een rij per inschrijving | "Voor welk toernooi?" Het hoort bij de inschrijving | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (§3.1) |
 
 ## Materiaal
 

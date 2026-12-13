@@ -271,6 +271,7 @@ Welke docent, welk vak en welk cijfer hoort bij Ravi?
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 2.
+Eerst een minuut alleen: de voorspelvraag (Daan 4,5; Milan 5,0; Ravi 4,0; Ravi 5,0) en de aanpasvraag (AND cijfers.datum > '2026-10-31': Ravi 5,0).
 2a ik doe: de cijfers van Noor met de vaknaam. Ik schrijf de query op het bord en zeg de zinnen van slide 7 en 9 hardop.
 2b wij doen: Informatica-cijfers met voornaam, hoogste cijfer bovenaan. De klas zegt de regels voor; ik schrijf. Help wie twijfelt met een vraag: "Wat weet je nu al?"
 2c jij doet: alleen, op papier, 2 minuten. Dan op het wisbordje: hoeveel rijen verwacht je? Dan klikken.

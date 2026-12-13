@@ -202,13 +202,7 @@ Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijke
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Alle tests goed betekent af | Moment 1: "staat 1" | Slide 3: eerst voorspellen | Tests bewijzen alleen wat je getest hebt | hypothese |
-| Een gebrek melden kost punten | Geen bekende gebreken; moment 2, D | Slide 3, klik 3 | Een gemeld gebrek telt voor je, een verzwegen fout tegen je | hypothese |
-| Er kan op het eind nog iets bij | Typt door na 0:20 | Zeg om 0:20: niets meer veranderen | "Welke test heb je daarvoor?" | hypothese |
-| Een demo is de code voorlezen | Moment 3, A; scrolt door het bestand | Slide 9: de vier onderdelen | Eerst wat het doet, dan één functie | hypothese |
-| Je laat alleen zien wat goed ging | Slaat onderdeel 4 over | Noem in je eigen demo wat niet werkt | Dat laat zien dat je je programma kent | hypothese |
-| Terugkijken is zeggen dat het leuk was | "Volgende keer beter plannen" | Reflectievraag 4 vraagt een moment | Wat gebeurde er, wat deed je, wat doe je nu anders? | hypothese |
-| Mijn partner snapt dat stuk, dus ik niet | Kan de functie van de partner niet uitleggen | De afspraak van les 1 | Houd een kort mondeling gesprek over de code | hypothese |
+| Alle tests goed betekent af | Moment 1: "staat 1" | Slide 3: eerst voorspellen | Tests bewijzen alleen wat je getest hebt | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 4 (incomplete test sets) |
 
 ## Materiaal
 

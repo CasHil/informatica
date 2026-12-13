@@ -177,13 +177,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak "te groo
 | Voorvoegsel | voorvoegsel | Het begin van een woord, ook het lege woord | a, aa en aaa bij aaab | De staart `b` |
 | Duivenhokargument | duivenhokargument | Meer voorvoegsels dan toestanden: twee eindigen in dezelfde toestand | Vier voorvoegsels bij drie toestanden | Een bewijs met een rekensom |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Tot 100 tellen is te veel voor een automaat | Moment 3, D; "te groot" op het exit-ticket | Vraag op slide 12 bij elke taal: heeft het getal een grens? | 101 toestanden is een grote, gewone automaat | hypothese |
-| Met een slimme automaat lukt het wel | Blijft toestanden bijtekenen | Laat op slide 5 eerst voorspellen | Slide 5: elke machine heeft een grens, en een woord erboven | hypothese |
-| De eindtoestand speelt een rol in het argument | Moment 2, D | Zeg op slide 10: het gaat om de toestand na het voorvoegsel | Het argument gaat niet over accepteren | hypothese |
-| "Kan niet" betekent "nog niet gevonden" | Blijft een grotere automaat tekenen | Slide 6: de ontdekking in één zin | Slide 10: het geldt voor elke automaat | hypothese |
-| Een programma en een automaat zijn even sterk | Zegt dat Python het ook niet kan | Laat slide 14 eerst voorspellen | Slide 14: een variabele kan blijven groeien, een toestand niet | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

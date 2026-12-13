@@ -172,11 +172,8 @@ Na de les: vraag 3 met reden … %, "beter" zonder reden … %. Is minder dan 80
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Omzetten is opnieuw schrijven | Begint met een lege pagina | Slide 8: één stuk tegelijk | Stap voor stap, na elke stap uitvoeren | Hypothese |
-| Klopt de uitvoer één keer, dan klopt alles | "Het geeft hetzelfde" na één proef | Slide 3 (Yara op de grens) | Het vangnet moet de grensgevallen bevatten | Hypothese |
-| Klopt de uitvoer niet, dan is het vangnet fout | Past het vangnet aan (moment 3, B) | Controle 3 vóór deel 2 | De laatste stap is het zoekgebied | Hypothese |
-| Functioneel betekent nergens een lus | Zoekt een `map` voor elke regel | Noem het kenmerk: functies zonder bijwerkingen | Een lus mag in een hulpfunctie | Hypothese |
-| Een klasse is een dictionary in een andere vorm | Zet functies zonder methoden in een klasse | Vraag bij het voordoen welke gegevens bij welk gedrag horen | Dezelfde vraag, bij de eigen code | Hypothese |
+| Klopt de uitvoer bij gewone invoer, dan klopt alles | "Het geeft hetzelfde" na één proef | Slide 3 (Yara op de grens) | Het vangnet moet de grensgevallen bevatten | [Bijlsma e.a. (2021, preprint)](https://arxiv.org/abs/2102.09368), §V.B.1a (Happy path testing) |
+| Een klasse is een dictionary in een andere vorm | Zet functies zonder methoden in een klasse | Vraag bij het voordoen welke gegevens bij welk gedrag horen | Dezelfde vraag, bij de eigen code | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 143 (Holland e.a., 1997) |
 
 ## Materiaal
 

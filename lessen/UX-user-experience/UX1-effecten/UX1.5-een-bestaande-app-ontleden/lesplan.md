@@ -157,15 +157,7 @@ Noteer na de les per vraag het percentage goed. Kijk bij vraag 3 hoe vaak er "vr
 | Verwacht effect | Wat je denkt dat een keuze doet, zonder meting | "Ik verwacht dat je door de teller blijft kijken" | "De teller maakt dat mensen langer kijken" |
 | Meetteken | Wat je kunt zien of tellen om een verwachting te controleren | Kijktijd met en zonder zichtbare teller | Wat mensen ervan vinden |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Wat er niet staat, is geen keuze | Controle 1, antwoord A | Slide 3: laat eerst zelf tellen | Slide 4, klik 7 en 8: "Wie besloot dat er geen klok staat?" |
-| Eén keuze, één effect | "Het heeft alleen dit effect" | Slide 9: noem bij "voor wie" twee kanten | Controle 5: doen en voelen zijn allebei goed |
-| Een verwacht effect is een feit | Controle 4, antwoord A of C | Zeg zelf steeds "ik verwacht" | Noem een meetteken |
-| Voelen of denken is alleen wat je vindt | "Dat is gewoon je mening" | Controle 2 en 3 koppelen het effect aan de keuze | Dezelfde keuze doet bij veel mensen hetzelfde |
-| Ontleden is kritiek geven | De leerling schrijft alleen wat slecht is | Slide 7: voor wie kan ook "jij" zijn | Ook "jij wint" is een goed antwoord |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -82,7 +82,7 @@ Leerlingen programmeren in tweetallen met vaste rollen: de bestuurder typt, de n
 
 ## Begrippen en misconcepties
 
-Voor elke les is eerst uitgezocht welke begrippen nieuw of lastig zijn. Het lesplan heeft per begrip de vaste term, een zin uitleg, een voorbeeld en iets wat er geen voorbeeld van is. Daaronder staan de bekende misconcepties: hoe je ze herkent, hoe je ze voorkomt en hoe je ze herstelt. Waar geen bron voor is, staat "hypothese".
+Voor elke les is eerst uitgezocht welke begrippen nieuw of lastig zijn. Het lesplan heeft per begrip de vaste term, een zin uitleg, een voorbeeld en iets wat er geen voorbeeld van is. Daaronder staan de bekende misconcepties: hoe je ze herkent, hoe je ze voorkomt en hoe je ze herstelt. Elke misconceptie komt uit onderzoek naar hoe leerlingen en beginners denken; de bron staat erbij.
 
 ## Verder lezen
 

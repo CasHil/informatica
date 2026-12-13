@@ -180,13 +180,7 @@ Doel 2 controleer je bij moment 4 en in opdracht 3. Na de les: vraag 1 goed … 
 | Schakeling | schakeling | Poorten die met draden verbonden zijn, tussen schakelaars en lamp | `(A AND B) OR NOT C` met drie poorten | Eén losse poort |
 | Doorrekenen | doorrekenen | De waarde van elke draad bepalen, van links naar rechts | Bij A = 0, B = 1 geeft de OR een 1 | De formule korter schrijven |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Het rondje is een soort verbinding | Tekent een NOT zonder rondje (exit-ticket) | Laat voorspellen wat het rondje doet (slide 8) | Het rondje betekent omdraaien | hypothese |
-| Een poort rekent al zonder alle ingangen | Rekent de AND uit vóór de OR (slide 10) | Vraag steeds: "Zijn alle ingangen bekend?" | Pas uitrekenen als alle ingangen bekend zijn | hypothese |
-| Eén letter, één poort | Moment 7, A of D | Zeg: letters zijn schakelaars, operatoren poorten | Eén operator, één poort | hypothese |
-| Parallel is AND, serie is OR | Opdracht 1 omgedraaid | Eerst voorspellen, dan testen (slide 4 en 5) | In serie moet de stroom door allebei | hypothese |
-| Een draad kan 1 en 0 tegelijk zijn | Twee waarden op één draad (opdracht 3) | Geel is 1, blauw is 0 | Eén waarde per draad per stand | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
@@ -194,4 +188,4 @@ Doel 2 controleer je bij moment 4 en in opdracht 3. Na de les: vraag 1 goed … 
 - Wisbordjes en stiften, ruitjespapier, briefjes voor het exit-ticket.
 - Slide 4, 5 en 14 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Met **Wis** begin je opnieuw.
 - Een computer met Python voor opdracht 7 (mag thuis).
-- De poorten hebben hier de ANSI-vormen (rechte rug, gebogen rug, driehoek met rondje); de IEC-vormen wijken af. Welke het schoolexamen verwacht: nakijken: bij de eigen sectie.
+- De poorten hebben hier de ANSI-vormen (rechte rug, gebogen rug, driehoek met rondje); de IEC-vormen (rechthoeken met &, ≥1 en 1) wijken af. Spreek met je sectie af welke vormen het schoolexamen gebruikt.

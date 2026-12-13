@@ -47,7 +47,7 @@ Vaste woorden: **nonterminal**, **terminal**, **startsymbool**, **afleiden**, **
 
 Het langste stuk uitleg achter elkaar is slide 8: 6 minuten, en de klas voorspelt per klik.
 
-> **Loopt de les uit?** Sla op slide 10 de derde klik (compiler) over. Doe op slide 12 alleen klik 1 tot en met 3; de leerlingen maken 1c tot en met 1e aan het begin van het zelfstandig werken. Kort het zelfstandig werken in tot opdracht 2 en 3; opdracht 5 wordt huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla op slide 10 de derde klik (compiler) over. Doe op slide 12 alleen klik 1 tot en met 3; de leerlingen maken 1e tot en met 1g aan het begin van het zelfstandig werken. Kort het zelfstandig werken in tot opdracht 2 en 3; opdracht 5 wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -124,13 +124,15 @@ Wat een fout antwoord betekent:
 
 **Slide 12, 5 minuten: werkblad opdracht 1.** De even-a-automaat uit B3.3, nu met de toestanden S en T. De regels verschijnen bij de klik.
 
-1. Jij doet het voor (1a): "Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: `S → aT`." Klik 1.
-2. Samen (1b, moment 4): iedereen schrijft de regels voor de pijlen uit T op het wisbordje. Help wie twijfelt met een vraag: "Wat weet je nu al?" Klik 2 en 3.
-3. Alleen (1c en 1d): `S → bS` en de regel voor de eindtoestand. Controleer met klik 4 en 5. Vraag: "Waarom is S een eindtoestand?" Het lege woord heeft nul a's, en dat is even.
+Laat de klas eerst een minuut alleen 1a en 1b maken. Goed: ab en aab; voeg `A → ε` toe. Daarna:
+
+1. Jij doet het voor (1c): "Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: `S → aT`." Klik 1.
+2. Samen (1d, moment 4): iedereen schrijft de regels voor de pijlen uit T op het wisbordje. Help wie twijfelt met een vraag: "Wat weet je nu al?" Klik 2 en 3.
+3. Alleen (1e en 1f): `S → bS` en de regel voor de eindtoestand. Controleer met klik 4 en 5. Vraag: "Waarom is S een eindtoestand?" Het lege woord heeft nul a's, en dat is even.
 
 ## Zelfstandig werken
 
-**Slide 13, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Doe anders eerst opdracht 1c tot en met 1e klassikaal en kort het werken in tot 7 minuten. Alles kan op papier.
+**Slide 13, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Doe anders eerst opdracht 1e tot en met 1g klassikaal en kort het werken in tot 7 minuten. Alles kan op papier.
 
 Op de slide staat:
 
@@ -148,7 +150,7 @@ Op de slide staat:
 | 5 | Patroon of grammatica? | in de les, 4 min. (a tot en met d); rest thuis | in de les, 2 min. (e tot en met g); rest thuis |
 | 6 | Grammatica voor palindromen | extra | thuis |
 
-Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1c tot en met 1e. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1e tot en met 1g. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -178,14 +180,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op een vergeten 
 | Nesten | nesten | Een regel met de nonterminal in het midden, zodat stukken in elkaar zitten | `S → (S)S` | `A → bA` |
 | Eindtoestand | eindtoestand | Een toestand waar het woord mag stoppen; in de grammatica een regel met ε | A bij `A → ε` | S bij `S → aA` |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een grammatica kan altijd meer dan een automaat | "Elke grammatica kan meer" | Slide 4: regels en tekening naast elkaar | Een grammatica in pijlvorm kan precies wat een automaat kan; pas met nesten kan hij meer | hypothese |
-| Elke regel met een nonterminal is een pijl | A of D bij moment 2 | Slide 6: de nonterminal staat achteraan | Slide 8 en 9: alleen als de nonterminal helemaal achteraan staat | hypothese |
-| De richting van een regel mag om | `T → Sa` bij moment 4 | Slide 6: links staat waar je vandaan komt | Slide 6, klik 1 nog eens | hypothese |
-| `A → ε` betekent dat A ophoudt te bestaan | Geen ε-regel bij een eindtoestand | Slide 3: "hier mag het woord stoppen" | Slide 6: ε maakt een eindtoestand | hypothese |
-| De grammatica telt | "S telt de a's" | Slide 8: de regel telt niet | Elke a komt samen met een b | hypothese |
-| Een regel die geen pijl kan zijn, bewijst dat er geen automaat is | "Dus kan een automaat dit niet" bij opdracht 3 | Slide 8: zeg dat het nog niets bewijst | `S → aSa` met `S → a`: een oneven aantal a's kan met twee toestanden | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

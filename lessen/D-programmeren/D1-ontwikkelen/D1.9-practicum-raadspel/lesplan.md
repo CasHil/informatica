@@ -221,15 +221,10 @@ Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te te
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Alles wat bij het spel hoort, moet in de lus | A bij moment 5; `randint` in het blok | Laat op slide 6 voorspellen waar de pijl heen gaat | Slide 6: wat één keer, wat steeds opnieuw? | hypothese |
-| Een vakje hoeft pas te bestaan als je het vult | NameError bij `while gok != geheim:` | Planvraag 2c vóór het typen | De vraag wordt al vóór de eerste gok gesteld | hypothese |
-| De voorwaarde zegt wanneer de lus stopt | `while gok == geheim:`; D op slide 2 | Lees de regel op slide 2 hardop | "Zolang … ga ik door" | hypothese |
-| "Lager" betekent dat mijn gok te laag is | A bij moment 4 | Zeg de afspraak op slide 7 | De melding zegt waar het geheim zit | hypothese |
-| Als het één keer werkt, werkt het | Ja bij moment 3; test alleen de goede gok | De testtabel vóór het aftekenen | Voor elke tak één test | hypothese |
-| De teller hoort bij de goede gok | `pogingen + 1` in de `else` | Planvraag 3b vóór het typen | Spoortabel met drie gokken | hypothese |
-| `and` en `or` maken hier niets uit (fase 4) | Na een goede gok vraagt het spel door | Planvraag 4a vóór het typen | Lees de voorwaarde hardop voor "geraden bij poging 3" | hypothese |
-| Eerst alles typen, dan testen gaat sneller | Tientallen regels zonder één keer uitvoeren | Teken per fase af | Terugblik, vraag b | hypothese |
-| Een eis is een stukje code | Ja bij moment 2; schrijft `while gok != geheim` als eis | Het voorbeeld van slide 7 | Een eis begint met "Het programma …" | hypothese |
+| Alles wat bij het spel hoort, moet in de lus | A bij moment 5; `randint` in het blok | Laat op slide 6 voorspellen waar de pijl heen gaat | Slide 6: wat één keer, wat steeds opnieuw? | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 8, 'Code inside a loop that does not belong there' |
+| Een vakje heeft al een beginwaarde voordat je het vult | NameError bij `while gok != geheim:` | Planvraag 2c vóór het typen | De vraag wordt al vóór de eerste gok gesteld | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 10; [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 4, 'Uninitialized variables' |
+| De voorwaarde zegt wanneer de lus stopt | `while gok == geheim:`; D op slide 2 | Lees de regel op slide 2 hardop | "Zolang … ga ik door" | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(a)(ii) |
+| Als het één keer werkt, werkt het | Ja bij moment 3; test alleen de goede gok | De testtabel vóór het aftekenen | Voor elke tak één test | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), §V.B (Test approaches) |
 
 ## Materiaal
 

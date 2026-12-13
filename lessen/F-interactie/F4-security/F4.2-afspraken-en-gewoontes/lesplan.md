@@ -166,12 +166,8 @@ Na de les: per vraag goed … %. Let bij vraag 3 op afspraken die meer dan één
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een strengere regel is veiliger | "Langer wachtwoord, vaker wisselen"; exit-ticket vraag 2 | Laat op slide 4 de stappen per weg tellen | Slide 4: de omweg wint | NIST SP 800-63B-4 (zie Materiaal) |
-| Afspraken zijn genoeg, techniek is overbodig | "We spreken af dat iedereen oplet" | Laat bij elke afspraak de techniek voorspellen | Slide 7: zonder de tweede stap is één wachtwoord genoeg | hypothese |
-| Techniek is genoeg, afspraken zijn overbodig | "Zet gewoon tweestapsverificatie aan" | Vraag bij elke techniek wie hem aanzet | Wie zet hem aan bij nieuwe leden? | hypothese |
-| Wie een fout meldt, moet gestraft worden | Moment 5, B of C | Noem op slide 11 "zonder straf" als afspraak | Straf leidt tot zwijgen, en zwijgen helpt de aanvaller | hypothese |
-| Vierogen en minste rechten zijn hetzelfde | Moment 4, A | Vraag op slide 9 hoeveel mensen er nodig zijn | Vierogen: twee mensen doen mee. Minste rechten: ieder heeft alleen wat nodig is | hypothese |
-| "Iedereen moet veilig zijn" is een afspraak | Moment 6, B | Laat bij slide 13 de vier vragen lezen | Wie, wat, wanneer, en welke techniek? | hypothese |
+| Een strengere regel is veiliger | "Langer wachtwoord, vaker wisselen"; exit-ticket vraag 2 | Laat op slide 4 de stappen per weg tellen | Slide 4: de omweg wint | [NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b.html), §3.1.1.2 (geen verplichte samenstellingsregels, geen verplicht periodiek wisselen); [Inglesant en Sasse (2010)](https://doi.org/10.1145/1753326.1753384) (strenge wachtwoordregels werken productiviteit en veiligheid tegen) |
+| Wie een fout meldt, moet gestraft worden | Moment 5, B of C | Noem op slide 11 "zonder straf" als afspraak | Straf leidt tot zwijgen, en zwijgen helpt de aanvaller | [Ebert e.a. (2025)](https://doi.org/10.1093/cybsec/tyaf019), samenvatting (straffeloosheid is een ontwerpfactor die melden bevordert) |
 
 ## Materiaal
 

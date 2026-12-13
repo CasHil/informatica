@@ -168,12 +168,9 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een verschil bewijst dat de maatregel werkt | "A deelt meer, dus het werkt" | Laat eerst voorspellen, vraag dan "kan dit toeval zijn?" | Slide 8: schud en tel de gele balken | Hypothese |
-| Zelfde percentages, zelfde bewijs | Opdracht 5a: "gelijk" | Noem bij controle 2 de groepsgrootte | Typ op slide 8 90 van 120 tegen 60 van 120 in | Hypothese |
-| De meting is het doel | Moment 1, A of D | Vraag steeds "gaat dit getal over het doel?" | Slide 6 | Hypothese |
-| Willekeurig is slordig | Moment 3 | Laat de kaartjes zelf trekken | Wie zelf kiest, bepaalt de groep al | Hypothese |
-| Een conclusie moet stellig zijn | Moment 4, D | Schrijf altijd de drie delen | Slide 13: de derde regel | Hypothese |
-| Meer meldingen betekent meer lekken | Opdracht 5b tot en met d | Vraag wat de meting meet | Meldingen zijn geen lekken | Hypothese |
+| Een verschil tussen de groepen in de steekproef is een echt verschil | "A deelt meer, dus het werkt" | Laat eerst voorspellen, vraag dan "kan dit toeval zijn?" | Slide 8: schud en tel de gele balken | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
+| Zelfde percentages, zelfde bewijs | Opdracht 5a: "gelijk" | Noem bij controle 2 de groepsgrootte | Typ op slide 8 90 van 120 tegen 60 van 120 in | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
+| Zelf of systematisch indelen is eerlijker dan loten | Moment 3 | Laat de kaartjes zelf trekken | Wie zelf kiest, bepaalt de groep al | [Fry (2017)](https://fpce.uc.pt/iase-web/documents/dissertations/17.ElizabethBrondosFry.Dissertation.pdf), pp. 25–26, over Garfield, delMas en Chance (2002) |
 
 ## Materiaal
 

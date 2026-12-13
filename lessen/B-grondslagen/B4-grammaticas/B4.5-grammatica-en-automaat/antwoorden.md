@@ -4,13 +4,17 @@ Alle afleidingen zijn nagerekend. Elke grammatica is met een programma vergeleke
 
 ## Opdracht 1
 
-**a.** (T1) `S → aT` (dit doe je samen met de docent).
+**a.** (T1) ab en aab kun je afleiden; ba en a niet. Elk woord begint met een a (`S → aA`) en bij A moet je kiezen: nog een a, of een b. Pas na een b kan het woord stoppen (`B → ε`), dus a alleen lukt niet. Veelgemaakte fout: a erbij rekenen, omdat A er "al is".
 
-**b.** (T1) `T → aS` en `T → bT`
+**b.** (T1) Voeg `A → ε` toe. Dan mag het woord ook stoppen na A, en is a een woord. Het woord ba blijft een niet-woord.
 
-**c.** (T1) `S → bS`
+**c.** (T1) `S → aT` (dit doe je samen met de docent).
 
-**d.** (T1) `S → ε`
+**d.** (T1) `T → aS` en `T → bT`
+
+**e.** (T1) `S → bS`
+
+**f.** (T1) `S → ε`
 
 De hele grammatica:
 
@@ -22,7 +26,7 @@ T → aS
 T → bT
 ```
 
-**e.** (T1) S ⇒ aT ⇒ abT ⇒ abaS ⇒ ababS ⇒ abab. Regels: `S → aT`, `T → bT`, `T → aS`, `S → bS`, `S → ε`. Het woord heeft twee a's: even, en de afleiding eindigt in S, de eindtoestand.
+**g.** (T1) S ⇒ aT ⇒ abT ⇒ abaS ⇒ ababS ⇒ abab. Regels: `S → aT`, `T → bT`, `T → aS`, `S → bS`, `S → ε`. Het woord heeft twee a's: even, en de afleiding eindigt in S, de eindtoestand.
 
 Veelgemaakte fouten: de richting omgedraaid (`T → Sa`), de lus `T → bT` niet als regel herkend, de ε-regel vergeten.
 

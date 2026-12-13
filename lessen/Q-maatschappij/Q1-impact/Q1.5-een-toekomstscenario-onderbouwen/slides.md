@@ -115,7 +115,7 @@ Klik 2: "Fouten en de school betaalt: overal dezelfde fouten. De maker wint en w
 Klik 3: "Betrouwbaar en de school betaalt: een gelijke tutor. Leerlingen zonder hulp thuis winnen, de bijlesbureaus verliezen."
 Klik 4: "Fouten en ouders betalen: weinig gebruik. Leraren die zelf uitleggen winnen, wie er wel op rekende, verliest."
 Klik 5: "Betrouwbaar en ouders betalen: een tutor voor wie het kan betalen. Gezinnen met geld winnen, gezinnen zonder geld verliezen. Dit is het scenario dat ik wil onderbouwen."
-Bewust niet: scenario's kiezen met drie onzekerheden, of kansen per hoek (dat komt op slide 9).
+Nog niet: scenario's kiezen met drie onzekerheden, of kansen per hoek (dat komt op slide 9).
 Ik zeg erbij: "Een scenario is geen voorspelling. Het is een verhaal dat kan kloppen. Ik wil dat jullie vier verhalen hebben, geen gok."
 -->
 

@@ -194,13 +194,10 @@ Na de les: vraag 1 goed … %, haakjes vergeten … %, geen dubbele punt of niet
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Python voert het blok uit bij de definitie | A bij moment 1; volgorde begint met 1, 2 bij opdracht 2 | Laat slide 7 eerst voorspellen | Slide 8: een recept opschrijven is niet koken | hypothese |
-| De naam zonder haakjes roept de functie aan | Ja bij moment 3; typt `lijn` en ziet niets gebeuren | Zeg op slide 9 dat de haakjes bij de aanroep horen | Opdracht 3a | hypothese |
-| Na het blok gaat Python door met de regel onder het blok | Bij 2a na regel 2 door naar regel 4 | Vraag op slide 9, klik 6, waar je heen gaat | Laat een pijl terug tekenen | hypothese |
-| Een functie mag je maar één keer aanroepen | Kopieert de definitie voor een tweede aanroep | Slide 9 met twee aanroepen | Slide 9, klik 8 | hypothese |
-| De volgorde van de definities bepaalt de uitvoer | D bij moment 4 | Zeg op slide 10: alleen de aanroepen tellen | Volg alleen de aanroepen tegen de kantlijn | hypothese |
-| Python kent alle namen al voordat het programma draait | A bij moment 5 | Slide 8: de naam is pas bekend na de definitie | Slide 11: van boven naar beneden, net als bij een variabele | hypothese |
-| Een functie is hetzelfde als een lus | "Dat kan toch ook met for?" | Slide 4: kan een for-lus dit oplossen? | Een lus herhaalt direct achter elkaar, een functie waar jij wilt | hypothese |
+| Python voert het blok uit bij de definitie | A bij moment 1; volgorde begint met 1, 2 bij opdracht 2 | Laat slide 7 eerst voorspellen | Slide 8: een recept opschrijven is niet koken | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 6 |
+| De naam zonder haakjes roept de functie aan | Ja bij moment 3; typt `lijn` en ziet niets gebeuren | Zeg op slide 9 dat de haakjes bij de aanroep horen | Opdracht 3a | [Kohn (2017)](https://doi.org/10.3929/ethz-a-010871088), §6.1.3 V |
+| Een functie mag je maar één keer aanroepen | Kopieert de definitie voor een tweede aanroep | Slide 9 met twee aanroepen | Slide 9, klik 8 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 39 |
+| De volgorde van de definities bepaalt de uitvoer | D bij moment 4 | Zeg op slide 10: alleen de aanroepen tellen | Volg alleen de aanroepen tegen de kantlijn | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 37 |
 
 ## Materiaal
 

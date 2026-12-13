@@ -188,13 +188,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een eis is een wens | Moment 1, A, B of D | Eerst laten kiezen tussen de thermostaten | "Welke test doe je, en wat is het getal?" | hypothese |
-| Een eis is een stukje code | "Het programma gebruikt een lus" | Eisen vóór de code | Een eis zegt wat het systeem in de wereld doet | hypothese |
-| Op een pijl staat een actie | Moment 2, B of C | Zeg op slide 8: de pijl is wanneer, de toestand is wat | Een pijl zegt wanneer, een toestand zegt wat | hypothese |
-| Eén meting is genoeg om te ijken | Eén punt in de tabel | Slide 10: twee metingen op het bord | Twee punten leggen de lijn vast | hypothese |
-| De sensor geeft graden | 400 vergeleken met 20 graden | De mondelinge vraag over ruw 220 | De sensor geeft een getal; ijken maakt er graden van | hypothese |
-| Modelleren is tijdverlies | "Mogen we al beginnen?" | Noem mijlpaal 1 op slide 6 | Zonder mijlpaal 1 begint M2.5 niet | hypothese |
-| Eén leerling doet het werk | Eén partner typt alles | Wijs typer en meelezer vooraf aan | Wissel per stap; de regelvraag in M2.5 gaat over wat de ander typte | hypothese |
+| Eén meting is genoeg om te ijken | Eén punt in de tabel | Slide 10: twee metingen op het bord | Twee punten leggen de lijn vast | [Volkwyn (2005)](https://open.uct.ac.za/bitstreams/5f1612ec-a1ef-486e-a958-1812ac8d7157/download), §1.2 (point paradigm) |
 
 ## Materiaal
 

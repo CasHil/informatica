@@ -171,11 +171,7 @@ Na de les: vraag 2: niets … %, besmet … %, anders … %. Vraag 3: toeval en 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Dezelfde regels geven altijd dezelfde uitkomst | Verbaasd bij de vijfde run (slide 7) | Eerst laten voorspellen (slide 6) | Slide 7, klik 4: vier van twintig | hypothese |
-| Een hersteld persoon kan weer besmet worden | Moment 2, A | Wijs elke pijl aan: er is geen pijl terug | Het schema op slide 10 | hypothese |
-| Mensen veranderen één voor één | Moment 3, A of D; opdracht 1d | Zeg op slide 12 steeds dat je uit de bovenste rij leest | Slide 12: de bovenste rij blijft staan | hypothese |
-| Het model voorspelt wat er echt gebeurt | "Dus zoveel mensen worden ziek" | Zeg op slide 5 dat de getallen bij geen echte ziekte horen | R2.3 vergelijkt een model met metingen | hypothese |
-| Een gemiddelde zegt wat elke run doet | Opdracht 4d | Zeg bij R₀ steeds "gemiddeld" | Eén run is één rit, het gemiddelde is de hele klas (R1.4) | hypothese |
+| Mensen veranderen na elkaar, niet tegelijk | Moment 3, A of D; opdracht 1d | Zeg op slide 12 steeds dat je uit de bovenste rij leest | Slide 12: de bovenste rij blijft staan | [Chi (2005)](https://doi.org/10.1207/s15327809jls1402_1), 'Sequential versus simultaneous interactions' |
 
 ## Materiaal
 

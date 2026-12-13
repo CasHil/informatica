@@ -126,7 +126,7 @@ UITLEG stap 1 (0:13 tot 0:14). Eén nieuw idee: een vaste volgorde om een chip t
 Klik 1: "De grens eerst. Bij de telefoon was dat 5 watt. Daar begint alles mee."
 Klik 2: "Dan het werk: ronde 1 en 2 gaven een andere winnaar. Het werk bepaalt of kernen helpen."
 Klik 3: "Dan de instructies: dat komt zo, bij MAAL."
-Bewust niet: de precieze wet van Amdahl met formules (opdracht 4 gebruikt de formule, zonder bewijs).
+Nog niet: de precieze wet van Amdahl met formules (opdracht 4 gebruikt de formule, zonder bewijs).
 -->
 
 ---
@@ -180,7 +180,7 @@ clicks: 8
 UITLEG stap 2a (0:17 tot 0:20). Eén nieuw idee: de technologie levert steeds meer transistors. Vóór de eerste klik: "In 1971 had de eerste microprocessor 2300 transistors. Als het aantal elke twee jaar verdubbelt, hoeveel is het in 2022?" Ik laat twee leerlingen gokken.
 Klik 1 tot 8: een chip per klik. Het lichte blokje is wat je krijgt als je elke twee jaar verdubbelt: dat zit er steeds dichtbij. Eén streep is tien keer zoveel. Waarop de klas let: hoe dicht het lichte blokje bij de echte chip blijft. Na klik 8 vergelijkt een leerling zijn gok met dat blokje en legt het verschil uit.
 "Gordon Moore zag dit in 1965 en zei het in 1975 voor het eerst zo: elke twee jaar. We noemen dat de wet van Moore. Het is geen natuurwet; het is een afspraak die de industrie ruim vijftig jaar heeft waargemaakt." De getallen zijn afgerond (zie Materiaal).
-Bewust niet: hoe transistors kleiner worden, en of de wet nu afloopt (dat is een mooi onderwerp voor het exit-gesprek, niet voor nu).
+Nog niet: hoe transistors kleiner worden, en of de wet nu afloopt (dat is een mooi onderwerp voor het exit-gesprek, niet voor nu).
 -->
 
 ---
@@ -284,7 +284,7 @@ UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: twee soorten instructiesets. Hie
 Klik 1 zet de chip met MAAL ernaast: drie instructies in plaats van zes. "Dit is wat vorige les al in vwo-opdracht 5 stond: een extra instructie bespaart regels."
 Klik 2: "Maar het kost: de chip heeft een vermenigvuldiger nodig (een stapel optellers, zoals je ze in K2.2 en K2.4 bouwde), en MAAL duurt langer dan TEL. Stel dat MAAL 3 klokslagen kost en TEL één: dan is het programma links 6 slagen en rechts 1 + 3 + 1 = 5. Kost MAAL 5 slagen, dan wint het linkerprogramma. Het hangt af van het getal."
 Namen: een instructieset met veel, ingewikkelde instructies heet CISC; een met weinig, simpele instructies heet RISC. Voorbeelden (nakijken): veel pc's en servers draaien x86, bijna alle telefoons ARM; RISC-V is een open instructieset. Een programma voor de ene instructieset draait niet op de andere (machinecode, E1.5).
-Bewust niet: pijplijnen (K4.3) en hoe microcode werkt.
+Nog niet: pijplijnen (K4.3) en hoe microcode werkt.
 -->
 
 ---

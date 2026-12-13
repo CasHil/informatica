@@ -179,12 +179,10 @@ Na de les: vraag 1 goed … %, `str` maar `24` … %, `int` … %, anders … %.
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Als je cijfers typt, geeft `input()` een getal | Voorspelt 30 op slide 3; vergeet `int()` | Laat eerst voorspellen (slide 3) | Slide 4, klik 1: de aanhalingstekens in het vakje | hypothese |
-| Het type hangt af van wat erin staat | B bij moment 2 | Vraag bij elk voorbeeld "waar zie je dat?" | `4`, `"4"` en `4.0` naast elkaar, met `type()` | hypothese |
-| `int(x)` verandert het vakje `x` | Ja bij moment 4; `16 9` bij moment 6 | Zeg bij slide 13 dat `int()` een nieuwe waarde teruggeeft | Slide 13, klik 2: het vakje tekst blijft gelijk | hypothese |
-| `+` betekent altijd optellen | A bij moment 3 | Laat de drie proeven voorspellen (slide 10) | Wat `+` doet, hangt af van het type | hypothese |
-| Een kommagetal schrijf je met een komma | Typt `2,50` en krijgt een ValueError | Schrijf altijd een punt (slide 7 en 15) | Python schrijft een punt: `2.50` | hypothese |
-| `print` laat aanhalingstekens zien bij tekst | Schrijft `"88"` als uitvoer | Houd geheugen en scherm apart (slide 4) | In het vakje staan ze, op het scherm niet | hypothese |
+| Als je cijfers typt, geeft `input()` een getal | Voorspelt 30 op slide 3; vergeet `int()` | Laat eerst voorspellen (slide 3) | Slide 4, klik 1: de aanhalingstekens in het vakje | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 160 |
+| Het type hangt af van wat erin staat | B bij moment 2 | Vraag bij elk voorbeeld "waar zie je dat?" | `4`, `"4"` en `4.0` naast elkaar, met `type()` | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 160 |
+| `int(x)` verandert het vakje `x` | Ja bij moment 4; `16 9` bij moment 6 | Zeg bij slide 13 dat `int()` een nieuwe waarde teruggeeft | Slide 13, klik 2: het vakje tekst blijft gelijk | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50 |
+| `print` laat aanhalingstekens zien bij tekst | Schrijft `"88"` als uitvoer | Houd geheugen en scherm apart (slide 4) | In het vakje staan ze, op het scherm niet | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 158 |
 
 ## Materiaal
 

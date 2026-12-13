@@ -116,6 +116,7 @@ Wat een fout antwoord betekent:
 1. Jij doet het voor: `ab=42`. "De naam is a en b, twee letters. Dan het =. Dan het getal 42: niet_nul 4, cijfer 2."
 2. Samen: `x=007` in tweetallen. Help wie twijfelt met een vraag: "Wat weet je nu al?" Een getal is 0, of een niet_nul met cijfers. 007 begint met 0, dus daarna mag niets meer komen.
 3. Alleen: `a1=5` en `x=0`, ja of nee op het wisbordje (moment 4).
+4. Samen, 1 minuut (opdracht 1b): "Welke regel moet anders, zodat `x=007` wel een woord is?" Goed: `<getal> ::= <cijfer>+`. Wie `"0"+` kiest, laat je `x=007` nog eens controleren: die past dan nog steeds niet.
 
 ## Zelfstandig werken
 
@@ -169,12 +170,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 2 op een regel zon
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een syntaxdiagram is een stroomschema | Vraagt naar ja-nee-vragen | Slide 3: eerst zelf de weg lopen | Je kiest zelf de weg; het diagram beschrijft alle woorden | hypothese |
-| Een rechthoek is gewoon tekst | Schrijft er een woord in | Slide 7: ovaal blijft staan, rechthoek werk je nog uit | Een rechthoek heeft elders een eigen regel | hypothese |
-| Een lus moet je minstens één keer nemen | Vergeet de weg omheen bij `*` | Wijs op slide 13 de weg boven digit aan | De weg omheen is de ster | hypothese |
-| BNF is iets anders dan de pijlregel | "Dit is nieuw" | Slide 9: dezelfde regel als in B4.1 | Pijl wordt `::=`, hoofdletters worden `<...>`, terminals krijgen aanhalingstekens | hypothese |
-| `+` in BNF is een plusteken in het woord | Leest `"0"+` als "nul plus" | Lees op slide 12 `*` en `+` hardop als "nul of meer" en "een of meer" | Buiten aanhalingstekens betekent `+` één of meer keer | hypothese |
-| Python en de minitaal accepteren hetzelfde | Opdracht 7 | Zeg op slide 15 dat de minitaal klein is gehouden | Python staat ook cijfers in namen en spaties toe | hypothese |
+| Een lus moet je minstens één keer nemen: de weg omheen vergeet je | Vergeet de weg omheen bij `*` | Wijs op slide 13 de weg boven digit aan | De weg omheen is de ster | [Schmellenkamp e.a. (2024)](https://arxiv.org/abs/2409.15043), §4.3 (P2) |
 
 ## Materiaal
 

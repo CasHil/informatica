@@ -183,14 +183,9 @@ Na de les: vraag 1 goed … %, `auteurs` zonder lijst … %. Vraag 2 goed … %,
 | Een gegeven in een document | vakje | Een sleutel met zijn waarde; het kan ontbreken | `paginas` bij *Code en koffie* | Een kolom die elke rij moet hebben |
 | Een gegeven dat twee dingen verbindt | lijn | De verbinding tussen twee knopen, zelf ook een gegeven | "is bevriend met" tussen Sam en Noor | De tekening van de graaf |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Een document is een tabel met één rij | Opdracht 4d | Een cel heeft één waarde; `auteurs` is een lijst |
-| Eén element hoeft geen lijst te zijn | `"auteurs": "Mira Vos"` bij controle 5 | Een boek kan een tweede auteur krijgen |
-| Een ontbrekend vakje is 0 of leeg | C bij controle 2 | Het vakje bestaat niet; vraag eerst met `in` |
-| Een graaf is een tekening | Weet niet hoe hij in Python moet | Slide 13: een dictionary van lijsten per soort lijn |
-| Een lijn gaat maar één kant op | Sam en Noor maar één keer (exit-ticket vraag 2) | Opdracht 3a: "Kun je van Sam zijn vrienden vinden?" |
-| Documenten en grafen zijn beter dan tabellen | D bij controle 4 "omdat het kan" | Ze zijn beter in andere dingen; afwegen komt in H2.2 |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een document ontwerp je als één rij uit een tabel | Opdracht 4d | Slide 8: "Er zijn twee auteurs. Geen kolom auteur 2: de auteurs zijn zelf een lijst" | Een cel heeft één waarde; `auteurs` is een lijst | [Peltola e.a. (2026)](https://doi.org/10.1145/3803400.3809335), §5.1 |
 
 ## Materiaal
 

@@ -172,14 +172,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 | Gebeurtenis | gebeurtenis | Wat het systeem naar een andere toestand brengt | Een knop, of "na 2 s" | De lamp die aangaat |
 | Actie | actie | Wat het systeem doet zolang het in een toestand zit | `display.show("G")` in groen | De pijl naar de volgende toestand |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een toestand is wat je ziet | Moment 2, Ja | Eerst voorspellen, pas daarna het woord toestand | Slide 4, klik 5 en 7: dezelfde lichten, een ander antwoord | hypothese |
-| Een ontbrekende pijl is een fout | De leerling tekent een pijl "knop, niets" | Zeg bij slide 7 dat het anders is dan in B3.4 | Geen pijl: het systeem blijft waar het is | hypothese |
-| De actie hoort bij de pijl | "Lamp aan" op een pijl | Zeg steeds: actie in de cirkel, gebeurtenis op de pijl | Slide 7, klik 2 | hypothese |
-| Tijd is geen gebeurtenis | Moment 1, D | Noem "na 2 s" als voorbeeld van een pijl | Na 2 s verandert er iets, dus het is een pijl | hypothese |
-| `was_pressed()` kijkt alleen naar nu | Moment 5, A | Leg `was_pressed()` uit op slide 10 | Opdracht 4c: zonder regel 18 wordt het te vroeg oranje | hypothese |
-| Elke toestand heeft een eigen lus | Moment 4, C | Slide 10: één lus, één variabele | Een tak per toestand, in één lus | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

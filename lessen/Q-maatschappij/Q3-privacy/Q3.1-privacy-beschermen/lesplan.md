@@ -159,13 +159,8 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Alles met een computer is technisch | Moment 1, A | Vraag steeds "wie voert het uit?" | Een regel voor de club is juridisch, ook in een app | Hypothese |
-| Zonder naam is het anoniem | Slide 2, D | Laat eerst Noor zoeken (slide 5) | Drie gegevens en Noor is gevonden | Sweeney (2000); de misconceptie is een hypothese |
-| k is het aantal mensen in de tabel | Moment 2, D | Wijs op slide 10 de kolom Groep aan | Hoeveel rijen zijn precies hetzelfde? | Hypothese |
-| Hoe groter k, hoe beter | Maakt alles zo grof mogelijk | Noem de ruil bij elke klik van slide 10 | Dan kan de club bijna niets meer vragen | Hypothese |
-| Een regel lost het op | Moment 4, C | Vraag bij slide 14: "Wie controleert?" | Wat als niemand controleert? | Hypothese |
-| k = 3 betekent: niets te lekken | Opdracht 4 | Laat slide 13 eerst voorspellen | De groep met drie keer diabetes | Machanavajjhala e.a. (2007), doi.org/10.1145/1217299.1217302 |
-| Gedrag is zinloos | "Dan doet het niets" | Zeg bij slide 14, klik 3, dat gedrag jou wel beschermt | Een gat is geen reden om te stoppen | Hypothese |
+| Zonder naam is het anoniem | Slide 2, D | Laat eerst Noor zoeken (slide 5) | Drie gegevens en Noor is gevonden | [Sweeney (2000)](https://dataprivacylab.org/projects/identifiability/paper1.pdf), inleiding, eerste pagina |
+| k = 3 betekent: niets te lekken | Opdracht 4 | Laat slide 13 eerst voorspellen | De groep met drie keer diabetes | [Machanavajjhala e.a. (2007)](https://doi.org/10.1145/1217299.1217302), samenvatting |
 
 ## Materiaal
 

@@ -17,15 +17,28 @@ Handtekening: ............................................  (ik heb de regels ge
 
 ## Opdracht 1: Bouw de kluis
 
+**a.** Voorspel wat deze drie regels printen.
+
+```python
+gebruikers = {"sam": "4821", "noor": "1590"}
+print(gebruikers["noor"])
+print("eva" in gebruikers)
+print(gebruikers["sam"] != "4821")
+```
+
+Antwoord: ........ ........ ........
+
+**b.** Pas de dictionary aan, zodat de tweede regel `True` print. De pin is tekst.
+
 Je programma krijgt een dictionary `gebruikers`: drie namen, elk met een pin van vier cijfers, als tekst. De functie `inloggen(naam, pin)` moet dit doen:
 
 - Een goede pin geeft `"Welkom "` en de naam.
 - Een verkeerde pin geeft een melding.
 - Een onbekende naam geeft een melding.
 
-**a.** Schrijf de dictionary en de functie. Kijk pas in het voorbeeld als je vastzit.
+**c.** Schrijf de dictionary en de functie. Kijk pas in het voorbeeld als je vastzit.
 
-**b.** Schrijf deze drie tests onder je functie en laat ze slagen:
+**d.** Schrijf deze drie tests onder je functie en laat ze slagen:
 
 ```python
 assert inloggen("sam", "4821") == "Welkom sam"

@@ -175,11 +175,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 12 … %, 9 of 3 …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De processor leest woorden als `LAAD` | "De processor snapt LAAD" | Eerst alleen de getallen tonen (slide 5) | In het geheugen staan alleen getallen | hypothese |
-| Instructies en gegevens staan apart | Zoekt de instructies "ergens anders" | Zeg op slide 13 waar de teller wijst | Hetzelfde geheugen; de teller wijst de instructie aan | hypothese |
-| `LAAD 8` en `LAAD #8` zijn hetzelfde | Moment 4, A | Zet op slide 11 108 en 608 naast elkaar | 108 en 608: wat wordt A? | hypothese |
-| De operand mag één cijfer hebben | 33 of 3 bij moment 8 | Slide 9 toont de operand als 09 | De operand heeft altijd twee cijfers | hypothese |
-| Wat niet op de kaart staat, kan niet | "Deze machine kan niet vermenigvuldigen" | Laat op slide 15 eerst voorspellen | Met `TEL` bouw je 3 × x | hypothese |
+| De processor leest woorden als `LAAD` | "De processor snapt LAAD" | Eerst alleen de getallen tonen (slide 5) | In het geheugen staan alleen getallen | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 7 (du Boulay, 1986) |
 
 ## Materiaal
 

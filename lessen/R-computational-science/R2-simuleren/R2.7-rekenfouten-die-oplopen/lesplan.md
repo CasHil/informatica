@@ -166,11 +166,7 @@ Deze les is alleen voor vwo; havo slaat hem over.
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De fout is te klein om uit te maken | "Dat zie je toch niet" bij slide 4 | Laat de afwijking eerst schatten | Slide 10: de lus doet een ronde te veel | hypothese |
-| De fout gaat altijd dezelfde kant op | Antwoord 6 bij controle 4 | Opdracht 1a, 1b en 1c achter elkaar | Bij 0,5 klopt het (opdracht 1c en 3a) | hypothese |
-| `round` en `int` doen hetzelfde | C bij controle 3 | Slide 13: zeg eerst dat `int` afkapt | `int(0.3 / 0.1)` geeft 2 | hypothese |
-| Vermenigvuldigen is foutloos | "Dan is het precies" bij slide 12 | Laat slide 12 eerst voorspellen | `3 * 0.1` is 0.30000000000000004, maar de fout groeit niet | hypothese |
-| `while t != grens` is veilig | D bij controle 3 | Slide 10: `t` slaat 1.0 over | Opdracht 3d met de noodrem | hypothese |
+| `while t != grens` is veilig | D bij controle 3 | Slide 10: `t` slaat 1.0 over | Opdracht 3d met de noodrem | [Horváth en Verhoeff (2003)](https://doi.org/10.15388/infedu.2003.03), par. 4, voorbeeld 'Count down' |
 
 ## Materiaal
 

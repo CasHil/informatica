@@ -205,13 +205,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is minder
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| "Beter voor gebruikers" is een verantwoording | Moment 3, C of D | Slide 3: eerst zelf "waarom?" vragen | Welke persona, welke stap, welk getal? | Hypothese |
-| Het soort effect noemen is genoeg | "Het effect is op doen", zonder hoe | Slide 6, klik 2 | Hoe veroorzaakt de keuze dat effect? | Hypothese |
-| Een verwachting die niet klopt, is mislukt | De leerling past hem achteraf aan | Slide 6, klik 3 | Het is het sterkste deel van je verantwoording | Hypothese |
-| De test bewijst dat het ontwerp goed is | "De tester kon het, dus het is goed" | Zeg bij slide 6: een eerste signaal | Eén tester zegt niets over alle gebruikers | Hypothese |
-| Eén tester geeft een percentage | "100 procent kon het" | Zeg bij slide 14: "1 van 1" | Schrijf "1 van 1" en wat je niet weet | Hypothese |
-| De partner heeft het gedaan | "Dat deed hij" | Zeg vooraf: de verantwoording is van jou | Vraag naar een keuze van de partner; anders eerst een gesprek | Hypothese |
-| Meer tekst is beter | Lange alinea's zonder getal | Controle 1: de vier delen zijn de maat | Gebruiker, getal, uitslag, betekenis | Hypothese |
+| De test bewijst dat het ontwerp goed is | "De tester kon het, dus het is goed" | Zeg bij slide 6: een eerste signaal | Eén tester zegt niets over alle gebruikers | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, blz. 102; [Fischbein en Schnarch (1997)](http://www.jstor.org/stable/749665), blz. 102 |
+| Eén tester geeft een percentage | "100 procent kon het" | Zeg bij slide 14: "1 van 1" | Schrijf "1 van 1" en wat je niet weet | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, blz. 102; [Fischbein en Schnarch (1997)](http://www.jstor.org/stable/749665), blz. 102 |
 
 ## Materiaal
 

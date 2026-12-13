@@ -196,13 +196,9 @@ Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De computer begrijpt de naam | "Het leesbare programma werkt beter" | Laat op slide 5 de uitvoer voorspellen | Verander `totaal` in `banaan`: het werkt nog | hypothese |
-| Korte namen zijn beter | Moment 1, A | Slide 3: één minuut was niet genoeg | Je typt een naam één keer en leest hem tien keer | hypothese |
-| Hoe meer commentaar, hoe beter | Moment 3, A; commentaar bij elke regel | Toets elke optie: "weet ik nu iets nieuws?" | Opdracht 2 | hypothese |
-| Een naam verander je op één plek | `NameError` bij opdracht 3 | Voer op slide 7 na elke naam uit | Slide 7, klik 1 | hypothese |
-| Elk getal moet een constante worden | Moment 2, B tot D; `EEN = 1` | Noem de toets bij slide 9 | "Waarom juist dit getal?" | hypothese |
-| Python beschermt een constante | Verwacht een foutmelding | Zeg op slide 9 dat het een afspraak is | Opdracht 4e | hypothese |
-| De volgorde in het bestand maakt niet uit | Hoofdprogramma boven de functies | Slide 13: Python leest van boven naar beneden | Moment 4 | hypothese |
+| De computer begrijpt de naam | "Het leesbare programma werkt beter" | Laat op slide 5 de uitvoer voorspellen | Verander `totaal` in `banaan`: het werkt nog | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 1 en 7; [McCauley e.a. (2008)](https://doi.org/10.1080/08993400802114581), uittreksel, voetnoot 1 (‘superbug’, p. 71) |
+| Commentaar herhaalt wat de regel doet (bij elke regel een zin) | Moment 3, A; commentaar bij elke regel | Toets elke optie: "weet ik nu iets nieuws?" | Opdracht 2 | [Niazi e.a. (2023)](https://doi.org/10.3390/a16010053), tabel 1 en samenvatting (categorie Literal) |
+| De volgorde in het bestand maakt niet uit | Hoofdprogramma boven de functies | Slide 13: Python leest van boven naar beneden | Moment 4 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 37 |
 
 ## Materiaal
 

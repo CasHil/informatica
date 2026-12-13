@@ -169,12 +169,7 @@ Na de les: vraag 1 goed … %, alleen "een afspraak" … %. Vraag 2 goed … %, 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een slimme computer begrijpt een bericht zonder afspraak | Antwoord A op slide 2, of "dat raadt hij wel" | Laat ronde 1 spelen voordat je iets zegt | Ronde 1: de slimme buur kon het briefje niet lezen | hypothese |
-| Een protocol is een programma of een apparaat | "HTTP is een programma" | Zeg bij protocol altijd "afspraak" | Een protocol is een afspraak; het programma volgt de afspraak | hypothese |
-| Een protocol gaat alleen over de vorm van een bericht | Moment 1, A | Slide 9 vóór de naam protocol | Slide 9: ook wie wanneer praat is afgesproken | hypothese |
-| Een gesprek loopt vanzelf in de goede volgorde | Moment 3, A of B | Laat bij slide 9 eerst voorspellen wie praat | Wat gebeurt er met bericht 5? `FOUT volgorde` | hypothese |
-| Een standaard is van één bedrijf | Moment 4, B | Noem RFC als openbaar document | Een RFC mag iedereen lezen en volgen | hypothese |
-| Elk protocol begint met de klant | Verbaasd bij slide 16 | Toon slide 16 pas na BESTEL | Bij SMTP begint de server | hypothese |
+| Een protocol is een programma of een apparaat (HTTP of FTP is het programma zelf) | "HTTP is een programma" | Zeg bij protocol altijd "afspraak" | Een protocol is een afspraak; het programma volgt de afspraak | [San Martín e.a. (2025)](https://arxiv.org/abs/2508.16770), tabel 4, rij Application Layer |
 
 ## Materiaal
 

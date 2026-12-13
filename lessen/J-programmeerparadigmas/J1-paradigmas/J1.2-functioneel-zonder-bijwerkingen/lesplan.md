@@ -164,11 +164,7 @@ Is minder dan 80% goed bij vraag 2, begin J1.3 dan met één extra functie om zu
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een functie kan niets buiten zichzelf veranderen | De verrassing op slide 3 | Eerst voorspellen op slide 3, dan pas de animatie | Slide 4: twee namen, één rij | Hypothese |
-| `+` verandert de lijst, net als `append` | Moment 1, B | Slide 12 laat de nieuwe rij zien | Slide 12 nog eens, klik 3 | Hypothese |
-| `print` is geen bijwerking | Moment 2, regel 3 | Slide 8: het scherm staat buiten de functie | Vraag: "Wat verandert er buiten de functie?" | Hypothese |
-| Zuiver betekent goed, bijwerkingen zijn slecht | "Bijwerkingen zijn slecht" | Slide 8: je moet weten waar ze zitten | Een programma moet iets doen; zet de bijwerkingen aan de rand | Hypothese |
-| `append` op een eigen nieuwe lijst is een bijwerking | Opdracht 3c (vwo) | Slide 5: de nieuwe lijst is van de functie zelf | Niemand buiten de functie merkt het | Hypothese |
+| Een functie kan niets buiten zichzelf veranderen | De verrassing op slide 3 | Eerst voorspellen op slide 3, dan pas de animatie | Slide 4: twee namen, één rij | [Lu en Krishnamurthi (2024)](https://doi.org/10.1145/3649823), tabel 6 (CallsCopyStructs) |
 
 ## Materiaal
 

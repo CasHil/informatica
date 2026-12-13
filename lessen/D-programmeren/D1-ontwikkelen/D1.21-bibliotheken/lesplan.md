@@ -195,14 +195,8 @@ Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Na `import math` kun je `sqrt(16)` schrijven | Moment 2, A; `name 'sqrt' is not defined` | Zeg bij elke aanroep: eerst de bibliotheek, dan de punt | Slide 7, klik 2 en 3 | hypothese |
-| Elke bibliotheek moet je downloaden | Zoekt "random installeren" | Slide 7: de standaardbibliotheek zit bij Python | Slide 7, klik 5 | hypothese |
-| `randint(1, 6)` stopt vóór de 6 | Moment 3, B | Lees op slide 9 "including both end points" samen | Twee functies, twee afspraken: lees het | hypothese |
-| Elke functie geeft iets terug | `namen = random.shuffle(namen)`; moment 4, A | Lees bij elke functie eerst "eruit" | Slide 11 | hypothese |
-| Steeds andere uitvoer is een fout | "Mijn programma is kapot" | Slide 7, klik 5 | Opdracht 3d: wat kun je wel controleren? | hypothese |
-| `math.pi` is een functie | `math.pi()` en `'float' object is not callable` | Op de kaart: geen haakjes | De kaart | hypothese |
-| Je bestand mag heten als de bibliotheek | Bestand `random.py`, een `AttributeError` | Schrijf bij opdracht 3 `loting.py` voor | Andere bestandsnaam; vwo verklaart het in 6d | hypothese |
-| Je moet weten hoe een functie vanbinnen werkt | "Ik snap niet hoe `sqrt` werkt" | Slide 2: hoe werkt `print` vanbinnen? | Van `print` weet je het ook niet | hypothese |
+| Elke functie geeft iets terug (verwarring over waar het resultaat blijft) | `namen = random.shuffle(namen)`; moment 4, A | Lees bij elke functie eerst "eruit" | Slide 11 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 43 |
+| Alles achter een punt is een functie, ook `math.pi` | `math.pi()` en `'float' object is not callable` | Op de kaart: geen haakjes | De kaart | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 126 |
 
 ## Materiaal
 

@@ -18,7 +18,7 @@ Dit is de minitaal van de les, een stukje van een toekenning in Python. Een lett
 
 ## Opdracht 1: hoort het bij de minitaal?
 
-Schrijf ja of nee. Schrijf bij nee welk stuk niet klopt.
+**a.** Schrijf ja of nee. Schrijf bij nee welk stuk niet klopt.
 
 | woord | ja of nee | wat klopt er niet? |
 | --- | --- | --- |
@@ -28,6 +28,10 @@ Schrijf ja of nee. Schrijf bij nee welk stuk niet klopt.
 | x=0 | | |
 | =5 | | |
 | abc=100 | | |
+
+**b.** Pas één regel van de minitaal aan, zodat `x=007` wel bij de taal hoort. Schrijf de nieuwe regel op.
+
+..................................................................................
 
 ## Opdracht 2: lees het diagram
 

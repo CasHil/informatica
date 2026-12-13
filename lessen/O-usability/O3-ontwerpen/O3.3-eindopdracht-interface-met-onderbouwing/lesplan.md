@@ -185,16 +185,10 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 bij minder dan 80% go
 
 ## Misconcepties
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Een model noemen is onderbouwen | "Fitts" zonder uitleg | Slide 6, klik 1: zeg het model in eigen woorden voor | Controle 3; vraag "Wat voorspelt Fitts hier?" |
-| Een verwachting die niet klopte is mislukt | De leerling verzwijgt hem of past hem achteraf aan | Slide 6, klik 2: schrijf "klopt niet" gewoon op | Controle 2: dit is juist het sterkste deel |
-| De test bewijst dat het ontwerp goed is | "Beide testers vonden het fijn, dus het is goed" | Slide 14: doe de terugblik hardop voor | Twee testers zeggen niets over alle gebruikers |
-| Twee testers geven een percentage | "100 procent vond Boek" | Slide 14: schrijf "2 van 2" | Zoals in O2.3: "2 van 2" en wat je niet weet |
-| De partner heeft het gedaan | "Dat deed hij" | Slide 8: de onderbouwing is van jou alleen | Laat de keuze uitleggen; lukt dat niet, dan eerst een gesprek |
-| Meer tekst is beter | Lange alinea's zonder getal | Slide 6: het voorbeeld heeft vier zinnen | Vraag naar model, getal, uitslag en betekenis |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| De test bewijst dat het ontwerp goed is | "Beide testers vonden het fijn, dus het is goed" | Slide 14: doe de terugblik hardop voor | Twee testers zeggen niets over alle gebruikers | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
+| Twee testers zeggen hoe alle gebruikers het vinden ("100 procent") | "100 procent vond Boek" | Slide 14: schrijf "2 van 2" | Zoals in O2.3: "2 van 2" en wat je niet weet | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
 
 ## Materiaal
 

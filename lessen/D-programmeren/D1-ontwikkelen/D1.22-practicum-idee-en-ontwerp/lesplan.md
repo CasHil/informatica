@@ -199,15 +199,7 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 | Eis | eis | Een zin die begint met "Het programma" en die je kunt testen | "Het programma zegt hoeveel spullen één persoon heeft" | "Het moet leuk zijn" |
 | Uitbreiding | uitbreiding | Iets wat erbij kan nadat de kern werkt | Bewaren in een bestand | Een spul toevoegen |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Je begint met alles wat je wilt | Een kern met zes eisen | Slide 3: wat heb je na één les? | Doorschuiven naar de uitbreidingen is geen verlies | hypothese |
-| De kern is het saaie deel | Wil met de highscore beginnen | Moment 3 | Zonder spel is er niets om te bewaren | hypothese |
-| Een eis is een wens | Moment 2, A of B | Slide 7, klik 1: wat typ ik, wat zie ik? | Dezelfde toets bij de eigen eis | hypothese |
-| Een eis is een stukje code | "Het programma gebruikt een lijst" | Een eis begint met "Het programma" | Een eis zegt wat de gebruiker merkt (D1.9) | hypothese |
-| Ontwerpen is tijdverlies | "Mogen we al beginnen?" | Slide 6: mijlpaal 1 is het ontwerp | Zonder mijlpaal 1 begint les 2 niet | hypothese |
-| De gegevens bedenk je tijdens het typen | Stap 3 leeg | Slide 7, klik 2 | Eén voorbeeld uitschrijven met echte waarden | hypothese |
-| In een tweetal doet de beste het werk | Eén leerling schrijft alles | Slide 6: typer en meelezer | Wissel per stap; de regelvraag gaat over wat de ander typte | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -176,13 +176,7 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 300, 1 000 en 70. Heeft mind
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De bits alleen zijn genoeg | Vindt bij 1c dat breedte 7 ook klopt | Laat eerst zelf tekenen met 8 en 7 | Slide 4, klik 3 en 4 | hypothese |
-| Een plaatje is altijd vierkant | Moment 1, B (8) | Noem ook een breedte die niet gelijk is aan de hoogte | 48 bits bij breedte 8 is 6 hoog | hypothese |
-| Rood plus groen licht is bruin | Zegt bruin bij slide 10 | Laat eerst voorspellen | Licht telt op: meer licht is lichter | hypothese |
-| Meer pixels is meer kleuren | Moment 4, ja | Noem ze twee aparte keuzes | Slide 13: het gezichtje blijft twee kleuren | hypothese |
-| Vergroten maakt altijd blokkerig | "Inzoomen op een logo wordt korrelig" | Laat bij slide 17 eerst voorspellen | Een vector rekent opnieuw uit | hypothese |
-| Bits en bytes zijn hetzelfde | 307 200 bij 2a | Zeg bij elke som of het bits of bytes zijn | Zwart-wit is bits: eerst delen door 8 | hypothese |
-| Een foto is altijd even groot | "Mijn foto is maar 3 MB" | Zeg bij elke grootte "zonder compressie" | Compressie komt in C4.6 | hypothese |
+| Gekleurd licht mengt zoals verf: rood plus groen licht is bruin | Zegt bruin bij slide 10 | Laat eerst voorspellen | Licht telt op: meer licht is lichter | [Jelinek (2022)](https://doi.org/10.3390/educsci12110740), discussie (§4) |
 
 ## Materiaal
 

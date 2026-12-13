@@ -48,7 +48,7 @@ import { kantine, kantineVerbanden, kantineVragen, kantineHerstel } from './data
 <VraagPad :tabellen="kantine" :verbanden="kantineVerbanden" :vragen="kantineVragen" :herstel="kantineHerstel" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). CONTROLE 1: drie voorspellingen, ja of nee. Werkblad opdracht 1.
+ONTDEKKEN (0:03 tot 0:07). CONTROLE 1: drie voorspellingen, ja of nee. Werkblad opdracht 1.
 Casus: de schoolkantine. Daan heeft een model gemaakt: leerlingen, bestellingen, broodjes. De kantine wil drie vragen beantwoorden. Ik vraag: "Kan dit model ze aan?"
 Bij elke vraag schrijft iedereen J of N op het wisbordje en steekt dat omhoog. Pas daarna klik ik.
 Klik 1: vraag 1 staat er. De klas voorspelt. Klik 2: het pad loopt van leerlingen naar bestellingen via de lijn: ja.
@@ -68,7 +68,7 @@ layout: statement
 Dat is de vragentest. Een pad dat stopt, is een gat in het model.
 
 <!--
-ONTDEKKEN, de naam (0:08 tot 0:09). De vragentest: voor je iets bouwt, pak je de vragen die de database moet beantwoorden en volg je elk pad door het model. Stopt een pad, dan mist er een verwijzing of een kolom.
+ONTDEKKEN, de naam (0:07 tot 0:08). De vragentest: voor je iets bouwt, pak je de vragen die de database moet beantwoorden en volg je elk pad door het model. Stopt een pad, dan mist er een verwijzing of een kolom.
 Waarom: een gat vind je op papier in een minuut. Staan de tabellen er al en zitten er rijen in, dan kost herstellen veel meer.
 SQL komt nog niet aan bod. Eerst het model.
 Controle 1b, mondeling: "Je kijkt of de rijen kloppen in een gevulde database. Is dat een vragentest, ja of nee?" Goed: nee, want de vragentest doe je voordat je bouwt.
@@ -89,7 +89,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). De doelen komen na de ontdekking.
+DOELEN (0:08 tot 0:09). De doelen komen na de ontdekking.
 Waarom dit ertoe doet: bouw je een database zonder test, dan merk je pas dat hij iets niet aankan als iemand een vraag stelt. Vandaag doe je het in de goede volgorde: eerst vragen, dan model, dan bouwen, dan bewijzen.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleren we bij controle 3 en bij mijlpaal 1. Doel 2 bij controle 4 en mijlpaal 2 en 3. Doel 3 bij controle 2 en in het exit-ticket.
@@ -108,7 +108,7 @@ Elke eerste zaterdag repareren vrijwilligers kapotte spullen van bezoekers, aan 
 Past hier een tabel? Beantwoord het met de drie vragen van vorige les.
 
 <!--
-CASUS (0:10 tot 0:11). We kiezen de vorm (30 seconden, de klas antwoordt in koor): "Lijken alle reparaties op elkaar? Ja: dezelfde zes gegevens. Wat gebeurt het vaakst? Tellen per bezoeker, vrijwilliger en ruimte. Hoe erg is een tegenspraak? Erg: dan klopt een telling niet meer. Dus een tabel met regels, zoals in H2.2." De afweging met een ander paradigma schrijft de klas pas in H2.4.
+CASUS (0:09 tot 0:10). We kiezen de vorm (30 seconden, de klas antwoordt in koor): "Lijken alle reparaties op elkaar? Ja: dezelfde zes gegevens. Wat gebeurt het vaakst? Tellen per bezoeker, vrijwilliger en ruimte. Hoe erg is een tegenspraak? Erg: dan klopt een telling niet meer. Dus een tabel met regels, zoals in H2.2." De afweging met een ander paradigma schrijft de klas pas in H2.4.
 Het verhaal staat in het werkblad, met alle details: bezoekers, vrijwilligers, tafels (Fietsen in de Hal, Elektronica in Zaal 1, Kleding in Zaal 2), reparaties met voorwerp, datum en uitkomst (gerepareerd, niet gelukt, onderdeel besteld).
 Ik lees het verhaal niet voor, want de leerlingen lezen het zelf tijdens mijlpaal 1. Ik noem alleen de drie vragen van de organisator. "Gerepareerd" bij vraag 2 betekent: uitkomst gerepareerd.
 Ik zeg: "Dit zijn jullie vragen. Elk tweetal bouwt de database die ze kan beantwoorden, en bewijst het."
@@ -129,7 +129,7 @@ const stappen = [
 <Mijlpalen :nu="0" :stappen="stappen" />
 
 <!--
-DE ROUTE (0:11 tot 0:12). Er zijn drie mijlpalen. De leerlingen werken met een partner: de typer typt, de meelezer leest het model voor en bedenkt de test. Ze wisselen bij elke mijlpaal.
+DE ROUTE (0:10 tot 0:11). Er zijn drie mijlpalen. De leerlingen werken met een partner: de typer typt, de meelezer leest het model voor en bedenkt de test. Ze wisselen bij elke mijlpaal.
 Mijlpaal 1: het model op papier, afgetekend door mij. Zonder mijlpaal 1 begint niemand te typen. Ik kijk naar: entiteiten met sleutel, verbanden met 1 en N, en de vragentest op alle drie de vragen.
 Mijlpaal 2: tabellen.sql draait zonder fout en rijen.sql staat erin. Een buurtweetal kijkt mee en tekent af. Het buurtweetal zegt: "typ tabellen" en leest de verwijzingen voor.
 Mijlpaal 3: drie foute rijen geweigerd, met de melding erbij, en vraag 1 beantwoord. Ik teken af. Vraag 2 en 3 zijn huiswerk (havo). Vwo doet ze na vraag 1, als er tijd is.
@@ -156,7 +156,7 @@ const regels = [
 <PadSql :tabellen="['leerlingen', 'bestellingen', 'broodjes']" :regels="regels" :uit="kantineUit" />
 
 <!--
-VOORDOEN (0:12 tot 0:16). Ik denk hardop. De vraag: "Welke leerling bestelde welk broodje?" Het pad: leerlingen, bestellingen, broodjes. Het model is nu hersteld.
+VOORDOEN (0:11 tot 0:15). Ik denk hardop. De vraag: "Welke leerling bestelde welk broodje?" Het pad: leerlingen, bestellingen, broodjes. Het model is nu hersteld.
 Klik 1: "Ik begin niet links. Ik zoek de tabel waar de verwijzingen staan: bestellingen heeft leerling_id en broodje_id. Dat is de tabel in het midden. FROM bestellingen."
 Klik 2: "Eerste stap van het pad: naar leerlingen. De verwijzing is leerling_id in bestellingen. Links van ON staat de kolom die wijst, rechts de sleutel waar hij naartoe wijst. Beide met de tabelnaam ervoor, dan weet SQLite welke ik bedoel."
 Klik 3: "Tweede stap: naar broodjes, met broodje_id. Dezelfde vorm. Twee stappen, twee JOINs."
@@ -179,7 +179,7 @@ clicks: 1
 <Keuze :opties="['1', '2', '3', '4']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:16 tot 0:17). Doel 3. De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
+CONTROLE 2 (0:15 tot 0:17, met wij doen). Doel 3. De klas houdt de wisbordjes tegelijk omhoog. Daarna klik ik.
 Goed is C: drie. Een JOIN per stap van het pad, en vier tabellen hebben drie stappen ertussen.
 Wie D kiest, telt de tabellen. Wie B kiest, telt alleen de tabellen na de eerste twee. Wie A kiest, denkt dat alles in één JOIN kan.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 3, en tellen we hardop mee: "FROM, dan een JOIN per stap".
@@ -291,7 +291,7 @@ Ik teken af bij elk tweetal: de drie meldingen staan op het scherm en een leerli
 3. Schrijf de JOIN-regels voor het pad.
 
 <!--
-AFSLUITING (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan ook op het werkblad, vóór het namenblad.
+AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan ook op het werkblad, vóór het namenblad.
 1 (doel 1): model klanten, bestellingen en producten waarin bestellingen geen verwijzing naar producten heeft; de vraag "Welke klanten kochten een fietsbel?" Goed: de verwijzing product_id in bestellingen ontbreekt.
 2 (doel 2): vul klanten, bestellingen en producten. Goed: klanten en producten eerst, in elke volgorde, bestellingen als laatste.
 3 (doel 3): voor het pad reparaties, vrijwilligers en tafels: schrijf de twee JOIN-regels. Goed: JOIN vrijwilligers ON reparaties.vrijwilliger_id = vrijwilligers.vrijwilliger_id en JOIN tafels ON vrijwilligers.tafel = tafels.tafel.

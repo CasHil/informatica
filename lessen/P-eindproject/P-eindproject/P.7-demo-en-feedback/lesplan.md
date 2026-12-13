@@ -218,14 +218,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 | Opdrachtkaart | opdrachtkaart | Eén taak in één zin, in de woorden van de gebruiker | "Je hebt drie pakken melk gekocht. Zet ze in de lijst." | Een kaart van het takenbord |
 | Last en werk | last, werk | Last is wat de gebruiker merkt, werk is wat het de groep kost | Melk met hoofdletter: last 3, werk klein | Wat de groep leuk vindt |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een demo laat zien wat het product kan | De maker bedient of praat mee; 0 op het wisbordje bij slide 3 | Laat voorspellen hoe vaak Dewi haakt | Slide 4: als de maker bedient, haakt niemand | Hypothese |
-| De gebruiker doet iets fout | "Ze las niet goed"; moment 1, A | "Wat dacht de maker hier?" | "Als drie gebruikers dit doen, zit de fout in het programma." | Hypothese |
-| Feedback is kritiek op mij | Makers gaan in discussie | Zeg vooraf: makers verdedigen niets | Wat een klasgenoot nu vindt, vindt Dewi later niet meer | Hypothese |
-| Een goede tester zegt hoe het moet | Moment 1, D | Slide 8: het voorstel komt als laatste | De drie delen; de maker mag nee zeggen | Hypothese |
-| Alle feedback is even belangrijk | Moment 3, A, B of D; alles last 3 | Slide 14: eerst last, dan werk | "Kan de gebruiker de hoofdtaak nog doen?" | Hypothese |
-| Wat ik niet doe, is mislukt | De groep wil niets laten liggen | Slide 14: laten is een keuze | In P.8 gaat het in het plan, in P.9 in de README | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

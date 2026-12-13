@@ -174,12 +174,8 @@ Vooruitblik: "Volgende les bouw je een eigen model van iets uit een ander vak. D
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Vijf runs is genoeg | Exit-ticket vraag 1 | Laat op slide 4 eerst voorspellen | Slide 4: van 1,2 tot 28,0 | hypothese |
-| Het gemiddelde vat de proef samen | Moment 2, A | Vraag bij elke proef naar de kleinste en de grootste uitkomst | Slide 6: 76,3 past bij geen enkele run | hypothese |
-| Twee instellingen tegelijk veranderen is handig | Moment 3, B, C of D | Vraag bij elke tabel welke instellingen verschillen | Slide 9: "het vaccin of de contacten?" | hypothese |
-| Een simulatie bewijst wat er echt gebeurt | Moment 4, B | Laat elke conclusie beginnen met "in dit model" | Slide 13 | hypothese |
-| Een seed kiezen is eerlijk meten | `seed=1` in elke proef | Zeg dat een seed is om te controleren | Opdracht 2d | hypothese |
-| Meer runs maakt het model juister | "500 is altijd beter" | Zeg op slide 4 dat het gemiddelde rustiger wordt | Het model blijft het model | hypothese |
+| Een paar runs zijn representatief voor het model (vijf runs is genoeg) | Exit-ticket vraag 1 | Laat op slide 4 eerst voorspellen | Slide 4: van 1,2 tot 28,0 | [Tversky en Kahneman (1971)](https://doi.org/10.1037/h0031322), blz. 105 (samenvatting) |
+| Twee instellingen tegelijk veranderen is handig | Moment 3, B, C of D | Vraag bij elke tabel welke instellingen verschillen | Slide 9: "het vaccin of de contacten?" | [Peteranderl en Edelsbrunner (2020)](https://doi.org/10.3389/fpsyg.2020.531565), inleiding, over 'understanding' van confounded vergelijkingen |
 
 ## Materiaal
 

@@ -18,11 +18,15 @@ Alle code is uitgevoerd met Python 3.15; de foutmeldingen zijn die van 3.11 en n
 
 ## Opdracht 1
 
-**a.** (T1) `class Bonusrekening(Rekening):`
+**a.** (T1) `False` en `20`. Het saldo na de opname zou 20 - 150 = -130 zijn, en dat is onder -100. Dus de opname mislukt en het saldo blijft 20. Veelgemaakte fout: `True` en `-130` (de grens van -100 niet gelezen).
 
-**b.** (T1) `self.saldo = self.saldo + bedrag + bedrag // 10`
+**b.** (T1) Zet de grens op -130 of lager, bijvoorbeeld `< -150`. Dan lukt de opname: het programma print `True` en `-130`. Veelgemaakte fout: het getal 150 in het programma aanpassen in plaats van de grens in de klasse.
 
-**c.** (T1) 133: 100 + 30 + 30 // 10 = 100 + 30 + 3.
+**c.** (T1) `class Bonusrekening(Rekening):`
+
+**d.** (T1) `self.saldo = self.saldo + bedrag + bedrag // 10`
+
+**e.** (T1) 133: 100 + 30 + 30 // 10 = 100 + 30 + 3.
 
 Veelgemaakte fouten: 130 (de eigen `storten` van de subklasse niet gebruikt), 100 (de storting niet gezien) en 163 (10 procent van 100 in plaats van van 30).
 

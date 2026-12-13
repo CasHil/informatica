@@ -164,11 +164,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Slim is snel | Moment 4, A | Stel bij elk voorbeeld de test, noem geen snelheid | Een rekenmachine is snel en heeft vaste regels | hypothese |
-| Een lang gesprek bewijst intelligentie | Eerste stemming over P | Eerst stemmen, dan de onverwachte vraag | Slide 5 | hypothese |
-| AI is een robot | Tekent een mensfiguur | Kies voorbeelden die alleen software zijn | AI is gedrag, een robot is een lichaam | hypothese |
-| Intelligent gedrag betekent leren | Noemt het schaakprogramma geen AI | Benoem op slide 9 gedrag zonder leren | Schaakprogramma: regels van mensen | hypothese |
-| Automatisch is intelligent | Moment 2, C | Vraag steeds "wat is hier nieuw?" | De lift heeft één regel per knop | hypothese |
+| AI is een robot | Tekent een mensfiguur | Kies voorbeelden die alleen software zijn | AI is gedrag, een robot is een lichaam | [Mertala e.a. (2022)](https://doi.org/10.1016/j.caeai.2022.100095), §4.1 en §4.2 |
+| Wat automatisch en zelfstandig gaat, is AI | Moment 2, C | Vraag steeds "wat is hier nieuw?" | De lift heeft één regel per knop | [Mertala e.a. (2022)](https://doi.org/10.1016/j.caeai.2022.100095), §4.1 |
 
 ## Materiaal
 

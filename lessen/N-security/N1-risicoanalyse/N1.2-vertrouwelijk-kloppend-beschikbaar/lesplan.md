@@ -164,13 +164,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 | Wat een maatregel kost | afweging | Een maatregel verhoogt de ene eigenschap en kan een andere verlagen | Versleutelen: geheim omhoog, bereikbaar omlaag | Een maatregel waar alles omhoog gaat |
 | Het deel van de tijd dat het werkt | beschikbaarheidspercentage | Het deel van de tijd dat het systeem werkt | 99,9% is 8,76 uur uitval per jaar | De uitvaltijd zelf |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Alles is even belangrijk | Overal ongeveer 3, 3 en 4 bij slide 3 | Precies tien punten laten verdelen (slide 3) | Slide 4: het weer en het dossier naast elkaar | Hypothese |
-| Een maatregel is altijd goed | C bij moment 3 | Bij elke klik laten voorspellen wat omlaag gaat (slide 8) | Slide 8: elke stap kost een eigenschap | Hypothese |
-| Veilig is hetzelfde als goed | "Alleen de eigen arts mag erbij, perfect" bij slide 8 | Bij elke stap vragen wie er nu niet bij kan | Slide 8, klik 2: bereikbaar is bijna weg | Hypothese |
-| 99% is bijna 100%, dus genoeg | Schat een paar minuten bij slide 11 | Eerst laten schatten, dan rekenen | Slide 11: 87,6 uur is ruim 3,5 dag | Hypothese |
-| Beschikbaarheid gaat alleen over de computer | Noemt alleen "de server is stuk" | Een voorbeeld met een kwijte sleutel of een afwezige bewaker (moment 3) | Ook een kwijte sleutel maakt iets onbereikbaar | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

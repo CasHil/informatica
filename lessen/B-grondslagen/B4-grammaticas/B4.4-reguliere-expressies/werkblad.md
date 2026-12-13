@@ -14,11 +14,21 @@ Een patroon past bij een woord als het **hele** woord eraan voldoet. Dit zijn de
 | `\|` | of | `ja\|nee` past bij ja en bij nee |
 | `[ ]` | één teken uit de rij | `[0-9]` is één cijfer, `[a-c]` is a, b of c |
 
-## Opdracht 1: een patroon voor een postcode
+## Opdracht 1: voorspel, pas aan en schrijf een postcodepatroon
+
+**a.** Voorspel of het patroon `[A-Z][A-Z]` bij deze woorden past.
+
+| woord | past? |
+| --- | --- |
+| AB | ja / nee |
+| ABC | ja / nee |
+| ab | ja / nee |
+
+**b.** Pas het patroon aan, zodat ook A past. ABC en ab mogen niet passen. ........................
 
 Een Nederlandse postcode heeft vier cijfers en twee hoofdletters, zoals `1234 AB`. De spatie mag ook ontbreken: `1234AB`. Het eerste cijfer is geen 0, dus het patroon begint met `[1-9]`. Elke combinatie van twee hoofdletters mag.
 
-**a.** Schrijf het hele patroon op. ........................................................
+**c.** Schrijf het hele patroon op. ........................................................
 
 ## Opdracht 2: past het woord?
 
@@ -61,7 +71,7 @@ def past(patroon, tekst):
 | `(ha)+` | hahah | | |
 | `a+b+` | aab | | |
 
-**b.** Test je postcodepatroon uit opdracht 1. Voorspel eerst.
+**b.** Test je postcodepatroon uit opdracht 1c. Voorspel eerst.
 
 | woord | mijn voorspelling | uitkomst |
 | --- | --- | --- |

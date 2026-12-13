@@ -211,13 +211,7 @@ Na de les: vraag 1 goed … % (helpen of uitleggen … %), vraag 2 drie delen go
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| "Vind je het duidelijk?" is een test | De gespreksleider stelt alleen die vraag | Slide 3 tot 5: eerst voorspellen en kijken | Slide 4, klik 8 en 9: "ja hoor" na vijf momenten | Hypothese |
-| Als de tester vastzit, moet je helpen | Moment 1, A of C; de maker praat mee | Slide 7, regel 3 | De echte gebruiker heeft jou ook niet naast zich | Hypothese |
-| Een waarneming is wat je ervan vindt | "De tester snapt het niet" | Slide 9: de notitie heeft geen oordeel | Moment 2: wat zag of hoorde je? | Hypothese |
-| Een tester die iets niet snapt, is dom | Opmerkingen over de tester in het rapport | Slide 9: "Ria is niet het probleem" | Het probleem zit in het product | Hypothese |
-| Vaak is hetzelfde als erg | Moment 4, B; moment 3, A | Slide 2 en 9: de drie vragen | Slide 15 | Hypothese |
-| Twee testers vinden alles | "We hebben alles gevonden" | Opdracht 4e | Vwo opdracht 5: twee testers vinden ongeveer de helft | Nielsen en Landauer (1993) |
-| Klasgenoten zijn net zo goed als de echte gebruiker | Alle testers uit de eigen klas | Opdracht 4e | Mag, maar het rapport zegt het | Hypothese |
+| Twee testers vinden alles | "We hebben alles gevonden" | Opdracht 4e | Vwo opdracht 5: twee testers vinden ongeveer de helft | [Schmettow (2012)](https://doi.org/10.1145/2133806.2133824), blz. 66 |
 
 ## Materiaal
 

@@ -167,12 +167,9 @@ Na de les: vraag 1 goed … %. Vraag 2 alle vier … %, drie … %, minder … %
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het is alleen strafbaar als je iets kapotmaakt | Moment 1, A | Versie 2 vóór de naam (slide 4) | Versie 2: geen schade, wel strafbaar | Hypothese |
-| Goede bedoelingen maken het goed | "Hij wilde het alleen vertellen" | Laat versie 3 eerst zelf beoordelen | Slide 11: de toestemming blijft ontbreken | Hypothese |
-| Alleen strafbare dingen kosten geld | Moment 2, C | Noem op slide 8 de twee sporen | Strafrecht en aansprakelijkheid zijn twee sporen | Hypothese |
-| Wie een fout maakt, hoeft nooit te betalen | Moment 2, D | De vier vragen bij elk voorbeeld | Loop de vier vragen door | Hypothese |
-| Een gevonden gat mag je uitproberen | Moment 3, C | Zeg op slide 12 dat je niet zelf zoekt | Klik 1: niet meer doen dan nodig | Hypothese |
-| Als je jong bent, kan er niets gebeuren | Opdracht 4 | De leeftijdsgrenzen in opdracht 4 | Strafbaar vanaf 12, zelf betalen vanaf 14 | Hypothese |
+| Het is alleen strafbaar als je iets kapotmaakt | Moment 1, A | Versie 2 vóór de naam (slide 4) | Versie 2: geen schade, wel strafbaar | [Wetboek van Strafrecht art. 138ab, OM](https://www.om.nl/onderwerpen/cybercrime/hack_right/wetsartikel-computervredebreuk), tekst van art. 138ab lid 1 |
+| Goede bedoelingen maken het goed | "Hij wilde het alleen vertellen" | Laat versie 3 eerst zelf beoordelen | Slide 11: de toestemming blijft ontbreken | [Wetboek van Strafrecht art. 138ab, OM](https://www.om.nl/onderwerpen/cybercrime/hack_right/wetsartikel-computervredebreuk), tekst van art. 138ab lid 1 |
+| Een gevonden gat mag je uitproberen | Moment 3, C | Zeg op slide 12 dat je niet zelf zoekt | Klik 1: niet meer doen dan nodig | [Wetboek van Strafrecht art. 138ab, OM](https://www.om.nl/onderwerpen/cybercrime/hack_right/wetsartikel-computervredebreuk), tekst van art. 138ab lid 1 |
 
 ## Materiaal
 

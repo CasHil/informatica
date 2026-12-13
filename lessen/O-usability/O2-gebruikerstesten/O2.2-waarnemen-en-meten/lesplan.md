@@ -165,13 +165,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Meetregels zijn overbodig | "We zien het wel" bij slide 3 | Laat eerst opschrijven wanneer de klok start | Slide 3, klik 13: 125 en 115 seconden | hypothese |
-| De klok start als de tester "begint" | Moment 5 | Slide 6: start is iets wat je ziet | "Zou een tweede waarnemer dit zien?" | hypothese |
-| Terug is een fout | Moment 4, A | Slide 6: "Terug telt niet" | Terug is herstel; zet het als opmerking | hypothese |
-| Tevredenheid kun je niet meten | "Dat is gewoon een mening" | Slide 8, vierde rij | Vaste vragen en een vaste rekenregel geven een getal | hypothese |
-| Een percentage bij vijf testers is netter | "80% slaagt" | Slide 8: "x van 5 testers" | Eén tester is al 20% | hypothese |
-| Het gemiddelde is altijd het eerlijkst | Opdracht 4d | Zet de tijden eerst op volgorde | Eén uitschieter trekt het gemiddelde mee | hypothese |
-| Een SUS-score is een percentage | "72,5%" bij opdracht 3 | Slide 10: "score van 0 tot 100" | Het is een score, geen percentage | hypothese |
+| Een SUS-score is een percentage | "72,5%" bij opdracht 3 | Slide 10: "score van 0 tot 100" | Het is een score, geen percentage | [Lewis (2018)](https://doi.org/10.1080/10447318.2018.1455307), §1.3, Scoring the SUS |
 
 ## Materiaal
 

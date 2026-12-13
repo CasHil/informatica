@@ -180,12 +180,7 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Elke notitie is een probleem | Moment 1, A; tien rijen bij opdracht 2 | Slide 4 zonder uitleg, daarna slide 7 | De oorzaak bepaalt de rij | hypothese |
-| Meer testers betekent ernstiger | Ernst 4 voor "iedereen zoekt even" | Koppel de ernst aan de drie vragen | De score telt de testers apart | hypothese |
-| De score is een wet | Moment 3, A of B | Slide 9: "geen wet" | Slide 11: een ramp gaat altijd mee | hypothese |
-| 3 van 4 is 75% van de gebruikers | Opdracht 5a | Slide 7: "4 van 5", geen percentage | Je weet wat je zag, niet hoe vaak het in het echt gebeurt | hypothese |
-| Een verbeterpunt is een wens | Moment 4, A; exit-ticket vraag 4 | Slide 13: "Wat is er vaag?" | Drie delen, bewijs met een getal | hypothese |
-| Opgeven is een ander probleem | Moment 1, B | Vraag eerst naar de oorzaak | Opgeven is een ernstiger gevolg van hetzelfde probleem | hypothese |
+| 3 van 4 testers is 75% van de gebruikers | Opdracht 5a | Slide 7: "4 van 5", geen percentage | Je weet wat je zag, niet hoe vaak het in het echt gebeurt | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
 
 ## Materiaal
 

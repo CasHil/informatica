@@ -181,13 +181,7 @@ Na de les: vraag 2 goed … %, `return` in plaats van `yield` … %, anders … 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `map` rekent meteen alles uit | A of B op slide 3 | Laat eerst voorspellen | Slide 4: pas bij `next` verschijnt `reken` | Hypothese |
-| Een recept kun je opnieuw gebruiken | 2c: twee keer `[1, 4, 9]` | Laat de laatste klik van slide 4 voorspellen | Het recept is op; maak een nieuwe `map` | Hypothese |
-| `return` en `yield` zijn hetzelfde | `return n` in `even()` | "`return` stopt, `yield` pauzeert" (slide 9) | Slide 9, klik 4 | Hypothese |
-| Elke `next` begint opnieuw | Moment 2, A | Vraag op slide 9: "Waar staat de functie nu?" | Slide 9, klik 5 tot en met 7 | Hypothese |
-| `return test()` in plaats van `return test` | Exit-ticket vraag 3 | "Zonder haakjes geef je de functie zelf" (slide 11) | Slide 11, klik 3 | Hypothese |
-| Lui rekenen is altijd sneller | Opdracht 5c | Laat 5c maken voor je er iets over zegt | Een som over alles moet toch alles uitrekenen | Hypothese |
-| `groter_dan(50)` geeft een getal | Wil `groter_dan(50) + 1` doen | Teken de machine (slide 12) | Het is een machine; roep hem aan met een getal | Hypothese |
+| Een functie kun je niet als waarde teruggeven: je moet haar aanroepen, dus `return test()` | Exit-ticket vraag 3 | "Zonder haakjes geef je de functie zelf" (slide 11) | Slide 11, klik 3 | [Lu en Krishnamurthi (2024)](https://doi.org/10.1145/3649823), tabel 7 (FunNotVal) |
 
 ## Materiaal
 

@@ -189,13 +189,7 @@ Na de les: vraag 1 goed … %. Vraag 2: erin en eruit goed … %, `print` bij er
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Je typt door tot het af is | Voert pas aan het eind uit | Laat op slide 9 zien dat het geraamte meteen draait | "Wanneer heb je voor het laatst uitgevoerd?" | hypothese |
-| Een deeltaak is een regel code | Moment 1; "Maak een variabele score" | Laat elke deeltaak met een werkwoord beginnen | "Welke klus hoort hierbij?" | hypothese |
-| Er is één goede opdeling | Gumt de eigen boom uit | Zeg op slide 4 dat verschillen goed zijn | Elke deeltaak doet één ding: dat is de eis | hypothese |
-| Een voorlopige versie mag alles zijn | Moment 3, B of C; `None` op het scherm | Lees eerst de kaart: wat komt eruit? | De kaart bepaalt wat de voorlopige versie teruggeeft | hypothese |
-| Je test een functie met het hele programma | Slaat de losse test over | Noem op slide 11 eerst de verwachte uitkomst | Slide 11, klik 1 | hypothese |
-| De uitkomst van een functie is vanzelf beschikbaar | `gemiddelde(cijfers)` zonder toekenning | De ophaalvraag op slide 2 | Terug naar slide 2 | hypothese |
-| Alles moet een functie worden | Een functie voor één `print` | Noem de vuistregel op slide 7 | Eén of twee regels mogen in het hoofdprogramma | hypothese |
+| De uitkomst van een functie is vanzelf beschikbaar | `gemiddelde(cijfers)` zonder toekenning | De ophaalvraag op slide 2 | Terug naar slide 2 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 38; [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 43 |
 
 ## Materiaal
 

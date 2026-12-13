@@ -184,11 +184,7 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Geen melding betekent dat het goed is | Levert in zodra het draait | Eerst laten voorspellen (slide 4) | Slide 4, klik 3: 3.0 zonder melding | hypothese |
-| De fout zit op de regel die de melding noemt | Moment 2, B | "Is regel 5 fout?" (slide 9) | Slide 9, klik 4: de oorzaak zit bij de aanroep | hypothese |
-| Een melding lees je van boven naar beneden | "Regel 12" bij exit-ticket vraag 2 | Zeg op slide 9 waarom je onderaan begint | "Begin onderaan" | hypothese |
-| Debuggen is iets veranderen tot het werkt | Verandert drie dingen tegelijk | Eerst het vermoeden met "want" (slide 11) | "Welke van de drie hielp?" | hypothese |
-| Weg bij mijn invoer is weg | Test alleen de eerste invoer | Slide 11, klik 7: een tweede invoer | Opdracht 4e tot en met 4g | hypothese |
+| Debuggen is iets veranderen tot het werkt | Verandert drie dingen tegelijk | Eerst het vermoeden met "want" (slide 11) | "Welke van de drie hielp?" | [Michaeli en Romeike (2019)](https://doi.org/10.1109/educon.2019.8725282), samenvatting; [Murphy e.a. (2008)](https://doi.org/10.1145/1352135.1352191), samenvatting |
 
 ## Materiaal
 

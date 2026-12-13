@@ -174,12 +174,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, "heel snel" of "heel groot" �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een grote factor maakt het exponentieel (1000n) | Moment 2, D | Vraag bij elke optie "waar staat n?" | Verdubbel n: 1000n wordt maar twee keer zoveel | hypothese |
-| Exponentieel is gewoon heel snel groeien | "Het groeit heel hard" op het exit-ticket | Noem het woord altijd met "n in de macht" | Vraag waar n staat; proefje 2 | hypothese |
-| Elke n erbij telt een vast aantal op | Moment 4, B | Laat eerst voorspellen op slide 6 | De verdubbelrij op het bord | Wagenaar en Sagaria (1975), Perception & Psychophysics 18 |
-| Een snellere computer lost het op | Bij slide 14 | Laat de tijdmuur zien voor de snellere computer ter sprake komt | 1000 keer sneller is maar 10 erbij (opdracht 3c) | hypothese |
-| Een klein getal in de tabel is een snel algoritme | Opdracht 2c | Vraag bij elke tabel "en bij grotere n?" | Verdubbel door tot de getallen elkaar inhalen | hypothese |
-| Een traag algoritme betekent een moeilijk probleem | "Teams tellen is een moeilijk probleem" | Zeg steeds "dit algoritme" | G1.3 gaat over problemen zonder snelle aanpak | hypothese |
+| Elke n erbij telt een vast aantal op | Moment 4, B | Laat eerst voorspellen op slide 6 | De verdubbelrij op het bord | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
+| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | Bij slide 14 | Laat de tijdmuur zien voor de snellere computer ter sprake komt | 1000 keer sneller is maar 10 erbij (opdracht 3c) | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
 
 ## Materiaal
 

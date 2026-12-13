@@ -177,12 +177,8 @@ Vooruitblik: "Volgende les schrijf je zelf op waarom jouw ontwerpkeuzes werken. 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een verwachting is een gevoel | "Gebruikers vinden het fijn" | Blad 1: "een aantal bij een taak" | Moment 1: welk getal kun je tellen? | hypothese |
-| Een test bevestigt je ontwerp | Overal "klopt" | Blad 1 heeft de kolom "Klopt het?" | Studieplek: een verwachting die niet klopt, leert je het meest | hypothese |
-| Als de tester vastloopt, help je | De computer zegt iets | Testers met de rug naar het prototype; jij zwijgt ook | Slide 2: zwijgen en opschrijven | hypothese |
-| De taak mag een aanwijzing zijn | Moment 2, A of D | Blad 1: "zonder te zeggen hoe" | De taak zegt wat de tester wil, niet hoe | hypothese |
-| Bij twee testers kun je een percentage geven | "100 procent vond het" | Schrijf "2 van 2" | Je zegt wat je zag, niet hoe vaak het gebeurt | hypothese |
-| Versie 2 is versie 1, maar mooier | Zelfde scherm, andere kleuren | Blad 3: "Bij welk verbeterpunt?" | Mijlpaal 4: een verandering hoort bij een verbeterpunt | hypothese |
+| Je ziet in een test vooral wat je ontwerp bevestigt | Overal "klopt" | Blad 1 heeft de kolom "Klopt het?" | Studieplek: een verwachting die niet klopt, leert je het meest | [Nickerson (1998)](https://doi.org/10.1037/1089-2680.2.2.175), samenvatting |
+| Twee testers zeggen hoe alle gebruikers het vinden ("100 procent") | "100 procent vond het" | Schrijf "2 van 2" | Je zegt wat je zag, niet hoe vaak het gebeurt | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
 
 ## Materiaal
 

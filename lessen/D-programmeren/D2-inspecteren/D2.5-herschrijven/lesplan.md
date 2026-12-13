@@ -181,13 +181,7 @@ Is minder dan 80% goed bij vraag 3, begin D2.6 dan met de wisbordvraag: "Wanneer
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Herschrijven is elke verandering aan code | Moment 1, A of D | Wens en herschrijven naast elkaar (slide 7) | "Verandert er een test?" | hypothese |
-| Alle tests slagen, dus het is goed | Vindt de poging van Noor klaar | Eerst laten voorspellen (slide 4) | Slide 4, klik 2; slide 9, klik 1 | hypothese |
-| Hetzelfde getal is dezelfde constante | Vervangt ook de 12 op regel 32 | Vraag waarom regel 32 er niet bij hoort | Slide 4, klik 3; opdracht 3c | hypothese |
-| Kleine stappen kosten te veel tijd | Moment 2, A | "Groen of rood?" na elke stap (slide 9) | Slide 11: in tien seconden terug | hypothese |
-| Bij een rode test ga je zoeken | Moment 3, A | Vóór de stap was het groen (slide 11) | Terugdraaien | hypothese |
-| Een test die in de weg zit, pas je aan | Moment 2, D; moment 3, B | Bij herschrijven veranderen tests niet (slide 7) | Alleen een wens verandert een test | hypothese |
-| Meer functies is altijd beter | Maakt een functie voor elke regel | Noem opdracht 4d bij slide 9 | Opdracht 4d | hypothese |
+| Een herschrijving die er hetzelfde uitziet, doet hetzelfde | Vindt de poging van Noor klaar | Eerst laten voorspellen (slide 4) | Slide 4, klik 2; slide 9, klik 1 | [Oliveira e.a. (2023)](https://doi.org/10.1145/3587102.3588840), samenvatting en tabel 1 |
 
 ## Materiaal
 

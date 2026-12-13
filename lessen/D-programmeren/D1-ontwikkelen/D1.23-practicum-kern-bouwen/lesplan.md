@@ -195,13 +195,8 @@ Na de les: vraag 1 goed … %, `print` of de verkeerde soort … %. Vraag 2 met 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Eerst alles typen gaat sneller | Twintig regels zonder uitvoeren | Slide 3: 31 regels tegenover 6 | "Wanneer werkte het voor het laatst?" | hypothese |
-| Testen is kijken of het goed voelt | Klikt het menu door zonder verwachting | Slide 7, klik 0 | "Welke uitkomst had je opgeschreven?" | hypothese |
-| Werkt het gewone geval, dan werkt het | Moment 4, A, B of D | Slide 7, klik 1 | Slide 7, klik 2: het randgeval vond een tweede fout | hypothese |
-| De fout zit waar ik hem zie | Moment 5, B of C | Slide 3 | Zoek waar iets veranderd is | hypothese |
-| Een voorlopige versie mag alles teruggeven | Slide 2, D | Slide 2: de kaart bepaalt de soort | Pak de functiekaart erbij | hypothese |
-| Proefgegevens zijn vals spelen | Moment 3; "De gebruiker moet het toch typen?" | Slide 6 | Het toevoegen test je apart | hypothese |
-| Na een reparatie alleen de mislukte test opnieuw | Voert één test uit | Slide 7, klik 4 | Laat alle tests opnieuw uitvoeren | hypothese |
+| Testen is kijken of het goed voelt | Klikt het menu door zonder verwachting | Slide 7, klik 0 | "Welke uitkomst had je opgeschreven?" | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), samenvatting |
+| Werkt het gewone geval, dan werkt het | Moment 4, A, B of D | Slide 7, klik 1 | Slide 7, klik 2: het randgeval vond een tweede fout | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 3 (lack of systematic testing) |
 
 ## Materiaal
 

@@ -174,12 +174,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het aantal enen bepaalt de waarde | Moment 1, A; opdracht 3c | Slide 9: noem bij elke kaart de waarde | 1000 is meer dan 0111 | hypothese |
-| Je leest van rechts naar links | Moment 1, B; moment 2, D | Zeg dat de kaart van 8 links ligt | Net als de duizendtallen bij 3407 | hypothese |
-| De nul mag je weglaten | 10101 voor 37 | Noem elke dichte kaart hardop een 0 | Slide 11, klik 3 | hypothese |
-| 256 is het grootste getal in een byte | Exit-ticket vraag 3 | Slide 13: het grootste is één minder | 256 getallen, en 0 is er een van | hypothese |
-| Romeins werkt ook met plekken | "Is de X in XIV hetzelfde als de 1 in 14?" | Slide 17 | Een X is altijd 10 | hypothese |
-| Binair is een ander getal | "Is 1101 iets anders dan 13?" | Zeg "het binaire getal" en "het decimale getal" | Hetzelfde getal, anders geschreven, zoals 13 en XIII | hypothese |
+| Het aantal enen bepaalt de waarde | Moment 1, A; opdracht 3c | Slide 9: noem bij elke kaart de waarde | 1000 is meer dan 0111 | [Herman e.a. (2011)](https://doi.org/10.1080/08993408.2011.611712), samenvatting (alleen de samenvatting gelezen) |
 
 ## Materiaal
 

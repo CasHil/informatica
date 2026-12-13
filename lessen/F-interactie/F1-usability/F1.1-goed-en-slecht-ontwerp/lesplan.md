@@ -159,11 +159,7 @@ Na de les: vraag 1 alle drie de delen … %. Vraag 2 "het ontwerp" … %, "de ge
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| "Dat ligt aan mij, ik ben er niet handig in" | Zegt "ik snap het niet" in plaats van wat er gebeurde | Laat eerst de deur kiezen (slide 6) | Slide 9: als bijna iedereen trekt, ligt het aan de deur | Norman (zie Materiaal) |
-| Slecht ontwerp is lelijk ontwerp | Klachten als "het is lelijk" | Laat klachten in drie delen schrijven (slide 15) | Een mooi scherm kan verwarrend zijn, een lelijk scherm duidelijk | hypothese |
-| Een goede gebruiker leest de handleiding | Moment 2, D | Vraag bij de deur wie een handleiding las | "Wie las de handleiding van een deur?" | hypothese |
-| Elke klacht hoort bij precies één vraag | Raakt gefrustreerd bij klacht 5 | Zeg vooraf dat het een ruwe indeling is (slide 11) | Een grensgeval mag twee antwoorden hebben | hypothese |
-| Een ontwerp is af als het werkt | Zegt "het werkt toch?" | Vraag bij de deur of opengaan genoeg is | De deur ging open, maar niet zoals je verwachtte | hypothese |
+| Een mooi scherm is ook een bruikbaar scherm (slecht ontwerp is lelijk ontwerp) | Klachten als "het is lelijk" | Laat klachten in drie delen schrijven (slide 15) | Een mooi scherm kan verwarrend zijn, een lelijk scherm duidelijk | [Tractinsky, Katz en Ikar (2000)](https://doi.org/10.1016/S0953-5438(00)00031-X), samenvatting (schoonheid beïnvloedt het oordeel over bruikbaarheid, echte bruikbaarheid niet) |
 
 ## Materiaal
 

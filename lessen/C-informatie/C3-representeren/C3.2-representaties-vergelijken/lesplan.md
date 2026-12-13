@@ -168,11 +168,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een dubbele sleutel geeft een foutmelding | Slide 3, D | Slide 3: eerst voorspellen | Slide 4: de waarde wordt zonder melding overschreven | hypothese |
-| Een dictionary kan alles wat een lijst van dictionaries kan | Moment 5, dictionary | Slide 12: vraag 1 eerst | "Heeft elk ding meer gegevens?" | hypothese |
-| De lus bekijkt de helft | Moment 3, B | Slide 10: zoek steeds de laatste | De laatste kaart is wat je zeker weet | hypothese |
-| Opzoeken kost in elke vorm even veel | Slide 5: twee gelijke getallen | Slide 5: eerst voorspellen | De dictionary blijft op 1 | hypothese |
-| De snelste vorm is altijd de beste | Opdracht 2a of 4a: dictionary | Slide 12: het tegenvoorbeeld | Een dictionary heeft één waarde per sleutel | hypothese |
+| Een dubbele sleutel geeft een foutmelding | Slide 3, D | Slide 3: eerst voorspellen | Slide 4: de waarde wordt zonder melding overschreven | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 4 (Ragonis en Ben-Ari, 2005) |
 
 ## Materiaal
 

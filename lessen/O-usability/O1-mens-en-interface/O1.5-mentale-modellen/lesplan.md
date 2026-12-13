@@ -158,11 +158,7 @@ Deze les is alleen voor vwo. Een havoleerling die de les wil volgen, doet de bas
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wie iets fout doet, is dom of let niet op | "Daan moet beter kijken" | Slide 9: het foute model wordt steeds bevestigd | Het plaatje in zijn hoofd is logisch | hypothese |
-| Een mentaal model is altijd fout | "Een gebruiker snapt het nooit" | Zeg op slide 14 dat Sams model bijna altijd klopt | Een model is goed of fout voor één systeem | hypothese |
-| De fout zit in het scherm of in de gebruiker | De leerling zoekt één schuldige | Laat op slide 11 de dozen per klik vullen | De fout zit tussen twee dozen | hypothese |
-| Een handleiding lost het op | "Leg het gewoon uit" | Vraag bij moment 3: "Wat staat er nu anders op het scherm?" | Niemand leest een handleiding voor een sleepactie | hypothese |
-| Een grotere of fellere knop is een verbetering | "Maak de knop groter" | Vraag bij moment 4 naar wat de knop laat zien | Het model verandert alleen als de interface iets anders laat zien | hypothese |
+| Wie iets fout doet, is dom of let niet op | "Daan moet beter kijken" | Slide 9: het foute model wordt steeds bevestigd | Het plaatje in zijn hoofd is logisch | [Kempton (1986)](https://doi.org/10.1207/s15516709cog1001_3), samenvatting |
 
 ## Materiaal
 

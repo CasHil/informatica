@@ -196,16 +196,7 @@ Slide 21: "Eerst het interview, daarna maken we er eisen van."
 | Context | context | De wereld van de gebruiker: wie meedoet, welke woorden en gegevens | De contextkaart van Noor | De oplossing die je zelf bedenkt |
 | Probleemstelling | probleemstelling | Eén zin met wie, situatie, wat misgaat en gevolg, zonder oplossing | "Noor weet bij regen te laat wie er komt, waardoor …" | "Een app voor de trainer" |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Het begint met een idee voor een app | "Wij maken een app voor …" | Slide 4: iedereen tekent, niemand vraagt | "Wat weet je eigenlijk over Noor?" | Hypothese |
-| De gebruiker weet wat hij nodig heeft | Moment 2, D | Slide 6: voorspellen wat Noor zegt | Haar wens (rooster, chat) had ze al | Fitzpatrick, *The Mom Test* (2013) |
-| "Zou een app je helpen?" is een goede vraag | Moment 2, B | Slide 11: noem zelf geen oplossing | Het antwoord is altijd ja | Fitzpatrick, *The Mom Test* (2013) |
-| Wij zijn zelf de gebruiker | De gebruiker zit in de groep (stap 2) | De afspraken op het werkblad | De gebruiker test het product in P.10 | Hypothese |
-| Een probleem is groot of algemeen | "Mensen zijn vergeetachtig" | De vier delen op slide 16 | Eén gebruiker, één situatie, één gevolg | Hypothese |
-| Een probleemstelling noemt de oplossing | Moment 5, A of C | De proef op slide 16 | Terug naar wat er misgaat | Hypothese |
-| Interviewen is vragen stellen tot je klaar bent | Tien vragen over het product (moment 3, exit-ticket 2) | De drie vragen van slide 11 | Terug naar de drie vragen | Hypothese |
-| Echte persoonsgegevens horen in het product | De groep wil namen van spelers erin | Afspraak 4 op het werkblad | Het product krijgt proefgegevens | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

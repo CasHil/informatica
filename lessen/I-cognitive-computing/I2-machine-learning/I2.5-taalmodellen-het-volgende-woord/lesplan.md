@@ -174,12 +174,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "voorspelt" of "past
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een taalmodel zoekt het antwoord op | Moment 4, A | Zeg op slide 6 dat de tabel een telling is, geen archief | Slide 9: het model bouwt een zin die nergens stond | hypothese |
-| Een taalmodel weet wat het zegt | "Het snapt mijn vraag" | Zeg op slide 9 dat het model alleen het laatste woord ziet | Slide 9, klik 4: na "op de" is de tabel weer dezelfde | hypothese |
-| Een taalmodel liegt | "liegt" in exit-vraag 3 | Zeg "voorspellen", niet "liegen" | Liegen vraagt een bedoeling; het model voorspelt wat past | hypothese |
-| Een model kiest altijd het waarschijnlijkste woord | Moment 2, B, C of D | Laat op slide 10 eerst voorspellen | Slide 10: dan komt steeds dezelfde zin | hypothese |
-| Kans is een gevoel | "Kat is logisch" | Zeg de kans altijd als "3 van 14" | Slide 8: de kans is geteld | hypothese |
-| Groter is slimmer | Zegt "slimmer" voor "groter" | Zeg op slide 12 "meer knoppen", niet "slimmer" | Meer knoppen is meer rekenwerk, niet meer waarheid | hypothese |
+| Een taalmodel zoekt het antwoord op | Moment 4, A | Zeg op slide 6 dat de tabel een telling is, geen archief | Slide 9: het model bouwt een zin die nergens stond | [Shoufan en Esmaeil (2026, preprint)](https://arxiv.org/abs/2602.17671), §4.3 (Search-Engine Model); [Sadidi en Prestel (2024, preprint)](https://arxiv.org/abs/2410.01354), onderdeel D |
+| Een taalmodel weet wat het zegt | "Het snapt mijn vraag" | Zeg op slide 9 dat het model alleen het laatste woord ziet | Slide 9, klik 4: na "op de" is de tabel weer dezelfde | [Sadidi en Prestel (2024, preprint)](https://arxiv.org/abs/2410.01354), onderdeel D; [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
 
 ## Materiaal
 

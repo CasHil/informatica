@@ -190,12 +190,8 @@ Noteer na de les per vraag het percentage goed. Wie vraag 1 fout heeft, maakt op
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Er is één beste structuur | Zegt "de boom, want die is het snelst" | Laat bij de duels eerst de winnaar voorspellen | Duel 2: de boom kan het niet, de rij wint | hypothese |
-| Een boom is altijd beter | Kiest de boom bij het toernooi (moment 4) | Vraag bij elk geval eerst de vorm, dan de bewerking | Slide 13: bij een kleine n beslist de elegantie | hypothese |
-| "Kan niet" betekent traag | Zet een groot getal in plaats van "kan niet" | Zeg bij slide 3 dat "kan niet" een structuur laat afvallen | Een boom heeft geen index en geen voorkant | hypothese |
-| De vorm is hetzelfde als de volgorde van gebruik | D bij moment 1 | Laat op slide 9 de vormen noemen voor de namen komen | Slide 9: de vorm is een eigenschap van de gegevens | hypothese |
-| Een rij is overal traag, een keten overal snel | Kiest de keten ook bij opvragen op index | Laat de tabel van slide 3 eerst voorspellen | Tabel, rij 2: opvragen kost in een keten 10 000 | hypothese |
-| Bij een kleine n maakt de keuze niet uit | Kiest zonder reden | Laat bij moment 4 één woord waarom zeggen | Elegant is een eis: past bij de vorm, korte code, weinig fouten | hypothese |
+| Er is één beste structuur | Zegt "de boom, want die is het snelst" | Laat bij de duels eerst de winnaar voorspellen | Duel 2: de boom kan het niet, de rij wint | [Zingaro e.a. (2018)](https://doi.org/10.1145/3230977.3231005), §4.5.1 |
+| Een boom is altijd beter | Kiest de boom bij het toernooi (moment 4) | Vraag bij elk geval eerst de vorm, dan de bewerking | Slide 13: bij een kleine n beslist de elegantie | [Zingaro e.a. (2018)](https://doi.org/10.1145/3230977.3231005), §4.5.1 |
 
 ## Materiaal
 

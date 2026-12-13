@@ -179,14 +179,7 @@ Deze les is alleen voor vwo; de differentiatie zit in de twee routes.
 | Polynomiaal | polynomiaal | Groei als een macht van n | n³ | 2ⁿ |
 | O-notatie | O-notatie | Vanaf een grens n₀ hoogstens c keer de grootste term | 3n² + 5n + 20 is O(n²) | Het precieze aantal stappen bij één n |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een snellere computer lost een traag algoritme op | Wil bij 2ⁿ een betere computer kopen | Slide 3 en 4 eerst laten voorspellen | Slide 4: × 1000 geeft maar 10 erbij | hypothese |
-| Een grote macht (n¹⁰) is erger dan exponentieel | Kiest n¹⁰ bij controle 2 | Slide 9: laat elke lijn aanwijzen | Opdracht 5: vanaf n = 59 wint 2ⁿ | hypothese |
-| De term met de grootste factor wint | Kiest 40n² boven 5n³ | Vraag op slide 11 steeds "Welke term wint bij grote n?" | Kijk bij grote n: de factor verdwijnt | hypothese |
-| O(n) is bij elke n sneller dan O(n²) | "n is altijd minder" | Slide 13: O zegt niets over kleine n | Controle 4: 100n tegen n² bij n < 100 | hypothese |
-| Machten optellen | Schrijft n² + n³ als O(n⁵) | Zeg bij slide 11: houd één term | Houd de grootste term | hypothese |
-| O is een gelijkheid | "Het is precies O(n²)" | Laat op slide 13 eerst c en n₀ zoeken | O is een bovengrens met c en n₀ | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

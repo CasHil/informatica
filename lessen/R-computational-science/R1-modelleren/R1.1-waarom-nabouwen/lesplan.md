@@ -193,12 +193,9 @@ Na de les: vraag 1 goed … %. Vraag 2: 110 … %, 150 … % (vangst vergeten), 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een model is een maquette | Moment 1, nee; "Een kleine versie" (exit-ticket, vraag 1) | Eerst rekenen, dan pas het woord (slides 4 tot 7) | Slide 7: een model kan een som of tekening zijn | hypothese |
-| Wat de computer uitrekent, is waar | Moment 6, A; −15 of 2017 zonder vraag geloven | Vraag bij jaar 8: "Wat betekent −15?" | De computer rekent de aannames door, niet de werkelijkheid | hypothese |
-| Een simulatie voorspelt de toekomst | "Dan weten we hoeveel vissen er zijn" | Zeg op slide 11: zo goed als de aannames | "Het zegt wat er gebeurt als de aannames kloppen" | hypothese |
-| De instelling is het model | Moment 5, C | Slide 13: instellingen bovenaan, de stap in regel 6 | Het model (regel 6) blijft, de instelling verandert | hypothese |
-| De groei hoort bij het beginaantal | Moment 7, 230 | Slide 10, klik 6: het nieuwe getal komt uit het oude | De groei hoort bij het getal van dat jaar | hypothese |
-| `round` verandert het getal in het geheugen | Denkt dat er 140 staat, niet 140.0 | Slide 10, klik 13 | Alleen de uitvoer wordt afgerond | hypothese |
+| Een model is een maquette | Moment 1, nee; "Een kleine versie" (exit-ticket, vraag 1) | Eerst rekenen, dan pas het woord (slides 4 tot 7) | Slide 7: een model kan een som of tekening zijn | [Gobert e.a. (2010)](https://doi.org/10.1080/09500691003720671), schaal 'Models as Exact Replicas' |
+| Wat de computer uitrekent, is waar | Moment 6, A; −15 of 2017 zonder vraag geloven | Vraag bij jaar 8: "Wat betekent −15?" | De computer rekent de aannames door, niet de werkelijkheid | [Horváth en Verhoeff (2003)](https://doi.org/10.15388/infedu.2003.03), inleiding, citaat van Knuth |
+| `round` verandert het getal in het geheugen | Denkt dat er 140 staat, niet 140.0 | Slide 10, klik 13 | Alleen de uitvoer wordt afgerond | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50 |
 
 ## Materiaal
 

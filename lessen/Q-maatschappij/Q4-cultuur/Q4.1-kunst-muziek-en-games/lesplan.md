@@ -175,12 +175,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De beste kwaliteit wint altijd | Moment 2, A | Laat eerst voorspellen (slide 4) | Slide 5: even goede nummers, steeds een andere winnaar | Salganik, Dodds en Watts (2006) |
-| De hitlijst toont wat mensen mooi vinden | "Dat nummer is gewoon beter" | Zeg op slide 6 dat het een model is | Zonder zicht wint geen nummer groot: de teller is ook een oorzaak | Hypothese |
-| Het model bewijst hoe het echt gaat | "Dus streaming maakt smaak armer" | Zeg op slide 6 wat een model wel en niet doet | Een bewering heeft een reden en een bron nodig | Hypothese |
-| Techniek is goed of slecht voor cultuur | "Streaming is slecht" | Laat op slide 12 zien dat het per groep verschilt | Erbij, weg, voor wie | Hypothese |
-| "Iedereen" is een groep | Moment 4 | Vraag "voor wie niet?" | Noem wie wint en wie verliest | Hypothese |
-| Een stellige toon is een onderbouwing | Moment 3, B of C | Doe de zin "…, want …" voor | "Waar kan een ander dat nakijken?" | Hypothese |
+| De beste kwaliteit wint altijd | Moment 2, A | Laat eerst voorspellen (slide 4) | Slide 5: even goede nummers, steeds een andere winnaar | [Salganik e.a. (2006)](https://doi.org/10.1126/science.1121066), samenvatting |
 
 ## Materiaal
 

@@ -215,14 +215,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een stellige toon is een onderbouwing | "Gamen is gewoon slecht" | Laat eerst kiezen tussen A en B | Slide 4: wat heeft B wat A niet heeft? | Hypothese |
-| "Internet" is een bron | Moment 2, B, of "Bron: Google" | Laat op slide 7 bron en jaar zien | Bron met naam, jaar en waar je het nakijkt | Hypothese |
-| Een tegenargument maakt je zwakker | Moment 1, A of D, of het ontbreekt | Zeg op slide 6 dat het weerwoord sterk maakt | Zonder tegenargument lijkt je standpunt onaf | Hypothese |
-| Een stroman als tegenargument | "Sommigen zeggen: gamen is geweldig" | Laat er bij opdracht 2 op letten | "Wie zegt dit echt, en waarom?" | Hypothese |
-| Een conclusie moet stellig zijn | Moment 3, C of D | Laat op slide 13 eerst het niveau kiezen | Wat bewijst het niet? Wat wil je nog weten? | Hypothese |
-| Een voorwaarde is "er moet iets gebeuren" | "De school moet er iets aan doen" | Noem bij opdracht 3 soort, tegenhouden en gat | Wat houdt het tegen, en wat is het gat? (Q3.1) | Hypothese |
-| Meer tekst is beter | Lange alinea's zonder feit | Controle 1 en 2 | Vraag per alinea: "Waar staat het feit?" | Hypothese |
-| Een programma heeft het gedaan | "Dat zei de AI" | De regels op slide 11 | Laat de zin uitleggen; anders eerst een gesprek | Hypothese |
+| Een tegenargument hoef je niet te noemen: het maakt je zwakker | Moment 1, A of D, of het ontbreekt | Zeg op slide 6 dat het weerwoord sterk maakt | Zonder tegenargument lijkt je standpunt onaf | [Fan (2019)](https://udspace.udel.edu/server/api/core/bitstreams/d3a41025-e0b2-4db4-bbce-00ac51e1c82a/content), pp. 3 en 40 |
 
 ## Materiaal
 

@@ -4,7 +4,11 @@ Alle code en alle uitvoer zijn met Python 3.13 gedraaid. De tests lopen eerst, d
 
 ## Opdracht 1: Bouw de kluis (M1)
 
-**a.** (T1) en **b.** (T1): het hele bestand na M1 (versie 1):
+**a.** (T1) `1590`, `False`, `False`. De pin van Noor is `"1590"`; `eva` staat niet in de dictionary; de pin van Sam is wel `"4821"`, dus `!=` geeft `False`. Veelgemaakte fout: `True` bij de tweede regel (denken dat `in` naar de pins kijkt in plaats van naar de namen).
+
+**b.** (T1) Voeg een naam toe met een pin als tekst, bijvoorbeeld `{"sam": "4821", "noor": "1590", "eva": "3317"}`. Dan print de tweede regel `True`. Veelgemaakte fout: de pin als getal (`"eva": 3317`); dat lukt hier nog, maar vergelijkt later nooit gelijk met `"3317"`.
+
+**c.** (T1) en **d.** (T1): het hele bestand na M1 (versie 1):
 
 ```python
 gebruikers = {"sam": "4821", "noor": "1590", "daan": "7305"}

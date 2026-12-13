@@ -217,14 +217,9 @@ Na de les: vraag 1 goed … %. Vraag 2: `["kat", "hond"]` … %, met regeleinde 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een programma onthoudt zijn variabelen tot de volgende keer | Voorspelt Sam en Noor op slide 3 | Laat slide 3 eerst voorspellen | Slide 3, klik 5: het geheugen wordt leeg | hypothese |
-| `write` zet zelf een regeleinde | Moment 5, B; alles op één regel bij 2d | Vraag op slide 10 wat er gebeurt zonder `+ "\n"` | Slide 10, klik 4 | hypothese |
-| `"w"` schrijft erbij | Voorspelling op slide 11; drie dieren in het exit-ticket | Laat slide 11 eerst voorspellen | Slide 11, klik 1: leeg bij het openen | hypothese |
-| Een regel is alleen de tekst die je ziet | Moment 2; lege regels; `regel == "Sam"` is nooit waar | Verklaar op slide 8 de lege regels van slide 7 | Slide 8, klik 2; opdracht 4c en 4d | hypothese |
-| `strip()` verandert de variabele zelf | `regel.strip()` op een eigen regel | Sluit aan bij `lower()` uit D1.15 | Slide 8, klik 3: bewaar de nieuwe tekst | hypothese |
-| Na het blok van `with` zijn de gegevens weg | Moment 3, D | Zeg dat alleen het bestand dichtgaat | De lijst staat nog in het geheugen | hypothese |
-| In een tekstbestand bewaar je getallen | `TypeError` bij `write(score)` | Zeg bij stap 3 dat `write` tekst wil | `str()` bij schrijven, `int()` bij lezen | hypothese |
-| Het tekstbestand staat "in het programma" | Vindt het bestand niet | Laat het programma eerst bewaren | Opdracht 2a: het bestand in de map openen | hypothese |
+| Een programma onthoudt zijn variabelen tot de volgende keer | Voorspelt Sam en Noor op slide 3 | Laat slide 3 eerst voorspellen | Slide 3, klik 5: het geheugen wordt leeg | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 5 |
+| `strip()` verandert de variabele zelf, de uitkomst hoef je niet te bewaren | `regel.strip()` op een eigen regel | Sluit aan bij `lower()` uit D1.15 | Slide 8, klik 3: bewaar de nieuwe tekst | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50; [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 38 |
+| In een tekstbestand bewaar je getallen, zonder ze om te zetten naar tekst | `TypeError` bij `write(score)` | Zeg bij stap 3 dat `write` tekst wil | `str()` bij schrijven, `int()` bij lezen | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 160 |
 
 ## Materiaal
 

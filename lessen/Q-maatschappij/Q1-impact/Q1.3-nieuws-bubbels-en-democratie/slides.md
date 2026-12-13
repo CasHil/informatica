@@ -29,7 +29,7 @@ Schrijf de letter op je wisbordje.
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit F2.2 (en Q1.1: elk effect heeft een groep). Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
-Goed: B. Wie A kiest, neemt de bubbel als feit: F2.2 zei bewust "claim". Wie C of D kiest, weet het begrip niet meer. Dan pak ik slide 13 van F2.2 erbij. Bij A vraag ik: "Wat zou je meten om het te toetsen?"
+Goed: B. Wie A kiest, neemt de bubbel als feit: F2.2 noemde het een "claim". Wie C of D kiest, weet het begrip niet meer. Dan pak ik slide 13 van F2.2 erbij. Bij A vraag ik: "Wat zou je meten om het te toetsen?"
 Brug: "Vandaag niet de vraag of bubbels bestaan. Vandaag: wat doet het delen van berichten met wat een groep weet, en dus met een democratie?"
 Tweede vraag, mondeling, uit F3.3: "Wat is een belanghebbende?" Iemand die iets wint of inlevert door een maatregel. Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling zegt het in eigen woorden na. Weet iemand het niet, dan zeg ik het woord nog één keer met een voorbeeld uit F3.3.
 -->

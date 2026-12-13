@@ -180,11 +180,7 @@ Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbe
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Je zet haakjes achter de functie die je doorgeeft | `map(dubbel(), lijst)`; moment 1, A of B | Slide 8: eerst voorspellen per rij | Zonder haakjes de functie, met haakjes de uitkomst; laat de `TypeError` zien | Hypothese |
-| `map` laat elementen vallen als de functie False geeft | Moment 2, derde regel | Zet slide 10 en 11 naast elkaar | Map zet om, filter houdt over | Hypothese |
-| `reduce` geeft een lijst | Moment 3b, ja | Slide 13: de stand per klik | Eén stand, aan het eind één waarde | Hypothese |
-| De volgorde van de argumenten doet er niet toe | `map(lijst, dubbel)` | Zeg steeds `pas_toe(lijst, bewerking)` in dezelfde volgorde | Bij `map` eerst de functie, dan de lijst; de foutmelding helpt | Hypothese |
-| `map` is altijd beter dan een lus | "De lus is slechter" | Noem opdracht 5 vooraf als vergelijking | Ze zeggen hetzelfde op een andere manier; kies wat het best leest (J2.1) | Hypothese |
+| Een functie kun je niet als waarde doorgeven: je moet haar aanroepen, dus er komen haakjes achter | `map(dubbel(), lijst)`; moment 1, A of B | Slide 8: eerst voorspellen per rij | Zonder haakjes de functie, met haakjes de uitkomst; laat de `TypeError` zien | [Lu en Krishnamurthi (2024)](https://doi.org/10.1145/3649823), tabel 7 (FunNotVal) |
 
 ## Materiaal
 

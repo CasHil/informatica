@@ -175,17 +175,7 @@ Noteer na de les per vraag het percentage goed. Antwoorden als "het kanaal is sl
 | Venster | Hoeveel pakketjes de zender per ronde mag sturen | Venster 4: hoogstens vier per ronde | Het aantal plekken in de rij van de router |
 | Time-out | Hoeveel rondes de zender wacht voor hij opnieuw stuurt | Time-out 3 op "ver weg" | De duur van de hele test |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Eén keer gelukt is goed | Stopt na één test | De test draait twintig keer; een protocol dat te vroeg klaar zegt, haalt 14 van 20 |
-| Een dubbel pakketje kun je negeren | Controle 3, antwoord A | Slide 10, klik 6 tot 8: de eerste bevestiging was kwijt |
-| Alleen nieuwe pakketjes bevestigen | 0 van 20 op wisselvallig | Opdracht 3a: de zender blijft wachten |
-| Meer sturen is veiliger | Controle 5, antwoord B | Beide zijn 20 van 20, maar het kost 51 tegen 34 berichten |
-| `remove` mag altijd | `ValueError: list.remove(x): x not in list` op "ver weg" | Eerst `if nummer in staat["open"]` |
-| Een groter venster is altijd sneller | Kiest venster 8 | Vanaf venster 4 even snel, maar meer berichten |
-| Een lange time-out is veilig | Kiest time-out 5 | Het kost rondes: 16,0 in plaats van 11,2 |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

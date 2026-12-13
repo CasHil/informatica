@@ -181,19 +181,13 @@ Na de les: vraag 1 met een plan dat klopt … %, keuze zonder reden … %, uren 
 
 ## Misconcepties
 
+Voor deze les is geen onderzoek naar misconcepties gevonden.
+
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Verantwoording | verantwoording | Waarom je dit paradigma koos, met de vijf dingen | Noors tekst op slide 3 | Een bouwverslag |
 | Tweede versie | tweede versie | Eén onderdeel of de kern in een ander paradigma | Een `filter` naast een lus | Dezelfde code met andere namen |
 | Planblad | planblad | Zes regels: probleem, vragen, keuze, nadeel, tweede paradigma, uren | Het sportclubplan (slide 11) | Alleen een lijstje uren |
-
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| De verantwoording vertelt wat je deed | Een tekst over de volgorde van bouwen | Slide 3 | Noor zegt waarom, niet wat ze deed | Hypothese |
-| Een goede keuze heeft geen nadeel | Geen nadeel; moment 2, A of D | Noem het nadeel hardop (slide 11, klik 4) | Zonder nadeel hoogstens niveau 1 | Hypothese |
-| De tweede versie is een kopie | Het kenmerk ontbreekt | De regel op slide 6 | "Waar zit het kenmerk in deze versie?" | Hypothese |
-| Meer paradigma's is beter | Klassen, `map` en `filter` zonder reden | Slide 9: de afweging telt het zwaarst | De keuze moet bij het probleem passen | Hypothese |
-| Een eigen probleem is altijd beter | Een idee dat de uren overschrijdt | Moment 3 en het planblad | Mijlpaal 1: kleiner maken | Hypothese |
 
 ## Materiaal
 

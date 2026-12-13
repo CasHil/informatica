@@ -162,13 +162,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin d
 | Invoer | invoer | Wat er van buiten binnenkomt | munt, duw, kort, lang | `open` |
 | Overgang | overgang | Toestand plus invoer geeft de volgende toestand: één vakje in de tabel | `dicht` en munt geeft `open` | Een toestand zelf |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| De machine onthoudt de hele rij invoer | Bij ronde 1 staat de hele rij op het bordje; B, C of D bij controle 4 | Ronde 2: één woord op het bordje | Slide 15: twee rijen die in dezelfde toestand eindigen | hypothese |
-| Toestand en invoer zijn hetzelfde | A of B bij controle 1 | Wijs bij elke tabel rijen en kolommen aan | Nog een voorbeeld met een lift | hypothese |
-| Dezelfde invoer geeft altijd dezelfde uitkomst | Zegt "kort is altijd zacht" | Vraag op slide 10 wat kort doet bij uit en bij zacht | Slide 11, klik 2: kort bij zacht geeft fel | hypothese |
-| Een machine met twee toestanden kan weinig | Zegt bij opdracht 5 dat het hek moet tellen | Ronde 2: één woord was genoeg | Exit-ticket 3 en slide 15 | hypothese |
-| Een toestand is een gebeurtenis | Noemt "munt" een toestand | Zeg steeds: de rij is de toestand, de kolom de invoer | Wijs rij en kolom in de tabel aan | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

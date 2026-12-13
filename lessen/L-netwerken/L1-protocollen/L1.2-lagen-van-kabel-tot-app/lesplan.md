@@ -170,12 +170,7 @@ Na de les: vraag 1 goed … %, volgorde fout … %. Vraag 2: kop verbinding … 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een router leest het hele pakketje, ook de pagina | Kruist bij de ontdekvraag alle vier de regels aan | Laat eerst zelf bedenken welke regels een router nodig heeft (slide 3) | Slide 10: de router leest twee gele rijen | hypothese |
-| Het adres van de ontvanger verandert onderweg | Opdracht 2c: de kop internet wordt "vervangen" | Vraag bij elke klik van slide 10 wat er verandert | Slide 10: de kop internet is bij elke router dezelfde | hypothese |
-| Een poort is een stopcontact of USB-poort | "De poort van de kabel" bij controle 3 | Zeg meteen dat het een nummer in de kop is | Slide 12: een nummer in de kop transport, dat een programma kiest | hypothese |
-| Het adres kiest het programma | Moment 3, B | Laat op slide 12 voorspellen welk programma poort 80 krijgt | Slide 12: één adres, veel poorten | hypothese |
-| Een app moet weten of je wifi of een kabel gebruikt | Moment 4, B | Laat op slide 14 eerst voorspellen wat er verandert | Slide 14: alleen de laag verbinding verandert | hypothese |
-| Elke laag is een apart apparaat | "De router is de laag internet" | Zeg dat de laptop alle vier de lagen doet | Een laag is een taak; de laptop doet er vier, de router twee | hypothese |
+| Het adres kiest het programma (poortnummers worden niet begrepen) | Moment 3, B | Laat op slide 12 voorspellen welk programma poort 80 krijgt | Slide 12: één adres, veel poorten | [San Martín e.a. (2025)](https://arxiv.org/abs/2508.16770), tabel 4, rij Transport Layer |
 
 ## Materiaal
 

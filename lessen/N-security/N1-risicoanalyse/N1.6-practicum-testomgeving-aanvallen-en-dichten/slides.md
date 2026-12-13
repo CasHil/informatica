@@ -153,9 +153,10 @@ Drie gebruikers, elk met een pin van vier cijfers. Schrijf `inloggen(naam, pin)`
 
 <!--
 BOUWEN, M1 (0:13 tot 0:20). Ik doe, wij doen, jij doet.
-Ik doe (1,5 minuut), in mijn editor op het grote scherm, hardop: "Eerst de gebruikers: een dictionary. Naam links, pin rechts, pin als tekst in aanhalingstekens. Dan de functie: eerst kijk ik of de naam er is. Zo niet, dan geef ik een melding terug."
-Wij doen (1,5 minuut): de klas zegt wat de tweede `if` doet: de pin vergelijken met wat er staat. "Wat moet er staan als alles goed is?" Welkom plus de naam.
-Jij doet (4 minuten): de leerlingen schrijven de drie tests (`assert`) en laten ze slagen. Wie vastzit, opent het voorbeeld op het werkblad (opdracht 1), maar typt het over en leest het.
+Voorspellen en aanpassen (1 minuut): ik zet de drie regels van opdracht 1a op het bord. De klas schrijft de uitvoer op het wisbordje: 1590, False, False. Dan voegen tweetallen een naam toe (1b), zodat de tweede regel True print.
+Ik doe (1 minuut), in mijn editor op het grote scherm, hardop: "Eerst de gebruikers: een dictionary. Naam links, pin rechts, pin als tekst in aanhalingstekens. Dan de functie: eerst kijk ik of de naam er is. Zo niet, dan geef ik een melding terug."
+Wij doen (1 minuut): de klas zegt wat de tweede `if` doet: de pin vergelijken met wat er staat. "Wat moet er staan als alles goed is?" Welkom plus de naam.
+Jij doet (4 minuten): de leerlingen schrijven de rest van de kluis (1c) en de drie tests met `assert` (1d) en laten ze slagen. Wie vastzit, opent het voorbeeld op het werkblad (opdracht 1), maar typt het over en leest het.
 Instructie voor het zelfstandig werken, in het kort: wat (opdracht 1), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (7 minuten), hulp (eerst de buur, dan ik), het werk (ik teken af bij M1; de kluis lever je morgen in), klaar (begin aan opdracht 2).
 M1 aftekenen (ik loop rond): de kluis draait en alle drie de tests slagen. Dat is het bewijs dat het programma "werkt", precies zoals op slide 5.
 Computers: de eerste minuut gaat op aan opstarten. Wie niet op tijd is, doet de eerste regels op papier.

@@ -167,15 +167,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak er twee 
 | Doen (gedragsmatig) | Wat je doet of laat; een camera kan het filmen | Ik open de app | Ik besluit te blijven (dat zit in je hoofd) |
 | Voelen (affectief) | Een gevoel dat de keuze oproept | Ik word gestrest | "Ik vind het stom" (een oordeel) |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Gedragsmatig is wat de app doet | De leerling schrijft wat de app doet | Slide 8: vraag steeds "Wie doet het?" | Het effect zit bij de gebruiker |
-| Denken en voelen zijn hetzelfde | Controle 2, A of C tegenover B | Slide 6: noem bij elke soort een kaart | Zet een gevoel en een gedachte naast elkaar |
-| Een besluit is gedrag | "Ik besluit te blijven" bij doen | Slide 8: doe dit voorbeeld hardop | Een besluit filmt niemand, wat je daarna doet wel |
-| Elk effect is één soort | De leerling zoekt één antwoord bij "aarzelen" | Slide 8: vraag welk deel ze bedoelen | Haal de zin uit elkaar |
-| De volgorde is altijd denken, voelen, doen | Slide 10, klik 4 | Slide 10: noem het een verwacht effect | Bij iemand anders is de volgorde anders |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

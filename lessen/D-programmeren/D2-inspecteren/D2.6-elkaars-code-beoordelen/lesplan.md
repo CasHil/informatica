@@ -190,13 +190,8 @@ Is minder dan 80% goed bij vraag 1, geef de briefjes volgende les terug en laat 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Aardig is alleen goede dingen zeggen | Schrijft "ziet er goed uit" | Opmerking A laten beoordelen (slide 3) | Sem kon niets met A | hypothese |
-| Eerlijk is hard zijn | Schrijft "slordig" of "altijd" | B en C naast elkaar (slide 3) | "Wat merkte jij?" | hypothese |
-| Een tip is "ik zou het anders doen" | Tip zonder wat ik merkte | "Wat merkte ik?" bij elke opmerking (slide 9) | Slide 11, klik 2 | hypothese |
-| Een top hoeft niet precies | "Goede code!" | De top met regelnummers voordoen (slide 9) | Een top zegt wat de maker moet houden | hypothese |
-| Feedback moet je overnemen | Neemt alles over | Navragen als derde keuze (slide 11) | De maker beslist | hypothese |
-| Feedback is een aanval | Gaat in discussie | Eerst alleen "bedankt" (slide 11) | Wat de beoordelaar merkte, is waar | hypothese |
-| Alles in één keer verwerken | Verandert alle tips tegelijk | Verwijs naar D2.5 (slide 11) | Eén stap, alle tests | hypothese |
+| Aardig is alleen goede dingen zeggen | Schrijft "ziet er goed uit" | Opmerking A laten beoordelen (slide 3) | Sem kon niets met A | [Strickroth en Azaiz (2025)](https://doi.org/10.1080/08993408.2025.2450587), samenvatting |
+| Een top hoeft niet precies ("Goed gedaan!" is genoeg) | "Goede code!" | De top met regelnummers voordoen (slide 9) | Een top zegt wat de maker moet houden | [Strickroth en Azaiz (2025)](https://doi.org/10.1080/08993408.2025.2450587), samenvatting |
 
 ## Materiaal
 

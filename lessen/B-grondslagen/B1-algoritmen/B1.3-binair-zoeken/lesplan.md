@@ -188,13 +188,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 7 … %, 6 … %, 50 … %, 100 … %, a
 | Midden | midden | De index halverwege het stuk dat nog over is | `laag` = 0 en `hoog` = 9 geeft index 4 | Het gemiddelde van de getallen |
 | Ergste geval | ergste geval | Het grootste aantal vergelijkingen dat je ooit nodig hebt | 7 bij 100 getallen | Het getal meteen in ronde 1 vinden |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Binair zoeken werkt op elke lijst | Moment 1 | Eerst "wat valt weg?" (slide 4) | Slide 7: "14 is te klein. En nu?" | hypothese |
-| Midden is het middelste getal qua waarde | Moment 2, B | Zeg altijd "de plek in het midden" | Midden is een plek, geen waarde | hypothese |
-| Het midden doet nog mee (`laag = midden`) | Moment 3, A | Zeg op slide 8 dat het midden ook afvalt | Werkblad opdracht 4: de lus blijft hangen | hypothese |
-| Twee keer zo lang is twee keer zoveel werk | Moment 5, C | Laat slide 13 eerst voorspellen | Van 1000 naar 1 miljoen is 10 erbij | hypothese |
-| Binair zoeken is altijd beter | Bij de afsluiting | De vraag "wie sorteert?" (slide 17) | Sorteren kost ook tijd (B1.4) | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

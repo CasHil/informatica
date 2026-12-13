@@ -158,19 +158,13 @@ Na de les: vraag 2 met nadeel … %, zonder nadeel … %. Is minder dan 80% goed
 
 ## Misconcepties
 
+Voor deze les is geen onderzoek naar misconcepties gevonden.
+
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Keuzekaart | keuzekaart | Vijf zinnen: probleem, keuze, voordeel, nadeel, alternatief | De bibliotheek (slide 9) | "Ik kies objectgeoriënteerd." |
 | Criterium | criterium | Een eigenschap waarop je een oplossing weegt | Wijzigbaar: een nieuwe eis is één klasse erbij | Snel (hangt vooral af van het algoritme) |
 | Zwak argument | zwak argument | Een reden die het probleem niet noemt | "Het is nieuwer" | "Een nieuwe eis past op één plek" |
-
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Er is één beste paradigma | "Objectgeoriënteerd is gewoon beter" | Eerst zelf sorteren (slide 4) | Bij een script is objectgeoriënteerd meer werk | Hypothese |
-| Je mag niet mengen | Zoekt één label bij een klasse met een lus | Zeg dat meer dan één ja mag (slide 7) | Opdracht 4 | Hypothese |
-| Functioneel is sneller | Exit-ticket vraag 3 | Slide 12 | Snelheid hangt vooral af van het algoritme (G1) | Hypothese |
-| Een nadeel noemen is zwak | Keuzekaart zonder nadeel | Noem het nadeel altijd hardop (slide 9, klik 4) | Zonder nadeel is het geen afweging | Hypothese |
-| Kiezen is een mening | "Het is maar wat je leuk vindt" | Elke keuze begint met "omdat" en het probleem | Een mening mag, als het probleem erin staat | Hypothese |
 
 ## Materiaal
 

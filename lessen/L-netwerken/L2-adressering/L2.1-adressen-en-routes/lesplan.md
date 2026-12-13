@@ -171,16 +171,7 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 3 goe
 | Netwerkdeel | De eerste n bits; gelijk bij alle adressen in hetzelfde netwerk | 192.168.5 bij /24 | Het laatste getal, het apparaatdeel |
 | Standaardroute | De regel 0.0.0.0/0, die op elk adres past | 0.0.0.0/0 naar R5 | 10.4.0.0/16 |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Het begin is altijd drie getallen | "Het begin van 10.4.8.77/22 is 10.4.8" | Slide 5: de streep kan overal staan |
-| /22 betekent 22 adressen | Controle 1, antwoord C | Slide 8: n is het aantal bits, niet het aantal adressen |
-| Een groter getal na de streep is een groter netwerk | "/24 is groter dan /16" | /16 laat 16 bits over voor apparaten, /24 maar 8 |
-| Bijna gelijk is gelijk | Controle 2, antwoord A | Slide 10, klik 3: het hele netwerkdeel moet kloppen |
-| De eerste regel die past, wint | Controle 3, antwoord B | Slide 12: er passen er meerdere, de langste wint |
-| Een router zonder passende regel stuurt terug | Ophaalvraag, antwoord B | De standaardroute, slide 12 klik 7 tot 9 |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

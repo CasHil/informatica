@@ -209,14 +209,7 @@ Tel na de les per vraag hoeveel procent goed is en noteer bij vraag 4 wie achter
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het grootste risico is de versleuteling | Alles heet "kraken" | Eerst laten voorspellen waar de versleuteling komt (slide 4) | Slide 4: de versleuteling staat onderaan, de mensen bovenaan | Hypothese |
-| Versleuteling lost alles op | "Versleuteling" bij elk risico | Bij elke maatregel vragen: tegen welk risico? | Controle 2: koppel de maatregel aan het risico | Hypothese |
-| Een maatregel dekt alle risico's | Eén maatregel voor alles | Bij elke rij de grens laten schrijven | "Welke aanval komt er nog doorheen?" | Hypothese |
-| Een restrisico is een nadeel | "Het kost veel" | Restrisico alleen gebruiken met een nieuwe score (slide 9, klik 4) | Restrisico is wat overblijft; kosten horen bij de afweging | Hypothese |
-| Na een maatregel is het risico weg | Nieuwe score 0 of kans 0 | Laten zien dat de schaal bij 1 begint | Bij mensen is de kans nooit nul (N1.4) | Hypothese |
-| Een back-up voorkomt de aanval | Back-up bij een nepmail | Vragen: herstellen of voorkomen? | Een back-up herstelt; hij voorkomt niets (N2.4) | Hypothese |
-| Meer maatregelen is beter | "Alles beveiligen" | Per risico twee maatregelen vragen, één van elke soort | Controle 2: één techniek en één regel per hoog risico, met grens | Hypothese |
-| Aan mensen als zwakke schakel is niets te doen | "Dat blijft altijd" | Slide 9 klik 3: minste rechten werkt op mensen | Minste rechten en een geoefend draaiboek verkleinen de schade (N2.4) | Hypothese |
+| Mensen zijn van nature onvoorzichtig: zij zijn de zwakke schakel | "Dat blijft altijd" | Slide 9 klik 3: minste rechten werkt op mensen | Minste rechten en een geoefend draaiboek verkleinen de schade (N2.4) | [Adams en Sasse (1999)](https://tlseminar.github.io/docs/usersnotenemy.pdf), blz. 42 |
 
 ## Materiaal
 

@@ -207,13 +207,8 @@ Slide 18: "In P.5 bouwen we de dunste lijn door het product en delen we de versi
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Versiebeheer is een slimmere kopie van de map | "Dan kopieer ik de map" | Slide 5 | "Wie veranderde wat, en welke werkt?" | Hypothese |
-| De computer voegt wijzigingen zelf samen | Moment 1, A | Eerst voorspellen op slide 3 | Slide 4: het laatste opslaan wint | Hypothese |
-| Terugdraaien wist de commit | "Dan is commit 3 weg" | Slide 11, klik 3 | De geschiedenis wordt langer | Hypothese |
-| Een boodschap zegt wat je deed | `fix`, `update` | Slide 8, klik 1 | De boodschap zegt wat er nu werkt | Hypothese |
-| Wat je opslaat, is ook vastgelegd | Uren werken zonder commit | Slide 8: leg vast als iets werkt | Wat niet in de geschiedenis staat, haal je niet terug | Hypothese |
-| "Iedereen" is een eigenaar | Kaart met "iedereen" | Slide 14, klik 3 | Als iedereen het doet, doet niemand het | Hypothese |
-| Met een rol hoef je minder te bouwen | "Ik ben planner, dus ik bouw niet" | Deel B: iedereen bouwt mee | Een rol let ergens op, hij vervangt niets | Hypothese |
+| Een commitboodschap als 'update' of 'fix' is genoeg | `fix`, `update` | Slide 8, klik 1 | De boodschap zegt wat er nu werkt | [Ma en Lopes (2023)](https://doi.org/10.1109/SEENG59157.2023.00005), tabel 2 en 3 |
+| "Iedereen" is een eigenaar | Kaart met "iedereen" | Slide 14, klik 3 | Als iedereen het doet, doet niemand het | [Pabico e.a. (2015)](https://arxiv.org/abs/1507.08345), samenvatting en par. 2.3 |
 
 ## Materiaal
 

@@ -161,11 +161,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De vorm maakt niet uit | Opdracht 1: overal ja | Slide 4: eerst zelf invullen | "Wat gebeurt er met de klas?" | hypothese |
-| Omzetten laat alles heel | Moment 3, C; exit-ticket vraag 3 | Slide 9: zeg hardop dat de klas wegvalt | "Waar staat de klas van Sam?" | hypothese |
-| Een lus haalt weggelaten gegevens terug | Moment 3, A | Slide 11: de lus verwerkt wat er staat | Een lus maakt geen gegevens bij | hypothese |
-| Een lijst laat dubbele waarden weg | Moment 4, C | Slide 12: eerst voorspellen | Vier ronden, vier elementen | hypothese |
-| Een tekstbestand telt niet als vorm | Opdracht 1: vorm 4 overgeslagen | Slide 4: vorm 4 staat ernaast | Het bewaart alles, maar als tekst | hypothese |
+| De computer vult zelf aan wat je hebt weggelaten (een lus haalt weggelaten gegevens terug) | Moment 3, A | Slide 11: de lus verwerkt wat er staat | Een lus maakt geen gegevens bij | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 1 en 2 (Pea, 1986) |
 
 ## Materiaal
 

@@ -173,12 +173,8 @@ Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Hoe vaak het gebeurt, bepaalt de ernst | Wat iedereen ziet, krijgt een 4 | Slide 10: drie vragen, niet één | Slide 12: lettertype (1) tegenover account wissen (4) | hypothese |
-| Een grotere of fellere knop is een verbetering | Schets met een groter knopje | Slide 14 | Moment 5: neemt het het probleem weg? | hypothese |
-| Een beoordeling is mijn mening | "Ik vind het lelijk" | Slide 8: drie delen en een regel | Moment 1 | hypothese |
-| Meer regels overtreden is ernstiger | Telt regels in plaats van de drie vragen | Slide 10 | Eén regel kan een ramp zijn | hypothese |
-| Bij elke regel moet een probleem zitten | Bedenkt bij elke regel een probleem | Slide 5: regel 4 en 7 zijn in orde | Zeg hardop wat goed gaat | hypothese |
-| Eén beoordelaar is genoeg | Vindt vijf problemen en is klaar | Slide 5: niemand vond alle acht | Een groep vindt meer | Nielsen en Landauer (1993) |
+| Hoe vaak het gebeurt, bepaalt de ernst | Wat iedereen ziet, krijgt een 4 | Slide 10: drie vragen, niet één | Slide 12: lettertype (1) tegenover account wissen (4) | [Nielsen (1994)](https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/): de ernst is een combinatie van frequentie, impact en hardnekkigheid |
+| Eén beoordelaar is genoeg | Vindt vijf problemen en is klaar | Slide 5: niemand vond alle acht | Een groep vindt meer | [Moran en Gordon (2023)](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/): ieder individu mist een deel van de problemen, daarom drie tot vijf beoordelaars |
 
 ## Materiaal
 

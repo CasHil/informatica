@@ -38,7 +38,7 @@ Woorden: **zoekopdracht** (of **query**), **SQL**, **SELECT** (welke kolommen), 
 | 0:18 | Uitleg stap 3 en controle 3 | 10 | Vergelijken met getallen | Voorspelt het aantal rijen, wisbordje |
 | 0:20 | Uitleg stap 4 en controle 4 | 11, 12 | `AND` | Schrijft, houdt het bordje omhoog |
 | 0:24 | Voordoen | 13 | Vertaalt hardop een vraag | Zegt de drie vragen mee |
-| 0:29 | Begeleide inoefening | 14 | Klikt wat de klas zegt | Werkblad opdracht 2a |
+| 0:29 | Begeleide inoefening | 14 | Klikt wat de klas zegt | Werkblad opdracht 2: voorspellen, aanpassen, dan 2a |
 | 0:32 | Controle 5 | 15 | Laat zelf schrijven | Werkblad opdracht 2b op het wisbordje |
 | 0:35 | Query by Example en controle 6 | 16 | Toont formulier en SQL naast elkaar | Voorspelt de SQL, wisbordje |
 | 0:37 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
@@ -124,7 +124,7 @@ Wat de foute antwoorden betekenen:
 - Moment 5, goed: `SELECT voornaam, klas FROM leerlingen WHERE woonplaats = 'Utrecht' AND klas = '4V'` (Noor en Lotte). Fouten: `SELECT *`, `OR`, `Utrecht` zonder aanhalingstekens, `==`, twee keer `WHERE`.
 - Moment 6. Nee: denkt dat de kolom in `WHERE` ook in `SELECT` moet staan.
 
-**Slide 14, 3 minuten: werkblad opdracht 2a.** De klas zegt de drie vragen, jij klikt. Een leerling noemt het teken: `<`, niet `<=`, want 5.5 is een voldoende. Vraag bij het resultaat welk vak twee keer voorkomt (Wiskunde).
+**Slide 14, 3 minuten: werkblad opdracht 2.** Begin met de voorspelvraag en de aanpasvraag, een minuut alleen op papier. Goed: Noor, Yara, Lotte en Fenna (4 rijen), en `SELECT voornaam, woonplaats FROM leerlingen WHERE klas = '4H';`. Dan 2a: de klas zegt de drie vragen, jij klikt. Een leerling noemt het teken: `<`, niet `<=`, want 5.5 is een voldoende. Vraag bij het resultaat welk vak twee keer voorkomt (Wiskunde).
 
 **Slide 15, 3 minuten: werkblad opdracht 2b.** Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden. Op je teken tegelijk omhoog, dan klik je (moment 5).
 
@@ -182,14 +182,10 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 2 … %, 3 … %, an
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `SELECT *` kiest één kolom, of rijen | Moment 1, A | Vraag bij slide 6 klik 3 eerst welke kolommen de ster kiest | Slide 6 klik 3: de ster kiest alle kolommen | hypothese |
-| `WHERE` kiest kolommen, `SELECT` rijen | Draait ze om in het exit-ticket | Laat bij slide 3 kolommen en rijen apart benoemen | "Welke kolommen? Welke rijen?" met de tabel erbij | hypothese |
-| `AND` geeft meer rijen | Moment 4, A | Laat bij slide 11 voorspellen welke rij afvalt | Slide 11 klik 2: Fenna valt af. Meer voorwaarden, minder rijen | hypothese |
-| Tekst zonder aanhalingstekens, of een getal met | `no such column: Zeist` | Vraag bij slide 10 waarom 5.5 geen aanhalingstekens krijgt | "Tekst is geen getal." De computer zoekt een kolom met die naam | hypothese |
-| `==` uit Python in SQL | Moment 5 | Zeg bij slide 8 dat SQL één `=` gebruikt | SQLite slikt `==`, andere databases niet | hypothese |
-| De kolom in `WHERE` moet ook in `SELECT` | Moment 6, nee; voegt `woonplaats` toe | Slide 8: de `WHERE`-kolom staat niet in `SELECT` | Slide 8 klik 3: het klopt zonder woonplaats | hypothese |
-| Hoofdletters maken niet uit | `'zeist'` geeft 0 rijen | Laat voorspellen wat `'zeist'` geeft | Tekst is hoofdlettergevoelig; werkblad 3f | hypothese |
-| Dubbele aanhalingstekens kunnen ook | `"Zeist"` werkt in SQLite | Doe alleen enkele aanhalingstekens voor | In andere databases is `"..."` een kolomnaam | hypothese |
+| `WHERE` kiest kolommen, `SELECT` rijen | Draait ze om in het exit-ticket | Laat bij slide 3 kolommen en rijen apart benoemen | "Welke kolommen? Welke rijen?" met de tabel erbij | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 2, nr. 28 en 29 |
+| `AND` geeft meer rijen (zoals "en" in gewone taal) | Moment 4, A | Laat bij slide 11 voorspellen welke rij afvalt | Slide 11 klik 2: Fenna valt af. Meer voorwaarden, minder rijen | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 4, nr. 39 en §4.2.1 |
+| Tekst zonder aanhalingstekens, of een getal met | `no such column: Zeist` | Vraag bij slide 10 waarom 5.5 geen aanhalingstekens krijgt | "Tekst is geen getal." De computer zoekt een kolom met die naam | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 2, nr. 11 en tabel 5, nr. 65 |
+| `==` uit Python in SQL | Moment 5 | Zeg bij slide 8 dat SQL één `=` gebruikt | SQLite slikt `==`, andere databases niet | [Miedema e.a. (2021)](https://doi.org/10.1145/3446871.3469759), §5.1.2 (Confusing == and =) |
 
 ## Materiaal
 

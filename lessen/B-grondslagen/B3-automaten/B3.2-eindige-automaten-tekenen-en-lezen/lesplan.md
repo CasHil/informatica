@@ -171,13 +171,7 @@ Noteer na de les per vraag het percentage goed; let bij vraag 1 op een vergeten 
 | Lus | lus | Een overgang van een toestand naar zichzelf | `half` blijft `half` bij A | Een pijl naar een andere cirkel |
 | Compleet | compleet | Elke toestand heeft voor elk symbool precies één pijl | Zes overgangen bij drie toestanden en twee symbolen | Een tekening waarin bij `dood` een pijl ontbreekt |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een pijl heeft geen richting | Tekent pijlen zonder punt of verwisselt van en naar | Zeg elke pijl hardop als "van … naar …" | Slide 7: "van leeg naar half" | hypothese |
-| Als niets verandert, hoef je geen pijl te tekenen | D bij moment 2 | Slide 7, klik 2: eerst de lus bij B in leeg | Ook "blijven" is een overgang | hypothese |
-| Een pijl hoort bij één symbool | Tekent twee pijlen voor "A, B" of vindt "kort, lang" fout | Zeg bij klik 4 dat A en B dezelfde bestemming hebben | Slide 7, klik 4 | hypothese |
-| Je begint bij de eerste cirkel die je ziet | Begint links of boven | Vraag op slide 5 eerst of het hek open of dicht begint | De beginpijl wijst het begin aan, niet de plek | hypothese |
-| Een ontbrekende pijl betekent "er gebeurt niets" | A bij moment 4 | Tel steeds per cirkel, ook bij dood | Slide 11: de machine zit vast | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

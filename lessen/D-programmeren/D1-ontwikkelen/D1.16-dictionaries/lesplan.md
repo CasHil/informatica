@@ -195,13 +195,8 @@ Na de les: vraag 1 goed … %, twee keer Sam … %. Vraag 2: `KeyError` met `in`
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een dictionary heeft indexen | `cijfers[0]`; moment 2, D | Zet op slide 7 `namen[2]` naast `cijfers["Daan"]` | Op het laatje staat een sleutel, geen nummer; opdracht 2e | hypothese |
-| Je krijgt de sleutel terug | Moment 2, B | Stel bij elke opzoeking de twee vragen | "Welke sleutel? Wat zit erin?" | hypothese |
-| Toekennen voegt altijd een paar toe | Moment 3, B; twee keer Sam in het exit-ticket | Begin elke toekenning met "Bestaat de sleutel al?" | Slide 9, klik 1 en 2 | hypothese |
-| Een ontbrekende sleutel heeft de waarde 0 | Moment 4, B | Laat slide 11 eerst voorspellen | Slide 11, klik 2: een `KeyError` | hypothese |
-| Opzoeken maakt een sleutel aan | Voorspelt een nieuw laatje op slide 11 | Zeg het verschil tussen toekennen en opzoeken | Toekennen mag, opzoeken niet | hypothese |
-| `in` kijkt ook naar de waarden | "ja" bij opdracht 2d | Zeg bij `in` steeds "sleutel" | `in` leest alleen de labels op de laatjes | hypothese |
-| Hoofdletters maken niet uit | Opdracht 2c; `Cola` bij opdracht 3 | Laat 2c eerst voorspellen | Een sleutel moet teken voor teken gelijk zijn; opdracht 3e | hypothese |
+| Een dictionary werkt als een lijst, met indexen | `cijfers[0]`; moment 2, D | Zet op slide 7 `namen[2]` naast `cijfers["Daan"]` | Op het laatje staat een sleutel, geen nummer; opdracht 2e | [Stansbury (2015)](https://doi.org/10.1145/2676723.2691937), samenvatting |
+| Een ontbrekende sleutel heeft vanzelf een beginwaarde (0) | Moment 4, B | Laat slide 11 eerst voorspellen | Slide 11, klik 2: een `KeyError` | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 10 |
 
 ## Materiaal
 

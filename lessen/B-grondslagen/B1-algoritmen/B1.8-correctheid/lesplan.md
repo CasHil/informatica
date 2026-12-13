@@ -202,13 +202,8 @@ Na de les: vraag 1 niet zeker … %, vraag 2 drie goede soorten … %, vraag 3 g
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Veel geslaagde tests betekent dat het klopt | Moment 1, A of D; "ja" op het exit-ticket | Slide 4: zes tests slagen, toch een fout | Slide 5: alles testen kan niet | hypothese |
-| Een randgeval is een rare of grote lijst | Noemt een lijst van 1000 getallen | Slide 9: zes vaste soorten | Een randlijst is een soort, geen grootte | hypothese |
-| De zin gaat over de hele rij | Moment 4, B | Vraag op slide 11: "Wat staat er vooraan?" | De zin gaat alleen over de voorste k getallen | hypothese |
-| Een invariant is een test | "Ik voer de zin uit" | Begin slide 12 met "Stel dat de zin klopt na ronde k" | Het is een redenering voor elke lijst | hypothese |
-| Binair zoeken is kapot als het −1 geeft op een ongesorteerde lijst | "Het werkt niet" bij slide 15 | Klik 1 van slide 15: eerst de voorwaarde | De fout zit bij wie het aanroept | hypothese |
-| Ging het goed, dan was de preconditie niet nodig | "Bij 9 werkte het toch" | Zeg op slide 15 dat rechts toeval kan zijn | Opdracht 7e: bij welke getallen is het geluk? | hypothese |
-| Een lege lijst is ongeldig | Vult rij 3 niet in | Zeg dat de eis het bepaalt | Geen getal is kleiner dan het vorige, dus leeg is gesorteerd | hypothese |
+| Veel geslaagde tests betekent dat het klopt | Moment 1, A of D; "ja" op het exit-ticket | Slide 4: zes tests slagen, toch een fout | Slide 5: alles testen kan niet | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), samenvatting en §I |
+| Je test alleen het gewone geval; een randgeval is een rare of grote lijst | Noemt een lijst van 1000 getallen | Slide 9: zes vaste soorten | Een randlijst is een soort, geen grootte | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), inleiding |
 
 ## Materiaal
 

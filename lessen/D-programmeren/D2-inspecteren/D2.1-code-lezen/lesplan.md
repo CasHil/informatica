@@ -196,11 +196,11 @@ Wie wil, schrijft eronder wat hij nog niet snapt. Wie bij vraag 2 52 had, telde 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wie het patroon herkent, weet de uitvoer | 9 bij het raadsel; moment 4, A | Het raadsel eerst laten gokken (slide 4) | Slide 5, klik 4: de regel die je oversloeg | hypothese |
-| Een programma lees je van regel 1 naar beneden | Moment 1, A | "Ik begin niet bij regel 1" (slide 8) | Slide 8, klik 1: `def` slaat op | hypothese |
-| Een `if` vergelijkt met de waarde van het begin | Moment 3, 0 | Slide 10, klik 5: vergelijk met de waarde van nu | Omcirkel de waarde van nu vóór je vergelijkt | hypothese |
-| Zeggen wat code doet is de regels navertellen | Moment 4, C; een navertelzin bij het exit-ticket | Slide 11: eerst de rol van de kolommen | "Kun je er een naam van maken?" | hypothese |
-| Een spoortabel is voor beginners | Geen tabel bij moment 3, en de uitvoer klopt niet | Gebruik zelf de tabel bij onbekende code (slide 10) | Laat de twee turfrijen van het raadsel staan | hypothese |
+| Wie het patroon herkent, weet de uitvoer | 9 bij het raadsel; moment 4, A | Het raadsel eerst laten gokken (slide 4) | Slide 5, klik 4: de regel die je oversloeg | [Lister e.a. (2004)](https://doi.org/10.1145/1041624.1041673), §5.3 (guessing) |
+| Een programma lees je van regel 1 naar beneden | Moment 1, A | "Ik begin niet bij regel 1" (slide 8) | Slide 8, klik 1: `def` slaat op | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 37 |
+| Een `if` vergelijkt met de waarde van het begin | Moment 3, 0 | Slide 10, klik 5: vergelijk met de waarde van nu | Omcirkel de waarde van nu vóór je vergelijkt | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 9 |
+| Zeggen wat code doet is de regels navertellen | Moment 4, C; een navertelzin bij het exit-ticket | Slide 11: eerst de rol van de kolommen | "Kun je er een naam van maken?" | [Lister e.a. (2006)](https://doi.org/10.1145/1140124.1140157), §2.3 en samenvatting (multistructural response) |
+| Een spoortabel is overbodig, dat is voor beginners | Geen tabel bij moment 3, en de uitvoer klopt niet | Gebruik zelf de tabel bij onbekende code (slide 10) | Laat de twee turfrijen van het raadsel staan | [Lister e.a. (2004)](https://doi.org/10.1145/1041624.1041673), §4.2 (doodle category and answer accuracy); [Cunningham e.a. (2017)](https://doi.org/10.1145/3105726.3106190), samenvatting |
 
 ## Materiaal
 

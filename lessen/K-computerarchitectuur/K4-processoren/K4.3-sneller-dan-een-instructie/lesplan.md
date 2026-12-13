@@ -180,12 +180,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie bij v
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een pijplijn maakt één instructie sneller | "Een instructie duurt nu een klokslag" | Vraag op slide 7 bij klik 3 welke instructies tegelijk bezig zijn | Slide 7: instructie 1 doet er nog steeds drie klokslagen over | hypothese |
-| Overlappen is gratis | Moment 1, B of C | De wasserette: in uur 5 staat de wasmachine stil | Het vullen kost 2 klokslagen: n + 2 | hypothese |
-| De machine weet meteen dat hij springt | Moment 2, B | Laat bij slide 9, klik 3 en 4 eerst voorspellen | Slide 9, klik 3: de teller verandert pas bij het uitvoeren | hypothese |
-| Meer kernen is altijd sneller | Moment 3, A of D | Laat vóór klik 2 van slide 11 voorspellen wat tegelijk kan | Slide 11, klik 3: de keten A, C, E; opdracht 4e | hypothese |
-| Elke sprong kost twee klokslagen | Telt ook `SPRING0` mee als die niet springt | Zeg bij slide 9 dat een sprong die niet wordt genomen niets kost | Bij A niet nul gaat de machine gewoon door: niets weg te gooien | hypothese |
-| Een kern is een deel van een programma | "Een kern van het programma" | Begin slide 11 met "een kern is één complete processor" | Een kern is een volledige processor; een chip kan er meer hebben | hypothese |
+| Meer kernen is altijd sneller | Moment 3, A of D | Laat vóór klik 2 van slide 11 voorspellen wat tegelijk kan | Slide 11, klik 3: de keten A, C, E; opdracht 4e | [Rague (2010)](https://collections.lib.utah.edu/dl_files/86/f1/86f1865c926167424512a02a643a525ea18af3dd.pdf), hoofdstuk over de Perceptions of Parallelism Survey, kenmerk 2 ("An emphasis on processing time") |
 
 ## Materiaal
 

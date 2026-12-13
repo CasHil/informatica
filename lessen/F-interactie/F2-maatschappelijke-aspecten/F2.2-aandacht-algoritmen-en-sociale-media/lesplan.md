@@ -171,13 +171,9 @@ Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De app toont wat ik leuk vind | "Hij weet wat ik wil" | Laat eerst voorspellen (slide 3) | Slide 4 en 5: twee doelen, twee uitkomsten | hypothese |
-| Een feed is neutraal | Verbaasd bij slide 4 | Voorspellen op slide 3 | De balken: elk doel kiest | hypothese |
-| De simulatie bewijst dat filterbubbels bestaan | "Zie je wel" na slide 4 | Zeg op slide 4 dat het een eenvoudig model is | Het model laat zien wat kan, niet wat gebeurt | hypothese |
-| Een filterbubbel is een feit (of een fabel) | Stellige zin, aan welke kant ook | Slide 13: een claim toets je | Slide 14: "Wat zou je moeten meten?" | Flaxman, Goel en Rao (2016); Dubois en Blank (2018) |
-| Gratis betekent zonder prijs | "De app kost niets" | Slide 10 | Slide 11: de prijs is je aandacht | hypothese |
-| De docent weet het goede antwoord | Vraagt "Wat vindt u?" | Zeg op slide 16 en 17 dat er geen goed antwoord is | Je beoordeelt redenen, geen kanten | hypothese |
-| Een tegenargument noemen is opgeven | Weigert tegenargumenten | De snoepwinkel (slide 16) | Een standpunt wordt sterker als je het beste tegenargument kent | hypothese |
+| Een feed toont alles; er wordt niets gekozen | Verbaasd bij slide 4 | Voorspellen op slide 3 | De balken: elk doel kiest | [Eslami e.a. (2015)](https://doi.org/10.1145/2702123.2702556), samenvatting en inleiding (62,5% van de 40 deelnemers wist niet dat de feed gefilterd wordt) |
+| Een filterbubbel is een feit (of een fabel) | Stellige zin, aan welke kant ook | Slide 13: een claim toets je | Slide 14: "Wat zou je moeten meten?" | [Flaxman, Goel en Rao (2016)](https://doi.org/10.1093/poq/nfw006) en [Dubois en Blank (2018)](https://doi.org/10.1080/1369118X.2018.1428656), samenvattingen (de uitkomst hangt af van wat je meet, en de effecten zijn bescheiden) |
+| Gratis betekent zonder prijs | "De app kost niets" | Slide 10 | Slide 11: de prijs is je aandacht | [Hoofnagle en Whittington (2014)](https://www.uclalawreview.org/free-accounting-for-the-costs-of-the-internets-most-popular-price-2/), samenvatting ("the common misconception that the costs of free online transactions are negligible") |
 
 ## Materiaal
 

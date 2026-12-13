@@ -201,12 +201,7 @@ Na de les: vraag 1 goed … %, vraag 2: 1000 … %, 500 … %, anders … %. B1.
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het aantal vergelijkingen is de plek | Moment 1, A | Zeg bij klik 1 dat plek 0 al één vergelijking is | Tel op slide 6 hardop mee | hypothese |
-| Lineair zoeken bekijkt altijd alles | Moment 1, C | Zeg bij klik 7 dat je stopt | Slide 6, klik 7 | hypothese |
-| `return -1` hoort in de lus | Opdracht 3c geeft na één element -1 | Wijs op slide 9 aan dat regel 5 na de lus staat | "Wanneer weet je zeker dat het er niet in zit?" | hypothese |
-| De functie vindt het laatste of alle exemplaren | Moment 2, B of C | Zeg bij regel 4 dat `return` meteen stopt | Slide 9 nog een keer | hypothese |
-| Met slim springen kan het sneller | "Begin in het midden" bij het kaartspel | Laat het kaartspel eerst zonder uitleg spelen | "Wat weet je na de middelste kaart?" Niets | hypothese |
-| Het ergste geval is het gemiddelde | 500 bij exit-vraag 2 | Zeg op slide 12 "met pech" | "Ergste geval betekent: met pech" | hypothese |
+| `return` stopt de functie niet meteen: de lus loopt door, dus de functie vindt het laatste of alle exemplaren | Moment 2, B of C | Zeg bij regel 4 dat `return` meteen stopt | Slide 9 nog een keer | [Chiodini e.a. (2021)](https://progmiscon.org/misconceptions/Python/DeferredReturn/), inventaris, Python: DeferredReturn |
 
 ## Materiaal
 

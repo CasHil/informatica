@@ -6,21 +6,36 @@ Naam: ............................................  Klas: ..............
 
 > **Van regel naar automaat.** Een nonterminal is een toestand, en S is de begintoestand. De regel `A → aB` is een pijl van A naar B met a. De regel `A → ε` maakt van A een eindtoestand.
 
-## Opdracht 1: schrijf de regels bij een automaat
+## Opdracht 1: voorspel, pas aan en schrijf de regels bij een automaat
+
+Deze grammatica heeft startsymbool S.
+
+```text
+S → aA
+A → aA
+A → bB
+B → bB
+B → ε
+```
+
+**a.** Voorspel welke van deze woorden je met de regels kunt afleiden: ab, aab, ba, a. ..............................
+
+**b.** Pas de regels aan, zodat ook het woord a erbij hoort. Schrijf op welke regel je toevoegt. ..............................
+
 
 Deze automaat accepteert woorden met een even aantal a's. S is de begintoestand en ook een eindtoestand.
 
 ![Automaat met S en T: a wisselt tussen S en T, b blijft](afb/even-a-grammatica.svg)
 
-**a.** Schrijf de regel bij de pijl van S naar T. ..............................
+**c.** Schrijf de regel bij de pijl van S naar T. ..............................
 
-**b.** Schrijf de regels bij de twee pijlen die uit T vertrekken. ..............................
+**d.** Schrijf de regels bij de twee pijlen die uit T vertrekken. ..............................
 
-**c.** Schrijf de regel bij de lus op S. ..............................
+**e.** Schrijf de regel bij de lus op S. ..............................
 
-**d.** S is een eindtoestand. Schrijf de regel die daarbij hoort. ..............................
+**f.** S is een eindtoestand. Schrijf de regel die daarbij hoort. ..............................
 
-**e.** Leid het woord **abab** af met jouw regels. Het begin staat er al.
+**g.** Leid het woord **abab** af met jouw regels. Het begin staat er al.
 
 S ⇒ aT ⇒ ..................................................................
 

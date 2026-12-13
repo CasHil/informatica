@@ -167,13 +167,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 som 1 en Ouit 1 … %
 | Halve opteller | halve opteller | Een XOR en een AND naast elkaar: som en overdracht van twee bits | 1 + 1 geeft som 0, overdracht 1 | Een opteller met een ingang `Oin` |
 | Volledige opteller | volledige opteller | Een opteller voor A, B en de overdracht van rechts (`Oin`) | 1 + 0 + 1 geeft som 0, `Ouit` 1 | Een schakeling die drie getallen optelt |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| XOR is hetzelfde als OR | Moment 1, B | Vergelijk rij voor rij (slide 4) | Bij 1 en 1 geeft XOR 0 en OR 1 | hypothese |
-| 1 + 1 = 11 | Moment 3, C | Zeg hardop: "Twee is binair 10" | Slide 3: 1 + 1 is twee, binair 10 | hypothese |
-| Een volledige opteller telt drie getallen op | Moment 4, B | Zeg: twee getallen en één overdracht | Slide 10: de middelste kolom | hypothese |
-| De overdracht verdwijnt aan het eind | Laat Ouit weg (exit-ticket vraag 3) | Vraag bij elke uitkomst: "En de overdracht?" | Opdracht 2: Ouit hoort bij de uitkomst | hypothese |
-| Poorten rekenen een voor een | Vraagt "wie rekent eerst?" | Zeg dat alle poorten tegelijk werken | Het signaal moet alleen even door de rij (K2.4) | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

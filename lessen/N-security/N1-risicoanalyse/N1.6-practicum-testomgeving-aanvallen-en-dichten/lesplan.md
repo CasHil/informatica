@@ -91,14 +91,16 @@ Vraag dan: "Welke test zei dat dit kon?" (geen enkele) en "Is er een fout in de 
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 7 minuten (M1).** Werk in je editor op het grote scherm.
+**Slide 8, 7 minuten (M1).** Werk in je editor op het grote scherm. Voorspellen en aanpassen (1a en 1b) duren samen 1 minuut, voordoen en samen doen elk 1 minuut, zelf doen 4 minuten.
 
 | Stap | Wat je zegt of doet |
 | --- | --- |
+| Voorspellen | Zet de drie regels van opdracht 1a op het bord. De klas schrijft de uitvoer op het wisbordje (1 minuut). Goed: `1590`, `False`, `False`. |
+| Aanpassen | Tweetallen voegen een naam toe (1b), zodat de tweede regel `True` print. |
 | Voordoen 1 | "Eerst de gebruikers. Een dictionary: de naam links, de pin rechts. De pin is tekst, want '0042' begint met een nul." |
 | Voordoen 2 | "Dan de functie. Staat de naam erin? Zo niet, dan geef ik een melding terug." |
 | Samen | De klas zegt de tweede `if`: "Klopt de pin? Zo niet, dan een andere melding." En: "Wat geven we terug als alles klopt?" |
-| Zelf | De leerlingen schrijven de rest en de drie tests. Wie vastzit, typt het voorbeeld van opdracht 1 over. |
+| Zelf | De leerlingen schrijven de rest (1c) en de drie tests (1d). Wie vastzit, typt het voorbeeld van opdracht 1 over. |
 
 **Slide 9, 3 minuten.** Eén klik per vraag; de code licht de plek op.
 
@@ -254,16 +256,7 @@ Alleen vwo doet deze les; de routes hieronder zijn het verschil binnen de klas.
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Als alle tests slagen, is hij veilig | Antwoordt "ja" bij slide 5 | Eerst vragen "wat zou je proberen?" | Slide 6: 4822 pogingen; tests bewijzen alleen wat je bedacht | Hypothese |
-| Een kwetsbaarheid is een fout in de code | Zoekt op slide 5 naar een bug | Na slide 6 vragen "Is er een fout in de code?" | Elke regel doet wat hij moet; een eis ontbrak | Hypothese |
-| Als ik het meld, mag ik het eerst proberen | Antwoord A bij controle 2 | De spelregels vóór het bouwen (slide 3) | Zonder toestemming is het strafbaar; melden is het goede einde | Hypothese |
-| De probe is hacken | Zegt dit, trots of ongerust | De probe alleen op de eigen kluis (regel 2) | Het is een meting in je eigen programma | Hypothese |
-| Na een fix hoef je niets opnieuw te testen | Draait alleen de probes of alleen de tests | Hertest als vaste vierde stap (opdracht 4) | Slide 12: twee tests werden rood; slide 14: tests én probes | Hypothese |
-| Blokkeren lost het volledig op | Antwoord D bij controle 4 | Na de fix vragen "wat kan een aanvaller nu?" | Een aanvaller kan Sam buitensluiten (beschikbaarheid) | Hypothese |
-| Een hash van een pin is veilig | Opdracht 6, meting | De meting laten voorspellen | Er zijn maar 10 000 pins; die hashes maak je in een fractie van een seconde | Hypothese |
-| De tests moeten altijd hetzelfde blijven | Past de tests niet aan na fix 1 | Slide 12 klik 1 laten voorspellen | Bij een veranderde eis pas je de tests aan, met een reden | Hypothese |
-
-Controle 2 toetst de derde rij, controle 4 de zesde; de rest toets je met de aftekenmomenten.
+| Als alle tests slagen, is hij veilig | Antwoordt "ja" bij slide 5 | Eerst vragen "wat zou je proberen?" | Slide 6: 4822 pogingen; tests bewijzen alleen wat je bedacht | [Bijlsma e.a. (2021)](https://arxiv.org/abs/2102.09368), samenvatting en blz. 1–2 |
 
 ## Materiaal
 

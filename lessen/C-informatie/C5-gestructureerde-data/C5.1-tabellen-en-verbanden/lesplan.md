@@ -160,11 +160,7 @@ Na de les: per vraag goed … %. Heeft minder dan 80% vraag 3 goed, laat de klas
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een primaire sleutel is een naam | Kiest voornaam of titel | Laat bij slide 11 voorspellen: wat als er een tweede Sam komt? | Slide 11, klik 3 | hypothese |
-| Een verwijzing is hetzelfde als een primaire sleutel | Moment 2, B; moment 3, ja | Vraag bij slide 13 steeds "in welke tabel?" | leerling_id komt in cijfers vaker voor, in leerlingen één keer | hypothese |
-| Het cijfer_id opzoeken in leerlingen | Fout bij opdracht 2, cijfer 24 | De drie stappen hardop op slide 13 | "Welk nummer in de rij wijst naar leerlingen?" | hypothese |
-| Alles in één lijst is makkelijker | Zegt het bij de ontdekking | Laat eerst zelf regels tellen | Slide 5: 14 aanpassingen tegen 2 | hypothese |
-| Een rij waar niets naar verwijst, mag niet | Vraagt of Fenna een fout is | Opdracht 3c | Fenna heeft nog geen cijfers, dat mag | hypothese |
+| Een naam wijst één rij aan, dus een primaire sleutel is een naam | Kiest voornaam of titel | Laat bij slide 11 voorspellen: wat als er een tweede Sam komt? | Slide 11, klik 3 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 en 72 (Holland e.a., 1997; Sajaniemi e.a., 2008) |
 
 ## Materiaal
 

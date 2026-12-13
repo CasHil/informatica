@@ -176,14 +176,9 @@ Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan 
 | Normaliseren | normaliseren | Een tabel zo opdelen dat elk feit op één plek staat | De uitleenlijst in vier tabellen knippen | Een kolom weghalen waardoor gegevens verdwijnen |
 | De test | de test "de ... van de ..." | Klinkt "de kolom van de rij" gek, dan hoort de kolom bij een ander ding | "Het adres van de bestelling" | "De datum van de reis" |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Elke waarde die vaker voorkomt is dubbel | Wil `leerling_id` uit `cijfers` halen (opdracht 5a) | "Staat hier een gegeven over de leerling, of alleen zijn nummer?" |
-| Een lijstje in een cel is hetzelfde als meer rijen | A, B of C bij moment 2 | "Hoe zoek je iedereen die judo doet?" |
-| Alles splitsen is beter | Maakt van elke kolom een tabel | Een kolom die bij de rij hoort ("de datum van de reis") blijft |
-| Na het splitsen is informatie weg | "Nu weet je niet welke klant bij welke bestelling hoort" | Lees een rij terug (slide 14, klik 7): de verwijzing houdt het verband vast |
-| De sleutel hoort er niet bij | D bij moment 3 | Begin de test altijd met "waar gaat één rij over?" |
-| Een naam is een goede sleutel | "Wat als er twee Sams zijn?" | Goed gezien: in het echt een nummer, zoals de bieb op slide 5 (klik 3) |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Een naam wijst één ding aan, dus een naam is een goede sleutel | "Wat als er twee Sams zijn?" | Slide 14: zeg vooraf dat elke naam hier maar één keer voorkomt en dat je in het echt een nummer kiest | Goed gezien: in het echt een nummer, zoals de bieb op slide 5 (klik 3) | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 70 en 72 (Holland e.a., 1997; Sajaniemi e.a., 2008) |
 
 ## Materiaal
 

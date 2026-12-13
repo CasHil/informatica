@@ -209,14 +209,9 @@ Na de les: vraag 1 goed … %, 1 2 3 4 bij `range(4)` … %. Vraag 2 `range(1, 6
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `range(5)` levert 1 tot en met 5 | Het meest gegokte antwoord op slide 3 | Laat eerst gokken, zet dan slide 4 ernaast | Slide 4: links staat `i = 0` en `i < 5` | hypothese |
-| De stop doet mee | A bij moment 3; `range(1, 10)` voor 1 tot en met 10 | Laat elke range voorspellen met het open rondje | "Tot en met 10 is stop 11" | hypothese |
-| Het tweede getal is het aantal | Zegt dat `range(2, 7)` zeven getallen levert | Laat slide 9 voorspellen | Tel de stippen: 7 - 2 = 5 | hypothese |
-| `i` moet in het blok staan | D bij moment 2 | Slide 8: een lus zonder `i` in het blok | `range(4)` is "doe dit vier keer" | hypothese |
-| `for` stelt een vraag zoals `while` | Zoekt de voorwaarde in de regel met `for` | Zeg bij slide 13, klik 10: de getallen zijn op | Slide 13, klik 10 | hypothese |
-| Het totaal begint elke ronde opnieuw | A bij moment 4 | Vraag op slide 13 waarom `totaal = 0` boven de lus staat | Opdracht 4d | hypothese |
-| Wie telt, gebruikt `for` | A bij moment 5 | Vraag eerst: weet je vooraf hoe vaak? | Dezelfde vraag | hypothese |
-| Met `i = i + 1` in het blok sla je rondes over | Schrijft `i = i + 1` in een `for`-lus | Zeg dat `for` elke ronde zelf het volgende getal pakt | De volgende ronde krijgt `i` gewoon het volgende getal | hypothese |
+| `range(5)` levert 1 tot en met 5 | Het meest gegokte antwoord op slide 3 | Laat eerst gokken, zet dan slide 4 ernaast | Slide 4: links staat `i = 0` en `i < 5` | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 8, 'For loop is not inclusive' |
+| De stop doet mee | A bij moment 3; `range(1, 10)` voor 1 tot en met 10 | Laat elke range voorspellen met het open rondje | "Tot en met 10 is stop 11" | [Alzahrani en Vahid (2021)](https://peer.asee.org/36814.pdf), tabel 8, 'For loop is not inclusive'; [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (5)(b)(i)(A), over `<` en `<=` in lusvoorwaarden |
+| Met `i = i + 1` in het blok sla je rondes over | Schrijft `i = i + 1` in een `for`-lus | Zeg dat `for` elke ronde zelf het volgende getal pakt | De volgende ronde krijgt `i` gewoon het volgende getal | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 32 en 34 |
 
 ## Materiaal
 

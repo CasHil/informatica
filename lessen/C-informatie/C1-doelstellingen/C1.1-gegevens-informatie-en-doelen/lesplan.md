@@ -165,13 +165,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat bij een vraag m
 
 Zeg steeds "gegevens", niet "data".
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Informatie is hetzelfde als gegevens | Moment 1, A of C | Slide 7: eerst de rij, dan de vraag van Noor | "Welke vraag beantwoordt het?" | hypothese |
-| Meer gegevens is meer informatie | Moment 1, D | Noem steeds de vraag van iemand | Informatie hoort bij een vraag | hypothese |
-| Verwerken is altijd rekenen | Opdracht 2a en 2b | Slide 9: alle vier de doelen zijn verwerken | Ook bewaren is verwerken | hypothese |
-| Een situatie heeft één doel | Exit-ticket vraag 3: twee keer hetzelfde doel | Slide 12: de muziekapp | Elke zin een eigen doel | hypothese |
-| Besturen is alleen voor robots | Opdracht 2d en moment 4, zin 3 | De thermostaat op slide 10 | Het gegeven zet vanzelf iets in gang | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

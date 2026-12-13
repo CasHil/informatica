@@ -91,7 +91,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:09 tot 0:10). De doelen komen bewust na de ontdekking.
+DOELEN (0:09 tot 0:10). De doelen komen pas na de ontdekking.
 Doel 1: vier delen en een voorbereide proef. Doel 2: startinstructie, wat het kan en niet kan, code met README en tests. Doel 3: vier criteria, een top en een tip.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de markt en het exit-ticket op terug.
 Waarom dit ertoe doet: een product is pas af als een ander het kan gebruiken zonder jou erbij, en een gebruiker beslist in twee minuten of hij het wil.

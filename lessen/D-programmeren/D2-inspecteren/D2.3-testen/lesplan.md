@@ -177,13 +177,11 @@ Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het pa
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Als het één keer werkt, werkt het | Schrijft ja bij slide 3 | De klas laten stemmen (slide 3) | Drie vinkjes en toch een fout (slide 4) | hypothese |
-| Meer tests is beter, welke maakt niet uit | Kiest tien waarden in het midden | "Wat verwacht je?" bij elke test (slide 4) | 8, 2, 6 vinden niets, 5,5 wel | hypothese |
-| Een randgeval is een rare of grote waarde | Noemt 1000 of −3 bij moment 1 | De rand is waar de uitkomst omslaat (slide 7) | "Bij welke waarde verandert het antwoord?" | hypothese |
-| Eén waarde op de grens is genoeg | 9 en 10 bij moment 4 | Bij elke grens het paar aanwijzen (slide 7) | Versie B is goed bij 9,5 en fout bij 10 | hypothese |
-| Verwacht lees je af van het programma | Moment 2, A of B | De code weglaten (slide 9) | Slide 9, na klik 5 | hypothese |
-| Asserts die niets laten zien, werken niet | Moment 3, B | Vooraf zeggen: niets is goed (slide 11) | Zet een print onderaan | hypothese |
-| Alle tests slagen, dus het programma is goed | Zegt dit bij de afsluiting | De drie tests op slide 3 laten beoordelen | Opdracht 4: de lijst met één cijfer | hypothese |
+| Als het één keer werkt, werkt het | Schrijft ja bij slide 3 | De klas laten stemmen (slide 3) | Drie vinkjes en toch een fout (slide 4) | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 3 |
+| Willekeurige testwaarden zijn genoeg | Kiest tien waarden in het midden | "Wat verwacht je?" bij elke test (slide 4) | 8, 2, 6 vinden niets, 5,5 wel | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VII.C (wrong test strategies) |
+| Een randgeval is een rare of grote waarde (de rand is waar de uitkomst omslaat) | Noemt 1000 of −3 bij moment 1 | De rand is waar de uitkomst omslaat (slide 7) | "Bij welke waarde verandert het antwoord?" | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VI.F (boundary values) |
+| Verwacht lees je af van het programma | Moment 2, A of B | De code weglaten (slide 9) | Slide 9, na klik 5 | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), samenvatting |
+| Alle tests slagen, dus het programma is goed | Zegt dit bij de afsluiting | De drie tests op slide 3 laten beoordelen | Opdracht 4: de lijst met één cijfer | [Bijlsma e.a. (2021)](https://doi.org/10.1109/icse-seet52601.2021.00029), §VIII, punt 4 (incomplete test sets) |
 
 ## Materiaal
 

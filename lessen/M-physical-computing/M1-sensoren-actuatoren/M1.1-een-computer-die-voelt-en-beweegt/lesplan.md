@@ -176,12 +176,10 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een sensor is de oorzaak (de rook) of het hele apparaat | Moment 1, B | Noem op slide 8 steeds het onderdeel | "Welk onderdeel merkt het?" | hypothese |
-| Een knop is geen sensor | Aarzeling bij moment 2 | Zet de knop tussen echte actuatoren | De knop maakt van jouw druk een signaal | hypothese |
-| De micro:bit kan zelf een motor aandrijven | Moment 4, A | Slide 11, klik 3: de pinnen apart | Een motor gaat via de pinnen en een driverbordje | hypothese |
-| `is_pressed` zonder `()` werkt ook | Het display is altijd blij | De code van opdracht 1 laat `()` zien | Zonder haakjes roep je niets aan; de voorwaarde is altijd waar | hypothese |
-| Het display wordt vanzelf leeg | Opdracht 2a fout | Opdracht 2a: eerst zonder `else` voorspellen | Een lampje blijft aan tot het programma iets anders zegt | hypothese |
-| De computer kijkt één keer en weet het dan | Programma zonder `while True` | Slide 5, klik 4: de pijl terug | De lus is het kijken | hypothese |
+| De sensor (of de motor) beslist wat er gebeurt, niet de microcontroller | Moment 1, B | Noem op slide 8 steeds het onderdeel | "Welk onderdeel merkt het?" | [Mioduser e.a. (1996)](https://doi.org/10.1016/0747-5632(96)00014-3), p. 377 |
+| `is_pressed` zonder `()` werkt ook | Het display is altijd blij | De code van opdracht 1 laat `()` zien | Zonder haakjes roep je niets aan; de voorwaarde is altijd waar | [progmiscon.org (Chiodini e.a., 2021)](https://progmiscon.org/misconceptions/Python/ParenthesesOnlyIfArgument/), Python-misconceptie ParenthesesOnlyIfArgument |
+| Het display wordt vanzelf leeg als de voorwaarde niet meer klopt | Opdracht 2a fout | Opdracht 2a: eerst zonder `else` voorspellen | Een lampje blijft aan tot het programma iets anders zegt | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 3 (Ragonis en Ben-Ari, 2005) |
+| Een `if` wordt vanzelf uitgevoerd zodra de voorwaarde waar wordt, de lus is niet nodig | Programma zonder `while True` | Slide 5, klik 4: de pijl terug | De lus is het kijken | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 25 (Pea, 1986) |
 
 ## Materiaal
 

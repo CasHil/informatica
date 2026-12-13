@@ -181,12 +181,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Hex is een ander soort getal | Moment 2, ja | Slide 6: dezelfde waarde, korter geschreven | Net als 1101 en 13 | hypothese |
-| De plek links telt tien keer | Moment 4, A | Slide 12: eerst voorspellen | Eén plek heeft zestien mogelijkheden | hypothese |
-| A is 1, B is 2 | Moment 1, A | Slide 8: eerst 0 tot en met 9 tellen | A is 10, want de cijfers zijn op | hypothese |
-| De volgorde van de tekens doet er niet toe | Moment 3, B | Het eerste teken is de eerste vier bits | Links blijft links | hypothese |
-| Hex is korter omdat het getal kleiner is | "Het getal wordt kleiner" | Zeg: de schrijfwijze is korter | Het getal blijft gelijk | hypothese |
-| De nul in 0F mag weg | Moment 5, ja; F voor 0F | Een byte is altijd twee tekens | Een byte is altijd acht bits, twee tekens | hypothese |
+| De plek links telt tien keer | Moment 4, A | Slide 12: eerst voorspellen | Eén plek heeft zestien mogelijkheden | [Herman e.a. (2011)](https://doi.org/10.1080/08993408.2011.611712), samenvatting (alleen de samenvatting gelezen) |
 
 ## Materiaal
 

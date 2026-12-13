@@ -157,12 +157,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (een verli
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De simulatie laat zien wat er echt gebeurt | "Dus nepnieuws wint altijd" | Zeg bij slide 6 dat het een eenvoudig model met aannames is | De aannames: 8 en 4 van de 10; kan en vinden uit F2.1 | Hypothese |
-| Een correctie is nutteloos | "Dan hoef je niet te corrigeren" | Noem bij klik 8 het getal 28 van 36 | De correctie bereikt veel mensen, alleen later | Hypothese |
-| Plus en min zijn een oordeel over de techniek | "AI is slecht" | Slide 11: plus en min horen bij een schakel | Het zijn effecten; de afweging komt bij wie wint en verliest | Hypothese |
-| Een maatregel tegen nepnieuws heeft geen nadeel | Moment 3, A | Vraag bij slide 14 steeds: "Wie verliest hier?" | Ook maatregelen hebben winnaars en verliezers | Hypothese |
-| Filterbubbels zijn bewezen | A bij de ophaalvraag | Slide 2 | F2.2: een claim waar onderzoekers het over oneens zijn | Hypothese |
-| Nepnieuws is altijd opzet | "Wie dat deelt, wil misleiden" | Noem het verschil bij slide 12 | Misinformatie is per ongeluk, desinformatie met opzet (opdracht 5c) | Hypothese |
+| Filterbubbels zijn bewezen | A bij de ophaalvraag | Slide 2 | F2.2: een claim waar onderzoekers het over oneens zijn | [Zuiderveen Borgesius e.a. (2016)](https://doi.org/10.14763/2016.1.401), samenvatting en conclusie |
 
 ## Materiaal
 

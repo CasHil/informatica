@@ -321,7 +321,7 @@ const stappen = [
 <TabelSpoor :tabel="leerlingen" :stappen="stappen" />
 
 <!--
-BEGELEIDE INOEFENING, wij doen (0:29 tot 0:32). Werkblad opdracht 2a. De klas zegt, ik klik.
+BEGELEIDE INOEFENING, wij doen (0:29 tot 0:32). Werkblad opdracht 2. Eerst een minuut alleen: de voorspelvraag (4.0, 5.0, 6.0) en de aanpasvraag (het hoogste cijfer bovenaan: ORDER BY cijfer DESC). Dan 2a: de klas zegt, ik klik.
 Klik 1: "Welke tabel?" Klik 2: "Per welke kolom?" Klik 3: "Wat willen we zien?" De klas zegt de volgorde: SELECT, FROM, GROUP BY, ORDER BY.
 Help wie twijfelt met een vraag: "Wat weet je nu al?" Vraag bij het resultaat: "Hoeveel groepen? Hoeveel leerlingen samen?" 3 groepen, 8 leerlingen: 2 + 3 + 3.
 Ik laat een leerling het woord ORDER BY woonplaats uitleggen: alfabetisch, dus Bunnik, Utrecht, Zeist.

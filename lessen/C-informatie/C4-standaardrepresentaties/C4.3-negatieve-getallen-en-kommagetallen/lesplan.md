@@ -195,12 +195,11 @@ Na de les: vraag 1 goed … %. Vraag 2: 11110111 … %, 11110110 … %, anders �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De eerste bit is alleen een min-teken | Moment 1, C (-112) | Noem op slide 6 elke plek met zijn waarde | De eerste plek telt -128, de rest gewoon | hypothese |
-| Omdraaien is genoeg | Moment 2, B; moment 4, 11101011 | Zeg het recept altijd in drie stappen | Slide 8, klik 2; laat 5 + (-5) zien | hypothese |
-| Een byte past op elk getal | Moment 3, nee; opdracht 2d: "128" | Laat op slide 10 eerst voorspellen | Na 127 komt -128 | hypothese |
-| De computer rekent fout met kommagetallen | Moment 5, A | Verklaar slide 12 nog niet | Slide 14 en 15: vast aantal bits, afkappen | hypothese |
-| Kleine getallen passen altijd precies | "0,3 is toch klein" bij slide 13 | Laat eerst 0,75 en 0,625 maken | Alleen breuken met een macht van 2 onder de streep passen | hypothese |
-| `==` is genoeg bij kommagetallen | Moment 6, A | Toon op slide 17 de vergelijking pas na het afronden | Eerst afronden | hypothese |
+| De eerste bit is alleen een min-teken | Moment 1, C (-112) | Noem op slide 6 elke plek met zijn waarde | De eerste plek telt -128, de rest gewoon | [Herman e.a. (2011)](https://doi.org/10.1080/08993408.2011.611712), samenvatting (alleen de samenvatting gelezen) |
+| Omdraaien is genoeg | Moment 2, B; moment 4, 11101011 | Zeg het recept altijd in drie stappen | Slide 8, klik 2; laat 5 + (-5) zien | [Herman e.a. (2011)](https://doi.org/10.1080/08993408.2011.611712), samenvatting (alleen de samenvatting gelezen) |
+| Een byte past op elk getal | Moment 3, nee; opdracht 2d: "128" | Laat op slide 10 eerst voorspellen | Na 127 komt -128 | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 19 (Doukakis e.a., 2007) |
+| Kommagetallen rekenen in de computer als echte getallen: 0,3 past precies | "0,3 is toch klein" bij slide 13 | Laat eerst 0,75 en 0,625 maken | Alleen breuken met een macht van 2 onder de streep passen | [Horváth en Verhoeff (2003)](https://www.infedu.vu.lt/journal/INFEDU/article/638), inleiding en §4 (Count down) |
+| `==` is genoeg bij kommagetallen | Moment 6, A | Toon op slide 17 de vergelijking pas na het afronden | Eerst afronden | [Horváth en Verhoeff (2003)](https://www.infedu.vu.lt/journal/INFEDU/article/638), §4 (Count down) |
 
 ## Materiaal
 

@@ -30,7 +30,28 @@ class Rekening:
 
 **d.** De bank wil dat `storten` voortaan een bedrag onder 0 weigert. Je hebt drie klassen: Rekening, Betaalrekening en Spaarrekening. Op hoeveel plekken moet je de code aanpassen? En wat gaat er mis als je er één vergeet?
 
-## Opdracht 1: schrijf de Bonusrekening
+## Opdracht 1: voorspel, pas aan en schrijf de Bonusrekening
+
+**a.** Een Betaalrekening mag tot 100 euro rood staan. Voorspel wat dit programma print.
+
+```python
+class Betaalrekening(Rekening):
+    def opnemen(self, bedrag):
+        if self.saldo - bedrag < -100:
+            return False
+        self.saldo = self.saldo - bedrag
+        return True
+
+noor = Betaalrekening("Noor", 20)
+print(noor.opnemen(150))
+print(noor.saldo)
+```
+
+Antwoord: ........
+
+**b.** Verander één getal in de klasse `Betaalrekening`, zodat de opname van 150 wel lukt. Wat print het programma dan?
+
+Antwoord: ........
 
 Een Bonusrekening is een Rekening, maar krijgt bij elke storting 10 procent erbij, naar beneden afgerond (`bedrag // 10`). Alleen `storten` is anders.
 
@@ -40,11 +61,11 @@ class ........(........):
         self.saldo = ........
 ```
 
-**a.** Vul de kop in: hoe heet de klasse, en van welke klasse erft hij?
+**c.** Vul de kop in: hoe heet de klasse, en van welke klasse erft hij?
 
-**b.** Vul de regel in `storten` in.
+**d.** Vul de regel in `storten` in.
 
-**c.** Wat print dit programma? Schrijf het op voordat je gaat kijken.
+**e.** Wat print dit programma? Schrijf het op voordat je gaat kijken.
 
 ```python
 yara = Bonusrekening("Yara", 100)

@@ -182,13 +182,8 @@ Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in D1.1 naast iema
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De robot begrijpt wat ik bedoel | "Teken een dak"; moment 2, ja | Voer op slide 3 elke zin letterlijk uit | Het huisje: de robot vult nooit iets in | hypothese |
-| Links en rechts zijn links en rechts van mij | `draai links` waar rechts nodig is | Zeg op slide 6: "Links en rechts zijn van de robot" | Werkblad meedraaien, of opstaan en lopen | hypothese |
-| Bij draaien schuift de robot ook op | Moment 1, C | Tik op slide 6 elke knop één keer aan | Kijk na de draai naar het vakje | hypothese |
-| Het aantal vakjes is het rijnummer | Vier keer vooruit van rij 1 naar rij 4 | Tel op slide 7 de stappen, niet de vakjes | "Van 1 naar 4 is drie stappen" | hypothese |
-| De fout zit waar je het ziet misgaan | Moment 3, C of D | Laat op slide 9 eerst voorspellen | Zoek de eerste regel waarna de robot anders staat of kijkt | hypothese |
-| Er is maar één goed stappenplan | "Maar ik heb iets anders dan het bord" | Laat op slide 11 twee goede stappenplannen zien | Een van 7 en een van 8, allebei goed | hypothese |
-| `herhaal 3 keer` voert drie opdrachten uit | Moment 7, B | Eén klik per ronde op slide 13 | De rondes uitschrijven | hypothese |
+| De robot begrijpt wat ik bedoel | "Teken een dak"; moment 2, ja | Voer op slide 3 elke zin letterlijk uit | Het huisje: de robot vult nooit iets in | [Sorva (2012)](https://drlabratory.github.io/training-course/uploads/2012/08/sorva-thesis-1.pdf), §3.4, over Pea (1986) |
+| `herhaal 3 keer` voert drie opdrachten uit | Moment 7, B | Eén klik per ronde op slide 13 | De rondes uitschrijven | [Eckert en Kautz (2026)](https://arxiv.org/abs/2605.26966), §6.2 (1d) |
 
 ## Materiaal
 

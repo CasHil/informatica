@@ -227,13 +227,10 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een toegevoegd object wordt gekopieerd | Moment 3, B; 350 bij het exit-ticket; `4 2 3` | Slide 6, klik 5: geen kopie, de lijst houdt kaart 1 vast | Slide 10, klik 4: "Waar staat nog een keer Speler met haakjes?" | hypothese |
-| In een methode van het team is `self` de speler | Moment 2, B; `self.levens` in `totaal_levens` | "Wie staat er voor de punt?" bij elke aanroep | Slide 8, klik 5: twee kaartjes `self` | hypothese |
-| De lijst heeft de attributen van zijn elementen | `rood.spelers.naam`, `self.nummers.seconden` | Slide 6, klik 7: in stappen lezen | "Welke van de twee is één speler?" Eerst een index of lus | hypothese |
-| Het team houdt de gegevens van spelers zelf bij | Een attribuut `levens_van_spelers` (opdracht 7) | Het rollenspel, stap 3 | Een lijstje raakt verouderd; vraag het als het nodig is | hypothese |
-| Twee punten achter elkaar kan niet | Moment 1, D | Slide 6, klik 7, zoals in D1.17 | Bij elke punt sta je op een kaart | hypothese |
-| Een speler kan maar in één team | Moment 3, D | Slide 10, klik 4: één kaart, drie plekken | Een kaart kan op zoveel plekken als je wilt | hypothese |
-| `Speler` moet in `Team` staan | Springt `class Speler` in onder `class Team` | Slide 6, klik 1: een tweede mal | Twee mallen naast elkaar | hypothese |
+| Een toegevoegd object wordt gekopieerd | Moment 3, B; 350 bij het exit-ticket; `4 2 3` | Slide 6, klik 5: geen kopie, de lijst houdt kaart 1 vast | Slide 10, klik 4: "Waar staat nog een keer Speler met haakjes?" | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 66 |
+| De lijst heeft de attributen van zijn elementen | `rood.spelers.naam`, `self.nummers.seconden` | Slide 6, klik 7: in stappen lezen | "Welke van de twee is één speler?" Eerst een index of lus | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 111 |
+| Twee punten achter elkaar kan niet | Moment 1, D | Slide 6, klik 7, zoals in D1.17 | Bij elke punt sta je op een kaart | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 107 |
+| Een speler kan maar in één team | Moment 3, D | Slide 10, klik 4: één kaart, drie plekken | Een kaart kan op zoveel plekken als je wilt | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 75 |
 
 ## Materiaal
 

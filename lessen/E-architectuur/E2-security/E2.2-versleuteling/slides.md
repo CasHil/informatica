@@ -151,6 +151,7 @@ UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: hoe meer mogelijke sleutels, hoe
 Ik reken voor bij 2^56: 7,2 · 10^16 sleutels gedeeld door 10^12 per seconde is ongeveer 72 000 seconden, dat is 20 uur.
 2^128 is ongeveer 3,4 · 10^38 sleutels: 3,4 · 10^26 seconden, ongeveer 10^19 jaar. Het heelal is ongeveer 1,4 · 10^10 jaar oud: de duur is ongeveer 800 miljoen keer zo lang.
 Een computer van nu: DES was in 1998 met speciale hardware in minder dan drie dagen te kraken, daarom gebruiken we nu AES. Eén bit erbij verdubbelt het aantal sleutels.
+CONTROLE 2c op het wisbordje: "Alle sleutels van 56 bit proberen duurt 20 uur. Hoe lang duurt dat bij 57 bit?" Goed: 40 uur, want één bit erbij verdubbelt het aantal sleutels. Wie 21 uur schrijft, telt de extra bit erbij op in plaats van het aantal te verdubbelen. Wie 20 uur schrijft, denkt dat één bit niets uitmaakt.
 Nog niet: hoe AES werkt.
 De klas let op hoe de tijd groeit van rij tot rij. Een leerling verklaart waarom 2^128 zo veel langer duurt dan 2^56 (elke bit erbij verdubbelt het aantal sleutels).
 Is er weinig tijd, dan laat ik deze slide vervallen. Het werkblad bevat de rekenopdracht (opdracht 6), die dan voor iedereen huiswerk is.

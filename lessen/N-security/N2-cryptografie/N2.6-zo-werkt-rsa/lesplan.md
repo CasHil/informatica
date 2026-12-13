@@ -216,15 +216,7 @@ Alleen vwo heeft deze les; havo slaat hem over. De routes zijn het verschil binn
 | Ontbinden | ontbinden | Een getal schrijven als product van priemgetallen | 2491 is 47 maal 53 | 47 maal 53 uitrekenen |
 | Phi | phi | (p - 1) maal (q - 1), nodig om d te vinden | p = 5, q = 11 geeft phi = 40 | n = p maal q |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een open slot is open voor iedereen, dus onveilig | Zegt bij ontdekken dat het geheim in het slot zit | Bij de voorspelling op slide 2 eerst vragen wie het slot heeft en wie de sleutel | Controle 1 en slide 9: openmaken kan alleen met d | Hypothese |
-| De 17 is "H in code": wie de tabel kent, leest het | Denkt dat de verwisseling een vaste tabel is | Bij slide 9 benoemen dat elke letter een eigen getal geeft | Het kan wel, bij 26 letters (opdracht 5); echte RSA doet het niet per letter | Hypothese |
-| `**` en dan `%` is hetzelfde als `pow`, dus het maakt niet uit | Gebruikt `m ** d % n` voor grote getallen | Op slide 9 eerst vragen hoeveel cijfers 17 tot de 27 heeft | Na klik 6: 17 tot de 27 heeft 34 cijfers; echt RSA duizenden | Hypothese |
-| phi en n zijn hetzelfde getal | Rekent phi = p maal q | Bij slide 11 n en phi in twee kleuren op het bord zetten | Controle 6: n en phi apart opschrijven | Hypothese |
-| d is zomaar een getal | Typt een willekeurige d | Bij slide 11 zeggen dat d een eis heeft | Slide 11: `e * d % phi` moet 1 zijn | Hypothese |
-| RSA is onkraakbaar | Zegt het bij de afsluiting | De kanttekening bij slide 5 hardop zeggen | Delen tot het lukt kan sneller, maar niet snel genoeg voor 617 cijfers | Hypothese |
-| Hoe groter n, hoe sneller de computer ontbindt | Raadt bij slide 5 een kleiner aantal | Eerst laten voorspellen (slide 5) | Elke klik: pogingen worden honderd keer zoveel | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

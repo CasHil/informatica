@@ -180,13 +180,7 @@ Slide 15: "Volgende les ontwerpen we wat jullie hebben besloten te maken."
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Moet is wat belangrijk of leuk is | Het logo op de moet-lijst | Slide 4: bij elke wens voorspellen | De schrapproef: gaat het probleem weg? | Hypothese |
-| Moet is wat de gebruiker zegt | "Dat wil Noor" | De vraag op slide 7 | "Blijft het probleem staan, ja of nee?" | Hypothese |
-| Bewaren is altijd later | Platte hand bij klik 2 van slide 4 | Eerst voorspellen, dan klikken | De context bepaalt het | Hypothese |
-| "Snel" of "goed" is een eis | Moment 2, A, B of D | Slide 9: Sam en Daan zijn het oneens | "Wie typt wat, en wat ziet hij?" | Hypothese |
-| Een grenstest is dubbel werk | Eén getal ver van de grens | Slide 9, klik 3 | Moment 3 en 4 | Myers, *The Art of Software Testing* (1979), grenswaardenanalyse |
-| Een lange moet-lijst is serieuzer | Negen moet-eisen | Vier tot zes op slide 7 | Meer past niet in vier bouwronden | Hypothese |
-| Een eis beschrijft de code | "Het programma gebruikt een dictionary" | "Een eis zegt wat de gebruiker merkt" | "Wat merkt de gebruiker?" (D1.9) | Hypothese |
+| Het gewone geval testen is genoeg; een test op de grens is dubbel werk | Eén getal ver van de grens | Slide 9, klik 3 | Moment 3 en 4 | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), par. V-B, 'Happy path testing' |
 
 ## Materiaal
 

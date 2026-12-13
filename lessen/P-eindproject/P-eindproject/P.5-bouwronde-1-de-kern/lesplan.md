@@ -200,13 +200,7 @@ Slide 16: "P.6 begint met een stand-up, en dan krijgt elke eis een test."
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De kern is het eerste onderdeel dat klaar is | Moment 2, A of C; een rij bij opdracht 1 | Eerst kiezen en voorspellen (slide 3 en 4) | Slide 4: wanneer werkt er iets voor Noor? | Hypothese |
-| De kern is klaar als hij mooi is | Moment 3, B | Het klaar-als op de taakkaart | Het criterium beslist | Hypothese |
-| Zelf controleren is genoeg | De bouwer controleert zelf | Slide 7, klik 3 | Wie het bouwde, ziet wat hij verwacht | Hypothese |
-| Een voorlopige versie is "nog niet gedaan" | Een leeg onderdeel, het geraamte draait niet | Slide 7, klik 0 | Een voorlopige versie geeft iets terug | Hypothese |
-| Een stand-up is een vergadering | Moment 4, A tot C; vijf minuten discussie | De planner houdt de tijd | Eén zin per vraag, blokkades op het bord | Hypothese |
-| Delen is hetzelfde als vastleggen | De ander mist het bestand na ophalen | Slide 13 | Vastleggen is voor jezelf, delen voor de groep | Hypothese |
-| Een eigen bestand importeer je anders dan een bibliotheek | `NameError` of `ModuleNotFoundError` | Het kader bij opdracht 5 | Net als `random`, in dezelfde map | Hypothese |
+| Delen is hetzelfde als vastleggen | De ander mist het bestand na ophalen | Slide 13 | Vastleggen is voor jezelf, delen voor de groep | [Bucher e.a. (2026)](https://arxiv.org/abs/2602.19714), inleiding |
 
 ## Materiaal
 

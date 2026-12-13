@@ -181,12 +181,8 @@ Na de les: vraag 1: 0,1 … %, 10 … % (omgekeerd gedeeld), anders … %. Vraag
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De daling is steeds even groot | Voorspelt 50 bij slide 3 | Eerst voorspellen, dan de kolommen | Slide 4, klik 1: de dalingen worden kleiner | hypothese |
-| De factor is een percentage van de temperatuur | Moment 2, B | Zeg steeds "keer het verschil met de kamer" | De factor hoort bij het verschil | hypothese |
-| Het verschil na de stap gebruiken | Moment 6, 0,23 | Vraag op slide 15 met welke temperatuur de stap begon | "Met welke temperatuur begon de stap?" | hypothese |
-| Het model aanpassen in plaats van een instelling | Moment 3, C | Slide 8: factor en kamer zijn instellingen | De regel blijft, alleen de factor verandert (slide 11) | hypothese |
-| Een regel uit metingen is precies | "Het is precies 0,1" | Slide 4, klik 3: de metingen zijn afgerond | De factor is een schatting; 0,09 en 0,11 horen erbij | hypothese |
-| `round` verandert het geheugen | Denkt dat `temp` 52 is | Slide 12, klik 8: het geheugen toont 51.89 | Alleen de uitvoer wordt afgerond | hypothese |
+| De daling per stap is steeds even groot (lineair denken) | Voorspelt 50 bij slide 3 | Eerst voorspellen, dan de kolommen | Slide 4, klik 1: de dalingen worden kleiner | [De Bock e.a. (2013)](https://doi.org/10.1007/s10763-013-9475-z), inleiding |
+| `round` verandert het geheugen | Denkt dat `temp` 52 is | Slide 12, klik 8: het geheugen toont 51.89 | Alleen de uitvoer wordt afgerond | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 50 |
 
 ## Materiaal
 

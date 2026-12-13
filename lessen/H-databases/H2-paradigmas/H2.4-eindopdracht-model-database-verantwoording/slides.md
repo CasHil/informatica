@@ -158,7 +158,7 @@ Bij elke mijlpaal komt dit plaatje terug.
 | Verantwoording en eigen werk | 10 |
 
 <!--
-DE BEOORDELING (0:13 tot 0:15). Er zijn zes onderdelen met een weging, samen 100. Per onderdeel vier niveaus: 0 nog niet, 1 begin, 2 op niveau, 3 sterk. Alles op niveau 2 is een 7,0. De niveaus staan in het werkblad; ik lees ze nu niet voor.
+DE BEOORDELING (0:13 tot 0:14). Er zijn zes onderdelen met een weging, samen 100. Per onderdeel vier niveaus: 0 nog niet, 1 begin, 2 op niveau, 3 sterk. Alles op niveau 2 is een 7,0. De niveaus staan in het werkblad; ik lees ze nu niet voor.
 Eén ding noem ik wel: de afweging telt even zwaar als de database. Wie de afweging overslaat, laat een vijfde van de punten liggen.
 Ik laat de klas twee onderdelen kiezen en zeggen wat ze denken dat niveau 3 is. Dat doen we bij controle 3.
 -->
@@ -181,7 +181,7 @@ const delen = [
 <Afweging :delen="delen" bouw />
 
 <!--
-VOORDOEN (0:15 tot 0:19). Ik denk hardop, nu voor een ander paradigma: een graaf, voor het repaircafé van vorige les.
+VOORDOEN (0:14 tot 0:18). Ik denk hardop, nu voor een ander paradigma: een graaf, voor het repaircafé van vorige les.
 Klik 1: "Ik begin niet bij het paradigma. Ik begin bij wat het café wil, en ik gebruik de drie vragen van H2.2. Stel dat het wil weten welke bezoekers elkaar kennen via dezelfde vrijwilliger. Dat is mijn eis. Hij staat in de situatie."
 Klik 2: "Nu het voordeel van een graaf, voor deze eis: bezoeker, vrijwilliger, bezoeker is gewoon twee lijnen volgen. In tabellen was het twee JOINs en een vergelijking."
 Klik 3: "Nu de prijs. Dit is het deel dat ik moet durven schrijven. Wat wordt moeilijker? Tellen per vrijwilliger en per ruimte, de vragen die het café echt had. En de regels van vorige les: dat zijn de regels van de tabellen. Ik schrijf 'meestal', want het hangt van het systeem af." In H2.2 hoorde dit bij vraag 2 (wat gebeurt het vaakst) en vraag 3 (hoe erg is een tegenspraak).
@@ -200,7 +200,7 @@ Een padelclub overweegt documenten in plaats van tabellen.
 <Keuze :opties="['Een reservering heeft altijd een speler en een baan.', 'Een document per speler is makkelijk te lezen.', 'Een baan wijzigen betekent alle documenten aanpassen.', 'Daarom kies ik tabellen.']" :goed="2" />
 
 <!--
-CONTROLE 2 (0:19 tot 0:20). Doel 2. Eerst wij doen: de klas schrijft samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Mijn hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger". Daarna houdt de klas de wisbordjes tegelijk omhoog bij de vraag op de slide. Daarna klik ik.
+CONTROLE 2 (0:18 tot 0:20). Doel 2. Eerst wij doen: de klas schrijft samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Mijn hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger". Daarna houdt de klas de wisbordjes tegelijk omhoog bij de vraag op de slide. Daarna klik ik.
 Goed is C: een gegeven dat in veel documenten staat, moet je op veel plekken wijzigen. Dat is de prijs.
 A is de eis. B is het voordeel. D is de keuze.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 en laat ik de klas de vier delen benoemen. Bij elke zin vraag ik: "Kost het iets of levert het iets op?"
@@ -296,7 +296,7 @@ Wie alles draaiend heeft, begint aan de rijen: minstens drie per basistabel en a
 3. Welk onderdeel is nu je zwakste?
 
 <!--
-AFSLUITING (0:46 tot 0:50). Op een briefje, alleen, naam erop, inleveren bij de deur.
+AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur.
 1 (doel 1): de leerling noemt de tabel met twee verwijzingen en zegt dat een veel-op-veel verband erachter zit (bijvoorbeeld reserveringen tussen spelers en banen). Fout: een tabel met alleen eigen gegevens.
 2 (doel 2): één zin die uit de situatie komt ("De club telt reserveringen per baan") en geen paradigmakenmerk ("tabellen zijn handig").
 3 (doel 3): een onderdeel uit de beoordeling van het werkblad, met één actie voor thuis.

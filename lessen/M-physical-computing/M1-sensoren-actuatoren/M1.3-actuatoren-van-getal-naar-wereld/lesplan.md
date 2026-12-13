@@ -167,12 +167,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `write_analog` geeft een lagere spanning | Moment 3, Ja | Slide 4: eerst voorspellen, dan Vertraagd | De pin is steeds helemaal aan of uit; alleen het gemiddelde ligt ertussen | hypothese |
-| De waarde is het percentage | Moment 2, A | Slide 9: percentages naast waarden | Het maximum is 1023, niet 100 | hypothese |
-| Een pin vergeet zijn stand | Het programma zet aan en nooit uit | Zeg op slide 7 dat een pin zijn stand onthoudt | `write_digital(0)` is nodig | hypothese |
-| De sensorwaarde mag direct naar de pin | Moment 4, B | Slide 11: eerst voorspellen | Twee schalen, 0 tot 255 en 0 tot 1023; de formule maakt ze gelijk | hypothese |
-| Een motor mag direct op een pin | Vraag bij het bouwen | Zeg het op slide 7 | Een pin geeft te weinig stroom; gebruik een driverbordje | hypothese |
-| Meer licht geeft een fellere lamp | Moment 4, D | Slide 11: "Het wordt donker. Wat moet de lamp doen?" | Bij de dimmer is het omgekeerd: 255 min het licht | hypothese |
+| De pin zet zichzelf weer uit als de voorwaarde niet meer klopt | Het programma zet aan en nooit uit | Zeg op slide 7 dat een pin zijn stand onthoudt | `write_digital(0)` is nodig | [Sorva (2012)](https://aaltodoc.aalto.fi/server/api/core/bitstreams/6f1c730e-019e-42ed-9833-aae9b7c541ac/content), bijlage A, nr. 3 (Ragonis en Ben-Ari, 2005) |
 
 ## Materiaal
 

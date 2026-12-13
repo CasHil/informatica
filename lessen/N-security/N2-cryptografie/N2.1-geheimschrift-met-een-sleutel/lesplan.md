@@ -181,14 +181,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 2: begin de
 | Sleutelwoord | sleutelwoord | Een woord dat per letter zegt hoeveel die schuift, en dat zich herhaalt | BED: schuif 1, 4, 3, 1, 4, 3 | Caesar, met één schuif voor alles |
 | Patroon | patroon | Wat in de versleutelde tekst nog verraadt hoe vaak een letter voorkomt | W komt 25 keer voor in het briefje | De sleutel zelf |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Meer sleutels is altijd veiliger | Slide 4: de klas zegt "ja, dit is veilig" | Eerst laten voorspellen, vóór het kraken | Slide 6: 4 · 10^26 sleutels en toch gekraakt zonder één sleutel te proberen | Hypothese |
-| Een ingewikkelde methode is veilig | Exit-ticket 3: "Maar niemand weet hoe ik het gedaan heb" | Vooraf zeggen dat een kraker de methode kent (E2.2) | De methode is niet geheim; kijk naar het patroon | Hypothese |
-| Een sleutelwoord is onkraakbaar | Bij slide 12: "Nu kan niemand meer tellen" | Bij slide 12 de zwakte noemen | Opdracht 5c en 5d: elke derde letter is een Caesar-code | Hypothese |
-| Een zelfbedachte methode kan geen kwaad | Opdracht 4c, exit-ticket 3 | Slide 14: geteste versleuteling als reden | Een eigen methode is door niemand getest; gebruik een standaard als AES | Hypothese |
-| De sleutel kun je best vaker gebruiken | Opdracht 5b | Opdracht 5a eerst | Het verschil van twee berichten valt eruit, zonder de sleutel | Hypothese |
-| Ontsleutelen is vooruit schuiven | Moment 3, antwoord B; opdracht 2a | De schuif terug voordoen (slide 16) | Nog een keer met de drie rijen: tekst, sleutel, uitkomst | Hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

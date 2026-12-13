@@ -178,12 +178,8 @@ Doel 4 toets je bij moment 7 en in opdracht 7. Na de les: per vraag goed … %. 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een dilemma heeft één goed antwoord | "Wat is nu het juiste?" | Geef bij slide 4 geen oordeel | De klas stopt op verschillende treden; een keuze moet onderbouwd zijn | hypothese |
-| Wat volgens de wet mag, is ook goed | "Het mag toch?" | De vraag bij slide 2 | Opdracht 5d: "Mag het, en is het goed?" | hypothese |
-| Een mening is een argument | Moment 4, A of B | Zeg bij het voordoen steeds "want" | Vraag "Waarom?" tot er een reden staat | hypothese |
-| Privacy is altijd tegen, veiligheid altijd voor | Alle tegenargumenten gaan over privacy | Vraag bij slide 7 of de leerling ook veiligheid wil | Een slimme deur beschermt ook jou | hypothese |
-| De drie lenzen geven altijd hetzelfde antwoord | Vwo schrijft drie keer "nee" | Geef bij slide 13 per lens een voorbeeld dat ja kan opleveren | Opdracht 5b | hypothese |
-| Een voorwaarde is hetzelfde als weigeren | "Het mag niet" bij moment 8 | Zeg bij slide 11 dat je ook voorwaarden kunt stellen | Een voorwaarde maakt het kleiner, hij stopt het niet | hypothese |
+| Een dilemma heeft één goed antwoord (één kant heeft gewoon gelijk) | "Wat is nu het juiste?" | Geef bij slide 4 geen oordeel | De klas stopt op verschillende treden; een keuze moet onderbouwd zijn | [Kuhn en Park (2005)](https://doi.org/10.1016/j.ijer.2006.05.003), p. 112 (absolutistisch niveau: "one of us is right and one is wrong") |
+| Een mening is een argument | Moment 4, A of B | Zeg bij het voordoen steeds "want" | Vraag "Waarom?" tot er een reden staat | [Kuhn en Park (2005)](https://doi.org/10.1016/j.ijer.2006.05.003), p. 113 (multiplistisch niveau: "all opinions are equally right") |
 
 ## Materiaal
 

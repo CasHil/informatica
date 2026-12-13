@@ -175,12 +175,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, laag fout … %, eigenschap f
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Beveiliging gaat alleen over geheimhouden | Zegt bij elk geval "vertrouwelijkheid" | Laat eerst sorteren (slide 4 en 5) | "Wat is hier niet geheim, maar toch mis?" | hypothese |
-| Een kopie stelen is iets kwijtraken | Moment 2, A | Noem bij elke eigenschap een kaartje (slide 7) | "Kan de docent het bestand nog openen?" | hypothese |
-| Elke bedreiging raakt één eigenschap | Moment 4, A, B of C | Slide 9, klik 3: elk vakje kan gevuld | Per werkwoord de eigenschap noemen | hypothese |
-| De laag is waar je de schade ziet | Ticketsite in de toepassingslaag | Vraag steeds "waar zit de zwakke plek?" | "Wat is overbelast: het programma of de verbinding?" | hypothese |
-| Alles wat digitaal is, is toepassing | Alle kaartjes in de bovenste rij | Telefoononderdelen in de lagen (slide 2) | Nog eens onderdelen in de lagen zetten | hypothese |
-| Er is altijd een aanvaller | Zegt "dat kan alleen een hacker" bij overbelasting | Slide 11: drukte kan hetzelfde doen | Een druk kaartverkoopmoment, zonder aanvaller | hypothese |
+| Eigenschappen door elkaar halen (integriteit, beschikbaarheid, vertrouwelijkheid) | Moment 2c of 2d: "ja" | Noem bij elke eigenschap een kaartje (slide 7) | "Is het bestand veranderd?" (integriteit) en "Kon de school er nog bij?" (beschikbaarheid) | [Thompson e.a. (2018)](https://digitalcommons.kennesaw.edu/jcerp/vol2018/iss1/5), thema "Conflated concepts" |
 
 ## Materiaal
 

@@ -180,16 +180,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 3 hoe vaak er allee
 | Dalpunt | De stap met het laagste gevoel | Stap 4 bij gevoel 4, 3, 5, 2, 4 | De laatste of de moeilijkste stap |
 | Meetteken | Wat je in een test kunt zien of tellen | Het aantal tikken tot de bevestiging | "Ze vindt het fijner" |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Een reis is een lijst functies | Stappen als "inloggen" en "betalen" | Slide 3 begint bij het verhaal | "Wat wil Noor op dat moment?" |
-| Doet, denkt en voelt zijn hetzelfde | Controle 1, A of C | Slide 7: eerst voorspellen | "Kan een camera het zien?" |
-| Het dalpunt is de laatste of moeilijkste stap | Controle 2, A of D | Slide 9: eerst cijfers, dan de lijn | Het laagste cijfer wint |
-| Het dalpunt is de schuld van de gebruiker | "Ze moet beter lezen" | Slide 9, klik 3: de oorzaak staat in Denkt | Wat ze denkt, komt door het ontwerp |
-| Een ontwerpidee is mooier maken | Controle 3, A | Slide 11: eerst de oorzaak | "Welke oorzaak lost dit op?" |
-| Eén gevoelslijn geldt voor iedereen | "Iedereen voelt dit zo" | Slide 3: eerst alleen tekenen | De lijnen verschillen, maar zakken op dezelfde plek |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

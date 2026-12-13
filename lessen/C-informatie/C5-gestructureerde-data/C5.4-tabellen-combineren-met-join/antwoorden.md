@@ -19,6 +19,10 @@ Alle uitkomsten zijn uitgevoerd op `schooldb.sql` (SQLite 3, via Python `sqlite3
 
 ## Opdracht 2
 
+**Voorspel.** (T1) Vier rijen: Daan 4,5; Milan 5,0; Ravi 4,0; Ravi 5,0. Ravi staat twee keer, want hij heeft twee onvoldoendes. Veelgemaakte fout: alleen de namen zonder het cijfer, of Ravi één keer.
+
+**Pas aan.** (T1) Voeg `AND cijfers.datum > '2026-10-31'` toe aan de `WHERE`. Dan blijft één rij over: Ravi 5,0. De datum staat als tekst, dus tussen aanhalingstekens. Veelgemaakte fout: `OR` in plaats van `AND` (dan komen de onvoldoendes van voor 31 oktober ook mee).
+
 **a.** (T1)
 
 ```sql

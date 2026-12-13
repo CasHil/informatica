@@ -161,11 +161,7 @@ Zeg "gegeven", niet "eigenschap".
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een gegeven hoort bij de persoon in de tekst | Moment 1, A of B; 8:15 bij Noor | Laat de klas twijfelen op slide 4 en 5 | "Als Noor morgen weer leent, is het dan nog 8:15?" | hypothese |
-| Alleen personen en voorwerpen zijn dingen | Exit-ticket vraag 1 | Slide 6 | Ook een gebeurtenis heeft eigen gegevens | hypothese |
-| Je bewaart alles wat in de tekst staat | Moment 4, B of C | Slide 12: het doel streept door | Het doel bepaalt wat je nodig hebt | hypothese |
-| Alle gegevens staan in de tekst | Exit-ticket vraag 3 | Slide 12: het vraagteken bij "terug op" | "Wat moet het systeem nog te weten komen?" | hypothese |
-| De plek hoort altijd bij de dingen | Een kaart "school" bij opdracht 3a | Slide 8: zeg dat het een keuze is | Alleen als je er iets van bijhoudt | hypothese |
+| Een gegeven hoort bij de persoon in de tekst | Moment 1, A of B; 8:15 bij Noor | Laat de klas twijfelen op slide 4 en 5 | "Als Noor morgen weer leent, is het dan nog 8:15?" | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (§3.1) |
 
 ## Materiaal
 

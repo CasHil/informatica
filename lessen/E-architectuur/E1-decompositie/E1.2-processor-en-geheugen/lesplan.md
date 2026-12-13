@@ -172,11 +172,8 @@ Na de les: vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Wie 8 schrijft, mi
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Het geheugen rekent mee | Moment 1, C | Zeg op slide 8 bij elke klik wie rekent | Slide 8: het geheugen bewaart, de processor rekent | hypothese |
-| Lezen haalt het getal weg | Moment 2, A of B | Laat voorspellen wat er na het lezen in vakje 3 staat | Slide 8, klik 2 | hypothese |
-| Adres en inhoud door elkaar | Moment 1, A; moment 1b; 4 bij exit-ticket vraag 2 | "Ik zeg een adres, ik krijg een inhoud" | De kluisjes: het nummer is het adres | hypothese |
-| Geheugen is één ding | Moment 3, A of B | Zeg altijd werkgeheugen of opslag | Slide 10: het een vergeet, het ander onthoudt | hypothese |
-| Een programma draait vanuit de opslag | "Word werkt op de schijf" | Laat klik 1 van slide 10 voorspellen | Slide 10, klik 1: er gaat een kopie naar het werkgeheugen | hypothese |
+| Geheugen is één ding (werkgeheugen en opslag zijn hetzelfde) | Moment 3, A of B | Zeg altijd werkgeheugen of opslag | Slide 10: het een vergeet, het ander onthoudt | [Kyriakou e.a. (2022)](https://doi.org/10.5220/0011084000003182), §3.7 en tabel 2, nr. 1 |
+| Een programma draait vanuit de opslag (de schijf kan het werkgeheugen vervangen) | "Word werkt op de schijf" | Laat klik 1 van slide 10 voorspellen | Slide 10, klik 1: er gaat een kopie naar het werkgeheugen | [Kyriakou e.a. (2022)](https://doi.org/10.5220/0011084000003182), §3.7: 57% en 23% van de studenten in twee studiejaren |
 
 ## Materiaal
 

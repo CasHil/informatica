@@ -163,16 +163,7 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 3 goe
 | Verwijzing | Een antwoord dat zegt welke server je hierna moet vragen | De wortelserver: vraag de .example-server | Een adres |
 | TTL | Hoe lang een resolver een antwoord mag onthouden | 3600 seconden | Hoe lang een opzoeking duurt |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Je telefoon vraagt alle servers zelf | "Mijn telefoon vraagt de wortelserver" | Slide 7, klik 1: je vraagt alleen de resolver |
-| De wortelserver kent alle adressen | Controle 4, antwoord P | Slide 7, klik 3: de wortelserver verwijst alleen |
-| Een naam lees je van links naar rechts | Controle 1, antwoord A | Slide 5: van rechts naar links |
-| Een nieuw adres is meteen overal bekend | Controle 3, antwoord B | Slide 12: de resolver vraagt pas na de TTL opnieuw |
-| Een lage TTL is altijd beter | "Zet de TTL op 1 seconde" | Opdracht 3e: meer vragen, de rij van de domeinserver raakt vol (L1.4) |
-| Het geheugen bewaart alleen adressen | Controle 2, antwoord A | Slide 11: ook de verwijzing wordt onthouden |
-
-Alle misconcepties zijn hypotheses, niet gemeten in de klas.
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

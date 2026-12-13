@@ -173,12 +173,8 @@ Na de les: vraag 1 goed … %. Vraag 2: vier tabellen … %, minder … %. Vraag
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een vraag heeft één goed antwoord | "Het populairst is Pixelpret", zonder te zeggen wat er geteld is | Vraag eerst "Wat tel je precies?" (slide 3) | Slide 4: drie winnaars | hypothese |
-| Een query die werkt, geeft het goede antwoord | Geen controle, "het ziet er goed uit" | Noem "controle" hardop als stap (slide 9) | Tel de aantallen op tot het totaal (1814) | hypothese |
-| Alle tabellen liggen naast elkaar | `kaartjes` direct aan `films` koppelen (moment 1, A) | Lees de route eerst hardop (slide 7) | De kolom "verwijst naar" op slide 7 | hypothese |
-| Klanten tellen is kaartjes tellen | Vraag 3.2: Utrecht heeft de meeste klanten, Zeist de meeste kaartjes | Zeg bij elke telling wat de rijen zijn | Zet beide tellingen naast elkaar | hypothese |
-| Een JOIN raakt nooit rijen kwijt | Zeeslag ontbreekt en de leerling merkt het niet | Herhaal in de ophaalvraag de JOIN en de partner (slide 2) | Vergelijk het aantal films (13) met het resultaat (12) | hypothese |
-| Het doel doet er niet toe | "Het doel is om te weten welke film het populairst is" | Slide 4: drie opvattingen bij drie doelen | "Wie wil het weten, en wat doet hij daarna?" | hypothese |
+| Een query die werkt, geeft het goede antwoord | Geen controle, "het ziet er goed uit" | Noem "controle" hardop als stap (slide 9) | Tel de aantallen op tot het totaal (1814) | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), §4.1.5 en §4.3.1 |
+| Alle tabellen liggen naast elkaar | `kaartjes` direct aan `films` koppelen (moment 1, A) | Lees de route eerst hardop (slide 7) | De kolom "verwijst naar" op slide 7 | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 5, nr. 58 (en Miedema e.a. (2021), §5.4) |
 
 ## Materiaal
 

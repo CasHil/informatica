@@ -175,15 +175,7 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 8 000, 3 000 en 192 000. Hee
 | Bitdiepte | bitdiepte | Het aantal bits per sample; dat bepaalt het aantal niveaus | 16 bits geven 65 536 niveaus | Het volume |
 | Notenschrift | notenschrift | Welke noten je speelt en hoe lang, zonder het geluid zelf | Vier noten op een notenbalk | Een opname met samples |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Uit een opname lees je zo de noten | Zegt het bij slide 16 | Laat eerst voorspellen wat elke vorm bewaart | Slide 16, klik 3: een opname bewaart de golf | hypothese |
-| Samplefrequentie en bitdiepte zijn hetzelfde | Moment 2, B | Zeg steeds "hoe vaak" (tijd) en "hoe fijn" (hoogte) | Slide 4 en 9 naast elkaar | hypothese |
-| Meer bits is harder geluid | Moment 2, C | Zeg bij slide 9 dat de golf even hoog blijft | Alleen de trap wordt fijner | hypothese |
-| Digitaal geluid is de echte golf | Verbaasd bij slide 4, klik 1 | Laat voor elke klik voorspellen | Alles tussen twee metingen is geraden | hypothese |
-| Te weinig samples is alleen minder mooi | Exit-vraag 3: "iets minder scherp" | Laat bij slide 13 golven tellen | Slide 13, klik 3 en 4: een toon die er niet was | hypothese |
-| De samplefrequentie is de hoogste toon | "44 100 Hz is de hoogste toon" | Noem steeds het verschil | De hoogste toon is minder dan de helft | hypothese |
-| Stereo is twee keer zo goed | "Stereo is hoger" | Noem stereo een factor in de som | Een kanaal erbij is alleen keer 2 | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -247,12 +247,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er is gee
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Goed op de oefendag is klaar | Alleen `SCENARIO = 0` gedraaid | Slide 3 eerst laten voorspellen | Scenario 1 en 2 draaien | hypothese |
-| Een gebrek hoort niet in de balans | Een balans waarin alles goed is | Zeg bij de beoordeling dat een eerlijk gebrek meetelt | Een eerlijk gebrek telt meer dan goed zonder bewijs | hypothese |
-| Bij een fout alles tegelijk aanpassen | Twee of drie wijzigingen na één toets; moment 1, A | Slide 10: één verandering | De toets vergelijkt ervoor en erna | hypothese |
-| De toets of de eis aanpassen tot het past | Een grens zonder reden verschoven; moment 1, C of D | Zeg: een eis aanpassen mag alleen met een reden | Alleen met een reden op papier | hypothese |
-| Een demo is code voorlezen | Een tweetal leest regels op; moment 2, A | De proef op slide 14 | Voorspel, draai, vergelijk | hypothese |
-| Samen gemaakt betekent dat iedereen alles kan | Een leerling kan een eigen regel niet uitleggen | Iedereen weet vooraf dat er een regelvraag komt | Eerst een gesprek, nog geen cijfer | hypothese |
+| Als het in één scenario klopt, is het klaar | Alleen `SCENARIO = 0` gedraaid | Slide 3 eerst laten voorspellen | Scenario 1 en 2 draaien | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), §II (happy path testing) |
 
 ## Materiaal
 

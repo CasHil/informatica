@@ -37,7 +37,7 @@ Woorden: **ORDER BY**, **ASC** en **DESC** (oplopend en aflopend), **COUNT(\*)**
 | 0:16 | Uitleg stap 2 en controle 2 | 9, 10 | `COUNT(*)` | Schrijft, houdt het bordje omhoog |
 | 0:19 | Uitleg stap 3 en controle 3 | 11, 12 | `GROUP BY` | Schrijft, houdt het bordje omhoog |
 | 0:24 | Voordoen | 13 | De openingsvraag als zoekopdracht | Zegt de volgorde mee |
-| 0:29 | Begeleide inoefening | 14 | Klikt wat de klas zegt | Werkblad opdracht 2a |
+| 0:29 | Begeleide inoefening | 14 | Klikt wat de klas zegt | Werkblad opdracht 2: voorspellen, aanpassen, dan 2a |
 | 0:32 | Controle 4 | 15 | Laat zelf schrijven | Werkblad opdracht 2b op het wisbordje |
 | 0:35 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 17, 18 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -118,7 +118,7 @@ Wat de foute antwoorden betekenen:
 - Moment 3b, ja: de leerling denkt dat elke waarde een groep krijgt, ook zonder rijen.
 - Moment 4, goed: `SELECT voornaam FROM leerlingen WHERE klas = '4H' ORDER BY voornaam DESC;` (Sam, Ravi, Milan, Daan). Fouten: `ORDER BY` voor `WHERE`, `DESC` vergeten, `4H` zonder aanhalingstekens.
 
-**Slide 14, 3 minuten: werkblad opdracht 2a.** De klas zegt de delen, jij klikt. Help wie twijfelt met een vraag: "Wat weet je nu al?" Vraag bij het resultaat: "Hoeveel groepen? Hoeveel leerlingen samen?" Drie groepen, 2 + 3 + 3 = 8.
+**Slide 14, 3 minuten: werkblad opdracht 2.** Begin met de voorspelvraag en de aanpasvraag, een minuut alleen op papier. Goed: 4.0, 5.0, 6.0, en dezelfde zoekopdracht met `ORDER BY cijfer DESC` (6.0, 5.0, 4.0). Dan 2a: de klas zegt de delen, jij klikt. Help wie twijfelt met een vraag: "Wat weet je nu al?" Vraag bij het resultaat: "Hoeveel groepen? Hoeveel leerlingen samen?" Drie groepen, 2 + 3 + 3 = 8.
 
 **Slide 15, 3 minuten: werkblad opdracht 2b.** Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden. Op je teken tegelijk omhoog, dan klik je.
 
@@ -173,13 +173,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 3 rijen … %, 8 …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `COUNT(*)` geeft alle rijen, met een getal erbij | Moment 2, A | Laat bij slide 9 voorspellen hoeveel rijen het resultaat heeft | Slide 9: één rij met één getal | hypothese |
-| `GROUP BY` laat alle rijen staan | Moment 3, A | Laat bij slide 11 voorspellen hoeveel rijen er komen | Slide 11 klik 3: 24 rijen worden 3 | hypothese |
-| Sorteren is aflopend als je niets zegt | Moment 1, A | Laat bij slide 7 voorspellen wie bovenaan staat | De standaard is oplopend; `DESC` draait om | hypothese |
-| Elk vak of elke leerling komt in het resultaat van `GROUP BY` | Zegt "8" bij opdracht 3d | Vraag bij slide 4: "Waar is vak 4?" | Een groep bestaat alleen als er rijen zijn | hypothese |
-| `WHERE` kan ook na `GROUP BY` | `near "WHERE": syntax error` bij opdracht 4b | Zeg bij slide 13 de volgorde van de delen | Eerst rijen kiezen, dan groeperen; `HAVING` staat niet in deze les | hypothese |
-| Een extra kolom in `SELECT` kan altijd | Opdracht 4b, zonder `GROUP BY` | Zeg bij slide 11: alles in `SELECT` is de groep of een telling | De database toont een willekeurige waarde; andere databases weigeren het | hypothese |
-| Gelijke waarden staan altijd in dezelfde volgorde | Slide 7 klik 3 | Laat voorspellen wie van de vier 4H'ers bovenaan staat | Alleen een tweede kolom in `ORDER BY` legt het vast | hypothese |
+| De volgorde van de delen maakt niet uit: `WHERE` kan ook na `GROUP BY` | `near "WHERE": syntax error` bij opdracht 4b | Zeg bij slide 13 de volgorde van de delen | Eerst rijen kiezen, dan groeperen; `HAVING` staat niet in deze les | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 2, nr. 30 (en Miedema e.a. (2021), §4.1) |
+| Een extra kolom in `SELECT` kan altijd | Opdracht 4b, zonder `GROUP BY` | Zeg bij slide 11: alles in `SELECT` is de groep of een telling | De database toont een willekeurige waarde; andere databases weigeren het | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), §4.1.5 (Illegal or insufficient grouping) |
 
 ## Materiaal
 

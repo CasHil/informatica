@@ -37,7 +37,7 @@ De doelen komen op slide 6, nadat de klas in het spel heeft gezien dat een kaart
 | 0:20 | Voordoen: een methode | 9 en 10 | Speelt de computer bij `storten`, wisbordvraag | Zegt bij elke aanroep wie `self` is |
 | 0:27 | Uitleg: het object beslist | 11 en 12 | `opnemen` met een `if`, wisbordvraag | Voorspelt de uitvoer |
 | 0:32 | Uitleg: het paradigma | 13 | Zet dictionary en object naast elkaar | Zegt twee kenmerken na |
-| 0:34 | Begeleide inoefening | 14 | Werkblad 1a voor, 1b samen, 1c alleen | Werkblad opdracht 1 |
+| 0:34 | Begeleide inoefening | 14 | Werkblad 1a en 1b alleen, 1c voor, 1d samen, 1e alleen | Werkblad opdracht 1 |
 | 0:39 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route, op papier |
 | 0:47 | Afsluiting | 16 en 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -114,9 +114,10 @@ Weet de klas niet meer aan welke kaart `self` hangt, zet de klik dan terug en la
 
 **Slide 14, 5 minuten.** Werkblad opdracht 1, de klasse `Boek`.
 
-- Ik doe 1a: "De titel komt van buiten, dus `self.titel = titel`. Een nieuw boek is niet uitgeleend: `self.uitgeleend = False`."
-- Wij doen 1b in tweetallen: is het boek al uitgeleend, `return False`; anders `self.uitgeleend = True` en `return True`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
-- Jij doet 1c: voorspel op het wisbordje wat `print(b.uitlenen(), b.uitlenen())` geeft.
+- Jij doet 1a en 1b, 1 minuut, op het wisbordje: voorspel wat `noor.opnemen(10)` en het saldo geven, en pas één getal aan zodat de opname mislukt. Goed: `True` en 15; een bedrag boven 25, dan `False` en 25.
+- Ik doe 1c: "De titel komt van buiten, dus `self.titel = titel`. Een nieuw boek is niet uitgeleend: `self.uitgeleend = False`."
+- Wij doen 1d in tweetallen: is het boek al uitgeleend, `return False`; anders `self.uitgeleend = True` en `return True`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
+- Jij doet 1e: voorspel op het wisbordje wat `print(b.uitlenen(), b.uitlenen())` geeft.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -127,7 +128,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 | 2 | 10 | Python voert `noor.storten(10)` uit. Wat is `self`? | C (het object van noor) | 1 | Slide 9, klik 4 en 5; laat een leerling met een geel plakbriefje "self" naar de goede kaart lopen |
 | 2b | 10 | Is `len(lijst)` een methode? (ja of nee) | Nee, er staat geen object voor de punt en er is geen `self` | 1 | Slide 9, klik 4: een methode heeft een object voor de punt |
 | 3 | 12 | Twee rekeningen en `noor.opnemen(15)`: wat zijn `sam.saldo` en `noor.saldo`? | D (100 en 5) | 1 | Slide 11 nog eens en teken de twee kaarten op het bord |
-| 4 | 14 | Werkblad 1c: wat print `print(b.uitlenen(), b.uitlenen())`? | `True False` | 1 en 2 | Maak 1b samen af en kort het zelfstandig werken in |
+| 4 | 14 | Werkblad 1e: wat print `print(b.uitlenen(), b.uitlenen())`? | `True False` | 1 en 2 | Maak 1d samen af en kort het zelfstandig werken in |
 
 - Moment 1, B: telt `self` mee als argument. C: roept `__init__` zelf aan. D: ziet een object nog als dictionary.
 - Moment 1b, ja: de leerling haalt klasse en object door elkaar.
@@ -192,13 +193,8 @@ Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één ext
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| `self` is de klasse of alle objecten | Moment 2 of 3, A | Slide 9: vraag steeds "Wie staat er voor de punt?" | Slide 9, klik 4 en 5: `self` hangt aan één kaart | Hypothese |
-| `self` vul je zelf in bij de aanroep | Moment 1, B; `sam.storten(self, 30)` | Slide 9, klik 4: één getal, twee parameters | Python vult `self` zelf in | Hypothese |
-| Klasse en object zijn hetzelfde | "Een nieuwe klasse" als een object bedoeld wordt | Slide 7, klik 1 en 2: mal en kaart apart | Een mal is geen kaart | Hypothese |
-| Zonder `self.` is het ook een attribuut | `saldo = saldo + bedrag` in een methode (3a) | Slide 7: zeg bij elk attribuut `self.` hardop | Een gewone naam is een vakje van het kader (D1.12); het attribuut staat op de kaart | Hypothese |
-| Een methode verandert ook andere objecten | Verwacht dat `noor.opnemen(15)` ook `sam.saldo` verandert | Slide 12: eerst laten voorspellen | Opdracht 2: alleen het object voor de punt verandert | Hypothese |
-| Een object is altijd beter dan een dictionary | Zegt dit bij de afsluiting | Slide 13: zet beide eerlijk naast elkaar | Een dictionary past bij gegevens zonder gedrag (J2.1) | Hypothese |
-| In Python kan niemand het saldo meer rechtstreeks veranderen | Verbaasd bij `noor.saldo = -30` | Slide 13: het is een afspraak | Andere talen dwingen het af, Python niet | Hypothese |
+| Klasse en object zijn hetzelfde | "Een nieuwe klasse" als een object bedoeld wordt | Slide 7, klik 1 en 2: mal en kaart apart | Een mal is geen kaart | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 79 (Holland e.a., 1997) |
+| Een gewone naam in een methode is ook het attribuut: de kopie en het attribuut veranderen samen | `saldo = saldo + bedrag` in een methode (3a) | Slide 7: zeg bij elk attribuut `self.` hardop | Een gewone naam is een vakje van het kader (D1.12); het attribuut staat op de kaart | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 99 (Sajaniemi e.a., 2008) |
 
 ## Materiaal
 

@@ -160,14 +160,9 @@ Is minder dan 80% goed bij vraag 2, doe dan aan het begin van H1.2 één verband
 | Eén-op-veel | één-op-veel | Eén kant heeft één, de andere kant veel | Eén team heeft veel leden, een lid speelt in één team | Lid en toernooi: beide kanten veel |
 | Veel-op-veel | veel-op-veel | Aan beide kanten veel | Een lid doet aan meer toernooien mee, een toernooi heeft meer leden | Lid en team: een lid zit in één team |
 
-| Misconceptie | Herkennen | Herstellen |
-| --- | --- | --- |
-| Elk woord uit het verhaal is een entiteit | Noemt "dinsdag" of "zaal" | "Heeft het zelf gegevens?" Een trainingsdag is een gegeven van het team |
-| Het verband loopt maar één kant op | A of B bij controle 3 | Stel altijd beide vragen: vanaf het lid, vanaf het team |
-| Veel betekent minstens twee | "Fenna heeft geen verband met toernooien" | Een verband gaat over wat kan; Fenna kan zich nog inschrijven |
-| Een gebeurtenis is geen entiteit | D bij controle 4 | Een vertoning heeft eigen gegevens (tijd, zaal) |
-| Eén-op-één is de gewone situatie | "Eén-op-één" bij lid en team | Stel de vraag: kan een team meer leden hebben? |
-| "Betaald" hoort bij het lid | Zet betaald bij lid | Slide 19: het hoort bij lid en toernooi samen (H1.3) |
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| "Betaald" hoort bij het lid | Zet betaald bij lid | Slide 19: de club houdt bij of een inschrijving betaald is | Slide 19: het hoort bij lid en toernooi samen (H1.3) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (§3.1) |
 
 ## Materiaal
 

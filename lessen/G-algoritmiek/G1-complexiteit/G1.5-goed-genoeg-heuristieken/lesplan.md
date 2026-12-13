@@ -197,12 +197,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders �
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De gulzige regel geeft de beste oplossing | "Dit is dus de beste ronde" | Noem op slide 6 dat de beste 21,8 is | Slide 10; opdracht 3d: 30,5 vanaf H | hypothese |
-| Een bezochte stad doet nog mee | Moment 2, A | Zeg bij elke klik "Welke steden heb ik nog niet?" | Wijs de bezochte steden op slide 6 aan | hypothese |
-| Een heuristiek is gokken | "Dat is gewoon gokken" | Slide 8: de regel bestaat uit duidelijke stappen | Alleen de garantie ontbreekt | hypothese |
-| Geen kruisingen betekent de beste route | Moment 5, B | Zeg op slide 12 dat de beste route toeval was | Opdracht 5e: 29% langer | hypothese |
-| Procent langer en procent van het beste door elkaar | Moment 4, C; moment 6, A of B | De som op het bord bij slide 10 | Vraag eerst: is groter of kleiner beter? | hypothese |
-| Een snellere computer lost het op | "Gewoon een snellere computer" | Slide 2: tien erbij is 1000 keer zoveel | Slide 2 en 9 nog eens | hypothese |
+| Een snellere computer lost het op (computers zijn zo snel dat rekentijd geen probleem is) | "Gewoon een snellere computer" | Slide 2: tien erbij is 1000 keer zoveel | Slide 2 en 9 nog eens | [Gal-Ezer en Zur (2004)](https://doi.org/10.1016/j.compedu.2003.07.004), inleiding (de 'mythe' dat computers zo snel zijn dat rekentijd geen probleem is) |
 
 ## Materiaal
 

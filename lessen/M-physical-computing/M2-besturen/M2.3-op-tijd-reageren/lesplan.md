@@ -179,12 +179,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een snelle processor lost het op | "Dan zet ik de sleep op nul" | Het spel van slide 3 vóór de getallen | Slide 8: de boom heeft altijd 2000 ms nodig | hypothese |
-| Als de run goed ging, voldoet het | "Bij mij was het 2700, dus goed" | Zeg op slide 8 dat je met het slechtste geval rekent | Slide 8, klik 4; opdracht 3b | hypothese |
-| De sleep is de reactietijd | Moment 5, A | Laat "ronde + actuator" op het bord staan | De actuator heeft ook tijd nodig | hypothese |
-| `sleep` is onschuldig: het programma wacht gewoon | `sleep(5000)` in een bewakingslus | Laat slide 10 eerst voorspellen | Slide 10: de lus is 5 s blind | hypothese |
-| Met `==` kijk je of de klok op 5000 staat | `if running_time() == 5000` | Lees `>=` voor als "5000 of meer" | Een ronde kan er overheen springen | hypothese |
-| Een korte gebeurtenis zie je altijd | Opdracht 6a | Ronde 1 van het spel: de kaart was al weg | Opdracht 6: `was_pressed` | hypothese |
+| Als het in één run klopt, klopt het altijd | "Bij mij was het 2700, dus goed" | Zeg op slide 8 dat je met het slechtste geval rekent | Slide 8, klik 4; opdracht 3b | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), §II (met verwijzing naar Kolikant, 2005) |
 
 ## Materiaal
 

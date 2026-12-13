@@ -211,12 +211,7 @@ Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan:
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Opruimen is nog even iets bijbouwen | "Ik maak er meteen een knop bij" | Slide 7 en moment 1 | Opruimen verandert het gedrag niet | Hypothese |
-| Een rode test is een slechte test | Moment 2, B of D | Slide 9, klik 2 | Bij opruimen heeft de test gelijk (D2.5) | Hypothese |
-| Een README beschrijft de code | De README legt functies uit | Slide 11: vier vragen | De lezer is Dewi | Hypothese |
-| Wat niet af is, mag je verzwijgen | Geen "wat het nog niet kan" | Slide 7: niet af wordt bekend gebrek | Slide 12: eerlijk zeggen wat het niet kan | Hypothese |
-| Mijn map is duidelijk | De groep laat hem niet testen | Slide 4: niemand kon het raden | De README-test van opdracht 5 | Hypothese |
-| De schatting klopte bijna | Geen vergelijking met het logboek | Opdracht 1 | Keer 1,5 is een vuistregel, geen wet | Hypothese |
+| De schatting klopte bijna | Geen vergelijking met het logboek | Opdracht 1 | Keer 1,5 is een vuistregel, geen wet | [Yu e.a. (2026)](https://arxiv.org/abs/2611.05143), par. 2.1 |
 
 ## Materiaal
 

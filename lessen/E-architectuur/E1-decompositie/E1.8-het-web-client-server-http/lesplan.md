@@ -168,14 +168,7 @@ Na de les: vraag 1 goed … %. Vraag 2: "de vrager" … %, "de server" … %, an
 | Verzoek en antwoord | verzoek, antwoord | Het bericht van de browser, en het bericht van de server terug | `GET /over.html HTTP/1.1` | `HTTP/1.1 200 OK` is geen verzoek |
 | Statuscode | statuscode | Het getal in de eerste regel van het antwoord | 404 | Content-Length |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een pagina is één verzoek | Moment 4, A | Laat voorspellen wat de volgende regel is (slide 14) | Slide 14: de waterval | hypothese |
-| Elke foutcode betekent "de server is kapot" | Moment 3, C | Vraag bij elke code "wie maakte de fout?" | 4 is de vraag, 5 is de server | hypothese |
-| De browser weet vooraf welke plaatjes nodig zijn | Zegt dat alles tegelijk wordt opgevraagd | Slide 14, klik 2: eerst de HTML | Het plaatje komt pas na de HTML | hypothese |
-| DNS en HTTP zijn hetzelfde | Zegt "DNS stuurt de pagina" | Noem DNS de stap vóór het verzoek | Slide 14, klik 1: DNS geeft alleen een adres | hypothese |
-| Host en pad zijn hetzelfde | Moment 1, B | Zeg per regel van het verzoek wat hij doet (slide 7) | Host is de computer, pad de pagina | hypothese |
-| De server weet wie je bent zonder dat je iets vraagt | Zegt dat de server meekijkt | Laat op slide 4 zien wat het verzoek bevat | De server ziet alleen wat in het verzoek staat | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

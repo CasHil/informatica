@@ -23,7 +23,23 @@ Dit zijn de onvoldoendes (cijfers onder 5,5) uit de tabel `cijfers`:
 
 **c.** Schrijf in één zin op hoe je de voornaam bij het eerste cijfer vond.
 
-## Opdracht 2: een query schrijven met JOIN
+## Opdracht 2: voorspel, pas aan en schrijf een query met JOIN
+
+**Voorspel.** Welke rijen geeft deze query?
+
+```sql
+SELECT leerlingen.voornaam, cijfers.cijfer
+FROM cijfers
+JOIN leerlingen
+  ON cijfers.leerling_id = leerlingen.leerling_id
+WHERE cijfers.cijfer < 5.5;
+```
+
+........................................................................................................
+
+**Pas aan.** Pas de query aan, zodat hij alleen de onvoldoendes van na 31 oktober geeft. Welke rij blijft over?
+
+........................................................................................................
 
 Het patroon is steeds hetzelfde: `FROM` met de tabel waar je begint, dan per extra tabel een `JOIN ... ON`.
 

@@ -185,12 +185,8 @@ Sorteer de formulieren na de les op vraag 2. Heeft minder dan 80% die goed, begi
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een goede score op de trainingsdata is een goed model | Controle 2, A; "Het is 100%, dus klaar" | Slide 2: wat meet je als je test op dezelfde voorbeelden? | Stap 6: test op andermans tekeningen | Hypothese |
-| Het model begrijpt wat een T is | "Het weet dat een T een balk heeft" | Zeg "het model telt zwarte vakjes", nooit "het ziet een T" | Slide 5: alleen vakjes met gewichten, geen vorm | Hypothese |
-| Meer rondes is altijd beter | Zet `RONDES` op 100000 | Stap 8: één verandering tegelijk en meten | De meting: de score op de testdata verandert niet | Hypothese |
-| Een fout van het model is een fout in de code | "Het programma werkt niet" | Stap 7: kijk eerst naar de gewichten | Slide 5: het model kent alleen wat het zag | Hypothese |
-| Het model is zelf slecht of oneerlijk | Controle 2, B of D; reflectievraag 2: "het model is slecht" | Slide 2: het model telt wat in de trainingsdata stond | Stap 7: een L in het midden heeft het model nooit gezien | Hypothese |
-| Iemand heeft de gewichten getypt | "Wie bepaalde dat dit vakje 0,84 is?" | Slide 6: niemand typte de getallen | Slide 9: ze komen uit het bijstellen | Hypothese |
+| Een goede score op de trainingsdata is een goed model | Controle 2, A; "Het is 100%, dus klaar" | Slide 2: wat meet je als je test op dezelfde voorbeelden? | Stap 6: test op andermans tekeningen | [Valdenegro-Toro en Sabatelli (2022, preprint)](https://arxiv.org/abs/2209.03032), §3, tabel 1 |
+| Het model begrijpt wat een T is | "Het weet dat een T een balk heeft" | Zeg "het model telt zwarte vakjes", nooit "het ziet een T" | Slide 5: alleen vakjes met gewichten, geen vorm | [Mertala en Fagerlund (2023, preprint)](https://arxiv.org/abs/2311.16644), §4.2 |
 
 ## Materiaal
 

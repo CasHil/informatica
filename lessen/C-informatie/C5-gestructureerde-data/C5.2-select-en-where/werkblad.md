@@ -77,7 +77,21 @@ Op het scherm lichten in de tabel leerlingen de kolommen voornaam en klas op, bi
 
 **c.** Bedenk zelf een vraag over de tabel vakken. Welke kolommen en welke rijen kiest jouw vraag?
 
-## Opdracht 2: van vraag naar zoekopdracht
+## Opdracht 2: voorspel, pas aan en schrijf een zoekopdracht
+
+**Voorspel.** Welke voornamen geeft deze zoekopdracht? Hoeveel rijen zijn dat?
+
+```sql
+SELECT voornaam
+FROM leerlingen
+WHERE klas = '4V';
+```
+
+Voornamen: ........................................ Rijen: ........
+
+**Pas aan.** Pas de zoekopdracht aan, zodat hij de voornaam en de woonplaats geeft van de leerlingen uit 4H.
+
+........................................................................................................
 
 **a.** Geef cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
 

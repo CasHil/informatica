@@ -160,12 +160,11 @@ Deze les is alleen voor vwo; havo gaat verder met O3.1. Een havoleerling die de 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een verschil in de test is een verschil tussen de versies | Exit-ticket 1: "B is beter" | Eerst het dobbelspel | Slide 6: gelijke knoppen geven vaak een verschil | hypothese |
-| Niet aangetoond betekent gelijk | Moment 2, C; exit-ticket 3 | Slide 13: de rechter | "Niet bewezen is niet onschuldig" | Greenland e.a. (2016) |
-| De toevalskans is de kans dat B beter is | Moment 3, A; "B is 3,2% beter" | Zeg steeds dezelfde zin: "het deel van de schudrondes …" | "Als A en B gelijk zijn, hoe vaak …?" | Greenland e.a. (2016) |
-| Aangetoond is bewezen | Moment 2, B; "B is bewezen beter" | Zeg "bij deze groep gebruikers" | In 1 op 20 gevallen is het toch toeval | hypothese |
-| Meer gebruikers geeft een groter verschil | Voorspelling bij slide 15 | Het verschil blijft op slide 15 gelijk | Meer gebruikers is meer zekerheid, geen grotere winst | hypothese |
-| Aangetoond betekent belangrijk | Opdracht 5c: "aangetoond, dus bouwen" | Moment 3, D | Een klein verschil kan aangetoond en toch de moeite niet waard zijn | hypothese |
+| Wat je in de test ziet, is hoe de versies echt verschillen | Exit-ticket 1: "B is beter" | Eerst het dobbelspel | Slide 6: gelijke knoppen geven vaak een verschil | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.1.1, pp. 101–102 (wet van de kleine aantallen) |
+| Niet aangetoond betekent gelijk | Moment 2, C; exit-ticket 3 | Slide 13: de rechter | "Niet bewezen is niet onschuldig" | [Greenland e.a. (2016)](https://doi.org/10.1007/s10654-016-0149-3), "Common misinterpretations of single P values" |
+| De toevalskans is de kans dat B beter is | Moment 3, A; "B is 3,2% beter" | Zeg steeds dezelfde zin: "het deel van de schudrondes …" | "Als A en B gelijk zijn, hoe vaak …?" | [Greenland e.a. (2016)](https://doi.org/10.1007/s10654-016-0149-3), "Common misinterpretations of single P values" |
+| Aangetoond is bewezen | Moment 2, B; "B is bewezen beter" | Zeg "bij deze groep gebruikers" | In 1 op 20 gevallen is het toch toeval | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.2.5, p. 106 |
+| Aangetoond betekent belangrijk | Opdracht 5c: "aangetoond, dus bouwen" | Moment 3, D | Een klein verschil kan aangetoond en toch de moeite niet waard zijn | [Greenland e.a. (2016)](https://doi.org/10.1007/s10654-016-0149-3), "Common misinterpretations of single P values" |
 
 ## Materiaal
 

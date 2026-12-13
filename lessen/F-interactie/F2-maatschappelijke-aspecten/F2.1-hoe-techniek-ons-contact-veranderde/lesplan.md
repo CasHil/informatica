@@ -164,13 +164,7 @@ Doel 4 toets je met moment 6 en opdracht 7. Na de les: vraag 1 goed … %. Vraag
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Nieuwer is altijd sneller | Moment 1, C of D | Laat eerst de eigen rij leggen (slide 6) | Na de telefoon zijn de balken even hoog | hypothese |
-| De telefoon belde een persoon | Bereik 2 bij kaart 3 | Kaart 3: "het nummer van het huis" | Lees kaart 3 nog eens | hypothese |
-| Sms is een groepsbericht | Moment 2, B | Kaart 4: één nummer | Eén nummer, één persoon | hypothese |
-| De techniek bepaalt hoe mensen zich gedragen | "Door chat zijn mensen onbeleefd" | Slide 14: kan en vinden uit elkaar | "Hoe zou je dat meten? Doet iedereen dat?" | hypothese |
-| Een uitvinding komt altijd door een vraag | Sms of tablet op pull | "Vroeg iemand er vooraf om?" (slide 16) | Slide 17: de reden bij sms en tablet | hypothese |
-| Een uitvinding wordt meteen gebruikt | Verbaasd over de jaartallen van e-mail | Zeg bij slide 5 dat de jaartallen bij benadering zijn | E-mail is van 1971, maar werd pas in de jaren negentig gewoon | hypothese |
-| Bellen laat nooit iets achter | Opdracht 5b | Noem bij moment 3 dat opnemen kan | Het niveau hangt af van wat mensen doen | hypothese |
+| De techniek bepaalt hoe mensen zich gedragen (technologisch determinisme) | "Door chat zijn mensen onbeleefd" | Slide 14: kan en vinden uit elkaar | "Hoe zou je dat meten? Doet iedereen dat?" | [Mathisen en Johansen (2025)](https://doi.org/10.1007/s10798-025-10002-5), samenvatting (leerlingen zien techniek als deterministisch) |
 
 ## Materiaal
 

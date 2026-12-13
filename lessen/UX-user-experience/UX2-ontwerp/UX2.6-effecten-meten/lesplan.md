@@ -163,12 +163,8 @@ Deze les is alleen voor vwo; havo verantwoordt ontwerpkeuzes met de test van UX2
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De maat die het eerst klaar is, is de goede | "Dag 8, dus A wint" | Slide 4: stemmen bij elke maat | Dezelfde versies, drie winnaars | Hypothese |
-| Uit gedrag lees je hoe iemand zich voelt | Moment 1, A, B of D | Slide 7: elk effect zijn eigen maat | "Kun je uit een klik zien hoe iemand zich voelt?" | Hypothese |
-| Niet aangetoond is gelijk | "Op dag 60 zijn A en B gelijk" | Zeg bij slide 2 de zinnen van O2.4 | De vergelijking met de rechter uit O2.4 | Hypothese |
-| De toevalskans is de kans dat B beter is | "15% kans dat B beter is" | Lees voor: "toeval geeft zo'n verschil in … van de rondes" | "Als er niets verschilt, hoe vaak …?" | Hypothese |
-| Meer rondes veranderen de uitslag | Moment 3, C | Zeg bij slide 12 dat de uitvoer iets afwijkt | Draai 100 en 10.000 rondes: stabieler, niet anders | Hypothese |
-| Achteraf de mooiste maat kiezen is slim | "We nemen de maat waar B wint" | Slide 13: vooraf kiezen | Opdracht 5: twintig maten geven bijna altijd een vals alarm | Hypothese |
+| Niet aangetoond is gelijk | "Op dag 60 zijn A en B gelijk" | Zeg bij slide 2 de zinnen van O2.4 | De vergelijking met de rechter uit O2.4 | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.3, blz. 107 |
+| De toevalskans is de kans dat B beter is | "15% kans dat B beter is" | Lees voor: "toeval geeft zo'n verschil in … van de rondes" | "Als er niets verschilt, hoe vaak …?" | [Castro Sotos e.a. (2007)](https://doi.org/10.1016/j.edurev.2007.04.001), §3.2.3, blz. 104–105 |
 
 ## Materiaal
 

@@ -212,11 +212,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Eén geslaagde test bewijst dat het klopt | "Ik heb het één keer getest" | Controle 1: bij een schakeling alle rijen | Slide 12: vier testwaarden met een randgeval | hypothese |
-| De verwachte uitkomst komt uit het programma | Een test zonder eigen berekening | Slide 10: de tabel bestaat vóór de schakeling | Eerst uitrekenen, dan pas uitvoeren | hypothese |
-| Een verantwoording beschrijft wat je deed | Tekst zonder getallen of reden | Slide 3 en 4 | Getallen, een keuze, een reden | hypothese |
-| Korter is altijd beter | "Versie 2 is beter" zonder reden | Koppel aan K4.1: korter kost iets | Noem wat het kost: cellen, een ingewikkelder chip | hypothese |
-| Minder poorten is altijd beter | Vergeet de diepte | Tel op slide 10 poorten en diepte | Wat zwaarder telt, hangt van het apparaat af | hypothese |
+| Eén geslaagde test bewijst dat het klopt | "Ik heb het één keer getest" | Controle 1: bij een schakeling alle rijen | Slide 12: vier testwaarden met een randgeval | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), §II en §VI (stelling C) |
+| Testgevallen en verwachte uitkomsten haal je uit de schakeling of de code zelf | Een test zonder eigen berekening | Slide 10: de tabel bestaat vóór de schakeling | Eerst uitrekenen, dan pas uitvoeren | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), samenvatting en §VII |
 
 ## Materiaal
 

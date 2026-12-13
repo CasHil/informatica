@@ -183,12 +183,8 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op afleidingen d
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een taal is Nederlands of Python | "De Somtaal is geen taal" | Slide 6: alle woorden samen vormen de taal | Een taal is alle woorden die de regels kunnen maken | hypothese |
-| Een woord is af terwijl er nog een nonterminal staat | Stopt bij `3 + SOM` | Slide 11: "Staat er nog een hoofdletterwoord?" | "Kun je nog iets vervangen?" | hypothese |
-| Je vervangt meer dan één symbool per stap | Vervangt CIJFER en SOM tegelijk | Slide 11: één regel, één klik | Eén regel, één plek, één stap | hypothese |
-| Terminals en nonterminals zijn hetzelfde soort | Moment 1, B of D | Slide 8 en 9: eerst nonterminal, dan terminal | "Blijft het staan, of moet er nog iets voor in de plaats?" | hypothese |
-| Een grammatica heeft een eindig aantal woorden | Moment 3, A, B of D | Slide 13: de regel noemt zichzelf | "Wat houdt je tegen om er nog een plus aan te hangen?" | hypothese |
-| Je mag een regel ook omgekeerd lezen | Maakt van 3+4 terug SOM | Lees de pijl als "wordt" | De pijl wijst één kant op | hypothese |
+| Je vervangt meer dan één symbool per stap | Vervangt CIJFER en SOM tegelijk | Slide 11: één regel, één klik | Eén regel, één plek, één stap | [Schmellenkamp e.a. (2024)](https://arxiv.org/abs/2409.15043), §4.1 (S2) |
+| Terminals en nonterminals zijn hetzelfde soort (en ook woord en alfabet) | Moment 1, B of D | Slide 8 en 9: eerst nonterminal, dan terminal | "Blijft het staan, of moet er nog iets voor in de plaats?" | [Schmellenkamp e.a. (2024)](https://arxiv.org/abs/2409.15043), §4.2 (C4) |
 
 ## Materiaal
 

@@ -180,15 +180,7 @@ Na de les: vraag 1: cel 9 … %, cel 4 of 10 … %. Vraag 2: goed … %, "SPRING
 | Lus | lus | Een stuk programma dat zich herhaalt: test, aftellen, werk, terug | De somlus van slide 15 | Negen instructies die één keer lopen |
 | Vrije cel | vrije cel | Een cel die niet bij het programma of de gegevens hoort | Cel 10 | Cel 7 van het productprogramma |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| `SPRING0` springt als A niet nul is | Moment 2, A | Laat op slide 9 bij elke sprong voorspellen | Slide 9, klik 2 en 18: nul is klaar, dus springen | hypothese |
-| 1008 is `LAAD 8` | Moment 2, A; schrijft 108 | Zeg op slide 7 dat de opcode 10 is | De opcode is alles vóór de laatste twee cijfers | hypothese |
-| `SPRING0` verandert A | Laadt A opnieuw in opdracht 2 | Zeg op slide 9 twee keer dat `SPRING0` alleen kijkt | Laat A voor en na de sprong zien | hypothese |
-| De lus stopt vanzelf | Vergeet `SPRING0` of het bewaren van het aantal | Slide 5 laat zien dat hij doorloopt | Opdracht 4a: de lus stopt nooit | hypothese |
-| Programma en gegevens staan apart | Bewaart het aantal in een programmacel | Slide 12: één geheugen | Jij bepaalt welke cel wat is | hypothese |
-| `BEWAAR` is altijd veilig | Moment 5, B | Laat slide 13 eerst voorspellen | Slide 13: cel 7 was een instructie | hypothese |
-| De processor kent `for` | Denkt dat er een tel-instructie is | Slide 10 zet de vier delen naast Python | Python schrijft dezelfde vier delen voor je | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

@@ -180,13 +180,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1: begin de
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een handtekening houdt het bericht geheim | "Dan kan niemand het lezen" | Op slide 8 zeggen dat het bericht open reist | Geheim houden is versleutelen (N2.2) | Hypothese |
-| Bij een handtekening werken de sleutels zoals bij versleutelen | Moment 2, antwoord B | Op slide 8 klik 0 hangslot en handtekening naast elkaar | Bij het slot sluit iedereen af, bij de handtekening opent iedereen | Hypothese |
-| Een handtekening is een plaatje dat je kunt kopiëren | Slide 4: de ruil van de briefjes | De klas eerst zelf laten vervalsen (slide 4) | De handtekening hangt van de inhoud af (hash) | Hypothese |
-| Een certificaat zegt dat de site eerlijk is | "Het slotje, dus kan ik betalen" | Bij slide 10 zeggen dat het slotje de naam bewijst | Opdracht 4e: ook een oplichter krijgt een certificaat voor zijn eigen naam | Hypothese |
-| Het vertrouwen komt uit de site zelf | "De site zegt dat hij echt is" | Bij slide 10 klik 2 de keten laten volgen | Het vertrouwen begint bij een partij die al in je apparaat staat | Hypothese |
-| De private sleutel kan worden gestolen | "Maar de private sleutel dan?" | Op slide 12 zeggen dat de sleutel het apparaat nooit verlaat | Alleen als het apparaat wordt gestolen; daarom hoort er een vingerafdruk of pincode bij | Hypothese |
-| Een tweede stap is hetzelfde als een passkey | Opdracht 6 | Bij slide 12 zeggen dat een passkey het wachtwoord vervangt | Een tweede stap voegt iets toe aan het wachtwoord; een passkey vervangt het | Hypothese |
+| Bij een handtekening werken de sleutels zoals bij versleutelen | Moment 2, antwoord B | Op slide 8 klik 0 hangslot en handtekening naast elkaar | Bij het slot sluit iedereen af, bij de handtekening opent iedereen | [Garcia en Modesti (2024)](https://arxiv.org/abs/2411.17926), §2.3, blz. 8–9 |
+| Een certificaat zegt dat de site eerlijk is | "Het slotje, dus kan ik betalen" | Bij slide 10 zeggen dat het slotje de naam bewijst | Opdracht 4e: ook een oplichter krijgt een certificaat voor zijn eigen naam | [Von Zezschwitz e.a. (2022)](https://research.google/pubs/it-builds-trust-with-the-customers-exploring-user-perceptions-of-the-padlock-icon-in-browser-ui/), samenvatting en §IV-A |
 
 ## Materiaal
 

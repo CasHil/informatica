@@ -184,21 +184,14 @@ Na de les: vraag 2 goed … %, `ouder(X, Y), ouder(Z, daan)` … %, anders … %
 
 ## Misconcepties
 
+Voor deze les is geen onderzoek naar misconcepties gevonden.
+
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Feit | feit | Iets wat waar is, als een lijst woorden | `ouder(sam, noor)` | `ouder(sam, X)` |
 | Vraag | vraag | Patronen met gaten; de computer zoekt alle antwoorden | `ouder(sam, X)` | Een functie met invoer en uitvoer |
 | Variabele | variabele | Een gat met in één antwoord overal dezelfde waarde | `X` in `ouder(X, mees)` | Een vakje dat van waarde verandert |
 | Regel | regel | Twee of meer patronen die een variabele delen | `ouder(X, Y), ouder(Y, Z)` | Een los feit |
-
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Een variabele verandert van waarde, zoals in Python | "X wordt eerst noor, dan yara" | Teken elk antwoord als eigen ronde (slide 8) | Y heeft in één antwoord overal dezelfde waarde | Hypothese |
-| Hoofdletter of kleine letter maakt niet uit | Schrijft `Sam` als vaste naam | Lees het bijschrift van slide 6 voor | Draai `vraag([["ouder", "Sam", "X"]])`: te veel antwoorden | Hypothese |
-| De motor stopt bij het eerste antwoord | Moment 4, A | Laat eerst het aantal voorspellen (slide 8) | Slide 13: de lus loopt alle feiten af | Hypothese |
-| De volgorde van de doelen bepaalt het antwoord | Denkt dat `vrouw(Y), ouder(X, Y)` iets anders geeft | Zeg de regel in gewone woorden (slide 4) | Draai beide: dezelfde antwoorden | Hypothese |
-| Een regel is een functie met vaste invoer en uitvoer | Wil `grootouder(sam, Z)` "aanroepen" | Vraag in twee richtingen (slide 15) | Dezelfde regel werkt in beide richtingen | Hypothese |
-| Onze motor is Prolog | "Dit is Prolog in Python" | Zeg dat dit de kern is | Echt Prolog kan veel meer, zoals regels die regels aanroepen | Hypothese |
 
 ## Materiaal
 

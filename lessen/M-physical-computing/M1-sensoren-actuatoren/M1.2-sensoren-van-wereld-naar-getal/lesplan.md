@@ -183,14 +183,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 | Digitaal | digitaal | Een sensor met twee waarden | `button_a.is_pressed()`: `True` of `False` | `pin0.read_analog()` |
 | Analoog | analoog | Een sensor met een heel bereik aan waarden | `pin0.read_analog()`: 0 tot en met 1023 | `pin0.read_digital()` |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
-| --- | --- | --- | --- | --- |
-| Er is één goed getal voor de grens | De leerling zoekt "het goede getal" | Slide 3 en 4: de klas kiest eerst zelf | Slide 4: zelfde getallen, andere grens, ander gedrag | hypothese |
-| `<` en `<=` doen hetzelfde | Moment 1, A | Moment 1 vraagt naar het getal gelijk aan de drempel | `<` en `<=` onder elkaar, met 100 als voorbeeld | hypothese |
-| Een sensor geeft altijd 0 tot 100 | De leerling denkt in procenten | Slide 9: elke sensor een eigen bereik | Daarom reken je om | hypothese |
-| Omrekenen is delen door 10 of 100 | Moment 5, B | Slide 11: eerst voorspellen bij 512 | Teken de schaal van 0 tot 1023 met 256 en 512 erop | hypothese |
-| De lichtsensor is een apart onderdeel | De leerling zoekt hem op het bord | Zeg bij slide 7 dat het display zelf licht meet | Het display meet licht met zijn lampjes | hypothese |
-| Een hoger getal is donkerder | De leerling verwart licht en donker | Slide 3: 0 is donker, 255 is fel | De richting is een afspraak van de sensor | hypothese |
+Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 

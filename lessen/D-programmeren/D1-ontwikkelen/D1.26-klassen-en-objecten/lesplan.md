@@ -222,14 +222,11 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De klasse is zelf een speler | `Speler.raak()`; moment 1 en moment 3, A | Zeg "klasse" voor de mal en "object" voor een kaart | Slide 8, klik 1: na `class` is er nog geen kaart | hypothese |
-| `self` moet je zelf meegeven | Moment 2, B; `noor.raak(noor)` | Slide 8, klik 3: Python vult `self` in | Slide 10, klik 4: het object voor de punt | hypothese |
-| `self` is een vast object, of alle objecten | Moment 3, B; "alle honden" | "Wie staat er voor de punt?" bij elke aanroep | Het gele briefje dat per aanroep verhuist | hypothese |
-| Een attribuut kan zonder `self.` | `levens = levens - 1`; `UnboundLocalError` | Slide 10, klik 5: "de levens op de kaart van self" | "Van welke speler?" Zonder `self.` is het een tijdelijk vakje (D1.12) | hypothese |
-| Dezelfde waarden betekent hetzelfde object | Moment 4, A | Slide 10, klik 5: de kaart van daan blijft | Slide 12: twee kaarten, twee naamkaartjes | hypothese |
-| `__init__` roep je zelf aan | Moment 2, C; `noor.__init__("Noor")` | Slide 8: Python roept `__init__` aan | Slide 8, klik 2 en 3 | hypothese |
-| Een klasse beschermt tegen elke fout | Denkt dat een tikfout in een attribuut een melding geeft | Slide 8, klik 5: alleen dat elke speler compleet begint | Opdracht 6e tot en met 6g | hypothese |
-| Een object is een dictionary met een andere naam | `noor["levens"]`; moment 2, D | Slide 7: dezelfde kaart, mét eigen methoden | Slide 7: andere schrijfwijze, eigen methoden | hypothese |
+| De klasse is zelf een speler | `Speler.raak()`; moment 1 en moment 3, A | Zeg "klasse" voor de mal en "object" voor een kaart | Slide 8, klik 1: na `class` is er nog geen kaart | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 79 |
+| `self` is een vast object, of alle objecten | Moment 3, B; "alle honden" | "Wie staat er voor de punt?" bij elke aanroep | Het gele briefje dat per aanroep verhuist | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 124 en 133 |
+| Een attribuut is in een methode gewoon een variabele, zonder `self.` | `levens = levens - 1`; `UnboundLocalError` | Slide 10, klik 5: "de levens op de kaart van self" | "Van welke speler?" Zonder `self.` is het een tijdelijk vakje (D1.12) | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 99 tot en met 101 |
+| Dezelfde waarden betekent hetzelfde object | Moment 4, A | Slide 10, klik 5: de kaart van daan blijft | Slide 12: twee kaarten, twee naamkaartjes | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 76 |
+| Een object is een dictionary met een andere naam | `noor["levens"]`; moment 2, D | Slide 7: dezelfde kaart, mét eigen methoden | Slide 7: andere schrijfwijze, eigen methoden | [Sorva (2012)](https://aaltodoc.aalto.fi/handle/123456789/3534), bijlage A, nr. 143 |
 
 ## Materiaal
 

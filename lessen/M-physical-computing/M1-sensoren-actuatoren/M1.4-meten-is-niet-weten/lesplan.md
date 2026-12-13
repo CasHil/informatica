@@ -176,12 +176,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een sensor geeft het ware getal | A of D bij slide 3 | Slide 3: eerst voorspellen | Slide 4: dezelfde sensor, tien keer een ander getal | hypothese |
-| Middelen haalt de ruis helemaal weg | Moment 2, C | Slide 9 toont ook de spreiding bij 16 | Bij 16 is de spreiding 2,4, niet 0 | hypothese |
-| Middelen helpt tegen alles | Moment 4, A | Moment 4 zet ruis naast afwijking | Tien keer 150 gemiddeld is 150 | hypothese |
-| De ruwe waarde is al graden | Moment 3, B | Slide 12: eerst voorspellen bij 236 | Eerst het begin eraf, dan de verhouding | hypothese |
-| Ruis is een fout in het programma | De leerling zoekt een bug | Zeg op slide 5 dat het in de sensor zit | Het programma doet wat het moet | hypothese |
-| Meer metingen kost niets | Moment 2, A | Slide 9 toont de tijd per rij | 16 keer 10 ms is 160 ms | hypothese |
+| Een sensor geeft het ware getal | A of D bij slide 3 | Slide 3: eerst voorspellen | Slide 4: dezelfde sensor, tien keer een ander getal | [Volkwyn (2005)](https://open.uct.ac.za/bitstreams/5f1612ec-a1ef-486e-a958-1812ac8d7157/download), §1.1 en §1.2 (point paradigm) |
+| Een gemiddelde van meer metingen is de ware waarde | Moment 2, C | Slide 9 toont ook de spreiding bij 16 | Bij 16 is de spreiding 2,4, niet 0 | [Volkwyn (2005)](https://open.uct.ac.za/bitstreams/5f1612ec-a1ef-486e-a958-1812ac8d7157/download), §3.3.1, codering SA24 |
 
 ## Materiaal
 

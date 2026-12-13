@@ -159,12 +159,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (niet aanpassen … %), vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Wat online staat, is vrij | "Het staat toch op internet" | Laat situatie C eerst zelf beoordelen (slide 4) | Slide 5: online staan is geen toestemming | Hypothese |
-| Auteursrecht moet je aanvragen | Moment 1, B | Slide 6: het recht ontstaat bij het maken | Het ontstaat vanzelf | Hypothese |
-| Met een vermelding mag alles | "Ik zet er toch de naam bij" (opdracht 2a) | Noem de vermelding steeds een voorwaarde | Een vermelding is een voorwaarde, geen toestemming | Hypothese |
-| Een link is een vermelding | Moment 3, C | Laat op slide 15 alle vier de onderdelen noemen | Titel, maker en bron blijven, ook als de pagina verdwijnt | Hypothese; uitleg van de Universiteit Utrecht |
-| Een CC-licentie betekent: alles mag | Negeert NC, ND of SA | Lees op slide 11 elke letter als voorwaarde | De bouwstenen op slide 11 | Hypothese |
-| Code zonder licentie is vrij | Opdracht 4b | Slide 11, klik 0: alle rechten voorbehouden | Zonder licentie mag niets zonder toestemming | Hypothese |
+| Wat online staat, mag iedereen gebruiken | "Het staat toch op internet" | Laat situatie C eerst zelf beoordelen (slide 4) | Slide 5: online staan is geen toestemming | [Chou e.a. (2007)](https://doi.org/10.1111/j.1467-8535.2006.00695.x), samenvatting |
+| Code zonder licentie is vrij | Opdracht 4b | Slide 11, klik 0: alle rechten voorbehouden | Zonder licentie mag niets zonder toestemming | [choosealicense.com (GitHub)](https://choosealicense.com/no-permission/), pagina "No License" |
 
 ## Materiaal
 

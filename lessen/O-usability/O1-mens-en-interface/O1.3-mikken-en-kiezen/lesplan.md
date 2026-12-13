@@ -162,11 +162,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een grote knop is altijd snel | Moment 2, B | De tikproef eerst laten voorspellen (slide 3) | D : W: breedte én afstand tellen | hypothese |
-| Een knop in de hoek is groter | Moment 3, A | Zeg op slide 9 dat de knop even groot blijft | Je kunt hem niet voorbijschieten | hypothese |
-| Dubbel zoveel opties is dubbel zoveel tijd | Moment 4, A | Laat op slide 11 eerst voorspellen | De balken: 2 naar 4 en 32 naar 64 verschillen evenveel | hypothese |
-| Eén lijst is altijd sneller dan groepen | Opdracht 4c | Noem op slide 11 de voorwaarde: bekende opties | Een onbekende lange lijst moet je afzoeken | hypothese |
-| Fitts zegt wat goed ontwerp is | "Dan maak je alles groot" | Zeg het op slide 14 | Soms wil je het juist moeilijk maken: Verwijderen | hypothese |
+| Dubbel zoveel opties is dubbel zoveel tijd | Moment 4, A | Laat op slide 11 eerst voorspellen | De balken: 2 naar 4 en 32 naar 64 verschillen evenveel | [De Bock e.a. (2013)](https://doi.org/10.1007/s10763-013-9475-z), studie 1, "overreliance on proportionality" |
 
 ## Materiaal
 

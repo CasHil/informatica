@@ -198,13 +198,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Leg de br
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| De besturing hoeft niets te onthouden | Alleen `if graden < 20:` aan, anders uit | Slide 3 eerst laten voorspellen | 115 tegenover 21 keer schakelen | hypothese |
-| Elke pijl is een `if` | De toestand verspringt twee keer per ronde | De mondelinge vraag over losse `if`'s | `elif`: één pijl per ronde | hypothese |
-| De toestand hoort binnen de lus | `toestand = "uit"` als eerste regel van de lus | Zeg op slide 7 dat de toestand vóór de lus begint | Eén keer vóór de lus | hypothese |
-| Een test is een poging die lukt | De verwachting wordt achteraf ingevuld | De kolom verwachting staat vóór uitkomst | Een verschil is een gevonden fout | hypothese |
-| Eén goede run bewijst dat het klopt | "Het werkt, dus de eis is goed" | `SCENARIO = 2` verplicht in de testtabel | Slagboom met ronde 2000: scenario 0 goed, scenario 1 fout | hypothese |
-| Alles tegelijk veranderen gaat sneller | Twee wijzigingen na één fout; moment 4, A tot en met C | Slide 11 eerst laten voorspellen | Slide 11 en 12 | hypothese |
-| De sensorfout doet er niet toe | De toestand `fout` ontbreekt | Het ongeldige geval in de testtabel | 150 s verwarming aan zonder sensor | hypothese |
+| Eén goede run bewijst dat het klopt | "Het werkt, dus de eis is goed" | `SCENARIO = 2` verplicht in de testtabel | Slagboom met ronde 2000: scenario 0 goed, scenario 1 fout | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), §II (met verwijzing naar Kolikant, 2005) |
+| Het gewone geval is genoeg: de sensorfout hoeft niet getest te worden | De toestand `fout` ontbreekt | Het ongeldige geval in de testtabel | 150 s verwarming aan zonder sensor | [Bijlsma e.a. (2021)](https://doi.org/10.1109/ICSE-SEET52601.2021.00029), §II (happy path testing) |
 
 ## Materiaal
 

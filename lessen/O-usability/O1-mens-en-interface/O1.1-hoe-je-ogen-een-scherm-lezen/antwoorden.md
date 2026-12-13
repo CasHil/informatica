@@ -61,7 +61,7 @@ Opdracht 2 rekent met 2 cm (26 keer), deze opdracht met 2,09 cm (bijna 25 keer).
 
 **d.** Als geel en grijs er hetzelfde uitzien, valt de gele knop niet meer op.
 
-**e.** Grootte, of een duidelijke vorm of rand. (Ongeveer 1 op de 12 mannen ziet kleuren minder goed. nakijken: bron voor dit getal.)
+**e.** Grootte, of een duidelijke vorm of rand. (Ongeveer 1 op de 12 mannen en 1 op de 200 vrouwen ziet kleuren minder goed; bron: [Colour Blind Awareness](https://www.colourblindawareness.org/colour-blindness/), geraadpleegd 13 december 2026.)
 
 ## Opdracht 7 (extra)
 

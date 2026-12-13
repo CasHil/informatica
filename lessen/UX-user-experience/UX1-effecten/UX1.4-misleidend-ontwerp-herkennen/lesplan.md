@@ -162,15 +162,9 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 | Eerlijk overtuigen | Het klopt en nee zeggen is even makkelijk als ja | "Sale tot zondag" en de sale stopt echt | De klok die terugspringt |
 | Moeite, druk, verstopt | Hoe het ontwerp je duwt: met werk, met gevoel of door iets niet te laten zien | Een weigerknop die je beschaamt (druk) | Een onhandige knop zonder winnaar |
 
-| Misconceptie | Herkennen | Voorkomen | Herstellen |
-| --- | --- | --- | --- |
-| Het is niet misleidend als het kan | Controle 1, antwoord C | Stel steeds vraag 3: duwt het ontwerp? | De test vraagt wat het ontwerp met je keuze doet |
-| Alle haast is misleidend | Controle 4, antwoord A | Slide 13: eerlijke en misleidende voorbeelden naast elkaar | Een echte deadline is informatie |
-| Misleiden vraagt een leugen | Controle 3, antwoord D | Slide 10: bij verstopt kan alles waar zijn | Je ziet het niet, ook al staat het er |
-| Alleen onoplettende mensen trappen erin | "Ik trap er niet in" | Slide 3: ook de klas schatte het opzeggen te laag | Het ontwerp werkt op hoe iedereen denkt, doet en voelt |
-| Het is hetzelfde als slecht ontwerp (F1) | Verwart het met een vergeten vuistregel | Slide 5: zet het ongelukje tegenover de keuze | Een ongelukje heeft geen winnaar, dit ontwerp wel |
-
-Alle misconcepties zijn hypotheses uit de praktijk.
+| Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
+| --- | --- | --- | --- | --- |
+| Alleen onoplettende mensen trappen erin | "Ik trap er niet in" | Slide 3: ook de klas schatte het opzeggen te laag | Het ontwerp werkt op hoe iedereen denkt, doet en voelt | [Bongard-Blanchy e.a. (2021)](https://doi.org/10.1145/3461778.3462086), blz. 3 en samenvatting |
 
 ## Materiaal
 
