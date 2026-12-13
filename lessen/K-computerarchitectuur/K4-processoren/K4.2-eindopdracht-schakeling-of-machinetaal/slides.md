@@ -293,8 +293,8 @@ Mijlpaal 4: een gesprek van 5 minuten: ik wijs twee dingen in je werk aan en vra
 # Nu jij: maak je plan af
 
 - Wat: planblad, test vooraf, begin ontwerp
-- Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 - Klaar? Ga verder met versie 1
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
@@ -306,7 +306,7 @@ Alleen of in een tweetal. Ik teken mijlpaal 1 af.
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (planblad, test vooraf, begin), hoe (alleen of in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken mijlpaal 1 af; wat niet af is, maak je thuis) en klaar (verder met versie 1). Ik zeg: begin bij de test, niet bij de bouw. Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan A1 of B1 en de eerste test. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (planblad, test vooraf, begin), hoe (alleen of in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af is, maak je thuis) en klaar (verder met versie 1). Ik zeg: begin bij de test, niet bij de bouw. Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan A1 of B1 en de eerste test. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren.
 Richttijd: planblad 4 minuten; test vooraf (waarheidstabel of testwaarden met uitkomsten) 4 minuten; eerste ontwerp beginnen 4 minuten. Wie klaar is, begint met bouwen (schakeling: formule en tekening; machinetaal: geheugenplan en woorden).
 Vragen die ik stel: "Hoe weet je dat de uitkomst klopt?" "Wat is je tweede versie, en wat verandert daarin?" "Past dit in je uren?"
 Thuis: zie het werkblad. Geen computer nodig in de les; thuis is Python nodig voor de controle (schakeling) of machine.py (machinetaal).
