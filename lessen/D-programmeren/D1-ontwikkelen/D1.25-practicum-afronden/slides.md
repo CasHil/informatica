@@ -117,16 +117,16 @@ Minder dan 80% goed: slide 3 terug, klik 3.
 
 # Rond af en lever in
 
-- Stap 1 tot 5; inleveren om 0:22
-- Tweetal; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Werkblad stap 1 tot en met 5
+- Inleveren als de timer afloopt
+- Vast? Eerst een ander tweetal, dan ik
 - Klaar? Oefen je demo met de klok
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, afronden (0:10 tot 0:22). Werkblad stap 1 tot en met 5. Geen nieuwe uitbreidingen.
-Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (om 0:22 ingeleverd; ik teken af en stel regelvragen) en klaar (de demo oefenen, niets meer veranderen).
+Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (om 0:22 ingeleverd; ik teken af en stel regelvragen) en klaar (de demo oefenen, niets meer veranderen).
 Ik teken mijlpaal 4 af bij wie dat nog moet, met een regelvraag aan elk van de twee. Ook wie op mijn lijst nog een regelvraag mist, stel ik nu een regelvraag.
 Een eindbalans met overal "goed" zonder test: "Laat me de test van deze eis zien."
 Een lege lijst met bekende gebreken: "Wat gebeurt er als ik hier een letter typ?"

@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
 Vandaag lever je in. Leg je werkbladen van D1.22, D1.23 en D1.24 ernaast. Bouw niets nieuws meer: je levert in wat werkt.
 
 ## Stap 1: de eindbalans
 
-Af is: elke eis bewezen, of eerlijk gemeld. Neem je eisen over (werkblad D1.22, stap 2) en schrijf bij elke eis met welke test je hem hebt bewezen (werkblad D1.24, stap 4).
+Je programma is af als elke eis bewezen is of eerlijk gemeld. Neem je eisen over van werkblad D1.22 (stap 2). Schrijf bij elke eis met welke test je hem bewees (werkblad D1.24, stap 4).
 
 | eis | Het programma … | bewezen met test | stand: goed, of niet (helemaal) |
 | --- | --- | --- | --- |
@@ -21,7 +19,7 @@ Af is: elke eis bewezen, of eerlijk gemeld. Neem je eisen over (werkblad D1.22, 
 
 ## Stap 2: gebruik je programma één keer echt
 
-Doe alsof je de gebruiker bent voor wie je het hebt gemaakt. Gebruik in één keer alles achter elkaar: de kern en de uitbreidingen door elkaar. Klopt wat je ziet met elke eis?
+Doe alsof je de gebruiker bent voor wie je het maakte. Gebruik alles in één keer, de kern en de uitbreidingen door elkaar. Klopt wat je ziet met elke eis?
 
 Wat ik deed: ............................................................................
 
@@ -32,7 +30,7 @@ Wat me opviel: .................................................................
 Vond je iets wat niet klopt? Kies:
 
 - **Herstellen**, als er tijd is. Schrijf de test erbij die je miste en doe daarna alle tests opnieuw.
-- **Melden** als bekend gebrek, als er geen tijd is. Schrijf op wat je typt, wat er zou moeten gebeuren en wat er gebeurt.
+- **Melden** als bekend gebrek, als er geen tijd is. Vul de tabel in.
 
 | bekend gebrek: wat typ ik? | wat zou er moeten gebeuren? | wat gebeurt er? |
 | --- | --- | --- |
@@ -59,7 +57,7 @@ Ingeleverd om: ............ Mijlpaal 5: ............
 
 ## Stap 5: bereid je demo voor
 
-Je demo duurt twee minuten. Jullie doen allebei een onderdeel. Lees geen code voor: laat het programma werken.
+Je demo duurt twee minuten, en jullie doen allebei een onderdeel. Lees geen code voor: laat het programma werken.
 
 | Onderdeel | Tijd | Wat we zeggen of doen | Wie |
 | --- | --- | --- | --- |
@@ -70,7 +68,7 @@ Je demo duurt twee minuten. Jullie doen allebei een onderdeel. Lees geen code vo
 
 ## De demoronde: een top en een tip
 
-Bij elke demo die je ziet, schrijf je één top en één tip. Een top zegt wat goed werkte of goed werd uitgelegd. Een tip zegt wat je zag en wat je verwacht had.
+Schrijf bij elke demo die je ziet één top en één tip. Een top zegt wat goed werkte of goed werd uitgelegd. Een tip zegt wat je zag en wat je had verwacht.
 
 | Demo van | Top | Tip |
 | --- | --- | --- |
