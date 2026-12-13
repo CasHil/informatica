@@ -3,11 +3,11 @@
     "component": "VijverSpoor",
     "slug": "een-vijvermodel",
     "titel": "Een vijvermodel",
-    "intro": "Een **model** is een nagebouwd stukje werkelijkheid waarmee je kunt rekenen en proberen, zonder het echt te doen. Hier is het model een vijver met 150 vissen. Elk jaar komt er 20% bij door jonge vissen, en er worden 40 vissen gevangen. Elke balk is het aantal vissen aan het eind van een jaar. Klik op **Volgende** om het volgende jaar uit te rekenen.",
+    "intro": "Een vijver met 150 vissen. Elk jaar komt er 20% bij en worden er 40 gevangen. Klik op **Volgende** om het volgende jaar uit te rekenen.",
     "begrippen": [
       {
         "term": "Model",
-        "uitleg": "Een vereenvoudigde som of nabootsing van iets uit de echte wereld. Je laat weg wat niet nodig is voor je vraag."
+        "uitleg": "Een nagebouwd stukje werkelijkheid waarmee je kunt rekenen. Je laat weg wat niet nodig is voor je vraag."
       },
       {
         "term": "Groei van 20%",
@@ -56,64 +56,64 @@
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: na hoeveel jaar is de vijver leeg? Klik daarna door tot het einde.",
-        "antwoord": "Na 8 jaar. In jaar 8 is de som 20,8 + 4,2 − 40 = −15: er zijn geen vissen meer (een negatief aantal kan niet)."
+        "antwoord": "Na 8 jaar. In jaar 8 is de som 20,8 + 4,2 − 40 = −15. Een negatief aantal vissen kan niet: de vijver is leeg."
       },
       {
-        "vraag": "Kijk naar het aantal vissen dat er elk jaar af gaat. Wordt dat steeds hetzelfde?",
-        "antwoord": "Nee, het wordt steeds groter: eerst 10 vissen minder (150 naar 140), later bijna 36. De vangst blijft 40, maar de groei wordt kleiner omdat er minder vissen zijn."
+        "vraag": "Kijk hoeveel vissen er elk jaar af gaan. Is dat elk jaar hetzelfde?",
+        "antwoord": "Nee, het wordt steeds meer: eerst 10 (van 150 naar 140), aan het eind bijna 36. De vangst blijft 40, maar met minder vissen is de groei kleiner."
       },
       {
-        "vraag": "Zet de vangst op 30 en kijk wat er met de vijver gebeurt.",
-        "antwoord": "Het aantal blijft precies 150. De groei van 20% van 150 is 30, en dat is precies wat er gevangen wordt: een evenwicht."
+        "vraag": "Zet de vangst op 30. Wat gebeurt er met het aantal vissen?",
+        "antwoord": "Het blijft precies 150. De groei is 20% van 150, dus 30, en dat is precies de vangst."
       },
       {
         "vraag": "Houd de vangst op 30, maar begin met 100 vissen. Wat gebeurt er nu?",
-        "antwoord": "De vijver loopt toch leeg, in 7 jaar. Bij minder vissen is 20% groei minder dan 30, dus de vangst is te groot. Het evenwicht hangt af van het aantal vissen."
+        "antwoord": "De vijver is na 7 jaar leeg. De groei is nu 20% van 100, dus 20, en dat is minder dan de vangst van 30."
       }
     ],
-    "kern": "Een model rekent jaar voor jaar met dezelfde som: nieuw = oud + groei − vangst. De uitkomst hangt af van de instellingen en van het begin."
+    "kern": "Een model rekent elk jaar met dezelfde som: nieuw = oud + groei − vangst. De uitkomst hangt af van de instellingen en van het begin."
   },
   {
     "component": "CodeSpoor",
     "dia": 10,
     "slug": "een-model-in-python",
     "titel": "Een model in Python",
-    "intro": "Een programma kan een model uitrekenen: je schrijft de som één keer op en laat de computer hem steeds herhalen. Links staat een Python-programma dat een vijver met 150 vissen volgt, jaar na jaar. Rechts staan de getallen die de computer onthoudt en daaronder wat het programma op het scherm zet. Klik op **Volgende**: de computer voert dan één stap uit, en een zin vertelt wat er gebeurt.",
+    "intro": "Een Python-programma dat de vijver jaar na jaar uitrekent. Rechts zie je de variabelen en wat het programma print. Klik op **Volgende** om één stap uit te voeren.",
     "begrippen": [
       {
         "term": "Variabele",
-        "uitleg": "Een naam voor een vakje in het geheugen waar een getal in staat, zoals `vissen`. Het getal kan veranderen."
+        "uitleg": "Een naam voor een vakje in het geheugen, zoals `vissen`. Het getal erin kan veranderen."
       },
       {
         "term": "Lus (`while`)",
-        "uitleg": "Een stukje programma dat steeds opnieuw wordt uitgevoerd zolang een voorwaarde klopt."
+        "uitleg": "Een stuk programma dat steeds opnieuw draait, zolang de voorwaarde klopt."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Welke regel is de som van één jaar? Kijk wat er in het geheugen verandert als die regel draait.",
-        "antwoord": "Regel 6: `vissen = vissen + groei * vissen - vangst`. Bij die regel verandert alleen het vakje `vissen`: eerst 140, dan 128."
+        "vraag": "Welke regel rekent één jaar uit?",
+        "antwoord": "Regel 6: `vissen = vissen + groei * vissen - vangst`. Bij die regel verandert alleen `vissen`: eerst 140, dan 128."
       },
       {
-        "vraag": "Welk getal verandert in elke ronde, en welke regel blijft precies hetzelfde?",
+        "vraag": "Welk getal verandert elke ronde, en welke regel blijft hetzelfde?",
         "antwoord": "Het aantal vissen verandert, de regel (regel 6) blijft hetzelfde. De computer herhaalt dezelfde som met het nieuwe aantal."
       },
       {
-        "vraag": "Ga naar het einde. Hoeveel rondes zijn er gedraaid en waarom stopt de lus?",
-        "antwoord": "Acht rondes. Daarna is `vissen` negatief (−15) en de voorwaarde `vissen > 0` klopt niet meer."
+        "vraag": "Ga naar het einde. Waarom stopt de lus?",
+        "antwoord": "Na acht rondes is `vissen` negatief (−15). Dan klopt `vissen > 0` niet meer."
       }
     ],
-    "kern": "Een lus voert steeds dezelfde regel uit met de nieuwe waarde. Zo rekent de computer alle jaren in één keer uit, tot de voorwaarde niet meer klopt."
+    "kern": "Een lus voert steeds dezelfde regel uit, met de nieuwe waarde. Zo rekent de computer alle jaren uit, tot de voorwaarde niet meer klopt."
   },
   {
     "component": "VijverWatAls",
     "slug": "evenwicht-in-een-model",
     "titel": "Evenwicht in een model",
-    "intro": "In een vijver kan het aantal vissen gelijk blijven als de groei precies zo groot is als de vangst. Dat heet een **evenwicht**. De grafiek laat zien hoeveel vissen er de komende 20 jaar zijn. De groei is steeds 20% van het aantal. Kies met de knoppen de **vangst per jaar** en het aantal vissen waarmee je **begint**, en kijk hoe de lijn verandert.",
+    "intro": "De lijn is het aantal vissen in de komende 20 jaar, bij 20% groei per jaar. Kies de **vangst** en het aantal vissen waarmee je **begint**.",
     "begrippen": [
       {
         "term": "Evenwicht",
-        "uitleg": "Een toestand die zo blijft: het aantal vissen verandert niet meer omdat wat erbij komt precies gelijk is aan wat eraf gaat."
+        "uitleg": "Het aantal vissen blijft gelijk, omdat er precies evenveel bij komt als eraf gaat."
       }
     ],
     "opdrachten": [
@@ -122,18 +122,18 @@
         "antwoord": "Na 8 jaar."
       },
       {
-        "vraag": "Kies vangst 30 met begin 150. En vangst 29 en vangst 31?",
-        "antwoord": "Bij 30 blijft het aantal vissen 150. Bij 29 groeit het langzaam (na 20 jaar 337, boven het beeld). Bij 31 is de vijver na 19 jaar leeg. De grens ligt precies bij 30."
+        "vraag": "Begin met 150. Kies vangst 30, daarna 29 en 31. Wat zie je?",
+        "antwoord": "Bij 30 blijft het 150. Bij 29 groeit het langzaam (337 na 20 jaar), bij 31 is de vijver na 19 jaar leeg."
       },
       {
-        "vraag": "Kies vangst 30 en begin 100. En begin 200? Waarom is dat anders dan bij 150?",
-        "antwoord": "Bij begin 100 is de vijver na 7 jaar leeg, bij begin 200 groeit het aantal naar meer dan 2000. De groei is 20% van het aantal, dus bij meer vissen is de groei groter dan de vangst."
+        "vraag": "Kies vangst 30 en begin met 100, daarna met 200. Waarom gaat het anders dan bij 150?",
+        "antwoord": "Bij 100 is de vijver na 7 jaar leeg, bij 200 zijn het er na 20 jaar meer dan 2000. De groei is 20% van het aantal: met meer vissen is de groei groter dan de vangst."
       },
       {
-        "vraag": "Kies vangst 20 en begin 100. Wat valt je op?",
-        "antwoord": "Het aantal blijft precies 100, want 20% van 100 is 20. Elk begin heeft zijn eigen vangst waarbij het in evenwicht blijft."
+        "vraag": "Kies vangst 20 en begin met 100. Wat valt je op?",
+        "antwoord": "Het blijft precies 100, want 20% van 100 is 20. Bij elk begin hoort een eigen vangst waarbij het gelijk blijft."
       }
     ],
-    "kern": "Of een vijver het volhoudt, hangt af van de vangst én van het aantal vissen waarmee je begint. Een model laat je zulke vragen uitproberen zonder echte vissen."
+    "kern": "Of de vijver het volhoudt, hangt af van de vangst én van het aantal vissen waarmee je begint."
   }
 ]
