@@ -21,27 +21,27 @@
         "uitleg": "Dingen die hun eigen gegevens en regels bewaren, in objecten. Past bij dingen die blijven bestaan en veranderen."
       }
     ],
-    "intro": "Welk paradigma het best past, hangt af van het probleem. Bovenaan liggen zes problemen. Eronder staan drie kolommen: imperatief, functioneel en objectgeoriënteerd. Bedenk bij elk probleem eerst zelf in welke kolom het hoort. Klik dan op **Volgende**: het probleem valt in zijn kolom, en je ziet waarom.",
+    "intro": "Bovenaan liggen zes problemen, eronder drie kolommen: imperatief, functioneel en objectgeoriënteerd. Bedenk bij elk probleem eerst zelf in welke kolom het hoort. Klik dan op **Volgende**: het probleem valt in zijn kolom, en je ziet waarom.",
     "opdrachten": [
       {
-        "vraag": "\"Meetwaarden filteren, omrekenen en middelen.\" Welke kolom, en welke vraag helpt je kiezen?",
+        "vraag": "\"Meetwaarden filteren, omrekenen en middelen.\" In welke kolom hoort dit?",
         "antwoord": "Functioneel. De gegevens gaan door een reeks bewerkingen en er is niets om te onthouden."
       },
       {
-        "vraag": "\"Spel met monsters die elk levens hebben.\" Welke kolom, en waarom?",
+        "vraag": "\"Spel met monsters die elk levens hebben.\" In welke kolom hoort dit, en waarom?",
         "antwoord": "Objectgeoriënteerd. Elk monster houdt zijn eigen toestand bij, en er komen soorten bij."
       },
       {
-        "vraag": "\"Script dat drie bestanden stap voor stap kopieert\" en \"raadspel met een lus tot het lukt\". Welke kolom?",
+        "vraag": "\"Script dat drie bestanden stap voor stap kopieert\" en \"raadspel met een lus tot het lukt\". In welke kolom horen ze?",
         "antwoord": "Imperatief, allebei. Het is een vaste volgorde van stappen of een teller in een lus, klein genoeg voor een lus."
       },
       {
-        "vraag": "Bij twee problemen staat \"imperatief kan ook\". Welke zijn dat, en wat zegt dat?",
+        "vraag": "Bij welke twee problemen staat \"imperatief kan ook\"?",
         "antwoord": "De webwinkel (objectgeoriënteerd) en het controleren van overlappende afspraken (functioneel). Er is vaak meer dan één goed paradigma. Het gaat erom dat je je keuze kunt onderbouwen."
       },
       {
-        "vraag": "Kies een eigen probleem, bijvoorbeeld een agenda-app. Beantwoord drie vragen: blijven er dingen bestaan die veranderen? Gaan gegevens door een reeks bewerkingen? Is het een vaste volgorde van stappen?",
-        "antwoord": "Een agenda heeft afspraken die blijven bestaan en veranderen: objectgeoriënteerd past. Er is niet één goed antwoord, als je de reden maar noemt."
+        "vraag": "Neem een agenda-app. Blijven er dingen bestaan die veranderen? Welk paradigma past dan?",
+        "antwoord": "Ja: afspraken blijven bestaan en veranderen, dus objectgeoriënteerd past. Een ander antwoord kan ook goed zijn, als je de reden noemt."
       }
     ],
     "kern": "Je kiest een paradigma op grond van het probleem. Er is vaak meer dan één goede keuze, zolang je kunt zeggen waarom."
