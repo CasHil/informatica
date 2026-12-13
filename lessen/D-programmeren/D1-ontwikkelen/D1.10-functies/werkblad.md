@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: verander het refrein
 
-## Opdracht Ontdekken: het lied (in tweetallen)
-
-Dit programma print een lied met drie coupletten. Na elk couplet komt het refrein.
+Dit programma print een lied met drie coupletten. Na elk couplet komt het refrein. Je werkt met je buur.
 
 ```python
 print("Maandag om half negen")
@@ -23,15 +21,17 @@ print("wij testen door,")
 print("tot het werkt!")
 ```
 
-**a.** (traceren) De band wil dat het refrein eindigt op `tot de bel gaat!` in plaats van `tot het werkt!`. Omcirkel elke regel die je moet aanpassen. Hoeveel zijn het er?
+**a.** De band wil dat het refrein eindigt op `tot de bel gaat!` in plaats van `tot het werkt!`. Omcirkel elke regel die je moet aanpassen. Hoeveel zijn het er?
 
-**b.** (uitleggen) Het lied krijgt twintig coupletten. Op hoeveel plekken moet je de regel dan aanpassen? Wat kan er misgaan?
+**b.** Het lied krijgt twintig coupletten. Op hoeveel plekken moet je de regel dan aanpassen?
 
-**c.** (uitleggen) In een liedboekje staat het refrein niet na elk couplet helemaal uitgeschreven. Hoe lost een liedboekje dit op? Hoe zou je dat in een programma willen doen?
+**c.** Wat kan er dan misgaan?
 
-## Dit heb je nodig
+**d.** In een liedboekje staat het refrein niet na elk couplet helemaal uitgeschreven. Hoe lost een liedboekje dit op? Hoe zou je dat in een programma willen doen?
 
-Lees dit pas na de bespreking van de opdracht hierboven.
+## Opdracht 2: speel de computer
+
+> **Zo werkt een functie.** Een functie is een blok code met een naam. Met `def` maak je de functie; er gebeurt dan nog niets op het scherm. Met de naam en twee haakjes roep je de functie aan, zo vaak als je wilt.
 
 ```python
 def refrein():              # definitie: Python onthoudt het blok onder de naam refrein
@@ -41,16 +41,11 @@ def refrein():              # definitie: Python onthoudt het blok onder de naam 
 refrein()                   # aanroep: Python springt naar het blok, voert het uit en komt terug
 ```
 
-- Een **functie** is een blok code met een naam.
-- Met `def` **definieer** je de functie. Er gebeurt dan nog niets op het scherm.
-- Met de naam en twee haakjes **roep** je de functie **aan**. Zo vaak als je wilt.
-- De definitie staat boven de eerste aanroep.
+De definitie staat boven de eerste aanroep.
 
-## Opdracht 1: samen, speel de computer
+Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met `def` telt mee, want daar onthoudt Python de naam. Lege regels sla je over. Programma a doen we samen, b doe je met je buur en c alleen.
 
-Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met `def` telt mee: daar onthoudt Python de naam. Lege regels sla je over.
-
-**a.** (traceren) Deze doen we samen.
+**a.**
 
 ```python
 1  def klap():
@@ -67,7 +62,7 @@ Volgorde: ..........................................................
 
 Uitvoer:
 
-**b.** (traceren) In tweetallen.
+**b.**
 
 ```python
 1   def start():
@@ -86,7 +81,7 @@ Volgorde: ..........................................................
 
 Uitvoer:
 
-**c.** (traceren) Alleen. Bij de lus hoef je alleen de uitvoer op te schrijven.
+**c.** Schrijf hier alleen de uitvoer op.
 
 ```python
 1   def tik():
@@ -103,11 +98,9 @@ Uitvoer:
 
 Uitvoer:
 
-## Opdracht 2: een lijn met een naam (havo)
+## Opdracht 3: geef een lijn een naam (havo)
 
-Op de computer.
-
-**a.** (schrijven) Schrijf een functie `lijn()` die een streep van tien streepjes print: `----------`. Gebruik de functie in een programma dat dit laat zien:
+**a.** Schrijf op de computer een functie `lijn()` die een streep van tien streepjes print: `----------`. Gebruik de functie in een programma dat dit laat zien:
 
 ```text
 ----------
@@ -117,11 +110,11 @@ Menu
 ----------
 ```
 
-**b.** (schrijven) De streep moet van sterretjes worden: `**********`. Op hoeveel plekken pas je je programma aan? Doe het en test.
+**b.** De streep moet van sterretjes worden: `**********`. Pas je programma aan en test het. Op hoeveel plekken moest je iets veranderen?
 
-**c.** (uitleggen) Hoeveel plekken waren het geweest zonder functie?
+**c.** Hoeveel plekken waren het geweest zonder functie?
 
-## Opdracht 3: weg met het kopieerwerk (havo en vwo)
+## Opdracht 4: haal het kopieerwerk weg
 
 ```python
 print("Ronde 1")
@@ -136,19 +129,19 @@ print("1")
 print("Start!")
 ```
 
-**a.** (traceren) Welke regels staan er twee keer in? Zet er een streep naast.
+**a.** Welke regels staan er twee keer in? Zet er een streep naast.
 
-**b.** (schrijven) Herschrijf het programma op de computer met een functie `aftellen()`. De uitvoer blijft precies gelijk. Uit hoeveel regels bestaat je programma nu?
+**b.** Herschrijf het programma op de computer met een functie `aftellen()`. De uitvoer blijft precies gelijk. Uit hoeveel regels bestaat je programma nu?
 
-**c.** (schrijven) Voeg een ronde 3 toe. Hoeveel regels kost dat?
+**c.** Voeg een ronde 3 toe. Hoeveel regels kost dat?
 
-**d.** (schrijven; vwo, voor havo extra) In de functie staan drie regels die op elkaar lijken. Vervang ze door een lus. De aanroepen blijven gelijk. Wat merkt de rest van het programma van deze verandering?
+**d.** (vwo) In de functie staan drie regels die op elkaar lijken. Vervang ze door een lus; de aanroepen blijven gelijk. Wat merkt de rest van het programma van deze verandering?
 
-## Opdracht 4: wat gaat hier mis? (huiswerk)
+## Opdracht 5: wat gaat hier mis?
 
-Bij elk programma wil de maker dat er `Hoi` op het scherm komt. Schrijf op wat er in plaats daarvan gebeurt, en verbeter het programma.
+Bij elk programma wil de maker dat er `Hoi` op het scherm komt. Schrijf op wat er in plaats daarvan gebeurt. Schrijf daaronder het verbeterde programma.
 
-**a.** (uitleggen)
+**a.**
 
 ```python
 def groet():
@@ -157,7 +150,7 @@ def groet():
 groet
 ```
 
-**b.** (uitleggen)
+**b.**
 
 ```python
 groet()
@@ -166,7 +159,7 @@ def groet():
     print("Hoi")
 ```
 
-**c.** (uitleggen)
+**c.**
 
 ```python
 def groet():
@@ -175,14 +168,14 @@ print("Hoi")
 groet()
 ```
 
-**d.** (uitleggen)
+**d.**
 
 ```python
 def groet():
     print("Hoi")
 ```
 
-## Opdracht 5: een functie die een functie aanroept (vwo)
+## Opdracht 6: een functie die een functie aanroept (vwo)
 
 ```python
 1   def lijn():
@@ -198,31 +191,18 @@ def groet():
 11  print("Einde")
 ```
 
-**a.** (traceren) Schrijf de uitvoer op.
+**a.** Schrijf de uitvoer op.
 
-**b.** (traceren) Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert.
+**b.** Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert.
 
-**c.** (uitleggen) Als Python op regel 2 is, liggen er twee bladwijzers. Bij welke regels liggen ze de eerste keer? En de tweede keer?
+**c.** Als Python op regel 2 is, liggen er twee bladwijzers. Bij welke regels liggen ze de eerste keer? En de tweede keer?
 
-**d.** (uitleggen) Sam zet het blok van `kop` boven het blok van `lijn`. De regels 9 tot en met 11 blijven onderaan staan. Werkt het programma nog? Voorspel eerst, test het daarna en leg uit.
+**d.** Sam zet het blok van `kop` boven het blok van `lijn`. De regels 9 tot en met 11 blijven onderaan staan. Werkt het programma nog? Voorspel het en test het daarna.
 
-## Opdracht 6: je eigen lied (huiswerk)
+**e.** Leg uit waarom.
 
-(schrijven) Schrijf een programma dat een lied, een gedicht of een yell print met minstens drie coupletten en een refrein van minstens twee regels. Het refrein staat in een functie. Verander daarna één regel van het refrein en controleer dat hij overal verandert.
+## Opdracht 7: schrijf je eigen lied
 
-## Opdracht 7: extra, drie keer gooien
+**a.** Schrijf een programma dat een lied, een gedicht of een yell print met minstens drie coupletten en een refrein van minstens twee regels. Zet het refrein in een functie.
 
-In D1.9 gebruikte je `random.randint`. Dit programma gooit één keer met een dobbelsteen:
-
-```python
-import random
-
-worp = random.randint(1, 6)
-print("Je gooit", worp)
-```
-
-**a.** (schrijven) Maak er een functie `gooi()` van en roep hem drie keer aan.
-
-**b.** (schrijven) Roep de functie nu tien keer aan zonder tien regels te typen.
-
-**c.** (schrijven) Laat de functie ook `Zes!` printen als de worp een zes is. Op hoeveel plekken moest je iets veranderen?
+**b.** Verander één regel van het refrein. Controleer dat hij overal verandert.
