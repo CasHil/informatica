@@ -1,4 +1,4 @@
-# G3.1, opdracht 3d: alle gevallen van een eis nalopen.
+# G3.1, opdracht 3e tot en met 3g: alle gevallen van een eis nalopen.
 # Eis: als de lift rijdt (r), is de deur dicht (d). Formule: r -> d.
 # De eis is onwaar als de lift rijdt en de deur niet dicht is.
 
