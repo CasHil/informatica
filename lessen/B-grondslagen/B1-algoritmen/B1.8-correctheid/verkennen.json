@@ -3,7 +3,7 @@
     "component": "ZwarteDoos",
     "slug": "testen-met-een-zwarte-doos",
     "titel": "Testen met een zwarte doos",
-    "intro": "Een programma dat je niet kunt inzien, waarvan je alleen ziet wat erin en eruit gaat, noem je een zwarte doos. Deze doos is een sorteerprogramma met een verstopte fout. Typ een lijst hele getallen van 1 tot en met 99 (bijvoorbeeld `5 2 8 1`, hoogstens 8 getallen) en klik op **Test deze lijst**. De tabel laat zien wat eruit hoort te komen (verwacht), wat eruit kwam (gekregen) en of dat klopt. Zoek een lijst waarbij de doos het verkeerd doet.",
+    "intro": "Deze zwarte doos is een sorteerprogramma met een verstopte fout: je ziet alleen wat erin gaat en wat eruit komt. Typ een lijst van hoogstens 8 getallen van 1 tot en met 99 (bijvoorbeeld `5 2 8 1`) en klik op **Test deze lijst**. Zoek een lijst waarbij het misgaat.",
     "begrippen": [
       {
         "term": "Test",
@@ -21,20 +21,20 @@
       },
       {
         "vraag": "Test `4 4 7`, `5 5 5` en `2 2 1`. Wat hebben de lijsten gemeen die falen?",
-        "antwoord": "Ze hebben allemaal een getal dat meer dan één keer voorkomt. Uit `4 4 7` komt `[4, 0, 7]`, uit `5 5 5` komt `[5, 0, 0]`, uit `2 2 1` komt `[1, 2, 0]`."
+        "antwoord": "Er komt een getal meer dan één keer in voor. Uit `4 4 7` komt `[4, 0, 7]`, uit `5 5 5` komt `[5, 0, 0]` en uit `2 2 1` komt `[1, 2, 0]`."
       },
       {
-        "vraag": "Hoeveel lijsten had je nodig om de fout te vinden? Wat leert dat je over het kiezen van testlijsten?",
-        "antwoord": "Alleen lijsten met dubbele getallen laten de fout zien. Zes lijsten zonder dubbele getallen hadden hem nooit gevonden. Kies je tests dus slim, met bijzondere gevallen zoals dubbele getallen."
+        "vraag": "Hoeveel lijsten had je nodig om de fout te vinden? Wat leer je daarvan over testlijsten kiezen?",
+        "antwoord": "Alleen lijsten met dubbele getallen laten de fout zien. Zes lijsten zonder dubbele getallen hadden hem nooit gevonden. Kies dus ook bijzondere gevallen."
       }
     ],
-    "kern": "Een programma dat bij een paar tests slaagt, kan nog steeds fout zijn. Een enkele test die faalt, bewijst dat het programma niet klopt. Kies daarom bijzondere gevallen om te testen."
+    "kern": "Een programma dat een paar tests haalt, kan nog steeds fout zijn. Eén test die faalt, bewijst dat het niet klopt."
   },
   {
     "component": "AlleLijsten",
     "slug": "waarom-je-niet-alles-kunt-testen",
     "titel": "Waarom je niet alles kunt testen",
-    "intro": "Wil je zeker weten dat een sorteerprogramma klopt, dan zou je het met elke mogelijke lijst kunnen testen. Dat lukt alleen als er niet te veel lijsten zijn. Neem lijsten met getallen van 1 tot en met 10. Voor drie lengtes zie je hoeveel verschillende lijsten er bestaan en hoe lang het duurt om ze allemaal te testen, door jou (1 test per seconde) en door een computer (1 miljoen per seconde). Ga met **Volgende** door de rijen.",
+    "intro": "Hoeveel lijsten met getallen van 1 tot en met 10 bestaan er, en hoe lang duurt het om ze allemaal te testen? Jij doet 1 test per seconde, een computer 1 miljoen. Ga met **Volgende** door de rijen.",
     "begrippen": [
       {
         "term": "Biljoen",
@@ -58,17 +58,17 @@
       },
       {
         "vraag": "Hoe lang duurt het voor de computer bij lijsten van 20 getallen?",
-        "antwoord": "Ongeveer 3 miljoen jaar. Alle lijsten testen kan dus niet, en daarom heb je slimme tests nodig en een manier om te laten zien dat een algoritme klopt."
+        "antwoord": "Ongeveer 3 miljoen jaar. Alle lijsten testen kan dus niet. Daarom heb je slimme tests nodig, en een redenering die laat zien dat een algoritme klopt."
       }
     ],
-    "kern": "Het aantal mogelijke lijsten groeit razendsnel. Alles testen kan al bij 20 getallen niet meer, hoe snel de computer ook is. Je kiest dus je tests slim."
+    "kern": "Het aantal lijsten groeit razendsnel: bij 20 getallen kan zelfs een computer niet meer alles testen. Je kiest je tests dus slim."
   },
   {
     "component": "LijstSpoor",
     "dia": 7,
     "slug": "een-fout-in-een-sorteerprogramma",
     "titel": "Een fout in een sorteerprogramma",
-    "intro": "Dit sorteerprogramma werkt voor de meeste lijsten, maar niet voor elke. Het zet elk getal op de plek die past bij hoeveel getallen er kleiner zijn. Hier loopt het programma stap voor stap met de lijst `[3, 1, 3]`, een tegenvoorbeeld: een invoer waarbij het programma een fout antwoord geeft. Links staat de code met de regel die nu wordt uitgevoerd, rechts staan de lijsten en de uitvoer. Ga met **Volgende** door het programma en let op de lijst `uitkomst`.",
+    "intro": "Dit programma zet elk getal op de plek die past bij het aantal kleinere getallen. Het loopt hier stap voor stap met `[3, 1, 3]`, een tegenvoorbeeld: een invoer waarbij het een fout antwoord geeft. Ga met **Volgende** door het programma en let op de lijst `uitkomst`.",
     "begrippen": [
       {
         "term": "Lijst en index",
@@ -90,20 +90,20 @@
       },
       {
         "vraag": "Welke plek in `uitkomst` blijft leeg, en waarom?",
-        "antwoord": "Plek 2. Er is geen getal met precies twee kleinere getallen, want beide 3's hebben er maar één kleiner. De 0 waarmee `uitkomst` begon, wordt dus nooit overschreven."
+        "antwoord": "Plek 2. Geen getal heeft precies twee kleinere getallen, dus de 0 waarmee `uitkomst` begon, blijft staan."
       },
       {
-        "vraag": "Hoe kun je dit ook zonder dit spoor vinden?",
-        "antwoord": "Door een test met een dubbel getal te kiezen, zoals `[3, 1, 3]`. Dit foutje zit alleen in lijsten met gelijke getallen."
+        "vraag": "Hoe vind je deze fout zonder het programma na te spelen?",
+        "antwoord": "Met een test met een dubbel getal, zoals `[3, 1, 3]`. De fout zit alleen in lijsten met gelijke getallen."
       }
     ],
-    "kern": "Het programma zet elk getal op de plek \"hoeveel getallen zijn kleiner\". Bij twee gelijke getallen is die plek hetzelfde: het ene getal overschrijft het andere, en er blijft een plek leeg."
+    "kern": "Het programma zet elk getal op de plek \"hoeveel getallen zijn kleiner\". Twee gelijke getallen krijgen dezelfde plek: het ene overschrijft het andere, en er blijft een plek leeg."
   },
   {
     "component": "RondeSpoor",
     "slug": "invariant-bij-selection-sort",
     "titel": "Invariant bij selection sort",
-    "intro": "Hoe weet je zeker dat een sorteeralgoritme klopt? Zoek een zin die na elke ronde waar blijft. Bij selection sort is dat: na ronde k staan de k kleinste getallen vooraan, op volgorde. In elke ronde zoek je eerst de kleinste van de rest (die licht op) en wissel je hem daarna naar voren. Onder de rij staat wat er gebeurt, en de zin die dan waar is. Ga met **Volgende** door de stappen.",
+    "intro": "Selection sort zoekt elke ronde de kleinste van de rest (die licht op) en wisselt hem naar voren. Onder de rij staat wat er gebeurt en welke zin dan waar is. Ga met **Volgende** door de stappen.",
     "begrippen": [
       {
         "term": "Selection sort",
@@ -125,7 +125,7 @@
     "opdrachten": [
       {
         "vraag": "Welke getallen staan er vooraan na ronde 2, en moest er in die ronde gewisseld worden?",
-        "antwoord": "De 1 en de 2, op volgorde. Er hoefde niets gewisseld te worden: de 2 stond al op plek 1."
+        "antwoord": "De 1 en de 2, op volgorde. Er hoefde niets gewisseld te worden: de 2 stond al op index 1."
       },
       {
         "vraag": "Welke zin blijft na elke ronde waar? Zeg hem in je eigen woorden.",
@@ -137,16 +137,16 @@
       },
       {
         "vraag": "Zet de lijst op 3, 1, 3, met een dubbel getal. Werkt selection sort nog wel?",
-        "antwoord": "Ja. Na ronde 1 staat de 1 vooraan, na ronde 2 staan de 1 en de 3 vooraan, en de lijst is gesorteerd. Dit algoritme heeft geen last van dubbele getallen."
+        "antwoord": "Ja. Na ronde 1 staat de 1 vooraan, na ronde 2 de 1 en de 3, en de lijst is gesorteerd. Dubbele getallen zijn voor selection sort geen probleem."
       }
     ],
-    "kern": "Een zin die na elke ronde waar blijft, heet een invariant. Bij selection sort is dat: na ronde k staan de k kleinste getallen vooraan, op volgorde. Als dat na elke ronde waar blijft, is de lijst aan het eind gesorteerd."
+    "kern": "Een zin die na elke ronde waar blijft, heet een invariant. Bij selection sort: na ronde k staan de k kleinste getallen vooraan, op volgorde, dus aan het eind is de lijst gesorteerd."
   },
   {
     "component": "Vangnet",
     "slug": "tests-die-fouten-vangen",
     "titel": "Tests die fouten vangen",
-    "intro": "Een functie `is_gesorteerd(lijst)` moet `True` geven als de getallen van klein naar groot staan, en anders `False`. Hier zijn vier versies: drie bevatten een fout, één klopt. Rechts staan zes tests, elk met het antwoord dat eruit hoort te komen. Kijk bij elke versie eerst welke test de fout zou vangen, en klik dan op **Volgende** om de uitslag te zien.",
+    "intro": "`is_gesorteerd(lijst)` moet `True` geven als de getallen van klein naar groot staan, en anders `False`. Van de vier versies zijn er drie fout. Bedenk bij elke versie welke test hem vangt, en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Test",
@@ -386,14 +386,14 @@
       },
       {
         "vraag": "Versie D start met `lijst[0]`. Welke test vangt hem, en welke melding krijg je?",
-        "antwoord": "`is_gesorteerd([]) == True`. Een lege lijst heeft geen plek 0, dus je krijgt een IndexError."
+        "antwoord": "`is_gesorteerd([]) == True`. Een lege lijst heeft geen index 0, dus je krijgt een `IndexError`."
       },
       {
         "vraag": "Versie B slaagt voor alle zes tests. Is hij daarmee bewezen goed?",
-        "antwoord": "Nee. De tests geven vertrouwen, maar ze bewijzen niet dat B voor elke lijst klopt. Een slimme keuze van tests (leeg, één getal, dubbele getallen, het laatste paar) vangt wel de gebruikelijke fouten."
+        "antwoord": "Nee. De tests geven vertrouwen, maar bewijzen niet dat B voor elke lijst klopt."
       }
     ],
-    "kern": "Een goede testverzameling bevat bijzondere gevallen: een lege lijst, één getal, gelijke getallen en een fout in het laatste paar. Slaag je voor alle tests, dan heb je vertrouwen, maar nog geen bewijs."
+    "kern": "Een goede set tests bevat bijzondere gevallen: leeg, één getal, gelijke getallen en een fout in het laatste paar. Slagen ze allemaal, dan heb je vertrouwen, maar nog geen bewijs."
   },
   {
     "component": "PreEnPost",
@@ -410,7 +410,7 @@
         "uitleg": "Het stuk van de lijst waarin het gezochte getal nog kan staan loopt van plek `laag` tot plek `hoog`. `midden` is de plek in het midden daarvan. De plekken zijn genummerd vanaf 0."
       }
     ],
-    "intro": "Een algoritme belooft alleen iets als de invoer klopt. Wat vooraf waar moet zijn, heet de **preconditie**: de voorwaarde vooraf. Wat het algoritme daarna belooft, heet de **postconditie**: de garantie achteraf. Hier zoekt binair zoeken hetzelfde getal in dezelfde zeven getallen. Links staan ze op volgorde en klopt de voorwaarde, rechts staan ze door elkaar. Eerst wordt de voorwaarde gecontroleerd, dan loopt het zoeken ronde voor ronde, en aan het eind wordt de garantie gecontroleerd met een test. Ga met **Volgende** door de stappen en vergelijk de twee kanten.",
+    "intro": "Binair zoeken zoekt hetzelfde getal in dezelfde zeven getallen: links op volgorde, rechts door elkaar. Eerst wordt de **preconditie** gecontroleerd (de voorwaarde vooraf), dan volgen de rondes, en aan het eind de **postconditie** (de garantie achteraf). Ga met **Volgende** door de stappen en vergelijk de twee kanten.",
     "stappen": 6,
     "stappenMax": 7,
     "instellingen": {
@@ -430,7 +430,7 @@
     "opdrachten": [
       {
         "vraag": "Voorspel eerst wat binair zoeken rechts teruggeeft, waar de lijst niet gesorteerd is. Klik daarna naar het einde.",
-        "antwoord": "Het geeft −1 terug, terwijl 27 wel in de lijst staat, op plek 5. In ronde 1 kijkt het naar plek 3 (42), denkt dat 27 links moet staan en gooit de rechterhelft weg, juist waar 27 staat. De garantie klopt dus niet."
+        "antwoord": "−1, terwijl 27 op index 5 staat. In ronde 1 ziet het 42 op index 3 en laat het de rechterhelft vallen, juist waar 27 staat. De garantie klopt dus niet."
       },
       {
         "vraag": "Is de fout rechts de schuld van binair zoeken?",
@@ -438,17 +438,17 @@
       },
       {
         "vraag": "Zet het getal dat je zoekt op 9. Wat gebeurt er rechts, en wat zegt dat?",
-        "antwoord": "Rechts wordt 9 toch gevonden, op plek 1. Dat is geluk: het programma kijkt toevallig naar de goede plekken. Een geschonden voorwaarde geeft dus niet altijd een fout, maar je hebt er geen garantie op."
+        "antwoord": "Rechts wordt 9 toch gevonden, op index 1. Dat is geluk: een geschonden voorwaarde geeft niet altijd een fout, maar je hebt geen garantie."
       },
       {
         "vraag": "Zoek een getal dat niet in de lijst staat, bijvoorbeeld 5. Klopt de garantie aan beide kanten?",
-        "antwoord": "Ja: beide kanten geven −1 en 5 staat er niet in. Toch klopt de voorwaarde rechts nog steeds niet, en je weet dus alleen toevallig dat het goed ging."
+        "antwoord": "Ja, beide kanten geven −1. Maar rechts klopt de voorwaarde niet, dus het ging toevallig goed."
       },
       {
         "vraag": "Typ een eigen lijst die al op volgorde staat, bijvoorbeeld 2, 5, 8, 11, 14. Wat zie je rechts?",
         "antwoord": "Links en rechts zijn gelijk: de voorwaarde klopt aan beide kanten, en dan klopt ook de garantie."
       }
     ],
-    "kern": "De garantie achteraf (postconditie) geldt alleen als de voorwaarde vooraf (preconditie) klopt. Bij binair zoeken is die voorwaarde: de lijst is gesorteerd. De garantie controleer je met een test."
+    "kern": "De postconditie geldt alleen als de preconditie klopt; bij binair zoeken is dat: de lijst is gesorteerd. De postconditie controleer je met een test."
   }
 ]
