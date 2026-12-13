@@ -2,11 +2,9 @@
 
 Namen: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+Jullie adviseren een kleine organisatie: je tekent het netwerk, zoekt de dreigingen, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn voorbeelden, geen echte bedrijven.
 
-Jullie adviseren een kleine organisatie: je tekent het netwerk, zoekt de dreigingen, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn verzonnen.
-
-## Stap 1: planningsblad
+## Planningsblad
 
 | Mijlpaal | Wanneer | Afgetekend door docent |
 | --- | --- | --- |
@@ -31,9 +29,9 @@ Thuis nog nodig volgens ons: ............ minuten. Wie doet wat? ...............
 
 Niveau 0 is ontbreekt of fout. Niveau 1 is begonnen. Niveau 3 is meer dan goed: zie je docent voor het hele model. Onderdeel 7 krijgt iedere leerling apart, de andere onderdelen krijgt het tweetal samen.
 
-## Stap 2: scenario kiezen en het netwerk tekenen
+## Stap 1: kies een scenario en teken het netwerk
 
-Kies één scenario (of bedenk er een met toestemming van de docent). Teken het netwerk: wie of wat zit erin (apparaten, servers, internet, wifi), en welke verbindingen er zijn.
+Kies één scenario, of bedenk er een met toestemming van je docent. Teken het netwerk: wie of wat zit erin (apparaten, servers, internet, wifi), en welke verbindingen zijn er?
 
 **A. Muziekschool Klankbord.** Zes docenten, 180 leerlingen, drie lokalen. Er is een leerlingenadministratie (namen, contactgegevens, betalingen), een online rooster waarop leerlingen zich aanmelden, en een website. Concerten worden live gestreamd voor ouders; dan is het druk. De docenten werken soms thuis.
 
@@ -43,18 +41,18 @@ Kies één scenario (of bedenk er een met toestemming van de docent). Teken het 
 
 Praktijk Beweegwijs is het voorbeeld uit de les en is geen scenario.
 
-## Stap 3: de keuze
+## Stap 2: kies een indeling
 
-**Welke indeling kies je: client-server, peer-to-peer of cloud?** Leg uit met functies en gegevens:
+Kies client-server, peer-to-peer of cloud. Leg je keuze uit met functies en gegevens:
 
 - Waar staan de gegevens, en wie bewaart wat?
 - Wie doet wat (vraagt, antwoordt)?
 - Wat is de zwakke schakel van deze indeling?
 - Waarom niet een van de andere twee?
 
-## Stap 4: dreigingen
+## Stap 3: zoek de dreigingen
 
-Minstens vier dreigingen van jullie eigen scenario (vwo vijf, waarvan één die volgt uit de gekozen indeling). Eén rij per dreiging. De voorbeeldrij uit de les telt niet mee. Denk ook aan drukte (de volle rij van L1.4: lijkt op een aanval) en aan wat een tussenman kan doen (L4.1).
+Schrijf minstens vier dreigingen op voor jullie eigen scenario, één per rij. Vwo schrijft er vijf, waarvan één volgt uit de gekozen indeling. De voorbeeldrij uit de les telt niet mee. Denk ook aan drukte (de volle rij van L1.4 lijkt op een aanval) en aan wat een tussenman kan doen (L4.1).
 
 | # | Plek | Wat doet de aanvaller | Eigenschap | Passief of actief |
 | --- | --- | --- | --- | --- |
@@ -65,9 +63,9 @@ Minstens vier dreigingen van jullie eigen scenario (vwo vijf, waarvan één die 
 | 4 | | | | |
 | 5 (vwo) | | | | |
 
-## Stap 5: maatregelen en grenzen
+## Stap 4: kies maatregelen en hun grens
 
-Per dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, logisch of toepassing (niet de vier netwerklagen van L1.2). Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24 (L2.1). Kies minstens twee soorten: TLS of VPN (L4.2), firewall (L4.2), hash met zout, tweede stap, updates of back-up (E2.3), versleuteling (E2.2), of cloud (L3.1, alleen als de gedachte klopt).
+Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, logisch of toepassing, niet de vier netwerklagen van L1.2. Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24 (L2.1). Gebruik minstens twee soorten: TLS of VPN (L4.2), firewall (L4.2), hash met zout, tweede stap, updates of back-up (E2.3), versleuteling (E2.2), of cloud (L3.1, alleen als de gedachte klopt).
 
 | # | Maatregel | Laag | Wat dekt het | Wat niet (de grens) |
 | --- | --- | --- | --- | --- |
@@ -78,13 +76,13 @@ Per dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, lo
 | 4 | | | | |
 | 5 (vwo) | | | | |
 
-## Stap 6: restrisico
+## Stap 5: schrijf het restrisico op
 
-**Havo:** schrijf het belangrijkste restrisico op: wat blijft er over nadat alle maatregelen zijn genomen, en wat kan de organisatie daarmee?
+**Havo:** schrijf het belangrijkste restrisico op: wat blijft er over als alle maatregelen genomen zijn? Schrijf erbij wat de organisatie daarmee kan.
 
-**Vwo:** schrijf bij elke maatregel op wat er blijft, en weeg één maatregel af tegen een alternatief (veiligheid tegenover gemak of kosten). Kies en geef een reden.
+**Vwo:** schrijf bij elke maatregel op wat er overblijft. Weeg daarna één maatregel af tegen een alternatief (veiligheid tegenover gemak of kosten), en kies met een reden.
 
-## Stap 7: netwerkkennis
+## Stap 6: beschrijf de route van een bezoeker
 
 Een bezoeker typt de naam van jullie site. Beschrijf in vier of vijf zinnen hoe hij bij jullie server komt, met de woorden uit L1 en L2:
 
@@ -94,7 +92,7 @@ Een bezoeker typt de naam van jullie site. Beschrijf in vier of vijf zinnen hoe 
 - Welk protocol gebruikt de bezoeker met jullie server?
 - Bij welke netwerklaag grijpt elk van jullie maatregelen aan (verbinding, internet, transport of toepassing)?
 
-## Stap 8: controlelijst, eigen werk en uitleg
+## Stap 7: controleer en verklaar jullie werk
 
 - [ ] Elke dreiging heeft een plek, een eigenschap en passief of actief
 - [ ] Elke maatregel heeft een laag en een grens

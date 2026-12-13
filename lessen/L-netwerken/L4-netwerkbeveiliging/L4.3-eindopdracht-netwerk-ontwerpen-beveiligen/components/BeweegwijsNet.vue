@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Het netwerk van praktijk Beweegwijs (verzonnen), met vijf zwakke plekken.
+ * Het netwerk van voorbeeldpraktijk Beweegwijs, met vijf zwakke plekken.
  * Klik 0: alleen het netwerk. Klik 1 tot en met 5: bij elke klik komt er een genummerd
  * merkteken bij met rechts wat er mis kan gaan en welke eigenschap het raakt.
  * Het beeld hangt alleen aan het kliknummer. Zet `clicks: 5` op de slide.
