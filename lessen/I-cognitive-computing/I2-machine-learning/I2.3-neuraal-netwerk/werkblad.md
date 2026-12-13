@@ -2,15 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Een **neuron** rekent zo: `som = w1 · x1 + w2 · x2 + b`. Is de som **groter dan 0**, dan is de uitvoer 1. Anders is de uitvoer 0.
+> **Zo rekent een neuron.** som = w1 · x1 + w2 · x2 + b. Is de som **groter dan 0**, dan is de uitvoer 1. Anders is de uitvoer 0.
 
 ## Opdracht 1: knopstanden zoeken
 
 Kies voor w1, w2 en b een geheel getal van −3 tot en met 3. Reken per rij de som uit en kijk of de uitvoer klopt.
 
-**a.** Doel **EN**: de uitvoer is alleen 1 als x1 en x2 allebei 1 zijn.
+**a.** Zoek een stand voor **EN**: de uitvoer is alleen 1 als x1 en x2 allebei 1 zijn.
 
 w1 = ........  w2 = ........  b = ........
 
@@ -21,21 +19,30 @@ w1 = ........  w2 = ........  b = ........
 | 1 | 0 | | | 0 |
 | 1 | 1 | | | 1 |
 
-**b.** Doel **OF**: de uitvoer is 1 als minstens één van de twee 1 is. Maak zelf de tabel in je schrift.
+**b.** Zoek een stand voor **OF**: de uitvoer is 1 als minstens één van de twee 1 is.
 
 w1 = ........  w2 = ........  b = ........
 
-**c.** Doel **XOR**: de uitvoer is 1 als precies één van de twee 1 is (0, 1, 1, 0). Probeer drie standen.
+| x1 | x2 | som | uitvoer | moet zijn |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | | | 0 |
+| 0 | 1 | | | 1 |
+| 1 | 0 | | | 1 |
+| 1 | 1 | | | 1 |
 
-| w1 | w2 | b | hoeveel van de 4 rijen kloppen? |
+**c.** Zoek een stand voor **XOR**: de uitvoer is 1 als precies één van de twee 1 is. Probeer drie standen en schrijf op hoeveel rijen kloppen.
+
+| w1 | w2 | b | aantal rijen dat klopt (van de 4) |
 | --- | --- | --- | --- |
 | | | | |
 | | | | |
 | | | | |
 
-## Opdracht 2: twee neuronen (havo en vwo)
+## Opdracht 2: twee neuronen
 
 Neuron **P** heeft w1 = 2, w2 = 3 en b = −1. Neuron **Q** heeft w1 = −2, w2 = 1 en b = 0.
+
+**a.** Vul de tabel in.
 
 | x1 | x2 | som P | uitvoer P | som Q | uitvoer Q |
 | --- | --- | --- | --- | --- | --- |
@@ -44,19 +51,19 @@ Neuron **P** heeft w1 = 2, w2 = 3 en b = −1. Neuron **Q** heeft w1 = −2, w2 
 | 1 | 0 | | | | |
 | 1 | 1 | | | | |
 
-**a.** Welke logische functie (EN, OF, XOR) is neuron P?
+**b.** Welke functie rekent neuron P: EN, OF of XOR?
 
-**b.** Beschrijf in een zin wanneer neuron Q 1 geeft.
+**c.** Wanneer geeft neuron Q een 1? Schrijf het op in één zin.
 
-## Opdracht 3: een netwerk (samen)
+## Opdracht 3: een netwerk met twee lagen
 
-Dit netwerk heeft twee neuronen in de verborgen laag en één uitvoerneuron.
+Dit netwerk heeft twee neuronen in de verborgen laag, h1 en h2, en één uitvoerneuron.
 
 - h1: w1 = 1, w2 = 1, b = −1
 - h2: w1 = −1, w2 = −1, b = 1
 - uit: krijgt h1 en h2 als invoer, met w1 = 1, w2 = 1 en b = 0
 
-De rij (0, 0) doen we samen.
+**a.** Vul de tabel in. De eerste rij staat er al.
 
 | x1 | x2 | som h1 | h1 | som h2 | h2 | som uit | uit |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,29 +72,45 @@ De rij (0, 0) doen we samen.
 | 1 | 0 | | | | | | |
 | 1 | 1 | | | | | | |
 
-**a.** Wanneer geeft dit netwerk 1? Zeg het in een zin.
+**b.** Wanneer geeft dit netwerk een 1? Schrijf het op in één zin.
 
-**b.** Hoeveel knoppen (gewichten en biassen samen) heeft dit netwerk?
+**c.** Hoeveel knoppen heeft dit netwerk? Knoppen zijn de gewichten en de biassen samen.
 
 ## Opdracht 4: knoppen tellen
 
 Elk neuron heeft evenveel gewichten als invoeren, plus één bias.
 
-**a.** Een netwerk heeft 2 invoeren, 2 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen?
+**a.** Een netwerk heeft 2 invoeren, 2 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen heeft het?
 
-**b.** Nu 3 neuronen in de verborgen laag, nog steeds 2 invoeren en 1 uitvoerneuron. Hoeveel knoppen? Als elke knop 7 waarden kan hebben: hoeveel knopstanden zijn er? Schrijf het als macht.
+**b.** Nu heeft de verborgen laag 3 neuronen. Er zijn nog steeds 2 invoeren en 1 uitvoerneuron. Hoeveel knoppen heeft het netwerk?
 
-**c.** (Vwo) Een foto van 28 bij 28 pixels geeft 784 invoeren. Het netwerk heeft 16 neuronen in de verborgen laag en 10 uitvoerneuronen. Hoeveel knoppen? Alle 16 neuronen krijgen alle 784 invoeren; alle 10 uitvoerneuronen krijgen alle 16 uitvoeren van de verborgen laag.
+**c.** Elke knop van het netwerk bij **b** kan 7 waarden hebben. Hoeveel knopstanden zijn er? Schrijf het op als macht.
 
-## Opdracht 5: zelf een netwerk afstellen (vwo in de les, havo extra)
+**d.** (vwo) Een foto van 28 bij 28 pixels geeft 784 invoeren. Het netwerk heeft 16 neuronen in de verborgen laag en 10 uitvoerneuronen. Elk neuron in de verborgen laag krijgt alle 784 invoeren. Elk uitvoerneuron krijgt de 16 uitvoeren van de verborgen laag. Hoeveel knoppen heeft het netwerk?
 
-Het XOR-netwerk uit de les heeft h1 = OF (w1 = 1, w2 = 1, b = 0) en h2 = EN (w1 = 1, w2 = 1, b = −1). Het laatste neuron heeft w1 = 1, w2 = −1 en b = 0.
+## Opdracht 5: zelf een netwerk afstellen (vwo)
 
-**a.** Verander alleen de drie knoppen van het laatste neuron zo dat het netwerk de uitvoer 1, 0, 0, 1 geeft voor de invoeren (0,0), (0,1), (1,0), (1,1). Laat zien dat het klopt met een tabel.
+Het XOR-netwerk uit de les heeft twee neuronen in de verborgen laag:
 
-**b.** Er zijn meer goede standen dan je eerste. Vind er een tweede, met een andere w1.
+- h1 rekent OF: w1 = 1, w2 = 1, b = 0
+- h2 rekent EN: w1 = 1, w2 = 1, b = −1
 
-## Opdracht 6: Python (huiswerk, computer nodig)
+Het uitvoerneuron krijgt h1 en h2 als invoer, met w1 = 1, w2 = −1 en b = 0.
+
+**a.** Verander alleen de drie knoppen van het uitvoerneuron, zodat het netwerk 1, 0, 0, 1 geeft. Laat met de tabel zien dat het klopt.
+
+w1 = ........  w2 = ........  b = ........
+
+| x1 | x2 | h1 | h2 | som uit | uit | moet zijn |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 0 | | | | | 1 |
+| 0 | 1 | | | | | 0 |
+| 1 | 0 | | | | | 0 |
+| 1 | 1 | | | | | 1 |
+
+**b.** Zoek een tweede stand die ook werkt, met een andere w1.
+
+## Opdracht 6: het netwerk in Python (extra)
 
 ```python
 def neuron(x1, x2, w1, w2, b):
@@ -106,11 +129,11 @@ for x1 in [0, 1]:
         print(x1, x2, netwerk(x1, x2))
 ```
 
-**a.** (traceren) Schrijf eerst op wat het programma volgens jou print. Voer het dan uit.
+**a.** Wat print het programma? Schrijf eerst je voorspelling op en controleer die daarna.
 
-**b.** (schrijven) Verander het laatste neuron zoals in opdracht 5a en voer het opnieuw uit. Klopt de uitvoer 1, 0, 0, 1?
+**b.** Verander het uitvoerneuron zoals in opdracht 5a. Print het programma nu 1, 0, 0, 1?
 
-**c.** (schrijven) Dit programma telt hoeveel standen van w1, w2 en b (van −3 tot en met 3) een doel halen. Voer het uit voor EN, OF en XOR door de tabel te veranderen.
+**c.** Dit programma telt hoeveel standen van w1, w2 en b (van −3 tot en met 3) EN halen. Elke rij van `tabel` is `[x1, x2, gewenste uitvoer]`. Zet het onder je programma en voer het uit. Verander daarna de tabel voor OF en voor XOR.
 
 ```python
 tabel = [[0, 0, 0], [0, 1, 0], [1, 0, 0], [1, 1, 1]]   # EN
@@ -130,6 +153,8 @@ for w1 in range(-3, 4):
 print(aantal)
 ```
 
-Elke rij van `tabel` is `[x1, x2, gewenste uitvoer]`.
+| doel | EN | OF | XOR |
+| --- | --- | --- | --- |
+| aantal standen | | | |
 
-**d.** (uitleggen) Leg uit waarom de uitkomst voor XOR 0 is, ook al probeert de computer alle 343 standen.
+**d.** De computer probeert alle 343 standen. Leg uit waarom hij er voor XOR zo weinig vindt.
