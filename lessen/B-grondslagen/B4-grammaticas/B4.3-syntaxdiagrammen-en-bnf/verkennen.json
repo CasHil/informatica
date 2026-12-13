@@ -5,9 +5,18 @@
     "slug": "een-lus-in-een-syntaxdiagram",
     "titel": "Een lus in een syntaxdiagram",
     "begrippen": [
-      { "term": "Syntaxdiagram", "uitleg": "Een plaatje dat laat zien hoe de woorden van een taal eruit mogen zien. Elke weg van links naar rechts door het plaatje is een woord dat mag." },
-      { "term": "Rechthoek en ovaal", "uitleg": "Een ovaal is een terminal: dat teken schrijf je zo op. Een rechthoek is een nonterminal: die moet je nog invullen, hier met één cijfer." },
-      { "term": "Lus", "uitleg": "Een pijl die terugloopt, zodat je een stuk van de weg nog een keer mag doen." }
+      {
+        "term": "Syntaxdiagram",
+        "uitleg": "Een plaatje dat laat zien hoe de woorden van een taal eruit mogen zien. Elke weg van links naar rechts door het plaatje is een woord dat mag."
+      },
+      {
+        "term": "Rechthoek en ovaal",
+        "uitleg": "Een ovaal is een terminal: dat teken schrijf je zo op. Een rechthoek is een nonterminal: die moet je nog invullen, hier met één cijfer."
+      },
+      {
+        "term": "Lus",
+        "uitleg": "Een pijl die terugloopt, zodat je een stuk van de weg nog een keer mag doen."
+      }
     ],
     "onderschriften": [
       "Je komt links binnen. Er is één rechthoek, `cijfer`, met onder zich een lus langs het plusteken. Het woord is nog leeg. Het gele vakje is straks de plek waar je bent.",
@@ -17,12 +26,24 @@
       "Nog een keer de lus langs het plusteken: `3+4+`. Weer moet er een cijfer volgen.",
       "Weer door `cijfer`, nu met de `5`. Het woord is `3+4+5`. Je hebt twee keer de lus genomen. Nu ga je naar rechts, de uitgang uit."
     ],
-    "intro": "Een syntaxdiagram laat zien hoe de woorden van een taal eruit mogen zien. Je loopt van links naar rechts langs de pijlen, en elk vakje dat je tegenkomt voegt iets aan je woord toe. Dit diagram beschrijft sommen zoals `3+4+5`: een cijfer, en daarna zo vaak je wilt een plusteken met een nieuw cijfer. Klik op **Volgende**: je ziet in geel waar je nu bent, en onder het diagram groeit het woord.",
+    "intro": "Dit syntaxdiagram beschrijft sommen zoals `3+4+5`: een cijfer, en daarna zo vaak je wilt een plusteken met een nieuw cijfer. Je loopt van links naar rechts langs de pijlen. Klik op **Volgende**: geel is waar je nu bent, en onder het diagram groeit het woord.",
     "opdrachten": [
-      { "vraag": "Welk woord staat er na alle stappen, en hoe vaak liep je door de lus?", "antwoord": "`3+4+5`. Je liep twee keer door de lus: twee keer langs het plusteken en daarna naar een nieuw cijfer." },
-      { "vraag": "Op welk moment kies je of het woord langer wordt?", "antwoord": "Na elk cijfer. Dan mag je naar rechts en stoppen, of de lus nemen met een plusteken en nog een cijfer." },
-      { "vraag": "Kun je met dit diagram de woorden **7**, **7+8** en **7+** maken?", "antwoord": "`7` en `7+8` kunnen. `7+` kan niet: na het plusteken moet je weer door `cijfer`, dus er moet een cijfer volgen." },
-      { "vraag": "Kun je **+7** of **34** maken?", "antwoord": "Nee, allebei niet. Je begint altijd met een cijfer, en twee cijfers direct achter elkaar kan niet: na een cijfer ga je langs een plusteken of ben je klaar." }
+      {
+        "vraag": "Welk woord staat er na alle stappen? Hoe vaak liep je door de lus?",
+        "antwoord": "`3+4+5`, en je liep twee keer door de lus: steeds langs het plusteken en daarna naar een nieuw cijfer."
+      },
+      {
+        "vraag": "Op welk moment kies je of het woord langer wordt?",
+        "antwoord": "Na elk cijfer. Dan ga je naar rechts en stop je, of je neemt de lus met een plusteken en nog een cijfer."
+      },
+      {
+        "vraag": "Kun je met dit diagram de woorden **7**, **7+8** en **7+** maken?",
+        "antwoord": "`7` en `7+8` kunnen. `7+` kan niet: na het plusteken moet je weer door `cijfer`, dus er moet een cijfer volgen."
+      },
+      {
+        "vraag": "Kun je **+7** of **34** maken?",
+        "antwoord": "Nee. Je begint altijd met een cijfer, en na een cijfer komt een plusteken of ben je klaar."
+      }
     ],
     "kern": "Een lus in een syntaxdiagram betekent dat een stuk zich mag herhalen. Elke ronde door de lus maakt het woord langer."
   },
@@ -32,10 +53,22 @@
     "slug": "syntaxdiagram-van-een-geheel-getal",
     "titel": "Syntaxdiagram van een geheel getal",
     "begrippen": [
-      { "term": "Syntaxdiagram", "uitleg": "Een plaatje dat laat zien hoe de woorden van een taal eruit mogen zien. Je loopt van links naar rechts en elk vakje voegt iets aan het woord toe." },
-      { "term": "Keuze", "uitleg": "Staan er twee wegen onder elkaar, dan neem je de ene **of** de andere." },
-      { "term": "Ster en plus", "uitleg": "Een lus met een omweg erboven betekent: nul of meer keer (een ster). Een lus zonder omweg betekent: een of meer keer (een plus)." },
-      { "term": "nonzerodigit en digit", "uitleg": "`nonzerodigit` is een cijfer van 1 tot en met 9. `digit` is een cijfer van 0 tot en met 9." }
+      {
+        "term": "Syntaxdiagram",
+        "uitleg": "Een plaatje dat laat zien hoe de woorden van een taal eruit mogen zien. Je loopt van links naar rechts en elk vakje voegt iets aan het woord toe."
+      },
+      {
+        "term": "Keuze",
+        "uitleg": "Staan er twee wegen onder elkaar, dan neem je de ene **of** de andere."
+      },
+      {
+        "term": "Ster en plus",
+        "uitleg": "Een lus met een omweg erboven betekent: nul of meer keer (een ster). Een lus zonder omweg betekent: een of meer keer (een plus)."
+      },
+      {
+        "term": "nonzerodigit en digit",
+        "uitleg": "`nonzerodigit` is een cijfer van 1 tot en met 9. `digit` is een cijfer van 0 tot en met 9."
+      }
     ],
     "onderschriften": [
       "Het diagram heeft twee wegen. Boven: een `nonzerodigit` (1 tot en met 9) gevolgd door nul of meer cijfers. Onder: een of meer nullen. Het woord is nog leeg. Je gaat het getal `700` maken.",
@@ -43,14 +76,29 @@
       "Nu door `digit`, hier met een `0`. Het woord is `70`. De lus eronder laat zien dat er nog meer cijfers mogen volgen.",
       "Weer door `digit`, nog een `0`: het woord is `700`. Je hebt de lus één keer gebruikt. Daarna mag je naar rechts, de uitgang uit."
     ],
-    "intro": "Een geheel getal in Python mag niet met een nul beginnen, tenzij het alleen uit nullen bestaat: `700` en `000` mogen, `007` geeft een foutmelding. Dit syntaxdiagram legt die regel vast met twee wegen onder elkaar. Boven staat de weg voor getallen die met een cijfer van 1 tot en met 9 beginnen, onder de weg voor een getal van alleen nullen. Klik op **Volgende** om te zien hoe je het getal `700` maakt. De gele vakjes laten zien waar je bent.",
+    "intro": "Een geheel getal in Python mag alleen met een nul beginnen als het helemaal uit nullen bestaat: `700` en `000` mogen, `007` niet. Het diagram heeft daarvoor twee wegen: boven voor getallen die met 1 tot en met 9 beginnen, onder voor alleen nullen. Klik op **Volgende** om `700` te maken.",
     "opdrachten": [
-      { "vraag": "Welke weg neem je voor 700, de bovenste of de onderste?", "antwoord": "De bovenste: eerst de 7 (een cijfer van 1 tot en met 9), daarna twee keer door de lus met een 0." },
-      { "vraag": "Kun je het getal **7** maken, zonder iets achter de 7?", "antwoord": "Ja. De lus achter `digit` mag nul keer worden doorlopen: een ster betekent nul of meer keer." },
-      { "vraag": "Waarom kun je **007** niet maken?", "antwoord": "Een 0 aan het begin past alleen bij de onderste weg, en die kent alleen nullen. Dus er kan geen 7 achter komen." },
-      { "vraag": "Kun je **0** maken, en kun je **000** maken?", "antwoord": "Allebei ja, via de onderste weg: het ovaal `0` mag een of meer keer worden doorlopen." },
-      { "vraag": "Is een leeg woord, zonder tekens, een getal volgens dit diagram?", "antwoord": "Nee. Beide wegen beginnen met een vakje dat je minstens één keer moet doorlopen." }
+      {
+        "vraag": "Welke weg neem je voor 700, de bovenste of de onderste?",
+        "antwoord": "De bovenste: eerst de 7 (een cijfer van 1 tot en met 9), daarna twee keer door de lus met een 0."
+      },
+      {
+        "vraag": "Kun je het getal **7** maken, zonder iets achter de 7?",
+        "antwoord": "Ja. De lus achter `digit` mag nul keer worden doorlopen: een ster betekent nul of meer keer."
+      },
+      {
+        "vraag": "Waarom kun je **007** niet maken?",
+        "antwoord": "Een 0 aan het begin past alleen bij de onderste weg, en die kent alleen nullen. Dus er kan geen 7 achter komen."
+      },
+      {
+        "vraag": "Kun je **0** maken? En **000**?",
+        "antwoord": "Allebei ja, via de onderste weg: het ovaal `0` mag een of meer keer worden doorlopen."
+      },
+      {
+        "vraag": "Is het lege woord, zonder tekens, een getal volgens dit diagram?",
+        "antwoord": "Nee. Op beide wegen moet je minstens één ovaal of rechthoek doorlopen."
+      }
     ],
-    "kern": "Twee wegen onder elkaar betekenen 'of'. Een ster betekent nul of meer keer, een plus een of meer keer. Zo leg je een regel als 'geen nul vooraan' vast in een plaatje."
+    "kern": "Twee wegen onder elkaar betekenen \"of\". Een ster betekent nul of meer keer, een plus één of meer keer."
   }
 ]

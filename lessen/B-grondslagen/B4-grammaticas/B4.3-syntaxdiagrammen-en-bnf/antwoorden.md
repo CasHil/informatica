@@ -1,12 +1,12 @@
 # Antwoorden B4.3: Syntaxdiagrammen en BNF
 
-De woorden en de aantallen zijn nagelopen met een programma (reguliere expressies voor de minitaal en de decinteger, een eigen parser voor de haakjestaal), en `decinteger` is vergeleken met wat Python doet voor alle rijtjes cijfers tot lengte 4 (geen verschillen). Python is gecontroleerd met 3.13.
+De woorden en de aantallen zijn nagelopen met een programma (reguliere expressies voor de minitaal en de decinteger, een eigen parser voor de haakjestaal), en `decinteger` is vergeleken met wat Python doet voor alle rijtjes cijfers tot lengte 4 (geen verschillen). Python is gecontroleerd met Python 3.15.
 
 ## Opdracht 1
 
 (T1)
 
-| woord | ja of nee | waarom |
+| woord | ja of nee | wat klopt er niet? |
 | --- | --- | --- |
 | ab=42 | ja | naam ab, =, getal 42 (niet_nul 4, cijfer 2) |
 | a1=5 | nee | een naam bestaat hier alleen uit letters; 1 is geen letter |
@@ -72,11 +72,11 @@ Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakje
 
 ## Opdracht 7
 
-**a.** (T1) `x=007` geeft een SyntaxError (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`). `a1=5`, `x=0` en `ab=42` geven geen fout. De minitaal keurt `a1=5` af, Python niet: de minitaal is kleiner dan Python.
+**a.** (T1) Alleen `x=007` (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`). `a1=5`, `x=0` en `ab=42` geven geen fout. De minitaal keurt `a1=5` wel af: Python staat meer toe.
 
-**b.** (I) Verschillen: Python staat cijfers in een naam toe (`a1`), spaties (`x = 5`), meer dan één nul (`00`), en underscores in getallen (`1_000`).
+**b.** (I) Twee van: cijfers in een naam (`a1`), spaties (`x = 5`), meer dan één nul (`00`), underscores in getallen (`1_000`).
 
-**c.** (T2) In de echte regel staat ook `["_"]` bij `digit` en bij de nullen: een underscore tussen cijfers is toegestaan (zoals in 1_000). Nakijken: de exacte schrijfwijze op docs.python.org (Lexical analysis, Integer literals); ik kon de pagina bij het bouwen niet ophalen.
+**c.** (T2) De underscore `_`. In de huidige documentatie staat `decinteger: nonzerodigit (["_"] digit)*`, met de nullen apart in `zerointeger: "0"+ (["_"] "0")*`. Een underscore tussen cijfers mag dus, zoals in 1_000. In Python 3.15 nagegaan: `1_000` en `0_0` zijn geldig.
 
 ## Exit-ticket
 
