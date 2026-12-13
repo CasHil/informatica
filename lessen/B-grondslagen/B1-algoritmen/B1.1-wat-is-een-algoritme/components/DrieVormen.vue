@@ -61,7 +61,7 @@ const beelden = computed<Beeld[]>(() => {
   }]
   uit.push({
     stap: 1, rest, munt: 0, gegeven: [],
-    zeg: `Stap 1: de grootste munt, ${naam(m[0])}. In de pseudocode is dat \`i ← 0\` (plek 0 van de lijst), in de flowchart het eerste vierkant.`,
+    zeg: `Stap 1: de grootste munt, ${naam(m[0])}. In de pseudocode is dat \`i ← 0\` (index 0 van de lijst), in de flowchart de eerste rechthoek.`,
   })
   let veilig = 0
   while (rest > 0 && i < m.length && veilig++ < 60) {
