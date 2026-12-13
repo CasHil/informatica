@@ -3,39 +3,39 @@
     "component": "TweeLijsten",
     "slug": "twee-lijsten-die-bij-elkaar-horen",
     "titel": "Twee lijsten die bij elkaar horen",
-    "intro": "Soms horen gegevens bij elkaar, zoals de naam van een leerling en zijn cijfer. Je kunt ze in twee lijsten zetten, waarbij wat dezelfde index heeft bij elkaar hoort. Hier zie je de lijsten `namen` en `cijfers`. Klik op **Volgende** en kijk wat er gebeurt als je een cijfer opzoekt, en daarna als er een leerling uit de lijst gaat.",
+    "intro": "Hier staan de namen en de cijfers van een klas in twee lijsten. Wat dezelfde index heeft, hoort bij elkaar. Klik op **Volgende** en kijk wat er gebeurt als er een leerling uit `namen` gaat.",
     "begrippen": [
       {
         "term": "Index",
-        "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus het eerste element heeft index 0."
+        "uitleg": "Het nummer van een element in een lijst. Het eerste element heeft index 0."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Hoe zoek je het cijfer van Daan op met deze twee lijsten? Hoeveel stappen kost dat?",
-        "antwoord": "Twee stappen. Eerst zoek je Daan in `namen` (index 2). Dan kijk je bij index 2 in `cijfers`: 5.5."
+        "vraag": "Hoeveel stappen kost het om het cijfer van Daan op te zoeken?",
+        "antwoord": "Twee. Eerst zoek je Daan in `namen` (index 2). Dan kijk je op index 2 in `cijfers`: 5.5."
       },
       {
-        "vraag": "Noor gaat van school en wordt uit `namen` gehaald, maar niemand past `cijfers` aan. Wat is nu het cijfer van Daan, volgens het programma?",
-        "antwoord": "8.0, het cijfer van Noor. Daan heeft nu index 1 in `namen`, en bij index 1 in `cijfers` staat nog het oude cijfer van Noor."
+        "vraag": "Noor gaat uit `namen`, maar niemand past `cijfers` aan. Welk cijfer geeft het programma nu voor Daan?",
+        "antwoord": "8.0, het cijfer van Noor. Daan heeft nu index 1, en op index 1 in `cijfers` staat nog het cijfer van Noor."
       },
       {
         "vraag": "Wat is dus het gevaar van twee lijsten die bij elkaar horen?",
-        "antwoord": "Verschuift één lijst en de andere niet, dan hoort een waarde bij de verkeerde naam, en je merkt het niet: er komt geen foutmelding."
+        "antwoord": "Verschuift één lijst en de andere niet, dan hoort een waarde bij de verkeerde naam. Je merkt het niet, want er komt geen foutmelding."
       }
     ],
-    "kern": "Twee losse lijsten houden alleen bij elkaar op index. Past iemand er één aan, dan klopt niets meer. Een dictionary bewaart de naam en het cijfer samen."
+    "kern": "Twee losse lijsten horen alleen bij elkaar door de index. Verschuift er één, dan klopt niets meer."
   },
   {
     "component": "Ladekast",
     "dia": 7,
     "slug": "opzoeken-met-een-sleutel",
     "titel": "Opzoeken met een sleutel",
-    "intro": "Een dictionary bewaart gegevens als paren: een sleutel en de waarde die erbij hoort. Je kunt het zien als een kast met laatjes, waarbij op elk laatje de sleutel staat en in het laatje de waarde zit. Je zoekt een waarde op met de sleutel, zonder te weten waar het laatje staat. Klik op **Volgende** en kijk welk laatje Python opent.",
+    "intro": "Een dictionary is als een kast met laatjes: op het laatje staat de sleutel, erin zit de waarde. Je zoekt op met de sleutel. Klik op **Volgende** en kijk welk laatje Python opent.",
     "begrippen": [
       {
         "term": "Dictionary",
-        "uitleg": "Een verzameling paren van een sleutel en een waarde, tussen accolades: `{\"Sam\": 6.5}`. Je zoekt een waarde op met zijn sleutel."
+        "uitleg": "Paren van een sleutel en een waarde, tussen accolades: `{\"Sam\": 6.5}`."
       },
       {
         "term": "Sleutel en waarde",
@@ -44,70 +44,70 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Wat staat er tussen de rechte haken bij `cijfers[\"Daan\"]`, een index of een sleutel? Wat komt er op het scherm?",
-        "antwoord": "Een sleutel, geen index. Het laatje Daan wordt geopend en `5.5` komt op het scherm."
+        "vraag": "Staat er bij `cijfers[\"Daan\"]` een index of een sleutel tussen de haken?",
+        "antwoord": "Een sleutel. Python opent het laatje Daan en print `5.5`."
       },
       {
-        "vraag": "Voorspel eerst wat `print(cijfers[\"Sam\"])` laat zien. Klik daarna.",
+        "vraag": "Wat print `print(cijfers[\"Sam\"])`? Schrijf eerst je voorspelling op en klik dan.",
         "antwoord": "`6.5`: de waarde in het laatje met de sleutel Sam."
       },
       {
-        "vraag": "Moet Python weten waar het laatje van Daan staat, of hoeveel er vóór liggen?",
-        "antwoord": "Nee. Hij zoekt op sleutel, niet op plek. In één stap heb je de waarde."
+        "vraag": "Moet Python weten waar het laatje van Daan staat?",
+        "antwoord": "Nee. Python zoekt op sleutel, en heeft de waarde in één stap."
       }
     ],
-    "kern": "Een dictionary zoek je op met de sleutel: `d[sleutel]` geeft de waarde in het laatje met die sleutel."
+    "kern": "`d[sleutel]` geeft de waarde in het laatje met die sleutel."
   },
   {
     "component": "Ladekast",
     "dia": 9,
     "slug": "een-waarde-toekennen",
     "titel": "Een waarde toekennen",
-    "intro": "In een dictionary zet je een waarde bij een sleutel met `d[sleutel] = waarde`. Wat er dan gebeurt, hangt af van de sleutel: bestaat hij al, dan verandert de waarde. Bestaat hij nog niet, dan komt er een nieuw paar bij. Klik op **Volgende** en kijk wat er met de laatjes gebeurt.",
+    "intro": "Met `d[sleutel] = waarde` zet je een waarde bij een sleutel. Wat er gebeurt, hangt af van de vraag: bestaat de sleutel al? Klik op **Volgende** en kijk wat er met de laatjes gebeurt.",
     "begrippen": [
       {
         "term": "Dictionary",
-        "uitleg": "Een verzameling paren van een sleutel en een waarde, tussen accolades: `{\"Sam\": 6.5}`. Je zoekt een waarde op met zijn sleutel."
+        "uitleg": "Paren van een sleutel en een waarde, tussen accolades: `{\"Sam\": 6.5}`."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Daan krijgt een nieuw cijfer: `cijfers[\"Daan\"] = 6.0`. Hoeveel laatjes zijn er daarna, en wat zit er in dat van Daan?",
-        "antwoord": "Nog steeds vier laatjes. In het laatje van Daan zit nu 6.0: de oude waarde, 5.5, is vervangen."
+        "vraag": "`cijfers[\"Daan\"] = 6.0`. Wat zit er daarna in het laatje van Daan?",
+        "antwoord": "6.0. De oude waarde, 5.5, is weg. Er zijn nog steeds vier laatjes."
       },
       {
-        "vraag": "Dan: `cijfers[\"Tess\"] = 7.5`. Tess bestond nog niet. Wat gebeurt er?",
-        "antwoord": "Python maakt een nieuw laatje met de sleutel Tess en de waarde 7.5. Nu zijn er vijf laatjes."
+        "vraag": "Dan komt `cijfers[\"Tess\"] = 7.5`. Tess bestond nog niet. Wat gebeurt er?",
+        "antwoord": "Python maakt een nieuw laatje: Tess, met 7.5 erin. Nu zijn er vijf laatjes."
       },
       {
-        "vraag": "Wat doet dezelfde regel dus, afhankelijk van de sleutel?",
-        "antwoord": "Bestaat de sleutel al, dan verandert Python de waarde. Bestaat hij nog niet, dan voegt hij een paar toe. Een sleutel komt maar één keer voor."
+        "vraag": "Kan dezelfde sleutel twee keer in een dictionary staan?",
+        "antwoord": "Nee. Een sleutel komt maar één keer voor. Daarom verandert een toekenning aan een bestaande sleutel de waarde."
       }
     ],
-    "kern": "`d[sleutel] = waarde` verandert de waarde als de sleutel al bestaat, en voegt een nieuw paar toe als hij nog niet bestaat."
+    "kern": "Bestaat de sleutel al, dan verandert de waarde. Bestaat hij nog niet, dan komt er een paar bij."
   },
   {
     "component": "Ladekast",
     "dia": 11,
     "slug": "een-sleutel-die-niet-bestaat",
     "titel": "Een sleutel die niet bestaat",
-    "intro": "Vraag je in een dictionary naar een sleutel die er niet is, dan weet Python niet wat hij moet teruggeven. Je krijgt dan een foutmelding. Je kunt eerst vragen of de sleutel er is met `in`. Klik op **Volgende** en kijk wat er gebeurt als je het laatje van Finn zoekt, die niet in de dictionary staat.",
+    "intro": "Finn staat niet in de dictionary. Klik op **Volgende** en kijk wat Python doet als je het laatje van Finn zoekt, en hoe `in` dat voorkomt.",
     "begrippen": [
       {
         "term": "Dictionary",
-        "uitleg": "Een verzameling paren van een sleutel en een waarde, tussen accolades: `{\"Sam\": 6.5}`. Je zoekt een waarde op met zijn sleutel."
+        "uitleg": "Paren van een sleutel en een waarde, tussen accolades: `{\"Sam\": 6.5}`."
       }
     ],
     "opdrachten": [
       {
-        "vraag": "Wat doet `print(cijfers[\"Finn\"])` als Finn er niet in staat?",
+        "vraag": "Wat doet `print(cijfers[\"Finn\"])`?",
         "antwoord": "Python stopt met een `KeyError`. Key betekent sleutel: deze sleutel bestaat niet."
       },
       {
-        "vraag": "Hoe kun je dat voorkomen, en wat is de uitkomst van de vraag `\"Finn\" in cijfers` hier?",
-        "antwoord": "Vraag het eerst met `if \"Finn\" in cijfers:`. Het antwoord is hier `False`, dus draait het blok onder `else` en komt `Finn staat er niet in` op het scherm. Geen fout."
+        "vraag": "Wat is het antwoord op de vraag `\"Finn\" in cijfers`?",
+        "antwoord": "`False`. Dus draait het blok onder `else`, en komt `Finn staat er niet in` op het scherm, zonder fout."
       }
     ],
-    "kern": "Zoek je een sleutel die er niet is, dan krijg je een `KeyError`. Controleer eerst met `sleutel in dictionary`."
+    "kern": "Een sleutel die er niet is, geeft een `KeyError`. Vraag het daarom eerst met `in`."
   }
 ]
