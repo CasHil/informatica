@@ -42,7 +42,7 @@ Tweede vraag mondeling, uit D1.8, aan een leerling die ik met een naamstokje kie
 De kamer is 20 graden.
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Een kopje thee, elke 5 minuten gemeten met een thermometer. De getallen zijn verzonnen maar realistisch.
+ONTDEKKEN (0:03 tot 0:06). Een kopje thee, elke 5 minuten gemeten met een thermometer.
 Iedereen schrijft een getal op het wisbordje voor 30 minuten en zegt in tweetallen hoe hij eraan komt. Ik tel niet wie gelijk heeft.
 Waarschijnlijke antwoorden: 50 (elke stap 5 graden) of 51 of 52 (de daling wordt kleiner). Ik vraag: "Waarom niet gewoon steeds 5 eraf?" De dalingen zijn 6, 5, 5, 5, 4: niet gelijk.
 Ik zeg nog niets over modellen of regels. Het antwoord op 30 minuten bewaar ik voor slide 12.
@@ -275,7 +275,7 @@ Ik doe: stap 1. "70 naar 60: daling 10. Verschil met de kamer vóór de stap: 70
 Wij doen: stap 2 in tweetallen. 60 naar 52: daling 8, verschil 40, dat is 0,20. Bij klik 2.
 Jij doet: stap 3 alleen. 52 naar 46: daling 6, verschil 32. Iedereen zet het getal op het wisbordje en houdt het tegelijk omhoog (6 : 32 = 0,1875, afgerond 0,19). Bij klik 3. Alles tussen 0,18 en 0,20 is goed.
 Conclusie: de factor is ongeveer 0,2.
-Veelgemaakte fouten: 0,13 of 0,12 (de leerling gebruikt het verschil na de stap: 46 min 20 is 26, dus 0,23; of 52 in plaats van 32), 6 (niet gedeeld). Ik vraag: "Welk verschil: vóór of na de stap?" Vóór.
+Veelgemaakte fouten: 0,23 (de leerling gebruikt het verschil na de stap: 46 min 20 is 26), 0,12 (gedeeld door 52, de temperatuur zelf) en 6 (niet gedeeld). Ik vraag: "Welk verschil: vóór of na de stap?" Vóór.
 Heeft minder dan 80% het goed, dan doe ik stap 3 klassikaal met de tabelkolommen van slide 4.
 -->
 
@@ -283,14 +283,14 @@ Heeft minder dan 80% het goed, dan doe ik stap 3 klassikaal met de tabelkolommen
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2a tot 2c, 3a tot 3c
-- Vwo: 2a tot 2d
-- De eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: opdracht 2a tot 2d en 3a tot 3c
+- Vwo: opdracht 2
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 5.
+Maak eerst opdracht 1 af. Klaar? Opdracht 6. Thuis: havo 3d en 5, vwo 3, 4 en 5.
 
 </div>
 
@@ -298,8 +298,8 @@ Maak eerst opdracht 1 af. Klaar? Dan opdracht 6. Thuis maak je opdracht 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 voor ongeveer 80% goed ging; anders maak ik eerst opdracht 1 af en doe ik 2a klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo 3 en 4.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 6).
+Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". Alles in de les kan op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, net als opdracht 3d, en voor vwo opdracht 3 en 4.
 Wie klaar is, doet opdracht 6.
 -->
 
