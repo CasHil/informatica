@@ -14,7 +14,6 @@ Dubbele gegevens voorkomen
 <!--
 Les H1.4. Vorige les: H1.3 (van model naar tabellen). Volgende les: H1.5 (een database bouwen met SQL).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.4 (één per leerling, met de uitleenlijst erop) en exit-tickets. Alles gaat op papier, dus er zijn vandaag geen computers nodig.
-Alle namen, titels en gegevens zijn verzonnen.
 -->
 
 ---
@@ -76,7 +75,7 @@ const stappen = [
 <!--
 ONTDEKKEN (0:08 tot 0:10). Eerst laat ik de tweetallen horen wat ze hadden (30 seconden), daarna volgt per klik het antwoord.
 Klik 1: a. Zes plekken (rijen 1, 2, 5, 8, 9 en 10). Ik vraag: "Wat gebeurt er als je er één vergeet?" Een leerling zegt: de lijst zegt twee dingen tegelijk.
-Klik 2: b. Het nieuwe boek past niet zonder verzonnen gegevens.
+Klik 2: b. Het nieuwe boek past er alleen in als je een lid en een datum verzint.
 Klik 3: c. Wissen haalt meer weg dan je bedoelt.
 Ik zeg nog niet "anomalie" of "redundantie". Ik vraag: "Alle drie komen door hetzelfde. Waardoor?" Het antwoord: verschillende dingen (lid, klas, boek) staan in één lijst, en gegevens staan dubbel.
 -->
@@ -100,9 +99,9 @@ const stappen = [
 <SplitsSpoor :tabel="lijst" :stappen="stappen" />
 
 <!--
-ONTDEKKEN (0:10 tot 0:12). De klas voorspelt eerst en kijkt daarna. Klik 0: "Knip de lijst in tabellen waarin niets dubbel staat. Welke kolommen blijven bij elkaar?" De klas tekent streepjes op het werkblad (opdracht 1d), in tweetallen, één minuut.
+ONTDEKKEN (0:10 tot 0:12). De klas voorspelt eerst en kijkt daarna. Klik 0: "Knip de lijst in tabellen waarin niets dubbel staat. Welke kolommen blijven bij elkaar?" De tweetallen zetten op het werkblad dezelfde letter onder kolommen die bij elkaar horen (opdracht 1d), één minuut.
 De klas let op welke kolommen bij hetzelfde ding horen en op wat in elke tabel maar één keer staat.
-Klik 1: vier groepen: nr en datum (de uitlening zelf), lid, klas en mentor, boek en schrijver. "Klopt dit met jullie streepjes? Waar verschilt het?"
+Klik 1: vier groepen: nr en datum (de uitlening zelf), lid, klas en mentor, boek en schrijver. "Klopt dit met jullie letters? Waar verschilt het?"
 Klik 2: de lijst is geknipt in vier tabellen. Elk lid, elke klas en elk boek staat één keer. Een leerling legt uit waarom klas en mentor samen een eigen tabel krijgen. Ik vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Een leerling zegt: dat staat er niet meer. Dus...
 Klik 3: een nummer wijst naar de rij. Dat kennen ze uit C5.1 (verwijzing en primaire sleutel) en H1.2 (een naam kan dubbel zijn, dus de sleutel is een nummer). Dit zijn de tabellen die H1.5 bouwt.
 De volgende slide geeft het kernidee een naam.
@@ -154,7 +153,7 @@ Hetzelfde feit staat op meer dan één plek. Dat geeft drie fouten:
 
 <!--
 UITLEG stap 1 (0:13 tot 0:14). Eén nieuw woord: redundantie. De drie fouten kennen ze al van opdracht 1 a, b en c: ik wijs terug naar de letters.
-Ik zeg erbij: "In het boek heet zo'n fout een anomalie. Die term staat op het werkblad, maar ik vraag er niet naar."
+Ik zeg erbij: "In het boek heet zo'n fout een anomalie. Daar vraag ik niet naar."
 Gegevens die bewust dubbel staan, komen hier niet aan bod (werkblad opdracht 7).
 -->
 
@@ -316,7 +315,7 @@ const stappen = [
 BEGELEIDE INOEFENING, wij doen (0:28 tot 0:31). Werkblad opdracht 2. De klas zegt de test en ik klik.
 Klik 0: "Waar gaat een rij over?" (Een inschrijving.) De klas test sporter, sport en trainer hardop. Ik laat een leerling bij "trainer" zeggen dat het gek klinkt.
 Klik 1: de trainer hoort bij de sport. Bos staat twee keer bij voetbal, Smid twee keer bij judo.
-Klik 2: twee tabellen. Ik vraag: "Staat Sam nu nog dubbel?" Ja, in inschrijvingen, twee keer. Dat mag: Sam is hier alleen een naam en heeft geen eigen gegevens. Een vwo-leerling kan zeggen dat een lid eigenlijk een eigen tabel verdient (werkblad opdracht 6).
+Klik 2: twee tabellen. Ik vraag: "Staat Sam nu nog dubbel?" Ja, in inschrijvingen, twee keer. Dat mag: Sam is hier alleen een naam en heeft geen eigen gegevens. Een vwo-leerling kan zeggen dat een sporter met eigen gegevens een eigen tabel verdient (werkblad opdracht 6c).
 Ter controle lopen we inschrijving 5 samen na: welke inschrijving hoort bij welke trainer?
 -->
 
@@ -335,7 +334,7 @@ CONTROLE 4 (0:31 tot 0:34). Doel 3. Eerst denkt iedereen één minuut alleen na 
 Goed: C. Het adres hoort bij de bezoeker, de datum bij het concert, en het kaartje wijst naar beide.
 A: het adres staat nog bij het kaartje: dubbel bij een bezoeker met meer kaartjes. B: de datum en het concert hangen aan de bezoeker.
 D: elke kolom heeft een plek, maar het kaartje wijst nergens meer naar, dus een kaart weet niet meer van wie hij is. Ik wijs op de controle: kan ik kaart 3 nog helemaal teruglezen?
-Heeft minder dan 80% het goed, dan doe ik opdracht 3 op het werkblad eerst met de klas en kort ik het zelfstandig werken in.
+Heeft minder dan 80% het goed, dan doe ik opdracht 3a en 3b eerst met de klas en kort ik het zelfstandig werken in.
 -->
 
 ---
@@ -343,13 +342,13 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3 op het werkblad eerst met d
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: 3 en 4
-- Vwo: 3, 6a en 6b
+- Vwo: 3 en 6a tot en met 6c
 - Eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 3a en 3b. Klaar? Opdracht 5. Ik kijk mee.
+Lastig? Begin met 3a tot en met 3c. Klaar? Opdracht 5. Ik kijk mee.
 
 </div>
 
@@ -357,11 +356,11 @@ Lastig? Begin met 3a en 3b. Klaar? Opdracht 5. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 3 met de klas.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat niet af is en opdracht 5 en 7 doe je thuis) en klaar (opdracht 5).
-Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan opdracht 3a en 3b.
-Tijd: havo opdracht 3 in 7 minuten en opdracht 4 in 4. Vwo opdracht 3 in 5 en opdracht 6 in 6. Ze werken op papier, zonder computer.
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de buur, dan ik) en klaar (opdracht 5). Wat niet af is, is huiswerk.
+Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan opdracht 3a tot en met 3c.
+Tijd: havo opdracht 3 in 7 minuten en opdracht 4 in 4. Vwo opdracht 3 in 5 en opdracht 6a tot en met 6c in 6. Ze werken op papier, zonder computer.
 Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter hadden en vraag "Hoe controleer je dat je niets kwijt bent?" of "Wat is je volgende stap?".
-Wat niet af is, en opdracht 5 en 7, is huiswerk.
+Huiswerk: havo opdracht 5 en 7, vwo opdracht 4, 6d, 6e en 7.
 -->
 
 ---

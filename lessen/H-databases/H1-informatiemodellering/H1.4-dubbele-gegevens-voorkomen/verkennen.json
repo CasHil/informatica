@@ -5,23 +5,41 @@
     "slug": "dubbele-gegevens",
     "titel": "Dubbele gegevens in een lijst",
     "begrippen": [
-      { "term": "Rij", "uitleg": "Eén regel in een tabel. Hier is één rij één keer dat iemand een boek leent." },
-      { "term": "Mentor", "uitleg": "De docent die een klas begeleidt. Elke klas heeft één mentor." }
+      {
+        "term": "Rij",
+        "uitleg": "Eén regel in een tabel. Hier is één rij één keer dat iemand een boek leent."
+      },
+      {
+        "term": "Mentor",
+        "uitleg": "De docent die een klas begeleidt. Elke klas heeft één mentor."
+      }
     ],
-    "intro": "Als je alles in één lange lijst zet, komen dezelfde gegevens steeds terug. Dat geeft problemen zodra er iets verandert. Je ziet de uitleenlijst van een schoolbieb: elke rij is één keer dat een lid een boek leent. Klik op **Volgende** en bekijk drie situaties. De gele plekken laten zien waar het misgaat.",
+    "intro": "Je ziet de uitleenlijst van een schoolbieb: elke rij is één uitlening. Klik op **Volgende** en bekijk drie situaties waarin het misgaat.",
     "onderschriften": [
       "De uitleenlijst van de schoolbieb. Let op wat steeds opnieuw terugkomt: de klas en de mentor van een lid, en de schrijver van een boek.",
       "Mevrouw Bakker wordt de nieuwe mentor van 4H. Zes rijen hebben klas 4H, dus je past de mentor op zes plekken aan. Vergeet je er één, dan heeft 4H in de lijst twee mentoren.",
-      "De bieb koopt Het Vierde Raam van Anna Smid, maar niemand heeft het geleend. In de lijst past het boek alleen met een verzonnen lid en datum, of met lege cellen.",
+      "De bieb koopt Het Vierde Raam van Anna Smid, maar niemand heeft het geleend. Het boek past alleen in de lijst als je een lid en een datum verzint, of cellen leeg laat.",
       "Rij 4 wordt gewist. De Stille Stad komt alleen in die rij voor, dus met de rij verdwijnen ook het boek en de schrijver Tim Ouwens uit de lijst."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst: mevrouw Bakker wordt de nieuwe mentor van 4H. Op hoeveel plekken moet je dat aanpassen? Klik daarna door.", "antwoord": "Op zes plekken, voor de zes rijen van klas 4H. Vergeet je er één, dan spreekt de lijst zichzelf tegen: twee mentoren voor één klas." },
-      { "vraag": "De bieb koopt een nieuw boek dat nog niemand geleend heeft. Welke regel schrijf je op?", "antwoord": "Je moet een lid en een datum verzinnen, of je laat cellen leeg. Een boek kan niet in de lijst staan zonder dat iemand het leent." },
-      { "vraag": "Rij 4 wordt gewist omdat het boek is teruggebracht. Wat ben je daarna kwijt?", "antwoord": "Het boek De Stille Stad en de schrijver Tim Ouwens. Dat boek stond nergens anders in de lijst." },
-      { "vraag": "Alle drie de problemen komen door hetzelfde. Waardoor?", "antwoord": "Verschillende dingen (lid, klas, boek) staan door elkaar in één lijst, en dezelfde gegevens staan er meerdere keren in." }
+      {
+        "vraag": "Mevrouw Bakker wordt de nieuwe mentor van 4H. Op hoeveel plekken pas je dat aan? Voorspel eerst en klik dan door.",
+        "antwoord": "Op zes plekken: de zes rijen van klas 4H. Vergeet je er één, dan heeft 4H twee mentoren."
+      },
+      {
+        "vraag": "De bieb koopt een boek dat nog niemand geleend heeft. Wat moet je verzinnen om het in de lijst te zetten?",
+        "antwoord": "Een lid en een datum, of je laat cellen leeg. Een boek kan alleen in de lijst staan als iemand het leent."
+      },
+      {
+        "vraag": "Rij 4 wordt gewist. Wat ben je daarna kwijt?",
+        "antwoord": "Het boek De Stille Stad en de schrijver Tim Ouwens. Dat boek stond nergens anders in de lijst."
+      },
+      {
+        "vraag": "Alle drie de problemen hebben dezelfde oorzaak. Welke?",
+        "antwoord": "Verschillende dingen (lid, klas, boek) staan door elkaar in één lijst, en dezelfde gegevens staan er meer keren in."
+      }
     ],
-    "kern": "Staan verschillende dingen en dubbele gegevens in één lijst, dan moet je een wijziging op meerdere plekken doen, en een nieuw ding of een gewiste rij geeft rommel."
+    "kern": "Staat hetzelfde gegeven op meer plekken, dan moet je elke wijziging op al die plekken doen. Een nieuw ding toevoegen of een rij wissen gaat dan ook mis."
   },
   {
     "component": "SplitsSpoor",
@@ -29,23 +47,41 @@
     "slug": "een-lijst-knippen",
     "titel": "Een lijst knippen in tabellen",
     "begrippen": [
-      { "term": "Sleutel", "uitleg": "Een kolom met een nummer dat voor elke rij anders is, zodat je elke rij precies één keer terugvindt." },
-      { "term": "Verwijzing", "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Zo hoeft een gegeven maar op één plek te staan." }
+      {
+        "term": "Sleutel",
+        "uitleg": "Een kolom met een nummer dat voor elke rij anders is, zodat je elke rij precies één keer terugvindt."
+      },
+      {
+        "term": "Verwijzing",
+        "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Zo hoeft een gegeven maar op één plek te staan."
+      }
     ],
-    "intro": "Een lange lijst met dubbele gegevens knip je in kleine tabellen. In elke tabel staat één soort ding, en elk gegeven staat er één keer. Je ziet de uitleenlijst van een schoolbieb, waarin elke rij één uitlening is. Klik op **Volgende**: eerst zie je welke kolommen bij elkaar horen, dan de losse tabellen, en dan hoe de tabellen naar elkaar wijzen.",
+    "intro": "Je ziet weer de uitleenlijst van de schoolbieb. Klik op **Volgende**: eerst zie je welke kolommen bij elkaar horen, dan de losse tabellen, en dan hoe de tabellen naar elkaar verwijzen.",
     "onderschriften": [
       "De uitleenlijst van de schoolbieb. Welke kolommen gaan over hetzelfde ding?",
       "De kolommen zijn gekleurd per ding. Nr en datum gaan over de uitlening zelf, lid gaat over het lid, klas en mentor horen bij de klas, en boek en schrijver horen bij het boek.",
       "De lijst is in vier tabellen geknipt: uitleningen, leden, klassen en boeken. Elk lid, elke klas en elk boek staat nu één keer. Mentor Jansen staat maar één keer in klassen, in plaats van zes keer.",
-      "Nu staan er nummers in plaats van namen. In uitleningen wijzen lid_id en boek_id naar een rij in leden en boeken. De gekleurde pijl in een kolomkop laat zien naar welke tabel het nummer wijst. De onderstreepte kolom is de sleutel van de tabel."
+      "Nu staan er nummers in plaats van namen. In uitleningen verwijzen lid_id en boek_id naar een rij in leden en boeken; de gekleurde streep onder een kolomkop wijst naar die tabel. De onderstreepte kolom is de sleutel."
     ],
     "opdrachten": [
-      { "vraag": "Voorspel eerst welke kolommen bij elkaar horen. Klik naar de stap met kleuren: klopt het?", "antwoord": "Vier groepen: nr en datum (de uitlening zelf), lid, klas met mentor, en boek met schrijver." },
-      { "vraag": "Klik naar de tabellen. Waarom krijgen klas en mentor samen een eigen tabel?", "antwoord": "De mentor hoort bij de klas, niet bij het lid. Zo staat elke mentor één keer in de tabel klassen." },
-      { "vraag": "Hoe vaak staat Sam in de tabel leden, en hoe vaak in de tabel uitleningen?", "antwoord": "Eén keer in leden, met zijn klas. In uitleningen staat hij drie keer, omdat hij drie boeken leende. Zijn klas staat dus maar één keer." },
-      { "vraag": "Klik naar de laatste stap. Hoe weet je nu welk lid bij een uitlening hoort?", "antwoord": "Met een nummer: lid_id in uitleningen wijst naar de rij met dat nummer in leden. De kleur en de pijl in de kolomkop laten zien naar welke tabel." }
+      {
+        "vraag": "Welke kolommen horen bij elkaar? Voorspel eerst en klik dan naar de stap met kleuren.",
+        "antwoord": "Vier groepen: nr en datum (de uitlening zelf), lid, klas met mentor, en boek met schrijver."
+      },
+      {
+        "vraag": "Klik naar de tabellen. Waarom krijgen klas en mentor samen een eigen tabel?",
+        "antwoord": "De mentor hoort bij de klas, niet bij het lid. Zo staat elke mentor één keer in de tabel klassen."
+      },
+      {
+        "vraag": "Hoe vaak staat Sam in de tabel leden, en hoe vaak in de tabel uitleningen?",
+        "antwoord": "Eén keer in leden, met zijn klas. In uitleningen staat hij drie keer, omdat hij drie boeken leende. Zijn klas staat dus maar één keer."
+      },
+      {
+        "vraag": "Klik naar de laatste stap. Hoe weet je nu welk lid bij een uitlening hoort?",
+        "antwoord": "Met een nummer: lid_id in uitleningen verwijst naar de rij met dat nummer in leden."
+      }
     ],
-    "kern": "Je knipt een lijst zo dat elke tabel over één soort ding gaat. Tabellen wijzen met een nummer naar elkaar, zodat elk gegeven maar één keer staat."
+    "kern": "Knip een lijst zo dat elke tabel over één soort ding gaat. Tabellen verwijzen met een nummer naar elkaar, zodat elk gegeven maar één keer staat."
   },
   {
     "component": "SplitsSpoor",
@@ -53,15 +89,30 @@
     "slug": "tabel-splitsen-met-de-test",
     "titel": "Tabel splitsen met de test",
     "begrippen": [
-      { "term": "Kolom", "uitleg": "Eén soort gegeven in een tabel, zoals het adres. In de bovenste regel staan de namen van de kolommen." }
+      {
+        "term": "Kolom",
+        "uitleg": "Eén soort gegeven in een tabel, zoals het adres. In de bovenste regel staan de namen van de kolommen."
+      }
     ],
-    "intro": "Hoe weet je welke gegevens in welke tabel horen? Je maakt een tabel over één soort ding en test per kolom of de kolom echt over dat ding gaat. Je ziet de bestellingen van een pizzeria: elke rij is één bestelling. Klik op **Volgende** en volg de test: bij elke kolom vraag je of het de ... van de bestelling is.",
+    "intro": "Je ziet de bestellingen van een pizzeria: elke rij is één bestelling. Klik op **Volgende** en doe bij elke kolom de test: is dit de ... van de bestelling?",
     "opdrachten": [
-      { "vraag": "Voorspel eerst: is het adres het adres van de bestelling? Klik naar de stap met het adres.", "antwoord": "Nee: het is het adres van de klant. Noor staat er drie keer met hetzelfde adres." },
-      { "vraag": "En de prijs? Welke gegevens staan er dubbel?", "antwoord": "De prijs is van de pizza, niet van de bestelling. Margherita staat drie keer met prijs 9." },
-      { "vraag": "Welke drie tabellen krijg je? Klik naar het eind van de test.", "antwoord": "Bestellingen (met klant en pizza), klanten (met adres) en pizza's (met prijs). Elk ding staat in een eigen tabel." },
-      { "vraag": "Kun je bestelling 3 na de controle nog volledig teruglezen?", "antwoord": "Ja: Noor, pizza Salami, het adres Kerkstraat 4 uit klanten en de prijs 11 uit pizza's. Niets is verloren en niets staat dubbel." }
+      {
+        "vraag": "Is het adres het adres van de bestelling? Voorspel eerst en klik dan naar de stap met het adres.",
+        "antwoord": "Nee: het is het adres van de klant. Noor staat er drie keer met hetzelfde adres."
+      },
+      {
+        "vraag": "Bij welk ding hoort de prijs?",
+        "antwoord": "De prijs is van de pizza, niet van de bestelling. Margherita staat drie keer met prijs 9."
+      },
+      {
+        "vraag": "Klik naar het eind van de test. Welke drie tabellen krijg je?",
+        "antwoord": "Bestellingen (met klant en pizza), klanten (met adres) en pizza's (met prijs). Elk ding staat in een eigen tabel."
+      },
+      {
+        "vraag": "Kun je bestelling 3 nog helemaal teruglezen?",
+        "antwoord": "Ja: Noor, pizza Salami, het adres Kerkstraat 4 uit klanten en de prijs 11 uit pizza's. Niets is verloren en niets staat dubbel."
+      }
     ],
-    "kern": "Test elke kolom met: is dit de ... van de rij? Hoort een gegeven bij iets anders, dan hoort het in een eigen tabel."
+    "kern": "Test elke kolom met: is dit de ... van de rij? Hoort een gegeven bij iets anders, dan krijgt dat ding een eigen tabel."
   }
 ]

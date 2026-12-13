@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-Alle namen, titels en gegevens zijn verzonnen. Alles op dit werkblad doe je op papier, met potlood. In deze lijsten komt elke naam maar één keer voor als het om dezelfde persoon of hetzelfde ding gaat. In het echt kies je een nummer als sleutel, zoals in H1.2.
+In deze lijsten komt elke naam maar één keer voor. In het echt kies je een nummer als sleutel, zoals in H1.2.
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: wat gaat er mis in de uitleenlijst?
 
-## Opdracht 1: de uitleenlijst van de bieb
-
-De schoolbieb houdt alle uitleningen bij in één lijst. In elke rij staat één uitlening.
+De schoolbieb houdt alle uitleningen bij in één lijst. Elke rij is één uitlening.
 
 | nr | lid | klas | mentor | boek | schrijver | datum |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23,27 +21,29 @@ De schoolbieb houdt alle uitleningen bij in één lijst. In elke rij staat één
 | 9 | Daan | 4H | Jansen | Nachtvlucht | Joris Kok | 2026-10-19 |
 | 10 | Sam | 4H | Jansen | De Laatste Trein | Pim Aarts | 2026-11-02 |
 
-**a.** Mevrouw Bakker wordt de nieuwe mentor van 4H. In welke rijen pas je de mentor aan? Schrijf de nummers op: ........................
-
-**b.** De bieb koopt het boek *Het Vierde Raam* van Anna Smid. Niemand heeft het geleend. Kun je het in deze lijst zetten zonder iets te verzinnen? Wat moet je verzinnen?
+**a.** Mevrouw Bakker wordt de nieuwe mentor van 4H. In welke rijen pas je de mentor aan?
 
 .........................................................................................................
 
-**c.** Rij 4 wordt gewist, want het boek is teruggebracht en de lijst wordt opgeruimd. Welke gegevens ben je daarmee voorgoed kwijt?
+**b.** De bieb koopt *Het Vierde Raam* van Anna Smid. Niemand heeft het nog geleend. Wat moet je verzinnen om het boek in de lijst te zetten?
 
 .........................................................................................................
 
-**d.** Knip de lijst in tabellen waarin niets dubbel staat. Welke kolommen blijven bij elkaar? Zet streepjes onder de kolomkoppen met dezelfde kleur of letter bij elkaar (A, B, C, D).
+**c.** Rij 4 wordt gewist. Welke gegevens ben je daarmee kwijt?
+
+.........................................................................................................
+
+**d.** Welke kolommen horen bij hetzelfde ding? Zet onder die kolommen dezelfde letter: A, B, C of D.
 
 | nr | lid | klas | mentor | boek | schrijver | datum |
 | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | |
 
-*Woorden voor later: de drie fouten uit a, b en c heten in het boek wijzigingsanomalie, invoeganomalie en verwijderanomalie. Je hoeft die woorden niet te kennen.*
+> **De test "de ... van de ...".** Bedenk waar één rij over gaat. Zeg dan bij elke kolom: "de kolom van de rij", bijvoorbeeld "de trainer van de inschrijving". Klinkt dat gek, dan hoort de kolom bij een ander ding en krijgt dat ding een eigen tabel.
 
-## Opdracht 2: de sportclub (wij doen)
+## Opdracht 2: splits de lijst van de sportclub
 
-De sportclub schrijft in één lijst op wie zich voor welke sport heeft ingeschreven. In elke rij staat één inschrijving.
+De sportclub schrijft op wie zich voor welke sport heeft ingeschreven. Elke rij is één inschrijving.
 
 | nr | sporter | sport | trainer |
 | --- | --- | --- | --- |
@@ -53,27 +53,33 @@ De sportclub schrijft in één lijst op wie zich voor welke sport heeft ingeschr
 | 4 | Yara | hockey | Vos |
 | 5 | Sam | judo | Smid |
 
-**a.** Waar gaat één rij over? .........................
+**a.** Doe de test "de ... van de inschrijving" bij elke kolom. Welke kolom klinkt gek?
 
-**b.** Doe de test "de ... van de inschrijving" voor elke kolom. Welke kolom klinkt gek? ......................... Bij welk ding hoort die kolom? .........................
+.........................................................................................................
 
-**c.** Schrijf de tabellen op, met de kolommen van elke tabel. Onderstreep de kolom die voor elke rij anders is.
+**b.** Bij welk ding hoort die kolom?
+
+.........................................................................................................
+
+**c.** Schrijf de tabellen op, met hun kolommen. Onderstreep in elke tabel de sleutel: de kolom die voor elke rij anders is.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**d.** Controle: lees inschrijving 5 terug. Welke sporter, welke sport, welke trainer? .........................
+**d.** Lees inschrijving 5 terug uit jouw tabellen. Welke sporter, welke sport en welke trainer?
 
-**e.** Jij doet (concertkaartjes). Een ticketsite bewaart per kaartje: kaart, bezoeker, adres, concert, datum. Welke tabellen horen erbij?
+.........................................................................................................
+
+**e.** Een ticketsite bewaart per kaartje: kaart, bezoeker, adres, concert en datum. Schrijf de tabellen op, met hun kolommen.
 
 .........................................................................................................
 
 .........................................................................................................
 
-## Opdracht 3: de dierenartsenpraktijk
+## Opdracht 3: splits de lijst van de dierenarts
 
-De praktijk schrijft elk bezoek op in één lijst. Een bezoek is één dier op één dag. Elk dier en elke eigenaar heeft een eigen naam.
+De dierenarts schrijft elk bezoek op in één lijst. Een bezoek is één dier op één dag.
 
 | bezoek | dier | soort | eigenaar | woonplaats | datum |
 | --- | --- | --- | --- | --- | --- |
@@ -86,29 +92,35 @@ De praktijk schrijft elk bezoek op in één lijst. Een bezoek is één dier op �
 | 7 | Luna | kat | Daan | Bunnik | 2026-10-20 |
 | 8 | Bobbel | hond | Sam | Zeist | 2026-11-05 |
 
-**a.** Waar gaat één rij over? Doe de test "de ... van het bezoek" voor de kolommen dier, soort, eigenaar, woonplaats en datum. Bij welke kolommen klinkt het goed?
+**a.** Doe de test "de ... van het bezoek" bij dier, soort, eigenaar, woonplaats en datum. Bij welke kolommen klinkt het goed?
 
 .........................................................................................................
 
-**b.** Bij welk ding hoort `soort`? En `woonplaats`? Let op: bij `woonplaats` kun je twee keer de test doen. Wat is de woonplaats van het dier, en wat is de woonplaats van de eigenaar? Welke klinkt beter?
+**b.** Bij welk ding hoort `soort`?
 
 .........................................................................................................
 
-**c.** Schrijf alle tabellen op, met hun kolommen. Onderstreep bij elke tabel de kolom die voor elke rij anders is.
+**c.** Hoort `woonplaats` bij het dier of bij de eigenaar? Leg uit waarom.
+
+.........................................................................................................
+
+**d.** Schrijf de tabellen op, met hun kolommen. Onderstreep in elke tabel de sleutel.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**d.** Sam verhuist naar Bunnik. In hoeveel rijen van de lijst boven pas je de woonplaats aan? ........ En in jouw tabellen? ........
+**e.** Sam verhuist naar Bunnik. In hoeveel rijen van de lijst pas je de woonplaats aan? En in jouw tabellen?
 
-**e.** Controle: lees bezoek 5 terug uit jouw tabellen. Welk dier, welke soort, welke eigenaar, welke woonplaats, welke datum?
+In de lijst: ........  In mijn tabellen: ........
+
+**f.** Lees bezoek 5 terug uit jouw tabellen. Welk dier, welke soort, welke eigenaar, welke woonplaats en welke datum?
 
 .........................................................................................................
 
-## Opdracht 4: het zomerkamp (havo)
+## Opdracht 4: één waarde per cel bij het zomerkamp
 
-Op het kamp schrijft de leiding per deelnemer de hut en de activiteiten op.
+De leiding schrijft per deelnemer de hut en de activiteiten op.
 
 | deelnemer | hut | leider van de hut | activiteiten |
 | --- | --- | --- | --- |
@@ -117,58 +129,82 @@ Op het kamp schrijft de leiding per deelnemer de hut en de activiteiten op.
 | Daan | 3 | Bos | kanoën, boogschieten |
 | Yara | 1 | Vos | boogschieten |
 
-**a.** In welke kolom staat in sommige cellen meer dan één waarde? Schrijf de tabel opnieuw op, zo dat in elke cel één waarde staat. Hoeveel rijen heeft de tabel nu?
+**a.** Schrijf de tabel opnieuw op, met in elke cel één waarde. Hoeveel rijen heeft hij nu?
 
 .........................................................................................................
 
-**b.** Wat staat er in jouw nieuwe tabel nu dubbel?
+**b.** Wat staat er in je nieuwe tabel dubbel?
 
 .........................................................................................................
 
-**c.** Schrijf de tabellen op waarin niets dubbel staat. Onderstreep bij elke tabel de kolom die voor elke rij anders is. Is er geen zo'n kolom? Voeg dan een kolom met een nummer toe. Welke van je tabellen is een tussentabel (zie H1.3)?
+**c.** Schrijf de tabellen op waarin niets dubbel staat. Onderstreep in elke tabel de sleutel. Heeft een tabel geen sleutel, geef hem dan een kolom met een nummer.
 
 .........................................................................................................
 
-## Opdracht 5: is dit al goed? (klaar? doe deze)
+.........................................................................................................
 
-Bij elke tabel: is er iets dubbel dat niet hoort, of staat er een lijstje in een cel? Zo ja, zeg wat je doet. Zo nee, zeg waarom niet. Let op: dat een waarde vaker voorkomt in een kolom, is niet altijd fout.
+**d.** Welke van je tabellen is een tussentabel (zie H1.3)?
 
-**a.** `cijfers(cijfer_id, leerling_id, vak_id, cijfer)` met in `leerling_id` vaak dezelfde nummers.
+.........................................................................................................
+
+## Opdracht 5: is deze tabel goed?
+
+Staat er iets dubbel, of een lijstje in een cel? Schrijf dan op hoe je het oplost. Is de tabel goed, schrijf dan op waarom. Let op: een waarde die vaak voorkomt, is niet altijd dubbel.
+
+**a.** `cijfers(cijfer_id, leerling_id, vak_id, cijfer)`, met in `leerling_id` vaak hetzelfde nummer.
+
+.........................................................................................................
 
 **b.** `bestellingen(bestel_id, klant, woonplaats_klant, product)`
 
-**c.** `docenten(docent, vakken)` met bij Visser: "informatica, wiskunde".
+.........................................................................................................
+
+**c.** `docenten(docent, vakken)`, met bij Visser: "informatica, wiskunde".
+
+.........................................................................................................
 
 **d.** `reizen(reis, bestemming, datum)`
 
-**e.** Uit H1.3: de club Smash heeft `lid(lid_id, naam, team, trainingsdag)`. Staat er iets dubbel? Zo ja, wat doe je? (H1.3 had `team_id` in `lid` en `trainingsdag` in `team`.)
+.........................................................................................................
+
+**e.** `leden(lid_id, naam, team, trainingsdag)` van de club Smash uit H1.3.
+
+.........................................................................................................
 
 ## Opdracht 6: wat bepaalt wat? (vwo)
 
-Een kolom *bepaalt* een andere kolom als je bij één waarde van de eerste altijd precies één waarde van de tweede hebt. In `inschrijvingen(nr, sporter, sport, trainer)` van opdracht 2 bepaalt `sport` de `trainer`: bij judo hoort altijd Smid. Je schrijft dat zo: sport → trainer.
+Een kolom *bepaalt* een andere kolom als bij één waarde van de eerste altijd precies één waarde van de tweede hoort. In de sportclub van opdracht 2 hoort bij judo altijd Smid. Je schrijft: sport → trainer.
 
-**a.** Schrijf alle pijlen op die gelden in `inschrijvingen(nr, sporter, sport, trainer)`. Welke pijl is de reden dat je een tabel `sporten` nodig hebt?
-
-.........................................................................................................
-
-**b.** De club voegt de kolom `geboortejaar` van de sporter toe. Sam (2010) staat in twee rijen. Welke pijl hoort erbij, en welke tabellen krijg je nu?
+**a.** Schrijf alle pijlen op die gelden in `inschrijvingen(nr, sporter, sport, trainer)`.
 
 .........................................................................................................
 
-**c.** Een school bewaart `cijferlijst(leerling, vak, cijfer, docent)`. Een rij is bij een leerling en een vak samen anders. Welke pijlen gelden? Waarom staat de docent hier op de verkeerde plek, en wat doe je?
+**b.** Welke van die pijlen is de reden dat je een tabel `sporten` nodig hebt?
 
 .........................................................................................................
 
-**d.** Namen: *eerste normaalvorm* is één waarde per cel. *Derde normaalvorm* is: elke kolom hangt af van de sleutel en van niets anders. Welke van deze twee regels pas je in opdracht 2 toe, en welke in opdracht 4a? En 6c: is dat een derde-normaalvormfout, of een fout met een eigen naam (tweede normaalvorm: een kolom hangt maar van een deel van de sleutel af)?
+**c.** De club voegt `geboortejaar` van de sporter toe. Sam (2010) staat in twee rijen. Welke pijl komt erbij, en welke tabellen krijg je?
 
 .........................................................................................................
 
-## Opdracht 7: soms staat het wel dubbel (huiswerk)
-
-**a.** Een webwinkel bewaart in `bestelregels(bestelregel, bestelling, product, aantal, prijs)` de prijs die de klant betaalde. In `producten(product, prijs)` staat de prijs van nu. Staat de prijs dubbel? Moet je het verwijderen? Leg uit.
+**d.** Een school bewaart `cijferlijst(leerling, vak, cijfer, docent)`. De sleutel is leerling en vak samen. Elk vak heeft één docent. Waarom staat `docent` op de verkeerde plek? Schrijf de tabellen op die je wel maakt.
 
 .........................................................................................................
 
-**b.** De bieb wil bij elk lid zien hoeveel boeken het ooit heeft geleend, en overweegt daarvoor een kolom `aantal_geleend` in `leden`. Wat gaat er mis als je die kolom bijhoudt? Hoe vraag je het getal met SQL op uit de tabel `uitleningen`?
+**e.** *Eerste normaalvorm*: één waarde per cel. *Tweede normaalvorm*: geen kolom hangt af van maar een deel van de sleutel. *Derde normaalvorm*: elke kolom hangt af van de sleutel en van niets anders. Welke regel pas je toe in opdracht 2, welke in opdracht 4a en welke in 6d?
+
+.........................................................................................................
+
+## Opdracht 7: soms mag het dubbel
+
+**a.** Een webwinkel bewaart in `bestelregels(bestelregel, bestelling, product, aantal, prijs)` de prijs die de klant betaalde. In `producten(product, prijs)` staat de prijs van nu. Moet `prijs` uit `bestelregels` weg? Leg uit.
+
+.........................................................................................................
+
+**b.** De bieb wil een kolom `aantal_geleend` in `leden`: hoeveel boeken een lid ooit heeft geleend. Wat gaat er mis als je die kolom bijhoudt?
+
+.........................................................................................................
+
+**c.** Schrijf de SQL-query die dat aantal per lid telt uit `uitleningen(uitleen_id, lid_id, boek_id, datum)`.
 
 .........................................................................................................
