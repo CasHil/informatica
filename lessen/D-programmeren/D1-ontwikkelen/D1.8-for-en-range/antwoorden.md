@@ -1,6 +1,6 @@
 # Antwoorden D1.8: Herhalen met for en range
 
-Alle programma's zijn uitgevoerd met Python 3. De uitvoer staat erbij.
+Alle programma's zijn uitgevoerd met Python 3.15. De uitvoer staat erbij.
 
 ## Opdracht 1
 
@@ -101,6 +101,19 @@ Het programma print `15`.
 
 **d.** (I) Het programma print `5`. Elke ronde wordt `totaal` eerst weer 0 en daarna 0 + i. Na de laatste ronde zit er dus alleen de laatste `i` in. De startwaarde hoort vóór de lus: wat in het blok staat, gebeurt elke ronde opnieuw.
 
+**e.** (T2)
+
+```python
+aantal = int(input("Hoeveel cijfers? "))
+totaal = 0
+for i in range(aantal):
+    cijfer = float(input("Cijfer: "))
+    totaal = totaal + cijfer
+print("Gemiddelde:", totaal / aantal)
+```
+
+Met de invoer 3, 7, 8 en 6 print het programma `Gemiddelde: 7.0`. Bij 0 cijfers geeft het programma een ZeroDivisionError. Wie dat opmerkt en oplost met een `if`, verdient een compliment.
+
 ## Opdracht 5
 
 (T2)
@@ -150,7 +163,7 @@ Uitvoer: 5, 4, 3, 2, 1 en `Start!`.
 
 **b.** (I) 9 keer. De buitenste lus maakt 3 rondes. In elke ronde loopt de binnenste lus helemaal opnieuw, ook 3 rondes. Dat is 3 keer 3.
 
-**c.** (T2) Verander beide ranges in `range(1, 11)`. De binnenste `print` wordt 10 keer 10 is 100 keer uitgevoerd.
+**c.** (T2) Verander beide ranges in `range(1, 11)`.
 
 ```python
 for rij in range(1, 11):
@@ -161,36 +174,7 @@ for rij in range(1, 11):
 
 De laatste rij is `10 20 30 40 50 60 70 80 90 100`. De kolommen staan niet netjes onder elkaar, omdat de getallen niet even breed zijn. Dat is goed zo.
 
-## Opdracht 8
-
-**a.** (T2)
-
-```python
-aantal = int(input("Hoeveel cijfers? "))
-totaal = 0
-for i in range(aantal):
-    cijfer = float(input("Cijfer: "))
-    totaal = totaal + cijfer
-print("Gemiddelde:", totaal / aantal)
-```
-
-Met de invoer 3, 7, 8 en 6 print het programma `Gemiddelde: 7.0`. Bij 0 cijfers geeft het programma een ZeroDivisionError. Wie dat opmerkt en oplost met een `if`, verdient een compliment.
-
-**b.** (T2)
-
-```python
-for getal in range(1, 31):
-    if getal % 15 == 0:
-        print("FizzBuzz")
-    elif getal % 3 == 0:
-        print("Fizz")
-    elif getal % 5 == 0:
-        print("Buzz")
-    else:
-        print(getal)
-```
-
-De eerste vijftien regels: 1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz, 13, 14, FizzBuzz. Ook goed: `getal % 3 == 0 and getal % 5 == 0` als eerste voorwaarde. Die voorwaarde moet bovenaan staan, anders komt `elif` er nooit aan toe.
+**d.** (T2) 10 keer 10 is 100 keer.
 
 ## Slides
 

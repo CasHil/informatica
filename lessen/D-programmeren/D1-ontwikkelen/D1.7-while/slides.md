@@ -327,16 +327,16 @@ Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik h
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2, 3a-3c. Vwo: 3, 5
-- Alleen; eerste twee minuten geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Havo: 2 en 3a tot 3c. Vwo: 3 en 5
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 7
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de stap staat niet ingesprongen (oneindige lus), de dubbele punt ontbreekt.

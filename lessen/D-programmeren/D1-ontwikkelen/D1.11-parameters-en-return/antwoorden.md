@@ -1,6 +1,6 @@
 # Antwoorden D1.11: Parameters en return
 
-Alle code is uitgevoerd met Python 3 (versie 3.13) en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn in Python 3.11 en nieuwer gelijk aan die in oudere versies van Python 3.
+Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn in oudere versies van Python 3 gelijk.
 
 ## Opdracht 1
 
@@ -19,18 +19,20 @@ def kwadraat(x):
     return x * x
 ```
 
-`print(kwadraat(3) + kwadraat(4))` wordt `print(9 + 16)` en print `25`. Ook goed: `return x ** 2`.
+Ook goed: `return x ** 2`.
 
-**c.** (T1)
+**c.** (T1) `25`. `print(kwadraat(3) + kwadraat(4))` wordt `print(9 + 16)`.
+
+**d.** (T1)
 
 ```python
 def gemiddelde(a, b):
     return (a + b) / 2
 ```
 
-`print(gemiddelde(6, 9))` print `7.5`.
+**e.** (T1) `7.5`.
 
-De tweede vraag (T2): met `print` in plaats van `return` in de functie komt er dit op het scherm:
+**f.** (T2) Met `print` in plaats van `return` in de functie komt er dit op het scherm:
 
 ```text
 7.5
@@ -41,9 +43,9 @@ De functie print zelf 7.5 en geeft niets terug. Op de plek van de aanroep komt `
 
 Veelgemaakte fouten:
 
-- `print` in de functie in plaats van `return`. Bij b komt er dan `9` en `16` op het scherm en daarna een `TypeError`, omdat Python `None + None` moet uitrekenen. Vraag: "Wat komt er terug op de plek van de aanroep?"
-- Bij c `return a + b / 2`: dat geeft `10.5`, want delen gaat voor plus (D1.4). Haakjes zetten.
-- Bij c `7,5` met een komma: Python schrijft een punt.
+- `print` in de functie in plaats van `return`. Bij c komt er dan `9` en `16` op het scherm en daarna een `TypeError`, omdat Python `None + None` moet uitrekenen. Vraag: "Wat komt er terug op de plek van de aanroep?"
+- Bij d `return a + b / 2`: dat geeft `10.5`, want delen gaat voor plus (D1.4). Haakjes zetten.
+- Bij e `7,5` met een komma: Python schrijft een punt.
 - De parameter tussen aanhalingstekens (`def kwadraat("x")`): een parameter is een naam van een vakje, geen tekst.
 
 ## Opdracht 2
@@ -63,7 +65,9 @@ De functie print 10. Er staat geen `return`, dus op de plek van de aanroep komt 
 
 **d.** (T1) `11`. In `antwoord` zit 10, en `10 + 1` is 11.
 
-**e.** (T2) Er komt eerst `10` op het scherm en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`. In `antwoord` zit `None`, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
+**e.** (T1) Eerst `10` en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`.
+
+**f.** (T2) In `antwoord` zit `None`, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
 
 Veelgemaakte fouten: bij a `10` (de leerling denkt dat `return` ook iets laat zien), bij c twee keer `10` (de leerling denkt dat wat geprint is, ook teruggegeven wordt).
 
@@ -93,7 +97,7 @@ print(totaal)
 
 Dit print `29`: de twee aanroepen worden 20 en 9.
 
-**d.** (I) Een goede oplossing:
+**d.** (T2) Een goede oplossing:
 
 ```python
 lengte = float(input("Lengte? "))
@@ -102,7 +106,9 @@ print("Oppervlakte:", oppervlakte(lengte, breedte))
 print("Omtrek:", omtrek(lengte, breedte))
 ```
 
-De `input()`-regels staan buiten de functies. Dan kun je de functies ook gebruiken met getallen die ergens anders vandaan komen, zoals bij b. Een functie die zelf om invoer vraagt, kun je alleen gebruiken als er iemand achter het toetsenbord zit. Met `int()` in plaats van `float()` is ook goed.
+Met `int()` in plaats van `float()` is ook goed.
+
+**e.** (I) Buiten de functies. Dan kun je de functies ook gebruiken met getallen die ergens anders vandaan komen, zoals bij b. Een functie die zelf om invoer vraagt, kun je alleen gebruiken als er iemand achter het toetsenbord zit.
 
 ## Opdracht 4
 
@@ -129,9 +135,13 @@ groot
 klein
 ```
 
-**c.** (I) Bij `return` stopt de functie meteen. Bij `test(15)` voert Python `return "groot"` uit en verlaat hij de functie. De regel `return "klein"` komt dan niet meer aan de beurt. `return` doet dus twee dingen: een waarde teruggeven en de functie beëindigen.
+**c.** (I) Bij `return` stopt de functie meteen. Bij `test(15)` voert Python `return "groot"` uit en verlaat de functie. De regel `return "klein"` komt dan niet meer aan de beurt.
 
-**d.** (T2) Het programma print `2`. De regel `print("klaar")` wordt nooit uitgevoerd, want hij staat na de `return`.
+**d.** (I) `return` beëindigt ook de functie. Het doet dus twee dingen: een waarde teruggeven en de functie stoppen.
+
+**e.** (T2) `2`.
+
+**f.** (T2) De regel `print("klaar")`. Die staat na de `return`.
 
 ## Opdracht 5
 
@@ -165,7 +175,9 @@ def machine(x):
 
 Controle: `machine(2)` is 5, `machine(4)` is 9, `machine(10)` is 21.
 
-**c.** (I) Ja. Eerst plus één en dan verdubbelen geeft bij 3 de uitkomst 8, eerst verdubbelen en dan plus één geeft 7. Bij wiskunde is dat het verschil tussen 2(x + 1) en 2x + 1.
+**c.** (T2) Ja.
+
+**d.** (I) Eerst plus één en dan verdubbelen geeft bij 3 de uitkomst 8, eerst verdubbelen en dan plus één geeft 7. Bij wiskunde is dat het verschil tussen 2(x + 1) en 2x + 1.
 
 ## Opdracht 6
 
@@ -184,18 +196,18 @@ def m3(a, b):
 
 Controle `m3`: 2 · 2 + 3 = 7, 2 · 1 + 5 = 7, 2 · 4 + 0 = 8. De namen van de parameters mogen anders zijn.
 
-**b.** (T2)
+**b.** (T2) Er komt `21.0` op het scherm, en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'int' and 'NoneType'`.
 
-1. Er komt `21.0` op het scherm, en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'int' and 'NoneType'`.
-2. `None`. De functie print de btw, maar geeft niets terug.
-3. Verander `print` in `return`:
+**c.** (T2) `None`. De functie print de btw, maar geeft niets terug.
 
-   ```python
-   def btw(prijs):
-       return prijs * 0.21
-   ```
+**d.** (T2) Verander `print` in `return`:
 
-   Nu print het programma `121.0`.
+```python
+def btw(prijs):
+    return prijs * 0.21
+```
+
+Nu print het programma `121.0`.
 
 ## Opdracht 7
 
@@ -222,7 +234,7 @@ while antwoord != "goed":
 
 `vergelijk(50, 73)` geeft `hoger`: de gok is te laag, dus het geheime getal is hoger.
 
-**c.** (I) De functie beslist alleen. Wat er op het scherm komt, bepaalt het programma dat hem aanroept. Voor een Engelse versie hoef je alleen de regel met `print` aan te passen, de functie blijft gelijk. Zo kun je de functie ook gebruiken in een programma dat helemaal niets print, bijvoorbeeld een dat zelf raadt.
+**c.** (I) De functie beslist alleen. Wat er op het scherm komt, bepaalt het programma dat de functie aanroept. Voor een Engelse versie hoef je alleen de regel met `print` aan te passen, de functie blijft gelijk. Zo kun je de functie ook gebruiken in een programma dat helemaal niets print, bijvoorbeeld een dat zelf raadt.
 
 ## Exit-ticket
 

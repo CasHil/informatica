@@ -220,15 +220,15 @@ De regel met while geef ik niet: die stond op slide 2.
 # Bouw het spel in fasen
 
 1. Fase 1, 2 en 3 van het werkblad
-2. Alleen; eerste twee minuten geen hulp
-3. Vast? Hulpkaart, dan buur, dan ik
+2. De eerste twee minuten werk je alleen
+3. Vast? Eerst je buur, dan ik
 4. Klaar? Laat aftekenen, ga door
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:20 tot 0:32). Werkblad. Per fase: eerst het plan in woorden, dan typen, dan testen, dan aftekenen.
-Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (laat aftekenen, ga door).
+Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (laat aftekenen, ga door).
 Ik teken af aan de tafel. De leerling laat de tests zien en beantwoordt één vraag van mij (de aftekenvragen staan in de antwoorden).
 Ik loop eerst langs de leerlingen die bij controle 3 fout zaten. Wie nog onder de balk zit, bouwt fase 1 met mij. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wie vastloopt in fase 1, mag slide 8 zien: fase 1 is voorgedaan. Ik zet hem niet standaard terug.

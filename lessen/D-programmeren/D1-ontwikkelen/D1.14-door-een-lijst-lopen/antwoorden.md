@@ -1,6 +1,6 @@
 # Antwoorden D1.14: Door een lijst lopen
 
-Alle programma's zijn uitgevoerd met Python 3.13.
+Alle programma's zijn uitgevoerd met Python 3.15.
 
 ## Het kaartspel (slide 3 en 4)
 
@@ -66,13 +66,19 @@ Hoi Noor
 
 **c.** (T1) `2` (de 4 en de 10 zijn even).
 
-**d.** (T2) Het programma print `0`. Dat klopt niet: 0 staat niet eens in de lijst. De hoogste temperatuur is -2. Geen enkel element is groter dan de startwaarde 0, dus `warmste` verandert nooit. Regel 2 moet `warmste = graden[0]` zijn: begin met het eerste element. Dan print het programma `-2`.
+**d.** (T1) `0`.
+
+**e.** (T2) Nee: 0 staat niet eens in de lijst, de hoogste temperatuur is -2. Geen enkel element is groter dan de startwaarde 0, dus `warmste` verandert nooit.
+
+**f.** (T2) Regel 2 moet `warmste = graden[0]` zijn: begin met het eerste element. Dan print het programma `-2`.
 
 ## Opdracht 3
 
-Labels: a (T1), b (T1), c (T1).
+Labels: a tot en met d (T1).
 
-Eén mogelijke oplossing, met drie lussen:
+**a.** 21 (de som is 147, gedeeld door 7).
+
+b tot en met d, één mogelijke oplossing, met drie lussen:
 
 ```python
 temperaturen = [17, 21, 19, 24, 26, 22, 18]
@@ -103,7 +109,7 @@ Dagen boven de 20: 4
 Hoogste: 26
 ```
 
-Controle met de hand: de som is 147, gedeeld door 7 is 21. Warmer dan 20 zijn 21, 24, 26 en 22.
+Warmer dan 20 zijn 21, 24, 26 en 22.
 
 Het kan ook met één lus, met de drie startwaarden erboven en de drie stukken in één blok. Dat is korter en net zo goed. Drie lussen is voor de meeste leerlingen overzichtelijker.
 
@@ -111,7 +117,11 @@ Veelgemaakte fouten: delen door 7 in plaats van door `len(temperaturen)` (werkt 
 
 ## Opdracht 4
 
-**a.** (T1)
+**a.** (T1) `[10, 25, 8]`.
+
+**b.** (T2) De lusvariabele `prijs` is een los vakje met een kopie van het element. Dat vakje wordt 12, 27 en 10; de lijst verandert niet.
+
+**c.** (T1)
 
 ```python
 prijzen = [10, 25, 8]
@@ -122,9 +132,7 @@ print(prijzen)
 
 Uitvoer: `[12, 27, 10]`.
 
-Met `for prijs in prijzen:` en `prijs = prijs + 2` print het programma `[10, 25, 8]`. De lusvariabele `prijs` is een los vakje met een kopie van het element. Dat vakje wordt 12, 27 en 10; de lijst verandert niet.
-
-**b.** (T1)
+**d.** (T1)
 
 ```python
 namen = ["Sam", "Noor", "Daan", "Yara"]
@@ -134,7 +142,7 @@ for i in range(len(namen)):
 
 Wie `print(i, namen[i])` schrijft, begint bij 0. Wie `namen[i + 1]` schrijft, krijgt bij de laatste ronde een `IndexError: list index out of range`: het nummer moet één hoger, de index niet.
 
-**c.** (T2)
+**e.** (T2)
 
 ```python
 scores = [12, 30, 25, 41, 8]
@@ -170,9 +178,11 @@ def grootste(lijst):
 
 Veelgemaakte fout: `return` in het blok van de lus zetten. Dan stopt de functie al in de eerste ronde.
 
-**c.** (I) Uitvoer: `[7, 8, 9]`. De parameter `lijst` is een tweede naamkaartje aan de rij vakjes van `punten`; er wordt geen kopie gemaakt. De regel `lijst[i] = ...` verandert de vakjes in die rij. Als de functie klaar is, verdwijnt het naamkaartje, de rij blijft.
+**c.** (T2) `[7, 8, 9]`.
 
-**d.** (T2)
+**d.** (I) De parameter `lijst` is een tweede naamkaartje aan de rij vakjes van `punten`; er wordt geen kopie gemaakt. De regel `lijst[i] = ...` verandert de vakjes in die rij. Als de functie klaar is, verdwijnt het naamkaartje, de rij blijft.
+
+**e.** (T2)
 
 ```python
 def verhoogd(lijst, erbij):
@@ -184,13 +194,15 @@ def verhoogd(lijst, erbij):
 
 Uitvoer van de test: `[5, 6, 7] [7, 8, 9]`.
 
-**e.** (I) De functie van d: alles wat hij nodig heeft komt via de parameters, en de uitkomst komt terug met `return`. Nadeel van de functie van c: aan de aanroep `verhoog_alles(punten, 2)` zie je niet dat `punten` daarna anders is. Wie de oude waarden nog nodig heeft, is ze kwijt. (Een nadeel van d is dat er een tweede lijst in het geheugen komt. Bij grote lijsten kan dat een reden zijn om toch voor c te kiezen.)
+**f.** (T2) De functie van e, `verhoogd`: alles wat ze nodig heeft komt via de parameters, en de uitkomst komt terug met `return`.
+
+**g.** (I) Nadeel van `verhoog_alles`: aan de aanroep `verhoog_alles(punten, 2)` zie je niet dat `punten` daarna anders is. Wie de oude waarden nog nodig heeft, is ze kwijt. (Een nadeel van `verhoogd` is dat er een tweede lijst in het geheugen komt. Bij grote lijsten kan dat een reden zijn om toch voor `verhoog_alles` te kiezen.)
 
 ## Opdracht 6
 
-Labels: a (T2), b (T2), c (T2).
+Labels: a tot en met d (T2).
 
-Met één lus:
+**d.** Ja, met één lus:
 
 ```python
 cijfers = [6.5, 4.5, 7.0, 5.0, 8.5, 4.5]
@@ -219,7 +231,7 @@ Let op waar de regel `totaal = totaal + cijfer` staat: buiten de `if`. In de `if
 
 ## Opdracht 7
 
-Labels: a (T2), b (T2), c (I; hierboven bij het antwoord).
+Labels: a tot en met c (T2), d en e (I).
 
 ```python
 import random
@@ -243,7 +255,9 @@ print("Twee zessen achter elkaar:", dubbel)
 
 De uitvoer is elke keer anders. Het aantal zessen ligt meestal tussen de 10 en de 25; twee zessen achter elkaar komt gemiddeld bijna drie keer voor.
 
-**c.** (I) `i` mag lopen tot en met de een na laatste index: `range(len(worpen) - 1)`. Bij de laatste index bestaat `worpen[i + 1]` niet, en dat geeft een `IndexError`. Drie zessen achter elkaar tellen in dit programma als twee paren.
+**d.** (I) Tot en met de een na laatste index: `range(len(worpen) - 1)`.
+
+**e.** (I) Bij de laatste index bestaat `worpen[i + 1]` niet, en dat geeft een `IndexError`. Drie zessen achter elkaar tellen in dit programma als twee paren.
 
 ## Exit-ticket
 

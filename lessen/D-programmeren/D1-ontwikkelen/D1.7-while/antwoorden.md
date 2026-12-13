@@ -1,6 +1,6 @@
 # Antwoorden D1.7: Herhalen met while
 
-Alle programma's zijn uitgevoerd met Python 3. De uitvoer staat erbij.
+Alle programma's zijn uitgevoerd met Python 3.15. De uitvoer staat erbij.
 
 ## Opdracht 1
 
@@ -23,7 +23,7 @@ Veelgemaakte fouten:
 - 5: de vraag die "niet waar" oplevert, is meegeteld als ronde. In die ronde wordt het blok niet uitgevoerd.
 - 110: dat is het saldo. Het programma print `weken`.
 
-Let op: het saldo eindigt op 110, niet op 100. De lus stopt niet op het moment dat het saldo over de 100 gaat. Hij stopt pas als de vraag opnieuw gesteld wordt.
+Let op: het saldo komt uit op 110, niet op 100. De lus stopt niet op het moment dat het saldo over de 100 gaat. Hij stopt pas als de vraag opnieuw gesteld wordt.
 
 ## Opdracht 2
 
@@ -144,11 +144,13 @@ print("Na", jaren, "jaar heb je", saldo, "euro.")
 
 Uitvoer: `Na 24 jaar heb je 2032.794106460404 euro.` Het antwoord is **24 jaar**.
 
-**b.** (I) Even lang: ook 24 jaar. Elk jaar wordt het saldo 1,03 keer zo groot, wat het beginbedrag ook is. Verdubbelen hangt alleen af van het percentage.
+**b.** (T2) Even lang: ook 24 jaar. Het programma eindigt met ongeveer 1016,40 euro.
 
-**c.** (I) Het programma stopt nooit. `saldo * 1.00` is gelijk aan `saldo`, dus het vakje verandert niet en `saldo < 2000` blijft waar. Er staat wel een stap in het blok, maar die verandert niets aan het antwoord op de vraag.
+**c.** (I) Elk jaar wordt het saldo 1,03 keer zo groot, wat het beginbedrag ook is. Verdubbelen hangt alleen af van het percentage.
 
-**d.** (I) Het aantal rondes hangt af van het percentage en volgt niet direct uit de code. Je moet de rondes uitvoeren om het te weten. Bij een tellus zie je het aantal rondes aan start, voorwaarde en stap. (Met wiskunde kan het hier wel: 1,03 tot de macht n moet minstens 2 zijn. Dat reken je uit met een logaritme.)
+**d.** (I) Het programma stopt nooit. `saldo * 1.00` is gelijk aan `saldo`, dus het vakje verandert niet en `saldo < 2000` blijft waar. Er staat wel een stap in het blok, maar die verandert niets aan het antwoord op de vraag.
+
+**e.** (I) Het aantal rondes hangt af van het percentage en volgt niet direct uit de code. Je moet de rondes uitvoeren om het te weten. Bij een tellus zie je het aantal rondes aan start, voorwaarde en stap. (Met wiskunde kan het hier wel: 1,03 tot de macht n moet minstens 2 zijn. Dat reken je uit met een logaritme.)
 
 ## Opdracht 7
 

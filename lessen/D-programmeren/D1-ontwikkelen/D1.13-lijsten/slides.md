@@ -46,10 +46,10 @@ cijfer5 = 9
 nummer = int(input("Welk cijfer? "))
 ```
 
-Werkblad, opdracht Ontdekken. In tweetallen, drie minuten.
+Werkblad, opdracht 1. In tweetallen, drie minuten.
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). Werkblad, opdracht Ontdekken, in tweetallen. Vijf cijfers in vijf vakjes. De gebruiker typt een nummer, het programma moet dat cijfer printen.
+ONTDEKKEN (0:03 tot 0:08). Werkblad, opdracht 1, in tweetallen. Vijf cijfers in vijf vakjes. De gebruiker typt een nummer, het programma moet dat cijfer printen.
 a: maak het af met wat je kent. Dat wordt een rij if en elif: bij 1 print cijfer1, bij 2 print cijfer2. b: en bij dertig leerlingen? c: bedenk zelf hoe je "het cijfer met dit nummer" zou willen typen.
 Ik loop rond en zeg niets over lijsten. Vragen die helpen: "Wat staat er steeds opnieuw?" "Wat is het enige dat verschilt tussen de takken?" (het nummer achter de naam).
 Na drie minuten: twee tweetallen schrijven hun eigen schrijfwijze van c op het bord. Ik verwacht cijfer(nummer), cijfer + nummer, cijfer_nummer, "cijfer nummer". Ik vraag: "Wat hebben jullie ideeën gemeen?" Eén naam, en een nummer erbij.
@@ -269,7 +269,7 @@ UITLEG stap 4 (0:26 tot 0:29). Eén nieuw idee: een lijst kan groeien. append ze
 Nieuw is ook de schrijfwijze met de punt. Ik zeg het voor als een zin: "scores, zet 12 achteraan." Eerst de lijst, dan de punt, dan wat de lijst moet doen.
 De klas voorspelt waar het nieuwe vakje komt en een leerling verklaart waarom daar.
 Voor klik 2: "Hoe lang is de lege lijst?" 0. Voor klik 3: "Waar komt de 30, en welke index krijgt hij?"
-Na klik 5: zo bouw je een lijst op als je vooraf niet weet wat erin komt, bijvoorbeeld met input in een lus (opdracht 3).
+Na klik 5: zo bouw je een lijst op als je vooraf niet weet wat erin komt, bijvoorbeeld met input in een lus (opdracht 4).
 Bewust nog niet: elementen weghalen of ertussen zetten, sorteren. Wie vraagt of scores[0] = 12 ook werkt bij een lege lijst: probeer het straks uit. Het geeft een IndexError, want vakje 0 bestaat nog niet.
 -->
 
@@ -301,42 +301,42 @@ clicks: 1
 
 # Samen: teken de lijst op het werkblad
 
-Opdracht 1. Schrijf na elke regel op hoe de lijst eruitziet.
+Opdracht 2. Schrijf na elke regel op hoe de lijst eruitziet.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
 
-Opdracht 1c: schrijf de lijst van de laatste regel op je wisbordje.
+Opdracht 2c: schrijf de lijst van de laatste regel op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:31 tot 0:37). Op papier.
-1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): na elke regel teken ik de vakjes opnieuw, met de indexen eronder. Uitvoer 8 en 4.
-1b in tweetallen (wij doen): een lijst met namen. Uitvoer Daan en ['Yara', 'Noor', 'Daan']. Python laat tekst in een lijst zien met enkele aanhalingstekens; dat betekent hetzelfde.
-1c alleen (jij doet). Dan klikken en op het wisbordje: de lijst die geprint wordt. Goed: [6, 2, 3, 3].
+2a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): na elke regel teken ik de vakjes opnieuw, met de indexen eronder. Uitvoer 8 en 4.
+2b in tweetallen (wij doen): een lijst met namen. Uitvoer Daan en ['Yara', 'Noor', 'Daan']. Python laat tekst in een lijst zien met enkele aanhalingstekens; dat betekent hetzelfde.
+2c alleen (jij doet). Dan klikken en op het wisbordje: de lijst die geprint wordt. Goed: [6, 2, 3, 3].
 Wie [6, 2, 3, 4] schrijft, telt het nieuwe vakje al mee bij len. Wie [1, 2, 3, 3] schrijft, slaat de toekenning aan rij[0] over. Wie [4, 2, 3, 3] schrijft, pakt bij rij[2] het element met index 1.
-Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2, 3. Vwo: 3, 5
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 7. Ik kijk mee
+- Havo: 3 en 4. Vwo: 4 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 7
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
-Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 2 is op papier, opdracht 3 op de computer, opdracht 5 eerst op papier en dan op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Dit gaat vaak mis bij opdracht 3: de lege lijst in de lus zetten (dan blijft er één element over), en boodschappen[3] voor het laatste element.
-Huiswerk havo, ongeveer 25 minuten: opdracht 4a tot en met 4c en opdracht 6a tot en met 6d. Huiswerk vwo, ongeveer 30 minuten: opdracht 4, 5e en 6.
-Uit D1.12, alleen als de vwo-instructie daar verviel: de vwo-groep komt eerst drie minuten bij het bord voor slide 17 van D1.12 en doet daarna alleen opdracht 3. Het huiswerk voor vwo staat dan in het lesplan.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Dit gaat vaak mis bij opdracht 4: de lege lijst in de lus zetten (dan blijft er één element over), en boodschappen[3] voor het laatste element.
+Huiswerk havo, ongeveer 25 minuten: opdracht 5a tot en met 5d en opdracht 7a tot en met 7g. Huiswerk vwo, ongeveer 30 minuten: opdracht 5, 6g, 6h en 7.
+Uit D1.12, alleen als de vwo-instructie daar verviel: de vwo-groep komt eerst drie minuten bij het bord voor slide 17 van D1.12 en doet daarna alleen opdracht 4. Het huiswerk voor vwo staat dan in het lesplan.
 -->
 
 ---

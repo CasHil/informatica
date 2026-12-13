@@ -2,13 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: voorspel
 
-## Opdracht Ontdekken: voorspel (in tweetallen)
+Doe deze opdracht met je buur. Schrijf bij elk programma op wat er volgens jullie op het scherm komt. Probeer het niet uit: het gaat om jullie voorspelling.
 
-Schrijf bij elk programma op wat er volgens jullie op het scherm komt. Niet uitproberen: het gaat om jullie voorspelling.
-
-**a.** (traceren)
+**a.**
 
 ```python
 def feest():
@@ -20,7 +18,9 @@ feest()
 print("Buiten:", leeftijd)
 ```
 
-**b.** (traceren)
+..............................................................................
+
+**b.**
 
 ```python
 def bereken():
@@ -30,7 +30,9 @@ bereken()
 print(totaal)
 ```
 
-**c.** (traceren)
+..............................................................................
+
+**c.**
 
 ```python
 def verhoog(x):
@@ -41,31 +43,33 @@ verhoog(score)
 print(score)
 ```
 
-**d.** (uitleggen) Na de bespreking: wat hebben deze drie programma's gemeen? Schrijf de regel op in één zin.
+..............................................................................
 
-## Dit heb je nodig
+**d.** Wacht tot de bespreking. Wat hebben de drie programma's gemeen? Schrijf de regel op in één zin.
 
-Lees dit pas na de bespreking van de opdracht hierboven.
+..............................................................................
 
-- Bij elke aanroep krijgt een functie een **eigen kader** met vakjes. Als de functie klaar is, verdwijnt het kader.
-- Een vakje in zo'n kader heet een **lokale variabele**. Ook een parameter is een lokale variabele.
-- Een vakje van het hoofdprogramma heet een **globale variabele**.
-- Een functie krijgt zijn gegevens **via de parameters** en geeft zijn uitkomst terug **met return**.
+## Opdracht 2: teken de vakjes
 
-```python
-def verhoog(x):             # x is lokaal: een vakje in het kader van verhoog
-    x = x + 1
-    return x                # alleen de waarde gaat terug, het kader verdwijnt
+> **Zo werken lokale en globale variabelen**
+>
+> - Bij elke aanroep krijgt een functie een **eigen kader** met vakjes. Als de functie klaar is, verdwijnt het kader.
+> - Een vakje in zo'n kader heet een **lokale variabele**. Ook een parameter is een lokale variabele.
+> - Een vakje van het hoofdprogramma heet een **globale variabele**.
+> - Een functie krijgt haar gegevens **via de parameters** en geeft haar uitkomst terug **met return**.
+>
+> ```python
+> def verhoog(x):             # x is lokaal: een vakje in het kader van verhoog
+>     x = x + 1
+>     return x                # alleen de waarde gaat terug, het kader verdwijnt
+>
+> score = 10                  # score is globaal: een vakje van het hoofdprogramma
+> score = verhoog(score)      # de waarde 10 gaat erin, de waarde 11 komt terug
+> ```
 
-score = 10                  # score is globaal: een vakje van het hoofdprogramma
-score = verhoog(score)      # de waarde 10 gaat erin, de waarde 11 komt terug
-```
+Vul bij elk moment in welke vakjes er zijn en wat erin zit. Bestaat een kader niet (meer), zet er dan een streep door. Programma a doen we samen, b doe je met je buur en c alleen.
 
-## Opdracht 1: samen, teken de vakjes
-
-Vul bij elk moment in welke vakjes er zijn en wat erin zit. Bestaat een kader niet (meer), zet er dan een streep door.
-
-**a.** (traceren) Deze doen we samen.
+**a.** Vul de tabel in en schrijf de uitvoer op.
 
 ```python
 1  def korting(prijs):
@@ -85,7 +89,7 @@ Vul bij elk moment in welke vakjes er zijn en wat erin zit. Bestaat een kader ni
 
 Uitvoer: ..........
 
-**b.** (traceren) In tweetallen.
+**b.** Vul de tabel in en schrijf de uitvoer op.
 
 ```python
 1  def wissel(a, b):
@@ -107,7 +111,7 @@ Uitvoer: ..........
 
 Uitvoer: ..........
 
-**c.** (traceren) Alleen.
+**c.** Schrijf de uitvoer op.
 
 ```python
 1  def verdubbel(getal):
@@ -122,11 +126,11 @@ Uitvoer: ..........
 
 Uitvoer: ..........
 
-## Opdracht 2: wat verandert er wel en niet? (havo)
+## Opdracht 3: wat verandert er wel en niet? (havo)
 
-Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een foutmelding, schrijf dan op welke regel hem geeft en waarom.
+Doe deze opdracht op papier. Schrijf bij elk programma op wat er op het scherm komt. Krijg je een foutmelding, schrijf dan op op welke regel en waarom.
 
-**a.** (traceren)
+**a.**
 
 ```python
 1  def reset():
@@ -137,7 +141,9 @@ Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een fo
 6  print(score)
 ```
 
-**b.** (traceren)
+..............................................................................
+
+**b.**
 
 ```python
 1  def maak_groet():
@@ -147,7 +153,9 @@ Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een fo
 5  print(groet)
 ```
 
-**c.** (traceren)
+..............................................................................
+
+**c.**
 
 ```python
 1  def plus(a):
@@ -159,7 +167,9 @@ Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een fo
 7  print(a, b)
 ```
 
-**d.** (traceren)
+..............................................................................
+
+**d.**
 
 ```python
 1  def toon():
@@ -169,9 +179,11 @@ Op papier. Schrijf bij elk programma op wat er op het scherm komt. Is het een fo
 5  toon()
 ```
 
-## Opdracht 3: de uitkomst naar buiten krijgen (havo en vwo)
+..............................................................................
 
-Op de computer.
+## Opdracht 4: de uitkomst naar buiten krijgen
+
+Doe deze opdracht op de computer.
 
 ```python
 1  def bereken_totaal(prijs, aantal):
@@ -181,15 +193,23 @@ Op de computer.
 5  print("Je betaalt", totaal)
 ```
 
-**a.** (traceren) Typ het programma over en start het. Welke foutmelding krijg je, en op welke regel?
+**a.** Typ het programma over en start het. Welke foutmelding krijg je?
 
-**b.** (uitleggen) De functie heeft `totaal` toch uitgerekend. Leg uit waarom regel 5 er niet bij kan.
+..............................................................................
 
-**c.** (schrijven) Verbeter het programma zonder `print` in de functie te zetten. Je moet op twee plekken iets veranderen. Er moet `Je betaalt 12` komen te staan.
+**b.** Op welke regel staat de fout? ..........
 
-**d.** (uitleggen) Daan voegt alleen `return totaal` toe aan de functie. De foutmelding blijft. Wat is hij vergeten?
+**c.** De functie heeft `totaal` toch uitgerekend. Leg uit waarom regel 5 er niet bij kan.
 
-## Opdracht 4: een functie die naar buiten kijkt (huiswerk; onderdeel d alleen vwo)
+..............................................................................
+
+**d.** Verbeter het programma zonder `print` in de functie te zetten. Je verandert iets op twee plekken. Er moet `Je betaalt 12` op het scherm komen.
+
+**e.** Daan voegt alleen `return totaal` toe aan de functie. De foutmelding blijft. Wat is Daan vergeten?
+
+..............................................................................
+
+## Opdracht 5: een functie die naar buiten kijkt
 
 ```python
 punten = 0
@@ -203,13 +223,19 @@ geef_bonus()
 print(punten)
 ```
 
-**a.** (traceren) Wat komt er op het scherm? Welke vakjes van het hoofdprogramma leest de functie?
+**a.** Wat komt er op het scherm?
 
-**b.** (schrijven) Na de aanroep moet `punten` echt 10 zijn. Herschrijf het programma: de functie krijgt `punten` en `bonus` als parameters en geeft de nieuwe punten terug. De functie print zelf niets.
+..............................................................................
 
-**c.** (uitleggen) Kijk naar de aanroep in jouw nieuwe programma. Wat kun je daaraan zien, wat je aan `geef_bonus()` niet kon zien?
+**b.** Welke vakjes van het hoofdprogramma leest de functie? ..........
 
-**d.** (traceren, uitleggen en schrijven; vwo) Noor probeert het zo:
+**c.** Na de aanroep moet `punten` echt 10 zijn. Herschrijf het programma: de functie krijgt `punten` en `bonus` als parameters en geeft de nieuwe punten terug. De functie print zelf niets.
+
+**d.** Kijk naar de aanroep in je nieuwe programma. Wat kun je daaraan zien, wat je aan `geef_bonus()` niet kon zien?
+
+..............................................................................
+
+Noor probeert het zo:
 
 ```python
 teller = 0
@@ -221,11 +247,19 @@ tel()
 print(teller)
 ```
 
-Start het programma. Welke foutmelding krijg je? Leg hem uit met de regel "een toekenning in een functie maakt altijd een eigen vakje". Python heeft het woord `global` om dit toch te laten werken. Los het op zonder dat woord.
+**e.** (vwo) Start het programma. Welke foutmelding krijg je?
 
-## Opdracht 5: een stapel kaders (vwo)
+..............................................................................
 
-Op papier.
+**f.** (vwo) Leg de foutmelding uit met deze regel: een toekenning in een functie maakt altijd een eigen vakje.
+
+..............................................................................
+
+**g.** (vwo) Python heeft het woord `global` om dit toch te laten werken. Los het op zonder dat woord.
+
+## Opdracht 6: een stapel kaders (vwo)
+
+Doe deze opdracht op papier.
 
 ```python
 1  def kwadraat(x):
@@ -237,13 +271,21 @@ Op papier.
 7  print(som_kwadraten(3, 4))
 ```
 
-**a.** (traceren) Wat komt er op het scherm?
+**a.** Wat komt er op het scherm? ..........
 
-**b.** (traceren) Python is voor de tweede keer op regel 2. Teken de kaders die er op dat moment zijn, met de vakjes en hun waarden. Bij welke regels liggen de bladwijzers?
+**b.** Python is voor de tweede keer op regel 2. Teken de kaders die er op dat moment zijn, met de vakjes en hun waarden.
 
-**c.** (uitleggen) Er zijn op dat moment twee vakjes die `x` heten. Welke gebruikt regel 2? Hoe weet Python dat?
+**c.** Bij welke regels liggen op dat moment de bladwijzers? ..........
 
-**d.** (traceren) Vooruitblik. Een functie mag ook zichzelf aanroepen:
+**d.** Er zijn op dat moment twee vakjes die `x` heten. Welke gebruikt regel 2?
+
+..............................................................................
+
+**e.** Hoe weet Python dat?
+
+..............................................................................
+
+Een functie mag ook zichzelf aanroepen:
 
 ```python
 def aftellen(n):
@@ -254,11 +296,13 @@ def aftellen(n):
 aftellen(3)
 ```
 
-Wat komt er op het scherm? Hoeveel kaders van `aftellen` liggen er op de stapel op het moment dat de stapel het hoogst is, en wat zit er in elk vakje `n`?
+**f.** Wat komt er op het scherm?
 
-## Opdracht 6: twee keer dezelfde naam (huiswerk)
+..............................................................................
 
-**a.** (uitleggen en schrijven) Dit programma geeft een foutmelding. Welke, en waarom? Verbeter het door één regel te veranderen.
+**g.** Teken de stapel kaders van `aftellen` op het moment dat die het hoogst is. Zet in elk kader de waarde van `n`.
+
+## Opdracht 7: twee keer dezelfde naam
 
 ```python
 def maak_naam():
@@ -269,7 +313,19 @@ maak_naam()
 print(naam)
 ```
 
-**b.** (traceren) Twee functies gebruiken allebei een variabele `uitkomst`. Voorspel wat er op het scherm komt. Zitten de twee elkaar in de weg?
+**a.** Dit programma geeft een foutmelding. Welke?
+
+..............................................................................
+
+**b.** Waarom krijg je die foutmelding?
+
+..............................................................................
+
+**c.** Verbeter het programma door één regel te veranderen. Schrijf de nieuwe regel op.
+
+..............................................................................
+
+Twee functies gebruiken allebei een variabele `uitkomst`:
 
 ```python
 def som(a, b):
@@ -283,14 +339,12 @@ def product(a, b):
 print(som(2, 3), product(2, 3))
 ```
 
-**c.** (uitleggen) Stel dat twee klasgenoten elk een van deze functies hebben geschreven, zonder met elkaar te overleggen. Waarom is het prettig dat variabelen in een functie lokaal zijn?
+**d.** Voorspel wat er op het scherm komt. ..........
 
-## Opdracht 7: extra, raad het getal met functies
+**e.** Zitten de twee vakjes `uitkomst` elkaar in de weg? Leg uit waarom.
 
-Bouw het spel uit D1.9 om, zodat het uit functies bestaat en geen enkele functie een vakje van het hoofdprogramma gebruikt.
+..............................................................................
 
-**a.** (schrijven) Schrijf een functie `vraag_gok()` die om een getal vraagt en het teruggeeft als heel getal.
+**f.** Stel dat twee klasgenoten elk een van deze functies hebben geschreven, zonder te overleggen. Waarom is het dan prettig dat variabelen in een functie lokaal zijn?
 
-**b.** (schrijven) Schrijf een functie `speel(geheim)` die het spel speelt tot het getal geraden is, en die het aantal pogingen teruggeeft.
-
-**c.** (uitleggen) Het hoofdprogramma kiest het geheime getal, roept `speel` aan en print in hoeveel keer het geraden is. Welke variabelen in jouw programma zijn lokaal, en welke globaal?
+..............................................................................

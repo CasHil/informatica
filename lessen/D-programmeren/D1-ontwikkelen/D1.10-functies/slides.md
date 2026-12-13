@@ -45,13 +45,13 @@ layout: statement
 
 # De band wil één regel van het refrein veranderen
 
-Werkblad, opdracht Ontdekken. In tweetallen, vier minuten.
+Werkblad, opdracht 1. In tweetallen, vier minuten.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Op het werkblad staat een programma dat een lied print: drie coupletten, na elk couplet hetzelfde refrein. Twaalf regels.
-Opdracht: "tot het werkt!" moet "tot de bel gaat!" worden. Omcirkel elke regel die je moet aanpassen. Daarna vraag b en c.
+Opdracht: "tot het werkt!" moet "tot de bel gaat!" worden. Omcirkel elke regel die je moet aanpassen. Daarna vraag b tot en met d.
 Ik loop rond en luister. Ik zeg nog niets over functies. Vragen die helpen: "Weet je zeker dat je ze allemaal hebt?" "Wat als het lied twintig coupletten had?"
-Vraag c ("hoe doet een liedboekje dit?") is de sleutel: daar staat het refrein één keer, en verder alleen het woord Refrein.
+Vraag d ("hoe doet een liedboekje dit?") is de sleutel: daar staat het refrein één keer, en verder alleen het woord Refrein.
 -->
 
 ---
@@ -265,42 +265,42 @@ clicks: 1
 
 # Samen: speel de computer op het werkblad
 
-Opdracht 1. Schrijf de regelnummers op in de volgorde waarin ze draaien.
+Opdracht 2. Schrijf de regelnummers op in de volgorde waarin ze draaien.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
 
-Opdracht 1c: schrijf de uitvoer op je wisbordje.
+Opdracht 2c: schrijf de uitvoer op je wisbordje.
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Op papier.
-1a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 1, 4, 5, 2, 6, 7, 2, 8, 2.
-1b in tweetallen (wij doen): 1, 5, 8, 2, 3, 9, 10, 6.
-1c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 1c. Goed: tak tik tik tak.
+2a doe ik voor op het bord en de klas zegt wat ik moet opschrijven (ik doe, jullie helpen): 1, 4, 5, 2, 6, 7, 2, 8, 2.
+2b in tweetallen (wij doen): 1, 5, 8, 2, 3, 9, 10, 6.
+2c alleen (jij doet). Dan klikken en op het wisbordje: de uitvoer van 2c. Goed: tak tik tik tak.
 Wie "tik tak tik tik tak" schrijft, voert de def-blokken uit bij het lezen. Wie "tak tik tak" schrijft, vergeet dat de lus de aanroep twee keer doet.
-Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
+Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat de klas zelfstandig werken.
 -->
 
 ---
 
 # Nu jij: werk verder op het werkblad
 
-- Havo 2, 3. Vwo 3, 5
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan buur, dan ik
-- Klaar? Opdracht 7
+- Havo: 3 en 4. Vwo: 4 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Eerst je buur, dan ik
+- Klaar? Begin aan opdracht 7
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 1b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 2 en 3 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2b. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de haakjes vergeten bij de aanroep (er gebeurt dan niets), de dubbele punt vergeten na def, de aanroep per ongeluk ingesprongen zodat hij in het blok van de functie staat.
 In deze tijd teken ik ook de programma's uit D1.9 af die nog open staan.
-Opdracht 4 en 6 zijn huiswerk, samen ongeveer 25 minuten.
+Opdracht 5 en 7 zijn huiswerk, samen ongeveer 25 minuten.
 -->
 
 ---

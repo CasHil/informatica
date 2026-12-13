@@ -1,8 +1,8 @@
 # Antwoorden D1.9: Practicum raad het getal
 
-Per fase staat hier een werkende oplossing, de uitvoer van een testspel, de vraag die ik bij het aftekenen stel en de fouten die ik veel zie. Onderaan staat het beoordelingsmodel.
+Per fase staat hier een werkende oplossing, de uitvoer van een testspel, de vraag bij het aftekenen en de fouten die veel voorkomen. Onderaan staat het beoordelingsmodel.
 
-Alle oplossingen zijn uitgevoerd met Python 3. Voor de testspellen is het toevalsgetal vastgezet (`random.seed(1)`, dan is het geheime getal 18) en is de invoer aangeleverd in plaats van getypt. In de uitvoer hieronder staat de invoer achter de vraag, zoals een leerling het op het scherm ziet.
+Alle oplossingen zijn uitgevoerd met Python 3.15. Voor de testspellen is het toevalsgetal vastgezet (`random.seed(1)`, dan is het geheime getal 18) en is de invoer aangeleverd in plaats van getypt. In de uitvoer hieronder staat de invoer achter de vraag, zoals een leerling het op het scherm ziet.
 
 Een oplossing die er anders uitziet maar aan de eisen voldoet en de tests doorstaat, is goed.
 
@@ -168,7 +168,7 @@ Een eis als "het spel is moeilijker" is niet te testen en telt niet.
 | winnen bij de zevende poging | 1, 2, 3, 4, 5, 6, 18 | `Goed geraden in 7 pogingen!` |
 | verliezen | 1, 2, 3, 4, 5, 6, 7 | `Helaas, je pogingen zijn op. Het getal was 18` |
 
-Bij de laatste test staat na de zevende gok eerst nog `Hoger`. Dat mag. Wie dat storend vindt en oplost, laat zien dat hij verder test dan de eisen.
+Bij de laatste test staat na de zevende gok eerst nog `Hoger`. Dat mag. Wie dat storend vindt en oplost, test verder dan de eisen vragen.
 
 **Ook goed:** een `for`-lus met `range(1, 8)` en in het blok een `if gok != geheim:` om het vragen over te slaan als het getal al geraden is. Dat werkt, maar de lus loopt dan door zonder iets te doen. `while` zegt hier beter wat er bedoeld wordt: doorgaan tot er iets gebeurt.
 
@@ -180,7 +180,7 @@ Bij de laatste test staat na de zevende gok eerst nog `Hoger`. Dat mag. Wie dat 
 - `pogingen <= 7`: de speler krijgt acht pogingen.
 - Na de lus `if pogingen == 7:` als test voor verliezen. Dan krijgt de speler die bij de zevende poging wint ook de melding dat hij verloren heeft. Dit is de reden voor de test met de zevende poging.
 
-**Denkvraag.** Veel leerlingen merken dat het handig is om in het midden te beginnen en dan steeds het midden te kiezen van wat overblijft. Met die tactiek zijn zeven pogingen altijd genoeg voor 1 tot en met 100. Ik laat dit staan als waarneming en leg het niet uit: in B1.3 (binair zoeken) komt het terug, en dan raadt de computer.
+**Denkvraag.** Veel leerlingen merken dat het handig is om in het midden te beginnen en dan steeds het midden te kiezen van wat overblijft. Met die tactiek zijn zeven pogingen altijd genoeg voor 1 tot en met 100. Laat dit staan als waarneming en leg het niet uit: in B1.3 (binair zoeken) komt het terug, en dan raadt de computer.
 
 ## Fase 5: nog een keer spelen
 
@@ -250,7 +250,7 @@ Tot ziens!
 - De regel met `randint` staat buiten de buitenste lus: elk spel heeft hetzelfde geheime getal.
 - Het inspringen klopt niet: de vraag `Nog een keer?` staat in de binnenste lus en komt na elke gok.
 
-## Extra
+## Breid je spel uit
 
 **a.** (T2), **b.** (T2) en **c.** (T2). Eén programma met alle drie de uitbreidingen:
 
@@ -301,7 +301,7 @@ Getest met `random.seed(1)`: op niveau makkelijk is het geheim 5. De gokken 50, 
 
 ## Terugblik
 
-**a.** Eigen antwoord. Ik let erop of de leerling een echte fout noemt en de test waarmee hij hem vond.
+**a.** Eigen antwoord. Let erop of de leerling een echte fout noemt, en de test die de fout liet zien.
 
 **b.** (I) Dan zitten er meerdere fouten tegelijk in en weet je niet in welk deel je moet zoeken. Bij bouwen in fasen zit een nieuwe fout bijna altijd in het stukje dat je net hebt toegevoegd.
 

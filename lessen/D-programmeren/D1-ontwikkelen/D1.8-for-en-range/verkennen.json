@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "range",
     "titel": "range",
-    "intro": "Met `range` maak je een rij getallen, bijvoorbeeld om een lus een vast aantal keer te laten draaien. Je geeft een start, een stop en een stap op. Python begint bij de start, telt steeds de stap erbij op en stopt vóór de stop. Op de getallenlijn is de start een dichte stip en de stop een open rondje dat niet meedoet. Klik op **Volgende** om de getallen één voor één te zien verschijnen. Bij 'Probeer zelf' vul je zelf een start, een stop en een stap in.",
+    "intro": "Op de getallenlijn is de start een dichte stip en de stop een open rondje: de stop doet niet mee. Klik op **Volgende** en zie de getallen één voor één verschijnen.",
     "begrippen": [
       {
         "term": "Lus",
@@ -53,14 +53,14 @@
         "antwoord": "Geen enkel getal. De start is niet kleiner dan de stop, dus de lus draait nul keer."
       }
     ],
-    "kern": "`range(start, stop, stap)` geeft de getallen vanaf `start`, steeds `stap` erbij, zolang ze kleiner zijn dan `stop`. De stop zelf doet nooit mee."
+    "kern": "`range(start, stop, stap)` geeft de getallen vanaf de start, steeds de stap erbij, tot vóór de stop."
   },
   {
     "component": "CodeSpoor",
     "dia": 13,
     "slug": "een-totaal-optellen",
     "titel": "Een totaal optellen in een lus",
-    "intro": "Een lus is handig om iets op te tellen. Je begint met een totaal van 0 en telt er elke ronde iets bij op. Dit programma telt de getallen van 1 tot en met 4 bij elkaar op. Met `for i in range(1, 5)` doorloopt de variabele `i` die getallen. Klik op **Volgende** en kijk naar de vakjes `i` en `totaal` in het geheugen.",
+    "intro": "Dit programma telt 1 + 2 + 3 + 4 op. Het totaal begint op 0 en groeit elke ronde. Klik op **Volgende** en kijk naar de vakjes `i` en `totaal`.",
     "begrippen": [
       {
         "term": "for",
@@ -85,7 +85,7 @@
         "antwoord": "Zonder inspringing draait hij één keer, na de lus: `10`. Ingesprongen zou hij elke ronde draaien en zie je 1, 3, 6 en 10."
       }
     ],
-    "kern": "Begin met een totaal van 0 en tel er in de lus elke ronde iets bij op. Na de lus staat de som in het vakje."
+    "kern": "Zet het totaal vóór de lus op 0 en tel er in de lus elke ronde iets bij op. Na de lus staat de som in het vakje."
   },
   {
     "component": "ForOfWhile",
@@ -96,7 +96,7 @@
     "props": {
       "start": 3
     },
-    "intro": "Een lus herhaalt code. Dezelfde aftelling kun je met `for` schrijven en met `while`. Elke lus heeft drie klussen: waar de teller begint, wanneer de lus stopt en hoe de teller naar het volgende getal gaat. Links zie je het programma met `for`, rechts hetzelfde met `while`. Klik op **Volgende**: in beide programma's licht steeds dezelfde klus op, en onderaan staat wat er gebeurt.",
+    "intro": "Links telt een `for`-lus af, rechts een `while`-lus. Klik op **Volgende**: in beide programma's licht steeds hetzelfde onderdeel op, de start, de voorwaarde of de stap.",
     "begrippen": [
       {
         "term": "Teller",
@@ -123,7 +123,7 @@
     "opdrachten": [
       {
         "vraag": "Welke regel in het `for`-programma doet het werk van drie regels bij `while`?",
-        "antwoord": "De `for`-regel. Daarin staat het begin, de stop en het volgende getal. Bij `while` zijn dat `teller = 3`, `while teller > 0:` en `teller = teller - 1`."
+        "antwoord": "De regel met `for`. Daarin zitten de start, de voorwaarde en de stap. Bij `while` zijn dat `teller = 3`, `while teller > 0:` en `teller = teller - 1`."
       },
       {
         "vraag": "Stel dat je bij `while` de regel `teller = teller - 1` vergeet. Wat gebeurt er?",
@@ -131,13 +131,13 @@
       },
       {
         "vraag": "Ga naar de laatste stap. Welke waarde heeft de teller links en rechts, en waarom verschillen ze?",
-        "antwoord": "Links 1, rechts 0. Bij `for` blijft de teller op het laatste getal uit de range staan. Bij `while` is de teller nog één keer met 1 verlaagd, en bij 0 is de voorwaarde onwaar geworden."
+        "antwoord": "Links 1, rechts 0. Bij `for` blijft de teller op het laatste getal van de range staan. Bij `while` is de teller nog één keer verlaagd, en bij 0 is de voorwaarde niet meer waar."
       },
       {
-        "vraag": "Zet het beginnetal op 5. Hoeveel stappen zijn er, en wat staat er in de uitvoer?",
-        "antwoord": "18 stappen (3 × 5 + 3). De uitvoer is 5, 4, 3, 2, 1 en Lift-off!. De lus draait 5 keer."
+        "vraag": "Zet het startgetal op 5. Hoeveel stappen zijn er, en wat staat er in de uitvoer?",
+        "antwoord": "18 stappen (3 × 5 + 3). De uitvoer is 5, 4, 3, 2, 1 en Start!. De lus draait 5 keer."
       }
     ],
-    "kern": "Een lus heeft altijd een begin, een stop en een vernieuwing. Bij `for` zitten ze samen in één regel; bij `while` schrijf je ze zelf op, en vergeet je de vernieuwing, dan stopt de lus nooit."
+    "kern": "Elke lus heeft een start, een voorwaarde en een stap. Bij `for` staan ze samen in één regel; bij `while` schrijf je ze zelf op, en vergeet je de stap, dan stopt de lus nooit."
   }
 ]
