@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Twee verzonnen fietsreserveer-apps naast elkaar: Zadel (A, warm) en Rit (B, zakelijk).
+ * Twee fietsreserveer-apps naast elkaar: Zadel (A, warm) en Rit (B, zakelijk).
  * Ze doen precies hetzelfde (3 schermen, 2 tikken) maar verschillen in vier ontwerpkeuzes.
  * Klik 1: foutscherm. Klik 2: klaarscherm. Klik 3 tot 6: de vier verschillen lichten op
  * (aanhef, kleur en vorm, foutmelding, bevestiging). Het beeld hangt alleen af van het
