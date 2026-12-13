@@ -2,17 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+> **Zo werkt een regelkring.** De **sensor** meet. De **regelaar** vergelijkt de meting met het **doel** en beslist. De **actuator** stuurt bij. Het **proces** is wat je wilt sturen. Wat de actuator doet, meet de sensor weer: dat is de **terugkoppeling**.
+>
+> Bij de kamer uit de les: de thermometer is de sensor, de functie `regel(temperatuur)` de regelaar, de verwarming de actuator en de kamer het proces.
 
-Een **regelkring** heeft een **sensor** (meet), een **regelaar** (vergelijkt met het **doel** en beslist), een **actuator** (stuurt bij) en een **proces** (wat je wilt sturen). Wat de actuator doet, meet de sensor weer: dat is de **terugkoppeling**.
+## Opdracht 1: de koelkast
 
-In de kamer van de les is de sensor een thermometer, de regelaar een functie `regel(temperatuur)`, de actuator de verwarming en het proces de kamer.
+Een koelkast moet op 5 graden blijven. Is het warmer dan 5 graden, dan gaat het koelen aan (1). Anders gaat het uit (0).
 
-## Opdracht 1: samen, de koelkast
-
-Een koelkast moet op 5 graden blijven. Als de temperatuur hoger is dan 5, gaat het koelen aan (1). Anders uit (0).
-
-**a.** (schrijven) Vul de lege plekken in.
+**a.** Vul de lege plekken in.
 
 ```python
 DOEL = 5
@@ -23,9 +21,9 @@ def regel(temperatuur):
     return .........
 ```
 
-**b.** (traceren) Vul de tabel in.
+**b.** Vul de tabel in.
 
-| meting (graden) | geeft regel | koeling |
+| meting (graden) | `regel` geeft | koelen |
 | --- | --- | --- |
 | 7,2 | | |
 | 5,0 | | |
@@ -34,31 +32,35 @@ def regel(temperatuur):
 
 ## Opdracht 2: regelkringen herkennen
 
-**a, b, c.** Vul de tabel in voor drie systemen.
+**a.** Vul de tabel in.
 
 | systeem | sensor | doel | actuator | proces |
 | --- | --- | --- | --- | --- |
-| **a.** cruisecontrol van een auto | | | | |
-| **b.** een lamp in een lokaal die het licht op één waarde houdt, ook als de zon schijnt | | | | |
-| **c.** een koelkast | | | | |
+| de cruisecontrol van een auto | | | | |
+| een lamp die het licht in een lokaal op één waarde houdt, ook als de zon schijnt | | | | |
+| een koelkast | | | | |
 
-**d.** Welke van deze systemen is een regelkring (er gaat een pijl terug van het resultaat naar de sensor) en welke een vast schema? Schrijf "kring" of "schema".
+**b.** Een regelkring meet het resultaat van wat hij doet. Een vast schema doet dat niet. Schrijf bij elk systeem "kring" of "schema".
 
 | systeem | kring of schema? |
 | --- | --- |
-| Een tuinlamp die om 18:00 aan en om 23:00 uit gaat, met een klok. | |
+| Een tuinlamp die met een klok om 18:00 aangaat en om 23:00 uit. | |
 | Een plantenbak die water pompt als de aarde droog is. | |
 | Een wasmachine die elke keer precies 40 minuten wast. | |
 
-**e.** (vwo) In de les deed een vast schema het goed op een gewone dag. Noem een voordeel van een vast schema boven een regelkring.
+**c.** (vwo) Noem een voordeel van een vast schema boven een regelkring.
+
+......................................................
 
 ## Opdracht 3: de regelaar volgen
 
-De regelaar van de verwarming (DOEL 20) krijgt de ruwe waarde van de sensor. De ijkpunten zijn 140 (0 graden) en 268 (40 graden): `graden = (ruw - 140) * 40 / 128`. Vul de tabel in. Rond de graden af op één decimaal.
+De verwarming heeft `DOEL = 20`. De regelaar krijgt de ruwe waarde van de sensor en rekent die om naar graden:
 
-**a.** (traceren) Vul de tabel in.
+`graden = (ruw - 140) * 40 / 128`
 
-| ruw | graden | geeft regel | verwarming |
+**a.** Vul de tabel in. Rond de graden af op één decimaal.
+
+| ruw | graden | `regel` geeft | verwarming |
 | --- | --- | --- | --- |
 | 188 | | | |
 | 204 | | | |
@@ -66,22 +68,52 @@ De regelaar van de verwarming (DOEL 20) krijgt de ruwe waarde van de sensor. De 
 | 200 | | | |
 | 236 | | | |
 
-**b.** (uitleggen, vwo, huiswerk) De echte temperatuur is 20 graden, maar de sensor heeft ruis en geeft soms 203 en soms 205. Wat geeft `regel` bij 203 en bij 205? Wat doet de verwarming als de metingen steeds wisselen tussen die twee? Welk middel uit M1.4 kun je gebruiken?
+**b.** (vwo) De kamer is precies 20 graden. Door ruis geeft de sensor soms 203 en soms 205. Wat geeft `regel` bij 203? En bij 205?
 
-## Opdracht 4: de kamer draaien (huiswerk, computer nodig)
+......................................................
 
-Zet `sim_microbit.py`, `kamer_wereld.py` en `regelkring.py` in één map en open `regelkring.py` (Thonny of een andere editor). Draai het. In de nabootsing is 1 seconde slapen 1 minuut in de kamer en het programma stopt na een uur.
+**c.** (vwo) Wat doet de verwarming als de metingen steeds wisselen tussen 203 en 205? Hoe los je dat op met wat je in M1.4 leerde?
 
-**a.** (traceren) Schrijf de vier getallen onder de tabel op: hoogste temperatuur, laagste na minuut 20, temperatuur na 60 minuten, hoe vaak de verwarming aan of uit gaat.
+......................................................
 
-**b.** (traceren) Verander `BUITEN = 10.0` in `BUITEN = 4.0` (een koude dag). Voorspel eerst: wordt het na een uur nog 20? Draai en schrijf de vier getallen op. Hoeveel verandert de regelaar zelf?
+## Opdracht 4: de kamer op de computer
 
-**c.** (traceren) Zet `BUITEN` terug op 10.0 en verander `DOEL = 20` in `DOEL = 22`. Wat is nu de temperatuur na een uur? Verandert de hoogste temperatuur ook met 2?
+Zet `sim_microbit.py`, `kamer_wereld.py` en `regelkring.py` in één map. Open `regelkring.py` en start het. Eén seconde slapen is in de kamer één minuut. Na een uur stopt het programma en print het vier getallen.
 
-## Opdracht 5: minder vaak meten (vwo, huiswerk, computer nodig)
+**a.** Schrijf de vier getallen op.
 
-**a.** (traceren) Verander `sleep(1000)` in `sleep(5000)`: het programma meet nu maar eens in de 5 minuten. Voorspel eerst: wordt het slingeren groter of kleiner? Draai en schrijf de vier getallen op.
+| hoogste temperatuur | laagste na minuut 20 | na 60 minuten | aan of uit gezet |
+| --- | --- | --- | --- |
+| | | | |
 
-**b.** (uitleggen) Leg uit wat je ziet. Denk aan wat de verwarming doet tussen twee metingen.
+**b.** Verander `BUITEN = 10.0` in `BUITEN = 4.0`: een koude dag. Voorspel eerst: wordt het na een uur nog 20 graden? Start het programma en schrijf de vier getallen op.
 
-**c.** (uitleggen) Bedenk een idee om het slingeren kleiner te maken zonder vaker te meten. Je hoeft het niet te programmeren. Schrijf in twee zinnen wat de regelaar dan anders doet.
+| hoogste temperatuur | laagste na minuut 20 | na 60 minuten | aan of uit gezet |
+| --- | --- | --- | --- |
+| | | | |
+
+**c.** Wat moest je in de regelaar veranderen om de koude dag aan te kunnen?
+
+......................................................
+
+**d.** Zet `BUITEN` terug op `10.0` en verander `DOEL = 20` in `DOEL = 22`. Hoe warm is het na een uur? Is de hoogste temperatuur ook 2 graden hoger dan bij a?
+
+......................................................
+
+## Opdracht 5: minder vaak meten (vwo)
+
+Je hebt hiervoor de computer nodig, zoals bij opdracht 4.
+
+**a.** Verander `sleep(1000)` in `sleep(5000)`. Het programma meet nu maar eens in de 5 minuten. Voorspel eerst: wordt het slingeren groter of kleiner? Start het programma en schrijf de vier getallen op.
+
+| hoogste temperatuur | laagste na minuut 20 | na 60 minuten | aan of uit gezet |
+| --- | --- | --- | --- |
+| | | | |
+
+**b.** Leg uit waarom het slingeren verandert. Denk aan wat de verwarming doet tussen twee metingen.
+
+......................................................
+
+**c.** Bedenk hoe de regelaar minder kan slingeren zonder vaker te meten. Schrijf in twee zinnen wat de regelaar dan anders doet. Programmeren hoeft niet.
+
+......................................................
