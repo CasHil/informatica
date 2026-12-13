@@ -4,11 +4,11 @@
     "dia": 5,
     "slug": "een-programma-met-de-hand-uitvoeren",
     "titel": "Een programma met de hand uitvoeren",
-    "intro": "Code lees je niet op het oog, want dan zie je vaak wat je verwacht te zien. Je voert hem uit zoals Python dat doet: regel voor regel, en per ronde schrijf je in een spoortabel op wat er verandert. Links staat een programma met een lijst en een lus, rechts de tabel en de uitvoer. Voorspel eerst wat het programma print en klik dan op **Volgende**.",
+    "intro": "Links staat een programma met een lijst en een lus, rechts de spoortabel en de uitvoer. Voorspel eerst wat het programma print en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Spoortabel",
-        "uitleg": "Een tabel waarin je een programma met de hand uitvoert. Elke kolom is een variabele (of een vraag uit een `if`), elke rij is één ronde van de lus. Zo zie je wat er echt gebeurt."
+        "uitleg": "Een tabel waarin je een programma met de hand uitvoert. Elke kolom is een variabele of de vraag van een `if`, elke rij is één ronde van de lus."
       },
       {
         "term": "Ronde",
@@ -17,12 +17,12 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Kijk naar de code en voorspel wat er op het scherm komt. Ga dan naar de laatste stap.",
+        "vraag": "Wat komt er op het scherm? Voorspel het en ga dan naar de laatste stap.",
         "antwoord": "10. Veel mensen zeggen 9, het grootste getal. Maar 10 staat niet eens in de lijst."
       },
       {
-        "vraag": "In welke rondes draait de `else`? Hoe zie je dat in de tabel?",
-        "antwoord": "In ronde 3 (`g` is 2) en ronde 5 (`g` is 5). In de kolom `g > t?` staat daar 'nee', en `t` wordt dan 1 groter in plaats van de waarde van `g`."
+        "vraag": "In welke rondes draait de `else`?",
+        "antwoord": "In ronde 3 (`g` is 2) en ronde 5 (`g` is 5). Daar staat 'nee' in de kolom `g > t?`, en `t` wordt 1 groter."
       },
       {
         "vraag": "Hoe wordt `t` 8 in ronde 3?",
@@ -30,21 +30,21 @@
       },
       {
         "vraag": "Waarom ging het mis bij wie 9 had?",
-        "antwoord": "Die herkende een patroon dat hij kende ('het grootste getal zoeken') en las de `else` niet. Sporen dwingt je elke regel te lezen."
+        "antwoord": "Wie 9 had, herkende 'het grootste getal zoeken' en las de `else` niet. Sporen dwingt je elke regel te lezen."
       }
     ],
-    "kern": "Wie een programma op het oog leest, ziet vaak wat hij verwacht. Met een spoortabel voer je het regel voor regel uit, en zie je wat er echt gebeurt."
+    "kern": "Wie een programma op het oog leest, ziet vaak wat hij verwacht. Met een spoortabel zie je wat er echt gebeurt."
   },
   {
     "component": "SpoorTabel",
     "dia": 10,
     "slug": "een-onbekende-functie-sporen",
     "titel": "Een onbekende functie sporen",
-    "intro": "Van een functie die je niet kent, kun je zonder te raden uitzoeken wat hij doet: voer hem uit met een voorbeeld en vul per ronde een spoortabel in. Elke variabele die verandert krijgt een kolom, en de vraag van de `if` ook. Hier roept regel 10 de functie `f` aan met een lijst van vijf getallen. Voorspel eerst wat er geprint wordt en klik dan op **Volgende**.",
+    "intro": "Regel 10 roept de functie `f` aan met een lijst van vijf getallen. Voorspel eerst wat er geprint wordt en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Spoortabel",
-        "uitleg": "Een tabel waarin je een programma met de hand uitvoert. Elke kolom is een variabele (of een vraag uit een `if`), elke rij is één ronde van de lus. Zo zie je wat er echt gebeurt."
+        "uitleg": "Een tabel waarin je een programma met de hand uitvoert. Elke kolom is een variabele of de vraag van een `if`, elke rij is één ronde van de lus."
       },
       {
         "term": "Ronde",
@@ -57,22 +57,22 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst wat het programma print. Ga dan naar de laatste stap.",
+        "vraag": "Wat print het programma? Voorspel het en ga dan naar de laatste stap.",
         "antwoord": "2."
       },
       {
-        "vraag": "Ga naar stap 5 (ronde 3). Waarom staat er `nee` in de kolom `x > v?`? De lijst begon toch met 4?",
+        "vraag": "Ga naar stap 5 (ronde 3). Waarom staat er `nee` in de kolom `x > v?`?",
         "antwoord": "`v` is intussen 7, en 2 is niet groter dan 7. Je vergelijkt met de waarde van nu, niet met die van het begin."
       },
       {
-        "vraag": "In welke rondes wordt `n` groter, en wat is er dan met `v`?",
-        "antwoord": "In ronde 2 (`x` is 7) en ronde 4 (`x` is 9). Dan wordt `n` 1 groter en krijgt `v` de waarde van `x`."
+        "vraag": "In welke rondes wordt `n` groter?",
+        "antwoord": "In ronde 2 (`x` is 7) en ronde 4 (`x` is 9). Dan krijgt `v` ook de waarde van `x`."
       },
       {
         "vraag": "Wat telt `n` eigenlijk?",
         "antwoord": "Hoe vaak er een getal komt dat groter is dan alle getallen daarvoor. Hier twee keer: 7 en 9."
       }
     ],
-    "kern": "Bij onbekende code kies je zelf de kolommen: elke variabele die verandert krijgt een kolom, en de vraag van de `if` ook. Door elke ronde in te vullen zie je wat de code doet."
+    "kern": "Bij onbekende code kies je zelf de kolommen: elke variabele die verandert, en de vraag van de `if`. Door elke ronde in te vullen zie je wat de code doet."
   }
 ]

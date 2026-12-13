@@ -77,13 +77,13 @@ print(t)
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Speel nu de computer. Werkblad, opdracht Ontdekken.
+Speel nu de computer. Werkblad, opdracht 1.
 
 </div>
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Ronde 1: twintig seconden, één getal op het wisbordje, tegelijk omhoog. Ik turf de antwoorden op het bord en zeg niet wat goed is. De meeste bordjes zeggen 9.
-Dan klikken. Ronde 2: in tweetallen het werkblad, opdracht Ontdekken b: regel voor regel, met de tabel. Drie minuten.
+Dan klikken. Ronde 2: in tweetallen het werkblad, opdracht 1b: regel voor regel, met de tabel. Drie minuten.
 Daarna opnieuw bordjes omhoog. Nu staat er bij de meesten 10. Ik turf weer, naast de eerste rij.
 Vraag: "Hetzelfde programma, twee antwoorden. Wat deed je de tweede keer anders?"
 -->
@@ -358,7 +358,7 @@ clicks: 1
 
 # Samen: spoor de functie g op het werkblad
 
-Opdracht 1. Eerst kijken, dan de tabel.
+Opdracht 2. Eerst kijken, dan de tabel.
 
 ```python {all}{lines:true}
 def g(rij):
@@ -384,13 +384,13 @@ Wat print het programma? Schrijf het getal op je wisbordje.
 </style>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:33), doel 2. Werkblad opdracht 1a tot en met 1c.
+BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:33), doel 2. Werkblad opdracht 2a tot en met 2c.
 1a klassikaal (eerst kijken): het programma begint op regel 10, er gaat een lijst van zes getallen in.
 Ronde 1 van de tabel vul ik op het bord in, de klas zegt voor (ik doe). Ronde 2 en 3 in tweetallen (wij doen). Ronde 4 tot en met 6 alleen (jij doet).
 Let op het verschil met f: p = x staat buiten de if. p verandert dus elke ronde.
 Dan klikken: het getal op het wisbordje. Goed is 2.
 Wie 0 schrijft, vergelijkt elke x met het eerste getal (3) en ziet niet dat p verandert. Wie 3 of meer schrijft, telt ook de stijgingen of leest < als >.
-Heeft minder dan 80% het goed, dan doen we ronde 4 tot en met 6 samen op het bord. Opdracht 2 wordt dan voor iedereen de eerste opdracht.
+Heeft minder dan 80% het goed, dan doen we ronde 4 tot en met 6 samen op het bord. Opdracht 3 wordt dan voor iedereen de eerste opdracht.
 -->
 
 ---
@@ -404,7 +404,7 @@ Kijk naar de kolommen p en k in je tabel.
 <Keuze :opties="['Geeft het kleinste getal terug', 'Telt getallen kleiner dan het eerste', 'Verhoogt k in een lus', 'Telt getallen lager dan het vorige']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:33 tot 0:35), doel 3. Werkblad opdracht 1d: eerst de eigen zin opschrijven, dan de letter op het wisbordje die er het meest op lijkt. Tegelijk omhoog, daarna klikken.
+CONTROLE 4 (0:33 tot 0:35), doel 3. Werkblad opdracht 2d: eerst de eigen zin opschrijven, dan de letter op het wisbordje die er het meest op lijkt. Tegelijk omhoog, daarna klikken.
 Goed is D: p is steeds het vorige getal, k telt de dalingen. In [3, 5, 4, 8, 6, 7] zijn dat er twee: van 5 naar 4 en van 8 naar 6.
 Wie A kiest, herkent het patroon "kleinste zoeken" en leest wat hij verwacht: het kleinste is 3, de uitvoer is 2.
 Wie B kiest, ziet niet dat p elke ronde verandert: er is geen getal kleiner dan 3.
@@ -416,25 +416,25 @@ Twee leerlingen lezen hun eigen naam voor g voor (1e), bijvoorbeeld tel_dalingen
 
 # Nu jij: lees zelf onbekende code
 
-- Havo: opdracht 2, dan 3
-- Vwo: opdracht 3, dan 4
+- Havo: opdracht 3, dan 4
+- Vwo: opdracht 4, dan 5
 - Eerste twee minuten: geen hulp
-- Vast? Hulpkaart, dan buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Alles op papier. Klaar? Opdracht 6. Ik kijk mee.
+Alles op papier. Klaar? Opdracht 7.
 
 </div>
 
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Anders begin ik opdracht 2 klassikaal.
-Ik zeg de zes punten: wat (de route; wie bij controle 3 of 4 onder de balk bleef, begint met mij aan opdracht 2), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Anders begin ik opdracht 3 klassikaal.
+Ik zeg de zes punten: wat (de route; wie bij controle 3 of 4 onder de balk bleef, begint met mij aan opdracht 3), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 7).
 Ik loop eerst langs de leerlingen die bij controle 3 een 0 hadden. Mijn vaste vraag over de taak: "Laat je tabel zien. Welke regel draait er na deze?" Over de aanpak vraag ik: "Hoe controleer je dat je tabel klopt?"
 Wie zegt "ik zie het zo wel": "Schrijf je voorspelling op, en maak dan de tabel. Klopt hij?"
-Huiswerk: havo opdracht 4a tot en met 4c, vwo opdracht 5.
+Huiswerk: havo opdracht 5a tot en met 5c, vwo opdracht 6.
 -->
 
 ---
