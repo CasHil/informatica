@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "een-keer-sturen",
     "titel": "Eén keer sturen",
-    "intro": "Een computer die een bericht stuurt over een slecht kanaal, moet rekenen op verlies. Zonder bevestiging weet de zender niet of er iets mis ging. Hier gaat een bericht van zes woorden, genummerd 0 tot en met 5, van de zender (links) via het kanaal (midden) naar de ontvanger (rechts). Klik op **Volgende**: de zender stuurt alle woorden één keer. Wat kwijtraakt, is geel en doorgestreept.",
+    "intro": "Een bericht van zes genummerde woorden gaat van de zender (links) via het kanaal (midden) naar de ontvanger (rechts). Klik op **Volgende**: de zender stuurt alle woorden één keer. Wat kwijtraakt, is geel en doorgestreept.",
     "begrippen": [
       {
         "term": "Bevestiging",
@@ -32,7 +32,7 @@
     "dia": 10,
     "slug": "bevestigen-en-opnieuw-sturen",
     "titel": "Bevestigen en opnieuw sturen",
-    "intro": "Een betrouwbare verbinding werkt met bevestigingen: de ontvanger meldt elk woord dat hij krijgt, en de zender stuurt alleen opnieuw wat nog niet bevestigd is. Hier gaan zes genummerde woorden over een slecht kanaal, en ook bevestigingen kunnen kwijtraken. Je ziet links de zender, rechts de ontvanger en in het midden het kanaal. Klik op **Volgende**: elke klik is een halve ronde, eerst stuurt de zender en dan antwoordt de ontvanger.",
+    "intro": "De ontvanger bevestigt elk woord dat hij krijgt, en de zender stuurt alleen opnieuw wat nog niet bevestigd is. Ook bevestigingen kunnen kwijtraken. Klik op **Volgende**: elke klik is een halve ronde.",
     "begrippen": [
       {
         "term": "Bevestiging",

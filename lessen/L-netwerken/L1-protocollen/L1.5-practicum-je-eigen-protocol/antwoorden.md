@@ -33,7 +33,7 @@ def zender(staat, ronde, bevestigd):
     return uit
 ```
 
-Zonder de twee instellingen is dit precies de zender van slide 13 (het venster en de time-out staan er dan niet in, of ze doen niets: venster 99 en time-out 1).
+Zonder de twee instellingen is dit precies de zender uit opdracht 1 (het venster en de time-out staan er dan niet in, of ze doen niets: venster 99 en time-out 1).
 
 ## Opdracht 1
 
@@ -77,11 +77,17 @@ Mijlpaal M2: 20 van 20 en minder dan 40 berichten: venster 1 tot en met 5 voldoe
 
 ## Opdracht 3
 
-**a.** (T2) De ontvanger bevestigt alleen pakketjes die hij nog niet had. Raakt een bevestiging kwijt, dan stuurt de zender het pakketje opnieuw, maar de ontvanger zwijgt omdat hij het al heeft. De zender krijgt nooit een bevestiging, wordt nooit klaar en haalt 60 rondes. Op "rustig" raakt niets kwijt, dus de eerste bevestiging komt altijd aan. Op "druk" lukt het soms (1 van 20) als er toevallig niets misgaat.
+**a.** (T2) De ontvanger bevestigt alleen pakketjes die hij nog niet had. Raakt een bevestiging kwijt, dan stuurt de zender het pakketje opnieuw, maar de ontvanger zwijgt omdat hij het al heeft. De zender krijgt nooit een bevestiging, wordt nooit klaar en haalt 60 rondes.
 
-**b.** (T2) De zender zegt te vroeg klaar (hier in ronde 3, ook als er nog iets open staat). Bij rondes 3,0 op alle kanalen zie je dat: elke run eindigt in dezelfde ronde, ook als het bericht nog niet compleet is. Wie "klaar" zet zonder te kijken of er iets open staat, slaagt alleen als er geen verlies is of het toevallig meezit.
+**b.** (T2) Op "rustig" raakt niets kwijt, dus de eerste bevestiging komt altijd aan. Op "druk" lukt het soms (1 van 20) als er toevallig niets misgaat.
 
-**c.** (T2) In de zender haalt `remove` een nummer weg dat al weg is: een bevestiging komt twee keer. Dat gebeurt op "ver weg" omdat de bevestiging er twee rondes over doet: de zender stuurt het pakketje in de tussentijd opnieuw, en beide bevestigingen komen later aan. De tweede bevestiging vindt het nummer niet meer in `open`. Oplossing: `if nummer in staat["open"]:` voor `remove` (regel 5 van slide 13).
+**c.** (T2) Bij rondes 3,0 op alle kanalen zie je dat: elke run eindigt in dezelfde ronde, ook als het bericht nog niet compleet is.
+
+**d.** (T2) De zender zegt te vroeg klaar (hier in ronde 3, ook als er nog iets open staat). Wie "klaar" zet zonder te kijken of er iets open staat, slaagt alleen als er geen verlies is of het toevallig meezit.
+
+**e.** (T2) In de zender haalt `remove` een nummer weg dat al weg is: een bevestiging komt twee keer. Oplossing: `if nummer in staat["open"]:` voor `remove` (regel 5 van de zender in opdracht 1).
+
+**f.** (T2) Dat gebeurt op "ver weg" omdat de bevestiging er twee rondes over doet: de zender stuurt het pakketje in de tussentijd opnieuw, en beide bevestigingen komen later aan. De tweede bevestiging vindt het nummer niet meer in `open`.
 
 ## Opdracht 4
 
@@ -120,9 +126,9 @@ Mijlpaal M3: voldoet aan time-out 3, 4 en 5 (alle onder 40).
 | druk | 20 van 20 | 10,4 | 34,0 |
 | ver weg | 20 van 20 | 12,9 | 32,8 |
 
-Op "wisselvallig" pakt het slecht uit: 17,4 rondes tegen 6,5 zonder instelling, omdat daar de bevestiging maar één ronde onderweg is en time-out 3 dus twee rondes te lang wacht. Op "druk" is de time-out 3 ook te lang (10,4 rondes tegen 6,6 met venster 4). Een goede leerling ziet dat één vaste instelling niet voor alle kanalen kan; echte protocollen meten en passen aan.
+**b.** (T2) Op "wisselvallig" pakt het slecht uit: 17,4 rondes tegen 6,5 zonder instelling, omdat daar de bevestiging maar één ronde onderweg is en time-out 3 dus twee rondes te lang wacht. Op "druk" is de time-out 3 ook te lang (10,4 rondes tegen 6,6 met venster 4). Een goede leerling ziet dat één vaste instelling niet voor alle kanalen kan; echte protocollen meten en passen aan.
 
-**b.** (I) Open antwoord. Controleer: het kanaal staat in de vorm (verlies, capaciteit, vertraging), de leerling noemt wat er zonder instelling gebeurt en welke instelling hij koos met welke getallen. Voorbeeld: `(0.5, 3, 1)`: zonder instelling 20 van 20 met 30,2 rondes en 216,2 berichten; met `timeout=3, venster=3` 18 van 20 met 74,2 berichten. Dat laatste is een mooi punt: het kost veel minder, maar het gaat niet meer altijd goed (te krap kost betrouwbaarheid).
+**c.** (I) Open antwoord. Controleer: het kanaal staat in de vorm (verlies, capaciteit, vertraging), de leerling noemt wat er zonder instelling gebeurt en welke instelling hij koos met welke getallen. Voorbeeld: `(0.5, 3, 1)`: zonder instelling 20 van 20 met 30,2 rondes en 216,2 berichten; met `timeout=3, venster=3` 18 van 20 met 74,2 berichten. Dat laatste is een mooi punt: het kost veel minder, maar het gaat niet meer altijd goed (te krap kost betrouwbaarheid).
 
 ## Exit-ticket
 
