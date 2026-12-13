@@ -31,7 +31,7 @@ Zoals in E1.7. Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit E1.7. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog, daarna klik ik.
 Goed: D. Zonder adres kan er geen pakketje met een Aan worden gemaakt, dus de browser meldt dat de server niet gevonden is.
-Wie A kiest, denkt dat een router namen kan oplossen: dat deed R1 in het rollenspel van E1.7 niet. Wie B kiest, vergeet dat Aan een adres moet zijn. Wie C kiest, denkt dat een computer adressen verzint: wie het netwerk beheert, geeft de adressen uit (L2.1).
+Wie A kiest, denkt dat een router namen kan oplossen: dat deed R1 in het rollenspel van E1.7 niet. Wie B kiest, vergeet dat Aan een adres moet zijn. Wie C kiest, denkt dat een computer zelf adressen bedenkt: wie het netwerk beheert, geeft de adressen uit (L2.1).
 Tweede vraag, mondeling, uit L1.4: "Wat gebeurt er met een pakketje als de rij van een router vol is?" (het valt weg). Ik wacht minstens drie seconden en kies een leerling met een naamstokje; een tweede leerling zegt het in eigen woorden. Wie "het wacht langer" zegt, denkt aan een rij die nooit vol raakt. Dan herhaal ik dat er een vast aantal plekken is. Dat heb ik straks nodig bij de loketten.
 Ik koppel door: "Er zijn ruim vierhonderd miljoen domeinnamen. Wie heeft het boek met al die namen?" (411,6 miljoen aan het eind van Q3 2026; het aantal wisselt per kwartaal; zie Materiaal.) Bron: Verisign, The Domain Name Industry Brief (DNIB), Q3 2026 (dnib.com).
 Heeft minder dan 80% het goed, dan ga ik één minuut terug naar het telefoonboek van E1.7.
@@ -189,7 +189,7 @@ clicks: 5
 <!--
 UITLEG stap 3 (0:24 tot 0:28). Eén nieuw idee: elk antwoord heeft een TTL (time to live), de tijd in seconden dat de resolver het mag onthouden. Hier 3600 seconden, dus een uur. Daarna vergeet hij het en vraagt opnieuw.
 Vóór elke klik voorspelt de klas: "Welk adres krijgt Noor?" De klas let op het tijdstip van de wijziging en dat van het einde van de TTL. Na klik 3 verklaart een leerling waarom Noor nog het oude adres krijgt. Klik 1: de resolver onthoudt .50 tot 11:00. Klik 2: om 10:20 verhuist de fietsclub naar .60. Klik 3: Noor vraagt om 10:30: de resolver heeft nog .50 onthouden en geeft dat. Klik 4: om 11:00 is de TTL op. Klik 5: Daan vraagt om 11:05: nu krijgt hij .60.
-Boodschap: een verhuizing werkt niet meteen overal. Wie snel wil verhuizen, zet de TTL vooraf laag. Daar gaat opdracht 3d over.
+Boodschap: een verhuizing werkt niet meteen overal. Wie snel wil verhuizen, zet de TTL vooraf laag. Daar gaan opdracht 3d en 3e over.
 Ik noem kort, zonder het uit te werken, dat de domeinserver de resolver niet laat weten dat er iets is veranderd.
 -->
 
@@ -240,11 +240,11 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1b klassikaal.
 - Havo: 2a-c, 3, 4
 - Vwo: 2c, 2d, 3, 5
 - Eerst twee minuten alleen, zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1d. Klaar? 3d.
+Lastig? Begin met 1d. Klaar? 3d en 3e.
 
 </div>
 
@@ -252,7 +252,7 @@ Lastig? Begin met 1d. Klaar? 3d.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Anders doe ik opdracht 1b klassikaal, daarna 1d als steun, en kort ik de tijd in tot 9 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d, daarna 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d en 3e, daarna 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
 -->

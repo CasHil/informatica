@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "waar-zet-je-nieuwe-regels",
     "titel": "Waar zet je nieuwe regels",
-    "intro": "In een functie hangen regels van elkaar af: wat een regel eerder deed, kan een latere regel overschrijven. Dezelfde nieuwe regels geven daarom een ander resultaat als je ze op een andere plek zet. Hier staat de functie `prijs(leeftijd, heeft_pas)` van een zwembad. Een volwassene betaalt 6 euro, een kind onder 12 jaar 4 euro en een pas geeft 1 euro korting. De nieuwe wens: kinderen onder 4 zijn gratis. Rechts staan vijf tests. Voorspel eerst welke tests mislukken en klik dan op **Volgende**.",
+    "intro": "Dit is `prijs(leeftijd, heeft_pas)` van een zwembad: een volwassene betaalt 6 euro, een kind onder 12 jaar 4 euro, en een pas geeft 1 euro korting. De wens: kinderen onder 4 zijn gratis. Voorspel welke van de vijf tests mislukken en klik dan op **Volgende**.",
     "begrippen": [
       {
         "term": "Overschrijven",
@@ -151,7 +151,7 @@
     "dia": 9,
     "slug": "de-plek-van-een-wens-vinden",
     "titel": "De plek van een wens vinden",
-    "intro": "Als je andermans code moet aanpassen, zoek je eerst in welke functie de verandering hoort. Je ziet hier een plattegrond van een programma dat een bon voor een zwembad print: per functie wat erin gaat, wat eruit komt en welke functies hij aanroept. De wens is: vanaf 5 personen 3 euro korting op het totaal. Klik op **Volgende** en kijk hoe je de plek vindt.",
+    "intro": "Dit is de plattegrond van een programma dat een bon voor een zwembad print: per functie wat erin gaat, wat eruit komt en welke functies hij aanroept. De wens: vanaf 5 personen 3 euro korting op het totaal. Klik op **Volgende** en kijk hoe je de plek vindt.",
     "begrippen": [
       {
         "term": "Functiekaart",
@@ -187,7 +187,7 @@
     "dia": 13,
     "slug": "een-wens-en-de-volgorde-van-regels",
     "titel": "Een wens en de volgorde van regels",
-    "intro": "Je past andermans functie aan, en je gebruikt de tests als vangnet: ze laten zien of je iets stukmaakt. Hier is `prijs(leeftijd, heeft_pas)` van een zwembad al aangepast: kinderen onder 4 zijn gratis. De nieuwe wens is dat iemand van 65 jaar of ouder 5 euro betaalt, en een pas geeft ook dan 1 euro korting. Links staat de code, rechts de tests. Klik op **Volgende** en kijk welke tests mislukken.",
+    "intro": "In `prijs(leeftijd, heeft_pas)` zijn kinderen onder 4 al gratis. De nieuwe wens: wie 65 jaar of ouder is, betaalt 5 euro, en een pas geeft ook dan 1 euro korting. Klik op **Volgende** en kijk welke tests mislukken.",
     "begrippen": [
       {
         "term": "Vangnet",
@@ -204,7 +204,7 @@
         "antwoord": "Na regel 6, vóór de pas. Alle tests zijn goed, ook die van Sam: een senior met pas betaalt 5 - 1 = 4."
       },
       {
-        "vraag": "De regel voor gratis (onder 4 jaar) staat onderaan, de regel voor senioren moet juist vóór de pas. Waarom?",
+        "vraag": "Waarom staat de regel voor gratis onderaan, en moet de regel voor senioren juist vóór de pas?",
         "antwoord": "De regel voor gratis moest de pas overschrijven: een peuter krijgt nooit geld toe. De regel voor senioren moet juist vóór de pas komen, want de pas hoort er nog van af te gaan."
       },
       {

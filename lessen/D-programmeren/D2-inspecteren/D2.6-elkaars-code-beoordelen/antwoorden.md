@@ -63,7 +63,7 @@ Wat leerlingen vaak vinden bij werkt: tekst waar een getal hoort (een `ValueErro
 
 ## Opdracht 4
 
-(T2) Eigen werk. Controle: in het logboek staat bij elke stap "groen", en bij een wens staat er een nieuwe test.
+(T2) Eigen werk. Controle: in het logboek slagen na elke stap alle tests, en bij een wens staat er een nieuwe test.
 
 ## Opdracht 5
 

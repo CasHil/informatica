@@ -329,16 +329,16 @@ Heeft minder dan 80% het goed, dan doen we 1d samen met de vier vragen. Het zelf
 
 - Wat: opdracht 2 en 3a, 3b, 3c
 - Hoe: alleen; eerste twee minuten geen hulp
-- Hulp: hulpkaart, dan je buur, dan ik
+- Hulp: eerst je buur, dan ik
 - Klaar? 3d, vwo ook 4, of 5
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst 1d samen met de klas.
-Ik zeg de zes punten: wat (opdracht 2 en 3a tot en met 3c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (3d, vwo ook 4, of 5 met een computer).
+Ik zeg de zes punten: wat (opdracht 2 en 3a tot en met 3c), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (3d, vwo ook 4, of 5 met een computer).
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3a tot en met 3c "Hoe controleer je dat?".
-Huiswerk: havo opdracht 3d (3 minuten); vwo opdracht 3d, 3e en 4 (ongeveer 13 minuten). Opdracht 5 is extra en heeft een computer nodig.
+Huiswerk: havo opdracht 3d (3 minuten); vwo opdracht 3d tot en met 3f en 4 (ongeveer 13 minuten). Opdracht 5 is extra en heeft een computer nodig.
 -->
 
 ---

@@ -31,7 +31,11 @@ Veelgemaakte fout: 10.0.0.6 (een collega van de beheerder) laten toelaten omdat 
 
 **d.** (I) De firewall leest alleen de koppen: Van (kop internet) en poort (kop transport). Poort 443 is toegestaan voor iedereen, en de inhoud is versleuteld, dus hij kan niet zien wat erin zit. Een aanvaller die zich aan de regels houdt, komt erdoor. Dit is de grens van de firewall.
 
-**e.** (T2) Regel 2 wordt: "toelaten, Van 10.0.0.0/24, poort 22". De /24 houdt de eerste drie getallen vast (10.0.0): de adressen 10.0.0.0 tot en met 10.0.0.255, dus 256 adressen. 10.0.1.5 heeft als derde getal 1 en valt er niet onder: regel 3 blokkeert. Met /22 blijven 22 bits vast: het derde getal mag 0 tot en met 3 zijn (10.0.0.0 tot en met 10.0.3.255), dus 10.0.1.5 wordt wel toegelaten (regel 2). Veelgemaakte fout: denken dat /24 24 adressen betekent (L2.1).
+**e.** (T2) Regel 2 wordt: "toelaten, Van 10.0.0.0/24, poort 22".
+
+**f.** (T2) De /24 houdt de eerste drie getallen vast (10.0.0): de adressen 10.0.0.0 tot en met 10.0.0.255, dus 256 adressen.
+
+**g.** (T2) Bij /24: nee. 10.0.1.5 heeft als derde getal 1 en valt er niet onder: regel 3 blokkeert. Bij /22: ja. Met /22 blijven 22 bits vast: het derde getal mag 0 tot en met 3 zijn (10.0.0.0 tot en met 10.0.3.255), dus 10.0.1.5 wordt wel toegelaten (regel 2). Veelgemaakte fout: denken dat /24 24 adressen betekent (L2.1).
 
 ## Opdracht 3
 
@@ -54,7 +58,9 @@ Veelgemaakte fout: 10.0.0.6 (een collega van de beheerder) laten toelaten omdat 
 | De VPN-aanbieder | niets (geen VPN) | met welke sites Sam praat |
 | De site zelf | het adres van Sam | het adres van de VPN-server |
 
-**b.** (T2) Handig: op een wifi die je niet vertrouwt, of om thuis op het schoolnetwerk te komen. Lost niets op: een site met een nepformulier (phishing), malware op de laptop zelf, of een aanbieder die zelf meekijkt. Een VPN maakt je ook niet anoniem: je vertrouwt nu de aanbieder.
+**b.** (T2) Op een wifi die je niet vertrouwt, of om thuis op het schoolnetwerk te komen.
+
+**c.** (T2) Een VPN lost niets op bij een site met een nepformulier (phishing), malware op de laptop zelf, of een aanbieder die zelf meekijkt. Een VPN maakt je ook niet anoniem: je vertrouwt nu de aanbieder.
 
 ## Opdracht 5
 
@@ -68,21 +74,29 @@ def beslis(pakket, regels):
 
 **a.** (T1) `toelaten` en `blokkeren` (uitvoer gecontroleerd met Python 3).
 
-**b.** (T2) Met de laatste regel bovenaan geeft elk pakketje `blokkeren`: de eerste regel die past, wint. De volgorde is alles. Draai het met de zes pakketjes van slide 4: allemaal blokkeren.
+**b.** (T2) Zie de code hierboven.
 
-**c.** (T2) Boven de laatste regel, bijvoorbeeld op plek 3: `{"actie": "toelaten", "van": "elk", "poort": 25}`. Eronder wordt hij nooit bereikt.
+**c.** (T2) Elk pakketje geeft `blokkeren`.
+
+**d.** (T2) De eerste regel die past, wint: de volgorde is alles. Draai het met de zes pakketjes van slide 4: allemaal blokkeren.
+
+**e.** (T2) Boven de laatste regel, bijvoorbeeld op plek 3: `{"actie": "toelaten", "van": "elk", "poort": 25}`. Eronder wordt hij nooit bereikt.
 
 ## Opdracht 6
 
-**a.** (I) De browser controleert of het certificaat is ondertekend door een instantie die hij kent, en of de naam in het certificaat gelijk is aan de naam van de site. Een eigen sleutelpaar van de tussenman heeft geen handtekening van zo'n instantie op de naam van de bank, dus de browser weigert.
+**a.** (I) De browser controleert of het certificaat is ondertekend door een instantie die hij kent, en of de naam in het certificaat gelijk is aan de naam van de site.
 
-**b.** (I) Dan kan een nepsite een geldig slotje op de naam van de bank krijgen. Het vertrouwen in het slotje rust op de instanties; als één faalt, klopt de belofte niet meer, en browsers kunnen zo'n instantie dan niet meer vertrouwen.
+**b.** (I) Een eigen sleutelpaar van de tussenman heeft geen handtekening van zo'n instantie op de naam van de bank, dus de browser weigert.
 
-**c.** (I) Een VPN beveiligt alleen het stuk tussen jou en de VPN-server. Wat daarna gebeurt, tussen de VPN-server en de site, valt er niet onder; dat moet TLS doen.
+**c.** (I) Dan kan een nepsite een geldig slotje op de naam van de bank krijgen.
+
+**d.** (I) Het vertrouwen in het slotje rust op de instanties; als één faalt, klopt de belofte niet meer, en browsers kunnen zo'n instantie dan niet meer vertrouwen.
+
+**e.** (I) Een VPN beveiligt alleen het stuk tussen jou en de VPN-server. Wat daarna gebeurt, tussen de VPN-server en de site, valt er niet onder; dat moet TLS doen.
 
 ## Exit-ticket
 
 1. (T1) Doel 1. Bijvoorbeeld "toelaten, Van elk, poort 443", met als laatste regel "blokkeren, Van elk, elke poort". Veelgemaakte fouten: de blokkeerregel bovenaan zetten (dan wordt alles geblokkeerd), of geen laatste regel schrijven.
 2. (R) Doel 2. Versleuteld, niet veranderd en de naam klopt. Bonus: het slotje zegt niet dat de site te vertrouwen is. Veelgemaakte fouten: "de site is veilig" of "er zit geen virus op".
 3. (T1) Doel 3. Wie meekijkt verschuift van de wifi naar de VPN-aanbieder; een VPN maakt een site niet veiliger en je niet anoniem. Veelgemaakte fouten: "dan ziet niemand meer wat ik doe" of "dan ben ik beschermd tegen virussen".
-4. Eigen antwoord, geen label. Ik gebruik deze antwoorden voor het begin van L4.3.
+4. Eigen antwoord, geen label. Gebruik deze antwoorden voor het begin van L4.3.

@@ -61,13 +61,15 @@ Veelgemaakte fouten:
 
 Wie 19 en 1 kiest in plaats van 19.99 en 0.01, heeft het ook goed: het gaat om een waarde aan elke kant van de grens.
 
-**d.** (T2) Rij 3. Regel 4 is fout: `if bedrag > 20:` moet `if bedrag >= 20:` zijn. De eis zegt "20 euro of meer".
+**d.** (T2) Rij 3: bij 20 euro.
 
-**e.** (I) "Hij werkt." Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand.
+**e.** (T2) Regel 4: `if bedrag > 20:` moet `if bedrag >= 20:` zijn. De eis zegt "20 euro of meer".
+
+**f.** (I) "Hij werkt." Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand.
 
 ## Opdracht 3
 
-**a.** (T1) De eerste twee beweringen zijn waar: er gebeurt niets. De derde is niet waar (`verzendkosten(20)` geeft 4): het programma stopt op regel 10 met een `AssertionError`. `Alle tests geslaagd` komt niet op het scherm, en de test met −5 wordt niet meer uitgevoerd.
+**a.** (T1) De eerste twee beweringen zijn waar: er gebeurt niets. De derde is niet waar (`verzendkosten(20)` geeft 4): het programma stopt op regel 10 met een `AssertionError`. `Alle tests geslaagd` komt niet op het scherm; ook de test met −5 wordt niet meer uitgevoerd.
 
 ```text
 Traceback (most recent call last):
@@ -77,7 +79,7 @@ Traceback (most recent call last):
 AssertionError
 ```
 
-**b.** (T1) Na het herstel (`>=` op regel 4) print het programma `Alle tests geslaagd`.
+**b.** (T1) De voorspelling klopt als de leerling regel 10 en een `AssertionError` had. Na het herstel (`>=` op regel 4) print het programma `Alle tests geslaagd`.
 
 **c.** (T2) Bijvoorbeeld:
 
@@ -108,11 +110,11 @@ Veelgemaakte fouten: bij a denken dat alle vier de asserts worden uitgevoerd en 
 
 Bij rij 3 valt één 4 af: (4 + 9) / 2 = 6,5. Wie 9.0 verwacht, laat beide vieren vallen; de eis zegt "het laagste cijfer", en dat is er één.
 
-Het gaat mis bij rij 6: een uitvoeringsfout. `len(cijfers) - 1` is 0.
+**c.** (T2) Bij rij 6: een uitvoeringsfout. `len(cijfers) - 1` is 0.
 
-**c.** (I) De eis zegt er niets over. Als het enige cijfer niet meetelt, blijft er niets over om een gemiddelde van te nemen. De test heeft een gat in de eis gevonden. Goede voorstellen: "bij één cijfer is dat cijfer het eindcijfer", of "de functie werkt alleen voor twee of meer cijfers en geeft anders -1". Daarna pas de functie aan de eis aan, met een `if` bovenaan.
+**d.** (I) De eis zegt er niets over. Als het enige cijfer niet meetelt, blijft er niets over om een gemiddelde van te nemen. De test heeft een gat in de eis gevonden. Goede voorstellen: "bij één cijfer is dat cijfer het eindcijfer", of "de functie werkt alleen voor twee of meer cijfers en geeft anders -1". Daarna pas de functie aan de eis aan, met een `if` bovenaan.
 
-**d.** (T2)
+**e.** (T2)
 
 ```python
 assert eindcijfer([6, 4, 8]) == 7.0
@@ -120,7 +122,7 @@ assert eindcijfer([4, 4, 9]) == 6.5
 assert eindcijfer([6, 8]) == 8.0
 ```
 
-**e.** (I) De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer.
+**f.** (I) De lege lijst `[]`. Dan stopt de functie al op regel 2 met `IndexError: list index out of range`: er is geen eerste cijfer.
 
 ## Opdracht 5
 
@@ -163,9 +165,13 @@ Dit is wat D1.3 beloofde: een programma dat de invoer controleert en het opnieuw
 
 ## Opdracht 6
 
-**a.** (I) De eerste bewering is waar. De tweede niet: het programma stopt met een `AssertionError` op regel 5. `print(gemiddelde(0.1, 0.2))` laat `0.15000000000000002` zien. De functie is goed; de test vergelijkt een kommagetal te precies. Met `assert round(gemiddelde(0.1, 0.2), 2) == 0.15` slaagt de test.
+**a.** (I) De eerste bewering is waar. De tweede niet: het programma stopt met een `AssertionError` op regel 5.
 
-**b.** (T2) Eigen werk. Let bij het nabespreken op: komt verwacht uit de eis, en zit er bij elke grens een paar?
+**b.** (I) `0.15000000000000002`. De functie is goed; de test vergelijkt een kommagetal te precies.
+
+**c.** (T2) `assert round(gemiddelde(0.1, 0.2), 2) == 0.15`. Daarmee slaagt de test.
+
+**d.** (T2) Eigen werk. Let bij het nabespreken op: komt verwacht uit de eis, en zit er bij elke grens een paar?
 
 ## Controlevragen op de slides
 

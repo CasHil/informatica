@@ -52,7 +52,7 @@ Veelgemaakte fouten: `is_senior(persoon)` op regel 37 (de functie wil een leefti
 
 ## Opdracht 2
 
-Het logboek na stap 8: elke rij groen. De regels die veranderen (nummers van het werkblad):
+Het logboek na stap 8: na elke stap slagen alle tests. De regels die veranderen (nummers van het werkblad):
 
 | stap | wat ik veranderde |
 | --- | --- |
@@ -107,15 +107,13 @@ En `is_kind`, `is_senior` en regel 32 gebruiken ze. Dankzij opdracht 2 staat elk
 ```python
 def prijs_van(persoon):
     return prijs(persoon["leeftijd"], persoon["pas"])
-
-assert prijs_van(familie[0]) == 5
 ```
 
-`familie[0]` is Noor: 41 jaar, met pas, dus 6 min 1 is 5. Ook goed: een test met een eigen dictionary, zoals `prijs_van({"naam": "Sem", "leeftijd": 8, "pas": False}) == 4`.
+**b.** (T2) `assert prijs_van(familie[0]) == 5`. `familie[0]` is Noor: 41 jaar, met pas, dus 6 min 1 is 5. Ook goed: een test met een eigen dictionary, zoals `prijs_van({"naam": "Sem", "leeftijd": 8, "pas": False}) == 4`.
 
-**b.** (T2) Drie stappen: de functie met de test, regel 18, regel 41. Na elke stap alle tests.
+**c.** (T2) Drie stappen: de functie met de test, regel 18, regel 41. Na elke stap alle tests.
 
-**c.** (I) Geen goed idee. Een nieuwe functie maakt het programma beter als hij dubbele code weghaalt (de vraag staat dan op één plek), of als zijn naam iets zegt wat je niet direct aan de code ziet (`is_kind` leest beter dan `leeftijd < 12`). `bedrag = bedrag - 1` staat maar op één plek en is al duidelijk; een functie maakt het programma alleen langer, en de lezer moet springen. Herschrijven is klaar als de volgende wens klein is en een lezer de code snapt, niet als er niets meer te veranderen valt.
+**d.** (I) Geen goed idee. Een nieuwe functie maakt het programma beter als hij dubbele code weghaalt (de vraag staat dan op één plek), of als zijn naam iets zegt wat je niet direct aan de code ziet (`is_kind` leest beter dan `leeftijd < 12`). `bedrag = bedrag - 1` staat maar op één plek en is al duidelijk; een functie maakt het programma alleen langer, en de lezer moet springen. Herschrijven is klaar als de volgende wens klein is en een lezer de code snapt, niet als er niets meer te veranderen valt.
 
 ## Opdracht 5
 

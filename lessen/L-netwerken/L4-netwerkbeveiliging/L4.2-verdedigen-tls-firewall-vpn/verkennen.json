@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "een-firewall-met-regels",
     "titel": "Een firewall met regels",
-    "intro": "Een **firewall** staat tussen je netwerk en de rest van het internet. Hij heeft een lijstje regels en gebruikt voor elk pakketje de eerste regel die past: toelaten of blokkeren. Een pakketje heeft een afzender (**Van**) en een **poort**. Hier staan drie regels en acht pakketjes. Klik op **Volgende** voor het volgende pakketje en voorspel eerst of het wordt toegelaten.",
+    "intro": "Een **firewall** gebruikt voor elk pakketje de eerste regel die past: toelaten of blokkeren. Hij kijkt naar de afzender (**Van**) en de **poort**. Klik op **Volgende** voor het volgende pakketje, en voorspel eerst of het wordt toegelaten.",
     "begrippen": [
       {
         "term": "Poort",
@@ -33,14 +33,14 @@
         "antwoord": "Vier: nummer 1, 3, 5 en 7. De andere vier worden geblokkeerd door regel 3."
       }
     ],
-    "kern": "Een firewall gebruikt de eerste regel die past. De volgorde van de regels is dus even belangrijk als de regels zelf, en de laatste regel 'blokkeer alles' vangt de rest op."
+    "kern": "Een firewall gebruikt de eerste regel die past, dus de volgorde telt. De laatste regel 'blokkeer alles' vangt de rest op."
   },
   {
     "component": "SlotBeeld",
     "dia": 9,
     "slug": "het-slotje-in-de-adresbalk",
     "titel": "Het slotje in de adresbalk",
-    "intro": "Het slotje in de adresbalk van je browser laat zien dat je met een site verbonden bent via **HTTPS**. Veel mensen denken dat het slotje betekent dat de site te vertrouwen is, maar dat zegt het niet. Klik op **Volgende**: bij elke stap komt er één ding bij dat het slotje wel of niet garandeert, met erachter tegen welke aanval dat helpt. De laatste stap laat een ander adres zien.",
+    "intro": "Het slotje in de adresbalk laat zien dat je via **HTTPS** met een site verbonden bent. Klik op **Volgende**: bij elke stap komt er iets bij dat het slotje wel of niet belooft, en tegen welke aanval dat helpt. De laatste stap laat een ander adres zien.",
     "begrippen": [
       {
         "term": "HTTPS",
@@ -83,7 +83,7 @@
     "dia": 11,
     "slug": "wat-een-vpn-doet",
     "titel": "Wat een VPN doet",
-    "intro": "Op openbare wifi, bijvoorbeeld in een café, kunnen anderen zien naar welke sites je surft. Een **VPN** stuurt je verkeer versleuteld door een tunnel naar een VPN-server, en pas van daaruit naar de site. Je ziet jezelf, wie er onderweg zit en wat ieder van hen ziet. Klik op **Volgende**: eerst zonder VPN, dan met VPN en dan de vraag wie je nu moet vertrouwen.",
+    "intro": "Een **VPN** stuurt je verkeer versleuteld door een tunnel naar een VPN-server, en pas van daaruit naar de site. Je ziet wie er onderweg zit en wat ieder ziet. Klik op **Volgende**: eerst zonder VPN, dan met VPN.",
     "begrippen": [
       {
         "term": "VPN",

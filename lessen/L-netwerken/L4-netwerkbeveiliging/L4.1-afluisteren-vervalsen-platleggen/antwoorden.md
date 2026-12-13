@@ -6,14 +6,14 @@
 | --- | --- | --- | --- | --- |
 | a (T1) | Op de open wifi, aan het begin van de route | Leest mee | Vertrouwelijkheid | Passief: niemand merkt het |
 | b (T1) | Op de route, bij een tussenstation | Verandert de betaalopdracht | Integriteit | Actief: het bedrag of rekeningnummer klopt niet |
-| c (T2) | Bij de afzender: het Van is verzonnen | Vervalst de afzender | Integriteit (het bericht is niet van wie het zegt) | Actief. Dit is een voorbeeld van social engineering (F4.1): het gaat ook om de mens |
+| c (T2) | Bij de afzender: het Van is vervalst | Vervalst de afzender | Integriteit (het bericht is niet van wie het zegt) | Actief. Dit is een voorbeeld van social engineering (F4.1): het gaat ook om de mens |
 | d (T2) | Op de wifi: de aanvaller is de wifi | Is de tussenman: leest en kan veranderen | Vertrouwelijkheid en integriteit | Actief mogelijk; hij kan ook alleen meelezen |
 
 Controle 5 (slide 16) is opdracht 1d: antwoord C. Een leerling die alleen "vertrouwelijkheid" schrijft, mist dat de tussenman ook kan veranderen.
 
 ## Opdracht 2
 
-(T2) Voorbeeldantwoorden; er zijn meer goede.
+**a.** (T2) Voorbeeldantwoorden; er zijn meer goede.
 
 | Plek | Wie kan daar zitten? | Wat kan hij doen? |
 | --- | --- | --- |
@@ -22,7 +22,9 @@ Controle 5 (slide 16) is opdracht 1d: antwoord C. Een leerling die alleen "vertr
 | Tussenrouters | Iemand die een router beheert of overneemt | Lezen, veranderen of tegenhouden |
 | Server van de winkel | De beheerder, of iemand die de server overneemt | Alle gegevens zien, veranderen of uitzetten |
 
-Zelf het beste in de hand: de wifi-router thuis (wachtwoord, updates). Het slechtst: de tussenrouters, die zijn van anderen.
+**b.** (T2) De wifi-router thuis: wachtwoord en updates heb je zelf in de hand.
+
+**c.** (T2) De tussenrouters: die zijn van anderen.
 
 Wat telt: elke plek een bruikbare aanvaller en een kloppende handeling; de leerling gebruikt lezen, veranderen en tegenhouden.
 
@@ -41,7 +43,9 @@ Wat telt: elke plek een bruikbare aanvaller en een kloppende handeling; de leerl
 - Veel van die afzenders zijn besmette apparaten van gewone mensen, die zelf niet weten dat ze meedoen.
 - Blokkeer je een heel netwerk (een /24 uit L2.1) in plaats van losse adressen, dan sluit je ook de onschuldige gebruikers in dat netwerk buiten.
 
-**e.** (I) Aanval 1: 5050 : 200 = 25,25, dus 26 servers. Aanval 2: 10 050 : 200 = 50,25, dus 51 servers. De aanvaller kan het aantal nepverzoeken veel goedkoper opschroeven dan de beheerder servers kan betalen. Meer servers helpt tegen kleine aanvallen, niet tegen elke aanval. (De cloud van L3.1 geeft je snel meer servers; je betaalt ze wel.)
+**e.** (I) Aanval 1: 5050 : 200 = 25,25, dus 26 servers. Aanval 2: 10 050 : 200 = 50,25, dus 51 servers.
+
+**f.** (I) De aanvaller kan het aantal nepverzoeken veel goedkoper opschroeven dan de beheerder servers kan betalen. Meer servers helpt tegen kleine aanvallen, niet tegen elke aanval. (De cloud van L3.1 geeft je snel meer servers; je betaalt ze wel.)
 
 ## Opdracht 4
 
@@ -55,14 +59,15 @@ Wat telt: elke plek een bruikbare aanvaller en een kloppende handeling; de leerl
 
 **a.** (T1) `1.0`, `0.04`, `0.02`.
 
-**b.** (T2) Tot 150 nepverzoeken per seconde: 50 + 150 = 200, precies de capaciteit. Daarboven valt een deel weg. De lus met stappen van 10 laat 160 als eerste met verlies zien, dus 150 is de laatste waarbij niemand iets merkt. Controle met `aandeel(200, 50, 150)`: 1.0, en `aandeel(200, 50, 151)`: iets minder dan 1.
+**b.** (T1) Zie a.
 
-**c.** (I) Bijvoorbeeld: in het echt valt niets precies willekeurig weg; de server kan trager worden voor iedereen; echte klanten proberen het opnieuw (L1.3) en maken de volle rij nog voller (L1.4); en de functie zegt niets over wie de nepverzoeken zijn.
+**c.** (T2) Tot 150 nepverzoeken per seconde: 50 + 150 = 200, precies de capaciteit. Daarboven valt een deel weg. De lus met stappen van 10 laat 160 als eerste met verlies zien, dus 150 is de laatste waarbij niemand iets merkt. Controle met `aandeel(200, 50, 150)`: 1.0, en `aandeel(200, 50, 151)`: iets minder dan 1.
 
+**d.** (I) Bijvoorbeeld: in het echt valt niets precies willekeurig weg; de server kan trager worden voor iedereen; echte klanten proberen het opnieuw (L1.3) en maken de volle rij nog voller (L1.4); en de functie zegt niets over wie de nepverzoeken zijn.
 
 ## Exit-ticket
 
 1. (T1) Doel 1. Lezen (vertrouwelijkheid, passief), veranderen (integriteit, actief) en tegenhouden (beschikbaarheid, actief). Vervalsen (integriteit, actief) mag als vierde. Veelgemaakte fouten: "veranderen" bij vertrouwelijkheid zetten, tegenhouden bij integriteit zetten, of alleen "hacken" schrijven zonder handeling of eigenschap.
 2. (R) Doel 2. De afzender vult het Van zelf in en niemand onderweg controleert het. Veelgemaakte fouten: "omdat het versleuteld moet zijn" (dat is een andere maatregel, L4.2) of "omdat de aanvaller het wachtwoord kent".
 3. (T2) Doel 3. Echte klanten en nepverzoeken zien er hetzelfde uit: veel pakketjes tegelijk. Het verschil is de bedoeling, niet de vorm. Veelgemaakte fouten: "een aanval is altijd groot" of "een drukke dag komt van één afzender".
-4. Eigen antwoord, geen label. Ik gebruik deze antwoorden voor het begin van L4.2.
+4. Eigen antwoord, geen label. Gebruik deze antwoorden voor het begin van L4.2.

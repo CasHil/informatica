@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /**
  * De drie soorten fouten in een programma, en wanneer je ze merkt: een syntaxfout (Python wil het
- * programma niet eens starten), een runtimefout (het programma start, doet een stuk en stopt met
- * een foutmelding) en een logische fout (het programma loopt helemaal door, maar het antwoord
+ * programma niet eens starten), een uitvoeringsfout (het programma start, doet een stuk en stopt met
+ * een foutmelding) en een denkfout (het programma loopt helemaal door, maar het antwoord
  * klopt niet en niemand meldt iets). Bovenaan een tijdlijn met de plek waar je de fout ziet.
  * Vier stappen: de tijdlijn, en dan elk soort fout. Het beeld hangt alleen af van het kliknummer.
  *
@@ -26,17 +26,17 @@ const FASEN = ['Je schrijft de code', 'Python leest de code', 'Python voert de c
 const KAARTEN = [
   { naam: 'Syntaxfout', fase: 1, code: ['print("Hallo"'], uit: ["SyntaxError: '(' was never closed"], uitStijl: 'fout',
     wanneer: 'Voordat het programma start', wie: 'Python vindt hem, nog vóór de eerste regel draait.' },
-  { naam: 'Runtimefout', fase: 2, code: ['print("Hallo")', 'leeftijd = int("vijftien")', 'print(leeftijd)'], uit: ['Hallo', "ValueError: invalid literal for int() with base 10: 'vijftien'"], uitStijl: 'fout',
+  { naam: 'Uitvoeringsfout', fase: 2, code: ['print("Hallo")', 'leeftijd = int("vijftien")', 'print(leeftijd)'], uit: ['Hallo', "ValueError: invalid literal for int() with base 10: 'vijftien'"], uitStijl: 'fout',
     wanneer: 'Tijdens het uitvoeren', wie: 'Python meldt hem, midden in het programma.' },
-  { naam: 'Logische fout', fase: 3, code: [`cijfer1 = ${c1}`, `cijfer2 = ${c2}`, 'gemiddelde = cijfer1 + cijfer2 / 2', 'print(gemiddelde)'], uit: [pyFloat(fout)], uitStijl: 'goed',
+  { naam: 'Denkfout', fase: 3, code: [`cijfer1 = ${c1}`, `cijfer2 = ${c2}`, 'gemiddelde = cijfer1 + cijfer2 / 2', 'print(gemiddelde)'], uit: [pyFloat(fout)], uitStijl: 'goed',
     wanneer: 'Pas bij het resultaat', wie: 'Python merkt niets. Jij moet zien dat het antwoord niet klopt.' },
 ]
 const TEKST = computed(() => [
-  'Een programma kan op drie momenten misgaan. Hieronder zie je de weg van code naar resultaat. Bij elke soort fout kijken we waar die weg stokt, en wie het doorheeft.',
+  'Een programma kan op drie momenten misgaan. Hieronder zie je de weg van code naar resultaat. Bij elke soort fout zie je waar het misgaat, en wie het merkt.',
   'Bij een **syntaxfout** klopt de schrijfwijze niet: hier ontbreekt het haakje sluiten. Python snapt de regel niet en weigert het hele programma te starten. Er verschijnt niets op het scherm behalve de melding.',
-  'Een **runtimefout** valt pas op als de regel draait. "Hallo" verschijnt nog wel, maar `int("vijftien")` kan geen getal maken. Python stopt midden in het programma en zegt op welke regel en waarom.',
-  `Een **logische fout** geeft geen melding. Het programma loopt netjes door en laat ${pyFloat(fout)} zien, maar het gemiddelde van ${c1} en ${c2} is ${pyFloat(goed)}. Door de ontbrekende haakjes deelt Python eerst ${c2} door 2 en telt dan ${c1} erbij op. Alleen jij kunt zien dat het antwoord niet klopt.`,
-  'Samen: een syntaxfout merk je voor de run, een runtimefout tijdens de run met een melding, en een logische fout pas als je het resultaat bekijkt, zonder melding. Hoe later je een fout merkt, hoe meer je zelf moet zoeken.',
+  'Een **uitvoeringsfout** merk je pas als de regel draait. "Hallo" verschijnt nog wel, maar `int("vijftien")` kan geen getal maken. Python stopt midden in het programma en zegt op welke regel en waarom.',
+  `Een **denkfout** geeft geen melding. Het programma loopt netjes door en laat ${pyFloat(fout)} zien, maar het gemiddelde van ${c1} en ${c2} is ${pyFloat(goed)}. Door de ontbrekende haakjes deelt Python eerst ${c2} door 2 en telt dan ${c1} erbij op. Alleen jij kunt zien dat het antwoord niet klopt.`,
+  'Samen: een syntaxfout merk je vóór de start, een uitvoeringsfout onderweg met een melding, en een denkfout pas als je het resultaat bekijkt, zonder melding. Hoe later je een fout merkt, hoe meer je zelf moet zoeken.',
 ][stap.value])
 const delen = computed(() => TEKST.value.split(/(`[^`]+`|\*\*[^*]+\*\*)/).filter(Boolean).map((t) => (
   t.startsWith('`') ? { k: 'c', t: t.slice(1, -1) } : t.startsWith('**') ? { k: 'b', t: t.slice(2, -2) } : { k: 't', t })))

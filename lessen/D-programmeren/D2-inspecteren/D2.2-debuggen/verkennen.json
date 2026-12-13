@@ -4,11 +4,11 @@
     "dia": 9,
     "slug": "een-foutmelding-lezen",
     "titel": "Een foutmelding lezen",
-    "intro": "Als een programma crasht, laat Python een foutmelding zien. Die lijkt lang en ingewikkeld, maar ze is op een vaste manier opgebouwd: onderaan staat wat er misging, en erboven staat welke regels op elkaar volgden tot het misging. Links staat een programma, rechts de foutmelding die het geeft. Klik op **Volgende** en lees de melding van onder naar boven.",
+    "intro": "Links staat een programma, rechts de foutmelding die het geeft. Onderaan de melding staat wat er misging, erboven welke aanroepen eraan voorafgingen. Klik op **Volgende** en lees de melding van onder naar boven.",
     "begrippen": [
       {
         "term": "Traceback",
-        "uitleg": "De lijst met regels in een foutmelding: wie wie aanriep tot het misging. De onderste regel is de laatste aanroep."
+        "uitleg": "De lijst met blokken in een foutmelding: welke aanroep welke functie startte, tot het misging. Het onderste blok is de laatste aanroep."
       },
       {
         "term": "ZeroDivisionError",
@@ -30,25 +30,25 @@
       },
       {
         "vraag": "Waar zit de oorzaak: waar het stukging, of waar het begon?",
-        "antwoord": "De plek waar het stukgaat is niet altijd de plek waar de fout zit. De melding geeft je het spoor van aanroepen terug, tot de aanroep met de lege lijst."
+        "antwoord": "Waar het programma stukgaat, zit niet altijd de fout. De melding geeft je het spoor van aanroepen terug, tot de aanroep met de lege lijst."
       }
     ],
-    "kern": "Lees een foutmelding van onder naar boven. Onderaan staat wat er misging, en daarboven staat wie wie aanriep, tot je bij de oorzaak komt."
+    "kern": "Lees een foutmelding van onder naar boven. Onderaan staat wat er misging, daarboven wie wie aanriep, tot je bij de oorzaak komt."
   },
   {
     "component": "FoutZoeker",
     "dia": 11,
     "slug": "een-denkfout-opsporen",
     "titel": "Een denkfout opsporen",
-    "intro": "Soms draait een programma zonder foutmelding en geeft het toch een verkeerd antwoord. Dat heet een denkfout: de code doet wat er staat, maar niet wat je bedoelde. Zo'n fout vind je niet door te staren, maar in vijf vaste stappen. Hier moet een functie het eindcijfer berekenen, waarbij het laagste cijfer niet meetelt. Klik op **Volgende** en volg de stappen bovenin.",
+    "intro": "Deze functie moet het eindcijfer berekenen zonder het laagste cijfer, maar geeft een verkeerd antwoord zonder foutmelding. Zo'n denkfout zoek je in vijf vaste stappen. Klik op **Volgende** en volg de stappen bovenin.",
     "begrippen": [
       {
         "term": "Denkfout",
-        "uitleg": "Een fout waarbij het programma gewoon draait, maar een verkeerd antwoord geeft. Python geeft geen foutmelding, want de code is zelf in orde."
+        "uitleg": "Een fout waarbij het programma gewoon draait, maar een verkeerd antwoord geeft. Python geeft geen melding."
       },
       {
-        "term": "Print als sonde",
-        "uitleg": "Een extra `print` die je halverwege het programma zet om te zien wat er op dat moment in de variabelen zit. Zo weet je of de code tot daar goed is."
+        "term": "Print halverwege",
+        "uitleg": "Een extra `print` die laat zien wat er op dat moment in de variabelen zit. Klopt hij, dan is de code tot daar goed."
       }
     ],
     "opdrachten": [
@@ -69,46 +69,46 @@
         "antwoord": "Door `len(cijfers) - 1`: dan is het 14 / 2 = 7.0. Daarna voer je opnieuw uit met dezelfde invoer, en met een tweede invoer om zeker te zijn."
       }
     ],
-    "kern": "Een denkfout zoek je niet door te staren. Je speelt hem na, perkt in met een print halverwege, doet een vermoeden, herstelt één ding en test opnieuw. Elke print halveert het stuk waar de fout nog kan zitten."
+    "kern": "Een denkfout zoek je niet door te staren. Speel hem na, perk in met een print halverwege, schrijf je vermoeden op, herstel één ding en test opnieuw."
   },
   {
     "component": "SoortenFouten",
     "slug": "drie-soorten-fouten",
     "titel": "Drie soorten fouten",
     "stappen": 4,
-    "intro": "Een programma kan op drie manieren misgaan, en je merkt ze op een ander moment. Een syntaxfout merk je voordat het programma start, een runtimefout tijdens het uitvoeren, en een logische fout pas als je naar het resultaat kijkt. Bovenaan staat de weg van code naar resultaat, daaronder de drie voorbeelden. Klik op **Volgende** en kijk telkens waar de fout opvalt en wie hem vindt.",
+    "intro": "Een programma kan op drie momenten misgaan: voordat het start, onderweg of pas bij het resultaat. Bovenaan staat de weg van code naar resultaat, daaronder drie voorbeelden. Klik op **Volgende** en kijk waar elke fout opvalt.",
     "begrippen": [
       {
-        "term": "Syntax",
-        "uitleg": "De schrijfregels van Python: haakjes die sluiten, aanhalingstekens, dubbele punten. Houd je je er niet aan, dan snapt Python je code niet."
+        "term": "Syntaxfout",
+        "uitleg": "Een fout tegen de schrijfregels van Python, zoals een haakje dat niet sluit. Het programma start niet."
       },
       {
-        "term": "Foutmelding",
-        "uitleg": "Een bericht van Python dat zegt wat er misging en op welke regel."
+        "term": "Uitvoeringsfout",
+        "uitleg": "Het programma start, maar stopt onderweg met een foutmelding."
       },
       {
-        "term": "Uitvoeren (run)",
-        "uitleg": "Het programma laten draaien: Python voert de regels één voor één uit."
+        "term": "Denkfout",
+        "uitleg": "Het programma loopt tot het eind, maar het antwoord klopt niet. Er komt geen melding."
       }
     ],
     "opdrachten": [
       {
         "vraag": "Welke soort fout merk je al voordat de eerste regel draait, en hoe weet je dat?",
-        "antwoord": "Een syntaxfout. Er verschijnt niets op het scherm behalve de foutmelding, want Python weigert het hele programma te starten."
+        "antwoord": "Een syntaxfout. Er verschijnt alleen de foutmelding: Python start het programma niet."
       },
       {
-        "vraag": "Bij de runtimefout verschijnt eerst \"Hallo\" en daarna pas de foutmelding. Wat zegt dat over wanneer Python de fout vindt?",
-        "antwoord": "Python vindt hem tijdens het uitvoeren: de eerste regel ging goed, bij de tweede regel gaat het mis. Bij een syntaxfout verschijnt niets omdat Python de code vooraf leest."
+        "vraag": "Bij de uitvoeringsfout verschijnt eerst \"Hallo\" en daarna pas de melding. Wat zegt dat over wanneer Python de fout vindt?",
+        "antwoord": "Onderweg: de eerste regel ging goed, bij de tweede gaat het mis. Een syntaxfout vindt Python al voordat het programma start."
       },
       {
-        "vraag": "Bij de logische fout laat het programma 10.0 zien. Hoe merk je dat dat niet klopt, zonder foutmelding?",
-        "antwoord": "Door zelf na te rekenen: het gemiddelde van 6 en 8 is (6 + 8) / 2 = 7.0. De haakjes ontbreken, dus Python rekent eerst 8 / 2 en telt daar 6 bij op."
+        "vraag": "Bij de denkfout laat het programma 10.0 zien. Hoe merk je dat dat niet klopt?",
+        "antwoord": "Door zelf na te rekenen: het gemiddelde van 6 en 8 is 7.0. De haakjes ontbreken, dus Python rekent eerst 8 / 2 en telt daar 6 bij op."
       },
       {
         "vraag": "Welke van de drie fouten is het moeilijkst te vinden, en waarom?",
-        "antwoord": "De logische fout: er komt geen foutmelding. Het programma lijkt gewoon te werken, en alleen wie het antwoord controleert, ziet dat het niet klopt."
+        "antwoord": "De denkfout: er komt geen melding. Alleen wie het antwoord controleert, ziet dat het niet klopt."
       }
     ],
-    "kern": "Een syntaxfout merk je voor de run, een runtimefout tijdens de run met een foutmelding, en een logische fout alleen aan een verkeerd resultaat zonder melding."
+    "kern": "Een syntaxfout merk je vóór de start, een uitvoeringsfout onderweg aan een melding, en een denkfout alleen aan een verkeerd resultaat."
   }
 ]

@@ -30,7 +30,7 @@ Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog
 Goed: A. De tussenman zit onderweg, de firewall staat bij de server (L4.2, opdracht 1d).
 Wie D kiest, vergeet "wat dekt het, wat niet". Ik zeg de vier vragen op: dreiging, maatregel, wat dekt het, wat niet. Die zijn straks de kolommen van het advies.
 Wie B of C kiest, kent de begrippen niet meer. Dan laat ik de klas L4.1 en L4.2 in twee zinnen samenvatten.
-Ophaalvraag uit een eerdere unit, mondeling (L2.2): "Een bezoeker typt een naam. Wat levert DNS op?" Het IP-adres bij die naam. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "de website" zegt, verwart de naam met het adres. Dit komt terug in stap 7.
+Ophaalvraag uit een eerdere unit, mondeling (L2.2): "Een bezoeker typt een naam. Wat levert DNS op?" Het IP-adres bij die naam. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het antwoord in eigen woorden herhalen. Wie "de website" zegt, verwart de naam met het adres. Dit komt terug in stap 6.
 -->
 
 ---
@@ -43,7 +43,7 @@ build: lines
 Wat kan hier misgaan?
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Beweegwijs is een verzonnen fysiotherapiepraktijk met vijf medewerkers. Eén server in de achterkamer. Patiënten zitten in de wachtkamer met hun telefoon.
+ONTDEKKEN (0:03 tot 0:05). Beweegwijs is een voorbeeld: een fysiotherapiepraktijk met vijf medewerkers. Eén server in de achterkamer. Patiënten zitten in de wachtkamer met hun telefoon.
 Tweetallen, twee minuten, op papier of het wisbordje: "Ik laat zo het netwerk zien. Schrijf eerst op wat jullie verwachten dat er mis kan gaan, per onderdeel dat je ziet." Dit is voorspellen: een klik later zien ze het netwerk.
 Ik leg uit dat wij zo een advies schrijven.
 -->
@@ -216,14 +216,14 @@ Bij een fout antwoord laat ik de klas de rubric op het werkblad erbij pakken: ma
 
 - Wat: scenario, schema, keuze, vier dreigingen
 - Hoe: tweetal; eerste twee minuten geen hulp
-- Hulp: hulpkaart, dan ander tweetal, dan ik
-- Klaar? Begin aan stap 5
+- Hulp: eerst een ander tweetal, dan ik
+- Klaar? Begin aan stap 4
 
 <Timer :minuten="10" />
 
 <!--
 PRACTICUM DEEL 1 (0:18 tot 0:28). Mijlpaal 1 om 0:28.
-Ik zeg de zes punten, ook voor deel 2 en het afronden: wat (scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timers op de slides), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken af bij M1 en M2; wat niet af is, is thuiswerk) en klaar (stap 5 of 7). Wie bij controle 3 of 4 onder de 80% zat, doet de eerste rij samen met mij.
+Ik zeg de zes punten, ook voor deel 2 en het afronden: wat (scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timers op de slides), hulp (een ander tweetal, dan ik), het werk (ik teken af bij M1 en M2; wat niet af is, is thuiswerk) en klaar (stap 4 of 6). Wie bij controle 3 of 4 onder de 80% zat, doet de eerste rij samen met mij.
 CONTROLE 4 (0:18 tot 0:20), schrijf-en-toon. Eerst alleen: "Schrijf op het wisbordje de eerste dreiging van jouw scenario in drie delen: plek, wat doet de aanvaller, welke eigenschap." Op mijn teken omhoog. Ik scan de bordjes: goed als de eigenschap past bij wat de aanvaller doet (lezen is vertrouwelijkheid, veranderen en vervalsen is integriteit, tegenhouden of platleggen is beschikbaarheid). Heeft minder dan 80% het goed, dan geef ik twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) en volgt nog een bordje.
 Dan gaan de wisbordjes weg en werken ze in tweetallen. Ik zeg: "Tekening eerst, dan de keuze, dan de dreigingen."
 Mijlpaal 1: ik teken af als het schema, de keuze (client-server, peer-to-peer of cloud) met één reden, en één dreiging helemaal kloppen (de tweede mag begonnen zijn). Ik stel één regelvraag aan elk van de twee: "Waarom kies je deze indeling?" of "Welke eigenschap raakt dit, en passief of actief?"
