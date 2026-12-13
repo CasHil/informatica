@@ -301,16 +301,16 @@ Heeft minder dan 80% het goed, dan lees ik de vier regels hardop: "als het toeva
 
 # Werk nu zelf verder op het werkblad
 
-- Basis 3, 4. Verdieping 5, 4a.
+- Basis: opdracht 3 en 4. Verdieping: 5 en 4a.
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6. Ik kijk mee.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 2 nog eens klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 5 (6 minuten, een beloning die pas aan het eind komt) en 4a (2 minuten). Opdracht 4b en 6 zijn huiswerk. Opdracht 6 heeft een computer met Python nodig.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->

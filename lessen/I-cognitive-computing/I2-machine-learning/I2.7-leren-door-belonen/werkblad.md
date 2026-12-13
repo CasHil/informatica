@@ -2,11 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
+## Opdracht 1: drie automaten
 
-## Opdracht 1: de automaten
-
-**a.** Schrijf in één zin je plan voor twaalf trekkingen. Doe dit voordat het spel begint.
+**a.** Schrijf vóór het spel in één zin je plan voor twaalf trekkingen.
 
 .............................................................................................
 
@@ -19,21 +17,18 @@ Naam: ............................................  Klas: ..............
 
 Aantal munten: ........
 
-**c.** Ronde 2 heeft nieuwe automaten. Wat doe je nu anders dan in ronde 1, en waarom?
+**c.** Ronde 2 heeft nieuwe automaten. Wat doe je nu anders dan in ronde 1? Leg uit waarom.
 
 .............................................................................................
 
-## Opdracht 2: de schatting bijstellen (samen)
+## Opdracht 2: de schatting bijstellen
 
-Automaat D heeft schatting 0,50. Drie trekkingen na elkaar: munt, munt, niets.
+> **Zo stel je een schatting bij.** Een munt is beloning 1, niets is beloning 0. Reken met twee decimalen.
+> - verrassing = beloning min schatting
+> - verandering = 0,2 maal verrassing
+> - nieuwe schatting = schatting plus verandering
 
-Recept per trekking:
-
-- verrassing = beloning min schatting
-- verandering = 0,2 maal verrassing
-- nieuwe schatting = schatting plus verandering
-
-Reken met twee decimalen.
+Automaat D heeft schatting 0,50. Hij geeft drie keer na elkaar: munt, munt, niets. Vul de tabel in. De eerste rij staat er al.
 
 | trekking | beloning | schatting was | verrassing | verandering | schatting wordt |
 | --- | --- | --- | --- | --- | --- |
@@ -43,7 +38,7 @@ Reken met twee decimalen.
 
 ## Opdracht 3: twee automaten tegelijk bijhouden
 
-Automaat E en F beginnen allebei op 0,50. Zes trekkingen, in deze volgorde. Houd per automaat zijn eigen schatting bij.
+Automaat E en F beginnen allebei op 0,50. Elke automaat heeft zijn eigen schatting. Vul de tabel in.
 
 | trekking | automaat | beloning | schatting was | verrassing | verandering | schatting wordt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -54,17 +49,19 @@ Automaat E en F beginnen allebei op 0,50. Zes trekkingen, in deze volgorde. Houd
 | 5 | F | 1 | | | | |
 | 6 | E | 1 | | | | |
 
-**a.** Wat zijn na zes trekkingen de schattingen van E en F?  E: ........  F: ........
+**a.** Wat zijn na zes trekkingen de schattingen van E en F?
 
-**b.** Welke automaat vindt het systeem nu de beste? ........
+E: ........  F: ........
 
-**c.** Zou jij E nog eens trekken? Leg uit, met een getal uit je tabel.
+**b.** Welke automaat vindt het systeem nu de beste?
+
+**c.** Zou jij E nog eens trekken? Leg uit met een getal uit je tabel.
 
 .............................................................................................
 
 ## Opdracht 4: hoe vaak verkennen?
 
-Een Python-programma speelde 1000 keer het spel met drie automaten (kansen 30%, 50% en 70%). Elke regel is het gemiddelde aantal munten. De kans op verkennen heet hier ε (het getal in `random.random() < 0.2`).
+Een programma speelde 1000 keer het spel met automaat A (30% kans op een munt), B (50%) en C (70%). Alle schattingen beginnen op 0; bij een gelijke stand kiest het programma A. Bij elke trekking kiest het met een vaste kans een willekeurige automaat (verkennen), en anders de automaat met de hoogste schatting. De tabel geeft het gemiddelde aantal munten.
 
 | kans op verkennen | gemiddeld bij 100 trekkingen | gemiddeld bij 300 trekkingen |
 | --- | --- | --- |
@@ -76,9 +73,9 @@ Een Python-programma speelde 1000 keer het spel met drie automaten (kansen 30%, 
 | 0,5 | 55,9 | 171,5 |
 | 1 (altijd) | 50,3 | 150,7 |
 
-**a.** Welke kans op verkennen geeft bij 100 trekkingen de meeste munten? ........
+**a.** Welke kans op verkennen geeft bij 100 trekkingen de meeste munten?
 
-**b.** En bij 300 trekkingen? Leg uit waarom de beste kans nu lager ligt dan bij 100 trekkingen. (Huiswerk)
+**b.** Welke kans op verkennen is het best bij 300 trekkingen? Waarom ligt die lager dan bij 100 trekkingen?
 
 .............................................................................................
 
@@ -90,17 +87,16 @@ Een Python-programma speelde 1000 keer het spel met drie automaten (kansen 30%, 
 
 .............................................................................................
 
-## Opdracht 5 (verdieping): een beloning die pas aan het eind komt
+## Opdracht 5: een beloning die pas aan het eind komt (verdieping)
 
-Een robot loopt door een gang van vier vakjes, 0 tot en met 3. Hij loopt steeds van 0 naar 3. Alleen als hij in vakje 3 aankomt, krijgt hij beloning 1. Anders is de beloning 0.
+Een robot loopt door een gang van vier vakjes, van vakje 0 naar vakje 3. Alleen als hij in vakje 3 aankomt, krijgt hij beloning 1. Anders is de beloning 0.
 
-Bij elke stap van vakje v naar het volgende vakje w stel je de waarde van v bij:
-
-- doel = beloning + 0,9 maal waarde van w (de waarde van vakje 3 is altijd 0)
-- verrassing = doel min waarde van v
-- waarde van v wordt: waarde van v plus 0,5 maal verrassing
-
-Binnen één gang werk je de stappen van links naar rechts af: eerst vakje 0, dan 1, dan 2. Alle waarden beginnen op 0. Reken met drie decimalen.
+> **Zo stel je de waarde van een vakje bij.** Bij elke stap van vakje v naar het volgende vakje w:
+> - doel = beloning + 0,9 maal waarde van w (de waarde van vakje 3 is altijd 0)
+> - verrassing = doel min waarde van v
+> - nieuwe waarde van v = waarde van v + 0,5 maal verrassing
+>
+> Werk in elke gang eerst vakje 0 af, dan 1, dan 2. Alle waarden beginnen op 0. Reken met drie decimalen.
 
 | na gang | waarde van vakje 0 | waarde van vakje 1 | waarde van vakje 2 |
 | --- | --- | --- | --- |
@@ -115,13 +111,13 @@ Binnen één gang werk je de stappen van links naar rechts af: eerst vakje 0, da
 
 .............................................................................................
 
-**c.** Hoeveel gangen heeft het systeem nodig voordat vakje 0 een waarde boven 0 heeft? En als de gang tien vakjes lang was?
+**c.** Na hoeveel gangen heeft vakje 0 een waarde boven 0? En als de gang tien vakjes lang was?
 
 .............................................................................................
 
-## Opdracht 6: Python (huiswerk)
+## Opdracht 6: de automaten in Python
 
-Maak een bestand `automaten.py` en voer het uit.
+Je hebt een computer met Python nodig. Maak een bestand `automaten.py` met deze code.
 
 ```python
 import random
@@ -165,13 +161,13 @@ print("keer getrokken:", aantal)
 print("schattingen:", [round(s, 2) for s in schatting])
 ```
 
-**a.** Voer het uit. Hoeveel munten, en hoe vaak is elke automaat getrokken? Welke automaat is het vaakst getrokken en waarom?
+**a.** Voer het programma uit. Welke automaat is het vaakst getrokken? Leg uit waarom.
 
-**b.** Verander de laatste drie regels naar `speel(212, epsilon=0)`. Wat verandert er? Kijk bij `aantal`.
+**b.** Verander `speel(212)` in `speel(212, epsilon=0)`. Wat zie je nu bij `keer getrokken`?
 
-**c.** Probeer `epsilon=1`. Hoeveel munten, en hoe is `aantal` nu verdeeld?
+**c.** Verander het in `speel(212, epsilon=1)`. De schattingen kloppen nu goed. Waarom haalt het programma toch minder munten dan bij a?
 
-**d.** (Verdieping) Eén keer spelen is toeval. Zet onderaan:
+**d.** (verdieping) Eén keer spelen is toeval. Zet dit onderaan:
 
 ```python
 som = 0
@@ -181,6 +177,8 @@ for seed in range(1000):
 print(som / 1000)
 ```
 
-Wat is het gemiddelde met `epsilon=0.2`, met `epsilon=0` en met `epsilon=1`?
+Wat is het gemiddelde? Verander daarna `speel(seed)` in `speel(seed, epsilon=0)` en in `speel(seed, epsilon=1)`. Wat zijn die gemiddelden?
 
-**e.** (Verdieping) Verander nu alleen `stap`, naar 0.05, 0.2 en 0.5 (met `epsilon` weer 0.2). Welke stap geeft het meeste? Verklaar het verschil met de kleinste stap.
+**e.** (verdieping) Probeer nu `speel(seed, stap=0.05)`, `speel(seed, stap=0.2)` en `speel(seed, stap=0.5)`. Welke stap geeft gemiddeld de meeste munten?
+
+**f.** (verdieping) Waarom geeft de kleinste stap minder munten?
