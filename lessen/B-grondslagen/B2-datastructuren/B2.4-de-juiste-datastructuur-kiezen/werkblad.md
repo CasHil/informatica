@@ -2,9 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Hulpkaart.** Zit je vast? Vraag jezelf: Wat moet ik doen? Klopt mijn aanpak tot nu toe? Heb ik mijn antwoord gecontroleerd? Wat doe ik de volgende keer anders?
-
-Bij opdracht 2 gebruik je deze kostentabel. Het zijn stappen bij **n = 10 000** elementen, geteld zoals in B2.1 en B2.3. De keten is de gekoppelde lijst van B2.1, met alleen een kop. De boom is een zoekboom in balans: hij heeft bij 10 000 knopen 14 niveaus. "Kan niet" betekent: de structuur heeft die bewerking niet.
+> **De kostentabel.** Dit zijn de stappen bij **n = 10 000** elementen, geteld zoals in B2.1 en B2.3. De keten is de gekoppelde lijst van B2.1, met alleen een kop. De boom is een zoekboom in balans met 14 niveaus. "Kan niet" betekent: de structuur heeft die bewerking niet.
 
 | Bewerking | Rij | Keten | Boom |
 | --- | --- | --- | --- |
@@ -15,11 +13,11 @@ Bij opdracht 2 gebruik je deze kostentabel. Het zijn stappen bij **n = 10 000** 
 
 Tupels en records staan niet in de tabel. Ze bewaren één ding met een vast aantal gegevens: een gegeven opvragen kost 1 stap, toevoegen kan niet.
 
-Zo reken je een mix uit: per bewerking het aantal keer × de stappen per keer, dan optellen. De structuur met de minste stappen wint. Reken steeds met 10 000 elementen, ook als er elementen bij komen.
+> **Zo reken je een mix uit.** Vermenigvuldig per bewerking het aantal keer met de stappen per keer, en tel alles op. De structuur met de minste stappen wint. Reken steeds met 10 000 elementen, ook als er elementen bij komen.
 
-## Opdracht 1: samen kiezen
+## Opdracht 1: kies samen een structuur
 
-Per geval: wat is de vorm van de gegevens, welke bewerking komt het vaakst voor, en welke structuur kies je?
+**a.** Vul per geval in: de vorm van de gegevens, de bewerking die het vaakst voorkomt en de structuur die je kiest.
 
 | Geval | Vorm | Vaakste bewerking | Structuur |
 | --- | --- | --- | --- |
@@ -27,11 +25,11 @@ Per geval: wat is de vorm van de gegevens, welke bewerking komt het vaakst voor,
 | Eén leerling met naam, klas en cijfer | | | |
 | Toernooi met 8 teams in vaste volgorde, één keer doorlopen | | | |
 
-Hoeveel stappen kost het webwinkelgeval met een rij? En met een zoekboom in balans?
+**b.** Hoeveel stappen kost de webwinkel met een rij? En met een zoekboom in balans?
 
-## Opdracht 2: een mix uitrekenen
+## Opdracht 2: reken een mix uit
 
-Reken voor elke mix de totalen uit en kruis de winnaar aan. Bij een "kan niet" schrijf je dat op.
+Reken bij elke mix de totalen uit en zet een kruisje bij de winnaar. Kan een structuur het niet, schrijf dan "kan niet".
 
 **a.** Alarmlijst: 2000 keer toevoegen, 5 keer zoeken.
 
@@ -45,15 +43,15 @@ Reken voor elke mix de totalen uit en kruis de winnaar aan. Bij een "kan niet" s
 | --- | --- | --- | --- |
 | totaal | | | |
 
-**c.** (huiswerk) Scorebord: 10 000 keer opvragen op index, 20 keer toevoegen.
+**c.** Scorebord: 10 000 keer opvragen op index, 20 keer toevoegen.
 
 | | Rij | Keten | Boom |
 | --- | --- | --- | --- |
 | totaal | | | |
 
-## Opdracht 3: de vorm van de gegevens
+## Opdracht 3: kijk naar de vorm van de gegevens
 
-Noem bij elke situatie de vorm en kies een structuur uit: tupel, record, rij, keten, boom. Schrijf in een paar woorden waarom.
+Vul bij elke situatie de vorm in en kies een structuur: tupel, record, rij, keten of boom. Schrijf in een paar woorden waarom.
 
 | Situatie | Vorm | Structuur | Waarom |
 | --- | --- | --- | --- |
@@ -64,22 +62,28 @@ Noem bij elke situatie de vorm en kies een structuur uit: tupel, record, rij, ke
 | e. Een logboek van 10 000 regels waar steeds de nieuwste regel voorin komt | | | |
 | f. Een telefoonboek van 10 000 namen waarin je vaak een nummer zoekt | | | |
 
-## Opdracht 4: elegant (huiswerk)
+## Opdracht 4: kies de elegantste manier
 
 Een school bewaart van elke leerling de naam, de klas en het cijfer. Sam zit in 4a en heeft een 7.
 
-**a.** (schrijven) Bewaar Sam op drie manieren in Python: als rij `["Sam", "4a", 7]`, als tupel `("Sam", "4a", 7)` en als record, een dictionary met de velden `naam`, `klas` en `cijfer`.
+**a.** Bewaar Sam op drie manieren in Python: als rij `sam_rij = ["Sam", "4a", 7]`, als tupel `sam_tupel = ("Sam", "4a", 7)` en als record `sam_record`, een dictionary met de velden `naam`, `klas` en `cijfer`.
 
-**b.** (uitleggen) Je wilt het cijfer van Sam. Schrijf per manier op wat je typt. Welke manier laat het best zien wat de 7 is? Wat gaat er mis als iemand de volgorde in de rij verandert? Wat doet Python bij het tupel als je het cijfer probeert te veranderen met `sam[2] = 8`, en waarom kan dat handig zijn?
+**b.** Schrijf per manier op wat je typt om het cijfer van Sam te krijgen.
 
-**c.** (schrijven) Bewaar deze gegevens in Python in de structuur die het best past, en test met `print`:
+**c.** Welke manier laat het best zien wat de 7 is?
+
+**d.** Iemand verwisselt in `sam_rij` de klas en het cijfer. Wat gaat er dan mis?
+
+**e.** Wat doet Python bij `sam_tupel[2] = 8`? Waarom kan dat handig zijn?
+
+**f.** Bewaar deze gegevens in Python in de structuur die het best past, en test met `print`:
 1. de top 3 van je favoriete nummers, in volgorde;
 2. de plek (4, 7) op een raster van een spel;
 3. de mappen Documenten met daarin School en Foto's, en in School de mappen Informatica en Wiskunde.
 
 Zeg bij elk waarom je die structuur koos.
 
-## Opdracht 5: de zoekboom onder de loep (vwo)
+## Opdracht 5: vergelijk de zoekboom met een gesorteerde rij (vwo)
 
 Een zoekboom in balans is snel. Maar hij heeft een zwakke plek, en er is een andere manier om snel te zoeken: een gesorteerde rij met binair zoeken (B1.3). Bij 10 000 elementen:
 
@@ -90,12 +94,20 @@ Een zoekboom in balans is snel. Maar hij heeft een zwakke plek, en er is een and
 
 De gesorteerde rij zoekt met binair zoeken: hoogstens ⌊log₂ 10 000⌋ + 1 = 14 stappen. Toevoegen is eerst de plek zoeken (14 stappen) en dan in het ergste geval 10 000 keer opschuiven en 1 keer neerzetten: 10 015 stappen. Een scheve zoekboom is een keten geworden: zoeken kost hoogstens 10 000 stappen, toevoegen 10 000 knopen bekijken en 1 maken (B2.3).
 
-**a.** Reken het telefoonboek van duel 1 uit voor de gesorteerde rij en voor de scheve zoekboom: 1000 keer zoeken, 10 keer toevoegen. Zet de vijf totalen op volgorde (de les gaf: boom in balans 14 150, rij 10 000 010, keten 10 000 020).
+Een telefoonboek wordt 1000 keer doorzocht en krijgt 10 keer een naam erbij. Met de kostentabel kost dat: boom in balans 14 150, rij 10 000 010 en keten 10 000 020 stappen.
 
-**b.** (huiswerk) Stel dat je z keer zoekt en t keer toevoegt. Schrijf het totaal op voor de gewone rij en voor de gesorteerde rij. Bij welke verhouding tussen z en t wint de gesorteerde rij?
+**a.** Reken het telefoonboek uit voor de gesorteerde rij en voor de scheve zoekboom.
 
-**c.** (huiswerk) Je voegt de getallen 1, 2, 3, 4, 5 in die volgorde toe aan een lege zoekboom. Teken de boom. Hoeveel stappen kost het zoeken naar de 5? Wat is dus de zwakke plek van de zoekboom, en wat kun je doen om hem te vermijden?
+**b.** Zet alle vijf de totalen op volgorde, van weinig naar veel stappen.
 
-## Opdracht 6: extra
+**c.** Stel dat je z keer zoekt en t keer toevoegt. Schrijf het totaal op voor de gewone rij en voor de gesorteerde rij. Bij welke verhouding tussen z en t wint de gesorteerde rij?
 
-Verzin drie klussen, elk een mix van twee of drie bewerkingen uit de kostentabel: één waarbij de rij wint, één waarbij de keten wint en één waarbij de boom wint. Reken ze alle drie uit. Bedenk bij elke mix een situatie waarin hij echt voorkomt.
+**d.** Voeg de getallen 1, 2, 3, 4, 5 in die volgorde toe aan een lege zoekboom. Teken de boom.
+
+**e.** Hoeveel stappen kost het zoeken naar de 5?
+
+**f.** Wat is dus de zwakke plek van de zoekboom? Hoe vermijd je die?
+
+## Opdracht 6: bedenk drie klussen (extra)
+
+Bedenk drie klussen, elk een mix van twee of drie bewerkingen uit de kostentabel: één waarbij de rij wint, één waarbij de keten wint en één waarbij de boom wint. Reken ze alle drie uit. Bedenk bij elke mix een situatie waarin hij echt voorkomt.
