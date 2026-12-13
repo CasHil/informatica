@@ -216,13 +216,13 @@ Een tweetal dat nog niet kan kiezen, wijs ik op de twee voorbeelden op het bord 
 
 - Data maken, route A of B
 - Tweetal, de eerste twee minuten zonder hulp
-- Vast? Hulpkaart, dan je buur, dan ik
+- Vast? Eerst je buur, dan ik
 - Klaar? Train je model, de rest thuis
 
 <Timer :minuten="11" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:44). Begin pas als controle 2 goed ging. Ik zeg de zes punten: wat (data maken, de bestanden uit de map materiaal openen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hulpkaart, ander tweetal, ik), het werk (ik teken mijlpaal 1 af; wat niet af komt, is thuiswerk) en klaar (train je model). Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
+ZELFSTANDIG WERKEN (0:33 tot 0:44). Begin pas als controle 2 goed ging. Ik zeg de zes punten: wat (data maken, de bestanden uit de map materiaal openen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af komt, is thuiswerk) en klaar (train je model). Ik loop eerst langs de tweetallen die twijfelden en teken mijlpaal 1 af.
 Wat niet af komt, is thuiswerk: havo ongeveer drie uur, vwo ongeveer vier uur (zie lesplan). Ik maak bij het planblad meteen een afspraak over de inlevermomenten.
 -->
 
