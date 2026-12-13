@@ -14,7 +14,7 @@ Onderaan staat de **Beoordeling eindproject**: het beoordelingsmodel voor alle t
 
 ## Het Noor-script
 
-Ik speel Noor, trainer van een jeugdteam van 14 kinderen (tien en elf jaar). Ik antwoord kort en alleen op wat er gevraagd wordt. Alle getallen zijn verzonnen.
+Je speelt Noor, trainer van een jeugdteam van 14 kinderen (tien en elf jaar). Antwoord kort en alleen op wat er gevraagd wordt.
 
 | Als de vraag gaat over ... | Dan zegt Noor |
 | --- | --- |
@@ -31,11 +31,11 @@ Ik speel Noor, trainer van een jeugdteam van 14 kinderen (tien en elf jaar). Ik 
 | Welke woorden erbij horen | "Afmelden. Afgelast. De groep. Minimaal 8." |
 | Iets heel anders (leeftijd van de trainer, haar hobby's) | "Dat doet er nu niet toe." |
 
-Daarna zeg ik: "Vergelijk wat jullie weten na het eerste antwoord met wat jullie weten na het tweede." Het echte probleem: Noor weet te laat wie er komt (9 van 14 om zes uur, training om zeven).
+Zeg daarna: "Vergelijk wat jullie weten na het eerste antwoord met wat jullie weten na het tweede." Het echte probleem: Noor weet te laat wie er komt (9 van 14 om zes uur, training om zeven).
 
 ## De gebruikerskaarten
 
-Print en knip. Elke groep krijgt één kaart; de gebruiker (één leerling) leest alleen deze kaart. Alle namen en getallen zijn verzonnen.
+Print en knip. Elke groep krijgt één kaart; de leerling die de gebruiker speelt, leest alleen deze kaart.
 
 **Kaart A: Sam, beheerder van de fietsenstalling van een school**
 
@@ -93,9 +93,9 @@ Dit is wat een goede groep na de les en het huiswerk heeft. Gebruik het als maat
 
 **Blad 3: het interviewblad (ingekort).** Verhaal 1: donderdag, regen, 9 van de 14 om zes uur, 3 kinderen op het veld, 5 ouders gebeld (20 minuten). Verhaal 2: een week eerder, 6 afmeldingen, de training ging toch door met 8 kinderen. Woorden: afmelden, afgelast, minimaal 8. Nu: groepsapp, zelf tellen. Niet goed aan nu: elke reactie staat tussen andere berichten. Aangepast probleem: Noor weet te laat wie er komt.
 
-## Ik zie vaak
+## Wat je vaak ziet
 
-| Wat de leerling schrijft | Wat het is | Wat ik zeg |
+| Wat de leerling schrijft | Wat het is | Wat je zegt |
 | --- | --- | --- |
 | Gebruiker: "mijn oma" | Bereikbaar en echt, maar is het probleem iets voor een Python-programma? | "Wat doet je oma vaak die ze lastig vindt, met cijfers of lijsten?" |
 | Probleemstelling: "App voor het vergeten van dingen" | Geen wie, geen situatie, een oplossing erin | "Wie? Wanneer was dat de laatste keer?" |
@@ -145,7 +145,7 @@ Elk product, welke gebruiker en welk probleem ook, voldoet aan deze eisen. Ze zi
 | Tests | bij elke moet-eis een acceptatiecriterium en een test; een randgeval bij minstens één functie | een randgeval bij minstens drie functies, en bij een ongeldige invoer |
 | Leesbaar | de vijf vragen van D1.20 | hetzelfde |
 | Starten | de gebruiker kan het product starten met een korte handleiding | hetzelfde |
-| Gegevens van mensen | alleen verzonnen proefgegevens | hetzelfde |
+| Gegevens van mensen | alleen proefgegevens, geen echte gegevens van mensen | hetzelfde |
 
 Het product werkt met tekst (`input` en `print`) en bestanden. Een eenvoudig scherm via een bibliotheek mag na overleg met de docent; het telt niet als extra.
 
@@ -236,7 +236,7 @@ Het risico van een groep van drie of vier is groter dan van een tweetal: één l
 
 ### Eigen werk en AI-hulp
 
-De regels over eigen werk, plagiaat en AI-hulp van het eerste practicum gelden ook hier: zie [de antwoorden van D1.25](../../../D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/antwoorden.md), onderdeel "Eigen werk, plagiaat en AI-hulp", met het mondelinge gesprek. De twee keuzes over AI-hulp neem ik voor P.1 en zeg ik bij slide 8. Wat bij dit project extra speelt: een gesprek met een echte gebruiker moet echt zijn, dus een verzonnen interview of een door een AI-hulp geschreven interviewblad telt als niet gedaan en wordt zichtbaar bij de regelvragen en de testronde met de gebruiker. De gebruiker mag de docent altijd spreken.
+De regels over eigen werk, plagiaat en AI-hulp van het eerste practicum gelden ook hier: zie [de antwoorden van D1.25](../../../D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/antwoorden.md), onderdeel "Eigen werk, plagiaat en AI-hulp", met het mondelinge gesprek. De twee keuzes over AI-hulp neem ik voor P.1 en zeg ik bij slide 8. Wat bij dit project extra speelt: een gesprek met een echte gebruiker moet echt zijn, dus een interview dat niet is afgenomen of een interviewblad dat een AI-hulp schreef, telt als niet gedaan en wordt zichtbaar bij de regelvragen en de testronde met de gebruiker. De gebruiker mag de docent altijd spreken.
 
 ### Wat dit mij aan tijd kost
 
